@@ -2868,8 +2868,8 @@ svg.type-icon { fill: none !important; flex: 0 0 auto; }
 .map.m-app.z-pins .gm-marker:not(.is-selected) .gm-tile { transform: scale(.92); }
 .map.m-app.z-dots .gm-marker:not(.is-selected) .gm-tile { transform: scale(clamp(.6, calc(.6 + (var(--zp, 1) - 1) * .55), .92)); } /* 100 % : .6 → 160 % : .93 */
 .map.m-app.z-dots .gm-marker:not(.is-selected) .gm-tile i { display: none; }
-.map.m-bd .gm-marker .gm-ink { display: grid; place-items: center; width: 46px; height: 46px; margin-bottom: -23px; border-radius: 50%; background: #fff; border: 2.5px solid #111; box-sizing: border-box; box-shadow: 3px 3px 0 #111; transition: transform .15s ease; }
-.map.m-bd .gm-ink svg.gm-ink-icon { width: 25px; height: 25px; color: #111 !important; }
+.map.m-bd .gm-marker .gm-ink { display: grid; place-items: center; width: 41px; height: 41px; margin-bottom: -20.5px; border-radius: 50%; background: #fff; border: 2.5px solid #111; box-sizing: border-box; box-shadow: 3px 3px 0 #111; transition: transform .15s ease; }
+.map.m-bd .gm-ink svg.gm-ink-icon { width: 22.5px; height: 22.5px; color: #111 !important; }
 .map.m-bd .gm-marker.is-visited .gm-ink { background: #16a34a; }
 .map.m-bd .gm-marker.is-visited .gm-ink svg.gm-ink-icon { color: #fff !important; }
 .map.m-bd .gm-marker.is-wanted:not(.is-visited) .gm-ink { background: #FFB900; }
@@ -2933,6 +2933,8 @@ svg.type-icon { fill: none !important; flex: 0 0 auto; }
 /* Écran de chargement : noir, logo au centre (animation pré-rendue, jouée par la carte graphique) */
 .brand-loader { position: fixed; inset: 0; z-index: 1000; background: #111; display: grid; place-items: center; transition: opacity .5s ease; }
 .brand-loader.is-out { opacity: 0; pointer-events: none; }
+.loader-sprite img { transition: opacity .45s ease-in; }
+.brand-loader.is-ending .loader-sprite img { opacity: 0; }
 .loader-sprite { position: relative; width: 280px; height: 93px; overflow: hidden; opacity: 0; will-change: opacity; }
 .loader-sprite img { display: block; width: 280px; height: calc(93px * 50); will-change: transform; transform: translate3d(0, 0, 0); }
 .brand-loader.is-play .loader-sprite { animation: ldr-fade .45s ease-out both; }

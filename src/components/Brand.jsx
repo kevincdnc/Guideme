@@ -58,11 +58,12 @@ export function BrandLoader() {
     let animDone = false, mapReady = !!window.__gmMapReady, closed = false, started = false;
     const close = () => {
       if (closed || !animDone || !mapReady) return;
-      closed = true; setState('out');
-      setTimeout(() => { setState('off'); window.__gmLoaderDone = true; window.dispatchEvent(new Event('gm-loader-done')); }, 500);
+      closed = true; setState('end'); // le logo s'efface d'abord en douceur…
+      setTimeout(() => setState('out'), 380); // …puis l'écran noir
+      setTimeout(() => { setState('off'); window.__gmLoaderDone = true; window.dispatchEvent(new Event('gm-loader-done')); }, 880);
     };
     const timers = [];
-    const start = () => { if (started) return; started = true; setPlay(true); timers.push(setTimeout(() => { animDone = true; close(); }, 2300)); };
+    const start = () => { if (started) return; started = true; setPlay(true); timers.push(setTimeout(() => { animDone = true; close(); }, 1650) /* le fondu de sortie commence pendant la fin du tour */); };
     const img = new Image(); img.onload = start; img.onerror = () => { animDone = true; close(); }; img.src = `${BASE}loader-phare.webp`;
     timers.push(setTimeout(start, 1500)); // si l'image tarde, on démarre quand même
     const onReady = () => { mapReady = true; close(); };
@@ -72,7 +73,7 @@ export function BrandLoader() {
   }, []);
   if (state === 'off') return null;
   return (
-    <div className={`brand-loader ${state === 'out' ? 'is-out' : ''} ${play ? 'is-play' : ''}`} role="status" aria-label="Chargement de GuideMe.bzh">
+    <div className={`brand-loader ${state === 'out' ? 'is-out is-ending' : state === 'end' ? 'is-ending' : ''} ${play ? 'is-play' : ''}`} role="status" aria-label="Chargement de GuideMe.bzh">
       <div className="loader-sprite">
         <img src={`${BASE}loader-phare.webp`} alt="" style={{ '--frames': SPRITE_FRAMES }} />
       </div>
