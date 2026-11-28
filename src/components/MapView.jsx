@@ -101,8 +101,10 @@ const BD_PAINT = [
   ['waterway_river', 'line-color', '#8ccff7'], ['waterway_other', 'line-color', '#8ccff7'],
   ['hillshade', 'hillshade-exaggeration', 0.2],
   ['voile', 'fill-opacity', 0],
-  ['label_city', 'text-color', '#3f4a63'], ['label_town', 'text-color', '#3f4a63'], ['label_village', 'text-color', '#525d76'], ['label_other', 'text-color', '#6c7690'],
-  ['label_city_capital', 'text-color', '#3f4a63'],
+  // noms en brun foncé tiré du jaune GuideMe (côté authentique, « nature »), halo crème
+  ['label_city', 'text-color', '#4a3108'], ['label_town', 'text-color', '#4a3108'], ['label_village', 'text-color', '#5c3f12'], ['label_other', 'text-color', '#74572a'],
+  ['label_city_capital', 'text-color', '#4a3108'],
+  ['label_city', 'text-halo-color', '#fff8e1'], ['label_town', 'text-halo-color', '#fff8e1'], ['label_village', 'text-halo-color', '#fff8e1'], ['label_other', 'text-halo-color', '#fff8e1'], ['label_city_capital', 'text-halo-color', '#fff8e1'],
   ['water_name_point_label', 'text-color', '#3d7fc4'], ['water_name_line_label', 'text-color', '#3d7fc4'],
 ];
 const drawTrees = (ctx) => {
