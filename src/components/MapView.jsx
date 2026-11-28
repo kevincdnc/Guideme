@@ -657,14 +657,11 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         const host = m.getCanvasContainer();
         const o = document.createElement('div');
         o.className = 'gm-sky';
-        const N = 8;
+        const N = 4;
         const rnd = () => Math.random();
         // décalage par rapport au centre du Finistère, en fraction de la taille de la carte
-        const clouds = Array.from({ length: N }, (_, i) => {
-          // moitié en haut, moitié en bas, réparties sur la largeur (au chargement : un peu au-dessus et en dessous de la carte)
-          const top = i % 2 === 0, col = Math.floor(i / 2);
-          return { dx: -0.42 + (col / (N / 2 - 1)) * 0.84 + (rnd() - 0.5) * 0.12, dy: top ? -0.36 - rnd() * 0.1 : 0.34 + rnd() * 0.1, s: 1 + rnd() * 0.45, v: (0.0012 + rnd() * 0.0012) * (rnd() < 0.5 ? -1 : 1) };
-        });
+        // un nuage par coin : haut-gauche, haut-droite, bas-gauche, bas-droite
+        const clouds = [[-1, -1], [1, -1], [-1, 1], [1, 1]].map(([sx, sy]) => ({ sx, sy, s: 2.3 + rnd() * 0.4, jx: (rnd() - 0.5) * 0.06, v: (0.0012 + rnd() * 0.0012) * (rnd() < 0.5 ? -1 : 1) }));
         const GULLS = [[-5.05, 48.2], [-4.95, 48.24], [-4.3, 47.72]];
         // chaque nuage : silhouette « cumulus » arrondie (bosses de tailles aléatoires sur une base plate et douce)
         const cloudSvg = (i) => {
@@ -681,7 +678,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
           const m2 = 3 + Math.floor(rnd() * 3); let px = x1;
           for (let j = 1; j <= m2; j++) { const nx = x1 - ((x1 - x0) * j) / m2, dip = 8 + rnd() * 10; d += ` C${(px - 6).toFixed(0)} ${(base + dip).toFixed(0)} ${(nx + 6).toFixed(0)} ${(base + dip).toFixed(0)} ${nx.toFixed(0)} ${base}`; px = nx; }
           d += 'Z';
-          return `<svg class="gm-cloud" viewBox="0 0 320 160" width="320" height="160"><defs><filter id="cf${i}" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur stdDeviation="6"/></filter></defs><g filter="url(#cf${i})"><path d="${d}" transform="translate(8 18)" fill="rgba(20,70,110,.14)"/><path d="${d}" fill="#fff"/><path d="${d}" fill="none" stroke="rgba(200,225,245,.9)" stroke-width="6" transform="translate(0 4)" clip-path="none" opacity=".5"/></g></svg>`;
+          return `<svg class="gm-cloud" viewBox="0 0 320 160" width="320" height="160"><defs><filter id="cf${i}" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur stdDeviation="10"/></filter></defs><g filter="url(#cf${i})"><path d="${d}" transform="translate(8 18)" fill="rgba(20,70,110,.14)"/><path d="${d}" fill="#fff"/><path d="${d}" fill="none" stroke="rgba(200,225,245,.9)" stroke-width="6" transform="translate(0 4)" clip-path="none" opacity=".5"/></g></svg>`;
         };
         o.innerHTML = clouds.map((_, i) => cloudSvg(i)).join('') + GULLS.map(() => '<svg class="gm-gull" viewBox="0 0 22 10"><path d="M1 8 Q6 1 11 7 Q16 1 21 8"/></svg>').join('');
         host.appendChild(o); // devant la carte et les repères (on traverse les nuages en zoomant)
@@ -690,31 +687,19 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         const place = () => {
           const k = 2 ** (m.getZoom() - m.__home.zoom); // 1 = vue 100 %
           const c = m.project(m.__home.center), W = m.getCanvas().clientWidth, H = m.getCanvas().clientHeight;
-          const spread = 1; // au-delà de 110 % : les nuages s'écartent
+          const vw = Math.min(W, (W - c.x) * 2); // largeur de la partie visible (à droite de la colonne)
           const t = (performance.now() - t0) / 1000;
-          // À partir de 110 % aucun nuage ne recouvre les terres du Finistère (mer et reste de la Bretagne : oui).
-          // Le décalage nécessaire est recalculé au plus 4 fois par seconde (test sur la forme réelle du département).
-          const f = Math.max(0, Math.min(1, (k - 0.9) / 0.2)); // 0 jusqu'à 90 %, 1 dès 110 %
-          const now = performance.now(), fresh = now - (o.__pt || 0) > 250;
-          if (fresh) o.__pt = now;
+          const out = 1 + Math.max(0, k - 1) * 0.9; // en zoomant, chaque nuage file vers son coin
           clouds.forEach((cl, i) => {
-            const dx = (((cl.dx + cl.v * t + 0.9) % 1.8) + 1.8) % 1.8 - 0.9; // dérive lente, en boucle
-            let x = c.x + dx * W * spread; const y = H / 2 + cl.dy * H; // hauteur fixe à l'écran
-            const sc = cl.s * Math.pow(Math.max(k, 0.7) / 0.7, 0.9);
-            if (f > 0) {
-              const ux = dx < 0 ? -1 : 1; // on écarte les nuages sur l'axe horizontal uniquement
-              if (fresh || cl.push == null) {
-                const hw = 140 * sc, hh = 50 * sc;
-                const hits = (px, py) => { for (let a = -1; a <= 1; a += 0.5) for (let bb = -1; bb <= 1; bb += 1) { const q = m.unproject([px + a * hw, py + bb * hh]); if (inZone(q.lng, q.lat)) return true; } return false; };
-                let push = 0; while (push < 3000 && hits(x + ux * push, y)) push += 40;
-                cl.push = push;
-              }
-              x += ux * cl.push * f;
-            } else cl.push = null;
+            const drift = (((cl.v * t + 0.05) % 0.1) + 0.1) % 0.1 - 0.05; // très légère dérive horizontale, en boucle
+            const x = c.x + (cl.sx * 0.4 + cl.jx + drift) * vw * out;
+            const y = H / 2 + cl.sy * 0.42 * H * out;
+            const sc = cl.s * Math.pow(k, 0.9);
             els[i].style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px) scale(${sc.toFixed(3)})`;
           });
           GULLS.forEach(([lng, lat], j) => { const q = m.project([lng, lat]); els[N + j].style.transform = `translate(${q.x}px, ${q.y}px)`; });
-          o.style.opacity = k > 2.5 ? Math.max(0, 1 - (k - 2.5) / 2) : 1;
+          // en dézoomant ils s'effacent (transparents vers 70 %), au fort zoom aussi
+          o.style.opacity = k < 1 ? Math.max(0, (k - 0.7) / 0.3) : k > 2.5 ? Math.max(0, 1 - (k - 2.5) / 2) : 1;
         };
         const loop = () => { if (o.style.display !== 'none') place(); m.__cloudRaf = requestAnimationFrame(loop); };
         loop();
