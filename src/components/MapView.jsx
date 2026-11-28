@@ -359,6 +359,19 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => { clonePopCss(); }, []);
+  // Survol d'une carte de lieu dans la colonne : le nom du lieu s'affiche sur son repère
+  useEffect(() => {
+    let cur = null;
+    const set = (id) => {
+      if (id === cur) return;
+      if (cur) markers.current[cur]?.getElement().classList.remove('is-hinted');
+      cur = id;
+      if (id) markers.current[id]?.getElement().classList.add('is-hinted');
+    };
+    const over = (e) => set(e.target.closest?.('.place-card[data-id]')?.dataset.id || null);
+    document.addEventListener('pointerover', over);
+    return () => document.removeEventListener('pointerover', over);
+  }, []);
 
   useEffect(() => {
     const m = new maplibregl.Map({
