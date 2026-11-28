@@ -328,7 +328,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       const m = map.current;
       if (!m?.__home) return;
       m.stop();
-      m.easeTo({ center: m.__home.center, zoom: m.__home.zoom, padding: { top: 0, right: 0, bottom: 0, left: 0 }, duration: 700 });
+      m.easeTo({ center: (m.__start || m.__home).center, zoom: (m.__start || m.__home).zoom, padding: { top: 0, right: 0, bottom: 0, left: 0 }, duration: 700 });
     },
     clearTerritory() {
       const m = map.current;
@@ -337,7 +337,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       m.setPaintProperty('territoire-line', 'line-opacity', 0);
       m.setPaintProperty('territoire-embleme', 'icon-opacity', 0);
       if (m.getLayer('territoire-voile')) m.setPaintProperty('territoire-voile', 'fill-opacity', 0);
-      if (m.getLayer('water_outline')) m.setPaintProperty('water_outline', 'line-opacity', 1);
+      if (m.getLayer('water_outline')) m.setPaintProperty('water_outline', 'line-opacity', m.getContainer().classList.contains('m-bd') ? 0 : 1); // thème BD : pas de liseré d'eau
     },
     zoomBy(d) {
       map.current?.easeTo({ zoom: map.current.getZoom() + d, duration: 300 });
@@ -466,6 +466,9 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     m.once('load', () => {
       // Vue par défaut = 100 % ; on ne peut pas dézoomer en dessous de 70 %
       m.__home = { center: m.getCenter(), zoom: m.getZoom() };
+      // Vue de départ : 110 % sur ordinateur (100 % reste la référence de l'indicateur de zoom)
+      m.__start = { center: m.__home.center, zoom: m.__home.zoom + (window.innerWidth >= 900 ? Math.log2(1.1) : 0) };
+      if (window.innerWidth >= 900) m.jumpTo({ zoom: m.__start.zoom });
       m.setMinZoom(m.getZoom() + Math.log2(0.7));
       onZoom();
       m.addImage('gm-waves', patternImage(drawWaves, 88), { pixelRatio: 2 });
@@ -483,7 +486,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       m.addSource('voile', { type: 'geojson', data: { type: 'Feature', properties: {}, geometry: { type: 'Polygon', coordinates: [[[-12, 44], [4, 44], [4, 52], [-12, 52], [-12, 44]]] } } });
       m.addLayer({ id: 'voile', type: 'fill', source: 'voile', paint: { 'fill-color': '#ffffff', 'fill-opacity': 0.22 } }, firstLabel);
       m.addLayer({ id: 'hors-finistere', type: 'fill', source: 'finistere', filter: ['==', ['get', 'role'], 'voisins'],
-        paint: { 'fill-color': '#111111', 'fill-opacity': 0.14 } }, firstLabel); // hors Finistère : léger voile sombre
+        paint: { 'fill-color': '#111111', 'fill-opacity': 0.14 } }); // au-dessus des noms : les villes hors Finistère passent sous le voile // hors Finistère : léger voile sombre
       m.addLayer({ id: 'finistere-halo', type: 'line', source: 'finistere', filter: ['==', ['get', 'role'], 'limite'],
         layout: { 'line-cap': 'round', 'line-join': 'round' },
         paint: { 'line-color': '#ffffff', 'line-width': ['interpolate', ['linear'], ['zoom'], 7, 4, 12, 8] } }, firstLabel);
@@ -648,7 +651,10 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         m.addLayer({ id: 'water_waves_bd', type: 'fill', source: 'openmaptiles', 'source-layer': 'water', paint: { 'fill-pattern': 'gm-waves-bd' } }, first);
         // opacité < 1 : la terre est dessinée dans le même passage que la carte de chaleur, donc bien par-dessus
         m.addLayer({ id: 'terre-bd', type: 'fill', source: 'terre-bd', paint: { 'fill-color': '#e2f2c4', 'fill-opacity': 0.999, 'fill-antialias': true } }, first);
+        m.addSource('rive-29', { type: 'geojson', data: `${import.meta.env.BASE_URL}territoires/rive-29.json`, tolerance: 0.25 });
         m.addLayer({ id: 'terre-bd-rive', type: 'line', source: 'terre-bd', layout: { 'line-join': 'round' },
+          paint: { 'line-color': '#ffffff', 'line-opacity': 0.35, 'line-width': ['interpolate', ['linear'], ['zoom'], 6, 0.6, 10, 1, 14, 1.6] } }, first);
+        m.addLayer({ id: 'rive-29', type: 'line', source: 'rive-29', layout: { 'line-join': 'round' },
           paint: { 'line-color': '#ffffff', 'line-opacity': 1, 'line-width': ['interpolate', ['linear'], ['zoom'], 6, 1.6, 10, 3, 14, 5] } }, first);
       }
       // Vue du ciel : nuages placés au hasard autour du Finistère (vue 70–110 %), qui dérivent très lentement
@@ -685,21 +691,22 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         const els = [...o.children];
         let t0 = performance.now();
         const place = () => {
-          const k = 2 ** (m.getZoom() - m.__home.zoom); // 1 = vue 100 %
-          const c = m.project(m.__home.center), W = m.getCanvas().clientWidth, H = m.getCanvas().clientHeight;
-          const vw = Math.min(W, (W - c.x) * 2); // largeur de la partie visible (à droite de la colonne)
+          const k = 2 ** (m.getZoom() - m.__home.zoom) / 1.1; // 1 = vue de départ (110 %)
+          const W = m.getCanvas().clientWidth, H = m.getCanvas().clientHeight;
+          const vl = window.innerWidth >= 900 ? Math.min(W * 0.5, 480) : 0; // colonne de navigation
+          const cx = (vl + W) / 2, vw = W - vl, cy = H / 2;
           const t = (performance.now() - t0) / 1000;
-          const out = 1 + Math.max(0, k - 1) * 0.9; // en zoomant, chaque nuage file vers son coin
+          const out = 1 + Math.max(0, k - 1) * 1.6; // en zoomant : chacun file vers son coin
           clouds.forEach((cl, i) => {
-            const drift = (((cl.v * t + 0.05) % 0.1) + 0.1) % 0.1 - 0.05; // très légère dérive horizontale, en boucle
-            const x = c.x + (cl.sx * 0.4 + cl.jx + drift) * vw * out;
-            const y = H / 2 + cl.sy * 0.42 * H * out;
-            const sc = cl.s * Math.pow(k, 0.9);
+            const drift = (((cl.v * t + 0.03) % 0.06) + 0.06) % 0.06 - 0.03; // très légère dérive horizontale
+            const x = cx + (cl.sx * 0.4 + cl.jx + drift) * vw * out;
+            const y = cy + cl.sy * 0.4 * H * out;
+            const sc = cl.s * (k < 1 ? k : Math.pow(k, 0.9)); // en dézoomant : plus petits, sur place
             els[i].style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px) scale(${sc.toFixed(3)})`;
           });
           GULLS.forEach(([lng, lat], j) => { const q = m.project([lng, lat]); els[N + j].style.transform = `translate(${q.x}px, ${q.y}px)`; });
           // en dézoomant ils s'effacent (transparents vers 70 %), au fort zoom aussi
-          o.style.opacity = k < 1 ? Math.max(0, (k - 0.7) / 0.3) : k > 2.5 ? Math.max(0, 1 - (k - 2.5) / 2) : 1;
+          o.style.opacity = k < 1 ? Math.max(0, (k - 0.64) / 0.36) : Math.max(0, 1 - (k - 1) / 0.6); // 0 vers 70 % ; s'effacent entre 110 et ~180 %
         };
         const loop = () => { if (o.style.display !== 'none') place(); m.__cloudRaf = requestAnimationFrame(loop); };
         loop();
@@ -712,7 +719,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       }
       if (m.getLayer('finistere-vert')) m.setLayoutProperty('finistere-vert', 'visibility', bd ? 'visible' : 'none');
       m.__clouds.style.display = bd ? '' : 'none';
-      ['cote-bd', 'water_waves_bd', 'terre-bd', 'terre-bd-rive'].forEach((id) => { if (m.getLayer(id)) m.setLayoutProperty(id, 'visibility', bd ? 'visible' : 'none'); });
+      ['cote-bd', 'water_waves_bd', 'terre-bd', 'terre-bd-rive', 'rive-29'].forEach((id) => { if (m.getLayer(id)) m.setLayoutProperty(id, 'visibility', bd ? 'visible' : 'none'); });
       // Carte très épurée : on masque les détails (bâtiments, petites routes, voies ferrées, limites communales)
       const CLEAN = m.getStyle().layers.filter((l) => /^(park|building|road_(minor|service|path|major_rail|transit_rail|link)|bridge_(street|service|path|major_rail|transit_rail|link)|boundary_3|highway-name-minor|landuse_residential)/.test(l.id)).map((l) => l.id);
       CLEAN.forEach((id) => { if (!m.__vis) m.__vis = {}; if (!(id in m.__vis)) m.__vis[id] = m.getLayoutProperty(id, 'visibility') || 'visible'; m.setLayoutProperty(id, 'visibility', bd ? 'none' : m.__vis[id]); });
