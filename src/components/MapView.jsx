@@ -302,6 +302,18 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       if (m.getLayer('territoire-voile')) m.setPaintProperty('territoire-voile', 'fill-opacity', 0.5);
       if (pad) m.fitBounds(b, { padding: pad, maxZoom: 11, duration: 900, essential: true });
     },
+    // Survol d'un type de spot (popup de progression) : voile sombre, seuls les repères de ce type restent visibles
+    focusType(tagId) {
+      const m = map.current;
+      if (!m) return;
+      const box = m.getContainer();
+      box.classList.toggle('is-focus', !!tagId);
+      Object.entries(markers.current).forEach(([id, mk]) => {
+        const p = places.find((x) => x.id === id);
+        mk.getElement().classList.toggle('is-focus-hit', !!tagId && !!p?.tags?.includes(tagId));
+      });
+      if (m.getLayer('territoire-voile')) m.setPaintProperty('territoire-voile', 'fill-opacity', tagId ? 0.5 : 0);
+    },
     // Vue par défaut (100 %) : utilisée quand la popup de progression s'ouvre
     goHome() {
       const m = map.current;
@@ -477,7 +489,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       const EMPTY = { type: 'FeatureCollection', features: [] };
       m.addSource('territoires', { type: 'geojson', data: EMPTY, tolerance: 0.2 });
       // Voile sombre sur toute la carte quand un territoire est mis en avant (il ressort mieux)
-      m.addLayer({ id: 'territoire-voile', type: 'fill', source: 'voile', paint: { 'fill-color': '#0b0d12', 'fill-opacity': 0, 'fill-opacity-transition': { duration: 450 } } });
+      m.addLayer({ id: 'territoire-voile', type: 'fill', source: 'voile', paint: { 'fill-color': '#0b0d12', 'fill-opacity': 0, 'fill-opacity-transition': { duration: 700, delay: 0 } } });
       m.addLayer({ id: 'territoire-fill', type: 'fill', source: 'territoires', filter: ['==', ['get', 'id'], ''],
         paint: { 'fill-color': '#0173BC', 'fill-opacity': 0, 'fill-opacity-transition': { duration: 450 } } });
       m.addLayer({ id: 'territoire-line', type: 'line', source: 'territoires', filter: ['==', ['get', 'id'], ''],

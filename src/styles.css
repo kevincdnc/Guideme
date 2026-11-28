@@ -2906,3 +2906,19 @@ svg.type-icon { fill: none !important; flex: 0 0 auto; }
 .gm-cloud::after { content: ''; position: absolute; left: 20px; top: 70px; width: 110px; height: 26px; border-radius: 50%; background: rgba(20,70,100,.18); filter: blur(10px); }
 .gm-gull { position: absolute; left: -9px; top: -4px; width: 18px; height: 8px; overflow: visible; }
 .gm-gull path { fill: none; stroke: rgba(255,255,255,.85); stroke-width: 1.8; stroke-linecap: round; }
+
+/* Survol d'un type de spot : seuls les repères de ce type restent au-dessus du voile */
+.map .gm-marker { transition: opacity .6s cubic-bezier(.25,.1,.25,1), filter .6s cubic-bezier(.25,.1,.25,1); }
+.map.is-focus .gm-marker:not(.is-focus-hit) { opacity: .08 !important; filter: grayscale(1) brightness(.6); pointer-events: none; }
+.map.is-focus .gm-marker.is-focus-hit { z-index: 4; }
+.progress-cats li { cursor: default; border-radius: 6px; transition: background .2s; }
+.progress-cats li:hover { background: rgba(255,255,255,.06); }
+
+/* Menu du compte : même avatar que le bouton, titres moins gras, compteurs comme les filtres, plus d'air */
+.profile-menu .profile-avatar, .profile-menu .profile-avatar:has(.avatar-ph) { background: #2a2a2a; border: 1px solid rgba(255,255,255,.12); }
+.profile-menu .profile-avatar .avatar-ph { color: #737373; }
+.profile-menu { padding: 16px !important; }
+.profile-menu .profile-title { font-weight: 600 !important; margin: 20px 0 12px !important; }
+.profile-menu .profile-title em { margin-left: auto; font-style: normal; font-family: var(--font); font-size: 12px; font-weight: 700; color: rgba(255,255,255,.72); background: rgba(255,255,255,.1); padding: 4px 7px; border-radius: 6px; min-width: 24px; text-align: center; font-variant-numeric: tabular-nums; }
+.profile-menu ul { display: grid; gap: 4px; margin: 0 0 6px !important; }
+.profile-menu .profile-more { margin-top: 6px; }

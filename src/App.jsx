@@ -160,12 +160,12 @@ function ProgressOutline({ pct }) {
 }
 
 // Progression : part des lieux du Finistère déjà visités. Apparaît au premier lieu coché.
-function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange }) {
+function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, onFocusType }) {
   const [open, setOpen] = useState(false);
   const [terr, setTerr] = useState(null);
   const menuRef = useRef(null);
   // Fermeture de la popup : la zone du territoire disparaît de la carte
-  useEffect(() => { if (!open && terr) { setTerr(null); onTerritory?.(null); } }, [open]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { if (!open) onFocusType?.(null); if (!open && terr) { setTerr(null); onTerritory?.(null); } }, [open]); // eslint-disable-line react-hooks/exhaustive-deps
   // Ouverture : la popup se place sous la barre GuideMe (même largeur) et la carte revient à 100 %
   const [pos, setPos] = useState(null);
   useEffect(() => {
@@ -266,7 +266,7 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange })
               const n = all.filter((p) => visited.includes(p.id)).length;
               const c = Math.round((n / all.length) * 100);
               return (
-                <li key={t.id}>
+                <li key={t.id} onMouseEnter={() => onFocusType?.(t.id)} onMouseLeave={() => onFocusType?.(null)}>
                   <span className="progress-cat-label"><TypeIcon name={t.type} size={18} /> {t.label}</span>
                   <span className="progress-bar progress-bar--sm"><span style={{ width: `${c}%` }} /></span>
                   <b>{c} %</b>
@@ -808,7 +808,7 @@ export default function App() {
 
       {desktop && (
         <aside className="sidebar">
-          <header className="brand-bar"><Brand /><ProgressFlag visited={visited} onPick={select} onAccount={() => setAccount(true)} onTerritory={showTerritory} onOpenChange={() => mapRef.current?.goHome()} /><ProfileMenu onOpen={open} onAccount={() => setAccount(true)} /></header>
+          <header className="brand-bar"><Brand /><ProgressFlag visited={visited} onPick={select} onAccount={() => setAccount(true)} onTerritory={showTerritory} onOpenChange={() => mapRef.current?.goHome()} onFocusType={(id) => mapRef.current?.focusType(id)} /><ProfileMenu onOpen={open} onAccount={() => setAccount(true)} /></header>
           <div className="sidebar-intro">
             <h1>Connais-tu vraiment le Finistère ?</h1>
             <div className="sidebar-subrow">
