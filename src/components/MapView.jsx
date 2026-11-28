@@ -427,6 +427,8 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     });
     m.touchZoomRotate.disableRotation();
     if (box.current) box.current.__map = m; // accès pour les captures et réglages de carte
+    // Fondu blanc le long de la colonne de navigation (sous les repères : inséré juste après le canevas)
+    { const g = document.createElement('div'); g.className = 'map-side-fade'; m.getCanvasContainer().insertBefore(g, m.getCanvas().nextSibling); }
     if (box.current && !box.current.querySelector('.map-veil')) { const v = document.createElement('div'); v.className = 'map-veil'; v.innerHTML = '<span></span>'; box.current.appendChild(v); }
     m.addControl(new maplibregl.AttributionControl({ compact: true }), 'bottom-right');
     // Crédits de la carte : toujours repliés au départ (bouton « i » discret)

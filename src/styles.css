@@ -2913,7 +2913,7 @@ svg.type-icon { fill: none !important; flex: 0 0 auto; }
 .progress-cats li .progress-bar--sm { transition: background-color .2s, filter .2s; }
 .progress-cats li:hover .progress-bar--sm { background-color: rgba(255,255,255,.28); filter: brightness(1.35); }
 .progress-cats li:hover .progress-cat-label { color: #fff; }
-.progress-cats li:hover .progress-cat-label svg.type-icon { color: #cfcfcf; }
+.progress-cats li:hover .progress-cat-label svg.type-icon { color: #fff; }
 
 /* Menu du compte : même avatar que le bouton, titres moins gras, compteurs comme les filtres, plus d'air */
 .profile-menu .profile-avatar, .profile-menu .profile-avatar:has(.avatar-ph) { background: #2a2a2a; border: 1px solid rgba(255,255,255,.12); }
@@ -2944,3 +2944,7 @@ svg.type-icon { fill: none !important; flex: 0 0 auto; }
 
 /* Pas de transition sur la taille des repères liée au zoom : sinon ils « rattrapent » la carte après le zoom */
 .map .gm-marker .gm-dot, .map .gm-marker .gm-pin, .map .gm-marker .gm-tile, .map .gm-marker .gm-ink { transition: none !important; }
+
+/* Fondu blanc à gauche de la carte, le long de la colonne (ordinateur) */
+.map-side-fade { display: none; }
+@media (min-width: 900px) { .map-side-fade { display: block; position: absolute; top: 0; bottom: 0; left: 480px; width: 280px; pointer-events: none; background: linear-gradient(90deg, rgba(255,255,255,.55), rgba(255,255,255,0)); } }
