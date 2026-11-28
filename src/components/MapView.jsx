@@ -661,8 +661,9 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         const rnd = () => Math.random();
         // décalage par rapport au centre du Finistère, en fraction de la taille de la carte
         const clouds = Array.from({ length: N }, (_, i) => {
-          const ang = (i / N) * Math.PI * 2 + rnd() * 0.6, r = 0.16 + rnd() * 0.24;
-          return { dx: Math.cos(ang) * r, dy: Math.sin(ang) * r * 0.85, s: 0.85 + rnd() * 0.5, v: (0.004 + rnd() * 0.004) * (rnd() < 0.5 ? -1 : 1) };
+          // moitié en haut, moitié en bas, réparties sur la largeur (au chargement : un peu au-dessus et en dessous de la carte)
+          const top = i % 2 === 0, col = Math.floor(i / 2);
+          return { dx: -0.42 + (col / (N / 2 - 1)) * 0.84 + (rnd() - 0.5) * 0.12, dy: top ? -0.36 - rnd() * 0.1 : 0.34 + rnd() * 0.1, s: 1 + rnd() * 0.45, v: (0.0012 + rnd() * 0.0012) * (rnd() < 0.5 ? -1 : 1) };
         });
         const GULLS = [[-5.05, 48.2], [-4.95, 48.24], [-4.3, 47.72]];
         // chaque nuage : silhouette « cumulus » arrondie (bosses de tailles aléatoires sur une base plate et douce)
@@ -675,8 +676,12 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
             const w = xs[j] - xs[j - 1], h = 30 + rnd() * 34 + (j === 1 || j === xs.length - 1 ? 0 : 14);
             d += ` C${(xs[j - 1] - w * 0.15).toFixed(0)} ${(ys[j - 1] - h).toFixed(0)} ${(xs[j] + w * 0.15).toFixed(0)} ${(ys[j] - h).toFixed(0)} ${xs[j].toFixed(0)} ${ys[j].toFixed(0)}`;
           }
-          d += ` C${x1 + 22} ${ys[ys.length - 1] + 4} ${x1 + 26} ${base} ${x1} ${base} Q160 ${base + 10} ${x0} ${base}Z`;
-          return `<svg class="gm-cloud" viewBox="0 0 320 160" width="320" height="160"><defs><filter id="cf${i}" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur stdDeviation="3"/></filter></defs><g filter="url(#cf${i})"><path d="${d}" transform="translate(8 18)" fill="rgba(20,70,110,.14)"/><path d="${d}" fill="#fff"/><path d="${d}" fill="none" stroke="rgba(200,225,245,.9)" stroke-width="6" transform="translate(0 4)" clip-path="none" opacity=".5"/></g></svg>`;
+          d += ` C${x1 + 22} ${ys[ys.length - 1] + 4} ${x1 + 26} ${base} ${x1} ${base}`;
+          // dessous ondulé : petites bosses arrondies de droite à gauche
+          const m2 = 3 + Math.floor(rnd() * 3); let px = x1;
+          for (let j = 1; j <= m2; j++) { const nx = x1 - ((x1 - x0) * j) / m2, dip = 8 + rnd() * 10; d += ` C${(px - 6).toFixed(0)} ${(base + dip).toFixed(0)} ${(nx + 6).toFixed(0)} ${(base + dip).toFixed(0)} ${nx.toFixed(0)} ${base}`; px = nx; }
+          d += 'Z';
+          return `<svg class="gm-cloud" viewBox="0 0 320 160" width="320" height="160"><defs><filter id="cf${i}" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur stdDeviation="6"/></filter></defs><g filter="url(#cf${i})"><path d="${d}" transform="translate(8 18)" fill="rgba(20,70,110,.14)"/><path d="${d}" fill="#fff"/><path d="${d}" fill="none" stroke="rgba(200,225,245,.9)" stroke-width="6" transform="translate(0 4)" clip-path="none" opacity=".5"/></g></svg>`;
         };
         o.innerHTML = clouds.map((_, i) => cloudSvg(i)).join('') + GULLS.map(() => '<svg class="gm-gull" viewBox="0 0 22 10"><path d="M1 8 Q6 1 11 7 Q16 1 21 8"/></svg>').join('');
         host.appendChild(o); // devant la carte et les repères (on traverse les nuages en zoomant)
@@ -685,7 +690,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         const place = () => {
           const k = 2 ** (m.getZoom() - m.__home.zoom); // 1 = vue 100 %
           const c = m.project(m.__home.center), W = m.getCanvas().clientWidth, H = m.getCanvas().clientHeight;
-          const spread = 1 + Math.max(0, k - 1.1) * 1.6; // au-delà de 110 % : les nuages s'écartent
+          const spread = 1; // au-delà de 110 % : les nuages s'écartent
           const t = (performance.now() - t0) / 1000;
           // À partir de 110 % aucun nuage ne recouvre les terres du Finistère (mer et reste de la Bretagne : oui).
           // Le décalage nécessaire est recalculé au plus 4 fois par seconde (test sur la forme réelle du département).
@@ -694,17 +699,17 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
           if (fresh) o.__pt = now;
           clouds.forEach((cl, i) => {
             const dx = (((cl.dx + cl.v * t + 0.9) % 1.8) + 1.8) % 1.8 - 0.9; // dérive lente, en boucle
-            let x = c.x + dx * W * spread, y = c.y + cl.dy * H * spread;
+            let x = c.x + dx * W * spread; const y = H / 2 + cl.dy * H; // hauteur fixe à l'écran
             const sc = cl.s * Math.pow(Math.max(k, 0.7) / 0.7, 0.9);
             if (f > 0) {
-              const len = Math.hypot(dx, cl.dy) || 1, ux = dx / len, uy = cl.dy / len;
+              const ux = dx < 0 ? -1 : 1; // on écarte les nuages sur l'axe horizontal uniquement
               if (fresh || cl.push == null) {
                 const hw = 140 * sc, hh = 50 * sc;
                 const hits = (px, py) => { for (let a = -1; a <= 1; a += 0.5) for (let bb = -1; bb <= 1; bb += 1) { const q = m.unproject([px + a * hw, py + bb * hh]); if (inZone(q.lng, q.lat)) return true; } return false; };
-                let push = 0; while (push < 3000 && hits(x + ux * push, y + uy * push)) push += 40;
+                let push = 0; while (push < 3000 && hits(x + ux * push, y)) push += 40;
                 cl.push = push;
               }
-              x += ux * cl.push * f; y += uy * cl.push * f;
+              x += ux * cl.push * f;
             } else cl.push = null;
             els[i].style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px) scale(${sc.toFixed(3)})`;
           });
