@@ -19,10 +19,9 @@ function lighten(hex, k) {
 function apply(map, target, hex) {
   if (!map || !HEX.test(hex)) return;
   try {
-    if (map.getContainer().classList.contains('m-bd')) return; // le thème BD a ses propres couleurs (mer et terre)
     if (target === 'mer') {
       map.setPaintProperty('water', 'fill-color', hex);
-      if (map.getLayer('water_shallow')) map.setPaintProperty('water_shallow', 'line-color', lighten(hex, 0.45));
+      if (map.getLayer('water_shallow') && !map.getContainer().classList.contains('m-bd')) map.setPaintProperty('water_shallow', 'line-color', lighten(hex, 0.45));
       map.getContainer().style.background = hex;
     } else {
       map.setPaintProperty('background', 'background-color', hex);
@@ -30,7 +29,14 @@ function apply(map, target, hex) {
   } catch (e) { /* style pas encore chargé */ }
 }
 
-export default function ColorTuner({ open = true }) {
+// Thème BD : ses propres couleurs par défaut, réglables à part
+const TARGETS_BD = { mer: { label: 'Mer', def: '#a6d3f5' }, terre: { label: 'Terre', def: '#cfe6a2' } };
+export default function ColorTuner({ open = true, mode = '' }) {
+  const bdMode = mode === 'bd';
+  return <Tuner key={bdMode ? 'bd' : 'std'} open={open} T={bdMode ? TARGETS_BD : TARGETS} store={bdMode ? `${KEY}-bd` : KEY} />;
+}
+function Tuner({ open, T, store }) {
+  const TARGETS = T; const KEY = store;
   const [target, setTarget] = useState('mer');
   const [colors, setColors] = useState(() => {
     try { const saved = JSON.parse(localStorage.getItem(KEY) || '{}'); if (saved.mer === '#7fb9f0') delete saved.mer; /* ancienne mer par défaut */ return { mer: TARGETS.mer.def, terre: TARGETS.terre.def, ...saved }; } catch (e) { return { mer: TARGETS.mer.def, terre: TARGETS.terre.def }; }

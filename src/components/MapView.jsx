@@ -70,29 +70,24 @@ const drawWaves = (ctx, n) => {
 };
 // Thème BD : petites vagues serrées et bien visibles en vue d'ensemble
 const drawWavesBD = (ctx) => {
-  ctx.strokeStyle = 'rgba(255,255,255,0.9)';
-  ctx.lineWidth = 1.4;
+  ctx.strokeStyle = 'rgba(255,255,255,0.55)';
+  ctx.lineWidth = 1.3;
   ctx.lineCap = 'round';
-  const wave = (x, y) => { ctx.beginPath(); ctx.moveTo(x, y); ctx.quadraticCurveTo(x + 2.5, y - 2.6, x + 5, y); ctx.quadraticCurveTo(x + 7.5, y + 2.6, x + 10, y); ctx.stroke(); };
-  wave(5, 10); wave(25, 30);
+  const wave = (x, y) => { ctx.beginPath(); ctx.moveTo(x, y); ctx.quadraticCurveTo(x + 3, y - 3, x + 6, y); ctx.quadraticCurveTo(x + 9, y + 3, x + 12, y); ctx.stroke(); };
+  wave(10, 16); wave(52, 58);
 };
 // Thème BD : réglages de la carte (mer bleu drapeau, côtes encrées, couleurs franches)
 const COTE_SIDE = 1; // côté de la bande de côte (1 ou -1 selon le sens des contours)
 const BD_PAINT = [
-  // Mer : claire au large, bleu soutenu le long des côtes (bande floutée décalée côté mer)
-  ['water', 'fill-color', '#a6d3f5'],
-  ['water_shallow', 'line-color', '#4c9ce6'], ['water_shallow', 'line-blur', 2], ['water_shallow', 'line-width', ['interpolate', ['linear'], ['zoom'], 6, 3, 10, 6, 14, 10]],
-  ['water_outline', 'line-color', '#1d2433'], ['water_outline', 'line-width', ['interpolate', ['linear'], ['zoom'], 6, 1.1, 10, 2, 14, 3]],
+  // couleurs de la mer et de la terre : réglage « Mer / Terre » (valeurs par défaut propres au thème BD)
+  ['water_shallow', 'line-opacity', 0],
+  ['water_waves', 'fill-opacity', 0],
   // Terre plus verte, façon carte illustrée
-  ['background', 'background-color', '#CFE6A2'],
   ['landuse_residential', 'fill-color', '#EAD9A8'],
   ['landcover_wood', 'fill-color', '#74BC5A'], ['landcover_grass', 'fill-color', '#B5DC86'], ['park', 'fill-color', '#74BC5A'],
   ['landcover_wood', 'fill-opacity', 1], ['landcover_grass', 'fill-opacity', 0.9],
   ['landcover_sand', 'fill-color', '#FFD873'],
   ['voile', 'fill-opacity', 0],
-  ['hors-finistere', 'fill-color', '#1d2433'], ['hors-finistere', 'fill-opacity', 0.22],
-  ['finistere-limite', 'line-color', '#FFB900'], ['finistere-limite', 'line-width', ['interpolate', ['linear'], ['zoom'], 7, 2.5, 12, 4]],
-  ['finistere-halo', 'line-color', '#1d2433'],
 ];
 const drawTrees = (ctx) => {
   const tree = (x, y, s) => {
@@ -297,7 +292,15 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         const center = m.unproject([c.clientWidth / 2, c.clientHeight / 2]);
         m.jumpTo({ center, padding: { top: 0, right: 0, bottom: 0, left: 0 } });
       }
-      m.fitBounds(b, { padding: pad, maxZoom: 11, duration: 900, essential: true });
+      if (m.getLayer('territoire-voile')) m.setPaintProperty('territoire-voile', 'fill-opacity', 0.5);
+      if (pad) m.fitBounds(b, { padding: pad, maxZoom: 11, duration: 900, essential: true });
+    },
+    // Vue par défaut (100 %) : utilisée quand la popup de progression s'ouvre
+    goHome() {
+      const m = map.current;
+      if (!m?.__home) return;
+      m.stop();
+      m.easeTo({ center: m.__home.center, zoom: m.__home.zoom, padding: { top: 0, right: 0, bottom: 0, left: 0 }, duration: 700 });
     },
     clearTerritory() {
       const m = map.current;
@@ -305,6 +308,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       m.setPaintProperty('territoire-fill', 'fill-opacity', 0);
       m.setPaintProperty('territoire-line', 'line-opacity', 0);
       m.setPaintProperty('territoire-embleme', 'icon-opacity', 0);
+      if (m.getLayer('territoire-voile')) m.setPaintProperty('territoire-voile', 'fill-opacity', 0);
       if (m.getLayer('water_outline')) m.setPaintProperty('water_outline', 'line-opacity', 1);
     },
     zoomBy(d) {
@@ -448,6 +452,8 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       // Territoire mis en avant depuis la popup de progression (caché par défaut)
       const EMPTY = { type: 'FeatureCollection', features: [] };
       m.addSource('territoires', { type: 'geojson', data: EMPTY, tolerance: 0.2 });
+      // Voile sombre sur toute la carte quand un territoire est mis en avant (il ressort mieux)
+      m.addLayer({ id: 'territoire-voile', type: 'fill', source: 'voile', paint: { 'fill-color': '#0b0d12', 'fill-opacity': 0, 'fill-opacity-transition': { duration: 450 } } }, firstLabel);
       m.addLayer({ id: 'territoire-fill', type: 'fill', source: 'territoires', filter: ['==', ['get', 'id'], ''],
         paint: { 'fill-color': '#0173BC', 'fill-opacity': 0, 'fill-opacity-transition': { duration: 450 } } }, firstLabel);
       m.addLayer({ id: 'territoire-line', type: 'line', source: 'territoires', filter: ['==', ['get', 'id'], ''],
@@ -575,22 +581,23 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       if (!m.__bdOrig) m.__bdOrig = BD_PAINT.map(([id, k]) => [id, k, m.getLayer(id) ? m.getPaintProperty(id, k) : undefined]);
       (bd ? BD_PAINT : m.__bdOrig).forEach(([id, k, v]) => { if (m.getLayer(id)) try { m.setPaintProperty(id, k, v === undefined ? null : v); } catch (e) { /* propriété absente */ } });
       if (!m.getLayer('water_waves_bd')) {
-        if (!m.hasImage('gm-waves-bd')) m.addImage('gm-waves-bd', patternImage(drawWavesBD, 40), { pixelRatio: 2 });
+        if (!m.hasImage('gm-waves-bd')) m.addImage('gm-waves-bd', patternImage(drawWavesBD, 84), { pixelRatio: 2 });
         const h = m.__home.zoom;
         m.addLayer({ id: 'water_waves_bd', type: 'fill', source: 'openmaptiles', 'source-layer': 'water',
-          paint: { 'fill-pattern': 'gm-waves-bd', 'fill-opacity': ['interpolate', ['linear'], ['zoom'], h + 0.1, 0.85, h + 0.7, 0] } }, 'water_shallow');
+          paint: { 'fill-pattern': 'gm-waves-bd', 'fill-opacity': 1 } }, 'water_shallow');
       }
       m.setLayoutProperty('water_waves_bd', 'visibility', bd ? 'visible' : 'none');
       // Dégradé de la mer : bande bleue floutée le long du trait de côte (tracé IGN, côté mer)
       if (bd && !m.getSource('cote-bd')) {
-        m.addSource('cote-bd', { type: 'geojson', data: `${import.meta.env.BASE_URL}territoires/cote.json`, tolerance: 0.5 });
-        const W = ['interpolate', ['exponential', 1.5], ['zoom'], 6, 12, 9, 30, 12, 80, 15, 200];
-        const mul = (k) => ['interpolate', ['exponential', 1.5], ['zoom'], 6, 12 * k, 9, 30 * k, 12, 80 * k, 15, 200 * k];
-        m.addLayer({ id: 'cote-bd', type: 'line', source: 'cote-bd', layout: { 'line-join': 'round' },
-          paint: { 'line-color': '#4c9ce6', 'line-width': W, 'line-offset': mul(COTE_SIDE * 0.55), 'line-blur': mul(0.7), 'line-opacity': 0.75 } }, 'water_shallow');
+        m.addSource('cote-bd', { type: 'geojson', data: `${import.meta.env.BASE_URL}territoires/cote.json`, tolerance: 0.3 });
+        const z = (k) => ['interpolate', ['exponential', 1.5], ['zoom'], 6, 14 * k, 9, 36 * k, 12, 96 * k, 15, 240 * k];
+        [['cote-bd-3', '#5aa6ea', 1, 0.5, 0.9, 0.35], ['cote-bd-2', '#4c9ce6', 0.55, 0.3, 0.5, 0.55], ['cote-bd-1', '#3f8fdf', 0.22, 0.12, 0.2, 0.8]].forEach(([id, c, w, off, blur, op]) => {
+          m.addLayer({ id, type: 'line', source: 'cote-bd', layout: { 'line-join': 'round', 'line-cap': 'round' },
+            paint: { 'line-color': c, 'line-width': z(w), 'line-offset': z(COTE_SIDE * off), 'line-blur': z(blur), 'line-opacity': op } }, 'water_shallow');
+        });
       }
-      if (m.getLayer('cote-bd')) m.setLayoutProperty('cote-bd', 'visibility', bd ? 'visible' : 'none');
-      m.getContainer().style.background = bd ? '#a6d3f5' : '';
+      ['cote-bd-1', 'cote-bd-2', 'cote-bd-3'].forEach((id) => { if (m.getLayer(id)) m.setLayoutProperty(id, 'visibility', bd ? 'visible' : 'none'); });
+      
       return true;
     };
     // La carte peut ne pas être prête au premier rendu : on réessaie jusqu'à ce qu'elle le soit

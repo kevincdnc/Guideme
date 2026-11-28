@@ -160,12 +160,20 @@ function ProgressOutline({ pct }) {
 }
 
 // Progression : part des lieux du Finistère déjà visités. Apparaît au premier lieu coché.
-function ProgressFlag({ visited, onPick, onAccount, onTerritory }) {
+function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange }) {
   const [open, setOpen] = useState(false);
   const [terr, setTerr] = useState(null);
   const menuRef = useRef(null);
   // Fermeture de la popup : la zone du territoire disparaît de la carte
   useEffect(() => { if (!open && terr) { setTerr(null); onTerritory?.(null); } }, [open]); // eslint-disable-line react-hooks/exhaustive-deps
+  // Ouverture : la popup se place sous la barre GuideMe (même largeur) et la carte revient à 100 %
+  const [pos, setPos] = useState(null);
+  useEffect(() => {
+    if (!open) return;
+    onOpenChange?.(true);
+    const bar = menuRef.current?.closest('.brand-bar');
+    if (bar && window.innerWidth >= 900) { const r = bar.getBoundingClientRect(); setPos({ '--pm-top': `${r.bottom + 8}px`, '--pm-left': `${r.left}px`, '--pm-w': `${r.width}px`, '--pm-h': `${window.innerHeight - r.bottom - 20}px` }); }
+  }, [open]); // eslint-disable-line react-hooks/exhaustive-deps
   // Clic sur un grand pays : sa zone et ses pays s'affichent ; clic sur un pays : sa zone.
   // Re-cliquer sur un pays revient à son grand pays ; re-cliquer sur un grand pays referme tout.
   const pickTerritory = (r) => {
@@ -208,7 +216,7 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory }) {
         <span className="progress-pct">{pct}<small>%</small></span>
       </button>
       {open && (
-        <div ref={menuRef} className={`progress-menu ${showAll ? 'is-wide' : ''}`}>
+        <div ref={menuRef} className={`progress-menu ${showAll ? 'is-wide' : ''} ${pos ? 'is-docked' : ''}`} style={pos || undefined}>
           <div className="progress-head">
             <img className="progress-head-flag" src={`${import.meta.env.BASE_URL}territoires/finistere.svg`} alt="Drapeau du Finistère" />
             <strong>Ta conquête du bout du monde</strong>
@@ -309,12 +317,12 @@ const norm = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCa
 const searchText = (p) => norm([p.title, p.shortTitle, p.commune, p.category, ...(p.tags || []).map((id) => TAG_BY_ID[id]?.label)].join(' '));
 
 // Réglages de la carte (TEMPORAIRE) : couleurs de la mer et de la terre
-function MapSettings() {
+function MapSettings({ mode }) {
   const [open, setOpen] = useState(false);
   return (
     <div className="map-settings">
       <button className={`tool-btn ${open ? 'is-open' : ''}`} onClick={() => setOpen((o) => !o)} aria-label="Réglages de la carte" aria-expanded={open}><Icon name="gear" size={21} /></button>
-      <ColorTuner open={open} />
+      <ColorTuner open={open} mode={mode} />
     </div>
   );
 }
@@ -694,15 +702,10 @@ export default function App() {
   }, [desktop]);
   // Territoire choisi dans la popup de progression : zone colorée sur la carte, cadrée dans la partie
   // de l'écran que la popup ne cache pas (à sa droite sur ordinateur, en dessous sinon)
-  const showTerritory = (r, box) => {
+  const showTerritory = (r) => {
     if (!r) { mapRef.current?.clearTerritory(); return; }
-    const W = window.innerWidth, H = window.innerHeight, m = 40;
-    let pad = { top: m, bottom: m, left: m, right: m };
-    if (box) {
-      if (W - box.right >= 320) pad = { ...pad, left: box.right + m };
-      else if (H - box.bottom >= 240) pad = { ...pad, top: box.bottom + 24 };
-    }
-    mapRef.current?.showTerritory(r.id, r.color, pad);
+    // sur ordinateur la carte ne bouge pas (vue 100 %) ; sur mobile on cadre le territoire
+    mapRef.current?.showTerritory(r.id, r.color, desktop ? null : { top: 260, bottom: 40, left: 30, right: 30 });
   };
   const padding = useMemo(
     () => (desktop ? { top: 60, bottom: 60, left: SIDEBAR_W + 40, right: 60 } : { top: 90, bottom: place ? 40 : 200, left: 28, right: 28 }),
@@ -783,7 +786,7 @@ export default function App() {
       {desktop && <ZoomChip zoom={zoomInfo} left={SIDEBAR_W + 12} markerSize={markerSize} onMarkerSize={setMarkerSize} />}
       <div className="map-tools">
         <div className="tool-group">
-          <MapSettings />
+          <MapSettings mode={markerSize} />
           <button className="tool-btn tool-btn--locate" onClick={() => mapRef.current?.locate()} aria-label="Me localiser"><Icon name="navigate" size={16} /><i className="tool-dot" aria-hidden="true" /></button>
         </div>
         <button className="compass" onClick={(e) => {
@@ -805,7 +808,7 @@ export default function App() {
 
       {desktop && (
         <aside className="sidebar">
-          <header className="brand-bar"><Brand /><ProgressFlag visited={visited} onPick={select} onAccount={() => setAccount(true)} onTerritory={showTerritory} /><ProfileMenu onOpen={open} onAccount={() => setAccount(true)} /></header>
+          <header className="brand-bar"><Brand /><ProgressFlag visited={visited} onPick={select} onAccount={() => setAccount(true)} onTerritory={showTerritory} onOpenChange={() => mapRef.current?.goHome()} /><ProfileMenu onOpen={open} onAccount={() => setAccount(true)} /></header>
           <div className="sidebar-intro">
             <h1>Connais-tu vraiment le Finistère ?</h1>
             <div className="sidebar-subrow">
