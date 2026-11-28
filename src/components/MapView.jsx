@@ -623,7 +623,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       // noms de lieux (villes, villages) : 36 % plus petits ; mers et rivières : 20 %
       const small = (v, k) => (typeof v === 'number' ? v * k : Array.isArray(v) && v[0] === 'interpolate' ? v.map((x, i) => (i > 3 && i % 2 === 1 && typeof x === 'number' ? +(x * k).toFixed(2) : x)) : v);
       Object.entries(m.__fonts).forEach(([id, [f, size]]) => {
-        try { m.setLayoutProperty(id, 'text-font', markerSize === 'bd' ? ['Mochiy Pop One Regular'] : f); if (size !== undefined) m.setLayoutProperty(id, 'text-size', markerSize === 'bd' ? small(size, /^label_/.test(id) ? 0.45 : 0.56) : size); } catch (e) { /* calque absent */ }
+        try { m.setLayoutProperty(id, 'text-font', markerSize === 'bd' ? ['Mochiy Pop One Regular'] : f); if (size !== undefined) m.setLayoutProperty(id, 'text-size', markerSize === 'bd' ? small(size, /^label_/.test(id) ? 0.36 : 0.56) : size); } catch (e) { /* calque absent */ }
       });
       return true;
     };
