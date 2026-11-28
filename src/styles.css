@@ -3038,3 +3038,52 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .v2-id-facts { margin: 0; display: grid; gap: 6px; font-size: 13px; }
 .v2-id-facts div { display: flex; justify-content: space-between; gap: 10px; border-top: 1px solid var(--line); padding-top: 6px; }
 .v2-id-facts dt { color: var(--ink-3); } .v2-id-facts dd { margin: 0; font-weight: 600; text-align: right; }
+
+/* Fiche v2 — records colorés en haut (3 max) */
+.v2-records { list-style: none; margin: 16px 0 0; padding: 0; display: grid; gap: 10px; }
+.v2-records--a { grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); }
+.v2-record { position: relative; display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; border-radius: 12px; color: #2b1d00; overflow: hidden; }
+.v2-record::after { content: ''; position: absolute; right: -18px; top: -18px; width: 90px; height: 90px; border-radius: 50%; background: rgba(255,255,255,.28); }
+.v2-record--gold { background: linear-gradient(135deg, #FFD54A, #FFB900); }
+.v2-record--silver { background: linear-gradient(135deg, #e9eef5, #c7d0dc); color: #1f2937; }
+.v2-record--bronze { background: linear-gradient(135deg, #f6c49b, #e08a4f); color: #3b1a05; }
+.v2-record-ico { position: relative; z-index: 1; flex: none; width: 40px; height: 40px; border-radius: 10px; display: grid; place-items: center; background: #111; color: #FFB900; box-shadow: 0 3px 0 rgba(0,0,0,.18); }
+.v2-record--silver .v2-record-ico { color: #e5e7eb; } .v2-record--bronze .v2-record-ico { color: #f6c49b; }
+.v2-record-body { position: relative; z-index: 1; display: flex; flex-direction: column; gap: 2px; line-height: 1.3; }
+.v2-record-body small { font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; opacity: .7; }
+.v2-record-body b { font-size: 15px; }
+.v2-record-body em { font-style: normal; font-size: 13px; opacity: .8; }
+.v2-records--b { grid-template-columns: 1fr; gap: 6px; margin: 14px 0 16px; }
+.v2-records--b .v2-record { padding: 8px 12px; align-items: center; border-radius: 10px; }
+.v2-records--b .v2-record-ico { width: 32px; height: 32px; border-radius: 8px; }
+.v2-records--b .v2-record-body { flex-direction: row; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+
+/* Fiche v2 — frise des dates */
+.v2-tl ol { list-style: none; margin: 0; padding: 0; }
+.v2-tl--a ol { position: relative; display: flex; gap: 0; overflow-x: auto; padding: 8px 2px 10px; scrollbar-width: thin; }
+.v2-tl--a ol::before { content: ''; position: absolute; left: 0; right: 0; top: 34px; height: 3px; border-radius: 2px; background: linear-gradient(90deg, #FFB900, #4c9ce6 60%, #16a34a); }
+.v2-tl--a li { position: relative; flex: 0 0 170px; padding: 0 14px 0 0; }
+.v2-tl--a b { display: inline-block; font-family: var(--font-title); font-size: 15px; background: #111; color: #fff; padding: 3px 9px; border-radius: 8px; }
+.v2-tl--a .v2-tl-dot { position: absolute; left: 8px; top: 29px; width: 13px; height: 13px; border-radius: 50%; background: #fff; border: 3px solid #111; }
+.v2-tl--a li > span:last-child { display: block; margin-top: 22px; font-size: 13px; line-height: 1.4; color: var(--ink-2); }
+.v2-tl--b { background: #111; color: #fff; border-radius: 14px; padding: 20px 22px !important; }
+.v2-tl--b h2 { color: #fff !important; }
+.v2-tl--b ol { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px 16px; }
+.v2-tl--b li { position: relative; padding-left: 16px; border-left: 2px solid rgba(255,185,0,.6); }
+.v2-tl--b .v2-tl-dot { position: absolute; left: -6px; top: 4px; width: 10px; height: 10px; border-radius: 50%; background: #FFB900; }
+.v2-tl--b b { display: block; font-family: var(--font-title); font-size: 18px; color: #FFB900; line-height: 1.1; }
+.v2-tl--b li > span:last-child { display: block; margin-top: 3px; font-size: 13px; line-height: 1.35; color: rgba(255,255,255,.8); }
+
+/* Fiche v2 — Le saviez-vous (plus bas, dans le fil) */
+.v2-savez { display: flex; gap: 14px; align-items: flex-start; margin: 6px 0 22px; padding: 18px 20px; border-radius: 14px; background: linear-gradient(135deg, #eaf3ff, #f6f9ff); border: 1px solid #d6e6ff; }
+.v2-savez-ico { flex: none; width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: #2563eb; color: #fff; }
+.v2-savez-k { font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: #2563eb; }
+.v2-savez h3 { margin: 4px 0 4px; font-size: 17px; }
+.v2-savez p { margin: 0; color: var(--ink-2); line-height: 1.55; }
+
+/* Fiche v2 — anecdotes */
+.v2-anec--a .v2-anec-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 10px; }
+.v2-anec--b .v2-anec-list { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 16px; }
+.v2-anec--b .v2-anec-list .v2-savez { grid-column: 1 / -1; margin: 6px 0; }
+.v2-anec--b .v2-pepite { border: 0; border-top: 2px solid #111; border-radius: 0; padding: 12px 0 6px; background: none; }
+.v2-anec-num { float: right; font-family: var(--font-title); font-weight: 800; font-size: 22px; color: #e5e5e5; line-height: 1; }
