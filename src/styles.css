@@ -2907,10 +2907,13 @@ svg.type-icon { fill: none !important; flex: 0 0 auto; }
 
 /* Survol d'un type de spot : seuls les repères de ce type restent au-dessus du voile */
 .map .gm-marker { transition: opacity .6s cubic-bezier(.25,.1,.25,1), filter .6s cubic-bezier(.25,.1,.25,1); }
-.map.is-focus .gm-marker:not(.is-focus-hit) { opacity: .08 !important; filter: grayscale(1) brightness(.6); pointer-events: none; }
+.map.is-focus .gm-marker:not(.is-focus-hit) { opacity: .22 !important; filter: grayscale(1) brightness(.7); pointer-events: none; }
 .map.is-focus .gm-marker.is-focus-hit { z-index: 4; }
-.progress-cats li { cursor: default; border-radius: 6px; transition: background .2s; }
-.progress-cats li:hover { background: rgba(255,255,255,.06); }
+.progress-cats li { cursor: default; min-height: 32px; padding: 3px 0; transition: color .2s; }
+.progress-cats li .progress-bar--sm { transition: background-color .2s, filter .2s; }
+.progress-cats li:hover .progress-bar--sm { background-color: rgba(255,255,255,.28); filter: brightness(1.35); }
+.progress-cats li:hover .progress-cat-label { color: #fff; }
+.progress-cats li:hover .progress-cat-label svg.type-icon { color: #cfcfcf; }
 
 /* Menu du compte : même avatar que le bouton, titres moins gras, compteurs comme les filtres, plus d'air */
 .profile-menu .profile-avatar, .profile-menu .profile-avatar:has(.avatar-ph) { background: #2a2a2a; border: 1px solid rgba(255,255,255,.12); }
