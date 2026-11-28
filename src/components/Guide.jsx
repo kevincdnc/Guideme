@@ -753,8 +753,8 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
           <Practical place={place} directions={directions} />
         </section>
 
-        <section className="section sources">
-          <h2>Sources & crédits</h2>
+        <details className="section sources">
+          <summary><h2>Sources & crédits <em>{place.sources.length}</em></h2><span className="sources-arrow" aria-hidden="true"><Icon name="chevron" size={16} /></span></summary>
           <p>Textes rédigés pour guideme.bzh d'après :</p>
           <ul>
             {place.sources.map((s) => (
@@ -762,7 +762,7 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
             ))}
           </ul>
           <p>Images et vidéos : Wikimedia Commons, auteurs et licences indiqués sous chaque média (touchez une image pour voir le lien).</p>
-        </section>
+        </details>
         </div>
 
         <aside className="guide-aside">
