@@ -80,7 +80,7 @@ const drawWavesBD = (ctx) => {
 const COTE_SIDE = 1; // côté de la bande de côte (1 ou -1 selon le sens des contours)
 const BD_PAINT = [
   // couleurs de la mer et de la terre : réglage « Mer / Terre » (valeurs par défaut propres au thème BD)
-  ['water_shallow', 'line-opacity', 0],
+  ['water_shallow', 'line-opacity', 0], ['water_outline', 'line-opacity', 0],
   ['water_waves', 'fill-opacity', 0],
   // Terre plus verte, façon carte illustrée
   ['landuse_residential', 'fill-color', '#EAD9A8'],
@@ -593,23 +593,31 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       const bd = markerSize === 'bd';
       if (!m.__bdOrig) m.__bdOrig = BD_PAINT.map(([id, k]) => [id, k, m.getLayer(id) ? m.getPaintProperty(id, k) : undefined]);
       (bd ? BD_PAINT : m.__bdOrig).forEach(([id, k, v]) => { if (m.getLayer(id)) try { m.setPaintProperty(id, k, v === undefined ? null : v); } catch (e) { /* propriété absente */ } });
-      if (!m.getLayer('water_waves_bd')) {
+      // Thème BD « carte jouet » : le fond est la mer, une couche « terre » (contours IGN) passe au-dessus
+      // du dégradé côtier : le bleu ne déborde jamais sur les terres.
+      if (bd && !m.getSource('terre-bd')) {
         if (!m.hasImage('gm-waves-bd')) m.addImage('gm-waves-bd', patternImage(drawWavesBD, 84), { pixelRatio: 2 });
-        const h = m.__home.zoom;
-        m.addLayer({ id: 'water_waves_bd', type: 'fill', source: 'openmaptiles', 'source-layer': 'water',
-          paint: { 'fill-pattern': 'gm-waves-bd', 'fill-opacity': 1 } }, 'water_shallow');
-      }
-      m.setLayoutProperty('water_waves_bd', 'visibility', bd ? 'visible' : 'none');
-      // Dégradé de la mer : bande bleue floutée le long du trait de côte (tracé IGN, côté mer)
-      if (bd && !m.getSource('cote-bd')) {
+        const first = m.getStyle().layers[1].id; // juste au-dessus du fond
         m.addSource('cote-bd', { type: 'geojson', data: `${import.meta.env.BASE_URL}territoires/cote.json`, tolerance: 0.3 });
-        const z = (k) => ['interpolate', ['exponential', 1.5], ['zoom'], 6, 14 * k, 9, 36 * k, 12, 96 * k, 15, 240 * k];
-        [['cote-bd-3', '#5aa6ea', 1, 0.5, 0.9, 0.35], ['cote-bd-2', '#4c9ce6', 0.55, 0.3, 0.5, 0.55], ['cote-bd-1', '#3f8fdf', 0.22, 0.12, 0.2, 0.8]].forEach(([id, c, w, off, blur, op]) => {
+        m.addSource('terre-bd', { type: 'geojson', data: `${import.meta.env.BASE_URL}territoires/terre.json`, tolerance: 0.25 });
+        const z = (k) => ['interpolate', ['exponential', 1.5], ['zoom'], 6, 14 * k, 9, 34 * k, 12, 90 * k, 15, 220 * k];
+        // bandes centrées sur la côte : la moitié côté terre est recouverte par la terre
+        [['cote-bd-3', '#5fa9ec', 2.2, 1.6, 0.35], ['cote-bd-2', '#4f9ee7', 1.2, 0.9, 0.5], ['cote-bd-1', '#4392e2', 0.5, 0.35, 0.75]].forEach(([id, c, w, blur, op]) => {
           m.addLayer({ id, type: 'line', source: 'cote-bd', layout: { 'line-join': 'round', 'line-cap': 'round' },
-            paint: { 'line-color': c, 'line-width': z(w), 'line-offset': z(COTE_SIDE * off), 'line-blur': z(blur), 'line-opacity': op } }, 'water_shallow');
+            paint: { 'line-color': c, 'line-width': z(w), 'line-blur': z(blur), 'line-opacity': op } }, first);
         });
+        m.addLayer({ id: 'water_waves_bd', type: 'fill', source: 'openmaptiles', 'source-layer': 'water', paint: { 'fill-pattern': 'gm-waves-bd' } }, first);
+        m.addLayer({ id: 'terre-bd', type: 'fill', source: 'terre-bd', paint: { 'fill-color': '#cfe6a2', 'fill-antialias': true } }, first);
+        m.addLayer({ id: 'terre-bd-rive', type: 'line', source: 'terre-bd', layout: { 'line-join': 'round' },
+          paint: { 'line-color': '#ffffff', 'line-opacity': 0.85, 'line-width': ['interpolate', ['linear'], ['zoom'], 6, 0.8, 10, 1.6, 14, 2.6] } }, first);
       }
-      ['cote-bd-1', 'cote-bd-2', 'cote-bd-3'].forEach((id) => { if (m.getLayer(id)) m.setLayoutProperty(id, 'visibility', bd ? 'visible' : 'none'); });
+      ['cote-bd-1', 'cote-bd-2', 'cote-bd-3', 'water_waves_bd', 'terre-bd', 'terre-bd-rive'].forEach((id) => { if (m.getLayer(id)) m.setLayoutProperty(id, 'visibility', bd ? 'visible' : 'none'); });
+      // Carte très épurée : on masque les détails (bâtiments, petites routes, voies ferrées, limites communales)
+      const CLEAN = m.getStyle().layers.filter((l) => /^(park|building|road_(minor|service|path|major_rail|transit_rail|link)|bridge_(street|service|path|major_rail|transit_rail|link)|boundary_3|highway-name-minor|landuse_residential)/.test(l.id)).map((l) => l.id);
+      CLEAN.forEach((id) => { if (!m.__vis) m.__vis = {}; if (!(id in m.__vis)) m.__vis[id] = m.getLayoutProperty(id, 'visibility') || 'visible'; m.setLayoutProperty(id, 'visibility', bd ? 'none' : m.__vis[id]); });
+      // L'eau d'OpenMapTiles ne sert plus qu'aux lacs et rivières (au-dessus de la terre)
+      if (!('water' in (m.__filt || {}))) { m.__filt = { water: m.getFilter('water') }; }
+      m.setFilter('water', bd ? ['all', m.__filt.water, ['!=', ['get', 'class'], 'ocean'], ['!=', ['get', 'class'], 'sea']] : m.__filt.water);
       
       return true;
     };

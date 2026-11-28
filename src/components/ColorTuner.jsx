@@ -19,6 +19,11 @@ function lighten(hex, k) {
 function apply(map, target, hex) {
   if (!map || !HEX.test(hex)) return;
   try {
+    if (map.getContainer().classList.contains('m-bd')) { // thème BD : le fond est la mer, la couche « terre-bd » la terre
+      if (target === 'mer') { map.setPaintProperty('background', 'background-color', hex); map.getContainer().style.background = hex; }
+      else if (map.getLayer('terre-bd')) map.setPaintProperty('terre-bd', 'fill-color', hex);
+      return;
+    }
     if (target === 'mer') {
       map.setPaintProperty('water', 'fill-color', hex);
       if (map.getLayer('water_shallow') && !map.getContainer().classList.contains('m-bd')) map.setPaintProperty('water_shallow', 'line-color', lighten(hex, 0.45));
