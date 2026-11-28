@@ -2949,4 +2949,4 @@ svg.type-icon { fill: none !important; flex: 0 0 auto; }
 
 /* Fondu blanc à gauche de la carte, le long de la colonne (ordinateur) */
 .map-side-fade { display: none; }
-@media (min-width: 900px) { .map-side-fade { display: block; position: absolute; top: 0; bottom: 0; left: 480px; width: 280px; pointer-events: none; background: linear-gradient(90deg, rgba(255,255,255,.35), rgba(255,255,255,0)); opacity: 1; transition: opacity 1.8s ease-in-out; } .map-side-fade.is-off { opacity: 0; } }
+@media (min-width: 900px) { .map-side-fade { display: block; position: absolute; top: 0; bottom: 0; left: 480px; width: 280px; pointer-events: none; background: linear-gradient(90deg, rgba(255,255,255,.25), rgba(255,255,255,0)); opacity: 1; transition: opacity 1.8s ease-in-out; } .map-side-fade.is-off { opacity: 0; } }
