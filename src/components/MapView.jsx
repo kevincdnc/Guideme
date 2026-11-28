@@ -102,9 +102,9 @@ const BD_PAINT = [
   ['hillshade', 'hillshade-exaggeration', 0.2],
   ['voile', 'fill-opacity', 0],
   // noms en brun foncé tiré du jaune GuideMe (côté authentique, « nature »), halo crème
-  ['label_city', 'text-color', '#4a3108'], ['label_town', 'text-color', '#4a3108'], ['label_village', 'text-color', '#5c3f12'], ['label_other', 'text-color', '#74572a'],
-  ['label_city_capital', 'text-color', '#4a3108'],
-  ['label_city', 'text-halo-color', '#fff8e1'], ['label_town', 'text-halo-color', '#fff8e1'], ['label_village', 'text-halo-color', '#fff8e1'], ['label_other', 'text-halo-color', '#fff8e1'], ['label_city_capital', 'text-halo-color', '#fff8e1'],
+  ['label_city', 'text-color', '#3b2714'], ['label_town', 'text-color', '#3b2714'], ['label_village', 'text-color', '#4d3720'], ['label_other', 'text-color', '#6a5642'],
+  ['label_city_capital', 'text-color', '#3b2714'],
+  ['label_city', 'text-halo-color', '#ffffff'], ['label_town', 'text-halo-color', '#ffffff'], ['label_village', 'text-halo-color', '#ffffff'], ['label_other', 'text-halo-color', '#ffffff'], ['label_city_capital', 'text-halo-color', '#ffffff'],
   ['water_name_point_label', 'text-color', '#3d7fc4'], ['water_name_line_label', 'text-color', '#3d7fc4'],
 ];
 const drawTrees = (ctx) => {
@@ -663,7 +663,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         o.className = 'gm-sky';
         const rnd = () => Math.random();
         // haut-gauche dans le coin, haut-droite à cheval sur la baie de Morlaix, bas-gauche sur le Cap Sizun, bas-droite sur Concarneau
-        const clouds = [[-1, -1, [-5.05, 48.66], 0, 20], [1, -1, [-3.82, 48.78], 300, 12], [-1, 1, [-4.72, 47.97], 0, -40], [1, 1, [-3.86, 47.8], 60, 25]].map(([sx, sy, g, ox, oy]) => ({ sx, sy, g, ox, oy, s: 1.45 + rnd() * 0.25 }));
+        const clouds = [[-1, -1, [-5.05, 48.66], 0, 20], [1, -1, [-3.82, 48.78], 300, 12], [-1, 1, [-4.72, 47.8], 0, 25], [1, 1, [-3.86, 47.97], 60, -40]].map(([sx, sy, g, ox, oy]) => ({ sx, sy, g, ox, oy, s: 1.45 + rnd() * 0.25 }));
         // ox / oy : réglage fin de la position à l'ouverture (pixels, vue 90 %)
         const GULLS = [[-5.05, 48.2], [-4.95, 48.24], [-4.3, 47.72]];
         const cloudPath = () => {
@@ -683,7 +683,13 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         // image du nuage (2× pour rester net une fois agrandi), flou intégré une fois pour toutes
         const cloudImage = (el) => {
           const d = cloudPath();
-          const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 160" width="640" height="320"><defs><filter id="f" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur stdDeviation="5"/></filter></defs><g filter="url(#f)"><path d="${d}" transform="translate(8 18)" fill="rgba(20,70,110,.14)"/><path d="${d}" fill="#fff"/></g></svg>`;
+          // zones plus transparentes à l'intérieur du nuage (dégradés doux, placés au hasard)
+          let grads = '', holes = '';
+          for (let h = 0; h < 3; h++) {
+            grads += `<radialGradient id="h${h}"><stop offset="0" stop-color="#000" stop-opacity="${(0.35 + rnd() * 0.25).toFixed(2)}"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>`;
+            holes += `<ellipse cx="${(70 + rnd() * 180).toFixed(0)}" cy="${(60 + rnd() * 45).toFixed(0)}" rx="${(30 + rnd() * 35).toFixed(0)}" ry="${(18 + rnd() * 20).toFixed(0)}" fill="url(#h${h})"/>`;
+          }
+          const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 160" width="640" height="320"><defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset=".2" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity=".7"/></linearGradient>${grads}<filter id="f" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur stdDeviation="5"/></filter></defs><mask id="mk"><rect width="320" height="160" fill="#fff"/>${holes}</mask><g filter="url(#f)"><path d="${d}" transform="translate(8 18)" fill="rgba(20,70,110,.14)"/><path d="${d}" fill="url(#lg)" mask="url(#mk)"/></g></svg>`;
           const img = new Image();
           img.onload = () => {
             try {
