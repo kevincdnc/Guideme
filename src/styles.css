@@ -3087,3 +3087,29 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .v2-anec--b .v2-anec-list .v2-savez { grid-column: 1 / -1; margin: 6px 0; }
 .v2-anec--b .v2-pepite { border: 0; border-top: 2px solid #111; border-radius: 0; padding: 12px 0 6px; background: none; }
 .v2-anec-num { float: right; font-family: var(--font-title); font-weight: 800; font-size: 22px; color: #e5e5e5; line-height: 1; }
+
+/* Repères : frise horizontale (design system : noir, jaune GuideMe, Rubik) */
+.tl .section-head { display: flex; align-items: baseline; gap: 12px; }
+.tl-span { font: 600 13px var(--font); color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.tl-track { position: relative; margin: 4px -4px 0; border-radius: 12px; background: #111; overflow: hidden; }
+.tl-track::after { content: ''; position: absolute; top: 0; right: 0; bottom: 0; width: 48px; pointer-events: none; background: linear-gradient(90deg, rgba(17,17,17,0), #111); }
+.tl-track ol { list-style: none; margin: 0; padding: 22px 22px 20px; display: flex; overflow-x: auto; scroll-snap-type: x proximity; scroll-padding: 0 22px; scrollbar-width: none; }
+.tl-track ol::-webkit-scrollbar { display: none; }
+.tl-track li { position: relative; flex: 0 0 172px; padding-right: 18px; scroll-snap-align: start; }
+.tl-year { display: block; font-family: var(--font-title); font-weight: 700; font-size: 24px; line-height: 1; letter-spacing: -0.02em; color: #fff; font-variant-numeric: tabular-nums; transition: color .2s; }
+.tl-pin { position: relative; display: block; height: 22px; margin: 10px 0 8px; }
+.tl-pin::before { content: ''; position: absolute; left: 0; right: -18px; top: 10px; height: 2px; background: rgba(255,255,255,.16); }
+.tl-track li.is-last .tl-pin::before { right: 60%; }
+.tl-pin::after { content: ''; position: absolute; left: 0; top: 5px; width: 12px; height: 12px; border-radius: 50%; background: #111; border: 2px solid #FFB900; box-sizing: border-box; transition: background .2s, transform .2s; }
+.tl-track li p { margin: 0; font-size: 13.5px; line-height: 1.45; color: rgba(255,255,255,.72); }
+.tl-track li:hover .tl-year { color: #FFB900; }
+.tl-track li:hover .tl-pin::after { background: #FFB900; transform: scale(1.25); }
+.tl-track li:first-child .tl-pin::after, .tl-track li.is-last .tl-pin::after { background: #FFB900; }
+@media (max-width: 899px) { .tl-track li { flex-basis: 150px; } .tl-year { font-size: 21px; } }
+/* Le saviez-vous : dans le fil de la page (plus à droite) */
+.funfact--flow { display: flex !important; margin: 8px 0 28px; padding: 18px 20px; }
+.guide--modal .funfact--flow, .guide--page .funfact--flow { display: flex !important; }
+/* Colonne de droite : carte d'identité + carte, collées ensemble au défilement */
+.aside-stack { display: flex; flex-direction: column; gap: 14px; }
+.aside-stack .v2-id { margin-bottom: 0; }
+@media (min-width: 900px) { .guide--modal .guide-aside > .aside-stack, .guide--page .guide-aside > .aside-stack { position: sticky; top: 112px; } .guide-aside .aside-stack > .aside-map { position: static !important; } }

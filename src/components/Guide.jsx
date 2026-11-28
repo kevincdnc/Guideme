@@ -916,7 +916,6 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
             ))}
           </dl>
           {place.records?.length > 0 && <div className="records-main"><Records place={place} goTo={goTo} /></div>}
-          <FunFact fact={place.funFact} className="funfact--main" />
         </div>
 
         {anecdoteSections.map((s) => (
@@ -975,18 +974,23 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
         )}
 
         {place.timeline?.length > 0 && (
-        <section id="sec-reperes" data-nav="reperes" className="section">
-          <div className="section-head"><h2>Repères</h2></div>
-          <ol className="timeline">
-            {place.timeline.map((t) => (
-              <li key={t.year + t.text}>
-                <span className="timeline-year">{t.year}</span>
-                <p>{t.text}</p>
-              </li>
-            ))}
-          </ol>
+        <section id="sec-reperes" data-nav="reperes" className="section tl">
+          <div className="section-head"><h2>Repères</h2><span className="tl-span">{place.timeline[0].year} → {place.timeline[place.timeline.length - 1].year}</span></div>
+          <div className="tl-track">
+            <ol>
+              {place.timeline.map((t, i) => (
+                <li key={t.year + t.text} className={i === place.timeline.length - 1 ? 'is-last' : ''}>
+                  <span className="tl-year">{t.year}</span>
+                  <span className="tl-pin" aria-hidden="true" />
+                  <p>{t.text}</p>
+                </li>
+              ))}
+            </ol>
+          </div>
         </section>
         )}
+
+        <FunFact fact={place.funFact} className="funfact--flow" />
 
         {(place.archives?.length > 0 || place.photos?.length > 0) && (
         <section id="sec-archives" data-nav="archives" className="section section--wide">
@@ -1044,11 +1048,12 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
         </div>
 
         <aside className="guide-aside">
-          <div className="aside-card aside-map">
-            <TerritoryBadge placeId={place.id} className="terr-badge--aside" />
-            <Practical place={place} directions={directions} overview />
+          <div className="aside-stack">
+            <IdentityCard place={place} />
+            <div className="aside-card aside-map">
+              <Practical place={place} directions={directions} overview />
+            </div>
           </div>
-          <FunFact fact={place.funFact} className="funfact--aside" />
         </aside>
         </div>
         </>)}
