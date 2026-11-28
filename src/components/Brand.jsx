@@ -47,28 +47,36 @@ export default function Brand() {
 }
 
 // Écran de chargement : fond noir, logo au centre, un tour du feu du phare, puis la page s'ouvre
-// quand la carte est prête (tout est préchargé derrière).
+// quand la carte est prête. L'animation est une planche d'images pré-rendue (public/loader-phare.webp,
+// scripts/build-loader-sprite.cjs) jouée uniquement avec transform/opacity : la carte graphique la
+// déroule seule, elle reste fluide même pendant le chargement de la carte.
+const SPRITE_FRAMES = 50;
 export function BrandLoader() {
   const [state, setState] = useState('on'); // on → out → off
-  const ref = useRef(null);
+  const [play, setPlay] = useState(false);
   useEffect(() => {
-    let animDone = false, mapReady = !!window.__gmMapReady, closed = false;
+    let animDone = false, mapReady = !!window.__gmMapReady, closed = false, started = false;
     const close = () => {
       if (closed || !animDone || !mapReady) return;
       closed = true; setState('out');
-      setTimeout(() => { setState('off'); window.__gmLoaderDone = true; window.dispatchEvent(new Event('gm-loader-done')); }, 450);
+      setTimeout(() => { setState('off'); window.__gmLoaderDone = true; window.dispatchEvent(new Event('gm-loader-done')); }, 500);
     };
-    const t1 = setTimeout(() => ref.current?.classList.add('is-spinning'), 250);
-    const t2 = setTimeout(() => { animDone = true; close(); }, 2350); // un tour (2 s) après un court temps d'arrivée
+    const timers = [];
+    const start = () => { if (started) return; started = true; setPlay(true); timers.push(setTimeout(() => { animDone = true; close(); }, 2700)); };
+    const img = new Image(); img.onload = start; img.onerror = () => { animDone = true; close(); }; img.src = `${BASE}loader-phare.webp`;
+    timers.push(setTimeout(start, 1500)); // si l'image tarde, on démarre quand même
     const onReady = () => { mapReady = true; close(); };
     window.addEventListener('gm-map-ready', onReady);
-    const t3 = setTimeout(() => { mapReady = true; animDone = true; close(); }, 8000); // filet de sécurité
-    return () => { clearTimeout(t1); clearTimeout(t2); clearTimeout(t3); window.removeEventListener('gm-map-ready', onReady); };
+    timers.push(setTimeout(() => { mapReady = true; animDone = true; close(); }, 9000)); // filet de sécurité
+    return () => { timers.forEach(clearTimeout); window.removeEventListener('gm-map-ready', onReady); };
   }, []);
   if (state === 'off') return null;
   return (
-    <div className={`brand-loader ${state === 'out' ? 'is-out' : ''}`} role="status" aria-label="Chargement de GuideMe.bzh">
-      <span className="brand brand-loader-logo" ref={ref}><span className="brand-svg" dangerouslySetInnerHTML={{ __html: LOGO }} /></span>
+    <div className={`brand-loader ${state === 'out' ? 'is-out' : ''} ${play ? 'is-play' : ''}`} role="status" aria-label="Chargement de GuideMe.bzh">
+      <div className="loader-sprite">
+        <img src={`${BASE}loader-phare.webp`} alt="" style={{ '--frames': SPRITE_FRAMES }} />
+        <i className="loader-text-mask" />
+      </div>
     </div>
   );
 }
