@@ -172,7 +172,7 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange })
     if (!open) return;
     onOpenChange?.(true);
     const bar = menuRef.current?.closest('.brand-bar');
-    if (bar && window.innerWidth >= 900) { const r = bar.getBoundingClientRect(); setPos({ '--pm-top': `${r.bottom + 8}px`, '--pm-left': `${r.left}px`, '--pm-w': `${r.width}px`, '--pm-h': `${window.innerHeight - r.bottom - 20}px` }); }
+    if (bar && window.innerWidth >= 900) { const r = bar.getBoundingClientRect(); setPos({ '--pm-top': `${r.bottom + 4}px`, '--pm-left': `${r.left}px`, '--pm-w': `${r.width}px`, '--pm-h': `${window.innerHeight - r.bottom - 20}px` }); }
   }, [open]); // eslint-disable-line react-hooks/exhaustive-deps
   // Clic sur un grand pays : sa zone et ses pays s'affichent ; clic sur un pays : sa zone.
   // Re-cliquer sur un pays revient à son grand pays ; re-cliquer sur un grand pays referme tout.

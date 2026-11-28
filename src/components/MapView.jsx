@@ -7,6 +7,7 @@ import MAP_STYLE from '../data/mapFonts.js';
 import { protectionBadgesHtml } from './Protections.jsx';
 import { TYPE_ICONS } from '../data/typeIcons.js';
 import FINISTERE_MASK from '../data/finistere.json';
+import FINISTERE_ZONE from '../data/finistere-zone.json';
 
 // Carte vectorielle (tuiles OpenFreeMap, style construit par scripts/build-map-style.mjs) :
 // nette à tous les zooms, avec relief ombré. L'attribution complète est déclarée dans le style.
@@ -14,7 +15,7 @@ MAP_STYLE.sources.openmaptiles.attribution = '<a href="https://openfreemap.org" 
 
 // Emblèmes des grands pays (extraits des drapeaux, public/territoires/emblemes/) et leur opacité sur la carte
 const EMBLEMES = ['leon', 'cornouaille'];
-const EMBLEME_OPACITY = { leon: 0.26, cornouaille: 0.55 };
+const EMBLEME_OPACITY = { leon: 0.36, cornouaille: 0.8 };
 // Bélier plus haut que large : réduit pour peser visuellement autant que le lion
 const EMBLEME_SCALE = ['match', ['get', 'id'], 'cornouaille', 0.8, 1];
 // Grands pays : teinte plus foncée et plus couvrante, pour faire ressortir l'emblème
@@ -70,12 +71,12 @@ const drawWaves = (ctx, n) => {
 };
 // Thème BD : vagues en grille, grosses et très discrètes
 const drawWavesBD = (ctx) => {
-  // grille serrée de grosses vagues très discrètes (quinconce)
-  ctx.strokeStyle = 'rgba(255,255,255,0.28)';
-  ctx.lineWidth = 2;
+  // grille serrée de petites vagues très discrètes (quinconce)
+  ctx.strokeStyle = 'rgba(255,255,255,0.2)';
+  ctx.lineWidth = 1.5;
   ctx.lineCap = 'round';
-  const wave = (x, y) => { ctx.beginPath(); ctx.moveTo(x, y); ctx.quadraticCurveTo(x + 5, y - 4.5, x + 10, y); ctx.quadraticCurveTo(x + 15, y + 4.5, x + 20, y); ctx.stroke(); };
-  wave(6, 14); wave(34, 42);
+  const wave = (x, y) => { ctx.beginPath(); ctx.moveTo(x, y); ctx.quadraticCurveTo(x + 3.5, y - 3.2, x + 7, y); ctx.quadraticCurveTo(x + 10.5, y + 3.2, x + 14, y); ctx.stroke(); };
+  wave(4, 10); wave(24, 30);
 };
 // Thème BD : réglages de la carte (mer bleu drapeau, côtes encrées, couleurs franches)
 const COTE_SIDE = 1; // côté de la bande de côte (1 ou -1 selon le sens des contours)
@@ -83,12 +84,17 @@ const BD_PAINT = [
   // couleurs de la mer et de la terre : réglage « Mer / Terre » (valeurs par défaut propres au thème BD)
   ['water_shallow', 'line-opacity', 0], ['water_outline', 'line-opacity', 0],
   ['water_waves', 'fill-opacity', 0],
-  // Terre plus verte, façon carte illustrée
-  ['landuse_residential', 'fill-color', '#EAD9A8'],
-  ['landcover_wood', 'fill-color', '#74BC5A'], ['landcover_grass', 'fill-color', '#B5DC86'], ['park', 'fill-color', '#74BC5A'],
-  ['landcover_wood', 'fill-opacity', 1], ['landcover_grass', 'fill-opacity', 0.9],
-  ['landcover_sand', 'fill-color', '#FFD873'],
+  // Tons pastel et clairs : la carte s'efface derrière les repères
+  ['landuse_residential', 'fill-color', '#F1E8C8'],
+  ['landcover_wood', 'fill-color', '#AEDB94'], ['landcover_grass', 'fill-color', '#D3EDB5'], ['park', 'fill-color', '#AEDB94'],
+  ['landcover_wood', 'fill-opacity', 0.85], ['landcover_grass', 'fill-opacity', 0.7],
+  ['landcover_sand', 'fill-color', '#FFE7A3'],
+  ['waterway_river', 'line-color', '#8ccff7'], ['waterway_other', 'line-color', '#8ccff7'],
+  ['hillshade', 'hillshade-exaggeration', 0.2],
   ['voile', 'fill-opacity', 0],
+  ['label_city', 'text-color', '#56627a'], ['label_town', 'text-color', '#56627a'], ['label_village', 'text-color', '#6b7690'], ['label_other', 'text-color', '#8a93a8'],
+  ['label_city_capital', 'text-color', '#56627a'],
+  ['water_name_point_label', 'text-color', '#3d7fc4'], ['water_name_line_label', 'text-color', '#3d7fc4'],
 ];
 const drawTrees = (ctx) => {
   const tree = (x, y, s) => {
@@ -463,16 +469,20 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       m.addLayer({ id: 'finistere-limite', type: 'line', source: 'finistere', filter: ['==', ['get', 'role'], 'limite'],
         layout: { 'line-cap': 'round', 'line-join': 'round' },
         paint: { 'line-color': '#7b6cf6', 'line-width': ['interpolate', ['linear'], ['zoom'], 7, 2, 12, 3.5], 'line-dasharray': [1.5, 1.6] } }, firstLabel);
+      // Noms de villes hors du Finistère : en retrait (plus transparents)
+      m.getStyle().layers.filter((l) => /^label_(city|town|village|other)/.test(l.id)).forEach((l) => {
+        try { m.setPaintProperty(l.id, 'text-opacity', ['case', ['within', FINISTERE_ZONE], 1, 0.4]); } catch (e) { /* expression non prise en charge */ }
+      });
       // Territoire mis en avant depuis la popup de progression (caché par défaut)
       const EMPTY = { type: 'FeatureCollection', features: [] };
       m.addSource('territoires', { type: 'geojson', data: EMPTY, tolerance: 0.2 });
       // Voile sombre sur toute la carte quand un territoire est mis en avant (il ressort mieux)
-      m.addLayer({ id: 'territoire-voile', type: 'fill', source: 'voile', paint: { 'fill-color': '#0b0d12', 'fill-opacity': 0, 'fill-opacity-transition': { duration: 450 } } }, firstLabel);
+      m.addLayer({ id: 'territoire-voile', type: 'fill', source: 'voile', paint: { 'fill-color': '#0b0d12', 'fill-opacity': 0, 'fill-opacity-transition': { duration: 450 } } });
       m.addLayer({ id: 'territoire-fill', type: 'fill', source: 'territoires', filter: ['==', ['get', 'id'], ''],
-        paint: { 'fill-color': '#0173BC', 'fill-opacity': 0, 'fill-opacity-transition': { duration: 450 } } }, firstLabel);
+        paint: { 'fill-color': '#0173BC', 'fill-opacity': 0, 'fill-opacity-transition': { duration: 450 } } });
       m.addLayer({ id: 'territoire-line', type: 'line', source: 'territoires', filter: ['==', ['get', 'id'], ''],
         layout: { 'line-join': 'round' },
-        paint: { 'line-color': '#0173BC', 'line-width': ['interpolate', ['linear'], ['zoom'], 7, 2, 11, 3], 'line-opacity': 0, 'line-opacity-transition': { duration: 450 } } }, firstLabel);
+        paint: { 'line-color': '#0173BC', 'line-width': ['interpolate', ['linear'], ['zoom'], 7, 2, 11, 3], 'line-opacity': 0, 'line-opacity-transition': { duration: 450 } } });
       // Emblème du grand pays (lion du Léon, bélier de Cornouaille) en filigrane au milieu de sa zone
       m.addSource('territoire-emblemes', { type: 'geojson', data: EMPTY });
       if (m.getLayer('water_outline')) m.setPaintProperty('water_outline', 'line-opacity-transition', { duration: 450 });
@@ -483,7 +493,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       m.addLayer({ id: 'territoire-embleme', type: 'symbol', source: 'territoire-emblemes', filter: ['==', ['get', 'id'], ''],
         layout: { 'icon-image': ['concat', 'emb-', ['get', 'id']], 'icon-allow-overlap': true, 'icon-ignore-placement': true,
           'icon-size': ['interpolate', ['exponential', 2], ['zoom'], 7, ['*', EMBLEME_SCALE, 0.25], 9, ['*', EMBLEME_SCALE, 1]] },
-        paint: { 'icon-opacity': 0, 'icon-opacity-transition': { duration: 450 } } }, firstLabel);
+        paint: { 'icon-opacity': 0, 'icon-opacity-transition': { duration: 450 } } });
       EMBLEMES.forEach((id) => {
         const img = new Image();
         img.onload = () => { if (!m.hasImage(`emb-${id}`)) m.addImage(`emb-${id}`, img, { pixelRatio: 2 }); };
@@ -600,7 +610,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       // Thème BD « carte jouet » : le fond est la mer, une couche « terre » (contours IGN) passe au-dessus
       // du dégradé côtier : le bleu ne déborde jamais sur les terres.
       if (bd && !m.getSource('terre-bd')) {
-        if (!m.hasImage('gm-waves-bd')) m.addImage('gm-waves-bd', patternImage(drawWavesBD, 56), { pixelRatio: 2 });
+        if (!m.hasImage('gm-waves-bd')) m.addImage('gm-waves-bd', patternImage(drawWavesBD, 40), { pixelRatio: 2 });
         const first = m.getStyle().layers[1].id; // juste au-dessus du fond
         m.addSource('cote-bd', { type: 'geojson', data: `${import.meta.env.BASE_URL}territoires/cote.json`, tolerance: 0.3 });
         m.addSource('terre-bd', { type: 'geojson', data: `${import.meta.env.BASE_URL}territoires/terre.json`, tolerance: 0.25 });
@@ -615,7 +625,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         } }, first);
         m.addLayer({ id: 'water_waves_bd', type: 'fill', source: 'openmaptiles', 'source-layer': 'water', paint: { 'fill-pattern': 'gm-waves-bd' } }, first);
         // opacité < 1 : la terre est dessinée dans le même passage que la carte de chaleur, donc bien par-dessus
-        m.addLayer({ id: 'terre-bd', type: 'fill', source: 'terre-bd', paint: { 'fill-color': '#cfe6a2', 'fill-opacity': 0.999, 'fill-antialias': true } }, first);
+        m.addLayer({ id: 'terre-bd', type: 'fill', source: 'terre-bd', paint: { 'fill-color': '#e2f2c4', 'fill-opacity': 0.999, 'fill-antialias': true } }, first);
         m.addLayer({ id: 'terre-bd-rive', type: 'line', source: 'terre-bd', layout: { 'line-join': 'round' },
           paint: { 'line-color': '#ffffff', 'line-opacity': 1, 'line-width': ['interpolate', ['linear'], ['zoom'], 6, 1.6, 10, 3, 14, 5] } }, first);
       }
