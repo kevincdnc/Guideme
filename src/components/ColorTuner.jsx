@@ -35,7 +35,7 @@ function apply(map, target, hex) {
 }
 
 // Thème BD : ses propres couleurs par défaut, réglables à part
-const TARGETS_BD = { mer: { label: 'Mer', def: '#a6d3f5' }, terre: { label: 'Terre', def: '#cfe6a2' } };
+const TARGETS_BD = { mer: { label: 'Mer', def: '#80c8ff' }, terre: { label: 'Terre', def: '#cfe6a2' } };
 export default function ColorTuner({ open = true, mode = '' }) {
   const bdMode = mode === 'bd';
   return <Tuner key={bdMode ? 'bd' : 'std'} open={open} T={bdMode ? TARGETS_BD : TARGETS} store={bdMode ? `${KEY}-bd` : KEY} />;

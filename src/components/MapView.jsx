@@ -68,13 +68,14 @@ const drawWaves = (ctx, n) => {
   const wave = (x, y) => { ctx.beginPath(); ctx.moveTo(x, y); ctx.quadraticCurveTo(x + 4, y - 4, x + 8, y); ctx.quadraticCurveTo(x + 12, y + 4, x + 16, y); ctx.stroke(); };
   wave(10, 18); wave(n / 2 + 14, n / 2 + 24);
 };
-// Thème BD : petites vagues serrées et bien visibles en vue d'ensemble
+// Thème BD : vagues en grille, grosses et très discrètes
 const drawWavesBD = (ctx) => {
-  ctx.strokeStyle = 'rgba(255,255,255,0.55)';
-  ctx.lineWidth = 1.3;
+  // grille serrée de grosses vagues très discrètes (quinconce)
+  ctx.strokeStyle = 'rgba(255,255,255,0.28)';
+  ctx.lineWidth = 2;
   ctx.lineCap = 'round';
-  const wave = (x, y) => { ctx.beginPath(); ctx.moveTo(x, y); ctx.quadraticCurveTo(x + 3, y - 3, x + 6, y); ctx.quadraticCurveTo(x + 9, y + 3, x + 12, y); ctx.stroke(); };
-  wave(10, 16); wave(52, 58);
+  const wave = (x, y) => { ctx.beginPath(); ctx.moveTo(x, y); ctx.quadraticCurveTo(x + 5, y - 4.5, x + 10, y); ctx.quadraticCurveTo(x + 15, y + 4.5, x + 20, y); ctx.stroke(); };
+  wave(6, 14); wave(34, 42);
 };
 // Thème BD : réglages de la carte (mer bleu drapeau, côtes encrées, couleurs franches)
 const COTE_SIDE = 1; // côté de la bande de côte (1 ou -1 selon le sens des contours)
@@ -583,9 +584,12 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     // Style BD : les textes de la carte passent dans la typo du logo (Mochiy Pop One)
     let m;
     const fonts = () => {
-      if (!m?.isStyleLoaded()) return false;
-      if (!m.__fonts) m.__fonts = Object.fromEntries(m.getStyle().layers.filter((l) => l.layout?.['text-font']).map((l) => [l.id, l.layout['text-font']]));
-      Object.entries(m.__fonts).forEach(([id, f]) => { try { m.setLayoutProperty(id, 'text-font', markerSize === 'bd' ? ['Mochiy Pop One Regular'] : f); } catch (e) { /* calque absent */ } });
+      if (!m) return false;
+      if (!m.__fonts) m.__fonts = Object.fromEntries(m.getStyle().layers.filter((l) => l.layout?.['text-font']).map((l) => [l.id, [l.layout['text-font'], l.layout['text-size']]]));
+      const small = (v) => (typeof v === 'number' ? v * 0.8 : Array.isArray(v) && v[0] === 'interpolate' ? v.map((x, i) => (i > 3 && i % 2 === 1 && typeof x === 'number' ? +(x * 0.8).toFixed(2) : x)) : v);
+      Object.entries(m.__fonts).forEach(([id, [f, size]]) => {
+        try { m.setLayoutProperty(id, 'text-font', markerSize === 'bd' ? ['Mochiy Pop One Regular'] : f); if (size !== undefined) m.setLayoutProperty(id, 'text-size', markerSize === 'bd' ? small(size) : size); } catch (e) { /* calque absent */ }
+      });
       return true;
     };
     const theme = () => {
@@ -596,22 +600,26 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       // Thème BD « carte jouet » : le fond est la mer, une couche « terre » (contours IGN) passe au-dessus
       // du dégradé côtier : le bleu ne déborde jamais sur les terres.
       if (bd && !m.getSource('terre-bd')) {
-        if (!m.hasImage('gm-waves-bd')) m.addImage('gm-waves-bd', patternImage(drawWavesBD, 84), { pixelRatio: 2 });
+        if (!m.hasImage('gm-waves-bd')) m.addImage('gm-waves-bd', patternImage(drawWavesBD, 56), { pixelRatio: 2 });
         const first = m.getStyle().layers[1].id; // juste au-dessus du fond
         m.addSource('cote-bd', { type: 'geojson', data: `${import.meta.env.BASE_URL}territoires/cote.json`, tolerance: 0.3 });
         m.addSource('terre-bd', { type: 'geojson', data: `${import.meta.env.BASE_URL}territoires/terre.json`, tolerance: 0.25 });
-        const z = (k) => ['interpolate', ['exponential', 1.5], ['zoom'], 6, 14 * k, 9, 34 * k, 12, 90 * k, 15, 220 * k];
-        // bandes centrées sur la côte : la moitié côté terre est recouverte par la terre
-        [['cote-bd-3', '#5fa9ec', 2.2, 1.6, 0.35], ['cote-bd-2', '#4f9ee7', 1.2, 0.9, 0.5], ['cote-bd-1', '#4392e2', 0.5, 0.35, 0.75]].forEach(([id, c, w, blur, op]) => {
-          m.addLayer({ id, type: 'line', source: 'cote-bd', layout: { 'line-join': 'round', 'line-cap': 'round' },
-            paint: { 'line-color': c, 'line-width': z(w), 'line-blur': z(blur), 'line-opacity': op } }, first);
-        });
+        // Dégradé côtier sans pointes : « carte de chaleur » de points posés tous les 350 m le long des côtes
+        m.addSource('cote-pts-bd', { type: 'geojson', data: `${import.meta.env.BASE_URL}territoires/cote-points.json` });
+        m.addLayer({ id: 'cote-bd', type: 'heatmap', source: 'cote-pts-bd', paint: {
+          'heatmap-radius': ['interpolate', ['exponential', 1.6], ['zoom'], 6, 16, 9, 44, 12, 130, 15, 360],
+          'heatmap-intensity': ['interpolate', ['exponential', 1.6], ['zoom'], 6, 0.05, 9, 0.1, 12, 0.3, 15, 0.8],
+          'heatmap-weight': 1,
+          'heatmap-opacity': 0.9,
+          'heatmap-color': ['interpolate', ['linear'], ['heatmap-density'], 0, 'rgba(64,150,232,0)', 0.15, 'rgba(64,150,232,0.18)', 0.4, 'rgba(60,145,230,0.45)', 0.7, 'rgba(55,138,226,0.7)', 1, 'rgba(50,130,222,0.85)'],
+        } }, first);
         m.addLayer({ id: 'water_waves_bd', type: 'fill', source: 'openmaptiles', 'source-layer': 'water', paint: { 'fill-pattern': 'gm-waves-bd' } }, first);
-        m.addLayer({ id: 'terre-bd', type: 'fill', source: 'terre-bd', paint: { 'fill-color': '#cfe6a2', 'fill-antialias': true } }, first);
+        // opacité < 1 : la terre est dessinée dans le même passage que la carte de chaleur, donc bien par-dessus
+        m.addLayer({ id: 'terre-bd', type: 'fill', source: 'terre-bd', paint: { 'fill-color': '#cfe6a2', 'fill-opacity': 0.999, 'fill-antialias': true } }, first);
         m.addLayer({ id: 'terre-bd-rive', type: 'line', source: 'terre-bd', layout: { 'line-join': 'round' },
-          paint: { 'line-color': '#ffffff', 'line-opacity': 0.85, 'line-width': ['interpolate', ['linear'], ['zoom'], 6, 0.8, 10, 1.6, 14, 2.6] } }, first);
+          paint: { 'line-color': '#ffffff', 'line-opacity': 1, 'line-width': ['interpolate', ['linear'], ['zoom'], 6, 1.6, 10, 3, 14, 5] } }, first);
       }
-      ['cote-bd-1', 'cote-bd-2', 'cote-bd-3', 'water_waves_bd', 'terre-bd', 'terre-bd-rive'].forEach((id) => { if (m.getLayer(id)) m.setLayoutProperty(id, 'visibility', bd ? 'visible' : 'none'); });
+      ['cote-bd', 'water_waves_bd', 'terre-bd', 'terre-bd-rive'].forEach((id) => { if (m.getLayer(id)) m.setLayoutProperty(id, 'visibility', bd ? 'visible' : 'none'); });
       // Carte très épurée : on masque les détails (bâtiments, petites routes, voies ferrées, limites communales)
       const CLEAN = m.getStyle().layers.filter((l) => /^(park|building|road_(minor|service|path|major_rail|transit_rail|link)|bridge_(street|service|path|major_rail|transit_rail|link)|boundary_3|highway-name-minor|landuse_residential)/.test(l.id)).map((l) => l.id);
       CLEAN.forEach((id) => { if (!m.__vis) m.__vis = {}; if (!(id in m.__vis)) m.__vis[id] = m.getLayoutProperty(id, 'visibility') || 'visible'; m.setLayoutProperty(id, 'visibility', bd ? 'none' : m.__vis[id]); });
