@@ -93,10 +93,12 @@ function withDrafts(list) {
 
 // Nouvelle photo principale ; l'ancienne passe en tête des autres photos
 function withHero(p) {
-  const h = HERO_OVERRIDES[p.id];
-  if (!h || !p.hero) return p;
-  const old = { src: p.hero.src, caption: p.hero.alt, credit: p.hero.credit };
-  return { ...p, hero: h, photos: [old, ...(p.photos || []).filter((x) => x.src !== old.src)] };
+  const o = HERO_OVERRIDES[p.id];
+  if (!o || !p.hero) return p;
+  const [h, ...prev] = Array.isArray(o) ? o : [o];
+  // anciennes couvertures conservées, juste après la nouvelle dans le carrousel
+  const kept = [...prev.map((x) => ({ src: x.src, caption: x.alt, credit: x.credit, page: x.page })), { src: p.hero.src, caption: p.hero.alt, credit: p.hero.credit }];
+  return { ...p, hero: h, photos: [...kept, ...(p.photos || []).filter((x) => !kept.some((k) => k.src === x.src))] };
 }
 
 // Ordre « exceptionnel → moins exceptionnel » (classement éditorial de la liste des 100, à affiner)

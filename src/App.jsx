@@ -8,7 +8,8 @@ import Brand, { BrandLoader } from './components/Brand.jsx';
 import ColorTuner from './components/ColorTuner.jsx'; // TEMPORAIRE
 import { useVisited, useFavorites } from './hooks/useVisited.js';
 import { PLACES, TAGS, REGIONS, GRANDS_PAYS, getPlace, RANK } from './data/places.js';
-import { TerritoryTile } from './components/Territory.jsx';
+import { TerritoryTile, TerritoryFlag } from './components/Territory.jsx';
+import { createPortal } from 'react-dom';
 
 // Navigation par hash : #/ (carte) ou #/lieu/<id> (fiche)
 const BASE = import.meta.env.BASE_URL;
@@ -217,7 +218,7 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
         <span className="progress-pct">{pct}<small>%</small></span>
       </button>
       {open && (
-        <div ref={menuRef} className={`progress-menu ${showAll ? 'is-wide' : ''} ${pos ? 'is-docked' : ''}`} style={pos || undefined}>
+        <div ref={menuRef} className={`progress-menu ${pos ? 'is-docked' : ''}`} style={pos || undefined}>
           <div className="progress-head">
             <img className="progress-head-flag" src={`${import.meta.env.BASE_URL}territoires/finistere.svg`} alt="Drapeau du Finistère" />
             <strong>Ta conquête du bout du monde</strong>
@@ -276,39 +277,59 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
             })}
           </ul>
           <button className="progress-account" onClick={() => { setOpen(false); onAccount?.(); }}>Voir tous mes lieux visités <Icon name="chevron" size={14} /></button>
-          <button className="progress-toggle" onClick={() => setShowAll((v) => !v)} aria-expanded={showAll}>
-            {showAll ? 'Masquer les spots' : 'Afficher tous les spots'}
-            <Icon name="chevron" size={15} style={{ transform: showAll ? 'rotate(-90deg)' : 'rotate(90deg)', transition: 'transform .2s' }} />
+          <button className="progress-toggle" onClick={() => { setShowAll(true); setOpen(false); }} aria-haspopup="dialog">
+            Afficher tous les spots
+            <Icon name="chevron" size={15} />
           </button>
-          {showAll && (
-            <div className="progress-regions">
-              {REGIONS.filter((r) => r.ids.length).map((r) => {
-                const list = r.ids.map((id) => places.find((p) => p.id === id)).filter(Boolean);
-                const n = list.filter((p) => visited.includes(p.id)).length;
-                return (
-                  <section key={r.id} className="progress-region">
-                    <h4>{r.label} <span>{n}/{list.length}</span></h4>
-                    <ul>
-                      {list.map((p) => {
-                        const v = visited.includes(p.id);
-                        return (
-                          <li key={p.id}>
-                            <button className={v ? 'is-done' : ''} onClick={() => { setOpen(false); onPick(p.id); }}>
-                              <span className="progress-thumb"><span className="profile-thumb">{(p.thumb || p.hero) && <SafeImg src={(p.thumb || p.hero.src).replace(/\/(\d+)px-/, '/120px-')} alt="" />}</span></span>
-                              <span className="progress-name">{p.shortTitle}</span>
-                              <span className="progress-check">{v && <Icon name="check" size={12} stroke={3.4} />}</span>
-                            </button>
-                          </li>
-                        );
-                      })}
-                    </ul>
-                  </section>
-                );
-              })}
-            </div>
-          )}
         </div>
       )}
+      {showAll && createPortal(<AllSpots places={places} visited={visited} onClose={() => setShowAll(false)} onPick={(id) => { setShowAll(false); onPick(id); }} />, document.body)}
+    </div>
+  );
+}
+
+// Grande fenêtre noire par-dessus la carte : tous les spots, rangés par pays (Cap Sizun, Pays Bigouden…)
+function AllSpots({ places, visited, onClose, onPick }) {
+  useEffect(() => {
+    const k = (e) => e.key === 'Escape' && onClose();
+    window.addEventListener('keydown', k);
+    return () => window.removeEventListener('keydown', k);
+  }, [onClose]);
+  const regions = REGIONS.map((r) => ({ r, list: r.ids.map((id) => places.find((p) => p.id === id)).filter(Boolean) })).filter((x) => x.list.length);
+  const done = places.filter((p) => visited.includes(p.id)).length;
+  return (
+    <div className="allspots-backdrop" onPointerDown={(e) => e.target === e.currentTarget && onClose()}>
+      <div className="allspots" role="dialog" aria-modal="true" aria-label="Tous les spots, par pays">
+        <header className="allspots-head">
+          <div><strong>Tous les spots</strong><span><b>{done}</b> visités sur {places.length}</span></div>
+          <button className="allspots-close" onClick={onClose} aria-label="Fermer"><Icon name="close" size={18} stroke={2.4} /></button>
+        </header>
+        <div className="allspots-grid">
+          {regions.map(({ r, list }) => {
+            const n = list.filter((p) => visited.includes(p.id)).length;
+            return (
+              <section key={r.id} className="allspots-region">
+                <h4><span className="allspots-flag"><TerritoryFlag region={r} /></span><span className="allspots-title"><small>{GRANDS_PAYS.find((g) => g.id === r.parent)?.label}</small>{r.label}</span><em>{n}/{list.length}</em></h4>
+                <span className="progress-bar progress-bar--sm"><span style={{ width: `${Math.round((n / list.length) * 100)}%` }} /></span>
+                <ul>
+                  {list.map((p) => {
+                    const v = visited.includes(p.id);
+                    return (
+                      <li key={p.id}>
+                        <button className={v ? 'is-done' : ''} onClick={() => onPick(p.id)}>
+                          <span className="allspots-thumb">{(p.thumb || p.hero) && <SafeImg src={(p.thumb || p.hero.src).replace(/\/(\d+)px-/, '/240px-')} alt="" />}</span>
+                          <span className="allspots-name">{p.shortTitle}<small>{p.commune.split(' · ')[0]}</small></span>
+                          {v && <span className="allspots-check"><Icon name="check" size={12} stroke={3.4} /></span>}
+                        </button>
+                      </li>
+                    );
+                  })}
+                </ul>
+              </section>
+            );
+          })}
+        </div>
+      </div>
     </div>
   );
 }
