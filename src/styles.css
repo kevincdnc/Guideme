@@ -2898,7 +2898,7 @@ svg.type-icon { fill: none !important; flex: 0 0 auto; }
 /* Thème BD « vue du ciel » : nuages doux et flous, mouettes */
 .gm-sky { position: absolute; inset: 0; pointer-events: none; z-index: 4; overflow: hidden; }
 .gm-cloud-pos { position: absolute; left: -160px; top: -80px; width: 320px; height: 160px; transform-origin: 160px 80px; will-change: transform; contain: layout paint style; }
-.gm-cloud { display: block; width: 320px; height: 160px; opacity: .62; animation: gm-drift 60s ease-in-out infinite alternate; will-change: transform; }
+.gm-cloud { display: block; width: 320px; height: 160px; opacity: .72; animation: gm-drift 60s ease-in-out infinite alternate; will-change: transform; }
 .gm-cloud:not([src]) { visibility: hidden; }
 @keyframes gm-drift { from { transform: translateX(-18px); } to { transform: translateX(18px); } }
 @media (prefers-reduced-motion: reduce) { .gm-cloud { animation: none; } }

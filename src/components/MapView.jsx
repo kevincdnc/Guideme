@@ -637,17 +637,11 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       if (bd && !m.getSource('terre-bd')) {
         if (!m.hasImage('gm-waves-bd')) m.addImage('gm-waves-bd', patternImage(drawWavesBD, 40), { pixelRatio: 2 });
         const first = m.getStyle().layers[1].id; // juste au-dessus du fond
-        m.addSource('cote-bd', { type: 'geojson', data: `${import.meta.env.BASE_URL}territoires/cote.json`, tolerance: 0.3 });
         m.addSource('terre-bd', { type: 'geojson', data: `${import.meta.env.BASE_URL}territoires/terre.json`, tolerance: 0.25 });
-        // Dégradé côtier sans pointes : « carte de chaleur » de points posés tous les 350 m le long des côtes
-        m.addSource('cote-pts-bd', { type: 'geojson', data: `${import.meta.env.BASE_URL}territoires/cote-points.json` });
-        m.addLayer({ id: 'cote-bd', type: 'heatmap', source: 'cote-pts-bd', paint: {
-          'heatmap-radius': ['interpolate', ['exponential', 1.6], ['zoom'], 6, 32, 9, 88, 12, 260, 15, 720],
-          'heatmap-intensity': ['interpolate', ['exponential', 1.6], ['zoom'], 6, 0.085, 9, 0.17, 12, 0.5, 15, 1.4],
-          'heatmap-weight': 1,
-          'heatmap-opacity': 0.9,
-          'heatmap-color': ['interpolate', ['linear'], ['heatmap-density'], 0, 'rgba(70,160,240,0)', 0.15, 'rgba(70,160,240,0.18)', 0.4, 'rgba(62,150,236,0.42)', 0.7, 'rgba(55,140,230,0.65)', 1, 'rgba(48,130,224,0.8)'],
-        } }, first);
+        // Dégradé côtier : image pré-calculée (halo bleu autour des terres, îles comprises, sans relier les côtes).
+        // Une seule image fixe, posée sur la carte : aucun calcul pendant le zoom.
+        m.addSource('cote-bd', { type: 'image', url: `${import.meta.env.BASE_URL}territoires/cote-glow.webp`, coordinates: [[-6.3, 49.5], [-0.9, 49.5], [-0.9, 46.7], [-6.3, 46.7]] });
+        m.addLayer({ id: 'cote-bd', type: 'raster', source: 'cote-bd', paint: { 'raster-opacity': 1, 'raster-resampling': 'linear', 'raster-fade-duration': 0 } }, first);
         m.addLayer({ id: 'water_waves_bd', type: 'fill', source: 'openmaptiles', 'source-layer': 'water', paint: { 'fill-pattern': 'gm-waves-bd' } }, first);
         // opacité < 1 : la terre est dessinée dans le même passage que la carte de chaleur, donc bien par-dessus
         m.addLayer({ id: 'terre-bd', type: 'fill', source: 'terre-bd', paint: { 'fill-color': '#e2f2c4', 'fill-opacity': 0.999, 'fill-antialias': true } }, first);
@@ -666,7 +660,8 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         const o = document.createElement('div');
         o.className = 'gm-sky';
         const rnd = () => Math.random();
-        const clouds = [[-1, -1], [1, -1], [-1, 1], [1, 1]].map(([sx, sy]) => ({ sx, sy, s: 2.3 + rnd() * 0.35, jx: (rnd() - 0.5) * 0.05 }));
+        // haut-gauche dans le coin, haut-droite à cheval sur la baie de Morlaix, bas-gauche sur le Cap Sizun, bas-droite sur Concarneau
+        const clouds = [[-1, -1, [-5.55, 48.92]], [1, -1, [-3.78, 48.8]], [-1, 1, [-4.78, 47.9]], [1, 1, [-3.82, 47.76]]].map(([sx, sy, g]) => ({ sx, sy, g, s: 1.75 + rnd() * 0.25 }));
         const GULLS = [[-5.05, 48.2], [-4.95, 48.24], [-4.3, 47.72]];
         const cloudPath = () => {
           const n = 3 + Math.floor(rnd() * 3), x0 = 40, x1 = 280, base = 112;
@@ -685,7 +680,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         // image du nuage (2× pour rester net une fois agrandi), flou intégré une fois pour toutes
         const cloudImage = (el) => {
           const d = cloudPath();
-          const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 160" width="640" height="320"><defs><filter id="f" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur stdDeviation="10"/></filter></defs><g filter="url(#f)"><path d="${d}" transform="translate(8 18)" fill="rgba(20,70,110,.14)"/><path d="${d}" fill="#fff"/></g></svg>`;
+          const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 160" width="640" height="320"><defs><filter id="f" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur stdDeviation="5"/></filter></defs><g filter="url(#f)"><path d="${d}" transform="translate(8 18)" fill="rgba(20,70,110,.14)"/><path d="${d}" fill="#fff"/></g></svg>`;
           const img = new Image();
           img.onload = () => {
             try {
@@ -707,18 +702,15 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
           const W = m.getCanvas().clientWidth, H = m.getCanvas().clientHeight;
           const vl = window.innerWidth >= 900 ? Math.min(W * 0.5, 480) : 0; // colonne de navigation
           const cx = (vl + W) / 2, vw = W - vl, cy = H / 2;
-          const out = 1 + Math.max(0, k - 1) * 1.6; // en zoomant : chacun file vers son coin
-          const key = `${k.toFixed(4)}|${W}|${H}`;
-          if (key !== last) {
-            last = key;
-            clouds.forEach((cl, i) => {
-              const x = cx + (cl.sx * 0.3 + cl.jx) * vw * out, y = cy + cl.sy * 0.42 * H * out;
-              const sc = cl.s * (k < 1 ? k : Math.pow(k, 0.9)); // en dézoomant : plus petits, sur place
-              els[i].style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0) scale(${(sc * 1.35).toFixed(3)}, ${sc.toFixed(3)})`;
-            });
-            // transparents vers 70 % ; s'effacent entre 110 et ~180 %
-            o.style.opacity = (k < 1 ? Math.max(0, (k - 0.64) / 0.36) : Math.max(0, 1 - (k - 1) / 0.6)).toFixed(3);
-          }
+          const push = Math.max(0, k - 1) * 1.4; // en zoomant : chacun file vers son coin
+          clouds.forEach((cl, i) => {
+            const q = m.project(cl.g); // accroché à la carte (en dézoomant il reste à sa place)
+            const x = q.x + cl.sx * push * vw * 0.5, y = q.y + cl.sy * push * H * 0.5;
+            const sc = cl.s * (k < 1 ? k : Math.pow(k, 0.9));
+            els[i].style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0) scale(${(sc * 1.3).toFixed(3)}, ${sc.toFixed(3)})`;
+          });
+          // transparents vers 70 % ; s'effacent entre 110 et ~170 %
+          o.style.opacity = (k < 1 ? Math.max(0, (k - 0.64) / 0.36) : Math.max(0, 1 - (k - 1) / 0.55)).toFixed(3);
           GULLS.forEach(([lng, lat], j) => { const q = m.project([lng, lat]); els[4 + j].style.transform = `translate3d(${q.x.toFixed(1)}px, ${q.y.toFixed(1)}px, 0)`; });
         };
         m.on('move', place); m.on('resize', place); place();
