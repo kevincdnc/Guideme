@@ -475,6 +475,21 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
     ...(place.archives || []),
   ], [place]);
   const mosaic = allImages.slice(0, 3);
+  // Défilement des photos de l'en-tête sans ouvrir la visionneuse (flèches discrètes au survol)
+  const stripRef = useRef(null);
+  const [stripEnds, setStripEnds] = useState({ start: true, end: false });
+  const updateStrip = () => {
+    const el = stripRef.current; if (!el) return;
+    setStripEnds({ start: el.scrollLeft < 4, end: el.scrollLeft + el.clientWidth >= el.scrollWidth - 4 });
+  };
+  useEffect(() => { stripRef.current?.scrollTo({ left: 0 }); requestAnimationFrame(updateStrip); }, [place.id]); // eslint-disable-line react-hooks/exhaustive-deps
+  const slide = (dir) => {
+    const el = stripRef.current; if (!el) return;
+    const items = [...el.children], x = el.scrollLeft;
+    // photo suivante / précédente, alignée sur le bord gauche
+    const target = dir > 0 ? items.find((c) => c.offsetLeft > x + 8) : [...items].reverse().find((c) => c.offsetLeft < x - 8);
+    el.scrollTo({ left: target ? target.offsetLeft : dir > 0 ? el.scrollWidth : 0, behavior: 'smooth' });
+  };
   const secImages = useMemo(() => sectionImages(place), [place]);
   const factImages = useMemo(() => {
     const old = (place.archives || []).map((x) => x.src);
@@ -586,7 +601,7 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
       <div className="guide-scroll" ref={scroller}>
         <header className="hero-strip" ref={heroRef}>
           {allImages.length ? (
-            <div className="hero-strip-track">
+            <div className="hero-strip-track" ref={stripRef} onScroll={updateStrip}>
               {allImages.map((m, i) => (
                 <button key={m.src} className="hero-strip-item" onClick={() => setLightbox({ items: allImages, start: i })} aria-label={`Agrandir : ${m.caption}`}>
                   <SafeImg src={m.src} alt={m.caption} fetchpriority={i === 0 ? 'high' : undefined} loading={i > 3 ? 'lazy' : undefined} />
@@ -596,6 +611,10 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
           ) : (
             <div className="hero-empty"><Icon name={place.icon || 'pin'} size={56} stroke={1.6} /></div>
           )}
+          {allImages.length > 1 && <>
+            <button className={`hero-nav hero-nav--prev ${stripEnds.start ? 'is-off' : ''}`} onClick={() => slide(-1)} aria-label="Photo précédente"><Icon name="chevron" size={18} stroke={2.4} /></button>
+            <button className={`hero-nav hero-nav--next ${stripEnds.end ? 'is-off' : ''}`} onClick={() => slide(1)} aria-label="Photo suivante"><Icon name="chevron" size={18} stroke={2.4} /></button>
+          </>}
         </header>
 
         <div className="guide-layout">

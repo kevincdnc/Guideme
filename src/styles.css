@@ -2987,3 +2987,14 @@ details.sources > summary:hover .sources-arrow { background: var(--surface-2); }
 .sources-arrow svg { transform: rotate(90deg); }
 details.sources[open] .sources-arrow { transform: rotate(180deg); }
 details.sources[open] > summary { margin-bottom: 8px; }
+
+/* En-tête de fiche : flèches discrètes pour faire défiler les photos sans ouvrir la visionneuse */
+.hero-strip-track { scrollbar-width: none; scroll-behavior: smooth; }
+.hero-strip-track::-webkit-scrollbar { display: none; }
+.hero-nav { position: absolute; top: 50%; z-index: 2; width: 36px; height: 36px; margin-top: -18px; border-radius: 50%; display: grid; place-items: center; color: #111; background: rgba(255,255,255,.78); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); box-shadow: 0 2px 10px rgba(0,0,0,.18); opacity: 0; transition: opacity .25s, background .15s; }
+.hero-nav--prev { left: 12px; } .hero-nav--prev svg { transform: rotate(180deg); }
+.hero-nav--next { right: 12px; }
+.hero-strip:hover .hero-nav:not(.is-off), .hero-nav:focus-visible { opacity: 1; }
+.hero-nav:hover { background: #fff; }
+.hero-nav.is-off { pointer-events: none; }
+@media (hover: none) { .hero-nav { display: none; } } /* au doigt : on fait glisser */
