@@ -428,7 +428,12 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     m.touchZoomRotate.disableRotation();
     if (box.current) box.current.__map = m; // accès pour les captures et réglages de carte
     // Fondu blanc le long de la colonne de navigation (sous les repères : inséré juste après le canevas)
-    { const g = document.createElement('div'); g.className = 'map-side-fade'; m.getCanvasContainer().insertBefore(g, m.getCanvas().nextSibling); }
+    {
+      const g = document.createElement('div'); g.className = 'map-side-fade'; m.getCanvasContainer().insertBefore(g, m.getCanvas().nextSibling);
+      // Visible seulement tant que la mer occupe le bord gauche : s'efface dès qu'Ouessant touche la colonne
+      const side = () => { const q = m.project([-5.14, 48.46]); g.classList.toggle('is-off', q.x < 480 + 12); };
+      m.on('move', side); m.once('load', side);
+    }
     if (box.current && !box.current.querySelector('.map-veil')) { const v = document.createElement('div'); v.className = 'map-veil'; v.innerHTML = '<span></span>'; box.current.appendChild(v); }
     m.addControl(new maplibregl.AttributionControl({ compact: true }), 'bottom-right');
     // Crédits de la carte : toujours repliés au départ (bouton « i » discret)
