@@ -4,7 +4,7 @@ import Guide from './components/Guide.jsx';
 import Icon from './components/Icon.jsx';
 import TypeIcon from './components/TypeIcon.jsx';
 import SafeImg from './components/SafeImg.jsx';
-import Brand from './components/Brand.jsx';
+import Brand, { BrandLoader } from './components/Brand.jsx';
 import ColorTuner from './components/ColorTuner.jsx'; // TEMPORAIRE
 import { useVisited, useFavorites } from './hooks/useVisited.js';
 import { PLACES, TAGS, REGIONS, GRANDS_PAYS, getPlace, RANK } from './data/places.js';
@@ -796,6 +796,7 @@ export default function App() {
 
   return (
     <div ref={appRef} className={`app ${place ? 'has-guide' : ''} ${tag === 'visited' ? 'is-visited-filter' : ''}`} style={{ '--panel-w': `${panelW}px` }}>
+      <BrandLoader />
       <MapView markerSize={markerSize} onZoomChange={zoomStore.set} ref={mapRef} places={PLACES} selectedId={selected} onSelect={select} padding={padding} pois={selected ? getPlace(selected)?.pois : null} visibleIds={visible.map((p) => p.id)} visitedIds={visited} onToggleVisited={toggleVisited} wantedIds={wanted} onToggleWanted={toggleWanted} onOpenPlace={open} />
 
       {!desktop && !place && (

@@ -1,4 +1,4 @@
-import { useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import logoSvg from '../assets/logo-guideme.svg?raw';
 import { DEFS, BACK, GLASS, BEAM_L, FLARE } from './brandAnim.js';
 import '../brand-anim.css';
@@ -43,5 +43,32 @@ export default function Brand() {
       {/* Seul le logo déclenche le tour (pas toute la largeur de la barre) */}
       <span className="brand-svg" onMouseEnter={spin} dangerouslySetInnerHTML={{ __html: LOGO }} />
     </a>
+  );
+}
+
+// Écran de chargement : fond noir, logo au centre, un tour du feu du phare, puis la page s'ouvre
+// quand la carte est prête (tout est préchargé derrière).
+export function BrandLoader() {
+  const [state, setState] = useState('on'); // on → out → off
+  const ref = useRef(null);
+  useEffect(() => {
+    let animDone = false, mapReady = !!window.__gmMapReady, closed = false;
+    const close = () => {
+      if (closed || !animDone || !mapReady) return;
+      closed = true; setState('out');
+      setTimeout(() => { setState('off'); window.__gmLoaderDone = true; window.dispatchEvent(new Event('gm-loader-done')); }, 450);
+    };
+    const t1 = setTimeout(() => ref.current?.classList.add('is-spinning'), 250);
+    const t2 = setTimeout(() => { animDone = true; close(); }, 2350); // un tour (2 s) après un court temps d'arrivée
+    const onReady = () => { mapReady = true; close(); };
+    window.addEventListener('gm-map-ready', onReady);
+    const t3 = setTimeout(() => { mapReady = true; animDone = true; close(); }, 8000); // filet de sécurité
+    return () => { clearTimeout(t1); clearTimeout(t2); clearTimeout(t3); window.removeEventListener('gm-map-ready', onReady); };
+  }, []);
+  if (state === 'off') return null;
+  return (
+    <div className={`brand-loader ${state === 'out' ? 'is-out' : ''}`} role="status" aria-label="Chargement de GuideMe.bzh">
+      <span className="brand brand-loader-logo" ref={ref}><span className="brand-svg" dangerouslySetInnerHTML={{ __html: LOGO }} /></span>
+    </div>
   );
 }

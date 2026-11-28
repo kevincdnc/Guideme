@@ -484,7 +484,9 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       // Tout apparaît d'un coup : un voile couvre la carte jusqu'à ce que le thème et les tuiles soient prêts
       const reveal = () => {
         if (m.__revealed) return; m.__revealed = true;
-        m.__intro();
+        window.__gmMapReady = true; window.dispatchEvent(new Event('gm-map-ready'));
+        // l'ouverture dans les nuages démarre quand l'écran de chargement s'efface
+        if (window.__gmLoaderDone) m.__intro(); else { window.addEventListener('gm-loader-done', () => m.__intro(), { once: true }); m.jumpTo({ center: m.__home.center, zoom: m.__home.zoom }); }
         const v = box.current?.querySelector('.map-veil');
         if (v) { v.classList.add('is-gone'); setTimeout(() => v.remove(), 600); }
       };
