@@ -516,6 +516,10 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       m.addLayer({ id: 'finistere-limite', type: 'line', source: 'finistere', filter: ['==', ['get', 'role'], 'limite'],
         layout: { 'line-cap': 'round', 'line-join': 'round' },
         paint: { 'line-color': '#7b6cf6', 'line-width': ['interpolate', ['linear'], ['zoom'], 7, 2, 12, 3.5], 'line-dasharray': [1.5, 1.6] } }, firstLabel);
+      // Noms de villes masqués en vue d'ensemble : ils apparaissent à partir de 111 %
+      m.getStyle().layers.filter((l) => /^label_(city|town|village|other)/.test(l.id)).forEach((l) => {
+        try { m.setLayerZoomRange(l.id, Math.max(l.minzoom || 0, m.__home.zoom + Math.log2(1.11)), l.maxzoom ?? 24); } catch (e) { /* calque absent */ }
+      });
       // Noms de villes hors du Finistère : en retrait (plus transparents)
       m.getStyle().layers.filter((l) => /^label_(city|town|village|other)/.test(l.id)).forEach((l) => {
         try { m.setPaintProperty(l.id, 'text-opacity', ['case', ['within', FINISTERE_ZONE], 1, 0.4]); } catch (e) { /* expression non prise en charge */ }
@@ -663,7 +667,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         m.addSource('terre-bd', { type: 'geojson', data: `${import.meta.env.BASE_URL}territoires/terre.json`, tolerance: 0.25 });
         // Dégradé côtier : image pré-calculée (halo bleu autour des terres, îles comprises, sans relier les côtes).
         // Une seule image fixe, posée sur la carte : aucun calcul pendant le zoom.
-        m.addSource('cote-bd', { type: 'image', url: `${import.meta.env.BASE_URL}territoires/cote-glow.webp?v=2`, coordinates: [[-6.3, 49.5], [-0.9, 49.5], [-0.9, 46.7], [-6.3, 46.7]] });
+        m.addSource('cote-bd', { type: 'image', url: `${import.meta.env.BASE_URL}territoires/cote-glow.webp?v=3`, coordinates: [[-6.3, 49.5], [-0.9, 49.5], [-0.9, 46.7], [-6.3, 46.7]] });
         m.addLayer({ id: 'cote-bd', type: 'raster', source: 'cote-bd', paint: { 'raster-opacity': 1, 'raster-resampling': 'linear', 'raster-fade-duration': 0 } }, first);
         m.addLayer({ id: 'water_waves_bd', type: 'fill', source: 'openmaptiles', 'source-layer': 'water', paint: { 'fill-pattern': 'gm-waves-bd' } }, first);
         // opacité < 1 : la terre est dessinée dans le même passage que la carte de chaleur, donc bien par-dessus
