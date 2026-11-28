@@ -611,7 +611,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       // noms de lieux (villes, villages) : 36 % plus petits ; mers et rivières : 20 %
       const small = (v, k) => (typeof v === 'number' ? v * k : Array.isArray(v) && v[0] === 'interpolate' ? v.map((x, i) => (i > 3 && i % 2 === 1 && typeof x === 'number' ? +(x * k).toFixed(2) : x)) : v);
       Object.entries(m.__fonts).forEach(([id, [f, size]]) => {
-        try { m.setLayoutProperty(id, 'text-font', markerSize === 'bd' ? ['Mochiy Pop One Regular'] : f); if (size !== undefined) m.setLayoutProperty(id, 'text-size', markerSize === 'bd' ? small(size, /^label_/.test(id) ? 0.64 : 0.8) : size); } catch (e) { /* calque absent */ }
+        try { m.setLayoutProperty(id, 'text-font', markerSize === 'bd' ? ['Mochiy Pop One Regular'] : f); if (size !== undefined) m.setLayoutProperty(id, 'text-size', markerSize === 'bd' ? small(size, /^label_/.test(id) ? 0.45 : 0.56) : size); } catch (e) { /* calque absent */ }
       });
       return true;
     };
@@ -630,8 +630,8 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         // Dégradé côtier sans pointes : « carte de chaleur » de points posés tous les 350 m le long des côtes
         m.addSource('cote-pts-bd', { type: 'geojson', data: `${import.meta.env.BASE_URL}territoires/cote-points.json` });
         m.addLayer({ id: 'cote-bd', type: 'heatmap', source: 'cote-pts-bd', paint: {
-          'heatmap-radius': ['interpolate', ['exponential', 1.6], ['zoom'], 6, 16, 9, 44, 12, 130, 15, 360],
-          'heatmap-intensity': ['interpolate', ['exponential', 1.6], ['zoom'], 6, 0.05, 9, 0.1, 12, 0.3, 15, 0.8],
+          'heatmap-radius': ['interpolate', ['exponential', 1.6], ['zoom'], 6, 32, 9, 88, 12, 260, 15, 720],
+          'heatmap-intensity': ['interpolate', ['exponential', 1.6], ['zoom'], 6, 0.03, 9, 0.06, 12, 0.18, 15, 0.5],
           'heatmap-weight': 1,
           'heatmap-opacity': 0.9,
           'heatmap-color': ['interpolate', ['linear'], ['heatmap-density'], 0, 'rgba(70,160,240,0)', 0.15, 'rgba(70,160,240,0.18)', 0.4, 'rgba(62,150,236,0.42)', 0.7, 'rgba(55,140,230,0.65)', 1, 'rgba(48,130,224,0.8)'],
@@ -653,11 +653,17 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         // décalage par rapport au centre du Finistère, en fraction de la taille de la carte
         const clouds = Array.from({ length: N }, (_, i) => {
           const ang = (i / N) * Math.PI * 2 + rnd() * 0.6, r = 0.28 + rnd() * 0.3;
-          return { dx: Math.cos(ang) * r, dy: Math.sin(ang) * r * 0.85, s: 0.7 + rnd() * 0.6, v: (0.004 + rnd() * 0.004) * (rnd() < 0.5 ? -1 : 1) };
+          return { dx: Math.cos(ang) * r, dy: Math.sin(ang) * r * 0.85, s: 0.8 + rnd() * 0.7, v: (0.004 + rnd() * 0.004) * (rnd() < 0.5 ? -1 : 1) };
         });
         const GULLS = [[-5.05, 48.2], [-4.95, 48.24], [-4.3, 47.72]];
-        o.innerHTML = clouds.map(() => '<i class="gm-cloud"><b></b><b></b><b></b><b></b></i>').join('') + GULLS.map(() => '<svg class="gm-gull" viewBox="0 0 22 10"><path d="M1 8 Q6 1 11 7 Q16 1 21 8"/></svg>').join('');
-        host.appendChild(o);
+        // chaque nuage : une dizaine de boules de tailles aléatoires, fondues par un flou → forme organique unique
+        const cloudSvg = (i) => {
+          const n = 8 + Math.floor(rnd() * 6), parts = [];
+          for (let j = 0; j < n; j++) { const x = 60 + rnd() * 200, y = 70 + (rnd() - 0.5) * 50 - Math.sin(((x - 60) / 200) * Math.PI) * 25, r = 22 + rnd() * 34; parts.push(`<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${r.toFixed(0)}"/>`); }
+          return `<svg class="gm-cloud" viewBox="0 0 320 160" width="320" height="160"><defs><filter id="cf${i}" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur stdDeviation="7"/></filter></defs><g filter="url(#cf${i})"><g transform="translate(10 26)" fill="rgba(20,70,110,.16)">${parts.join('')}</g><g fill="#fff">${parts.join('')}</g></g></svg>`;
+        };
+        o.innerHTML = clouds.map((_, i) => cloudSvg(i)).join('') + GULLS.map(() => '<svg class="gm-gull" viewBox="0 0 22 10"><path d="M1 8 Q6 1 11 7 Q16 1 21 8"/></svg>').join('');
+        host.insertBefore(o, m.getCanvas().nextSibling); // sous les repères
         const els = [...o.children];
         let t0 = performance.now();
         const place = () => {
