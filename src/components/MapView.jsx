@@ -622,7 +622,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
           'heatmap-intensity': ['interpolate', ['exponential', 1.6], ['zoom'], 6, 0.05, 9, 0.1, 12, 0.3, 15, 0.8],
           'heatmap-weight': 1,
           'heatmap-opacity': 0.9,
-          'heatmap-color': ['interpolate', ['linear'], ['heatmap-density'], 0, 'rgba(64,150,232,0)', 0.15, 'rgba(64,150,232,0.18)', 0.4, 'rgba(60,145,230,0.45)', 0.7, 'rgba(55,138,226,0.7)', 1, 'rgba(50,130,222,0.85)'],
+          'heatmap-color': ['interpolate', ['linear'], ['heatmap-density'], 0, 'rgba(40,170,200,0)', 0.15, 'rgba(40,170,200,0.16)', 0.4, 'rgba(36,160,196,0.42)', 0.7, 'rgba(32,152,192,0.65)', 1, 'rgba(28,145,188,0.8)'],
         } }, first);
         m.addLayer({ id: 'water_waves_bd', type: 'fill', source: 'openmaptiles', 'source-layer': 'water', paint: { 'fill-pattern': 'gm-waves-bd' } }, first);
         // opacité < 1 : la terre est dessinée dans le même passage que la carte de chaleur, donc bien par-dessus
@@ -630,6 +630,26 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         m.addLayer({ id: 'terre-bd-rive', type: 'line', source: 'terre-bd', layout: { 'line-join': 'round' },
           paint: { 'line-color': '#ffffff', 'line-opacity': 1, 'line-width': ['interpolate', ['linear'], ['zoom'], 6, 1.6, 10, 3, 14, 5] } }, first);
       }
+      // Vue du ciel : quelques nuages légers et flous (accrochés à la carte) et deux ou trois mouettes
+      if (!m.__clouds) {
+        const host = m.getCanvasContainer();
+        const o = document.createElement('div');
+        o.className = 'gm-sky';
+        const CLOUDS = [[-5.45, 48.62, 1.2], [-5.25, 47.95, 1], [-4.75, 47.55, 1.3], [-3.75, 47.5, 0.9], [-4.35, 49.0, 1.1], [-5.7, 48.25, 0.8], [-3.5, 48.95, 1]];
+        const GULLS = [[-5.05, 48.2], [-4.95, 48.24], [-4.3, 47.72]];
+        o.innerHTML = CLOUDS.map(() => '<i class="gm-cloud"><b></b><b></b><b></b><b></b></i>').join('') + GULLS.map(() => '<svg class="gm-gull" viewBox="0 0 22 10"><path d="M1 8 Q6 1 11 7 Q16 1 21 8"/></svg>').join('');
+        host.appendChild(o);
+        const els = [...o.children];
+        const place = () => {
+          const k = 2 ** (m.getZoom() - m.__home.zoom); // taille relative à la vue 100 %
+          CLOUDS.forEach(([lng, lat, s], i) => { const q = m.project([lng, lat]); els[i].style.transform = `translate(${q.x}px, ${q.y}px) scale(${(s * Math.min(k, 3)).toFixed(3)})`; });
+          GULLS.forEach(([lng, lat], j) => { const q = m.project([lng, lat]); els[CLOUDS.length + j].style.transform = `translate(${q.x}px, ${q.y}px)`; });
+          o.style.opacity = k > 4 ? Math.max(0, 1 - (k - 4) / 3) : 1; // les nuages s'effacent quand on zoome fort
+        };
+        m.on('move', place); place();
+        m.__clouds = o;
+      }
+      m.__clouds.style.display = bd ? '' : 'none';
       ['cote-bd', 'water_waves_bd', 'terre-bd', 'terre-bd-rive'].forEach((id) => { if (m.getLayer(id)) m.setLayoutProperty(id, 'visibility', bd ? 'visible' : 'none'); });
       // Carte très épurée : on masque les détails (bâtiments, petites routes, voies ferrées, limites communales)
       const CLEAN = m.getStyle().layers.filter((l) => /^(park|building|road_(minor|service|path|major_rail|transit_rail|link)|bridge_(street|service|path|major_rail|transit_rail|link)|boundary_3|highway-name-minor|landuse_residential)/.test(l.id)).map((l) => l.id);

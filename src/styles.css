@@ -2894,3 +2894,15 @@ svg.type-icon { fill: none !important; flex: 0 0 auto; }
 /* Carte de lieu survolée dans la colonne : nom affiché sur le repère */
 .map .gm-marker.is-hinted { z-index: 5; }
 .map .gm-marker.is-hinted:not(:hover) .gm-marker-label { display: inline-flex !important; background: #111 !important; color: #fff !important; font-size: 13px !important; line-height: 1.2 !important; padding: 6px 11px !important; border-radius: 8px !important; box-shadow: 0 2px 8px rgba(17,17,17,.25) !important; }
+
+/* Thème BD « vue du ciel » : nuages doux et flous, mouettes */
+.gm-sky { position: absolute; inset: 0; pointer-events: none; z-index: 1; overflow: hidden; transition: opacity .3s; }
+.gm-cloud { position: absolute; left: -70px; top: -30px; width: 140px; height: 60px; transform-origin: 70px 30px; opacity: .55; filter: blur(5px); }
+.gm-cloud b { position: absolute; border-radius: 50%; background: radial-gradient(circle at 45% 40%, #fff 0 45%, rgba(255,255,255,.75) 65%, rgba(255,255,255,0) 72%); }
+.gm-cloud b:nth-child(1) { left: 0; top: 22px; width: 62px; height: 38px; }
+.gm-cloud b:nth-child(2) { left: 30px; top: 4px; width: 60px; height: 52px; }
+.gm-cloud b:nth-child(3) { left: 70px; top: 14px; width: 58px; height: 44px; }
+.gm-cloud b:nth-child(4) { left: 18px; top: 30px; width: 104px; height: 30px; }
+.gm-cloud::after { content: ''; position: absolute; left: 20px; top: 70px; width: 110px; height: 26px; border-radius: 50%; background: rgba(20,70,100,.18); filter: blur(10px); }
+.gm-gull { position: absolute; left: -9px; top: -4px; width: 18px; height: 8px; overflow: visible; }
+.gm-gull path { fill: none; stroke: rgba(255,255,255,.85); stroke-width: 1.8; stroke-linecap: round; }
