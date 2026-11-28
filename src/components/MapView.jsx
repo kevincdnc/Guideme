@@ -466,8 +466,8 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     m.once('load', () => {
       // Vue par défaut = 100 % ; on ne peut pas dézoomer en dessous de 70 %
       m.__home = { center: m.getCenter(), zoom: m.getZoom() };
-      // Vue de départ : 110 % sur ordinateur (100 % reste la référence de l'indicateur de zoom)
-      m.__start = { center: m.__home.center, zoom: m.__home.zoom + (window.innerWidth >= 900 ? Math.log2(1.1) : 0) };
+      // Vue de départ : 90 % sur ordinateur (100 % reste la référence de l'indicateur de zoom)
+      m.__start = { center: m.__home.center, zoom: m.__home.zoom + (window.innerWidth >= 900 ? Math.log2(0.9) : 0) };
       if (window.innerWidth >= 900) m.jumpTo({ zoom: m.__start.zoom });
       m.setMinZoom(m.getZoom() + Math.log2(0.7));
       onZoom();
@@ -661,7 +661,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         o.className = 'gm-sky';
         const rnd = () => Math.random();
         // haut-gauche dans le coin, haut-droite à cheval sur la baie de Morlaix, bas-gauche sur le Cap Sizun, bas-droite sur Concarneau
-        const clouds = [[-1, -1, [-5.55, 48.92]], [1, -1, [-3.78, 48.8]], [-1, 1, [-4.78, 47.9]], [1, 1, [-3.82, 47.76]]].map(([sx, sy, g]) => ({ sx, sy, g, s: 1.75 + rnd() * 0.25 }));
+        const clouds = [[-1, -1, [-5.05, 48.66]], [1, -1, [-3.82, 48.78]], [-1, 1, [-4.72, 47.97]], [1, 1, [-3.86, 47.8]]].map(([sx, sy, g]) => ({ sx, sy, g, s: 1.45 + rnd() * 0.25, dy: (rnd() - 0.5) * 40 }));
         const GULLS = [[-5.05, 48.2], [-4.95, 48.24], [-4.3, 47.72]];
         const cloudPath = () => {
           const n = 3 + Math.floor(rnd() * 3), x0 = 40, x1 = 280, base = 112;
@@ -698,19 +698,23 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         let last = '';
         const place = () => {
           if (o.style.display === 'none') return;
-          const k = 2 ** (m.getZoom() - m.__home.zoom) / 1.1; // 1 = vue de départ (110 %)
+          const r = 2 ** (m.getZoom() - m.__home.zoom); // 1 = 100 % ; ouverture à 90 %
           const W = m.getCanvas().clientWidth, H = m.getCanvas().clientHeight;
           const vl = window.innerWidth >= 900 ? Math.min(W * 0.5, 480) : 0; // colonne de navigation
-          const cx = (vl + W) / 2, vw = W - vl, cy = H / 2;
-          const push = Math.max(0, k - 1) * 1.4; // en zoomant : chacun file vers son coin
-          clouds.forEach((cl, i) => {
-            const q = m.project(cl.g); // accroché à la carte (en dézoomant il reste à sa place)
-            const x = q.x + cl.sx * push * vw * 0.5, y = q.y + cl.sy * push * H * 0.5;
-            const sc = cl.s * (k < 1 ? k : Math.pow(k, 0.9));
-            els[i].style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0) scale(${(sc * 1.3).toFixed(3)}, ${sc.toFixed(3)})`;
-          });
-          // transparents vers 70 % ; s'effacent entre 110 et ~170 %
-          o.style.opacity = (k < 1 ? Math.max(0, (k - 0.64) / 0.36) : Math.max(0, 1 - (k - 1) / 0.55)).toFixed(3);
+          const vw = W - vl;
+          const f = Math.max(0, Math.min(1, (r - 1) / 0.1)); // de 100 à 110 % : départ vers les coins
+          const op = r < 0.9 ? Math.max(0, (r - 0.7) / 0.2) : 1 - f; // s'estompent en dézoomant, et en partant
+          o.style.visibility = op <= 0.01 ? 'hidden' : '';
+          if (op > 0.01) {
+            const push = f * f * 0.9; // départ rapide en fin de course
+            clouds.forEach((cl, i) => {
+              const q = m.project(cl.g); // accroché à la carte : en dézoomant il reste à sa place
+              const x = q.x + cl.sx * push * vw, y = q.y + cl.dy + cl.sy * push * H;
+              const sc = cl.s * (r / 0.9) * (1 + f * 0.6); // grossit en zoomant
+              els[i].style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0) scale(${(sc * 1.3).toFixed(3)}, ${sc.toFixed(3)})`;
+            });
+          }
+          o.style.opacity = op.toFixed(3);
           GULLS.forEach(([lng, lat], j) => { const q = m.project([lng, lat]); els[4 + j].style.transform = `translate3d(${q.x.toFixed(1)}px, ${q.y.toFixed(1)}px, 0)`; });
         };
         m.on('move', place); m.on('resize', place); place();
