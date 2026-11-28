@@ -563,7 +563,15 @@ function TagBar({ value, onChange, places, wrap, query, onQuery, visitedCount = 
 // Indicateur de zoom (en haut à gauche de la carte) : apparaît en fondu pendant le zoom,
 // s'efface ~2,5 s après. 100 % = vue par défaut du Finistère. En dessous : taille des lieux.
 const MARKER_MODES = [['medium', 'Points'], ['app', 'Icônes'], ['bd', 'BD']]; // styles des lieux sur la carte
-function ZoomChip({ zoom, left, markerSize, onMarkerSize }) {
+// Niveau de zoom partagé sans faire re-rendre toute l'application à chaque image du zoom
+function createZoomStore() {
+  let v = null; const subs = new Set();
+  return { set: (x) => { v = x; subs.forEach((f) => f(x)); }, get: () => v, sub: (f) => { subs.add(f); return () => subs.delete(f); } };
+}
+function ZoomChip({ store, left, markerSize, onMarkerSize }) {
+  // seul ce petit composant se met à jour pendant le zoom (et seulement quand le pourcentage change)
+  const [zoom, setZoom] = useState(() => store.get());
+  useEffect(() => store.sub((z) => setZoom((prev) => (prev && z && Math.round(2 ** (prev.z - prev.z0) * 100) === Math.round(2 ** (z.z - z.z0) * 100) ? prev : z))), [store]);
   const [shown, setShown] = useState(false);
   const hover = useRef(false);
   const timer = useRef(0);
@@ -614,7 +622,7 @@ function ZoomChip({ zoom, left, markerSize, onMarkerSize }) {
 }
 
 export default function App() {
-  const [zoomInfo, setZoomInfo] = useState(null);
+  const zoomStore = useMemo(createZoomStore, []);
   // Lieux sur la carte : « medium » = points (par défaut), « large » = repères
   const [markerSize, setMarkerSizeState] = useState(() => { try { const v = localStorage.getItem('guideme:markers-mode'); return ['app', 'bd'].includes(v) ? v : 'medium'; } catch { return 'medium'; } });
   const setMarkerSize = (v) => { setMarkerSizeState(v); try { localStorage.setItem('guideme:markers-mode', v); } catch { /* ignore */ } };
@@ -774,7 +782,7 @@ export default function App() {
 
   return (
     <div ref={appRef} className={`app ${place ? 'has-guide' : ''} ${tag === 'visited' ? 'is-visited-filter' : ''}`} style={{ '--panel-w': `${panelW}px` }}>
-      <MapView markerSize={markerSize} onZoomChange={setZoomInfo} ref={mapRef} places={PLACES} selectedId={selected} onSelect={select} padding={padding} pois={selected ? getPlace(selected)?.pois : null} visibleIds={visible.map((p) => p.id)} visitedIds={visited} onToggleVisited={toggleVisited} wantedIds={wanted} onToggleWanted={toggleWanted} onOpenPlace={open} />
+      <MapView markerSize={markerSize} onZoomChange={zoomStore.set} ref={mapRef} places={PLACES} selectedId={selected} onSelect={select} padding={padding} pois={selected ? getPlace(selected)?.pois : null} visibleIds={visible.map((p) => p.id)} visitedIds={visited} onToggleVisited={toggleVisited} wantedIds={wanted} onToggleWanted={toggleWanted} onOpenPlace={open} />
 
       {!desktop && !place && (
         <header className="topbar">
@@ -783,7 +791,7 @@ export default function App() {
         </header>
       )}
 
-      {desktop && <ZoomChip zoom={zoomInfo} left={SIDEBAR_W + 12} markerSize={markerSize} onMarkerSize={setMarkerSize} />}
+      {desktop && <ZoomChip store={zoomStore} left={SIDEBAR_W + 12} markerSize={markerSize} onMarkerSize={setMarkerSize} />}
       <div className="map-tools">
         <div className="tool-group">
           <MapSettings mode={markerSize} />

@@ -643,7 +643,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         m.addSource('cote-pts-bd', { type: 'geojson', data: `${import.meta.env.BASE_URL}territoires/cote-points.json` });
         m.addLayer({ id: 'cote-bd', type: 'heatmap', source: 'cote-pts-bd', paint: {
           'heatmap-radius': ['interpolate', ['exponential', 1.6], ['zoom'], 6, 32, 9, 88, 12, 260, 15, 720],
-          'heatmap-intensity': ['interpolate', ['exponential', 1.6], ['zoom'], 6, 0.03, 9, 0.06, 12, 0.18, 15, 0.5],
+          'heatmap-intensity': ['interpolate', ['exponential', 1.6], ['zoom'], 6, 0.085, 9, 0.17, 12, 0.5, 15, 1.4],
           'heatmap-weight': 1,
           'heatmap-opacity': 0.9,
           'heatmap-color': ['interpolate', ['linear'], ['heatmap-density'], 0, 'rgba(70,160,240,0)', 0.15, 'rgba(70,160,240,0.18)', 0.4, 'rgba(62,150,236,0.42)', 0.7, 'rgba(55,140,230,0.65)', 1, 'rgba(48,130,224,0.8)'],
@@ -657,20 +657,18 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         m.addLayer({ id: 'rive-29', type: 'line', source: 'rive-29', layout: { 'line-join': 'round' },
           paint: { 'line-color': '#ffffff', 'line-opacity': 1, 'line-width': ['interpolate', ['linear'], ['zoom'], 6, 1.6, 10, 3, 14, 5] } }, first);
       }
-      // Vue du ciel : nuages placés au hasard autour du Finistère (vue 70–110 %), qui dérivent très lentement
-      // et s'écartent doucement vers les bords quand on zoome au-delà de 110 %.
+      // Vue du ciel : 4 gros nuages aux coins de la partie visible (référence : vue 110 %).
+      // Performances : chaque nuage est dessiné une seule fois en image (flou compris) ; ensuite on ne fait que
+      // le déplacer / l'agrandir (transform, géré par la carte graphique), uniquement quand la carte bouge.
+      // La dérive horizontale est une animation CSS (aucun calcul JavaScript en continu).
       if (!m.__clouds) {
         const host = m.getCanvasContainer();
         const o = document.createElement('div');
         o.className = 'gm-sky';
-        const N = 4;
         const rnd = () => Math.random();
-        // décalage par rapport au centre du Finistère, en fraction de la taille de la carte
-        // un nuage par coin : haut-gauche, haut-droite, bas-gauche, bas-droite
-        const clouds = [[-1, -1], [1, -1], [-1, 1], [1, 1]].map(([sx, sy]) => ({ sx, sy, s: 2.3 + rnd() * 0.4, jx: (rnd() - 0.5) * 0.06, v: (0.0012 + rnd() * 0.0012) * (rnd() < 0.5 ? -1 : 1) }));
+        const clouds = [[-1, -1], [1, -1], [-1, 1], [1, 1]].map(([sx, sy]) => ({ sx, sy, s: 2.3 + rnd() * 0.35, jx: (rnd() - 0.5) * 0.05 }));
         const GULLS = [[-5.05, 48.2], [-4.95, 48.24], [-4.3, 47.72]];
-        // chaque nuage : silhouette « cumulus » arrondie (bosses de tailles aléatoires sur une base plate et douce)
-        const cloudSvg = (i) => {
+        const cloudPath = () => {
           const n = 3 + Math.floor(rnd() * 3), x0 = 40, x1 = 280, base = 112;
           const xs = [x0]; for (let j = 1; j < n; j++) xs.push(x0 + ((x1 - x0) * j) / n + (rnd() - 0.5) * 30); xs.push(x1);
           const ys = xs.map((x, j) => (j === 0 || j === xs.length - 1 ? base - 18 : base - 34 - rnd() * 30));
@@ -680,37 +678,51 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
             d += ` C${(xs[j - 1] - w * 0.15).toFixed(0)} ${(ys[j - 1] - h).toFixed(0)} ${(xs[j] + w * 0.15).toFixed(0)} ${(ys[j] - h).toFixed(0)} ${xs[j].toFixed(0)} ${ys[j].toFixed(0)}`;
           }
           d += ` C${x1 + 22} ${ys[ys.length - 1] + 4} ${x1 + 26} ${base} ${x1} ${base}`;
-          // dessous ondulé : petites bosses arrondies de droite à gauche
           const m2 = 3 + Math.floor(rnd() * 3); let px = x1;
           for (let j = 1; j <= m2; j++) { const nx = x1 - ((x1 - x0) * j) / m2, dip = 8 + rnd() * 10; d += ` C${(px - 6).toFixed(0)} ${(base + dip).toFixed(0)} ${(nx + 6).toFixed(0)} ${(base + dip).toFixed(0)} ${nx.toFixed(0)} ${base}`; px = nx; }
-          d += 'Z';
-          return `<svg class="gm-cloud" viewBox="0 0 320 160" width="320" height="160"><defs><filter id="cf${i}" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur stdDeviation="10"/></filter></defs><g filter="url(#cf${i})"><path d="${d}" transform="translate(8 18)" fill="rgba(20,70,110,.14)"/><path d="${d}" fill="#fff"/><path d="${d}" fill="none" stroke="rgba(200,225,245,.9)" stroke-width="6" transform="translate(0 4)" clip-path="none" opacity=".5"/></g></svg>`;
+          return d + 'Z';
         };
-        o.innerHTML = clouds.map((_, i) => cloudSvg(i)).join('') + GULLS.map(() => '<svg class="gm-gull" viewBox="0 0 22 10"><path d="M1 8 Q6 1 11 7 Q16 1 21 8"/></svg>').join('');
+        // image du nuage (2× pour rester net une fois agrandi), flou intégré une fois pour toutes
+        const cloudImage = (el) => {
+          const d = cloudPath();
+          const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 160" width="640" height="320"><defs><filter id="f" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur stdDeviation="10"/></filter></defs><g filter="url(#f)"><path d="${d}" transform="translate(8 18)" fill="rgba(20,70,110,.14)"/><path d="${d}" fill="#fff"/></g></svg>`;
+          const img = new Image();
+          img.onload = () => {
+            try {
+              const c = document.createElement('canvas'); c.width = 640; c.height = 320;
+              c.getContext('2d').drawImage(img, 0, 0); el.src = c.toDataURL('image/png');
+            } catch (e) { el.src = img.src; }
+          };
+          img.src = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+        };
+        o.innerHTML = clouds.map((cl, i) => `<div class="gm-cloud-pos"><img class="gm-cloud" alt="" style="animation-duration:${(46 + rnd() * 30).toFixed(0)}s;animation-delay:-${(rnd() * 40).toFixed(0)}s;animation-direction:${i % 2 ? 'alternate' : 'alternate-reverse'}"></div>`).join('')
+          + GULLS.map(() => '<svg class="gm-gull" viewBox="0 0 22 10"><path d="M1 8 Q6 1 11 7 Q16 1 21 8"/></svg>').join('');
         host.appendChild(o); // devant la carte et les repères (on traverse les nuages en zoomant)
         const els = [...o.children];
-        let t0 = performance.now();
+        els.slice(0, 4).forEach((el) => cloudImage(el.firstChild));
+        let last = '';
         const place = () => {
+          if (o.style.display === 'none') return;
           const k = 2 ** (m.getZoom() - m.__home.zoom) / 1.1; // 1 = vue de départ (110 %)
           const W = m.getCanvas().clientWidth, H = m.getCanvas().clientHeight;
           const vl = window.innerWidth >= 900 ? Math.min(W * 0.5, 480) : 0; // colonne de navigation
           const cx = (vl + W) / 2, vw = W - vl, cy = H / 2;
-          const t = (performance.now() - t0) / 1000;
           const out = 1 + Math.max(0, k - 1) * 1.6; // en zoomant : chacun file vers son coin
-          clouds.forEach((cl, i) => {
-            const drift = (((cl.v * t + 0.03) % 0.06) + 0.06) % 0.06 - 0.03; // très légère dérive horizontale
-            const x = cx + (cl.sx * 0.4 + cl.jx + drift) * vw * out;
-            const y = cy + cl.sy * 0.4 * H * out;
-            const sc = cl.s * (k < 1 ? k : Math.pow(k, 0.9)); // en dézoomant : plus petits, sur place
-            els[i].style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px) scale(${sc.toFixed(3)})`;
-          });
-          GULLS.forEach(([lng, lat], j) => { const q = m.project([lng, lat]); els[N + j].style.transform = `translate(${q.x}px, ${q.y}px)`; });
-          // en dézoomant ils s'effacent (transparents vers 70 %), au fort zoom aussi
-          o.style.opacity = k < 1 ? Math.max(0, (k - 0.64) / 0.36) : Math.max(0, 1 - (k - 1) / 0.6); // 0 vers 70 % ; s'effacent entre 110 et ~180 %
+          const key = `${k.toFixed(4)}|${W}|${H}`;
+          if (key !== last) {
+            last = key;
+            clouds.forEach((cl, i) => {
+              const x = cx + (cl.sx * 0.3 + cl.jx) * vw * out, y = cy + cl.sy * 0.42 * H * out;
+              const sc = cl.s * (k < 1 ? k : Math.pow(k, 0.9)); // en dézoomant : plus petits, sur place
+              els[i].style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0) scale(${(sc * 1.35).toFixed(3)}, ${sc.toFixed(3)})`;
+            });
+            // transparents vers 70 % ; s'effacent entre 110 et ~180 %
+            o.style.opacity = (k < 1 ? Math.max(0, (k - 0.64) / 0.36) : Math.max(0, 1 - (k - 1) / 0.6)).toFixed(3);
+          }
+          GULLS.forEach(([lng, lat], j) => { const q = m.project([lng, lat]); els[4 + j].style.transform = `translate3d(${q.x.toFixed(1)}px, ${q.y.toFixed(1)}px, 0)`; });
         };
-        const loop = () => { if (o.style.display !== 'none') place(); m.__cloudRaf = requestAnimationFrame(loop); };
-        loop();
-        m.__clouds = o;
+        m.on('move', place); m.on('resize', place); place();
+        m.__clouds = o; m.__placeClouds = place;
       }
       // Finistère un peu plus vert (léger voile vert limité au département)
       if (bd && !m.getLayer('finistere-vert')) {
@@ -719,9 +731,10 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       }
       if (m.getLayer('finistere-vert')) m.setLayoutProperty('finistere-vert', 'visibility', bd ? 'visible' : 'none');
       m.__clouds.style.display = bd ? '' : 'none';
+      if (bd) m.__placeClouds?.();
       ['cote-bd', 'water_waves_bd', 'terre-bd', 'terre-bd-rive', 'rive-29'].forEach((id) => { if (m.getLayer(id)) m.setLayoutProperty(id, 'visibility', bd ? 'visible' : 'none'); });
       // Carte très épurée : on masque les détails (bâtiments, petites routes, voies ferrées, limites communales)
-      const CLEAN = m.getStyle().layers.filter((l) => /^(park|building|road_(minor|service|path|major_rail|transit_rail|link)|bridge_(street|service|path|major_rail|transit_rail|link)|boundary_3|highway-name-minor|landuse_residential)/.test(l.id)).map((l) => l.id);
+      const CLEAN = m.getStyle().layers.filter((l) => /^(hillshade|park|building|road_(minor|service|path|major_rail|transit_rail|link)|bridge_(street|service|path|major_rail|transit_rail|link)|boundary_3|highway-name-minor|landuse_residential)/.test(l.id)).map((l) => l.id);
       CLEAN.forEach((id) => { if (!m.__vis) m.__vis = {}; if (!(id in m.__vis)) m.__vis[id] = m.getLayoutProperty(id, 'visibility') || 'visible'; m.setLayoutProperty(id, 'visibility', bd ? 'none' : m.__vis[id]); });
       // L'eau d'OpenMapTiles ne sert plus qu'aux lacs et rivières (au-dessus de la terre)
       if (!('water' in (m.__filt || {}))) { m.__filt = { water: m.getFilter('water') }; }
