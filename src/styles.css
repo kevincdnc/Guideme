@@ -2920,3 +2920,9 @@ svg.type-icon { fill: none !important; flex: 0 0 auto; }
 .profile-menu .profile-title em { margin-left: auto; font-style: normal; font-family: var(--font); font-size: 12px; font-weight: 700; color: rgba(255,255,255,.72); background: rgba(255,255,255,.1); padding: 4px 7px; border-radius: 6px; min-width: 24px; text-align: center; font-variant-numeric: tabular-nums; }
 .profile-menu ul { display: grid; gap: 4px; margin: 0 0 6px !important; }
 .profile-menu .profile-more { margin-top: 6px; }
+
+/* Voile de chargement : la carte apparaît d'un coup, une fois prête */
+.map-veil { position: absolute; inset: 0; z-index: 20; background: #e8eef2; display: grid; place-items: center; transition: opacity .5s ease; pointer-events: none; }
+.map-veil span { width: 42px; height: 42px; border-radius: 50%; border: 3px solid rgba(17,17,17,.12); border-top-color: rgba(17,17,17,.45); animation: veil-spin .9s linear infinite; }
+.map-veil.is-gone { opacity: 0; }
+@keyframes veil-spin { to { transform: rotate(360deg); } }

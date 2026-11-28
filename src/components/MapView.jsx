@@ -102,8 +102,8 @@ const BD_PAINT = [
   ['hillshade', 'hillshade-exaggeration', 0.2],
   ['voile', 'fill-opacity', 0],
   // noms en brun foncé tiré du jaune GuideMe (côté authentique, « nature »), halo crème
-  ['label_city', 'text-color', '#3b2714'], ['label_town', 'text-color', '#3b2714'], ['label_village', 'text-color', '#4d3720'], ['label_other', 'text-color', '#6a5642'],
-  ['label_city_capital', 'text-color', '#3b2714'],
+  ['label_city', 'text-color', '#2a190a'], ['label_town', 'text-color', '#2a190a'], ['label_village', 'text-color', '#382412'], ['label_other', 'text-color', '#54412e'],
+  ['label_city_capital', 'text-color', '#2a190a'],
   ['label_city', 'text-halo-color', '#ffffff'], ['label_town', 'text-halo-color', '#ffffff'], ['label_village', 'text-halo-color', '#ffffff'], ['label_other', 'text-halo-color', '#ffffff'], ['label_city_capital', 'text-halo-color', '#ffffff'],
   ['water_name_point_label', 'text-color', '#3d7fc4'], ['water_name_line_label', 'text-color', '#3d7fc4'],
 ];
@@ -325,6 +325,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       });
       if (m.getLayer('territoire-voile')) m.setPaintProperty('territoire-voile', 'fill-opacity', tagId ? 0.5 : 0);
     },
+    replayIntro() { map.current?.__intro?.(); },
     // Vue par défaut (100 %) : utilisée quand la popup de progression s'ouvre
     goHome() {
       const m = map.current;
@@ -426,6 +427,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     });
     m.touchZoomRotate.disableRotation();
     if (box.current) box.current.__map = m; // accès pour les captures et réglages de carte
+    if (box.current && !box.current.querySelector('.map-veil')) { const v = document.createElement('div'); v.className = 'map-veil'; v.innerHTML = '<span></span>'; box.current.appendChild(v); }
     m.addControl(new maplibregl.AttributionControl({ compact: true }), 'bottom-right');
     // Crédits de la carte : toujours repliés au départ (bouton « i » discret)
     const foldAttrib = () => {
@@ -468,10 +470,27 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     m.once('load', () => {
       // Vue par défaut = 100 % ; on ne peut pas dézoomer en dessous de 70 %
       m.__home = { center: m.getCenter(), zoom: m.getZoom() };
-      // Vue de départ : 90 % sur ordinateur (100 % reste la référence de l'indicateur de zoom)
-      m.__start = { center: m.__home.center, zoom: m.__home.zoom + (window.innerWidth >= 900 ? Math.log2(0.9) : 0) };
-      if (window.innerWidth >= 900) m.jumpTo({ zoom: m.__start.zoom });
-      m.setMinZoom(m.getZoom() + Math.log2(0.7));
+      // Vue de départ : 110 % sur ordinateur (100 % reste la référence de l'indicateur de zoom).
+      // On entre « dans les nuages » à 100 % puis une courte animation amène à 110 % (m.__intro).
+      const desk = window.innerWidth >= 900;
+      m.__start = { center: m.__home.center, zoom: m.__home.zoom + (desk ? Math.log2(1.1) : 0) };
+      m.setMinZoom(m.__home.zoom + Math.log2(0.7));
+      m.__intro = () => {
+        if (!desk) return;
+        m.stop();
+        m.jumpTo({ center: m.__home.center, zoom: m.__home.zoom, padding: { top: 0, right: 0, bottom: 0, left: 0 } });
+        m.easeTo({ zoom: m.__start.zoom, duration: 1100, easing: (t) => 1 - (1 - t) ** 3, essential: true });
+      };
+      // Tout apparaît d'un coup : un voile couvre la carte jusqu'à ce que le thème et les tuiles soient prêts
+      const reveal = () => {
+        if (m.__revealed) return; m.__revealed = true;
+        m.__intro();
+        const v = box.current?.querySelector('.map-veil');
+        if (v) { v.classList.add('is-gone'); setTimeout(() => v.remove(), 600); }
+      };
+      const waitTheme = () => { if (m.__themed) m.once('idle', reveal); else setTimeout(waitTheme, 60); };
+      waitTheme();
+      setTimeout(reveal, 5000); // filet de sécurité
       onZoom();
       m.addImage('gm-waves', patternImage(drawWaves, 88), { pixelRatio: 2 });
       m.addImage('gm-trees', patternImage(drawTrees, 40), { pixelRatio: 2 });
@@ -625,7 +644,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       // noms de lieux (villes, villages) : 36 % plus petits ; mers et rivières : 20 %
       const small = (v, k) => (typeof v === 'number' ? v * k : Array.isArray(v) && v[0] === 'interpolate' ? v.map((x, i) => (i > 3 && i % 2 === 1 && typeof x === 'number' ? +(x * k).toFixed(2) : x)) : v);
       Object.entries(m.__fonts).forEach(([id, [f, size]]) => {
-        try { m.setLayoutProperty(id, 'text-font', markerSize === 'bd' ? ['Mochiy Pop One Regular'] : f); if (size !== undefined) m.setLayoutProperty(id, 'text-size', markerSize === 'bd' ? small(size, /^label_/.test(id) ? 0.36 : 0.56) : size); } catch (e) { /* calque absent */ }
+        try { m.setLayoutProperty(id, 'text-font', markerSize === 'bd' ? ['Mochiy Pop One Regular'] : f); if (size !== undefined) m.setLayoutProperty(id, 'text-size', markerSize === 'bd' ? small(size, /^label_/.test(id) ? 0.29 : 0.56) : size); } catch (e) { /* calque absent */ }
       });
       return true;
     };
@@ -642,7 +661,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         m.addSource('terre-bd', { type: 'geojson', data: `${import.meta.env.BASE_URL}territoires/terre.json`, tolerance: 0.25 });
         // Dégradé côtier : image pré-calculée (halo bleu autour des terres, îles comprises, sans relier les côtes).
         // Une seule image fixe, posée sur la carte : aucun calcul pendant le zoom.
-        m.addSource('cote-bd', { type: 'image', url: `${import.meta.env.BASE_URL}territoires/cote-glow.webp`, coordinates: [[-6.3, 49.5], [-0.9, 49.5], [-0.9, 46.7], [-6.3, 46.7]] });
+        m.addSource('cote-bd', { type: 'image', url: `${import.meta.env.BASE_URL}territoires/cote-glow.webp?v=2`, coordinates: [[-6.3, 49.5], [-0.9, 49.5], [-0.9, 46.7], [-6.3, 46.7]] });
         m.addLayer({ id: 'cote-bd', type: 'raster', source: 'cote-bd', paint: { 'raster-opacity': 1, 'raster-resampling': 'linear', 'raster-fade-duration': 0 } }, first);
         m.addLayer({ id: 'water_waves_bd', type: 'fill', source: 'openmaptiles', 'source-layer': 'water', paint: { 'fill-pattern': 'gm-waves-bd' } }, first);
         // opacité < 1 : la terre est dessinée dans le même passage que la carte de chaleur, donc bien par-dessus
@@ -665,7 +684,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         // haut-gauche dans le coin, haut-droite à cheval sur la baie de Morlaix, bas-gauche sur le Cap Sizun, bas-droite sur Concarneau
         const clouds = [[-1, -1, [-5.05, 48.66], 0, 20], [1, -1, [-3.82, 48.78], 300, 12], [-1, 1, [-4.72, 47.8], 0, 25], [1, 1, [-3.86, 47.97], 60, -40]].map(([sx, sy, g, ox, oy]) => ({ sx, sy, g, ox, oy, s: 1.45 + rnd() * 0.25 }));
         // ox / oy : réglage fin de la position à l'ouverture (pixels, vue 90 %)
-        const GULLS = [[-5.05, 48.2], [-4.95, 48.24], [-4.3, 47.72]];
+        const GULLS = [];
         const cloudPath = () => {
           const n = 3 + Math.floor(rnd() * 3), x0 = 40, x1 = 280, base = 112;
           const xs = [x0]; for (let j = 1; j < n; j++) xs.push(x0 + ((x1 - x0) * j) / n + (rnd() - 0.5) * 30); xs.push(x1);
@@ -736,6 +755,14 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       }
       if (m.getLayer('finistere-vert')) m.setLayoutProperty('finistere-vert', 'visibility', bd ? 'visible' : 'none');
       m.__clouds.style.display = bd ? '' : 'none';
+      // couleurs mer / terre du thème BD : réglage enregistré, sinon valeurs par défaut (appliquées avant l'affichage)
+      if (bd) {
+        let t = {}; try { t = JSON.parse(localStorage.getItem('guideme:tuner-bd') || '{}'); } catch (e) { /* stockage indisponible */ }
+        const sea = /^#[0-9a-f]{6}$/i.test(t.mer || '') && !['#81c8ff', '#8fe0e6', '#80c8ff', '#a6d3f5'].includes(t.mer) ? t.mer : '#b8e0ff';
+        m.setPaintProperty('background', 'background-color', sea); m.getContainer().style.background = sea;
+        if (/^#[0-9a-f]{6}$/i.test(t.terre || '') && m.getLayer('terre-bd')) m.setPaintProperty('terre-bd', 'fill-color', t.terre);
+      }
+      m.__themed = true;
       if (bd) m.__placeClouds?.();
       ['cote-bd', 'water_waves_bd', 'terre-bd', 'terre-bd-rive', 'rive-29'].forEach((id) => { if (m.getLayer(id)) m.setLayoutProperty(id, 'visibility', bd ? 'visible' : 'none'); });
       // Carte très épurée : on masque les détails (bâtiments, petites routes, voies ferrées, limites communales)

@@ -162,6 +162,7 @@ function ProgressOutline({ pct }) {
 // Progression : part des lieux du Finistère déjà visités. Apparaît au premier lieu coché.
 function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, onFocusType }) {
   const [open, setOpen] = useState(false);
+  const hoverProgress = useHoverOpen(setOpen);
   const [terr, setTerr] = useState(null);
   const menuRef = useRef(null);
   // Fermeture de la popup : la zone du territoire disparaît de la carte
@@ -209,7 +210,7 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
     return () => document.removeEventListener('pointerdown', close);
   }, [open]);
   return (
-    <div className="progress" ref={boxRef}>
+    <div className="progress" ref={boxRef} {...hoverProgress}>
       <button className={`progress-btn ${open ? 'is-open' : ''}`} onClick={() => setOpen((o) => !o)} aria-expanded={open} aria-label={`Ta progression : ${done.length} lieux visités sur ${places.length}`}>
         <img className="progress-flag" src={`${import.meta.env.BASE_URL}territoires/finistere.svg`} alt="" />
         <ProgressOutline pct={pct} />
@@ -312,6 +313,18 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
   );
 }
 
+// Ouverture au survol (ordinateur, souris) avec un petit délai de fermeture pour passer du bouton au menu
+function useHoverOpen(setOpen) {
+  const t = useRef(0);
+  const can = typeof window !== 'undefined' && window.matchMedia?.('(hover: hover) and (pointer: fine)').matches;
+  useEffect(() => () => clearTimeout(t.current), []);
+  if (!can) return {};
+  return {
+    onMouseEnter: () => { clearTimeout(t.current); t.current = setTimeout(() => setOpen(true), 80); },
+    onMouseLeave: () => { clearTimeout(t.current); t.current = setTimeout(() => setOpen(false), 260); },
+  };
+}
+
 // Recherche sans accents ni majuscules : nom, commune, catégorie et tags
 const norm = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const searchText = (p) => norm([p.title, p.shortTitle, p.commune, p.category, ...(p.tags || []).map((id) => TAG_BY_ID[id]?.label)].join(' '));
@@ -343,6 +356,7 @@ function ProfileMenu({ onOpen, onAccount }) {
   const [visitedIds, toggleVisitedId] = useVisited();
   const initials = (() => { try { return localStorage.getItem(INITIALS_KEY) || ''; } catch (e) { return ''; } })();
   const [open, setOpen] = useState(false);
+  const hoverProfile = useHoverOpen(setOpen);
   const boxRef = useRef(null);
   useEffect(() => {
     if (!open) return;
@@ -353,7 +367,7 @@ function ProfileMenu({ onOpen, onAccount }) {
   const list = fav.map((id) => getPlace(id)).filter(Boolean);
   const visitedList = visitedIds.map((id) => getPlace(id)).filter(Boolean);
   return (
-    <div className="profile" ref={boxRef}>
+    <div className="profile" ref={boxRef} {...hoverProfile}>
       <button className={`profile-btn ${open ? 'is-open' : ''}`} onClick={() => setOpen((o) => !o)} aria-label="Mon compte et ma to-do list" aria-expanded={open}>
         {initials ? <span className="profile-initials">{initials}</span> : <AvatarPlaceholder />}
       </button>
@@ -801,8 +815,8 @@ export default function App() {
           const el = e.currentTarget;
           el.classList.remove('is-spinning'); void el.offsetWidth; el.classList.add('is-spinning'); // relance l'animation à chaque clic
           setTimeout(() => el.classList.remove('is-spinning'), 1900);
-          mapRef.current?.zoomOutMax();
-        }} aria-label="Boussole : vue d'ensemble du Finistère (70 %)" title="Vue d'ensemble (70 %)">
+          mapRef.current?.replayIntro();
+        }} aria-label="Boussole : revenir à la vue d'ouverture" title="Vue d'ouverture">
           <svg viewBox="0 0 32 32" width="38" height="38" aria-hidden="true">
             <rect width="32" height="32" rx="16" fill="#ffffff" />
             <g className="compass-needle">
