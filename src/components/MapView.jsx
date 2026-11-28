@@ -663,7 +663,8 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         o.className = 'gm-sky';
         const rnd = () => Math.random();
         // haut-gauche dans le coin, haut-droite à cheval sur la baie de Morlaix, bas-gauche sur le Cap Sizun, bas-droite sur Concarneau
-        const clouds = [[-1, -1, [-5.05, 48.66]], [1, -1, [-3.82, 48.78]], [-1, 1, [-4.72, 47.97]], [1, 1, [-3.86, 47.8]]].map(([sx, sy, g]) => ({ sx, sy, g, s: 1.45 + rnd() * 0.25, dy: (rnd() - 0.5) * 40 }));
+        const clouds = [[-1, -1, [-5.05, 48.66], 0, 20], [1, -1, [-3.82, 48.78], 300, 12], [-1, 1, [-4.72, 47.97], 0, -40], [1, 1, [-3.86, 47.8], 60, 25]].map(([sx, sy, g, ox, oy]) => ({ sx, sy, g, ox, oy, s: 1.45 + rnd() * 0.25 }));
+        // ox / oy : réglage fin de la position à l'ouverture (pixels, vue 90 %)
         const GULLS = [[-5.05, 48.2], [-4.95, 48.24], [-4.3, 47.72]];
         const cloudPath = () => {
           const n = 3 + Math.floor(rnd() * 3), x0 = 40, x1 = 280, base = 112;
@@ -711,7 +712,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
             const push = f * f * 0.9; // départ rapide en fin de course
             clouds.forEach((cl, i) => {
               const q = m.project(cl.g); // accroché à la carte : en dézoomant il reste à sa place
-              const x = q.x + cl.sx * push * vw, y = q.y + cl.dy + cl.sy * push * H;
+              const z = r / 0.9; const x = q.x + cl.ox * z + cl.sx * push * vw, y = q.y + cl.oy * z + cl.sy * push * H;
               const sc = cl.s * (r / 0.9) * (1 + f * 0.6); // grossit en zoomant
               els[i].style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0) scale(${(sc * 1.3).toFixed(3)}, ${sc.toFixed(3)})`;
             });
