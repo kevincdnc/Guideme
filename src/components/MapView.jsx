@@ -49,6 +49,15 @@ const PIN_ICONS = {
 // Couleur du badge selon le type de lieu
 // Une seule couleur pour tous les types : noir GuideMe (pictogramme jaune) ; vert une fois visité
 const PIN_COLOR = '#111111';
+// Point (lng, lat) dans les terres du Finistère (contour simplifié)
+const ZONE_RINGS = (() => { const g = FINISTERE_ZONE.features ? FINISTERE_ZONE.features[0].geometry : FINISTERE_ZONE.geometries ? FINISTERE_ZONE.geometries[0] : FINISTERE_ZONE.geometry || FINISTERE_ZONE; return (g.type === 'Polygon' ? [g.coordinates] : g.coordinates).map((p) => p[0]); })();
+function inZone(x, y) {
+  let ins = false;
+  for (const r of ZONE_RINGS) for (let i = 0, j = r.length - 1; i < r.length; j = i++) {
+    if ((r[i][1] > y) !== (r[j][1] > y) && x < ((r[j][0] - r[i][0]) * (y - r[i][1])) / (r[j][1] - r[i][1]) + r[i][0]) ins = !ins;
+  }
+  return ins;
+}
 // Pictogramme du repère → icône du set validé
 const PIN_TYPE = { lighthouse: 'phare', beach: 'plage', cliff: 'nature', port: 'port', church: 'histoire', fire: 'prehistoire' };
 
@@ -652,18 +661,25 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         const rnd = () => Math.random();
         // décalage par rapport au centre du Finistère, en fraction de la taille de la carte
         const clouds = Array.from({ length: N }, (_, i) => {
-          const ang = (i / N) * Math.PI * 2 + rnd() * 0.6, r = 0.28 + rnd() * 0.3;
-          return { dx: Math.cos(ang) * r, dy: Math.sin(ang) * r * 0.85, s: 0.8 + rnd() * 0.7, v: (0.004 + rnd() * 0.004) * (rnd() < 0.5 ? -1 : 1) };
+          const ang = (i / N) * Math.PI * 2 + rnd() * 0.6, r = 0.16 + rnd() * 0.24;
+          return { dx: Math.cos(ang) * r, dy: Math.sin(ang) * r * 0.85, s: 0.85 + rnd() * 0.5, v: (0.004 + rnd() * 0.004) * (rnd() < 0.5 ? -1 : 1) };
         });
         const GULLS = [[-5.05, 48.2], [-4.95, 48.24], [-4.3, 47.72]];
-        // chaque nuage : une dizaine de boules de tailles aléatoires, fondues par un flou → forme organique unique
+        // chaque nuage : silhouette « cumulus » arrondie (bosses de tailles aléatoires sur une base plate et douce)
         const cloudSvg = (i) => {
-          const n = 8 + Math.floor(rnd() * 6), parts = [];
-          for (let j = 0; j < n; j++) { const x = 60 + rnd() * 200, y = 70 + (rnd() - 0.5) * 50 - Math.sin(((x - 60) / 200) * Math.PI) * 25, r = 22 + rnd() * 34; parts.push(`<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${r.toFixed(0)}"/>`); }
-          return `<svg class="gm-cloud" viewBox="0 0 320 160" width="320" height="160"><defs><filter id="cf${i}" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur stdDeviation="7"/></filter></defs><g filter="url(#cf${i})"><g transform="translate(10 26)" fill="rgba(20,70,110,.16)">${parts.join('')}</g><g fill="#fff">${parts.join('')}</g></g></svg>`;
+          const n = 3 + Math.floor(rnd() * 3), x0 = 40, x1 = 280, base = 112;
+          const xs = [x0]; for (let j = 1; j < n; j++) xs.push(x0 + ((x1 - x0) * j) / n + (rnd() - 0.5) * 30); xs.push(x1);
+          const ys = xs.map((x, j) => (j === 0 || j === xs.length - 1 ? base - 18 : base - 34 - rnd() * 30));
+          let d = `M${x0} ${base} C${x0 - 26} ${base} ${x0 - 22} ${ys[0] - 4} ${x0} ${ys[0]}`;
+          for (let j = 1; j < xs.length; j++) {
+            const w = xs[j] - xs[j - 1], h = 30 + rnd() * 34 + (j === 1 || j === xs.length - 1 ? 0 : 14);
+            d += ` C${(xs[j - 1] - w * 0.15).toFixed(0)} ${(ys[j - 1] - h).toFixed(0)} ${(xs[j] + w * 0.15).toFixed(0)} ${(ys[j] - h).toFixed(0)} ${xs[j].toFixed(0)} ${ys[j].toFixed(0)}`;
+          }
+          d += ` C${x1 + 22} ${ys[ys.length - 1] + 4} ${x1 + 26} ${base} ${x1} ${base} Q160 ${base + 10} ${x0} ${base}Z`;
+          return `<svg class="gm-cloud" viewBox="0 0 320 160" width="320" height="160"><defs><filter id="cf${i}" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur stdDeviation="3"/></filter></defs><g filter="url(#cf${i})"><path d="${d}" transform="translate(8 18)" fill="rgba(20,70,110,.14)"/><path d="${d}" fill="#fff"/><path d="${d}" fill="none" stroke="rgba(200,225,245,.9)" stroke-width="6" transform="translate(0 4)" clip-path="none" opacity=".5"/></g></svg>`;
         };
         o.innerHTML = clouds.map((_, i) => cloudSvg(i)).join('') + GULLS.map(() => '<svg class="gm-gull" viewBox="0 0 22 10"><path d="M1 8 Q6 1 11 7 Q16 1 21 8"/></svg>').join('');
-        host.insertBefore(o, m.getCanvas().nextSibling); // sous les repères
+        host.appendChild(o); // devant la carte et les repères (on traverse les nuages en zoomant)
         const els = [...o.children];
         let t0 = performance.now();
         const place = () => {
@@ -671,10 +687,26 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
           const c = m.project(m.__home.center), W = m.getCanvas().clientWidth, H = m.getCanvas().clientHeight;
           const spread = 1 + Math.max(0, k - 1.1) * 1.6; // au-delà de 110 % : les nuages s'écartent
           const t = (performance.now() - t0) / 1000;
+          // À partir de 110 % aucun nuage ne recouvre les terres du Finistère (mer et reste de la Bretagne : oui).
+          // Le décalage nécessaire est recalculé au plus 4 fois par seconde (test sur la forme réelle du département).
+          const f = Math.max(0, Math.min(1, (k - 0.9) / 0.2)); // 0 jusqu'à 90 %, 1 dès 110 %
+          const now = performance.now(), fresh = now - (o.__pt || 0) > 250;
+          if (fresh) o.__pt = now;
           clouds.forEach((cl, i) => {
             const dx = (((cl.dx + cl.v * t + 0.9) % 1.8) + 1.8) % 1.8 - 0.9; // dérive lente, en boucle
-            const x = c.x + dx * W * spread, y = c.y + cl.dy * H * spread;
-            els[i].style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px) scale(${(cl.s * Math.min(1.6, Math.sqrt(k))).toFixed(3)})`;
+            let x = c.x + dx * W * spread, y = c.y + cl.dy * H * spread;
+            const sc = cl.s * Math.pow(Math.max(k, 0.7) / 0.7, 0.9);
+            if (f > 0) {
+              const len = Math.hypot(dx, cl.dy) || 1, ux = dx / len, uy = cl.dy / len;
+              if (fresh || cl.push == null) {
+                const hw = 140 * sc, hh = 50 * sc;
+                const hits = (px, py) => { for (let a = -1; a <= 1; a += 0.5) for (let bb = -1; bb <= 1; bb += 1) { const q = m.unproject([px + a * hw, py + bb * hh]); if (inZone(q.lng, q.lat)) return true; } return false; };
+                let push = 0; while (push < 3000 && hits(x + ux * push, y + uy * push)) push += 40;
+                cl.push = push;
+              }
+              x += ux * cl.push * f; y += uy * cl.push * f;
+            } else cl.push = null;
+            els[i].style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px) scale(${sc.toFixed(3)})`;
           });
           GULLS.forEach(([lng, lat], j) => { const q = m.project([lng, lat]); els[N + j].style.transform = `translate(${q.x}px, ${q.y}px)`; });
           o.style.opacity = k > 2.5 ? Math.max(0, 1 - (k - 2.5) / 2) : 1;
