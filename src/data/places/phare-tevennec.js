@@ -18,7 +18,7 @@ export default {
   lighthouse: {
     built: '1869 à 1874',
     lit: '15 mars 1875, à minuit',
-    height: '15 m',
+    height: '11 m',
     elevation: '29,5 m au-dessus de la mer',
     range: 'Feu de chenal à secteurs blanc et rouge',
     light: 'Secteurs blanc et rouge, pour guider le passage du raz',
@@ -29,7 +29,7 @@ export default {
   },
   facts: [
     { value: '1875', label: 'mise en service, le 15 mars' },
-    { value: '15 m', label: 'de hauteur de tour' },
+    { value: '11 m', label: 'de hauteur de tour carrée' },
     { value: '23', label: 'gardiens et gardiennes en 35 ans' },
     { value: '1910', label: 'départ des derniers gardiens' },
   ],
@@ -58,7 +58,7 @@ export default {
       title: "L'essentiel",
       paragraphs: [
         "Le phare du Tévennec se dresse sur un rocher au nord du raz de Sein, au large de la pointe du Van. Avec le phare de la Vieille, il guide les navires dans ce passage où le courant peut dépasser 6 nœuds : en suivant de secteur blanc en secteur blanc les feux des deux phares, on franchit le raz de nuit en évitant les récifs.",
-        "C'est la seule maison-phare construite au large. Allumé le 15 mars 1875, sans la moindre inauguration, il est gardé jusqu'en 1910, puis rendu automatique au gaz. Il est inscrit monument historique depuis 2015.",
+        "C'est la seule maison-phare construite au large. Allumé le 15 mars 1875, sans la moindre inauguration, il est gardé jusqu'en 1910, puis rendu automatique (son feu brûlait au gaz depuis 1898). Il est inscrit monument historique depuis 2015.",
       ],
     },
     {
@@ -100,6 +100,10 @@ export default {
           title: "Un chantier de sauvetage",
           text: "En 2022, la DIRM est lauréate du FIM, un fonds pour les monuments historiques, pour restaurer le phare. Les travaux, élaborés avec la DRAC, ont commencé en 2023 et s'étalent sur plusieurs années.",
         },
+        { title: "Bâti avec son propre rocher", text: "La tour carrée, de 11 mètres de haut et 2,40 mètres de côté, a été construite en grande partie avec des pierres extraites de l'îlot lui-même." },
+        { title: "Les ouvriers d'Ar-Men en renfort", text: "Les chantiers de Tévennec, commencé en 1869, puis de la Vieille servaient aussi à occuper les équipes d'Ar-Men quand le mauvais temps les empêchait de travailler sur leur rocher." },
+        { title: "Une maison de vacances en plein raz", text: "La maison accolée à la tour s'inspire des villas de bord de mer, un modèle bien peu adapté à un rocher aussi exposé. Pour la DRAC, cette « erreur d'appréciation » de l'administration centrale a fait de Tévennec l'un des phares les plus difficiles à vivre de Bretagne." },
+        { title: "Du gaz avant l'automatisme", text: "Le feu passe au gaz le 10 novembre 1898, puis devient automatique le 7 février 1910. En 1939, un feu auxiliaire scintillant, blanc et rouge, est ajouté au sommet de la tourelle." },
       ],
     },
   ],
@@ -121,6 +125,7 @@ export default {
   sources: [
     { label: 'Wikipédia : Phare du Tévennec', url: 'https://fr.wikipedia.org/wiki/Phare_du_T%C3%A9vennec' },
     { label: "DIRM Nord Atlantique-Manche Ouest : phare de Tévennec", url: "https://www.dirm.nord-atlantique-manche-ouest.developpement-durable.gouv.fr/phare-de-tevennec-a642.html?lang=fr" },
+    { label: "DRAC Bretagne : protection des phares remarquables, phare de Tévennec (2016)", url: "https://www.culture.gouv.fr/content/download/132856/file/29_phare-de-tevennec.pdf" },
   ],
   pois: [],
 };

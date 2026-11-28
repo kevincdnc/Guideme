@@ -84,6 +84,10 @@ export default {
           title: "63 hectares protégés",
           text: "Le Conservatoire du littoral protège 63,59 hectares à la pointe du Millier. Les pointes du nord du Cap Sizun ont servi de refuges aux hommes à l'âge du fer.",
         },
+        { title: "Un phare réclamé par les pêcheurs", text: "Dans les années 1870, les pêcheurs de Douarnenez n'avaient aucun moyen d'éviter, de nuit, les écueils du Bouc et de la Basse Vieille en rentrant au port. Ils voulaient un feu sur le cap de la Chèvre ; la commission nautique réunie en 1876 préfère la côte sud de la baie, et choisit la pointe du Millier plutôt que celle de Luguenez." },
+        { title: "Dessiné par un ingénieur de 27 ans", text: "Le plan de la maison-phare est confié au Breton Louis Harel de la Noë, jeune ingénieur des Ponts et Chaussées de 27 ans. Il servira plus tard pour un bâtiment jumeau, à Beg Léguer près de Lannion." },
+        { title: "Une lanterne XXL", text: "La lanterne n'est vitrée que sur la moitié de son tour, mais elle mesure 4 mètres de diamètre au lieu de 1,80 mètre habituellement. Le but : effacer au mieux les zones d'indécision entre les secteurs de couleur." },
+        { title: "Six familles de gardiens", text: "De 1880 à 1993, six familles de gardiens se succèdent au Millier. On doit aux Malgorn, en poste de 1945 à 1968, l'étage du logis : à l'été 1950, les combles deviennent habitables, éclairés par deux nouvelles lucarnes. Le phare est électrifié en 1965 et automatisé en 1993." },
       ],
     },
   ],
@@ -146,6 +150,7 @@ export default {
     { label: 'Wikipédia : Pointe du Millier', url: 'https://fr.wikipedia.org/wiki/Pointe_du_Millier' },
     { label: 'Wikipédia : Beuzec-Cap-Sizun', url: 'https://fr.wikipedia.org/wiki/Beuzec-Cap-Sizun' },
     { label: "Conservatoire du littoral : pointe du Millier", url: "https://www.conservatoire-du-littoral.fr/siteLittoral/132/28-pointe-du-millier-29_finistere.htm" },
+    { label: "Inventaire du patrimoine (POP) : phare du Millier, dit Tan-ar-Millier", url: "https://pop.culture.gouv.fr/notice/merimee/IA00006112" },
   ],
   pois: [],
 };

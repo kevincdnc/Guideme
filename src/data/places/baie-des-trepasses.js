@@ -85,6 +85,8 @@ export default {
           title: "Sauvée avec la pointe du Raz",
           text: "La baie faisait partie de l'Opération Grand Site menée de 1989 à 1996 sur 200 hectares, avec la pointe du Raz et la pointe du Van, pour protéger ces espaces naturels d'une fréquentation devenue trop forte.",
         },
+        { title: "Une dune et un étang protégés", text: "Derrière la plage, la dune de la baie et l'étang de Laoual sont inventoriés comme Zone naturelle d'intérêt écologique, faunistique et floristique (ZNIEFF), sous le nom « Dune de la baie des Trépassés et étang de Laoual »." },
+        { title: "Le pays des moulins", text: "La baie se trouve sur la commune de Cléden-Cap-Sizun, qui comptait six moulins à vent en 1786 et dix-huit en 1950. Les plus anciens encore debout, Kertanguy et Kersaudy, figurent déjà sur la carte de Cassini ; Kersaudy porte les dates 1651, 1836 et 1839." },
       ],
     },
   ],
@@ -128,6 +130,8 @@ export default {
     { label: 'Wikipédia : Baie des Trépassés', url: 'https://fr.wikipedia.org/wiki/Baie_des_Tr%C3%A9pass%C3%A9s' },
     { label: "Cap Sizun Tourisme : le tour de la pointe du Van (PR 13)", url: "https://www.capsizuntourisme.fr/cap-sizun-pointe-du-raz/activites-nature/terre-de-randos/liste-des-boucles-prr/le-tour-de-la-pointe-du-van-pr-13-2144546" },
     { label: "Communauté de communes Cap Sizun-Pointe du Raz : histoire du label Grand Site", url: "https://www.cap-sizun.bzh/grand-site-de-france/" },
+    { label: "INPN (Muséum national d'histoire naturelle) : ZNIEFF dune de la baie des Trépassés et étang de Laoual", url: "https://inpn.mnhn.fr/zone/znieff/530030095" },
+    { label: "Inventaire du patrimoine (POP) : les moulins de Cléden-Cap-Sizun", url: "https://pop.culture.gouv.fr/notice/merimee/IA00005987" },
   ],
   pois: [
   ],

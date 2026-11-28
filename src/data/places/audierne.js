@@ -120,6 +120,7 @@ export default {
           title: "412 mètres contre la houle",
           text: "Dans les années 1930, le port compte 450 bateaux et 3 800 inscrits maritimes, mais sa barre reste redoutable. On construit donc à Sainte-Evette un môle de 412 mètres, commencé en 1940 et achevé en 1952 après une pause pendant la guerre, avec une station de sauvetage. La cale d'embarquement pour l'île de Sein suit en 1966.",
         },
+        { title: "Une station de sauvetage réclamée par un amiral", text: "La digue de Sainte-Evette a rendu possible l'installation d'une station de sauvetage au bout du port. En décembre 1932, le vice-amiral Lacaze, président de la Société centrale de sauvetage des naufragés, plaide dans Le Petit Douarneniste pour une implantation rapide, afin de pouvoir lancer sans délai un canot à moteur. La cale et l'abri du canot de la SNSM sont aujourd'hui recensés au patrimoine régional." },
       ],
     },
   ],
@@ -233,6 +234,7 @@ export default {
     { label: "Ministère de la Culture, POP : passerelle des Capucins", url: "https://pop.culture.gouv.fr/notice/merimee/IA00006078" },
     { label: "Ministère de la Culture, POP : port et môle de Sainte-Evette", url: "https://pop.culture.gouv.fr/notice/merimee/IA29133571" },
     { label: "Ministère de la Culture, POP : présentation de la commune d'Audierne", url: "https://pop.culture.gouv.fr/notice/merimee/IA29002503" },
+    { label: "Inventaire du patrimoine de Bretagne : cale et abri du canot de sauvetage SNSM de Sainte-Evette", url: "https://relecture.patrimoine.bzh/dossier/pdf/18d69621-80b2-4753-ba0d-184b92a04bb4/cale-et-abri-du-canot-de-sauvetage-snsm-de-sainte-evette-audierne-esquibien.pdf" },
   ],
   pois: [],
 };

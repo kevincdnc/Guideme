@@ -17,7 +17,7 @@ export default {
   hero: heroOf('phare-sein'),
   lighthouse: {
     built: '1950 à 1951 (premier phare : 1839)',
-    lit: '1951',
+    lit: 'février 1952',
     height: '52,90 m',
     elevation: '49 m au-dessus de la mer',
     range: '29 milles, environ 54 km',
@@ -28,7 +28,7 @@ export default {
     protection: 'Inscrit monument historique (2015)',
   },
   facts: [
-    { value: '1951', label: 'mise en service du phare actuel' },
+    { value: '1952', label: 'allumage du phare actuel, en février' },
     { value: '52,9 m', label: 'de hauteur de tour' },
     { value: '54 km', label: 'de portée (29 milles)' },
     { value: '1944', label: 'destruction du premier phare' },
@@ -80,6 +80,7 @@ export default {
           title: "Un nouveau chapitre",
           text: "Le phare a été confié au Conservatoire du littoral en 2020. Le projet prévoit un lieu de visite, des gîtes patrimoniaux et des logements pour les ouvriers de passage. On peut y grimper de juin à septembre : 249 marches pour une vue imprenable sur le raz de Sein.",
         },
+        { title: "Allumé en février 1952", text: "Le phare actuel est bâti en 1950 sur les fondations du premier, édifié en 1839 et détruit pendant la Seconde Guerre mondiale. Son feu est allumé en février 1952. Il est inscrit monument historique depuis le 31 décembre 2015, avec les façades et toitures de ses bâtiments annexes." },
       ],
     },
   ],
@@ -101,6 +102,7 @@ export default {
     { label: "DIRM Nord Atlantique-Manche Ouest : phare de Sein", url: "https://www.dirm.nord-atlantique-manche-ouest.developpement-durable.gouv.fr/phare-de-sein-a99.html" },
     { label: "Conservatoire du littoral : restauration du phare de l'île de Sein", url: "https://www.conservatoire-du-littoral.fr/218-restauration-du-phare-de-l-ile-de-sein.htm" },
     { label: "Réserve de biosphère d'Iroise : phare de Goulénez", url: "https://www.reserve-biosphere-iroise.fr/point-d-interet/phare-de-goulenez/" },
+    { label: "Inventaire du patrimoine (POP) : phare de l'île de Sein", url: "https://pop.culture.gouv.fr/notice/merimee/PA29000085" },
   ],
   pois: [],
 };

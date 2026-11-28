@@ -110,6 +110,7 @@ export default {
           title: "Le phare qui a annoncé de Gaulle",
           text: "Le 22 juin 1940, c'est par le gardien d'Ar-Men que les habitants de Sein apprennent que l'appel du général de Gaulle sera rediffusé le soir même à la BBC.",
         },
+        { title: "Quatorze ans de chantier", text: "Selon l'Inventaire, le phare a été construit entre juin 1867 et août 1881, sur les plans de l'ingénieur Georges de Joly. Il est inscrit monument historique, soubassement compris, sur le rocher d'Ar-Men à l'extrémité ouest de la chaussée de Sein." },
       ],
     },
   ],
@@ -133,6 +134,7 @@ export default {
     { label: "DIRM Nord Atlantique-Manche Ouest : phare d'Ar-Men", url: "https://www.dirm.nord-atlantique-manche-ouest.developpement-durable.gouv.fr/phare-d-ar-men-a76.html?lang=fr" },
     { label: "Archives du Finistère : Ar Men", url: "https://archives.finistere.fr/histoires-animees/expositions-numeriques/phares-et-balises/ar-men" },
     { label: "Parc naturel marin d'Iroise : le phare d'Ar Men", url: "https://parc-marin-iroise.fr/editorial/le-phare-dar-men" },
+    { label: "Inventaire du patrimoine (POP) : phare d'Ar-Men", url: "https://pop.culture.gouv.fr/notice/merimee/IA00006202" },
   ],
   pois: [],
 };

@@ -82,6 +82,9 @@ export default {
           title: "Classée dès 1942",
           text: "La pointe du Raz est classée en 1942 au titre de la loi de 1930 sur les sites. Aujourd'hui, le Grand Site de France couvre près de 8 700 hectares et reçoit plus de 800 000 visiteurs par an. La candidature pour 2026-2033 propose d'y intégrer l'île de Sein.",
         },
+        { title: "Une statue promise à un autre port", text: "Notre-Dame des Naufragés devait d'abord honorer les sauveteurs de Plounéour-Trez, dans les Côtes-d'Armor. Elle est finalement dressée à la pointe, à un endroit qui ne gêne pas la vue des guetteurs du sémaphore, et inaugurée le 3 juillet 1904 en remerciement des secours apportés pendant la crise de la sardine de 1903. Le groupe en marbre de Carrare, une Vierge à l'Enfant secourant un marin, mesure environ six mètres sur un socle de 4,50 mètres." },
+        { title: "Le sémaphore était un phare", text: "Le sémaphore occupe l'ancien phare du Bec du Raz, allumé en 1839, dont le feu brillait à 80 mètres au-dessus de la mer. Éteint le 15 septembre 1887, quand la Vieille prend le relais, il est remis à la Marine en 1892 : son ancien sémaphore, bâti en 1861 plus à l'est, avait la vue bouchée par les rochers sur 16 degrés." },
+        { title: "Une veille jour et nuit", text: "En 2023, le sémaphore reçoit une nouvelle chambre de veille aux larges baies vitrées. Avec Saint-Mathieu et Penmarc'h, il fait partie des 36 sémaphores français de première catégorie, qui surveillent en permanence, à vue et à la radio, la chaussée de Sein et les baies de Douarnenez et d'Audierne." },
       ],
     },
   ],
@@ -232,5 +235,7 @@ export default {
     { label: 'Wikipédia : Projet de centrale nucléaire de Plogoff', url: 'https://fr.wikipedia.org/wiki/Projet_de_centrale_nucl%C3%A9aire_de_Plogoff' },
     { label: "Communauté de communes Cap Sizun-Pointe du Raz : histoire du label Grand Site", url: "https://www.cap-sizun.bzh/grand-site-de-france/" },
     { label: "INA, L'Ouest en mémoire : la pointe du Raz", url: "https://fresques.ina.fr/ouest-en-memoire/fiche-media/Region00308/la-pointe-du-raz.html" },
+    { label: "Inventaire du patrimoine (POP) : monument Notre-Dame-des-Naufragés", url: "https://pop.culture.gouv.fr/notice/merimee/IA00006276" },
+    { label: "Inventaire du patrimoine (POP) : phare puis sémaphore de la pointe du Raz", url: "https://pop.culture.gouv.fr/notice/merimee/IA00006277" },
   ],
 };

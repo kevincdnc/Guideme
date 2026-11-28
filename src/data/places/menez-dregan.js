@@ -106,6 +106,7 @@ export default {
           title: "Un pin sylvestre de 375 000 ans",
           text: "Les charbons de bois des foyers racontent le climat. À la fin de la couche 5, il ne reste presque plus que du pin sylvestre : le signe d'une période interglaciaire qui s'achève et du basculement vers le froid.",
         },
+        { title: "Une nécropole classée dès 1979", text: "La nécropole mégalithique de Menez Dregan, sur la route de la Corniche, est classée monument historique par arrêté du 9 avril 1979. Elle appartient au Département du Finistère." },
       ],
     },
   ],
@@ -168,6 +169,7 @@ export default {
     { label: "Espace des sciences, Sciences Ouest n° 271 : Ici brûlait le feu des ancêtres", url: "https://www.espace-sciences.org/sciences-ouest/271/dossier/ici-brulait-le-feu-des-ancetres" },
     { label: "Commune de Plouhinec : visite audio de Menez Dregan", url: "https://www.plouhinec.bzh/visite-audio-menez-dregan/" },
     { label: "INA, L'Ouest en mémoire : fouilles dans une ancienne grotte marine (2001)", url: "https://fresques.ina.fr/ouest-en-memoire/fiche-media/Region00320/fouilles-archeologiques-dans-une-ancienne-grotte-marine.html" },
+    { label: "Monuments historiques (POP) : nécropole mégalithique de Plouhinec", url: "https://pop.culture.gouv.fr/notice/merimee/PA00090253" },
   ],
   pois: [],
 };

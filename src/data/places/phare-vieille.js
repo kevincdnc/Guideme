@@ -97,6 +97,11 @@ export default {
           title: "Une voix dans la brume",
           text: "Depuis le 15 novembre 1913, le phare a aussi une voix : un signal de brume. Son vibrateur émet deux sons puis un, toutes les soixante secondes.",
         },
+        { title: "Une « frontière de lumière »", text: "Dès 1825, la Commission des phares juge qu'il ne faut pas approcher de nuit l'extrémité de la chaussée de Sein. On imagine alors un feu sur la pointe du Raz et un autre sur l'île : avec le futur Ar-Men, leur alignement doit former « une frontière de lumière qui ne saurait être franchie »." },
+        { title: "Le cousin des Triagoz", text: "Après deux ans d'études, on retient pour la Vieille une tour inspirée de celle des Triagoz, dans les Côtes-d'Armor. Trois ingénieurs se succèdent sur le chantier, mené de 1882 à 1887 : Victor Fenoux, Armand Considère et Armand Miniac." },
+        { title: "Une grue pour la relève", text: "En 1926, une grue « Temperley » change la vie des gardiens : jusque-là, la relève se faisait en accostant directement sur le rocher." },
+        { title: "Branché sur l'île de Sein", text: "En 1992, le phare est relié électriquement à l'île de Sein, trois ans avant son automatisation. Son signal, trois occultations blanc, rouge et vert toutes les 12 secondes, date de 1939 : il porte à 17 milles en blanc et 13 milles en rouge et vert." },
+        { title: "Monument historique", text: "Le phare de la Vieille est inscrit monument historique depuis le 31 décembre 2015, en totalité, soubassement compris." },
       ],
     },
   ],
@@ -118,6 +123,7 @@ export default {
   sources: [
     { label: 'Wikipédia : Phare de la Vieille', url: 'https://fr.wikipedia.org/wiki/Phare_de_la_Vieille' },
     { label: "Ministère de la Culture, POP : phare de la Vieille (inventaire général)", url: "https://pop.culture.gouv.fr/notice/merimee/IA29000464" },
+    { label: "DRAC Bretagne : protection des phares remarquables, phare de la Vieille (2016)", url: "https://www.culture.gouv.fr/content/download/132858/file/29_Phare_Vieille.pdf" },
   ],
   pois: [],
 };
