@@ -2998,3 +2998,43 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .hero-nav:hover { background: #fff; }
 .hero-nav.is-off { pointer-events: none; }
 @media (hover: none) { .hero-nav { display: none; } } /* au doigt : on fait glisser */
+
+/* ===== Fiche v2 (en test) ===== */
+.v2 .section-head { display: flex; align-items: center; gap: 10px; }
+.v2-count { font-style: normal; font-size: 12px; font-weight: 700; color: var(--ink-3); background: var(--surface-2); padding: 3px 7px; border-radius: 6px; }
+.v2-story .section { padding-bottom: 8px; }
+.v2-timeline { list-style: none; margin: 18px 0 8px; padding: 0 0 6px; display: flex; gap: 10px; overflow-x: auto; scrollbar-width: thin; }
+.v2-timeline li { flex: 0 0 180px; border-top: 2px solid var(--ink); padding-top: 8px; font-size: 13px; line-height: 1.35; color: var(--ink-2); }
+.v2-timeline b { display: block; font-family: var(--font-title); font-size: 16px; color: var(--ink); margin-bottom: 3px; }
+.v2-pepite-hero { position: relative; border-radius: 12px; padding: 20px 22px; margin-bottom: 14px; background: #111; color: #fff; }
+.v2-pepite-hero h3 { margin: 8px 0 6px; font-size: 19px; }
+.v2-pepite-hero p { margin: 0; color: rgba(255,255,255,.82); line-height: 1.55; }
+.v2-pepite-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 10px; }
+.v2-pepite { border: 1px solid var(--line-2); border-radius: 12px; padding: 14px 16px; background: #fff; }
+.v2-pepite h3 { margin: 8px 0 4px; font-size: 15px; line-height: 1.3; }
+.v2-pepite p { margin: 0; font-size: 14px; line-height: 1.5; color: var(--ink-2); display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden; }
+.v2-pepite:hover p { -webkit-line-clamp: unset; }
+.v2-tag { display: inline-flex; align-items: center; gap: 4px; font-size: 11px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; padding: 3px 8px; border-radius: 6px; background: var(--surface-2); color: var(--ink-2); }
+.v2-tag--star { background: #FFB900; color: #111; }
+.v2-tag--record { background: #fff4d6; color: #8a5a00; }
+.v2-tag--legende { background: #efe9ff; color: #5b3fc4; }
+.v2-tag--nature { background: #e6f6ea; color: #1d7a3a; }
+.v2-tag--histoire { background: #e8f0ff; color: #1f4fb8; }
+.v2-tag--insolite { background: #fdeceb; color: #b3261e; }
+.v2-more { margin-top: 12px; display: inline-flex; align-items: center; gap: 6px; height: 36px; padding: 0 14px; border-radius: 8px; border: 1px solid var(--line-2); background: #fff; font-weight: 600; font-size: 14px; }
+.v2-tabs { display: flex; gap: 6px; margin: 0 0 12px; }
+.v2-tabs button { height: 32px; padding: 0 12px; border-radius: 8px; border: 1px solid var(--line-2); background: #fff; font-weight: 600; font-size: 13px; color: var(--ink-2); }
+.v2-tabs button.is-on { background: #111; color: #fff; border-color: #111; }
+.v2-tabs em { font-style: normal; opacity: .6; margin-left: 2px; }
+.v2-id { display: grid; gap: 14px; margin-bottom: 14px; }
+.v2-id-kicker { font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+.v2-id .terr-badge { margin: 0; }
+.v2-id-types { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.v2-id-types li { display: inline-flex; align-items: center; gap: 6px; height: 30px; padding: 0 10px; border-radius: 8px; border: 1px solid var(--line-2); font-size: 13px; font-weight: 600; color: var(--ink-2); }
+.v2-id-types svg { color: #111; }
+.v2-id .prot-badges { margin: 0; }
+.v2-id-record { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 10px; background: #fff8e6; font-size: 13px; font-weight: 600; line-height: 1.3; }
+.v2-id-record small { display: block; font-size: 11px; font-weight: 500; color: var(--ink-3); }
+.v2-id-facts { margin: 0; display: grid; gap: 6px; font-size: 13px; }
+.v2-id-facts div { display: flex; justify-content: space-between; gap: 10px; border-top: 1px solid var(--line); padding-top: 6px; }
+.v2-id-facts dt { color: var(--ink-3); } .v2-id-facts dd { margin: 0; font-weight: 600; text-align: right; }

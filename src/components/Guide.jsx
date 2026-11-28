@@ -6,7 +6,8 @@ import SafeImg from './SafeImg.jsx';
 import Brand from './Brand.jsx';
 import Hermine from './Hermine.jsx';
 import { TerritoryBadge } from './Territory.jsx';
-import { ProtectionChips } from './Protections.jsx';
+import { ProtectionChips, ProtectionBadges } from './Protections.jsx';
+import TypeIcon from './TypeIcon.jsx';
 import { ADDRESSES } from '../data/addresses.js';
 
 const BASE = import.meta.env.BASE_URL;
@@ -14,7 +15,7 @@ import { useSpeech } from '../hooks/useSpeech.js';
 import { useVisited, useFavorites } from '../hooks/useVisited.js';
 import maplibregl from 'maplibre-gl';
 import MAP_STYLE from '../data/mapFonts.js';
-import { FINISTERE_BOUNDS } from '../data/places.js';
+import { FINISTERE_BOUNDS, TAGS } from '../data/places.js';
 import FINISTERE_MASK from '../data/finistere.json';
 
 // Texte lu à voix haute : titre, puis chaque paragraphe et chaque anecdote.
@@ -459,10 +460,201 @@ function Records({ place, goTo, compact }) {
   );
 }
 
+
+// ======================================================================
+// Fiche v2 (en test, ?v2 dans l'adresse) : Histoire · Pépites · Images · Y aller
+// + carte d'identité du lieu dans la colonne de droite.
+// ======================================================================
+const PEPITE_TAGS = [
+  ['legende', 'Légende', /l[ée]gende|saint |sainte |korrigan|ankou|sorci|f[ée]e|diable|dahut|ys\b|esprit|hant|âme|ame |oracle|pr[êe]tresse|sir[èe]ne/i],
+  ['nature', 'Nature', /phoque|dauphin|oiseau|fou de bassan|cormoran|fleur|foug[èe]re|lande|bruy[èe]re|esp[èe]ce|faune|flore|g[ée]olog|granit|marée|vague/i],
+  ['histoire', 'Histoire', /\b1[0-9]{3}\b|\b20[0-2][0-9]\b|guerre|allemand|r[ée]sistan|gaulle|naufrag|gardien|roi /i],
+];
+function pepiteTag(a) {
+  const t = `${a.title} ${a.text}`;
+  const hit = PEPITE_TAGS.find(([, , re]) => re.test(t));
+  return hit ? { id: hit[0], label: hit[1] } : { id: 'insolite', label: 'Insolite' };
+}
+function pepitesOf(place) {
+  const list = [];
+  (place.records || []).forEach((r) => list.push({ title: r.title, text: r.more || '', tag: { id: 'record', label: r.scope || 'Record' }, medal: r.medal }));
+  place.sections.forEach((s) => (s.anecdotes || []).forEach((a) => { if (!dupOfFun(place, a)) list.push({ ...a, tag: pepiteTag(a) }); }));
+  return list;
+}
+
+function Pepites({ place }) {
+  const all = useMemo(() => pepitesOf(place), [place]);
+  const [open, setOpen] = useState(false);
+  const shown = open ? all : all.slice(0, 6);
+  if (!all.length && !place.funFact) return null;
+  return (
+    <section id="sec-pepites" data-nav="pepites" className="section v2-pepites">
+      <div className="section-head"><h2>Les pépites</h2>{all.length > 0 && <em className="v2-count">{all.length + (place.funFact ? 1 : 0)}</em>}</div>
+      {place.funFact && (
+        <div className="v2-pepite-hero">
+          <span className="v2-tag v2-tag--star"><Icon name="spark" size={12} /> Le saviez-vous ?</span>
+          <h3>{place.funFact.title}</h3>
+          <p>{place.funFact.text}</p>
+        </div>
+      )}
+      <div className="v2-pepite-grid">
+        {shown.map((a) => (
+          <article key={a.title} className={`v2-pepite v2-pepite--${a.tag.id}`}>
+            <span className={`v2-tag v2-tag--${a.tag.id}`}>{a.medal && <Icon name="medal" size={12} stroke={2} />}{a.tag.label}</span>
+            <h3>{a.title}</h3>
+            {a.text && <p>{a.text}</p>}
+          </article>
+        ))}
+      </div>
+      {all.length > 6 && (
+        <button className="v2-more" onClick={() => setOpen((o) => !o)}>
+          {open ? 'Voir moins' : `Voir les ${all.length} pépites`} <Icon name="chevron" size={14} style={{ transform: open ? 'rotate(-90deg)' : 'rotate(90deg)' }} />
+        </button>
+      )}
+    </section>
+  );
+}
+
+function IdentityCard({ place }) {
+  const tags = (place.tags || []).map((id) => TAGS.find((t) => t.id === id)).filter(Boolean);
+  const rec = place.records?.[0];
+  return (
+    <div className="aside-card v2-id">
+      <span className="v2-id-kicker">Carte d'identité</span>
+      <TerritoryBadge placeId={place.id} className="terr-badge--aside" />
+      {tags.length > 0 && (
+        <ul className="v2-id-types">
+          {tags.map((t) => <li key={t.id}><TypeIcon name={t.type} size={16} />{t.label}</li>)}
+        </ul>
+      )}
+      <ProtectionBadges place={place} />
+      {rec && (
+        <div className={`v2-id-record record--${rec.medal}`}>
+          <span className="record-medal"><Icon name="medal" size={16} stroke={1.8} /></span>
+          <span><small>{rec.scope}</small>{rec.title}</span>
+        </div>
+      )}
+      <dl className="v2-id-facts">
+        <div><dt>Commune</dt><dd>{place.commune.split(' · ')[0]}</dd></div>
+        {place.category && <div><dt>Ce qu'on y voit</dt><dd>{place.category}</dd></div>}
+      </dl>
+    </div>
+  );
+}
+
+function ImagesTabs({ place, onOpen }) {
+  const tabs = [
+    ...(place.photos?.length ? [['photos', 'Photos', place.photos]] : []),
+    ...(place.archives?.length ? [['archives', 'Archives', place.archives]] : []),
+    ...(place.videos?.length ? [['videos', 'Vidéos', place.videos]] : []),
+  ];
+  const [tab, setTab] = useState(tabs[0]?.[0]);
+  if (!tabs.length) return null;
+  const cur = tabs.find((t) => t[0] === tab) || tabs[0];
+  return (
+    <section id="sec-images" data-nav="images" className="section section--wide">
+      <div className="section-head"><h2>En images</h2></div>
+      {tabs.length > 1 && (
+        <div className="v2-tabs" role="tablist">
+          {tabs.map(([id, label, items]) => (
+            <button key={id} role="tab" aria-selected={cur[0] === id} className={cur[0] === id ? 'is-on' : ''} onClick={() => setTab(id)}>{label} <em>{items.length}</em></button>
+          ))}
+        </div>
+      )}
+      {cur[0] === 'videos' ? (
+        <div className="videos">
+          {place.videos.map((v) => (
+            <figure key={v.title} className="video">
+              <video controls preload="none" poster={v.poster} playsInline>{v.sources.map((s) => <source key={s.src} src={s.src} type={s.type} />)}</video>
+              <figcaption><strong>{v.title}</strong><span>{v.caption}</span></figcaption>
+            </figure>
+          ))}
+        </div>
+      ) : (
+        <Gallery items={cur[2]} variant={cur[0] === 'archives' ? 'archive' : 'photo'} onOpen={(i) => onOpen(cur[2], i)} />
+      )}
+    </section>
+  );
+}
+
+function FicheV2Body({ place, speech, readFrom, currentId, setLightbox, factImages, secImages, head }) {
+  const story = place.sections.filter((s) => s.paragraphs?.length);
+  return (
+    <div className="guide-layout v2">
+      <div className="guide-main">
+        <div className="guide-head">
+          {head}
+          <h1>{place.title}</h1>
+          <p className="guide-teaser">{place.teaser}</p>
+          <dl className="keyfigs" aria-label="Chiffres clés">
+            {place.facts.slice(0, 3).map((f, i) => (
+              <div key={f.label} className={`keyfig keyfig--${f.icon || factIcon(f)} ${isDate(f.value) ? 'is-date' : ''} ${String(f.value).length > 5 ? 'is-long' : ''}`}>
+                {factImages[i] && <span className="keyfig-bg" style={{ backgroundImage: `url("${factImages[i]}")` }} aria-hidden="true" />}
+                <span className="keyfig-ico"><Icon name={f.icon || factIcon(f)} size={15} /></span>
+                <dt>{f.value}</dt>
+                <dd>{f.label}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+
+        {place.lighthouse && <LighthouseSheet place={place} />}
+
+        <div id="sec-histoire" data-nav="histoire" className="v2-story">
+          {story.map((s, si) => (
+            <Fragment key={s.id}>
+              {si === 1 && place.film && <FilmBlock film={place.film} />}
+              <section className="section">
+                <div className="section-head">
+                  <h2>{si === 0 ? "L'histoire" : s.title}</h2>
+                  {si === 0 && speech.supported && <button className="listen-btn" onClick={() => readFrom(`${s.id}-0`)}><Icon name="headphones" size={15} /> Écouter</button>}
+                </div>
+                {si > 0 && secImages[s.id] && <SectionFigure img={secImages[s.id]} onOpen={() => setLightbox({ items: [secImages[s.id]], start: 0 })} />}
+                {s.paragraphs.map((p, i) => (
+                  <p key={i} data-block={`${s.id}-${i}`} className={`para ${currentId === `${s.id}-${i}` ? 'is-reading' : ''}`}>{p}</p>
+                ))}
+              </section>
+            </Fragment>
+          ))}
+          {place.timeline?.length > 0 && (
+            <ol className="v2-timeline" aria-label="Repères">
+              {place.timeline.map((t) => <li key={t.year + t.text}><b>{t.year}</b><span>{t.text}</span></li>)}
+            </ol>
+          )}
+        </div>
+
+        <Pepites place={place} />
+        <ImagesTabs place={place} onOpen={(items, i) => setLightbox({ items, start: i })} />
+
+        <section id="sec-pratique" data-nav="pratique" className="section section--pratique">
+          <div className="section-head"><h2>Y aller</h2></div>
+          <Practical place={place} />
+        </section>
+
+        <details className="section sources">
+          <summary><h2>Sources & crédits <em>{place.sources.length}</em></h2><span className="sources-arrow" aria-hidden="true"><Icon name="chevron" size={16} /></span></summary>
+          <p>Textes rédigés pour guideme.bzh d'après :</p>
+          <ul>{place.sources.map((s) => <li key={s.url}><a href={s.url} target="_blank" rel="noreferrer">{s.label}</a></li>)}</ul>
+          <p>Images et vidéos : Wikimedia Commons, auteurs et licences indiqués sous chaque média (touchez une image pour voir le lien).</p>
+        </details>
+      </div>
+
+      <aside className="guide-aside">
+        <IdentityCard place={place} />
+        <div className="aside-card aside-map">
+          <Practical place={place} overview />
+        </div>
+      </aside>
+    </div>
+  );
+}
+
 const isWide = () => typeof window !== 'undefined' && window.matchMedia('(min-width: 900px)').matches;
 
 export default function Guide({ place, onClose, variant = 'panel' }) {
   const anecdoteSections = place.sections.filter((s) => s.anecdotes && !s.paragraphs);
+  // Nouvelle structure de fiche, en test : ?v2 dans l'adresse (ou guideme:fiche-v2 = 1)
+  const v2 = typeof window !== 'undefined' && (/[?&]v2\b/.test(window.location.search) || (() => { try { return localStorage.getItem('guideme:fiche-v2') === '1'; } catch (e) { return false; } })());
   const isPage = variant === 'page';
   const [visitedIds, toggleVisited] = useVisited();
   const isVisited = visitedIds.includes(place.id);
@@ -530,7 +722,12 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
     el?.scrollIntoView({ behavior: 'smooth', block: 'center' });
   }, [currentId]);
 
-  const nav = [
+  const nav = v2 ? [
+    { id: 'histoire', label: 'Histoire' },
+    { id: 'pepites', label: 'Pépites' },
+    ...(place.photos?.length || place.archives?.length || place.videos?.length ? [{ id: 'images', label: 'Images' }] : []),
+    { id: 'pratique', label: 'Y aller' },
+  ] : [
     ...(place.lighthouse ? [{ id: 'identite', label: 'Identité' }] : []),
     ...place.sections.flatMap((s, i) => [
       ...(i === 1 && place.film ? [{ id: 'film', label: `Film ${place.film.year}` }] : []),
@@ -617,6 +814,26 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
           </>}
         </header>
 
+        {v2 ? (
+          <FicheV2Body place={place} speech={speech} readFrom={readFrom} currentId={currentId} setLightbox={setLightbox} factImages={factImages} secImages={secImages} head={(
+          <div className="guide-actions guide-actions--split">
+            <div className="guide-actions-left">
+              <button role="checkbox" aria-checked={isVisited} className={`action-btn visit-btn ${isVisited ? 'is-checked' : ''}`} onClick={() => toggleVisited(place.id)}>
+                <span className="visit-box">{isVisited && <svg className="draw-check" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" pathLength="1" /></svg>}</span>
+                {isVisited ? 'Déjà visité' : "Je l'ai déjà visité"}
+              </button>
+              <button className={`action-btn fav-btn ${isFav ? 'is-on' : ''}`} onClick={() => toggleFav(place.id)} aria-pressed={isFav} aria-label={isFav ? 'Retirer de ma to-do list' : 'Ajouter à ma to-do list'} title={isFav ? 'Dans ma to-do list' : 'Ajouter à ma to-do list'}>
+                <Icon name="star" size={18} stroke={2} />
+              </button>
+            </div>
+            {speech.supported && (
+              <button className="action-btn listen-main" onClick={() => (speech.state === 'playing' ? speech.pause() : speech.play())}>
+                <Icon name={speech.state === 'playing' ? 'pause' : 'headphones'} size={16} /> {speech.state === 'playing' ? 'Pause' : 'Écouter'}
+              </button>
+            )}
+          </div>
+          )} />
+        ) : (<>
         <div className="guide-layout">
         <div className="guide-main">
         <div className="guide-head">
@@ -792,6 +1009,7 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
           <FunFact fact={place.funFact} className="funfact--aside" />
         </aside>
         </div>
+        </>)}
         <div className="guide-end" />
       </div>
 
