@@ -2932,11 +2932,12 @@ svg.type-icon { fill: none !important; flex: 0 0 auto; }
 .brand-loader.is-out { opacity: 0; pointer-events: none; }
 .loader-sprite { position: relative; width: 280px; height: 93px; overflow: hidden; opacity: 0; will-change: opacity; }
 .loader-sprite img { display: block; width: 280px; height: calc(93px * 50); will-change: transform; transform: translate3d(0, 0, 0); }
-.loader-text-mask { position: absolute; top: 0; bottom: 0; left: 61px; right: 0; background: #111; will-change: opacity; }
-.brand-loader.is-play .loader-sprite { animation: ldr-fade .6s ease-out both; }
-.brand-loader.is-play .loader-sprite img { animation: ldr-play 2s steps(49, end) .35s both; }
-.brand-loader.is-play .loader-text-mask { animation: ldr-text 1.8s cubic-bezier(.4,0,.2,1) .25s both; }
+.brand-loader.is-play .loader-sprite { animation: ldr-fade .45s ease-out both; }
+.brand-loader.is-play .loader-sprite img { animation: ldr-play 2s steps(49, end) both; } /* démarre avec le fondu */
 @keyframes ldr-fade { from { opacity: 0; } to { opacity: 1; } }
 @keyframes ldr-play { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(0, -98%, 0); } }
 @keyframes ldr-text { from { opacity: 1; } to { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .brand-loader.is-play .loader-sprite img { animation: none; } }
+
+/* Pas de transition sur la taille des repères liée au zoom : sinon ils « rattrapent » la carte après le zoom */
+.map .gm-marker .gm-dot, .map .gm-marker .gm-pin, .map .gm-marker .gm-tile, .map .gm-marker .gm-ink { transition: none !important; }

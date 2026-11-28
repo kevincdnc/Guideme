@@ -62,7 +62,7 @@ export function BrandLoader() {
       setTimeout(() => { setState('off'); window.__gmLoaderDone = true; window.dispatchEvent(new Event('gm-loader-done')); }, 500);
     };
     const timers = [];
-    const start = () => { if (started) return; started = true; setPlay(true); timers.push(setTimeout(() => { animDone = true; close(); }, 2700)); };
+    const start = () => { if (started) return; started = true; setPlay(true); timers.push(setTimeout(() => { animDone = true; close(); }, 2300)); };
     const img = new Image(); img.onload = start; img.onerror = () => { animDone = true; close(); }; img.src = `${BASE}loader-phare.webp`;
     timers.push(setTimeout(start, 1500)); // si l'image tarde, on démarre quand même
     const onReady = () => { mapReady = true; close(); };
@@ -75,7 +75,6 @@ export function BrandLoader() {
     <div className={`brand-loader ${state === 'out' ? 'is-out' : ''} ${play ? 'is-play' : ''}`} role="status" aria-label="Chargement de GuideMe.bzh">
       <div className="loader-sprite">
         <img src={`${BASE}loader-phare.webp`} alt="" style={{ '--frames': SPRITE_FRAMES }} />
-        <i className="loader-text-mask" />
       </div>
     </div>
   );
