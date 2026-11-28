@@ -92,8 +92,8 @@ const BD_PAINT = [
   ['waterway_river', 'line-color', '#8ccff7'], ['waterway_other', 'line-color', '#8ccff7'],
   ['hillshade', 'hillshade-exaggeration', 0.2],
   ['voile', 'fill-opacity', 0],
-  ['label_city', 'text-color', '#56627a'], ['label_town', 'text-color', '#56627a'], ['label_village', 'text-color', '#6b7690'], ['label_other', 'text-color', '#8a93a8'],
-  ['label_city_capital', 'text-color', '#56627a'],
+  ['label_city', 'text-color', '#3f4a63'], ['label_town', 'text-color', '#3f4a63'], ['label_village', 'text-color', '#525d76'], ['label_other', 'text-color', '#6c7690'],
+  ['label_city_capital', 'text-color', '#3f4a63'],
   ['water_name_point_label', 'text-color', '#3d7fc4'], ['water_name_line_label', 'text-color', '#3d7fc4'],
 ];
 const drawTrees = (ctx) => {
@@ -596,9 +596,10 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     const fonts = () => {
       if (!m) return false;
       if (!m.__fonts) m.__fonts = Object.fromEntries(m.getStyle().layers.filter((l) => l.layout?.['text-font']).map((l) => [l.id, [l.layout['text-font'], l.layout['text-size']]]));
-      const small = (v) => (typeof v === 'number' ? v * 0.8 : Array.isArray(v) && v[0] === 'interpolate' ? v.map((x, i) => (i > 3 && i % 2 === 1 && typeof x === 'number' ? +(x * 0.8).toFixed(2) : x)) : v);
+      // noms de lieux (villes, villages) : 36 % plus petits ; mers et rivières : 20 %
+      const small = (v, k) => (typeof v === 'number' ? v * k : Array.isArray(v) && v[0] === 'interpolate' ? v.map((x, i) => (i > 3 && i % 2 === 1 && typeof x === 'number' ? +(x * k).toFixed(2) : x)) : v);
       Object.entries(m.__fonts).forEach(([id, [f, size]]) => {
-        try { m.setLayoutProperty(id, 'text-font', markerSize === 'bd' ? ['Mochiy Pop One Regular'] : f); if (size !== undefined) m.setLayoutProperty(id, 'text-size', markerSize === 'bd' ? small(size) : size); } catch (e) { /* calque absent */ }
+        try { m.setLayoutProperty(id, 'text-font', markerSize === 'bd' ? ['Mochiy Pop One Regular'] : f); if (size !== undefined) m.setLayoutProperty(id, 'text-size', markerSize === 'bd' ? small(size, /^label_/.test(id) ? 0.64 : 0.8) : size); } catch (e) { /* calque absent */ }
       });
       return true;
     };
