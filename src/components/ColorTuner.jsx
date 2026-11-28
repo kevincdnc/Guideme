@@ -35,7 +35,7 @@ function apply(map, target, hex) {
 }
 
 // Thème BD : ses propres couleurs par défaut, réglables à part
-const TARGETS_BD = { mer: { label: 'Mer', def: '#8fe0e6' }, terre: { label: 'Terre', def: '#e2f2c4' } };
+const TARGETS_BD = { mer: { label: 'Mer', def: '#81c8ff' }, terre: { label: 'Terre', def: '#e2f2c4' } };
 export default function ColorTuner({ open = true, mode = '' }) {
   const bdMode = mode === 'bd';
   return <Tuner key={bdMode ? 'bd' : 'std'} open={open} T={bdMode ? TARGETS_BD : TARGETS} store={bdMode ? `${KEY}-bd` : KEY} />;
@@ -44,7 +44,7 @@ function Tuner({ open, T, store }) {
   const TARGETS = T; const KEY = store;
   const [target, setTarget] = useState('mer');
   const [colors, setColors] = useState(() => {
-    try { const saved = JSON.parse(localStorage.getItem(KEY) || '{}'); if (['#7fb9f0', '#80c8ff', '#a6d3f5'].includes(saved.mer)) delete saved.mer; if (['#cfe6a2'].includes(saved.terre)) delete saved.terre; /* ancienne mer par défaut */ return { mer: TARGETS.mer.def, terre: TARGETS.terre.def, ...saved }; } catch (e) { return { mer: TARGETS.mer.def, terre: TARGETS.terre.def }; }
+    try { const saved = JSON.parse(localStorage.getItem(KEY) || '{}'); if (['#7fb9f0', '#80c8ff', '#a6d3f5', '#8fe0e6'].includes(saved.mer)) delete saved.mer; if (['#cfe6a2'].includes(saved.terre)) delete saved.terre; /* ancienne mer par défaut */ return { mer: TARGETS.mer.def, terre: TARGETS.terre.def, ...saved }; } catch (e) { return { mer: TARGETS.mer.def, terre: TARGETS.terre.def }; }
   });
   const [text, setText] = useState(colors[target]);
   const hex = colors[target];
