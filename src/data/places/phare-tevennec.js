@@ -1,4 +1,4 @@
-// Fiche : Phare du Tévennec (raz de Sein)
+// Fiche : Phare de Tévennec (raz de Sein)
 import { heroOf, photosOf } from './phares-media.js';
 
 export default {
@@ -6,8 +6,8 @@ export default {
   available: true,
   icon: 'lighthouse',
   tags: ['phare', 'legende'],
-  title: 'Phare du Tévennec, la maison hantée du raz',
-  shortTitle: 'Phare du Tévennec',
+  title: 'Phare de Tévennec, la maison hantée du raz',
+  shortTitle: 'Phare de Tévennec',
   commune: 'Raz de Sein · Large de la pointe du Van',
   coords: [-4.79333, 48.06972],
   miniZoom: 9.6,
@@ -52,7 +52,7 @@ export default {
       nav: "L'essentiel",
       title: "L'essentiel",
       paragraphs: [
-        "Le phare du Tévennec se dresse sur un rocher au nord du raz de Sein, au large de la pointe du Van. Avec le phare de la Vieille, il guide les navires dans ce passage où le courant peut dépasser 6 nœuds : en suivant de secteur blanc en secteur blanc les feux des deux phares, on franchit le raz de nuit en évitant les récifs.",
+        "Le phare de Tévennec se dresse sur un rocher au nord du raz de Sein, au large de la pointe du Van. Avec le phare de la Vieille, il guide les navires dans ce passage où le courant peut dépasser 6 nœuds : en suivant de secteur blanc en secteur blanc les feux des deux phares, on franchit le raz de nuit en évitant les récifs.",
         "C'est la seule maison-phare construite au large. Allumé le 15 mars 1875, sans la moindre inauguration, il est gardé jusqu'en 1910, puis rendu automatique (son feu brûlait au gaz depuis 1898). Il est inscrit monument historique depuis 2015.",
       ],
     },

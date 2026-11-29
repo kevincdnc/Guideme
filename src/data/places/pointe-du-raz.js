@@ -46,7 +46,7 @@ export default {
       paragraphs: [
         "La pointe du Raz, Beg ar Raz en breton, est l'extrémité ouest du cap Sizun. Ce promontoire de granit, haut de soixante-douze mètres, domine le raz de Sein : un passage d'environ huit kilomètres qui la sépare de l'île de Sein. Le site est classé depuis 1987 et porte le label Grand Site de France depuis 2004.",
         "Le mot « raz » désigne un courant rapide. Il vient du vieux norrois rás, « la course », passé par le normand ; c'est le même mot qui a donné « raz-de-marée ». Ici, lors des grandes marées, le courant file jusqu'à sept nœuds au flot et six au jusant. Les marins attendent l'étale, ce court moment où il s'annule, pour franchir le passage.",
-        "Face à la pointe, à moins d'un mille, le phare de la Vieille et la tourelle de la Plate balisent le raz ; plus au nord, le phare du Tévennec veille sur son rocher. Chacun a sa propre fiche. Sur le plateau, la statue de Notre-Dame des Naufragés, œuvre du sculpteur Cyprian Godebski, regarde la mer, à côté du sémaphore.",
+        "Face à la pointe, à moins d'un mille, le phare de la Vieille et la tourelle de la Plate balisent le raz ; plus au nord, le phare de Tévennec veille sur son rocher. Chacun a sa propre fiche. Sur le plateau, la statue de Notre-Dame des Naufragés, œuvre du sculpteur Cyprian Godebski, regarde la mer, à côté du sémaphore.",
       ],
     },
     {

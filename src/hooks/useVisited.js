@@ -45,7 +45,13 @@ export function useVisited() {
     setIds(next);
     setStarted(true);
     window.dispatchEvent(new Event(EVENT));
-    // « Déjà visité » et la to-do list sont indépendants : cocher l'un ne retire pas l'autre
+    // Visité : le lieu quitte la to-do list (le bouton to-do est masqué une fois le lieu visité)
+    if (next.includes(id)) {
+      try {
+        const fav = JSON.parse(localStorage.getItem('guideme:favorites') || '[]');
+        if (fav.includes(id)) { localStorage.setItem('guideme:favorites', JSON.stringify(fav.filter((x) => x !== id))); window.dispatchEvent(new Event('guideme-favorites')); }
+      } catch (e) { /* stockage indisponible */ }
+    }
   }, []);
 
   return [ids, toggle, started];

@@ -407,27 +407,41 @@ function agoLabel(y) {
 
 // Type d'événement d'un repère (icône sur l'axe + libellé coloré dans la carte), d'après son texte
 const EVENT_KINDS = [
-  [/naufrage|coule|sombr|morts\b|victimes/, 'Naufrage', 'warn'],
-  [/allemand|guerre|de gaulle|résistance|libération|anglais|siège|pris[e]? par|pillé|ligue|reprend/, 'Guerre', 'flag'],
-  [/tempête|vague|foudre|incendie|submerge|arrache|abat/, 'Tempête', 'wave'],
-  [/gardien|relève|automatis|exorcis|séjour/, 'Gardiens', 'users'],
-  [/allumage|allumé|feu\b|lanterne|optique|brûleur|radiophare|électrifi|lampe/, 'Le feu', 'beam'],
-  [/chantier|construction|travaux|maçonnerie|pierres|bâti|achèvement|décret|décide|retenu|môle|remparts|moulin/, 'Chantier', 'ruler'],
-  [/classé|classement|monument|label|grand site|inscri|préféré/, 'Patrimoine', 'medal'],
-  [/film|tournage|photo|roman|peintre|gauguin|artiste|musée|festival|écrivain|décrit|évoque|publie|timbre|série/, 'Culture', 'film'],
-  [/sardine|conserverie|pêche|port\b|viviers|bateaux|sauvetage|canot/, 'La mer', 'port'],
-  [/chapelle|église|saint|abbaye|moines|prieuré|croix|ermite|oracle/, 'Sacré', 'church'],
-  [/feu maîtrisé|combustion|foyer|dolmen|néolithique|fossé|tectonique|murs de granit/, 'Préhistoire', 'hourglass'],
+  [/naufrage|coule|sombr|morts\b|victimes/, 'Naufrage', { icon: 'warnSolid' }],
+  [/allemand|guerre|de gaulle|résistance|libération|anglais|siège|pris[e]? par|pillé|ligue|reprend/, 'Guerre', { icon: 'flagSolid' }],
+  [/tempête|vague|foudre|incendie|submerge|arrache|abat/, 'Tempête', { type: 'nature' }],
+  [/gardien|relève|automatis|exorcis|séjour/, 'Gardiens', { icon: 'usersSolid' }],
+  [/allumage|allumé|feu\b|lanterne|optique|brûleur|radiophare|électrifi|lampe/, 'Le feu', { type: 'phare' }],
+  [/chantier|construction|travaux|maçonnerie|pierres|bâti|achèvement|décret|décide|retenu|môle|remparts|moulin/, 'Chantier', { icon: 'bricksSolid' }],
+  [/classé|classement|monument|label|grand site|inscri|préféré/, 'Patrimoine', { icon: 'medalSolid' }],
+  [/film|tournage|photo|roman|peintre|gauguin|artiste|musée|festival|écrivain|décrit|évoque|publie|timbre|série/, 'Culture', { icon: 'filmSolid' }],
+  [/sardine|conserverie|pêche|port\b|viviers|bateaux|sauvetage|canot/, 'La mer', { type: 'port' }],
+  [/chapelle|église|saint|abbaye|moines|prieuré|croix|ermite|oracle/, 'Sacré', { type: 'histoire' }],
+  [/feu maîtrisé|combustion|foyer|dolmen|néolithique|fossé|tectonique|murs de granit/, 'Préhistoire', { type: 'prehistoire' }],
 ];
 function eventKind(t) {
   const l = t.toLowerCase();
   const k = EVENT_KINDS.find(([rx]) => rx.test(l));
-  return k ? { label: k[1], icon: k[2] } : { label: 'Histoire', icon: 'calendar' };
+  return k ? { label: k[1], ...k[2] } : { label: 'Histoire', type: 'hermine' };
+}
+const KindIcon = ({ kind, size = 12 }) => (kind.type ? <TypeIcon name={kind.type} size={size} /> : <Icon name={kind.icon} size={size} stroke={2} />);
+// Phrases de la fiche qui parlent d'un repère (même année), pour le bouton « En savoir plus »
+function yearContext(item, texts) {
+  const y = String(item.year).replace(/^v\.\s*/, '').trim();
+  if (!/^\d{3,4}$/.test(y)) return [];
+  const rx = new RegExp(`(^|[^\\d])${y}([^\\d]|$)`);
+  const out = [];
+  texts.forEach((t) => (t.match(/[^.!?]+[.!?»]*/g) || []).forEach((sen) => {
+    const x = sen.trim();
+    if (x.length > 30 && rx.test(x) && !out.includes(x) && x !== item.text) out.push(x);
+  }));
+  return out.slice(0, 2);
 }
 
 // Repères : frise interactive. Un axe avec toutes les dates ; sous l'axe, une carte qui glisse jusqu'au
 // repère choisi (survol sur ordinateur, toucher ou flèches partout), avec une flèche qui pointe le point.
-function Timeline({ items, linkify = (t) => t }) {
+function Timeline({ items, linkify = (t) => t, texts = [], onMore }) {
+  const [info, setInfo] = useState(false);
   const [cur, setCur] = useState(0);
   const [pos, setPos] = useState({ left: 0, notch: 0 });
   const box = useRef(null);
@@ -450,7 +464,8 @@ function Timeline({ items, linkify = (t) => t }) {
     window.addEventListener('resize', place);
     return () => window.removeEventListener('resize', place);
   }, [cur, n]); // eslint-disable-line react-hooks/exhaustive-deps
-  const go = (d) => setCur((c) => Math.max(0, Math.min(n - 1, c + d)));
+  const go = (d) => { setInfo(false); setCur((c) => Math.max(0, Math.min(n - 1, c + d))); };
+  const ctx = useMemo(() => items.map((it) => yearContext(it, texts)), [items, texts]);
   return (
     <section id="sec-reperes" data-nav="reperes" className="section tlx" data-chap="Les dates">
       <div className="section-head"><h2>Repères</h2></div>
@@ -460,9 +475,9 @@ function Timeline({ items, linkify = (t) => t }) {
           <ol className="tlx-stops">
             {items.map((it, i) => (
               <li key={it.year + it.text} style={{ left: `${x(i)}%` }} className={`${i === cur ? 'is-on' : ''} ${i < cur ? 'is-past' : ''} ${i === 0 ? 'is-first' : ''} ${i === n - 1 ? 'is-last' : ''}`}>
-                <button onMouseEnter={() => setCur(i)} onFocus={() => setCur(i)} onClick={() => setCur(i)} aria-label={`${it.year} : ${it.text}`} aria-current={i === cur}>
+                <button onMouseEnter={() => { if (i !== cur) { setInfo(false); setCur(i); } }} onFocus={() => setCur(i)} onClick={() => setCur(i)} aria-label={`${it.year} : ${it.text}`} aria-current={i === cur}>
                   <span className="tlx-year">{it.year}</span>
-                  <span className="tlx-dot" aria-hidden="true"><Icon name={eventKind(it.text).icon} size={11} stroke={2.2} /></span>
+                  <span className="tlx-dot" aria-hidden="true"><KindIcon kind={eventKind(it.text)} size={13} /></span>
                 </button>
               </li>
             ))}
@@ -477,11 +492,25 @@ function Timeline({ items, linkify = (t) => t }) {
               <div key={it.year + it.text} className={`tlx-card ${on ? 'is-on' : ''}`} ref={on ? card : undefined} aria-hidden={!on}
                 style={{ transform: `translateX(${pos.left}px)`, '--notch': `${pos.notch}px` }} aria-live={on ? 'polite' : undefined}>
                 <div className="tlx-top">
-                  <span className="tlx-kind"><Icon name={kind.icon} size={12} stroke={2.2} /> {kind.label}</span>
+                  <span className="tlx-kind"><KindIcon kind={kind} size={13} /> {kind.label}</span>
                   {agoI && <span className="tlx-ago">{agoI}</span>}
                 </div>
                 <span className="tlx-card-year">{it.year}</span>
                 <p>{linkify(it.text)}</p>
+                {ctx[i].length > 0 && (
+                  <div className={`tlx-more ${on && info ? 'is-open' : ''}`}>
+                    <button className="tlx-info" onClick={() => setInfo((v) => !v)} aria-expanded={on && info} tabIndex={on ? 0 : -1}>
+                      <Icon name="info" size={14} stroke={2} /> {on && info ? 'Masquer' : 'En savoir plus'}
+                    </button>
+                    {on && info && (
+                      <div className="tlx-pop" role="note">
+                        <span className="tlx-pop-k">Dans la fiche</span>
+                        {ctx[i].map((x) => <p key={x}>{linkify(x)}</p>)}
+                        {onMore && <button className="uniq-link" onClick={() => onMore(it)}>Lire le passage<Icon name="chevron" size={12} stroke={2.6} /></button>}
+                      </div>
+                    )}
+                  </div>
+                )}
                 <div className="tlx-foot">
                   <span className="tlx-nav">
                     <button onClick={() => go(-1)} disabled={cur === 0} tabIndex={on ? 0 : -1} aria-label="Repère précédent"><Icon name="chevron" size={14} stroke={2.6} style={{ transform: 'rotate(180deg)' }} /></button>
@@ -945,6 +974,26 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
     }, 120);
   };
 
+  // Textes de la fiche (histoire, anecdotes, « Le saviez-vous »), pour « En savoir plus » des repères
+  const timelineTexts = useMemo(() => [
+    ...(place.sections || []).flatMap((x) => [...(x.paragraphs || []), ...(x.anecdotes || []).map((a) => a.text)]),
+    place.funFact?.text,
+  ].filter(Boolean), [place]);
+  // « Lire le passage » d'un repère : ouvre l'histoire, va au paragraphe qui cite l'année et le surligne
+  const showYearText = (item) => {
+    setStoryOpen(true);
+    setTimeout(() => {
+      const root = document.querySelector('.guide');
+      const y = String(item.year).replace(/^v\.\s*/, '').trim();
+      const target = root && [...root.querySelectorAll('.story .para, .anec-card p, .funfact p')].find((el) => el.textContent.includes(y));
+      if (!target) return;
+      target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      root.querySelectorAll('.is-flash').forEach((x) => x.classList.remove('is-flash'));
+      void target.offsetWidth; target.classList.add('is-flash');
+      setTimeout(() => target.classList.remove('is-flash'), 3200);
+    }, 120);
+  };
+
   const share = async () => {
     const url = `${location.origin}${BASE}lieu/${place.id}/`;
     const data = { title: `${place.title} · guideme.bzh`, text: place.teaser, url };
@@ -979,10 +1028,10 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
             <span className="visit-box">{isVisited && <svg className="draw-check" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" pathLength="1" /></svg>}</span>
             {isVisited ? 'Déjà visité' : "Je l'ai déjà visité"}
           </button>
-          <button className={`action-btn fav-btn has-pop ${isFav ? 'is-on' : ''}`} onClick={() => toggleFav(place.id)} aria-pressed={isFav} aria-label={isFav ? 'Retirer de ma to-do list' : 'Ajouter à ma to-do list'}>
+          {!isVisited && <button className={`action-btn fav-btn has-pop ${isFav ? 'is-on' : ''}`} onClick={() => toggleFav(place.id)} aria-pressed={isFav} aria-label={isFav ? 'Retirer de ma to-do list' : 'Ajouter à ma to-do list'}>
             <Icon name="star" size={18} stroke={2} />
             <span className="pop pop--btn" role="tooltip" aria-hidden="true"><b>{isFav ? 'Dans ma to-do list' : 'Ajouter à ma to-do list'}</b>{isFav && <small>Cliquer pour retirer</small>}</span>
-          </button>
+          </button>}
         </div>
         <button className="icon-btn icon-btn--share" onClick={share} aria-label="Partager"><Icon name="share" size={19} /></button>
         {isPage ? (
@@ -1029,10 +1078,10 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
                 <span className="visit-box">{isVisited && <svg className="draw-check" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" pathLength="1" /></svg>}</span>
                 {isVisited ? 'Déjà visité' : "Je l'ai déjà visité"}
               </button>
-              <button className={`action-btn fav-btn has-pop ${isFav ? 'is-on' : ''}`} onClick={() => toggleFav(place.id)} aria-pressed={isFav} aria-label={isFav ? 'Retirer de ma to-do list' : 'Ajouter à ma to-do list'}>
+              {!isVisited && <button className={`action-btn fav-btn has-pop ${isFav ? 'is-on' : ''}`} onClick={() => toggleFav(place.id)} aria-pressed={isFav} aria-label={isFav ? 'Retirer de ma to-do list' : 'Ajouter à ma to-do list'}>
                 <Icon name="star" size={18} stroke={2} />
                 <span className="pop pop--btn" role="tooltip" aria-hidden="true"><b>{isFav ? 'Dans ma to-do list' : 'Ajouter à ma to-do list'}</b>{isFav && <small>Cliquer pour retirer</small>}</span>
-              </button>
+              </button>}
               <button className="action-btn share-btn has-pop" onClick={share} aria-label="Partager">
                 <Icon name="share" size={18} stroke={2} />
                 <span className="pop pop--btn" role="tooltip" aria-hidden="true"><b>Partager</b></span>
@@ -1162,7 +1211,7 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
         {place.lighthouse && <LighthouseSheet place={place} />}
 
         {/* 4. Repères (frise) puis anecdotes */}
-        {place.timeline?.length > 0 && <Timeline items={place.timeline} linkify={linkify} />}
+        {place.timeline?.length > 0 && <Timeline items={place.timeline} linkify={linkify} texts={timelineTexts} onMore={showYearText} />}
 
         {anecdoteSections.map((s) => (
           <AnecdoteSlider key={s.id} section={s} place={place} currentId={currentId} linkify={linkify} onListen={speech.supported ? () => readFrom(`${s.id}-0`) : null} />

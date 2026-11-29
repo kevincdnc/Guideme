@@ -405,14 +405,14 @@ const MEDIA = {
   "phare-tevennec": {
     "hero": {
       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/T%C3%A9vennec_01.jpg/1280px-T%C3%A9vennec_01.jpg",
-      "alt": "Le phare du Tévennec par gros temps",
+      "alt": "Le phare de Tévennec par gros temps",
       "credit": "Bastenbas, CC BY-SA 4.0, Wikimedia Commons",
       "page": "https://commons.wikimedia.org/wiki/File:T%C3%A9vennec_01.jpg"
     },
     "photos": [
       {
         "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Tevennec.jpg/1280px-Tevennec.jpg",
-        "caption": "L'îlot et le phare du Tévennec, dans le raz.",
+        "caption": "L'îlot et le phare de Tévennec, dans le raz.",
         "credit": "Calcineur, CC BY-SA 3.0",
         "page": "https://commons.wikimedia.org/wiki/File:Tevennec.jpg"
       },

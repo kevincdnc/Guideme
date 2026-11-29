@@ -35,6 +35,13 @@ const PATHS = {
   // Hermine simplifiée (mise à l'échelle 66×100 → 24×24)
   hermine: (<g transform="translate(5.4 0) scale(0.24)" fill="currentColor" stroke="none"><path d="M32.4 0L39.4 14.1L32.4 28.2L25.5 14.1Z" /><path d="M0 32.4L14.1 25.5L28.2 32.4L14.1 39.4Z" /><path d="M37 32.4L51.1 25.5L65.2 32.4L51.1 39.4Z" /><path d="M32.8 37.5L54 82.5L43 79.5L32.7 100L22.3 79.5L11 82.5Z" /></g>),
   // Médaille : ruban et disque étoilé
+  // icônes pleines (types d'événements des repères)
+  warnSolid: (<><path d="M10.3 3.6a2 2 0 013.4 0l8 13.9A2 2 0 0120 20.5H4a2 2 0 01-1.7-3l8-13.9z" fill="currentColor" stroke="none" /><path d="M12 9v4.5" stroke="#fff" strokeWidth="2.2" strokeLinecap="round" /><circle cx="12" cy="16.8" r="1.2" fill="#fff" stroke="none" /></>),
+  flagSolid: (<><path d="M5 21V4" strokeWidth="2.2" strokeLinecap="round" /><path d="M5.5 4.5c2.6-1.4 5-.2 7 .8s4.2 1.6 6.5-.3v8.6c-2.3 1.9-4.5 1.3-6.5.3s-4.4-2.2-7-.8z" fill="currentColor" stroke="none" /></>),
+  usersSolid: (<><circle cx="9" cy="7.5" r="3.6" fill="currentColor" stroke="none" /><path d="M2.5 19.5c.6-3.7 3.2-5.8 6.5-5.8s5.9 2.1 6.5 5.8z" fill="currentColor" stroke="none" /><circle cx="17" cy="8.5" r="2.8" fill="currentColor" stroke="none" opacity=".75" /><path d="M16.6 13.8c2.6.2 4.4 2 4.9 5.7h-4.2c-.2-2.2-.9-4.1-2.2-5.4.5-.2 1-.3 1.5-.3z" fill="currentColor" stroke="none" opacity=".75" /></>),
+  bricksSolid: (<><rect x="3" y="4" width="8" height="4.5" rx="1" fill="currentColor" stroke="none" /><rect x="13" y="4" width="8" height="4.5" rx="1" fill="currentColor" stroke="none" /><rect x="3" y="10" width="4" height="4.5" rx="1" fill="currentColor" stroke="none" /><rect x="9" y="10" width="8" height="4.5" rx="1" fill="currentColor" stroke="none" /><rect x="19" y="10" width="2" height="4.5" rx="1" fill="currentColor" stroke="none" /><rect x="3" y="16" width="8" height="4.5" rx="1" fill="currentColor" stroke="none" /><rect x="13" y="16" width="8" height="4.5" rx="1" fill="currentColor" stroke="none" /></>),
+  filmSolid: (<><rect x="3" y="4" width="18" height="16" rx="2.5" fill="currentColor" stroke="none" /><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4" stroke="#fff" strokeWidth="1.4" /></>),
+  info: (<><circle cx="12" cy="12" r="9" /><path d="M12 11v5.5" strokeLinecap="round" /><circle cx="12" cy="7.8" r="1.1" fill="currentColor" stroke="none" /></>),
   // punaise : tête ronde et aiguille, trait fin
   tack: (<><circle cx="12" cy="7.5" r="5" fill="currentColor" stroke="none" /><circle cx="10.4" cy="5.9" r="1.3" fill="#fff" stroke="none" opacity=".55" /><path d="M12 12.5v8.5" strokeLinecap="round" /></>),
   // médaille pleine (petites cartes, info-bulle de la carte) : disque plein, étoile en réserve blanche
