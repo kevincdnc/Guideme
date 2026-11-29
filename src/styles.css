@@ -4196,3 +4196,28 @@ details.sources[open] > summary { margin-bottom: 8px; }
   .guide .section .keyfigs .keyfig .keyfig-info { display: none !important; }
 }
 @media (max-width: 560px) { .guide .section .keyfigs .keyfig:first-child { padding-left: 0 !important; } }
+
+/* ===== Histoire repliée : aperçu de la suite (titre, photo, début du texte) ===== */
+.story-preview { margin-top: 8px; }
+.story-preview .para { margin-bottom: 0; }
+
+/* ===== Repères compacts : axe plus bas, carte plus petite sur une seule ligne d'infos ===== */
+.tlx-axis { height: 50px !important; }
+.tlx-rail { padding-top: 12px !important; }
+.tlx-card { width: min(360px, 100%) !important; padding: 10px 12px 10px 14px !important; border-width: 1.5px !important; box-shadow: 2px 2px 0 #111 !important; border-radius: 12px !important; }
+.tlx-card::before { top: -8px !important; width: 12px !important; height: 12px !important; margin-left: -6px !important; border-width: 1.5px !important; }
+.tlx-ghost, .tlx-steps { display: none !important; }
+.tlx-top { padding-right: 70px; }
+.tlx-card .tlx-card-year { font-size: 19px !important; }
+.tlx-ago { font-size: 10.5px !important; padding: 2px 7px 1px !important; }
+.tlx-card p { margin: 5px 0 0 !important; font-size: 13.5px !important; line-height: 1.45 !important; }
+.tlx-foot { position: absolute !important; top: 7px; right: 8px; padding: 0 !important; border: 0 !important; }
+.tlx-card .tlx-nav button { width: 26px !important; height: 26px !important; }
+.tlx-card .tlx-nav { gap: 3px !important; }
+.tlx-year { font-size: 11px !important; }
+.tlx-stops li.is-on .tlx-dot { width: 15px !important; height: 15px !important; box-shadow: 1.5px 1.5px 0 #111 !important; border-width: 2px !important; margin-bottom: 4.5px !important; }
+.tlx-line { height: 3px !important; }
+/* Info-bulle : toutes les cases de chiffres avec le même espace intérieur (la 2e gardait l'ancien) */
+@media (hover: hover) {
+  .map .gm-marker.is-available:is(:hover, .is-pop) .gm-pop-facts > span, .map .gm-marker.is-available:is(:hover, .is-pop) .gm-pop-facts > span + span { padding: 11px 13px !important; }
+}

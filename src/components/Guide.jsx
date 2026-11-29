@@ -1034,6 +1034,19 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
             {(storyFull ? essentiel.paragraphs : essentiel.paragraphs.slice(0, 2)).slice(1).map((p, j) => { const i = j + 1; return (
               <p key={i} data-block={`${essentiel.id}-${i}`} className={`para ${currentId === `${essentiel.id}-${i}` ? 'is-reading' : ''}`}>{linkify(p)}</p>
             ); })}
+            {/* Histoire repliée : un aperçu de la suite avec une photo, avant « Lire la suite » */}
+            {!storyFull && (() => {
+              const part = bodyParts[0];
+              const img = (part && secImages[part.id]) || bodyParts.map((x) => secImages[x.id]).find(Boolean);
+              if (!part && !img) return null;
+              return (
+                <div className="story-part story-preview">
+                  {part && <h3>{part.title}</h3>}
+                  {img && <SectionFigure img={img} onOpen={() => setLightbox({ items: [img], start: 0 })} />}
+                  {part?.paragraphs?.[0] && <p className="para">{linkify(part.paragraphs[0])}</p>}
+                </div>
+              );
+            })()}
             {storyFull && (
               <div className="story-more">
                 {bodyParts.map((x, si) => (
