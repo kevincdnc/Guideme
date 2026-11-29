@@ -197,7 +197,7 @@ function markerEl(place, onSelect, onToggleVisited, onToggleWanted, onOpenPlace)
       <span class="gm-pop-main">
         <span class="gm-pop-head"><span class="gm-pop-name"><i class="gm-label-check" aria-hidden="true">${CHECK_SVG}</i>${esc(place.shortTitle)}</span>${place.available ? `<span class="gm-pop-badges">${protectionBadgesHtml(place)}</span>` : ''}</span>
         ${place.available ? `<span class="gm-pop-commune">${esc(place.commune.split(' · ')[0].split(' & ')[0])}${place.readingMinutes ? ` · ${place.readingMinutes} min de lecture` : ''}</span>` : ''}
-        ${place.available ? `<span class="gm-pop-facts">${popFacts(place).map((f) => { const n = String(f.value).length; return `<span><b class="${n > 9 ? 'is-xlong' : n > 6 ? 'is-long' : ''}">${esc(f.value)}</b><small>${esc(f.label)}</small></span>`; }).join('')}</span>` : ''}
+        ${place.available ? `<span class="gm-pop-facts">${popFacts(place).map((f) => { return `<span><b>${esc(f.value)}</b><small>${esc(f.label)}</small></span>`; }).join('')}</span>` : ''}
         ${place.available ? `<span class="gm-pop-actions"><span class="gm-pop-open" role="button" tabindex="0">Voir la fiche <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span><span class="gm-pop-flag gm-pop-flag--want gm-has-pop" role="button" tabindex="0" aria-label="Ajouter à ma to-do list">${STAR_SVG}<span class="gm-tip" role="tooltip"><b class="gm-off">Ajouter à ma to-do list</b><b class="gm-on">Dans ma to-do list</b></span></span><span class="gm-pop-flag gm-pop-flag--done gm-has-pop" role="button" tabindex="0" aria-label="Je l'ai déjà visité">${CHECK_SVG}<span class="gm-tip" role="tooltip"><b class="gm-off">Je l'ai déjà visité</b><b class="gm-on">Déjà visité</b></span></span></span>` : ''}
       </span>
     </span>
@@ -235,7 +235,15 @@ function markerEl(place, onSelect, onToggleVisited, onToggleWanted, onOpenPlace)
     const need = (el.__popH || 500) + 24;
     const above = r.bottom - (map?.top || 0) - 40, below = (map?.bottom || window.innerHeight) - r.bottom;
     el.classList.toggle('pop-below', above < need && below > above);
-    requestAnimationFrame(() => { const l = el.querySelector('.gm-marker-label'); const h = l?.getBoundingClientRect().height; if (h > 200) el.__popH = h; });
+    requestAnimationFrame(() => {
+      const l = el.querySelector('.gm-marker-label'); const h = l?.getBoundingClientRect().height; if (h > 200) el.__popH = h;
+      // chiffres : la plus grande taille qui tient sur une ligne dans sa case
+      el.querySelectorAll('.gm-pop-facts b').forEach((b) => {
+        b.style.removeProperty('font-size');
+        let fs = parseFloat(getComputedStyle(b).fontSize);
+        while (fs > 9 && b.scrollWidth > b.clientWidth + 0.5) { fs -= 0.5; b.style.setProperty('font-size', `${fs}px`, 'important'); }
+      });
+    });
   });
   const bind = (sel, fn) => {
     const node = el.querySelector(sel);

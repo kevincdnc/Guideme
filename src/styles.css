@@ -3604,3 +3604,14 @@ details.sources[open] > summary { margin-bottom: 8px; }
   .map[data-badges="box"] .gm-marker.is-available:hover .gm-pop-badges .gm-pop-badge { background: rgba(0,0,0,.55) !important; width: 26px !important; height: 26px !important; border-radius: 6px !important; }
   .map[data-badges="box"] .gm-marker.is-available:hover .gm-pop-badges .gm-pop-badge svg { width: 16px !important; height: 16px !important; }
 }
+/* Info-bulle : chiffres ajustés à leur case (largeur pleine, marges égales), titre et commune toujours au même écart */
+@media (hover: hover) {
+  .map .gm-marker.is-available:hover .gm-pop-facts > span { min-width: 0; }
+  .map .gm-marker.is-available:hover .gm-pop-facts b { display: block; width: 100%; overflow: hidden; white-space: nowrap; }
+  .map .gm-marker.is-available:hover .gm-pop-head { align-items: center !important; min-height: 22px; }
+  .map .gm-marker.is-available:hover .gm-pop-name { margin-top: 0 !important; line-height: 22px !important; }
+  .map .gm-marker.is-available:hover .gm-pop-badges { margin-top: 0 !important; height: 22px; align-items: center; }
+  .map .gm-marker.is-available:hover .gm-pop-main > .gm-pop-head { margin-top: 16px !important; }
+  .map[data-pop="t-tall"] .gm-marker.is-available:hover .gm-pop-main > .gm-pop-head { margin-top: 0 !important; }
+  .map .gm-marker.is-available:hover .gm-pop-commune { margin-top: 4px !important; }
+}
