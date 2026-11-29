@@ -3427,3 +3427,6 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .pop-logo svg { filter: none; }
 .guide .minimap .maplibregl-ctrl-top-right .maplibregl-ctrl-group { border-radius: 5px !important; overflow: hidden; }
 .guide .minimap .maplibregl-ctrl-group button { width: 25px !important; height: 25px !important; }
+/* Pastilles de distinction : pictogramme bien centré */
+.idc-label.idc-hover { display: inline-grid; place-items: center; gap: 0; padding: 0; }
+.idc-label.idc-hover > svg { display: block; }
