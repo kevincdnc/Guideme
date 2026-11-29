@@ -6,7 +6,7 @@ import SafeImg from './SafeImg.jsx';
 import Brand from './Brand.jsx';
 import Hermine from './Hermine.jsx';
 import { TerritoryFlag } from './Territory.jsx';
-import { protectionsOf, PROT_TYPES, Logo as ProtLogo, tipOf } from './Protections.jsx';
+import { protectionsOf, PROT_TYPES, Logo as ProtLogo, LogoMono, tipOf } from './Protections.jsx';
 import TypeIcon from './TypeIcon.jsx';
 import { ADDRESSES } from '../data/addresses.js';
 
@@ -481,7 +481,7 @@ function IdentityCard({ place, onRoute }) {
           <div><dt>Distinctions</dt><dd className="idc-labels">
             {prots.map((x) => (
               <span key={x.type + (x.detail || '')} className="idc-label idc-hover" tabIndex={0} aria-label={tipOf(x)}>
-                <ProtLogo type={x.type} />
+                <LogoMono type={x.type} />
                 <span className="pop" role="tooltip">
                   <span className="pop-row">
                     <span className="pop-logo"><ProtLogo type={x.type} /></span>
@@ -681,10 +681,15 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
   }, [pool, ratios]);
   // Défilement des photos de l'en-tête sans ouvrir la visionneuse (flèches discrètes au survol)
   const stripRef = useRef(null);
-  const [stripEnds, setStripEnds] = useState({ start: true, end: false });
+  const [stripEnds, setStripEnds] = useState({ start: true, end: false, idx: 0 });
   const updateStrip = () => {
     const el = stripRef.current; if (!el) return;
-    setStripEnds({ start: el.scrollLeft < 4, end: el.scrollLeft + el.clientWidth >= el.scrollWidth - 4 });
+    const end = el.scrollLeft + el.clientWidth >= el.scrollWidth - 4;
+    // compteur : première photo visible (la dernière une fois au bout de la bande)
+    const items = [...el.children];
+    let idx = items.findIndex((c) => c.offsetLeft + c.offsetWidth / 2 > el.scrollLeft);
+    if (end) idx = items.length - 1;
+    setStripEnds({ start: el.scrollLeft < 4, end, idx: Math.max(0, idx) });
   };
   useEffect(() => { stripRef.current?.scrollTo({ left: 0 }); requestAnimationFrame(updateStrip); }, [place.id]); // eslint-disable-line react-hooks/exhaustive-deps
   const slide = (dir) => {
@@ -826,8 +831,12 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
             <div className="hero-empty"><Icon name={place.icon || 'pin'} size={56} stroke={1.6} /></div>
           )}
           {allImages.length > 1 && <>
-            <button className={`hero-nav hero-nav--prev ${stripEnds.start ? 'is-off' : ''}`} onClick={() => slide(-1)} aria-label="Photo précédente"><Icon name="chevron" size={18} stroke={2.4} /></button>
-            <button className={`hero-nav hero-nav--next ${stripEnds.end ? 'is-off' : ''}`} onClick={() => slide(1)} aria-label="Photo suivante"><Icon name="chevron" size={18} stroke={2.4} /></button>
+            {/* navigation discrète en bas à droite (visible au survol) : précédent, compteur, suivant */}
+            <div className="hero-pager">
+              <button className={stripEnds.start ? 'is-off' : ''} onClick={() => slide(-1)} disabled={stripEnds.start} aria-label="Photo précédente"><Icon name="chevron" size={14} stroke={2.6} style={{ transform: 'rotate(180deg)' }} /></button>
+              <span className="hero-pager-count">{stripEnds.idx + 1}<small> / {allImages.length}</small></span>
+              <button className={stripEnds.end ? 'is-off' : ''} onClick={() => slide(1)} disabled={stripEnds.end} aria-label="Photo suivante"><Icon name="chevron" size={14} stroke={2.6} /></button>
+            </div>
           </>}
         </header>
 
@@ -856,7 +865,7 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
           {/* 2. Hors norme : les records du lieu */}
           {place.records?.length > 0 && (
             <section className="uniq" aria-label="Ce qui le rend unique">
-              <ul className={`uniq-list ${place.records.length >= 3 ? 'is-compact' : ''}`}>
+              <ul className="uniq-list">
                 {place.records.map((r) => (
                   <li key={r.title} className={`uniq-item uniq--${r.medal || 'or'}`}>
                     <span className="uniq-body">

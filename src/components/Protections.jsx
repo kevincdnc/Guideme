@@ -110,6 +110,11 @@ function monoSvg(svg) {
     })
     .replace(/#c8102e|#fde68a/gi, '#fff');
 }
+// Logo blanc (pour un petit conteneur noir, ex. carte d'identité de la fiche)
+export function LogoMono({ type }) {
+  const svg = LOGO_SVG[type.startsWith('mh') ? 'mh' : type];
+  return svg ? <span className="prot-mono" aria-hidden="true" dangerouslySetInnerHTML={{ __html: monoSvg(svg) }} /> : null;
+}
 const escAttr = (t) => String(t).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 export function protectionBadgesHtml(place) {
   return protectionsOf(place).filter((x) => TYPES[x.type]).map((x) => {
