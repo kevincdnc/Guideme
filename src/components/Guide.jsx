@@ -496,6 +496,7 @@ function IdentityCard({ place, onRoute }) {
   const addr = ADDRESSES[place.id];
   return (
     <div className="aside-card idc">
+      <h3 className="idc-title">{place.shortTitle}</h3>
       <dl className="idc-rows">
         {type && <div><dt>Type</dt><dd>{type.label}<span className="idc-ico"><TypeIcon name={type.type} size={18} /></span></dd></div>}
         <div><dt>Commune</dt><dd>
@@ -869,7 +870,7 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
             <span className="pop pop--btn" role="tooltip" aria-hidden="true"><b>{isFav ? 'Dans ma to-do list' : 'Ajouter à ma to-do list'}</b>{isFav && <small>Cliquer pour retirer</small>}</span>
           </button>
         </div>
-        <button className="icon-btn" onClick={share} aria-label="Partager"><Icon name="share" size={19} /></button>
+        <button className="icon-btn icon-btn--share" onClick={share} aria-label="Partager"><Icon name="share" size={19} /></button>
         {isPage ? (
           <a className="pill-btn" href={`${BASE}#/lieu/${place.id}`}><Icon name="map" size={17} /> <span>Voir sur la carte</span></a>
         ) : (
@@ -1071,8 +1072,6 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
           </Fold>
         </section>
 
-        {/* Tout en bas : les lieux voisins (pas un chapitre de la fiche) */}
-        <Nearby place={place} />
         </div>
 
         <aside className="guide-aside">
@@ -1081,6 +1080,8 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
           </div>
         </aside>
         </div>
+        {/* Tout en bas, hors de l'article : les lieux voisins */}
+        <div className="guide-after"><Nearby place={place} /></div>
         {routeOpen && <RouteModal place={place} onClose={() => setRouteOpen(false)} />}
         <div className="guide-end" />
       </div>

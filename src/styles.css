@@ -3997,3 +3997,31 @@ details.sources[open] > summary { margin-bottom: 8px; }
   .map .gm-marker.is-available:hover .gm-marker-body::after { left: 50% !important; right: auto !important; width: 64px; transform: translateX(-50%); pointer-events: auto; }
   .map .gm-marker.is-available.pop-below:hover .gm-marker-body::before { left: 50% !important; right: auto !important; width: 64px; transform: translateX(-50%); pointer-events: auto; }
 }
+
+/* ===== Carte d'identité : nom du spot en titre ===== */
+.idc-title { margin: 0 0 6px; font-family: var(--font-title); font-size: 18px; font-weight: 700; line-height: 1.25; color: var(--ink); }
+
+/* ===== Partage : encore plus discret au repos (fiche et bouton en haut à droite) ===== */
+.share-btn { color: var(--ink-3) !important; opacity: .7; }
+.share-btn:hover, .share-btn:focus-visible { opacity: 1; }
+.icon-btn--share svg { opacity: .55; transition: opacity .15s; }
+.icon-btn--share:hover svg, .icon-btn--share:focus-visible svg { opacity: 1; }
+
+/* ===== À voir autour : bloc à part, sous l'article, séparé par un filet et plus d'espace ===== */
+.guide-after { margin-top: 56px; padding-top: 8px; border-top: 1px solid var(--line-2); }
+.guide-after .nearby { border-top: 0 !important; margin-top: 0 !important; padding-top: 34px !important; }
+@media (min-width: 900px) { .guide--modal .guide-after, .guide--page .guide-after { margin-left: 0; margin-right: 0; } }
+
+/* ===== Y aller : volets en blocs d'un fond un peu plus foncé, sans filets ===== */
+.folds .fold { border: 0 !important; background: var(--surface-2); border-radius: 14px; padding: 0 16px; }
+.folds .fold + .fold { margin-top: 10px; }
+.folds .fold:last-child { border-bottom: 0 !important; }
+.folds .fold > summary { padding: 15px 0; }
+.folds .fold .fold-ico, .folds .fold .fold-count { background: rgba(255,255,255,.75); }
+.folds .fold > summary:hover .fold-title { text-decoration: none; }
+.folds .fold:hover { background: color-mix(in srgb, var(--surface-2) 85%, #000 4%); }
+@media (min-width: 900px) { .guide--modal .guide-after .nearby, .guide--page .guide-after .nearby { padding-left: 36px !important; padding-right: 36px !important; } }
+.guide-after .nearby { padding-bottom: 36px !important; }
+.modal-action--share svg { opacity: .5; transition: opacity .15s; }
+.modal-action--share:hover svg, .modal-action--share:focus-visible svg { opacity: 1; }
+.share-btn { opacity: .55; }
