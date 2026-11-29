@@ -326,6 +326,9 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     },
     // Met un territoire en avant (calque couleur) et le cadre dans la partie visible de la carte
     showTerritory(id, color, pad) {
+      // Aperçu d'un territoire : aucune info-bulle de lieu ne reste ouverte sur la carte
+      box.current?.querySelectorAll('.gm-marker.is-pop').forEach((x) => x.classList.remove('is-pop'));
+      if (document.activeElement?.closest?.('.gm-marker')) document.activeElement.blur();
       const m = map.current;
       if (!m || !m.getLayer('territoire-fill')) return;
       if (!TERRITOIRES) { loadZones().then(() => this.showTerritory(id, color, pad)).catch(() => {}); return; }
@@ -691,7 +694,10 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     };
     node.addEventListener('mouseover', close);
     node.addEventListener('pointerdown', close);
-    return () => { node.removeEventListener('mouseover', close); node.removeEventListener('pointerdown', close); };
+    // demandé ailleurs dans l'app (survol des territoires de la progression) : tout refermer
+    const closeAll = () => node.querySelectorAll('.gm-marker.is-pop').forEach((x) => x.classList.remove('is-pop'));
+    window.addEventListener('gm:closepops', closeAll);
+    return () => { node.removeEventListener('mouseover', close); node.removeEventListener('pointerdown', close); window.removeEventListener('gm:closepops', closeAll); };
   }, []);
 
   // Taille des repères choisie par l'utilisateur : petit (point), moyen (point avec pictogramme), gros (repère)

@@ -3786,3 +3786,11 @@ details.sources[open] > summary { margin-bottom: 8px; }
 /* Carte d'identité : drapeau du pays un peu plus arrondi (+2 px) */
 .idc-rows .idc-flag img { border-radius: 5px !important; }
 .idc-rows .idc-flag img.terr-flag--sq { border-radius: 6px !important; }
+
+/* ===== Barre latérale : tous les tags visibles, alignés à gauche, « + » en bout de liste ===== */
+.sidebar .tagbar-wrap.is-wrap .tagbar { justify-content: flex-start; gap: 6px !important; padding: 0 !important; }
+.sidebar .tagbar-wrap.is-wrap .tag { height: auto; min-height: 34px; padding: 0 12px; font-size: 13.5px; gap: 6px; }
+.sidebar .tagbar-wrap.is-wrap .tag svg { width: 15px; height: 15px; }
+.sidebar .tagbar-wrap.is-wrap .tag-plus { width: 34px; padding: 0; }
+.sidebar .tagbar-wrap.is-wrap .tag { padding: 0 10px; font-size: 13px; gap: 5px; }
+.sidebar .tagbar-wrap.is-wrap .tagbar { gap: 5px !important; }

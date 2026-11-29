@@ -252,13 +252,13 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
             const big = GRANDS_PAYS.find((g) => g.id === terr || g.pays.some((p) => p.id === terr));
             return (
               <>
-                <ul className="terr-grid terr-grid--big" aria-label="Progression par grand pays">
+                <ul className="terr-grid terr-grid--big" aria-label="Progression par grand pays" onMouseEnter={() => window.dispatchEvent(new Event('gm:closepops'))}>
                   {GRANDS_PAYS.map((g) => <li key={g.id} onMouseEnter={() => previewTerritory(g)} onMouseLeave={() => previewTerritory(null)}>{tile(g, 64, { cls: big?.id === g.id ? 'is-parent' : '' })}</li>)}
                 </ul>
                 {big && (
                   <div className="terr-sub" key={big.id}>
                     <p className="terr-sub-title">Les pays {big.id === 'leon' ? 'du' : 'de'} {big.label}</p>
-                    <ul className="terr-grid" aria-label={`Pays traditionnels : ${big.label}`}>
+                    <ul className="terr-grid" aria-label={`Pays traditionnels : ${big.label}`} onMouseEnter={() => window.dispatchEvent(new Event('gm:closepops'))}>
                       {big.pays.filter((p) => stat(p).total > 0).map((p) => <li key={p.id}>{tile(p, 44)}</li>)}
                     </ul>
                   </div>
@@ -520,9 +520,10 @@ function TagBar({ value, onChange, places, wrap, query, onQuery, visitedCount = 
   const [menuPos, setMenuPos] = useState(null);
   useEffect(() => {
     if (!open || !moreRef.current || window.innerWidth < 900) { setMenuPos(null); return; }
-    const place = () => { const r = moreRef.current.getBoundingClientRect(); setMenuPos({ top: `${r.top}px`, left: `${r.right + 24}px` }); };
-    place();
     const side = moreRef.current.closest('.sidebar');
+    // à droite de la barre latérale (sur la carte), aligné sur le haut du bouton « + »
+    const place = () => { const r = moreRef.current.getBoundingClientRect(); const right = side ? side.getBoundingClientRect().right : r.right; setMenuPos({ top: `${r.top}px`, left: `${right + 24}px` }); };
+    place();
     side?.addEventListener('scroll', place, { passive: true });
     return () => side?.removeEventListener('scroll', place);
   }, [open]);
@@ -548,7 +549,7 @@ function TagBar({ value, onChange, places, wrap, query, onQuery, visitedCount = 
   // Ordre fixe (« Tous » toujours en premier) ; la barre défile pour amener la puce choisie à gauche
   const items = all;
   useEffect(() => {
-    const bar = barRef.current; if (!bar) return;
+    const bar = barRef.current; if (!bar || wrap) return; // tous les tags affichés : rien à faire défiler
     const btn = value ? bar.querySelector('.tag.is-active') : null;
     bar.style.paddingRight = '';
     const left = btn ? btn.getBoundingClientRect().left - bar.getBoundingClientRect().left + bar.scrollLeft : 0;
@@ -572,7 +573,7 @@ function TagBar({ value, onChange, places, wrap, query, onQuery, visitedCount = 
       <div className="tagbar" role="toolbar" aria-label="Filtrer par catégorie" ref={barRef}>
         {items.map((it) => it.el)}
         {wrap && (
-          <button className={`tag tag-plus ${open || query ? 'is-open' : ''}`} onClick={() => setOpen((o) => !o)} aria-label="Toutes les catégories" aria-expanded={open}>
+          <button ref={moreRef} className={`tag tag-plus ${open || query ? 'is-open' : ''}`} onClick={() => setOpen((o) => !o)} aria-label="Toutes les catégories" aria-expanded={open}>
             <Icon name="plus" size={15} stroke={2.4} />
           </button>
         )}
@@ -897,7 +898,7 @@ export default function App() {
               )}
             </div>
           </div>
-          <TagBar value={tag} onChange={changeTag} places={PLACES} visitedCount={allVisited.length} wantedCount={wanted.length} query={query} onQuery={setQuery} statusInMenu />
+          <TagBar value={tag} onChange={changeTag} places={PLACES} visitedCount={allVisited.length} wantedCount={wanted.length} query={query} onQuery={setQuery} statusInMenu wrap />
           <div className="sidebar-list">
             {visible.length === 0 && <p className="sidebar-empty">{tag === 'visited' ? 'Aucun spot coché pour l\'instant.' : `Aucun spot ne correspond à « ${query} ».`}</p>}
             {visible.map((p) => (
