@@ -593,7 +593,7 @@ function Nearby({ place }) {
   const list = useMemo(() => nearbyPlaces(place, 4), [place]);
   if (!list.length) return null;
   return (
-    <section id="sec-autour" className="section nearby" data-chap="Autour">
+    <section id="sec-autour" className="section nearby">
       <div className="section-head"><h2>À voir autour</h2></div>
       <ul className="nearby-list">
         {list.map(({ place: p, km }) => (
@@ -766,6 +766,34 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
     if (el) scroller.current.scrollTo({ top: el.offsetTop - 120, behavior: 'smooth' });
   };
 
+  // « En savoir plus » d'un record : ouvre l'histoire, va au passage qui en parle et le surligne.
+  // Détail du record s'il existe ; sinon le paragraphe de la fiche qui partage le plus de mots-clés avec lui.
+  const showRecordText = (r) => {
+    setStoryOpen(true);
+    setTimeout(() => {
+      const root = document.querySelector('.guide');
+      if (!root) return;
+      let target = r.more ? [...root.querySelectorAll('[data-record]')].find((x) => x.dataset.record === r.title) : null;
+      if (!target) {
+        const norm = (t) => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+        const keys = [...new Set(norm(`${r.title} ${r.text || ''}`).match(/[a-z0-9]{4,}/g) || [])]
+          .filter((w) => !/^(dans|avec|pour|plus|leur|cette|entre|aussi|depuis|premier|premiere|parmi|seul|seule)$/.test(w));
+        let best = 0;
+        root.querySelectorAll('.story .para, .tl-track li p, .anec-card p, .funfact p').forEach((el) => {
+          const t = norm(el.textContent);
+          const score = keys.reduce((n, w) => n + (t.includes(w) ? (/\d/.test(w) ? 2 : 1) : 0), 0);
+          if (score > best) { best = score; target = el; }
+        });
+        if (best < 2) target = null;
+      }
+      if (!target) { goTo(essentiel?.id); return; }
+      target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      root.querySelectorAll('.is-flash').forEach((x) => x.classList.remove('is-flash'));
+      void target.offsetWidth; target.classList.add('is-flash');
+      setTimeout(() => target.classList.remove('is-flash'), 3200);
+    }, 120);
+  };
+
   const share = async () => {
     const url = `${location.origin}${BASE}lieu/${place.id}/`;
     const data = { title: `${place.title} · guideme.bzh`, text: place.teaser, url };
@@ -874,7 +902,7 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
                       <em>
                         {r.text}
                         {/* « En savoir plus » : le détail du record s'il existe, sinon l'histoire complète */}
-                        <button className="uniq-link" onClick={() => { setStoryOpen(true); setTimeout(() => goTo(r.more ? 'records' : essentiel?.id), 60); }}>En savoir plus<Icon name="chevron" size={12} stroke={2.6} /></button>
+                        <button className="uniq-link" onClick={() => showRecordText(r)}>En savoir plus<Icon name="chevron" size={12} stroke={2.6} /></button>
                       </em>
                     </span>
                     <span className="uniq-medal" aria-hidden="true">
@@ -951,7 +979,7 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
                 {place.records?.some((r) => r.more) && (
                   <div id="sec-records" className="story-part">
                     <h3>Ce qui le rend unique, en détail</h3>
-                    {place.records.filter((r) => r.more).map((r) => <p key={r.title} className="para"><b>{r.title}.</b> {linkify(r.more)}</p>)}
+                    {place.records.filter((r) => r.more).map((r) => <p key={r.title} className="para" data-record={r.title}><b>{r.title}.</b> {linkify(r.more)}</p>)}
                   </div>
                 )}
               </div>
@@ -995,8 +1023,6 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
         {/* 8. En images : onglets ouverts dès le départ (archives d'abord) */}
         {hasMedia ? <MediaTabs place={place} onOpen={(items, i) => setLightbox({ items, start: i })} /> : null}
 
-        <Nearby place={place} />
-
         {/* 9. Infos pratiques (la carte et l'itinéraire sont dans la carte d'identité) */}
         <section id="sec-pratique" data-nav="pratique" className="section folds" data-chap="Y aller">
           <div className="section-head"><h2>Y aller</h2></div>
@@ -1021,6 +1047,9 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
             <p>Images et vidéos : Wikimedia Commons, auteurs et licences indiqués sous chaque média (touchez une image pour voir le lien).</p>
           </Fold>
         </section>
+
+        {/* Tout en bas : les lieux voisins (pas un chapitre de la fiche) */}
+        <Nearby place={place} />
         </div>
 
         <aside className="guide-aside">

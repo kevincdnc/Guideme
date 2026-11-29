@@ -3880,3 +3880,17 @@ details.sources[open] > summary { margin-bottom: 8px; }
 @media (hover: none) { .hero-pager { opacity: 1; transform: none; } .hero-pager button { display: none; } }
 /* la hauteur max ne doit jamais rétrécir la largeur (bande vide à droite) */
 .hero-strip-track { width: 100% !important; }
+
+/* ===== « En savoir plus » d'un record : surlignage du passage qui en parle ===== */
+.is-flash { animation: recFlash 3.2s ease-out; border-radius: 6px; }
+@keyframes recFlash {
+  0%, 55% { background: rgba(255,185,0,.28); box-shadow: 0 0 0 6px rgba(255,185,0,.28); }
+  100% { background: transparent; box-shadow: 0 0 0 6px transparent; }
+}
+
+/* ===== À voir autour : en bas de fiche, sans hermine ni numéro de chapitre ===== */
+.guide .nearby { margin-top: 8px; }
+
+/* ===== Archives : date en tag noir, police du logo ===== */
+.year-badge, .year-badge--on-img { background: #111 !important; color: #fff !important; font-family: var(--font-brand) !important; font-weight: 400 !important; letter-spacing: .02em; border: 0 !important; }
+.nearby h2::before { display: none !important; }
