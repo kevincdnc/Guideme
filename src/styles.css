@@ -3794,3 +3794,8 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .sidebar .tagbar-wrap.is-wrap .tag-plus { width: 34px; padding: 0; }
 .sidebar .tagbar-wrap.is-wrap .tag { padding: 0 10px; font-size: 13px; gap: 5px; }
 .sidebar .tagbar-wrap.is-wrap .tagbar { gap: 5px !important; }
+/* Records : tag plus haut, plus d'air sous le tag, titre et description rapprochés ; carte discrète (sans tranche en bas) */
+.uniq-body .uniq-tag { padding: 5px 7px 4px !important; margin-bottom: 6px !important; }
+.uniq-body em { margin-top: -4px !important; }
+.uniq-item { border: 1px solid color-mix(in srgb, var(--m2) 22%, transparent) !important; box-shadow: none !important; }
+.uniq-item:hover { box-shadow: 0 12px 26px -14px color-mix(in srgb, var(--m3) 50%, transparent) !important; border-color: color-mix(in srgb, var(--m2) 40%, transparent) !important; }
