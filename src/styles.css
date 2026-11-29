@@ -3783,3 +3783,6 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .uniq-body em { margin-top: -2px; }
 @media (max-width: 560px) { .uniq-medal { width: 44px; height: 44px; } .uniq-medal-tile { width: 40px; height: 40px; } }
 .uniq--or .uniq-tag, .uniq-item:not(.uniq--argent):not(.uniq--bronze) .uniq-body .uniq-tag { color: #fff !important; }
+/* Carte d'identité : drapeau du pays un peu plus arrondi (+2 px) */
+.idc-rows .idc-flag img { border-radius: 5px !important; }
+.idc-rows .idc-flag img.terr-flag--sq { border-radius: 6px !important; }
