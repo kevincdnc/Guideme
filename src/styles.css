@@ -3494,3 +3494,42 @@ details.sources[open] > summary { margin-bottom: 8px; }
 /* Survol d'un repère : les autres passent à 80 % d'opacité */
 .map:has(.gm-marker:hover) .gm-marker:not(:hover) { opacity: .8; }
 .map .gm-marker { transition: opacity .15s; }
+
+/* ===== Info-bulle de la carte, plus vivante : titre d'abord, type sur la photo, chiffres en boîtes ===== */
+@media (hover: hover) {
+  .map .gm-marker.is-available:hover .gm-pop-img { position: relative !important; overflow: hidden; }
+  .gm-pop-type { position: absolute; left: 8px; top: 8px; padding: 4px 8px; border-radius: 6px; background: rgba(17,17,17,.72); backdrop-filter: blur(4px); color: #fff;
+    font-family: var(--font); font-size: 11px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+  .gm-pop-type:empty { display: none; }
+  .map .gm-marker.is-available:hover .gm-pop-name { margin: 11px 0 0 !important; font-family: var(--font-title); font-size: 18px !important; letter-spacing: -0.01em; }
+  .map .gm-marker.is-available:hover .gm-pop-head { align-items: flex-start; }
+  .map .gm-marker.is-available:hover .gm-pop-badges { margin-top: 13px !important; }
+  .map .gm-marker.is-available:hover .gm-pop-commune { margin-top: 3px !important; }
+  .map .gm-marker.is-available:hover .gm-pop-facts { gap: 6px !important; margin: 11px 0 0 !important; padding: 0 !important; border: 0 !important; }
+  .map .gm-marker.is-available:hover .gm-pop-facts > span,
+  .map .gm-marker.is-available:hover .gm-pop-facts > span + span { padding: 8px 10px !important; border: 0 !important; border-radius: 8px; background: rgba(255,255,255,.08) !important; }
+  .map .gm-marker.is-available:hover .gm-pop-facts b { font-family: var(--font-brand) !important; font-weight: 400 !important; font-size: 17px !important; letter-spacing: 0 !important; color: #FFD25E !important; }
+  .map .gm-marker.is-available:hover .gm-pop-facts small { margin-top: 2px; }
+}
+
+/* --- Variante de test : fond blanc, bouton noir --- */
+.map[data-pop="white"] .gm-marker.is-available:hover .gm-marker-label { background: #fff !important; color: #111 !important; box-shadow: 0 14px 34px rgba(0,0,0,.22) !important; }
+.map[data-pop="white"] .gm-marker.is-available:hover .gm-pop-name { color: #111 !important; }
+.map[data-pop="white"] .gm-marker.is-available:hover .gm-pop-commune { color: #737373 !important; }
+.map[data-pop="white"] .gm-marker.is-available:hover .gm-pop-facts > span { background: #f4f2ec !important; }
+.map[data-pop="white"] .gm-marker.is-available:hover .gm-pop-facts b { color: #111 !important; }
+.map[data-pop="white"] .gm-marker.is-available:hover .gm-pop-facts small { color: #737373 !important; }
+.map[data-pop="white"] .gm-marker.is-available:hover .gm-pop-open { background: #111 !important; color: #fff !important; }
+.map[data-pop="white"] .gm-marker.is-available:hover .gm-pop-flag { background: #f4f2ec !important; color: #404040 !important; border-color: transparent !important; }
+
+/* --- Variante de test : style BD (bordure noire et ombre pleine décalée, comme les repères) --- */
+.map[data-pop="bd"] .gm-marker.is-available:hover .gm-marker-label { background: #fffaf0 !important; color: #111 !important; border: 2.5px solid #111 !important; border-radius: 12px !important; box-shadow: 5px 6px 0 #111 !important; }
+.map[data-pop="bd"] .gm-marker.is-available:hover .gm-pop-img { border: 2px solid #111; border-radius: 7px !important; }
+.map[data-pop="bd"] .gm-marker.is-available:hover .gm-pop-name { color: #111 !important; font-family: var(--font-brand) !important; font-weight: 400 !important; }
+.map[data-pop="bd"] .gm-marker.is-available:hover .gm-pop-commune { color: #6b6152 !important; }
+.map[data-pop="bd"] .gm-marker.is-available:hover .gm-pop-facts > span { background: #fff !important; border: 2px solid #111 !important; box-shadow: 2px 3px 0 #111; }
+.map[data-pop="bd"] .gm-marker.is-available:hover .gm-pop-facts b { color: #111 !important; }
+.map[data-pop="bd"] .gm-marker.is-available:hover .gm-pop-facts small { color: #6b6152 !important; }
+.map[data-pop="bd"] .gm-marker.is-available:hover .gm-pop-open { background: #FFD25E !important; color: #111 !important; border: 2px solid #111 !important; box-shadow: 2px 3px 0 #111; }
+.map[data-pop="bd"] .gm-marker.is-available:hover .gm-pop-flag { background: #fff !important; color: #111 !important; border: 2px solid #111 !important; box-shadow: 2px 3px 0 #111; }
+.map[data-pop="bd"] .gm-marker.is-available:hover .gm-pop-type { background: #FFD25E; color: #111; border: 2px solid #111; backdrop-filter: none; }
