@@ -869,7 +869,7 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
                       </em>
                     </span>
                     <span className="uniq-medal" aria-hidden="true">
-                      <span className="uniq-medal-tile"><span className="uniq-medal-core"><Icon name="medal" size={22} stroke={2.4} /></span></span>
+                      <span className="uniq-medal-tile"><Icon name="medal" size={26} stroke={2.2} /></span>
                       <i className="uniq-spark uniq-spark--a" /><i className="uniq-spark uniq-spark--b" />
                     </span>
                   </li>

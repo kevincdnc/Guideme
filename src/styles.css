@@ -3773,3 +3773,13 @@ details.sources[open] > summary { margin-bottom: 8px; }
 /* ===== Carte d'identité : drapeau du pays à la taille des icônes voisines ===== */
 .idc-rows .idc-flag { height: 26px !important; width: 36px !important; }
 .idc-rows .idc-flag:has(> .terr-flag--sq) { width: auto !important; }
+/* Records : retour à la médaille d'avant, cœur blanc dans le rond de l'icône ; tag plein plus petit ; titre/description -2 px */
+.uniq-medal { width: 50px; height: 50px; }
+.uniq-medal-tile { width: 44px; height: 44px; }
+.uniq-medal-tile svg circle { fill: #fff; }
+.uniq-body .uniq-tag { padding: 3px 7px 2px !important; border: 0 !important; border-radius: 5px !important; font-size: 9px !important; color: #fff !important; background: #e09200 !important; }
+.uniq--argent .uniq-tag { background: #7b8492 !important; color: #fff !important; }
+.uniq--bronze .uniq-tag { background: #c0622a !important; color: #fff !important; }
+.uniq-body em { margin-top: -2px; }
+@media (max-width: 560px) { .uniq-medal { width: 44px; height: 44px; } .uniq-medal-tile { width: 40px; height: 40px; } }
+.uniq--or .uniq-tag, .uniq-item:not(.uniq--argent):not(.uniq--bronze) .uniq-body .uniq-tag { color: #fff !important; }
