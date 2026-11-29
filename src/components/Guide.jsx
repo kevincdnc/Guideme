@@ -390,8 +390,6 @@ function dupOfFun(place, a) {
   return f.size && n / f.size > 0.45;
 }
 
-// Repères : frise interactive. Un axe avec toutes les dates ; un seul repère détaillé à la fois
-// (survol sur ordinateur, toucher ou flèches partout). La partie de l'axe déjà « parcourue » se colore.
 // Année numérique d'un repère (« 1907 », « v. 1680 », « −465 000 »…), null pour « Néolithique », « XVe s. »
 const yearNum = (y) => { const m = String(y).replace(/\s/g, '').match(/^(?:v\.)?([−-]?\d+)/); return m ? Number(m[1].replace('−', '-')) : null; };
 const fmtInt = (n) => n.toLocaleString('fr-FR').replace(/ /g, ' ');
@@ -407,6 +405,26 @@ function agoLabel(y) {
   return d === 1 ? 'il y a 1 an' : `il y a ${fmtInt(d)} ans`;
 }
 
+// Type d'événement d'un repère (icône sur l'axe + libellé coloré dans la carte), d'après son texte
+const EVENT_KINDS = [
+  [/naufrage|coule|sombr|morts\b|victimes/, 'Naufrage', 'warn'],
+  [/allemand|guerre|de gaulle|résistance|libération|anglais|siège|pris[e]? par|pillé|ligue|reprend/, 'Guerre', 'flag'],
+  [/tempête|vague|foudre|incendie|submerge|arrache|abat/, 'Tempête', 'wave'],
+  [/gardien|relève|automatis|exorcis|séjour/, 'Gardiens', 'users'],
+  [/allumage|allumé|feu\b|lanterne|optique|brûleur|radiophare|électrifi|lampe/, 'Le feu', 'beam'],
+  [/chantier|construction|travaux|maçonnerie|pierres|bâti|achèvement|décret|décide|retenu|môle|remparts|moulin/, 'Chantier', 'ruler'],
+  [/classé|classement|monument|label|grand site|inscri|préféré/, 'Patrimoine', 'medal'],
+  [/film|tournage|photo|roman|peintre|gauguin|artiste|musée|festival|écrivain|décrit|évoque|publie|timbre|série/, 'Culture', 'film'],
+  [/sardine|conserverie|pêche|port\b|viviers|bateaux|sauvetage|canot/, 'La mer', 'port'],
+  [/chapelle|église|saint|abbaye|moines|prieuré|croix|ermite|oracle/, 'Sacré', 'church'],
+  [/feu maîtrisé|combustion|foyer|dolmen|néolithique|fossé|tectonique|murs de granit/, 'Préhistoire', 'hourglass'],
+];
+function eventKind(t) {
+  const l = t.toLowerCase();
+  const k = EVENT_KINDS.find(([rx]) => rx.test(l));
+  return k ? { label: k[1], icon: k[2] } : { label: 'Histoire', icon: 'calendar' };
+}
+
 // Repères : frise interactive. Un axe avec toutes les dates ; sous l'axe, une carte qui glisse jusqu'au
 // repère choisi (survol sur ordinateur, toucher ou flèches partout), avec une flèche qui pointe le point.
 function Timeline({ items, linkify = (t) => t }) {
@@ -420,8 +438,10 @@ function Timeline({ items, linkify = (t) => t }) {
   // place la carte sous le point actif, sans sortir du cadre
   useLayoutEffect(() => {
     const place = () => {
-      const W = box.current?.clientWidth || 0, w = card.current?.offsetWidth || 0;
-      const axisPad = 14; // marge de l'axe de chaque côté
+      // repères calculés dans la zone des cartes (intérieur du bloc) ; l'axe a sa propre marge de chaque côté
+      const rail = card.current?.parentElement, axis = box.current?.querySelector('.tlx-axis');
+      const W = rail?.clientWidth || 0, w = card.current?.offsetWidth || 0;
+      const axisPad = axis ? parseFloat(getComputedStyle(axis).marginLeft) || 0 : 14;
       const dot = axisPad + (x(cur) / 100) * (W - axisPad * 2);
       const left = Math.max(0, Math.min(W - w, dot - w / 2));
       setPos({ left, notch: Math.max(18, Math.min(w - 18, dot - left)) });
@@ -430,7 +450,6 @@ function Timeline({ items, linkify = (t) => t }) {
     window.addEventListener('resize', place);
     return () => window.removeEventListener('resize', place);
   }, [cur, n]); // eslint-disable-line react-hooks/exhaustive-deps
-  const ago = agoLabel(t.year);
   const go = (d) => setCur((c) => Math.max(0, Math.min(n - 1, c + d)));
   return (
     <section id="sec-reperes" data-nav="reperes" className="section tlx" data-chap="Les dates">
@@ -443,28 +462,35 @@ function Timeline({ items, linkify = (t) => t }) {
               <li key={it.year + it.text} style={{ left: `${x(i)}%` }} className={`${i === cur ? 'is-on' : ''} ${i < cur ? 'is-past' : ''} ${i === 0 ? 'is-first' : ''} ${i === n - 1 ? 'is-last' : ''}`}>
                 <button onMouseEnter={() => setCur(i)} onFocus={() => setCur(i)} onClick={() => setCur(i)} aria-label={`${it.year} : ${it.text}`} aria-current={i === cur}>
                   <span className="tlx-year">{it.year}</span>
-                  <span className="tlx-dot" aria-hidden="true" />
+                  <span className="tlx-dot" aria-hidden="true"><Icon name={eventKind(it.text).icon} size={11} stroke={2.2} /></span>
                 </button>
               </li>
             ))}
           </ol>
         </div>
         <div className="tlx-rail">
-          <div className="tlx-card" ref={card} style={{ transform: `translateX(${pos.left}px)`, '--notch': `${pos.notch}px` }} aria-live="polite">
-            <span className="tlx-ghost" aria-hidden="true" key={`g${cur}`}>{t.year}</span>
-            <div className="tlx-top">
-              <span className="tlx-card-year" key={`y${cur}`}>{t.year}</span>
-              {ago && <span className="tlx-ago" key={`a${cur}`}>{ago}</span>}
-            </div>
-            <p key={`t${cur}`}>{linkify(t.text)}</p>
-            <div className="tlx-foot">
-              <span className="tlx-steps" aria-hidden="true">{items.map((_, i) => <i key={i} className={i === cur ? 'is-on' : i < cur ? 'is-past' : ''} />)}</span>
-              <span className="tlx-nav">
-                <button onClick={() => go(-1)} disabled={cur === 0} aria-label="Repère précédent"><Icon name="chevron" size={14} stroke={2.6} style={{ transform: 'rotate(180deg)' }} /></button>
-                <button onClick={() => go(1)} disabled={cur === n - 1} aria-label="Repère suivant"><Icon name="chevron" size={14} stroke={2.6} /></button>
-              </span>
-            </div>
-          </div>
+          {items.map((it, i) => {
+            const on = i === cur;
+            const kind = eventKind(it.text);
+            const agoI = agoLabel(it.year);
+            return (
+              <div key={it.year + it.text} className={`tlx-card ${on ? 'is-on' : ''}`} ref={on ? card : undefined} aria-hidden={!on}
+                style={{ transform: `translateX(${pos.left}px)`, '--notch': `${pos.notch}px` }} aria-live={on ? 'polite' : undefined}>
+                <div className="tlx-top">
+                  <span className="tlx-kind"><Icon name={kind.icon} size={12} stroke={2.2} /> {kind.label}</span>
+                  {agoI && <span className="tlx-ago">{agoI}</span>}
+                </div>
+                <span className="tlx-card-year">{it.year}</span>
+                <p>{linkify(it.text)}</p>
+                <div className="tlx-foot">
+                  <span className="tlx-nav">
+                    <button onClick={() => go(-1)} disabled={cur === 0} tabIndex={on ? 0 : -1} aria-label="Repère précédent"><Icon name="chevron" size={14} stroke={2.6} style={{ transform: 'rotate(180deg)' }} /></button>
+                    <button onClick={() => go(1)} disabled={cur === n - 1} tabIndex={on ? 0 : -1} aria-label="Repère suivant"><Icon name="chevron" size={14} stroke={2.6} /></button>
+                  </span>
+                </div>
+              </div>
+            );
+          })}
         </div>
       </div>
     </section>
