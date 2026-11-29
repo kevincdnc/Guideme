@@ -752,6 +752,7 @@ export default function App() {
   // Desktop : la fiche se pose par-dessus la navigation, la carte reste visible à droite
   const panelW = desktop ? Math.round(Math.max(560, Math.min(window.innerWidth * 0.44, 680))) : 0;
   // Espace laissé à la carte : carrousel en bas (mobile), liste et fiche à gauche (desktop)
+  const [tagsFloat, setTagsFloat] = useState(false);
   // Tags collés en haut pendant le défilement de la colonne : classe .is-stuck (marge sous les tags)
   useEffect(() => {
     if (!desktop) return undefined;
@@ -761,6 +762,10 @@ export default function App() {
     const onScroll = () => {
       const stuck = wrap.getBoundingClientRect().top <= side.getBoundingClientRect().top + parseFloat(getComputedStyle(wrap).top || 0) + 0.5 && side.scrollTop > 0;
       wrap.classList.toggle('is-stuck', stuck);
+      // tous les tags (sur plusieurs lignes) sortis de l'écran sous la barre du haut : la barre sur une ligne prend le relais
+      const bar = side.querySelector('.brand-bar');
+      const limit = (bar ? bar.getBoundingClientRect().bottom : side.getBoundingClientRect().top) + 4;
+      setTagsFloat(wrap.getBoundingClientRect().bottom < limit + 8);
     };
     side.addEventListener('scroll', onScroll, { passive: true });
     onScroll();
@@ -880,6 +885,12 @@ export default function App() {
             <h1>Connais-tu vraiment le Finistère ?</h1>
           </div>
           <TagBar value={tag} onChange={changeTag} places={PLACES} visitedCount={allVisited.length} wantedCount={wanted.length} query={query} onQuery={setQuery} statusInMenu wrap />
+          {/* Au défilement : barre de tags sur une ligne (défilante), collée en haut comme avant */}
+          {desktop && (
+            <div className={`tagbar-float ${tagsFloat ? 'is-on' : ''}`} aria-hidden={!tagsFloat} inert={tagsFloat ? undefined : ''}>
+              <TagBar value={tag} onChange={changeTag} places={PLACES} visitedCount={allVisited.length} wantedCount={wanted.length} query={query} onQuery={setQuery} statusInMenu />
+            </div>
+          )}
           <div className="sidebar-subrow">
             <p className="sidebar-sub"><b>{visible.length}</b> {countLabel(tag, visible.length, query)}{!tag && !query?.trim() && <> <span className="sidebar-made">made in Penn-ar-Bed</span></>}</p>
             {(
