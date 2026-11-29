@@ -4138,3 +4138,4 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .sidebar-intro { padding-bottom: 12px !important; }
 /* Info-bulle : photo un peu plus haute (entre 4:3 et 3:2) */
 @media (hover: hover) { .map[data-pop="t-tall"] .gm-marker.is-available:is(:hover, .is-pop) .gm-pop-img { aspect-ratio: 1.41 / 1 !important; } }
+.guide-main .section[data-chap]::before { margin-bottom: 10px !important; }
