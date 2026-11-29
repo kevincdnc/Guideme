@@ -132,7 +132,7 @@ export default function prerender({ base, site }) {
     <p>${esc(p.teaser)}</p>
     ${imgs[0] ? `<figure>${imgTag(imgs[0].src, imgs[0].caption, true)}<figcaption>${esc(imgs[0].caption)} · ${esc(imgs[0].credit)}</figcaption></figure>` : ''}
     <dl>${(p.facts || []).map((f) => `<dt>${esc(f.value)}</dt><dd>${esc(f.label)}</dd>`).join('')}</dl>
-    ${p.records?.length ? `<section><h2>Hors norme</h2><ul>${p.records.map((r) => `<li><strong>${esc(r.title)}</strong> ${esc(r.text || '')}${r.more ? ` ${T(r.more)}` : ''}</li>`).join('')}</ul></section>` : ''}
+    ${p.records?.length ? `<section><h2>Médailles</h2><ul>${p.records.map((r) => `<li><strong>${esc(r.title)}</strong> ${esc(r.text || '')}${r.more ? ` ${T(r.more)}` : ''}</li>`).join('')}</ul></section>` : ''}
     ${story.map((s, i) => `<section><h2>${esc(i === 0 ? "L'essentiel" : s.title)}</h2>${s.paragraphs.map((t) => `<p>${T(t)}</p>`).join('')}</section>`).join('\n    ')}
     ${p.timeline?.length ? `<section><h2>Repères</h2><ul>${p.timeline.map((t) => `<li><strong>${esc(t.year)}</strong> ${T(t.text)}</li>`).join('')}</ul></section>` : ''}
     ${anec.map((s) => `<section><h2>${esc(s.title)}</h2><ol>${s.anecdotes.map((x) => `<li><h3>${esc(x.title)}</h3><p>${T(x.text)}</p></li>`).join('')}</ol></section>`).join('')}

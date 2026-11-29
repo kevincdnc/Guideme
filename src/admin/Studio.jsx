@@ -141,7 +141,7 @@ function Fiches() {
           </Group>
 
           {value.records && (
-            <Group title="Records" changed={!same(value.records, original.records)}>
+            <Group title="Médailles" changed={!same(value.records, original.records)}>
               <List items={value.records} onChange={(v) => set('records', v)} empty={{ medal: 'bronze', scope: '', title: '', text: '' }}
                 fields={[{ k: 'medal', label: 'Médaille', w: 120, options: ['or', 'argent', 'bronze'] }, { k: 'scope', label: 'Portée', w: 160 }, { k: 'title', label: 'Titre' }, { k: 'text', label: 'Texte court', area: true }, { k: 'more', label: 'En savoir plus (facultatif)', area: true }]} />
             </Group>

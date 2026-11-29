@@ -503,7 +503,7 @@ function AnecdoteSlider({ section, place, currentId, onListen, linkify = (t) => 
 // Records : médailles compactes (colonne de droite sur desktop)
 function Records({ place, goTo, compact }) {
   return (
-    <ul className={`records ${compact ? 'records--compact' : ''} ${place.records.length === 1 ? 'records--one' : ''}`} aria-label="Records">
+    <ul className={`records ${compact ? 'records--compact' : ''} ${place.records.length === 1 ? 'records--one' : ''}`} aria-label="Médailles">
       {place.records.map((r) => (
         <li key={r.title} className={`record record--${r.medal}`}>
           <span className="record-medal"><Icon name="medal" size={compact ? 16 : 20} stroke={1.8} /></span>
@@ -974,7 +974,7 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
           <p className="guide-teaser">{place.teaser}</p>
           {/* 2. Hors norme : les records du lieu */}
           {place.records?.length > 0 && (
-            <section className="uniq" aria-label="Ce qui le rend unique">
+            <section className="uniq" aria-label="Ses médailles">
               <ul className={`uniq-list ${place.records.length >= 2 ? 'is-stack' : ''} ${place.records.length >= 3 ? 'is-compact' : ''}`}>
                 {place.records.map((r) => (
                   <li key={r.title} className={`uniq-item uniq--${r.medal || 'or'}`}>
@@ -1060,7 +1060,7 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
                 ))}
                 {place.records?.some((r) => r.more) && (
                   <div id="sec-records" className="story-part">
-                    <h3>Ce qui le rend unique, en détail</h3>
+                    <h3>Ses médailles, en détail</h3>
                     {place.records.filter((r) => r.more).map((r) => <p key={r.title} className="para" data-record={r.title}><b>{r.title}.</b> {linkify(r.more)}</p>)}
                   </div>
                 )}

@@ -4156,3 +4156,5 @@ details.sources[open] > summary { margin-bottom: 8px; }
 /* « Voir la fiche » : flèche seulement au survol du bouton */
 .gm-pop-open svg { width: 0 !important; opacity: 0; margin-left: -6px; transition: width .18s ease, opacity .18s ease, margin .18s ease; }
 .gm-pop-open:hover svg, .gm-pop-open:focus-visible svg { width: 14px !important; opacity: 1; margin-left: 0; }
+/* Info-bulle : photo +15 px de haut */
+@media (hover: hover) { .map[data-pop="t-tall"] .gm-marker.is-available:is(:hover, .is-pop) .gm-pop-img { aspect-ratio: 1.1 / 1 !important; } }
