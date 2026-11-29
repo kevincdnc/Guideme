@@ -10,7 +10,12 @@ export const HERO_OVERRIDES = {
     { src: LOCAL('phare-vieille-3.webp'), alt: 'Le phare de la Vieille vu du ciel, sur son rocher cerné par les remous du raz de Sein', credit: TEAM },
     { src: LOCAL('phare-vieille.webp'), alt: 'Le phare de la Vieille sur son rocher au milieu du raz de Sein, au coucher du soleil', credit: TEAM },
   ],
-  'phare-saint-mathieu': { src: LOCAL('phare-saint-mathieu.webp'), alt: 'Le phare de Saint-Mathieu, rouge et blanc, devant les ruines de l\'abbaye', credit: TEAM },
+  // ordre demandé : photo principale, puis « la tour blanche coiffée de rouge » et « le phare au bout de la pointe »
+  'phare-saint-mathieu': [
+    { src: LOCAL('phare-saint-mathieu.webp'), alt: 'Le phare de Saint-Mathieu, rouge et blanc, devant les ruines de l\'abbaye', credit: TEAM },
+    { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Plougonvelin_-_phare_de_Saint-Mathieu_-_in_July_2026_001.jpg/1280px-Plougonvelin_-_phare_de_Saint-Mathieu_-_in_July_2026_001.jpg', alt: 'La tour blanche coiffée de rouge.', credit: 'Thomas_Fuhrmann_Jakobsthal, CC BY-SA 4.0', page: 'https://commons.wikimedia.org/wiki/File:Plougonvelin_-_phare_de_Saint-Mathieu_-_in_July_2026_001.jpg' },
+    { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Plougonvelin_-_phare_de_Saint-Mathieu_-_in_July_2026_002.jpg/1280px-Plougonvelin_-_phare_de_Saint-Mathieu_-_in_July_2026_002.jpg', alt: 'Le phare au bout de la pointe.', credit: 'Thomas_Fuhrmann_Jakobsthal, CC BY-SA 4.0', page: 'https://commons.wikimedia.org/wiki/File:Plougonvelin_-_phare_de_Saint-Mathieu_-_in_July_2026_002.jpg' },
+  ],
   // Liste = plusieurs photos de couverture successives, dans cet ordre (respecté tel quel en couverture) : la première est la couverture, les suivantes viennent juste après dans le carrousel
   'phare-petit-minou': [
     { src: LOCAL('phare-petit-minou-2.webp'), alt: 'Le phare du Petit Minou et sa passerelle au-dessus d\'une mer turquoise, sous un ciel rose', credit: TEAM },
@@ -50,3 +55,6 @@ export const HERO_OVERRIDES = {
   ],
   'pointe-du-millier': { src: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/266_Pointe_du_Millier.jpg/1280px-266_Pointe_du_Millier.jpg", alt: "La pointe du Millier et la baie de Douarnenez", credit: "Moreau.henri, CC BY-SA 4.0, Wikimedia Commons", page: "https://commons.wikimedia.org/wiki/File:266_Pointe_du_Millier.jpg" },
 };
+
+// Fiches dont l'ancienne photo principale ne doit plus apparaître du tout (ni en couverture ni dans le carrousel)
+export const DROP_OLD_HERO = new Set(['phare-saint-mathieu']);

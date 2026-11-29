@@ -1,5 +1,5 @@
 // Lieux de guideme.bzh : une fiche par fichier dans ./places/.
-import { HERO_OVERRIDES } from './heroOverrides.js';
+import { HERO_OVERRIDES, DROP_OLD_HERO } from './heroOverrides.js';
 import pointeDuRaz from './places/pointe-du-raz.js';
 import baieDesTrepasses from './places/baie-des-trepasses.js';
 import pointeDuVan from './places/pointe-du-van.js';
@@ -103,8 +103,9 @@ function withHero(p) {
   if (!o || !p.hero) return p;
   const [h, ...prev] = Array.isArray(o) ? o : [o];
   // anciennes couvertures conservées, juste après la nouvelle dans le carrousel
-  const kept = [...prev.map((x) => ({ src: x.src, caption: x.alt, credit: x.credit, page: x.page })), { src: p.hero.src, caption: p.hero.alt, credit: p.hero.credit }];
-  return { ...p, hero: h, coverOrdered: Array.isArray(o) && o.length > 1, photos: [...kept, ...(p.photos || []).filter((x) => !kept.some((k) => k.src === x.src))] };
+  const kept = [...prev.map((x) => ({ src: x.src, caption: x.alt, credit: x.credit, page: x.page })), ...(DROP_OLD_HERO.has(p.id) ? [] : [{ src: p.hero.src, caption: p.hero.alt, credit: p.hero.credit }])];
+  const dropped = DROP_OLD_HERO.has(p.id) ? p.hero.src : null;
+  return { ...p, hero: h, coverOrdered: Array.isArray(o) && o.length > 1, photos: [...kept, ...(p.photos || []).filter((x) => x.src !== dropped && !kept.some((k) => k.src === x.src))] };
 }
 
 // Ordre « exceptionnel → moins exceptionnel » (classement éditorial de la liste des 100, à affiner)
