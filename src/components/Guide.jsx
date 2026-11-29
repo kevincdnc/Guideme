@@ -6,7 +6,7 @@ import SafeImg from './SafeImg.jsx';
 import Brand from './Brand.jsx';
 import Hermine from './Hermine.jsx';
 import { TerritoryFlag } from './Territory.jsx';
-import { ProtectionBadges, protectionsOf, PROT_TYPES } from './Protections.jsx';
+import { protectionsOf, PROT_TYPES, Logo as ProtLogo, tipOf } from './Protections.jsx';
 import TypeIcon from './TypeIcon.jsx';
 import { ADDRESSES } from '../data/addresses.js';
 
@@ -14,7 +14,7 @@ const BASE = import.meta.env.BASE_URL;
 import { useSpeech } from '../hooks/useSpeech.js';
 import { useVisited, useFavorites } from '../hooks/useVisited.js';
 import MAP_STYLE from '../data/mapFonts.js';
-import { FINISTERE_BOUNDS, TAGS, regionOf } from '../data/places.js';
+import { FINISTERE_BOUNDS, TAGS, regionOf, grandPaysOf } from '../data/places.js';
 import { useLinkify, go } from './links.jsx';
 import { nearbyPlaces } from '../data/links.js';
 import FINISTERE_MASK from '../data/finistere.json';
@@ -387,7 +387,7 @@ function AnecdoteSlider({ section, place, currentId, onListen, linkify = (t) => 
     t.scrollBy({ left: d * step, behavior: 'smooth' });
   };
   return (
-    <section id={`sec-${section.id}`} data-nav={section.id} className="section anec-slider">
+    <section id={`sec-${section.id}`} data-nav={section.id} className="section anec-slider" data-chap="Les anecdotes">
       <div className="section-head">
         <h2>{section.title}</h2>
         <div className="anec-ctrls">
@@ -443,24 +443,35 @@ function Records({ place, goTo, compact }) {
 // adresse et itinéraire dans le même bloc
 function IdentityCard({ place, onRoute }) {
   const region = regionOf(place.id);
+  const gp = grandPaysOf(region);
   const type = TAGS.find((t) => t.id === (place.tags || [])[0]);
   const prots = protectionsOf(place).filter((x) => PROT_TYPES[x.type]);
   return (
     <div className="aside-card idc">
-      <span className="idc-kicker">Carte d'identité</span>
-      <dl className="idc-rows">
+      <div className="idc-top">
+        <span className="idc-kicker">Carte d'identité</span>
         {region && (
-          <div><dt>Lieu</dt><dd><span className="idc-flag"><TerritoryFlag region={region} /></span>{region.label}</dd></div>
+          <span className="idc-flag" tabIndex={0} aria-label={`${region.label}${gp ? `, ${gp.label}` : ''}`}>
+            <TerritoryFlag region={region} />
+            <span className="idc-pop" role="tooltip"><b>{region.label}</b>{gp && <small>Famille {gp.label}</small>}</span>
+          </span>
         )}
+      </div>
+      <dl className="idc-rows">
+        <div><dt>Lieu</dt><dd>{place.shortTitle}</dd></div>
         <div><dt>Commune</dt><dd>{place.commune.split(' · ')[0]}</dd></div>
         {type && <div><dt>Type</dt><dd><TypeIcon name={type.type} size={16} />{type.label}</dd></div>}
+        {prots.length > 0 && (
+          <div><dt>Labels</dt><dd className="idc-labels">
+            {prots.map((x) => (
+              <span key={x.type + (x.detail || '')} className="idc-label" tabIndex={0} aria-label={tipOf(x)}>
+                <ProtLogo type={x.type} />
+                <span className="idc-pop" role="tooltip">{tipOf(x)}</span>
+              </span>
+            ))}
+          </dd></div>
+        )}
       </dl>
-      {prots.length > 0 && (
-        <div className="idc-labels">
-          <span className="idc-sub">Labels et protections</span>
-          <ProtectionBadges place={place} />
-        </div>
-      )}
       <div className="idc-map"><MiniMap place={place} overview /></div>
       <Address place={place} />
       <button className="go-btn" onClick={onRoute}><Icon name="route" size={18} /> Itinéraire</button>
@@ -513,12 +524,55 @@ function Paras({ s, currentId, linkify }) {
   );
 }
 
+// En images : onglets Archives / Photos / Vidéos, ouverts dès le départ, galerie en 2 colonnes
+function MediaTabs({ place, onOpen }) {
+  const tabs = [
+    ...(place.archives?.length ? [{ id: 'archives', label: 'Archives', items: place.archives }] : []),
+    ...(place.photos?.length ? [{ id: 'photos', label: 'Photos', items: place.photos }] : []),
+    ...(place.videos?.length ? [{ id: 'videos', label: 'Vidéos', items: place.videos }] : []),
+  ];
+  const [tab, setTab] = useState(tabs[0]?.id);
+  const [all, setAll] = useState(false);
+  const cur = tabs.find((t) => t.id === tab) || tabs[0];
+  if (!cur) return null;
+  const N = 4;
+  const list = all ? cur.items : cur.items.slice(0, N);
+  return (
+    <section id="sec-images" data-nav="images" className="section media" data-chap="En images">
+      <div className="section-head"><h2>En images</h2></div>
+      {tabs.length > 1 && (
+        <div className="media-tabs" role="tablist">
+          {tabs.map((t) => (
+            <button key={t.id} role="tab" aria-selected={t.id === cur.id} className={t.id === cur.id ? 'is-on' : ''} onClick={() => { setTab(t.id); setAll(false); }}>
+              {t.label} <em>{t.items.length}</em>
+            </button>
+          ))}
+        </div>
+      )}
+      {cur.id === 'archives' && <p className="section-sub">{place.archivesIntro || 'Peintures, gravures et cartes postales anciennes, du domaine public.'}</p>}
+      {cur.id === 'videos' ? (
+        <div className="videos media-grid">
+          {list.map((v) => (
+            <figure key={v.title} className="video">
+              <video controls preload="none" poster={v.poster} playsInline>{v.sources.map((x) => <source key={x.src} src={x.src} type={x.type} />)}</video>
+              <figcaption><strong>{v.title}</strong><span>{v.caption}</span><a href={v.page} target="_blank" rel="noreferrer" className="credit-link">{v.credit} <Icon name="external" size={12} /></a></figcaption>
+            </figure>
+          ))}
+        </div>
+      ) : (
+        <div className="media-grid"><Gallery items={list} variant={cur.id === 'archives' ? 'archive' : 'photo'} onOpen={(i) => onOpen(cur.items, i)} /></div>
+      )}
+      {cur.items.length > N && <button className="more-btn" onClick={() => setAll((v) => !v)}>{all ? 'Voir moins' : `Voir les ${cur.items.length} ${cur.label.toLowerCase()}`} <Icon name="chevron" size={14} style={{ transform: all ? 'rotate(-90deg)' : 'rotate(90deg)' }} /></button>}
+    </section>
+  );
+}
+
 // À voir autour : les fiches les plus proches (maillage interne)
 function Nearby({ place }) {
   const list = useMemo(() => nearbyPlaces(place, 4), [place]);
   if (!list.length) return null;
   return (
-    <section id="sec-autour" className="section nearby">
+    <section id="sec-autour" className="section nearby" data-chap="Autour">
       <div className="section-head"><h2>À voir autour</h2></div>
       <ul className="nearby-list">
         {list.map(({ place: p, km }) => (
@@ -665,7 +719,7 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
     ...bodyParts.map((s) => ({ id: s.id, label: s.nav })),
     ...(place.film ? [{ id: 'film', label: `Film ${place.film.year}` }] : []),
     ...(foldParts.length ? [{ id: 'plus', label: 'Plus loin' }] : []),
-    ...(hasMedia ? [{ id: 'ressources', label: 'Ressources' }] : []),
+    ...(hasMedia ? [{ id: 'images', label: 'En images' }] : []),
     { id: 'pratique', label: 'Y aller' },
   ];
 
@@ -710,6 +764,15 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
             <button key={n.id} className={`nav-chip ${activeNav === n.id ? 'is-active' : ''} ${n.mobileOnly ? 'mobile-only' : ''}`} onClick={() => goTo(n.id)}>{n.label}</button>
           ))}
         </nav>
+        <div className="bar-actions" aria-label="Mes drapeaux">
+          <button role="checkbox" aria-checked={isVisited} className={`action-btn visit-btn ${isVisited ? 'is-checked' : ''}`} onClick={() => toggleVisited(place.id)}>
+            <span className="visit-box">{isVisited && <svg className="draw-check" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" pathLength="1" /></svg>}</span>
+            {isVisited ? 'Déjà visité' : "Je l'ai déjà visité"}
+          </button>
+          <button className={`action-btn fav-btn ${isFav ? 'is-on' : ''}`} onClick={() => toggleFav(place.id)} aria-pressed={isFav} aria-label={isFav ? 'Retirer de ma to-do list' : 'Ajouter à ma to-do list'} title={isFav ? 'Dans ma to-do list' : 'Ajouter à ma to-do list'}>
+            <Icon name="star" size={18} stroke={2} />
+          </button>
+        </div>
         <button className="icon-btn" onClick={share} aria-label="Partager"><Icon name="share" size={19} /></button>
         {isPage ? (
           <a className="pill-btn" href={`${BASE}#/lieu/${place.id}`}><Icon name="map" size={17} /> <span>Voir sur la carte</span></a>
@@ -765,16 +828,28 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
           <p className="guide-teaser">{place.teaser}</p>
           {/* 2. Hors norme : les records du lieu */}
           {place.records?.length > 0 && (
-            <div className="records-main">
-              <span className="hn-kicker"><Icon name="medal" size={14} /> Hors norme</span>
-              <Records place={place} goTo={goTo} />
-            </div>
+            <section className="uniq" aria-label="Ce qui le rend unique">
+              <span className="uniq-kicker"><Icon name="medal" size={13} /> Ce qui le rend unique</span>
+              <ul className="uniq-list">
+                {place.records.map((r) => (
+                  <li key={r.title} className={`uniq-item uniq--${r.medal || 'or'}`}>
+                    <span className="uniq-ico"><Icon name="medal" size={15} stroke={2} /></span>
+                    <span className="uniq-body">
+                      {r.scope && <small>{r.scope}</small>}
+                      <b>{r.title}</b>
+                      {r.text && <em>{r.text}</em>}
+                    </span>
+                    {r.more && <button className="uniq-more" onClick={() => goTo('records')} aria-label="En savoir plus"><Icon name="chevron" size={14} /></button>}
+                  </li>
+                ))}
+              </ul>
+            </section>
           )}
         </div>
 
         {/* 3. L'essentiel, puis les chiffres clés */}
         {essentiel && (
-          <section id={`sec-${essentiel.id}`} data-nav={essentiel.id} className="section">
+          <section id={`sec-${essentiel.id}`} data-nav={essentiel.id} className="section" data-chap="Découvrir">
             <div className="section-head">
               <h2>L'essentiel</h2>
               {speech.supported && <button className="listen-btn" onClick={() => readFrom(`${essentiel.id}-0`)}><Icon name="headphones" size={15} /> Écouter</button>}
@@ -804,7 +879,7 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
 
         {/* 4. Repères (frise) puis anecdotes */}
         {place.timeline?.length > 0 && (
-        <section id="sec-reperes" data-nav="reperes" className="section tl">
+        <section id="sec-reperes" data-nav="reperes" className="section tl" data-chap="Son histoire">
           <div className="section-head"><h2>Repères</h2><span className="tl-span">{place.timeline[0].year} → {place.timeline[place.timeline.length - 1].year}</span></div>
           <div className="tl-track">
             <ol>
@@ -866,7 +941,7 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
 
         {/* 6. Pour aller plus loin : parties repliées */}
         {foldParts.length > 0 && (
-          <section id="sec-plus" data-nav="plus" className="section folds">
+          <section id="sec-plus" data-nav="plus" className="section folds" data-chap="Pour aller plus loin">
             <div className="section-head"><h2>Pour aller plus loin</h2></div>
             {foldParts.map((s) => (
               <Fold key={s.id} id={s.id} title={s.title} open={s.paragraphs.some((_, i) => currentId === `${s.id}-${i}`) || undefined}>
@@ -882,46 +957,13 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
         {/* 7. Le saviez-vous ? */}
         <FunFact fact={place.funFact} className="funfact--flow" linkify={linkify} />
 
+        {/* 8. En images : onglets ouverts dès le départ (archives d'abord) */}
+        {hasMedia ? <MediaTabs place={place} onOpen={(items, i) => setLightbox({ items, start: i })} /> : null}
+
         <Nearby place={place} />
 
-        {/* 8. Ressources (repliées) */}
-        {hasMedia ? (
-          <section id="sec-ressources" data-nav="ressources" className="section folds">
-            <div className="section-head"><h2>Ressources</h2></div>
-            {place.archives?.length > 0 && (
-              <Fold title="Archives & cartes postales" count={place.archives.length} icon="hourglass">
-                <p className="section-sub">{place.archivesIntro || 'Peintures, gravures et cartes postales anciennes, du domaine public.'}</p>
-                <Gallery items={place.archives} variant="archive" onOpen={(i) => setLightbox({ items: place.archives, start: i })} />
-              </Fold>
-            )}
-            {place.photos?.length > 0 && (
-              <Fold title="Photos" count={place.photos.length} icon="image">
-                <Gallery items={place.photos} variant="photo" onOpen={(i) => setLightbox({ items: place.photos, start: i })} />
-              </Fold>
-            )}
-            {place.videos?.length > 0 && (
-              <Fold title="Vidéos" count={place.videos.length} icon="play">
-                <div className="videos">
-                  {place.videos.map((v) => (
-                    <figure key={v.title} className="video">
-                      <video controls preload="none" poster={v.poster} playsInline>
-                        {v.sources.map((x) => <source key={x.src} src={x.src} type={x.type} />)}
-                      </video>
-                      <figcaption>
-                        <strong>{v.title}</strong>
-                        <span>{v.caption}</span>
-                        <a href={v.page} target="_blank" rel="noreferrer" className="credit-link">{v.credit} <Icon name="external" size={12} /></a>
-                      </figcaption>
-                    </figure>
-                  ))}
-                </div>
-              </Fold>
-            )}
-          </section>
-        ) : null}
-
         {/* 9. Infos pratiques (la carte et l'itinéraire sont dans la carte d'identité) */}
-        <section id="sec-pratique" data-nav="pratique" className="section folds">
+        <section id="sec-pratique" data-nav="pratique" className="section folds" data-chap="Y aller">
           <div className="section-head"><h2>Y aller</h2></div>
           <div className="pratique-mobile"><IdentityCard place={place} onRoute={() => setRouteOpen(true)} /></div>
           {place.practical?.length > 0 && (

@@ -10,7 +10,7 @@ const TYPES = {
   liberation: { label: 'Compagnon de la Libération' },
 };
 
-function Logo({ type }) {
+export function Logo({ type }) {
   if (type.startsWith('mh')) return (
     // Labyrinthe, emblème des Monuments historiques (simplifié)
     <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#c8102e" strokeWidth="1.6">

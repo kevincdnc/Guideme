@@ -3242,3 +3242,70 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .keyfig dt { margin-top: 22px; }
 /* Carte en attente de chargement : fond de mer */
 .map.map--loading { position: absolute; inset: 0; background: #b8e0ff; }
+
+/* ==========================================================================
+   Fiche (déc. 2026) : carte d'identité, Hors norme discret, header, ressources ouvertes, fil
+   ========================================================================== */
+.idc-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.idc-top .idc-flag { width: 34px; height: 23px; border-radius: 4px; overflow: visible; position: relative; cursor: default; box-shadow: 0 0 0 1px var(--line-2); }
+.idc-top .idc-flag img { width: 100%; height: 100%; object-fit: cover; border-radius: 4px; display: block; }
+.idc-pop { position: absolute; z-index: 20; right: -6px; top: calc(100% + 8px); display: none; flex-direction: column; gap: 1px; padding: 8px 11px; border-radius: 6px;
+  background: #111; color: #fff; font-size: 12.5px; font-weight: 600; line-height: 1.3; white-space: nowrap; box-shadow: 0 8px 22px rgba(0,0,0,.25); pointer-events: none; }
+.idc-pop small { font-size: 11.5px; font-weight: 500; color: rgba(255,255,255,.65); }
+.idc-pop::before { content: ''; position: absolute; right: 16px; top: -5px; border: 5px solid transparent; border-top: 0; border-bottom-color: #111; }
+.idc-flag:hover .idc-pop, .idc-flag:focus .idc-pop, .idc-label:hover .idc-pop, .idc-label:focus .idc-pop { display: flex; }
+.idc .idc-rows { margin-top: 2px; }
+.idc .idc-rows > div:first-child { padding-top: 9px; border-top: 1px solid var(--line); }
+.idc-rows dd.idc-labels { display: inline-flex; gap: 6px; padding: 0; border: 0; flex-direction: row; }
+.idc-label { position: relative; width: 30px; height: 30px; border-radius: 7px; display: grid; place-items: center; background: var(--surface-2); border: 1px solid var(--line); cursor: default; outline: 0; }
+.idc-label svg { width: 20px; height: 20px; }
+.idc-label:hover, .idc-label:focus { border-color: var(--line-2); background: #fff; }
+.idc-map .minimap, .idc-map .minimap--overview { aspect-ratio: 4 / 3 !important; height: auto !important; }
+/* Ce qui le rend unique : bandeau doux, façon « Le saviez-vous », compact */
+.uniq { margin-top: 20px; padding: 12px 14px 12px; border-radius: 12px; background: linear-gradient(100deg, #fff7e6, #fffdf8 85%); border: 1px solid #f5dfb0; }
+.uniq-kicker { display: inline-flex; align-items: center; gap: 6px; font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: #a15c07; }
+.uniq-list { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 2px; }
+@media (min-width: 900px) { .uniq-list { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); column-gap: 18px; } }
+.uniq-item { display: flex; align-items: flex-start; gap: 10px; padding: 6px 0; }
+.uniq-ico { flex: 0 0 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; color: #fff; background: #e39b16; box-shadow: inset 0 -2px 0 rgba(0,0,0,.12); }
+.uniq--argent .uniq-ico { background: #9ca3af; }
+.uniq--bronze .uniq-ico { background: #c2703a; }
+.uniq-body { display: flex; flex-direction: column; min-width: 0; line-height: 1.3; }
+.uniq-body small { font-size: 10.5px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: #8a6a3a; }
+.uniq-body b { font-size: 14.5px; color: var(--ink); }
+.uniq-body em { font-style: normal; font-size: 13px; color: var(--ink-3); }
+.uniq-more { margin-left: auto; align-self: center; width: 26px; height: 26px; border-radius: 6px; display: grid; place-items: center; color: #a15c07; background: transparent; border: 0; cursor: pointer; }
+.uniq-more:hover { background: rgba(161,92,7,.1); }
+/* En-tête compact : titre plus bas, boutons « visité » / to-do à droite des onglets, alignés sur la carte d'identité */
+.bar-actions { display: none; }
+@media (min-width: 900px) {
+  .guide--modal .guide-bar.is-compact { align-items: center; padding-top: 22px; }
+  .guide--modal .guide-bar.is-compact .guide-bar-title { line-height: 1.2; padding-top: 2px; }
+  .guide--modal .guide-bar.is-compact .guide-nav { flex: 1 1 0; min-width: 0; margin-right: 0; }
+  .guide--modal .guide-bar.is-compact .bar-actions { display: flex; order: 11; gap: 8px; align-items: center; margin: 8px 0 -2px auto; }
+  .guide--modal .bar-actions .action-btn { height: 38px; font-size: 14px; }
+  .guide--modal .bar-actions .fav-btn { width: 38px; }
+}
+@media (min-width: 900px) {
+  .guide--modal .guide-bar.is-compact .guide-bar-title { flex: 0 0 100%; }
+  .guide--modal .guide-bar.is-compact .bar-actions { margin-right: -32px; }
+}
+@media (min-width: 900px) { .guide--modal .guide-aside > .aside-stack { top: 140px !important; } }
+/* En images */
+.media-tabs { display: flex; gap: 6px; margin: 0 0 14px; }
+.media-tabs button { display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 13px; border-radius: 8px; border: 1px solid var(--line-2); background: var(--surface); font-size: 14px; font-weight: 600; color: var(--ink-2); cursor: pointer; }
+.media-tabs button em { font-style: normal; font-size: 12px; color: var(--ink-3); }
+.media-tabs button.is-on { background: var(--ink); border-color: var(--ink); color: #fff; }
+.media-tabs button.is-on em { color: rgba(255,255,255,.6); }
+.media-grid .gallery { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 14px !important; columns: auto !important; }
+.media-grid .gallery-item { margin: 0 !important; break-inside: avoid; }
+.media-grid .gallery-btn img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; }
+.media-grid.videos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+@media (max-width: 599px) { .media-grid.videos { grid-template-columns: 1fr; } }
+.media .more-btn { margin-top: 14px; }
+/* Fil de lecture : chapitres numérotés, plus d'air entre les grandes parties */
+.guide-main { counter-reset: chap; }
+.guide-main .section[data-chap] { counter-increment: chap; padding-top: 34px; margin-top: 14px; }
+.guide-main .section[data-chap]::before { content: counter(chap, decimal-leading-zero) "  ·  " attr(data-chap); display: block; margin-bottom: 6px; white-space: pre;
+  font-size: 11.5px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--primary-ink); }
+.guide-main .section[data-chap] + .section:not([data-chap]) { padding-top: 10px; }
