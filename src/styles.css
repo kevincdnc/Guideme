@@ -3533,3 +3533,27 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .map[data-pop="bd"] .gm-marker.is-available:hover .gm-pop-open { background: #FFD25E !important; color: #111 !important; border: 2px solid #111 !important; box-shadow: 2px 3px 0 #111; }
 .map[data-pop="bd"] .gm-marker.is-available:hover .gm-pop-flag { background: #fff !important; color: #111 !important; border: 2px solid #111 !important; box-shadow: 2px 3px 0 #111; }
 .map[data-pop="bd"] .gm-marker.is-available:hover .gm-pop-type { background: #FFD25E; color: #111; border: 2px solid #111; backdrop-filter: none; }
+
+/* ===== Info-bulle noire : chiffres en blanc, plus d'air au-dessus du titre, photo avec 4 px de marge en plus ===== */
+@media (hover: hover) {
+  .map:not([data-pop]) .gm-marker.is-available:hover .gm-pop-facts b, .map[data-pop^="t-"] .gm-marker.is-available:hover .gm-pop-facts b { color: #fff !important; }
+  .map .gm-marker.is-available:hover .gm-marker-label { padding: 9px 9px 14px !important; }
+  .map .gm-marker.is-available:hover .gm-pop-img { border-radius: 6px !important; }
+  .map .gm-marker.is-available:hover .gm-pop-name { margin-top: 16px !important; }
+  .map .gm-marker.is-available:hover .gm-pop-badges { margin-top: 18px !important; }
+  .map .gm-marker.is-available:hover .gm-pop-main { padding: 0 6px !important; }
+
+  /* Test « plein cadre » : la photo touche les bords de la carte */
+  .map[data-pop="t-bleed"] .gm-marker.is-available:hover .gm-marker-label { padding: 0 0 14px !important; overflow: hidden !important; }
+  .map[data-pop="t-bleed"] .gm-marker.is-available:hover .gm-pop-img { border-radius: 0 !important; }
+  .map[data-pop="t-bleed"] .gm-marker.is-available:hover .gm-pop-main { padding: 0 15px !important; }
+  /* Test « plein cadre haut » : photo plein cadre plus haute, fondu vers le noir */
+  .map[data-pop="t-tall"] .gm-marker.is-available:hover .gm-marker-label { padding: 0 0 14px !important; overflow: hidden !important; }
+  .map[data-pop="t-tall"] .gm-marker.is-available:hover .gm-pop-img { border-radius: 0 !important; aspect-ratio: 1 / 1 !important; -webkit-mask: linear-gradient(180deg, #000 70%, transparent); mask: linear-gradient(180deg, #000 70%, transparent); }
+  .map[data-pop="t-tall"] .gm-marker.is-available:hover .gm-pop-main { padding: 0 15px !important; margin-top: -58px; position: relative; }
+  .map[data-pop="t-tall"] .gm-marker.is-available:hover .gm-pop-name { text-shadow: 0 2px 10px rgba(0,0,0,.6); }
+  /* Test « médaillon » : photo en retrait avec un grand arrondi */
+  .map[data-pop="t-inset"] .gm-marker.is-available:hover .gm-marker-label { padding: 12px 12px 15px !important; border-radius: 16px !important; }
+  .map[data-pop="t-inset"] .gm-marker.is-available:hover .gm-pop-img { border-radius: 10px !important; }
+  .map[data-pop="t-inset"] .gm-marker.is-available:hover .gm-pop-main { padding: 0 3px !important; }
+}
