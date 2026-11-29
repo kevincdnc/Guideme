@@ -54,6 +54,8 @@ const SPRITE_FRAMES = 50;
 export function BrandLoader() {
   const [state, setState] = useState('on'); // on → out → off
   const [play, setPlay] = useState(false);
+  // l'écran noir de démarrage (index.html) passe la main au loader
+  useEffect(() => { document.documentElement.classList.remove('gm-booting'); }, []);
   useEffect(() => {
     let animDone = false, mapReady = !!window.__gmMapReady, closed = false, started = false;
     const close = () => {
