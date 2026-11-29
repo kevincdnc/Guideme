@@ -36,7 +36,7 @@ const PATHS = {
   hermine: (<g transform="translate(5.4 0) scale(0.24)" fill="currentColor" stroke="none"><path d="M32.4 0L39.4 14.1L32.4 28.2L25.5 14.1Z" /><path d="M0 32.4L14.1 25.5L28.2 32.4L14.1 39.4Z" /><path d="M37 32.4L51.1 25.5L65.2 32.4L51.1 39.4Z" /><path d="M32.8 37.5L54 82.5L43 79.5L32.7 100L22.3 79.5L11 82.5Z" /></g>),
   // Médaille : ruban et disque étoilé
   // punaise : tête ronde et aiguille, trait fin
-  tack: (<><circle cx="12" cy="7.5" r="4.5" /><path d="M12 12v9" strokeLinecap="round" /></>),
+  tack: (<><circle cx="12" cy="7.5" r="5" fill="currentColor" stroke="none" /><circle cx="10.4" cy="5.9" r="1.3" fill="#fff" stroke="none" opacity=".55" /><path d="M12 12.5v8.5" strokeLinecap="round" /></>),
   // médaille pleine (petites cartes, info-bulle de la carte) : disque plein, étoile en réserve blanche
   medalSolid: (<><path d="M8 2l3 6M16 2l-3 6" strokeLinecap="round" /><circle cx="12" cy="15" r="6.5" fill="currentColor" stroke="none" /><path d="M12 11.6l1 2.1 2.3.25-1.7 1.6.45 2.25-2.05-1.15-2.05 1.15.45-2.25-1.7-1.6 2.3-.25z" fill="#fff" stroke="none" /></>),
   medal: (<><path d="M8 2l3 6M16 2l-3 6" /><circle cx="12" cy="15" r="6" /><path d="M12 12l.9 1.9 2 .2-1.5 1.4.4 2-1.8-1-1.8 1 .4-2-1.5-1.4 2-.2z" fill="currentColor" stroke="none" /></>),

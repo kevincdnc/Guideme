@@ -4316,3 +4316,9 @@ details.sources[open] > summary { margin-bottom: 8px; }
   .hero-cover--portrait { width: calc((100% - 6px) * 0.23) !important; }
   .hero-cover--third { width: calc((100% - 6px) / 3) !important; }
 }
+/* Barre de la fiche au défilement : titre en Rubik */
+.guide-bar-title { font-family: var(--font-title) !important; }
+/* Carte d'identité : pas de filet au-dessus de l'adresse, plus d'air avant « Itinéraire » */
+.idc .place-address { border-top: 0 !important; padding-top: 0 !important; }
+.idc .go-wrap { margin-top: 18px; }
+.idc .place-address { margin-top: 16px !important; }
