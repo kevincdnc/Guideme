@@ -308,8 +308,8 @@ function LighthouseSheet({ place }) {
       <div className="section-head"><h2>Carte d'identité</h2></div>
       <div className={`lh-id ${art?.photo ? 'lh-id--photo' : ''}`}>
         {art && (
-          <figure className="lh-id-art" style={{ '--art': `url("${/^https?:/.test(art.src) ? art.src : BASE + art.src}")` }}>
-            <img src={/^https?:/.test(art.src) ? art.src : BASE + art.src} alt={art.caption || `Phare ${place.shortTitle}`} loading="lazy" />
+          <figure className="lh-id-art" style={{ '--art': `url("${/^(https?:|\/)/.test(art.src) ? art.src : BASE + art.src}")` }}>
+            <img src={/^(https?:|\/)/.test(art.src) ? art.src : BASE + art.src} alt={art.caption || `Phare ${place.shortTitle}`} loading="lazy" />
             <figcaption>{art.caption ? `${art.caption} · ` : ''}{art.credit}</figcaption>
           </figure>
         )}
@@ -377,14 +377,34 @@ function dupOfFun(place, a) {
 
 // Repères : frise interactive. Un axe avec toutes les dates ; un seul repère détaillé à la fois
 // (survol sur ordinateur, toucher ou flèches partout). La partie de l'axe déjà « parcourue » se colore.
-function Timeline({ items, linkify = (t) => t }) {
+// Année numérique d'un repère (« 1907 », « v. 1680 », « −465 000 »…), null pour « Néolithique », « XVe s. »
+const yearNum = (y) => { const m = String(y).replace(/\s/g, '').match(/^(?:v\.)?([−-]?\d+)/); return m ? Number(m[1].replace('−', '-')) : null; };
+// Une image par repère : l'archive la plus proche dans le temps (± 30 ans), sinon une photo du lieu (sans doublon)
+function timelineImages(items, pool) {
+  const imgs = pool.filter((x) => x?.src);
+  const dated = imgs.filter((x) => yearNum(x.year) != null);
+  const others = imgs.filter((x) => yearNum(x.year) == null);
+  let k = 0;
+  return items.map((it) => {
+    const y = yearNum(it.year);
+    if (y != null && dated.length) {
+      const best = dated.reduce((a, b) => (Math.abs(yearNum(b.year) - y) < Math.abs(yearNum(a.year) - y) ? b : a));
+      if (Math.abs(yearNum(best.year) - y) <= 30) return { ...best, archive: true };
+    }
+    return others.length ? others[(k++) % others.length] : null;
+  });
+}
+
+function Timeline({ items, images = [], linkify = (t) => t }) {
   const [cur, setCur] = useState(0);
   const n = items.length;
   const t = items[cur];
   const x = (i) => (n > 1 ? (i / (n - 1)) * 100 : 50);
+  const pics = useMemo(() => timelineImages(items, images), [items, images.length]); // eslint-disable-line react-hooks/exhaustive-deps
+  const pic = pics[cur];
   return (
     <section id="sec-reperes" data-nav="reperes" className="section tlx" data-chap="Les dates">
-      <div className="section-head"><h2>Repères</h2><span className="tl-span">{items[0].year} → {items[n - 1].year}</span></div>
+      <div className="section-head"><h2>Repères</h2></div>
       <div className={`tlx-axis ${n > 8 ? 'is-dense' : ''}`}>
         <span className="tlx-line" aria-hidden="true"><span className="tlx-fill" style={{ width: `${x(cur)}%` }} /></span>
         <ol className="tlx-stops">
@@ -398,9 +418,19 @@ function Timeline({ items, linkify = (t) => t }) {
           ))}
         </ol>
       </div>
-      <div className="tlx-card" aria-live="polite">
-        <span className="tlx-card-year" key={`y${cur}`}>{t.year}</span>
-        <p key={`t${cur}`}>{linkify(t.text)}</p>
+      <div className={`tlx-card ${pic ? 'has-pic' : ''}`} aria-live="polite">
+        {pic && (
+          <figure className={`tlx-pic ${pic.archive ? 'is-archive' : ''}`} key={`p${cur}`}>
+            <SafeImg src={pic.src.replace('/1280px-', '/640px-')} alt={pic.caption || ''} loading="lazy" />
+            {pic.archive && pic.year && <span className="tlx-pic-year">{pic.year}</span>}
+            {pic.credit && <figcaption>{pic.credit}</figcaption>}
+          </figure>
+        )}
+        <div className="tlx-body">
+          <span className="tlx-kicker">Repère {cur + 1} sur {n}</span>
+          <span className="tlx-card-year" key={`y${cur}`}>{t.year}</span>
+          <p key={`t${cur}`}>{linkify(t.text)}</p>
+        </div>
         <span className="tlx-nav">
           <button onClick={() => setCur((c) => Math.max(0, c - 1))} disabled={cur === 0} aria-label="Repère précédent"><Icon name="chevron" size={15} stroke={2.6} style={{ transform: 'rotate(180deg)' }} /></button>
           <em>{cur + 1}<small> / {n}</small></em>
@@ -1035,7 +1065,7 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
         {place.lighthouse && <LighthouseSheet place={place} />}
 
         {/* 4. Repères (frise) puis anecdotes */}
-        {place.timeline?.length > 0 && <Timeline items={place.timeline} linkify={linkify} />}
+        {place.timeline?.length > 0 && <Timeline items={place.timeline} images={[...(place.archives || []), ...(place.hero?.src ? [place.hero] : []), ...(place.photos || [])]} linkify={linkify} />}
 
         {anecdoteSections.map((s) => (
           <AnecdoteSlider key={s.id} section={s} place={place} currentId={currentId} linkify={linkify} onListen={speech.supported ? () => readFrom(`${s.id}-0`) : null} />
