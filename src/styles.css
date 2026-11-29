@@ -3493,7 +3493,7 @@ details.sources[open] > summary { margin-bottom: 8px; }
 @media (hover: hover) { .map.m-bd .gm-marker.pop-below:hover .gm-marker-label { top: calc(100% + 23px) !important; } .map.m-app .gm-marker.pop-below:hover .gm-marker-label { top: calc(100% + 22px) !important; } }
 /* Survol d'un repère : les autres s'estompent en douceur, puis reviennent très vite */
 .map .gm-marker > .gm-marker-body { transition: opacity .07s ease-out, filter .07s ease-out; }
-.map:has(.gm-marker.is-available:hover) .gm-marker:not(:hover) > .gm-marker-body { opacity: .45; filter: saturate(.6); transition: opacity .28s ease-in .06s, filter .28s ease-in .06s; }
+.map:has(.gm-marker.is-available:hover) .gm-marker:not(:hover) > .gm-marker-body { opacity: .72; filter: saturate(.8); transition: opacity .18s ease-out, filter .18s ease-out; }
 
 /* ===== Info-bulle de la carte, plus vivante : titre d'abord, type sur la photo, chiffres en boîtes ===== */
 @media (hover: hover) {
@@ -3596,3 +3596,11 @@ details.sources[open] > summary { margin-bottom: 8px; }
 }
 /* le repère survolé passe au premier plan : ses voisins ne « volent » plus le survol (clignotement) */
 .map .gm-marker:hover, .map .gm-marker:focus-within { z-index: 1000 !important; }
+
+/* Distinctions dans l'info-bulle : logos blancs, discrets (data-badges="box" : petite case noire) */
+@media (hover: hover) {
+  .map .gm-marker.is-available:hover .gm-pop-badges .gm-pop-badge { background: transparent !important; width: 20px !important; height: 20px !important; }
+  .map .gm-marker.is-available:hover .gm-pop-badges .gm-pop-badge svg { width: 18px !important; height: 18px !important; opacity: .85 !important; }
+  .map[data-badges="box"] .gm-marker.is-available:hover .gm-pop-badges .gm-pop-badge { background: rgba(0,0,0,.55) !important; width: 26px !important; height: 26px !important; border-radius: 6px !important; }
+  .map[data-badges="box"] .gm-marker.is-available:hover .gm-pop-badges .gm-pop-badge svg { width: 16px !important; height: 16px !important; }
+}

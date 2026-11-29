@@ -229,8 +229,13 @@ function markerEl(place, onSelect, onToggleVisited, onToggleWanted, onOpenPlace)
   // Info-bulle sous le repère quand il n'y a pas la place au-dessus
   el.addEventListener('mouseenter', () => {
     // Bas du repère (point d'ancrage) : ne bouge pas quand l'info-bulle s'ouvre
-    const y = el.getBoundingClientRect().bottom - (el.closest('.map')?.getBoundingClientRect().top || 0);
-    el.classList.toggle('pop-below', y < 360);
+    // place nécessaire au-dessus = hauteur réelle de l'info-bulle (mesurée une fois) + marge ; sinon dessous
+    const map = el.closest('.map')?.getBoundingClientRect();
+    const r = el.getBoundingClientRect();
+    const need = (el.__popH || 500) + 24;
+    const above = r.bottom - (map?.top || 0) - 40, below = (map?.bottom || window.innerHeight) - r.bottom;
+    el.classList.toggle('pop-below', above < need && below > above);
+    requestAnimationFrame(() => { const l = el.querySelector('.gm-marker-label'); const h = l?.getBoundingClientRect().height; if (h > 200) el.__popH = h; });
   });
   const bind = (sel, fn) => {
     const node = el.querySelector(sel);

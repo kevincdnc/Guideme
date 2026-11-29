@@ -99,6 +99,17 @@ const LOGO_SVG = {
   pci: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.5" fill="#7c3aed"/><path d="M12 5.5l1.6 4.6 4.9.2-3.9 3 1.4 4.7L12 15.3 7.9 18l1.4-4.7-3.9-3 4.9-.2z" fill="#fff"/></svg>',
   liberation: '<svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" fill="#14532d"/><path d="M12 4.5v15M8.5 8h7M7 11.5h10" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>',
 };
+// Version blanche (monochrome) des logos, pour l'info-bulle noire de la carte : le fond coloré devient
+// un simple contour blanc, les détails passent en blanc
+function monoSvg(svg) {
+  let first = true;
+  return svg
+    .replace(/<(circle|rect)([^>]*?) fill="#(?!fff")[0-9a-f]{6}"/gi, (m, tag, attrs) => {
+      if (first && !/r="1\.6"|r="2"/.test(attrs)) { first = false; return `<${tag}${attrs} fill="none" stroke="#fff" stroke-width="1.5"`; }
+      return `<${tag}${attrs} fill="#fff"`;
+    })
+    .replace(/#c8102e|#fde68a/gi, '#fff');
+}
 const escAttr = (t) => String(t).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 export function protectionBadgesHtml(place) {
   return protectionsOf(place).filter((x) => TYPES[x.type]).map((x) => {
@@ -106,7 +117,7 @@ export function protectionBadgesHtml(place) {
     const t = TYPES[x.type];
     const name = [t.label, t.sub].filter(Boolean).join(' ');
     const when = /^\d{4}$/.test(x.detail || '') ? `depuis ${x.detail}` : (x.detail || '');
-    return svg ? `<span class="gm-pop-badge gm-has-pop" tabindex="0" aria-label="${escAttr(tipOf(x))}">${svg}<span class="gm-tip" role="tooltip"><b>${escAttr(name)}</b>${when ? `<small>${escAttr(when)}</small>` : ''}</span></span>` : '';
+    return svg ? `<span class="gm-pop-badge gm-has-pop" tabindex="0" aria-label="${escAttr(tipOf(x))}">${monoSvg(svg)}<span class="gm-tip" role="tooltip"><b>${escAttr(name)}</b>${when ? `<small>${escAttr(when)}</small>` : ''}</span></span>` : '';
   }).join('');
 }
 export { TYPES as PROT_TYPES };
