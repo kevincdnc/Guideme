@@ -103,7 +103,10 @@ const escAttr = (t) => String(t).replace(/&/g, '&amp;').replace(/"/g, '&quot;').
 export function protectionBadgesHtml(place) {
   return protectionsOf(place).filter((x) => TYPES[x.type]).map((x) => {
     const svg = LOGO_SVG[x.type.startsWith('mh') ? 'mh' : x.type];
-    return svg ? `<span class="gm-pop-badge" title="${escAttr(tipOf(x))}" aria-label="${escAttr(tipOf(x))}">${svg}</span>` : '';
+    const t = TYPES[x.type];
+    const name = [t.label, t.sub].filter(Boolean).join(' ');
+    const when = /^\d{4}$/.test(x.detail || '') ? `depuis ${x.detail}` : (x.detail || '');
+    return svg ? `<span class="gm-pop-badge gm-has-pop" tabindex="0" aria-label="${escAttr(tipOf(x))}">${svg}<span class="gm-tip" role="tooltip"><b>${escAttr(name)}</b>${when ? `<small>${escAttr(when)}</small>` : ''}</span></span>` : '';
   }).join('');
 }
 export { TYPES as PROT_TYPES };

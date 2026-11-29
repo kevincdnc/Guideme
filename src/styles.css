@@ -3470,3 +3470,22 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .tl-span { font-family: var(--font-brand); font-weight: 400; font-size: 13px; color: var(--ink-3); }
 .tl-pin::before { right: 0 !important; }
 .tl-track li.is-last .tl-pin::before { display: block; }
+
+/* ===== Info-bulle de la carte : photo plus carrée, bulles sur les boutons et les distinctions ===== */
+@media (hover: hover) {
+  .map .gm-marker.is-available:hover .gm-pop-img { height: auto !important; aspect-ratio: 1 / 1 !important; }
+  .map .gm-marker.is-available:hover .gm-marker-label { overflow: visible !important; }
+}
+.gm-has-pop { position: relative; overflow: visible !important; }
+.gm-tip { position: absolute; z-index: 50; bottom: calc(100% + 8px); left: 50%; transform: translateX(-50%); display: none; flex-direction: column; gap: 1px; padding: 7px 10px; border-radius: 8px;
+  background: #fff; color: #111; text-align: left; white-space: nowrap; box-shadow: 0 8px 22px rgba(0,0,0,.35); pointer-events: none; font-family: var(--font); }
+.gm-tip::after { content: ''; position: absolute; left: 50%; bottom: -5px; transform: translateX(-50%); border: 5px solid transparent; border-bottom: 0; border-top-color: #fff; }
+.gm-tip b { display: block; font-size: 12.5px; font-weight: 700; line-height: 1.25; color: #111; }
+.gm-tip small { display: block; font-size: 11.5px; font-weight: 500; color: #6b6b6b; }
+.gm-has-pop:hover > .gm-tip, .gm-has-pop:focus-visible > .gm-tip { display: flex; }
+.gm-tip .gm-on { display: none; }
+.gm-marker.is-wanted .gm-pop-flag--want .gm-tip .gm-on, .gm-marker.is-visited .gm-pop-flag--done .gm-tip .gm-on { display: block; }
+.gm-marker.is-wanted .gm-pop-flag--want .gm-tip .gm-off, .gm-marker.is-visited .gm-pop-flag--done .gm-tip .gm-off { display: none; }
+.gm-pop-badges .gm-tip { left: auto; right: -6px; transform: none; }
+.gm-pop-badges .gm-tip::after { left: auto; right: 12px; transform: none; }
+.gm-pop-flag svg { flex: 0 0 auto; }
