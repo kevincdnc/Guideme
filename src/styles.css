@@ -3799,3 +3799,48 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .uniq-body em { margin-top: -4px !important; }
 .uniq-item { border: 1px solid color-mix(in srgb, var(--m2) 22%, transparent) !important; box-shadow: none !important; }
 .uniq-item:hover { box-shadow: 0 12px 26px -14px color-mix(in srgb, var(--m3) 50%, transparent) !important; border-color: color-mix(in srgb, var(--m2) 40%, transparent) !important; }
+
+/* ===== Couverture : photos bord à bord, sans bandes noires entre elles ni à droite ===== */
+.hero-strip-track { gap: 0 !important; }
+.hero-strip { background: var(--surface-2, #eee) !important; }
+.hero-strip-item { background: transparent !important; }
+@media (min-width: 900px) {
+  .hero-cover--third { width: calc(100% / 3) !important; }
+  .hero-cover--land { width: 38.5% !important; }
+  .hero-cover--portrait { width: 23% !important; }
+}
+
+/* ===== Carte d'identité : une même colonne de 36 px à droite pour l'icône du type, le drapeau et les distinctions ===== */
+.idc-rows .idc-ico { width: 36px !important; flex: 0 0 36px; justify-content: center; }
+.idc-rows .idc-flag, .idc-rows .idc-flag:has(> .terr-flag--sq) { width: 36px !important; flex: 0 0 36px; display: inline-flex !important; justify-content: center; align-items: center; aspect-ratio: auto !important; }
+.idc-rows .idc-flag img { width: auto !important; max-width: 36px; height: 100% !important; }
+.idc-rows .idc-flag:not(:has(> .terr-flag--sq)) img { width: 100% !important; object-fit: cover; }
+.idc-rows dd.idc-labels .idc-label:last-child { margin-right: 3px; }
+
+/* ===== Records : un seul bloc discret, lignes séparées ; le dégradé de couleur n'apparaît qu'au survol ===== */
+.uniq-list { gap: 0 !important; border: 1px solid var(--line); border-radius: 18px; overflow: hidden; background: #fff; }
+.uniq-item { border: 0 !important; border-radius: 0 !important; background: transparent !important; box-shadow: none !important; transform: none !important; transition: none; isolation: isolate; }
+.uniq-item + .uniq-item { border-top: 1px solid var(--line) !important; }
+.uniq-item::before { content: ''; position: absolute; inset: 0; z-index: -1; opacity: 0; transition: opacity .25s ease;
+  background: radial-gradient(120% 140% at 100% 50%, color-mix(in srgb, var(--m1) 45%, transparent) 0%, transparent 50%), linear-gradient(100deg, #fff 0%, var(--tint) 100%);
+  box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--m2) 45%, transparent); }
+.uniq-list .uniq-item:first-child::before { border-radius: 17px 17px 0 0; }
+.uniq-list .uniq-item:last-child::before { border-radius: 0 0 17px 17px; }
+.uniq-list .uniq-item:only-child::before { border-radius: 17px; }
+.uniq-item:hover { transform: none !important; box-shadow: none !important; }
+.uniq-item:hover::before { opacity: 1; }
+/* médaille un peu plus discrète au repos, pleinement colorée au survol */
+.uniq-medal-tile { transition: transform .3s cubic-bezier(.3,1.6,.5,1), filter .25s; filter: saturate(.75); }
+.uniq-item:hover .uniq-medal-tile { filter: none; }
+.uniq-spark { opacity: 0; transition: opacity .25s; }
+.uniq-item:hover .uniq-spark { opacity: .9; }
+/* 3 records ou plus : lignes plus serrées pour ne pas envahir l'écran */
+.uniq-list.is-compact .uniq-item { min-height: 0 !important; padding: 16px 20px !important; gap: 16px !important; }
+.uniq-list.is-compact .uniq-body { gap: 5px !important; }
+.uniq-list.is-compact .uniq-body .uniq-tag { margin-bottom: 3px !important; }
+.uniq-list.is-compact .uniq-body b { font-size: 15.5px !important; }
+.uniq-list.is-compact .uniq-body em { font-size: 13.5px !important; }
+.uniq-list.is-compact .uniq-medal { width: 42px; height: 42px; }
+.uniq-list.is-compact .uniq-medal-tile { width: 38px; height: 38px; border-width: 2px; box-shadow: 2.5px 2.5px 0 #111; }
+.uniq-list.is-compact .uniq-medal-tile svg { width: 22px; height: 22px; }
+.share-btn svg { width: 22px; height: 22px; }

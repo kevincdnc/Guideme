@@ -856,7 +856,7 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
           {/* 2. Hors norme : les records du lieu */}
           {place.records?.length > 0 && (
             <section className="uniq" aria-label="Ce qui le rend unique">
-              <ul className="uniq-list">
+              <ul className={`uniq-list ${place.records.length >= 3 ? 'is-compact' : ''}`}>
                 {place.records.map((r) => (
                   <li key={r.title} className={`uniq-item uniq--${r.medal || 'or'}`}>
                     <span className="uniq-body">
