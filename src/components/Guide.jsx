@@ -56,6 +56,21 @@ function factInfo(place, f) {
   return null;
 }
 
+// Libellé court, au-dessus du chiffre clé (« Allumage », « Hauteur », « Portée »…)
+function factKicker(f) {
+  const l = f.label.toLowerCase();
+  const rules = [[/allumage|mise en service|inauguration/, 'Allumage'], [/achèvement/, 'Achèvement'],
+    [/construction/, 'Construction'], [/portée/, 'Portée'], [/hauteur/, 'Hauteur'], [/altitude/, 'Altitude'], [/courant/, 'Courant'],
+    [/âge/, 'Âge'], [/première mention/, 'Première mention'], [/premier récit/, 'Premier récit'], [/découverte/, 'Découverte'],
+    [/classée|classement/, 'Classement'], [/naufrage|coule/, 'Naufrage'], [/grève/, 'Grève'], [/remparts/, 'Remparts'], [/gardien/, 'Gardiens'],
+    [/bateaux/, 'Flottille'], [/sardines/, 'Pêche'], [/objets/, 'Fouilles'], [/moulins/, 'Moulins'], [/troménie/, 'Troménie'], [/de terre/, 'Superficie'],
+    [/gauguin/, 'Gauguin'], [/galette/, 'Galette'], [/conserverie/, 'Conserverie'], [/sauvetage/, 'Sauvetage'], [/ville/, 'Statut'], [/de gaulle|rallient/, 'Résistance'],
+    [/du guesclin|anglais/, 'Reconquête'], [/label/, 'Label']];
+  const hit = rules.find(([rx]) => rx.test(l));
+  if (hit) return hit[1];
+  return ({ calendar: 'Date', ruler: 'Hauteur', beam: 'Portée', users: 'Personnes', area: 'Superficie', hourglass: 'Âge', wave: 'Courant', route: 'Distance', stairs: 'Marches' })[f.icon || factIcon(f)] || 'Le chiffre';
+}
+
 function factIcon(f) {
   const v = String(f.value), l = f.label.toLowerCase();
   if (isDate(v)) return 'calendar';
@@ -558,7 +573,7 @@ function IdentityCard({ place, onRoute }) {
           )}
         </div>
         {type && <div><dt>Type</dt><dd>{type.label}<span className="idc-ico"><TypeIcon name={type.type} size={18} /></span></dd></div>}
-        <div><dt>Commune</dt><dd>{commune}{addr?.cp ? <span className="idc-cp"> </span> : null}<span className="idc-ico"><Icon name="pin" size={17} /></span></dd></div>
+        <div><dt>Commune</dt><dd>{commune}{addr?.cp ? <span className="idc-cp"> </span> : null}<span className="idc-ico idc-ico--tack"><Icon name="tack" size={17} stroke={1.6} /></span></dd></div>
         {prots.length > 0 && (
           <div><dt>Distinctions</dt><dd className="idc-labels">
             {prots.map((x) => (
@@ -1043,7 +1058,7 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
             <dl className={`keyfigs keyfigs--n${Math.min(place.facts.length, 3)}`} aria-label="Chiffres clés">
               {place.facts.slice(0, 3).map((f, i) => (
                 <div key={f.label} className={`keyfig keyfig--${f.icon || factIcon(f)} ${isDate(f.value) ? 'is-date' : ''} ${String(f.value).length > 5 ? 'is-long' : ''}`}>
-                  <dt>{f.value}</dt>
+                  <dt><small className="keyfig-kicker">{f.kicker || factKicker(f)}</small>{f.value}</dt>
                   {/* dans un <dl>, seuls <dt> et <dd> sont permis : décor et bulle d'info vont dans le <dd> (positionnés sur la carte) */}
                   <dd>
                     {f.label}
