@@ -3671,3 +3671,17 @@ details.sources[open] > summary { margin-bottom: 8px; }
 /* ===== Anecdotes : pas de défilement quand toutes tiennent à l'écran ===== */
 .anec-track.is-static { overflow: visible; scroll-snap-type: none; }
 .anec-track.is-static .anec-card { flex-grow: 1; }
+
+/* ===== Info-bulle carte : bulles d'aide internes en noir, sans flèche, jamais coupées ===== */
+@media (hover: hover) {
+  /* l'info-bulle laisse dépasser ses bulles d'aide ; seule la photo garde les coins arrondis */
+  .map[data-pop="t-tall"] .gm-marker.is-available:hover .gm-marker-label { overflow: visible !important; }
+  .map[data-pop="t-tall"] .gm-marker.is-available:hover .gm-pop-img { border-radius: 8px 8px 0 0 !important; }
+  .map .gm-marker.is-available:hover .gm-pop-commune { margin-top: 2px !important; }
+}
+.gm-tip { background: #000 !important; color: #fff !important; border: 1px solid rgba(255,255,255,.16); box-shadow: 0 10px 26px rgba(0,0,0,.45) !important; z-index: 60; }
+.gm-tip::after { display: none !important; }
+.gm-tip b { color: #fff !important; }
+.gm-tip small { color: rgba(255,255,255,.68) !important; }
+/* dernier bouton (« Je l'ai déjà visité ») : bulle calée à droite pour rester lisible */
+.gm-pop-flag--done .gm-tip { left: auto; right: 0; transform: none; }
