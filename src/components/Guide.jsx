@@ -379,6 +379,16 @@ function dupOfFun(place, a) {
 function AnecdoteSlider({ section, place, currentId, onListen, linkify = (t) => t }) {
   const track = useRef(null);
   const list = section.anecdotes.filter((a) => !dupOfFun(place, a));
+  const [overflow, setOverflow] = useState(true);
+  useEffect(() => {
+    const t = track.current;
+    if (!t) return undefined;
+    const check = () => setOverflow(t.scrollWidth > t.clientWidth + 2);
+    check();
+    const ro = new ResizeObserver(check);
+    ro.observe(t);
+    return () => ro.disconnect();
+  }, [list.length]);
   const go = (d) => {
     const t = track.current;
     const card = t?.querySelector('.anec-card');
@@ -392,11 +402,11 @@ function AnecdoteSlider({ section, place, currentId, onListen, linkify = (t) => 
         <h2>{section.title}</h2>
         <div className="anec-ctrls">
           {onListen && <button className="listen-btn" onClick={onListen}><Icon name="headphones" size={15} /> Écouter</button>}
-          <button className="anec-nav" onClick={() => go(-1)} aria-label="Anecdote précédente"><Icon name="back" size={18} /></button>
-          <button className="anec-nav" onClick={() => go(1)} aria-label="Anecdote suivante"><Icon name="chevron" size={18} /></button>
+          {overflow && <button className="anec-nav" onClick={() => go(-1)} aria-label="Anecdote précédente"><Icon name="back" size={18} /></button>}
+          {overflow && <button className="anec-nav" onClick={() => go(1)} aria-label="Anecdote suivante"><Icon name="chevron" size={18} /></button>}
         </div>
       </div>
-      <ol className="anec-track" ref={track}>
+      <ol className={`anec-track ${overflow ? '' : 'is-static'}`} ref={track}>
         {list.map((a, i) => (
           <li key={a.title} data-block={`${section.id}-${i}`} className={`anec-card ${currentId === `${section.id}-${i}` ? 'is-reading' : ''}`}>
             <span className="anec-num">{String(i + 1).padStart(2, '0')}<small> / {String(list.length).padStart(2, '0')}</small></span>
@@ -848,10 +858,11 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
                   <li key={r.title} className={`uniq-item uniq--${r.medal || 'or'}`}>
                     <span className="uniq-ico"><Icon name="medal" size={15} stroke={2} /></span>
                     <span className="uniq-body">
-                      <span className="uniq-line"><small className="uniq-tag">{r.medal === 'or' || !r.medal ? 'Unique' : r.medal === 'argent' ? 'Remarquable' : 'Notable'}</small><b>{r.title}</b></span>
+                      <small className="uniq-tag">{r.medal === 'or' || !r.medal ? 'Unique' : r.medal === 'argent' ? 'Remarquable' : 'Notable'}</small>
+                      <b>{r.title}</b>
                       {r.text && <em>{r.text}</em>}
                     </span>
-                    {r.more && <button className="uniq-more" onClick={() => { setStoryOpen(true); setTimeout(() => goTo('records'), 60); }} aria-label="En savoir plus"><Icon name="chevron" size={14} /></button>}
+                    {r.more && <button className="uniq-more" onClick={() => { setStoryOpen(true); setTimeout(() => goTo('records'), 60); }}>En savoir plus <Icon name="chevron" size={14} /></button>}
                   </li>
                 ))}
               </ul>
@@ -870,6 +881,9 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
                 </button>
               )}
             </div>
+            {essentiel.paragraphs.slice(0, 1).map((p, i) => (
+              <p key={i} data-block={`${essentiel.id}-${i}`} className={`para para--lead ${currentId === `${essentiel.id}-${i}` ? 'is-reading' : ''}`}>{linkify(p)}</p>
+            ))}
             <dl className={`keyfigs keyfigs--n${Math.min(place.facts.length, 3)}`} aria-label="Chiffres clés">
               {place.facts.slice(0, 3).map((f, i) => (
                 <div key={f.label} className={`keyfig keyfig--${f.icon || factIcon(f)} ${isDate(f.value) ? 'is-date' : ''} ${String(f.value).length > 5 ? 'is-long' : ''}`}>
@@ -889,9 +903,9 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
                 </div>
               ))}
             </dl>
-            {(storyFull ? essentiel.paragraphs : essentiel.paragraphs.slice(0, 2)).map((p, i) => (
+            {(storyFull ? essentiel.paragraphs : essentiel.paragraphs.slice(0, 2)).slice(1).map((p, j) => { const i = j + 1; return (
               <p key={i} data-block={`${essentiel.id}-${i}`} className={`para ${currentId === `${essentiel.id}-${i}` ? 'is-reading' : ''}`}>{linkify(p)}</p>
-            ))}
+            ); })}
             {storyFull && (
               <div className="story-more">
                 {bodyParts.map((x, si) => (
