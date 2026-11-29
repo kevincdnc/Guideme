@@ -3563,3 +3563,11 @@ details.sources[open] > summary { margin-bottom: 8px; }
   .hero-cover--third { width: calc((100% - 8px) / 3); }
 }
 @media (max-width: 899px) { .hero-cover--third { width: 450px; max-width: 86vw; } }
+/* Info-bulle plein cadre : dégradé noir plus marqué, distinctions sur pastille blanche, légendes sur une ligne */
+@media (hover: hover) {
+  .map[data-pop="t-tall"] .gm-marker.is-available:hover .gm-pop-img { -webkit-mask: linear-gradient(180deg, #000 48%, rgba(0,0,0,.55) 72%, transparent 96%) !important; mask: linear-gradient(180deg, #000 48%, rgba(0,0,0,.55) 72%, transparent 96%) !important; }
+  .map[data-pop="t-tall"] .gm-marker.is-available:hover .gm-pop-main { margin-top: -66px !important; }
+  .map .gm-marker.is-available:hover .gm-pop-badges .gm-pop-badge { width: 24px !important; height: 24px !important; border-radius: 6px !important; background: #fff !important; display: grid; place-items: center; opacity: 1 !important; filter: none !important; }
+  .map .gm-marker.is-available:hover .gm-pop-badges .gm-pop-badge svg { width: 17px !important; height: 17px !important; opacity: 1 !important; filter: none !important; }
+  .map .gm-marker.is-available:hover .gm-pop-facts small { display: block !important; -webkit-line-clamp: unset !important; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+}

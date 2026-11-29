@@ -168,7 +168,8 @@ function popFacts(place) {
     else if (h) out.push({ value: h.replace(' ', ' '), label: 'de hauteur' });
     if (out.length === 2) return out;
   }
-  return (place.facts || []).slice(0, 2);
+  // légende courte (champ « short » de la fiche), sinon la légende jusqu'à la première virgule
+  return (place.facts || []).slice(0, 2).map((f) => ({ value: f.value, label: f.short || f.label.split(/[,(«]/)[0].trim() }));
 }
 
 function markerEl(place, onSelect, onToggleVisited, onToggleWanted, onOpenPlace) {

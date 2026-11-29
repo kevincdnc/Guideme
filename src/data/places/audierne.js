@@ -21,8 +21,8 @@ export default {
     credit: 'Tilly antoine, CC BY-SA 4.0, Wikimedia Commons',
   },
   facts: [
-    { value: '1321', label: 'première mention, « Odierna »' },
-    { value: '1865', label: 'un des 2 premiers postes de sauvetage' },
+    { value: '1321', label: 'première mention, « Odierna »', short: '1re mention' },
+    { value: '1865', label: 'un des 2 premiers postes de sauvetage', short: 'sauvetage en mer' },
     { value: '656', label: 'bateaux de pêche en 1902' },
     { value: '2e', label: 'port de France au prix moyen du poisson' },
   ],

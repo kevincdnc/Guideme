@@ -20,8 +20,8 @@ export default {
     credit: 'Rundvald, domaine public, Wikimedia Commons',
   },
   facts: [
-    { value: '1886', label: 'premier séjour de Paul Gauguin' },
-    { value: '14', label: 'moulins, selon le vieux dicton' },
+    { value: '1886', label: 'premier séjour de Paul Gauguin', short: 'Gauguin arrive' },
+    { value: '14', label: 'moulins, selon le vieux dicton', short: 'moulins' },
     { value: '1890', label: 'naissance de la galette de Pont-Aven' },
     { value: '40', label: 'hôtels, auberges et cafés en 1900' },
   ],

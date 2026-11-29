@@ -20,8 +20,8 @@ export default {
     credit: 'Erwan Corre, CC BY-SA 4.0, Wikimedia Commons',
   },
   facts: [
-    { value: '1031', label: "première mention de l'église Saint-Ronan" },
-    { value: '1505', label: 'Anne de Bretagne en fait une ville' },
+    { value: '1031', label: "première mention de l'église Saint-Ronan", short: '1re mention' },
+    { value: '1505', label: 'Anne de Bretagne en fait une ville', short: 'statut de ville' },
     { value: '12', label: 'stations de la Grande Troménie' },
     { value: '26+', label: 'films tournés depuis 1921' },
   ],

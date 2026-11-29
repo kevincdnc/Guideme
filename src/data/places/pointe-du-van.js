@@ -21,8 +21,8 @@ export default {
     credit: 'Carsten Steger, CC BY-SA 4.0, Wikimedia Commons',
   },
   facts: [
-    { value: 'XVIIe s.', label: 'construction de la chapelle Saint-They' },
-    { value: '1914', label: 'chapelle classée monument historique' },
+    { value: 'XVIIe s.', label: 'construction de la chapelle Saint-They', short: 'la chapelle' },
+    { value: '1914', label: 'chapelle classée monument historique', short: 'classement MH' },
     { value: '1924', label: 'le cargo Trane coule au large' },
     { value: '2013', label: 'la foudre abat trois clochetons' },
   ],

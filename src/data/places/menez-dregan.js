@@ -21,8 +21,8 @@ export default {
     credit: 'Moreau.henri, CC BY-SA 4.0, Wikimedia Commons',
   },
   facts: [
-    { value: '465 000 ans', label: 'âge de la couche la plus ancienne' },
-    { value: '1985', label: 'découverte du site' },
+    { value: '465 000 ans', label: 'âge de la couche la plus ancienne', short: 'âge des foyers' },
+    { value: '1985', label: 'découverte du site', short: 'découverte' },
     { value: '150 000', label: 'objets inventoriés' },
     { value: '5', label: 'sites au monde aux foyers aussi anciens' },
   ],

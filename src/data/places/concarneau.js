@@ -20,8 +20,8 @@ export default {
     credit: 'Julien1978, CC BY-SA 4.0, Wikimedia Commons',
   },
   facts: [
-    { value: '1451', label: 'début de la grande reconstruction des remparts' },
-    { value: '980 m', label: 'de remparts autour de l\'îlot' },
+    { value: '1451', label: 'début de la grande reconstruction des remparts', short: 'remparts rebâtis' },
+    { value: '980 m', label: 'de remparts autour de l\'îlot', short: 'de remparts' },
     { value: '1373', label: 'Du Guesclin chasse les Anglais' },
     { value: '1905', label: 'première fête des Filets Bleus' },
   ],

@@ -20,8 +20,8 @@ export default {
     credit: 'Moreau.henri, CC BY-SA 4.0, Wikimedia Commons',
   },
   facts: [
-    { value: '1853', label: 'naissance de la plus vieille conserverie du monde' },
-    { value: '300 millions', label: 'de sardines pêchées en 1860' },
+    { value: '1853', label: 'naissance de la plus vieille conserverie du monde', short: '1re conserverie' },
+    { value: '300 millions', label: 'de sardines pêchées en 1860', short: 'sardines en 1860' },
     { value: '1924', label: 'grève des Penn Sardin, 46 jours' },
     { value: '1921', label: 'premier maire communiste de France' },
   ],

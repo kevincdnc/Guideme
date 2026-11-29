@@ -28,8 +28,8 @@ export default {
     credit: 'Wikimedia Commons',
   },
   facts: [
-    { value: '72 m', label: 'hauteur de la proue de granit' },
-    { value: '7 nœuds', label: 'courant du raz en grande marée', info: 'Au flot ; environ 6 nœuds au jusant. Les marins attendent l\'étale pour passer.' },
+    { value: '72 m', label: 'hauteur de la proue de granit', short: 'de falaise' },
+    { value: '7 nœuds', label: 'courant du raz en grande marée', short: 'de courant', info: 'Au flot ; environ 6 nœuds au jusant. Les marins attendent l\'étale pour passer.' },
     { value: '2004', label: 'label Grand Site de France', info: 'Le site est classé depuis 1987.' },
     { value: '800 000', label: 'visiteurs par an', info: 'Selon la communauté de communes. Certaines années, la pointe a approché le million de visiteurs.' },
   ],

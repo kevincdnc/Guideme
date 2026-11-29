@@ -21,8 +21,8 @@ export default {
     credit: 'Carsten Steger, CC BY-SA 4.0, Wikimedia Commons',
   },
   facts: [
-    { value: '290 Ma', label: 'âge du fossé qui a creusé la baie' },
-    { value: '1794', label: 'premier récit, par Jacques Cambry' },
+    { value: '290 Ma', label: 'âge du fossé qui a creusé la baie', short: 'âge du fossé' },
+    { value: '1794', label: 'premier récit, par Jacques Cambry', short: 'premier récit' },
     { value: '70-80 m', label: 'hauteur des pointes qui l\'encadrent' },
     { value: '1968', label: 'roman « La Baie des Trépassés » de Catherine Arley' },
   ],

@@ -21,8 +21,8 @@ export default {
     credit: 'Carsten Steger, CC BY-SA 4.0, Wikimedia Commons',
   },
   facts: [
-    { value: '1940', label: '128 îliens rallient de Gaulle' },
-    { value: '1,5 m', label: 'altitude moyenne de l\'île' },
+    { value: '1940', label: '128 îliens rallient de Gaulle', short: 'ralliement à Londres' },
+    { value: '1,5 m', label: 'altitude moyenne de l\'île', short: "d'altitude moyenne" },
     { value: '0,56 km²', label: 'de terre, sans voiture' },
     { value: '1958', label: 'tournage de « La Mer et les Jours »' },
   ],
