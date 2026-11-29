@@ -21,7 +21,7 @@ export default {
   ],
   protections: [{ type: 'grand-site', detail: "depuis 2004" }, { type: 'site-classe', detail: "1987" }],
   teaser:
-    "Tu es au bout du bout : 72 mètres de granit face au raz de Sein, là où le courant file à sept nœuds. Ici, on a rasé des boutiques pour rendre la lande à la bruyère. Découvre pourquoi les marins y passent en retenant leur souffle.",
+    "Tu es au bout du bout : 72 mètres de granit face au raz de Sein, où le courant file à sept nœuds et où nichent guillemots et fulmars. Ici, on a même rasé des hôtels pour rendre la lande à la bruyère. Suis le sentier jusqu'à la proue.",
   hero: {
     src: `${C}/thumb/7/76/Pointe_du_Raz%2C_vue_de_la_baie_des_Tr%C3%A9pass%C3%A9s.jpg/1280px-Pointe_du_Raz%2C_vue_de_la_baie_des_Tr%C3%A9pass%C3%A9s.jpg`,
     alt: 'La pointe du Raz vue de la baie des Trépassés',
@@ -31,7 +31,7 @@ export default {
     { value: '72 m', label: 'hauteur de la proue de granit' },
     { value: '7 nœuds', label: 'courant du raz en grande marée', info: 'Au flot ; environ 6 nœuds au jusant. Les marins attendent l\'étale pour passer.' },
     { value: '2004', label: 'label Grand Site de France', info: 'Le site est classé depuis 1987.' },
-    { value: '1 million', label: 'de visiteurs par an' },
+    { value: '800 000', label: 'visiteurs par an', info: 'Selon la communauté de communes. Certaines années, la pointe a approché le million de visiteurs.' },
   ],
   records: [
     { medal: 'or', scope: 'Navigation', title: 'La route la plus courte entre l\'Atlantique et la Manche', text: 'Le raz de Sein, et aussi l\'une des plus dangereuses.' },
@@ -47,6 +47,28 @@ export default {
         "La pointe du Raz, Beg ar Raz en breton, est l'extrémité ouest du cap Sizun. Ce promontoire de granit, haut de soixante-douze mètres, domine le raz de Sein : un passage d'environ huit kilomètres qui la sépare de l'île de Sein. Le site est classé depuis 1987 et porte le label Grand Site de France depuis 2004.",
         "Le mot « raz » désigne un courant rapide. Il vient du vieux norrois rás, « la course », passé par le normand ; c'est le même mot qui a donné « raz-de-marée ». Ici, lors des grandes marées, le courant file jusqu'à sept nœuds au flot et six au jusant. Les marins attendent l'étale, ce court moment où il s'annule, pour franchir le passage.",
         "Face à la pointe, à moins d'un mille, le phare de la Vieille et la tourelle de la Plate balisent le raz ; plus au nord, le phare du Tévennec veille sur son rocher. Chacun a sa propre fiche. Sur le plateau, la statue de Notre-Dame des Naufragés, œuvre du sculpteur Cyprian Godebski, regarde la mer, à côté du sémaphore.",
+      ],
+    },
+    {
+      id: 'nature',
+      nav: 'Nature',
+      fold: true,
+      title: 'Falaises, landes et oiseaux de mer',
+      paragraphs: [
+        "Chaque printemps, guillemots de Troïl, mouettes tridactyles, fulmars boréaux et goélands argentés reviennent nicher sur les falaises du Cap Sizun : le littoral du Grand Site compte parmi les plus grands sites de nidification d'oiseaux marins de France. Toute l'année, on y croise aussi le faucon pèlerin, le grand corbeau et le crave à bec rouge, un petit corbeau noir au bec et aux pattes rouge vif.",
+        "Sur les rochers battus par les embruns poussent la criste marine et l'armérie maritime, aux pompons roses. Des plantes rares s'y sont adaptées, comme un statice nain, Limonium humile, ou la carotte à gomme, une sous-espèce littorale de la carotte sauvage.",
+        "La lande sèche atlantique, où se mêlent bruyères et ajoncs, pousse sur un sol mince, acide et drainant, fouetté par le vent et le sel. Pour la protéger, les gestionnaires luttent contre l'avancée de la fougère, les plantes invasives, le risque d'incendie et les sentiers sauvages. La pointe est l'emblème des quelque 130 espaces naturels du Département du Finistère, qui couvrent plus de 5 300 hectares.",
+      ],
+    },
+    {
+      id: 'label',
+      nav: 'Grand Site',
+      fold: true,
+      title: 'Comment la pointe est devenue Grand Site',
+      paragraphs: [
+        "Les premiers classements de sites du Cap Sizun remontent aux années 1910, et la pointe du Raz est classée en 1942 au titre de la loi de 1930 sur les sites. Mais c'est l'afflux de visiteurs, jusqu'à près d'un million certaines années, qui pousse l'État et les collectivités à agir : l'Opération Grand Site est décidée le 22 novembre 1989, sur près de 200 hectares entre la pointe du Raz, la baie des Trépassés et la pointe du Van.",
+        "Hôtels démolis, commerces et parkings repoussés à 800 mètres, lande replantée : à la fin des travaux, en 1996, le Syndicat mixte de la pointe du Raz, créé en 1991, prend la gestion du site. Le label Grand Site de France, créé en 2003, lui est attribué le 17 juin 2004, parmi les tout premiers en France.",
+        "Le périmètre s'élargit ensuite à toute la côte nord du Cap Sizun. Renouvelé le 31 juillet 2019, le label couvre près de 8 700 hectares sur cinq communes : Beuzec-Cap-Sizun, Cléden-Cap-Sizun, Goulien, Plogoff et Primelin. La candidature pour 2026-2033 propose de l'étendre aux dix communes de la communauté de communes, île de Sein comprise.",
       ],
     },
     {
@@ -78,10 +100,6 @@ export default {
           title: "« Au bout de 45 ans »",
           text: "Quand la pointe est réhabilitée, commerces et hôtels doivent partir. « Au bout de 45 ans, croyez-moi que j'éprouve beaucoup beaucoup de tristesse », confie Marie Le Coz à la télévision. L'opération coûte 40 millions de francs.",
         },
-        {
-          title: "Classée dès 1942",
-          text: "La pointe du Raz est classée en 1942 au titre de la loi de 1930 sur les sites. Aujourd'hui, le Grand Site de France couvre près de 8 700 hectares et reçoit plus de 800 000 visiteurs par an. La candidature pour 2026-2033 propose d'y intégrer l'île de Sein.",
-        },
         { title: "Une statue promise à un autre port", text: "Notre-Dame des Naufragés devait d'abord honorer les sauveteurs de Plounéour-Trez, dans les Côtes-d'Armor. Elle est finalement dressée à la pointe, à un endroit qui ne gêne pas la vue des guetteurs du sémaphore, et inaugurée le 3 juillet 1904 en remerciement des secours apportés pendant la crise de la sardine de 1903. Le groupe en marbre de Carrare, une Vierge à l'Enfant secourant un marin, mesure environ six mètres sur un socle de 4,50 mètres." },
         { title: "Le sémaphore était un phare", text: "Le sémaphore occupe l'ancien phare du Bec du Raz, allumé en 1839, dont le feu brillait à 80 mètres au-dessus de la mer. Éteint le 15 septembre 1887, quand la Vieille prend le relais, il est remis à la Marine en 1892 : son ancien sémaphore, bâti en 1861 plus à l'est, avait la vue bouchée par les rochers sur 16 degrés." },
         { title: "Une veille jour et nuit", text: "En 2023, le sémaphore reçoit une nouvelle chambre de veille aux larges baies vitrées. Avec Saint-Mathieu et Penmarc'h, il fait partie des 36 sémaphores français de première catégorie, qui surveillent en permanence, à vue et à la radio, la chaussée de Sein et les baies de Douarnenez et d'Audierne." },
@@ -91,11 +109,14 @@ export default {
   timeline: [
     { year: '1839', text: 'Allumage du phare du Bec du Raz, sur la pointe (aujourd\'hui le sémaphore).' },
     { year: '1887', text: 'Les feux de la pointe s\'éteignent à l\'allumage du phare de la Vieille.' },
+    { year: '1942', text: 'Premier classement de la pointe au titre de la loi de 1930 sur les sites.' },
     { year: '1962', text: 'Construction de la cité commerciale contre le sémaphore.' },
     { year: '1978', text: 'Début de la mobilisation contre le projet de centrale nucléaire de Plogoff.' },
     { year: '1987', text: 'La pointe du Raz devient site classé.' },
+    { year: '1989', text: 'Lancement de l\'Opération Grand Site, le 22 novembre.' },
     { year: '1997', text: 'Fin des démolitions : la lande reprend ses droits.' },
-    { year: '2004', text: 'Label Grand Site de France.' },
+    { year: '2004', text: 'Label Grand Site de France, le 17 juin.' },
+    { year: '2019', text: 'Label renouvelé sur près de 8 700 hectares et cinq communes.' },
   ],
   archives: [
     {
@@ -218,6 +239,16 @@ export default {
       text: 'Autocars BreizhGo : ligne 53B le samedi, transport à la demande les autres jours.',
     },
     {
+      icon: 'users',
+      title: 'Visites guidées',
+      text: "« Au Raz de la Pointe » (1 h, départ du sémaphore, d'avril à octobre à 14 h et 16 h) ; visite au coucher du soleil (2 h 30) et randonnée découverte de 9 km depuis Lescoff. Réservation à la Maison de site (02 98 70 67 18) ou à l'office de tourisme.",
+    },
+    {
+      icon: 'bus',
+      title: 'Navette',
+      text: 'Une navette électrique relie la Maison de site à la pointe : 1 € le trajet, gratuite pour les moins de 10 ans et les personnes à mobilité réduite.',
+    },
+    {
       icon: 'hike',
       title: 'À pied',
       text: 'Le GR34, le sentier des douaniers, passe par la pointe et longe la côte vers la baie des Trépassés et la pointe du Van.',
@@ -234,6 +265,10 @@ export default {
     { label: 'Wikipédia : Baie des Trépassés', url: 'https://fr.wikipedia.org/wiki/Baie_des_Tr%C3%A9pass%C3%A9s' },
     { label: 'Wikipédia : Projet de centrale nucléaire de Plogoff', url: 'https://fr.wikipedia.org/wiki/Projet_de_centrale_nucl%C3%A9aire_de_Plogoff' },
     { label: "Communauté de communes Cap Sizun-Pointe du Raz : histoire du label Grand Site", url: "https://www.cap-sizun.bzh/grand-site-de-france/" },
+    { label: "Finistère Tourisme : la pointe du Raz, un trésor de biodiversité", url: "https://www.toutcommenceenfinistere.com/en/pointe-du-raz/a-biodiversity-treasure-trove/" },
+    { label: "Finistère Tourisme : le label Grand Site de France", url: "https://www.toutcommenceenfinistere.com/en/pointe-du-raz/the-grand-site-de-france/" },
+    { label: "Département du Finistère : dépliant Pointe du Raz 2026 (visites, navette)", url: "https://www.toutcommenceenfinistere.com/wp-content/uploads/2026/03/2026-05-21-TCF_FlyerPointeDuRaz-pour-web_FRGB.pdf" },
+    { label: "Dossier de candidature au label Grand Site de France (2012)", url: "https://bretagne-environnement.fr/sites/default/files/imports/Dossier_label-POINTE_DU_RAZ_2012.pdf" },
     { label: "INA, L'Ouest en mémoire : la pointe du Raz", url: "https://fresques.ina.fr/ouest-en-memoire/fiche-media/Region00308/la-pointe-du-raz.html" },
     { label: "Inventaire du patrimoine (POP) : monument Notre-Dame-des-Naufragés", url: "https://pop.culture.gouv.fr/notice/merimee/IA00006276" },
     { label: "Inventaire du patrimoine (POP) : phare puis sémaphore de la pointe du Raz", url: "https://pop.culture.gouv.fr/notice/merimee/IA00006277" },

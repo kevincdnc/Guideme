@@ -14,7 +14,7 @@ export default {
   labels: ['Paléolithique inférieur', 'Dolmens classés'],
   protections: [{ type: 'mh-classe', detail: "nécropole du Souc'h · 1979" }],
   teaser:
-    "Assieds-toi au bord de cette grotte effondrée : il y a près d'un demi-million d'années, des humains y entretenaient déjà un feu. L'une des plus anciennes traces de feu maîtrisé au monde t'attend ici.",
+    "Assieds-toi au bord de cette grotte effondrée : il y a près d'un demi-million d'années, des humains y entretenaient déjà un feu, sur une tache de cendres grande comme un barbecue. Approche, l'une des plus vieilles flammes du monde t'attend.",
   hero: {
     src: `${C}/thumb/0/04/463_Menez_Dregan.jpg/1280px-463_Menez_Dregan.jpg`,
     alt: 'Fouilles en cours dans la grotte effondrée de Menez Dregan, en 2015',
@@ -66,6 +66,7 @@ export default {
       nav: 'Insolite',
       title: 'Anecdotes insolites',
       anecdotes: [
+        { title: 'Un « barbecue » de 465 000 ans', text: "Le plus vieux foyer de Menez Dregan est une tache brûlée d'environ 60 centimètres de diamètre : une couche noircie de charbons et de cendres, posée sur des sédiments rougis par la chaleur. « Comme après un barbecue en plein air », résume l'archéologue Ramiro March, qui étudie les premiers feux de l'humanité au laboratoire rennais CReAAH." },
         {
           title: 'De l\'ADN dans des os de 400 000 ans',
           text: "En Bretagne, les sols acides dissolvent presque toujours les os. Ici, des conditions chimiques exceptionnelles en ont conservé quelques-uns. Trop abîmés pour être identifiés à l'œil, ils ont parlé grâce à l'ADN : on y a reconnu des animaux de la famille des chevaux et des rhinocéros, et d'autres de celle des cerfs et des bovins.",
@@ -163,6 +164,7 @@ export default {
     { icon: 'warn', title: 'Respect du site', text: 'Site archéologique fragile : restez sur les cheminements prévus.' },
   ],
   sources: [
+    { label: 'Sciences Ouest (Espace des sciences) : la quête de nos premiers feux, 2021', url: 'https://www.espace-sciences.org/sciences-ouest/385/actualite/la-quete-de-nos-premiers-feux' },
     { label: 'Wikipédia : Menez Dregan', url: 'https://fr.wikipedia.org/wiki/Menez_Dregan' },
     { label: 'Wikipédia : Plouhinec (Finistère)', url: 'https://fr.wikipedia.org/wiki/Plouhinec_(Finist%C3%A8re)' },
     { label: "Bécédia (Jean-Laurent Monnier, 2016) : Menez-Dregan à Plouhinec", url: "https://bcd.bzh/becedia/fr/menez-dregan-a-plouhinec-finistere" },

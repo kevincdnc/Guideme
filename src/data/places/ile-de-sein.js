@@ -14,7 +14,7 @@ export default {
   labels: ['Île sans voiture', 'Croix de la Libération'],
   protections: [{ type: 'mh-classe', detail: "menhirs les Causeurs" }, { type: 'liberation' }],
   teaser:
-    "Deux kilomètres de terre posés à 1,5 mètre au-dessus des vagues, sans une seule voiture. En juin 1940, ses hommes ont rejoint de Gaulle parmi les premiers. Prends le bateau, on te raconte tout.",
+    "Deux kilomètres de terre posés à 1,5 mètre au-dessus des vagues, sans une seule voiture. En juin 1940, ses hommes ont rejoint de Gaulle parmi les premiers, et sous la mer dorment des murs vieux de 7 000 ans. Monte à bord, on te raconte tout.",
   hero: {
     src: `${C}/thumb/9/9d/Aerial_image_of_%C3%8Ele-de-Sein_%28view_from_the_southeast%29.jpg/1280px-Aerial_image_of_%C3%8Ele-de-Sein_%28view_from_the_southeast%29.jpg`,
     alt: 'L\'île de Sein vue du ciel, étroite et plate au milieu des récifs',
@@ -85,7 +85,7 @@ export default {
         },
         {
           title: 'Un mur de 7 000 ans sous la mer',
-          text: "Au large de l'île, par neuf mètres de fond, des archéologues ont étudié entre 2022 et 2024 onze structures de granit construites quand la mer était plus basse, entre 5800 et 5300 avant notre ère. La plus grande est un mur de 120 mètres ; certaines semblent être des barrages à poissons.",
+          text: "Au large de l'île, par neuf mètres de fond, des archéologues ont étudié entre 2022 et 2024 onze structures de granit construites quand la mer était plus basse, entre 5800 et 5300 avant notre ère. La plus grande est un mur de 120 mètres ; certaines semblent être des barrages à poissons. C'est un géologue originaire de l'île, Yves Fouquet, ancien de l'Ifremer, qui les avait repérées dès 2017 sur des relevés lidar du fond marin, avant de faire vérifier ses intuitions par des plongeurs. L'étude, publiée en 2025, en fait l'une des plus anciennes constructions de pierre connues en Bretagne.",
         },
         {
           title: 'Les Causeurs',
@@ -165,6 +165,8 @@ export default {
     { icon: 'warn', title: 'Météo', text: 'Les traversées dépendent de la mer : vérifiez les horaires et les conditions avant de partir.' },
   ],
   sources: [
+    { label: 'Figaro Nautisme : un mur géant vieux de 7 000 ans découvert au large de l\'île de Sein (déc. 2025)', url: 'https://figaronautisme.meteoconsult.fr/actus-nautisme-flash/2025-12-12/83923-un-mur-geant-vieux-de-7-000-ans-decouvert-au-large-de-l-ile-de-sein' },
+    { label: 'Futura Sciences : la découverte sous-marine de l\'île de Sein et le Néolithique', url: 'https://www.futura-sciences.com/sciences/actualites/archeologie-large-bretagne-cette-decouverte-sous-marine-pourrait-bouleverser-ce-on-sait-societes-neolithique-k2m6-135227/' },
     { label: 'Wikipédia : Île de Sein', url: 'https://fr.wikipedia.org/wiki/%C3%8Ele_de_Sein' },
     { label: 'Cinémathèque de Bretagne : La Mer et les Jours (Vimeo)', url: 'https://vimeo.com/187300715' },
     { label: "Bécédia (Erwan Le Gall, 2020) : Quand l'île de Sein était le quart de la France", url: "https://bcd.bzh/becedia/fr/quand-l-ile-de-sein-etait-le-quart-de-la-france" },

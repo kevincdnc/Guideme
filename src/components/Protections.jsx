@@ -106,3 +106,4 @@ export function protectionBadgesHtml(place) {
     return svg ? `<span class="gm-pop-badge" title="${escAttr(tipOf(x))}" aria-label="${escAttr(tipOf(x))}">${svg}</span>` : '';
   }).join('');
 }
+export { TYPES as PROT_TYPES };

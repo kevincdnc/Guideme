@@ -14,7 +14,7 @@ export default {
   labels: ['GR34', 'Conservatoire du littoral'],
   protections: [{ type: 'conservatoire' }, { type: 'pci', detail: "légende" }],
   teaser:
-    "Un phare-maison de poche, un moulin à eau qui tourne encore et un bateau de pierre de vingt tonnes échoué sur la lande. Petite pointe, grandes histoires : suis le sentier.",
+    "Un phare-maison de poche, un moulin à eau qui tourne encore et un bateau de pierre de vingt tonnes échoué sur la lande. Un peu plus loin, les falaises de Goulien fourmillent d'oiseaux de mer. Suis le sentier.",
   hero: {
     src: `${C}/thumb/6/61/262_Pointe_du_Millier.jpg/1280px-262_Pointe_du_Millier.jpg`,
     alt: 'La pointe du Millier et sa maison-phare au-dessus de la baie de Douarnenez',
@@ -53,6 +53,17 @@ export default {
       paragraphs: [
         "Dans le vallon voisin, le moulin à eau de Kériolet date de 1868. Il tournait d'abord avec une petite roue horizontale, dite « pirouette ». En 1878, le meunier la remplace par une grande roue à augets de huit mètres de diamètre, alimentée par une chute d'environ cinq mètres.",
         "Le moulin a moulu jusqu'en 1958. Racheté par le Conservatoire du littoral et restauré en 2008, il est ouvert au public : au rez-de-chaussée, la trémie et les engrenages ; à l'étage, les tamis qui séparent la farine blanche du son. Et l'on peut encore y acheter de la farine.",
+      ],
+    },
+    {
+      id: 'reserve',
+      nav: 'Réserve',
+      fold: true,
+      title: 'Plus à l\'ouest, la réserve des oiseaux de Goulien',
+      paragraphs: [
+        "En suivant le GR34 vers l'ouest, la côte nord du Cap Sizun mène à Goulien et à la réserve du Cap Sizun. Créée en 1959 et gérée par l'association Bretagne Vivante, c'est l'une des plus anciennes réserves d'oiseaux de France, ouverte au public depuis l'origine.",
+        "Au printemps, guillemots de Troïl, fulmars boréaux, cormorans huppés et goélands bruns nichent dans les falaises de granit, aux côtés du faucon pèlerin et du crave à bec rouge. Pour garder la lande ouverte, l'association la fait pâturer par des moutons et la fauche à l'ancienne.",
+        "L'accès est libre et gratuit toute l'année. En juillet et août, des bénévoles accueillent les visiteurs au kiosque du parking les dimanches et jours fériés, et l'application gratuite Ecobalade propose deux circuits de découverte.",
       ],
     },
     {
@@ -147,6 +158,7 @@ export default {
     { icon: 'warn', title: 'Sécurité', text: 'Falaises de 70 m : restez sur le sentier, surtout par vent fort.' },
   ],
   sources: [
+    { label: 'Office de tourisme Cap Sizun : la réserve du Cap Sizun à Goulien', url: 'https://www.capsizuntourisme.fr/en/cap-sizun-pointe-du-raz/our-top-spots/cap-sizun-nature-reserve' },
     { label: 'Wikipédia : Pointe du Millier', url: 'https://fr.wikipedia.org/wiki/Pointe_du_Millier' },
     { label: 'Wikipédia : Beuzec-Cap-Sizun', url: 'https://fr.wikipedia.org/wiki/Beuzec-Cap-Sizun' },
     { label: "Conservatoire du littoral : pointe du Millier", url: "https://www.conservatoire-du-littoral.fr/siteLittoral/132/28-pointe-du-millier-29_finistere.htm" },

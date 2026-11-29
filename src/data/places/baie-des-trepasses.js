@@ -90,7 +90,14 @@ export default {
       ],
     },
   ],
-  timeline: [],
+  timeline: [
+    { year: '−290 Ma', text: 'Un fossé tectonique se creuse entre les futures pointes du Raz et du Van.' },
+    { year: '1794', text: 'Jacques Cambry décrit la « baye des Trépassés » dans son Voyage dans le Finistère.' },
+    { year: '1896', text: 'Anatole Le Braz évoque l\'« infinie solitude » de la baie des Âmes.' },
+    { year: '1968', text: 'Catherine Arley publie son roman La Baie des Trépassés.' },
+    { year: '1989', text: 'La baie entre dans l\'Opération Grand Site, avec les pointes du Raz et du Van.' },
+    { year: '2004', text: 'Label Grand Site de France, le 17 juin.' },
+  ],
   archives: [
     {
       year: '1899',
@@ -127,6 +134,7 @@ export default {
     { icon: 'warn', title: 'Baignade', text: 'Plage exposée à la houle d\'ouest et aux courants : renseignez-vous sur place avant de vous baigner.' },
   ],
   sources: [
+    { label: 'Communauté de communes Cap Sizun-Pointe du Raz : histoire du label Grand Site', url: 'https://www.cap-sizun.bzh/grand-site-de-france/' },
     { label: 'Wikipédia : Baie des Trépassés', url: 'https://fr.wikipedia.org/wiki/Baie_des_Tr%C3%A9pass%C3%A9s' },
     { label: "Cap Sizun Tourisme : le tour de la pointe du Van (PR 13)", url: "https://www.capsizuntourisme.fr/cap-sizun-pointe-du-raz/activites-nature/terre-de-randos/liste-des-boucles-prr/le-tour-de-la-pointe-du-van-pr-13-2144546" },
     { label: "Communauté de communes Cap Sizun-Pointe du Raz : histoire du label Grand Site", url: "https://www.cap-sizun.bzh/grand-site-de-france/" },

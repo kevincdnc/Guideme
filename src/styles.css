@@ -3113,3 +3113,94 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .aside-stack { display: flex; flex-direction: column; gap: 14px; }
 .aside-stack .v2-id { margin-bottom: 0; }
 @media (min-width: 900px) { .guide--modal .guide-aside > .aside-stack, .guide--page .guide-aside > .aside-stack { position: sticky; top: 112px; } .guide-aside .aside-stack > .aside-map { position: static !important; } }
+
+/* ==========================================================================
+   Gabarit de fiche (nov. 2026) : Hors norme, Lire la suite, blocs repliés,
+   À voir autour, carte d'identité en lignes avec carte carrée
+   ========================================================================== */
+@media (min-width: 900px) { .guide--modal .records-main { display: block; } }
+@media (max-width: 899px) { .guide-head .records-main { padding: 0; } }
+.records-main { margin-top: 22px; }
+.hn-kicker { display: inline-flex; align-items: center; gap: 6px; font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: #b45309; }
+.records-main .records { margin-top: 8px; }
+
+/* Chiffres clés : sous le texte de L'essentiel */
+.section .keyfigs { margin-top: 22px; }
+@media (min-width: 900px) { .guide--modal .section .keyfigs { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 24px; } }
+
+/* Lire la suite */
+.more-btn { display: inline-flex; align-items: center; gap: 6px; margin-top: 2px; padding: 8px 12px; border-radius: var(--r-md); border: 1px solid var(--line-2); background: var(--surface); font-size: 14px; font-weight: 600; color: var(--ink); cursor: pointer; }
+.more-btn:hover { background: var(--surface-2); }
+
+/* Blocs repliés */
+.folds .fold { border-top: 1px solid var(--line-2); }
+.folds .fold:last-child { border-bottom: 1px solid var(--line-2); }
+.fold > summary { list-style: none; display: flex; align-items: center; gap: 10px; padding: 16px 2px; cursor: pointer; font-family: var(--font-title); font-size: 17px; font-weight: 600; color: var(--ink); }
+.fold > summary::-webkit-details-marker { display: none; }
+.fold > summary:hover .fold-title { text-decoration: underline; text-underline-offset: 3px; }
+.fold-ico { flex: 0 0 30px; height: 30px; border-radius: 8px; display: grid; place-items: center; background: var(--surface-2); color: var(--ink-2); }
+.fold-title { flex: 1; min-width: 0; }
+.fold-count { font-style: normal; font-family: var(--font); font-size: 12px; font-weight: 700; color: var(--ink-3); background: var(--surface-2); border-radius: 6px; padding: 2px 7px; }
+.fold-arrow { color: var(--ink-3); transform: rotate(90deg); transition: transform .2s; display: inline-flex; }
+.fold[open] > summary .fold-arrow { transform: rotate(-90deg); }
+.fold-body { padding: 0 2px 20px; }
+.fold-body > .para:first-child { margin-top: 0; }
+.fold .sec-figure { margin-top: 0; }
+.folds .section-head { margin-bottom: 4px; }
+.fold.sources { color: var(--ink-3); }
+.fold.sources > summary h2 { display: none; }
+
+/* Liens vers les autres fiches */
+.place-link { color: inherit; text-decoration: underline; text-decoration-color: rgba(10, 108, 255, .45); text-decoration-thickness: 1.5px; text-underline-offset: 3px; font-weight: 500; }
+.place-link:hover { color: var(--primary-ink); text-decoration-color: currentColor; }
+
+/* À voir autour */
+.nearby-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+@media (min-width: 900px) { .nearby-list { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.nearby-list a { display: flex; flex-direction: column; gap: 8px; color: inherit; text-decoration: none; }
+.nearby-img { display: block; aspect-ratio: 4 / 3; border-radius: 8px; overflow: hidden; background: var(--surface-2); }
+.nearby-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .3s; }
+.nearby-list a:hover img { transform: scale(1.04); }
+.nearby-txt { display: flex; flex-direction: column; gap: 2px; }
+.nearby-txt b { font-size: 14px; line-height: 1.25; }
+.nearby-txt small { font-size: 12px; color: var(--ink-3); }
+
+/* Y aller : sur mobile, carte + itinéraire ici (sur desktop, ils sont dans la carte d'identité) */
+@media (min-width: 900px) { .guide--modal .pratique-mobile, .guide--page .pratique-mobile { display: none; } }
+.pratique-mobile { margin-bottom: 14px; }
+
+/* Carte d'identité : lignes libellé / valeur, labels, carte carrée, adresse, itinéraire */
+.idc { display: flex; flex-direction: column; gap: 14px; }
+.idc-kicker, .idc-sub { font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+.idc-rows { margin: 0; display: grid; }
+.idc-rows > div { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 9px 0; border-top: 1px solid var(--line); font-size: 14px; }
+.idc-rows > div:first-child { border-top: 0; padding-top: 2px; }
+.idc-rows dt { color: var(--ink-3); }
+.idc-rows dd { margin: 0; display: inline-flex; align-items: center; gap: 7px; font-weight: 600; color: var(--ink); text-align: right; }
+.idc-flag { display: inline-flex; width: 24px; height: 16px; border-radius: 3px; overflow: hidden; box-shadow: 0 0 0 1px var(--line-2); }
+.idc-flag img { width: 100%; height: 100%; object-fit: cover; }
+.idc-labels { display: flex; flex-direction: column; gap: 8px; padding-top: 12px; border-top: 1px solid var(--line); }
+.idc .prot-badges { margin: 0; }
+.idc-map .minimap, .idc-map .minimap--overview { height: auto; aspect-ratio: 1 / 1; }
+.idc .place-address { margin: 0; }
+.idc .go-btn { margin-top: 0; }
+@media (min-width: 900px) {
+  .guide .section .keyfigs--n4 { grid-template-columns: repeat(4, minmax(0, 1fr)) !important; }
+  .guide .section .keyfigs--n3 { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
+}
+@media (max-width: 899px) { .guide .section .keyfigs--n4, .guide .section .keyfigs--n3 { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; } }
+
+/* Couverture : paysage · portrait au centre · paysage, recadrés (object-fit: cover).
+   Sur grand écran, les trois remplissent exactement la largeur ; les autres photos défilent ensuite. */
+.hero-strip-item.hero-cover { min-width: 0; }
+.hero-strip-item.hero-cover img { width: 100%; height: 100%; object-fit: cover; }
+@media (min-width: 900px) {
+  .hero-strip-track:has(.hero-cover--portrait) { height: auto; aspect-ratio: 3.05 / 1; max-height: 440px; }
+  .hero-cover--land { width: calc((100% - 8px) * 0.385); }
+  .hero-cover--portrait { width: calc((100% - 8px) * 0.23); }
+}
+@media (max-width: 899px) {
+  .hero-cover--land { width: 450px; max-width: 86vw; }
+  .hero-cover--portrait { width: 210px; }
+}
+@media (max-width: 899px) { .pratique-mobile .idc { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-lg); padding: 16px; } }

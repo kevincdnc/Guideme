@@ -5,8 +5,8 @@ import Lightbox from './Lightbox.jsx';
 import SafeImg from './SafeImg.jsx';
 import Brand from './Brand.jsx';
 import Hermine from './Hermine.jsx';
-import { TerritoryBadge } from './Territory.jsx';
-import { ProtectionChips, ProtectionBadges } from './Protections.jsx';
+import { TerritoryFlag } from './Territory.jsx';
+import { ProtectionBadges, protectionsOf, PROT_TYPES } from './Protections.jsx';
 import TypeIcon from './TypeIcon.jsx';
 import { ADDRESSES } from '../data/addresses.js';
 
@@ -15,7 +15,9 @@ import { useSpeech } from '../hooks/useSpeech.js';
 import { useVisited, useFavorites } from '../hooks/useVisited.js';
 import maplibregl from 'maplibre-gl';
 import MAP_STYLE from '../data/mapFonts.js';
-import { FINISTERE_BOUNDS, TAGS } from '../data/places.js';
+import { FINISTERE_BOUNDS, TAGS, regionOf } from '../data/places.js';
+import { useLinkify, go } from './links.jsx';
+import { nearbyPlaces } from '../data/links.js';
 import FINISTERE_MASK from '../data/finistere.json';
 
 // Texte lu à voix haute : titre, puis chaque paragraphe et chaque anecdote.
@@ -204,7 +206,6 @@ function MiniMap({ place, overview }) {
   );
 }
 
-// Carte, itinéraire, puis infos pratiques repliées
 // Logos des applis d'itinéraire (Google Maps et Plans : Wikimedia Commons ; Waze : Simple Icons),
 // tous ramenés à un carré de 22 px
 function RouteLogo({ id }) {
@@ -257,7 +258,7 @@ function Address({ place }) {
   );
 }
 
-function FunFact({ fact, className = '' }) {
+function FunFact({ fact, className = '', linkify = (t) => t }) {
   if (!fact) return null;
   return (
     <aside className={`funfact ${className}`}>
@@ -265,51 +266,9 @@ function FunFact({ fact, className = '' }) {
       <div>
         <span className="funfact-kicker">Le saviez-vous ?</span>
         <strong>{fact.title}</strong>
-        <p>{fact.text}</p>
+        <p>{linkify(fact.text)}</p>
       </div>
     </aside>
-  );
-}
-
-function Practical({ place, overview }) {
-  const [open, setOpen] = useState(false);
-  useEffect(() => {
-    if (!open) return undefined;
-    const k = (e) => { if (e.key === 'Escape') { e.stopPropagation(); setOpen(false); } };
-    window.addEventListener('keydown', k, true);
-    return () => window.removeEventListener('keydown', k, true);
-  }, [open]);
-  return (
-    <div className="practical-box">
-      <MiniMap place={place} overview={overview} />
-      <button className="go-btn" onClick={() => setOpen(true)}><Icon name="route" size={18} /> Itinéraire</button>
-      <Address place={place} />
-      {open && createPortal(
-        <div className="go-modal" role="dialog" aria-modal="true" aria-label="Itinéraire">
-          <div className="go-modal-bg" onClick={() => setOpen(false)} />
-          <div className="go-modal-box">
-            <button className="go-modal-x" onClick={() => setOpen(false)} aria-label="Fermer"><Icon name="close" size={18} /></button>
-            <h3>Aller à {place.shortTitle}</h3>
-            <p className="go-modal-sub">Avec quelle application ?</p>
-            <div className="go-apps">
-              {routeLinks(place).map((r) => (
-                <a key={r.id} className="go-app" href={r.url} target="_blank" rel="noreferrer" onClick={() => setOpen(false)}>
-                  <RouteLogo id={r.id} /><span>{r.label}</span><Icon name="external" size={13} />
-                </a>
-              ))}
-            </div>
-            {place.practical?.length > 0 && (
-              <ul className="practical practical--compact">
-                {place.practical.map((p) => (
-                  <li key={p.title} className={p.icon === 'warn' ? 'is-warn' : ''}><Icon name={p.icon} size={15} /><span><b>{p.title}.</b> {p.text}</span></li>
-                ))}
-              </ul>
-            )}
-          </div>
-        </div>,
-        document.body,
-      )}
-    </div>
   );
 }
 
@@ -408,7 +367,7 @@ function dupOfFun(place, a) {
 }
 
 // Anecdotes en cartes qui défilent (mobile d'abord : balayage, flèches sur desktop)
-function AnecdoteSlider({ section, place, currentId, onListen }) {
+function AnecdoteSlider({ section, place, currentId, onListen, linkify = (t) => t }) {
   const track = useRef(null);
   const list = section.anecdotes.filter((a) => !dupOfFun(place, a));
   const go = (d) => {
@@ -433,7 +392,7 @@ function AnecdoteSlider({ section, place, currentId, onListen }) {
           <li key={a.title} data-block={`${section.id}-${i}`} className={`anec-card ${currentId === `${section.id}-${i}` ? 'is-reading' : ''}`}>
             <span className="anec-num">{String(i + 1).padStart(2, '0')}<small> / {String(list.length).padStart(2, '0')}</small></span>
             <h3>{a.title}</h3>
-            <p>{a.text}</p>
+            <p>{linkify(a.text)}</p>
           </li>
         ))}
       </ol>
@@ -462,231 +421,122 @@ function Records({ place, goTo, compact }) {
 
 
 // ======================================================================
-// Fiche v2 (en test, ?v2 dans l'adresse) : Histoire · Pépites · Images · Y aller
-// + carte d'identité du lieu dans la colonne de droite.
+// Gabarit commun à toutes les fiches (ordre éditorial) :
+// boutons · titre · accroche · « Hors norme » (records) · L'essentiel + chiffres clés ·
+// repères + anecdotes · récit · pour aller plus loin (replié) · le saviez-vous ·
+// ressources (repliées) · infos pratiques · sources.
+// Types de contenu d'une fiche (src/data/places/*.js) :
+//   teaser, records[], facts[], sections[] (paragraphs | anecdotes ; fold: true = replié),
+//   timeline[], funFact, archives[], photos[], videos[], film, practical[], sources[].
 // ======================================================================
-const PEPITE_TAGS = [
-  ['legende', 'Légende', /l[ée]gende|saint |sainte |korrigan|ankou|sorci|f[ée]e|diable|dahut|ys\b|esprit|hant|âme|ame |oracle|pr[êe]tresse|sir[èe]ne/i],
-  ['nature', 'Nature', /phoque|dauphin|oiseau|fou de bassan|cormoran|fleur|foug[èe]re|lande|bruy[èe]re|esp[èe]ce|faune|flore|g[ée]olog|granit|marée|vague/i],
-  ['histoire', 'Histoire', /\b1[0-9]{3}\b|\b20[0-2][0-9]\b|guerre|allemand|r[ée]sistan|gaulle|naufrag|gardien|roi /i],
-];
-function pepiteTag(a) {
-  const t = `${a.title} ${a.text}`;
-  const hit = PEPITE_TAGS.find(([, , re]) => re.test(t));
-  return hit ? { id: hit[0], label: hit[1] } : { id: 'insolite', label: 'Insolite' };
-}
-function pepitesOf(place) {
-  const list = [];
-  place.sections.forEach((s) => (s.anecdotes || []).forEach((a) => { if (!dupOfFun(place, a)) list.push({ ...a, tag: pepiteTag(a) }); }));
-  return list;
+
+// Carte d'identité : une ligne par info (libellé à gauche, valeur à droite), labels, puis carte carrée,
+// adresse et itinéraire dans le même bloc
+function IdentityCard({ place, onRoute }) {
+  const region = regionOf(place.id);
+  const type = TAGS.find((t) => t.id === (place.tags || [])[0]);
+  const prots = protectionsOf(place).filter((x) => PROT_TYPES[x.type]);
+  return (
+    <div className="aside-card idc">
+      <span className="idc-kicker">Carte d'identité</span>
+      <dl className="idc-rows">
+        {region && (
+          <div><dt>Lieu</dt><dd><span className="idc-flag"><TerritoryFlag region={region} /></span>{region.label}</dd></div>
+        )}
+        <div><dt>Commune</dt><dd>{place.commune.split(' · ')[0]}</dd></div>
+        {type && <div><dt>Type</dt><dd><TypeIcon name={type.type} size={16} />{type.label}</dd></div>}
+      </dl>
+      {prots.length > 0 && (
+        <div className="idc-labels">
+          <span className="idc-sub">Labels et protections</span>
+          <ProtectionBadges place={place} />
+        </div>
+      )}
+      <div className="idc-map"><MiniMap place={place} overview /></div>
+      <Address place={place} />
+      <button className="go-btn" onClick={onRoute}><Icon name="route" size={18} /> Itinéraire</button>
+    </div>
+  );
 }
 
-// Les records : en haut de fiche, colorés, 3 au maximum
-const MEDAL_TONES = { or: 'gold', argent: 'silver', bronze: 'bronze' };
-function TopRecords({ place, layout }) {
-  const list = (place.records || []).slice(0, 3);
+// Fenêtre « Itinéraire » : applis + infos pratiques
+function RouteModal({ place, onClose }) {
+  useEffect(() => {
+    const k = (e) => { if (e.key === 'Escape') { e.stopPropagation(); onClose(); } };
+    window.addEventListener('keydown', k, true);
+    return () => window.removeEventListener('keydown', k, true);
+  }, [onClose]);
+  return createPortal(
+    <div className="go-modal" role="dialog" aria-modal="true" aria-label="Itinéraire">
+      <div className="go-modal-bg" onClick={onClose} />
+      <div className="go-modal-box">
+        <button className="go-modal-x" onClick={onClose} aria-label="Fermer"><Icon name="close" size={18} /></button>
+        <h3>Aller à {place.shortTitle}</h3>
+        <p className="go-modal-sub">Avec quelle application ?</p>
+        <div className="go-apps">
+          {routeLinks(place).map((r) => (
+            <a key={r.id} className="go-app" href={r.url} target="_blank" rel="noreferrer" onClick={onClose}>
+              <RouteLogo id={r.id} /><span>{r.label}</span><Icon name="external" size={13} />
+            </a>
+          ))}
+        </div>
+      </div>
+    </div>,
+    document.body,
+  );
+}
+
+// Paragraphes d'une partie du récit : les deux premiers visibles, la suite derrière « Lire la suite »
+function Paras({ s, currentId, linkify }) {
+  const [open, setOpen] = useState(false);
+  const N = 2;
+  const hidden = s.paragraphs.length - N;
+  const reading = s.paragraphs.findIndex((_, i) => currentId === `${s.id}-${i}`);
+  const show = open || hidden <= 1 || reading >= N;
+  const list = show ? s.paragraphs : s.paragraphs.slice(0, N);
+  return (
+    <>
+      {list.map((p, i) => (
+        <p key={i} data-block={`${s.id}-${i}`} className={`para ${currentId === `${s.id}-${i}` ? 'is-reading' : ''}`}>{linkify(p)}</p>
+      ))}
+      {!show && <button className="more-btn" onClick={() => setOpen(true)}>Lire la suite <Icon name="chevron" size={14} style={{ transform: 'rotate(90deg)' }} /></button>}
+    </>
+  );
+}
+
+// À voir autour : les fiches les plus proches (maillage interne)
+function Nearby({ place }) {
+  const list = useMemo(() => nearbyPlaces(place, 4), [place]);
   if (!list.length) return null;
   return (
-    <ul className={`v2-records v2-records--${layout} v2-records--n${list.length}`} aria-label="Records">
-      {list.map((r) => (
-        <li key={r.title} className={`v2-record v2-record--${MEDAL_TONES[r.medal] || 'gold'}`}>
-          <span className="v2-record-ico"><Icon name="trophySolid" size={layout === 'b' ? 18 : 22} /></span>
-          <span className="v2-record-body">
-            <small>{r.scope}</small>
-            <b>{r.title}</b>
-            {layout === 'a' && (r.text || r.more) && <em>{r.text || r.more}</em>}
-          </span>
-        </li>
-      ))}
-    </ul>
-  );
-}
-
-// Frise des dates : jolie, horizontale (a) ou en escalier vertical (b)
-function Timeline({ items, layout }) {
-  if (!items?.length) return null;
-  return (
-    <section id="sec-reperes" className={`section v2-tl v2-tl--${layout}`}>
-      <div className="section-head"><h2>En dates</h2></div>
-      <ol>
-        {items.map((t, i) => (
-          <li key={t.year + t.text} style={{ '--i': i }}>
-            <span className="v2-tl-dot" aria-hidden="true" />
-            <b>{t.year}</b>
-            <span>{t.text}</span>
+    <section id="sec-autour" className="section nearby">
+      <div className="section-head"><h2>À voir autour</h2></div>
+      <ul className="nearby-list">
+        {list.map(({ place: p, km }) => (
+          <li key={p.id}>
+            <a href={`${BASE}lieu/${p.id}/`} onClick={(e) => go(e, p.id)}>
+              <span className="nearby-img">{p.hero?.src && <SafeImg src={p.hero.src.replace('/1280px-', '/500px-')} alt="" loading="lazy" />}</span>
+              <span className="nearby-txt"><b>{p.shortTitle}</b><small>{km < 1 ? 'à moins d\'1 km' : `à ${Math.round(km)} km`} · {p.commune.split(' · ')[0]}</small></span>
+            </a>
           </li>
         ))}
-      </ol>
+      </ul>
     </section>
   );
 }
 
-function SavezVous({ fact }) {
-  if (!fact) return null;
+// Bloc replié (« Pour aller plus loin », ressources, sources)
+function Fold({ id, title, count, icon, children, className = '', open }) {
   return (
-    <aside className="v2-savez">
-      <span className="v2-savez-ico"><Icon name="spark" size={20} /></span>
-      <div><span className="v2-savez-k">Le saviez-vous ?</span><h3>{fact.title}</h3><p>{fact.text}</p></div>
-    </aside>
-  );
-}
-
-function Anecdotes({ place, layout, fact }) {
-  const all = useMemo(() => pepitesOf(place), [place]);
-  const [open, setOpen] = useState(false);
-  const N = layout === 'b' ? 8 : 6;
-  const shown = open ? all : all.slice(0, N);
-  if (!all.length) return null;
-  return (
-    <section id="sec-pepites" data-nav="pepites" className={`section v2-anec v2-anec--${layout}`}>
-      <div className="section-head"><h2>Anecdotes</h2><em className="v2-count">{all.length}</em></div>
-      <div className="v2-anec-list">
-        {shown.map((a, i) => (
-          <Fragment key={a.title}>
-            {layout === 'b' && i === 3 && fact && <SavezVous fact={fact} />}
-            <article className={`v2-pepite v2-pepite--${a.tag.id}`}>
-              {layout === 'b' && <span className="v2-anec-num">{String(i + 1).padStart(2, '0')}</span>}
-              <span className={`v2-tag v2-tag--${a.tag.id}`}>{a.tag.label}</span>
-              <h3>{a.title}</h3>
-              <p>{a.text}</p>
-            </article>
-          </Fragment>
-        ))}
-      </div>
-      {all.length > N && (
-        <button className="v2-more" onClick={() => setOpen((o) => !o)}>
-          {open ? 'Voir moins' : `Voir les ${all.length} anecdotes`} <Icon name="chevron" size={14} style={{ transform: open ? 'rotate(-90deg)' : 'rotate(90deg)' }} />
-        </button>
-      )}
-    </section>
-  );
-}
-
-function IdentityCard({ place }) {
-  const tags = (place.tags || []).map((id) => TAGS.find((t) => t.id === id)).filter(Boolean);
-  return (
-    <div className="aside-card v2-id">
-      <span className="v2-id-kicker">Carte d'identité</span>
-      <TerritoryBadge placeId={place.id} className="terr-badge--aside" />
-      {tags.length > 0 && (
-        <ul className="v2-id-types">
-          {tags.map((t) => <li key={t.id}><TypeIcon name={t.type} size={16} />{t.label}</li>)}
-        </ul>
-      )}
-      <ProtectionBadges place={place} />
-      <dl className="v2-id-facts">
-        <div><dt>Commune</dt><dd>{place.commune.split(' · ')[0]}</dd></div>
-        {place.category && <div><dt>Ce qu'on y voit</dt><dd>{place.category}</dd></div>}
-      </dl>
-    </div>
-  );
-}
-
-function ImagesTabs({ place, onOpen }) {
-  const tabs = [
-    ...(place.photos?.length ? [['photos', 'Photos', place.photos]] : []),
-    ...(place.archives?.length ? [['archives', 'Archives', place.archives]] : []),
-    ...(place.videos?.length ? [['videos', 'Vidéos', place.videos]] : []),
-  ];
-  const [tab, setTab] = useState(tabs[0]?.[0]);
-  if (!tabs.length) return null;
-  const cur = tabs.find((t) => t[0] === tab) || tabs[0];
-  return (
-    <section id="sec-images" data-nav="images" className="section section--wide">
-      <div className="section-head"><h2>En images</h2></div>
-      {tabs.length > 1 && (
-        <div className="v2-tabs" role="tablist">
-          {tabs.map(([id, label, items]) => (
-            <button key={id} role="tab" aria-selected={cur[0] === id} className={cur[0] === id ? 'is-on' : ''} onClick={() => setTab(id)}>{label} <em>{items.length}</em></button>
-          ))}
-        </div>
-      )}
-      {cur[0] === 'videos' ? (
-        <div className="videos">
-          {place.videos.map((v) => (
-            <figure key={v.title} className="video">
-              <video controls preload="none" poster={v.poster} playsInline>{v.sources.map((s) => <source key={s.src} src={s.src} type={s.type} />)}</video>
-              <figcaption><strong>{v.title}</strong><span>{v.caption}</span></figcaption>
-            </figure>
-          ))}
-        </div>
-      ) : (
-        <Gallery items={cur[2]} variant={cur[0] === 'archives' ? 'archive' : 'photo'} onOpen={(i) => onOpen(cur[2], i)} />
-      )}
-    </section>
-  );
-}
-
-function FicheV2Body({ place, layout = 'a', speech, readFrom, currentId, setLightbox, factImages, secImages, head }) {
-  const story = place.sections.filter((s) => s.paragraphs?.length);
-  const storyEl = (
-    <div id="sec-histoire" data-nav="histoire" className="v2-story">
-      {story.map((s, si) => (
-        <Fragment key={s.id}>
-          {si === 1 && place.film && <FilmBlock film={place.film} />}
-          <section className="section">
-            <div className="section-head">
-              <h2>{si === 0 ? "L'histoire" : s.title}</h2>
-              {si === 0 && speech.supported && <button className="listen-btn" onClick={() => readFrom(`${s.id}-0`)}><Icon name="headphones" size={15} /> Écouter</button>}
-            </div>
-            {si > 0 && secImages[s.id] && <SectionFigure img={secImages[s.id]} onOpen={() => setLightbox({ items: [secImages[s.id]], start: 0 })} />}
-            {s.paragraphs.map((p, i) => (
-              <p key={i} data-block={`${s.id}-${i}`} className={`para ${currentId === `${s.id}-${i}` ? 'is-reading' : ''}`}>{p}</p>
-            ))}
-          </section>
-        </Fragment>
-      ))}
-    </div>
-  );
-  return (
-    <div className={`guide-layout v2 v2--${layout}`}>
-      <div className="guide-main">
-        <div className="guide-head">
-          {head}
-          <h1>{place.title}</h1>
-          <p className="guide-teaser">{place.teaser}</p>
-          {layout === 'b' && <TopRecords place={place} layout="b" />}
-          <dl className="keyfigs" aria-label="Chiffres clés">
-            {place.facts.slice(0, 3).map((f, i) => (
-              <div key={f.label} className={`keyfig keyfig--${f.icon || factIcon(f)} ${isDate(f.value) ? 'is-date' : ''} ${String(f.value).length > 5 ? 'is-long' : ''}`}>
-                {factImages[i] && <span className="keyfig-bg" style={{ backgroundImage: `url("${factImages[i]}")` }} aria-hidden="true" />}
-                <span className="keyfig-ico"><Icon name={f.icon || factIcon(f)} size={15} /></span>
-                <dt>{f.value}</dt>
-                <dd>{f.label}</dd>
-              </div>
-            ))}
-          </dl>
-          {layout === 'a' && <TopRecords place={place} layout="a" />}
-        </div>
-
-        {layout === 'b' && <Timeline items={place.timeline} layout="b" />}
-        {place.lighthouse && <LighthouseSheet place={place} />}
-        {storyEl}
-        {layout === 'a' && <Timeline items={place.timeline} layout="a" />}
-        <Anecdotes place={place} layout={layout} fact={place.funFact} />
-        {layout === 'a' && <SavezVous fact={place.funFact} />}
-        <ImagesTabs place={place} onOpen={(items, i) => setLightbox({ items, start: i })} />
-
-        <section id="sec-pratique" data-nav="pratique" className="section section--pratique">
-          <div className="section-head"><h2>Y aller</h2></div>
-          <Practical place={place} />
-        </section>
-
-        <details className="section sources">
-          <summary><h2>Sources & crédits <em>{place.sources.length}</em></h2><span className="sources-arrow" aria-hidden="true"><Icon name="chevron" size={16} /></span></summary>
-          <p>Textes rédigés pour guideme.bzh d'après :</p>
-          <ul>{place.sources.map((s) => <li key={s.url}><a href={s.url} target="_blank" rel="noreferrer">{s.label}</a></li>)}</ul>
-          <p>Images et vidéos : Wikimedia Commons, auteurs et licences indiqués sous chaque média (touchez une image pour voir le lien).</p>
-        </details>
-      </div>
-
-      <aside className="guide-aside">
-        <IdentityCard place={place} />
-        <div className="aside-card aside-map">
-          <Practical place={place} overview />
-        </div>
-      </aside>
-    </div>
+    <details id={id ? `sec-${id}` : undefined} className={`fold ${className}`} open={open}>
+      <summary>
+        {icon && <span className="fold-ico"><Icon name={icon} size={16} /></span>}
+        <span className="fold-title">{title}</span>
+        {count != null && <em className="fold-count">{count}</em>}
+        <span className="fold-arrow" aria-hidden="true"><Icon name="chevron" size={16} /></span>
+      </summary>
+      <div className="fold-body">{children}</div>
+    </details>
   );
 }
 
@@ -694,21 +544,54 @@ const isWide = () => typeof window !== 'undefined' && window.matchMedia('(min-wi
 
 export default function Guide({ place, onClose, variant = 'panel' }) {
   const anecdoteSections = place.sections.filter((s) => s.anecdotes && !s.paragraphs);
-  // Nouvelle structure de fiche, en test : ?v2 dans l'adresse (ou guideme:fiche-v2 = 1)
-  const v2layout = typeof window !== 'undefined' ? ((window.location.search.match(/[?&]v2=?([ab])?/) || [])[1] || 'a') : 'a';
-  const v2 = typeof window !== 'undefined' && (/[?&]v2\b/.test(window.location.search) || (() => { try { return localStorage.getItem('guideme:fiche-v2') === '1'; } catch (e) { return false; } })());
+  // Récit : 1re partie = L'essentiel ; parties « fold » = Pour aller plus loin (repliées)
+  const storyParts = place.sections.filter((s) => s.paragraphs?.length);
+  const essentiel = storyParts[0];
+  const bodyParts = storyParts.slice(1).filter((s) => !s.fold);
+  const foldParts = storyParts.slice(1).filter((s) => s.fold);
+  const linkify = useLinkify(place);
+  const [routeOpen, setRouteOpen] = useState(false);
   const isPage = variant === 'page';
   const [visitedIds, toggleVisited] = useVisited();
   const isVisited = visitedIds.includes(place.id);
   const [favIds, toggleFav] = useFavorites();
   const isFav = favIds.includes(place.id);
-  // En-tête en mosaïque : photo principale + vignettes (photos actuelles, puis archives)
-  const allImages = useMemo(() => [
+  // En-tête : photo principale + autres photos (actuelles, puis archives)
+  const pool = useMemo(() => [
     ...(place.hero ? [{ src: place.hero.src, caption: place.hero.alt, credit: place.hero.credit }] : []),
     ...(place.photos || []),
     ...(place.archives || []),
   ], [place]);
-  const mosaic = allImages.slice(0, 3);
+  // Couverture uniforme : paysage · portrait (au centre) · paysage. On mesure les premières images
+  // pour trouver une photo en hauteur ; sinon la 2e photo est recadrée en portrait.
+  const [ratios, setRatios] = useState(null);
+  useEffect(() => {
+    let alive = true;
+    const cand = pool.slice(0, 10);
+    const r = {};
+    let left = cand.length;
+    const done = () => { if (alive) setRatios({ ...r }); };
+    const t = setTimeout(done, 1800);
+    cand.forEach((m) => {
+      const im = new Image();
+      im.onload = () => { r[m.src] = im.naturalWidth / im.naturalHeight; if (--left === 0) { clearTimeout(t); done(); } };
+      im.onerror = () => { if (--left === 0) { clearTimeout(t); done(); } };
+      im.src = m.src;
+    });
+    return () => { alive = false; clearTimeout(t); };
+  }, [pool]);
+  const allImages = useMemo(() => {
+    if (!ratios || pool.length < 3) return pool;
+    const isPortrait = (m) => ratios[m.src] && ratios[m.src] < 0.95;
+    const rest = pool.slice(1);
+    const pi = rest.findIndex(isPortrait);
+    if (pi < 0) return pool;
+    const portrait = rest[pi];
+    const others = rest.filter((_, i) => i !== pi);
+    const li = others.findIndex((m) => !isPortrait(m));
+    const land = others[li >= 0 ? li : 0];
+    return [pool[0], portrait, land, ...others.filter((m) => m !== land)];
+  }, [pool, ratios]);
   // Défilement des photos de l'en-tête sans ouvrir la visionneuse (flèches discrètes au survol)
   const stripRef = useRef(null);
   const [stripEnds, setStripEnds] = useState({ start: true, end: false });
@@ -764,21 +647,16 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
     el?.scrollIntoView({ behavior: 'smooth', block: 'center' });
   }, [currentId]);
 
-  const nav = v2 ? [
-    { id: 'histoire', label: 'Histoire' },
-    { id: 'pepites', label: 'Anecdotes' },
-    ...(place.photos?.length || place.archives?.length || place.videos?.length ? [{ id: 'images', label: 'Images' }] : []),
-    { id: 'pratique', label: 'Y aller' },
-  ] : [
-    ...(place.lighthouse ? [{ id: 'identite', label: 'Identité' }] : []),
-    ...place.sections.flatMap((s, i) => [
-      ...(i === 1 && place.film ? [{ id: 'film', label: `Film ${place.film.year}` }] : []),
-      { id: s.id, label: s.nav },
-    ]),
-    ...(place.records?.some((r) => r.more) ? [{ id: 'records', label: 'Records' }] : []),
+  const hasMedia = place.archives?.length || place.photos?.length || place.videos?.length;
+  const nav = [
+    ...(essentiel ? [{ id: essentiel.id, label: "L'essentiel" }] : []),
     ...(place.timeline?.length ? [{ id: 'reperes', label: 'Repères' }] : []),
-    ...(place.archives?.length || place.photos?.length ? [{ id: 'archives', label: place.archives?.length ? 'Archives' : 'Photos' }] : []),
-    ...(place.videos?.length ? [{ id: 'videos', label: 'Vidéos' }] : []),
+    ...anecdoteSections.map((s) => ({ id: s.id, label: 'Anecdotes' })),
+    ...(place.lighthouse ? [{ id: 'identite', label: 'Le phare' }] : []),
+    ...bodyParts.map((s) => ({ id: s.id, label: s.nav })),
+    ...(place.film ? [{ id: 'film', label: `Film ${place.film.year}` }] : []),
+    ...(foldParts.length ? [{ id: 'plus', label: 'Plus loin' }] : []),
+    ...(hasMedia ? [{ id: 'ressources', label: 'Ressources' }] : []),
     { id: 'pratique', label: 'Y aller' },
   ];
 
@@ -803,8 +681,6 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
     } catch (e) { /* partage annulé */ }
   };
 
-  const [lon, lat] = place.coords;
-  const directions = `https://www.google.com/maps/dir/?api=1&destination=${lat},${lon}`;
 
   const readFrom = (blockId) => {
     const i = blocks.findIndex((b) => b.id === blockId);
@@ -842,7 +718,7 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
           {allImages.length ? (
             <div className="hero-strip-track" ref={stripRef} onScroll={updateStrip}>
               {allImages.map((m, i) => (
-                <button key={m.src} className="hero-strip-item" onClick={() => setLightbox({ items: allImages, start: i })} aria-label={`Agrandir : ${m.caption}`}>
+                <button key={m.src} className={`hero-strip-item ${i < 3 ? `hero-cover hero-cover--${i === 1 ? 'portrait' : 'land'}` : ''}`} onClick={() => setLightbox({ items: allImages, start: i })} aria-label={`Agrandir : ${m.caption}`}>
                   <SafeImg src={m.src} alt={m.caption} fetchpriority={i === 0 ? 'high' : undefined} loading={i > 3 ? 'lazy' : undefined} />
                 </button>
               ))}
@@ -856,28 +732,9 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
           </>}
         </header>
 
-        {v2 ? (
-          <FicheV2Body place={place} layout={v2layout} speech={speech} readFrom={readFrom} currentId={currentId} setLightbox={setLightbox} factImages={factImages} secImages={secImages} head={(
-          <div className="guide-actions guide-actions--split">
-            <div className="guide-actions-left">
-              <button role="checkbox" aria-checked={isVisited} className={`action-btn visit-btn ${isVisited ? 'is-checked' : ''}`} onClick={() => toggleVisited(place.id)}>
-                <span className="visit-box">{isVisited && <svg className="draw-check" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" pathLength="1" /></svg>}</span>
-                {isVisited ? 'Déjà visité' : "Je l'ai déjà visité"}
-              </button>
-              <button className={`action-btn fav-btn ${isFav ? 'is-on' : ''}`} onClick={() => toggleFav(place.id)} aria-pressed={isFav} aria-label={isFav ? 'Retirer de ma to-do list' : 'Ajouter à ma to-do list'} title={isFav ? 'Dans ma to-do list' : 'Ajouter à ma to-do list'}>
-                <Icon name="star" size={18} stroke={2} />
-              </button>
-            </div>
-            {speech.supported && (
-              <button className="action-btn listen-main" onClick={() => (speech.state === 'playing' ? speech.pause() : speech.play())}>
-                <Icon name={speech.state === 'playing' ? 'pause' : 'headphones'} size={16} /> {speech.state === 'playing' ? 'Pause' : 'Écouter'}
-              </button>
-            )}
-          </div>
-          )} />
-        ) : (<>
         <div className="guide-layout">
         <div className="guide-main">
+        {/* 1. Boutons, titre, accroche */}
         <div className="guide-head">
           <div className="guide-actions guide-actions--split">
             <div className="guide-actions-left">
@@ -888,7 +745,6 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
               <button className={`action-btn fav-btn ${isFav ? 'is-on' : ''}`} onClick={() => toggleFav(place.id)} aria-pressed={isFav} aria-label={isFav ? 'Retirer de ma to-do list' : 'Ajouter à ma to-do list'} title={isFav ? 'Dans ma to-do list' : 'Ajouter à ma to-do list'}>
                 <Icon name="star" size={18} stroke={2} />
               </button>
-              <ProtectionChips place={place} />
             </div>
             {speech.supported && (
               <button className="action-btn listen-main" onClick={() => (speech.state === 'playing' ? speech.pause() : speech.play())}>
@@ -896,35 +752,70 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
               </button>
             )}
           </div>
-          <TerritoryBadge placeId={place.id} className="terr-badge--head" />
           <h1>{place.title}</h1>
           <p className="guide-teaser">{place.teaser}</p>
-          <dl className="keyfigs" aria-label="Chiffres clés">
-            {place.facts.slice(0, 3).map((f, i) => (
-              <div key={f.label} className={`keyfig keyfig--${f.icon || factIcon(f)} ${isDate(f.value) ? 'is-date' : ''} ${String(f.value).length > 5 ? 'is-long' : ''}`}>
-                {factImages[i] && <span className="keyfig-bg" style={{ backgroundImage: `url("${factImages[i]}")` }} aria-hidden="true" />}
-                <span className="keyfig-ico"><Icon name={f.icon || factIcon(f)} size={15} /></span>
-                <dt>{f.value}</dt>
-                <dd>{f.label}</dd>
-                {factInfo(place, f) && (
-                  <span className="keyfig-info" tabIndex={0} aria-label={factInfo(place, f)}>
-                    <span aria-hidden="true">i</span>
-                    <span className="keyfig-tip" role="tooltip">{factInfo(place, f)}</span>
-                  </span>
-                )}
-              </div>
-            ))}
-          </dl>
-          {place.records?.length > 0 && <div className="records-main"><Records place={place} goTo={goTo} /></div>}
+          {/* 2. Hors norme : les records du lieu */}
+          {place.records?.length > 0 && (
+            <div className="records-main">
+              <span className="hn-kicker"><Icon name="medal" size={14} /> Hors norme</span>
+              <Records place={place} goTo={goTo} />
+            </div>
+          )}
         </div>
 
+        {/* 3. L'essentiel, puis les chiffres clés */}
+        {essentiel && (
+          <section id={`sec-${essentiel.id}`} data-nav={essentiel.id} className="section">
+            <div className="section-head">
+              <h2>L'essentiel</h2>
+              {speech.supported && <button className="listen-btn" onClick={() => readFrom(`${essentiel.id}-0`)}><Icon name="headphones" size={15} /> Écouter</button>}
+            </div>
+            <Paras s={essentiel} currentId={currentId} linkify={linkify} />
+            <dl className={`keyfigs keyfigs--n${Math.min(place.facts.length, 4)}`} aria-label="Chiffres clés">
+              {place.facts.slice(0, 4).map((f, i) => (
+                <div key={f.label} className={`keyfig keyfig--${f.icon || factIcon(f)} ${isDate(f.value) ? 'is-date' : ''} ${String(f.value).length > 5 ? 'is-long' : ''}`}>
+                  {factImages[i] && <span className="keyfig-bg" style={{ backgroundImage: `url("${factImages[i]}")` }} aria-hidden="true" />}
+                  <span className="keyfig-ico"><Icon name={f.icon || factIcon(f)} size={15} /></span>
+                  <dt>{f.value}</dt>
+                  <dd>{f.label}</dd>
+                  {factInfo(place, f) && (
+                    <span className="keyfig-info" tabIndex={0} aria-label={factInfo(place, f)}>
+                      <span aria-hidden="true">i</span>
+                      <span className="keyfig-tip" role="tooltip">{factInfo(place, f)}</span>
+                    </span>
+                  )}
+                </div>
+              ))}
+            </dl>
+          </section>
+        )}
+
+        {/* 4. Repères (frise) puis anecdotes */}
+        {place.timeline?.length > 0 && (
+        <section id="sec-reperes" data-nav="reperes" className="section tl">
+          <div className="section-head"><h2>Repères</h2><span className="tl-span">{place.timeline[0].year} → {place.timeline[place.timeline.length - 1].year}</span></div>
+          <div className="tl-track">
+            <ol>
+              {place.timeline.map((t, i) => (
+                <li key={t.year + t.text} className={i === place.timeline.length - 1 ? 'is-last' : ''}>
+                  <span className="tl-year">{t.year}</span>
+                  <span className="tl-pin" aria-hidden="true" />
+                  <p>{linkify(t.text)}</p>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
+        )}
+
         {anecdoteSections.map((s) => (
-          <AnecdoteSlider key={s.id} section={s} place={place} currentId={currentId} onListen={speech.supported ? () => readFrom(`${s.id}-0`) : null} />
+          <AnecdoteSlider key={s.id} section={s} place={place} currentId={currentId} linkify={linkify} onListen={speech.supported ? () => readFrom(`${s.id}-0`) : null} />
         ))}
 
+        {/* 5. Le reste du récit */}
         {place.lighthouse && <LighthouseSheet place={place} />}
 
-        {place.sections.filter((s) => !(s.anecdotes && !s.paragraphs)).map((s, si) => (
+        {bodyParts.map((s, si) => (
           <Fragment key={s.id}>
           {si === 1 && place.film && <FilmBlock film={place.film} />}
           <section id={`sec-${s.id}`} data-nav={s.id} className="section">
@@ -937,23 +828,11 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
               )}
             </div>
             {secImages[s.id] && <SectionFigure img={secImages[s.id]} onOpen={() => setLightbox({ items: [secImages[s.id]], start: 0 })} />}
-            {s.paragraphs?.map((p, i) => (
-              <p key={i} data-block={`${s.id}-${i}`} className={`para ${currentId === `${s.id}-${i}` ? 'is-reading' : ''}`}>{p}</p>
-            ))}
-            {s.anecdotes && (
-              <ol className="anecdotes">
-                {s.anecdotes.filter((a) => !dupOfFun(place, a)).map((a, i) => (
-                  <li key={a.title} data-block={`${s.id}-${i}`} className={`anecdote ${currentId === `${s.id}-${i}` ? 'is-reading' : ''}`}>
-                    <span className="anecdote-num">{String(i + 1).padStart(2, '0')}</span>
-                    <h3>{a.title}</h3>
-                    <p>{a.text}</p>
-                  </li>
-                ))}
-              </ol>
-            )}
+            <Paras s={s} currentId={currentId} linkify={linkify} />
           </section>
           </Fragment>
         ))}
+        {bodyParts.length < 2 && place.film && <FilmBlock film={place.film} />}
 
         {place.records?.some((r) => r.more) && (
         <section id="sec-records" data-nav="records" className="section">
@@ -965,7 +844,7 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
                 <div>
                   <span className="record-scope">{r.scope}</span>
                   <h3>{r.title}</h3>
-                  <p>{r.more}</p>
+                  <p>{linkify(r.more)}</p>
                 </div>
               </li>
             ))}
@@ -973,90 +852,95 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
         </section>
         )}
 
-        {place.timeline?.length > 0 && (
-        <section id="sec-reperes" data-nav="reperes" className="section tl">
-          <div className="section-head"><h2>Repères</h2><span className="tl-span">{place.timeline[0].year} → {place.timeline[place.timeline.length - 1].year}</span></div>
-          <div className="tl-track">
-            <ol>
-              {place.timeline.map((t, i) => (
-                <li key={t.year + t.text} className={i === place.timeline.length - 1 ? 'is-last' : ''}>
-                  <span className="tl-year">{t.year}</span>
-                  <span className="tl-pin" aria-hidden="true" />
-                  <p>{t.text}</p>
-                </li>
-              ))}
-            </ol>
-          </div>
-        </section>
-        )}
-
-        <FunFact fact={place.funFact} className="funfact--flow" />
-
-        {(place.archives?.length > 0 || place.photos?.length > 0) && (
-        <section id="sec-archives" data-nav="archives" className="section section--wide">
-          {place.archives?.length > 0 && (
-            <>
-              <div className="section-head"><h2>Archives & cartes postales</h2></div>
-              <p className="section-sub">{place.archivesIntro || 'Peintures, gravures et cartes postales anciennes, du domaine public.'}</p>
-              <Gallery items={place.archives} variant="archive" onOpen={(i) => setLightbox({ items: place.archives, start: i })} />
-            </>
-          )}
-          {place.photos?.length > 0 && (
-            <>
-              {place.archives?.length > 0 ? <h3 className="sub-title">Aujourd'hui</h3> : <div className="section-head"><h2>En images</h2></div>}
-              <Gallery items={place.photos} variant="photo" onOpen={(i) => setLightbox({ items: place.photos, start: i })} />
-            </>
-          )}
-        </section>
-        )}
-
-        {place.videos?.length > 0 && (
-          <section id="sec-videos" data-nav="videos" className="section">
-            <div className="section-head"><h2>Vidéos</h2></div>
-            <div className="videos">
-              {place.videos.map((v) => (
-                <figure key={v.title} className="video">
-                  <video controls preload="none" poster={v.poster} playsInline>
-                    {v.sources.map((s) => <source key={s.src} src={s.src} type={s.type} />)}
-                  </video>
-                  <figcaption>
-                    <strong>{v.title}</strong>
-                    <span>{v.caption}</span>
-                    <a href={v.page} target="_blank" rel="noreferrer" className="credit-link">{v.credit} <Icon name="external" size={12} /></a>
-                  </figcaption>
-                </figure>
-              ))}
-            </div>
+        {/* 6. Pour aller plus loin : parties repliées */}
+        {foldParts.length > 0 && (
+          <section id="sec-plus" data-nav="plus" className="section folds">
+            <div className="section-head"><h2>Pour aller plus loin</h2></div>
+            {foldParts.map((s) => (
+              <Fold key={s.id} id={s.id} title={s.title} open={s.paragraphs.some((_, i) => currentId === `${s.id}-${i}`) || undefined}>
+                {secImages[s.id] && <SectionFigure img={secImages[s.id]} onOpen={() => setLightbox({ items: [secImages[s.id]], start: 0 })} />}
+                {s.paragraphs.map((p, i) => (
+                  <p key={i} data-block={`${s.id}-${i}`} className={`para ${currentId === `${s.id}-${i}` ? 'is-reading' : ''}`}>{linkify(p)}</p>
+                ))}
+              </Fold>
+            ))}
           </section>
         )}
 
-        <section id="sec-pratique" data-nav="pratique" className="section section--pratique">
-          <div className="section-head"><h2>Y aller</h2></div>
-          <Practical place={place} directions={directions} />
-        </section>
+        {/* 7. Le saviez-vous ? */}
+        <FunFact fact={place.funFact} className="funfact--flow" linkify={linkify} />
 
-        <details className="section sources">
-          <summary><h2>Sources & crédits <em>{place.sources.length}</em></h2><span className="sources-arrow" aria-hidden="true"><Icon name="chevron" size={16} /></span></summary>
-          <p>Textes rédigés pour guideme.bzh d'après :</p>
-          <ul>
-            {place.sources.map((s) => (
-              <li key={s.url}><a href={s.url} target="_blank" rel="noreferrer">{s.label}</a></li>
-            ))}
-          </ul>
-          <p>Images et vidéos : Wikimedia Commons, auteurs et licences indiqués sous chaque média (touchez une image pour voir le lien).</p>
-        </details>
+        <Nearby place={place} />
+
+        {/* 8. Ressources (repliées) */}
+        {hasMedia ? (
+          <section id="sec-ressources" data-nav="ressources" className="section folds">
+            <div className="section-head"><h2>Ressources</h2></div>
+            {place.archives?.length > 0 && (
+              <Fold title="Archives & cartes postales" count={place.archives.length} icon="hourglass">
+                <p className="section-sub">{place.archivesIntro || 'Peintures, gravures et cartes postales anciennes, du domaine public.'}</p>
+                <Gallery items={place.archives} variant="archive" onOpen={(i) => setLightbox({ items: place.archives, start: i })} />
+              </Fold>
+            )}
+            {place.photos?.length > 0 && (
+              <Fold title="Photos" count={place.photos.length} icon="image">
+                <Gallery items={place.photos} variant="photo" onOpen={(i) => setLightbox({ items: place.photos, start: i })} />
+              </Fold>
+            )}
+            {place.videos?.length > 0 && (
+              <Fold title="Vidéos" count={place.videos.length} icon="play">
+                <div className="videos">
+                  {place.videos.map((v) => (
+                    <figure key={v.title} className="video">
+                      <video controls preload="none" poster={v.poster} playsInline>
+                        {v.sources.map((x) => <source key={x.src} src={x.src} type={x.type} />)}
+                      </video>
+                      <figcaption>
+                        <strong>{v.title}</strong>
+                        <span>{v.caption}</span>
+                        <a href={v.page} target="_blank" rel="noreferrer" className="credit-link">{v.credit} <Icon name="external" size={12} /></a>
+                      </figcaption>
+                    </figure>
+                  ))}
+                </div>
+              </Fold>
+            )}
+          </section>
+        ) : null}
+
+        {/* 9. Infos pratiques (la carte et l'itinéraire sont dans la carte d'identité) */}
+        <section id="sec-pratique" data-nav="pratique" className="section folds">
+          <div className="section-head"><h2>Y aller</h2></div>
+          <div className="pratique-mobile"><IdentityCard place={place} onRoute={() => setRouteOpen(true)} /></div>
+          {place.practical?.length > 0 && (
+            <Fold title="Infos pratiques" count={place.practical.length} icon="pin">
+              <ul className="practical practical--compact">
+                {place.practical.map((x) => (
+                  <li key={x.title} className={x.icon === 'warn' ? 'is-warn' : ''}><Icon name={x.icon} size={15} /><span><b>{x.title}.</b> {x.text}</span></li>
+                ))}
+              </ul>
+            </Fold>
+          )}
+          {/* 10. Sources */}
+          <Fold title="Sources & crédits" count={place.sources.length} icon="book" className="sources">
+            <p>Textes rédigés pour guideme.bzh d'après :</p>
+            <ul>
+              {place.sources.map((x) => (
+                <li key={x.url}><a href={x.url} target="_blank" rel="noreferrer">{x.label}</a></li>
+              ))}
+            </ul>
+            <p>Images et vidéos : Wikimedia Commons, auteurs et licences indiqués sous chaque média (touchez une image pour voir le lien).</p>
+          </Fold>
+        </section>
         </div>
 
         <aside className="guide-aside">
           <div className="aside-stack">
-            <IdentityCard place={place} />
-            <div className="aside-card aside-map">
-              <Practical place={place} directions={directions} overview />
-            </div>
+            <IdentityCard place={place} onRoute={() => setRouteOpen(true)} />
           </div>
         </aside>
         </div>
-        </>)}
+        {routeOpen && <RouteModal place={place} onClose={() => setRouteOpen(false)} />}
         <div className="guide-end" />
       </div>
 
