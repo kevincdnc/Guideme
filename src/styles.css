@@ -3894,3 +3894,73 @@ details.sources[open] > summary { margin-bottom: 8px; }
 /* ===== Archives : date en tag noir, police du logo ===== */
 .year-badge, .year-badge--on-img { background: #111 !important; color: #fff !important; font-family: var(--font-brand) !important; font-weight: 400 !important; letter-spacing: .02em; border: 0 !important; }
 .nearby h2::before { display: none !important; }
+
+/* ===== Records : regroupés en un seul bloc quand il y en a plusieurs (un seul : carte seule) ===== */
+.uniq-list.is-stack { gap: 0 !important; border: 1px solid var(--line) !important; border-radius: 16px !important; overflow: hidden !important; background: #fff !important; }
+.uniq-list.is-stack .uniq-item { border: 0 !important; border-radius: 0 !important; }
+.uniq-list.is-stack .uniq-item + .uniq-item { border-top: 1px solid var(--line) !important; }
+.uniq-list.is-stack .uniq-item:hover { border-color: var(--line) !important; }
+.uniq-list.is-stack .uniq-item:hover::before { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--m2) 40%, transparent) !important; }
+/* 3 ou plus : lignes plus serrées */
+.uniq-list.is-compact .uniq-item { min-height: 0 !important; padding: 16px 20px !important; gap: 16px !important; }
+.uniq-list.is-compact .uniq-body .uniq-tag { margin-bottom: 3px !important; }
+.uniq-list.is-compact .uniq-body b { font-size: 15.5px !important; }
+.uniq-list.is-compact .uniq-body em { font-size: 13.5px !important; }
+.uniq-list.is-compact .uniq-medal { width: 42px; height: 42px; }
+.uniq-list.is-compact .uniq-medal-tile { width: 38px; height: 38px; border-width: 2px; box-shadow: 2.5px 2.5px 0 #111; }
+.uniq-list.is-compact .uniq-medal-tile svg { width: 22px; height: 22px; }
+
+/* ===== Fiche : plus d'air autour des records ; l'histoire démarre juste après, sans barre de séparation ===== */
+.guide .uniq { margin-top: 30px !important; margin-bottom: 14px; }
+.guide .guide-head + .guide-layout .story, .guide .story.section { border-top: 0 !important; }
+@media (min-width: 900px) { .guide--modal .story.section, .guide--page .story.section { margin-top: 34px !important; padding-top: 0 !important; } }
+
+/* ===== Titres de section : +20 % d'espace sous le titre ===== */
+.guide .section-head { margin-bottom: 15px; }
+@media (min-width: 900px) { .guide--modal .section-head, .guide--page .section-head { margin-bottom: 22px; } }
+
+/* ===== Repères : frise interactive (axe + une carte de détail) ===== */
+.tlx-axis { position: relative; height: 64px; margin: 4px 14px 14px; }
+.tlx-line { position: absolute; left: 0; right: 0; bottom: 10px; height: 4px; border-radius: 4px; background: var(--line-2); overflow: hidden; }
+.tlx-fill { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg, #3a3f47, #111); transition: width .35s cubic-bezier(.3,.9,.4,1); }
+.tlx-stops { list-style: none; margin: 0; padding: 0; position: absolute; inset: 0; }
+.tlx-stops li { position: absolute; bottom: 0; transform: translateX(-50%); }
+.tlx-stops button { display: flex; flex-direction: column; align-items: center; gap: 9px; padding: 0 2px; border: 0; background: none; cursor: pointer; color: var(--ink-3); }
+.tlx-year { font-family: var(--font-brand); font-size: 12px; line-height: 1; white-space: nowrap; opacity: .75; transition: opacity .2s, color .2s, transform .2s; }
+.tlx-dot { width: 12px; height: 12px; border-radius: 50%; background: #fff; border: 2.5px solid var(--line-2); box-sizing: border-box; margin-bottom: 6px; transition: transform .2s, background .2s, border-color .2s; }
+.tlx-stops li.is-past .tlx-dot { background: #3a3f47; border-color: #3a3f47; }
+.tlx-stops li.is-on .tlx-dot { width: 18px; height: 18px; margin-bottom: 3px; background: #FFB900; border: 2.5px solid #111; box-shadow: 2px 2px 0 #111; }
+.tlx-stops li.is-on .tlx-year { opacity: 1; color: var(--ink); transform: translateY(-3px) scale(1.25); }
+.tlx-stops button:hover .tlx-year { opacity: 1; color: var(--ink); }
+.tlx-stops button:hover .tlx-dot { transform: scale(1.15); }
+/* trop de repères pour afficher toutes les dates : seules la première, la dernière et l'active restent écrites */
+.tlx-axis.is-dense .tlx-stops li:not(.is-on):not(.is-first):not(.is-last) .tlx-year { visibility: hidden; }
+/* les dates s'écrivent au-dessus du point ; aux extrémités, calées sur le bord pour ne pas déborder */
+.tlx-stops button { position: relative; }
+.tlx-year { position: absolute; bottom: 30px; left: 50%; transform: translateX(-50%); }
+.tlx-stops li.is-on .tlx-year { transform: translateX(-50%) translateY(-3px) scale(1.25); }
+.tlx-stops li.is-first .tlx-year { left: 0; transform: none; transform-origin: left bottom; }
+.tlx-stops li.is-last .tlx-year { left: auto; right: 0; transform: none; transform-origin: right bottom; }
+.tlx-stops li.is-first.is-on .tlx-year, .tlx-stops li.is-last.is-on .tlx-year { transform: translateY(-3px) scale(1.25); }
+/* quand l'active est voisine d'une extrémité, on masque la date de l'extrémité pour éviter le chevauchement */
+.tlx-axis.is-dense .tlx-stops li.is-on + li.is-last .tlx-year { visibility: hidden; }
+/* carte de détail : même famille que les chiffres clés */
+.tlx-card { position: relative; display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 4px 20px; min-height: 92px; padding: 16px 18px 16px 22px; border-radius: 14px; background: #3a3f47; color: #fff; }
+.tlx-card-year { font-family: var(--font-brand); font-size: 30px; line-height: 1; color: #ffd36b; animation: tlxIn .3s ease; }
+.tlx-card p { margin: 0; font-size: 15px; line-height: 1.5; color: rgba(255,255,255,.9); animation: tlxIn .3s ease; }
+.tlx-card p .place-link { color: #fff; text-decoration-color: rgba(255,255,255,.45); }
+.tlx-nav { display: inline-flex; align-items: center; gap: 2px; padding: 3px; border-radius: 999px; background: rgba(0,0,0,.25); }
+.tlx-nav button { width: 30px; height: 30px; border-radius: 50%; border: 0; background: none; color: #fff; display: grid; place-items: center; cursor: pointer; }
+.tlx-nav button:hover:not(:disabled) { background: rgba(255,255,255,.14); }
+.tlx-nav button:disabled { opacity: .3; cursor: default; }
+.tlx-nav em { min-width: 40px; text-align: center; font: 600 12.5px/1 var(--font); font-style: normal; font-variant-numeric: tabular-nums; }
+.tlx-nav em small { color: rgba(255,255,255,.6); font-size: 12px; }
+@keyframes tlxIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+@media (max-width: 640px) {
+  .tlx-axis { margin: 4px 8px 12px; }
+  .tlx-stops li:not(.is-on):not(.is-first):not(.is-last) .tlx-year { visibility: hidden; }
+  .tlx-card { grid-template-columns: 1fr auto; padding: 14px 14px 14px 16px; }
+  .tlx-card-year { font-size: 24px; }
+  .tlx-card p { grid-column: 1 / -1; grid-row: 2; font-size: 14px; }
+  .tlx-nav { grid-row: 1; grid-column: 2; }
+}

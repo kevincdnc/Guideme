@@ -375,6 +375,42 @@ function dupOfFun(place, a) {
   return f.size && n / f.size > 0.45;
 }
 
+// Repères : frise interactive. Un axe avec toutes les dates ; un seul repère détaillé à la fois
+// (survol sur ordinateur, toucher ou flèches partout). La partie de l'axe déjà « parcourue » se colore.
+function Timeline({ items, linkify = (t) => t }) {
+  const [cur, setCur] = useState(0);
+  const n = items.length;
+  const t = items[cur];
+  const x = (i) => (n > 1 ? (i / (n - 1)) * 100 : 50);
+  return (
+    <section id="sec-reperes" data-nav="reperes" className="section tlx" data-chap="Les dates">
+      <div className="section-head"><h2>Repères</h2><span className="tl-span">{items[0].year} → {items[n - 1].year}</span></div>
+      <div className={`tlx-axis ${n > 8 ? 'is-dense' : ''}`}>
+        <span className="tlx-line" aria-hidden="true"><span className="tlx-fill" style={{ width: `${x(cur)}%` }} /></span>
+        <ol className="tlx-stops">
+          {items.map((it, i) => (
+            <li key={it.year + it.text} style={{ left: `${x(i)}%` }} className={`${i === cur ? 'is-on' : ''} ${i < cur ? 'is-past' : ''} ${i === 0 ? 'is-first' : ''} ${i === n - 1 ? 'is-last' : ''}`}>
+              <button onMouseEnter={() => setCur(i)} onFocus={() => setCur(i)} onClick={() => setCur(i)} aria-label={`${it.year} : ${it.text}`} aria-current={i === cur}>
+                <span className="tlx-year">{it.year}</span>
+                <span className="tlx-dot" aria-hidden="true" />
+              </button>
+            </li>
+          ))}
+        </ol>
+      </div>
+      <div className="tlx-card" aria-live="polite">
+        <span className="tlx-card-year" key={`y${cur}`}>{t.year}</span>
+        <p key={`t${cur}`}>{linkify(t.text)}</p>
+        <span className="tlx-nav">
+          <button onClick={() => setCur((c) => Math.max(0, c - 1))} disabled={cur === 0} aria-label="Repère précédent"><Icon name="chevron" size={15} stroke={2.6} style={{ transform: 'rotate(180deg)' }} /></button>
+          <em>{cur + 1}<small> / {n}</small></em>
+          <button onClick={() => setCur((c) => Math.min(n - 1, c + 1))} disabled={cur === n - 1} aria-label="Repère suivant"><Icon name="chevron" size={15} stroke={2.6} /></button>
+        </span>
+      </div>
+    </section>
+  );
+}
+
 // Anecdotes en cartes qui défilent (mobile d'abord : balayage, flèches sur desktop)
 function AnecdoteSlider({ section, place, currentId, onListen, linkify = (t) => t }) {
   const track = useRef(null);
@@ -893,7 +929,7 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
           {/* 2. Hors norme : les records du lieu */}
           {place.records?.length > 0 && (
             <section className="uniq" aria-label="Ce qui le rend unique">
-              <ul className="uniq-list">
+              <ul className={`uniq-list ${place.records.length >= 2 ? 'is-stack' : ''} ${place.records.length >= 3 ? 'is-compact' : ''}`}>
                 {place.records.map((r) => (
                   <li key={r.title} className={`uniq-item uniq--${r.medal || 'or'}`}>
                     <span className="uniq-body">
@@ -996,22 +1032,7 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
         {place.lighthouse && <LighthouseSheet place={place} />}
 
         {/* 4. Repères (frise) puis anecdotes */}
-        {place.timeline?.length > 0 && (
-        <section id="sec-reperes" data-nav="reperes" className="section tl" data-chap="Les dates">
-          <div className="section-head"><h2>Repères</h2><span className="tl-span">{place.timeline[0].year} → {place.timeline[place.timeline.length - 1].year}</span></div>
-          <div className="tl-track">
-            <ol>
-              {place.timeline.map((t, i) => (
-                <li key={t.year + t.text} className={i === place.timeline.length - 1 ? 'is-last' : ''}>
-                  <span className="tl-year">{t.year}</span>
-                  <span className="tl-pin" aria-hidden="true" />
-                  <p>{linkify(t.text)}</p>
-                </li>
-              ))}
-            </ol>
-          </div>
-        </section>
-        )}
+        {place.timeline?.length > 0 && <Timeline items={place.timeline} linkify={linkify} />}
 
         {anecdoteSections.map((s) => (
           <AnecdoteSlider key={s.id} section={s} place={place} currentId={currentId} linkify={linkify} onListen={speech.supported ? () => readFrom(`${s.id}-0`) : null} />
