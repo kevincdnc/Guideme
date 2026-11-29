@@ -828,7 +828,7 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
 
   const hasMedia = place.archives?.length || place.photos?.length || place.videos?.length;
   const nav = [
-    ...(essentiel ? [{ id: essentiel.id, label: "L'histoire" }] : []),
+    ...(essentiel ? [{ id: essentiel.id, label: "L'essentiel" }] : []),
     ...(place.lighthouse ? [{ id: 'identite', label: 'Le phare' }] : []),
     ...(place.timeline?.length ? [{ id: 'reperes', label: 'Dates' }] : []),
     ...anecdoteSections.map((x) => ({ id: x.id, label: 'Anecdotes' })),
@@ -932,7 +932,7 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
           {allImages.length ? (
             <div className="hero-strip-track" ref={stripRef} onScroll={updateStrip}>
               {allImages.map((m, i) => (
-                <button key={m.src} className={`hero-strip-item ${i < 3 ? `hero-cover hero-cover--${place.coverOrdered ? 'third' : i === 1 ? 'portrait' : 'land'}` : ''}`} onClick={() => setLightbox({ items: allImages, start: i })} aria-label={`Agrandir : ${m.caption}`}>
+                <button key={m.src} className={`hero-strip-item ${i < 3 ? `hero-cover hero-cover--${i === 1 ? 'portrait' : 'land'}` : ''}`} onClick={() => setLightbox({ items: allImages, start: i })} aria-label={`Agrandir : ${m.caption}`}>
                   <SafeImg src={m.src} alt={m.caption} fetchpriority={i === 0 ? 'high' : undefined} loading={i > 3 ? 'lazy' : undefined} />
                 </button>
               ))}
@@ -1000,9 +1000,9 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
 
         {/* 3. L'histoire : chiffres clés, début du récit, puis « Lire toute l'histoire » (le récit continu) */}
         {essentiel && (
-          <section id={`sec-${essentiel.id}`} data-nav={essentiel.id} className="section story" data-chap="L'histoire">
+          <section id={`sec-${essentiel.id}`} data-nav={essentiel.id} className="section story" data-chap="L'essentiel">
             <div className="section-head">
-              <h2>L'histoire</h2>
+              <h2>L'essentiel</h2>
               {speech.supported && (
                 <button className="listen-btn" onClick={() => (speech.state === 'playing' ? speech.pause() : readFrom(`${essentiel.id}-0`))}>
                   <Icon name={speech.state === 'playing' ? 'pause' : 'headphones'} size={15} /> {speech.state === 'playing' ? 'Pause' : 'Écouter'}
@@ -1069,7 +1069,7 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
             {storyHasMore && (
               <div className={`story-cta ${storyFull ? 'is-open' : ''}`}>
               <button className="story-toggle" onClick={() => { if (storyFull) goTo(essentiel.id); setStoryOpen((v) => !v); }} aria-expanded={storyFull}>
-                {storyFull ? 'Réduire l\'histoire' : 'Lire toute l\'histoire'}
+                {storyFull ? 'Réduire' : 'Lire la suite'}
                 <Icon name="chevron" size={15} style={{ transform: storyFull ? 'rotate(-90deg)' : 'rotate(90deg)' }} />
               </button>
               </div>

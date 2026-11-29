@@ -4176,3 +4176,23 @@ details.sources[open] > summary { margin-bottom: 8px; }
 /* sur fond sombre (carte des repères) : blancs, jaunes au survol */
 .guide .tlx-card .place-link { color: #fff !important; border-bottom-color: rgba(255,255,255,.45); }
 .guide .tlx-card .place-link:hover { color: #ffd36b !important; border-bottom-color: currentColor; }
+
+/* ===== L'essentiel : chiffres clés en bande discrète, intégrée au texte ===== */
+.guide .section .keyfigs { display: grid !important; grid-template-columns: repeat(var(--kf, 3), minmax(0, 1fr)) !important; gap: 0 !important; margin: 4px 0 20px !important; padding: 12px 0 !important; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.guide .section .keyfigs--n2 { --kf: 2; } .guide .section .keyfigs--n1 { --kf: 1; }
+.guide .section .keyfigs .keyfig, .guide .section .keyfigs .keyfig.is-date { position: relative; min-height: 0 !important; padding: 2px 16px 2px 16px !important; background: none !important; border: 0 !important; border-radius: 0 !important; box-shadow: none !important; color: var(--ink) !important; display: flex !important; flex-direction: column !important; justify-content: center !important; gap: 2px !important; overflow: visible !important; }
+.guide .section .keyfigs .keyfig + .keyfig { border-left: 1px solid var(--line) !important; }
+.guide .section .keyfigs .keyfig:first-child { padding-left: 0 !important; }
+.guide .section .keyfigs .keyfig::after, .guide .section .keyfigs .keyfig .keyfig-bg { display: none !important; }
+.guide .section .keyfigs .keyfig dt, .guide .section .keyfigs .keyfig.is-date dt { margin: 0 !important; font-family: var(--font-brand) !important; font-weight: 400 !important; font-size: 20px !important; line-height: 1.15 !important; color: var(--ink) !important; }
+.guide .section .keyfigs .keyfig dd, .guide .section .keyfigs .keyfig.is-date dd { position: static !important; margin: 0; font-size: 12.5px !important; line-height: 1.35 !important; color: var(--ink-3) !important; }
+.guide .section .keyfigs .keyfig dd .keyfig-ico { display: none !important; }
+.guide .section .keyfigs .keyfig .keyfig-info { position: absolute !important; top: 2px !important; right: 8px !important; width: 16px; height: 16px; font-size: 10px; color: var(--ink-3) !important; border-color: var(--line-2) !important; background: transparent !important; opacity: .7; }
+.guide .section .keyfigs .keyfig:hover .keyfig-info { opacity: 1; }
+@media (max-width: 560px) {
+  .guide .section .keyfigs .keyfig, .guide .section .keyfigs .keyfig.is-date { padding: 2px 10px !important; }
+  .guide .section .keyfigs .keyfig dt { font-size: 17px !important; }
+  .guide .section .keyfigs .keyfig dd { font-size: 11.5px !important; }
+  .guide .section .keyfigs .keyfig .keyfig-info { display: none !important; }
+}
+@media (max-width: 560px) { .guide .section .keyfigs .keyfig:first-child { padding-left: 0 !important; } }
