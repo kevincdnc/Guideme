@@ -446,26 +446,39 @@ function IdentityCard({ place, onRoute }) {
   const gp = grandPaysOf(region);
   const type = TAGS.find((t) => t.id === (place.tags || [])[0]);
   const prots = protectionsOf(place).filter((x) => PROT_TYPES[x.type]);
+  const commune = place.commune.split(' · ')[0];
+  const addr = ADDRESSES[place.id];
   return (
     <div className="aside-card idc">
-      <span className="idc-kicker">Carte d'identité</span>
       <dl className="idc-rows">
-        <div><dt>Lieu</dt><dd>{place.shortTitle}</dd></div>
-        <div><dt>Commune</dt><dd>{place.commune.split(' · ')[0]}
-          {region && (
-            <span className="idc-flag" tabIndex={0} aria-label={`${region.label}${gp ? `, ${gp.label}` : ''}`}>
-              <TerritoryFlag region={region} />
-              <span className="idc-pop" role="tooltip"><b>{region.label}</b>{gp && <small>Famille {gp.label}</small>}</span>
+        <div><dt>Site</dt><dd>{place.shortTitle}</dd></div>
+        <div><dt>Commune</dt><dd>
+          <span className="idc-hover" tabIndex={0}>
+            {commune}
+            {region && <span className="idc-flag"><TerritoryFlag region={region} /></span>}
+            <span className="pop" role="tooltip">
+              <span className="pop-head"><b>{commune}</b>{addr?.cp && <small>{addr.cp}</small>}</span>
+              {region && (
+                <span className="pop-row">
+                  <span className="pop-flag"><TerritoryFlag region={region} /></span>
+                  <span><b>{region.label}</b>{gp && <small>Famille {gp.label}</small>}</span>
+                </span>
+              )}
             </span>
-          )}
+          </span>
         </dd></div>
         {type && <div><dt>Type</dt><dd>{type.label}<span className="idc-ico"><TypeIcon name={type.type} size={18} /></span></dd></div>}
         {prots.length > 0 && (
           <div><dt>Distinctions</dt><dd className="idc-labels">
             {prots.map((x) => (
-              <span key={x.type + (x.detail || '')} className="idc-label" tabIndex={0} aria-label={tipOf(x)}>
+              <span key={x.type + (x.detail || '')} className="idc-label idc-hover" tabIndex={0} aria-label={tipOf(x)}>
                 <ProtLogo type={x.type} />
-                <span className="idc-pop" role="tooltip">{tipOf(x)}</span>
+                <span className="pop" role="tooltip">
+                  <span className="pop-row">
+                    <span className="pop-logo"><ProtLogo type={x.type} /></span>
+                    <span><b>{[PROT_TYPES[x.type].label, PROT_TYPES[x.type].sub].filter(Boolean).join(' ')}</b>{x.detail && <small>{/^\d{4}$/.test(x.detail) ? `depuis ${x.detail}` : x.detail}</small>}</span>
+                  </span>
+                </span>
               </span>
             ))}
           </dd></div>

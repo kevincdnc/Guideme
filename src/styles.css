@@ -3392,3 +3392,38 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .place-link:hover { border-bottom-color: currentColor; }
 .uniq-line { display: block; }
 .uniq-tag { display: inline-block; margin-right: 7px; vertical-align: 1px; }
+
+/* ===== Carte d'identité : libellés en petites capitales, popovers soignés ===== */
+.idc .idc-rows > div:first-child { border-top: 0; padding-top: 2px; }
+.idc-rows dt { font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+.idc-hover { position: relative; display: inline-flex; align-items: center; gap: 8px; outline: 0; cursor: default; }
+.idc-hover .pop { position: absolute; z-index: 30; right: -8px; top: calc(100% + 10px); display: none; min-width: 190px; padding: 11px 13px; border-radius: 10px;
+  background: #111; color: #fff; text-align: left; box-shadow: 0 12px 28px rgba(0,0,0,.28); pointer-events: none; flex-direction: column; gap: 9px; white-space: nowrap; }
+.idc-hover .pop::before { content: ''; position: absolute; right: 16px; top: -6px; border: 6px solid transparent; border-top: 0; border-bottom-color: #111; }
+.idc-hover:hover .pop, .idc-hover:focus .pop, .idc-hover:focus-within .pop { display: flex; }
+.pop b { display: block; font-size: 13.5px; font-weight: 700; line-height: 1.25; }
+.pop small { display: block; font-size: 12px; font-weight: 500; color: rgba(255,255,255,.62); line-height: 1.3; }
+.pop-head { display: flex; align-items: baseline; justify-content: space-between; gap: 14px; }
+.pop-head + .pop-row { padding-top: 9px; border-top: 1px solid rgba(255,255,255,.14); }
+.pop-row { display: flex; align-items: center; gap: 10px; }
+.pop-flag { flex: 0 0 auto; width: 30px; height: 20px; border-radius: 3px; overflow: hidden; display: inline-flex; }
+.pop-flag img { width: 100%; height: 100%; object-fit: cover; }
+.pop-logo { flex: 0 0 auto; width: 28px; height: 28px; border-radius: 7px; display: grid; place-items: center; background: rgba(255,255,255,.1); }
+.pop-logo svg { width: 18px; height: 18px; filter: brightness(0) invert(1); }
+.idc-pop { display: none !important; }
+
+/* Couverture moins haute : plus de contenu visible d'emblée */
+@media (min-width: 900px) {
+  .hero-strip-track:has(.hero-cover--portrait) { aspect-ratio: 3.9 / 1; max-height: 330px; }
+  .hero-strip-track { height: min(34vh, 330px); }
+}
+
+/* Mini-carte : boutons +/− aux angles plus serrés, icônes un peu plus petites */
+.minimap .maplibregl-ctrl-group { border-radius: 6px !important; }
+.minimap .maplibregl-ctrl-group button { width: 26px; height: 26px; }
+.minimap .maplibregl-ctrl-group button .maplibregl-ctrl-icon { background-size: 86% !important; }
+.minimap-label { border-radius: 5px; }
+.pop-logo { background: #fff; }
+.pop-logo svg { filter: none; }
+.guide .minimap .maplibregl-ctrl-top-right .maplibregl-ctrl-group { border-radius: 5px !important; overflow: hidden; }
+.guide .minimap .maplibregl-ctrl-group button { width: 25px !important; height: 25px !important; }
