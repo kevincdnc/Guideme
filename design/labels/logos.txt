@@ -1,0 +1,31 @@
+# fichier|nom du label|source|fond (blanc/sombre)
+## Patrimoine bâti et culturel
+monument-historique.svg|Monument historique|culture.gouv.fr (kit officiel MH)|blanc
+site-patrimonial-remarquable.svg|Site patrimonial remarquable|culture.gouv.fr (kit officiel SPR)|blanc
+architecture-contemporaine-remarquable.jpg|Architecture contemporaine remarquable|culture.gouv.fr|blanc
+maisons-des-illustres.jpg|Maisons des Illustres|culture.gouv.fr|blanc
+jardin-remarquable.svg|Jardin remarquable|culture.gouv.fr (kit officiel)|blanc
+musee-de-france.png|Musée de France|culture.gouv.fr (kit officiel)|blanc
+villes-pays-art-histoire.png|Villes et Pays d'art et d'histoire|culture.gouv.fr|blanc
+patrimoine-mondial-unesco.png|Patrimoine mondial (UNESCO)|unesco.org|blanc
+patrimoine-culturel-immateriel-unesco.png|Patrimoine culturel immatériel (UNESCO)|ich.unesco.org|blanc
+ordre-de-la-liberation.png|Compagnon de la Libération (Ordre de la Libération)|ordredelaliberation.fr|blanc
+## Nature et littoral
+grand-site-de-france.png|Grand Site de France|grandsitedefrance.com|blanc
+conservatoire-du-littoral-blanc.png|Conservatoire du littoral|conservatoire-du-littoral.fr|sombre
+natura-2000.jpg|Natura 2000|Commission européenne|blanc
+reserve-biosphere-mab.svg|Réserve de biosphère (UNESCO MAB)|Wikimedia Commons|blanc
+ramsar.svg|Site Ramsar (zones humides)|worldwetlandsday.org (Convention de Ramsar)|blanc
+geoparc-mondial-unesco.png|Géoparc mondial UNESCO|Wikimedia Commons|blanc
+reserves-naturelles-de-france.svg|Réserve naturelle|reserves-naturelles.org|blanc
+parc-naturel-marin-iroise.png|Parc naturel marin d'Iroise|parc-marin-iroise.fr|blanc
+pnr-armorique-blanc.png|Parc naturel régional d'Armorique|pnr-armorique.fr|sombre
+departement-finistere.jpg|Espace naturel sensible (Département du Finistère)|toutcommenceenfinistere.com|blanc
+## Tourisme et villages
+pavillon-bleu-blanc.svg|Pavillon Bleu|pavillonbleu.org|bleu
+plus-beaux-villages-de-france.svg|Les Plus Beaux Villages de France|les-plus-beaux-villages-de-france.org|blanc
+petites-cites-de-caractere.png|Petites Cités de Caractère|petitescitesdecaractere.com|blanc
+villes-et-villages-fleuris.svg|Villes et Villages Fleuris|villes-et-villages-fleuris.com|blanc
+qualite-tourisme.png|Qualité Tourisme (marque éteinte fin 2026)|atout-france.fr (charte graphique)|blanc
+-|Station classée de tourisme|pas de logo : panneau d'entrée réglementaire (arrêté du 16/09/2010)|vide
+-|Site classé|pas de logo officiel|vide
