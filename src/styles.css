@@ -3964,3 +3964,26 @@ details.sources[open] > summary { margin-bottom: 8px; }
   .tlx-card p { grid-column: 1 / -1; grid-row: 2; font-size: 14px; }
   .tlx-nav { grid-row: 1; grid-column: 2; }
 }
+
+/* ===== « Lire toute l'histoire » : bouton centré entre deux filets, le texte s'estompe au-dessus ===== */
+.story-cta { position: relative; display: flex; align-items: center; gap: 16px; margin: 6px 0 4px; }
+.story-cta::before, .story-cta::after { content: ''; flex: 1; height: 1px; background: linear-gradient(90deg, transparent, var(--line-2)); }
+.story-cta::after { background: linear-gradient(90deg, var(--line-2), transparent); }
+/* fondu sur la fin du texte tant que l'histoire est repliée */
+.story-cta:not(.is-open) { margin-top: -6px; }
+.story-cta:not(.is-open) > .story-toggle::before { content: ''; position: absolute; left: 0; right: 0; bottom: 100%; height: 70px; pointer-events: none; background: linear-gradient(180deg, transparent, var(--bg, #faf9f6)); }
+.story-cta .story-toggle { position: static; margin: 0; height: 44px; padding: 0 22px 0 24px; border-radius: 999px; border: 0; background: #111; color: #fff; font-size: 14.5px; font-weight: 650; box-shadow: 0 6px 16px -6px rgba(17,17,17,.45); transition: transform .15s, box-shadow .15s, background .15s; }
+.story-cta .story-toggle:hover { background: #000; transform: translateY(-1px); box-shadow: 0 10px 22px -8px rgba(17,17,17,.55); }
+.story-cta .story-toggle svg { transition: transform .2s; }
+.story-cta:not(.is-open) .story-toggle:hover svg { transform: rotate(90deg) translateX(2px) !important; }
+.story-cta.is-open .story-toggle { background: #fff; color: var(--ink); border: 1px solid var(--line-2); box-shadow: none; }
+
+/* ===== « Je l'ai déjà visité » : case plus fine, même contour que le bouton to-do ===== */
+.visit-btn .visit-box { border-width: 1.5px !important; border-color: var(--line-2) !important; }
+.guide-actions .action-btn:not(.share-btn):not(.is-checked):not(.is-on) { border-color: var(--line-2) !important; }
+
+/* ===== Carte d'identité : distinctions en logo coloré, sans fond (fond au survol seulement), plus serrées ===== */
+.idc-label { background: transparent !important; border: 0 !important; border-radius: 7px; transition: background .15s; }
+.idc-label:hover, .idc-label:focus-visible { background: var(--surface-2) !important; }
+.idc-rows dd.idc-labels { gap: 2px !important; }
+.visit-btn:not(.is-checked) .visit-box { border-color: rgba(17,17,17,.3) !important; }

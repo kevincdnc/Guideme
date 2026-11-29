@@ -6,7 +6,7 @@ import SafeImg from './SafeImg.jsx';
 import Brand from './Brand.jsx';
 import Hermine from './Hermine.jsx';
 import { TerritoryFlag } from './Territory.jsx';
-import { protectionsOf, PROT_TYPES, Logo as ProtLogo, LogoMono, tipOf } from './Protections.jsx';
+import { protectionsOf, PROT_TYPES, Logo as ProtLogo, tipOf } from './Protections.jsx';
 import TypeIcon from './TypeIcon.jsx';
 import { ADDRESSES } from '../data/addresses.js';
 
@@ -517,7 +517,7 @@ function IdentityCard({ place, onRoute }) {
           <div><dt>Distinctions</dt><dd className="idc-labels">
             {prots.map((x) => (
               <span key={x.type + (x.detail || '')} className="idc-label idc-hover" tabIndex={0} aria-label={tipOf(x)}>
-                <LogoMono type={x.type} />
+                <ProtLogo type={x.type} />
                 <span className="pop" role="tooltip">
                   <span className="pop-row">
                     <span className="pop-logo"><ProtLogo type={x.type} /></span>
@@ -1021,10 +1021,12 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
               </div>
             )}
             {storyHasMore && (
+              <div className={`story-cta ${storyFull ? 'is-open' : ''}`}>
               <button className="story-toggle" onClick={() => { if (storyFull) goTo(essentiel.id); setStoryOpen((v) => !v); }} aria-expanded={storyFull}>
                 {storyFull ? 'Réduire l\'histoire' : 'Lire toute l\'histoire'}
                 <Icon name="chevron" size={15} style={{ transform: storyFull ? 'rotate(-90deg)' : 'rotate(90deg)' }} />
               </button>
+              </div>
             )}
           </section>
         )}
