@@ -4248,3 +4248,12 @@ details.sources[open] > summary { margin-bottom: 8px; }
 
 /* ===== Médailles : toute la carte est cliquable ===== */
 .uniq-item { cursor: pointer; }
+/* Info-bulle : noir plein dès le bas du titre (83 % de la photo), dégradé progressif au-dessus, un peu plus soutenu */
+@media (hover: hover) {
+  .map[data-pop="t-tall"] .gm-marker.is-available:is(:hover, .is-pop) .gm-pop-img {
+    -webkit-mask: linear-gradient(180deg, #000 28%, rgba(0,0,0,.8) 46%, rgba(0,0,0,.5) 60%, rgba(0,0,0,.22) 73%, transparent 83%) !important;
+    mask: linear-gradient(180deg, #000 28%, rgba(0,0,0,.8) 46%, rgba(0,0,0,.5) 60%, rgba(0,0,0,.22) 73%, transparent 83%) !important; }
+  /* 4 px entre le repère agrandi et l'info-bulle */
+  .map .gm-marker.is-available:is(:hover, .is-pop):not(.pop-below) .gm-marker-label { translate: 0 2.8px; }
+  .map .gm-marker.is-available.pop-below:is(:hover, .is-pop) .gm-marker-label { translate: 0 -1.8px; }
+}
