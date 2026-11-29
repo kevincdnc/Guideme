@@ -3615,3 +3615,7 @@ details.sources[open] > summary { margin-bottom: 8px; }
   .map[data-pop="t-tall"] .gm-marker.is-available:hover .gm-pop-main > .gm-pop-head { margin-top: 0 !important; }
   .map .gm-marker.is-available:hover .gm-pop-commune { margin-top: 4px !important; }
 }
+/* La carte forme son propre empilement : un repère survolé (z-index élevé) ne passe jamais au-dessus de la fiche */
+.map { isolation: isolate; z-index: 0; }
+/* Fiche ouverte : plus d'info-bulle de carte qui traîne sous la souris */
+.app.has-guide .map .gm-marker:hover .gm-marker-label { visibility: hidden; }
