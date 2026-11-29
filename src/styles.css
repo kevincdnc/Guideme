@@ -4075,3 +4075,11 @@ details.sources[open] > summary { margin-bottom: 8px; }
     -webkit-mask: linear-gradient(180deg, #000 38%, rgba(0,0,0,.6) 58%, rgba(0,0,0,.18) 72%, transparent 80%) !important;
     mask: linear-gradient(180deg, #000 38%, rgba(0,0,0,.6) 58%, rgba(0,0,0,.18) 72%, transparent 80%) !important; }
 }
+
+/* Petites cartes : médaille jaune discrète à la place du trophée (même symbole que les records de la fiche) */
+.pc-records { color: #b98200 !important; font-weight: 700; display: inline-flex; align-items: center; gap: 3px; }
+.pc-records svg { fill: none !important; stroke: #e0a100 !important; }
+.pc-records svg path[fill] { fill: #e0a100 !important; stroke: none !important; }
+
+/* Barre latérale : compteurs (pépites, to-do, visités) sous les tags */
+.sidebar .sidebar-subrow { margin: 12px 0 4px; }

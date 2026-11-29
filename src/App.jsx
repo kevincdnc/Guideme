@@ -110,7 +110,7 @@ function PlaceCard({ place, selected, onOpen, onSelect, visited, onToggleVisited
         <h3>{soon ? place.shortTitle : <button className="pc-title" onClick={(e) => { e.stopPropagation(); onOpen(place.id); }}>{place.shortTitle}</button>}</h3>
         <span className="pc-meta">
           <span>{place.commune.split(' · ')[0].split(' & ')[0]}</span>
-          {place.records?.length > 0 && <span className="pc-records" title={`${place.records.length} record${place.records.length > 1 ? 's' : ''}`}><Icon name="trophySolid" size={13} /> {place.records.length}</span>}
+          {place.records?.length > 0 && <span className="pc-records" title={`${place.records.length} record${place.records.length > 1 ? 's' : ''}`}><Icon name="medal" size={14} stroke={2.2} /> {place.records.length}</span>}
         </span>
       </div>
       {soon ? <span className="pc-soon">Bientôt</span> : onToggleVisited && (
@@ -878,27 +878,27 @@ export default function App() {
           <header className="brand-bar"><Brand /><ProgressFlag visited={visited} onPick={select} onAccount={() => setAccount(true)} onTerritory={showTerritory} onOpenChange={() => mapRef.current?.goHome()} onFocusType={(id) => mapRef.current?.focusType(id)} /><ProfileMenu onOpen={open} onAccount={() => setAccount(true)} /></header>
           <div className="sidebar-intro">
             <h1>Connais-tu vraiment le Finistère ?</h1>
-            <div className="sidebar-subrow">
-              <p className="sidebar-sub"><b>{visible.length}</b> {countLabel(tag, visible.length, query)}{!tag && !query?.trim() && <> <span className="sidebar-made">made in Penn-ar-Bed</span></>}</p>
-              {(
-                <span className="sidebar-status">
-                  {visibleWanted > 0 && (
-                    <button className={`sidebar-visited sidebar-wanted ${tag === 'wanted' ? 'is-active' : ''}`} onClick={() => changeTag(tag === 'wanted' ? null : 'wanted')} aria-pressed={tag === 'wanted'}
-                      title={`${visibleWanted} dans ta to-do list`} aria-label={`${visibleWanted} dans ta to-do list`}>
-                      {visibleWanted} to-do <Icon name="star" size={13} stroke={2.2} />
-                    </button>
-                  )}
-                  {visibleVisited > 0 && (
-                    <button className={`sidebar-visited ${tag === 'visited' ? 'is-active' : ''}`} onClick={() => changeTag(tag === 'visited' ? null : 'visited')} aria-pressed={tag === 'visited'}
-                      title={`${visibleVisited} lieu${visibleVisited > 1 ? 'x' : ''} visité${visibleVisited > 1 ? 's' : ''}`} aria-label={`${visibleVisited} visité${visibleVisited > 1 ? 's' : ''}`}>
-                      {visibleVisited} visité{visibleVisited > 1 ? 's' : ''} <Icon name="check" size={13} stroke={2.8} />
-                    </button>
-                  )}
-                </span>
-              )}
-            </div>
           </div>
           <TagBar value={tag} onChange={changeTag} places={PLACES} visitedCount={allVisited.length} wantedCount={wanted.length} query={query} onQuery={setQuery} statusInMenu wrap />
+          <div className="sidebar-subrow">
+            <p className="sidebar-sub"><b>{visible.length}</b> {countLabel(tag, visible.length, query)}{!tag && !query?.trim() && <> <span className="sidebar-made">made in Penn-ar-Bed</span></>}</p>
+            {(
+              <span className="sidebar-status">
+                {visibleWanted > 0 && (
+                  <button className={`sidebar-visited sidebar-wanted ${tag === 'wanted' ? 'is-active' : ''}`} onClick={() => changeTag(tag === 'wanted' ? null : 'wanted')} aria-pressed={tag === 'wanted'}
+                    title={`${visibleWanted} dans ta to-do list`} aria-label={`${visibleWanted} dans ta to-do list`}>
+                    {visibleWanted} to-do <Icon name="star" size={13} stroke={2.2} />
+                  </button>
+                )}
+                {visibleVisited > 0 && (
+                  <button className={`sidebar-visited ${tag === 'visited' ? 'is-active' : ''}`} onClick={() => changeTag(tag === 'visited' ? null : 'visited')} aria-pressed={tag === 'visited'}
+                    title={`${visibleVisited} lieu${visibleVisited > 1 ? 'x' : ''} visité${visibleVisited > 1 ? 's' : ''}`} aria-label={`${visibleVisited} visité${visibleVisited > 1 ? 's' : ''}`}>
+                    {visibleVisited} visité{visibleVisited > 1 ? 's' : ''} <Icon name="check" size={13} stroke={2.8} />
+                  </button>
+                )}
+              </span>
+            )}
+          </div>
           <div className="sidebar-list">
             {visible.length === 0 && <p className="sidebar-empty">{tag === 'visited' ? 'Aucun spot coché pour l\'instant.' : `Aucun spot ne correspond à « ${query} ».`}</p>}
             {visible.map((p) => (
