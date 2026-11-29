@@ -3228,3 +3228,17 @@ details.sources[open] > summary { margin-bottom: 8px; }
   .map .gm-marker.is-available:hover .gm-pop-flag { flex: 0 0 32px !important; width: 32px !important; height: 32px !important; border-radius: 6px !important; }
   .map .gm-marker.is-available:hover .gm-pop-badges .prot-mini, .gm-marker.is-available:hover .gm-pop-badges > * { border-radius: 4px !important; }
 }
+
+/* Pages statiques (référencement) : fil d'Ariane et cartes, avant le chargement de l'app */
+.seo-crumbs { list-style: none; margin: 0 0 12px; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; font-size: 13px; color: var(--ink-3); }
+.seo-crumbs li + li::before { content: '›'; margin-right: 6px; }
+.seo-crumbs a { color: inherit; }
+.seo-article figure { margin: 16px 0; }
+.seo-article figcaption { font-size: 13px; color: var(--ink-3); }
+.seo-cards { list-style: none; padding: 0; display: grid; gap: 18px; }
+/* Chiffres clés : l'icône est dans le <dd> (HTML valide), replacée en haut de la carte */
+.keyfig { position: relative; }
+.keyfig dd .keyfig-ico { position: absolute; top: 18px; left: 18px; }
+.keyfig dt { margin-top: 22px; }
+/* Carte en attente de chargement : fond de mer */
+.map.map--loading { position: absolute; inset: 0; background: #b8e0ff; }

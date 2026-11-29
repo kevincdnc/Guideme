@@ -1,107 +1,262 @@
-// Plugin Vite : après le build, génère une vraie page HTML par lieu (lieu/<id>/index.html),
-// avec titre, description, balises de partage, données structurées et le contenu de la fiche
-// en HTML (lisible par les moteurs de recherche avant même le chargement de l'app),
-// plus sitemap.xml et robots.txt.
+// Plugin Vite : après le build, génère les pages statiques lues par les moteurs de recherche
+// avant même le chargement de l'app :
+//   - une page par lieu (lieu/<id>/index.html) : titre et description optimisés, balises de partage,
+//     données structurées (WebPage, TouristAttraction, BreadcrumbList), fil d'Ariane, contenu
+//     complet de la fiche, galerie d'images, adresse, liens internes ;
+//   - une page par pays (pays/<id>/index.html), hub qui liste ses lieux ;
+//   - l'accueil enrichi (liste de tous les lieux), sitemap.xml (dates et images), robots.txt, 404.html.
 import fs from 'node:fs';
 import path from 'node:path';
+import { execSync } from 'node:child_process';
 
 const esc = (s = '') => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
-function articleHtml(p, base, L) {
-  // Texte avec liens internes vers les autres fiches (1re mention de chaque lieu)
-  const { plan } = L.planLinks(p);
-  const T = (t) => {
-    const only = plan.get(t);
-    if (!only) return esc(t);
-    return L.splitLinks(t, p.id, new Set(), only).map((x) => (x.id ? `<a href="${base}lieu/${x.id}/">${esc(x.text)}</a>` : esc(x.text))).join('');
-  };
-  const sections = (p.sections || []).map((s) => `
-    <section>
-      <h2>${esc(s.title)}</h2>
-      ${(s.paragraphs || []).map((t) => `<p>${T(t)}</p>`).join('\n      ')}
-      ${s.anecdotes ? `<ol>${s.anecdotes.map((a) => `<li><h3>${esc(a.title)}</h3><p>${T(a.text)}</p></li>`).join('')}</ol>` : ''}
-    </section>`).join('');
-  const near = L.nearbyPlaces(p, 4);
-  const nearby = near.length
-    ? `<section><h2>À voir autour</h2><ul>${near.map((n) => `<li><a href="${base}lieu/${n.place.id}/">${esc(n.place.title)}</a> (${Math.round(n.km)} km)</li>`).join('')}</ul></section>`
-    : '';
-  const film = p.film
-    ? `<section><h2>Film d'archives : « ${esc(p.film.title)} » (${esc(p.film.year)})</h2>
-      <dl>${p.film.details.map((d) => `<dt>${esc(d.label)}</dt><dd>${esc(d.value)}</dd>`).join('')}</dl>
-      ${p.film.summary.map((t) => `<p>${esc(t)}</p>`).join('')}
-      <p><a href="${esc(p.film.page)}">Voir le film</a></p></section>`
-    : '';
-  const timeline = p.timeline?.length
-    ? `<section><h2>Repères</h2><ul>${p.timeline.map((t) => `<li><strong>${esc(t.year)}</strong> ${T(t.text)}</li>`).join('')}</ul></section>`
-    : '';
-  const practical = p.practical?.length
-    ? `<section><h2>Infos pratiques</h2><ul>${p.practical.map((t) => `<li><strong>${esc(t.title)}</strong> ${esc(t.text)}</li>`).join('')}</ul></section>`
-    : '';
-  return `<article class="seo-article">
-    <p><a href="${base}">guideme.bzh</a> › ${esc(p.commune)}</p>
-    <h1>${esc(p.title)}</h1>
-    <p>${esc(p.teaser)}</p>
-    ${p.hero ? `<img src="${esc(p.hero.src)}" alt="${esc(p.hero.alt)}" width="1280">` : ''}
-    <ul>${(p.facts || []).map((f) => `<li><strong>${esc(f.value)}</strong> ${esc(f.label)}</li>`).join('')}</ul>
-    ${sections}
-    ${film}
-    ${timeline}
-    ${practical}
-    ${nearby}
-    <section><h2>Sources</h2><ul>${(p.sources || []).map((s) => `<li><a href="${esc(s.url)}">${esc(s.label)}</a></li>`).join('')}</ul></section>
-  </article>`;
+// Date de dernière modification d'un fichier (git), sinon aujourd'hui
+function gitDate(file, first = false) {
+  try {
+    const out = execSync(`git log ${first ? '--diff-filter=A --format=%cI' : '-1 --format=%cI'} -- "${file}"`, { encoding: 'utf8' }).trim().split('\n');
+    return (first ? out[out.length - 1] : out[0]) || new Date().toISOString();
+  } catch { return new Date().toISOString(); }
+}
+
+// Dimensions d'une image WebP locale (en-tête du fichier), pour width/height
+function webpSize(file) {
+  try {
+    const b = fs.readFileSync(file);
+    const t = b.toString('ascii', 12, 16);
+    if (t === 'VP8X') return [1 + b.readUIntLE(24, 3), 1 + b.readUIntLE(27, 3)];
+    if (t === 'VP8 ') return [b.readUInt16LE(26) & 0x3fff, b.readUInt16LE(28) & 0x3fff];
+    if (t === 'VP8L') { const n = b.readUInt32LE(21); return [1 + (n & 0x3fff), 1 + ((n >> 14) & 0x3fff)]; }
+  } catch { /* image absente */ }
+  return null;
 }
 
 export default function prerender({ base, site }) {
   let outDir = 'dist';
+  const origin = new URL(site).origin;
+  const abs = (u) => (/^https?:/.test(u) ? u : `${origin}${u.startsWith('/') ? '' : '/'}${u}`);
   return {
     name: 'guideme-prerender',
     apply: 'build',
     configResolved(cfg) { outDir = cfg.build.outDir; },
     async closeBundle() {
-      const { PLACES } = await import(new URL('../src/data/places.js', import.meta.url).href + `?t=${Date.now()}`);
-      const L = await import(new URL('../src/data/links.js', import.meta.url).href);
+      const v = `?t=${Date.now()}`;
+      const { PLACES, REGIONS, GRANDS_PAYS, TAGS, regionOf, grandPaysOf } = await import(new URL('../src/data/places.js', import.meta.url).href + v);
+      const L = await import(new URL('../src/data/links.js', import.meta.url).href + v);
+      const { ADDRESSES } = await import(new URL('../src/data/addresses.js', import.meta.url).href + v);
+      const { seoTitle, seoDescription, BRAND } = await import(new URL('../src/data/seo.js', import.meta.url).href + v);
       const shell = fs.readFileSync(path.join(outDir, 'index.html'), 'utf8');
-      const urls = [site];
-      for (const p of PLACES.filter((x) => x.available)) {
-        const url = `${site}lieu/${p.id}/`;
-        urls.push(url);
-        const title = `${p.title} · guideme.bzh`;
-        const desc = p.teaser;
-        const ld = {
-          '@context': 'https://schema.org',
-          '@type': 'TouristAttraction',
-          name: p.title,
-          description: desc,
-          url,
-          image: p.hero?.src,
-          address: { '@type': 'PostalAddress', addressLocality: p.commune.split(' · ')[0], addressRegion: 'Finistère', addressCountry: 'FR' },
-          geo: { '@type': 'GeoCoordinates', latitude: p.coords[1], longitude: p.coords[0] },
-        };
-        const head = `
+      const places = PLACES.filter((x) => x.available);
+      const pubDir = path.resolve('public');
+      const sizeOf = (src) => {
+        if (/^https?:/.test(src)) return [1280, 853]; // vignettes Wikimedia en 1280 px de large (3:2 le plus souvent)
+        return webpSize(path.join(pubDir, src.replace(base, ''))) || [1280, 853];
+      };
+      const ORG = { '@type': 'Organization', '@id': `${site}#org`, name: BRAND, url: site, logo: { '@type': 'ImageObject', url: abs(`${base}icons/icon-512.png`), width: 512, height: 512 } };
+      const pageUrl = (p) => `${site}lieu/${p.id}/`;
+      const paysUrl = (r) => `${site}pays/${r.id}/`;
+      const sitemap = [];
+
+      // En-tête commun : titre, description, canonique, robots, partage
+      const head = ({ title, desc, url, img, imgAlt, type = 'website', ld, preload, modified }) => `
     <title>${esc(title)}</title>
     <meta name="description" content="${esc(desc)}" />
     <link rel="canonical" href="${url}" />
-    <meta property="og:type" content="article" />
-    <meta property="og:title" content="${esc(p.title)}" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta property="og:site_name" content="${BRAND}" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:type" content="${type}" />
+    <meta property="og:title" content="${esc(title)}" />
     <meta property="og:description" content="${esc(desc)}" />
     <meta property="og:url" content="${url}" />
-    ${p.hero ? `<meta property="og:image" content="${esc(p.hero.src)}" />` : ''}
+    ${modified ? `<meta property="article:modified_time" content="${modified}" />` : ''}
+    ${img ? `<meta property="og:image" content="${esc(abs(img))}" />
+    <meta property="og:image:width" content="${sizeOf(img)[0]}" />
+    <meta property="og:image:height" content="${sizeOf(img)[1]}" />
+    <meta property="og:image:alt" content="${esc(imgAlt || title)}" />` : ''}
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="application/ld+json">${JSON.stringify(ld)}</script>`;
-        const html = shell
-          .replace(/<title>[\s\S]*?<\/title>/, '')
-          .replace(/<meta name="description"[^>]*>/, '')
-          .replace('</head>', `${head}\n  </head>`)
-          .replace('<div id="root"></div>', `<div id="root">${articleHtml(p, base, L)}</div>`);
-        const dir = path.join(outDir, 'lieu', p.id);
-        fs.mkdirSync(dir, { recursive: true });
-        fs.writeFileSync(path.join(dir, 'index.html'), html);
+    <meta name="twitter:title" content="${esc(title)}" />
+    <meta name="twitter:description" content="${esc(desc)}" />
+    ${img ? `<meta name="twitter:image" content="${esc(abs(img))}" />
+    <meta name="twitter:image:alt" content="${esc(imgAlt || title)}" />` : ''}
+    ${preload ? `<link rel="preload" as="image" href="${esc(preload)}" fetchpriority="high" />` : ''}
+    <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>`;
+      const render = (h, body, keepLoader) => shell
+        .replace(keepLoader ? /^$/ : /\s*<link rel="preload" as="image" href="[^"]*loader-phare\.webp"[^>]*>/, '')
+        .replace(/<title>[\s\S]*?<\/title>/, '')
+        .replace(/<meta name="description"[^>]*>/, '')
+        .replace('</head>', `${h}\n  </head>`)
+        .replace('<div id="root"></div>', `<div id="root">${body}</div>`);
+      const write = (rel, html) => { const dir = path.join(outDir, rel); fs.mkdirSync(dir, { recursive: true }); fs.writeFileSync(path.join(dir, 'index.html'), html); };
+      const crumbsHtml = (items) => `<nav aria-label="Fil d'Ariane"><ol class="seo-crumbs">${items.map((c, i) => `<li>${i < items.length - 1 ? `<a href="${c.href}">${esc(c.name)}</a>` : `<span aria-current="page">${esc(c.name)}</span>`}</li>`).join('')}</ol></nav>`;
+      const crumbsLd = (items, id) => ({ '@type': 'BreadcrumbList', '@id': id, itemListElement: items.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: c.url })) });
+      const imgTag = (src, alt, eager) => { const [w, h] = sizeOf(src); return `<img src="${esc(src)}" alt="${esc(alt)}" width="${w}" height="${h}"${eager ? ' fetchpriority="high"' : ' loading="lazy" decoding="async"'}>`; };
+      const typeOf = (p) => TAGS.find((t) => t.id === (p.tags || [])[0]);
+      const ranked = (ids) => ids.map((id) => places.find((p) => p.id === id)).filter(Boolean);
+
+      // ---------- Pages de lieux ----------
+      for (const p of places) {
+        const url = pageUrl(p);
+        const region = regionOf(p.id);
+        const gp = grandPaysOf(region);
+        const a = ADDRESSES[p.id];
+        const title = seoTitle(p);
+        const desc = seoDescription(p);
+        const modified = gitDate(`src/data/places/${p.id}.js`);
+        const published = gitDate(`src/data/places/${p.id}.js`, true);
+        const { plan } = L.planLinks(p);
+        const T = (t) => {
+          const only = plan.get(t);
+          if (!only) return esc(t);
+          return L.splitLinks(t, p.id, new Set(), only).map((x) => (x.id ? `<a href="${base}lieu/${x.id}/">${esc(x.text)}</a>` : esc(x.text))).join('');
+        };
+        const imgs = [
+          ...(p.hero ? [{ src: p.hero.src, caption: p.hero.alt, credit: p.hero.credit }] : []),
+          ...(p.photos || []), ...(p.archives || []),
+        ].filter((m, i, arr) => arr.findIndex((x) => x.src === m.src) === i);
+        const crumbs = [
+          { name: 'Finistère', url: site, href: base },
+          ...(gp ? [{ name: gp.label, url: paysUrl(gp), href: `${base}pays/${gp.id}/` }] : []),
+          ...(region ? [{ name: region.label, url: paysUrl(region), href: `${base}pays/${region.id}/` }] : []),
+          { name: p.shortTitle, url },
+        ];
+        const story = p.sections.filter((s) => s.paragraphs?.length);
+        const anec = p.sections.filter((s) => s.anecdotes && !s.paragraphs);
+        const near = L.nearbyPlaces(p, 4);
+        const wiki = (p.sources || []).filter((s) => /wikipedia\.org\/wiki\//.test(s.url)).map((s) => s.url);
+        const type = typeOf(p);
+        const attrTypes = ['TouristAttraction', ...(['phare', 'histoire', 'prehistoire'].includes(type?.id) ? ['LandmarksOrHistoricalBuildings'] : [])];
+        const body = `<article class="seo-article">
+    ${crumbsHtml(crumbs)}
+    <h1>${esc(p.title)}</h1>
+    <p>${esc(p.teaser)}</p>
+    ${imgs[0] ? `<figure>${imgTag(imgs[0].src, imgs[0].caption, true)}<figcaption>${esc(imgs[0].caption)} · ${esc(imgs[0].credit)}</figcaption></figure>` : ''}
+    <dl>${(p.facts || []).map((f) => `<dt>${esc(f.value)}</dt><dd>${esc(f.label)}</dd>`).join('')}</dl>
+    ${p.records?.length ? `<section><h2>Hors norme</h2><ul>${p.records.map((r) => `<li><strong>${esc(r.title)}</strong> ${esc(r.text || '')}${r.more ? ` ${T(r.more)}` : ''}</li>`).join('')}</ul></section>` : ''}
+    ${story.map((s, i) => `<section><h2>${esc(i === 0 ? "L'essentiel" : s.title)}</h2>${s.paragraphs.map((t) => `<p>${T(t)}</p>`).join('')}</section>`).join('\n    ')}
+    ${p.timeline?.length ? `<section><h2>Repères</h2><ul>${p.timeline.map((t) => `<li><strong>${esc(t.year)}</strong> ${T(t.text)}</li>`).join('')}</ul></section>` : ''}
+    ${anec.map((s) => `<section><h2>${esc(s.title)}</h2><ol>${s.anecdotes.map((x) => `<li><h3>${esc(x.title)}</h3><p>${T(x.text)}</p></li>`).join('')}</ol></section>`).join('')}
+    ${p.funFact ? `<aside><h2>Le saviez-vous ?</h2><h3>${esc(p.funFact.title)}</h3><p>${T(p.funFact.text)}</p></aside>` : ''}
+    ${p.film ? `<section><h2>Film d'archives : « ${esc(p.film.title)} » (${esc(p.film.year)})</h2><dl>${p.film.details.map((d) => `<dt>${esc(d.label)}</dt><dd>${esc(d.value)}</dd>`).join('')}</dl>${p.film.summary.map((t) => `<p>${esc(t)}</p>`).join('')}<p><a href="${esc(p.film.page)}">Voir le film</a></p></section>` : ''}
+    ${imgs.length > 1 ? `<section><h2>Photos et archives</h2>${imgs.slice(1).map((m) => `<figure>${imgTag(m.src, m.caption)}<figcaption>${m.year ? `${esc(m.year)} · ` : ''}${esc(m.caption)} · ${esc(m.credit)}</figcaption></figure>`).join('')}</section>` : ''}
+    <section><h2>Infos pratiques</h2>
+      ${a ? `<address>${esc(a.line)}${a.commune ? `, ${esc(a.cp)} ${esc(a.commune)}` : ''}, Finistère, Bretagne</address>` : ''}
+      ${p.practical?.length ? `<ul>${p.practical.map((t) => `<li><strong>${esc(t.title)}.</strong> ${esc(t.text)}</li>`).join('')}</ul>` : ''}
+      <p><a href="https://www.google.com/maps/dir/?api=1&amp;destination=${p.coords[1]},${p.coords[0]}" rel="nofollow">Itinéraire vers ${esc(p.shortTitle)}</a></p>
+    </section>
+    ${near.length ? `<section><h2>À voir autour de ${esc(p.shortTitle)}</h2><ul>${near.map((n) => `<li><a href="${base}lieu/${n.place.id}/">${esc(n.place.title)}</a>, à ${Math.max(1, Math.round(n.km))} km : ${esc(n.place.teaser.split(/(?<=[.!?])\s/)[0])}</li>`).join('')}</ul></section>` : ''}
+    ${region ? `<p><a href="${base}pays/${region.id}/">Tous les lieux à voir dans le ${esc(region.label)}</a> · <a href="${base}">Carte des spots du Finistère</a></p>` : ''}
+    <section><h2>Sources</h2><ul>${(p.sources || []).map((s) => `<li><a href="${esc(s.url)}" rel="nofollow noopener">${esc(s.label)}</a></li>`).join('')}</ul></section>
+  </article>`;
+        const ld = {
+          '@context': 'https://schema.org',
+          '@graph': [
+            ORG,
+            {
+              '@type': 'WebPage', '@id': `${url}#page`, url, name: title, description: desc, inLanguage: 'fr-FR',
+              isPartOf: { '@type': 'WebSite', '@id': `${site}#site`, name: BRAND, url: site, publisher: { '@id': `${site}#org` } },
+              ...(imgs[0] ? { primaryImageOfPage: { '@type': 'ImageObject', url: abs(imgs[0].src) } } : {}),
+              datePublished: published, dateModified: modified,
+              publisher: { '@id': `${site}#org` }, author: { '@id': `${site}#org` },
+              breadcrumb: { '@id': `${url}#crumbs` }, about: { '@id': `${url}#lieu` },
+              speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', '.seo-article > p'] },
+            },
+            {
+              '@type': attrTypes, '@id': `${url}#lieu`, name: p.shortTitle, alternateName: p.title, description: p.teaser, url,
+              image: imgs.slice(0, 8).map((m) => ({ '@type': 'ImageObject', url: abs(m.src), caption: m.caption, creditText: m.credit, width: sizeOf(m.src)[0], height: sizeOf(m.src)[1] })),
+              geo: { '@type': 'GeoCoordinates', latitude: p.coords[1], longitude: p.coords[0] },
+              hasMap: `https://www.openstreetmap.org/?mlat=${p.coords[1]}&mlon=${p.coords[0]}#map=14/${p.coords[1]}/${p.coords[0]}`,
+              address: { '@type': 'PostalAddress', streetAddress: a?.line, postalCode: a?.cp, addressLocality: a?.commune || p.commune.split(' · ')[0], addressRegion: 'Bretagne', addressCountry: 'FR' },
+              containedInPlace: region
+                ? { '@type': 'AdministrativeArea', name: region.label, url: paysUrl(region), containedInPlace: { '@type': 'AdministrativeArea', name: 'Finistère', containedInPlace: { '@type': 'AdministrativeArea', name: 'Bretagne' } } }
+                : { '@type': 'AdministrativeArea', name: 'Finistère' },
+              ...(wiki.length ? { sameAs: wiki } : {}),
+              ...(p.labels?.length ? { keywords: p.labels.join(', ') } : {}),
+              ...(type ? { touristType: type.label } : {}),
+            },
+            crumbsLd(crumbs, `${url}#crumbs`),
+          ],
+        };
+        write(path.join('lieu', p.id), render(head({ title, desc, url, img: imgs[0]?.src, imgAlt: imgs[0]?.caption, type: 'article', ld, preload: imgs[0]?.src, modified }), body));
+        sitemap.push({ url, lastmod: modified, images: imgs.slice(0, 10) });
       }
-      fs.writeFileSync(path.join(outDir, 'sitemap.xml'),
-        `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${u}</loc></url>`).join('\n')}\n</urlset>\n`);
-      fs.writeFileSync(path.join(outDir, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${site}sitemap.xml\n`);
-      console.log(`prerender : ${urls.length - 1} pages de lieux + sitemap.xml`);
+
+      // ---------- Pages « pays » (hubs) ----------
+      const card = (p) => `<li><a href="${base}lieu/${p.id}/">${p.hero ? imgTag(p.hero.src, p.hero.alt) : ''}<strong>${esc(p.title)}</strong></a><p>${esc(p.commune.split(' · ')[0])} · ${esc(typeOf(p)?.label || '')}. ${esc(p.teaser)}</p></li>`;
+      let hubs = 0;
+      const hub = (r, list, parent) => {
+        hubs += 1;
+        const url = paysUrl(r);
+        const n = list.length;
+        const title = [`Que voir dans le ${r.label} ? ${n} lieux à découvrir | ${BRAND}`, `${r.label} : ${n} lieux à découvrir | ${BRAND}`].find((t) => t.length <= 65) || `${r.label} | ${BRAND}`;
+        let desc = `${n} lieux à voir dans le ${r.label} (Finistère) : ${list.slice(0, 4).map((p) => p.shortTitle).join(', ')}… Histoire, anecdotes et infos pratiques.`;
+        if (desc.length > 155) desc = `${n} lieux à voir dans le ${r.label} (Finistère) : ${list.slice(0, 2).map((p) => p.shortTitle).join(', ')}… Histoire, anecdotes et infos pratiques.`;
+        const crumbs = [{ name: 'Finistère', url: site, href: base }, ...(parent ? [{ name: parent.label, url: paysUrl(parent), href: `${base}pays/${parent.id}/` }] : []), { name: r.label, url }];
+        const subs = r.pays?.filter((x) => x.ids.some((id) => places.some((p) => p.id === id)));
+        const body = `<header class="seo-top"><a class="seo-brand" href="${base}">GuideMe<span>.bzh</span></a><a class="seo-map" href="${base}">Voir la carte</a></header>
+  <article class="seo-article">
+    ${crumbsHtml(crumbs)}
+    <h1>Que voir dans le ${esc(r.label)} ?</h1>
+    <p>${n} lieux du ${esc(r.label)}, ${parent ? `en ${esc(parent.label)}, ` : ''}dans le Finistère, racontés par guideme.bzh : leur histoire, leurs anecdotes, des photos d'archives et les infos pratiques pour y aller.</p>
+    ${subs?.length ? `<h2>Les pays du ${esc(r.label)}</h2><ul>${subs.map((x) => `<li><a href="${base}pays/${x.id}/">${esc(x.label)}</a></li>`).join('')}</ul>` : ''}
+    <h2>Les lieux à découvrir</h2>
+    <ol class="seo-cards">${list.map(card).join('')}</ol>
+    <p><a href="${base}">Voir tous les spots sur la carte du Finistère</a></p>
+  </article>`;
+        const ld = {
+          '@context': 'https://schema.org',
+          '@graph': [
+            ORG,
+            { '@type': 'CollectionPage', '@id': `${url}#page`, url, name: title, description: desc, inLanguage: 'fr-FR', publisher: { '@id': `${site}#org` }, breadcrumb: { '@id': `${url}#crumbs` }, mainEntity: { '@id': `${url}#list` } },
+            { '@type': 'ItemList', '@id': `${url}#list`, name: `Que voir dans le ${r.label}`, numberOfItems: n, itemListElement: list.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: pageUrl(p), name: p.shortTitle })) },
+            crumbsLd(crumbs, `${url}#crumbs`),
+          ],
+        };
+        const img = list.find((p) => p.hero)?.hero;
+        write(path.join('pays', r.id), render(head({ title, desc, url, img: img?.src, imgAlt: img?.alt, ld }), body));
+        const lastmod = list.map((p) => gitDate(`src/data/places/${p.id}.js`)).sort().pop();
+        sitemap.push({ url, lastmod, images: [] });
+      };
+      REGIONS.forEach((r) => { const list = ranked(r.ids); if (list.length) hub(r, list, grandPaysOf(r)); });
+      GRANDS_PAYS.forEach((g) => { const list = ranked(g.ids); if (list.length) hub(g, list, null); });
+
+      // ---------- Accueil : contenu indexable ----------
+      {
+        const n = places.length;
+        const title = `Que voir dans le Finistère ? ${n} spots à découvrir | ${BRAND}`;
+        const desc = 'Carte interactive des lieux à voir dans le Finistère : pointe du Raz, phares, île de Sein, Locronan… Histoire, anecdotes, archives et guide audio.';
+        const body = `<article class="seo-article">
+    <h1>Que voir dans le Finistère ?</h1>
+    <p>guideme.bzh raconte les lieux emblématiques du Finistère : leur histoire, leurs anecdotes insolites, des photos d'archives, un guide audio et les infos pratiques pour y aller. ${n} spots à découvrir sur la carte.</p>
+    ${GRANDS_PAYS.map((g) => `<section><h2><a href="${base}pays/${g.id}/">${esc(g.label)}</a></h2>${g.pays.filter((r) => ranked(r.ids).length).map((r) => `<h3><a href="${base}pays/${r.id}/">${esc(r.label)}</a></h3><ul>${ranked(r.ids).map((p) => `<li><a href="${base}lieu/${p.id}/">${esc(p.title)}</a> · ${esc(p.commune.split(' · ')[0])}</li>`).join('')}</ul>`).join('')}</section>`).join('')}
+  </article>`;
+        const ld = {
+          '@context': 'https://schema.org',
+          '@graph': [
+            ORG,
+            { '@type': 'WebSite', '@id': `${site}#site`, url: site, name: BRAND, description: desc, inLanguage: 'fr-FR', publisher: { '@id': `${site}#org` } },
+            { '@type': 'ItemList', name: 'Que voir dans le Finistère', numberOfItems: n, itemListElement: places.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: pageUrl(p), name: p.shortTitle })) },
+          ],
+        };
+        const img = places[0]?.hero;
+        fs.writeFileSync(path.join(outDir, 'index.html'), render(head({ title, desc, url: site, img: img?.src, imgAlt: img?.alt, ld }), body, true));
+        sitemap.unshift({ url: site, lastmod: gitDate('src/data/places'), images: [] });
+      }
+
+      // ---------- 404 (GitHub Pages) ----------
+      fs.writeFileSync(path.join(outDir, '404.html'), shell
+        .replace(/<title>[\s\S]*?<\/title>/, `<title>Page introuvable | ${BRAND}</title>`)
+        .replace('</head>', '    <meta name="robots" content="noindex" />\n  </head>')
+        .replace('<div id="root"></div>', `<div id="root"><article class="seo-article"><h1>Page introuvable</h1><p><a href="${base}">Retour à la carte des spots du Finistère</a></p></article></div>`));
+
+      // ---------- sitemap.xml (avec images) et robots.txt ----------
+      fs.writeFileSync(path.join(outDir, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+${sitemap.map((s) => `  <url><loc>${s.url}</loc><lastmod>${s.lastmod}</lastmod>${s.images.map((m) => `<image:image><image:loc>${esc(abs(m.src))}</image:loc></image:image>`).join('')}</url>`).join('\n')}
+</urlset>
+`);
+      fs.writeFileSync(path.join(outDir, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: ${base}admin/\n\nSitemap: ${site}sitemap.xml\n`);
+      console.log(`prerender : ${places.length} pages de lieux, ${hubs} pages de pays, accueil, sitemap.xml (${sitemap.length} URL)`);
     },
   };
 }

@@ -1,0 +1,12 @@
+// Démarrage de l'app, chargé après l'affichage de la page statique (contenu prérendu) :
+// polices, styles, React, carte. Ainsi le premier affichage n'attend pas ~1,5 Mo de JavaScript.
+import { createRoot } from 'react-dom/client';
+import '@fontsource-variable/inter';
+import '@fontsource/mochiy-pop-one/latin-400.css';
+import '@fontsource-variable/rubik';
+import './styles.css';
+import App from './App.jsx';
+
+// Une seule app : l'adresse lieu/<id>/ (page générée au build pour le référencement)
+// ouvre la carte avec la fiche du lieu par-dessus.
+createRoot(document.getElementById('root')).render(<App />);

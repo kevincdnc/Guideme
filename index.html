@@ -11,7 +11,40 @@
     <meta name="description" content="Guides de lieux du Finistère : histoire, anecdotes insolites, archives et lecture audio. Pointe du Raz, phare de la Vieille…" />
     <link rel="icon" href="/icons/icon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
-    <title>guideme.bzh — Guides du Finistère</title>
+    <style>
+      /* Styles minimaux de la page statique (affichée avant le chargement de l'app) */
+      html { background: #fbfaf6; }
+      body { margin: 0; color: #111; font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+      .seo-article { max-width: 760px; margin: 0 auto; padding: 28px 20px 60px; font-size: 17px; line-height: 1.6; color: #404040; }
+      .seo-article h1 { font-size: 34px; line-height: 1.15; color: #111; margin: 8px 0 14px; letter-spacing: -0.02em; }
+      .seo-article h2 { font-size: 22px; color: #111; margin: 34px 0 10px; }
+      .seo-article h3 { font-size: 17px; color: #111; margin: 16px 0 4px; }
+      .seo-article a { color: #0051c7; }
+      .seo-article img { display: block; width: 100%; height: auto; border-radius: 12px; background: #eee; }
+      .seo-article figure { margin: 18px 0; }
+      .seo-article > figure:first-of-type img { aspect-ratio: 1 / 1; object-fit: cover; }
+      @media (min-width: 700px) { .seo-article > figure:first-of-type img { aspect-ratio: 16 / 10; } }
+      .seo-article figcaption { font-size: 13px; color: #737373; margin-top: 6px; }
+      .seo-crumbs { list-style: none; margin: 0 0 6px; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; font-size: 13px; color: #737373; }
+      .seo-crumbs li + li::before { content: '›'; margin-right: 6px; }
+      .seo-crumbs a { color: inherit; }
+      .seo-cards { list-style: none; padding: 0; display: grid; gap: 22px; }
+      .seo-article dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; }
+      .seo-article dt { font-weight: 700; color: #111; }
+      .seo-article dd { margin: 0; }
+      /* Pages « pays » (statiques) : en-tête et cartes de lieux */
+      .seo-top { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 20px; background: #111; }
+      .seo-brand { color: #fff; font-weight: 800; font-size: 20px; text-decoration: none; letter-spacing: -0.01em; }
+      .seo-brand span { color: #9aa3b2; font-weight: 600; }
+      .seo-map { color: #111; background: #fff; border-radius: 8px; padding: 8px 14px; font-weight: 700; font-size: 14px; text-decoration: none; }
+      .seo-cards li { display: block; }
+      .seo-cards a { display: block; color: #111; text-decoration: none; }
+      .seo-cards img { aspect-ratio: 16 / 9; object-fit: cover; margin-bottom: 10px; }
+      .seo-cards strong { font-size: 20px; line-height: 1.25; }
+      .seo-cards p { margin: 4px 0 0; font-size: 15px; color: #555; }
+      @media (min-width: 700px) { .seo-cards { grid-template-columns: 1fr 1fr; } }
+    </style>
+    <title>Que voir dans le Finistère ? Les spots à découvrir | guideme.bzh</title>
   </head>
   <body>
     <div id="root"></div>

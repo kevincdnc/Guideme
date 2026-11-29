@@ -13,7 +13,6 @@ import { ADDRESSES } from '../data/addresses.js';
 const BASE = import.meta.env.BASE_URL;
 import { useSpeech } from '../hooks/useSpeech.js';
 import { useVisited, useFavorites } from '../hooks/useVisited.js';
-import maplibregl from 'maplibre-gl';
 import MAP_STYLE from '../data/mapFonts.js';
 import { FINISTERE_BOUNDS, TAGS, regionOf } from '../data/places.js';
 import { useLinkify, go } from './links.jsx';
@@ -175,28 +174,38 @@ function MiniMap({ place, overview }) {
   const ref = useRef(null);
   useEffect(() => {
     if (!ref.current) return undefined;
-    let map;
-    try {
-      map = new maplibregl.Map({
-        container: ref.current, style: MAP_STYLE,
-        ...(overview ? { bounds: FINISTERE_BOUNDS, fitBoundsOptions: { padding: 14 } } : { center: place.coords, zoom: place.miniZoom || 10.4 }),
-        interactive: true, dragRotate: false, pitchWithRotate: false, touchPitch: false, cooperativeGestures: false,
-        minZoom: 6.5, maxZoom: 15, attributionControl: false, fadeDuration: 0,
+    let map, alive = true;
+    // La carte (maplibre) n'est chargée et créée que lorsque l'encart approche de l'écran
+    const io = new IntersectionObserver(([e]) => {
+      if (!e.isIntersecting) return;
+      io.disconnect();
+      import('maplibre-gl').then(({ default: maplibregl }) => {
+        if (!alive || !ref.current) return;
+        try {
+          map = new maplibregl.Map({
+            container: ref.current, style: MAP_STYLE,
+            ...(overview ? { bounds: FINISTERE_BOUNDS, fitBoundsOptions: { padding: 14 } } : { center: place.coords, zoom: place.miniZoom || 10.4 }),
+            interactive: true, dragRotate: false, pitchWithRotate: false, touchPitch: false, cooperativeGestures: false,
+            minZoom: 6.5, maxZoom: 15, attributionControl: false, fadeDuration: 0,
+          });
+          map.touchZoomRotate.disableRotation();
+          map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
+          // Le reste de la Bretagne grisé, la limite du Finistère dessinée (comme sur la grande carte)
+          map.on('load', () => {
+            const first = map.getStyle().layers.find((l) => l.type === 'symbol')?.id;
+            map.addSource('finistere', { type: 'geojson', data: FINISTERE_MASK, tolerance: 0.6 });
+            map.addLayer({ id: 'hors-finistere', type: 'fill', source: 'finistere', filter: ['==', ['get', 'role'], 'voisins'], paint: { 'fill-color': '#111111', 'fill-opacity': 0.16 } }, first);
+            map.addLayer({ id: 'finistere-limite', type: 'line', source: 'finistere', filter: ['==', ['get', 'role'], 'limite'], layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#7c3aed', 'line-width': 1.6, 'line-dasharray': [2, 2] } }, first);
+          });
+          const el = document.createElement('div');
+          el.className = 'minimap-pin';
+          new maplibregl.Marker({ element: el }).setLngLat(place.coords).addTo(map);
+          el.removeAttribute('aria-label'); el.setAttribute('aria-hidden', 'true');
+        } catch (err) { /* WebGL indisponible : la carte reste vide */ }
       });
-      map.touchZoomRotate.disableRotation();
-      map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
-      // Le reste de la Bretagne grisé, la limite du Finistère dessinée (comme sur la grande carte)
-      map.on('load', () => {
-        const first = map.getStyle().layers.find((l) => l.type === 'symbol')?.id;
-        map.addSource('finistere', { type: 'geojson', data: FINISTERE_MASK, tolerance: 0.6 });
-        map.addLayer({ id: 'hors-finistere', type: 'fill', source: 'finistere', filter: ['==', ['get', 'role'], 'voisins'], paint: { 'fill-color': '#111111', 'fill-opacity': 0.16 } }, first);
-        map.addLayer({ id: 'finistere-limite', type: 'line', source: 'finistere', filter: ['==', ['get', 'role'], 'limite'], layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#7c3aed', 'line-width': 1.6, 'line-dasharray': [2, 2] } }, first);
-      });
-      const el = document.createElement('div');
-      el.className = 'minimap-pin';
-      new maplibregl.Marker({ element: el }).setLngLat(place.coords).addTo(map);
-    } catch (e) { /* WebGL indisponible : la carte reste vide */ }
-    return () => map?.remove();
+    }, { rootMargin: '300px' });
+    io.observe(ref.current);
+    return () => { alive = false; io.disconnect(); map?.remove(); };
   }, [place, overview]);
   return (
     <div className={`minimap ${overview ? 'minimap--overview' : ''}`} aria-label={`Carte : ${place.shortTitle}`}>
@@ -774,16 +783,19 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
             <dl className={`keyfigs keyfigs--n${Math.min(place.facts.length, 4)}`} aria-label="Chiffres clés">
               {place.facts.slice(0, 4).map((f, i) => (
                 <div key={f.label} className={`keyfig keyfig--${f.icon || factIcon(f)} ${isDate(f.value) ? 'is-date' : ''} ${String(f.value).length > 5 ? 'is-long' : ''}`}>
-                  {factImages[i] && <span className="keyfig-bg" style={{ backgroundImage: `url("${factImages[i]}")` }} aria-hidden="true" />}
-                  <span className="keyfig-ico"><Icon name={f.icon || factIcon(f)} size={15} /></span>
                   <dt>{f.value}</dt>
-                  <dd>{f.label}</dd>
-                  {factInfo(place, f) && (
-                    <span className="keyfig-info" tabIndex={0} aria-label={factInfo(place, f)}>
-                      <span aria-hidden="true">i</span>
-                      <span className="keyfig-tip" role="tooltip">{factInfo(place, f)}</span>
-                    </span>
-                  )}
+                  {/* dans un <dl>, seuls <dt> et <dd> sont permis : décor et bulle d'info vont dans le <dd> (positionnés sur la carte) */}
+                  <dd>
+                    {f.label}
+                    {factImages[i] && <span className="keyfig-bg" style={{ backgroundImage: `url("${factImages[i]}")` }} aria-hidden="true" />}
+                    <span className="keyfig-ico" aria-hidden="true"><Icon name={f.icon || factIcon(f)} size={15} /></span>
+                    {factInfo(place, f) && (
+                      <span className="keyfig-info" tabIndex={0} aria-label={factInfo(place, f)}>
+                        <span aria-hidden="true">i</span>
+                        <span className="keyfig-tip" role="tooltip">{factInfo(place, f)}</span>
+                      </span>
+                    )}
+                  </dd>
                 </div>
               ))}
             </dl>

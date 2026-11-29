@@ -1,5 +1,7 @@
-import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
-import MapView from './components/MapView.jsx';
+import { seoTitle, seoDescription } from './data/seo.js';
+import { lazy, Suspense, useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
+// Carte chargée à part (maplibre pèse ~800 Ko) : elle ne bloque pas l'affichage des fiches
+const MapView = lazy(() => import('./components/MapView.jsx'));
 import Guide from './components/Guide.jsx';
 import Icon from './components/Icon.jsx';
 import TypeIcon from './components/TypeIcon.jsx';
@@ -17,6 +19,10 @@ function readRoute() {
   const m = location.pathname.slice(BASE.length - 1).match(/^\/lieu\/([\w-]+)\/?$/) || location.hash.match(/^#\/lieu\/([\w-]+)/);
   return m && getPlace(m[1])?.available ? m[1] : null;
 }
+// Arrivée directe sur une fiche (lien partagé, moteur de recherche) : pas d'écran de chargement,
+// la fiche s'affiche tout de suite et la carte se prépare derrière.
+const LANDED_ON_PLACE = typeof window !== 'undefined' && !!readRoute();
+if (LANDED_ON_PLACE) window.__gmLoaderDone = true;
 
 function useIsDesktop() {
   const q = '(min-width: 900px)';
@@ -662,6 +668,9 @@ export default function App() {
   const [markerSize, setMarkerSizeState] = useState(() => { try { const v = localStorage.getItem('guideme:markers-mode'); return ['app', 'bd'].includes(v) ? v : 'medium'; } catch { return 'medium'; } });
   const setMarkerSize = (v) => { setMarkerSizeState(v); try { localStorage.setItem('guideme:markers-mode', v); } catch { /* ignore */ } };
   const desktop = useIsDesktop();
+  // Arrivée sur une fiche depuis un mobile : la carte, cachée derrière la fiche, n'est créée
+  // qu'au retour vers la carte (affichage de la fiche plus rapide, moins de calcul au chargement)
+  const [mapOn, setMapOn] = useState(() => !LANDED_ON_PLACE || window.matchMedia('(min-width: 900px)').matches);
   const mapRef = useRef(null);
   const railRef = useRef(null);
   const railWrapRef = useRef(null);
@@ -678,6 +687,7 @@ export default function App() {
   const [selected, setSelected] = useState(() => readRoute());
   const fromRail = useRef(false);
   const place = route ? getPlace(route) : null;
+  useEffect(() => { if (!place) setMapOn(true); }, [place]);
   const [visited, toggleVisited] = useVisited();
   const [wanted, toggleWanted] = useFavorites();
   const visitedRef = useRef(visited);
@@ -724,7 +734,15 @@ export default function App() {
   // Ancienne adresse #/lieu/<id> : on passe à la vraie page /lieu/<id>/
   useEffect(() => { if (route && location.hash) history.replaceState(null, '', `${BASE}lieu/${route}/`); }, []);
   // Titre de l'onglet
-  useEffect(() => { document.title = place ? `${place.title} · guideme.bzh` : 'guideme.bzh · Les spots emblématiques du Finistère'; }, [place]);
+  // Titre de l'onglet, description et adresse canonique : les mêmes que les pages statiques (src/data/seo.js)
+  useEffect(() => {
+    const homeTitle = 'Que voir dans le Finistère ? Les spots à découvrir | guideme.bzh';
+    document.title = place ? seoTitle(place) : homeTitle;
+    const set = (sel, make, attr, val) => { let el = document.head.querySelector(sel); if (!el) { el = make(); document.head.appendChild(el); } el.setAttribute(attr, val); };
+    const site = `${location.origin}${BASE}`;
+    set('link[rel="canonical"]', () => Object.assign(document.createElement('link'), { rel: 'canonical' }), 'href', place ? `${site}lieu/${place.id}/` : site);
+    if (place) set('meta[name="description"]', () => Object.assign(document.createElement('meta'), { name: 'description' }), 'content', seoDescription(place));
+  }, [place]);
 
   // Desktop : la fiche se pose par-dessus la navigation, la carte reste visible à droite
   const panelW = desktop ? Math.round(Math.max(560, Math.min(window.innerWidth * 0.44, 680))) : 0;
@@ -817,8 +835,8 @@ export default function App() {
 
   return (
     <div ref={appRef} className={`app ${place ? 'has-guide' : ''} ${tag === 'visited' ? 'is-visited-filter' : ''}`} style={{ '--panel-w': `${panelW}px` }}>
-      <BrandLoader />
-      <MapView markerSize={markerSize} onZoomChange={zoomStore.set} ref={mapRef} places={PLACES} selectedId={selected} onSelect={select} padding={padding} pois={selected ? getPlace(selected)?.pois : null} visibleIds={visible.map((p) => p.id)} visitedIds={visited} onToggleVisited={toggleVisited} wantedIds={wanted} onToggleWanted={toggleWanted} onOpenPlace={open} />
+      {!LANDED_ON_PLACE && <BrandLoader />}
+      {mapOn ? <Suspense fallback={<div className="map map--loading" aria-hidden="true" />}><MapView markerSize={markerSize} onZoomChange={zoomStore.set} ref={mapRef} places={PLACES} selectedId={selected} onSelect={select} padding={padding} pois={selected ? getPlace(selected)?.pois : null} visibleIds={visible.map((p) => p.id)} visitedIds={visited} onToggleVisited={toggleVisited} wantedIds={wanted} onToggleWanted={toggleWanted} onOpenPlace={open} /></Suspense> : <div className="map map--loading" aria-hidden="true" />}
 
       {!desktop && !place && (
         <header className="topbar">

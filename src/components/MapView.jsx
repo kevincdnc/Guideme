@@ -370,6 +370,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       const el = document.createElement('div');
       el.className = 'gm-me';
       m.__me = new maplibregl.Marker({ element: el }).setLngLat(c).addTo(m);
+      el.setAttribute('aria-label', 'Ma position');
     } else m.__me.setLngLat(c);
   }
   function watchMe(fly) {
@@ -534,7 +535,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       });
       // Noms de villes hors du Finistère : en retrait (plus transparents)
       m.getStyle().layers.filter((l) => /^label_(city|town|village|other)/.test(l.id)).forEach((l) => {
-        try { m.setPaintProperty(l.id, 'text-opacity', ['case', ['within', FINISTERE_ZONE], 1, 0.4]); } catch (e) { /* expression non prise en charge */ }
+        try { m.setPaintProperty(l.id, 'text-opacity', ['case', ['within', FINISTERE_ZONE.geometries ? FINISTERE_ZONE.geometries[0] : FINISTERE_ZONE], 1, 0.4]); } catch (e) { /* expression non prise en charge */ }
       });
       // Territoire mis en avant depuis la popup de progression (caché par défaut)
       const EMPTY = { type: 'FeatureCollection', features: [] };
@@ -574,6 +575,8 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       const mk = new maplibregl.Marker({ element: markerEl(p, (id) => onSelectRef.current(id, true), (id) => onToggleRef.current?.(id), (id) => onWantRef.current?.(id), (id) => onOpenRef.current?.(id)), anchor: 'bottom' })
         .setLngLat(p.coords)
         .addTo(m);
+      // maplibre remplace le libellé par « Map marker » : on remet le nom du lieu
+      mk.getElement().setAttribute('aria-label', `${p.shortTitle}${p.available ? '' : ' (bientôt disponible)'}`);
       markers.current[p.id] = mk;
     });
     onZoom();
@@ -593,7 +596,9 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       const el = document.createElement('div');
       el.className = 'gm-poi';
       el.innerHTML = `<span class="gm-poi-dot"></span><span class="gm-poi-label">${p.name}</span>`;
-      return new maplibregl.Marker({ element: el, anchor: 'left' }).setLngLat(p.coords).addTo(map.current);
+      const mk = new maplibregl.Marker({ element: el, anchor: 'left' }).setLngLat(p.coords).addTo(map.current);
+      el.removeAttribute('aria-label'); el.setAttribute('aria-hidden', 'true');
+      return mk;
     });
     return () => list.forEach((mk) => mk.remove());
   }, [pois]);
