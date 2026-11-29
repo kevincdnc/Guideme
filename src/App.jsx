@@ -173,7 +173,7 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
   const [terr, setTerr] = useState(null);
   const menuRef = useRef(null);
   // Fermeture de la popup : la zone du territoire disparaît de la carte
-  useEffect(() => { if (!open) onFocusType?.(null); if (!open && terr) { setTerr(null); onTerritory?.(null); } }, [open]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { if (!open) { onFocusType?.(null); window.dispatchEvent(new CustomEvent('gm:terrhover', { detail: false })); } if (!open && terr) { setTerr(null); onTerritory?.(null); } }, [open]); // eslint-disable-line react-hooks/exhaustive-deps
   // Ouverture : la popup se place sous la barre GuideMe (même largeur) et la carte revient à 100 %
   const [pos, setPos] = useState(null);
   useEffect(() => {
@@ -252,13 +252,13 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
             const big = GRANDS_PAYS.find((g) => g.id === terr || g.pays.some((p) => p.id === terr));
             return (
               <>
-                <ul className="terr-grid terr-grid--big" aria-label="Progression par grand pays" onMouseEnter={() => window.dispatchEvent(new Event('gm:closepops'))}>
+                <ul className="terr-grid terr-grid--big" aria-label="Progression par grand pays" onMouseEnter={() => { window.dispatchEvent(new Event('gm:closepops')); window.dispatchEvent(new CustomEvent('gm:terrhover', { detail: true })); }} onMouseLeave={() => window.dispatchEvent(new CustomEvent('gm:terrhover', { detail: false }))}>
                   {GRANDS_PAYS.map((g) => <li key={g.id} onMouseEnter={() => previewTerritory(g)} onMouseLeave={() => previewTerritory(null)}>{tile(g, 64, { cls: big?.id === g.id ? 'is-parent' : '' })}</li>)}
                 </ul>
                 {big && (
                   <div className="terr-sub" key={big.id}>
                     <p className="terr-sub-title">Les pays {big.id === 'leon' ? 'du' : 'de'} {big.label}</p>
-                    <ul className="terr-grid" aria-label={`Pays traditionnels : ${big.label}`} onMouseEnter={() => window.dispatchEvent(new Event('gm:closepops'))}>
+                    <ul className="terr-grid" aria-label={`Pays traditionnels : ${big.label}`} onMouseEnter={() => { window.dispatchEvent(new Event('gm:closepops')); window.dispatchEvent(new CustomEvent('gm:terrhover', { detail: true })); }} onMouseLeave={() => window.dispatchEvent(new CustomEvent('gm:terrhover', { detail: false }))}>
                       {big.pays.filter((p) => stat(p).total > 0).map((p) => <li key={p.id}>{tile(p, 44)}</li>)}
                     </ul>
                   </div>

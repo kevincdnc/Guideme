@@ -4257,3 +4257,14 @@ details.sources[open] > summary { margin-bottom: 8px; }
   .map .gm-marker.is-available:is(:hover, .is-pop):not(.pop-below) .gm-marker-label { translate: 0 2.8px; }
   .map .gm-marker.is-available.pop-below:is(:hover, .is-pop) .gm-marker-label { translate: 0 -1.8px; }
 }
+/* Repère ouvert depuis la liste (info-bulle par programme) : jamais estompé */
+.map .gm-marker.is-pop > .gm-marker-body, .map .gm-marker.is-selected > .gm-marker-body { opacity: 1 !important; filter: none !important; }
+/* « Voir la fiche » au survol : jaune, texte noir (essai) */
+@media (hover: hover) {
+  .map .gm-marker.is-available:is(:hover, .is-pop) .gm-pop-open:hover { background: #FFB900 !important; color: #111 !important; box-shadow: none !important; }
+}
+/* Survol des drapeaux de territoires : tous les repères estompés, sans survol ni étiquette */
+.map.is-terr-hover .gm-marker { pointer-events: none !important; }
+.map.is-terr-hover .gm-marker > .gm-marker-body { opacity: .35 !important; filter: saturate(.7) !important; transition: opacity .18s ease-out !important; }
+.map.is-terr-hover .gm-marker .gm-marker-label { visibility: hidden !important; }
+.map.is-terr-hover .gm-marker * { pointer-events: none !important; }

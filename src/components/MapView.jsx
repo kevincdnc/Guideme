@@ -699,7 +699,10 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     // demandé ailleurs dans l'app (survol des territoires de la progression) : tout refermer
     const closeAll = () => node.querySelectorAll('.gm-marker.is-pop').forEach((x) => x.classList.remove('is-pop'));
     window.addEventListener('gm:closepops', closeAll);
-    return () => { node.removeEventListener('mouseover', close); node.removeEventListener('pointerdown', close); window.removeEventListener('gm:closepops', closeAll); };
+    // survol des drapeaux de territoires : repères estompés et inactifs
+    const terr = (e) => node.classList.toggle('is-terr-hover', !!e.detail);
+    window.addEventListener('gm:terrhover', terr);
+    return () => { node.removeEventListener('mouseover', close); node.removeEventListener('pointerdown', close); window.removeEventListener('gm:closepops', closeAll); window.removeEventListener('gm:terrhover', terr); };
   }, []);
 
   // Taille des repères choisie par l'utilisateur : petit (point), moyen (point avec pictogramme), gros (repère)
