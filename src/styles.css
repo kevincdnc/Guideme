@@ -3571,3 +3571,28 @@ details.sources[open] > summary { margin-bottom: 8px; }
   .map .gm-marker.is-available:hover .gm-pop-badges .gm-pop-badge svg { width: 17px !important; height: 17px !important; opacity: 1 !important; filter: none !important; }
   .map .gm-marker.is-available:hover .gm-pop-facts small { display: block !important; -webkit-line-clamp: unset !important; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 }
+
+/* ===== Info-bulle : chiffres -15 %, jamais sur deux lignes ; pastille de type ; survol stable ===== */
+@media (hover: hover) {
+  .map .gm-marker.is-available:hover .gm-pop-facts b { font-size: 14.5px !important; white-space: nowrap; }
+  .map .gm-marker.is-available:hover .gm-pop-facts b.is-long { font-size: 12.5px !important; }
+  .map .gm-marker.is-available:hover .gm-pop-facts b.is-xlong { font-size: 11px !important; }
+
+  /* pastille de type : pictogramme des tags dans un petit bloc noir, le libellé s'ouvre au survol */
+  .map .gm-marker.is-available:hover .gm-pop-img { pointer-events: auto; }
+  .gm-pop-type { left: 9px !important; top: 9px !important; display: inline-flex !important; align-items: center; gap: 0; height: 28px; padding: 0 6px !important; border-radius: 6px !important;
+    background: rgba(17,17,17,.82) !important; color: #fff !important; text-transform: none !important; letter-spacing: 0 !important; transition: gap .2s ease; }
+  .gm-pop-type svg { width: 16px; height: 16px; flex: 0 0 16px; color: #fff; }
+  .gm-pop-type em { font-style: normal; font-size: 12px; font-weight: 700; white-space: nowrap; max-width: 0; overflow: hidden; opacity: 0; transition: max-width .25s ease, opacity .2s ease, margin .2s ease; }
+  .gm-pop-type:hover { gap: 6px; padding-right: 9px !important; }
+  .gm-pop-type:hover em { max-width: 140px; opacity: 1; }
+
+  /* survol stable : plus de saut du repère sous la souris, et une zone de passage entre repère et info-bulle */
+  .map .gm-marker:hover .gm-marker-body { transform: none !important; }
+  .map .gm-marker.is-available:hover .gm-ink, .map .gm-marker.is-available:hover .gm-tile { transform: translateY(-2px); transition: transform .15s; }
+  .map .gm-marker.is-available .gm-marker-body { position: relative; }
+  .map .gm-marker.is-available:hover .gm-marker-body::after { content: ''; position: absolute; left: -14px; right: -14px; bottom: -10px; height: 52px; }
+  .map .gm-marker.is-available.pop-below:hover .gm-marker-body::before { content: ''; position: absolute; left: -14px; right: -14px; top: 100%; height: 30px; }
+}
+/* le repère survolé passe au premier plan : ses voisins ne « volent » plus le survol (clignotement) */
+.map .gm-marker:hover, .map .gm-marker:focus-within { z-index: 1000 !important; }

@@ -153,8 +153,13 @@ const thumbOf = (p) => { const src = p.thumb || p.hero?.src; return src ? src.re
 const STAR_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.3 5.9.9-4.25 4.1 1 5.8L12 16.9l-5.25 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg>';
 const FLAG_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21V4" fill="none"/><path d="M6 4.5c2.6-1.4 5-.2 7 .8s4.2 1.6 6-.3v8.4c-1.8 1.9-4 1.3-6 .3s-4.4-2.2-7-.8"/></svg>';
 
-// Info-bulle : type du lieu (pastille sur la photo)
-const popType = (place) => TAGS.find((t) => t.id === (place.tags || [])[0])?.label || '';
+// Info-bulle : type du lieu, même pictogramme que les tags (pastille noire qui s'ouvre au survol)
+function popTypeHtml(place) {
+  const t = TAGS.find((x) => x.id === (place.tags || [])[0]);
+  const icon = t && TYPE_ICONS[t.type];
+  if (!t || !icon) return '';
+  return `<span class="gm-pop-type"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true">${icon.replace(/__U__/g, `${place.id}-type`)}</svg><em>${esc(t.label)}</em></span>`;
+}
 // Deux chiffres clés : pour les phares, toujours l'allumage et la portée (ou la hauteur)
 function popFacts(place) {
   const lh = place.lighthouse;
@@ -188,11 +193,11 @@ function markerEl(place, onSelect, onToggleVisited, onToggleWanted, onOpenPlace)
   };
   el.innerHTML = `<span class="gm-marker-body">
     <span class="gm-marker-label">
-      ${place.available && thumbOf(place) ? `<span class="gm-pop-img" aria-hidden="true"><span class="gm-pop-type">${esc(popType(place))}</span></span>` : ''}
+      ${place.available && thumbOf(place) ? `<span class="gm-pop-img" aria-hidden="true">${popTypeHtml(place)}</span>` : ''}
       <span class="gm-pop-main">
         <span class="gm-pop-head"><span class="gm-pop-name"><i class="gm-label-check" aria-hidden="true">${CHECK_SVG}</i>${esc(place.shortTitle)}</span>${place.available ? `<span class="gm-pop-badges">${protectionBadgesHtml(place)}</span>` : ''}</span>
         ${place.available ? `<span class="gm-pop-commune">${esc(place.commune.split(' · ')[0].split(' & ')[0])}${place.readingMinutes ? ` · ${place.readingMinutes} min de lecture` : ''}</span>` : ''}
-        ${place.available ? `<span class="gm-pop-facts">${popFacts(place).map((f) => `<span><b>${esc(f.value)}</b><small>${esc(f.label)}</small></span>`).join('')}</span>` : ''}
+        ${place.available ? `<span class="gm-pop-facts">${popFacts(place).map((f) => { const n = String(f.value).length; return `<span><b class="${n > 9 ? 'is-xlong' : n > 6 ? 'is-long' : ''}">${esc(f.value)}</b><small>${esc(f.label)}</small></span>`; }).join('')}</span>` : ''}
         ${place.available ? `<span class="gm-pop-actions"><span class="gm-pop-open" role="button" tabindex="0">Voir la fiche <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span><span class="gm-pop-flag gm-pop-flag--want gm-has-pop" role="button" tabindex="0" aria-label="Ajouter à ma to-do list">${STAR_SVG}<span class="gm-tip" role="tooltip"><b class="gm-off">Ajouter à ma to-do list</b><b class="gm-on">Dans ma to-do list</b></span></span><span class="gm-pop-flag gm-pop-flag--done gm-has-pop" role="button" tabindex="0" aria-label="Je l'ai déjà visité">${CHECK_SVG}<span class="gm-tip" role="tooltip"><b class="gm-off">Je l'ai déjà visité</b><b class="gm-on">Déjà visité</b></span></span></span>` : ''}
       </span>
     </span>
