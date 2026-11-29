@@ -35,7 +35,7 @@ export default {
   ],
   records: [
     {
-      medal: 'or', scope: 'Monde', title: 'Le plus haut phare en pierre de taille',
+      medal: 'or', scope: 'Monde', title: 'Le plus haut phare en pierre de taille du monde',
       text: '82,5 mètres de granit, construits de 1897 à 1902.',
       more: "Avec ses 82,5 mètres, le phare de l'île Vierge est le plus haut phare en pierre de taille du monde. Seul le phare de Djeddah, en Arabie saoudite, bâti en béton et en acier de 1987 à 1990, le dépasse. C'est une tour à triple paroi, tronconique à l'extérieur et cylindrique à l'intérieur, en moellons de granit.",
     },

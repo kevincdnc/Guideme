@@ -53,7 +53,7 @@ export default {
     {
       "medal": "or",
       "scope": "France",
-      "title": "Le phare à terre le plus à l'ouest",
+      "title": "Le phare à terre le plus à l'ouest de France",
       "text": "Au bout de la presqu'île de Kermorvan, au Conquet.",
       "more": "Le phare de Kermorvan est le phare à terre le plus occidental de France. Il se dresse sur un rocher à la pointe de la presqu'île de Kermorvan, site classé du Conservatoire du littoral, relié à la terre par un pont de granit."
     }

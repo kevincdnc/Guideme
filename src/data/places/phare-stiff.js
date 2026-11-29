@@ -35,7 +35,7 @@ export default {
   ],
   records: [
     {
-      medal: 'or', scope: 'France', title: "L'un des plus anciens phares encore allumés",
+      medal: 'or', scope: 'France', title: "L'un des plus anciens phares de France encore allumés",
       text: 'Le deuxième, après Cordouan.',
       more: "Décidé par Vauban en 1699 et allumé en 1702, le Stiff est l'un des six premiers phares construits par Vauban, et l'un des plus anciens phares de France encore en activité après celui de Cordouan, en Gironde.",
     },

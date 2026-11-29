@@ -53,7 +53,7 @@ export default {
     {
       "medal": "or",
       "scope": "Phares de France",
-      "title": "Le premier brûleur à vapeur de pétrole",
+      "title": "Le premier phare de France à brûleur à vapeur de pétrole",
       "text": "En 1898, une lumière bien plus puissante.",
       "more": "En 1898, le phare de Penfret est le premier à être équipé d'un « brûleur à incandescence à vapeur de pétrole », qui augmente nettement la puissance lumineuse du feu. Ce système sera ensuite adopté sur de nombreux phares, comme Ar-Men en 1903."
     }

@@ -4221,3 +4221,30 @@ details.sources[open] > summary { margin-bottom: 8px; }
 @media (hover: hover) {
   .map .gm-marker.is-available:is(:hover, .is-pop) .gm-pop-facts > span, .map .gm-marker.is-available:is(:hover, .is-pop) .gm-pop-facts > span + span { padding: 11px 13px !important; }
 }
+
+/* ===== Chiffres clés : de nouveau en blocs, fond uni, même marge intérieure que les médailles ===== */
+.guide .section .keyfigs { gap: 8px !important; padding: 0 !important; border: 0 !important; margin: 6px 0 22px !important; }
+.guide .section .keyfigs .keyfig, .guide .section .keyfigs .keyfig.is-date { padding: 16px 20px !important; background: var(--surface-2) !important; border-radius: 14px !important; }
+.guide .section .keyfigs .keyfig + .keyfig { border-left: 0 !important; }
+.guide .section .keyfigs .keyfig:first-child { padding-left: 20px !important; }
+.guide .section .keyfigs .keyfig dt, .guide .section .keyfigs .keyfig.is-date dt { font-size: 22px !important; }
+.guide .section .keyfigs .keyfig .keyfig-info { top: 10px !important; right: 10px !important; }
+@media (max-width: 560px) { .guide .section .keyfigs .keyfig, .guide .section .keyfigs .keyfig.is-date, .guide .section .keyfigs .keyfig:first-child { padding: 12px 12px !important; } }
+
+/* ===== Carte d'identité : ligne « Site » avec le nom en plus gros et plus gras ===== */
+.idc-title { display: none; }
+.idc-rows .idc-site dd { font-family: var(--font-title); font-size: 16.5px; font-weight: 700; color: var(--ink); }
+.idc-rows > .idc-site:first-child { border-top: 0; padding-top: 2px; }
+
+/* ===== Itinéraire : menu sous le bouton ===== */
+.go-wrap { position: relative; }
+.go-btn.is-open { background: #000; }
+.go-pop { position: absolute; z-index: 30; left: 0; right: 0; top: calc(100% + 8px); display: flex; flex-direction: column; gap: 2px; padding: 6px; border-radius: 14px; background: #fff; border: 1px solid var(--line); box-shadow: 0 18px 40px -12px rgba(17,17,17,.3); animation: goPop .16s ease-out; }
+.go-pop .go-app { display: flex; align-items: center; gap: 10px; padding: 9px 10px; border-radius: 10px; border: 0 !important; background: none; color: var(--ink); font-weight: 600; font-size: 14px; text-decoration: none; }
+.go-pop .go-app:hover { background: var(--surface-2); }
+.go-pop .go-app span { flex: 1; }
+.go-pop .go-app > svg:last-child { color: var(--ink-3); }
+@keyframes goPop { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+
+/* ===== Médailles : toute la carte est cliquable ===== */
+.uniq-item { cursor: pointer; }

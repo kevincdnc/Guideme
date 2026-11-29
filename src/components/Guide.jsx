@@ -541,8 +541,8 @@ function IdentityCard({ place, onRoute }) {
   const addr = ADDRESSES[place.id];
   return (
     <div className="aside-card idc">
-      <h3 className="idc-title">{place.shortTitle}</h3>
       <dl className="idc-rows">
+        <div className="idc-site"><dt>Site</dt><dd>{place.shortTitle}</dd></div>
         {type && <div><dt>Type</dt><dd>{type.label}<span className="idc-ico"><TypeIcon name={type.type} size={18} /></span></dd></div>}
         <div><dt>Commune</dt><dd>
           <span className="idc-hover" tabIndex={0}>
@@ -577,12 +577,40 @@ function IdentityCard({ place, onRoute }) {
       </dl>
       <div className="idc-map"><MiniMap place={place} overview /></div>
       <Address place={place} />
-      <button className="go-btn" onClick={onRoute}><Icon name="route" size={18} /> Itinéraire</button>
+      <RouteMenu place={place} />
     </div>
   );
 }
 
 // Fenêtre « Itinéraire » : applis + infos pratiques
+// Itinéraire : le choix de l'application s'ouvre juste sous le bouton (Escape ou clic ailleurs pour fermer)
+function RouteMenu({ place }) {
+  const [open, setOpen] = useState(false);
+  const box = useRef(null);
+  useEffect(() => {
+    if (!open) return undefined;
+    const out = (e) => { if (!box.current?.contains(e.target)) setOpen(false); };
+    const esc = (e) => { if (e.key === 'Escape') { e.stopPropagation(); setOpen(false); } };
+    document.addEventListener('pointerdown', out);
+    window.addEventListener('keydown', esc, true);
+    return () => { document.removeEventListener('pointerdown', out); window.removeEventListener('keydown', esc, true); };
+  }, [open]);
+  return (
+    <div className="go-wrap" ref={box}>
+      <button className={`go-btn ${open ? 'is-open' : ''}`} onClick={() => setOpen((o) => !o)} aria-expanded={open} aria-haspopup="menu"><Icon name="route" size={18} /> Itinéraire</button>
+      {open && (
+        <div className="go-pop" role="menu" aria-label="Choisir une application">
+          {routeLinks(place).map((r) => (
+            <a key={r.id} role="menuitem" className="go-app" href={r.url} target="_blank" rel="noreferrer" onClick={() => setOpen(false)}>
+              <RouteLogo id={r.id} /><span>{r.label}</span><Icon name="external" size={13} />
+            </a>
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}
+
 function RouteModal({ place, onClose }) {
   useEffect(() => {
     const k = (e) => { if (e.key === 'Escape') { e.stopPropagation(); onClose(); } };
@@ -977,14 +1005,14 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
             <section className="uniq" aria-label="Ses médailles">
               <ul className={`uniq-list ${place.records.length >= 2 ? 'is-stack' : ''} ${place.records.length >= 3 ? 'is-compact' : ''}`}>
                 {place.records.map((r) => (
-                  <li key={r.title} className={`uniq-item uniq--${r.medal || 'or'}`}>
+                  <li key={r.title} className={`uniq-item uniq--${r.medal || 'or'}`} onClick={(e) => { if (!e.target.closest('a')) showRecordText(r); }}>
                     <span className="uniq-body">
                       <small className="uniq-tag">{r.medal === 'or' || !r.medal ? 'Unique' : r.medal === 'argent' ? 'Remarquable' : 'Notable'}</small>
                       <b>{r.title}</b>
                       <em>
                         {r.text}
                         {/* « En savoir plus » : le détail du record s'il existe, sinon l'histoire complète */}
-                        <button className="uniq-link" onClick={() => showRecordText(r)}>En savoir plus<Icon name="chevron" size={12} stroke={2.6} /></button>
+                        <button className="uniq-link" onClick={(e) => { e.stopPropagation(); showRecordText(r); }}>En savoir plus<Icon name="chevron" size={12} stroke={2.6} /></button>
                       </em>
                     </span>
                     <span className="uniq-medal" aria-hidden="true">

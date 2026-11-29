@@ -35,12 +35,12 @@ export default {
   ],
   records: [
     {
-      medal: 'or', scope: 'Phares de France', title: 'Le sauvetage le plus médiatisé',
+      medal: 'or', scope: 'Phares de France', title: 'Le sauvetage de gardiens le plus médiatisé de France',
       text: "En 1926, deux gardiens mutilés de guerre bloqués des semaines par la tempête.",
       more: "Fin 1925, deux mutilés de la Grande Guerre, Mandolini et Ferracci, gardent seuls la Vieille. L'un n'a plus l'usage d'un bras, l'autre a encore une balle dans le corps. Des semaines de tempête empêchent toute relève ; ils hissent le pavillon noir de détresse. Le 28 février 1926, un patron-pêcheur de Plogoff, Clet Henri Coquet, son fils et le gardien-chef d'Ar-Men, Nicolas Kerninon, parviennent à les ramener à terre, en nageant encordés jusqu'à l'escalier du phare. L'affaire, remontée jusqu'au Parlement, fait interdire l'emploi de mutilés de guerre dans les phares en mer.",
     },
     {
-      medal: 'argent', scope: 'Phares en mer', title: 'Avant-dernier phare automatisé de France',
+      medal: 'argent', scope: 'Phares en mer', title: 'Avant-dernier phare en mer automatisé de France',
       text: 'En 1995, juste avant Kéréon.',
       more: "Le phare est automatisé le 14 novembre 1995 et télécontrôlé depuis l'île de Sein. C'est l'avant-dernier phare en mer français à perdre ses gardiens, avant Kéréon en 2004. Ce jour-là, les gardiens en place refusent la relève, en signe de protestation.",
     },

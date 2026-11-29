@@ -35,7 +35,7 @@ export default {
   ],
   records: [
     {
-      medal: 'or', scope: 'Phares bretons', title: 'Le plus célèbre des phares en mer',
+      medal: 'or', scope: 'Phares bretons', title: 'Le plus célèbre des phares en mer de Bretagne',
       text: 'Pour son isolement, son chantier et ses relèves périlleuses.',
       more: "Parmi les phares en mer de Bretagne (Kéréon, la Vieille, la Jument…), Ar-Men est le plus célèbre. Il doit sa réputation à son isolement extrême, au bout d'une chaussée de récifs longue de 24 km, à un chantier jugé impossible par les ingénieurs eux-mêmes, et au danger de la relève des gardiens. Il a inspiré des romans (Rachilde, Henri Queffélec, Jean Raspail), une bande dessinée d'Emmanuel Lepage et le récit de Jean-Pierre Abraham, gardien du phare de 1959 à 1963.",
     },

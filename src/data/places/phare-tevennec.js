@@ -35,12 +35,12 @@ export default {
   ],
   records: [
     {
-      medal: 'or', scope: 'Phares de France', title: 'La seule maison-phare bâtie au large',
+      medal: 'or', scope: 'Phares de France', title: 'La seule maison-phare de France bâtie au large',
       text: 'Une habitation complète, avec sa tour, sur un rocher en mer.',
       more: "Tévennec est l'unique maison-phare construite au large : une vraie maison, avec un couloir central et deux pièces de chaque côté, et une tour carrée de 11 mètres accolée à son pignon. Ce plan, dessiné sur un modèle de Léonce Reynaud par l'ingénieur Paul Joly (celui d'Ar-Men), a permis d'y loger des couples de gardiens, et même des enfants.",
     },
     {
-      medal: 'argent', scope: 'Phares en mer', title: "L'un des trois seuls à avoir un four à pain",
+      medal: 'argent', scope: 'Phares en mer', title: "L'un des trois seuls phares en mer de France avec un four à pain",
       text: 'Avec Cordouan et les Triagoz.',
       more: "Tévennec est l'un des très rares phares en mer à posséder un four à pain, avec Cordouan, en Gironde, et les Triagoz, dans les Côtes-d'Armor. Il fut mis en service après le départ des Quéméré, qui recevaient leur pain de l'île de Sein, souvent rassis ou détrempé. Le four est toujours en état, mais son appentis a perdu son toit et sa cheminée.",
     },

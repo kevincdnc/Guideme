@@ -35,12 +35,12 @@ export default {
   ],
   records: [
     {
-      medal: 'or', scope: 'Phares en mer', title: 'Le dernier « enfer » automatisé',
+      medal: 'or', scope: 'Phares en mer', title: 'Le dernier « enfer » automatisé de France',
       text: 'Le 29 janvier 2004 : la fin des gardiens en mer en France.',
       more: "On appelait « enfers » les phares isolés en pleine mer. Kéréon est le dernier d'entre eux à avoir été automatisé, le 29 janvier 2004, avec un télécontrôle depuis le phare du Créac'h, à Ouessant. Depuis, il reste chauffé et déshumidifié entre deux visites d'entretien, réalisées par beau temps.",
     },
     {
-      medal: 'or', scope: 'Phares de France', title: 'Le dernier phare-monument',
+      medal: 'or', scope: 'Phares de France', title: 'Le dernier phare-monument de France',
       text: 'Mosaïques, parquet marqueté, lambris de chêne de Hongrie.',
       more: "Grâce au don d'Amicie Lebaudy, 585 000 francs sur un coût total de 941 000 francs, Kéréon a reçu un intérieur luxueux, unique pour un phare en mer : mosaïque dans la cage d'escalier, parquet de chêne orné d'une rose des vents marquetée d'acajou et d'ébène, lambris de chêne de Hongrie. C'est le dernier phare-monument construit en France.",
     },

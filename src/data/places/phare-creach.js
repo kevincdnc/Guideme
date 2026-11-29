@@ -40,12 +40,12 @@ export default {
       more: "En 1939, le Créac'h reçoit une nouvelle lanterne, présentée à l'Exposition universelle de 1937 : son feu devient alors le plus puissant du monde. Il fonctionnait avec quatre lampes de 3 000 watts, et par temps de brume avec quatre lampes à arc qui faisaient passer sa puissance de 5 à 500 millions de candelas. Aujourd'hui encore, c'est l'un des phares les plus puissants d'Europe, avec celui du cap Saint-Vincent, au Portugal.",
     },
     {
-      medal: 'or', scope: 'Europe', title: 'La plus belle collection de lentilles de Fresnel',
+      medal: 'or', scope: 'Europe', title: 'La plus belle collection de lentilles de Fresnel d\'Europe',
       text: 'Au musée des Phares et Balises, dans l\'ancienne centrale.',
       more: "Au pied du phare, l'ancienne salle des machines de la centrale électrique, désaffectée en 1970, abrite le musée des Phares et Balises. Il présente la plus belle collection de lentilles de Fresnel d'Europe, issue en 1988 de l'ancien dépôt des Phares et Balises du Trocadéro, à Paris : fanaux, balises, optiques, bouées, objets d'épaves…",
     },
     {
-      medal: 'argent', scope: 'France métropolitaine', title: 'Le 3e phare le plus à l\'ouest',
+      medal: 'argent', scope: 'France métropolitaine', title: 'Le 3e phare le plus à l\'ouest de France métropolitaine',
       text: 'Seuls Nividic et la Jument, en mer, sont plus à l\'ouest.',
       more: "Phare de « grand atterrissage », le Créac'h marque l'entrée dans la Manche, à l'ouest d'Ouessant. En France métropolitaine, seuls deux phares sont situés plus à l'ouest : Nividic et la Jument, tous deux en mer, qu'il pilote à distance.",
     },

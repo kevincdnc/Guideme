@@ -27,8 +27,8 @@ export default {
     { value: '2e', label: 'port de France au prix moyen du poisson' },
   ],
   records: [
-    { medal: 'or', scope: 'France', title: 'L\'un des 2 premiers postes de sauvetage en mer', text: 'Créé en 1865, avec Saint-Malo.' },
-    { medal: 'argent', scope: 'France', title: '2e port pour le prix moyen du poisson', text: 'En 2020 : bar, sole, saint-pierre…' },
+    { medal: 'or', scope: 'France', title: 'L\'un des 2 premiers postes de sauvetage en mer de France', text: 'Créé en 1865, avec Saint-Malo.' },
+    { medal: 'argent', scope: 'France', title: '2e port de France pour le prix moyen du poisson', text: 'En 2020 : bar, sole, saint-pierre…' },
   ],
   funFact: { title: 'La ligne des mangeurs de bouillie', text: 'Le petit train Douarnenez–Audierne roulait à 22 km/h de moyenne. On le surnommait Ar Youter, de youd, « bouillie ».' },
   sections: [

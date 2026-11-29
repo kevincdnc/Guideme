@@ -35,12 +35,12 @@ export default {
   ],
   records: [
     {
-      medal: 'or', scope: 'France', title: 'La première lanterne vitrée fermée',
+      medal: 'or', scope: 'France', title: 'La première lanterne vitrée fermée de France',
       text: 'Expérimentée ici en 1689, puis généralisée.',
       more: "En 1689, la Marine royale expérimente au sommet de la tour carrée de l'abbaye un nouveau type de lanterne vitrée et close, plus efficace contre le vent et la pluie. L'essai est si concluant que les ingénieurs du royaume décident de remplacer les foyers ouverts des phares par ces foyers fermés : à Saint-Mathieu en 1692, puis à Fréhel, Chassiron et au Stiff.",
     },
     {
-      medal: 'argent', scope: 'Pointe de Bretagne', title: "L'un des trois grands feux d'atterrissage",
+      medal: 'argent', scope: 'Pointe de Bretagne', title: "L'un des trois grands feux d'atterrissage de la pointe bretonne",
       text: "Avec le Créac'h d'Ouessant et le phare de l'île de Sein.",
       more: "Situé entre le Créac'h et le phare de l'île de Sein, Saint-Mathieu fait partie des trois feux majeurs d'atterrissage de la pointe occidentale de la Bretagne. Aligné avec le phare de Kermorvan, il donne aussi la route du chenal du Four.",
     },
