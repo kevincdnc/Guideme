@@ -542,23 +542,23 @@ function IdentityCard({ place, onRoute }) {
   return (
     <div className="aside-card idc">
       <dl className="idc-rows">
-        <div className="idc-site"><dt>Site</dt><dd>{place.shortTitle}</dd></div>
-        {type && <div><dt>Type</dt><dd>{type.label}<span className="idc-ico"><TypeIcon name={type.type} size={18} /></span></dd></div>}
-        <div><dt>Commune</dt><dd>
-          <span className="idc-hover" tabIndex={0}>
-            {commune}
-            {region && <span className="idc-flag"><TerritoryFlag region={region} /></span>}
-            <span className="pop" role="tooltip">
-              <span className="pop-head"><b>{commune}</b>{addr?.cp && <small>{addr.cp}</small>}</span>
-              {region && (
+        {/* en-tête : nom du site à gauche, drapeau du pays (plus grand) à droite */}
+        <div className="idc-head">
+          <strong className="idc-name">{place.shortTitle}</strong>
+          {region && (
+            <span className="idc-hover idc-bigflag" tabIndex={0} aria-label={`${region.label}${gp ? `, famille ${gp.label}` : ''}`}>
+              <TerritoryFlag region={region} />
+              <span className="pop" role="tooltip">
                 <span className="pop-row">
                   <span className="pop-flag"><TerritoryFlag region={region} /></span>
                   <span><b>{region.label}</b>{gp && <small>Famille {gp.label}</small>}</span>
                 </span>
-              )}
+              </span>
             </span>
-          </span>
-        </dd></div>
+          )}
+        </div>
+        {type && <div><dt>Type</dt><dd>{type.label}<span className="idc-ico"><TypeIcon name={type.type} size={18} /></span></dd></div>}
+        <div><dt>Commune</dt><dd>{commune}{addr?.cp ? <span className="idc-cp"> </span> : null}<span className="idc-ico"><Icon name="pin" size={17} /></span></dd></div>
         {prots.length > 0 && (
           <div><dt>Distinctions</dt><dd className="idc-labels">
             {prots.map((x) => (

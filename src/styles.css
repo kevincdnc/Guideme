@@ -4268,3 +4268,16 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .map.is-terr-hover .gm-marker > .gm-marker-body { opacity: .35 !important; filter: saturate(.7) !important; transition: opacity .18s ease-out !important; }
 .map.is-terr-hover .gm-marker .gm-marker-label { visibility: hidden !important; }
 .map.is-terr-hover .gm-marker * { pointer-events: none !important; }
+
+/* ===== Carte d'identité : nom du site à gauche, drapeau du pays en plus grand à droite ===== */
+.idc-rows > .idc-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 2px 0 12px; border-top: 0; }
+.idc-name { font-family: var(--font-title); font-size: 18px; font-weight: 700; line-height: 1.25; color: var(--ink); }
+.idc-bigflag { position: relative; flex: 0 0 auto; display: inline-flex; width: 48px; height: 36px; align-items: center; justify-content: center; cursor: default; outline: 0; }
+.idc-bigflag > .terr-flag { width: 100%; height: 100%; object-fit: cover; border-radius: 6px; box-shadow: 0 0 0 1px rgba(17,17,17,.08); }
+.idc-bigflag > .terr-flag--sq { width: auto; height: 100%; object-fit: contain; box-shadow: none; filter: drop-shadow(0 1px 2px rgba(17,17,17,.15)); }
+.idc-bigflag:hover .pop, .idc-bigflag:focus .pop { display: flex; }
+.idc-rows .idc-ico svg { color: var(--ink); }
+.idc-cp { display: none; }
+
+/* ===== Liens vers les autres fiches : même noir que les titres ===== */
+.guide .place-link, .guide .para .place-link { color: #111 !important; }
