@@ -39,11 +39,6 @@ export default {
       text: 'Le deuxième, après Cordouan.',
       more: "Décidé par Vauban en 1699 et allumé en 1702, le Stiff est l'un des six premiers phares construits par Vauban, et l'un des plus anciens phares de France encore en activité après celui de Cordouan, en Gironde.",
     },
-    {
-      medal: 'argent', scope: 'Ouessant', title: 'Sur le point culminant de l\'île',
-      text: 'Son feu brille à près de 92 mètres au-dessus de la mer.',
-      more: "Le phare est bâti au sommet de la falaise du Stiff, point culminant d'Ouessant. Son feu se trouve à 91,8 mètres au-dessus de la mer. Par beau temps, son panorama s'étend du phare de l'île Vierge à celui de l'île de Sein.",
-    },
   ],
   funFact: { title: 'Un feu de bois, l\'hiver seulement', text: "Au début, le feu ne fonctionnait que les mois d'hiver : les gardiens l'alimentaient au bois et au charbon." },
   sections: [
@@ -54,6 +49,7 @@ export default {
       paragraphs: [
         "Au sommet de la falaise du Stiff, point culminant d'Ouessant, Vauban fait élever en 1699 deux tours tronconiques accolées : l'une abrite l'escalier, l'autre les logements des gardiens et la réserve de charbon. On les reconnaît toujours dans le phare actuel.",
         "Classé monument historique depuis 2011, le phare se visite des vacances de Pâques à la fin septembre. Restauré en 2014, il propose un parcours sur son histoire avant l'ascension de ses 104 marches.",
+        "Le phare est bâti au sommet de la falaise du Stiff, point culminant d'Ouessant. Son feu se trouve à 91,8 mètres au-dessus de la mer. Par beau temps, son panorama s'étend du phare de l'île Vierge à celui de l'île de Sein.",
       ],
     },
     {

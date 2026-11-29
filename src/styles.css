@@ -3430,3 +3430,11 @@ details.sources[open] > summary { margin-bottom: 8px; }
 /* Pastilles de distinction : pictogramme bien centré */
 .idc-label.idc-hover { display: inline-grid; place-items: center; gap: 0; padding: 0; }
 .idc-label.idc-hover > svg { display: block; }
+/* Bulle du bouton to-do : même style que les autres popovers */
+.has-pop { position: relative; overflow: visible !important; }
+.has-pop .pop { position: absolute; z-index: 40; top: calc(100% + 10px); left: 50%; transform: translateX(-50%); display: none; flex-direction: column; gap: 2px; padding: 9px 12px; border-radius: 10px;
+  background: #111; color: #fff; text-align: left; white-space: nowrap; box-shadow: 0 12px 28px rgba(0,0,0,.28); pointer-events: none; }
+.has-pop .pop::before { content: ''; position: absolute; left: 50%; top: -6px; transform: translateX(-50%); border: 6px solid transparent; border-top: 0; border-bottom-color: #111; }
+.has-pop:hover .pop, .has-pop:focus-visible .pop { display: flex; }
+.bar-actions .has-pop .pop { left: auto; right: -4px; transform: none; }
+.bar-actions .has-pop .pop::before { left: auto; right: 14px; transform: none; }

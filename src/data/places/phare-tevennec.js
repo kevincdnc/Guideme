@@ -44,11 +44,6 @@ export default {
       text: 'Avec Cordouan et les Triagoz.',
       more: "Tévennec est l'un des très rares phares en mer à posséder un four à pain, avec Cordouan, en Gironde, et les Triagoz, dans les Côtes-d'Armor. Il fut mis en service après le départ des Quéméré, qui recevaient leur pain de l'île de Sein, souvent rassis ou détrempé. Le four est toujours en état, mais son appentis a perdu son toit et sa cheminée.",
     },
-    {
-      medal: 'bronze', scope: 'Gardiens', title: '15 ans de service : le record du phare',
-      text: 'Détenu par Corentin Coquet, de 1881 à 1896.',
-      more: "Alors que la plupart des gardiens ne restaient que quelques mois, Corentin Coquet a tenu quinze ans à Tévennec, de 1881 à 1896 : le record absolu du phare. Viennent ensuite les Quéméré, cinq ans, de 1900 à 1905, avec leur vache venue de Sein.",
-    },
   ],
   funFact: { title: 'Une vache sur le rocher', text: "De 1900 à 1905, le couple Quéméré améliorait l'ordinaire grâce à une vache apportée de l'île de Sein, avec son fourrage : aucune herbe ne pousse sur Tévennec." },
   sections: [
@@ -84,6 +79,7 @@ export default {
       nav: 'Insolite',
       title: 'Anecdotes insolites',
       anecdotes: [
+        { title: "15 ans de service : le record du phare", text: "Alors que la plupart des gardiens ne restaient que quelques mois, Corentin Coquet a tenu quinze ans à Tévennec, de 1881 à 1896 : le record absolu du phare. Viennent ensuite les Quéméré, cinq ans, de 1900 à 1905, avec leur vache venue de Sein." },
         { title: 'Les récits du saloir', text: "Parmi les histoires qui entourent le phare : un gardien serait mort dans les bras de sa femme, qui l'aurait conservé au saloir jusqu'à la relève ; une autre aurait accouché une nuit d'ouragan, au moment où le toit s'envolait. Des récits souvent amplifiés, mais qui ont forgé la légende." },
         { title: 'Sans inauguration', text: "Pas de ministre ni de discours : un simple avis aux navigateurs annonce que le feu sera allumé le 15 mars 1875 à minuit. Un contraste saisissant avec les fêtes données pour d'autres phares." },
         { title: '69 jours en solitaire', text: "En 2016, le président de la Société nationale pour le patrimoine des phares et balises a vécu seul sur le phare pendant 69 jours, de février à mai. Personne n'y avait plus habité longuement depuis 1910." },

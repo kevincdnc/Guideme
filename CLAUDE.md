@@ -7,3 +7,9 @@
   la suite (terminer par une invitation : « Monte à bord », « Suis le sentier »…). Les faits
   cités doivent figurer dans la fiche.
 - Photos : uniquement libres de droits (Wikimedia Commons…) avec auteur et licence.
+- **« Ce qui le rend unique » (`records`)** : uniquement des faits vraiment exceptionnels et vérifiés,
+  à l'échelle de la France, de l'Europe ou du monde (un « premier », un « seul », un record mesurable).
+  Pas de superlatif local (« la plus vaste chapelle de la commune »), pas de simple ressemblance ou
+  de citation : ces informations vont dans les anecdotes. Si un lieu n'a rien de tel, pas de `records`
+  (le bloc ne s'affiche pas). Niveaux : `or` (unique au monde / en France), `argent` (remarquable),
+  `bronze` (notable).

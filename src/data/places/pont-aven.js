@@ -25,9 +25,6 @@ export default {
     { value: '1890', label: 'naissance de la galette de Pont-Aven' },
     { value: '40', label: 'hôtels, auberges et cafés en 1900' },
   ],
-  records: [
-    { medal: 'bronze', scope: 'France', title: '« La population la plus pauvre de France »', text: 'Selon Madame de La Villemarqué, vers 1860.' },
-  ],
   funFact: { title: 'Couvre-feu pour les peintres', text: 'En 1883, la colonie d\'artistes fait tant de bruit que la ville interdit les débits de boisson après 22 heures.' },
   sections: [
     {
@@ -54,6 +51,7 @@ export default {
       nav: 'Insolite',
       title: 'Anecdotes insolites',
       anecdotes: [
+        { title: "« La population la plus pauvre de France »", text: "Selon Madame de La Villemarqué, vers 1860." },
         {
           title: 'Couvre-feu pour les peintres',
           text: "En 1883, la colonie d'artistes fait tant de bruit que la municipalité doit interdire les débits de boisson après 22 heures.",

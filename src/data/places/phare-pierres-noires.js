@@ -33,13 +33,6 @@ export default {
     { value: '37 km', label: 'de portée (20 milles)' },
     { value: '1992', label: 'départ des derniers gardiens' },
   ],
-  records: [
-    {
-      medal: 'argent', scope: 'Iroise', title: 'Le jumeau du Four',
-      text: 'Une tour presque droite, très innovante pour l\'époque.',
-      more: "Sa tour, très légèrement tronconique, a une base très peu évasée : une forme innovante pour l'époque, que l'on retrouve sur son jumeau, le phare du Four, construit en même temps par les mêmes ingénieurs. Elle associe le granit de l'Aber-Ildut et celui de Kersanton.",
-    },
-  ],
   funFact: { title: 'Des LED à la place du mercure', text: "En 2018, l'ancienne lampe halogène de 250 watts, qui tournait sur une cuve de mercure installée en 1903, a été remplacée par des LED de 36 watts." },
   sections: [
     {
@@ -49,6 +42,7 @@ export default {
       paragraphs: [
         "Le phare des Pierres Noires se dresse au large de la pointe Saint-Mathieu, au sud de l'archipel de Molène. Il permet aux navires qui s'engagent dans le chenal du Four d'éviter, de nuit et par brume, les écueils de la chaussée des Pierres Noires.",
         "Construit de 1867 à 1871 pour 325 000 francs-or, il est inauguré le 1er mai 1872. Automatisé en 1992, il est télécontrôlé depuis le phare du Créac'h, à Ouessant. Il est classé monument historique depuis 2017.",
+        "Sa tour, très légèrement tronconique, a une base très peu évasée : une forme innovante pour l'époque, que l'on retrouve sur son jumeau, le phare du Four, construit en même temps par les mêmes ingénieurs. Elle associe le granit de l'Aber-Ildut et celui de Kersanton.",
       ],
     },
     {

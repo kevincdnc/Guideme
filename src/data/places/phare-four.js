@@ -33,13 +33,6 @@ export default {
     { value: '45 km', label: 'de portée (24,5 milles)' },
     { value: '1993', label: 'départ des derniers gardiens' },
   ],
-  records: [
-    {
-      medal: 'argent', scope: 'Iroise', title: 'Le jumeau des Pierres Noires',
-      text: 'Bâti en même temps, par les mêmes ingénieurs.',
-      more: "Construit de 1869 à 1874, le Four est le jumeau du phare des Pierres Noires, élevé en même temps au sud de l'archipel de Molène, sous la direction des mêmes ingénieurs, dont Léonce Reynaud et Victor Fénoux. Les deux tours partagent la même forme, originale pour l'époque, qui assure leur stabilité.",
-    },
-  ],
   funFact: { title: "L'optique d'origine toujours là", text: "La lanterne d'origine, qui fonctionnait aux vapeurs de pétrole, et l'optique d'origine sont toujours en place dans le phare." },
   sections: [
     {
@@ -49,6 +42,7 @@ export default {
       paragraphs: [
         "Le phare du Four, ou « Four d'Argenton », se dresse sur un écueil de granit de 25 mètres de diamètre, à l'extrémité sud des roches d'Argenton, au début du chenal du Four. Il est connu pour les images des déferlantes impressionnantes qui s'écrasent sur lui.",
         "En 1889, Benjamin Girard le décrit comme « le point de séparation entre la Manche et l'Océan ». Il est classé monument historique depuis 2017.",
+        "Construit de 1869 à 1874, le Four est le jumeau du phare des Pierres Noires, élevé en même temps au sud de l'archipel de Molène, sous la direction des mêmes ingénieurs, dont Léonce Reynaud et Victor Fénoux. Les deux tours partagent la même forme, originale pour l'époque, qui assure leur stabilité.",
       ],
     },
     {

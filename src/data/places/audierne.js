@@ -29,7 +29,6 @@ export default {
   records: [
     { medal: 'or', scope: 'France', title: 'L\'un des 2 premiers postes de sauvetage en mer', text: 'Créé en 1865, avec Saint-Malo.' },
     { medal: 'argent', scope: 'France', title: '2e port pour le prix moyen du poisson', text: 'En 2020 : bar, sole, saint-pierre…' },
-    { medal: 'bronze', scope: 'Cornouaille', title: 'Le seul vrai havre entre la Torche et le Raz', text: 'Un port de refuge, malgré sa barre redoutée.' },
   ],
   funFact: { title: 'La ligne des mangeurs de bouillie', text: 'Le petit train Douarnenez–Audierne roulait à 22 km/h de moyenne. On le surnommait Ar Youter, de youd, « bouillie ».' },
   sections: [
@@ -76,6 +75,7 @@ export default {
       nav: 'Insolite',
       title: 'Anecdotes insolites',
       anecdotes: [
+        { title: "Le seul vrai havre entre la Torche et le Raz", text: "Un port de refuge, malgré sa barre redoutée." },
         {
           title: 'Le train des mangeurs de bouillie',
           text: "En 1894, une petite ligne à voie métrique relie Douarnenez à Audierne : 19,8 km en 50 à 55 minutes, à 22 km/h de moyenne. On la surnomme Ar Youter, « la ligne des mangeurs de bouillie », youd voulant dire bouillie en breton. Retards et petits accidents y sont légendaires, surtout les jours de marché à Pont-Croix. Depuis juin 2024, son tracé revit en voie verte de 12 km, le Youtar, d'Audierne à Pors-Péron.",
