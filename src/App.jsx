@@ -603,7 +603,7 @@ function TagBar({ value, onChange, places, wrap, query, onQuery, visitedCount = 
 
 // Indicateur de zoom (en haut à gauche de la carte) : apparaît en fondu pendant le zoom,
 // s'efface ~2,5 s après. 100 % = vue par défaut du Finistère. En dessous : taille des lieux.
-const MARKER_MODES = [['medium', 'Points'], ['app', 'Icônes'], ['bd', 'BD']]; // styles des lieux sur la carte
+const MARKER_MODES = [['app', 'Icônes'], ['bd', 'BD']]; // styles des lieux sur la carte
 // Niveau de zoom partagé sans faire re-rendre toute l'application à chaque image du zoom
 function createZoomStore() {
   let v = null; const subs = new Set();
@@ -665,8 +665,12 @@ function ZoomChip({ store, left, markerSize, onMarkerSize }) {
 export default function App() {
   const zoomStore = useMemo(createZoomStore, []);
   // Lieux sur la carte : « medium » = points (par défaut), « large » = repères
-  const [markerSize, setMarkerSizeState] = useState(() => { try { const v = localStorage.getItem('guideme:markers-mode'); return ['app', 'bd'].includes(v) ? v : 'medium'; } catch { return 'medium'; } });
-  const setMarkerSize = (v) => { setMarkerSizeState(v); try { localStorage.setItem('guideme:markers-mode', v); } catch { /* ignore */ } };
+  const [markerSize, setMarkerSizeState] = useState(() => { try { const v = localStorage.getItem('guideme:markers-mode'); return v === 'bd' ? 'bd' : 'app'; } catch { return 'app'; } });
+  const setMarkerSize = (v) => {
+    // passage à la carte BD : on rejoue l'animation d'ouverture (nuages puis zoom)
+    if (v === 'bd' && markerSize !== 'bd') setTimeout(() => mapRef.current?.replayIntro(), 120);
+    setMarkerSizeState(v); try { localStorage.setItem('guideme:markers-mode', v); } catch { /* ignore */ }
+  };
   const desktop = useIsDesktop();
   // Arrivée sur une fiche depuis un mobile : la carte, cachée derrière la fiche, n'est créée
   // qu'au retour vers la carte (affichage de la fiche plus rapide, moins de calcul au chargement)

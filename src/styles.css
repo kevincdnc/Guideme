@@ -3473,7 +3473,7 @@ details.sources[open] > summary { margin-bottom: 8px; }
 
 /* ===== Info-bulle de la carte : photo plus carrée, bulles sur les boutons et les distinctions ===== */
 @media (hover: hover) {
-  .map .gm-marker.is-available:hover .gm-pop-img { height: auto !important; aspect-ratio: 5 / 4 !important; }
+  .map .gm-marker.is-available:hover .gm-pop-img { height: auto !important; aspect-ratio: 4 / 3 !important; }
   .map .gm-marker.is-available:hover .gm-marker-label { overflow: visible !important; }
 }
 .gm-has-pop { position: relative; overflow: visible !important; }
@@ -3489,3 +3489,8 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .gm-pop-badges .gm-tip { left: auto; right: -6px; transform: none; }
 .gm-pop-badges .gm-tip::after { left: auto; right: 12px; transform: none; }
 .gm-pop-flag svg { flex: 0 0 auto; }
+/* Carte BD : info-bulle sous le repère à 8 px du pictogramme, comme au-dessus */
+@media (hover: hover) { .map.m-bd .gm-marker.pop-below:hover .gm-marker-label { top: calc(100% + 23px) !important; } .map.m-app .gm-marker.pop-below:hover .gm-marker-label { top: calc(100% + 22px) !important; } }
+/* Survol d'un repère : les autres passent à 80 % d'opacité */
+.map:has(.gm-marker:hover) .gm-marker:not(:hover) { opacity: .8; }
+.map .gm-marker { transition: opacity .15s; }
