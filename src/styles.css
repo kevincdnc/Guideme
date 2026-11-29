@@ -4307,3 +4307,12 @@ details.sources[open] > summary { margin-bottom: 8px; }
 
 /* ===== Barre de navigation de la fiche : onglet actif en noir ===== */
 .nav-chip.is-active { background: #111 !important; color: #fff !important; border-color: #111 !important; }
+
+/* ===== Couverture : fin liseré blanc entre les photos ===== */
+.hero-strip { background: #fff !important; }
+.hero-strip-track { gap: 3px !important; }
+@media (min-width: 900px) {
+  .hero-cover--land { width: calc((100% - 6px) * 0.385) !important; }
+  .hero-cover--portrait { width: calc((100% - 6px) * 0.23) !important; }
+  .hero-cover--third { width: calc((100% - 6px) / 3) !important; }
+}

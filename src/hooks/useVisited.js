@@ -45,13 +45,7 @@ export function useVisited() {
     setIds(next);
     setStarted(true);
     window.dispatchEvent(new Event(EVENT));
-    // Visité : le drapeau « je veux y aller » est retiré
-    if (next.includes(id)) {
-      try {
-        const fav = JSON.parse(localStorage.getItem('guideme:favorites') || '[]');
-        if (fav.includes(id)) { localStorage.setItem('guideme:favorites', JSON.stringify(fav.filter((x) => x !== id))); window.dispatchEvent(new Event('guideme-favorites')); }
-      } catch (e) { /* stockage indisponible */ }
-    }
+    // « Déjà visité » et la to-do list sont indépendants : cocher l'un ne retire pas l'autre
   }, []);
 
   return [ids, toggle, started];
