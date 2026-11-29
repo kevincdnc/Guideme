@@ -448,21 +448,20 @@ function IdentityCard({ place, onRoute }) {
   const prots = protectionsOf(place).filter((x) => PROT_TYPES[x.type]);
   return (
     <div className="aside-card idc">
-      <div className="idc-top">
-        <span className="idc-kicker">Carte d'identité</span>
-        {region && (
-          <span className="idc-flag" tabIndex={0} aria-label={`${region.label}${gp ? `, ${gp.label}` : ''}`}>
-            <TerritoryFlag region={region} />
-            <span className="idc-pop" role="tooltip"><b>{region.label}</b>{gp && <small>Famille {gp.label}</small>}</span>
-          </span>
-        )}
-      </div>
+      <span className="idc-kicker">Carte d'identité</span>
       <dl className="idc-rows">
         <div><dt>Lieu</dt><dd>{place.shortTitle}</dd></div>
-        <div><dt>Commune</dt><dd>{place.commune.split(' · ')[0]}</dd></div>
-        {type && <div><dt>Type</dt><dd><TypeIcon name={type.type} size={16} />{type.label}</dd></div>}
+        <div><dt>Commune</dt><dd>{place.commune.split(' · ')[0]}
+          {region && (
+            <span className="idc-flag" tabIndex={0} aria-label={`${region.label}${gp ? `, ${gp.label}` : ''}`}>
+              <TerritoryFlag region={region} />
+              <span className="idc-pop" role="tooltip"><b>{region.label}</b>{gp && <small>Famille {gp.label}</small>}</span>
+            </span>
+          )}
+        </dd></div>
+        {type && <div><dt>Type</dt><dd>{type.label}<span className="idc-ico"><TypeIcon name={type.type} size={18} /></span></dd></div>}
         {prots.length > 0 && (
-          <div><dt>Labels</dt><dd className="idc-labels">
+          <div><dt>Distinctions</dt><dd className="idc-labels">
             {prots.map((x) => (
               <span key={x.type + (x.detail || '')} className="idc-label" tabIndex={0} aria-label={tipOf(x)}>
                 <ProtLogo type={x.type} />
@@ -614,6 +613,7 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
   const foldParts = storyParts.slice(1).filter((s) => s.fold);
   const linkify = useLinkify(place);
   const [routeOpen, setRouteOpen] = useState(false);
+  const [essOpen, setEssOpen] = useState(true);
   const isPage = variant === 'page';
   const [visitedIds, toggleVisited] = useVisited();
   const isVisited = visitedIds.includes(place.id);
@@ -829,13 +829,12 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
           {/* 2. Hors norme : les records du lieu */}
           {place.records?.length > 0 && (
             <section className="uniq" aria-label="Ce qui le rend unique">
-              <span className="uniq-kicker"><Icon name="medal" size={13} /> Ce qui le rend unique</span>
               <ul className="uniq-list">
                 {place.records.map((r) => (
                   <li key={r.title} className={`uniq-item uniq--${r.medal || 'or'}`}>
                     <span className="uniq-ico"><Icon name="medal" size={15} stroke={2} /></span>
                     <span className="uniq-body">
-                      {r.scope && <small>{r.scope}</small>}
+                      <small>{r.medal === 'or' || !r.medal ? 'Unique' : r.medal === 'argent' ? 'Remarquable' : 'Notable'}{r.scope ? ` · ${r.scope}` : ''}</small>
                       <b>{r.title}</b>
                       {r.text && <em>{r.text}</em>}
                     </span>
@@ -852,9 +851,11 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
           <section id={`sec-${essentiel.id}`} data-nav={essentiel.id} className="section" data-chap="Découvrir">
             <div className="section-head">
               <h2>L'essentiel</h2>
-              {speech.supported && <button className="listen-btn" onClick={() => readFrom(`${essentiel.id}-0`)}><Icon name="headphones" size={15} /> Écouter</button>}
+              <div className="sec-tools">
+                {speech.supported && <button className="listen-btn" onClick={() => readFrom(`${essentiel.id}-0`)}><Icon name="headphones" size={15} /> Écouter</button>}
+                <button className="toggle-btn" onClick={() => setEssOpen((v) => !v)} aria-expanded={essOpen}>{essOpen ? 'Réduire' : 'Déplier'} <Icon name="chevron" size={14} style={{ transform: essOpen ? 'rotate(-90deg)' : 'rotate(90deg)' }} /></button>
+              </div>
             </div>
-            <Paras s={essentiel} currentId={currentId} linkify={linkify} />
             <dl className={`keyfigs keyfigs--n${Math.min(place.facts.length, 4)}`} aria-label="Chiffres clés">
               {place.facts.slice(0, 4).map((f, i) => (
                 <div key={f.label} className={`keyfig keyfig--${f.icon || factIcon(f)} ${isDate(f.value) ? 'is-date' : ''} ${String(f.value).length > 5 ? 'is-long' : ''}`}>
@@ -874,6 +875,7 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
                 </div>
               ))}
             </dl>
+            {essOpen ? <Paras s={essentiel} currentId={currentId} linkify={linkify} /> : <p className="para para--clamp">{linkify(essentiel.paragraphs[0])}</p>}
           </section>
         )}
 
