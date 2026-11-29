@@ -3987,3 +3987,13 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .idc-label:hover, .idc-label:focus-visible { background: var(--surface-2) !important; }
 .idc-rows dd.idc-labels { gap: 2px !important; }
 .visit-btn:not(.is-checked) .visit-box { border-color: rgba(17,17,17,.3) !important; }
+
+/* ===== Repère survolé : seule l'info-bulle et le repère (avec une marge) captent la souris ;
+   le reste du cadre (aussi large que l'info-bulle) laisse passer vers les repères voisins ===== */
+@media (hover: hover) {
+  .map .gm-marker.is-available:is(:hover, .is-pop), .map .gm-marker.is-available:is(:hover, .is-pop) .gm-marker-body { pointer-events: none !important; }
+  .map .gm-marker.is-available:is(:hover, .is-pop) :is(.gm-marker-label, .gm-tile, .gm-ink, .gm-pin, .gm-dot) { pointer-events: auto !important; }
+  /* pont entre le repère et l'info-bulle : centré sur le repère, 64 px de large */
+  .map .gm-marker.is-available:hover .gm-marker-body::after { left: 50% !important; right: auto !important; width: 64px; transform: translateX(-50%); pointer-events: auto; }
+  .map .gm-marker.is-available.pop-below:hover .gm-marker-body::before { left: 50% !important; right: auto !important; width: 64px; transform: translateX(-50%); pointer-events: auto; }
+}
