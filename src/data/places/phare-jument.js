@@ -77,13 +77,11 @@ export default {
   ],
   timeline: [
     { year: '1896', text: 'Naufrage du Drummond Castle, 258 morts.' },
-    { year: '1904', text: 'Décret de construction, le 20 février.' },
     { year: '1911', text: 'Allumage du feu, le 15 octobre.' },
     { year: '1917', text: 'Feu éteint pour cuirasser la base de béton armé.' },
     { year: '1934', text: 'La tour est haubanée par trois câbles d\'acier.' },
     { year: '1989', text: 'Les photos de Jean Guichard, le 21 décembre.' },
     { year: '1991', text: 'Automatisation, le 26 juillet.' },
-    { year: '2017', text: 'Classement monument historique.' },
   ],
   photos: photosOf('phare-jument'),
   practical: [

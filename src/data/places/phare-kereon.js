@@ -79,10 +79,8 @@ export default {
   timeline: [
     { year: '1907', text: 'Début de la construction.' },
     { year: '1916', text: 'Premier allumage du feu.' },
-    { year: '1972', text: 'Électrification du phare.' },
     { year: '1989', text: 'Une vague dévaste la cuisine, le 16 décembre.' },
     { year: '2004', text: 'Automatisation, le 29 janvier : le dernier phare en mer gardé.' },
-    { year: '2017', text: 'Classement monument historique.' },
   ],
   photos: photosOf('phare-kereon'),
   practical: [

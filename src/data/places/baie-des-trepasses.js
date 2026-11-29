@@ -96,7 +96,6 @@ export default {
     { year: '1896', text: 'Anatole Le Braz évoque l\'« infinie solitude » de la baie des Âmes.' },
     { year: '1968', text: 'Catherine Arley publie son roman La Baie des Trépassés.' },
     { year: '1989', text: 'La baie entre dans l\'Opération Grand Site, avec les pointes du Raz et du Van.' },
-    { year: '2004', text: 'Label Grand Site de France, le 17 juin.' },
   ],
   archives: [
     {

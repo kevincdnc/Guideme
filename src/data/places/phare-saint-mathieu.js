@@ -80,10 +80,8 @@ export default {
     { year: '1694', text: 'Les moines prennent en charge le fanal.' },
     { year: '1796', text: 'L\'abbaye est vendue, la tour du phare épargnée.' },
     { year: '1835', text: 'Mise en service de la tour actuelle, le 15 juin.' },
-    { year: '1932', text: 'Électrification, en mars.' },
     { year: '1963', text: 'La tour prend ses couleurs blanc et rouge.' },
     { year: '2006', text: 'Départ des derniers gardiens, en février.' },
-    { year: '2011', text: 'Classement monument historique.' },
   ],
   photos: photosOf('phare-saint-mathieu'),
   practical: [

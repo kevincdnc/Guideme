@@ -75,10 +75,6 @@ export default {
   ],
   "timeline": [
     {
-      "year": "1847",
-      "text": "Début de la construction."
-    },
-    {
       "year": "1849",
       "text": "Mise en service."
     },

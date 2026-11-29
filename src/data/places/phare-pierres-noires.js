@@ -65,11 +65,9 @@ export default {
     },
   ],
   timeline: [
-    { year: '1865', text: 'Approbation ministérielle de la construction.' },
     { year: '1867', text: 'Début du chantier.' },
     { year: '1869', text: 'Naufrage de la Gorgone, 93 morts, le 18 décembre.' },
     { year: '1872', text: 'Inauguration, le 1er mai.' },
-    { year: '1984', text: 'Électrification.' },
     { year: '1992', text: 'Automatisation.' },
     { year: '2018', text: 'Nouvelle lanterne et feu à LED.' },
   ],

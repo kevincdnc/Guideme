@@ -87,7 +87,6 @@ export default {
     { year: '1912', text: 'Installation d\'un radiophare.' },
     { year: '1939', text: 'Nouvelle lanterne : le phare le plus puissant du monde.' },
     { year: '1988', text: 'Le musée reçoit les collections du Trocadéro.' },
-    { year: '2011', text: 'Classement monument historique.' },
     { year: '2025', text: 'Suspension du projet de modernisation, pour garder l\'optique historique.' },
   ],
   photos: photosOf('phare-creach'),

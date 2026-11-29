@@ -85,7 +85,6 @@ export default {
     { year: 'v. 1890', text: 'Isidore Penven invente la galette de Pont-Aven.' },
     { year: '1895', text: 'Gauguin quitte définitivement la France.' },
     { year: '1985', text: 'Ouverture du musée des beaux-arts.' },
-    { year: '2016', text: 'Réouverture du musée, agrandi, le 26 mars.' },
   ],
   archives: [
     {

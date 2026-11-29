@@ -96,13 +96,11 @@ export default {
   ],
   timeline: [
     { year: '1505', text: 'Première mention du nom, « Douarnenectz ».' },
-    { year: '1850', text: '90 000 barils de sardines pressées.' },
     { year: '1853', text: 'Première conserverie à Tréboul, future Chancerelle.' },
     { year: '1860', text: '300 millions de sardines pêchées.' },
     { year: '1900', text: 'Premier port français de pêche côtière.' },
     { year: '1921', text: 'Premier maire communiste élu en France.' },
     { year: '1924', text: 'Grève des Penn Sardin, 46 jours, victoire le 8 janvier 1925.' },
-    { year: '1945', text: 'Fusion avec Ploaré, Pouldavid et Tréboul.' },
     { year: '1978', text: 'Premier Festival de cinéma de Douarnenez.' },
     { year: '1993', text: 'Inauguration du port-musée au Port-Rhu.' },
   ],

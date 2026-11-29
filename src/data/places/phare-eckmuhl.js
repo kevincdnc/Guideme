@@ -115,13 +115,9 @@ export default {
     { year: 'XVe s.', text: 'La « Vieille tour », adossée à la chapelle Saint-Pierre, sert de tour de guet.' },
     { year: '1835', text: 'Mise en service du phare de Penmarc\'h.' },
     { year: '1892', text: 'La marquise de Blocqueville lègue 300 000 francs.' },
-    { year: '1893', text: 'Début des travaux, en septembre.' },
     { year: '1897', text: 'Inauguration le 17 octobre.' },
     { year: '1901', text: 'Le phare le plus puissant du monde, avec le Créac\'h.' },
-    { year: '1929', text: 'Raccordement au réseau électrique.' },
-    { year: '2005', text: 'Inscription aux monuments historiques.' },
     { year: '2007', text: 'Départ des derniers gardiens, le 19 octobre ; premier championnat de montée.' },
-    { year: '2011', text: 'Classement monument historique.' },
   ],
   archives: [
     {

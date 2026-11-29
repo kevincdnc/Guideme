@@ -84,10 +84,6 @@ export default {
       "text": "Un obus détruit une partie de la tour."
     },
     {
-      "year": "1963",
-      "text": "Électrification."
-    },
-    {
       "year": "1986",
       "text": "Automatisation."
     }

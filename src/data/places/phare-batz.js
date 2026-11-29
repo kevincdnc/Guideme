@@ -76,10 +76,6 @@ export default {
   ],
   "timeline": [
     {
-      "year": "1825",
-      "text": "Un phare de premier ordre est prévu pour l'« île de Bas »."
-    },
-    {
       "year": "1834",
       "text": "Début du chantier."
     },
@@ -88,16 +84,8 @@ export default {
       "text": "Allumage, le 10 octobre."
     },
     {
-      "year": "1937",
-      "text": "Électrification par câble depuis le continent."
-    },
-    {
       "year": "1995",
       "text": "Automatisation, en juillet."
-    },
-    {
-      "year": "2017",
-      "text": "Classement monument historique."
     }
   ],
   "practical": [

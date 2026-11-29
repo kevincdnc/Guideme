@@ -93,11 +93,9 @@ export default {
   ],
   timeline: [
     { year: 'XVIIe', text: 'Construction de la chapelle Saint-They et de sa fontaine de dévotion.' },
-    { year: '1772', text: 'Croix monumentale de l\'enclos.' },
     { year: '1914', text: 'La chapelle est classée monument historique.' },
     { year: '1924', text: 'Naufrage du cargo norvégien Trane au large de la pointe.' },
     { year: '1925', text: 'Naufrage de l\'Arche de la Paix : huit victimes.' },
-    { year: '1997', text: 'Début de la restauration de la chapelle.' },
     { year: '2013', text: 'La foudre abat trois clochetons.' },
   ],
   archives: [],

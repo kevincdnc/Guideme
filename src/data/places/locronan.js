@@ -92,7 +92,6 @@ export default {
   ],
   timeline: [
     { year: 'Ve s.', text: 'Saint Ronan, ermite irlandais, christianise la région.' },
-    { year: '1031', text: "L'église Saint-Ronan est donnée à l'abbaye Sainte-Croix de Quimperlé." },
     { year: '1505', text: 'Anne de Bretagne élève le bourg au rang de ville.' },
     { year: '1594', text: 'Locronan est pillé pendant les guerres de la Ligue.' },
     { year: '1751', text: '10 000 pièces de toile produites, apogée du tissage.' },
@@ -100,7 +99,6 @@ export default {
     { year: '1921', text: 'Premier tournage de film dans le village.' },
     { year: '1979', text: 'Tess de Roman Polanski : les fils électriques disparaissent sous terre.' },
     { year: '1985', text: 'Label Plus Beaux Villages de France.' },
-    { year: '2007', text: 'La montagne de Locronan devient site classé.' },
   ],
   archives: [
     {

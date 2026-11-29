@@ -110,7 +110,6 @@ export default {
     { year: '1893', text: 'Un prêtre vient exorciser le rocher.' },
     { year: '1897', text: 'Le phare est désormais confié à un couple de gardiens.' },
     { year: '1910', text: 'Automatisation au gaz et départ des derniers gardiens.' },
-    { year: '2015', text: 'Inscription aux monuments historiques.' },
     { year: '2016', text: '69 jours de séjour en solitaire.' },
   ],
   photos: photosOf('phare-tevennec'),

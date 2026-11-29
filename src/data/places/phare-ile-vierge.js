@@ -84,9 +84,7 @@ export default {
     { year: '1845', text: 'Allumage du premier phare, le 15 août.' },
     { year: '1897', text: 'Début du chantier du grand phare.' },
     { year: '1902', text: 'Achèvement du grand phare.' },
-    { year: '1956', text: 'Électrification.' },
     { year: '2010', text: 'Dernière relève de gardiens, le 29 octobre.' },
-    { year: '2011', text: 'Classement monument historique.' },
   ],
   photos: photosOf('phare-ile-vierge'),
   practical: [

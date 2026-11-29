@@ -76,16 +76,8 @@ export default {
   ],
   "timeline": [
     {
-      "year": "1842",
-      "text": "Début de la construction."
-    },
-    {
       "year": "1848",
       "text": "Allumage, le 1er janvier."
-    },
-    {
-      "year": "1953",
-      "text": "Électrification."
     },
     {
       "year": "1987",
@@ -94,10 +86,6 @@ export default {
     {
       "year": "1994",
       "text": "Automatisation."
-    },
-    {
-      "year": "2000",
-      "text": "Télécontrôle depuis le Créac'h."
     }
   ],
   "practical": [

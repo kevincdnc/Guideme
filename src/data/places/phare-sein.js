@@ -87,11 +87,9 @@ export default {
   timeline: [
     { year: '1839', text: 'Allumage du premier phare, le 15 mai.' },
     { year: '1911', text: 'L\'un des premiers radiophares de France.' },
-    { year: '1935', text: 'Électrification du feu, le 15 décembre.' },
     { year: '1944', text: 'Les Allemands font sauter le phare, le 4 août.' },
     { year: '1946', text: 'Une pierre du phare offerte au général de Gaulle.' },
     { year: '1951', text: 'Mise en service du phare actuel.' },
-    { year: '2015', text: 'Inscription aux monuments historiques.' },
   ],
   photos: photosOf('phare-sein'),
   practical: [

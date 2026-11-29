@@ -112,11 +112,9 @@ export default {
     { year: '1942', text: 'Premier classement de la pointe au titre de la loi de 1930 sur les sites.' },
     { year: '1962', text: 'Construction de la cité commerciale contre le sémaphore.' },
     { year: '1978', text: 'Début de la mobilisation contre le projet de centrale nucléaire de Plogoff.' },
-    { year: '1987', text: 'La pointe du Raz devient site classé.' },
     { year: '1989', text: 'Lancement de l\'Opération Grand Site, le 22 novembre.' },
     { year: '1997', text: 'Fin des démolitions : la lande reprend ses droits.' },
     { year: '2004', text: 'Label Grand Site de France, le 17 juin.' },
-    { year: '2019', text: 'Label renouvelé sur près de 8 700 hectares et cinq communes.' },
   ],
   archives: [
     {

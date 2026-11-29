@@ -75,10 +75,6 @@ export default {
   ],
   "timeline": [
     {
-      "year": "1836",
-      "text": "Début de la construction."
-    },
-    {
       "year": "1838",
       "text": "Allumage, le 1er octobre."
     },
@@ -89,10 +85,6 @@ export default {
     {
       "year": "1993",
       "text": "Automatisation, le 30 avril."
-    },
-    {
-      "year": "2017",
-      "text": "Classement monument historique."
     }
   ],
   "practical": [

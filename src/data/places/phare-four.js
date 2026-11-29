@@ -65,13 +65,11 @@ export default {
     },
   ],
   timeline: [
-    { year: '1862', text: 'Le rocher du Four est retenu pour un phare.' },
     { year: '1869', text: 'Début du chantier, en avril.' },
     { year: '1874', text: 'Mise en service, dans la nuit du 14 au 15 mars.' },
     { year: '1899', text: 'Le phare est frappé par la foudre.' },
     { year: '1978', text: 'Naufrage de la vedette de ravitaillement, deux morts.' },
     { year: '1993', text: 'Automatisation, le 6 octobre.' },
-    { year: '2017', text: 'Classement monument historique.' },
   ],
   photos: photosOf('phare-four'),
   practical: [

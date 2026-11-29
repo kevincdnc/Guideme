@@ -106,8 +106,6 @@ export default {
     },
   ],
   timeline: [
-    { year: '1860', text: 'Le principe du phare est retenu.' },
-    { year: '1879', text: 'Premières études sur le rocher.' },
     { year: '1882', text: 'Début de la maçonnerie, le 5 août.' },
     { year: '1887', text: 'Allumage du feu, le 15 septembre.' },
     { year: '1926', text: 'Sauvetage des deux gardiens mutilés de guerre, le 28 février.' },

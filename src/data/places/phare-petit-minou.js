@@ -97,10 +97,6 @@ export default {
       "text": "Achèvement du fort de Vauban sur la pointe."
     },
     {
-      "year": "1839",
-      "text": "Décision de construire le phare."
-    },
-    {
       "year": "1848",
       "text": "Premier allumage."
     },

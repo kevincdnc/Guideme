@@ -104,12 +104,10 @@ export default {
   ],
   timeline: [
     { year: '1868', text: 'Construction du moulin de Kériolet.' },
-    { year: '1878', text: 'Nouvelle roue à augets de 8 mètres.' },
     { year: '1881', text: 'Le phare du Millier s\'allume le 15 mars.' },
     { year: '1939-45', text: 'Le phare sert de poste d\'observation à l\'armée allemande.' },
     { year: '1958', text: 'Le moulin s\'arrête.' },
     { year: '2008', text: 'Restauration du moulin, ouvert au public.' },
-    { year: '2020', text: 'Abattage du bois de cyprès, restauration des landes.' },
   ],
   archives: [
 

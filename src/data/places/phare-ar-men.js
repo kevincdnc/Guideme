@@ -119,10 +119,8 @@ export default {
     { year: '1867', text: 'Début des travaux : 8 heures de travail effectif la première année.' },
     { year: '1869', text: 'Pose des premières pierres, en mai.' },
     { year: '1881', text: 'Mise en service du feu, le 30 août.' },
-    { year: '1897', text: 'Début des travaux de renforcement, achevés en 1902.' },
     { year: '1923', text: 'Incendie dans la cuisine, après 26 jours de tempête.' },
     { year: '1990', text: 'Automatisation et départ des derniers gardiens, le 10 avril.' },
-    { year: '2017', text: 'Classement monument historique.' },
   ],
   photos: photosOf('phare-ar-men'),
   practical: [
