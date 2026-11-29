@@ -9,12 +9,14 @@ export const flagSrc = (r) => `${BASE}territoires/${r.id}.svg`;
 export function TerritoryFlag({ region, className = '' }) {
   const parent = grandPaysOf(region);
   const src = region.flag ? flagSrc(region) : parent?.flag ? flagSrc(parent) : `${BASE}territoires/finistere.svg`;
-  return <img className={`terr-flag ${className}`} src={src} alt="" draggable="false" />;
+  // drapeaux presque carrés (pays de Cornouaille) : affichés en entier, avec leurs propres coins arrondis
+  const sq = region.flag && region.sq;
+  return <img className={`terr-flag ${sq ? 'terr-flag--sq' : ''} ${className}`} src={src} alt="" draggable="false" />;
 }
 
 // Drapeau rectangulaire entouré d'un contour de progression (même principe que la jauge de la barre)
 export function TerritoryTile({ region, n, total, w = 64 }) {
-  const h = Math.round(w / 1.4);
+  const h = Math.round(w / (region.flag && region.sq ? 3237 / 2898 : 1.4));
   const gap = 8; // espace entre le drapeau et le contour
   const W = w + gap * 2 + 4, H = h + gap * 2 + 4, inset = 1.5, r = 10;
   const pct = total ? Math.round((n / total) * 100) : 0;

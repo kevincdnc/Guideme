@@ -3685,3 +3685,50 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .gm-tip small { color: rgba(255,255,255,.68) !important; }
 /* dernier bouton (« Je l'ai déjà visité ») : bulle calée à droite pour rester lisible */
 .gm-pop-flag--done .gm-tip { left: auto; right: 0; transform: none; }
+
+/* ===== Drapeaux presque carrés des pays de Cornouaille : affichés en entier, sans cadre ajouté ===== */
+.terr-flag--sq { object-fit: contain !important; border-radius: 0 !important; }
+:is(.terr-badge-flag, .idc-flag, .allspots-flag, .pop-flag):has(> .terr-flag--sq) { aspect-ratio: 3237 / 2898; width: auto !important; background: none !important; box-shadow: none !important; outline: 0 !important; border-radius: 0 !important; overflow: visible !important; }
+.terr-tile-flag:has(> .terr-flag--sq) { background: none !important; box-shadow: none !important; border-radius: 0 !important; overflow: visible !important; }
+
+/* ===== Records : version « jeu » — texte à gauche, médaille en tuile 3D à droite (comme les pins) ===== */
+.uniq-item { --m1: #ffc93c; --m2: #f29d00; --m3: #b86e00; --tint: #fff3d6; --ink-m: #8a4b05;
+  position: relative; overflow: hidden; align-items: center !important; gap: 16px !important; padding: 14px 16px 14px 18px !important;
+  border: 1px solid color-mix(in srgb, var(--m2) 35%, transparent) !important; border-radius: 14px !important;
+  background: radial-gradient(120% 140% at 100% 50%, color-mix(in srgb, var(--m1) 38%, transparent) 0%, transparent 45%), linear-gradient(100deg, #fff 0%, var(--tint) 100%) !important;
+  box-shadow: 0 3px 0 color-mix(in srgb, var(--m2) 22%, transparent), 0 8px 22px -12px color-mix(in srgb, var(--m3) 45%, transparent);
+  transition: transform .2s cubic-bezier(.3,1.4,.5,1), box-shadow .2s; }
+.uniq--argent { --m1: #eef0f3; --m2: #a9b0bb; --m3: #6b7380; --tint: #f1f2f5; --ink-m: #4b5563; }
+.uniq--bronze { --m1: #f2a56b; --m2: #c9682e; --m3: #8a4019; --tint: #fbe9dc; --ink-m: #7c3f17; }
+.uniq-item:hover { transform: translateY(-2px); box-shadow: 0 5px 0 color-mix(in srgb, var(--m2) 26%, transparent), 0 14px 28px -12px color-mix(in srgb, var(--m3) 55%, transparent); }
+.uniq-ico, .uniq-more { display: none !important; }
+.uniq-body { gap: 3px !important; }
+.uniq-body .uniq-tag { display: inline-flex; align-items: center; gap: 4px; padding: 3px 8px 2px; border-radius: 6px; font-family: var(--font-brand) !important; font-weight: 400 !important; font-size: 10.5px !important; letter-spacing: .06em !important;
+  color: #fff !important; background: linear-gradient(180deg, var(--m2), var(--m3)) !important; box-shadow: 0 2px 0 color-mix(in srgb, var(--m3) 70%, #000); text-shadow: 0 1px 0 rgba(0,0,0,.18); }
+.uniq--argent .uniq-tag { background: linear-gradient(180deg, #9aa3b0, #6b7380) !important; }
+.uniq-body b { font-size: 15.5px !important; }
+.uniq-body em { color: var(--ink-3); }
+.uniq-link { display: inline-flex; align-items: center; gap: 1px; margin-left: 6px; padding: 0; border: 0; background: none; cursor: pointer; font: inherit; font-weight: 700; color: var(--ink-m); text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--ink-m) 35%, transparent); text-underline-offset: 3px; white-space: nowrap; }
+.uniq-link:hover { text-decoration-color: currentColor; }
+.uniq-link svg { transition: transform .15s; }
+.uniq-link:hover svg { transform: translateX(2px); }
+/* Médaille 3D : tuile arrondie, contour blanc, tranche épaisse et reflet, légèrement inclinée */
+.uniq-medal { position: relative; flex: 0 0 auto; margin-left: auto; width: 52px; height: 56px; display: grid; place-items: start center; }
+.uniq-medal-tile { width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center; color: #fff; transform: rotate(-8deg);
+  background: radial-gradient(70% 60% at 30% 22%, rgba(255,255,255,.75), transparent 60%), linear-gradient(160deg, var(--m1), var(--m2) 55%, var(--m3));
+  border: 3px solid #fff; box-shadow: 0 5px 0 var(--m3), 0 9px 14px -4px rgba(17,17,17,.35); transition: transform .3s cubic-bezier(.3,1.6,.5,1); }
+.uniq-medal-tile svg { filter: drop-shadow(0 1px 0 rgba(0,0,0,.25)); }
+.uniq--argent .uniq-medal-tile { color: #4b5563; }
+.uniq--argent .uniq-medal-tile svg { filter: drop-shadow(0 1px 0 rgba(255,255,255,.6)); }
+.uniq-item:hover .uniq-medal-tile { transform: rotate(6deg) scale(1.08); }
+/* Étincelles */
+.uniq-spark { position: absolute; width: 10px; height: 10px; background: var(--m1); clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%); opacity: .9; animation: uniqSpark 2.4s ease-in-out infinite; }
+.uniq-spark--a { top: -4px; left: -4px; }
+.uniq-spark--b { bottom: 4px; right: -5px; width: 7px; height: 7px; animation-delay: 1.2s; }
+.uniq--argent .uniq-spark { background: #c3c9d2; }
+@keyframes uniqSpark { 0%, 100% { transform: scale(.4) rotate(0); opacity: .2; } 50% { transform: scale(1) rotate(45deg); opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .uniq-spark { animation: none; } }
+@media (max-width: 560px) { .uniq-item { flex-wrap: nowrap !important; } .uniq-medal { width: 44px; } .uniq-medal-tile { width: 40px; height: 40px; border-radius: 12px; } }
+.uniq-spark { background: var(--m2); }
+.uniq-spark--a { width: 12px; height: 12px; top: -6px; left: -6px; }
+.uniq-spark--b { width: 9px; height: 9px; bottom: 2px; right: -6px; }

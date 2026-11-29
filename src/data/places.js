@@ -60,20 +60,26 @@ function readingMinutes(place) {
 }
 
 // Territoires : deux grands pays historiques (Léon au nord, Cornouaille au sud), chacun découpé en pays
-// traditionnels. On ne liste que les pays qui ont au moins une fiche. flag : drapeau dans
+// traditionnels (découpage d'après la carte « Bretagne, pays traditionnels », Geobreizh 2020).
+// Un pays sans fiche (ids vide) est prêt mais n'est affiché nulle part. flag : drapeau dans
 // public/territoires/<id>.svg (false = pas encore dessiné : on affiche celui du grand pays).
 // color : couleur principale du drapeau, pour la zone sur la carte (public/territoires/zones.json).
 export const GRANDS_PAYS = [
   { id: 'leon', label: 'Léon', color: '#FFE003', flag: true, pays: [
-    { id: 'brest', label: 'Brest & Iroise', color: '#2a2fd6', flag: true, ids: ['phare-creach', 'phare-stiff', 'phare-jument', 'phare-kereon', 'phare-pierres-noires', 'phare-saint-mathieu', 'phare-kermorvan', 'phare-trezien', 'phare-four', 'phare-petit-minou', 'phare-portzic'] },
-    { id: 'abers', label: 'Abers', color: '#e0b400', flag: false, ids: ['phare-ile-vierge'] },
-    { id: 'haut-leon', label: 'Haut-Léon', color: '#e0b400', flag: false, ids: ['phare-batz'] },
+    { id: 'bas-leon', label: 'Bas Léon', color: '#e0b400', flag: false, ids: ['phare-pierres-noires', 'phare-saint-mathieu', 'phare-kermorvan', 'phare-trezien', 'phare-four', 'phare-petit-minou', 'phare-portzic'] },
+    { id: 'ouessant', label: 'Ouessant', color: '#e0b400', flag: false, ids: ['phare-creach', 'phare-stiff', 'phare-jument', 'phare-kereon'] },
+    { id: 'pays-pagan', label: 'Pays Pagan', color: '#e0b400', flag: false, ids: ['phare-ile-vierge'] },
+    { id: 'haut-leon', label: 'Haut Léon', color: '#e0b400', flag: false, ids: ['phare-batz'] },
   ] },
+  // Drapeaux des pays de Cornouaille : format presque carré (sq), coins arrondis compris dans le dessin
   { id: 'cornouaille', label: 'Cornouaille', color: '#2D5FF2', flag: true, pays: [
-    { id: 'cap-sizun', label: 'Cap Sizun', color: '#0173BC', flag: true, ids: ['pointe-du-raz', 'phare-vieille', 'baie-des-trepasses', 'pointe-du-van', 'phare-tevennec', 'audierne', 'menez-dregan', 'pointe-du-millier', 'ile-de-sein', 'phare-sein', 'phare-ar-men'] },
-    { id: 'pays-bigouden', label: 'Pays Bigouden', color: '#E20612', flag: true, ids: ['phare-eckmuhl'] },
-    { id: 'douarnenez-porzay', label: 'Douarnenez & Porzay', color: '#006AB3', flag: false, ids: ['douarnenez', 'locronan'] },
-    { id: 'concarneau-aven', label: 'Concarneau & Aven', color: '#006AB3', flag: false, ids: ['concarneau', 'phare-penfret', 'pont-aven'] },
+    { id: 'cap-sizun', label: 'Cap Sizun', color: '#0173BC', flag: true, sq: true, ids: ['pointe-du-raz', 'phare-vieille', 'baie-des-trepasses', 'pointe-du-van', 'phare-tevennec', 'audierne', 'menez-dregan', 'pointe-du-millier', 'ile-de-sein', 'phare-sein', 'phare-ar-men'] },
+    { id: 'pays-bigouden', label: 'Pays Bigouden', color: '#E20612', flag: true, sq: true, ids: ['phare-eckmuhl'] },
+    { id: 'penn-sardin', label: 'Penn Sardin', color: '#F2B705', flag: true, sq: true, ids: ['douarnenez'] },
+    { id: 'porzay', label: 'Porzay', color: '#006AB3', flag: false, ids: ['locronan'] },
+    { id: 'aven', label: 'Aven', color: '#F39200', flag: true, sq: true, ids: ['concarneau', 'phare-penfret', 'pont-aven'] },
+    { id: 'glazik', label: 'Glazik', color: '#0068B4', flag: true, sq: true, ids: [] },
+    { id: 'crozon', label: 'Presqu\'île de Crozon', color: '#2E9B3E', flag: true, sq: true, ids: [] },
   ] },
 ];
 GRANDS_PAYS.forEach((g) => { g.ids = g.pays.flatMap((p) => p.ids); g.pays.forEach((p) => { p.parent = g.id; }); });

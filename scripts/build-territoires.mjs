@@ -21,12 +21,14 @@ const CORNOUAILLE = communes.features.map((f) => f.properties.code).filter((c) =
 // Pays traditionnels qui ont au moins une fiche
 const PAYS = {
   'cap-sizun': [...E('242900629'), ...N('Île-de-Sein')],
-  brest: [...E('242900314'), ...E('242900074'), ...N('Ouessant')], // Brest métropole & Pays d'Iroise
-  abers: E('242900553'),
+  ouessant: N('Ouessant'),
+  'pays-pagan': N('Plouguerneau', 'Kerlouan', 'Guissény', 'Plounéour-Brignogan-plages', 'Goulven'),
+  'bas-leon': [...E('242900314'), ...E('242900074'), ...E('242900553')].filter((c) => !N('Plougastel-Daoulas', 'Plouguerneau').includes(c)), // Brest, Iroise, Abers (Plougastel : pays à part)
   'haut-leon': E('200067072'),
   'pays-bigouden': E('242900702', '242900710'),
-  'douarnenez-porzay': [...E('242900645'), ...N('Locronan', 'Plonévez-Porzay', 'Plomodiern', 'Saint-Nic', 'Ploéven', 'Kerlaz')],
-  'concarneau-aven': E('242900769', '242900660'), // Concarneau Cornouaille Agglomération & Pays Fouesnantais (Glénan)
+  'penn-sardin': E('242900645'), // Douarnenez Communauté
+  porzay: N('Locronan', 'Plonévez-Porzay', 'Plomodiern', 'Saint-Nic', 'Ploéven', 'Quéménéven'),
+  aven: E('242900769', '242900660'), // Concarneau Cornouaille Agglomération & Pays Fouesnantais (Glénan)
 };
 // Une couche par niveau (les zones se superposent) : grands pays, puis pays traditionnels
 const layer = (groups) => { const of = {}; Object.entries(groups).forEach(([id, codes]) => codes.forEach((c) => { of[c] = id; })); return of; };

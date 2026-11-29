@@ -461,7 +461,7 @@ function IdentityCard({ place, onRoute }) {
   return (
     <div className="aside-card idc">
       <dl className="idc-rows">
-        <div><dt>Site</dt><dd>{place.shortTitle}</dd></div>
+        {type && <div><dt>Type</dt><dd>{type.label}<span className="idc-ico"><TypeIcon name={type.type} size={18} /></span></dd></div>}
         <div><dt>Commune</dt><dd>
           <span className="idc-hover" tabIndex={0}>
             {commune}
@@ -477,7 +477,6 @@ function IdentityCard({ place, onRoute }) {
             </span>
           </span>
         </dd></div>
-        {type && <div><dt>Type</dt><dd>{type.label}<span className="idc-ico"><TypeIcon name={type.type} size={18} /></span></dd></div>}
         {prots.length > 0 && (
           <div><dt>Distinctions</dt><dd className="idc-labels">
             {prots.map((x) => (
@@ -856,13 +855,20 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
               <ul className="uniq-list">
                 {place.records.map((r) => (
                   <li key={r.title} className={`uniq-item uniq--${r.medal || 'or'}`}>
-                    <span className="uniq-ico"><Icon name="medal" size={15} stroke={2} /></span>
                     <span className="uniq-body">
                       <small className="uniq-tag">{r.medal === 'or' || !r.medal ? 'Unique' : r.medal === 'argent' ? 'Remarquable' : 'Notable'}</small>
                       <b>{r.title}</b>
-                      {r.text && <em>{r.text}</em>}
+                      {(r.text || r.more) && (
+                        <em>
+                          {r.text}
+                          {r.more && <button className="uniq-link" onClick={() => { setStoryOpen(true); setTimeout(() => goTo('records'), 60); }}>En savoir plus<Icon name="chevron" size={12} stroke={2.6} /></button>}
+                        </em>
+                      )}
                     </span>
-                    {r.more && <button className="uniq-more" onClick={() => { setStoryOpen(true); setTimeout(() => goTo('records'), 60); }}>En savoir plus <Icon name="chevron" size={14} /></button>}
+                    <span className="uniq-medal" aria-hidden="true">
+                      <span className="uniq-medal-tile"><Icon name="medal" size={22} stroke={2} /></span>
+                      <i className="uniq-spark uniq-spark--a" /><i className="uniq-spark uniq-spark--b" />
+                    </span>
                   </li>
                 ))}
               </ul>
