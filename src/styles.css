@@ -4158,3 +4158,14 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .gm-pop-open:hover svg, .gm-pop-open:focus-visible svg { width: 14px !important; opacity: 1; margin-left: 0; }
 /* Info-bulle : photo +15 px de haut */
 @media (hover: hover) { .map[data-pop="t-tall"] .gm-marker.is-available:is(:hover, .is-pop) .gm-pop-img { aspect-ratio: 1.1 / 1 !important; } }
+
+/* ===== Info-bulle carte : bulles to-do et visité centrées ; « Voir la fiche » noir au survol, sans flèche ; dégradé plus léger ===== */
+.gm-pop-flag--done .gm-tip { left: 50% !important; right: auto !important; transform: translateX(-50%) !important; }
+.gm-pop-open svg { display: none !important; }
+@media (hover: hover) {
+  .map .gm-marker.is-available:is(:hover, .is-pop) .gm-pop-open { transition: background .15s, color .15s, box-shadow .15s; }
+  .map .gm-marker.is-available:is(:hover, .is-pop) .gm-pop-open:hover { background: #000 !important; color: #fff !important; box-shadow: inset 0 0 0 1px rgba(255,255,255,.4) !important; }
+  .map[data-pop="t-tall"] .gm-marker.is-available:is(:hover, .is-pop) .gm-pop-img {
+    -webkit-mask: linear-gradient(180deg, #000 32%, rgba(0,0,0,.88) 48%, rgba(0,0,0,.66) 62%, rgba(0,0,0,.36) 76%, transparent 92%) !important;
+    mask: linear-gradient(180deg, #000 32%, rgba(0,0,0,.88) 48%, rgba(0,0,0,.66) 62%, rgba(0,0,0,.36) 76%, transparent 92%) !important; }
+}
