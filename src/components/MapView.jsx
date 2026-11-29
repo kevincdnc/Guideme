@@ -818,7 +818,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     return () => clearTimeout(t);
   }, [markerSize]);
 
-  return <div ref={box} className="map" role="application" aria-label="Carte du Finistère" />;
+  return <div ref={box} className="map" data-pop="t-tall" role="application" aria-label="Carte du Finistère" />; // info-bulle : photo plein cadre, titre sur le fondu
 });
 
 export default MapView;

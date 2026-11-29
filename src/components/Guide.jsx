@@ -659,7 +659,7 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
     return () => { alive = false; clearTimeout(t); };
   }, [pool]);
   const allImages = useMemo(() => {
-    if (!ratios || pool.length < 3) return pool;
+    if (place.coverOrdered || !ratios || pool.length < 3) return pool; // ordre choisi par l'équipe : respecté
     const isPortrait = (m) => ratios[m.src] && ratios[m.src] < 0.95;
     const rest = pool.slice(1);
     const pi = rest.findIndex(isPortrait);
@@ -808,7 +808,7 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
           {allImages.length ? (
             <div className="hero-strip-track" ref={stripRef} onScroll={updateStrip}>
               {allImages.map((m, i) => (
-                <button key={m.src} className={`hero-strip-item ${i < 3 ? `hero-cover hero-cover--${i === 1 ? 'portrait' : 'land'}` : ''}`} onClick={() => setLightbox({ items: allImages, start: i })} aria-label={`Agrandir : ${m.caption}`}>
+                <button key={m.src} className={`hero-strip-item ${i < 3 ? `hero-cover hero-cover--${place.coverOrdered ? 'third' : i === 1 ? 'portrait' : 'land'}` : ''}`} onClick={() => setLightbox({ items: allImages, start: i })} aria-label={`Agrandir : ${m.caption}`}>
                   <SafeImg src={m.src} alt={m.caption} fetchpriority={i === 0 ? 'high' : undefined} loading={i > 3 ? 'lazy' : undefined} />
                 </button>
               ))}

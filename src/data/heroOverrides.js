@@ -6,9 +6,12 @@ const LOCAL = (f) => `${BASE}photos/${f}`;
 const TEAM = 'Photo fournie par GuideMe.bzh';
 
 export const HERO_OVERRIDES = {
-  'phare-vieille': { src: LOCAL('phare-vieille.webp'), alt: 'Le phare de la Vieille sur son rocher au milieu du raz de Sein, au coucher du soleil', credit: TEAM },
+  'phare-vieille': [
+    { src: LOCAL('phare-vieille-3.webp'), alt: 'Le phare de la Vieille vu du ciel, sur son rocher cerné par les remous du raz de Sein', credit: TEAM },
+    { src: LOCAL('phare-vieille.webp'), alt: 'Le phare de la Vieille sur son rocher au milieu du raz de Sein, au coucher du soleil', credit: TEAM },
+  ],
   'phare-saint-mathieu': { src: LOCAL('phare-saint-mathieu.webp'), alt: 'Le phare de Saint-Mathieu, rouge et blanc, devant les ruines de l\'abbaye', credit: TEAM },
-  // Liste = plusieurs photos de couverture successives : la première est la couverture, les suivantes viennent juste après dans le carrousel
+  // Liste = plusieurs photos de couverture successives, dans cet ordre (respecté tel quel en couverture) : la première est la couverture, les suivantes viennent juste après dans le carrousel
   'phare-petit-minou': [
     { src: LOCAL('phare-petit-minou-2.webp'), alt: 'Le phare du Petit Minou et sa passerelle au-dessus d\'une mer turquoise, sous un ciel rose', credit: TEAM },
     { src: LOCAL('phare-petit-minou.webp'), alt: 'Le phare du Petit Minou et sa passerelle à l\'entrée du goulet de Brest', credit: TEAM },
@@ -23,11 +26,27 @@ export const HERO_OVERRIDES = {
   'phare-eckmuhl': { src: LOCAL('phare-eckmuhl.webp'), alt: 'Le phare d\'Eckmühl au-dessus du port de Saint-Pierre à Penmarc\'h', credit: TEAM },
   'pointe-du-raz': [
     { src: LOCAL('pointe-du-raz-2.webp'), alt: 'Vue aérienne de la pointe et de ses falaises dorées avancées dans la mer', credit: TEAM },
+    { src: LOCAL('pointe-du-raz-3.webp'), alt: 'La Vieille et ses rochers au milieu du raz de Sein, vus depuis la pointe', credit: TEAM },
     { src: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/0_La_Pointe_du_Raz_%C3%A0_Plogoff_%285%29.JPG/1280px-0_La_Pointe_du_Raz_%C3%A0_Plogoff_%285%29.JPG", alt: "La pointe du Raz, rochers et bruyère face à la mer", credit: "Jean-Pol Grandmont, CC BY 4.0, Wikimedia Commons", page: "https://commons.wikimedia.org/wiki/File:0_La_Pointe_du_Raz_%C3%A0_Plogoff_%285%29.JPG" },
   ],
-  'baie-des-trepasses': { src: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/285_La_Baie_des_Tr%C3%A9pass%C3%A9s_vue_depuis_la_route_venant_de_la_Pointe_du_Van.JPG/1280px-285_La_Baie_des_Tr%C3%A9pass%C3%A9s_vue_depuis_la_route_venant_de_la_Pointe_du_Van.JPG", alt: "La baie des Trépassés vue depuis la route de la pointe du Van", credit: "Moreau.henri, CC BY-SA 4.0, Wikimedia Commons", page: "https://commons.wikimedia.org/wiki/File:285_La_Baie_des_Tr%C3%A9pass%C3%A9s_vue_depuis_la_route_venant_de_la_Pointe_du_Van.JPG" },
-  'pointe-du-van': { src: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/259_Entre_Saint-They_et_Castelmeur.jpg/1280px-259_Entre_Saint-They_et_Castelmeur.jpg", alt: "Falaises et mer turquoise entre la chapelle Saint-They et Castelmeur", credit: "Moreau.henri, CC BY-SA 4.0, Wikimedia Commons", page: "https://commons.wikimedia.org/wiki/File:259_Entre_Saint-They_et_Castelmeur.jpg" },
-  'audierne': { src: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/907_Goyen_Locqu%C3%A9ran.jpg/1280px-907_Goyen_Locqu%C3%A9ran.jpg", alt: "Bateaux sur le Goyen à Locquéran, Audierne", credit: "Moreau.henri, CC BY-SA 4.0, Wikimedia Commons", page: "https://commons.wikimedia.org/wiki/File:907_Goyen_Locqu%C3%A9ran.jpg" },
-  'menez-dregan': { src: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Plouhinec_-_M%C3%A9nez_Dr%C3%A9gan.jpg/1280px-Plouhinec_-_M%C3%A9nez_Dr%C3%A9gan.jpg", alt: "Le site de Menez Dregan à Plouhinec, au bord de la mer", credit: "Tilly antoine, CC BY-SA 4.0, Wikimedia Commons", page: "https://commons.wikimedia.org/wiki/File:Plouhinec_-_M%C3%A9nez_Dr%C3%A9gan.jpg" },
+  'baie-des-trepasses': [
+    { src: LOCAL('baie-des-trepasses-1.webp'), alt: 'La plage de la baie des Trépassés au soleil couchant, entre ses deux pointes', credit: TEAM },
+    { src: LOCAL('baie-des-trepasses-2.webp'), alt: "L'hôtel de la Baie des Trépassés face à la plage et à la pointe du Van", credit: TEAM },
+    { src: LOCAL('baie-des-trepasses-3.webp'), alt: 'Les falaises de la pointe du Van plongeant dans une mer turquoise, au-dessus de la baie', credit: TEAM },
+    { src: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/285_La_Baie_des_Tr%C3%A9pass%C3%A9s_vue_depuis_la_route_venant_de_la_Pointe_du_Van.JPG/1280px-285_La_Baie_des_Tr%C3%A9pass%C3%A9s_vue_depuis_la_route_venant_de_la_Pointe_du_Van.JPG", alt: "La baie des Trépassés vue depuis la route de la pointe du Van", credit: "Moreau.henri, CC BY-SA 4.0, Wikimedia Commons", page: "https://commons.wikimedia.org/wiki/File:285_La_Baie_des_Tr%C3%A9pass%C3%A9s_vue_depuis_la_route_venant_de_la_Pointe_du_Van.JPG" },
+  ],
+  'pointe-du-van': [
+    { src: LOCAL('pointe-du-van-1.webp'), alt: 'Le sentier pavé de la pointe du Van dans la lande dorée, au bord des falaises', credit: TEAM },
+    { src: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/259_Entre_Saint-They_et_Castelmeur.jpg/1280px-259_Entre_Saint-They_et_Castelmeur.jpg", alt: "Falaises et mer turquoise entre la chapelle Saint-They et Castelmeur", credit: "Moreau.henri, CC BY-SA 4.0, Wikimedia Commons", page: "https://commons.wikimedia.org/wiki/File:259_Entre_Saint-They_et_Castelmeur.jpg" },
+  ],
+  'audierne': [
+    { src: LOCAL('audierne-1.webp'), alt: 'Audierne vue du ciel : la jetée, le port et les bancs de sable du Goyen', credit: TEAM },
+    { src: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/907_Goyen_Locqu%C3%A9ran.jpg/1280px-907_Goyen_Locqu%C3%A9ran.jpg", alt: "Bateaux sur le Goyen à Locquéran, Audierne", credit: "Moreau.henri, CC BY-SA 4.0, Wikimedia Commons", page: "https://commons.wikimedia.org/wiki/File:907_Goyen_Locqu%C3%A9ran.jpg" },
+    { src: LOCAL('audierne-3.webp'), alt: "Les quais d'Audierne et le port de plaisance sur le Goyen", credit: TEAM },
+  ],
+  'menez-dregan': [
+    { src: LOCAL('menez-dregan-1.webp'), alt: "Un dolmen du site de Menez Dregan, à Plouhinec, illuminé de l'intérieur", credit: TEAM },
+    { src: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Plouhinec_-_M%C3%A9nez_Dr%C3%A9gan.jpg/1280px-Plouhinec_-_M%C3%A9nez_Dr%C3%A9gan.jpg", alt: "Le site de Menez Dregan à Plouhinec, au bord de la mer", credit: "Tilly antoine, CC BY-SA 4.0, Wikimedia Commons", page: "https://commons.wikimedia.org/wiki/File:Plouhinec_-_M%C3%A9nez_Dr%C3%A9gan.jpg" },
+  ],
   'pointe-du-millier': { src: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/266_Pointe_du_Millier.jpg/1280px-266_Pointe_du_Millier.jpg", alt: "La pointe du Millier et la baie de Douarnenez", credit: "Moreau.henri, CC BY-SA 4.0, Wikimedia Commons", page: "https://commons.wikimedia.org/wiki/File:266_Pointe_du_Millier.jpg" },
 };

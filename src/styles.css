@@ -3557,3 +3557,9 @@ details.sources[open] > summary { margin-bottom: 8px; }
   .map[data-pop="t-inset"] .gm-marker.is-available:hover .gm-pop-img { border-radius: 10px !important; }
   .map[data-pop="t-inset"] .gm-marker.is-available:hover .gm-pop-main { padding: 0 3px !important; }
 }
+/* Couverture dans l'ordre choisi : trois photos de même largeur */
+@media (min-width: 900px) {
+  .hero-strip-track:has(.hero-cover--third) { height: auto; aspect-ratio: 3.9 / 1; max-height: 330px; }
+  .hero-cover--third { width: calc((100% - 8px) / 3); }
+}
+@media (max-width: 899px) { .hero-cover--third { width: 450px; max-width: 86vw; } }
