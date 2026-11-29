@@ -3204,3 +3204,27 @@ details.sources[open] > summary { margin-bottom: 8px; }
   .hero-cover--portrait { width: 210px; }
 }
 @media (max-width: 899px) { .pratique-mobile .idc { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-lg); padding: 16px; } }
+
+/* ==========================================================================
+   Info-bulle de la carte (nov. 2026) : plus d'infos utiles, plus sobre, angles resserrés
+   type · pays / nom + labels / commune · durée de lecture / 2 chiffres clés / actions
+   ========================================================================== */
+.gm-pop-kicker { display: none; }
+@media (hover: hover) {
+  .map .gm-marker.is-available:hover .gm-marker-label { width: 264px !important; padding: 5px 5px 12px !important; border-radius: 8px !important; box-shadow: 0 12px 32px rgba(0,0,0,.34) !important; }
+  .map .gm-marker.is-available:hover .gm-pop-img { width: 100% !important; height: 138px !important; border-radius: 4px !important; }
+  .map .gm-marker.is-available:hover .gm-pop-main { padding: 0 9px !important; gap: 0 !important; }
+  .map .gm-marker.is-available:hover .gm-pop-kicker { display: block !important; margin: 11px 0 3px !important; font-family: var(--font) !important; font-size: 10.5px !important; font-weight: 700 !important; letter-spacing: .07em !important; text-transform: uppercase !important; color: rgba(255,255,255,.5) !important; white-space: nowrap !important; overflow: hidden !important; text-overflow: ellipsis !important; }
+  .map .gm-marker.is-available:hover .gm-pop-name { margin: 0 !important; font-size: 16px !important; line-height: 1.2 !important; }
+  .map .gm-marker.is-available:hover .gm-pop-commune { margin-top: 2px !important; font-size: 12px !important; color: rgba(255,255,255,.55) !important; }
+  .map .gm-marker.is-available:hover .gm-pop-facts { display: grid !important; grid-template-columns: 1fr 1fr !important; gap: 0 !important; margin: 10px 0 0 !important; padding-top: 9px !important; border-top: 1px solid rgba(255,255,255,.12) !important; }
+  .map .gm-marker.is-available:hover .gm-pop-facts > span { display: flex !important; flex-direction: column !important; gap: 1px !important; padding: 0 8px 0 0 !important; background: none !important; white-space: normal !important; overflow: visible !important; }
+  .map .gm-marker.is-available:hover .gm-pop-facts > span + span { padding: 0 0 0 10px !important; border-left: 1px solid rgba(255,255,255,.12) !important; }
+  .map .gm-marker.is-available:hover .gm-pop-facts b { margin: 0 !important; font-family: var(--font-title) !important; font-size: 16px !important; font-weight: 700 !important; color: #fff !important; letter-spacing: -0.01em !important; line-height: 1.15 !important; }
+  .map .gm-marker.is-available:hover .gm-pop-facts small { font-family: var(--font) !important; font-size: 11px !important; line-height: 1.25 !important; color: rgba(255,255,255,.55) !important; display: -webkit-box !important; -webkit-line-clamp: 2 !important; -webkit-box-orient: vertical !important; overflow: hidden !important; }
+  .map .gm-marker.is-available:hover .gm-pop-actions { margin-top: 12px !important; gap: 6px !important; }
+  .map .gm-marker.is-available:hover .gm-pop-open { flex: 1 !important; justify-content: center !important; height: 32px !important; margin: 0 !important; padding: 0 10px !important; border-radius: 6px !important; background: #fff !important; color: #111 !important; font-size: 12.5px !important; font-weight: 700 !important; text-decoration: none !important; }
+  .map .gm-marker.is-available:hover .gm-pop-open:hover { background: #e7e7e7 !important; }
+  .map .gm-marker.is-available:hover .gm-pop-flag { flex: 0 0 32px !important; width: 32px !important; height: 32px !important; border-radius: 6px !important; }
+  .map .gm-marker.is-available:hover .gm-pop-badges .prot-mini, .gm-marker.is-available:hover .gm-pop-badges > * { border-radius: 4px !important; }
+}

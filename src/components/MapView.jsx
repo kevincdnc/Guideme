@@ -1,7 +1,7 @@
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import maplibregl from 'maplibre-gl';
 import 'maplibre-gl/dist/maplibre-gl.css';
-import { FINISTERE_BOUNDS } from '../data/places.js';
+import { FINISTERE_BOUNDS, TAGS, regionOf } from '../data/places.js';
 
 import MAP_STYLE from '../data/mapFonts.js';
 import { protectionBadgesHtml } from './Protections.jsx';
@@ -153,6 +153,9 @@ const thumbOf = (p) => { const src = p.thumb || p.hero?.src; return src ? src.re
 const STAR_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.3 5.9.9-4.25 4.1 1 5.8L12 16.9l-5.25 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg>';
 const FLAG_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21V4" fill="none"/><path d="M6 4.5c2.6-1.4 5-.2 7 .8s4.2 1.6 6-.3v8.4c-1.8 1.9-4 1.3-6 .3s-4.4-2.2-7-.8"/></svg>';
 
+// Info-bulle : type du lieu · pays traditionnel
+const popKicker = (place) => [TAGS.find((t) => t.id === (place.tags || [])[0])?.label, regionOf(place.id)?.label].filter(Boolean).join(' · ');
+
 function markerEl(place, onSelect, onToggleVisited, onToggleWanted, onOpenPlace) {
   const el = document.createElement('button');
   el.type = 'button';
@@ -171,8 +174,10 @@ function markerEl(place, onSelect, onToggleVisited, onToggleWanted, onOpenPlace)
     <span class="gm-marker-label">
       ${place.available && thumbOf(place) ? '<span class="gm-pop-img" aria-hidden="true"></span>' : ''}
       <span class="gm-pop-main">
+        ${place.available ? `<span class="gm-pop-kicker">${esc(popKicker(place))}</span>` : ''}
         <span class="gm-pop-head"><span class="gm-pop-name"><i class="gm-label-check" aria-hidden="true">${CHECK_SVG}</i>${esc(place.shortTitle)}</span>${place.available ? `<span class="gm-pop-badges">${protectionBadgesHtml(place)}</span>` : ''}</span>
-        ${place.available ? `<span class="gm-pop-commune">${esc(place.commune.split(' · ')[0].split(' & ')[0])}</span>` : ''}
+        ${place.available ? `<span class="gm-pop-commune">${esc(place.commune.split(' · ')[0].split(' & ')[0])}${place.readingMinutes ? ` · ${place.readingMinutes} min de lecture` : ''}</span>` : ''}
+        ${place.available && place.facts?.length ? `<span class="gm-pop-facts">${place.facts.slice(0, 2).map((f) => `<span><b>${esc(f.value)}</b><small>${esc(f.label)}</small></span>`).join('')}</span>` : ''}
         ${place.available ? `<span class="gm-pop-actions"><span class="gm-pop-open" role="button" tabindex="0">Voir la fiche <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span><span class="gm-pop-flag gm-pop-flag--want" role="button" tabindex="0" aria-label="Ajouter à ma to-do list" title="To-do">${STAR_SVG}</span><span class="gm-pop-flag gm-pop-flag--done" role="button" tabindex="0" aria-label="Je l'ai déjà visité" title="Visité">${CHECK_SVG}</span></span>` : ''}
       </span>
     </span>
