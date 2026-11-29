@@ -4083,3 +4083,27 @@ details.sources[open] > summary { margin-bottom: 8px; }
 
 /* Barre latérale : compteurs (pépites, to-do, visités) sous les tags */
 .sidebar .sidebar-subrow { margin: 12px 0 4px; }
+
+/* ===== Médaille pleine, couleur du to-do (petites cartes et info-bulle) ===== */
+.pc-records { color: #c68400 !important; }
+.pc-records svg { fill: none !important; stroke: currentColor !important; color: #c68400; }
+.pc-records svg circle { fill: #c68400 !important; stroke: none !important; }
+.pc-records svg path[fill="#fff"] { fill: #fff !important; }
+.gm-pop-medals { display: inline-flex; align-items: center; gap: 2px; color: #FFB900; font-weight: 600; }
+.gm-pop-medals svg { flex: 0 0 auto; }
+
+/* ===== Info-bulle carte : photo plus proche de son ratio d'origine (3:2), dégradé noir plus haut et plus diffus ===== */
+@media (hover: hover) {
+  .map[data-pop="t-tall"] .gm-marker.is-available:is(:hover, .is-pop) .gm-pop-img { aspect-ratio: 3 / 2 !important;
+    -webkit-mask: linear-gradient(180deg, #000 22%, rgba(0,0,0,.82) 38%, rgba(0,0,0,.5) 54%, rgba(0,0,0,.2) 70%, transparent 86%) !important;
+    mask: linear-gradient(180deg, #000 22%, rgba(0,0,0,.82) 38%, rgba(0,0,0,.5) 54%, rgba(0,0,0,.2) 70%, transparent 86%) !important; }
+}
+
+/* ===== Accueil : beaucoup d'air sous le titre, compteurs plus près de la liste ===== */
+.sidebar-intro { padding-bottom: 22px !important; }
+.sidebar .sidebar-subrow { margin: 12px 0 0 !important; }
+.sidebar .sidebar-subrow + .sidebar-list { margin-top: 0 !important; padding-top: 10px !important; }
+.sidebar-intro { padding-bottom: 28px !important; }
+.sidebar .tagbar-wrap.is-wrap { margin-top: 0 !important; }
+.sidebar .sidebar-subrow { padding-bottom: 0 !important; }
+.sidebar .sidebar-subrow + .sidebar-list { padding-top: 0 !important; }

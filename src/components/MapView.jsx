@@ -13,6 +13,8 @@ import FINISTERE_ZONE from '../data/finistere-zone.json';
 // nette à tous les zooms, avec relief ombré. L'attribution complète est déclarée dans le style.
 MAP_STYLE.sources.openmaptiles.attribution = '<a href="https://openfreemap.org" target="_blank">OpenFreeMap</a> · © <a href="https://www.openmaptiles.org/" target="_blank">OpenMapTiles</a> · © <a href="https://www.openstreetmap.org/copyright" target="_blank">les contributeurs OpenStreetMap</a>';
 
+// Médaille pleine (même dessin que l'icône medalSolid de l'app)
+const MEDAL_SVG = '<svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path d="M8 2l3 6M16 2l-3 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="15" r="6.5" fill="currentColor"/><path d="M12 11.6l1 2.1 2.3.25-1.7 1.6.45 2.25-2.05-1.15-2.05 1.15.45-2.25-1.7-1.6 2.3-.25z" fill="#141414"/></svg>';
 // Emblèmes des grands pays (extraits des drapeaux, public/territoires/emblemes/) et leur opacité sur la carte
 const EMBLEMES = ['leon', 'cornouaille'];
 const EMBLEME_OPACITY = { leon: 0.36, cornouaille: 0.8 };
@@ -196,7 +198,7 @@ function markerEl(place, onSelect, onToggleVisited, onToggleWanted, onOpenPlace)
       ${place.available && thumbOf(place) ? `<span class="gm-pop-img" aria-hidden="true">${popTypeHtml(place)}</span>` : ''}
       <span class="gm-pop-main">
         <span class="gm-pop-head"><span class="gm-pop-name"><i class="gm-label-check" aria-hidden="true">${CHECK_SVG}</i>${esc(place.shortTitle)}</span>${place.available ? `<span class="gm-pop-badges">${protectionBadgesHtml(place)}</span>` : ''}</span>
-        ${place.available ? `<span class="gm-pop-commune">${esc(place.commune.split(' · ')[0].split(' & ')[0])}${place.readingMinutes ? ` · ${place.readingMinutes} min de lecture` : ''}</span>` : ''}
+        ${place.available ? `<span class="gm-pop-commune">${esc(place.commune.split(' · ')[0].split(' & ')[0])}${place.readingMinutes ? ` · ${place.readingMinutes} min de lecture` : ''}${place.records?.length ? ` · <span class="gm-pop-medals" title="${place.records.length} record${place.records.length > 1 ? 's' : ''}">${place.records.length}${MEDAL_SVG}</span>` : ''}</span>` : ''}
         ${place.available ? `<span class="gm-pop-facts">${popFacts(place).map((f) => { return `<span><b>${esc(f.value)}</b><small>${esc(f.label)}</small></span>`; }).join('')}</span>` : ''}
         ${place.available ? `<span class="gm-pop-actions"><span class="gm-pop-open" role="button" tabindex="0">Voir la fiche <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span><span class="gm-pop-flag gm-pop-flag--want gm-has-pop" role="button" tabindex="0" aria-label="Ajouter à ma to-do list">${STAR_SVG}<span class="gm-tip" role="tooltip"><b class="gm-off">Ajouter à ma to-do list</b><b class="gm-on">Dans ma to-do list</b></span></span><span class="gm-pop-flag gm-pop-flag--done gm-has-pop" role="button" tabindex="0" aria-label="Je l'ai déjà visité">${CHECK_SVG}<span class="gm-tip" role="tooltip"><b class="gm-off">Je l'ai déjà visité</b><b class="gm-on">Déjà visité</b></span></span></span>` : ''}
       </span>
