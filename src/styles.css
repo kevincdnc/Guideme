@@ -4169,3 +4169,10 @@ details.sources[open] > summary { margin-bottom: 8px; }
     -webkit-mask: linear-gradient(180deg, #000 32%, rgba(0,0,0,.88) 48%, rgba(0,0,0,.66) 62%, rgba(0,0,0,.36) 76%, transparent 92%) !important;
     mask: linear-gradient(180deg, #000 32%, rgba(0,0,0,.88) 48%, rgba(0,0,0,.66) 62%, rgba(0,0,0,.36) 76%, transparent 92%) !important; }
 }
+
+/* ===== Liens vers les autres fiches : noirs, gras, soulignés (avec la petite flèche) ; bleus au survol ===== */
+.guide .place-link { color: var(--ink) !important; font-weight: 700; border-bottom: 1.5px solid rgba(17,17,17,.35); transition: color .15s, border-color .15s; }
+.guide .place-link:hover, .guide .place-link:focus-visible { color: var(--primary-ink) !important; border-bottom-color: currentColor; }
+/* sur fond sombre (carte des repères) : blancs, jaunes au survol */
+.guide .tlx-card .place-link { color: #fff !important; border-bottom-color: rgba(255,255,255,.45); }
+.guide .tlx-card .place-link:hover { color: #ffd36b !important; border-bottom-color: currentColor; }
