@@ -3747,3 +3747,29 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .uniq-item:hover .uniq-medal-tile { transform: rotate(8deg) scale(1.08); box-shadow: 4px 4px 0 #111; }
 .uniq-spark--a { top: -2px; left: -4px; }
 .uniq-spark--b { bottom: 0; right: -4px; }
+
+/* ===== Records : bloc mis en avant, aéré ; niveau en tag à contour ; médaille au cœur blanc ===== */
+.uniq-list { gap: 12px !important; }
+.uniq-item { min-height: 128px; padding: 24px 26px 24px 26px !important; gap: 24px !important; border-radius: 18px !important; }
+.uniq-body { gap: 7px !important; }
+.uniq-body .uniq-tag { padding: 4px 9px 3px !important; border: 1.5px solid currentColor; border-radius: 7px !important; background: rgba(255,255,255,.7) !important; font-size: 10px !important; line-height: 1 !important; margin-bottom: 2px; }
+.uniq-body b { font-size: 17px !important; line-height: 1.3; }
+.uniq-body em { font-size: 14px !important; line-height: 1.5; }
+.uniq-medal { width: 64px; height: 64px; }
+.uniq-medal-tile { width: 58px; height: 58px; }
+.uniq-medal-core { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: #fff; border: 2px solid #111; color: #111; box-shadow: inset 0 -3px 0 rgba(17,17,17,.12); }
+.uniq-medal-core svg { width: 20px; height: 20px; }
+.uniq-spark--a { width: 13px; height: 13px; top: -2px; left: -4px; }
+.uniq-spark--b { width: 10px; height: 10px; bottom: 2px; right: -4px; }
+@media (max-width: 560px) {
+  .uniq-item { min-height: 0; padding: 18px !important; gap: 14px !important; }
+  .uniq-medal { width: 50px; height: 50px; } .uniq-medal-tile { width: 46px; height: 46px; border-radius: 50%; } .uniq-medal-core { width: 28px; height: 28px; }
+}
+
+/* ===== Bouton partage de la fiche : même taille que le bouton to-do, sans cadre ni fond (sauf au survol) ===== */
+.share-btn { width: 42px; padding: 0; justify-content: center; color: var(--ink-2); background: transparent !important; border-color: transparent !important; box-shadow: none !important; }
+.share-btn:hover, .share-btn:focus-visible { background: var(--surface-2) !important; border-color: var(--line-2) !important; color: var(--ink); }
+
+/* ===== Carte d'identité : drapeau du pays à la taille des icônes voisines ===== */
+.idc-rows .idc-flag { height: 26px !important; width: 36px !important; }
+.idc-rows .idc-flag:has(> .terr-flag--sq) { width: auto !important; }

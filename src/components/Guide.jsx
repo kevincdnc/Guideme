@@ -845,6 +845,10 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
                 <Icon name="star" size={18} stroke={2} />
                 <span className="pop pop--btn" role="tooltip" aria-hidden="true"><b>{isFav ? 'Dans ma to-do list' : 'Ajouter à ma to-do list'}</b>{isFav && <small>Cliquer pour retirer</small>}</span>
               </button>
+              <button className="action-btn share-btn has-pop" onClick={share} aria-label="Partager">
+                <Icon name="share" size={18} stroke={2} />
+                <span className="pop pop--btn" role="tooltip" aria-hidden="true"><b>Partager</b></span>
+              </button>
             </div>
           </div>
           <h1>{place.title}</h1>
@@ -858,15 +862,14 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
                     <span className="uniq-body">
                       <small className="uniq-tag">{r.medal === 'or' || !r.medal ? 'Unique' : r.medal === 'argent' ? 'Remarquable' : 'Notable'}</small>
                       <b>{r.title}</b>
-                      {(r.text || r.more) && (
-                        <em>
-                          {r.text}
-                          {r.more && <button className="uniq-link" onClick={() => { setStoryOpen(true); setTimeout(() => goTo('records'), 60); }}>En savoir plus<Icon name="chevron" size={12} stroke={2.6} /></button>}
-                        </em>
-                      )}
+                      <em>
+                        {r.text}
+                        {/* « En savoir plus » : le détail du record s'il existe, sinon l'histoire complète */}
+                        <button className="uniq-link" onClick={() => { setStoryOpen(true); setTimeout(() => goTo(r.more ? 'records' : essentiel?.id), 60); }}>En savoir plus<Icon name="chevron" size={12} stroke={2.6} /></button>
+                      </em>
                     </span>
                     <span className="uniq-medal" aria-hidden="true">
-                      <span className="uniq-medal-tile"><Icon name="medal" size={22} stroke={2.4} /></span>
+                      <span className="uniq-medal-tile"><span className="uniq-medal-core"><Icon name="medal" size={22} stroke={2.4} /></span></span>
                       <i className="uniq-spark uniq-spark--a" /><i className="uniq-spark uniq-spark--b" />
                     </span>
                   </li>
