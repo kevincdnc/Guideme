@@ -3438,3 +3438,35 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .has-pop:hover .pop, .has-pop:focus-visible .pop { display: flex; }
 .bar-actions .has-pop .pop { left: auto; right: -4px; transform: none; }
 .bar-actions .has-pop .pop::before { left: auto; right: 14px; transform: none; }
+
+/* ===== Chiffres clés : 3, fond sombre adouci, texte blanc ===== */
+.guide .section .keyfigs .keyfig, .guide .section .keyfigs .keyfig.is-date { background: #3a3f47 !important; border: 0 !important; color: #fff !important; padding: 14px 16px !important; }
+.guide .section .keyfigs .keyfig::after { background: linear-gradient(180deg, rgba(46,51,59,.35) 0%, rgba(46,51,59,.86) 70%) !important; }
+.guide .section .keyfigs .keyfig .keyfig-bg { opacity: .7 !important; filter: saturate(.8) !important; }
+.guide .section .keyfigs .keyfig dt, .guide .section .keyfigs .keyfig.is-date dt { color: #fff !important; font-size: 23px !important; }
+.guide .section .keyfigs .keyfig dd, .guide .section .keyfigs .keyfig.is-date dd { color: rgba(255,255,255,.78) !important; font-size: 12.5px !important; }
+.guide .section .keyfigs .keyfig .keyfig-ico { color: #ffd36b !important; }
+.guide .section .keyfigs .keyfig .keyfig-info { color: rgba(255,255,255,.8) !important; border-color: rgba(255,255,255,.4) !important; }
+
+/* ===== L'histoire : le texte va jusqu'au bout de la ligne ===== */
+.guide .story .para { max-width: none !important; }
+
+/* ===== Repères : frise claire, dates dans la police du logo ===== */
+.tl-track { background: none !important; border-radius: 0; margin: 6px 0 0 !important; overflow: visible; }
+.tl-track::after { display: none; }
+.tl-track ol { padding: 6px 2px 14px !important; scroll-padding: 0 2px !important; gap: 12px; }
+.tl-track li { flex: 0 0 188px !important; padding: 14px 14px 16px !important; border-radius: 12px; background: #fff; border: 1px solid var(--line); box-shadow: 0 1px 2px rgba(17,17,17,.04); transition: transform .2s, box-shadow .2s, border-color .2s; }
+.tl-track li:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(17,17,17,.08); border-color: var(--line-2); }
+.tl-year { font-family: var(--font-brand) !important; font-weight: 400 !important; font-size: 22px !important; letter-spacing: 0 !important; color: var(--ink) !important; }
+.tl-track li:hover .tl-year { color: var(--primary) !important; }
+.tl-pin { height: 14px !important; margin: 8px 0 8px !important; }
+.tl-pin::before { left: 16px !important; right: -27px !important; top: 6px !important; height: 2px !important; background: repeating-linear-gradient(90deg, #cfd8e6 0 6px, transparent 6px 11px) !important; }
+.tl-track li.is-last .tl-pin::before { display: none; }
+.tl-pin::after { top: 1px !important; width: 12px !important; height: 12px !important; background: var(--primary) !important; border: 3px solid #dbe8ff !important; box-sizing: content-box !important; }
+.tl-track li:first-child .tl-pin::after, .tl-track li.is-last .tl-pin::after { background: #FFB900 !important; border-color: #fff3cc !important; }
+.tl-track li:hover .tl-pin::after { transform: scale(1.15); }
+.tl-track li p { color: var(--ink-2) !important; font-size: 13.5px !important; line-height: 1.45 !important; }
+.tl-track li p .place-link { font-weight: 600; }
+.tl-span { font-family: var(--font-brand); font-weight: 400; font-size: 13px; color: var(--ink-3); }
+.tl-pin::before { right: 0 !important; }
+.tl-track li.is-last .tl-pin::before { display: block; }

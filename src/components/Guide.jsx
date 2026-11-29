@@ -870,8 +870,8 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
                 </button>
               )}
             </div>
-            <dl className={`keyfigs keyfigs--n${Math.min(place.facts.length, 4)}`} aria-label="Chiffres clés">
-              {place.facts.slice(0, 4).map((f, i) => (
+            <dl className={`keyfigs keyfigs--n${Math.min(place.facts.length, 3)}`} aria-label="Chiffres clés">
+              {place.facts.slice(0, 3).map((f, i) => (
                 <div key={f.label} className={`keyfig keyfig--${f.icon || factIcon(f)} ${isDate(f.value) ? 'is-date' : ''} ${String(f.value).length > 5 ? 'is-long' : ''}`}>
                   <dt>{f.value}</dt>
                   {/* dans un <dl>, seuls <dt> et <dd> sont permis : décor et bulle d'info vont dans le <dd> (positionnés sur la carte) */}
