@@ -4025,3 +4025,7 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .modal-action--share svg { opacity: .5; transition: opacity .15s; }
 .modal-action--share:hover svg, .modal-action--share:focus-visible svg { opacity: 1; }
 .share-btn { opacity: .55; }
+/* Libellé de chapitre (« 02 · Les dates ») : 8 px de plus avant le titre */
+.guide-main .section[data-chap]::before { margin-bottom: 14px !important; }
+.sources-contact { margin-top: 12px; padding-top: 12px; border-top: 1px solid rgba(17,17,17,.08); color: var(--ink-2); }
+.sources-contact a { font-weight: 600; }

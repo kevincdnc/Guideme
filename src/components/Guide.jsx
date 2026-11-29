@@ -1061,14 +1061,16 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
             </Fold>
           )}
           {/* 10. Sources */}
-          <Fold title="Sources & crédits" count={place.sources.length} icon="book" className="sources">
+          <Fold title="Sources & crédits" count={place.sources.length + 1} icon="book" className="sources">
             <p>Textes rédigés pour guideme.bzh d'après :</p>
             <ul>
+              <li>Recherche personnelle, l'équipe GuideMe</li>
               {place.sources.map((x) => (
                 <li key={x.url}><a href={x.url} target="_blank" rel="noreferrer">{x.label}</a></li>
               ))}
             </ul>
             <p>Images et vidéos : Wikimedia Commons, auteurs et licences indiqués sous chaque média (touchez une image pour voir le lien).</p>
+            <p className="sources-contact">Une information inexacte ou incomplète ? Écris-nous à <a href="mailto:support@guideme.bzh">support@guideme.bzh</a>.</p>
           </Fold>
         </section>
 
