@@ -1,7 +1,10 @@
-// Plans « d'origine » des phares, au crayon gris, sur fond transparent (le fond papier est à part :
-// design/plans/papier.svg). Un seul jeu de règles de dessin pour tous les phares : même trait,
-// mêmes hachures d'ombre (lumière venant de la gauche), même appareil de pierre, même axe et
-// même ligne de sol. Usage : node design/plans/build-phares.mjs  → design/plans/phares/<id>.svg
+// Plans « d'origine » des phares, au crayon gris, sur fond transparent (fond papier à part :
+// design/plans/papier.svg). Chaque phare est relevé point par point sur sa meilleure référence
+// (plan d'origine, gravure ou carte postale ancienne) : les coordonnées ci-dessous sont celles de
+// l'image de référence (en pixels), puis chaque dessin est ramené à la même hauteur.
+// Un seul jeu de règles de dessin pour tous : même trait (épaisseur constante à l'écran),
+// même modelé (lumière à gauche), mêmes hachures, mêmes assises de pierre, même axe et même sol.
+// Usage : node design/plans/build-phares.mjs  → design/plans/phares/<id>.svg
 import fs from 'node:fs';
 import path from 'node:path';
 
@@ -9,258 +12,266 @@ const OUT = path.join(path.dirname(new URL(import.meta.url).pathname), 'phares')
 fs.mkdirSync(OUT, { recursive: true });
 
 const INK = '#2b2824';
+const H = 900; // hauteur commune des dessins (unités du SVG final)
 let uid = 0;
+let K = 1;
 
-// ---------- Primitives ----------
-const pts = (a) => `M${a.map((p) => p.join(' ')).join(' L')} Z`;
-const trap = (y1, y2, l1, r1, l2, r2) => pts([[l1, y1], [r1, y1], [r2, y2], [l2, y2]]); // haut (y1) → bas (y2)
-const rect = (x, y, w, h) => pts([[x, y], [x + w, y], [x + w, y + h], [x, y + h]]);
+// ---------- Primitives (coordonnées de la référence) ----------
+const P = (a) => `M${a.map((p) => p.join(' ')).join(' L')} Z`;
+const R = (x1, y1, x2, y2) => P([[x1, y1], [x2, y1], [x2, y2], [x1, y2]]);
+const T = (y1, l1, r1, y2, l2, r2) => P([[l1, y1], [r1, y1], [r2, y2], [l2, y2]]); // trapèze haut → bas
+const st = (w = 1.8, o = 1) => `stroke="${INK}" stroke-width="${w}" stroke-opacity="${o}" vector-effect="non-scaling-stroke"`;
+const L = (x1, y1, x2, y2, w = 1, o = 1) => `<path d="M${x1} ${y1} L${x2} ${y2}" fill="none" ${st(w, o)} stroke-linecap="round"/>`;
+const PL = (a, w = 1, o = 1) => `<path d="M${a.map((p) => p.join(' ')).join(' L')}" fill="none" ${st(w, o)} stroke-linecap="round" stroke-linejoin="round"/>`;
 
-// Corps maçonné : remplissage léger, assises de pierre, ombre hachurée à droite, contour
-function mass(d, { cx, shade = 0.34, step = 11, stones = true, tone = 0.1, hatch = 'h', joints = true }) {
+// Volume maçonné : modelé (dégradé gauche → droite), assises, joints, ombre hachurée à partir de `sx`
+function mass(d, { sx = null, stones = 'courses', tone = 1, dark = false } = {}) {
   const id = `c${uid++}`;
   return `<g>
     <clipPath id="${id}"><path d="${d}"/></clipPath>
-    <path d="${d}" fill="url(#vol)" fill-opacity="${Math.min(1, tone * 6)}"/>
+    <path d="${d}" fill="url(#vol)" fill-opacity="${Math.min(1, 0.72 * tone)}"/>
+    ${dark ? `<path d="${d}" fill="${INK}" fill-opacity=".28"/>` : ''}
     <g clip-path="url(#${id})">
-      ${stones ? `<rect x="0" y="0" width="2000" height="3000" fill="url(#assises${step})" opacity=".55"/>` : ''}
-      ${stones && joints ? `<rect x="0" y="0" width="2000" height="3000" fill="url(#joints${step})" opacity=".35"/>` : ''}
-      <rect x="${cx + shade * 100}" y="0" width="2000" height="3000" fill="url(#${hatch})" opacity="1"/>
-      <rect x="${cx + shade * 100 + 2}" y="0" width="2000" height="3000" fill="url(#hx)" opacity=".35"/>
+      ${stones === 'courses' ? '<rect x="-2000" y="-2000" width="6000" height="6000" fill="url(#assises)" opacity=".5"/><rect x="-2000" y="-2000" width="6000" height="6000" fill="url(#joints)" opacity=".32"/>' : ''}
+      ${stones === 'rough' ? '<rect x="-2000" y="-2000" width="6000" height="6000" fill="url(#bossage)" opacity=".75"/>' : ''}
+      ${sx != null ? `<rect x="${sx}" y="-2000" width="6000" height="6000" fill="url(#h)"/><rect x="${sx}" y="-2000" width="6000" height="6000" fill="url(#hx)" opacity=".3"/>` : ''}
     </g>
-    <path d="${d}" fill="none" stroke="${INK}" stroke-width="1.7" stroke-linejoin="round"/>
+    <path d="${d}" fill="none" ${st(1.25, 0.9)} stroke-linejoin="round"/>
   </g>`;
 }
+const dark = (d, o = 0.8) => `<path d="${d}" fill="${INK}" fill-opacity="${o}" ${st(1)}/>`;
+const win = (x1, y1, x2, y2, o = 0.8) => dark(R(x1, y1, x2, y2), o);
+const archWin = (x1, y1, x2, y2, o = 0.82) => { const r = (x2 - x1) / 2; return dark(`M${x1} ${y2} V${y1 + r} A${r} ${r} 0 0 1 ${x2} ${y1 + r} V${y2} Z`, o); };
 
-const line = (x1, y1, x2, y2, w = 1, o = 1) => `<path d="M${x1} ${y1} L${x2} ${y2}" stroke="${INK}" stroke-width="${w}" stroke-opacity="${o}" fill="none" stroke-linecap="round"/>`;
-const win = (cx, y, w = 7, h = 16, arch = false) => arch
-  ? `<path d="M${cx - w / 2} ${y + h} V${y + w / 2} A${w / 2} ${w / 2} 0 0 1 ${cx + w / 2} ${y + w / 2} V${y + h} Z" fill="${INK}" fill-opacity=".78" stroke="${INK}" stroke-width="1"/>`
-  : `<rect x="${cx - w / 2}" y="${y}" width="${w}" height="${h}" fill="${INK}" fill-opacity=".78" stroke="${INK}" stroke-width="1"/>`;
-const door = (cx, yb, w, h) => `<path d="M${cx - w / 2} ${yb} V${yb - h + w / 2} A${w / 2} ${w / 2} 0 0 1 ${cx + w / 2} ${yb - h + w / 2} V${yb} Z" fill="${INK}" fill-opacity=".82" stroke="${INK}" stroke-width="1.2"/>`;
-
-// Chaînes d'angle (pierres alternées le long d'une arête verticale)
-function quoins(x, y1, y2, dir, size = 12, step = 14) {
+// Chaînes d'angle : pierres alternées (longue / courte) le long d'une arête
+function quoins(x, y1, y2, dir, long, short, h) {
   let s = '';
-  for (let y = y1, i = 0; y < y2 - 2; y += step, i++) {
-    const w = i % 2 ? size * 0.6 : size;
-    s += `<rect x="${dir > 0 ? x : x - w}" y="${y}" width="${w}" height="${step}" fill="none" stroke="${INK}" stroke-width=".8" stroke-opacity=".7"/>`;
+  for (let y = y1, i = 0; y < y2 - h * 0.3; y += h, i++) {
+    const w = i % 2 ? short : long;
+    s += `<path d="${R(dir > 0 ? x : x - w, y, dir > 0 ? x + w : x, Math.min(y + h, y2))}" fill="none" ${st(0.9, 0.75)}/>`;
   }
   return s;
 }
 
-// Lanterne vitrée + coupole + paratonnerre : mêmes proportions pour tous
-function lantern(cx, yBase, w, { h = 40, dome = 0.55, vane = true, panes = 4 } = {}) {
-  const x = cx - w / 2;
-  let s = '';
-  // soubassement de la lanterne
-  s += mass(rect(x - 3, yBase - 8, w + 6, 8), { cx, shade: (w / 2) * 0.35 / 100, stones: false, tone: 0.2 });
-  // vitrage : montants
-  const yg = yBase - 8 - h;
-  s += `<rect x="${x}" y="${yg}" width="${w}" height="${h}" fill="${INK}" fill-opacity=".06" stroke="${INK}" stroke-width="1.5"/>`;
-  for (let i = 1; i < panes; i++) s += line(x + (w * i) / panes, yg, x + (w * i) / panes, yg + h, 1.1, 0.9);
-  s += line(x, yg + h * 0.5, x + w, yg + h * 0.5, 0.7, 0.6);
-  // garde-corps autour de la lanterne
-  s += line(x - 9, yBase - 8, x + w + 9, yBase - 8, 1.3);
-  s += line(x - 9, yBase - 20, x + w + 9, yBase - 20, 1);
-  for (let xi = x - 9; xi <= x + w + 9.1; xi += (w + 18) / 8) s += line(xi, yBase - 20, xi, yBase - 8, 0.8, 0.85);
-  // coupole
-  const dh = w * dome;
-  const dd = `M${x - 4} ${yg} A${w / 2 + 4} ${dh} 0 0 1 ${x + w + 4} ${yg} Z`;
-  s += mass(dd, { cx, shade: (w / 2) * 0.3 / 100, stones: false, tone: 0.16 });
-  // boule, tige, girouette
-  const yt = yg - dh;
-  s += `<circle cx="${cx}" cy="${yt - 4}" r="3.2" fill="${INK}" fill-opacity=".25" stroke="${INK}" stroke-width="1.1"/>`;
-  if (vane) {
-    s += line(cx, yt - 7, cx, yt - 38, 1.3);
-    s += line(cx - 9, yt - 26, cx + 9, yt - 26, 1.1);
-    s += `<path d="M${cx} ${yt - 34} L${cx + 13} ${yt - 31} L${cx} ${yt - 28} Z" fill="${INK}" fill-opacity=".55" stroke="${INK}" stroke-width=".8"/>`;
-  }
-  return s;
-}
-
-// Rochers : masse irrégulière, contre-hachurée, sombre
+// Rocher : masse contre-hachurée, contour et fissures
 function rock(d, cracks = []) {
   const id = `r${uid++}`;
   return `<g>
     <clipPath id="${id}"><path d="${d}"/></clipPath>
-    <path d="${d}" fill="url(#vol)" fill-opacity="1"/>
-    <path d="${d}" fill="${INK}" fill-opacity=".16"/>
-    ${cracks.map((c) => `<path d="${c}" fill="none" stroke="${INK}" stroke-width="1.3" stroke-opacity=".8" stroke-linejoin="round"/>`).join('')}
-    <g clip-path="url(#${id})"><rect x="-500" y="-500" width="3000" height="3000" fill="url(#h)" opacity=".9"/><rect x="-500" y="-500" width="3000" height="3000" fill="url(#hx)" opacity=".55"/></g>
-    <path d="${d}" fill="none" stroke="${INK}" stroke-width="1.7" stroke-linejoin="round"/>
+    <path d="${d}" fill="url(#vol)"/>
+    <path d="${d}" fill="${INK}" fill-opacity=".14"/>
+    <g clip-path="url(#${id})"><rect x="-2000" y="-2000" width="6000" height="6000" fill="url(#h)" opacity=".9"/><rect x="-2000" y="-2000" width="6000" height="6000" fill="url(#hx)" opacity=".5"/></g>
+    ${cracks.map((c) => PL(c, 1, 0.75)).join('')}
+    <path d="${d}" fill="none" ${st(1.3, 0.9)} stroke-linejoin="round"/>
   </g>`;
 }
 
-// Mer d'origine des plans : quelques traits horizontaux
-function sea(x1, x2, y) {
-  let s = '';
-  for (let i = 0; i < 4; i++) { const yy = y + i * 7; s += line(x1 + i * 18, yy, x2 - i * 18, yy, 0.8, 0.5 - i * 0.1); }
-  return s;
+// Bloc de rocher : masse arrondie, ombre hachurée sur sa moitié droite, strates
+function boulder(pts, strata = []) {
+  const xs = pts.map((p) => p[0]);
+  const cxb = (Math.min(...xs) + Math.max(...xs)) / 2;
+  const d = `M${pts.map((p) => p.join(' ')).join(' L')} Z`;
+  const id = `b${uid++}`;
+  const sx = cxb + (Math.max(...xs) - cxb) * 0.1;
+  return `<g><clipPath id="${id}"><path d="${d}"/></clipPath>
+    <g clip-path="url(#${id})"><rect x="${sx}" y="-2000" width="6000" height="6000" fill="url(#h)" opacity=".8"/></g>
+    <path d="${d}" fill="none" ${st(0.95, 0.7)} stroke-linejoin="round"/></g>` + strata.map((c) => PL(c, 0.7, 0.55)).join('');
 }
 
-// Habillage commun : définitions, filtre « crayon », axe et ligne de sol
-function svg(id, [x0, y0, w, h], inner, { axis, ground }) {
-  const steps = [9, 10, 11, 12, 14];
+// Habillage : défs (hachures et assises de densité constante à l'écran), filtre « crayon », axe, sol
+function svg(id, [x0, y0, x1, y1], inner, { axis, ground, gx0, gx1 }) {
+  K = H / (y1 - y0);
+  const W = (x1 - x0) * K;
+  const inv = `scale(${1 / K})`;
   const defs = `<defs>
-    <linearGradient id="vol" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="${INK}" stop-opacity=".07"/><stop offset=".35" stop-color="${INK}" stop-opacity=".1"/><stop offset=".7" stop-color="${INK}" stop-opacity=".24"/><stop offset="1" stop-color="${INK}" stop-opacity=".42"/></linearGradient>
-    <pattern id="h" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="rotate(55)"><line x1="0" y1="0" x2="0" y2="3.6" stroke="${INK}" stroke-width=".95" stroke-opacity=".62"/></pattern>
-    <pattern id="hx" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)"><line x1="0" y1="0" x2="0" y2="5" stroke="${INK}" stroke-width=".8" stroke-opacity=".5"/></pattern>
-    ${steps.map((s) => `<pattern id="assises${s}" width="400" height="${s}" patternUnits="userSpaceOnUse"><line x1="0" y1="${s - 0.5}" x2="400" y2="${s - 0.5}" stroke="${INK}" stroke-width=".6" stroke-opacity=".7"/></pattern>
-    <pattern id="joints${s}" width="${s * 2.4}" height="${s * 2}" patternUnits="userSpaceOnUse"><line x1="${s * 0.6}" y1="0" x2="${s * 0.6}" y2="${s}" stroke="${INK}" stroke-width=".55"/><line x1="${s * 1.8}" y1="${s}" x2="${s * 1.8}" y2="${s * 2}" stroke="${INK}" stroke-width=".55"/></pattern>`).join('')}
+    <linearGradient id="vol" x1="0" x2="1"><stop offset="0" stop-color="${INK}" stop-opacity=".1"/><stop offset=".35" stop-color="${INK}" stop-opacity=".16"/><stop offset=".7" stop-color="${INK}" stop-opacity=".38"/><stop offset="1" stop-color="${INK}" stop-opacity=".58"/></linearGradient>
+    <pattern id="h" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="${inv} rotate(55)"><line x1="0" y1="0" x2="0" y2="3.6" stroke="${INK}" stroke-width=".95" stroke-opacity=".6"/></pattern>
+    <pattern id="hx" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="${inv} rotate(-35)"><line x1="0" y1="0" x2="0" y2="5" stroke="${INK}" stroke-width=".8" stroke-opacity=".5"/></pattern>
+    <pattern id="assises" width="400" height="9" patternUnits="userSpaceOnUse" patternTransform="${inv}"><line x1="0" y1="8.6" x2="400" y2="8.6" stroke="${INK}" stroke-width=".55" stroke-opacity=".75"/></pattern>
+    <pattern id="joints" width="22" height="18" patternUnits="userSpaceOnUse" patternTransform="${inv}"><line x1="5" y1="0" x2="5" y2="9" stroke="${INK}" stroke-width=".5"/><line x1="16" y1="9" x2="16" y2="18" stroke="${INK}" stroke-width=".5"/></pattern>
+    <pattern id="bossage" width="30" height="22" patternUnits="userSpaceOnUse" patternTransform="${inv}"><path d="M1 1 H14 V10 H1 Z M16 1 H29 V10 H16 Z M-7 12 H7 V21 H-7 Z M9 12 H22 V21 H9 Z M24 12 H37 V21 H24 Z" fill="${INK}" fill-opacity=".06" stroke="${INK}" stroke-width=".7" stroke-opacity=".8"/></pattern>
     <filter id="crayon" x="-5%" y="-5%" width="110%" height="110%">
       <feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" seed="4" result="n"/>
-      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.6" xChannelSelector="R" yChannelSelector="G" result="d"/>
-      <feTurbulence type="fractalNoise" baseFrequency="1.6" numOctaves="1" seed="9" result="g"/>
-      <feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.4 1.25" result="ga"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.4" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="9" result="g"/>
+      <feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.45 1.12" result="ga"/>
       <feComposite in="d" in2="ga" operator="in"/>
     </filter>
   </defs>`;
-  const guides = `${line(axis, y0 + 6, axis, ground + 8, 0.6, 0.35).replace('fill="none"', 'fill="none" stroke-dasharray="10 4 2 4"')}
-    ${line(x0 + 6, ground, x0 + w - 6, ground, 0.9, 0.6)}`;
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${x0} ${y0} ${w} ${h}" width="${w}" height="${h}" data-phare="${id}">
+  const guides = `<path d="M${axis} ${y0 + 2 / K} V${ground + 6 / K}" fill="none" ${st(0.6, 0.35)} stroke-dasharray="10 4 2 4"/>
+    ${L(gx0, ground, gx1, ground, 0.9, 0.6)}`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W.toFixed(1)} ${H}" width="${W.toFixed(0)}" height="${H}" data-phare="${id}">
   ${defs}
   <g filter="url(#crayon)" stroke-linecap="round">
-    ${guides}
-    ${inner}
+    <g transform="scale(${K}) translate(${-x0} ${-y0})">
+      ${guides}
+      ${inner}
+    </g>
   </g>
 </svg>`;
 }
 
-// ---------- Phares (coordonnées relevées sur les plans d'origine fournis) ----------
+// Lanterne générique (vitrage à montants, croisillons éventuels)
+function lanternGlass(x1, y1, x2, y2, panes = 3, lattice = false) {
+  let s = `<path d="${R(x1, y1, x2, y2)}" fill="${INK}" fill-opacity=".05" ${st(1.5)}/>`;
+  for (let i = 1; i < panes; i++) { const x = x1 + ((x2 - x1) * i) / panes; s += L(x, y1, x, y2, 1.1, 0.9); }
+  if (lattice) {
+    const n = panes * 2;
+    for (let i = 0; i < n; i++) {
+      const a = x1 + ((x2 - x1) * i) / n, b = x1 + ((x2 - x1) * (i + 1)) / n;
+      s += L(a, y1 + (y2 - y1) * 0.25, b, y1 + (y2 - y1) * 0.6, 0.6, 0.7) + L(b, y1 + (y2 - y1) * 0.25, a, y1 + (y2 - y1) * 0.6, 0.6, 0.7);
+    }
+  }
+  return s;
+}
+
 const PHARES = {};
 
-// Eckmühl (1897) : tour octogonale effilée sur un soubassement carré à porte cintrée, contreforts
-// pointus au pied, couronnement à mâchicoulis, chambre de veille, lanterne et coupole de cuivre.
+// Eckmühl (1897) — élévation d'origine, planche « Phare d'Eckmühl » (624 × 1028 px)
 PHARES['phare-eckmuhl'] = () => {
   const cx = 170; let s = '';
-  // soubassement carré en bossage
-  s += mass(rect(82, 842, 176, 123), { cx: cx - 100 * 0.34 + 88 * 0.35, step: 14 });
-  s += mass(rect(76, 832, 188, 12), { cx: cx - 34 + 94 * 0.35, stones: false, tone: 0.18 });
-  s += door(cx, 965, 34, 58);
-  s += line(cx - 22, 907, cx + 22, 907, 1, 0.6);
-  // gradins
-  s += mass(trap(800, 832, 110, 230, 100, 240), { cx: cx - 34 + 70 * 0.35, step: 10, joints: false });
-  s += line(104, 816, 236, 816, 1, 0.8);
-  // fût
-  s += mass(trap(330, 800, 137, 203, 120, 220), { cx: cx - 34 + 50 * 0.35, step: 11 });
-  // pans de l'octogone
-  s += line(cx - 14, 330, cx - 22, 800, 0.8, 0.55) + line(cx + 14, 330, cx + 22, 800, 0.8, 0.55);
-  // contreforts pointus au pied du fût
-  s += mass(pts([[118, 800], [131, 712], [144, 800]]), { cx: 131 - 34 + 13 * 0.35, stones: false, tone: 0.16 });
-  s += mass(pts([[196, 800], [209, 712], [222, 800]]), { cx: 209 - 34 + 13 * 0.35, stones: false, tone: 0.16 });
-  [336, 414, 492, 572, 652, 732].forEach((y) => { s += win(cx, y, 7, 18); });
-  // mâchicoulis : consoles et arcs
-  s += mass(trap(292, 330, 124, 216, 137, 203), { cx: cx - 34 + 46 * 0.35, stones: false, tone: 0.12 });
-  for (let i = 0; i < 6; i++) { const x = 128 + i * 14.3; s += `<path d="M${x} 318 A7 7 0 0 1 ${x + 14} 318" fill="none" stroke="${INK}" stroke-width="1"/>` + win(x + 7, 318, 8, 9); }
-  s += mass(rect(118, 262, 104, 30), { cx: cx - 34 + 52 * 0.35, step: 10, joints: false });
-  // chambre de veille
-  s += mass(rect(141, 226, 58, 36), { cx: cx - 34 + 29 * 0.35, step: 9, joints: false });
-  s += win(cx, 236, 8, 16);
-  s += lantern(cx, 226, 44, { h: 36 });
-  return svg('phare-eckmuhl', [60, 60, 220, 925], s, { axis: cx, ground: 965 });
+  s += mass(R(77, 961, 262, 968), { stones: null, tone: 1.2 });
+  s += mass(R(88, 952, 252, 961), { stones: null, tone: 1.1 });
+  s += mass(T(852, 97, 242, 952, 95, 244), { sx: 212, stones: 'rough' });
+  s += archWin(153, 900, 183, 952, 0.85);
+  for (let i = 0; i <= 6; i++) { const a = Math.PI * (1 - i / 6); s += L(168 + 17 * Math.cos(a), 917 - 17 * Math.sin(a), 168 + 27 * Math.cos(a), 917 - 27 * Math.sin(a), 0.9, 0.85); }
+  s += mass(R(91, 838, 248, 852), { stones: null, tone: 1.2 });
+  for (let x = 96; x < 244; x += 9.5) s += win(x, 843, x + 5, 850, 0.7);
+  s += mass(T(800, 106, 232, 838, 98, 240), { sx: 214 });
+  s += L(102, 818, 236, 818, 1.1, 0.9);
+  s += L(108, 795, 230, 795, 1.3);
+  s += mass(T(320, 129, 210, 795, 110, 228));
+  s += mass(T(320, 199, 210, 795, 205, 228), { sx: 150 });
+  s += mass(P([[113, 772], [125, 735], [137, 772]]), { stones: null, tone: 1.3 });
+  s += mass(P([[200, 772], [212, 732], [226, 772]]), { stones: null, tone: 1.4, sx: 210 });
+  s += L(110, 772, 228, 772, 1, 0.8);
+  [322, 408, 494, 580, 666, 752].forEach((y) => { s += win(165, y, 173, y + 20); });
+  s += mass(T(278, 118, 222, 320, 129, 210), { stones: null, tone: 1.1, sx: 205 });
+  [134, 152, 171, 189, 206].forEach((x) => { s += archWin(x - 6.5, 284, x + 6.5, 304, 0.85); });
+  s += mass(R(115, 272, 225, 279), { stones: null, tone: 1.3 });
+  s += mass(P([[119, 272], [119, 251], [131, 251], [131, 257], [210, 257], [210, 251], [222, 251], [222, 272]]), { sx: 205 });
+  [140, 155, 170, 185, 200].forEach((x) => { s += win(x - 3, 262, x + 3, 268, 0.75); });
+  s += mass(R(135, 215, 205, 221), { stones: null, tone: 1.3 });
+  s += mass(R(140, 221, 200, 251), { sx: 190, stones: null });
+  s += win(143, 227, 152, 249, 0.75) + win(162, 227, 179, 249, 0.85) + win(188, 227, 197, 249, 0.75);
+  s += lanternGlass(144, 172, 196, 213, 4, true);
+  s += mass(R(141, 163, 199, 171), { stones: null, tone: 1.2 });
+  s += mass('M143 164 C143 140 158 134 170 134 C182 134 197 140 197 164 Z', { stones: null, tone: 1.1, sx: 186 });
+  [152, 161, 170, 179, 188].forEach((x) => { s += `<path d="M${x} 164 Q${x + (x - 170) * 0.15} 145 170 134" fill="none" ${st(0.7, 0.7)}/>`; });
+  s += `<circle cx="170" cy="126" r="5" fill="${INK}" fill-opacity=".25" ${st(1.1)}/>`;
+  s += L(170, 121, 170, 86, 1.3) + L(161, 96, 179, 96, 1.1);
+  s += dark(P([[170, 88], [181, 91], [170, 94]]), 0.55);
+  return svg('phare-eckmuhl', [62, 78, 278, 978], s, { axis: cx, ground: 968, gx0: 66, gx1: 274 });
 };
 
-// Ar-Men (1881) : socle carré de maçonnerie sur la roche, petite tour d'escalier accolée,
-// fût cylindrique légèrement conique, corniche et galerie, lanterne.
+// Ar-Men (1881) — plan d'origine (élévation), recoupé avec la carte postale ND
 PHARES['phare-ar-men'] = () => {
-  const cx = 200; let s = '';
-  s += rock('M36 992 L52 972 L74 966 L92 950 L310 950 L328 962 L350 966 L368 992 Z', ['M92 950 L110 972 L100 992', 'M310 950 L296 974 L306 992', 'M200 950 L208 970 L196 992']);
-  s += mass(rect(62, 828, 276, 122), { cx: cx - 34 + 138 * 0.35, step: 14 });
-  s += mass(rect(56, 818, 288, 12), { cx: cx - 34 + 144 * 0.35, stones: false, tone: 0.18 });
-  // tour d'escalier accolée (côté est)
-  s += mass(rect(262, 728, 46, 92), { cx: 285 - 34 + 23 * 0.35, step: 11 });
-  s += mass(rect(258, 720, 54, 9), { cx: 285 - 34 + 27 * 0.35, stones: false, tone: 0.18 });
-  s += door(285, 818, 16, 30);
-  // fût
-  s += mass(trap(300, 820, 152, 248, 138, 262), { cx: cx - 34 + 60 * 0.35, step: 11 });
-  s += door(cx, 818, 20, 34);
-  [352, 432, 512, 592, 672, 752].forEach((y) => { s += win(cx, y, 8, 18); });
-  // corniche + galerie
-  s += mass(trap(286, 300, 136, 264, 150, 250), { cx: cx - 34 + 64 * 0.35, stones: false, tone: 0.2 });
-  s += line(130, 286, 270, 286, 1.4) + line(130, 268, 270, 268, 1.1);
-  for (let x = 130; x <= 270.1; x += 14) s += line(x, 268, x, 286, 0.8, 0.85);
-  // chambre de veille
-  s += mass(rect(166, 240, 68, 46), { cx: cx - 34 + 34 * 0.35, step: 9, joints: false });
-  s += win(cx, 252, 9, 20);
-  s += lantern(cx, 240, 50, { h: 40 });
-  return svg('phare-ar-men', [40, 120, 330, 875], s, { axis: cx, ground: 948 });
+  const cx = 102.5; let s = '';
+  s += rock(P([[57, 434], [62, 424], [70, 420], [92, 418], [118, 419], [140, 417], [160, 419], [178, 418], [185, 425], [188, 434]]),
+    [[[92, 418], [96, 426], [90, 434]], [[140, 417], [136, 427], [142, 434]], [[160, 419], [166, 428]]]);
+  s += mass(R(62, 352, 112, 418), { stones: 'rough' });
+  s += mass(R(112, 352, 125, 418), { stones: 'rough', sx: 112, tone: 1.2 });
+  s += mass(R(125, 352, 145, 418), { stones: 'rough' });
+  s += mass(R(145, 352, 150, 418), { stones: null, dark: true });
+  s += mass(R(150, 352, 180, 418), { stones: 'rough', sx: 172 });
+  s += L(61, 352, 181, 352, 1.6);
+  s += mass(R(115, 308, 140, 352), { sx: 132 });
+  s += win(116, 333, 128, 352, 0.25);
+  s += mass(T(200, 82, 123, 352, 79, 126), { sx: 110 });
+  [202, 223, 245, 267, 290, 312].forEach((y) => { s += win(100, y, 104.5, y + 8); });
+  s += mass(T(192, 80, 128, 200, 82, 126), { stones: null, tone: 1.4, sx: 116 });
+  s += mass(R(88, 177, 118, 192), { stones: null, sx: 110 });
+  s += win(99, 180, 106, 190, 0.7);
+  s += L(85, 177, 121, 177, 1.3);
+  s += lanternGlass(91, 155, 114, 177, 3);
+  s += mass('M89 156 C89 148 96 144 102.5 144 C109 144 116 148 116 156 Z', { stones: null, tone: 1.2, sx: 110 });
+  s += L(102.5, 144, 102.5, 132, 1.2) + L(99, 137, 106, 137, 1);
+  return svg('phare-ar-men', [50, 128, 196, 438], s, { axis: cx, ground: 418, gx0: 52, gx1: 194 });
 };
 
-// La Vieille (1887) : tour carrée en granit à chaînes d'angle, sur un gros rocher, palier et
-// porte à mi-hauteur du rocher, couronnement à mâchicoulis et parapet, lanterne carrée et coupole.
+// La Vieille (1887) — gravure (élévation), recoupée avec le plan « Élévation Nord »
 PHARES['phare-vieille'] = () => {
-  const cx = 200; let s = '';
-  s += rock('M18 985 L34 952 L52 948 L66 912 L84 902 L92 866 L104 850 L106 806 L118 790 L118 712 L284 712 L286 758 L300 770 L304 812 L322 828 L326 868 L344 882 L352 916 L368 930 L384 985 Z',
-    ['M118 790 L150 812 L142 860 L172 900 L160 985', 'M92 866 L122 880 L114 930', 'M286 758 L262 800 L276 846 L250 880 L262 985', 'M304 812 L320 850 L300 892', 'M66 912 L90 930 L80 985', 'M352 916 L330 940 L340 985', 'M200 760 L214 800 L198 840']);
-  // soubassement (maçonnerie liée au rocher)
-  s += mass(trap(640, 716, 124, 276, 116, 284), { cx: cx - 34 + 80 * 0.35, step: 12 });
-  s += line(112, 640, 288, 640, 1.4);
-  s += door(cx, 712, 18, 34);
-  // fût carré
-  s += mass(trap(232, 640, 140, 260, 132, 268), { cx: cx - 34 + 66 * 0.35, step: 11 });
-  s += quoins(140, 232, 640, 1) + quoins(260, 232, 640, -1);
-  [262, 330, 398, 466, 534, 598].forEach((y) => { s += win(cx, y, 9, 20); });
-  // mâchicoulis
-  s += mass(trap(198, 232, 126, 274, 140, 260), { cx: cx - 34 + 74 * 0.35, stones: false, tone: 0.12 });
-  for (let i = 0; i < 7; i++) { const x = 130 + i * 20; s += `<path d="M${x} 228 L${x + 4} 205 M${x + 16} 205 L${x + 20} 228" stroke="${INK}" stroke-width="1" fill="none"/>` + win(x + 10, 214, 9, 12); }
-  // parapet
-  s += mass(rect(122, 176, 156, 24), { cx: cx - 34 + 78 * 0.35, step: 12, joints: false });
-  // lanterne
-  s += lantern(cx, 176, 46, { h: 34, dome: 0.5 });
-  return svg('phare-vieille', [10, 80, 380, 910], s, { axis: cx, ground: 985 });
+  const cx = 148; let s = '';
+  // rocher : silhouette d'ensemble puis blocs relevés sur la gravure
+  s += rock(P([[18, 455], [24, 440], [40, 428], [40, 420], [52, 392], [62, 362], [84, 334], [100, 322], [148, 314], [198, 314], [216, 330],
+    [232, 336], [254, 350], [262, 384], [268, 396], [292, 412], [318, 440], [332, 455]]));
+  s += boulder([[18, 455], [24, 440], [40, 430], [50, 455]]);
+  s += boulder([[34, 455], [40, 420], [52, 392], [62, 362], [84, 334], [108, 320], [128, 332], [136, 372], [128, 412], [134, 455]],
+    [[[56, 392], [80, 400], [96, 392]], [[48, 425], [76, 434], [104, 428]], [[90, 350], [108, 360]]]);
+  s += boulder([[118, 334], [148, 316], [198, 316], [216, 334], [224, 372], [210, 408], [176, 420], [140, 412], [126, 382]],
+    [[[134, 360], [170, 368], [206, 358]], [[146, 392], [184, 398]]]);
+  s += boulder([[206, 320], [232, 336], [254, 350], [262, 384], [246, 404], [216, 402], [222, 366]], [[[226, 360], [248, 372]]]);
+  s += boulder([[124, 455], [132, 420], [170, 412], [208, 404], [238, 420], [248, 455]], [[[150, 436], [196, 430], [232, 440]]]);
+  s += boulder([[236, 455], [242, 412], [268, 396], [292, 412], [318, 440], [332, 455]], [[[262, 424], [290, 430], [312, 446]]]);
+  s += mass(R(90, 270, 206, 320), { sx: 182 });
+  s += mass(R(88, 263, 210, 270), { stones: null, tone: 1.3 });
+  s += win(143, 273, 157, 320, 0.8);
+  s += win(122, 290, 128, 298, 0.75) + win(169, 290, 175, 298, 0.75);
+  s += mass(T(110, 109, 186, 263, 108, 190), { sx: 170 });
+  s += quoins(109, 112, 263, 1, 8, 5, 6) + quoins(187, 112, 263, -1, 8, 5, 6);
+  [[117, 135], [150, 167], [180, 197], [213, 230]].forEach(([a, b]) => { s += win(143.5, a, 152.5, b); });
+  s += archWin(142, 243, 154, 263, 0.85);
+  s += mass(T(97, 102, 195, 110, 109, 186), { stones: null, tone: 1.1, sx: 175 });
+  [118, 134, 150, 166, 182].forEach((x) => { s += win(x - 4, 99, x + 4, 108, 0.82); });
+  s += mass(R(102, 92, 195, 97), { stones: null, tone: 1.3 });
+  s += mass(P([[104, 92], [104, 79], [114, 79], [114, 83], [184, 83], [184, 79], [193, 79], [193, 92]]), { sx: 178, stones: null });
+  s += mass(R(130, 72, 168, 79), { stones: null, tone: 1.3 });
+  s += lanternGlass(136, 52, 162, 72, 3);
+  s += L(132, 52, 166, 52, 1.2);
+  s += mass('M135 52 C135 42 142 38 149 38 C156 38 163 42 163 52 Z', { stones: null, tone: 1.2, sx: 156 });
+  s += L(149, 38, 149, 22, 1.2) + L(145, 27, 153, 27, 1.1);
+  return svg('phare-vieille', [12, 16, 336, 460], s, { axis: cx, ground: 455, gx0: 14, gx1: 334 });
 };
 
-// La Jument (1911) : tour octogonale effilée sur un soubassement plein ancré dans la roche,
-// fenêtres sur la face, couronnement en encorbellement, galerie, lanterne et coupole.
+// La Jument (1911) — plan d'origine (élévation), recoupé avec la photo de 1911
 PHARES['phare-jument'] = () => {
-  const cx = 200; let s = '';
-  s += rock('M64 992 L80 972 L100 966 L114 948 L286 948 L300 964 L322 970 L338 992 Z', ['M114 948 L130 972 L120 992', 'M286 948 L272 970 L282 992', 'M200 948 L190 972 L204 992']);
-  // soubassement
-  s += mass(trap(800, 948, 126, 274, 118, 282), { cx: cx - 34 + 78 * 0.35, step: 14 });
-  s += line(118, 800, 282, 800, 1.5);
-  s += line(cx - 28, 800, cx - 34, 948, 0.8, 0.5) + line(cx + 28, 800, cx + 34, 948, 0.8, 0.5);
-  // fût octogonal
-  s += mass(trap(262, 800, 146, 254, 132, 268), { cx: cx - 34 + 60 * 0.35, step: 11 });
-  s += line(cx - 22, 262, cx - 28, 800, 0.8, 0.55) + line(cx + 22, 262, cx + 28, 800, 0.8, 0.55);
-  s += door(cx, 798, 18, 30);
-  [292, 352, 412, 472, 532, 592, 652, 712].forEach((y) => { s += win(cx - 9, y, 6, 13) + win(cx + 9, y, 6, 13); });
-  // encorbellement
-  s += mass(trap(228, 262, 128, 272, 146, 254), { cx: cx - 34 + 72 * 0.35, stones: false, tone: 0.12 });
-  for (let i = 0; i < 8; i++) s += line(134 + i * 19, 232, 136 + i * 19, 258, 0.9, 0.8);
-  s += mass(rect(124, 212, 152, 18), { cx: cx - 34 + 76 * 0.35, stones: false, tone: 0.18 });
-  // chambre de veille
-  s += mass(rect(160, 166, 80, 46), { cx: cx - 34 + 40 * 0.35, step: 9, joints: false });
-  s += win(cx, 178, 10, 22);
-  s += lantern(cx, 166, 58, { h: 42 });
-  return svg('phare-jument', [60, 40, 280, 955], s, { axis: cx, ground: 946 });
+  const cx = 62.5; let s = '';
+  s += rock(P([[16, 362], [22, 352], [26, 348], [99, 348], [104, 354], [110, 362]]), [[[40, 348], [44, 356], [40, 362]], [[80, 348], [76, 356], [82, 362]]]);
+  s += mass(R(26, 297, 99, 348), { sx: 62, stones: 'rough' });
+  s += mass(T(273, 30, 95, 297, 28, 97), { sx: 78 });
+  s += L(28, 285, 97, 285, 0.9, 0.8);
+  s += mass(T(140, 38, 89, 273, 32, 93), { sx: 77 });
+  s += L(50, 140, 47, 273, 0.8, 0.6) + L(77, 140, 79, 273, 0.8, 0.6);
+  [[150, 156], [168, 174], [186, 192], [204, 210], [222, 228], [240, 246]].forEach(([a, b]) => { s += win(60.5, a, 64.5, b, 0.8); });
+  s += archWin(57, 262, 68, 273, 0.85);
+  s += mass(T(132, 33, 91, 140, 38, 89), { stones: null, tone: 1.2, sx: 79 });
+  for (let x = 36; x < 90; x += 6) s += L(x, 133, x + 0.6, 139, 0.8, 0.8);
+  s += mass(R(33, 112, 91, 132), { sx: 79 });
+  [42, 52, 62, 72, 82].forEach((x) => { s += win(x - 1.8, 117, x + 1.8, 127, 0.8); });
+  s += mass(R(31, 102, 93, 112), { stones: null, tone: 1.3, sx: 80 });
+  s += mass(R(45, 87, 82, 95), { stones: null, tone: 1.3 });
+  s += L(41, 87, 86, 87, 1.2) + L(41, 81, 86, 81, 1);
+  for (let x = 41; x <= 86; x += 5.6) s += L(x, 81, x, 87, 0.7, 0.8);
+  s += lanternGlass(50, 72, 77, 87, 3);
+  s += mass(P([[48, 72], [79, 72], [70, 62], [57, 62]]), { stones: null, tone: 1.2, sx: 70 });
+  s += L(63.5, 62, 63.5, 50, 1.2) + L(60, 55, 67, 55, 1);
+  return svg('phare-jument', [10, 46, 116, 366], s, { axis: cx, ground: 348, gx0: 12, gx1: 114 });
 };
 
-// Tévennec (1875) : maison-phare sur son îlot ; logis à toit en croupe et cheminée,
-// tour carrée accolée côté ouest portant la lanterne. Rien d'ajouté après coup.
+// Tévennec (1875) — plan d'origine « Élévation Sud » (tour au milieu du pignon) ; haut de tour d'après la photo
 PHARES['phare-tevennec'] = () => {
-  const cx = 125; let s = '';
-  s += rock('M0 760 L14 732 L36 724 L48 690 L72 676 L84 648 L112 636 L130 614 L370 614 L378 640 L398 650 L404 684 L420 700 L420 760 Z',
-    ['M84 648 L120 668 L108 706 L140 738 L132 760', 'M130 614 L176 640 L168 690', 'M378 640 L350 668 L362 712 L336 760', 'M48 690 L70 712 L58 760', 'M250 614 L262 650 L240 690 L258 760', 'M404 684 L384 706 L396 760']);
-  // terrasse
-  s += mass(rect(52, 594, 318, 20), { cx: 211 - 34 + 159 * 0.35, step: 10 });
-  // logis
-  s += mass(rect(158, 468, 200, 126), { cx: 258 - 34 + 100 * 0.35, step: 11 });
-  s += quoins(158, 468, 594, 1, 10, 12) + quoins(358, 468, 594, -1, 10, 12);
-  s += line(150, 466, 366, 466, 1.6);
-  s += mass(pts([[150, 466], [366, 466], [334, 418], [182, 418]]), { cx: 258 - 34 + 108 * 0.35, step: 6, joints: false, tone: 0.16 });
-  s += mass(rect(318, 392, 20, 32), { cx: 328 - 34 + 10 * 0.35, step: 8, joints: false });
-  s += mass(rect(314, 386, 28, 7), { cx: 328 - 34 + 14 * 0.35, stones: false, tone: 0.2 });
-  s += door(258, 594, 24, 50) + line(240, 534, 276, 534, 0.9, 0.7);
-  s += win(200, 504, 16, 38) + win(316, 504, 16, 38);
-  // tour carrée accolée
-  s += mass(rect(92, 330, 66, 264), { cx: cx - 34 + 33 * 0.35, step: 11 });
-  s += quoins(92, 330, 594, 1, 10, 12) + quoins(158, 330, 466, -1, 10, 12);
-  s += win(cx, 372, 10, 22) + win(cx, 452, 10, 22) + win(cx, 532, 10, 22);
-  s += mass(rect(86, 318, 78, 13), { cx: cx - 34 + 39 * 0.35, stones: false, tone: 0.2 });
-  s += line(84, 318, 166, 318, 1.3) + line(84, 304, 166, 304, 1);
-  for (let x = 84; x <= 166.1; x += 10.25) s += line(x, 304, x, 318, 0.8, 0.85);
-  s += lantern(cx, 318, 40, { h: 36 });
-  return svg('phare-tevennec', [0, 200, 420, 570], s, { axis: cx, ground: 612 });
+  const cx = 405; let s = '';
+  s += rock(P([[300, 300], [310, 288], [322, 284], [330, 272], [342, 266], [470, 266], [480, 272], [492, 280], [500, 290], [510, 300]]),
+    [[[342, 266], [350, 280], [344, 300]], [[400, 266], [394, 282], [404, 300]], [[470, 266], [462, 284], [470, 300]]]);
+  s += mass(R(338, 172, 383, 266));
+  s += mass(R(428, 172, 474, 266), { sx: 452 });
+  s += quoins(338, 172, 266, 1, 7, 4, 6) + quoins(474, 172, 266, -1, 7, 4, 6);
+  s += mass(R(330, 166, 345, 172), { stones: null, tone: 1.3 }) + mass(R(466, 166, 482, 172), { stones: null, tone: 1.3 });
+  s += mass(P([[332, 166], [383, 136], [383, 146], [342, 172]]), { stones: null, tone: 1.4 });
+  s += mass(P([[480, 166], [428, 136], [428, 146], [470, 172]]), { stones: null, tone: 1.4, sx: 440 });
+  const baie = (x1, y1, x2, y2) => `<path d="${R(x1 - 2, y1 - 2, x2 + 2, y2 + 2)}" fill="none" ${st(1, 0.8)}/>` + win(x1, y1, x2, y2, 0.75);
+  s += baie(360, 164, 372, 187) + baie(357, 203, 373, 230) + baie(434, 164, 447, 188) + baie(432, 203, 448, 230);
+  s += mass(R(382, 118, 428, 266), { sx: 414 });
+  s += quoins(382, 120, 266, 1, 7, 4, 6) + quoins(428, 120, 266, -1, 7, 4, 6);
+  s += baie(398, 180, 410, 207) + win(400, 136, 408, 150, 0.75);
+  s += mass(R(372, 110, 438, 118), { stones: null, tone: 1.3, sx: 420 });
+  s += L(372, 100, 438, 100, 1.1);
+  for (let x = 372; x <= 438.1; x += 6.6) s += L(x, 100, x, 110, 0.7, 0.85);
+  s += mass(R(392, 102, 418, 110), { stones: null, tone: 1.3 });
+  s += lanternGlass(395, 82, 415, 102, 3);
+  s += mass('M392 83 C392 76 398 72 405 72 C412 72 418 76 418 83 Z', { stones: null, tone: 1.2, sx: 412 });
+  s += L(405, 72, 405, 60, 1.2) + L(401, 64, 409, 64, 1.1);
+  return svg('phare-tevennec', [296, 56, 514, 304], s, { axis: cx, ground: 266, gx0: 300, gx1: 510 });
 };
 
 for (const [id, f] of Object.entries(PHARES)) {
