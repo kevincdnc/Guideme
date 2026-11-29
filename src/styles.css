@@ -3473,7 +3473,7 @@ details.sources[open] > summary { margin-bottom: 8px; }
 
 /* ===== Info-bulle de la carte : photo plus carrée, bulles sur les boutons et les distinctions ===== */
 @media (hover: hover) {
-  .map .gm-marker.is-available:hover .gm-pop-img { height: auto !important; aspect-ratio: 1 / 1 !important; }
+  .map .gm-marker.is-available:hover .gm-pop-img { height: auto !important; aspect-ratio: 5 / 4 !important; }
   .map .gm-marker.is-available:hover .gm-marker-label { overflow: visible !important; }
 }
 .gm-has-pop { position: relative; overflow: visible !important; }
