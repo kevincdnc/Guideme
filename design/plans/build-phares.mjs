@@ -11,7 +11,7 @@ import path from 'node:path';
 const OUT = path.join(path.dirname(new URL(import.meta.url).pathname), 'phares');
 fs.mkdirSync(OUT, { recursive: true });
 
-const INK = '#2b2824';
+const INK = '#33271c'; // ton sépia d'un tirage photographique ancien
 const PAPER = '#ece0c4'; // sous-couche opaque (ton papier) : ce qui est derrière ne transparaît pas
 const H = 900; // hauteur commune des dessins (unités du SVG final)
 let uid = 0;
@@ -40,7 +40,7 @@ function mass(d, { sx = null, stones = 'courses', tone = 1, dark = false, grad =
       ${stones === 'pave' ? '<rect x="-2000" y="-2000" width="6000" height="6000" fill="url(#pave)" opacity=".9"/>' : ''}
       ${sx != null ? `<rect x="${sx}" y="-2000" width="6000" height="6000" fill="${INK}" fill-opacity=".16"/><rect x="${sx}" y="-2000" width="6000" height="6000" fill="url(#h)" opacity=".45"/>` : ''}
     </g>
-    <path d="${d}" fill="none" ${st(1, 0.55)} stroke-linejoin="round"/>
+    <path d="${d}" fill="none" ${st(0.8, 0.28)} stroke-linejoin="round"/>
   </g>`;
 }
 const dark = (d, o = 0.8) => `<path d="${d}" fill="${INK}" fill-opacity="${o}" ${st(1)}/>`;
@@ -90,8 +90,8 @@ function rock(d, cracks = []) {
     <clipPath id="${id}"><path d="${d}"/></clipPath>
     <path d="${d}" fill="${PAPER}"/>
     <path d="${d}" fill="url(#vol)"/>
-    <path d="${d}" fill="${INK}" fill-opacity=".42"/>
-    <g clip-path="url(#${id})"><rect x="-2000" y="-2000" width="6000" height="6000" fill="url(#h)" opacity=".35"/>${mottle(d)}<path d="${d}" fill="url(#rockv)"/></g>
+    <path d="${d}" fill="${INK}" fill-opacity=".24"/><path d="${d}" fill="url(#vol)"/>
+    <g clip-path="url(#${id})"><rect x="-2000" y="-2000" width="6000" height="6000" fill="url(#h)" opacity=".25"/>${mottle(d)}<path d="${d}" fill="url(#rockv)"/></g>
     ${cracks.map((c) => PL(c, 0.8, 0.45)).join('')}
     <path d="${d}" fill="none" ${st(1, 0.6)} stroke-linejoin="round"/>
   </g>`;
@@ -104,7 +104,7 @@ function bbox(d) {
   return [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)];
 }
 function grain(d) { const [a, b, c, e] = bbox(d); return `<rect x="${a}" y="${b}" width="${c - a}" height="${e - b}" filter="url(#grain)"/>`; }
-function mottle(d) { const [a, b, c, e] = bbox(d); return `<rect x="${a}" y="${b}" width="${c - a}" height="${e - b}" filter="url(#mottle)"/>`; }
+function mottle(d) { const [a, b, c, e] = bbox(d); const r = (f) => `<rect x="${a}" y="${b}" width="${c - a}" height="${e - b}" filter="url(#${f})"/>`; return r('eclats') + r('veines') + `<rect x="${a}" y="${b}" width="${c - a}" height="${e - b}" filter="url(#mottle)"/><rect x="${a}" y="${b}" width="${c - a}" height="${e - b}" filter="url(#grain)"/><rect x="${a}" y="${b}" width="${c - a}" height="${e - b}" filter="url(#grain)"/>`; }
 // Facette de rocher : ton propre (0 clair → 1 sombre), modelé vertical, texture, contour léger
 function facet(pts, tone, cracks = []) {
   const id = `f${uid++}`;
@@ -135,29 +135,39 @@ function svg(id, [x0, y0, x1, y1], inner, { axis, ground, gx0, gx1 }) {
   const W = (x1 - x0) * K;
   const inv = `scale(${1 / K})`;
   const defs = `<defs>
-    <linearGradient id="vol" x1="0" x2="1"><stop offset="0" stop-color="${INK}" stop-opacity=".2"/><stop offset=".18" stop-color="${INK}" stop-opacity=".07"/><stop offset=".5" stop-color="${INK}" stop-opacity=".1"/><stop offset=".78" stop-color="${INK}" stop-opacity=".3"/><stop offset="1" stop-color="${INK}" stop-opacity=".46"/></linearGradient>
+    <linearGradient id="vol" x1="0" x2="1"><stop offset="0" stop-color="${INK}" stop-opacity=".3"/><stop offset=".16" stop-color="${INK}" stop-opacity=".08"/><stop offset=".45" stop-color="${INK}" stop-opacity=".16"/><stop offset=".74" stop-color="${INK}" stop-opacity=".5"/><stop offset="1" stop-color="${INK}" stop-opacity=".72"/></linearGradient>
     <pattern id="h" width="3.6" height="3.6" patternUnits="userSpaceOnUse" patternTransform="${inv} rotate(55)"><line x1="0" y1="0" x2="0" y2="3.6" stroke="${INK}" stroke-width=".95" stroke-opacity=".6"/></pattern>
     <pattern id="hx" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="${inv} rotate(-35)"><line x1="0" y1="0" x2="0" y2="5" stroke="${INK}" stroke-width=".8" stroke-opacity=".5"/></pattern>
     <pattern id="assises" width="400" height="9" patternUnits="userSpaceOnUse" patternTransform="${inv}"><line x1="0" y1="8.6" x2="400" y2="8.6" stroke="${INK}" stroke-width=".55" stroke-opacity=".75"/></pattern>
     <pattern id="joints" width="22" height="18" patternUnits="userSpaceOnUse" patternTransform="${inv}"><line x1="5" y1="0" x2="5" y2="9" stroke="${INK}" stroke-width=".5"/><line x1="16" y1="9" x2="16" y2="18" stroke="${INK}" stroke-width=".5"/></pattern>
     <pattern id="bossage" width="30" height="22" patternUnits="userSpaceOnUse" patternTransform="${inv}"><path d="M1 1 H14 V10 H1 Z M16 1 H29 V10 H16 Z M-7 12 H7 V21 H-7 Z M9 12 H22 V21 H9 Z M24 12 H37 V21 H24 Z" fill="${INK}" fill-opacity=".06" stroke="${INK}" stroke-width=".7" stroke-opacity=".8"/></pattern>
     <pattern id="pave" width="9" height="5.4" patternUnits="userSpaceOnUse" patternTransform="${inv}"><path d="M0 .3 H9 M0 2.9 H9 M2 .3 V2.9 M6.5 2.9 V5.4" fill="none" stroke="${INK}" stroke-width=".7" stroke-opacity=".95"/><rect x="2.6" y=".9" width="3.2" height="1.4" fill="${INK}" fill-opacity=".08"/><rect x="0" y="3.4" width="5.8" height="1.4" fill="${INK}" fill-opacity=".05"/></pattern>
-    <linearGradient id="fondu" x1="0" x2="1"><stop offset="0" stop-color="${INK}" stop-opacity=".24"/><stop offset=".22" stop-color="${INK}" stop-opacity=".06"/><stop offset=".42" stop-color="${INK}" stop-opacity=".16"/><stop offset=".6" stop-color="${INK}" stop-opacity=".52"/><stop offset=".78" stop-color="${INK}" stop-opacity=".4"/><stop offset="1" stop-color="${INK}" stop-opacity=".46"/></linearGradient>
+    <linearGradient id="fondu" x1="0" x2="1"><stop offset="0" stop-color="${INK}" stop-opacity=".34"/><stop offset=".2" stop-color="${INK}" stop-opacity=".06"/><stop offset=".42" stop-color="${INK}" stop-opacity=".18"/><stop offset=".64" stop-color="${INK}" stop-opacity=".6"/><stop offset=".82" stop-color="${INK}" stop-opacity=".66"/><stop offset="1" stop-color="${INK}" stop-opacity=".74"/></linearGradient>
     <linearGradient id="rockv" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fffaf0" stop-opacity=".35"/><stop offset=".45" stop-color="#fffaf0" stop-opacity="0"/><stop offset="1" stop-color="${INK}" stop-opacity=".3"/></linearGradient>
     <filter id="mottle" x="0" y="0" width="100%" height="100%">
       <feTurbulence type="fractalNoise" baseFrequency="${(K * 0.1).toFixed(4)}" numOctaves="3" seed="2"/>
-      <feColorMatrix type="matrix" values="0 0 0 0 0.17  0 0 0 0 0.16  0 0 0 0 0.14  0 0 0 0.9 -0.4"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.17  0 0 0 0 0.16  0 0 0 0 0.14  0 0 0 1.2 -0.5"/>
     </filter>
     <filter id="grain" x="0" y="0" width="100%" height="100%">
       <feTurbulence type="fractalNoise" baseFrequency="${(K * 0.22).toFixed(4)}" numOctaves="3" seed="5"/>
-      <feColorMatrix type="matrix" values="0 0 0 0 0.17  0 0 0 0 0.16  0 0 0 0 0.14  0 0 0 0.55 -0.24"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.17  0 0 0 0 0.16  0 0 0 0 0.14  0 0 0 0.85 -0.34"/>
     </filter>
-    <filter id="crayon" x="-5%" y="-5%" width="110%" height="110%">
-      <feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" seed="4" result="n"/>
-      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.4" xChannelSelector="R" yChannelSelector="G" result="d"/>
-      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="9" result="g"/>
-      <feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.45 1.12" result="ga"/>
-      <feComposite in="d" in2="ga" operator="in"/>
+    <filter id="veines" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="turbulence" baseFrequency="${(K * 0.03).toFixed(4)} ${(K * 0.09).toFixed(4)}" numOctaves="3" seed="8"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.1  0 0 0 0 0.07  0 0 0 0 0.05  -9 0 0 0 0.95"/>
+    </filter>
+    <filter id="eclats" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="${(K * 0.035).toFixed(4)} ${(K * 0.16).toFixed(4)}" numOctaves="4" seed="21"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 .97  0 0 0 0 .9  0 0 0 1.8 -1.02"/>
+    </filter>
+    <filter id="crayon" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceGraphic" stdDeviation=".55" result="flou"/>
+      <feGaussianBlur in="SourceGraphic" stdDeviation="3" result="halo"/>
+      <feComposite in="flou" in2="halo" operator="arithmetic" k1="0" k2=".9" k3=".12" k4="0" result="doux"/>
+      <feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="11" result="bruit"/>
+      <feColorMatrix in="bruit" type="matrix" values="0 0 0 0 .2  0 0 0 0 .15  0 0 0 0 .1  0 0 0 .55 -.18" result="grainfilm"/>
+      <feComposite in="grainfilm" in2="SourceAlpha" operator="in" result="grainphare"/>
+      <feMerge><feMergeNode in="doux"/><feMergeNode in="grainphare"/></feMerge>
     </filter>
   </defs>`;
   const guides = `${L(gx0, ground, gx1, ground, 0.8, 0.4)}`;
