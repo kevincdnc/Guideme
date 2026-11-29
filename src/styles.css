@@ -3357,3 +3357,38 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .visit-btn.is-checked { border-color: #86d3a1 !important; }
 .guide .section .keyfigs .keyfig dt, .guide .section .keyfigs .keyfig.is-date dt { font-size: 21px !important; margin-top: 18px !important; font-family: var(--font-title) !important; font-weight: 700 !important; }
 .guide .section .keyfigs .keyfig.is-date dd { font-size: 12px !important; }
+
+/* ===== Fiche : histoire d'un seul tenant ===== */
+/* Ce qui le rend unique : niveau et titre sur une ligne */
+.uniq-line { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.uniq-tag { flex: 0 0 auto; padding: 2px 7px; border-radius: 5px; background: rgba(161,92,7,.12); color: #8a4b05 !important; font-size: 10px !important; letter-spacing: .06em; }
+.uniq--argent .uniq-tag { background: rgba(80,80,80,.1); color: #525252 !important; }
+.uniq--bronze .uniq-tag { background: rgba(138,79,40,.12); color: #7c3f17 !important; }
+.uniq-body em { margin-top: 2px; }
+
+/* Chiffres clés : photo couleur douce, coins nets */
+.keyfig { overflow: hidden !important; isolation: isolate; border-radius: 12px !important; }
+.keyfig .keyfig-bg, .keyfig.is-date .keyfig-bg { inset: -1px !important; border-radius: inherit; opacity: .62 !important; filter: saturate(.75) contrast(.95) !important; }
+.keyfig::after, .keyfig.is-date::after { border-radius: inherit; background: linear-gradient(180deg, rgba(255,255,255,.35) 0%, rgba(255,255,255,.88) 62%) !important; }
+.keyfig.is-date .keyfig-bg { filter: sepia(.35) saturate(.8) !important; }
+
+/* L'histoire : un récit continu, intertitres sans séparateurs */
+.story .story-part { margin-top: 26px; }
+.story .story-part h3 { font-family: var(--font-title); font-size: 20px; line-height: 1.25; letter-spacing: -0.01em; margin: 0 0 8px; color: var(--ink); }
+.story .sec-figure { margin: 6px 0 14px; }
+.story-toggle { display: inline-flex; align-items: center; gap: 7px; margin-top: 10px; height: 42px; padding: 0 16px; border-radius: 10px; border: 1px solid var(--line-2); background: #fff; font-size: 15px; font-weight: 650; color: var(--ink); cursor: pointer; }
+.story-toggle:hover { background: var(--surface-2); }
+.story .film { margin-top: 26px; padding-top: 0; border-top: 0; }
+.story .film .section-head { margin-bottom: 8px; }
+/* Moins de traits entre les parties de la fiche */
+.guide-main .section + .section { border-top: 0 !important; }
+.guide-main .section[data-chap] { padding-top: 40px; }
+
+/* Liens vers les autres fiches : bleus, avec une petite flèche */
+.place-link { color: var(--primary-ink) !important; font-weight: 600; text-decoration: none !important; border-bottom: 1.5px solid rgba(10,108,255,.3); }
+.place-link::after { content: ''; display: inline-block; width: .72em; height: .72em; margin-left: 3px; vertical-align: .02em; background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 17L17 7M9 7h8v8'/%3E%3C/svg%3E") center / contain no-repeat;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 17L17 7M9 7h8v8'/%3E%3C/svg%3E") center / contain no-repeat; }
+.place-link:hover { border-bottom-color: currentColor; }
+.uniq-line { display: block; }
+.uniq-tag { display: inline-block; margin-right: 7px; vertical-align: 1px; }

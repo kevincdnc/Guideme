@@ -613,7 +613,9 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
   const foldParts = storyParts.slice(1).filter((s) => s.fold);
   const linkify = useLinkify(place);
   const [routeOpen, setRouteOpen] = useState(false);
-  const [essOpen, setEssOpen] = useState(true);
+  const [storyOpen, setStoryOpen] = useState(false);
+  const storyBlocks = useMemo(() => new Set([...(essentiel?.paragraphs.slice(2).map((_, i) => `${essentiel.id}-${i + 2}`) || []), ...[...bodyParts, ...foldParts].flatMap((x) => x.paragraphs.map((_, i) => `${x.id}-${i}`))]), [place]); // eslint-disable-line react-hooks/exhaustive-deps
+  const storyHasMore = storyBlocks.size > 0 || place.records?.some((r) => r.more) || !!place.film;
   const isPage = variant === 'page';
   const [visitedIds, toggleVisited] = useVisited();
   const isVisited = visitedIds.includes(place.id);
@@ -630,7 +632,7 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
   const [ratios, setRatios] = useState(null);
   useEffect(() => {
     let alive = true;
-    const cand = pool.slice(0, 10);
+    const cand = pool.slice(0, 16);
     const r = {};
     let left = cand.length;
     const done = () => { if (alive) setRatios({ ...r }); };
@@ -671,12 +673,16 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
     el.scrollTo({ left: target ? target.offsetLeft : dir > 0 ? el.scrollWidth : 0, behavior: 'smooth' });
   };
   const secImages = useMemo(() => sectionImages(place), [place]);
+  // Photos des chiffres clés : de préférence en paysage (ratio mesuré), une photo différente par chiffre,
+  // archives pour les dates
   const factImages = useMemo(() => {
-    const old = (place.archives || []).map((x) => x.src);
-    const now = [...(place.photos || []).map((x) => x.src), place.hero?.src].filter(Boolean);
-    let o = 0, n = 1;
-    return place.facts.map((f) => (isDate(f.value) && old[o] ? old[o++] : now[n++ % Math.max(now.length, 1)] || null));
-  }, [place]);
+    const land = (src) => !ratios || ratios[src] == null || ratios[src] >= 1.2;
+    const old = (place.archives || []).map((x) => x.src).filter(land);
+    const now = [place.hero?.src, ...(place.photos || []).map((x) => x.src)].filter(Boolean).filter(land);
+    const used = new Set();
+    const pick = (list) => { const x = list.find((v) => !used.has(v)); if (x) used.add(x); return x || null; };
+    return place.facts.map((f) => (isDate(f.value) ? pick(old) || pick(now) : pick(now) || pick(old)));
+  }, [place, ratios]);
   const blocks = useMemo(() => buildBlocks(place), [place]);
   const speech = useSpeech(blocks);
   const scroller = useRef(null);
@@ -685,6 +691,7 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
   const [lightbox, setLightbox] = useState(null); // { items, start }
   const [activeNav, setActiveNav] = useState(null);
   const currentId = speech.state !== 'idle' ? blocks[speech.index]?.id : null;
+  const storyFull = storyOpen || (currentId && storyBlocks.has(currentId));
 
   // En-tête compact quand l'image d'en-tête sort de l'écran
   useEffect(() => {
@@ -712,13 +719,10 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
 
   const hasMedia = place.archives?.length || place.photos?.length || place.videos?.length;
   const nav = [
-    ...(essentiel ? [{ id: essentiel.id, label: "L'essentiel" }] : []),
-    ...(place.timeline?.length ? [{ id: 'reperes', label: 'Repères' }] : []),
-    ...anecdoteSections.map((s) => ({ id: s.id, label: 'Anecdotes' })),
+    ...(essentiel ? [{ id: essentiel.id, label: "L'histoire" }] : []),
     ...(place.lighthouse ? [{ id: 'identite', label: 'Le phare' }] : []),
-    ...bodyParts.map((s) => ({ id: s.id, label: s.nav })),
-    ...(place.film ? [{ id: 'film', label: `Film ${place.film.year}` }] : []),
-    ...(foldParts.length ? [{ id: 'plus', label: 'Plus loin' }] : []),
+    ...(place.timeline?.length ? [{ id: 'reperes', label: 'Dates' }] : []),
+    ...anecdoteSections.map((x) => ({ id: x.id, label: 'Anecdotes' })),
     ...(hasMedia ? [{ id: 'images', label: 'En images' }] : []),
     { id: 'pratique', label: 'Y aller' },
   ];
@@ -818,11 +822,6 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
                 <Icon name="star" size={18} stroke={2} />
               </button>
             </div>
-            {speech.supported && (
-              <button className="action-btn listen-main" onClick={() => (speech.state === 'playing' ? speech.pause() : speech.play())}>
-                <Icon name={speech.state === 'playing' ? 'pause' : 'headphones'} size={16} /> {speech.state === 'playing' ? 'Pause' : 'Écouter'}
-              </button>
-            )}
           </div>
           <h1>{place.title}</h1>
           <p className="guide-teaser">{place.teaser}</p>
@@ -834,11 +833,10 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
                   <li key={r.title} className={`uniq-item uniq--${r.medal || 'or'}`}>
                     <span className="uniq-ico"><Icon name="medal" size={15} stroke={2} /></span>
                     <span className="uniq-body">
-                      <small>{r.medal === 'or' || !r.medal ? 'Unique' : r.medal === 'argent' ? 'Remarquable' : 'Notable'}{r.scope ? ` · ${r.scope}` : ''}</small>
-                      <b>{r.title}</b>
+                      <span className="uniq-line"><small className="uniq-tag">{r.medal === 'or' || !r.medal ? 'Unique' : r.medal === 'argent' ? 'Remarquable' : 'Notable'}</small><b>{r.title}</b></span>
                       {r.text && <em>{r.text}</em>}
                     </span>
-                    {r.more && <button className="uniq-more" onClick={() => goTo('records')} aria-label="En savoir plus"><Icon name="chevron" size={14} /></button>}
+                    {r.more && <button className="uniq-more" onClick={() => { setStoryOpen(true); setTimeout(() => goTo('records'), 60); }} aria-label="En savoir plus"><Icon name="chevron" size={14} /></button>}
                   </li>
                 ))}
               </ul>
@@ -846,15 +844,16 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
           )}
         </div>
 
-        {/* 3. L'essentiel, puis les chiffres clés */}
+        {/* 3. L'histoire : chiffres clés, début du récit, puis « Lire toute l'histoire » (le récit continu) */}
         {essentiel && (
-          <section id={`sec-${essentiel.id}`} data-nav={essentiel.id} className="section" data-chap="Découvrir">
+          <section id={`sec-${essentiel.id}`} data-nav={essentiel.id} className="section story" data-chap="L'histoire">
             <div className="section-head">
-              <h2>L'essentiel</h2>
-              <div className="sec-tools">
-                {speech.supported && <button className="listen-btn" onClick={() => readFrom(`${essentiel.id}-0`)}><Icon name="headphones" size={15} /> Écouter</button>}
-                <button className="toggle-btn" onClick={() => setEssOpen((v) => !v)} aria-expanded={essOpen}>{essOpen ? 'Réduire' : 'Déplier'} <Icon name="chevron" size={14} style={{ transform: essOpen ? 'rotate(-90deg)' : 'rotate(90deg)' }} /></button>
-              </div>
+              <h2>L'histoire</h2>
+              {speech.supported && (
+                <button className="listen-btn" onClick={() => (speech.state === 'playing' ? speech.pause() : readFrom(`${essentiel.id}-0`))}>
+                  <Icon name={speech.state === 'playing' ? 'pause' : 'headphones'} size={15} /> {speech.state === 'playing' ? 'Pause' : 'Écouter'}
+                </button>
+              )}
             </div>
             <dl className={`keyfigs keyfigs--n${Math.min(place.facts.length, 4)}`} aria-label="Chiffres clés">
               {place.facts.slice(0, 4).map((f, i) => (
@@ -875,13 +874,55 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
                 </div>
               ))}
             </dl>
-            {essOpen ? <Paras s={essentiel} currentId={currentId} linkify={linkify} /> : <p className="para para--clamp">{linkify(essentiel.paragraphs[0])}</p>}
+            {(storyFull ? essentiel.paragraphs : essentiel.paragraphs.slice(0, 2)).map((p, i) => (
+              <p key={i} data-block={`${essentiel.id}-${i}`} className={`para ${currentId === `${essentiel.id}-${i}` ? 'is-reading' : ''}`}>{linkify(p)}</p>
+            ))}
+            {storyFull && (
+              <div className="story-more">
+                {bodyParts.map((x, si) => (
+                  <Fragment key={x.id}>
+                    {si === 1 && place.film && <FilmBlock film={place.film} />}
+                    <div id={`sec-${x.id}`} className="story-part">
+                      <h3>{x.title}</h3>
+                      {secImages[x.id] && <SectionFigure img={secImages[x.id]} onOpen={() => setLightbox({ items: [secImages[x.id]], start: 0 })} />}
+                      {x.paragraphs.map((p, i) => (
+                        <p key={i} data-block={`${x.id}-${i}`} className={`para ${currentId === `${x.id}-${i}` ? 'is-reading' : ''}`}>{linkify(p)}</p>
+                      ))}
+                    </div>
+                  </Fragment>
+                ))}
+                {bodyParts.length < 2 && place.film && <FilmBlock film={place.film} />}
+                {foldParts.map((x) => (
+                  <div key={x.id} id={`sec-${x.id}`} className="story-part">
+                    <h3>{x.title}</h3>
+                    {secImages[x.id] && <SectionFigure img={secImages[x.id]} onOpen={() => setLightbox({ items: [secImages[x.id]], start: 0 })} />}
+                    {x.paragraphs.map((p, i) => (
+                      <p key={i} data-block={`${x.id}-${i}`} className={`para ${currentId === `${x.id}-${i}` ? 'is-reading' : ''}`}>{linkify(p)}</p>
+                    ))}
+                  </div>
+                ))}
+                {place.records?.some((r) => r.more) && (
+                  <div id="sec-records" className="story-part">
+                    <h3>Ce qui le rend unique, en détail</h3>
+                    {place.records.filter((r) => r.more).map((r) => <p key={r.title} className="para"><b>{r.title}.</b> {linkify(r.more)}</p>)}
+                  </div>
+                )}
+              </div>
+            )}
+            {storyHasMore && (
+              <button className="story-toggle" onClick={() => { if (storyFull) goTo(essentiel.id); setStoryOpen((v) => !v); }} aria-expanded={storyFull}>
+                {storyFull ? 'Réduire l\'histoire' : 'Lire toute l\'histoire'}
+                <Icon name="chevron" size={15} style={{ transform: storyFull ? 'rotate(-90deg)' : 'rotate(90deg)' }} />
+              </button>
+            )}
           </section>
         )}
 
+        {place.lighthouse && <LighthouseSheet place={place} />}
+
         {/* 4. Repères (frise) puis anecdotes */}
         {place.timeline?.length > 0 && (
-        <section id="sec-reperes" data-nav="reperes" className="section tl" data-chap="Son histoire">
+        <section id="sec-reperes" data-nav="reperes" className="section tl" data-chap="Les dates">
           <div className="section-head"><h2>Repères</h2><span className="tl-span">{place.timeline[0].year} → {place.timeline[place.timeline.length - 1].year}</span></div>
           <div className="tl-track">
             <ol>
@@ -900,61 +941,6 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
         {anecdoteSections.map((s) => (
           <AnecdoteSlider key={s.id} section={s} place={place} currentId={currentId} linkify={linkify} onListen={speech.supported ? () => readFrom(`${s.id}-0`) : null} />
         ))}
-
-        {/* 5. Le reste du récit */}
-        {place.lighthouse && <LighthouseSheet place={place} />}
-
-        {bodyParts.map((s, si) => (
-          <Fragment key={s.id}>
-          {si === 1 && place.film && <FilmBlock film={place.film} />}
-          <section id={`sec-${s.id}`} data-nav={s.id} className="section">
-            <div className="section-head">
-              <h2>{s.title}</h2>
-              {speech.supported && (
-                <button className="listen-btn" onClick={() => readFrom(`${s.id}-0`)}>
-                  <Icon name="headphones" size={15} /> Écouter
-                </button>
-              )}
-            </div>
-            {secImages[s.id] && <SectionFigure img={secImages[s.id]} onOpen={() => setLightbox({ items: [secImages[s.id]], start: 0 })} />}
-            <Paras s={s} currentId={currentId} linkify={linkify} />
-          </section>
-          </Fragment>
-        ))}
-        {bodyParts.length < 2 && place.film && <FilmBlock film={place.film} />}
-
-        {place.records?.some((r) => r.more) && (
-        <section id="sec-records" data-nav="records" className="section">
-          <div className="section-head"><h2>Les records en détail</h2></div>
-          <ol className="records-detail">
-            {place.records.filter((r) => r.more).map((r) => (
-              <li key={r.title} className={`record-detail record--${r.medal}`}>
-                <span className="record-medal"><Icon name="medal" size={20} stroke={1.8} /></span>
-                <div>
-                  <span className="record-scope">{r.scope}</span>
-                  <h3>{r.title}</h3>
-                  <p>{linkify(r.more)}</p>
-                </div>
-              </li>
-            ))}
-          </ol>
-        </section>
-        )}
-
-        {/* 6. Pour aller plus loin : parties repliées */}
-        {foldParts.length > 0 && (
-          <section id="sec-plus" data-nav="plus" className="section folds" data-chap="Pour aller plus loin">
-            <div className="section-head"><h2>Pour aller plus loin</h2></div>
-            {foldParts.map((s) => (
-              <Fold key={s.id} id={s.id} title={s.title} open={s.paragraphs.some((_, i) => currentId === `${s.id}-${i}`) || undefined}>
-                {secImages[s.id] && <SectionFigure img={secImages[s.id]} onOpen={() => setLightbox({ items: [secImages[s.id]], start: 0 })} />}
-                {s.paragraphs.map((p, i) => (
-                  <p key={i} data-block={`${s.id}-${i}`} className={`para ${currentId === `${s.id}-${i}` ? 'is-reading' : ''}`}>{linkify(p)}</p>
-                ))}
-              </Fold>
-            ))}
-          </section>
-        )}
 
         {/* 7. Le saviez-vous ? */}
         <FunFact fact={place.funFact} className="funfact--flow" linkify={linkify} />
