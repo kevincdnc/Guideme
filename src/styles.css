@@ -3619,3 +3619,9 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .map { isolation: isolate; z-index: 0; }
 /* Fiche ouverte : plus d'info-bulle de carte qui traîne sous la souris */
 .app.has-guide .map .gm-marker:hover .gm-marker-label { visibility: hidden; }
+/* Info-bulle : titre toujours sur une seule ligne (17 px, entre les cartes de gauche et l'ancien 18 px), popup un peu plus large */
+@media (hover: hover) {
+  .map .gm-marker.is-available:hover .gm-marker-label { width: 280px !important; }
+  .map .gm-marker.is-available:hover .gm-pop-name { font-size: 17px !important; white-space: nowrap !important; overflow: hidden; min-width: 0; flex: 1 1 auto; }
+  .map .gm-marker.is-available:hover .gm-pop-badges { flex: 0 0 auto; }
+}

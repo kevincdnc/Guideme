@@ -237,6 +237,13 @@ function markerEl(place, onSelect, onToggleVisited, onToggleWanted, onOpenPlace)
     el.classList.toggle('pop-below', above < need && below > above);
     requestAnimationFrame(() => {
       const l = el.querySelector('.gm-marker-label'); const h = l?.getBoundingClientRect().height; if (h > 200) el.__popH = h;
+      // titre : toujours sur une ligne (on réduit la taille seulement si le nom est très long)
+      const t = el.querySelector('.gm-pop-name');
+      if (t) {
+        t.style.removeProperty('font-size');
+        let fs = parseFloat(getComputedStyle(t).fontSize);
+        while (fs > 12 && t.scrollWidth > t.clientWidth + 0.5) { fs -= 0.5; t.style.setProperty('font-size', `${fs}px`, 'important'); }
+      }
       // chiffres : la plus grande taille qui tient sur une ligne dans sa case
       el.querySelectorAll('.gm-pop-facts b').forEach((b) => {
         b.style.removeProperty('font-size');
