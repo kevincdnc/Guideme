@@ -19,16 +19,25 @@ const DIR = path.join(__dirname, 'phares');
     await p.screenshot({ path: raw, omitBackground: true });
     await p.close();
     const out = path.join(DIR, f.replace('.svg', '.webp'));
-    execFileSync('convert', [raw,
-      '(', '+clone', '-alpha', 'extract', ')',                 // masque du phare
-      '(', '-clone', '0', '-alpha', 'off',
-        '-colorspace', 'Gray', '-sigmoidal-contrast', '4x50%',   // tonalités d'un tirage
-        '-attenuate', '0.5', '+noise', 'Gaussian',                // grain argentique
-        '-blur', '0x0.5',                                          // douceur d'optique
-        '+level-colors', '#21170e,#f4e6c8',                        // virage sépia
-      ')',
-      '-delete', '0', '-swap', '0,1', '-compose', 'CopyOpacity', '-composite',
-      '-quality', '84', out]);
+    // Crayon gris : les valeurs du dessin deviennent des hachures (traits de mine irréguliers en diagonale,
+    // plus serrés dans les sombres), des contre-hachures dans les ombres profondes, et un léger estompage.
+    const tmp = (n) => path.join(DIR, f.replace('.svg', `.${n}.png`));
+    const trame = (n, angle, seed) => execFileSync('convert', ['-size', `${W}x${H}`, '-seed', String(seed), 'xc:gray50', '-attenuate', '1.5', '+noise', 'Gaussian',
+      '-colorspace', 'Gray', '-motion-blur', `0x11+${angle}`, '-auto-level', '-level', '22%,78%', tmp(n)]);
+    trame('s1', 58, 3); trame('s2', -32, 7);
+    execFileSync('convert', [raw, '-alpha', 'extract', tmp('mask')]);
+    execFileSync('convert', [raw, '-background', 'white', '-alpha', 'remove', '-colorspace', 'Gray', '-sigmoidal-contrast', '3x50%', tmp('gray')]);
+    execFileSync('convert', [tmp('gray'), '-negate', tmp('dark')]);
+    // hachures : encre = (sombre − trame) × 3
+    execFileSync('convert', [tmp('dark'), '-evaluate', 'subtract', '12%', '(', tmp('s1'), '-evaluate', 'multiply', '0.8', ')', '-compose', 'Minus_Src', '-composite', '-evaluate', 'multiply', '2.3', tmp('h1')]);
+    execFileSync('convert', [tmp('dark'), '-evaluate', 'subtract', '46%', '(', tmp('s2'), '-evaluate', 'multiply', '0.7', ')', '-compose', 'Minus_Src', '-composite', '-evaluate', 'multiply', '2.4', tmp('h2')]);
+    execFileSync('convert', [tmp('h1'), tmp('h2'), '-compose', 'Lighten', '-composite', '-blur', '0x0.35', '-negate', tmp('hach')]);
+    // estompage : le dessin d'origine, très éclairci, sous les hachures
+    execFileSync('convert', [tmp('gray'), '-evaluate', 'multiply', '0.68', '-evaluate', 'add', '32%', tmp('estompe')]);
+    execFileSync('convert', [tmp('estompe'), tmp('hach'), '-compose', 'Multiply', '-composite',
+      '-attenuate', '0.18', '+noise', 'Gaussian', '+level-colors', '#262626,#f6f3ec',
+      tmp('mask'), '-alpha', 'off', '-compose', 'CopyOpacity', '-composite', '-quality', '86', out]);
+    ['s1', 's2', 'mask', 'gray', 'dark', 'h1', 'h2', 'hach', 'estompe'].forEach((n) => fs.unlinkSync(tmp(n)));
     fs.unlinkSync(raw);
     console.log('tirage :', path.basename(out), `${W}×${H}`);
   }
