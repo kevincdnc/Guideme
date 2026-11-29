@@ -4141,3 +4141,18 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .guide-main .section[data-chap]::before { margin-bottom: 10px !important; }
 /* Info-bulle : photo à mi-chemin entre le format précédent et le carré */
 @media (hover: hover) { .map[data-pop="t-tall"] .gm-marker.is-available:is(:hover, .is-pop) .gm-pop-img { aspect-ratio: 1.17 / 1 !important; } }
+/* Info-bulle : compteurs plus aérés ; punaise discrète devant la commune */
+@media (hover: hover) {
+  .map .gm-marker.is-available:is(:hover, .is-pop) .gm-pop-facts { gap: 8px !important; margin: 14px 0 4px !important; }
+  .map .gm-marker.is-available:is(:hover, .is-pop) .gm-pop-facts > span { padding: 11px 13px !important; }
+}
+.gm-pop-commune .gm-pop-pin { display: inline-block; vertical-align: -1px; margin-right: 4px; opacity: .7; }
+/* Repère survolé : léger agrandissement pour un meilleur focus (les autres sont estompés) */
+@media (hover: hover) {
+  .map .gm-marker.is-available .gm-tile, .map .gm-marker.is-available .gm-ink { transition: transform .15s ease, scale .18s cubic-bezier(.3,1.5,.5,1) !important; }
+  .map .gm-marker.is-available:is(:hover, .is-pop) .gm-tile, .map .gm-marker.is-available:is(:hover, .is-pop) .gm-ink { scale: 1.18; }
+  .map .gm-marker.is-available:is(:hover, .is-pop) .gm-tile-shape { filter: drop-shadow(0 4px 8px rgba(17,17,17,.35)); }
+}
+/* « Voir la fiche » : flèche seulement au survol du bouton */
+.gm-pop-open svg { width: 0 !important; opacity: 0; margin-left: -6px; transition: width .18s ease, opacity .18s ease, margin .18s ease; }
+.gm-pop-open:hover svg, .gm-pop-open:focus-visible svg { width: 14px !important; opacity: 1; margin-left: 0; }
