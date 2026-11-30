@@ -4389,17 +4389,18 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .terr-flag--raw { border-radius: 0 !important; box-shadow: none !important; outline: 0 !important; }
 :is(.terr-badge-flag, .idc-flag, .idc-bigflag, .allspots-flag, .pop-flag, .terr-tile-flag):has(> .terr-flag--raw) { box-shadow: none !important; outline: 0 !important; border: 0 !important; background: none !important; }
 
-/* Popover carte : info-bulle d'une distinction (logo en couleur + date + signification) */
-.gm-pop-badges .gm-tip.gm-tip--prot { flex-direction: row; align-items: flex-start; gap: 10px; width: 250px; padding: 10px 12px 11px 10px; white-space: normal; text-align: left; }
+/* Popover carte : info-bulle d'une distinction (logo blanc sur gris, nom, date en jaune).
+   Toujours au même endroit : calée sur la ligne du titre, alignée à gauche (padding de la carte) */
+.map .gm-marker .gm-pop-head { position: relative; }
+.map .gm-marker .gm-pop-badges, .map .gm-marker .gm-pop-badges .gm-pop-badge.gm-has-pop { position: static !important; }
+.gm-pop-badges .gm-tip.gm-tip--prot { left: 0 !important; right: auto !important; bottom: calc(100% + 10px) !important; transform: none !important;
+  flex-direction: row; align-items: center; gap: 10px; width: max-content; max-width: 100%; padding: 8px 12px 8px 8px; white-space: nowrap; text-align: left; }
 .gm-has-pop:hover > .gm-tip--prot { display: flex; }
-.gm-tip--prot .gm-tip-logo { flex: none; width: 38px; height: 38px; border-radius: 9px; background: #fff; display: grid; place-items: center; }
-.map .gm-marker.is-available:hover .gm-pop-badges .gm-pop-badge .gm-tip--prot .gm-tip-logo svg, .map[data-badges] .gm-marker.is-available:hover .gm-pop-badges .gm-pop-badge .gm-tip--prot .gm-tip-logo svg { width: 28px !important; height: 28px !important; color: var(--prot) !important; opacity: 1 !important; }
-.gm-tip--prot .gm-tip-body { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.gm-tip--prot .gm-tip-logo { flex: none; width: 34px; height: 34px; border-radius: 8px; background: #4a4a4a; display: grid; place-items: center; }
+.map .gm-marker.is-available:hover .gm-pop-badges .gm-pop-badge .gm-tip--prot .gm-tip-logo svg, .map[data-badges] .gm-marker.is-available:hover .gm-pop-badges .gm-pop-badge .gm-tip--prot .gm-tip-logo svg { width: 24px !important; height: 24px !important; color: #fff !important; opacity: 1 !important; }
+.gm-tip--prot .gm-tip-body { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
 .gm-tip--prot b { color: #fff !important; font-size: 13px; line-height: 1.2; }
-.gm-tip--prot em { font-style: normal; font-size: 12px; font-weight: 700; color: #FFB900; }
-.gm-tip--prot em span { color: rgba(255,255,255,.55); font-weight: 500; white-space: nowrap; }
-.gm-tip--prot small { color: rgba(255,255,255,.62) !important; font-size: 11.5px; line-height: 1.35; font-weight: 400; }
-.gm-tip--prot small.gm-tip-what { color: rgba(255,255,255,.85) !important; font-weight: 600; }
+.gm-tip--prot em { font-style: normal; font-size: 11px; font-weight: 700; color: #FFB900; line-height: 1.2; }
 
 /* Menu « + » : filtre par territoire (drapeaux des grands pays, puis de leurs pays) */
 .tag-menu { max-height: calc(100vh - 120px); overflow-y: auto; overscroll-behavior: contain; }
