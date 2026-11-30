@@ -348,6 +348,11 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       const hasEmb = EMBLEMES.includes(id);
       if (hasEmb) m.setFilter('territoire-embleme', filter);
       m.setPaintProperty('territoire-embleme', 'icon-opacity', hasEmb ? EMBLEME_OPACITY[id] : 0);
+      // même territoire (retour après un survol de la popup) : on ne coupe pas le survol d'un pays en cours
+      const same = m.__terrSel?.id === id;
+      m.__terrSel = { id, fill: g?.opacity || 0.28, emb: hasEmb ? EMBLEME_OPACITY[id] : 0 };
+      if (!same) this.hoverPays(null);
+      else if (m.__paysHover) this.hoverPays(...m.__paysHover);
       const polys = f.geometry.type === 'MultiPolygon' ? f.geometry.coordinates : [f.geometry.coordinates];
       const b = new maplibregl.LngLatBounds();
       polys.forEach((poly) => poly[0].forEach((c) => b.extend(c)));
@@ -362,6 +367,32 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       }
       if (m.getLayer('territoire-voile')) m.setPaintProperty('territoire-voile', 'fill-opacity', 0.5);
       if (pad) m.fitBounds(b, { padding: pad, maxZoom: 11, duration: 900, essential: true });
+    },
+    // Survol d'un pays dans la popup de progression : le grand pays reste sélectionné, le pays survolé
+    // ressort (sa couleur, liseré blanc), les autres pays du grand pays sont tracés en pointillés, sans emblème.
+    // id null : retour à l'affichage du territoire sélectionné.
+    hoverPays(id, color, siblings = []) {
+      const m = map.current;
+      if (!m || !m.getLayer('pays-survol-fill')) return;
+      if (id && !TERRITOIRES) { loadZones().then(() => this.hoverPays(id, color, siblings)).catch(() => {}); return; }
+      const on = !!id && TERRITOIRES.features.some((x) => x.properties.id === id);
+      m.__paysHover = on ? [id, color, siblings] : null;
+      if (on) {
+        const f = ['==', ['get', 'id'], id];
+        ['pays-survol-fill', 'pays-survol-halo', 'pays-survol-line'].forEach((l) => m.setFilter(l, f));
+        m.setFilter('pays-limites', ['in', ['get', 'id'], ['literal', siblings]]);
+        m.setPaintProperty('pays-survol-fill', 'fill-color', color || '#fff');
+      }
+      m.setPaintProperty('pays-survol-fill', 'fill-opacity', on ? 0.62 : 0);
+      m.setPaintProperty('pays-survol-halo', 'line-opacity', on ? 0.55 : 0);
+      m.setPaintProperty('pays-survol-line', 'line-opacity', on ? 1 : 0);
+      m.setPaintProperty('pays-limites', 'line-opacity', on ? 0.6 : 0);
+      // le territoire sélectionné s'efface un peu, l'emblème disparaît pendant le survol
+      const sel = m.__terrSel;
+      if (sel) {
+        m.setPaintProperty('territoire-fill', 'fill-opacity', on ? Math.min(sel.fill, 0.18) : sel.fill);
+        m.setPaintProperty('territoire-embleme', 'icon-opacity', on ? 0 : sel.emb);
+      }
     },
     // Survol d'un type de spot (popup de progression) : voile sombre, seuls les repères de ce type restent visibles
     focusType(tagId) {
@@ -389,6 +420,8 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       m.setPaintProperty('territoire-fill', 'fill-opacity', 0);
       m.setPaintProperty('territoire-line', 'line-opacity', 0);
       m.setPaintProperty('territoire-embleme', 'icon-opacity', 0);
+      m.__terrSel = null;
+      this.hoverPays(null);
       if (m.getLayer('territoire-voile')) m.setPaintProperty('territoire-voile', 'fill-opacity', 0);
       if (m.getLayer('water_outline')) m.setPaintProperty('water_outline', 'line-opacity', m.getContainer().classList.contains('m-bd') ? 0 : 1); // thème BD : pas de liseré d'eau
     },
@@ -592,6 +625,19 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       m.addLayer({ id: 'territoire-line', type: 'line', source: 'territoires', filter: ['==', ['get', 'id'], ''],
         layout: { 'line-join': 'round' },
         paint: { 'line-color': '#0173BC', 'line-width': ['interpolate', ['linear'], ['zoom'], 7, 2, 11, 3], 'line-opacity': 0, 'line-opacity-transition': { duration: 450 } } });
+      // Survol d'un pays dans la popup (grand pays toujours sélectionné) : limites des pays voisins en filigrane,
+      // pays survolé teinté de sa couleur avec un liseré blanc lumineux
+      m.addLayer({ id: 'pays-limites', type: 'line', source: 'territoires', filter: ['==', ['get', 'id'], ''],
+        layout: { 'line-join': 'round' },
+        paint: { 'line-color': '#fff', 'line-width': 1.2, 'line-dasharray': [2, 2], 'line-opacity': 0, 'line-opacity-transition': { duration: 300 } } });
+      m.addLayer({ id: 'pays-survol-fill', type: 'fill', source: 'territoires', filter: ['==', ['get', 'id'], ''],
+        paint: { 'fill-color': '#fff', 'fill-opacity': 0, 'fill-opacity-transition': { duration: 250 } } });
+      m.addLayer({ id: 'pays-survol-halo', type: 'line', source: 'territoires', filter: ['==', ['get', 'id'], ''],
+        layout: { 'line-join': 'round' },
+        paint: { 'line-color': '#fff', 'line-width': ['interpolate', ['linear'], ['zoom'], 7, 7, 11, 10], 'line-blur': 6, 'line-opacity': 0, 'line-opacity-transition': { duration: 250 } } });
+      m.addLayer({ id: 'pays-survol-line', type: 'line', source: 'territoires', filter: ['==', ['get', 'id'], ''],
+        layout: { 'line-join': 'round' },
+        paint: { 'line-color': '#fff', 'line-width': ['interpolate', ['linear'], ['zoom'], 7, 2.2, 11, 3.2], 'line-opacity': 0, 'line-opacity-transition': { duration: 250 } } });
       // Emblème du grand pays (lion du Léon, bélier de Cornouaille) en filigrane au milieu de sa zone
       m.addSource('territoire-emblemes', { type: 'geojson', data: EMPTY });
       if (m.getLayer('water_outline')) m.setPaintProperty('water_outline', 'line-opacity-transition', { duration: 450 });

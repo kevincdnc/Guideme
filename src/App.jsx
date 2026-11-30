@@ -167,7 +167,7 @@ function ProgressOutline({ pct }) {
 }
 
 // Progression : part des lieux du Finistère déjà visités. Apparaît au premier lieu coché.
-function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, onFocusType }) {
+function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, onFocusType, onHoverPays }) {
   const [open, setOpen] = useState(false);
   const hoverProgress = useHoverOpen(setOpen);
   const [terr, setTerr] = useState(null);
@@ -259,7 +259,7 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
                   <div className="terr-sub" key={big.id}>
                     <p className="terr-sub-title">Les pays {big.id === 'leon' ? 'du' : 'de'} {big.label}</p>
                     <ul className="terr-grid" aria-label={`Pays traditionnels : ${big.label}`} onMouseEnter={() => { window.dispatchEvent(new Event('gm:closepops')); window.dispatchEvent(new CustomEvent('gm:terrhover', { detail: true })); }} onMouseLeave={() => window.dispatchEvent(new CustomEvent('gm:terrhover', { detail: false }))}>
-                      {big.pays.filter((p) => stat(p).total > 0 || p.showEmpty).map((p) => <li key={p.id}>{tile(p, 44)}</li>)}
+                      {big.pays.filter((p) => stat(p).total > 0 || p.showEmpty).map((p, _, list) => <li key={p.id} onMouseEnter={() => onHoverPays?.(p, list.map((x) => x.id))} onMouseLeave={() => onHoverPays?.(null)}>{tile(p, 44)}</li>)}
                     </ul>
                   </div>
                 )}
@@ -880,7 +880,7 @@ export default function App() {
 
       {desktop && (
         <aside className="sidebar">
-          <header className="brand-bar"><Brand /><ProgressFlag visited={visited} onPick={select} onAccount={() => setAccount(true)} onTerritory={showTerritory} onOpenChange={() => mapRef.current?.goHome()} onFocusType={(id) => mapRef.current?.focusType(id)} /><ProfileMenu onOpen={open} onAccount={() => setAccount(true)} /></header>
+          <header className="brand-bar"><Brand /><ProgressFlag visited={visited} onPick={select} onAccount={() => setAccount(true)} onTerritory={showTerritory} onOpenChange={() => mapRef.current?.goHome()} onFocusType={(id) => mapRef.current?.focusType(id)} onHoverPays={(r, ids) => mapRef.current?.hoverPays(r?.id, r?.color, ids)} /><ProfileMenu onOpen={open} onAccount={() => setAccount(true)} /></header>
           <div className="sidebar-intro">
             <h1>Connais-tu vraiment le Finistère ?</h1>
           </div>
