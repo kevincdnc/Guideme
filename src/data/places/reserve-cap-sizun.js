@@ -1,6 +1,7 @@
 // Fiche : Réserve du Cap Sizun (Goulien)
 // Sources lues le 30 novembre 2026 : site de la réserve (Bretagne Vivante), office de tourisme du Cap Sizun,
-// OFB (Mission Nature), Bretagne Vivante (bilan oiseaux marins nicheurs 2023, annuaire des réserves 2003).
+// OFB (Mission Nature), Bretagne Vivante (bilan oiseaux marins nicheurs 2023, annuaire des réserves 2003),
+// document d'objectifs Natura 2000, et Wikipédia (Réserve du cap Sizun) comme base de départ.
 import { C } from './media.js';
 
 export default {
@@ -51,7 +52,7 @@ export default {
       title: 'Sauvée des fusils',
       paragraphs: [
         "Vers 1930, les rapports des ornithologues parlent de milliers de pingouins et de guillemots sur ces falaises. Au milieu des années 1950, la chasse de loisir fait chuter leurs effectifs, et un projet de route côtière menace le site.",
-        "En 1957, les naturalistes de la jeune SEPNB, rassemblés autour de Michel-Hervé Julien, proposent d'en faire une réserve. Les premières opérations commencent en 1958, et la « réserve naturelle » du Cap Sizun est inaugurée le 14 juin 1959. Selon le document d'objectifs Natura 2000 du Cap Sizun, c'est l'une des premières réserves naturelles de France.",
+        "En juin 1954, Michel-Hervé Julien et Albert Lucas redécouvrent ces colonies d'oiseaux de mer et gardent d'abord le secret. Le 3 juillet 1957, ils assistent à un massacre de poussins et d'oiseaux adultes au nid sur les falaises de Goulien : c'est le déclic. La même année, les naturalistes de la jeune SEPNB, rassemblés autour d'eux, proposent d'en faire une réserve. Les premières opérations commencent en 1958, et la « réserve naturelle » du Cap Sizun est inaugurée le 14 juin 1959, en présence de Roger Heim, directeur du Muséum national d'histoire naturelle. Selon le document d'objectifs Natura 2000 du Cap Sizun, c'est l'une des premières réserves naturelles de France.",
         "À partir de 1972, le Département du Finistère achète les terrains au titre des espaces naturels sensibles, plus de 35 hectares jusqu'en 1979, et en confie la gestion à l'association. Celle-ci achète à son tour environ quatre hectares en 2003 et 2004, pour sauver une colline de lande avec une station d'orchidées.",
       ],
     },
@@ -62,7 +63,7 @@ export default {
       paragraphs: [
         "Huit espèces d'oiseaux de mer nichent sur la réserve. Les oiseaux du grand large, guillemot de Troïl, fulmar boréal, océanite tempête, côtoient ceux du bord de côte : cormoran huppé, grand cormoran, goélands argenté, brun et marin.",
         "Le guillemot de Troïl est devenu très rare ici : Goulien abritait encore quatre couples en 2023, l'une des deux dernières colonies du Finistère. Le fulmar boréal est mieux installé : de 2019 à 2023, entre 16 et 33 couples ont occupé les corniches de Goulien selon les années.",
-        "Pendant 25 ans, la réserve a été un lieu d'études sur la mouette tridactyle : Jean-Yves Monnat, enseignant-chercheur à l'université de Brest, y a bagué et suivi une à une les mouettes nichant dans ces falaises.",
+        "Pendant 25 ans, la réserve a été un lieu d'études sur la mouette tridactyle : Jean-Yves Monnat, enseignant-chercheur à l'université de Brest, y a bagué et suivi une à une les mouettes nichant dans ces falaises. Elles étaient encore 29 couples en 2011 ; il n'en restait qu'un en 2013, et aucun depuis. Les colonies du Cap Sizun survivent à la pointe du Van et à la pointe du Raz.",
       ],
     },
     {
@@ -83,13 +84,15 @@ export default {
         { title: 'Un fourgon pour accueil', text: "Pendant des années, les visiteurs étaient accueillis dans un vieux fourgon garé à l'entrée. Il n'a été remplacé qu'en 2001 par un petit stand d'accueil, plus discret." },
         { title: 'Les boulettes du Prestige', text: "Au printemps 2003, des boulettes de fioul échappées des cuves du pétrolier Prestige ont souillé les criques de la réserve, comme Porz Hir et Porz ar Wreg. Les oiseaux de mer, eux, ont réussi leur saison." },
         { title: 'Le dernier couple de corbeaux', text: "En 2003, le dernier couple de grands corbeaux du secteur a disparu en plein élevage de ses petits. L'espèce, autrefois bien installée dans le Cap Sizun, y est devenue rarissime." },
+        { title: 'De 350 à 42 000 visiteurs', text: "350 visiteurs en 1959, 11 000 en 1966, 28 000 en 1969, puis 42 000 par an dans les années 1980. Depuis, la fréquentation a baissé, à 11 300 visiteurs en 2008, à mesure que les pingouins, vedettes du site, se raréfiaient." },
+        { title: '90 % de mer', text: "Avec sa partie marine, qui s'avance jusqu'à un mille nautique au large, la réserve couvre plus de 560 hectares, dont 90 % en mer. La partie terrestre, elle, compte une cinquantaine d'hectares." },
         { title: '40 ans de moutons', text: "En juin 2026, la réserve a fêté les 40 ans du pâturage par les moutons avec une grande « Fête de la lande et du mouton »." },
       ],
     },
   ],
   timeline: [
     { year: 'v. 1930', text: 'Des milliers de pingouins et de guillemots recensés sur les falaises.' },
-    { year: '1957', text: 'Projet de réserve des naturalistes de la SEPNB, autour de Michel-Hervé Julien.' },
+    { year: '1957', text: 'Le 3 juillet, Michel-Hervé Julien et Albert Lucas assistent à un massacre d\'oiseaux au nid : le projet de réserve est lancé.' },
     { year: '1959', text: 'Inauguration de la réserve, le 14 juin.' },
     { year: '1972', text: 'Premiers achats de terrains par le Département du Finistère.' },
     { year: '1986', text: 'Arrivée des moutons pour entretenir la lande.' },
@@ -136,6 +139,7 @@ export default {
     { icon: 'warn', title: 'Bon à savoir', text: 'Les oiseaux de mer nichent au printemps : c\'est la meilleure saison. Restez sur le sentier, les falaises sont hautes.' },
   ],
   sources: [
+    { label: 'Wikipédia : Réserve du cap Sizun', url: 'https://fr.wikipedia.org/wiki/R%C3%A9serve_du_cap_Sizun' },
     { label: 'Réserve du Cap Sizun (Bretagne Vivante) : présentation', url: 'https://www.reserve-cap-sizun.org/' },
     { label: 'Réserve du Cap Sizun : les grandes étapes', url: 'https://www.reserve-cap-sizun.org/les-grandes-etapes.php' },
     { label: 'Réserve du Cap Sizun : infos pratiques', url: 'https://www.reserve-cap-sizun.org/infos-pratiques.php' },

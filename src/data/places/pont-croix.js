@@ -1,6 +1,7 @@
 // Fiche : Pont-Croix
 // Sources lues le 30 novembre 2026 : notices Mérimée (église, Marquisat), diocèse de Quimper (notice de
-// l'église), Tourisme Bretagne, office de tourisme du Cap Sizun, The Connexion (Best Tourism Village).
+// l'église), Tourisme Bretagne, office de tourisme du Cap Sizun, The Connexion (Best Tourism Village),
+// et Wikipédia (Pont-Croix, Église Notre-Dame-de-Roscudon) comme base de départ.
 import { C } from './media.js';
 
 export default {
@@ -33,7 +34,7 @@ export default {
   },
   records: [
     { medal: 'or', scope: 'France', title: 'Le premier village de France élu « Best Tourism Village »', text: 'Par ONU Tourisme, en octobre 2025, parmi 52 villages du monde.', more: "En 2025, ONU Tourisme a distingué 52 villages dans le monde pour leur tourisme durable, la qualité de vie de leurs habitants et leur patrimoine. Pont-Croix, 1 635 habitants, est le premier village de France à recevoir ce titre, créé en 2021. La distinction salue aussi le travail mené dans le cadre de la démarche Petites Cités de Caractère." },
-    { medal: 'argent', scope: 'Bretagne', title: 'La flèche qui a servi de modèle à la cathédrale de Quimper', text: 'Pour achever les flèches de Saint-Corentin, au XIXe siècle.', more: "La flèche de Notre-Dame-de-Roscudon, avec sa double galerie et ses clochetons d'angle, a servi de modèle à l'architecte J. Bigot pour terminer, au XIXe siècle, les flèches restées inachevées de la cathédrale Saint-Corentin de Quimper." },
+    { medal: 'argent', scope: 'Bretagne', title: 'La flèche qui a servi de modèle à la cathédrale de Quimper', text: 'Pour achever les flèches de Saint-Corentin, au XIXe siècle.', more: "La flèche de Notre-Dame-de-Roscudon, avec sa double galerie et ses clochetons d'angle, a servi de modèle à l'architecte diocésain Joseph Bigot pour terminer, au XIXe siècle, les flèches restées inachevées de la cathédrale Saint-Corentin de Quimper." },
   ],
   sections: [
     {
@@ -51,7 +52,7 @@ export default {
       title: 'Notre-Dame-de-Roscudon, une église qui a fait école',
       paragraphs: [
         "Fondée au XIIIe siècle par les seigneurs de Pont-Croix, l'église a gardé de cette époque sa longue nef et le début du chœur ; le reste a été remanié aux XVe et XVIe siècles. Son maître d'œuvre connaissait bien les cathédrales anglaises : colonnes cantonnées de fines colonnettes, moulures en sifflet… Ce style, peut-être né à la chapelle de Languidou, s'est diffusé dans le pays bigouden et le Cap Sizun sous le nom d'« école de Pont-Croix ».",
-        "Vers 1450, Jean de Rosmadec et sa femme Jeanne Thomelin font élever le clocher sur la croisée du transept. Sa flèche, avec sa double galerie et ses clochetons, servira de modèle à l'architecte J. Bigot pour achever au XIXe siècle les flèches de la cathédrale de Quimper. Au sud, le grand porche du tournant des XIVe et XVe siècles, démonté et remonté en 1691, est orné d'une grande rose et de quatre-feuilles.",
+        "Vers 1450, Jean de Rosmadec et sa femme Jeanne Thomelin font élever le clocher sur la croisée du transept. Sa flèche, avec sa double galerie et ses clochetons, servira de modèle à l'architecte diocésain Joseph Bigot pour achever au XIXe siècle les flèches de la cathédrale de Quimper. Abattue par la tempête de 1987, elle a été restaurée dans les années qui ont suivi. Au sud, le grand porche du tournant des XIVe et XVe siècles, démonté et remonté en 1691, est orné d'une grande rose et de quatre-feuilles.",
         "À l'intérieur, cherche la Cène en bois doré, un haut-relief inspiré d'une gravure de Hendrick Goltzius datée de 1585, la chaire sculptée par Jacques Calvarin en 1724, et les vitraux contemporains de Jean-Jacques Gruber, posés en 1977 et 1978. L'église est classée monument historique depuis 1862.",
       ],
     },
@@ -80,6 +81,7 @@ export default {
       title: 'Anecdotes insolites',
       anecdotes: [
         { title: 'Le séminaire sauvé par Stéphane Bern', text: "Le petit séminaire, installé au XIXe siècle dans l'ancien couvent des Ursulines, a été racheté par la commune en 2015. Soutenue par la Mission Patrimoine, sa rénovation, 1,7 million d'euros, s'est achevée en 2024 et a été inaugurée par Stéphane Bern. On y trouve désormais des logements, un cabinet médical et un centre musical et culturel." },
+        { title: 'Une « collégiale » qui n\'en est pas une', text: "Tout le monde l'appelle la collégiale. Pourtant, Notre-Dame-de-Roscudon n'a jamais abrité de chapitre de chanoines ni porté ce titre avant la Révolution : le nom apparaît sous la plume d'érudits locaux au XIXe siècle. C'était à l'origine une simple trève, une dépendance de la paroisse de Beuzec-Cap-Sizun." },
         { title: 'Une date cachée derrière la chaire', text: "Derrière la chaire, une inscription en minuscules gothiques porte « …ANNO MCCII », l'an 1202 : un indice de l'ancienneté de l'église, que les historiens datent du XIIIe siècle." },
         { title: 'Le donateur dans le vitrail', text: "Vers 1290, Sinquin de Pont-Croix fit agrandir l'église. Une enquête de 1403 rapporte que son portrait, offrant l'édifice à la Vierge, figurait dans la grande verrière du chœur." },
         { title: 'Un port pour la haute mer', text: "Aux grandes marées, les bateaux remontaient le Goyen jusqu'à Pont-Croix. Du XIVe au XIXe siècle, ce port à l'abri des tempêtes faisait vivre le commerce de la cité." },
@@ -91,6 +93,7 @@ export default {
     { year: 'v. 1450', text: 'Jean de Rosmadec fait élever le clocher et sa flèche.' },
     { year: '1652', text: 'Installation des Ursulines, dont le couvent deviendra le petit séminaire.' },
     { year: '1862', text: 'L\'église est classée monument historique.' },
+    { year: '1987', text: 'La tempête abat la flèche de l\'église, restaurée ensuite.' },
     { year: '1993', text: 'Le Marquisat est inscrit monument historique.' },
     { year: '2024', text: 'Fin de la rénovation du petit séminaire, inaugurée par Stéphane Bern.' },
     { year: '2025', text: 'Premier village de France élu « Best Tourism Village » par ONU Tourisme.' },
@@ -142,6 +145,8 @@ export default {
     { icon: 'hike', title: 'À voir', text: 'Notre-Dame-de-Roscudon, le Marquisat (musée du patrimoine), les rues Chères, le pont et le moulin à marée, les balades au bord du Goyen.' },
   ],
   sources: [
+    { label: 'Wikipédia : Pont-Croix', url: 'https://fr.wikipedia.org/wiki/Pont-Croix' },
+    { label: 'Wikipédia : Église Notre-Dame-de-Roscudon', url: 'https://fr.wikipedia.org/wiki/%C3%89glise_Notre-Dame-de-Roscudon' },
     { label: 'POP (Mérimée) : église Notre-Dame de Roscudon', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00090294' },
     { label: 'POP (Mérimée) : maison dite le Marquisat', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00125342' },
     { label: 'Diocèse de Quimper et Léon : notice de l\'église Notre-Dame de Roscudon', url: 'https://www.diocese-quimper.fr/wp-content/uploads/2021/01/PONTCROI.pdf' },
