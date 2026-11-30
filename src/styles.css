@@ -4250,3 +4250,12 @@ details.sources[open] > summary { margin-bottom: 8px; }
   .map .gm-marker.is-available.is-pop .gm-pop-badges .gm-pop-badge > svg { width: 17px !important; height: 17px !important; opacity: 1 !important; }
   .map .gm-marker.is-available.is-pop .gm-pop-name { min-width: 0; }
 }
+
+/* Fiches : accent jaune (numéros de chapitre, bouton Écouter, numéros d'anecdotes) ; « Le saviez-vous ? » reste bleu */
+.guide-main .section[data-chap]::before { color: #b07800 !important; }
+.listen-btn { background: #fff0c4 !important; color: #6e4b00 !important; }
+.listen-btn:hover { background: #ffe492 !important; }
+.anec-num { color: #c68400 !important; }
+
+/* Menu « + » (ordinateur), liste défilée : même marge au-dessus des onglets qu'en dessous (- 4 px en dessous) */
+.tag-menu.is-scrolled .tag-menu-tabs { top: 12px !important; box-shadow: 0 0 0 6px #fff, 0 -6px 0 6px #fff, 0 2px 0 6px #fff, 0 16px 12px -8px rgba(17,17,17,.12) !important; }
