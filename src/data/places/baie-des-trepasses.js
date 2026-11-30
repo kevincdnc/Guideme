@@ -57,6 +57,15 @@ export default {
       ],
     },
     {
+      id: 'epaves',
+      nav: 'Les épaves',
+      title: 'Pilleurs d\'épaves : la part de vérité',
+      paragraphs: [
+        "Les naufrageurs qui allumaient de faux feux relèvent surtout de la légende. Le pillage des épaves, lui, est bien réel. Les archives de l'Amirauté de Cornouaille montrent que les côtes du Cap Sizun, sur la route des navires marchands qui remontaient du sud de l'Europe vers les ports du nord, comptaient une densité exceptionnelle de naufrages : quatre navires sur cinq perdus ici faisaient route vers le nord.",
+        "Le 17 octobre 1719, c'est sur la plage de la baie des Trépassés que la Catherine est pillée. Pour l'historien audiernais Paul Cornec, ce pillage est l'un des plus emblématiques de ceux qui ont frappé le Cap Sizun. Lors de certains naufrages, à Plouhinec, à Plogoff ou à Sein, les archives signalent des centaines, voire des milliers de pilleurs : on allait « au bris » en famille, hommes, femmes et enfants.",
+      ],
+    },
+    {
       id: 'insolite',
       nav: 'Insolite',
       title: 'Anecdotes insolites',
@@ -91,6 +100,7 @@ export default {
     },
   ],
   timeline: [
+    { year: '1719', text: 'La Catherine pillée sur la plage, le 17 octobre.' },
     { year: '−290 Ma', text: 'Un fossé tectonique se creuse entre les futures pointes du Raz et du Van.' },
     { year: '1794', text: 'Jacques Cambry décrit la « baye des Trépassés » dans son Voyage dans le Finistère.' },
     { year: '1896', text: 'Anatole Le Braz évoque l\'« infinie solitude » de la baie des Âmes.' },
@@ -133,6 +143,7 @@ export default {
     { icon: 'warn', title: 'Baignade', text: 'Plage exposée à la houle d\'ouest et aux courants : renseignez-vous sur place avant de vous baigner.' },
   ],
   sources: [
+    { label: "Audierne Info, Paul Cornec : Les pilleurs d'épave du Cap-Sizun, mythe ou réalité ?", url: "https://audierne.info/les-pilleurs-depave-du-cap-sizun-mythe-ou-realite/" },
     { label: 'Communauté de communes Cap Sizun-Pointe du Raz : histoire du label Grand Site', url: 'https://www.cap-sizun.bzh/grand-site-de-france/' },
     { label: 'Wikipédia : Baie des Trépassés', url: 'https://fr.wikipedia.org/wiki/Baie_des_Tr%C3%A9pass%C3%A9s' },
     { label: "Cap Sizun Tourisme : le tour de la pointe du Van (PR 13)", url: "https://www.capsizuntourisme.fr/cap-sizun-pointe-du-raz/activites-nature/terre-de-randos/liste-des-boucles-prr/le-tour-de-la-pointe-du-van-pr-13-2144546" },

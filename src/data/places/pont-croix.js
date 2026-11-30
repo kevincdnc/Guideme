@@ -57,6 +57,15 @@ export default {
       ],
     },
     {
+      id: 'siege',
+      nav: 'Le siège',
+      title: 'Le siège du clocher, au temps de la Ligue',
+      paragraphs: [
+        "Pendant les guerres de la Ligue, à la fin du XVIe siècle, Guy Éder de La Fontenelle, surnommé le « brigand de la Cornouaille », ravage la région. Pont-Croix n'a pas de remparts : les habitants du Cap Sizun choisissent de se retrancher dans l'église Notre-Dame-de-Roscudon, où ils mettent leurs biens à l'abri. Le chanoine Moreau, témoin de l'époque, a raconté la suite.",
+        "La Fontenelle force les barricades et l'église le jour même. Les derniers défenseurs, parmi lesquels le capitaine de La Villerouault et le recteur Jean Le Cosquer, natif de Pont-Croix, se réfugient dans la tour : on n'y accède que par un escalier si étroit que les assaillants montent un à un, repoussés à coups de grosses pierres. Faute de canon, La Fontenelle fait brûler du genêt vert dans l'escalier pour les enfumer, sans succès. Il propose alors de parlementer et jure de laisser partir les assiégés vies et biens saufs. Une fois la tour ouverte, il ne tient pas parole : ses hommes pillent le trésor entassé dans l'église.",
+      ],
+    },
+    {
       id: 'ruelles',
       nav: 'Les ruelles',
       title: 'Des rues Chères au vieux port',
@@ -145,6 +154,7 @@ export default {
     { icon: 'hike', title: 'À voir', text: 'Notre-Dame-de-Roscudon, le Marquisat (musée du patrimoine), les rues Chères, le pont et le moulin à marée, les balades au bord du Goyen.' },
   ],
   sources: [
+    { label: "Infobretagne : Notre-Dame-de-Roscudon (récit du chanoine Moreau)", url: "https://www.infobretagne.com/pont-croix-eglise-notre-dame-roscudon.htm" },
     { label: 'Wikipédia : Pont-Croix', url: 'https://fr.wikipedia.org/wiki/Pont-Croix' },
     { label: 'Wikipédia : Église Notre-Dame-de-Roscudon', url: 'https://fr.wikipedia.org/wiki/%C3%89glise_Notre-Dame-de-Roscudon' },
     { label: 'POP (Mérimée) : église Notre-Dame de Roscudon', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00090294' },

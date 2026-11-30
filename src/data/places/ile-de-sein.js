@@ -12,7 +12,7 @@ export default {
   coords: [-4.85, 48.03333333],
   category: 'Île · Histoire',
   labels: ['Île sans voiture', 'Croix de la Libération'],
-  protections: [{ type: 'mh-classe', detail: "menhirs les Causeurs" }, { type: 'liberation', detail: '1946' }],
+  protections: [{ type: 'mh-classe', detail: 'menhirs les Causeurs · 1901' }, { type: 'liberation', detail: '1946' }],
   teaser:
     "Deux kilomètres de terre posés à 1,5 mètre au-dessus des vagues, sans une seule voiture. En juin 1940, ses hommes ont rejoint de Gaulle parmi les premiers, et sous la mer dorment des murs vieux de 7 000 ans. Monte à bord, on te raconte tout.",
   hero: {
@@ -165,6 +165,7 @@ export default {
     { icon: 'warn', title: 'Météo', text: 'Les traversées dépendent de la mer : vérifiez les horaires et les conditions avant de partir.' },
   ],
   sources: [
+    { label: 'Ministère de la Culture, POP : menhirs dits les Causeurs (PA00090011), classés le 1er avril 1901', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00090011' },
     { label: 'Figaro Nautisme : un mur géant vieux de 7 000 ans découvert au large de l\'île de Sein (déc. 2025)', url: 'https://figaronautisme.meteoconsult.fr/actus-nautisme-flash/2025-12-12/83923-un-mur-geant-vieux-de-7-000-ans-decouvert-au-large-de-l-ile-de-sein' },
     { label: 'Futura Sciences : la découverte sous-marine de l\'île de Sein et le Néolithique', url: 'https://www.futura-sciences.com/sciences/actualites/archeologie-large-bretagne-cette-decouverte-sous-marine-pourrait-bouleverser-ce-on-sait-societes-neolithique-k2m6-135227/' },
     { label: 'Wikipédia : Île de Sein', url: 'https://fr.wikipedia.org/wiki/%C3%8Ele_de_Sein' },

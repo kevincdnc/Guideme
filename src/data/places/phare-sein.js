@@ -16,9 +16,9 @@ export default {
     "Le premier phare de Sein a été soufflé par les Allemands en 1944 : ses blocs de granit jonchent encore la lande. Le grand phare actuel, reconstruit en 1950, fournit aussi l'électricité de l'île.",
   hero: heroOf('phare-sein'),
   lighthouse: {
-    built: '1950 à 1951 (premier phare : 1839)',
-    lit: 'février 1952',
-    height: '52,90 m',
+    built: 'novembre 1949 à février 1952 (premier phare : 1836-1839)',
+    lit: '16 février 1952',
+    height: '50,90 m (52,90 m au-dessus de la mer)',
     elevation: '49 m au-dessus de la mer',
     range: '29 milles, environ 54 km',
     light: '4 éclats blancs toutes les 25 secondes',
@@ -29,7 +29,7 @@ export default {
   },
   facts: [
     { value: '1952', label: 'allumage du phare actuel, en février' },
-    { value: '52,9 m', label: 'de hauteur de tour' },
+    { value: '50,9 m', label: 'de hauteur de tour' },
     { value: '54 km', label: 'de portée (29 milles)' },
     { value: '1944', label: 'destruction du premier phare' },
   ],
@@ -41,8 +41,10 @@ export default {
       nav: "L'essentiel",
       title: "L'essentiel",
       paragraphs: [
-        "Le grand phare de l'île de Sein a été construit en 1950 et 1951, sur le site d'un premier phare allumé le 15 mai 1839. Avec la pointe du Raz, ce premier feu donnait l'alignement de la chaussée de Sein, avant la construction d'Ar-Men.",
-        "L'usine électrique qui se trouve dans son enceinte alimente l'île en électricité. Le phare est inscrit monument historique depuis 2015.",
+        "Le grand phare de l'île de Sein a été reconstruit de novembre 1949 à février 1952, sur le site d'un premier phare allumé le 15 mai 1839. Avec la pointe du Raz, ce premier feu donnait l'alignement de la chaussée de Sein, avant la construction d'Ar-Men.",
+        "Ce premier phare est l'œuvre des ingénieurs Léonor Fresnel, de Kermel puis Mille, entre 1836 et 1839 : une tour cylindrique de granit rose, haute d'environ 45 mètres, posée sur un soubassement de pierre de taille où logeait le gardien. Il brûlait de l'huile de colza. Comme on craignait que l'île ne soit plus ravitaillée en hiver, une petite usine de gaz d'huile est construite à son pied en 1896.",
+        "Le phare d'aujourd'hui est une tour tronconique en béton lisse, posée sur un soubassement carré de pierre de taille et de béton, flanqué des logements des gardiens. Elle mesure 50,90 mètres, son feu est placé à 46,90 mètres de hauteur et culmine à 52,90 mètres au-dessus de la mer.",
+        "Dans le même enclos se trouve la centrale électrique qui fournit le courant à toute l'île : c'est elle qui a permis de garder le phare habité. Le 31 décembre 2015, l'État l'inscrit monument historique, avec la tour en totalité, les façades et toitures des bâtiments annexes et le sol du phare.",
       ],
     },
     {
@@ -50,9 +52,10 @@ export default {
       nav: '1944',
       title: 'Le phare soufflé',
       paragraphs: [
-        "Le premier phare était une tour cylindrique de 43 mètres. Électrifié en 1935, il portait aussi l'un des premiers radiophares des côtes françaises, en 1911, avec celui du Stiff à Ouessant.",
+        "Le premier phare portait aussi l'un des premiers radiophares des côtes françaises, en 1911, avec celui du Stiff à Ouessant. Entre 1932 et 1935, on lui ajoute une centrale électrique et deux pylônes de 42 mètres, qui tiennent les antennes du radiophare et du poste de radiotéléphonie. Le feu devient électrique le 15 décembre 1935.",
         "Le 4 août 1944, les troupes allemandes battent en retraite et entassent grenades, mines et dynamite dans une cave du phare. L'explosion fait s'effondrer la tour : des pierres sont projetées à des centaines de mètres, et l'on voit encore des blocs de granit aux alentours.",
-        "Un pylône métallique porte un feu provisoire dès juin 1945, puis un feu électrique en 1946. La nouvelle tour, en béton, est élevée en 1950, et sa lanterne tourne à nouveau en 1951.",
+        "Les Allemands avaient pris soin de démonter l'optique : elle sort intacte de l'explosion. Un pylône métallique porte un feu provisoire dès juin 1945, puis un feu électrique en 1946.",
+        "La nouvelle tour est confiée à l'entreprise brestoise Legall et Boyer, spécialiste du coffrage métallique, qui la bâtit sur les anciennes fondations. Elle est coulée selon un procédé nouveau, mis au point par l'ingénieur Ernest Scuiller : environ 1 800 m³ de béton pour moins de 40 tonnes d'armatures, une part d'acier très faible. Un escalier en vis de béton, à six révolutions, monte à la lanterne. Le feu est rallumé le 16 février 1952.",
       ],
     },
     {
@@ -70,7 +73,11 @@ export default {
         },
         {
           title: "Le premier tout en granite",
-          text: "Le phare de 1839, en granit rose, est le premier phare entièrement bâti en granite. Celui d'aujourd'hui, reconstruit sur ses fondations, a demandé environ 1 800 m³ de béton.",
+          text: "Le phare de 1839, en granit rose, est le premier phare entièrement bâti en granite. Peint en blanc, sa partie haute est passée au noir en 1876.",
+        },
+        {
+          title: "Un enclos grand comme un quartier",
+          text: "Autour de la tour, l'enclos du phare couvre 8 375 m² : de vastes logements de gardiens, des ateliers, des locaux techniques et la centrale électrique de l'île.",
         },
         {
           title: "L'eau et la lumière de l'île",
@@ -80,22 +87,25 @@ export default {
           title: "Un nouveau chapitre",
           text: "Le phare a été confié au Conservatoire du littoral en 2020. Le projet prévoit un lieu de visite, des gîtes patrimoniaux et des logements pour les ouvriers de passage. On peut y grimper de juin à septembre : 249 marches pour une vue imprenable sur le raz de Sein.",
         },
-        { title: "Allumé en février 1952", text: "Le phare actuel est bâti en 1950 sur les fondations du premier, édifié en 1839 et détruit pendant la Seconde Guerre mondiale. Son feu est allumé en février 1952. Il est inscrit monument historique depuis le 31 décembre 2015, avec les façades et toitures de ses bâtiments annexes." },
+        { title: "Quatre éclats toutes les 25 secondes", text: "Le feu blanc d'origine du phare actuel lance quatre éclats groupés toutes les 25 secondes, visibles à plus de 27 milles. Le phare est inscrit monument historique depuis le 31 décembre 2015, avec les façades et toitures de ses bâtiments annexes." },
       ],
     },
   ],
   timeline: [
     { year: '1839', text: 'Allumage du premier phare, le 15 mai.' },
+    { year: '1896', text: 'Une usine de gaz d\'huile au pied du phare.' },
     { year: '1911', text: 'L\'un des premiers radiophares de France.' },
+    { year: '1935', text: 'Le feu devient électrique, le 15 décembre.' },
     { year: '1944', text: 'Les Allemands font sauter le phare, le 4 août.' },
     { year: '1946', text: 'Une pierre du phare offerte au général de Gaulle.' },
-    { year: '1951', text: 'Mise en service du phare actuel.' },
+    { year: '1952', text: 'Le phare actuel est allumé, le 16 février.' },
   ],
   photos: photosOf('phare-sein'),
   practical: [
     { icon: 'route', title: 'Accès', text: "Vedettes au départ d'Audierne (Sainte-Évette), puis à pied depuis le bourg de Sein." },
   ],
   sources: [
+    { label: "DRAC Bretagne : protection des phares remarquables, phare de l'île de Sein (2016)", url: "https://www.culture.gouv.fr/content/download/132866/file/29_Phare_Ile-Sein.pdf" },
     { label: "Wikipédia : Grand phare de l'île de Sein", url: "https://fr.wikipedia.org/wiki/Grand_phare_de_l%27%C3%AEle_de_Sein" },
     { label: "DIRM Nord Atlantique-Manche Ouest : phare de Sein", url: "https://www.dirm.nord-atlantique-manche-ouest.developpement-durable.gouv.fr/phare-de-sein-a99.html" },
     { label: "Conservatoire du littoral : restauration du phare de l'île de Sein", url: "https://www.conservatoire-du-littoral.fr/218-restauration-du-phare-de-l-ile-de-sein.htm" },
