@@ -6,6 +6,7 @@ import logoSvg from '../assets/logo-guideme.svg?raw';
 import { readDrafts, writeDrafts, pick } from './drafts.js';
 import SpotsCompare from './SpotsCompare.jsx';
 import { enrichment } from './enrichment.js';
+import { sectionImages, imagePool } from '../lib/sectionImages.js';
 
 const BASE = import.meta.env.BASE_URL;
 const LOGO = logoSvg.replace(/<svg width="296" height="56"/, '<svg width="124" height="24"');
@@ -89,7 +90,7 @@ function Fiches() {
       <div className="st-editor">
         <header className="st-bar">
           <div>
-            <h1>{value.shortTitle}</h1>
+            <h1>{value.shortTitle}<ScoreBadge place={{ ...place, ...value }} /></h1>
             <p>{dirty(id) ? <span className="st-pill st-pill--draft">Brouillon enregistré dans ce navigateur</span> : <span className="st-pill">À jour avec le site</span>}</p>
           </div>
           <div className="st-actions">
@@ -146,6 +147,14 @@ function Fiches() {
 
           {value.sections?.map((s, si) => (
             <Group key={s.id} title={s.title} hint={s.anecdotes ? 'Anecdotes' : 'Partie du récit'} changed={!same(s, original.sections?.[si])}>
+              {s.paragraphs && si > 0 && (
+                <SectionPhoto place={{ ...place, ...value }} section={s}
+                  onChange={(img) => set('sections', value.sections.map((x, i) => {
+                    if (i !== si) return x;
+                    const { image, ...rest } = x; // eslint-disable-line no-unused-vars
+                    return img === undefined ? rest : { ...rest, image: img };
+                  }))} />
+              )}
               <Text label="Titre de la partie" value={s.title} onChange={(v) => set('sections', value.sections.map((x, i) => (i === si ? { ...x, title: v } : x)))} />
               {s.paragraphs && (
                 <div className="st-paras">
@@ -260,6 +269,43 @@ function Photos({ value, onChange }) {
         </div>
       )}
     </div>
+  );
+}
+
+/* ------------------------------------------------- Photo d'une partie du récit */
+function SectionPhoto({ place, section, onChange }) {
+  const cur = useMemo(() => sectionImages(place)[section.id], [place, section]);
+  const pool = imagePool(place);
+  const mode = section.image === false ? 'none' : section.image === undefined ? 'auto' : 'fixe';
+  return (
+    <div className="st-secph">
+      <div className="st-secph-cur">
+        {cur && mode !== 'none' ? <img src={cur.src} alt="" /> : <span>Pas de photo</span>}
+      </div>
+      <div className="st-secph-body">
+        <b>Photo de cette partie</b>
+        <small>{mode === 'auto' ? 'Choisie automatiquement d\'après les légendes' : mode === 'none' ? 'Aucune photo' : 'Choisie à la main'}</small>
+        <div className="st-secph-pool">
+          <button className={mode === 'auto' ? 'is-on' : ''} onClick={() => onChange(undefined)} title="Choix automatique">Auto</button>
+          <button className={mode === 'none' ? 'is-on' : ''} onClick={() => onChange(false)} title="Aucune photo">Aucune</button>
+          {pool.map((ph) => (
+            <button key={ph.src} className={`st-secph-th ${mode === 'fixe' && cur?.src === ph.src ? 'is-on' : ''}`} onClick={() => onChange(ph.src)} title={ph.caption}>
+              <img src={ph.src} alt="" loading="lazy" />
+            </button>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function ScoreBadge({ place }) {
+  const e = useMemo(() => enrichment(place), [place]);
+  if (e.indice == null) return <span className="st-score is-wait" title="La copie de référence de Wikipédia n'est pas encore récupérée">Score Wikipédia : en attente</span>;
+  return (
+    <span className="st-score" title={`${e.nouveaux} informations sur ${e.elements} absentes de Wikipédia · ${e.sourcesHorsWiki} sources hors Wikipédia sur ${e.sources}`}>
+      <b>{e.indice}</b>/100 <em>+{e.nouveaux} infos vs Wikipédia</em>
+    </span>
   );
 }
 

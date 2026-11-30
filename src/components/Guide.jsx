@@ -6,6 +6,7 @@ import SafeImg from './SafeImg.jsx';
 import Brand from './Brand.jsx';
 import Hermine from './Hermine.jsx';
 import { TerritoryFlag } from './Territory.jsx';
+import { sectionImages } from '../lib/sectionImages.js';
 import { protectionsOf, PROT_TYPES, Logo as ProtLogo, tipOf } from './Protections.jsx';
 import TypeIcon from './TypeIcon.jsx';
 import { ADDRESSES } from '../data/addresses.js';
@@ -348,27 +349,6 @@ function LighthouseSheet({ place }) {
       </div>
     </section>
   );
-}
-
-// Une image par partie du récit : section.image (index dans photos + archives) sinon la photo la plus proche du texte
-function sectionImages(place) {
-  const pool = [...(place.photos || []), ...(place.archives || [])];
-  const used = new Set();
-  const out = {};
-  const parts = place.sections.filter((x) => x.paragraphs);
-  parts.forEach((x) => { if (Number.isInteger(x.image) && pool[x.image]) { out[x.id] = pool[x.image]; used.add(x.image); } });
-  parts.forEach((x) => {
-    if (out[x.id] || x.image === false) return;
-    const w = words(x.title + ' ' + x.paragraphs.join(' '));
-    let best = -1, score = -1;
-    pool.forEach((img, i) => {
-      if (used.has(i)) return;
-      let n = 0; words(img.caption || '').forEach((t) => { if (w.has(t)) n += 1; });
-      if (n > score) { score = n; best = i; }
-    });
-    if (best >= 0) { out[x.id] = pool[best]; used.add(best); }
-  });
-  return out;
 }
 
 function SectionFigure({ img, onOpen }) {

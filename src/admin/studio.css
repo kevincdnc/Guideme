@@ -167,3 +167,24 @@ h1, h2, h3 { font-family: var(--font-title); margin: 0; letter-spacing: -0.02em;
 .st-table { width: 100%; border-collapse: collapse; margin: 14px 0 24px; background: #fff; border-radius: 12px; overflow: hidden; font-size: 13px; }
 .st-table th, .st-table td { padding: 8px 12px; border-bottom: 1px solid #ecebe5; text-align: left; }
 .st-table th { background: #f5f4ef; font-size: 12px; }
+
+/* ===== Photo d'une partie du récit ===== */
+.st-secph { display: flex; gap: 14px; align-items: flex-start; margin: 0 0 14px; padding: 12px; border-radius: 12px; background: #f5f4ef; }
+.st-secph-cur { flex: 0 0 132px; aspect-ratio: 4 / 3; border-radius: 9px; overflow: hidden; background: #e7e5df; display: grid; place-items: center; color: #8a8780; font-size: 12px; }
+.st-secph-cur img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.st-secph-body { min-width: 0; flex: 1; }
+.st-secph-body b { display: block; font-size: 13px; }
+.st-secph-body small { display: block; margin: 2px 0 8px; color: #737373; font-size: 12px; }
+.st-secph-pool { display: flex; flex-wrap: wrap; gap: 6px; }
+.st-secph-pool button { height: 44px; min-width: 44px; padding: 0 9px; border-radius: 8px; border: 1.5px solid #dcd9d1; background: #fff; font: 600 12px system-ui; cursor: pointer; }
+.st-secph-pool button.st-secph-th { width: 58px; padding: 0; overflow: hidden; }
+.st-secph-pool button img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.st-secph-pool button.is-on { border-color: #111; box-shadow: 0 0 0 2px #FFB900; }
+.st-secph-pool button:hover { border-color: #111; }
+
+/* ===== Score dans la barre du haut ===== */
+.st-bar h1 { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.st-score { display: inline-flex; align-items: baseline; gap: 4px; padding: 5px 10px; border-radius: 8px; background: #fff3cc; border: 1px solid #f0d27a; font: 600 13px system-ui; color: #6b4e00; }
+.st-score b { font: 400 18px/1 'Mochiy Pop One', system-ui; color: #111; }
+.st-score em { font-style: normal; font-weight: 600; color: #8a6a3a; margin-left: 4px; }
+.st-score.is-wait { background: #f0efea; border-color: #e0ded7; color: #737373; font-weight: 500; }
