@@ -56,6 +56,16 @@ export default {
       ],
     },
     {
+      id: 'conogan',
+      nav: 'La légende',
+      title: 'La légende du bateau de pierre',
+      paragraphs: [
+        "Sur la lande, le grand bloc de granit couché passe pour l'embarcation de saint Conogan, venu traverser la Manche pour évangéliser la région. En touchant la côte, le vaisseau de pierre aurait heurté le Garreg-Toull, le « rocher troué » en breton, que l'on voit devant la plage de Porz-Peron, puis rebondi jusqu'en haut de la falaise. Juste à côté, une pierre plus petite passe pour l'annexe du bateau ; d'autres y voient un dauphin ou un requin.",
+        "Saint Conogan, aussi appelé Guénégan ou Guénoc, serait un moine venu du pays de Galles. Le seul fait historique avéré est son élection comme deuxième évêque de Quimper, après saint Corentin ; il serait mort en 456. À Beuzec-Cap-Sizun, le lieu-dit Lescogan, une fontaine et une chapelle portent son nom, et le bateau figure sur le blason de la commune.",
+        "Les habitants la tiennent « de bouche à oreille, par les anciens », et le folkloriste Paul Sébillot l'a notée au début du XXe siècle. Aujourd'hui, beaucoup cherchent une explication rationnelle : les moines seraient arrivés sur des curraghs, bateaux irlandais en cuir lestés de pierres, ou portant une auge de pierre pour tenir le mât ou garder le feu. Les ethnologues de l'Inventaire du patrimoine culturel immatériel y voient une « légende savante », une nouvelle façon de raconter la même histoire.",
+      ],
+    },
+    {
       id: 'reserve',
       nav: 'Réserve',
       fold: true,
@@ -74,6 +84,10 @@ export default {
         {
           title: 'Le bateau de pierre de saint Conogan',
           text: "Sur la lande, à environ 500 mètres de la falaise, gît un énorme bloc de granit de huit mètres de long, 2,20 mètres de haut et trois de large, posé sur une pierre en travers. Il pèse une vingtaine de tonnes. La légende en a fait le vaisseau de pierre de saint Conogan. Pour l'archéologue Pierre-Roland Giot, ce serait plutôt un menhir couché… qui n'aurait jamais été dressé. Aucun panneau ne l'indique : il faut le chercher. Sa légende est inscrite à l'Inventaire du patrimoine culturel immatériel en France.",
+        },
+        {
+          title: 'Sorti des broussailles',
+          text: "Après l'achat du site par le Conservatoire du littoral, à partir de 1984, le bateau de pierre, envahi par la végétation, a été dégagé dans les années 1990. Il fait depuis partie d'un circuit de randonnée, « le sentier des Korrigans », avec le moulin et le phare.",
         },
         {
           title: 'Des meules venues d\'ailleurs',
@@ -159,6 +173,8 @@ export default {
     { label: 'Office de tourisme Cap Sizun : la réserve du Cap Sizun à Goulien', url: 'https://www.capsizuntourisme.fr/en/cap-sizun-pointe-du-raz/our-top-spots/cap-sizun-nature-reserve' },
     { label: 'Wikipédia : Pointe du Millier', url: 'https://fr.wikipedia.org/wiki/Pointe_du_Millier' },
     { label: 'Wikipédia : Beuzec-Cap-Sizun', url: 'https://fr.wikipedia.org/wiki/Beuzec-Cap-Sizun' },
+    { label: "Inventaire du patrimoine culturel immatériel en France (PCI Lab) : le bateau de pierre de saint Conogan", url: 'https://www.pci-lab.fr/component/fichesinventaire/fiche/98' },
+    { label: 'Wikipédia : Bateau de pierre de saint Conogan', url: 'https://fr.wikipedia.org/wiki/Bateau_de_pierre_de_saint_Conogan' },
     { label: "Conservatoire du littoral : pointe du Millier", url: "https://www.conservatoire-du-littoral.fr/siteLittoral/132/28-pointe-du-millier-29_finistere.htm" },
     { label: "Inventaire du patrimoine (POP) : phare du Millier, dit Tan-ar-Millier", url: "https://pop.culture.gouv.fr/notice/merimee/IA00006112" },
   ],
