@@ -645,10 +645,12 @@ function IdentityCard({ place, onRoute }) {
             </span>
           )}
         </div>
-        {type && <div><dt>Type</dt><dd>{type.label}<span className="idc-ico"><TypeIcon name={type.type} size={18} /></span></dd></div>}
         <div><dt>Commune</dt><dd>{commune}{addr?.cp ? <span className="idc-cp"> </span> : null}<span className="idc-ico idc-ico--tack"><MarkerPin size={18} /></span></dd></div>
+        {type && <div><dt>Type</dt><dd>{type.label}<span className="idc-ico"><TypeIcon name={type.type} size={18} /></span></dd></div>}
         {prots.length > 0 && (
-          <div><dt>Distinctions</dt><dd className="idc-labels">
+          <div><dt>{prots.length > 1 ? 'Distinctions' : 'Distinction'}</dt><dd className="idc-labels">
+            {/* une seule distinction : son nom s'affiche en toutes lettres à côté du logo */}
+            {prots.length === 1 && <span className="idc-prot-name">{[PROT_TYPES[prots[0].type].label, PROT_TYPES[prots[0].type].sub].filter(Boolean).join(' ')}</span>}
             {prots.map((x) => (
               <span key={x.type + (x.detail || '')} className="idc-label idc-hover" tabIndex={0} aria-label={tipOf(x)}>
                 <ProtLogo type={x.type} />

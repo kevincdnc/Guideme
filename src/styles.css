@@ -4532,3 +4532,8 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .tag-menu-item.is-active > svg, .tag-menu-item.is-active .type-icon { color: #111 !important; }
 .tag-menu-item:focus-visible { outline: 2px solid rgba(17,17,17,.35); }
 .tag-menu .tag-menu-tabs { box-shadow: 0 0 0 6px #fff, 0 12px 12px -8px rgba(17,17,17,.14); }
+/* Carte d'identité : +4 px sous le drapeau ; nom de la distinction quand il n'y en a qu'une */
+.idc-rows > .idc-head { padding-bottom: 22px !important; }
+.idc-rows dd.idc-labels .idc-prot-name { font-size: 14px; font-weight: 500; color: var(--ink); margin-right: 6px; align-self: center; white-space: nowrap; }
+/* Puces Léon / Cornouaille de la home (non sélectionnées) */
+.tag.tag--zone:not(.is-active) .tag-zone-flag { opacity: .9; }

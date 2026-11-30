@@ -545,6 +545,7 @@ function AccountPage({ visited, wanted, onClose, onOpen }) {
 function MenuCount({ n, on }) {
   return <span className="tag-menu-count">{on && <Icon name="check" size={13} stroke={3} />}<b>{n}</b></span>;
 }
+const BAR_HIDDEN = ['plage'];
 function TagBar({ value, onChange, places, wrap, query, onQuery, visitedCount = 0, wantedCount = 0, statusInMenu = false, zone = null, onZone, legend = false, onLegend, prots = [], onProts, types = [], onTypes }) {
   const [open, setOpen] = useState(false);
   const moreRef = useRef(null);
@@ -598,11 +599,19 @@ function TagBar({ value, onChange, places, wrap, query, onQuery, visitedCount = 
       <button key={`prot-${g.key}`} className="tag tag--prot is-active" onClick={() => onProts?.(prots.filter((k) => k !== g.key))} aria-label={`Retirer le filtre ${g.label}`}>
         <span className="tag-prot-logo"><Logo type={g.key} dark /></span> {g.label} <Icon name="close" size={13} stroke={2.6} />
       </button>) })),
-    // Territoire choisi dans le menu « + » : puce avec son drapeau, un clic l'enlève
-    ...(zoneObj ? [{ id: 'zone', el: (
-      <button key="zone" className="tag tag--zone is-active" onClick={() => onZone?.(null)} aria-label={`Retirer le filtre ${zoneObj.label}`}>
-        <span className="tag-zone-flag"><TerritoryFlag region={zoneObj} /></span> {zoneObj.label} <Icon name="close" size={13} stroke={2.6} />
-      </button>) }] : []),
+    // Grands pays (Léon, Cornouaille) toujours proposés ; le territoire choisi (grand pays ou pays) prend leur place, avec ×
+    ...GRANDS_PAYS.map((g) => {
+      const on = zoneObj && (zoneObj.id === g.id || zoneObj.parent === g.id) ? zoneObj : null;
+      return { id: `zone-${g.id}`, el: on ? (
+        <button key={`zone-${g.id}`} className="tag tag--zone is-active" onClick={() => onZone?.(null)} aria-label={`Retirer le filtre ${on.label}`}>
+          <span className="tag-zone-flag"><TerritoryFlag region={on} /></span> {on.label} <Icon name="close" size={13} stroke={2.6} />
+        </button>
+      ) : (
+        <button key={`zone-${g.id}`} className="tag tag--zone" onClick={() => onZone?.(g)}>
+          <span className="tag-zone-flag"><TerritoryFlag region={g} /></span> {g.label}
+        </button>
+      ) };
+    }),
     ...(((!statusInMenu && visitedCount > 0) || value === 'visited') ? [{ id: 'visited', el: (
       <button key="visited" className={`tag tag--visited ${value === 'visited' ? 'is-active' : ''}`} onClick={() => pick(value === 'visited' ? null : 'visited')} aria-pressed={value === 'visited'}>
         <TypeIcon name="visites" size={15} /> {visitedCount} Visité{visitedCount > 1 ? 's' : ''}
@@ -611,7 +620,9 @@ function TagBar({ value, onChange, places, wrap, query, onQuery, visitedCount = 
       <button key="wanted" className={`tag tag--wanted ${value === 'wanted' ? 'is-active' : ''}`} onClick={() => pick(value === 'wanted' ? null : 'wanted')} aria-pressed={value === 'wanted'}>
         <TypeIcon name="todo" size={15} /> {wantedCount} to-do
       </button>) }] : []),
-    ...used.map((t) => ({ id: t.id, el: (
+    // Barre : « Plage » (1 seul spot) n'y figure que s'il est choisi, pour tenir sur 2 lignes avec Léon et Cornouaille ;
+    // il reste dans le menu « + »
+    ...used.filter((t) => !BAR_HIDDEN.includes(t.id) || types.includes(t.id)).map((t) => ({ id: t.id, el: (
       <button key={t.id} className={`tag ${types.includes(t.id) ? 'is-active' : ''}`} onClick={() => onTypes?.(toggle(types, t.id))} aria-pressed={types.includes(t.id)}>
         <TypeIcon name={t.type} size={15} /> {t.label}
       </button>) })),
