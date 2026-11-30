@@ -113,6 +113,8 @@ export default {
     { year: '2016', text: '69 jours de séjour en solitaire.' },
   ],
   photos: photosOf('phare-tevennec'),
+  // Accessibilité (carte d'identité) : phare en mer, fermé au public
+  access: { level: 'non', label: 'Non visitable', text: 'Phare en mer, inaccessible au public. On le découvre depuis la côte ou lors de sorties en mer.' },
   practical: [
     { icon: 'warn', title: 'Phare en mer', text: 'Inaccessible au public.' },
     { icon: 'hike', title: "Où l'apercevoir", text: 'Depuis la pointe du Van et la pointe du Raz, ou lors de la traversée vers l\'île de Sein.' },

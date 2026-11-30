@@ -72,6 +72,8 @@ export default {
     { year: '2018', text: 'Nouvelle lanterne et feu à LED.' },
   ],
   photos: photosOf('phare-pierres-noires'),
+  // Accessibilité (carte d'identité) : phare en mer, fermé au public
+  access: { level: 'non', label: 'Non visitable', text: 'Phare en mer, inaccessible au public. On le découvre depuis la côte ou lors de sorties en mer.' },
   practical: [
     { icon: 'warn', title: 'Phare en mer', text: 'Inaccessible au public.' },
     { icon: 'hike', title: "Où l'apercevoir", text: 'Depuis la pointe Saint-Mathieu et la côte du Conquet.' },

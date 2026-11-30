@@ -8,7 +8,8 @@ const PATHS = {
   prev: (<><path d="M18 5l-9 7 9 7z" fill="currentColor" stroke="none" /><path d="M6 5v14" /></>),
   headphones: (<><path d="M4 15v-3a8 8 0 0116 0v3" /><rect x="3" y="14" width="5" height="7" rx="2" /><rect x="16" y="14" width="5" height="7" rx="2" /></>),
   // partage : flèche courbée pleine, tournée vers la droite (geste « envoyer à quelqu'un »)
-  share: (<path d="M13.2 4.6c0-.9 1.1-1.4 1.8-.8l6.4 5.7c.5.4.5 1.2 0 1.6L15 16.8c-.7.6-1.8.1-1.8-.8v-2.6c-4.1 0-7 1.3-9.1 4.3-.4.6-1.3.2-1.2-.5.8-5.2 4-9.1 10.3-9.7V4.6z" fill="currentColor" stroke="currentColor" strokeWidth="1" strokeLinejoin="round" />),
+  // Partager : flèche courbe en trait (linéaire)
+  share: (<path d="M13.2 4.6c0-.9 1.1-1.4 1.8-.8l6.4 5.7c.5.4.5 1.2 0 1.6L15 16.8c-.7.6-1.8.1-1.8-.8v-2.6c-4.1 0-7 1.3-9.1 4.3-.4.6-1.3.2-1.2-.5.8-5.2 4-9.1 10.3-9.7V4.6z" fill="none" strokeLinejoin="round" strokeLinecap="round" />),
   pin: (<><path d="M12 21s-7-6.2-7-11.5A7 7 0 0112 2.5a7 7 0 017 7C19 14.8 12 21 12 21z" /><circle cx="12" cy="9.5" r="2.5" /></>),
   route: (<><circle cx="6" cy="19" r="2" /><circle cx="18" cy="5" r="2" /><path d="M8 19h7a3.5 3.5 0 000-7H9a3.5 3.5 0 010-7h7" /></>),
   locate: (<><circle cx="12" cy="12" r="3.5" /><path d="M12 2v3M12 19v3M2 12h3M19 12h3" /><circle cx="12" cy="12" r="7.5" /></>),

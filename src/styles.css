@@ -4464,3 +4464,37 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .idc-rows dd.idc-labels { position: relative; }
 .idc-rows dd.idc-labels .idc-label.idc-hover { position: static; }
 .idc-rows dd.idc-labels .idc-label.idc-hover .pop.pop--prot { right: 0; top: calc(100% + 8px); }
+
+/* ---------- Carte d'identité : retours (titre, séparateurs, icônes, carte, accessibilité) ---------- */
+.idc-name { font-weight: 650 !important; }
+.idc-rows > .idc-head { padding: 6px 0 18px !important; }
+/* séparateurs en pointillés fins, plus légers */
+.idc .idc-rows > div:not(.idc-head) { border-top: 1px dashed rgba(17,17,17,.16) !important; }
+.idc .idc-rows > div:first-child:not(.idc-head) { border-top: 0 !important; }
+/* icônes centrées sur le drapeau (colonne de 30 px, comme le drapeau) */
+.idc-rows .idc-ico { width: 30px !important; flex: 0 0 30px !important; }
+.idc-rows dd.idc-labels .idc-label:last-child { margin-right: 0 !important; }
+.marker-pin { display: block; flex: none; }
+.place-address > .marker-pin { margin-top: 1px; }
+/* carte un peu plus large : les boutons + / − tombent dans la colonne des icônes */
+.idc .idc-map { margin-left: -8px !important; margin-right: -8px !important; }
+.minimap-label svg { display: none; }
+/* Accessibilité : une ligne discrète, détail au clic */
+.idc-access { border-top: 1px dashed rgba(17,17,17,.16); margin-bottom: 14px; }
+.idc > .idc-access { margin-top: -14px; margin-bottom: 0; }
+.idc-access summary { list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 13px 0; cursor: pointer; }
+.idc-access summary::-webkit-details-marker { display: none; }
+.idc-access-dt { font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+.idc-access-dd { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 500; color: var(--ink); }
+.idc-access-dd > svg { color: var(--ink-3); transition: transform .2s; }
+.idc-access[open] .idc-access-dd > svg { transform: rotate(90deg); }
+.idc-access .idc-ico { display: inline-flex; width: 30px; justify-content: center; }
+.access-ico--oui { color: #16a34a; }
+.access-ico--partiel { color: #c68400; }
+.access-ico--non { color: #a3a3a3; }
+.idc-access p { margin: -4px 0 4px; padding: 11px 13px; border-radius: 10px; background: var(--surface-2); font-size: 13px; line-height: 1.5; color: var(--ink-2, #444); }
+.idc-access summary:hover .idc-access-dd { color: var(--primary-ink, #1d4ed8); }
+
+/* Liens dans le texte : noirs par défaut, bleus au survol (règle précédente trop forte, qui bloquait le survol) */
+.guide .place-link:hover, .guide .place-link:focus-visible, .guide .para .place-link:hover, .guide .para a:hover { color: #1d4ed8 !important; border-bottom-color: #1d4ed8 !important; }
+.idc .idc-rows:has(+ .idc-access) { margin-bottom: 0 !important; padding-bottom: 0 !important; }

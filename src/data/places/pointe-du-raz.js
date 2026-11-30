@@ -225,6 +225,12 @@ export default {
       ],
     },
   ],
+  // Accessibilité (carte d'identité) : Département du Finistère, « Balades adaptées en Finistère » (janvier 2026)
+  access: {
+    level: 'oui',
+    label: 'Sentier adapté',
+    text: "Depuis le parking, le chemin est plat jusqu'à la Maison de site. De là, le sentier central mène au sémaphore : 800 mètres en gravier compacté, avec quelques pentes naturelles, adapté aux personnes à mobilité réduite et aux poussettes. La navette dépose aussi devant le sémaphore. Deux fauteuils roulants sont prêtés sur demande à la Maison de site, et le parking compte une quinzaine de places adaptées. Toilettes adaptées près du parking, de la Maison de site et du sémaphore. Il est conseillé d'être accompagné.",
+  },
   practical: [
     {
       icon: 'car',
@@ -258,6 +264,7 @@ export default {
     },
   ],
   sources: [
+    { label: "Département du Finistère : Balades adaptées en Finistère, le sentier de la Pointe du Raz (2026)", url: "https://www.toutcommenceenfinistere.com/wp-content/uploads/2026/02/20260120-TCF-BaladeAdaptee_PointeDuRaz.pdf" },
     { label: 'Wikipédia : Pointe du Raz', url: 'https://fr.wikipedia.org/wiki/Pointe_du_Raz' },
     { label: 'Wikipédia : Raz de Sein', url: 'https://fr.wikipedia.org/wiki/Raz_de_Sein' },
     { label: 'Wikipédia : Baie des Trépassés', url: 'https://fr.wikipedia.org/wiki/Baie_des_Tr%C3%A9pass%C3%A9s' },

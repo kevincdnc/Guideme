@@ -226,7 +226,7 @@ function MiniMap({ place, overview }) {
   return (
     <div className={`minimap ${overview ? 'minimap--overview' : ''}`} aria-label={`Carte : ${place.shortTitle}`}>
       <div ref={ref} className="minimap-canvas" />
-      <span className="minimap-label"><Icon name="pin" size={14} /> {place.commune.split(' · ')[0]}</span>
+      <span className="minimap-label">{place.commune.split(' · ')[0]}</span>
     </div>
   );
 }
@@ -272,12 +272,50 @@ function routeLinks(place) {
   ];
 }
 
+// Repère discret (épingle sur son socle) : commune et adresse de la carte d'identité
+function MarkerPin({ size = 18 }) {
+  return (
+    <svg className="marker-pin" width={size} height={size} viewBox="0 0 73 73" fill="none" aria-hidden="true">
+      <path d="M24.84 45.24c1.66-.32 2.75-1.9 2.42-3.54-.33-1.64-1.94-2.7-3.6-2.38-5.68 1.1-10.7 2.93-14.39 5.38C5.65 47.1 2.78 50.5 2.78 54.73c0 5.68 5.05 9.82 10.79 12.36 6.03 2.67 14.15 4.24 22.95 4.24s16.91-1.57 22.94-4.24c5.74-2.54 10.79-6.68 10.79-12.36 0-4.24-2.87-7.63-6.49-10.03-3.69-2.45-8.71-4.28-14.39-5.38-1.66-.32-3.27.74-3.6 2.38-.33 1.64.76 3.22 2.42 3.54 5.16 1 9.34 2.6 12.14 4.47 2.87 1.9 3.79 3.7 3.79 5.03 0 1.82-1.82 4.48-7.18 6.85-5.07 2.25-12.29 3.71-20.42 3.71s-15.36-1.46-20.43-3.71c-5.36-2.37-7.17-5.03-7.17-6.85 0-1.33.91-3.13 3.79-5.03 2.8-1.86 6.98-3.47 12.14-4.47z" fill="#D5D5D5" />
+      <circle cx="36.49" cy="13.83" r="13.27" fill="#737373" />
+      <rect x="33.72" y="21.01" width="5.53" height="33.18" rx="2.77" fill="#737373" />
+      <circle cx="31.5" cy="9.5" r="3.5" fill="#D5D5D5" />
+    </svg>
+  );
+}
+
+// Accessibilité : discrète (une ligne avec un pictogramme), le détail se déplie au clic.
+// level : 'oui' (adapté), 'partiel', 'non' (non adapté ou non visitable)
+const ACCESS_LABEL = { oui: 'Adapté aux personnes à mobilité réduite', partiel: 'Partiellement adapté', non: 'Non adapté aux personnes à mobilité réduite' };
+function AccessIcon({ level }) {
+  return (
+    <svg className={`access-ico access-ico--${level}`} width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <circle cx="11" cy="4" r="1.8" fill="currentColor" stroke="none" />
+      <path d="M11 7.5v6h5l2.5 5.5" />
+      <path d="M11 10h4" />
+      <path d="M8.2 10.6a5.6 5.6 0 1 0 7.6 6.9" />
+      {level === 'non' && <path d="M3.5 3.5l17 17" strokeWidth="2.2" />}
+    </svg>
+  );
+}
+function AccessRow({ access }) {
+  return (
+    <details className={`idc-access idc-access--${access.level}`}>
+      <summary title={ACCESS_LABEL[access.level]}>
+        <span className="idc-access-dt">Accessibilité</span>
+        <span className="idc-access-dd">{access.label}<Icon name="chevron" size={13} stroke={2.2} /><span className="idc-ico"><AccessIcon level={access.level} /></span></span>
+      </summary>
+      <p>{access.text}</p>
+    </details>
+  );
+}
+
 function Address({ place }) {
   const a = ADDRESSES[place.id];
   if (!a) return null;
   return (
     <address className="place-address">
-      <Icon name={a.sea ? 'wave' : 'pin'} size={16} />
+      {a.sea ? <Icon name="wave" size={16} /> : <MarkerPin size={18} />}
       <span><b>{a.line}</b>{a.commune && <>{a.cp} {a.commune}, Finistère</>}{!a.commune && <>Finistère</>}</span>
     </address>
   );
@@ -608,7 +646,7 @@ function IdentityCard({ place, onRoute }) {
           )}
         </div>
         {type && <div><dt>Type</dt><dd>{type.label}<span className="idc-ico"><TypeIcon name={type.type} size={18} /></span></dd></div>}
-        <div><dt>Commune</dt><dd>{commune}{addr?.cp ? <span className="idc-cp"> </span> : null}<span className="idc-ico idc-ico--tack"><Icon name="tack" size={17} stroke={1.6} /></span></dd></div>
+        <div><dt>Commune</dt><dd>{commune}{addr?.cp ? <span className="idc-cp"> </span> : null}<span className="idc-ico idc-ico--tack"><MarkerPin size={18} /></span></dd></div>
         {prots.length > 0 && (
           <div><dt>Distinctions</dt><dd className="idc-labels">
             {prots.map((x) => (
@@ -620,6 +658,7 @@ function IdentityCard({ place, onRoute }) {
           </dd></div>
         )}
       </dl>
+      {place.access && <AccessRow access={place.access} />}
       <div className="idc-map"><MiniMap place={place} overview /></div>
       <Address place={place} />
       <RouteMenu place={place} />

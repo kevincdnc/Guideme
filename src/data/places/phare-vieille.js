@@ -114,6 +114,8 @@ export default {
     { year: '2019', text: 'La lanterne part en restauration par hélicoptère.' },
   ],
   photos: photosOf('phare-vieille'),
+  // Accessibilité (carte d'identité) : phare en mer, fermé au public
+  access: { level: 'non', label: 'Non visitable', text: 'Phare en mer, inaccessible au public. On le découvre depuis la côte ou lors de sorties en mer.' },
   practical: [
     { icon: 'warn', title: 'Phare en mer', text: 'Inaccessible au public.' },
     { icon: 'hike', title: "Où l'apercevoir", text: 'Depuis le bout de la pointe du Raz, à moins d\'un mille.' },

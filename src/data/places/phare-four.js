@@ -72,6 +72,8 @@ export default {
     { year: '1993', text: 'Automatisation, le 6 octobre.' },
   ],
   photos: photosOf('phare-four'),
+  // Accessibilité (carte d'identité) : phare en mer, fermé au public
+  access: { level: 'non', label: 'Non visitable', text: 'Phare en mer, inaccessible au public. On le découvre depuis la côte ou lors de sorties en mer.' },
   practical: [
     { icon: 'warn', title: 'Phare en mer', text: 'Inaccessible au public.' },
     { icon: 'hike', title: "Où l'apercevoir", text: "Depuis le sentier côtier de Porspoder et d'Argenton (Landunvez), surtout par gros temps." },
