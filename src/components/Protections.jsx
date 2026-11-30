@@ -15,6 +15,8 @@ const TYPES = {
 
 // Couleur de chaque distinction (logo en couleur dans la carte d'identité)
 export const PROT_COLORS = { mh: '#c8102e', 'grand-site': '#0f766e', conservatoire: '#1d4ed8', pci: '#7c3aed', pcc: '#7a3a05', natura2000: '#0053b0', 'site-classe': '#15803d', liberation: '#14532d' };
+// Variantes vives des mêmes couleurs, lisibles sur fond sombre (info-bulle noire de la carte)
+export const PROT_COLORS_DARK = { mh: '#ff5a6a', 'grand-site': '#2dd4bf', conservatoire: '#60a5fa', pci: '#b18cff', pcc: '#f59e42', natura2000: '#4da3ff', 'site-classe': '#4ade80', liberation: '#34d399' };
 const iconKey = (type) => (type.startsWith('mh') ? 'mh' : type);
 
 // Dessins fournis (400 × 400) quand ils existent, sinon les anciens pictogrammes (site classé, Libération)
@@ -108,8 +110,8 @@ export function protectionBadgesHtml(place) {
     const parts = String(x.detail || '').replace(/^depuis\s+/i, '').split(' · ');
     const year = (parts.find((p) => /\d{4}/.test(p)) || '').match(/\d{4}/)?.[0];
     const when = year ? `${VERB[x.type] || 'Depuis'} en ${year}` : '';
-    // Info-bulle sobre : logo (blanc sur gris), nom, date en jaune
-    const tip = `<span class="gm-tip gm-tip--prot" role="tooltip"><i class="gm-tip-logo">${logoSvg(x.type)}</i><span class="gm-tip-body"><b>${escAttr(name)}</b>`
+    // Info-bulle sobre : logo (couleur vive sur gris léger), nom, date en jaune
+    const tip = `<span class="gm-tip gm-tip--prot" role="tooltip"><i class="gm-tip-logo" style="--prot:${PROT_COLORS_DARK[iconKey(x.type)] || '#fff'}">${logoSvg(x.type)}</i><span class="gm-tip-body"><b>${escAttr(name)}</b>`
       + (when ? `<em>${escAttr(when)}</em>` : '') + '</span></span>';
     return svg ? `<span class="gm-pop-badge gm-has-pop" tabindex="0" aria-label="${escAttr(tipOf(x))}">${svg}${tip}</span>` : '';
   }).join('');
