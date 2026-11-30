@@ -51,6 +51,14 @@ export function protectionsOf(place) {
   return place.protections || fromLighthouse(place);
 }
 
+// Filtre « Distinction » (menu « + ») : une entrée par logo (MH classé et inscrit regroupés)
+export const PROT_GROUPS = [
+  { key: 'mh', label: 'Monument historique' }, { key: 'grand-site', label: 'Grand Site de France' }, { key: 'site-classe', label: 'Site classé' },
+  { key: 'conservatoire', label: 'Conservatoire du littoral' }, { key: 'natura2000', label: 'Natura 2000' }, { key: 'pcc', label: 'Petite Cité de Caractère' },
+  { key: 'pci', label: 'Patrimoine culturel immatériel' }, { key: 'liberation', label: 'Compagnon de la Libération' },
+];
+export const protKeysOf = (place) => [...new Set(protectionsOf(place).filter((x) => TYPES[x.type]).map((x) => iconKey(x.type)))];
+
 export function ProtectionBadges({ place }) {
   const list = protectionsOf(place);
   if (!list.length) return null;

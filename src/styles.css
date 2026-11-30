@@ -4436,3 +4436,19 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .sidebar .tag.tag--legend.is-active, .tag.tag--legend.is-active { display: inline-flex; align-items: center; gap: 6px; background: #FFB900 !important; color: #111 !important; border-color: #FFB900 !important; }
 .tag.tag--legend svg:last-child { opacity: .7; }
 .sidebar .tag.tag--legend.is-active svg { color: #111 !important; }
+
+/* Menu « + » : onglets Type / Territoire / Distinction (un seul tableau à la fois, hauteur réduite) */
+.tag-menu-legend { padding: 8px 10px; margin-bottom: 10px; }
+.tag-menu-legend-ico { width: 28px; height: 28px; border-radius: 8px; }
+.tag-menu-tabs { position: sticky; top: -6px; z-index: 2; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; padding: 3px; margin: 0 0 8px; border-radius: 11px; background: var(--surface-2, #f1f0ec); }
+.tag-menu-tabs button { position: relative; padding: 7px 4px; border-radius: 8px; font-size: 13px; font-weight: 600; color: var(--ink-3, #6b6b6b); transition: background .15s, color .15s; }
+.tag-menu-tabs button:hover { color: var(--ink, #111); }
+.tag-menu-tabs button.is-on { background: #fff; color: var(--ink, #111); box-shadow: 0 1px 3px rgba(17,17,17,.12); }
+.tag-menu-dot { position: absolute; top: 6px; right: 8px; width: 6px; height: 6px; border-radius: 50%; background: #FFB900; }
+.tag-menu-panel { min-height: 200px; animation: tagMenuIn .18s ease both; }
+.tag-menu-prot { flex: none !important; width: 22px; height: 22px; display: inline-grid; place-items: center; }
+.tag-menu-prot .prot-logo, .tag-menu-prot .prot-logo svg { width: 22px; height: 22px; display: block; }
+.tag.tag--prot { display: inline-flex; align-items: center; gap: 7px; }
+.tag-prot-logo { width: 18px; height: 18px; display: inline-grid; place-items: center; border-radius: 4px; background: #fff; }
+.tag-prot-logo .prot-logo, .tag-prot-logo svg { width: 16px; height: 16px; display: block; }
+.tag.tag--prot svg:last-child { opacity: .7; }
