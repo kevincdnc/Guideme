@@ -47,3 +47,5 @@ const merged = [];
 });
 fs.writeFileSync(outFile, JSON.stringify({ type: 'FeatureCollection', features: merged }));
 console.log(`zones.json : ${(fs.statSync(outFile).size / 1024).toFixed(0)} Ko`);
+// côte : chaque zone suit exactement la terre dessinée sur la carte (plus de bouts de plage qui dépassent)
+execSync('node ' + JSON.stringify(new URL('./fit-zones-coast.mjs', import.meta.url).pathname), { stdio: 'inherit' });

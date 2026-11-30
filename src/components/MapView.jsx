@@ -383,6 +383,8 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         m.jumpTo({ center, padding: { top: 0, right: 0, bottom: 0, left: 0 } });
       }
       if (m.getLayer('territoire-voile')) m.setPaintProperty('territoire-voile', 'fill-opacity', 0.5);
+      // les plages (sable) débordent du trait de côte des zones : masquées tant qu'un territoire est affiché
+      if (m.getLayer('landcover_sand')) m.setLayoutProperty('landcover_sand', 'visibility', 'none');
       if (pad) m.fitBounds(b, { padding: pad, maxZoom: 11, duration: 900, essential: true });
     },
     // Survol d'un pays dans la popup de progression : le grand pays reste sélectionné, le pays survolé
@@ -439,6 +441,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       m.setPaintProperty('territoire-embleme', 'icon-opacity', 0);
       m.__terrSel = null;
       this.hoverPays(null);
+      if (m.getLayer('landcover_sand')) m.setLayoutProperty('landcover_sand', 'visibility', 'visible');
       if (m.getLayer('territoire-voile')) m.setPaintProperty('territoire-voile', 'fill-opacity', 0);
       if (m.getLayer('water_outline')) m.setPaintProperty('water_outline', 'line-opacity', m.getContainer().classList.contains('m-bd') ? 0 : 1); // thème BD : pas de liseré d'eau
     },
