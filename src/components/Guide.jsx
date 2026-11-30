@@ -4,6 +4,8 @@ import Icon from './Icon.jsx';
 import Lightbox from './Lightbox.jsx';
 import SafeImg from './SafeImg.jsx';
 import { sized } from '../lib/img.js';
+import logoRaw from '../assets/logo-guideme.svg?raw';
+import ENRICH from '../data/enrichScores.json';
 import Brand from './Brand.jsx';
 import Hermine from './Hermine.jsx';
 import { TerritoryFlag } from './Territory.jsx';
@@ -615,6 +617,20 @@ function Records({ place, goTo, compact }) {
 //   teaser, records[], facts[], sections[] (paragraphs | anecdotes ; fold: true = replié),
 //   timeline[], funFact, archives[], photos[], videos[], film, practical[], sources[].
 // ======================================================================
+
+// Pied de fiche : logo GuideMe discret et part des informations absentes de Wikipédia
+// (calculée au build par scripts/build-places-index.mjs, même méthode que le Studio)
+const LOGO_MONO = logoRaw.replace(/<svg[^>]*>/, (t) => t.replace(/width="\d+" height="\d+"/, 'width="120" height="23"').replace('<svg', '<svg aria-hidden="true" focusable="false"')).replace(/fill="(?!none)[^"]*"/g, 'fill="currentColor"').replace(/stroke="(?!none)[^"]*"/g, 'stroke="currentColor"').replace(/opacity="[^"]*"/g, '');
+function GuideCredit({ id }) {
+  const e = ENRICH[id];
+  return (
+    <footer className="guide-credit">
+      <span className="guide-credit-logo" dangerouslySetInnerHTML={{ __html: LOGO_MONO }} />
+      {e && <p><b>{e.part} %</b> des informations de cette page ne figurent pas sur Wikipédia</p>}
+      {e && <small>{e.nouveaux} dates, chiffres et noms sur {e.total}, comparés aux articles Wikipédia cités en sources</small>}
+    </footer>
+  );
+}
 
 // Mobile : l'essentiel de la carte d'identité en haut de fiche (pays, commune, type, distinctions en clair,
 // sans info-bulle) ; la carte d'identité complète reste plus bas
@@ -1293,6 +1309,7 @@ export default function Guide({ place: lite, onClose, variant = 'panel' }) {
         </div>
         {/* Tout en bas, hors de l'article : les lieux voisins */}
         <div className="guide-after"><Nearby place={place} /></div>
+        <GuideCredit id={place.id} />
         {routeOpen && <RouteModal place={place} onClose={() => setRouteOpen(false)} />}
         <div className="guide-end" />
       </div>

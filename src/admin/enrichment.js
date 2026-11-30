@@ -8,7 +8,10 @@
 //   3. Un élément est « nouveau » s'il n'apparaît nulle part dans la référence Wikipédia.
 //   4. Indice sur 100 = 70 % × part d'éléments nouveaux + 30 % × part de sources hors Wikipédia.
 // Le détail (éléments nouveaux, sources, volume) est affiché à côté, pour pouvoir le justifier.
-import BASELINE from './data/wiki-baseline.json';
+import BASELINE_JSON from './data/wiki-baseline.json';
+// BASELINE remplaçable : le script de build (pied de fiche « % absent de Wikipédia ») lit le fichier lui-même
+let BASELINE = BASELINE_JSON;
+export function setBaseline(b) { BASELINE = b; }
 
 const norm = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[’`]/g, "'").replace(/[  ]/g, ' ');
 const numNorm = (s) => s.replace(/[\s  ]/g, '').replace(',', '.');

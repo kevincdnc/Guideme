@@ -1,0 +1,32 @@
+{
+ "pointe-du-raz": {
+  "part": 64,
+  "nouveaux": 61,
+  "total": 96
+ },
+ "baie-des-trepasses": {
+  "part": 40,
+  "nouveaux": 21,
+  "total": 52
+ },
+ "pointe-du-van": {
+  "part": 57,
+  "nouveaux": 33,
+  "total": 58
+ },
+ "audierne": {
+  "part": 47,
+  "nouveaux": 53,
+  "total": 112
+ },
+ "reserve-cap-sizun": {
+  "part": 68,
+  "nouveaux": 46,
+  "total": 68
+ },
+ "pont-croix": {
+  "part": 44,
+  "nouveaux": 32,
+  "total": 72
+ }
+}
