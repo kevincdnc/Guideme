@@ -4552,3 +4552,10 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .tag-menu-sec:first-of-type .tag-menu-title { margin-top: 2px; }
 .tag-menu .tag-menu-tabs { box-shadow: 0 0 0 6px #fff, 0 8px 0 6px #fff !important; }
 .tag-menu.is-scrolled .tag-menu-tabs { box-shadow: 0 0 0 6px #fff, 0 8px 0 6px #fff, 0 22px 14px -10px rgba(17,17,17,.12) !important; }
+/* Épingle : petite et grise, discrète (elle occupe juste la colonne des icônes) */
+.idc-rows .idc-ico--tack svg.marker-pin, .idc .place-address > svg.marker-pin { color: #b5b5b5 !important; width: 12px !important; height: 15px !important; }
+/* Nom de la distinction : toujours sur une ligne, plus petit s'il est long */
+.idc-rows dd.idc-labels .idc-prot-name { white-space: nowrap !important; overflow: hidden; text-overflow: ellipsis; }
+.idc-rows dd.idc-labels .idc-prot-name.is-long { font-size: 13px; }
+/* Accessibilité sous la carte */
+.idc > .idc-map + .idc-access { margin-top: 2px; margin-bottom: -6px; }

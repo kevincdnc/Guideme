@@ -123,8 +123,8 @@ export default {
     { year: '1990', text: 'Automatisation et départ des derniers gardiens, le 10 avril.' },
   ],
   photos: photosOf('phare-ar-men'),
-  // Accessibilité (carte d'identité) : phare en mer, fermé au public
-  access: { level: 'non', label: 'Non visitable', text: 'Phare en mer, inaccessible au public. On le découvre depuis la côte ou lors de sorties en mer.' },
+  // Accessibilité (carte d'identité) : phare en mer, fermé au public ; règle GuideMe pour le cocher « visité »
+  access: { level: 'non', label: 'Phare en mer', text: "Phare en mer, inaccessible au public. Pour le compter comme visité sur GuideMe, il suffit de l'avoir vu de tes yeux, assez près pour te prendre en photo avec lui : depuis la côte ou lors d'une sortie en mer." },
   practical: [
     { icon: 'warn', title: 'Phare en mer', text: "Inaccessible au public. On l'aperçoit depuis l'île de Sein par temps clair, ou lors de sorties en mer." },
     { icon: 'route', title: "Depuis l'île de Sein", text: 'Vedettes au départ d\'Audierne (Sainte-Évette) ; le phare est à une dizaine de kilomètres à l\'ouest de l\'île.' },

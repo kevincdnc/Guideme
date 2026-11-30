@@ -83,8 +83,8 @@ export default {
     { year: '2004', text: 'Automatisation, le 29 janvier : le dernier phare en mer gardé.' },
   ],
   photos: photosOf('phare-kereon'),
-  // Accessibilité (carte d'identité) : phare en mer, fermé au public
-  access: { level: 'non', label: 'Non visitable', text: 'Phare en mer, inaccessible au public. On le découvre depuis la côte ou lors de sorties en mer.' },
+  // Accessibilité (carte d'identité) : phare en mer, fermé au public ; règle GuideMe pour le cocher « visité »
+  access: { level: 'non', label: 'Phare en mer', text: "Phare en mer, inaccessible au public. Pour le compter comme visité sur GuideMe, il suffit de l'avoir vu de tes yeux, assez près pour te prendre en photo avec lui : depuis la côte ou lors d'une sortie en mer." },
   practical: [
     { icon: 'warn', title: 'Phare en mer', text: 'Inaccessible au public.' },
     { icon: 'route', title: "Où l'apercevoir", text: "Depuis la côte sud-est d'Ouessant, ou depuis le bateau qui relie Le Conquet à Molène et Ouessant." },

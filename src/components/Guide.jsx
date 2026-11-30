@@ -646,8 +646,8 @@ function IdentityCard({ place, onRoute }) {
         {type && <div><dt>Type</dt><dd>{type.label}<span className="idc-ico"><TypeIcon name={type.type} size={18} /></span></dd></div>}
         {prots.length > 0 && (
           <div><dt>{prots.length > 1 ? 'Distinctions' : 'Distinction'}</dt><dd className="idc-labels">
-            {/* une seule distinction : son nom s'affiche en toutes lettres à côté du logo */}
-            {prots.length === 1 && <span className="idc-prot-name">{[PROT_TYPES[prots[0].type].label, PROT_TYPES[prots[0].type].sub].filter(Boolean).join(' ')}</span>}
+            {/* une seule distinction : son nom (sans « classé / inscrit ») sur une ligne à côté du logo */}
+            {prots.length === 1 && <span className={`idc-prot-name ${PROT_TYPES[prots[0].type].label.length > 22 ? 'is-long' : ''}`}>{PROT_TYPES[prots[0].type].label}</span>}
             {prots.map((x) => (
               <span key={x.type + (x.detail || '')} className="idc-label idc-hover" tabIndex={0} aria-label={tipOf(x)}>
                 <ProtLogo type={x.type} />
@@ -657,8 +657,8 @@ function IdentityCard({ place, onRoute }) {
           </dd></div>
         )}
       </dl>
-      {place.access && <AccessRow access={place.access} />}
       <div className="idc-map"><MiniMap place={place} overview /></div>
+      {place.access && <AccessRow access={place.access} />}
       <Address place={place} />
       <RouteMenu place={place} />
     </div>
