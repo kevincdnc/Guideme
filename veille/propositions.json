@@ -337,5 +337,27 @@
     "proposeLe": "2026-11-25",
     "statut": "a-valider",
     "decision": ""
+  },
+  {
+    "id": "P-0013",
+    "fiche": "pointe-du-raz",
+    "type": "pratique",
+    "titre": "Accessibilité : sentier adapté, fauteuils en prêt, places réservées",
+    "contenu": "Depuis le parking, le chemin est plat jusqu'à la Maison de site. De là, le sentier central mène au sémaphore : 800 mètres en gravier compacté, avec quelques pentes naturelles, adapté aux personnes à mobilité réduite et aux poussettes. On peut aussi prendre la navette, qui dépose devant le sémaphore. Deux fauteuils roulants sont prêtés sur demande à la Maison de site, et le parking compte une quinzaine de places adaptées. Toilettes adaptées près du parking, de la Maison de site et du sémaphore. Il est conseillé d'être accompagné.",
+    "section": "pratique",
+    "sources": [
+      {
+        "url": "https://www.toutcommenceenfinistere.com/wp-content/uploads/2026/02/20260120-TCF-BaladeAdaptee_PointeDuRaz.pdf",
+        "editeur": "Département du Finistère (Tout commence en Finistère)",
+        "titre": "Balades adaptées en Finistère : le sentier de la Pointe du Raz",
+        "date": "2026-01-20"
+      }
+    ],
+    "media": null,
+    "confiance": "haute",
+    "note": "Source lue en entier et vérifiée par l'éditeur de veille le 2026-11-30 (PDF du Département). Rien de tel dans la fiche actuelle. Complète P-0012 (tarifs et navettes) sans le recouper.",
+    "proposeLe": "2026-11-30",
+    "statut": "a-valider",
+    "decision": ""
   }
 ]
