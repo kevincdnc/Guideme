@@ -1,6 +1,8 @@
 // Fiche : Phare d'Ar-Men (chaussée de Sein)
 import { heroOf, photosOf } from './phares-media.js';
 
+const BASE = (import.meta.env && import.meta.env.BASE_URL) || '/Guideme/'; // aussi lu par le pré-rendu (Node)
+
 export default {
   id: 'phare-ar-men',
   available: true,
@@ -123,6 +125,24 @@ export default {
     { year: '1990', text: 'Automatisation et départ des derniers gardiens, le 10 avril.' },
   ],
   photos: photosOf('phare-ar-men'),
+  archives: [
+    {
+      year: 'XIXe s.',
+      src: `${BASE}photos/phare-ar-men-gravure-1.webp`,
+      caption: "« Le Phare d'Ar-Men, sur la chaussée de Sein (Finistère) » : la tour en chantier, ses grues et sa passerelle, à côté d'un trois-mâts.",
+      credit: 'Dessin de Sellier, gravure de presse illustrée, domaine public',
+    },
+  ],
+  videos: [
+    {
+      title: "Ar-Men en vidéo",
+      caption: 'Une courte vidéo sur le phare, publiée sur Facebook.',
+      embed: 'https://www.facebook.com/plugins/video.php?href=' + encodeURIComponent('https://www.facebook.com/reel/875514789916564') + '&show_text=false&width=320',
+      page: 'https://www.facebook.com/reel/875514789916564',
+      credit: 'Voir la vidéo sur Facebook',
+      vertical: true,
+    },
+  ],
   // Accessibilité (carte d'identité) : phare en mer, fermé au public ; règle GuideMe pour le cocher « visité »
   access: { level: 'non', label: 'Phare en mer', text: "Phare en mer, inaccessible au public. Pour le compter comme visité sur GuideMe, il suffit de l'avoir vu de tes yeux, assez près pour te prendre en photo avec lui : depuis la côte ou lors d'une sortie en mer." },
   practical: [

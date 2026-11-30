@@ -25,7 +25,11 @@ export const HERO_OVERRIDES = {
   'phare-sein': { src: LOCAL('phare-sein.webp'), alt: 'Le grand phare de l\'île de Sein, blanc à sommet noir', credit: TEAM },
   'phare-tevennec': { src: LOCAL('phare-tevennec.webp'), alt: 'Le phare de Tévennec sur son îlot, battu par les vagues du raz de Sein', credit: TEAM },
   'phare-jument': { src: LOCAL('phare-jument.webp'), alt: 'Le phare de la Jument enveloppé par une vague de tempête', credit: TEAM },
-  'phare-ar-men': { src: LOCAL('phare-ar-men.webp'), alt: 'Le phare d\'Ar-Men au milieu de la mer, sur la chaussée de Sein', credit: TEAM },
+  // 2e image (portrait au centre de la couverture) : la coupe gravée du phare, demandée par l'équipe
+  'phare-ar-men': [
+    { src: LOCAL('phare-ar-men.webp'), alt: 'Le phare d\'Ar-Men au milieu de la mer, sur la chaussée de Sein', credit: TEAM },
+    { src: LOCAL('phare-ar-men-gravure-2.webp'), alt: 'Coupe du phare d\'Ar-Men : les étages des gardiens empilés dans la tour, sur son rocher. Gravure du XIXe siècle.', credit: 'Dessin de Sellier, gravure du XIXe siècle, domaine public' },
+  ],
   'phare-kereon': { src: LOCAL('phare-kereon.webp'), alt: 'Le phare de Kéréon en pleine mer, dans le passage du Fromveur', credit: TEAM },
   'phare-ile-vierge': { src: LOCAL('phare-ile-vierge.webp'), alt: 'Le grand phare de l\'île Vierge et l\'ancien phare blanc, face aux abers', credit: TEAM },
   'phare-eckmuhl': { src: LOCAL('phare-eckmuhl.webp'), alt: 'Le phare d\'Eckmühl au-dessus du port de Saint-Pierre à Penmarc\'h', credit: TEAM },

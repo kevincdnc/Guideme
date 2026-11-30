@@ -158,6 +158,18 @@ function Gallery({ items, onOpen, variant }) {
 }
 
 // Film d'archives : fiche technique et résumé au-dessus du lecteur intégré (lecteur officiel de l'hébergeur)
+// Vidéo hébergée ailleurs (lecteur officiel Facebook…) : rien n'est chargé avant le clic (perfs, traceurs)
+function EmbedVideo({ v }) {
+  const [on, setOn] = useState(false);
+  if (on) return <iframe className="video-embed" src={v.embed} title={v.title} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen loading="lazy" />;
+  return (
+    <button type="button" className="video-embed video-facade" onClick={() => setOn(true)} aria-label={`Lire la vidéo : ${v.title}`}>
+      <span className="video-facade-play"><Icon name="play" size={22} /></span>
+      <span className="video-facade-note">Lecteur Facebook, chargé au clic</span>
+    </button>
+  );
+}
+
 function FilmBlock({ film }) {
   return (
     <section id="sec-film" data-nav="film" className="section film">
@@ -800,8 +812,8 @@ function MediaTabs({ place, onOpen }) {
       {cur.id === 'videos' ? (
         <div className="videos media-grid">
           {list.map((v) => (
-            <figure key={v.title} className="video">
-              <video controls preload="none" poster={v.poster} playsInline>{v.sources.map((x) => <source key={x.src} src={x.src} type={x.type} />)}</video>
+            <figure key={v.title} className={`video${v.vertical ? ' video--vertical' : ''}`}>
+              {v.embed ? <EmbedVideo v={v} /> : <video controls preload="none" poster={v.poster} playsInline>{v.sources.map((x) => <source key={x.src} src={x.src} type={x.type} />)}</video>}
               <figcaption><strong>{v.title}</strong><span>{v.caption}</span><a href={v.page} target="_blank" rel="noreferrer" className="credit-link">{v.credit} <Icon name="external" size={12} /></a></figcaption>
             </figure>
           ))}
