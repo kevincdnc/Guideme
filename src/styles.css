@@ -4569,3 +4569,7 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .modal-action--share svg { opacity: 1 !important; }
 .modal-action--share { color: var(--ink) !important; }
 .guide-actions .fav-btn svg, .bar-actions .fav-btn svg { width: 22px !important; height: 22px !important; }
+/* Nom de la distinction : toujours plus petit et plus discret que la commune et le type (hiérarchie) */
+.idc-rows dd.idc-labels .idc-prot-name, .idc-rows dd.idc-labels .idc-prot-name.is-long { font-size: 12.5px !important; font-weight: 500; color: var(--ink-3) !important; }
+/* Accessibilité (sous la carte) : pointillés en dessous plutôt qu'au-dessus */
+.idc > .idc-map + .idc-access { border-top: 0 !important; border-bottom: 1px dashed rgba(17,17,17,.16); margin-top: 4px; margin-bottom: 0; }
