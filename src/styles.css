@@ -4698,3 +4698,15 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .pv-cloud--3 { right: -80px; top: 62%; transform: scaleX(-1); }
 .map-preview-sky.is-out .pv-cloud--0, .map-preview-sky.is-out .pv-cloud--2 { transform: translateX(-120%) scale(1.3); opacity: 0; }
 .map-preview-sky.is-out .pv-cloud--1, .map-preview-sky.is-out .pv-cloud--3 { transform: translateX(120%) scale(1.3) scaleX(-1); opacity: 0; }
+
+/* Carte d'identité (retours) : commune sans icône sur une ligne ; distinction en noir et gras (plus petite) ;
+   carte un peu moins large (boutons + / − plus près du bord) ; adresse resserrée */
+.idc-rows dd { min-width: 0; }
+.idc-rows > div:has(> dt:first-child) dd:not(.idc-labels) { white-space: nowrap; }
+.idc-rows dd.idc-labels .idc-prot-name, .idc-rows dd.idc-labels .idc-prot-name.is-long { color: var(--ink) !important; font-weight: 600 !important; }
+.idc .idc-map { margin-left: -4px !important; margin-right: -4px !important; }
+.idc .minimap .maplibregl-ctrl-top-right .maplibregl-ctrl { margin: 6px 6px 0 0 !important; }
+.idc .place-address { margin-top: 8px !important; align-items: center !important; }
+.idc .place-address > svg { margin-top: 0 !important; }
+.idc .go-wrap { margin-top: 10px !important; }
+.idc > .idc-map + .idc-access + .place-address { margin-top: 8px !important; }

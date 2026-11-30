@@ -659,7 +659,7 @@ function IdentityCard({ place, onRoute }) {
             </span></dd>
           )}
         </div>
-        <div><dt>Commune</dt><dd>{commune}{addr?.cp ? <span className="idc-cp"> </span> : null}<span className="idc-ico idc-ico--tack"><MarkerPin size={18} /></span></dd></div>
+        <div><dt>Commune</dt><dd>{commune}{addr?.cp ? <span className="idc-cp"> </span> : null}</dd></div>
         {type && <div><dt>Type</dt><dd>{type.label}<span className="idc-ico"><TypeIcon name={type.type} size={18} /></span></dd></div>}
         {prots.length > 0 && (
           <div><dt>{prots.length > 1 ? 'Distinctions' : 'Distinction'}</dt><dd className="idc-labels">
