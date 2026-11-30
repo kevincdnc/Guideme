@@ -4374,3 +4374,11 @@ details.sources[open] > summary { margin-bottom: 8px; }
 
 /* Carte d'identité : drapeau un peu plus petit */
 .idc-bigflag { width: 30px !important; height: 22px !important; }
+
+/* ===== Distinctions : icônes fournies (couleur dans la carte d'identité, gris dans l'info-bulle de la carte) ===== */
+.prot-logo, .prot-mono { display: inline-grid; place-items: center; line-height: 0; }
+.prot-logo svg, .prot-mono svg { width: 100%; height: 100%; display: block; }
+.idc-label .prot-logo { width: 22px; height: 22px; }
+.pop-logo .prot-logo { width: 22px; height: 22px; }
+.gm-pop-badges .gm-pop-badge { color: #a3a3a3 !important; }
+.gm-pop-badges .gm-pop-badge svg { opacity: 1 !important; }

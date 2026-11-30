@@ -14,7 +14,7 @@ export default {
   coords: [-4.5935, 48.0755],
   category: 'Réserve naturelle · Oiseaux',
   labels: ['Bretagne Vivante', 'Accès libre et gratuit'],
-  protections: [],
+  protections: [{ type: 'natura2000', detail: 'ZSC et ZPS du Cap Sizun' }],
   teaser:
     "Ici, ce sont les oiseaux qui ont gagné : en 1959, des naturalistes ont arraché ces falaises aux chasseurs pour en faire l'une des premières réserves naturelles de France. Fulmars, guillemots, craves et faucons pèlerins y nichent toujours. Prends tes jumelles et suis le sentier.",
   hero: {

@@ -14,7 +14,7 @@ export default {
   coords: [-4.4872, 48.041],
   category: 'Petite cité de caractère',
   labels: ['Petite Cité de Caractère', 'Best Tourism Village 2025'],
-  protections: [{ type: 'mh-classe', detail: '1862' }],
+  protections: [{ type: 'mh-classe', detail: '1862' }, { type: 'pcc' }],
   teaser:
     "Une flèche de pierre si belle qu'elle a servi de modèle à la cathédrale de Quimper, des ruelles pavées qui dégringolent vers le Goyen et un village couronné par l'ONU en 2025, une première en France. Pose ta voiture et suis les rues Chères.",
   hero: {
