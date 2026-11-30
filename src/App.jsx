@@ -580,8 +580,20 @@ function TagBar({ value, onChange, places, wrap, query, onQuery, visitedCount = 
     setSec(id);
     m.scrollTo({ top: id === 'type' ? 0 : el.offsetTop - secOffset(), behavior: 'smooth' });
   };
+  // Hauteur du menu : il s'arrête sous « Cornouaille » (le reste défile), sans dépasser l'écran
+  const [menuH, setMenuH] = useState(null);
+  useEffect(() => {
+    if (!open) { setMenuH(null); return; }
+    requestAnimationFrame(() => {
+      const m = menuRef.current; const last = m?.querySelector('[data-sec="zone"] .tag-menu-zone:last-child > .tag-menu-item');
+      if (!m || !last) return;
+      const pad = parseFloat(getComputedStyle(m).paddingBottom) || 0;
+      setMenuH(last.offsetTop + last.offsetHeight + pad + 4);
+    });
+  }, [open]);
   const onMenuScroll = () => {
     const m = menuRef.current; if (!m) return;
+    m.classList.toggle('is-scrolled', m.scrollTop > 2);
     let cur = 'type';
     m.querySelectorAll('[data-sec]').forEach((el) => { if (el.offsetTop - secOffset() - 24 <= m.scrollTop) cur = el.dataset.sec; });
     if (m.scrollTop > 0 && m.scrollTop + m.clientHeight >= m.scrollHeight - 2) cur = 'prot';
@@ -663,7 +675,7 @@ function TagBar({ value, onChange, places, wrap, query, onQuery, visitedCount = 
         <Icon name="plus" size={16} stroke={2.4} />
       </button>}
       {open && (
-        <div className="tag-menu" role="menu" style={menuPos || undefined} ref={menuRef} onScroll={onMenuScroll}>
+        <div className="tag-menu" role="menu" style={menuPos || menuH ? { ...(menuPos || {}), ...(menuH ? { maxHeight: menuPos?.maxHeight ? `min(${menuPos.maxHeight}, ${menuH}px)` : `${menuH}px` } : {}) } : undefined} ref={menuRef} onScroll={onMenuScroll}>
           <button role="menuitemcheckbox" aria-checked={legend} className={`tag-menu-legend ${legend ? 'is-on' : ''}`} onClick={() => onLegend?.(!legend)}>
             <span className="tag-menu-legend-ico"><TypeIcon name="legende" size={18} /></span>
             <span className="tag-menu-legend-txt"><strong>Légendaires uniquement</strong></span>

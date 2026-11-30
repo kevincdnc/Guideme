@@ -4544,3 +4544,11 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .idc-rows dd.idc-labels { min-width: 0; flex: 1 1 auto; justify-content: flex-end; }
 .idc-rows dd.idc-labels .idc-prot-name { white-space: normal; text-align: right; line-height: 1.3; min-width: 0; }
 .idc-rows > div > dt { flex: none; }
+/* Menu « + » : ombre sous les onglets seulement quand la liste défile ; plus d'air sous les onglets ; sections sans traits */
+.tag-menu .tag-menu-tabs { box-shadow: 0 0 0 6px #fff !important; transition: box-shadow .15s; }
+.tag-menu.is-scrolled .tag-menu-tabs { box-shadow: 0 0 0 6px #fff, 0 12px 12px -8px rgba(17,17,17,.14) !important; }
+.tag-menu-tabs { margin-bottom: 14px !important; }
+.tag-menu-sec + .tag-menu-sec { border-top: 0 !important; margin-top: 6px; padding-top: 8px; }
+.tag-menu-sec:first-of-type .tag-menu-title { margin-top: 2px; }
+.tag-menu .tag-menu-tabs { box-shadow: 0 0 0 6px #fff, 0 8px 0 6px #fff !important; }
+.tag-menu.is-scrolled .tag-menu-tabs { box-shadow: 0 0 0 6px #fff, 0 8px 0 6px #fff, 0 22px 14px -10px rgba(17,17,17,.12) !important; }
