@@ -23,6 +23,18 @@ const save = () => {
   fs.writeFileSync(OUT, JSON.stringify(prev, null, 1) + '\n');
 };
 save();
+// Repli : page HTML de l'API REST (révision dans l'en-tête ETag), paragraphes et listes sans les notes
+function fromHtml(t) {
+  const out = execFileSync('curl', ['-s', '-m', '40', '-A', UA, '-D', '-', `https://fr.wikipedia.org/api/rest_v1/page/html/${encodeURIComponent(t.replace(/ /g, '_'))}`], { encoding: 'utf8', maxBuffer: 1 << 26 });
+  const i = out.indexOf('\r\n\r\n'); const head = out.slice(0, i); const html = out.slice(i + 4);
+  if (!/^HTTP\/\S+ 200/m.test(head)) return null;
+  const rev = (head.match(/etag:\s*W?\/?"?(\d+)/i) || [])[1];
+  const titre = ((html.match(/<title>([^<]*)<\/title>/) || [])[1] || t).replace(/&#39;/g, "'");
+  const body = html.replace(/<(style|script)[\s\S]*?<\/\1>/g, '').replace(/<sup[^>]*class="[^"]*(reference|mw-ref)[^"]*"[\s\S]*?<\/sup>/g, '');
+  const blocks = [...body.matchAll(/<(p|li|h[2-4])[^>]*>([\s\S]*?)<\/\1>/g)].map((m) => m[2].replace(/<[^>]+>/g, '').replace(/&nbsp;|&#160;/g, ' ').replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/\s+/g, ' ').trim()).filter((x) => x.length > 1);
+  const texte = blocks.join('\n');
+  return texte.length > 200 ? { titre, revision: rev ? Number(rev) : undefined, recupere: new Date().toISOString().slice(0, 10), texte, via: 'html' } : null;
+}
 for (const t of titles) {
   if (prev.articles[t]) continue;
   const url = `https://fr.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=extracts|revisions&rvprop=timestamp|ids&explaintext=1&redirects=1&titles=${encodeURIComponent(t)}`;
@@ -30,7 +42,9 @@ for (const t of titles) {
     // curl : passe par le proxy de l'environnement (le fetch de Node ne le fait pas)
     const raw = execFileSync('curl', ['-s', '-m', '30', '-A', UA, '-w', '\n%{http_code}', url], { encoding: 'utf8', maxBuffer: 1 << 26 });
     const code = raw.slice(raw.lastIndexOf('\n') + 1);
-    if (code === '429') { console.log('limite atteinte, pause…', t); await sleep(60000 * (tries + 1)); continue; }
+    if (code === '429') { // API limitée : on se rabat sur le HTML public de l'article (texte des paragraphes)
+      const fb = fromHtml(t); if (fb) { prev.articles[t] = fb; console.log('ok (html)', t, `${fb.texte.length} car.`); save(); break; }
+      console.log('limite atteinte, pause…', t); await sleep(60000 * (tries + 1)); continue; }
     const j = JSON.parse(raw.slice(0, raw.lastIndexOf('\n')));
     const page = j.query?.pages?.[0];
     if (!page || page.missing) { console.log('introuvable :', t); break; }
@@ -39,7 +53,7 @@ for (const t of titles) {
     save(); // enregistré au fur et à mesure
     break;
   }
-  await sleep(20000);
+  await sleep(3000);
 }
 // Fiche → articles de référence
 prev.fiches = Object.fromEntries(PLACES.filter((p) => p.available).map((p) => [p.id, (p.sources || [])
