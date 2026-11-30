@@ -4396,11 +4396,19 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .gm-pop-badges .gm-tip.gm-tip--prot { left: auto !important; right: 0 !important; bottom: calc(100% + 10px) !important; transform: none !important;
   flex-direction: row; align-items: center; gap: 11px; width: max-content; max-width: 100%; padding: 10px 14px 10px 11px; border-radius: 12px !important; white-space: nowrap; text-align: left; }
 .gm-has-pop:hover > .gm-tip--prot { display: flex; }
-.gm-tip--prot .gm-tip-logo { flex: none; width: 32px; height: 32px; display: grid; place-items: center; }
-.map .gm-marker.is-available:hover .gm-pop-badges .gm-pop-badge .gm-tip--prot .gm-tip-logo svg, .map[data-badges] .gm-marker.is-available:hover .gm-pop-badges .gm-pop-badge .gm-tip--prot .gm-tip-logo svg { width: 32px !important; height: 32px !important; color: var(--prot, #fff) !important; opacity: 1 !important; }
-.gm-tip--prot .gm-tip-body { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
-.gm-tip--prot b { color: #fff !important; font-size: 13px; line-height: 1.2; }
-.gm-tip--prot em { font-style: normal; font-size: 11px; font-weight: 400; color: rgba(255,255,255,.55); line-height: 1.2; }
+.ptip .ptip-logo { flex: none; width: 32px; height: 32px; display: grid; place-items: center; }
+.map .gm-marker .gm-pop-badges .gm-pop-badge .ptip .ptip-logo svg, .idc-labels .idc-label .ptip .ptip-logo svg { width: 32px !important; height: 32px !important; opacity: 1 !important; filter: none !important; }
+.ptip .ptip-body { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.ptip b { color: #fff !important; font-size: 13px; font-weight: 700; line-height: 1.2; }
+.ptip em { font-style: normal; font-size: 11px; font-weight: 400; color: rgba(255,255,255,.55); line-height: 1.2; }
+.ptip small { display: block; font-size: 11.5px; line-height: 1.4; font-weight: 400; color: rgba(255,255,255,.55) !important; }
+.ptip small.ptip-what { color: rgba(255,255,255,.8) !important; font-weight: 500; margin-top: 2px; }
+/* Fiche (carte d'identité) : même info-bulle que la carte, plus d'informations */
+.idc-hover .pop.pop--prot { flex-direction: row; align-items: flex-start; gap: 11px; width: 270px; min-width: 0; padding: 11px 14px 12px 11px; border-radius: 12px; white-space: normal; text-align: left; background: #000; border: 1px solid rgba(255,255,255,.16); box-shadow: 0 10px 26px rgba(0,0,0,.35); }
+.idc-hover .pop.pop--prot::before { display: none; }
+/* Popover de la carte : petits logos gris +4 px */
+.map .gm-marker.is-available:hover .gm-pop-badges .gm-pop-badge { width: 24px !important; height: 24px !important; }
+.map .gm-marker.is-available:hover .gm-pop-badges .gm-pop-badge > svg { width: 22px !important; height: 22px !important; }
 
 /* Menu « + » : filtre par territoire (drapeaux des grands pays, puis de leurs pays) */
 .tag-menu { max-height: calc(100vh - 120px); overflow-y: auto; overscroll-behavior: contain; }
@@ -4452,3 +4460,7 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .tag-prot-logo { width: 18px; height: 18px; display: inline-grid; place-items: center; border-radius: 4px; background: #fff; }
 .tag-prot-logo .prot-logo, .tag-prot-logo svg { width: 16px; height: 16px; display: block; }
 .tag.tag--prot svg:last-child { opacity: .7; }
+/* Fiche : l'info-bulle des distinctions reste au même endroit, quelle que soit l'icône survolée */
+.idc-rows dd.idc-labels { position: relative; }
+.idc-rows dd.idc-labels .idc-label.idc-hover { position: static; }
+.idc-rows dd.idc-labels .idc-label.idc-hover .pop.pop--prot { right: 0; top: calc(100% + 8px); }

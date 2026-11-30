@@ -7,7 +7,7 @@ import Brand from './Brand.jsx';
 import Hermine from './Hermine.jsx';
 import { TerritoryFlag } from './Territory.jsx';
 import { sectionImages } from '../lib/sectionImages.js';
-import { protectionsOf, PROT_TYPES, Logo as ProtLogo, tipOf } from './Protections.jsx';
+import { protectionsOf, PROT_TYPES, Logo as ProtLogo, ProtTip, tipOf } from './Protections.jsx';
 import TypeIcon from './TypeIcon.jsx';
 import { ADDRESSES } from '../data/addresses.js';
 
@@ -614,12 +614,7 @@ function IdentityCard({ place, onRoute }) {
             {prots.map((x) => (
               <span key={x.type + (x.detail || '')} className="idc-label idc-hover" tabIndex={0} aria-label={tipOf(x)}>
                 <ProtLogo type={x.type} />
-                <span className="pop" role="tooltip">
-                  <span className="pop-row">
-                    <span className="pop-logo"><ProtLogo type={x.type} /></span>
-                    <span><b>{[PROT_TYPES[x.type].label, PROT_TYPES[x.type].sub].filter(Boolean).join(' ')}</b>{x.detail && <small>{/^\d{4}$/.test(x.detail) ? `depuis ${x.detail}` : x.detail}</small>}</span>
-                  </span>
-                </span>
+                <ProtTip x={x} />
               </span>
             ))}
           </dd></div>
