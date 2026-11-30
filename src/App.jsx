@@ -516,13 +516,14 @@ function AccountPage({ visited, wanted, onClose, onOpen }) {
 function TagBar({ value, onChange, places, wrap, query, onQuery, visitedCount = 0, wantedCount = 0, statusInMenu = false, zone = null, onZone, legend = false, onLegend }) {
   const [open, setOpen] = useState(false);
   const moreRef = useRef(null);
+  const menuRef = useRef(null);
   // Sur ordinateur, le menu s'ouvre sur la carte, juste à droite du bouton « + » (aligné sur son haut)
   const [menuPos, setMenuPos] = useState(null);
   useEffect(() => {
     if (!open || !moreRef.current || window.innerWidth < 900) { setMenuPos(null); return; }
     const side = moreRef.current.closest('.sidebar');
     // à droite de la barre latérale (sur la carte), aligné sur le haut du bouton « + »
-    const place = () => { const r = moreRef.current.getBoundingClientRect(); const right = side ? side.getBoundingClientRect().right : r.right; setMenuPos({ top: `${r.top}px`, left: `${right + 24}px` }); };
+    const place = () => { const r = moreRef.current.getBoundingClientRect(); const right = side ? side.getBoundingClientRect().right : r.right; setMenuPos({ top: `${r.top}px`, left: `${right + 24}px`, maxHeight: `${Math.max(240, window.innerHeight - r.top - 16)}px` }); };
     place();
     side?.addEventListener('scroll', place, { passive: true });
     return () => side?.removeEventListener('scroll', place);
@@ -595,19 +596,12 @@ function TagBar({ value, onChange, places, wrap, query, onQuery, visitedCount = 
         <Icon name="plus" size={16} stroke={2.4} />
       </button>}
       {open && (
-        <div className="tag-menu" role="menu" style={menuPos || undefined}>
+        <div className="tag-menu" role="menu" style={menuPos || undefined} ref={menuRef}>
           <button role="menuitemcheckbox" aria-checked={legend} className={`tag-menu-legend ${legend ? 'is-on' : ''}`} onClick={() => onLegend?.(!legend)}>
             <span className="tag-menu-legend-ico"><TypeIcon name="legende" size={18} /></span>
             <span className="tag-menu-legend-txt"><strong>Légendaires uniquement</strong><small>Les spots les plus extraordinaires, tous types confondus</small></span>
             <i className="tag-switch" aria-hidden="true" />
           </button>
-          <button role="menuitemradio" aria-checked={value === 'visited'} className={`tag-menu-item tag-menu-item--visited ${value === 'visited' ? 'is-active' : ''}`} onClick={() => pick(value === 'visited' ? null : 'visited')}>
-            <Icon name="check" size={16} stroke={2.8} /> <span>Mes lieux visités</span> <b>{visitedCount}</b>
-          </button>
-          <button role="menuitemradio" aria-checked={value === 'wanted'} className={`tag-menu-item tag-menu-item--wanted ${value === 'wanted' ? 'is-active' : ''}`} onClick={() => pick(value === 'wanted' ? null : 'wanted')}>
-            <Icon name="star" size={16} stroke={2.2} /> <span>Ma to-do list</span> <b>{wantedCount}</b>
-          </button>
-          <hr className="tag-menu-sep" />
           {menuTags.map((t) => (
             <button key={t.id} role="menuitemradio" aria-checked={value === t.id} className={`tag-menu-item ${value === t.id ? 'is-active' : ''}`} onClick={() => pick(value === t.id ? null : t.id)}>
               <TypeIcon name={t.type} size={17} /> <span>{t.label}</span> <b>{count(t.id)}</b>
@@ -620,7 +614,12 @@ function TagBar({ value, onChange, places, wrap, query, onQuery, visitedCount = 
               {GRANDS_PAYS.map((g) => (
                 <div key={g.id} className="tag-menu-zone">
                   <button role="menuitemradio" aria-checked={zone === g.id} aria-expanded={zoneBig?.id === g.id} className={`tag-menu-item tag-menu-item--zone ${zone === g.id ? 'is-active' : ''} ${zoneBig?.id === g.id ? 'is-open' : ''}`}
-                    onClick={() => onZone?.(zone === g.id ? null : g)}>
+                    onClick={(e) => {
+                      const btn = e.currentTarget;
+                      onZone?.(zone === g.id ? null : g);
+                      // le grand pays remonte en haut du menu : ses pays sont visibles juste en dessous
+                      requestAnimationFrame(() => menuRef.current?.scrollTo({ top: btn.offsetTop - 8, behavior: 'smooth' }));
+                    }}>
                     <span className="tag-menu-flag"><TerritoryFlag region={g} /></span> <span>{g.label}</span> <b>{zoneCount(g)}</b>
                   </button>
                   {zoneBig?.id === g.id && (
@@ -637,6 +636,14 @@ function TagBar({ value, onChange, places, wrap, query, onQuery, visitedCount = 
               ))}
             </>
           )}
+          {/* Mes lieux visités et ma to-do list : tout en bas du menu */}
+          <hr className="tag-menu-sep" />
+          <button role="menuitemradio" aria-checked={value === 'visited'} className={`tag-menu-item tag-menu-item--visited ${value === 'visited' ? 'is-active' : ''}`} onClick={() => pick(value === 'visited' ? null : 'visited')}>
+            <Icon name="check" size={16} stroke={2.8} /> <span>Mes lieux visités</span> <b>{visitedCount}</b>
+          </button>
+          <button role="menuitemradio" aria-checked={value === 'wanted'} className={`tag-menu-item tag-menu-item--wanted ${value === 'wanted' ? 'is-active' : ''}`} onClick={() => pick(value === 'wanted' ? null : 'wanted')}>
+            <Icon name="star" size={16} stroke={2.2} /> <span>Ma to-do list</span> <b>{wantedCount}</b>
+          </button>
           {q && (() => { const n = places.filter((p) => searchText(p).includes(q)).length; return <p className="tag-menu-note">{n ? `${n} spot${n > 1 ? 's' : ''} trouvé${n > 1 ? 's' : ''}, affiché${n > 1 ? 's' : ''} dans la liste.` : 'Aucun spot trouvé.'}</p>; })()}
         </div>
       )}
