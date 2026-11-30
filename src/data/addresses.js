@@ -9,6 +9,8 @@ export const ADDRESSES = {
   'ile-de-sein': { line: 'Île de Sein', cp: '29990', commune: 'Île-de-Sein' },
   'locronan': { line: 'Place de l\'Église', cp: '29180', commune: 'Locronan' },
   'menez-dregan': { line: 'Site de Menez Dregan', cp: '29780', commune: 'Plouhinec' },
+  'pont-croix': { line: 'Place de l\'Église', cp: '29790', commune: 'Pont-Croix' },
+  'reserve-cap-sizun': { line: 'Réserve du Cap Sizun', cp: '29770', commune: 'Goulien' },
   'pointe-du-millier': { line: 'Pointe du Millier', cp: '29790', commune: 'Beuzec-Cap-Sizun' },
   'pointe-du-raz': { line: 'Pointe du Raz', cp: '29770', commune: 'Plogoff' },
   'pointe-du-van': { line: 'Pointe du Van', cp: '29770', commune: 'Cléden-Cap-Sizun' },

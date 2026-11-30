@@ -6,6 +6,8 @@ import pointeDuVan from './places/pointe-du-van.js';
 import audierne from './places/audierne.js';
 import menezDregan from './places/menez-dregan.js';
 import pointeDuMillier from './places/pointe-du-millier.js';
+import reserveCapSizun from './places/reserve-cap-sizun.js';
+import pontCroix from './places/pont-croix.js';
 import ileDeSein from './places/ile-de-sein.js';
 import locronan from './places/locronan.js';
 import douarnenez from './places/douarnenez.js';
@@ -73,7 +75,7 @@ export const GRANDS_PAYS = [
   ] },
   // Drapeaux des pays de Cornouaille : format presque carré (sq), coins arrondis compris dans le dessin
   { id: 'cornouaille', label: 'Cornouaille', color: '#2D5FF2', flag: true, pays: [
-    { id: 'cap-sizun', label: 'Cap Sizun', color: '#0173BC', flag: true, sq: true, ids: ['pointe-du-raz', 'phare-vieille', 'baie-des-trepasses', 'pointe-du-van', 'phare-tevennec', 'audierne', 'menez-dregan', 'pointe-du-millier', 'ile-de-sein', 'phare-sein', 'phare-ar-men'] },
+    { id: 'cap-sizun', label: 'Cap Sizun', color: '#0173BC', flag: true, sq: true, ids: ['pointe-du-raz', 'phare-vieille', 'baie-des-trepasses', 'pointe-du-van', 'phare-tevennec', 'audierne', 'menez-dregan', 'pointe-du-millier', 'reserve-cap-sizun', 'pont-croix', 'ile-de-sein', 'phare-sein', 'phare-ar-men'] },
     { id: 'pays-bigouden', label: 'Pays Bigouden', color: '#E20612', flag: true, sq: true, ids: ['phare-eckmuhl'] },
     { id: 'penn-sardin', label: 'Penn Sardin', color: '#F2B705', flag: true, sq: true, ids: ['douarnenez'] },
     { id: 'porzay', label: 'Porzay', color: '#006AB3', flag: false, ids: ['locronan'] },
@@ -114,7 +116,7 @@ export const RANK = ['pointe-du-raz', 'phare-ile-vierge', 'phare-ar-men', 'phare
   'pointe-du-van', 'baie-des-trepasses', 'pont-aven', 'phare-kermorvan', 'phare-stiff', 'phare-penfret', 'phare-sein', 'douarnenez',
   'audierne', 'phare-four', 'phare-pierres-noires', 'phare-batz', 'phare-trezien', 'phare-portzic', 'pointe-du-millier'];
 
-export const PLACES = withDrafts([pointeDuRaz, baieDesTrepasses, pointeDuVan, ileDeSein, audierne, menezDregan, pointeDuMillier, douarnenez, locronan, phareEckmuhl, concarneau, pontAven, phareArMen, phareTevennec, phareVieille, phareSein, phareKereon, phareJument, phareCreach, phareStiff, phareFour, pharePierresNoires, phareIleVierge, phareSaintMathieu, pharePetitMinou, phareTrezien, phareBatz, pharePortzic, pharePenfret, phareKermorvan, ...SOON].map(withHero)).map((p) =>
+export const PLACES = withDrafts([pointeDuRaz, baieDesTrepasses, pointeDuVan, ileDeSein, audierne, menezDregan, pointeDuMillier, reserveCapSizun, pontCroix, douarnenez, locronan, phareEckmuhl, concarneau, pontAven, phareArMen, phareTevennec, phareVieille, phareSein, phareKereon, phareJument, phareCreach, phareStiff, phareFour, pharePierresNoires, phareIleVierge, phareSaintMathieu, pharePetitMinou, phareTrezien, phareBatz, pharePortzic, pharePenfret, phareKermorvan, ...SOON].map(withHero)).map((p) =>
   p.available ? { ...p, region: REGION_OF[p.id], readingMinutes: readingMinutes(p) } : p,
 );
 
