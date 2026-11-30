@@ -25,15 +25,19 @@ const save = () => {
 save();
 // Repli : page HTML de l'API REST (révision dans l'en-tête ETag), paragraphes et listes sans les notes
 function fromHtml(t) {
-  const out = execFileSync('curl', ['-s', '-m', '40', '-A', UA, '-D', '-', `https://fr.wikipedia.org/api/rest_v1/page/html/${encodeURIComponent(t.replace(/ /g, '_'))}`], { encoding: 'utf8', maxBuffer: 1 << 26 });
-  const i = out.indexOf('\r\n\r\n'); const head = out.slice(0, i); const html = out.slice(i + 4);
-  if (!/^HTTP\/\S+ 200/m.test(head)) return null;
-  const rev = (head.match(/etag:\s*W?\/?"?(\d+)/i) || [])[1];
-  const titre = ((html.match(/<title>([^<]*)<\/title>/) || [])[1] || t).replace(/&#39;/g, "'");
-  const body = html.replace(/<(style|script)[\s\S]*?<\/\1>/g, '').replace(/<sup[^>]*class="[^"]*(reference|mw-ref)[^"]*"[\s\S]*?<\/sup>/g, '');
-  const blocks = [...body.matchAll(/<(p|li|h[2-4])[^>]*>([\s\S]*?)<\/\1>/g)].map((m) => m[2].replace(/<[^>]+>/g, '').replace(/&nbsp;|&#160;/g, ' ').replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/\s+/g, ' ').trim()).filter((x) => x.length > 1);
-  const texte = blocks.join('\n');
-  return texte.length > 200 ? { titre, revision: rev ? Number(rev) : undefined, recupere: new Date().toISOString().slice(0, 10), texte, via: 'html' } : null;
+  for (const base of ['https://fr.wikipedia.org/api/rest_v1/page/html/', 'https://fr.wikipedia.org/wiki/']) {
+    const raw = execFileSync('curl', ['-s', '-m', '40', '-A', UA, '-w', '\n%{http_code}', base + encodeURIComponent(t.replace(/ /g, '_'))], { encoding: 'utf8', maxBuffer: 1 << 26 });
+    if (raw.slice(raw.lastIndexOf('\n') + 1) !== '200') continue;
+    const html = raw.slice(0, raw.lastIndexOf('\n'));
+    const rev = (html.match(/"wgRevisionId":(\d+)/) || html.match(/mw:pageId[\s\S]{0,200}?revision\/(\d+)/) || html.match(/oldid=(\d+)/) || [])[1];
+    const titre = ((html.match(/<title>([^<]*)<\/title>/) || [])[1] || t).replace(/&#39;/g, "'").replace(/ — Wikipédia$/, '');
+    const start = html.indexOf('mw-parser-output'); const part = start > 0 ? html.slice(start) : html;
+    const body = part.replace(/<(style|script)[\s\S]*?<\/\1>/g, '').replace(/<sup[^>]*class="[^"]*(reference|mw-ref)[^"]*"[\s\S]*?<\/sup>/g, '');
+    const blocks = [...body.matchAll(/<(p|li|h[2-4])[^>]*>([\s\S]*?)<\/\1>/g)].map((m) => m[2].replace(/<[^>]+>/g, '').replace(/&nbsp;|&#160;/g, ' ').replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/\s+/g, ' ').trim()).filter((x) => x.length > 1);
+    const texte = blocks.join('\n');
+    if (texte.length > 200) return { titre, revision: rev ? Number(rev) : undefined, recupere: new Date().toISOString().slice(0, 10), texte, via: 'html' };
+  }
+  return null;
 }
 for (const t of titles) {
   if (prev.articles[t]) continue;
