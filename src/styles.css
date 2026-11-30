@@ -4710,3 +4710,36 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .idc .place-address > svg { margin-top: 0 !important; }
 .idc .go-wrap { margin-top: 10px !important; }
 .idc > .idc-map + .idc-access + .place-address { margin-top: 8px !important; }
+
+/* ===== Mobile : feuille carte / liste (option A) ===== */
+.sheet-handle, .sheet-head, .sheet-list, .sheet-mapbtn { display: none; }
+@media (max-width: 899px) {
+  .sheet-handle { display: block; width: 100%; height: 22px; margin: -6px 0 2px; padding: 0; background: none; border: 0; touch-action: none; cursor: grab; }
+  .sheet-handle i { display: block; width: 42px; height: 5px; margin: 8px auto 0; border-radius: 5px; background: rgba(17,17,17,.3); }
+  .rail-wrap.is-list { position: fixed; top: 76px; bottom: 0; z-index: 9; display: flex; flex-direction: column; padding: 6px 0 0; background: #faf9f6 !important;
+    border-radius: 18px 18px 0 0; box-shadow: 0 -10px 30px rgba(17,17,17,.18); animation: sheetUp .28s cubic-bezier(.2,.8,.2,1) both; }
+  @keyframes sheetUp { from { transform: translateY(40%); opacity: .6; } to { transform: none; opacity: 1; } }
+  .rail-wrap.is-list .sheet-handle { margin: 0 0 2px; }
+  .sheet-head { display: block; margin: 0 16px 10px; font-size: 14px; color: var(--ink-3); }
+  .sheet-head b { font-family: var(--font-title); font-size: 18px; color: var(--ink); margin-right: 4px; }
+  .sheet-list { display: flex; flex-direction: column; gap: 8px; flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 4px 12px calc(90px + var(--safe-bottom, 0px)); }
+  .sheet-list .place-card { flex: none; width: 100%; }
+  .sheet-mapbtn { display: inline-flex; align-items: center; gap: 7px; position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(20px + var(--safe-bottom, 0px)); z-index: 10;
+    height: 44px; padding: 0 20px; border-radius: 999px; border: 0; background: #111; color: #fff; font: 700 14px var(--font); box-shadow: 0 8px 22px rgba(0,0,0,.3); }
+  .rail-wrap.is-list .tag-menu { bottom: auto; top: calc(100% + 6px); }
+
+  /* Barre GuideMe : un peu plus haute, moins arrondie ; compteur plus grand ; avatar plus léger */
+  .topbar { height: 62px !important; border-radius: 8px !important; padding: 0 10px 0 16px !important; }
+  .topbar .progress-btn { height: 44px !important; padding: 0 12px 0 9px !important; gap: 8px; }
+  .topbar .progress-flag { height: 20px !important; }
+  .topbar .progress-pct { font-size: 18px !important; padding-right: 2px; }
+  .topbar .progress-pct small { font-size: 11px !important; margin-left: 1px; }
+  .topbar .profile-btn { width: 40px !important; height: 40px !important; border-width: 1px !important; border-color: rgba(255,255,255,.22) !important; }
+
+  /* Popover au tap : distinctions de retour (petits logos gris à droite du nom) */
+  .map .gm-marker.is-available.is-pop .gm-pop-head { display: flex !important; align-items: center; justify-content: space-between; gap: 8px; min-width: 0; }
+  .map .gm-marker.is-available.is-pop .gm-pop-badges { display: inline-flex !important; gap: 5px; flex: none; margin: 0 !important; height: auto !important; }
+  .map .gm-marker.is-available.is-pop .gm-pop-badges .gm-pop-badge { width: 18px !important; height: 18px !important; background: none !important; color: #a3a3a3 !important; display: grid; place-items: center; }
+  .map .gm-marker.is-available.is-pop .gm-pop-badges .gm-pop-badge > svg { width: 17px !important; height: 17px !important; opacity: 1 !important; }
+  .map .gm-marker.is-available.is-pop .gm-pop-name { min-width: 0; }
+}

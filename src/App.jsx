@@ -1104,6 +1104,25 @@ export default function App() {
 
   // Carrousel mobile : la carte centrée devient la sélection
   const onRailScroll = useRef(null);
+  // Feuille mobile : 'map' (carrousel) ou 'list' (liste plein écran). Poignée : toucher = bascule,
+  // glisser vers le haut = liste, vers le bas = carte. Dans la liste, glisser vers le bas en haut de liste = carte.
+  const [sheet, setSheet] = useState('map');
+  const dragY = useRef(null);
+  const dragged = useRef(false);
+  const sheetDrag = {
+    onPointerDown: (e) => { dragY.current = e.clientY; dragged.current = false; },
+    onPointerUp: (e) => {
+      if (dragY.current == null) return;
+      const dy = e.clientY - dragY.current; dragY.current = null;
+      if (Math.abs(dy) > 24) { dragged.current = true; setSheet(dy < 0 ? 'list' : 'map'); }
+    },
+    onClick: () => { if (!dragged.current) setSheet((v) => (v === 'list' ? 'map' : 'list')); dragged.current = false; },
+  };
+  const listY = useRef(null);
+  const sheetListDrag = {
+    onTouchStart: (e) => { listY.current = e.currentTarget.scrollTop <= 0 ? e.touches[0].clientY : null; },
+    onTouchEnd: (e) => { if (listY.current != null && e.changedTouches[0].clientY - listY.current > 70) setSheet('map'); listY.current = null; },
+  };
   const handleRailScroll = () => {
     clearTimeout(onRailScroll.current);
     onRailScroll.current = setTimeout(() => {
@@ -1198,13 +1217,27 @@ export default function App() {
       )}
 
       {!desktop && !place && (
-        <div className="rail-wrap" ref={railWrapRef}>
+        // Mobile : cartes en carrousel sur la carte ; la poignée (ou un glissé vers le haut) ouvre la liste en feuille
+        <div className={`rail-wrap ${sheet === 'list' ? 'is-list' : ''}`} ref={railWrapRef}>
+          <button className="sheet-handle" aria-label={sheet === 'list' ? 'Revenir à la carte' : `Afficher la liste (${visible.length})`} aria-expanded={sheet === 'list'} {...sheetDrag}><i /></button>
+          {sheet === 'list' && <p className="sheet-head"><b>{visible.length}</b> {listLabel({ tag, types, prots, zone, n: visible.length, query })}</p>}
           <TagBar value={tag} onChange={changeTag} places={PLACES} visitedCount={allVisited.length} wantedCount={wanted.length} query={query} onQuery={setQuery} zone={zone} onZone={changeZone} legend={legend} onLegend={setLegend} prots={prots} onProts={changeProts} types={types} onTypes={changeTypes} />
-          <div className="rail" ref={railRef} onScroll={handleRailScroll}>
-            {visible.map((p, i) => (
-              <PlaceCard key={p.id} place={p} eager={i < 3} selected={selected === p.id} onOpen={open} onSelect={select} visited={visited.includes(p.id)} onToggleVisited={toggleVisited} wanted={wanted.includes(p.id)} onToggleWanted={toggleWanted} />
-            ))}
-          </div>
+          {sheet === 'map' ? (
+            <div className="rail" ref={railRef} onScroll={handleRailScroll}>
+              {visible.map((p, i) => (
+                <PlaceCard key={p.id} place={p} eager={i < 3} selected={selected === p.id} onOpen={open} onSelect={select} visited={visited.includes(p.id)} onToggleVisited={toggleVisited} wanted={wanted.includes(p.id)} onToggleWanted={toggleWanted} />
+              ))}
+            </div>
+          ) : (
+            <div className="sheet-list" {...sheetListDrag}>
+              {visible.length === 0 && <p className="sidebar-empty">Aucun spot ne correspond.</p>}
+              {/* dans la liste, toucher un lieu ouvre directement sa fiche */}
+              {visible.map((p, i) => (
+                <PlaceCard key={p.id} place={p} eager={i < 4} selected={false} onOpen={open} onSelect={open} visited={visited.includes(p.id)} onToggleVisited={toggleVisited} wanted={wanted.includes(p.id)} onToggleWanted={toggleWanted} />
+              ))}
+            </div>
+          )}
+          {sheet === 'list' && <button className="sheet-mapbtn" onClick={() => setSheet('map')}><Icon name="map" size={16} /> Carte</button>}
         </div>
       )}
 
