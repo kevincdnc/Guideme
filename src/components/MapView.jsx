@@ -196,6 +196,42 @@ function popFacts(place) {
   return (place.facts || []).slice(0, 2).map((f) => ({ value: f.value, label: f.short || f.label.split(/[,(«]/)[0].trim() }));
 }
 
+// ---------------------------------------------------------------------------------------------
+// Pins dessinés par la carte (WebGL) : une image par thème × type × état, une seule couche pour tous les
+// lieux (léger et fluide, même avec plus de 100 lieux). Seul le lieu survolé, sélectionné ou mis en avant
+// devient un élément de page (markerEl), pour garder l'info-bulle et ses boutons à l'identique.
+// ---------------------------------------------------------------------------------------------
+const PIN_STATES = ['n', 'v', 'w']; // normal, visité, to-do
+function drawPin(theme, typeKey, state) {
+  return new Promise((resolve) => {
+    const r = 2; // haute densité
+    const W = theme === 'bd' ? 47 : 48;
+    const c = document.createElement('canvas'); c.width = c.height = W * r;
+    const ctx = c.getContext('2d'); ctx.scale(r, r);
+    const iconColor = theme === 'bd' ? (state === 'v' ? '#fff' : '#111') : (state === 'w' ? '#FFB900' : '#fff');
+    const svg = TYPE_ICONS[typeKey] ? `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="96" height="96" color="${iconColor}" fill="none">${TYPE_ICONS[typeKey].replace(/__U__/g, 'gl')}</svg>` : '';
+    if (theme === 'bd') {
+      // disque blanc cerné de noir, ombre portée décalée (style BD)
+      const fill = state === 'v' ? '#16a34a' : state === 'w' ? '#FFB900' : '#fff';
+      ctx.fillStyle = '#111'; ctx.beginPath(); ctx.arc(23.5 + 3, 23.5 + 3, 20.5, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = fill; ctx.beginPath(); ctx.arc(23.5, 23.5, 19.25, 0, Math.PI * 2); ctx.fill();
+      ctx.lineWidth = 2.5; ctx.strokeStyle = '#111'; ctx.stroke();
+    } else {
+      // tuile noire arrondie, liseré blanc, ombre douce
+      const fill = state === 'v' ? '#16a34a' : '#111';
+      ctx.save(); ctx.shadowColor = 'rgba(17,17,17,.3)'; ctx.shadowBlur = 4; ctx.shadowOffsetY = 2;
+      ctx.beginPath(); ctx.roundRect(6, 6, 36, 36, 10); ctx.fillStyle = fill; ctx.fill(); ctx.restore();
+      ctx.beginPath(); ctx.roundRect(6, 6, 36, 36, 10); ctx.lineWidth = 2.5; ctx.strokeStyle = '#fff'; ctx.stroke();
+    }
+    const done = () => resolve({ width: c.width, height: c.height, data: ctx.getImageData(0, 0, c.width, c.height).data });
+    if (!svg) { done(); return; }
+    const img = new Image();
+    img.onload = () => { const s = theme === 'bd' ? 22.5 : 20; ctx.drawImage(img, (W - s) / 2, (W - s) / 2, s, s); done(); };
+    img.onerror = done;
+    img.src = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+  });
+}
+
 function markerEl(place, onSelect, onToggleVisited, onToggleWanted, onOpenPlace) {
   const el = document.createElement('button');
   el.type = 'button';
@@ -309,6 +345,9 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
   onZoomRef.current = onZoomChange;
   const map = useRef(null);
   const markers = useRef({});
+  // état courant, lu par les pins de la carte et par les repères « page » créés à la demande
+  const stateRef = useRef({});
+  stateRef.current = { visited: visitedIds, wanted: wantedIds, visible: visibleIds, selected: selectedId, theme: markerSize, focus: stateRef.current.focus };
   const onSelectRef = useRef(onSelect);
   onSelectRef.current = onSelect;
   const onToggleRef = useRef(onToggleVisited);
@@ -423,6 +462,8 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         const p = places.find((x) => x.id === id);
         mk.getElement().classList.toggle('is-focus-hit', !!tagId && !!p?.tags?.includes(tagId));
       });
+      stateRef.current.focus = tagId || null;
+      m.__syncPins?.();
       if (m.getLayer('territoire-voile')) m.setPaintProperty('territoire-voile', 'fill-opacity', tagId ? 0.5 : 0);
     },
     replayIntro() { map.current?.__intro?.(); },
@@ -499,9 +540,10 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     let cur = null;
     const set = (id) => {
       if (id === cur) return;
-      if (cur) markers.current[cur]?.getElement().classList.remove('is-hinted');
+      const m0 = map.current;
+      if (cur) { const el = markers.current[cur]?.getElement(); el?.classList.remove('is-hinted'); if (el && !el.matches(':hover') && !el.classList.contains('is-selected') && !el.classList.contains('is-pop')) m0?.__release?.(cur); }
       cur = id;
-      if (id) markers.current[id]?.getElement().classList.add('is-hinted');
+      if (id) m0?.__ensure?.(id)?.getElement().classList.add('is-hinted');
     };
     const over = (e) => set(e.target.closest?.('.place-card[data-id]')?.dataset.id || null);
     document.addEventListener('pointerover', over);
@@ -693,14 +735,76 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     if (/[?&]snapshot=1/.test(location.search)) window.__gmMap = m; // capture de l'aperçu (scripts/build-map-preview.cjs)
     box.current.__map = m; // accès pour les tests
 
-    places.forEach((p) => {
-      const mk = new maplibregl.Marker({ element: markerEl(p, (id) => onSelectRef.current(id, true), (id) => onToggleRef.current?.(id), (id) => onWantRef.current?.(id), (id) => onOpenRef.current?.(id)), anchor: 'bottom' })
-        .setLngLat(p.coords)
-        .addTo(m);
-      // maplibre remplace le libellé par « Map marker » : on remet le nom du lieu
-      mk.getElement().setAttribute('aria-label', `${p.shortTitle}${p.available ? '' : ' (bientôt disponible)'}`);
-      markers.current[p.id] = mk;
-    });
+    // Repère « élément de page » créé à la demande (survol, sélection, mise en avant depuis la liste)
+    const byId = Object.fromEntries(places.map((p) => [p.id, p]));
+    const keep = (el) => el.matches(':hover') || ['is-pop', 'is-selected', 'is-hinted'].some((c) => el.classList.contains(c));
+    m.__ensure = (id) => {
+      if (markers.current[id] || !byId[id]) return markers.current[id];
+      const p = byId[id];
+      const mk = new maplibregl.Marker({ element: markerEl(p, (x) => onSelectRef.current(x, true), (x) => onToggleRef.current?.(x), (x) => onWantRef.current?.(x), (x) => onOpenRef.current?.(x)), anchor: 'bottom' })
+        .setLngLat(p.coords).addTo(m);
+      const el = mk.getElement();
+      el.setAttribute('aria-label', `${p.shortTitle}${p.available ? '' : ' (bientôt disponible)'}`);
+      const st = stateRef.current;
+      const v = !!st.visited?.includes(id);
+      el.classList.toggle('is-visited', v); el.style.setProperty('--c', v ? '#16a34a' : el.dataset.color);
+      el.classList.toggle('is-wanted', !!st.wanted?.includes(id));
+      el.classList.toggle('is-hidden', !!st.visible && !st.visible.includes(id));
+      el.classList.toggle('is-selected', id === st.selected);
+      el.classList.toggle('is-focus-hit', !!st.focus && !!p.tags?.includes(st.focus));
+      el.addEventListener('mouseleave', () => setTimeout(() => { if (markers.current[id] && !keep(el)) m.__release(id); }, 260));
+      markers.current[id] = mk;
+      m.__syncPins?.();
+      return mk;
+    };
+    m.__release = (id) => { const mk = markers.current[id]; if (!mk) return; mk.remove(); delete markers.current[id]; m.__syncPins?.(); };
+    // Couche des pins : thème (BD ou icônes), état (visité, to-do), filtre (catégories), opacité (aperçus)
+    const pinData = () => ({ type: 'FeatureCollection', features: places.filter((p) => p.available).map((p) => ({ type: 'Feature', geometry: { type: 'Point', coordinates: p.coords },
+      properties: { id: p.id, name: p.shortTitle, type: PIN_TYPE[p.icon] || 'phare', tags: p.tags || [], st: stateRef.current.visited?.includes(p.id) ? 'v' : stateRef.current.wanted?.includes(p.id) ? 'w' : 'n' } })) });
+    m.__pinData = () => m.getSource('gm-places')?.setData(pinData());
+    m.__syncPins = () => {
+      if (!m.getLayer('gm-pins')) return;
+      const st = stateRef.current;
+      const vis = st.visible ? ['in', ['get', 'id'], ['literal', st.visible]] : true;
+      m.setFilter('gm-pins', ['all', vis, ['!', ['in', ['get', 'id'], ['literal', Object.keys(markers.current)]]]]);
+      // estompés : survol des territoires, aperçu d'un type, lieu sélectionné (mobile)
+      const op = box.current?.classList.contains('is-terr-hover') ? 0.35
+        : st.focus ? ['case', ['in', st.focus, ['get', 'tags']], 1, 0.25]
+        : st.selected && window.innerWidth < 900 ? 0.8 : 1;
+      m.setPaintProperty('gm-pins', 'icon-opacity', op);
+    };
+    m.__pinTheme = (theme) => {
+      if (!m.getLayer('gm-pins')) return;
+      const h = m.__home?.zoom ?? 7.4;
+      const base = theme === 'bd' ? (window.innerWidth < 900 ? 0.56 : 0.8) : 0.875; // = tailles des repères « page »
+      const [lo, hi] = theme === 'bd' ? [0.7, 0.95] : [0.6, 0.92];
+      m.setLayoutProperty('gm-pins', 'icon-image', ['concat', theme === 'bd' ? 'bd' : 'app', '-', ['get', 'type'], '-', ['get', 'st']]);
+      m.setLayoutProperty('gm-pins', 'icon-size', ['interpolate', ['linear'], ['zoom'], h, lo * base, h + 0.64, hi * base]);
+      const types = [...new Set(places.map((p) => PIN_TYPE[p.icon] || 'phare'))];
+      types.forEach((t) => PIN_STATES.forEach((st) => {
+        const name = `${theme === 'bd' ? 'bd' : 'app'}-${t}-${st}`;
+        if (!m.hasImage(name)) drawPin(theme === 'bd' ? 'bd' : 'app', t, st).then((im) => { if (!m.hasImage(name)) m.addImage(name, im, { pixelRatio: 2 }); });
+      }));
+    };
+    const addPins = () => {
+      if (m.getSource('gm-places')) return;
+      m.addSource('gm-places', { type: 'geojson', data: pinData() });
+      const zl = (m.__home?.zoom ?? 9.4) + 2;
+      m.addLayer({ id: 'gm-pins', type: 'symbol', source: 'gm-places',
+        layout: { 'icon-allow-overlap': true, 'icon-ignore-placement': true, 'icon-anchor': 'center', 'icon-image': '',
+          // noms des lieux en zoom rapproché, sous le pin
+          'text-field': ['step', ['zoom'], '', zl, ['get', 'name']], 'text-font': ['Rubik SemiBold'], 'text-size': 12, 'text-offset': [0, 1.6], 'text-anchor': 'top', 'text-optional': true },
+        paint: { 'text-color': '#111', 'text-halo-color': '#fff', 'text-halo-width': 1.6, 'icon-opacity-transition': { duration: 200 } } });
+      m.__pinTheme(stateRef.current.theme);
+      m.__syncPins();
+      // survol (souris) : le repère « page » prend le relais pour l'info-bulle ; toucher : sélection
+      // les repères « page » qui ne servent plus (ni survolés, ni sélectionnés, ni mis en avant) redeviennent des pins
+      const tidy = (except) => Object.keys(markers.current).forEach((x) => { const el = markers.current[x].getElement(); if (x !== except && !keep(el)) m.__release(x); });
+      m.on('mousemove', 'gm-pins', (e) => { if (box.current?.classList.contains('is-terr-hover')) return; m.getCanvas().style.cursor = 'pointer'; const id = e.features?.[0]?.properties.id; if (id) { tidy(id); m.__ensure(id); } });
+      m.on('mouseleave', 'gm-pins', () => { m.getCanvas().style.cursor = ''; setTimeout(() => tidy(null), 300); });
+      m.on('click', 'gm-pins', (e) => { const id = e.features?.[0]?.properties.id; if (id) onSelectRef.current(id, true); });
+    };
+    if (m.loaded()) addPins(); else m.once('load', addPins);
     onZoom();
     return () => m.remove();
   }, [places]);
@@ -733,11 +837,13 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       el.classList.toggle('is-visited', v);
       el.style.setProperty('--c', v ? '#16a34a' : el.dataset.color);
     });
+    map.current?.__pinData?.();
   }, [visitedIds?.join()]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // « Je veux y aller » : petit drapeau orange sur le repère
   useEffect(() => {
     Object.entries(markers.current).forEach(([id, mk]) => mk.getElement().classList.toggle('is-wanted', !!wantedIds?.includes(id)));
+    map.current?.__pinData?.();
   }, [wantedIds?.join()]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // Repères masqués par le filtre de catégorie
@@ -745,14 +851,20 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     Object.entries(markers.current).forEach(([id, mk]) => {
       mk.getElement().classList.toggle('is-hidden', !!visibleIds && !visibleIds.includes(id));
     });
+    map.current?.__syncPins?.();
   }, [visibleIds?.join()]); // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => {
     // un lieu est sélectionné : les autres repères s'estompent un peu (mobile)
     box.current?.classList.toggle('has-pop', !!selectedId);
+    const m0 = map.current;
+    if (selectedId) m0?.__ensure?.(selectedId);
+    m0?.__syncPins?.();
     Object.entries(markers.current).forEach(([id, mk]) => {
       mk.getElement().classList.toggle('is-selected', id === selectedId);
       mk.getElement().classList.remove('is-pop');
+      // ancien lieu sélectionné, plus survolé : il redevient un simple pin de la carte
+      if (id !== selectedId) setTimeout(() => { const el = mk.getElement(); if (markers.current[id] === mk && !el.matches(':hover') && !el.classList.contains('is-hinted') && !el.classList.contains('is-pop')) m0?.__release?.(id); }, 50);
     });
     // Sélection (clic sur une mini-carte ou un repère) : l'info-bulle s'ouvre, une fois la carte arrivée
     const el = selectedId && markers.current[selectedId]?.getElement();
@@ -779,7 +891,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     const closeAll = () => node.querySelectorAll('.gm-marker.is-pop').forEach((x) => x.classList.remove('is-pop'));
     window.addEventListener('gm:closepops', closeAll);
     // survol des drapeaux de territoires : repères estompés et inactifs
-    const terr = (e) => node.classList.toggle('is-terr-hover', !!e.detail);
+    const terr = (e) => { node.classList.toggle('is-terr-hover', !!e.detail); node.__map?.__syncPins?.(); };
     window.addEventListener('gm:terrhover', terr);
     return () => { node.removeEventListener('mouseover', close); node.removeEventListener('pointerdown', close); window.removeEventListener('gm:closepops', closeAll); window.removeEventListener('gm:terrhover', terr); };
   }, []);
@@ -789,6 +901,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     const c = box.current?.classList;
     if (!c) return;
     ['small', 'medium', 'large', 'app', 'bd'].forEach((s) => c.toggle(`m-${s}`, s === markerSize));
+    map.current?.__pinTheme?.(markerSize);
     // Style BD : les textes de la carte passent dans la typo du logo (Mochiy Pop One)
     let m;
     const fonts = () => {
@@ -797,7 +910,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       // noms de lieux (villes, villages) : 36 % plus petits ; mers et rivières : 20 %
       const small = (v, k) => (typeof v === 'number' ? v * k : Array.isArray(v) && v[0] === 'interpolate' ? v.map((x, i) => (i > 3 && i % 2 === 1 && typeof x === 'number' ? +(x * k).toFixed(2) : x)) : v);
       Object.entries(m.__fonts).forEach(([id, [f, size]]) => {
-        try { m.setLayoutProperty(id, 'text-font', markerSize === 'bd' ? ['Mochiy Pop One Regular'] : f); if (size !== undefined) m.setLayoutProperty(id, 'text-size', markerSize === 'bd' ? small(size, /^label_/.test(id) ? 0.29 : 0.56) : size); } catch (e) { /* calque absent */ }
+        try { m.setLayoutProperty(id, 'text-font', markerSize === 'bd' ? ['Mochiy Pop One Regular'] : f); /* tailles d'origine (la réduction prévue pour le thème BD n'a jamais été appliquée : le rendu validé la garde ainsi) */ } catch (e) { /* calque absent */ }
       });
       return true;
     };
