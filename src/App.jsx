@@ -52,6 +52,30 @@ const COUNT_WORDS = {
   legende: ['spot légendaire', 'spots légendaires'], plage: ['plage', 'plages'], port: ['port', 'ports'],
   prehistoire: ['site préhistorique', 'sites préhistoriques'],
 };
+// Territoire : « dans le Léon », « en Cornouaille » (on dit « en Cornouaille »)…
+const ZONE_IN = {
+  leon: 'dans le Léon', cornouaille: 'en Cornouaille', 'bas-leon': 'dans le Bas Léon', ouessant: 'à Ouessant', 'pays-pagan': 'en Pays Pagan',
+  'haut-leon': 'dans le Haut Léon', 'cap-sizun': 'dans le Cap Sizun', 'pays-bigouden': 'en Pays Bigouden', 'penn-sardin': 'en Penn Sardin',
+  aven: "dans l'Aven", glazik: 'dans le Glazik', crozon: "dans la presqu'île de Crozon",
+};
+// Distinction : « 3 Grands Sites de France »
+const PROT_WORDS = {
+  mh: ['monument historique', 'monuments historiques'], 'grand-site': ['Grand Site de France', 'Grands Sites de France'], 'site-classe': ['site classé', 'sites classés'],
+  conservatoire: ['site du Conservatoire du littoral', 'sites du Conservatoire du littoral'], natura2000: ['site Natura 2000', 'sites Natura 2000'],
+  pcc: ['Petite Cité de Caractère', 'Petites Cités de Caractère'], pci: ['lieu du patrimoine immatériel', 'lieux du patrimoine immatériel'],
+  liberation: ['Compagnon de la Libération', 'Compagnons de la Libération'],
+};
+// Sous-titre de la liste selon les filtres : « 3 Grands Sites de France », « 12 pépites dans le Léon »…
+function listLabel({ tag, types, prots, zone, n, query }) {
+  const many = n > 1;
+  const where = zone && ZONE_IN[zone] ? ` ${ZONE_IN[zone]}` : '';
+  if (query?.trim() || tag === 'visited' || tag === 'wanted') return countLabel(tag, n, query);
+  if (prots.length === 1 && !types.length) { const w = PROT_WORDS[prots[0]] || ['spot distingué', 'spots distingués']; return `${many ? w[1] : w[0]}${where}`; }
+  if (prots.length > 1 && !types.length) return `${many ? 'spots distingués' : 'spot distingué'}${where}`;
+  if (types.length === 1) return `${countLabel(types[0], n)}${where}`;
+  if (types.length > 1 || prots.length) return `${many ? 'spots' : 'spot'} à découvrir${where}`;
+  return `${many ? 'pépites' : 'pépite'}${where}`;
+}
 function countLabel(tag, n, query) {
   const many = n > 1;
   if (query?.trim()) return many ? 'spots trouvés' : 'spot trouvé';
@@ -545,9 +569,23 @@ function TagBar({ value, onChange, places, wrap, query, onQuery, visitedCount = 
   const zoneCount = (r) => places.filter((p) => r.ids.includes(p.id)).length;
   const protCount = (k) => places.filter((p) => protKeysOf(p).includes(k)).length;
   const toggle = (arr, id) => (arr.includes(id) ? arr.filter((x) => x !== id) : [...arr, id]);
-  // Onglet du menu : celui choisi, sinon celui du filtre actif
-  const [tab, setTab] = useState(null);
-  const tabNow = query.trim() ? 'type' : tab || (zone ? 'zone' : prots.length ? 'prot' : 'type');
+  // Onglets du menu : ancres dans la liste (clic = défilement ; l'onglet suit le défilement)
+  const [sec, setSec] = useState('type');
+  const tabsRef = useRef(null);
+  const secOffset = () => (tabsRef.current?.offsetHeight || 0) + 6;
+  const goSec = (id) => {
+    const m = menuRef.current; const el = m?.querySelector(`[data-sec="${id}"]`);
+    if (!m || !el) return;
+    setSec(id);
+    m.scrollTo({ top: id === 'type' ? 0 : el.offsetTop - secOffset(), behavior: 'smooth' });
+  };
+  const onMenuScroll = () => {
+    const m = menuRef.current; if (!m) return;
+    let cur = 'type';
+    m.querySelectorAll('[data-sec]').forEach((el) => { if (el.offsetTop - secOffset() - 24 <= m.scrollTop) cur = el.dataset.sec; });
+    if (m.scrollTop > 0 && m.scrollTop + m.clientHeight >= m.scrollHeight - 2) cur = 'prot';
+    setSec(cur);
+  };
   // Toutes les puces, dans l'ordre fixe ; la puce choisie passe en tête (en noir, alignée à gauche)
   const all = [
     { id: null, el: <button key="all" className={`tag ${!value && !types.length ? 'is-active' : ''}`} onClick={() => pick(null)} aria-pressed={!value && !types.length}>Tous</button> },
@@ -614,30 +652,33 @@ function TagBar({ value, onChange, places, wrap, query, onQuery, visitedCount = 
         <Icon name="plus" size={16} stroke={2.4} />
       </button>}
       {open && (
-        <div className="tag-menu" role="menu" style={menuPos || undefined} ref={menuRef}>
+        <div className="tag-menu" role="menu" style={menuPos || undefined} ref={menuRef} onScroll={onMenuScroll}>
           <button role="menuitemcheckbox" aria-checked={legend} className={`tag-menu-legend ${legend ? 'is-on' : ''}`} onClick={() => onLegend?.(!legend)}>
             <span className="tag-menu-legend-ico"><TypeIcon name="legende" size={18} /></span>
             <span className="tag-menu-legend-txt"><strong>Légendaires uniquement</strong></span>
             <i className="tag-switch" aria-hidden="true" />
           </button>
-          {/* Trois façons de filtrer, une à la fois : onglets plutôt qu'une longue colonne */}
+          {/* Une seule liste (types, puis territoires, puis distinctions) ; les onglets y font défiler */}
           {!q && (
-            <div className="tag-menu-tabs" role="tablist" aria-label="Filtrer les lieux par">
+            <div className="tag-menu-tabs" role="tablist" aria-label="Aller à" ref={tabsRef}>
               {[['type', 'Type'], ['zone', 'Territoire'], ['prot', 'Distinction']].map(([id, label]) => (
-                <button key={id} role="tab" aria-selected={tabNow === id} className={tabNow === id ? 'is-on' : ''} onClick={() => setTab(id)}>
+                <button key={id} role="tab" aria-selected={sec === id} className={sec === id ? 'is-on' : ''} onClick={() => goSec(id)}>
                   {label}{(id === 'type' && types.length > 0) || (id === 'zone' && !!zone) || (id === 'prot' && prots.length > 0) ? <i className="tag-menu-dot" aria-hidden="true" /> : null}
                 </button>
               ))}
             </div>
           )}
-          <div className="tag-menu-panel" key={tabNow}>
-          {tabNow === 'type' && menuTags.map((t) => (
-            <button key={t.id} role="menuitemcheckbox" aria-checked={types.includes(t.id)} className={`tag-menu-item ${types.includes(t.id) ? 'is-active' : ''}`} onClick={() => onTypes?.(toggle(types, t.id))}>
-              <TypeIcon name={t.type} size={17} /> <span>{t.label}</span> <MenuCount n={count(t.id)} on={types.includes(t.id)} />
-            </button>
-          ))}
-          {tabNow === 'zone' && (
-            <>
+          <div className="tag-menu-sec" data-sec="type">
+            {!q && <p className="tag-menu-title">Types de spots</p>}
+            {menuTags.map((t) => (
+              <button key={t.id} role="menuitemcheckbox" aria-checked={types.includes(t.id)} className={`tag-menu-item ${types.includes(t.id) ? 'is-active' : ''}`} onClick={() => onTypes?.(toggle(types, t.id))}>
+                <TypeIcon name={t.type} size={17} /> <span>{t.label}</span> <MenuCount n={count(t.id)} on={types.includes(t.id)} />
+              </button>
+            ))}
+          </div>
+          {!q && (
+            <div className="tag-menu-sec" data-sec="zone">
+              <p className="tag-menu-title">Territoires</p>
               {GRANDS_PAYS.map((g) => (
                 <div key={g.id} className="tag-menu-zone">
                   <button role="menuitemradio" aria-checked={zone === g.id} aria-expanded={zoneBig?.id === g.id} className={`tag-menu-item tag-menu-item--zone ${zone === g.id ? 'is-active' : ''} ${zoneBig?.id === g.id ? 'is-open' : ''}`}
@@ -661,14 +702,18 @@ function TagBar({ value, onChange, places, wrap, query, onQuery, visitedCount = 
                   )}
                 </div>
               ))}
-            </>
+            </div>
           )}
-          {tabNow === 'prot' && PROT_GROUPS.filter((g) => protCount(g.key) > 0).map((g) => (
-            <button key={g.key} role="menuitemcheckbox" aria-checked={prots.includes(g.key)} className={`tag-menu-item tag-menu-item--prot ${prots.includes(g.key) ? 'is-active' : ''}`} onClick={() => onProts?.(toggle(prots, g.key))}>
-              <span className="tag-menu-prot"><Logo type={g.key} /></span> <span>{g.label}</span> <MenuCount n={protCount(g.key)} on={prots.includes(g.key)} />
-            </button>
-          ))}
-          </div>
+          {!q && (
+            <div className="tag-menu-sec" data-sec="prot">
+              <p className="tag-menu-title">Distinctions</p>
+              {PROT_GROUPS.filter((g) => protCount(g.key) > 0).map((g) => (
+                <button key={g.key} role="menuitemcheckbox" aria-checked={prots.includes(g.key)} className={`tag-menu-item tag-menu-item--prot ${prots.includes(g.key) ? 'is-active' : ''}`} onClick={() => onProts?.(toggle(prots, g.key))}>
+                  <span className="tag-menu-prot"><Logo type={g.key} /></span> <span>{g.label}</span> <MenuCount n={protCount(g.key)} on={prots.includes(g.key)} />
+                </button>
+              ))}
+            </div>
+          )}
           {q && (() => { const n = places.filter((p) => searchText(p).includes(q)).length; return <p className="tag-menu-note">{n ? `${n} spot${n > 1 ? 's' : ''} trouvé${n > 1 ? 's' : ''}, affiché${n > 1 ? 's' : ''} dans la liste.` : 'Aucun spot trouvé.'}</p>; })()}
         </div>
       )}
@@ -999,7 +1044,7 @@ export default function App() {
             </div>
           )}
           <div className="sidebar-subrow">
-            <p className="sidebar-sub"><b>{visible.length}</b> {countLabel(tag || (types.length === 1 ? types[0] : types.length ? 'multi' : null), visible.length, query)}{!tag && !types.length && !query?.trim() && <> <span className="sidebar-made">made in Penn-ar-Bed</span></>}</p>
+            <p className="sidebar-sub"><b>{visible.length}</b> {listLabel({ tag, types, prots, zone, n: visible.length, query })}{!tag && !types.length && !prots.length && !zone && !query?.trim() && <> <span className="sidebar-made">made in Penn-ar-Bed</span></>}</p>
             {(
               <span className="sidebar-status">
                 {visibleWanted > 0 && (
