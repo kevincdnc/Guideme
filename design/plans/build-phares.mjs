@@ -11,8 +11,12 @@ import path from 'node:path';
 const OUT = path.join(path.dirname(new URL(import.meta.url).pathname), 'phares');
 fs.mkdirSync(OUT, { recursive: true });
 
-const INK = '#2e2d2b'; // graphite
-const PAPER = '#ece0c4'; // sous-couche opaque (ton papier) : ce qui est derrière ne transparaît pas
+// Trois passes pour la gravure (design/plans/graver.py) : MODE=tone (valeurs), class (nature des surfaces),
+// line (traits de contour). Sans MODE : ancien rendu crayon.
+const MODE = process.env.MODE || 'crayon';
+const CLS = { masonry: '#ff0000', rock: '#00ff00', solid: '#0000ff', sea: '#ffff00', glass: '#ff00ff' };
+const INK = MODE === 'class' ? CLS.solid : MODE === 'line' ? '#000000' : '#2e2d2b'; // graphite
+const PAPER = MODE === 'tone' ? '#ffffff' : '#ece0c4'; // sous-couche opaque (ton papier) : ce qui est derrière ne transparaît pas
 const H = 900; // hauteur commune des dessins (unités du SVG final)
 let uid = 0;
 let K = 1;
@@ -21,13 +25,19 @@ let K = 1;
 const P = (a) => `M${a.map((p) => p.join(' ')).join(' L')} Z`;
 const R = (x1, y1, x2, y2) => P([[x1, y1], [x2, y1], [x2, y2], [x1, y2]]);
 const T = (y1, l1, r1, y2, l2, r2) => P([[l1, y1], [r1, y1], [r2, y2], [l2, y2]]); // trapèze haut → bas
-const st = (w = 1.8, o = 1) => `stroke="${INK}" stroke-width="${w}" stroke-opacity="${o}" vector-effect="non-scaling-stroke"`;
+const st = (w = 1.8, o = 1) => (MODE === 'tone' || MODE === 'class') ? 'stroke="none"' : MODE === 'line' ? `stroke="#000" stroke-width="${w * 1.1}" stroke-opacity="${Math.min(1, o * 1.15)}" vector-effect="non-scaling-stroke"` : `stroke="${INK}" stroke-width="${w}" stroke-opacity="${o}" vector-effect="non-scaling-stroke"`;
 const L = (x1, y1, x2, y2, w = 1, o = 1) => `<path d="M${x1} ${y1} L${x2} ${y2}" fill="none" ${st(w, o)} stroke-linecap="round"/>`;
 const PL = (a, w = 1, o = 1) => `<path d="M${a.map((p) => p.join(' ')).join(' L')}" fill="none" ${st(w, o)} stroke-linecap="round" stroke-linejoin="round"/>`;
 
 // Volume maçonné : modelé (dégradé gauche → droite), assises, joints, ombre hachurée à partir de `sx`
-function mass(d, { sx = null, stones = 'courses', tone = 1, dark = false, grad = 'vol', white = false } = {}) {
+let part = 0; // n° de volume (passe class : canal vert) ; 64+ = paroi plane
+function mass(d, { sx = null, stones = 'courses', tone = 1, dark = false, grad = 'vol', white = false, glass = false, flat = false } = {}) {
   const id = `c${uid++}`;
+  if (MODE === 'class') { part = (part % 60) + 1; const g = (flat ? 64 : 0) + part; return `<path d="${d}" fill="${glass ? CLS.glass : `rgb(255,${g},0)`}"/>`; }
+  if (MODE === 'line') return `<path d="${d}" fill="#fff" ${st(1, 0.9)} stroke-linejoin="round"/>`; // fond blanc : masque les traits cachés
+  if (MODE === 'tone') return `<g><clipPath id="${id}"><path d="${d}"/></clipPath><path d="${d}" fill="${white ? '#fff' : PAPER}"/>
+    <path d="${d}" fill="${flat ? '#000' : `url(#${grad})`}" fill-opacity="${flat ? 0.12 * tone : Math.min(1, (white ? 0.5 : 0.72) * tone)}"/>${dark ? `<path d="${d}" fill="#000" fill-opacity=".28"/>` : ''}
+    <g clip-path="url(#${id})">${sx != null ? `<rect x="${sx}" y="-2000" width="6000" height="6000" fill="#000" fill-opacity=".22"/>` : ''}</g></g>`;
   return `<g>
     <clipPath id="${id}"><path d="${d}"/></clipPath>
     <path d="${d}" fill="${white ? '#fcf8ee' : PAPER}"/>
@@ -43,7 +53,7 @@ function mass(d, { sx = null, stones = 'courses', tone = 1, dark = false, grad =
     <path d="${d}" fill="none" ${st(0.8, 0.28)} stroke-linejoin="round"/>
   </g>`;
 }
-const dark = (d, o = 0.8) => `<path d="${d}" fill="${INK}" fill-opacity="${o}" ${st(1)}/>`;
+const dark = (d, o = 0.8) => MODE === 'class' ? `<path d="${d}" fill="${CLS.solid}"/>` : MODE === 'line' ? `<path d="${d}" fill="none" ${st(1)}/>` : `<path d="${d}" fill="${INK}" fill-opacity="${MODE === 'tone' ? Math.max(o, 0.85) : o}" ${st(1)}/>`;
 const win = (x1, y1, x2, y2, o = 0.8) => dark(R(x1, y1, x2, y2), o);
 const archWin = (x1, y1, x2, y2, o = 0.82) => { const r = (x2 - x1) / 2; return dark(`M${x1} ${y2} V${y1 + r} A${r} ${r} 0 0 1 ${x2} ${y1 + r} V${y2} Z`, o); };
 
@@ -54,15 +64,21 @@ function fwin(x1, y1, x2, y2, { arch = false } = {}) {
   const w = x2 - x1, f = Math.max(w * 0.22, 0.9);
   const shape = (a, b, c, d) => (arch ? archPath(a, b, c, d) : R(a, b, c, d));
   const top = arch ? y1 + w / 2 : y1;
+  if (MODE === 'class') return `<path d="${shape(x1 - f, y1 - f, x2 + f, y2 + f * 1.3)}" fill="${CLS.masonry}"/><path d="${shape(x1, y1, x2, y2)}" fill="${CLS.solid}"/>`;
+  if (MODE === 'tone') return `<path d="${shape(x1 - f, y1 - f, x2 + f, y2 + f * 0.3)}" fill="#fff"/><path d="${shape(x1, y1, x2, y2)}" fill="#000" fill-opacity=".85"/>`
+    + `<path d="M${x1} ${y2} V${top} ${arch ? '' : `H${x2}`} V${y1 + w * 0.32} ${arch ? '' : `H${x1 + w * 0.3}`} V${y2} Z" fill="#000" fill-opacity=".1"/>`
+    + `<path d="${R(x1 - f * 1.5, y2 + f * 1.3, x2 + f * 1.5, y2 + f * 2.6)}" fill="#000" fill-opacity=".35"/>`;
   return `<path d="${shape(x1 - f, y1 - f, x2 + f, y2 + f * 0.3)}" fill="${INK}" fill-opacity=".1" ${st(0.85, 0.85)}/>`
     + `<path d="${shape(x1, y1, x2, y2)}" fill="#fbf6ea" ${st(0.9, 0.95)}/>`
     + `<path d="M${x1} ${y2} V${top} ${arch ? '' : `H${x2}`} V${y1 + w * 0.32} ${arch ? '' : `H${x1 + w * 0.3}`} V${y2} Z" fill="${INK}" fill-opacity=".42"/>`
     + `<path d="${R(x1 - f * 1.5, y2 + f * 0.3, x2 + f * 1.5, y2 + f * 1.3)}" fill="${INK}" fill-opacity=".18" ${st(0.8, 0.8)}/>`;
 }
 // Ombre portée sous une saillie (corniche, galerie, encorbellement)
-const shade = (x1, y1, x2, y2) => `<path d="${R(x1, y1, x2, y2)}" fill="${INK}" fill-opacity=".14"/><path d="${R(x1, y1, x2, y2)}" fill="url(#h)" opacity=".9"/>`;
+const shade = (x1, y1, x2, y2) => MODE === 'class' || MODE === 'line' ? '' : MODE === 'tone' ? `<path d="${R(x1, y1, x2, y2)}" fill="#000" fill-opacity=".5"/>` : `<path d="${R(x1, y1, x2, y2)}" fill="${INK}" fill-opacity=".14"/><path d="${R(x1, y1, x2, y2)}" fill="url(#h)" opacity=".9"/>`;
 // Mer d'origine des plans : traits horizontaux interrompus
 function sea(x1, x2, y, gap, rows = 3) {
+  if (MODE === 'class') return `<path d="${R(x1 - 200, y - gap * 0.4, x2 + 200, y + gap * rows * 7)}" fill="${CLS.sea}"/>`;
+  if (MODE !== 'crayon') return '';
   let s = '';
   for (let i = 0; i < rows; i++) {
     const yy = y + i * gap, inset = i * gap * 2.2;
@@ -86,6 +102,10 @@ function quoins(x, y1, y2, dir, long, short, h) {
 // Rocher : masse contre-hachurée, contour et fissures
 function rock(d, cracks = []) {
   const id = `r${uid++}`;
+  if (MODE === 'class') return `<path d="${d}" fill="${CLS.rock}"/>`;
+  if (MODE === 'line') return `<path d="${d}" fill="#fff"/>` + cracks.map((c) => PL(c, 0.9, 0.7)).join('') + `<path d="${d}" fill="none" ${st(1.2, 1)} stroke-linejoin="round"/>`;
+  if (MODE === 'tone') return `<g><clipPath id="${id}"><path d="${d}"/></clipPath><path d="${d}" fill="#fff"/><path d="${d}" fill="url(#vol)"/><path d="${d}" fill="#000" fill-opacity=".3"/>
+    <g clip-path="url(#${id})">${mottle(d)}<path d="${d}" fill="url(#rockv)"/></g></g>`;
   return `<g>
     <clipPath id="${id}"><path d="${d}"/></clipPath>
     <path d="${d}" fill="${PAPER}"/>
@@ -109,6 +129,10 @@ function mottle(d) { const [a, b, c, e] = bbox(d); const r = (f) => `<rect x="${
 function facet(pts, tone, cracks = []) {
   const id = `f${uid++}`;
   const d = P(pts);
+  if (MODE === 'class') return `<path d="${d}" fill="${CLS.rock}"/>`;
+  if (MODE === 'line') return `<path d="${d}" fill="#fff"/>` + cracks.map((c) => PL(c, tone > 0.5 ? 1.4 : 1, 0.8)).join('') + `<path d="${d}" fill="none" ${st(1, 0.9)} stroke-linejoin="round"/>`;
+  if (MODE === 'tone') return `<g><clipPath id="${id}"><path d="${d}"/></clipPath><path d="${d}" fill="#fff"/><path d="${d}" fill="#000" fill-opacity="${(0.05 + tone * 0.7).toFixed(2)}"/>
+    <g clip-path="url(#${id})">${mottle(d)}<path d="${d}" fill="url(#rockv)"/></g></g>`;
   return `<g><clipPath id="${id}"><path d="${d}"/></clipPath>
     <path d="${d}" fill="${PAPER}"/>
     <path d="${d}" fill="${INK}" fill-opacity="${(0.03 + tone * 0.78).toFixed(2)}"/>
@@ -170,10 +194,10 @@ function svg(id, [x0, y0, x1, y1], inner, { axis, ground, gx0, gx1 }) {
       <feMerge><feMergeNode in="doux"/><feMergeNode in="grainphare"/></feMerge>
     </filter>
   </defs>`;
-  const guides = `${L(gx0, ground, gx1, ground, 0.8, 0.4)}`;
+  const guides = MODE === 'crayon' ? `${L(gx0, ground, gx1, ground, 0.8, 0.4)}` : '';
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W.toFixed(1)} ${H}" width="${W.toFixed(0)}" height="${H}" data-phare="${id}">
   ${defs}
-  <g filter="url(#crayon)" stroke-linecap="round">
+  <g ${MODE === 'crayon' ? 'filter="url(#crayon)"' : ''} stroke-linecap="round">
     <g transform="scale(${K}) translate(${-x0} ${-y0})">
       ${guides}
       ${inner}
@@ -184,6 +208,8 @@ function svg(id, [x0, y0, x1, y1], inner, { axis, ground, gx0, gx1 }) {
 
 // Lanterne générique (vitrage à montants, croisillons éventuels)
 function lanternGlass(x1, y1, x2, y2, panes = 3, lattice = false) {
+  if (MODE === 'class') return `<path d="${R(x1, y1, x2, y2)}" fill="${CLS.glass}"/>`;
+  if (MODE === 'tone') return `<path d="${R(x1, y1, x2, y2)}" fill="#fff"/><path d="${R(x1, y1, x2, y2)}" fill="url(#vol)" fill-opacity=".55"/>`;
   let s = `<path d="${R(x1, y1, x2, y2)}" fill="${INK}" fill-opacity=".05" ${st(1.5)}/>`;
   for (let i = 1; i < panes; i++) { const x = x1 + ((x2 - x1) * i) / panes; s += L(x, y1, x, y2, 1.1, 0.9); }
   if (lattice) {
@@ -240,7 +266,7 @@ PHARES['phare-eckmuhl'] = () => {
 // Ar-Men (1881) — plan d'origine (élévation), recoupé avec la carte postale ND
 PHARES['phare-ar-men'] = () => {
   const cx = 102.5; let s = '';
-  s += mass(R(62, 352, 180, 418), { sx: 158 });
+  s += mass(R(62, 352, 180, 418), { sx: 158, flat: true });
   s += shade(145, 352, 150, 418);
   s += L(112, 352, 112, 418, 0.9, 0.7) + L(125, 352, 125, 418, 0.9, 0.7) + L(145, 352, 145, 418, 0.9, 0.8) + L(150, 352, 150, 418, 0.9, 0.8);
   s += L(62, 356, 180, 356, 0.8, 0.7);
@@ -248,7 +274,7 @@ PHARES['phare-ar-men'] = () => {
   s += rock(P([[46, 440], [52, 428], [60, 420], [70, 414], [88, 416], [104, 411], [124, 414], [142, 410], [160, 414], [176, 412], [186, 418], [194, 428], [200, 440]]),
     [[[70, 414], [76, 426], [68, 440]], [[124, 414], [118, 428], [128, 440]], [[160, 414], [168, 426], [162, 440]], [[88, 416], [100, 424], [112, 422]]]);
   s += sea(36, 210, 432, 3.2);
-  s += mass(R(115, 308, 140, 352), { sx: 132 });
+  s += mass(R(115, 308, 140, 352), { sx: 132, flat: true });
   s += win(116, 333, 128, 352, 0.25);
   s += mass(T(200, 82, 123, 352, 79, 126), { grad: 'fondu', tone: 1.35 });
   [202, 223, 245, 267, 290, 312].forEach((y) => { s += fwin(100, y, 104.5, y + 8); });
@@ -268,15 +294,15 @@ PHARES['phare-ar-men'] = () => {
 PHARES['phare-vieille'] = () => {
   const cx = 148; let s = '';
   // fût carré à chaînes d'angle, prolongé jusque dans le rocher
-  s += mass(T(110, 109, 186, 330, 100, 196), { grad: 'fondu', tone: 1.25 });
+  s += mass(T(110, 109, 186, 330, 100, 196), { grad: 'fondu', tone: 1.25, flat: true, sx: 170 });
   s += quoins(108.8, 112, 300, 1, 8, 5, 6) + quoins(186.6, 112, 300, -1, 8, 5, 6);
   [[117, 135], [150, 167], [183, 200], [216, 233]].forEach(([a, b]) => { s += fwin(144, a, 152, b); });
   // mâchicoulis, corniche, parapet à angles relevés
   s += shade(109, 110, 186, 117);
-  s += mass(T(97, 102, 195, 110, 109, 186), { stones: null, tone: 1.1, sx: 175 });
+  s += mass(T(97, 102, 195, 110, 109, 186), { stones: null, tone: 1.1, sx: 175, flat: true });
   [118, 134, 150, 166, 182].forEach((x) => { s += win(x - 4, 99, x + 4, 108, 0.82); });
-  s += mass(R(102, 92, 195, 97), { stones: null, tone: 1.3 });
-  s += mass(P([[104, 92], [104, 79], [114, 79], [114, 83], [184, 83], [184, 79], [193, 79], [193, 92]]), { sx: 178, stones: null });
+  s += mass(R(102, 92, 195, 97), { stones: null, tone: 1.3, flat: true });
+  s += mass(P([[104, 92], [104, 79], [114, 79], [114, 83], [184, 83], [184, 79], [193, 79], [193, 92]]), { sx: 178, stones: null, flat: true });
   // lanterne et coupole
   s += mass(R(129, 72, 167, 79), { stones: null, tone: 1.3 });
   s += lanternGlass(135, 52, 161, 72, 3);
@@ -332,8 +358,8 @@ PHARES['phare-jument'] = () => {
 // Tévennec (1875) — plan d'origine « Élévation Sud » (tour au milieu du pignon) ; haut de tour d'après la photo
 PHARES['phare-tevennec'] = () => {
   const cx = 405; let s = '';
-  s += mass(P([[338, 266], [338, 168], [383, 142], [383, 266]]), { tone: 0.22, white: true, stones: null });
-  s += mass(P([[474, 266], [474, 168], [428, 142], [428, 266]]), { tone: 0.3, white: true, stones: null });
+  s += mass(P([[338, 266], [338, 168], [383, 142], [383, 266]]), { tone: 0.22, white: true, stones: null, flat: true });
+  s += mass(P([[474, 266], [474, 168], [428, 142], [428, 266]]), { tone: 0.6, white: true, stones: null, flat: true });
   s += quoins(338, 174, 266, 1, 7, 4, 6) + quoins(474, 174, 266, -1, 7, 4, 6);
   s += mass(R(330, 166, 345, 172), { stones: null, tone: 1.3 }) + mass(R(466, 166, 482, 172), { stones: null, tone: 1.3 });
   s += mass(P([[332, 166], [383, 136], [383, 146], [342, 172]]), { stones: null, tone: 1.4 });
@@ -341,7 +367,7 @@ PHARES['phare-tevennec'] = () => {
   const baie = (x1, y1, x2, y2) => fwin(x1, y1, x2, y2);
 
   s += baie(360, 164, 372, 187) + baie(357, 203, 373, 230) + baie(434, 164, 447, 188) + baie(432, 203, 448, 230);
-  s += mass(R(382, 118, 428, 266), { sx: 414, tone: 1.45 });
+  s += mass(R(382, 118, 428, 266), { sx: 414, tone: 1.45, flat: true });
   s += quoins(382, 120, 266, 1, 7, 4, 6) + quoins(428, 120, 266, -1, 7, 4, 6);
   s += baie(398, 180, 410, 207) + baie(400, 134, 408, 150);
   s += shade(382, 118, 428, 123);
@@ -360,6 +386,6 @@ PHARES['phare-tevennec'] = () => {
 
 for (const [id, f] of Object.entries(PHARES)) {
   uid = 0;
-  fs.writeFileSync(path.join(OUT, `${id}.svg`), f());
+  fs.writeFileSync(path.join(OUT, MODE === 'crayon' ? `${id}.svg` : `${id}.${MODE}.svg`), f());
 }
 console.log('plans :', Object.keys(PHARES).join(', '));
