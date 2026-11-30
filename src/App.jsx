@@ -513,7 +513,7 @@ function AccountPage({ visited, wanted, onClose, onOpen }) {
 
 // Puces de catégories. Barre latérale : sur deux lignes, loupe en bout de ligne.
 // Mobile : une seule ligne, la loupe ouvre la recherche et la liste complète des tags.
-function TagBar({ value, onChange, places, wrap, query, onQuery, visitedCount = 0, wantedCount = 0, statusInMenu = false }) {
+function TagBar({ value, onChange, places, wrap, query, onQuery, visitedCount = 0, wantedCount = 0, statusInMenu = false, zone = null, onZone, legend = false, onLegend }) {
   const [open, setOpen] = useState(false);
   const moreRef = useRef(null);
   // Sur ordinateur, le menu s'ouvre sur la carte, juste à droite du bouton « + » (aligné sur son haut)
@@ -529,10 +529,23 @@ function TagBar({ value, onChange, places, wrap, query, onQuery, visitedCount = 
   }, [open]);
   const boxRef = useRef(null);
   const barRef = useRef(null);
-  const used = TAGS.filter((t) => places.some((p) => p.tags?.includes(t.id)));
+  // « Légendaire » n'est pas un type de spot : c'est un filtre à part (interrupteur dans le menu « + »)
+  const used = TAGS.filter((t) => t.id !== 'legende' && places.some((p) => p.tags?.includes(t.id)));
+  const zoneObj = zone ? [...GRANDS_PAYS, ...REGIONS].find((r) => r.id === zone) : null;
+  const zoneBig = zoneObj ? (zoneObj.pays ? zoneObj : GRANDS_PAYS.find((g) => g.id === zoneObj.parent)) : null;
+  const zoneCount = (r) => places.filter((p) => r.ids.includes(p.id)).length;
   // Toutes les puces, dans l'ordre fixe ; la puce choisie passe en tête (en noir, alignée à gauche)
   const all = [
     { id: null, el: <button key="all" className={`tag ${!value ? 'is-active' : ''}`} onClick={() => pick(null)} aria-pressed={!value}>Tous</button> },
+    ...(legend ? [{ id: 'legend', el: (
+      <button key="legend" className="tag tag--legend is-active" onClick={() => onLegend?.(false)} aria-label="Retirer le filtre Légendaires">
+        <TypeIcon name="legende" size={15} /> Légendaires <Icon name="close" size={13} stroke={2.6} />
+      </button>) }] : []),
+    // Territoire choisi dans le menu « + » : puce avec son drapeau, un clic l'enlève
+    ...(zoneObj ? [{ id: 'zone', el: (
+      <button key="zone" className="tag tag--zone is-active" onClick={() => onZone?.(null)} aria-label={`Retirer le filtre ${zoneObj.label}`}>
+        <span className="tag-zone-flag"><TerritoryFlag region={zoneObj} /></span> {zoneObj.label} <Icon name="close" size={13} stroke={2.6} />
+      </button>) }] : []),
     ...(((!statusInMenu && visitedCount > 0) || value === 'visited') ? [{ id: 'visited', el: (
       <button key="visited" className={`tag tag--visited ${value === 'visited' ? 'is-active' : ''}`} onClick={() => pick(value === 'visited' ? null : 'visited')} aria-pressed={value === 'visited'}>
         <TypeIcon name="visites" size={15} /> {visitedCount} Visité{visitedCount > 1 ? 's' : ''}
@@ -583,6 +596,11 @@ function TagBar({ value, onChange, places, wrap, query, onQuery, visitedCount = 
       </button>}
       {open && (
         <div className="tag-menu" role="menu" style={menuPos || undefined}>
+          <button role="menuitemcheckbox" aria-checked={legend} className={`tag-menu-legend ${legend ? 'is-on' : ''}`} onClick={() => onLegend?.(!legend)}>
+            <span className="tag-menu-legend-ico"><TypeIcon name="legende" size={18} /></span>
+            <span className="tag-menu-legend-txt"><strong>Légendaires uniquement</strong><small>Les spots les plus extraordinaires, tous types confondus</small></span>
+            <i className="tag-switch" aria-hidden="true" />
+          </button>
           <button role="menuitemradio" aria-checked={value === 'visited'} className={`tag-menu-item tag-menu-item--visited ${value === 'visited' ? 'is-active' : ''}`} onClick={() => pick(value === 'visited' ? null : 'visited')}>
             <Icon name="check" size={16} stroke={2.8} /> <span>Mes lieux visités</span> <b>{visitedCount}</b>
           </button>
@@ -595,6 +613,30 @@ function TagBar({ value, onChange, places, wrap, query, onQuery, visitedCount = 
               <TypeIcon name={t.type} size={17} /> <span>{t.label}</span> <b>{count(t.id)}</b>
             </button>
           ))}
+          {!q && (
+            <>
+              <hr className="tag-menu-sep" />
+              <p className="tag-menu-title">Territoires</p>
+              {GRANDS_PAYS.map((g) => (
+                <div key={g.id} className="tag-menu-zone">
+                  <button role="menuitemradio" aria-checked={zone === g.id} aria-expanded={zoneBig?.id === g.id} className={`tag-menu-item tag-menu-item--zone ${zone === g.id ? 'is-active' : ''} ${zoneBig?.id === g.id ? 'is-open' : ''}`}
+                    onClick={() => onZone?.(zone === g.id ? null : g)}>
+                    <span className="tag-menu-flag"><TerritoryFlag region={g} /></span> <span>{g.label}</span> <b>{zoneCount(g)}</b>
+                  </button>
+                  {zoneBig?.id === g.id && (
+                    <div className="tag-menu-pays">
+                      {g.pays.filter((r) => zoneCount(r) > 0 || r.showEmpty).map((r) => (
+                        <button key={r.id} role="menuitemradio" aria-checked={zone === r.id} className={`tag-menu-item tag-menu-item--pays ${zone === r.id ? 'is-active' : ''}`}
+                          onClick={() => onZone?.(zone === r.id ? g : r)}>
+                          <span className="tag-menu-flag tag-menu-flag--sm"><TerritoryFlag region={r} /></span> <span>{r.label}</span> <b>{zoneCount(r)}</b>
+                        </button>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              ))}
+            </>
+          )}
           {q && (() => { const n = places.filter((p) => searchText(p).includes(q)).length; return <p className="tag-menu-note">{n ? `${n} spot${n > 1 ? 's' : ''} trouvé${n > 1 ? 's' : ''}, affiché${n > 1 ? 's' : ''} dans la liste.` : 'Aucun spot trouvé.'}</p>; })()}
         </div>
       )}
@@ -700,15 +742,20 @@ export default function App() {
   const wantedRef = useRef(wanted);
   wantedRef.current = wanted;
   const [tag, setTag] = useState(null);
+  // Filtre par territoire (grand pays ou pays), choisi dans le menu « + » ; sa zone est tracée sur la carte
+  const [zone, setZone] = useState(null);
+  const [legend, setLegend] = useState(false);
+  const zoneRef = useRef(null);
   const [account, setAccount] = useState(false);
   const [query, setQuery] = useState('');
   const visible = useMemo(() => {
     const q = norm(query.trim());
-    const list = PLACES.filter((p) => (!tag || (tag === 'visited' ? visited.includes(p.id) : tag === 'wanted' ? wanted.includes(p.id) : p.tags?.includes(tag))) && (!q || searchText(p).includes(q)));
+    const zr = zone ? [...GRANDS_PAYS, ...REGIONS].find((r) => r.id === zone) : null;
+    const list = PLACES.filter((p) => (!zr || zr.ids.includes(p.id)) && (!legend || p.tags?.includes('legende')) && (!tag || (tag === 'visited' ? visited.includes(p.id) : tag === 'wanted' ? wanted.includes(p.id) : p.tags?.includes(tag))) && (!q || searchText(p).includes(q)));
     // « Tous » : du plus exceptionnel au moins exceptionnel
     if (!tag && !q) { const r = (id) => { const i = RANK.indexOf(id); return i < 0 ? 999 : i; }; list.sort((a, b) => r(a.id) - r(b.id)); }
     return list;
-  }, [tag, query, visited, wanted]);
+  }, [tag, query, visited, wanted, zone, legend]);
   // La recherche recadre la carte sur les lieux trouvés
   useEffect(() => {
     if (!query.trim() || !visible.length) return;
@@ -723,6 +770,15 @@ export default function App() {
   const visibleVisited = statusBase.filter((p) => visited.includes(p.id)).length;
   const visibleWanted = statusBase.filter((p) => wanted.includes(p.id)).length;
   const totalSpots = PLACES.filter((p) => p.available).length;
+  // Choix d'un territoire : filtre la liste et la carte, trace sa zone et cadre la carte dessus
+  const changeZone = (r) => {
+    zoneRef.current = r || null;
+    setZone(r?.id || null);
+    if (!r) { mapRef.current?.clearTerritory(); return; }
+    const pad = desktop ? { top: 80, bottom: 80, left: SIDEBAR_W + 60, right: 80 } : { top: 120, bottom: 220, left: 30, right: 30 };
+    mapRef.current?.showTerritory(r.id, r.color, pad);
+    railRef.current?.scrollTo({ left: 0, behavior: 'smooth' });
+  };
   const changeTag = useCallback((t) => {
     setTag(t);
     const list = PLACES.filter((p) => !t || (t === 'visited' ? visitedRef.current.includes(p.id) : t === 'wanted' ? wantedRef.current.includes(p.id) : p.tags?.includes(t)));
@@ -774,6 +830,8 @@ export default function App() {
   // Territoire choisi dans la popup de progression : zone colorée sur la carte, cadrée dans la partie
   // de l'écran que la popup ne cache pas (à sa droite sur ordinateur, en dessous sinon)
   const showTerritory = (r) => {
+    // fermeture de la popup de progression : la zone du filtre territoire (s'il y en a un) revient
+    if (!r && zoneRef.current) r = zoneRef.current;
     if (!r) { mapRef.current?.clearTerritory(); return; }
     // sur ordinateur la carte ne bouge pas (vue 100 %) ; sur mobile on cadre le territoire
     mapRef.current?.showTerritory(r.id, r.color, desktop ? null : { top: 260, bottom: 40, left: 30, right: 30 });
@@ -884,11 +942,11 @@ export default function App() {
           <div className="sidebar-intro">
             <h1>Connais-tu vraiment le Finistère ?</h1>
           </div>
-          <TagBar value={tag} onChange={changeTag} places={PLACES} visitedCount={allVisited.length} wantedCount={wanted.length} query={query} onQuery={setQuery} statusInMenu wrap />
+          <TagBar value={tag} onChange={changeTag} places={PLACES} visitedCount={allVisited.length} wantedCount={wanted.length} query={query} onQuery={setQuery} statusInMenu wrap zone={zone} onZone={changeZone} legend={legend} onLegend={setLegend} />
           {/* Au défilement : barre de tags sur une ligne (défilante), collée en haut comme avant */}
           {desktop && (
             <div className={`tagbar-float ${tagsFloat ? 'is-on' : ''}`} aria-hidden={!tagsFloat} inert={tagsFloat ? undefined : ''}>
-              <TagBar value={tag} onChange={changeTag} places={PLACES} visitedCount={allVisited.length} wantedCount={wanted.length} query={query} onQuery={setQuery} statusInMenu />
+              <TagBar value={tag} onChange={changeTag} places={PLACES} visitedCount={allVisited.length} wantedCount={wanted.length} query={query} onQuery={setQuery} statusInMenu zone={zone} onZone={changeZone} legend={legend} onLegend={setLegend} />
             </div>
           )}
           <div className="sidebar-subrow">
@@ -921,7 +979,7 @@ export default function App() {
 
       {!desktop && !place && (
         <div className="rail-wrap" ref={railWrapRef}>
-          <TagBar value={tag} onChange={changeTag} places={PLACES} visitedCount={allVisited.length} wantedCount={wanted.length} query={query} onQuery={setQuery} />
+          <TagBar value={tag} onChange={changeTag} places={PLACES} visitedCount={allVisited.length} wantedCount={wanted.length} query={query} onQuery={setQuery} zone={zone} onZone={changeZone} legend={legend} onLegend={setLegend} />
           <div className="rail" ref={railRef} onScroll={handleRailScroll}>
             {visible.map((p) => (
               <PlaceCard key={p.id} place={p} selected={selected === p.id} onOpen={open} onSelect={select} visited={visited.includes(p.id)} onToggleVisited={toggleVisited} wanted={wanted.includes(p.id)} onToggleWanted={toggleWanted} />
