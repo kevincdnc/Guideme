@@ -687,6 +687,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       box.current?.querySelector('.maplibregl-ctrl-attrib')?.classList.remove('maplibregl-compact-show');
     });
     map.current = m;
+    if (/[?&]snapshot=1/.test(location.search)) window.__gmMap = m; // capture de l'aperçu (scripts/build-map-preview.cjs)
     box.current.__map = m; // accès pour les tests
 
     places.forEach((p) => {

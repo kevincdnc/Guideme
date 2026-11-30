@@ -8,6 +8,7 @@ const preloadGuide = () => import('./components/Guide.jsx');
 import Icon from './components/Icon.jsx';
 import TypeIcon from './components/TypeIcon.jsx';
 import { sized } from './lib/img.js';
+import { previewRect } from './lib/mapPreview.js';
 import SafeImg from './components/SafeImg.jsx';
 import Brand, { BrandLoader } from './components/Brand.jsx';
 import ColorTuner from './components/ColorTuner.jsx'; // TEMPORAIRE
@@ -789,6 +790,31 @@ function TagBar({ value, onChange, places, wrap, query, onQuery, visitedCount = 
 
 // Indicateur de zoom (en haut à gauche de la carte) : apparaît en fondu pendant le zoom,
 // s'efface ~2,5 s après. 100 % = vue par défaut du Finistère. En dessous : taille des lieux.
+// Mobile : aperçu image de la carte (public/map-preview.webp, scripts/build-map-preview.cjs), calé au pixel près
+// sur la vue d'ouverture. Affiché tout de suite ; la vraie carte, lourde, n'est chargée qu'au premier geste.
+// À la toute première visite, les nuages s'écartent sur l'aperçu (comme l'ouverture de la carte BD).
+function MapPreview({ gone }) {
+  const [r] = useState(() => previewRect(document.documentElement.clientWidth, window.innerHeight));
+  const [clouds] = useState(() => { try { const seen = localStorage.getItem('guideme:intro-seen') === '1'; localStorage.setItem('guideme:intro-seen', '1'); return !seen; } catch { return false; } });
+  const [out, setOut] = useState(false);
+  useEffect(() => {
+    if (!clouds) return undefined;
+    const go = () => setTimeout(() => setOut(true), 250);
+    if (window.__gmLoaderDone) { const t = go(); return () => clearTimeout(t); }
+    window.addEventListener('gm-loader-done', go, { once: true });
+    return () => window.removeEventListener('gm-loader-done', go);
+  }, [clouds]);
+  const ready = () => { window.__gmPreviewReady = true; window.dispatchEvent(new Event('gm-preview-ready')); };
+  return (
+    <div className={`map-preview ${gone ? 'is-gone' : ''}`} aria-hidden="true">
+      <img src={`${BASE}map-preview.webp`} alt="" fetchpriority="high" decoding="async" onLoad={ready} onError={ready}
+        style={{ left: r.left, top: r.top, width: r.width, height: r.height }} />
+      {clouds && <div className={`map-preview-sky ${out ? 'is-out' : ''}`}>{[0, 1, 2, 3].map((i) => <img key={i} className={`pv-cloud pv-cloud--${i}`} src={`${BASE}cloud.svg`} alt="" />)}</div>}
+      <span className="map-preview-attrib">© OpenStreetMap</span>
+    </div>
+  );
+}
+
 const MARKER_MODES = [['app', 'Icônes'], ['bd', 'BD']]; // styles des lieux sur la carte
 // Niveau de zoom partagé sans faire re-rendre toute l'application à chaque image du zoom
 function createZoomStore() {
@@ -864,8 +890,24 @@ export default function App() {
   //  - accueil : juste après le premier rendu (la liste s'affiche d'abord) ;
   //  - arrivée sur une fiche, sur ordinateur : quand le navigateur est au repos (la fiche d'abord).
   const [mapOn, setMapOn] = useState(false);
+  // la vraie carte prête : l'aperçu s'efface en fondu puis disparaît
+  const [mapReady, setMapReady] = useState(false);
+  const [previewGone, setPreviewGone] = useState(false);
   useEffect(() => {
-    if (!LANDED_ON_PLACE) { const r = requestAnimationFrame(() => requestAnimationFrame(() => setMapOn(true))); return () => cancelAnimationFrame(r); }
+    const on = () => { setMapReady(true); setTimeout(() => setPreviewGone(true), 700); };
+    if (window.__gmMapReady) on(); else window.addEventListener('gm-map-ready', on, { once: true });
+    return () => window.removeEventListener('gm-map-ready', on);
+  }, []);
+  useEffect(() => {
+    if (!LANDED_ON_PLACE && window.matchMedia('(min-width: 900px)').matches) { const r = requestAnimationFrame(() => requestAnimationFrame(() => setMapOn(true))); return () => cancelAnimationFrame(r); }
+    if (!LANDED_ON_PLACE) {
+      // téléphone : l'aperçu image suffit au premier affichage ; la carte se charge au premier geste (ou après 9 s)
+      const on = () => setMapOn(true);
+      const evs = ['pointerdown', 'touchstart', 'wheel', 'keydown'];
+      evs.forEach((e) => window.addEventListener(e, on, { once: true, passive: true }));
+      const t = setTimeout(on, 9000);
+      return () => { clearTimeout(t); evs.forEach((e) => window.removeEventListener(e, on)); };
+    }
     if (!window.matchMedia('(min-width: 900px)').matches) return undefined;
     const idle = window.requestIdleCallback || ((f) => setTimeout(f, 1500));
     const t = setTimeout(() => idle(() => setMapOn(true), { timeout: 4000 }), 2500);
@@ -887,7 +929,9 @@ export default function App() {
   const [selected, setSelected] = useState(() => readRoute());
   const fromRail = useRef(false);
   const place = route ? getPlace(route) : null;
-  useEffect(() => { if (!place) setMapOn(true); }, [place]);
+  // retour à la carte après une fiche ouverte au chargement (mobile) : on crée la carte à ce moment-là
+  const hadPlace = useRef(!!place);
+  useEffect(() => { if (!place && hadPlace.current) setMapOn(true); hadPlace.current = !!place; }, [place]);
   // La fiche (et le contenu complet des lieux) se télécharge en arrière-plan, une fois l'accueil affiché :
   // l'ouverture d'une fiche reste instantanée sans alourdir le premier chargement
   useEffect(() => { const idle = window.requestIdleCallback || ((f) => setTimeout(f, 1)); const t = setTimeout(() => idle(() => preloadGuide()), 3500); return () => clearTimeout(t); }, []);
@@ -1078,6 +1122,7 @@ export default function App() {
   return (
     <div ref={appRef} className={`app ${place ? 'has-guide' : ''} ${tag === 'visited' ? 'is-visited-filter' : ''}`} style={{ '--panel-w': `${panelW}px` }}>
       {!LANDED_ON_PLACE && !LOADER_SEEN && <BrandLoader />}
+      {!desktop && !LANDED_ON_PLACE && !previewGone && <MapPreview gone={mapReady} />}
       {mapOn ? <Suspense fallback={<div className="map map--loading" aria-hidden="true" />}><MapView markerSize={desktop ? markerSize : 'bd'} onZoomChange={zoomStore.set} ref={mapRef} places={PLACES} selectedId={selected} onSelect={select} padding={padding} pois={selected ? getPlace(selected)?.pois : null} visibleIds={visible.map((p) => p.id)} visitedIds={visited} onToggleVisited={toggleVisited} wantedIds={wanted} onToggleWanted={toggleWanted} onOpenPlace={open} /></Suspense> : <div className="map map--loading" aria-hidden="true" />}
 
       {!desktop && !place && (

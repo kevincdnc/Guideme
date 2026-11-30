@@ -72,8 +72,11 @@ export function BrandLoader() {
     timers.push(setTimeout(start, 1500)); // si l'image tarde, on démarre quand même
     const onReady = () => { mapReady = true; close(); };
     window.addEventListener('gm-map-ready', onReady);
+    // mobile : l'aperçu image de la carte suffit pour ouvrir l'app
+    if (window.__gmPreviewReady) mapReady = true;
+    window.addEventListener('gm-preview-ready', onReady);
     timers.push(setTimeout(() => { mapReady = true; animDone = true; close(); }, 9000)); // filet de sécurité
-    return () => { timers.forEach(clearTimeout); window.removeEventListener('gm-map-ready', onReady); };
+    return () => { timers.forEach(clearTimeout); window.removeEventListener('gm-map-ready', onReady); window.removeEventListener('gm-preview-ready', onReady); };
   }, []);
   if (state === 'off') return null;
   return (
