@@ -69,7 +69,8 @@ function Fiches() {
     <div className="st-fiches">
       <div className="st-list">
         <h2>Fiches</h2>
-        {REGIONS.map((r) => {
+        {/* les régions ouvertes à l'édition (Cap Sizun pour le test) en premier */}
+        {[...REGIONS].sort((a, b) => Number(OPEN_REGIONS.includes(b.id)) - Number(OPEN_REGIONS.includes(a.id))).map((r) => {
           const open = OPEN_REGIONS.includes(r.id);
           return (
             <section key={r.id} className={open ? '' : 'is-locked'}>
