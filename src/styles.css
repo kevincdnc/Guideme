@@ -4498,3 +4498,23 @@ details.sources[open] > summary { margin-bottom: 8px; }
 /* Liens dans le texte : noirs par défaut, bleus au survol (règle précédente trop forte, qui bloquait le survol) */
 .guide .place-link:hover, .guide .place-link:focus-visible, .guide .para .place-link:hover, .guide .para a:hover { color: #1d4ed8 !important; border-bottom-color: #1d4ed8 !important; }
 .idc .idc-rows:has(+ .idc-access) { margin-bottom: 0 !important; padding-bottom: 0 !important; }
+
+/* La barre GuideMe (et sa popup de progression) passe au-dessus de la barre de tags flottante */
+.sidebar .brand-bar { z-index: 12 !important; }
+
+/* Menu « + » : lignes cochables (plusieurs choix), compteur qui suit la couleur de la ligne active */
+.tag-menu-count { flex: none; display: inline-flex; align-items: center; gap: 5px; }
+.tag-menu-count svg { color: var(--primary-ink, #1d4ed8) !important; }
+.tag-menu-item b, .tag-menu-count b { transition: background .15s, color .15s; }
+.tag-menu-item:hover .tag-menu-count b { background: rgba(17,17,17,.08); }
+.tag-menu-item.is-active { background: var(--primary-soft, #e8efff) !important; color: var(--primary-ink, #1d4ed8) !important; box-shadow: inset 0 0 0 1px rgba(29,78,216,.18); }
+.tag-menu-item.is-active .tag-menu-count b { background: rgba(29,78,216,.12) !important; color: var(--primary-ink, #1d4ed8) !important; }
+.tag-menu-item.is-active:hover { background: #dde7ff !important; }
+.tag-menu-item:focus-visible { outline: 2px solid rgba(29,78,216,.35); outline-offset: -2px; }
+.tag-menu-item:focus:not(:focus-visible) { outline: 0; box-shadow: none; }
+.tag-menu-item.is-active:focus:not(:focus-visible) { box-shadow: inset 0 0 0 1px rgba(29,78,216,.18); }
+
+/* Puce d'une distinction choisie : logo version fond noir, sans pastille blanche */
+.tag.tag--prot .tag-prot-logo { background: none; width: 18px; height: 18px; }
+.tag.tag--prot .tag-prot-logo svg { width: 18px; height: 18px; }
+.tag-menu-item .tag-menu-count { flex: none; }
