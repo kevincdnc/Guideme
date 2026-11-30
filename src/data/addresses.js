@@ -31,7 +31,7 @@ export const ADDRESSES = {
   'phare-saint-mathieu': { line: 'Pointe Saint-Mathieu', cp: '29217', commune: 'Plougonvelin' },
   'phare-sein': { line: 'Pointe nord-ouest de l\'île', cp: '29990', commune: 'Île-de-Sein' },
   'phare-stiff': { line: 'Pointe du Stiff', cp: '29242', commune: 'Ouessant' },
-  'phare-tevennec': { line: 'En mer, îlot de Tévennec (raz de Sein)', sea: true },
+  'phare-tevennec': { line: 'En mer, îlot de Tévennec (raz de Sein)', cp: '29990', commune: 'Île-de-Sein', sea: true },
   'phare-trezien': { line: 'Lieu-dit Trézien', cp: '29810', commune: 'Plouarzel' },
   'phare-vieille': { line: 'En mer, raz de Sein', cp: '29770', commune: 'Plogoff', sea: true },
 };

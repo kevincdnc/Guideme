@@ -54,7 +54,7 @@ export const PHARES = [
     protectionMH: v('classe'), protectionAnnee: v('2017'), frequentation: SO, frequentationAnnee: SO,
   }),
   phare('phare-tevennec', {
-    commune: null, pays: 'cap-sizun', socle: { ...EN_MER, commune: { etat: 'non-renseigne', note: 'À vérifier : la fiche dit « Raz de Sein · Large de la pointe du Van », sans commune' } }, protections: [{ type: 'mh-inscrit', annee: '2015' }],
+    commune: 'Île-de-Sein', pays: 'cap-sizun', socle: { ...EN_MER }, protections: [{ type: 'mh-inscrit', annee: '2015' }],
     allumage: v('1875-03-15'), constructionDebut: v('1869'), constructionFin: v('1874'),
     hauteurTour: v(11), hauteurFeu: v(29.5),
     portee: INC('Feu de chenal à secteurs : portée non indiquée dans la fiche'),

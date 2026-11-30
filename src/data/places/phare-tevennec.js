@@ -8,7 +8,7 @@ export default {
   tags: ['phare', 'legende'],
   title: 'Phare de Tévennec, la maison hantée du raz',
   shortTitle: 'Phare de Tévennec',
-  commune: 'Raz de Sein · Large de la pointe du Van',
+  commune: 'Île-de-Sein · Raz de Sein, au large de la pointe du Van', // îlot rattaché à la commune d'Île-de-Sein
   coords: [-4.79333, 48.06972],
   miniZoom: 9.6,
   category: 'Phare en mer',
