@@ -4559,3 +4559,13 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .idc-rows dd.idc-labels .idc-prot-name.is-long { font-size: 13px; }
 /* Accessibilité sous la carte */
 .idc > .idc-map + .idc-access { margin-top: 2px; margin-bottom: -6px; }
+
+/* Boutons de la fiche : to-do et partager au même format (trait 2, 20 px, même gris), proche de la case « Je l'ai déjà visité » */
+.guide-actions .fav-btn svg, .guide-actions .share-btn svg, .bar-actions .fav-btn svg { width: 20px !important; height: 20px !important; }
+.guide-actions .share-btn, .guide-actions .share-btn:hover, .guide-actions .share-btn:focus-visible { opacity: 1 !important; color: rgb(115,115,115) !important; }
+.guide-actions .share-btn:hover, .guide-actions .fav-btn:not(.is-on):hover { color: var(--ink) !important; }
+.icon-btn--share svg { opacity: 1 !important; }
+/* En haut à droite : partager de la même couleur que la croix de fermeture */
+.modal-action--share svg { opacity: 1 !important; }
+.modal-action--share { color: var(--ink) !important; }
+.guide-actions .fav-btn svg, .bar-actions .fav-btn svg { width: 22px !important; height: 22px !important; }

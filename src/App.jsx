@@ -1111,7 +1111,7 @@ export default function App() {
       {place && desktop && (
         <div className="modal-actions">
           <button className="modal-action" onClick={close} aria-label="Fermer la fiche"><Icon name="close" size={20} stroke={2.2} /></button>
-          <button className="modal-action modal-action--share" onClick={() => sharePlace(place)} aria-label="Partager"><Icon name="share" size={19} /></button>
+          <button className="modal-action modal-action--share" onClick={() => sharePlace(place)} aria-label="Partager"><Icon name="share" size={20} stroke={2.2} /></button>
         </div>
       )}
     </div>

@@ -1042,11 +1042,11 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
             {isVisited ? 'Déjà visité' : "Je l'ai déjà visité"}
           </button>
           {!isVisited && <button className={`action-btn fav-btn has-pop ${isFav ? 'is-on' : ''}`} onClick={() => toggleFav(place.id)} aria-pressed={isFav} aria-label={isFav ? 'Retirer de ma to-do list' : 'Ajouter à ma to-do list'}>
-            <Icon name="star" size={18} stroke={2} />
+            <Icon name="star" size={20} stroke={2} />
             <span className="pop pop--btn" role="tooltip" aria-hidden="true"><b>{isFav ? 'Dans ma to-do list' : 'Ajouter à ma to-do list'}</b>{isFav && <small>Cliquer pour retirer</small>}</span>
           </button>}
         </div>
-        <button className="icon-btn icon-btn--share" onClick={share} aria-label="Partager"><Icon name="share" size={19} /></button>
+        <button className="icon-btn icon-btn--share" onClick={share} aria-label="Partager"><Icon name="share" size={20} stroke={2} /></button>
         {isPage ? (
           <a className="pill-btn" href={`${BASE}#/lieu/${place.id}`}><Icon name="map" size={17} /> <span>Voir sur la carte</span></a>
         ) : (
@@ -1096,7 +1096,7 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
                 <span className="pop pop--btn" role="tooltip" aria-hidden="true"><b>{isFav ? 'Dans ma to-do list' : 'Ajouter à ma to-do list'}</b>{isFav && <small>Cliquer pour retirer</small>}</span>
               </button>}
               <button className="action-btn share-btn has-pop" onClick={share} aria-label="Partager">
-                <Icon name="share" size={18} stroke={2} />
+                <Icon name="share" size={20} stroke={2} />
                 <span className="pop pop--btn" role="tooltip" aria-hidden="true"><b>Partager</b></span>
               </button>
             </div>
