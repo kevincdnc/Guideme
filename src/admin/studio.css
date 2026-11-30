@@ -195,3 +195,23 @@ h1, h2, h3 { font-family: var(--font-title); margin: 0; letter-spacing: -0.02em;
 .st-enrich-score b { font: 700 26px/1.1 'Inter Variable', system-ui !important; color: #15803d !important; }
 .st-enrich-score span { font-size: 11.5px; font-weight: 500 !important; color: #737373 !important; }
 .st-enrich { background: #f5f4ef !important; border-color: #e7e5df !important; }
+
+/* Enrichissement : comparaison dans les deux sens */
+.st-score b { font-weight: 800; }
+.st-enrich-score { flex-direction: column; align-items: flex-start !important; gap: 2px !important; min-width: 120px; }
+.st-enrich-score small { font-size: 12px; color: #8a6a3a; }
+.st-ebar { margin: 10px 0 8px; }
+.st-ebar-track { display: flex; height: 12px; border-radius: 6px; overflow: hidden; background: #eee; gap: 2px; }
+.st-ebar-track > span { display: block; min-width: 3px; }
+.st-ebar-us { background: #FFB900; } .st-ebar-both { background: #c9c4b6; } .st-ebar-wiki { background: #7a8aa6; }
+.st-ebar-legend { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: 7px; font-size: 12.5px; color: #404040; }
+.st-ebar-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.st-ebar-legend i { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
+.st-ebar-legend small { color: #8a8a8a; }
+.st-ebar-cell { min-width: 140px; }
+.st-ebar-cell .st-ebar-track { height: 9px; }
+.st-enrich-blocs { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.st-enrich-blocs span { padding: 2px 8px; border-radius: 6px; background: #fff; font-size: 12px; border: 1px solid #f0e2bb; }
+.st-enrich-blocs span.is-full { background: #fff1c2; }
+.st-enrich-more h4 { margin: 12px 0 4px; font-size: 13px; }
+.st-enrich-more h4 small { font-weight: 400; color: #8a8a8a; }

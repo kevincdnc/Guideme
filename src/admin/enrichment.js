@@ -81,7 +81,29 @@ export function enrichment(p) {
   // nombre d'informations (dates, chiffres, noms) dans la référence Wikipédia, pour un « avant / après »
   const wikiSeen = new Set(extractAtoms(base.texte).map((a) => `${a.kind}:${a.key}`));
   const infosWiki = wikiSeen.size;
+  // Dans l'autre sens : informations de Wikipédia que la fiche ne reprend pas (souvent sans intérêt pour le
+  // lecteur : population, élus, codes… mais utile pour repérer un oubli)
+  const ourText = norm(texts.join('\n'));
+  const ourNums = new Set(texts.flatMap((t) => [...t.matchAll(/\d{1,3}(?:[\s\u00a0\u202f]\d{3})*(?:,\d+)?/g)].map((m) => numNorm(m[0]))));
+  const wikiAtoms = new Map();
+  extractAtoms(base.texte).forEach((a) => { const k = `${a.kind}:${a.key}`; if (!wikiAtoms.has(k)) wikiAtoms.set(k, { ...a, context: base.texte.slice(Math.max(0, a.at - 50), a.at + a.label.length + 60).replace(/\s+/g, ' ').trim() }); });
+  const wikiOnly = [...wikiAtoms.values()].filter((a) => (a.kind === 'nom' ? !ourText.includes(a.key) : !ourNums.has(a.key)));
+  // Contenus qui apportent du neuf : un bloc compte s'il contient au moins une information absente de Wikipédia
+  const isNewText = (t) => extractAtoms(t || '').some(isNew);
+  const anecdotes = (p.sections || []).flatMap((x) => x.anecdotes || []);
+  const blocs = [
+    ['anecdotes', anecdotes.map((x) => `${x.title}. ${x.text}`)],
+    ['médailles', (p.records || []).map((r) => `${r.title}. ${r.text || ''} ${r.more || ''}`)],
+    ['repères', (p.timeline || []).map((t) => `${t.year} ${t.text}`)],
+    ['chiffres clés', (p.facts || []).map((f) => `${f.value} ${f.label}`)],
+    ['le saviez-vous', p.funFact ? [`${p.funFact.title} ${p.funFact.text}`] : []],
+  ].filter(([, l]) => l.length).map(([label, l]) => ({ label, total: l.length, neufs: l.filter(isNewText).length }));
   return {
+    commun: atoms.length - nouveaux.length,
+    infosWikiTotal: wikiAtoms.size,
+    wikiOnly: wikiOnly.length,
+    wikiOnlyExemples: wikiOnly.filter((a) => a.kind !== 'nom').slice(0, 6).concat(wikiOnly.filter((a) => a.kind === 'nom').slice(0, 6)),
+    blocs,
     indice: base.texte ? Math.round(100 * (0.7 * partNouveaux + 0.3 * partSources)) : null,
     elements: atoms.length,
     nouveaux: nouveaux.length,

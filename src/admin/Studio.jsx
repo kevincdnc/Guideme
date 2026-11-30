@@ -304,13 +304,24 @@ function ScoreBadge({ place }) {
   const e = useMemo(() => enrichment(place), [place]);
   if (e.indice == null) return <span className="st-score is-wait" title="La copie de référence de Wikipédia n'est pas encore récupérée">Comparaison Wikipédia : en attente</span>;
   return (
-    <span className="st-score" title={`Informations comptées : dates, chiffres avec unité, noms propres. ${e.sourcesHorsWiki} sources hors Wikipédia sur ${e.sources}.`}>
-      Wikipédia {e.infosWiki} infos → fiche {e.elements} infos · <b>{e.partNouveaux} % absentes de Wikipédia</b>
+    <span className="st-score" title={`Informations comptées : dates, chiffres avec unité, noms propres. Fiche : ${e.elements} · Wikipédia : ${e.infosWikiTotal} · en commun : ${e.commun}.`}>
+      <b>+{e.nouveaux} infos</b> absentes de Wikipédia ({e.partNouveaux} %) · {e.wikiOnly} de Wikipédia non reprises
     </span>
   );
 }
 
 /* --------------------------------------------------------- Enrichissement */
+// Barre à trois parts : seulement chez nous · en commun · seulement sur Wikipédia
+function EnrichBar({ e }) {
+  const tot = e.nouveaux + e.commun + e.wikiOnly || 1;
+  const seg = [['us', e.nouveaux, 'Seulement GuideMe'], ['both', e.commun, 'En commun'], ['wiki', e.wikiOnly, 'Seulement Wikipédia']];
+  return (
+    <div className="st-ebar">
+      <div className="st-ebar-track">{seg.map(([k, n]) => n > 0 && <span key={k} className={`st-ebar-${k}`} style={{ flexGrow: n }} />)}</div>
+      <div className="st-ebar-legend">{seg.map(([k, n, l]) => <span key={k}><i className={`st-ebar-${k}`} /><b>{n}</b> {l} <small>({Math.round((n / tot) * 100)} %)</small></span>)}</div>
+    </div>
+  );
+}
 function Enrichment({ place }) {
   const e = useMemo(() => enrichment(place), [place]);
   const [open, setOpen] = useState(false);
@@ -318,16 +329,23 @@ function Enrichment({ place }) {
   const KIND = { date: 'dates', chiffre: 'chiffres', nom: 'noms propres' };
   return (
     <section className="st-enrich">
-      <div className="st-enrich-score"><b>{e.partNouveaux} %</b><span>des infos absentes de Wikipédia</span></div>
+      <div className="st-enrich-score"><b>+{e.nouveaux}</b><span>infos absentes de Wikipédia</span><small>{e.partNouveaux} % de la fiche</small></div>
       <div className="st-enrich-body">
-        <strong>Enrichissement par rapport à Wikipédia</strong>
-        <p><b>{e.nouveaux}</b> éléments d'information sur {e.elements} absents des articles Wikipédia de référence · <b>{e.sourcesHorsWiki}</b> sources hors Wikipédia sur {e.sources} · {e.motsFiche.toLocaleString('fr-FR')} mots rédigés (Wikipédia : {e.motsWiki.toLocaleString('fr-FR')})</p>
-        <p className="st-enrich-kinds">{e.parType.map((t) => <span key={t.kind}>{t.nouveaux}/{t.total} {KIND[t.kind]}</span>)}</p>
-        <button className="st-link" onClick={() => setOpen((o) => !o)}>{open ? 'Masquer le détail' : 'Voir des exemples et la méthode'}</button>
+        <strong>Ce que la fiche apporte par rapport à Wikipédia</strong>
+        <EnrichBar e={e} />
+        {e.blocs.length > 0 && (
+          <p className="st-enrich-blocs">Contenus qui apportent du neuf : {e.blocs.map((b) => <span key={b.label} className={b.neufs === b.total ? 'is-full' : ''}><b>{b.neufs}/{b.total}</b> {b.label}</span>)}</p>
+        )}
+        <p>{e.elements} infos dans la fiche, {e.infosWikiTotal} dans Wikipédia · <b>{e.sourcesHorsWiki}</b> sources hors Wikipédia sur {e.sources} · {e.motsFiche.toLocaleString('fr-FR')} mots rédigés (Wikipédia : {e.motsWiki.toLocaleString('fr-FR')})</p>
+        <p className="st-enrich-kinds">En plus de Wikipédia : {e.parType.map((t) => <span key={t.kind}>{t.nouveaux}/{t.total} {KIND[t.kind]}</span>)}</p>
+        <button className="st-link" onClick={() => setOpen((o) => !o)}>{open ? 'Masquer le détail' : 'Voir les exemples, les pistes et la méthode'}</button>
         {open && (
           <div className="st-enrich-more">
+            <h4>Exemples d'infos absentes de Wikipédia</h4>
             <ul>{e.exemples.map((a) => <li key={a.kind + a.key}><b>{a.label}</b> <small>… {a.context} …</small></li>)}</ul>
-            <p className="st-enrich-method">Référence : {e.reference.titres.join(', ')} (copie du {e.reference.date}). Un élément (date, chiffre avec unité, nom propre) est compté comme nouveau s'il n'apparaît nulle part dans ces articles.</p>
+            <h4>Sur Wikipédia mais pas dans la fiche <small>(à trier : souvent sans intérêt pour le lecteur, parfois un oubli)</small></h4>
+            <ul>{e.wikiOnlyExemples.map((a) => <li key={a.kind + a.key}><b>{a.label}</b> <small>… {a.context} …</small></li>)}</ul>
+            <p className="st-enrich-method">Référence : {e.reference.titres.join(', ')} (copie du {e.reference.date}). Une info = une date, un chiffre avec unité ou un nom propre. « Seulement GuideMe » : absente des articles de référence ; « Seulement Wikipédia » : présente dans les articles mais nulle part dans la fiche. Un contenu (anecdote, médaille, repère…) « apporte du neuf » s'il contient au moins une info absente de Wikipédia.</p>
           </div>
         )}
       </div>
@@ -419,20 +437,30 @@ function List({ items = [], onChange, fields, empty }) {
 
 /* ------------------------------------------------------------------ Stats */
 function EnrichTable({ live }) {
-  const rows = useMemo(() => live.map((p) => ({ p, e: enrichment(p) })).filter((r) => r.e.indice != null).sort((a, b) => b.e.partNouveaux - a.e.partNouveaux), [live]);
-  const totNew = rows.reduce((n, r) => n + r.e.nouveaux, 0), totAll = rows.reduce((n, r) => n + r.e.elements, 0);
+  const rows = useMemo(() => live.map((p) => ({ p, e: enrichment(p) })).filter((r) => r.e.indice != null).sort((a, b) => b.e.nouveaux - a.e.nouveaux), [live]);
+  const sum = (k) => rows.reduce((n, r) => n + r.e[k], 0);
+  const totNew = sum('nouveaux'), totAll = sum('elements'), totWikiOnly = sum('wikiOnly');
+  const anec = rows.reduce((a, r) => { const b = r.e.blocs.find((x) => x.label === 'anecdotes'); return b ? [a[0] + b.neufs, a[1] + b.total] : a; }, [0, 0]);
+  const cell = (e, label) => { const b = e.blocs.find((x) => x.label === label); return b ? `${b.neufs}/${b.total}` : '—'; };
   return (
     <>
       <div className="st-kpis">
-        <div className="st-kpi"><b>{Math.round((totNew / (totAll || 1)) * 100)} %</b><span>des informations absentes de Wikipédia</span></div>
-        <div className="st-kpi"><b>{totNew.toLocaleString('fr-FR')}</b><span>informations en plus (dates, chiffres, noms)</span></div>
+        <div className="st-kpi"><b>+{totNew.toLocaleString('fr-FR')}</b><span>infos absentes de Wikipédia ({Math.round((totNew / (totAll || 1)) * 100)} % des fiches)</span></div>
+        <div className="st-kpi"><b>{anec[0]}/{anec[1]}</b><span>anecdotes qui apportent du neuf</span></div>
+        <div className="st-kpi"><b>{totWikiOnly.toLocaleString('fr-FR')}</b><span>infos de Wikipédia non reprises (à trier)</span></div>
       </div>
       <table className="st-table">
-        <thead><tr><th>Fiche</th><th>Infos Wikipédia → fiche</th><th>Infos absentes de Wikipédia</th><th>Sources hors Wikipédia</th><th>Mots (fiche / Wikipédia)</th></tr></thead>
+        <thead><tr><th>Fiche</th><th>En plus de Wikipédia</th><th>Répartition</th><th>Wikipédia non reprises</th><th>Anecdotes neuves</th><th>Médailles neuves</th><th>Sources hors Wikipédia</th></tr></thead>
         <tbody>{rows.map(({ p, e }) => (
-          <tr key={p.id}><td>{p.shortTitle}</td><td>{e.infosWiki} → {e.elements}</td><td><b>{e.partNouveaux} %</b> ({e.nouveaux})</td><td>{e.sourcesHorsWiki} / {e.sources}</td><td>{e.motsFiche.toLocaleString('fr-FR')} / {e.motsWiki.toLocaleString('fr-FR')}</td></tr>
+          <tr key={p.id}>
+            <td>{p.shortTitle}</td>
+            <td><b>+{e.nouveaux}</b> <small>({e.partNouveaux} %)</small></td>
+            <td className="st-ebar-cell"><div className="st-ebar-track">{[['us', e.nouveaux], ['both', e.commun], ['wiki', e.wikiOnly]].map(([k, n]) => n > 0 && <span key={k} className={`st-ebar-${k}`} style={{ flexGrow: n }} />)}</div></td>
+            <td>{e.wikiOnly}</td><td>{cell(e, 'anecdotes')}</td><td>{cell(e, 'médailles')}</td><td>{e.sourcesHorsWiki} / {e.sources}</td>
+          </tr>
         ))}</tbody>
       </table>
+      <p className="st-ebar-legend st-ebar-legend--table"><span><i className="st-ebar-us" />Seulement GuideMe</span><span><i className="st-ebar-both" />En commun</span><span><i className="st-ebar-wiki" />Seulement Wikipédia</span></p>
     </>
   );
 }
