@@ -301,10 +301,10 @@ function SectionPhoto({ place, section, onChange }) {
 
 function ScoreBadge({ place }) {
   const e = useMemo(() => enrichment(place), [place]);
-  if (e.indice == null) return <span className="st-score is-wait" title="La copie de référence de Wikipédia n'est pas encore récupérée">Score Wikipédia : en attente</span>;
+  if (e.indice == null) return <span className="st-score is-wait" title="La copie de référence de Wikipédia n'est pas encore récupérée">Comparaison Wikipédia : en attente</span>;
   return (
-    <span className="st-score" title={`${e.nouveaux} informations sur ${e.elements} absentes de Wikipédia · ${e.sourcesHorsWiki} sources hors Wikipédia sur ${e.sources}`}>
-      <b>{e.indice}</b>/100 <em>+{e.nouveaux} infos vs Wikipédia</em>
+    <span className="st-score" title={`Informations comptées : dates, chiffres avec unité, noms propres. ${e.sourcesHorsWiki} sources hors Wikipédia sur ${e.sources}.`}>
+      Wikipédia {e.infosWiki} infos → fiche {e.elements} infos · <b>{e.partNouveaux} % absentes de Wikipédia</b>
     </span>
   );
 }
@@ -317,7 +317,7 @@ function Enrichment({ place }) {
   const KIND = { date: 'dates', chiffre: 'chiffres', nom: 'noms propres' };
   return (
     <section className="st-enrich">
-      <div className="st-enrich-score"><b>{e.indice}</b><span>/100</span></div>
+      <div className="st-enrich-score"><b>{e.partNouveaux} %</b><span>des infos absentes de Wikipédia</span></div>
       <div className="st-enrich-body">
         <strong>Enrichissement par rapport à Wikipédia</strong>
         <p><b>{e.nouveaux}</b> éléments d'information sur {e.elements} absents des articles Wikipédia de référence · <b>{e.sourcesHorsWiki}</b> sources hors Wikipédia sur {e.sources} · {e.motsFiche.toLocaleString('fr-FR')} mots rédigés (Wikipédia : {e.motsWiki.toLocaleString('fr-FR')})</p>
@@ -326,7 +326,7 @@ function Enrichment({ place }) {
         {open && (
           <div className="st-enrich-more">
             <ul>{e.exemples.map((a) => <li key={a.kind + a.key}><b>{a.label}</b> <small>… {a.context} …</small></li>)}</ul>
-            <p className="st-enrich-method">Référence : {e.reference.titres.join(', ')} (copie du {e.reference.date}). Un élément (date, chiffre avec unité, nom propre) est compté comme nouveau s'il n'apparaît nulle part dans ces articles. Indice = 70 % × part d'éléments nouveaux + 30 % × part de sources hors Wikipédia.</p>
+            <p className="st-enrich-method">Référence : {e.reference.titres.join(', ')} (copie du {e.reference.date}). Un élément (date, chiffre avec unité, nom propre) est compté comme nouveau s'il n'apparaît nulle part dans ces articles.</p>
           </div>
         )}
       </div>
@@ -418,20 +418,18 @@ function List({ items = [], onChange, fields, empty }) {
 
 /* ------------------------------------------------------------------ Stats */
 function EnrichTable({ live }) {
-  const rows = useMemo(() => live.map((p) => ({ p, e: enrichment(p) })).filter((r) => r.e.indice != null).sort((a, b) => b.e.indice - a.e.indice), [live]);
-  const avg = (k) => Math.round(rows.reduce((n, r) => n + r.e[k], 0) / (rows.length || 1));
+  const rows = useMemo(() => live.map((p) => ({ p, e: enrichment(p) })).filter((r) => r.e.indice != null).sort((a, b) => b.e.partNouveaux - a.e.partNouveaux), [live]);
   const totNew = rows.reduce((n, r) => n + r.e.nouveaux, 0), totAll = rows.reduce((n, r) => n + r.e.elements, 0);
   return (
     <>
       <div className="st-kpis">
-        <div className="st-kpi"><b>{avg('indice')}/100</b><span>indice moyen d'enrichissement</span></div>
         <div className="st-kpi"><b>{Math.round((totNew / (totAll || 1)) * 100)} %</b><span>des informations absentes de Wikipédia</span></div>
         <div className="st-kpi"><b>{totNew.toLocaleString('fr-FR')}</b><span>informations en plus (dates, chiffres, noms)</span></div>
       </div>
       <table className="st-table">
-        <thead><tr><th>Fiche</th><th>Indice</th><th>Infos absentes de Wikipédia</th><th>Sources hors Wikipédia</th><th>Mots (fiche / Wikipédia)</th></tr></thead>
+        <thead><tr><th>Fiche</th><th>Infos Wikipédia → fiche</th><th>Infos absentes de Wikipédia</th><th>Sources hors Wikipédia</th><th>Mots (fiche / Wikipédia)</th></tr></thead>
         <tbody>{rows.map(({ p, e }) => (
-          <tr key={p.id}><td>{p.shortTitle}</td><td><b>{e.indice}</b></td><td>{e.nouveaux} / {e.elements}</td><td>{e.sourcesHorsWiki} / {e.sources}</td><td>{e.motsFiche.toLocaleString('fr-FR')} / {e.motsWiki.toLocaleString('fr-FR')}</td></tr>
+          <tr key={p.id}><td>{p.shortTitle}</td><td>{e.infosWiki} → {e.elements}</td><td><b>{e.partNouveaux} %</b> ({e.nouveaux})</td><td>{e.sourcesHorsWiki} / {e.sources}</td><td>{e.motsFiche.toLocaleString('fr-FR')} / {e.motsWiki.toLocaleString('fr-FR')}</td></tr>
         ))}</tbody>
       </table>
     </>

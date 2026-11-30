@@ -78,6 +78,9 @@ export function enrichment(p) {
   const partSources = sources.length ? horsWiki / sources.length : 0;
   const motsFiche = texts.reduce((n, t) => n + wordCount(t), 0);
   const motsWiki = wordCount(base.texte);
+  // nombre d'informations (dates, chiffres, noms) dans la référence Wikipédia, pour un « avant / après »
+  const wikiSeen = new Set(extractAtoms(base.texte).map((a) => `${a.kind}:${a.key}`));
+  const infosWiki = wikiSeen.size;
   return {
     indice: base.texte ? Math.round(100 * (0.7 * partNouveaux + 0.3 * partSources)) : null,
     elements: atoms.length,
@@ -88,6 +91,9 @@ export function enrichment(p) {
     sourcesHorsWiki: horsWiki,
     motsFiche,
     motsWiki,
+    infosWiki,
+    // part de la fiche qui n'est pas dans Wikipédia
+    partNouveaux: Math.round(partNouveaux * 100),
     reference: base,
     medias: (p.photos?.length || 0) + (p.archives?.length || 0) + (p.videos?.length || 0) + (p.hero ? 1 : 0),
   };
