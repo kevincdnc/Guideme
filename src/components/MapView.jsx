@@ -806,14 +806,13 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       // Thème BD « carte jouet » : le fond est la mer, une couche « terre » (contours IGN) passe au-dessus
       // du dégradé côtier : le bleu ne déborde jamais sur les terres.
       if (bd && !m.getSource('terre-bd')) {
-        if (!m.hasImage('gm-waves-bd')) m.addImage('gm-waves-bd', patternImage(drawWavesBD, 40), { pixelRatio: 2 });
         const first = m.getStyle().layers[1].id; // juste au-dessus du fond
         m.addSource('terre-bd', { type: 'geojson', data: `${import.meta.env.BASE_URL}territoires/terre.json`, tolerance: 0.25 });
         // Dégradé côtier : image pré-calculée (halo bleu autour des terres, îles comprises, sans relier les côtes).
         // Une seule image fixe, posée sur la carte : aucun calcul pendant le zoom.
         m.addSource('cote-bd', { type: 'image', url: `${import.meta.env.BASE_URL}territoires/cote-glow.webp?v=3`, coordinates: [[-6.3, 49.5], [-0.9, 49.5], [-0.9, 46.7], [-6.3, 46.7]] });
         m.addLayer({ id: 'cote-bd', type: 'raster', source: 'cote-bd', paint: { 'raster-opacity': 1, 'raster-resampling': 'linear', 'raster-fade-duration': 0 } }, first);
-        m.addLayer({ id: 'water_waves_bd', type: 'fill', source: 'openmaptiles', 'source-layer': 'water', paint: { 'fill-pattern': 'gm-waves-bd' } }, first);
+        // (vagues : dessinées dans le fond de carte, voir plus bas — plus de calque posé sur toute la mer)
         // opacité < 1 : la terre est dessinée dans le même passage que la carte de chaleur, donc bien par-dessus
         m.addLayer({ id: 'terre-bd', type: 'fill', source: 'terre-bd', paint: { 'fill-color': '#e2f2c4', 'fill-opacity': 0.999, 'fill-antialias': true } }, first);
         m.addSource('rive-29', { type: 'geojson', data: `${import.meta.env.BASE_URL}territoires/rive-29.json`, tolerance: 0.25 });
@@ -906,10 +905,17 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       if (m.getLayer('finistere-vert')) m.setLayoutProperty('finistere-vert', 'visibility', bd ? 'visible' : 'none');
       m.__clouds.style.display = bd ? '' : 'none';
       // couleurs mer / terre du thème BD : réglage enregistré, sinon valeurs par défaut (appliquées avant l'affichage)
+      if (!bd && m.getLayer('background')) m.setPaintProperty('background', 'background-pattern', null);
       if (bd) {
         let t = {}; try { t = JSON.parse(localStorage.getItem('guideme:tuner-bd') || '{}'); } catch (e) { /* stockage indisponible */ }
         const sea = /^#[0-9a-f]{6}$/i.test(t.mer || '') && !['#81c8ff', '#8fe0e6', '#80c8ff', '#a6d3f5'].includes(t.mer) ? t.mer : '#b8e0ff';
         m.setPaintProperty('background', 'background-color', sea); m.getContainer().style.background = sea;
+        // Vagues du thème BD, version légère : la couleur de la mer et les vagues forment un seul motif répété
+        // par le fond de carte (une seule surface à peindre, aucune géométrie à traiter), au lieu d'un calque
+        // de motif posé sur tous les polygones d'eau des tuiles.
+        const seaImg = `gm-sea-${sea.slice(1)}`;
+        if (!m.hasImage(seaImg)) m.addImage(seaImg, patternImage((ctx, n) => { ctx.fillStyle = sea; ctx.fillRect(0, 0, n, n); drawWavesBD(ctx); }, 40), { pixelRatio: 2 });
+        m.setPaintProperty('background', 'background-pattern', seaImg);
         if (/^#[0-9a-f]{6}$/i.test(t.terre || '') && m.getLayer('terre-bd')) m.setPaintProperty('terre-bd', 'fill-color', t.terre);
       }
       m.__themed = true;

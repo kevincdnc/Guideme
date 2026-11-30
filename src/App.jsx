@@ -31,7 +31,9 @@ const LANDED_ON_PLACE = typeof window !== 'undefined' && !!readRoute();
 // rouvre directement la carte, sans rejouer l'animation.
 const LOADER_SEEN = (() => { try { return sessionStorage.getItem('gm-loader-seen') === '1'; } catch { return false; } })();
 try { sessionStorage.setItem('gm-loader-seen', '1'); } catch { /* navigation privée */ }
-if (LANDED_ON_PLACE || LOADER_SEEN) window.__gmLoaderDone = true;
+// Téléphone : pas de loader, l'aperçu image de la carte s'affiche tout de suite (meilleur premier affichage)
+const MOBILE_START = typeof window !== 'undefined' && window.innerWidth < 900;
+if (LANDED_ON_PLACE || LOADER_SEEN || MOBILE_START) window.__gmLoaderDone = true;
 
 function useIsDesktop() {
   const q = '(min-width: 900px)';
@@ -901,11 +903,13 @@ export default function App() {
   useEffect(() => {
     if (!LANDED_ON_PLACE && window.matchMedia('(min-width: 900px)').matches) { const r = requestAnimationFrame(() => requestAnimationFrame(() => setMapOn(true))); return () => cancelAnimationFrame(r); }
     if (!LANDED_ON_PLACE) {
-      // téléphone : l'aperçu image suffit au premier affichage ; la carte se charge au premier geste (ou après 9 s)
+      // téléphone : l'aperçu image suffit au premier affichage ; la vraie carte se prépare en arrière-plan
+      // 2,5 s après l'ouverture (navigateur au repos), ou tout de suite au premier geste
       const on = () => setMapOn(true);
       const evs = ['pointerdown', 'touchstart', 'wheel', 'keydown'];
       evs.forEach((e) => window.addEventListener(e, on, { once: true, passive: true }));
-      const t = setTimeout(on, 9000);
+      const idle = window.requestIdleCallback || ((f) => setTimeout(f, 1));
+      const t = setTimeout(() => idle(on, { timeout: 1500 }), 2500);
       return () => { clearTimeout(t); evs.forEach((e) => window.removeEventListener(e, on)); };
     }
     if (!window.matchMedia('(min-width: 900px)').matches) return undefined;
@@ -1140,7 +1144,7 @@ export default function App() {
 
   return (
     <div ref={appRef} className={`app ${place ? 'has-guide' : ''} ${tag === 'visited' ? 'is-visited-filter' : ''}`} style={{ '--panel-w': `${panelW}px` }}>
-      {!LANDED_ON_PLACE && !LOADER_SEEN && <BrandLoader />}
+      {!LANDED_ON_PLACE && !LOADER_SEEN && !MOBILE_START && <BrandLoader />}
       {!desktop && !LANDED_ON_PLACE && !previewGone && <MapPreview gone={mapReady} />}
       {mapOn ? <Suspense fallback={<div className="map map--loading" aria-hidden="true" />}><MapView markerSize={desktop ? markerSize : 'bd'} onZoomChange={zoomStore.set} ref={mapRef} places={PLACES} selectedId={selected} onSelect={select} padding={padding} pois={selected ? getPlace(selected)?.pois : null} visibleIds={visible.map((p) => p.id)} visitedIds={visited} onToggleVisited={toggleVisited} wantedIds={wanted} onToggleWanted={toggleWanted} onOpenPlace={open} /></Suspense> : <div className="map map--loading" aria-hidden="true" />}
 
