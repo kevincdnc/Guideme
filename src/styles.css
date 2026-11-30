@@ -2938,7 +2938,7 @@ svg.type-icon { fill: none !important; flex: 0 0 auto; }
 .loader-sprite { position: relative; width: 280px; height: 93px; overflow: hidden; opacity: 0; will-change: opacity; }
 .loader-sprite img { display: block; width: 280px; height: calc(93px * 50); will-change: transform; transform: translate3d(0, 0, 0); }
 .brand-loader.is-play .loader-sprite { animation: ldr-fade .45s ease-out both; }
-.brand-loader.is-play .loader-sprite img { animation: ldr-play 2s steps(49, end) both; } /* démarre avec le fondu */
+.brand-loader.is-play .loader-sprite img { animation: ldr-play 1.6s steps(49, end) both; } /* démarre avec le fondu */
 @keyframes ldr-fade { from { opacity: 0; } to { opacity: 1; } }
 @keyframes ldr-play { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(0, -98%, 0); } }
 @keyframes ldr-text { from { opacity: 1; } to { opacity: 0; } }
