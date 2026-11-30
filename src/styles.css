@@ -4394,13 +4394,13 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .map .gm-marker .gm-pop-head { position: relative; }
 .map .gm-marker .gm-pop-badges, .map .gm-marker .gm-pop-badges .gm-pop-badge.gm-has-pop { position: static !important; }
 .gm-pop-badges .gm-tip.gm-tip--prot { left: auto !important; right: 0 !important; bottom: calc(100% + 10px) !important; transform: none !important;
-  flex-direction: row; align-items: center; gap: 10px; width: max-content; max-width: 100%; padding: 7px 12px 7px 7px; border-radius: 12px !important; white-space: nowrap; text-align: left; }
+  flex-direction: row; align-items: center; gap: 11px; width: max-content; max-width: 100%; padding: 10px 14px 10px 11px; border-radius: 12px !important; white-space: nowrap; text-align: left; }
 .gm-has-pop:hover > .gm-tip--prot { display: flex; }
-.gm-tip--prot .gm-tip-logo { flex: none; width: 34px; height: 34px; border-radius: 6px; background: rgba(255,255,255,.09); display: grid; place-items: center; }
-.map .gm-marker.is-available:hover .gm-pop-badges .gm-pop-badge .gm-tip--prot .gm-tip-logo svg, .map[data-badges] .gm-marker.is-available:hover .gm-pop-badges .gm-pop-badge .gm-tip--prot .gm-tip-logo svg { width: 24px !important; height: 24px !important; color: var(--prot, #fff) !important; opacity: 1 !important; }
-.gm-tip--prot .gm-tip-body { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.gm-tip--prot .gm-tip-logo { flex: none; width: 32px; height: 32px; display: grid; place-items: center; }
+.map .gm-marker.is-available:hover .gm-pop-badges .gm-pop-badge .gm-tip--prot .gm-tip-logo svg, .map[data-badges] .gm-marker.is-available:hover .gm-pop-badges .gm-pop-badge .gm-tip--prot .gm-tip-logo svg { width: 32px !important; height: 32px !important; color: var(--prot, #fff) !important; opacity: 1 !important; }
+.gm-tip--prot .gm-tip-body { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
 .gm-tip--prot b { color: #fff !important; font-size: 13px; line-height: 1.2; }
-.gm-tip--prot em { font-style: normal; font-size: 11px; font-weight: 700; color: #FFB900; line-height: 1.2; }
+.gm-tip--prot em { font-style: normal; font-size: 11px; font-weight: 400; color: rgba(255,255,255,.55); line-height: 1.2; }
 
 /* Menu « + » : filtre par territoire (drapeaux des grands pays, puis de leurs pays) */
 .tag-menu { max-height: calc(100vh - 120px); overflow-y: auto; overscroll-behavior: contain; }
