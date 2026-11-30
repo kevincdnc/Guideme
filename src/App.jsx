@@ -259,7 +259,7 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
                   <div className="terr-sub" key={big.id}>
                     <p className="terr-sub-title">Les pays {big.id === 'leon' ? 'du' : 'de'} {big.label}</p>
                     <ul className="terr-grid" aria-label={`Pays traditionnels : ${big.label}`} onMouseEnter={() => { window.dispatchEvent(new Event('gm:closepops')); window.dispatchEvent(new CustomEvent('gm:terrhover', { detail: true })); }} onMouseLeave={() => window.dispatchEvent(new CustomEvent('gm:terrhover', { detail: false }))}>
-                      {big.pays.filter((p) => stat(p).total > 0).map((p) => <li key={p.id}>{tile(p, 44)}</li>)}
+                      {big.pays.filter((p) => stat(p).total > 0 || p.showEmpty).map((p) => <li key={p.id}>{tile(p, 44)}</li>)}
                     </ul>
                   </div>
                 )}

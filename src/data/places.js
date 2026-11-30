@@ -73,15 +73,15 @@ export const GRANDS_PAYS = [
     { id: 'pays-pagan', label: 'Pays Pagan', color: '#e0b400', flag: false, ids: ['phare-ile-vierge'] },
     { id: 'haut-leon', label: 'Haut Léon', color: '#e0b400', flag: false, ids: ['phare-batz'] },
   ] },
-  // Drapeaux des pays de Cornouaille : format presque carré (sq), coins arrondis compris dans le dessin
+  // Drapeaux des pays de Cornouaille : même format que Léon et Cornouaille (coins arrondis compris dans le dessin)
+  // showEmpty : drapeau affiché même sans spot (pour le moment)
   { id: 'cornouaille', label: 'Cornouaille', color: '#2D5FF2', flag: true, pays: [
-    { id: 'cap-sizun', label: 'Cap Sizun', color: '#0173BC', flag: true, sq: true, ids: ['pointe-du-raz', 'phare-vieille', 'baie-des-trepasses', 'pointe-du-van', 'phare-tevennec', 'audierne', 'menez-dregan', 'pointe-du-millier', 'reserve-cap-sizun', 'pont-croix', 'ile-de-sein', 'phare-sein', 'phare-ar-men'] },
-    { id: 'pays-bigouden', label: 'Pays Bigouden', color: '#E20612', flag: true, sq: true, ids: ['phare-eckmuhl'] },
-    { id: 'penn-sardin', label: 'Penn Sardin', color: '#F2B705', flag: true, sq: true, ids: ['douarnenez'] },
-    { id: 'porzay', label: 'Porzay', color: '#006AB3', flag: false, ids: ['locronan'] },
-    { id: 'aven', label: 'Aven', color: '#F39200', flag: true, sq: true, ids: ['concarneau', 'phare-penfret', 'pont-aven'] },
-    { id: 'glazik', label: 'Glazik', color: '#0068B4', flag: true, sq: true, ids: [] },
-    { id: 'crozon', label: 'Presqu\'île de Crozon', color: '#2E9B3E', flag: true, sq: true, ids: [] },
+    { id: 'cap-sizun', label: 'Cap Sizun', color: '#0173BC', flag: true, ids: ['pointe-du-raz', 'phare-vieille', 'baie-des-trepasses', 'pointe-du-van', 'phare-tevennec', 'audierne', 'menez-dregan', 'pointe-du-millier', 'reserve-cap-sizun', 'pont-croix', 'ile-de-sein', 'phare-sein', 'phare-ar-men'] },
+    { id: 'pays-bigouden', label: 'Pays Bigouden', color: '#E20612', flag: true, ids: ['phare-eckmuhl'] },
+    { id: 'penn-sardin', label: 'Penn Sardin', color: '#F2B705', flag: true, ids: ['douarnenez'] },
+    { id: 'aven', label: 'Aven', color: '#F39200', flag: true, ids: ['concarneau', 'phare-penfret', 'pont-aven'] },
+    { id: 'glazik', label: 'Glazik', color: '#0068B4', flag: true, ids: ['locronan'] },
+    { id: 'crozon', label: 'Presqu\'île de Crozon', color: '#2E9B3E', flag: true, showEmpty: true, ids: [] },
   ] },
 ];
 GRANDS_PAYS.forEach((g) => { g.ids = g.pays.flatMap((p) => p.ids); g.pays.forEach((p) => { p.parent = g.id; }); });

@@ -4382,3 +4382,9 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .pop-logo .prot-logo { width: 22px; height: 22px; }
 .gm-pop-badges .gm-pop-badge { color: #a3a3a3 !important; }
 .gm-pop-badges .gm-pop-badge svg { opacity: 1 !important; }
+
+/* Carte BD : pins réduits de 20 %, à tous les niveaux de zoom */
+.map.m-bd .gm-marker .gm-ink { zoom: .8; }
+/* Drapeaux des pays de Cornouaille : utilisés tels quels, sans bordure ni ombre */
+.terr-flag--raw { border-radius: 0 !important; box-shadow: none !important; outline: 0 !important; }
+:is(.terr-badge-flag, .idc-flag, .idc-bigflag, .allspots-flag, .pop-flag, .terr-tile-flag):has(> .terr-flag--raw) { box-shadow: none !important; outline: 0 !important; border: 0 !important; background: none !important; }

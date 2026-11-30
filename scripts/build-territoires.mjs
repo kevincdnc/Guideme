@@ -27,7 +27,9 @@ const PAYS = {
   'haut-leon': E('200067072'),
   'pays-bigouden': E('242900702', '242900710'),
   'penn-sardin': E('242900645'), // Douarnenez Communauté
-  porzay: N('Locronan', 'Plonévez-Porzay', 'Plomodiern', 'Saint-Nic', 'Ploéven', 'Quéménéven'),
+  // Glazik : pays de Quimper, qui couvre aussi le Porzay (carte Geobreizh)
+  glazik: [...new Set([...E('200068120'), ...N('Plonévez-Porzay', 'Plomodiern', 'Saint-Nic', 'Ploéven')])], // Quimper Bretagne Occidentale + Porzay
+  crozon: E('200066868'), // CC Presqu'île de Crozon-Aulne maritime
   aven: E('242900769', '242900660'), // Concarneau Cornouaille Agglomération & Pays Fouesnantais (Glénan)
 };
 // Une couche par niveau (les zones se superposent) : grands pays, puis pays traditionnels
