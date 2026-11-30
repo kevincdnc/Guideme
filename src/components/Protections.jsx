@@ -96,13 +96,35 @@ export function LogoMono({ type }) {
   return html ? <span className="prot-mono" aria-hidden="true" dangerouslySetInnerHTML={{ __html: html }} /> : null;
 }
 const escAttr = (t) => String(t).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+// Info-bulle d'une distinction (popover de la carte) : logo en couleur, date de la distinction, ce qu'elle signifie
+const VERB = { 'mh-classe': 'Classé', 'mh-inscrit': 'Inscrit', 'grand-site': 'Labellisé', 'site-classe': 'Classé', conservatoire: 'Protégé', pci: 'Inscrit', pcc: 'Labellisée', natura2000: 'Désigné', liberation: 'Décorée' };
+const MEANS = {
+  'mh-classe': "Le plus haut niveau de protection de l'État pour un monument.",
+  'mh-inscrit': "Protection de l'État pour un monument d'intérêt patrimonial.",
+  'grand-site': "Label de l'État pour les grands paysages préservés et bien accueillis.",
+  'site-classe': "Paysage protégé par l'État au titre de la loi de 1930.",
+  conservatoire: 'Terrain du Conservatoire du littoral, protégé pour toujours.',
+  pci: "Inscrit à l'inventaire du patrimoine culturel immatériel en France.",
+  pcc: 'Label des petites communes au patrimoine bâti remarquable.',
+  natura2000: 'Réseau européen des sites naturels à protéger.',
+  liberation: "L'une des cinq communes Compagnons de la Libération.",
+};
 export function protectionBadgesHtml(place) {
   return protectionsOf(place).filter((x) => TYPES[x.type]).map((x) => {
     const svg = logoSvg(x.type);
     const t = TYPES[x.type];
     const name = [t.label, t.sub].filter(Boolean).join(' ');
-    const when = /^\d{4}$/.test(x.detail || '') ? `depuis ${x.detail}` : (x.detail || '');
-    return svg ? `<span class="gm-pop-badge gm-has-pop" tabindex="0" aria-label="${escAttr(tipOf(x))}">${svg}<span class="gm-tip" role="tooltip"><b>${escAttr(name)}</b>${when ? `<small>${escAttr(when)}</small>` : ''}</span></span>` : '';
+    const parts = String(x.detail || '').replace(/^depuis\s+/i, '').split(' · ');
+    const year = (parts.find((p) => /\d{4}/.test(p)) || '').match(/\d{4}/)?.[0];
+    const what = parts.filter((p) => p && !/\d{4}/.test(p)).join(', ');
+    const when = year ? `${VERB[x.type] || 'Depuis'} en ${year}` : '';
+    const ago = year ? new Date().getFullYear() - Number(year) : 0;
+    const color = PROT_COLORS[iconKey(x.type)] || '#111';
+    const tip = `<span class="gm-tip gm-tip--prot" role="tooltip" style="--prot:${color}"><i class="gm-tip-logo">${logoSvg(x.type, color)}</i><span class="gm-tip-body"><b>${escAttr(name)}</b>`
+      + (when ? `<em>${escAttr(when)}${ago > 1 ? ` <span>· il y a ${ago} ans</span>` : ''}</em>` : '')
+      + (what ? `<small class="gm-tip-what">${escAttr(what)}</small>` : '')
+      + (MEANS[x.type] ? `<small>${escAttr(MEANS[x.type])}</small>` : '') + '</span></span>';
+    return svg ? `<span class="gm-pop-badge gm-has-pop" tabindex="0" aria-label="${escAttr(tipOf(x))}">${svg}${tip}</span>` : '';
   }).join('');
 }
 export { TYPES as PROT_TYPES };

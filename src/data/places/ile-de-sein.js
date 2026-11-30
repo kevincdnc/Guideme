@@ -12,7 +12,7 @@ export default {
   coords: [-4.85, 48.03333333],
   category: 'Île · Histoire',
   labels: ['Île sans voiture', 'Croix de la Libération'],
-  protections: [{ type: 'mh-classe', detail: "menhirs les Causeurs" }, { type: 'liberation' }],
+  protections: [{ type: 'mh-classe', detail: "menhirs les Causeurs" }, { type: 'liberation', detail: '1946' }],
   teaser:
     "Deux kilomètres de terre posés à 1,5 mètre au-dessus des vagues, sans une seule voiture. En juin 1940, ses hommes ont rejoint de Gaulle parmi les premiers, et sous la mer dorment des murs vieux de 7 000 ans. Monte à bord, on te raconte tout.",
   hero: {

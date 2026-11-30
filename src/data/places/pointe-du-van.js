@@ -12,7 +12,7 @@ export default {
   coords: [-4.7149822, 48.064501],
   category: 'Site naturel · Chapelle',
   labels: ['Grand Site de France', 'Chapelle monument historique'],
-  protections: [{ type: 'grand-site' }, { type: 'mh-classe', detail: "chapelle Saint-They · 1914" }],
+  protections: [{ type: 'grand-site', detail: 'Pointe du Raz en Cap Sizun · 2004' }, { type: 'mh-classe', detail: "chapelle Saint-They · 1914" }],
   teaser:
     "La pointe du Raz sans la foule : des falaises à pic, la lande à perte de vue et une petite chapelle dont la cloche, dit-on, sonne toute seule pour prévenir les marins. Tu tends l'oreille ?",
   hero: {

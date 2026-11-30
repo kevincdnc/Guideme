@@ -12,7 +12,7 @@ export default {
   coords: [-4.714851, 48.048136],
   category: 'Plage · Légendes',
   labels: ['Grand Site de France', 'Spot de surf'],
-  protections: [{ type: 'grand-site', detail: "Pointe du Raz en Cap Sizun" }],
+  protections: [{ type: 'grand-site', detail: "Pointe du Raz en Cap Sizun · 2004" }],
   teaser:
     "Une plage de sable fin coincée entre deux pointes sauvages… avec un nom qui fait froid dans le dos. Naufragés, âmes des druides ou simple faute de traduction ? Le mystère se lève plus bas.",
   hero: {
