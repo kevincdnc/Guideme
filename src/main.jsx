@@ -1,13 +1,19 @@
 import { registerSW } from 'virtual:pwa-register';
 
-// Mises à jour rapides : dès qu'une nouvelle version est publiée, l'app la récupère et se recharge.
-// Vérification toutes les minutes et à chaque retour sur l'onglet.
-registerSW({
+// Mises à jour sans interrompre la visite : une nouvelle version est téléchargée en arrière-plan, puis
+// appliquée (rechargement) seulement quand l'onglet n'est plus affiché, jamais pendant qu'on s'en sert.
+// Avant, l'app se rechargeait d'elle-même dans la minute après chaque publication : le loader revenait.
+let pending = false;
+const updateSW = registerSW({
   immediate: true,
+  onNeedRefresh() { pending = true; },
   onRegisteredSW(_url, reg) {
     if (!reg) return;
-    setInterval(() => reg.update(), 60 * 1000);
-    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') reg.update(); });
+    setInterval(() => reg.update(), 15 * 60 * 1000);
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'hidden' && pending) updateSW(true);
+      else if (document.visibilityState === 'visible') reg.update();
+    });
   },
 });
 

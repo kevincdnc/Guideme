@@ -23,7 +23,7 @@ export default defineConfig({
     react(),
     prerender({ base: BASE, site: SITE }),
     VitePWA({
-      registerType: 'autoUpdate',
+      registerType: 'prompt', // mise à jour appliquée quand l'onglet est caché (src/main.jsx)
       injectRegister: false, // enregistrement fait dans main.jsx (mise à jour immédiate)
       includeAssets: ['icons/icon.svg', 'icons/apple-touch-icon.png'],
       manifest: {
@@ -45,7 +45,7 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,woff2}'],
-        skipWaiting: true,
+        skipWaiting: false,
         clientsClaim: true,
         cleanupOutdatedCaches: true,
         // Les pages de lieux sont de vraies pages : ne pas les remplacer par la carte

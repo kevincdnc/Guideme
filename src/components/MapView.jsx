@@ -502,7 +502,9 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       fadeDuration: 0, // pas de fondu des tuiles : moins de travail pendant le zoom
       refreshExpiredTiles: false,
       // Rendu net sur écrans haute densité, transitions de zoom douces
-      pixelRatio: Math.min(window.devicePixelRatio || 1, 2),
+      // Téléphones : densité limitée à 1,5 (moitié moins de pixels à dessiner qu'en 2, et moins de mémoire,
+      // donc moins de risque que le navigateur décharge l'onglet) ; ordinateur : jusqu'à 2
+      pixelRatio: Math.min(window.devicePixelRatio || 1, window.matchMedia?.('(pointer: coarse)').matches ? 1.5 : 2),
       cooperativeGestures: false,
       attributionControl: false,
       dragRotate: false,

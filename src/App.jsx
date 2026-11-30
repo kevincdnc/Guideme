@@ -23,7 +23,11 @@ function readRoute() {
 // Arrivée directe sur une fiche (lien partagé, moteur de recherche) : pas d'écran de chargement,
 // la fiche s'affiche tout de suite et la carte se prépare derrière.
 const LANDED_ON_PLACE = typeof window !== 'undefined' && !!readRoute();
-if (LANDED_ON_PLACE) window.__gmLoaderDone = true;
+// Loader : une seule fois par session. Un rechargement (mise à jour, onglet libéré par le téléphone)
+// rouvre directement la carte, sans rejouer l'animation.
+const LOADER_SEEN = (() => { try { return sessionStorage.getItem('gm-loader-seen') === '1'; } catch { return false; } })();
+try { sessionStorage.setItem('gm-loader-seen', '1'); } catch { /* navigation privée */ }
+if (LANDED_ON_PLACE || LOADER_SEEN) window.__gmLoaderDone = true;
 
 function useIsDesktop() {
   const q = '(min-width: 900px)';
@@ -1020,7 +1024,7 @@ export default function App() {
 
   return (
     <div ref={appRef} className={`app ${place ? 'has-guide' : ''} ${tag === 'visited' ? 'is-visited-filter' : ''}`} style={{ '--panel-w': `${panelW}px` }}>
-      {!LANDED_ON_PLACE && <BrandLoader />}
+      {!LANDED_ON_PLACE && !LOADER_SEEN && <BrandLoader />}
       {mapOn ? <Suspense fallback={<div className="map map--loading" aria-hidden="true" />}><MapView markerSize={markerSize} onZoomChange={zoomStore.set} ref={mapRef} places={PLACES} selectedId={selected} onSelect={select} padding={padding} pois={selected ? getPlace(selected)?.pois : null} visibleIds={visible.map((p) => p.id)} visitedIds={visited} onToggleVisited={toggleVisited} wantedIds={wanted} onToggleWanted={toggleWanted} onOpenPlace={open} /></Suspense> : <div className="map map--loading" aria-hidden="true" />}
 
       {!desktop && !place && (

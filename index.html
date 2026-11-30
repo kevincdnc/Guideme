@@ -14,7 +14,9 @@
     <script>
       // Écran de chargement GuideMe dès le premier affichage (jamais d'écran blanc) :
       // fond noir tant que l'app n'a pas pris le relais, sauf sur les pages fiche et pays.
-      if (!/\/(lieu|pays)\/|#\/lieu\//.test(location.pathname + location.hash)) {
+      // Le loader ne se joue qu'une fois par session (pas à chaque rechargement ou retour sur l'onglet)
+      var gmSeen = false; try { gmSeen = sessionStorage.getItem('gm-loader-seen') === '1'; } catch (e) {}
+      if (!gmSeen && !/\/(lieu|pays)\/|#\/lieu\//.test(location.pathname + location.hash)) {
         document.documentElement.classList.add('gm-booting');
         setTimeout(function () { document.documentElement.classList.remove('gm-booting'); }, 12000);
       }
