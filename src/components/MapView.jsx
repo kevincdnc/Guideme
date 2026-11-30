@@ -586,7 +586,15 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       m.__start = { center: m.__home.center, zoom: m.__home.zoom + (desk ? Math.log2(1.1) : 0) };
       m.setMinZoom(m.__home.zoom + Math.log2(0.7));
       m.__intro = () => {
-        if (!desk) return;
+        // Téléphone : la vue ne bouge pas, les nuages s'écartent (une seule fois : à la toute première visite)
+        if (!desk) {
+          let seen = false; try { seen = localStorage.getItem('guideme:intro-seen') === '1'; localStorage.setItem('guideme:intro-seen', '1'); } catch (e) { /* stockage indisponible */ }
+          if (seen) { m.__cloudOut = 1; m.__placeClouds?.(); return; }
+          const t0 = performance.now();
+          const step = (t) => { const k = Math.min(1, (t - t0) / 1400); m.__cloudOut = 1 - (1 - k) ** 3; m.__placeClouds?.(); if (k < 1) requestAnimationFrame(step); };
+          setTimeout(() => requestAnimationFrame(step), 250);
+          return;
+        }
         m.stop();
         m.jumpTo({ center: m.__home.center, zoom: m.__home.zoom, padding: { top: 0, right: 0, bottom: 0, left: 0 } });
         m.easeTo({ zoom: m.__start.zoom, duration: 1100, easing: (t) => 1 - (1 - t) ** 3, essential: true });
@@ -736,6 +744,8 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
   }, [visibleIds?.join()]); // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => {
+    // un lieu est sélectionné : les autres repères s'estompent un peu (mobile)
+    box.current?.classList.toggle('has-pop', !!selectedId);
     Object.entries(markers.current).forEach(([id, mk]) => {
       mk.getElement().classList.toggle('is-selected', id === selectedId);
       mk.getElement().classList.remove('is-pop');
@@ -869,7 +879,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
           const W = m.getCanvas().clientWidth, H = m.getCanvas().clientHeight;
           const vl = window.innerWidth >= 900 ? Math.min(W * 0.5, 480) : 0; // colonne de navigation
           const vw = W - vl;
-          const f = Math.max(0, Math.min(1, (r - 1) / 0.1)); // de 100 à 110 % : départ vers les coins
+          const f = Math.max(m.__cloudOut || 0, Math.max(0, Math.min(1, (r - 1) / 0.1))); // de 100 à 110 % (ou intro mobile) : départ vers les coins
           const op = r < 0.9 ? Math.max(0, (r - 0.7) / 0.2) : 1 - f; // s'estompent en dézoomant, et en partant
           o.style.visibility = op <= 0.01 ? 'hidden' : '';
           if (op > 0.01) {

@@ -609,6 +609,15 @@ function TagBar({ value, onChange, places, wrap, query, onQuery, visitedCount = 
   // Toutes les puces, dans l'ordre fixe ; la puce choisie passe en tête (en noir, alignée à gauche)
   const all = [
     { id: null, el: <button key="all" className={`tag ${!value && !types.length ? 'is-active' : ''}`} onClick={() => pick(null)} aria-pressed={!value && !types.length}>Tous</button> },
+    // Mobile : mes visités et ma to-do, juste après « Tous », en version compacte (icône + nombre)
+    ...(((!statusInMenu && visitedCount > 0) || value === 'visited') ? [{ id: 'visited', el: (
+      <button key="visited" className={`tag tag--visited tag--count ${value === 'visited' ? 'is-active' : ''}`} onClick={() => pick(value === 'visited' ? null : 'visited')} aria-pressed={value === 'visited'} aria-label={`${visitedCount} lieu${visitedCount > 1 ? 'x' : ''} visité${visitedCount > 1 ? 's' : ''}`}>
+        <Icon name="check" size={14} stroke={2.8} /> {visitedCount}
+      </button>) }] : []),
+    ...(((!statusInMenu && wantedCount > 0) || value === 'wanted') ? [{ id: 'wanted', el: (
+      <button key="wanted" className={`tag tag--wanted tag--count ${value === 'wanted' ? 'is-active' : ''}`} onClick={() => pick(value === 'wanted' ? null : 'wanted')} aria-pressed={value === 'wanted'} aria-label={`${wantedCount} dans ta to-do list`}>
+        <Icon name="star" size={14} stroke={2.2} /> {wantedCount}
+      </button>) }] : []),
     ...(legend ? [{ id: 'legend', el: (
       <button key="legend" className="tag tag--legend is-active" onClick={() => onLegend?.(false)} aria-label="Retirer le filtre Légendaires">
         <TypeIcon name="legende" size={15} /> Légendaires <Icon name="close" size={13} stroke={2.6} />
@@ -631,14 +640,6 @@ function TagBar({ value, onChange, places, wrap, query, onQuery, visitedCount = 
         </button>
       ) };
     }),
-    ...(((!statusInMenu && visitedCount > 0) || value === 'visited') ? [{ id: 'visited', el: (
-      <button key="visited" className={`tag tag--visited ${value === 'visited' ? 'is-active' : ''}`} onClick={() => pick(value === 'visited' ? null : 'visited')} aria-pressed={value === 'visited'}>
-        <TypeIcon name="visites" size={15} /> {visitedCount} Visité{visitedCount > 1 ? 's' : ''}
-      </button>) }] : []),
-    ...(((!statusInMenu && wantedCount > 0) || value === 'wanted') ? [{ id: 'wanted', el: (
-      <button key="wanted" className={`tag tag--wanted ${value === 'wanted' ? 'is-active' : ''}`} onClick={() => pick(value === 'wanted' ? null : 'wanted')} aria-pressed={value === 'wanted'}>
-        <TypeIcon name="todo" size={15} /> {wantedCount} to-do
-      </button>) }] : []),
     // Barre : « Plage » (1 seul spot) n'y figure que s'il est choisi, pour tenir sur 2 lignes avec Léon et Cornouaille ;
     // il reste dans le menu « + »
     ...used.filter((t) => !BAR_HIDDEN.includes(t.id) || types.includes(t.id)).map((t) => ({ id: t.id, el: (
@@ -682,7 +683,7 @@ function TagBar({ value, onChange, places, wrap, query, onQuery, visitedCount = 
         <Icon name="plus" size={16} stroke={2.4} />
       </button>}
       {open && (
-        <div className="tag-menu" role="menu" style={menuPos || menuH ? { ...(menuPos || {}), ...(menuH ? { maxHeight: menuPos?.maxHeight ? `min(${menuPos.maxHeight}, ${menuH}px)` : `${menuH}px` } : {}) } : undefined} ref={menuRef} onScroll={onMenuScroll}>
+        <div className="tag-menu" role="menu" style={menuPos ? { ...menuPos, ...(menuH ? { maxHeight: `min(${menuPos.maxHeight}, ${menuH}px)` } : {}) } : menuH ? { '--menu-h': `${menuH}px` } : undefined} ref={menuRef} onScroll={onMenuScroll}>
           <button role="menuitemcheckbox" aria-checked={legend} className={`tag-menu-legend ${legend ? 'is-on' : ''}`} onClick={() => onLegend?.(!legend)}>
             <span className="tag-menu-legend-ico"><TypeIcon name="legende" size={18} /></span>
             <span className="tag-menu-legend-txt"><strong>Légendaires uniquement</strong></span>
@@ -1041,19 +1042,20 @@ export default function App() {
   return (
     <div ref={appRef} className={`app ${place ? 'has-guide' : ''} ${tag === 'visited' ? 'is-visited-filter' : ''}`} style={{ '--panel-w': `${panelW}px` }}>
       {!LANDED_ON_PLACE && !LOADER_SEEN && <BrandLoader />}
-      {mapOn ? <Suspense fallback={<div className="map map--loading" aria-hidden="true" />}><MapView markerSize={markerSize} onZoomChange={zoomStore.set} ref={mapRef} places={PLACES} selectedId={selected} onSelect={select} padding={padding} pois={selected ? getPlace(selected)?.pois : null} visibleIds={visible.map((p) => p.id)} visitedIds={visited} onToggleVisited={toggleVisited} wantedIds={wanted} onToggleWanted={toggleWanted} onOpenPlace={open} /></Suspense> : <div className="map map--loading" aria-hidden="true" />}
+      {mapOn ? <Suspense fallback={<div className="map map--loading" aria-hidden="true" />}><MapView markerSize={desktop ? markerSize : 'bd'} onZoomChange={zoomStore.set} ref={mapRef} places={PLACES} selectedId={selected} onSelect={select} padding={padding} pois={selected ? getPlace(selected)?.pois : null} visibleIds={visible.map((p) => p.id)} visitedIds={visited} onToggleVisited={toggleVisited} wantedIds={wanted} onToggleWanted={toggleWanted} onOpenPlace={open} /></Suspense> : <div className="map map--loading" aria-hidden="true" />}
 
       {!desktop && !place && (
         <header className="topbar">
           <Brand />
           <ProgressFlag visited={visited} onPick={select} onAccount={() => setAccount(true)} onTerritory={showTerritory} />
+          <ProfileMenu onOpen={open} onAccount={() => setAccount(true)} />
         </header>
       )}
 
       {desktop && <ZoomChip store={zoomStore} left={SIDEBAR_W + 12} markerSize={markerSize} onMarkerSize={setMarkerSize} />}
       <div className="map-tools">
         <div className="tool-group">
-          <MapSettings mode={markerSize} />
+          {desktop && <MapSettings mode={markerSize} />}
           <button className="tool-btn tool-btn--locate" onClick={() => mapRef.current?.locate()} aria-label="Me localiser"><Icon name="navigate" size={16} /><i className="tool-dot" aria-hidden="true" /></button>
         </div>
         <button className="compass" onClick={(e) => {
