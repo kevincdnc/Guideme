@@ -65,7 +65,9 @@ export function BrandLoader() {
       setTimeout(() => { setState('off'); window.__gmLoaderDone = true; window.dispatchEvent(new Event('gm-loader-done')); }, 880);
     };
     const timers = [];
-    const start = () => { if (started) return; started = true; setPlay(true); timers.push(setTimeout(() => { animDone = true; close(); }, 1320) /* le fondu de sortie commence pendant la fin du tour */); };
+    const start = () => { if (started) return; started = true; setPlay(true); timers.push(setTimeout(() => { animDone = true; close(); }, 1320) /* le fondu de sortie commence pendant la fin du tour */);
+      // la liste s'affiche sans attendre indéfiniment la carte : au plus ~1,5 s d'attente après le tour du phare
+      timers.push(setTimeout(() => { mapReady = true; close(); }, 2800)); };
     const img = new Image(); img.onload = start; img.onerror = () => { animDone = true; close(); }; img.src = `${BASE}loader-phare.webp`;
     timers.push(setTimeout(start, 1500)); // si l'image tarde, on démarre quand même
     const onReady = () => { mapReady = true; close(); };

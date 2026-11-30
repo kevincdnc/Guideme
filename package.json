@@ -5,7 +5,9 @@
   "type": "module",
   "description": "guideme.bzh — guides de lieux du Finistère, sur mobile d'abord",
   "scripts": {
+    "predev": "node scripts/build-places-index.mjs",
     "dev": "vite",
+    "prebuild": "node scripts/build-places-index.mjs",
     "build": "vite build",
     "preview": "vite preview",
     "seo:audit": "node scripts/seo-audit.mjs dist --detail",

@@ -1,0 +1,52 @@
+// Données légères partagées (accueil, carte, fiche) : bornes, catégories, territoires, ordre éditorial.
+// Séparées de places.js (contenu complet des fiches, chargé seulement à l'ouverture d'une fiche).
+export const FINISTERE_BOUNDS = [
+  [-5.2, 47.68], // sud-ouest (Sein, Glénan)
+  [-3.38, 48.78], // nord-est (Morlaix, Locquirec)
+];
+
+// Catégories (puces de navigation au-dessus des lieux)
+export const TAGS = [
+  { id: 'nature', type: 'nature', label: 'Site naturel', icon: 'tNature' },
+  { id: 'prehistoire', type: 'prehistoire', label: 'Préhistoire', icon: 'tPrehistoire' },
+  { id: 'phare', type: 'phare', label: 'Phare', icon: 'tPhare' },
+  { id: 'histoire', type: 'histoire', label: 'Patrimoine', icon: 'tPatrimoine' },
+  { id: 'legende', type: 'legende', label: 'Légendaire', icon: 'tLegende' }, // sélection des spots les plus extraordinaires (records, histoires hors normes)
+  { id: 'plage', type: 'plage', label: 'Plage', icon: 'tPlage' },
+  { id: 'port', type: 'port', label: 'Port', icon: 'tPort' },
+];
+
+// Territoires : deux grands pays historiques (Léon au nord, Cornouaille au sud), chacun découpé en pays
+// traditionnels (découpage d'après la carte « Bretagne, pays traditionnels », Geobreizh 2020).
+// Un pays sans fiche (ids vide) est prêt mais n'est affiché nulle part. flag : drapeau dans
+// public/territoires/<id>.svg (false = pas encore dessiné : on affiche celui du grand pays).
+// color : couleur principale du drapeau, pour la zone sur la carte (public/territoires/zones.json).
+export const GRANDS_PAYS = [
+  { id: 'leon', label: 'Léon', color: '#FFE003', flag: true, pays: [
+    { id: 'bas-leon', label: 'Bas Léon', color: '#e0b400', flag: false, ids: ['phare-pierres-noires', 'phare-saint-mathieu', 'phare-kermorvan', 'phare-trezien', 'phare-four', 'phare-petit-minou', 'phare-portzic'] },
+    { id: 'ouessant', label: 'Ouessant', color: '#e0b400', flag: false, ids: ['phare-creach', 'phare-stiff', 'phare-jument', 'phare-kereon'] },
+    { id: 'pays-pagan', label: 'Pays Pagan', color: '#e0b400', flag: false, ids: ['phare-ile-vierge'] },
+    { id: 'haut-leon', label: 'Haut Léon', color: '#e0b400', flag: false, ids: ['phare-batz'] },
+  ] },
+  // Drapeaux des pays de Cornouaille : même format que Léon et Cornouaille (coins arrondis compris dans le dessin)
+  // showEmpty : drapeau affiché même sans spot (pour le moment)
+  { id: 'cornouaille', label: 'Cornouaille', color: '#2D5FF2', flag: true, pays: [
+    { id: 'cap-sizun', label: 'Cap Sizun', color: '#0173BC', flag: true, ids: ['pointe-du-raz', 'phare-vieille', 'baie-des-trepasses', 'pointe-du-van', 'phare-tevennec', 'audierne', 'menez-dregan', 'pointe-du-millier', 'reserve-cap-sizun', 'pont-croix', 'ile-de-sein', 'phare-sein', 'phare-ar-men'] },
+    { id: 'pays-bigouden', label: 'Pays Bigouden', color: '#E20612', flag: true, ids: ['phare-eckmuhl'] },
+    { id: 'penn-sardin', label: 'Penn Sardin', color: '#F2B705', flag: true, ids: ['douarnenez'] },
+    { id: 'aven', label: 'Aven', color: '#F39200', flag: true, ids: ['concarneau', 'phare-penfret', 'pont-aven'] },
+    { id: 'glazik', label: 'Glazik', color: '#0068B4', flag: true, ids: ['locronan'] },
+    { id: 'crozon', label: 'Presqu\'île de Crozon', color: '#2E9B3E', flag: true, showEmpty: true, ids: [] },
+  ] },
+];
+GRANDS_PAYS.forEach((g) => { g.ids = g.pays.flatMap((p) => p.ids); g.pays.forEach((p) => { p.parent = g.id; }); });
+export const grandPaysOf = (r) => GRANDS_PAYS.find((g) => g.id === r?.parent);
+// Liste à plat des pays traditionnels (fiche, compte, studio)
+export const REGIONS = GRANDS_PAYS.flatMap((g) => g.pays);
+export const regionOf = (id) => REGIONS.find((r) => r.ids.includes(id));
+
+// Ordre « exceptionnel → moins exceptionnel » (classement éditorial de la liste des 100, à affiner)
+export const RANK = ['pointe-du-raz', 'phare-ile-vierge', 'phare-ar-men', 'phare-jument', 'phare-vieille', 'locronan', 'phare-creach',
+  'phare-tevennec', 'phare-eckmuhl', 'phare-kereon', 'concarneau', 'phare-saint-mathieu', 'menez-dregan', 'phare-petit-minou', 'ile-de-sein',
+  'pointe-du-van', 'baie-des-trepasses', 'pont-aven', 'phare-kermorvan', 'phare-stiff', 'phare-penfret', 'phare-sein', 'douarnenez',
+  'audierne', 'phare-four', 'phare-pierres-noires', 'phare-batz', 'phare-trezien', 'phare-portzic', 'pointe-du-millier'];

@@ -2,14 +2,17 @@ import { seoTitle, seoDescription } from './data/seo.js';
 import { lazy, Suspense, useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
 // Carte chargée à part (maplibre pèse ~800 Ko) : elle ne bloque pas l'affichage des fiches
 const MapView = lazy(() => import('./components/MapView.jsx'));
-import Guide from './components/Guide.jsx';
+// Fiche : chargée à part (avec le contenu complet des lieux), seulement quand on en ouvre une
+const Guide = lazy(() => import('./components/Guide.jsx'));
+const preloadGuide = () => import('./components/Guide.jsx');
 import Icon from './components/Icon.jsx';
 import TypeIcon from './components/TypeIcon.jsx';
+import { sized } from './lib/img.js';
 import SafeImg from './components/SafeImg.jsx';
 import Brand, { BrandLoader } from './components/Brand.jsx';
 import ColorTuner from './components/ColorTuner.jsx'; // TEMPORAIRE
 import { useVisited, useFavorites } from './hooks/useVisited.js';
-import { PLACES, TAGS, REGIONS, GRANDS_PAYS, getPlace, RANK } from './data/places.js';
+import { PLACES, TAGS, REGIONS, GRANDS_PAYS, getPlace, RANK } from './data/placesLight.js';
 import { TerritoryTile, TerritoryFlag } from './components/Territory.jsx';
 import { Logo, PROT_GROUPS, protKeysOf } from './components/Protections.jsx';
 import { createPortal } from 'react-dom';
@@ -115,7 +118,7 @@ function BreizhStamp({ animate }) {
 }
 
 // Carte de lieu : vignette, nom, commune et durée ; case « déjà visité » en haut à droite
-function PlaceCard({ place, selected, onOpen, onSelect, visited, onToggleVisited, wanted, onToggleWanted }) {
+function PlaceCard({ place, selected, onOpen, onSelect, visited, onToggleVisited, wanted, onToggleWanted, eager = false }) {
   const soon = !place.available;
   // Animation du tampon seulement au moment où l'on coche (pas au chargement)
   const [justDone, setJustDone] = useState(false);
@@ -133,7 +136,7 @@ function PlaceCard({ place, selected, onOpen, onSelect, visited, onToggleVisited
       aria-label={soon ? `${place.shortTitle}, bientôt disponible` : selected ? `Ouvrir le guide : ${place.shortTitle}` : `Voir ${place.shortTitle} sur la carte`}
     >
       <div className="pc-thumb">
-        {place.thumb || place.hero ? <SafeImg src={place.thumb || place.hero.src} alt="" loading="lazy" /> : <span className="pc-thumb-empty"><Icon name={place.icon || 'pin'} size={22} /></span>}
+        {place.thumb || place.hero ? <SafeImg src={sized(place.thumb || place.hero.src, 240)} alt="" width="240" height="240" loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : undefined} decoding="async" /> : <span className="pc-thumb-empty"><Icon name={place.icon || 'pin'} size={22} /></span>}
       </div>
       <div className="pc-body">
         <h3>{soon ? place.shortTitle : <button className="pc-title" onClick={(e) => { e.stopPropagation(); onOpen(place.id); }}>{place.shortTitle}</button>}</h3>
@@ -355,7 +358,7 @@ function AllSpots({ places, visited, onClose, onPick }) {
                     return (
                       <li key={p.id}>
                         <button className={v ? 'is-done' : ''} onClick={() => onPick(p.id)}>
-                          <span className="allspots-thumb">{(p.thumb || p.hero) && <SafeImg src={(p.thumb || p.hero.src).replace(/\/(\d+)px-/, '/240px-')} alt="" />}</span>
+                          <span className="allspots-thumb">{(p.thumb || p.hero) && <SafeImg src={sized(p.thumb || p.hero.src, 240)} alt="" />}</span>
                           <span className="allspots-name">{p.shortTitle}<small>{p.commune.split(' · ')[0]}</small></span>
                           {v && <span className="allspots-check"><Icon name="check" size={12} stroke={3.4} /></span>}
                         </button>
@@ -443,7 +446,7 @@ function ProfileMenu({ onOpen, onAccount }) {
             {visitedList.slice(0, 4).map((p) => (
               <li key={p.id}>
                 <button className="profile-item" onClick={() => { setOpen(false); onOpen(p.id); }}>
-                  <span className="profile-thumb">{(p.thumb || p.hero) && <SafeImg src={(p.thumb || p.hero.src).replace(/\/(\d+)px-/, '/120px-')} alt="" />}</span>
+                  <span className="profile-thumb">{(p.thumb || p.hero) && <SafeImg src={sized(p.thumb || p.hero.src, 120)} alt="" />}</span>
                   <span>{p.shortTitle}<small>{p.commune.split(' · ')[0]}</small></span>
                 </button>
               </li>
@@ -456,7 +459,7 @@ function ProfileMenu({ onOpen, onAccount }) {
             {list.map((p) => (
               <li key={p.id}>
                 <button className="profile-item" onClick={() => { setOpen(false); onOpen(p.id); }}>
-                  <span className="profile-thumb">{(p.thumb || p.hero) && <SafeImg src={(p.thumb || p.hero.src).replace(/\/(\d+)px-/, '/120px-')} alt="" />}</span>
+                  <span className="profile-thumb">{(p.thumb || p.hero) && <SafeImg src={sized(p.thumb || p.hero.src, 120)} alt="" />}</span>
                   <span>{p.shortTitle}<small>{p.commune.split(' · ')[0]}</small></span>
                 </button>
                 <button className="profile-remove" onClick={() => toggleFav(p.id)} aria-label={`Retirer ${p.shortTitle} de ma to-do list`}><Icon name="close" size={14} stroke={2.4} /></button>
@@ -484,7 +487,7 @@ function AccountPage({ visited, wanted, onClose, onOpen }) {
     const c = total ? Math.round((n / total) * 100) : 0;
     return <><span className="acc-bar"><span style={{ width: `${c}%` }} /></span><b>{c} %</b></>;
   };
-  const thumb = (p) => (p.thumb || p.hero) && <SafeImg src={(p.thumb || p.hero.src).replace(/\/(\d+)px-/, '/250px-')} alt="" />;
+  const thumb = (p) => (p.thumb || p.hero) && <SafeImg src={sized(p.thumb || p.hero.src, 250)} alt="" />;
   return (
     <div className="account" role="dialog" aria-modal="true" aria-label="Mon compte">
       <div className="account-backdrop" onClick={onClose} />
@@ -821,7 +824,17 @@ export default function App() {
   const desktop = useIsDesktop();
   // Arrivée sur une fiche depuis un mobile : la carte, cachée derrière la fiche, n'est créée
   // qu'au retour vers la carte (affichage de la fiche plus rapide, moins de calcul au chargement)
-  const [mapOn, setMapOn] = useState(() => !LANDED_ON_PLACE || window.matchMedia('(min-width: 900px)').matches);
+  // Perfs : la carte (lourde) n'est jamais créée avant le premier affichage de la page.
+  //  - accueil : juste après le premier rendu (la liste s'affiche d'abord) ;
+  //  - arrivée sur une fiche, sur ordinateur : quand le navigateur est au repos (la fiche d'abord).
+  const [mapOn, setMapOn] = useState(false);
+  useEffect(() => {
+    if (!LANDED_ON_PLACE) { const r = requestAnimationFrame(() => requestAnimationFrame(() => setMapOn(true))); return () => cancelAnimationFrame(r); }
+    if (!window.matchMedia('(min-width: 900px)').matches) return undefined;
+    const idle = window.requestIdleCallback || ((f) => setTimeout(f, 1500));
+    const t = setTimeout(() => idle(() => setMapOn(true), { timeout: 4000 }), 2500);
+    return () => clearTimeout(t);
+  }, []);
   const mapRef = useRef(null);
   const railRef = useRef(null);
   const railWrapRef = useRef(null);
@@ -839,6 +852,9 @@ export default function App() {
   const fromRail = useRef(false);
   const place = route ? getPlace(route) : null;
   useEffect(() => { if (!place) setMapOn(true); }, [place]);
+  // La fiche (et le contenu complet des lieux) se télécharge en arrière-plan, une fois l'accueil affiché :
+  // l'ouverture d'une fiche reste instantanée sans alourdir le premier chargement
+  useEffect(() => { const idle = window.requestIdleCallback || ((f) => setTimeout(f, 1)); const t = setTimeout(() => idle(() => preloadGuide()), 3500); return () => clearTimeout(t); }, []);
   const [visited, toggleVisited] = useVisited();
   const [wanted, toggleWanted] = useFavorites();
   const visitedRef = useRef(visited);
@@ -1091,8 +1107,8 @@ export default function App() {
           </div>
           <div className="sidebar-list">
             {visible.length === 0 && <p className="sidebar-empty">{tag === 'visited' ? 'Aucun spot coché pour l\'instant.' : `Aucun spot ne correspond à « ${query} ».`}</p>}
-            {visible.map((p) => (
-              <PlaceCard key={p.id} place={p} selected={selected === p.id} onOpen={open} onSelect={select} visited={visited.includes(p.id)} onToggleVisited={toggleVisited} wanted={wanted.includes(p.id)} onToggleWanted={toggleWanted} />
+            {visible.map((p, i) => (
+              <PlaceCard key={p.id} place={p} eager={i < 3} selected={selected === p.id} onOpen={open} onSelect={select} visited={visited.includes(p.id)} onToggleVisited={toggleVisited} wanted={wanted.includes(p.id)} onToggleWanted={toggleWanted} />
             ))}
           </div>
         </aside>
@@ -1102,15 +1118,15 @@ export default function App() {
         <div className="rail-wrap" ref={railWrapRef}>
           <TagBar value={tag} onChange={changeTag} places={PLACES} visitedCount={allVisited.length} wantedCount={wanted.length} query={query} onQuery={setQuery} zone={zone} onZone={changeZone} legend={legend} onLegend={setLegend} prots={prots} onProts={changeProts} types={types} onTypes={changeTypes} />
           <div className="rail" ref={railRef} onScroll={handleRailScroll}>
-            {visible.map((p) => (
-              <PlaceCard key={p.id} place={p} selected={selected === p.id} onOpen={open} onSelect={select} visited={visited.includes(p.id)} onToggleVisited={toggleVisited} wanted={wanted.includes(p.id)} onToggleWanted={toggleWanted} />
+            {visible.map((p, i) => (
+              <PlaceCard key={p.id} place={p} eager={i < 3} selected={selected === p.id} onOpen={open} onSelect={select} visited={visited.includes(p.id)} onToggleVisited={toggleVisited} wanted={wanted.includes(p.id)} onToggleWanted={toggleWanted} />
             ))}
           </div>
         </div>
       )}
 
       {place && desktop && <div className="guide-backdrop" onClick={close} aria-hidden="true" />}
-      {place && <Guide key={place.id} place={place} onClose={close} variant="modal" />}
+      {place && <Suspense fallback={<div className="guide-loading" aria-busy="true" />}><Guide key={place.id} place={place} onClose={close} variant="modal" /></Suspense>}
       {account && <AccountPage visited={visited} wanted={wanted} onClose={() => setAccount(false)} onOpen={(id) => { setAccount(false); open(id); }} />}
       {place && desktop && (
         <div className="modal-actions">

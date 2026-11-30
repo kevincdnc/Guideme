@@ -9,4 +9,8 @@ import App from './App.jsx';
 
 // Une seule app : l'adresse lieu/<id>/ (page générée au build pour le référencement)
 // ouvre la carte avec la fiche du lieu par-dessus.
-createRoot(document.getElementById('root')).render(<App />);
+// Arrivée directe sur une fiche : on attend le module de la fiche avant de remplacer la page statique,
+// pour ne jamais montrer d'écran vide entre le contenu prérendu et la fiche interactive.
+const onPlace = /\/lieu\/[\w-]+\/?$/.test(location.pathname) || /^#\/lieu\//.test(location.hash);
+(onPlace ? import('./components/Guide.jsx').catch(() => {}) : Promise.resolve())
+  .then(() => createRoot(document.getElementById('root')).render(<App />));

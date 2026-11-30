@@ -3,6 +3,7 @@ import { createPortal } from 'react-dom';
 import Icon from './Icon.jsx';
 import Lightbox from './Lightbox.jsx';
 import SafeImg from './SafeImg.jsx';
+import { sized } from '../lib/img.js';
 import Brand from './Brand.jsx';
 import Hermine from './Hermine.jsx';
 import { TerritoryFlag } from './Territory.jsx';
@@ -15,7 +16,7 @@ const BASE = import.meta.env.BASE_URL;
 import { useSpeech } from '../hooks/useSpeech.js';
 import { useVisited, useFavorites } from '../hooks/useVisited.js';
 import MAP_STYLE from '../data/mapFonts.js';
-import { FINISTERE_BOUNDS, TAGS, regionOf, grandPaysOf } from '../data/places.js';
+import { FINISTERE_BOUNDS, TAGS, regionOf, grandPaysOf, getPlace as getFullPlace } from '../data/places.js';
 import { useLinkify, go } from './links.jsx';
 import { nearbyPlaces } from '../data/links.js';
 import FINISTERE_MASK from '../data/finistere.json';
@@ -141,7 +142,7 @@ function Gallery({ items, onOpen, variant }) {
       {items.map((it, i) => (
         <figure key={it.src} className="gallery-item">
           <button className="gallery-btn" onClick={() => onOpen(i)} aria-label={`Agrandir : ${it.caption}`}>
-            <SafeImg src={it.src} alt={it.caption} loading="lazy" decoding="async" />
+            <SafeImg src={sized(it.src, 500)} alt={it.caption} loading="lazy" decoding="async" />
             {it.year && <span className="year-badge year-badge--on-img">{it.year}</span>}
           </button>
           <figcaption>
@@ -389,7 +390,7 @@ function LighthouseSheet({ place }) {
 function SectionFigure({ img, onOpen }) {
   return (
     <figure className="sec-figure">
-      <button onClick={onOpen} aria-label={`Agrandir : ${img.caption}`}><img src={img.src} alt={img.caption} loading="lazy" /></button>
+      <button onClick={onOpen} aria-label={`Agrandir : ${img.caption}`}><img src={sized(img.src, 960)} alt={img.caption} loading="lazy" decoding="async" /></button>
       <figcaption>{img.caption} <small>{img.credit}</small></figcaption>
     </figure>
   );
@@ -629,9 +630,9 @@ function IdentityCard({ place, onRoute }) {
       <dl className="idc-rows">
         {/* en-tête : nom du site à gauche, drapeau du pays (plus grand) à droite */}
         <div className="idc-head">
-          <strong className="idc-name">{place.shortTitle}</strong>
+          <dt className="idc-name">{place.shortTitle}</dt>
           {region && (
-            <span className="idc-hover idc-bigflag" tabIndex={0} aria-label={`${region.label}${gp ? `, famille ${gp.label}` : ''}`}>
+            <dd className="idc-head-flag"><span className="idc-hover idc-bigflag" tabIndex={0} role="img" aria-label={`${region.label}${gp ? `, famille ${gp.label}` : ''}`}>
               <TerritoryFlag region={region} />
               <span className="pop" role="tooltip">
                 <span className="pop-row">
@@ -639,7 +640,7 @@ function IdentityCard({ place, onRoute }) {
                   <span><b>{region.label}</b>{gp && <small>Famille {gp.label}</small>}</span>
                 </span>
               </span>
-            </span>
+            </span></dd>
           )}
         </div>
         <div><dt>Commune</dt><dd>{commune}{addr?.cp ? <span className="idc-cp"> </span> : null}<span className="idc-ico idc-ico--tack"><MarkerPin size={18} /></span></dd></div>
@@ -649,7 +650,7 @@ function IdentityCard({ place, onRoute }) {
             {/* une seule distinction : son nom (sans « classé / inscrit ») sur une ligne à côté du logo */}
             {prots.length === 1 && <span className={`idc-prot-name ${PROT_TYPES[prots[0].type].label.length > 22 ? 'is-long' : ''}`}>{PROT_TYPES[prots[0].type].label}</span>}
             {prots.map((x) => (
-              <span key={x.type + (x.detail || '')} className="idc-label idc-hover" tabIndex={0} aria-label={tipOf(x)}>
+              <span key={x.type + (x.detail || '')} className="idc-label idc-hover" tabIndex={0} role="img" aria-label={tipOf(x)}>
                 <ProtLogo type={x.type} />
                 <ProtTip x={x} />
               </span>
@@ -792,7 +793,7 @@ function Nearby({ place }) {
         {list.map(({ place: p, km }) => (
           <li key={p.id}>
             <a href={`${BASE}lieu/${p.id}/`} onClick={(e) => go(e, p.id)}>
-              <span className="nearby-img">{p.hero?.src && <SafeImg src={p.hero.src.replace('/1280px-', '/500px-')} alt="" loading="lazy" />}</span>
+              <span className="nearby-img">{p.hero?.src && <SafeImg src={sized(p.hero.src, 500)} alt="" loading="lazy" decoding="async" />}</span>
               <span className="nearby-txt"><b>{p.shortTitle}</b><small>{km < 1 ? 'à moins d\'1 km' : `à ${Math.round(km)} km`} · {p.commune.split(' · ')[0]}</small></span>
             </a>
           </li>
@@ -819,7 +820,9 @@ function Fold({ id, title, count, icon, children, className = '', open }) {
 
 const isWide = () => typeof window !== 'undefined' && window.matchMedia('(min-width: 900px)').matches;
 
-export default function Guide({ place, onClose, variant = 'panel' }) {
+export default function Guide({ place: lite, onClose, variant = 'panel' }) {
+  // L'accueil ne connaît qu'un résumé du lieu : la fiche prend le contenu complet (places.js)
+  const place = getFullPlace(lite.id) || lite;
   const anecdoteSections = place.sections.filter((s) => s.anecdotes && !s.paragraphs);
   // Récit : 1re partie = L'essentiel ; parties « fold » = Pour aller plus loin (repliées)
   const storyParts = place.sections.filter((s) => s.paragraphs?.length);
@@ -1064,7 +1067,7 @@ export default function Guide({ place, onClose, variant = 'panel' }) {
             <div className="hero-strip-track" ref={stripRef} onScroll={updateStrip}>
               {allImages.map((m, i) => (
                 <button key={m.src} className={`hero-strip-item ${i < 3 ? `hero-cover hero-cover--${i === 1 ? 'portrait' : 'land'}` : ''}`} onClick={() => setLightbox({ items: allImages, start: i })} aria-label={`Agrandir : ${m.caption}`}>
-                  <SafeImg src={m.src} alt={m.caption} fetchpriority={i === 0 ? 'high' : undefined} loading={i > 3 ? 'lazy' : undefined} />
+                  <SafeImg src={sized(m.src, i < 3 ? 960 : 500)} alt={m.caption} fetchpriority={i === 0 ? 'high' : undefined} loading={i > 2 ? 'lazy' : undefined} decoding={i ? 'async' : undefined} />
                 </button>
               ))}
             </div>

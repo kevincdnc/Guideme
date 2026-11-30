@@ -1,7 +1,8 @@
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import maplibregl from 'maplibre-gl';
 import 'maplibre-gl/dist/maplibre-gl.css';
-import { FINISTERE_BOUNDS, TAGS } from '../data/places.js';
+import { FINISTERE_BOUNDS, TAGS } from '../data/meta.js';
+import { sized } from '../lib/img.js';
 
 import MAP_STYLE from '../data/mapFonts.js';
 import { protectionBadgesHtml } from './Protections.jsx';
@@ -126,9 +127,25 @@ const MAX_BOUNDS = typeof window !== 'undefined' && window.innerWidth < 900
 
 // Précharge en arrière-plan les tuiles du Finistère aux petits zooms (mises en cache par
 // l'app hors ligne), pour que le zoom soit immédiat. Désactivé en mode « économie de données ».
+// Style de la carte selon l'appareil (perfs) :
+//  - relief (tuiles d'altitude, ~100 Ko chacune) limité au niveau 9 : il reste très discret (exagération 0,2)
+//  - téléphones : pas de relief du tout (moins de données, moins de calcul pour la carte graphique)
+const COARSE = typeof window !== 'undefined' && window.matchMedia?.('(pointer: coarse)').matches;
+function mapStyle() {
+  const st = { ...MAP_STYLE, sources: { ...MAP_STYLE.sources } };
+  if (COARSE) {
+    delete st.sources.terrain;
+    st.layers = MAP_STYLE.layers.filter((l) => l.source !== 'terrain');
+  } else if (st.sources.terrain) st.sources.terrain = { ...st.sources.terrain, maxzoom: 9 };
+  return st;
+}
+
+// Préchargement des tuiles du Finistère pour le hors-ligne : seulement sur ordinateur, en wifi ou filaire,
+// et bien après l'ouverture (il ne doit jamais ralentir le premier affichage).
 async function prefetchTiles() {
   try {
-    if (navigator.connection?.saveData) return;
+    if (navigator.connection?.saveData || COARSE) return;
+    if (/^(slow-2g|2g|3g)$/.test(navigator.connection?.effectiveType || '') || navigator.connection?.type === 'cellular') return;
     const tj = await (await fetch(MAP_STYLE.sources.openmaptiles.url)).json();
     const tpl = tj.tiles[0];
     const [[w, so], [e, n]] = FINISTERE_BOUNDS;
@@ -150,7 +167,7 @@ const LOCK = '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8
 const CHECK_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
 const esc = (t) => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 // Vignette légère (120 px) pour l'info-bulle
-const thumbOf = (p) => { const src = p.thumb || p.hero?.src; return src ? src.replace(/\/(\d+)px-/, '/500px-') : ''; };
+const thumbOf = (p) => sized(p.thumb || p.hero?.src || '', 500);
 
 const STAR_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.3 5.9.9-4.25 4.1 1 5.8L12 16.9l-5.25 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg>';
 const FLAG_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21V4" fill="none"/><path d="M6 4.5c2.6-1.4 5-.2 7 .8s4.2 1.6 6-.3v8.4c-1.8 1.9-4 1.3-6 .3s-4.4-2.2-7-.8"/></svg>';
@@ -491,7 +508,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
   useEffect(() => {
     const m = new maplibregl.Map({
       container: box.current,
-      style: MAP_STYLE,
+      style: mapStyle(),
       bounds: FINISTERE_BOUNDS,
       // Vue par défaut : tout le Finistère, centré dans la partie visible (à droite de la colonne sur ordinateur), cadré serré
       fitBoundsOptions: { padding: window.innerWidth >= 900 ? { top: 16, bottom: 16, left: 480 + 16, right: 16 } : { top: 80, bottom: 170, left: 12, right: 12 } },
@@ -593,7 +610,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         paint: { 'fill-pattern': 'gm-waves', 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 8, 0, 9.5, 0.9] } }, 'water_shallow');
       m.addLayer({ id: 'wood_trees', type: 'fill', source: 'openmaptiles', 'source-layer': 'landcover', minzoom: 10.5,
         filter: ['==', ['get', 'class'], 'wood'],
-        paint: { 'fill-pattern': 'gm-trees', 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 10.5, 0, 12, 1] } }, 'hillshade');
+        paint: { 'fill-pattern': 'gm-trees', 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 10.5, 0, 12, 1] } }, m.getLayer('hillshade') ? 'hillshade' : undefined);
       // Le Finistère en avant : le reste est grisé, la limite du département est dessinée
       m.addSource('finistere', { type: 'geojson', data: FINISTERE_MASK, tolerance: 0.6 });
       // Tous ces calques passent SOUS les noms de lieux : les textes restent nets et entiers
@@ -657,7 +674,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         img.src = `${import.meta.env.BASE_URL}territoires/emblemes/${id}.svg`;
       });
       // Préchargement après l'affichage initial
-      m.once('idle', () => (window.requestIdleCallback || setTimeout)(prefetchTiles));
+      m.once('idle', () => setTimeout(() => (window.requestIdleCallback || setTimeout)(prefetchTiles), 20000));
       // Attribution repliée par défaut (toujours accessible par le bouton « i »)
       box.current?.querySelector('.maplibregl-ctrl-attrib')?.classList.remove('maplibregl-compact-show');
     });

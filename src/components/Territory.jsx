@@ -1,6 +1,6 @@
 // Drapeaux des territoires : drapeau entouré d'un contour de progression (façon jeu).
 // Drapeau grisé tant qu'aucun spot du territoire n'est visité.
-import { regionOf, grandPaysOf } from '../data/places.js';
+import { regionOf, grandPaysOf } from '../data/meta.js';
 
 const BASE = (import.meta.env && import.meta.env.BASE_URL) || '/Guideme/';
 export const flagSrc = (r) => `${BASE}territoires/${r.id}.svg`;
