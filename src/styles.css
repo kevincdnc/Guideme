@@ -4666,3 +4666,21 @@ details.sources[open] > summary { margin-bottom: 8px; }
   .progress-menu--sheet .progress-cats li.is-on { background: rgba(255,255,255,.12); }
 }
 @media (max-width: 899px) { .progress-menu--sheet .pm-slide > .progress-sub:first-child { border-top: 0 !important; padding-top: 0 !important; margin-top: 2px !important; } }
+
+/* Fiche : bandeau « en bref » (mobile seulement) */
+.idstrip { display: none; }
+@media (max-width: 899px) {
+  .hero-strip-track { height: 225px !important; } /* couverture -25 % : plus de contenu visible */
+  .idstrip { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 14px 0 2px; padding: 0; }
+  .idstrip li { display: inline-flex; align-items: center; gap: 6px; height: 30px; padding: 0 10px; border-radius: 8px; background: var(--surface-2, #f1f0ec); font-size: 13px; font-weight: 500; color: var(--ink); white-space: nowrap; }
+  .idstrip li > svg { color: var(--ink-3); flex: none; }
+  .idstrip li > svg.marker-pin { color: #a3a3a3; width: 11px; height: 14px; }
+  .idstrip-flag { display: inline-flex; width: 22px; height: 16px; }
+  .idstrip-flag img { width: 100%; height: 100%; object-fit: contain; }
+  .idstrip-prot .prot-logo, .idstrip-prot .prot-logo svg { width: 17px; height: 17px; display: block; }
+  /* compteur de photos : plus grand et lisible, mieux décollé du bord */
+  .hero-pager { right: 10px !important; bottom: 10px !important; padding: 0 !important; opacity: 1 !important; transform: none !important; }
+  .hero-pager-count { min-width: 0; padding: 6px 11px; font-size: 13px !important; line-height: 1 !important; }
+  .hero-pager-count small { font-size: 13px !important; }
+}
+@media (max-width: 899px) { .idstrip { margin: 10px 0 18px !important; } }

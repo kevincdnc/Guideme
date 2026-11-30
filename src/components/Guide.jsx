@@ -616,6 +616,22 @@ function Records({ place, goTo, compact }) {
 //   timeline[], funFact, archives[], photos[], videos[], film, practical[], sources[].
 // ======================================================================
 
+// Mobile : l'essentiel de la carte d'identité en haut de fiche (pays, commune, type, distinctions en clair,
+// sans info-bulle) ; la carte d'identité complète reste plus bas
+function IdStrip({ place }) {
+  const region = regionOf(place.id);
+  const type = TAGS.find((t) => t.id === (place.tags || [])[0]);
+  const prots = protectionsOf(place).filter((x) => PROT_TYPES[x.type]);
+  return (
+    <ul className="idstrip" aria-label="En bref">
+      {region && <li><span className="idstrip-flag"><TerritoryFlag region={region} /></span>{region.label}</li>}
+      <li><MarkerPin size={14} />{place.commune.split(' · ')[0]}</li>
+      {type && <li><TypeIcon name={type.type} size={15} />{type.label}</li>}
+      {prots.map((x) => <li key={x.type + (x.detail || '')} className="idstrip-prot"><ProtLogo type={x.type} />{PROT_TYPES[x.type].label}</li>)}
+    </ul>
+  );
+}
+
 // Carte d'identité : une ligne par info (libellé à gauche, valeur à droite), labels, puis carte carrée,
 // adresse et itinéraire dans le même bloc
 function IdentityCard({ place, onRoute }) {
@@ -1104,6 +1120,7 @@ export default function Guide({ place: lite, onClose, variant = 'panel' }) {
               </button>
             </div>
           </div>
+          <IdStrip place={place} />
           <h1>{place.title}</h1>
           <p className="guide-teaser">{place.teaser}</p>
           {/* 2. Hors norme : les records du lieu */}
