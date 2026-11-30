@@ -207,6 +207,14 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
   useEffect(() => { if (!open) pinned.current = false; }, [open]);
   const [terr, setTerr] = useState(null);
   const menuRef = useRef(null);
+  // Mobile : volets glissables (conquête, territoires, types) ; type touché = mis en avant sur la carte
+  const mobile = typeof window !== 'undefined' && !window.matchMedia('(min-width: 900px)').matches;
+  const [slide, setSlide] = useState(0);
+  const [focus, setFocus] = useState(null);
+  const slidesRef = useRef(null);
+  const goSlide = (i) => { const el = slidesRef.current; if (el) el.scrollTo({ left: i * el.clientWidth, behavior: 'smooth' }); setSlide(i); };
+  const onSlidesScroll = () => { const el = slidesRef.current; if (el && mobile) setSlide(Math.round(el.scrollLeft / el.clientWidth)); };
+  useEffect(() => { if (!open) { setSlide(0); setFocus(null); } }, [open]);
   // Fermeture de la popup : la zone du territoire disparaît de la carte
   useEffect(() => { if (!open) { onFocusType?.(null); window.dispatchEvent(new CustomEvent('gm:terrhover', { detail: false })); } if (!open && terr) { setTerr(null); onTerritory?.(null); } }, [open]); // eslint-disable-line react-hooks/exhaustive-deps
   // Ouverture : la popup se place sous la barre GuideMe (même largeur) et la carte revient à 100 %
@@ -220,6 +228,7 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
   // Clic sur un grand pays : sa zone et ses pays s'affichent ; clic sur un pays : sa zone.
   // Re-cliquer sur un pays revient à son grand pays ; re-cliquer sur un grand pays referme tout.
   const pickTerritory = (r) => {
+    if (focus) { setFocus(null); onFocusType?.(null); } // mobile : un seul aperçu à la fois sur la carte
     const back = terr === r.id && r.parent ? GRANDS_PAYS.find((g) => g.id === r.parent) : null;
     const next = back || (terr === r.id ? null : r);
     setTerr(next?.id || null);
@@ -259,7 +268,20 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
         <span className="progress-pct">{pct}<small>%</small></span>
       </button>
       {open && (
-        <div ref={menuRef} className={`progress-menu ${pos ? 'is-docked' : ''}`} style={pos || undefined}>
+        <div ref={menuRef} className={`progress-menu ${pos ? 'is-docked' : ''} ${mobile ? 'progress-menu--sheet' : ''}`} style={pos || undefined}>
+          {/* Mobile : panneau bas (1/3 de l'écran) en 3 volets glissables, avec bouton fermer */}
+          {mobile && (
+            <div className="pm-top">
+              <div className="pm-dots" role="tablist" aria-label="Volets de la progression">
+                {['Ta conquête', 'Territoires', 'Types de spots'].map((l, i) => (
+                  <button key={l} role="tab" aria-selected={slide === i} className={slide === i ? 'is-on' : ''} onClick={() => goSlide(i)}>{l}</button>
+                ))}
+              </div>
+              <button className="pm-close" onClick={() => setOpen(false)} aria-label="Fermer"><Icon name="close" size={16} stroke={2.4} /></button>
+            </div>
+          )}
+          <div className="pm-slides" ref={slidesRef} onScroll={onSlidesScroll}>
+          <section className="pm-slide">
           <div className="progress-head">
             <img className="progress-head-flag" src={`${import.meta.env.BASE_URL}territoires/finistere.svg`} alt="Drapeau du Finistère" />
             <strong>Ta conquête du bout du monde</strong>
@@ -270,6 +292,14 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
             <b className="progress-bar-pct">{pct} %</b>
           </div>
           <p className="progress-hint">{encouragement}</p>
+          {mobile && (
+            <div className="pm-links">
+              <button className="progress-account" onClick={() => { setOpen(false); onAccount?.(); }}>Mes lieux visités <Icon name="chevron" size={14} /></button>
+              <button className="progress-account" onClick={() => { setShowAll(true); setOpen(false); }}>Tous les spots <Icon name="chevron" size={14} /></button>
+            </div>
+          )}
+          </section>
+          <section className="pm-slide">
           <h5 className="progress-sub">Les territoires</h5>
           {(() => {
             const stat = (r) => ({ total: r.ids.filter((id) => places.some((p) => p.id === id)).length, n: r.ids.filter((id) => visited.includes(id)).length });
@@ -301,6 +331,8 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
               </>
             );
           })()}
+          </section>
+          <section className="pm-slide">
           <h5 className="progress-sub progress-sub--types">Les types de spots</h5>
           <ul className="progress-cats" aria-label="Progression par catégorie">
             {TAGS.map((t) => {
@@ -309,7 +341,8 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
               const n = all.filter((p) => visited.includes(p.id)).length;
               const c = Math.round((n / all.length) * 100);
               return (
-                <li key={t.id} onMouseEnter={() => onFocusType?.(t.id)} onMouseLeave={() => onFocusType?.(null)}>
+                <li key={t.id} className={focus === t.id ? 'is-on' : ''} onMouseEnter={() => onFocusType?.(t.id)} onMouseLeave={() => onFocusType?.(null)}
+                  onClick={mobile ? () => { const v = focus === t.id ? null : t.id; if (terr) { setTerr(null); onTerritory?.(null); } setFocus(v); onFocusType?.(v); } : undefined}>
                   <span className="progress-cat-label"><TypeIcon name={t.type} size={18} /> {t.label}</span>
                   <span className="progress-bar progress-bar--sm"><span style={{ width: `${c}%` }} /></span>
                   <b>{c} %</b>
@@ -317,11 +350,13 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
               );
             })}
           </ul>
-          <button className="progress-account" onClick={() => { setOpen(false); onAccount?.(); }}>Voir tous mes lieux visités <Icon name="chevron" size={14} /></button>
-          <button className="progress-toggle" onClick={() => { setShowAll(true); setOpen(false); }} aria-haspopup="dialog">
+          </section>
+          </div>
+          {!mobile && <button className="progress-account" onClick={() => { setOpen(false); onAccount?.(); }}>Voir tous mes lieux visités <Icon name="chevron" size={14} /></button>}
+          {!mobile && <button className="progress-toggle" onClick={() => { setShowAll(true); setOpen(false); }} aria-haspopup="dialog">
             Afficher tous les spots
             <Icon name="chevron" size={15} />
-          </button>
+          </button>}
         </div>
       )}
       {showAll && createPortal(<AllSpots places={places} visited={visited} onClose={() => setShowAll(false)} onPick={(id) => { setShowAll(false); onPick(id); }} />, document.body)}
@@ -972,7 +1007,8 @@ export default function App() {
     if (!r && zoneRef.current) r = zoneRef.current;
     if (!r) { mapRef.current?.clearTerritory(); return; }
     // sur ordinateur la carte ne bouge pas (vue 100 %) ; sur mobile on cadre le territoire
-    mapRef.current?.showTerritory(r.id, r.color, desktop ? null : { top: 260, bottom: 40, left: 30, right: 30 });
+    // mobile : la zone est cadrée au-dessus du panneau de progression (1/3 bas de l'écran)
+    mapRef.current?.showTerritory(r.id, r.color, desktop ? null : { top: 84, bottom: Math.round(window.innerHeight * 0.36) + 16, left: 24, right: 24 });
   };
   const padding = useMemo(
     () => (desktop ? { top: 60, bottom: 60, left: SIDEBAR_W + 40, right: 60 } : { top: 90, bottom: place ? 40 : 200, left: 28, right: 28 }),
@@ -1047,7 +1083,7 @@ export default function App() {
       {!desktop && !place && (
         <header className="topbar">
           <Brand />
-          <ProgressFlag visited={visited} onPick={select} onAccount={() => setAccount(true)} onTerritory={showTerritory} />
+          <ProgressFlag visited={visited} onPick={select} onAccount={() => setAccount(true)} onTerritory={showTerritory} onFocusType={(id) => mapRef.current?.focusType(id)} />
           <ProfileMenu onOpen={open} onAccount={() => setAccount(true)} />
         </header>
       )}
