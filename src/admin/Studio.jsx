@@ -5,6 +5,7 @@ import { PLACES, REGIONS, TAGS } from '../data/places.js';
 import logoSvg from '../assets/logo-guideme.svg?raw';
 import { readDrafts, writeDrafts, pick } from './drafts.js';
 import SpotsCompare from './SpotsCompare.jsx';
+import { enrichment } from './enrichment.js';
 
 const BASE = import.meta.env.BASE_URL;
 const LOGO = logoSvg.replace(/<svg width="296" height="56"/, '<svg width="124" height="24"');
@@ -93,6 +94,7 @@ function Fiches() {
           </div>
           <div className="st-actions">
             {dirty(id) && <button className="st-btn st-btn--ghost" onClick={reset}>Annuler les modifications</button>}
+            {Object.keys(drafts).length > 0 && <button className="st-btn st-btn--ghost" onClick={() => exportDrafts(drafts)} title="Télécharge un fichier à envoyer pour publier tes modifications">Exporter mes modifications</button>}
             <a className="st-btn st-btn--ghost" href={`${BASE}lieu/${id}/`} target="_blank" rel="noreferrer">Voir en ligne</a>
             <button className="st-btn st-btn--primary" disabled title="La publication sera branchée à l'étape suivante">Publier</button>
           </div>
@@ -119,15 +121,10 @@ function Fiches() {
             <Teaser value={value.teaser} onChange={(v) => set('teaser', v)} />
           </Group>
 
-          <Group title="Photo principale" changed={!same(value.hero, original.hero)}>
-            <div className="st-hero">
-              {value.hero?.src && <img src={value.hero.src} alt="" />}
-              <div>
-                <Text label="Adresse de l'image (Wikimedia Commons)" value={value.hero?.src} onChange={(v) => set('hero', { ...value.hero, src: v })} />
-                <Text label="Description (alt)" value={value.hero?.alt} onChange={(v) => set('hero', { ...value.hero, alt: v })} />
-                <Text label="Crédit : auteur, licence" value={value.hero?.credit} onChange={(v) => set('hero', { ...value.hero, credit: v })} />
-              </div>
-            </div>
+          <Enrichment place={{ ...place, ...value }} />
+
+          <Group title="Photos" hint="Glisse les photos pour les réordonner : les 3 premières forment la couverture (la 2e en portrait)." changed={['hero', 'photos'].some((k) => !same(value[k], original[k]))}>
+            <Photos value={value} onChange={(hero, photos) => update({ ...value, hero, photos, coverOrdered: true })} />
           </Group>
 
           <Group title="Chiffres clés" hint="Les 3 premiers s'affichent en compteurs." changed={!same(value.facts, original.facts)}>
@@ -190,6 +187,114 @@ function Fiches() {
       </div>
     </div>
   );
+}
+
+/* ---------------------------------------------------------------- Photos */
+// Photos de la fiche : la première est la photo principale, les 3 premières forment la couverture.
+// Glisser-déposer pour réordonner ; ajout par lien (Wikimedia Commons…) ou par fichier (redimensionné).
+function Photos({ value, onChange }) {
+  const list = [
+    ...(value.hero?.src ? [{ src: value.hero.src, caption: value.hero.alt, credit: value.hero.credit, page: value.hero.page }] : []),
+    ...(value.photos || []),
+  ];
+  const [drag, setDrag] = useState(null);
+  const [over, setOver] = useState(null);
+  const [sel, setSel] = useState(null);
+  const [url, setUrl] = useState('');
+  const commit = (l) => {
+    const [h, ...rest] = l;
+    onChange(h ? { src: h.src, alt: h.caption || '', credit: h.credit || '', ...(h.page ? { page: h.page } : {}) } : value.hero, rest);
+  };
+  const move = (from, to) => { if (from === to || from == null) return; const l = [...list]; const [x] = l.splice(from, 1); l.splice(to, 0, x); commit(l); setSel(to); };
+  const addFile = (file) => {
+    if (!file || !/^image\//.test(file.type)) return;
+    const img = new Image();
+    img.onload = () => {
+      const k = Math.min(1, 1600 / Math.max(img.width, img.height));
+      const c = document.createElement('canvas'); c.width = Math.round(img.width * k); c.height = Math.round(img.height * k);
+      c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+      commit([...list, { src: c.toDataURL('image/webp', 0.82), caption: file.name.replace(/\.[^.]+$/, ''), credit: 'Photo fournie par GuideMe.bzh', local: true }]);
+      URL.revokeObjectURL(img.src);
+    };
+    img.src = URL.createObjectURL(file);
+  };
+  const cur = sel != null ? list[sel] : null;
+  const edit = (k, v) => commit(list.map((x, i) => (i === sel ? { ...x, [k]: v } : x)));
+  const role = (i) => (i === 0 ? 'Principale' : i === 1 ? 'Couverture · portrait' : i === 2 ? 'Couverture' : null);
+  return (
+    <div className="st-photos">
+      <div className="st-ph-grid" onDragOver={(e) => { if (e.dataTransfer.types.includes('Files')) e.preventDefault(); }}
+        onDrop={(e) => { if (e.dataTransfer.files?.length) { e.preventDefault(); [...e.dataTransfer.files].forEach(addFile); } }}>
+        {list.map((ph, i) => (
+          <figure key={ph.src + i} draggable className={`st-ph ${i < 3 ? 'is-cover' : ''} ${i === 1 ? 'is-portrait' : ''} ${over === i ? 'is-over' : ''} ${sel === i ? 'is-sel' : ''} ${drag === i ? 'is-drag' : ''}`}
+            onDragStart={(e) => { setDrag(i); e.dataTransfer.effectAllowed = 'move'; }}
+            onDragOver={(e) => { e.preventDefault(); setOver(i); }}
+            onDragLeave={() => setOver((o) => (o === i ? null : o))}
+            onDrop={(e) => { e.preventDefault(); if (drag != null) move(drag, i); setDrag(null); setOver(null); }}
+            onDragEnd={() => { setDrag(null); setOver(null); }}
+            onClick={() => setSel(i === sel ? null : i)}>
+            <img src={ph.src} alt="" loading="lazy" />
+            <span className="st-ph-n">{i + 1}</span>
+            {role(i) && <span className="st-ph-role">{role(i)}</span>}
+            {ph.local && <span className="st-ph-local" title="Fichier ajouté depuis ton ordinateur : à exporter pour publication">local</span>}
+            <button className="st-ph-x" title="Retirer cette photo" onClick={(e) => { e.stopPropagation(); if (confirm('Retirer cette photo de la fiche ?')) { commit(list.filter((_, j) => j !== i)); setSel(null); } }}>×</button>
+          </figure>
+        ))}
+        <label className="st-ph-add">
+          <input type="file" accept="image/*" multiple hidden onChange={(e) => [...e.target.files].forEach(addFile)} />
+          <b>+</b><span>Ajouter un fichier<br /><small>ou glisse-le ici</small></span>
+        </label>
+      </div>
+      <div className="st-row st-ph-url">
+        <Text label="Ajouter par lien (Wikimedia Commons, photo en ligne)" value={url} onChange={setUrl} />
+        <button className="st-btn st-btn--ghost" disabled={!/^https?:\/\//.test(url)} onClick={() => { commit([...list, { src: url.trim(), caption: '', credit: '' }]); setUrl(''); }}>Ajouter</button>
+      </div>
+      {cur && (
+        <div className="st-ph-edit">
+          <b>Photo {sel + 1}</b>
+          <Text label="Légende" value={cur.caption} onChange={(v) => edit('caption', v)} />
+          <div className="st-row">
+            <Text label="Crédit : auteur, licence" value={cur.credit} onChange={(v) => edit('credit', v)} />
+            <Text label="Page source (facultatif)" value={cur.page} onChange={(v) => edit('page', v)} />
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
+/* --------------------------------------------------------- Enrichissement */
+function Enrichment({ place }) {
+  const e = useMemo(() => enrichment(place), [place]);
+  const [open, setOpen] = useState(false);
+  if (e.indice == null) return <div className="st-enrich is-empty">{e.reference.titres.length ? `Score en attente : la copie de référence de Wikipédia (${e.reference.titres.join(', ')}) n'est pas encore récupérée.` : 'Pas d\'article Wikipédia de référence pour cette fiche.'}</div>;
+  const KIND = { date: 'dates', chiffre: 'chiffres', nom: 'noms propres' };
+  return (
+    <section className="st-enrich">
+      <div className="st-enrich-score"><b>{e.indice}</b><span>/100</span></div>
+      <div className="st-enrich-body">
+        <strong>Enrichissement par rapport à Wikipédia</strong>
+        <p><b>{e.nouveaux}</b> éléments d'information sur {e.elements} absents des articles Wikipédia de référence · <b>{e.sourcesHorsWiki}</b> sources hors Wikipédia sur {e.sources} · {e.motsFiche.toLocaleString('fr-FR')} mots rédigés (Wikipédia : {e.motsWiki.toLocaleString('fr-FR')})</p>
+        <p className="st-enrich-kinds">{e.parType.map((t) => <span key={t.kind}>{t.nouveaux}/{t.total} {KIND[t.kind]}</span>)}</p>
+        <button className="st-link" onClick={() => setOpen((o) => !o)}>{open ? 'Masquer le détail' : 'Voir des exemples et la méthode'}</button>
+        {open && (
+          <div className="st-enrich-more">
+            <ul>{e.exemples.map((a) => <li key={a.kind + a.key}><b>{a.label}</b> <small>… {a.context} …</small></li>)}</ul>
+            <p className="st-enrich-method">Référence : {e.reference.titres.join(', ')} (copie du {e.reference.date}). Un élément (date, chiffre avec unité, nom propre) est compté comme nouveau s'il n'apparaît nulle part dans ces articles. Indice = 70 % × part d'éléments nouveaux + 30 % × part de sources hors Wikipédia.</p>
+          </div>
+        )}
+      </div>
+    </section>
+  );
+}
+
+function exportDrafts(drafts) {
+  const blob = new Blob([JSON.stringify({ exporte: new Date().toISOString(), modifications: drafts }, null, 2)], { type: 'application/json' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `guideme-modifications-${new Date().toISOString().slice(0, 10)}.json`;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 }
 
 function Group({ title, hint, changed, children }) {
@@ -266,6 +371,27 @@ function List({ items = [], onChange, fields, empty }) {
 }
 
 /* ------------------------------------------------------------------ Stats */
+function EnrichTable({ live }) {
+  const rows = useMemo(() => live.map((p) => ({ p, e: enrichment(p) })).filter((r) => r.e.indice != null).sort((a, b) => b.e.indice - a.e.indice), [live]);
+  const avg = (k) => Math.round(rows.reduce((n, r) => n + r.e[k], 0) / (rows.length || 1));
+  const totNew = rows.reduce((n, r) => n + r.e.nouveaux, 0), totAll = rows.reduce((n, r) => n + r.e.elements, 0);
+  return (
+    <>
+      <div className="st-kpis">
+        <div className="st-kpi"><b>{avg('indice')}/100</b><span>indice moyen d'enrichissement</span></div>
+        <div className="st-kpi"><b>{Math.round((totNew / (totAll || 1)) * 100)} %</b><span>des informations absentes de Wikipédia</span></div>
+        <div className="st-kpi"><b>{totNew.toLocaleString('fr-FR')}</b><span>informations en plus (dates, chiffres, noms)</span></div>
+      </div>
+      <table className="st-table">
+        <thead><tr><th>Fiche</th><th>Indice</th><th>Infos absentes de Wikipédia</th><th>Sources hors Wikipédia</th><th>Mots (fiche / Wikipédia)</th></tr></thead>
+        <tbody>{rows.map(({ p, e }) => (
+          <tr key={p.id}><td>{p.shortTitle}</td><td><b>{e.indice}</b></td><td>{e.nouveaux} / {e.elements}</td><td>{e.sourcesHorsWiki} / {e.sources}</td><td>{e.motsFiche.toLocaleString('fr-FR')} / {e.motsWiki.toLocaleString('fr-FR')}</td></tr>
+        ))}</tbody>
+      </table>
+    </>
+  );
+}
+
 function Stats() {
   const live = PLACES.filter((p) => p.available);
   const words = live.reduce((n, p) => n + (p.sections || []).flatMap((s) => [...(s.paragraphs || []), ...(s.anecdotes || []).map((a) => a.text)]).join(' ').split(/\s+/).length, 0);
@@ -278,7 +404,9 @@ function Stats() {
         <b>Audience</b>
         <p>Visites, fiches les plus lues, lieux cochés… Cet onglet affichera le trafic de l'application dès qu'un outil de mesure sera branché.</p>
       </div>
-      <h2>Contenu</h2>
+      <h2>Enrichissement par rapport à Wikipédia</h2>
+      <EnrichTable live={live} />
+      <h2>Volume</h2>
       <div className="st-kpis">
         {[[live.length, 'fiches en ligne'], [REGIONS.length, 'régions'], [words.toLocaleString('fr-FR'), 'mots rédigés'], [photos, 'photos et archives'], [sources, 'sources citées']].map(([v, l]) => (
           <div key={l} className="st-kpi"><b>{v}</b><span>{l}</span></div>
