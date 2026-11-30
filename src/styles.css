@@ -4537,3 +4537,10 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .idc-rows dd.idc-labels .idc-prot-name { font-size: 14px; font-weight: 500; color: var(--ink); margin-right: 6px; align-self: center; white-space: nowrap; }
 /* Puces Léon / Cornouaille de la home (non sélectionnées) */
 .tag.tag--zone:not(.is-active) .tag-zone-flag { opacity: .9; }
+/* Épingle pleine (jeu d'icônes des types) : même couleur que les autres icônes de la carte d'identité */
+.idc-rows .idc-ico--tack svg.marker-pin, .idc .place-address > svg.marker-pin { color: var(--ink) !important; }
+.idc .place-address > svg.marker-pin { margin: 2px 2px 0; }
+/* Nom de distinction long : il passe à la ligne au lieu d'élargir la carte */
+.idc-rows dd.idc-labels { min-width: 0; flex: 1 1 auto; justify-content: flex-end; }
+.idc-rows dd.idc-labels .idc-prot-name { white-space: normal; text-align: right; line-height: 1.3; min-width: 0; }
+.idc-rows > div > dt { flex: none; }
