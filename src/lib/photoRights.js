@@ -22,7 +22,7 @@ export const RIGHTS = {
   inconnu: { label: 'Droits à vérifier', color: '#f59e0b' },
   protege: { label: 'Sous droits', color: '#dc2626' },
 };
-const FREE = /(CC[ -]?(BY|0)|creative commons|domaine public|public domain|CC0)/i;
+const FREE = /(CC[ -]?(BY|0)|creative commons|domaine public|public domain|CC0|unsplash|pexels|pixabay)/i;
 export function rightsOf(it) {
   if (!it) return { level: 'inconnu', note: '' };
   if (it.rights && RIGHTS[it.rights]) return { level: it.rights, note: 'Réglé à la main dans le Studio' };

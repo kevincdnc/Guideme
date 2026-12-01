@@ -136,6 +136,12 @@ export default {
       credit: 'Moreau.henri, CC BY-SA 4.0',
       page: 'https://commons.wikimedia.org/wiki/File:303_Baie_des_Tr%C3%A9pass%C3%A9s_vue_du_nord.JPG',
     },
+    {
+      src: `${C}/thumb/f/f3/Cap_Sizun.jpg/1280px-Cap_Sizun.jpg`,
+      caption: 'La baie des Trépassés, au cœur du Cap Sizun.',
+      credit: 'Henri Camus, CC BY-SA 1.0',
+      page: 'https://commons.wikimedia.org/wiki/File:Cap_Sizun.jpg',
+    },
   ],
   videos: [],
   practical: [
