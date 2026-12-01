@@ -1,6 +1,7 @@
 // Lieux de guideme.bzh : une fiche par fichier dans ./places/.
 import { HERO_OVERRIDES, DROP_OLD_HERO } from './heroOverrides.js';
 import { REGIONS } from './meta.js';
+import PUBLISHED from './studioPublished.js';
 
 export * from './meta.js';
 import pointeDuRaz from './places/pointe-du-raz.js';
@@ -52,6 +53,18 @@ function readingMinutes(place) {
 
 const REGION_OF = Object.fromEntries(REGIONS.flatMap((r) => r.ids.map((id) => [id, r.id])));
 
+// Studio (/admin) : modifications publiées (fichier studioPublished.js, écrit par le bouton « Publier »)
+const BASE_URL = (import.meta.env && import.meta.env.BASE_URL) || '/Guideme/';
+const fixSrc = (x) => (x && typeof x.src === 'string' && /^photos\//.test(x.src) ? { ...x, src: BASE_URL + x.src } : x);
+function withPublished(p) {
+  const o = PUBLISHED[p.id];
+  if (!o) return p;
+  const q = { ...p, ...o };
+  if (o.hero) q.hero = fixSrc(o.hero);
+  if (o.photos) q.photos = o.photos.map(fixSrc);
+  return q;
+}
+
 // Studio (/admin) : en mode aperçu (?preview=1), les brouillons du navigateur remplacent les champs des fiches
 function withDrafts(list) {
   if (typeof window === 'undefined' || !/[?&]preview=1/.test(window.location.search)) return list;
@@ -72,7 +85,7 @@ function withHero(p) {
 }
 
 
-export const PLACES = withDrafts([pointeDuRaz, baieDesTrepasses, pointeDuVan, ileDeSein, audierne, menezDregan, pointeDuMillier, reserveCapSizun, pontCroix, douarnenez, locronan, phareEckmuhl, concarneau, pontAven, phareArMen, phareTevennec, phareVieille, phareSein, phareKereon, phareJument, phareCreach, phareStiff, phareFour, pharePierresNoires, phareIleVierge, phareSaintMathieu, pharePetitMinou, phareTrezien, phareBatz, pharePortzic, pharePenfret, phareKermorvan, ...SOON].map(withHero)).map((p) =>
+export const PLACES = withDrafts([pointeDuRaz, baieDesTrepasses, pointeDuVan, ileDeSein, audierne, menezDregan, pointeDuMillier, reserveCapSizun, pontCroix, douarnenez, locronan, phareEckmuhl, concarneau, pontAven, phareArMen, phareTevennec, phareVieille, phareSein, phareKereon, phareJument, phareCreach, phareStiff, phareFour, pharePierresNoires, phareIleVierge, phareSaintMathieu, pharePetitMinou, phareTrezien, phareBatz, pharePortzic, pharePenfret, phareKermorvan, ...SOON].map(withHero).map(withPublished)).map((p) =>
   p.available ? { ...p, region: REGION_OF[p.id], readingMinutes: readingMinutes(p) } : p,
 );
 

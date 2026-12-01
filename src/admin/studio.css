@@ -215,3 +215,25 @@ h1, h2, h3 { font-family: var(--font-title); margin: 0; letter-spacing: -0.02em;
 .st-enrich-blocs span.is-full { background: #fff1c2; }
 .st-enrich-more h4 { margin: 12px 0 4px; font-size: 13px; }
 .st-enrich-more h4 small { font-weight: 400; color: #8a8a8a; }
+
+/* Publication (bouton « Publier », réglages de la clé GitHub) */
+.st-pill--ok { background: #e7f0ff; color: #0a56c8; }
+.st-btn--icon { padding-left: 9px; padding-right: 9px; display: inline-flex; align-items: center; }
+.st-btn:disabled { opacity: .45; cursor: not-allowed; }
+.st-banner { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: 0 0 14px; padding: 10px 14px; border-radius: 10px; font-size: 14px; line-height: 1.45; }
+.st-banner a { color: inherit; font-weight: 600; }
+.st-banner .st-link { margin: 0 0 0 auto; color: inherit; opacity: .75; }
+.st-banner--ok { background: #e9f6ee; color: #14532d; }
+.st-banner--err { background: #fdecec; color: #8a1c1c; }
+.st-modal { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; padding: 16px; background: rgba(15, 18, 24, .45); }
+.st-modal-box { width: min(560px, 100%); max-height: calc(100vh - 32px); overflow: auto; background: #fff; border-radius: 14px; padding: 22px 24px; box-shadow: 0 20px 60px rgba(0,0,0,.25); display: flex; flex-direction: column; gap: 12px; }
+.st-modal-box h3 { margin: 0; font-size: 18px; }
+.st-modal-box p, .st-modal-box ol { margin: 0; font-size: 14px; line-height: 1.55; color: var(--ink-2, #333); }
+.st-modal-box ol { padding-left: 20px; display: flex; flex-direction: column; gap: 4px; }
+.st-modal-box a { color: #0a6cff; }
+.st-modal-box code { font-size: 12.5px; background: #f2f2f2; padding: 1px 4px; border-radius: 4px; }
+.st-modal-note { font-size: 12.5px !important; color: var(--ink-3, #777) !important; }
+.st-modal-test { font-size: 13.5px !important; font-weight: 600; }
+.st-modal-test.is-ok { color: #15803d !important; }
+.st-modal-test.is-err { color: #b91c1c !important; }
+.st-modal-actions { display: flex; justify-content: flex-end; gap: 8px; flex-wrap: wrap; }

@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { PLACES, REGIONS, TAGS } from '../data/places.js';
 import logoSvg from '../assets/logo-guideme.svg?raw';
 import { readDrafts, writeDrafts, pick } from './drafts.js';
+import { readSettings, writeSettings, testAccess, publish, deployStatus } from './github.js';
 import SpotsCompare from './SpotsCompare.jsx';
 import { enrichment } from './enrichment.js';
 import { sectionImages, imagePool } from '../lib/sectionImages.js';
@@ -41,8 +42,54 @@ export default function Studio() {
 }
 
 /* ------------------------------------------------------------------ Fiches */
+// Brouillons déjà en ligne (publiés puis déployés) : retirés au chargement
+function pruneDrafts() {
+  const d = readDrafts();
+  let changed = false;
+  for (const [pid, fields] of Object.entries(d)) {
+    const p = PLACES.find((x) => x.id === pid);
+    if (!p) continue;
+    const orig = pick(p);
+    const rest = Object.fromEntries(Object.entries(fields).filter(([k, v]) => !same(v, orig[k])));
+    if (Object.keys(rest).length !== Object.keys(fields).length) { changed = true; if (Object.keys(rest).length) d[pid] = rest; else delete d[pid]; }
+  }
+  if (changed) writeDrafts(d);
+  return d;
+}
+const PENDING_KEY = 'guideme:studio:pending';
+const readPending = () => { try { return JSON.parse(localStorage.getItem(PENDING_KEY) || 'null'); } catch { return null; } };
+
 function Fiches() {
-  const [drafts, setDrafts] = useState(readDrafts);
+  const [drafts, setDrafts] = useState(pruneDrafts);
+  const [gh, setGh] = useState(readSettings);
+  const [showGh, setShowGh] = useState(false);
+  const [pub, setPub] = useState(() => { const p = readPending(); return p ? { phase: 'done', ...p } : { phase: 'idle' }; });
+  const toPublish = Object.keys(drafts).filter((pid) => !(pub.ids || []).includes(pid) || pub.phase !== 'done' || !same(drafts[pid], pub.snap?.[pid]));
+  const doPublish = async () => {
+    if (!gh.token) { setShowGh(true); return; }
+    const ids = Object.keys(drafts);
+    const names = ids.map((pid) => PLACES.find((p) => p.id === pid)?.shortTitle || pid);
+    if (!confirm(`Publier sur le site les modifications de ${names.length > 1 ? `${names.length} fiches` : 'la fiche'} : ${names.join(', ')} ?\n\nLe site sera à jour dans 2 à 3 minutes.`)) return;
+    setPub({ phase: 'publishing' });
+    try {
+      const r = await publish(gh, drafts, names, BASE);
+      setDrafts(r.drafts); writeDrafts(r.drafts);
+      const p = { sha: r.sha, url: r.url, ids, snap: r.drafts, at: Date.now() };
+      try { localStorage.setItem(PENDING_KEY, JSON.stringify(p)); } catch { /* ignore */ }
+      setPub({ phase: 'done', ...p });
+    } catch (e) {
+      setPub({ phase: 'error', msg: e.message });
+    }
+  };
+  // suivi de la mise en ligne (si la clé peut lire les « Actions »)
+  useEffect(() => {
+    if (pub.phase !== 'done' || !pub.sha || pub.deploy?.state === 'success' || pub.deploy?.state === 'failure') return undefined;
+    let alive = true;
+    const tick = async () => { const st = await deployStatus(gh, pub.sha); if (alive && st) setPub((x) => ({ ...x, deploy: st })); };
+    tick();
+    const t = setInterval(tick, 15000);
+    return () => { alive = false; clearInterval(t); };
+  }, [pub.phase, pub.sha, pub.deploy?.state]); // eslint-disable-line react-hooks/exhaustive-deps
   const [id, setId] = useState(() => new URLSearchParams(location.search).get('fiche') || REGIONS.find((r) => r.id === 'cap-sizun').ids[0]);
   const place = PLACES.find((p) => p.id === id);
   const original = useMemo(() => pick(place), [place]);
@@ -92,15 +139,34 @@ function Fiches() {
         <header className="st-bar">
           <div>
             <h1>{value.shortTitle}<ScoreBadge place={{ ...place, ...value }} /></h1>
-            <p>{dirty(id) ? <span className="st-pill st-pill--draft">Brouillon enregistré dans ce navigateur</span> : <span className="st-pill">À jour avec le site</span>}</p>
+            <p>{dirty(id) && pub.phase === 'done' && (pub.ids || []).includes(id) && same(drafts[id], pub.snap?.[id])
+              ? <span className="st-pill st-pill--ok">Publié · en ligne dans quelques minutes</span>
+              : dirty(id) ? <span className="st-pill st-pill--draft">Brouillon enregistré dans ce navigateur</span> : <span className="st-pill">À jour avec le site</span>}</p>
           </div>
           <div className="st-actions">
             {dirty(id) && <button className="st-btn st-btn--ghost" onClick={reset}>Annuler les modifications</button>}
             {Object.keys(drafts).length > 0 && <button className="st-btn st-btn--ghost" onClick={() => exportDrafts(drafts)} title="Télécharge un fichier à envoyer pour publier tes modifications">Exporter mes modifications</button>}
             <a className="st-btn st-btn--ghost" href={`${BASE}lieu/${id}/`} target="_blank" rel="noreferrer">Voir en ligne</a>
-            <button className="st-btn st-btn--primary" disabled title="La publication sera branchée à l'étape suivante">Publier</button>
+            <button className="st-btn st-btn--ghost st-btn--icon" onClick={() => setShowGh(true)} title="Réglages de publication (clé GitHub)" aria-label="Réglages de publication">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="3" /><path d="M19.4 15a1.7 1.7 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.8-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1.1-1.5 1.7 1.7 0 00-1.8.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.8 1.7 1.7 0 00-1.5-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.5-1.1 1.7 1.7 0 00-.3-1.8l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.8.3H9a1.7 1.7 0 001-1.5V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.8-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.8V9a1.7 1.7 0 001.5 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z" /></svg>
+            </button>
+            <button className="st-btn st-btn--primary" disabled={!toPublish.length || pub.phase === 'publishing'} onClick={doPublish}
+              title={toPublish.length ? 'Enregistre tes modifications sur le site' : 'Aucune modification à publier'}>
+              {pub.phase === 'publishing' ? 'Publication…' : toPublish.length ? `Publier${toPublish.length > 1 ? ` (${toPublish.length})` : ''}` : 'Publier'}
+            </button>
           </div>
         </header>
+        {pub.phase === 'error' && <div className="st-banner st-banner--err"><b>La publication n'a pas abouti :</b> {pub.msg}. Tes modifications sont toujours là. <button className="st-link" onClick={() => setShowGh(true)}>Vérifier la clé</button></div>}
+        {pub.phase === 'done' && (
+          <div className={`st-banner ${pub.deploy?.state === 'failure' ? 'st-banner--err' : 'st-banner--ok'}`}>
+            {pub.deploy?.state === 'success' ? <><b>En ligne.</b> Recharge le studio pour repartir de la version du site.</>
+              : pub.deploy?.state === 'failure' ? <><b>Publié, mais la mise en ligne a échoué.</b> Préviens-moi, je regarde.</>
+                : <><b>Publié.</b> Le site se met à jour, compte 2 à 3 minutes{pub.deploy ? ' (en cours…)' : ''}.</>}
+            {' '}<a href={pub.deploy?.url || pub.url} target="_blank" rel="noreferrer">Voir sur GitHub</a>
+            <button className="st-link" onClick={() => { try { localStorage.removeItem(PENDING_KEY); } catch { /* ignore */ } setPub({ phase: 'idle' }); }}>Fermer</button>
+          </div>
+        )}
+        {showGh && <GithubSettings value={gh} onClose={() => setShowGh(false)} onSave={(v) => { setGh(v); writeSettings(v); }} />}
 
         <div className="st-form">
           <Group title="Identité" changed={['title', 'shortTitle', 'commune', 'tags'].some((k) => !same(value[k], original[k]))}>
@@ -350,6 +416,45 @@ function Enrichment({ place }) {
         )}
       </div>
     </section>
+  );
+}
+
+/* ------------------------------------------------ Réglages de publication */
+function GithubSettings({ value, onSave, onClose }) {
+  const [v, setV] = useState(value);
+  const [test, setTest] = useState(null);
+  const check = async () => {
+    setTest({ state: 'run' });
+    try { const name = await testAccess(v); setTest({ state: 'ok', msg: `Clé valide : publication possible sur ${name}.` }); onSave(v); } catch (e) { setTest({ state: 'err', msg: e.message }); }
+  };
+  return (
+    <div className="st-modal" role="dialog" aria-modal="true" aria-label="Réglages de publication" onClick={(e) => { if (e.target === e.currentTarget) onClose(); }}>
+      <div className="st-modal-box">
+        <h3>Publier depuis le studio</h3>
+        <p>Le bouton « Publier » enregistre tes modifications dans le dépôt GitHub du site, qui se met à jour tout seul en 2 à 3 minutes. Il lui faut une <b>clé d'accès GitHub</b>, à créer une seule fois :</p>
+        <ol>
+          <li>Ouvre <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noreferrer">GitHub › Settings › Fine-grained tokens › Generate new token</a>.</li>
+          <li>Nom : « Studio GuideMe ». Expiration : 1 an (ou ce que tu préfères).</li>
+          <li><b>Repository access</b> : « Only select repositories » › <b>Guideme</b>.</li>
+          <li><b>Permissions</b> › Repository permissions : <b>Contents : Read and write</b>. Facultatif : <b>Actions : Read-only</b> (pour suivre la mise en ligne ici).</li>
+          <li>« Generate token », copie la clé (elle commence par <code>github_pat_</code>) et colle-la ci-dessous.</li>
+        </ol>
+        <label className="st-field"><span>Clé d'accès GitHub</span>
+          <input type="password" value={v.token} placeholder="github_pat_…" autoComplete="off" spellCheck={false} onChange={(e) => setV({ ...v, token: e.target.value.trim() })} />
+        </label>
+        <div className="st-row">
+          <label className="st-field"><span>Dépôt</span><input value={v.repo} onChange={(e) => setV({ ...v, repo: e.target.value.trim() })} /></label>
+          <label className="st-field"><span>Branche</span><input value={v.branch} onChange={(e) => setV({ ...v, branch: e.target.value.trim() })} /></label>
+        </div>
+        <p className="st-modal-note">La clé reste dans ce navigateur, sur cet ordinateur : elle n'est jamais écrite dans le code du site. Toute personne qui utilise ce navigateur pourrait publier ; en cas de doute, supprime la clé sur GitHub et crée-en une nouvelle.</p>
+        {test && <p className={`st-modal-test is-${test.state}`}>{test.state === 'run' ? 'Vérification…' : test.msg}</p>}
+        <div className="st-modal-actions">
+          {value.token && <button className="st-btn st-btn--ghost" onClick={() => { const n = { ...v, token: '' }; setV(n); onSave(n); setTest(null); }}>Effacer la clé</button>}
+          <button className="st-btn st-btn--ghost" onClick={onClose}>Fermer</button>
+          <button className="st-btn st-btn--primary" disabled={!v.token || test?.state === 'run'} onClick={check}>Vérifier et enregistrer</button>
+        </div>
+      </div>
+    </div>
   );
 }
 
