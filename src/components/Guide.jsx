@@ -4,6 +4,7 @@ import Icon from './Icon.jsx';
 import Lightbox from './Lightbox.jsx';
 import SafeImg from './SafeImg.jsx';
 import { sized } from '../lib/img.js';
+import logoGrisRaw from '../assets/logo-guideme-gris.svg?raw';
 import logoRaw from '../assets/logo-guideme.svg?raw';
 import ENRICH from '../data/enrichScores.json';
 import Brand from './Brand.jsx';
@@ -637,14 +638,15 @@ function Records({ place, goTo, compact }) {
 
 // Pied de fiche : logo GuideMe discret et part des informations absentes de Wikipédia
 // (calculée au build par scripts/build-places-index.mjs, même méthode que le Studio)
+// Logo gris du pied de fiche (fourni par l'équipe, déjà en gris)
+const LOGO_GRIS = logoGrisRaw.replace('width="861" height="162"', 'width="110" height="21" aria-hidden="true" focusable="false"');
 const LOGO_MONO = logoRaw.replace(/<svg[^>]*>/, (t) => t.replace(/width="\d+" height="\d+"/, 'width="120" height="23"').replace('<svg', '<svg aria-hidden="true" focusable="false"')).replace(/fill="(?!none)[^"]*"/g, 'fill="currentColor"').replace(/stroke="(?!none)[^"]*"/g, 'stroke="currentColor"').replace(/opacity="[^"]*"/g, '');
 function GuideCredit({ id }) {
   const e = ENRICH[id];
   return (
     <footer className="guide-credit">
-      <span className="guide-credit-logo" dangerouslySetInnerHTML={{ __html: LOGO_MONO }} />
-      {e && <p><b>{e.part} %</b> des informations de cette page ne figurent pas sur Wikipédia</p>}
-      {e && <small>{e.nouveaux} dates, chiffres et noms sur {e.total}, comparés aux articles Wikipédia cités en sources</small>}
+      <span className="guide-credit-logo" dangerouslySetInnerHTML={{ __html: LOGO_GRIS }} />
+      {e && <p>{e.part} % des informations de cette page ne figurent pas sur Wikipédia</p>}
     </footer>
   );
 }
@@ -1001,7 +1003,7 @@ export default function Guide({ place: lite, onClose, variant = 'panel' }) {
 
   const hasMedia = place.archives?.length || place.photos?.length || place.videos?.length || place.film || place.hero || place.lighthouse?.plan;
   const nav = [
-    ...(essentiel ? [{ id: essentiel.id, label: "L'essentiel" }] : []),
+    ...(essentiel ? [{ id: essentiel.id, label: 'Le récit' }] : []),
     ...(place.lighthouse ? [{ id: 'identite', label: 'Le phare' }] : []),
     ...(place.timeline?.length ? [{ id: 'reperes', label: 'Dates' }] : []),
     ...anecdoteSections.map((x) => ({ id: x.id, label: 'Anecdotes' })),
@@ -1194,9 +1196,9 @@ export default function Guide({ place: lite, onClose, variant = 'panel' }) {
 
         {/* 3. L'histoire : chiffres clés, début du récit, puis « Lire toute l'histoire » (le récit continu) */}
         {essentiel && (
-          <section id={`sec-${essentiel.id}`} data-nav={essentiel.id} className="section story" data-chap="L'essentiel">
+          <section id={`sec-${essentiel.id}`} data-nav={essentiel.id} className="section story" data-chap="Le récit">
             <div className="section-head">
-              <h2>L'essentiel</h2>
+              <h2>Le récit</h2>
               {speech.supported && (
                 <button className="listen-btn" onClick={() => (speech.state === 'playing' ? speech.pause() : readFrom(`${essentiel.id}-0`))}>
                   <Icon name={speech.state === 'playing' ? 'pause' : 'headphones'} size={15} /> {speech.state === 'playing' ? 'Pause' : 'Écouter'}

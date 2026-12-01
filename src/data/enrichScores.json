@@ -1,13 +1,13 @@
 {
  "pointe-du-raz": {
   "part": 45,
-  "nouveaux": 43,
-  "total": 96
+  "nouveaux": 44,
+  "total": 97
  },
  "baie-des-trepasses": {
-  "part": 46,
+  "part": 42,
   "nouveaux": 27,
-  "total": 59
+  "total": 64
  },
  "pointe-du-van": {
   "part": 45,
@@ -16,18 +16,18 @@
  },
  "ile-de-sein": {
   "part": 37,
-  "nouveaux": 33,
-  "total": 89
+  "nouveaux": 34,
+  "total": 91
  },
  "audierne": {
-  "part": 47,
+  "part": 46,
   "nouveaux": 53,
-  "total": 112
+  "total": 114
  },
  "menez-dregan": {
-  "part": 38,
+  "part": 37,
   "nouveaux": 20,
-  "total": 53
+  "total": 54
  },
  "pointe-du-millier": {
   "part": 49,
@@ -35,14 +35,14 @@
   "total": 77
  },
  "reserve-cap-sizun": {
-  "part": 68,
-  "nouveaux": 46,
-  "total": 68
+  "part": 67,
+  "nouveaux": 47,
+  "total": 70
  },
  "pont-croix": {
-  "part": 41,
-  "nouveaux": 33,
-  "total": 80
+  "part": 42,
+  "nouveaux": 36,
+  "total": 85
  },
  "douarnenez": {
   "part": 32,
@@ -70,24 +70,24 @@
   "total": 54
  },
  "phare-ar-men": {
-  "part": 46,
-  "nouveaux": 32,
-  "total": 70
+  "part": 45,
+  "nouveaux": 33,
+  "total": 73
  },
  "phare-tevennec": {
   "part": 37,
-  "nouveaux": 23,
-  "total": 62
- },
- "phare-vieille": {
-  "part": 38,
-  "nouveaux": 25,
+  "nouveaux": 24,
   "total": 65
  },
+ "phare-vieille": {
+  "part": 37,
+  "nouveaux": 25,
+  "total": 68
+ },
  "phare-sein": {
-  "part": 81,
+  "part": 79,
   "nouveaux": 42,
-  "total": 52
+  "total": 53
  },
  "phare-kereon": {
   "part": 42,

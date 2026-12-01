@@ -44,6 +44,7 @@ export default {
       paragraphs: [
         "Au fond de la ria du Goyen, à quelques kilomètres d'Audierne, Pont-Croix est née d'une motte féodale puis d'un château, bâtis sur un promontoire au-dessus de la rivière. Aujourd'hui, on voit d'abord la flèche de Notre-Dame-de-Roscudon, qui domine les maisons de granit serrées autour d'elle.",
         "Petite Cité de Caractère de Bretagne, la ville a gardé de belles demeures du XVe au XIXe siècle, des ruelles pavées et des escaliers qui descendent jusqu'au pont et à l'ancien port. En 2025, elle est devenue le premier village de France élu « Best Tourism Village » par ONU Tourisme.",
+        "La flèche de Roscudon, élevée vers 1450, culmine à 67 mètres ; elle a servi de modèle aux flèches de la cathédrale de Quimper, construites entre 1854 et 1856. L'église est classée monument historique dès 1851.",
       ],
     },
     {

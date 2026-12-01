@@ -44,6 +44,7 @@ export default {
       paragraphs: [
         "Sur la côte nord du Cap Sizun, à Goulien et Cléden-Cap-Sizun, la réserve protège une cinquantaine d'hectares de hautes falaises de granit, d'îlots et de landes, face à la mer d'Iroise. Chaque printemps, les oiseaux du grand large viennent y nicher : fulmar boréal, guillemot de Troïl, océanite tempête. Sur la lande vivent toute l'année le grand corbeau, le crave à bec rouge et le faucon pèlerin, trois espèces devenues rarissimes en Bretagne.",
         "La réserve est née en 1959 de la volonté d'une poignée de naturalistes. Elle est gérée par l'association Bretagne Vivante sur des terrains qui appartiennent surtout au Département du Finistère. Le sentier de découverte est en accès libre et gratuit toute l'année.",
+        "Avec sa partie marine, la réserve couvre en tout environ 560 hectares, dont 90 % en mer. En 1973, le Conseil général du Finistère, qui venait d'acquérir les terrains, en a confié la gestion à la SEPNB, devenue Bretagne Vivante.",
       ],
     },
     {

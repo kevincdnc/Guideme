@@ -45,6 +45,7 @@ export default {
         "Ce premier phare est l'œuvre des ingénieurs Léonor Fresnel, de Kermel puis Mille, entre 1836 et 1839 : une tour cylindrique de granit rose, haute d'environ 45 mètres, posée sur un soubassement de pierre de taille où logeait le gardien. Il brûlait de l'huile de colza. Comme on craignait que l'île ne soit plus ravitaillée en hiver, une petite usine de gaz d'huile est construite à son pied en 1896.",
         "Le phare d'aujourd'hui est une tour tronconique en béton lisse, posée sur un soubassement carré de pierre de taille et de béton, flanqué des logements des gardiens. Elle mesure 50,90 mètres, son feu est placé à 46,90 mètres de hauteur et culmine à 52,90 mètres au-dessus de la mer.",
         "Dans le même enclos se trouve la centrale électrique qui fournit le courant à toute l'île : c'est elle qui a permis de garder le phare habité. Le 31 décembre 2015, l'État l'inscrit monument historique, avec la tour en totalité, les façades et toitures des bâtiments annexes et le sol du phare.",
+        "En 1911, le premier phare reçoit l'un des premiers radiophares des côtes françaises, qui émet sur une longueur d'onde de 150 mètres. Détruit en août 1944, il est rebâti en béton après la guerre, et l'on peut aujourd'hui monter jusqu'à sa lanterne, en saison.",
       ],
     },
     {

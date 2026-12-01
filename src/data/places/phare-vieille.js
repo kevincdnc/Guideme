@@ -54,6 +54,7 @@ export default {
       paragraphs: [
         "Le phare de la Vieille se dresse sur le rocher de Gorlebella, « la roche la plus éloignée » en breton, à moins d'un mille à l'ouest de la pointe du Raz. Avec le phare de Tévennec et la tourelle de la Plate, il balise le raz de Sein, passage le plus court entre l'Atlantique et la Manche, mais redoutable : le courant y dépasse six nœuds en vives eaux.",
         "Allumé le 15 septembre 1887, il remplace les deux feux d'alignement de la pointe du Raz. Il est inscrit monument historique depuis 2015.",
+        "Le chantier, dirigé par les ingénieurs Fénoux puis Considère, a duré de 1882 à 1887. Il fut moins périlleux qu'à Ar-Men : le rocher mesure environ 50 mètres sur 20 et émerge de 14 mètres au-dessus des plus hautes mers.",
       ],
     },
     {

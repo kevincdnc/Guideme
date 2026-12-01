@@ -54,6 +54,7 @@ export default {
       paragraphs: [
         "Le phare de Tévennec se dresse sur un rocher au nord du raz de Sein, au large de la pointe du Van. Avec le phare de la Vieille, il guide les navires dans ce passage où le courant peut dépasser 6 nœuds : en suivant de secteur blanc en secteur blanc les feux des deux phares, on franchit le raz de nuit en évitant les récifs.",
         "C'est la seule maison-phare construite au large. Allumé le 15 mars 1875, sans la moindre inauguration, il est gardé jusqu'en 1910, puis rendu automatique (son feu brûlait au gaz depuis 1898). Il est inscrit monument historique depuis 2015.",
+        "La Commission des phares le réclamait dès 1860 ; le chantier, commencé en 1869, a duré cinq ans. Aujourd'hui, sa terrasse offre une vue à 360 degrés sur le raz de Sein et la mer d'Iroise.",
       ],
     },
     {

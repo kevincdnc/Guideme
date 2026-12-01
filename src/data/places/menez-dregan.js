@@ -40,6 +40,7 @@ export default {
         "Sur la côte de Plouhinec, près d'Audierne, Menez Dregan est une ancienne grotte marine dont le plafond s'est effondré par étapes. Ces effondrements successifs ont protégé du ressac les traces laissées par des groupes humains du Paléolithique inférieur, entre environ 500 000 et 200 000 ans avant nous.",
         "À l'époque, la mer était à cinq ou dix kilomètres : une grande partie de la baie d'Audierne était émergée et formait une plaine où vivaient de grands herbivores. Les hommes s'abritaient dans la grotte, y taillaient leurs outils et, surtout, y faisaient du feu.",
         "Découvert en 1985 par Bernard Hallégouët, le site a été fouillé chaque été de 1991 à 2020. En dehors des fouilles, une carapace de plaques métalliques le protégeait de l'érosion et des pilleurs. Un centre d'interprétation a ouvert en 2012 dans une maison restaurée tout près.",
+        "Après 32 ans de recherches, la dernière campagne de fouilles a eu lieu à l'été 2020 : les archéologues ont atteint la couche la plus ancienne, datée de 465 000 ans. Plus de 150 000 objets, pollens, charbons, os et outils, ont été inventoriés et étudiés au laboratoire d'archéologie de Rennes.",
       ],
     },
     {

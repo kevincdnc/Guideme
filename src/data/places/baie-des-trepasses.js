@@ -36,6 +36,7 @@ export default {
         "La baie des Trépassés est la longue plage de sable qui relie la pointe du Raz, au sud, à la pointe du Van, au nord. Elle s'ouvre plein ouest sur l'Atlantique, partagée entre les communes de Plogoff et de Cléden-Cap-Sizun, et fait partie du Grand Site de France de la pointe du Raz en Cap Sizun.",
         "Si la côte s'abaisse ici, c'est que la baie occupe un fossé tectonique vieux d'environ 290 millions d'années. Les roches tendres qui le remplissent ont été déblayées par l'érosion, tandis que les deux pointes, plus dures, forment de part et d'autre des plateaux de 70 à 80 mètres de haut. Derrière la plage, un petit fleuve côtier et l'étang de Laoual rappellent que l'eau douce rejoint ici la mer.",
         "Exposée au vent et à une houle souvent déferlante, la baie est aujourd'hui l'un des spots de surf les plus réputés de Bretagne.",
+        "Deux hôtels se sont installés au bord de la plage : l'hôtel de la Baie des Trépassés, créé par Clet et Marie Normant avant la Seconde Guerre mondiale, et l'hôtel de la Ville d'Ys, devenu le Relais de la Pointe du Van, où Johnny Hallyday et Sylvie Vartan ont séjourné à plusieurs reprises dans les années 1960.",
       ],
     },
     {

@@ -35,6 +35,7 @@ export default {
       paragraphs: [
         "La pointe du Van, Beg ar Vann en breton, est l'extrémité ouest de la commune de Cléden-Cap-Sizun. Elle ferme au nord la baie des Trépassés, que la pointe du Raz ferme au sud. Moins fréquentée que sa voisine, elle est souvent préférée pour son aspect plus naturel, et fait partie du même Grand Site de France.",
         "Sa roche, plus friable que celle de la pointe du Raz, résiste moins bien aux assauts de la mer. Résultat : cette pointe n'en a que le nom. Elle s'évase en nombreuses avancées rocheuses, au point qu'on a du mal à en trouver l'extrémité. Quelques rochers monumentaux s'en détachent, dont le fameux rocher Morgane, à l'ouest de la chapelle.",
+        "Sur la pointe se dresse la chapelle Saint-They, classée monument historique depuis 1914 ; un peu plus bas, en direction de la baie des Trépassés, une fontaine de dévotion du XVIIe siècle est dédiée au même saint.",
       ],
     },
     {

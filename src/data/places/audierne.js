@@ -40,6 +40,7 @@ export default {
         "Audierne, Gwaien en breton, est le port du Cap Sizun, à l'embouchure du Goyen. Son nom breton est celui de la rivière, lui-même tiré d'un saint, Gwaien. Le nom français, lui, vient d'« Odierna », un prénom féminin d'origine germanique, qu'on lit dès 1321 sur l'atlas du Vénitien Pietro Vesconte. Depuis 2016, la commune réunit Audierne et Esquibien.",
         "Le port de pêche est spécialisé dans les poissons nobles : bar, dorade, saint-pierre, lotte, lieu jaune, sole. En 2020, Audierne était le deuxième port français pour le prix moyen du poisson frais. La criée se trouve en face, à Poulgoazec, sur la rive de Plouhinec. Le port de plaisance, construit en 1987, accueille 232 bateaux, dont le Cap-Sizun, réplique d'un sloop langoustier des années 1930.",
         "C'est aussi d'ici, depuis le port de Sainte-Evette, que partent les bateaux pour l'île de Sein.",
+        "La ville s'étire le long de la rive droite du Goyen, au pied d'un relief en pente forte qui monte jusqu'à 67 mètres au quartier de Kerivoas. Depuis la fusion avec Esquibien, la commune couvre 18,37 kilomètres carrés.",
       ],
     },
     {

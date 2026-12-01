@@ -12,7 +12,8 @@ export default {
     "paragraphs": [
      "La pointe du Raz, Beg ar Raz en breton, est l'extrémité ouest du cap Sizun. Ce promontoire de granit, haut de soixante-douze mètres, domine le raz de Sein : un passage d'environ huit kilomètres qui la sépare de l'île de Sein. Le site est classé depuis 1987 et porte le label Grand Site de France depuis 2004.",
      "Le mot « raz » désigne un courant rapide. Il vient du vieux norrois rás, « la course », passé par le normand ; c'est le même mot qui a donné « raz-de-marée ». Ici, lors des grandes marées, le courant file jusqu'à sept nœuds au flot et six au jusant. Les marins attendent l'étale, ce court moment où il s'annule, pour franchir le passage.",
-     "Face à la pointe, à moins d'un mille, le phare de la Vieille et la tourelle de la Plate balisent le raz ; plus au nord, le phare de Tévennec veille sur son rocher. Chacun a sa propre fiche. Sur le plateau, la statue de Notre-Dame des Naufragés, œuvre du sculpteur Cyprian Godebski, regarde la mer, à côté du sémaphore."
+     "Face à la pointe, à moins d'un mille, le phare de la Vieille et la tourelle de la Plate balisent le raz ; plus au nord, le phare de Tévennec veille sur son rocher. Chacun a sa propre fiche. Sur le plateau, la statue de Notre-Dame des Naufragés, œuvre du sculpteur Cyprian Godebski, regarde la mer, à côté du sémaphore.",
+     "Victime de son succès, la pointe a accueilli jusqu'à un million de visiteurs par an. Dans les années 1960, commerces, restaurants et parkings y avaient poussé très vite ; les deux hôtels ont été démolis en juin 1996, la cité commerciale en avril 1997, et le site a retrouvé sa lande."
     ]
    },
    {
@@ -91,7 +92,8 @@ export default {
     "title": "L'essentiel",
     "paragraphs": [
      "Ar-Men, « le rocher » en breton, est un phare en mer bâti à l'extrémité de la chaussée de Sein, une traînée de récifs qui s'étire sur près de 24 kilomètres à l'ouest de l'île de Sein, en mer d'Iroise. Il se dresse sur un rocher de 105 m² à peine, qui ne dépasse que de 4,2 mètres les plus basses eaux.",
-     "Pour les gardiens de phare, c'était le poste le plus redouté : par tempête, la houle faisait trembler toute la tour et décrochait ce qui était pendu aux murs. Ils l'avaient surnommé « l'enfer des enfers ». Le phare est classé monument historique depuis 2017."
+     "Pour les gardiens de phare, c'était le poste le plus redouté : par tempête, la houle faisait trembler toute la tour et décrochait ce qui était pendu aux murs. Ils l'avaient surnommé « l'enfer des enfers ». Le phare est classé monument historique depuis 2017.",
+     "Le chantier a duré quatorze ans. À la fin de la saison 1868, seuls 25 mètres cubes de maçonnerie s'élevaient sur le rocher : un mètre cube par accostage, pour 42 heures et 10 minutes de travail effectif en tout."
     ]
    },
    {

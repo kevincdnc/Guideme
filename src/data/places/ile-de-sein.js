@@ -58,6 +58,7 @@ export default {
         "L'île de Sein, Enez-Sun en breton, s'étire sur 1,8 kilomètre à 7,2 kilomètres à l'ouest de la pointe du Raz, de l'autre côté du raz de Sein. Elle dessine un S inversé large de 30 à 800 mètres, pour une superficie d'à peine 0,56 kilomètre carré.",
         "Son point culminant, le rocher du Kador, ne dépasse pas 15 mètres, et son altitude moyenne est d'un mètre et demi. L'île émerge à peine et la mer la submerge régulièrement : en 1919, lors d'une tempête mémorable, les vagues l'ont recouverte entièrement. Les maisons se serrent donc autour du port, et les ruelles étroites s'entremêlent pour que s'y perdent le vent et les embruns.",
         "Il n'y a pas de voiture sur l'île. On y vient en bateau depuis Audierne, au port de Sainte-Evette, en une heure environ.",
+        "L'île est à 23 kilomètres d'Audierne à vol d'oiseau. Ses habitants ont souvent porté secours aux naufragés : le 18 septembre 1835, quatre îliens, dont le recteur, sauvèrent huit marins du brick anglais Bellissima en formant une chaîne humaine, encordés les uns aux autres.",
       ],
     },
     {

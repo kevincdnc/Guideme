@@ -35,6 +35,7 @@ export default {
       paragraphs: [
         "Sur la côte nord du Cap Sizun, entre le pays de Douarnenez et la pointe du Van, la pointe du Millier marque avec le cap de la Chèvre, en face, l'entrée de la baie de Douarnenez. Ses falaises atteignent soixante-dix mètres. C'est un site aride, battu par le vent, d'où la vue embrasse toute la baie.",
         "On y arrive par le GR34, qui suit le bord de mer puis plonge dans un vallon boisé de châtaigniers et de robiniers. À marée basse, une petite plage de sable fin apparaît au pied des falaises.",
+        "Sur l'éperon rocheux veille aussi le petit phare du Millier, allumé le 15 mars 1881, et dans le vallon voisin, le moulin à eau de Kériolet, restauré en 2008, se visite encore.",
       ],
     },
     {
