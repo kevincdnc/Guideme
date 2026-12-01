@@ -34,7 +34,7 @@ let rockId = 0; // n° de bloc de rocher (passe class : canal rouge)
 let part = 0; // n° de volume (passe class : canal vert) ; 64+ = paroi plane
 function mass(d, { sx = null, stones = 'courses', tone = 1, dark = false, grad = 'vol', white = false, glass = false, flat = false } = {}) {
   const id = `c${uid++}`;
-  if (MODE === 'class') { part = (part % 60) + 1; const g = (flat ? 64 : 0) + part; return `<path d="${d}" fill="${glass ? CLS.glass : `rgb(255,${g},0)`}"/>`; }
+  if (MODE === 'class') { part += 1; const g = (flat ? 64 : 0) + (part % 63) + 1, bl = Math.floor(part / 63); return `<path d="${d}" fill="${glass ? CLS.glass : `rgb(255,${g},${bl})`}"/>`; } // n° de volume : vert + bleu
   if (MODE === 'line') return `<path d="${d}" fill="#fff" ${st(1, 0.9)} stroke-linejoin="round"/>`; // fond blanc : masque les traits cachés
   if (MODE === 'tone') return `<g><clipPath id="${id}"><path d="${d}"/></clipPath><path d="${d}" fill="${white ? '#fff' : PAPER}"/>
     <path d="${d}" fill="${flat ? '#000' : `url(#${grad})`}" fill-opacity="${flat ? 0.12 * tone : Math.min(1, (white ? 0.5 : 0.72) * tone)}"/>${dark ? `<path d="${d}" fill="#000" fill-opacity=".28"/>` : ''}
@@ -224,18 +224,34 @@ function lanternGlass(x1, y1, x2, y2, panes = 3, lattice = false) {
   return s;
 }
 
-// Moellons (passe « line ») : pierres irrégulières en assises réglées, joints décalés
-function rubble(x1, y1, x2, y2) {
-  if (MODE !== 'line') return '';
-  let s = '', seed = Math.round(x1 * 7 + y1 * 3);
+// Appareil de pierre dessiné pierre à pierre : moellons irréguliers (ou pierre de taille si `regular`),
+// assises réglées, joints décalés ; sur un volume rond (`round`), les pierres se resserrent vers les bords.
+// `u` : taille d'une pierre dans les unités du relevé. Passe line : contours ; passe tone : chaque pierre
+// a sa propre valeur et un joint ombré dessous / à droite (lumière en haut à gauche).
+function rubble(x1, y1, x2, y2, u = 1, { regular = false, round = false } = {}) {
+  if (MODE !== 'line' && MODE !== 'tone') return '';
+  let s = '', seed = Math.round(x1 * 7 + y1 * 3 + u * 100);
   const rnd = () => { seed = (seed * 9301 + 49297) % 233280; return seed / 233280; };
-  for (let y = y1 + 3; y < y2 - 4; y += 12 + rnd() * 3) {
-    const h = 9 + rnd() * 3;
-    for (let x = x1 + 2 - rnd() * 10; x < x2 - 3; ) {
-      const w = 11 + rnd() * 14, a = Math.max(x, x1 + 1), b = Math.min(x + w, x2 - 1), hh = Math.min(h, y2 - y - 1);
-      if (b - a > 4) { const j = () => (rnd() - 0.5) * 2; s += `<path d="M${a + 1.5} ${y + j() * 0.6} L${b - 1 + j() * 0.6} ${y + j() * 0.6} Q${b} ${y} ${b} ${y + 2} L${b + j() * 0.5} ${y + hh - 1.5} Q${b} ${y + hh} ${b - 2} ${y + hh} L${a + 1.5} ${y + hh + j() * 0.5} Q${a} ${y + hh} ${a} ${y + hh - 2} L${a + j() * 0.5} ${y + 1.5} Z" fill="none" ${st(0.6, 0.7)}/>`; }
-      x += w + 1.5;
+  const cx = (x1 + x2) / 2, r = (x2 - x1) / 2;
+  const X = (p) => (round ? cx + r * Math.sin((p - 0.5) * Math.PI) : x1 + p * (x2 - x1));
+  const sw = (round ? (Math.PI * r) : (x2 - x1));
+  for (let y = y1 + 0.5 * u, row = 0; y < y2 - 2 * u; row++) {
+    const h = (regular ? 10.5 : 9 + rnd() * 3.5) * u;
+    const hh = Math.min(h, y2 - y - 0.6 * u);
+    let p = regular ? (row % 2) * -0.5 * (22 * u) / sw : -rnd() * (14 * u) / sw;
+    while (p < 1) {
+      const w = (regular ? 22 + rnd() * 6 : 10 + rnd() * 16) * u / sw;
+      const a = X(Math.max(p, 0)), b = X(Math.min(p + w, 1));
+      if (b - a > 1.2 * u) {
+        const j = () => (rnd() - 0.5) * (regular ? 0.25 : 0.9) * u, k = 1.2 * u;
+        const d = `M${a + k} ${y + j()} L${b - k + j()} ${y + j()} Q${b} ${y} ${b} ${y + k} L${b + j()} ${y + hh - k} Q${b} ${y + hh} ${b - k} ${y + hh} L${a + k} ${y + hh + j()} Q${a} ${y + hh} ${a} ${y + hh - k} L${a + j()} ${y + k} Z`;
+        if (MODE === 'line') s += `<path d="${d}" fill="none" ${st(0.55, 0.65)}/>`;
+        else s += `<path d="${d}" fill="#000" fill-opacity="${(0.02 + rnd() * 0.14).toFixed(3)}"/>`
+          + `<path d="M${a + k} ${y + hh} L${b - k} ${y + hh} M${b} ${y + k} L${b} ${y + hh - k}" fill="none" stroke="#000" stroke-opacity=".35" stroke-width="${(0.9 * u).toFixed(2)}"/>`;
+      }
+      p += w + (1.3 * u) / sw;
     }
+    y += h + 1.3 * u;
   }
   return s;
 }
@@ -254,7 +270,7 @@ PHARES['phare-eckmuhl'] = () => {
   const cx = 170; let s = '';
   s += mass(R(77, 961, 262, 968), { stones: null, tone: 1.2 });
   s += mass(R(88, 952, 252, 961), { stones: null, tone: 1.1 });
-  s += mass(T(852, 97, 242, 952, 95, 244), { sx: 212, stones: 'rough' });
+  s += mass(T(852, 97, 242, 952, 95, 244), { sx: 212, stones: null }) + rubble(97, 853, 243, 951, 0.75, { round: true });
   s += archWin(153, 900, 183, 952, 0.85);
   for (let i = 0; i <= 6; i++) { const a = Math.PI * (1 - i / 6); s += L(168 + 17 * Math.cos(a), 917 - 17 * Math.sin(a), 168 + 27 * Math.cos(a), 917 - 27 * Math.sin(a), 0.9, 0.85); }
   s += mass(R(91, 838, 248, 852), { stones: null, tone: 1.2 });
@@ -291,7 +307,7 @@ PHARES['phare-eckmuhl'] = () => {
 // Ar-Men (1881) — plan d'origine (élévation), recoupé avec la carte postale ND
 PHARES['phare-ar-men'] = () => {
   const cx = 102.5; let s = '';
-  s += mass(R(62, 352, 180, 418), { sx: 158, flat: true });
+  s += mass(R(62, 352, 180, 418), { sx: 158, flat: true }) + rubble(62, 352.5, 145, 418, 0.48) + rubble(150, 352.5, 180, 418, 0.48);
   s += shade(145, 352, 150, 418);
   s += L(112, 352, 112, 418, 0.9, 0.7) + L(125, 352, 125, 418, 0.9, 0.7) + L(145, 352, 145, 418, 0.9, 0.8) + L(150, 352, 150, 418, 0.9, 0.8);
   s += L(62, 356, 180, 356, 0.8, 0.7);
@@ -299,7 +315,7 @@ PHARES['phare-ar-men'] = () => {
   s += rock(P([[46, 440], [52, 428], [60, 420], [70, 414], [88, 416], [104, 411], [124, 414], [142, 410], [160, 414], [176, 412], [186, 418], [194, 428], [200, 440]]),
     [[[70, 414], [76, 426], [68, 440]], [[124, 414], [118, 428], [128, 440]], [[160, 414], [168, 426], [162, 440]], [[88, 416], [100, 424], [112, 422]]]);
   s += sea(36, 210, 432, 3.2);
-  s += mass(R(115, 308, 140, 352), { sx: 132, flat: true });
+  s += mass(R(115, 308, 140, 352), { sx: 132, flat: true }) + rubble(115, 308.5, 140, 352, 0.4);
   s += win(116, 333, 128, 352, 0.25);
   s += mass(T(200, 82, 123, 352, 79, 126), { grad: 'fondu', tone: 1.35 });
   [202, 223, 245, 267, 290, 312].forEach((y) => { s += fwin(100, y, 104.5, y + 8); });
@@ -337,7 +353,7 @@ PHARES['phare-vieille'] = () => {
   for (let k = 0; k < 9; k++) { const x = 630 + k * 21, y = 1162 + k * 14; s += PL([[x, y], [x + 21, y], [x + 21, y + 14]], 0.8, 0.8); }
   s += sea(80, 1000, 1290, 7, 3);
   // soubassement : bandeau à dés, corps en moellons, deux jours, escalier central, rampe à droite
-  s += mass(R(255, 792, 590, 912), { flat: true, tone: 1, sx: 545 }) + rubble(255, 792, 590, 912);
+  s += mass(R(255, 792, 590, 912), { flat: true, tone: 1, sx: 545 }) + rubble(255, 792, 590, 912, 1);
   s += mass(R(540, 780, 592, 912), { flat: true, tone: 1.6 }) + steps(545, 790, 588, 905, 9);
   s += mass(R(248, 756, 597, 792), { flat: true, tone: 0.9, sx: 560 });
   for (let x = 252; x < 594; x += 23) s += L(x, 760, x, 788, 0.7, 0.7);
@@ -354,7 +370,7 @@ PHARES['phare-vieille'] = () => {
   });
   s += fwin(407, 702, 438, 756, { arch: true }) + PL([[385, 700], [400, 680], [445, 680], [460, 700]], 0.9, 0.9);
   // mâchicoulis : cinq consoles, jours ombrés entre elles
-  s += shade(320, 284, 526, 318);
+  s += mass(R(321, 282, 525, 318), { flat: true, tone: 3.2, stones: null }) + shade(320, 284, 526, 318); // fond des mâchicoulis, dans l'ombre
   [331, 377, 423, 469, 515].forEach((x) => { s += mass(`M${x - 12} 282 H${x + 12} V306 Q${x + 12} 318 ${x} 318 Q${x - 12} 318 ${x - 12} 306 Z`, { flat: true, tone: 0.8, stones: null, sx: x + 4 }); });
   // plate-forme, dés d'angle et parapet
   s += mass(R(289, 256, 553, 284), { flat: true, tone: 0.8, stones: null, sx: 520 });
@@ -376,7 +392,7 @@ PHARES['phare-vieille'] = () => {
 // La Jument (1911) — plan d'origine (élévation), recoupé avec la photo de 1911
 PHARES['phare-jument'] = () => {
   const cx = 62.5; let s = '';
-  s += mass(R(26, 297, 99, 348), { stones: 'pave', grad: 'fondu', tone: 1.2 });
+  s += mass(R(26, 297, 99, 348), { stones: null, grad: 'fondu', tone: 1.2 }) + rubble(26, 297.5, 99, 348, 0.27, { regular: true, round: true });
   s += rock(P([[8, 368], [14, 358], [22, 350], [32, 345], [48, 347], [62, 343], [78, 346], [92, 344], [102, 350], [110, 358], [116, 368]]),
     [[[32, 345], [36, 356], [30, 368]], [[62, 343], [58, 356], [64, 368]], [[92, 344], [96, 356], [90, 368]]]);
   s += sea(0, 124, 362, 2.4);

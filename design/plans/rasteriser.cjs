@@ -14,7 +14,8 @@ fs.mkdirSync(OUT, { recursive: true });
     const W = Math.round((H * +w) / +h);
     const p = await b.newPage({ viewport: { width: W, height: H } });
     const bg = f.includes('.class.') ? '#000' : '#fff';
-    await p.setContent(`<body style="margin:0;background:${bg}">${svg.replace(/width="[\d.]+" height="[\d.]+"/, `width="${W}" height="${H}"`)}</body>`);
+    const crisp = f.includes('.class.') ? '<style>svg *{shape-rendering:crispEdges}</style>' : ''; // codes de surface : pas d'anticrénelage
+    await p.setContent(`${crisp}<body style="margin:0;background:${bg}">${svg.replace(/width="[\d.]+" height="[\d.]+"/, `width="${W}" height="${H}"`)}</body>`);
     await p.waitForTimeout(300);
     await p.screenshot({ path: path.join(OUT, f.replace('.svg', '.png')) });
     await p.close();

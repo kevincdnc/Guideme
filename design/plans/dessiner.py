@@ -28,7 +28,7 @@ from PIL import Image, ImageDraw, ImageFilter
 
 SRC = sys.argv[1]
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'phares')
-INK = (38, 38, 40)
+INK = (52, 52, 56)  # graphite
 
 
 def load(pid, m, mode='L'):
@@ -132,13 +132,26 @@ def hatch_lines(pen, mask, dens, ang, spacing, rng, cut=0.0, width=2, base=90, g
             v = float(np.mean(vals)); pen.d.line(pts, fill=int(base + gain * v), width=width + (v > 0.6))
 
 
+def dirtex(H, W, ang, length, seed):
+    """Grain de mine : bruit fin étiré dans le sens du geste (0…1, moyenne 0,5)."""
+    r = np.random.default_rng(seed)
+    n = r.random((H, W)).astype(np.float32)
+    acc = np.zeros_like(n)
+    taps = max(2, int(length))
+    dx, dy = math.cos(ang), math.sin(ang)
+    for k in range(-taps // 2, taps // 2 + 1):
+        acc += np.roll(np.roll(n, int(round(k * dy)), 0), int(round(k * dx)), 1)
+    acc = (acc - acc.mean()) / (acc.std() + 1e-6)
+    return np.clip(0.5 + acc * 0.2, 0, 1)
+
+
 def draw(pid):
     rng = np.random.default_rng(abs(hash(pid)) % 2**32)
     tone = np.asarray(load(pid, 'tone'), np.float32) / 255
     cls = np.asarray(load(pid, 'class', 'RGB'), np.float32) / 255
     line = 1 - np.asarray(load(pid, 'line'), np.float32) / 255
     H, W = tone.shape
-    S = H / 120  # module du dessin (hachures, pointillé)
+    S = H / 120  # module du dessin
 
     R_, G_, B_ = cls[..., 0], cls[..., 1], cls[..., 2]
     masonry = (R_ > 0.5) & (G_ < 0.55) & (B_ < 0.35)
@@ -146,49 +159,136 @@ def draw(pid):
     solid = (R_ < 0.35) & (G_ < 0.35) & (B_ > 0.5)
     rock = (R_ < 0.35) & (G_ > 0.8) & (B_ < 0.35)
     sea = (R_ > 0.5) & (G_ > 0.8) & (B_ < 0.35)
-    gid = np.rint(G_ * 255).astype(np.int32)
-    flat = masonry & (gid >= 64)
+    g8 = np.rint(G_ * 255).astype(np.int32)
+    gid = np.where(masonry, g8 + 1000 * np.rint(B_ * 255).astype(np.int32), 0)  # n° de volume (vert + bleu)
+    flat = masonry & (g8 >= 64)
     round_ = masonry & ~flat
     yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+    dark = np.clip((1 - blur(tone, S * 0.06) - 0.03) / 0.85, 0, 1)
 
-    dark = np.clip((1 - blur(tone, S * 0.25) - 0.03) / 0.85, 0, 1)
+    # ---------- géométrie des volumes (centre / demi-largeur sur chaque ligne) ----------
+    # (plage continue de même n° : un pixel isolé ne fausse pas la largeur du volume)
+    # baies, encadrements et vitrages percent le mur sans couper le volume : ils prennent le n° du mur
+    body_all = masonry | solid | glass
+    idx = np.where(gid > 0, np.arange(W)[None, :], 0)
+    idx = np.maximum.accumulate(idx, axis=1)
+    gfill = np.where(body_all & (gid == 0), np.take_along_axis(gid, idx, 1), gid)
+    gfill = np.where(body_all, gfill, 0)
+    c = np.zeros((H, W), np.float32); r = np.ones((H, W), np.float32)
+    for y in np.where(body_all.any(1))[0]:
+        row = gfill[y]
+        cut = np.concatenate([[0], np.where(np.diff(row) != 0)[0] + 1, [W]])
+        for a, b in zip(cut[:-1], cut[1:]):
+            if row[a] > 0:
+                c[y, a:b] = (a + b - 1) / 2
+                r[y, a:b] = max((b - a) / 2, 1)
+    t = np.clip((xx - c) / r, -0.999, 0.999)
+    theta = np.arcsin(t)
+    # lumière en haut à gauche, un peu de face : diffuse + reflet de ciel sur le bord ombré
+    lam = np.clip(np.cos(theta + 0.85), 0, 1)
+    refl = np.clip((t - 0.82) / 0.18, 0, 1) * 0.12
+    geo = np.clip(1 - lam * 0.92 - refl, 0, 1)
+
+    # ombres portées sous les saillies (corniches, galeries, plates-formes, consoles)
+    # une saillie n'ombre que si elle déborde de la silhouette de la ligne en dessous (corniche, galerie)
+    sl = np.zeros((H, W), np.float32); sr = np.zeros((H, W), np.float32)
+    for y in np.where(body_all.any(1))[0]:
+        row = body_all[y].astype(np.int8)
+        d = np.diff(np.concatenate([[0], row, [0]]))
+        for a, b in zip(np.where(d == 1)[0], np.where(d == -1)[0]):
+            sl[y, a:b] = a; sr[y, a:b] = b
+    lo, hi = c - r, c + r
+    cast = np.zeros((H, W), np.float32)
+    L = int(S * 1.1)
+    for k in range(2, L, 2):
+        up_gid = np.vstack([np.zeros((k, W), np.int32), gid[:-k]])
+        up_lo = np.vstack([np.zeros((k, W), np.float32), lo[:-k]])
+        up_hi = np.vstack([np.zeros((k, W), np.float32), hi[:-k]])
+        over = (up_lo < sl - S * 0.08) | (up_hi > sr + S * 0.08)
+        hit = masonry & (up_gid > 0) & (up_gid != gid) & over
+        cast = np.maximum(cast, hit * (1 - k / L) ** 0.7)
+    cast = blur(cast, S * 0.08)
+
+    # ---------- valeurs (ce que le crayon doit poser) ----------
+    val = np.zeros((H, W), np.float32)
+    v_round = 0.05 + 0.62 * geo ** 1.25 + 0.3 * dark
+    v_flat = 0.05 + 0.72 * dark
+    val = np.where(round_, v_round, val)
+    val = np.where(flat, v_flat, val)
+    # patine de la pierre : taches et salissures légères, grain du granit
+    patine = noise(H, W, int(S * 1.6), 41) * 0.05 + noise(H, W, int(S * 0.45), 42) * 0.035
+    val = np.where(flat, val + 0.06 * np.clip((xx - c) / r, -1, 1), val)  # face plane : un rien plus sombre à droite
+    val = np.where(masonry, np.clip(val + 0.32 * cast + patine + 0.03, 0, 0.92), val)
+    # vitrage : sombre derrière les montants, reflets verticaux
+    gl_ref = 0.5 + 0.5 * np.sin(xx / (S * 0.9) + noise(H, W, int(S * 2), 3) * 2)
+    val = np.where(glass, 0.22 + 0.3 * dark + 0.12 * gl_ref, val)
+    # ouvertures : fond sombre, un peu plus clair en bas (lumière qui entre)
+    val = np.where(solid, 0.72 + 0.12 * noise(H, W, int(S), 4), val)
+
+    # rocher : valeur du bloc + arêtes ombrées + modelé vertical
+    rock_axis = np.zeros((H, W), np.float32)
+    if rock.any():
+        rid = np.where(rock, np.rint(R_ * 255).astype(np.int32), 0)
+        rt = np.clip((1 - blur(tone, S * 0.4) - 0.04) / 0.8, 0, 1)
+        rv = np.zeros((H, W), np.float32)
+        for v in np.unique(rid[rock]):
+            m = rid == v
+            if m.sum() < 20:
+                continue
+            ys_, xs_ = np.nonzero(m)
+            cov = np.cov(np.vstack([xs_[::5], ys_[::5]]))
+            ev, evec = np.linalg.eigh(cov)
+            axis = math.atan2(evec[1, 1], evec[0, 1])
+            if abs(math.sin(axis)) < 0.35:
+                axis = math.radians(60)
+            rock_axis[m] = axis
+            inner = blur(m.astype(np.float32), S * 0.7)
+            rim = np.clip((0.85 - inner) / 0.45, 0, 1)
+            cx_, cy_ = xs_.mean(), ys_.mean()
+            side = np.clip(((xx - cx_) * 0.8 + (yy - cy_) * 0.6) / (math.sqrt(m.sum()) * 0.5), -1, 1)
+            # éclairage du bloc : clair en haut à gauche, sombre en bas à droite, arêtes ombrées côté ombre
+            shade_ = 0.14 + rt * 0.72 + 0.18 * side + rim * (0.12 + 0.4 * np.clip(side, 0, 1)) - rim * 0.15 * np.clip(-side, 0, 1)
+            rv = np.where(m, np.clip(shade_, 0, 0.95), rv)
+        texture = noise(H, W, int(S * 0.6), 6) * 0.08 + noise(H, W, int(S * 0.2), 7) * 0.05
+        val = np.where(rock, np.clip(rv + texture, 0, 0.95), val)
+
+    # ---------- graphite : grain de mine dans le sens du geste, dent du papier ----------
+    t_mas = dirtex(H, W, math.radians(78), S * 0.5, 11)
+    t_a = dirtex(H, W, math.radians(60), S * 0.6, 12)
+    t_b = dirtex(H, W, math.radians(120), S * 0.6, 13)
+    t_c = dirtex(H, W, math.radians(25), S * 0.6, 14)
+    tooth = np.clip(0.5 + (np.random.default_rng(15).random((H, W)) - 0.5) * 0.9, 0, 1)
+    tooth = blur(tooth, 0.7)
+    ax = np.where(rock, rock_axis, 0)
+    da = np.abs(np.sin(ax - math.radians(60))); db = np.abs(np.sin(ax - math.radians(120))); dc = np.abs(np.sin(ax - math.radians(25)))
+    t_rock = np.where((da <= db) & (da <= dc), t_a, np.where(db <= dc, t_b, t_c))
+    tex = np.where(rock, t_rock, t_mas)
+    gr = val * (0.62 + 0.76 * (tex - 0.5)) * (0.82 + 0.36 * (tooth - 0.5))
+    gr = np.clip(gr ** 1.0 * 1.3, 0, 1)
+    # mouchetures du granit : très fines
+    flecks = (np.random.default_rng(16).random((H, W)) < 0.012 + 0.03 * val) & (masonry | rock)
+    gr = np.maximum(gr, flecks * (0.35 + 0.4 * val))
+
+    # ---------- traits de crayon fins ----------
     pen = Pen(W, H, 1)
     acc = np.zeros((H, W), np.float32)
+
     def grow(m, k=3):
         return np.asarray(Image.fromarray((m * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(k)), np.float32) / 255
 
     def flush(m):
-        """Les traits d'une famille restent dans leur surface (pas de traits qui débordent)."""
         nonlocal acc, pen
         acc = np.maximum(acc, pen.array() * grow(m))
         pen = Pen(W, H, int(rng.integers(1 << 30)))
 
-    # ---------- Pierre de taille : pointillé fin, plus dense à l'ombre ----------
-    # géométrie des tours rondes : centre / demi-largeur de chaque volume sur sa ligne
-    c = np.zeros((H, W), np.float32); r = np.ones((H, W), np.float32)
-    for v in np.unique(gid[masonry]):
-        m = masonry & (gid == v)
-        for y in np.where(m.any(1))[0]:
-            xs_ = np.where(m[y])[0]
-            c[y, m[y]] = (xs_.min() + xs_.max()) / 2
-            r[y, m[y]] = max((xs_.max() - xs_.min()) / 2, 1)
-    t = np.clip((xx - c) / r, -0.999, 0.999)
-    theta = np.arcsin(t)
-    geo = np.clip(0.5 - 0.5 * np.cos(theta + 0.8), 0, 1)
-    dm = np.where(round_, np.clip(0.35 * dark + 0.65 * geo ** 1.3, 0, 1), dark)
-    dm = np.where(masonry, dm, 0)
-    dots = (rng.random((H, W)) < (0.004 + 0.05 * dm ** 1.4)) & masonry
-    dots_img = Image.fromarray((dots * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(3))
-    stip = np.asarray(dots_img, np.float32) / 255 * (0.5 + 0.4 * rng.random((H, W)))
-
-    # assises des tours rondes : traits légers, interrompus, courbés comme l'assise
+    # assises des tours rondes : traits fins interrompus, courbés comme l'assise
     sag = 0.09
     for v in np.unique(gid[round_]):
         m = round_ & (gid == v)
         ys_ = np.where(m.any(1))[0]
         if len(ys_) < S * 0.8:
             continue
-        step = S * 0.95
+        step = S * 0.9
         for y0 in np.arange(ys_.min() + step, ys_.max() - step * 0.3, step):
             yi = int(y0)
             xs_ = np.where(m[yi])[0]
@@ -196,107 +296,69 @@ def draw(pid):
                 continue
             a, b = xs_.min(), xs_.max()
             cc, rr = (a + b) / 2, (b - a) / 2
-            x = a + rng.random() * S * 0.5
+            x = a + rng.random() * S * 0.4
             while x < b:
-                seg = S * (1.2 + rng.random() * 2.8)
+                seg = S * (1.5 + rng.random() * 3.5)
                 x2 = min(x + seg, b)
-                if rng.random() > 0.18:  # interruptions du trait
-                    tt = np.clip((np.array([x, (x + x2) / 2, x2]) - cc) / rr, -1, 1)
-                    yv = y0 + sag * rr * np.sqrt(1 - tt * tt) + (rng.random(3) - 0.5) * 1.2
-                    shade = float(np.clip(0.5 - 0.5 * np.cos(np.arcsin(tt[1]) + 0.8), 0, 1))
-                    val = 70 + 150 * shade ** 1.2
-                    w = 1 + (shade > 0.55)
-                    pen.d.line([(x, yv[0]), ((x + x2) / 2, yv[1]), (x2, yv[2])], fill=int(val), width=w)
-                x = x2 + S * (0.15 + rng.random() * 0.5)
+                if rng.random() > 0.22:
+                    tt = np.clip((np.linspace(x, x2, 5) - cc) / rr, -1, 1)
+                    yv = y0 + sag * rr * np.sqrt(1 - tt * tt) + (rng.random(5) - 0.5) * 0.8
+                    shade_ = float(np.clip(1 - np.cos(np.arcsin(tt[2]) + 0.85), 0, 1))
+                    pen.d.line(list(zip(np.linspace(x, x2, 5), yv)), fill=int(60 + 120 * shade_), width=1)
+                    # joints verticaux de cette assise
+                    for xj in np.arange(x + S * 0.6, x2, S * (1.6 + rng.random())):
+                        tj = (xj - cc) / rr
+                        if abs(tj) < 0.97 and rng.random() > 0.35:
+                            pen.d.line([(xj, yv[0] - step + S * 0.08), (xj + (rng.random() - 0.5), yv[0] - S * 0.08)], fill=int(45 + 90 * shade_), width=1)
+                x = x2 + S * (0.1 + rng.random() * 0.35)
+    flush(round_)
 
-    # ombres : hachures courtes à la main (côté droit, sous les saillies)
-    shadow = masonry & (dm > 0.42)
-    gx, gy, ix, iy = scatter(shadow, np.clip((dm - 0.42) * 2.2, 0, 1), S * 0.28, rng)
-    for x, y, i, j in zip(gx, gy, ix, iy):
-        ang = math.radians(72 + rng.normal(0, 4))
-        pen.stroke(x, y, ang, S * (0.6 + rng.random() * 0.8), 2, 130 + 100 * dm[j, i])
-
-    flush(masonry)
-    # ---------- Ouvertures : fond sombre en hachures croisées serrées ----------
-    gx, gy, ix, iy = scatter(solid, np.full((H, W), 0.95, np.float32), S * 0.14, rng)
-    for x, y in zip(gx, gy):
-        pen.stroke(x, y, math.radians(62 + rng.normal(0, 3)), S * 0.9, 2, 215)
-    gx, gy, ix, iy = scatter(solid, np.full((H, W), 0.7, np.float32), S * 0.2, rng)
-    for x, y in zip(gx, gy):
-        pen.stroke(x, y, math.radians(-28 + rng.normal(0, 3)), S * 0.8, 2, 190)
-
-    flush(solid)
-    # ---------- Vitrage : quelques traits verticaux très légers ----------
-    gx, gy, ix, iy = scatter(glass, np.clip(dark * 1.2, 0.15, 1), S * 0.45, rng)
-    for x, y in zip(gx, gy):
-        pen.stroke(x, y, math.radians(90 + rng.normal(0, 2)), S * 1.2, 1, 120)
-
-    flush(glass)
-    # ---------- Rocher : chaque bloc hachuré dans le sens de sa plus grande longueur, ombré le long
-    # de ses arêtes côté ombre ; faces éclairées presque blanches ----------
+    # rocher : hachures fines dans le sens de chaque bloc, croisées dans les creux
     if rock.any():
-        rid = np.where(rock, np.rint(R_ * 255).astype(np.int32), 0)
-        rt = np.clip((1 - blur(tone, S * 0.5) - 0.04) / 0.8, 0, 1)
         for v in np.unique(rid[rock]):
             m = rid == v
             if m.sum() < S * S:
                 continue
-            ys_, xs_ = np.nonzero(m)
-            # axe principal du bloc (le geste du dessinateur suit la masse)
-            cov = np.cov(np.vstack([xs_[::7], ys_[::7]]))
-            ev, evec = np.linalg.eigh(cov)
-            axis = math.atan2(evec[1, 1], evec[0, 1])
-            if abs(math.sin(axis)) < 0.35:  # bloc couché : traits plutôt obliques
-                axis = math.radians(60)
-            inner = blur(m.astype(np.float32), S * 0.9)
-            rim = np.clip((0.85 - inner) / 0.45, 0, 1) * m  # près des arêtes
-            # l'arête ombrée : à droite et en bas du bloc (lumière en haut à gauche)
-            cx_, cy_ = xs_.mean(), ys_.mean()
-            side = np.clip(((xx - cx_) * 0.8 + (yy - cy_) * 0.6) / (math.sqrt(m.sum()) * 0.5), -1, 1)
-            dens = np.clip(0.16 + rt * 0.85 + rim * (0.3 + 0.5 * np.clip(side, 0, 1)) + 0.15 * side, 0, 1) * m
-            hatch_lines(pen, m, dens, axis + rng.normal(0, 0.05), S * 0.3, rng, cut=0.1, base=55, gain=180)
-            hatch_lines(pen, m & (dens > 0.6), dens, axis + 1.05, S * 0.34, rng, cut=0.6, base=120, gain=110)
-        rdots = (rng.random((H, W)) < 0.004 * (0.3 + rt)) & rock
-        stip = np.maximum(stip, np.asarray(Image.fromarray((rdots * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(3)), np.float32) / 255 * 0.7)
+            axis = float(rock_axis[m][0])
+            dens = np.where(m, val, 0)
+            hatch_lines(pen, m, dens, axis + rng.normal(0, 0.04), S * 0.2, rng, cut=0.2, width=1, base=35, gain=160)
+            hatch_lines(pen, m & (dens > 0.62), dens, axis + 1.05, S * 0.24, rng, cut=0.62, width=1, base=70, gain=130)
+        flush(rock)
 
-    flush(rock)
-    # ---------- Mer : quelques traits horizontaux ondés ----------
+    # mer : traits horizontaux fins et ondés
     if sea.any():
         top = np.where(sea.any(1))[0].min()
         cols = np.where((masonry | rock).any(0))[0]
         x0, x1 = (cols.min(), cols.max()) if len(cols) else (0, W)
         cm, half = (x0 + x1) / 2, (x1 - x0) / 2
-        y = top + S * 0.15
+        y = top + S * 0.12
         row = 0
-        while y < H and row < 7:
-            span = half * (1.25 - row * 0.12)
+        while y < H and row < 9:
+            span = half * (1.25 - row * 0.1)
             x = cm - span + rng.random() * S
             while x < cm + span:
-                seg = S * (1.5 + rng.random() * 4.5)
+                seg = S * (1.2 + rng.random() * 4)
                 if rng.random() > 0.3:
                     dist = abs(x + seg / 2 - cm) / span
-                    pts = [(x + k * seg / 6, y + math.sin((x + k * seg / 6) / (S * 1.6)) * S * 0.08 + (rng.random() - 0.5)) for k in range(7)]
-                    pen.d.line(pts, fill=int(200 * (1 - dist ** 2) * (1 - row * 0.1)), width=2 if row < 2 else 1)
+                    pts = [(x + k * seg / 8, y + math.sin((x + k * seg / 8) / (S * 1.4)) * S * 0.07 + (rng.random() - 0.5) * 0.6) for k in range(9)]
+                    pen.d.line(pts, fill=int(170 * (1 - dist ** 2) * (1 - row * 0.08)), width=1)
                 x += seg + S * (0.3 + rng.random() * 1.2)
             row += 1
-            y += S * (0.32 + row * 0.12)
+            y += S * (0.22 + row * 0.1)
+        acc = np.maximum(acc, pen.array() * (~(masonry | rock | solid | glass)))
 
-    acc = np.maximum(acc, pen.array() * (~(masonry | rock | solid | glass)))
-    hatch = acc
-
-    # ---------- Contours : plume tremblée, certains traits repassés ----------
-    ln = np.clip(line * 1.4, 0, 1)
-    dx = noise(H, W, int(S * 2.2), 31) * 1.6 + noise(H, W, int(S * 0.5), 32) * 0.6
-    dy = noise(H, W, int(S * 2.2), 33) * 1.6 + noise(H, W, int(S * 0.5), 34) * 0.6
+    # ---------- contours : mine fine, tremblé léger, quelques traits repassés ----------
+    ln = np.clip(line * 1.25, 0, 1)
+    dx = noise(H, W, int(S * 2.2), 31) * 1.3 + noise(H, W, int(S * 0.5), 32) * 0.5
+    dy = noise(H, W, int(S * 2.2), 33) * 1.3 + noise(H, W, int(S * 0.5), 34) * 0.5
     l1 = warp(ln, dx, dy)
-    l2 = warp(ln, -dx * 1.4 + 0.8, dy * 1.2 - 0.6) * 0.35  # second passage, à peine décalé
-    press = 0.75 + 0.25 * noise(H, W, int(S * 1.5), 35)  # pression de la plume
-    contour = np.maximum(l1 * press, l2)
+    l2 = warp(ln, -dx * 1.3 + 0.7, dy * 1.1 - 0.5) * 0.3
+    press = 0.7 + 0.3 * noise(H, W, int(S * 1.5), 35)
+    contour = np.maximum(l1 * press, l2) * (0.75 + 0.25 * tooth)
 
-    ink = np.maximum(np.maximum(contour * 0.92, hatch), stip * 0.85)
-    ink = blur(ink, 0.6) * 0.35 + ink * 0.65  # l'encre boit un peu dans le papier
+    ink = 1 - (1 - gr * 0.92) * (1 - acc * 0.85) * (1 - contour * 0.9)
     alpha = Image.fromarray((np.clip(ink, 0, 1) * 255).astype(np.uint8))
-    h2 = 1400
+    h2 = 1800
     w2 = round(W * h2 / H)
     alpha = alpha.resize((w2, h2), Image.LANCZOS)
     img = Image.new('RGBA', (w2, h2), INK + (0,))
