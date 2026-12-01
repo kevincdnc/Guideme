@@ -101,9 +101,47 @@ function quoins(x, y1, y2, dir, long, short, h) {
   return s;
 }
 
+// Contour organique : chaque arête du relevé est subdivisée avec un léger déplacement aléatoire
+// (fractal, reproductible), puis lissée en courbes — un rocher n'a pas d'arêtes rectilignes.
+function organic(pts, rough = 0.06) {
+  let seed = Math.round(pts.reduce((a, p) => a + p[0] * 3.1 + p[1] * 7.7, 0)) % 233280;
+  const rnd = () => { seed = (seed * 9301 + 49297) % 233280; return seed / 233280 - 0.5; };
+  let q = pts.map((p) => [...p]);
+  for (let it = 0; it < 3; it++) {
+    const n = [];
+    for (let i = 0; i < q.length; i++) {
+      const a = q[i], b = q[(i + 1) % q.length];
+      const L = Math.hypot(b[0] - a[0], b[1] - a[1]);
+      const nx = -(b[1] - a[1]) / (L || 1), ny = (b[0] - a[0]) / (L || 1);
+      const k = rnd() * L * rough * (it === 0 ? 1.6 : 1);
+      n.push(a, [(a[0] + b[0]) / 2 + nx * k + rnd() * L * 0.04, (a[1] + b[1]) / 2 + ny * k + rnd() * L * 0.04]);
+    }
+    q = n;
+  }
+  // lissage : courbes passant par les milieux
+  const m = (i) => { const a = q[i % q.length], b = q[(i + 1) % q.length]; return [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]; };
+  let d = `M${m(0).map((v) => v.toFixed(2)).join(' ')}`;
+  for (let i = 1; i <= q.length; i++) { const c = q[i % q.length], e = m(i); d += ` Q${c[0].toFixed(2)} ${c[1].toFixed(2)} ${e[0].toFixed(2)} ${e[1].toFixed(2)}`; }
+  return d + ' Z';
+}
+const ORG = (pts) => (MODE === 'crayon' ? P(pts) : organic(pts, 0.05));
+// Fissure organique (polyligne ouverte, légèrement sinueuse)
+function crackPath(c) {
+  let seed = Math.round(c.reduce((a, p) => a + p[0] * 5.3 + p[1] * 2.9, 0)) % 233280;
+  const rnd = () => { seed = (seed * 9301 + 49297) % 233280; return seed / 233280 - 0.5; };
+  const out = [c[0]];
+  for (let i = 1; i < c.length; i++) {
+    const a = c[i - 1], b = c[i], L = Math.hypot(b[0] - a[0], b[1] - a[1]);
+    for (let k = 1; k <= 3; k++) out.push([a[0] + (b[0] - a[0]) * k / 4 + rnd() * L * 0.12, a[1] + (b[1] - a[1]) * k / 4 + rnd() * L * 0.12]);
+    out.push(b);
+  }
+  return out;
+}
+
 // Rocher : masse contre-hachurée, contour et fissures
 function rock(d, cracks = []) {
   const id = `r${uid++}`;
+  if (MODE !== 'crayon') cracks = cracks.map(crackPath);
   if (MODE === 'class') { rockId = (rockId % 80) + 1; return `<path d="${d}" fill="rgb(${rockId},255,0)"/>`; }
   if (MODE === 'line') return `<path d="${d}" fill="#fff"/>` + cracks.map((c) => PL(c, 0.9, 0.7)).join('') + `<path d="${d}" fill="none" ${st(1.2, 1)} stroke-linejoin="round"/>`;
   if (MODE === 'tone') return `<g><clipPath id="${id}"><path d="${d}"/></clipPath><path d="${d}" fill="#fff"/><path d="${d}" fill="url(#vol)" fill-opacity=".8"/><path d="${d}" fill="#000" fill-opacity=".1"/>
@@ -130,7 +168,8 @@ function mottle(d) { const [a, b, c, e] = bbox(d); const r = (f) => `<rect x="${
 // Facette de rocher : ton propre (0 clair → 1 sombre), modelé vertical, texture, contour léger
 function facet(pts, tone, cracks = []) {
   const id = `f${uid++}`;
-  const d = P(pts);
+  const d = MODE === 'crayon' ? P(pts) : organic(pts, 0.07);
+  cracks = MODE === 'crayon' ? cracks : cracks.map(crackPath);
   if (MODE === 'class') { rockId = (rockId % 80) + 1; return `<path d="${d}" fill="rgb(${rockId},255,0)"/>`; }
   if (MODE === 'line') return `<path d="${d}" fill="#fff"/>` + cracks.map((c) => PL(c, tone > 0.5 ? 1.4 : 1, 0.8)).join('') + `<path d="${d}" fill="none" ${st(1, 0.9)} stroke-linejoin="round"/>`;
   if (MODE === 'tone') return `<g><clipPath id="${id}"><path d="${d}"/></clipPath><path d="${d}" fill="#fff"/><path d="${d}" fill="#000" fill-opacity="${(0.05 + tone * 0.7).toFixed(2)}"/>
@@ -236,14 +275,14 @@ function rubble(x1, y1, x2, y2, u = 1, { regular = false, round = false } = {}) 
   const X = (p) => (round ? cx + r * Math.sin((p - 0.5) * Math.PI) : x1 + p * (x2 - x1));
   const sw = (round ? (Math.PI * r) : (x2 - x1));
   for (let y = y1 + 0.5 * u, row = 0; y < y2 - 2 * u; row++) {
-    const h = (regular ? 10.5 : 9 + rnd() * 3.5) * u;
+    const h = (regular ? 10.5 : 8 + rnd() * 6) * u;
     const hh = Math.min(h, y2 - y - 0.6 * u);
     let p = regular ? (row % 2) * -0.5 * (22 * u) / sw : -rnd() * (14 * u) / sw;
     while (p < 1) {
-      const w = (regular ? 22 + rnd() * 6 : 10 + rnd() * 16) * u / sw;
+      const w = (regular ? 22 + rnd() * 6 : 8 + rnd() * 20) * u / sw;
       const a = X(Math.max(p, 0)), b = X(Math.min(p + w, 1));
       if (b - a > 1.2 * u) {
-        const j = () => (rnd() - 0.5) * (regular ? 0.25 : 0.9) * u, k = 1.2 * u;
+        const j = () => (rnd() - 0.5) * (regular ? 0.35 : 2.2) * u, k = (regular ? 1.2 : 2) * u;
         const d = `M${a + k} ${y + j()} L${b - k + j()} ${y + j()} Q${b} ${y} ${b} ${y + k} L${b + j()} ${y + hh - k} Q${b} ${y + hh} ${b - k} ${y + hh} L${a + k} ${y + hh + j()} Q${a} ${y + hh} ${a} ${y + hh - k} L${a + j()} ${y + k} Z`;
         if (MODE === 'line') s += `<path d="${d}" fill="none" ${st(0.55, 0.65)}/>`;
         else s += `<path d="${d}" fill="#000" fill-opacity="${(0.02 + rnd() * 0.14).toFixed(3)}"/>`
@@ -312,7 +351,7 @@ PHARES['phare-ar-men'] = () => {
   s += L(112, 352, 112, 418, 0.9, 0.7) + L(125, 352, 125, 418, 0.9, 0.7) + L(145, 352, 145, 418, 0.9, 0.8) + L(150, 352, 150, 418, 0.9, 0.8);
   s += L(62, 356, 180, 356, 0.8, 0.7);
   s += L(61, 352, 181, 352, 1.6);
-  s += rock(P([[46, 440], [52, 428], [60, 420], [70, 414], [88, 416], [104, 411], [124, 414], [142, 410], [160, 414], [176, 412], [186, 418], [194, 428], [200, 440]]),
+  s += rock(ORG([[46, 440], [52, 428], [60, 420], [70, 414], [88, 416], [104, 411], [124, 414], [142, 410], [160, 414], [176, 412], [186, 418], [194, 428], [200, 440]]),
     [[[70, 414], [76, 426], [68, 440]], [[124, 414], [118, 428], [128, 440]], [[160, 414], [168, 426], [162, 440]], [[88, 416], [100, 424], [112, 422]]]);
   s += sea(36, 210, 432, 3.2);
   s += mass(R(115, 308, 140, 352), { sx: 132, flat: true }) + rubble(115, 308.5, 140, 352, 0.4);
@@ -364,6 +403,9 @@ PHARES['phare-vieille'] = () => {
   for (let y = 322, i = 0; y < 752; y += 27, i++) {
     const w = i % 2 ? 26 : 42, a = xl(y), b = xr(y), h = Math.min(25, 752 - y);
     s += mass(R(a, y, a + w, y + h), { flat: true, tone: 0.5, stones: null }) + mass(R(b - w, y, b, y + h), { flat: true, tone: 1.4, stones: null });
+    // pierres d'angle en léger relief : arête basse et flanc droit dans l'ombre, ombre portée sur le mur
+    if (MODE === 'tone') s += `<path d="${R(a, y + h - 2, a + w, y + h)}" fill="#000" fill-opacity=".22"/><path d="${R(a + w - 1.6, y, a + w, y + h)}" fill="#000" fill-opacity=".16"/><path d="${R(a + w, y + 2, a + w + 2.5, y + h + 1)}" fill="#000" fill-opacity=".12"/>`
+      + `<path d="${R(b - w, y + h - 2, b, y + h)}" fill="#000" fill-opacity=".28"/><path d="${R(b - w, y + h, b - 1, y + h + 2.5)}" fill="#000" fill-opacity=".1"/>`;
   }
   [[332, 384], [424, 476], [516, 568], [606, 658]].forEach(([a, b]) => {
     s += fwin(410, a, 435, b) + PL([[400, a - 2], [410, a - 10], [435, a - 10], [445, a - 2]], 0.9, 0.9);
@@ -393,7 +435,7 @@ PHARES['phare-vieille'] = () => {
 PHARES['phare-jument'] = () => {
   const cx = 62.5; let s = '';
   s += mass(R(26, 297, 99, 348), { stones: null, grad: 'fondu', tone: 1.2 }) + rubble(26, 297.5, 99, 348, 0.27, { regular: true, round: true });
-  s += rock(P([[8, 368], [14, 358], [22, 350], [32, 345], [48, 347], [62, 343], [78, 346], [92, 344], [102, 350], [110, 358], [116, 368]]),
+  s += rock(ORG([[8, 368], [14, 358], [22, 350], [32, 345], [48, 347], [62, 343], [78, 346], [92, 344], [102, 350], [110, 358], [116, 368]]),
     [[[32, 345], [36, 356], [30, 368]], [[62, 343], [58, 356], [64, 368]], [[92, 344], [96, 356], [90, 368]]]);
   s += sea(0, 124, 362, 2.4);
   s += mass(T(273, 30, 95, 297, 28, 97), { sx: 78 });
@@ -433,7 +475,7 @@ PHARES['phare-tevennec'] = () => {
   s += quoins(382, 120, 266, 1, 7, 4, 6) + quoins(428, 120, 266, -1, 7, 4, 6);
   s += baie(398, 180, 410, 207) + baie(400, 134, 408, 150);
   s += shade(382, 118, 428, 123);
-  s += rock(P([[284, 336], [292, 318], [304, 306], [316, 296], [326, 284], [334, 272], [346, 262], [372, 264], [404, 260], [440, 264], [466, 261], [478, 268], [490, 278], [502, 292], [514, 308], [524, 336]]),
+  s += rock(ORG([[284, 336], [292, 318], [304, 306], [316, 296], [326, 284], [334, 272], [346, 262], [372, 264], [404, 260], [440, 264], [466, 261], [478, 268], [490, 278], [502, 292], [514, 308], [524, 336]]),
     [[[334, 272], [348, 290], [340, 312], [352, 336]], [[404, 262], [398, 286], [410, 310], [402, 336]], [[466, 262], [458, 288], [470, 312], [462, 336]], [[304, 306], [322, 318], [314, 336]], [[502, 292], [490, 312], [500, 336]]]);
   s += sea(276, 532, 330, 3.6, 2);
   s += mass(R(372, 110, 438, 118), { stones: null, tone: 1.3, sx: 420 });
