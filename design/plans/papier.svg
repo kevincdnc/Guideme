@@ -1,38 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900">
-  <!-- Fond papier jauni commun à tous les plans de phares (indépendant du dessin) -->
+  <!-- Fond papier commun à tous les plans de phares : papier à dessin presque blanc, grain et fibres
+       très discrets, à peine de vignettage (indépendant du dessin) -->
   <defs>
     <filter id="grain" x="0" y="0" width="100%" height="100%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="7" result="n"/>
-      <feColorMatrix type="matrix" values="0 0 0 0 0.42  0 0 0 0 0.33  0 0 0 0 0.2  0 0 0 0.10 0"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.95" numOctaves="3" seed="7"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.42  0 0 0 0 0.36  0 0 0 0.06 0"/>
     </filter>
-    <filter id="taches" x="0" y="0" width="100%" height="100%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.006 0.009" numOctaves="4" seed="3"/>
-      <feColorMatrix type="matrix" values="0 0 0 0 0.55  0 0 0 0 0.40  0 0 0 0 0.18  0 0 0 0.55 -0.18"/>
+    <filter id="nuages" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.004 0.006" numOctaves="3" seed="3"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.6  0 0 0 0 0.55  0 0 0 0 0.45  0 0 0 0.16 -0.05"/>
     </filter>
     <filter id="fibres" x="0" y="0" width="100%" height="100%">
-      <feTurbulence type="turbulence" baseFrequency="0.02 0.35" numOctaves="2" seed="11"/>
-      <feColorMatrix type="matrix" values="0 0 0 0 0.5  0 0 0 0 0.42  0 0 0 0 0.3  0 0 0 0.05 0"/>
+      <feTurbulence type="turbulence" baseFrequency="0.015 0.3" numOctaves="2" seed="11"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.5  0 0 0 0 0.47  0 0 0 0 0.4  0 0 0 0.03 0"/>
     </filter>
-    <radialGradient id="vignette" cx="50%" cy="48%" r="72%">
-      <stop offset="55%" stop-color="#8a6a3a" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#7a5a2c" stop-opacity=".32"/>
+    <radialGradient id="vignette" cx="50%" cy="48%" r="75%">
+      <stop offset="70%" stop-color="#8f846e" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#8f846e" stop-opacity=".09"/>
     </radialGradient>
-    <linearGradient id="pli" x1="0" x2="1">
-      <stop offset="0" stop-color="#6b5330" stop-opacity="0"/>
-      <stop offset=".48" stop-color="#6b5330" stop-opacity=".10"/>
-      <stop offset=".5" stop-color="#fff8e8" stop-opacity=".35"/>
-      <stop offset=".53" stop-color="#6b5330" stop-opacity=".07"/>
-      <stop offset="1" stop-color="#6b5330" stop-opacity="0"/>
-    </linearGradient>
   </defs>
-  <rect width="600" height="900" fill="#efe2c4"/>
-  <rect width="600" height="900" filter="url(#taches)"/>
+  <rect width="600" height="900" fill="#f8f6f0"/>
+  <rect width="600" height="900" filter="url(#nuages)"/>
   <rect width="600" height="900" filter="url(#fibres)"/>
   <rect width="600" height="900" filter="url(#grain)"/>
-  <!-- pli horizontal discret aux deux tiers, comme un plan replié -->
-  <rect x="0" y="560" width="600" height="14" fill="url(#pli)" transform="rotate(90 300 567) translate(0 0)" opacity="0"/>
-  <rect x="-20" y="598" width="640" height="16" fill="url(#pli)" transform="rotate(-90 300 606)" opacity="0"/>
-  <rect x="0" y="600" width="600" height="2" fill="#6b5330" opacity=".07"/>
-  <rect x="0" y="602" width="600" height="2" fill="#fff8ea" opacity=".35"/>
   <rect width="600" height="900" fill="url(#vignette)"/>
 </svg>
