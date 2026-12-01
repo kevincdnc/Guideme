@@ -165,7 +165,7 @@ function EmbedVideo({ v }) {
   return (
     <button type="button" className="video-embed video-facade" onClick={() => setOn(true)} aria-label={`Lire la vidéo : ${v.title}`}>
       <span className="video-facade-play"><Icon name="play" size={22} /></span>
-      <span className="video-facade-note">Lecteur Facebook, chargé au clic</span>
+      <span className="video-facade-note">{/vimeo/.test(v.embed) ? 'Lecteur Vimeo' : /youtube/.test(v.embed) ? 'Lecteur YouTube' : 'Lecteur Facebook'}, chargé au clic</span>
     </button>
   );
 }
@@ -785,10 +785,18 @@ function Paras({ s, currentId, linkify }) {
 
 // En images : onglets Archives / Photos / Vidéos, ouverts dès le départ, galerie en 2 colonnes
 function MediaTabs({ place, onOpen }) {
+  // Tout ce que montre la fiche se retrouve ici : couverture, photos des parties du récit, archives,
+  // plan du phare, film et vidéos (sans doublon)
+  const uniq = (l) => l.filter((x, i) => x && x.src && l.findIndex((y) => y && y.src === x.src) === i);
+  const plan = place.lighthouse?.plan;
+  const archives = uniq([...(place.archives || []), ...(plan ? [{ ...plan, src: /^(https?:|\/)/.test(plan.src) ? plan.src : `${import.meta.env.BASE_URL}${plan.src}` }] : [])]);
+  const photos = uniq([...(place.hero ? [{ src: place.hero.src, caption: place.hero.alt, credit: place.hero.credit, page: place.hero.page }] : []), ...(place.photos || [])])
+    .filter((x) => !archives.some((a) => a.src === x.src));
+  const videos = [...(place.film ? [{ title: `« ${place.film.title} » (${place.film.year})`, caption: place.film.details?.map((d) => `${d.label} : ${d.value}`).join(' · ') || '', embed: place.film.embed, page: place.film.page, credit: 'Voir le film sur Vimeo' }] : []), ...(place.videos || [])];
   const tabs = [
-    ...(place.archives?.length ? [{ id: 'archives', label: 'Archives', items: place.archives }] : []),
-    ...(place.photos?.length ? [{ id: 'photos', label: 'Photos', items: place.photos }] : []),
-    ...(place.videos?.length ? [{ id: 'videos', label: 'Vidéos', items: place.videos }] : []),
+    ...(archives.length ? [{ id: 'archives', label: 'Archives', items: archives }] : []),
+    ...(photos.length ? [{ id: 'photos', label: 'Photos', items: photos }] : []),
+    ...(videos.length ? [{ id: 'videos', label: 'Vidéos', items: videos }] : []),
   ];
   const [tab, setTab] = useState(tabs[0]?.id);
   const [all, setAll] = useState(false);
@@ -984,7 +992,7 @@ export default function Guide({ place: lite, onClose, variant = 'panel' }) {
     el?.scrollIntoView({ behavior: 'smooth', block: 'center' });
   }, [currentId]);
 
-  const hasMedia = place.archives?.length || place.photos?.length || place.videos?.length;
+  const hasMedia = place.archives?.length || place.photos?.length || place.videos?.length || place.film || place.hero || place.lighthouse?.plan;
   const nav = [
     ...(essentiel ? [{ id: essentiel.id, label: "L'essentiel" }] : []),
     ...(place.lighthouse ? [{ id: 'identite', label: 'Le phare' }] : []),
@@ -1213,6 +1221,8 @@ export default function Guide({ place: lite, onClose, variant = 'panel' }) {
             {(storyFull ? essentiel.paragraphs : essentiel.paragraphs.slice(0, 2)).slice(1).map((p, j) => { const i = j + 1; return (
               <p key={i} data-block={`${essentiel.id}-${i}`} className={`para ${currentId === `${essentiel.id}-${i}` ? 'is-reading' : ''}`}>{linkify(p)}</p>
             ); })}
+            {/* Film du lieu : toujours visible, jamais caché derrière « Lire la suite » */}
+            {place.film && <FilmBlock film={place.film} />}
             {/* Histoire repliée : un aperçu de la suite avec une photo, avant « Lire la suite » */}
             {!storyFull && (() => {
               const part = bodyParts[0];
@@ -1230,7 +1240,6 @@ export default function Guide({ place: lite, onClose, variant = 'panel' }) {
               <div className="story-more">
                 {bodyParts.map((x, si) => (
                   <Fragment key={x.id}>
-                    {si === 1 && place.film && <FilmBlock film={place.film} />}
                     <div id={`sec-${x.id}`} className="story-part">
                       <h3>{x.title}</h3>
                       {secImages[x.id] && <SectionFigure img={secImages[x.id]} onOpen={() => setLightbox({ items: [secImages[x.id]], start: 0 })} />}
@@ -1240,7 +1249,6 @@ export default function Guide({ place: lite, onClose, variant = 'panel' }) {
                     </div>
                   </Fragment>
                 ))}
-                {bodyParts.length < 2 && place.film && <FilmBlock film={place.film} />}
                 {foldParts.map((x) => (
                   <div key={x.id} id={`sec-${x.id}`} className="story-part">
                     <h3>{x.title}</h3>
