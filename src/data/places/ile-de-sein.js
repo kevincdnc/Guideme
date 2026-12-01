@@ -158,7 +158,16 @@ export default {
       page: 'https://commons.wikimedia.org/wiki/File:SNS060_Ville_de_Paris.jpg',
     },
   ],
-  videos: [],
+  videos: [
+    {
+      title: "Sentiers de découverte sur l'île de Sein avec Radooo",
+      caption: "Balade sur les sentiers de découverte de l'île de Sein.",
+      embed: 'https://www.youtube-nocookie.com/embed/E3IUz0h-B1k',
+      page: 'https://www.youtube.com/watch?v=E3IUz0h-B1k',
+      poster: 'https://i.ytimg.com/vi/E3IUz0h-B1k/hqdefault.jpg',
+      credit: 'Nathalie Le Bihan, chaîne YouTube',
+    },
+  ],
   practical: [
     { icon: 'bus', title: 'Traversée', text: 'Compagnie Penn ar Bed toute l\'année depuis Audierne (Sainte-Evette), environ 1 h ; aussi depuis Douarnenez. Liaison d\'été avec Finist\'mer.' },
     { icon: 'hike', title: 'Sur place', text: 'Île sans voiture : tout se fait à pied, le long des ruelles et du sentier côtier.' },

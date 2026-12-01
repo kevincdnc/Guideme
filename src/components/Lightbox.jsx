@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import Icon from './Icon.jsx';
+import { mediaInfo } from '../lib/mediaInfo.js';
 
 // Visionneuse plein écran : balayage horizontal, flèches clavier, Échap pour fermer.
 export default function Lightbox({ items, start, onClose }) {
@@ -58,13 +59,17 @@ export default function Lightbox({ items, start, onClose }) {
           ))}
         </div>
       )}
-      <div className="lightbox-caption">
-        {item.year && <span className="year-badge">{item.year}</span>}
-        <p>{item.caption}</p>
-        {item.page
-          ? <a href={item.page} target="_blank" rel="noreferrer" className="credit-link">{item.credit} <Icon name="external" size={13} /></a>
-          : <span className="credit-link">{item.credit}</span>}
-      </div>
+      {/* légende + source : auteur, date, licence (toujours affichés), lien vers la page d'origine */}
+      {(() => { const m = mediaInfo(item); return (
+        <div className="lightbox-caption">
+          {item.year && <span className="year-badge">{item.year}</span>}
+          <p>{m.caption}</p>
+          {m.description && <p className="lightbox-desc">{m.description}</p>}
+          {item.page
+            ? <a href={item.page} target="_blank" rel="noreferrer" className="credit-link">© {m.line} <Icon name="external" size={13} /></a>
+            : <span className="credit-link">© {m.line || 'Source inconnue'}</span>}
+        </div>
+      ); })()}
     </div>,
     document.body,
   );

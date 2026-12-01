@@ -394,6 +394,7 @@ img { display: block; max-width: 100%; }
 .gallery-item figcaption small { font-size: 12px; color: var(--ink-3); }
 .gallery-item figcaption .gallery-desc { font-size: 13px; line-height: 1.42; color: var(--ink-2); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .media-videos { margin-bottom: 22px; align-items: start; }
+.lightbox-caption .lightbox-desc { font-size: 13.5px; opacity: .75; margin-top: 2px; }
 .video .video-credit { font-size: 12.5px; color: var(--ink-3); }
 .year-badge { display: inline-block; font-family: var(--font); font-weight: 700; font-size: 14px; padding: 3px 8px; border-radius: 7px; background: var(--gold); color: var(--ink); }
 .year-badge--on-img { position: absolute; left: 8px; top: 8px; box-shadow: 0 2px 6px rgba(0,0,0,.25); }
