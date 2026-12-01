@@ -42,3 +42,10 @@ Ces images n'apparaissent nulle part ailleurs selon TinEye : soit des photos per
 images retouchées ou recadrées. Si ce sont tes photos, elles sont bien « Photo GuideMe.bzh ».
 pointe-du-raz-2, pointe-du-raz-3, baie-des-trepasses-1, baie-des-trepasses-2, baie-des-trepasses-3,
 pointe-du-van-1, phare-ar-men, phare-vieille, phare-vieille-3, phare-sein, phare-kereon.
+
+## Île de Sein : photos ajoutées depuis le Studio (vérifiées le 1er décembre 2026)
+| Image | Résultat |
+|---|---|
+| photos/studio/ile-de-sein-732808fe0c.webp (« 622b5faa08209_sein ») | Photo publiée par Tourisme Bretagne (2013), reprise par Le Figaro Nautisme et Météo Consult ; présente dans le portfolio « tourisme » du photographe Yannick Derennes : sous droits. |
+| photos/studio/ile-de-sein-4c1cc5d012.webp (« Julien-Amic_D4_3819_Com-BCHT_Web ») | Aucune correspondance, mais le nom du fichier indique le photographe Julien Amic (photo de communication) : sous droits, sauf accord. |
+| photos/studio/ile-de-sein-54127adce1.webp (« Ile de sein 1 », photo principale) | Aucune correspondance sur le web. |
