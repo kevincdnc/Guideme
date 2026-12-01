@@ -22,6 +22,7 @@ import { FINISTERE_BOUNDS, TAGS, regionOf, grandPaysOf, getPlace as getFullPlace
 import { useLinkify, go } from './links.jsx';
 import { nearbyPlaces } from '../data/links.js';
 import FINISTERE_MASK from '../data/finistere.json';
+import { mediaInfo } from '../lib/mediaInfo.js';
 
 // Texte lu à voix haute : titre, puis chaque paragraphe et chaque anecdote.
 function buildBlocks(place) {
@@ -147,10 +148,13 @@ function Gallery({ items, onOpen, variant }) {
             <SafeImg src={sized(it.src, 500)} alt={it.caption} loading="lazy" decoding="async" />
             {it.year && <span className="year-badge year-badge--on-img">{it.year}</span>}
           </button>
-          <figcaption>
-            <span>{it.caption}</span>
-            <small>{it.credit}</small>
-          </figcaption>
+          {(() => { const m = mediaInfo(it); return (
+            <figcaption>
+              <span>{m.caption}</span>
+              {m.description && <span className="gallery-desc">{m.description}</span>}
+              <small>{m.line}</small>
+            </figcaption>
+          ); })()}
         </figure>
       ))}
     </div>
@@ -796,18 +800,28 @@ function MediaTabs({ place, onOpen }) {
   const tabs = [
     ...(archives.length ? [{ id: 'archives', label: 'Archives', items: archives }] : []),
     ...(photos.length ? [{ id: 'photos', label: 'Photos', items: photos }] : []),
-    ...(videos.length ? [{ id: 'videos', label: 'Vidéos', items: videos }] : []),
   ];
   const [tab, setTab] = useState(tabs[0]?.id);
   const [all, setAll] = useState(false);
   const cur = tabs.find((t) => t.id === tab) || tabs[0];
-  if (!cur) return null;
+  if (!cur && !videos.length) return null;
   const N = 4;
-  const list = all ? cur.items : cur.items.slice(0, N);
+  const list = cur ? (all ? cur.items : cur.items.slice(0, N)) : [];
   return (
     <section id="sec-images" data-nav="images" className="section media" data-chap="En images">
       <div className="section-head"><h2>En images</h2></div>
-      {tabs.length > 1 && (
+      {/* vidéos : toujours visibles, jamais rangées derrière un onglet */}
+      {videos.length > 0 && (
+        <div className="videos media-grid media-videos">
+          {videos.map((v) => (
+            <figure key={v.title} className={`video${v.vertical ? ' video--vertical' : ''}`}>
+              {v.embed ? <EmbedVideo v={v} /> : <video controls preload="none" poster={v.poster} playsInline>{v.sources.map((x) => <source key={x.src} src={x.src} type={x.type} />)}</video>}
+              <figcaption><strong>{v.title}</strong><span>{v.caption}</span><a href={v.page} target="_blank" rel="noreferrer" className="credit-link">{v.credit} <Icon name="external" size={12} /></a></figcaption>
+            </figure>
+          ))}
+        </div>
+      )}
+      {cur && tabs.length > 1 && (
         <div className="media-tabs" role="tablist">
           {tabs.map((t) => (
             <button key={t.id} role="tab" aria-selected={t.id === cur.id} className={t.id === cur.id ? 'is-on' : ''} onClick={() => { setTab(t.id); setAll(false); }}>
@@ -816,20 +830,9 @@ function MediaTabs({ place, onOpen }) {
           ))}
         </div>
       )}
-      {cur.id === 'archives' && <p className="section-sub">{place.archivesIntro || 'Peintures, gravures et cartes postales anciennes, du domaine public.'}</p>}
-      {cur.id === 'videos' ? (
-        <div className="videos media-grid">
-          {list.map((v) => (
-            <figure key={v.title} className={`video${v.vertical ? ' video--vertical' : ''}`}>
-              {v.embed ? <EmbedVideo v={v} /> : <video controls preload="none" poster={v.poster} playsInline>{v.sources.map((x) => <source key={x.src} src={x.src} type={x.type} />)}</video>}
-              <figcaption><strong>{v.title}</strong><span>{v.caption}</span><a href={v.page} target="_blank" rel="noreferrer" className="credit-link">{v.credit} <Icon name="external" size={12} /></a></figcaption>
-            </figure>
-          ))}
-        </div>
-      ) : (
-        <div className="media-grid"><Gallery items={list} variant={cur.id === 'archives' ? 'archive' : 'photo'} onOpen={(i) => onOpen(cur.items, i)} /></div>
-      )}
-      {cur.items.length > N && <button className="more-btn" onClick={() => setAll((v) => !v)}>{all ? 'Voir moins' : `Voir les ${cur.items.length} ${cur.label.toLowerCase()}`} <Icon name="chevron" size={14} style={{ transform: all ? 'rotate(-90deg)' : 'rotate(90deg)' }} /></button>}
+      {cur?.id === 'archives' && <p className="section-sub">{place.archivesIntro || 'Peintures, gravures et cartes postales anciennes, du domaine public.'}</p>}
+      {cur && <div className="media-grid"><Gallery items={list} variant={cur.id === 'archives' ? 'archive' : 'photo'} onOpen={(i) => onOpen(cur.items, i)} /></div>}
+      {cur && cur.items.length > N && <button className="more-btn" onClick={() => setAll((v) => !v)}>{all ? 'Voir moins' : `Voir les ${cur.items.length} ${cur.label.toLowerCase()}`} <Icon name="chevron" size={14} style={{ transform: all ? 'rotate(-90deg)' : 'rotate(90deg)' }} /></button>}
     </section>
   );
 }
