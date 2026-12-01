@@ -908,7 +908,7 @@ export default function Guide({ place: lite, onClose, variant = 'panel' }) {
   const [ratios, setRatios] = useState(null);
   useEffect(() => {
     let alive = true;
-    const cand = pool.slice(0, 16);
+    const cand = pool.slice(0, 40);
     const r = {};
     let left = cand.length;
     const done = () => { if (alive) setRatios({ ...r }); };
@@ -921,13 +921,19 @@ export default function Guide({ place: lite, onClose, variant = 'panel' }) {
     });
     return () => { alive = false; clearTimeout(t); };
   }, [pool]);
-  // Ordre des photos tel que choisi (pas de photo forcée en portrait) ; toutes au même format paysage :
-  // celui de la photo principale (3:2 si elle est en hauteur), recadrées au centre
+  // Ordre des photos tel que choisi. Format de chaque photo : une photo en hauteur garde son format
+  // portrait ; une photo en largeur garde le sien, sans dépasser la largeur de la photo principale
+  // (au-delà, recadrée au centre au format de la photo principale)
   const allImages = pool;
-  const coverRatio = useMemo(() => {
+  const mainRatio = useMemo(() => {
     const r = ratios && pool[0] ? ratios[pool[0].src] : null;
-    return r && r >= 1.15 ? Math.min(r, 2.1) : 1.5;
+    return r || 1.5;
   }, [ratios, pool]);
+  const ratioOf = (m, i) => {
+    const r = ratios ? ratios[m.src] : null;
+    if (i === 0 || !r) return mainRatio;
+    return r < 1 ? r : Math.min(r, Math.max(mainRatio, 1));
+  };
   // Défilement des photos de l'en-tête sans ouvrir la visionneuse (flèches discrètes au survol)
   const stripRef = useRef(null);
   const [stripEnds, setStripEnds] = useState({ start: true, end: false, idx: 0 });
@@ -1119,7 +1125,7 @@ export default function Guide({ place: lite, onClose, variant = 'panel' }) {
           {allImages.length ? (
             <div className="hero-strip-track" ref={stripRef} onScroll={updateStrip}>
               {allImages.map((m, i) => (
-                <button key={m.src} className="hero-strip-item hero-uni" style={{ aspectRatio: coverRatio }} onClick={() => setLightbox({ items: allImages, start: i })} aria-label={`Agrandir : ${m.caption}`}>
+                <button key={m.src} className="hero-strip-item hero-uni" style={{ aspectRatio: ratioOf(m, i) }} onClick={() => setLightbox({ items: allImages, start: i })} aria-label={`Agrandir : ${m.caption}`}>
                   <SafeImg src={sized(m.src, i < 3 ? 960 : 500)} alt={m.caption} fetchpriority={i === 0 ? 'high' : undefined} loading={i > 2 ? 'lazy' : undefined} decoding={i ? 'async' : undefined} />
                 </button>
               ))}
