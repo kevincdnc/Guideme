@@ -591,6 +591,8 @@ function MenuCount({ n, on }) {
   return <span className="tag-menu-count">{on && <Icon name="check" size={13} stroke={3} />}<b>{n}</b></span>;
 }
 const BAR_HIDDEN = ['plage'];
+// Raccourci temporaire (phase de test sur le Cap Sizun) : puce du territoire juste après « Tous ». À retirer ensuite.
+const FOCUS_ZONE = 'cap-sizun';
 function TagBar({ value, onChange, places, wrap, query, onQuery, visitedCount = 0, wantedCount = 0, statusInMenu = false, zone = null, onZone, legend = false, onLegend, prots = [], onProts, types = [], onTypes }) {
   const [open, setOpen] = useState(false);
   const moreRef = useRef(null);
@@ -647,6 +649,10 @@ function TagBar({ value, onChange, places, wrap, query, onQuery, visitedCount = 
   // Toutes les puces, dans l'ordre fixe ; la puce choisie passe en tête (en noir, alignée à gauche)
   const all = [
     { id: null, el: <button key="all" className={`tag ${!value && !types.length ? 'is-active' : ''}`} onClick={() => pick(null)} aria-pressed={!value && !types.length}>Tous</button> },
+    ...(() => { const f = REGIONS.find((r) => r.id === FOCUS_ZONE); if (!f) return []; const on = zone === FOCUS_ZONE; return [{ id: `focus-${f.id}`, el: (
+      <button key={`focus-${f.id}`} className={`tag tag--zone ${on ? 'is-active' : ''}`} onClick={() => onZone?.(on ? null : f)} aria-pressed={on} aria-label={on ? `Retirer le filtre ${f.label}` : undefined}>
+        <span className="tag-zone-flag"><TerritoryFlag region={f} /></span> {f.label}{on && <> <Icon name="close" size={13} stroke={2.6} /></>}
+      </button>) }]; })(),
     // Mobile : mes visités et ma to-do, juste après « Tous », en version compacte (icône + nombre)
     ...(((!statusInMenu && visitedCount > 0) || value === 'visited') ? [{ id: 'visited', el: (
       <button key="visited" className={`tag tag--visited tag--count ${value === 'visited' ? 'is-active' : ''}`} onClick={() => pick(value === 'visited' ? null : 'visited')} aria-pressed={value === 'visited'} aria-label={`${visitedCount} lieu${visitedCount > 1 ? 'x' : ''} visité${visitedCount > 1 ? 's' : ''}`}>
@@ -667,7 +673,7 @@ function TagBar({ value, onChange, places, wrap, query, onQuery, visitedCount = 
       </button>) })),
     // Grands pays (Léon, Cornouaille) toujours proposés ; le territoire choisi (grand pays ou pays) prend leur place, avec ×
     ...GRANDS_PAYS.map((g) => {
-      const on = zoneObj && (zoneObj.id === g.id || zoneObj.parent === g.id) ? zoneObj : null;
+      const on = zoneObj && zoneObj.id !== FOCUS_ZONE && (zoneObj.id === g.id || zoneObj.parent === g.id) ? zoneObj : null;
       return { id: `zone-${g.id}`, el: on ? (
         <button key={`zone-${g.id}`} className="tag tag--zone is-active" onClick={() => onZone?.(null)} aria-label={`Retirer le filtre ${on.label}`}>
           <span className="tag-zone-flag"><TerritoryFlag region={on} /></span> {on.label} <Icon name="close" size={13} stroke={2.6} />
