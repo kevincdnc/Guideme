@@ -129,7 +129,7 @@ export default {
     {
       year: 'XIXe s.',
       src: `${BASE}photos/phare-ar-men-gravure-1.webp`,
-      caption: "« Le Phare d'Ar-Men, sur la chaussée de Sein (Finistère) » : la tour en chantier, ses grues et sa passerelle, à côté d'un trois-mâts.",
+      caption: "« Le Phare d'Ar-Men, sur la chaussée de Sein (Finistère) » : la tour en chantier sur son rocher, ses grues et sa passerelle, au milieu des vagues ; un voilier passe tout près.",
       credit: 'Dessin de Sellier, gravure de presse illustrée, domaine public',
     },
   ],
