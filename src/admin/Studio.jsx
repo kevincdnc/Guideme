@@ -6,6 +6,7 @@ import logoSvg from '../assets/logo-guideme.svg?raw';
 import { readDrafts, writeDrafts, pick } from './drafts.js';
 import { readSettings, writeSettings, testAccess, publish, deployStatus } from './github.js';
 import { videoFromLink, hostOf } from '../lib/videoLink.js';
+import { rightsOf, RIGHTS } from '../lib/photoRights.js';
 import SpotsCompare from './SpotsCompare.jsx';
 import { enrichment } from './enrichment.js';
 import { sectionImages, imagePool } from '../lib/sectionImages.js';
@@ -192,7 +193,7 @@ function Fiches() {
 
           <Enrichment place={{ ...place, ...value }} />
 
-          <Group title="Photos" hint="Glisse les photos pour les réordonner : les 3 premières forment la couverture (la 2e en portrait)." changed={['hero', 'photos'].some((k) => !same(value[k], original[k]))}>
+          <Group title="Photos" hint="Glisse les photos pour les réordonner : la 1re est la photo principale. Pastille : vert libre de droits, orange à vérifier, rouge sous droits." changed={['hero', 'photos'].some((k) => !same(value[k], original[k]))}>
             <Photos value={value} onChange={(hero, photos) => update({ ...value, hero, photos, coverOrdered: true })} />
           </Group>
 
@@ -275,7 +276,7 @@ function Fiches() {
 // Glisser-déposer pour réordonner ; ajout par lien (Wikimedia Commons…) ou par fichier (redimensionné).
 function Photos({ value, onChange }) {
   const list = [
-    ...(value.hero?.src ? [{ src: value.hero.src, caption: value.hero.alt, credit: value.hero.credit, page: value.hero.page }] : []),
+    ...(value.hero?.src ? [{ src: value.hero.src, caption: value.hero.alt, credit: value.hero.credit, page: value.hero.page, ...(value.hero.rights ? { rights: value.hero.rights } : {}) }] : []),
     ...(value.photos || []),
   ];
   const [drag, setDrag] = useState(null);
@@ -284,7 +285,7 @@ function Photos({ value, onChange }) {
   const [url, setUrl] = useState('');
   const commit = (l) => {
     const [h, ...rest] = l;
-    onChange(h ? { src: h.src, alt: h.caption || '', credit: h.credit || '', ...(h.page ? { page: h.page } : {}) } : value.hero, rest);
+    onChange(h ? { src: h.src, alt: h.caption || '', credit: h.credit || '', ...(h.page ? { page: h.page } : {}), ...(h.rights ? { rights: h.rights } : {}) } : value.hero, rest);
   };
   const move = (from, to) => { if (from === to || from == null) return; const l = [...list]; const [x] = l.splice(from, 1); l.splice(to, 0, x); commit(l); setSel(to); };
   const addFile = (file) => {
@@ -301,13 +302,13 @@ function Photos({ value, onChange }) {
   };
   const cur = sel != null ? list[sel] : null;
   const edit = (k, v) => commit(list.map((x, i) => (i === sel ? { ...x, [k]: v } : x)));
-  const role = (i) => (i === 0 ? 'Principale' : i === 1 ? 'Couverture · portrait' : i === 2 ? 'Couverture' : null);
+  const role = (i) => (i === 0 ? 'Principale' : i < 3 ? 'Couverture' : null);
   return (
     <div className="st-photos">
       <div className="st-ph-grid" onDragOver={(e) => { if (e.dataTransfer.types.includes('Files')) e.preventDefault(); }}
         onDrop={(e) => { if (e.dataTransfer.files?.length) { e.preventDefault(); [...e.dataTransfer.files].forEach(addFile); } }}>
         {list.map((ph, i) => (
-          <figure key={ph.src + i} draggable className={`st-ph ${i < 3 ? 'is-cover' : ''} ${i === 1 ? 'is-portrait' : ''} ${over === i ? 'is-over' : ''} ${sel === i ? 'is-sel' : ''} ${drag === i ? 'is-drag' : ''}`}
+          <figure key={ph.src + i} draggable className={`st-ph ${i < 3 ? 'is-cover' : ''} ${over === i ? 'is-over' : ''} ${sel === i ? 'is-sel' : ''} ${drag === i ? 'is-drag' : ''}`}
             onDragStart={(e) => { setDrag(i); e.dataTransfer.effectAllowed = 'move'; }}
             onDragOver={(e) => { e.preventDefault(); setOver(i); }}
             onDragLeave={() => setOver((o) => (o === i ? null : o))}
@@ -316,6 +317,7 @@ function Photos({ value, onChange }) {
             onClick={() => setSel(i === sel ? null : i)}>
             <img src={ph.src} alt="" loading="lazy" />
             <span className="st-ph-n">{i + 1}</span>
+            {(() => { const r = rightsOf(ph); return <span className={`st-ph-rights is-${r.level}`} title={`${RIGHTS[r.level].label} · ${r.note}`} aria-label={RIGHTS[r.level].label} />; })()}
             {role(i) && <span className="st-ph-role">{role(i)}</span>}
             {ph.local && <span className="st-ph-local" title="Fichier ajouté depuis ton ordinateur : à exporter pour publication">local</span>}
             <button className="st-ph-x" title="Retirer cette photo" onClick={(e) => { e.stopPropagation(); if (confirm('Retirer cette photo de la fiche ?')) { commit(list.filter((_, j) => j !== i)); setSel(null); } }}>×</button>
@@ -338,6 +340,19 @@ function Photos({ value, onChange }) {
             <Text label="Crédit : auteur, licence" value={cur.credit} onChange={(v) => edit('credit', v)} />
             <Text label="Page source (facultatif)" value={cur.page} onChange={(v) => edit('page', v)} />
           </div>
+          {(() => { const r = rightsOf(cur); return (
+            <div className="st-ph-rights-row">
+              <span className={`st-ph-rights is-${r.level}`} /> <b>{RIGHTS[r.level].label}</b> <small>{r.note}</small>
+              <label className="st-field st-ph-rights-sel"><span>Droits</span>
+                <select value={cur.rights || ''} onChange={(e) => edit('rights', e.target.value || undefined)}>
+                  <option value="">Automatique</option>
+                  <option value="libre">Libre de droits (vert)</option>
+                  <option value="inconnu">À vérifier (orange)</option>
+                  <option value="protege">Sous droits (rouge)</option>
+                </select>
+              </label>
+            </div>
+          ); })()}
         </div>
       )}
     </div>

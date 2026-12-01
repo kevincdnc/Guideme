@@ -247,3 +247,14 @@ h1, h2, h3 { font-family: var(--font-title); margin: 0; letter-spacing: -0.02em;
 .st-hint-ok, .st-hint-err { margin: 0; font-size: 12.5px; font-weight: 600; }
 .st-hint-ok { color: #15803d; }
 .st-hint-err { color: #b45309; }
+
+/* Droits des photos : pastille discrète (vert libre, orange à vérifier, rouge sous droits) */
+.st-ph-rights { display: inline-block; width: 9px; height: 9px; border-radius: 50%; box-shadow: 0 0 0 2px rgba(255,255,255,.9); }
+.st-ph .st-ph-rights { position: absolute; left: 34px; top: 13px; z-index: 2; }
+.st-ph-rights.is-libre { background: #16a34a; }
+.st-ph-rights.is-inconnu { background: #f59e0b; }
+.st-ph-rights.is-protege { background: #dc2626; }
+.st-ph-rights-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; font-size: 13px; }
+.st-ph-rights-row small { color: var(--ink-3); }
+.st-ph-rights-sel { margin-left: auto; flex-direction: row !important; align-items: center; gap: 8px !important; }
+.st-ph-rights-sel select { width: auto; }

@@ -54,7 +54,7 @@ export const HERO_OVERRIDES = {
     { src: LOCAL('audierne-3.webp'), alt: "Les quais d'Audierne et le port de plaisance sur le Goyen", credit: TEAM },
   ],
   'menez-dregan': [
-    { src: LOCAL('menez-dregan-1.webp'), alt: "Un dolmen du site de Menez Dregan, à Plouhinec, illuminé de l'intérieur", credit: TEAM },
+    { src: LOCAL('menez-dregan-2.webp'), alt: "Le dolmen de Menez Dregan, à Plouhinec, au bord de la falaise face à l'océan", credit: TEAM },
     { src: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Plouhinec_-_M%C3%A9nez_Dr%C3%A9gan.jpg/1280px-Plouhinec_-_M%C3%A9nez_Dr%C3%A9gan.jpg", alt: "Le site de Menez Dregan à Plouhinec, au bord de la mer", credit: "Tilly antoine, CC BY-SA 4.0, Wikimedia Commons", page: "https://commons.wikimedia.org/wiki/File:Plouhinec_-_M%C3%A9nez_Dr%C3%A9gan.jpg" },
   ],
   'pointe-du-millier': { src: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/266_Pointe_du_Millier.jpg/1280px-266_Pointe_du_Millier.jpg", alt: "La pointe du Millier et la baie de Douarnenez", credit: "Moreau.henri, CC BY-SA 4.0, Wikimedia Commons", page: "https://commons.wikimedia.org/wiki/File:266_Pointe_du_Millier.jpg" },
