@@ -202,5 +202,36 @@ export default {
     "credit": "Photo fournie par GuideMe.bzh"
    }
   ]
+ },
+ "ile-de-sein": {
+  "hero": {
+   "src": "photos/studio/ile-de-sein-54127adce1.webp",
+   "alt": "Ile de sein 1",
+   "credit": "Photo fournie par GuideMe.bzh"
+  },
+  "photos": [
+   {
+    "src": "photos/studio/ile-de-sein-4c1cc5d012.webp",
+    "caption": "Julien-Amic_D4_3819_Com-BCHT_Web",
+    "credit": "Photo fournie par GuideMe.bzh"
+   },
+   {
+    "src": "photos/studio/ile-de-sein-732808fe0c.webp",
+    "caption": "622b5faa08209_sein",
+    "credit": "Photo fournie par GuideMe.bzh"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Aerial_image_of_%C3%8Ele-de-Sein_%28view_from_the_southeast%29.jpg/1280px-Aerial_image_of_%C3%8Ele-de-Sein_%28view_from_the_southeast%29.jpg",
+    "caption": "L'île de Sein vue du ciel, étroite et plate au milieu des récifs",
+    "credit": "Carsten Steger, CC BY-SA 4.0, Wikimedia Commons"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/SNS060_Ville_de_Paris.jpg/1280px-SNS060_Ville_de_Paris.jpg",
+    "caption": "Le canot tous temps Ville de Paris, en service de 1980 à 2017.",
+    "credit": "Raphodon, CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:SNS060_Ville_de_Paris.jpg"
+   }
+  ],
+  "coverOrdered": true
  }
 };
