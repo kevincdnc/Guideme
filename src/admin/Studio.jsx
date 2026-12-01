@@ -5,6 +5,7 @@ import { PLACES, REGIONS, TAGS } from '../data/places.js';
 import logoSvg from '../assets/logo-guideme.svg?raw';
 import { readDrafts, writeDrafts, pick } from './drafts.js';
 import { readSettings, writeSettings, testAccess, publish, deployStatus } from './github.js';
+import { videoFromLink, hostOf } from '../lib/videoLink.js';
 import SpotsCompare from './SpotsCompare.jsx';
 import { enrichment } from './enrichment.js';
 import { sectionImages, imagePool } from '../lib/sectionImages.js';
@@ -195,6 +196,10 @@ function Fiches() {
             <Photos value={value} onChange={(hero, photos) => update({ ...value, hero, photos, coverOrdered: true })} />
           </Group>
 
+          <Group title="Vidéos" hint="Colle le lien d'une vidéo YouTube, Vimeo, Facebook ou Dailymotion : elle s'affiche en fin de fiche, avec le lecteur officiel." changed={!same(value.videos, original.videos)}>
+            <Videos items={value.videos || []} onChange={(v) => set('videos', v)} />
+          </Group>
+
           <Group title="Chiffres clés" hint="Les 3 premiers s'affichent en compteurs." changed={!same(value.facts, original.facts)}>
             <List items={value.facts} onChange={(v) => set('facts', v)} empty={{ value: '', label: '' }}
               fields={[{ k: 'value', label: 'Chiffre', w: 140 }, { k: 'label', label: 'Libellé' }, { k: 'info', label: 'Bulle d\'info (facultatif)' }]} />
@@ -335,6 +340,48 @@ function Photos({ value, onChange }) {
           </div>
         </div>
       )}
+    </div>
+  );
+}
+
+/* ---------------------------------------------------------------- Vidéos */
+// Ajout par lien (converti en lecteur officiel intégrable), titre, légende, auteur et date pour chaque vidéo
+function Videos({ items, onChange }) {
+  const [url, setUrl] = useState('');
+  const found = videoFromLink(url);
+  const edit = (i, k, v) => onChange(items.map((x, j) => (j === i ? { ...x, [k]: v } : x)));
+  const move = (i, d) => { const a = [...items]; const [x] = a.splice(i, 1); a.splice(i + d, 0, x); onChange(a); };
+  return (
+    <div className="st-videos">
+      {items.map((v, i) => (
+        <div key={(v.embed || v.title) + i} className="st-video">
+          <div className="st-video-th">
+            {v.poster ? <img src={v.poster} alt="" loading="lazy" /> : <span>{v.embed ? hostOf(v.embed) : 'Fichier vidéo'}</span>}
+          </div>
+          <div className="st-video-body">
+            <div className="st-row">
+              <Text label="Titre" value={v.title} onChange={(x) => edit(i, 'title', x)} />
+              <Text label="Lien de la page (bouton « Voir sur … »)" value={v.page} onChange={(x) => edit(i, 'page', x)} />
+            </div>
+            <Text label="Légende : ce qu'on y voit, le contexte" value={v.caption} area onChange={(x) => edit(i, 'caption', x)} />
+            <Text label="Auteur, chaîne ou source, date (ex. : France 3 Bretagne, 2019)" value={v.credit} onChange={(x) => edit(i, 'credit', x)} />
+          </div>
+          <div className="st-li-tools">
+            <button disabled={i === 0} onClick={() => move(i, -1)} title="Monter">↑</button>
+            <button disabled={i === items.length - 1} onClick={() => move(i, 1)} title="Descendre">↓</button>
+            <button onClick={() => { if (confirm('Retirer cette vidéo de la fiche ?')) onChange(items.filter((_, j) => j !== i)); }} title="Retirer">×</button>
+          </div>
+        </div>
+      ))}
+      <div className="st-row st-ph-url">
+        <Text label="Ajouter une vidéo : colle son lien (YouTube, Vimeo, Facebook, Dailymotion)" value={url} onChange={setUrl} />
+        <button className="st-btn st-btn--ghost" disabled={!found}
+          onClick={() => { const { host, ...v } = found; onChange([...items, { title: '', caption: '', credit: '', ...v }]); setUrl(''); }}>
+          Ajouter
+        </button>
+      </div>
+      {url && !found && <p className="st-hint-err">Lien non reconnu : colle l'adresse de la vidéo telle qu'elle apparaît dans ton navigateur.</p>}
+      {found && <p className="st-hint-ok">Vidéo {found.host} reconnue{found.vertical ? ' (format vertical)' : ''} : pense à lui donner un titre et une légende.</p>}
     </div>
   );
 }

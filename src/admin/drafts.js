@@ -2,7 +2,7 @@
 // appliquées au site en mode aperçu (?preview=1) avant d'être publiées.
 export const DRAFTS_KEY = 'guideme:studio:drafts';
 // Champs modifiables depuis le studio
-export const EDIT_KEYS = ['title', 'shortTitle', 'commune', 'tags', 'teaser', 'facts', 'funFact', 'records', 'sections', 'hero', 'photos', 'coverOrdered', 'practical', 'sources'];
+export const EDIT_KEYS = ['title', 'shortTitle', 'commune', 'tags', 'teaser', 'facts', 'funFact', 'records', 'sections', 'hero', 'photos', 'coverOrdered', 'videos', 'practical', 'sources'];
 
 export function readDrafts() {
   try { return JSON.parse(localStorage.getItem(DRAFTS_KEY) || '{}'); } catch { return {}; }

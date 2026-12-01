@@ -23,6 +23,7 @@ import { useLinkify, go } from './links.jsx';
 import { nearbyPlaces } from '../data/links.js';
 import FINISTERE_MASK from '../data/finistere.json';
 import { mediaInfo } from '../lib/mediaInfo.js';
+import { hostOf } from '../lib/videoLink.js';
 
 // Texte lu à voix haute : titre, puis chaque paragraphe et chaque anecdote.
 function buildBlocks(place) {
@@ -167,9 +168,9 @@ function EmbedVideo({ v }) {
   const [on, setOn] = useState(false);
   if (on) return <iframe className="video-embed" src={v.embed} title={v.title} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen loading="lazy" />;
   return (
-    <button type="button" className="video-embed video-facade" onClick={() => setOn(true)} aria-label={`Lire la vidéo : ${v.title}`}>
+    <button type="button" className="video-embed video-facade" style={v.poster ? { backgroundImage: `linear-gradient(rgba(0,0,0,.25), rgba(0,0,0,.35)), url(${v.poster})`, backgroundSize: 'cover', backgroundPosition: 'center' } : undefined} onClick={() => setOn(true)} aria-label={`Lire la vidéo : ${v.title}`}>
       <span className="video-facade-play"><Icon name="play" size={22} /></span>
-      <span className="video-facade-note">{/vimeo/.test(v.embed) ? 'Lecteur Vimeo' : /youtube/.test(v.embed) ? 'Lecteur YouTube' : 'Lecteur Facebook'}, chargé au clic</span>
+      <span className="video-facade-note">Lecteur {hostOf(v.embed)}, chargé au clic</span>
     </button>
   );
 }
@@ -816,7 +817,9 @@ function MediaTabs({ place, onOpen }) {
           {videos.map((v) => (
             <figure key={v.title} className={`video${v.vertical ? ' video--vertical' : ''}`}>
               {v.embed ? <EmbedVideo v={v} /> : <video controls preload="none" poster={v.poster} playsInline>{v.sources.map((x) => <source key={x.src} src={x.src} type={x.type} />)}</video>}
-              <figcaption><strong>{v.title}</strong><span>{v.caption}</span><a href={v.page} target="_blank" rel="noreferrer" className="credit-link">{v.credit} <Icon name="external" size={12} /></a></figcaption>
+              <figcaption><strong>{v.title}</strong>{v.caption && <span>{v.caption}</span>}
+                {v.embed && v.credit && !/^Voir /.test(v.credit) && <small className="video-credit">{v.credit}</small>}
+                {v.page && <a href={v.page} target="_blank" rel="noreferrer" className="credit-link">{v.embed ? (/^Voir /.test(v.credit || '') ? v.credit : `Voir sur ${hostOf(v.embed)}`) : v.credit} <Icon name="external" size={12} /></a>}</figcaption>
             </figure>
           ))}
         </div>
