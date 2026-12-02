@@ -4405,3 +4405,4 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .tag.tag--sm .tag-zone-flag { width: 20px; }
 .tag.tag--sm .lux-logo { width: 15px; height: 15px; }
 .tag.tag--sm.is-active em { background: rgba(255,255,255,.2) !important; color: #fff !important; }
+.sheet-head.lux-head { margin: 0 16px 10px !important; }
