@@ -1162,30 +1162,61 @@ export default function App() {
   const [sheet, setSheet] = useState('map');
   const [deskView, setDeskView] = useState(LIST_UX ? 'list' : 'map'); // ordinateur : carte ou liste
   const listUx = deskView === 'list' ? (LIST_UX || 'c1') : null; // mode liste retenu : C1 (filtres à gauche)
-  const dragY = useRef(null);
+  // Feuille façon iOS : elle suit le doigt, puis se cale (ou se referme) avec une courbe « ressort » ;
+  // ouverture et fermeture animées. Les animations sont coupées si l'appareil demande moins de mouvement.
+  const SPRING = 'cubic-bezier(.32,.72,0,1)';
+  const reduced = typeof window !== 'undefined' && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+  const setT = (y, ms = 0) => { const el = railWrapRef.current; if (!el) return; el.style.transition = ms ? `transform ${ms}ms ${SPRING}` : 'none'; el.style.transform = y ? `translateY(${y}px)` : ''; };
+  const openSheet = () => { setT(0); setSheet('list'); };
+  const closeSheet = () => {
+    const el = railWrapRef.current;
+    if (!el || reduced) { setT(0); setSheet('map'); return; }
+    setT(el.offsetHeight, 340);
+    setTimeout(() => { setT(0); setSheet('map'); }, 330);
+  };
+  const toggleSheet = () => (sheet === 'list' ? closeSheet() : openSheet());
+  const drag = useRef(null);
+  const startDrag = (y, x, mode) => { drag.current = { y0: y, x0: x, t0: Date.now(), dy: 0, mode, active: false }; };
+  const moveDrag = (y, x, e) => {
+    const d = drag.current; if (!d) return;
+    const dy = y - d.y0, dx = x - d.x0;
+    if (!d.active) {
+      if (Math.abs(dx) > 12 && Math.abs(dx) > Math.abs(dy)) { drag.current = null; return; } // glissé horizontal : carrousel
+      if (Math.abs(dy) < 8) return;
+      if (d.mode === 'list' && dy < 0) { drag.current = null; return; } // dans la liste, on ne tire que vers le bas
+      d.active = true;
+    }
+    d.dy = dy;
+    if (e?.cancelable) e.preventDefault();
+    // carte : on tire vers le haut avec un léger effet élastique ; liste : la feuille suit le doigt vers le bas
+    setT(d.mode === 'map' ? Math.max(-90, Math.min(0, dy * 0.45)) : Math.max(0, dy));
+  };
+  const endDrag = () => {
+    const d = drag.current; drag.current = null;
+    if (!d || !d.active) return false;
+    const v = d.dy / Math.max(1, Date.now() - d.t0); // px / ms
+    if (d.mode === 'map') { if (d.dy < -36 || v < -0.4) openSheet(); else setT(0, 320); }
+    else if (d.dy > 110 || v > 0.55) closeSheet(); else setT(0, 380);
+    return true;
+  };
   const dragged = useRef(false);
   const sheetDrag = {
-    onPointerDown: (e) => { dragY.current = e.clientY; dragged.current = false; },
-    onPointerUp: (e) => {
-      if (dragY.current == null) return;
-      const dy = e.clientY - dragY.current; dragY.current = null;
-      if (Math.abs(dy) > 24) { dragged.current = true; setSheet(dy < 0 ? 'list' : 'map'); }
-    },
-    onClick: () => { if (!dragged.current) setSheet((v) => (v === 'list' ? 'map' : 'list')); dragged.current = false; },
+    onTouchStart: (e) => { e.stopPropagation(); dragged.current = false; startDrag(e.touches[0].clientY, e.touches[0].clientX, sheet); },
+    onTouchMove: (e) => { e.stopPropagation(); moveDrag(e.touches[0].clientY, e.touches[0].clientX, e); },
+    onTouchEnd: (e) => { e.stopPropagation(); dragged.current = endDrag(); },
+    onClick: () => { if (!dragged.current) toggleSheet(); dragged.current = false; },
   };
-  // Panneau du bas : un glissé vers le haut n'importe où sur le panneau (pas seulement la poignée) ouvre la liste ;
-  // un glissé horizontal reste réservé au carrousel des spots
-  const swipe = useRef(null);
+  // Panneau du bas : on peut le tirer vers le haut depuis n'importe où (le glissé horizontal reste au carrousel)
   const panelSwipe = {
-    onTouchStart: (e) => { if (e.target.closest('.tag-menu')) return; const t = e.touches[0]; swipe.current = { x: t.clientX, y: t.clientY }; },
-    onTouchMove: (e) => { const s0 = swipe.current; if (!s0) return; const t = e.touches[0]; const dx = t.clientX - s0.x; const dy = t.clientY - s0.y;
-      if (dy < -28 && Math.abs(dy) > Math.abs(dx) * 1.2) { swipe.current = null; setSheet('list'); } else if (Math.abs(dx) > 20) swipe.current = null; },
-    onTouchEnd: () => { swipe.current = null; },
+    onTouchStart: (e) => { if (e.target.closest('.tag-menu')) return; startDrag(e.touches[0].clientY, e.touches[0].clientX, 'map'); },
+    onTouchMove: (e) => moveDrag(e.touches[0].clientY, e.touches[0].clientX, e),
+    onTouchEnd: () => { endDrag(); },
   };
-  const listY = useRef(null);
+  // Liste : en haut de liste, tirer vers le bas fait descendre la feuille sous le doigt
   const sheetListDrag = {
-    onTouchStart: (e) => { listY.current = e.currentTarget.scrollTop <= 0 ? e.touches[0].clientY : null; },
-    onTouchEnd: (e) => { if (listY.current != null && e.changedTouches[0].clientY - listY.current > 70) setSheet('map'); listY.current = null; },
+    onTouchStart: (e) => { const list = e.currentTarget.querySelector('.sheet-list'); const inList = list?.contains(e.target); if ((!inList || list.scrollTop <= 0) && !e.target.closest('.tag-menu')) startDrag(e.touches[0].clientY, e.touches[0].clientX, 'list'); },
+    onTouchMove: (e) => moveDrag(e.touches[0].clientY, e.touches[0].clientX, e),
+    onTouchEnd: () => { endDrag(); },
   };
   const handleRailScroll = () => {
     clearTimeout(onRailScroll.current);
@@ -1368,7 +1399,7 @@ export default function App() {
 
       {!desktop && !place && (
         // Mobile : cartes en carrousel sur la carte ; la poignée (ou un glissé vers le haut) ouvre la liste en feuille
-        <div className={`rail-wrap ${sheet === 'list' ? 'is-list' : ''}`} ref={railWrapRef} {...(sheet === 'map' ? panelSwipe : {})}>
+        <div className={`rail-wrap ${sheet === 'list' ? 'is-list' : ''}`} ref={railWrapRef} {...(sheet === 'map' ? panelSwipe : sheetListDrag)}>
           <button className="sheet-handle" aria-label={sheet === 'list' ? 'Revenir à la carte' : `Afficher la liste (${visible.length})`} aria-expanded={sheet === 'list'} {...sheetDrag}><i /></button>
           {sheet === 'list' && <p className="sidebar-sub sheet-sub"><b>{visible.length}</b> {listLabel({ tag, types, prots, zone, n: visible.length, query })}{!tag && !types.length && !prots.length && !zone && !query?.trim() && !legend && <> <span className="sidebar-made">made in Penn-ar-Bed</span></>}</p>}
           <TagBar value={tag} onChange={changeTag} places={PLACES} visitedCount={allVisited.length} wantedCount={wanted.length} query={query} onQuery={setQuery} zone={zone} onZone={changeZone} legend={legend} onLegend={setLegend} prots={prots} onProts={changeProts} types={types} onTypes={changeTypes} />
@@ -1379,7 +1410,7 @@ export default function App() {
               ))}
             </div>
           ) : (
-            <div className="sheet-list" {...sheetListDrag}>
+            <div className="sheet-list">
               {visible.length === 0 && <p className="sidebar-empty">Aucun spot ne correspond.</p>}
               {/* dans la liste, toucher un lieu ouvre directement sa fiche */}
               {/* du plus légendaire au moins exceptionnel, comme sur ordinateur */}

@@ -4479,3 +4479,21 @@ details.sources[open] > summary { margin-bottom: 8px; }
 
 /* Territoire terminé (100 %) : pastille verte avec un check */
 .terr-crown { background: #22c55e !important; color: #fff !important; display: grid !important; place-items: center; font-size: 0 !important; }
+
+/* Mobile : animations façon iOS (courbe « ressort »), sans changer l'interface */
+@media (max-width: 899px) {
+  .rail-wrap.is-list { animation: sheetUpIOS .46s cubic-bezier(.32,.72,0,1) backwards !important; will-change: transform; }
+  @keyframes sheetUpIOS { from { transform: translateY(58%); } to { transform: none; } }
+  .rail-wrap:not(.is-list) { animation: panelInIOS .38s cubic-bezier(.32,.72,0,1) backwards; will-change: transform; }
+  @keyframes panelInIOS { from { transform: translateY(40px); } to { transform: none; } }
+  .topbar .progress-menu.progress-menu--sheet, .topbar .profile-menu { transform-origin: top right; animation: popIOS .34s cubic-bezier(.32,.72,0,1) both !important; }
+  @keyframes popIOS { from { transform: scale(.94) translateY(-6px); opacity: 0; } to { transform: none; opacity: 1; } }
+  .rail-wrap .tag-menu { transform-origin: top center; animation: popIOS .3s cubic-bezier(.32,.72,0,1) both !important; }
+  .map .gm-marker.is-available.is-pop .gm-marker-label { transform-origin: bottom center; animation: popoverIOS .26s cubic-bezier(.32,.72,0,1) backwards; }
+  @keyframes popoverIOS { from { opacity: 0; } to { opacity: 1; } }
+  button, [role="button"] { -webkit-tap-highlight-color: transparent; }
+  .place-card:active, .tag:active, .pc-flag:active { transform: scale(.97); transition: transform .12s ease; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rail-wrap, .rail-wrap.is-list, .topbar .progress-menu, .topbar .profile-menu, .rail-wrap .tag-menu, .map .gm-marker.is-pop .gm-marker-label { animation: none !important; }
+}
