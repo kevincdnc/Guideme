@@ -4329,3 +4329,29 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .list-view-in { max-width: 860px; margin: 0 auto; padding: 76px 32px 64px; }
 .list-view-head { margin: 0 0 8px; font-size: 15px; color: var(--ink-3); }
 .list-view-head b { font-family: var(--font-title); font-size: 20px; color: var(--ink); margin-right: 4px; }
+
+/* Maquettes du mode liste (?liste=a|b|c) */
+.lux-kicker { margin: 8px 0 10px; font: 700 11px var(--font); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+.lux-toc, .lux-filters { padding: 18px 20px 40px; display: flex; flex-direction: column; gap: 4px; }
+.lux-toc-g { margin-bottom: 10px; }
+.lux-toc-gh { display: flex; align-items: center; gap: 10px; width: 100%; padding: 10px 10px; border-radius: 10px; border: 0; background: none; font: 800 19px var(--font-title); color: var(--ink); cursor: pointer; text-align: left; }
+.lux-toc-r { display: flex; align-items: center; gap: 10px; width: 100%; padding: 8px 10px 8px 22px; border-radius: 8px; border: 0; background: none; font: 600 14.5px var(--font); color: var(--ink-2); cursor: pointer; text-align: left; }
+.lux-toc-gh:hover, .lux-toc-r:hover { background: #f0eee8; }
+.lux-toc em, .lux-filters em { margin-left: auto; font-style: normal; font: 600 12px var(--font); color: var(--ink-3); background: #eef0f3; border-radius: 99px; padding: 1px 8px; }
+.lux-dot { width: 22px; display: inline-flex; justify-content: center; } .lux-dot::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: var(--y-500); }
+.lux-progress { margin-top: 14px; padding: 14px; border-radius: 12px; background: #111; color: rgba(255,255,255,.8); font-size: 13.5px; } .lux-progress b { color: var(--y-400); font-size: 16px; }
+.lux-filters h3 { margin: 16px 0 4px; font: 700 13px var(--font); color: var(--ink); }
+.lux-check { display: flex; align-items: center; gap: 9px; width: 100%; padding: 7px 8px; border-radius: 8px; border: 0; background: none; font: 600 14px var(--font); color: var(--ink-2); cursor: pointer; text-align: left; }
+.lux-check:hover { background: #f0eee8; }
+.lux-check > i { flex: 0 0 16px; height: 16px; border-radius: 5px; border: 1.5px solid #c9c6bd; background: #fff; }
+.lux-check.is-on { color: var(--ink); } .lux-check.is-on > i { background: #111; border-color: #111; box-shadow: inset 0 0 0 3px #fff; }
+.lux-check--sub { padding-left: 34px; font-weight: 500; font-size: 13.5px; }
+.lux-logo { display: inline-flex; width: 18px; height: 18px; } .lux-logo svg { width: 100%; height: 100%; }
+.lux-bar { position: sticky; top: 0; z-index: 3; margin: 0 -32px 14px; padding: 14px 32px 12px; background: rgba(251,250,246,.94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+.list-view.lux-a .list-view-in, .list-view.lux-c .list-view-in { padding-top: 70px; }
+.list-view.lux-b .list-view-in { max-width: 1180px; padding-top: 14px; }
+.lux-b-top { display: flex; align-items: center; gap: 14px; height: 64px; margin-bottom: 4px; padding: 0 16px; border-radius: 12px; background: #111; }
+.lux-b-top > :first-child { margin-right: auto; }
+.lux-title { margin: 4px 0 12px; font: 800 26px var(--font-title); }
+.list-view.lux-b .glist-items { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.list-view.lux-b .view-toggle--desk { top: 26px; }
