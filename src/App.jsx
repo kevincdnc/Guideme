@@ -596,7 +596,7 @@ function MenuCount({ n, on }) {
 }
 const BAR_HIDDEN = ['plage'];
 // Raccourci temporaire (phase de test sur le Cap Sizun) : puce du territoire juste après « Tous ». À retirer ensuite.
-const FOCUS_ZONE = 'cap-sizun';
+const FOCUS_ZONE = null; // tag temporaire d'un territoire (ex. 'cap-sizun') juste après « Tous » ; null = aucun
 // Maquette C2 : vignette photo (photo en haut, titre, commune, médailles), boutons to-do / visité sur la photo
 function PlaceTile({ place, onOpen, visited, onToggleVisited, wanted, onToggleWanted, eager }) {
   return (
@@ -636,7 +636,7 @@ function GroupedList({ places, render }) {
   );
 }
 
-function TagBar({ value, onChange, places, wrap, query, onQuery, visitedCount = 0, wantedCount = 0, statusInMenu = false, zone = null, onZone, legend = false, onLegend, prots = [], onProts, types = [], onTypes }) {
+function TagBar({ value, onChange, places, wrap, activeOnly = false, twoRows = false, query, onQuery, visitedCount = 0, wantedCount = 0, statusInMenu = false, zone = null, onZone, legend = false, onLegend, prots = [], onProts, types = [], onTypes }) {
   const [open, setOpen] = useState(false);
   const moreRef = useRef(null);
   const menuRef = useRef(null);
@@ -715,7 +715,7 @@ function TagBar({ value, onChange, places, wrap, query, onQuery, visitedCount = 
         <span className="tag-prot-logo"><Logo type={g.key} dark /></span> {g.label} <Icon name="close" size={13} stroke={2.6} />
       </button>) })),
     // Grands pays (Léon, Cornouaille) toujours proposés ; le territoire choisi (grand pays ou pays) prend leur place, avec ×
-    ...GRANDS_PAYS.map((g) => {
+    ...[...GRANDS_PAYS].sort((a, b) => (a.id === 'cornouaille' ? -1 : b.id === 'cornouaille' ? 1 : 0)).map((g) => {
       const on = zoneObj && zoneObj.id !== FOCUS_ZONE && (zoneObj.id === g.id || zoneObj.parent === g.id) ? zoneObj : null;
       return { id: `zone-${g.id}`, el: on ? (
         <button key={`zone-${g.id}`} className="tag tag--zone is-active" onClick={() => onZone?.(null)} aria-label={`Retirer le filtre ${on.label}`}>
@@ -756,11 +756,24 @@ function TagBar({ value, onChange, places, wrap, query, onQuery, visitedCount = 
     document.addEventListener('pointerdown', close);
     return () => document.removeEventListener('pointerdown', close);
   }, [open]);
+  // Liste (ordinateur) : seulement les filtres actifs, au-dessus des résultats ; rien si aucun filtre
+  if (activeOnly) {
+    const on = items.filter((it) => it.id !== null && String(it.el.props.className || '').includes('is-active'));
+    if (!on.length) return null;
+    return <div className="tagbar-wrap is-wrap is-active-only"><div className="tagbar" role="toolbar" aria-label="Filtres actifs">{on.map((it) => it.el)}</div></div>;
+  }
+  // Accueil (ordinateur) : 1re ligne « Tous » + territoires, 2e ligne les types (qui défilent) puis « + » en bout de ligne
+  const typeIds = new Set(used.map((t) => t.id));
+  const rows = twoRows && wrap;
   return (
-    <div className={`tagbar-wrap ${wrap ? 'is-wrap' : ''}`} ref={boxRef}>
+    <div className={`tagbar-wrap ${wrap ? 'is-wrap' : ''} ${rows ? 'is-rows' : ''}`} ref={boxRef}>
       <div className="tagbar" role="toolbar" aria-label="Filtrer par catégorie" ref={barRef}>
-        {items.map((it) => it.el)}
-        {wrap && (
+        {rows ? <>
+          {items.filter((it) => !typeIds.has(it.id)).map((it) => it.el)}
+          <div className="tag-row2"><div className="tag-row2-scroll">{items.filter((it) => typeIds.has(it.id)).map((it) => it.el)}</div>
+            <button ref={moreRef} className={`tag tag-plus ${open || query ? 'is-open' : ''}`} onClick={() => setOpen((o) => !o)} aria-label="Toutes les catégories" aria-expanded={open}><Icon name="plus" size={15} stroke={2.4} /></button></div>
+        </> : items.map((it) => it.el)}
+        {wrap && !rows && (
           <button ref={moreRef} className={`tag tag-plus ${open || query ? 'is-open' : ''}`} onClick={() => setOpen((o) => !o)} aria-label="Toutes les catégories" aria-expanded={open}>
             <Icon name="plus" size={15} stroke={2.4} />
           </button>
@@ -1379,9 +1392,9 @@ export default function App() {
               <h3>Territoires</h3>
               {GRANDS_PAYS.map((g) => (
                 <div key={g.id} className="lux-chips">
-                  <button className={`tag tag--sm tag--zone ${zone === g.id ? 'is-active' : ''}`} onClick={() => changeZone(zone === g.id ? null : g)}><span className="tag-zone-flag"><TerritoryFlag region={g} /></span>{g.label}<em>{PLACES.filter((p) => g.pays.some((r) => r.ids.includes(p.id))).length}</em></button>
+                  <button className={`tag tag--sm tag--zone ${zone === g.id ? 'is-active' : ''}`} onClick={() => changeZone(zone === g.id ? null : g)}><span className="tag-zone-flag"><TerritoryFlag region={g} /></span>{g.label}</button>
                   {g.pays.filter((r) => r.ids.some((id) => PLACES.find((p) => p.id === id))).map((r) => (
-                    <button key={r.id} className={`tag tag--sm ${r.flag ? 'tag--zone' : ''} ${zone === r.id ? 'is-active' : ''}`} onClick={() => changeZone(zone === r.id ? null : r)}>{r.flag && <span className="tag-zone-flag"><TerritoryFlag region={r} /></span>}{r.label}<em>{r.ids.filter((id) => PLACES.find((p) => p.id === id)).length}</em></button>
+                    <button key={r.id} className={`tag tag--sm ${r.flag ? 'tag--zone' : ''} ${zone === r.id ? 'is-active' : ''}`} onClick={() => changeZone(zone === r.id ? null : r)}>{r.flag && <span className="tag-zone-flag"><TerritoryFlag region={r} /></span>}{r.label}</button>
                   ))}
                 </div>
               ))}
@@ -1389,13 +1402,13 @@ export default function App() {
               <div className="lux-chips">
                 <button className={`tag tag--sm ${legend ? 'is-active' : ''}`} onClick={() => setLegend(!legend)}><TypeIcon name="legende" size={14} />Légendaires</button>
                 {TAGS.filter((t) => t.id !== 'legende' && PLACES.some((p) => p.tags?.includes(t.id))).map((t) => (
-                  <button key={t.id} className={`tag tag--sm ${types.includes(t.id) ? 'is-active' : ''}`} onClick={() => changeTypes(types.includes(t.id) ? types.filter((x) => x !== t.id) : [...types, t.id])}><TypeIcon name={t.type} size={14} />{t.label}<em>{PLACES.filter((p) => p.tags?.includes(t.id)).length}</em></button>
+                  <button key={t.id} className={`tag tag--sm ${types.includes(t.id) ? 'is-active' : ''}`} onClick={() => changeTypes(types.includes(t.id) ? types.filter((x) => x !== t.id) : [...types, t.id])}><TypeIcon name={t.type} size={14} />{t.label}</button>
                 ))}
               </div>
               <h3>Distinctions</h3>
               <div className="lux-chips">
                 {PROT_GROUPS.filter((g) => PLACES.some((p) => protKeysOf(p).includes(g.key))).map((g) => (
-                  <button key={g.key} className={`tag tag--sm ${prots.includes(g.key) ? 'is-active' : ''}`} onClick={() => changeProts(prots.includes(g.key) ? prots.filter((k) => k !== g.key) : [...prots, g.key])}><span className="lux-logo"><Logo type={g.key} dark={prots.includes(g.key)} /></span>{g.label}<em>{PLACES.filter((p) => protKeysOf(p).includes(g.key)).length}</em></button>
+                  <button key={g.key} className={`tag tag--sm ${prots.includes(g.key) ? 'is-active' : ''}`} onClick={() => changeProts(prots.includes(g.key) ? prots.filter((k) => k !== g.key) : [...prots, g.key])}><span className="lux-logo"><Logo type={g.key} dark={prots.includes(g.key)} /></span>{g.label}</button>
                 ))}
               </div>
             </div>
@@ -1403,7 +1416,7 @@ export default function App() {
           <div className="sidebar-intro">
             <h1>Connais-tu vraiment le Finistère ?</h1>
           </div>
-          <TagBar value={tag} onChange={changeTag} places={PLACES} visitedCount={allVisited.length} wantedCount={wanted.length} query={query} onQuery={setQuery} statusInMenu wrap zone={zone} onZone={changeZone} legend={legend} onLegend={setLegend} prots={prots} onProts={changeProts} types={types} onTypes={changeTypes} />
+          <TagBar value={tag} onChange={changeTag} places={PLACES} visitedCount={allVisited.length} wantedCount={wanted.length} query={query} onQuery={setQuery} statusInMenu wrap twoRows zone={zone} onZone={changeZone} legend={legend} onLegend={setLegend} prots={prots} onProts={changeProts} types={types} onTypes={changeTypes} />
           {/* Au défilement : barre de tags sur une ligne (défilante), collée en haut comme avant */}
           {desktop && (
             <div className={`tagbar-float ${tagsFloat ? 'is-on' : ''}`} aria-hidden={!tagsFloat} inert={tagsFloat ? undefined : ''}>
@@ -1453,7 +1466,7 @@ export default function App() {
                 {(listUx === 'a' || listUx === 'b' || listUx === 'c1') && (
                   <div className="lux-bar">
                     {listUx === 'b' && <h1 className="lux-title">Connais-tu vraiment le Finistère ?</h1>}
-                    <TagBar value={tag} onChange={changeTag} places={PLACES} visitedCount={allVisited.length} wantedCount={wanted.length} query={query} onQuery={setQuery} statusInMenu wrap zone={zone} onZone={changeZone} legend={legend} onLegend={setLegend} prots={prots} onProts={changeProts} types={types} onTypes={changeTypes} />
+                    <TagBar value={tag} onChange={changeTag} places={PLACES} visitedCount={allVisited.length} wantedCount={wanted.length} query={query} onQuery={setQuery} statusInMenu wrap activeOnly={listUx === 'c1'} zone={zone} onZone={changeZone} legend={legend} onLegend={setLegend} prots={prots} onProts={changeProts} types={types} onTypes={changeTypes} />
                   </div>
                 )}
                 {listUx === 'c1' ? (() => { const all = !tag && !types.length && !prots.length && !zone && !query?.trim() && !legend; return (

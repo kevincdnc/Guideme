@@ -4631,3 +4631,22 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .guide-credit { margin-top: 0 !important; padding-top: 20px !important; padding-bottom: 0 !important; }
 .guide-end { height: calc(83px + var(--safe-bottom)) !important; }
 @media (min-width: 900px) { .guide-end { height: 88px !important; } }
+
+/* =====================================================================
+   Ordinateur : accueil sur 2 lignes de tags ; mode liste épuré
+   ===================================================================== */
+/* Accueil : 1re ligne « Tous » + territoires ; 2e ligne les types qui défilent (le dernier se devine) et « + » au bout */
+.tagbar-wrap.is-rows .tag-row2 { flex: 0 0 100%; display: flex; align-items: center; gap: 6px; min-width: 0; }
+.tagbar-wrap.is-rows .tag-row2-scroll { flex: 1; min-width: 0; display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none;
+  -webkit-mask-image: linear-gradient(90deg, #000 82%, transparent); mask-image: linear-gradient(90deg, #000 82%, transparent); }
+.tagbar-wrap.is-rows .tag-row2-scroll::-webkit-scrollbar { display: none; }
+.tagbar-wrap.is-rows .tag-row2-scroll .tag { flex: none; }
+.tagbar-wrap.is-rows .tag-row2 .tag-plus { flex: none; }
+/* Liste : au-dessus des résultats, seulement les filtres actifs, sans filet de séparation */
+.list-view.lux-c1 .lux-bar { border-bottom: 0 !important; background: none !important; backdrop-filter: none !important; padding-top: 0 !important; padding-bottom: 0 !important; }
+.list-view.lux-c1 .lux-bar:empty { display: none; }
+.list-view.lux-c1 .lux-sub { margin-top: 20px !important; }
+/* Filtres de gauche : sans les nombres, 2 px de plus en haut et en bas ; 4 px de plus sous les titres */
+.lux-filters .tag.tag--sm { height: 36px !important; }
+.lux-filters h3 { margin-bottom: 12px !important; }
+.list-view.lux-c1 .tagbar-wrap.is-active-only { padding-left: 0 !important; padding-right: 0 !important; margin-top: 16px; }
