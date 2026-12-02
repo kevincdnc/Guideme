@@ -4523,16 +4523,22 @@ details.sources[open] > summary { margin-bottom: 8px; }
   /* Pop-over : photo à gauche, titre + commune centrés verticalement, distinction en haut à droite, boutons en bas */
   .map .gm-marker.is-available.is-pop .gm-marker-label { grid-template-columns: 96px 1fr !important; grid-template-rows: 1fr auto auto 1fr auto; row-gap: 0 !important; bottom: calc(100% + 12px) !important; border-radius: 12px !important; }
   .map .gm-marker.is-available.is-pop .gm-pop-main { display: contents !important; }
-  .map .gm-marker.is-available.is-pop .gm-pop-img { grid-row: 1 / 5 !important; grid-column: 1; border-radius: 4px !important; } /* arrondi concentrique : 12 px du bloc − 9 px de marge */
+  .map .gm-marker.is-available.is-pop .gm-pop-img { grid-row: 1 / -1 !important; grid-column: 1; align-self: stretch; height: auto !important; min-height: 96px; border-radius: 4px !important; } /* arrondi concentrique : 12 px du bloc − 9 px de marge */
   .map .gm-marker.is-available.is-pop .gm-pop-head { grid-row: 2; grid-column: 2; padding-right: 26px; }
   .map .gm-marker.is-available.is-pop .gm-pop-commune { grid-row: 3; grid-column: 2; margin-top: 4px; }
   .map .gm-marker.is-available.is-pop .gm-pop-head { position: static !important; }
   .map .gm-marker.is-available.is-pop .gm-pop-badges { position: absolute !important; top: 10px !important; right: 10px !important; }
-  .map .gm-marker.is-available.is-pop .gm-pop-actions { grid-row: 5; grid-column: 1 / -1; margin-top: 10px !important; }
+  .map .gm-marker.is-available.is-pop .gm-pop-actions { grid-row: 5; grid-column: 2; margin-top: 10px !important; }
   .map .gm-marker.is-available.is-pop .gm-pop-open { height: 36px; }
-  .map .gm-marker.is-available.is-pop .gm-pop-flag { width: 44px; height: 36px; }
+  .map .gm-marker.is-available.is-pop .gm-pop-flag { width: 36px; height: 36px; flex: none; }
 
   /* Menus compte et progression : 8 px sous la barre noire, mêmes bords et même arrondi qu'elle */
   .topbar .progress-menu.progress-menu--sheet, .topbar .profile-menu { top: 78px !important; border-radius: 8px !important; }
   .topbar .profile-menu { right: 8px !important; }
+}
+
+/* Mobile : poignée du panneau (barre grise) : 4 px de moins au-dessus, 8 px de plus en dessous */
+@media (max-width: 899px) {
+  .rail-wrap:not(.is-list) .sheet-handle { height: 26px !important; display: flex !important; align-items: flex-start; }
+  .rail-wrap:not(.is-list) .sheet-handle i { margin-top: 8.5px !important; }
 }
