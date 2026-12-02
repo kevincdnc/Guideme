@@ -4650,3 +4650,10 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .lux-filters .tag.tag--sm { height: 36px !important; }
 .lux-filters h3 { margin-bottom: 12px !important; }
 .list-view.lux-c1 .tagbar-wrap.is-active-only { padding-left: 0 !important; padding-right: 0 !important; margin-top: 16px; }
+
+/* Ordinateur : pop-over ouverte → les autres repères ne bougent plus et ne réagissent plus, ils pâlissent seulement */
+@media (min-width: 900px) {
+  .map.is-popping .gm-marker:not(:hover):not(.is-pop), .map:has(.gm-marker.is-pop) .gm-marker:not(.is-pop):not(:hover) { pointer-events: none !important; opacity: .5; transition: opacity .15s ease; }
+  .map.is-popping .gm-marker:not(:hover):not(.is-pop) *, .map:has(.gm-marker.is-pop) .gm-marker:not(.is-pop):not(:hover) * { transition: none !important; animation: none !important; }
+  .map.is-popping .gm-marker:not(:hover):not(.is-pop) .gm-marker-body { transform: none !important; }
+}

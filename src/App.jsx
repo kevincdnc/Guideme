@@ -1124,14 +1124,18 @@ export default function App() {
   // Desktop : la fiche se pose par-dessus la navigation, la carte reste visible à droite
   const panelW = desktop ? Math.round(Math.max(560, Math.min(window.innerWidth * 0.44, 680))) : 0;
   // Espace laissé à la carte : carrousel en bas (mobile), liste et fiche à gauche (desktop)
+  const [deskView, setDeskView] = useState(LIST_UX ? 'list' : 'map'); // ordinateur : carte ou liste
   const [tagsFloat, setTagsFloat] = useState(false);
   // Tags collés en haut pendant le défilement de la colonne : classe .is-stuck (marge sous les tags)
   useEffect(() => {
     if (!desktop) return undefined;
     const side = document.querySelector('.sidebar');
-    const wrap = side?.querySelector('.tagbar-wrap');
-    if (!side || !wrap) return undefined;
+    if (!side) return undefined;
     const onScroll = () => {
+      // les tags de la colonne sont recherchés à chaque fois (la colonne change en mode liste : l'ancien élément
+      // détaché faisait croire que les tags étaient sortis de l'écran, d'où deux barres en haut de colonne)
+      const wrap = [...side.querySelectorAll('.tagbar-wrap')].find((w) => !w.closest('.tagbar-float'));
+      if (!wrap || side.scrollTop <= 0) { wrap?.classList.remove('is-stuck'); setTagsFloat(false); return; }
       const stuck = wrap.getBoundingClientRect().top <= side.getBoundingClientRect().top + parseFloat(getComputedStyle(wrap).top || 0) + 0.5 && side.scrollTop > 0;
       wrap.classList.toggle('is-stuck', stuck);
       // tous les tags (sur plusieurs lignes) sortis de l'écran sous la barre du haut : la barre sur une ligne prend le relais
@@ -1142,7 +1146,7 @@ export default function App() {
     side.addEventListener('scroll', onScroll, { passive: true });
     onScroll();
     return () => side.removeEventListener('scroll', onScroll);
-  }, [desktop]);
+  }, [desktop, deskView]);
   // Territoire choisi dans la popup de progression : zone colorée sur la carte, cadrée dans la partie
   // de l'écran que la popup ne cache pas (à sa droite sur ordinateur, en dessous sinon)
   // Mobile : espace libre de la carte entre la popup de progression (en haut) et le panneau du bas
@@ -1216,7 +1220,6 @@ export default function App() {
   const onRailScroll = useRef(null);
   // Feuille mobile, trois crans comme sur iOS : 'mini' (poignée + début des tags, la carte prend la place),
   // 'map' (cran intermédiaire : carrousel + tags) et 'list' (liste plein écran).
-  const [deskView, setDeskView] = useState(LIST_UX ? 'list' : 'map'); // ordinateur : carte ou liste
   const listUx = deskView === 'list' ? (LIST_UX || 'c1') : null; // mode liste retenu : C1 (filtres à gauche)
   // Feuille façon iOS : elle suit le doigt, puis se cale sur un cran avec une courbe « ressort » ;
   // ouverture et fermeture animées. Les animations sont coupées si l'appareil demande moins de mouvement.

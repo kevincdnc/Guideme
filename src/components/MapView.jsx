@@ -778,6 +778,11 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       el.classList.toggle('is-selected', id === st.selected);
       el.classList.toggle('is-focus-hit', !!st.focus && !!p.tags?.includes(st.focus));
       el.addEventListener('mouseleave', () => setTimeout(() => { if (markers.current[id] && !keep(el)) m.__release(id); }, 260));
+      // Pop-over ouverte au survol : les autres repères se figent (plus de survol, plus de mouvement) et pâlissent
+      if (p.available && !NO_HOVER) {
+        el.addEventListener('mouseenter', () => { box.current?.classList.add('is-popping'); m.__syncPins?.(); });
+        el.addEventListener('mouseleave', () => { box.current?.classList.remove('is-popping'); m.__syncPins?.(); });
+      }
       markers.current[id] = mk;
       m.__syncPins?.();
       return mk;
@@ -793,7 +798,9 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       const vis = st.visible ? ['in', ['get', 'id'], ['literal', st.visible]] : true;
       m.setFilter('gm-pins', ['all', vis, ['!', ['in', ['get', 'id'], ['literal', Object.keys(markers.current)]]]]);
       // estompés : survol des territoires, aperçu d'un type, lieu sélectionné (mobile)
+      const popping = box.current?.classList.contains('is-popping') || !!box.current?.querySelector('.gm-marker.is-pop');
       const op = box.current?.classList.contains('is-terr-hover') ? 0.35
+        : popping && window.innerWidth >= 900 ? 0.5
         : st.focus ? ['case', ['in', st.focus, ['get', 'tags']], 1, 0.25]
         : st.selected && window.innerWidth < 900 ? 0.8 : 1;
       m.setPaintProperty('gm-pins', 'icon-opacity', op);
@@ -825,7 +832,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       // survol (souris) : le repère « page » prend le relais pour l'info-bulle ; toucher : sélection
       // les repères « page » qui ne servent plus (ni survolés, ni sélectionnés, ni mis en avant) redeviennent des pins
       const tidy = (except) => Object.keys(markers.current).forEach((x) => { const el = markers.current[x].getElement(); if (x !== except && !keep(el)) m.__release(x); });
-      m.on('mousemove', 'gm-pins', (e) => { if (box.current?.classList.contains('is-terr-hover') || NO_HOVER) return; /* écran tactile : pas de survol (sinon le pin touché est remplacé avant le clic) */ m.getCanvas().style.cursor = 'pointer'; const id = e.features?.[0]?.properties.id; if (id) { tidy(id); m.__ensure(id); } });
+      m.on('mousemove', 'gm-pins', (e) => { if (box.current?.classList.contains('is-terr-hover') || NO_HOVER || box.current?.classList.contains('is-popping')) return; /* écran tactile : pas de survol (sinon le pin touché est remplacé avant le clic) */ m.getCanvas().style.cursor = 'pointer'; const id = e.features?.[0]?.properties.id; if (id) { tidy(id); m.__ensure(id); } });
       m.on('mouseleave', 'gm-pins', () => { m.getCanvas().style.cursor = ''; setTimeout(() => tidy(null), 300); });
       m.on('click', 'gm-pins', (e) => { const id = e.features?.[0]?.properties.id; if (id) onSelectRef.current(id, true); });
     };
@@ -897,6 +904,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     const t = setTimeout(() => {
       el.dispatchEvent(new Event('mouseenter')); // charge la photo et choisit dessus / dessous
       el.classList.add('is-pop');
+      map.current?.__syncPins?.();
     }, window.innerWidth < 900 ? 30 : 650); // mobile : la pop-over s'ouvre dès le toucher
     return () => clearTimeout(t);
   }, [selectedId]);
@@ -911,6 +919,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       // toucher la pop-over ouverte (Voir la fiche, to-do, visité) : elle doit rester ouverte pour recevoir le clic
       if (m?.classList.contains('is-pop')) return;
       node.querySelectorAll('.gm-marker.is-pop').forEach((x) => x.classList.remove('is-pop'));
+      node.__map?.__syncPins?.();
     };
     node.addEventListener('mouseover', close);
     node.addEventListener('pointerdown', close);
