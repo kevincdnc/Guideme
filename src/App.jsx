@@ -262,7 +262,7 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
     : `Plus que ${left} lieu${left > 1 ? 'x' : ''} à découvrir.`;
   useEffect(() => {
     if (!open) return;
-    const close = (e) => { if (!boxRef.current?.contains(e.target)) setOpen(false); };
+    const close = (e) => { if (boxRef.current?.contains(e.target)) return; if (window.innerWidth < 900 && e.target.closest?.('.map, .map-tools, .zoom-chip')) return; /* mobile : la carte reste jouable */ setOpen(false); };
     document.addEventListener('pointerdown', close);
     return () => document.removeEventListener('pointerdown', close);
   }, [open]);
@@ -464,7 +464,7 @@ function ProfileMenu({ onOpen, onAccount }) {
   const boxRef = useRef(null);
   useEffect(() => {
     if (!open) return;
-    const close = (e) => { if (!boxRef.current?.contains(e.target)) setOpen(false); };
+    const close = (e) => { if (boxRef.current?.contains(e.target)) return; if (window.innerWidth < 900 && e.target.closest?.('.map, .map-tools, .zoom-chip')) return; /* mobile : la carte reste jouable */ setOpen(false); };
     document.addEventListener('pointerdown', close);
     return () => document.removeEventListener('pointerdown', close);
   }, [open]);
@@ -752,7 +752,7 @@ function TagBar({ value, onChange, places, wrap, query, onQuery, visitedCount = 
   const pick = (id) => { onChange(id); setOpen(false); onQuery(''); };
   useEffect(() => {
     if (!open) return;
-    const close = (e) => { if (!boxRef.current?.contains(e.target)) setOpen(false); };
+    const close = (e) => { if (boxRef.current?.contains(e.target)) return; if (window.innerWidth < 900 && e.target.closest?.('.map, .map-tools, .zoom-chip')) return; /* mobile : la carte reste jouable */ setOpen(false); };
     document.addEventListener('pointerdown', close);
     return () => document.removeEventListener('pointerdown', close);
   }, [open]);
@@ -931,8 +931,20 @@ function ZoomChip({ store, left, markerSize, onMarkerSize }) {
 function ZoomBadge({ store }) {
   const [pct, setPct] = useState(() => { const z = store.get(); return z ? Math.round(2 ** (z.z - z.z0) * 100) : 100; });
   useEffect(() => store.sub((z) => { if (z) setPct(Math.round(2 ** (z.z - z.z0) * 100)); }), [store]);
+  // Comme sur ordinateur : n'apparaît que pendant le zoom (fondu), puis s'efface ; rien pendant le cadrage initial
+  const [shown, setShown] = useState(false);
+  const mountedAt = useRef(Date.now());
+  const timer = useRef(0);
+  useEffect(() => {
+    if (Date.now() - mountedAt.current < 1500) return undefined;
+    setShown(true);
+    clearTimeout(timer.current);
+    timer.current = setTimeout(() => setShown(false), 2500);
+    return undefined;
+  }, [pct]);
+  useEffect(() => () => clearTimeout(timer.current), []);
   return (
-    <div className="zoom-chip zoom-chip--mobile" aria-label={`Zoom ${pct} %`}>
+    <div className={`zoom-chip zoom-chip--mobile ${shown ? 'is-shown' : ''}`} aria-label={`Zoom ${pct} %`}>
       <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden="true">
         <circle cx="10" cy="10" r="7.2" /><path d="M15.4 15.4L20.5 20.5" />
       </svg>
@@ -1119,13 +1131,21 @@ export default function App() {
   }, [desktop]);
   // Territoire choisi dans la popup de progression : zone colorée sur la carte, cadrée dans la partie
   // de l'écran que la popup ne cache pas (à sa droite sur ordinateur, en dessous sinon)
+  // Mobile : espace libre de la carte entre la popup de progression (en haut) et le panneau du bas
+  const mobileGap = (m = 16) => {
+    // tailles « au repos » (hors animations d'ouverture) : bas de la popup et hauteur visible du panneau
+    const menu = document.querySelector('.topbar .progress-menu');
+    const menuBottom = menu ? menu.offsetTop + menu.offsetHeight : 70;
+    const panelH = parseFloat(getComputedStyle(appRef.current || document.body).getPropertyValue('--rail-measured')) || 120;
+    return { top: menuBottom + m, bottom: panelH + m, left: m, right: m };
+  };
   const showTerritory = (r) => {
     // fermeture de la popup de progression : la zone du filtre territoire (s'il y en a un) revient
     if (!r && zoneRef.current) r = zoneRef.current;
     if (!r) { mapRef.current?.clearTerritory(); return; }
     // sur ordinateur la carte ne bouge pas (vue 100 %) ; sur mobile on cadre le territoire
-    // mobile : la zone est cadrée au-dessus du panneau de progression (1/3 bas de l'écran)
-    mapRef.current?.showTerritory(r.id, r.color, desktop ? null : { top: 84, bottom: Math.round(window.innerHeight * 0.36) + 16, left: 24, right: 24 });
+    // mobile : la zone est cadrée sous la popup de progression (ouverte en haut), au-dessus du panneau du bas
+    mapRef.current?.showTerritory(r.id, r.color, desktop ? null : mobileGap(24));
   };
   const [sheet, setSheet] = useState('map');
   const padding = useMemo(
@@ -1204,7 +1224,11 @@ export default function App() {
   // Progression ouverte : le panneau du bas se réduit au minimum, puis revient comme avant à la fermeture
   const autoMini = useRef(false);
   const progressOpen = (o) => {
-    if (o) { if (sheet === 'map') { autoMini.current = true; toMini(); } }
+    if (o) {
+      if (sheet === 'map') { autoMini.current = true; toMini(); }
+      // la carte se recentre sur le Finistère à 95 %, bien visible sous la popup (une fois le panneau réduit)
+      setTimeout(() => mapRef.current?.homeAt(0.95, mobileGap(8)), 60);
+    }
     else if (autoMini.current) { autoMini.current = false; if (sheet === 'mini') toMid(); }
   };
   const toggleSheet = () => (sheet === 'list' ? closeSheet() : sheet === 'mini' ? toMid() : openSheet());

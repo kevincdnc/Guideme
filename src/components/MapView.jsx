@@ -122,7 +122,7 @@ const drawTrees = (ctx) => {
 // Zoom arrière maximal : le Finistère et la Bretagne jusqu'à Saint-Malo et Redon environ
 // (un peu plus haut et plus bas sur mobile, écran en hauteur)
 const MAX_BOUNDS = typeof window !== 'undefined' && window.innerWidth < 900
-  ? [[-6.4, 46.6], [-1.7, 49.6]]
+  ? [[-6.4, 46.6], [-1.7, 50.4]] // au nord, de la marge pour voir le Finistère sous la popup de progression
   : [[-9.5, 47.0], [-1.7, 49.3]]; // à l'ouest, de la marge pour la fiche posée sur la carte
 
 // Précharge en arrière-plan les tuiles du Finistère aux petits zooms (mises en cache par
@@ -482,6 +482,14 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     },
     replayIntro() { map.current?.__intro?.(); },
     // Vue par défaut (100 %) : utilisée quand la popup de progression s'ouvre
+    // Vue d'ensemble du Finistère à un zoom donné (1 = 100 %), centrée dans l'espace libre (padding)
+    homeAt(f = 1, pad) {
+      const m = map.current;
+      const h = m?.__start || m?.__home;
+      if (!h) return;
+      m.stop();
+      m.easeTo({ center: [-4.29, 48.23] /* milieu du Finistère (de Penmarc'h au nord du Léon) */, zoom: (box.current?.__z0 ?? m.__home.zoom) + Math.log2(f), padding: pad || { top: 0, right: 0, bottom: 0, left: 0 }, duration: 600, easing: (t) => 1 - (1 - t) ** 3 });
+    },
     goHome() {
       const m = map.current;
       if (!m?.__home) return;

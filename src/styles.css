@@ -4572,3 +4572,9 @@ details.sources[open] > summary { margin-bottom: 8px; }
   .rail { scroll-padding: 0 16px !important; padding-right: calc(100vw - min(74vw, 300px) - 16px) !important; }
   .rail .place-card { scroll-snap-align: start !important; }
 }
+
+/* Mobile : indicateur de zoom en fondu, visible seulement pendant le zoom (mêmes durées que sur ordinateur) */
+@media (max-width: 899px) {
+  .zoom-chip--mobile { opacity: 0; transform: translateY(-4px); transition: opacity .6s ease, transform .6s ease; }
+  .zoom-chip--mobile.is-shown { opacity: 1; transform: none; transition: opacity .35s ease, transform .35s ease; }
+}
