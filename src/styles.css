@@ -4425,3 +4425,17 @@ details.sources[open] > summary { margin-bottom: 8px; }
   .rail-wrap.is-list { top: 0 !important; border-radius: 0 !important; padding-top: calc(6px + env(safe-area-inset-top, 0px)) !important; z-index: 30 !important; }
   .sheet-sub { margin: 2px 16px 10px !important; }
 }
+
+/* Mobile : barre GuideMe alignée sur celle de l'ordinateur (mêmes tailles de drapeau, compteur, avatar) */
+@media (max-width: 899px) {
+  .topbar .progress-btn { height: 40px !important; padding: 2px 12px 0 10px !important; gap: 10px !important; border-radius: 8px !important; background: #222 !important; border: 1px solid #333 !important; }
+  .topbar .progress-flag { height: 18px !important; }
+  .topbar .progress-pct { font-size: 14px !important; padding-right: 0; }
+  .topbar .progress-pct small { font-size: 9px !important; margin-left: 0; }
+  .topbar .profile-btn, .topbar .profile-btn:has(.avatar-ph) { width: 36px !important; height: 36px !important; border-radius: 50%; background: #222 !important; border: 1px solid #333 !important; display: grid; place-items: center; }
+  .topbar .profile-btn .avatar-ph { width: 20px !important; height: 20px !important; color: #737373; opacity: .6; border-radius: 0; }
+  .topbar .brand-svg svg, .topbar .brand-logo { height: 24px !important; width: auto !important; }
+  /* Panneau du bas déjà sur fond blanc : on comprend qu'il se tire vers le haut */
+  .rail-wrap:not(.is-list) { background: #fff !important; border-radius: 18px 18px 0 0; box-shadow: 0 -8px 24px rgba(17,17,17,.12); padding-top: 4px !important; pointer-events: auto; }
+  .rail-wrap:not(.is-list) .sheet-handle { margin-top: 0 !important; }
+}
