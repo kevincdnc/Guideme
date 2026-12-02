@@ -675,8 +675,11 @@ function TagBar({ value, onChange, places, wrap, activeOnly = false, twoRows = f
   useEffect(() => {
     if (!open) { setMenuH(null); return; }
     requestAnimationFrame(() => {
-      const m = menuRef.current; const last = m?.querySelector('[data-sec="zone"] .tag-menu-zone:last-child > .tag-menu-item');
-      if (!m || !last) return;
+      // hauteur : jusqu'au début des distinctions (titre + une ligne et demie), pour montrer qu'on peut faire défiler
+      const m = menuRef.current; const prot = m?.querySelector('[data-sec="prot"]');
+      const last = m?.querySelector('[data-sec="zone"] .tag-menu-zone:last-child > .tag-menu-item');
+      if (!m || (!prot && !last)) return;
+      if (prot) { setMenuH(prot.offsetTop + 96); return; }
       const pad = parseFloat(getComputedStyle(m).paddingBottom) || 0;
       setMenuH(last.offsetTop + last.offsetHeight + pad + 4);
     });
@@ -715,7 +718,7 @@ function TagBar({ value, onChange, places, wrap, activeOnly = false, twoRows = f
         <span className="tag-prot-logo"><Logo type={g.key} dark /></span> {g.label} <Icon name="close" size={13} stroke={2.6} />
       </button>) })),
     // Grands pays (Léon, Cornouaille) toujours proposés ; le territoire choisi (grand pays ou pays) prend leur place, avec ×
-    ...[...GRANDS_PAYS].sort((a, b) => (a.id === 'cornouaille' ? -1 : b.id === 'cornouaille' ? 1 : 0)).map((g) => {
+    ...GRANDS_PAYS.map((g) => {
       const on = zoneObj && zoneObj.id !== FOCUS_ZONE && (zoneObj.id === g.id || zoneObj.parent === g.id) ? zoneObj : null;
       return { id: `zone-${g.id}`, el: on ? (
         <button key={`zone-${g.id}`} className="tag tag--zone is-active" onClick={() => onZone?.(null)} aria-label={`Retirer le filtre ${on.label}`}>
@@ -1398,12 +1401,19 @@ export default function App() {
             <div className="lux-filters">
               <div className="lux-fhead"><p className="lux-kicker">Filtrer</p>{(zone || types.length || prots.length || legend) ? <button className="lux-clear" onClick={() => { changeZone(null); changeTypes([]); changeProts([]); setLegend(false); }}>Tout effacer</button> : null}</div>
               <h3>Territoires</h3>
+              {/* Léon et Cornouaille en principal (grand drapeau), leurs pays en dessous, reliés par un filet */}
               {GRANDS_PAYS.map((g) => (
-                <div key={g.id} className="lux-chips">
-                  <button className={`tag tag--sm tag--zone ${zone === g.id ? 'is-active' : ''}`} onClick={() => changeZone(zone === g.id ? null : g)}><span className="tag-zone-flag"><TerritoryFlag region={g} /></span>{g.label}</button>
-                  {g.pays.filter((r) => r.ids.some((id) => PLACES.find((p) => p.id === id))).map((r) => (
+                <div key={g.id} className={`lux-terr ${zone === g.id || g.pays.some((r) => r.id === zone) ? 'is-on' : ''}`}>
+                  <button className={`lux-terr-main ${zone === g.id ? 'is-active' : ''}`} onClick={() => changeZone(zone === g.id ? null : g)} aria-pressed={zone === g.id}>
+                    <span className="lux-terr-flag"><TerritoryFlag region={g} /></span>
+                    <span className="lux-terr-name">{g.label}<small>{PLACES.filter((p) => g.pays.some((r) => r.ids.includes(p.id))).length} spots</small></span>
+                    {zone === g.id && <Icon name="check" size={16} stroke={2.8} />}
+                  </button>
+                  <div className="lux-chips lux-terr-subs">
+                    {g.pays.filter((r) => r.ids.some((id) => PLACES.find((p) => p.id === id))).map((r) => (
                     <button key={r.id} className={`tag tag--sm ${r.flag ? 'tag--zone' : ''} ${zone === r.id ? 'is-active' : ''}`} onClick={() => changeZone(zone === r.id ? null : r)}>{r.flag && <span className="tag-zone-flag"><TerritoryFlag region={r} /></span>}{r.label}</button>
-                  ))}
+                    ))}
+                  </div>
                 </div>
               ))}
               <h3>Types de spots</h3>
@@ -1463,7 +1473,7 @@ export default function App() {
       {desktop && !place && (
         // Ordinateur : bascule Carte / Liste sur la carte ; la liste remplace la carte (spots en lignes, par région)
         <>
-          <div className="view-toggle view-toggle--desk" role="tablist" aria-label="Affichage" style={{ left: listUx === 'b' ? '50%' : `calc(${SIDEBAR_W}px + (100vw - ${SIDEBAR_W}px) / 2)` }}>
+          <div className="view-toggle view-toggle--desk" role="tablist" aria-label="Affichage" style={{ left: listUx === 'b' ? '50%' : `${SIDEBAR_W + 12}px`, transform: listUx === 'b' ? undefined : 'none' }}>
             <button role="tab" aria-selected={deskView === 'map'} className={deskView === 'map' ? 'is-on' : ''} onClick={() => setDeskView('map')}><Icon name="map" size={15} /> Carte</button>
             <button role="tab" aria-selected={deskView === 'list'} className={deskView === 'list' ? 'is-on' : ''} onClick={() => setDeskView('list')}><Icon name="list" size={15} /> Liste</button>
           </div>

@@ -4677,3 +4677,32 @@ details.sources[open] > summary { margin-bottom: 8px; }
 }
 .tagbar-wrap.is-rows .tag-row2 .tag-plus { padding: 0 !important; width: 38px; min-width: 38px; justify-content: center; }
 .tagbar-wrap.is-rows .tag-row2 .tag-plus svg { flex: none; }
+
+/* =====================================================================
+   Ordinateur : territoires du mode liste, menu des filtres, Carte/Liste à gauche et zoom à droite
+   ===================================================================== */
+/* Mode liste : Léon et Cornouaille en principal, leurs pays en dessous, reliés par un filet */
+.lux-terr { margin: 0 0 12px; }
+.lux-terr-main { width: 100%; display: flex; align-items: center; gap: 12px; padding: 8px 12px 8px 8px; border-radius: 10px; background: #fff; border: 1px solid var(--line-2); text-align: left; transition: border-color .15s, background .15s; }
+.lux-terr-main:hover { border-color: rgba(17,17,17,.3); }
+.lux-terr-main.is-active { background: #111; border-color: #111; color: #fff; }
+.lux-terr-flag { flex: none; width: 44px; height: 30px; border-radius: 4px; overflow: hidden; display: grid; place-items: center; box-shadow: 0 1px 3px rgba(0,0,0,.2); }
+.lux-terr-flag img, .lux-terr-flag svg { width: 100%; height: 100%; object-fit: cover; display: block; }
+.lux-terr-name { flex: 1; display: flex; flex-direction: column; font: 700 15px var(--font-title); line-height: 1.2; }
+.lux-terr-name small { font: 500 12px var(--font); color: var(--ink-3); margin-top: 1px; }
+.lux-terr-main.is-active .lux-terr-name small { color: rgba(255,255,255,.65); }
+.lux-terr-subs { position: relative; margin: 8px 0 0 30px !important; padding-left: 14px; }
+.lux-terr-subs::before { content: ''; position: absolute; left: 0; top: -8px; bottom: 16px; width: 2px; border-radius: 2px; background: var(--line-2); }
+.lux-terr.is-on .lux-terr-subs::before { background: #111; }
+/* Menu des filtres (« + ») : sans onglets (on fait défiler, on devine les distinctions) ; « Légendaires » plus discret, dans la liste */
+.tag-menu .tag-menu-tabs { display: none !important; }
+.tag-menu .tag-menu-legend { background: none !important; border: 0 !important; border-bottom: 1px solid var(--line) !important; border-radius: 0 !important; padding: 10px 10px 12px !important; margin: 0 0 6px !important; gap: 10px !important; box-shadow: none !important; }
+.tag-menu .tag-menu-legend-ico { width: 20px !important; height: 20px !important; background: none !important; box-shadow: none !important; color: var(--y-700) !important; border-radius: 0 !important; }
+.tag-menu .tag-menu-legend-txt strong { font-size: 14px; font-weight: 500; }
+.tag-menu .tag-menu-legend-n { color: var(--ink-3); background: var(--surface-2); }
+.tag-menu .tag-menu-legend.is-on .tag-switch { background: var(--y-500) !important; }
+@media (min-width: 900px) {
+  /* Carte / Liste : à gauche, contre la colonne ; zoom et taille des lieux : à droite, collés aux réglages */
+  .view-toggle--desk { top: 12px !important; }
+  .zoom-hud { left: auto !important; right: 60px !important; top: 12px !important; flex-direction: row-reverse !important; gap: 8px !important; }
+}
