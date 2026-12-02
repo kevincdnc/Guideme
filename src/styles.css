@@ -4300,3 +4300,32 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .story-cta { margin: 28px 0 24px !important; }
 .story-cta:not(.is-open) { margin-top: 44px !important; }
 
+
+/* Mobile : bascule Carte / Liste */
+.view-toggle { display: none; }
+@media (max-width: 899px) {
+  .view-toggle { display: inline-flex; gap: 2px; position: absolute; left: 50%; top: -48px; transform: translateX(-50%); z-index: 6; pointer-events: auto;
+    padding: 4px; border-radius: 999px; background: #111; box-shadow: 0 8px 22px rgba(0,0,0,.28); }
+  .view-toggle.is-list { position: fixed; top: auto; bottom: calc(20px + var(--safe-bottom, 0px)); z-index: 10; }
+  .view-toggle button { display: inline-flex; align-items: center; gap: 6px; height: 36px; padding: 0 15px; border: 0; border-radius: 999px; background: transparent; color: rgba(255,255,255,.75); font: 700 13.5px var(--font); cursor: pointer; }
+  .view-toggle button.is-on { background: #fff; color: #111; }
+}
+
+/* Mode liste : spots en lignes, par grand pays puis par pays */
+.glist { display: flex; flex-direction: column; gap: 18px; }
+.glist-gh { display: flex; align-items: center; gap: 10px; margin: 6px 0 2px; font: 800 22px/1.2 var(--font-title); color: var(--ink); }
+.glist-rh { display: flex; align-items: center; gap: 8px; margin: 10px 0 8px; font: 700 13px var(--font); text-transform: uppercase; letter-spacing: .06em; color: var(--ink-3); }
+.glist-gh em, .glist-rh em { font-style: normal; font: 600 12px var(--font); color: var(--ink-3); background: #eef0f3; border-radius: 99px; padding: 1px 8px; text-transform: none; letter-spacing: 0; }
+.glist-flag { display: inline-flex; width: 30px; line-height: 0; }
+.glist-flag svg, .glist-flag img { width: 100%; height: auto; }
+.glist-flag--s { width: 22px; }
+.glist-items { display: flex; flex-direction: column; gap: 8px; }
+.glist-items .place-card { flex: none; width: 100%; }
+/* Ordinateur : bascule et liste plein écran à la place de la carte */
+.view-toggle--desk { display: inline-flex; gap: 2px; position: fixed; top: 16px; transform: translateX(-50%); z-index: 20; padding: 4px; border-radius: 999px; background: #111; box-shadow: 0 8px 22px rgba(0,0,0,.28); }
+.view-toggle--desk button { display: inline-flex; align-items: center; gap: 6px; height: 36px; padding: 0 15px; border: 0; border-radius: 999px; background: transparent; color: rgba(255,255,255,.75); font: 700 13.5px var(--font); cursor: pointer; }
+.view-toggle--desk button.is-on { background: #fff; color: #111; }
+.list-view { position: fixed; top: 0; right: 0; bottom: 0; z-index: 15; overflow-y: auto; background: var(--bg, #fbfaf6); }
+.list-view-in { max-width: 860px; margin: 0 auto; padding: 76px 32px 64px; }
+.list-view-head { margin: 0 0 8px; font-size: 15px; color: var(--ink-3); }
+.list-view-head b { font-family: var(--font-title); font-size: 20px; color: var(--ink); margin-right: 4px; }

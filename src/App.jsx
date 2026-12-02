@@ -593,6 +593,30 @@ function MenuCount({ n, on }) {
 const BAR_HIDDEN = ['plage'];
 // Raccourci temporaire (phase de test sur le Cap Sizun) : puce du territoire juste après « Tous ». À retirer ensuite.
 const FOCUS_ZONE = 'cap-sizun';
+// Mode liste : tous les spots en lignes, rangés par grand pays (Léon, Cornouaille) puis par pays, chacun avec son drapeau
+function GroupedList({ places, render }) {
+  const groups = GRANDS_PAYS.map((g) => ({ g, pays: g.pays.map((r) => ({ r, list: r.ids.map((id) => places.find((p) => p.id === id)).filter(Boolean) })).filter((x) => x.list.length) })).filter((x) => x.pays.length);
+  const placed = new Set(groups.flatMap((x) => x.pays.flatMap((y) => y.list.map((p) => p.id))));
+  const rest = places.filter((p) => !placed.has(p.id));
+  let i = 0;
+  return (
+    <div className="glist">
+      {groups.map(({ g, pays }) => (
+        <section key={g.id} className="glist-g">
+          <h2 className="glist-gh"><span className="glist-flag"><TerritoryFlag region={g} /></span>{g.label}<em>{pays.reduce((n, x) => n + x.list.length, 0)}</em></h2>
+          {pays.map(({ r, list }) => (
+            <div key={r.id} className="glist-r">
+              <h3 className="glist-rh">{r.flag && <span className="glist-flag glist-flag--s"><TerritoryFlag region={r} /></span>}{r.label}<em>{list.length}</em></h3>
+              <div className="glist-items">{list.map((p) => render(p, i++))}</div>
+            </div>
+          ))}
+        </section>
+      ))}
+      {rest.length > 0 && <div className="glist-r"><div className="glist-items">{rest.map((p) => render(p, i++))}</div></div>}
+    </div>
+  );
+}
+
 function TagBar({ value, onChange, places, wrap, query, onQuery, visitedCount = 0, wantedCount = 0, statusInMenu = false, zone = null, onZone, legend = false, onLegend, prots = [], onProts, types = [], onTypes }) {
   const [open, setOpen] = useState(false);
   const moreRef = useRef(null);
@@ -1117,6 +1141,7 @@ export default function App() {
   // Feuille mobile : 'map' (carrousel) ou 'list' (liste plein écran). Poignée : toucher = bascule,
   // glisser vers le haut = liste, vers le bas = carte. Dans la liste, glisser vers le bas en haut de liste = carte.
   const [sheet, setSheet] = useState('map');
+  const [deskView, setDeskView] = useState('map'); // ordinateur : carte ou liste
   const dragY = useRef(null);
   const dragged = useRef(false);
   const sheetDrag = {
@@ -1226,6 +1251,27 @@ export default function App() {
         </aside>
       )}
 
+      {desktop && !place && (
+        // Ordinateur : bascule Carte / Liste sur la carte ; la liste remplace la carte (spots en lignes, par région)
+        <>
+          <div className="view-toggle view-toggle--desk" role="tablist" aria-label="Affichage" style={{ left: `calc(${SIDEBAR_W}px + (100vw - ${SIDEBAR_W}px) / 2)` }}>
+            <button role="tab" aria-selected={deskView === 'map'} className={deskView === 'map' ? 'is-on' : ''} onClick={() => setDeskView('map')}><Icon name="map" size={15} /> Carte</button>
+            <button role="tab" aria-selected={deskView === 'list'} className={deskView === 'list' ? 'is-on' : ''} onClick={() => setDeskView('list')}><Icon name="list" size={15} /> Liste</button>
+          </div>
+          {deskView === 'list' && (
+            <div className="list-view" style={{ left: SIDEBAR_W }}>
+              <div className="list-view-in">
+                <p className="list-view-head"><b>{visible.length}</b> {listLabel({ tag, types, prots, zone, n: visible.length, query })}</p>
+                {visible.length === 0 && <p className="sidebar-empty">Aucun spot ne correspond.</p>}
+                <GroupedList places={visible} render={(p, i) => (
+                  <PlaceCard key={p.id} place={p} eager={i < 6} selected={false} onOpen={open} onSelect={open} visited={visited.includes(p.id)} onToggleVisited={toggleVisited} wanted={wanted.includes(p.id)} onToggleWanted={toggleWanted} />
+                )} />
+              </div>
+            </div>
+          )}
+        </>
+      )}
+
       {!desktop && !place && (
         // Mobile : cartes en carrousel sur la carte ; la poignée (ou un glissé vers le haut) ouvre la liste en feuille
         <div className={`rail-wrap ${sheet === 'list' ? 'is-list' : ''}`} ref={railWrapRef}>
@@ -1242,12 +1288,16 @@ export default function App() {
             <div className="sheet-list" {...sheetListDrag}>
               {visible.length === 0 && <p className="sidebar-empty">Aucun spot ne correspond.</p>}
               {/* dans la liste, toucher un lieu ouvre directement sa fiche */}
-              {visible.map((p, i) => (
+              <GroupedList places={visible} render={(p, i) => (
                 <PlaceCard key={p.id} place={p} eager={i < 4} selected={false} onOpen={open} onSelect={open} visited={visited.includes(p.id)} onToggleVisited={toggleVisited} wanted={wanted.includes(p.id)} onToggleWanted={toggleWanted} />
-              ))}
+              )} />
             </div>
           )}
-          {sheet === 'list' && <button className="sheet-mapbtn" onClick={() => setSheet('map')}><Icon name="map" size={16} /> Carte</button>}
+          {/* bascule Carte / Liste, toujours visible : au-dessus des cartes sur la carte, en bas de la liste */}
+          <div className={`view-toggle ${sheet === 'list' ? 'is-list' : ''}`} role="tablist" aria-label="Affichage">
+            <button role="tab" aria-selected={sheet === 'map'} className={sheet === 'map' ? 'is-on' : ''} onClick={() => setSheet('map')}><Icon name="map" size={15} /> Carte</button>
+            <button role="tab" aria-selected={sheet === 'list'} className={sheet === 'list' ? 'is-on' : ''} onClick={() => setSheet('list')}><Icon name="list" size={15} /> Liste</button>
+          </div>
         </div>
       )}
 
