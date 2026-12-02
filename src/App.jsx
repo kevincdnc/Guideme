@@ -925,6 +925,20 @@ function ZoomChip({ store, left, markerSize, onMarkerSize }) {
   );
 }
 
+// Mobile : niveau de zoom toujours affiché en haut à gauche de la carte, sous la barre
+function ZoomBadge({ store }) {
+  const [pct, setPct] = useState(() => { const z = store.get(); return z ? Math.round(2 ** (z.z - z.z0) * 100) : 100; });
+  useEffect(() => store.sub((z) => { if (z) setPct(Math.round(2 ** (z.z - z.z0) * 100)); }), [store]);
+  return (
+    <div className="zoom-chip zoom-chip--mobile" aria-label={`Zoom ${pct} %`}>
+      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden="true">
+        <circle cx="10" cy="10" r="7.2" /><path d="M15.4 15.4L20.5 20.5" />
+      </svg>
+      <span>{pct} %</span>
+    </div>
+  );
+}
+
 export default function App() {
   const zoomStore = useMemo(createZoomStore, []);
   // Lieux sur la carte : « medium » = points (par défaut), « large » = repères
@@ -1271,6 +1285,7 @@ export default function App() {
         </header>
       )}
 
+      {!desktop && !place && <ZoomBadge store={zoomStore} />}
       {desktop && <ZoomChip store={zoomStore} left={SIDEBAR_W + 12} markerSize={markerSize} onMarkerSize={setMarkerSize} />}
       <div className="map-tools">
         <div className="tool-group">

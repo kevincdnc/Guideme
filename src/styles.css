@@ -4497,3 +4497,11 @@ details.sources[open] > summary { margin-bottom: 8px; }
 @media (prefers-reduced-motion: reduce) {
   .rail-wrap, .rail-wrap.is-list, .topbar .progress-menu, .topbar .profile-menu, .rail-wrap .tag-menu, .map .gm-marker.is-pop .gm-marker-label { animation: none !important; }
 }
+
+/* Mobile : niveau de zoom en haut à gauche de la carte, sous la barre (même hauteur que le bouton de position) */
+.zoom-chip--mobile { display: none; }
+@media (max-width: 899px) {
+  .zoom-chip--mobile { display: inline-flex; position: absolute; z-index: 5; left: 12px; top: calc(78px + var(--safe-top)) !important; height: 28px; min-width: 0; padding: 0 10px 0 8px; gap: 5px; font-size: 12px; font-weight: 500; color: #555; }
+  .zoom-chip--mobile svg { color: #8a8a8a; }
+  body:has(.rail-wrap.is-list) .zoom-chip--mobile { display: none; }
+}
