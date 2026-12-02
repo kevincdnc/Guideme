@@ -1011,11 +1011,11 @@ export default function Guide({ place: lite, onClose, variant = 'panel' }) {
   const hasMedia = place.archives?.length || place.photos?.length || place.videos?.length || place.film || place.hero || place.lighthouse?.plan;
   const nav = [
     ...(essentiel ? [{ id: essentiel.id, label: 'Le récit' }] : []),
-    ...(place.lighthouse ? [{ id: 'identite', label: 'Le phare' }] : []),
     ...(place.timeline?.length ? [{ id: 'reperes', label: 'Dates' }] : []),
     ...anecdoteSections.map((x) => ({ id: x.id, label: 'Anecdotes' })),
     ...(hasMedia ? [{ id: 'images', label: 'En images' }] : []),
     { id: 'pratique', label: 'Y aller' },
+    ...(place.lighthouse ? [{ id: 'identite', label: 'Le phare' }] : []),
   ];
 
   // Échap ferme la fiche (desktop)
@@ -1293,8 +1293,6 @@ export default function Guide({ place: lite, onClose, variant = 'panel' }) {
           </section>
         )}
 
-        {place.lighthouse && <LighthouseSheet place={place} />}
-
         {/* 4. Repères (frise) puis anecdotes */}
         {place.timeline?.length > 0 && <Timeline items={place.timeline} linkify={linkify} texts={timelineTexts} onMore={showYearText} />}
 
@@ -1334,6 +1332,9 @@ export default function Guide({ place: lite, onClose, variant = 'panel' }) {
             <p className="sources-contact">Une information inexacte ou incomplète ? Écris-nous à <a href="mailto:support@guideme.bzh">support@guideme.bzh</a>.</p>
           </Fold>
         </section>
+
+        {/* Phares : la carte d'identité est tout en bas, sous « Y aller » */}
+        {place.lighthouse && <LighthouseSheet place={place} />}
 
         </div>
 
