@@ -1,0 +1,170 @@
+{
+ "places": [
+  {
+   "t": "Pointe du Raz",
+   "c": "Plogoff 2",
+   "img": "/Guideme/photos/w240/pointe-du-raz-2.webp"
+  },
+  {
+   "t": "Phare de l'île Vierge",
+   "c": "Plouguerneau 3",
+   "img": "/Guideme/photos/w240/phare-ile-vierge.webp"
+  },
+  {
+   "t": "Phare d'Ar-Men",
+   "c": "Île-de-Sein 3",
+   "img": "/Guideme/photos/w240/phare-ar-men.webp"
+  },
+  {
+   "t": "Phare de la Jument",
+   "c": "Ouessant 2",
+   "img": "/Guideme/photos/w240/phare-jument.webp"
+  },
+  {
+   "t": "Phare de la Vieille",
+   "c": "Plogoff 2",
+   "img": "/Guideme/photos/w240/phare-vieille-3.webp"
+  },
+  {
+   "t": "Locronan",
+   "c": "Locronan 1",
+   "img": "/Guideme/photos/w240/locronan.webp"
+  },
+  {
+   "t": "Phare du Créac'h",
+   "c": "Ouessant 3",
+   "img": "/Guideme/photos/w240/c-phare-creach-0-f5226c.webp"
+  },
+  {
+   "t": "Phare de Tévennec",
+   "c": "Île-de-Sein 2",
+   "img": "/Guideme/photos/w240/phare-tevennec.webp"
+  },
+  {
+   "t": "Phare d'Eckmühl",
+   "c": "Penmarc'h 2",
+   "img": "/Guideme/photos/w240/phare-eckmuhl.webp"
+  },
+  {
+   "t": "Phare de Kéréon",
+   "c": "Ouessant 2",
+   "img": "/Guideme/photos/w240/phare-kereon.webp"
+  },
+  {
+   "t": "Concarneau",
+   "c": "Concarneau 1",
+   "img": "/Guideme/photos/w240/c-concarneau-0-5859db.webp"
+  },
+  {
+   "t": "Phare de Saint-Mathieu",
+   "c": "Plougonvelin 2",
+   "img": "/Guideme/photos/w240/phare-saint-mathieu.webp"
+  },
+  {
+   "t": "Menez Dregan",
+   "c": "Plouhinec 2",
+   "img": "/Guideme/photos/w240/menez-dregan-2.webp"
+  },
+  {
+   "t": "Phare du Petit Minou",
+   "c": "Plouzané 1",
+   "img": "/Guideme/photos/w240/phare-petit-minou-2.webp"
+  }
+ ],
+ "groups": [
+  "Territoires",
+  "Types de spots",
+  "Distinctions"
+ ],
+ "chips": [
+  {
+   "l": "Léon13",
+   "img": "/Guideme/territoires/leon.svg"
+  },
+  {
+   "l": "Bas Léon7",
+   "img": "/Guideme/territoires/bas-leon.svg"
+  },
+  {
+   "l": "Ouessant4",
+   "img": "/Guideme/territoires/ouessant.svg"
+  },
+  {
+   "l": "Pays Pagan1",
+   "img": "/Guideme/territoires/pays-pagan.svg"
+  },
+  {
+   "l": "Haut Léon1",
+   "img": "/Guideme/territoires/haut-leon.svg"
+  },
+  {
+   "l": "Cornouaille19",
+   "img": "/Guideme/territoires/cornouaille.svg"
+  },
+  {
+   "l": "Cap Sizun13",
+   "img": "/Guideme/territoires/cap-sizun.svg"
+  },
+  {
+   "l": "Pays Bigouden1",
+   "img": "/Guideme/territoires/pays-bigouden.svg"
+  },
+  {
+   "l": "Penn Sardin1",
+   "img": "/Guideme/territoires/penn-sardin.svg"
+  },
+  {
+   "l": "Aven3",
+   "img": "/Guideme/territoires/aven.svg"
+  },
+  {
+   "l": "Glazik1",
+   "img": "/Guideme/territoires/glazik.svg"
+  },
+  {
+   "l": "Légendaires"
+  },
+  {
+   "l": "Site naturel6"
+  },
+  {
+   "l": "Préhistoire1"
+  },
+  {
+   "l": "Phare19"
+  },
+  {
+   "l": "Patrimoine28"
+  },
+  {
+   "l": "Plage1"
+  },
+  {
+   "l": "Port3"
+  },
+  {
+   "l": "Monument historique20"
+  },
+  {
+   "l": "Grand Site de France3"
+  },
+  {
+   "l": "Site classé1"
+  },
+  {
+   "l": "Conservatoire du littoral1"
+  },
+  {
+   "l": "Natura 20001"
+  },
+  {
+   "l": "Petite Cité de Caractère1"
+  },
+  {
+   "l": "Patrimoine culturel immatériel1"
+  },
+  {
+   "l": "Compagnon de la Libération1"
+  }
+ ]
+}

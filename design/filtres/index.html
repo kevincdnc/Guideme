@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Filtres : 4 propositions</title>
+<!-- Maquettes : un seul système de filtres, au même endroit en mode carte et en mode liste, ordinateur et mobile.
+     ?p=1..4 (proposition) &view=map|list &open=1 (filtre ouvert) ; la largeur de la fenêtre donne ordinateur ou mobile. -->
+<style>
+@font-face { font-family: 'Mochiy Pop One'; src: url(../timeline/fonts/mochiy-pop-one-latin-400-normal.woff2) format('woff2'); }
+@font-face { font-family: 'Rubik Variable'; src: url(../timeline/fonts/rubik-latin-wght-normal.woff2) format('woff2'); font-weight: 300 900; }
+@font-face { font-family: 'Inter Variable'; src: url(../timeline/fonts/inter-latin-wght-normal.woff2) format('woff2'); font-weight: 100 900; }
+:root { --y-100: #fff6dc; --y-200: #ffeab0; --y-500: #ffb900; --y-700: #b98200; --y-800: #8a6100;
+  --ink: #111; --ink-2: #404040; --ink-3: #737373; --line: rgba(17,17,17,.08); --line-2: rgba(17,17,17,.14);
+  --bg: #faf9f6; --s2: #f5f4ef; --font: 'Inter Variable', system-ui, sans-serif; --brand: 'Mochiy Pop One', sans-serif; --title: 'Rubik Variable', sans-serif; }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; }
+body { background: var(--bg); color: var(--ink); font: 14px/1.4 var(--font); -webkit-font-smoothing: antialiased; }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+svg { display: block; }
+.app { position: relative; height: 100vh; display: flex; }
+/* ---------- colonne gauche (ordinateur) ---------- */
+.side { width: 480px; flex: none; height: 100%; display: flex; flex-direction: column; background: var(--bg); border-right: 1px solid var(--line); position: relative; z-index: 3; }
+.brandbar { margin: 12px 12px 0; height: 76px; border-radius: 10px; background: #111; display: flex; align-items: center; gap: 10px; padding: 0 14px 0 20px; box-shadow: 0 6px 18px rgba(0,0,0,.18); flex: none; }
+.brandbar img.logo { height: 26px; }
+.brandbar .sp { flex: 1; }
+.prog { height: 44px; display: flex; align-items: center; gap: 8px; padding: 0 12px 0 10px; border-radius: 8px; background: #1d1d1d; border: 1px solid #333; color: #fff; font: 400 18px var(--brand); }
+.prog img { height: 20px; border-radius: 2px; }
+.prog small { font-size: 11px; }
+.avatar { width: 40px; height: 40px; border-radius: 50%; border: 1px solid rgba(255,255,255,.22); display: grid; place-items: center; color: #8a8a8a; }
+.avatar svg { width: 20px; height: 20px; }
+.count { margin: 0; padding: 14px 24px 10px; color: var(--ink-3); font-size: 14px; flex: none; }
+.count b { color: var(--ink); }
+.list { flex: 1; overflow: hidden; padding: 0 16px 16px; display: flex; flex-direction: column; gap: 8px; }
+.card { display: flex; align-items: center; gap: 14px; padding: 6px; padding-right: 8px; background: #fff; border: 1px solid var(--line); border-radius: 8px; flex: none; }
+.card img { width: 78px; height: 78px; border-radius: 6px; object-fit: cover; }
+.card .b { flex: 1; min-width: 0; }
+.card h3 { margin: 0 0 4px; font: 700 15.5px var(--title); }
+.card p { margin: 0; color: var(--ink-3); font-size: 12.5px; display: flex; gap: 6px; align-items: center; }
+.card p .m { color: var(--y-700); font-weight: 700; display: inline-flex; align-items: center; gap: 2px; }
+.card .acts { display: flex; flex-direction: column; gap: 6px; }
+.card .acts i { width: 36px; height: 36px; border-radius: 6px; border: 1px solid var(--line-2); display: grid; place-items: center; color: #b5b5b5; }
+.card .acts svg { width: 14px; height: 14px; }
+/* ---------- zone principale ---------- */
+.main { flex: 1; position: relative; overflow: hidden; }
+.map { position: absolute; inset: 0; background: #b9dbf6 url(../../public/map-preview.webp) 38% 42% / 1150px auto no-repeat; }
+.grid { position: absolute; inset: 0; overflow: hidden; padding: 84px 40px 40px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; align-content: start; background: var(--bg); }
+.gcard { background: #fff; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.gcard img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block; }
+.gcard .gb { padding: 10px 12px 12px; }
+.gcard h3 { margin: 0 0 3px; font: 700 15px var(--title); }
+.gcard p { margin: 0; font-size: 12.5px; color: var(--ink-3); }
+.toggle { position: absolute; top: 12px; left: 50%; transform: translateX(-50%); z-index: 4; display: flex; padding: 3px; border-radius: 9px; background: #fff; border: 1px solid var(--line); box-shadow: 0 2px 8px rgba(17,17,17,.08); }
+.toggle span { display: flex; align-items: center; gap: 6px; height: 30px; padding: 0 12px; border-radius: 7px; font: 500 13px var(--font); color: var(--ink-3); }
+.toggle span.on { background: var(--s2); color: var(--ink); font-weight: 600; }
+.toggle svg { width: 14px; height: 14px; }
+.tools { position: absolute; right: 12px; top: 12px; z-index: 4; display: flex; flex-direction: column; gap: 8px; }
+.tools i { width: 38px; height: 38px; border-radius: 8px; background: #fff; box-shadow: 0 1px 4px rgba(17,17,17,.15); display: grid; place-items: center; color: #555; }
+.tools svg { width: 16px; height: 16px; }
+/* ---------- éléments communs de filtre ---------- */
+.chip { display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 12px; border-radius: 999px; background: #fff; border: 1px solid var(--line-2); font: 600 13px var(--font); color: var(--ink-2); white-space: nowrap; }
+.chip img { height: 14px; border-radius: 2px; }
+.chip svg { width: 14px; height: 14px; color: var(--ink-3); }
+.chip.on { background: #111; border-color: #111; color: #fff; }
+.chip.on svg { color: #fff; }
+.chip .n { font-size: 11px; color: var(--ink-3); background: var(--s2); padding: 1px 6px; border-radius: 99px; }
+.chip.on .n { background: rgba(255,255,255,.18); color: #fff; }
+.chip .x { opacity: .7; }
+.pill { display: inline-flex; align-items: center; gap: 7px; height: 38px; padding: 0 14px; border-radius: 999px; background: #fff; border: 1px solid var(--line-2); font: 600 13.5px var(--font); color: var(--ink); white-space: nowrap; box-shadow: 0 1px 2px rgba(17,17,17,.04); }
+.pill svg { width: 14px; height: 14px; }
+.pill img { height: 15px; width: auto; border-radius: 2px; }
+.pill .chev { width: 12px; height: 12px; color: var(--ink-3); }
+.pill.on { border: 2px solid #111; padding: 0 13px; }
+.pill .badge { min-width: 20px; height: 20px; border-radius: 10px; background: var(--y-500); color: #111; font: 700 11px var(--font); display: grid; place-items: center; padding: 0 5px; }
+.pill.leg { background: var(--y-100); border-color: #f1d488; }
+.pop { position: absolute; z-index: 20; background: #fff; border-radius: 12px; box-shadow: 0 16px 40px rgba(17,17,17,.18), 0 0 0 1px var(--line); padding: 8px; }
+.opt { display: flex; align-items: center; gap: 10px; height: 40px; padding: 0 10px; border-radius: 8px; font: 500 14px var(--font); }
+.opt .cb { width: 20px; height: 20px; border-radius: 6px; border: 1.5px solid var(--line-2); display: grid; place-items: center; flex: none; }
+.opt.on .cb { background: #111; border-color: #111; color: #fff; }
+.opt .cb svg { width: 12px; height: 12px; }
+.opt .ico { width: 18px; color: var(--ink-3); display: grid; place-items: center; }
+.opt .ico svg { width: 16px; height: 16px; }
+.opt .ico img { height: 14px; border-radius: 2px; }
+.opt .lbl { flex: 1; }
+.opt .n { font-size: 12px; color: var(--ink-3); font-weight: 600; }
+.opt.on { background: var(--s2); }
+.pop-foot { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 10px 6px 4px; margin-top: 6px; border-top: 1px solid var(--line); }
+.pop-foot .clear { font: 600 13px var(--font); text-decoration: underline; color: var(--ink-2); }
+.cta { height: 44px; padding: 0 18px; border-radius: 10px; background: #111; color: #fff; font: 700 14px var(--font); display: inline-flex; align-items: center; justify-content: center; }
+.sec-t { font: 700 11px var(--font); letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); margin: 14px 0 8px; }
+.wrap { display: flex; flex-wrap: wrap; gap: 6px; }
+.switch { width: 40px; height: 24px; border-radius: 12px; background: rgba(17,17,17,.18); position: relative; flex: none; }
+.switch::after { content: ''; position: absolute; top: 2px; left: 2px; width: 20px; height: 20px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.25); }
+.switch.on { background: var(--y-500); } .switch.on::after { left: 18px; }
+.legrow { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 10px; background: var(--y-100); font: 600 14px var(--font); }
+.legrow .t { flex: 1; display: flex; align-items: center; gap: 8px; }
+.legrow svg { width: 16px; height: 16px; color: var(--y-700); }
+.scrim { position: absolute; inset: 0; background: rgba(17,17,17,.32); z-index: 15; }
+/* ---------- mobile ---------- */
+.m { display: none; }
+@media (max-width: 600px) {
+  .app { display: none; }
+  .rowscroll .pill { height: 34px; font-size: 13px; padding: 0 12px; }
+  .m { display: block; position: relative; height: 100vh; overflow: hidden; background: #b9dbf6 url(../../public/map-preview.webp) 40% 45% / 760px auto no-repeat; }
+  .m-top { position: absolute; top: 8px; left: 8px; right: 8px; height: 62px; border-radius: 8px; background: #111; display: flex; align-items: center; gap: 8px; padding: 0 10px 0 16px; z-index: 5; }
+  .m-top img.logo { height: 22px; }
+  .m-top .sp { flex: 1; }
+  .m-top .prog { height: 42px; font-size: 17px; }
+  .m-top .prog img { height: 18px; }
+  .sheet { position: absolute; left: 0; right: 0; bottom: 0; background: #fff; border-radius: 18px 18px 0 0; box-shadow: 0 -8px 24px rgba(17,17,17,.12); padding: 8px 0 22px; z-index: 6; }
+  .handle { width: 42px; height: 5px; border-radius: 5px; background: rgba(17,17,17,.3); margin: 4px auto 12px; }
+  .rowscroll { display: flex; gap: 6px; overflow: hidden; padding: 0 16px; }
+  .mcard { margin: 12px 16px 0; display: flex; align-items: center; gap: 12px; padding: 6px; border: 1px solid var(--line); border-radius: 10px; }
+  .mcard img { width: 76px; height: 76px; border-radius: 6px; object-fit: cover; }
+  .mcard h3 { margin: 0 0 3px; font: 700 15px var(--title); }
+  .mcard p { margin: 0; font-size: 12.5px; color: var(--ink-3); }
+  .msheet { position: absolute; left: 0; right: 0; bottom: 0; z-index: 30; background: #fff; border-radius: 18px 18px 0 0; padding: 8px 16px 24px; box-shadow: 0 -10px 30px rgba(0,0,0,.2); }
+  .msheet h4 { margin: 4px 0 10px; font: 700 18px var(--title); display: flex; justify-content: space-between; align-items: center; }
+  .msheet h4 .clear { font: 600 13px var(--font); text-decoration: underline; color: var(--ink-2); }
+  .mfull { position: absolute; inset: 16px; z-index: 30; background: #fff; border-radius: 14px; padding: 16px 16px 0; overflow: hidden; display: flex; flex-direction: column; }
+  .mfull .scroll { flex: 1; overflow: hidden; }
+  .mfull .foot { display: flex; gap: 10px; align-items: center; padding: 12px 0 16px; border-top: 1px solid var(--line); }
+  .mfull .foot .cta { flex: 1; height: 48px; }
+  .scrim { position: absolute; inset: 0; z-index: 25; }
+}
+/* ---------- P3 · bandeau d'icônes ---------- */
+.cats { display: flex; gap: 16px; align-items: flex-end; }
+.cat { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 0 2px 10px; font: 600 12px var(--font); color: var(--ink-3); border-bottom: 2px solid transparent; white-space: nowrap; }
+.cat .ci { width: 26px; height: 26px; display: grid; place-items: center; color: var(--ink-3); }
+.cat .ci svg { width: 24px; height: 24px; }
+.cat.on { color: var(--ink); border-color: #111; }
+.cat.on .ci { color: var(--ink); }
+.cat.leg .ci { color: var(--y-700); }
+/* ---------- P4 · phrase ---------- */
+.phrase { font: 700 25px/1.45 var(--title); letter-spacing: -.01em; color: var(--ink); }
+.blank { display: inline-flex; align-items: center; gap: 6px; padding: 0 8px 0 6px; margin: 0 1px; border-radius: 8px; background: var(--y-200); box-shadow: inset 0 -3px 0 var(--y-500); cursor: pointer; }
+.blank img { height: 18px; border-radius: 2px; }
+.blank svg.c { width: 14px; height: 14px; color: var(--y-800); }
+.blank.open { background: var(--y-500); box-shadow: 2px 2px 0 #111; outline: 2px solid #111; }
+.tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.tile { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding: 12px; border-radius: 10px; border: 1px solid var(--line-2); background: #fff; font: 600 13px var(--font); }
+.tile .ti { width: 32px; height: 32px; border-radius: 8px; background: var(--s2); display: grid; place-items: center; color: var(--ink-2); }
+.tile .ti svg { width: 18px; height: 18px; }
+.tile small { color: var(--ink-3); font-weight: 500; }
+.tile.on { border: 2px solid #111; padding: 11px; box-shadow: 3px 3px 0 #111; }
+.tile.on .ti { background: var(--y-500); color: #111; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+const B = '../../public/';
+const I = {
+  phare: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M10 3h4l1 3H9l1-3Zm-1 4h6l1.5 14h-9L9 7Zm-6 2 3 1-.5 1.5L2.5 10.5 3 9Zm18 0 .5 1.5-3 1L18 10l3-1Z"/></svg>',
+  patri: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M11 2h2v3h2v2h-2v2l6 4v9h-5v-5a2 2 0 0 0-4 0v5H5v-9l6-4V7H9V5h2V2Z"/></svg>',
+  nature: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 13c2-1.6 3.6-1.6 5.6 0s3.6 1.6 5.6 0 3.6-1.6 5.8 0M3 18c2-1.6 3.6-1.6 5.6 0s3.6 1.6 5.6 0 3.6-1.6 5.8 0"/><circle cx="9" cy="7" r="3" fill="currentColor" stroke="none"/></svg>',
+  port: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="5" r="2"/><path d="M12 7v14M5 13a7 7 0 0 0 14 0M8 10h8"/></svg>',
+  prehi: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 6c3-1.5 15-1.5 18 0v3H3V6Zm3 4h3v10H6V10Zm9 0h3v10h-3V10Z"/></svg>',
+  plage: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 10a8 8 0 0 1 16 0H4Zm8 0 4 11M3 21h18"/></svg>',
+  leg: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 3h12v2h3v3a4 4 0 0 1-4 4h-.4A6 6 0 0 1 13 15.9V18h3v3H8v-3h3v-2.1A6 6 0 0 1 7.4 12H7a4 4 0 0 1-4-4V5h3V3Zm-1 4v1a2 2 0 0 0 2 2V7H5Zm12 0v3a2 2 0 0 0 2-2V7h-2Z"/></svg>',
+  all: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg>',
+  chev: '<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>',
+  check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
+  star: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3Z"/></svg>',
+  user: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/></svg>',
+  map: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Zm0 0v14m6-12v14"/></svg>',
+  listi: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 6h12M9 12h12M9 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg>',
+  filt: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2.5"/><circle cx="10" cy="17" r="2.5"/></svg>',
+  medal: '<svg viewBox="0 0 24 24" fill="currentColor" width="12" height="12"><path d="M7 2h3l2 5 2-5h3l-3.5 7.5A6 6 0 1 1 10.5 9.5L7 2Zm5 10a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"/></svg>',
+  search: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>',
+  x: '<svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>',
+  nav: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M21 3 3 10.5l7.5 2.9L13.5 21 21 3Z"/></svg>',
+  gear: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M10.3 2h3.4l.5 2.6 1.9.8 2.2-1.5 2.4 2.4-1.5 2.2.8 1.9 2.6.5v3.4l-2.6.5-.8 1.9 1.5 2.2-2.4 2.4-2.2-1.5-1.9.8-.5 2.6h-3.4l-.5-2.6-1.9-.8-2.2 1.5-2.4-2.4 1.5-2.2-.8-1.9L2 13.7v-3.4l2.6-.5.8-1.9-1.5-2.2 2.4-2.4 2.2 1.5 1.9-.8.5-2.6ZM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"/></svg>',
+};
+// Données réelles du site (classement, photos, compteurs des filtres)
+const P = [['Pointe du Raz', 'Plogoff', 2, 'pointe-du-raz-2'], ["Phare de l'île Vierge", 'Plouguerneau', 3, 'phare-ile-vierge'], ["Phare d'Ar-Men", 'Île-de-Sein', 3, 'phare-ar-men'], ['Phare de la Jument', 'Ouessant', 2, 'phare-jument'], ['Phare de la Vieille', 'Plogoff', 2, 'phare-vieille-3'], ['Locronan', 'Locronan', 1, 'locronan'], ["Phare du Créac'h", 'Ouessant', 3, 'c-phare-creach-0-f5226c'], ['Phare de Tévennec', 'Île-de-Sein', 2, 'phare-tevennec'], ["Phare d'Eckmühl", "Penmarc'h", 2, 'phare-eckmuhl']];
+const TYPES = [['Site naturel', 'nature', 6], ['Préhistoire', 'prehi', 1], ['Phare', 'phare', 19], ['Patrimoine', 'patri', 28], ['Plage', 'plage', 1], ['Port', 'port', 3]];
+const TERR = [['Léon', 'leon', 13], ['Bas Léon', 'bas-leon', 7], ['Ouessant', 'ouessant', 4], ['Pays Pagan', 'pays-pagan', 1], ['Haut Léon', 'haut-leon', 1], ['Cornouaille', 'cornouaille', 19], ['Cap Sizun', 'cap-sizun', 13], ['Pays Bigouden', 'pays-bigouden', 1], ['Penn Sardin', 'penn-sardin', 1], ['Aven', 'aven', 3], ['Glazik', 'glazik', 1]];
+const PROTS = [['Monument historique', 20], ['Grand Site de France', 3], ['Site classé', 1], ['Conservatoire du littoral', 1], ['Natura 2000', 1], ['Petite Cité de Caractère', 1], ['Patrimoine culturel immatériel', 1], ['Compagnon de la Libération', 1]];
+const flag = (f) => `<img src="${B}territoires/${f}.svg" alt="">`;
+const q = new URLSearchParams(location.search);
+const PNUM = +(q.get('p') || 1), VIEW = q.get('view') || 'map', OPEN = q.get('open') === '1';
+const brand = () => `<div class="brandbar"><img class="logo" src="../../src/assets/logo-guideme.svg" alt="GuideMe"><span class="sp"></span><span class="prog"><img src="${B}territoires/finistere.svg" alt="">0<small>%</small></span><span class="avatar">${I.user}</span></div>`;
+const card = ([t, c, m, img]) => `<div class="card"><img src="${B}photos/w240/${img}.webp" alt=""><div class="b"><h3>${t}</h3><p>${c} · <span class="m">${I.medal}${m}</span></p></div><div class="acts"><i>${I.star}</i><i>${I.check}</i></div></div>`;
+const gcard = ([t, c, m, img]) => `<div class="gcard"><img src="${B}photos/w240/${img}.webp" alt=""><div class="gb"><h3>${t}</h3><p>${c} · <b style="color:var(--y-700)">${m} médaille${m > 1 ? 's' : ''}</b></p></div></div>`;
+const toggle = (style = '') => `<div class="toggle" style="${style}"><span class="${VIEW === 'map' ? 'on' : ''}">${I.map}Carte</span><span class="${VIEW === 'list' ? 'on' : ''}">${I.listi}Liste</span></div>`;
+const tools = () => (VIEW === 'map' ? `<div class="tools"><i>${I.gear}</i><i>${I.nav}</i></div>` : '');
+const mainArea = (top = '', items = P) => `<div class="main">${VIEW === 'map' ? '<div class="map"></div>' : `<div class="grid">${items.map(gcard).join('')}</div>`}${top}${tools()}</div>`;
+const sideList = (n = 9) => (VIEW === 'map' ? `<div class="list">${P.slice(0, n).map(card).join('')}</div>` : '');
+const countLine = (txt) => `<p class="count">${txt}</p>`;
+const typeOpts = (sel = 'Phare') => TYPES.map(([l, ic, n]) => `<div class="opt ${l === sel ? 'on' : ''}"><span class="cb">${l === sel ? I.check : ''}</span><span class="ico">${I[ic]}</span><span class="lbl">${l}</span><span class="n">${n}</span></div>`).join('');
+const legRow = (on = false) => `<div class="legrow"><span class="t">${I.leg} Légendaires uniquement <span class="n" style="font-size:12px;color:var(--y-800)">9</span></span><span class="switch ${on ? 'on' : ''}"></span></div>`;
+
+// ===================== 1 · La barre de filtres (pastilles déroulantes, en haut, partout) =====================
+const bar1 = (pad) => `<div style="display:flex;gap:8px;align-items:center;${pad}">
+  <span class="pill">${flag('finistere')}Territoire${I.chev}</span>
+  <span class="pill ${OPEN ? 'on' : ''}">Type ${OPEN ? '<span class="badge">1</span>' : ''}${I.chev}</span>
+  <span class="pill">Distinction${I.chev}</span>
+  <span class="pill leg">${I.leg.replace('<svg', '<svg style="color:var(--y-700)"')}Légendaires</span></div>`;
+function P1() {
+  const pop = OPEN ? `<div class="pop" style="top:66px;left:${VIEW === 'map' ? 134 : 134}px;width:300px">${typeOpts()}<div class="pop-foot"><button class="clear">Effacer</button><span class="cta">Voir 19 spots</span></div></div>` : '';
+  return `<div class="app"><div class="side">${brand()}${countLine(VIEW === 'map' ? '<b>32</b> pépites made in Penn-ar-Bed' : '<b>32</b> pépites · vue liste')}${VIEW === 'map' ? sideList() : `<div style="padding:0 24px;color:var(--ink-3);font-size:13px;line-height:1.6">Les filtres restent en haut, au même endroit en carte et en liste.</div>`}</div>
+    ${mainArea(`<div style="position:absolute;top:0;left:0;right:0;height:64px;z-index:5;display:flex;align-items:center;padding:0 64px 0 16px;gap:12px;background:${VIEW === 'map' ? 'linear-gradient(rgba(250,249,246,.96),rgba(250,249,246,.0))' : 'var(--bg)'}">${bar1('')}<span style="flex:1"></span>${toggle('position:static;transform:none')}</div>${pop}`)}</div>
+    <div class="m"><div class="m-top"><img class="logo" src="../../src/assets/logo-guideme.svg"><span class="sp"></span><span class="prog"><img src="${B}territoires/finistere.svg">0<small>%</small></span><span class="avatar">${I.user}</span></div>
+      <div class="sheet"><div class="handle"></div><div class="rowscroll">${bar1('')}</div>${mcard(P[1])}</div>
+      ${OPEN ? `<div class="scrim" style="background:rgba(17,17,17,.35)"></div><div class="msheet"><div class="handle"></div><h4>Type de spot <button class="clear">Effacer</button></h4>${typeOpts()}<div style="margin-top:12px"><span class="cta" style="width:100%;height:48px">Voir 19 spots</span></div></div>` : ''}</div>`;
+}
+const mcard = ([t, c, m, img]) => `<div class="mcard"><img src="${B}photos/w240/${img}.webp"><div><h3>${t}</h3><p>${c} · <b style="color:var(--y-700)">${m}</b></p></div></div>`;
+const mtop = () => `<div class="m-top"><img class="logo" src="../../src/assets/logo-guideme.svg"><span class="sp"></span><span class="prog"><img src="${B}territoires/finistere.svg">0<small>%</small></span><span class="avatar">${I.user}</span></div>`;
+
+// ===================== 2 · Le panneau « Filtres » (un bouton, un panneau, des pastilles actives) =====================
+const panel2 = () => `${legRow(false)}
+  <div class="sec-t">Territoires</div><div class="wrap">${TERR.map(([l, f, n]) => `<span class="chip ${l === 'Cap Sizun' ? 'on' : ''}">${flag(f)}${l}<span class="n">${n}</span></span>`).join('')}</div>
+  <div class="sec-t">Types de spots</div><div class="wrap">${TYPES.map(([l, ic, n]) => `<span class="chip ${l === 'Phare' ? 'on' : ''}">${I[ic]}${l}<span class="n">${n}</span></span>`).join('')}</div>
+  <div class="sec-t">Distinctions</div><div class="wrap">${PROTS.slice(0, 6).map(([l, n]) => `<span class="chip">${l}<span class="n">${n}</span></span>`).join('')}</div>`;
+function P2() {
+  const head = `<div style="display:flex;gap:8px;padding:14px 16px 0"><span class="pill" style="flex:1;color:var(--ink-3);font-weight:500">${I.search}Rechercher un spot, une commune…</span><span class="pill on">${I.filt}Filtres<span class="badge">2</span></span></div>
+    <div style="display:flex;gap:6px;padding:10px 16px 0;flex-wrap:wrap"><span class="chip on">${flag('cap-sizun')}Cap Sizun${I.x}</span><span class="chip on">${I.phare}Phare${I.x}</span><button style="font:600 12.5px var(--font);text-decoration:underline;color:var(--ink-3);padding:0 6px">Tout effacer</button></div>`;
+  const pan = OPEN ? `<div class="scrim" style="left:480px"></div><div style="position:absolute;z-index:20;top:0;left:0;bottom:0;width:480px;background:#fff;box-shadow:12px 0 40px rgba(17,17,17,.18);display:flex;flex-direction:column">
+      <div style="display:flex;justify-content:space-between;align-items:center;padding:22px 24px 8px"><b style="font:700 22px var(--title)">Filtres</b><span style="width:36px;height:36px;border-radius:50%;background:var(--s2);display:grid;place-items:center">${I.x}</span></div>
+      <div style="flex:1;overflow:hidden;padding:6px 24px">${panel2()}</div>
+      <div style="display:flex;justify-content:space-between;align-items:center;padding:14px 24px 18px;border-top:1px solid var(--line)"><button class="clear" style="font:600 13px var(--font);text-decoration:underline">Tout effacer</button><span class="cta">Voir les spots</span></div></div>` : '';
+  return `<div class="app"><div class="side">${brand()}${head}${countLine('<b>Phares</b> en Cap Sizun')}${VIEW === 'map' ? `<div class="list">${[P[2], P[4], P[7]].map(card).join('')}</div>` : ''}</div>${mainArea(toggle(), [P[2], P[4], P[7]])}${pan}</div>
+    <div class="m">${mtop()}<div class="sheet"><div class="handle"></div><div class="rowscroll"><span class="pill on" style="height:34px">${I.filt}Filtres<span class="badge">2</span></span><span class="chip on">${flag('cap-sizun')}Cap Sizun${I.x}</span><span class="chip on">${I.phare}Phare${I.x}</span></div>${mcard(P[2])}</div>
+      ${OPEN ? `<div class="scrim" style="background:rgba(17,17,17,.35)"></div><div class="mfull"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px"><b style="font:700 20px var(--title)">Filtres</b><span style="width:34px;height:34px;border-radius:50%;background:var(--s2);display:grid;place-items:center">${I.x}</span></div><div class="scroll">${panel2()}</div><div class="foot"><button style="font:600 13px var(--font);text-decoration:underline">Tout effacer</button><span class="cta">Voir les spots</span></div></div>` : ''}</div>`;
+}
+
+// ===================== 3 · Le bandeau d'icônes (types en un coup d'œil) + territoire + filtres =====================
+const CATS = [['Tous', 'all'], ['Légendaires', 'leg'], ['Phares', 'phare'], ['Patrimoine', 'patri'], ['Sites naturels', 'nature'], ['Ports', 'port'], ['Préhistoire', 'prehi'], ['Plages', 'plage']];
+const cats = (sel, gap) => `<div class="cats" style="${gap}">${CATS.map(([l, ic]) => `<span class="cat ${l === sel ? 'on' : ''} ${ic === 'leg' ? 'leg' : ''}"><span class="ci">${I[ic]}</span>${l}</span>`).join('')}</div>`;
+function P3() {
+  const pop = OPEN ? `<div class="pop" style="top:86px;right:150px;width:300px"><div style="font:700 11px var(--font);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);padding:6px 10px">Où ?</div>
+      <div class="opt"><span class="ico">${flag('finistere')}</span><span class="lbl">Tout le Finistère</span><span class="n">32</span></div>
+      ${TERR.slice(0, 7).map(([l, f, n]) => `<div class="opt ${l === 'Cap Sizun' ? 'on' : ''}" style="${['Bas Léon', 'Ouessant', 'Pays Pagan', 'Haut Léon', 'Cap Sizun'].includes(l) ? 'padding-left:28px' : ''}"><span class="ico">${flag(f)}</span><span class="lbl">${l}</span><span class="n">${n}</span></div>`).join('')}</div>` : '';
+  const strip = `<div style="position:absolute;top:0;left:0;right:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;align-items:flex-end;gap:20px;padding:14px 64px 0 28px;height:76px">${cats('Phares', '')}<span style="flex:1"></span>
+      <div style="display:flex;gap:8px;padding-bottom:14px"><span class="pill ${OPEN ? 'on' : ''}">${flag('cap-sizun')}Cap Sizun${I.chev}</span><span class="pill">${I.filt}Distinctions</span></div></div>`;
+  return `<div class="app"><div class="side">${brand()}${countLine('<b>Phares</b> en Cap Sizun')}${VIEW === 'map' ? `<div class="list">${[P[2], P[4], P[7]].map(card).join('')}</div>` : ''}</div>${mainArea(strip + toggle('top:88px') + pop, [P[2], P[4], P[7]]).replace('class="grid"', 'class="grid" style="padding-top:140px"')}</div>
+    <div class="m">${mtop()}<div style="position:absolute;top:78px;left:8px;right:8px;z-index:5;background:#fff;border-radius:10px;box-shadow:0 2px 10px rgba(17,17,17,.12);padding:10px 12px 0;overflow:hidden">${cats('Phares', 'gap:20px')}</div>
+      <div class="sheet"><div class="handle"></div><div class="rowscroll"><span class="pill ${OPEN ? 'on' : ''}" style="height:34px">${flag('cap-sizun')}Cap Sizun${I.chev}</span><span class="pill" style="height:34px">${I.filt}Distinctions</span></div>${mcard(P[2])}</div>
+      ${OPEN ? `<div class="scrim" style="background:rgba(17,17,17,.35)"></div><div class="msheet"><div class="handle"></div><h4>Où ? <button class="clear">Tout le Finistère</button></h4>${TERR.slice(0, 7).map(([l, f, n]) => `<div class="opt ${l === 'Cap Sizun' ? 'on' : ''}"><span class="ico">${flag(f)}</span><span class="lbl">${l}</span><span class="n">${n}</span></div>`).join('')}</div>` : ''}</div>`;
+}
+
+// ===================== 4 · La phrase à compléter (« Montre-moi … en … ») =====================
+const phrase = (size, open) => `<div class="phrase" style="font-size:${size}px">Montre-moi <span class="blank ${open ? 'open' : ''}">${I.phare.replace('<svg', '<svg style="width:18px;height:18px"')}les phares${I.chev.replace('class="chev"', 'class="c"')}</span> en <span class="blank">${flag('cap-sizun')}Cap Sizun${I.chev.replace('class="chev"', 'class="c"')}</span></div>`;
+const tiles = () => `<div class="tiles">${[['Tous les spots', 'all', 32], ...TYPES.map(([l, ic, n]) => [l, ic, n])].slice(0, 6).map(([l, ic, n]) => `<div class="tile ${l === 'Phare' ? 'on' : ''}"><span class="ti">${I[ic]}</span>${l === 'Phare' ? 'Les phares' : l}<small>${n} spots</small></div>`).join('')}</div>`;
+function P4() {
+  const head = `<div style="padding:22px 24px 4px">${phrase(25, OPEN)}<div style="display:flex;gap:8px;margin-top:12px;align-items:center"><span class="chip" style="background:var(--y-100);border-color:#f1d488">${I.leg.replace('<svg', '<svg style="color:var(--y-700)"')}Que les légendaires</span><span class="chip">+ Distinction</span></div></div>`;
+  const pop = OPEN ? `<div class="pop" style="top:150px;left:150px;width:420px;padding:14px">${tiles()}<div class="pop-foot"><button class="clear">Tous les spots</button><span class="cta">Voir 19 phares</span></div></div>` : '';
+  return `<div class="app"><div class="side">${brand()}${head}${countLine('<b>Phares</b> en Cap Sizun')}${VIEW === 'map' ? `<div class="list">${[P[2], P[4], P[7]].map(card).join('')}</div>` : ''}${pop}</div>${mainArea(toggle(), [P[2], P[4], P[7]])}</div>
+    <div class="m">${mtop()}<div class="sheet"><div class="handle"></div><div style="padding:0 16px">${phrase(19, OPEN)}</div>${mcard(P[2])}</div>
+      ${OPEN ? `<div class="scrim" style="background:rgba(17,17,17,.35)"></div><div class="msheet"><div class="handle"></div><h4>Montre-moi… <button class="clear">Tous les spots</button></h4>${tiles().replace('class="tiles"', 'class="tiles" style="grid-template-columns:repeat(2,1fr)"')}<div style="margin-top:12px"><span class="cta" style="width:100%;height:48px">Voir 19 phares</span></div></div>` : ''}</div>`;
+}
+document.getElementById('root').innerHTML = [P1, P2, P3, P4][PNUM - 1]();
+</script>
+</body>
+</html>
