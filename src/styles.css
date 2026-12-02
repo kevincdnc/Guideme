@@ -4298,7 +4298,5 @@ details.sources[open] > summary { margin-bottom: 8px; }
 
 /* « Lire la suite » plus visible : davantage d'air au-dessus et en dessous */
 .story-cta { margin: 28px 0 24px !important; }
-.story-cta:not(.is-open) { margin-top: 22px !important; }
+.story-cta:not(.is-open) { margin-top: 44px !important; }
 
-/* Carte d'identité : l'icône du type avant son libellé */
-.idc-rows dd.idc-type .idc-ico, dd.idc-type .idc-ico { width: auto !important; flex: 0 0 auto !important; margin-right: 6px; }

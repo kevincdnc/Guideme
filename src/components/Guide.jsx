@@ -695,7 +695,7 @@ function IdentityCard({ place, onRoute }) {
           )}
         </div>
         <div><dt>Commune</dt><dd>{commune}{addr?.cp ? <span className="idc-cp"> </span> : null}</dd></div>
-        {type && <div><dt>Type</dt><dd className="idc-type"><span className="idc-ico"><TypeIcon name={type.type} size={17} /></span>{type.label}</dd></div>}
+        {type && <div><dt>Type</dt><dd>{type.label}<span className="idc-ico"><TypeIcon name={type.type} size={18} /></span></dd></div>}
         {prots.length > 0 && (
           <div><dt>{prots.length > 1 ? 'Distinctions' : 'Distinction'}</dt><dd className="idc-labels">
             {/* une seule distinction : son nom (sans « classé / inscrit ») sur une ligne à côté du logo */}
@@ -887,12 +887,19 @@ export default function Guide({ place: lite, onClose, variant = 'panel' }) {
   // Récit : 1re partie = L'essentiel ; parties « fold » = Pour aller plus loin (repliées)
   const storyParts = place.sections.filter((s) => s.paragraphs?.length);
   const essentiel = storyParts[0];
+  // Avant « Lire la suite » : les paragraphes du récit jusqu'à ~1 200 caractères (au moins 2, jamais coupés)
+  const leadCount = useMemo(() => {
+    if (!essentiel) return 0;
+    let sum = 0, n = 0;
+    for (const t of essentiel.paragraphs) { if (n >= 2 && sum + t.length > 1200) break; sum += t.length; n += 1; }
+    return n;
+  }, [essentiel]);
   const bodyParts = storyParts.slice(1).filter((s) => !s.fold);
   const foldParts = storyParts.slice(1).filter((s) => s.fold);
   const linkify = useLinkify(place);
   const [routeOpen, setRouteOpen] = useState(false);
   const [storyOpen, setStoryOpen] = useState(false);
-  const storyBlocks = useMemo(() => new Set([...(essentiel?.paragraphs.slice(2).map((_, i) => `${essentiel.id}-${i + 2}`) || []), ...[...bodyParts, ...foldParts].flatMap((x) => x.paragraphs.map((_, i) => `${x.id}-${i}`))]), [place]); // eslint-disable-line react-hooks/exhaustive-deps
+  const storyBlocks = useMemo(() => new Set([...(essentiel?.paragraphs.slice(leadCount).map((_, i) => `${essentiel.id}-${i + leadCount}`) || []), ...[...bodyParts, ...foldParts].flatMap((x) => x.paragraphs.map((_, i) => `${x.id}-${i}`))]), [place]); // eslint-disable-line react-hooks/exhaustive-deps
   const storyHasMore = storyBlocks.size > 0 || place.records?.some((r) => r.more) || !!place.film;
   const isPage = variant === 'page';
   const [visitedIds, toggleVisited] = useVisited();
@@ -1227,7 +1234,7 @@ export default function Guide({ place: lite, onClose, variant = 'panel' }) {
                 </div>
               ))}
             </dl>
-            {(storyFull ? essentiel.paragraphs : essentiel.paragraphs.slice(0, 2)).slice(1).map((p, j) => { const i = j + 1; return (
+            {(storyFull ? essentiel.paragraphs : essentiel.paragraphs.slice(0, leadCount)).slice(1).map((p, j) => { const i = j + 1; return (
               <p key={i} data-block={`${essentiel.id}-${i}`} className={`para ${currentId === `${essentiel.id}-${i}` ? 'is-reading' : ''}`}>{linkify(p)}</p>
             ); })}
             {/* Film du lieu : toujours visible, jamais caché derrière « Lire la suite » */}
