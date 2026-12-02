@@ -1331,8 +1331,8 @@ export default function App() {
                     <TagBar value={tag} onChange={changeTag} places={PLACES} visitedCount={allVisited.length} wantedCount={wanted.length} query={query} onQuery={setQuery} statusInMenu wrap zone={zone} onZone={changeZone} legend={legend} onLegend={setLegend} prots={prots} onProts={changeProts} types={types} onTypes={changeTypes} />
                   </div>
                 )}
-                {listUx === 'c1' ? (() => { const zr = zone ? [...GRANDS_PAYS, ...REGIONS].find((r) => r.id === zone) : null; const all = !tag && !types.length && !prots.length && !zone && !query?.trim() && !legend; return (
-                  <p className="list-view-head lux-head"><span className="lux-head-flag">{zr ? <TerritoryFlag region={zr} /> : <img src={`${import.meta.env.BASE_URL}territoires/finistere.svg`} alt="" />}</span><b>{visible.length}</b> {all ? 'pépites made in Penn-ar-Bed' : listLabel({ tag, types, prots, zone, n: visible.length, query })}</p>
+                {listUx === 'c1' ? (() => { const all = !tag && !types.length && !prots.length && !zone && !query?.trim() && !legend; return (
+                  <p className="sidebar-sub lux-sub"><b>{visible.length}</b> {listLabel({ tag, types, prots, zone, n: visible.length, query })}{all && <> <span className="sidebar-made">made in Penn-ar-Bed</span></>}</p>
                 ); })() : <p className="list-view-head"><b>{visible.length}</b> {listLabel({ tag, types, prots, zone, n: visible.length, query })}</p>}
                 {visible.length === 0 && <p className="sidebar-empty">Aucun spot ne correspond.</p>}
                 {listUx === 'c3' && (zone || types.length || prots.length) ? (
@@ -1360,7 +1360,7 @@ export default function App() {
         // Mobile : cartes en carrousel sur la carte ; la poignée (ou un glissé vers le haut) ouvre la liste en feuille
         <div className={`rail-wrap ${sheet === 'list' ? 'is-list' : ''}`} ref={railWrapRef}>
           <button className="sheet-handle" aria-label={sheet === 'list' ? 'Revenir à la carte' : `Afficher la liste (${visible.length})`} aria-expanded={sheet === 'list'} {...sheetDrag}><i /></button>
-          {sheet === 'list' && <p className="sheet-head lux-head"><span className="lux-head-flag">{zone ? <TerritoryFlag region={[...GRANDS_PAYS, ...REGIONS].find((r) => r.id === zone)} /> : <img src={`${import.meta.env.BASE_URL}territoires/finistere.svg`} alt="" />}</span><b>{visible.length}</b> {!tag && !types.length && !prots.length && !zone && !query?.trim() && !legend ? 'pépites made in Penn-ar-Bed' : listLabel({ tag, types, prots, zone, n: visible.length, query })}</p>}
+          {sheet === 'list' && <p className="sidebar-sub sheet-sub"><b>{visible.length}</b> {listLabel({ tag, types, prots, zone, n: visible.length, query })}{!tag && !types.length && !prots.length && !zone && !query?.trim() && !legend && <> <span className="sidebar-made">made in Penn-ar-Bed</span></>}</p>}
           <TagBar value={tag} onChange={changeTag} places={PLACES} visitedCount={allVisited.length} wantedCount={wanted.length} query={query} onQuery={setQuery} zone={zone} onZone={changeZone} legend={legend} onLegend={setLegend} prots={prots} onProts={changeProts} types={types} onTypes={changeTypes} />
           {sheet === 'map' ? (
             <div className="rail" ref={railRef} onScroll={handleRailScroll}>
@@ -1378,11 +1378,6 @@ export default function App() {
               ))}
             </div>
           )}
-          {/* bascule Carte / Liste, toujours visible : au-dessus des cartes sur la carte, en bas de la liste */}
-          <div className={`view-toggle ${sheet === 'list' ? 'is-list' : ''}`} role="tablist" aria-label="Affichage">
-            <button role="tab" aria-selected={sheet === 'map'} className={sheet === 'map' ? 'is-on' : ''} onClick={() => setSheet('map')}><Icon name="map" size={15} /> Carte</button>
-            <button role="tab" aria-selected={sheet === 'list'} className={sheet === 'list' ? 'is-on' : ''} onClick={() => setSheet('list')}><Icon name="list" size={15} /> Liste</button>
-          </div>
         </div>
       )}
 
