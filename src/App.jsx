@@ -998,6 +998,7 @@ export default function App() {
   const [route, setRoute] = useState(readRoute);
   const [selected, setSelected] = useState(() => readRoute());
   const fromRail = useRef(false);
+  const railJump = useRef(0); // défilement du carrousel fait par le code (et non au doigt)
   const place = route ? getPlace(route) : null;
   // retour à la carte après une fiche ouverte au chargement (mobile) : on crée la carte à ce moment-là
   const hadPlace = useRef(!!place);
@@ -1161,8 +1162,10 @@ export default function App() {
     }
     // Sur mobile, amène la carte correspondante au centre du carrousel
     if (!fromRail.current && railRef.current) {
-      const card = railRef.current.querySelector(`[data-id="${id}"]`);
-      card?.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+      // la bonne carte s'affiche directement (sans faire défiler les autres, qui seraient sélectionnées au passage)
+      const rail = railRef.current;
+      const card = rail.querySelector(`[data-id="${id}"]`);
+      if (card) { railJump.current = Date.now(); rail.scrollTo({ left: card.offsetLeft - (rail.clientWidth - card.clientWidth) / 2, behavior: 'instant' }); }
     }
     fromRail.current = false;
   }, [open]);
@@ -1274,6 +1277,7 @@ export default function App() {
     if (best && best !== selectedRef.current) { fromRail.current = true; select(best); }
   };
   const handleRailScroll = () => {
+    if (Date.now() - railJump.current < 500) return; // carrousel recalé par le code : rien à sélectionner
     if (!railFrame.current) railFrame.current = requestAnimationFrame(() => { railFrame.current = 0; pickCentered(true); });
     clearTimeout(onRailScroll.current);
     onRailScroll.current = setTimeout(() => pickCentered(false), 120);

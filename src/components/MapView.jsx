@@ -289,7 +289,8 @@ function markerEl(place, onSelect, onToggleVisited, onToggleWanted, onOpenPlace)
     const r = el.getBoundingClientRect();
     const need = (el.__popH || 500) + 24;
     const above = r.bottom - (map?.top || 0) - 40, below = (map?.bottom || window.innerHeight) - r.bottom;
-    el.classList.toggle('pop-below', above < need && below > above);
+    // mobile : le lieu est recentré à chaque sélection, la pop-over a toujours la place au-dessus
+    el.classList.toggle('pop-below', window.innerWidth >= 900 && above < need && below > above);
     requestAnimationFrame(() => {
       const l = el.querySelector('.gm-marker-label'); const h = l?.getBoundingClientRect().height; if (h > 200) el.__popH = h;
       // titre : toujours sur une ligne (on réduit la taille seulement si le nom est très long)
@@ -362,9 +363,19 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       const m = map.current;
       if (!m) return;
       const zoom = Math.min(m.getMaxZoom(), m.getZoom() + Math.log2(factor));
-      // mobile : glissement court et fluide (pas de « vol » en arc, qui fait attendre la pop-over)
-      if (window.innerWidth < 900) m.easeTo({ center: coords, zoom, padding: padding || undefined, duration: 420, easing: (t) => 1 - (1 - t) ** 3, essential: true });
-      else m.flyTo({ center: coords, zoom, padding: padding || undefined, speed: 1.2, essential: true });
+      if (window.innerWidth < 900) {
+        // Mobile : zoom 130 % (ou le zoom en cours s'il est déjà plus fort), lieu + pop-over centrés
+        // entre la barre GuideMe et le panneau blanc du bas ; glissement court (pas de « vol » en arc)
+        const z0 = box.current?.__z0 ?? m.__home?.zoom ?? m.getZoom();
+        const target = Math.min(m.getMaxZoom(), Math.max(m.getZoom(), z0 + Math.log2(1.3)));
+        const bar = document.querySelector('.topbar')?.getBoundingClientRect();
+        const panel = document.querySelector('.rail-wrap')?.getBoundingClientRect();
+        const h = m.getContainer().clientHeight;
+        const top = bar ? bar.bottom : 70;
+        const bottom = panel ? Math.max(0, h - panel.top) : 200;
+        // la pop-over s'ouvre au-dessus du pin : on centre l'ensemble pin + pop-over
+        m.easeTo({ center: coords, zoom: target, padding: { top, bottom, left: 0, right: 0 }, offset: [0, 62], duration: 420, easing: (t) => 1 - (1 - t) ** 3, essential: true });
+      } else m.flyTo({ center: coords, zoom, padding: padding || undefined, speed: 1.2, essential: true });
     },
     flyTo(coords, zoom = 11.5) {
       map.current?.flyTo({ center: coords, zoom, padding: padding || undefined, speed: 1.4, essential: true });
