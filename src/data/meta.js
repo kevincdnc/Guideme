@@ -23,10 +23,10 @@ export const TAGS = [
 // color : couleur principale du drapeau, pour la zone sur la carte (public/territoires/zones.json).
 export const GRANDS_PAYS = [
   { id: 'leon', label: 'Léon', color: '#FFE003', flag: true, pays: [
-    { id: 'bas-leon', label: 'Bas Léon', color: '#e0b400', flag: false, ids: ['phare-pierres-noires', 'phare-saint-mathieu', 'phare-kermorvan', 'phare-trezien', 'phare-four', 'phare-petit-minou', 'phare-portzic'] },
+    { id: 'bas-leon', label: 'Bas Léon', color: '#e0b400', flag: true, ids: ['phare-pierres-noires', 'phare-saint-mathieu', 'phare-kermorvan', 'phare-trezien', 'phare-four', 'phare-petit-minou', 'phare-portzic'] },
     { id: 'ouessant', label: 'Ouessant', color: '#e0b400', flag: false, ids: ['phare-creach', 'phare-stiff', 'phare-jument', 'phare-kereon'] },
-    { id: 'pays-pagan', label: 'Pays Pagan', color: '#e0b400', flag: false, ids: ['phare-ile-vierge'] },
-    { id: 'haut-leon', label: 'Haut Léon', color: '#e0b400', flag: false, ids: ['phare-batz'] },
+    { id: 'pays-pagan', label: 'Pays Pagan', color: '#e0b400', flag: true, ids: ['phare-ile-vierge'] },
+    { id: 'haut-leon', label: 'Haut Léon', color: '#e0b400', flag: true, ids: ['phare-batz'] },
   ] },
   // Drapeaux des pays de Cornouaille : même format que Léon et Cornouaille (coins arrondis compris dans le dessin)
   // showEmpty : drapeau affiché même sans spot (pour le moment)
