@@ -4521,7 +4521,7 @@ details.sources[open] > summary { margin-bottom: 8px; }
   .app .map.map .gm-marker.gm-marker.gm-marker:not(.is-pop) .gm-marker-label { display: none !important; }
 
   /* Pop-over : photo à gauche, titre + commune centrés verticalement, distinction en haut à droite, boutons en bas */
-  .map .gm-marker.is-available.is-pop .gm-marker-label { grid-template-columns: 96px 1fr !important; grid-template-rows: 1fr auto auto 1fr auto; row-gap: 0 !important; bottom: calc(100% + 12px) !important; border-radius: 12px !important; }
+  .map .gm-marker.is-available.is-pop .gm-marker-label { grid-template-columns: 96px 1fr !important; grid-template-rows: 1fr auto auto 1fr auto; row-gap: 0 !important; bottom: calc(100% + 6px) !important; border-radius: 12px !important; }
   .map .gm-marker.is-available.is-pop .gm-pop-main { display: contents !important; }
   .map .gm-marker.is-available.is-pop .gm-pop-img { grid-row: 1 / -1 !important; grid-column: 1; align-self: stretch; height: auto !important; min-height: 96px; border-radius: 4px !important; } /* arrondi concentrique : 12 px du bloc − 9 px de marge */
   .map .gm-marker.is-available.is-pop .gm-pop-head { grid-row: 2; grid-column: 2; padding-right: 26px; }
@@ -4657,3 +4657,23 @@ details.sources[open] > summary { margin-bottom: 8px; }
   .map.is-popping .gm-marker:not(:hover):not(.is-pop) *, .map:has(.gm-marker.is-pop) .gm-marker:not(.is-pop):not(:hover) * { transition: none !important; animation: none !important; }
   .map.is-popping .gm-marker:not(:hover):not(.is-pop) .gm-marker-body { transform: none !important; }
 }
+
+/* =====================================================================
+   Mobile : pop-over plus près du pin, pins plus petits selon le zoom, liste plus dense
+   ===================================================================== */
+@media (max-width: 899px) {
+  /* repères « page » à la même taille que les pins de la carte (-30 % jusqu'à 100 % de zoom, -15 % au-delà) */
+  .map.m-bd .gm-marker .gm-ink { zoom: calc(.773 * var(--pin-k, 1)) !important; }
+  /* liste : 4 px entre les cartes, 2 px de moins entre le titre et la description */
+  .sheet-list { gap: 4px !important; }
+  .sheet-list .place-card .pc-body h3, .sheet-list .place-card .pc-title { margin-bottom: -2px !important; }
+  /* liste : compteur + « déjà visités » / « to-do » sur la même ligne */
+  .sheet-subrow { display: flex; align-items: center; gap: 6px; margin: 2px 16px 10px; }
+  .sheet-subrow .sheet-sub { flex: 1; margin: 0 !important; min-width: 0; }
+  .sheet-subrow .tag { height: 30px; flex: none; }
+  /* liste : tags sur 2 lignes (territoires, puis types qui défilent et « + » en bout de ligne) */
+  .rail-wrap.is-list .tagbar-wrap.is-rows { padding: 0 16px 8px; }
+  .rail-wrap.is-list .tagbar-wrap.is-rows .tagbar { flex-wrap: wrap !important; overflow: visible !important; -webkit-mask-image: none !important; mask-image: none !important; row-gap: 6px; }
+}
+.tagbar-wrap.is-rows .tag-row2 .tag-plus { padding: 0 !important; width: 38px; min-width: 38px; justify-content: center; }
+.tagbar-wrap.is-rows .tag-row2 .tag-plus svg { flex: none; }

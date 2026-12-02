@@ -1253,6 +1253,11 @@ export default function App() {
     }
     else if (autoMini.current) { autoMini.current = false; if (sheet === 'mini') toMid(); }
   };
+  // Liste ouverte alors qu'un lieu est sélectionné (pop-over ouverte) : sa carte est mise en avant et amenée à l'écran
+  useEffect(() => {
+    if (sheet !== 'list' || !selected) return;
+    requestAnimationFrame(() => { const el = document.querySelector(`.sheet-list .place-card[data-id="${selected}"]`); el?.scrollIntoView({ block: 'center' }); });
+  }, [sheet]); // eslint-disable-line react-hooks/exhaustive-deps
   const toggleSheet = () => (sheet === 'list' ? closeSheet() : sheet === 'mini' ? toMid() : openSheet());
   const drag = useRef(null);
   const startDrag = (y, x, mode) => { drag.current = { y0: y, x0: x, t0: Date.now(), dy: 0, mode, base: mode === 'mini' ? miniY() : 0, active: false }; };
@@ -1501,8 +1506,15 @@ export default function App() {
         // Mobile : cartes en carrousel sur la carte ; la poignée (ou un glissé vers le haut) ouvre la liste en feuille
         <div className={`rail-wrap ${sheet === 'list' ? 'is-list' : ''} ${sheet === 'mini' ? 'is-mini' : ''} ${fromList ? 'from-list' : ''}`} ref={railWrapRef} {...(sheet === 'list' ? sheetListDrag : panelSwipe)}>
           <button className="sheet-handle" aria-label={sheet === 'list' ? 'Revenir à la carte' : `Afficher la liste (${visible.length})`} aria-expanded={sheet === 'list'} {...sheetDrag}><i /></button>
-          {sheet === 'list' && <p className="sidebar-sub sheet-sub"><b>{visible.length}</b> {listLabel({ tag, types, prots, zone, n: visible.length, query })}{!tag && !types.length && !prots.length && !zone && !query?.trim() && !legend && <> <span className="sidebar-made">made in Penn-ar-Bed</span></>}</p>}
-          <TagBar value={tag} onChange={changeTag} places={PLACES} visitedCount={allVisited.length} wantedCount={wanted.length} query={query} onQuery={setQuery} zone={zone} onZone={changeZone} legend={legend} onLegend={setLegend} prots={prots} onProts={changeProts} types={types} onTypes={changeTypes} />
+          {sheet === 'list' && (
+            // Liste : « déjà visités » et « to-do » sur la ligne du compteur (plus de place pour les tags)
+            <div className="sheet-subrow">
+              <p className="sidebar-sub sheet-sub"><b>{visible.length}</b> {listLabel({ tag, types, prots, zone, n: visible.length, query })}{!tag && !types.length && !prots.length && !zone && !query?.trim() && !legend && <> <span className="sidebar-made">made in Penn-ar-Bed</span></>}</p>
+              {(allVisited.length > 0 || tag === 'visited') && <button className={`tag tag--visited tag--count ${tag === 'visited' ? 'is-active' : ''}`} onClick={() => changeTag(tag === 'visited' ? null : 'visited')} aria-pressed={tag === 'visited'} aria-label={`${allVisited.length} lieux visités`}><Icon name="check" size={14} stroke={2.8} /> {allVisited.length}</button>}
+              {(wanted.length > 0 || tag === 'wanted') && <button className={`tag tag--wanted tag--count ${tag === 'wanted' ? 'is-active' : ''}`} onClick={() => changeTag(tag === 'wanted' ? null : 'wanted')} aria-pressed={tag === 'wanted'} aria-label={`${wanted.length} dans ta to-do list`}><Icon name="star" size={14} stroke={2.2} /> {wanted.length}</button>}
+            </div>
+          )}
+          <TagBar value={tag} onChange={changeTag} places={PLACES} visitedCount={allVisited.length} wantedCount={wanted.length} query={query} onQuery={setQuery} statusInMenu={sheet === 'list'} wrap={sheet === 'list'} twoRows={sheet === 'list'} zone={zone} onZone={changeZone} legend={legend} onLegend={setLegend} prots={prots} onProts={changeProts} types={types} onTypes={changeTypes} />
           {sheet !== 'list' ? (
             <div className="rail" ref={railRef} onScroll={handleRailScroll}>
               {visible.map((p, i) => (
@@ -1515,7 +1527,7 @@ export default function App() {
               {/* dans la liste, toucher un lieu ouvre directement sa fiche */}
               {/* du plus légendaire au moins exceptionnel, comme sur ordinateur */}
               {visible.map((p, i) => (
-                <PlaceCard key={p.id} place={p} eager={i < 4} selected={false} onOpen={open} onSelect={open} visited={visited.includes(p.id)} onToggleVisited={toggleVisited} wanted={wanted.includes(p.id)} onToggleWanted={toggleWanted} />
+                <PlaceCard key={p.id} place={p} eager={i < 4} selected={selected === p.id} onOpen={open} onSelect={open} visited={visited.includes(p.id)} onToggleVisited={toggleVisited} wanted={wanted.includes(p.id)} onToggleWanted={toggleWanted} />
               ))}
             </div>
           )}

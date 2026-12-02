@@ -640,6 +640,8 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         const k = Math.max(0, Math.min(1, (pct - 1.2) / (3 - 1.2)));
         box.current.style.setProperty('--mk', (1 + 0.6 * k * k * (3 - 2 * k)).toFixed(3));
         box.current.style.setProperty('--zp', pct.toFixed(3)); // niveau de zoom relatif (1 = vue par défaut)
+        // Mobile : repères plus petits, de 30 % jusqu'à 100 % de zoom, de 15 % au-delà (mêmes valeurs que la couche des pins)
+        box.current.style.setProperty('--pin-k', window.innerWidth < 900 ? (pct <= 1.01 ? '0.7' : '0.85') : '1');
       }
       if (!box.current.__raf) box.current.__raf = requestAnimationFrame(() => { box.current.__raf = 0; const zz = m.getZoom(); onZoomRef.current?.({ z: zz, z0: box.current.__z0 ?? zz }); });
       // Anciennes classes (styles existants)
@@ -811,7 +813,10 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       const base = theme === 'bd' ? (window.innerWidth < 900 ? 0.773 : 0.8) : (window.innerWidth < 900 ? 1.207 : 0.875); // mobile : +15 % puis +20 % // = tailles des repères « page »
       const [lo, hi] = theme === 'bd' ? [0.7, 0.95] : [0.6, 0.92];
       m.setLayoutProperty('gm-pins', 'icon-image', ['concat', theme === 'bd' ? 'bd' : 'app', '-', ['get', 'type'], '-', ['get', 'st']]);
-      m.setLayoutProperty('gm-pins', 'icon-size', ['interpolate', ['linear'], ['zoom'], h, lo * base, h + 0.64, hi * base]);
+      // mobile : -30 % jusqu'à 100 % de zoom, -15 % au-delà
+      m.setLayoutProperty('gm-pins', 'icon-size', window.innerWidth < 900
+        ? ['interpolate', ['linear'], ['zoom'], h + 0.014, lo * base * 0.7, h + 0.03, lo * base * 0.85, h + 0.64, hi * base * 0.85]
+        : ['interpolate', ['linear'], ['zoom'], h, lo * base, h + 0.64, hi * base]);
       const types = [...new Set(places.map((p) => PIN_TYPE[p.icon] || 'phare'))];
       types.forEach((t) => PIN_STATES.forEach((st) => {
         const name = `${theme === 'bd' ? 'bd' : 'app'}-${t}-${st}`;
