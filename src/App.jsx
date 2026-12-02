@@ -596,6 +596,21 @@ function MenuCount({ n, on }) {
 const BAR_HIDDEN = ['plage'];
 // Raccourci temporaire (phase de test sur le Cap Sizun) : puce du territoire juste après « Tous ». À retirer ensuite.
 const FOCUS_ZONE = 'cap-sizun';
+// Maquette C2 : vignette photo (photo en haut, titre, commune, médailles), boutons to-do / visité sur la photo
+function PlaceTile({ place, onOpen, visited, onToggleVisited, wanted, onToggleWanted, eager }) {
+  return (
+    <div role="button" tabIndex={0} className={`ptile ${visited ? 'is-visited' : ''}`} onClick={() => onOpen(place.id)} onKeyDown={(e) => e.key === 'Enter' && onOpen(place.id)}>
+      <div className="ptile-img">{place.hero && <SafeImg src={sized(place.thumb || place.hero.src, 640)} alt="" loading={eager ? 'eager' : 'lazy'} decoding="async" />}
+        <span className="ptile-btns">
+          <button className={`ptile-btn ${wanted ? 'is-on' : ''}`} onClick={(e) => { e.stopPropagation(); onToggleWanted?.(place.id); }} aria-label="To-do"><Icon name="star" size={15} stroke={2.2} /></button>
+          <button className={`ptile-btn ptile-btn--ok ${visited ? 'is-on' : ''}`} onClick={(e) => { e.stopPropagation(); onToggleVisited?.(place.id); }} aria-label="Visité"><Icon name="check" size={15} stroke={2.6} /></button>
+        </span>
+      </div>
+      <div className="ptile-body"><h3>{place.shortTitle}</h3><span className="pc-meta"><span>{place.commune.split(' · ')[0].split(' & ')[0]}</span>{place.records?.length > 0 && <span className="pc-records"><Icon name="medalSolid" size={14} stroke={2.2} /> {place.records.length}</span>}</span></div>
+    </div>
+  );
+}
+
 // Mode liste : tous les spots en lignes, rangés par grand pays (Léon, Cornouaille) puis par pays, chacun avec son drapeau
 function GroupedList({ places, render }) {
   const groups = GRANDS_PAYS.map((g) => ({ g, pays: g.pays.map((r) => ({ r, list: r.ids.map((id) => places.find((p) => p.id === id)).filter(Boolean) })).filter((x) => x.list.length) })).filter((x) => x.pays.length);
@@ -1231,10 +1246,10 @@ export default function App() {
               ); })}
               <div className="lux-progress"><b>{visited.length}</b> / {totalSpots} spots visités · <b>{wanted.length}</b> en to-do</div>
             </nav>
-          ) : listUx === 'c' ? (
+          ) : listUx?.startsWith('c') ? (
             // Maquette C : la colonne devient un panneau de filtres dépliés (cases à cocher + compteurs)
-            <div className="lux-filters">
-              <p className="lux-kicker">Filtrer</p>
+            <div className={`lux-filters lux-filters--${listUx}`}>
+              <div className="lux-fhead"><p className="lux-kicker">Filtrer</p>{(zone || types.length || prots.length) ? <button className="lux-clear" onClick={() => { changeZone(null); changeTypes([]); changeProts([]); }}>Tout effacer</button> : null}</div>
               <h3>Territoires</h3>
               {GRANDS_PAYS.map((g) => (
                 <div key={g.id}>
@@ -1312,7 +1327,14 @@ export default function App() {
                 )}
                 <p className="list-view-head"><b>{visible.length}</b> {listLabel({ tag, types, prots, zone, n: visible.length, query })}</p>
                 {visible.length === 0 && <p className="sidebar-empty">Aucun spot ne correspond.</p>}
-                <GroupedList places={visible} render={(p, i) => (
+                {listUx === 'c3' && (zone || types.length || prots.length) ? (
+                  <div className="lux-active">{zone && <span>{[...GRANDS_PAYS, ...REGIONS].find((r) => r.id === zone)?.label} <button onClick={() => changeZone(null)}>×</button></span>}
+                    {types.map((t) => <span key={t}>{TAGS.find((x) => x.id === t)?.label} <button onClick={() => changeTypes(types.filter((x) => x !== t))}>×</button></span>)}
+                    {prots.map((k) => <span key={k}>{PROT_GROUPS.find((g) => g.key === k)?.label} <button onClick={() => changeProts(prots.filter((x) => x !== k))}>×</button></span>)}</div>
+                ) : null}
+                <GroupedList places={visible} render={(p, i) => listUx === 'c2' ? (
+                  <PlaceTile key={p.id} place={p} eager={i < 6} onOpen={open} visited={visited.includes(p.id)} onToggleVisited={toggleVisited} wanted={wanted.includes(p.id)} onToggleWanted={toggleWanted} />
+                ) : (
                   <PlaceCard key={p.id} place={p} eager={i < 6} selected={false} onOpen={open} onSelect={open} visited={visited.includes(p.id)} onToggleVisited={toggleVisited} wanted={wanted.includes(p.id)} onToggleWanted={toggleWanted} />
                 )} />
               </div>
