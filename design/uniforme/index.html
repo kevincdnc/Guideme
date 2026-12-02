@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Interface unifiée : 4 directions</title>
+<!-- Maquettes : mêmes règles partout (un composant de filtres, une carte de lieu, un vocabulaire, une gestuelle),
+     4 traitements visuels. ?v=1..4 &s=map|filters ; largeur de fenêtre = ordinateur ou mobile. -->
+<style>
+@font-face { font-family: 'Mochiy Pop One'; src: url(../timeline/fonts/mochiy-pop-one-latin-400-normal.woff2) format('woff2'); }
+@font-face { font-family: 'Rubik Variable'; src: url(../timeline/fonts/rubik-latin-wght-normal.woff2) format('woff2'); font-weight: 300 900; }
+@font-face { font-family: 'Inter Variable'; src: url(../timeline/fonts/inter-latin-wght-normal.woff2) format('woff2'); font-weight: 100 900; }
+:root { --y: #ffb900; --y-100: #fff6dc; --y-700: #b98200; --green: #16a34a; --font: 'Inter Variable', system-ui, sans-serif; --brand: 'Mochiy Pop One', sans-serif; --title: 'Rubik Variable', sans-serif; }
+/* ---------- jetons par direction ---------- */
+body.v1 { --bg: #faf9f6; --panel: #faf9f6; --surface: #fff; --ink: #111; --ink-2: #404040; --ink-3: #737373; --line: rgba(17,17,17,.09); --line-2: rgba(17,17,17,.15);
+  --r-chip: 8px; --r-card: 12px; --r-panel: 18px; --bw: 1px; --bc: var(--line-2); --sh: 0 1px 2px rgba(17,17,17,.05); --sh-pop: 0 14px 36px rgba(17,17,17,.18); --on-bg: #111; --on-fg: #fff; --chip-bg: #fff; --num: var(--title); }
+body.v2 { --bg: #faf9f6; --panel: #faf9f6; --surface: #fff; --ink: #111; --ink-2: #333; --ink-3: #666; --line: #111; --line-2: #111;
+  --r-chip: 8px; --r-card: 10px; --r-panel: 14px; --bw: 2px; --bc: #111; --sh: 3px 3px 0 #111; --sh-pop: 4px 4px 0 #111; --on-bg: var(--y); --on-fg: #111; --chip-bg: #fff; --num: var(--brand); }
+body.v3 { --bg: #0e0e0e; --panel: #111; --surface: #1c1c1c; --ink: #fff; --ink-2: rgba(255,255,255,.82); --ink-3: rgba(255,255,255,.55); --line: rgba(255,255,255,.1); --line-2: rgba(255,255,255,.16);
+  --r-chip: 8px; --r-card: 12px; --r-panel: 18px; --bw: 1px; --bc: rgba(255,255,255,.14); --sh: none; --sh-pop: 0 16px 40px rgba(0,0,0,.5); --on-bg: #fff; --on-fg: #111; --chip-bg: #222; --num: var(--brand); }
+body.v4 { --bg: #faf9f6; --panel: rgba(255,255,255,.86); --surface: #fff; --ink: #111; --ink-2: #404040; --ink-3: #737373; --line: rgba(17,17,17,.08); --line-2: rgba(17,17,17,.12);
+  --r-chip: 999px; --r-card: 16px; --r-panel: 22px; --bw: 0px; --bc: transparent; --sh: 0 2px 10px rgba(17,17,17,.08); --sh-pop: 0 18px 44px rgba(17,17,17,.2); --on-bg: #111; --on-fg: #fff; --chip-bg: #fff; --num: var(--title); }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; }
+body { background: var(--bg); color: var(--ink); font: 14px/1.4 var(--font); -webkit-font-smoothing: antialiased; }
+svg { display: block; }
+.ic { width: 15px; height: 15px; flex: none; }
+/* ---------- briques communes ---------- */
+.brand { height: 64px; border-radius: 10px; background: #111; display: flex; align-items: center; gap: 10px; padding: 0 12px 0 18px; color: #fff; flex: none; }
+.brand img.logo { height: 24px; }
+.brand .sp { flex: 1; }
+.prog { height: 42px; display: flex; align-items: center; gap: 8px; padding: 0 12px 0 10px; border-radius: 8px; background: #1d1d1d; border: 1px solid #333; font: 400 17px var(--brand); }
+.prog img { height: 18px; border-radius: 2px; }
+.prog small { font-size: 11px; }
+.v2 .prog { background: var(--y); color: #111; border: 2px solid #fff; }
+.avatar { width: 38px; height: 38px; border-radius: 50%; border: 1px solid rgba(255,255,255,.22); display: grid; place-items: center; color: #8a8a8a; }
+.chip { display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 12px; border-radius: var(--r-chip); background: var(--chip-bg); border: var(--bw) solid var(--bc); color: var(--ink-2); font: 600 13px var(--font); white-space: nowrap; }
+.v1 .chip, .v4 .chip { border: 1px solid var(--line-2); }
+.v4 .chip { box-shadow: var(--sh); border-color: transparent; }
+.chip img { height: 15px; border-radius: 2px; }
+.chip .n { font-size: 11px; color: var(--ink-3); }
+.chip.on { background: var(--on-bg); color: var(--on-fg); border-color: var(--on-bg); }
+.v2 .chip.on { border-color: #111; box-shadow: 2px 2px 0 #111; }
+.chip.on .n { color: inherit; opacity: .7; }
+.chip.filters { color: var(--ink); }
+.chip .badge { min-width: 19px; height: 19px; border-radius: 5px; background: var(--y); color: #111; font: 700 11px var(--font); display: grid; place-items: center; }
+.v4 .chip .badge { border-radius: 10px; }
+.x { width: 12px; height: 12px; opacity: .7; }
+.row { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+.count { color: var(--ink-3); font-size: 13.5px; }
+.count b { color: var(--ink); font-family: var(--num); font-weight: 700; }
+.v2 .count b, .v3 .count b { font-weight: 400; }
+/* carte de lieu unique (liste, carrousel, pop-over) */
+.card { display: flex; align-items: center; gap: 12px; padding: 6px 8px 6px 6px; background: var(--surface); border: var(--bw) solid var(--bc); border-radius: var(--r-card); box-shadow: var(--sh); }
+.v1 .card { border: 1px solid var(--line); }
+.card img { width: 74px; height: 74px; border-radius: calc(var(--r-card) - 6px); object-fit: cover; flex: none; }
+.card .b { flex: 1; min-width: 0; }
+.card h3 { margin: 0 0 3px; font: 700 15px var(--title); color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.card p { margin: 0; font-size: 12.5px; color: var(--ink-3); display: flex; align-items: center; gap: 5px; }
+.card p .med { color: var(--y-700); font-weight: 700; display: inline-flex; gap: 2px; align-items: center; }
+.v3 .card p .med { color: var(--y); }
+.acts { display: flex; flex-direction: column; gap: 6px; }
+.act { width: 34px; height: 34px; border-radius: 8px; border: 1px solid var(--line-2); display: grid; place-items: center; color: var(--ink-3); }
+.v2 .act { border: 2px solid #111; color: #111; }
+.v4 .act { border: 0; background: #f3f2ee; border-radius: 17px; }
+.v3 .act { border-color: rgba(255,255,255,.18); }
+.card.done { background: #f1faf3; border-color: #bfe5c9; }
+.v3 .card.done { background: #13261a; border-color: #1f5130; }
+.card.done .act.ok { background: var(--green); border-color: var(--green); color: #fff; }
+.card.sel { outline: 2px solid var(--ink); outline-offset: -1px; }
+.stamp { position: absolute; }
+/* carte, pins, pop-over */
+.map { position: absolute; inset: 0; background: #b9dbf6 url(../../public/map-preview.webp) 38% 42% / 1120px auto no-repeat; }
+.v3 .map { filter: saturate(.85) brightness(.92); }
+.pop { position: absolute; z-index: 6; width: 300px; padding: 9px; border-radius: 14px; background: #111; color: #fff; box-shadow: var(--sh-pop); display: grid; grid-template-columns: 88px 1fr; gap: 0 12px; }
+.v2 .pop { border: 2px solid #111; background: #fff; color: #111; }
+.v4 .pop { border-radius: 20px; background: #fff; color: #111; }
+.pop img { width: 88px; height: 88px; border-radius: 6px; object-fit: cover; grid-row: span 3; }
+.v4 .pop img { border-radius: 12px; }
+.pop h4 { margin: 4px 0 2px; font: 700 15px var(--title); }
+.pop .c { font-size: 12px; opacity: .65; }
+.pop .bt { display: flex; gap: 6px; align-self: end; }
+.pop .open { flex: 1; height: 32px; border-radius: 8px; background: #fff; color: #111; font: 700 12.5px var(--font); display: grid; place-items: center; }
+.v2 .pop .open { background: var(--y); border: 2px solid #111; }
+.v4 .pop .open { background: #111; color: #fff; border-radius: 16px; }
+.pop .sq { width: 32px; height: 32px; border-radius: 8px; border: 1px solid rgba(255,255,255,.22); display: grid; place-items: center; }
+.v2 .pop .sq, .v4 .pop .sq { border-color: var(--line-2); color: #111; }
+.v4 .pop .sq { border-radius: 16px; background: #f3f2ee; border: 0; }
+.pop::after { content: ''; position: absolute; left: 50%; bottom: -7px; width: 14px; height: 14px; background: inherit; transform: translateX(-50%) rotate(45deg); border-radius: 0 0 3px 0; }
+.v2 .pop::after { border-right: 2px solid #111; border-bottom: 2px solid #111; }
+/* panneau de filtres unique */
+.fp { display: flex; flex-direction: column; background: var(--surface); border-radius: var(--r-panel); border: var(--bw) solid var(--bc); box-shadow: var(--sh-pop); overflow: hidden; }
+.v1 .fp, .v4 .fp { border: 0; }
+.fp-head { display: flex; align-items: center; justify-content: space-between; padding: 16px 18px 10px; }
+.fp-head b { font: 700 19px var(--title); }
+.fp-close { width: 32px; height: 32px; border-radius: 50%; background: rgba(127,127,127,.14); display: grid; place-items: center; }
+.fp-act { display: flex; gap: 6px; flex-wrap: wrap; padding: 0 18px 12px; border-bottom: 1px solid var(--line); }
+.fp-body { flex: 1; overflow: hidden; padding: 6px 18px; }
+.fp-sec { font: 700 11px var(--font); letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); margin: 14px 0 8px; }
+.fp-leg { display: flex; align-items: center; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--line); font-weight: 600; }
+.fp-leg .t { flex: 1; display: flex; align-items: center; gap: 8px; }
+.sw { width: 40px; height: 24px; border-radius: 12px; background: rgba(127,127,127,.3); position: relative; }
+.sw::after { content: ''; position: absolute; top: 2px; left: 2px; width: 20px; height: 20px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.25); }
+.fp-foot { display: flex; align-items: center; gap: 12px; padding: 12px 18px 16px; border-top: 1px solid var(--line); }
+.fp-foot u { font: 600 13px var(--font); color: var(--ink-2); }
+.cta { flex: 1; height: 46px; border-radius: 10px; background: #111; color: #fff; font: 700 14.5px var(--font); display: grid; place-items: center; }
+.v2 .cta { background: var(--y); color: #111; border: 2px solid #111; box-shadow: 3px 3px 0 #111; }
+.v3 .cta { background: #fff; color: #111; }
+.v4 .cta { border-radius: 23px; }
+/* ---------- ordinateur ---------- */
+.d { position: relative; height: 100vh; display: flex; }
+.side { width: 440px; flex: none; height: 100%; display: flex; flex-direction: column; gap: 12px; padding: 12px; background: var(--panel); border-right: 1px solid var(--line); position: relative; z-index: 3; }
+@media (min-width: 601px) { .v4 .d { display: block; } .v4 .main { position: absolute; inset: 0; } }
+.v4 .side { position: absolute; left: 12px; top: 12px; bottom: 12px; height: auto; border-radius: var(--r-panel); backdrop-filter: blur(16px); box-shadow: var(--sh-pop); border: 0; }
+.side .list { display: flex; flex-direction: column; gap: 8px; overflow: hidden; flex: 1; }
+.main { flex: 1; position: relative; overflow: hidden; }
+.toggle { position: absolute; z-index: 5; top: 12px; left: 12px; display: flex; padding: 3px; border-radius: 9px; background: var(--surface); border: var(--bw) solid var(--bc); box-shadow: var(--sh); }
+.v1 .toggle { border: 1px solid var(--line); }
+.v4 .toggle { left: auto; right: 12px; border-radius: 20px; }
+.toggle span { height: 30px; padding: 0 12px; display: flex; align-items: center; gap: 6px; border-radius: 7px; font: 600 13px var(--font); color: var(--ink-3); }
+.v4 .toggle span { border-radius: 17px; }
+.toggle span.on { background: var(--on-bg); color: var(--on-fg); }
+.filterrow { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+/* ---------- mobile ---------- */
+.mob { display: none; }
+@media (max-width: 600px) {
+  .d { display: none; }
+  .mob { display: block; position: relative; height: 100vh; overflow: hidden; }
+  .mob .map { background-size: 760px auto; background-position: 40% 45%; }
+  .mob .brand { position: absolute; top: 8px; left: 8px; right: 8px; z-index: 5; height: 60px; }
+  .sheet { position: absolute; left: 0; right: 0; bottom: 0; z-index: 6; background: var(--surface); border-radius: 18px 18px 0 0; padding: 8px 0 26px; box-shadow: 0 -8px 24px rgba(17,17,17,.14); }
+  .v2 .sheet { border-top: 2px solid #111; }
+  .v3 .sheet { background: #141414; }
+  .v4 .sheet { left: 8px; right: 8px; bottom: 8px; border-radius: 24px; }
+  .handle { width: 40px; height: 5px; border-radius: 5px; background: rgba(127,127,127,.45); margin: 2px auto 12px; }
+  .mob .filterrow { flex-wrap: nowrap; overflow: hidden; padding: 0 16px; }
+  .mob .card { margin: 12px 16px 0; height: auto; }
+  .mob .fp { position: absolute; z-index: 30; inset: 70px 10px 10px; }
+  .scrim { position: absolute; inset: 0; z-index: 25; background: rgba(0,0,0,.35); }
+}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+const B = '../../public/';
+const q = new URLSearchParams(location.search);
+const V = q.get('v') || '1', S = q.get('s') || 'map';
+document.body.className = 'v' + V;
+const I = {
+  phare: '<svg class="ic" viewBox="0 0 24 24" fill="currentColor"><path d="M10 3h4l1 3H9l1-3Zm-1 4h6l1.5 14h-9L9 7Zm-6 2 3 1-.5 1.5L2.5 10.5 3 9Zm18 0 .5 1.5-3 1L18 10l3-1Z"/></svg>',
+  patri: '<svg class="ic" viewBox="0 0 24 24" fill="currentColor"><path d="M11 2h2v3h2v2h-2v2l6 4v9h-5v-5a2 2 0 0 0-4 0v5H5v-9l6-4V7H9V5h2V2Z"/></svg>',
+  nature: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 13c2-1.6 3.6-1.6 5.6 0s3.6 1.6 5.6 0 3.6-1.6 5.8 0M3 18c2-1.6 3.6-1.6 5.6 0s3.6 1.6 5.6 0 3.6-1.6 5.8 0"/><circle cx="9" cy="7" r="3" fill="currentColor" stroke="none"/></svg>',
+  port: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="5" r="2"/><path d="M12 7v14M5 13a7 7 0 0 0 14 0M8 10h8"/></svg>',
+  prehi: '<svg class="ic" viewBox="0 0 24 24" fill="currentColor"><path d="M3 6c3-1.5 15-1.5 18 0v3H3V6Zm3 4h3v10H6V10Zm9 0h3v10h-3V10Z"/></svg>',
+  plage: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 10a8 8 0 0 1 16 0H4Zm8 0 4 11M3 21h18"/></svg>',
+  leg: '<svg class="ic" viewBox="0 0 24 24" fill="currentColor" style="color:var(--y-700)"><path d="M6 3h12v2h3v3a4 4 0 0 1-4 4h-.4A6 6 0 0 1 13 15.9V18h3v3H8v-3h3v-2.1A6 6 0 0 1 7.4 12H7a4 4 0 0 1-4-4V5h3V3Zm-1 4v1a2 2 0 0 0 2 2V7H5Zm12 0v3a2 2 0 0 0 2-2V7h-2Z"/></svg>',
+  check: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
+  star: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3Z"/></svg>',
+  user: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/></svg>',
+  map: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Zm0 0v14m6-12v14"/></svg>',
+  list: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 6h12M9 12h12M9 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg>',
+  filt: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2.5"/><circle cx="10" cy="17" r="2.5"/></svg>',
+  medal: '<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M7 2h3l2 5 2-5h3l-3.5 7.5A6 6 0 1 1 10.5 9.5L7 2Zm5 10a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"/></svg>',
+  x: '<svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>',
+  search: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>',
+};
+const flag = (f) => `<img src="${B}territoires/${f}.svg" alt="">`;
+// Données réelles : les 19 phares (filtre « Phare »), dans l'ordre du site
+const P = [["Phare de l'île Vierge", 'Plouguerneau', 3, 'phare-ile-vierge'], ["Phare d'Ar-Men", 'Île-de-Sein', 3, 'phare-ar-men', 'done'], ['Phare de la Jument', 'Ouessant', 2, 'phare-jument'], ['Phare de la Vieille', 'Plogoff', 2, 'phare-vieille-3'], ["Phare du Créac'h", 'Ouessant', 3, 'c-phare-creach-0-f5226c'], ['Phare de Tévennec', 'Île-de-Sein', 2, 'phare-tevennec'], ["Phare d'Eckmühl", "Penmarc'h", 2, 'phare-eckmuhl'], ['Phare de Kéréon', 'Ouessant', 2, 'phare-kereon']];
+const TYPES = [['Site naturel', 'nature', 6], ['Préhistoire', 'prehi', 1], ['Phare', 'phare', 19], ['Patrimoine', 'patri', 28], ['Plage', 'plage', 1], ['Port', 'port', 3]];
+const TERR = [['Léon', 'leon', 13, 0], ['Bas Léon', 'bas-leon', 7, 1], ['Ouessant', 'ouessant', 4, 1], ['Pays Pagan', 'pays-pagan', 1, 1], ['Haut Léon', 'haut-leon', 1, 1], ['Cornouaille', 'cornouaille', 19, 0], ['Cap Sizun', 'cap-sizun', 13, 1], ['Pays Bigouden', 'pays-bigouden', 1, 1], ['Penn Sardin', 'penn-sardin', 1, 1], ['Aven', 'aven', 3, 1], ['Glazik', 'glazik', 1, 1]];
+const PROTS = [['Monument historique', 20], ['Grand Site de France', 3], ['Site classé', 1], ['Conservatoire du littoral', 1], ['Natura 2000', 1], ['Petite Cité de Caractère', 1]];
+const brand = () => `<div class="brand"><img class="logo" src="../../src/assets/logo-guideme.svg" alt="GuideMe"><span class="sp"></span><span class="prog"><img src="${B}territoires/finistere.svg">3<small>%</small></span><span class="avatar">${I.user}</span></div>`;
+const card = ([t, c, m, img, st], sel) => `<div class="card ${st === 'done' ? 'done' : ''} ${sel ? 'sel' : ''}"><img src="${B}photos/w240/${img}.webp" alt=""><div class="b"><h3>${t}</h3><p>${c} · <span class="med">${I.medal}${m}</span></p></div><div class="acts"><span class="act">${I.star}</span><span class="act ok">${I.check}</span></div></div>`;
+// Entrée de filtres unique : bouton « Filtres » + filtres actifs (retirables) — identique carte / liste / mobile
+const filterRow = () => `<div class="filterrow"><span class="chip filters">${I.filt}Filtres<span class="badge">1</span></span><span class="chip on">${I.phare}Phare${I.x}</span><span class="chip">${I.check} Visités</span><span class="chip">${I.star} À faire</span></div>`;
+// Panneau de filtres unique : Types → Territoires → Distinctions, nombres partout, filtres choisis en haut, nombre de résultats
+const panel = () => `<div class="fp"><div class="fp-head"><b>Filtres</b><span class="fp-close">${I.x}</span></div>
+  <div class="fp-act"><span class="chip on">${I.phare}Phare${I.x}</span></div>
+  <div class="fp-body">
+    <div class="fp-leg"><span class="t">${I.leg} Légendaires uniquement <span class="count">9</span></span><span class="sw"></span></div>
+    <div class="fp-sec">Types de spots</div><div class="row">${TYPES.map(([l, ic, n]) => `<span class="chip ${l === 'Phare' ? 'on' : ''}">${I[ic]}${l} <span class="n">${n}</span></span>`).join('')}</div>
+    <div class="fp-sec">Territoires</div><div class="row">${TERR.map(([l, f, n, sub]) => `<span class="chip" style="${sub ? 'opacity:.92' : 'font-weight:700'}">${flag(f)}${l} <span class="n">${n}</span></span>`).join('')}</div>
+    <div class="fp-sec">Distinctions</div><div class="row">${PROTS.map(([l, n]) => `<span class="chip">${l} <span class="n">${n}</span></span>`).join('')}</div>
+  </div>
+  <div class="fp-foot"><u>Tout effacer</u><span class="cta">Voir les 19 spots</span></div></div>`;
+const pop = (x, y, w = 300) => `<div class="pop" style="left:${x}px;top:${y}px;width:${w}px"><img src="${B}photos/w240/phare-ar-men.webp"><h4>Phare d'Ar-Men</h4><span class="c">Île-de-Sein · 3 médailles</span><div class="bt"><span class="open">Voir la fiche</span><span class="sq">${I.star}</span><span class="sq">${I.check}</span></div></div>`;
+const toggle = () => `<div class="toggle"><span class="on">${I.map}Carte</span><span>${I.list}Liste</span></div>`;
+
+// pop-over posée au-dessus du pin d'Ar-Men (bas-gauche du Finistère sur l'aperçu)
+function render() {
+  const isV4 = V === '4';
+  let d = `<div class="d">
+    <div class="side">${brand()}${S === 'filters' ? panel().replace('class="fp"', 'class="fp" style="flex:1;box-shadow:none"') : `${filterRow()}<div class="count"><b>19</b> phares à découvrir</div><div class="list">${P.map((p, i) => card(p, i === 1)).join('')}</div>`}</div>
+    <div class="main"><div class="map"></div>${toggle()}${S === 'map' ? pop(isV4 ? 660 : 180, 380) : ''}</div></div>`;
+  const m = `<div class="mob"><div class="map"></div>${brand()}
+    ${S === 'map' ? pop(45, 300, 300) : ''}
+    <div class="sheet"><div class="handle"></div>${filterRow()}${card(P[1], true)}</div>
+    ${S === 'filters' ? `<div class="scrim"></div>${panel()}` : ''}</div>`;
+  document.getElementById('root').innerHTML = d + m;
+}
+render();
+</script>
+</body>
+</html>
