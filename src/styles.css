@@ -2088,7 +2088,7 @@ h1, h2, h3, h4, .gm-pop-name, .funfact strong, .record-body strong, .lh-id-name 
 /* 3. Zoom rapproché : le nom s'affiche */
 .map.z-labels .gm-marker .gm-marker-label { display: inline-flex !important; }
 /* Mobile : cartes du bandeau trop étroites pour le tampon, la case verte suffit */
-@media (max-width: 899px) { .rail .pc-stamp, .rail-wrap .pc-stamp { display: none !important; } }
+@media (max-width: 899px) { .rail .pc-stamp, .rail-wrap:not(.is-list) .pc-stamp { display: none !important; } } /* liste plein écran : tampon comme sur ordinateur */
 
 /* =====================================================================
    Info-bulle de survol v3 : photo 4:3, titre + commune, actions 8 px, CTA principal
@@ -4767,3 +4767,17 @@ details.sources[open] > summary { margin-bottom: 8px; }
   .pm-stats > div > svg { display: none; }
   .pm-stats > div b { color: #4ade80; } .pm-stats > div.is-leg b { color: var(--y-500); } .pm-stats > div.is-terr b { color: #60a5fa; }
 }
+
+/* =====================================================================
+   Menu des filtres : état choisi en noir, en-tête collant des filtres choisis (mobile), libellés ✓ / ★
+   ===================================================================== */
+.tag-menu .tag-menu-item.is-active { background: #111 !important; color: #fff !important; }
+.tag-menu .tag-menu-item.is-active svg, .tag-menu .tag-menu-item.is-active .tag-menu-ico { color: #fff !important; }
+.tag-menu .tag-menu-item.is-active .tag-menu-count, .tag-menu .tag-menu-item.is-active b { background: rgba(255,255,255,.18) !important; color: #fff !important; }
+.tag-menu-active { display: none; }
+@media (max-width: 899px) {
+  .tag-menu-active { display: flex; flex-wrap: wrap; gap: 6px; position: sticky; top: -12px; z-index: 3; margin: -12px -12px 8px; padding: 12px 12px 10px; background: #fff; border-bottom: 1px solid var(--line); }
+  .tag-menu-active .tag { height: 30px; font-size: 13px; }
+}
+.tag-menu .tag-menu-item.is-active .tag-menu-count { background: none !important; }
+.tag-menu .tag-menu-item.is-active .tag-menu-count b { background: rgba(255,255,255,.18) !important; }

@@ -680,7 +680,7 @@ function GroupedList({ places, render }) {
   );
 }
 
-function TagBar({ value, onChange, places, wrap, activeOnly = false, twoRows = false, query, onQuery, visitedCount = 0, wantedCount = 0, statusInMenu = false, zone = null, onZone, legend = false, onLegend, prots = [], onProts, types = [], onTypes }) {
+function TagBar({ value, onChange, places, wrap, activeOnly = false, twoRows = false, resultCount = null, statusOutside = false, query, onQuery, visitedCount = 0, wantedCount = 0, statusInMenu = false, zone = null, onZone, legend = false, onLegend, prots = [], onProts, types = [], onTypes }) {
   const [open, setOpen] = useState(false);
   const moreRef = useRef(null);
   const menuRef = useRef(null);
@@ -744,11 +744,11 @@ function TagBar({ value, onChange, places, wrap, activeOnly = false, twoRows = f
         <span className="tag-zone-flag"><TerritoryFlag region={f} /></span> {f.label}{on && <> <Icon name="close" size={13} stroke={2.6} /></>}
       </button>) }]; })(),
     // Mobile : mes visités et ma to-do, juste après « Tous », en version compacte (icône + nombre)
-    ...(((!statusInMenu && visitedCount > 0) || value === 'visited') ? [{ id: 'visited', el: (
+    ...(!statusOutside && ((!statusInMenu && visitedCount > 0) || value === 'visited') ? [{ id: 'visited', el: (
       <button key="visited" className={`tag tag--visited tag--count ${value === 'visited' ? 'is-active' : ''}`} onClick={() => pick(value === 'visited' ? null : 'visited')} aria-pressed={value === 'visited'} aria-label={`${visitedCount} lieu${visitedCount > 1 ? 'x' : ''} visité${visitedCount > 1 ? 's' : ''}`}>
         <Icon name="check" size={14} stroke={2.8} /> {visitedCount}
       </button>) }] : []),
-    ...(((!statusInMenu && wantedCount > 0) || value === 'wanted') ? [{ id: 'wanted', el: (
+    ...(!statusOutside && ((!statusInMenu && wantedCount > 0) || value === 'wanted') ? [{ id: 'wanted', el: (
       <button key="wanted" className={`tag tag--wanted tag--count ${value === 'wanted' ? 'is-active' : ''}`} onClick={() => pick(value === 'wanted' ? null : 'wanted')} aria-pressed={value === 'wanted'} aria-label={`${wantedCount} dans ta to-do list`}>
         <Icon name="star" size={14} stroke={2.2} /> {wantedCount}
       </button>) }] : []),
@@ -832,6 +832,8 @@ function TagBar({ value, onChange, places, wrap, activeOnly = false, twoRows = f
       {open && <div className="tag-menu-scrim" onClick={() => setOpen(false)} aria-hidden="true" />}
       {open && (
         <div className="tag-menu" role="menu" style={menuPos ? { ...menuPos, ...(menuH ? { maxHeight: `min(${menuPos.maxHeight}, ${menuH}px)` } : {}) } : menuH ? { '--menu-h': `${menuH}px` } : undefined} ref={menuRef} onScroll={onMenuScroll}>
+          {/* Mobile : en-tête collant avec les filtres choisis (toucher un filtre le retire) */}
+          {(() => { const on = items.filter((it) => it.id !== null && String(it.el.props.className || '').includes('is-active')); return on.length ? <div className="tag-menu-active">{on.map((it) => it.el)}</div> : null; })()}
           <button role="menuitemcheckbox" aria-checked={legend} className={`tag-menu-legend ${legend ? 'is-on' : ''}`} onClick={() => onLegend?.(!legend)}>
             <span className="tag-menu-legend-ico"><TypeIcon name="legende" size={18} /></span>
             <span className="tag-menu-legend-txt"><strong>Légendaires uniquement</strong></span>
@@ -895,7 +897,7 @@ function TagBar({ value, onChange, places, wrap, activeOnly = false, twoRows = f
             </div>
           )}
           {q && (() => { const n = places.filter((p) => searchText(p).includes(q)).length; return <p className="tag-menu-note">{n ? `${n} spot${n > 1 ? 's' : ''} trouvé${n > 1 ? 's' : ''}, affiché${n > 1 ? 's' : ''} dans la liste.` : 'Aucun spot trouvé.'}</p>; })()}
-          <button className="tag-menu-done" onClick={() => setOpen(false)}>Voir la carte</button>
+          <button className="tag-menu-done" onClick={() => setOpen(false)}>{resultCount == null ? 'Voir la carte' : resultCount === 0 ? 'Aucun spot, élargis tes filtres' : `Voir ${resultCount === 1 ? 'le spot' : `les ${resultCount} spots`}`}</button>
         </div>
       )}
     </div>
@@ -1566,11 +1568,11 @@ export default function App() {
             // Liste : « déjà visités » et « to-do » sur la ligne du compteur (plus de place pour les tags)
             <div className="sheet-subrow">
               <p className="sidebar-sub sheet-sub"><b>{visible.length}</b> {listLabel({ tag, types, prots, zone, n: visible.length, query })}{!tag && !types.length && !prots.length && !zone && !query?.trim() && !legend && <> <span className="sidebar-made">made in Penn-ar-Bed</span></>}</p>
-              {(allVisited.length > 0 || tag === 'visited') && <button className={`tag tag--visited tag--count ${tag === 'visited' ? 'is-active' : ''}`} onClick={() => changeTag(tag === 'visited' ? null : 'visited')} aria-pressed={tag === 'visited'} aria-label={`${allVisited.length} lieux visités`}><Icon name="check" size={14} stroke={2.8} /> {allVisited.length}</button>}
-              {(wanted.length > 0 || tag === 'wanted') && <button className={`tag tag--wanted tag--count ${tag === 'wanted' ? 'is-active' : ''}`} onClick={() => changeTag(tag === 'wanted' ? null : 'wanted')} aria-pressed={tag === 'wanted'} aria-label={`${wanted.length} dans ta to-do list`}><Icon name="star" size={14} stroke={2.2} /> {wanted.length}</button>}
+              {(allVisited.length > 0 || tag === 'visited') && <button className={`tag tag--visited tag--count ${tag === 'visited' ? 'is-active' : ''}`} onClick={() => changeTag(tag === 'visited' ? null : 'visited')} aria-pressed={tag === 'visited'} aria-label={`${allVisited.length} lieux visités`}><Icon name="check" size={14} stroke={2.8} /> {allVisited.length}{tag === 'visited' && <> visité{allVisited.length > 1 ? 's' : ''}</>}</button>}
+              {(wanted.length > 0 || tag === 'wanted') && <button className={`tag tag--wanted tag--count ${tag === 'wanted' ? 'is-active' : ''}`} onClick={() => changeTag(tag === 'wanted' ? null : 'wanted')} aria-pressed={tag === 'wanted'} aria-label={`${wanted.length} dans ta to-do list`}><Icon name="star" size={14} stroke={2.2} /> {wanted.length}{tag === 'wanted' && <> à faire</>}</button>}
             </div>
           )}
-          <TagBar value={tag} onChange={changeTag} places={PLACES} visitedCount={allVisited.length} wantedCount={wanted.length} query={query} onQuery={setQuery} statusInMenu={sheet === 'list'} wrap={sheet === 'list'} twoRows={sheet === 'list'} zone={zone} onZone={changeZone} legend={legend} onLegend={setLegend} prots={prots} onProts={changeProts} types={types} onTypes={changeTypes} />
+          <TagBar value={tag} onChange={changeTag} places={PLACES} visitedCount={allVisited.length} wantedCount={wanted.length} query={query} onQuery={setQuery} statusInMenu={sheet === 'list'} wrap={sheet === 'list'} twoRows={sheet === 'list'} resultCount={visible.length} statusOutside={sheet === 'list'} zone={zone} onZone={changeZone} legend={legend} onLegend={setLegend} prots={prots} onProts={changeProts} types={types} onTypes={changeTypes} />
           {sheet !== 'list' ? (
             <div className="rail" ref={railRef} onScroll={handleRailScroll}>
               {visible.map((p, i) => (
