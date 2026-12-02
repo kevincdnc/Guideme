@@ -695,7 +695,7 @@ function IdentityCard({ place, onRoute }) {
           )}
         </div>
         <div><dt>Commune</dt><dd>{commune}{addr?.cp ? <span className="idc-cp"> </span> : null}</dd></div>
-        {type && <div><dt>Type</dt><dd>{type.label}<span className="idc-ico"><TypeIcon name={type.type} size={18} /></span></dd></div>}
+        {type && <div><dt>Type</dt><dd className="idc-type"><span className="idc-ico"><TypeIcon name={type.type} size={17} /></span>{type.label}</dd></div>}
         {prots.length > 0 && (
           <div><dt>{prots.length > 1 ? 'Distinctions' : 'Distinction'}</dt><dd className="idc-labels">
             {/* une seule distinction : son nom (sans « classé / inscrit ») sur une ligne à côté du logo */}
