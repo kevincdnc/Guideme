@@ -58,20 +58,20 @@ svg { display: block; }
 .tools i { width: 38px; height: 38px; border-radius: 8px; background: #fff; box-shadow: 0 1px 4px rgba(17,17,17,.15); display: grid; place-items: center; color: #555; }
 .tools svg { width: 16px; height: 16px; }
 /* ---------- éléments communs de filtre ---------- */
-.chip { display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 12px; border-radius: 999px; background: #fff; border: 1px solid var(--line-2); font: 600 13px var(--font); color: var(--ink-2); white-space: nowrap; }
+.chip { display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 11px; border-radius: 8px; background: #fff; border: 1px solid var(--line-2); font: 600 13px var(--font); color: var(--ink-2); white-space: nowrap; }
 .chip img { height: 14px; border-radius: 2px; }
 .chip svg { width: 14px; height: 14px; color: var(--ink-3); }
 .chip.on { background: #111; border-color: #111; color: #fff; }
 .chip.on svg { color: #fff; }
-.chip .n { font-size: 11px; color: var(--ink-3); background: var(--s2); padding: 1px 6px; border-radius: 99px; }
+.chip .n { font-size: 11px; color: var(--ink-3); background: var(--s2); padding: 1px 6px; border-radius: 5px; }
 .chip.on .n { background: rgba(255,255,255,.18); color: #fff; }
 .chip .x { opacity: .7; }
-.pill { display: inline-flex; align-items: center; gap: 7px; height: 38px; padding: 0 14px; border-radius: 999px; background: #fff; border: 1px solid var(--line-2); font: 600 13.5px var(--font); color: var(--ink); white-space: nowrap; box-shadow: 0 1px 2px rgba(17,17,17,.04); }
+.pill { display: inline-flex; align-items: center; gap: 7px; height: 38px; padding: 0 13px; border-radius: 8px; background: #fff; border: 1px solid var(--line-2); font: 600 13.5px var(--font); color: var(--ink); white-space: nowrap; box-shadow: 0 1px 2px rgba(17,17,17,.04); }
 .pill svg { width: 14px; height: 14px; }
 .pill img { height: 15px; width: auto; border-radius: 2px; }
 .pill .chev { width: 12px; height: 12px; color: var(--ink-3); }
 .pill.on { border: 2px solid #111; padding: 0 13px; }
-.pill .badge { min-width: 20px; height: 20px; border-radius: 10px; background: var(--y-500); color: #111; font: 700 11px var(--font); display: grid; place-items: center; padding: 0 5px; }
+.pill .badge { min-width: 20px; height: 20px; border-radius: 5px; background: var(--y-500); color: #111; font: 700 11px var(--font); display: grid; place-items: center; padding: 0 5px; }
 .pill.leg { background: var(--y-100); border-color: #f1d488; }
 .pop { position: absolute; z-index: 20; background: #fff; border-radius: 12px; box-shadow: 0 16px 40px rgba(17,17,17,.18), 0 0 0 1px var(--line); padding: 8px; }
 .opt { display: flex; align-items: center; gap: 10px; height: 40px; padding: 0 10px; border-radius: 8px; font: 500 14px var(--font); }
@@ -193,12 +193,19 @@ const legRow = (on = false) => `<div class="legrow"><span class="t">${I.leg} Lé
 
 // ===================== 1 · La barre de filtres (pastilles déroulantes, en haut, partout) =====================
 const bar1 = (pad) => `<div style="display:flex;gap:8px;align-items:center;${pad}">
-  <span class="pill">${flag('finistere')}Territoire${I.chev}</span>
   <span class="pill ${OPEN ? 'on' : ''}">Type ${OPEN ? '<span class="badge">1</span>' : ''}${I.chev}</span>
+  <span class="pill">${flag('finistere')}Territoire${I.chev}</span>
   <span class="pill">Distinction${I.chev}</span>
   <span class="pill leg">${I.leg.replace('<svg', '<svg style="color:var(--y-700)"')}Légendaires</span></div>`;
+function P1list() {
+  const pop = OPEN ? `<div class="pop" style="top:84px;left:484px;width:300px">${typeOpts()}<div class="pop-foot"><button class="clear">Effacer</button><span class="cta">Voir 19 spots</span></div></div>` : '';
+  return `<div class="app" style="flex-direction:column"><div style="display:flex;align-items:center;gap:12px;padding:0 24px 0 0;flex:none"><div style="width:468px">${brand()}</div><div style="margin-top:12px;display:flex;align-items:center;gap:12px;flex:1">${bar1('')}<span style="flex:1"></span>${toggle('position:static;transform:none')}</div></div>
+    <p class="count" style="padding:18px 28px 4px"><b>32</b> pépites made in Penn-ar-Bed</p>
+    <div class="main"><div class="grid" style="padding:8px 28px 28px;grid-template-columns:repeat(4,1fr)">${[...P, ...P].slice(0, 12).map(gcard).join('')}</div></div>${pop}</div>`;
+}
 function P1() {
-  const pop = OPEN ? `<div class="pop" style="top:66px;left:${VIEW === 'map' ? 134 : 134}px;width:300px">${typeOpts()}<div class="pop-foot"><button class="clear">Effacer</button><span class="cta">Voir 19 spots</span></div></div>` : '';
+  if (VIEW === 'list' && innerWidth > 600) return P1list();
+  const pop = OPEN ? `<div class="pop" style="top:58px;left:16px;width:300px">${typeOpts()}<div class="pop-foot"><button class="clear">Effacer</button><span class="cta">Voir 19 spots</span></div></div>` : '';
   return `<div class="app"><div class="side">${brand()}${countLine(VIEW === 'map' ? '<b>32</b> pépites made in Penn-ar-Bed' : '<b>32</b> pépites · vue liste')}${VIEW === 'map' ? sideList() : `<div style="padding:0 24px;color:var(--ink-3);font-size:13px;line-height:1.6">Les filtres restent en haut, au même endroit en carte et en liste.</div>`}</div>
     ${mainArea(`<div style="position:absolute;top:0;left:0;right:0;height:64px;z-index:5;display:flex;align-items:center;padding:0 64px 0 16px;gap:12px;background:${VIEW === 'map' ? 'linear-gradient(rgba(250,249,246,.96),rgba(250,249,246,.0))' : 'var(--bg)'}">${bar1('')}<span style="flex:1"></span>${toggle('position:static;transform:none')}</div>${pop}`)}</div>
     <div class="m"><div class="m-top"><img class="logo" src="../../src/assets/logo-guideme.svg"><span class="sp"></span><span class="prog"><img src="${B}territoires/finistere.svg">0<small>%</small></span><span class="avatar">${I.user}</span></div>
@@ -210,18 +217,20 @@ const mtop = () => `<div class="m-top"><img class="logo" src="../../src/assets/l
 
 // ===================== 2 · Le panneau « Filtres » (un bouton, un panneau, des pastilles actives) =====================
 const panel2 = () => `${legRow(false)}
-  <div class="sec-t">Territoires</div><div class="wrap">${TERR.map(([l, f, n]) => `<span class="chip ${l === 'Cap Sizun' ? 'on' : ''}">${flag(f)}${l}<span class="n">${n}</span></span>`).join('')}</div>
   <div class="sec-t">Types de spots</div><div class="wrap">${TYPES.map(([l, ic, n]) => `<span class="chip ${l === 'Phare' ? 'on' : ''}">${I[ic]}${l}<span class="n">${n}</span></span>`).join('')}</div>
+  <div class="sec-t">Territoires</div><div class="wrap">${TERR.map(([l, f, n]) => `<span class="chip ${l === 'Cap Sizun' ? 'on' : ''}">${flag(f)}${l}<span class="n">${n}</span></span>`).join('')}</div>
   <div class="sec-t">Distinctions</div><div class="wrap">${PROTS.slice(0, 6).map(([l, n]) => `<span class="chip">${l}<span class="n">${n}</span></span>`).join('')}</div>`;
 function P2() {
   const head = `<div style="display:flex;gap:8px;padding:14px 16px 0"><span class="pill" style="flex:1;color:var(--ink-3);font-weight:500">${I.search}Rechercher un spot, une commune…</span><span class="pill on">${I.filt}Filtres<span class="badge">2</span></span></div>
-    <div style="display:flex;gap:6px;padding:10px 16px 0;flex-wrap:wrap"><span class="chip on">${flag('cap-sizun')}Cap Sizun${I.x}</span><span class="chip on">${I.phare}Phare${I.x}</span><button style="font:600 12.5px var(--font);text-decoration:underline;color:var(--ink-3);padding:0 6px">Tout effacer</button></div>`;
+    <div style="display:flex;gap:6px;padding:10px 16px 0;flex-wrap:wrap"><span class="chip on">${I.phare}Phare${I.x}</span><span class="chip on">${flag('cap-sizun')}Cap Sizun${I.x}</span><button style="font:600 12.5px var(--font);text-decoration:underline;color:var(--ink-3);padding:0 6px">Tout effacer</button></div>`;
   const pan = OPEN ? `<div class="scrim" style="left:480px"></div><div style="position:absolute;z-index:20;top:0;left:0;bottom:0;width:480px;background:#fff;box-shadow:12px 0 40px rgba(17,17,17,.18);display:flex;flex-direction:column">
       <div style="display:flex;justify-content:space-between;align-items:center;padding:22px 24px 8px"><b style="font:700 22px var(--title)">Filtres</b><span style="width:36px;height:36px;border-radius:50%;background:var(--s2);display:grid;place-items:center">${I.x}</span></div>
       <div style="flex:1;overflow:hidden;padding:6px 24px">${panel2()}</div>
       <div style="display:flex;justify-content:space-between;align-items:center;padding:14px 24px 18px;border-top:1px solid var(--line)"><button class="clear" style="font:600 13px var(--font);text-decoration:underline">Tout effacer</button><span class="cta">Voir les spots</span></div></div>` : '';
+  if (VIEW === 'list' && innerWidth > 600) return `<div class="app"><div class="side">${brand()}<div style="display:flex;justify-content:space-between;align-items:center;padding:20px 24px 0"><b style="font:700 20px var(--title)">Filtres</b><button style="font:600 13px var(--font);text-decoration:underline;color:var(--ink-3)">Tout effacer</button></div><div style="flex:1;overflow:hidden;padding:4px 24px 16px">${panel2()}</div></div>
+    <div class="main"><div style="position:absolute;top:0;left:0;right:0;z-index:5;padding:64px 40px 0;display:flex;align-items:center;gap:8px"><span class="chip on">${I.phare}Phare${I.x}</span><span class="chip on">${flag('cap-sizun')}Cap Sizun${I.x}</span><span style="margin-left:6px;color:var(--ink-3)"><b style="color:var(--ink)">Phares</b> en Cap Sizun</span></div><div class="grid" style="padding-top:112px">${[P[2], P[4], P[7]].map(gcard).join('')}</div>${toggle()}</div></div>`;
   return `<div class="app"><div class="side">${brand()}${head}${countLine('<b>Phares</b> en Cap Sizun')}${VIEW === 'map' ? `<div class="list">${[P[2], P[4], P[7]].map(card).join('')}</div>` : ''}</div>${mainArea(toggle(), [P[2], P[4], P[7]])}${pan}</div>
-    <div class="m">${mtop()}<div class="sheet"><div class="handle"></div><div class="rowscroll"><span class="pill on" style="height:34px">${I.filt}Filtres<span class="badge">2</span></span><span class="chip on">${flag('cap-sizun')}Cap Sizun${I.x}</span><span class="chip on">${I.phare}Phare${I.x}</span></div>${mcard(P[2])}</div>
+    <div class="m">${mtop()}<div class="sheet"><div class="handle"></div><div class="rowscroll"><span class="pill on" style="height:34px">${I.filt}Filtres<span class="badge">2</span></span><span class="chip on">${I.phare}Phare${I.x}</span><span class="chip on">${flag('cap-sizun')}Cap Sizun${I.x}</span></div>${mcard(P[2])}</div>
       ${OPEN ? `<div class="scrim" style="background:rgba(17,17,17,.35)"></div><div class="mfull"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px"><b style="font:700 20px var(--title)">Filtres</b><span style="width:34px;height:34px;border-radius:50%;background:var(--s2);display:grid;place-items:center">${I.x}</span></div><div class="scroll">${panel2()}</div><div class="foot"><button style="font:600 13px var(--font);text-decoration:underline">Tout effacer</button><span class="cta">Voir les spots</span></div></div>` : ''}</div>`;
 }
 
