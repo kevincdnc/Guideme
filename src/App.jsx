@@ -941,6 +941,8 @@ function ZoomBadge({ store }) {
   );
 }
 
+const RAIL_PAD = 16; // marge gauche du carrousel mobile = début de la ligne de tags
+
 export default function App() {
   const zoomStore = useMemo(createZoomStore, []);
   // Lieux sur la carte : « medium » = points (par défaut), « large » = repères
@@ -1165,7 +1167,7 @@ export default function App() {
       // la bonne carte s'affiche directement (sans faire défiler les autres, qui seraient sélectionnées au passage)
       const rail = railRef.current;
       const card = rail.querySelector(`[data-id="${id}"]`);
-      if (card) { railJump.current = Date.now(); rail.scrollTo({ left: card.offsetLeft - (rail.clientWidth - card.clientWidth) / 2, behavior: 'instant' }); }
+      if (card) { railJump.current = Date.now(); rail.scrollTo({ left: card.offsetLeft - RAIL_PAD, behavior: 'instant' }); }
     }
     fromRail.current = false;
   }, [open]);
@@ -1267,10 +1269,11 @@ export default function App() {
   const pickCentered = (strict) => {
     const rail = railRef.current;
     if (!rail) return;
-    const mid = rail.scrollLeft + rail.clientWidth / 2;
+    // la carte sélectionnée est calée à gauche, alignée sur le premier tag
+    const left = rail.scrollLeft + RAIL_PAD;
     let best = null; let dist = Infinity; let w = 1;
     for (const el of rail.children) {
-      const d = Math.abs(el.offsetLeft + el.clientWidth / 2 - mid);
+      const d = Math.abs(el.offsetLeft - left);
       if (d < dist) { dist = d; best = el.dataset.id; w = el.clientWidth; }
     }
     if (strict && dist > w * 0.28) return; // pendant le glissé : seulement une fois la carte presque centrée
