@@ -1449,19 +1449,12 @@ export default function App() {
             <div className="lux-filters">
               <div className="lux-fhead"><p className="lux-kicker">Filtrer</p>{(zone || types.length || prots.length || legend) ? <button className="lux-clear" onClick={() => { changeZone(null); changeTypes([]); changeProts([]); setLegend(false); }}>Tout effacer</button> : null}</div>
               <h3>Territoires</h3>
-              {/* Léon et Cornouaille en principal (grand drapeau), leurs pays en dessous, reliés par un filet */}
               {GRANDS_PAYS.map((g) => (
-                <div key={g.id} className={`lux-terr ${zone === g.id || g.pays.some((r) => r.id === zone) ? 'is-on' : ''}`}>
-                  <button className={`lux-terr-main ${zone === g.id ? 'is-active' : ''}`} onClick={() => changeZone(zone === g.id ? null : g)} aria-pressed={zone === g.id}>
-                    <span className="lux-terr-flag"><TerritoryFlag region={g} /></span>
-                    <span className="lux-terr-name">{g.label}<small>{PLACES.filter((p) => g.pays.some((r) => r.ids.includes(p.id))).length} spots</small></span>
-                    {zone === g.id && <Icon name="check" size={16} stroke={2.8} />}
-                  </button>
-                  <div className="lux-chips lux-terr-subs">
-                    {g.pays.filter((r) => r.ids.some((id) => PLACES.find((p) => p.id === id))).map((r) => (
+                <div key={g.id} className="lux-chips">
+                  <button className={`tag tag--sm tag--zone ${zone === g.id ? 'is-active' : ''}`} onClick={() => changeZone(zone === g.id ? null : g)}><span className="tag-zone-flag"><TerritoryFlag region={g} /></span>{g.label}</button>
+                  {g.pays.filter((r) => r.ids.some((id) => PLACES.find((p) => p.id === id))).map((r) => (
                     <button key={r.id} className={`tag tag--sm ${r.flag ? 'tag--zone' : ''} ${zone === r.id ? 'is-active' : ''}`} onClick={() => changeZone(zone === r.id ? null : r)}>{r.flag && <span className="tag-zone-flag"><TerritoryFlag region={r} /></span>}{r.label}</button>
                     ))}
-                  </div>
                 </div>
               ))}
               <h3>Types de spots</h3>
