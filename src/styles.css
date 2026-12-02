@@ -4542,3 +4542,10 @@ details.sources[open] > summary { margin-bottom: 8px; }
   .rail-wrap:not(.is-list) .sheet-handle { height: 26px !important; display: flex !important; align-items: flex-start; }
   .rail-wrap:not(.is-list) .sheet-handle i { margin-top: 8.5px !important; }
 }
+
+/* Mobile : la progression s'ouvre par-dessus la barre noire (moins de hauteur prise), hauteur fixe un peu réduite */
+@media (max-width: 899px) {
+  .topbar .progress-menu.progress-menu--sheet { top: 8px !important; height: 260px !important; max-height: 260px !important; display: flex !important; flex-direction: column; z-index: 80 !important; }
+  .progress-menu--sheet .pm-slides { align-items: stretch !important; }
+  .progress-menu--sheet .pm-slide { max-height: 100%; }
+}

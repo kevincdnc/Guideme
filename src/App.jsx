@@ -222,7 +222,7 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
   const onSlidesScroll = () => { const el = slidesRef.current; if (el && mobile) setSlide(Math.round(el.scrollLeft / el.clientWidth)); };
   useEffect(() => { if (!open) { setSlide(0); setFocus(null); } }, [open]);
   // Fermeture de la popup : la zone du territoire disparaît de la carte
-  useEffect(() => { if (!open) { onFocusType?.(null); window.dispatchEvent(new CustomEvent('gm:terrhover', { detail: false })); } if (!open && terr) { setTerr(null); onTerritory?.(null); } }, [open]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { if (!open) { onOpenChange?.(false); onFocusType?.(null); window.dispatchEvent(new CustomEvent('gm:terrhover', { detail: false })); } if (!open && terr) { setTerr(null); onTerritory?.(null); } }, [open]); // eslint-disable-line react-hooks/exhaustive-deps
   // Ouverture : la popup se place sous la barre GuideMe (même largeur) et la carte revient à 100 %
   const [pos, setPos] = useState(null);
   useEffect(() => {
@@ -1194,6 +1194,12 @@ export default function App() {
     setT(el.offsetHeight, 340);
     setTimeout(() => { setT(0); measure(0); setSheet('map'); }, 330);
   };
+  // Progression ouverte : le panneau du bas se réduit au minimum, puis revient comme avant à la fermeture
+  const autoMini = useRef(false);
+  const progressOpen = (o) => {
+    if (o) { if (sheet === 'map') { autoMini.current = true; toMini(); } }
+    else if (autoMini.current) { autoMini.current = false; if (sheet === 'mini') toMid(); }
+  };
   const toggleSheet = () => (sheet === 'list' ? closeSheet() : sheet === 'mini' ? toMid() : openSheet());
   const drag = useRef(null);
   const startDrag = (y, x, mode) => { drag.current = { y0: y, x0: x, t0: Date.now(), dy: 0, mode, base: mode === 'mini' ? miniY() : 0, active: false }; };
@@ -1280,7 +1286,7 @@ export default function App() {
       {!desktop && !place && (
         <header className="topbar">
           <Brand />
-          <ProgressFlag visited={visited} onPick={select} onAccount={() => setAccount(true)} onTerritory={showTerritory} onFocusType={(id) => mapRef.current?.focusType(id)} />
+          <ProgressFlag visited={visited} onPick={select} onAccount={() => setAccount(true)} onTerritory={showTerritory} onOpenChange={progressOpen} onFocusType={(id) => mapRef.current?.focusType(id)} />
           <ProfileMenu onOpen={open} onAccount={() => setAccount(true)} />
         </header>
       )}
@@ -1311,7 +1317,7 @@ export default function App() {
 
       {desktop && listUx !== 'b' && (
         <aside className="sidebar">
-          <header className="brand-bar"><Brand /><ProgressFlag visited={visited} onPick={select} onAccount={() => setAccount(true)} onTerritory={showTerritory} onOpenChange={() => mapRef.current?.goHome()} onFocusType={(id) => mapRef.current?.focusType(id)} onHoverPays={(r, ids) => mapRef.current?.hoverPays(r?.id, r?.color, ids)} /><ProfileMenu onOpen={open} onAccount={() => setAccount(true)} /></header>
+          <header className="brand-bar"><Brand /><ProgressFlag visited={visited} onPick={select} onAccount={() => setAccount(true)} onTerritory={showTerritory} onOpenChange={(o) => o && mapRef.current?.goHome()} onFocusType={(id) => mapRef.current?.focusType(id)} onHoverPays={(r, ids) => mapRef.current?.hoverPays(r?.id, r?.color, ids)} /><ProfileMenu onOpen={open} onAccount={() => setAccount(true)} /></header>
           {listUx === 'a' ? (
             // Maquette A : la colonne devient le sommaire de la liste (territoires, drapeaux, compteurs)
             <nav className="lux-toc" aria-label="Sommaire">
