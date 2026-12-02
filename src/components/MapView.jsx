@@ -400,13 +400,13 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       m.flyTo({ center: [(w + e) / 2, (s + n) / 2], zoom: m.getMinZoom(), padding: pad, duration: 900 });
     },
     // Met un territoire en avant (calque couleur) et le cadre dans la partie visible de la carte
-    showTerritory(id, color, pad) {
+    showTerritory(id, color, pad, fitId = null) {
       // Aperçu d'un territoire : aucune info-bulle de lieu ne reste ouverte sur la carte
       box.current?.querySelectorAll('.gm-marker.is-pop').forEach((x) => x.classList.remove('is-pop'));
       if (document.activeElement?.closest?.('.gm-marker')) document.activeElement.blur();
       const m = map.current;
       if (!m || !m.getLayer('territoire-fill')) return;
-      if (!TERRITOIRES) { loadZones().then(() => this.showTerritory(id, color, pad)).catch(() => {}); return; }
+      if (!TERRITOIRES) { loadZones().then(() => this.showTerritory(id, color, pad, fitId)).catch(() => {}); return; }
       const f = TERRITOIRES.features.find((x) => x.properties.id === id);
       if (!f) return;
       const filter = ['==', ['get', 'id'], id];
@@ -414,7 +414,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       const g = GRAND_FILL[id];
       m.setPaintProperty('territoire-fill', 'fill-color', g?.color || color);
       m.setPaintProperty('territoire-line', 'line-color', g?.color || color);
-      m.setPaintProperty('territoire-fill', 'fill-opacity', g?.opacity || 0.28);
+      m.setPaintProperty('territoire-fill', 'fill-opacity', g?.opacity || 0.16);
       m.setPaintProperty('territoire-line', 'line-opacity', 0.9);
       // Liseré blanc du trait de côte masqué : le contour coloré encadre seul la côte
       if (m.getLayer('water_outline')) m.setPaintProperty('water_outline', 'line-opacity', 0);
@@ -423,10 +423,11 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       m.setPaintProperty('territoire-embleme', 'icon-opacity', hasEmb ? EMBLEME_OPACITY[id] : 0);
       // même territoire (retour après un survol de la popup) : on ne coupe pas le survol d'un pays en cours
       const same = m.__terrSel?.id === id;
-      m.__terrSel = { id, fill: g?.opacity || 0.28, emb: hasEmb ? EMBLEME_OPACITY[id] : 0 };
+      m.__terrSel = { id, fill: g?.opacity || 0.16, emb: hasEmb ? EMBLEME_OPACITY[id] : 0 };
       if (!same) this.hoverPays(null);
       else if (m.__paysHover) this.hoverPays(...m.__paysHover);
-      const polys = f.geometry.type === 'MultiPolygon' ? f.geometry.coordinates : [f.geometry.coordinates];
+      const ff = (fitId && TERRITOIRES.features.find((x) => x.properties.id === fitId)) || f; // zone à cadrer
+      const polys = ff.geometry.type === 'MultiPolygon' ? ff.geometry.coordinates : [ff.geometry.coordinates];
       const b = new maplibregl.LngLatBounds();
       polys.forEach((poly) => poly[0].forEach((c) => b.extend(c)));
       // MapLibre additionne le décalage déjà mémorisé par la carte (colonne de gauche, recadrage précédent)
@@ -438,7 +439,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         const center = m.unproject([c.clientWidth / 2, c.clientHeight / 2]);
         m.jumpTo({ center, padding: { top: 0, right: 0, bottom: 0, left: 0 } });
       }
-      if (m.getLayer('territoire-voile')) m.setPaintProperty('territoire-voile', 'fill-opacity', 0.5);
+      if (m.getLayer('territoire-voile')) m.setPaintProperty('territoire-voile', 'fill-opacity', window.innerWidth < 900 ? 0.28 : 0.5);
       // les plages (sable) débordent du trait de côte des zones : masquées tant qu'un territoire est affiché
       if (m.getLayer('landcover_sand')) m.setLayoutProperty('landcover_sand', 'visibility', 'none');
       if (pad) m.fitBounds(b, { padding: pad, maxZoom: 11, duration: 900, essential: true });
@@ -481,7 +482,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       });
       stateRef.current.focus = tagId || null;
       m.__syncPins?.();
-      if (m.getLayer('territoire-voile')) m.setPaintProperty('territoire-voile', 'fill-opacity', tagId ? 0.5 : 0);
+      if (m.getLayer('territoire-voile')) m.setPaintProperty('territoire-voile', 'fill-opacity', tagId ? (window.innerWidth < 900 ? 0.28 : 0.5) : 0);
     },
     replayIntro() { map.current?.__intro?.(); },
     // Vue par défaut (100 %) : utilisée quand la popup de progression s'ouvre

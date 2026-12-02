@@ -4706,3 +4706,64 @@ details.sources[open] > summary { margin-bottom: 8px; }
   .view-toggle--desk { top: 12px !important; }
   .zoom-hud { left: auto !important; right: 60px !important; top: 12px !important; flex-direction: row-reverse !important; gap: 8px !important; }
 }
+
+/* =====================================================================
+   Mobile : popup « Ta conquête » plus jeu (anneaux), pagination iOS centrée, menus et panneau fermé
+   ===================================================================== */
+.pm-ring { position: relative; display: inline-grid; place-items: center; flex: none; }
+.pm-ring svg { position: absolute; inset: 0; }
+.pm-ring circle:last-child { transition: stroke-dasharray .6s cubic-bezier(.32,.72,0,1); }
+.pm-ring-in { position: relative; display: grid; place-items: center; color: #fff; }
+@media (max-width: 899px) {
+  /* pagination : 3 points ronds, centrés (comme iOS) */
+  .topbar .progress-menu--sheet .pm-top { position: relative; }
+  .topbar .progress-menu--sheet .pm-pager { position: absolute; left: 50%; transform: translateX(-50%); gap: 0; }
+  .topbar .progress-menu--sheet .pm-pager button { width: 16px; height: 24px; }
+  .topbar .progress-menu--sheet .pm-pager i, .topbar .progress-menu--sheet .pm-pager button.is-on i { width: 7px !important; height: 7px; border-radius: 50%; }
+  .topbar .progress-menu--sheet .pm-pager button.is-on i { background: #fff; }
+  /* volet 1 : anneau + texte, puis 3 compteurs, puis liens ; occupe toute la hauteur */
+  .pm-game { display: flex; flex-direction: column; gap: 12px; height: 100%; }
+  .pm-hero { display: flex; align-items: center; gap: 16px; }
+  .pm-hero .pm-ring-in b { font: 400 28px var(--font-brand); color: #fff; }
+  .pm-hero .pm-ring-in small { font-size: 14px; margin-left: 1px; }
+  .pm-hero-txt { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+  .pm-hero-txt strong { font: 700 17px/1.2 var(--font-title); color: #fff; }
+  .pm-hero-txt span { font-size: 13.5px; color: rgba(255,255,255,.7); }
+  .pm-hero-txt span b { color: #4ade80; }
+  .pm-hero-txt em { font-style: normal; font-size: 12.5px; color: rgba(255,255,255,.5); }
+  .pm-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .pm-stats > div { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 9px 4px 8px; border-radius: 10px; background: rgba(255,255,255,.07); color: #4ade80; }
+  .pm-stats > div.is-leg { color: var(--y-500); }
+  .pm-stats > div.is-terr { color: #60a5fa; }
+  .pm-stats b { font: 400 19px var(--font-brand); color: #fff; line-height: 1.1; }
+  .pm-stats b i { font-style: normal; font-size: 12px; color: rgba(255,255,255,.45); }
+  .pm-stats small { font-size: 11px; color: rgba(255,255,255,.55); }
+  .pm-game .pm-links { margin-top: auto; }
+  /* volet 3 : anneaux par type, icône au centre, 3 par ligne */
+  .progress-menu .progress-cats.progress-cats--rings { display: grid !important; grid-template-columns: repeat(3, 1fr) !important; gap: 12px 6px !important; margin: 2px 0 0 !important; padding: 0 !important; border: 0 !important; }
+  .progress-cats--rings li { display: flex !important; flex-direction: column; align-items: center; gap: 4px; min-height: 0; padding: 6px 2px !important; margin: 0 !important; border-radius: 10px; cursor: pointer; }
+  .progress-cats--rings li.is-on { background: rgba(255,255,255,.1); }
+  .progress-cats--rings .pm-ring-in svg { color: #fff; }
+  .progress-cats--rings .pm-ring-label { font-size: 12px; color: rgba(255,255,255,.85); text-align: center; line-height: 1.2; }
+  .progress-cats--rings b { min-width: 0 !important; text-align: center !important; font-size: 13px !important; color: #4ade80 !important; }
+  /* menu compte / progression ouvert : les boutons de la carte ne dépassent plus entre la barre et le menu */
+  body:has(.topbar .profile-menu) .map-tools, body:has(.topbar .profile-menu) .zoom-chip--mobile { opacity: 0; pointer-events: none; }
+  .topbar .profile-menu { top: 78px !important; }
+}
+@media (max-width: 899px) {
+  .pm-game { gap: 8px; }
+  .pm-hero { gap: 14px; }
+  .pm-hero .pm-ring-in b { font-size: 22px; }
+  .pm-hero-txt strong { font-size: 16px; }
+  .pm-stats > div { flex-direction: row; justify-content: center; gap: 6px; padding: 8px 4px; }
+  .pm-stats > div small { display: none; }
+  .pm-stats b { font-size: 17px; }
+  .progress-menu--sheet .pm-slide:first-child { padding-bottom: 10px !important; overflow: hidden; }
+  .pm-game .pm-links .progress-account { height: 36px !important; padding: 0 10px !important; }
+}
+@media (max-width: 899px) {
+  .pm-stats > div { flex-direction: column; gap: 1px; padding: 6px 4px 6px; }
+  .pm-stats > div small { display: block; font-size: 10.5px; }
+  .pm-stats > div > svg { display: none; }
+  .pm-stats > div b { color: #4ade80; } .pm-stats > div.is-leg b { color: var(--y-500); } .pm-stats > div.is-terr b { color: #60a5fa; }
+}

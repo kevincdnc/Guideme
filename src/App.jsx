@@ -205,6 +205,22 @@ function ProgressOutline({ pct }) {
 }
 
 // Progression : part des lieux du Finistère déjà visités. Apparaît au premier lieu coché.
+// Anneau de progression (style « activité » iOS) : piste discrète, arc vert, contenu au centre
+function Ring({ pct = 0, size = 64, stroke = 6, children }) {
+  const r = (size - stroke) / 2;
+  const c = 2 * Math.PI * r;
+  return (
+    <span className="pm-ring" style={{ width: size, height: size }}>
+      <svg viewBox={`0 0 ${size} ${size}`} width={size} height={size} aria-hidden="true">
+        <circle cx={size / 2} cy={size / 2} r={r} fill="none" stroke="rgba(255,255,255,.12)" strokeWidth={stroke} />
+        <circle cx={size / 2} cy={size / 2} r={r} fill="none" stroke="#22c55e" strokeWidth={stroke} strokeLinecap="round"
+          strokeDasharray={`${(Math.max(pct, pct > 0 ? 2 : 0) / 100) * c} ${c}`} transform={`rotate(-90 ${size / 2} ${size / 2})`} />
+      </svg>
+      <span className="pm-ring-in">{children}</span>
+    </span>
+  );
+}
+
 function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, onFocusType, onHoverPays }) {
   const [open, setOpen] = useState(false);
   // Au clic, la popup reste ouverte (épinglée) ; au survol, elle se ferme en sortant
@@ -289,6 +305,33 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
           )}
           <div className="pm-slides" ref={slidesRef} onScroll={onSlidesScroll}>
           <section className="pm-slide">
+          {mobile ? (() => {
+            const legAll = places.filter((p) => p.tags?.includes('legende'));
+            const legDone = legAll.filter((p) => visited.includes(p.id)).length;
+            const regs = REGIONS.filter((r) => r.ids.some((id) => places.some((p) => p.id === id)));
+            const regDone = regs.filter((r) => r.ids.some((id) => visited.includes(id))).length;
+            return (
+              <div className="pm-game">
+                <div className="pm-hero">
+                  <Ring pct={pct} size={78} stroke={8}><b>{pct}<small>%</small></b></Ring>
+                  <div className="pm-hero-txt">
+                    <strong>Ta conquête du bout du monde</strong>
+                    <span><b>{done.length}</b> lieu{done.length > 1 ? 'x' : ''} visité{done.length > 1 ? 's' : ''} sur {places.length}</span>
+                    <em>{encouragement}</em>
+                  </div>
+                </div>
+                <div className="pm-stats">
+                  <div><Icon name="check" size={15} stroke={3} /><b>{done.length}</b><small>visités</small></div>
+                  <div className="is-leg"><TypeIcon name="legende" size={15} /><b>{legDone}<i>/{legAll.length}</i></b><small>légendaires</small></div>
+                  <div className="is-terr"><Icon name="pin" size={15} /><b>{regDone}<i>/{regs.length}</i></b><small>pays explorés</small></div>
+                </div>
+                <div className="pm-links">
+                  <button className="progress-account" onClick={() => { setOpen(false); onAccount?.(); }}>Mes lieux visités <Icon name="chevron" size={14} /></button>
+                  <button className="progress-account" onClick={() => { setShowAll(true); setOpen(false); }}>Tous les spots <Icon name="chevron" size={14} /></button>
+                </div>
+              </div>
+            );
+          })() : <>
           <div className="progress-head">
             <img className="progress-head-flag" src={`${import.meta.env.BASE_URL}territoires/finistere.svg`} alt="Drapeau du Finistère" />
             <strong>Ta conquête du bout du monde</strong>
@@ -299,15 +342,10 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
             <b className="progress-bar-pct">{pct} %</b>
           </div>
           <p className="progress-hint">{encouragement}</p>
-          {mobile && (
-            <div className="pm-links">
-              <button className="progress-account" onClick={() => { setOpen(false); onAccount?.(); }}>Mes lieux visités <Icon name="chevron" size={14} /></button>
-              <button className="progress-account" onClick={() => { setShowAll(true); setOpen(false); }}>Tous les spots <Icon name="chevron" size={14} /></button>
-            </div>
-          )}
+          </>}
           </section>
           <section className="pm-slide">
-          <h5 className="progress-sub">Les territoires</h5>
+          {!mobile && <h5 className="progress-sub">Les territoires</h5>}
           {(() => {
             const stat = (r) => ({ total: r.ids.filter((id) => places.some((p) => p.id === id)).length, n: r.ids.filter((id) => visited.includes(id)).length });
             const tile = (r, w, extra = {}) => {
@@ -340,8 +378,8 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
           })()}
           </section>
           <section className="pm-slide">
-          <h5 className="progress-sub progress-sub--types">Les types de spots</h5>
-          <ul className="progress-cats" aria-label="Progression par catégorie">
+          {!mobile && <h5 className="progress-sub progress-sub--types">Les types de spots</h5>}
+          <ul className={`progress-cats ${mobile ? 'progress-cats--rings' : ''}`} aria-label="Progression par catégorie">
             {TAGS.map((t) => {
               const all = places.filter((p) => p.tags?.includes(t.id));
               if (!all.length) return null;
@@ -350,9 +388,15 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
               return (
                 <li key={t.id} className={focus === t.id ? 'is-on' : ''} onMouseEnter={() => onFocusType?.(t.id)} onMouseLeave={() => onFocusType?.(null)}
                   onClick={mobile ? () => { const v = focus === t.id ? null : t.id; if (terr) { setTerr(null); onTerritory?.(null); } setFocus(v); onFocusType?.(v); } : undefined}>
+                  {mobile ? <>
+                    <Ring pct={c} size={58} stroke={6}><TypeIcon name={t.type} size={20} /></Ring>
+                    <span className="pm-ring-label">{t.label}</span>
+                    <b>{c} %</b>
+                  </> : <>
                   <span className="progress-cat-label"><TypeIcon name={t.type} size={18} /> {t.label}</span>
                   <span className="progress-bar progress-bar--sm"><span style={{ width: `${c}%` }} /></span>
                   <b>{c} %</b>
+                  </>}
                 </li>
               );
             })}
@@ -1022,7 +1066,7 @@ export default function App() {
     const el = railWrapRef.current;
     if (!el || !window.ResizeObserver) return;
     // cran réduit : seule la partie visible du panneau compte
-    const ro = new ResizeObserver(() => appRef.current?.style.setProperty('--rail-measured', `${el.offsetHeight - (el.classList.contains('is-mini') ? (railRef.current?.offsetHeight || 0) + 12 : 0)}px`));
+    const ro = new ResizeObserver(() => appRef.current?.style.setProperty('--rail-measured', `${el.offsetHeight - (el.classList.contains('is-mini') ? (railRef.current?.offsetHeight || 0) + 12 + (el.querySelector('.tagbar-wrap')?.offsetHeight || 0) : 0)}px`));
     ro.observe(el);
     return () => ro.disconnect();
   });
@@ -1166,7 +1210,9 @@ export default function App() {
     if (!r) { mapRef.current?.clearTerritory(); return; }
     // sur ordinateur la carte ne bouge pas (vue 100 %) ; sur mobile on cadre le territoire
     // mobile : la zone est cadrée sous la popup de progression (ouverte en haut), au-dessus du panneau du bas
-    mapRef.current?.showTerritory(r.id, r.color, desktop ? null : mobileGap(24));
+    // mobile : Léon / Cornouaille → la carte ne bouge pas (vue du Finistère) ; un pays → cadrage sur son grand pays,
+    // pour que la carte bouge peu d'un pays à l'autre
+    mapRef.current?.showTerritory(r.id, r.color, desktop || !r.parent ? null : mobileGap(24), r.parent || null);
   };
   const [sheet, setSheet] = useState('map');
   const padding = useMemo(
@@ -1230,7 +1276,7 @@ export default function App() {
   const reduced = typeof window !== 'undefined' && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
   const setT = (y, ms = 0) => { const el = railWrapRef.current; if (!el) return; el.style.transition = ms && !reduced ? `transform ${ms}ms ${SPRING}` : 'none'; el.style.transform = y ? `translateY(${y}px)` : ''; };
   // Cran réduit : on descend le panneau de la hauteur du carrousel (il reste la poignée et la ligne de tags)
-  const miniY = () => { const r = railRef.current; return r ? r.offsetHeight + 12 : 0; };
+  const miniY = () => { const r = railRef.current; const tb = railWrapRef.current?.querySelector('.tagbar-wrap'); return r ? r.offsetHeight + 12 + (tb ? tb.offsetHeight : 0) : 0; };
   const measure = (y) => { const el = railWrapRef.current; if (el) appRef.current?.style.setProperty('--rail-measured', `${el.offsetHeight - y}px`); };
   const toMini = (ms = 340) => { const y = miniY(); setT(y, ms); measure(y); setSheet('mini'); };
   const toMid = (ms = 340) => { setT(0, ms); measure(0); setSheet('map'); };
