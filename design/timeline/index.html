@@ -68,23 +68,25 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 
 /* ============ B · La pellicule ============ */
 .b-wrap { position: relative; }
-.b-scale { position: relative; height: 34px; margin: 0 20px 14px; }
+.b-scale { position: relative; height: 48px; margin: 0 34px 12px; }
 .b-scale-line { position: absolute; left: 0; right: 0; top: 16px; height: 3px; background: var(--line-2); border-radius: 3px; }
 .b-scale-win { position: absolute; top: 9px; height: 17px; border-radius: 9px; background: var(--y-500); border: 2px solid var(--ink); box-shadow: 2px 2px 0 var(--ink); transition: left .35s var(--spring), width .35s var(--spring); }
 .b-scale-tick { position: absolute; top: 13px; width: 9px; height: 9px; margin-left: -4.5px; border-radius: 50%; background: var(--ink); }
-.b-scale-lbl { position: absolute; top: -4px; font: 400 11px var(--brand); color: var(--ink-3); }
+.b-scale-yr { position: absolute; top: 30px; transform: translateX(-50%); font: 400 11px var(--brand); color: var(--ink-3); white-space: nowrap; }
+.b-scale-yr:first-of-type { transform: none; }
 .b-scale-lbl.r { right: 0; } .b-scale-lbl.l { left: 0; }
 .b-track { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 20px 14px; scroll-padding: 0 20px; scrollbar-width: none; }
 .b-track::-webkit-scrollbar { display: none; }
-.b-card { flex: 0 0 78%; scroll-snap-align: start; background: #fff; border: 2px solid var(--ink); border-radius: 14px; box-shadow: 4px 4px 0 var(--ink); padding: 16px 16px 18px; position: relative; }
+.b-card { flex: 0 0 calc(100% - 4px); scroll-snap-align: start; background: #fff; border: 2px solid var(--ink); border-radius: 14px; box-shadow: 4px 4px 0 var(--ink); padding: 16px 16px 18px; position: relative; }
 .b-card .yr { display: block; font-size: 38px; line-height: 1; margin: 10px 0 8px; }
 .b-card p { margin: 0; color: var(--ink-2); font-size: 15px; }
 .b-card .b-n { position: absolute; top: 14px; right: 14px; font: 700 12px var(--font); color: var(--ink-3); }
 .b-card .b-gap { position: absolute; left: 100%; top: 50%; width: 14px; height: 3px; background: var(--ink); }
 .b-nav { display: none; }
 @media (min-width: 601px) {
-  .b-scale { margin: 0 0 14px; }
-  .b-track { padding: 4px 0 14px; scroll-padding: 0; }
+  .b-scale { margin: 0 14px 12px; }
+  .b-track { padding: 4px 6px 14px 0; scroll-padding: 0; }
+  .b-card { flex-basis: calc((100% - 34px) / 3) !important; }
   .b-card { flex-basis: calc((100% - 28px) / 3); }
   .b-nav { display: flex; gap: 8px; position: absolute; right: 0; top: -58px; }
   .b-nav button { width: 38px; height: 38px; border-radius: 50%; background: #fff; border: 2px solid var(--ink); box-shadow: 2px 2px 0 var(--ink); display: grid; place-items: center; }
@@ -121,7 +123,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 /* ============ D · Les chapitres ============ */
 .d-box { margin: 0 20px; border-radius: 16px; background: var(--ink); color: #fff; overflow: hidden; display: grid; }
 .d-list { display: none; }
-.d-main { position: relative; padding: 16px 20px 20px; min-height: 260px; touch-action: pan-y; user-select: none; }
+.d-main { position: relative; padding: 16px 20px 20px; min-height: 0; touch-action: pan-y; user-select: none; }
 .d-bars { display: flex; gap: 4px; }
 .d-bars i { flex: 1; height: 4px; border-radius: 4px; background: rgba(255,255,255,.22); overflow: hidden; position: relative; }
 .d-bars i.is-past::after, .d-bars i.is-on::after { content: ''; position: absolute; inset: 0; background: var(--y-500); }
@@ -130,10 +132,11 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .d-meta { display: flex; justify-content: space-between; align-items: center; margin-top: 14px; }
 .d-meta .kind { color: var(--y-500); }
 .d-meta .ago { background: rgba(255,255,255,.1); color: rgba(255,255,255,.7); }
-.d-main .yr { display: block; font-size: 64px; line-height: 1; color: var(--y-500); margin: 16px 0 10px; }
+.d-main .yr { display: block; font-size: 44px; line-height: 1; color: var(--y-500); margin: 16px 0 10px; }
 .d-main p { margin: 0; font-size: 17px; line-height: 1.5; color: rgba(255,255,255,.88); max-width: 520px; }
 .d-swap { animation: dIn .38s var(--spring); }
 @keyframes dIn { from { opacity: 0; transform: translateY(8px); } }
+.d-ctx { display: none; }
 .d-tap { position: absolute; top: 40px; bottom: 0; width: 35%; }
 .d-tap.l { left: 0; } .d-tap.r { right: 0; width: 65%; }
 .d-foot { display: flex; justify-content: space-between; align-items: center; margin-top: 18px; font: 600 12px var(--font); color: rgba(255,255,255,.5); }
@@ -141,8 +144,18 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .d-foot button:disabled { opacity: .3; }
 .d-foot svg { width: 15px; height: 15px; }
 @media (min-width: 601px) {
-  .d-box { margin: 0; grid-template-columns: 200px 1fr; }
-  .d-list { display: flex; flex-direction: column; list-style: none; margin: 0; padding: 12px; gap: 2px; background: #1b1b1b; }
+  .d-box { margin: 0; }
+  .d-bars { gap: 6px; }
+  .d-bars i { height: auto; background: none; overflow: visible; display: flex; flex-direction: column; gap: 8px; cursor: pointer; }
+  .d-bars i::before { content: attr(data-y); font: 400 14px var(--brand); color: rgba(255,255,255,.45); transition: color .2s; }
+  .d-bars i::after { content: '' !important; position: static !important; display: block; height: 4px; border-radius: 4px; background: rgba(255,255,255,.22); }
+  .d-bars i.is-past::after, .d-bars i.is-on::after { background: var(--y-500); }
+  .d-bars i.is-on::before { color: var(--y-500); }
+  .d-bars i:hover::before { color: #fff; }
+  .d-foot { display: none; }
+  .d-main .yr { font-size: 52px; }
+  .d-ctx { display: block !important; margin-top: 14px; padding-left: 14px; border-left: 3px solid var(--y-500); font-size: 15px; line-height: 1.55; color: rgba(255,255,255,.65); max-width: 560px; }
+  .d-list { display: none !important; flex-direction: column; list-style: none; margin: 0; padding: 12px; gap: 2px; background: #1b1b1b; }
   .d-list button { width: 100%; display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 10px; text-align: left; color: rgba(255,255,255,.6); font: 500 13px var(--font); }
   .d-list button .yr { font-size: 15px; color: rgba(255,255,255,.85); min-width: 44px; }
   .d-list button:hover { background: rgba(255,255,255,.06); }
@@ -198,6 +211,7 @@ const kind = (e) => `<span class="kind">${ICONS[e.i]} ${e.k}</span>`;
 const head = (label) => `<p class="vhead">${label}</p><div class="sec-k">02 · Les dates</div><h2 class="sec-t">${ICONS.hermine} Repères</h2>`;
 const more = (e) => (e.c ? `<button class="more" data-more>${ICONS.info} En savoir plus</button><div class="ctx">${e.c}</div>` : '');
 const Y0 = T[0].y, Y1 = T[T.length - 1].y, pct = (y) => ((y - Y0) / (Y1 - Y0)) * 100;
+const even = (i) => (T.length > 1 ? (i / (T.length - 1)) * 100 : 50); // points répartis régulièrement
 
 // ---------- A · Le fil : tout est visible, les écarts suivent le temps, la frise se colore au défilement
 function A(el) {
@@ -220,14 +234,14 @@ function A(el) {
 function B(el) {
   el.innerHTML = head('B · La pellicule') + `<div class="b-wrap">
     <div class="b-nav"><button data-d="-1" aria-label="Précédent">${ICONS.chevL}</button><button data-d="1" aria-label="Suivant">${ICONS.chev}</button></div>
-    <div class="b-scale"><span class="b-scale-lbl l">${Y0}</span><span class="b-scale-lbl r">${Y1}</span><span class="b-scale-line"></span>
-      ${T.map((e) => `<span class="b-scale-tick" style="left:${pct(e.y)}%"></span>`).join('')}<span class="b-scale-win"></span></div>
+    <div class="b-scale"><span class="b-scale-line"></span>
+      ${T.map((e, i) => `<span class="b-scale-tick" style="left:${even(i)}%"></span><span class="b-scale-yr" style="left:${even(i)}%">${e.y}</span>`).join('')}<span class="b-scale-win"></span></div>
     <div class="b-track">${T.map((e, i) => `<article class="b-card">${kind(e)}<span class="b-n">${i + 1}/${T.length}</span><span class="yr">${e.y}</span><p>${e.t}</p>${more(e)}</article>`).join('')}</div></div>`;
   const track = el.querySelector('.b-track'), win = el.querySelector('.b-scale-win'), cards = [...track.children];
   const upd = () => {
     const vis = cards.filter((c) => { const r = c.getBoundingClientRect(), t = track.getBoundingClientRect(); return r.left >= t.left - 8 && r.right <= t.right + 8; });
     const idx = (vis.length ? vis : [cards[0]]).map((c) => cards.indexOf(c));
-    const a = pct(T[Math.min(...idx)].y), b = pct(T[Math.max(...idx)].y);
+    const a = even(Math.min(...idx)), b = even(Math.max(...idx));
     win.style.left = `calc(${a}% - 9px)`; win.style.width = `calc(${b - a}% + 18px)`;
     el.querySelector('[data-d="-1"]').disabled = track.scrollLeft < 4;
     el.querySelector('[data-d="1"]').disabled = track.scrollLeft > track.scrollWidth - track.clientWidth - 4;
@@ -263,7 +277,7 @@ function C(el) {
 // ---------- D · Les chapitres : un repère à la fois, façon « story » (toucher à droite = suivant, à gauche = précédent)
 function D(el) {
   el.innerHTML = head('D · Les chapitres') + `<div class="d-box"><ol class="d-list">${T.map((e, i) => `<li><button data-i="${i}"><span class="yr">${e.y}</span>${e.k}</button></li>`).join('')}</ol>
-    <div class="d-main"><div class="d-bars">${T.map(() => '<i></i>').join('')}</div><div class="d-body"></div>
+    <div class="d-main"><div class="d-bars">${T.map((e, i) => `<i data-y="${e.y}" data-i="${i}"></i>`).join('')}</div><div class="d-body"></div>
     <div class="d-foot"><button data-d="-1" aria-label="Précédent">${ICONS.chevL}</button><span class="d-count"></span><button data-d="1" aria-label="Suivant">${ICONS.chev}</button></div>
     <span class="d-tap l" data-d="-1"></span><span class="d-tap r" data-d="1"></span></div></div>`;
   let cur = 0;
@@ -271,12 +285,13 @@ function D(el) {
     cur = Math.max(0, Math.min(T.length - 1, i)); const e = T[cur];
     el.querySelectorAll('.d-bars i').forEach((b, k) => { b.className = k < cur ? 'is-past' : k === cur ? 'is-on' : ''; });
     el.querySelectorAll('.d-list button').forEach((b) => b.classList.toggle('is-on', +b.dataset.i === cur));
-    el.querySelector('.d-body').innerHTML = `<div class="d-swap"><div class="d-meta">${kind(e)}<span class="ago">${ago(e.y)}</span></div><span class="yr">${e.y}</span><p>${e.t}</p></div>`;
+    el.querySelector('.d-body').innerHTML = `<div class="d-swap"><div class="d-meta">${kind(e)}<span class="ago">${ago(e.y)}</span></div><span class="yr">${e.y}</span><p>${e.t}</p>${e.c ? `<p class="d-ctx">${e.c}</p>` : ''}</div>`;
     el.querySelector('.d-count').textContent = `${cur + 1} / ${T.length}`;
     el.querySelector('.d-foot [data-d="-1"]').disabled = cur === 0; el.querySelector('.d-foot [data-d="1"]').disabled = cur === T.length - 1;
   };
   el.querySelectorAll('[data-d]').forEach((b) => b.onclick = () => show(cur + +b.dataset.d));
   el.querySelectorAll('.d-list button').forEach((b) => b.onclick = () => show(+b.dataset.i));
+  el.querySelectorAll('.d-bars i').forEach((b) => b.onclick = () => show(+b.dataset.i));
   let x0 = null; const m = el.querySelector('.d-main');
   m.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; }, { passive: true });
   m.addEventListener('touchend', (e) => { if (x0 == null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) show(cur + (dx < 0 ? 1 : -1)); x0 = null; });
