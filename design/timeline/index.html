@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Frise des dates : 5 propositions</title>
+<!-- Maquettes de la frise « Repères » des fiches (données réelles du phare d'Ar-Men).
+     ?v=a|b|c|d|e pour n'afficher qu'une version ; la largeur de la fenêtre donne ordinateur ou mobile. -->
+<style>
+@font-face { font-family: 'Mochiy Pop One'; src: url(fonts/mochiy-pop-one-latin-400-normal.woff2) format('woff2'); }
+@font-face { font-family: 'Rubik Variable'; src: url(fonts/rubik-latin-wght-normal.woff2) format('woff2'); font-weight: 300 900; }
+@font-face { font-family: 'Inter Variable'; src: url(fonts/inter-latin-wght-normal.woff2) format('woff2'); font-weight: 100 900; }
+:root {
+  --y-100: #fff6dc; --y-200: #ffeab0; --y-500: #ffb900; --y-600: #e6a600; --y-700: #b98200; --y-800: #8a6100;
+  --ink: #111; --ink-2: #404040; --ink-3: #737373; --line: rgba(17,17,17,.08); --line-2: rgba(17,17,17,.14);
+  --bg: #faf9f6; --surface-2: #f5f4ef;
+  --font: 'Inter Variable', system-ui, sans-serif; --brand: 'Mochiy Pop One', sans-serif; --title: 'Rubik Variable', sans-serif;
+  --spring: cubic-bezier(.32,.72,0,1);
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--font); -webkit-font-smoothing: antialiased; }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+.page { max-width: 800px; margin: 0 auto; padding: 32px 0 48px; }
+@media (max-width: 600px) { .page { padding: 24px 0 40px; } }
+.variant { padding: 0 0 8px; }
+.vhead { margin: 0 0 6px; padding: 0 20px; font: 600 12px var(--font); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
+.sec-k { padding: 0 20px; font: 700 13px var(--font); letter-spacing: .14em; text-transform: uppercase; color: var(--y-700); }
+.sec-t { padding: 0 20px; margin: 4px 0 18px; font: 700 30px/1.1 var(--title); display: flex; align-items: center; gap: 12px; }
+.sec-t svg { width: 16px; height: 22px; }
+@media (min-width: 601px) { .vhead, .sec-k, .sec-t { padding: 0; } }
+.yr { font-family: var(--brand); letter-spacing: -.01em; }
+.kind { display: inline-flex; align-items: center; gap: 5px; font: 700 11px var(--font); letter-spacing: .1em; text-transform: uppercase; color: var(--y-800); }
+.kind svg { width: 13px; height: 13px; }
+.ago { font: 600 12px var(--font); color: var(--ink-3); background: var(--surface-2); padding: 2px 8px; border-radius: 999px; }
+.more { display: inline-flex; align-items: center; gap: 5px; margin-top: 8px; font: 600 13px var(--font); color: var(--ink); text-decoration: underline; text-decoration-color: var(--y-500); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.more:hover { color: var(--y-800); }
+.more svg { width: 14px; height: 14px; }
+.ctx { display: none; margin-top: 10px; padding: 10px 12px; border-left: 3px solid var(--y-500); background: var(--y-100); border-radius: 0 8px 8px 0; font-size: 14px; color: var(--ink-2); }
+.open > .ctx, .open .ctx { display: block; animation: fadeIn .3s var(--spring); }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(-4px); } }
+.bd-dot { width: 34px; height: 34px; border-radius: 50%; background: #fff; border: 2.5px solid var(--ink); box-shadow: 2px 2px 0 var(--ink); display: grid; place-items: center; flex: none; }
+.bd-dot svg { width: 15px; height: 15px; }
+
+/* ============ A · Le fil ============ */
+.a-list { list-style: none; margin: 0; padding: 0 20px; position: relative; }
+.a-item { display: grid; grid-template-columns: 34px 1fr; column-gap: 16px; position: relative; }
+.a-rail { position: relative; display: flex; flex-direction: column; align-items: center; }
+.a-rail::after { content: ''; flex: 1; width: 3px; background: var(--line-2); margin-top: 6px; border-radius: 3px; }
+.a-item:last-child .a-rail::after { display: none; }
+.a-item.is-past .bd-dot { background: var(--y-500); }
+.a-item.is-past .a-rail::after { background: linear-gradient(var(--ink), var(--ink)); }
+.a-body { padding: 4px 0 0; }
+.a-top { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.a-top .yr { font-size: 26px; line-height: 1; }
+.a-body p { margin: 6px 0 0; font-size: 15.5px; color: var(--ink-2); }
+.a-gap { display: flex; align-items: center; gap: 8px; font: 600 12px var(--font); color: var(--ink-3); font-style: italic; }
+.a-gap-wrap { grid-column: 2; }
+.dot-in { transition: background .3s; }
+@media (min-width: 601px) {
+  .a-list { padding: 0; }
+  .a-item { grid-template-columns: 96px 34px 1fr; }
+  .a-yearcol { text-align: right; padding-top: 4px; }
+  .a-yearcol .yr { font-size: 26px; line-height: 1; }
+  .a-top .yr { display: none; }
+  .a-gap-wrap { grid-column: 3; }
+}
+@media (max-width: 600px) { .a-yearcol { display: none; } }
+
+/* ============ B · La pellicule ============ */
+.b-wrap { position: relative; }
+.b-scale { position: relative; height: 34px; margin: 0 20px 14px; }
+.b-scale-line { position: absolute; left: 0; right: 0; top: 16px; height: 3px; background: var(--line-2); border-radius: 3px; }
+.b-scale-win { position: absolute; top: 9px; height: 17px; border-radius: 9px; background: var(--y-500); border: 2px solid var(--ink); box-shadow: 2px 2px 0 var(--ink); transition: left .35s var(--spring), width .35s var(--spring); }
+.b-scale-tick { position: absolute; top: 13px; width: 9px; height: 9px; margin-left: -4.5px; border-radius: 50%; background: var(--ink); }
+.b-scale-lbl { position: absolute; top: -4px; font: 400 11px var(--brand); color: var(--ink-3); }
+.b-scale-lbl.r { right: 0; } .b-scale-lbl.l { left: 0; }
+.b-track { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 20px 14px; scroll-padding: 0 20px; scrollbar-width: none; }
+.b-track::-webkit-scrollbar { display: none; }
+.b-card { flex: 0 0 78%; scroll-snap-align: start; background: #fff; border: 2px solid var(--ink); border-radius: 14px; box-shadow: 4px 4px 0 var(--ink); padding: 16px 16px 18px; position: relative; }
+.b-card .yr { display: block; font-size: 38px; line-height: 1; margin: 10px 0 8px; }
+.b-card p { margin: 0; color: var(--ink-2); font-size: 15px; }
+.b-card .b-n { position: absolute; top: 14px; right: 14px; font: 700 12px var(--font); color: var(--ink-3); }
+.b-card .b-gap { position: absolute; left: 100%; top: 50%; width: 14px; height: 3px; background: var(--ink); }
+.b-nav { display: none; }
+@media (min-width: 601px) {
+  .b-scale { margin: 0 0 14px; }
+  .b-track { padding: 4px 0 14px; scroll-padding: 0; }
+  .b-card { flex-basis: calc((100% - 28px) / 3); }
+  .b-nav { display: flex; gap: 8px; position: absolute; right: 0; top: -58px; }
+  .b-nav button { width: 38px; height: 38px; border-radius: 50%; background: #fff; border: 2px solid var(--ink); box-shadow: 2px 2px 0 var(--ink); display: grid; place-items: center; }
+  .b-nav button:disabled { opacity: .3; box-shadow: none; }
+  .b-nav svg { width: 16px; height: 16px; }
+}
+
+/* ============ C · Le curseur ============ */
+.c-box { margin: 0 20px; background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 18px 18px 20px; box-shadow: 0 1px 2px rgba(17,17,17,.04); }
+.c-axis { position: relative; height: 92px; margin: 0 10px; touch-action: pan-y; user-select: none; cursor: grab; }
+.c-axis:active { cursor: grabbing; }
+.c-era { position: absolute; top: 24px; height: 7px; border-radius: 4px; }
+.c-era b { position: absolute; bottom: 11px; left: 0; font: 700 10.5px var(--font); letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
+.c-era.end b { left: auto; right: 0; }
+.c-era.e2 { background: var(--y-500); } .c-era.e2 b { color: var(--y-800); }
+.c-era.e3 { background: var(--ink); } .c-era.e3 b { color: var(--ink); }
+.c-line { position: absolute; left: 0; right: 0; top: 52px; height: 4px; border-radius: 4px; background: var(--line-2); }
+.c-fill { position: absolute; left: 0; top: 52px; height: 4px; border-radius: 4px; background: var(--ink); }
+.c-pt { position: absolute; top: 46px; width: 16px; height: 16px; margin-left: -8px; border-radius: 50%; background: #fff; border: 2.5px solid var(--ink); }
+.c-pt.is-past { background: var(--ink); }
+.c-lbl { position: absolute; top: 70px; transform: translateX(-50%); font: 400 11px var(--brand); color: var(--ink-3); white-space: nowrap; }
+.c-knob { position: absolute; top: 36px; width: 36px; height: 36px; margin-left: -18px; border-radius: 50%; background: var(--y-500); border: 2.5px solid var(--ink); box-shadow: 2px 2px 0 var(--ink); display: grid; place-items: center; transition: left .38s var(--spring); }
+.c-axis.is-drag .c-knob { transition: none; transform: scale(1.08); }
+.c-knob svg { width: 15px; height: 15px; }
+.c-detail { display: grid; grid-template-columns: auto 1fr; gap: 16px; align-items: start; margin-top: 10px; padding-top: 16px; border-top: 1px dashed var(--line-2); min-height: 112px; }
+.c-detail .yr { font-size: 40px; line-height: 1; }
+.c-detail p { margin: 6px 0 0; color: var(--ink-2); font-size: 15.5px; }
+.c-swap { animation: cIn .32s var(--spring); }
+@keyframes cIn { from { opacity: 0; transform: translateX(10px); } }
+.c-hint { margin: 10px 0 0; font: 500 12px var(--font); color: var(--ink-3); text-align: center; }
+@media (min-width: 601px) { .c-box { margin: 0; padding: 22px 26px 22px; } .c-axis { margin: 0 14px; } }
+@media (max-width: 600px) { .c-detail { grid-template-columns: 1fr; gap: 4px; } .c-detail .yr { font-size: 34px; } }
+
+/* ============ D · Les chapitres ============ */
+.d-box { margin: 0 20px; border-radius: 16px; background: var(--ink); color: #fff; overflow: hidden; display: grid; }
+.d-list { display: none; }
+.d-main { position: relative; padding: 16px 20px 20px; min-height: 260px; touch-action: pan-y; user-select: none; }
+.d-bars { display: flex; gap: 4px; }
+.d-bars i { flex: 1; height: 4px; border-radius: 4px; background: rgba(255,255,255,.22); overflow: hidden; position: relative; }
+.d-bars i.is-past::after, .d-bars i.is-on::after { content: ''; position: absolute; inset: 0; background: var(--y-500); }
+.d-bars i.is-on::after { animation: dFill .4s var(--spring); transform-origin: left; }
+@keyframes dFill { from { transform: scaleX(0); } }
+.d-meta { display: flex; justify-content: space-between; align-items: center; margin-top: 14px; }
+.d-meta .kind { color: var(--y-500); }
+.d-meta .ago { background: rgba(255,255,255,.1); color: rgba(255,255,255,.7); }
+.d-main .yr { display: block; font-size: 64px; line-height: 1; color: var(--y-500); margin: 16px 0 10px; }
+.d-main p { margin: 0; font-size: 17px; line-height: 1.5; color: rgba(255,255,255,.88); max-width: 520px; }
+.d-swap { animation: dIn .38s var(--spring); }
+@keyframes dIn { from { opacity: 0; transform: translateY(8px); } }
+.d-tap { position: absolute; top: 40px; bottom: 0; width: 35%; }
+.d-tap.l { left: 0; } .d-tap.r { right: 0; width: 65%; }
+.d-foot { display: flex; justify-content: space-between; align-items: center; margin-top: 18px; font: 600 12px var(--font); color: rgba(255,255,255,.5); }
+.d-foot button { width: 36px; height: 36px; border-radius: 50%; background: rgba(255,255,255,.1); display: grid; place-items: center; color: #fff; position: relative; z-index: 2; }
+.d-foot button:disabled { opacity: .3; }
+.d-foot svg { width: 15px; height: 15px; }
+@media (min-width: 601px) {
+  .d-box { margin: 0; grid-template-columns: 200px 1fr; }
+  .d-list { display: flex; flex-direction: column; list-style: none; margin: 0; padding: 12px; gap: 2px; background: #1b1b1b; }
+  .d-list button { width: 100%; display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 10px; text-align: left; color: rgba(255,255,255,.6); font: 500 13px var(--font); }
+  .d-list button .yr { font-size: 15px; color: rgba(255,255,255,.85); min-width: 44px; }
+  .d-list button:hover { background: rgba(255,255,255,.06); }
+  .d-list button.is-on { background: var(--y-500); color: var(--ink); }
+  .d-list button.is-on .yr { color: var(--ink); }
+  .d-main { padding: 22px 28px 24px; }
+  .d-tap { display: none; }
+}
+
+/* ============ E · Le carnet ============ */
+.e-grid { list-style: none; margin: 0; padding: 0 20px; display: grid; gap: 10px; }
+.e-row { align-content: start; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; align-items: start; transition: border-color .2s, box-shadow .2s; }
+.e-row:hover { border-color: var(--line-2); box-shadow: 0 6px 16px rgba(17,17,17,.06); }
+.e-y { grid-row: span 2; align-self: start; font: 400 15px var(--brand); background: var(--y-500); color: var(--ink); border: 2px solid var(--ink); border-radius: 8px; padding: 6px 8px 5px; box-shadow: 2px 2px 0 var(--ink); }
+.e-k { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.e-row p { margin: 2px 0 0; color: var(--ink-2); font-size: 14.5px; }
+.e-row .ctx { grid-column: 1 / -1; }
+.e-row .more { grid-column: 2; justify-self: start; margin-top: 4px; font-size: 12.5px; }
+.e-span { padding: 0 20px; margin: 0 0 12px; display: flex; align-items: center; gap: 10px; font: 600 13px var(--font); color: var(--ink-3); }
+.e-span b { font: 400 13px var(--brand); color: var(--ink); }
+.e-span i { flex: 1; height: 2px; background: repeating-linear-gradient(90deg, var(--ink-3) 0 4px, transparent 4px 8px); opacity: .5; }
+@media (min-width: 601px) { .e-grid { padding: 0; grid-template-columns: 1fr 1fr; } .e-span { padding: 0; } }
+</style>
+</head>
+<body>
+<div class="page" id="root"></div>
+<script>
+// Données réelles de la fiche (dates ; « En savoir plus » = phrases de la fiche qui citent l'année, comme aujourd'hui)
+// « Phare d'Ar-Men » (src/data/places/phare-ar-men.js) ; catégories = celles de la fiche
+const ICONS = {
+  warn: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5 1.5 21h21L12 2.5Zm-1 6.5h2v6h-2V9Zm0 8h2v2h-2v-2Z"/></svg>',
+  bricks: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 4h8v4H3zM13 4h8v4h-8zM3 10h4v4H3zM9 10h6v4H9zM17 10h4v4h-4zM3 16h8v4H3zM13 16h8v4h-8z"/></svg>',
+  phare: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M10 3h4l1 3H9l1-3Zm-1 4h6l1.5 14h-9L9 7Zm-6 2 3 1-.5 1.5L2.5 10.5 3 9Zm18 0 .5 1.5-3 1L18 10l3-1Z"/></svg>',
+  storm: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M2 9c2.5-2 4.5-2 7 0s4.5 2 7 0 4.5-2 6 0M2 14c2.5-2 4.5-2 7 0s4.5 2 7 0 4.5-2 6 0M2 19c2.5-2 4.5-2 7 0s4.5 2 7 0 4.5-2 6 0"/></svg>',
+  users: '<svg viewBox="0 0 24 24" fill="currentColor"><circle cx="9" cy="8" r="3.5"/><circle cx="17" cy="9" r="2.6"/><path d="M2 20c0-4 3-6.5 7-6.5s7 2.5 7 6.5H2Zm15.5 0c0-2-.6-3.8-1.8-5.1 3.6-.5 6.3 1.5 6.3 5.1h-4.5Z"/></svg>',
+  info: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5" stroke-linecap="round"/></svg>',
+  chev: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>',
+  chevL: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>',
+  hermine: '<svg viewBox="0 0 16 22" fill="currentColor"><path d="M8 0l2 4-2 2-2-2 2-4Zm-5 6 2 1-1 2-2-1 1-2Zm10 0 1 2-2 1-1-2 2-1ZM8 7c1.5 3 3 6 3 9l-3 6-3-6c0-3 1.5-6 3-9Z"/></svg>',
+};
+const NOW = 2026;
+const T = [
+  { y: 1859, k: 'Naufrage', i: 'warn', t: 'Naufrage de la corvette Sané sur la chaussée de Sein.', c: 'Tout commence dans la nuit du 23 au 24 septembre 1859, avec le naufrage de la corvette Sané sur la chaussée de Sein.' },
+  { y: 1867, k: 'Chantier', i: 'bricks', t: 'Début des travaux : 8 heures de travail effectif la première année.', c: 'Le chantier commence en 1867 avec une équipe de Sénans, débarqués deux par deux sur le rocher, en espadrilles antidérapantes et ceinture de liège.' },
+  { y: 1869, k: 'Chantier', i: 'bricks', t: 'Pose des premières pierres, en mai.' },
+  { y: 1881, k: 'Le feu', i: 'phare', t: 'Mise en service du feu, le 30 août.', c: 'Le feu est testé le 18 février 1881 et mis en service le 30 août.' },
+  { y: 1923, k: 'Tempête', i: 'storm', t: 'Incendie dans la cuisine, après 26 jours de tempête.', c: 'En 1922, les trois gardiens sont restés 89 jours sans être ravitaillés, et en décembre 1923, après vingt-six jours de tempête, ils avaient dû entamer le biscuit de réserve.' },
+  { y: 1990, k: 'Gardiens', i: 'users', t: 'Automatisation et départ des derniers gardiens, le 10 avril.', c: 'La dernière relève a eu lieu le 10 avril 1990 : les deux derniers gardiens, Daniel Tréanton et Michel Le Ru, ont été hélitreuillés.' },
+];
+const ERAS = [{ a: 1867, b: 1881, l: 'Chantier', cls: 'e2' }, { a: 1881, b: 1990, l: 'Phare gardé', cls: 'e3 end' }];
+const ago = (y) => `il y a ${NOW - y} ans`;
+const kind = (e) => `<span class="kind">${ICONS[e.i]} ${e.k}</span>`;
+const head = (label) => `<p class="vhead">${label}</p><div class="sec-k">02 · Les dates</div><h2 class="sec-t">${ICONS.hermine} Repères</h2>`;
+const more = (e) => (e.c ? `<button class="more" data-more>${ICONS.info} En savoir plus</button><div class="ctx">${e.c}</div>` : '');
+const Y0 = T[0].y, Y1 = T[T.length - 1].y, pct = (y) => ((y - Y0) / (Y1 - Y0)) * 100;
+
+// ---------- A · Le fil : tout est visible, les écarts suivent le temps, la frise se colore au défilement
+function A(el) {
+  el.innerHTML = head('A · Le fil') + `<ol class="a-list">${T.map((e, i) => {
+    const gap = i < T.length - 1 ? T[i + 1].y - e.y : 0;
+    const space = Math.round(Math.min(64, 10 + gap * 0.6));
+    return `<li class="a-item" data-i="${i}">
+      <div class="a-yearcol"><span class="yr">${e.y}</span></div>
+      <div class="a-rail"><span class="bd-dot dot-in">${ICONS[e.i]}</span></div>
+      <div class="a-body"><div class="a-top"><span class="yr">${e.y}</span>${kind(e)}<span class="ago">${ago(e.y)}</span></div>
+        <p>${e.t}</p>${more(e)}
+        ${gap ? `<div class="a-gap" style="padding:${space / 2}px 0 ${space / 2}px">${gap} an${gap > 1 ? 's' : ''} plus tard</div>` : ''}</div>
+    </li>`; }).join('')}</ol>`;
+  const items = [...el.querySelectorAll('.a-item')];
+  const paint = () => { const mid = innerHeight * 0.55; items.forEach((it) => it.classList.toggle('is-past', it.getBoundingClientRect().top < mid)); };
+  addEventListener('scroll', paint, { passive: true }); paint();
+}
+
+// ---------- B · La pellicule : cartes à faire glisser, échelle du temps réelle au-dessus (fenêtre jaune)
+function B(el) {
+  el.innerHTML = head('B · La pellicule') + `<div class="b-wrap">
+    <div class="b-nav"><button data-d="-1" aria-label="Précédent">${ICONS.chevL}</button><button data-d="1" aria-label="Suivant">${ICONS.chev}</button></div>
+    <div class="b-scale"><span class="b-scale-lbl l">${Y0}</span><span class="b-scale-lbl r">${Y1}</span><span class="b-scale-line"></span>
+      ${T.map((e) => `<span class="b-scale-tick" style="left:${pct(e.y)}%"></span>`).join('')}<span class="b-scale-win"></span></div>
+    <div class="b-track">${T.map((e, i) => `<article class="b-card">${kind(e)}<span class="b-n">${i + 1}/${T.length}</span><span class="yr">${e.y}</span><p>${e.t}</p>${more(e)}</article>`).join('')}</div></div>`;
+  const track = el.querySelector('.b-track'), win = el.querySelector('.b-scale-win'), cards = [...track.children];
+  const upd = () => {
+    const vis = cards.filter((c) => { const r = c.getBoundingClientRect(), t = track.getBoundingClientRect(); return r.left >= t.left - 8 && r.right <= t.right + 8; });
+    const idx = (vis.length ? vis : [cards[0]]).map((c) => cards.indexOf(c));
+    const a = pct(T[Math.min(...idx)].y), b = pct(T[Math.max(...idx)].y);
+    win.style.left = `calc(${a}% - 9px)`; win.style.width = `calc(${b - a}% + 18px)`;
+    el.querySelector('[data-d="-1"]').disabled = track.scrollLeft < 4;
+    el.querySelector('[data-d="1"]').disabled = track.scrollLeft > track.scrollWidth - track.clientWidth - 4;
+  };
+  track.addEventListener('scroll', () => requestAnimationFrame(upd), { passive: true }); upd();
+  el.querySelectorAll('.b-nav button').forEach((b) => b.onclick = () => track.scrollBy({ left: +b.dataset.d * (cards[0].offsetWidth + 14), behavior: 'smooth' }));
+}
+
+// ---------- C · Le curseur : échelle réelle avec les époques ; on fait glisser le curseur jaune (ou on touche un point)
+function C(el) {
+  el.innerHTML = head('C · Le curseur') + `<div class="c-box"><div class="c-axis">
+    ${ERAS.map((r) => `<span class="c-era ${r.cls}" style="left:${pct(r.a)}%;width:calc(${pct(r.b) - pct(r.a)}% - 3px)"><b>${r.l}</b></span>`).join('')}
+    <span class="c-line"></span><span class="c-fill"></span>
+    ${T.map((e, i) => `<span class="c-pt" data-i="${i}" style="left:${pct(e.y)}%"></span>${[0, 3, 5].includes(i) ? `<span class="c-lbl" style="left:${pct(e.y)}%">${e.y}</span>` : ''}`).join('')}
+    <span class="c-knob"></span></div><div class="c-detail"></div>
+    <p class="c-hint">Fais glisser le curseur jaune pour remonter le temps</p></div>`;
+  const ax = el.querySelector('.c-axis'), knob = el.querySelector('.c-knob'), fill = el.querySelector('.c-fill'), det = el.querySelector('.c-detail');
+  let cur = -1;
+  const show = (i) => {
+    if (i === cur) return; cur = i; const e = T[i];
+    knob.style.left = `${pct(e.y)}%`; knob.innerHTML = ICONS[e.i]; fill.style.width = `${pct(e.y)}%`;
+    el.querySelectorAll('.c-pt').forEach((p) => p.classList.toggle('is-past', +p.dataset.i <= i));
+    det.innerHTML = `<span class="yr c-swap">${e.y}</span><div class="c-swap"><div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">${kind(e)}<span class="ago">${ago(e.y)}</span></div><p>${e.t}</p>${more(e)}</div>`;
+  };
+  const near = (x) => { const r = ax.getBoundingClientRect(); const y = Y0 + ((x - r.left) / r.width) * (Y1 - Y0); let b = 0; T.forEach((e, i) => { if (Math.abs(e.y - y) < Math.abs(T[b].y - y)) b = i; }); return b; };
+  const drag = (e) => { const x = e.touches ? e.touches[0].clientX : e.clientX; const r = ax.getBoundingClientRect(); knob.style.left = `${Math.max(0, Math.min(100, ((x - r.left) / r.width) * 100))}%`; const i = near(x); if (i !== cur) { const k = knob.style.left; show(i); knob.style.left = k; } };
+  ax.addEventListener('pointerdown', (e) => { ax.classList.add('is-drag'); ax.setPointerCapture(e.pointerId); drag(e); });
+  ax.addEventListener('pointermove', (e) => { if (ax.classList.contains('is-drag')) drag(e); });
+  ax.addEventListener('pointerup', () => { ax.classList.remove('is-drag'); knob.style.left = `${pct(T[cur].y)}%`; });
+  show(0);
+}
+
+// ---------- D · Les chapitres : un repère à la fois, façon « story » (toucher à droite = suivant, à gauche = précédent)
+function D(el) {
+  el.innerHTML = head('D · Les chapitres') + `<div class="d-box"><ol class="d-list">${T.map((e, i) => `<li><button data-i="${i}"><span class="yr">${e.y}</span>${e.k}</button></li>`).join('')}</ol>
+    <div class="d-main"><div class="d-bars">${T.map(() => '<i></i>').join('')}</div><div class="d-body"></div>
+    <div class="d-foot"><button data-d="-1" aria-label="Précédent">${ICONS.chevL}</button><span class="d-count"></span><button data-d="1" aria-label="Suivant">${ICONS.chev}</button></div>
+    <span class="d-tap l" data-d="-1"></span><span class="d-tap r" data-d="1"></span></div></div>`;
+  let cur = 0;
+  const show = (i) => {
+    cur = Math.max(0, Math.min(T.length - 1, i)); const e = T[cur];
+    el.querySelectorAll('.d-bars i').forEach((b, k) => { b.className = k < cur ? 'is-past' : k === cur ? 'is-on' : ''; });
+    el.querySelectorAll('.d-list button').forEach((b) => b.classList.toggle('is-on', +b.dataset.i === cur));
+    el.querySelector('.d-body').innerHTML = `<div class="d-swap"><div class="d-meta">${kind(e)}<span class="ago">${ago(e.y)}</span></div><span class="yr">${e.y}</span><p>${e.t}</p></div>`;
+    el.querySelector('.d-count').textContent = `${cur + 1} / ${T.length}`;
+    el.querySelector('.d-foot [data-d="-1"]').disabled = cur === 0; el.querySelector('.d-foot [data-d="1"]').disabled = cur === T.length - 1;
+  };
+  el.querySelectorAll('[data-d]').forEach((b) => b.onclick = () => show(cur + +b.dataset.d));
+  el.querySelectorAll('.d-list button').forEach((b) => b.onclick = () => show(+b.dataset.i));
+  let x0 = null; const m = el.querySelector('.d-main');
+  m.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; }, { passive: true });
+  m.addEventListener('touchend', (e) => { if (x0 == null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) show(cur + (dx < 0 ? 1 : -1)); x0 = null; });
+  show(0);
+}
+
+// ---------- E · Le carnet : lignes compactes faciles à parcourir, 2 colonnes sur ordinateur, détails à déplier
+function E(el) {
+  el.innerHTML = head('E · Le carnet') + `<div class="e-span"><b>${Y0}</b><i></i>${Y1 - Y0} ans d'histoire<i></i><b>${Y1}</b></div>
+    <ol class="e-grid">${T.map((e) => `<li class="e-row"><span class="e-y">${e.y}</span><div class="e-k">${kind(e)}<span class="ago">${ago(e.y)}</span></div><p>${e.t}</p>${more(e)}</li>`).join('')}</ol>`;
+}
+
+const V = { a: A, b: B, c: C, d: D, e: E };
+const want = (new URLSearchParams(location.search).get('v') || 'abcde').split('');
+const root = document.getElementById('root');
+want.forEach((k, n) => { const s = document.createElement('section'); s.className = 'variant'; if (n) s.style.marginTop = '56px'; root.appendChild(s); V[k](s); });
+document.addEventListener('click', (e) => { const b = e.target.closest('[data-more]'); if (!b) return; const box = b.parentElement; box.classList.toggle('open'); b.lastChild.textContent = box.classList.contains('open') ? ' Masquer' : ' En savoir plus'; });
+</script>
+</body>
+</html>
