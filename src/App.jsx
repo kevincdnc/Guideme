@@ -1160,7 +1160,7 @@ export default function App() {
   // glisser vers le haut = liste, vers le bas = carte. Dans la liste, glisser vers le bas en haut de liste = carte.
   const [sheet, setSheet] = useState('map');
   const [deskView, setDeskView] = useState(LIST_UX ? 'list' : 'map'); // ordinateur : carte ou liste
-  const listUx = deskView === 'list' ? LIST_UX : null;
+  const listUx = deskView === 'list' ? (LIST_UX || 'c1') : null; // mode liste retenu : C1 (filtres à gauche)
   const dragY = useRef(null);
   const dragged = useRef(false);
   const sheetDrag = {
@@ -1247,26 +1247,32 @@ export default function App() {
               <div className="lux-progress"><b>{visited.length}</b> / {totalSpots} spots visités · <b>{wanted.length}</b> en to-do</div>
             </nav>
           ) : listUx?.startsWith('c') ? (
-            // Maquette C : la colonne devient un panneau de filtres dépliés (cases à cocher + compteurs)
-            <div className={`lux-filters lux-filters--${listUx}`}>
-              <div className="lux-fhead"><p className="lux-kicker">Filtrer</p>{(zone || types.length || prots.length) ? <button className="lux-clear" onClick={() => { changeZone(null); changeTypes([]); changeProts([]); }}>Tout effacer</button> : null}</div>
+            // Mode liste : la colonne devient un panneau de filtres tous dépliés, en tags (même style que la barre
+            // de la carte, un peu plus petits) ; les filtres sont communs à la carte et à la liste
+            <div className="lux-filters">
+              <div className="lux-fhead"><p className="lux-kicker">Filtrer</p>{(zone || types.length || prots.length || legend) ? <button className="lux-clear" onClick={() => { changeZone(null); changeTypes([]); changeProts([]); setLegend(false); }}>Tout effacer</button> : null}</div>
               <h3>Territoires</h3>
               {GRANDS_PAYS.map((g) => (
-                <div key={g.id}>
-                  <button className={`lux-check ${zone === g.id ? 'is-on' : ''}`} onClick={() => changeZone(zone === g.id ? null : g)}><i />{<span className="glist-flag glist-flag--s"><TerritoryFlag region={g} /></span>}{g.label}<em>{PLACES.filter((p) => g.pays.some((r) => r.ids.includes(p.id))).length}</em></button>
+                <div key={g.id} className="lux-chips">
+                  <button className={`tag tag--sm tag--zone ${zone === g.id ? 'is-active' : ''}`} onClick={() => changeZone(zone === g.id ? null : g)}><span className="tag-zone-flag"><TerritoryFlag region={g} /></span>{g.label}<em>{PLACES.filter((p) => g.pays.some((r) => r.ids.includes(p.id))).length}</em></button>
                   {g.pays.filter((r) => r.ids.some((id) => PLACES.find((p) => p.id === id))).map((r) => (
-                    <button key={r.id} className={`lux-check lux-check--sub ${zone === r.id ? 'is-on' : ''}`} onClick={() => changeZone(zone === r.id ? null : r)}><i />{r.label}<em>{r.ids.filter((id) => PLACES.find((p) => p.id === id)).length}</em></button>
+                    <button key={r.id} className={`tag tag--sm ${r.flag ? 'tag--zone' : ''} ${zone === r.id ? 'is-active' : ''}`} onClick={() => changeZone(zone === r.id ? null : r)}>{r.flag && <span className="tag-zone-flag"><TerritoryFlag region={r} /></span>}{r.label}<em>{r.ids.filter((id) => PLACES.find((p) => p.id === id)).length}</em></button>
                   ))}
                 </div>
               ))}
               <h3>Types de spots</h3>
-              {TAGS.filter((t) => t.id !== 'legende' && PLACES.some((p) => p.tags?.includes(t.id))).map((t) => (
-                <button key={t.id} className={`lux-check ${types.includes(t.id) ? 'is-on' : ''}`} onClick={() => changeTypes(types.includes(t.id) ? types.filter((x) => x !== t.id) : [...types, t.id])}><i /><TypeIcon name={t.type} size={15} />{t.label}<em>{PLACES.filter((p) => p.tags?.includes(t.id)).length}</em></button>
-              ))}
+              <div className="lux-chips">
+                <button className={`tag tag--sm ${legend ? 'is-active' : ''}`} onClick={() => setLegend(!legend)}><TypeIcon name="legende" size={14} />Légendaires</button>
+                {TAGS.filter((t) => t.id !== 'legende' && PLACES.some((p) => p.tags?.includes(t.id))).map((t) => (
+                  <button key={t.id} className={`tag tag--sm ${types.includes(t.id) ? 'is-active' : ''}`} onClick={() => changeTypes(types.includes(t.id) ? types.filter((x) => x !== t.id) : [...types, t.id])}><TypeIcon name={t.type} size={14} />{t.label}<em>{PLACES.filter((p) => p.tags?.includes(t.id)).length}</em></button>
+                ))}
+              </div>
               <h3>Distinctions</h3>
-              {PROT_GROUPS.filter((g) => PLACES.some((p) => protKeysOf(p).includes(g.key))).map((g) => (
-                <button key={g.key} className={`lux-check ${prots.includes(g.key) ? 'is-on' : ''}`} onClick={() => changeProts(prots.includes(g.key) ? prots.filter((k) => k !== g.key) : [...prots, g.key])}><i /><span className="lux-logo"><Logo type={g.key} /></span>{g.label}<em>{PLACES.filter((p) => protKeysOf(p).includes(g.key)).length}</em></button>
-              ))}
+              <div className="lux-chips">
+                {PROT_GROUPS.filter((g) => PLACES.some((p) => protKeysOf(p).includes(g.key))).map((g) => (
+                  <button key={g.key} className={`tag tag--sm ${prots.includes(g.key) ? 'is-active' : ''}`} onClick={() => changeProts(prots.includes(g.key) ? prots.filter((k) => k !== g.key) : [...prots, g.key])}><span className="lux-logo"><Logo type={g.key} dark={prots.includes(g.key)} /></span>{g.label}<em>{PLACES.filter((p) => protKeysOf(p).includes(g.key)).length}</em></button>
+                ))}
+              </div>
             </div>
           ) : (<>
           <div className="sidebar-intro">
@@ -1319,24 +1325,31 @@ export default function App() {
             <div className={`list-view ${listUx ? `lux-${listUx}` : ''}`} style={{ left: listUx === 'b' ? 0 : SIDEBAR_W }}>
               <div className="list-view-in">
                 {listUx === 'b' && <header className="lux-b-top"><Brand /><ProgressFlag visited={visited} onPick={select} onAccount={() => setAccount(true)} onTerritory={showTerritory} onOpenChange={() => {}} onFocusType={() => {}} onHoverPays={() => {}} /><ProfileMenu onOpen={open} onAccount={() => setAccount(true)} /></header>}
-                {(listUx === 'a' || listUx === 'b') && (
+                {(listUx === 'a' || listUx === 'b' || listUx === 'c1') && (
                   <div className="lux-bar">
                     {listUx === 'b' && <h1 className="lux-title">Connais-tu vraiment le Finistère ?</h1>}
                     <TagBar value={tag} onChange={changeTag} places={PLACES} visitedCount={allVisited.length} wantedCount={wanted.length} query={query} onQuery={setQuery} statusInMenu wrap zone={zone} onZone={changeZone} legend={legend} onLegend={setLegend} prots={prots} onProts={changeProts} types={types} onTypes={changeTypes} />
                   </div>
                 )}
-                <p className="list-view-head"><b>{visible.length}</b> {listLabel({ tag, types, prots, zone, n: visible.length, query })}</p>
+                {listUx === 'c1' ? (() => { const zr = zone ? [...GRANDS_PAYS, ...REGIONS].find((r) => r.id === zone) : null; const all = !tag && !types.length && !prots.length && !zone && !query?.trim() && !legend; return (
+                  <p className="list-view-head lux-head"><span className="lux-head-flag">{zr ? <TerritoryFlag region={zr} /> : <img src={`${import.meta.env.BASE_URL}territoires/finistere.svg`} alt="" />}</span><b>{visible.length}</b> {all ? 'pépites made in Penn-ar-Bed' : listLabel({ tag, types, prots, zone, n: visible.length, query })}</p>
+                ); })() : <p className="list-view-head"><b>{visible.length}</b> {listLabel({ tag, types, prots, zone, n: visible.length, query })}</p>}
                 {visible.length === 0 && <p className="sidebar-empty">Aucun spot ne correspond.</p>}
                 {listUx === 'c3' && (zone || types.length || prots.length) ? (
                   <div className="lux-active">{zone && <span>{[...GRANDS_PAYS, ...REGIONS].find((r) => r.id === zone)?.label} <button onClick={() => changeZone(null)}>×</button></span>}
                     {types.map((t) => <span key={t}>{TAGS.find((x) => x.id === t)?.label} <button onClick={() => changeTypes(types.filter((x) => x !== t))}>×</button></span>)}
                     {prots.map((k) => <span key={k}>{PROT_GROUPS.find((g) => g.key === k)?.label} <button onClick={() => changeProts(prots.filter((x) => x !== k))}>×</button></span>)}</div>
                 ) : null}
-                <GroupedList places={visible} render={(p, i) => listUx === 'c2' ? (
+                {listUx === 'c1' ? (
+                  // du plus légendaire au moins exceptionnel (même ordre que la colonne de la carte)
+                  <div className="glist-items">{visible.map((p, i) => (
+                    <PlaceCard key={p.id} place={p} eager={i < 6} selected={false} onOpen={open} onSelect={open} visited={visited.includes(p.id)} onToggleVisited={toggleVisited} wanted={wanted.includes(p.id)} onToggleWanted={toggleWanted} />
+                  ))}</div>
+                ) : <GroupedList places={visible} render={(p, i) => listUx === 'c2' ? (
                   <PlaceTile key={p.id} place={p} eager={i < 6} onOpen={open} visited={visited.includes(p.id)} onToggleVisited={toggleVisited} wanted={wanted.includes(p.id)} onToggleWanted={toggleWanted} />
                 ) : (
                   <PlaceCard key={p.id} place={p} eager={i < 6} selected={false} onOpen={open} onSelect={open} visited={visited.includes(p.id)} onToggleVisited={toggleVisited} wanted={wanted.includes(p.id)} onToggleWanted={toggleWanted} />
-                )} />
+                )} />}
               </div>
             </div>
           )}
@@ -1347,7 +1360,7 @@ export default function App() {
         // Mobile : cartes en carrousel sur la carte ; la poignée (ou un glissé vers le haut) ouvre la liste en feuille
         <div className={`rail-wrap ${sheet === 'list' ? 'is-list' : ''}`} ref={railWrapRef}>
           <button className="sheet-handle" aria-label={sheet === 'list' ? 'Revenir à la carte' : `Afficher la liste (${visible.length})`} aria-expanded={sheet === 'list'} {...sheetDrag}><i /></button>
-          {sheet === 'list' && <p className="sheet-head"><b>{visible.length}</b> {listLabel({ tag, types, prots, zone, n: visible.length, query })}</p>}
+          {sheet === 'list' && <p className="sheet-head lux-head"><span className="lux-head-flag">{zone ? <TerritoryFlag region={[...GRANDS_PAYS, ...REGIONS].find((r) => r.id === zone)} /> : <img src={`${import.meta.env.BASE_URL}territoires/finistere.svg`} alt="" />}</span><b>{visible.length}</b> {!tag && !types.length && !prots.length && !zone && !query?.trim() && !legend ? 'pépites made in Penn-ar-Bed' : listLabel({ tag, types, prots, zone, n: visible.length, query })}</p>}
           <TagBar value={tag} onChange={changeTag} places={PLACES} visitedCount={allVisited.length} wantedCount={wanted.length} query={query} onQuery={setQuery} zone={zone} onZone={changeZone} legend={legend} onLegend={setLegend} prots={prots} onProts={changeProts} types={types} onTypes={changeTypes} />
           {sheet === 'map' ? (
             <div className="rail" ref={railRef} onScroll={handleRailScroll}>
@@ -1359,9 +1372,10 @@ export default function App() {
             <div className="sheet-list" {...sheetListDrag}>
               {visible.length === 0 && <p className="sidebar-empty">Aucun spot ne correspond.</p>}
               {/* dans la liste, toucher un lieu ouvre directement sa fiche */}
-              <GroupedList places={visible} render={(p, i) => (
+              {/* du plus légendaire au moins exceptionnel, comme sur ordinateur */}
+              {visible.map((p, i) => (
                 <PlaceCard key={p.id} place={p} eager={i < 4} selected={false} onOpen={open} onSelect={open} visited={visited.includes(p.id)} onToggleVisited={toggleVisited} wanted={wanted.includes(p.id)} onToggleWanted={toggleWanted} />
-              )} />
+              ))}
             </div>
           )}
           {/* bascule Carte / Liste, toujours visible : au-dessus des cartes sur la carte, en bas de la liste */}

@@ -4388,3 +4388,20 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .lux-filters--c2 { flex-direction: row !important; flex-wrap: wrap; gap: 6px !important; align-content: flex-start; }
 .lux-filters--c2 > .lux-fhead, .lux-filters--c2 > h3 { flex: 0 0 100%; }
 .lux-filters--c2 > div:not(.lux-fhead) { flex: 0 0 100%; }
+
+/* Mode liste retenu (C1) : une colonne au centre, filtres en tags à gauche */
+.list-view.lux-c1 .glist-items { display: flex !important; flex-direction: column; gap: 8px; }
+.list-view.lux-c1 .list-view-in { max-width: 760px; padding-top: 72px; }
+.list-view.lux-c1 .lux-bar { margin: 0 -32px 6px; padding: 10px 32px; }
+.lux-head { display: flex; align-items: center; gap: 8px; margin: 6px 0 14px !important; }
+.lux-head-flag { display: inline-flex; width: 30px; line-height: 0; } .lux-head-flag img, .lux-head-flag svg { width: 100%; height: auto; border-radius: 3px; }
+.lux-filters { padding: 2px 20px 40px !important; gap: 0 !important; }
+.lux-filters .lux-kicker { margin: 0 0 4px; }
+.lux-filters h3 { margin: 14px 0 8px !important; padding: 0 !important; border: 0 !important; font: 700 13px var(--font); color: var(--ink); }
+.lux-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 6px; }
+.tag.tag--sm { height: 28px; padding: 0 10px; gap: 5px; font-size: 13px; }
+.tag.tag--sm em { font-style: normal; font-size: 11.5px; font-weight: 600; color: var(--ink-3); margin-left: 2px; }
+.tag.tag--sm.is-active em { color: rgba(255,255,255,.7); }
+.tag.tag--sm .tag-zone-flag { width: 20px; }
+.tag.tag--sm .lux-logo { width: 15px; height: 15px; }
+.tag.tag--sm.is-active em { background: rgba(255,255,255,.2) !important; color: #fff !important; }
