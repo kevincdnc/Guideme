@@ -769,6 +769,7 @@ function TagBar({ value, onChange, places, wrap, query, onQuery, visitedCount = 
       {!wrap && <button ref={moreRef} className={`tag-more ${open || query ? 'is-open' : ''}`} onClick={() => setOpen((o) => !o)} aria-label="Toutes les catégories" aria-expanded={open}>
         <Icon name="plus" size={16} stroke={2.4} />
       </button>}
+      {open && <div className="tag-menu-scrim" onClick={() => setOpen(false)} aria-hidden="true" />}
       {open && (
         <div className="tag-menu" role="menu" style={menuPos ? { ...menuPos, ...(menuH ? { maxHeight: `min(${menuPos.maxHeight}, ${menuH}px)` } : {}) } : menuH ? { '--menu-h': `${menuH}px` } : undefined} ref={menuRef} onScroll={onMenuScroll}>
           <button role="menuitemcheckbox" aria-checked={legend} className={`tag-menu-legend ${legend ? 'is-on' : ''}`} onClick={() => onLegend?.(!legend)}>
@@ -833,6 +834,7 @@ function TagBar({ value, onChange, places, wrap, query, onQuery, visitedCount = 
             </div>
           )}
           {q && (() => { const n = places.filter((p) => searchText(p).includes(q)).length; return <p className="tag-menu-note">{n ? `${n} spot${n > 1 ? 's' : ''} trouvé${n > 1 ? 's' : ''}, affiché${n > 1 ? 's' : ''} dans la liste.` : 'Aucun spot trouvé.'}</p>; })()}
+          <button className="tag-menu-done" onClick={() => setOpen(false)}>Voir les spots</button>
         </div>
       )}
     </div>
