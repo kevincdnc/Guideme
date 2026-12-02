@@ -278,9 +278,10 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
           {/* Mobile : panneau bas (1/3 de l'écran) en 3 volets glissables, avec bouton fermer */}
           {mobile && (
             <div className="pm-top">
-              <div className="pm-dots" role="tablist" aria-label="Volets de la progression">
+              <span className="pm-title">{['Ta conquête', 'Territoires', 'Types de spots'][slide]}</span>
+              <div className="pm-pager" role="tablist" aria-label="Volets de la progression (glisse pour changer)">
                 {['Ta conquête', 'Territoires', 'Types de spots'].map((l, i) => (
-                  <button key={l} role="tab" aria-selected={slide === i} className={slide === i ? 'is-on' : ''} onClick={() => goSlide(i)}>{l}</button>
+                  <button key={l} role="tab" aria-selected={slide === i} aria-label={l} className={slide === i ? 'is-on' : ''} onClick={() => goSlide(i)}><i /></button>
                 ))}
               </div>
               <button className="pm-close" onClick={() => setOpen(false)} aria-label="Fermer"><Icon name="close" size={16} stroke={2.4} /></button>
@@ -1172,6 +1173,15 @@ export default function App() {
     },
     onClick: () => { if (!dragged.current) setSheet((v) => (v === 'list' ? 'map' : 'list')); dragged.current = false; },
   };
+  // Panneau du bas : un glissé vers le haut n'importe où sur le panneau (pas seulement la poignée) ouvre la liste ;
+  // un glissé horizontal reste réservé au carrousel des spots
+  const swipe = useRef(null);
+  const panelSwipe = {
+    onTouchStart: (e) => { if (e.target.closest('.tag-menu')) return; const t = e.touches[0]; swipe.current = { x: t.clientX, y: t.clientY }; },
+    onTouchMove: (e) => { const s0 = swipe.current; if (!s0) return; const t = e.touches[0]; const dx = t.clientX - s0.x; const dy = t.clientY - s0.y;
+      if (dy < -28 && Math.abs(dy) > Math.abs(dx) * 1.2) { swipe.current = null; setSheet('list'); } else if (Math.abs(dx) > 20) swipe.current = null; },
+    onTouchEnd: () => { swipe.current = null; },
+  };
   const listY = useRef(null);
   const sheetListDrag = {
     onTouchStart: (e) => { listY.current = e.currentTarget.scrollTop <= 0 ? e.touches[0].clientY : null; },
@@ -1358,7 +1368,7 @@ export default function App() {
 
       {!desktop && !place && (
         // Mobile : cartes en carrousel sur la carte ; la poignée (ou un glissé vers le haut) ouvre la liste en feuille
-        <div className={`rail-wrap ${sheet === 'list' ? 'is-list' : ''}`} ref={railWrapRef}>
+        <div className={`rail-wrap ${sheet === 'list' ? 'is-list' : ''}`} ref={railWrapRef} {...(sheet === 'map' ? panelSwipe : {})}>
           <button className="sheet-handle" aria-label={sheet === 'list' ? 'Revenir à la carte' : `Afficher la liste (${visible.length})`} aria-expanded={sheet === 'list'} {...sheetDrag}><i /></button>
           {sheet === 'list' && <p className="sidebar-sub sheet-sub"><b>{visible.length}</b> {listLabel({ tag, types, prots, zone, n: visible.length, query })}{!tag && !types.length && !prots.length && !zone && !query?.trim() && !legend && <> <span className="sidebar-made">made in Penn-ar-Bed</span></>}</p>}
           <TagBar value={tag} onChange={changeTag} places={PLACES} visitedCount={allVisited.length} wantedCount={wanted.length} query={query} onQuery={setQuery} zone={zone} onZone={changeZone} legend={legend} onLegend={setLegend} prots={prots} onProts={changeProts} types={types} onTypes={changeTypes} />

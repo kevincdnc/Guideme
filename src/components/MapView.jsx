@@ -776,7 +776,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     m.__pinTheme = (theme) => {
       if (!m.getLayer('gm-pins')) return;
       const h = m.__home?.zoom ?? 7.4;
-      const base = theme === 'bd' ? (window.innerWidth < 900 ? 0.56 : 0.8) : 0.875; // = tailles des repères « page »
+      const base = theme === 'bd' ? (window.innerWidth < 900 ? 0.644 : 0.8) : (window.innerWidth < 900 ? 1.006 : 0.875); // mobile : +15 % // = tailles des repères « page »
       const [lo, hi] = theme === 'bd' ? [0.7, 0.95] : [0.6, 0.92];
       m.setLayoutProperty('gm-pins', 'icon-image', ['concat', theme === 'bd' ? 'bd' : 'app', '-', ['get', 'type'], '-', ['get', 'st']]);
       m.setLayoutProperty('gm-pins', 'icon-size', ['interpolate', ['linear'], ['zoom'], h, lo * base, h + 0.64, hi * base]);
@@ -872,7 +872,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     const t = setTimeout(() => {
       el.dispatchEvent(new Event('mouseenter')); // charge la photo et choisit dessus / dessous
       el.classList.add('is-pop');
-    }, 650);
+    }, window.innerWidth < 900 ? 30 : 650); // mobile : la pop-over s'ouvre dès le toucher
     return () => clearTimeout(t);
   }, [selectedId]);
 
