@@ -1,5 +1,5 @@
 import { seoTitle, seoDescription } from './data/seo.js';
-import { lazy, Suspense, useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
+import { lazy, memo, Suspense, useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
 // Carte chargée à part (maplibre pèse ~800 Ko) : elle ne bloque pas l'affichage des fiches
 const MapView = lazy(() => import('./components/MapView.jsx'));
 // Fiche : chargée à part (avec le contenu complet des lieux), seulement quand on en ouvre une
@@ -124,7 +124,7 @@ function BreizhStamp({ animate }) {
 }
 
 // Carte de lieu : vignette, nom, commune et durée ; case « déjà visité » en haut à droite
-function PlaceCard({ place, selected, onOpen, onSelect, visited, onToggleVisited, wanted, onToggleWanted, eager = false }) {
+const PlaceCard = memo(function PlaceCard({ place, selected, onOpen, onSelect, visited, onToggleVisited, wanted, onToggleWanted, eager = false }) {
   const soon = !place.available;
   // Animation du tampon seulement au moment où l'on coche (pas au chargement)
   const [justDone, setJustDone] = useState(false);
@@ -176,7 +176,7 @@ function PlaceCard({ place, selected, onOpen, onSelect, visited, onToggleVisited
       )}
     </div>
   );
-}
+});
 
 // Contour du bloc de progression : la jauge fait le tour du bloc (comme l'ancien anneau, en rectangle)
 function ProgressOutline({ pct }) {
@@ -974,7 +974,8 @@ export default function App() {
   useEffect(() => {
     const el = railWrapRef.current;
     if (!el || !window.ResizeObserver) return;
-    const ro = new ResizeObserver(() => appRef.current?.style.setProperty('--rail-measured', `${el.offsetHeight}px`));
+    // cran réduit : seule la partie visible du panneau compte
+    const ro = new ResizeObserver(() => appRef.current?.style.setProperty('--rail-measured', `${el.offsetHeight - (el.classList.contains('is-mini') ? (railRef.current?.offsetHeight || 0) + 12 : 0)}px`));
     ro.observe(el);
     return () => ro.disconnect();
   });
@@ -1107,9 +1108,10 @@ export default function App() {
     // mobile : la zone est cadrée au-dessus du panneau de progression (1/3 bas de l'écran)
     mapRef.current?.showTerritory(r.id, r.color, desktop ? null : { top: 84, bottom: Math.round(window.innerHeight * 0.36) + 16, left: 24, right: 24 });
   };
+  const [sheet, setSheet] = useState('map');
   const padding = useMemo(
-    () => (desktop ? { top: 60, bottom: 60, left: SIDEBAR_W + 40, right: 60 } : { top: 90, bottom: place ? 40 : 200, left: 28, right: 28 }),
-    [desktop, place],
+    () => (desktop ? { top: 60, bottom: 60, left: SIDEBAR_W + 40, right: 60 } : { top: 90, bottom: place ? 40 : sheet === 'mini' ? 90 : 200, left: 28, right: 28 }),
+    [desktop, place, sheet],
   );
 
   // Retour arrière seulement si la fiche a été ouverte depuis l'app ;
@@ -1157,26 +1159,31 @@ export default function App() {
 
   // Carrousel mobile : la carte centrée devient la sélection
   const onRailScroll = useRef(null);
-  // Feuille mobile : 'map' (carrousel) ou 'list' (liste plein écran). Poignée : toucher = bascule,
-  // glisser vers le haut = liste, vers le bas = carte. Dans la liste, glisser vers le bas en haut de liste = carte.
-  const [sheet, setSheet] = useState('map');
+  // Feuille mobile, trois crans comme sur iOS : 'mini' (poignée + début des tags, la carte prend la place),
+  // 'map' (cran intermédiaire : carrousel + tags) et 'list' (liste plein écran).
   const [deskView, setDeskView] = useState(LIST_UX ? 'list' : 'map'); // ordinateur : carte ou liste
   const listUx = deskView === 'list' ? (LIST_UX || 'c1') : null; // mode liste retenu : C1 (filtres à gauche)
-  // Feuille façon iOS : elle suit le doigt, puis se cale (ou se referme) avec une courbe « ressort » ;
+  // Feuille façon iOS : elle suit le doigt, puis se cale sur un cran avec une courbe « ressort » ;
   // ouverture et fermeture animées. Les animations sont coupées si l'appareil demande moins de mouvement.
   const SPRING = 'cubic-bezier(.32,.72,0,1)';
   const reduced = typeof window !== 'undefined' && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
-  const setT = (y, ms = 0) => { const el = railWrapRef.current; if (!el) return; el.style.transition = ms ? `transform ${ms}ms ${SPRING}` : 'none'; el.style.transform = y ? `translateY(${y}px)` : ''; };
+  const setT = (y, ms = 0) => { const el = railWrapRef.current; if (!el) return; el.style.transition = ms && !reduced ? `transform ${ms}ms ${SPRING}` : 'none'; el.style.transform = y ? `translateY(${y}px)` : ''; };
+  // Cran réduit : on descend le panneau de la hauteur du carrousel (il reste la poignée et la ligne de tags)
+  const miniY = () => { const r = railRef.current; return r ? r.offsetHeight + 12 : 0; };
+  const measure = (y) => { const el = railWrapRef.current; if (el) appRef.current?.style.setProperty('--rail-measured', `${el.offsetHeight - y}px`); };
+  const toMini = (ms = 340) => { const y = miniY(); setT(y, ms); measure(y); setSheet('mini'); };
+  const toMid = (ms = 340) => { setT(0, ms); measure(0); setSheet('map'); };
   const openSheet = () => { setT(0); setSheet('list'); };
   const closeSheet = () => {
     const el = railWrapRef.current;
     if (!el || reduced) { setT(0); setSheet('map'); return; }
     setT(el.offsetHeight, 340);
-    setTimeout(() => { setT(0); setSheet('map'); }, 330);
+    setTimeout(() => { setT(0); measure(0); setSheet('map'); }, 330);
   };
-  const toggleSheet = () => (sheet === 'list' ? closeSheet() : openSheet());
+  const toggleSheet = () => (sheet === 'list' ? closeSheet() : sheet === 'mini' ? toMid() : openSheet());
   const drag = useRef(null);
-  const startDrag = (y, x, mode) => { drag.current = { y0: y, x0: x, t0: Date.now(), dy: 0, mode, active: false }; };
+  const startDrag = (y, x, mode) => { drag.current = { y0: y, x0: x, t0: Date.now(), dy: 0, mode, base: mode === 'mini' ? miniY() : 0, active: false }; };
+  const rubber = (v) => -Math.min(90, -v * 0.45); // au-delà d'un cran : résistance élastique
   const moveDrag = (y, x, e) => {
     const d = drag.current; if (!d) return;
     const dy = y - d.y0, dx = x - d.x0;
@@ -1188,15 +1195,26 @@ export default function App() {
     }
     d.dy = dy;
     if (e?.cancelable) e.preventDefault();
-    // carte : on tire vers le haut avec un léger effet élastique ; liste : la feuille suit le doigt vers le bas
-    setT(d.mode === 'map' ? Math.max(-90, Math.min(0, dy * 0.45)) : Math.max(0, dy));
+    if (d.mode === 'list') { setT(Math.max(0, dy)); return; } // la liste suit le doigt vers le bas
+    // carte : le panneau suit le doigt entre le cran réduit et le cran intermédiaire, élastique au-delà
+    const t = d.base + dy;
+    const max = miniY();
+    setT(t < 0 ? rubber(t) : t > max ? max + Math.min(24, (t - max) * 0.3) : t);
   };
   const endDrag = () => {
     const d = drag.current; drag.current = null;
     if (!d || !d.active) return false;
     const v = d.dy / Math.max(1, Date.now() - d.t0); // px / ms
-    if (d.mode === 'map') { if (d.dy < -36 || v < -0.4) openSheet(); else setT(0, 320); }
-    else if (d.dy > 110 || v > 0.55) closeSheet(); else setT(0, 380);
+    if (d.mode === 'list') { if (d.dy > 110 || v > 0.55) closeSheet(); else setT(0, 380); return true; }
+    const max = miniY();
+    const t = d.base + d.dy;
+    if (d.mode === 'map') {
+      if (d.dy < -36 || v < -0.4) openSheet(); // vers le haut : liste plein écran
+      else if (d.dy > max / 2 || v > 0.4) toMini(); // vers le bas : panneau réduit
+      else toMid(320);
+    } else if (t < -36 || v < -1.2) openSheet(); // depuis le cran réduit, un grand geste vers le haut : liste
+    else if (d.dy < -max / 3 || v < -0.3) toMid();
+    else toMini(320);
     return true;
   };
   const dragged = useRef(false);
@@ -1206,9 +1224,9 @@ export default function App() {
     onTouchEnd: (e) => { e.stopPropagation(); dragged.current = endDrag(); },
     onClick: () => { if (!dragged.current) toggleSheet(); dragged.current = false; },
   };
-  // Panneau du bas : on peut le tirer vers le haut depuis n'importe où (le glissé horizontal reste au carrousel)
+  // Panneau du bas : on peut le tirer vers le haut ou le bas depuis n'importe où (le glissé horizontal reste au carrousel)
   const panelSwipe = {
-    onTouchStart: (e) => { if (e.target.closest('.tag-menu')) return; startDrag(e.touches[0].clientY, e.touches[0].clientX, 'map'); },
+    onTouchStart: (e) => { if (e.target.closest('.tag-menu')) return; startDrag(e.touches[0].clientY, e.touches[0].clientX, sheet); },
     onTouchMove: (e) => moveDrag(e.touches[0].clientY, e.touches[0].clientX, e),
     onTouchEnd: () => { endDrag(); },
   };
@@ -1218,19 +1236,25 @@ export default function App() {
     onTouchMove: (e) => moveDrag(e.touches[0].clientY, e.touches[0].clientX, e),
     onTouchEnd: () => { endDrag(); },
   };
+  // Carrousel : la carte qui arrive au centre est sélectionnée pendant le glissé, sans attendre la fin
+  // du défilement (la carte et la pop-over suivent tout de suite) ; filet de sécurité une fois arrêté.
+  const railFrame = useRef(0);
+  const pickCentered = (strict) => {
+    const rail = railRef.current;
+    if (!rail) return;
+    const mid = rail.scrollLeft + rail.clientWidth / 2;
+    let best = null; let dist = Infinity; let w = 1;
+    for (const el of rail.children) {
+      const d = Math.abs(el.offsetLeft + el.clientWidth / 2 - mid);
+      if (d < dist) { dist = d; best = el.dataset.id; w = el.clientWidth; }
+    }
+    if (strict && dist > w * 0.28) return; // pendant le glissé : seulement une fois la carte presque centrée
+    if (best && best !== selectedRef.current) { fromRail.current = true; select(best); }
+  };
   const handleRailScroll = () => {
+    if (!railFrame.current) railFrame.current = requestAnimationFrame(() => { railFrame.current = 0; pickCentered(true); });
     clearTimeout(onRailScroll.current);
-    onRailScroll.current = setTimeout(() => {
-      const rail = railRef.current;
-      if (!rail) return;
-      const mid = rail.scrollLeft + rail.clientWidth / 2;
-      let best = null; let dist = Infinity;
-      rail.querySelectorAll('[data-id]').forEach((el) => {
-        const d = Math.abs(el.offsetLeft + el.clientWidth / 2 - mid);
-        if (d < dist) { dist = d; best = el.dataset.id; }
-      });
-      if (best && best !== selected) { fromRail.current = true; select(best); }
-    }, 140);
+    onRailScroll.current = setTimeout(() => pickCentered(false), 120);
   };
 
   return (
@@ -1399,11 +1423,11 @@ export default function App() {
 
       {!desktop && !place && (
         // Mobile : cartes en carrousel sur la carte ; la poignée (ou un glissé vers le haut) ouvre la liste en feuille
-        <div className={`rail-wrap ${sheet === 'list' ? 'is-list' : ''}`} ref={railWrapRef} {...(sheet === 'map' ? panelSwipe : sheetListDrag)}>
+        <div className={`rail-wrap ${sheet === 'list' ? 'is-list' : ''} ${sheet === 'mini' ? 'is-mini' : ''}`} ref={railWrapRef} {...(sheet === 'list' ? sheetListDrag : panelSwipe)}>
           <button className="sheet-handle" aria-label={sheet === 'list' ? 'Revenir à la carte' : `Afficher la liste (${visible.length})`} aria-expanded={sheet === 'list'} {...sheetDrag}><i /></button>
           {sheet === 'list' && <p className="sidebar-sub sheet-sub"><b>{visible.length}</b> {listLabel({ tag, types, prots, zone, n: visible.length, query })}{!tag && !types.length && !prots.length && !zone && !query?.trim() && !legend && <> <span className="sidebar-made">made in Penn-ar-Bed</span></>}</p>}
           <TagBar value={tag} onChange={changeTag} places={PLACES} visitedCount={allVisited.length} wantedCount={wanted.length} query={query} onQuery={setQuery} zone={zone} onZone={changeZone} legend={legend} onLegend={setLegend} prots={prots} onProts={changeProts} types={types} onTypes={changeTypes} />
-          {sheet === 'map' ? (
+          {sheet !== 'list' ? (
             <div className="rail" ref={railRef} onScroll={handleRailScroll}>
               {visible.map((p, i) => (
                 <PlaceCard key={p.id} place={p} eager={i < 3} selected={selected === p.id} onOpen={open} onSelect={select} visited={visited.includes(p.id)} onToggleVisited={toggleVisited} wanted={wanted.includes(p.id)} onToggleWanted={toggleWanted} />

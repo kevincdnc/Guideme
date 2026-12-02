@@ -361,7 +361,10 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     focusOn(coords, factor = 1.2) {
       const m = map.current;
       if (!m) return;
-      m.flyTo({ center: coords, zoom: Math.min(m.getMaxZoom(), m.getZoom() + Math.log2(factor)), padding: padding || undefined, speed: 1.2, essential: true });
+      const zoom = Math.min(m.getMaxZoom(), m.getZoom() + Math.log2(factor));
+      // mobile : glissement court et fluide (pas de « vol » en arc, qui fait attendre la pop-over)
+      if (window.innerWidth < 900) m.easeTo({ center: coords, zoom, padding: padding || undefined, duration: 420, easing: (t) => 1 - (1 - t) ** 3, essential: true });
+      else m.flyTo({ center: coords, zoom, padding: padding || undefined, speed: 1.2, essential: true });
     },
     flyTo(coords, zoom = 11.5) {
       map.current?.flyTo({ center: coords, zoom, padding: padding || undefined, speed: 1.4, essential: true });
