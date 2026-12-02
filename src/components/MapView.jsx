@@ -121,6 +121,9 @@ const drawTrees = (ctx) => {
 
 // Zoom arrière maximal : le Finistère et la Bretagne jusqu'à Saint-Malo et Redon environ
 // (un peu plus haut et plus bas sur mobile, écran en hauteur)
+// Écran tactile sans survol : les pins ne se « réveillent » qu'à la sélection
+const NO_HOVER = typeof window !== 'undefined' && !!window.matchMedia?.('(hover: none)').matches;
+
 const MAX_BOUNDS = typeof window !== 'undefined' && window.innerWidth < 900
   ? [[-6.4, 46.6], [-1.7, 50.4]] // au nord, de la marge pour voir le Finistère sous la popup de progression
   : [[-9.5, 47.0], [-1.7, 49.3]]; // à l'ouest, de la marge pour la fiche posée sur la carte
@@ -822,7 +825,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       // survol (souris) : le repère « page » prend le relais pour l'info-bulle ; toucher : sélection
       // les repères « page » qui ne servent plus (ni survolés, ni sélectionnés, ni mis en avant) redeviennent des pins
       const tidy = (except) => Object.keys(markers.current).forEach((x) => { const el = markers.current[x].getElement(); if (x !== except && !keep(el)) m.__release(x); });
-      m.on('mousemove', 'gm-pins', (e) => { if (box.current?.classList.contains('is-terr-hover')) return; m.getCanvas().style.cursor = 'pointer'; const id = e.features?.[0]?.properties.id; if (id) { tidy(id); m.__ensure(id); } });
+      m.on('mousemove', 'gm-pins', (e) => { if (box.current?.classList.contains('is-terr-hover') || NO_HOVER) return; /* écran tactile : pas de survol (sinon le pin touché est remplacé avant le clic) */ m.getCanvas().style.cursor = 'pointer'; const id = e.features?.[0]?.properties.id; if (id) { tidy(id); m.__ensure(id); } });
       m.on('mouseleave', 'gm-pins', () => { m.getCanvas().style.cursor = ''; setTimeout(() => tidy(null), 300); });
       m.on('click', 'gm-pins', (e) => { const id = e.features?.[0]?.properties.id; if (id) onSelectRef.current(id, true); });
     };
@@ -905,6 +908,8 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     const close = (e) => {
       const m = e.target.closest?.('.gm-marker');
       if (e.type === 'mouseover' && (!m || m.classList.contains('is-pop'))) return;
+      // toucher la pop-over ouverte (Voir la fiche, to-do, visité) : elle doit rester ouverte pour recevoir le clic
+      if (m?.classList.contains('is-pop')) return;
       node.querySelectorAll('.gm-marker.is-pop').forEach((x) => x.classList.remove('is-pop'));
     };
     node.addEventListener('mouseover', close);

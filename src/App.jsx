@@ -775,6 +775,7 @@ function TagBar({ value, onChange, places, wrap, query, onQuery, visitedCount = 
           <button role="menuitemcheckbox" aria-checked={legend} className={`tag-menu-legend ${legend ? 'is-on' : ''}`} onClick={() => onLegend?.(!legend)}>
             <span className="tag-menu-legend-ico"><TypeIcon name="legende" size={18} /></span>
             <span className="tag-menu-legend-txt"><strong>Légendaires uniquement</strong></span>
+            <span className="tag-menu-legend-n">{places.filter((p) => p.tags?.includes('legende')).length}</span>
             <i className="tag-switch" aria-hidden="true" />
           </button>
           {/* Une seule liste (types, puis territoires, puis distinctions) ; les onglets y font défiler */}
@@ -834,7 +835,7 @@ function TagBar({ value, onChange, places, wrap, query, onQuery, visitedCount = 
             </div>
           )}
           {q && (() => { const n = places.filter((p) => searchText(p).includes(q)).length; return <p className="tag-menu-note">{n ? `${n} spot${n > 1 ? 's' : ''} trouvé${n > 1 ? 's' : ''}, affiché${n > 1 ? 's' : ''} dans la liste.` : 'Aucun spot trouvé.'}</p>; })()}
-          <button className="tag-menu-done" onClick={() => setOpen(false)}>Voir les spots</button>
+          <button className="tag-menu-done" onClick={() => setOpen(false)}>Voir la carte</button>
         </div>
       )}
     </div>
@@ -1214,12 +1215,17 @@ export default function App() {
   const measure = (y) => { const el = railWrapRef.current; if (el) appRef.current?.style.setProperty('--rail-measured', `${el.offsetHeight - y}px`); };
   const toMini = (ms = 340) => { const y = miniY(); setT(y, ms); measure(y); setSheet('mini'); };
   const toMid = (ms = 340) => { setT(0, ms); measure(0); setSheet('map'); };
-  const openSheet = () => { setT(0); setSheet('list'); };
+  // hauteur du panneau au cran intermédiaire, notée avant d'ouvrir la liste
+  const midH = useRef(190);
+  const [fromList, setFromList] = useState(false);
+  const openSheet = () => { const el = railWrapRef.current; if (el && sheet !== 'list') midH.current = el.offsetHeight; setT(0); setSheet('list'); };
+  // Fermeture : la liste descend jusqu'au cran intermédiaire (et pas tout en bas), puis le panneau prend le relais sans saut
   const closeSheet = () => {
     const el = railWrapRef.current;
-    if (!el || reduced) { setT(0); setSheet('map'); return; }
-    setT(el.offsetHeight, 340);
-    setTimeout(() => { setT(0); measure(0); setSheet('map'); }, 330);
+    setFromList(true);
+    if (!el || reduced) { setT(0); measure(0); setSheet('map'); return; }
+    setT(Math.max(0, el.offsetHeight - midH.current), 360);
+    setTimeout(() => { setT(0); setSheet('map'); requestAnimationFrame(() => measure(0)); }, 360);
   };
   // Progression ouverte : le panneau du bas se réduit au minimum, puis revient comme avant à la fermeture
   const autoMini = useRef(false);
@@ -1477,7 +1483,7 @@ export default function App() {
 
       {!desktop && !place && (
         // Mobile : cartes en carrousel sur la carte ; la poignée (ou un glissé vers le haut) ouvre la liste en feuille
-        <div className={`rail-wrap ${sheet === 'list' ? 'is-list' : ''} ${sheet === 'mini' ? 'is-mini' : ''}`} ref={railWrapRef} {...(sheet === 'list' ? sheetListDrag : panelSwipe)}>
+        <div className={`rail-wrap ${sheet === 'list' ? 'is-list' : ''} ${sheet === 'mini' ? 'is-mini' : ''} ${fromList ? 'from-list' : ''}`} ref={railWrapRef} {...(sheet === 'list' ? sheetListDrag : panelSwipe)}>
           <button className="sheet-handle" aria-label={sheet === 'list' ? 'Revenir à la carte' : `Afficher la liste (${visible.length})`} aria-expanded={sheet === 'list'} {...sheetDrag}><i /></button>
           {sheet === 'list' && <p className="sidebar-sub sheet-sub"><b>{visible.length}</b> {listLabel({ tag, types, prots, zone, n: visible.length, query })}{!tag && !types.length && !prots.length && !zone && !query?.trim() && !legend && <> <span className="sidebar-made">made in Penn-ar-Bed</span></>}</p>}
           <TagBar value={tag} onChange={changeTag} places={PLACES} visitedCount={allVisited.length} wantedCount={wanted.length} query={query} onQuery={setQuery} zone={zone} onZone={changeZone} legend={legend} onLegend={setLegend} prots={prots} onProts={changeProts} types={types} onTypes={changeTypes} />

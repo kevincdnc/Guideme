@@ -4578,3 +4578,22 @@ details.sources[open] > summary { margin-bottom: 8px; }
   .zoom-chip--mobile { opacity: 0; transform: translateY(-4px); transition: opacity .6s ease, transform .6s ease; }
   .zoom-chip--mobile.is-shown { opacity: 1; transform: none; transition: opacity .35s ease, transform .35s ease; }
 }
+
+/* Retour de la liste au cran intermédiaire : pas d'animation d'entrée du panneau (elle provoquait un saut) */
+@media (max-width: 899px) { .rail-wrap.from-list:not(.is-list) { animation: none !important; } }
+
+/* Menu des filtres : nombre de légendaires ; sur mobile, ligne « Légendaires » dans le style des autres lignes
+   (icône, libellé, nombre, interrupteur), sans onglets : on fait défiler */
+.tag-menu-legend-n { flex: none; font-size: 12px; font-weight: 700; color: var(--y-800); background: rgba(255,255,255,.7); padding: 2px 7px; border-radius: var(--r-pill); }
+@media (max-width: 899px) {
+  .rail-wrap .tag-menu .tag-menu-tabs { display: none !important; }
+  .rail-wrap .tag-menu .tag-menu-legend { background: none !important; border: 0 !important; border-bottom: 1px solid var(--line) !important; border-radius: 0 !important;
+    padding: 12px 10px 14px !important; margin: 0 0 6px !important; gap: 10px !important; }
+  .rail-wrap .tag-menu .tag-menu-legend-ico { width: 20px !important; height: 20px !important; background: none !important; box-shadow: none !important; color: var(--y-600) !important; border-radius: 0 !important; }
+  .rail-wrap .tag-menu .tag-menu-legend-txt strong { font-size: 14px; font-weight: 600; }
+  .rail-wrap .tag-menu .tag-menu-legend-n { color: var(--ink-3); background: var(--surface-2); }
+  .rail-wrap .tag-menu .tag-menu-legend.is-on .tag-switch { background: var(--y-500) !important; }
+  .rail-wrap .tag-menu .tag-switch { width: 42px; height: 26px; border-radius: 26px; }
+  .rail-wrap .tag-menu .tag-switch::after { width: 22px; height: 22px; }
+  .rail-wrap .tag-menu .tag-menu-legend.is-on .tag-switch::after { transform: translateX(16px); }
+}
