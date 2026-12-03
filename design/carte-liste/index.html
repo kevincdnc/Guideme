@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Carte ou liste : 4 propositions</title>
+<!-- Maquettes ordinateur : comment passer de la carte à la liste. ?p=1..4 &view=map|list ; largeur < 600 = mobile.
+     Filtres communs : bouton « Filtres » + filtres actifs (comme sur mobile). UI sobre, seuls les compteurs sont brandés. -->
+<style>
+@font-face { font-family: 'Mochiy Pop One'; src: url(../timeline/fonts/mochiy-pop-one-latin-400-normal.woff2) format('woff2'); }
+@font-face { font-family: 'Rubik Variable'; src: url(../timeline/fonts/rubik-latin-wght-normal.woff2) format('woff2'); font-weight: 300 900; }
+@font-face { font-family: 'Inter Variable'; src: url(../timeline/fonts/inter-latin-wght-normal.woff2) format('woff2'); font-weight: 100 900; }
+:root { --y: #ffb900; --y-100: #fff6dc; --y-700: #b98200; --ink: #111; --ink-2: #404040; --ink-3: #737373; --line: rgba(17,17,17,.09); --line-2: rgba(17,17,17,.15); --bg: #faf9f6; --s2: #f3f2ee;
+  --font: 'Inter Variable', system-ui, sans-serif; --brand: 'Mochiy Pop One', sans-serif; --title: 'Rubik Variable', sans-serif; }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; }
+body { background: var(--bg); color: var(--ink); font: 14px/1.4 var(--font); -webkit-font-smoothing: antialiased; }
+svg { display: block; }
+.ic { width: 15px; height: 15px; flex: none; }
+.app { position: relative; height: 100vh; display: flex; }
+.side { width: 440px; flex: none; height: 100%; display: flex; flex-direction: column; gap: 12px; padding: 12px; background: var(--bg); border-right: 1px solid var(--line); position: relative; z-index: 3; transition: width .3s; }
+.main { flex: 1; position: relative; overflow: hidden; }
+.map { position: absolute; inset: 0; background: #b9dbf6 url(../../public/map-preview.webp) 38% 42% / 1120px auto no-repeat; }
+.brand { height: 64px; border-radius: 10px; background: #111; display: flex; align-items: center; gap: 10px; padding: 0 12px 0 18px; color: #fff; flex: none; }
+.brand img.logo { height: 24px; }
+.brand .sp { flex: 1; }
+.prog { height: 42px; display: flex; align-items: center; gap: 8px; padding: 0 12px 0 10px; border-radius: 8px; background: #1d1d1d; border: 1px solid #333; font: 400 17px var(--brand); }
+.prog img { height: 18px; border-radius: 2px; } .prog small { font-size: 11px; }
+.avatar { width: 38px; height: 38px; border-radius: 50%; border: 1px solid rgba(255,255,255,.22); display: grid; place-items: center; color: #8a8a8a; }
+.chip { display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 12px; border-radius: 8px; background: #fff; border: 1px solid var(--line-2); color: var(--ink-2); font: 600 13px var(--font); white-space: nowrap; }
+.chip img { height: 15px; border-radius: 2px; }
+.chip.on { background: #111; border-color: #111; color: #fff; }
+.chip .badge { min-width: 19px; height: 19px; border-radius: 5px; background: var(--y); color: #111; font: 400 11px var(--brand); display: grid; place-items: center; padding: 0 4px; }
+.x { width: 12px; height: 12px; opacity: .7; }
+.frow { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+.count { color: var(--ink-3); font-size: 13.5px; margin: 0; }
+.count b { color: var(--ink); font: 400 15px var(--brand); }
+.list { display: flex; flex-direction: column; gap: 8px; overflow: hidden; flex: 1; }
+.card { display: flex; align-items: center; gap: 12px; padding: 6px 8px 6px 6px; background: #fff; border: 1px solid var(--line); border-radius: 12px; flex: none; }
+.card img { width: 72px; height: 72px; border-radius: 7px; object-fit: cover; flex: none; }
+.card .b { flex: 1; min-width: 0; }
+.card h3 { margin: 0 0 3px; font: 700 15px var(--title); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.card p { margin: 0; font-size: 12.5px; color: var(--ink-3); display: flex; align-items: center; gap: 5px; }
+.med { color: var(--y-700); font-weight: 700; display: inline-flex; gap: 2px; align-items: center; }
+.acts { display: flex; flex-direction: column; gap: 6px; }
+.act { width: 34px; height: 34px; border-radius: 8px; border: 1px solid var(--line-2); display: grid; place-items: center; color: var(--ink-3); }
+.card.done { background: #f1faf3; border-color: #bfe5c9; } .card.done .act.ok { background: #16a34a; border-color: #16a34a; color: #fff; }
+.grid { display: grid; grid-template-columns: repeat(var(--cols, 3), 1fr); gap: 16px; align-content: start; }
+.g { background: #fff; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.g img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block; }
+.g .gb { padding: 10px 12px 12px; display: flex; align-items: center; gap: 8px; }
+.g .gb div { flex: 1; min-width: 0; }
+.g h3 { margin: 0 0 2px; font: 700 15px var(--title); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.g p { margin: 0; font-size: 12.5px; color: var(--ink-3); }
+.g .act { width: 30px; height: 30px; }
+.g.done .act.ok { background: #16a34a; border-color: #16a34a; color: #fff; }
+.tools { position: absolute; right: 12px; top: 12px; z-index: 4; display: flex; flex-direction: column; gap: 8px; }
+.tools i { width: 38px; height: 38px; border-radius: 8px; background: #fff; box-shadow: 0 1px 4px rgba(17,17,17,.15); display: grid; place-items: center; color: #555; }
+.seg { display: inline-flex; padding: 3px; border-radius: 10px; background: var(--s2); border: 1px solid var(--line); }
+.seg span { height: 32px; padding: 0 14px; display: flex; align-items: center; gap: 7px; border-radius: 8px; font: 600 13px var(--font); color: var(--ink-3); }
+.seg span.on { background: #fff; color: var(--ink); box-shadow: 0 1px 3px rgba(17,17,17,.12); }
+.seg span em { font: 400 12px var(--brand); font-style: normal; color: var(--ink-3); }
+.pill { position: absolute; left: 50%; bottom: 26px; transform: translateX(-50%); z-index: 8; height: 48px; padding: 0 20px; border-radius: 24px; background: #111; color: #fff; display: flex; align-items: center; gap: 9px; font: 700 14px var(--font); box-shadow: 0 8px 24px rgba(0,0,0,.25); white-space: nowrap; }
+.pill b { font: 400 14px var(--brand); color: var(--y); }
+.lay { display: inline-flex; gap: 2px; padding: 3px; border-radius: 10px; background: #fff; border: 1px solid var(--line); box-shadow: 0 1px 4px rgba(17,17,17,.1); }
+.lay span { width: 40px; height: 32px; border-radius: 7px; display: grid; place-items: center; color: var(--ink-3); }
+.lay span.on { background: #111; color: #fff; }
+.lay svg { width: 20px; height: 16px; }
+.mini { position: absolute; z-index: 6; width: 220px; height: 150px; border-radius: 12px; overflow: hidden; border: 3px solid #fff; box-shadow: 0 8px 24px rgba(17,17,17,.22); background: #b9dbf6 url(../../public/map-preview.webp) 38% 42% / 520px auto no-repeat; }
+.mini span { position: absolute; left: 8px; bottom: 8px; height: 30px; padding: 0 12px; border-radius: 8px; background: #111; color: #fff; display: flex; align-items: center; gap: 6px; font: 700 12.5px var(--font); }
+.expand { display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 12px; border-radius: 8px; background: #fff; border: 1px solid var(--line-2); font: 600 13px var(--font); color: var(--ink); }
+.note { position: absolute; z-index: 9; left: 50%; top: 12px; transform: translateX(-50%); padding: 6px 12px; border-radius: 8px; background: var(--y-100); border: 1px solid #f1d488; font: 600 12px var(--font); color: #6e4b00; white-space: nowrap; }
+/* mobile */
+.mob { display: none; }
+@media (max-width: 600px) {
+  .app { display: none; }
+  .mob { display: block; position: relative; height: 100vh; overflow: hidden; }
+  .mob .map { background-size: 760px auto; background-position: 40% 45%; }
+  .mob .brand { position: absolute; top: 8px; left: 8px; right: 8px; z-index: 5; height: 60px; }
+  .sheet { position: absolute; left: 0; right: 0; bottom: 0; z-index: 6; background: #fff; border-radius: 18px 18px 0 0; padding: 8px 0 24px; box-shadow: 0 -8px 24px rgba(17,17,17,.14); }
+  .handle { width: 40px; height: 5px; border-radius: 5px; background: rgba(127,127,127,.45); margin: 2px auto 12px; }
+  .mob .frow { flex-wrap: nowrap; overflow: hidden; padding: 0 16px; }
+  .mob .card { margin: 12px 16px 0; }
+  .mob .full { position: absolute; inset: 0; z-index: 7; background: var(--bg); padding: 76px 0 0; }
+  .mob .full .list { padding: 0 16px; }
+  .mob .pill { bottom: 30px; }
+  .mob .seg { margin: 0 16px 10px; display: flex; } .mob .seg span { flex: 1; justify-content: center; }
+}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+const B = '../../public/';
+const q = new URLSearchParams(location.search);
+const PN = q.get('p') || '1', VIEW = q.get('view') || 'map';
+const I = {
+  phare: '<svg class="ic" viewBox="0 0 24 24" fill="currentColor"><path d="M10 3h4l1 3H9l1-3Zm-1 4h6l1.5 14h-9L9 7Zm-6 2 3 1-.5 1.5L2.5 10.5 3 9Zm18 0 .5 1.5-3 1L18 10l3-1Z"/></svg>',
+  check: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
+  star: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3Z"/></svg>',
+  user: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/></svg>',
+  map: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Zm0 0v14m6-12v14"/></svg>',
+  list: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 6h12M9 12h12M9 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg>',
+  filt: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2.5"/><circle cx="10" cy="17" r="2.5"/></svg>',
+  medal: '<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M7 2h3l2 5 2-5h3l-3.5 7.5A6 6 0 1 1 10.5 9.5L7 2Zm5 10a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"/></svg>',
+  x: '<svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>',
+  nav: '<svg class="ic" viewBox="0 0 24 24" fill="currentColor"><path d="M21 3 3 10.5l7.5 2.9L13.5 21 21 3Z"/></svg>',
+  expand: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/></svg>',
+  shrink: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14h6v6M20 10h-6V4M14 10l7-7M3 21l7-7"/></svg>',
+  // dispositions : carte seule / mixte / liste seule
+  lMap: '<svg viewBox="0 0 20 16" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="1" y="1" width="18" height="14" rx="2"/><path d="M6 6l2 2 3-3 3 4" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  lMix: '<svg viewBox="0 0 20 16" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="1" y="1" width="18" height="14" rx="2"/><path d="M8 1v14M3.5 5h2.5M3.5 8h2.5M3.5 11h2.5" stroke-linecap="round"/></svg>',
+  lList: '<svg viewBox="0 0 20 16" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="1" y="1" width="18" height="14" rx="2"/><path d="M5 5.5h10M5 8h10M5 10.5h10" stroke-linecap="round"/></svg>',
+};
+const P = [["Phare de l'île Vierge", 'Plouguerneau', 3, 'phare-ile-vierge'], ["Phare d'Ar-Men", 'Île-de-Sein', 3, 'phare-ar-men', 1], ['Phare de la Jument', 'Ouessant', 2, 'phare-jument'], ['Phare de la Vieille', 'Plogoff', 2, 'phare-vieille-3'], ["Phare du Créac'h", 'Ouessant', 3, 'c-phare-creach-0-f5226c'], ['Phare de Tévennec', 'Île-de-Sein', 2, 'phare-tevennec'], ["Phare d'Eckmühl", "Penmarc'h", 2, 'phare-eckmuhl'], ['Phare de Kéréon', 'Ouessant', 2, 'phare-kereon'], ['Phare du Petit Minou', 'Plouzané', 1, 'phare-petit-minou-2'], ['Phare de Saint-Mathieu', 'Plougonvelin', 2, 'phare-saint-mathieu']];
+const brand = () => `<div class="brand"><img class="logo" src="../../src/assets/logo-guideme.svg" alt="GuideMe"><span class="sp"></span><span class="prog"><img src="${B}territoires/finistere.svg">3<small>%</small></span><span class="avatar">${I.user}</span></div>`;
+const card = ([t, c, m, img, d]) => `<div class="card ${d ? 'done' : ''}"><img src="${B}photos/w240/${img}.webp" alt=""><div class="b"><h3>${t}</h3><p>${c} · <span class="med">${I.medal}${m}</span></p></div><div class="acts"><span class="act">${I.star}</span><span class="act ok">${I.check}</span></div></div>`;
+const gcard = ([t, c, m, img, d]) => `<div class="g ${d ? 'done' : ''}"><img src="${B}photos/w240/${img}.webp" alt=""><div class="gb"><div><h3>${t}</h3><p>${c} · <span class="med">${I.medal}${m}</span></p></div><span class="act">${I.star}</span><span class="act ok">${I.check}</span></div></div>`;
+// Filtres communs : bouton + filtres actifs + visités / à faire (comme sur mobile)
+const filters = (extra = '') => `<div class="frow"><span class="chip">${I.filt}Filtres<span class="badge">1</span></span><span class="chip on">${I.phare}Phare${I.x}</span><span class="chip">${I.check}Visités</span><span class="chip">${I.star}À faire</span>${extra}</div>`;
+const count = () => `<p class="count"><b>19</b> phares à découvrir</p>`;
+const tools = () => `<div class="tools"><i>${I.nav}</i></div>`;
+const mobBase = (inner) => `<div class="mob"><div class="map"></div>${brand()}${inner}</div>`;
+
+// ---------- 1 · Bouton flottant (comme Airbnb) : un seul bouton en bas, « Liste » sur la carte, « Carte » sur la liste
+function P1() {
+  if (VIEW === 'list') return `<div class="app" style="flex-direction:column;padding:12px 28px 0">
+    <div style="display:flex;gap:16px;align-items:center"><div style="width:416px">${brand()}</div>${filters()}</div>
+    <div style="padding:20px 0 12px">${count()}</div><div class="grid" style="--cols:4">${P.slice(0, 8).map(gcard).join('')}</div>
+    <span class="pill">${I.map}Afficher la carte</span></div>`;
+  return `<div class="app"><div class="side">${brand()}${filters()}${count()}<div class="list">${P.map(card).join('')}</div></div>
+    <div class="main"><div class="map"></div>${tools()}<span class="pill">${I.list}Afficher la liste <b>19</b></span></div></div>`;
+}
+// ---------- 2 · Trois dispositions (icônes) : carte seule, mixte (par défaut), liste seule
+function P2() {
+  const lay = (on) => `<span class="lay"><span class="${on === 'map' ? 'on' : ''}" title="Carte">${I.lMap}</span><span class="${on === 'mix' ? 'on' : ''}" title="Carte + liste">${I.lMix}</span><span class="${on === 'list' ? 'on' : ''}" title="Liste">${I.lList}</span></span>`;
+  if (VIEW === 'list') return `<div class="app" style="flex-direction:column;padding:12px 28px 0">
+    <div style="display:flex;gap:16px;align-items:center"><div style="width:416px">${brand()}</div>${filters()}<span style="flex:1"></span>${lay('list')}</div>
+    <div style="padding:20px 0 12px">${count()}</div><div class="grid" style="--cols:4">${P.slice(0, 8).map(gcard).join('')}</div></div>`;
+  return `<div class="app"><div class="side">${brand()}${filters()}${count()}<div class="list">${P.map(card).join('')}</div></div>
+    <div class="main"><div class="map"></div><div style="position:absolute;top:12px;left:12px;z-index:5">${lay('mix')}</div>${tools()}</div></div>`;
+}
+// ---------- 3 · Onglets dans la colonne : « Carte · Liste » sous la barre, avec les filtres ; tout se pilote depuis la colonne
+function P3() {
+  const seg = (on) => `<div class="seg"><span class="${on === 'map' ? 'on' : ''}">${I.map}Carte</span><span class="${on === 'list' ? 'on' : ''}">${I.list}Liste <em>19</em></span></div>`;
+  if (VIEW === 'list') return `<div class="app"><div class="side">${brand()}${seg('list')}${filters()}
+      <p style="margin:6px 2px;color:var(--ink-3);font-size:13px;line-height:1.5">La colonne garde les mêmes réglages ; la zone de droite affiche la liste en grand.</p></div>
+    <div class="main" style="padding:24px 28px;overflow:hidden">${count()}<div class="grid" style="--cols:3;margin-top:12px">${P.slice(0, 9).map(gcard).join('')}</div></div></div>`;
+  return `<div class="app"><div class="side">${brand()}${seg('map')}${filters()}${count()}<div class="list">${P.map(card).join('')}</div></div>
+    <div class="main"><div class="map"></div>${tools()}</div></div>`;
+}
+// ---------- 4 · Liste extensible : « Agrandir la liste » ; la carte se réduit en vignette cliquable en haut à droite
+function P4() {
+  if (VIEW === 'list') return `<div class="app" style="flex-direction:column;padding:12px 28px 0">
+    <div style="display:flex;gap:16px;align-items:center"><div style="width:416px">${brand()}</div>${filters()}</div>
+    <div style="display:flex;align-items:center;gap:12px;padding:20px 260px 12px 0">${count()}<span style="flex:1"></span><span class="expand">${I.shrink}Réduire la liste</span></div>
+    <div class="grid" style="--cols:4;margin-right:244px">${P.slice(0, 8).map(gcard).join('')}</div>
+    <div class="mini" style="right:28px;top:92px"><span>${I.map}Voir la carte</span></div></div>`;
+  return `<div class="app"><div class="side">${brand()}${filters()}<div style="display:flex;align-items:center">${count()}<span style="flex:1"></span><span class="expand">${I.expand}Agrandir la liste</span></div><div class="list">${P.map(card).join('')}</div></div>
+    <div class="main"><div class="map"></div>${tools()}</div></div>`;
+}
+// Mobile : même logique, déjà en place (panneau à 3 crans) ; chaque proposition y retrouve son bouton
+function mobile() {
+  if (PN === '1') return mobBase(`<div class="sheet"><div class="handle"></div>${filters()}${card(P[1])}</div><span class="pill" style="bottom:200px">${I.list}Afficher la liste <b>19</b></span>`);
+  if (PN === '3') return mobBase(`<div class="sheet"><div class="handle"></div><div class="seg"><span class="on">${I.map}Carte</span><span>${I.list}Liste <em>19</em></span></div>${filters()}${card(P[1])}</div>`);
+  if (PN === '2') return mobBase(`<div class="sheet"><div class="handle"></div>${filters()}${card(P[1])}</div>`);
+  return mobBase(`<div class="sheet"><div class="handle"></div>${filters()}<div style="display:flex;align-items:center;padding:12px 16px 0">${count()}<span style="flex:1"></span><span class="expand">${I.expand}Agrandir</span></div>${card(P[1])}</div>`);
+}
+document.getElementById('root').innerHTML = { 1: P1, 2: P2, 3: P3, 4: P4 }[PN]() + mobile();
+</script>
+</body>
+</html>
