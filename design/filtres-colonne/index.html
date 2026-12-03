@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Filtres dans la colonne : 4 propositions</title>
+<!-- Ordinateur : la colonne de gauche (bloc noir GuideMe) reste toujours là et porte les filtres, en carte comme en liste.
+     ?p=1..4 &view=map|list &open=1 -->
+<style>
+@font-face { font-family: 'Mochiy Pop One'; src: url(../timeline/fonts/mochiy-pop-one-latin-400-normal.woff2) format('woff2'); }
+@font-face { font-family: 'Rubik Variable'; src: url(../timeline/fonts/rubik-latin-wght-normal.woff2) format('woff2'); font-weight: 300 900; }
+@font-face { font-family: 'Inter Variable'; src: url(../timeline/fonts/inter-latin-wght-normal.woff2) format('woff2'); font-weight: 100 900; }
+:root { --y: #ffb900; --y-100: #fff6dc; --y-700: #b98200; --ink: #111; --ink-2: #404040; --ink-3: #737373; --line: rgba(17,17,17,.09); --line-2: rgba(17,17,17,.15); --bg: #faf9f6; --s2: #f3f2ee;
+  --font: 'Inter Variable', system-ui, sans-serif; --brand: 'Mochiy Pop One', sans-serif; --title: 'Rubik Variable', sans-serif; }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; }
+body { background: var(--bg); color: var(--ink); font: 14px/1.4 var(--font); -webkit-font-smoothing: antialiased; }
+svg { display: block; }
+.ic { width: 15px; height: 15px; flex: none; }
+.app { position: relative; height: 100vh; display: flex; }
+.side { width: 440px; flex: none; height: 100%; display: flex; flex-direction: column; gap: 12px; padding: 12px; background: var(--bg); border-right: 1px solid var(--line); position: relative; z-index: 3; transition: width .3s; }
+.main { flex: 1; position: relative; overflow: hidden; }
+.map { position: absolute; inset: 0; background: #b9dbf6 url(../../public/map-preview.webp) 38% 42% / 1120px auto no-repeat; }
+.brand { height: 64px; border-radius: 10px; background: #111; display: flex; align-items: center; gap: 10px; padding: 0 12px 0 18px; color: #fff; flex: none; }
+.brand img.logo { height: 24px; }
+.brand .sp { flex: 1; }
+.prog { height: 42px; display: flex; align-items: center; gap: 8px; padding: 0 12px 0 10px; border-radius: 8px; background: #1d1d1d; border: 1px solid #333; font: 400 17px var(--brand); }
+.prog img { height: 18px; border-radius: 2px; } .prog small { font-size: 11px; }
+.avatar { width: 38px; height: 38px; border-radius: 50%; border: 1px solid rgba(255,255,255,.22); display: grid; place-items: center; color: #8a8a8a; }
+.chip { display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 12px; border-radius: 8px; background: #fff; border: 1px solid var(--line-2); color: var(--ink-2); font: 600 13px var(--font); white-space: nowrap; }
+.chip img { height: 15px; border-radius: 2px; }
+.chip.on { background: #111; border-color: #111; color: #fff; }
+.chip .badge { min-width: 19px; height: 19px; border-radius: 5px; background: var(--y); color: #111; font: 400 11px var(--brand); display: grid; place-items: center; padding: 0 4px; }
+.x { width: 12px; height: 12px; opacity: .7; }
+.frow { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+.count { color: var(--ink-3); font-size: 13.5px; margin: 0; }
+.count b { color: var(--ink); font: 400 15px var(--brand); }
+.list { display: flex; flex-direction: column; gap: 8px; overflow: hidden; flex: 1; }
+.card { display: flex; align-items: center; gap: 12px; padding: 6px 8px 6px 6px; background: #fff; border: 1px solid var(--line); border-radius: 12px; flex: none; }
+.card img { width: 72px; height: 72px; border-radius: 7px; object-fit: cover; flex: none; }
+.card .b { flex: 1; min-width: 0; }
+.card h3 { margin: 0 0 3px; font: 700 15px var(--title); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.card p { margin: 0; font-size: 12.5px; color: var(--ink-3); display: flex; align-items: center; gap: 5px; }
+.med { color: var(--y-700); font-weight: 700; display: inline-flex; gap: 2px; align-items: center; }
+.acts { display: flex; flex-direction: column; gap: 6px; }
+.act { width: 34px; height: 34px; border-radius: 8px; border: 1px solid var(--line-2); display: grid; place-items: center; color: var(--ink-3); }
+.card.done { background: #f1faf3; border-color: #bfe5c9; } .card.done .act.ok { background: #16a34a; border-color: #16a34a; color: #fff; }
+.grid { display: grid; grid-template-columns: repeat(var(--cols, 3), 1fr); gap: 16px; align-content: start; }
+.g { background: #fff; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.g img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block; }
+.g .gb { padding: 10px 12px 12px; display: flex; align-items: center; gap: 8px; }
+.g .gb div { flex: 1; min-width: 0; }
+.g h3 { margin: 0 0 2px; font: 700 15px var(--title); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.g p { margin: 0; font-size: 12.5px; color: var(--ink-3); }
+.g .act { width: 30px; height: 30px; }
+.g.done .act.ok { background: #16a34a; border-color: #16a34a; color: #fff; }
+.tools { position: absolute; right: 12px; top: 12px; z-index: 4; display: flex; flex-direction: column; gap: 8px; }
+.tools i { width: 38px; height: 38px; border-radius: 8px; background: #fff; box-shadow: 0 1px 4px rgba(17,17,17,.15); display: grid; place-items: center; color: #555; }
+.seg { display: inline-flex; padding: 3px; border-radius: 10px; background: var(--s2); border: 1px solid var(--line); }
+.seg span { height: 32px; padding: 0 14px; display: flex; align-items: center; gap: 7px; border-radius: 8px; font: 600 13px var(--font); color: var(--ink-3); }
+.seg span.on { background: #fff; color: var(--ink); box-shadow: 0 1px 3px rgba(17,17,17,.12); }
+.seg span em { font: 400 12px var(--brand); font-style: normal; color: var(--ink-3); }
+.pill { position: absolute; left: 50%; bottom: 26px; transform: translateX(-50%); z-index: 8; height: 48px; padding: 0 20px; border-radius: 24px; background: #111; color: #fff; display: flex; align-items: center; gap: 9px; font: 700 14px var(--font); box-shadow: 0 8px 24px rgba(0,0,0,.25); white-space: nowrap; }
+.pill b { font: 400 14px var(--brand); color: var(--y); }
+.lay { display: inline-flex; gap: 2px; padding: 3px; border-radius: 10px; background: #fff; border: 1px solid var(--line); box-shadow: 0 1px 4px rgba(17,17,17,.1); }
+.lay span { width: 40px; height: 32px; border-radius: 7px; display: grid; place-items: center; color: var(--ink-3); }
+.lay span.on { background: #111; color: #fff; }
+.lay svg { width: 20px; height: 16px; }
+.mini { position: absolute; z-index: 6; width: 220px; height: 150px; border-radius: 12px; overflow: hidden; border: 3px solid #fff; box-shadow: 0 8px 24px rgba(17,17,17,.22); background: #b9dbf6 url(../../public/map-preview.webp) 38% 42% / 520px auto no-repeat; }
+.mini span { position: absolute; left: 8px; bottom: 8px; height: 30px; padding: 0 12px; border-radius: 8px; background: #111; color: #fff; display: flex; align-items: center; gap: 6px; font: 700 12.5px var(--font); }
+.expand { display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 12px; border-radius: 8px; background: #fff; border: 1px solid var(--line-2); font: 600 13px var(--font); color: var(--ink); }
+.note { position: absolute; z-index: 9; left: 50%; top: 12px; transform: translateX(-50%); padding: 6px 12px; border-radius: 8px; background: var(--y-100); border: 1px solid #f1d488; font: 600 12px var(--font); color: #6e4b00; white-space: nowrap; }
+/* mobile */
+.mob { display: none; }
+@media (max-width: 600px) {
+  .app { display: none; }
+  .mob { display: block; position: relative; height: 100vh; overflow: hidden; }
+  .mob .map { background-size: 760px auto; background-position: 40% 45%; }
+  .mob .brand { position: absolute; top: 8px; left: 8px; right: 8px; z-index: 5; height: 60px; }
+  .sheet { position: absolute; left: 0; right: 0; bottom: 0; z-index: 6; background: #fff; border-radius: 18px 18px 0 0; padding: 8px 0 24px; box-shadow: 0 -8px 24px rgba(17,17,17,.14); }
+  .handle { width: 40px; height: 5px; border-radius: 5px; background: rgba(127,127,127,.45); margin: 2px auto 12px; }
+  .mob .frow { flex-wrap: nowrap; overflow: hidden; padding: 0 16px; }
+  .mob .card { margin: 12px 16px 0; }
+  .mob .full { position: absolute; inset: 0; z-index: 7; background: var(--bg); padding: 76px 0 0; }
+  .mob .full .list { padding: 0 16px; }
+  .mob .pill { bottom: 30px; }
+  .mob .seg { margin: 0 16px 10px; display: flex; } .mob .seg span { flex: 1; justify-content: center; }
+}
+
+.sec { border-top: 1px solid var(--line); }
+.acc { display: flex; align-items: center; gap: 10px; height: 46px; padding: 0 4px; font: 600 14px var(--font); }
+.acc .t { flex: 1; } .acc .v { color: var(--ink-3); font-weight: 500; font-size: 13px; }
+.acc .v b { color: var(--ink); font-weight: 600; }
+.acc svg.chev { width: 14px; height: 14px; color: var(--ink-3); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 0 12px; }
+.chip .n { font: 400 11px var(--brand); color: var(--ink-3); }
+.chip.on .n { color: var(--y); }
+.chip.sub { height: 30px; font-size: 12.5px; }
+.ftitle { font: 700 11px var(--font); letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); margin: 14px 0 8px; }
+.ftitle:first-child { margin-top: 2px; }
+.legrow { display: flex; align-items: center; gap: 10px; height: 42px; font: 600 13.5px var(--font); }
+.legrow .t { flex: 1; display: flex; align-items: center; gap: 8px; }
+.sw { width: 38px; height: 22px; border-radius: 11px; background: rgba(17,17,17,.18); position: relative; }
+.sw::after { content: ''; position: absolute; top: 2px; left: 2px; width: 18px; height: 18px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.25); }
+.over { position: absolute; z-index: 10; left: 12px; right: 12px; top: 88px; bottom: 12px; background: #fff; border-radius: 12px; box-shadow: 0 14px 36px rgba(17,17,17,.16), 0 0 0 1px var(--line); display: flex; flex-direction: column; overflow: hidden; }
+.over .h { display: flex; align-items: center; justify-content: space-between; padding: 14px 16px 8px; font: 700 18px var(--title); }
+.over .h i { width: 30px; height: 30px; border-radius: 50%; background: var(--s2); display: grid; place-items: center; }
+.over .bd { flex: 1; overflow: hidden; padding: 0 16px; }
+.over .ft { display: flex; gap: 12px; align-items: center; padding: 12px 16px 14px; border-top: 1px solid var(--line); }
+.over .ft u { font: 600 13px var(--font); color: var(--ink-2); }
+.cta { flex: 1; height: 44px; border-radius: 10px; background: #111; color: #fff; font: 700 14px var(--font); display: flex; align-items: center; justify-content: center; white-space: nowrap; }
+.cta b { font: 400 14px var(--brand); color: var(--y); margin: 0 4px; }
+.tabs { display: flex; gap: 2px; padding: 3px; border-radius: 10px; background: var(--s2); }
+.tabs span { flex: 1; height: 32px; border-radius: 8px; display: flex; align-items: center; justify-content: center; gap: 6px; font: 600 13px var(--font); color: var(--ink-3); }
+.tabs span.on { background: #fff; color: var(--ink); box-shadow: 0 1px 3px rgba(17,17,17,.12); }
+.tabs span i { width: 6px; height: 6px; border-radius: 50%; background: var(--y); }
+.strip { position: absolute; left: 0; right: 0; bottom: 0; z-index: 5; display: flex; gap: 10px; padding: 14px 16px 18px; background: linear-gradient(rgba(250,249,246,0), rgba(250,249,246,.95) 40%); overflow: hidden; }
+.strip .card { width: 300px; }
+.tg { position: absolute; z-index: 6; top: 12px; left: 12px; }
+.res { display: flex; align-items: center; gap: 8px; }
+.res .sp { flex: 1; }
+.link { font: 600 12.5px var(--font); color: var(--ink-3); text-decoration: underline; }
+</style></head>
+<body><div id="root"></div>
+<script>
+const B = '../../public/';
+const q = new URLSearchParams(location.search);
+const PN = q.get('p') || '1', VIEW = q.get('view') || 'map';
+const I = {
+  phare: '<svg class="ic" viewBox="0 0 24 24" fill="currentColor"><path d="M10 3h4l1 3H9l1-3Zm-1 4h6l1.5 14h-9L9 7Zm-6 2 3 1-.5 1.5L2.5 10.5 3 9Zm18 0 .5 1.5-3 1L18 10l3-1Z"/></svg>',
+  check: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
+  star: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3Z"/></svg>',
+  user: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/></svg>',
+  map: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Zm0 0v14m6-12v14"/></svg>',
+  list: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 6h12M9 12h12M9 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg>',
+  filt: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2.5"/><circle cx="10" cy="17" r="2.5"/></svg>',
+  medal: '<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M7 2h3l2 5 2-5h3l-3.5 7.5A6 6 0 1 1 10.5 9.5L7 2Zm5 10a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"/></svg>',
+  x: '<svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>',
+  nav: '<svg class="ic" viewBox="0 0 24 24" fill="currentColor"><path d="M21 3 3 10.5l7.5 2.9L13.5 21 21 3Z"/></svg>',
+  expand: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/></svg>',
+  shrink: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14h6v6M20 10h-6V4M14 10l7-7M3 21l7-7"/></svg>',
+  // dispositions : carte seule / mixte / liste seule
+  lMap: '<svg viewBox="0 0 20 16" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="1" y="1" width="18" height="14" rx="2"/><path d="M6 6l2 2 3-3 3 4" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  lMix: '<svg viewBox="0 0 20 16" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="1" y="1" width="18" height="14" rx="2"/><path d="M8 1v14M3.5 5h2.5M3.5 8h2.5M3.5 11h2.5" stroke-linecap="round"/></svg>',
+  lList: '<svg viewBox="0 0 20 16" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="1" y="1" width="18" height="14" rx="2"/><path d="M5 5.5h10M5 8h10M5 10.5h10" stroke-linecap="round"/></svg>',
+};
+const P = [["Phare de l'île Vierge", 'Plouguerneau', 3, 'phare-ile-vierge'], ["Phare d'Ar-Men", 'Île-de-Sein', 3, 'phare-ar-men', 1], ['Phare de la Jument', 'Ouessant', 2, 'phare-jument'], ['Phare de la Vieille', 'Plogoff', 2, 'phare-vieille-3'], ["Phare du Créac'h", 'Ouessant', 3, 'c-phare-creach-0-f5226c'], ['Phare de Tévennec', 'Île-de-Sein', 2, 'phare-tevennec'], ["Phare d'Eckmühl", "Penmarc'h", 2, 'phare-eckmuhl'], ['Phare de Kéréon', 'Ouessant', 2, 'phare-kereon'], ['Phare du Petit Minou', 'Plouzané', 1, 'phare-petit-minou-2'], ['Phare de Saint-Mathieu', 'Plougonvelin', 2, 'phare-saint-mathieu']];
+const brand = () => `<div class="brand"><img class="logo" src="../../src/assets/logo-guideme.svg" alt="GuideMe"><span class="sp"></span><span class="prog"><img src="${B}territoires/finistere.svg">3<small>%</small></span><span class="avatar">${I.user}</span></div>`;
+const card = ([t, c, m, img, d]) => `<div class="card ${d ? 'done' : ''}"><img src="${B}photos/w240/${img}.webp" alt=""><div class="b"><h3>${t}</h3><p>${c} · <span class="med">${I.medal}${m}</span></p></div><div class="acts"><span class="act">${I.star}</span><span class="act ok">${I.check}</span></div></div>`;
+const gcard = ([t, c, m, img, d]) => `<div class="g ${d ? 'done' : ''}"><img src="${B}photos/w240/${img}.webp" alt=""><div class="gb"><div><h3>${t}</h3><p>${c} · <span class="med">${I.medal}${m}</span></p></div><span class="act">${I.star}</span><span class="act ok">${I.check}</span></div></div>`;
+// Filtres communs : bouton + filtres actifs + visités / à faire (comme sur mobile)
+const filters = (extra = '') => `<div class="frow"><span class="chip">${I.filt}Filtres<span class="badge">1</span></span><span class="chip on">${I.phare}Phare${I.x}</span><span class="chip">${I.check}Visités</span><span class="chip">${I.star}À faire</span>${extra}</div>`;
+const count = () => `<p class="count"><b>19</b> phares à découvrir</p>`;
+const tools = () => `<div class="tools"><i>${I.nav}</i></div>`;
+const mobBase = (inner) => `<div class="mob"><div class="map"></div>${brand()}${inner}</div>`;
+
+const OPEN = q.get('open') === '1';
+const chev = '<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>';
+const chevUp = chev.replace('M6 9l6 6 6-6', 'M6 15l6-6 6 6');
+const ICO = { 'Site naturel': '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 13c2-1.6 3.6-1.6 5.6 0s3.6 1.6 5.6 0 3.6-1.6 5.8 0M3 18c2-1.6 3.6-1.6 5.6 0s3.6 1.6 5.6 0 3.6-1.6 5.8 0"/><circle cx="9" cy="7" r="3" fill="currentColor" stroke="none"/></svg>', 'Préhistoire': '<svg class="ic" viewBox="0 0 24 24" fill="currentColor"><path d="M3 6c3-1.5 15-1.5 18 0v3H3V6Zm3 4h3v10H6V10Zm9 0h3v10h-3V10Z"/></svg>', 'Phare': I.phare, 'Patrimoine': '<svg class="ic" viewBox="0 0 24 24" fill="currentColor"><path d="M11 2h2v3h2v2h-2v2l6 4v9h-5v-5a2 2 0 0 0-4 0v5H5v-9l6-4V7H9V5h2V2Z"/></svg>', 'Plage': '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 10a8 8 0 0 1 16 0H4Zm8 0 4 11M3 21h18"/></svg>', 'Port': '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="5" r="2"/><path d="M12 7v14M5 13a7 7 0 0 0 14 0M8 10h8"/></svg>' };
+const LEG = '<svg class="ic" viewBox="0 0 24 24" fill="currentColor" style="color:var(--y-700)"><path d="M6 3h12v2h3v3a4 4 0 0 1-4 4h-.4A6 6 0 0 1 13 15.9V18h3v3H8v-3h3v-2.1A6 6 0 0 1 7.4 12H7a4 4 0 0 1-4-4V5h3V3Zm-1 4v1a2 2 0 0 0 2 2V7H5Zm12 0v3a2 2 0 0 0 2-2V7h-2Z"/></svg>';
+const TYPES = [['Site naturel', 6], ['Préhistoire', 1], ['Phare', 19], ['Patrimoine', 28], ['Plage', 1], ['Port', 3]];
+const TERR = [['Léon', 'leon', 13, 0], ['Bas Léon', 'bas-leon', 7, 1], ['Ouessant', 'ouessant', 4, 1], ['Pays Pagan', 'pays-pagan', 1, 1], ['Haut Léon', 'haut-leon', 1, 1], ['Cornouaille', 'cornouaille', 19, 0], ['Cap Sizun', 'cap-sizun', 13, 1], ['Pays Bigouden', 'pays-bigouden', 1, 1], ['Penn Sardin', 'penn-sardin', 1, 1], ['Aven', 'aven', 3, 1], ['Glazik', 'glazik', 1, 1]];
+const PROTS = [['Monument historique', 20], ['Grand Site de France', 3], ['Site classé', 1], ['Conservatoire du littoral', 1], ['Natura 2000', 1], ['Petite Cité de Caractère', 1]];
+const typeChips = () => TYPES.map(([l, n]) => `<span class="chip ${l === 'Phare' ? 'on' : ''}">${ICO[l]}${l} <span class="n">${n}</span></span>`).join('');
+const terrChips = () => TERR.map(([l, f, n, sub]) => `<span class="chip ${sub ? 'sub' : ''}" style="${sub ? '' : 'font-weight:700'}"><img src="${B}territoires/${f}.svg">${l} <span class="n">${n}</span></span>`).join('');
+const protChips = () => PROTS.map(([l, n]) => `<span class="chip sub">${l} <span class="n">${n}</span></span>`).join('');
+const legRow = () => `<div class="legrow"><span class="t">${LEG} Légendaires uniquement <span class="n" style="font:400 11px var(--brand);color:var(--ink-3)">9</span></span><span class="sw"></span></div>`;
+const active = () => `<div class="frow"><span class="chip on">${I.phare}Phare${I.x}</span><span class="link">Tout effacer</span></div>`;
+const seg = () => `<div class="seg tg" style="background:#fff;box-shadow:0 1px 4px rgba(17,17,17,.1)"><span class="${VIEW === 'map' ? 'on' : ''}">${I.map}Carte</span><span class="${VIEW === 'list' ? 'on' : ''}">${I.list}Liste</span></div>`;
+const right = (top = 60) => VIEW === 'list'
+  ? `<div class="main" style="padding:${top}px 28px 0;overflow:hidden">${seg()}<div class="grid" style="--cols:3">${P.slice(0, 9).map(gcard).join('')}</div></div>`
+  : `<div class="main"><div class="map"></div>${seg()}${tools()}</div>`;
+const page = (side, top) => `<div class="app"><div class="side" style="gap:10px">${brand()}${side}</div>${right(top)}</div>`;
+const res = () => `<div class="res">${count()}<span class="sp"></span><span class="act" style="width:auto;padding:0 10px;font:600 12.5px var(--font);color:var(--ink-2);height:30px;display:inline-flex;align-items:center;white-space:nowrap">${I.check}&nbsp;Visités</span><span class="act" style="width:auto;padding:0 10px;font:600 12.5px var(--font);color:var(--ink-2);height:30px;display:inline-flex;align-items:center;white-space:nowrap">${I.star}&nbsp;À faire</span></div>`;
+const list = () => VIEW === 'map' ? `<div class="list">${P.map(card).join('')}</div>` : `<p style="margin:4px 2px;color:var(--ink-3);font-size:12.5px">Les résultats s'affichent à droite.</p>`;
+
+// 1 · Bouton « Filtres » : le panneau recouvre la colonne (comme sur mobile) ; filtres actifs sous le bouton
+function F1() {
+  const over = OPEN ? `<div class="over"><div class="h">Filtres<i>${I.x}</i></div><div class="bd">${active().replace('<span class="link">Tout effacer</span>', '')}${legRow()}<div class="ftitle">Types de spots</div><div class="chips">${typeChips()}</div><div class="ftitle">Territoires</div><div class="chips">${terrChips()}</div><div class="ftitle">Distinctions</div><div class="chips">${protChips()}</div></div><div class="ft"><u>Tout effacer</u><span class="cta">Voir les<b>19</b>spots</span></div></div>` : '';
+  return page(`<div class="frow"><span class="chip" style="height:38px;padding:0 14px;color:var(--ink)">${I.filt}Filtres<span class="badge">1</span></span><span class="chip on">${I.phare}Phare${I.x}</span></div>${res()}${list()}${over}`);
+}
+// 2 · Accordéon : trois lignes (Types, Territoires, Distinctions) avec le choix en résumé ; une seule ouverte à la fois
+function F2() {
+  const row = (t, v, open, body) => `<div class="sec"><div class="acc"><span class="t">${t}</span><span class="v">${v}</span>${open ? chevUp : chev}</div>${open ? `<div class="chips">${body}</div>` : ''}</div>`;
+  return page(`<div>${legRow()}${row('Types de spots', '<b>Phare</b>', OPEN, typeChips())}${row('Territoires', 'Tout le Finistère', false)}${row('Distinctions', 'Toutes', false)}</div>${res()}${list()}`);
+}
+// 3 · Colonne = filtres, toujours dépliés ; les résultats vivent à droite (bandeau de cartes sur la carte, grille en liste)
+function F3() {
+  const strip = `<div class="strip">${P.slice(0, 5).map(card).join('')}</div>`;
+  const side = `${active()}<div style="flex:1;overflow:hidden">${legRow()}<div class="ftitle">Types de spots</div><div class="chips">${typeChips()}</div><div class="ftitle">Territoires</div><div class="chips">${terrChips()}</div><div class="ftitle">Distinctions</div><div class="chips">${protChips()}</div></div>${res()}`;
+  return `<div class="app"><div class="side" style="gap:10px">${brand()}${side}</div>${VIEW === 'list' ? right() : `<div class="main"><div class="map"></div>${seg()}${tools()}${strip}</div>`}</div>`;
+}
+// 4 · Onglets de filtres : Types · Territoires · Distinctions ; les choix de l'onglet en dessous, puis les résultats
+function F4() {
+  const tabs = `<div class="tabs"><span class="on">Types<i></i></span><span>Territoires</span><span>Distinctions</span></div>`;
+  return page(`${tabs}<div class="chips" style="padding-bottom:2px"><span class="chip">${LEG}Légendaires <span class="n">9</span></span>${typeChips()}</div><div style="border-top:1px solid var(--line);padding-top:10px">${res()}</div>${list()}`);
+}
+document.getElementById('root').innerHTML = { 1: F1, 2: F2, 3: F3, 4: F4 }[PN]();
+</script>
+</body>
+</html>
