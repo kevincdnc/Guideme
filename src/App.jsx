@@ -1188,7 +1188,7 @@ export default function App() {
   const clearFilters = () => { setTag(null); setTypes([]); setProts([]); setLegend(false); setQuery(''); changeZone(null); };
   // une ligne : la phrase suit les filtres ; au-delà de 3 filtres, une mention générique
   const sheetLabel = actives.length > 3 ? `pépite${visible.length > 1 ? 's' : ''} pour tes ${actives.length} filtres`
-    : `${listLabel({ tag, types, prots, zone, n: visible.length, query })}${actives.length || query?.trim() ? '' : ' made in Penn-ar-Bed'}`;
+    : `${listLabel({ tag, types, prots, zone, n: visible.length, query })}${actives.length || query?.trim() ? '' : ' made in Penn-ar-Bed'}`.replace(/^pépite/, 'Pépite');
   useEffect(() => {
     const on = () => { const r = readRoute(); setRoute(r); if (r) setSelected(r); };
     window.addEventListener('popstate', on);

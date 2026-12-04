@@ -36,34 +36,47 @@ export function useWelcome(enabled) {
 export function Welcome({ onClose }) {
   const n = PLACES.filter((p) => p.available).length;
   const [out, setOut] = useState(false);
+  const [cur, setCur] = useState(0);
   const leave = () => { setOut(true); setTimeout(onClose, 260); };
   useEffect(() => {
     const k = (e) => e.key === 'Escape' && leave();
     window.addEventListener('keydown', k);
-    return () => window.removeEventListener('keydown', k);
+    // carrousel des types : le type du milieu grossit et affiche son nom, puis on passe au suivant
+    const reduce = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+    const t = reduce ? 0 : setInterval(() => setCur((c) => (c + 1) % TYPES.length), 1600);
+    return () => { window.removeEventListener('keydown', k); clearInterval(t); };
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
+  const L = TYPES.length;
   return (
     <div className={`welcome ${out ? 'is-out' : ''}`} role="dialog" aria-modal="true" aria-labelledby="welcome-title" onPointerDown={(e) => e.target === e.currentTarget && leave()}>
       <div className="welcome-card">
         <header className="welcome-top">
-          {/* le logo GuideMe avec le feu du phare qui tourne (même planche que l'écran de chargement) */}
-          <div className="welcome-sprite" aria-hidden="true"><img src={`${BASE}loader-phare.webp`} alt="" /></div>
-          <img className="welcome-flag" src={`${BASE}territoires/finistere.svg`} alt="Drapeau du Finistère" />
+          {/* le logo GuideMe avec le feu du phare qui tourne, en médaillon ; bandes du Gwenn-ha-du sur les côtés */}
+          <span className="welcome-wing" aria-hidden="true" />
+          <div className="welcome-badge"><div className="welcome-sprite" aria-hidden="true"><img src={`${BASE}loader-phare.webp`} alt="" /></div></div>
+          <span className="welcome-wing is-right" aria-hidden="true" />
         </header>
         <div className="welcome-body">
-          <p className="welcome-hello">Demat ! Bienvenue au bout du monde.</p>
-          <h2 id="welcome-title">Connais-tu vraiment le Finistère ?</h2>
-          <p className="welcome-lead"><b>{n}</b> pépites parmi les plus spectaculaires et insolites du Penn-ar-Bed, sélectionnées avec passion.</p>
-          <ul className="welcome-types" aria-label="Types de pépites">
-            {TYPES.map((t) => <li key={t.id}><span className="welcome-pin"><TypeIcon name={t.type} size={20} /></span>{t.label}</li>)}
-          </ul>
-          <ol className="welcome-rules">
-            <li><b>1</b><span><strong>Explore la carte</strong> et ouvre les fiches : histoire, anecdotes, archives.</span></li>
-            <li><b>2</b><span><strong>Coche chaque pépite visitée</strong> : tampon « Penn-ar-Bed » garanti.</span></li>
-            <li><b>3</b><span><strong>Fais grimper ta conquête</strong> jusqu'à 100 % du Finistère.</span></li>
+          <p className="welcome-hello"><img src={`${BASE}territoires/finistere.svg`} alt="" />Demat ! Bienvenue au bout du monde</p>
+          <h2 id="welcome-title">Connais-tu vraiment le Finistère ?</h2>
+          <p className="welcome-lead"><b>{n} pépites</b> spectaculaires et insolites du Penn-ar-Bed, sélectionnées avec passion.</p>
+          <div className="welcome-carousel" aria-label="Types de pépites">
+            {TYPES.map((t, i) => {
+              let d = i - cur; if (d > L / 2) d -= L; if (d < -L / 2) d += L;
+              return (
+                <span key={t.id} className={`welcome-type ${d === 0 ? 'is-on' : ''}`} style={{ '--d': d, opacity: Math.abs(d) > 2 ? 0 : 1 }}>
+                  <span className="welcome-pin"><TypeIcon name={t.type} size={d === 0 ? 26 : 18} /></span>
+                  <em>{t.label}</em>
+                </span>
+              );
+            })}
+          </div>
+          <ol className="welcome-steps">
+            <li><b>1</b><span>Explore<br />la carte</span></li>
+            <li><b>2</b><span>Coche<br />tes visites</span></li>
+            <li><b>3</b><span>Vise<br />les 100 %</span></li>
           </ol>
-          <p className="welcome-dare">Alors, à quel point connais-tu le Penn-ar-Bed ? <span aria-hidden="true">😜</span></p>
-          <button className="welcome-cta" onClick={leave}>C'est parti !</button>
+          <button className="welcome-cta" onClick={leave}>Je relève le défi <span aria-hidden="true">😜</span></button>
           <p className="welcome-share">Partage ton score avec <b>#guidemebzh</b></p>
         </div>
       </div>
@@ -134,11 +147,12 @@ export function FiltersPage({ tag, zone, types, prots, actives, count, visitedCo
       <div className="mf-body">
         {actives.length > 0 && <div className="mf-actives">{actives.map((f) => <ActiveChip key={f.key} f={f} />)}</div>}
         {/* Mes listes : to-do et déjà visités, en tags compacts */}
+        <h3 className="mf-label">Mes listes</h3>
         <div className="mf-chips mf-lists">
-          <button className={`tag ${tag === 'wanted' ? 'is-active' : ''}`} aria-pressed={tag === 'wanted'} onClick={() => onTag(tag === 'wanted' ? null : 'wanted')}>
+          <button className={`tag mf-want ${tag === 'wanted' ? 'is-on' : ''}`} aria-pressed={tag === 'wanted'} onClick={() => onTag(tag === 'wanted' ? null : 'wanted')}>
             <Icon name="star" size={16} stroke={2.2} />Ma to-do list<span className="mf-n">{wantedCount}</span>
           </button>
-          <button className={`tag ${tag === 'visited' ? 'is-active' : ''}`} aria-pressed={tag === 'visited'} onClick={() => onTag(tag === 'visited' ? null : 'visited')}>
+          <button className={`tag mf-done ${tag === 'visited' ? 'is-on' : ''}`} aria-pressed={tag === 'visited'} onClick={() => onTag(tag === 'visited' ? null : 'visited')}>
             <Icon name="check" size={16} stroke={2.8} />Visitées<span className="mf-n">{visitedCount}</span>
           </button>
         </div>
@@ -152,15 +166,6 @@ export function FiltersPage({ tag, zone, types, prots, actives, count, visitedCo
           </div>
         </section>
         <section className="mf-sec">
-          <h3>Distinctions</h3>
-          <div className="mf-chips">
-            {prot.map((g) => {
-              const on = prots.includes(g.key);
-              return <button key={g.key} className={`tag ${on ? 'is-active' : ''}`} aria-pressed={on} onClick={() => onProts(toggle(prots, g.key))}><span className="tag-prot-logo"><Logo type={g.key} dark={on} /></span>{g.label}</button>;
-            })}
-          </div>
-        </section>
-        <section className="mf-sec">
           <h3>Territoires</h3>
           {GRANDS_PAYS.map((g) => (
             <div key={g.id} className="mf-chips">
@@ -168,6 +173,15 @@ export function FiltersPage({ tag, zone, types, prots, actives, count, visitedCo
               {g.pays.filter((r) => r.ids.some((id) => PLACES.find((p) => p.id === id))).map((r) => zoneChip(r, false))}
             </div>
           ))}
+        </section>
+        <section className="mf-sec">
+          <h3>Distinctions</h3>
+          <div className="mf-chips">
+            {prot.map((g) => {
+              const on = prots.includes(g.key);
+              return <button key={g.key} className={`tag ${on ? 'is-active' : ''}`} aria-pressed={on} onClick={() => onProts(toggle(prots, g.key))}><span className="tag-prot-logo"><Logo type={g.key} dark={on} /></span>{g.label}</button>;
+            })}
+          </div>
         </section>
       </div>
       <footer className="mf-foot">
