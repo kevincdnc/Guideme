@@ -247,5 +247,112 @@ export default {
    }
   ],
   "coverOrdered": true
+ },
+ "pointe-du-millier": {
+  "hero": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Maison_phare_de_la_pointe_du_Millier_1.jpg/1280px-Maison_phare_de_la_pointe_du_Millier_1.jpg",
+   "alt": "La maison-phare : la tour du feu est à demi encastrée dans la façade.",
+   "credit": "Calcineur, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Maison_phare_de_la_pointe_du_Millier_1.jpg"
+  },
+  "photos": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/262_Pointe_du_Millier.jpg/1280px-262_Pointe_du_Millier.jpg",
+    "caption": "La pointe du Millier et sa maison-phare au-dessus de la baie de Douarnenez",
+    "credit": "Moreau.henri, CC BY-SA 4.0, Wikimedia Commons"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/266_Pointe_du_Millier.jpg/1280px-266_Pointe_du_Millier.jpg",
+    "caption": "La pointe du Millier et la baie de Douarnenez",
+    "credit": "Moreau.henri, CC BY-SA 4.0, Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:266_Pointe_du_Millier.jpg"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/277_Maison_Feu_du_Millier.jpg/1280px-277_Maison_Feu_du_Millier.jpg",
+    "caption": "La maison-feu du Millier, allumée pour la première fois en 1881.",
+    "credit": "Moreau.henri, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:277_Maison_Feu_du_Millier.jpg"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/273_Moulin_de_Keriolet.jpg/1280px-273_Moulin_de_Keriolet.jpg",
+    "caption": "Le moulin à eau de Kériolet, restauré en 2008.",
+    "credit": "Moreau.henri, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:273_Moulin_de_Keriolet.jpg"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/270_Moulin_de_Keriolet.jpg/1280px-270_Moulin_de_Keriolet.jpg",
+    "caption": "Les engrenages du moulin de Kériolet.",
+    "credit": "Moreau.henri, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:270_Moulin_de_Keriolet.jpg"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Bag_sant_Konogan_01.jpg/1280px-Bag_sant_Konogan_01.jpg",
+    "caption": "Le bateau de pierre de saint Conogan, couché sur la lande.",
+    "credit": "Yann Gwilhoù, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bag_sant_Konogan_01.jpg"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Barque_de_St_Conogan.JPG/1280px-Barque_de_St_Conogan.JPG",
+    "caption": "La « barque » de saint Conogan : huit mètres de granit, une vingtaine de tonnes.",
+    "credit": "Raphodon, CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Barque_de_St_Conogan.JPG"
+   }
+  ],
+  "coverOrdered": true
+ },
+ "reserve-cap-sizun": {
+  "hero": {
+   "src": "photos/studio/reserve-cap-sizun-2240787bfc.webp",
+   "alt": "18020152094_3a9b612187_b",
+   "credit": "Photo fournie par GuideMe.bzh"
+  },
+  "photos": [
+   {
+    "src": "photos/studio/reserve-cap-sizun-931798c894.webp",
+    "caption": "1200x680",
+    "credit": "Photo fournie par GuideMe.bzh"
+   },
+   {
+    "src": "photos/studio/reserve-cap-sizun-2db742746a.webp",
+    "caption": "MjAyMTA4ZGI4ZDNhZGNhNmM4ZjQyN2ZmMjMwZWQwNWVkNTA5YWY",
+    "credit": "Photo fournie par GuideMe.bzh"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/397_Goulien.jpg/1280px-397_Goulien.jpg",
+    "caption": "Les hautes falaises de Goulien, couvertes de lande, plongent dans la mer d'Iroise",
+    "credit": "Moreau.henri, CC BY-SA 4.0, Wikimedia Commons"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/388_Goulien.jpg/1280px-388_Goulien.jpg",
+    "caption": "Lande fleurie et falaises près de « Ti Félix », à Goulien.",
+    "credit": "Moreau.henri, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:388_Goulien.jpg"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/382_Goulien.jpg/1280px-382_Goulien.jpg",
+    "caption": "Les falaises de Goulien, entre le vallon de Kerisit et « Ti Félix ».",
+    "credit": "Moreau.henri, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:382_Goulien.jpg"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/392_Goulien.jpg/1280px-392_Goulien.jpg",
+    "caption": "Les falaises entre Ménez Kermaden et la pointe de Penharn.",
+    "credit": "Moreau.henri, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:392_Goulien.jpg"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/528_Beuzec-Cap-Sizun.jpg/1280px-528_Beuzec-Cap-Sizun.jpg",
+    "caption": "Îlots rocheux et falaises de la côte nord du Cap Sizun.",
+    "credit": "Moreau.henri, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:528_Beuzec-Cap-Sizun.jpg"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/455_Beuzec-Cap-Sizun.jpg/1280px-455_Beuzec-Cap-Sizun.jpg",
+    "caption": "Un îlot rocheux au pied des falaises de la côte nord.",
+    "credit": "Moreau.henri, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:455_Beuzec-Cap-Sizun.jpg"
+   }
+  ],
+  "coverOrdered": true
  }
 };
