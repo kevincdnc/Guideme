@@ -90,66 +90,6 @@ const stepsLine = (d) => `<div style="position:relative;width:100%;display:grid;
   <span style="position:absolute;top:-6px;right:calc(50% - 34px);width:20px;height:20px;border-radius:50%;background:var(--y);color:#111;display:grid;place-items:center;font:400 10px var(--brand);border:2px solid ${d ? '#0d0d0d' : '#fff'}">${i + 1}</span>
   <span style="font-size:12.5px;line-height:1.25;color:${d ? 'rgba(255,255,255,.55)' : '#777'}"><b style="color:${d ? '#fff' : '#111'};font-weight:600">${a}</b><br>${b}</span></div>`).join('')}</div>`;
 
-// v5 : base N2 — logo à gauche, « Demat ! 👋 » en Inter à droite, titre aligné à gauche avec surlignage jaune, cartes sombres
-const head5 = `<div style="display:flex;justify-content:space-between;align-items:center;width:100%">${LOGO}<span style="font:700 16px var(--font)">Demat ! <span class="w" style="display:inline-block;transform:rotate(-8deg)">👋</span></span></div>`;
-const TITLE5 = `<h2 class="h1" style="font-size:30px;line-height:1.08;text-align:left">Connais-tu<br>vraiment<br><span style="display:inline-flex;align-items:center;gap:8px;background:var(--y);color:#111;padding:0 9px 2px;border-radius:8px;transform:rotate(-1.5deg);box-shadow:3px 3px 0 rgba(255,255,255,.92)">le Finistère ? <img src="${B}territoires/finistere.svg" style="height:20px;border-radius:3px;box-shadow:0 1px 3px rgba(0,0,0,.35)" alt=""></span></h2>`;
-const LEAD5 = '<p class="lead" style="text-align:left;max-width:none"><b>32 pépites</b> spectaculaires et insolites du Penn-ar-Bed, sélectionnées avec passion.</p>';
-// cartes inclinées sombres : 3 styles
-const darkCards = (st) => `<div style="position:relative;width:100%;height:136px">${STEPS.map(([a, b], i) => {
-  const base = `position:absolute;top:${[10, 0, 12][i]}px;left:calc(${i * 33.3}% + ${[2, 4, 6][i]}px);width:98px;transform:rotate(${[-5, 2, 6][i]}deg);border-radius:13px;padding:11px 6px 9px;display:flex;flex-direction:column;align-items:center;gap:7px;color:#fff;`;
-  const look = st === 'a' ? 'background:#1a1a1a;border:2px solid var(--y);box-shadow:3px 3px 0 var(--y);'
-    : st === 'b' ? 'background:#161616;border:1.5px solid rgba(255,255,255,.16);box-shadow:4px 4px 0 #000, 0 10px 24px rgba(0,0,0,.5);'
-    : 'background:linear-gradient(160deg,#262626,#141414);border:1px solid rgba(255,255,255,.12);box-shadow:0 12px 26px rgba(0,0,0,.55), inset 0 1px 0 rgba(255,255,255,.08);';
-  const num = st === 'c' ? `<span style="position:absolute;top:8px;left:9px;font:400 11px var(--brand);color:var(--y)">${i + 1}</span>`
-    : `<span style="position:absolute;top:-11px;left:-9px;width:24px;height:24px;border-radius:50%;background:var(--y);color:#111;border:2.5px solid #0d0d0d;display:grid;place-items:center;font:400 11px var(--brand)">${i + 1}</span>`;
-  return `<div style="${base}${look}">${num}${ill(i, 48, '#fff')}<span style="font:700 11.5px/1.2 var(--font)">${a}<br><span style="font-weight:500;color:rgba(255,255,255,.6)">${b}</span></span></div>`; }).join('')}</div>`;
-function page5(st, glow) {
-  return `<div class="card dark">${glow}<div class="in" style="align-items:stretch;text-align:left">
-    ${head5}
-    <div class="sp"></div>${TITLE5}
-    <div style="margin-top:14px">${LEAD5}</div>
-    <div class="sp"></div>${darkCards(st)}
-    <div class="sp"></div><div style="text-align:center">${typeRow()}</div>
-    <div class="sp"></div><div style="text-align:center">${END()}</div></div></div>`;
-}
-const HALO = '<div style="position:absolute;left:-80px;right:-80px;top:-40px;height:330px;background:radial-gradient(closest-side,rgba(255,185,0,.16),transparent)"></div>';
-const W1 = () => page5('a', HALO);
-const W2 = () => page5('b', HALO);
-const W3 = () => page5('c', HALO + '<div style="position:absolute;left:-60px;right:-60px;top:430px;height:260px;background:radial-gradient(closest-side,rgba(255,185,0,.1),transparent)"></div>');
-document.getElementById('root').innerHTML = { 1: W1, 2: W2, 3: W3 }[V]();
-</script>
-<script>
-const B = '../../public/';
-const V = new URLSearchParams(location.search).get('v') || '1';
-
-const tIcon = (k, s) => `<svg viewBox="0 0 48 48" width="${s}" height="${s}" fill="none">${(TYPE_ICONS[k] || '').replace(/__U__/g, k + s)}</svg>`;
-const typeRow = () => `<div class="typerow">${['nature', 'prehistoire', 'phare', 'histoire', 'plage'].map((k, i) => `<span class="pin ${i === 2 ? 'big' : ''}">${tIcon(k, i === 2 ? 32 : 24)}</span>`).join('')}</div><div class="typelab">Phares</div>`;
-const LOGO = '<img class="logo" src="../../src/assets/logo-guideme.svg" alt="GuideMe.bzh">';
-const FLAG = `<img src="${B}territoires/finistere.svg" alt="Drapeau du Finistère">`;
-const CK = '<svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
-const ARR = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
-const ring = (s, sw, txtCol) => { const r = (s - sw) / 2; return `<span class="ring" style="width:${s}px;height:${s}px"><svg width="${s}" height="${s}"><circle cx="${s/2}" cy="${s/2}" r="${r}" fill="none" stroke="#22c55e" stroke-width="${sw}"/></svg><b style="color:${txtCol}">100<small style="font-size:.55em">%</small></b></span>`; };
-const ill = (i, s, ringTxt = '#fff') => i === 0 ? `<span class="map" style="display:block;width:${s}px;height:${s}px;border-radius:${s / 4}px"></span>`
-  : i === 1 ? `<span style="position:relative;display:grid;place-items:center;width:${s}px;height:${s}px"><span class="stamp" style="transform:rotate(-10deg) scale(${s / 48})"><b>VISITÉ</b>PENN-AR-BED</span><span class="ok" style="right:0;bottom:2px">${CK}</span></span>`
-  : ring(s, s / 9, ringTxt);
-const STEPS = [['Explore', 'la carte'], ['Coche', 'tes visites'], ['Vise', 'les 100 %']];
-const TITLE = (cls = '') => `<h2 class="h1 ${cls}">Connais-tu vraiment<br><span class="hl">le <span class="mark">Finistère</span> ? ${FLAG}</span></h2>`;
-const LEAD = '<p class="lead"><b>32 pépites</b> spectaculaires et insolites du Penn-ar-Bed, sélectionnées avec passion.</p>';
-const END = () => `<div class="cta">Je relève le défi ${ARR}</div><div class="foot">Partage ton score avec <b>#guidemebzh</b></div>`;
-const beam = '<div style="position:absolute;inset:0;background:conic-gradient(from 160deg at 50% 7%, transparent 0deg, rgba(255,185,0,.11) 14deg, transparent 30deg, transparent 330deg, rgba(255,185,0,.11) 346deg, transparent 360deg)"></div>';
-
-// Étapes, 3 styles compacts
-// a) trois colonnes séparées par des filets (comme l'exemple noir)
-const stepsCols = (d) => `<div style="width:100%;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid ${d ? 'rgba(255,255,255,.09)' : 'rgba(17,17,17,.09)'};border-bottom:1px solid ${d ? 'rgba(255,255,255,.09)' : 'rgba(17,17,17,.09)'}">${STEPS.map(([a, b], i) => `<div style="padding:13px 2px 12px;display:flex;flex-direction:column;align-items:center;gap:8px;${i ? `border-left:1px solid ${d ? 'rgba(255,255,255,.09)' : 'rgba(17,17,17,.09)'}` : ''}">${ill(i, 42, d ? '#fff' : '#111')}<span style="font-size:12.5px;line-height:1.25;color:${d ? 'rgba(255,255,255,.55)' : '#777'}"><b style="color:${d ? '#fff' : '#111'};font-weight:600">${a}</b><br>${b}</span></div>`).join('')}</div>`;
-// b) petites cartes BD inclinées (comme l'exemple blanc)
-const stepsTilt = (d) => `<div style="position:relative;width:100%;height:128px">${STEPS.map(([a, b], i) => `<div style="position:absolute;top:${[10, 0, 12][i]}px;left:calc(${i * 33.3}% + ${[2, 4, 6][i]}px);width:96px;transform:rotate(${[-5, 2, 6][i]}deg);border-radius:12px;background:#fff;color:#111;border:2.5px solid #111;box-shadow:3px 3px 0 ${d ? 'var(--y)' : '#111'};padding:10px 6px 8px;display:flex;flex-direction:column;align-items:center;gap:6px">
-  <span style="position:absolute;top:-11px;left:-9px;width:24px;height:24px;border-radius:50%;background:var(--y);border:2.5px solid #111;display:grid;place-items:center;font:400 11px var(--brand)">${i + 1}</span>${ill(i, 46, '#111')}<span style="font:700 11.5px/1.2 var(--font)">${a}<br>${b}</span></div>`).join('')}</div>`;
-// c) frise horizontale : 3 pastilles reliées par un trait pointillé jaune
-const stepsLine = (d) => `<div style="position:relative;width:100%;display:grid;grid-template-columns:repeat(3,1fr)"><span style="position:absolute;left:17%;right:17%;top:27px;height:2px;background:repeating-linear-gradient(90deg,var(--y) 0 5px,transparent 5px 10px)"></span>${STEPS.map(([a, b], i) => `<div style="position:relative;display:flex;flex-direction:column;align-items:center;gap:8px">
-  <span style="position:relative;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:${d ? '#1a1a1a' : '#fff'};border:2px solid ${d ? 'rgba(255,255,255,.14)' : '#111'};${d ? '' : 'box-shadow:2.5px 2.5px 0 #111'};overflow:hidden">${i === 0 ? '<span class="map" style="position:absolute;inset:0"></span>' : ill(i, 44, d ? '#fff' : '#111')}</span>
-  <span style="position:absolute;top:-6px;right:calc(50% - 34px);width:20px;height:20px;border-radius:50%;background:var(--y);color:#111;display:grid;place-items:center;font:400 10px var(--brand);border:2px solid ${d ? '#0d0d0d' : '#fff'}">${i + 1}</span>
-  <span style="font-size:12.5px;line-height:1.25;color:${d ? 'rgba(255,255,255,.55)' : '#777'}"><b style="color:${d ? '#fff' : '#111'};font-weight:600">${a}</b><br>${b}</span></div>`).join('')}</div>`;
-
 const DEMAT = (d, style = '') => `<div class="demat" style="${style}">Demat ! <span class="w">👋</span></div>`;
 function page(d, { top, steps, bg = '' }) {
   return `<div class="card ${d ? 'dark' : 'light'}">${bg}<div class="in">
