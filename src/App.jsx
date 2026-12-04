@@ -1664,9 +1664,27 @@ export default function App() {
               {visible.length === 0 && <p className="sidebar-empty">{emptyText({ tag, query })}</p>}
               {/* dans la liste, toucher un lieu ouvre directement sa fiche */}
               {/* du plus légendaire au moins exceptionnel, comme sur ordinateur */}
-              {visible.map((p, i) => (
-                <PlaceCard key={p.id} place={p} eager={i < 4} selected={selected === p.id} onOpen={open} onSelect={open} visited={visited.includes(p.id)} onToggleVisited={toggleVisited} wanted={wanted.includes(p.id)} onToggleWanted={toggleWanted} />
-              ))}
+              {/* rangées par pays (Léon puis Cornouaille), chaque pays précédé d'un titre discret : drapeau, nom, nombre */}
+              {(() => {
+                const card = (p, i) => <PlaceCard key={p.id} place={p} eager={i < 4} selected={selected === p.id} onOpen={open} onSelect={open} visited={visited.includes(p.id)} onToggleVisited={toggleVisited} wanted={wanted.includes(p.id)} onToggleWanted={toggleWanted} />;
+                const seen = new Set();
+                let k = 0;
+                const out = [];
+                for (const g of GRANDS_PAYS) for (const r of g.pays) {
+                  const items = visible.filter((p) => r.ids.includes(p.id));
+                  if (!items.length) continue;
+                  items.forEach((p) => seen.add(p.id));
+                  out.push(
+                    <div className="som-h" key={`h-${r.id}`}>
+                      <TerritoryFlag region={r} className="som-flag" /><span>{r.label}</span><small>{items.length}</small><span className="som-sp" /><b>{g.label}</b>
+                    </div>,
+                    ...items.map((p) => card(p, k++)),
+                  );
+                }
+                const rest = visible.filter((p) => !seen.has(p.id));
+                if (rest.length) out.push(<div className="som-h" key="h-autres"><span>Autres pépites</span><small>{rest.length}</small></div>, ...rest.map((p) => card(p, k++)));
+                return out;
+              })()}
             </div>
           )}
         </div>

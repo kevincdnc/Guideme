@@ -5330,3 +5330,13 @@ details.sources[open] > summary { margin-bottom: 8px; }
 }
 @media (max-width: 899px) { .rail-wrap .rail .place-card .pc-title { pointer-events: none !important; } }
 @media (max-width: 899px) { .rail-wrap .rail .place-card.is-selected .pc-thumb::before { content: ''; position: absolute; inset: 0; z-index: 3; border: 3px solid var(--y-500, #ffb900); border-radius: 14px; pointer-events: none; } }
+/* Liste mobile : sommaire discret par pays (version B), sans barre de séparation, grandes marges */
+@media (max-width: 899px) {
+  .sheet-list .som-h { display: flex; align-items: center; gap: 9px; margin: 28px 4px 10px; font: 600 13.5px/1.2 var(--font, 'Inter Variable', sans-serif); color: #6f6b63; }
+  .sheet-list .som-h:first-child { margin-top: 8px; }
+  .sheet-list .som-h .som-flag { width: 20px !important; height: 14px !important; border-radius: 3px; object-fit: cover; opacity: .9; flex: none; box-shadow: none !important; border: 0 !important; }
+  .sheet-list .som-h small { font-weight: 500; font-size: 12px; color: #b3b0a8; }
+  .sheet-list .som-h small::before { content: '·'; margin-right: 6px; }
+  .sheet-list .som-h .som-sp { flex: 1; }
+  .sheet-list .som-h b { font-weight: 500; font-size: 11px; color: #b3b0a8; letter-spacing: .04em; }
+}
