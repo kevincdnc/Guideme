@@ -1518,7 +1518,7 @@ export default function App() {
       )}
 
       {!desktop && !place && <ZoomBadge store={zoomStore} />}
-      {!desktop && !place && <MapFilters actives={actives} />}
+      {!desktop && !place && <MapFilters actives={actives} onMore={() => setFiltersOpen(true)} />}
       {desktop && <ZoomChip store={zoomStore} left={SIDEBAR_W + 12} markerSize={markerSize} onMarkerSize={setMarkerSize} />}
       <div className="map-tools">
         <div className="tool-group">

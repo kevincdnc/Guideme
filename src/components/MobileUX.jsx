@@ -5,7 +5,7 @@ import { BrandMark } from './Brand.jsx';
 import Icon from './Icon.jsx';
 import TypeIcon from './TypeIcon.jsx';
 import { TerritoryFlag } from './Territory.jsx';
-import { Logo, LogoMono, PROT_GROUPS, protKeysOf } from './Protections.jsx';
+import { Logo, PROT_GROUPS, protKeysOf } from './Protections.jsx';
 import { PLACES, TAGS, GRANDS_PAYS } from '../data/placesLight.js';
 
 const BASE = import.meta.env.BASE_URL;
@@ -138,7 +138,7 @@ export function activeFilters({ tag, zone, types, prots, onTag, onZone, onTypes,
   if (tag === 'wanted') out.push({ key: 'wanted', label: 'To-do', icon: <Icon name="star" size={14} stroke={2.2} />, remove: () => onTag(null) });
   if (zr) out.push({ key: `zone-${zr.id}`, label: zr.label, icon: <span className="tag-zone-flag"><TerritoryFlag region={zr} /></span>, remove: () => onZone(null) });
   types.forEach((id) => { const t = TAGS.find((x) => x.id === id); if (t) out.push({ key: `type-${id}`, label: t.label, icon: <TypeIcon name={t.type} size={15} />, remove: () => onTypes(types.filter((x) => x !== id)) }); });
-  prots.forEach((k) => { const g = PROT_GROUPS.find((x) => x.key === k); if (g) out.push({ key: `prot-${k}`, label: g.label, icon: <span className="tag-prot-logo is-mono"><LogoMono type={k === 'mh' ? 'mh-classe' : k} /></span>, remove: () => onProts(prots.filter((x) => x !== k)) }); });
+  prots.forEach((k) => { const g = PROT_GROUPS.find((x) => x.key === k); if (g) out.push({ key: `prot-${k}`, label: g.label, icon: <span className="tag-prot-logo is-color"><Logo type={k === 'mh' ? 'mh-classe' : k} dark /></span>, remove: () => onProts(prots.filter((x) => x !== k)) }); });
   return out;
 }
 
@@ -148,10 +148,22 @@ const ActiveChip = ({ f }) => (
   </button>
 );
 
-// Filtres actifs posés sur la carte, sous la barre GuideMe : un toucher retire le filtre
-export function MapFilters({ actives }) {
+// Filtres actifs posés sur la carte, sous la barre GuideMe : un toucher retire le filtre.
+// Au-delà de 2 filtres, le 3e tag devient « +N » et ouvre la page des filtres
+export function MapFilters({ actives, onMore }) {
   if (!actives.length) return null;
-  return <div className="map-filters" role="toolbar" aria-label="Filtres actifs">{actives.map((f) => <ActiveChip key={f.key} f={f} />)}</div>;
+  const many = actives.length > 2;
+  const shown = many ? actives.slice(0, 2) : actives;
+  return (
+    <div className="map-filters" role="toolbar" aria-label="Filtres actifs">
+      {shown.map((f) => <ActiveChip key={f.key} f={f} />)}
+      {many && (
+        <button className="tag is-active mf-chip mf-more" onClick={onMore} aria-label={`${actives.length - 2} autre${actives.length - 2 > 1 ? 's' : ''} filtre${actives.length - 2 > 1 ? 's' : ''} : ouvrir les filtres`}>
+          <Icon name="plus" size={14} stroke={2.6} />{actives.length - 2}
+        </button>
+      )}
+    </div>
+  );
 }
 
 // Ligne du panneau : phrase mise à jour avec les filtres (une ligne) + bouton « Filtrer » avec pastille

@@ -5497,3 +5497,15 @@ details.sources[open] > summary { margin-bottom: 8px; }
   .terr-col-big > button.is-on .progress-outline-track { stroke: #d4d4d4; }
 }
 .map.is-focus .gm-marker:not(.is-focus-hit) { opacity: .1 !important; }
+
+/* Tags noirs (filtres actifs) : logos des distinctions en couleur vive, lisibles sur le noir */
+.mf-chip .tag-prot-logo.is-color { width: 17px !important; height: 17px !important; }
+.mf-chip .tag-prot-logo.is-color .prot-logo, .mf-chip .tag-prot-logo.is-color svg { width: 17px !important; height: 17px !important; display: block; filter: none !important; }
+/* « +N » : autres filtres, ouvre la page des filtres */
+.map-filters .mf-chip.mf-more { gap: 2px !important; padding: 0 12px 0 9px !important; font-variant-numeric: tabular-nums; font-weight: 700; }
+
+/* Ligne du panneau : chiffre et texte à la taille du bouton « Filtrer » (14 px), 1 px de moins entre les deux */
+@media (max-width: 899px) {
+  .sheet-row-txt { font-size: 14px !important; }
+  .sheet-row-txt b { font-size: 14px !important; margin-right: 1px !important; }
+}
