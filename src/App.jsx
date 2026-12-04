@@ -1,5 +1,5 @@
 import { seoTitle, seoDescription } from './data/seo.js';
-import { lazy, memo, Suspense, useCallback, useEffect, useId, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { lazy, memo, startTransition, Suspense, useCallback, useEffect, useId, useLayoutEffect, useMemo, useRef, useState } from 'react';
 // Carte chargée à part (maplibre pèse ~800 Ko) : elle ne bloque pas l'affichage des fiches
 const MapView = lazy(() => import('./components/MapView.jsx'));
 // Fiche : chargée à part (avec le contenu complet des lieux), seulement quand on en ouvre une
@@ -138,16 +138,34 @@ function BreizhStamp({ animate }) {
 const PlaceCard = memo(function PlaceCard({ place, selected, onOpen, onSelect, visited, onToggleVisited, wanted, onToggleWanted, eager = false, big = false }) {
   const soon = !place.available;
   // Animation du tampon seulement au moment où l'on coche (pas au chargement)
+  // La coche s'affiche tout de suite (état local), la mise à jour du reste de l'appli (carte, compteurs) suit
+  // en arrière-plan ; l'animation s'arrête à sa vraie fin (animationend), avec un filet de sécurité
   const [justDone, setJustDone] = useState(false);
-  useEffect(() => { if (!justDone) return undefined; const t = setTimeout(() => setJustDone(false), 900); return () => clearTimeout(t); }, [justDone]);
+  const cardRef = useRef(null);
+  useEffect(() => {
+    if (!justDone) return undefined;
+    const el = cardRef.current;
+    const end = (e) => { if (e.target === el && e.animationName === 'cardV3') setJustDone(false); };
+    el?.addEventListener('animationend', end);
+    const t = setTimeout(() => setJustDone(false), 2200);
+    return () => { el?.removeEventListener('animationend', end); clearTimeout(t); };
+  }, [justDone]);
+  const done = visited || justDone;
+  const toggleDone = (e) => {
+    e.stopPropagation();
+    if (done) { setJustDone(false); onToggleVisited(place.id); return; }
+    setJustDone(true);
+    startTransition(() => onToggleVisited(place.id));
+  };
   // 1er clic : met le lieu en avant sur la carte ; 2e clic (ou clic sur le titre) : ouvre la fiche
   const activate = () => (soon || !selected ? onSelect(place.id) : onOpen(place.id));
   return (
     <div
       role="button"
       tabIndex={0}
-      className={`place-card ${soon ? 'is-soon' : ''} ${selected ? 'is-selected' : ''} ${visited ? 'is-visited' : ''}`}
+      className={`place-card ${soon ? 'is-soon' : ''} ${selected ? 'is-selected' : ''} ${done ? 'is-visited' : ''} ${justDone ? 'is-stamping' : ''}`}
       data-id={place.id}
+      ref={cardRef}
       onClick={activate}
       onKeyDown={(e) => e.target === e.currentTarget && (e.key === 'Enter' || e.key === ' ') && (e.preventDefault(), activate())}
       aria-label={soon ? `${place.shortTitle}, bientôt disponible` : selected ? `Ouvrir le guide : ${place.shortTitle}` : `Voir ${place.shortTitle} sur la carte`}
@@ -173,15 +191,15 @@ const PlaceCard = memo(function PlaceCard({ place, selected, onOpen, onSelect, v
             <Icon name="star" size={15} stroke={2} />
             <span className="pc-tip" aria-hidden="true">{wanted ? 'Dans ma to-do list · retirer' : 'Ajouter à ma to-do list'}</span>
           </button>
-          {visited && <BreizhStamp animate={justDone} />}
+          {done && <BreizhStamp animate={justDone} />}
           <button
-            className={`pc-flag pc-flag--done ${visited ? 'is-on' : ''}`}
-            onClick={(e) => { e.stopPropagation(); if (!visited) setJustDone(true); onToggleVisited(place.id); }}
-            aria-pressed={!!visited}
-            aria-label={visited ? `${place.shortTitle} : déjà visité (retirer)` : `Marquer ${place.shortTitle} comme déjà visité`}
+            className={`pc-flag pc-flag--done ${done ? 'is-on' : ''}`}
+            onClick={toggleDone}
+            aria-pressed={done}
+            aria-label={done ? `${place.shortTitle} : déjà visité (retirer)` : `Marquer ${place.shortTitle} comme déjà visité`}
           >
             <svg className="pc-check-draw" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" pathLength="1" /></svg>
-            <span className="pc-tip" aria-hidden="true">{visited ? 'Déjà visité · retirer' : 'Déjà visité'}</span>
+            <span className="pc-tip" aria-hidden="true">{done ? 'Déjà visité · retirer' : 'Déjà visité'}</span>
           </button>
         </span>
       )}

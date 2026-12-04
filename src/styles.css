@@ -5352,7 +5352,7 @@ details.sources[open] > summary { margin-bottom: 8px; }
 @media (hover: none) {
   .pc-tip { display: none !important; }
   .pc-flag { touch-action: manipulation; }
-  .pc-flag:hover { color: inherit; border-color: var(--line); }
+  .pc-flag:not(.is-on):hover { color: inherit; border-color: var(--line); }
 }
 /* Un seul jaune de marque pour les textes mis en avant (médailles, « Effacer les filtres »…) : celui du logo,
    un peu plus orangé pour rester lisible sur fond clair */
@@ -5427,3 +5427,28 @@ details.sources[open] > summary { margin-bottom: 8px; }
   .lg-fig { position: static; margin: -6px -6px 14px; }
   .lg-fig img { aspect-ratio: 16 / 10; object-position: 40% 35%; }
 }
+
+/* Accueil : aucun défilement (le halo ::after débordait de 26 px), cartes d'étapes rapprochées des types,
+   +20 % d'espace entre le titre et sa description, drapeau du Finistère +15 % pour s'aligner sur l'emoji */
+.wl-card { overflow: hidden !important; }
+.wl-card::after { top: auto; bottom: 0; }
+.wl-card > .wl-sp-steps { flex-grow: .2 !important; }
+.wl-lead { margin-top: 34px; }
+@media (max-height: 700px) { .wl-lead { margin-top: 22px; } }
+@media (max-height: 620px) { .wl-lead { margin-top: 14px; } }
+@media (max-width: 899px) and (max-height: 620px) { .wl-lead { margin-top: 12px; } }
+.wl-hello img { height: 15px; }
+.wl-steps { margin-bottom: -6px; }
+
+/* Coche « visité » : animation pilotée par une classe explicite (.is-stamping) posée par la carte,
+   sans dépendre de :has() (mal réévalué par Safari iOS quand on coche plusieurs cartes de suite) */
+.place-card.is-stamping .pc-stamp { animation: stampV3 .8s linear .45s both !important; }
+.place-card.is-stamping .pc-stamp svg { animation: stampFadeIn .5s ease-out .45s both; }
+.place-card.place-card.is-stamping { animation: cardV3 .8s linear .45s both !important; }
+.rail-wrap.is-list .sheet-list .place-card.place-card.is-stamping.is-stamping { animation: cardV3 .8s linear .45s both !important; }
+.place-card.is-stamping .pc-flag--done.is-on.is-on { animation: todoRound .24s cubic-bezier(.3,.7,.3,1.2) both !important; }
+.place-card.is-stamping .pc-flag--done.is-on .pc-check-draw path { stroke-dasharray: 1; stroke-dashoffset: 1; animation: todoDraw .24s cubic-bezier(.4,0,.2,1) .1s forwards; }
+/* La coche cochée reste blanche, même si le doigt « survole » encore le bouton sur iPhone */
+.place-card .pc-flag--done.is-on, .place-card .pc-flag--done.is-on:hover { color: #fff !important; }
+/* Pas de rétrécissement au toucher pendant l'animation (il se cumulait avec l'enfoncement de la carte) */
+.place-card.is-stamping:active, .place-card.is-stamping .pc-flag:active { transform: none; }
