@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Popup d'accueil v3 : carnet de voyage</title>
+<!-- Maquettes mobile, base « Carnet de voyage ». ?v=1..4 (1-2 fond blanc, 3-4 fond noir) -->
+<style>
+@font-face { font-family: 'Mochiy Pop One'; src: url(../timeline/fonts/mochiy-pop-one-latin-400-normal.woff2) format('woff2'); }
+@font-face { font-family: 'Rubik Variable'; src: url(../timeline/fonts/rubik-latin-wght-normal.woff2) format('woff2'); font-weight: 300 900; }
+@font-face { font-family: 'Inter Variable'; src: url(../timeline/fonts/inter-latin-wght-normal.woff2) format('woff2'); font-weight: 100 900; }
+:root { --y: #ffb900; --y2: #ffd24d; --y7: #b98200; --g6: #16a34a; --font: 'Inter Variable', system-ui, sans-serif; --brand: 'Mochiy Pop One', sans-serif; --title: 'Rubik Variable', sans-serif; }
+* { box-sizing: border-box; }
+body { margin: 0; width: 390px; height: 844px; overflow: hidden; font: 14px/1.4 var(--font); -webkit-font-smoothing: antialiased; position: relative;
+  background: #b9dbf6 url(../../public/map-preview.webp) 40% 40% / 760px auto no-repeat; }
+.scrim { position: absolute; inset: 0; background: rgba(5,5,5,.6); backdrop-filter: blur(4px); }
+.card { position: absolute; left: 10px; right: 10px; top: 10px; bottom: 10px; border-radius: 26px; overflow: hidden; display: flex; flex-direction: column; padding: 20px 20px 18px; }
+.light { background: #fffdf7; color: #111; box-shadow: 0 30px 80px rgba(0,0,0,.45); }
+.dark { background: #0d0d0d; color: #fff; box-shadow: 0 30px 80px rgba(0,0,0,.55), inset 0 0 0 1px rgba(255,255,255,.07); }
+svg { display: block; }
+.top { display: flex; justify-content: space-between; align-items: center; }
+.logo-chip { display: inline-flex; padding: 8px 12px; border-radius: 11px; background: #111; }
+.dark .logo-chip { background: none; padding: 0; }
+.logo { height: 21px; display: block; }
+.hi { display: inline-flex; align-items: center; gap: 7px; font: 700 14px var(--font); }
+.hi img { height: 16px; border-radius: 2px; }
+.h1 { margin: 0; font: 800 30px/1.06 var(--title); letter-spacing: -.025em; }
+.hl { display: inline-block; background: var(--y); color: #111; padding: 0 8px 2px; border-radius: 8px; transform: rotate(-1.5deg); box-shadow: 3px 3px 0 #111; }
+.dark .hl { box-shadow: 3px 3px 0 rgba(255,255,255,.9); }
+.lead { margin: 0; font-size: 15px; line-height: 1.45; color: #555; }
+.dark .lead { color: rgba(255,255,255,.65); }
+.lead b { color: #111; font-weight: 700; }
+.dark .lead b { color: #fff; }
+/* petites cartes du carnet */
+.tc { position: absolute; width: 104px; border-radius: 14px; background: #fff; color: #111; border: 2.5px solid #111; box-shadow: 4px 4px 0 #111; }
+.dark .tc { box-shadow: 4px 4px 0 var(--y); }
+.tc .ill { height: 88px; border-bottom: 2.5px solid #111; position: relative; display: grid; place-items: center; overflow: hidden; border-radius: 11px 11px 0 0; }
+.tc .tx { padding: 8px 9px 10px; }
+.tc .tx b { display: block; font: 400 10px var(--brand); color: var(--y7); letter-spacing: .04em; }
+.tc .tx strong { display: block; font: 700 13px/1.15 var(--title); hyphens: auto; margin-top: 2px; }
+.tc .tx small { display: block; font-size: 11px; line-height: 1.3; color: #666; margin-top: 3px; }
+.num { position: absolute; top: -13px; left: -11px; z-index: 2; width: 30px; height: 30px; border-radius: 50%; background: var(--y); border: 2.5px solid #111; display: grid; place-items: center; font: 400 14px var(--brand); color: #111; }
+.tape { position: absolute; top: -9px; left: 50%; width: 54px; height: 18px; margin-left: -27px; z-index: 2; background: rgba(255,214,90,.85); transform: rotate(-4deg); box-shadow: 0 1px 2px rgba(0,0,0,.15); }
+.map { background: #a9d3f5 url(../../public/map-preview.webp) 38% 46% / 200% auto no-repeat; }
+.stampbg { background: radial-gradient(circle at 30% 30%, #f6fbf7, #e7f4ea); }
+.stamp { display: inline-flex; flex-direction: column; align-items: center; padding: 5px 9px 4px; border: 2.5px solid #1f9d55; border-radius: 7px; color: #1f9d55; transform: rotate(-11deg);
+  font: 400 7.5px/1.1 var(--brand); letter-spacing: .04em; box-shadow: inset 0 0 0 2px #f3fbf5, inset 0 0 0 3.5px rgba(31,157,85,.45); background: rgba(255,255,255,.6); }
+.stamp b { font: 400 15px/1 var(--brand); }
+.ok { position: absolute; right: 12px; bottom: 10px; width: 26px; height: 26px; border-radius: 50%; background: var(--g6); display: grid; place-items: center; border: 2px solid #fff; }
+.ringbg { background: #111; }
+.ring { position: relative; display: grid; place-items: center; }
+.ring svg { position: absolute; inset: 0; }
+.ring b { position: relative; font: 400 16px var(--brand); color: #fff; }
+.pin { width: 42px; height: 42px; border-radius: 50%; background: #fff; color: #111; display: grid; place-items: center; border: 2.5px solid #111; box-shadow: 2.5px 2.5px 0 #111; flex: none; }
+.dark .pin { box-shadow: 2.5px 2.5px 0 rgba(255,255,255,.35); }
+.pin.big { width: 58px; height: 58px; background: var(--y); box-shadow: 3px 3px 0 #111, 0 0 0 7px rgba(255,185,0,.18); }
+.typerow { display: flex; align-items: center; justify-content: center; gap: 10px; }
+.typerow .pin:nth-child(1), .typerow .pin:nth-child(5) { transform: scale(.74); opacity: .5; }
+.typerow .pin:nth-child(2), .typerow .pin:nth-child(4) { transform: scale(.88); }
+.typelab { text-align: center; margin-top: 8px; font: 700 11.5px var(--font); letter-spacing: .16em; text-transform: uppercase; color: var(--y7); }
+.dark .typelab { color: var(--y); }
+.cta { height: 56px; border-radius: 16px; display: flex; align-items: center; justify-content: center; gap: 10px; font: 700 17px var(--font); }
+.light .cta { background: #111; color: #fff; box-shadow: 0 5px 0 var(--y); }
+.dark .cta { background: linear-gradient(180deg, var(--y2), var(--y)); color: #111; box-shadow: 0 5px 0 var(--y7), 0 14px 28px rgba(255,185,0,.25); }
+.foot { margin-top: 12px; text-align: center; font-size: 12px; color: #999; }
+.foot b { color: #111; }
+.dark .foot { color: rgba(255,255,255,.4); } .dark .foot b { color: #fff; }
+.dots { background-image: radial-gradient(rgba(17,17,17,.08) 1px, transparent 1px); background-size: 14px 14px; }
+.dark.dots { background-image: radial-gradient(rgba(255,255,255,.06) 1px, transparent 1px); }
+</style></head>
+<body><div class="scrim"></div><div id="root"></div>
+<script src="type-icons.js"></script>
+<script>
+const B = '../../public/';
+const V = new URLSearchParams(location.search).get('v') || '1';
+const tIcon = (k, s) => `<svg viewBox="0 0 48 48" width="${s}" height="${s}" fill="none">${(TYPE_ICONS[k] || '').replace(/__U__/g, k + s)}</svg>`;
+const typeRow = () => `<div class="typerow">${['nature', 'prehistoire', 'phare', 'histoire', 'plage'].map((k, i) => `<span class="pin ${i === 2 ? 'big' : ''}">${tIcon(k, i === 2 ? 32 : 24)}</span>`).join('')}</div><div class="typelab">Phares · 19 à découvrir</div>`;
+const CK = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+const ARR = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+const ring = (s, sw) => { const r = (s - sw) / 2; return `<span class="ring" style="width:${s}px;height:${s}px"><svg width="${s}" height="${s}"><circle cx="${s/2}" cy="${s/2}" r="${r}" fill="none" stroke="#22c55e" stroke-width="${sw}"/></svg><b>100<small style="font-size:.55em">%</small></b></span>`; };
+const head = (dark) => `<div class="top"><span class="logo-chip"><img class="logo" src="../../src/assets/logo-guideme.svg" alt="GuideMe.bzh"></span><span class="hi"><img src="${B}territoires/finistere.svg" alt="">Demat ! 👋</span></div>`;
+// Les 3 étapes du carnet, textes plus engageants
+const STEPS = [
+  { k: 'Étape 1', t: 'Repère tes pépites', d: 'Phares, menhirs, criques : tout est sur la carte.', ill: '<div class="ill map"></div>' },
+  { k: 'Étape 2', t: 'Collectionne les tampons', d: 'Coche chaque pépite visitée.', ill: `<div class="ill stampbg"><span class="stamp"><b>VISITÉ</b>PENN-AR-BED</span><span class="ok">${CK}</span></div>` },
+  { k: 'Étape 3', t: 'Conquiers le bout du monde', d: 'Vise les 100 % du Finistère.', ill: `<div class="ill ringbg">${ring(64, 7)}</div>` },
+];
+const tc = (s, i, style, deco = 'num') => `<div class="tc" style="${style}">${deco === 'num' ? `<span class="num">${i + 1}</span>` : '<span class="tape"></span>'}${s.ill}<div class="tx"><b>${s.k.toUpperCase()}</b><strong>${s.t}</strong><small>${s.d}</small></div></div>`;
+const TITLE = (size = 30) => `<h2 class="h1" style="font-size:${size}px">Connais-tu<br>vraiment<br><span class="hl">le Finistère ?</span></h2>`;
+const LEAD = '<p class="lead"><b>32 pépites</b> spectaculaires et insolites du Penn-ar-Bed, sélectionnées avec passion.</p>';
+
+// 1 · Blanc, cartes inclinées (version polish de l'original) : illustration pleine largeur, numéros, ombres BD
+function v1() {
+  return `<div class="card light dots">${head()}
+    <div style="margin-top:22px">${TITLE()}</div><div style="margin-top:12px">${LEAD}</div>
+    <div style="position:relative;height:262px;margin-top:20px">
+      ${tc(STEPS[0], 0, 'left:2px;top:16px;transform:rotate(-5deg)')}${tc(STEPS[1], 1, 'left:113px;top:0;transform:rotate(2deg);z-index:2')}${tc(STEPS[2], 2, 'left:224px;top:20px;transform:rotate(6deg)')}</div>
+    <div style="margin-top:6px">${typeRow()}</div>
+    <div style="margin-top:auto"><div class="cta">Je relève le défi ${ARR}</div><div class="foot">Partage ton score avec <b>#guidemebzh</b></div></div></div>`;
+}
+// 2 · Blanc, carte héros pleine largeur pour « Repère tes pépites », les 2 autres en dessous côte à côte (scotchées)
+function v2() {
+  const big = `<div class="tc" style="position:relative;width:100%;transform:rotate(-1.5deg)"><span class="tape" style="left:20%"></span><span class="tape" style="left:80%;transform:rotate(5deg)"></span><div class="ill map" style="height:176px;background-size:120% auto;background-position:40% 42%"><span class="pin big" style="position:absolute;left:52%;top:64px;width:48px;height:48px">${tIcon('phare', 26)}</span></div><div class="tx" style="display:flex;align-items:center;gap:10px"><span class="num" style="position:static;flex:none">1</span><div><strong>${STEPS[0].t}</strong><small>${STEPS[0].d}</small></div></div></div>`;
+  const small = (i, r) => `<div class="tc" style="position:relative;width:auto;flex:1;transform:rotate(${r}deg)"><span class="num" style="top:-12px;left:-8px">${i + 1}</span>${STEPS[i].ill.replace('class="ill', 'style="height:104px" class="ill')}<div class="tx"><strong style="font-size:13.5px">${STEPS[i].t}</strong></div></div>`;
+  return `<div class="card light">${head()}
+    <div style="margin-top:20px">${TITLE(28)}</div><div style="margin-top:10px">${LEAD}</div>
+    <div style="margin-top:22px;padding:0 4px">${big}</div>
+    <div style="display:flex;gap:14px;margin-top:20px;padding:0 4px">${small(1, 2.5)}${small(2, -2)}</div>
+    <div style="margin-top:auto"><div class="cta">Je relève le défi ${ARR}</div><div class="foot">Partage ton score avec <b>#guidemebzh</b></div></div></div>`;
+}
+// 3 · Noir, cartes inclinées blanches qui ressortent, ombre BD jaune, halo du phare derrière le titre
+function v3() {
+  return `<div class="card dark dots"><div style="position:absolute;left:-60px;top:40px;width:300px;height:300px;background:radial-gradient(closest-side,rgba(255,185,0,.18),transparent)"></div>
+    <div style="position:relative;display:flex;flex-direction:column;height:100%">${head(true)}
+    <div style="margin-top:24px">${TITLE()}</div><div style="margin-top:12px">${LEAD}</div>
+    <div style="position:relative;height:262px;margin-top:22px">
+      ${tc(STEPS[0], 0, 'left:2px;top:16px;transform:rotate(-5deg)')}${tc(STEPS[1], 1, 'left:113px;top:0;transform:rotate(2deg);z-index:2')}${tc(STEPS[2], 2, 'left:224px;top:20px;transform:rotate(6deg)')}</div>
+    <div style="margin-top:6px">${typeRow()}</div>
+    <div style="margin-top:auto"><div class="cta">Je relève le défi ${ARR}</div><div class="foot">Partage ton score avec <b>#guidemebzh</b></div></div></div></div>`;
+}
+// 4 · Noir, carte héros + polaroids scotchés, CTA jaune ; le plus « carnet » et le plus engageant
+function v4() {
+  const big = `<div class="tc" style="position:relative;width:100%;transform:rotate(-1.5deg)"><span class="tape" style="left:18%"></span><span class="tape" style="left:82%;transform:rotate(6deg)"></span><div class="ill map" style="height:176px;background-size:120% auto;background-position:40% 42%"><span class="pin big" style="position:absolute;left:52%;top:64px;width:48px;height:48px">${tIcon('phare', 26)}</span><span style="position:absolute;left:10px;top:10px;padding:4px 8px;border-radius:7px;background:#111;color:#fff;font:400 10px var(--brand)">32 PÉPITES</span></div><div class="tx" style="display:flex;align-items:center;gap:10px"><span class="num" style="position:static;flex:none">1</span><div><strong>${STEPS[0].t}</strong><small>${STEPS[0].d}</small></div></div></div>`;
+  const small = (i, r) => `<div class="tc" style="position:relative;width:auto;flex:1;transform:rotate(${r}deg)"><span class="num" style="top:-12px;left:-8px">${i + 1}</span>${STEPS[i].ill.replace('class="ill', 'style="height:104px" class="ill')}<div class="tx"><strong style="font-size:13.5px">${STEPS[i].t}</strong><small>${STEPS[i].d}</small></div></div>`;
+  return `<div class="card dark">${head(true)}
+    <div style="margin-top:20px">${TITLE(28)}</div><div style="margin-top:10px">${LEAD}</div>
+    <div style="margin-top:22px;padding:0 4px">${big}</div>
+    <div style="display:flex;gap:14px;margin-top:20px;padding:0 4px">${small(1, 2.5)}${small(2, -2)}</div>
+    <div style="margin-top:auto"><div class="cta">Je relève le défi ${ARR}</div><div class="foot">Partage ton score avec <b>#guidemebzh</b></div></div></div>`;
+}
+document.getElementById('root').innerHTML = { 1: v1, 2: v2, 3: v3, 4: v4 }[V]();
+</script></body></html>
