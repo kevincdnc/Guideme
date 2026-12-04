@@ -5269,3 +5269,41 @@ details.sources[open] > summary { margin-bottom: 8px; }
   body:has(.rail-wrap.is-list) .map-filters { z-index: 31; }
   .rail-wrap.is-list .sheet-list .place-card { animation: none !important; }
 }
+/* Popup de progression mobile : hauteur ajustée au contenu, drapeau à droite, croix discrète,
+   blocs de types aux marges régulières, liens aux couleurs des listes, territoires en 2 colonnes */
+@media (max-width: 899px) {
+  .progress-menu--sheet .pm-slides { transition: height .32s cubic-bezier(.32,.72,0,1); overflow-y: hidden; }
+  .progress-menu--sheet .pm-slide { max-height: calc(100dvh - 90px) !important; }
+  .pm-close { width: 28px !important; height: 28px !important; background: transparent !important; border: 0 !important; box-shadow: none !important; color: rgba(255,255,255,.45) !important; }
+  .pm-close svg { width: 14px; height: 14px; }
+  .pm-hero { display: flex !important; align-items: center; gap: 12px; }
+  .pm-hero-txt { flex: 1; min-width: 0; }
+  .pm-hero-flag { flex: none; height: 46px; width: auto; border-radius: 4px; box-shadow: 0 2px 6px rgba(0,0,0,.4); }
+  .pm-types button { display: flex !important; flex-direction: column; align-items: center; gap: 5px !important; padding: 10px 4px 8px !important; min-height: 0 !important; height: 100%; }
+  .pm-types .pm-ring { margin: 0 !important; }
+  .pm-types .pm-ring-label { display: block; width: 100%; margin: 0 !important; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; line-height: 1.2 !important; }
+  .pm-types b { margin: 0 !important; line-height: 1 !important; }
+  .pm-links { display: grid !important; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .pm-game .pm-links .progress-account { display: inline-flex !important; align-items: center; justify-content: center; gap: 6px; height: 40px; border-radius: 10px !important; border: 0 !important; font-weight: 700 !important; }
+  .pm-game .pm-links .pm-link-done { background: #16a34a !important; color: #fff !important; }
+  .pm-game .pm-links .pm-link-want { background: var(--y-500) !important; color: #111 !important; }
+  /* territoires : Léon | Cornouaille, leurs pays en dessous */
+  .terr-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; align-items: start; }
+  .terr-col { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+  .terr-col-big > button { width: 100%; display: grid !important; grid-template-columns: auto 1fr; grid-template-rows: auto auto; column-gap: 8px; align-items: center; text-align: left;
+    padding: 10px !important; border-radius: 12px !important; background: rgba(255,255,255,.1) !important; border: 1px solid rgba(255,255,255,.12) !important; color: #fff; }
+  .terr-col-big > button.is-on { background: #fff !important; color: #111; }
+  .terr-col-big .terr-tile { grid-row: span 2; width: 40px !important; height: 30px !important; margin: 0 !important; }
+  .terr-col-big .terr-tile > svg { display: none !important; }
+  .terr-col-big .terr-tile-flag { width: 34px !important; height: 24px !important; }
+  .terr-col-big strong { font-size: 14px; }
+  .terr-col-big .terr-count { grid-column: 2; font-size: 11.5px; }
+  .terr-col-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px; }
+  .terr-col-list button { width: 100%; display: flex; align-items: center; gap: 7px; padding: 6px 6px; border: 0; border-radius: 8px; background: none; color: rgba(255,255,255,.72); font: 500 12px var(--font); text-align: left; cursor: pointer; }
+  .terr-col-list button.is-on { background: rgba(255,255,255,.14); color: #fff; }
+  .terr-col-flag { flex: none; width: 20px; height: 14px; display: grid; place-items: center; }
+  .terr-col-flag svg, .terr-col-flag img { width: 20px; height: 14px; border-radius: 2px; display: block; }
+  .terr-col-name { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .terr-col-pct { flex: none; font-size: 11px; color: rgba(255,255,255,.45); font-variant-numeric: tabular-nums; }
+}
+@media (max-width: 899px) { .terr-col-list button { opacity: 1 !important; color: rgba(255,255,255,.78) !important; } .terr-col-list button.is-on { color: #fff !important; } }

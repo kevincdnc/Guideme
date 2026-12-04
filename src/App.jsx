@@ -247,6 +247,15 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
   const slidesRef = useRef(null);
   const goSlide = (i) => { const el = slidesRef.current; if (el) el.scrollTo({ left: i * el.clientWidth, behavior: 'smooth' }); setSlide(i); };
   const onSlidesScroll = () => { const el = slidesRef.current; if (el && mobile) setSlide(Math.round(el.scrollLeft / el.clientWidth)); };
+  // Mobile : la popup épouse la hauteur du volet affiché
+  useLayoutEffect(() => {
+    const el = slidesRef.current;
+    if (!el || !mobile || !open) return;
+    const fit = () => { const sl = el.children[slide]; if (sl) el.style.height = `${sl.scrollHeight}px`; };
+    fit();
+    const ro = new ResizeObserver(fit); [...el.children].forEach((c) => ro.observe(c));
+    return () => ro.disconnect();
+  }, [slide, open, mobile]);
   useEffect(() => { if (!open) { setSlide(0); setFocus(null); } }, [open]);
   // Fermeture de la popup : la zone du territoire disparaît de la carte
   useEffect(() => { if (!open) { onOpenChange?.(false); onFocusType?.(null); window.dispatchEvent(new CustomEvent('gm:terrhover', { detail: false })); } if (!open && terr) { setTerr(null); onTerritory?.(null); } }, [open]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -336,14 +345,15 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
                 <div className="pm-hero">
                   <Ring pct={pct} size={68} stroke={7}><b>{pct}<small>%</small></b></Ring>
                   <div className="pm-hero-txt">
-                    <strong><img className="pm-flag" src={`${import.meta.env.BASE_URL}territoires/finistere.svg`} alt="" />Ta conquête du bout du monde</strong>
+                    <strong>Ta conquête du bout du monde</strong>
                     <span><b>{done.length}</b> pépite{done.length > 1 ? 's' : ''} visitée{done.length > 1 ? 's' : ''} sur {places.length}</span>
                   </div>
+                  <img className="pm-hero-flag" src={`${import.meta.env.BASE_URL}territoires/finistere.svg`} alt="Drapeau du Finistère" />
                 </div>
                 <ul className="pm-types" aria-label="Ta conquête par type de pépite">{typesRow}</ul>
                 <div className="pm-links">
-                  <button className="progress-account" onClick={() => { setOpen(false); onAccount?.(); }}>Mes pépites visitées <Icon name="chevron" size={14} /></button>
-                  <button className="progress-account" onClick={() => { setOpen(false); onTodo ? onTodo() : onAccount?.(); }}>Ma to-do list <Icon name="chevron" size={14} /></button>
+                  <button className="progress-account pm-link-done" onClick={() => { setOpen(false); onAccount?.(); }}><Icon name="check" size={15} stroke={2.8} />Mes pépites visitées</button>
+                  <button className="progress-account pm-link-want" onClick={() => { setOpen(false); onTodo ? onTodo() : onAccount?.(); }}><Icon name="star" size={15} stroke={2.2} />Ma to-do list</button>
                 </div>
               </div>
             );
@@ -376,6 +386,29 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
               );
             };
             const big = GRANDS_PAYS.find((g) => g.id === terr || g.pays.some((p) => p.id === terr));
+            if (mobile) return (
+              <div className="terr-cols">
+                {GRANDS_PAYS.map((g) => (
+                  <div className="terr-col" key={g.id}>
+                    <div className="terr-col-big">{tile(g, 64, { cls: big?.id === g.id ? 'is-parent' : '' })}</div>
+                    <ul className="terr-col-list" aria-label={`Pays traditionnels : ${g.label}`}>
+                      {g.pays.filter((p) => stat(p).total > 0 || p.showEmpty).map((p) => {
+                        const { n, total } = stat(p);
+                        return (
+                          <li key={p.id}>
+                            <button className={terr === p.id ? 'is-on' : ''} onClick={() => pickTerritory(p)} aria-pressed={terr === p.id}>
+                              <span className="terr-col-flag"><TerritoryFlag region={p} /></span>
+                              <span className="terr-col-name">{p.label}</span>
+                              <span className="terr-col-pct">{total ? Math.round((n / total) * 100) : 0} %</span>
+                            </button>
+                          </li>
+                        );
+                      })}
+                    </ul>
+                  </div>
+                ))}
+              </div>
+            );
             return (
               <>
                 <ul className="terr-grid terr-grid--big" aria-label="Progression par grand pays" onMouseEnter={() => { window.dispatchEvent(new Event('gm:closepops')); window.dispatchEvent(new CustomEvent('gm:terrhover', { detail: true })); }} onMouseLeave={() => window.dispatchEvent(new CustomEvent('gm:terrhover', { detail: false }))}>
