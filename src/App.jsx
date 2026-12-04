@@ -1369,7 +1369,7 @@ export default function App() {
     // filtres actifs : ils restent visibles au-dessus de la liste, sur le fond de la carte
     const mf = document.querySelector('.map-filters');
     el.classList.toggle('has-filters', !!mf);
-    if (mf) el.style.setProperty('--list-top', `${mf.getBoundingClientRect().bottom + 8}px`); else el.style.removeProperty('--list-top');
+    if (mf) el.style.setProperty('--list-top', `calc(var(--safe-top, 0px) + ${12 + mf.offsetHeight + 8}px)`); // la barre GuideMe s'efface : les tags montent en haut else el.style.removeProperty('--list-top');
     const from = openFrom.current; openFrom.current = null;
     if (from == null || reduced) return;
     el.style.animation = 'none';

@@ -598,7 +598,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       // Rendu net sur écrans haute densité, transitions de zoom douces
       // Téléphones : densité limitée à 1,5 (moitié moins de pixels à dessiner qu'en 2, et moins de mémoire,
       // donc moins de risque que le navigateur décharge l'onglet) ; ordinateur : jusqu'à 2
-      pixelRatio: Math.min(window.devicePixelRatio || 1, window.matchMedia?.('(pointer: coarse)').matches ? 1.5 : 2),
+      pixelRatio: Math.min(window.devicePixelRatio || 1, 3), // résolution native de l'écran : textes des villes nets sur mobile
       cooperativeGestures: false,
       attributionControl: false,
       dragRotate: false,
