@@ -1,6 +1,7 @@
 // Expérience mobile simplifiée : popup d'accueil (règles du jeu), page de filtres plein écran,
 // filtres actifs posés sur la carte, ligne « X pépites… / Filtrer » du panneau du bas.
-import { useEffect, useState } from 'react';
+import { useEffect, useId, useState } from 'react';
+import logoUrl from '../assets/logo-guideme.svg';
 import Icon from './Icon.jsx';
 import TypeIcon from './TypeIcon.jsx';
 import { TerritoryFlag } from './Territory.jsx';
@@ -33,52 +34,89 @@ export function useWelcome(enabled) {
   return [open, close];
 }
 
+// Tampon « VISITÉ · PENN-AR-BED » de l'appli, encre verte claire pour le fond noir
+function WelcomeStamp() {
+  const id = `wink${useId().replace(/:/g, '')}`;
+  const ink = `url(#${id})`;
+  return (
+    <svg className="wl-stamp" viewBox="0 0 104 56" aria-hidden="true">
+      <defs>
+        <linearGradient id={id} x1="0" y1="0" x2="1" y2="0.6">
+          <stop offset="0" stopColor="currentColor" /><stop offset=".45" stopColor="currentColor" stopOpacity=".78" />
+          <stop offset=".7" stopColor="currentColor" stopOpacity=".95" /><stop offset="1" stopColor="currentColor" stopOpacity=".7" />
+        </linearGradient>
+      </defs>
+      <rect x="2" y="2" width="100" height="52" rx="9" fill="none" stroke={ink} strokeWidth="3" />
+      <rect x="8" y="8" width="88" height="40" rx="5" fill="none" stroke={ink} strokeWidth="1.2" strokeDasharray="3 2.5" />
+      <text x="52" y="29.5" textAnchor="middle" fontFamily="'Mochiy Pop One', sans-serif" fontSize="16" fill={ink} textLength="74" lengthAdjust="spacingAndGlyphs">VISITÉ</text>
+      <text x="52" y="40.5" textAnchor="middle" fontFamily="'Mochiy Pop One', sans-serif" fontSize="7.6" fill={ink} textLength="74" lengthAdjust="spacing">PENN-AR-BED</text>
+    </svg>
+  );
+}
+
+// Anneau de progression (même composant que la popup de progression)
+function WelcomeRing({ pct = 96, size = 42, stroke = 4 }) {
+  const r = (size - stroke) / 2; const c = 2 * Math.PI * r;
+  return (
+    <span className="wl-ring" style={{ width: size, height: size }}>
+      <svg viewBox={`0 0 ${size} ${size}`} width={size} height={size} aria-hidden="true">
+        <circle cx={size / 2} cy={size / 2} r={r} fill="none" stroke="rgba(255,255,255,.12)" strokeWidth={stroke} />
+        <circle cx={size / 2} cy={size / 2} r={r} fill="none" stroke="#22c55e" strokeWidth={stroke} strokeLinecap="round" strokeDasharray={`${(pct / 100) * c} ${c}`} transform={`rotate(-90 ${size / 2} ${size / 2})`} />
+      </svg>
+      <b>{pct}<small>%</small></b>
+    </span>
+  );
+}
+
+const CHECK = <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#fff" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>;
+
 export function Welcome({ onClose }) {
   const n = PLACES.filter((p) => p.available).length;
   const [out, setOut] = useState(false);
-  const [cur, setCur] = useState(0);
+  const [cur, setCur] = useState(() => Math.max(0, TYPES.findIndex((t) => t.type === 'phare')));
   const leave = () => { setOut(true); setTimeout(onClose, 260); };
   useEffect(() => {
     const k = (e) => e.key === 'Escape' && leave();
     window.addEventListener('keydown', k);
-    // carrousel des types : le type du milieu grossit et affiche son nom, puis on passe au suivant
+    // carrousel des types : le type du milieu est en blanc avec son nom, puis on passe au suivant
     const reduce = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
-    const t = reduce ? 0 : setInterval(() => setCur((c) => (c + 1) % TYPES.length), 1600);
+    const t = reduce ? 0 : setInterval(() => setCur((c) => (c + 1) % TYPES.length), 1800);
     return () => { window.removeEventListener('keydown', k); clearInterval(t); };
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
   const L = TYPES.length;
   return (
     <div className={`welcome ${out ? 'is-out' : ''}`} role="dialog" aria-modal="true" aria-labelledby="welcome-title" onPointerDown={(e) => e.target === e.currentTarget && leave()}>
-      <div className="welcome-card">
-        <header className="welcome-top">
-          {/* le logo GuideMe avec le feu du phare qui tourne, en médaillon ; bandes du Gwenn-ha-du sur les côtés */}
-          <span className="welcome-wing" aria-hidden="true" />
-          <div className="welcome-badge"><div className="welcome-sprite" aria-hidden="true"><img src={`${BASE}loader-phare.webp`} alt="" /></div></div>
-          <span className="welcome-wing is-right" aria-hidden="true" />
+      <div className="wl-card">
+        <header className="wl-head">
+          <img className="wl-logo" src={logoUrl} alt="GuideMe.bzh" />
+          <span className="wl-hello">Demat <span className="emoji wl-wave" aria-hidden="true">👋</span><img src={`${BASE}territoires/finistere.svg`} alt="" /></span>
         </header>
-        <div className="welcome-body">
-          <p className="welcome-hello"><img src={`${BASE}territoires/finistere.svg`} alt="" />Demat ! Bienvenue au bout du monde</p>
-          <h2 id="welcome-title">Connais-tu vraiment le Finistère ?</h2>
-          <p className="welcome-lead"><b>{n} pépites</b> spectaculaires et insolites du Penn-ar-Bed, sélectionnées avec passion.</p>
-          <div className="welcome-carousel" aria-label="Types de pépites">
-            {TYPES.map((t, i) => {
-              let d = i - cur; if (d > L / 2) d -= L; if (d < -L / 2) d += L;
-              return (
-                <span key={t.id} className={`welcome-type ${d === 0 ? 'is-on' : ''}`} style={{ '--d': d, opacity: Math.abs(d) > 2 ? 0 : 1 }}>
-                  <span className="welcome-pin"><TypeIcon name={t.type} size={d === 0 ? 26 : 18} /></span>
-                  <em>{t.label}</em>
-                </span>
-              );
-            })}
-          </div>
-          <ol className="welcome-steps">
-            <li><b>1</b><span>Explore<br />la carte</span></li>
-            <li><b>2</b><span>Coche<br />tes visites</span></li>
-            <li><b>3</b><span>Vise<br />les 100 %</span></li>
-          </ol>
-          <button className="welcome-cta" onClick={leave}>Je relève le défi <span aria-hidden="true">😜</span></button>
-          <p className="welcome-share">Partage ton score avec <b>#guidemebzh</b></p>
+        <div className="wl-sp" />
+        <h2 id="welcome-title" className="wl-title">Connais-tu<br />vraiment<br /><span className="wl-mark">le Finistère&nbsp;?</span></h2>
+        <p className="wl-lead"><b>{n} pépites</b> spectaculaires et insolites du bout du monde, sélectionnées avec passion.</p>
+        <div className="wl-sp" />
+        <ol className="wl-steps">
+          <li><i>1</i><span className="wl-map" style={{ backgroundImage: `url(${BASE}map-preview.webp)` }} /><span className="wl-step-t"><b>Explore</b><br />la carte</span></li>
+          <li><i>2</i><span className="wl-ill"><span className="wl-stamp-wrap"><WelcomeStamp /><span className="wl-ok">{CHECK}</span></span></span><span className="wl-step-t"><b>Coche</b><br />tes visites</span></li>
+          <li><i>3</i><span className="wl-ill"><WelcomeRing /></span><span className="wl-step-t"><b>Vise</b><br />les 100&nbsp;%</span></li>
+        </ol>
+        <div className="wl-sp" />
+        <div className="wl-types" aria-label="Types de pépites">
+          {TYPES.map((t, i) => {
+            let d = i - cur; if (d > L / 2) d -= L; if (d < -L / 2) d += L;
+            return (
+              <span key={t.id} className={`wl-type ${d === 0 ? 'is-on' : ''}`} style={{ '--d': d, opacity: Math.abs(d) > 2 ? 0 : 1 }}>
+                <TypeIcon name={t.type} size={d === 0 ? 30 : 24} mono={d === 0 ? null : '#0d0d0d'} />
+              </span>
+            );
+          })}
         </div>
+        <p className="wl-type-label" aria-live="polite">{TYPES[cur]?.label}</p>
+        <div className="wl-sp" />
+        <p className="wl-dare">Le Penn-ar-Bed, c’est chez toi&nbsp;?<br /><b>Alors montre-le&nbsp;! <span className="emoji" aria-hidden="true">😜</span></b></p>
+        <div className="wl-sp" />
+        <button className="wl-cta" onClick={leave}>Je relève le défi <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></button>
+        <p className="wl-foot">Défie tes amis avec <b>#guidemebzh</b></p>
       </div>
     </div>
   );
