@@ -5211,3 +5211,34 @@ details.sources[open] > summary { margin-bottom: 8px; }
   .wl-foot { margin-top: 8px; }
 }
 @media (max-height: 620px) { .wl-foot { display: none; } .wl-types { height: 60px; } .wl-type { top: 1px; } .wl-type-label { margin-top: 2px; } }
+/* Accueil : -20 % sur les types, sans pied de page ; la popup se cale exactement sur la barre GuideMe (mobile) */
+.wl-types { height: 58px !important; }
+.wl-type { top: 6px !important; width: 46px; height: 46px; margin-left: -23px; transform: translateX(calc(var(--d) * 50px)) scale(.8); }
+.wl-type.is-on { box-shadow: 0 0 0 5px rgba(255,255,255,.08), 0 0 20px rgba(255,255,255,.18); }
+.wl-type.is-jump { transition: none !important; }
+.wl-type-label { margin-top: 4px !important; font-size: 9.2px; letter-spacing: .16em; }
+@media (max-width: 899px) {
+  .welcome { padding: 8px !important; place-items: stretch !important; }
+  .wl-card { width: 100%; height: calc(100dvh - 16px); border-radius: 8px; padding: 19px 17px 16px; }
+  .wl-logo { height: 24px; }
+  .wl-head { height: 24px; }
+  .wl-head + .wl-sp { min-height: 34px; }
+}
+@media (max-width: 899px) {
+  .wl-head + .wl-sp { min-height: 26px; }
+  .wl-card { animation: wlcFade .3s ease both; }
+  .welcome.is-out .wl-card { animation: wlcFadeOut .26s ease both; }
+}
+@keyframes wlcFade { from { opacity: 0; } }
+@keyframes wlcFadeOut { to { opacity: 0; } }
+@media (max-width: 899px) and (max-height: 620px) {
+  .wl-card { padding: 19px 17px 12px; }
+  .wl-head + .wl-sp { min-height: 18px; }
+  .wl-lead { margin-top: 10px; font-size: 13px; }
+  .wl-steps { height: 118px; margin-top: 14px; }
+  .wl-steps li { gap: 6px; padding-bottom: 8px; }
+  .wl-map { height: 50px; } .wl-ill { height: 42px; }
+  .wl-dare { font-size: 13px; line-height: 1.35; }
+  .wl-cta { height: 48px; }
+}
+.wl-type.is-jump { transition: opacity .4s ease !important; }

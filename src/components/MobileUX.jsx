@@ -84,6 +84,8 @@ export function Welcome({ onClose }) {
     return () => { window.removeEventListener('keydown', k); clearInterval(t); };
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
   const L = TYPES.length;
+  // l'icône qui fait le tour (sortie à gauche, réapparition à droite) est replacée sans animation
+  const maxD = Math.floor(L / 2);
   return (
     <div className={`welcome ${out ? 'is-out' : ''}`} role="dialog" aria-modal="true" aria-labelledby="welcome-title" onPointerDown={(e) => e.target === e.currentTarget && leave()}>
       <div className="wl-card">
@@ -103,10 +105,15 @@ export function Welcome({ onClose }) {
         <div className="wl-sp" />
         <div className="wl-types" aria-label="Types de pépites">
           {TYPES.map((t, i) => {
-            let d = i - cur; if (d > L / 2) d -= L; if (d < -L / 2) d += L;
+            let d = (((i - cur) % L) + L) % L; if (d > maxD) d -= L; // d de -(L-1-maxD) à maxD, sans ambiguïté
+            // l'emplacement caché (d = maxD) est placé à gauche : l'icône sort en glissant et en s'effaçant,
+            // puis réapparaît à droite (d = maxD - 1) sans traverser, en fondu
+            const hidden = d === maxD;
+            const jump = d === maxD - 1;
+            if (hidden) d -= L;
             return (
-              <span key={t.id} className={`wl-type ${d === 0 ? 'is-on' : ''}`} style={{ '--d': d, opacity: Math.abs(d) > 2 ? 0 : 1 }}>
-                <TypeIcon name={t.type} size={d === 0 ? 30 : 24} mono={d === 0 ? null : '#0d0d0d'} />
+              <span key={t.id} className={`wl-type ${d === 0 ? 'is-on' : ''} ${jump ? 'is-jump' : ''}`} style={{ '--d': d, opacity: hidden || Math.abs(d) > 2 ? 0 : 1 }}>
+                <TypeIcon name={t.type} size={d === 0 ? 24 : 19} mono={d === 0 ? null : '#0d0d0d'} />
               </span>
             );
           })}
@@ -116,7 +123,6 @@ export function Welcome({ onClose }) {
         <p className="wl-dare">Le Penn-ar-Bed, c’est chez toi&nbsp;?<br /><b>Alors montre-le&nbsp;! <span className="emoji" aria-hidden="true">😜</span></b></p>
         <div className="wl-sp" />
         <button className="wl-cta" onClick={leave}>Je relève le défi <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></button>
-        <p className="wl-foot">Défie tes amis avec <b>#guidemebzh</b></p>
       </div>
     </div>
   );
