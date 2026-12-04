@@ -1,3 +1,10 @@
+
+// Wording : « pépite(s) » et la bonne préposition pour chaque territoire (en Cornouaille, à Ouessant, dans l'Aven…)
+const ZONE_IN = { leon: 'dans le Léon', cornouaille: 'en Cornouaille', 'bas-leon': 'dans le Bas Léon', ouessant: 'à Ouessant', 'pays-pagan': 'en Pays Pagan',
+  'haut-leon': 'dans le Haut Léon', 'cap-sizun': 'dans le Cap Sizun', 'pays-bigouden': 'en Pays Bigouden', 'penn-sardin': 'en Penn Sardin',
+  aven: "dans l'Aven", glazik: 'dans le Glazik', crozon: "dans la presqu'île de Crozon" };
+const inZone = (r) => ZONE_IN[r.id] || `dans le ${r.label}`;
+const pep = (n) => `${n} pépite${n > 1 ? 's' : ''}`;
 // Plugin Vite : après le build, génère les pages statiques lues par les moteurs de recherche
 // avant même le chargement de l'app :
 //   - une page par lieu (lieu/<id>/index.html) : titre et description optimisés, balises de partage,
@@ -133,19 +140,19 @@ export default function prerender({ base, site }) {
     ${imgs[0] ? `<figure>${imgTag(imgs[0].src, imgs[0].caption, true)}<figcaption>${esc(imgs[0].caption)} · ${esc(imgs[0].credit)}</figcaption></figure>` : ''}
     <dl>${(p.facts || []).map((f) => `<dt>${esc(f.value)}</dt><dd>${esc(f.label)}</dd>`).join('')}</dl>
     ${p.records?.length ? `<section><h2>Médailles</h2><ul>${p.records.map((r) => `<li><strong>${esc(r.title)}</strong> ${esc(r.text || '')}${r.more ? ` ${T(r.more)}` : ''}</li>`).join('')}</ul></section>` : ''}
-    ${story.map((s, i) => `<section><h2>${esc(i === 0 ? "L'essentiel" : s.title)}</h2>${s.paragraphs.map((t) => `<p>${T(t)}</p>`).join('')}</section>`).join('\n    ')}
-    ${p.timeline?.length ? `<section><h2>Repères</h2><ul>${p.timeline.map((t) => `<li><strong>${esc(t.year)}</strong> ${T(t.text)}</li>`).join('')}</ul></section>` : ''}
+    ${story.map((s, i) => `<section><h2>${esc(i === 0 ? 'Le récit' : s.title)}</h2>${s.paragraphs.map((t) => `<p>${T(t)}</p>`).join('')}</section>`).join('\n    ')}
+    ${p.timeline?.length ? `<section><h2>Dates clés</h2><ul>${p.timeline.map((t) => `<li><strong>${esc(t.year)}</strong> ${T(t.text)}</li>`).join('')}</ul></section>` : ''}
     ${anec.map((s) => `<section><h2>${esc(s.title)}</h2><ol>${s.anecdotes.map((x) => `<li><h3>${esc(x.title)}</h3><p>${T(x.text)}</p></li>`).join('')}</ol></section>`).join('')}
-    ${p.funFact ? `<aside><h2>Le saviez-vous ?</h2><h3>${esc(p.funFact.title)}</h3><p>${T(p.funFact.text)}</p></aside>` : ''}
+    ${p.funFact ? `<aside><h2>Le savais-tu ?</h2><h3>${esc(p.funFact.title)}</h3><p>${T(p.funFact.text)}</p></aside>` : ''}
     ${p.film ? `<section><h2>Film d'archives : « ${esc(p.film.title)} » (${esc(p.film.year)})</h2><dl>${p.film.details.map((d) => `<dt>${esc(d.label)}</dt><dd>${esc(d.value)}</dd>`).join('')}</dl>${p.film.summary.map((t) => `<p>${esc(t)}</p>`).join('')}<p><a href="${esc(p.film.page)}">Voir le film</a></p></section>` : ''}
-    ${imgs.length > 1 ? `<section><h2>Photos et archives</h2>${imgs.slice(1).map((m) => `<figure>${imgTag(m.src, m.caption)}<figcaption>${m.year ? `${esc(m.year)} · ` : ''}${esc(m.caption)} · ${esc(m.credit)}</figcaption></figure>`).join('')}</section>` : ''}
-    <section><h2>Infos pratiques</h2>
+    ${imgs.length > 1 ? `<section><h2>En images</h2>${imgs.slice(1).map((m) => `<figure>${imgTag(m.src, m.caption)}<figcaption>${m.year ? `${esc(m.year)} · ` : ''}${esc(m.caption)} · ${esc(m.credit)}</figcaption></figure>`).join('')}</section>` : ''}
+    <section><h2>Y aller</h2>
       ${a ? `<address>${esc(a.line)}${a.commune ? `, ${esc(a.cp)} ${esc(a.commune)}` : ''}, Finistère, Bretagne</address>` : ''}
       ${p.practical?.length ? `<ul>${p.practical.map((t) => `<li><strong>${esc(t.title)}.</strong> ${esc(t.text)}</li>`).join('')}</ul>` : ''}
       <p><a href="https://www.google.com/maps/dir/?api=1&amp;destination=${p.coords[1]},${p.coords[0]}" rel="nofollow">Itinéraire vers ${esc(p.shortTitle)}</a></p>
     </section>
     ${near.length ? `<section><h2>À voir autour de ${esc(p.shortTitle)}</h2><ul>${near.map((n) => `<li><a href="${base}lieu/${n.place.id}/">${esc(n.place.title)}</a>, à ${Math.max(1, Math.round(n.km))} km : ${esc(n.place.teaser.split(/(?<=[.!?])\s/)[0])}</li>`).join('')}</ul></section>` : ''}
-    ${region ? `<p><a href="${base}pays/${region.id}/">Tous les lieux à voir dans le ${esc(region.label)}</a> · <a href="${base}">Carte des spots du Finistère</a></p>` : ''}
+    ${region ? `<p><a href="${base}pays/${region.id}/">Toutes les pépites ${esc(inZone(region))}</a> · <a href="${base}">Carte des pépites du Finistère</a></p>` : ''}
     <section><h2>Sources</h2><ul>${(p.sources || []).map((s) => `<li><a href="${esc(s.url)}" rel="nofollow noopener">${esc(s.label)}</a></li>`).join('')}</ul></section>
   </article>`;
         const ld = {
@@ -188,27 +195,27 @@ export default function prerender({ base, site }) {
         hubs += 1;
         const url = paysUrl(r);
         const n = list.length;
-        const title = [`Que voir dans le ${r.label} ? ${n} lieux à découvrir | ${BRAND}`, `${r.label} : ${n} lieux à découvrir | ${BRAND}`].find((t) => t.length <= 65) || `${r.label} | ${BRAND}`;
-        let desc = `${n} lieux à voir dans le ${r.label} (Finistère) : ${list.slice(0, 4).map((p) => p.shortTitle).join(', ')}… Histoire, anecdotes et infos pratiques.`;
-        if (desc.length > 155) desc = `${n} lieux à voir dans le ${r.label} (Finistère) : ${list.slice(0, 2).map((p) => p.shortTitle).join(', ')}… Histoire, anecdotes et infos pratiques.`;
+        const title = [`Que voir ${inZone(r)} ? ${pep(n)} à découvrir | ${BRAND}`, `${r.label} : ${pep(n)} à découvrir | ${BRAND}`].find((t) => t.length <= 65) || `${r.label} | ${BRAND}`;
+        let desc = `${pep(n)} à voir ${inZone(r)} (Finistère) : ${list.slice(0, 4).map((p) => p.shortTitle).join(', ')}… Histoire, anecdotes et infos pratiques.`;
+        if (desc.length > 155) desc = `${pep(n)} à voir ${inZone(r)} (Finistère) : ${list.slice(0, 2).map((p) => p.shortTitle).join(', ')}… Histoire, anecdotes et infos pratiques.`;
         const crumbs = [{ name: 'Finistère', url: site, href: base }, ...(parent ? [{ name: parent.label, url: paysUrl(parent), href: `${base}pays/${parent.id}/` }] : []), { name: r.label, url }];
         const subs = r.pays?.filter((x) => x.ids.some((id) => places.some((p) => p.id === id)));
         const body = `<header class="seo-top"><a class="seo-brand" href="${base}">GuideMe<span>.bzh</span></a><a class="seo-map" href="${base}">Voir la carte</a></header>
   <article class="seo-article">
     ${crumbsHtml(crumbs)}
-    <h1>Que voir dans le ${esc(r.label)} ?</h1>
-    <p>${n} lieux du ${esc(r.label)}, ${parent ? `en ${esc(parent.label)}, ` : ''}dans le Finistère, racontés par guideme.bzh : leur histoire, leurs anecdotes, des photos d'archives et les infos pratiques pour y aller.</p>
-    ${subs?.length ? `<h2>Les pays du ${esc(r.label)}</h2><ul>${subs.map((x) => `<li><a href="${base}pays/${x.id}/">${esc(x.label)}</a></li>`).join('')}</ul>` : ''}
-    <h2>Les lieux à découvrir</h2>
+    <h1>Que voir ${esc(inZone(r))} ?</h1>
+    <p>${pep(n)} ${esc(inZone(r))}, ${parent ? `${esc(inZone(parent))}, ` : ''}dans le Finistère, racontées par GuideMe.bzh : leur histoire, leurs anecdotes, des photos d'archives et les infos pratiques pour y aller.</p>
+    ${subs?.length ? `<h2>Les pays ${r.id === 'leon' ? 'du' : 'de'} ${esc(r.label)}</h2><ul>${subs.map((x) => `<li><a href="${base}pays/${x.id}/">${esc(x.label)}</a></li>`).join('')}</ul>` : ''}
+    <h2>Les pépites à découvrir</h2>
     <ol class="seo-cards">${list.map(card).join('')}</ol>
-    <p><a href="${base}">Voir tous les spots sur la carte du Finistère</a></p>
+    <p><a href="${base}">Voir toutes les pépites sur la carte du Finistère</a></p>
   </article>`;
         const ld = {
           '@context': 'https://schema.org',
           '@graph': [
             ORG,
             { '@type': 'CollectionPage', '@id': `${url}#page`, url, name: title, description: desc, inLanguage: 'fr-FR', publisher: { '@id': `${site}#org` }, breadcrumb: { '@id': `${url}#crumbs` }, mainEntity: { '@id': `${url}#list` } },
-            { '@type': 'ItemList', '@id': `${url}#list`, name: `Que voir dans le ${r.label}`, numberOfItems: n, itemListElement: list.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: pageUrl(p), name: p.shortTitle })) },
+            { '@type': 'ItemList', '@id': `${url}#list`, name: `Que voir ${inZone(r)}`, numberOfItems: n, itemListElement: list.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: pageUrl(p), name: p.shortTitle })) },
             crumbsLd(crumbs, `${url}#crumbs`),
           ],
         };
@@ -223,11 +230,11 @@ export default function prerender({ base, site }) {
       // ---------- Accueil : contenu indexable ----------
       {
         const n = places.length;
-        const title = `Que voir dans le Finistère ? ${n} spots à découvrir | ${BRAND}`;
-        const desc = 'Carte interactive des lieux à voir dans le Finistère : pointe du Raz, phares, île de Sein, Locronan… Histoire, anecdotes, archives et guide audio.';
+        const title = `Que voir dans le Finistère ? ${pep(n)} à découvrir | ${BRAND}`;
+        const desc = 'Carte interactive des pépites à voir dans le Finistère : pointe du Raz, phares, île de Sein, Locronan… Histoire, anecdotes, archives et guide audio.';
         const body = `<article class="seo-article">
     <h1>Que voir dans le Finistère ?</h1>
-    <p>guideme.bzh raconte les lieux emblématiques du Finistère : leur histoire, leurs anecdotes insolites, des photos d'archives, un guide audio et les infos pratiques pour y aller. ${n} spots à découvrir sur la carte.</p>
+    <p>GuideMe.bzh raconte les pépites du Finistère : leur histoire, leurs anecdotes insolites, des photos d'archives, un guide audio et les infos pratiques pour y aller. ${n} spots à découvrir sur la carte.</p>
     ${GRANDS_PAYS.map((g) => `<section><h2><a href="${base}pays/${g.id}/">${esc(g.label)}</a></h2>${g.pays.filter((r) => ranked(r.ids).length).map((r) => `<h3><a href="${base}pays/${r.id}/">${esc(r.label)}</a></h3><ul>${ranked(r.ids).map((p) => `<li><a href="${base}lieu/${p.id}/">${esc(p.title)}</a> · ${esc(p.commune.split(' · ')[0])}</li>`).join('')}</ul>`).join('')}</section>`).join('')}
   </article>`;
         const ld = {
@@ -247,7 +254,7 @@ export default function prerender({ base, site }) {
       fs.writeFileSync(path.join(outDir, '404.html'), shell
         .replace(/<title>[\s\S]*?<\/title>/, `<title>Page introuvable | ${BRAND}</title>`)
         .replace('</head>', '    <meta name="robots" content="noindex" />\n  </head>')
-        .replace('<div id="root"></div>', `<div id="root"><article class="seo-article"><h1>Page introuvable</h1><p><a href="${base}">Retour à la carte des spots du Finistère</a></p></article></div>`));
+        .replace('<div id="root"></div>', `<div id="root"><article class="seo-article"><h1>Page introuvable</h1><p><a href="${base}">Retour à la carte des pépites du Finistère</a></p></article></div>`));
 
       // ---------- sitemap.xml (avec images) et robots.txt ----------
       fs.writeFileSync(path.join(outDir, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>

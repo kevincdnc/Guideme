@@ -2,7 +2,7 @@
 // (≤ 155 caractères) de chaque fiche. Écrits à la main pour les lieux prioritaires, générés
 // automatiquement pour les autres (et pour les futurs lieux) à partir du nom, de la commune
 // et des chiffres clés de la fiche. Les faits cités doivent figurer dans la fiche.
-export const BRAND = 'guideme.bzh';
+export const BRAND = 'GuideMe.bzh';
 
 const SEO = {
   'pointe-du-raz': {

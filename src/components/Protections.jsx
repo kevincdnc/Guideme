@@ -64,7 +64,7 @@ export function ProtectionBadges({ place }) {
   const list = protectionsOf(place);
   if (!list.length) return null;
   return (
-    <ul className="prot-badges" aria-label="Labels et protections">
+    <ul className="prot-badges" aria-label="Distinctions">
       {list.map((x) => {
         const t = TYPES[x.type];
         if (!t) return null;

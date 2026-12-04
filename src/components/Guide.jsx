@@ -345,7 +345,7 @@ function FunFact({ fact, className = '', linkify = (t) => t }) {
     <aside className={`funfact ${className}`}>
       <span className="funfact-icon"><Icon name="spark" size={20} /></span>
       <div>
-        <span className="funfact-kicker">Le saviez-vous ?</span>
+        <span className="funfact-kicker">Anecdote</span>
         <strong>{fact.title}</strong>
         <p>{linkify(fact.text)}</p>
       </div>
@@ -503,8 +503,8 @@ function Timeline({ items, linkify = (t) => t, texts = [], onMore }) {
   const go = (d) => { setInfo(false); setCur((c) => Math.max(0, Math.min(n - 1, c + d))); };
   const ctx = useMemo(() => items.map((it) => yearContext(it, texts)), [items, texts]);
   return (
-    <section id="sec-reperes" data-nav="reperes" className="section tlx" data-chap="Les dates">
-      <div className="section-head"><h2>Repères</h2></div>
+    <section id="sec-reperes" data-nav="reperes" className="section tlx" data-chap="Dates clés">
+      <div className="section-head"><h2>Dates clés</h2></div>
       <div className="tlx-box" ref={box} onKeyDown={(e) => { if (e.key === 'ArrowRight') go(1); if (e.key === 'ArrowLeft') go(-1); }}>
         <div className={`tlx-axis ${n > 8 ? 'is-dense' : ''}`}>
           <span className="tlx-line" aria-hidden="true"><span className="tlx-fill" style={{ width: `${x(cur)}%` }} /></span>
@@ -586,7 +586,7 @@ function AnecdoteSlider({ section, place, currentId, onListen, linkify = (t) => 
   return (
     <section id={`sec-${section.id}`} data-nav={section.id} className="section anec-slider" data-chap="Les anecdotes">
       <div className="section-head">
-        <h2>{section.title}</h2>
+        <h2>{/Anecdotes/i.test(section.title) ? 'Le savais-tu ?' : section.title}</h2>
         <div className="anec-ctrls">
           {onListen && <button className="listen-btn" onClick={onListen}><Icon name="headphones" size={15} /> Écouter</button>}
           {overflow && <button className="anec-nav" onClick={() => go(-1)} aria-label="Anecdote précédente"><Icon name="back" size={18} /></button>}
@@ -1011,11 +1011,11 @@ export default function Guide({ place: lite, onClose, variant = 'panel' }) {
   const hasMedia = place.archives?.length || place.photos?.length || place.videos?.length || place.film || place.hero || place.lighthouse?.plan;
   const nav = [
     ...(essentiel ? [{ id: essentiel.id, label: 'Le récit' }] : []),
-    ...(place.timeline?.length ? [{ id: 'reperes', label: 'Dates' }] : []),
-    ...anecdoteSections.map((x) => ({ id: x.id, label: 'Anecdotes' })),
+    ...(place.timeline?.length ? [{ id: 'reperes', label: 'Dates clés' }] : []),
+    ...anecdoteSections.map((x) => ({ id: x.id, label: 'Le savais-tu ?' })),
     ...(hasMedia ? [{ id: 'images', label: 'En images' }] : []),
     { id: 'pratique', label: 'Y aller' },
-    ...(place.lighthouse ? [{ id: 'identite', label: 'Le phare' }] : []),
+    ...(place.lighthouse ? [{ id: 'identite', label: "Carte d'identité" }] : []),
   ];
 
   // Échap ferme la fiche (desktop)
@@ -1110,7 +1110,7 @@ export default function Guide({ place: lite, onClose, variant = 'panel' }) {
         <div className="bar-actions" aria-label="Mes drapeaux">
           <button role="checkbox" aria-checked={isVisited} className={`action-btn visit-btn ${isVisited ? 'is-checked' : ''}`} onClick={() => toggleVisited(place.id)}>
             <span className="visit-box">{isVisited && <svg className="draw-check" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" pathLength="1" /></svg>}</span>
-            {isVisited ? 'Déjà visité' : "Je l'ai déjà visité"}
+            {isVisited ? 'Visitée' : 'Déjà visité'}
           </button>
           {!isVisited && <button className={`action-btn fav-btn has-pop ${isFav ? 'is-on' : ''}`} onClick={() => toggleFav(place.id)} aria-pressed={isFav} aria-label={isFav ? 'Retirer de ma to-do list' : 'Ajouter à ma to-do list'}>
             <Icon name="star" size={20} stroke={2} />
@@ -1160,7 +1160,7 @@ export default function Guide({ place: lite, onClose, variant = 'panel' }) {
             <div className="guide-actions-left">
               <button role="checkbox" aria-checked={isVisited} className={`action-btn visit-btn ${isVisited ? 'is-checked' : ''}`} onClick={() => toggleVisited(place.id)}>
                 <span className="visit-box">{isVisited && <svg className="draw-check" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" pathLength="1" /></svg>}</span>
-                {isVisited ? 'Déjà visité' : "Je l'ai déjà visité"}
+                {isVisited ? 'Visitée' : 'Déjà visité'}
               </button>
               {!isVisited && <button className={`action-btn fav-btn has-pop ${isFav ? 'is-on' : ''}`} onClick={() => toggleFav(place.id)} aria-pressed={isFav} aria-label={isFav ? 'Retirer de ma to-do list' : 'Ajouter à ma to-do list'}>
                 <Icon name="star" size={18} stroke={2} />
@@ -1182,7 +1182,7 @@ export default function Guide({ place: lite, onClose, variant = 'panel' }) {
                 {place.records.map((r) => (
                   <li key={r.title} className={`uniq-item uniq--${r.medal || 'or'}`} onClick={(e) => { if (!e.target.closest('a')) showRecordText(r); }}>
                     <span className="uniq-body">
-                      <small className="uniq-tag">{r.medal === 'or' || !r.medal ? 'Unique' : r.medal === 'argent' ? 'Remarquable' : 'Notable'}</small>
+                      <small className="uniq-tag">{r.medal === 'or' || !r.medal ? 'Or' : r.medal === 'argent' ? 'Argent' : 'Bronze'}</small>
                       <b>{r.title}</b>
                       <em>
                         {r.text}
@@ -1323,7 +1323,7 @@ export default function Guide({ place: lite, onClose, variant = 'panel' }) {
           <Fold title="Sources & crédits" count={place.sources.length + 1} icon="book" className="sources">
             <p>Textes rédigés pour guideme.bzh d'après :</p>
             <ul>
-              <li>Recherche personnelle, l'équipe GuideMe</li>
+              <li>Recherche personnelle, l'équipe GuideMe.bzh</li>
               {place.sources.map((x) => (
                 <li key={x.url}><a href={x.url} target="_blank" rel="noreferrer">{x.label}</a></li>
               ))}

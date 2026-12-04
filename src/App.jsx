@@ -63,7 +63,7 @@ async function sharePlace(place) {
 // « 30 spots à découvrir », « 18 phares à découvrir »… selon le filtre choisi
 const COUNT_WORDS = {
   nature: ['site naturel', 'sites naturels'], phare: ['phare', 'phares'], histoire: ['lieu de patrimoine', 'lieux de patrimoine'],
-  legende: ['spot légendaire', 'spots légendaires'], plage: ['plage', 'plages'], port: ['port', 'ports'],
+  legende: ['pépite légendaire', 'pépites légendaires'], plage: ['plage', 'plages'], port: ['port', 'ports'],
   prehistoire: ['site préhistorique', 'sites préhistoriques'],
 };
 // Territoire : « dans le Léon », « en Cornouaille » (on dit « en Cornouaille »)…
@@ -84,18 +84,28 @@ function listLabel({ tag, types, prots, zone, n, query }) {
   const many = n > 1;
   const where = zone && ZONE_IN[zone] ? ` ${ZONE_IN[zone]}` : '';
   if (query?.trim() || tag === 'visited' || tag === 'wanted') return countLabel(tag, n, query);
-  if (prots.length === 1 && !types.length) { const w = PROT_WORDS[prots[0]] || ['spot distingué', 'spots distingués']; return `${many ? w[1] : w[0]}${where}`; }
-  if (prots.length > 1 && !types.length) return `${many ? 'spots distingués' : 'spot distingué'}${where}`;
+  if (prots.length === 1 && !types.length) { const w = PROT_WORDS[prots[0]] || ['pépite distinguée', 'pépites distinguées']; return `${many ? w[1] : w[0]}${where}`; }
+  if (prots.length > 1 && !types.length) return `${many ? 'pépites distinguées' : 'pépite distinguée'}${where}`;
   if (types.length === 1) return `${countLabel(types[0], n)}${where}`;
-  if (types.length > 1 || prots.length) return `${many ? 'spots' : 'spot'} à découvrir${where}`;
+  if (types.length > 1 || prots.length) return `${many ? 'pépites' : 'pépite'} à découvrir${where}`;
   return `${many ? 'pépites' : 'pépite'}${where}`;
 }
+// États vides : mêmes phrases partout (recherche, filtres, to-do, visites)
+function emptyText({ tag, query }) {
+  if (query?.trim()) return "Rien à l'horizon ! Essaie une autre recherche.";
+  if (tag === 'wanted') return "Le bout du monde t'attend ! Ajoute les pépites que tu aimerais découvrir.";
+  if (tag === 'visited') return 'Et si on commençait ? Retrouve ici les pépites que tu as déjà visitées.';
+  return 'Aucune pépite par ici. Modifie tes filtres pour poursuivre l\'exploration.';
+}
+// Sujet de phrase pour chaque territoire (« Le Cap Sizun », « La Cornouaille », « Ouessant »…)
+const ZONE_SUBJECT = { leon: 'Le Léon', cornouaille: 'La Cornouaille', 'bas-leon': 'Le Bas Léon', ouessant: 'Ouessant', 'pays-pagan': 'Le Pays Pagan',
+  'haut-leon': 'Le Haut Léon', 'cap-sizun': 'Le Cap Sizun', 'pays-bigouden': 'Le Pays Bigouden', 'penn-sardin': 'Le Penn Sardin', aven: "L'Aven", glazik: 'Le Glazik' };
 function countLabel(tag, n, query) {
   const many = n > 1;
-  if (query?.trim()) return many ? 'spots trouvés' : 'spot trouvé';
-  if (tag === 'visited') return many ? 'spots déjà visités' : 'spot déjà visité';
-  if (tag === 'wanted') return many ? 'spots dans ta to-do list' : 'spot dans ta to-do list';
-  const w = COUNT_WORDS[tag] || ['spot', 'spots'];
+  if (query?.trim()) return many ? 'pépites trouvées' : 'pépite trouvée';
+  if (tag === 'visited') return many ? 'pépites visitées' : 'pépite visitée';
+  if (tag === 'wanted') return many ? 'pépites dans ta to-do list' : 'pépite dans ta to-do list';
+  const w = COUNT_WORDS[tag] || ['pépite', 'pépites'];
   return tag ? `${many ? w[1] : w[0]} à découvrir` : (many ? 'pépites' : 'pépite');
 }
 
@@ -171,7 +181,7 @@ const PlaceCard = memo(function PlaceCard({ place, selected, onOpen, onSelect, v
             aria-label={visited ? `${place.shortTitle} : déjà visité (retirer)` : `Marquer ${place.shortTitle} comme déjà visité`}
           >
             <svg className="pc-check-draw" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" pathLength="1" /></svg>
-            <span className="pc-tip" aria-hidden="true">{visited ? 'Déjà visité · retirer' : "Je l'ai déjà visité"}</span>
+            <span className="pc-tip" aria-hidden="true">{visited ? 'Déjà visité · retirer' : 'Déjà visité'}</span>
           </button>
         </span>
       )}
@@ -274,9 +284,9 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
   const done = places.filter((p) => visited.includes(p.id));
   const pct = places.length ? Math.round((done.length / places.length) * 100) : 0;
   const left = places.length - done.length;
-  const encouragement = done.length === 0 ? 'Coche ton premier lieu pour commencer !'
+  const encouragement = done.length === 0 ? 'Coche ta première pépite pour commencer !'
     : left === 0 ? 'Bravo, tu as tout exploré !'
-    : `Plus que ${left} lieu${left > 1 ? 'x' : ''} à découvrir.`;
+    : `Plus que ${left} pépite${left > 1 ? 's' : ''} à découvrir.`;
   useEffect(() => {
     if (!open) return;
     const close = (e) => { if (boxRef.current?.contains(e.target)) return; if (window.innerWidth < 900 && e.target.closest?.('.map, .map-tools, .zoom-chip')) return; /* mobile : la carte reste jouable */ setOpen(false); };
@@ -285,7 +295,7 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
   }, [open]);
   return (
     <div className="progress" ref={boxRef} {...hoverProgress}>
-      <button className={`progress-btn ${open ? 'is-open' : ''}`} onClick={() => { if (pinned.current) { pinned.current = false; setOpen(false); } else { pinned.current = true; setOpen(true); } }} aria-expanded={open} aria-label={`Ta progression : ${done.length} lieux visités sur ${places.length}`}>
+      <button className={`progress-btn ${open ? 'is-open' : ''}`} onClick={() => { if (pinned.current) { pinned.current = false; setOpen(false); } else { pinned.current = true; setOpen(true); } }} aria-expanded={open} aria-label={`Ta conquête : ${done.length} pépite${done.length > 1 ? 's' : ''} visitée${done.length > 1 ? 's' : ''} sur ${places.length}`}>
         <img className="progress-flag" src={`${import.meta.env.BASE_URL}territoires/finistere.svg`} alt="" />
         <ProgressOutline pct={pct} />
         <span className="progress-pct">{pct}<small>%</small></span>
@@ -327,12 +337,12 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
                   <Ring pct={pct} size={68} stroke={7}><b>{pct}<small>%</small></b></Ring>
                   <div className="pm-hero-txt">
                     <strong>Ta conquête du bout du monde</strong>
-                    <span><b>{done.length}</b> lieu{done.length > 1 ? 'x' : ''} visité{done.length > 1 ? 's' : ''} sur {places.length}</span>
+                    <span><b>{done.length}</b> pépite{done.length > 1 ? 's' : ''} visitée{done.length > 1 ? 's' : ''} sur {places.length}</span>
                   </div>
                 </div>
-                <ul className="pm-types" aria-label="Progression par type de spot">{typesRow}</ul>
+                <ul className="pm-types" aria-label="Ta conquête par type de pépite">{typesRow}</ul>
                 <div className="pm-links">
-                  <button className="progress-account" onClick={() => { setOpen(false); onAccount?.(); }}>Mes lieux visités <Icon name="chevron" size={14} /></button>
+                  <button className="progress-account" onClick={() => { setOpen(false); onAccount?.(); }}>Mes pépites visitées <Icon name="chevron" size={14} /></button>
                   <button className="progress-account" onClick={() => { setOpen(false); onTodo ? onTodo() : onAccount?.(); }}>Ma to-do list <Icon name="chevron" size={14} /></button>
                 </div>
               </div>
@@ -341,7 +351,7 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
           <div className="progress-head">
             <img className="progress-head-flag" src={`${import.meta.env.BASE_URL}territoires/finistere.svg`} alt="Drapeau du Finistère" />
             <strong>Ta conquête du bout du monde</strong>
-            <span><b>{done.length}</b> lieu{done.length > 1 ? 'x' : ''} visité{done.length > 1 ? 's' : ''} sur {places.length}</span>
+            <span><b>{done.length}</b> pépite{done.length > 1 ? 's' : ''} visitée{done.length > 1 ? 's' : ''} sur {places.length}</span>
           </div>
           <div className="progress-bar-row">
             <div className="progress-bar"><span style={{ width: `${pct}%` }} /></div>
@@ -358,7 +368,7 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
               const { n, total } = stat(r);
               return (
                 <button className={`${terr === r.id ? 'is-on' : ''} ${extra.cls || ''}`} onClick={() => pickTerritory(r)} aria-pressed={terr === r.id}
-                  title={`${r.label} : ${n} spot${n > 1 ? 's' : ''} visité${n > 1 ? 's' : ''} sur ${total}. Voir sur la carte`}>
+                  title={`${r.label} : ${n} pépite${n > 1 ? 's' : ''} visitée${n > 1 ? 's' : ''} sur ${total}. Voir sur la carte`}>
                   <TerritoryTile region={r} n={n} total={total} w={w} />
                   <strong>{r.label}</strong>
                   <span className="terr-count"><b>{total ? Math.round((n / total) * 100) : 0} %</b> · {n}/{total}</span>
@@ -384,7 +394,7 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
           })()}
           </section>
           {!mobile && <section className="pm-slide">
-          {!mobile && <h5 className="progress-sub progress-sub--types">Les types de spots</h5>}
+          {!mobile && <h5 className="progress-sub progress-sub--types">Les types de pépites</h5>}
           <ul className={`progress-cats ${mobile ? 'progress-cats--rings' : ''}`} aria-label="Progression par catégorie">
             {TAGS.map((t) => {
               const all = places.filter((p) => p.tags?.includes(t.id));
@@ -409,9 +419,9 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
           </ul>
           </section>}
           </div>
-          {!mobile && <button className="progress-account" onClick={() => { setOpen(false); onAccount?.(); }}>Voir tous mes lieux visités <Icon name="chevron" size={14} /></button>}
+          {!mobile && <button className="progress-account" onClick={() => { setOpen(false); onAccount?.(); }}>Voir toutes mes pépites visitées <Icon name="chevron" size={14} /></button>}
           {!mobile && <button className="progress-toggle" onClick={() => { setShowAll(true); setOpen(false); }} aria-haspopup="dialog">
-            Afficher tous les spots
+            Afficher toutes les pépites
             <Icon name="chevron" size={15} />
           </button>}
         </div>
@@ -432,9 +442,9 @@ function AllSpots({ places, visited, onClose, onPick }) {
   const done = places.filter((p) => visited.includes(p.id)).length;
   return (
     <div className="allspots-backdrop" onPointerDown={(e) => e.target === e.currentTarget && onClose()}>
-      <div className="allspots" role="dialog" aria-modal="true" aria-label="Tous les spots, par pays">
+      <div className="allspots" role="dialog" aria-modal="true" aria-label="Toutes les pépites, par territoire">
         <header className="allspots-head">
-          <div><strong>Tous les spots</strong><span><b>{done}</b> visités sur {places.length}</span></div>
+          <div><strong>Toutes les pépites</strong><span><b>{done}</b> visitée{done > 1 ? 's' : ''} sur {places.length}</span></div>
           <button className="allspots-close" onClick={onClose} aria-label="Fermer"><Icon name="close" size={18} stroke={2.4} /></button>
         </header>
         <div className="allspots-grid">
@@ -522,18 +532,18 @@ function ProfileMenu({ onOpen, onAccount }) {
   const visitedList = visitedIds.map((id) => getPlace(id)).filter(Boolean);
   return (
     <div className="profile" ref={boxRef} {...hoverProfile}>
-      <button className={`profile-btn ${open ? 'is-open' : ''}`} onClick={() => setOpen((o) => !o)} aria-label="Mon compte et ma to-do list" aria-expanded={open}>
+      <button className={`profile-btn ${open ? 'is-open' : ''}`} onClick={() => setOpen((o) => !o)} aria-label="Ma conquête et ma to-do list" aria-expanded={open}>
         {initials ? <span className="profile-initials">{initials}</span> : <AvatarPlaceholder />}
       </button>
       {open && (
         <div className="profile-menu">
           <button className="profile-id" onClick={() => { setOpen(false); onAccount(); }}>
             <span className="profile-avatar">{initials || <AvatarPlaceholder />}</span>
-            <span><strong>Mon compte</strong><small>Voir mes statistiques</small></span>
+            <span><strong>Ma conquête</strong><small>Enregistrée sur cet appareil</small></span>
             <Icon name="chevron" size={16} />
           </button>
-          <strong className="profile-title profile-title--done"><Icon name="check" size={16} stroke={2.6} /> Mes spots visités <em>{visitedList.length}</em></strong>
-          {visitedList.length === 0 && <p className="profile-empty">Coche un spot pour le retrouver ici.</p>}
+          <strong className="profile-title profile-title--done"><Icon name="check" size={16} stroke={2.6} /> Mes pépites visitées <em>{visitedList.length}</em></strong>
+          {visitedList.length === 0 && <p className="profile-empty">Et si on commençait ? Retrouve ici les pépites que tu as déjà visitées.</p>}
           <ul className="profile-list--done">
             {visitedList.slice(0, 4).map((p) => (
               <li key={p.id}>
@@ -544,9 +554,9 @@ function ProfileMenu({ onOpen, onAccount }) {
               </li>
             ))}
           </ul>
-          {visitedList.length > 4 && <button className="profile-more" onClick={() => { setOpen(false); onAccount(); }}>Voir les {visitedList.length} spots visités</button>}
+          {visitedList.length > 4 && <button className="profile-more" onClick={() => { setOpen(false); onAccount(); }}>Voir les {visitedList.length} pépites visitées</button>}
           <strong className="profile-title"><Icon name="star" size={16} /> Ma to-do list <em>{list.length}</em></strong>
-          {list.length === 0 && <p className="profile-empty">Touche l'étoile d'un spot pour l'ajouter à ta to-do list.</p>}
+          {list.length === 0 && <p className="profile-empty">Le bout du monde t'attend ! Ajoute les pépites que tu aimerais découvrir.</p>}
           <ul>
             {list.map((p) => (
               <li key={p.id}>
@@ -581,17 +591,17 @@ function AccountPage({ visited, wanted, onClose, onOpen }) {
   };
   const thumb = (p) => (p.thumb || p.hero) && <SafeImg src={sized(p.thumb || p.hero.src, 250)} alt="" />;
   return (
-    <div className="account" role="dialog" aria-modal="true" aria-label="Mon compte">
+    <div className="account" role="dialog" aria-modal="true" aria-label="Ma conquête">
       <div className="account-backdrop" onClick={onClose} />
       <div className="account-page">
         <button className="account-close" onClick={onClose} aria-label="Fermer"><Icon name="close" size={20} /></button>
         <header className="account-head">
           <span className="profile-avatar account-avatar"><AvatarPlaceholder /></span>
-          <div><h1>Mon compte</h1><p>Ta conquête du Finistère, spot après spot.</p></div>
+          <div><h1>Ma conquête</h1><p>Ta conquête du bout du monde, pépite après pépite. Ta progression est enregistrée sur cet appareil uniquement.</p></div>
         </header>
         <section className="acc-stats">
           <div className="acc-stat acc-stat--main"><b>{pct} %</b><span>du Finistère conquis</span><span className="acc-bar acc-bar--lg"><span style={{ width: `${pct}%` }} /></span></div>
-          <div className="acc-stat"><b>{done.length}</b><span>spots visités sur {places.length}</span></div>
+          <div className="acc-stat"><b>{done.length}</b><span>pépites visitées sur {places.length}</span></div>
           <div className="acc-stat"><b>{todo.length}</b><span>dans ta to-do list</span></div>
           <div className="acc-stat"><b>{places.length - done.length}</b><span>encore à découvrir</span></div>
         </section>
@@ -618,8 +628,8 @@ function AccountPage({ visited, wanted, onClose, onOpen }) {
           </section>
         </div>
         <section className="acc-section">
-          <h2><Icon name="check" size={18} stroke={2.6} /> Mes spots visités <em>{done.length}</em></h2>
-          {done.length === 0 ? <p className="acc-empty">Aucun spot coché pour l'instant. Touche la coche d'un spot pour commencer ta conquête.</p> : (
+          <h2><Icon name="check" size={18} stroke={2.6} /> Mes pépites visitées <em>{done.length}</em></h2>
+          {done.length === 0 ? <p className="acc-empty">Et si on commençait ? Retrouve ici les pépites que tu as déjà visitées.</p> : (
             <ul className="acc-tiles">
               {done.map((p) => <li key={p.id}><button onClick={() => onOpen(p.id)}><span className="acc-tile-img">{thumb(p)}</span><strong>{p.shortTitle}</strong><small>{p.commune.split(' · ')[0]}</small></button></li>)}
             </ul>
@@ -627,7 +637,7 @@ function AccountPage({ visited, wanted, onClose, onOpen }) {
         </section>
         <section className="acc-section">
           <h2><Icon name="star" size={18} /> Ma to-do list <em>{todo.length}</em></h2>
-          {todo.length === 0 ? <p className="acc-empty">Touche l'étoile d'un spot pour l'ajouter ici.</p> : (
+          {todo.length === 0 ? <p className="acc-empty">Le bout du monde t'attend ! Ajoute les pépites que tu aimerais découvrir.</p> : (
             <ul className="acc-tiles">
               {todo.map((p) => <li key={p.id}><button onClick={() => onOpen(p.id)}><span className="acc-tile-img">{thumb(p)}</span><strong>{p.shortTitle}</strong><small>{p.commune.split(' · ')[0]}</small></button></li>)}
             </ul>
@@ -654,7 +664,7 @@ function PlaceTile({ place, onOpen, visited, onToggleVisited, wanted, onToggleWa
       <div className="ptile-img">{place.hero && <SafeImg src={sized(place.thumb || place.hero.src, 640)} alt="" loading={eager ? 'eager' : 'lazy'} decoding="async" />}
         <span className="ptile-btns">
           <button className={`ptile-btn ${wanted ? 'is-on' : ''}`} onClick={(e) => { e.stopPropagation(); onToggleWanted?.(place.id); }} aria-label="To-do"><Icon name="star" size={15} stroke={2.2} /></button>
-          <button className={`ptile-btn ptile-btn--ok ${visited ? 'is-on' : ''}`} onClick={(e) => { e.stopPropagation(); onToggleVisited?.(place.id); }} aria-label="Visité"><Icon name="check" size={15} stroke={2.6} /></button>
+          <button className={`ptile-btn ptile-btn--ok ${visited ? 'is-on' : ''}`} onClick={(e) => { e.stopPropagation(); onToggleVisited?.(place.id); }} aria-label="Déjà visité"><Icon name="check" size={15} stroke={2.6} /></button>
         </span>
       </div>
       <div className="ptile-body"><h3>{place.shortTitle}</h3><span className="pc-meta"><span>{place.commune.split(' · ')[0].split(' & ')[0]}</span>{place.records?.length > 0 && <span className="pc-records"><Icon name="medalSolid" size={14} stroke={2.2} /> {place.records.length}</span>}</span></div>
@@ -751,7 +761,7 @@ function TagBar({ value, onChange, places, wrap, activeOnly = false, twoRows = f
       </button>) }]; })(),
     // Mobile : mes visités et ma to-do, juste après « Tous », en version compacte (icône + nombre)
     ...(!statusOutside && ((!statusInMenu && visitedCount > 0) || value === 'visited') ? [{ id: 'visited', el: (
-      <button key="visited" className={`tag tag--visited tag--count ${value === 'visited' ? 'is-active' : ''}`} onClick={() => pick(value === 'visited' ? null : 'visited')} aria-pressed={value === 'visited'} aria-label={`${visitedCount} lieu${visitedCount > 1 ? 'x' : ''} visité${visitedCount > 1 ? 's' : ''}`}>
+      <button key="visited" className={`tag tag--visited tag--count ${value === 'visited' ? 'is-active' : ''}`} onClick={() => pick(value === 'visited' ? null : 'visited')} aria-pressed={value === 'visited'} aria-label={`${visitedCount} pépite${visitedCount > 1 ? 's' : ''} visitée${visitedCount > 1 ? 's' : ''}`}>
         <Icon name="check" size={14} stroke={2.8} /> {visitedCount}
       </button>) }] : []),
     ...(!statusOutside && ((!statusInMenu && wantedCount > 0) || value === 'wanted') ? [{ id: 'wanted', el: (
@@ -857,7 +867,7 @@ function TagBar({ value, onChange, places, wrap, activeOnly = false, twoRows = f
             </div>
           )}
           <div className="tag-menu-sec" data-sec="type">
-            {!q && <p className="tag-menu-title">Types de spots</p>}
+            {!q && <p className="tag-menu-title">Types de pépites</p>}
             {menuTags.map((t) => (
               <button key={t.id} role="menuitemcheckbox" aria-checked={types.includes(t.id)} className={`tag-menu-item ${types.includes(t.id) ? 'is-active' : ''}`} onClick={() => onTypes?.(toggle(types, t.id))}>
                 <TypeIcon name={t.type} size={17} /> <span>{t.label}</span> <MenuCount n={count(t.id)} on={types.includes(t.id)} />
@@ -902,8 +912,8 @@ function TagBar({ value, onChange, places, wrap, activeOnly = false, twoRows = f
               ))}
             </div>
           )}
-          {q && (() => { const n = places.filter((p) => searchText(p).includes(q)).length; return <p className="tag-menu-note">{n ? `${n} spot${n > 1 ? 's' : ''} trouvé${n > 1 ? 's' : ''}, affiché${n > 1 ? 's' : ''} dans la liste.` : 'Aucun spot trouvé.'}</p>; })()}
-          <button className="tag-menu-done" onClick={() => setOpen(false)}>{resultCount == null ? 'Voir la carte' : resultCount === 0 ? 'Aucun spot, élargis tes filtres' : `Voir ${resultCount === 1 ? 'le spot' : `les ${resultCount} spots`}`}</button>
+          {q && (() => { const n = places.filter((p) => searchText(p).includes(q)).length; return <p className="tag-menu-note">{n ? `${n} pépite${n > 1 ? 's' : ''} trouvée${n > 1 ? 's' : ''}, affichée${n > 1 ? 's' : ''} dans la liste.` : "Rien à l'horizon ! Essaie une autre recherche."}</p>; })()}
+          <button className="tag-menu-done" onClick={() => setOpen(false)}>{resultCount == null ? 'Voir la carte' : resultCount === 0 ? 'Aucune pépite par ici' : `Voir ${resultCount === 1 ? 'la pépite' : `les ${resultCount} pépites`}`}</button>
         </div>
       )}
     </div>
@@ -985,7 +995,7 @@ function ZoomChip({ store, left, markerSize, onMarkerSize }) {
         </svg>
         <span>{pct} %</span>
       </div>
-      <div className="zoom-sizes" role="group" aria-label="Affichage des lieux sur la carte">
+      <div className="zoom-sizes" role="group" aria-label="Affichage des pépites sur la carte">
         {MARKER_MODES.map(([id, label]) => (
           <button key={id} className={markerSize === id ? 'is-on' : ''} onClick={() => onMarkerSize(id)} aria-pressed={markerSize === id}>
             <i className={`zs-${id}`} aria-hidden="true" />{label}
@@ -1122,6 +1132,20 @@ export default function App() {
   const allVisited = PLACES.filter((p) => visited.includes(p.id));
   // Mobile : page de filtres plein écran, filtres actifs (carte, panneau, page), popup d'accueil
   const [filtersOpen, setFiltersOpen] = useState(false);
+  // Touche bretonne au moment d'émotion : une pépite cochée, ou un territoire complété à 100 %
+  const [cheer, setCheer] = useState(null);
+  const prevVisited = useRef(visited);
+  useEffect(() => {
+    const before = prevVisited.current; prevVisited.current = visited;
+    const added = visited.find((id) => !before.includes(id));
+    if (!added || visited.length <= before.length) return undefined;
+    const avail = (r) => r.ids.filter((id) => PLACES.some((p) => p.id === id && p.available));
+    const done = [...REGIONS, ...GRANDS_PAYS].find((r) => r.ids?.includes(added) && avail(r).length > 1 && avail(r).every((id) => visited.includes(id)));
+    setCheer(done ? { title: `${ZONE_SUBJECT[done.id] || `Le ${done.label}`} n'a plus de secrets pour toi !`, text: 'Territoire complété à 100 %.', big: true }
+      : { title: 'Une pépite de plus !', text: 'Tu connais un peu mieux tes terres.' });
+    const t = setTimeout(() => setCheer(null), done ? 3600 : 2400);
+    return () => clearTimeout(t);
+  }, [visited]);
   const [welcomeOpen, closeWelcome] = useWelcome(!LANDED_ON_PLACE);
   // Compteurs to-do / visités : suivent la catégorie choisie, mais pas les filtres « visités » ou « to-do » eux-mêmes
   // (sinon ils changeraient de forme au clic)
@@ -1163,7 +1187,7 @@ export default function App() {
   const actives = activeFilters({ tag, zone, types, prots, onTag: changeTag, onZone: changeZone, onTypes: changeTypes, onProts: changeProts });
   const clearFilters = () => { setTag(null); setTypes([]); setProts([]); setLegend(false); setQuery(''); changeZone(null); };
   // une ligne : la phrase suit les filtres ; au-delà de 3 filtres, une mention générique
-  const sheetLabel = actives.length > 3 ? `spot${visible.length > 1 ? 's' : ''} pour tes ${actives.length} filtres`
+  const sheetLabel = actives.length > 3 ? `pépite${visible.length > 1 ? 's' : ''} pour tes ${actives.length} filtres`
     : `${listLabel({ tag, types, prots, zone, n: visible.length, query })}${actives.length || query?.trim() ? '' : ' made in Penn-ar-Bed'}`;
   useEffect(() => {
     const on = () => { const r = readRoute(); setRoute(r); if (r) setSelected(r); };
@@ -1176,7 +1200,7 @@ export default function App() {
   // Titre de l'onglet
   // Titre de l'onglet, description et adresse canonique : les mêmes que les pages statiques (src/data/seo.js)
   useEffect(() => {
-    const homeTitle = 'Que voir dans le Finistère ? Les spots à découvrir | guideme.bzh';
+    const homeTitle = 'Que voir dans le Finistère ? Les pépites à découvrir | GuideMe.bzh';
     document.title = place ? seoTitle(place) : homeTitle;
     const set = (sel, make, attr, val) => { let el = document.head.querySelector(sel); if (!el) { el = make(); document.head.appendChild(el); } el.setAttribute(attr, val); };
     const site = `${location.origin}${BASE}`;
@@ -1456,13 +1480,13 @@ export default function App() {
                   ); })}
                 </div>
               ); })}
-              <div className="lux-progress"><b>{visited.length}</b> / {totalSpots} spots visités · <b>{wanted.length}</b> en to-do</div>
+              <div className="lux-progress"><b>{visited.length}</b> / {totalSpots} pépites visitées · <b>{wanted.length}</b> en to-do</div>
             </nav>
           ) : listUx?.startsWith('c') ? (
             // Mode liste : la colonne devient un panneau de filtres tous dépliés, en tags (même style que la barre
             // de la carte, un peu plus petits) ; les filtres sont communs à la carte et à la liste
             <div className="lux-filters">
-              <div className="lux-fhead"><p className="lux-kicker">Filtrer</p>{(zone || types.length || prots.length || legend) ? <button className="lux-clear" onClick={() => { changeZone(null); changeTypes([]); changeProts([]); setLegend(false); }}>Tout effacer</button> : null}</div>
+              <div className="lux-fhead"><p className="lux-kicker">Filtrer</p>{(zone || types.length || prots.length || legend) ? <button className="lux-clear" onClick={() => { changeZone(null); changeTypes([]); changeProts([]); setLegend(false); }}>Effacer les filtres</button> : null}</div>
               <h3>Territoires</h3>
               {GRANDS_PAYS.map((g) => (
                 <div key={g.id} className="lux-chips">
@@ -1472,7 +1496,7 @@ export default function App() {
                     ))}
                 </div>
               ))}
-              <h3>Types de spots</h3>
+              <h3>Types de pépites</h3>
               <div className="lux-chips">
                 <button className={`tag tag--sm ${legend ? 'is-active' : ''}`} onClick={() => setLegend(!legend)}><TypeIcon name="legende" size={14} />Légendaires</button>
                 {TAGS.filter((t) => t.id !== 'legende' && PLACES.some((p) => p.tags?.includes(t.id))).map((t) => (
@@ -1509,15 +1533,15 @@ export default function App() {
                 )}
                 {visibleVisited > 0 && (
                   <button className={`sidebar-visited ${tag === 'visited' ? 'is-active' : ''}`} onClick={() => changeTag(tag === 'visited' ? null : 'visited')} aria-pressed={tag === 'visited'}
-                    title={`${visibleVisited} lieu${visibleVisited > 1 ? 'x' : ''} visité${visibleVisited > 1 ? 's' : ''}`} aria-label={`${visibleVisited} visité${visibleVisited > 1 ? 's' : ''}`}>
-                    {visibleVisited} visité{visibleVisited > 1 ? 's' : ''} <Icon name="check" size={13} stroke={2.8} />
+                    title={`${visibleVisited} pépite${visibleVisited > 1 ? 's' : ''} visitée${visibleVisited > 1 ? 's' : ''}`} aria-label={`${visibleVisited} visitée${visibleVisited > 1 ? 's' : ''}`}>
+                    {visibleVisited} visitée{visibleVisited > 1 ? 's' : ''} <Icon name="check" size={13} stroke={2.8} />
                   </button>
                 )}
               </span>
             )}
           </div>
           <div className="sidebar-list">
-            {visible.length === 0 && <p className="sidebar-empty">{tag === 'visited' ? 'Aucun spot coché pour l\'instant.' : `Aucun spot ne correspond à « ${query} ».`}</p>}
+            {visible.length === 0 && <p className="sidebar-empty">{emptyText({ tag, query })}</p>}
             {visible.map((p, i) => (
               <PlaceCard key={p.id} place={p} eager={i < 3} selected={selected === p.id} onOpen={open} onSelect={select} visited={visited.includes(p.id)} onToggleVisited={toggleVisited} wanted={wanted.includes(p.id)} onToggleWanted={toggleWanted} />
             ))}
@@ -1546,7 +1570,7 @@ export default function App() {
                 {listUx === 'c1' ? (() => { const all = !tag && !types.length && !prots.length && !zone && !query?.trim() && !legend; return (
                   <p className="sidebar-sub lux-sub"><b>{visible.length}</b> {listLabel({ tag, types, prots, zone, n: visible.length, query })}{all && <> <span className="sidebar-made">made in Penn-ar-Bed</span></>}</p>
                 ); })() : <p className="list-view-head"><b>{visible.length}</b> {listLabel({ tag, types, prots, zone, n: visible.length, query })}</p>}
-                {visible.length === 0 && <p className="sidebar-empty">Aucun spot ne correspond.</p>}
+                {visible.length === 0 && <p className="sidebar-empty">{emptyText({ tag, query })}</p>}
                 {listUx === 'c3' && (zone || types.length || prots.length) ? (
                   <div className="lux-active">{zone && <span>{[...GRANDS_PAYS, ...REGIONS].find((r) => r.id === zone)?.label} <button onClick={() => changeZone(null)}>×</button></span>}
                     {types.map((t) => <span key={t}>{TAGS.find((x) => x.id === t)?.label} <button onClick={() => changeTypes(types.filter((x) => x !== t))}>×</button></span>)}
@@ -1581,7 +1605,7 @@ export default function App() {
             </div>
           ) : (
             <div className="sheet-list">
-              {visible.length === 0 && <p className="sidebar-empty">Aucun spot ne correspond.</p>}
+              {visible.length === 0 && <p className="sidebar-empty">{emptyText({ tag, query })}</p>}
               {/* dans la liste, toucher un lieu ouvre directement sa fiche */}
               {/* du plus légendaire au moins exceptionnel, comme sur ordinateur */}
               {visible.map((p, i) => (
@@ -1598,6 +1622,7 @@ export default function App() {
           onTag={changeTag} onZone={changeZone} onTypes={changeTypes} onProts={changeProts} onClear={clearFilters} onClose={() => setFiltersOpen(false)} />
       )}
       {welcomeOpen && !place && <Welcome onClose={closeWelcome} />}
+      {cheer && <div className={`cheer ${cheer.big ? 'is-big' : ''}`} role="status" key={cheer.title + visited.length}><span className="cheer-ico">{cheer.big ? <Icon name="trophy" size={18} /> : <Icon name="check" size={16} stroke={3} />}</span><span><strong>{cheer.title}</strong><small>{cheer.text}</small></span></div>}
       {place && desktop && <div className="guide-backdrop" onClick={close} aria-hidden="true" />}
       {place && <Suspense fallback={<div className="guide-loading" aria-busy="true" />}><Guide key={place.id} place={place} onClose={close} variant="modal" /></Suspense>}
       {account && <AccountPage visited={visited} wanted={wanted} onClose={() => setAccount(false)} onOpen={(id) => { setAccount(false); open(id); }} />}
