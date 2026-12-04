@@ -20,7 +20,8 @@ export function useWelcome(enabled) {
     if (!enabled) return undefined;
     let seen = false;
     try { seen = localStorage.getItem(WELCOME_KEY) === '1'; } catch { /* stockage indisponible */ }
-    if (seen) return undefined;
+    // TEST : sur mobile, la popup s'affiche à chaque chargement (déclenchement à réajuster plus tard)
+    if (seen && window.innerWidth >= 900) return undefined;
     // ordinateur : après le loader ; mobile (pas de loader) : dès que l'aperçu de la carte est là
     const show = () => setOpen(true);
     if (window.__gmLoaderDone || window.innerWidth < 900) { const t = setTimeout(show, 450); return () => clearTimeout(t); }
