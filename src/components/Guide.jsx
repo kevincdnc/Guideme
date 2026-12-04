@@ -345,8 +345,22 @@ function Address({ place }) {
 function LegendCard({ legend, linkify }) {
   const [open, setOpen] = useState(false);
   const [first, ...rest] = legend.paragraphs;
+  // Illustration (fichiers dans public/photos/legendes/, avec une version 720 px « -720 » pour le mobile)
+  const base = import.meta.env.BASE_URL || '/';
+  const img = legend.image && (() => {
+    const src = /^https?:/.test(legend.image.src) ? legend.image.src : base + legend.image.src;
+    const small = legend.image.small && (base + legend.image.small);
+    return { src, srcSet: small ? `${small} 720w, ${src} 1536w` : undefined };
+  })();
   return (
-    <article className={`lg-card ${open ? 'is-open' : ''}`} data-premium={legend.premium ? '1' : undefined}>
+    <article className={`lg-card ${open ? 'is-open' : ''} ${img ? 'has-img' : ''}`} data-premium={legend.premium ? '1' : undefined}>
+      {img && (
+        <figure className="lg-fig">
+          <img src={img.src} srcSet={img.srcSet} sizes="(max-width: 640px) 100vw, 320px" alt={legend.image.alt || ''} loading="lazy" decoding="async" style={legend.image.position ? { objectPosition: legend.image.position } : undefined} />
+          {legend.image.credit && <figcaption>{legend.image.credit}</figcaption>}
+        </figure>
+      )}
+      <div className="lg-body">
       <span className="lg-kind"><Icon name="tLegende" size={13} />{legend.kind || 'Légende'}</span>
       <h3 className="lg-title">{legend.title}</h3>
       <p className="lg-para lg-para--first">{linkify(first)}</p>
@@ -372,6 +386,7 @@ function LegendCard({ legend, linkify }) {
           <Icon name="chevron" size={14} style={{ transform: open ? 'rotate(-90deg)' : 'rotate(90deg)' }} />
         </button>
       )}
+      </div>
     </article>
   );
 }

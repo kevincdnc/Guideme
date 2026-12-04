@@ -5410,3 +5410,20 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .lg-teller { margin: 6px 0 4px; font-size: 12.5px; line-height: 1.45; color: #7a6a55; }
 .lg-teller a { color: inherit; text-decoration: underline; text-underline-offset: 2px; display: inline-flex; align-items: center; gap: 3px; }
 .lg-more { display: inline-flex; align-items: center; gap: 6px; margin-top: 2px; padding: 8px 0; border: 0; background: none; font: 700 14px var(--font); color: var(--lg-accent); cursor: pointer; }
+
+/* Légendes & contes : police du site (plus de serif), lettrine gardée, illustration à droite de la carte */
+.lg-title { font: 700 21px/1.18 var(--font) !important; letter-spacing: -.01em !important; }
+.lg-para { font: 400 15.5px/1.6 var(--font) !important; }
+.lg-para--first::first-letter { font-size: 3.2em !important; line-height: .82 !important; margin: 3px 8px 0 0 !important; font-weight: 800 !important; }
+.lg-quote p { font: italic 500 15.5px/1.5 var(--font) !important; }
+.lg-list { container-type: inline-size; }
+.lg-card.has-img { display: grid; grid-template-columns: minmax(0, 1fr) 38%; gap: 20px; align-items: start; }
+.lg-card.has-img .lg-body { grid-column: 1; grid-row: 1; min-width: 0; }
+.lg-fig { grid-column: 2; grid-row: 1; margin: 0; position: sticky; top: 76px; }
+.lg-fig img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 30% center; border-radius: 6px; background: var(--lg-line); }
+.lg-fig figcaption { margin-top: 6px; font-size: 11.5px; line-height: 1.35; color: #8a7a64; }
+@container (max-width: 560px) {
+  .lg-card.has-img { display: block; }
+  .lg-fig { position: static; margin: -6px -6px 14px; }
+  .lg-fig img { aspect-ratio: 16 / 10; object-position: 40% 35%; }
+}
