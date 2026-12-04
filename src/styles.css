@@ -5379,3 +5379,14 @@ details.sources[open] > summary { margin-bottom: 8px; }
   body:has(.rail-wrap.is-list[data-closing]) .topbar { transform: none !important; opacity: 1 !important; pointer-events: auto !important; transition: transform .42s cubic-bezier(.32,.72,0,1), opacity .2s ease !important; }
   body:has(.rail-wrap.is-list[data-closing]) .map-filters { transform: none !important; }
 }
+/* Arrondis harmonisés : 2 niveaux seulement. Blocs flottants (barre, pop-up, notification, cartes photo) : 12 px ;
+   éléments à l'intérieur (photo, boutons, pastilles) : 6 px */
+.gm-marker.is-pop .gm-marker-label, .cheer { border-radius: 12px !important; }
+.gm-marker.is-pop .gm-marker-label .gm-pop-img, .gm-pop-open, .gm-pop-flag, .cheer-ico { border-radius: 6px !important; }
+@media (max-width: 899px) {
+  .topbar { border-radius: 12px !important; }
+  .topbar .progress-btn { border-radius: 6px !important; }
+  .rail-wrap .rail .place-card { border-radius: 12px !important; }
+  .rail-wrap .rail .place-card.is-selected .pc-thumb::before { border-radius: 12px !important; }
+}
+.map .gm-marker.is-available.is-pop .gm-marker-label .gm-pop-img { border-radius: 6px !important; }
