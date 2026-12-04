@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Popup Ta conquête : 4 propositions</title>
+<!-- Maquettes mobile de la popup de progression (données réelles : 3 pépites visitées sur 32). ?v=1..4 -->
+<style>
+@font-face { font-family: 'Mochiy Pop One'; src: url(../timeline/fonts/mochiy-pop-one-latin-400-normal.woff2) format('woff2'); }
+@font-face { font-family: 'Rubik Variable'; src: url(../timeline/fonts/rubik-latin-wght-normal.woff2) format('woff2'); font-weight: 300 900; }
+@font-face { font-family: 'Inter Variable'; src: url(../timeline/fonts/inter-latin-wght-normal.woff2) format('woff2'); font-weight: 100 900; }
+:root { --y: #ffb900; --g: #22c55e; --g2: #4ade80; --font: 'Inter Variable', system-ui, sans-serif; --brand: 'Mochiy Pop One', sans-serif; --title: 'Rubik Variable', sans-serif;
+  --w1: rgba(255,255,255,.06); --w2: rgba(255,255,255,.1); --t2: rgba(255,255,255,.72); --t3: rgba(255,255,255,.5); }
+* { box-sizing: border-box; }
+body { margin: 0; width: 390px; min-height: 844px; font: 14px/1.4 var(--font); color: #fff; -webkit-font-smoothing: antialiased;
+  background: #b9dbf6 url(../../public/map-preview.webp) 40% 30% / 760px auto no-repeat; }
+svg { display: block; }
+.sheet { margin: 8px; border-radius: 10px; background: #111; box-shadow: 0 16px 40px rgba(0,0,0,.35); padding: 14px 14px 16px; min-height: 828px; display: flex; flex-direction: column; }
+.top { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+.top h1 { flex: 1; margin: 0; font: 700 16px var(--title); }
+.x { width: 36px; height: 36px; border-radius: 50%; background: var(--w2); display: grid; place-items: center; }
+.sec { font: 600 11px var(--font); letter-spacing: .08em; text-transform: uppercase; color: var(--t3); margin: 18px 0 10px; display: flex; justify-content: space-between; }
+.sec b { color: var(--t2); font-weight: 600; letter-spacing: 0; text-transform: none; }
+.pct { font: 400 1em var(--brand); }
+.flag { height: 16px; border-radius: 2px; }
+.ring { position: relative; display: grid; place-items: center; flex: none; }
+.ring svg.r { position: absolute; inset: 0; }
+.ring .in { position: relative; display: grid; place-items: center; color: #fff; }
+.bar { height: 6px; border-radius: 6px; background: var(--w2); overflow: hidden; }
+.bar i { display: block; height: 100%; border-radius: 6px; background: var(--g); }
+.links { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: auto; padding-top: 16px; }
+.links span { height: 44px; border-radius: 10px; background: var(--w1); display: flex; align-items: center; justify-content: center; gap: 6px; font: 600 13px var(--font); color: #fff; }
+.hero { display: flex; align-items: center; gap: 16px; }
+.hero strong { display: flex; align-items: center; gap: 7px; font: 700 16px/1.2 var(--title); }
+.hero span { font-size: 13px; color: var(--t2); }
+.hero span b { color: var(--g2); }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 14px; }
+.stats div { padding: 8px 4px; border-radius: 10px; background: var(--w1); text-align: center; }
+.stats b { display: block; font: 700 17px var(--font); }
+.stats small { font-size: 11px; color: var(--t3); }
+/* ---- types ---- */
+.trow { display: grid; grid-template-columns: 22px 1fr 90px 40px; align-items: center; gap: 10px; padding: 7px 0; }
+.trow .ic { color: #fff; } .trow em { font-style: normal; font-size: 13.5px; } .trow b { text-align: right; font-size: 12.5px; color: var(--g2); }
+.tgrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.tgrid > div { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 8px 2px; border-radius: 10px; background: var(--w1); }
+.tgrid em { font-style: normal; font-size: 10.5px; color: var(--t2); }
+.tgrid b { font-size: 11.5px; color: var(--g2); }
+/* ---- territoires ---- */
+.gp { border-radius: 12px; background: var(--w1); padding: 10px; margin-bottom: 8px; }
+.gp-h { display: flex; align-items: center; gap: 10px; }
+.gp-h img { height: 26px; border-radius: 3px; }
+.gp-h strong { flex: 1; font: 700 14px var(--title); }
+.gp-h b { font-size: 12.5px; color: var(--t2); } .gp-h b i { font-style: normal; color: var(--g2); }
+.pays { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 10px; margin-top: 10px; }
+.pays div { display: grid; grid-template-columns: 22px 1fr auto; align-items: center; gap: 7px; font-size: 12px; color: var(--t2); }
+.pays img { height: 14px; border-radius: 2px; }
+.pays .bar { grid-column: 2 / 4; height: 4px; }
+.pays b { font-size: 11px; color: var(--t3); font-weight: 600; }
+.pays b.on { color: var(--g2); }
+/* stepper */
+.steps { display: flex; gap: 4px; margin-bottom: 14px; }
+.steps span { flex: 1; text-align: center; padding: 8px 0 9px; font: 600 12.5px var(--font); color: var(--t3); border-bottom: 3px solid var(--w2); }
+.steps span.on { color: #fff; border-color: var(--y); }
+/* badges */
+.badges { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px 6px; }
+.badge { display: flex; flex-direction: column; align-items: center; gap: 5px; }
+.badge .b { width: 54px; height: 54px; border-radius: 50%; display: grid; place-items: center; border: 2.5px solid rgba(255,255,255,.22); color: rgba(255,255,255,.4); position: relative; }
+.badge .b.part { border-color: var(--y); color: var(--y); }
+.badge .b.full { border-color: var(--g); background: var(--g); color: #111; }
+.badge .b small { position: absolute; bottom: -7px; padding: 1px 5px; border-radius: 6px; background: #111; border: 1px solid rgba(255,255,255,.2); font: 700 9.5px var(--font); color: #fff; }
+.badge em { font-style: normal; font-size: 10.5px; color: var(--t2); text-align: center; }
+.stamps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.stamp { position: relative; padding: 10px 6px 8px; border-radius: 10px; background: var(--w1); text-align: center; }
+.stamp img { height: 22px; border-radius: 2px; margin: 0 auto 6px; display: block; opacity: .5; }
+.stamp.on img { opacity: 1; }
+.stamp strong { display: block; font: 600 11.5px var(--font); }
+.stamp small { font-size: 10.5px; color: var(--t3); }
+.stamp.on small { color: var(--g2); }
+.stamp .ck { position: absolute; top: 6px; right: 6px; width: 16px; height: 16px; border-radius: 50%; background: var(--g); display: grid; place-items: center; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+const B = '../../public/';
+const V = new URLSearchParams(location.search).get('v') || '1';
+const P = {
+  nature: '<path d="M3 13c2-1.6 3.6-1.6 5.6 0s3.6 1.6 5.6 0 3.6-1.6 5.8 0M3 18c2-1.6 3.6-1.6 5.6 0s3.6 1.6 5.6 0 3.6-1.6 5.8 0" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/><circle cx="9" cy="7" r="3" fill="currentColor"/>',
+  prehi: '<path d="M3 6c3-1.5 15-1.5 18 0v3H3V6Zm3 4h3v10H6V10Zm9 0h3v10h-3V10Z" fill="currentColor"/>',
+  phare: '<path d="M10 3h4l1 3H9l1-3Zm-1 4h6l1.5 14h-9L9 7Zm-6 2 3 1-.5 1.5L2.5 10.5 3 9Zm18 0 .5 1.5-3 1L18 10l3-1Z" fill="currentColor"/>',
+  patri: '<path d="M11 2h2v3h2v2h-2v2l6 4v9h-5v-5a2 2 0 0 0-4 0v5H5v-9l6-4V7H9V5h2V2Z" fill="currentColor"/>',
+  leg: '<path d="M6 3h12v2h3v3a4 4 0 0 1-4 4h-.4A6 6 0 0 1 13 15.9V18h3v3H8v-3h3v-2.1A6 6 0 0 1 7.4 12H7a4 4 0 0 1-4-4V5h3V3Z" fill="currentColor"/>',
+  plage: '<path d="M4 10a8 8 0 0 1 16 0H4Zm8 0 4 11M3 21h18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/>',
+  port: '<g stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"><circle cx="12" cy="5" r="2"/><path d="M12 7v14M5 13a7 7 0 0 0 14 0M8 10h8"/></g>',
+};
+const ic = (k, s = 16) => `<svg class="ic" width="${s}" height="${s}" viewBox="0 0 24 24">${P[k]}</svg>`;
+const X = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>';
+const CK = '<svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+const CH = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>';
+const ring = (pct, size, sw, inner, color = '#22c55e') => { const r = (size - sw) / 2, c = 2 * Math.PI * r; return `<span class="ring" style="width:${size}px;height:${size}px"><svg class="r" width="${size}" height="${size}"><circle cx="${size / 2}" cy="${size / 2}" r="${r}" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="${sw}"/><circle cx="${size / 2}" cy="${size / 2}" r="${r}" fill="none" stroke="${color}" stroke-width="${sw}" stroke-linecap="round" stroke-dasharray="${(Math.max(pct, pct ? 2 : 0) / 100) * c} ${c}" transform="rotate(-90 ${size / 2} ${size / 2})"/></svg><span class="in">${inner}</span></span>`; };
+// Données réelles
+const TYPES = [['Site naturel', 'nature', 33, '2/6'], ['Préhistoire', 'prehi', 0, '0/1'], ['Phare', 'phare', 0, '0/19'], ['Patrimoine', 'patri', 7, '2/28'], ['Légendaire', 'leg', 11, '1/9'], ['Plage', 'plage', 100, '1/1'], ['Port', 'port', 33, '1/3']];
+const GP = [['Léon', 'leon', 0, 0, 13, [['Bas Léon', 'bas-leon', 0, 7], ['Ouessant', 'ouessant', 0, 4], ['Pays Pagan', 'pays-pagan', 0, 1], ['Haut Léon', 'haut-leon', 0, 1]]],
+  ['Cornouaille', 'cornouaille', 16, 3, 19, [['Cap Sizun', 'cap-sizun', 3, 13], ['Pays Bigouden', 'pays-bigouden', 0, 1], ['Penn Sardin', 'penn-sardin', 0, 1], ['Aven', 'aven', 0, 3], ['Glazik', 'glazik', 0, 1]]]];
+const flag = (f) => `<img class="flag" src="${B}territoires/${f}.svg" alt="">`;
+const head = (title) => `<div class="top"><h1>${title}</h1><span class="x">${X}</span></div>`;
+const hero = (size = 84) => `<div class="hero">${ring(9, size, size / 10, `<span class="pct" style="font-size:${size / 3.6}px">9<small style="font-size:.55em">%</small></span>`)}<div><strong>${flag('finistere')}Ta conquête du bout du monde</strong><span><b>3</b> pépites visitées sur 32</span></div></div>`;
+const stats = () => `<div class="stats"><div><b style="color:var(--g2)">3</b><small>visitées</small></div><div><b style="color:var(--y)">1<small style="font-size:11px;color:var(--t3)">/9</small></b><small>légendaires</small></div><div><b style="color:#60a5fa">1<small style="font-size:11px;color:var(--t3)">/9</small></b><small>pays explorés</small></div></div>`;
+const links = () => `<div class="links"><span>Mes pépites visitées ${CH}</span><span>Ma to-do list ${CH}</span></div>`;
+const typeRows = () => TYPES.map(([l, k, p, f]) => `<div class="trow">${ic(k)}<em>${l} <small style="color:var(--t3)">${f}</small></em><div class="bar"><i style="width:${Math.max(p, p ? 3 : 0)}%"></i></div><b>${p} %</b></div>`).join('');
+const terrBars = () => GP.map(([l, f, p, n, t, pays]) => `<div class="gp"><div class="gp-h"><img src="${B}territoires/${f}.svg"><strong>${l}</strong><b><i>${p} %</i> · ${n}/${t}</b></div><div class="pays">${pays.map(([pl, pf, pn, pt]) => `<div><img src="${B}territoires/${pf}.svg">${pl}<b class="${pn ? 'on' : ''}">${pn}/${pt}</b><div class="bar"><i style="width:${(pn / pt) * 100}%"></i></div></div>`).join('')}</div></div>`).join('');
+
+// 1 · Stepper amélioré : onglets soulignés, une vue pleine hauteur par étape (ici l'étape 1)
+function v1() {
+  return `<div class="sheet">${head('Ta conquête')}<div class="steps"><span class="on">Conquête</span><span>Types</span><span>Territoires</span></div>
+    ${hero(110)}${stats()}
+    <div class="sec">Prochaine étape <b></b></div>
+    <div class="gp" style="display:flex;align-items:center;gap:12px">${ring(23, 52, 5, flag('cap-sizun'))}<div style="flex:1"><strong style="font:700 14px var(--title)">Cap Sizun</strong><br><span style="font-size:12.5px;color:var(--t2)">Plus que <b style="color:#fff">10 pépites</b> pour le compléter</span></div></div>
+    <div class="gp" style="display:flex;align-items:center;gap:12px">${ring(33, 52, 5, ic('port', 18))}<div style="flex:1"><strong style="font:700 14px var(--title)">Ports</strong><br><span style="font-size:12.5px;color:var(--t2)">Plus que <b style="color:#fff">2 ports</b> pour les avoir tous vus</span></div></div>
+    <p style="margin:14px 0 0;text-align:center;font-size:12px;color:var(--t3)">Glisse vers la gauche pour voir les types et les territoires →</p>
+    ${links()}</div>`;
+}
+// 2 · Page unique « tableau de bord » : barres de progression, lecture rapide
+function v2() {
+  return `<div class="sheet">${head('Ta conquête')}${hero(84)}${stats()}
+    <div class="sec">Par type <b>7 types</b></div>${typeRows()}
+    <div class="sec">Par territoire <b>1/9 pays explorés</b></div>${terrBars()}${links()}</div>`;
+}
+// 3 · Page unique « anneaux » : tout en cercles de progression (dans la continuité de l'actuel)
+function v3() {
+  const tg = TYPES.map(([l, k, p]) => `<div>${ring(p, 44, 4.5, ic(k, 17))}<em>${l}</em><b>${p} %</b></div>`).join('');
+  const terr = GP.map(([l, f, p, n, t, pays]) => `<div class="gp"><div class="gp-h">${ring(p, 46, 4.5, `<img src="${B}territoires/${f}.svg" style="height:18px;border-radius:2px">`)}<strong>${l}</strong><b><i>${p} %</i> · ${n}/${t}</b></div>
+    <div class="tgrid" style="margin-top:10px;grid-template-columns:repeat(5,1fr)">${pays.map(([pl, pf, pn, pt]) => `<div style="background:none;padding:2px">${ring(Math.round(pn / pt * 100), 38, 3.5, `<img src="${B}territoires/${pf}.svg" style="height:13px;border-radius:2px">`)}<em style="text-align:center;line-height:1.15">${pl}</em><b>${Math.round(pn / pt * 100)} %</b></div>`).join('')}</div></div>`).join('');
+  return `<div class="sheet">${head('Ta conquête')}<div style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px">${ring(9, 120, 11, '<span class="pct" style="font-size:34px">9<small style="font-size:.5em">%</small></span>')}<strong style="display:flex;gap:7px;align-items:center;font:700 17px var(--title)">${flag('finistere')}Ta conquête du bout du monde</strong><span style="font-size:13px;color:var(--t2)"><b style="color:var(--g2)">3</b> pépites visitées sur 32</span></div>
+    <div class="sec">Par type</div><div class="tgrid">${tg}</div>
+    <div class="sec">Par territoire</div>${terr}${links()}</div>`;
+}
+// 4 · Page unique « collection » : badges à débloquer (types) et tampons de territoires, côté jeu
+function v4() {
+  const badges = TYPES.map(([l, k, p, f]) => `<div class="badge"><span class="b ${p === 100 ? 'full' : p ? 'part' : ''}">${ic(k, 22)}<small>${f}</small></span><em>${l}</em></div>`).join('');
+  const all = GP.flatMap(([, , , , , pays]) => pays);
+  const stamps = all.map(([pl, pf, pn, pt]) => `<div class="stamp ${pn ? 'on' : ''}">${pn === pt ? `<span class="ck">${CK}</span>` : ''}<img src="${B}territoires/${pf}.svg"><strong>${pl}</strong><small>${pn}/${pt}</small></div>`).join('');
+  return `<div class="sheet">${head('Ta conquête')}
+    <div style="border-radius:14px;padding:14px;background:linear-gradient(135deg,#1f1f1f,#151515);border:1px solid rgba(255,255,255,.08)">${hero(84)}
+      <div style="margin-top:12px" class="bar"><i style="width:9%"></i></div><div style="display:flex;justify-content:space-between;margin-top:6px;font-size:11.5px;color:var(--t3)"><span>Prochain palier : <b style="color:#fff">Moussaillon</b> à 10 %</span><span>29 à découvrir</span></div></div>
+    <div class="sec">Badges de types <b>1/7 débloqué</b></div><div class="badges">${badges}</div>
+    <div class="sec">Tampons de territoires <b>0/9 complété</b></div>
+    <div style="display:flex;gap:8px;margin-bottom:8px">${GP.map(([l, f, p, n, t]) => `<div class="gp" style="flex:1;margin:0;display:flex;align-items:center;gap:8px"><img src="${B}territoires/${f}.svg" style="height:22px;border-radius:3px"><div><strong style="font:700 13px var(--title)">${l}</strong><br><small style="font-size:11px;color:${p ? 'var(--g2)' : 'var(--t3)'}">${p} % · ${n}/${t}</small></div></div>`).join('')}</div>
+    <div class="stamps">${stamps}</div>${links()}</div>`;
+}
+document.getElementById('root').innerHTML = { 1: v1, 2: v2, 3: v3, 4: v4 }[V]();
+</script>
+</body>
+</html>
