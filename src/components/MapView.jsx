@@ -127,7 +127,7 @@ const drawTrees = (ctx) => {
 const NO_HOVER = typeof window !== 'undefined' && !!window.matchMedia?.('(hover: none)').matches;
 
 const MAX_BOUNDS = typeof window !== 'undefined' && window.innerWidth < 900
-  ? [[-6.4, 46.6], [-1.7, 50.4]] // au nord, de la marge pour voir le Finistère sous la popup de progression
+  ? [[-6.4, 45.9], [-1.7, 51.1]] // en hauteur, de la marge pour déplacer la carte même dézoomée à 70 % (et voir le Finistère sous la popup)
   : [[-9.5, 47.0], [-1.7, 49.3]]; // à l'ouest, de la marge pour la fiche posée sur la carte
 
 // Précharge en arrière-plan les tuiles du Finistère aux petits zooms (mises en cache par
