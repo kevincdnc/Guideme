@@ -34,7 +34,7 @@ export default {
       title: "L'essentiel",
       paragraphs: [
         "La pointe du Van, Beg ar Vann en breton, est l'extrémité ouest de la commune de Cléden-Cap-Sizun. Elle ferme au nord la baie des Trépassés, que la pointe du Raz ferme au sud. Moins fréquentée que sa voisine, elle est souvent préférée pour son aspect plus naturel, et fait partie du même Grand Site de France.",
-        "Sa roche, plus friable que celle de la pointe du Raz, résiste moins bien aux assauts de la mer. Résultat : cette pointe n'en a que le nom. Elle s'évase en nombreuses avancées rocheuses, au point qu'on a du mal à en trouver l'extrémité. Quelques rochers monumentaux s'en détachent, dont le fameux rocher Morgane, à l'ouest de la chapelle.",
+        "Sa roche, plus friable que celle de la pointe du Raz, résiste moins bien aux assauts de la mer. Résultat : cette pointe n'en a que le nom. Elle s'évase en nombreuses avancées rocheuses, au point qu'on a du mal à en trouver l'extrémité. Quelques rochers monumentaux s'en détachent, dont le fameux rocher de Mary-Morgant, à l'ouest de la chapelle.",
         "Sur la pointe se dresse la chapelle Saint-They, classée monument historique depuis 1914 ; un peu plus bas, en direction de la baie des Trépassés, une fontaine de dévotion du XVIIe siècle est dédiée au même saint.",
       ],
     },
@@ -43,8 +43,8 @@ export default {
       nav: 'La chapelle',
       title: 'Saint-They, au bord du vide',
       paragraphs: [
-        "Entre la baie des Trépassés et la pointe, la chapelle Saint-They, la plus vaste des chapelles de Cléden, surplombe le raz de Sein au bord de la falaise. Elle a été bâtie au XVIIe siècle à la place d'une chapelle plus ancienne qui tombait en ruine. Elle est dédiée à saint They, un saint peu connu qui aurait été disciple de saint Guénolé à l'abbaye de Landévennec.",
-        "Autour, le mur de l'enclos et une croix monumentale tronquée de 1772, ornée de deux statues de saint Jacques. À l'intérieur, un maître-autel en bois sculpté et un Christ en albâtre, protégé dans une vitrine. Un peu plus loin vers la baie, une fontaine de dévotion du XVIIe siècle.",
+        "Entre la baie des Trépassés et la pointe, la chapelle Saint-They, la plus vaste des chapelles de Cléden, surplombe le raz de Sein au bord de la falaise. Elle a été bâtie au XVIIe siècle à la place d'une chapelle plus ancienne qui tombait en ruine. Elle est dédiée à saint They, un saint peu connu qu'une tradition fait disciple de saint Guénolé à l'abbaye de Landévennec (d'autres l'identifient à Adéodat, disciple de saint Clair de Nantes).",
+        "Autour, le mur de l'enclos et une croix monumentale tronquée de 1772, avec un saint Jacques d'un côté et une Vierge voilée de l'autre. À l'intérieur, un maître-autel en bois sculpté et un Christ en albâtre, protégé dans une vitrine. Un peu plus loin vers la baie, une fontaine de dévotion du XVIIe siècle.",
         "Un vieux cantique breton résume l'attachement des habitants à ce lieu : « Que demeure longtemps encore debout la petite chapelle au bord de la mer, afin que saint They, depuis sa porte, puisse voir les bateaux passer. » Depuis 1997, la commune et l'association Sant They Ar Van la restaurent pas à pas.",
       ],
     },
@@ -86,7 +86,7 @@ export default {
           text: "Un peu plus abritée des houles de suroît que sa voisine, la pointe du Van offre un visage plus doux et moins découpé. Elle garde pourtant fièrement l'entrée de la baie de Douarnenez.",
         },
         { title: "Une chapelle devenue corps de garde", text: "En 1818, la chapelle servait de corps de garde à la batterie de Saint-They. Rendue à la commune, elle n'avait plus ni toit ni porte ; pour tout mobilier, un lit de camp, un râtelier d'armes, une table et un banc." },
-        { title: "Reconstruite morceau par morceau", text: "La chapelle actuelle remplace au XVIIe siècle un édifice plus ancien qui tombait en ruine. Les dates se lisent dans la pierre : pignon est en 1612, enclos en 1660, pignon ouest et clocher en 1674, contreforts de la porte ouest en 1685." },
+        { title: "Reconstruite morceau par morceau", text: "La chapelle actuelle remplace au XVIIe siècle un édifice plus ancien qui tombait en ruine. Les comptes de la fabrique, tenus à partir de 1636, en détaillent le chantier, et des dates se lisent dans la pierre : pignon est en 1612, enclos en 1660, pignon ouest et clocher en 1674, contreforts de la porte ouest en 1685." },
         { title: "Deux fontaines et deux croix", text: "Autour de la chapelle coulent deux fontaines de dévotion, Saint-They et Saint-Mathieu. Deux croix veillent : celle de Trouguer dans la lande, et celle de l'enclos, haute de quatre mètres, avec saint Jacques d'un côté et une Vierge voilée de l'autre." },
         { title: "Les moulins « kandelou »", text: "Le Cap Sizun comptait de nombreux kandelou, de petits moulins de ferme en bois tournant sur pivot, bâtis par les paysans pour se passer des meuniers. À Cléden, on dénombrait dix-huit moulins à vent en 1950, onze en 2018 ; un kandelou a été reconstruit près du moulin de Trouguer, pour montrer comment ils fonctionnaient." },
         { title: "La cloche fêlée de 1637", text: "En 1637, une procession vient prier à Saint-They pour que Louis XIII et Anne d'Autriche, mariés depuis vingt-deux ans, aient enfin un héritier. Le sonneur, Cléden Le Moan, carillonne si fort à son arrivée que la cloche se fêle. Aucun chemin ne mène à la chapelle : impossible d'y monter une cloche neuve. Le conseil, réuni chez la débitante Éléna Charles, décide de la fondre sur place. Les comptes de 1638-1639 détaillent tout, des sacs de charbon au métal acheté à Pont-Croix, pour 108 livres. Louis XIV naît l'année suivante, en 1638." },
@@ -211,6 +211,7 @@ export default {
     }
   ],
   sources: [
+    { label: "Ministère de la Culture, POP : chapelle de Saint-They (PA00089868)", url: 'https://pop.culture.gouv.fr/notice/merimee/PA00089868' },
     { label: "Inventaire général du patrimoine culturel, Région Bretagne : oppidum du Castel-Meur (IA00006153)", url: 'https://documents.cap-sizun.com/189-l-oppidum-du-castel-meur-en-cleden-cap-sizun-dossier-d-inventaire.html' },
     { label: "H. Le Carguet : Meules et molettes préhistoriques, gauloises et romaines trouvées dans le Cap-Sizun, Bulletin de la Société archéologique du Finistère (1893)", url: 'https://documents.cap-sizun.com/128-meules-et-molettes-prehistoriques-gauloises-et-romaines-trouvees-dans-le-cap-sizun.html' },
     { label: "H. Le Carguet : La légende de la sirène du Cap-Sizun, Bulletin de la Société archéologique du Finistère (1888)", url: 'https://documents.cap-sizun.com/121-la-legende-de-la-sirene-du-cap-sizun.html' },

@@ -1,33 +1,33 @@
 {
  "pointe-du-raz": {
-  "part": 45,
-  "nouveaux": 44,
-  "total": 97
+  "part": 57,
+  "nouveaux": 83,
+  "total": 145
  },
  "baie-des-trepasses": {
-  "part": 42,
-  "nouveaux": 27,
-  "total": 64
- },
- "pointe-du-van": {
-  "part": 45,
-  "nouveaux": 26,
-  "total": 58
- },
- "ile-de-sein": {
-  "part": 37,
-  "nouveaux": 34,
+  "part": 56,
+  "nouveaux": 51,
   "total": 91
  },
+ "pointe-du-van": {
+  "part": 67,
+  "nouveaux": 70,
+  "total": 104
+ },
+ "ile-de-sein": {
+  "part": 58,
+  "nouveaux": 90,
+  "total": 155
+ },
  "audierne": {
-  "part": 46,
-  "nouveaux": 53,
-  "total": 114
+  "part": 52,
+  "nouveaux": 85,
+  "total": 165
  },
  "menez-dregan": {
-  "part": 37,
-  "nouveaux": 20,
-  "total": 54
+  "part": 43,
+  "nouveaux": 29,
+  "total": 68
  },
  "pointe-du-millier": {
   "part": 49,
@@ -40,9 +40,9 @@
   "total": 70
  },
  "pont-croix": {
-  "part": 42,
-  "nouveaux": 36,
-  "total": 85
+  "part": 45,
+  "nouveaux": 47,
+  "total": 104
  },
  "douarnenez": {
   "part": 32,

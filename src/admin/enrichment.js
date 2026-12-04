@@ -40,6 +40,8 @@ export function extractAtoms(text) {
   return out;
 }
 
+const legendTexts = (l) => [l.title, ...(l.paragraphs || []), l.quote?.translation, l.truth, l.teller];
+
 // Texte rédigé de la fiche (tout ce que le lecteur lit)
 export function ficheTexts(p) {
   return [
@@ -50,6 +52,8 @@ export function ficheTexts(p) {
     ...(p.facts || []).map((f) => `${f.value} ${f.label}`),
     p.funFact && `${p.funFact.title} ${p.funFact.text}`,
     ...(p.practical || []).map((x) => `${x.title}. ${x.text}`),
+    // Légendes & contes : récits recueillis (texte, traduction de la citation, « Le fin mot », conteur)
+    ...(p.legends || []).flatMap(legendTexts),
   ].filter(Boolean);
 }
 
@@ -96,6 +100,7 @@ export function enrichment(p) {
   const anecdotes = (p.sections || []).flatMap((x) => x.anecdotes || []);
   const blocs = [
     ['anecdotes', anecdotes.map((x) => `${x.title}. ${x.text}`)],
+    ['légendes', (p.legends || []).map((l) => legendTexts(l).filter(Boolean).join(' '))],
     ['médailles', (p.records || []).map((r) => `${r.title}. ${r.text || ''} ${r.more || ''}`)],
     ['repères', (p.timeline || []).map((t) => `${t.year} ${t.text}`)],
     ['chiffres clés', (p.facts || []).map((f) => `${f.value} ${f.label}`)],

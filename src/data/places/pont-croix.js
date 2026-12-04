@@ -44,7 +44,7 @@ export default {
       paragraphs: [
         "Au fond de la ria du Goyen, à quelques kilomètres d'Audierne, Pont-Croix est née d'une motte féodale puis d'un château, bâtis sur un promontoire au-dessus de la rivière. Aujourd'hui, on voit d'abord la flèche de Notre-Dame-de-Roscudon, qui domine les maisons de granit serrées autour d'elle.",
         "Petite Cité de Caractère de Bretagne, la ville a gardé de belles demeures du XVe au XIXe siècle, des ruelles pavées et des escaliers qui descendent jusqu'au pont et à l'ancien port. En 2025, elle est devenue le premier village de France élu « Best Tourism Village » par ONU Tourisme.",
-        "La flèche de Roscudon, élevée vers 1450, culmine à 67 mètres ; elle a servi de modèle aux flèches de la cathédrale de Quimper, construites entre 1854 et 1856. L'église est classée monument historique dès 1851.",
+        "La flèche de Roscudon, élevée vers 1450, culmine à 67 mètres ; elle a servi de modèle aux flèches de la cathédrale de Quimper, construites entre 1854 et 1856. L'église est classée monument historique depuis 1862.",
       ],
     },
     {
@@ -52,7 +52,7 @@ export default {
       nav: 'La collégiale',
       title: 'Notre-Dame-de-Roscudon, une église qui a fait école',
       paragraphs: [
-        "Fondée au XIIIe siècle par les seigneurs de Pont-Croix, l'église a gardé de cette époque sa longue nef et le début du chœur ; le reste a été remanié aux XVe et XVIe siècles. Son maître d'œuvre connaissait bien les cathédrales anglaises : colonnes cantonnées de fines colonnettes, moulures en sifflet… Ce style, peut-être né à la chapelle de Languidou, s'est diffusé dans le pays bigouden et le Cap Sizun sous le nom d'« école de Pont-Croix ».",
+        "Fondée au XIIIe siècle par les seigneurs de Pont-Croix (dès la seconde moitié du XIIe siècle selon le chanoine Abgrall, en 1894), l'église a gardé de cette époque sa longue nef et le début du chœur ; le reste a été remanié aux XVe et XVIe siècles. Son maître d'œuvre connaissait bien les cathédrales anglaises : colonnes cantonnées de fines colonnettes, moulures en sifflet… Ce style, peut-être né à la chapelle de Languidou, s'est diffusé dans le pays bigouden et le Cap Sizun sous le nom d'« école de Pont-Croix ».",
         "Vers 1450, Jean de Rosmadec et sa femme Jeanne Thomelin font élever le clocher sur la croisée du transept. Sa flèche, avec sa double galerie et ses clochetons, servira de modèle à l'architecte diocésain Joseph Bigot pour achever au XIXe siècle les flèches de la cathédrale de Quimper. Abattue par la tempête de 1987, elle a été restaurée dans les années qui ont suivi. Au sud, le grand porche du tournant des XIVe et XVe siècles, démonté et remonté en 1691, est orné d'une grande rose et de quatre-feuilles.",
         "À l'intérieur, cherche la Cène en bois doré, un haut-relief inspiré d'une gravure de Hendrick Goltzius datée de 1585, la chaire sculptée par Jacques Calvarin en 1724, et les vitraux contemporains de Jean-Jacques Gruber, posés en 1977 et 1978. L'église est classée monument historique depuis 1862.",
       ],

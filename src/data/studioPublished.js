@@ -34,7 +34,7 @@ export default {
     "fold": true,
     "title": "Comment la pointe est devenue Grand Site",
     "paragraphs": [
-     "Les premiers classements de sites du Cap Sizun remontent aux années 1910, et la pointe du Raz est classée en 1942 au titre de la loi de 1930 sur les sites. Mais c'est l'afflux de visiteurs, jusqu'à près d'un million certaines années, qui pousse l'État et les collectivités à agir : l'Opération Grand Site est décidée le 22 novembre 1989, sur près de 200 hectares entre la pointe du Raz, la baie des Trépassés et la pointe du Van.",
+     "Les premiers classements de sites du Cap Sizun remontent aux années 1910, et la pointe du Raz est d'abord inscrite comme site, avant d'être classée par décret du 21 décembre 1987, sur 369 hectares à Plogoff et Cléden-Cap-Sizun. Mais c'est l'afflux de visiteurs, jusqu'à près d'un million certaines années, qui pousse l'État et les collectivités à agir : l'Opération Grand Site est décidée le 22 novembre 1989, sur près de 200 hectares entre la pointe du Raz, la baie des Trépassés et la pointe du Van.",
      "Hôtels démolis, commerces et parkings repoussés à 800 mètres, lande replantée : à la fin des travaux, en 1996, le Syndicat mixte de la pointe du Raz, créé en 1991, prend la gestion du site. Le label Grand Site de France, créé en 2003, lui est attribué le 17 juin 2004, parmi les tout premiers en France.",
      "Le périmètre s'élargit ensuite à toute la côte nord du Cap Sizun. Renouvelé le 31 juillet 2019, le label couvre près de 8 700 hectares sur cinq communes : Beuzec-Cap-Sizun, Cléden-Cap-Sizun, Goulien, Plogoff et Primelin. La candidature pour 2026-2033 propose de l'étendre aux dix communes de la communauté de communes, île de Sein comprise."
     ]
@@ -79,6 +79,18 @@ export default {
      {
       "title": "Une veille jour et nuit",
       "text": "En 2023, le sémaphore reçoit une nouvelle chambre de veille aux larges baies vitrées. Avec Saint-Mathieu et Penmarc'h, il fait partie des 36 sémaphores français de première catégorie, qui surveillent en permanence, à vue et à la radio, la chaussée de Sein et les baies de Douarnenez et d'Audierne."
+     },
+     {
+      "title": "Des canots suspendus aux falaises",
+      "text": "Chaque hiver, faute d'abri, les petits canots du Cap, les « coquets », étaient hissés à bout de bras le long des falaises et suspendus dans les rochers de la pointe, à soixante ou quatre-vingts pieds au-dessus de la mer. L'usage a duré jusqu'en 1884-1888, quand on a installé des treuils."
+     },
+     {
+      "title": "Le raz de Fontenoy",
+      "text": "Sur les anciennes cartes marines, le raz de Sein s'appelait le raz de Fontenoy. Au début du XVIIe siècle, le petit port de Feunteun-od, sur la face sud de la pointe, était le centre d'une pêcherie de merlus séchés, revendus par Audierne jusqu'à Bordeaux et en Espagne. On trouvait encore, en 1910, des pierres à aiguiser sur l'emplacement des maisons de la falaise."
+     },
+     {
+      "title": "Danser pour la gloire de Dieu",
+      "text": "Au XVIIe siècle, les missionnaires Michel Le Nobletz et Julien Maunoir durent combattre un vieil usage de la pointe : danser dans la chapelle de Lescoff. Les chansons qu'on y chantait, comme celle de Jeannette Le Nortman, servaient de mémoire au village."
      }
     ]
    }

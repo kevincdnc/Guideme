@@ -66,7 +66,7 @@ export default {
       fold: true,
       title: 'Comment la pointe est devenue Grand Site',
       paragraphs: [
-        "Les premiers classements de sites du Cap Sizun remontent aux années 1910, et la pointe du Raz est classée en 1942 au titre de la loi de 1930 sur les sites. Mais c'est l'afflux de visiteurs, jusqu'à près d'un million certaines années, qui pousse l'État et les collectivités à agir : l'Opération Grand Site est décidée le 22 novembre 1989, sur près de 200 hectares entre la pointe du Raz, la baie des Trépassés et la pointe du Van.",
+        "Les premiers classements de sites du Cap Sizun remontent aux années 1910, et la pointe du Raz est d'abord inscrite comme site, avant d'être classée par décret du 21 décembre 1987, sur 369 hectares à Plogoff et Cléden-Cap-Sizun. Mais c'est l'afflux de visiteurs, jusqu'à près d'un million certaines années, qui pousse l'État et les collectivités à agir : l'Opération Grand Site est décidée le 22 novembre 1989, sur près de 200 hectares entre la pointe du Raz, la baie des Trépassés et la pointe du Van.",
         "Hôtels démolis, commerces et parkings repoussés à 800 mètres, lande replantée : à la fin des travaux, en 1996, le Syndicat mixte de la pointe du Raz, créé en 1991, prend la gestion du site. Le label Grand Site de France, créé en 2003, lui est attribué le 17 juin 2004, parmi les tout premiers en France.",
         "Le périmètre s'élargit ensuite à toute la côte nord du Cap Sizun. Renouvelé le 31 juillet 2019, le label couvre près de 8 700 hectares sur cinq communes : Beuzec-Cap-Sizun, Cléden-Cap-Sizun, Goulien, Plogoff et Primelin. La candidature pour 2026-2033 propose de l'étendre aux dix communes de la communauté de communes, île de Sein comprise.",
       ],
@@ -112,7 +112,7 @@ export default {
   timeline: [
     { year: '1839', text: 'Allumage du phare du Bec du Raz, sur la pointe (aujourd\'hui le sémaphore).' },
     { year: '1887', text: 'Les feux de la pointe s\'éteignent à l\'allumage du phare de la Vieille.' },
-    { year: '1942', text: 'Premier classement de la pointe au titre de la loi de 1930 sur les sites.' },
+    { year: '1987', text: 'Décret du 21 décembre : la pointe est classée parmi les sites du Finistère (369 hectares).' },
     { year: '1962', text: 'Construction de la cité commerciale contre le sémaphore.' },
     { year: '1978', text: 'Début de la mobilisation contre le projet de centrale nucléaire de Plogoff.' },
     { year: '1989', text: 'Lancement de l\'Opération Grand Site, le 22 novembre.' },
@@ -338,6 +338,7 @@ export default {
     },
   ],
   sources: [
+    { label: "Décision du 31 juillet 2019 renouvelant le label Grand Site de France (vise le décret de classement du 21 décembre 1987)", url: 'https://aida.ineris.fr/reglementation/decision-310719-relative-renouvellement-label-grand-site-france-pointe-raz-cap-sizun' },
     { label: "H. Le Carguet : La morue du raz de Fontenay, Bulletin de la Société archéologique du Finistère (1910)", url: 'https://documents.cap-sizun.com/153-le-cap-sizun-suite-la-morue-du-raz-de-fontenay.html' },
     { label: "Département du Finistère : Balades adaptées en Finistère, le sentier de la Pointe du Raz (2026)", url: "https://www.toutcommenceenfinistere.com/wp-content/uploads/2026/02/20260120-TCF-BaladeAdaptee_PointeDuRaz.pdf" },
     { label: 'Wikipédia : Pointe du Raz', url: 'https://fr.wikipedia.org/wiki/Pointe_du_Raz' },

@@ -82,7 +82,7 @@ export default {
         },
         {
           title: 'Neuf prêtresses et un oracle',
-          text: "Au Ier siècle, le géographe romain Pomponius Mela parle de Sena, célèbre pour l'oracle d'une divinité gauloise servi par neuf prêtresses. On leur prêtait le pouvoir de prophétiser, d'évoquer les morts et de déchaîner les vagues et les vents.",
+          text: "Au Ier siècle, le géographe romain Pomponius Mela parle de Sena, célèbre pour l'oracle d'une divinité gauloise servi par neuf prêtresses. On leur prêtait le pouvoir de prédire l'avenir, de guérir les maux incurables et de déchaîner la mer et les vents. Que Sena soit bien Sein reste discuté : un article de 1882 penchait plutôt pour Ouessant.",
         },
         {
           title: 'Un mur de 7 000 ans sous la mer',
