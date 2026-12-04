@@ -5492,7 +5492,7 @@ details.sources[open] > summary { margin-bottom: 8px; }
   .pm-close svg { width: 20px !important; height: 20px !important; }
   .pm-types button { background: rgba(255,255,255,.035) !important; }
   .pm-types li.is-on button { background: rgba(255,255,255,.13) !important; }
-  .terr-col-big > button { position: relative; background: #222 !important; border: 0 !important; border-radius: 8px !important; }
+  .terr-col-big > button { position: relative; background: #222 !important; border: 0 !important; }
   .terr-col-big > button.is-on { background: #fff !important; }
   .terr-col-big > button.is-on .progress-outline-track { stroke: #d4d4d4; }
 }

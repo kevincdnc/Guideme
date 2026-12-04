@@ -208,7 +208,7 @@ const PlaceCard = memo(function PlaceCard({ place, selected, onOpen, onSelect, v
 });
 
 // Contour du bloc de progression : la jauge fait le tour du bloc (comme l'ancien anneau, en rectangle)
-function ProgressOutline({ pct }) {
+function ProgressOutline({ pct, radius = 8 }) {
   const ref = useRef(null);
   const [size, setSize] = useState(null);
   useEffect(() => {
@@ -219,7 +219,7 @@ function ProgressOutline({ pct }) {
     return () => ro.disconnect();
   }, []);
   // Même tracé pour les deux lignes (centrées l'une sur l'autre) : contour gris 1 px, progression verte 2 px
-  const inset = 1, r = 7;
+  const inset = 1, r = radius - 1;
   return (
     <svg ref={ref} className="progress-outline" width={size?.w || 0} height={size?.h || 0} aria-hidden="true">
       {size && (
@@ -401,7 +401,7 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
                   <strong>{r.label}</strong>
                   <span className="terr-count"><b>{total ? Math.round((n / total) * 100) : 0} %</b> · {n}/{total}</span>
                   {/* même jauge verte autour du rectangle que le bouton Finistère de la barre */}
-                  {extra.outline && <ProgressOutline pct={total ? Math.round((n / total) * 100) : 0} />}
+                  {extra.outline && <ProgressOutline pct={total ? Math.round((n / total) * 100) : 0} radius={12} />}
                 </button>
               );
             };
