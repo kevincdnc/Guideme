@@ -314,9 +314,9 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
           {/* Mobile : panneau bas (1/3 de l'écran) en 3 volets glissables, avec bouton fermer */}
           {mobile && (
             <div className="pm-top">
-              <span className="pm-title">{['Ta conquête', 'Territoires'][slide]}</span>
+              <span className="pm-title">{['Ma conquête', 'Mes territoires'][slide]}</span>
               <div className="pm-pager" role="tablist" aria-label="Volets de la progression (glisse pour changer)">
-                {['Ta conquête', 'Territoires'].map((l, i) => (
+                {['Ma conquête', 'Mes territoires'].map((l, i) => (
                   <button key={l} role="tab" aria-selected={slide === i} aria-label={l} className={slide === i ? 'is-on' : ''} onClick={() => goSlide(i)}><i /></button>
                 ))}
               </div>
@@ -345,22 +345,22 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
                 <div className="pm-hero">
                   <Ring pct={pct} size={68} stroke={7}><b>{pct}<small>%</small></b></Ring>
                   <div className="pm-hero-txt">
-                    <strong>Ta conquête du bout du monde</strong>
+                    <strong>Ma conquête du bout du monde</strong>
                     <span><b>{done.length}</b> pépite{done.length > 1 ? 's' : ''} visitée{done.length > 1 ? 's' : ''} sur {places.length}</span>
                   </div>
                   <img className="pm-hero-flag" src={`${import.meta.env.BASE_URL}territoires/finistere.svg`} alt="Drapeau du Finistère" />
                 </div>
                 <ul className="pm-types" aria-label="Ta conquête par type de pépite">{typesRow}</ul>
                 <div className="pm-links">
-                  <button className="progress-account pm-link-done" onClick={() => { setOpen(false); onAccount?.(); }}><Icon name="check" size={15} stroke={2.8} />Mes pépites visitées</button>
                   <button className="progress-account pm-link-want" onClick={() => { setOpen(false); onTodo ? onTodo() : onAccount?.(); }}><Icon name="star" size={15} stroke={2.2} />Ma to-do list</button>
+                  <button className="progress-account pm-link-done" onClick={() => { setOpen(false); onAccount?.(); }}><Icon name="check" size={15} stroke={2.8} />Pépites visitées</button>
                 </div>
               </div>
             );
           })() : <>
           <div className="progress-head">
             <img className="progress-head-flag" src={`${import.meta.env.BASE_URL}territoires/finistere.svg`} alt="Drapeau du Finistère" />
-            <strong>Ta conquête du bout du monde</strong>
+            <strong>Ma conquête du bout du monde</strong>
             <span><b>{done.length}</b> pépite{done.length > 1 ? 's' : ''} visitée{done.length > 1 ? 's' : ''} sur {places.length}</span>
           </div>
           <div className="progress-bar-row">
@@ -1381,11 +1381,11 @@ export default function App() {
   // Fermeture : la liste descend jusqu'au cran intermédiaire (et pas tout en bas), puis le panneau prend le relais sans saut
   const closeSheet = () => {
     const el = railWrapRef.current;
-    if (el) el.style.animation = '';
+    if (el) { el.style.animation = ''; el.dataset.closing = '1'; } // la barre et les tags redescendent dès le début de la fermeture
     setFromList(true);
-    if (!el || reduced) { setT(0); measure(0); setSheet('map'); return; }
+    if (!el || reduced) { if (el) delete el.dataset.closing; setT(0); measure(0); setSheet('map'); return; }
     setT(Math.max(0, el.offsetHeight - midH.current), 360);
-    setTimeout(() => { setT(0); setSheet('map'); requestAnimationFrame(() => measure(0)); }, 360);
+    setTimeout(() => { delete el.dataset.closing; setT(0); setSheet('map'); requestAnimationFrame(() => measure(0)); }, 360);
   };
   // Progression ouverte : le panneau du bas se réduit au minimum, puis revient comme avant à la fermeture
   const autoMini = useRef(false);

@@ -5354,3 +5354,28 @@ details.sources[open] > summary { margin-bottom: 8px; }
   .pc-flag { touch-action: manipulation; }
   .pc-flag:hover { color: inherit; border-color: var(--line); }
 }
+/* Un seul jaune de marque pour les textes mis en avant (médailles, « Effacer les filtres »…) : celui du logo,
+   un peu plus orangé pour rester lisible sur fond clair */
+:root { --brand-y: #f5a000; }
+.pc-records, .pc-records svg, .rail-wrap .rail .place-card .pc-records { color: var(--brand-y) !important; }
+.pc-records svg { fill: var(--brand-y) !important; stroke: var(--brand-y) !important; }
+.mf-clear { color: var(--brand-y) !important; text-decoration-color: var(--brand-y) !important; }
+.mf-clear:disabled { color: var(--ink-3) !important; }
+@media (max-width: 899px) {
+  /* popup progression : drapeau -30 %, to-do discrète à gauche, pépites visitées à droite */
+  .pm-hero-flag { height: 32px !important; }
+  .pm-game .pm-links .pm-link-want { background: rgba(255,255,255,.12) !important; color: #fff !important; }
+  /* cartes photo : étoile et coche comme sur les cartes de la liste (fond blanc, bord fin, coins carrés) */
+  .rail-wrap .rail .place-card .pc-flag { width: 30px !important; height: 30px !important; border-radius: 6px !important; background: #fff !important; border: 1px solid var(--line, #e7e5df) !important; box-shadow: none !important; color: #8a8a8a !important; }
+  .rail-wrap .rail .place-card .pc-flag--want.is-on { background: var(--y-500) !important; border-color: var(--y-500) !important; color: #fff !important; }
+  .rail-wrap .rail .place-card .pc-flag--done.is-on { background: #16a34a !important; border-color: #16a34a !important; color: #fff !important; }
+  /* retour de la liste vers la carte : barre et tags glissent ensemble, même courbe, même durée */
+  .topbar { transition: transform .42s cubic-bezier(.32,.72,0,1), opacity .2s ease !important; }
+  body:has(.rail-wrap.is-list) .topbar { transform: translateY(calc(-100% - 12px - var(--safe-top))) !important; opacity: 0 !important; transition: transform .42s cubic-bezier(.32,.72,0,1), opacity .3s ease .1s !important; }
+  .map-filters { transition: transform .42s cubic-bezier(.32,.72,0,1) !important; }
+  body:has(.rail-wrap.is-list) .map-filters { top: calc(74px + var(--safe-top)) !important; transform: translateY(-62px); }
+}
+@media (max-width: 899px) {
+  body:has(.rail-wrap.is-list[data-closing]) .topbar { transform: none !important; opacity: 1 !important; pointer-events: auto !important; transition: transform .42s cubic-bezier(.32,.72,0,1), opacity .2s ease !important; }
+  body:has(.rail-wrap.is-list[data-closing]) .map-filters { transform: none !important; }
+}
