@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<title>Panneau réduit : 4 pistes</title>
+<style>
+@font-face { font-family: 'Mochiy Pop One'; src: url(../timeline/fonts/mochiy-pop-one-latin-400-normal.woff2) format('woff2'); }
+@font-face { font-family: 'Rubik Variable'; src: url(../timeline/fonts/rubik-latin-wght-normal.woff2) format('woff2'); font-weight: 300 900; }
+@font-face { font-family: 'Inter Variable'; src: url(../timeline/fonts/inter-latin-wght-normal.woff2) format('woff2'); font-weight: 100 900; }
+:root { --y: #ffb900; --font: 'Inter Variable', system-ui, sans-serif; --title: 'Rubik Variable', sans-serif; --brand: 'Mochiy Pop One', sans-serif; --line: #e7e5df; --ink3: #8a8a8a; --g6: #16a34a; }
+* { box-sizing: border-box; }
+body { margin: 0; width: 390px; height: 664px; overflow: hidden; position: relative; font: 14px/1.35 var(--font); color: #111; -webkit-font-smoothing: antialiased;
+  background: url(fond-carte.png) 0 0 / 390px auto no-repeat; }
+svg { display: block; }
+.sheet { position: absolute; left: 0; right: 0; bottom: 0; background: #fff; border-radius: 18px 18px 0 0; box-shadow: 0 -8px 26px rgba(0,0,0,.14); padding: 8px 0 14px; }
+.handle { width: 42px; height: 5px; border-radius: 3px; background: #cfcfcf; margin: 0 auto 8px; }
+.row { display: flex; align-items: center; justify-content: space-between; padding: 0 16px; margin-bottom: 10px; }
+.row p { margin: 0; font-size: 14px; color: #777; } .row b { color: #111; font-weight: 700; margin-right: 4px; }
+.filt { height: 40px; padding: 0 14px; border-radius: 10px; border: 1.5px solid #111; display: inline-flex; align-items: center; gap: 7px; font: 600 14px var(--font); background: #fff; }
+.med { display: inline-flex; align-items: center; gap: 3px; color: #b8860b; font-weight: 700; font-size: 12.5px; }
+.flag { width: 32px; height: 32px; border-radius: 8px; border: 1px solid var(--line); display: grid; place-items: center; color: #9a9a9a; background: #fff; }
+.strip { display: flex; gap: 8px; padding: 0 16px; overflow: hidden; }
+.ph { display: block; flex: none; background: #ccc center / cover no-repeat; }
+/* A : pellicule photo */
+.a .ph { width: 74px; height: 74px; border-radius: 12px; position: relative; }
+.a .ph.on { width: 92px; height: 92px; border-radius: 14px; box-shadow: 0 0 0 3px #fff, 0 0 0 5.5px var(--y); margin: 0 4px; }
+.a .strip { align-items: center; height: 100px; padding-left: 22px; }
+.a .info { display: flex; align-items: center; gap: 10px; padding: 8px 16px 0; }
+.a .info h3 { margin: 0; font: 700 16px var(--title); } .a .info small { color: var(--ink3); font-size: 12.5px; }
+.a .info .sp { flex: 1; }
+/* B : cartes verticales */
+.b .card { flex: none; width: 146px; border-radius: 14px; border: 1px solid var(--line); overflow: hidden; background: #fff; }
+.b .card.on { border: 2px solid #111; box-shadow: 3px 3px 0 #111; }
+.b .card .ph { width: 100%; height: 92px; position: relative; }
+.b .card .tx { padding: 8px 10px 10px; } .b .card h3 { margin: 0 0 2px; font: 700 13.5px/1.2 var(--title); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.b .card small { color: var(--ink3); font-size: 12px; display: flex; gap: 6px; align-items: center; }
+.b .mini { position: absolute; top: 6px; right: 6px; display: flex; gap: 4px; }
+.b .mini span { width: 26px; height: 26px; border-radius: 50%; background: rgba(255,255,255,.92); display: grid; place-items: center; color: #555; }
+/* C : stories */
+.c .st { flex: none; width: 112px; height: 150px; border-radius: 14px; position: relative; overflow: hidden; background: #ccc center / cover; }
+.c .st::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 40%, rgba(0,0,0,.72)); }
+.c .st.on { box-shadow: inset 0 0 0 3px var(--y); }
+.c .st.on::before { content: ''; position: absolute; inset: 0; border: 3px solid var(--y); border-radius: 14px; z-index: 2; }
+.c .st .tx { position: absolute; left: 9px; right: 9px; bottom: 8px; z-index: 1; color: #fff; }
+.c .st h3 { margin: 0; font: 700 13px/1.15 var(--title); } .c .st small { font-size: 11px; opacity: .8; }
+.c .st .ck { position: absolute; top: 7px; right: 7px; z-index: 1; width: 24px; height: 24px; border-radius: 50%; background: var(--g6); display: grid; place-items: center; }
+.c .st .stamp { position: absolute; top: 7px; left: 7px; z-index: 1; font: 700 10px var(--font); color: #111; background: var(--y); border-radius: 6px; padding: 2px 6px; }
+/* D : carte + pastilles */
+.d .sel { margin: 0 16px; display: flex; gap: 12px; align-items: center; padding: 8px; border-radius: 14px; border: 2px solid #111; }
+.d .sel .ph { width: 64px; height: 64px; border-radius: 10px; } .d .sel h3 { margin: 0 0 3px; font: 700 15px var(--title); } .d .sel small { color: var(--ink3); font-size: 12.5px; display: flex; gap: 6px; align-items: center; }
+.d .sel .sp { flex: 1; } .d .sel .bt { display: flex; gap: 6px; }
+.d .sub { margin: 12px 16px 8px; font: 700 11px var(--font); letter-spacing: .1em; text-transform: uppercase; color: #9a9a9a; }
+.d .dots { display: flex; gap: 12px; padding: 0 16px; }
+.d .dot { flex: none; width: 58px; text-align: center; font-size: 10.5px; color: #555; line-height: 1.2; }
+.d .dot .ph { width: 52px; height: 52px; border-radius: 50%; margin: 0 auto 4px; box-shadow: 0 0 0 2px #fff, 0 0 0 3.5px #e2e2e2; }
+.d .dot.v .ph { box-shadow: 0 0 0 2px #fff, 0 0 0 3.5px var(--g6); }
+.tag { position: absolute; left: 12px; top: 136px; background: #111; color: #fff; font: 600 12px var(--font); padding: 6px 10px; border-radius: 8px; z-index: 5; }
+</style></head>
+<body>
+<div id="root"></div>
+<script>
+const V = new URLSearchParams(location.search).get('v') || 'a';
+const P = '../../public/photos/w640/';
+const D = [
+  ['Pointe du Raz', 'Plogoff', 2, '../../public/photos/w640/' + 'x', 'pointe'],
+  ["Phare de l'île Vierge", 'Plouguerneau', 3, P + 'c-phare-ile-vierge-0-52853f.webp'],
+  ["Phare d'Ar-Men", 'Île-de-Sein', 3, P + 'c-phare-ar-men-0-e6a0ad.webp'],
+  ['Phare de la Jument', 'Ouessant', 2, P + 'c-phare-jument-0-62ffe6.webp'],
+  ['Phare de la Vieille', 'Plogoff', 2, P + 'c-phare-vieille-0-1e8c4f.webp'],
+  ['Locronan', 'Locronan', 1, P + 'c-locronan-0-fa5d85.webp'],
+  ["Phare du Créac'h", 'Ouessant', 3, P + 'c-phare-creach-0-f5226c.webp'],
+  ['Phare de Kéréon', 'Ouessant', 2, P + 'c-phare-kereon-0-8a1fbd.webp'],
+];
+D[0][3] = '../../public/photos/w240/pointe-du-raz-2.webp';
+const MED = (n) => `<span class="med"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M8 2l3 6M16 2l-3 6" stroke-linecap="round"/><circle cx="12" cy="15" r="6.5" fill="currentColor" stroke="none"/></svg>${n}</span>`;
+const STAR = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3.5l2.6 5.3 5.8.85-4.2 4.1 1 5.8L12 16.8l-5.2 2.75 1-5.8-4.2-4.1 5.8-.85z" stroke-linejoin="round"/></svg>';
+const CK = (c = 'currentColor', s = 15) => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>`;
+const SL = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>';
+const row = `<div class="row"><p><b>32</b>Pépites made in Penn-ar-Bed</p><span class="filt">${SL}Filtrer</span></div>`;
+const ph = (d, cls = '') => `<span class="ph ${cls}" style="background-image:url('${d[3]}')"></span>`;
+const T = {
+  a: () => `<div class="sheet a"><div class="handle"></div>${row}
+    <div class="strip">${D.slice(0, 6).map((d, i) => ph(d, i === 0 ? 'on' : '')).join('')}</div>
+    <div class="info"><div><h3>${D[0][0]}</h3><small>${D[0][1]} · </small>${MED(D[0][2])}</div><span class="sp"></span><span class="flag">${STAR}</span><span class="flag">${CK()}</span></div></div>`,
+  b: () => `<div class="sheet b"><div class="handle"></div>${row}
+    <div class="strip">${D.slice(0, 4).map((d, i) => `<div class="card ${i === 0 ? 'on' : ''}"><div class="ph" style="background-image:url('${d[3]}')"><span class="mini"><span>${STAR}</span><span>${CK()}</span></span></div><div class="tx"><h3>${d[0]}</h3><small>${d[1]} · ${MED(d[2])}</small></div></div>`).join('')}</div></div>`,
+  c: () => `<div class="sheet c"><div class="handle"></div>${row}
+    <div class="strip">${D.slice(0, 5).map((d, i) => `<div class="st ${i === 0 ? 'on' : ''}" style="background-image:url('${d[3]}')">${i === 2 ? `<span class="ck">${CK('#fff', 13)}</span>` : ''}<div class="tx"><h3>${d[0]}</h3><small>${d[1]}</small></div></div>`).join('')}</div></div>`,
+  d: () => `<div class="sheet d"><div class="handle"></div>${row}
+    <div class="sel">${ph(D[0])}<div><h3>${D[0][0]}</h3><small>${D[0][1]} · ${MED(D[0][2])}</small></div><span class="sp"></span><div class="bt"><span class="flag">${STAR}</span><span class="flag">${CK()}</span></div></div>
+    <p class="sub">Autres pépites</p>
+    <div class="dots">${D.slice(1, 7).map((d, i) => `<div class="dot ${i === 1 ? 'v' : ''}">${ph(d)}${d[0].replace(/^Phare (de la |de l'|d'|du |de )/, '')}</div>`).join('')}</div></div>`,
+};
+document.getElementById('root').innerHTML = T[V]();
+</script>
+</body></html>
