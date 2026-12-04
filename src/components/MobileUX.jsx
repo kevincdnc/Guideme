@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react';
 import Icon from './Icon.jsx';
 import TypeIcon from './TypeIcon.jsx';
 import { TerritoryFlag } from './Territory.jsx';
-import { Logo, PROT_GROUPS, protKeysOf } from './Protections.jsx';
+import { Logo, LogoMono, PROT_GROUPS, protKeysOf } from './Protections.jsx';
 import { PLACES, TAGS, GRANDS_PAYS } from '../data/placesLight.js';
 
 const BASE = import.meta.env.BASE_URL;
@@ -94,7 +94,7 @@ export function activeFilters({ tag, zone, types, prots, onTag, onZone, onTypes,
   if (tag === 'wanted') out.push({ key: 'wanted', label: 'To-do', icon: <Icon name="star" size={14} stroke={2.2} />, remove: () => onTag(null) });
   if (zr) out.push({ key: `zone-${zr.id}`, label: zr.label, icon: <span className="tag-zone-flag"><TerritoryFlag region={zr} /></span>, remove: () => onZone(null) });
   types.forEach((id) => { const t = TAGS.find((x) => x.id === id); if (t) out.push({ key: `type-${id}`, label: t.label, icon: <TypeIcon name={t.type} size={15} />, remove: () => onTypes(types.filter((x) => x !== id)) }); });
-  prots.forEach((k) => { const g = PROT_GROUPS.find((x) => x.key === k); if (g) out.push({ key: `prot-${k}`, label: g.label, icon: <span className="tag-prot-logo"><Logo type={k} dark /></span>, remove: () => onProts(prots.filter((x) => x !== k)) }); });
+  prots.forEach((k) => { const g = PROT_GROUPS.find((x) => x.key === k); if (g) out.push({ key: `prot-${k}`, label: g.label, icon: <span className="tag-prot-logo is-mono"><LogoMono type={k === 'mh' ? 'mh-classe' : k} /></span>, remove: () => onProts(prots.filter((x) => x !== k)) }); });
   return out;
 }
 

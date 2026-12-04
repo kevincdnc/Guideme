@@ -305,7 +305,7 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
           {/* Mobile : panneau bas (1/3 de l'écran) en 3 volets glissables, avec bouton fermer */}
           {mobile && (
             <div className="pm-top">
-              <span className="pm-title"><img className="pm-flag" src={`${import.meta.env.BASE_URL}territoires/finistere.svg`} alt="" />{['Ta conquête', 'Territoires'][slide]}</span>
+              <span className="pm-title">{['Ta conquête', 'Territoires'][slide]}</span>
               <div className="pm-pager" role="tablist" aria-label="Volets de la progression (glisse pour changer)">
                 {['Ta conquête', 'Territoires'].map((l, i) => (
                   <button key={l} role="tab" aria-selected={slide === i} aria-label={l} className={slide === i ? 'is-on' : ''} onClick={() => goSlide(i)}><i /></button>
@@ -336,7 +336,7 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
                 <div className="pm-hero">
                   <Ring pct={pct} size={68} stroke={7}><b>{pct}<small>%</small></b></Ring>
                   <div className="pm-hero-txt">
-                    <strong>Ta conquête du bout du monde</strong>
+                    <strong><img className="pm-flag" src={`${import.meta.env.BASE_URL}territoires/finistere.svg`} alt="" />Ta conquête du bout du monde</strong>
                     <span><b>{done.length}</b> pépite{done.length > 1 ? 's' : ''} visitée{done.length > 1 ? 's' : ''} sur {places.length}</span>
                   </div>
                 </div>
@@ -381,14 +381,14 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
                 <ul className="terr-grid terr-grid--big" aria-label="Progression par grand pays" onMouseEnter={() => { window.dispatchEvent(new Event('gm:closepops')); window.dispatchEvent(new CustomEvent('gm:terrhover', { detail: true })); }} onMouseLeave={() => window.dispatchEvent(new CustomEvent('gm:terrhover', { detail: false }))}>
                   {GRANDS_PAYS.map((g) => <li key={g.id} onMouseEnter={() => previewTerritory(g)} onMouseLeave={() => previewTerritory(null)}>{tile(g, 64, { cls: big?.id === g.id ? 'is-parent' : '' })}</li>)}
                 </ul>
-                {big && (
+                {(big ? [big] : mobile ? GRANDS_PAYS : []).map((big) => (
                   <div className="terr-sub" key={big.id}>
                     <p className="terr-sub-title">Les pays {big.id === 'leon' ? 'du' : 'de'} {big.label}</p>
                     <ul className="terr-grid" aria-label={`Pays traditionnels : ${big.label}`} onMouseEnter={() => { window.dispatchEvent(new Event('gm:closepops')); window.dispatchEvent(new CustomEvent('gm:terrhover', { detail: true })); }} onMouseLeave={() => window.dispatchEvent(new CustomEvent('gm:terrhover', { detail: false }))}>
                       {big.pays.filter((p) => stat(p).total > 0 || p.showEmpty).map((p, _, list) => <li key={p.id} onMouseEnter={() => onHoverPays?.(p, list.map((x) => x.id))} onMouseLeave={() => onHoverPays?.(null)}>{tile(p, 44)}</li>)}
                     </ul>
                   </div>
-                )}
+                ))}
               </>
             );
           })()}

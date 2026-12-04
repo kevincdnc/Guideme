@@ -5075,3 +5075,53 @@ details.sources[open] > summary { margin-bottom: 8px; }
   .rail { padding-top: 2px !important; padding-bottom: 4px !important; }
   .rail-wrap:not(.is-list) { padding-bottom: calc(8px + var(--safe-bottom, 0px)) !important; }
 }
+
+/* =====================================================================
+   Retours carte mobile + popup de progression
+   ===================================================================== */
+@media (max-width: 899px) {
+  /* pas d'étiquettes blanches de points d'intérêt sur mobile (seule la pop-over du lieu existe) */
+  .map .gm-poi { display: none !important; }
+  /* filtres actifs sur la carte ~20 % plus petits ; logos des distinctions en blanc sur fond noir */
+  .map-filters .mf-chip { height: 36px !important; padding: 0 10px 0 11px !important; font-size: 13px !important; gap: 6px !important; }
+  .map-filters .tag-zone-flag { width: 20px !important; }
+  .mf-chip .tag-prot-logo svg, .mf-chip .tag-prot-logo img { filter: brightness(0) invert(1); }
+  .map-filters { right: 8px !important; }
+  /* boutons de la carte (position, boussole) en bas à gauche, au-dessus du panneau */
+  .map-tools { top: auto !important; right: auto !important; left: 12px !important; bottom: calc(var(--rail-h, 170px) + 12px) !important; flex-direction: column-reverse !important; }
+  body:has(.map-filters) .zoom-chip--mobile { top: calc(124px + var(--safe-top)) !important; }
+  /* pastille du bouton Filtrer : noire, texte blanc */
+  .sheet-filter-n { background: #111 !important; color: #fff !important; }
+
+  /* ---------- popup de progression : par-dessus la barre, comme avant ---------- */
+  .topbar .progress-menu.progress-menu--sheet { top: calc(8px + var(--safe-top)) !important; z-index: 90 !important; }
+  .pm-title .pm-flag { display: none; }
+  .pm-hero-txt strong { display: flex; align-items: center; gap: 7px; }
+  .pm-hero-txt .pm-flag { height: 16px; width: auto; border-radius: 2px; }
+  /* types sur 2 lignes, compteurs plus petits */
+  .pm-types { display: grid !important; grid-template-columns: repeat(4, 1fr); gap: 6px !important; overflow: visible !important; }
+  .pm-types li { width: auto !important; max-width: none !important; }
+  .pm-types button { padding: 6px 2px !important; background: rgba(255,255,255,.06) !important; color: #fff !important; }
+  .pm-types li.is-on button { background: rgba(255,255,255,.18) !important; }
+  .pm-types .pm-ring { width: 40px !important; height: 40px !important; }
+  .pm-types .pm-ring > svg { width: 40px; height: 40px; }
+  .pm-types .pm-ring-in svg { width: 16px; height: 16px; }
+  .pm-types .pm-ring-label { font-size: 10.5px !important; }
+  .pm-types b { font-size: 11.5px !important; }
+  /* boutons du bas en blanc */
+  .pm-game .pm-links .progress-account { color: #fff !important; }
+  /* territoires : les pays sur 2 lignes (plus de défilement horizontal) */
+  .progress-menu--sheet .terr-sub .terr-grid { display: grid !important; grid-template-columns: repeat(4, 1fr); overflow: visible !important; margin: 0 !important; padding: 0 !important; gap: 6px !important; }
+  .progress-menu--sheet .terr-sub .terr-grid li { width: auto !important; flex: none !important; }
+  .progress-menu--sheet .terr-sub { margin-top: 8px !important; }
+}
+@media (max-width: 899px) {
+  .mf-chip .tag-prot-logo svg, .mf-chip .tag-prot-logo img { filter: none !important; }
+  .mf-chip .tag-prot-logo.is-mono { color: #fff; }
+  .mf-chip .tag-prot-logo.is-mono svg { width: 15px; height: 15px; display: block; }
+  .topbar .progress-menu.progress-menu--sheet { max-height: calc(100dvh - 24px - var(--safe-top) - var(--safe-bottom, 0px)) !important; }
+  .progress-menu--sheet .pm-slides { max-height: inherit; }
+  .progress-menu--sheet .pm-slide { max-height: calc(100dvh - 90px) !important; overflow-y: auto !important; }
+  .pm-game .pm-links .progress-account { font-size: 13px !important; white-space: nowrap; }
+}
+.mf-chip .tag-prot-logo, .mf-chip .tag-prot-logo.is-mono { background: none !important; box-shadow: none !important; border: 0 !important; }
