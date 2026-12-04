@@ -5390,3 +5390,4 @@ details.sources[open] > summary { margin-bottom: 8px; }
   .rail-wrap .rail .place-card.is-selected .pc-thumb::before { border-radius: 12px !important; }
 }
 .map .gm-marker.is-available.is-pop .gm-marker-label .gm-pop-img { border-radius: 6px !important; }
+@media (max-width: 899px) { .pm-hero .pm-ring-in b { font-size: 16px !important; } .pm-hero .pm-ring-in small { font-size: 10px !important; } }

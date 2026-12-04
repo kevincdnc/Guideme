@@ -343,9 +343,9 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
             return (
               <div className="pm-game">
                 <div className="pm-hero">
-                  <Ring pct={pct} size={68} stroke={7}><b>{pct}<small>%</small></b></Ring>
+                  <Ring pct={pct} size={58} stroke={6}><b>{pct}<small>%</small></b></Ring>
                   <div className="pm-hero-txt">
-                    <strong>Ma conquête du bout du monde</strong>
+                    <strong>Ma conquête<br />du bout du monde</strong>
                     <span><b>{done.length}</b> pépite{done.length > 1 ? 's' : ''} visitée{done.length > 1 ? 's' : ''} sur {places.length}</span>
                   </div>
                   <img className="pm-hero-flag" src={`${import.meta.env.BASE_URL}territoires/finistere.svg`} alt="Drapeau du Finistère" />
@@ -1391,6 +1391,7 @@ export default function App() {
   const autoMini = useRef(false);
   const progressOpen = (o) => {
     if (o) {
+      setSelected(null); // pas de lieu mis en avant (ni pop-over) : on revient à la carte par défaut
       if (sheet === 'map') { autoMini.current = true; toMini(); }
       // la carte se recentre sur le Finistère à 95 %, bien visible sous la popup (une fois le panneau réduit)
       setTimeout(() => mapRef.current?.homeAt(0.95, mobileGap(8)), 60);
