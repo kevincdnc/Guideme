@@ -5130,3 +5130,9 @@ details.sources[open] > summary { margin-bottom: 8px; }
   .mfilters .tag, .mfilters .mf-chip, .map-filters .mf-chip { height: 40px !important; padding: 0 12px !important; font-size: 13.5px !important; gap: 7px !important; }
   .mfilters .tag svg, .map-filters .mf-chip svg { width: 15px; height: 15px; }
 }
+/* Mobile : 4 px entre la barre GuideMe et les tags / le menu compte, 4 px entre les tags */
+@media (max-width: 899px) {
+  .map-filters { top: calc(74px + var(--safe-top)) !important; gap: 4px !important; }
+  .topbar .profile-menu { top: calc(74px + var(--safe-top)) !important; }
+  body:has(.map-filters) .zoom-chip--mobile { top: calc(118px + var(--safe-top)) !important; }
+}
