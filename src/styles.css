@@ -5267,7 +5267,7 @@ details.sources[open] > summary { margin-bottom: 8px; }
 @media (max-width: 899px) {
   .rail-wrap.is-list.has-filters { top: var(--list-top, 130px) !important; border-radius: 18px 18px 0 0 !important; padding-top: 6px !important; z-index: 30 !important; }
   body:has(.rail-wrap.is-list) .map-filters { z-index: 31; }
-  .rail-wrap.is-list .sheet-list .place-card { animation: none !important; }
+  .rail-wrap.is-list .sheet-list .place-card:not(:has(.pc-stamp.is-new)) { animation: none !important; }
 }
 /* Popup de progression mobile : hauteur ajustée au contenu, drapeau à droite, croix discrète,
    blocs de types aux marges régulières, liens aux couleurs des listes, territoires en 2 colonnes */
