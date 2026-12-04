@@ -5452,3 +5452,48 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .place-card .pc-flag--done.is-on, .place-card .pc-flag--done.is-on:hover { color: #fff !important; }
 /* Pas de rétrécissement au toucher pendant l'animation (il se cumulait avec l'enfoncement de la carte) */
 .place-card.is-stamping:active, .place-card.is-stamping .pc-flag:active { transform: none; }
+
+/* Mobile : fermeture du mode liste en fondu enchaîné (la liste s'efface en descendant, les cartes photo arrivent) */
+@media (max-width: 899px) {
+  .rail-wrap.is-list[data-closing] .sheet-list { opacity: 0; transform: translateY(14px); transition: opacity .2s ease, transform .36s cubic-bezier(.32,.72,0,1); }
+  .rail-wrap.from-list:not(.is-list) .rail > .place-card { animation: railCardIn .42s cubic-bezier(.32,.72,0,1) both; }
+  .rail-wrap.from-list:not(.is-list) .rail > .place-card:nth-child(2) { animation-delay: .05s; }
+  .rail-wrap.from-list:not(.is-list) .rail > .place-card:nth-child(n+3) { animation-delay: .1s; }
+  @keyframes railCardIn { from { opacity: 0; transform: translateY(18px) scale(.97); } to { opacity: 1; transform: none; } }
+}
+@media (prefers-reduced-motion: reduce) { .rail-wrap.from-list .rail > .place-card { animation: none !important; } }
+
+/* Filtres mobile : « Mes listes » colorées par défaut (fond léger, icône et texte de la même couleur) */
+@media (max-width: 899px) {
+  .mfilters .tag.mf-want, .mfilters .tag.mf-done { font-weight: 600; }
+  .mfilters .tag.mf-want:not(.is-on) { background: #fff6d6; border-color: #f6dc84; color: #8a5a00; }
+  .mfilters .tag.mf-done:not(.is-on) { background: #e8f6ed; border-color: #b9e3c8; color: #15803d; }
+  .mfilters .tag.mf-want:not(.is-on) .mf-n { color: rgba(138,90,0,.7); }
+  .mfilters .tag.mf-done:not(.is-on) .mf-n { color: rgba(21,128,61,.7); }
+  .mfilters .tag.mf-want svg, .mfilters .tag.mf-done svg { color: currentColor !important; stroke: currentColor !important; }
+  .mfilters .tag.mf-want.is-on svg { fill: currentColor; }
+
+  /* Territoires : famille (Léon, Cornouaille) puis ses pays, reliés par un trait */
+  .mf-family { margin: 0 0 14px; }
+  .mf-family .tag--zone.mf-main { font-weight: 700; }
+  .mf-subs { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 0 18px; padding: 2px 0 2px 14px; border-left: 2px solid var(--line); transition: border-color .2s ease; }
+  .mf-subs .tag--zone { font-size: 14px; min-height: 36px; height: 36px; padding: 0 12px; }
+  .mf-subs .tag--zone .tag-zone-flag { transform: scale(.88); }
+  /* Un pays choisi : sa famille reste mise en évidence (contour noir, fond blanc) et le trait devient noir */
+  .mf-family.has-sub > .tag--zone.mf-main { border-color: #111; box-shadow: inset 0 0 0 1px #111; background: #fff; }
+  .mf-family.has-sub .mf-subs, .mf-family.is-on .mf-subs { border-left-color: #111; }
+}
+
+/* Popup de progression (mobile) : croix plus grande et plus haut (zone tactile de 40 px, sans fond),
+   fonds des types plus discrets, jauge verte autour de Léon / Cornouaille comme le bouton Finistère */
+@media (max-width: 899px) {
+  .pm-top { padding-top: 4px !important; }
+  .pm-close { width: 40px !important; height: 40px !important; margin: -6px -6px -6px 0; color: rgba(255,255,255,.6) !important; }
+  .pm-close svg { width: 20px !important; height: 20px !important; }
+  .pm-types button { background: rgba(255,255,255,.035) !important; }
+  .pm-types li.is-on button { background: rgba(255,255,255,.13) !important; }
+  .terr-col-big > button { position: relative; background: #222 !important; border: 0 !important; border-radius: 8px !important; }
+  .terr-col-big > button.is-on { background: #fff !important; }
+  .terr-col-big > button.is-on .progress-outline-track { stroke: #d4d4d4; }
+}
+.map.is-focus .gm-marker:not(.is-focus-hit) { opacity: .1 !important; }

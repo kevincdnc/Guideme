@@ -211,12 +211,18 @@ export function FiltersPage({ tag, zone, types, prots, actives, count, visitedCo
         </section>
         <section className="mf-sec">
           <h3>Territoires</h3>
-          {GRANDS_PAYS.map((g) => (
-            <div key={g.id} className="mf-chips">
-              {zoneChip(g, true)}
-              {g.pays.filter((r) => r.ids.some((id) => PLACES.find((p) => p.id === id))).map((r) => zoneChip(r, false))}
-            </div>
-          ))}
+          {/* Deux grandes familles (Léon, Cornouaille) ; en dessous, leurs pays pour affiner.
+              Un pays choisi garde sa famille mise en évidence : on reste « dans le Léon » */}
+          {GRANDS_PAYS.map((g) => {
+            const subs = g.pays.filter((r) => r.ids.some((id) => PLACES.find((p) => p.id === id)));
+            const inside = subs.some((r) => r.id === zone);
+            return (
+              <div key={g.id} className={`mf-family ${zone === g.id ? 'is-on' : ''} ${inside ? 'has-sub' : ''}`}>
+                {zoneChip(g, true)}
+                <div className="mf-subs">{subs.map((r) => zoneChip(r, false))}</div>
+              </div>
+            );
+          })}
         </section>
         <section className="mf-sec">
           <h3>Distinctions</h3>

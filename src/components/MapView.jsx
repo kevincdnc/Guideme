@@ -818,7 +818,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       const popping = box.current?.classList.contains('is-popping') || !!box.current?.querySelector('.gm-marker.is-pop');
       const op = box.current?.classList.contains('is-terr-hover') ? 0.35
         : popping && window.innerWidth >= 900 ? 0.5
-        : st.focus ? ['case', ['in', st.focus, ['get', 'tags']], 1, 0.25]
+        : st.focus ? ['case', ['in', st.focus, ['get', 'tags']], 1, 0.1]
         : st.selected && window.innerWidth < 900 ? 0.8 : 1;
       m.setPaintProperty('gm-pins', 'icon-opacity', op);
     };

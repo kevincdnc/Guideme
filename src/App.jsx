@@ -17,7 +17,7 @@ import { PLACES, TAGS, REGIONS, GRANDS_PAYS, getPlace, RANK } from './data/place
 import { TerritoryTile, TerritoryFlag } from './components/Territory.jsx';
 import { Logo, PROT_GROUPS, protKeysOf } from './components/Protections.jsx';
 import { Welcome, useWelcome, activeFilters, MapFilters, SheetRow, FiltersPage } from './components/MobileUX.jsx';
-import { createPortal } from 'react-dom';
+import { createPortal, flushSync } from 'react-dom';
 
 // Navigation par hash : #/ (carte) ou #/lieu/<id> (fiche)
 const BASE = import.meta.env.BASE_URL;
@@ -338,7 +338,7 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
                   <button key={l} role="tab" aria-selected={slide === i} aria-label={l} className={slide === i ? 'is-on' : ''} onClick={() => goSlide(i)}><i /></button>
                 ))}
               </div>
-              <button className="pm-close" onClick={() => setOpen(false)} aria-label="Fermer"><Icon name="close" size={16} stroke={2.4} /></button>
+              <button className="pm-close" onClick={() => setOpen(false)} aria-label="Fermer"><Icon name="close" size={20} stroke={2.4} /></button>
             </div>
           )}
           <div className="pm-slides" ref={slidesRef} onScroll={onSlidesScroll}>
@@ -400,6 +400,8 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
                   <TerritoryTile region={r} n={n} total={total} w={w} />
                   <strong>{r.label}</strong>
                   <span className="terr-count"><b>{total ? Math.round((n / total) * 100) : 0} %</b> · {n}/{total}</span>
+                  {/* même jauge verte autour du rectangle que le bouton Finistère de la barre */}
+                  {extra.outline && <ProgressOutline pct={total ? Math.round((n / total) * 100) : 0} />}
                 </button>
               );
             };
@@ -408,7 +410,7 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
               <div className="terr-cols">
                 {GRANDS_PAYS.map((g) => (
                   <div className="terr-col" key={g.id}>
-                    <div className="terr-col-big">{tile(g, 64, { cls: big?.id === g.id ? 'is-parent' : '' })}</div>
+                    <div className="terr-col-big">{tile(g, 64, { cls: big?.id === g.id ? 'is-parent' : '', outline: true })}</div>
                     <ul className="terr-col-list" aria-label={`Pays traditionnels : ${g.label}`}>
                       {g.pays.filter((p) => stat(p).total > 0 || p.showEmpty).map((p) => {
                         const { n, total } = stat(p);
@@ -1403,7 +1405,8 @@ export default function App() {
     setFromList(true);
     if (!el || reduced) { if (el) delete el.dataset.closing; setT(0); measure(0); setSheet('map'); return; }
     setT(Math.max(0, el.offsetHeight - midH.current), 360);
-    setTimeout(() => { delete el.dataset.closing; setT(0); setSheet('map'); requestAnimationFrame(() => measure(0)); }, 360);
+    // les cartes photo sont rendues AVANT de retirer le décalage : sinon la liste pleine hauteur réapparaît une image (glitch)
+    setTimeout(() => { flushSync(() => setSheet('map')); delete el.dataset.closing; setT(0); measure(0); }, 360);
   };
   // Progression ouverte : le panneau du bas se réduit au minimum, puis revient comme avant à la fermeture
   const autoMini = useRef(false);
