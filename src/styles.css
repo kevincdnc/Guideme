@@ -5125,3 +5125,8 @@ details.sources[open] > summary { margin-bottom: 8px; }
   .pm-game .pm-links .progress-account { font-size: 13px !important; white-space: nowrap; }
 }
 .mf-chip .tag-prot-logo, .mf-chip .tag-prot-logo.is-mono { background: none !important; box-shadow: none !important; border: 0 !important; }
+/* Tags mobile : 40 px de haut partout (page Filtrer et carte) */
+@media (max-width: 899px) {
+  .mfilters .tag, .mfilters .mf-chip, .map-filters .mf-chip { height: 40px !important; padding: 0 12px !important; font-size: 13.5px !important; gap: 7px !important; }
+  .mfilters .tag svg, .map-filters .mf-chip svg { width: 15px; height: 15px; }
+}
