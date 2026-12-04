@@ -90,22 +90,31 @@ const stepsLine = (d) => `<div style="position:relative;width:100%;display:grid;
   <span style="position:absolute;top:-6px;right:calc(50% - 34px);width:20px;height:20px;border-radius:50%;background:var(--y);color:#111;display:grid;place-items:center;font:400 10px var(--brand);border:2px solid ${d ? '#0d0d0d' : '#fff'}">${i + 1}</span>
   <span style="font-size:12.5px;line-height:1.25;color:${d ? 'rgba(255,255,255,.55)' : '#777'}"><b style="color:${d ? '#fff' : '#111'};font-weight:600">${a}</b><br>${b}</span></div>`).join('')}</div>`;
 
-const DEMAT = (d, style = '') => `<div class="demat" style="${style}">Demat ! <span class="w">👋</span></div>`;
-function page(d, { top, steps, bg = '' }) {
-  return `<div class="card ${d ? 'dark' : 'light'}">${bg}<div class="in">
-    ${top}
-    <div class="sp"></div>${DEMAT(d)}
-    <div style="margin-top:12px">${TITLE()}</div>
-    <div style="margin-top:12px">${LEAD}</div>
-    <div class="sp"></div><div style="width:100%">${steps(d)}</div>
-    <div class="sp"></div><div style="width:100%">${typeRow()}</div>
-    <div class="sp"></div><div style="width:100%">${END()}</div></div></div>`;
+// v5 : base N2 — logo à gauche, « Demat ! 👋 » en Inter à droite, titre aligné à gauche avec surlignage jaune, cartes sombres
+const head5 = `<div style="display:flex;justify-content:space-between;align-items:center;width:100%">${LOGO}<span style="font:700 16px var(--font)">Demat ! <span class="w" style="display:inline-block;transform:rotate(-8deg)">👋</span></span></div>`;
+const TITLE5 = `<h2 class="h1" style="font-size:30px;line-height:1.08;text-align:left">Connais-tu<br>vraiment<br><span style="display:inline-flex;align-items:center;gap:8px;background:var(--y);color:#111;padding:0 9px 2px;border-radius:8px;transform:rotate(-1.5deg);box-shadow:3px 3px 0 rgba(255,255,255,.92)">le Finistère ? <img src="${B}territoires/finistere.svg" style="height:20px;border-radius:3px;box-shadow:0 1px 3px rgba(0,0,0,.35)" alt=""></span></h2>`;
+const LEAD5 = '<p class="lead" style="text-align:left;max-width:none"><b>32 pépites</b> spectaculaires et insolites du Penn-ar-Bed, sélectionnées avec passion.</p>';
+// cartes inclinées sombres : 3 styles
+const darkCards = (st) => `<div style="position:relative;width:100%;height:136px">${STEPS.map(([a, b], i) => {
+  const base = `position:absolute;top:${[10, 0, 12][i]}px;left:calc(${i * 33.3}% + ${[2, 4, 6][i]}px);width:98px;transform:rotate(${[-5, 2, 6][i]}deg);border-radius:13px;padding:11px 6px 9px;display:flex;flex-direction:column;align-items:center;gap:7px;color:#fff;`;
+  const look = st === 'a' ? 'background:#1a1a1a;border:2px solid var(--y);box-shadow:3px 3px 0 var(--y);'
+    : st === 'b' ? 'background:#161616;border:1.5px solid rgba(255,255,255,.16);box-shadow:4px 4px 0 #000, 0 10px 24px rgba(0,0,0,.5);'
+    : 'background:linear-gradient(160deg,#262626,#141414);border:1px solid rgba(255,255,255,.12);box-shadow:0 12px 26px rgba(0,0,0,.55), inset 0 1px 0 rgba(255,255,255,.08);';
+  const num = st === 'c' ? `<span style="position:absolute;top:8px;left:9px;font:400 11px var(--brand);color:var(--y)">${i + 1}</span>`
+    : `<span style="position:absolute;top:-11px;left:-9px;width:24px;height:24px;border-radius:50%;background:var(--y);color:#111;border:2.5px solid #0d0d0d;display:grid;place-items:center;font:400 11px var(--brand)">${i + 1}</span>`;
+  return `<div style="${base}${look}">${num}${ill(i, 48, '#fff')}<span style="font:700 11.5px/1.2 var(--font)">${a}<br><span style="font-weight:500;color:rgba(255,255,255,.6)">${b}</span></span></div>`; }).join('')}</div>`;
+function page5(st, glow) {
+  return `<div class="card dark">${glow}<div class="in" style="align-items:stretch;text-align:left">
+    ${head5}
+    <div class="sp"></div>${TITLE5}
+    <div style="margin-top:14px">${LEAD5}</div>
+    <div class="sp"></div>${darkCards(st)}
+    <div class="sp"></div><div style="text-align:center">${typeRow()}</div>
+    <div class="sp"></div><div style="text-align:center">${END()}</div></div></div>`;
 }
-const V1 = () => page(true, { top: LOGO, steps: stepsCols, bg: beam });                                  // noir · faisceau + colonnes
-const V2 = () => page(true, { top: LOGO, steps: stepsTilt, bg: '<div style="position:absolute;left:-80px;right:-80px;top:-40px;height:330px;background:radial-gradient(closest-side,rgba(255,185,0,.16),transparent)"></div>' }); // noir · halo + cartes inclinées
-const V3 = () => page(true, { top: `<div style="display:flex;justify-content:space-between;align-items:center;width:100%">${LOGO}<span style="font:600 12px var(--font);color:rgba(255,255,255,.5)">1 / 32 · ta conquête</span></div>`, steps: stepsLine, bg: '<div style="position:absolute;inset:0;background:repeating-linear-gradient(180deg,rgba(255,255,255,.035) 0 22px,transparent 22px 44px)"></div>' }); // noir · Gwenn-ha-du discret + frise
-const V4 = () => page(false, { top: `<span class="logochip">${LOGO}</span>`, steps: stepsTilt });           // blanc · cartes inclinées
-const V5 = () => page(false, { top: `<span class="logochip">${LOGO}</span>`, steps: stepsCols, bg: '<div style="position:absolute;inset:0;background-image:radial-gradient(rgba(17,17,17,.07) 1px,transparent 1px);background-size:14px 14px"></div>' }); // blanc · pointillé carnet + colonnes
-const V6 = () => page(false, { top: `<span class="logochip">${LOGO}</span>`, steps: stepsLine, bg: '<div style="position:absolute;left:0;right:0;top:0;height:8px;background:var(--y)"></div>' }); // blanc · liseré jaune + frise
-document.getElementById('root').innerHTML = { 1: V1, 2: V2, 3: V3, 4: V4, 5: V5, 6: V6 }[V]();
+const HALO = '<div style="position:absolute;left:-80px;right:-80px;top:-40px;height:330px;background:radial-gradient(closest-side,rgba(255,185,0,.16),transparent)"></div>';
+const W1 = () => page5('a', HALO);
+const W2 = () => page5('b', HALO);
+const W3 = () => page5('c', HALO + '<div style="position:absolute;left:-60px;right:-60px;top:430px;height:260px;background:radial-gradient(closest-side,rgba(255,185,0,.1),transparent)"></div>');
+document.getElementById('root').innerHTML = { 1: W1, 2: W2, 3: W3 }[V]();
 </script></body></html>
