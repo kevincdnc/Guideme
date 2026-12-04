@@ -53,8 +53,8 @@ export default {
       nav: "L'essentiel",
       title: "L'essentiel",
       paragraphs: [
-        "Au lieu-dit Prat ar C'hastel, à Tréguennec, des blocs de béton gris surgissent des dunes de la baie d'Audierne : un mur de déchargement long d'environ 200 mètres, des silos, des trémies, des bunkers. C'est l'ancienne usine de concassage de galets construite par l'occupant allemand pour fournir le gravier du Mur de l'Atlantique.",
-        "Sa matière première, c'était l'Ero Vili, « le cordon de galets » en breton, une immense levée de galets d'une dizaine de kilomètres entre la pointe de la Torche et Penhors. En deux ans, environ 400 000 m³ de galets, près d'un million de tonnes, en ont été arrachés. Le cordon, qui protégeait les terres basses de la mer, en est sorti durablement affaibli.",
+        "Au lieu-dit Prat ar C'hastel, à Tréguennec, des blocs de béton gris surgissent des dunes de la baie d'Audierne : un mur de déchargement long d'environ 150 mètres, des silos, des trémies, des bunkers. C'est l'ancienne usine de concassage de galets construite par l'occupant allemand pour fournir le gravier du Mur de l'Atlantique.",
+        "Sa matière première, c'était l'Ero Vili, « le cordon de galets » en breton, une immense levée de galets de 12 kilomètres entre la pointe de la Torche et Penhors, haute par endroits de 8 mètres et large de 40 à 80 mètres. En deux ans, environ 400 000 m³ de galets, près d'un million de tonnes, en ont été arrachés. Le cordon, qui protégeait les terres basses de la mer, en est sorti durablement affaibli.",
         "Aujourd'hui, l'usine se trouve au cœur d'un vaste espace naturel protégé : dunes, prairies humides et étangs, dont celui de Trunvel, un haut lieu de l'ornithologie. Le site appartient en grande partie au Conservatoire du littoral, il est classé depuis 1989, intégré au réseau Natura 2000 et reconnu zone humide d'importance internationale (Ramsar) depuis 2021.",
       ],
     },
@@ -74,7 +74,7 @@ export default {
       title: "Après la guerre : rebâtir Brest, puis la brèche",
       paragraphs: [
         "À la Libération, l'occupant laisse sur place des montagnes de galets : en février 1946, on en mesure encore plus de 90 000 m³. Les carrières du Finistère ne suffisent pas aux besoins de la reconstruction. En mai 1946, l'État confie le concassage du stock à une entreprise française, qui doit produire 150 tonnes de gravillons par jour, surtout pour rebâtir le port et la ville de Brest. Le gravier sert aussi au ballast de la ligne Pont-l'Abbé–Saint-Guénolé.",
-        "À l'été 1947, faut-il reprendre l'extraction sur le cordon ? Le service maritime répond non : la dune est trop affaiblie et sa rupture inonderait les terres. Le stock épuisé, le site ferme officiellement le 21 février 1948, et le matériel est vendu aux enchères en 1949.",
+        "À l'été 1947, faut-il reprendre l'extraction sur le cordon ? Le site est rentable et donne du travail, mais le service maritime répond non : « l'extraction massive a eu pour effet d'affaiblir dangereusement la dune littorale », et tout nouveau prélèvement risquerait « d'entraîner la submersion par la mer des basses terres ». Le stock épuisé, le site ferme officiellement le 21 février 1948, et le matériel est vendu aux enchères en 1949.",
         "Les prélèvements continuent pourtant, menés par des entrepreneurs. En février 1966, l'Ero Vili cède : la mer envahit les terres cultivées et la palue. Les prélèvements sont interdits sur tout le littoral en 1968, mais l'érosion, elle, continue : selon le Conservatoire du littoral, la dune a reculé d'une centaine de mètres depuis 1940 et le cordon a perdu l'essentiel de sa masse.",
       ],
     },
@@ -94,6 +94,8 @@ export default {
       title: 'Anecdotes insolites',
       anecdotes: [
         { title: 'Des obus dans le gravier', text: "En 1946, l'entreprise qui reprend le concassage trouve des obus de 77 non éclatés dans les tas de galets laissés par les Allemands. Deux démineurs, détecteurs en main, surveillent désormais la pelle mécanique." },
+        { title: 'Le cordon pillé malgré l\'interdiction', text: "En 1956, la carrière communale voisine reprend du service : son exploitant n'a le droit de concasser qu'un reste de 8 000 m³ et de ramasser quelques galets à l'arrière de la dune. Malgré les interdictions répétées de l'administration, les ouvriers s'attaquent directement au cordon et en prélèvent environ 4 000 m³." },
+        { title: '« C\'est la mer qui gagnera »', text: "Quand l'Ero Vili cède en février 1966, par une marée pourtant modeste, un journaliste écrit : « il ne fait aucun doute que la mer va reconstruire ce qu'elle a démoli. Dans combien de temps ? […] Mais de toute façon c'est la mer qui gagnera. » Aujourd'hui, le cordon de galets a pratiquement disparu." },
         { title: 'Le train qui déraille', text: "Faute d'entretien, la voie ferrée se dégrade vite après la guerre : l'herbe pousse entre les rails. Le 28 février 1947, un train de gravier déraille à un kilomètre de Pen Enez ; le 6 mars, c'est la locomotive du chantier qui sort des rails." },
         { title: 'Les blockhaus partis à la mer', text: "Sur la plage, des blockhaus construits en haut de la dune gisent aujourd'hui sur le sable, basculés et couverts de moules. Ils montrent de combien le rivage a reculé depuis la guerre." },
         { title: 'Comme une piste d\'atterrissage', text: "Vu du ciel, le long mur de béton et l'ancienne plateforme de l'usine font penser à une piste d'atterrissage perdue au milieu des dunes." },
@@ -110,8 +112,9 @@ export default {
     { year: '1941', text: 'Début du chantier de Prat ar C\'hastel et de la voie ferrée vers Pont-l\'Abbé.' },
     { year: '1942', text: '350 à 400 ouvriers extraient les galets de l\'Ero Vili.' },
     { year: '1944', text: 'Le 4 août, les Allemands abandonnent le chantier.' },
-    { year: '1946', text: 'Le stock de galets est concassé pour la reconstruction de Brest.' },
+    { year: '1946', text: 'En juillet, la société Le Vialit relance le concasseur : le stock de galets part pour la reconstruction de Brest.' },
     { year: '1948', text: 'Fermeture officielle du site, le 21 février.' },
+    { year: '1956', text: 'La carrière voisine reprend ; ses ouvriers prélèvent encore 4 000 m³ sur le cordon, malgré l\'interdiction.' },
     { year: '1966', text: 'Rupture du cordon de galets : la mer envahit la palue.' },
     { year: '1968', text: 'Les prélèvements sont interdits sur tout le littoral.' },
     { year: '1986', text: 'Ouverture de la station de baguage de Trunvel.' },
@@ -179,6 +182,7 @@ export default {
     { icon: 'warn', title: 'Baignade', text: "Plage très exposée à la houle : le courant latéral y creuse des baïnes dangereuses. Renseigne-toi avant de te baigner." },
   ],
   sources: [
+    { label: "Archives départementales du Finistère : le concasseur de Tréguennec (fonds 1781 W de la DDTM)", url: 'https://archives.finistere.fr/bzh/node/245' },
     { label: "Conservatoire du littoral et CCPBS : panneau « L'usine de concassage à galets, Prat ar C'hastel » (photographié en 2023)", url: 'https://commons.wikimedia.org/wiki/File:Tr%C3%A9guennec_Usine_de_concassage_de_galets_(3).jpg' },
     { label: 'Conservatoire du littoral : balade « Le marais de Saint-Vio, la baie d\'Audierne »', url: 'https://www.conservatoire-du-littoral.fr/include/viewFile.php?idtf=16589&path=fa%2F16589_459_BB-Baie-d-Audierne.pdf' },
     { label: 'DREAL Bretagne : diagnostic du site de Trunvel, plan d\'actions phragmite aquatique (2011)', url: 'https://bretagne-environnement.fr/sites/default/files/imports/documentation/biblio/diagnosticsite_trunvel_2011.pdf' },

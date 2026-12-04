@@ -82,6 +82,8 @@ export default {
       title: 'Anecdotes insolites',
       anecdotes: [
         { title: 'Sur les traces de Vénus', text: "Selon la tradition reprise par le diocèse, la chapelle a été bâtie sur un très ancien lieu de culte de Vénus. Le Conservatoire du littoral confirme qu'au nord de la chapelle se trouvaient un sanctuaire gaulois puis un temple gallo-romain." },
+        { title: 'Des centaines de Vénus dans un champ', text: "En juin 1876, les fils et le gendre de la veuve Garrec, fermière de Tronoën, tombent dans leurs cultures sur un long mur bien bâti. À son pied : des poteries, des armes en fer, des bronzes et les débris de plusieurs centaines de figurines en terre cuite blanche. Presque toutes représentent Vénus sortant de l'eau, tordant sa chevelure, ou une déesse-mère assise allaitant un ou deux enfants. Pour l'archéologue René-François Le Men, ce sont des ex-voto déposés dans un petit temple." },
+        { title: 'Trois siècles de monnaies romaines', text: "Les mêmes fouilles de 1876 livrent plus de cent monnaies romaines, presque toutes en bronze, qui vont d'Auguste à Constantin le Jeune, soit de l'an 27 avant J.-C. à 340 après J.-C. On trouve aussi une tête de statuette en bronze couronnée de laurier, séparée de son corps à coups de marteau : une mutilation volontaire, comme celle des figurines." },
         { title: 'Des rois mages à la mode de Charles VII', text: "Pour dater le calvaire, René Couffon a examiné les costumes des personnages : les rois mages sont habillés exactement comme ceux d'une verrière de Lantic, dans les Côtes-d'Armor. C'est la mode de la cour de Charles VII, au milieu du XVe siècle." },
         { title: 'Un Christ debout dans la crèche', text: "Dans la Nativité, l'Enfant Jésus est représenté debout, une rareté. Juste à côté, Joseph s'est endormi." },
         { title: 'Le soldat qui tire la langue', text: "Dans les scènes de la Passion, un soldat grimaçant tire la langue au Christ. Les sculpteurs du XVe siècle ne manquaient pas d'humour, même au cœur du drame." },
@@ -100,6 +102,7 @@ export default {
     { year: 'v. 1425-1450', text: 'Construction de la chapelle voûtée, avec le soutien des barons du Pont.' },
     { year: 'v. 1450-1470', text: 'Sculpture du calvaire (vers 1450-1460 selon René Couffon).' },
     { year: '1846', text: 'Le calvaire dessiné par Auguste Mayer et gravé par Victor Petit.' },
+    { year: '1876', text: 'Des fouilles dans les champs de Tronoën révèlent des centaines de figurines de Vénus et plus de cent monnaies romaines.' },
     { year: '1894', text: 'Classement du calvaire au titre des monuments historiques, le 13 juin.' },
     { year: '1907', text: 'Classement de la chapelle, le 27 août.' },
     { year: '1958', text: 'Tournage du film Les Naufrageurs.' },
@@ -196,6 +199,7 @@ export default {
     { icon: 'warn', title: 'Respect du lieu', text: 'Ne grimpe pas sur le socle du calvaire : le granite, usé par le sel et le vent, est fragile.' },
   ],
   sources: [
+    { label: "R.-F. Le Men : Tronoën et ses antiquités, Bulletin de la Société archéologique du Finistère (1878)", url: 'https://societe-archeologique.du-finistere.org/bulletin_article/saf1878_0131_0165.html' },
     { label: 'POP (Mérimée) : calvaire de Tronoën, classement du 13 juin 1894', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00090421' },
     { label: 'POP (Mérimée) : chapelle Notre-Dame-de-Tronoën, classement du 27 août 1907', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00090420' },
     { label: 'Diocèse de Quimper et Léon : notice de Saint-Jean-Trolimon et de Tronoën (d\'après R. Couffon)', url: 'https://www.diocese-quimper.fr/wp-content/uploads/2021/01/SAINTJTR.pdf' },
