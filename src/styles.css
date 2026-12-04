@@ -4711,7 +4711,7 @@ details.sources[open] > summary { margin-bottom: 8px; }
    Mobile : popup « Ta conquête » plus jeu (anneaux), pagination iOS centrée, menus et panneau fermé
    ===================================================================== */
 .pm-ring { position: relative; display: inline-grid; place-items: center; flex: none; }
-.pm-ring svg { position: absolute; inset: 0; }
+.pm-ring > svg { position: absolute; inset: 0; }
 .pm-ring circle:last-child { transition: stroke-dasharray .6s cubic-bezier(.32,.72,0,1); }
 .pm-ring-in { position: relative; display: grid; place-items: center; color: #fff; }
 @media (max-width: 899px) {
@@ -4903,4 +4903,88 @@ details.sources[open] > summary { margin-bottom: 8px; }
 .welcome-share { margin-top: 10px; }
 @media (max-width: 899px) {
   .rail .pc-stamp, .rail-wrap:not(.is-list) .pc-stamp { width: 56px !important; height: 30px !important; margin-top: -15px !important; right: 58px !important; opacity: .55 !important; }
+}
+
+/* =====================================================================
+   Retours : cartes du carrousel, typo des compteurs, filtres compacts, progression en 2 étapes
+   ===================================================================== */
+@media (max-width: 899px) {
+  /* carte principale : toute la largeur (moins les marges) ; boutons ★ ✓ à leur taille d'origine */
+  .rail .place-card { flex: 0 0 calc(100vw - 32px) !important; }
+  .rail { padding-right: 16px !important; }
+  .rail .place-card .pc-flag, .sheet-list .place-card .pc-flag { min-width: 0 !important; min-height: 0 !important; }
+  /* la typo du logo reste réservée aux % : compteurs du panneau et pastille du bouton en Inter */
+  .sheet-row-txt b { font: 700 14.5px var(--font) !important; }
+  .sheet-filter-n { font: 700 12px var(--font) !important; }
+  /* page de filtres : plus de typo du logo, listes en tags, résultat vide */
+  .mf-head { grid-template-columns: 1fr auto !important; padding-left: 16px !important; }
+  .mf-lists { margin-bottom: 4px; }
+  .mf-n { font: 600 12px var(--font); color: var(--ink-3); margin-left: 2px; }
+  .mfilters .tag.is-active .mf-n { color: rgba(255,255,255,.7); }
+  .mf-sec { margin-top: 14px !important; }
+  .mf-cta.is-empty { background: var(--surface-2); color: var(--ink-2); }
+  .mf-empty { margin: 8px 4px 0; font-size: 13px; line-height: 1.4; color: var(--ink-3); text-align: center; }
+  /* menus compte / progression et filtres actifs : 8 px sous la barre, safe-area comprise */
+  .topbar .profile-menu, .topbar .progress-menu.progress-menu--sheet { top: calc(78px + var(--safe-top)) !important; }
+
+  /* ---------- Progression mobile : 2 étapes ---------- */
+  .pm-title { display: flex; align-items: center; gap: 8px; }
+  .pm-flag { height: 18px; width: auto; border-radius: 2px; }
+  .pm-game { gap: 12px !important; }
+  .pm-hero .pm-ring-in b { font-size: 19px !important; }
+  /* types : ligne horizontale défilante, 3,5 visibles */
+  .pm-types { list-style: none; margin: 0 -16px; padding: 0 16px; display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; scroll-snap-type: x proximity; }
+  .pm-types::-webkit-scrollbar { display: none; }
+  .pm-types li { flex: 0 0 calc((100% - 18px) / 3.5); scroll-snap-align: start; }
+  .pm-types button { width: 100%; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 8px 2px; border: 0; border-radius: 10px; background: rgba(255,255,255,.06); color: #fff; }
+  .pm-types li.is-on button { background: rgba(255,255,255,.16); }
+  .pm-types .pm-ring-label { font-size: 11.5px; color: rgba(255,255,255,.8); white-space: nowrap; }
+  .pm-types b { font: 700 12.5px var(--font); color: #4ade80; }
+  /* icônes bien centrées dans leur anneau */
+  .pm-ring-in { position: absolute !important; inset: 0; display: grid !important; place-items: center; }
+  .pm-ring-in svg { display: block; margin: 0 !important; }
+  /* territoires : grands pays en bandeau compact (petit drapeau), pays dessous en ligne défilante */
+  .progress-menu--sheet .terr-grid--big { display: grid !important; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 2px !important; }
+  .progress-menu--sheet .terr-grid--big button { display: grid !important; grid-template-columns: auto 1fr; grid-template-rows: auto auto; column-gap: 10px; align-items: center; text-align: left; padding: 8px 10px !important; min-height: 0 !important; }
+  .progress-menu--sheet .terr-grid--big button > :first-child { grid-row: span 2; width: 44px !important; height: 32px !important; margin: 0 !important; }
+  .progress-menu--sheet .terr-grid--big button > :first-child * { max-width: 100%; max-height: 100%; }
+  .progress-menu--sheet .terr-grid--big strong { font-size: 14px; }
+  .progress-menu--sheet .terr-sub { margin-top: 8px !important; }
+  .progress-menu--sheet .terr-sub .terr-grid { display: flex !important; flex-wrap: nowrap !important; overflow-x: auto; gap: 6px; scrollbar-width: none; margin: 0 -12px; padding: 0 12px 2px; }
+  .progress-menu--sheet .terr-sub .terr-grid::-webkit-scrollbar { display: none; }
+  .progress-menu--sheet .terr-sub .terr-grid li { flex: 0 0 84px; }
+}
+@media (max-width: 899px) {
+  .pm-types li { width: calc((100% - 18px) / 3.5) !important; min-width: 0 !important; max-width: calc((100% - 18px) / 3.5); flex: none !important; }
+  .pm-types { width: auto !important; }
+  /* tuiles des grands pays : petit drapeau à gauche (les tailles en ligne du composant sont écrasées) */
+  .progress-menu--sheet .terr-grid--big .terr-tile { grid-row: span 2; width: 44px !important; height: 34px !important; margin: 0 !important; }
+  .progress-menu--sheet .terr-grid--big .terr-tile > svg { width: 44px !important; height: 34px !important; }
+  .progress-menu--sheet .terr-grid--big .terr-tile-flag { width: 34px !important; height: 24px !important; }
+  .progress-menu--sheet .terr-grid--big .terr-count { grid-column: 2; }
+  /* page de filtres plus compacte : on voit les distinctions et le début des territoires */
+  .mfilters .tag { height: 40px !important; padding: 0 12px !important; gap: 7px !important; }
+  .mf-chips { gap: 6px !important; margin-bottom: 6px !important; }
+  .mf-sec { margin-top: 12px !important; }
+  .mf-sec h3 { margin-bottom: 8px !important; font-size: 14.5px !important; }
+  .mf-body { padding-top: 12px !important; }
+}
+@media (max-width: 899px) {
+  .pm-types, .progress-menu--sheet .terr-sub .terr-grid { flex-direction: row !important; align-items: stretch; height: auto !important; }
+  .pm-types li { height: auto !important; }
+  .progress-menu--sheet .terr-grid--big .terr-tile > svg { display: none !important; }
+  .progress-menu--sheet .terr-sub .terr-grid li { flex: 0 0 82px !important; width: 82px !important; }
+  .progress-menu--sheet .terr-sub .terr-grid button { width: 100%; padding: 6px 2px !important; }
+}
+@media (max-width: 899px) {
+  .pm-ring-in svg { position: static !important; }
+  /* la popup de progression prend la hauteur de son contenu (plus de coupure) */
+  .topbar .progress-menu.progress-menu--sheet { height: auto !important; max-height: calc(100dvh - 200px) !important; }
+  .progress-menu--sheet .pm-slides { align-items: flex-start !important; }
+  .progress-menu--sheet .pm-slide { max-height: none !important; overflow: visible !important; }
+}
+@media (max-width: 899px) {
+  .progress-menu--sheet .pm-slide { flex: 0 0 100% !important; width: 100% !important; min-width: 0 !important; max-width: 100% !important; }
+  .pm-types { width: 100% !important; max-width: none; margin: 0 !important; padding: 0 !important; }
+  .pm-game, .pm-game > * { min-width: 0; max-width: 100%; }
 }

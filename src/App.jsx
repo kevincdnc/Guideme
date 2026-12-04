@@ -222,7 +222,7 @@ function Ring({ pct = 0, size = 64, stroke = 6, children }) {
   );
 }
 
-function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, onFocusType, onHoverPays }) {
+function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, onFocusType, onHoverPays, onTodo }) {
   const [open, setOpen] = useState(false);
   // Au clic, la popup reste ouverte (épinglée) ; au survol, elle se ferme en sortant
   const pinned = useRef(false);
@@ -295,9 +295,9 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
           {/* Mobile : panneau bas (1/3 de l'écran) en 3 volets glissables, avec bouton fermer */}
           {mobile && (
             <div className="pm-top">
-              <span className="pm-title">{['Ta conquête', 'Territoires', 'Types de spots'][slide]}</span>
+              <span className="pm-title"><img className="pm-flag" src={`${import.meta.env.BASE_URL}territoires/finistere.svg`} alt="" />{['Ta conquête', 'Territoires'][slide]}</span>
               <div className="pm-pager" role="tablist" aria-label="Volets de la progression (glisse pour changer)">
-                {['Ta conquête', 'Territoires', 'Types de spots'].map((l, i) => (
+                {['Ta conquête', 'Territoires'].map((l, i) => (
                   <button key={l} role="tab" aria-selected={slide === i} aria-label={l} className={slide === i ? 'is-on' : ''} onClick={() => goSlide(i)}><i /></button>
                 ))}
               </div>
@@ -307,28 +307,33 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
           <div className="pm-slides" ref={slidesRef} onScroll={onSlidesScroll}>
           <section className="pm-slide">
           {mobile ? (() => {
-            const legAll = places.filter((p) => p.tags?.includes('legende'));
-            const legDone = legAll.filter((p) => visited.includes(p.id)).length;
-            const regs = REGIONS.filter((r) => r.ids.some((id) => places.some((p) => p.id === id)));
-            const regDone = regs.filter((r) => r.ids.some((id) => visited.includes(id))).length;
+            const typesRow = TAGS.map((t) => {
+              const all = places.filter((p) => p.tags?.includes(t.id));
+              if (!all.length) return null;
+              const c = Math.round((all.filter((p) => visited.includes(p.id)).length / all.length) * 100);
+              return (
+                <li key={t.id} className={focus === t.id ? 'is-on' : ''}>
+                  <button onClick={() => { const v = focus === t.id ? null : t.id; if (terr) { setTerr(null); onTerritory?.(null); } setFocus(v); onFocusType?.(v); }} aria-pressed={focus === t.id}>
+                    <Ring pct={c} size={54} stroke={5}><TypeIcon name={t.type} size={20} /></Ring>
+                    <span className="pm-ring-label">{t.label}</span>
+                    <b>{c} %</b>
+                  </button>
+                </li>
+              );
+            });
             return (
               <div className="pm-game">
                 <div className="pm-hero">
-                  <Ring pct={pct} size={78} stroke={8}><b>{pct}<small>%</small></b></Ring>
+                  <Ring pct={pct} size={68} stroke={7}><b>{pct}<small>%</small></b></Ring>
                   <div className="pm-hero-txt">
                     <strong>Ta conquête du bout du monde</strong>
                     <span><b>{done.length}</b> lieu{done.length > 1 ? 'x' : ''} visité{done.length > 1 ? 's' : ''} sur {places.length}</span>
-                    <em>{encouragement}</em>
                   </div>
                 </div>
-                <div className="pm-stats">
-                  <div><Icon name="check" size={15} stroke={3} /><b>{done.length}</b><small>visités</small></div>
-                  <div className="is-leg"><TypeIcon name="legende" size={15} /><b>{legDone}<i>/{legAll.length}</i></b><small>légendaires</small></div>
-                  <div className="is-terr"><Icon name="pin" size={15} /><b>{regDone}<i>/{regs.length}</i></b><small>pays explorés</small></div>
-                </div>
+                <ul className="pm-types" aria-label="Progression par type de spot">{typesRow}</ul>
                 <div className="pm-links">
                   <button className="progress-account" onClick={() => { setOpen(false); onAccount?.(); }}>Mes lieux visités <Icon name="chevron" size={14} /></button>
-                  <button className="progress-account" onClick={() => { setShowAll(true); setOpen(false); }}>Tous les spots <Icon name="chevron" size={14} /></button>
+                  <button className="progress-account" onClick={() => { setOpen(false); onTodo ? onTodo() : onAccount?.(); }}>Ma to-do list <Icon name="chevron" size={14} /></button>
                 </div>
               </div>
             );
@@ -378,7 +383,7 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
             );
           })()}
           </section>
-          <section className="pm-slide">
+          {!mobile && <section className="pm-slide">
           {!mobile && <h5 className="progress-sub progress-sub--types">Les types de spots</h5>}
           <ul className={`progress-cats ${mobile ? 'progress-cats--rings' : ''}`} aria-label="Progression par catégorie">
             {TAGS.map((t) => {
@@ -402,7 +407,7 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
               );
             })}
           </ul>
-          </section>
+          </section>}
           </div>
           {!mobile && <button className="progress-account" onClick={() => { setOpen(false); onAccount?.(); }}>Voir tous mes lieux visités <Icon name="chevron" size={14} /></button>}
           {!mobile && <button className="progress-toggle" onClick={() => { setShowAll(true); setOpen(false); }} aria-haspopup="dialog">
@@ -1406,7 +1411,7 @@ export default function App() {
       {!desktop && !place && (
         <header className="topbar">
           <Brand />
-          <ProgressFlag visited={visited} onPick={select} onAccount={() => setAccount(true)} onTerritory={showTerritory} onOpenChange={progressOpen} onFocusType={(id) => mapRef.current?.focusType(id)} />
+          <ProgressFlag visited={visited} onPick={select} onAccount={() => setAccount(true)} onTerritory={showTerritory} onOpenChange={progressOpen} onTodo={() => changeTag('wanted')} onFocusType={(id) => mapRef.current?.focusType(id)} />
           <ProfileMenu onOpen={open} onAccount={() => setAccount(true)} />
         </header>
       )}

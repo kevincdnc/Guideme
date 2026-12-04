@@ -126,32 +126,20 @@ export function FiltersPage({ tag, zone, types, prots, actives, count, visitedCo
   return (
     <div className={`mfilters ${out ? 'is-out' : ''}`} role="dialog" aria-modal="true" aria-label="Filtrer les spots">
       <header className="mf-head">
-        <button className="mf-close" onClick={leave} aria-label="Fermer"><Icon name="close" size={20} stroke={2.4} /></button>
         <h2>Filtrer</h2>
         <button className="mf-clear" onClick={onClear} disabled={!actives.length}>Tout effacer</button>
       </header>
       <div className="mf-body">
         {actives.length > 0 && <div className="mf-actives">{actives.map((f) => <ActiveChip key={f.key} f={f} />)}</div>}
-        {/* Mes listes : to-do et déjà visités */}
-        <div className="mf-lists">
-          <button className={`mf-list ${tag === 'wanted' ? 'is-on' : ''}`} aria-pressed={tag === 'wanted'} onClick={() => onTag(tag === 'wanted' ? null : 'wanted')}>
-            <span className="mf-list-ico is-want"><Icon name="star" size={18} stroke={2.2} /></span>
-            <span className="mf-list-txt">Ma to-do list<small>{wantedCount} spot{wantedCount > 1 ? 's' : ''}</small></span>
+        {/* Mes listes : to-do et déjà visités, en tags compacts */}
+        <div className="mf-chips mf-lists">
+          <button className={`tag ${tag === 'wanted' ? 'is-active' : ''}`} aria-pressed={tag === 'wanted'} onClick={() => onTag(tag === 'wanted' ? null : 'wanted')}>
+            <Icon name="star" size={16} stroke={2.2} />Ma to-do list<span className="mf-n">{wantedCount}</span>
           </button>
-          <button className={`mf-list ${tag === 'visited' ? 'is-on' : ''}`} aria-pressed={tag === 'visited'} onClick={() => onTag(tag === 'visited' ? null : 'visited')}>
-            <span className="mf-list-ico is-done"><Icon name="check" size={18} stroke={2.8} /></span>
-            <span className="mf-list-txt">Déjà visités<small>{visitedCount} spot{visitedCount > 1 ? 's' : ''}</small></span>
+          <button className={`tag ${tag === 'visited' ? 'is-active' : ''}`} aria-pressed={tag === 'visited'} onClick={() => onTag(tag === 'visited' ? null : 'visited')}>
+            <Icon name="check" size={16} stroke={2.8} />Déjà visités<span className="mf-n">{visitedCount}</span>
           </button>
         </div>
-        <section className="mf-sec">
-          <h3>Territoires</h3>
-          {GRANDS_PAYS.map((g) => (
-            <div key={g.id} className="mf-chips">
-              {zoneChip(g, true)}
-              {g.pays.filter((r) => r.ids.some((id) => PLACES.find((p) => p.id === id))).map((r) => zoneChip(r, false))}
-            </div>
-          ))}
-        </section>
         <section className="mf-sec">
           <h3>Types de spots</h3>
           <div className="mf-chips">
@@ -170,11 +158,21 @@ export function FiltersPage({ tag, zone, types, prots, actives, count, visitedCo
             })}
           </div>
         </section>
+        <section className="mf-sec">
+          <h3>Territoires</h3>
+          {GRANDS_PAYS.map((g) => (
+            <div key={g.id} className="mf-chips">
+              {zoneChip(g, true)}
+              {g.pays.filter((r) => r.ids.some((id) => PLACES.find((p) => p.id === id))).map((r) => zoneChip(r, false))}
+            </div>
+          ))}
+        </section>
       </div>
       <footer className="mf-foot">
-        <button className="mf-cta" onClick={leave} disabled={!count}>
-          {count ? <>Voir {count === 1 ? 'le spot' : <>les <b>{count}</b> spots</>}</> : 'Aucun spot, élargis tes filtres'}
+        <button className={`mf-cta ${count ? '' : 'is-empty'}`} onClick={leave}>
+          {count ? `Voir ${count === 1 ? 'le spot' : `les ${count} spots`}` : '0 résultat'}
         </button>
+        {!count && <p className="mf-empty">Élargis tes filtres : retire un type, une distinction ou un territoire pour retrouver des spots.</p>}
       </footer>
     </div>
   );
