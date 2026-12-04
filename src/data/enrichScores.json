@@ -158,5 +158,50 @@
   "part": 35,
   "nouveaux": 9,
   "total": 26
+ },
+ "pointe-de-la-torche": {
+  "part": 50,
+  "nouveaux": 40,
+  "total": 80
+ },
+ "tronoen": {
+  "part": 31,
+  "nouveaux": 22,
+  "total": 70
+ },
+ "port-du-guilvinec": {
+  "part": 44,
+  "nouveaux": 25,
+  "total": 57
+ },
+ "rochers-saint-guenole": {
+  "part": 40,
+  "nouveaux": 25,
+  "total": 62
+ },
+ "chateau-pont-l-abbe": {
+  "part": 36,
+  "nouveaux": 28,
+  "total": 78
+ },
+ "languidou": {
+  "part": 38,
+  "nouveaux": 28,
+  "total": 74
+ },
+ "usine-a-galets-treguennec": {
+  "part": 43,
+  "nouveaux": 29,
+  "total": 68
+ },
+ "sainte-marine": {
+  "part": 39,
+  "nouveaux": 44,
+  "total": 112
+ },
+ "quelarn": {
+  "part": 43,
+  "nouveaux": 23,
+  "total": 54
  }
 }

@@ -2,6 +2,15 @@
 // Codes postaux : base officielle des codes postaux de La Poste (datanova.laposte.fr).
 // sea : phare en mer, sans accès par la route.
 export const ADDRESSES = {
+  'pointe-de-la-torche': { line: "Pointe de la Torche", cp: '29120', commune: "Plomeur" },
+  'tronoen': { line: "198 B rue de Tronoën", cp: '29120', commune: "Saint-Jean-Trolimon" },
+  'quelarn': { line: "Route de Quélarn", cp: '29740', commune: "Plobannalec-Lesconil" },
+  'port-du-guilvinec': { line: "Port de pêche, terrasse d'Haliotika", cp: '29730', commune: "Le Guilvinec" },
+  'rochers-saint-guenole': { line: "Rochers de Saint-Guénolé", cp: '29760', commune: "Penmarc'h" },
+  'chateau-pont-l-abbe': { line: "Château des Barons du Pont, square de l'Europe", cp: '29120', commune: "Pont-l'Abbé" },
+  'languidou': { line: "Languidou", cp: '29720', commune: "Plovan" },
+  'usine-a-galets-treguennec': { line: "Prat ar C'hastel", cp: '29720', commune: "Tréguennec" },
+  'sainte-marine': { line: "Quai Jacques-de-Thézac", cp: '29120', commune: "Combrit" },
   'audierne': { line: 'Port d\'Audierne', cp: '29770', commune: 'Audierne' },
   'baie-des-trepasses': { line: 'Baie des Trépassés', cp: '29770', commune: 'Plogoff' },
   'concarneau': { line: 'Ville close', cp: '29900', commune: 'Concarneau' },

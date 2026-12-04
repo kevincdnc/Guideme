@@ -36,6 +36,15 @@ import phareBatz from './places/phare-batz.js';
 import pharePortzic from './places/phare-portzic.js';
 import pharePenfret from './places/phare-penfret.js';
 import phareKermorvan from './places/phare-kermorvan.js';
+import pointeDeLaTorche from './places/pointe-de-la-torche.js';
+import tronoen from './places/tronoen.js';
+import portDuGuilvinec from './places/port-du-guilvinec.js';
+import rochersSaintGuenole from './places/rochers-saint-guenole.js';
+import chateauPontLAbbe from './places/chateau-pont-l-abbe.js';
+import languidou from './places/languidou.js';
+import usineAGaletsTreguennec from './places/usine-a-galets-treguennec.js';
+import sainteMarine from './places/sainte-marine.js';
+import quelarn from './places/quelarn.js';
 
 
 
@@ -85,7 +94,7 @@ function withHero(p) {
 }
 
 
-export const PLACES = withDrafts([pointeDuRaz, baieDesTrepasses, pointeDuVan, ileDeSein, audierne, menezDregan, pointeDuMillier, reserveCapSizun, pontCroix, douarnenez, locronan, phareEckmuhl, concarneau, pontAven, phareArMen, phareTevennec, phareVieille, phareSein, phareKereon, phareJument, phareCreach, phareStiff, phareFour, pharePierresNoires, phareIleVierge, phareSaintMathieu, pharePetitMinou, phareTrezien, phareBatz, pharePortzic, pharePenfret, phareKermorvan, ...SOON].map(withHero).map(withPublished)).map((p) =>
+export const PLACES = withDrafts([pointeDuRaz, baieDesTrepasses, pointeDuVan, ileDeSein, audierne, menezDregan, pointeDuMillier, reserveCapSizun, pontCroix, douarnenez, locronan, phareEckmuhl, concarneau, pontAven, phareArMen, phareTevennec, phareVieille, phareSein, phareKereon, phareJument, phareCreach, phareStiff, phareFour, pharePierresNoires, phareIleVierge, phareSaintMathieu, pharePetitMinou, phareTrezien, phareBatz, pharePortzic, pharePenfret, phareKermorvan, pointeDeLaTorche, tronoen, portDuGuilvinec, rochersSaintGuenole, chateauPontLAbbe, languidou, usineAGaletsTreguennec, sainteMarine, quelarn, ...SOON].map(withHero).map(withPublished)).map((p) =>
   p.available ? { ...p, region: REGION_OF[p.id], readingMinutes: readingMinutes(p) } : p,
 );
 

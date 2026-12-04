@@ -194,7 +194,7 @@ export default {
   ],
   practical: [
     { icon: 'clock', title: 'Retour de pêche', text: "Du lundi au vendredi, en fin d'après-midi (à partir de 16 h environ). Pas de retour de pêche le week-end. La terrasse d'Haliotika, au-dessus de la criée, est en accès libre." },
-    { icon: 'ticket', title: 'Haliotika', text: "Tarifs 2026 : 9,90 € adulte, 6,90 € de 5 à 12 ans, gratuit avant 5 ans ; visite + criée à 15,90 € adulte. Horaires et jours d'ouverture variables selon la saison : vérifie avant de venir (02 98 58 28 38)." },
+    { icon: 'info', title: 'Haliotika', text: "Tarifs 2026 : 9,90 € adulte, 6,90 € de 5 à 12 ans, gratuit avant 5 ans ; visite + criée à 15,90 € adulte. Horaires et jours d'ouverture variables selon la saison : vérifie avant de venir (02 98 58 28 38)." },
     { icon: 'car', title: 'Accès', text: "Le Guilvinec est à une dizaine de kilomètres au sud-ouest de Pont-l'Abbé. Parkings autour du port ; en été, viens tôt pour le retour de pêche." },
     { icon: 'warn', title: 'Sur les quais', text: "Le port est un lieu de travail : reste derrière les barrières, laisse passer les chariots élévateurs et les camions, et ne gêne pas le déchargement." },
     { icon: 'hike', title: 'Balade', text: "Traverse le pont vers Léchiagat pour voir la criée et la flotte depuis l'autre rive, puis suis le sentier côtier vers les plages de Treffiagat." },
