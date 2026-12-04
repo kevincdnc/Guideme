@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Popup d'accueil v2 : du plus sobre au plus jeu</title>
+<!-- Maquettes mobile de la popup d'accueil, 2e série. ?v=1..4 (1 = sobre → 4 = arcade) -->
+<style>
+@font-face { font-family: 'Mochiy Pop One'; src: url(../timeline/fonts/mochiy-pop-one-latin-400-normal.woff2) format('woff2'); }
+@font-face { font-family: 'Rubik Variable'; src: url(../timeline/fonts/rubik-latin-wght-normal.woff2) format('woff2'); font-weight: 300 900; }
+@font-face { font-family: 'Inter Variable'; src: url(../timeline/fonts/inter-latin-wght-normal.woff2) format('woff2'); font-weight: 100 900; }
+:root { --y: #ffb900; --y2: #ffd24d; --y7: #b98200; --g: #22c55e; --g6: #16a34a; --ink: #111;
+  --font: 'Inter Variable', system-ui, sans-serif; --brand: 'Mochiy Pop One', sans-serif; --title: 'Rubik Variable', sans-serif; }
+* { box-sizing: border-box; }
+body { margin: 0; width: 390px; height: 844px; overflow: hidden; font: 14px/1.4 var(--font); -webkit-font-smoothing: antialiased; position: relative; color: #fff;
+  background: #b9dbf6 url(../../public/map-preview.webp) 40% 40% / 760px auto no-repeat; }
+.scrim { position: absolute; inset: 0; background: rgba(5,5,5,.62); backdrop-filter: blur(4px); }
+.card { position: absolute; left: 10px; right: 10px; top: 10px; bottom: 10px; border-radius: 26px; overflow: hidden; background: #0d0d0d; box-shadow: 0 30px 80px rgba(0,0,0,.55), inset 0 0 0 1px rgba(255,255,255,.07); }
+.in { position: relative; height: 100%; display: flex; flex-direction: column; padding: 22px 22px 18px; }
+svg { display: block; }
+.logo { height: 24px; display: block; }
+.flag { height: 16px; border-radius: 2px; box-shadow: 0 1px 2px rgba(0,0,0,.4); }
+.kicker { display: inline-flex; align-items: center; gap: 8px; font: 600 13px var(--font); color: rgba(255,255,255,.75); }
+.h1 { margin: 0; font: 700 25px/1.12 var(--title); letter-spacing: -.02em; }
+.h1 mark { background: none; color: var(--y); }
+.lead { margin: 0; font-size: 14.5px; line-height: 1.5; color: rgba(255,255,255,.62); }
+.lead b { color: #fff; font-weight: 600; }
+.cta { position: relative; height: 56px; border-radius: 16px; display: flex; align-items: center; justify-content: center; gap: 10px; font: 700 17px var(--font); color: #111;
+  background: linear-gradient(180deg, var(--y2), var(--y)); box-shadow: 0 5px 0 var(--y7), 0 14px 28px rgba(255,185,0,.28); }
+.cta svg { width: 18px; height: 18px; }
+.foot { margin-top: 12px; text-align: center; font-size: 12px; color: rgba(255,255,255,.4); }
+.foot b { color: rgba(255,255,255,.85); }
+/* pastilles des types (vraies icônes des pins, style BD) */
+.pin { width: 44px; height: 44px; border-radius: 50%; background: #fff; color: #111; display: grid; place-items: center; border: 2.5px solid #111; box-shadow: 2.5px 2.5px 0 #000; flex: none; }
+.pin.big { width: 60px; height: 60px; background: var(--y); box-shadow: 3px 3px 0 #000, 0 0 0 7px rgba(255,185,0,.16), 0 0 34px rgba(255,185,0,.45); }
+.typerow { position: relative; display: flex; align-items: center; justify-content: center; gap: 10px; }
+.typerow .pin:nth-child(1), .typerow .pin:nth-child(5) { transform: scale(.72); opacity: .45; }
+.typerow .pin:nth-child(2), .typerow .pin:nth-child(4) { transform: scale(.86); opacity: .8; }
+.typelab { margin-top: 10px; text-align: center; font: 700 12px var(--font); letter-spacing: .14em; text-transform: uppercase; color: var(--y); }
+/* illustrations des étapes */
+.map { background: #a9d3f5 url(../../public/map-preview.webp) 38% 46% / 230% auto no-repeat; }
+.stamp { display: inline-flex; flex-direction: column; align-items: center; padding: 4px 7px 3px; border: 2px solid #1f9d55; border-radius: 6px; color: #1f9d55; background: #f3fbf5;
+  transform: rotate(-10deg); font: 400 6.5px/1.1 var(--brand); letter-spacing: .04em; box-shadow: inset 0 0 0 1.5px #f3fbf5, inset 0 0 0 2.5px rgba(31,157,85,.5); }
+.stamp b { font: 400 11px/1 var(--brand); letter-spacing: .02em; }
+.ok { width: 22px; height: 22px; border-radius: 50%; background: var(--g6); display: grid; place-items: center; box-shadow: 0 0 0 2px #0d0d0d; }
+.ring { position: relative; display: grid; place-items: center; }
+.ring svg { position: absolute; inset: 0; }
+.ring b { position: relative; font: 400 13px var(--brand); }
+/* étoiles / confettis */
+.spark { position: absolute; width: 10px; height: 10px; background: var(--y); clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%); }
+</style></head>
+<body><div class="scrim"></div><div id="root"></div>
+<script src="type-icons.js"></script>
+<script>
+const B = '../../public/';
+const V = new URLSearchParams(location.search).get('v') || '1';
+const tIcon = (k, s) => `<svg viewBox="0 0 48 48" width="${s}" height="${s}" fill="none">${(TYPE_ICONS[k] || '').replace(/__U__/g, k + s)}</svg>`;
+const TYPES = [['nature', 'Site naturel'], ['prehistoire', 'Préhistoire'], ['phare', 'Phare'], ['histoire', 'Patrimoine'], ['plage', 'Plage']];
+const typeRow = (lab = true) => `<div class="typerow">${TYPES.map(([k], i) => `<span class="pin ${i === 2 ? 'big' : ''}">${tIcon(k, i === 2 ? 34 : 26)}</span>`).join('')}</div>${lab ? '<div class="typelab">Phares</div>' : ''}`;
+const LOGO = '<img class="logo" src="../../src/assets/logo-guideme.svg" alt="GuideMe.bzh">';
+const FLAG = `<img class="flag" src="${B}territoires/finistere.svg" alt="">`;
+const CK = (s = 12, c = '#fff', w = 3.6) => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>`;
+const ARR = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+const ring = (s, sw, pct = 100, txt = '100<small style="font-size:.55em">%</small>', col = '#22c55e') => { const r = (s - sw) / 2, c = 2 * Math.PI * r; return `<span class="ring" style="width:${s}px;height:${s}px"><svg width="${s}" height="${s}"><circle cx="${s/2}" cy="${s/2}" r="${r}" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="${sw}"/><circle cx="${s/2}" cy="${s/2}" r="${r}" fill="none" stroke="${col}" stroke-width="${sw}" stroke-linecap="round" stroke-dasharray="${pct / 100 * c} ${c}" transform="rotate(-90 ${s/2} ${s/2})"/></svg><b style="font-size:${s / 4.3}px">${txt}</b></span>`; };
+const stamp = (sc = 1) => `<span class="stamp" style="transform:rotate(-10deg) scale(${sc})"><b>VISITÉ</b>PENN-AR-BED</span>`;
+const ill = (i, s) => i === 0 ? `<span class="map" style="display:block;width:${s}px;height:${s}px;border-radius:${s / 4.5}px;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.18)"></span>`
+  : i === 1 ? `<span style="position:relative;display:grid;place-items:center;width:${s}px;height:${s}px">${stamp(s / 56)}<span class="ok" style="position:absolute;right:${s * .02}px;bottom:${s * .05}px">${CK()}</span></span>`
+  : ring(s, s / 9);
+const STEPS = [['Explore', 'la carte'], ['Coche', 'tes visites'], ['Vise', 'les 100 %']];
+
+// 1 · SOBRE : faisceau du phare en fond, typographie soignée, étapes en ligne fine
+function v1() {
+  return `<div class="card"><div style="position:absolute;inset:0;background:conic-gradient(from 160deg at 50% 9%, transparent 0deg, rgba(255,185,0,.10) 14deg, transparent 32deg, transparent 328deg, rgba(255,185,0,.10) 346deg, transparent 360deg)"></div>
+    <div class="in" style="align-items:center;text-align:center">
+      ${LOGO}
+      <div style="margin-top:auto"><span class="kicker">${FLAG} Demat ! 👋</span></div>
+      <h2 class="h1" style="margin-top:12px">Connais-tu vraiment<br>le <mark>Finistère</mark> ?</h2>
+      <p class="lead" style="margin-top:12px;max-width:290px"><b>32 pépites</b> spectaculaires et insolites du Penn-ar-Bed, sélectionnées avec passion.</p>
+      <div style="margin:30px 0 0;width:100%">${typeRow()}</div>
+      <div style="margin-top:auto;width:100%;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(255,255,255,.08);border-bottom:1px solid rgba(255,255,255,.08)">
+        ${STEPS.map(([a, b], i) => `<div style="padding:16px 4px 14px;display:flex;flex-direction:column;align-items:center;gap:10px;${i ? 'border-left:1px solid rgba(255,255,255,.08)' : ''}">${ill(i, 50)}<span style="font-size:12.5px;line-height:1.25;color:rgba(255,255,255,.6)"><b style="color:#fff;font-weight:600">${a}</b><br>${b}</span></div>`).join('')}
+      </div>
+      <div style="width:100%;margin-top:22px"><div class="cta">Je relève le défi ${ARR}</div><div class="foot">Partage ton score avec <b>#guidemebzh</b></div></div>
+    </div></div>`;
+}
+// 2 · QUÊTE : une « fiche de mission » avec 3 objectifs et leur récompense, carte en tête
+function v2() {
+  return `<div class="card">
+    <div class="map" style="position:absolute;left:0;right:0;top:0;height:300px;background-size:150% auto;background-position:42% 44%"></div>
+    <div style="position:absolute;left:0;right:0;top:0;height:300px;background:linear-gradient(180deg,rgba(13,13,13,.55),rgba(13,13,13,.05) 35%,#0d0d0d 92%)"></div>
+    <div class="in">
+      <div style="display:flex;justify-content:space-between;align-items:center">${LOGO}<span style="display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:20px;background:rgba(0,0,0,.55);backdrop-filter:blur(6px);font:600 12px var(--font)">${FLAG} Demat ! 👋</span></div>
+      <div style="position:absolute;left:186px;top:150px"><span class="pin big" style="width:50px;height:50px">${tIcon('phare', 28)}</span></div>
+      <div style="margin-top:206px"><span style="font:700 11px var(--font);letter-spacing:.16em;text-transform:uppercase;color:var(--y)">Ta mission</span>
+        <h2 class="h1" style="margin-top:6px">Connais-tu vraiment le Finistère ?</h2>
+        <p class="lead" style="margin-top:8px"><b>32 pépites</b> spectaculaires et insolites du Penn-ar-Bed, sélectionnées avec passion.</p></div>
+      <div style="margin-top:18px;border-radius:18px;background:#171717;box-shadow:inset 0 0 0 1px rgba(255,255,255,.07);padding:6px 14px">
+        ${[['Explore la carte', 'Repère les pépites autour de toi', '32 pépites'], ['Coche tes visites', 'Un tampon à chaque pépite', '+1 tampon'], ['Vise les 100 %', 'Conquiers tout le Penn-ar-Bed', 'Trophée']].map(([t, d, r], i) => `<div style="display:flex;align-items:center;gap:12px;padding:11px 0;${i ? 'border-top:1px solid rgba(255,255,255,.07)' : ''}"><span style="flex:none;width:54px;display:grid;place-items:center">${ill(i, 42)}</span><div style="flex:1;min-width:0"><strong style="display:block;font:700 14.5px var(--title)">${t}</strong><span style="font-size:12px;color:rgba(255,255,255,.55)">${d}</span></div><span style="flex:none;padding:4px 8px;border-radius:8px;background:rgba(255,185,0,.12);color:var(--y);font:700 11px var(--font)">${r}</span></div>`).join('')}
+      </div>
+      <div style="margin-top:auto"><div class="cta">Accepter la mission ${ARR}</div><div class="foot">Partage ton score avec <b>#guidemebzh</b></div></div>
+    </div></div>`;
+}
+// 3 · PLATEAU : un chemin de jeu (façon jeu de plateau) qui relie les 3 étapes sur la carte
+function v3() {
+  const nodes = [[70, 330], [250, 420], [110, 520]];
+  return `<div class="card">
+    <div class="map" style="position:absolute;inset:0;background-size:300% auto;background-position:40% 44%;opacity:.28;filter:saturate(.6)"></div>
+    <div style="position:absolute;inset:0;background:radial-gradient(120% 60% at 50% 0%,rgba(13,13,13,.4),#0d0d0d 70%)"></div>
+    <svg style="position:absolute;left:0;top:0" width="370" height="824"><path d="M70 330 C 160 330, 250 360, 250 420 S 120 470, 110 520" fill="none" stroke="#ffb900" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round"/></svg>
+    <div class="in" style="padding-bottom:18px">
+      <div style="display:flex;justify-content:space-between;align-items:center">${LOGO}<span class="kicker">${FLAG} Demat ! 👋</span></div>
+      <h2 class="h1" style="margin-top:28px;font-size:27px">Ta conquête du<br><mark>bout du monde</mark><br>commence ici.</h2>
+      <p class="lead" style="margin-top:10px;max-width:280px"><b>32 pépites</b> spectaculaires et insolites du Penn-ar-Bed. Connais-tu vraiment le Finistère ?</p>
+      ${nodes.map(([x, y], i) => `<div style="position:absolute;left:${x - 34}px;top:${y - 34}px;display:flex;align-items:center;gap:12px;${i === 1 ? 'flex-direction:row-reverse;left:auto;right:' + (370 - x - 34) + 'px' : ''}">
+        <span style="position:relative;width:68px;height:68px;border-radius:50%;background:#fff;border:3px solid #111;box-shadow:4px 4px 0 #000,0 0 0 6px rgba(255,185,0,.18);display:grid;place-items:center;overflow:hidden">${i === 0 ? '<span class="map" style="position:absolute;inset:0"></span>' : i === 1 ? stamp(.9) : ring(52, 6, 100, '100<small style="font-size:.55em">%</small>').replace('<b ', '<b style="color:#111" ').replace('rgba(255,255,255,.12)', '#eee')}</span>
+        <span style="${i === 1 ? 'text-align:right' : ''}"><b style="display:block;font:400 11px var(--brand);color:var(--y)">ÉTAPE ${i + 1}</b><strong style="font:700 15px var(--title)">${STEPS[i].join(' ')}</strong></span></div>`).join('')}
+      <span class="spark" style="left:300px;top:300px"></span><span class="spark" style="left:40px;top:430px;transform:scale(.7)"></span><span class="spark" style="left:290px;top:540px;transform:scale(1.2)"></span>
+      <div style="margin-top:auto">${typeRow(false)}<div style="height:18px"></div><div class="cta">Je relève le défi ${ARR}</div><div class="foot">Partage ton score avec <b>#guidemebzh</b></div></div>
+    </div></div>`;
+}
+// 4 · ARCADE : écran titre de jeu — Gwenn-ha-du, gros 32, niveau, pièces à collectionner, « Appuie pour jouer »
+function v4() {
+  return `<div class="card" style="background:#0d0d0d">
+    <div style="position:absolute;inset:0;background:repeating-linear-gradient(180deg,rgba(255,255,255,.045) 0 22px,transparent 22px 44px)"></div>
+    <div style="position:absolute;left:-40px;right:-40px;top:120px;height:260px;background:radial-gradient(closest-side,rgba(255,185,0,.28),transparent)"></div>
+    <div class="in" style="align-items:center;text-align:center">
+      <div style="display:flex;justify-content:space-between;align-items:center;width:100%">${LOGO}<span style="display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border-radius:8px;background:#fff;color:#111;font:700 12px var(--font);border:2px solid #111;box-shadow:2px 2px 0 var(--y)">${FLAG} Demat ! 👋</span></div>
+      <div style="margin-top:34px;padding:5px 12px;border-radius:8px;border:2px solid var(--y);font:400 11px var(--brand);letter-spacing:.08em;color:var(--y)">NIVEAU 1 · MOUSSAILLON</div>
+      <div style="position:relative;margin-top:10px;font:400 118px/1 var(--brand);color:var(--y);text-shadow:5px 5px 0 #000,-2px -2px 0 #000,2px -2px 0 #000,-2px 2px 0 #000,7px 7px 0 rgba(255,185,0,.25)">32
+        <span class="spark" style="left:-26px;top:10px;transform:scale(1.4)"></span><span class="spark" style="right:-22px;top:64px"></span><span class="spark" style="right:-6px;top:-4px;transform:scale(.7)"></span></div>
+      <div style="margin-top:2px;font:800 15px var(--font);letter-spacing:.2em">PÉPITES À CONQUÉRIR</div>
+      <p class="lead" style="margin-top:10px;max-width:280px">Connais-tu vraiment le Finistère ? Spectaculaires et insolites, sélectionnées avec passion.</p>
+      <div style="margin-top:22px;width:100%">${typeRow()}</div>
+      <div style="margin-top:20px;width:100%;display:flex;align-items:stretch;gap:6px">
+        ${STEPS.map(([a, b], i) => `<div style="flex:1;position:relative;border-radius:14px;background:#161616;border:2px solid ${i === 0 ? 'var(--y)' : '#2a2a2a'};padding:14px 4px 10px;display:flex;flex-direction:column;align-items:center;gap:8px">
+          <span style="position:absolute;top:-11px;padding:2px 7px;border-radius:6px;background:${i === 0 ? 'var(--y)' : '#2a2a2a'};color:${i === 0 ? '#111' : '#999'};font:400 10px var(--brand)">${i + 1}</span>${ill(i, 46)}<span style="font:700 12px/1.2 var(--font)">${a}<br><span style="color:rgba(255,255,255,.55);font-weight:500">${b}</span></span></div>`).join('')}
+      </div>
+      <div style="margin-top:auto;width:100%"><div class="cta" style="font-family:var(--brand);font-weight:400;letter-spacing:.04em">APPUIE POUR JOUER ▶</div>
+        <div class="foot" style="display:flex;justify-content:space-between"><span>Meilleur score : <b>0 %</b></span><span><b>#guidemebzh</b></span></div></div>
+    </div></div>`;
+}
+document.getElementById('root').innerHTML = { 1: v1, 2: v2, 3: v3, 4: v4 }[V]();
+</script></body></html>
