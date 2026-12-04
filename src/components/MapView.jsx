@@ -374,7 +374,9 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         const bar = document.querySelector('.topbar')?.getBoundingClientRect();
         const panel = document.querySelector('.rail-wrap')?.getBoundingClientRect();
         const h = m.getContainer().clientHeight;
-        const top = bar ? bar.bottom : 70;
+        // sous la barre GuideMe, et sous les filtres actifs posés sur la carte s'il y en a
+        const chips = document.querySelector('.map-filters')?.getBoundingClientRect();
+        const top = Math.max(bar ? bar.bottom : 70, chips ? chips.bottom + 4 : 0);
         const bottom = panel ? Math.max(0, h - panel.top) : 200;
         // la pop-over s'ouvre au-dessus du pin : on centre l'ensemble pin + pop-over
         m.easeTo({ center: coords, zoom: target, padding: { top, bottom, left: 0, right: 0 }, offset: [0, 62], duration: 420, easing: (t) => 1 - (1 - t) ** 3, essential: true });

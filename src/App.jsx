@@ -16,6 +16,7 @@ import { useVisited, useFavorites } from './hooks/useVisited.js';
 import { PLACES, TAGS, REGIONS, GRANDS_PAYS, getPlace, RANK } from './data/placesLight.js';
 import { TerritoryTile, TerritoryFlag } from './components/Territory.jsx';
 import { Logo, PROT_GROUPS, protKeysOf } from './components/Protections.jsx';
+import { Welcome, useWelcome, activeFilters, MapFilters, SheetRow, FiltersPage } from './components/MobileUX.jsx';
 import { createPortal } from 'react-dom';
 
 // Navigation par hash : #/ (carte) ou #/lieu/<id> (fiche)
@@ -1068,7 +1069,7 @@ export default function App() {
     const el = railWrapRef.current;
     if (!el || !window.ResizeObserver) return;
     // cran réduit : seule la partie visible du panneau compte
-    const ro = new ResizeObserver(() => appRef.current?.style.setProperty('--rail-measured', `${el.offsetHeight - (el.classList.contains('is-mini') ? (railRef.current?.offsetHeight || 0) + 12 + (el.querySelector('.tagbar-wrap')?.offsetHeight || 0) : 0)}px`));
+    const ro = new ResizeObserver(() => appRef.current?.style.setProperty('--rail-measured', `${el.offsetHeight - (el.classList.contains('is-mini') ? (railRef.current?.offsetHeight || 0) + 12 + (el.querySelector('.sheet-row')?.offsetHeight || 0) : 0)}px`));
     ro.observe(el);
     return () => ro.disconnect();
   });
@@ -1114,6 +1115,9 @@ export default function App() {
   }, [query, visible]);
   const available = visible.filter((p) => p.available).length;
   const allVisited = PLACES.filter((p) => visited.includes(p.id));
+  // Mobile : page de filtres plein écran, filtres actifs (carte, panneau, page), popup d'accueil
+  const [filtersOpen, setFiltersOpen] = useState(false);
+  const [welcomeOpen, closeWelcome] = useWelcome(!LANDED_ON_PLACE);
   // Compteurs to-do / visités : suivent la catégorie choisie, mais pas les filtres « visités » ou « to-do » eux-mêmes
   // (sinon ils changeraient de forme au clic)
   const statusBase = tag === 'visited' || tag === 'wanted' ? PLACES : visible;
@@ -1151,6 +1155,11 @@ export default function App() {
     railRef.current?.scrollTo({ left: 0, behavior: 'smooth' });
   }, []);
 
+  const actives = activeFilters({ tag, zone, types, prots, onTag: changeTag, onZone: changeZone, onTypes: changeTypes, onProts: changeProts });
+  const clearFilters = () => { setTag(null); setTypes([]); setProts([]); setLegend(false); setQuery(''); changeZone(null); };
+  // une ligne : la phrase suit les filtres ; au-delà de 3 filtres, une mention générique
+  const sheetLabel = actives.length > 3 ? `spot${visible.length > 1 ? 's' : ''} pour tes ${actives.length} filtres`
+    : `${listLabel({ tag, types, prots, zone, n: visible.length, query })}${actives.length || query?.trim() ? '' : ' made in Penn-ar-Bed'}`;
   useEffect(() => {
     const on = () => { const r = readRoute(); setRoute(r); if (r) setSelected(r); };
     window.addEventListener('popstate', on);
@@ -1278,7 +1287,7 @@ export default function App() {
   const reduced = typeof window !== 'undefined' && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
   const setT = (y, ms = 0) => { const el = railWrapRef.current; if (!el) return; el.style.transition = ms && !reduced ? `transform ${ms}ms ${SPRING}` : 'none'; el.style.transform = y ? `translateY(${y}px)` : ''; };
   // Cran réduit : on descend le panneau de la hauteur du carrousel (il reste la poignée et la ligne de tags)
-  const miniY = () => { const r = railRef.current; const tb = railWrapRef.current?.querySelector('.tagbar-wrap'); return r ? r.offsetHeight + 12 + (tb ? tb.offsetHeight : 0) : 0; };
+  const miniY = () => { const r = railRef.current; const tb = railWrapRef.current?.querySelector('.sheet-row'); return r ? r.offsetHeight + 12 + (tb ? tb.offsetHeight : 0) : 0; };
   const measure = (y) => { const el = railWrapRef.current; if (el) appRef.current?.style.setProperty('--rail-measured', `${el.offsetHeight - y}px`); };
   const toMini = (ms = 340) => { const y = miniY(); setT(y, ms); measure(y); setSheet('mini'); };
   const toMid = (ms = 340) => { setT(0, ms); measure(0); setSheet('map'); };
@@ -1403,6 +1412,7 @@ export default function App() {
       )}
 
       {!desktop && !place && <ZoomBadge store={zoomStore} />}
+      {!desktop && !place && sheet !== 'list' && <MapFilters actives={actives} />}
       {desktop && <ZoomChip store={zoomStore} left={SIDEBAR_W + 12} markerSize={markerSize} onMarkerSize={setMarkerSize} />}
       <div className="map-tools">
         <div className="tool-group">
@@ -1557,15 +1567,7 @@ export default function App() {
         // Mobile : cartes en carrousel sur la carte ; la poignée (ou un glissé vers le haut) ouvre la liste en feuille
         <div className={`rail-wrap ${sheet === 'list' ? 'is-list' : ''} ${sheet === 'mini' ? 'is-mini' : ''} ${fromList ? 'from-list' : ''}`} ref={railWrapRef} {...(sheet === 'list' ? sheetListDrag : panelSwipe)}>
           <button className="sheet-handle" aria-label={sheet === 'list' ? 'Revenir à la carte' : `Afficher la liste (${visible.length})`} aria-expanded={sheet === 'list'} {...sheetDrag}><i /></button>
-          {sheet === 'list' && (
-            // Liste : « déjà visités » et « to-do » sur la ligne du compteur (plus de place pour les tags)
-            <div className="sheet-subrow">
-              <p className="sidebar-sub sheet-sub"><b>{visible.length}</b> {listLabel({ tag, types, prots, zone, n: visible.length, query })}{!tag && !types.length && !prots.length && !zone && !query?.trim() && !legend && <> <span className="sidebar-made">made in Penn-ar-Bed</span></>}</p>
-              {(allVisited.length > 0 || tag === 'visited') && <button className={`tag tag--visited tag--count ${tag === 'visited' ? 'is-active' : ''}`} onClick={() => changeTag(tag === 'visited' ? null : 'visited')} aria-pressed={tag === 'visited'} aria-label={`${allVisited.length} lieux visités`}><Icon name="check" size={14} stroke={2.8} /> {allVisited.length}{tag === 'visited' && <> visité{allVisited.length > 1 ? 's' : ''}</>}</button>}
-              {(wanted.length > 0 || tag === 'wanted') && <button className={`tag tag--wanted tag--count ${tag === 'wanted' ? 'is-active' : ''}`} onClick={() => changeTag(tag === 'wanted' ? null : 'wanted')} aria-pressed={tag === 'wanted'} aria-label={`${wanted.length} dans ta to-do list`}><Icon name="star" size={14} stroke={2.2} /> {wanted.length}{tag === 'wanted' && <> à faire</>}</button>}
-            </div>
-          )}
-          <TagBar value={tag} onChange={changeTag} places={PLACES} visitedCount={allVisited.length} wantedCount={wanted.length} query={query} onQuery={setQuery} statusInMenu={sheet === 'list'} wrap={sheet === 'list'} twoRows={sheet === 'list'} resultCount={visible.length} statusOutside={sheet === 'list'} zone={zone} onZone={changeZone} legend={legend} onLegend={setLegend} prots={prots} onProts={changeProts} types={types} onTypes={changeTypes} />
+          <SheetRow count={visible.length} label={sheetLabel} nActive={actives.length} onOpen={() => setFiltersOpen(true)} />
           {sheet !== 'list' ? (
             <div className="rail" ref={railRef} onScroll={handleRailScroll}>
               {visible.map((p, i) => (
@@ -1585,6 +1587,12 @@ export default function App() {
         </div>
       )}
 
+      {!desktop && filtersOpen && (
+        <FiltersPage tag={tag} zone={zone} types={types} prots={prots} actives={actives} count={visible.length}
+          visitedCount={allVisited.length} wantedCount={wanted.length}
+          onTag={changeTag} onZone={changeZone} onTypes={changeTypes} onProts={changeProts} onClear={clearFilters} onClose={() => setFiltersOpen(false)} />
+      )}
+      {welcomeOpen && !place && <Welcome onClose={closeWelcome} />}
       {place && desktop && <div className="guide-backdrop" onClick={close} aria-hidden="true" />}
       {place && <Suspense fallback={<div className="guide-loading" aria-busy="true" />}><Guide key={place.id} place={place} onClose={close} variant="modal" /></Suspense>}
       {account && <AccountPage visited={visited} wanted={wanted} onClose={() => setAccount(false)} onOpen={(id) => { setAccount(false); open(id); }} />}
