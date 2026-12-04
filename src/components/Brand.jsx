@@ -27,22 +27,46 @@ LOGO = LOGO.replace(/(<path d="M14\.6118[^>]*\/>)/, `$1${GLASS}`);
 LOGO = LOGO.replace(/<path d="(M219\.057[^"]*)" fill="#FFB900"\/>/, '<path class="gmb-starglow" d="$1" fill="#FFB900" filter="url(#gmb-sblur)"/><path d="$1" fill="url(#gmb-star)"/>');
 LOGO = LOGO.replace('<defs>', `<defs>${DEFS}`);
 
+// Fait faire un tour au feu du phare (pas de redémarrage en cours de tour)
+function spinLogo(el) {
+  if (!el || el.classList.contains('is-spinning')) return;
+  el.classList.add('is-spinning');
+  const beam = el.querySelector('.gmb-beam-r');
+  const done = () => { el.classList.remove('is-spinning'); beam?.removeEventListener('animationend', done); };
+  beam?.addEventListener('animationend', done);
+}
+
+// Le phare tourne au chargement de la page (après l'écran de chargement s'il y en a un), au survol et au toucher
+function useLogoSpin(ref, delay = 500) {
+  useEffect(() => {
+    const go = () => setTimeout(() => spinLogo(ref.current), delay);
+    let t;
+    if (window.__gmLoaderDone || window.innerWidth < 900) t = go();
+    else { const on = () => { t = go(); }; window.addEventListener('gm-loader-done', on, { once: true }); return () => { window.removeEventListener('gm-loader-done', on); clearTimeout(t); }; }
+    return () => clearTimeout(t);
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
+  return () => spinLogo(ref.current);
+}
+
 export default function Brand() {
   const ref = useRef(null);
-  // Un tour complet à chaque survol (pas de redémarrage en cours de tour)
-  const spin = () => {
-    const el = ref.current;
-    if (!el || el.classList.contains('is-spinning')) return;
-    el.classList.add('is-spinning');
-    const beam = el.querySelector('.gmb-beam-r');
-    const done = () => { el.classList.remove('is-spinning'); beam?.removeEventListener('animationend', done); };
-    beam?.addEventListener('animationend', done);
-  };
+  const spin = useLogoSpin(ref);
   return (
-    <a className="brand" href={BASE} aria-label="GuideMe.bzh, accueil" ref={ref} onFocus={spin}>
+    <a className="brand" href={BASE} aria-label="GuideMe.bzh, accueil" ref={ref} onFocus={spin} onPointerDown={spin}>
       {/* Seul le logo déclenche le tour (pas toute la largeur de la barre) */}
       <span className="brand-svg" onMouseEnter={spin} dangerouslySetInnerHTML={{ __html: LOGO }} />
     </a>
+  );
+}
+
+// Logo seul (popup d'accueil) : même dessin et même animation que la barre, sans lien
+export function BrandMark({ className = '' }) {
+  const ref = useRef(null);
+  const spin = useLogoSpin(ref, 350);
+  return (
+    <span className={`brand ${className}`} ref={ref} role="img" aria-label="GuideMe.bzh" onPointerDown={spin}>
+      <span className="brand-svg" onMouseEnter={spin} dangerouslySetInnerHTML={{ __html: LOGO }} />
+    </span>
   );
 }
 

@@ -5242,3 +5242,30 @@ details.sources[open] > summary { margin-bottom: 8px; }
   .wl-cta { height: 48px; }
 }
 .wl-type.is-jump { transition: opacity .4s ease !important; }
+/* Accueil plein écran (mobile) : le logo reste exactement à la place de celui de la barre GuideMe */
+@media (max-width: 899px) {
+  .welcome { padding: 0 !important; background: #0d0d0d !important; -webkit-backdrop-filter: none; backdrop-filter: none; }
+  .wl-card { height: 100dvh; border-radius: 0; box-shadow: none; padding: 27px 25px 20px; }
+  .wl-head + .wl-sp { min-height: 30px; }
+  .wl-sp-steps { flex-grow: .8; }
+  .wl-logo { --logo-bg: #0d0d0d; color: #fff; display: inline-flex; }
+  .wl-logo .brand-svg svg, .wl-logo .brand-logo { height: 24px !important; width: auto !important; display: block; }
+}
+@media (max-width: 899px) and (max-height: 620px) { .wl-card { padding: 27px 25px 12px; } .wl-head + .wl-sp { min-height: 20px; } }
+@media (min-width: 900px) { .wl-logo .brand-logo { height: 22px; width: auto; } .wl-logo { --logo-bg: #0d0d0d; color: #fff; } }
+/* Page Filtrer : croix des filtres actifs de la couleur du texte, « Effacer les filtres » en jaune */
+.mf-chip svg:last-child { opacity: 1 !important; }
+.mf-clear { color: var(--y-500) !important; text-decoration-color: var(--y-500); font-weight: 700 !important; }
+.mf-clear:disabled { color: var(--ink-3) !important; }
+/* Mobile : pin sélectionné encore +20 % */
+@media (max-width: 899px) {
+  .map.m-bd .gm-marker.is-available:is(.is-pop, .is-selected) .gm-ink { transform: scale(1.37) !important; }
+  .map.m-bd.z-dots .gm-marker.is-available:is(.is-pop, .is-selected) .gm-ink { transform: scale(calc(1.44 * clamp(.7, calc(.7 + (var(--zp, 1) - 1) * .45), .95))) !important; }
+}
+/* Mode liste (mobile) : ouverture d'un seul bloc depuis la position du panneau (géré en JS),
+   filtres actifs gardés en haut sur le fond de la carte, la liste commence juste en dessous */
+@media (max-width: 899px) {
+  .rail-wrap.is-list.has-filters { top: var(--list-top, 130px) !important; border-radius: 18px 18px 0 0 !important; padding-top: 6px !important; z-index: 30 !important; }
+  body:has(.rail-wrap.is-list) .map-filters { z-index: 31; }
+  .rail-wrap.is-list .sheet-list .place-card { animation: none !important; }
+}

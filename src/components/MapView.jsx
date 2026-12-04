@@ -18,6 +18,8 @@ MAP_STYLE.sources.openmaptiles.attribution = '<a href="https://openfreemap.org" 
 const MEDAL_SVG = '<svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path d="M8 2l3 6M16 2l-3 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="15" r="6.5" fill="currentColor"/><path d="M12 11.6l1 2.1 2.3.25-1.7 1.6.45 2.25-2.05-1.15-2.05 1.15.45-2.25-1.7-1.6 2.3-.25z" fill="#141414"/></svg>';
 // Emblèmes des grands pays (extraits des drapeaux, public/territoires/emblemes/) et leur opacité sur la carte
 const EMBLEMES = ['leon', 'cornouaille'];
+// mobile : teinte légère et identique pour les grands pays et les pays (l'emblème reste sur Léon et Cornouaille)
+const ZONE_FILL_MOBILE = 0.2;
 const EMBLEME_OPACITY = { leon: 0.36, cornouaille: 0.8 };
 // Bélier plus haut que large : réduit pour peser visuellement autant que le lion
 const EMBLEME_SCALE = ['match', ['get', 'id'], 'cornouaille', 0.8, 1];
@@ -416,7 +418,8 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       const g = GRAND_FILL[id];
       m.setPaintProperty('territoire-fill', 'fill-color', g?.color || color);
       m.setPaintProperty('territoire-line', 'line-color', g?.color || color);
-      m.setPaintProperty('territoire-fill', 'fill-opacity', g?.opacity || 0.16);
+      const fillOp = window.innerWidth < 900 ? ZONE_FILL_MOBILE : (g?.opacity || 0.16);
+      m.setPaintProperty('territoire-fill', 'fill-opacity', fillOp);
       m.setPaintProperty('territoire-line', 'line-opacity', 0.9);
       // Liseré blanc du trait de côte masqué : le contour coloré encadre seul la côte
       if (m.getLayer('water_outline')) m.setPaintProperty('water_outline', 'line-opacity', 0);
@@ -425,7 +428,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       m.setPaintProperty('territoire-embleme', 'icon-opacity', hasEmb ? EMBLEME_OPACITY[id] : 0);
       // même territoire (retour après un survol de la popup) : on ne coupe pas le survol d'un pays en cours
       const same = m.__terrSel?.id === id;
-      m.__terrSel = { id, fill: g?.opacity || 0.16, emb: hasEmb ? EMBLEME_OPACITY[id] : 0 };
+      m.__terrSel = { id, fill: fillOp, emb: hasEmb ? EMBLEME_OPACITY[id] : 0 };
       if (!same) this.hoverPays(null);
       else if (m.__paysHover) this.hoverPays(...m.__paysHover);
       const ff = (fitId && TERRITOIRES.features.find((x) => x.properties.id === fitId)) || f; // zone à cadrer
@@ -441,7 +444,8 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         const center = m.unproject([c.clientWidth / 2, c.clientHeight / 2]);
         m.jumpTo({ center, padding: { top: 0, right: 0, bottom: 0, left: 0 } });
       }
-      if (m.getLayer('territoire-voile')) m.setPaintProperty('territoire-voile', 'fill-opacity', window.innerWidth < 900 ? 0.28 : 0.5);
+      // mobile : la carte reste à 100 % (pas de voile sombre autour du territoire)
+      if (m.getLayer('territoire-voile')) m.setPaintProperty('territoire-voile', 'fill-opacity', window.innerWidth < 900 ? 0 : 0.5);
       // les plages (sable) débordent du trait de côte des zones : masquées tant qu'un territoire est affiché
       if (m.getLayer('landcover_sand')) m.setLayoutProperty('landcover_sand', 'visibility', 'none');
       if (pad) m.fitBounds(b, { padding: pad, maxZoom: 11, duration: 900, essential: true });
@@ -677,6 +681,14 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       // Tout apparaît d'un coup : un voile couvre la carte jusqu'à ce que le thème et les tuiles soient prêts
       const reveal = () => {
         if (m.__revealed) return; m.__revealed = true;
+        // mobile : noms de villes et de villages 25 % plus petits
+        if (window.innerWidth < 900) ['label_city', 'label_city_capital', 'label_town', 'label_village', 'label_other'].forEach((id) => {
+          if (!m.getLayer(id)) return;
+          const v = m.getLayoutProperty(id, 'text-size');
+          const k = (x) => +(x * 0.75).toFixed(2);
+          const nv = typeof v === 'number' ? k(v) : Array.isArray(v) && v[0] === 'interpolate' ? v.map((x, i) => (i >= 4 && i % 2 === 0 && typeof x === 'number' ? k(x) : x)) : v;
+          try { m.setLayoutProperty(id, 'text-size', nv); } catch (e) { /* taille non modifiable */ }
+        });
         window.__gmMapReady = true; window.dispatchEvent(new Event('gm-map-ready'));
         // l'ouverture dans les nuages démarre quand l'écran de chargement s'efface
         if (window.__gmLoaderDone) m.__intro(); else { window.addEventListener('gm-loader-done', () => m.__intro(), { once: true }); m.jumpTo({ center: m.__home.center, zoom: m.__home.zoom }); }

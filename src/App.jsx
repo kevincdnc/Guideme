@@ -1,5 +1,5 @@
 import { seoTitle, seoDescription } from './data/seo.js';
-import { lazy, memo, Suspense, useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
+import { lazy, memo, Suspense, useCallback, useEffect, useId, useLayoutEffect, useMemo, useRef, useState } from 'react';
 // Carte chargée à part (maplibre pèse ~800 Ko) : elle ne bloque pas l'affichage des fiches
 const MapView = lazy(() => import('./components/MapView.jsx'));
 // Fiche : chargée à part (avec le contenu complet des lieux), seulement quand on en ouvre une
@@ -1323,10 +1323,32 @@ export default function App() {
   // hauteur du panneau au cran intermédiaire, notée avant d'ouvrir la liste
   const midH = useRef(190);
   const [fromList, setFromList] = useState(false);
-  const openSheet = () => { const el = railWrapRef.current; if (el && sheet !== 'list') midH.current = el.offsetHeight; setT(0); setSheet('list'); };
+  // Ouverture de la liste façon iOS : la feuille part exactement de sa position actuelle et monte d'un seul bloc
+  const openFrom = useRef(null);
+  const openSheet = () => {
+    const el = railWrapRef.current;
+    if (el && sheet !== 'list') { midH.current = el.offsetHeight; openFrom.current = el.getBoundingClientRect().top; }
+    setT(0); setSheet('list');
+  };
+  useLayoutEffect(() => {
+    const el = railWrapRef.current;
+    if (sheet !== 'list' || !el) return;
+    // filtres actifs : ils restent visibles au-dessus de la liste, sur le fond de la carte
+    const mf = document.querySelector('.map-filters');
+    el.classList.toggle('has-filters', !!mf);
+    if (mf) el.style.setProperty('--list-top', `${mf.getBoundingClientRect().bottom + 8}px`); else el.style.removeProperty('--list-top');
+    const from = openFrom.current; openFrom.current = null;
+    if (from == null || reduced) return;
+    el.style.animation = 'none';
+    const dy = from - el.getBoundingClientRect().top;
+    if (dy <= 0) { el.style.animation = ''; return; }
+    setT(dy); void el.offsetHeight; // part de l'ancienne position…
+    setT(0, 460); // …et monte avec la courbe ressort
+  }, [sheet, actives.length]); // eslint-disable-line react-hooks/exhaustive-deps
   // Fermeture : la liste descend jusqu'au cran intermédiaire (et pas tout en bas), puis le panneau prend le relais sans saut
   const closeSheet = () => {
     const el = railWrapRef.current;
+    if (el) el.style.animation = '';
     setFromList(true);
     if (!el || reduced) { setT(0); measure(0); setSheet('map'); return; }
     setT(Math.max(0, el.offsetHeight - midH.current), 360);
@@ -1441,7 +1463,7 @@ export default function App() {
       )}
 
       {!desktop && !place && <ZoomBadge store={zoomStore} />}
-      {!desktop && !place && sheet !== 'list' && <MapFilters actives={actives} />}
+      {!desktop && !place && <MapFilters actives={actives} />}
       {desktop && <ZoomChip store={zoomStore} left={SIDEBAR_W + 12} markerSize={markerSize} onMarkerSize={setMarkerSize} />}
       <div className="map-tools">
         <div className="tool-group">
@@ -1452,7 +1474,8 @@ export default function App() {
           const el = e.currentTarget;
           el.classList.remove('is-spinning'); void el.offsetWidth; el.classList.add('is-spinning'); // relance l'animation à chaque clic
           setTimeout(() => el.classList.remove('is-spinning'), 1900);
-          mapRef.current?.replayIntro();
+          // mobile : retour direct à la vue par défaut (zoom d'ouverture, Finistère centré) ; ordinateur : intro rejouée
+          if (desktop) mapRef.current?.replayIntro(); else mapRef.current?.goHome();
         }} aria-label="Boussole : revenir à la vue d'ouverture" title="Vue d'ouverture">
           <svg viewBox="0 0 32 32" width="38" height="38" aria-hidden="true">
             <rect width="32" height="32" rx="16" fill="#ffffff" />

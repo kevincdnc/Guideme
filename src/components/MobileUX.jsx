@@ -1,7 +1,7 @@
 // Expérience mobile simplifiée : popup d'accueil (règles du jeu), page de filtres plein écran,
 // filtres actifs posés sur la carte, ligne « X pépites… / Filtrer » du panneau du bas.
 import { useEffect, useId, useState } from 'react';
-import logoUrl from '../assets/logo-guideme.svg';
+import { BrandMark } from './Brand.jsx';
 import Icon from './Icon.jsx';
 import TypeIcon from './TypeIcon.jsx';
 import { TerritoryFlag } from './Territory.jsx';
@@ -90,7 +90,7 @@ export function Welcome({ onClose }) {
     <div className={`welcome ${out ? 'is-out' : ''}`} role="dialog" aria-modal="true" aria-labelledby="welcome-title" onPointerDown={(e) => e.target === e.currentTarget && leave()}>
       <div className="wl-card">
         <header className="wl-head">
-          <img className="wl-logo" src={logoUrl} alt="GuideMe.bzh" />
+          <BrandMark className="wl-logo" />
           <span className="wl-hello">Demat <span className="emoji wl-wave" aria-hidden="true">👋</span><img src={`${BASE}territoires/finistere.svg`} alt="" /></span>
         </header>
         <div className="wl-sp" />
@@ -102,7 +102,7 @@ export function Welcome({ onClose }) {
           <li><i>2</i><span className="wl-ill"><span className="wl-stamp-wrap"><WelcomeStamp /><span className="wl-ok">{CHECK}</span></span></span><span className="wl-step-t"><b>Coche</b><br />tes visites</span></li>
           <li><i>3</i><span className="wl-ill"><WelcomeRing /></span><span className="wl-step-t"><b>Vise</b><br />les 100&nbsp;%</span></li>
         </ol>
-        <div className="wl-sp" />
+        <div className="wl-sp wl-sp-steps" />
         <div className="wl-types" aria-label="Types de pépites">
           {TYPES.map((t, i) => {
             let d = (((i - cur) % L) + L) % L; if (d > maxD) d -= L; // d de -(L-1-maxD) à maxD, sans ambiguïté
