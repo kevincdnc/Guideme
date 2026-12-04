@@ -5307,3 +5307,26 @@ details.sources[open] > summary { margin-bottom: 8px; }
   .terr-col-pct { flex: none; font-size: 11px; color: rgba(255,255,255,.45); font-variant-numeric: tabular-nums; }
 }
 @media (max-width: 899px) { .terr-col-list button { opacity: 1 !important; color: rgba(255,255,255,.78) !important; } .terr-col-list button.is-on { color: #fff !important; } }
+/* Panneau réduit mobile, version C : cartes photo (story) plus larges, titre sur une ligne */
+@media (max-width: 899px) {
+  .rail-wrap .rail { gap: 8px !important; padding-right: 16px !important; scroll-padding: 0 16px !important; }
+  .rail-wrap .rail .place-card { flex: 0 0 146px !important; width: 146px !important; height: 132px !important; padding: 0 !important; margin: 0 !important; border: 0 !important; border-radius: 14px !important; overflow: hidden !important; position: relative !important; display: block !important; background: #d9d6cf !important; box-shadow: none !important; scroll-snap-align: start !important; }
+  .rail-wrap .rail .place-card .pc-thumb, .rail-wrap .rail .place-card .pc-thumb img { position: absolute !important; inset: 0 !important; width: 100% !important; height: 100% !important; flex: none !important; border-radius: 0 !important; margin: 0 !important; }
+  .rail-wrap .rail .place-card .pc-thumb::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 35%, rgba(0,0,0,.75)); }
+  .rail-wrap .rail .place-card .pc-body { position: absolute !important; left: 10px !important; right: 10px !important; bottom: 8px !important; z-index: 1; padding: 0 !important; min-width: 0; color: #fff !important; }
+  .rail-wrap .rail .place-card h3, .rail-wrap .rail .place-card .pc-title { display: block !important; margin: 0 !important; padding: 0 !important; font: 700 14px/1.2 var(--font-title, 'Rubik Variable', sans-serif) !important; color: #fff !important; white-space: nowrap !important; overflow: hidden !important; text-overflow: ellipsis !important; -webkit-line-clamp: unset !important; max-width: 100%; text-align: left; background: none !important; border: 0 !important; }
+  .rail-wrap .rail .place-card .pc-meta { display: flex !important; gap: 6px !important; align-items: center !important; margin-top: 2px !important; font-size: 11.5px !important; line-height: 1.2 !important; color: rgba(255,255,255,.82) !important; white-space: nowrap; overflow: hidden; }
+  .rail-wrap .rail .place-card .pc-meta > span:first-child { overflow: hidden; text-overflow: ellipsis; }
+  .rail-wrap .rail .place-card .pc-records { color: var(--y-500, #ffb900) !important; flex: none; }
+  .rail-wrap .rail .place-card .pc-records::before { display: none !important; }
+  .rail-wrap .rail .place-card .pc-flags { position: absolute !important; top: 6px !important; right: 6px !important; z-index: 2; display: flex !important; flex-direction: row !important; gap: 4px !important; margin: 0 !important; }
+  .rail-wrap .rail .place-card .pc-flag { width: 28px !important; height: 28px !important; min-width: 0 !important; min-height: 0 !important; padding: 0 !important; border-radius: 50% !important; border: 0 !important; background: rgba(255,255,255,.92) !important; color: #555 !important; display: grid !important; place-items: center !important; box-shadow: 0 1px 4px rgba(0,0,0,.18) !important; }
+  .rail-wrap .rail .place-card .pc-flag svg { width: 14px !important; height: 14px !important; }
+  .rail-wrap .rail .place-card .pc-flag--want.is-on { background: var(--y-500, #ffb900) !important; color: #111 !important; }
+  .rail-wrap .rail .place-card .pc-flag--done.is-on { background: #16a34a !important; color: #fff !important; }
+  .rail-wrap .rail .place-card .pc-stamp, .rail-wrap .rail .place-card .pc-tip { display: none !important; }
+  .rail-wrap .rail .place-card.is-selected { outline: 3px solid var(--y-500, #ffb900) !important; outline-offset: -3px !important; }
+  .rail-wrap .rail .place-card.is-soon .pc-soon { position: absolute; top: 6px; right: 6px; z-index: 2; }
+}
+@media (max-width: 899px) { .rail-wrap .rail .place-card .pc-title { pointer-events: none !important; } }
+@media (max-width: 899px) { .rail-wrap .rail .place-card.is-selected .pc-thumb::before { content: ''; position: absolute; inset: 0; z-index: 3; border: 3px solid var(--y-500, #ffb900); border-radius: 14px; pointer-events: none; } }

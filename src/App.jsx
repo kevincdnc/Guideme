@@ -135,7 +135,7 @@ function BreizhStamp({ animate }) {
 }
 
 // Carte de lieu : vignette, nom, commune et durée ; case « déjà visité » en haut à droite
-const PlaceCard = memo(function PlaceCard({ place, selected, onOpen, onSelect, visited, onToggleVisited, wanted, onToggleWanted, eager = false }) {
+const PlaceCard = memo(function PlaceCard({ place, selected, onOpen, onSelect, visited, onToggleVisited, wanted, onToggleWanted, eager = false, big = false }) {
   const soon = !place.available;
   // Animation du tampon seulement au moment où l'on coche (pas au chargement)
   const [justDone, setJustDone] = useState(false);
@@ -153,7 +153,7 @@ const PlaceCard = memo(function PlaceCard({ place, selected, onOpen, onSelect, v
       aria-label={soon ? `${place.shortTitle}, bientôt disponible` : selected ? `Ouvrir le guide : ${place.shortTitle}` : `Voir ${place.shortTitle} sur la carte`}
     >
       <div className="pc-thumb">
-        {place.thumb || place.hero ? <SafeImg src={sized(place.thumb || place.hero.src, 240)} alt="" width="240" height="240" loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : undefined} decoding="async" /> : <span className="pc-thumb-empty"><Icon name={place.icon || 'pin'} size={22} /></span>}
+        {place.thumb || place.hero ? <SafeImg src={sized(place.thumb || place.hero.src, big ? 640 : 240)} alt="" width="240" height="240" loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : undefined} decoding="async" /> : <span className="pc-thumb-empty"><Icon name={place.icon || 'pin'} size={22} /></span>}
       </div>
       <div className="pc-body">
         <h3>{soon ? place.shortTitle : <button className="pc-title" onClick={(e) => { e.stopPropagation(); onOpen(place.id); }}>{place.shortTitle}</button>}</h3>
@@ -1656,7 +1656,7 @@ export default function App() {
           {sheet !== 'list' ? (
             <div className="rail" ref={railRef} onScroll={handleRailScroll}>
               {visible.map((p, i) => (
-                <PlaceCard key={p.id} place={p} eager={i < 3} selected={selected === p.id} onOpen={open} onSelect={select} visited={visited.includes(p.id)} onToggleVisited={toggleVisited} wanted={wanted.includes(p.id)} onToggleWanted={toggleWanted} />
+                <PlaceCard key={p.id} place={p} eager={i < 3} big selected={selected === p.id} onOpen={open} onSelect={select} visited={visited.includes(p.id)} onToggleVisited={toggleVisited} wanted={wanted.includes(p.id)} onToggleWanted={toggleWanted} />
               ))}
             </div>
           ) : (
