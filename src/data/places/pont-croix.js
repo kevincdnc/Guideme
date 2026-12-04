@@ -95,6 +95,13 @@ export default {
         { title: 'Une date cachée derrière la chaire', text: "Derrière la chaire, une inscription en minuscules gothiques porte « …ANNO MCCII », l'an 1202 : un indice de l'ancienneté de l'église, que les historiens datent du XIIIe siècle." },
         { title: 'Le donateur dans le vitrail', text: "Vers 1290, Sinquin de Pont-Croix fit agrandir l'église. Une enquête de 1403 rapporte que son portrait, offrant l'édifice à la Vierge, figurait dans la grande verrière du chœur." },
         { title: 'Un port pour la haute mer', text: "Aux grandes marées, les bateaux remontaient le Goyen jusqu'à Pont-Croix. Du XIVe au XIXe siècle, ce port à l'abri des tempêtes faisait vivre le commerce de la cité." },
+        { title: "La déesse aux étoiles", text: "Après les grosses pluies de l'hiver 1903-1904, la terre du camp gallo-romain de Kervénénec se tasse et les objets enfouis remontent. Un labour met au jour une statuette en terre cuite de 185 millimètres : une déesse au diadème d'étoiles, avec le mot « DIVA » dans les cheveux, un collier de sept étoiles et neuf petites étoiles sur son socle." },
+        { title: "Une chambre révélée par une charrette", text: "Le 28 novembre 1883, le sol s'effondre sous une charrette dans un champ à 300 mètres au nord de l'église. Des enfants agrandissent le trou et se glissent jusqu'à trois mètres de profondeur, dans une chambre ronde de 1,85 mètre creusée dans la roche, sous une voûte en calotte. On y trouve des tessons gallo-romains." },
+        { title: "Un feu pour l’eau du baptême", text: "Au fond du bas-côté sud de Notre-Dame-de-Roscudon, un foyer construit au XVe siècle servait à chauffer l'eau baptismale, ou du moins celle avec laquelle le prêtre, le parrain et la marraine se lavaient les mains après le baptême." },
+        { title: "Saint Joseph et les pommes", text: "Dans le vitrail Renaissance de la chapelle du Rosaire, la Fuite en Égypte montre saint Joseph tendant son chapeau pour recevoir les pommes jaunes et rouges que les anges lui jettent du haut d'un arbre." },
+        { title: "Voter jusqu’à onze heures du soir", text: "En février 1790, les citoyens de Pont-Croix élisent leur première municipalité. À onze heures du soir, un seul candidat a obtenu la majorité : comme la plupart des électeurs sont des ouvriers et des journaliers qui doivent travailler le lendemain, le second tour est renvoyé à plus tard." },
+        { title: "L’école en chaussettes", text: "En 1790, l'école partage le bâtiment de l'hôpital. Pour ne pas déranger les malades, les enfants portent leurs sabots à la main en entrant, en sortant, et même en classe quand ils doivent quitter leur place." },
+        { title: "Des cochons muselés", text: "Parmi les premiers arrêtés de la municipalité révolutionnaire : défense de laisser errer les bêtes, obligation de balayer devant sa porte, et ordre de museler les cochons et de leur mettre au cou un bâton d'un pied de chaque côté." },
       ],
     },
   ],
@@ -154,7 +161,28 @@ export default {
     { icon: 'car', title: 'Accès', text: 'En amont d\'Audierne, au fond de la ria du Goyen. La visite se fait à pied : les rues Chères sont en pente et pavées.' },
     { icon: 'hike', title: 'À voir', text: 'Notre-Dame-de-Roscudon, le Marquisat (musée du patrimoine), les rues Chères, le pont et le moulin à marée, les balades au bord du Goyen.' },
   ],
+  // Légendes & contes : récits transmis, à part des faits historiques (sources anciennes citées)
+  legends: [
+    {
+      "kind": "Tradition",
+      "title": "Le camp brûlé des Templiers",
+      "paragraphs": [
+        "À Kervénénec, sur l'ancienne route d'Audierne, les labours remontaient sans cesse des briques, des tuiles, des poteries et du verre irisé. Pour les gens du pays, c'étaient les restes d'un établissement des Templiers, détruit par le feu.",
+        "La preuve, disait-on, était dans le nom même de deux champs : Toul-Tan, « le trou du feu »."
+      ],
+      "truth": "Pour Le Carguet, le site est en réalité un établissement romain considérable, attribué à tort aux Templiers. Le nom Toul-Tan, note-t-il, « peut justifier » la tradition de l'incendie. Et c'est précisément à Toul-Tan qu'un labour fit sortir de terre, en 1904, une statuette de déesse couverte d'étoiles.",
+      "teller": "Tradition locale notée par Hyacinthe Le Carguet (1883 et 1904)",
+      "source": {
+        "label": "Bulletin de la Société archéologique du Finistère, 1883, p. 33-51",
+        "url": "https://documents.cap-sizun.com/117-notes-archeologiques-sur-le-cap-sizun-avec-indication-des-endroits-a-explorer.html"
+      }
+    },
+  ],
   sources: [
+    { label: "H. Le Carguet : La statuette votive gallo-romaine de Kervénénec en Pont-Croix, Bulletin de la Société archéologique du Finistère (1904)", url: 'https://documents.cap-sizun.com/139-la-statuette-votive-gallo-romaine-de-kervenenec-en-pont-croix.html' },
+    { label: "J.-M. Abgrall : Exploration d'une chambre souterraine à Pont-Croix, Bulletin de la Société archéologique du Finistère (1884)", url: 'https://documents.cap-sizun.com/118-exploration-d-une-chambre-souterraine-a-pont-croix.html' },
+    { label: "J.-M. Abgrall : Église de Pont-Croix, Bulletin de la Société archéologique du Finistère (1894)", url: 'https://documents.cap-sizun.com/129-eglise-de-pont-croix.html' },
+    { label: "J.-M. Pilven : La vie municipale à Pont-Croix (1790-1791), Bulletin de la Société archéologique du Finistère (1906)", url: 'https://documents.cap-sizun.com/143-la-vie-municipale-a-pont-croix-1790-1791.html' },
     { label: "Infobretagne : Notre-Dame-de-Roscudon (récit du chanoine Moreau)", url: "https://www.infobretagne.com/pont-croix-eglise-notre-dame-roscudon.htm" },
     { label: 'Wikipédia : Pont-Croix', url: 'https://fr.wikipedia.org/wiki/Pont-Croix' },
     { label: 'Wikipédia : Église Notre-Dame-de-Roscudon', url: 'https://fr.wikipedia.org/wiki/%C3%89glise_Notre-Dame-de-Roscudon' },

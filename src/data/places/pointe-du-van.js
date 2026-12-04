@@ -89,6 +89,13 @@ export default {
         { title: "Reconstruite morceau par morceau", text: "La chapelle actuelle remplace au XVIIe siècle un édifice plus ancien qui tombait en ruine. Les dates se lisent dans la pierre : pignon est en 1612, enclos en 1660, pignon ouest et clocher en 1674, contreforts de la porte ouest en 1685." },
         { title: "Deux fontaines et deux croix", text: "Autour de la chapelle coulent deux fontaines de dévotion, Saint-They et Saint-Mathieu. Deux croix veillent : celle de Trouguer dans la lande, et celle de l'enclos, haute de quatre mètres, avec saint Jacques d'un côté et une Vierge voilée de l'autre." },
         { title: "Les moulins « kandelou »", text: "Le Cap Sizun comptait de nombreux kandelou, de petits moulins de ferme en bois tournant sur pivot, bâtis par les paysans pour se passer des meuniers. À Cléden, on dénombrait dix-huit moulins à vent en 1950, onze en 2018 ; un kandelou a été reconstruit près du moulin de Trouguer, pour montrer comment ils fonctionnaient." },
+        { title: "La cloche fêlée de 1637", text: "En 1637, une procession vient prier à Saint-They pour que Louis XIII et Anne d'Autriche, mariés depuis vingt-deux ans, aient enfin un héritier. Le sonneur, Cléden Le Moan, carillonne si fort à son arrivée que la cloche se fêle. Aucun chemin ne mène à la chapelle : impossible d'y monter une cloche neuve. Le conseil, réuni chez la débitante Éléna Charles, décide de la fondre sur place. Les comptes de 1638-1639 détaillent tout, des sacs de charbon au métal acheté à Pont-Croix, pour 108 livres. Louis XIV naît l'année suivante, en 1638." },
+        { title: "Trop lourde pour son clocher", text: "Au pardon de juillet 1643, la cloche sonne à toute volée deux jours et une nuit, et ébranle tant le clocher qu'il menace de s'effondrer sur les fidèles. Le 13 septembre 1643, la fabrique l'échange contre celle, plus légère, de la chapelle de la Vraie-Croix, qui doit payer 24 livres de différence." },
+        { title: "Un mur de mottes au bord du vide", text: "Le mur du cimetière de la chapelle domine la mer de 70 mètres. Les processions en faisaient le tour, non sans crainte : la veille des pardons, on bordait la falaise d'une rangée de mottes coupées sur la lande, et la fabrique payait pour cela 30 sous tournois par an." },
+        { title: "La fricassée de criste marine", text: "Au grand pardon, qui durait trois jours, on vendait aux pèlerins le Louzaouen-Sant-They, une fricassée de criste marine au sucre, au vinaigre et au miel. La nuit, la foule campait sur la lande face au raz de Sein, à la lueur d'une seule chandelle de suif. Au début du XXe siècle, on trouvait encore sur la lande des liards à l'effigie de Louis XIII perdus par les pèlerins." },
+        { title: "Les matrones de la fontaine", text: "En arrivant au pardon, les pèlerins commençaient par leurs ablutions à la fontaine. Des matrones leur versaient l'eau à pleine écuelle dans les manches et dans le cou, là où ils avaient mal : saint They était invoqué contre les douleurs et les rhumatismes." },
+        { title: "Toute la paroisse sur le chantier", text: "Quand une réparation était décidée, chacun s'y mettait : les charrettes allaient chercher les métaux à Pont-Croix, les bateaux d'Audierne déposaient la chaux et les planches au Vorlen, dans la baie des Trépassés, et l'on abattait les chênes pour la charpente." },
+        { title: "Castel-Meur, la cité gauloise brûlée", text: "Sur la même côte de Cléden, l'oppidum de Castel-Meur barre un promontoire au-dessus de la mer. Les fouilles de Paul du Châtellier (1890) y ont compté 95 habitations gauloises détruites par un incendie, et retrouvé une paire de meules encore en place au coin d'une hutte. Le site est classé monument historique depuis 1921." },
       ],
     },
   ],
@@ -153,8 +160,59 @@ export default {
       teller: "Recueillie par Hyacinthe Le Carguet auprès d'un habitant de Cléden-Cap-Sizun, 1888",
       source: { label: 'Bulletin de la Société archéologique du Finistère, 1888, p. 81-82', url: 'https://documents.cap-sizun.com/121-la-legende-de-la-sirene-du-cap-sizun.html' },
     },
+    {
+      "kind": "Légende",
+      "title": "La cloche qui sauva la flotte du roi",
+      "paragraphs": [
+        "Un vieux chant, dont les paroles sont oubliées mais dont on récitait encore le sens au début du XXe siècle, raconte les miracles de la cloche de Saint-They : elle sonnait d'elle-même pour prévenir les barques en danger de venir se mettre sous la protection du saint.",
+        "Un jour, la flotte du roi de France était poursuivie par une flotte ennemie. La cloche se mit à tinter. L'amiral entendit l'appel et mena ses navires dans la baie des Trépassés, au pied de la falaise de la chapelle. L'ennemi voulut le suivre, mais un courant contraire prit ses vaisseaux et les entraîna dans le raz de Sein : plusieurs se brisèrent sur les rochers, les autres furent dispersés au large.",
+        "Aujourd'hui encore, dit-on, si l'on entend une cloche tinter dans la baie des Trépassés, ce n'est pas le glas des morts : c'est la cloche de saint They qui appelle les marins."
+      ],
+      "teller": "Sens d'une ancienne gwerz, rapporté par Hyacinthe Le Carguet (1905)",
+      "source": {
+        "label": "Bulletin de la Société archéologique du Finistère, 1905, p. 169-182",
+        "url": "https://documents.cap-sizun.com/140-les-chapelles-du-cap-sizun-suite-la-cloche-de-monsieur-sainct-they.html"
+      }
+    },
+    {
+      "kind": "Légende",
+      "title": "Saint They et saint Trémeur, les frères sans tête",
+      "paragraphs": [
+        "La légende orale fait de saint They le frère de saint Trémeur, tous deux fils de Trifine et du cruel Comorre. Un jour de chasse, leur père les rencontre, apprend qu'ils sont les fils de Trifine et leur tranche la tête.",
+        "Les deux saints prennent leur tête dans leurs bras et montent dans une barque. Pour avoir les mains libres et hisser la voile, saint They remet sa tête sur son cou : elle s'y recolle aussitôt, comme si de rien n'était. Saint Trémeur veut l'imiter, mais le vent fraîchit et fait pencher sa tête de tous côtés. Tremblant, il la garde sur ses genoux pendant tout le voyage. C'est ainsi que le montre sa statue.",
+        "Saint They mène la barque jusqu'au Cap Sizun, dans une anse appelée depuis Pors-ar-Sent, « le port des saints ». Devenu ermite au bord de la baie des Trépassés, il prêchait du haut des falaises aux pêcheurs du raz. Mais ceux de Bréhat pensaient plus à leurs lignes qu'à ses sermons, et il s'en plaignait."
+      ],
+      "quote": {
+        "text": "Me wel bagoù Breadig o pesketa er Raz, hag, ouzh va gwelet amañ, na reont ket kalz a gaz !",
+        "lang": "br",
+        "translation": "« Je vois les bateaux de Bréhat pêcher dans le raz de Sein, et de me voir ici ils ne font pas grand cas ! »"
+      },
+      "truth": "Le Carguet rappelle qu'« on ne sait rien de la vie de saint They ». Son nom change même d'orthographe d'une année à l'autre dans les comptes : Dei, Ey, Tey, Dey, puis They à partir de 1684. Un autre couplet le fait naître à Bordeaux.",
+      "teller": "Légende orale et distiques d'un cantique oublié, recueillis par Hyacinthe Le Carguet (1903)",
+      "source": {
+        "label": "Bulletin de la Société archéologique du Finistère, 1903, p. 200-211",
+        "url": "https://documents.cap-sizun.com/138-les-chapelles-du-cap-sizun-suite-la-chapelle-de-saint-they-du-raz-de-sein.html"
+      }
+    },
+    {
+      "kind": "Tradition",
+      "title": "La toilette du saint",
+      "paragraphs": [
+        "La semaine avant le pardon, toutes les femmes des villages voisins s'occupaient de la toilette du saint. Depuis l'année précédente, une moisissure verte avait couvert sa robe, les araignées avaient tissé leurs toiles entre ses bras, les hiboux nichés dans la charpente avaient sali son visage.",
+        "On descendait la statue de son socle et on la portait sur la lande, près de la fontaine. On la plongeait dans l'eau, on la frottait, on la lavait en priant, puis on la séchait au soleil avant de la ramener en procession.",
+        "Venait la parure : les jeunes filles donnaient leur coiffe blanche, posée sur la mitre du saint, les mariées leur ruban de noces, enroulé autour de son corps. On lui pendait un miroir au cou. Et la veuve, qui n'avait plus que ses habits de deuil, apportait l'image pieuse devant laquelle elle priait matin et soir, pour lui en faire un tablier."
+      ],
+      "truth": "Le Carguet défend cet usage contre l'accusation de superstition : le sacrifice de ce qu'on a de plus beau, écrit-il, « sanctifie » le geste. Il l'a aussi observé à Saint-They-des-Roseaux, à Saint-Jean-Trolimon.",
+      "teller": "Hyacinthe Le Carguet (1903)",
+      "source": {
+        "label": "Bulletin de la Société archéologique du Finistère, 1903, p. 200-211",
+        "url": "https://documents.cap-sizun.com/138-les-chapelles-du-cap-sizun-suite-la-chapelle-de-saint-they-du-raz-de-sein.html"
+      }
+    }
   ],
   sources: [
+    { label: "Inventaire général du patrimoine culturel, Région Bretagne : oppidum du Castel-Meur (IA00006153)", url: 'https://documents.cap-sizun.com/189-l-oppidum-du-castel-meur-en-cleden-cap-sizun-dossier-d-inventaire.html' },
+    { label: "H. Le Carguet : Meules et molettes préhistoriques, gauloises et romaines trouvées dans le Cap-Sizun, Bulletin de la Société archéologique du Finistère (1893)", url: 'https://documents.cap-sizun.com/128-meules-et-molettes-prehistoriques-gauloises-et-romaines-trouvees-dans-le-cap-sizun.html' },
     { label: "H. Le Carguet : La légende de la sirène du Cap-Sizun, Bulletin de la Société archéologique du Finistère (1888)", url: 'https://documents.cap-sizun.com/121-la-legende-de-la-sirene-du-cap-sizun.html' },
     { label: 'Département du Finistère : dépliant Pointe du Raz 2026 (visites guidées)', url: 'https://www.toutcommenceenfinistere.com/wp-content/uploads/2026/03/2026-05-21-TCF_FlyerPointeDuRaz-pour-web_FRGB.pdf' },
     { label: 'Wikipédia : Pointe du Van', url: 'https://fr.wikipedia.org/wiki/Pointe_du_Van' },

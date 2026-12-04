@@ -115,6 +115,15 @@ export default {
         { title: "L'abri du marin", text: "L'ethnographe et photographe Jacques de Thézac crée les Abris du marin pour offrir aux pêcheurs bretons un lieu d'accueil, de réunion et d'éducation, loin de l'alcool. Celui de Sein ouvre en 1900 ; un second bâtiment s'y ajoute en 1906, avec salles de jeux, atelier pour les voiles et logement du gardien. Il abrite aujourd'hui le musée des Sénans." },
         { title: "Une chapelle rebâtie avec ses pierres", text: "La chapelle Saint-Corentin, en ruine à la fin du XIXe siècle, a été reconstruite en 1972 avec les pierres de l'ancien édifice." },
         { title: "« Plutôt mourir »", text: "Le 7 septembre 1960, de Gaulle revient sur l'île pour inaugurer le monument aux Forces françaises libres : un Sénan debout devant une croix de Lorraine en granit, sous la devise bretonne « Kentoc'h mervel », plutôt mourir." },
+        { title: "Le trésor du prêtre irlandais", text: "Dans la nuit du 17 au 18 janvier 1724, la Sara, navire de Bantry en Irlande chargé de laine et de beurre, s'échoue sur l'îlot de Kilaourou. Environ 350 habitants courent à la côte. Un prêtre irlandais mort dans le naufrage, François Morphy, est enterré dans l'église. Le bruit court qu'il portait un trésor : le 12 novembre 1727, on ouvre sa tombe et on y trouve cinq pièces d'or, dont deux portugaises, une anglaise de 1716 et une française de 1664. Elles seront échangées à Quimper en 1769 pour 146 livres, qui serviront à réparer le toit de l'église." },
+        { title: "Molla Coustance, la sage-femme légendaire", text: "Constance Le Spinec, dite Molla Coustance, était la sage-femme de l'île dans la première moitié du XVIIIe siècle. En 1901, sa mémoire était encore si vive qu'au chevet d'un malade, la phrase « Molla Coustance aurait fait comme ceci » valait plus qu'une ordonnance de médecin." },
+        { title: "Autant de mères que de nourrices", text: "Au XVIIIe siècle, un enfant qui perdait sa mère n'était pas abandonné : il retrouvait parmi les femmes de l'île « autant de mères qu'il y avait de nourrices ». Chacune avait son jour pour l'allaiter et le soigner." },
+        { title: "La verveine contre le mauvais œil", text: "Les seuls remèdes connus sur l'île étaient le bouillon de poulet et le vin d'épave : tant qu'un malade prenait du vin, on gardait espoir. Seule plante utilisée, la verveine soignait les entorses et protégeait du mauvais œil. On allait la cueillir sur le continent, à la pointe de Lervily, en Esquibien." },
+        { title: "Pas d’impôt, sauf sur les chiens", text: "En 1880, l'île compte 727 habitants, plus environ 350 pêcheurs paimpolais l'été. Ils ne paient ni impôt foncier, ni impôt mobilier, ni patente : la seule contribution inscrite au budget de la commune est la taxe municipale des chiens." },
+        { title: "Le congre de Sein, plat de fête en Andorre", text: "Le congre séché au soleil a longtemps été l'une des grandes exportations de l'île. En 1910, il partait par Bordeaux jusqu'au val d'Andorre : les Andorrains ne concevaient pas un dîner de fête sans une brandade de congre sec." },
+        { title: "Enes Seun", text: "Le nom d'« île des Saints » n'apparaît qu'au XVIIIe siècle. Son ancien nom breton est Enes Seun, que les Îliens prononçaient en une seule syllabe. En 1666, le biographe de Michel Le Nobletz l'appelle « l'île de Sizun »." },
+        { title: "Les « chevaux de l’île »", text: "Le monument mégalithique surmonté de la croix de 1776 a été démoli peu à peu : ses tables servaient à tailler les meules des braou, les moulins à bras de l'île, et les piliers restés debout étaient surnommés les « chevaux de l'île ». Sous la Révolution, un dolmen servit de poudrière. La destruction s'est achevée en 1897 pour construire une citerne." },
+        { title: "Trois écus et des panais frits", text: "Un dicton garde le souvenir de l'offre du duc d'Aiguillon, au XVIIIe siècle, d'installer les Îliens sur le continent : trois écus, une culotte de toile et deux écuelles de soupe aux panais pour les hommes, une paire de bas et de vieux habits pour les femmes. Quelques-uns partirent, puis revinrent, pris par le mal du pays." },
       ],
     },
   ],
@@ -174,7 +183,79 @@ export default {
     { icon: 'hike', title: 'Sur place', text: 'Île sans voiture : tout se fait à pied, le long des ruelles et du sentier côtier.' },
     { icon: 'warn', title: 'Météo', text: 'Les traversées dépendent de la mer : vérifiez les horaires et les conditions avant de partir.' },
   ],
+  // Légendes & contes : récits transmis, à part des faits historiques (sources anciennes citées)
+  legends: [
+    {
+      "kind": "Croyance",
+      "title": "Joachim, le cormoran qui annonce le malheur",
+      "paragraphs": [
+        "En 1723, un nouveau recteur débarque sur l'île : Joachim-René Le Gallo. L'hiver a été terrible, le pain et le poisson sont épuisés. Quand un navire fait naufrage, toute l'île court à la côte, et le recteur aussi, coiffé de son bonnet rouge, pour secourir les naufragés et tenter d'arrêter le pillage.",
+        "Les pilleurs se prévenaient entre eux : « Prenez garde de passer par tel endroit, parce que le bonnet rouge y est ! » Le procès-verbal d'enquête de l'Amirauté a gardé la phrase.",
+        "Or, selon une croyance du Cap et de l'île, toute personne qui a joué un grand rôle sur terre doit, après sa mort, être « conjurée ». Les enfants de l'île chantaient donc que Joachim avait été mis dans un sabot et envoyé faire pénitence sur la roche d'Ifliskou. Et quand un cormoran noir étend ses ailes au vent sur une pointe de rocher, on disait : « C'est Joachim qui apparaît ! Un malheur est proche ! »"
+      ],
+      "quote": {
+        "text": "Joachin a so bed conjured, laked en eur votez, ac kased d’an Ifliskou, da ober he binijen.",
+        "lang": "br",
+        "translation": "« Joachim a été conjuré, mis dans un sabot, et transporté sur la roche Ifliskou, pour y faire sa pénitence. »"
+      },
+      "truth": "Joachim-René Le Gallo a bien existé : recteur de l'île de 1723 à 1734, il est mort recteur de Primelin et a été inhumé le 23 février 1753. Le Carguet suggère que les pilleurs devaient s'écrier de même en le voyant arriver : « Voilà Joachim ! Malheur à nous ! Il va faire cesser le pillage ! »",
+      "teller": "Mélopée chantée par les enfants de l'île, recueillie par Hyacinthe Le Carguet (1901)",
+      "source": {
+        "label": "Bulletin de la Société archéologique du Finistère, 1901, p. 318-337",
+        "url": "https://documents.cap-sizun.com/135-l-ile-de-sein-au-xviiieme-siecle-messire-joachim-rene-le-gallo-recteur-de-l-isle-saint-1723-1734.html"
+      }
+    },
+    {
+      "kind": "Légende",
+      "title": "Les deux corbeaux gardiens de l’île",
+      "paragraphs": [
+        "Deux corbeaux avaient l'habitude de se poser sur une roche du Gador. Ils firent leur nid tout près, dans les rochers qui entourent le tumulus de la croix, et revinrent au même endroit pendant de nombreuses années.",
+        "Frappés par ce retour fidèle, les Îliens en firent des esprits chargés de garder l'île. La roche du Gador prit le nom de Carrek-ar-Vran, « la roche du corbeau », et l'endroit du nid celui d'an Nioran, « le nid du corbeau »."
+      ],
+      "truth": "Le Carguet raconte cette légende pour démonter une autre histoire : par ressemblance de sons, le nom Nivran avait été compris comme « l'offrande », et certains y voyaient l'autel où des druides auraient fait des sacrifices humains. Sa conclusion : « Ainsi se créent les légendes. »",
+      "teller": "Hyacinthe Le Carguet, Audierne, 26 août 1897",
+      "source": {
+        "label": "Bulletin de la Société archéologique du Finistère, 1897, p. 357-368",
+        "url": "https://documents.cap-sizun.com/130-l-ile-de-sein-aux-temps-prehistoriques.html"
+      }
+    },
+    {
+      "kind": "Tradition",
+      "title": "La Veuve que toute l’île adopte",
+      "paragraphs": [
+        "Sur l'île, les veufs se remariaient, mais les veuves non. On croyait que la femme qui a perdu son mari ne doit plus avoir que deux pensées : la tombe où elle l'a conduit, et le ciel où elle le retrouvera.",
+        "Alors, à la mort du mari, toute l'île adoptait la Veuve. Son champ était labouré, sa récolte faite, son grain moulu, son goémon mis en tas. Pas de fête dans une famille sans qu'on lui en porte sa part. Malheur à qui lui manquait de respect : Dieu la vengerait. Mais sa bénédiction irait à celui qui l'avait aidée.",
+        "On l'appelait la Tinnti, « la vénérable par-dessus toutes les femmes »."
+      ],
+      "truth": "Le Carguet écrit en 1902 que cette croyance, ce respect et cette entraide existaient toujours à l'île de Sein. Le tableau d'Émile Renouf, « La veuve de l'île de Sein », est montré dans les photos de cette fiche.",
+      "teller": "Hyacinthe Le Carguet, d'après les registres paroissiaux et la tradition de l'île (1902)",
+      "source": {
+        "label": "Bulletin de la Société archéologique du Finistère, 1902, p. 268-282",
+        "url": "https://documents.cap-sizun.com/137-l-ile-de-sein-au-xviiieme-siecle-suite.html"
+      }
+    },
+    {
+      "kind": "Croyance",
+      "title": "Siffler saint Antoine pour faire lever le vent",
+      "paragraphs": [
+        "Pour pêcher le lieu à la traîne dans le raz, il fallait de la brise. Quand le calme tombait, le bateau restait en panne et on disait qu'on « donnait la chique aux lieus ».",
+        "Pour retrouver le vent, on invoquait saint Antoine : « Freska, Anton, freska ! », « Saint Antoine barbe d'or, fraîchis donc ! », et l'on sifflait pour appeler la brise. Si le vent tardait, le saint se faisait insulter, et l'on prenait les avirons.",
+        "Faute de pouvoir couper le courant par le nord, il fallait alors rentrer en contournant toute l'île par le sud. Cela s'appelait « faire le tour des rats », et celui qui l'avait fait devenait la risée de l'île. Beaucoup d'équipages préféraient risquer les courants contraires plutôt que de s'y résoudre."
+      ],
+      "quote": {
+        "text": "Freska, Anton, freska, freska !",
+        "lang": "br",
+        "translation": "« Saint Antoine barbe d’or, fraîchis donc, fraîchis ! »"
+      },
+      "teller": "Hyacinthe Le Carguet (1910)",
+      "source": {
+        "label": "Bulletin de la Société archéologique du Finistère, 1910, p. 8-26",
+        "url": "https://documents.cap-sizun.com/153-le-cap-sizun-suite-la-morue-du-raz-de-fontenay.html"
+      }
+    },
+  ],
   sources: [
+    { label: "L'île de Sein ou de Sizun, Bulletin de la Société archéologique du Finistère (1882)", url: 'https://documents.cap-sizun.com/116-l-ile-de-sein-ou-de-sizun.html' },
     { label: 'Ministère de la Culture, POP : menhirs dits les Causeurs (PA00090011), classés le 1er avril 1901', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00090011' },
     { label: 'Figaro Nautisme : un mur géant vieux de 7 000 ans découvert au large de l\'île de Sein (déc. 2025)', url: 'https://figaronautisme.meteoconsult.fr/actus-nautisme-flash/2025-12-12/83923-un-mur-geant-vieux-de-7-000-ans-decouvert-au-large-de-l-ile-de-sein' },
     { label: 'Futura Sciences : la découverte sous-marine de l\'île de Sein et le Néolithique', url: 'https://www.futura-sciences.com/sciences/actualites/archeologie-large-bretagne-cette-decouverte-sous-marine-pourrait-bouleverser-ce-on-sait-societes-neolithique-k2m6-135227/' },

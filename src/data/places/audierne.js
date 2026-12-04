@@ -122,6 +122,13 @@ export default {
           text: "Dans les années 1930, le port compte 450 bateaux et 3 800 inscrits maritimes, mais sa barre reste redoutable. On construit donc à Sainte-Evette un môle de 412 mètres, commencé en 1940 et achevé en 1952 après une pause pendant la guerre, avec une station de sauvetage. La cale d'embarquement pour l'île de Sein suit en 1966.",
         },
         { title: "Une station de sauvetage réclamée par un amiral", text: "La digue de Sainte-Evette a rendu possible l'installation d'une station de sauvetage au bout du port. En décembre 1932, le vice-amiral Lacaze, président de la Société centrale de sauvetage des naufragés, plaide dans Le Petit Douarneniste pour une implantation rapide, afin de pouvoir lancer sans délai un canot à moteur. La cale et l'abri du canot de la SNSM sont aujourd'hui recensés au patrimoine régional." },
+        { title: "Une église payée par 174 tirelires", text: "Après la mission du père Maunoir en 1643, toute la ville se cotise pour achever l'église. Les maîtres de barque versent un « don de bonne traversée » à chaque retour, souvent 10 livres. Et chaque maison reçoit une tirelire en terre, cassée tous les ans au mois de juin : on en compte 174 en 1647." },
+        { title: "Un merlu dans les armoiries", text: "Les habitants d'Audierne avaient pour surnom « Pen-merlus », têtes de merlu. En 1893, la ville adopte des armes « parlantes » : sur fond de vagues bleues, une ancre entre deux homards, avec un merlu en pointe." },
+        { title: "La corvette qui se battit jusqu’au bout", text: "Le 23 août 1793, la corvette l'Espion, poursuivie par deux frégates anglaises, s'échoue sur la Gamelle. Elle tire pendant trois heures, puis le lieutenant Magendie quitte son bord le dernier, le drapeau à la main, et gagne la côte avec son équipage en chantant La Marseillaise." },
+        { title: "Un rivage bordé d’or", text: "Le voyageur Jacques Cambry raconte avoir vu le rivage d'Audierne couvert de glace « bordé d'un cercle d'or » : un navire chargé d'oranges venait de se briser sur les écueils." },
+        { title: "199 naufrages en 65 ans", text: "De 1724 à 1789, on a compté 199 naufrages entre Penmarc'h et le raz de Sein, dont 22 à Audierne même." },
+        { title: "Le forgeron au ruban de soie", text: "Le forgeron qui avait le monopole des hameçons pour la pêche à la morue du raz avait un privilège rare : nouer ses cheveux sur la nuque avec un ruban de soie blanche, quand les autres roturiers n'avaient droit qu'à des brins d'étoupe de chanvre." },
+        { title: "La morue du raz, jusqu’en Catalogne", text: "Salé puis séché, le poisson du raz partait d'Audierne vers Bordeaux, Bayonne, l'Espagne, le Portugal et jusqu'à Sète. On ne pouvait, écrit Le Carguet, « s'en procurer assez pour satisfaire les Catalans »." },
       ],
     },
   ],
@@ -220,7 +227,73 @@ export default {
     { icon: 'hike', title: 'À vélo ou à pied', text: 'La voie verte du Youtar suit le Goyen sur 12 km, d\'Audierne à Pors-Péron, en passant par Pont-Croix.' },
     { icon: 'car', title: 'Pointe du Raz', text: 'Audierne est sur la route de la pointe du Raz, à une quinzaine de kilomètres par la D784.' },
   ],
+  // Légendes & contes : récits transmis, à part des faits historiques (sources anciennes citées)
+  legends: [
+    {
+      "kind": "Chanson",
+      "title": "La flotte perdue d’Audierne",
+      "paragraphs": [
+        "Au début du XVIIe siècle, les riches marchands d'Audierne ne pensaient qu'à leur négoce. En 1618, le prédicateur Michel Le Nobletz monte en chaire. Dès son premier signe de croix, les bourgeois sortent de l'église en masse, « comme si le diable eût été à leurs trousses ». Il ne reste que des femmes. Indigné, il prédit que Dieu les privera de ces richesses qu'ils aiment tant.",
+        "Peu après, toute la ville monte sur la Montagne pour voir la flotte partir vers Bordeaux. À peine les navires sont-ils en vue du large qu'une grande croix rouge, couleur de sang, apparaît dans le ciel au-dessus de la Gamelle : saint Rumon avertit les marins de rentrer. Personne n'y prend garde.",
+        "Au retour, entre la Saint-Clément et la Sainte-Catherine, la flotte chargée de richesses prend pour des repères les feux allumés la nuit dans les églises de Penmarc'h, et se jette tout entière à la côte. Un seul navire en réchappe, le Mouton blanc. À Plozévet, on fait sécher les voiles dans les champs de fèves, et cent veuves d'Audierne viennent avec cent draps blancs."
+      ],
+      "quote": {
+        "text": "Ha ne peuz ked guelet ma den ? — Penoz jonj d’oc’h ’meus gueled ho ten, hag eon o tribi gad cranked melen !",
+        "lang": "br",
+        "translation": "« N’avez-vous pas vu mon mari ? » « Comment voulez-vous que j’aie vu votre mari ? Il sert de pâture aux crabes jaunes ! »"
+      },
+      "truth": "La perte de la flotte sur Penmarc'h est pour Le Carguet un fait réel, l'une des causes du déclin d'Audierne au milieu du XVIIe siècle. La prédiction et la croix dans le ciel relèvent de la légende. Le chant, lui, accuse les gens de Penmarc'h d'avoir allumé ces feux trompeurs.",
+      "teller": "Gwerz « Flod Goaien », chantée par Pierre Yvenou, de Pennéac'h en Plogoff, le 22 juin 1890, recueillie et traduite par Hyacinthe Le Carguet",
+      "source": {
+        "label": "Bulletin de la Société archéologique du Finistère, 1899, p. 26-40",
+        "url": "https://documents.cap-sizun.com/133-les-chapelles-du-cap-sizun-suite.html"
+      }
+    },
+    {
+      "kind": "Légende",
+      "title": "Sainte Evette et son auge de pierre",
+      "paragraphs": [
+        "Evette et son frère Démet, venus d'outre-Manche, voulaient vivre ensemble en ermites. Mais la règle de la sainteté interdit à un saint et à une sainte de faire pénitence sous le même toit. Démet dit alors à sa sœur : « Va, et demeure en un lieu où le soleil, se levant au-dessus de mon ermitage, te verra chaque jour en prières. »",
+        "Evette monte dans une auge de pierre, joint les mains et lève les yeux au ciel. L'auge se met à voguer comme une barque, traverse toute la baie et s'échoue là où se trouve aujourd'hui sa chapelle. Puis elle repart seule et s'enfonce dans la mer : on l'aperçoit parfois aux grandes marées basses, près d'une roche appelée le Sillon. L'eau entre le Sillon et la terre a pris le nom de port de Sainte-Evette.",
+        "Après une tempête, les marins sauvés du naufrage entraient dans la mer jusqu'à la ceinture, pieds nus, un cierge à la main, puis faisaient tout mouillés neuf fois le tour de la chapelle. Et le jour du pardon, dit-on, la sainte apparaît sur la mer, resplendissante d'or et de soie, et fait le tour de la baie sur son auge."
+      ],
+      "truth": "Le Carguet dit n'avoir trouvé aucune trace d'un chant ancien sur sainte Evette. Selon la croyance, son auge protège le port : par aucun vent la mer n'y brise. C'est bien là, à l'abri de la pointe, qu'on a construit le môle d'où partent aujourd'hui les bateaux pour Sein.",
+      "teller": "Tradition d'Esquibien recueillie par Hyacinthe Le Carguet, Audierne, 1899",
+      "source": {
+        "label": "Bulletin de la Société archéologique du Finistère, 1899, p. 193-201",
+        "url": "https://documents.cap-sizun.com/162-les-chapelles-du-cap-sizun-suite.html"
+      }
+    },
+    {
+      "kind": "Légende",
+      "title": "Les corbeaux de la Gamelle",
+      "paragraphs": [
+        "La Gamelle est la longue ligne de récifs à fleur d'eau qui garde l'entrée du port. On disait que les âmes du roi Gradlon et de sa fille Ahès y volent de crête en crête, sous la forme de corbeaux noirs.",
+        "Et au large de la baie, sous le fracas des vagues, on entendrait en sourdine sonner les cloches de la ville d'Ys."
+      ],
+      "teller": "Rapporté par l'abbé J.-M. Pilven (1907)",
+      "source": {
+        "label": "Bulletin de la Société archéologique du Finistère, 1907, p. 96-108",
+        "url": "https://documents.cap-sizun.com/145-le-port-d-audierne-la-defense-des-cotes-la-peche-a-la-sardine.html"
+      }
+    },
+    {
+      "kind": "Croyance",
+      "title": "Le mot interdit des pêcheurs de merlu",
+      "paragraphs": [
+        "Au mouillage, en pleine baie, les pêcheurs de merlu récitaient une prière au poisson : « Petit poisson, mords à ma ligne ! Je n'ai ni viande, ni lard, ni beurre pour faire la soupe… » Puis silence complet.",
+        "Certains mots portaient malheur à bord : renard, lièvre, et surtout loup. Si quelqu'un prononçait le nom du loup, les anciens remontaient leurs lignes, levaient l'ancre et rentraient au port. Plus tard, on se contenta de jeter un poisson à la mer en disant : « Tiens, chien des bois, voilà ta part ! »",
+        "Au départ de la flotte, la foule glissait dans les troncs de l'église Saint-Rumon « le sou de la bonne chance », pour conjurer le mauvais œil."
+      ],
+      "teller": "Hyacinthe Le Carguet, d'après les usages des pêcheurs de la baie (1910)",
+      "source": {
+        "label": "Bulletin de la Société archéologique du Finistère, 1910, p. 8-26",
+        "url": "https://documents.cap-sizun.com/153-le-cap-sizun-suite-la-morue-du-raz-de-fontenay.html"
+      }
+    },
+  ],
   sources: [
+    { label: "Audierne à la fin de l'Ancien Régime, Bulletin de la Société archéologique du Finistère (1914)", url: 'https://documents.cap-sizun.com/159-audierne-a-la-fin-de-l-ancien-regime.html' },
     { label: 'Wikipédia : Audierne', url: 'https://fr.wikipedia.org/wiki/Audierne' },
     { label: "Cap Sizun Tourisme : Audierne, port et balnéaire", url: "https://www.capsizuntourisme.fr/cap-sizun-pointe-du-raz/incontournables/audierne-port-et-balneaire" },
     { label: "Ministère de la Culture, POP (inventaire de Bretagne) : le patrimoine industriel d'Audierne", url: "https://pop.culture.gouv.fr/notice/merimee/IA00006005" },

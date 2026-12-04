@@ -109,6 +109,9 @@ export default {
           text: "Les charbons de bois des foyers racontent le climat. À la fin de la couche 5, il ne reste presque plus que du pin sylvestre : le signe d'une période interglaciaire qui s'achève et du basculement vers le froid.",
         },
         { title: "Une nécropole classée dès 1979", text: "La nécropole mégalithique de Menez Dregan, sur la route de la Corniche, est classée monument historique par arrêté du 9 avril 1979. Elle appartient au Département du Finistère." },
+        { title: "Des silex pour les briquets", text: "Les silex de Poulhan étaient autrefois très recherchés comme pierres à briquet. On venait les chercher de loin, et on les taillait sur les mégalithes eux-mêmes. En 1890, Le Carguet conseille donc de se méfier des « silex préhistoriques » ramassés sur le sol." },
+        { title: "Un dolmen devenu soue à cochons", text: "En 1890, les mégalithes de Poulhan tombent « sous le marteau du maçon ». Au Souc'h, une seule chambre a encore sa table de couverture : appuyée contre une maison, elle sert de soue à porcs." },
+        { title: "Huit haches de bronze", text: "En 1905, un cultivateur trouve huit haches plates en bronze à 1 200 mètres au sud du bourg de Plouhinec. Pour comprendre leurs défauts, un fondeur de Quimper en coule de semblables dans des moules secs et dans des moules humides : l'expérience montre qu'elles avaient été coulées dans un moule humide." },
       ],
     },
   ],
@@ -161,7 +164,70 @@ export default {
     { icon: 'book', title: 'Centre d\'interprétation', text: 'La maison de Menez Dregan présente le site et ses découvertes, tout près de la grotte.' },
     { icon: 'warn', title: 'Respect du site', text: 'Site archéologique fragile : restez sur les cheminements prévus.' },
   ],
+  // Légendes & contes : récits transmis, à part des faits historiques (sources anciennes citées)
+  legends: [
+    {
+      "kind": "Légende",
+      "title": "Le coq rouge de la Galoche",
+      "paragraphs": [
+        "De l'autre côté de l'anse de Poulhan, dans le vallon de Stang-Pors, se dresse un menhir de 3,50 mètres qu'on appelle la Galoche. Les korrigans, disait-on, y jouaient aux palets avec les dolmens de Poulhan. Sous la pierre dort un trésor, gardé par un coq rouge.",
+        "Un dimanche des Rameaux, le jour où les trésors cachés viennent s'étaler au soleil, un pâtre gardait ses moutons à cet endroit. Tout à coup, quelque chose lui saute sur les épaules : c'est le coq, qui bat des ailes et s'apprête à chanter. Effrayé, le pâtre l'attrape et le jette au loin.",
+        "Alors le coq se met à parler. Depuis ce jour, le pâtre dépérit, et il mourut avant la fin de l'année."
+      ],
+      "quote": {
+        "text": "Si tu m’avais laissé chanter sur toi, tu aurais possédé le trésor que je garde. Tu m’en as empêché ; malheur à toi !",
+        "lang": "fr",
+        "translation": "Les paroles du coq, selon la légende."
+      },
+      "teller": "Légende de Poulhan, recueillie par Hyacinthe Le Carguet (1890)",
+      "source": {
+        "label": "Bulletin de la Société archéologique du Finistère, 1890, p. 107-113",
+        "url": "https://documents.cap-sizun.com/124-megalithes-du-soc-h-en-plouhinec.html"
+      }
+    },
+    {
+      "kind": "Conte",
+      "title": "L’enfant échangé du Drégan",
+      "paragraphs": [
+        "Pour les riverains de Poulhan, toute la lande du Souc'h, avec ses pierres dressées, était un village de korrigans. Un jour, les korrigans enlevèrent un enfant au village voisin du Drégan, et mirent dans son berceau un de leurs petits nains. Personne ne s'aperçut de l'échange.",
+        "Les deux enfants grandirent. Chez les korrigans, on s'étonnait de voir le petit humain devenir si grand. Au Drégan, on s'étonnait plus encore : dès qu'on le laissait seul, l'enfant filait, comme par instinct, vers le village des korrigans. Avec l'âge, il finit par perdre cette habitude."
+      ],
+      "teller": "Conté par les riverains de Poulhan à Hyacinthe Le Carguet (1890)",
+      "source": {
+        "label": "Bulletin de la Société archéologique du Finistère, 1890, p. 107-113",
+        "url": "https://documents.cap-sizun.com/124-megalithes-du-soc-h-en-plouhinec.html"
+      }
+    },
+    {
+      "kind": "Légende",
+      "title": "La table du sacrifice",
+      "paragraphs": [
+        "Au dire des habitants de Poulhan, les dolmens de la grande allée couverte étaient des autels. Chaque année, au mois d'août, on y aurait sacrifié un homme pour obtenir un temps favorable à la récolte. Les creux de la table renversée auraient servi à recevoir le corps et à laisser couler le sang."
+      ],
+      "truth": "Le Carguet note que cette légende n'existait qu'à Poulhan. Les fouilles du XIXe siècle ont montré que ces monuments étaient des sépultures, pas des autels.",
+      "teller": "Hyacinthe Le Carguet, d'après les habitants de Poulhan (1890)",
+      "source": {
+        "label": "Bulletin de la Société archéologique du Finistère, 1890, p. 107-113",
+        "url": "https://documents.cap-sizun.com/124-megalithes-du-soc-h-en-plouhinec.html"
+      }
+    },
+    {
+      "kind": "Croyance",
+      "title": "Le trésor changé en feuilles de chêne",
+      "paragraphs": [
+        "Un 30 janvier, au début du XXe siècle, à Feunteunigou, sur la pente qui descend du bourg de Plouhinec vers Audierne, on ouvre un petit coffre de pierre. Tout le voisinage accourt : « C'est un trésor ? Non ! Un korrig ? » Quand on soulève la dalle, les curieux reculent : quelque chose pourrait en sortir.",
+        "Rien ne sort. On s'approche, et c'est la déception : « Deliou dero ! », « Des feuilles de chêne ! » Pour les témoins, aucun doute : le trésor s'est transformé. Vite, il faut jeter dessus un objet béni pour qu'il reprenne sa forme d'écus d'argent et de louis d'or."
+      ],
+      "truth": "Le Carguet, qui dirigeait la fouille, donne l'explication : le crâne d'un enfant s'était affaissé, et ses os disjoints avaient pris « la couleur et l'apparence de feuilles sèches de chêne ».",
+      "teller": "Scène vécue par Hyacinthe Le Carguet pendant ses fouilles (1911)",
+      "source": {
+        "label": "Bulletin de la Société archéologique du Finistère, 1911, p. 334-349",
+        "url": "https://documents.cap-sizun.com/157-les-coffrets-de-pierre-et-les-squelettes-de-feunteunigou-en-plouhinec.html"
+      }
+    },
+  ],
   sources: [
+    { label: "P. du Châtellier : Trouvaille de haches en bronze faite en Plouhinec en 1905, Bulletin de la Société archéologique du Finistère (1906)", url: 'https://documents.cap-sizun.com/142-trouvailles-de-haches-en-bronze-faite-en-plouhinec-en-1905.html' },
     { label: 'Sciences Ouest (Espace des sciences) : la quête de nos premiers feux, 2021', url: 'https://www.espace-sciences.org/sciences-ouest/385/actualite/la-quete-de-nos-premiers-feux' },
     { label: 'Wikipédia : Menez Dregan', url: 'https://fr.wikipedia.org/wiki/Menez_Dregan' },
     { label: 'Wikipédia : Plouhinec (Finistère)', url: 'https://fr.wikipedia.org/wiki/Plouhinec_(Finist%C3%A8re)' },

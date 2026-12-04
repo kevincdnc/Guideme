@@ -97,6 +97,8 @@ export default {
         },
         { title: "Une dune et un étang protégés", text: "Derrière la plage, la dune de la baie et l'étang de Laoual sont inventoriés comme Zone naturelle d'intérêt écologique, faunistique et floristique (ZNIEFF), sous le nom « Dune de la baie des Trépassés et étang de Laoual »." },
         { title: "Le pays des moulins", text: "La baie se trouve sur la commune de Cléden-Cap-Sizun, qui comptait six moulins à vent en 1786 et dix-huit en 1950. Les plus anciens encore debout, Kertanguy et Kersaudy, figurent déjà sur la carte de Cassini ; Kersaudy porte les dates 1651, 1836 et 1839." },
+        { title: "La pêche des Trépassés", text: "Le jour des Morts, après l'office, si le temps le permettait, les barques du Cap sortaient une dernière fois. Ce jour-là, les femmes des pêcheurs montaient à bord et c'étaient elles qui dirigeaient les bateaux et présidaient à la pêche. On appelait cela « Ober poulladic an Anaon », « faire la pêche des Trépassés ». La tradition la tenait pour l'une des plus fructueuses de l'année." },
+        { title: "Accueillis à coups de fourche", text: "Le 5 juillet 1793, le Richemont, de Paimpol, chargé de vins pour Brest, perd son convoi et vient se réfugier dans la baie. Armés de fusils, de haches et de fourches, les patriotes de Cléden accourent sur la grève et empêchent l'équipage de débarquer jusqu'à ce que la garde nationale d'Audierne et les gendarmes de Pont-Croix aient vérifié d'où venait le navire." },
       ],
     },
   ],
@@ -149,7 +151,59 @@ export default {
     { icon: 'hike', title: 'À pied', text: 'Le GR34 descend de la pointe du Raz jusqu\'à la plage, puis remonte vers la pointe du Van et la chapelle Saint-They.' },
     { icon: 'warn', title: 'Baignade', text: 'Plage exposée à la houle d\'ouest et aux courants : renseignez-vous sur place avant de vous baigner.' },
   ],
+  // Légendes & contes : récits transmis, à part des faits historiques (sources anciennes citées)
+  legends: [
+    {
+      "kind": "Légende",
+      "title": "Les seigneurs d’Ys à la messe de Laoual",
+      "paragraphs": [
+        "Au fond de la vallée, au-dessus de l'étang de Laoual, la tradition place une ancienne chapelle dédiée à saint Guénolé. Chaque dimanche, dit-on, les grands seigneurs de la cour du roi Gradlon venaient de la ville d'Ys pour y entendre la messe.",
+        "Un vieux couplet breton les compte : quarante manteaux d'écarlate rouge, sans compter les autres."
+      ],
+      "quote": {
+        "text": "Daou-ugent mantel skarlad-ru, hep niveri ar re all, a ie, eus ar ger a Is, bep sul, d’an oferenn, da Laoual.",
+        "lang": "br",
+        "translation": "« Quarante manteaux d’écarlate rouge, sans compter les autres, allaient, de la ville d’Is, chaque dimanche, à la messe à Laoual. »"
+      },
+      "truth": "Le Carguet signale à cet endroit des fondations, deux fontaines et une stèle cylindrique gravée de plusieurs lignes d'inscription qu'il n'a pas eu le temps de déchiffrer. La ville d'Ys, elle, reste une légende.",
+      "teller": "Couplet recueilli par Hyacinthe Le Carguet, publié en 1899",
+      "source": {
+        "label": "Bulletin de la Société archéologique du Finistère, 1899, p. 417-439",
+        "url": "https://documents.cap-sizun.com/163-les-chapelles-du-cap-sizun-suite.html"
+      }
+    },
+    {
+      "kind": "Croyance",
+      "title": "Le Bouquet de Jean le Vieux",
+      "paragraphs": [
+        "Au lever du soleil, depuis la colline du Roujou, sur l'île de Sein, on voit parfois une fumée blanchâtre monter du fond de la vallée, au-dessus de l'étang de Laoual. Elle s'élève toute droite, puis s'épanouit très haut en formes « les plus féeriques » et reste immobile.",
+        "Les Îliens appellent ce nuage le Bouquet de Jean le Vieux, Boked Yann Gozh. Il les réjouit, car il leur annonce souvent un vent favorable pour la pêche."
+      ],
+      "truth": "Le Carguet remarque que le cartulaire de Landévennec décrit déjà une vallée d'où monte chaque matin au soleil levant « comme une fumée de brouillard ». Il y voit le paysage que contemplaient saint Guénolé et ses onze compagnons : c'est un rapprochement de l'auteur.",
+      "teller": "Tradition de l'île de Sein, rapportée par Hyacinthe Le Carguet (1891 et 1899)",
+      "source": {
+        "label": "Bulletin de la Société archéologique du Finistère, 1899, p. 417-439",
+        "url": "https://documents.cap-sizun.com/163-les-chapelles-du-cap-sizun-suite.html"
+      }
+    },
+    {
+      "kind": "Croyance",
+      "title": "Les mouches démons du Trez",
+      "paragraphs": [
+        "L'année qui suivit la peste de Lescoff, « à l'époque où l'on sarclait les panais », des nuées de mouches sortirent du Trez, les sables de la baie des Trépassés. Elles s'abattaient sur les travailleurs et leurs piqûres donnaient des maux semblables à ceux de la peste. Personne ne pouvait plus rester aux champs, et la récolte approchait.",
+        "Pour les gens de la pointe, c'était clair : la colère de Dieu n'était pas apaisée, et ces essaims étaient des légions de démons envoyés pour achever sa vengeance. On fit des prières et des processions pour conjurer les mouches. Aussitôt, dit la tradition, le fléau disparut."
+      ],
+      "truth": "Le Carguet rapporte la tradition sans l'expliquer. Elle date de la fin du XVIe siècle, après une épidémie que les registres de Plogoff ne mentionnent pas (ils commencent en 1600).",
+      "teller": "Tradition de la pointe du Raz, recueillie par Hyacinthe Le Carguet (1900)",
+      "source": {
+        "label": "Bulletin de la Société archéologique du Finistère, 1900, p. 210-214",
+        "url": "https://documents.cap-sizun.com/134-les-epidemies-du-cap-sizun-le-repeuplement-de-la-pointe-du-raz-apres-la-peste-de-lescoff.html"
+      }
+    },
+  ],
   sources: [
+    { label: "H. Le Carguet : La morue du raz de Fontenay, Bulletin de la Société archéologique du Finistère (1910)", url: 'https://documents.cap-sizun.com/153-le-cap-sizun-suite-la-morue-du-raz-de-fontenay.html' },
+    { label: "J.-M. Pilven : Le port d'Audierne, la défense des côtes, la pêche à la sardine, Bulletin de la Société archéologique du Finistère (1907)", url: 'https://documents.cap-sizun.com/145-le-port-d-audierne-la-defense-des-cotes-la-peche-a-la-sardine.html' },
     { label: "Audierne Info, Paul Cornec : Les pilleurs d'épave du Cap-Sizun, mythe ou réalité ?", url: "https://audierne.info/les-pilleurs-depave-du-cap-sizun-mythe-ou-realite/" },
     { label: 'Communauté de communes Cap Sizun-Pointe du Raz : histoire du label Grand Site', url: 'https://www.cap-sizun.bzh/grand-site-de-france/' },
     { label: 'Wikipédia : Baie des Trépassés', url: 'https://fr.wikipedia.org/wiki/Baie_des_Tr%C3%A9pass%C3%A9s' },

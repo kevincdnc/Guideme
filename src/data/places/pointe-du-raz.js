@@ -103,6 +103,9 @@ export default {
         { title: "Une statue promise à un autre port", text: "Notre-Dame des Naufragés devait d'abord honorer les sauveteurs de Plounéour-Trez, dans les Côtes-d'Armor. Elle est finalement dressée à la pointe, à un endroit qui ne gêne pas la vue des guetteurs du sémaphore, et inaugurée le 3 juillet 1904 en remerciement des secours apportés pendant la crise de la sardine de 1903. Le groupe en marbre de Carrare, une Vierge à l'Enfant secourant un marin, mesure environ six mètres sur un socle de 4,50 mètres." },
         { title: "Le sémaphore était un phare", text: "Le sémaphore occupe l'ancien phare du Bec du Raz, allumé en 1839, dont le feu brillait à 80 mètres au-dessus de la mer. Éteint le 15 septembre 1887, quand la Vieille prend le relais, il est remis à la Marine en 1892 : son ancien sémaphore, bâti en 1861 plus à l'est, avait la vue bouchée par les rochers sur 16 degrés." },
         { title: "Une veille jour et nuit", text: "En 2023, le sémaphore reçoit une nouvelle chambre de veille aux larges baies vitrées. Avec Saint-Mathieu et Penmarc'h, il fait partie des 36 sémaphores français de première catégorie, qui surveillent en permanence, à vue et à la radio, la chaussée de Sein et les baies de Douarnenez et d'Audierne." },
+        { title: "Des canots suspendus aux falaises", text: "Chaque hiver, faute d'abri, les petits canots du Cap, les « coquets », étaient hissés à bout de bras le long des falaises et suspendus dans les rochers de la pointe, à soixante ou quatre-vingts pieds au-dessus de la mer. L'usage a duré jusqu'en 1884-1888, quand on a installé des treuils." },
+        { title: "Le raz de Fontenoy", text: "Sur les anciennes cartes marines, le raz de Sein s'appelait le raz de Fontenoy. Au début du XVIIe siècle, le petit port de Feunteun-od, sur la face sud de la pointe, était le centre d'une pêcherie de merlus séchés, revendus par Audierne jusqu'à Bordeaux et en Espagne. On trouvait encore, en 1910, des pierres à aiguiser sur l'emplacement des maisons de la falaise." },
+        { title: "Danser pour la gloire de Dieu", text: "Au XVIIe siècle, les missionnaires Michel Le Nobletz et Julien Maunoir durent combattre un vieil usage de la pointe : danser dans la chapelle de Lescoff. Les chansons qu'on y chantait, comme celle de Jeannette Le Nortman, servaient de mémoire au village." },
       ],
     },
   ],
@@ -263,7 +266,79 @@ export default {
       text: "Restez sur les sentiers balisés : la lande est en cours de restauration. Ne descendez jamais vers le Trou de l'Enfer.",
     },
   ],
+  // Légendes & contes : récits transmis, à part des faits historiques (sources anciennes citées)
+  legends: [
+    {
+      "kind": "Chanson",
+      "title": "Jeannette, enlevée sur la pointe",
+      "paragraphs": [
+        "Autrefois, la pointe du Raz était couverte de milliers de moutons nains à la toison fauve, gardés par les jeunes filles de Lescoff. Quand un navire passait au ras des falaises, les bergères agitaient leur quenouille et lui chantaient en riant : « Petit navire, petit navire ! J'irai matelot à ton bord… Matelot ne serai pas, mais capitaine, je le veux bien ! »",
+        "Un jour, l'appel fut entendu. Jeannette Le Nortman, « la plus belle fille de Plogoff », gardait les moutons sur l'Étrave du Raz avec sa compagne Marie Bourdon quand des hommes vêtus de rouge et de noir, l'épée au côté, débarquèrent à Bestrée. Jeannette s'enfuit par le Vieux Carn et la crête des Fossés, mais la courroie de sa galoche cassa. « Si j'avais pu atteindre la Mare aux blaireaux, jamais païen ne m'eût prise. »",
+        "En pleine mer, le capitaine lui offrit une bague d'argent et promit de l'épouser en Hollande. Elle répondit : « Mieux vaudrait, pour moi, aller à la mort, qu'avec toi, païen, dans ton pays. » La chanson la montre pourtant, plus tard, dansant sur le pavé de la Hollande, couverte d'or. Revenue un jour à Lescoff avec son mari, elle supplia sa mère de la suivre. Celle-ci refusa : « Je veux ma tombe au cimetière de Plogoff. »",
+        "Aux veillées, on ajoutait ce que la chanson ne dit pas : Marie Bourdon n'échappa aux ravisseurs que parce qu'elle était tombée en courant, son aiguille à tricoter plantée dans la joue. La vue du sang la fit s'évanouir, et on l'abandonna."
+      ],
+      "quote": {
+        "text": "Batimantik ! Batimantik, deud en od !",
+        "lang": "br",
+        "translation": "« Petit navire ! Petit navire, aborde ici ! », l’appel des bergères de Lescoff."
+      },
+      "truth": "L'héroïne a bien existé : Le Carguet a retrouvé dans les registres de Plogoff le baptême de « Janna », fille de Pierre Ormant, le 27 avril 1609, et la naissance de Marie Bourdon, le 27 juin 1606. Il pense que les ravisseurs étaient des marins protestants du temps des guerres de religion, d'où le mot « païen » de la chanson. C'est une hypothèse.",
+      "teller": "Chanson à danser recueillie par Hyacinthe Le Carguet auprès de Lissen Jadé, 9 ans, à Kériolet en Cléden (1885), et de Marie-Josèphe Pansel à Lescoff (1889)",
+      "source": {
+        "label": "Bulletin de la Société archéologique du Finistère, 1907, p. 324-339",
+        "url": "https://documents.cap-sizun.com/146-enlevement-d-une-jeune-fille-a-la-pointe-du-raz-par-les-hollandais-au-commencement-du-xviie-siecle.html"
+      }
+    },
+    {
+      "kind": "Légende",
+      "title": "Pourquoi le Trou de l'Enfer porte ce nom",
+      "paragraphs": [
+        "Selon une légende de l'île de Sein, un jeune seigneur riche et beau, M. de Kerglaz, s'éprit d'une jeune Îlienne et la demanda en mariage. Elle alla consulter François Le Sù, un sage de l'île, qui l'avertit : née parmi les pêcheurs, elle devait épouser l'un d'eux, sinon une malédiction la suivrait partout. Elle passa outre.",
+        "Après les fiançailles, le couple débarqua à la pointe et partit à cheval de Lescoff vers le château. Là-bas, la famille du seigneur se moqua de la fiancée, de son costume et de sa langue, et il dut la ramener.",
+        "À Lescoff, personne ne voulut leur faire repasser le raz : le vent soufflait de l'ouest, les éclairs déchiraient le ciel. « C'est la colère de Dieu qui se montre, leur disait-on, car il ne veut pas d'unions mal assorties. » Par dépit, le seigneur prit la mer seul avec elle, en jurant. Une lame poussa la barque vers la pointe, un tourbillon l'entraîna dans une faille des rochers, et on ne les revit jamais. Seules quelques planches revinrent, longtemps après, sur l'île. Depuis, cette faille s'appelle le Trou de l'Enfer."
+      ],
+      "teller": "Contée par M. Guilcher, maire de l'île de Sein, à Hyacinthe Le Carguet, 1888",
+      "source": {
+        "label": "Bulletin de la Société archéologique du Finistère, 1888, p. 192-194",
+        "url": "https://documents.cap-sizun.com/122-l-enfer-de-plogoff-legende-de-l-ile-de-sein.html"
+      }
+    },
+    {
+      "kind": "Tradition",
+      "title": "La peste de Lescoff",
+      "paragraphs": [
+        "Selon la tradition, un navire sans équipage dériva un jour dans le raz, venant du nord. Une fumée blanche sortait de son pont. Le vent du sud la rabattit sur la côte, dans le vallon de Bestrée, et elle s'étendit sur Lescoff. Le mal était arrivé : on l'appelle encore Klenved Lescon, « la maladie de Lescoff ».",
+        "Des gardes coupèrent la pointe du reste du pays. Dans les maisons, tant qu'il restait un vivant, la fumée montait de la cheminée ; quand elle cessait, on accourait murer portes et fenêtres. À Kervaroc, un petit enfant, seul survivant de sa famille, partit en roulant un petit gâteau devant lui et en chantant qu'il cherchait ses neuf frères. Il mourut avant d'atteindre le bourg.",
+        "Enfin, une voix venue du ciel révéla le remède : le plantain des chemins. Le mal cessa. Mais sept villages avaient disparu, et Lescoff avait perdu plus des trois quarts de ses habitants."
+      ],
+      "quote": {
+        "text": "Ruill, ruill, ma goastellic, ken a mo kaved ma nao brearic !",
+        "lang": "br",
+        "translation": "« Roule, roule, mon petit gâteau, jusqu’à ce que j’aie retrouvé mes neuf petits frères ! »"
+      },
+      "truth": "Le Carguet y voit une vraie épidémie de peste, apportée par un navire contaminé à la dérive. Les registres de Plogoff, qui commencent en 1600, n'en parlent pas : il la situe donc à la fin du XVIe siècle. On trouvait encore de son temps, à l'emplacement des villages disparus, des pans de murs et des poteries du Moyen Âge.",
+      "teller": "Tradition et chant (gwerz) recueillis à Lescoff par Hyacinthe Le Carguet, publiés en 1899",
+      "source": {
+        "label": "Bulletin de la Société archéologique du Finistère, 1899, p. 15-25",
+        "url": "https://documents.cap-sizun.com/132-les-epidemies-du-cap-sizun-suite.html"
+      }
+    },
+    {
+      "kind": "Croyance",
+      "title": "Les Îliens, seigneurs de la pointe ?",
+      "paragraphs": [
+        "On a longtemps cru, dans le Cap, que les habitants de l'île de Sein avaient un droit de suzeraineté sur la pointe du Raz. On les voyait en effet traverser le raz une fois l'an pour couper des mottes sur ses landes, comme s'ils en étaient les maîtres."
+      ],
+      "truth": "Après la peste, la pointe dépeuplée s'est repeuplée grâce à des mariages avec des Îliens : entre 1602 et 1616, les registres de Plogoff comptent 24 unions entre hommes de la pointe et Îliennes. Les Îliens héritèrent ainsi de terres qu'ils laissaient en friche, ne venant qu'y couper des mottes. En 1900, quelques parcelles de l'extrême pointe, Ar Staon, « l'étrave de la terre », appartenaient encore en indivision à des familles de Sein.",
+      "teller": "Hyacinthe Le Carguet, d'après les registres paroissiaux de Plogoff, 1900",
+      "source": {
+        "label": "Bulletin de la Société archéologique du Finistère, 1900, p. 210-214",
+        "url": "https://documents.cap-sizun.com/134-les-epidemies-du-cap-sizun-le-repeuplement-de-la-pointe-du-raz-apres-la-peste-de-lescoff.html"
+      }
+    },
+  ],
   sources: [
+    { label: "H. Le Carguet : La morue du raz de Fontenay, Bulletin de la Société archéologique du Finistère (1910)", url: 'https://documents.cap-sizun.com/153-le-cap-sizun-suite-la-morue-du-raz-de-fontenay.html' },
     { label: "Département du Finistère : Balades adaptées en Finistère, le sentier de la Pointe du Raz (2026)", url: "https://www.toutcommenceenfinistere.com/wp-content/uploads/2026/02/20260120-TCF-BaladeAdaptee_PointeDuRaz.pdf" },
     { label: 'Wikipédia : Pointe du Raz', url: 'https://fr.wikipedia.org/wiki/Pointe_du_Raz' },
     { label: 'Wikipédia : Raz de Sein', url: 'https://fr.wikipedia.org/wiki/Raz_de_Sein' },
