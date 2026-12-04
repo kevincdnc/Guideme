@@ -5391,3 +5391,22 @@ details.sources[open] > summary { margin-bottom: 8px; }
 }
 .map .gm-marker.is-available.is-pop .gm-marker-label .gm-pop-img { border-radius: 6px !important; }
 @media (max-width: 899px) { .pm-hero .pm-ring-in b { font-size: 16px !important; } .pm-hero .pm-ring-in small { font-size: 10px !important; } }
+/* ---------- Légendes & contes : récits transmis, ton « conte » (papier ancien, typo à empattements) ---------- */
+.legends { --lg-paper: #f7f1e4; --lg-ink: #3b2f22; --lg-line: #e6dcc6; --lg-accent: #9a6b2f; }
+.legends .lg-intro { margin: -4px 0 16px; font-size: 14.5px; line-height: 1.5; color: var(--ink-3, #6b6b6b); }
+.lg-list { display: flex; flex-direction: column; gap: 14px; }
+.lg-card { position: relative; padding: 20px 20px 14px; border-radius: 12px; background: var(--lg-paper); border: 1px solid var(--lg-line); color: var(--lg-ink); }
+.lg-kind { display: inline-flex; align-items: center; gap: 6px; font: 700 11px/1 var(--font); letter-spacing: .12em; text-transform: uppercase; color: var(--lg-accent); }
+.lg-title { margin: 8px 0 10px; font: 600 21px/1.22 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif; color: var(--lg-ink); letter-spacing: -.005em; }
+.lg-para { margin: 0 0 10px; font: 400 16px/1.62 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif; color: var(--lg-ink); }
+.lg-para--first::first-letter { float: left; font-size: 3.1em; line-height: .86; margin: 4px 8px 0 0; color: var(--lg-accent); font-weight: 600; }
+.lg-quote { margin: 12px 0; padding: 4px 0 4px 14px; border-left: 3px solid var(--lg-accent); }
+.lg-quote p { margin: 0; font: italic 500 16px/1.5 'Iowan Old Style', Palatino, Georgia, serif; }
+.lg-quote footer { margin-top: 4px; font-size: 13.5px; color: #7a6a55; }
+.lg-truth { display: flex; gap: 10px; margin: 14px 0 10px; padding: 12px 14px; border-radius: 6px; background: #fff; border: 1px solid var(--lg-line); }
+.lg-truth-ico { flex: none; width: 28px; height: 28px; border-radius: 6px; display: grid; place-items: center; background: #fdf3dc; color: var(--lg-accent); }
+.lg-truth strong { display: block; font: 700 13px var(--font); color: #111; margin-bottom: 2px; }
+.lg-truth p { margin: 0; font-size: 14.5px; line-height: 1.5; color: #444; }
+.lg-teller { margin: 6px 0 4px; font-size: 12.5px; line-height: 1.45; color: #7a6a55; }
+.lg-teller a { color: inherit; text-decoration: underline; text-underline-offset: 2px; display: inline-flex; align-items: center; gap: 3px; }
+.lg-more { display: inline-flex; align-items: center; gap: 6px; margin-top: 2px; padding: 8px 0; border: 0; background: none; font: 700 14px var(--font); color: var(--lg-accent); cursor: pointer; }

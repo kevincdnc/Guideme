@@ -138,7 +138,24 @@ export default {
     { icon: 'users', title: 'Visite guidée', text: 'Balade nature de 3 h (5 km) au départ du parking de la pointe, d\'avril à octobre le mardi à 9 h, avec la Maison de site de la pointe du Raz ; réservation sur place ou à l\'office de tourisme.' },
     { icon: 'warn', title: 'Sécurité', text: 'Falaises friables : restez sur les sentiers et à distance du bord.' },
   ],
+  // Légendes & contes : récits transmis, à part des faits historiques (sources anciennes citées)
+  legends: [
+    {
+      kind: 'Légende',
+      title: 'La sirène de Mary-Morgant',
+      paragraphs: [
+        "Sous la chapelle Saint-They, à l'extrême pointe du Van, un rocher noirâtre de trente mètres porte un nom de fée : Mary-Morgant. Couronné d'armérias séchées, ceinturé d'algues et d'anatifes, il passe pour la demeure des sirènes du Cap Sizun.",
+        "On raconte qu'une sirène est venue s'ébattre plusieurs jours dans la baie des Trépassés. Du haut des falaises de Kerbuskulien, on la voyait paraître, disparaître, s'approcher des rochers sans jamais quitter la mer. Elle avait le visage d'une belle jeune fille et une longue chevelure blonde qui la gênait pour nager : alors elle sortait de l'eau ses bras terminés par des nageoires pour la remettre en ordre.",
+        "De temps en temps, elle poussait un sifflement plutôt qu'un chant, d'une voix douce. Au bout de deux jours, elle s'en alla vers la Basse-Jaune, en longeant les rochers de la pointe de Brézellec jusqu'à celle du Van.",
+      ],
+      quote: { text: 'Eur pennad bras bleo melen', lang: 'br', translation: 'Sa longue chevelure blonde, selon le pêcheur qui l’a vue.' },
+      truth: "Pour Le Carguet, la « sirène » était une bouée à signal de brume qui avait rompu sa chaîne deux ans plus tôt et dérivait dans le raz de Sein. La conque du signal, qui sonnait par intervalles, faisait sa voix ; les algues accrochées à l'épave, sa chevelure. Son interlocuteur ne fut pas convaincu : « Lui et beaucoup d'autres croiront encore longtemps, dans le Cap, à l'apparition de la Sirène. »",
+      teller: "Recueillie par Hyacinthe Le Carguet auprès d'un habitant de Cléden-Cap-Sizun, 1888",
+      source: { label: 'Bulletin de la Société archéologique du Finistère, 1888, p. 81-82', url: 'https://documents.cap-sizun.com/121-la-legende-de-la-sirene-du-cap-sizun.html' },
+    },
+  ],
   sources: [
+    { label: "H. Le Carguet : La légende de la sirène du Cap-Sizun, Bulletin de la Société archéologique du Finistère (1888)", url: 'https://documents.cap-sizun.com/121-la-legende-de-la-sirene-du-cap-sizun.html' },
     { label: 'Département du Finistère : dépliant Pointe du Raz 2026 (visites guidées)', url: 'https://www.toutcommenceenfinistere.com/wp-content/uploads/2026/03/2026-05-21-TCF_FlyerPointeDuRaz-pour-web_FRGB.pdf' },
     { label: 'Wikipédia : Pointe du Van', url: 'https://fr.wikipedia.org/wiki/Pointe_du_Van' },
     { label: 'Wikipédia : Chapelle Saint-They', url: 'https://fr.wikipedia.org/wiki/Chapelle_Saint-They' },

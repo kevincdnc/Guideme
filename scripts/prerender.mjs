@@ -143,6 +143,7 @@ export default function prerender({ base, site }) {
     ${story.map((s, i) => `<section><h2>${esc(i === 0 ? 'Le récit' : s.title)}</h2>${s.paragraphs.map((t) => `<p>${T(t)}</p>`).join('')}</section>`).join('\n    ')}
     ${p.timeline?.length ? `<section><h2>Dates clés</h2><ul>${p.timeline.map((t) => `<li><strong>${esc(t.year)}</strong> ${T(t.text)}</li>`).join('')}</ul></section>` : ''}
     ${anec.map((s) => `<section><h2>${esc(s.title)}</h2><ol>${s.anecdotes.map((x) => `<li><h3>${esc(x.title)}</h3><p>${T(x.text)}</p></li>`).join('')}</ol></section>`).join('')}
+    ${p.legends?.length ? `<section><h2>Légendes &amp; contes</h2>${p.legends.map((l) => `<article><h3>${esc(l.title)}</h3><p>${T(l.paragraphs[0])}</p></article>`).join('')}</section>` : ''}
     ${p.funFact ? `<aside><h2>Le savais-tu ?</h2><h3>${esc(p.funFact.title)}</h3><p>${T(p.funFact.text)}</p></aside>` : ''}
     ${p.film ? `<section><h2>Film d'archives : « ${esc(p.film.title)} » (${esc(p.film.year)})</h2><dl>${p.film.details.map((d) => `<dt>${esc(d.label)}</dt><dd>${esc(d.value)}</dd>`).join('')}</dl>${p.film.summary.map((t) => `<p>${esc(t)}</p>`).join('')}<p><a href="${esc(p.film.page)}">Voir le film</a></p></section>` : ''}
     ${imgs.length > 1 ? `<section><h2>En images</h2>${imgs.slice(1).map((m) => `<figure>${imgTag(m.src, m.caption)}<figcaption>${m.year ? `${esc(m.year)} · ` : ''}${esc(m.caption)} · ${esc(m.credit)}</figcaption></figure>`).join('')}</section>` : ''}

@@ -339,6 +339,53 @@ function Address({ place }) {
   );
 }
 
+// Légendes & contes : récits transmis (tradition orale, chansons, croyances), séparés des faits historiques.
+// Chaque récit : kind, title, paragraphs[], quote? { text, lang, translation }, teller, truth? (le fin mot), source { label, url }
+// premium: true = prévu pour une future offre payante (aucun verrou pour l'instant)
+function LegendCard({ legend, linkify }) {
+  const [open, setOpen] = useState(false);
+  const [first, ...rest] = legend.paragraphs;
+  return (
+    <article className={`lg-card ${open ? 'is-open' : ''}`} data-premium={legend.premium ? '1' : undefined}>
+      <span className="lg-kind"><Icon name="tLegende" size={13} />{legend.kind || 'Légende'}</span>
+      <h3 className="lg-title">{legend.title}</h3>
+      <p className="lg-para lg-para--first">{linkify(first)}</p>
+      {open && rest.map((p, i) => <p key={i} className="lg-para">{linkify(p)}</p>)}
+      {open && legend.quote && (
+        <blockquote className="lg-quote">
+          <p lang={legend.quote.lang || undefined}>« {legend.quote.text} »</p>
+          {legend.quote.translation && <footer>{legend.quote.translation}</footer>}
+        </blockquote>
+      )}
+      {open && legend.truth && (
+        <aside className="lg-truth"><span className="lg-truth-ico"><Icon name="bulb" size={16} /></span><div><strong>Le fin mot</strong><p>{linkify(legend.truth)}</p></div></aside>
+      )}
+      {open && (
+        <p className="lg-teller">
+          {legend.teller}
+          {legend.source && <>{legend.teller ? ' · ' : ''}<a href={legend.source.url} target="_blank" rel="noopener noreferrer">{legend.source.label}<Icon name="external" size={12} /></a></>}
+        </p>
+      )}
+      {(rest.length > 0 || legend.quote || legend.truth || legend.teller) && (
+        <button className="lg-more" onClick={() => setOpen((v) => !v)} aria-expanded={open}>
+          {open ? 'Refermer le récit' : 'Lire la légende'}
+          <Icon name="chevron" size={14} style={{ transform: open ? 'rotate(-90deg)' : 'rotate(90deg)' }} />
+        </button>
+      )}
+    </article>
+  );
+}
+function Legends({ items, linkify }) {
+  if (!items?.length) return null;
+  return (
+    <section id="sec-legendes" data-nav="legendes" className="section legends" data-chap="Légendes & contes">
+      <div className="section-head"><h2>Légendes & contes</h2></div>
+      <p className="lg-intro">Ce que l'on raconte ici depuis des générations : des récits transmis de bouche à oreille, recueillis par les érudits du Cap Sizun. Pas de l'histoire prouvée, mais l'âme du lieu.</p>
+      <div className="lg-list">{items.map((l) => <LegendCard key={l.title} legend={l} linkify={linkify} />)}</div>
+    </section>
+  );
+}
+
 function FunFact({ fact, className = '', linkify = (t) => t }) {
   if (!fact) return null;
   return (
@@ -1013,6 +1060,7 @@ export default function Guide({ place: lite, onClose, variant = 'panel' }) {
     ...(essentiel ? [{ id: essentiel.id, label: 'Le récit' }] : []),
     ...(place.timeline?.length ? [{ id: 'reperes', label: 'Dates clés' }] : []),
     ...anecdoteSections.map((x) => ({ id: x.id, label: 'Le savais-tu ?' })),
+    ...(place.legends?.length ? [{ id: 'legendes', label: 'Légendes' }] : []),
     ...(hasMedia ? [{ id: 'images', label: 'En images' }] : []),
     { id: 'pratique', label: 'Y aller' },
     ...(place.lighthouse ? [{ id: 'identite', label: "Carte d'identité" }] : []),
@@ -1299,6 +1347,9 @@ export default function Guide({ place: lite, onClose, variant = 'panel' }) {
         {anecdoteSections.map((s) => (
           <AnecdoteSlider key={s.id} section={s} place={place} currentId={currentId} linkify={linkify} onListen={speech.supported ? () => readFrom(`${s.id}-0`) : null} />
         ))}
+
+        {/* 6 bis. Légendes & contes (récits transmis, à part des faits) */}
+        <Legends items={place.legends} linkify={linkify} />
 
         {/* 7. Le saviez-vous ? */}
         <FunFact fact={place.funFact} className="funfact--flow" linkify={linkify} />
