@@ -20,8 +20,8 @@
   "total": 176
  },
  "audierne": {
-  "part": 52,
-  "nouveaux": 96,
+  "part": 48,
+  "nouveaux": 87,
   "total": 183
  },
  "menez-dregan": {
@@ -228,5 +228,50 @@
   "part": 53,
   "nouveaux": 76,
   "total": 144
+ },
+ "quimper": {
+  "part": 46,
+  "nouveaux": 69,
+  "total": 150
+ },
+ "cathedrale-quimper": {
+  "part": 62,
+  "nouveaux": 74,
+  "total": 120
+ },
+ "locmaria-quimper": {
+  "part": 55,
+  "nouveaux": 83,
+  "total": 150
+ },
+ "menez-hom": {
+  "part": 33,
+  "nouveaux": 50,
+  "total": 151
+ },
+ "sainte-anne-la-palud": {
+  "part": 45,
+  "nouveaux": 78,
+  "total": 173
+ },
+ "gorges-du-stangala": {
+  "part": 59,
+  "nouveaux": 48,
+  "total": 82
+ },
+ "vire-court": {
+  "part": 43,
+  "nouveaux": 34,
+  "total": 80
+ },
+ "kerdevot": {
+  "part": 61,
+  "nouveaux": 81,
+  "total": 133
+ },
+ "quilinen": {
+  "part": 53,
+  "nouveaux": 46,
+  "total": 87
  }
 }

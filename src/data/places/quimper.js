@@ -1,0 +1,266 @@
+// Fiche : Quimper, capitale de la Cornouaille
+// Sources lues le 5 décembre 2026 : office de tourisme de Quimper Cornouaille (pages Ville d'art et d'histoire,
+// pays glazik et ville maritime, petit plan 2026, circuit « Histoires et légendes » de Lionel Jacq, dossier de
+// presse 2025, programme des visites de l'été 2026), notices Mérimée (remparts PA00090337, ancien évêché
+// PA00090331), Ina « L'Ouest en mémoire » (1950, 1998), Infobretagne (histoire de la ville, fortifications, et
+// étude de J. Trévédy sur les noms des rues), et Wikipédia (Quimper, Festival de Cornouaille) comme base de départ.
+import { C } from './media.js';
+
+export default {
+  id: 'quimper',
+  available: true,
+  icon: 'pin',
+  tags: ['histoire'],
+  title: 'Quimper, capitale de la Cornouaille',
+  shortTitle: 'Quimper',
+  commune: 'Quimper · Glazik',
+  coords: [-4.1035, 47.9953],
+  category: "Ville d'art et d'histoire",
+  labels: ["Ville d'art et d'histoire", 'Ville fleurie'],
+  protections: [{ type: 'mh-classe', detail: 'remparts, 1909' }],
+  teaser:
+    "Ici, le Steir se jette dans l'Odet : en breton, Kemper veut dire « confluent ». Maisons à pans de bois de la rue Kéréon, remparts du Moyen Âge et, chaque été, les sonneurs du Festival de Cornouaille. Laisse la voiture et suis les ruelles.",
+  hero: {
+    src: `${C}/thumb/3/3a/0_Rue_K%C3%A9r%C3%A9on_et_cath%C3%A9drale_St-Corentin_%C3%A0_Quimper_1.JPG/1280px-0_Rue_K%C3%A9r%C3%A9on_et_cath%C3%A9drale_St-Corentin_%C3%A0_Quimper_1.JPG`,
+    alt: 'La rue Kéréon et ses maisons à pans de bois, avec au fond les flèches de la cathédrale',
+    credit: 'Jean-Pol Grandmont, CC BY 4.0, Wikimedia Commons',
+  },
+  facts: [
+    { value: 'Kemper', label: '« confluent » en breton : le nom de la ville', short: 'le nom' },
+    { value: '1923', label: 'première Fête des Reines, ancêtre du Festival de Cornouaille', short: 'le festival' },
+    { value: '40 %', label: 'des remparts du Moyen Âge encore debout', short: 'les remparts' },
+  ],
+  funFact: {
+    title: 'Une seule série de numéros',
+    text: "Quand Quimper numérote ses maisons, en 1766, elle le fait d'une seule traite, de rue en rue, sans pairs ni impairs. Au XIXe siècle, l'historien Trévédy lisait encore le n° 559 inscrit sur un linteau de la rue du Quai.",
+  },
+  sections: [
+    {
+      id: 'essentiel',
+      nav: "L'essentiel",
+      title: "L'essentiel",
+      paragraphs: [
+        "Préfecture du Finistère et capitale historique de la Cornouaille, Quimper s'est bâtie là où le Steir et le Frout rejoignent l'Odet, le fleuve côtier qui se jette dans la mer entre Bénodet et Sainte-Marine. Son nom breton, Kemper, veut dire « confluent ».",
+        "Le cœur ancien garde une belle concentration de maisons à pans de bois, rue Kéréon, place au Beurre ou place Terre-au-Duc, et près de 40 % de son enceinte médiévale. Ville d'art et d'histoire depuis 1989, Quimper est aussi régulièrement primée pour ses passerelles et ses jardins fleuris.",
+        "Depuis 1923, sous des noms successifs, le Festival de Cornouaille fait défiler les cercles et les bagadoù dans ses rues. Deux lieux ont leur propre fiche : la cathédrale Saint-Corentin, au centre, et le quartier de Locmaria, berceau gallo-romain de la ville et quartier des faïenciers.",
+      ],
+    },
+    {
+      id: 'confluent',
+      nav: 'Deux villes',
+      title: "Kemper, deux villes au confluent",
+      paragraphs: [
+        "Selon la légende, le roi Gradlon donna à l'ermite Corentin son château du confluent pour en faire le siège du premier évêché. Le quartier de la cathédrale s'appelait jadis la Tour du Châtel, et le ruisseau du Frout portait aussi le nom de Frout-Questell, « le ruisseau du château ». La ville s'est longtemps appelée Quimper-Corentin, abrégé en Quimpertin.",
+        "Au Moyen Âge, il y a deux villes. D'un côté du Steir, la ville close appartient à l'évêque. De l'autre côté du pont, la Terre-au-Duc est un faubourg sous l'autorité du duc de Bretagne. Entre 1263 et 1275, la ville épiscopale s'entoure d'une muraille de dix tours et six portes, complétée à la fin du XVe siècle. Il en reste des pans le long de l'Odet, rue des Douves, place de la Tourbie, et sur le Steir, qui servait de douve naturelle sous la garde d'une échauguette.",
+        "Ces murs n'ont pas empêché les malheurs. Parce que l'évêque avait pris le parti de Jean de Montfort, Charles de Blois met la ville à sac en 1344 ; la peste suit en 1349. Pendant les guerres de la Ligue, le maréchal d'Aumont, au service d'Henri IV, assiège Quimper le 9 octobre 1594 et obtient sa reddition deux jours plus tard.",
+      ],
+    },
+    {
+      id: 'rues',
+      nav: 'Les vieilles rues',
+      title: 'Pans de bois et noms bretons',
+      paragraphs: [
+        "La plupart des rues de Quimper ont d'abord porté des noms bretons, que les actes du Moyen Âge traduisent en latin. La rue Kéréon, aujourd'hui la grande rue commerçante, est la rue des cordonniers : les notaires écrivaient via Sutorum. La place Mez-Gloaguen est le champ d'un certain Gloaguen, Campus Gloaguen en latin, et non pas le lieu « au-dessus du cloaque », comme l'ont prétendu des esprits moqueurs.",
+        "La rue Toul-al-Laër, elle, s'appelait d'abord Toul-an-Lazr, « le trou du cuir », à cause des tanneries voisines. L'historien Trévédy proteste contre ceux qui la traduisent par « le trou du voleur ». Les métiers ont quitté ces rues depuis longtemps : en 1750, plus un seul cordonnier ne tient boutique rue Kéréon.",
+        "La place au Beurre s'est d'abord appelée place aux Ruches, puis place au Beurre-de-Pot : on y vendait le beurre d'hiver, très salé pour qu'il se conserve. Autour, les maisons à pans de bois côtoient deux maisons de chanoines en granit du XVIe siècle. Non loin, les halles occupent depuis 1847 l'emplacement du couvent des Cordeliers ; le bâtiment actuel date de 1979.",
+      ],
+    },
+    {
+      id: 'festival',
+      nav: 'Le festival',
+      title: 'Du concours des Reines au Festival de Cornouaille',
+      paragraphs: [
+        "En 1923, Louis Le Bourhis crée à Quimper une fête où l'on élit chaque année une reine de Cornouaille. Après la guerre, la première fête, en 1947, ne dure que quatre heures. En 1948, François Bégot, Pierre-Jakez Hélias et Joseph Halléguen relancent les « Grandes Fêtes de Cornouaille » : 10 000 personnes se pressent au théâtre de verdure pour applaudir quelque 200 participants.",
+        "La fête s'étend bientôt sur une semaine, s'appuie sur les cercles celtiques et invite les autres pays celtes. En juillet 1950, les actualités filmées montrent les délégations d'Irlande, d'Écosse, du pays de Galles, de l'île de Man et de Cornouaille britannique défilant à l'ombre de la cathédrale. En 1981, les fêtes deviennent le Festival de Cornouaille.",
+        "La reine, elle, a survécu : interrompue en 1938, l'élection reprend en 1948 malgré l'opposition du clergé, qui y voyait un concours de beauté. Aujourd'hui, le festival a lieu chaque année en juillet, entre concerts, festoù-noz, concours de sonneurs et grand défilé en costumes.",
+      ],
+    },
+    {
+      id: 'artistes',
+      nav: 'Artistes et musées',
+      fold: true,
+      title: 'Poètes, musées et quartiers',
+      paragraphs: [
+        "Le poète Max Jacob est né rue Saint-François en 1876 et a grandi au 8 rue du Parc, au bord de l'Odet, où ses parents tenaient un atelier de tailleur. Ami de Picasso, il a souvent raillé et toujours aimé sa ville natale. Arrêté pendant la guerre, il meurt au camp de Drancy. L'ancien théâtre de la ville, construit au début du XXe siècle et inscrit monument historique en 1997, porte aujourd'hui son nom.",
+        "Le musée départemental breton occupe l'ancien palais des évêques, dont la tour de Rohan est classée depuis 1921. Le musée des Beaux-Arts possède une salle consacrée à Max Jacob et à ses amis. Sur les quais, la maison Ty Kodak, dessinée dans les années 1930 par l'architecte Olier Mordrel, est classée monument historique depuis 2006.",
+        "La ville s'est agrandie le 1er janvier 1960 en absorbant trois communes voisines : Kerfeunteun, Ergué-Armel et Penhars. Au sud, le chemin de halage part du quartier du Cap-Horn et longe l'Odet sur deux kilomètres, face au domaine de Lanniron.",
+      ],
+    },
+    {
+      id: 'insolite',
+      nav: 'Insolite',
+      title: 'Anecdotes insolites',
+      anecdotes: [
+        { title: 'Montagne-sur-Odet', text: "Sous la Révolution, Quimper-Corentin devient Quimper-sur-Odet, un nom bizarre puisqu'il signifie « confluent sur l'Odet ». Le Comité de surveillance va plus loin et rebaptise la ville Montagne-sur-Odet ; mais, note Trévédy, la population ne s'est jamais associée à cette fantaisie." },
+        { title: 'Douze rues débaptisées', text: "Vers 1792, la place Saint-Corentin devient place de la République, la rue des Gentilshommes rue de l'Égalité, la place Terre-au-Duc place de la Nation et la rue Saint-François rue Voltaire. La rue du Salé, celle des charcutiers, devient rue Franklin, sans que personne ne sache pourquoi. Les anciens noms reviennent après 1815." },
+        { title: 'Vidocq en cornette', text: "Avant de devenir chef de la Sûreté, le bagnard Vidocq est enfermé à Quimper. Il se fait porter malade, obtient d'une religieuse de l'infirmerie un habit et une cornette, et s'évade déguisé en nonne. Il raconte dans ses mémoires qu'un paysan veuf lui offrit ensuite l'hospitalité, et même le lit de sa fille, et qu'il passa la nuit en prières." },
+        { title: 'Le nabab de la Terre-au-Duc', text: "Fils d'un maître maçon de la place Terre-au-Duc, René Madec s'embarque comme mousse à neuf ans, déserte aux Indes et devient en 1773 nabab au service du Grand Moghol. Revenu fortune faite, anobli par Louis XVI en 1779, il se fait bâtir un hôtel au bord du Steir et meurt en 1784 des suites d'une chute de cheval." },
+        { title: 'Des ambassadeurs de Siam', text: "En 1687, les ambassadeurs du roi de Siam, débarqués à Brest et en route pour Versailles, font étape dans une maison de la place Saint-Corentin. Ils ont laissé un récit savoureux de leur passage." },
+        { title: 'Procès célèbres', text: "Marion du Faouët, cheffe de bande que l'office de tourisme compare à un « Mandrin au féminin », est exécutée sur l'actuelle place Saint-Corentin en 1755. En 1924, le palais de justice, achevé en 1831, juge l'affaire Seznec." },
+        { title: 'La plus vieille maison du Finistère', text: "Selon l'office de tourisme, la rue Treuz, qui s'ouvre sur la rue des Boucheries, abrite la plus ancienne construction civile urbaine du Finistère, une maison du XVIe siècle." },
+        { title: 'Un bébé du Moyen Âge', text: "En 1998, les fouilles de la place Laënnec, au pied de la cathédrale, mettent au jour un cimetière médiéval. Dans un cercueil d'enfant de la fin du XIIIe siècle, l'argile très pure du sous-sol a conservé le corps d'un bébé de 18 mois, enveloppé dans un linceul de cuir, et jusqu'à son cerveau." },
+        { title: 'Le paradis du Frugy', text: "Max Jacob aimait la colline boisée qui domine la ville. Il écrit : « Paradis, Paradis, ce serait sous les arbres du mont Frugy »." },
+        { title: 'Kéréon, rue des cordonniers', text: "Kereon est le pluriel breton de kere, le cordonnier (traduit du breton par GuideMe)." },
+      ],
+    },
+  ],
+  timeline: [
+    { year: '1209', text: 'Guy de Thouars fonde un château à Quimper.' },
+    { year: '1263', text: 'Début de la muraille de la ville close, achevée en 1275.' },
+    { year: '1344', text: 'Charles de Blois met la ville à sac.' },
+    { year: '1594', text: "Le maréchal d'Aumont prend Quimper pour Henri IV, le 11 octobre." },
+    { year: '1766', text: 'Les maisons sont numérotées pour la première fois.' },
+    { year: '1847', text: "Ouverture des halles sur l'emplacement du couvent des Cordeliers." },
+    { year: '1923', text: 'Louis Le Bourhis crée la fête des Reines de Cornouaille.' },
+    { year: '1960', text: 'Kerfeunteun, Ergué-Armel et Penhars rejoignent Quimper.' },
+    { year: '1981', text: 'Les Fêtes de Cornouaille deviennent le Festival de Cornouaille.' },
+    { year: '1989', text: "Quimper reçoit le label Ville d'art et d'histoire." },
+  ],
+  archives: [
+    {
+      src: `${C}/thumb/2/23/035_Plan_de_Quimper_vers_1735_Christophe_Paul_de_Robien.jpg/1280px-035_Plan_de_Quimper_vers_1735_Christophe_Paul_de_Robien.jpg`,
+      year: 'v. 1735',
+      caption: "Plan de Quimper par Christophe-Paul de Robien : les remparts et le confluent du Steir et de l'Odet.",
+      credit: 'Photo Moreau.henri, CC BY-SA 4.0 (bibliothèque de Rennes)',
+      page: 'https://commons.wikimedia.org/wiki/File:035_Plan_de_Quimper_vers_1735_Christophe_Paul_de_Robien.jpg',
+    },
+    {
+      src: `${C}/d/d7/Quimper._La_Rue_Ker%C3%A9on_LOC_ppmsca.52506.jpg`,
+      year: 'fin XIXe s.',
+      caption: 'La rue Kéréon sur un photochrome de la collection de la bibliothèque du Congrès.',
+      credit: 'Auteur inconnu, domaine public (Library of Congress)',
+      page: 'https://commons.wikimedia.org/wiki/File:Quimper._La_Rue_Ker%C3%A9on_LOC_ppmsca.52506.jpg',
+    },
+    {
+      src: `${C}/thumb/8/82/3404._Quimper_-_Place_au_Beurre.jpg/1280px-3404._Quimper_-_Place_au_Beurre.jpg`,
+      year: 'déb. XXe s.',
+      caption: 'La place au Beurre sur une carte postale Villard (musée de Bretagne).',
+      credit: 'Éditions Villard, domaine public',
+      page: 'https://commons.wikimedia.org/wiki/File:3404._Quimper_-_Place_au_Beurre.jpg',
+    },
+    {
+      src: `${C}/thumb/2/29/Vieilles_maisons_sur_le_Steir_-_A20399.jpg/1280px-Vieilles_maisons_sur_le_Steir_-_A20399.jpg`,
+      year: '1920',
+      caption: "Vieilles maisons au bord du Steir, en autochrome, pour les Archives de la Planète d'Albert Kahn.",
+      credit: 'Georges Chevalier, musée Albert-Kahn, CC BY-SA 4.0',
+      page: 'https://commons.wikimedia.org/wiki/File:Vieilles_maisons_sur_le_Steir_-_A20399.jpg',
+    },
+    {
+      src: `${C}/thumb/a/ab/L%27Odet%2C_avec_au_fond_le_port_-_A20395.jpg/1280px-L%27Odet%2C_avec_au_fond_le_port_-_A20395.jpg`,
+      year: '1920',
+      caption: "L'Odet, avec au fond le port de Quimper.",
+      credit: 'Georges Chevalier, musée Albert-Kahn, CC BY-SA 4.0',
+      page: "https://commons.wikimedia.org/wiki/File:L'Odet,_avec_au_fond_le_port_-_A20395.jpg",
+    },
+  ],
+  photos: [
+    {
+      src: `${C}/thumb/c/c2/0_Place_au_Beurre_et_St-Corentin_%C3%A0_Quimper.JPG/1280px-0_Place_au_Beurre_et_St-Corentin_%C3%A0_Quimper.JPG`,
+      caption: 'La place au Beurre et les tours de la cathédrale.',
+      credit: 'Jean-Pol Grandmont, CC BY 4.0',
+      page: 'https://commons.wikimedia.org/wiki/File:0_Place_au_Beurre_et_St-Corentin_%C3%A0_Quimper.JPG',
+    },
+    {
+      src: `${C}/thumb/7/7b/Quimper_maisons_%C3%A0_encorbellement.jpg/1280px-Quimper_maisons_%C3%A0_encorbellement.jpg`,
+      caption: 'Maisons à encorbellement de la rue Kéréon.',
+      credit: 'François Malo-Renault, CC BY 4.0',
+      page: 'https://commons.wikimedia.org/wiki/File:Quimper_maisons_%C3%A0_encorbellement.jpg',
+    },
+    {
+      src: `${C}/thumb/2/25/Le_Ste%C3%AFr_au_centre_ville_de_Quimper_France.JPG/1280px-Le_Ste%C3%AFr_au_centre_ville_de_Quimper_France.JPG`,
+      caption: 'Le Steir et le pont Médard, en plein centre-ville.',
+      credit: 'Mouh2jijel, CC BY-SA 3.0',
+      page: 'https://commons.wikimedia.org/wiki/File:Le_Ste%C3%AFr_au_centre_ville_de_Quimper_France.JPG',
+    },
+    {
+      src: `${C}/thumb/3/31/Echauguette_de_quimper.JPG/1280px-Echauguette_de_quimper.JPG`,
+      caption: "L'échauguette qui surveillait le Steir, douve naturelle de la ville close.",
+      credit: 'Jfanch50, CC BY-SA 3.0',
+      page: 'https://commons.wikimedia.org/wiki/File:Echauguette_de_quimper.JPG',
+    },
+    {
+      src: `${C}/thumb/8/85/Mus%C3%A9e_d%C3%A9partemental_breton_Quimper.jpg/1280px-Mus%C3%A9e_d%C3%A9partemental_breton_Quimper.jpg`,
+      caption: "Le musée départemental breton, dans l'ancien palais des évêques, et les remparts.",
+      credit: 'Kergourlay, CC BY-SA 3.0',
+      page: 'https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_d%C3%A9partemental_breton_Quimper.jpg',
+    },
+    {
+      src: `${C}/thumb/e/ed/Photo_-_Festival_de_Cornouaille_2013_-_D%C3%A9fil%C3%A9_en_f%C3%AAte_90.jpg/1280px-Photo_-_Festival_de_Cornouaille_2013_-_D%C3%A9fil%C3%A9_en_f%C3%AAte_90.jpg`,
+      caption: 'Le grand défilé du Festival de Cornouaille, en juillet 2013.',
+      credit: 'Kergourlay, CC BY-SA 3.0',
+      page: 'https://commons.wikimedia.org/wiki/File:Photo_-_Festival_de_Cornouaille_2013_-_D%C3%A9fil%C3%A9_en_f%C3%AAte_90.jpg',
+    },
+    {
+      src: `${C}/thumb/e/ee/Festival_Cornouaille_Kemper_2015_-_Mont_Frugy.JPG/1280px-Festival_Cornouaille_Kemper_2015_-_Mont_Frugy.JPG`,
+      caption: 'Le mont Frugy vu de la place de la Résistance, pendant le festival 2015.',
+      credit: 'Kergourlay, CC BY-SA 4.0',
+      page: 'https://commons.wikimedia.org/wiki/File:Festival_Cornouaille_Kemper_2015_-_Mont_Frugy.JPG',
+    },
+  ],
+  videos: [
+    {
+      title: 'Les Grandes Fêtes de Cornouaille (1950)',
+      caption: "Actualités françaises (Ina) : Irlandais, Écossais, Gallois et cercles bretons défilent dans les rues de Quimper.",
+      embed: 'https://fresques.ina.fr/ouest-en-memoire/export/player/Region00008',
+      page: 'https://fresques.ina.fr/ouest-en-memoire/fiche-media/Region00008/les-grandes-fetes-interceltiques-et-de-cornouailles.html',
+      poster: 'https://fresques.ina.fr/ouest-en-memoire/media/imagette/512x384/Region00008',
+    },
+    {
+      title: 'Un cercueil du Moyen Âge place Laënnec (1998)',
+      caption: "Archive de FR3 (Ina) : au pied de la cathédrale, les archéologues ouvrent un cercueil d'enfant exceptionnellement conservé.",
+      embed: 'https://fresques.ina.fr/ouest-en-memoire/export/player/Region00319',
+      page: 'https://fresques.ina.fr/ouest-en-memoire/fiche-media/Region00319/un-cercueil-du-moyen-age-decouvert-a-quimper.html',
+      poster: 'https://fresques.ina.fr/ouest-en-memoire/media/imagette/512x384/Region00319',
+    },
+  ],
+  practical: [
+    { icon: 'info', title: 'Office de tourisme', text: "Place de la Résistance, au pied du mont Frugy. Plans et circuits thématiques à suivre seul : légendes, jardins, bords de l'Odet." },
+    { icon: 'users', title: 'Visites guidées', text: "En été, la visite « Laissez-vous conter Quimper » (1h30) part de l'office de tourisme à 15h, du lundi au samedi, pour les rues médiévales, la cathédrale, l'ancien port et la Terre-au-Duc. Toute l'année, le service Ville d'art et d'histoire propose d'autres thèmes. Réservation en ligne sur quimper.bzh." },
+    { icon: 'hike', title: 'Balade au fil de l\'Odet', text: "Suis les quais et leurs passerelles fleuries, puis, depuis le quartier du Cap-Horn, le chemin de halage qui longe le fleuve sur deux kilomètres face au domaine de Lanniron." },
+    { icon: 'clock', title: 'Festival de Cornouaille', text: "Chaque année en juillet : concerts, festoù-noz, concours de sonneurs et grand défilé. Les rues du centre sont alors très animées : mieux vaut venir à pied ou en bus." },
+  ],
+  // Légendes & contes : récits transmis, à part des faits historiques (sources anciennes citées)
+  legends: [
+    {
+      kind: 'Légende',
+      title: "Le guet de l'Odet",
+      paragraphs: [
+        "Après la submersion de la ville d'Ys, le roi Gradlon s'établit à Quimper, mais il reste inconsolable. Sa fille Dahut, rejetée dans les flots, est devenue la sirène Marie-Morgane, dont le chant attire les marins sur les écueils.",
+        "Dans une chapelle de la ville, il y avait un puits relié par un minuscule ruisseau à l'Odet, et l'Odet à la mer. Le vieux roi venait s'y asseoir sur la margelle, l'oreille collée au puits, pour écouter chanter sa fille. Il faisait ainsi le « guet de l'Odet », qui aurait donné son nom à la rue du Guéodet.",
+      ],
+      truth: "L'office de tourisme le dit lui-même : c'est une étymologie populaire. La chapelle du Guéodet, aujourd'hui disparue, était la chapelle des bourgeois de Quimper. Au 4 de la rue, la maison dite des cariatides, avec ses personnages sculptés, est inscrite monument historique depuis 1928. La légende d'Ys elle-même est racontée dans la fiche de Douarnenez.",
+      teller: "Légende quimpéroise rapportée par Lionel Jacq pour l'office de tourisme",
+      source: { label: 'Office de tourisme de Quimper Cornouaille : circuit « Histoires et légendes » (PDF)', url: 'https://www.quimper-tourisme.bzh/wp-content/uploads/soazig-logeat/2026/02/Circuits_Legendes-GM.pdf' },
+    },
+    {
+      kind: 'Légende',
+      title: 'Mélar et le mont Frugy',
+      paragraphs: [
+        "Au VIe siècle, le roi Miliau règne sur l'ouest de la péninsule. Son frère Rivode, jaloux, le fait décapiter. Mais le trône revient au jeune Mélar, fils de Miliau. Rivode lui fait alors couper une main et un pied, pour qu'il ne puisse plus tenir à cheval comme un roi doit le faire. Par miracle, une main d'or et un pied d'argent repoussent à la place.",
+        "Fou de rage, l'oncle promet à qui tuera son neveu toutes les terres qu'il pourra voir du haut du mont Frugy. Un homme commet le crime. Mais à peine arrivé au sommet de la colline pour contempler sa récompense, il est frappé de cécité.",
+      ],
+      truth: "Le récit appartient à la vie légendaire de saint Mélar ; la version quimpéroise place la punition du meurtrier sur le mont Frugy. La colline, haute d'environ 70 mètres, domine la ville, et l'office de tourisme y signale des traces de fortifications gallo-romaines.",
+      teller: "Légende rapportée par Lionel Jacq pour l'office de tourisme",
+      source: { label: 'Office de tourisme de Quimper Cornouaille : circuit « Histoires et légendes » (PDF)', url: 'https://www.quimper-tourisme.bzh/wp-content/uploads/soazig-logeat/2026/02/Circuits_Legendes-GM.pdf' },
+    },
+  ],
+  sources: [
+    { label: "Office de tourisme de Quimper Cornouaille : Quimper, ville d'art et d'histoire", url: 'https://www.quimper-tourisme.bzh/quimper-ville-dart-et-dhistoire/' },
+    { label: 'Office de tourisme de Quimper Cornouaille : Quimper et le pays glazik', url: 'https://www.quimper-tourisme.bzh/quimper-et-le-pays-glazik/' },
+    { label: 'Office de tourisme de Quimper Cornouaille : Quimper, ville maritime', url: 'https://www.quimper-tourisme.bzh/quimper-ville-maritime/' },
+    { label: 'Office de tourisme de Quimper Cornouaille : petit plan de Quimper 2026 (PDF)', url: 'https://www.quimper-tourisme.bzh/wp-content/uploads/soazig-logeat/2026/07/1-petit-plan-quimper-FR_compressed.pdf' },
+    { label: 'Office de tourisme de Quimper Cornouaille : circuit « Histoires et légendes », textes de Lionel Jacq (PDF)', url: 'https://www.quimper-tourisme.bzh/wp-content/uploads/soazig-logeat/2026/02/Circuits_Legendes-GM.pdf' },
+    { label: 'Office de tourisme de Quimper Cornouaille : dossier de presse 2025 (PDF)', url: 'https://www.quimper-tourisme.bzh/wp-content/uploads/soazig-logeat/2025/02/DP-2025-ot-quimper-cornouaille-pour-numerique-compressed.pdf' },
+    { label: 'Ville de Quimper : programme des visites guidées, été 2026 (PDF, office de tourisme)', url: 'https://www.quimper-tourisme.bzh/wp-content/uploads/soazig-logeat/2026/06/programme-visites-guidees-quimper-ete-2026.pdf' },
+    { label: "Ina, L'Ouest en mémoire : les Grandes Fêtes interceltiques et de Cornouaille (1950), éclairage de François Lambert", url: 'https://fresques.ina.fr/ouest-en-memoire/fiche-media/Region00008/les-grandes-fetes-interceltiques-et-de-cornouailles.html' },
+    { label: "Ina, L'Ouest en mémoire : un cercueil du Moyen Âge découvert à Quimper (FR3, 1998)", url: 'https://fresques.ina.fr/ouest-en-memoire/fiche-media/Region00319/un-cercueil-du-moyen-age-decouvert-a-quimper.html' },
+    { label: 'POP (Mérimée) : remparts de Quimper, PA00090337', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00090337' },
+    { label: 'POP (Mérimée) : ancien évêché, musée départemental breton, PA00090331', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00090331' },
+    { label: 'Infobretagne : J. Trévédy, les noms des anciennes rues et places de Quimper', url: 'https://www.infobretagne.com/quimper-rues-places.htm' },
+    { label: 'Infobretagne : Quimper, histoire et patrimoine', url: 'https://www.infobretagne.com/quimper.htm' },
+    { label: 'Infobretagne : les fortifications de Quimper', url: 'https://www.infobretagne.com/quimper-fortifications.htm' },
+    { label: 'Wikipédia : Quimper', url: 'https://fr.wikipedia.org/wiki/Quimper' },
+    { label: 'Wikipédia : Festival de Cornouaille', url: 'https://fr.wikipedia.org/wiki/Festival_de_Cornouaille' },
+  ],
+  pois: [],
+};

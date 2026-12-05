@@ -45,6 +45,8 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,woff2}'],
+        // Le Studio (admin) n'a pas besoin d'être disponible hors ligne
+        globIgnores: ['**/assets/admin-*.js'],
         skipWaiting: false,
         clientsClaim: true,
         cleanupOutdatedCaches: true,

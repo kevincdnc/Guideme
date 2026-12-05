@@ -50,6 +50,15 @@ import plomarch from './places/plomarch.js';
 import alleeCouverteLesconil from './places/allee-couverte-lesconil.js';
 import portMusee from './places/port-musee.js';
 import diableDuJuch from './places/diable-du-juch.js';
+import quimper from './places/quimper.js';
+import cathedraleQuimper from './places/cathedrale-quimper.js';
+import locmariaQuimper from './places/locmaria-quimper.js';
+import menezHom from './places/menez-hom.js';
+import sainteAnneLaPalud from './places/sainte-anne-la-palud.js';
+import gorgesDuStangala from './places/gorges-du-stangala.js';
+import vireCourt from './places/vire-court.js';
+import kerdevot from './places/kerdevot.js';
+import quilinen from './places/quilinen.js';
 
 
 
@@ -99,7 +108,7 @@ function withHero(p) {
 }
 
 
-export const PLACES = withDrafts([pointeDuRaz, baieDesTrepasses, pointeDuVan, ileDeSein, audierne, menezDregan, pointeDuMillier, reserveCapSizun, pontCroix, douarnenez, locronan, phareEckmuhl, concarneau, pontAven, phareArMen, phareTevennec, phareVieille, phareSein, phareKereon, phareJument, phareCreach, phareStiff, phareFour, pharePierresNoires, phareIleVierge, phareSaintMathieu, pharePetitMinou, phareTrezien, phareBatz, pharePortzic, pharePenfret, phareKermorvan, pointeDeLaTorche, tronoen, portDuGuilvinec, rochersSaintGuenole, chateauPontLAbbe, languidou, usineAGaletsTreguennec, sainteMarine, quelarn, ileTristan, plomarch, alleeCouverteLesconil, portMusee, diableDuJuch, ...SOON].map(withHero).map(withPublished)).map((p) =>
+export const PLACES = withDrafts([pointeDuRaz, baieDesTrepasses, pointeDuVan, ileDeSein, audierne, menezDregan, pointeDuMillier, reserveCapSizun, pontCroix, douarnenez, locronan, phareEckmuhl, concarneau, pontAven, phareArMen, phareTevennec, phareVieille, phareSein, phareKereon, phareJument, phareCreach, phareStiff, phareFour, pharePierresNoires, phareIleVierge, phareSaintMathieu, pharePetitMinou, phareTrezien, phareBatz, pharePortzic, pharePenfret, phareKermorvan, pointeDeLaTorche, tronoen, portDuGuilvinec, rochersSaintGuenole, chateauPontLAbbe, languidou, usineAGaletsTreguennec, sainteMarine, quelarn, ileTristan, plomarch, alleeCouverteLesconil, portMusee, diableDuJuch, quimper, cathedraleQuimper, locmariaQuimper, menezHom, sainteAnneLaPalud, gorgesDuStangala, vireCourt, kerdevot, quilinen, ...SOON].map(withHero).map(withPublished)).map((p) =>
   p.available ? { ...p, region: REGION_OF[p.id], readingMinutes: readingMinutes(p) } : p,
 );
 

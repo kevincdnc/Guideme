@@ -42,7 +42,7 @@ export default {
       title: "L'essentiel",
       paragraphs: [
         "Au cœur de la vieille ville, la cathédrale Saint-Corentin est dédiée au premier évêque de Quimper. Commencée en 1239 à la place d'une église romane, elle n'a été achevée qu'au milieu du XIXe siècle, avec ses deux flèches.",
-        "Elle mesure environ 92 mètres de long et ses flèches dépassent 75 mètres. Entre les deux tours, la statue équestre du roi Gradlon rappelle la légende de la fondation de la ville : le roi aurait donné son château, au confluent, à l'ermite Corentin.",
+        "Elle mesure environ 92 mètres de long et ses flèches dépassent 75 mètres. Entre les deux tours, la statue équestre du roi Gradlon rappelle la légende qui fait de lui le protecteur de saint Corentin, racontée plus bas.",
         "Classée monument historique dès 1862, propriété de l'État, elle a été élevée au rang de basilique en 1870. Une grande restauration, menée de la fin des années 1980 à 2008, lui a rendu les couleurs de ses voûtes. La ville qui l'entoure et le quartier de Locmaria, berceau de Quimper, ont leurs propres fiches.",
       ],
     },
