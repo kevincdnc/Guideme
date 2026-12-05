@@ -9,8 +9,8 @@ import { C } from './media.js';
 export default {
   id: 'pointe-de-la-torche',
   available: true,
-  icon: 'cliff',
-  tags: ['nature', 'prehistoire', 'plage'],
+  icon: 'beach',
+  tags: ['plage', 'nature', 'prehistoire'],
   title: 'Pointe de la Torche, le dolmen face aux rouleaux',
   shortTitle: 'Pointe de la Torche',
   commune: 'Plomeur · Pays bigouden',

@@ -13,7 +13,7 @@ export default {
   id: 'douarnenez',
   available: true,
   icon: 'town',
-  tags: ['ville', 'port', 'histoire'],
+  tags: ['ville', 'port', 'histoire', 'plage'],
   title: 'Douarnenez, la cité des Penn Sardin',
   shortTitle: 'Douarnenez',
   commune: 'Douarnenez · Penn Sardin',

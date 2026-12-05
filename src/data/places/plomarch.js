@@ -13,7 +13,7 @@ export default {
   id: 'plomarch',
   available: true,
   icon: 'church',
-  tags: ['histoire', 'nature'],
+  tags: ['histoire', 'nature', 'plage'],
   title: "Les Plomarc'h, l'usine à garum des Romains au-dessus de la baie",
   shortTitle: "Les Plomarc'h",
   commune: 'Douarnenez · Penn Sardin',
