@@ -18,6 +18,7 @@ export default {
   coords: [-4.3326, 48.0925],
   category: 'Musée · Port',
   labels: ['Musée de France'],
+  protections: [{ type: 'musee-france' }],
   teaser:
     "Un remorqueur à vapeur écossais de 1929, une gabare qui chargeait 150 tonnes de sable et plus de 280 bateaux venus de tous les océans, rangés dans une ancienne conserverie. Au Port-Rhu, l'histoire des gens de mer se visite de la cale au pont. Monte à bord.",
   hero: {

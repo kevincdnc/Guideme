@@ -20,6 +20,7 @@ export default {
   protections: [
     { type: 'mh-classe', detail: 'église Saint-Ronan · 1846' },
     { type: 'site-classe', detail: 'montagne de Locronan · 2007' },
+    { type: 'pbvf', detail: '1985' },
     { type: 'pcc' },
     { type: 'pci', detail: 'arbre de Mai · 2013 ; troménies · 2020' },
   ],

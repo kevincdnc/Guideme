@@ -22,6 +22,7 @@ export default {
     { type: 'site-classe', detail: 'baie d\'Audierne · 1989' },
     { type: 'conservatoire' },
     { type: 'natura2000', detail: 'baie d\'Audierne · ZPS 2004, ZSC 2007' },
+    { type: 'ramsar', detail: 'baie d\'Audierne · 2021' },
   ],
   teaser:
     "Au milieu des dunes, de grands silos de béton se dressent comme des totems. Ici, l'occupant a avalé environ un million de tonnes de galets pour bâtir le Mur de l'Atlantique, et la dune ne s'en est jamais remise. Aujourd'hui, les faucons nichent dans les trémies : suis le sentier entre béton, roseaux et océan.",

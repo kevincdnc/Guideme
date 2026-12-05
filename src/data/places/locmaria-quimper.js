@@ -22,6 +22,7 @@ export default {
   protections: [
     { type: 'mh-classe', detail: 'église, 1875' },
     { type: 'mh-inscrit', detail: 'cloître 1963, prieuré 1969' },
+    { type: 'jardin', detail: 'jardin du prieuré · 2009' },
   ],
   teaser:
     "Avant la cathédrale, il y avait ici une petite ville gallo-romaine, puis une abbaye de moniales et son église romane du XIe siècle. Et depuis plus de trois cents ans, les faïenciers y peignent les bols de Quimper. Descends l'Odet jusqu'au berceau de la ville.",

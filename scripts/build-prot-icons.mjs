@@ -9,7 +9,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const DIR = new URL('../design/distinctions/v2/', import.meta.url).pathname;
-const KEYS = { 'Monument Historique': 'mh', 'Grand site de france': 'grand-site', 'Conservatoir du litoral': 'conservatoire', 'Patrimoine Culturel Immateriel': 'pci', 'Petite cité caractere': 'pcc', Natura2000: 'natura2000' };
+const KEYS = { 'Monument Historique': 'mh', 'Grand site de france': 'grand-site', 'Conservatoir du litoral': 'conservatoire', 'Patrimoine Culturel Immateriel': 'pci', 'Petite cité caractere': 'pcc', Natura2000: 'natura2000',
+  'Jardin Remarquable': 'jardin', 'Musée de France': 'musee-france', Ramsar: 'ramsar', 'plus beau village de france': 'pbvf', 'ville art&histoire': 'vah' };
 const VARIANTS = { 'White&dark': 'mono', 'White&colored': 'light', 'dark&colored': 'dark' };
 
 const out = {};

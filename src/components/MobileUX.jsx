@@ -5,7 +5,7 @@ import { BrandMark } from './Brand.jsx';
 import Icon from './Icon.jsx';
 import TypeIcon from './TypeIcon.jsx';
 import { TerritoryFlag } from './Territory.jsx';
-import { Logo, PROT_GROUPS, protKeysOf } from './Protections.jsx';
+import { Logo, PROT_GROUPS, PROT_GROUPS_MOBILE, protKeysOf } from './Protections.jsx';
 import { PLACES, TAGS, GRANDS_PAYS } from '../data/placesLight.js';
 
 const BASE = import.meta.env.BASE_URL;
@@ -193,7 +193,7 @@ export function FiltersPage({ tag, zone, types, prots, actives, count, visitedCo
       </button>
     );
   };
-  const prot = PROT_GROUPS.filter((g) => PLACES.some((p) => protKeysOf(p).includes(g.key)));
+  const prot = PROT_GROUPS_MOBILE.filter((g) => PLACES.some((p) => protKeysOf(p).includes(g.key)));
   return (
     <div className={`mfilters ${out ? 'is-out' : ''}`} role="dialog" aria-modal="true" aria-label="Filtrer les pépites">
       <header className="mf-head">

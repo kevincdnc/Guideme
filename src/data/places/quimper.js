@@ -17,7 +17,7 @@ export default {
   coords: [-4.1035, 47.9953],
   category: "Ville d'art et d'histoire",
   labels: ["Ville d'art et d'histoire", 'Ville fleurie'],
-  protections: [{ type: 'mh-classe', detail: 'remparts, 1909' }],
+  protections: [{ type: 'vah', detail: '1989' }, { type: 'mh-classe', detail: 'remparts, 1909' }],
   teaser:
     "Ici, le Steir se jette dans l'Odet : en breton, Kemper veut dire « confluent ». Maisons à pans de bois de la rue Kéréon, remparts du Moyen Âge et, chaque été, les sonneurs du Festival de Cornouaille. Laisse la voiture et suis les ruelles.",
   hero: {
