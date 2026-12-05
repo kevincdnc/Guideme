@@ -13,7 +13,7 @@ export default {
   title: "Les Vire-Court, là où l'Odet fait des nœuds",
   shortTitle: 'Les Vire-Court',
   commune: 'Plomelin · Glazik',
-  coords: [-4.115, 47.945],
+  coords: [-4.126, 47.931],
   category: 'Site naturel · Estuaire',
   protections: [],
   teaser:
