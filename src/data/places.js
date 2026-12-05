@@ -45,6 +45,11 @@ import languidou from './places/languidou.js';
 import usineAGaletsTreguennec from './places/usine-a-galets-treguennec.js';
 import sainteMarine from './places/sainte-marine.js';
 import quelarn from './places/quelarn.js';
+import ileTristan from './places/ile-tristan.js';
+import plomarch from './places/plomarch.js';
+import alleeCouverteLesconil from './places/allee-couverte-lesconil.js';
+import portMusee from './places/port-musee.js';
+import diableDuJuch from './places/diable-du-juch.js';
 
 
 
@@ -94,7 +99,7 @@ function withHero(p) {
 }
 
 
-export const PLACES = withDrafts([pointeDuRaz, baieDesTrepasses, pointeDuVan, ileDeSein, audierne, menezDregan, pointeDuMillier, reserveCapSizun, pontCroix, douarnenez, locronan, phareEckmuhl, concarneau, pontAven, phareArMen, phareTevennec, phareVieille, phareSein, phareKereon, phareJument, phareCreach, phareStiff, phareFour, pharePierresNoires, phareIleVierge, phareSaintMathieu, pharePetitMinou, phareTrezien, phareBatz, pharePortzic, pharePenfret, phareKermorvan, pointeDeLaTorche, tronoen, portDuGuilvinec, rochersSaintGuenole, chateauPontLAbbe, languidou, usineAGaletsTreguennec, sainteMarine, quelarn, ...SOON].map(withHero).map(withPublished)).map((p) =>
+export const PLACES = withDrafts([pointeDuRaz, baieDesTrepasses, pointeDuVan, ileDeSein, audierne, menezDregan, pointeDuMillier, reserveCapSizun, pontCroix, douarnenez, locronan, phareEckmuhl, concarneau, pontAven, phareArMen, phareTevennec, phareVieille, phareSein, phareKereon, phareJument, phareCreach, phareStiff, phareFour, pharePierresNoires, phareIleVierge, phareSaintMathieu, pharePetitMinou, phareTrezien, phareBatz, pharePortzic, pharePenfret, phareKermorvan, pointeDeLaTorche, tronoen, portDuGuilvinec, rochersSaintGuenole, chateauPontLAbbe, languidou, usineAGaletsTreguennec, sainteMarine, quelarn, ileTristan, plomarch, alleeCouverteLesconil, portMusee, diableDuJuch, ...SOON].map(withHero).map(withPublished)).map((p) =>
   p.available ? { ...p, region: REGION_OF[p.id], readingMinutes: readingMinutes(p) } : p,
 );
 

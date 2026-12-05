@@ -33,7 +33,7 @@ export const GRANDS_PAYS = [
   { id: 'cornouaille', label: 'Cornouaille', color: '#2D5FF2', flag: true, pays: [
     { id: 'cap-sizun', label: 'Cap Sizun', color: '#0173BC', flag: true, ids: ['pointe-du-raz', 'phare-vieille', 'baie-des-trepasses', 'pointe-du-van', 'phare-tevennec', 'audierne', 'menez-dregan', 'pointe-du-millier', 'reserve-cap-sizun', 'pont-croix', 'ile-de-sein', 'phare-sein', 'phare-ar-men'] },
     { id: 'pays-bigouden', label: 'Pays Bigouden', color: '#E20612', flag: true, ids: ['phare-eckmuhl', 'pointe-de-la-torche', 'tronoen', 'port-du-guilvinec', 'rochers-saint-guenole', 'chateau-pont-l-abbe', 'languidou', 'usine-a-galets-treguennec', 'sainte-marine', 'quelarn'] },
-    { id: 'penn-sardin', label: 'Penn Sardin', color: '#F2B705', flag: true, ids: ['douarnenez'] },
+    { id: 'penn-sardin', label: 'Penn Sardin', color: '#F2B705', flag: true, ids: ['ile-tristan', 'plomarch', 'douarnenez', 'allee-couverte-lesconil', 'port-musee', 'diable-du-juch'] },
     { id: 'aven', label: 'Aven', color: '#F39200', flag: true, ids: ['concarneau', 'phare-penfret', 'pont-aven'] },
     { id: 'glazik', label: 'Glazik', color: '#0068B4', flag: true, ids: ['locronan'] },
     { id: 'crozon', label: 'Presqu\'île de Crozon', color: '#2E9B3E', flag: true, showEmpty: true, ids: [] },

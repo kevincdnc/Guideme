@@ -4,6 +4,11 @@
 export const ADDRESSES = {
   'pointe-de-la-torche': { line: "Pointe de la Torche", cp: '29120', commune: "Plomeur" },
   'tronoen': { line: "198 B rue de Tronoën", cp: '29120', commune: "Saint-Jean-Trolimon" },
+  'ile-tristan': { line: "Cale du Guet, boulevard Camille-Réaud", cp: '29100', commune: "Douarnenez" },
+  'plomarch': { line: "Rue des Plomarc'h", cp: '29100', commune: "Douarnenez" },
+  'allee-couverte-lesconil': { line: "Lieu-dit Lesconil", cp: '29100', commune: "Poullan-sur-Mer" },
+  'port-musee': { line: "Place de l'Enfer", cp: '29100', commune: "Douarnenez" },
+  'diable-du-juch': { line: "Place de l'Église", cp: '29100', commune: "Le Juch" },
   'quelarn': { line: "Route de Quélarn", cp: '29740', commune: "Plobannalec-Lesconil" },
   'port-du-guilvinec': { line: "Port de pêche, terrasse d'Haliotika", cp: '29730', commune: "Le Guilvinec" },
   'rochers-saint-guenole': { line: "Rochers de Saint-Guénolé", cp: '29760', commune: "Penmarc'h" },
