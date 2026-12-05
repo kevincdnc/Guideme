@@ -3,6 +3,8 @@
 // récit du recteur Le Coz (kbcpenmarch), DREAL Bretagne et arrêté Natura 2000 « Roches de Penmarc'h » (2014),
 // DRAC Bretagne / ministère de la Culture (musée de la Préhistoire), commune de Penmarc'h, Sciences Ouest,
 // Météo-Paris, et Wikipédia (Saint-Guénolé, Musée de la Préhistoire finistérienne) comme base de départ.
+// Enrichie le 5 décembre 2026 : saint-guenole.net (chronologies 1870 et 1924, Ifern, Menez, Les Méchants,
+// Marcel L'Herbier), notices Dastum.
 import { C } from './media.js';
 
 export default {
@@ -24,7 +26,7 @@ export default {
     credit: 'GFreihalter, CC BY-SA 3.0, Wikimedia Commons',
   },
   facts: [
-    { value: '1870', label: 'une seule vague emporte cinq membres de la famille de l\'ancien préfet', short: 'le drame' },
+    { value: '1870', label: 'une seule vague emporte cinq proches de l\'ancien préfet', short: 'le drame' },
     { value: '1923', label: 'ouverture du musée de la Préhistoire finistérienne, à deux pas', short: 'le musée' },
     { value: '1924', label: 'la mer submerge les rues de Saint-Guénolé, 14 bateaux perdus', short: 'la tempête' },
   ],
@@ -40,7 +42,7 @@ export default {
       paragraphs: [
         "À la pointe nord-ouest de la presqu'île de Penmarc'h, le petit port de Saint-Guénolé est bordé par un chaos de gros rochers de granit, posés au bord de l'océan. Rien ne les abrite des houles venues du large : ils font face à l'ouest et au sud-ouest, d'où arrivent les tempêtes.",
         "Par mer calme, on se promène entre les blocs arrondis, on cherche les formes qui leur ont donné leurs surnoms et on regarde le phare d'Eckmühl au sud. Par gros temps, les vagues s'écrasent en gerbes énormes, et le spectacle attire photographes et curieux depuis plus d'un siècle.",
-        "Ces rochers gardent aussi la mémoire d'un drame : le 10 octobre 1870, par une mer pourtant calme, une vague a emporté cinq membres de la famille de Gustave Levainville, qui venait de quitter la préfecture du Finistère. Une croix de fer marque encore l'endroit.",
+        "Ces rochers gardent aussi la mémoire d'un drame : le 10 octobre 1870, par une mer pourtant calme, une vague a emporté cinq proches de Gustave Levainville, qui venait de quitter la préfecture du Finistère. Une croix de fer marque encore l'endroit.",
       ],
     },
     {
@@ -49,8 +51,10 @@ export default {
       title: 'Le rocher du Préfet',
       paragraphs: [
         "Gustave-Léonard Pompon-Levainville était préfet du Finistère depuis février 1870. À la chute du Second Empire, en septembre, il est remplacé. Le 10 octobre 1870, en début d'après-midi, il vient pique-niquer en famille sur le plus haut des rochers de Saint-Guénolé. Il fait beau, la mer est calme.",
-        "Soudain, une lame plus forte que les autres balaie le rocher. Elle emporte sa femme, sa fille Gabrielle et trois autres membres de sa famille. Selon le récit transmis à Saint-Guénolé, un enfant aurait crié « An tarzh ! », « la déferlante ! », sans que personne ait le temps de fuir.",
+        "Soudain, une lame plus forte que les autres balaie le rocher. Elle emporte sa femme, sa fille Gabrielle, son neveu, sa nièce et une relation de la famille. Selon le récit transmis à Saint-Guénolé, un enfant aurait crié « An tarzh ! », « la déferlante ! », sans que personne ait le temps de fuir.",
         "Une croix de fer a été scellée dans le granit, à l'emplacement du drame, et le rocher a pris le nom de « Rocher du Préfet » ou « Roche des Victimes ». Un panneau, posé tout près, raconte l'accident pour rappeler aux visiteurs que la mer peut surprendre ici, même par beau temps.",
+        "La chronique locale a gardé l'heure et les noms. Vers 15 h 15, sur le rocher qu'on appelait alors Tal ifern vras, la lame emporte Marie-Louise Levainville, 30 ans, sa fille Marie-Gabrielle, 9 ans, Georges Dresch, 17 ans, et Marguerite Dresch, 13 ans, neveu et nièce du préfet, et Céline Housset, 36 ans. Le drame se déroule sous les yeux de l'ancien préfet et de Paul Du Châtellier, qui avait son atelier juste au-dessus.",
+        "La mer rend les corps un à un : celui de Georges le 13 octobre, celui de la petite Gabrielle le 16 à la Torche, celui de sa mère le 19 sur la plage de Tronoën. Les deux autres victimes ne seront jamais retrouvées. L'accident a un retentissement national, et le rocher devient presque aussitôt un but d'excursion.",
       ],
     },
     {
@@ -61,6 +65,8 @@ export default {
         "Saint-Guénolé est l'un des endroits les plus exposés de la côte bretonne. Dans la nuit du 8 au 9 janvier 1924, une violente tempête combinée à une grande marée fait déborder la mer : l'eau envahit les rues du village sur près d'un mètre et quatorze bateaux sont perdus ou brisés.",
         "Les tempêtes de l'hiver 2014, en particulier celles du 1er janvier et du 5 février, ont rappelé ce danger : les vagues ont de nouveau déferlé par-dessus les rochers, sous l'œil des photographes.",
         "Ces jours-là, le spectacle se regarde de loin. Les vagues les plus grosses arrivent par séries, souvent après plusieurs minutes de calme apparent : c'est exactement ce qui piège les imprudents.",
+        "Les journaux de 1924 racontent la nuit du raz de marée : la grande jetée submergée en un instant, des barques « jetées là en pleine rue comme fétus », des chevaux dans l'eau jusqu'au poitrail sur la route de Kérity, et l'eau qui monte « à la vitesse d'un cheval au trot ». Les dégâts sont énormes, mais il n'y a pas de victimes. Dans la foulée, la commune réclame un mur de défense entre Staviou et le rocher du Préfet ; en 1925-1926, un mur de 365 mètres est élevé derrière les rochers du nord du port pour protéger les maisons du Menez. Les marins le surnomment « ar c'hal gouez », la cale sauvage.",
+        "Le 14 décembre 1978, après une tempête de suroît aux creux de 15 mètres et aux vents de plus de 100 km/h, un dock caréneur de 185 mètres de long, 45 de large et 18 de haut s'échoue sur les rochers, au nord du port. La masse domine les maisons du Menez et attire des foules de curieux pendant des semaines, jusqu'à ce qu'une nouvelle tempête la brise en morceaux, dans la nuit du 12 au 13 février 1979.",
       ],
     },
     {
@@ -70,6 +76,8 @@ export default {
       title: 'Peintres, photographes et préhistoriens',
       paragraphs: [
         "À la fin du XIXe siècle, les peintres découvrent Penmarc'h. Maxime Maufra peint les rochers de Saint-Guénolé en 1899 ; Henry Moret, peintre de l'école de Pont-Aven, y peint en 1908. Daubigny ou Robert Delaunay ont peint la Tour carrée toute proche. Au début des années 1920, les photographes de l'agence Rol, à Paris, viennent à leur tour fixer les rochers et les Bigoudènes en coiffe.",
+        "Les touristes, eux, arrivent avec le train de Quimper. À la fin du XIXe siècle, l'excursion est devenue un rite : à Penmarc'h, il faut voir le phare d'Eckmühl et les rochers. En 1899, le voyageur Louis Rousselet choisit un guide parmi « les innombrables gamins » qui assaillent les visiteurs, grimpe sur les blocs, enfile « les couloirs étroits au bout desquels la vague s'élève et s'abaisse avec un sourd mugissement », et croit reconnaître dans le granit un capucin lisant son bréviaire, un crabe ou un gigantesque lapin.",
+        "Le cinéma suit. En 1912, Jean Denola tourne ici « La folle de Penmarc'h », une production Pathé avec Mistinguett. En 1920, Marcel L'Herbier fait de l'atelier construit au-dessus du rocher du Préfet le décor principal de « L'Homme du large », d'après une nouvelle de Balzac, avec Charles Boyer, Jaque Catelain et Roger Karl.",
         "À quelques centaines de mètres, à Pors Carn, le musée de la Préhistoire finistérienne a ouvert sa première salle le 19 août 1923, à l'initiative du commandant Charles Bénard Le Pontois. Ses collections viennent de plus de 200 sites du Finistère. Le musée a fermé au public au début de l'année 2020 ; ses collections se découvrent désormais en ligne, sur le site Préhistoires finistériennes, et le parc mégalithique extérieur, avec l'allée couverte de Run-Aour, ouvre lors de visites ponctuelles, comme aux Journées du patrimoine.",
       ],
     },
@@ -80,21 +88,32 @@ export default {
       anecdotes: [
         { title: 'Un procès pour une seule seconde', text: "Après le drame de 1870, la justice a dû trancher une question terrible : de la mère ou de la fille, laquelle était morte la première ? De la réponse dépendait la succession. Le tribunal de Quimper et la cour d'appel de Rennes ne sont pas arrivés à la même conclusion ; c'est la cour de Rennes qui a estimé que la mère était morte avant sa fille." },
         { title: 'Un préfet déjà remplacé', text: "On parle toujours du « rocher du Préfet », mais en octobre 1870 Gustave Levainville n'était plus en poste : il avait été remplacé à la chute de l'Empire, le 6 septembre. Il est mis à la retraite l'année suivante." },
-        { title: 'La croix et le panneau', text: "Cherche la petite croix de fer scellée au sommet d'un rocher : elle marque l'endroit d'où la famille a été emportée. Le panneau posé à proximité raconte l'histoire et sert d'avertissement." },
+        { title: 'La croix et le panneau', text: "Cherche la petite croix de fer scellée au sommet d'un rocher : elle marque l'endroit d'où la famille a été emportée. Le panneau posé à proximité raconte l'histoire et sert d'avertissement. Dès 1923, un garde-fou avait été installé pour dissuader les curieux d'approcher." },
         { title: 'Le rocher des cartes postales', text: "Au début du XXe siècle, les éditeurs de cartes postales vendent le « Rocher des Victimes » comme une curiosité. Le drame est devenu une attraction, et a contribué à faire connaître Saint-Guénolé." },
         { title: 'Un village né vers 1880', text: "Le bourg de Saint-Guénolé tel qu'on le voit aujourd'hui est récent : en 1894, l'écrivain Puig de Ritalongi note que la bourgade ne date que d'environ 1880." },
         { title: 'Le dernier Abri du marin', text: "C'est à Saint-Guénolé qu'a été construit, en 1952, le dernier des Abris du marin, ces maisons créées par Jacques de Thézac pour accueillir les pêcheurs. Le premier avait ouvert au Guilvinec en 1900." },
+        { title: 'Un rocher aux mille noms', text: "Avant de devenir le « Rocher du Préfet », la roche du drame s'appelait Tal ifern vras. Ensuite, chacun l'a rebaptisée à sa façon : « Rocher des Cinq-Victimes » en 1892, « Rocher de la catastrophe » en 1902, et sur les cartes postales « Rocher de la croix », « La pierre tragique » ou « Le gouffre ». Le nom de « Rocher du préfet » est celui de la tradition orale." },
+        { title: 'Le préfet noyé… qui ne l\'était pas', text: "Les enfants du Menez récitaient aux touristes un discours appris par cœur. À force d'être répété, il s'est déformé : vers 1940, c'est le préfet lui-même qui était devenu la victime. « C'est ici qu'a été noyé le Préfet du Finistère. Il disait qu'il n'avait pas peur des lames de fond… » Mieux valait ne pas leur couper la parole : ils s'embrouillaient et devaient tout reprendre au début." },
+        { title: "L'atelier « au milieu de la mer »", text: "En 1865, juste au-dessus du futur rocher du Préfet, l'archéologue Paul Du Châtellier se fait bâtir un petit abri, baptisé Creis-Moor, « au milieu de la mer » : atelier de peintre et dépôt pour ses trouvailles. Le peintre Jean-Julien Lemordant l'achète en 1920, l'année où Marcel L'Herbier y tourne « L'Homme du large ». L'atelier a été rasé en 1984." },
+        { title: "Le trou de l'Enfer", text: "L'amas rocheux de la pointe s'appelle Tal ifern ou Toul an Ifern, le « trou de l'Enfer », pour sa grotte. Les éditeurs de cartes postales en ont fait tout un parcours : « l'entrée du trou d'Enfer », les « couloirs de l'Enfer », « la cheminée de l'Enfer », et même une « vue intérieure de l'Enfer » ! Pour les Bretons, l'enfer était souvent froid et humide, pas brûlant." },
+        { title: 'La « pierre sacrée des druides »', text: "Le rocher surnommé le Tire-bouchon, ou le Rhinocéros, a été promu « pierre sacrée des druides, donnant aux femmes stériles le bonheur d'être mère » par l'éditeur Neurdein, qui y faisait poser des femmes en costume pour une série de cartes postales. Pure invention d'éditeur." },
+        { title: 'Proust a eu peur', text: "Marcel Proust a gardé un souvenir saisissant de ces rochers. Dans « Jean Santeuil », il les évoque, non sans exagération : « avec un simple coup de vent, une vague vient vous chercher à deux cents mètres où vous vous pensiez à l'abri et ni vu ni connu, mon bel ami, elle n'en fait qu'une bouchée »." },
+        { title: 'Le couchant de Jean Dupouy', text: "Arrêté en avril 1944 pour faits de résistance avec son frère Pierre, Jean Dupouy, fils de l'écrivain Auguste Dupouy, meurt en déportation. Dans sa lettre d'adieu, il pense au « spectacle sublime du couchant sur le Menez de Saint-Guénolé » : « c'est la liberté même qui pénètre dans la chair »." },
         { title: 'Une tour qui n\'a jamais fini', text: "Juste derrière le port, la Tour carrée est le reste d'une grande église élevée à la fin du XVe siècle, au temps où Penmarc'h était un riche port de commerce. La tour n'a jamais été terminée." },
       ],
     },
   ],
   timeline: [
     { year: 'fin XVe s.', text: 'Construction de l\'église de Saint-Guénolé, dont il reste la Tour carrée.' },
-    { year: '1870', text: 'Le 10 octobre, une vague emporte cinq membres de la famille de Gustave Levainville.' },
+    { year: '1865', text: 'Paul Du Châtellier fait bâtir son atelier, Creis-Moor, au-dessus du futur rocher du Préfet.' },
+    { year: '1870', text: 'Le 10 octobre, une vague emporte cinq proches de Gustave Levainville.' },
     { year: 'v. 1880', text: 'Naissance du bourg actuel de Saint-Guénolé, autour de la pêche.' },
     { year: '1899', text: 'Maxime Maufra peint les rochers de Saint-Guénolé.' },
-    { year: '1923', text: 'Ouverture du musée de la Préhistoire finistérienne à Pors Carn.' },
+    { year: '1920', text: 'Marcel L\'Herbier tourne « L\'Homme du large » sur le rocher du Préfet.' },
+    { year: '1923', text: 'Ouverture du musée de la Préhistoire finistérienne à Pors Carn ; un garde-fou est posé au rocher du Préfet.' },
     { year: '1924', text: 'Dans la nuit du 8 au 9 janvier, la mer envahit les rues du village.' },
+    { year: '1936', text: 'Les rochers sont portés à l\'Inventaire des sites.' },
+    { year: '1978', text: 'Le 14 décembre, un dock caréneur de 185 mètres s\'échoue sur les rochers.' },
     { year: '2014', text: 'Les tempêtes de l\'hiver frappent la pointe ; la zone « Roches de Penmarc\'h » est désignée site Natura 2000.' },
     { year: '2020', text: 'Le musée de la Préhistoire ferme ses portes au public.' },
   ],
@@ -202,6 +221,29 @@ export default {
       poster: 'https://i.ytimg.com/vi/cVVP103Q6lA/hqdefault.jpg',
     },
   ],
+  legends: [
+    {
+      kind: 'Légende',
+      title: "La sorcière du trou de l'Enfer",
+      paragraphs: [
+        "On raconte que la grotte du Toul an Ifern, le trou de l'Enfer, était habitée jadis par une sorcière, Ar-mer-noz, « la femme de la nuit », ancienne druidesse de l'île de Sein. Impitoyable avec tous, elle n'avait de faiblesse que pour les jeunes filles.",
+        "Quand l'une d'elles venait de perdre un être cher, elle courait au trou de l'Enfer, entrée par laquelle devaient passer toutes les âmes, et criait trois fois : « Ar-mer-noz, rends-moi celui que j'aimais ! » L'écho portait la phrase le long des couloirs, la voix cassée de la sorcière répondait, et de retour chez elle, la jeune fille retrouvait le disparu bien vivant.",
+      ],
+      truth: "La légende est signalée par Lucien Jégou, et Paul Féval fils en a donné une version romancée dans « Ton corps est à moi ». Le nom du lieu, lui, est bien réel : Tal ifern ou Toul an Ifern figure sur les cartes depuis la fin du XVIIIe siècle et sur les cartes postales anciennes.",
+      teller: "Légende locale, rapportée par Lucien Jégou et par Paul Féval fils",
+      source: { label: "Saint-Guénolé par les champs et par les grèves : Ifern (Tal ifern)", url: 'https://saint-guenole.net/ifern/' },
+    },
+    {
+      kind: 'Tradition',
+      title: 'Le diable de la Toussaint',
+      paragraphs: [
+        "On dit à Saint-Guénolé que le diable rentre dans la mer à la Toussaint et qu'il revient sur terre à la Chandeleur, du côté du Toull Gwin, tout près des roches des Méchants.",
+      ],
+      truth: "Ce récit a été recueilli oralement à la fin du XXe siècle. Il éclaire peut-être le nom du plus haut rocher des Méchants, Karreg Run Guillou : Guillou est l'un des surnoms du diable, mais aussi le nom local du goéland marin.",
+      teller: 'Témoignage oral, fin du XXe siècle',
+      source: { label: 'Saint-Guénolé par les champs et par les grèves : Les Méchants', url: 'https://saint-guenole.net/les-mechants/' },
+    },
+  ],
   practical: [
     { icon: 'warn', title: 'Sécurité', text: "Ne descends jamais sur les rochers mouillés ou battus par les vagues, même par beau temps : les lames arrivent par séries et sans prévenir. Les jours de tempête, regarde depuis la route ou le parking, loin des embruns, et garde les enfants près de toi." },
     { icon: 'car', title: 'Accès', text: "À Saint-Guénolé, au nord de Penmarc'h, à une douzaine de kilomètres de Pont-l'Abbé. Parkings à proximité des rochers, accès libre et gratuit toute l'année." },
@@ -213,6 +255,14 @@ export default {
     { label: 'Ouest-France : le drame du rocher du préfet de Saint-Guénolé', url: 'https://www.ouest-france.fr/bretagne/penmarch-29760/le-drame-du-rocher-du-prefet-de-saint-guenole-6188727' },
     { label: 'Saint-Guénolé par les champs et par les grèves : le rocher du Préfet', url: 'http://saint-guenole.net/rocher-du-prefet/' },
     { label: 'Saint-Guénolé par les champs et par les grèves : les rochers de Saint-Guénolé', url: 'http://saint-guenole.net/rochers-de-saint-guenole/' },
+    { label: 'Saint-Guénolé par les champs et par les grèves : chronologie de l\'année 1870', url: 'https://saint-guenole.net/1870-2/' },
+    { label: 'Saint-Guénolé par les champs et par les grèves : chronologie de l\'année 1924', url: 'https://saint-guenole.net/1924-2/' },
+    { label: 'Saint-Guénolé par les champs et par les grèves : Ifern (Tal ifern, le trou de l\'Enfer)', url: 'https://saint-guenole.net/ifern/' },
+    { label: 'Saint-Guénolé par les champs et par les grèves : Les Méchants', url: 'https://saint-guenole.net/les-mechants/' },
+    { label: 'Saint-Guénolé par les champs et par les grèves : Menez', url: 'https://saint-guenole.net/menez/' },
+    { label: 'Saint-Guénolé par les champs et par les grèves : Marcel L\'Herbier', url: 'https://saint-guenole.net/lherbier-marcel-1888-1979/' },
+    { label: "Dastum : « Environs de Penmarch : l'entrée du trou de l'enfer de Saint-Guénolé » (photographie ancienne)", url: 'https://www.dastum.bzh/notice/environs-de-penmarch-lentree-du-trou-de-lenfer-de-saint-guenole/' },
+    { label: 'Dastum : « St-Guénolé Penmarch : tempête en 1924 » (photographie ancienne)', url: 'https://www.dastum.bzh/notice/st-guenole-penmarch-tempete-en-1924/' },
     { label: 'KBC Penmarc\'h : le drame de la roche tragique raconté par le recteur Le Coz', url: 'https://www.kbcpenmarch.franceserv.com/le-drame-de-la-roche-tragique-raconte-par-le-recteur-le-coz.html' },
     { label: "DREAL Bretagne : fiche du site Natura 2000 « Roches de Penmarc'h »", url: 'https://www.bretagne.developpement-durable.gouv.fr/IMG/pdf/D13_DH_Fiche_Penmarch_cle61c3bc.pdf' },
     { label: "Arrêté du 6 mai 2014 portant désignation du site Natura 2000 Roches de Penmarc'h (AIDA, Ineris)", url: 'https://aida.ineris.fr/reglementation/arrete-060514-portant-designation-site-natura-2000-roches-penmarch-zone-speciale' },

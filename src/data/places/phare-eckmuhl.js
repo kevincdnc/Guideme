@@ -1,4 +1,6 @@
 // Fiche : Phare d'Eckmühl (Penmarc'h)
+// Enrichie le 5 décembre 2026 : commune de Penmarc'h (naufrage du 23 mai 1925, discours du centenaire, Papa Poydenot,
+// « Penmarc'h d'hier et d'aujourd'hui »), saint-guenole.net (chronologies 1924, 1925, 1926, rochers), notice Dastum.
 import { C } from './media.js';
 import { heroOf } from './phares-media.js';
 
@@ -79,6 +81,17 @@ export default {
       ],
     },
     {
+      id: 'sauveteurs',
+      nav: 'Les sauveteurs',
+      title: 'Le 23 mai 1925, les sauveteurs de Saint-Pierre',
+      paragraphs: [
+        "Tout près du phare, la pointe de Saint-Pierre a eu son canot de sauvetage. Penmarc'h a compté trois stations : Kérity en 1868, Saint-Guénolé en 1889 et Saint-Pierre en 1901. Le premier canot de Saint-Pierre, le Papa Poydenot, avait été présenté à l'Exposition universelle de Paris en 1900. Un canot du même type, rebaptisé Papa Poydenot et classé monument historique en 1992, se visite aujourd'hui dans son abri, tout près du phare.",
+        "Le samedi 23 mai 1925, la flottille sort par beau temps. Peu avant midi, une violente tempête de sud se lève. Devant Kervily, deux barques, le Saint-Louis et le Berceau de Saint-Pierre, chavirent. Le sémaphore hisse le pavillon noir et tire deux coups de canon. Les canots de sauvetage de Kérity, le Comte et Comtesse Foucher, et de Saint-Pierre, le Léon Dufour, patron Jean Berrou, sont mis à l'eau vers 13 h 20.",
+        "Vers 13 h 50, dans la passe entre le récif de Men-Laou et la tourelle de la Jument, des lames successives renversent le canot de Kérity. À 120 mètres de là, la même lame vide le Léon Dufour de son équipage : sur douze canotiers, quatre seulement sont sauvés. Deux bateaux de pêche, le Gérard Samuel et l'Arche d'Alliance, recueillent dix hommes. Le bilan est terrible : 27 morts, 15 sauveteurs et 12 marins, 23 veuves et 45 orphelins. Le plus jeune avait 18 ans, le plus âgé, un sauveteur en retraite, 68 ans.",
+        "Le 12 juin, la médaille de sauvetage en vermeil est attribuée à titre posthume aux canotiers disparus. Le 15 août, au pardon de Notre-Dame-de-la-Joie, le sous-secrétaire d'État à la Marine décore les sauveteurs devant 3 000 personnes. Cent ans plus tard, le 23 mai 2025, plus de 300 personnes, souvent descendants des victimes, se réunissent à Kérity et à Saint-Pierre : le pavillon noir flotte de nouveau en haut du sémaphore, et une plaque est dévoilée sur l'abri du Papa Poydenot.",
+      ],
+    },
+    {
       id: 'insolite',
       nav: 'Insolite',
       title: 'Anecdotes insolites',
@@ -105,6 +118,26 @@ export default {
           text: "Sous l'Occupation, les soldats allemands s'installent dans le phare en 1940. À la fin de l'été 1943, ils y placent des explosifs. L'optique est mise à l'abri, mais la menace n'est jamais exécutée, et ils partent en juin 1944.",
         },
         {
+          title: 'Un mémorial dans la salle d\'honneur',
+          text: "Le 8 août 1926, jour de la fête des Cormorans, le journal « Le Matin » remet un mémorial aux marins de Penmarc'h. Ce sont les sauveteurs survivants du naufrage du 23 mai 1925 qui le portent jusqu'à la salle d'honneur du phare d'Eckmühl.",
+        },
+        {
+          title: 'La route des deux phares emportée',
+          text: "Dans la nuit du 8 au 9 janvier 1924, une tempête et un raz de marée ravagent Penmarc'h. La presse parisienne décrit les champs entre Penmarc'h, Saint-Pierre et Saint-Guénolé changés en lac, et note que « la route entre l'ancien et le nouveau phare est défoncée ».",
+        },
+        {
+          title: 'Le phare et les rochers, l\'excursion obligée',
+          text: "Dès la fin du XIXe siècle, les touristes arrivés en train à Quimper font le voyage jusqu'à la pointe : à Penmarc'h, il faut visiter le phare d'Eckmühl et les rochers de Saint-Guénolé, rendus célèbres par le drame de 1870.",
+        },
+        {
+          title: 'Une fresque au pied de la tour',
+          text: "Lève aussi les yeux sur les murs de l'enceinte : une fresque monumentale y a été peinte en 1997. Son histoire est racontée dans l'un des courts métrages « Penmarc'h, d'hier et d'aujourd'hui » proposés par la commune.",
+        },
+        {
+          title: 'Une date erronée sur la carte postale',
+          text: "Une ancienne carte postale du lieu du naufrage, conservée par Dastum, porte la légende « Catastrophe du 25 mai 1925, à cet endroit 27 marins furent noyés ». La date est fausse : le drame a bien eu lieu le 23 mai, comme le rappellent la chronique de l'époque et la commune.",
+        },
+        {
           title: 'Au cinéma et en bande dessinée',
           text: "Son escalier apparaît dans Un long dimanche de fiançailles en 2004. Et son nom a inspiré celui de la capitale imaginaire des bandes dessinées Lanfeust de Troy, où le phare apparaît sur la dernière planche du premier album.",
         },
@@ -116,8 +149,12 @@ export default {
     { year: '1835', text: 'Mise en service du phare de Penmarc\'h.' },
     { year: '1892', text: 'La marquise de Blocqueville lègue 300 000 francs.' },
     { year: '1897', text: 'Inauguration le 17 octobre.' },
-    { year: '1901', text: 'Le phare le plus puissant du monde, avec le Créac\'h.' },
+    { year: '1901', text: 'Le phare le plus puissant du monde, avec le Créac\'h ; création de la station de sauvetage de Saint-Pierre.' },
+    { year: '1924', text: 'Dans la nuit du 8 au 9 janvier, le raz de marée défonce la route entre l\'ancien et le nouveau phare.' },
+    { year: '1925', text: 'Le 23 mai, naufrage au large de Kérity et Saint-Pierre : 27 morts, dont 15 sauveteurs.' },
+    { year: '1997', text: 'Une fresque monumentale est peinte sur les murs de l\'enceinte.' },
     { year: '2007', text: 'Départ des derniers gardiens, le 19 octobre ; premier championnat de montée.' },
+    { year: '2025', text: 'Le 23 mai, commémoration du centenaire du naufrage à Kérity et Saint-Pierre.' },
   ],
   archives: [
     {
@@ -174,13 +211,32 @@ export default {
       page: 'https://commons.wikimedia.org/wiki/File:Les_%C3%A9tocs_vues_de_Kerity_(9618139701).jpg',
     },
   ],
-  videos: [],
+  videos: [
+    {
+      title: 'Centenaire du naufrage du 23 mai 1925',
+      caption: 'La commémoration du centenaire à Kérity et Saint-Pierre, filmée pour la commune de Penmarc\'h.',
+      embed: 'https://www.youtube-nocookie.com/embed/TWifKnwScrk',
+      page: 'https://www.youtube.com/watch?v=TWifKnwScrk',
+      poster: 'https://i.ytimg.com/vi/TWifKnwScrk/hqdefault.jpg',
+    },
+  ],
   practical: [
     { icon: 'hike', title: 'Visite', text: 'Le phare se visite (entrée payante) : 307 marches jusqu\'à la lanterne.' },
+    { icon: 'ticket', title: 'Papa Poydenot', text: "Tout près du phare, l'abri du canot de sauvetage Papa Poydenot se visite librement en saison (en 2026 : du 1er avril au 30 septembre, de 14 h à 18 h), avec une exposition sur les naufrages et les sauveteurs de Penmarc'h. Vérifie les dates avant de venir." },
     { icon: 'warn', title: 'Rochers', text: 'Les rochers de la pointe sont glissants et balayés par les vagues : restez à distance par gros temps.' },
   ],
   sources: [
     { label: "Wikipédia : Phare d'Eckmühl", url: "https://fr.wikipedia.org/wiki/Phare_d%27Eckm%C3%BChl" },
+    { label: "Commune de Penmarc'h : naufrage du 23 mai 1925, 300 personnes à la commémoration centenaire", url: 'https://www.penmarch.bzh/naufrage-du-23-mai-1925-commemoration/' },
+    { label: "Commune de Penmarc'h : naufrage du 23 mai 1925, la commémoration du centenaire (récit extrait de Serge Duigou)", url: 'https://www.penmarch.bzh/naufrage-23-mai-1925-annonce-commemoration/' },
+    { label: "Commune de Penmarc'h : discours du maire Jean-Paul Stanzel pour le centenaire du naufrage (PDF)", url: 'https://www.penmarch.bzh/wp-content/uploads/2025/06/naufrage-23-mai-1925-discours-jean-paul-stanzel.pdf' },
+    { label: "Commune de Penmarc'h : Papa Poydenot, visites de l'ancien canot de sauvetage", url: 'https://www.penmarch.bzh/evenements/papa-poydenot-visites/' },
+    { label: "Commune de Penmarc'h : Penmarc'h, d'hier et d'aujourd'hui (courts métrages)", url: 'https://www.penmarch.bzh/penmarch-hier-et-aujourdhui/' },
+    { label: "Saint-Guénolé par les champs et par les grèves : chronologie de l'année 1924", url: 'https://saint-guenole.net/1924-2/' },
+    { label: "Saint-Guénolé par les champs et par les grèves : chronologie de l'année 1925", url: 'https://saint-guenole.net/1925-2/' },
+    { label: "Saint-Guénolé par les champs et par les grèves : chronologie de l'année 1926", url: 'https://saint-guenole.net/1926-2/' },
+    { label: 'Saint-Guénolé par les champs et par les grèves : les rochers de Saint-Guénolé', url: 'https://saint-guenole.net/rochers-de-saint-guenole/' },
+    { label: "Dastum : « Penmarch Kérity : catastrophe du 25 mai 1925, à cet endroit 27 marins furent noyés » (carte postale)", url: 'https://www.dastum.bzh/notice/penmarch-kerity-catastrophe-du-25-mai-1925-a-cet-endroit-27-marins-furent-noyes/' },
     { label: "Archives nationales (F/14) : plans du phare d'Eckmühl, via Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:Phare_d%27Eckm%C3%BChl_-_plans.jpg" },
   ],
   pois: [],
