@@ -5573,3 +5573,8 @@ details.sources[open] > summary { margin-bottom: 8px; }
   .mfilters--panel .tag.mf-want svg, .mfilters--panel .tag.mf-done svg { color: currentColor !important; stroke: currentColor !important; }
   .mfilters--panel .tag.mf-want.is-on svg { fill: currentColor; }
 }
+/* Mobile, cartes photo du panneau (mode moyen) : écart titre / sous-titre et médaille réduit de moitié */
+@media (max-width: 899px) {
+  .rail-wrap:not(.is-list) .rail .place-card h3 .pc-title { height: auto !important; min-height: 0 !important; line-height: 1.2 !important; padding: 0 !important; }
+  .rail-wrap:not(.is-list) .rail .place-card .pc-meta { margin-top: 0 !important; }
+}
