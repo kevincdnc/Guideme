@@ -26,7 +26,7 @@ export default {
   facts: [
     { value: '1959', label: 'inauguration de la réserve, le 14 juin', short: 'création' },
     { value: '50 ha', label: 'de falaises, d\'îlots et de landes protégés', short: 'protégés' },
-    { value: '8', label: 'espèces d\'oiseaux de mer nicheuses', short: 'oiseaux de mer' },
+    { value: '8', kicker: 'Biodiversité', label: 'espèces d\'oiseaux de mer nicheuses', short: 'oiseaux de mer' },
   ],
   funFact: {
     title: 'Des moutons au service des oiseaux',

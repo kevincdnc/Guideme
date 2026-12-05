@@ -48,7 +48,9 @@ function buildBlocks(place) {
 const RATES = [1, 1.25, 1.5, 0.85];
 
 // Icône de chaque compteur, devinée d'après la valeur et le libellé (ou f.icon si précisé)
-const isDate = (v) => /^(\d{3,4}|[IVX]+e s\.)$/.test(v);
+// Une année (1000-2099, « v. 1450 ») ou un siècle (« XIe s. », « IIe-IVe s. ») ; un nombre à 3 chiffres n'est pas
+// une date (« 300 tonneaux », « 397 marches »)
+const isDate = (v) => /^((v\. ?)?(1\d{3}|20\d{2})|[IVX]+e(-[IVX]+e)? s\.)$/.test(v);
 // Bulle d'info d'un compteur : f.info si précisé, sinon la ligne correspondante de la carte d'identité du phare
 function factInfo(place, f) {
   if (f.info) return f.info;
@@ -64,18 +66,19 @@ function factInfo(place, f) {
 }
 
 // Libellé court, au-dessus du chiffre clé (« Allumage », « Hauteur », « Portée »…)
-function factKicker(f) {
+function factKicker(f, place) {
   const l = f.label.toLowerCase();
-  const rules = [[/allumage|mise en service|inauguration/, 'Allumage'], [/achèvement/, 'Achèvement'],
-    [/construction/, 'Construction'], [/portée/, 'Portée'], [/hauteur/, 'Hauteur'], [/altitude/, 'Altitude'], [/courant/, 'Courant'],
-    [/âge/, 'Âge'], [/première mention/, 'Première mention'], [/premier récit/, 'Premier récit'], [/découverte/, 'Découverte'],
-    [/classée|classement/, 'Classement'], [/naufrage|coule/, 'Naufrage'], [/grève/, 'Grève'], [/remparts/, 'Remparts'], [/gardien/, 'Gardiens'],
+  const moyenAge = /moyen âge/.test(l);
+  const rules = [[/en breton|le nom de/, 'Le nom'], [/allumage|mise en service/, 'Allumage'], [/inauguration/, place?.lighthouse ? 'Allumage' : 'Inauguration'], [/achèvement/, 'Achèvement'],
+    [/construction/, 'Construction'], [/portée/, 'Portée'], [/longueur|de long\b/, 'Longueur'], [/de large\b/, 'Largeur'], [/hauteur/, 'Hauteur'], [/altitude/, 'Altitude'], [/courant/, 'Courant'],
+    [/âge/, moyenAge ? null : 'Âge'], [/chantier/, 'Chantier'], [/tempête|submerge/, 'Tempête'], [/tonneaux/, 'Tonnage'], [/volées?\b/, 'Vol'], [/première mention/, 'Première mention'], [/premier récit/, 'Premier récit'], [/découverte/, 'Découverte'],
+    [/classée?|classement/, 'Classement'], [/naufrage|coule/, 'Naufrage'], [/grève/, 'Grève'], [/remparts/, 'Remparts'], [/gardien/, 'Gardiens'],
     [/bateaux/, 'Flottille'], [/sardines/, 'Pêche'], [/objets/, 'Fouilles'], [/moulins/, 'Moulins'], [/troménie/, 'Troménie'], [/de terre/, 'Superficie'],
     [/gauguin/, 'Gauguin'], [/galette/, 'Galette'], [/conserverie/, 'Conserverie'], [/sauvetage/, 'Sauvetage'], [/ville/, 'Statut'], [/de gaulle|rallient/, 'Résistance'],
     [/du guesclin|anglais/, 'Reconquête'], [/label/, 'Label']];
-  const hit = rules.find(([rx]) => rx.test(l));
+  const hit = rules.find(([rx, k]) => k && rx.test(l));
   if (hit) return hit[1];
-  return ({ calendar: 'Date', ruler: 'Hauteur', beam: 'Portée', users: 'Personnes', area: 'Superficie', hourglass: 'Âge', wave: 'Courant', route: 'Distance', stairs: 'Marches' })[f.icon || factIcon(f)] || 'Le chiffre';
+  return ({ calendar: 'Date', ruler: 'Hauteur', beam: 'Portée', users: 'Personnes', area: 'Superficie', hourglass: 'Âge', wave: 'Courant', route: 'Distance', stairs: 'Marches', film: 'Cinéma' })[f.icon || factIcon(f)] || 'Le chiffre';
 }
 
 function factIcon(f) {
@@ -86,9 +89,9 @@ function factIcon(f) {
   if (/marche/.test(l)) return 'stairs';
   if (/portée/.test(l)) return 'beam';
   if (/nœud/.test(v)) return 'wave';
-  if (/km²|m²/.test(v)) return 'area';
+  if (/km²|m²|\d\s?ha$/.test(v)) return 'area';
   if (/\d\s?m$/.test(v) || /hauteur|altitude/.test(l)) return 'ruler';
-  if (/\bans?\b|âge/.test(l) || /ans$/.test(v)) return 'hourglass';
+  if (/\bans?\b/.test(l) || (/âge/.test(l) && !/moyen âge/.test(l)) || /ans$/.test(v)) return 'hourglass';
   if (/film|tournage/.test(l)) return 'film';
   if (/km/.test(v)) return 'route';
   return 'spark';
@@ -1281,7 +1284,7 @@ export default function Guide({ place: lite, onClose, variant = 'panel' }) {
             <dl className={`keyfigs keyfigs--n${Math.min(place.facts.length, 3)}`} aria-label="Chiffres clés">
               {place.facts.slice(0, 3).map((f, i) => (
                 <div key={f.label} className={`keyfig keyfig--${f.icon || factIcon(f)} ${isDate(f.value) ? 'is-date' : ''} ${String(f.value).length > 5 ? 'is-long' : ''}`}>
-                  <dt><small className="keyfig-kicker">{f.kicker || factKicker(f)}</small>{f.value}</dt>
+                  <dt><small className="keyfig-kicker">{f.kicker || factKicker(f, place)}</small>{f.value}</dt>
                   {/* dans un <dl>, seuls <dt> et <dd> sont permis : décor et bulle d'info vont dans le <dd> (positionnés sur la carte) */}
                   <dd>
                     {f.label}

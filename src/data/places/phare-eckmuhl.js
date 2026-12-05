@@ -51,7 +51,7 @@ export default {
     { medal: 'or', scope: 'Monde', title: 'Le phare le plus puissant du monde en 1901', text: 'À égalité avec le Créac\'h, à Ouessant.', more: "Électrifié dès sa mise en service, le phare fonctionne d'abord grâce à des machines à vapeur qui brûlent 125 tonnes de charbon par an. En 1901, avec le phare du Créac'h, à Ouessant, c'est le phare le plus puissant du monde. Son feu porte aujourd'hui à 23,5 milles." },
     { medal: 'or', scope: 'France', title: 'Le premier phare de France à deux optiques', text: 'Un faisceau plus puissant pour la même électricité.', more: "La lanterne de quatre mètres de diamètre abrite deux optiques jumelles, une première en France. Elles tournent sur un bain de 100 kilos de mercure et lancent un éclat toutes les cinq secondes." },
   ],
-  funFact: { title: '307 marches en 46 secondes', text: 'Le record du « Championnat du monde de l\'ascension du phare d\'Eckmühl » est de 46 s 54, établi en 2015.' },
+  funFact: { title: '290 marches en 46 secondes', text: 'Le record du « Championnat du monde de l\'ascension du phare d\'Eckmühl » est de 46 s 54, établi en 2015.' },
   sections: [
     {
       id: 'essentiel',

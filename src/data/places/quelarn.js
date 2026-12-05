@@ -29,7 +29,7 @@ export default {
   facts: [
     { value: '55 m', label: 'longueur du cairn, pour environ 10 m de large', short: 'cairn' },
     { value: '6', label: 'chambres funéraires compartimentées, ouvertes plein sud', short: 'chambres' },
-    { value: '1 500 m³', label: 'jusqu\'à 1 500 m³ de pierres emportés par les carriers du Moyen Âge', short: 'pierres pillées' },
+    { value: '1 500 m³', kicker: 'Pillage', label: 'de pierres, au plus, emportés par les carriers du Moyen Âge', short: 'pierres pillées' },
   ],
   funFact: {
     title: 'Vingt-sept chambres à ciel ouvert',
@@ -83,7 +83,7 @@ export default {
       anecdotes: [
         { title: 'La Garenne des Korrigans', text: "On appelait l'endroit Goarem ar C'Horriged, la « Garenne des Korrigans ». Selon la tradition, les lutins y vivaient. La légende vient peut-être de ce qu'il fallait ramper pour entrer dans les étroits couloirs : un passage taillé pour des korrigans." },
         { title: 'Le lieu des renards', text: "En 1851, Armand du Châtellier proposait de voir dans le nom de Quélarn le breton ker-leern, « le lieu des renards ». Une étymologie à prendre avec prudence." },
-        { title: 'Une carrière préhistorique', text: "Au Moyen Âge, les paysans ont exploité le cairn comme une carrière, emportant jusqu'à 1 500 m³ de pierres." },
+        { title: 'Un cairn devenu carrière', text: "Au Moyen Âge, les paysans ont exploité le cairn comme une carrière, emportant jusqu'à 1 500 m³ de pierres." },
         { title: 'Un dolmen qui n\'en est pas un', text: "Au XIXe siècle, on voyait à Quélarn un « dolmen ». En réalité, c'est le couloir de la chambre B, le seul qui ait gardé sa dalle de couverture. Les autres chambres étaient-elles couvertes de grandes dalles ou de voûtes en encorbellement ? Les fouilles n'ont pas permis de le dire." },
         { title: 'Des feux de 7 000 ans', text: "Des charbons de bois trouvés avec les pierres de calage d'une fosse ont été datés d'environ 7 000 ans avant le présent, une époque antérieure à la construction du cairn : des chasseurs-cueilleurs du Mésolithique fréquentaient peut-être déjà le lieu." },
         { title: 'Une porte de granite ?', text: "À l'entrée du couloir de la chambre B, les fouilleurs ont trouvé une fosse garnie de plaquettes de granite posées de chant et à plat. Elle pourrait être le reste d'un dispositif de fermeture du couloir, mais sa fonction reste mystérieuse." },

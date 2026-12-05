@@ -27,8 +27,8 @@ export default {
     credit: 'Raphodon, CC BY-SA 3.0, Wikimedia Commons',
   },
   facts: [
-    { value: '280', label: 'bateaux et plus dans la collection, de la pirogue au bateau-usine', short: 'bateaux' },
-    { value: '2 800 m²', label: "d'expositions dans l'ancienne conserverie", short: "d'expositions" },
+    { value: '280', kicker: 'Collection', label: 'bateaux et plus dans la collection, de la pirogue au bateau-usine', short: 'bateaux' },
+    { value: '2 800 m²', kicker: 'Superficie', label: "d'expositions dans l'ancienne conserverie", short: "d'expositions" },
     { value: '1993', label: "inauguration du Port-musée, en mai", short: 'inauguration' },
   ],
   funFact: {

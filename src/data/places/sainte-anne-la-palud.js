@@ -32,7 +32,7 @@ export default {
   facts: [
     { value: '1548', label: 'date gravée sur le socle de la statue de sainte Anne', short: 'la statue' },
     { value: '1913', label: 'couronnement de la statue, le 31 août', short: 'couronnée' },
-    { value: '500', label: 'costumes bretons, jusqu\'à, à la procession du Grand Pardon', short: 'costumes' },
+    { value: '500', kicker: 'Costumes', label: 'costumes bretons, au plus, à la procession du Grand Pardon', short: 'costumes' },
     { value: '41 ha', label: 'de dunes protégées, environ 150 espèces végétales', short: 'les dunes' },
   ],
   funFact: {

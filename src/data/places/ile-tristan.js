@@ -29,7 +29,7 @@ export default {
   facts: [
     { value: '1118', label: "l'évêque de Quimper donne l'île aux moines de Marmoutier", short: 'le prieuré' },
     { value: '1595', label: 'le brigand La Fontenelle fait de l\'île son repaire', short: 'La Fontenelle' },
-    { value: '158', label: "espèces végétales recensées sur environ 7 hectares", short: 'espèces végétales' },
+    { value: '158', kicker: 'Biodiversité', label: "espèces végétales recensées sur environ 7 hectares", short: 'espèces végétales' },
   ],
   funFact: {
     title: "L'île qui payait le prêtre de Sein",
