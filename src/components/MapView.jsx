@@ -249,6 +249,54 @@ function drawPin(theme, typeKey, state) {
   });
 }
 
+// État XS (mobile, 100 % et moins) : point de 8 px de la couleur de l'état, contour noir de 2 px
+const XS_PX = 12; // 8 px de couleur + 2 px de contour de chaque côté
+function drawDot(state) {
+  const r = 2; const c = document.createElement('canvas'); c.width = c.height = XS_PX * r;
+  const ctx = c.getContext('2d'); ctx.scale(r, r);
+  ctx.beginPath(); ctx.arc(XS_PX / 2, XS_PX / 2, XS_PX / 2, 0, Math.PI * 2); ctx.fillStyle = '#111'; ctx.fill();
+  ctx.beginPath(); ctx.arc(XS_PX / 2, XS_PX / 2, 4, 0, Math.PI * 2); ctx.fillStyle = state === 'v' ? '#16a34a' : state === 'w' ? '#FFB900' : '#fff'; ctx.fill();
+  return { width: c.width, height: c.height, data: ctx.getImageData(0, 0, c.width, c.height).data };
+}
+
+// Pins trop proches : seul le pin d'une ville ou d'un village se décale (le monument, lui, est à sa place exacte).
+// À chaque niveau de zoom, la ville s'écarte des autres lieux, à l'opposé d'eux, juste assez pour que les pins
+// ne se chevauchent plus (diamètre du pin + 2 px) ; le décalage diminue en zoomant et disparaît quand les lieux
+// sont assez éloignés à l'écran.
+const metersPerPx = (z, lat) => (156543.034 * Math.cos((lat * Math.PI) / 180)) / 2 ** (z + 1); // tuiles de 512 px
+function pinOffsets(places, zooms, diamAt) {
+  const pts = places.filter((p) => p.available);
+  const towns = pts.filter((p) => p.tags?.includes('ville'));
+  const others = pts.filter((p) => !p.tags?.includes('ville'));
+  // position en mètres (est, sud) d'un lieu par rapport à la ville
+  const rel = (t, o) => [(o.coords[0] - t.coords[0]) * 111320 * Math.cos((t.coords[1] * Math.PI) / 180), -(o.coords[1] - t.coords[1]) * 110540];
+  // plus petit déplacement (px), dans la direction u, qui libère tous les lieux voisins au zoom z
+  const shift = (t, u, z) => {
+    const need = diamAt(z) + 2; const mpp = metersPerPx(z, t.coords[1]);
+    const near = others.map((o) => rel(t, o).map((v) => v / mpp)).filter(([x, y]) => Math.hypot(x, y) < need * 4);
+    let k = 0;
+    while (k < need * 4 && near.some(([x, y]) => Math.hypot(u[0] * k - x, u[1] * k - y) < need)) k += 0.5;
+    return k;
+  };
+  // Direction FIXE pour chaque ville (le pin glisse toujours du même côté) : parmi 16 directions,
+  // celle qui demande le plus petit décalage sur l'ensemble des zooms
+  const DIRS = Array.from({ length: 16 }, (_, i) => [Math.sin((i * Math.PI) / 8), -Math.cos((i * Math.PI) / 8)]);
+  const dir = {};
+  towns.forEach((t) => {
+    let best = null; let bestCost = Infinity;
+    DIRS.forEach((u) => { const cost = zooms.reduce((sum, z) => sum + shift(t, u, z), 0); if (cost < bestCost - 0.01) { bestCost = cost; best = u; } });
+    if (bestCost > 0) dir[t.id] = best;
+  });
+  return zooms.map((z) => {
+    const out = {};
+    Object.entries(dir).forEach(([id, u]) => {
+      const k = shift(towns.find((t) => t.id === id), u, z);
+      if (k > 0) out[id] = [Math.round(u[0] * k * 10) / 10, Math.round(u[1] * k * 10) / 10];
+    });
+    return out;
+  });
+}
+
 function markerEl(place, onSelect, onToggleVisited, onToggleWanted, onOpenPlace, typeFilter) {
   const el = document.createElement('button');
   el.type = 'button';
@@ -659,8 +707,8 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         const k = Math.max(0, Math.min(1, (pct - 1.2) / (3 - 1.2)));
         box.current.style.setProperty('--mk', (1 + 0.6 * k * k * (3 - 2 * k)).toFixed(3));
         box.current.style.setProperty('--zp', pct.toFixed(3)); // niveau de zoom relatif (1 = vue par défaut)
-        // Mobile : repères plus petits, de 30 % jusqu'à 100 % de zoom, de 15 % au-delà (mêmes valeurs que la couche des pins)
-        box.current.style.setProperty('--pin-k', window.innerWidth < 900 ? (pct <= 1.01 ? '0.7' : '0.85') : '1');
+        // Mobile : repères plus petits, de 30 % jusqu'à 200 % de zoom (tailles XS et S), de 15 % au-delà (comme la couche des pins)
+        box.current.style.setProperty('--pin-k', window.innerWidth < 900 ? (pct <= 2 ? '0.7' : '0.85') : '1');
       }
       if (!box.current.__raf) box.current.__raf = requestAnimationFrame(() => { box.current.__raf = 0; const zz = m.getZoom(); onZoomRef.current?.({ z: zz, z0: box.current.__z0 ?? zz }); });
       // Anciennes classes (styles existants)
@@ -670,7 +718,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     m.on('zoom', onZoom);
     m.once('load', () => {
       // Vue par défaut = 100 % ; on ne peut pas dézoomer en dessous de 70 %
-      m.__home = { center: m.getCenter(), zoom: m.getZoom() };
+      m.__home = { center: m.getCenter(), zoom: m.getZoom() }; m.__pinTheme?.(stateRef.current.theme); // tailles et décalages calés sur la vraie vue 100 %
       // Vue de départ : 110 % sur ordinateur (100 % reste la référence de l'indicateur de zoom).
       // On entre « dans les nuages » à 100 % puis une courte animation amène à 110 % (m.__intro).
       const desk = window.innerWidth >= 900;
@@ -798,6 +846,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       const mk = new maplibregl.Marker({ element: markerEl(p, (x) => onSelectRef.current(x, true), (x) => onToggleRef.current?.(x), (x) => onWantRef.current?.(x), (x) => onOpenRef.current?.(x), stateRef.current.typeFilter), anchor: 'bottom' })
         .setLngLat(p.coords).addTo(m);
       const el = mk.getElement();
+      if (p.tags?.includes('ville')) mk.setOffset(m.__offsetAt(id));
       el.setAttribute('aria-label', `${p.shortTitle}${p.available ? '' : ' (bientôt disponible)'}`);
       const st = stateRef.current;
       const v = !!st.visited?.includes(id);
@@ -816,6 +865,16 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       m.__syncPins?.();
       return mk;
     };
+    // décalage courant d'un lieu (interpolé entre les niveaux calculés), appliqué aux repères « page »
+    m.__offsetAt = (id) => {
+      const t = m.__pinOff; if (!t) return [0, 0];
+      const z = m.getZoom(); const { zs, offs } = t;
+      let i = zs.findIndex((x) => x >= z); if (i < 0) return offs[offs.length - 1][id] || [0, 0]; if (i === 0) return offs[0][id] || [0, 0];
+      const a = offs[i - 1][id] || [0, 0]; const b = offs[i][id] || [0, 0]; const k = (z - zs[i - 1]) / (zs[i] - zs[i - 1]);
+      return [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k];
+    };
+    m.__offsetMarkers = () => Object.entries(markers.current).forEach(([id, mk]) => { if (byId[id]?.tags?.includes('ville')) { const [x, y] = m.__offsetAt(id); mk.setOffset([x, y]); } });
+    m.on('zoom', () => m.__offsetMarkers());
     m.__release = (id) => { const mk = markers.current[id]; if (!mk) return; mk.remove(); delete markers.current[id]; m.__syncPins?.(); };
     // Couche des pins : thème (BD ou icônes), état (visité, to-do), filtre (catégories), opacité (aperçus)
     const pinData = () => ({ type: 'FeatureCollection', features: places.filter((p) => p.available).map((p) => ({ type: 'Feature', geometry: { type: 'Point', coordinates: p.coords },
@@ -839,11 +898,30 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       const h = m.__home?.zoom ?? 7.4;
       const base = theme === 'bd' ? (window.innerWidth < 900 ? 0.773 : 0.8) : (window.innerWidth < 900 ? 1.207 : 0.875); // mobile : +15 % puis +20 % // = tailles des repères « page »
       const [lo, hi] = theme === 'bd' ? [0.7, 0.95] : [0.6, 0.92];
-      m.setLayoutProperty('gm-pins', 'icon-image', ['concat', theme === 'bd' ? 'bd' : 'app', '-', ['get', 'type'], '-', ['get', 'st']]);
-      // mobile : -30 % jusqu'à 100 % de zoom, -15 % au-delà
-      m.setLayoutProperty('gm-pins', 'icon-size', window.innerWidth < 900
-        ? ['interpolate', ['linear'], ['zoom'], h + 0.014, lo * base * 0.7, h + 0.03, lo * base * 0.85, h + 0.64, hi * base * 0.85]
-        : ['interpolate', ['linear'], ['zoom'], h, lo * base, h + 0.64, hi * base]);
+      const mobile = window.innerWidth < 900;
+      // Mobile : XS (point) jusqu'à 100 %, S de 101 à 200 %, taille normale au-delà de 200 %
+      const zx = h + Math.log2(1.005);
+      const S = lo * base * 0.7; const L = hi * base * 0.85;
+      const stops = mobile ? [[zx - 0.001, 1], [zx, S], [h + 1, S], [h + 1.05, L]] : [[h, lo * base], [h + 0.64, hi * base]];
+      const sizeAt = (z) => { if (z <= stops[0][0]) return stops[0][1]; for (let i = 1; i < stops.length; i++) { const [z1, v1] = stops[i]; const [z0, v0] = stops[i - 1]; if (z <= z1) return v0 + ((v1 - v0) * (z - z0)) / (z1 - z0); } return stops[stops.length - 1][1]; };
+      const isXs = (z) => mobile && z < zx;
+      const diamAt = (z) => (isXs(z) ? XS_PX : (theme === 'bd' ? 44 : 36) * sizeAt(z));
+      const pinImg = ['concat', theme === 'bd' ? 'bd' : 'app', '-', ['get', 'type'], '-', ['get', 'st']];
+      m.setLayoutProperty('gm-pins', 'icon-image', mobile ? ['step', ['zoom'], ['concat', 'xs-', ['get', 'st']], zx, pinImg] : pinImg);
+      m.setLayoutProperty('gm-pins', 'icon-size', ['interpolate', ['linear'], ['zoom'], ...stops.flat()]);
+      PIN_STATES.forEach((st) => { if (!m.hasImage(`xs-${st}`)) m.addImage(`xs-${st}`, drawDot(st), { pixelRatio: 2 }); });
+      // Décalage des villes trop proches d'un autre lieu (en px écran, converti dans l'unité de icon-offset)
+      const z0 = m.getMinZoom(); const zs = [];
+      for (let z = z0; z <= h + 6; z += 0.25) zs.push(+z.toFixed(3));
+      if (mobile) zs.push(zx - 0.001, zx);
+      zs.sort((a, b) => a - b);
+      const offs = pinOffsets(places, zs, diamAt);
+      m.__pinOff = { zs, offs };
+      const at = (i, f) => { const ids = Object.keys(offs[i]); return ids.length ? ['match', ['get', 'id'], ...ids.flatMap((id) => [id, ['literal', f(offs[i][id], zs[i])]]), ['literal', f([0, 0], zs[i])]] : ['literal', f([0, 0], zs[i])]; };
+      const curve = (f) => ['interpolate', ['linear'], ['zoom'], ...zs.flatMap((z, i) => [z, at(i, f)])];
+      m.setLayoutProperty('gm-pins', 'icon-offset', curve(([x, y], z) => [x / sizeAt(z), y / sizeAt(z)]));
+      m.setLayoutProperty('gm-pins', 'text-offset', curve(([x, y]) => [x / 12, 1.6 + y / 12]));
+      m.__offsetMarkers?.();
       const types = [...new Set([...places.map((p) => pinType(p)), ...Object.values(FILTER_TYPE)])];
       types.forEach((t) => PIN_STATES.forEach((st) => {
         const name = `${theme === 'bd' ? 'bd' : 'app'}-${t}-${st}`;
