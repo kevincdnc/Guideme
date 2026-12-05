@@ -38,7 +38,7 @@ export default {
     { value: '26+', label: 'films tournés depuis 1921' },
   ],
   // Ancienne médaille « Le seul nemeton encore visible » retirée (déc. 2026) : c'est une hypothèse, pas un fait vérifié.
-  // Son contenu est repris dans la section sur la Troménie, avec la nuance.
+  // Elle est reprise en légende (« Le bois sacré des druides ») et nuancée dans la section sur la Troménie.
   records: [],
   funFact: { title: 'Polanski a fait enterrer les fils', text: 'Pour le tournage de Tess (1979), tous les réseaux électriques et téléphoniques du village ont été enterrés. Ils le sont restés. Selon l\'office de tourisme, les travaux, commencés rue Saint-Maurice, ont été en partie financés par Roman Polanski.' },
   sections: [
@@ -267,6 +267,17 @@ export default {
   ],
   // Légendes & contes : récits transmis, à part des faits historiques (sources anciennes citées)
   legends: [
+    {
+      kind: 'Croyance',
+      title: 'Le bois sacré des druides',
+      paragraphs: [
+        "On raconte qu'avant saint Ronan, la forêt du Névet abritait un nemeton, un bois sacré où officiaient les druides. Son enceinte aurait formé un grand quadrilatère d'une douzaine de kilomètres de tour, rythmé par douze points remarquables, peut-être les douze mois de l'année celtique.",
+        "La Troménie suivrait encore aujourd'hui le tour de ce sanctuaire : en marchant derrière les bannières, les pèlerins mettraient leurs pas dans ceux des Gaulois.",
+      ],
+      truth: "C'est une hypothèse de l'ethnologue Donatien Laurent, pas un fait établi. Elle s'appuie sur le nom du Névet, rapproché du gaulois *nemeto-, « sacré », et sur le tracé de la Troménie. Aucun vestige du sanctuaire n'a été retrouvé sur le terrain. Cette idée figurait auparavant en médaille (« le seul nemeton encore visible »), retirée faute de preuve.",
+      teller: 'Donatien Laurent, travaux sur la Troménie (1980-1989)',
+      source: { label: 'Wikipédia : Troménie de Locronan', url: 'https://fr.wikipedia.org/wiki/Trom%C3%A9nie_de_Locronan' },
+    },
     {
       kind: 'Légende',
       title: 'Keban et la corne du buffle',

@@ -16,3 +16,7 @@
   vont dans les anecdotes. Si un lieu n'a rien de tel, pas de `records` (le bloc ne s'affiche pas).
   Niveaux : `or` (unique au monde / en France, ou fait majeur), `argent` (remarquable),
   `bronze` (notable).
+- **Information non établie** (hypothèse, tradition, chiffre ou date invérifiable) : ne pas la supprimer
+  ni la présenter comme un fait. La garder en anecdote ou en légende (`legends`, selon le plus approprié),
+  avec ce qu'on en sait vraiment dans le champ `truth` ou dans le texte (« selon la tradition »,
+  « d'après l'hypothèse de… »), et sa source.
