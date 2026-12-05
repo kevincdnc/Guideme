@@ -29,7 +29,7 @@ export default {
   facts: [
     { value: '1870', label: 'une seule vague emporte cinq proches de l\'ancien préfet', short: 'le drame' },
     { value: '1923', label: 'ouverture du musée de la Préhistoire finistérienne, à deux pas', short: 'le musée' },
-    { value: '1924', label: 'la mer submerge les rues de Saint-Guénolé, 14 bateaux perdus', short: 'la tempête' },
+    { value: '1924', label: 'la mer submerge les rues de Saint-Guénolé, 11 bateaux démolis', short: 'la tempête' },
   ],
   funFact: {
     title: 'Des rochers baptisés par les enfants',
@@ -63,7 +63,7 @@ export default {
       nav: 'Les tempêtes',
       title: 'Quand la mer passe par-dessus',
       paragraphs: [
-        "Saint-Guénolé est l'un des endroits les plus exposés de la côte bretonne. Dans la nuit du 8 au 9 janvier 1924, une violente tempête combinée à une grande marée fait déborder la mer : l'eau envahit les rues du village sur près d'un mètre et quatorze bateaux sont perdus ou brisés.",
+        "Saint-Guénolé est l'un des endroits les plus exposés de la côte bretonne. Dans la nuit du 8 au 9 janvier 1924, une violente tempête combinée à une grande marée fait déborder la mer : l'eau envahit les rues du village sur près d'un mètre, et onze bateaux de Saint-Guénolé sont démolis (quatorze selon d'autres sources).",
         "Les tempêtes de l'hiver 2014, en particulier celles du 1er janvier et du 5 février, ont rappelé ce danger : les vagues ont de nouveau déferlé par-dessus les rochers, sous l'œil des photographes.",
         "Ces jours-là, le spectacle se regarde de loin. Les vagues les plus grosses arrivent par séries, souvent après plusieurs minutes de calme apparent : c'est exactement ce qui piège les imprudents.",
         "Les journaux de 1924 racontent la nuit du raz de marée : la grande jetée submergée en un instant, des barques « jetées là en pleine rue comme fétus », des chevaux dans l'eau jusqu'au poitrail sur la route de Kérity, et l'eau qui monte « à la vitesse d'un cheval au trot ». Les dégâts sont énormes, mais il n'y a pas de victimes. Dans la foulée, la commune réclame un mur de défense entre Staviou et le rocher du Préfet ; en 1925-1926, un mur de 365 mètres est élevé derrière les rochers du nord du port pour protéger les maisons du Menez. Les marins le surnomment « ar c'hal gouez », la cale sauvage.",

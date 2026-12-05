@@ -85,7 +85,7 @@ export default {
       nav: 'Insolite',
       title: 'Anecdotes insolites',
       anecdotes: [
-        { title: 'Le premier Abri du marin', text: "C'est au Guilvinec que Jacques de Thézac ouvre, en mars 1900, le tout premier de ses « Abris du marin », des maisons où les pêcheurs pouvaient se réchauffer, lire et se retrouver sans passer par le café. D'autres suivront sur la côte bretonne ; le dernier sera construit à Saint-Guénolé, en 1952." },
+        { title: 'Le premier Abri du marin', text: "C'est au Guilvinec que Jacques de Thézac ouvre, le 18 février 1900, le tout premier de ses « Abris du marin », des maisons où les pêcheurs pouvaient se réchauffer, lire et se retrouver sans passer par le café. D'autres suivront sur la côte bretonne ; le dernier sera construit à Saint-Guénolé, en 1952." },
         { title: 'La Reine de la langoustine', text: "Dès 1926, Le Guilvinec élit une « Reine de la langoustine », couronnée lors de la fête du port. Bien avant le marketing, la langoustine avait déjà sa souveraine." },
         { title: 'Un hameau de 72 habitants', text: "En 1840, Le Guilvinec ne comptait que 72 habitants. Quarante ans plus tard, porté par la sardine et le chemin de fer, il était assez peuplé pour devenir une commune à part entière, détachée de Plomeur en 1880." },
                 { title: 'Un canot nommé « Karl Marx »', text: "Dans l'entre-deux-guerres, le port est un bastion ouvrier : la commune élit une municipalité communiste en 1935. L'une de ses figures, le patron pêcheur Marc Scouarnec, menait un canot baptisé « Karl Marx »." },
@@ -111,7 +111,7 @@ export default {
     { year: '1870', text: 'Les premières conserveries de sardines s\'installent sur le port.' },
     { year: '1880', text: 'Le Guilvinec devient une commune, détachée de Plomeur (décret du 6 avril).' },
     { year: '1896', text: 'Tempête du 24 septembre : six chaloupes et 44 hommes disparus.' },
-    { year: '1900', text: 'Jacques de Thézac ouvre au Guilvinec le premier Abri du marin.' },
+    { year: '1900', text: 'Le 18 février, Jacques de Thézac ouvre au Guilvinec le premier Abri du marin.' },
     { year: '1902-1903', text: 'La crise sardinière plonge le port dans la misère.' },
     { year: '1919', text: 'Le Guilvinec devient chef-lieu de quartier maritime : les bateaux sont immatriculés GV.' },
     { year: '1926', text: 'Grande grève des ouvrières des conserveries : « Pemp real a vo ».' },
