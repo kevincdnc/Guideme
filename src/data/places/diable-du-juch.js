@@ -6,6 +6,7 @@
 // Bulletin de la Société archéologique du Finistère, 1997, et Wikipédia (Le Juch : L. Le Guennec 1930, H. Friant,
 // Bleiz Nevet, L'Ouest-Éclair) comme base de départ.
 // Non accessible : le livret découverte du Juch (douarnenez-tourisme.com, fichier retiré, erreur 410).
+// Veille du 5 décembre 2026 : Office public de la langue bretonne (noms de lieux du Juch, 2005).
 import { C } from './media.js';
 
 export default {
@@ -101,6 +102,7 @@ export default {
         { title: 'Le vin clairet des barons', text: "Le puits du château a livré des pichets à bec venus de Saintonge, fabriqués entre 1250 et 1350. De quoi faire dire aux archéologues Pierre-Roland Giot et Jean-Laurent Monnier que les barons du Juch « devaient apprécier le vin clairet »." },
         { title: 'Des reliques venues de Rome', text: "La châsse d'argent renferme, avec un petit os de saint Maudez, des reliques de saint Fortunat et de saint Bénilde, rapportées de Rome par Clet de Jauréguy, recteur de Plouzané, et authentifiées par l'évêque de Quimper en juin 1690." },
         { title: "Les Diables du Juc'h", text: "Le club de football du village, créé en 1966, s'appelle les Diables du Juc'h, en hommage à la statue de l'église. En 2020, il a atteint le 4e tour de la Coupe de France." },
+        { title: 'Pourquoi un J ?', text: "En breton, on dit Ar Yeuc'h, avec un son « y ». Selon l'Office public de la langue bretonne, le mot est parent de yoc'h, « le tas, le monceau », et viendrait d'un vieux celtique *iukko- désignant la place forte perchée au-dessus d'un ruisseau. Le J français serait né d'une erreur de lecture : dans les actes médiévaux (Jugum en 1254, Juch en 1373), le j se prononçait « y ». Le c'h final, que le français ne sait pas dire, est devenu un « k »." },
         { title: 'Le baron à cheval', text: "Près de l'église, une statue équestre représente le baron du Juch. Elle est l'œuvre d'Hervé Goaer, sculpteur du village, en 1952 ; on lui doit aussi le groupe de sainte Anne et de la Vierge dans l'église, en 1941." },
       ],
     },
@@ -237,6 +239,7 @@ export default {
     },
   ],
   sources: [
+    { label: "Office public de la langue bretonne : noms de lieux du Juch, étude normative (2005), notice Ar Yeuc'h", url: 'https://www.fr.brezhoneg.bzh/include/viewFile.php?idtf=3437&path=e6%2F3437_739_Ar-Yeuc-h-2005.pdf' },
     { label: 'POP (Mérimée) : église Notre-Dame du Juch, PA00090014', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00090014' },
     { label: "POP (Palissy) : groupe sculpté de la Vierge et l'ange Gabriel, PM29000374", url: 'https://pop.culture.gouv.fr/notice/palissy/PM29000374' },
     { label: 'POP (Palissy) : verrière de la Crucifixion, PM29000375', url: 'https://pop.culture.gouv.fr/notice/palissy/PM29000375' },

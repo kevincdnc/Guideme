@@ -4,6 +4,7 @@
 // (2025), plaquettes 2020 et 2025, POP (Muséofile, notice M0200), Office de tourisme du Pays de Douarnenez
 // (catalogue groupes 2023, magazine), Ville de Douarnenez (guide du plaisancier, guide des ports 2026, programme des
 // Journées du patrimoine 2026), et Wikipédia (Port-musée, Port-Rhu, Treizour, Fêtes maritimes) comme base de départ.
+// Veille du 5 décembre 2026 : Ina (Region00454, éditions du Chasse-Marée), Office public de la langue bretonne (2005).
 import { C } from './media.js';
 
 export default {
@@ -112,6 +113,8 @@ export default {
         { title: 'Un langoustier trop cher à sauver', text: "Construit en 1959 à Camaret, le Notre-Dame de Rocamadour, 30 mètres et près de 300 tonneaux, était l'un des « Mauritaniens », ces langoustiers qui pêchaient au large de l'Afrique. Faute de pouvoir financer sa restauration, il a été déclassé puis déconstruit, comme l'a rapporté Ouest-France fin 2023." },
         { title: 'Le carnaval au musée', text: "D'avril 2026 à novembre 2027, l'exposition « Faire les Gras, le goût de la fête à Douarnenez » consacre le carnaval de la ville. Le ministère de la Culture lui a attribué le label « Exposition d'intérêt national », qui distingue en moyenne une quinzaine d'expositions par an." },
         { title: 'Une scénographie recyclée', text: "Le musée conçoit et fabrique lui-même toutes ses scénographies. Pour « Faire les Gras », les planches de bois de l'exposition précédente, « Au jardin des Hespérides », ont été transformées en podiums pour les mannequins." },
+        { title: 'Une revue dans un abri du marin', text: "En 1981, Michèle et Bernard Cadoret fondent à Douarnenez, sous forme de coopérative (Scop), les éditions du Chasse-Marée, du nom d'un bateau de pêche rapide des XVIIIe et XIXe siècles conçu pour avoir toujours une marée d'avance. Elles s'installent dans un lieu symbolique : un abri du marin construit en 1912 par l'Œuvre de Jacques de Thézac. Le Chasse-Marée organise les premiers rassemblements maritimes de Douarnenez et lance le concours « 100 bateaux pour les côtes de France » pour Brest 92, celui-là même qui a fait naître la chaloupe An Eostig." },
+        { title: 'Le port rouge ?', text: "En breton, on écrit Porzh Ru. Le z de porzh, « le port, l'anse », s'efface devant le r, d'où la prononciation « Poru », puis l'orthographe à la française Port-Rhu. Pour le second mot, l'Office public de la langue bretonne retient trois pistes : ruz, « rouge », prononcé ru en Cornouaille (l'avis du toponymiste Albert Deshayes), le français rue, ou le vieux mot ru, « ruisseau » : ce serait alors le port de la rivière." },
         { title: 'Un timbre pour le musée', text: "En 1988, trois ans après son ouverture, le Musée du bateau de Douarnenez a eu droit à son timbre-poste, dans la série touristique de La Poste." },
         { title: 'La partie immergée de l\'iceberg', text: "Ce que tu vois n'est qu'une petite partie de la collection : environ 250 bateaux grandeur nature, plus d'une centaine de maquettes et plus de 10 000 objets sont conservés dans les réserves. En 2025, 98 bateaux ont été transférés vers un nouvel abri à Guengat pour être mieux conservés." },
       ],
@@ -216,7 +219,15 @@ export default {
       page: "https://commons.wikimedia.org/wiki/File:Douarnenez-Port_Rhu-Ile_Tristan.JPG",
     },
   ],
-  videos: [],
+  videos: [
+    {
+      title: 'Les éditions du Chasse-Marée (2000)',
+      caption: "Archive de FR3 (Ina) : à Douarnenez, l'équipe du Chasse-Marée, fondé en 1981 par Michèle et Bernard Cadoret, collecte et publie la mémoire maritime.",
+      embed: 'https://fresques.ina.fr/ouest-en-memoire/export/player/Region00454',
+      page: 'https://fresques.ina.fr/ouest-en-memoire/fiche-media/Region00454/les-editions-du-chasse-maree.html',
+      poster: 'https://fresques.ina.fr/ouest-en-memoire/media/imagette/512x384/Region00454',
+    },
+  ],
   practical: [
     { icon: 'clock', title: 'Horaires', text: "En juillet et août, tous les jours de 10 h à 18 h. D'avril à juin et de septembre à début novembre, de 10 h à 12 h 30 et de 14 h à 18 h, fermé le lundi. De mi-février à début avril, seul le musée à quai ouvre, de 13 h 30 à 17 h 30. Fermeture annuelle de novembre à mi-février, sauf vacances de Noël. Les bateaux à flot peuvent fermer pour travaux : vérifie avant de venir." },
     { icon: 'info', title: 'Tarifs', text: "Billet unique musée et bateaux. À titre indicatif (2026) : adulte 11,50 €, réduit et 6-18 ans 5,50 €, famille 26 € en saison, un peu moins en basse saison. Le billet est valable toute la journée. Vérifie les tarifs sur port-musee.org avant de venir." },
@@ -265,6 +276,8 @@ export default {
     { label: 'Ville de Douarnenez : programme des Journées européennes du patrimoine 2026', url: 'https://www.port-musee.org/wp-content/uploads/2026/09/PROGRAMME-2026-BD.pdf' },
     { label: 'Ouest-France : le langoustier Notre-Dame-de-Rocamadour va être déclassé avant d\'être déconstruit (8 décembre 2023)', url: 'https://www.ouest-france.fr/bretagne/douarnenez-29100/a-douarnenez-le-langoustier-notre-dame-de-rocamadour-va-etre-declasse-avant-detre-deconstruit-622d0e7a-95e4-11ee-8a2a-714cfc9b0004' },
     { label: 'Ouest-France : ce musée en Finistère déplace près de 100 bateaux (8 septembre 2025)', url: 'https://www.ouest-france.fr/culture/patrimoine/pour-de-meilleures-conditions-de-conservation-ce-musee-en-finistere-deplace-pres-de-100-bateaux-18431790-8c97-11f0-9f3f-49e6e42c3bbc' },
+    { label: "Ina, L'Ouest en mémoire : les éditions du Chasse-Marée (FR3, 2000)", url: 'https://fresques.ina.fr/ouest-en-memoire/fiche-media/Region00454/les-editions-du-chasse-maree.html' },
+    { label: "Office public de la langue bretonne : noms de lieux de Douarnenez, étude normative (2005), notice Porzh Ru", url: 'https://www.fr.brezhoneg.bzh/include/viewFile.php?idtf=3442&path=55%2F3442_965_Douarnenez-2005.pdf' },
     { label: 'Wikipédia : Port-musée de Douarnenez', url: 'https://fr.wikipedia.org/wiki/Port-mus%C3%A9e_de_Douarnenez' },
     { label: 'Wikipédia : Port-Rhu', url: 'https://fr.wikipedia.org/wiki/Port-Rhu' },
     { label: 'Wikipédia : Treizour', url: 'https://fr.wikipedia.org/wiki/Treizour' },

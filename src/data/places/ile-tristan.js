@@ -4,7 +4,8 @@
 // Ville de Douarnenez (présentation, accès, biodiversité, maison de maître, Cora Laparcerie, jus de pommes),
 // Office de tourisme du Pays de Douarnenez, infobretagne (Douarnenez, La Ligue à Douarnenez d'après le chanoine Moreau,
 // Guy Eder de La Fontenelle), diocèse de Quimper (notice Douarnenez), YouTube (Voyages en récits), et Wikipédia (Île Tristan, Pen Duick)
-// comme base de départ.
+// comme base de départ. Veille du 5 décembre 2026 : Bulletins de la SAF 1905 (Bourde de La Rogerie) et 2007 (Chauris
+// et Peuziat, résumé), Office public de la langue bretonne (noms de lieux de Douarnenez, 2005).
 import { C } from './media.js';
 
 export default {
@@ -41,7 +42,7 @@ export default {
       title: "L'essentiel",
       paragraphs: [
         "Au fond de la baie de Douarnenez, à l'entrée de la ria du Port-Rhu, l'île Tristan mesure environ 450 mètres sur 250 et se trouve à quelque 300 mètres du rivage. Avec ses cyprès, son phare et ses grandes maisons blanches tournées vers Tréboul, elle se découvre depuis les quais et les plages de la ville.",
-        "C'est elle qui a donné son nom à Douarnenez : Douar an enez, « la terre de l'île », désignait les terres du continent qui dépendaient du prieuré fondé dans l'île au XIIe siècle. Grâce à son eau douce et à sa position, l'île a été habitée et fortifiée à presque toutes les époques.",
+        "C'est elle qui a donné son nom à Douarnenez : Douar an enez, « la terre de l'île », désignait les terres du continent qui dépendaient du prieuré fondé dans l'île au XIIe siècle. Grâce à son eau douce et à sa position, l'île a été habitée et fortifiée à presque toutes les époques. En breton, on dit Enez Tristan, mais aussi Ar Fort, « le fort », en souvenir des fortifications de La Fontenelle, selon l'Office public de la langue bretonne.",
         "Longtemps propriété privée et inaccessible, elle appartient au Conservatoire du littoral depuis 1995 et c'est la ville de Douarnenez qui l'entretient. Elle est classée au titre des sites depuis 1934. On y passe à pied par la cale du Guet à certaines marées basses, ou en visite guidée.",
       ],
     },
@@ -103,6 +104,10 @@ export default {
         { title: 'Le voilier de Cora', text: "Jacques Richepin naviguait sur des bateaux baptisés « Cora » en l'honneur de sa femme. En 1919, il achète un cotre dessiné par William Fife en 1898 et le rebaptise Cora V. Quelques propriétaires plus tard, ce voilier deviendra le célèbre Pen Duick, sur lequel Éric Tabarly a appris à naviguer." },
         { title: 'Légion d\'honneur et 350 convives', text: "Cora Laparcerie a dirigé quatre théâtres parisiens, dont le Mogador, rebaptisé un temps Théâtre Cora Laparcerie. Quand Édouard Herriot lui remet la Légion d'honneur, en 1926, un banquet de 350 personnes célèbre l'événement. C'est pourtant sur son île bretonne qu'elle venait se reposer." },
         { title: 'Le jus de pommes de l\'île', text: "Les pommes du verger sont ramassées chaque année par les agents municipaux, des familles de l'épicerie sociale, les enfants des accueils de loisirs et un atelier d'insertion. Le jus est servi dans les cantines de la ville et vendu lors des visites de l'île." },
+        { title: 'Le dîner dû au prieur', text: "En 1541, le prieur Allain Pencoet décrit tout ce que lui doit le bourg. Chaque bateau de Douarnenez, petit ou grand, lui paie cinq sous par an, et un moulin à vent lui rapporte environ cent sous. Surtout, chaque année, le dimanche qui suit la Saint-Michel, on lui doit un dîner pour lui et deux invités : bouilli, longe de bœuf, deux jambons aux choux, deux poules rôties, vin blanc et vin rouge « à suffire », servi dans une tasse d'argent. Mais gare : celui qui se lève de table avant la fin n'a plus droit ni à manger ni à boire." },
+        { title: 'Les reliques en procession', text: "Toujours selon l'aveu de 1541, le seigneur du manoir de Coatanaire devait, la veille de l'Ascension, porter en procession les reliques de l'église Saint-Jacques de Pouldavid jusqu'à l'île Tristan, puis les rapporter jusqu'à une croix du bourg de Douarnenez, en s'engageant à les rendre." },
+        { title: 'Une maison léguée aux moines', text: "En juillet 1264, l'évêque Guy et le chapitre de Quimper approuvent la décision de Guy Talaret, chanoine du Mans et de Quimper : les moines de Marmoutier lui avaient laissé pour sa vie les revenus de « la maison de l'île Saint-Tutuarn » ; à sa mort, elle leur reviendra libre de toutes charges, avec toutes les améliorations qu'il y aura faites." },
+        { title: 'Des pierres venues par la mer', text: "Les géologues Louis Chauris et Josick Peuziat ont examiné les pierres des bâtiments de l'île. À côté de la roche locale, une trondhjémite, et des micaschistes des environs, on y trouve des pierres venues de loin : le granite clair de Locronan, le kersanton de la rade de Brest, le granite de Lanhélin. L'île est pour eux un nouvel exemple de ces carrières insulaires bretonnes qui expédiaient leur production par mer." },
         { title: 'Un gardien à l\'année', text: "Un gardien réside sur l'île toute l'année. En journée, il croise les huit agents de l'antenne du Parc naturel marin d'Iroise, installée à l'étage de l'ancienne conserverie." },
       ],
     },
@@ -110,7 +115,9 @@ export default {
   timeline: [
     { year: 'âge du bronze', text: 'Premières traces de présence humaine : poignard et haches à ailerons.' },
     { year: '1118', text: "L'évêque Robert donne l'île de saint Tutuarn aux moines de Marmoutier ; un prieuré y est fondé." },
+    { year: '1264', text: "Le chanoine Guy Talaret lègue à Marmoutier la « maison de l'île Saint-Tutuarn »." },
     { year: '1353', text: 'Les partisans de Charles de Blois massacrent la garnison anglaise de l\'île.' },
+    { year: '1541', text: "Aveu du prieur Allain Pencoet, « prieur de l'isle Tristan et Douarnenez »." },
     { year: '1595', text: 'Guy Eder de La Fontenelle prend l\'île et en fait son repaire fortifié.' },
     { year: '1597', text: 'Siège royal du marquis de Sourdéac, du 25 mai à la fin août : l\'île tient.' },
     { year: '1602', text: 'La Fontenelle est roué en place de Grève, à Paris, le 27 septembre.' },
@@ -273,6 +280,9 @@ export default {
     { label: 'Infobretagne : Guy Eder de La Fontenelle', url: 'https://www.infobretagne.com/fontenelle.htm' },
     { label: 'Diocèse de Quimper et Léon : notice de Douarnenez (chapelles détruites)', url: 'https://www.diocese-quimper.fr/wp-content/uploads/2021/01/DOUARNEN.pdf' },
     { label: "YouTube, Voyages en récits : île Tristan, rencontre avec un ancien gardien et l'OFB", url: 'https://www.youtube.com/watch?v=3fV5sjzzpqg' },
+    { label: "A. Bourde de La Rogerie, « Le prieuré de Saint-Tutuarn ou de l'île Tristan » (actes de 1264 et aveu de 1541), Bulletin de la Société archéologique du Finistère, 1905", url: 'https://societe-archeologique.du-finistere.org/bulletin_article/saf1905_0402_0417.html' },
+    { label: "L. Chauris et J. Peuziat, « L'île Tristan à Douarnenez, examen pétrographique du bâti », Bulletin de la Société archéologique du Finistère, 2007, p. 115-123 (résumé)", url: 'https://societe-archeologique.du-finistere.org/bulletin/annee_2007.html' },
+    { label: "Office public de la langue bretonne : noms de lieux de Douarnenez, étude normative (2005), notice Enez Tristan", url: 'https://www.fr.brezhoneg.bzh/include/viewFile.php?idtf=3442&path=55%2F3442_965_Douarnenez-2005.pdf' },
     { label: 'Wikipédia : Île Tristan', url: 'https://fr.wikipedia.org/wiki/%C3%8Ele_Tristan' },
     { label: 'Wikipédia : Pen Duick (Cora V de Jacques Richepin)', url: 'https://fr.wikipedia.org/wiki/Pen_Duick' },
   ],

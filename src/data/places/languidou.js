@@ -3,6 +3,7 @@
 // de Plovan, d'après Couffon et Le Bars), Infobretagne (Plovan, et « La chapelle de Languidou » d'après
 // H. Pérennès, 1934, avec les registres et les archives départementales), Infobretagne (naufrages à Plovan,
 // Amirauté de Cornouaille), et Wikipédia (Chapelle de Languidou, Plovan) comme base de départ.
+// Veille du 5 décembre 2026 : sources en breton traduites (Office public de la langue bretonne, études toponymiques).
 import { C } from './media.js';
 
 export default {
@@ -97,6 +98,7 @@ export default {
         { title: 'Des oranges sur la falaise', text: "Le 30 novembre 1757, un navire portugais chargé d'oranges et de citrons fait naufrage sur la côte de Plovan. Le lendemain, les officiers de l'amirauté trouvent la falaise couverte d'agrumes, de liège et de planches : le recteur avait désigné 42 hommes au prône pour sauver la cargaison." },
         { title: 'Une fontaine de l\'autre côté du ruisseau', text: "La fontaine de dévotion de Languidou, à une centaine de mètres en aval, est dédiée à saint Gorgon et non à saint Kido. Une hypothèse veut que le ruisseau ait marqué la limite entre les domaines des deux saints." },
         { title: 'Un clocher disparu', text: "Le grand arc diaphragme qui séparait la nef du chœur était si épaulé qu'il devait porter un clocher central, comme dans les autres églises de l'école de Pont-Croix. Il n'en reste aucune pierre identifiée." },
+        { title: "Chapel Langido", text: "L'Office public de la langue bretonne écrit aujourd'hui le nom en breton Langido, et la chapelle Chapel Langido. Lann y désigne un lieu sacré, une fondation du haut Moyen Âge, et le nom de Kido est attesté anciennement sous la forme Citaw. Les anciens de Plovan prononcent « lan-gui-dou » ou « lin-gui-do »." },
       ],
     },
   ],
@@ -203,6 +205,7 @@ export default {
     { label: 'Destination Pays Bigouden : chapelle de Languidou', url: 'https://www.destination-paysbigouden.com/en/things-to-see-and-do/visits/chapelle-de-languidou-plovan-en-5772621/' },
     { label: 'Wikipédia : Chapelle de Languidou', url: 'https://fr.wikipedia.org/wiki/Chapelle_de_Languidou' },
     { label: 'Wikipédia : Plovan', url: 'https://fr.wikipedia.org/wiki/Plovan' },
+    { label: "Office public de la langue bretonne : Les noms de lieux de Plovan (2007, PDF)", url: "https://www.fr.brezhoneg.bzh/include/viewFile.php?idtf=2575&path=26%2F2575_770_Plovan-2007.pdf" },
   ],
   pois: [],
 };

@@ -5,6 +5,7 @@
 // et Wikipédia (Pont-l'Abbé, Coiffe bigoudène, Révolte du papier timbré) comme base de départ.
 // Enrichie le 5 décembre 2026 : Ville de Pont-l'Abbé (histoire par A. et L. Paubert, château, circuit d'interprétation,
 // monument aux Bigoudens), site du Musée bigouden (présentation, blog), notices Dastum (titres).
+// Veille du 5 décembre 2026 : sources en breton traduites (Office public de la langue bretonne, études toponymiques).
 import { C } from './media.js';
 
 export default {
@@ -111,6 +112,7 @@ export default {
         { title: 'Pont-Libre', text: "En 1793, la ville est rebaptisée « Pont-Libre » et l'église des Carmes devient « temple de la Raison ». Pendant la Terreur, le château sert de prison : Madame de Pompery, surnommée la « Sévigné bretonne », y est internée." },
         { title: 'Flaubert pas convaincu', text: "Si Maupassant s'enthousiasme, Flaubert ne voit à Pont-l'Abbé qu'une « petite ville fort paisible », au bord d'un étang triste où se reflètent « les restes insignifiants du château ». Une photographie ancienne conservée par Dastum porte d'ailleurs ce titre : « Pont-l'Abbé (Finistère) : restes de l'ancien château »." },
         { title: 'La maison Pichavant', text: "Lancé en 1868, l'atelier de broderie Pichavant a fonctionné jusqu'aux années 1950 ; il a fait de Pont-l'Abbé un centre du commerce de la dentelle quand la crise de la sardine, en 1902, plongeait le pays dans la misère. Son gérant, Auguste Le Berre, fut l'un des quatre fondateurs du musée. L'association Dastum conserve une photographie ancienne de l'« atelier de brodeurs » de la maison Pichavant." },
+        { title: "Le pont de l'abbé", text: "En breton, Pont-'n-Abad veut dire littéralement « le pont de l'abbé » (traduit du breton par l'Office public de la langue bretonne) : le nom semble désigner un pont qui appartenait à l'ancien abbé de Loctudy. Jusqu'à la Révolution, Pont-l'Abbé n'était pas une paroisse mais une communauté de ville : le quartier du château, du couvent et du port dépendait de Loctudy, l'ouest de Plobannalec et le faubourg de Lambour, Lanvourc'h en breton, de Combrit. Le donjon, lui, s'appelle Tour ar C'hastell, « la tour du château »." },
       ],
     },
   ],
@@ -279,6 +281,7 @@ export default {
     { label: "Wikipédia : Pont-l'Abbé", url: 'https://fr.wikipedia.org/wiki/Pont-l%27Abb%C3%A9' },
     { label: 'Wikipédia : Coiffe bigoudène', url: 'https://fr.wikipedia.org/wiki/Coiffe_bigoud%C3%A8ne' },
     { label: 'Wikipédia : Révolte du papier timbré', url: 'https://fr.wikipedia.org/wiki/R%C3%A9volte_du_papier_timbr%C3%A9' },
+    { label: "Office public de la langue bretonne : Les noms de lieux de Pont-l'Abbé (PDF)", url: "https://www.fr.brezhoneg.bzh/include/viewFile.php?idtf=1005&path=fb%2F1005_361_Pont-_n-Abad.pdf" },
   ],
   pois: [
     { name: 'Ruines de Lambour (église Saint-Jacques)', coords: [-4.218696, 47.868977] },

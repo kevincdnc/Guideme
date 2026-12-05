@@ -4,6 +4,7 @@
 // du Finistère), Vedettes de l'Odet et Bénodet (P'tit Bac), Destination Pays Bigouden, Ouest-France, Le Journal
 // des Arts et association Lucien Simon, et Wikipédia (Sainte-Marine, Abri du marin, Pont de Cornouaille) comme base de départ.
 // Enrichie le 5 décembre 2026 : site de l'association Les Abris du marin (historique, actualités).
+// Veille du 5 décembre 2026 : sources en breton traduites (Office public de la langue bretonne, études toponymiques).
 import { C } from './media.js';
 
 export default {
@@ -64,7 +65,7 @@ export default {
       nav: 'La chapelle',
       title: 'Saint Moran, sainte Maraine, sainte Marine',
       paragraphs: [
-        "La chapelle date de la fin du XVIe siècle, avec une porte remployée du XVe siècle. Au XVIe siècle, elle est dédiée à saint Moran ; on l'appelle ensuite sainte Maraine, puis sainte Marine. Le nom breton du village, Sant-Voran, garde le souvenir du saint d'origine.",
+        "La chapelle date de la fin du XVIe siècle, avec une porte remployée du XVe siècle. Au XVIe siècle, elle est dédiée à saint Moran ; on l'appelle ensuite sainte Maraine, puis sainte Marine. Le nom breton du village, Sant-Voran, garde le souvenir du saint d'origine. En français, Moran a été remplacé par sainte Marine « la Déguisée », une vierge du VIIIe siècle originaire de Bithynie.",
         "Lève les yeux vers les sablières, les poutres sculptées en haut des murs : elles portent des poissons, signe que la chapelle doit beaucoup à la générosité des pêcheurs. Une inscription y nomme « Morvan », le fabricien de l'époque. Dans la chapelle, des statues anciennes de sainte Marine, saint Pierre, sainte Barbe et une Vierge allaitant l'Enfant.",
         "En 1962, la chapelle est agrandie par les architectes H. Péron et A. Weisbein avec les pierres d'une chapelle en ruine de Lanriec, près de Concarneau, la chapelle Saint-Riou. En juillet, le pardon de Sainte-Marine descend en procession jusqu'à la cale pour bénir la mer.",
       ],
@@ -104,7 +105,7 @@ export default {
         { title: 'Comme sur la Méditerranée', text: "En 1899, le géographe Louis Rousselet attend la barque du passeur à Sainte-Marine avec ses compagnons et leurs bicyclettes. Devant les yachts et les villas de Bénodet, il écrit qu'« on se croirait transporté sur quelque rivage de la Méditerranée ». Un matelot entre dans l'eau pour charger les vélos." },
         { title: 'Un fort pour 60 hommes', text: "Le fort de Sainte-Marine, à la pointe de Combrit, porte la date de 1862 au-dessus de sa porte. Entouré d'un fossé, il était prévu pour 60 hommes. Ses salles voûtées accueillent aujourd'hui des expositions." },
         { title: 'Un almanach épuisé en trois semaines', text: "En 1899, Jacques de Thézac lance l'Almanach du marin breton, qui mêle données nautiques, conseils d'hygiène et de secourisme, chansons, caricatures et blagues. Tirée à 6 000 exemplaires, la première édition est épuisée en trois semaines ; l'année suivante, 13 000 exemplaires ne suffisent pas. L'Almanach paraît toujours et finance l'action de l'association." },
-        { title: 'Des maisons modèles pour les pêcheurs', text: "En 1906, Thézac crée l'Œuvre du Bien du pêcheur pour aider les jeunes ménages de marins à acheter ou louer un logement sain, avec un jardin, et « rendre impossibles les entassements humains ». Quatre petites maisons modèles sont construites à Sainte-Marine, dans la cité-jardin de Kerheol, le « village du soleil »." },
+        { title: 'Des maisons modèles pour les pêcheurs', text: "En 1906, Thézac crée l'Œuvre du Bien du pêcheur pour aider les jeunes ménages de marins à acheter ou louer un logement sain, avec un jardin, et « rendre impossibles les entassements humains ». Quatre petites maisons modèles sont construites à Sainte-Marine, dans la cité-jardin de Kerheol, le « village du soleil ». Selon l'Office public de la langue bretonne, Kêr Heol devrait son nom à la lumière de ces maisons, dotées de fenêtres plus grandes qu'à l'accoutumée." },
         { title: 'Une œuvre toujours vivante', text: "Les abris ont tous été vendus, mais l'œuvre fondée à Sainte-Marine existe toujours : devenue l'association Les Abris du marin, reconnue d'utilité publique en 1920, elle aide les familles de marins en difficulté. Entre 2020 et 2024, elle leur a attribué 331 000 euros de dons." },
         { title: 'Un lycée au nom de Thézac', text: "Le 6 octobre 2023, le lycée professionnel maritime d'Étel, dans le Morbihan, a reçu le nom de Jacques de Thézac, en présence de ses arrière-petits-fils." },
         { title: 'Le commissaire Dupin à l\'Abri', text: "En 2023, l'Abri du marin a servi de décor au tournage d'un épisode de la série télévisée allemande tirée des enquêtes du commissaire Dupin, imaginées par l'auteur Jean-Luc Bannalec." },
@@ -241,6 +242,7 @@ export default {
     { label: 'Wikipédia : Sainte-Marine (Combrit)', url: 'https://fr.wikipedia.org/wiki/Sainte-Marine_(Combrit)' },
     { label: 'Wikipédia : Abri du marin', url: 'https://fr.wikipedia.org/wiki/Abri_du_marin' },
     { label: 'Wikipédia : Pont de Cornouaille', url: 'https://fr.wikipedia.org/wiki/Pont_de_Cornouaille' },
+    { label: "Office public de la langue bretonne : Les noms de lieux de Combrit (2009, PDF)", url: "https://www.fr.brezhoneg.bzh/include/viewFile.php?idtf=2571&path=00%2F2571_514_Kombrid-2009.pdf" },
   ],
   pois: [],
 };

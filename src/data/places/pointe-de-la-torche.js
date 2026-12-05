@@ -3,6 +3,7 @@
 // Conservatoire du littoral (site de la baie d'Audierne), Tourisme Bretagne, infobretagne (Plomeur, d'après H. Pérennès),
 // Ouest-France (coupe du monde 1986), avis du CSRPN (DREAL), Pôle Jean Moulin, et Wikipédia (Pointe de la Torche,
 // Dolmen de la pointe de la Torche) comme base de départ.
+// Veille du 5 décembre 2026 : sources en breton traduites (Office public de la langue bretonne, études toponymiques).
 import { C } from './media.js';
 
 export default {
@@ -103,6 +104,7 @@ export default {
         { title: 'La dune qui rendait ses déchets', text: "Entre 1967 et 1980, une décharge communale non autorisée a été exploitée dans la dune de la Torche. Avec l'érosion, les vieux déchets ont refait surface : le site a été inscrit au plan national de résorption des décharges littorales, et un marché de travaux a été signé en juillet 2023." },
         { title: 'Des tulipes comme en Hollande', text: "Sur la palud de Plomeur, des champs entiers de tulipes sont cultivés. Entre mars et avril, la plaine se couvre de bandes multicolores au pied de la pointe." },
         { title: 'La stèle qui recule devant la mer', text: "La stèle des quinze résistants de Lesconil fusillés en juin 1944 a dû être déplacée plusieurs fois, chassée par l'érosion de la dune. Une première phase de réhabilitation a eu lieu en 2022." },
+        { title: "Ar Gogell Vras, la grande butte", text: "Pour l'Office public de la langue bretonne, l'origine de Beg an Dorchenn reste incertaine. Torchenn peut venir du français « torche », au sens de coussin ou bouchon de paille, ou de flambeau ; en pays bigouden, « un dorchenn » peut aussi désigner un banc. Piste jugée plausible : un cousin de torgenn, « tertre, éminence ». Les gens de Saint-Guénolé, eux, appellent la pointe Ar Gogell Vras, un nom qui évoque une butte (« la grande butte », traduit du breton par GuideMe)." },
       ],
     },
   ],
@@ -251,6 +253,7 @@ export default {
     { label: 'Conservatoire du littoral : fiche de l\'usine à galets de Tréguennec', url: 'https://www.conservatoire-du-littoral.fr/include/viewFile.php?idtf=14281&path=d3/14281_978_3_usine-a-galet_F.pdf' },
     { label: 'Wikipédia : Pointe de la Torche', url: 'https://fr.wikipedia.org/wiki/Pointe_de_la_Torche' },
     { label: 'Wikipédia : Dolmen de la pointe de la Torche (bibliographie : P. du Châtellier 1881, P.-R. Giot 1947, C. Dupont et al. 2010)', url: 'https://fr.wikipedia.org/wiki/Dolmen_de_la_pointe_de_la_Torche' },
+    { label: "Office public de la langue bretonne : Les noms de lieux de Plomeur (2009, PDF)", url: "https://www.fr.brezhoneg.bzh/include/viewFile.php?idtf=4142&path=fd%2F4142_716_Ploveur2009b.pdf" },
   ],
   pois: [
     { name: 'Plage de Tronoën', coords: [-4.3446, 47.8530] },

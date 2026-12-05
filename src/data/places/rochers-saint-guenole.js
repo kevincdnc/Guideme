@@ -5,6 +5,7 @@
 // Météo-Paris, et Wikipédia (Saint-Guénolé, Musée de la Préhistoire finistérienne) comme base de départ.
 // Enrichie le 5 décembre 2026 : saint-guenole.net (chronologies 1870 et 1924, Ifern, Menez, Les Méchants,
 // Marcel L'Herbier), notices Dastum.
+// Veille du 5 décembre 2026 : sources en breton traduites (Office public de la langue bretonne, études toponymiques), Destination Pays Bigouden (plan de Penmarc'h 2025), saint-guenole.net (Dréo).
 import { C } from './media.js';
 
 export default {
@@ -99,7 +100,9 @@ export default {
         { title: 'La « pierre sacrée des druides »', text: "Le rocher surnommé le Tire-bouchon, ou le Rhinocéros, a été promu « pierre sacrée des druides, donnant aux femmes stériles le bonheur d'être mère » par l'éditeur Neurdein, qui y faisait poser des femmes en costume pour une série de cartes postales. Pure invention d'éditeur." },
         { title: 'Proust a eu peur', text: "Marcel Proust a gardé un souvenir saisissant de ces rochers. Dans « Jean Santeuil », il les évoque, non sans exagération : « avec un simple coup de vent, une vague vient vous chercher à deux cents mètres où vous vous pensiez à l'abri et ni vu ni connu, mon bel ami, elle n'en fait qu'une bouchée »." },
         { title: 'Le couchant de Jean Dupouy', text: "Arrêté en avril 1944 pour faits de résistance avec son frère Pierre, Jean Dupouy, fils de l'écrivain Auguste Dupouy, meurt en déportation. Dans sa lettre d'adieu, il pense au « spectacle sublime du couchant sur le Menez de Saint-Guénolé » : « c'est la liberté même qui pénètre dans la chair »." },
-        { title: 'Une tour qui n\'a jamais fini', text: "Juste derrière le port, la Tour carrée est le reste d'une grande église élevée à la fin du XVe siècle, au temps où Penmarc'h était un riche port de commerce. La tour n'a jamais été terminée." },
+        { title: 'Une tour qui n\'a jamais fini', text: "Juste derrière le port, la Tour carrée est le reste d'une grande église élevée à la fin du XVe siècle, au temps où Penmarc'h était un riche port de commerce. La tour n'a jamais été terminée. En breton, le quartier se nomme Tal an Tour, « près de la tour » (traduit du breton par l'Office public de la langue bretonne). Sur le porche, cherche les caravelles gravées dans la pierre : elles signent la contribution des maîtres de barque qui ont financé l'église." },
+        { title: "Sant Wennole, le saint aux syllabes avalées", text: "En breton, Saint-Guénolé se dit Sant Wennole : après sant, « saint », le g de Gwennole s'adoucit en w. Lors de son enquête auprès des bretonnants de Penmarc'h, l'Office public de la langue bretonne a noté que les anciens appuient si fort sur l'avant-dernière syllabe que les autres deviennent presque inaudibles. La pointe, elle, s'appelle Beg Sant Wennole." },
+        { title: "Une complainte du Moyen Âge", text: "Au bout du plateau rocheux de la Joie, un grand rocher porte le nom d'Enes Dreo, « l'île de Dréo ». Dréo est un nom très ancien à Penmarc'h : la complainte bretonne Gwerz Penmarc'h, que l'ethnologue Donatien Laurent date du XIVe ou du XVe siècle, fait l'éloge d'un Dreo." },
       ],
     },
   ],
@@ -273,6 +276,9 @@ export default {
     { label: 'Sciences Ouest n° 417 : sur les traces enfouies des tempêtes', url: 'https://www.espace-sciences.org/sciences-ouest/417/actualite/sur-les-traces-enfouies-des-tempetes' },
     { label: 'Wikipédia : Saint-Guénolé (Penmarc\'h)', url: "https://fr.wikipedia.org/wiki/Saint-Gu%C3%A9nol%C3%A9_(Penmarc'h)" },
     { label: 'Wikipédia : Musée de la Préhistoire finistérienne', url: 'https://fr.wikipedia.org/wiki/Mus%C3%A9e_de_la_Pr%C3%A9histoire_finist%C3%A9rienne' },
+    { label: "Office public de la langue bretonne : Les noms de lieux de Penmarc'h, étude normative des toponymes (2009, PDF)", url: "https://www.fr.brezhoneg.bzh/include/viewFile.php?idtf=2570&path=7a%2F2570_008_Penmarc-h-2009.pdf" },
+    { label: "Destination Pays Bigouden : Découvrir Penmarc'h, plan et fiche de visite (2025, PDF)", url: "https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2025/06/plan_fiche_visite_penmarch.pdf" },
+    { label: "Saint-Guénolé par les champs et par les grèves : Dréo (Enes Dreo, Gwerz Penmarc'h)", url: "https://saint-guenole.net/dreo/" },
   ],
   pois: [
     { name: 'Musée de la Préhistoire finistérienne', coords: [-4.363643, 47.825931] },

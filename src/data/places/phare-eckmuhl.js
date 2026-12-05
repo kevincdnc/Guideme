@@ -1,6 +1,7 @@
 // Fiche : Phare d'Eckmühl (Penmarc'h)
 // Enrichie le 5 décembre 2026 : commune de Penmarc'h (naufrage du 23 mai 1925, discours du centenaire, Papa Poydenot,
 // « Penmarc'h d'hier et d'aujourd'hui »), saint-guenole.net (chronologies 1924, 1925, 1926, rochers), notice Dastum.
+// Veille du 5 décembre 2026 : sources en breton traduites (Office public de la langue bretonne, études toponymiques), POP PA29000049.
 import { C } from './media.js';
 import { heroOf } from './phares-media.js';
 
@@ -16,7 +17,7 @@ export default {
   category: 'Phare · Patrimoine',
   labels: ['Monument historique', 'Ouvert à la visite'],
   teaser:
-    "Plus de 60 mètres de granit, payés par la fille d'un maréchal de Napoléon pour « racheter les larmes » de la guerre : un phare-palais, avec rampe en bronze et murs d'opaline.",
+    "Plus de 60 mètres de granit, payés par la fille d'un maréchal de Napoléon pour « racheter les larmes » de la guerre. Dedans, une rampe de bronze et des murs d'opaline t'attendent, comme dans un palais. Grimpe les 307 marches et monte jusqu'à la lanterne.",
   hero: heroOf('phare-eckmuhl', {
     src: `${C}/thumb/0/03/Phare_d%27eckmuhl_%288142813134%29.jpg/1280px-Phare_d%27eckmuhl_%288142813134%29.jpg`,
     alt: "Le phare d'Eckmühl, tour octogonale de granit, sur la pointe de Penmarc'h",
@@ -58,7 +59,7 @@ export default {
       title: "L'essentiel",
       paragraphs: [
         "Sur la pointe de Saint-Pierre, à Penmarc'h, au sud-ouest du pays bigouden, le phare d'Eckmühl veille sur l'une des côtes les plus dangereuses de France, hérissée de récifs. Haut de plus de 60 mètres, c'est le plus grand des trois phares du site, à côté de la « Vieille tour » du XVe siècle et de l'ancien phare de 1835.",
-        "Inauguré le 17 octobre 1897, il est entièrement bâti en granit de Kersanton. Il est inscrit monument historique en 2005 puis classé en 2011. Ouvert à la visite, c'est la première attraction payante du pays bigouden, avec près de 55 000 entrées en 2009.",
+        "Inauguré le 17 octobre 1897, il est entièrement bâti en granit de Kersanton. Une première inscription aux monuments historiques, en 2005, a été annulée ; il est classé par arrêté du 23 mai 2011, avec l'ancien phare de Penmarc'h. Ouvert à la visite, c'est la première attraction payante du pays bigouden, avec près de 55 000 entrées en 2009.",
       ],
     },
     {
@@ -99,7 +100,7 @@ export default {
         { title: "La première attraction du pays bigouden", text: "Selon les entrées payantes, le phare d'Eckmühl est la plus grande attraction touristique du pays bigouden, et la sixième du Finistère, avec près de 55 000 entrées en 2009. La visite mène, par 307 marches, jusqu'à la lanterne." },
         {
           title: 'Le championnat du monde… de montée de phare',
-          text: "Depuis 2007, on court le « Championnat du monde de l'ascension du phare d'Eckmühl » : 290 marches à gravir le plus vite possible jusqu'à la salle de veille. Le record masculin est de 46 secondes 54, établi en 2015.",
+          text: "Depuis 2007, on court le « Championnat du monde de l'ascension du phare d'Eckmühl » : 290 marches, selon l'office de tourisme, à gravir le plus vite possible jusqu'à la salle de veille. Le record masculin est de 46 secondes 54, établi en 2015.",
         },
         {
           title: 'Le plus puissant du monde',
@@ -141,6 +142,8 @@ export default {
           title: 'Au cinéma et en bande dessinée',
           text: "Son escalier apparaît dans Un long dimanche de fiançailles en 2004. Et son nom a inspiré celui de la capitale imaginaire des bandes dessinées Lanfeust de Troy, où le phare apparaît sur la dernière planche du premier album.",
         },
+        { title: "Tour-tan Sant Pêr, le phare de Saint-Pierre", text: "En breton, le phare d'Eckmühl s'appelle Tour-tan Sant Pêr, « le phare de Saint-Pierre » (traduit du breton par l'Office public de la langue bretonne) : tour-tan, le mot breton pour « phare », est formé de tour et de tan, « feu ». Le nom vient de la tour de la chapelle Saint-Pierre, aménagée autrefois avec des feux, que le grand phare a remplacée. On l'appelle parfois Tour-tan bras Sant Pêr, « le grand phare », et son prédécesseur Tour-tan bihan, « le petit »." },
+        { title: "Penmarc'h, la tête du cheval", text: "Le nom de Penmarc'h associe penn, « tête, bout, extrémité », et marc'h, « cheval » (traduit du breton par l'Office public de la langue bretonne). Il traduit un nom plus ancien, Kab Kaval, en latin Caput Caballi, qui désignait un territoire bien plus vaste que la commune. Un rocher en mer, une pointe ou toute la péninsule en forme de tête de cheval ? L'Office ne tranche pas, mais note qu'un rocher s'appelle encore Penmarc'h Kozh." },
       ],
     },
   ],
@@ -238,6 +241,8 @@ export default {
     { label: 'Saint-Guénolé par les champs et par les grèves : les rochers de Saint-Guénolé', url: 'https://saint-guenole.net/rochers-de-saint-guenole/' },
     { label: "Dastum : « Penmarch Kérity : catastrophe du 25 mai 1925, à cet endroit 27 marins furent noyés » (carte postale)", url: 'https://www.dastum.bzh/notice/penmarch-kerity-catastrophe-du-25-mai-1925-a-cet-endroit-27-marins-furent-noyes/' },
     { label: "Archives nationales (F/14) : plans du phare d'Eckmühl, via Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:Phare_d%27Eckm%C3%BChl_-_plans.jpg" },
+    { label: "POP, base Mérimée PA29000049 : Phares de la pointe de Penmarc'h (classement du 23 mai 2011, inscription de 2005 annulée)", url: "https://pop.culture.gouv.fr/notice/merimee/PA29000049" },
+    { label: "Office public de la langue bretonne : Les noms de lieux de Penmarc'h, étude normative des toponymes (2009, PDF)", url: "https://www.fr.brezhoneg.bzh/include/viewFile.php?idtf=2570&path=7a%2F2570_008_Penmarc-h-2009.pdf" },
   ],
   pois: [],
 };

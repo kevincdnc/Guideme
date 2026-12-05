@@ -5,7 +5,8 @@
 // cuves à salaisons », pages Plomarc'h, ferme, gîtes, suivis naturalistes) ; Port-musée (dossier de presse
 // « L'empreinte de Rome », 2018) ; office de tourisme du Pays de Douarnenez ; Tourisme Bretagne ; INPN
 // (site du Conservatoire du littoral FR1100223) ; Ouest-France (programme de recherche 2024) ;
-// Wikipédia (Douarnenez) comme base de départ.
+// Wikipédia (Douarnenez) comme base de départ. Veille du 5 décembre 2026 : Bulletins de la SAF 1906 et 1910,
+// POP Joconde 000DE023620 (Henri Rivière) et Palissy PM29001715, Office public de la langue bretonne (2005).
 import { C } from './media.js';
 
 export default {
@@ -96,8 +97,8 @@ export default {
       title: 'Le hameau, le lavoir et la ferme',
       paragraphs: [
         "Sur le plateau, les Plomarc'h étaient un petit village de pêcheurs : des maisons basses en pierre, les penty, qui, selon l'histoire locale, tournent le dos à la mer pour se protéger du vent du nord. Le village a été habité jusque dans les années 1980. Certaines maisons sont en ruines, d'autres ont été restaurées : la Ville y a aménagé des gîtes, avec vue sur la baie et le Rosmeur.",
-        "Au creux du vallon, le lavoir était le lieu de réunion des femmes de la ville. Photographié au début du XXe siècle par Jules David et sur les cartes postales Villard, il a aussi été peint par Robert Paulo Villard pour la salle des fêtes de Douarnenez, dans les années 1930.",
-        "Le panorama a attiré les artistes. François-Alfred Delobbe peint la ferme des Plomarc'h en 1888, la Finlandaise Amélie Lundahl « Le sentier des Plomarc'h » en 1884. Vers 1910, les photographes Robert Demachy et Constant Puyo saisissent de jeunes dentellières assises sur la plage.",
+        "Au creux du vallon, le lavoir était le lieu de réunion des femmes de la ville. Photographié au début du XXe siècle par Jules David et sur les cartes postales Villard, il a aussi été peint par Robert Paulo Villard pour la salle des fêtes de Douarnenez, dans les années 1930. Selon la notice des monuments historiques, le même peintre y signe une deuxième toile, « Les Plomarc'h, le port de Rosmeur » ; la série de seize tableaux, commandée en 1937 et peinte en 1938, est classée depuis 1997.",
+        "Le panorama a attiré les artistes. François-Alfred Delobbe peint la ferme des Plomarc'h en 1888, la Finlandaise Amélie Lundahl « Le sentier des Plomarc'h » en 1884. Vers 1910, les photographes Robert Demachy et Constant Puyo saisissent de jeunes dentellières assises sur la plage. Le graveur Henri Rivière passe lui aussi : son aquarelle « Douarnenez, Plomarc'h Tosta », annotée « sept. 1908 » au crayon, montre la colline, un pré avec des vaches, le village, le golfe et des bateaux à voiles. Elle est conservée au musée des Beaux-Arts de Rennes.",
         "Aujourd'hui, la ferme municipale élève des races à petits effectifs : vaches pie noir bretonnes, porcs blancs de l'Ouest, moutons des Landes de Bretagne, jument de trait breton, âne du Cotentin, chèvre des fossés. Les agents suivent aussi la nature du site : baguage des oiseaux chaque hiver avec le Muséum national d'histoire naturelle, et, le 19 octobre 2025, 479 salamandres tachetées comptées en une seule soirée.",
       ],
     },
@@ -112,7 +113,9 @@ export default {
         { title: 'Bains, casernes ou fours ?', text: "Avant de comprendre leur usage, les érudits du XIXe siècle ont tout imaginé : bains romains, postes de guet, caves de villas, citernes, fours. Il a fallu attendre 1898 pour qu'Halna du Fretay propose des cuves de salaison, et les années 1960 pour que les fouilles du Maroc et d'Espagne lui donnent raison." },
         { title: 'Une propriétaire archéologue', text: "La première fouille, en 1905-1906, a été menée par la propriétaire du terrain, Mlle Queinnec, avec le chanoine Abgrall. Les objets trouvés, jusqu'aux bois de cerf et aux poinçons, ont été gardés avec soin par la propriétaire : c'est ce qui a permis à René Sanquer de les étudier plus de soixante ans plus tard." },
         { title: 'Le sel du sable', text: "Pas de marais salants en Bretagne occidentale : le climat est trop humide. Le sel venait donc du sable de la plage, lavé à l'eau douce, ou de l'eau de mer chauffée. Il en fallait à peu près une part pour une part de poisson." },
-        { title: 'Le nom du lieu', text: "Pour Sanquer et Galliou, le toponyme Plomarc'h évoque à la fois la fondation d'un « plou », une paroisse bretonne du haut Moyen Âge, et la légende du roi Marc'h, le roi aux oreilles de cheval (marc'h veut dire « cheval » en breton)." },
+        { title: 'Le nom du lieu', text: "Pour Sanquer et Galliou, le toponyme Plomarc'h évoque à la fois la fondation d'un « plou », une paroisse bretonne du haut Moyen Âge, et la légende du roi Marc'h, le roi aux oreilles de cheval (marc'h veut dire « cheval » en breton). L'Office public de la langue bretonne lit les choses autrement : les formes anciennes, Porzmarch en 1426, Promarch en 1785, montrent qu'il ne s'agit pas d'un « plou » mais de porzh, « le port » ou « la cour de manoir », suivi de marc'h, « cheval », peut-être un nom d'homme. Le passage du r au l, de Promarc'h à Plomarc'h, n'apparaît à l'écrit qu'au XIXe siècle." },
+        { title: 'Le plus proche et le plus éloigné', text: "Douarnenez compte au moins cinq lieux-dits Plomarc'h. En breton, Plomarc'h Tostañ veut dire « le Plomarc'h le plus proche » et Plomarc'h Pellañ « le Plomarc'h le plus éloigné », sans doute par rapport au premier village ou au centre-ville : voilà pourquoi l'usine romaine porte le nom de Plomarc'h Pella. Il existe aussi un Plomarc'h Roparzh, du nom d'une famille, et un Plomarc'h Park Avaloù, « le champ des pommes », noté comme nouveau nom en 1982." },
+        { title: 'Une tête de jeune fille pour peser', text: "En 1910, le chanoine Abgrall rend compte de nouvelles fouilles dans les deux prairies au-dessus de la falaise. Dans des chambres souterraines remplies de tuiles, de cendres, de coquilles et d'os, on trouve une tête de jeune fille en bronze qui servait de poids, une burette de bronze écrasée à la forme « très élégante »… et, dans une autre chambre, un squelette humain à moitié carbonisé." },
         { title: 'Des dentellières sur la plage', text: "Vers 1910, deux grands photographes pictorialistes, Robert Demachy et Constant Puyo, viennent à Douarnenez et photographient de jeunes dentellières au travail sur la plage des Plomarc'h. Leurs tirages sont conservés au musée de Bretagne." },
         { title: 'Une soirée, 479 salamandres', text: "Le 19 octobre 2025, la « nuit des salamandres » a permis de compter 479 salamandres tachetées sur le site, avec des tritons palmés et des crapauds épineux. Autour des lavoirs, la végétation est volontairement laissée libre pour les libellules et les batraciens." },
         { title: "L'Hercule du fond de la cuve", text: "Le bel Hercule de marbre a été retrouvé au fond d'une cuve. Les trois niches du grand mur abritaient des divinités protectrices de l'établissement : la Ville suppose Jupiter au centre et Neptune, dieu de la mer et protecteur des négociants, de l'autre côté." },
@@ -244,6 +247,17 @@ export default {
       teller: 'Légende bretonne, rapprochée des cuves de salaison par René Sanquer et Patrick Galliou (1972)',
       source: { label: 'R. Sanquer et P. Galliou, « Garum, sel et salaisons en Armorique gallo-romaine », Gallia 30, 1972, p. 200', url: 'https://www.persee.fr/doc/galia_0016-4119_1972_num_30_1_2600' },
     },
+    {
+      kind: 'Tradition',
+      title: 'Le château du roi Grallon',
+      paragraphs: [
+        "Bien avant que les archéologues n'y reconnaissent des cuves à garum, les paysans du pays avaient leur explication pour les vieux murs des Plomarc'h : c'était le « château du roi Grallon », le roi Gradlon de la ville d'Ys.",
+        "Le cœur de ce « château » était un mur de soutènement romain de 30 mètres de long, fait de petites pierres cubiques et d'un ciment très dur, percé de trois niches en plein cintre. Pour le chanoine Abgrall, ce nom devait « dater de longtemps » et s'être transmis d'âge en âge, depuis l'époque où l'on voyait encore d'autres ruines autour.",
+      ],
+      truth: "En 1906, le docteur Picquenard y voit la preuve que le souvenir de Gradlon, inséparable de celui de la ville d'Ys, s'est perpétué à l'est de Douarnenez ; l'archéologue Halléguen plaçait même la « ville basse » d'Ys dans le vallon du Ris. En 1910, Abgrall croyait encore à une belle villa gallo-romaine. Aujourd'hui, le grand mur aux trois niches est rattaché à l'usine de salaison : la Ville suppose qu'il abritait les divinités protectrices de l'établissement.",
+      teller: "Tradition orale rapportée par le chanoine Abgrall (1910) et le docteur Picquenard (1906)",
+      source: { label: "Bulletin de la Société archéologique du Finistère, 1910 : « Substructions romaines en Plomarc'h, près Douarnenez » (chanoine Abgrall)", url: 'https://societe-archeologique.du-finistere.org/bulletin_article/saf1910_0016_0055.html' },
+    },
   ],
   practical: [
     { icon: 'clock', title: 'Ouverture', text: "Site naturel et site archéologique en accès libre et gratuit, tous les jours, toute l'année. Compte 30 à 40 minutes pour les cuves, 1 h 30 à 2 heures pour tout le site et la ferme. Vérifie avant de venir sur le site de la Ville." },
@@ -274,6 +288,11 @@ export default {
     { label: "Ouest-France : « Des unités qui datent du IIe siècle », les cuves à salaison des Plomarc'h livrent leurs secrets", url: 'https://www.ouest-france.fr/bretagne/finistere/des-unites-qui-datent-du-iie-siecle-les-cuves-a-salaison-des-plomarch-livrent-leurs-secrets-331bfc12-185d-11ef-89e1-9d0ea397ae43' },
     { label: "Wikimedia Commons : catégories Plomarc'h, Plomarc'h Pella et Hercule des Plomarc'h", url: "https://commons.wikimedia.org/wiki/Category:Plomarc'h" },
     { label: 'Wikipédia : Douarnenez', url: 'https://fr.wikipedia.org/wiki/Douarnenez' },
+    { label: "Bulletin de la Société archéologique du Finistère, 1910, procès-verbaux et annexe : « Substructions romaines en Plomarc'h, près Douarnenez » (chanoine Abgrall)", url: 'https://societe-archeologique.du-finistere.org/bulletin_article/saf1910_0016_0055.html' },
+    { label: "Bulletin de la Société archéologique du Finistère, 1906 : Dr Picquenard, la ville d'Is et ses environs (« château de Grallon »)", url: 'https://societe-archeologique.du-finistere.org/bulletin_article/saf1906_0245_0276.html' },
+    { label: "Ministère de la Culture, POP (Joconde) : Henri Rivière, « Douarnenez, Plomarc'h Tosta », aquarelle, musée des Beaux-Arts de Rennes (000DE023620)", url: 'https://pop.culture.gouv.fr/notice/joconde/000DE023620' },
+    { label: "Ministère de la Culture, POP (Palissy) : 16 tableaux de la salle des fêtes de Douarnenez, PM29001715", url: 'https://pop.culture.gouv.fr/notice/palissy/PM29001715' },
+    { label: "Office public de la langue bretonne : noms de lieux de Douarnenez, étude normative (2005)", url: 'https://www.fr.brezhoneg.bzh/include/viewFile.php?idtf=3442&path=55%2F3442_965_Douarnenez-2005.pdf' },
   ],
   pois: [
     { name: "Gîtes et ferme des Plomarc'h", coords: [-4.32063, 48.09144] },

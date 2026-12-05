@@ -5,6 +5,7 @@
 // et Wikipédia (Calvaire et chapelle de Tronoën) comme base de départ.
 // Enrichie le 5 décembre 2026 : site de l'association du patrimoine de Saint-Jean-Trolimon (patrimoinesjt.fr :
 // chapelle, fontaine, oppidum, sacristie, milieu dunaire, pardon, dossier « Évolution de la commune »).
+// Veille du 5 décembre 2026 : sources en breton traduites (Office public de la langue bretonne, études toponymiques).
 import { C } from './media.js';
 
 export default {
@@ -103,6 +104,7 @@ export default {
         { title: 'Les peintres à Tronoën', text: "Dès 1846, le calvaire est dessiné par Auguste Mayer et gravé par Victor Petit. En 1912, Germain David-Nillet le peint ; son tableau est aujourd'hui conservé au musée des Beaux-Arts de Nantes." },
         { title: 'Des surfeurs au pardon', text: "Chaque année, à deux pas des vagues de la Torche, un pardon des surfeurs fait bénir les planches devant la chapelle. Un rendez-vous filmé par France 3 Bretagne." },
         { title: 'Un calvaire illuminé', text: "L'association des sept calvaires monumentaux de Bretagne a organisé des illuminations nocturnes du calvaire, qui ont réuni environ 12 000 personnes." },
+        { title: "Tronoan, le val des bœufs ?", text: "En breton, la chapelle s'appelle Chapel Itron-Varia Dronoan, et le lieu Tronoan (Tronohen en 1531). En 1835, le chevalier de Fréminville y voyait Traoñ Houarn, « la vallée du fer ». L'Office public de la langue bretonne écarte cette explication : le début du nom désigne bien un creux, une partie basse, mais la fin viendrait plutôt de oc'hen, « les bœufs », comme le propose Albert Deshayes, à moins qu'il ne s'agisse d'un ancien naouen, formé sur naou, « vallée »." },
       ],
     },
   ],
@@ -229,6 +231,7 @@ export default {
     { label: 'Patrimoine de Saint-Jean-Trolimon : « Évolution de la commune », dossier de lycéens (2002)', url: 'https://patrimoinesjt.fr/evolution-de-la-commune/' },
     { label: 'Patrimoine de Saint-Jean-Trolimon : actualités (permanence d\'été des bénévoles)', url: 'https://patrimoinesjt.fr/actualite/' },
     { label: 'Wikipédia : Calvaire et chapelle de Tronoën', url: 'https://fr.wikipedia.org/wiki/Calvaire_et_chapelle_de_Trono%C3%ABn' },
+    { label: "Office public de la langue bretonne : Les noms de lieux de Saint-Jean-Trolimon (2009, PDF)", url: "https://www.fr.brezhoneg.bzh/include/viewFile.php?idtf=4099&path=47%2F4099_890_Sant-Yann-Drolimon-2009.pdf" },
   ],
   pois: [
     { name: 'Plage de Tronoën', coords: [-4.3446, 47.8530] },

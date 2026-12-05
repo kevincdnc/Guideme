@@ -3,6 +3,7 @@
 // Quélarn, inventaire des mégalithes de la Société archéologique du Finistère, infobretagne (Plobannalec, d'après
 // H. Pérennès), Musée du patrimoine de France, The Megalithic Portal, et Wikipédia (Ensemble mégalithique de Quélarn,
 // bibliographie : A. et P. du Châtellier, P.-R. Giot) comme base de départ.
+// Veille du 5 décembre 2026 : sources en breton traduites (Office public de la langue bretonne, études toponymiques).
 import { C } from './media.js';
 
 export default {
@@ -88,6 +89,7 @@ export default {
         { title: 'Une porte de granite ?', text: "À l'entrée du couloir de la chambre B, les fouilleurs ont trouvé une fosse garnie de plaquettes de granite posées de chant et à plat. Elle pourrait être le reste d'un dispositif de fermeture du couloir, mais sa fonction reste mystérieuse." },
         { title: 'Un tumulus disparu', text: "Paul du Châtellier signalait, au nord des « 27 chambres de Tronwal », un grand tumulus de 32 mètres de diamètre. Dans les années 1930, il n'en restait déjà plus rien." },
         { title: 'Des visiteurs gallo-romains et médiévaux', text: "Devant le cairn, les archéologues ont ramassé des tessons de poterie gallo-romaine et médiévale : le vieux monument a été fréquenté bien après la préhistoire." },
+        { title: "Kelern, un nom qui garde son mystère", text: "L'Office public de la langue bretonne écrit le nom Kelern (Querlorn en 1738, Quelarne en 1739) et le juge difficile à expliquer. La forme de 1738 fait pencher pour kêr, « village », suivi peut-être de lern, « renards », ce qui rejoindrait l'idée d'Armand du Châtellier. Autre piste : kael, qui veut parfois dire « haie ». L'idée d'y voir kelorn, « seau », l'étonne un peu." },
       ],
     },
   ],
@@ -180,6 +182,7 @@ export default {
     { label: 'Musée du patrimoine de France : monuments mégalithiques près de Tronval', url: 'https://museedupatrimoine.fr/megalithic-monuments-near-tronval-finistere/41573.html?lang=en' },
     { label: 'The Megalithic Portal : Quélarn', url: 'https://www.megalithic.co.uk/article.php?sid=8949' },
     { label: 'Wikipédia : Ensemble mégalithique de Quélarn (bibliographie : A. du Châtellier 1851, P. du Châtellier 1907, chroniques de P.-R. Giot au BSAF 1979-1983)', url: 'https://fr.wikipedia.org/wiki/Ensemble_m%C3%A9galithique_de_Qu%C3%A9larn' },
+    { label: "Office public de la langue bretonne : Les noms de lieux de Plobannalec-Lesconil (PDF)", url: "https://www.fr.brezhoneg.bzh/include/viewFile.php?idtf=3424&path=55%2F3424_541_Anviou-lec-h-Pornaleg-Leskonil.pdf" },
   ],
   pois: [],
 };

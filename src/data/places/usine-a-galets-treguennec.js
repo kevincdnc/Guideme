@@ -4,6 +4,7 @@
 // (diagnostic du site de Trunvel 2011, liste des sites classés du Finistère, avis CSRPN 2025 sur la RNR des
 // dunes et paluds bigoudènes), Légifrance (Natura 2000), Infobretagne (naufrages à Plovan), Ouest-France,
 // Destination Pays Bigouden, fiche d'inventaire du PCI « la pierre de saint Vio » (Nominis), et Wikipédia (Usine de concassage de galets de Tréguennec) comme base de départ.
+// Veille du 5 décembre 2026 : sources en breton traduites (Office public de la langue bretonne, études toponymiques), commune de Tréguennec (site du concasseur).
 import { C } from './media.js';
 
 export default {
@@ -106,6 +107,9 @@ export default {
         { title: 'Une dune interdite aux carriers dès 1934', text: "Bien avant la guerre, la fragilité du cordon était connue : un arrêté préfectoral de mars 1934 interdisait déjà toute extraction sur la côte de Plovan, juste au nord." },
         { title: 'La pierre à virer le temps', text: "Près de la chapelle Saint-Vio, une stèle de l'âge du fer servait jusqu'à l'entre-deux-guerres à commander la météo. Lors des rogations, les hommes forts de Tréguennec retournaient avec des bâtons le morceau de pierre posé au sol, pour appeler la pluie ou le beau temps selon les besoins des récoltes. Henri Pérennou se souvient d'y avoir vu son père à l'ouvrage." },
         { title: 'Une fontaine pour apprendre à marcher', text: "Au pardon de Saint-Vio, le quatrième dimanche de juin, la procession relie la chapelle à la fontaine, où le prêtre bénit l'eau. Réputée contre la fièvre, la fontaine aidait aussi les enfants qui tardaient à marcher : jusque dans les années 1960, on les y plongeait." },
+        { title: "Prad ar C'hastell, la prairie du château", text: "Le lieu-dit de l'usine s'écrit en breton Prad ar C'hastell (Prat ar Hastel sur les panneaux) : « la prairie du château » (traduit du breton par l'Office public de la langue bretonne). Mais quel château, au milieu des marais ? L'Office s'interroge : peut-être un souvenir des anciens habitants dont on a retrouvé le cimetière préhistorique tout proche. Certains anciens de Tréguennec pensent plutôt au manoir de Kergifineg, dont les maîtres possédaient ces terres." },
+        { title: "La coupure du cordon", text: "L'Office public de la langue bretonne écrit le nom du cordon An Erv Vili : erv, « cordon », et bili, « galets ». Les anciens parlaient aussi du Troc'h an Erv Vili, « la coupure dans le cordon de galets » : le débouché de l'étang de Trunvel (Loc'h Treñvel) sur la plage, une brèche qu'on nettoyait régulièrement pour assécher l'étang. On l'appelait encore Rog al Loc'h, « la déchirure de l'étang »." },
+        { title: "Des fresques sur le béton", text: "Aujourd'hui, les murs du concasseur portent deux fresques signées de l'artiste Héol, au milieu de graffitis « plus ou moins réussis », note la mairie. Et pour les plus anciens du pays, l'usine reste simplement « le chantier »." },
       ],
     },
   ],
@@ -215,6 +219,8 @@ export default {
     { label: "Fiche d'inventaire du patrimoine culturel immatériel de la France : la pierre de saint Vio ou la barque de saint Vio (Tréguennec), témoignage d'Henri Pérennou", url: 'https://nominis.cef.fr/contenus/st-vio.pdf' },
     { label: 'Wikipédia : Usine de concassage de galets de Tréguennec (d\'après Y. Marzin, A. Le Berre, J. Morvan, « Ero Vili », 2019)', url: 'https://fr.wikipedia.org/wiki/Usine_de_concassage_de_galets_de_Tr%C3%A9guennec' },
     { label: 'Wikipédia : Plovan (étangs et cordon de galets)', url: 'https://fr.wikipedia.org/wiki/Plovan' },
+    { label: "Office public de la langue bretonne : Les noms de lieux de Tréguennec (2009, PDF)", url: "https://www.fr.brezhoneg.bzh/include/viewFile.php?idtf=2576&path=d9%2F2576_011_Tregeneg-2009.pdf" },
+    { label: "Commune de Tréguennec : le site du concasseur à galets", url: "https://w12.treguennec.fr/le-site-du-concasseur-a-galets/" },
   ],
   pois: [
     { name: 'Station de baguage de Trunvel', coords: [-4.360358, 47.895883] },

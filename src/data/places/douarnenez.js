@@ -5,7 +5,8 @@
 // les 17 panneaux du « Chemin de la sardine », dossier de presse du centenaire de la grève (2024), DZ Mag 2024-2025
 // (pages de l'association Mémoire de la ville), livret du patrimoine religieux (Office de tourisme, 2019),
 // Office de tourisme du Pays de Douarnenez, notice de M. Peyron reproduite par Infobretagne, Ina (Ouest en mémoire),
-// Unidivers.
+// Unidivers. Veille du 5 décembre 2026 : POP PM29001715, Ina (Region00867, 00866, 00003, 00309), Bécédia,
+// Dastum (Musique Bretonne n° 275 et 280), Office public de la langue bretonne (noms de lieux de Douarnenez, 2005).
 import { C } from './media.js';
 
 export default {
@@ -65,6 +66,7 @@ export default {
       paragraphs: [
         "Douarnenez a donné son nom à la grande baie qui s'ouvre entre le cap de la Chèvre et la pointe du Millier. C'est la ville aux trois ports : le Rosmeur, port de pêche, le Port-Rhu et Tréboul, ports de plaisance. La commune actuelle date de 1945, quand Douarnenez a fusionné avec Ploaré, Pouldavid et Tréboul.",
         "Son nom viendrait du breton Douar an enez, « la terre de l'île » : le bourg dépendait alors du prieuré de l'île Tristan, l'îlot d'environ sept hectares qui garde l'entrée de la rivière et devient presqu'île à marée basse. Ses habitants ont un surnom : les Penn Sardin, les « têtes de sardines ».",
+        "L'Office public de la langue bretonne, qui a étudié tous les noms de lieux de la commune, rappelle que l'origine du nom est discutée. À côté de Douar an enez, « le territoire de l'île », il penche plutôt pour la piste de l'historien Bernard Tanguy : une forme usée de Tutuarn Enez, « l'île de Tutuarn », du nom du saint dont le prieuré occupait l'île. Le nom n'apparaît par écrit qu'au tout début du XVIe siècle (Douarnenectz, 1505), signe que la ville est jeune comparée aux vieilles paroisses voisines comme Ploaré.",
         "Vers 1118, l'évêque de Quimper donne l'île, alors appelée île Saint-Tutuarn, et « la terre qui en dépend » à l'abbaye de Marmoutier ; on ne l'appelle île Tristan qu'à partir de 1368 (son histoire a sa propre fiche). Le port, lui, reste longtemps un simple quartier de la vaste paroisse de Ploaré. Il ne devient commune qu'en 1790 et paroisse qu'en 1875. Tréboul, détaché de Poullan en 1880, et Pouldavid, détaché de Pouldergat en 1919, le rejoignent par l'arrêté du 14 juin 1945 qui crée le « Grand Douarnenez » : la population double d'un coup et atteint 20 764 habitants.",
       ],
     },
@@ -90,7 +92,7 @@ export default {
         "Avant la conserve, il y a eu la presse. Au XVIIIe siècle, on empile dans un baril des couches de sardines et de sel, puis on les presse une dizaine de jours pour en chasser l'huile. Au début du XIXe siècle, la ville compte 150 ateliers de presse qui produisent une douzaine de milliers de barils par an. Une « bourgeoisie des presses » s'enrichit : les Grivart, Delécluse ou Pennanros arment les chaloupes, vendent la rogue et négocient le poisson. La belle demeure de 1808 au n° 15 de la rue de la Marine en témoigne.",
         "La conserve arrive de Nantes, où l'invention de Nicolas Appert est mise en œuvre à grande échelle. Eugène Clairian ouvre la première conserverie de Tréboul en 1853, suivi par Jules Lemarchand et Auguste Chancerelle. En 1860, le maire Gustave Le Guillou de Penanros est le premier bourgeois des presses à se lancer, avec une conserverie sur l'île Tristan. Entre 1860 et 1900, pas moins de quarante conserveries sont construites de Tréboul au Rosmeur ; en 1878, 160 millions de sardines sont mises en boîte à Douarnenez et exportées dans le monde entier. La ville passe de 1 700 habitants en 1800 à 13 600 en 1906.",
         "En mer, la technique ne change pas pendant des générations : une fois le banc repéré, la chaloupe affale ses voiles, se stabilise face au vent à l'aviron, et l'on jette la rogue pour faire monter la sardine dans le filet droit tendu à l'arrière. À la fin du XIXe siècle, il faut 800 chaloupes et 4 000 pêcheurs pour nourrir les usines ; à terre, les « commises » des conserveurs achètent la pêche aux enchères sur les quais. Les cinq hommes d'équipage se partagent le revenu à parts égales.",
-        "Quand la sardine disparaît, entre 1902 et 1912, la misère s'abat sur la ville : en 1903, on distribue des vivres à la mairie. Les marins diversifient leurs pêches, chassent le thon entre l'Espagne et le sud de l'Irlande, la langouste au large de l'Afrique et des Antilles ; en 1938, Douarnenez est le troisième port thonier de France. En 1933, 18 usines emploient encore jusqu'à 1 850 personnes. Il reste aujourd'hui trois conserveries : Connétable (Chancerelle), premier employeur de la ville avec 578 salariés en 2024, Petit Navire et Kerbriant, la seule qui se visite.",
+        "Quand la sardine disparaît, entre 1902 et 1912, la misère s'abat sur la ville : en 1903, on distribue des vivres à la mairie. Les marins diversifient leurs pêches, chassent le thon entre l'Espagne et le sud de l'Irlande, la langouste au large de l'Afrique et des Antilles ; en 1938, Douarnenez est le troisième port thonier de France. En 1933, 18 usines emploient encore jusqu'à 1 850 personnes. Il reste aujourd'hui trois conserveries : Connétable (Chancerelle), premier employeur de la ville avec 578 salariés en 2024, Petit Navire et Kerbriant, la seule qui se visite. En 1997, Chancerelle a quitté le port, où elle était « coincée entre le port et les riverains », pour une usine neuve sur la zone de Lannugat : elle employait alors près de 300 personnes, quand il ne restait plus grand-chose des 130 conserveries inscrites au syndicat de Quimper en 1940.",
       ],
     },
     {
@@ -115,6 +117,7 @@ export default {
         "Penn sardin, « tête de sardine », désigne d'abord les ouvrières des conserveries, puis la petite coiffe qu'elles portaient, y compris à l'usine, où elle tenait les cheveux bien tirés. Elle serait issue d'une coiffe paysanne du cap Sizun, arrivée avec la grande vague d'émigration rurale des années 1860-1870. Pendant la grève de 1924, elle devient l'emblème des luttes sociales.",
         "Les filles entrent à l'usine vers 12 ou 13 ans. Elles habitent tout près des conserveries et guettent la cloche, la sirène ou l'appel de la crieuse qui annonce l'arrivée du poisson, de jour comme de nuit. Le poisson est étêté, plongé dans la saumure, lavé, séché, frit dans l'huile, mis en boîte et recouvert d'huile ; chaque étape a ses ouvrières, selon l'ancienneté et l'adresse. « Les sabots de générations d'ouvrières ont usé les pavés », disent les panneaux du chemin de la sardine.",
         "Pour tenir éveillées et oublier les brûlures de la saumure, elles chantent : des cantiques, des chansons d'amour, de marins disparus, et parfois de patrons injustes. La chanteuse douarneniste Claude Michel a écrit « Penn Sardin » en hommage à la grève : « Il fait encore nuit, elles sortent et frissonnent, le bruit de leurs pas dans la rue résonne ». La chanson est devenue un hymne, repris en chœur par la foule lors du centenaire.",
+        "Le breton résonnait aussi dans les fritures. Une ouvrière se souvenait en 1975 : « On commençait à 8 heures par les commandements de Dieu en breton ; une, toujours la même, entonnait, les autres reprenaient en chœur. Puis venaient les cantiques en français. Après 10 heures, c'étaient les chansons profanes. » Les filles inventaient aussi, sur des airs traditionnels, des couplets en breton pour se moquer des autres usines : « Merc'hed Penanros zo reñfermet / Emaint diwallet deus ar paotred », « Les filles de Penanros sont renfermées, elles sont préservées des garçons » (traduit du breton par Musique Bretonne). À Douarnenez, ce répertoire en breton a disparu de l'usine plus tôt qu'au Guilvinec, et le bruit des machines a fait taire tous les chants vers 1980.",
         "Joséphine Pencalet (1886-1972), veuve et gréviste, n'avait pas besoin de l'autorisation d'un mari pour se présenter. Élue dès le premier tour, le 3 mai 1925, sur la liste de Daniel Le Flanchec, elle siège quelques mois avant que le Conseil d'État n'annule son élection en novembre 1925, au motif qu'elle est une femme. Elle retourne à l'usine avec amertume. Son portrait est aujourd'hui la dernière étape du parcours de fresques de Marianne Larvol.",
       ],
     },
@@ -126,6 +129,7 @@ export default {
       paragraphs: [
         "Après 1860, le peintre Emmanuel Lansyer et le poète André Theuriet découvrent Douarnenez et sa baie, bientôt suivis par une foule d'artistes : Boudin, Renoir, Sérusier, Maufra, Picabia et même Picasso, selon l'Office de tourisme. Max Jacob aimait séjourner à l'hôtel Ty Mad de Tréboul, Yves Tanguy y passait ses vacances entre 1923 et 1928, et ses cendres ont été dispersées dans la baie en 1964. Le poète Georges Perros, arrivé en 1955, sillonnait la région sur la moto offerte par Jeanne Moreau.",
         "En 1934, le maire Daniel Le Flanchec fait surélever les halles de 1871 pour créer une salle des fêtes. Il commande au peintre Robert-Paulo Villard seize grandes toiles de 3,80 mètres sur 2,10 mètres, réalisées avec Abel Villard, Lionel Floch, Jim Sévellec, Gaston Pottier et Maurice Le Scouëzec. On y voit la plage du Ris, l'île Tristan, la pêche à la sardine, les régates et l'Abri du marin. Ces toiles sont classées monuments historiques depuis 1997.",
+        "Les dates se précisent dans les archives. La commande officielle, au prix forfaitaire de 60 000 francs, se règle en 1937 : la lettre de Robert-Paulo Villard présentant ses cinq « collaborateurs » au maire est datée du 20 juin 1937, et la notice du ministère de la Culture, qui attribue la commande à Abel Villard, la date aussi de 1937. Les toiles sont peintes en 1938, pour montrer l'évolution de la ville et du port en cinquante ans. Chaque peintre a son coin : le Ris pour Abel Villard, les Plomarc'h et le Rosmeur pour Robert-Paulo Villard, la pêche pour Lionel Floch, la digue, l'Abri du marin et l'île Tristan pour Jim Sévellec, le Guet et le Port-Rhu pour Gaston Pottier, Pouldavid pour Maurice Le Scouëzec. Inscrites en 1996, classées le 25 avril 1997, elles ont été restaurées en 2002.",
         "Douarnenez a aussi le sens de la fête. Les Gras, son carnaval, sont mentionnés dès 1835 : pour les Douarnenistes, ils marquent aussi la fin de l'hiver, quand les pêcheurs ont peu travaillé. Tout commence avec l'intronisation du Den Paolig, un géant de papier mâché d'environ trois mètres, qui finit brûlé sur le quai du Rosmeur. Le Festival de cinéma, créé en 1978, donne chaque été la parole aux peuples minorisés.",
         "En juillet 1986, pour la première fois en France, un grand rassemblement de voiliers du patrimoine voit le jour à Douarnenez, là où s'est installée la revue Le Chasse-Marée. Près de 400 bateaux venus de France, d'Europe du Nord et de Grande-Bretagne convergent vers le port ; en 1988, le Sedov, plus grand quatre-mâts barque du monde, est de la fête. Les Fêtes maritimes ont lieu tous les deux ans : l'édition de juillet 2026 a fêté leurs 40 ans, et la prochaine est prévue en juillet 2028.",
       ],
@@ -192,6 +196,22 @@ export default {
           text: "La porte monumentale du cimetière de Ploaré sert aussi de monument aux morts de 14-18. Regarde le bas-relief : il montre une penn sardin, une ouvrière d'usine, en pleurs. Au cimetière marin de Tréboul, l'un des quatorze de France, reposent John-Antoine Nau, premier prix Goncourt, et le poète Georges Perros.",
         },
         {
+          title: 'Sous une voûte de filets',
+          text: "En juillet 1945, le général de Gaulle fait le tour de la Bretagne libérée. À Douarnenez, les marins l'accueillent sous une voûte de filets de pêche si basse qu'il doit courber la tête : « les pêcheurs de sardines savent aussi être d'excellents décorateurs », commentent les Actualités françaises du 27 juillet 1945.",
+        },
+        {
+          title: '420 hommes ne sont pas revenus',
+          text: "Interrogé par France Inter en 1993, le patron pêcheur Édouard Ansquer, monté à bord à 12 ans pour la pêche au thon, raconte : de 1927 jusqu'à 1950, l'année où il a lui-même perdu son père en mer, « 420 hommes de ce quartier, mousses, hommes, ne sont pas revenus ». Les bateaux étaient petits, il n'y avait pas de météo, et des équipages de 18 ou 20 hommes disparaissaient d'un coup, chaque hiver.",
+        },
+        {
+          title: 'Un maire tatoué',
+          text: "Daniel Le Flanchec, élu maire le 7 octobre 1924, était borgne et tatoué : « mort aux vaches » sur la main droite, « entre quatre murs, j'emmerde la sûreté » sur la gauche, raconte l'historien Jean-Michel Le Boulanger. Pendant la grève, il chantait à tue-tête au café L'Aurore quand les briseurs de grève lui ont tiré dessus, le 1er janvier 1925.",
+        },
+        {
+          title: 'Ce que disent les noms',
+          text: "Selon l'Office public de la langue bretonne, Tréboul, Treboull en breton, réunit trev, un établissement du haut Moyen Âge, et poull, l'anse. Le Rosmeur, Ar Rozveur, c'est « la grande colline », celle qui borde le port. Ploaré, Ploare, est l'ancienne paroisse (plou) de saint Herle, un saint venu d'outre-Manche dont on ne connaît pas la vie. Quant à la place de l'Enfer, Plasenn an Ifern, l'ancien maire Michel Mazéas y voyait plutôt le nom d'un ruisseau, Ilvern, mal compris.",
+        },
+        {
           title: 'Des cabines avec trappe',
           text: "Les quelque 70 cabines blanches de la plage du Ris sont là depuis les années 1930. Démontables à l'origine, elles l'ont été pendant la guerre. Certaines avaient une trappe donnant directement sur le sable, pratique pour garder quelques bouteilles au frais.",
         },
@@ -215,8 +235,10 @@ export default {
     { year: '1921', text: 'Premier maire communiste élu en France.' },
     { year: '1924', text: 'Grève des Penn Sardin, 46 jours ; accord signé le 6 janvier 1925, reprise du travail le 8.' },
     { year: '1925', text: 'Le 3 mai, Joséphine Pencalet est élue au conseil municipal.' },
+    { year: '1938', text: 'Six peintres achèvent les seize toiles de la salle des fêtes, commandées en 1937.' },
     { year: '1943', text: 'Le 6 avril, le Dalc\'h Mad quitte Tréboul pour l\'Angleterre.' },
     { year: '1945', text: 'Le 14 juin, naissance du Grand Douarnenez avec Ploaré, Pouldavid et Tréboul.' },
+    { year: '1945', text: 'En juillet, le général de Gaulle passe sous une voûte de filets de pêche.' },
     { year: '1958', text: 'Achèvement du nouveau port de pêche, gagné sur la mer.' },
     { year: '1978', text: 'Premier Festival de cinéma de Douarnenez.' },
     { year: '1986', text: 'Premier grand rassemblement de voiliers du patrimoine, futur Fêtes maritimes.' },
@@ -322,6 +344,13 @@ export default {
       credit: 'George Kennedy Brandriff, domaine public',
       page: 'https://commons.wikimedia.org/wiki/File:Douarnenez,_France,_Church_and_Street_by_George_Kennedy_Brandriff,_1929.jpg',
     },
+    {
+      year: '1904',
+      src: `${C}/thumb/4/4a/Douarnenez_-_dessin_-_HR_%28Henri_Rivi%C3%A8re%29_%28monogr.%29_-_btv1b53233965v.jpg/1280px-Douarnenez_-_dessin_-_HR_%28Henri_Rivi%C3%A8re%29_%28monogr.%29_-_btv1b53233965v.jpg`,
+      caption: "La baie de Douarnenez dessinée par Henri Rivière (Bibliothèque nationale de France).",
+      credit: 'Henri Rivière, domaine public (BnF)',
+      page: 'https://commons.wikimedia.org/wiki/File:Douarnenez_-_dessin_-_HR_(Henri_Rivi%C3%A8re)_(monogr.)_-_btv1b53233965v.jpg',
+    },
   ],
   photos: [
     {
@@ -408,6 +437,20 @@ export default {
       poster: 'https://fresques.ina.fr/ouest-en-memoire/media/imagette/512x384/Region00427',
     },
     {
+      title: 'Vie de marin de Douarnenez (1993)',
+      caption: "Archive de France Inter (Ina) : en mer avec le patron Édouard Ansquer, qui raconte la palangre, les naufrages et les longues absences.",
+      embed: 'https://fresques.ina.fr/ouest-en-memoire/export/player/Region00867',
+      page: 'https://fresques.ina.fr/ouest-en-memoire/fiche-media/Region00867/vie-de-marin-de-douarnenez.html',
+      poster: 'https://fresques.ina.fr/ouest-en-memoire/media/imagette/512x384/Region00867',
+    },
+    {
+      title: 'Souvenirs de femmes de marins (1993)',
+      caption: "Archive de France Inter (Ina) : Lisette, Joséphine et Camille, 87 à 91 ans, racontent à Tréboul la misère, l'attente et la mer qui leur a pris père, mari ou fils.",
+      embed: 'https://fresques.ina.fr/ouest-en-memoire/export/player/Region00866',
+      page: 'https://fresques.ina.fr/ouest-en-memoire/fiche-media/Region00866/souvenirs-de-femmes-de-marins.html',
+      poster: 'https://fresques.ina.fr/ouest-en-memoire/media/imagette/512x384/Region00866',
+    },
+    {
       title: 'Il y a 100 ans, la grève victorieuse des sardinières',
       caption: 'Reportage de France 24 pour le centenaire de la grève de 1924.',
       embed: 'https://www.youtube-nocookie.com/embed/nkx5-ViANpQ',
@@ -430,7 +473,7 @@ export default {
         "On raconte que la ville d'Ys, ou Keris, s'étendait jadis à la place de la baie de Douarnenez, protégée de la mer par une digue fermée d'écluses. Après une nuit d'orgie, Dahut, la fille du roi Gradlon, en ouvrit les portes.",
         "Le roi n'eut que le temps de sauter à cheval, sa fille en croupe, et de fuir vers les collines. Mais le flot suivait les pas du cheval, et une voix criait du fond de la mer : « Jette le diable dans la mer ! » Gradlon comprit enfin et repoussa sa fille dans les vagues, qui s'arrêtèrent aussitôt. L'endroit où Dahut fut engloutie s'appellerait depuis Pouldahut, devenu Pouldavid.",
       ],
-      truth: "Pour l'auteur de la notice, M. Peyron, il reste de la légende qu'un envahissement de la mer a pu modifier la côte vers le Ve ou le VIe siècle : aux grandes marées, on trouve encore des troncs d'arbres loin du rivage. La Ville rappelle que la légende a été mise en forme au XIIe siècle ; elle a aujourd'hui son circuit artistique dans les rues du centre. Autre légende locale, celle de l'île Tristan, où le chevalier de la Table ronde serait mort d'amour pour Yseult.",
+      truth: "Pour l'auteur de la notice, M. Peyron, il reste de la légende qu'un envahissement de la mer a pu modifier la côte vers le Ve ou le VIe siècle : aux grandes marées, on trouve encore des troncs d'arbres loin du rivage. La Ville rappelle que la légende a été mise en forme au XIIe siècle ; elle a aujourd'hui son circuit artistique dans les rues du centre. Autre légende locale, celle de l'île Tristan, où le chevalier de la Table ronde serait mort d'amour pour Yseult. Pour l'Office public de la langue bretonne, Pouldavid réunit poull, « l'anse, l'étendue d'eau », et le prénom David ; mais sa forme bretonne, Pouldahu, attestée dans les textes en breton depuis le début du XVIIIe siècle, rappelle bel et bien le nom de Dahut. Au XVe siècle, quand ses toiles à voiles, les « Poldavis », se vendaient dans toute l'Europe, Pouldavid était une ville et Douarnenez un simple bourg.",
       teller: 'Tradition rapportée par M. Peyron dans sa notice sur Douarnenez',
       source: { label: 'Infobretagne : Douarnenez (notice de M. Peyron)', url: 'https://www.infobretagne.com/douarnenez.htm' },
     },
@@ -444,6 +487,23 @@ export default {
       truth: "Ces dévotions s'inscrivent dans une foi marquée par les missions de Michel Le Nobletz et du Père Maunoir au XVIIe siècle, et par les dangers du métier : au XXe siècle, 870 marins de Douarnenez ont péri en mer. Les chaloupes étaient bénies, et au mois d'août de longues processions accompagnaient la bénédiction de la mer.",
       teller: "Traditions relevées par l'Office de tourisme et la Ville de Douarnenez",
       source: { label: 'Office de tourisme du Pays de Douarnenez : livret du patrimoine religieux (2019)', url: 'https://www.douarnenez.bzh/wp-content/uploads/2022/06/Livret-patrimoine-religieux-version-web.pdf' },
+    },
+    {
+      kind: 'Chanson',
+      title: "Merc'hed Douarnenez, les filles d'usine",
+      paragraphs: [
+        "Entre l'arrivée des conserveries et la fin du chant en breton à l'usine, les « filles des fritures », merc'hed ar friturioù, ont composé sur des airs traditionnels des couplets moqueurs en breton, pour brocarder les filles des autres quartiers et surtout des autres usines.",
+        "Dans celui-ci, les filles de Douarnenez vont sur les rochers appeler les bateaux, filent aux pardons avec leurs paniers noirs pour y mettre des bonbons, ou vont à l'église voir les laquais friser leurs moustaches. Et le refrain lance, comme une marchande sur le quai : « Oh oh madame madame, oh oh sardin fresk a po ! », « Vous aurez des sardines fraîches ! »",
+        "Pendant la grève de 1924, c'est un autre cri en breton qui résonne en boucle dans les cortèges : « Pemp real a vo ! », « Cinq réaux nous aurons ! », soit 25 sous de l'heure.",
+      ],
+      quote: {
+        text: "Merc'hed Douarnenez ha merc'hed ar friturioù / A yaont war menezeier da choual war ar bagoù",
+        lang: 'br',
+        translation: "« Les filles de Douarnenez et les filles d'usines vont sur les rochers appeler les bateaux » (traduit du breton par Musique Bretonne)",
+      },
+      truth: "L'ethnologue Michel Colleu juge ce répertoire satirique en breton, né dans un paysage industriel, original : il n'en connaît pas d'équivalent. Des versions ont été recueillies à Douarnenez comme au Guilvinec. Les chansons ont été réunies en 2022 dans le recueil « Douarnenez en chansons, Kanit pennoù-sardin ! » (148 chansons en français, en breton et en douarneniste), et une « foule chantante » de 450 inscrits les a reprises dans les rues pour le centenaire de la grève, le 23 novembre 2024.",
+      teller: "Version d'Anna Soubenn-Divanac'h, enregistrée en 1963 par D. Laurent et R. Gargadennec, publiée par Michel Colleu",
+      source: { label: "Dastum, Musique Bretonne n° 280 (nov. 2024), p. 32-37 : « Chansons des sardinières » (Michel Colleu)", url: 'https://www.dastum.bzh/wp-content/uploads/2024/11/MB280-32-37-Chansons-des-sardini%C3%A8res-recbd.pdf' },
     },
   ],
   practical: [
@@ -506,6 +566,16 @@ export default {
     { label: "Ina, L'Ouest en mémoire : festival des vieux gréements (1986)", url: 'https://fresques.ina.fr/ouest-en-memoire/fiche-media/Region00427/festival-des-vieux-greements.html' },
     { label: "Ina, L'Ouest en mémoire : les Gras de Douarnenez (1996)", url: 'https://fresques.ina.fr/ouest-en-memoire/fiche-media/Region00396/les-gras-de-douarnenez.html' },
     { label: 'Unidivers : les sardinières de Douarnenez et Joséphine Pencalet', url: 'https://unidivers.fr/sardinieres-douarnenez-histoire-bretagne-pencalet/' },
+    { label: "Ministère de la Culture, POP (Palissy) : 16 tableaux de la salle des fêtes, PM29001715 (commande 1937, toiles 1938, classées le 25 avril 1997)", url: 'https://pop.culture.gouv.fr/notice/palissy/PM29001715' },
+    { label: "Office public de la langue bretonne : noms de lieux de Douarnenez, étude normative (2005, validée par Divi Kervella)", url: 'https://www.fr.brezhoneg.bzh/include/viewFile.php?idtf=3442&path=55%2F3442_965_Douarnenez-2005.pdf' },
+    { label: "Dastum, Musique Bretonne n° 280 (nov. 2024) : « Chansons des sardinières », par Michel Colleu", url: 'https://www.dastum.bzh/wp-content/uploads/2024/11/MB280-32-37-Chansons-des-sardini%C3%A8res-recbd.pdf' },
+    { label: "Dastum, Musique Bretonne n° 275 (2023) : « Douarnenez en chansons, recueillir et rechanter »", url: 'https://www.dastum.bzh/wp-content/uploads/2023/07/MB275-15-19-Douarnenez-en-chansons-bd.pdf' },
+    { label: "Bécédia : « Douarnenez 1924-1925 : les grandes grèves de la conserve » (Jean-Michel Le Boulanger, 2016)", url: 'https://bcd.bzh/becedia/fr/douarnenez-1924-1925-les-grandes-greves-de-la-conserve' },
+    { label: "Ina, L'Ouest en mémoire : vie de marin de Douarnenez (France Inter, 1993)", url: 'https://fresques.ina.fr/ouest-en-memoire/fiche-media/Region00867/vie-de-marin-de-douarnenez.html' },
+    { label: "Ina, L'Ouest en mémoire : souvenirs de femmes de marins (France Inter, 1993)", url: 'https://fresques.ina.fr/ouest-en-memoire/fiche-media/Region00866/souvenirs-de-femmes-de-marins.html' },
+    { label: "Ina, L'Ouest en mémoire : le général de Gaulle en Bretagne (Actualités françaises, 27 juillet 1945)", url: 'https://fresques.ina.fr/ouest-en-memoire/fiche-media/Region00003/le-general-de-gaulle-en-bretagne.html' },
+    { label: "Ina, L'Ouest en mémoire : une nouvelle usine Connétable à Douarnenez (FR3, 1997)", url: 'https://fresques.ina.fr/ouest-en-memoire/fiche-media/Region00309/une-nouvelle-usine-connetable-a-douarnenez.html' },
+    { label: "Wikimedia Commons : Henri Rivière, Douarnenez, dessin (1904, BnF btv1b53233965v)", url: 'https://commons.wikimedia.org/wiki/File:Douarnenez_-_dessin_-_HR_(Henri_Rivi%C3%A8re)_(monogr.)_-_btv1b53233965v.jpg' },
   ],
   pois: [],
 };

@@ -4,6 +4,7 @@
 // Que Choisir, Ouest-France, Le Télégramme, infobretagne, et Wikipédia (Le Guilvinec) comme base de départ.
 // Enrichie le 5 décembre 2026 : « 120 années d'histoire au Guilvinec » de Pierre-Jean Berrou (site de la mairie)
 // et site de l'association Les Abris du marin.
+// Veille du 5 décembre 2026 : sources en breton traduites (Office public de la langue bretonne, études toponymiques), bilan FranceAgriMer des ventes en halles à marée 2024.
 import { C } from './media.js';
 
 export default {
@@ -99,6 +100,9 @@ export default {
         { title: 'La vente « au bouton »', text: "Quand la criée ouvre en 1957, les côtiers continuent d'être vendus « au bouton », dans une baraque à part : les vieux mareyeurs préféraient rester assis devant leur bouton plutôt que debout devant les caisses. Il faut attendre mars 1959 pour que le crieur Michel Le Gall lance la vente à l'estime, aux enchères montantes." },
         { title: 'Un chalutier sous le pont', text: "Dans la nuit du 15 au 16 octobre 1987, l'ouragan souffle à plus de 200 km/h. Au port, plusieurs bateaux rompent leurs amarres et vont se jeter contre le pont de Léchiagat ; l'« Athéna » passe même dessous et finit échoué au fond de l'arrière-port. Prévenus, les chalutiers étaient heureusement restés à quai." },
         { title: 'Une flotte qui s\'est réduite', text: "Après le Brexit, un plan d'accompagnement a financé la déconstruction de bateaux de pêche : 47 navires ont été déconstruits dans l'interrégion Nord Atlantique-Manche Ouest. Selon l'administration maritime, ces départs ont pesé en 2023 sur l'activité des criées de Lorient et du sud du Finistère." },
+        { title: "Une lotte sur trois", text: "Selon le bilan national de FranceAgriMer pour 2024, seule la criée de Boulogne devance Le Guilvinec en valeur : 44,5 millions d'euros de ventes pour 9 199 tonnes. Pour la lotte, Le Guilvinec est premier, et de loin : 2 834 tonnes sur les 9 261 tonnes vendues dans toutes les halles à marée de France, soit près d'une lotte sur trois." },
+        { title: "Ar Gelveneg, un nom qui résiste", text: "En breton, Le Guilvinec se dit Ar Gelveneg (Kerluinec en 1381). Son sens reste une énigme. Le début serait une forme altérée de kêr, « village, lieu habité ». Pour la suite, l'historien Bernard Tanguy pensait à maeneg, « pierrier », mais l'Office public de la langue bretonne en doute : la forme de 1381 ne colle pas. D'autres pistes, « endroit ligneux » ou « pourvu d'une pointe », ne correspondent pas non plus aux formes anciennes." },
+        { title: "Le rocher sous le béton", text: "Dans le port, un rocher s'appelait Maen Krenn, « la pierre arrondie et trapue » (traduit du breton par l'Office public de la langue bretonne). Il est aujourd'hui recouvert de ciment." },
       ],
     },
   ],
@@ -230,6 +234,8 @@ export default {
     { label: 'Les Abris du marin : historique (fondation des abris, fréquentation en 1919)', url: 'https://lesabrisdumarin.fr/index.php/historique/' },
     { label: 'Infobretagne : Le Guilvinec', url: 'https://www.infobretagne.com/guilvinec.htm' },
     { label: 'Wikipédia : Le Guilvinec', url: 'https://fr.wikipedia.org/wiki/Le_Guilvinec' },
+    { label: "FranceAgriMer : données de vente déclarées en halles à marée en 2024 (édition mai 2025, PDF)", url: "https://www.franceagrimer.fr/sites/default/files/2025-06/BIL-MER-VENTES_HAM-A24.pdf" },
+    { label: "Office public de la langue bretonne : Les noms de lieux du Guilvinec (2009, PDF)", url: "https://www.fr.brezhoneg.bzh/include/viewFile.php?idtf=4137&path=cc%2F4137_440_Ar-Gelveneg-2009.pdf" },
   ],
   pois: [
     { name: 'Haliotika, la cité de la pêche', coords: [-4.2834, 47.7931] },

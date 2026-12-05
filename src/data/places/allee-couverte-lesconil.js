@@ -5,6 +5,7 @@
 // d'explorations », p. 172-174, et procès-verbaux) et 1884 (Bigot, statistique monumentale), infobretagne (Poullan,
 // d'après H. Pérennès), guide de l'office de tourisme du Pays de Douarnenez, et Wikipédia (Allée couverte de Lesconil,
 // Poullan-sur-Mer, bibliographie : P. du Châtellier 1895, A. Burl 1987, G. Guénin 1936) comme base de départ.
+// Veille du 5 décembre 2026 : Office public de la langue bretonne (noms de lieux de Poullan-sur-Mer, 2005).
 import { C } from './media.js';
 
 export default {
@@ -85,6 +86,8 @@ export default {
         { title: 'Trente-huit ans de patience', text: "Paul du Châtellier demande le classement du monument dès 1884, trois ans après la fouille. Il faut attendre 1922, et l'insistance du commandant Alfred Devoir et du docteur Louis Capitan, pour l'obtenir. Abgrall ironise sur la « puissance des magnats » qui veillaient alors sur les mégalithes de France, Anatole de Barthélemy et Gabriel de Mortillet." },
         { title: 'Une pierre pour le grain', text: "Parmi les objets trouvés en 1881 figure une pierre à concasser le blé : un rappel que les bâtisseurs de ces tombes étaient d'abord des agriculteurs." },
         { title: 'Lutins, nains ou fées ?', text: "Le nom change selon les témoins : ty-corriket, « maison des nains ou des lutins », pour les fermiers d'Abgrall ; « galerie dite des fées » pour le Bulletin de 1884 ; Ty-ar-Boudiged, « maison des fées », selon d'autres témoignages. Mais ce sont toujours les petits êtres de la lande qui en sont propriétaires." },
+        { title: 'Le nom officiel des korrigans', text: "Pour fixer le nom breton du monument, l'Office public de la langue bretonne a tranché : Ti ar C'horriked, « la maison des korrigans ». C'est la forme donnée par le chanoine Pérennès, prêtre brittophone de la région, et la plus conforme à la grammaire bretonne, même si l'enquête orale a recueilli « Ti ar Gourriked »." },
+        { title: 'La cour du noble guerrier', text: "Selon l'Office public de la langue bretonne, Leskonil réunit lez, « la cour seigneuriale », et le nom d'homme Konel, formé de kon, « chien, loup, guerrier », et de hael, « noble, généreux ». Le nom est noté Lisconnel en 1635 et ne prend sa forme actuelle qu'en 1829. Poullan, Poullann en breton, est quant à elle une ancienne paroisse primitive : ploe, « paroisse », associé à lann, « l'ermitage, le monastère »." },
         { title: 'Des korrigans dans tout le Finistère', text: "Lesconil n'est pas la seule « maison des korrigans ». À Beuzec-Cap-Sizun, l'allée couverte de Kerbannalec porte le même nom de Ty ar C'horriket, attesté par les cartes postales du début du XXe siècle, et celle de Pors Poulhan, à Plouhinec, s'appelle Menez Korriged." },
         { title: 'Deux classements le même jour', text: "Le 6 mars 1923, deux autres mégalithes de Poullan sont classés : le menhir de Tréota et le dolmen arc-bouté de Parc-ar-C'horq. La Société archéologique remercie pour cela « le zèle et l'initiative » de son membre M. Monot, de Pont-l'Abbé." },
         { title: 'Cinq cents tumulus à l\'horizon', text: "Le baron Halna du Fretay, qui fouilla les tumulus de Poullan à la fin du XIXe siècle, résumait sa méthode ainsi : « J'arrive, fouille, trouve, prends et m'en vais. » En 1888, raconte Le Carguet, il comptait encore cinq cents tumulus depuis le haut du dolmen de Kervini, à Poullan." },
@@ -175,6 +178,7 @@ export default {
     },
   ],
   sources: [
+    { label: "Office public de la langue bretonne : noms de lieux de Poullan-sur-Mer, étude normative (2005), notices Leskonil, Poullann, Ti ar C'horriked", url: 'https://www.fr.brezhoneg.bzh/include/viewFile.php?idtf=3441&path=b4%2F3441_901_Poullann-2005.pdf' },
     { label: "POP (Mérimée) : allée couverte de Lesconil dite Ty-arc'horriquet, PA00090312", url: 'https://pop.culture.gouv.fr/notice/merimee/PA00090312' },
     { label: 'POP (Mérimée) : menhir de Tréota, PA00090315', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00090315' },
     { label: 'POP (Mérimée) : chapelle Notre-Dame-de-Kérinec et abords, PA00090313', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00090313' },
