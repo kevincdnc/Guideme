@@ -9,7 +9,10 @@
 - Photos : uniquement libres de droits (Wikimedia Commons…) avec auteur et licence.
 - **« Ce qui le rend unique » (`records`)** : uniquement des faits vraiment exceptionnels et vérifiés,
   à l'échelle de la France, de l'Europe ou du monde (un « premier », un « seul », un record mesurable).
-  Pas de superlatif local (« la plus vaste chapelle de la commune »), pas de simple ressemblance ou
-  de citation : ces informations vont dans les anecdotes. Si un lieu n'a rien de tel, pas de `records`
-  (le bloc ne s'affiche pas). Niveaux : `or` (unique au monde / en France), `argent` (remarquable),
+  Un fait régional (Bretagne, Finistère) peut aussi être médaillé s'il est vraiment marquant et vérifié
+  (« monument préféré des Bretons », « dernières colonies du Finistère ») : niveau choisi selon son
+  importance, souvent `bronze`. Pas de superlatif communal (« la plus vaste chapelle de la commune »),
+  pas d'hypothèse présentée comme un fait, pas de simple ressemblance ou de citation : ces informations
+  vont dans les anecdotes. Si un lieu n'a rien de tel, pas de `records` (le bloc ne s'affiche pas).
+  Niveaux : `or` (unique au monde / en France, ou fait majeur), `argent` (remarquable),
   `bronze` (notable).

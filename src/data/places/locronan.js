@@ -37,9 +37,9 @@ export default {
     { value: '12', label: 'stations de la Grande Troménie' },
     { value: '26+', label: 'films tournés depuis 1921' },
   ],
-  records: [
-    { medal: 'or', scope: 'Unique', title: 'Le seul nemeton encore visible', text: 'Un bois sacré gaulois, dont la Troménie suit le tour.' },
-  ],
+  // Ancienne médaille « Le seul nemeton encore visible » retirée (déc. 2026) : c'est une hypothèse, pas un fait vérifié.
+  // Son contenu est repris dans la section sur la Troménie, avec la nuance.
+  records: [],
   funFact: { title: 'Polanski a fait enterrer les fils', text: 'Pour le tournage de Tess (1979), tous les réseaux électriques et téléphoniques du village ont été enterrés. Ils le sont restés. Selon l\'office de tourisme, les travaux, commencés rue Saint-Maurice, ont été en partie financés par Roman Polanski.' },
   sections: [
     {
@@ -69,7 +69,7 @@ export default {
       nav: 'Troménie',
       title: 'La Troménie, un tour du bois sacré',
       paragraphs: [
-        "Bien avant saint Ronan, la forêt du Névet abritait un nemeton, un bois sacré gaulois. Son enceinte, un grand quadrilatère d'une douzaine de kilomètres de tour, comptait douze points remarquables, peut-être les douze mois de l'année celtique, marqués probablement par des menhirs.",
+        "Bien avant saint Ronan, la forêt du Névet abritait un nemeton, un bois sacré gaulois. Son enceinte, un grand quadrilatère d'une douzaine de kilomètres de tour, comptait douze points remarquables, peut-être les douze mois de l'année celtique, marqués probablement par des menhirs. La Troménie en suivrait le tour. C'est l'hypothèse de l'ethnologue Donatien Laurent : elle est appuyée par le nom du Névet, venu du gaulois *nemeto-, « sacré », mais aucun vestige du sanctuaire n'a été retrouvé sur le terrain.",
         "Ce sont ces points que suit la Troménie, du breton tro minihi, « le tour du lieu saint ». Chaque deuxième dimanche de juillet a lieu la petite Troménie. Tous les six ans, la Grande Troménie fait le tour complet, ponctué de douze stations marquées aujourd'hui par des calvaires. La dernière a eu lieu du 13 au 20 juillet 2025 ; la prochaine est annoncée pour 2031.",
         "Le parcours de la Grande Troménie, un peu plus de 12 kilomètres à travers la plaine du Porzay et la montagne du Prieuré, reste ouvert une semaine, jour et nuit. Les paysans fauchent les blés sur son passage et jettent des ponts sur les ruisseaux. Le long du chemin, 42 huttes de branchages et de draps blancs abritent les statues des saints apportées par les paroisses voisines, et douze croix de granit marquent les stations. La petite Troménie, elle, fait 6 kilomètres ; en 2026, elle a lieu le 12 juillet.",
         "En breton, on dit an Droviny, avec l'accent sur la dernière syllabe : un argument, notait un auteur en 1923, pour y lire tro minihi, « le tour de l'asile monastique », plutôt que tro menez, « le tour de la montagne ». Le tracé suit d'ailleurs les limites de l'ancien prieuré. Un procès-verbal de 1618 parle déjà d'une procession « de sept ans en sept ans » qui réunit 8 000 à 10 000 personnes ; en 1905, on compte 15 000 fidèles et 25 prêtres. Au retour, les pèlerins font trois fois le tour du tombeau de saint Ronan, dans le Pénity.",
@@ -320,6 +320,8 @@ export default {
     { icon: 'church', title: 'Bonne-Nouvelle et Ar Sonj', text: "À voir aussi : la chapelle Notre-Dame-de-Bonne-Nouvelle et ses vitraux de Manessier, en contrebas du bourg, et la chapelle Ar Sonj et ses vitraux de Bazaine, au sommet de la montagne. De la place des Charrettes, la vue porte jusqu'au Menez-Hom." },
   ],
   sources: [
+    { label: 'Wikipédia : Troménie de Locronan (hypothèse du nemeton, Donatien Laurent)', url: 'https://fr.wikipedia.org/wiki/Trom%C3%A9nie_de_Locronan' },
+    { label: 'Persée : « Analyse d\'un rituel : la Troménie de Locronan », Annales de Bretagne, 1980', url: 'https://www.persee.fr/doc/abpo_0399-0826_1980_num_87_4_3030' },
     { label: 'Wikipédia : Locronan', url: 'https://fr.wikipedia.org/wiki/Locronan' },
     { label: 'POP (Mérimée) : église Saint-Ronan (classée par la liste de 1846)', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00090077' },
     { label: 'POP (Mérimée) : place de l\'Église avec son puits banal', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00090079' },

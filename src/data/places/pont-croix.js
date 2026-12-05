@@ -34,7 +34,7 @@ export default {
   },
   records: [
     { medal: 'or', scope: 'France', title: 'Le premier village de France élu « Best Tourism Village »', text: 'Par ONU Tourisme, en octobre 2025, parmi 52 villages du monde.', more: "En 2025, ONU Tourisme a distingué 52 villages dans le monde pour leur tourisme durable, la qualité de vie de leurs habitants et leur patrimoine. Pont-Croix, 1 635 habitants, est le premier village de France à recevoir ce titre, créé en 2021. La distinction salue aussi le travail mené dans le cadre de la démarche Petites Cités de Caractère." },
-    { medal: 'argent', scope: 'Bretagne', title: 'La flèche qui a servi de modèle à la cathédrale de Quimper', text: 'Pour achever les flèches de Saint-Corentin, au XIXe siècle.', more: "La flèche de Notre-Dame-de-Roscudon, avec sa double galerie et ses clochetons d'angle, a servi de modèle à l'architecte diocésain Joseph Bigot pour terminer, au XIXe siècle, les flèches restées inachevées de la cathédrale Saint-Corentin de Quimper." },
+    { medal: 'bronze', scope: 'Bretagne', title: 'La flèche qui a servi de modèle à la cathédrale de Quimper', text: 'Pour achever les flèches de Saint-Corentin, au XIXe siècle.', more: "La flèche de Notre-Dame-de-Roscudon, avec sa double galerie et ses clochetons d'angle, a servi de modèle à l'architecte diocésain Joseph Bigot pour terminer, au XIXe siècle, les flèches restées inachevées de la cathédrale Saint-Corentin de Quimper." },
   ],
   sections: [
     {
