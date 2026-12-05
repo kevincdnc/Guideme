@@ -203,5 +203,30 @@
   "part": 43,
   "nouveaux": 23,
   "total": 54
+ },
+ "ile-tristan": {
+  "part": 43,
+  "nouveaux": 50,
+  "total": 116
+ },
+ "plomarch": {
+  "part": 53,
+  "nouveaux": 62,
+  "total": 117
+ },
+ "allee-couverte-lesconil": {
+  "part": 47,
+  "nouveaux": 37,
+  "total": 78
+ },
+ "port-musee": {
+  "part": 62,
+  "nouveaux": 82,
+  "total": 133
+ },
+ "diable-du-juch": {
+  "part": 53,
+  "nouveaux": 75,
+  "total": 141
  }
 }
