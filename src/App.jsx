@@ -1559,13 +1559,51 @@ export default function App() {
       </div>
 
       {desktop && listUx !== 'b' && (
-        <aside className={`sidebar ${filtersOpen ? 'is-filtering' : ''}`}>
-          {filtersOpen ? (
-            <FiltersPage panel tag={tag} zone={zone} types={types} prots={prots} actives={deskActives} count={visible.length}
-              visitedCount={allVisited.length} wantedCount={wanted.length} legend={legend} onLegend={setLegend} query={query} onQuery={setQuery} protGroups={PROT_GROUPS}
-              onTag={changeTag} onZone={changeZone} onTypes={changeTypes} onProts={changeProts} onClear={clearFilters} onClose={() => setFiltersOpen(false)} />
-          ) : (<>
+        <aside className="sidebar">
           <header className="brand-bar"><Brand /><ProgressFlag visited={visited} onPick={select} onAccount={() => setAccount(true)} onTerritory={showTerritory} onOpenChange={(o) => o && mapRef.current?.goHome()} onFocusType={(id) => mapRef.current?.focusType(id)} onHoverPays={(r, ids) => mapRef.current?.hoverPays(r?.id, r?.color, ids)} /><ProfileMenu onOpen={open} onAccount={() => setAccount(true)} /></header>
+          {filtersOpen ? (
+            // Panneau de filtres (même interface que la vue liste) : la navigation reste en haut ;
+            // en dessous, « Effacer les filtres » et la croix pour revenir à la vue normale
+            <div className="lux-filters side-filters">
+              <div className="lux-fhead side-fhead">
+                <p className="lux-kicker">Filtrer</p>
+                <span className="side-fhead-act">
+                  {deskActives.length > 0 && <button className="lux-clear" onClick={clearFilters}>Effacer les filtres</button>}
+                  <button className="side-fclose" onClick={() => setFiltersOpen(false)} aria-label="Fermer les filtres"><Icon name="close" size={18} stroke={2.4} /></button>
+                </span>
+              </div>
+              <label className="side-search"><Icon name="search" size={16} stroke={2.2} />
+                <input type="search" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Rechercher une pépite, une commune…" aria-label="Rechercher" />
+              </label>
+              <h3>Mes listes</h3>
+              <div className="lux-chips">
+                <button className={`tag tag--sm side-want ${tag === 'wanted' ? 'is-active' : ''}`} aria-pressed={tag === 'wanted'} onClick={() => changeTag(tag === 'wanted' ? null : 'wanted')}><Icon name="star" size={14} stroke={2.2} />To-do<em>{wanted.length}</em></button>
+                <button className={`tag tag--sm side-done ${tag === 'visited' ? 'is-active' : ''}`} aria-pressed={tag === 'visited'} onClick={() => changeTag(tag === 'visited' ? null : 'visited')}><Icon name="check" size={14} stroke={2.8} />Déjà visitées<em>{allVisited.length}</em></button>
+              </div>
+              <h3>Territoires</h3>
+              {GRANDS_PAYS.map((g) => (
+                <div key={g.id} className="lux-chips">
+                  <button className={`tag tag--sm tag--zone ${zone === g.id ? 'is-active' : ''}`} onClick={() => changeZone(zone === g.id ? null : g)}><span className="tag-zone-flag"><TerritoryFlag region={g} /></span>{g.label}</button>
+                  {g.pays.filter((r) => r.ids.some((id) => PLACES.find((p) => p.id === id))).map((r) => (
+                    <button key={r.id} className={`tag tag--sm ${r.flag ? 'tag--zone' : ''} ${zone === r.id ? 'is-active' : ''}`} onClick={() => changeZone(zone === r.id ? null : r)}>{r.flag && <span className="tag-zone-flag"><TerritoryFlag region={r} /></span>}{r.label}</button>
+                  ))}
+                </div>
+              ))}
+              <h3>Types de pépites</h3>
+              <div className="lux-chips">
+                <button className={`tag tag--sm ${legend ? 'is-active' : ''}`} onClick={() => setLegend(!legend)}><TypeIcon name="legende" size={14} />Légendaires</button>
+                {TAGS.filter((t) => t.id !== 'legende' && PLACES.some((p) => p.tags?.includes(t.id))).map((t) => (
+                  <button key={t.id} className={`tag tag--sm ${types.includes(t.id) ? 'is-active' : ''}`} onClick={() => changeTypes(types.includes(t.id) ? types.filter((x) => x !== t.id) : [...types, t.id])}><TypeIcon name={t.type} size={14} />{t.label}</button>
+                ))}
+              </div>
+              <h3>Distinctions</h3>
+              <div className="lux-chips">
+                {PROT_GROUPS.filter((g) => PLACES.some((p) => protKeysOf(p).includes(g.key))).map((g) => (
+                  <button key={g.key} className={`tag tag--sm ${prots.includes(g.key) ? 'is-active' : ''}`} onClick={() => changeProts(prots.includes(g.key) ? prots.filter((k) => k !== g.key) : [...prots, g.key])}><span className="lux-logo"><Logo type={g.key} dark={prots.includes(g.key)} /></span>{g.label}</button>
+                ))}
+              </div>
+            </div>
+          ) : (<>
           {listUx === 'a' ? (
             // Maquette A : la colonne devient le sommaire de la liste (territoires, drapeaux, compteurs)
             <nav className="lux-toc" aria-label="Sommaire">
@@ -1649,10 +1687,7 @@ export default function App() {
       {desktop && !place && (
         // Ordinateur : bascule Carte / Liste sur la carte ; la liste remplace la carte (spots en lignes, par région)
         <>
-          <div className="view-toggle view-toggle--desk" role="tablist" aria-label="Affichage" style={{ left: listUx === 'b' ? '50%' : `${SIDEBAR_W + 12}px`, transform: listUx === 'b' ? undefined : 'none' }}>
-            <button role="tab" aria-selected={deskView === 'map'} className={deskView === 'map' ? 'is-on' : ''} onClick={() => setDeskView('map')}><Icon name="map" size={15} /> Carte</button>
-            <button role="tab" aria-selected={deskView === 'list'} className={deskView === 'list' ? 'is-on' : ''} onClick={() => setDeskView('list')}><Icon name="list" size={15} /> Liste</button>
-          </div>
+          {/* Ordinateur : plus de bascule Carte / Liste, la carte reste l'affichage unique */}
           {deskView === 'list' && (
             <div className={`list-view ${listUx ? `lux-${listUx}` : ''}`} style={{ left: listUx === 'b' ? 0 : SIDEBAR_W }}>
               <div className="list-view-in">
