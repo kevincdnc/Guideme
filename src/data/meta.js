@@ -11,6 +11,7 @@ export const TAGS = [
   { id: 'prehistoire', type: 'prehistoire', label: 'Préhistoire', icon: 'tPrehistoire' },
   { id: 'phare', type: 'phare', label: 'Phare', icon: 'tPhare' },
   { id: 'histoire', type: 'histoire', label: 'Patrimoine', icon: 'tPatrimoine' },
+  { id: 'ville', type: 'villes', label: 'Villes & villages', icon: 'tVille' },
   { id: 'legende', type: 'legende', label: 'Légendaire', icon: 'tLegende' }, // sélection des spots les plus extraordinaires (records, histoires hors normes)
   { id: 'plage', type: 'plage', label: 'Plage', icon: 'tPlage' },
   { id: 'port', type: 'port', label: 'Port', icon: 'tPort' },

@@ -64,7 +64,7 @@ async function sharePlace(place) {
 const COUNT_WORDS = {
   nature: ['site naturel', 'sites naturels'], phare: ['phare', 'phares'], histoire: ['lieu de patrimoine', 'lieux de patrimoine'],
   legende: ['pépite légendaire', 'pépites légendaires'], plage: ['plage', 'plages'], port: ['port', 'ports'],
-  prehistoire: ['site préhistorique', 'sites préhistoriques'],
+  prehistoire: ['site préhistorique', 'sites préhistoriques'], ville: ['ville ou village', 'villes et villages'],
 };
 // Territoire : « dans le Léon », « en Cornouaille » (on dit « en Cornouaille »)…
 const ZONE_IN = {

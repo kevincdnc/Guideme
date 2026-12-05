@@ -8,7 +8,7 @@ import { C } from './media.js';
 export default {
   id: 'gorges-du-stangala',
   available: true,
-  icon: 'hike',
+  icon: 'cliff',
   tags: ['nature'],
   title: "Les gorges du Stangala, le torrent secret de Quimper",
   shortTitle: 'Gorges du Stangala',

@@ -64,7 +64,10 @@ function inZone(x, y) {
   return ins;
 }
 // Pictogramme du repère → icône du set validé
-const PIN_TYPE = { lighthouse: 'phare', beach: 'plage', cliff: 'nature', port: 'port', church: 'histoire', fire: 'prehistoire' };
+const PIN_TYPE = { lighthouse: 'phare', beach: 'plage', cliff: 'nature', port: 'port', church: 'histoire', fire: 'prehistoire', town: 'villes' };
+// Type d'épingle : icône de la fiche, sinon sa première catégorie (jamais le phare par défaut)
+const TYPE_OF_TAG = { nature: 'nature', phare: 'phare', histoire: 'histoire', plage: 'plage', port: 'port', prehistoire: 'prehistoire', ville: 'villes' };
+const pinType = (p) => PIN_TYPE[p.icon] || TYPE_OF_TAG[(p.tags || []).find((t) => TYPE_OF_TAG[t])] || 'histoire';
 
 // Motifs dessinés à la volée (pas de fichier image) : petites vagues sur la mer, arbres sur les forêts.
 function patternImage(draw, size) {
@@ -247,7 +250,7 @@ function markerEl(place, onSelect, onToggleVisited, onToggleWanted, onOpenPlace)
   const icon = place.available ? PIN_ICONS[place.icon] || PIN_ICONS.lighthouse : LOCK;
   // Pictogramme plein du set validé (mêmes icônes que les tags) ; repli sur l'ancien pictogramme linéaire
   const typeSvg = (cls) => {
-    const t = place.available && TYPE_ICONS[PIN_TYPE[place.icon] || 'phare'];
+    const t = place.available && TYPE_ICONS[pinType(place)];
     if (!t) return `<svg class="${cls}" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${icon}</svg>`;
     return `<svg class="${cls} gm-type" viewBox="0 0 48 48" aria-hidden="true" fill="none">${t.replace(/__U__/g, `${place.id}-${cls}`)}</svg>`;
   };
@@ -807,7 +810,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     m.__release = (id) => { const mk = markers.current[id]; if (!mk) return; mk.remove(); delete markers.current[id]; m.__syncPins?.(); };
     // Couche des pins : thème (BD ou icônes), état (visité, to-do), filtre (catégories), opacité (aperçus)
     const pinData = () => ({ type: 'FeatureCollection', features: places.filter((p) => p.available).map((p) => ({ type: 'Feature', geometry: { type: 'Point', coordinates: p.coords },
-      properties: { id: p.id, name: p.shortTitle, type: PIN_TYPE[p.icon] || 'phare', tags: p.tags || [], st: stateRef.current.visited?.includes(p.id) ? 'v' : stateRef.current.wanted?.includes(p.id) ? 'w' : 'n' } })) });
+      properties: { id: p.id, name: p.shortTitle, type: pinType(p), tags: p.tags || [], st: stateRef.current.visited?.includes(p.id) ? 'v' : stateRef.current.wanted?.includes(p.id) ? 'w' : 'n' } })) });
     m.__pinData = () => m.getSource('gm-places')?.setData(pinData());
     m.__syncPins = () => {
       if (!m.getLayer('gm-pins')) return;
@@ -832,7 +835,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       m.setLayoutProperty('gm-pins', 'icon-size', window.innerWidth < 900
         ? ['interpolate', ['linear'], ['zoom'], h + 0.014, lo * base * 0.7, h + 0.03, lo * base * 0.85, h + 0.64, hi * base * 0.85]
         : ['interpolate', ['linear'], ['zoom'], h, lo * base, h + 0.64, hi * base]);
-      const types = [...new Set(places.map((p) => PIN_TYPE[p.icon] || 'phare'))];
+      const types = [...new Set(places.map((p) => pinType(p)))];
       types.forEach((t) => PIN_STATES.forEach((st) => {
         const name = `${theme === 'bd' ? 'bd' : 'app'}-${t}-${st}`;
         if (!m.hasImage(name)) drawPin(theme === 'bd' ? 'bd' : 'app', t, st).then((im) => { if (!m.hasImage(name)) m.addImage(name, im, { pixelRatio: 2 }); });

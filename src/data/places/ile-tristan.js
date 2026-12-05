@@ -11,7 +11,7 @@ import { C } from './media.js';
 export default {
   id: 'ile-tristan',
   available: true,
-  icon: 'pin',
+  icon: 'cliff',
   tags: ['nature', 'histoire'],
   title: "L'île Tristan, le repaire secret de la baie de Douarnenez",
   shortTitle: 'Île Tristan',

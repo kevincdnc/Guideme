@@ -9,8 +9,8 @@ import { C } from './media.js';
 export default {
   id: 'quimper',
   available: true,
-  icon: 'pin',
-  tags: ['histoire'],
+  icon: 'town',
+  tags: ['ville', 'histoire'],
   title: 'Quimper, capitale de la Cornouaille',
   shortTitle: 'Quimper',
   commune: 'Quimper · Glazik',

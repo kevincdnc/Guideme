@@ -4,8 +4,8 @@ import { C } from './media.js';
 export default {
   id: 'audierne',
   available: true,
-  icon: 'port',
-  tags: ['port', 'histoire'],
+  icon: 'town',
+  tags: ['ville', 'port', 'histoire'],
   title: 'Audierne, le port du Cap Sizun',
   shortTitle: 'Audierne',
   commune: 'Audierne · Gwaien',

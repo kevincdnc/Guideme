@@ -11,7 +11,7 @@ import { C } from './media.js';
 export default {
   id: 'allee-couverte-lesconil',
   available: true,
-  icon: 'pin',
+  icon: 'fire',
   tags: ['prehistoire'],
   title: "L'allée couverte de Lesconil, la maison des korrigans",
   shortTitle: 'Allée couverte de Lesconil',

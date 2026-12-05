@@ -12,8 +12,8 @@ import { C } from './media.js';
 export default {
   id: 'douarnenez',
   available: true,
-  icon: 'port',
-  tags: ['port', 'histoire'],
+  icon: 'town',
+  tags: ['ville', 'port', 'histoire'],
   title: 'Douarnenez, la cité des Penn Sardin',
   shortTitle: 'Douarnenez',
   commune: 'Douarnenez · Penn Sardin',

@@ -4,8 +4,8 @@ import { C } from './media.js';
 export default {
   id: 'pont-aven',
   available: true,
-  icon: 'church',
-  tags: ['histoire'],
+  icon: 'town',
+  tags: ['ville', 'histoire'],
   title: 'Pont-Aven, la cité des peintres',
   shortTitle: 'Pont-Aven',
   commune: 'Pont-Aven',

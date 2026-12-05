@@ -4,8 +4,8 @@ import { C } from './media.js';
 export default {
   id: 'concarneau',
   available: true,
-  icon: 'church',
-  tags: ['histoire', 'port'],
+  icon: 'town',
+  tags: ['ville', 'histoire', 'port'],
   title: 'Concarneau, la Ville Close',
   shortTitle: 'Concarneau',
   commune: 'Concarneau · Konk-Kerne',

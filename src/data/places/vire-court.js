@@ -8,7 +8,7 @@ import { C } from './media.js';
 export default {
   id: 'vire-court',
   available: true,
-  icon: 'wave',
+  icon: 'cliff',
   tags: ['nature'],
   title: "Les Vire-Court, là où l'Odet fait des nœuds",
   shortTitle: 'Les Vire-Court',

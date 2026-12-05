@@ -7,8 +7,8 @@ import { C } from './media.js';
 export default {
   id: 'pont-croix',
   available: true,
-  icon: 'church',
-  tags: ['histoire'],
+  icon: 'town',
+  tags: ['ville', 'histoire'],
   title: 'Pont-Croix, la petite cité aux ruelles pavées',
   shortTitle: 'Pont-Croix',
   commune: 'Pont-Croix',

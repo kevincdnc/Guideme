@@ -9,8 +9,8 @@ import { C } from './media.js';
 export default {
   id: 'locronan',
   available: true,
-  icon: 'church',
-  tags: ['histoire'],
+  icon: 'town',
+  tags: ['ville', 'histoire'],
   title: 'Locronan, la cité des tisserands',
   shortTitle: 'Locronan',
   commune: 'Locronan · Lokorn',

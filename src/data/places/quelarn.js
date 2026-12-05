@@ -9,7 +9,7 @@ import { C } from './media.js';
 export default {
   id: 'quelarn',
   available: true,
-  icon: 'pin',
+  icon: 'fire',
   tags: ['prehistoire'],
   title: 'Quélarn, la garenne des Korrigans',
   shortTitle: 'Nécropole de Quélarn',

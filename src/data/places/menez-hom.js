@@ -10,7 +10,7 @@ import { C } from './media.js';
 export default {
   id: 'menez-hom',
   available: true,
-  icon: 'pin',
+  icon: 'cliff',
   tags: ['nature', 'prehistoire', 'histoire'],
   title: 'Le Menez-Hom, la montagne sentinelle',
   shortTitle: 'Menez-Hom',
