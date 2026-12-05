@@ -181,7 +181,8 @@ export function SheetRow({ count, label, nActive, onOpen }) {
 // ---------------------------------------------------------------------------------------------
 // Page de filtres plein écran
 // ---------------------------------------------------------------------------------------------
-export function FiltersPage({ tag, zone, types, prots, actives, count, visitedCount, wantedCount, onTag, onZone, onTypes, onProts, onClear, onClose }) {
+// panel : version ordinateur, dans la colonne de gauche (croix en haut à droite, Légendaires, recherche, toutes les distinctions)
+export function FiltersPage({ tag, zone, types, prots, actives, count, visitedCount, wantedCount, onTag, onZone, onTypes, onProts, onClear, onClose, panel = false, legend = false, onLegend, query = '', onQuery, protGroups }) {
   const [out, setOut] = useState(false);
   const leave = () => { setOut(true); setTimeout(onClose, 280); };
   const toggle = (arr, id) => (arr.includes(id) ? arr.filter((x) => x !== id) : [...arr, id]);
@@ -193,14 +194,20 @@ export function FiltersPage({ tag, zone, types, prots, actives, count, visitedCo
       </button>
     );
   };
-  const prot = PROT_GROUPS_MOBILE.filter((g) => PLACES.some((p) => protKeysOf(p).includes(g.key)));
+  const prot = (protGroups || PROT_GROUPS_MOBILE).filter((g) => PLACES.some((p) => protKeysOf(p).includes(g.key)));
   return (
-    <div className={`mfilters ${out ? 'is-out' : ''}`} role="dialog" aria-modal="true" aria-label="Filtrer les pépites">
+    <div className={`mfilters ${panel ? 'mfilters--panel' : ''} ${out ? 'is-out' : ''}`} role="dialog" aria-modal={panel ? undefined : 'true'} aria-label="Filtrer les pépites">
       <header className="mf-head">
         <h2>Filtrer</h2>
         <button className="mf-clear" onClick={onClear} disabled={!actives.length}>Effacer les filtres</button>
+        {panel && <button className="mf-close" onClick={leave} aria-label="Fermer les filtres"><Icon name="close" size={18} stroke={2.4} /></button>}
       </header>
       <div className="mf-body">
+        {panel && onQuery && (
+          <label className="mf-search"><Icon name="search" size={17} stroke={2.2} />
+            <input type="search" value={query} onChange={(e) => onQuery(e.target.value)} placeholder="Rechercher une pépite, une commune…" aria-label="Rechercher" />
+          </label>
+        )}
         {actives.length > 0 && <div className="mf-actives">{actives.map((f) => <ActiveChip key={f.key} f={f} />)}</div>}
         {/* Mes listes : to-do et déjà visités, en tags compacts */}
         <h3 className="mf-label">Mes listes</h3>
@@ -215,6 +222,7 @@ export function FiltersPage({ tag, zone, types, prots, actives, count, visitedCo
         <section className="mf-sec">
           <h3>Types de pépites</h3>
           <div className="mf-chips">
+            {panel && onLegend && <button className={`tag ${legend ? 'is-active' : ''}`} aria-pressed={legend} onClick={() => onLegend(!legend)}><TypeIcon name="legende" size={16} />Légendaires</button>}
             {TYPES.map((t) => {
               const on = types.includes(t.id);
               return <button key={t.id} className={`tag ${on ? 'is-active' : ''}`} aria-pressed={on} onClick={() => onTypes(toggle(types, t.id))}><TypeIcon name={t.type} size={16} />{t.label}</button>;

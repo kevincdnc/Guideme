@@ -1240,6 +1240,13 @@ export default function App() {
   // Types filtrés (tag, types multiples, légendaires) : la carte affiche l'icône du filtre
   const typeFilter = useMemo(() => [...types, ...(tag && TAG_BY_ID[tag] ? [tag] : []), ...(legend ? ['legende'] : [])], [types, tag, legend]);
   const actives = activeFilters({ tag, zone, types, prots, onTag: changeTag, onZone: changeZone, onTypes: changeTypes, onProts: changeProts });
+  // Ordinateur : filtres actifs (Légendaires et recherche compris) et titre de la colonne
+  const deskActives = [
+    ...(legend ? [{ key: 'legend', label: 'Légendaires', icon: <TypeIcon name="legende" size={15} />, remove: () => setLegend(false) }] : []),
+    ...actives,
+    ...(query.trim() ? [{ key: 'q', label: `« ${query.trim()} »`, icon: <Icon name="search" size={14} stroke={2.4} />, remove: () => setQuery('') }] : []),
+  ];
+  const deskTitle = deskActives.length ? listLabel({ tag, types, prots, zone, n: visible.length, query }) : `${visible.length > 1 ? 'pépites' : 'pépite'} made in Penn\u2011ar\u2011Bed`;
   const clearFilters = () => { setTag(null); setTypes([]); setProts([]); setLegend(false); setQuery(''); changeZone(null); };
   // une ligne : la phrase suit les filtres ; au-delà de 3 filtres, une mention générique
   const sheetLabel = actives.length > 3 ? `pépite${visible.length > 1 ? 's' : ''} pour tes ${actives.length} filtres`
@@ -1521,6 +1528,12 @@ export default function App() {
 
       {!desktop && !place && <ZoomBadge store={zoomStore} />}
       {!desktop && !place && <MapFilters actives={actives} onMore={() => setFiltersOpen(true)} />}
+      {desktop && !place && deskView === 'map' && deskActives.length > 0 && (
+        // Ordinateur : filtres actifs posés sur la carte (un clic retire le filtre), comme sur mobile
+        <div className="map-filters map-filters--desk" role="toolbar" aria-label="Filtres actifs" style={{ left: SIDEBAR_W + 12 }}>
+          {deskActives.map((f) => <button key={f.key} className="tag is-active mf-chip" onClick={f.remove} aria-label={`Retirer le filtre ${f.label}`}>{f.icon}<span>{f.label}</span><Icon name="close" size={13} stroke={2.6} /></button>)}
+        </div>
+      )}
       {desktop && <ZoomChip store={zoomStore} left={SIDEBAR_W + 12} markerSize={markerSize} onMarkerSize={setMarkerSize} />}
       <div className="map-tools">
         <div className="tool-group">
@@ -1546,7 +1559,12 @@ export default function App() {
       </div>
 
       {desktop && listUx !== 'b' && (
-        <aside className="sidebar">
+        <aside className={`sidebar ${filtersOpen ? 'is-filtering' : ''}`}>
+          {filtersOpen ? (
+            <FiltersPage panel tag={tag} zone={zone} types={types} prots={prots} actives={deskActives} count={visible.length}
+              visitedCount={allVisited.length} wantedCount={wanted.length} legend={legend} onLegend={setLegend} query={query} onQuery={setQuery} protGroups={PROT_GROUPS}
+              onTag={changeTag} onZone={changeZone} onTypes={changeTypes} onProts={changeProts} onClear={clearFilters} onClose={() => setFiltersOpen(false)} />
+          ) : (<>
           <header className="brand-bar"><Brand /><ProgressFlag visited={visited} onPick={select} onAccount={() => setAccount(true)} onTerritory={showTerritory} onOpenChange={(o) => o && mapRef.current?.goHome()} onFocusType={(id) => mapRef.current?.focusType(id)} onHoverPays={(r, ids) => mapRef.current?.hoverPays(r?.id, r?.color, ids)} /><ProfileMenu onOpen={open} onAccount={() => setAccount(true)} /></header>
           {listUx === 'a' ? (
             // Maquette A : la colonne devient le sommaire de la liste (territoires, drapeaux, compteurs)
@@ -1591,41 +1609,39 @@ export default function App() {
               </div>
             </div>
           ) : (<>
-          <div className="sidebar-intro">
-            <h1>Connais-tu vraiment le Finistère ?</h1>
+          {/* Titre « X pépites made in Penn-ar-Bed » + bouton Filtrer ; filtres actifs au-dessus des résultats */}
+          <div className="side-head">
+            <h1 className="side-title"><b>{visible.length}</b> {deskTitle}</h1>
+            <button className={`sheet-filter side-filter ${deskActives.length ? 'is-on' : ''}`} onClick={() => setFiltersOpen(true)} aria-label={deskActives.length ? `Filtrer (${deskActives.length} filtre${deskActives.length > 1 ? 's' : ''} actif${deskActives.length > 1 ? 's' : ''})` : 'Filtrer'}>
+              <Icon name="sliders" size={16} stroke={2.2} />Filtrer{deskActives.length > 0 && <span className="sheet-filter-n">{deskActives.length}</span>}
+            </button>
           </div>
-          <TagBar value={tag} onChange={changeTag} places={PLACES} visitedCount={allVisited.length} wantedCount={wanted.length} query={query} onQuery={setQuery} statusInMenu wrap twoRows zone={zone} onZone={changeZone} legend={legend} onLegend={setLegend} prots={prots} onProts={changeProts} types={types} onTypes={changeTypes} />
-          {/* Au défilement : barre de tags sur une ligne (défilante), collée en haut comme avant */}
-          {desktop && (
-            <div className={`tagbar-float ${tagsFloat ? 'is-on' : ''}`} aria-hidden={!tagsFloat} inert={tagsFloat ? undefined : ''}>
-              <TagBar value={tag} onChange={changeTag} places={PLACES} visitedCount={allVisited.length} wantedCount={wanted.length} query={query} onQuery={setQuery} statusInMenu zone={zone} onZone={changeZone} legend={legend} onLegend={setLegend} prots={prots} onProts={changeProts} types={types} onTypes={changeTypes} />
-            </div>
-          )}
-          <div className="sidebar-subrow">
-            <p className="sidebar-sub"><b>{visible.length}</b> {listLabel({ tag, types, prots, zone, n: visible.length, query })}{!tag && !types.length && !prots.length && !zone && !query?.trim() && <> <span className="sidebar-made">made in Penn-ar-Bed</span></>}</p>
-            {(
+          {(deskActives.length > 0 || visibleWanted > 0 || visibleVisited > 0) && (
+            <div className="side-actives">
+              <div className="side-chips">{deskActives.map((f) => (
+                <button key={f.key} className="tag is-active mf-chip" onClick={f.remove} aria-label={`Retirer le filtre ${f.label}`}>{f.icon}<span>{f.label}</span><Icon name="close" size={13} stroke={2.6} /></button>
+              ))}</div>
               <span className="sidebar-status">
-                {visibleWanted > 0 && (
-                  <button className={`sidebar-visited sidebar-wanted ${tag === 'wanted' ? 'is-active' : ''}`} onClick={() => changeTag(tag === 'wanted' ? null : 'wanted')} aria-pressed={tag === 'wanted'}
-                    title={`${visibleWanted} dans ta to-do list`} aria-label={`${visibleWanted} dans ta to-do list`}>
+                {visibleWanted > 0 && tag !== 'wanted' && (
+                  <button className="sidebar-visited sidebar-wanted" onClick={() => changeTag('wanted')} title={`${visibleWanted} dans ta to-do list`} aria-label={`${visibleWanted} dans ta to-do list`}>
                     {visibleWanted} to-do <Icon name="star" size={13} stroke={2.2} />
                   </button>
                 )}
-                {visibleVisited > 0 && (
-                  <button className={`sidebar-visited ${tag === 'visited' ? 'is-active' : ''}`} onClick={() => changeTag(tag === 'visited' ? null : 'visited')} aria-pressed={tag === 'visited'}
-                    title={`${visibleVisited} pépite${visibleVisited > 1 ? 's' : ''} visitée${visibleVisited > 1 ? 's' : ''}`} aria-label={`${visibleVisited} visitée${visibleVisited > 1 ? 's' : ''}`}>
+                {visibleVisited > 0 && tag !== 'visited' && (
+                  <button className="sidebar-visited" onClick={() => changeTag('visited')} title={`${visibleVisited} pépite${visibleVisited > 1 ? 's' : ''} visitée${visibleVisited > 1 ? 's' : ''}`} aria-label={`${visibleVisited} visitée${visibleVisited > 1 ? 's' : ''}`}>
                     {visibleVisited} visitée{visibleVisited > 1 ? 's' : ''} <Icon name="check" size={13} stroke={2.8} />
                   </button>
                 )}
               </span>
-            )}
-          </div>
+            </div>
+          )}
           <div className="sidebar-list">
             {visible.length === 0 && <p className="sidebar-empty">{emptyText({ tag, query })}</p>}
             {visible.map((p, i) => (
               <PlaceCard key={p.id} place={p} eager={i < 3} selected={selected === p.id} onOpen={open} onSelect={select} visited={visited.includes(p.id)} onToggleVisited={toggleVisited} wanted={wanted.includes(p.id)} onToggleWanted={toggleWanted} />
             ))}
           </div>
+          </>)}
           </>)}
         </aside>
       )}
