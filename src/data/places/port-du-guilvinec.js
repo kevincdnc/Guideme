@@ -2,6 +2,8 @@
 // Sources lues le 4 décembre 2026 : DIRM Nord Atlantique-Manche Ouest (fiche Finistère 2025 et synthèse 2023,
 // chiffres FranceAgriMer), Tourisme Bretagne (Haliotika, langoustines), présentation d'Haliotika (Institut Agro),
 // Que Choisir, Ouest-France, Le Télégramme, infobretagne, et Wikipédia (Le Guilvinec) comme base de départ.
+// Enrichie le 5 décembre 2026 : « 120 années d'histoire au Guilvinec » de Pierre-Jean Berrou (site de la mairie)
+// et site de l'association Les Abris du marin.
 import { C } from './media.js';
 
 export default {
@@ -60,7 +62,10 @@ export default {
       title: 'De la sardine à la langoustine',
       paragraphs: [
         "En 1840, Le Guilvinec n'est qu'un hameau de Plomeur. Le chemin de fer arrive à Quimper en 1863, et avec lui la possibilité d'expédier le poisson frais vers Paris : maquereaux et sardines font venir des centaines de chaloupes. En 1870, les premières conserveries s'installent sur le port. La commune se sépare de Plomeur par décret le 6 avril 1880.",
-        "Mais la sardine est capricieuse. En 1902-1903, elle disparaît des côtes : c'est la grande crise sardinière, qui plonge les familles de pêcheurs dans la misère et fait la une des journaux nationaux. Les femmes se tournent alors vers la dentelle au crochet, le picot, pour faire vivre les foyers.",
+        "Le Guilvinec a un atout : au temps de la voile, son havre large et profond est le seul vraiment pratique entre Audierne et Concarneau. Après l'arrivée du train à Quimper, jusqu'à 300 chaloupes de toute la Cornouaille viennent y pêcher le maquereau au printemps, et jusqu'à 100 chars à bancs foncent de nuit vers la gare, à 30 kilomètres, pour attraper le train de Paris du matin. Selon l'historien guilviniste Pierre-Jean Berrou, le port devient alors le premier d'expédition du maquereau frais, devant Boulogne.",
+        "Mais la sardine est capricieuse. En 1902-1903, elle disparaît des côtes : c'est la grande crise sardinière, qui plonge les familles de pêcheurs dans la misère et fait la une des journaux nationaux. Les femmes se tournent alors vers la dentelle au crochet, le picot, pour faire vivre les foyers. C'est sœur Pauline, de l'école Sainte-Anne, qui introduit vers 1903 ce point d'Irlande au Guilvinec ; pendant ce temps, dans l'usine Chancerelle, les religieuses servent jusqu'à 600 soupes par jour.",
+        "En juillet 1926, à la suite de celles de Lesconil, les ouvrières des conserveries du Guilvinec se mettent en grève. Leur slogan en breton, « Pemp real a vo » (« Ce sera 1 franc 25 », le salaire horaire réclamé), et l'image des Bigoudènes défilant drapeau rouge en tête sont restés dans les mémoires. Après près d'un mois de lutte, les patrons cèdent : « Pemp real a zo bet », « ça a été 1 franc 25 ».",
+        "La mer prend aussi son tribut. Le 24 septembre 1896, une tempête de nord-ouest surprend une soixantaine de bateaux partis poser leurs filets à merlus au large des Étocs : six chaloupes du Guilvinec et de Léchiagat ne rentrent pas, 44 hommes disparaissent, laissant 32 veuves et 85 orphelins. Dans la nuit du 3 au 4 avril 1947, une autre tempête emporte 25 marins du port, et en mars 1952 le chalutier « All Right » sombre au large avec ses 16 hommes, dont aucun ne sera retrouvé.",
         "Le port se réinvente. En 1924, un premier bateau y est motorisé ; dans les années 1930, les pêcheurs bigoudens partent chercher la langoustine jusqu'au large, et le port compte jusqu'à 381 bateaux en 1934. La criée ouvre en 1957, puis la pêche hauturière se développe avec de grands chalutiers. Aujourd'hui encore, la flotte se partage entre ces hauturiers et les côtiers qui rentrent chaque soir.",
       ],
     },
@@ -85,6 +90,14 @@ export default {
                 { title: 'Un canot nommé « Karl Marx »', text: "Dans l'entre-deux-guerres, le port est un bastion ouvrier : la commune élit une municipalité communiste en 1935. L'une de ses figures, le patron pêcheur Marc Scouarnec, menait un canot baptisé « Karl Marx »." },
         { title: 'La lotte avant la langoustine', text: "La langoustine fait la réputation du Guilvinec, mais ce n'est pas l'espèce la plus vendue : la lotte (baudroie) pèse à elle seule plus de 18 millions d'euros de ventes en 2025, presque deux fois plus que la langoustine." },
         { title: 'La criée des mareyeurs', text: "La criée du Guilvinec fournit 95 % des achats des mareyeurs installés autour du port : l'essentiel du poisson qu'ils préparent et expédient vient directement de la vente sous leurs fenêtres." },
+        { title: 'Le malamok, un nom d\'oiseau', text: "En 1934, les frères Félix et Marcel Quiniou équipent une pinasse, l'« Ernest Zégut », d'un treuil, de panneaux et d'un chalut : le premier « malamok » guilviniste est né. Le nom vient d'un petit chalutier de Lorient baptisé « Malamok », un oiseau de mer, et a fini par désigner tous ses semblables. Dans les années 1950, plus de 120 malamoks de 14 à 17 mètres sortiront des chantiers du Guilvinec." },
+        { title: '« Ar lapin », le pionnier du moteur', text: "En 1924, le patron pêcheur Louis Le Cléac'h, surnommé « Ar lapin », installe de petits moteurs sur les annexes de sa chaloupe sardinière, puis l'année suivante sur la chaloupe elle-même. Tous les patrons l'imitent bientôt : c'est le début de la fin pour la belle chaloupe à voile." },
+        { title: 'La chasse au lion', text: "En 1908, le bruit court qu'un lion échappé d'une ménagerie de passage à Quimper se cache dans le bois de Treffiagat. Deux à trois cents personnes, chasseurs armés, marins et enfants, partent en battue… pour découvrir que le fauve n'est qu'un âne. L'auteur de la fausse nouvelle était un farceur du pays, coutumier du fait." },
+        { title: 'Pourquoi « GV » sur les coques', text: "Jusqu'en 1919, les bateaux du Guilvinec étaient immatriculés à Quimper, avec la lettre Q. Cette année-là, le Guilvinec devient chef-lieu de quartier maritime, et les bateaux des ports bigoudens, jusqu'à Bénodet, portent désormais les lettres GV : regarde les coques le long du quai." },
+        { title: 'La maison rose de l\'arrière-port', text: "L'Abri du marin du Guilvinec, construit à Lostendro grâce à la générosité de l'industriel Ouzille, fut vite trop petit : en 1919, il enregistre 52 874 entrées de marins, deuxième abri le plus fréquenté après Douarnenez. Agrandi en 1923, il ferme en 1985. Sa devise en breton, « Doue, familh, dever, ar mor » (Dieu, famille, devoir, la mer), se lit encore sur la façade de la maison rose." },
+        { title: 'Des Guilvinistes dans la France libre', text: "En juin 1940, à l'arrivée des Allemands, des marins du Guilvinec refusent de se constituer prisonniers. De nuit, deux malamoks pris à leur armateur, le « Korrigan » et le « Mouscoul », puis le canot « Petit Manuel », quittent le port pour l'Angleterre, où leurs hommes s'engagent aux côtés du général de Gaulle. Certains combattront à Bir Hakeim." },
+        { title: 'La vente « au bouton »', text: "Quand la criée ouvre en 1957, les côtiers continuent d'être vendus « au bouton », dans une baraque à part : les vieux mareyeurs préféraient rester assis devant leur bouton plutôt que debout devant les caisses. Il faut attendre mars 1959 pour que le crieur Michel Le Gall lance la vente à l'estime, aux enchères montantes." },
+        { title: 'Un chalutier sous le pont', text: "Dans la nuit du 15 au 16 octobre 1987, l'ouragan souffle à plus de 200 km/h. Au port, plusieurs bateaux rompent leurs amarres et vont se jeter contre le pont de Léchiagat ; l'« Athéna » passe même dessous et finit échoué au fond de l'arrière-port. Prévenus, les chalutiers étaient heureusement restés à quai." },
         { title: 'Une flotte qui s\'est réduite', text: "Après le Brexit, un plan d'accompagnement a financé la déconstruction de bateaux de pêche : 47 navires ont été déconstruits dans l'interrégion Nord Atlantique-Manche Ouest. Selon l'administration maritime, ces départs ont pesé en 2023 sur l'activité des criées de Lorient et du sud du Finistère." },
       ],
     },
@@ -93,8 +106,11 @@ export default {
     { year: '1840', text: 'Le Guilvinec, hameau de Plomeur, compte 72 habitants.' },
     { year: '1870', text: 'Les premières conserveries de sardines s\'installent sur le port.' },
     { year: '1880', text: 'Le Guilvinec devient une commune, détachée de Plomeur (décret du 6 avril).' },
+    { year: '1896', text: 'Tempête du 24 septembre : six chaloupes et 44 hommes disparus.' },
     { year: '1900', text: 'Jacques de Thézac ouvre au Guilvinec le premier Abri du marin.' },
     { year: '1902-1903', text: 'La crise sardinière plonge le port dans la misère.' },
+    { year: '1919', text: 'Le Guilvinec devient chef-lieu de quartier maritime : les bateaux sont immatriculés GV.' },
+    { year: '1926', text: 'Grande grève des ouvrières des conserveries : « Pemp real a vo ».' },
     { year: '1934', text: 'Le port compte 381 bateaux, un record.' },
     { year: '1951', text: 'Un pont relie Le Guilvinec et Léchiagat.' },
     { year: '1957', text: 'Ouverture de la criée.' },
@@ -209,6 +225,9 @@ export default {
     { label: 'Que Choisir : pêche durable au Guilvinec, le chalut est roi', url: 'https://www.quechoisir.org/enquete-peche-durable-au-guilvinec-le-chalut-est-roi-n82931' },
     { label: 'Ouest-France : 25 ans de visites autour de la pêche au Guilvinec', url: 'https://www.ouest-france.fr/bretagne/guilvinec-29730/25-ans-de-visites-autour-de-la-peche-au-guilvinec-e183de40-2762-11f0-b7b8-37276f4d776e' },
     { label: 'Le Télégramme : retour sur des fêtes d\'antan sur le port du Guilvinec-Léchiagat', url: 'https://www.letelegramme.fr/finistere/le-guilvinec-29730/retour-sur-des-fetes-dantan-sur-le-port-du-guilvinec-lechiagat-6496893.php' },
+    { label: "Mairie du Guilvinec : Tranches d'histoire", url: 'https://www.leguilvinec.com/tranches-d-histoire' },
+    { label: "Pierre-Jean Berrou : 120 années d'histoire au Guilvinec, faits marquants et grandes dates (mairie du Guilvinec, PDF)", url: 'https://www.leguilvinec.com/userfile/fichier-telechargement/1456412699-Historique-GV-.pdf' },
+    { label: 'Les Abris du marin : historique (fondation des abris, fréquentation en 1919)', url: 'https://lesabrisdumarin.fr/index.php/historique/' },
     { label: 'Infobretagne : Le Guilvinec', url: 'https://www.infobretagne.com/guilvinec.htm' },
     { label: 'Wikipédia : Le Guilvinec', url: 'https://fr.wikipedia.org/wiki/Le_Guilvinec' },
   ],

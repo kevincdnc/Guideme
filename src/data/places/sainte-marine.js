@@ -3,6 +3,7 @@
 // diocèse de Quimper et Léon (notice de Combrit, chapelle Sainte-Marine), DREAL Bretagne (liste des sites classés
 // du Finistère), Vedettes de l'Odet et Bénodet (P'tit Bac), Destination Pays Bigouden, Ouest-France, Le Journal
 // des Arts et association Lucien Simon, et Wikipédia (Sainte-Marine, Abri du marin, Pont de Cornouaille) comme base de départ.
+// Enrichie le 5 décembre 2026 : site de l'association Les Abris du marin (historique, actualités).
 import { C } from './media.js';
 
 export default {
@@ -53,8 +54,9 @@ export default {
       title: "L'Abri du marin, un café sans alcool",
       paragraphs: [
         "Jacques de Thézac (1862-1936), un plaisancier installé à Sainte-Marine en 1888, est frappé par la misère des pêcheurs bretons et par les ravages de l'alcool : on compte alors six ou sept cabarets dans le petit port. Inspiré des « Sailor's Homes » anglais, il crée en 1899 l'Almanach du marin breton, puis à partir de 1900 les Abris du marin : des maisons où les pêcheurs peuvent se réunir, lire, écrire, jouer, se sécher et boire… de l'eau ou des tisanes.",
-        "Celui de Sainte-Marine, au bord du port, est construit au début du XXe siècle : la notice des monuments historiques le date de 1904, d'autres sources de 1910. Avec celui de Douarnenez, c'est l'un des deux abris au style néogothique. L'œuvre des Abris du marin y avait alors son siège. L'abri est réservé aux hommes : les femmes n'ont droit qu'au hangar attenant, où elles cousent et font du crochet en attendant le retour des bateaux, ou guettent le mari à la sortie de la salle pour l'empêcher de filer au cabaret.",
-        "Actif jusqu'en 1985, l'abri est racheté par la commune en 1992, inscrit monument historique le 1er octobre 2007 et restauré dans son aspect d'origine. Il a rouvert en musée en 2008 : on y découvre la vie de Jacques de Thézac et celle des marins-pêcheurs bretons, avec chaque année une exposition à thème maritime.",
+        "Chaque abri offre bien plus qu'une salle chauffée : une bibliothèque, un dispensaire, des chambres pour les marins de passage, des ateliers pour réparer le matériel, un préau équipé pour la gymnastique, et des cours de matelotage, de navigation ou de radiotélégraphie. On n'y boit que de l'eau et des tisanes d'eucalyptus. Sur les murs roses s'affichent des devises en breton, comme « Karet an eil egile » (« Aimez-vous les uns les autres »). Entre 1900 et 1933, du vivant de leur fondateur, onze abris ouvrent dans les ports du Finistère et un dans le Morbihan.",
+        "Celui de Sainte-Marine, au bord du port, est construit au début du XXe siècle : la notice des monuments historiques le date de 1904, d'autres sources de 1910. Selon l'association des Abris du marin, un premier abri ouvre à Sainte-Marine en 1904, et l'abri actuel date de 1910. Avec celui de Douarnenez, c'est l'un des deux abris au style néogothique. L'œuvre des Abris du marin y avait alors son siège. L'abri est réservé aux hommes : les femmes n'ont droit qu'au hangar attenant, où elles cousent et font du crochet en attendant le retour des bateaux, ou guettent le mari à la sortie de la salle pour l'empêcher de filer au cabaret.",
+        "Actif jusqu'en 1985, année où ferment aussi les deux autres derniers abris, ceux du Guilvinec et de Poulgoazec, l'abri est racheté par la commune en 1992, inscrit monument historique le 1er octobre 2007 et restauré dans son aspect d'origine. Il a rouvert en musée en 2008 : on y découvre la vie de Jacques de Thézac et celle des marins-pêcheurs bretons, avec chaque année une exposition à thème maritime : « La Mer au féminin » en 2023, « Jacques de Thézac, photographe » à l'hiver 2023-2024, « Construire des bateaux, de la pêche à la plaisance » en 2024, puis « La puissance maritime bretonne au Moyen Âge ».",
       ],
     },
     {
@@ -101,6 +103,10 @@ export default {
         { title: '7 457 visites en un an', text: "En 1919, l'Abri du marin de Sainte-Marine enregistre 7 457 entrées de marins. C'est peu face à celui de Douarnenez, qui en compte 129 085 la même année." },
         { title: 'Comme sur la Méditerranée', text: "En 1899, le géographe Louis Rousselet attend la barque du passeur à Sainte-Marine avec ses compagnons et leurs bicyclettes. Devant les yachts et les villas de Bénodet, il écrit qu'« on se croirait transporté sur quelque rivage de la Méditerranée ». Un matelot entre dans l'eau pour charger les vélos." },
         { title: 'Un fort pour 60 hommes', text: "Le fort de Sainte-Marine, à la pointe de Combrit, porte la date de 1862 au-dessus de sa porte. Entouré d'un fossé, il était prévu pour 60 hommes. Ses salles voûtées accueillent aujourd'hui des expositions." },
+        { title: 'Un almanach épuisé en trois semaines', text: "En 1899, Jacques de Thézac lance l'Almanach du marin breton, qui mêle données nautiques, conseils d'hygiène et de secourisme, chansons, caricatures et blagues. Tirée à 6 000 exemplaires, la première édition est épuisée en trois semaines ; l'année suivante, 13 000 exemplaires ne suffisent pas. L'Almanach paraît toujours et finance l'action de l'association." },
+        { title: 'Des maisons modèles pour les pêcheurs', text: "En 1906, Thézac crée l'Œuvre du Bien du pêcheur pour aider les jeunes ménages de marins à acheter ou louer un logement sain, avec un jardin, et « rendre impossibles les entassements humains ». Quatre petites maisons modèles sont construites à Sainte-Marine, dans la cité-jardin de Kerheol, le « village du soleil »." },
+        { title: 'Une œuvre toujours vivante', text: "Les abris ont tous été vendus, mais l'œuvre fondée à Sainte-Marine existe toujours : devenue l'association Les Abris du marin, reconnue d'utilité publique en 1920, elle aide les familles de marins en difficulté. Entre 2020 et 2024, elle leur a attribué 331 000 euros de dons." },
+        { title: 'Un lycée au nom de Thézac', text: "Le 6 octobre 2023, le lycée professionnel maritime d'Étel, dans le Morbihan, a reçu le nom de Jacques de Thézac, en présence de ses arrière-petits-fils." },
         { title: 'Le commissaire Dupin à l\'Abri', text: "En 2023, l'Abri du marin a servi de décor au tournage d'un épisode de la série télévisée allemande tirée des enquêtes du commissaire Dupin, imaginées par l'auteur Jean-Luc Bannalec." },
         { title: 'Ti Napoléon', text: "À la pointe de Combrit, un corps de garde du XVIIIe siècle, couvert d'épaisses dalles de granit, commandait une batterie de trois canons. On le surnomme « Ti Napoléon », la maison de Napoléon. Restauré par la commune, il est toujours debout." },
       ],
@@ -111,11 +117,13 @@ export default {
     { year: '1752', text: 'La foule assiège la chapelle pour s\'emparer d\'une cargaison naufragée.' },
     { year: '1862', text: 'Construction du fort de Sainte-Marine.' },
     { year: '1883', text: 'Émile Zola passe l\'été à la villa de Kerbirinic.' },
+    { year: '1899', text: 'Jacques de Thézac fonde l\'Œuvre des Abris du marin et l\'Almanach du marin breton, avec leur siège à Sainte-Marine.' },
     { year: '1901', text: 'Lucien Simon achète l\'ancien sémaphore et y installe son atelier.' },
     { year: '1904', text: 'Construction de l\'Abri du marin (selon la notice Mérimée).' },
     { year: '1911', text: 'Premier bac à vapeur entre Sainte-Marine et Bénodet.' },
     { year: '1944', text: 'Les Allemands dynamitent le bac, le 11 octobre.' },
     { year: '1972', text: 'Ouverture du pont de Cornouaille.' },
+    { year: '1985', text: 'Fermeture de l\'Abri du marin, l\'un des trois derniers encore ouverts.' },
     { year: '2008', text: 'L\'Abri du marin, inscrit monument historique en 2007, rouvre en musée.' },
   ],
   archives: [
@@ -224,6 +232,8 @@ export default {
     { label: 'Destination Pays Bigouden : pardon de Sainte-Marine', url: 'https://www.destination-paysbigouden.com/en/events-calendar/pardon-de-sainte-marine-combrit-en-6499043/' },
     { label: 'Port de Combrit Sainte-Marine : Abri du marin, à la découverte de Jacques de Thézac', url: 'https://port.combrit-saintemarine.bzh/abri-du-marin-a-la-decouverte-de-jacques-de-thezac/' },
     { label: 'Les Abris du marin : historique', url: 'https://lesabrisdumarin.fr/index.php/historique/' },
+    { label: "Les Abris du marin : le lycée maritime d'Étel prend le nom de Jacques de Thézac (2023)", url: 'https://lesabrisdumarin.fr/index.php/2024/10/20/lycee-maritime-detel-06-10-2023/' },
+    { label: 'Les Abris du marin : expositions à l\'Abri du marin de Sainte-Marine (2023-2024)', url: 'https://lesabrisdumarin.fr/index.php/actualites/' },
     { label: "Ouest-France : à Combrit, l'Abri du marin de Sainte-Marine sert de décor à une série télévisée (2023)", url: 'https://www.ouest-france.fr/bretagne/combrit-29120/a-combrit-labri-du-marin-de-sainte-marine-sert-de-decor-a-une-serie-televisee-bien-connue-1728b832-66a2-11ee-9b96-3fdf5fbacb17' },
     { label: 'Ouest-France : Bénodet, le pont de Cornouaille inauguré il y a quarante ans', url: 'https://www.ouest-france.fr/bretagne/quimper-29000/benodet-le-pont-de-cornouaille-inaugure-il-y-quarante-ans-28624' },
     { label: 'Le Journal des Arts : Lucien Simon, un Parisien devenu Breton', url: 'https://www.lejournaldesarts.fr/expositions/lucien-simon-un-parisien-devenu-breton-79220' },
