@@ -77,6 +77,10 @@ export default {
       title: 'Anecdotes insolites',
       anecdotes: [
         {
+          title: "Le Christ pêché au large de la Vieille",
+          text: "Vers 1830, un vendredi saint, le marin Pierre Tréanton remonte dans sa palangre, à deux milles au large, près de la roche de la Vieille et par 25 brasses de fond, une croix de granit d'environ 1,20 m portant le Christ. Il la garde quelques années dans son jardin, puis le recteur la fait dresser sur une pierre du village de Pennéarc'h, en Plogoff. En 1895, sa fille raconte l'histoire à l'écrivain Lucien Boulain et ajoute que tout le village vient prier au pied de la croix, faute de chapelle. Boulain, lui, y voit un indice de la ville d'Is engloutie.",
+        },
+        {
           title: "L'Enfer de Plogoff",
           text: "Sous la pointe, la mer a creusé le Trou de l'Enfer, un gouffre où elle s'engouffre de trois côtés. Un tunnel d'une soixantaine de mètres traverse même la pointe d'est en ouest. La tradition voulait que le flot y dépose les noyés. Surtout, n'y descendez jamais : l'accès est extrêmement dangereux.",
         },
@@ -203,6 +207,7 @@ export default {
       page: 'https://commons.wikimedia.org/wiki/File:Raz_de_Sein,_la_Plate_et_la_Vieille.ogv',
       poster: `${C}/thumb/b/b1/Tourelle_de_la_Plate-Phare_de_la_Vieille.jpg/1280px-Tourelle_de_la_Plate-Phare_de_la_Vieille.jpg`,
       sources: [
+    { label: "Lucien Boulain : La Croix de Pennéarc'h (1895), transcription documents.cap-sizun.com", url: 'https://documents.cap-sizun.com/108-la-croix-de-pennearc-h.html' },
         { src: `${T}/6/66/Raz_de_Sein%2C_la_Plate_et_la_Vieille.ogv/Raz_de_Sein%2C_la_Plate_et_la_Vieille.ogv.480p.vp9.webm`, type: 'video/webm' },
         { src: `${T}/6/66/Raz_de_Sein%2C_la_Plate_et_la_Vieille.ogv/Raz_de_Sein%2C_la_Plate_et_la_Vieille.ogv.360p.mpeg4.mov`, type: 'video/mp4' },
       ],

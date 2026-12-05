@@ -186,6 +186,18 @@ export default {
   // Légendes & contes : récits transmis, à part des faits historiques (sources anciennes citées)
   legends: [
     {
+      "kind": "Tradition",
+      "title": "Les feux de la Saint-Jean et le cercle de neuf pierres",
+      "paragraphs": [
+        "Dans le Cap-Sizun, le bûcher de la Saint-Jean était entouré d'un cercle de neuf pierres, le « Kelc'h an tân », le cercle du feu. On l'allumait en neuf endroits, en commençant par l'est. Les jeunes gens, torches à la main, et les jeunes filles, cheveux défaits et une tige d'orpin à la main, faisaient trois fois neuf tours du foyer.",
+        "Les jeunes filles passaient leur tige au-dessus des flammes, puis la suspendaient aux poutres de la maison : sans terre et sans eau, elle devait croître et fleurir. Les garçons sautaient trois fois le feu et balançaient les filles neuf fois au-dessus, en criant « an nao ! », « les neuf ! ».",
+        "À l'île de Sein, on allumait trois feux, au bord de la mer, à l'extrémité est de l'île, en inclinant toujours la flamme vers l'orient. Tant qu'ils brûlaient, disait-on, la mer et le vent restaient calmes. Le lendemain, tout travail était interdit aux jeunes filles, même celui de la maison."
+      ],
+      "truth": "Le Carguet dit avoir observé de vieilles personnes rallumer le feu après la fête et avoir interrogé les anciens pendant plusieurs années pour reconstituer ces rites. Il y voit un reste du culte du soleil : c'est son interprétation, pas un fait établi.",
+      "teller": "Hyacinthe Le Carguet, Bulletin de la Société archéologique du Finistère (1898)",
+      "source": { "label": "Le culte du soleil, la génération par le feu (Le Carguet, 1898)", "url": "https://documents.cap-sizun.com/131-le-culte-du-soleil-la-generation-par-le-feu-folklore-du-cap-sizun-et-de-l-ile-de-sein.html" }
+    },
+    {
       "kind": "Croyance",
       "title": "Joachim, le cormoran qui annonce le malheur",
       "paragraphs": [
@@ -255,6 +267,7 @@ export default {
     },
   ],
   sources: [
+    { label: "H. Le Carguet : Le culte du soleil, la génération par le feu, Bulletin de la Société archéologique du Finistère (1898)", url: 'https://documents.cap-sizun.com/131-le-culte-du-soleil-la-generation-par-le-feu-folklore-du-cap-sizun-et-de-l-ile-de-sein.html' },
     { label: "L'île de Sein ou de Sizun, Bulletin de la Société archéologique du Finistère (1882)", url: 'https://documents.cap-sizun.com/116-l-ile-de-sein-ou-de-sizun.html' },
     { label: 'Ministère de la Culture, POP : menhirs dits les Causeurs (PA00090011), classés le 1er avril 1901', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00090011' },
     { label: 'Figaro Nautisme : un mur géant vieux de 7 000 ans découvert au large de l\'île de Sein (déc. 2025)', url: 'https://figaronautisme.meteoconsult.fr/actus-nautisme-flash/2025-12-12/83923-un-mur-geant-vieux-de-7-000-ans-decouvert-au-large-de-l-ile-de-sein' },
