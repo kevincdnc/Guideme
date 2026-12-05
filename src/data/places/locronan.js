@@ -1,4 +1,9 @@
 // Fiche : Locronan
+// Sources lues le 5 décembre 2026 (enrichissement) : POP (Mérimée : église, place, maisons, Bonne-Nouvelle,
+// camp des Salles), diocèse de Quimper et Léon (notice de Locronan), DREAL Bretagne (sites classés),
+// ministère de la Culture (inventaire du patrimoine culturel immatériel, Troménie 2025), Office de tourisme
+// de Locronan / Quimper Cornouaille (Circuit 2026, Guide 2024, pages Troménie, cinéma, tisserands, musée),
+// Infobretagne (Troménie, tombeau de saint Ronan, histoire), et Wikipédia comme base de départ.
 import { C } from './media.js';
 
 export default {
@@ -12,8 +17,14 @@ export default {
   coords: [-4.206, 48.0985],
   category: 'Village · Patrimoine',
   labels: ['Plus Beaux Villages de France', 'Petite Cité de Caractère'],
+  protections: [
+    { type: 'mh-classe', detail: 'église Saint-Ronan · 1846' },
+    { type: 'site-classe', detail: 'montagne de Locronan · 2007' },
+    { type: 'pcc' },
+    { type: 'pci', detail: 'arbre de Mai · 2013 ; troménies · 2020' },
+  ],
   teaser:
-    "Une place de granit figée au XVIIIe siècle, bâtie par la fortune de la toile à voile, une procession millénaire autour d'un bois sacré, et un village devenu décor de cinéma.",
+    "Pose le pied sur une place de granit figée au XVIIIe siècle, bâtie par la fortune de la toile à voile. Ici, tous les six ans, des milliers de pèlerins font un tour de plus de 12 kilomètres derrière les bannières, et le cinéma vient tourner depuis 1921. Pousse la porte de Saint-Ronan et suis la Troménie.",
   hero: {
     src: `${C}/thumb/d/d5/L%27%C3%89glise_Saint-Ronan_de_Locronan_-_Finist%C3%A8re_-_Mars_2017_-_01.jpg/1280px-L%27%C3%89glise_Saint-Ronan_de_Locronan_-_Finist%C3%A8re_-_Mars_2017_-_01.jpg`,
     alt: "L'église Saint-Ronan de Locronan et ses maisons de granit",
@@ -28,7 +39,7 @@ export default {
   records: [
     { medal: 'or', scope: 'Unique', title: 'Le seul nemeton encore visible', text: 'Un bois sacré gaulois, dont la Troménie suit le tour.' },
   ],
-  funFact: { title: 'Polanski a fait enterrer les fils', text: 'Pour le tournage de Tess (1979), tous les réseaux électriques et téléphoniques du village ont été enterrés. Ils le sont restés.' },
+  funFact: { title: 'Polanski a fait enterrer les fils', text: 'Pour le tournage de Tess (1979), tous les réseaux électriques et téléphoniques du village ont été enterrés. Ils le sont restés. Selon l\'office de tourisme, les travaux, commencés rue Saint-Maurice, ont été en partie financés par Roman Polanski.' },
   sections: [
     {
       id: 'essentiel',
@@ -37,6 +48,7 @@ export default {
       paragraphs: [
         "Locronan, Lokorn en breton, est un petit village au pied de la montagne de Locronan, à l'est de la baie de Douarnenez. Sa grande place pavée, avec son puits et sa vaste église Saint-Ronan, est bordée de quatorze maisons de granit des XVIIe et XVIIIe siècles. Le village est classé parmi les Plus Beaux Villages de France depuis 1985, et Petite Cité de Caractère depuis 1976.",
         "Son nom signifie « le lieu consacré de Ronan ». Selon la tradition, saint Ronan, un ermite irlandais, christianisa la région au Ve siècle et s'installa à l'emplacement de l'actuelle chapelle du Pénity, accolée à l'église, où repose aujourd'hui son gisant.",
+        "L'église Saint-Ronan est classée monument historique depuis la liste de 1846. La place de l'Église et son puits ont été classés en 1926, et les maisons qui la bordent entre 1925 et 1927. La montagne de Locronan, Menez Lokorn, est un site classé depuis 2007. La Troménie fait partie des pardons et troménies de Bretagne inscrits en 2020 à l'Inventaire national du patrimoine culturel immatériel, où figure aussi, depuis 2013, l'arbre de Mai de Locronan.",
       ],
     },
     {
@@ -47,6 +59,8 @@ export default {
         "Dès le XIVe siècle, le chanvre pousse partout autour de Locronan. Les tisserands en tirent une toile à voile réputée, vendue jusque sur les côtes de Vendée sous le nom d'« olonnes ». Elle équipe les navires de la Marine royale et de la Compagnie des Indes. Sa qualité est encadrée de près : le règlement de 1736 compte 53 articles, du nombre de fils au pliage des pièces.",
         "C'est cette richesse qui a bâti la place : les belles demeures appartenaient aux marchands, aux intermédiaires et aux hommes de loi, tandis que les tisserands vivaient dans de pauvres masures. On y trouve encore le Bureau des toiles et l'hôtel de la Compagnie des Indes.",
         "Puis vient le déclin. En 1764, des manufactures royales s'ouvrent à Brest et attirent les tisserands. La production chute de 10 000 pièces en 1751 à 6 329 en 1776, et il ne reste que 13 métiers à tisser en 1813.",
+        "Sur la place, le Bureau des toiles date de 1669 : on y contrôlait les pièces avant de les marquer « visité à Locronan ». L'hôtel de la Compagnie des Indes est de 1689, et la maison de maître René Trobert, à l'angle de la rue Lann, de 1712. C'est par la rue Lann que les toiles partaient vers Pouldavid, à Douarnenez, leur port d'exportation : d'où leur nom d'« olonnes de Poldavis ». Les tisserands, eux, vivaient surtout rue Moal, où subsiste une maison à toit de chaume.",
+        "Dans l'église, la corporation a laissé sa marque : son blason, des forces de tisserand (de grands ciseaux), est sculpté en haut d'un pilier à droite de l'entrée, et une navette gravée, derrière un pilier près de l'autel du Rosaire, porte peut-être le nom de CALVE. Le métier renaît en 1935, quand M. Le Berre, du mouvement Seiz Breur, et Monique Andrieux achètent quatre métiers et créent l'atelier Saint-Ronan ; un tisserand travaille encore au village.",
       ],
     },
     {
@@ -55,7 +69,40 @@ export default {
       title: 'La Troménie, un tour du bois sacré',
       paragraphs: [
         "Bien avant saint Ronan, la forêt du Névet abritait un nemeton, un bois sacré gaulois. Son enceinte, un grand quadrilatère d'une douzaine de kilomètres de tour, comptait douze points remarquables, peut-être les douze mois de l'année celtique, marqués probablement par des menhirs.",
-        "Ce sont ces points que suit la Troménie, du breton tro minihi, « le tour du lieu saint ». Chaque deuxième dimanche de juillet a lieu la petite Troménie. Tous les six ans, la Grande Troménie fait le tour complet, ponctué de douze stations marquées aujourd'hui par des calvaires. La dernière a eu lieu en 2019.",
+        "Ce sont ces points que suit la Troménie, du breton tro minihi, « le tour du lieu saint ». Chaque deuxième dimanche de juillet a lieu la petite Troménie. Tous les six ans, la Grande Troménie fait le tour complet, ponctué de douze stations marquées aujourd'hui par des calvaires. La dernière a eu lieu du 13 au 20 juillet 2025 ; la prochaine est annoncée pour 2031.",
+        "Le parcours de la Grande Troménie, un peu plus de 12 kilomètres à travers la plaine du Porzay et la montagne du Prieuré, reste ouvert une semaine, jour et nuit. Les paysans fauchent les blés sur son passage et jettent des ponts sur les ruisseaux. Le long du chemin, 42 huttes de branchages et de draps blancs abritent les statues des saints apportées par les paroisses voisines, et douze croix de granit marquent les stations. La petite Troménie, elle, fait 6 kilomètres ; en 2026, elle a lieu le 12 juillet.",
+        "En breton, on dit an Droviny, avec l'accent sur la dernière syllabe : un argument, notait un auteur en 1923, pour y lire tro minihi, « le tour de l'asile monastique », plutôt que tro menez, « le tour de la montagne ». Le tracé suit d'ailleurs les limites de l'ancien prieuré. Un procès-verbal de 1618 parle déjà d'une procession « de sept ans en sept ans » qui réunit 8 000 à 10 000 personnes ; en 1905, on compte 15 000 fidèles et 25 prêtres. Au retour, les pèlerins font trois fois le tour du tombeau de saint Ronan, dans le Pénity.",
+      ],
+    },
+    {
+      id: 'eglise',
+      nav: "L'église",
+      title: 'Saint-Ronan et le Pénity, une église de ducs',
+      paragraphs: [
+        "L'église Saint-Ronan est bâtie de 1424 à 1480 grâce aux dons des ducs de Bretagne : en 1424, Jean V offre 50 écus d'or pour le pignon ouest, et en 1475 François II accorde par mandement un droit sur les boissons, le « devoir de billot ». Longue de 36 mètres et large de 16, elle est, selon le diocèse, l'un des rares édifices voûtés sur croisées d'ogives avec liernes. Sa tour de 30 mètres portait une flèche de 38 mètres, foudroyée en 1640, en 1722 et en 1808 : le 2 janvier 1808, sa chute crève la voûte. L'église est restaurée en 1902-1903.",
+        "Lève les yeux vers la maîtresse vitre : la Passion du Christ en 18 panneaux, sous les armes de François II et de Marguerite de Foix ; un panneau à part montre le seigneur du Névet, donateur, à cheval et en armure, avec sa devise « Perag », « pourquoi » (traduit du breton par l'office de tourisme). La chaire, commandée en 1706 pour 350 livres à Louis Bariou et Guillaume Le Poupon et datée de 1707, raconte en dix médaillons la vie de saint Ronan, ses démêlés avec Keban, sa mort et le retour de son corps. Le retable du Rosaire, de 1668, est l'œuvre de Maurice Le Roux, sculpteur de Landerneau ; restauré en 2018, il a retrouvé sa polychromie.",
+        "Accolée à l'église, la chapelle du Pénity abrite le tombeau de saint Ronan. Selon l'historien René Couffon, la dalle et le gisant datent de 1423-1433 et portent les armes de Jean V et de Jeanne de France : c'est l'une des premières œuvres en kersanton, sortie de l'atelier du Folgoët ; les anges-cariatides qui soutiennent la dalle ont été ajoutés à la fin du XVe ou au début du XVIe siècle. Le trésor conserve un calice de la fin du XVe siècle aux armes de Bretagne, les reliquaires des côtes de saint Ronan, faits en 1725-1727 par Guy-Baptiste Gérard, et la cloche à main du saint, an Hirglas, « la longue verte », faite de deux feuilles de laiton rivées, peut-être carolingienne.",
+      ],
+    },
+    {
+      id: 'montagne',
+      nav: 'Chapelles et montagne',
+      fold: true,
+      title: 'Bonne-Nouvelle, la montagne et le bois du Névet',
+      paragraphs: [
+        "En contrebas du bourg, la chapelle Notre-Dame-de-Bonne-Nouvelle est dite « nouvellement construite » dans un testament de 1439 ; on l'appelait an Iliz nevez, « l'église neuve ». Elle est classée monument historique depuis 1915. Ses sept vitraux ont été dessinés par Alfred Manessier et réalisés en 1985 par l'atelier Hermet-Juteau. Sa fontaine, inscrite en 1926 comme son calvaire, porte l'inscription « I. CONAN MARCHAND DE TOILE LAN 1698 ».",
+        "Au-dessus du village, la montagne de Locronan culmine à 289 mètres. Au lieu-dit Plas ar Horn, « la place de la corne », la chapelle Ar Sonj, « le souvenir », a remplacé en 1977 une première chapelle de 1912 ; ses cinq vitraux sont de Jean Bazaine. Du bourg, la place des Charrettes offre déjà une vue sur les Montagnes Noires et le Menez-Hom. Sur la montagne du Prieuré, le camp des Salles, Goarem ar Salud, une enceinte antique, est classé monument historique depuis 1963 et 1965. Plus loin, la Gazeg Vaen, la « jument de pierre », n'est accessible que pendant la Grande Troménie.",
+        "Au sud, le bois du Névet couvre 225 hectares sur quatre communes, Locronan, Plogonnec, Le Juch et Kerlaz. Une boucle accessible y passe près de la chapelle Saint-Pierre, du XVIe siècle. C'est dans ce bois de Nemet, raconte la tradition, que le comte Alain Canhiart se réfugia avant sa victoire de 1031, qu'il attribua à saint Ronan.",
+      ],
+    },
+    {
+      id: 'cinema',
+      nav: 'Cinéma',
+      fold: true,
+      title: 'Un village de cinéma',
+      paragraphs: [
+        "Le premier tournage date de 1921 : Vingt ans après, d'Henri Diamant-Berger. Depuis, l'office de tourisme compte une trentaine de films. Pour Tess, de Roman Polanski, les rues ont été recouvertes de terre, et l'enfouissement des lignes électriques, commencé rue Saint-Maurice, a été en partie financé par le cinéaste.",
+        "Pour Chouans !, de Philippe de Broca, l'équipe construit en deux semaines une fausse mairie de 14 mètres sur 8 et 10 de haut, en bois et en polystyrène peint ; quand elle disparaît, des visiteurs croient que la tempête l'a détruite. Antenne 2 vient même présenter son journal de 13 heures en direct de Locronan. Pêcheurs d'Islande de Daniel Vigne, Un long dimanche de fiançailles de Jean-Pierre Jeunet et, en 2022, Le temps d'aimer de Katell Quillévéré y ont aussi été tournés.",
       ],
     },
     {
@@ -65,7 +112,7 @@ export default {
       anecdotes: [
         {
           title: 'Les fils électriques enterrés par Polanski',
-          text: "Pour le tournage de Tess, sorti en 1979, Roman Polanski fit enterrer tous les réseaux électriques et téléphoniques du village. Ils le sont restés : aucun fil ne gâche la place. Depuis le premier tournage, en 1921, plus de 26 films y ont été tournés, dont Chouans ! de Philippe de Broca et Un long dimanche de fiançailles de Jean-Pierre Jeunet.",
+          text: "Pour le tournage de Tess, sorti en 1979, Roman Polanski fit enterrer tous les réseaux électriques et téléphoniques du village. Ils le sont restés : aucun fil ne gâche la place. Depuis le premier tournage, en 1921, plus de 26 films y ont été tournés, dont Chouans ! de Philippe de Broca et Un long dimanche de fiançailles de Jean-Pierre Jeunet. Selon l'office de tourisme, l'enfouissement a commencé rue Saint-Maurice et a été « en partie financé » par Polanski, et l'on compte une trentaine de films depuis 1921.",
         },
         {
           title: 'Le lit de pierre de saint Ronan',
@@ -85,20 +132,45 @@ export default {
         },
         {
           title: '100 000 visiteurs pour Noël',
-          text: "Depuis 2014, Locronan s'illumine pour les fêtes avec 8 kilomètres de guirlandes. Le village de quelque 800 habitants attire alors plus de 100 000 visiteurs.",
+          text: "Depuis 2014, Locronan s'illumine pour les fêtes avec 8 kilomètres de guirlandes. Le village de quelque 800 habitants attire alors plus de 100 000 visiteurs. L'office de tourisme parle aujourd'hui de « plus de six kilomètres de guirlandes ».",
         },
+        { title: 'Une clé gravée dans le sol', text: "Dans le Pénity, au pied du gisant de saint Ronan et tournée vers le levant, une clé est gravée dans le pavé : le symbole de l'ermite qui aurait ouvert au message chrétien une terre encore païenne." },
+        { title: 'Les hermines de la reine', text: "Au-dessus du retable du Rosaire, la restauration a révélé sur les voûtes des hermines datant d'Anne de Bretagne, que l'office de tourisme dit uniques en Bretagne." },
+        { title: "L'eau de Bonne-Nouvelle", text: "En 1923, à la première station de la Troménie, celle de saint Eutrope, un fabricien offrait aux pèlerins l'eau de la fontaine de Bonne-Nouvelle, car « celui qui ne boira pas de cette eau ne fera pas une bonne Troménie »." },
+        { title: "L'arbre de Mai", text: "Le samedi qui précède le premier dimanche de mai, les jeunes gens qui atteignent leur majorité plantent un hêtre sur la place ; il est brûlé à la Saint-Jean. La coutume est inscrite depuis 2013 à l'Inventaire national du patrimoine culturel immatériel." },
+        { title: 'La mairie emportée par la « tempête »', text: "Après le tournage de Chouans !, la fausse mairie de bois et de polystyrène est démontée. Des visiteurs, ne la voyant plus, croient qu'une tempête l'a emportée." },
+        { title: 'Un toilier sur la fontaine', text: "La fontaine de Notre-Dame-de-Bonne-Nouvelle porte l'inscription « I. CONAN MARCHAND DE TOILE LAN 1698 » : même les dévotions portaient la signature des marchands de toile." },
+        { title: 'Des surréalistes au manoir', text: "Le manoir de Kerguénolé, bâti en 1907, fut la maison de Charles Daniélou, maire à partir de 1912 pendant plus de trente ans, puis la maison de famille du peintre Yves Tanguy, qui y reçut Max Jacob, André Breton ou Pierre Prévert. Il a abrité le musée de l'Affiche de 1990 à 2005." },
+        { title: 'Une femme Prix de Rome au musée', text: "Le musée Charles-Daniélou, créé en 1934 et rebaptisé en 2020, conserve une toile d'Odette Pauvert, première femme Grand Prix de Rome de peinture, en 1925. L'œuvre, classée monument historique, a été restaurée en 2019." },
+        { title: 'Pas de Troménie sous la Révolution', text: "Pendant la Révolution, la Troménie n'a pas eu lieu. En 1893, on abandonne les fifres qui accompagnaient la procession ; des clairons les remplacent à partir de 1911." },
       ],
     },
   ],
   timeline: [
     { year: 'Ve s.', text: 'Saint Ronan, ermite irlandais, christianise la région.' },
+    { year: '1031', text: 'Première mention de l\'église Saint-Ronan ; victoire du comte Alain Canhiart.' },
+    { year: '1424', text: 'Jean V donne 50 écus d\'or : début de l\'église actuelle, achevée vers 1480.' },
+    { year: 'v. 1430', text: 'Dalle et gisant de saint Ronan, parmi les premières œuvres en kersanton.' },
+    { year: '1439', text: 'La chapelle de Bonne-Nouvelle est dite « nouvellement construite ».' },
     { year: '1505', text: 'Anne de Bretagne élève le bourg au rang de ville.' },
     { year: '1594', text: 'Locronan est pillé pendant les guerres de la Ligue.' },
+    { year: '1618', text: 'Un procès-verbal décrit la Troménie : 8 000 à 10 000 pèlerins.' },
+    { year: '1668', text: 'Retable du Rosaire de Maurice Le Roux.' },
+    { year: '1669', text: 'Construction du Bureau des toiles.' },
+    { year: '1707', text: 'Chaire aux dix médaillons de la vie de saint Ronan.' },
     { year: '1751', text: '10 000 pièces de toile produites, apogée du tissage.' },
+    { year: '1808', text: 'La flèche foudroyée s\'effondre et crève la voûte, le 2 janvier.' },
     { year: '1813', text: 'Il ne reste que 13 métiers à tisser.' },
+    { year: '1846', text: 'L\'église Saint-Ronan est classée monument historique.' },
+    { year: '1915', text: 'La chapelle de Bonne-Nouvelle est classée.' },
     { year: '1921', text: 'Premier tournage de film dans le village.' },
+    { year: '1926', text: 'La place et son puits sont classés ; les maisons le sont de 1925 à 1927.' },
+    { year: '1935', text: 'Renaissance du tissage avec l\'atelier Saint-Ronan.' },
     { year: '1979', text: 'Tess de Roman Polanski : les fils électriques disparaissent sous terre.' },
     { year: '1985', text: 'Label Plus Beaux Villages de France.' },
+    { year: '2007', text: 'La montagne de Locronan devient site classé.' },
+    { year: '2013', text: 'L\'arbre de Mai entre à l\'inventaire du patrimoine culturel immatériel.' },
+    { year: '2025', text: 'Grande Troménie, du 13 au 20 juillet ; la suivante est prévue en 2031.' },
   ],
   archives: [
     {
@@ -169,14 +241,104 @@ export default {
       page: 'https://commons.wikimedia.org/wiki/File:Chapelle_ar_Sonj_%C3%A0_Plas_ar_Horn_en_Locronan.jpg',
     },
   ],
-  videos: [],
+  videos: [
+    {
+      title: 'La Grande Troménie, un pardon tous les six ans',
+      caption: 'Reportage de France Télévisions (ICI Bretagne) sur la Grande Troménie de Locronan.',
+      embed: 'https://www.youtube-nocookie.com/embed/rHL6eNFIhMc',
+      page: 'https://www.youtube.com/watch?v=rHL6eNFIhMc',
+      poster: 'https://i.ytimg.com/vi/rHL6eNFIhMc/hqdefault.jpg',
+    },
+    {
+      title: 'Locronan (29) : la grande troménie',
+      caption: "Archive de l'Ina (chaîne INA Société) sur la Grande Troménie.",
+      embed: 'https://www.youtube-nocookie.com/embed/AXVKSN4Lt-s',
+      page: 'https://www.youtube.com/watch?v=AXVKSN4Lt-s',
+      poster: 'https://i.ytimg.com/vi/AXVKSN4Lt-s/hqdefault.jpg',
+    },
+    {
+      title: 'Soleil de plomb et affluence à la Grande Troménie',
+      caption: "Reportage de l'AFP sur la Grande Troménie de juillet 2025.",
+      embed: 'https://www.youtube-nocookie.com/embed/WD3Km60RrtQ',
+      page: 'https://www.youtube.com/watch?v=WD3Km60RrtQ',
+      poster: 'https://i.ytimg.com/vi/WD3Km60RrtQ/hqdefault.jpg',
+    },
+  ],
+  // Légendes & contes : récits transmis, à part des faits historiques (sources anciennes citées)
+  legends: [
+    {
+      kind: 'Légende',
+      title: 'Keban et la corne du buffle',
+      paragraphs: [
+        "À la mort de saint Ronan, deux bœufs, ou deux buffles sauvages selon le chant, ramènent son corps vers Locronan, suivis de trois évêques et du comte de Cornouaille. À Trobalo, les bêtes s'arrêtent net, saisies d'effroi : le comte donne alors au saint toutes les terres jusqu'à son ermitage, et le convoi repart jusqu'à l'actuel Pénity, où Ronan est enterré.",
+        "Au village de Guernévez, le cortège passe devant le lavoir où Keban, l'ennemie jurée du saint, fait sa lessive un vendredi. Elle frappe un buffle de son bâton et lui arrache une corne. La corne se recolle aussitôt, mais elle tombe plus haut, en haut de la colline : c'est Plas ar Horn, « la place de la corne ». Quant à Keban, la terre l'engloutit dans les flammes et la fumée, au lieu dit Bez-Keban, « la tombe de Keban ».",
+      ],
+      truth: "Le récit vient du chant populaire de saint Ronan publié dans le Barzaz Breiz et du vieux cantique de saint Ronan. La douzième croix de la Troménie, Kroaz-Keban, haute de 1,60 mètre, a peut-être été taillée dans une borne milliaire. À la fin du XIXe siècle, les passants ne se découvraient pas devant elle et des gamins lui jetaient des pierres ; « Keban » était l'injure suprême entre deux femmes qui se querellaient. La légende rappelle aussi un vieil interdit : ne pas faire la lessive le vendredi.",
+      teller: 'Chant populaire de saint Ronan (Barzaz Breiz) et vieux cantique de saint Ronan, cités en 1923',
+      source: { label: 'Infobretagne : la Troménie de Locronan', url: 'https://www.infobretagne.com/locronan-tromenie.htm' },
+    },
+    {
+      kind: 'Dicton',
+      title: 'La Troménie, de son vivant ou après sa mort',
+      paragraphs: [
+        "Tout le monde, à Locronan, connaît le dicton : celui qui n'a pas fait la Troménie de son vivant la fera après sa mort. Et le pèlerinage sera rude, car il faudra porter son cercueil, et l'on n'avancera chaque jour que de sa longueur.",
+        "Alors on la fait, et parfois pour les autres : les vieillards retenus à la maison envoient un pauvre à leur place, contre une aumône, et les vivants la font pour leurs défunts. Certains habitants racontaient en 1923 l'avoir parcourue deux fois le même jour.",
+      ],
+      quote: {
+        text: "An hini ne ra ket an Droviny e beo / A ra neï e maro / A hed he cherj bemde.",
+        lang: 'br',
+        translation: "« Celui qui ne fait pas la Troménie de son vivant la fera après sa mort, de la longueur de son cercueil chaque jour » (traduit du breton d'après Infobretagne, texte de 1923)",
+      },
+      truth: "Le même dicton se retrouve à Landeleau, autre lieu de troménie. L'office de tourisme le cite toujours pour présenter la Grande Troménie.",
+      teller: 'Dicton populaire noté en 1923',
+      source: { label: 'Infobretagne : la Troménie de Locronan', url: 'https://www.infobretagne.com/locronan-tromenie.htm' },
+    },
+    {
+      kind: 'Chanson',
+      title: 'Sept ans ou six ans ? Le vieux cantique',
+      paragraphs: [
+        "Combien d'années entre deux Grandes Troménies ? Au XVIIe siècle, Albert le Grand et un procès-verbal de 1618 parlent d'une procession « de sept ans en sept ans ». Mais le vieux cantique de saint Ronan, dont la dernière édition date de 1857, chante un tour tous les six ans.",
+        "En 1779, le recteur de Locronan, M. Jacob, invitait déjà les recteurs de Cornouaille selon ce cycle de six ans, qu'on fait remonter, de six en six, jusqu'à la fameuse Troménie de 1737.",
+      ],
+      quote: {
+        text: "Un dro bep c'huec'h bloas a ve gret, / An Dromeny ez eo hanvet.",
+        lang: 'br',
+        translation: "« Un tour se fait tous les six ans ; on l'appelle la Troménie » (traduit du breton par GuideMe)",
+      },
+      truth: "Pour l'auteur de 1923, les deux formules disent la même chose : dans « de sept ans en sept ans », l'année de la Troménie est comptée deux fois, à la fin d'un cycle et au début du suivant. Le rythme de six ans est toujours suivi : 2019, 2025, puis 2031.",
+      teller: 'Vieux cantique de saint Ronan (édition de 1857), cité en 1923',
+      source: { label: 'Infobretagne : la Troménie de Locronan', url: 'https://www.infobretagne.com/locronan-tromenie.htm' },
+    },
+  ],
   practical: [
     { icon: 'hike', title: 'Troménie', text: 'Petite Troménie chaque deuxième dimanche de juillet ; Grande Troménie tous les six ans.' },
-    { icon: 'book', title: 'Musée', text: "Le musée d'art Charles Daniélou retrace l'histoire du village et expose des peintures du Finistère." },
+    { icon: 'info', title: 'Musée', text: "Le musée d'art Charles Daniélou retrace l'histoire du village et expose des peintures du Finistère." },
     { icon: 'car', title: 'Affluence', text: "Village très fréquenté l'été et pendant les illuminations de Noël : venez tôt." },
+    { icon: 'users', title: 'Visites guidées', text: "L'office de tourisme, place de l'Église, propose en été des visites guidées du village, les mardis et jeudis à 15 h, de début juillet à fin août (4 €, famille 8 €, gratuit pour les moins de 12 ans, selon le guide de l'office). Tél. 02 98 91 70 14." },
+    { icon: 'clock', title: 'Troménies', text: "Petite Troménie (6 km) le 12 juillet 2026. Prochaine Grande Troménie (un peu plus de 12 km) en 2031, une semaine en juillet ; le parcours reste ouvert jour et nuit. La Gazeg Vaen n'est accessible que pendant la Grande Troménie." },
+    { icon: 'church', title: 'Bonne-Nouvelle et Ar Sonj', text: "À voir aussi : la chapelle Notre-Dame-de-Bonne-Nouvelle et ses vitraux de Manessier, en contrebas du bourg, et la chapelle Ar Sonj et ses vitraux de Bazaine, au sommet de la montagne. De la place des Charrettes, la vue porte jusqu'au Menez-Hom." },
   ],
   sources: [
     { label: 'Wikipédia : Locronan', url: 'https://fr.wikipedia.org/wiki/Locronan' },
+    { label: 'POP (Mérimée) : église Saint-Ronan (classée par la liste de 1846)', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00090077' },
+    { label: 'POP (Mérimée) : place de l\'Église avec son puits banal', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00090079' },
+    { label: 'POP (Mérimée) : chapelle Notre-Dame-de-Bonne-Nouvelle', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00090076' },
+    { label: 'POP (Mérimée) : camp des Salles, Goarem-ar-Salud', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00090075' },
+    { label: 'Diocèse de Quimper et Léon : notice de Locronan (église, Pénity, chapelles)', url: 'https://www.diocese-quimper.fr/wp-content/uploads/2021/01/LOCRONAN.pdf' },
+    { label: 'DREAL Bretagne : liste des sites classés du Finistère (montagne de Locronan, 2007)', url: 'https://www.bretagne.developpement-durable.gouv.fr/IMG/pdf/liste_sites_classes_finistere.pdf' },
+    { label: 'Ministère de la Culture : liste de l\'Inventaire national du patrimoine culturel immatériel (arbre de Mai de Locronan)', url: 'https://www.culture.gouv.fr/Media/Thematiques/Patrimoine-culturel-immateriel/Files/liste_inventaire-national-du-pci_juillet2024' },
+    { label: 'Ministère de la Culture : fiche d\'inventaire « Les pardons et troménies en Bretagne »', url: 'https://www.culture.gouv.fr/Media/Medias-creation-rapide/Les-pardons-et-tromenies-en-Bretagne.pdf' },
+    { label: 'Ministère de la Culture : Troménie de Locronan (2025)', url: 'https://www.culture.gouv.fr/w/372539/evenement/18402972/tromenie-de-locronan' },
+    { label: 'Office de tourisme de Locronan : la Grande Troménie', url: 'https://www.locronan-tourisme.bzh/la-grande-tromenie/' },
+    { label: 'Office de tourisme de Locronan : circuit découverte 2026 (PDF)', url: 'https://www.locronan-tourisme.bzh/wp-content/uploads/soazig-logeat/2026/06/1-Circuit-Locronan-2026-FR_compressed.pdf' },
+    { label: 'Office de tourisme de Locronan : guide 2024 (PDF)', url: 'https://www.locronan-tourisme.bzh/wp-content/uploads/soazig-logeat/2024/07/Guide-Locronan-2024-FR-compressed.pdf' },
+    { label: 'Office de tourisme de Locronan : Locronan et le cinéma', url: 'https://www.locronan-tourisme.bzh/locronan-et-le-cinema-2/' },
+    { label: 'Office de tourisme de Locronan : Locronan, cité des tisserands', url: 'https://www.locronan-tourisme.bzh/locronan-cite-des-tisserands/' },
+    { label: 'Office de tourisme de Locronan : musée d\'art et d\'histoire', url: 'https://www.locronan-tourisme.bzh/musee-art-et-histoire-locronan/' },
+    { label: 'Office de tourisme de Locronan : visites guidées', url: 'https://www.locronan-tourisme.bzh/sejours/visites-guidees-de-locronan/' },
+    { label: 'Infobretagne : la Troménie de Locronan (texte de 1923)', url: 'https://www.infobretagne.com/locronan-tromenie.htm' },
+    { label: 'Infobretagne : le tombeau de saint Ronan (R. Couffon)', url: 'https://www.infobretagne.com/locronan-tombeau-saint-ronan.htm' },
+    { label: 'Infobretagne : Locronan, histoire et patrimoine', url: 'https://www.infobretagne.com/locronan.htm' },
   ],
   pois: [],
 };
