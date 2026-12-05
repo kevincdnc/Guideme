@@ -6,6 +6,8 @@ export const FINISTERE_BOUNDS = [
 ];
 
 // Catégories (puces de navigation au-dessus des lieux)
+// Type principal d'une fiche : « Villes & villages » passe avant tout autre tag, sinon le premier tag
+export const primaryTagOf = (p) => { const t = p?.tags || []; return t.includes('ville') ? 'ville' : t[0]; };
 export const TAGS = [
   { id: 'nature', type: 'nature', label: 'Site naturel', icon: 'tNature' },
   { id: 'prehistoire', type: 'prehistoire', label: 'Préhistoire', icon: 'tPrehistoire' },

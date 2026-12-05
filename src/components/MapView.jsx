@@ -1,7 +1,7 @@
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import maplibregl from 'maplibre-gl';
 import 'maplibre-gl/dist/maplibre-gl.css';
-import { FINISTERE_BOUNDS, TAGS } from '../data/meta.js';
+import { FINISTERE_BOUNDS, TAGS, primaryTagOf } from '../data/meta.js';
 import { sized } from '../lib/img.js';
 
 import MAP_STYLE from '../data/mapFonts.js';
@@ -67,7 +67,16 @@ function inZone(x, y) {
 const PIN_TYPE = { lighthouse: 'phare', beach: 'plage', cliff: 'nature', port: 'port', church: 'histoire', fire: 'prehistoire', town: 'villes' };
 // Type d'épingle : icône de la fiche, sinon sa première catégorie (jamais le phare par défaut)
 const TYPE_OF_TAG = { nature: 'nature', phare: 'phare', histoire: 'histoire', plage: 'plage', port: 'port', prehistoire: 'prehistoire', ville: 'villes' };
-const pinType = (p) => PIN_TYPE[p.icon] || TYPE_OF_TAG[(p.tags || []).find((t) => TYPE_OF_TAG[t])] || 'histoire';
+const FILTER_TYPE = { ...TYPE_OF_TAG, legende: 'legende' };
+// Pictogramme du pin : avec un filtre de type actif, celui du filtre (on demande les phares, on voit des phares) ;
+// sinon « ville » d'abord, puis l'icône de la fiche, puis son premier tag connu
+const pinType = (p, filter) => {
+  const tags = p.tags || [];
+  const hit = filter?.length && tags.find((t) => filter.includes(t) && FILTER_TYPE[t]);
+  if (hit) return FILTER_TYPE[hit];
+  if (tags.includes('ville')) return 'villes';
+  return PIN_TYPE[p.icon] || TYPE_OF_TAG[tags.find((t) => TYPE_OF_TAG[t])] || 'histoire';
+};
 
 // Motifs dessinés à la volée (pas de fichier image) : petites vagues sur la mer, arbres sur les forêts.
 function patternImage(draw, size) {
@@ -182,7 +191,7 @@ const FLAG_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" stroke="currentCo
 
 // Info-bulle : type du lieu, même pictogramme que les tags (pastille noire qui s'ouvre au survol)
 function popTypeHtml(place) {
-  const t = TAGS.find((x) => x.id === (place.tags || [])[0]);
+  const t = TAGS.find((x) => x.id === primaryTagOf(place));
   const icon = t && TYPE_ICONS[t.type];
   if (!t || !icon) return '';
   return `<span class="gm-pop-type"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true">${icon.replace(/__U__/g, `${place.id}-type`)}</svg><em>${esc(t.label)}</em></span>`;
@@ -240,7 +249,7 @@ function drawPin(theme, typeKey, state) {
   });
 }
 
-function markerEl(place, onSelect, onToggleVisited, onToggleWanted, onOpenPlace) {
+function markerEl(place, onSelect, onToggleVisited, onToggleWanted, onOpenPlace, typeFilter) {
   const el = document.createElement('button');
   el.type = 'button';
   el.className = `gm-marker ${place.available ? 'is-available' : 'is-soon'}`;
@@ -250,7 +259,7 @@ function markerEl(place, onSelect, onToggleVisited, onToggleWanted, onOpenPlace)
   const icon = place.available ? PIN_ICONS[place.icon] || PIN_ICONS.lighthouse : LOCK;
   // Pictogramme plein du set validé (mêmes icônes que les tags) ; repli sur l'ancien pictogramme linéaire
   const typeSvg = (cls) => {
-    const t = place.available && TYPE_ICONS[pinType(place)];
+    const t = place.available && TYPE_ICONS[pinType(place, typeFilter)];
     if (!t) return `<svg class="${cls}" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${icon}</svg>`;
     return `<svg class="${cls} gm-type" viewBox="0 0 48 48" aria-hidden="true" fill="none">${t.replace(/__U__/g, `${place.id}-${cls}`)}</svg>`;
   };
@@ -348,7 +357,7 @@ function clonePopCss() {
   for (const sh of document.styleSheets) { try { walk(sh); } catch { /* feuille externe */ } }
 }
 
-const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange, places, selectedId, onSelect, padding, pois, visibleIds, visitedIds, onToggleVisited, wantedIds, onToggleWanted, onOpenPlace }, ref) {
+const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange, places, selectedId, onSelect, padding, pois, visibleIds, visitedIds, onToggleVisited, wantedIds, onToggleWanted, onOpenPlace, typeFilter = null }, ref) {
   const box = useRef(null);
   const onZoomRef = useRef(onZoomChange);
   onZoomRef.current = onZoomChange;
@@ -356,7 +365,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
   const markers = useRef({});
   // état courant, lu par les pins de la carte et par les repères « page » créés à la demande
   const stateRef = useRef({});
-  stateRef.current = { visited: visitedIds, wanted: wantedIds, visible: visibleIds, selected: selectedId, theme: markerSize, focus: stateRef.current.focus };
+  stateRef.current = { visited: visitedIds, wanted: wantedIds, visible: visibleIds, selected: selectedId, theme: markerSize, focus: stateRef.current.focus, typeFilter };
   const onSelectRef = useRef(onSelect);
   onSelectRef.current = onSelect;
   const onToggleRef = useRef(onToggleVisited);
@@ -786,7 +795,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     m.__ensure = (id) => {
       if (markers.current[id] || !byId[id]) return markers.current[id];
       const p = byId[id];
-      const mk = new maplibregl.Marker({ element: markerEl(p, (x) => onSelectRef.current(x, true), (x) => onToggleRef.current?.(x), (x) => onWantRef.current?.(x), (x) => onOpenRef.current?.(x)), anchor: 'bottom' })
+      const mk = new maplibregl.Marker({ element: markerEl(p, (x) => onSelectRef.current(x, true), (x) => onToggleRef.current?.(x), (x) => onWantRef.current?.(x), (x) => onOpenRef.current?.(x), stateRef.current.typeFilter), anchor: 'bottom' })
         .setLngLat(p.coords).addTo(m);
       const el = mk.getElement();
       el.setAttribute('aria-label', `${p.shortTitle}${p.available ? '' : ' (bientôt disponible)'}`);
@@ -810,7 +819,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     m.__release = (id) => { const mk = markers.current[id]; if (!mk) return; mk.remove(); delete markers.current[id]; m.__syncPins?.(); };
     // Couche des pins : thème (BD ou icônes), état (visité, to-do), filtre (catégories), opacité (aperçus)
     const pinData = () => ({ type: 'FeatureCollection', features: places.filter((p) => p.available).map((p) => ({ type: 'Feature', geometry: { type: 'Point', coordinates: p.coords },
-      properties: { id: p.id, name: p.shortTitle, type: pinType(p), tags: p.tags || [], st: stateRef.current.visited?.includes(p.id) ? 'v' : stateRef.current.wanted?.includes(p.id) ? 'w' : 'n' } })) });
+      properties: { id: p.id, name: p.shortTitle, type: pinType(p, stateRef.current.typeFilter), tags: p.tags || [], st: stateRef.current.visited?.includes(p.id) ? 'v' : stateRef.current.wanted?.includes(p.id) ? 'w' : 'n' } })) });
     m.__pinData = () => m.getSource('gm-places')?.setData(pinData());
     m.__syncPins = () => {
       if (!m.getLayer('gm-pins')) return;
@@ -835,7 +844,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       m.setLayoutProperty('gm-pins', 'icon-size', window.innerWidth < 900
         ? ['interpolate', ['linear'], ['zoom'], h + 0.014, lo * base * 0.7, h + 0.03, lo * base * 0.85, h + 0.64, hi * base * 0.85]
         : ['interpolate', ['linear'], ['zoom'], h, lo * base, h + 0.64, hi * base]);
-      const types = [...new Set(places.map((p) => pinType(p)))];
+      const types = [...new Set([...places.map((p) => pinType(p)), ...Object.values(FILTER_TYPE)])];
       types.forEach((t) => PIN_STATES.forEach((st) => {
         const name = `${theme === 'bd' ? 'bd' : 'app'}-${t}-${st}`;
         if (!m.hasImage(name)) drawPin(theme === 'bd' ? 'bd' : 'app', t, st).then((im) => { if (!m.hasImage(name)) m.addImage(name, im, { pixelRatio: 2 }); });
@@ -869,6 +878,16 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     if (!map.current || !padding) return;
     map.current.fitBounds(FINISTERE_BOUNDS, { padding, duration: 0 });
   }, [padding?.left, padding?.bottom]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // Filtre de type : les pins prennent l'icône du filtre ; les repères « page » sont recréés avec la bonne icône
+  const filterKey = (typeFilter || []).join();
+  useEffect(() => {
+    const m = map.current;
+    if (!m) return;
+    m.__pinData?.();
+    Object.keys(markers.current).forEach((id) => m.__release?.(id));
+    if (selectedId) m.__ensure?.(selectedId);
+  }, [filterKey]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // Points secondaires d'une fiche ouverte (phare, statue, baie…)
   useEffect(() => {

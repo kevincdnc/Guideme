@@ -19,7 +19,7 @@ const BASE = import.meta.env.BASE_URL;
 import { useSpeech } from '../hooks/useSpeech.js';
 import { useVisited, useFavorites } from '../hooks/useVisited.js';
 import MAP_STYLE from '../data/mapFonts.js';
-import { FINISTERE_BOUNDS, TAGS, regionOf, grandPaysOf, getPlace as getFullPlace } from '../data/places.js';
+import { FINISTERE_BOUNDS, TAGS, primaryTagOf, regionOf, grandPaysOf, getPlace as getFullPlace } from '../data/places.js';
 import { useLinkify, go } from './links.jsx';
 import { nearbyPlaces } from '../data/links.js';
 import FINISTERE_MASK from '../data/finistere.json';
@@ -720,7 +720,7 @@ function GuideCredit({ id }) {
 // sans info-bulle) ; la carte d'identité complète reste plus bas
 function IdStrip({ place }) {
   const region = regionOf(place.id);
-  const type = TAGS.find((t) => t.id === (place.tags || [])[0]);
+  const type = TAGS.find((t) => t.id === primaryTagOf(place));
   const prots = protectionsOf(place).filter((x) => PROT_TYPES[x.type]);
   return (
     <ul className="idstrip" aria-label="En bref">
@@ -737,7 +737,7 @@ function IdStrip({ place }) {
 function IdentityCard({ place, onRoute }) {
   const region = regionOf(place.id);
   const gp = grandPaysOf(region);
-  const type = TAGS.find((t) => t.id === (place.tags || [])[0]);
+  const type = TAGS.find((t) => t.id === primaryTagOf(place));
   const prots = protectionsOf(place).filter((x) => PROT_TYPES[x.type]);
   const commune = place.commune.split(' · ')[0];
   const addr = ADDRESSES[place.id];
