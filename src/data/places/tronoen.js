@@ -3,6 +3,8 @@
 // (d'après R. Couffon), inventaire des croix de la Société archéologique du Finistère (Y.-P. Castel), infobretagne
 // (Saint-Jean-Trolimon), Conservatoire du littoral, Tourisme Bretagne, calendrier des messes du diocèse 2025,
 // et Wikipédia (Calvaire et chapelle de Tronoën) comme base de départ.
+// Enrichie le 5 décembre 2026 : site de l'association du patrimoine de Saint-Jean-Trolimon (patrimoinesjt.fr :
+// chapelle, fontaine, oppidum, sacristie, milieu dunaire, pardon, dossier « Évolution de la commune »).
 import { C } from './media.js';
 
 export default {
@@ -72,8 +74,10 @@ export default {
       title: 'Une chapelle voûtée de pierre',
       paragraphs: [
         "Commencée au second quart du XVe siècle, la chapelle est l'un des très rares édifices de Bretagne entièrement voûtés de pierre. Son clocher, au centre, est encadré de deux clochetons. Il n'y a pas de porte à l'ouest ; on entre par le porche sud, dont les huit niches sont vides. La rose du chevet s'inspire de celle de l'église des Carmes de Pont-l'Abbé, les barons du Pont ayant soutenu la construction.",
-        "À l'intérieur, le maître-autel en granite repose sur une table monolithe de 5,35 m. Remarque l'Annonciation de la fin du XVe siècle et la statue de saint Maudez : autrefois, les fidèles prenaient un peu de terre au pied de son pilier, réputée guérir les malades. À une centaine de mètres, la fontaine de Tronoën a été restaurée en 2000.",
+        "À l'intérieur, le maître-autel en granite repose sur une table monolithe de 5,35 m. De chaque côté du maître-autel, observe les piscines finement ciselées de style flamboyant. Remarque l'Annonciation de la fin du XVe siècle, sainte Barbe, deux anges adorateurs en bois du XVIIIe siècle, et la statue de saint Maudez : autrefois, les fidèles prenaient un peu de terre au pied de son pilier, réputée guérir les malades. À une centaine de mètres, la fontaine de Tronoën a été restaurée en 2000.",
         "Le pardon de Tronoën a lieu le troisième dimanche de septembre, avec une messe à 10 h 30. La chapelle accueille aussi un pardon des surfeurs, au cours duquel les planches sont bénies.",
+        "Les vitraux sont modernes : créés en 1990 par l'atelier Michel Petit, ils jouent le jaune pour le sable et le bleu pour la mer toute proche. La Pietà adossée à un pilier vient du calvaire de Saint-Évy, dans l'autre partie de la commune ; c'est une reproduction qui la remplace là-bas. Contre la chapelle, la sacristie et son annexe datent du XVIe siècle.",
+        "Au pardon, la procession part près du calvaire et descend jusqu'à la fontaine, bannières de la paroisse en tête, comme le montrent les photos du début du XXe siècle. Au début des années 2000, on y célébrait deux messes le matin, l'une à 8 h 30 dans la chapelle, l'autre à 10 h 30 en plein air face au calvaire, puis les vêpres à 15 h 30 avec la procession vers la fontaine.",
       ],
     },
     {
@@ -89,7 +93,12 @@ export default {
         { title: 'Le soldat qui tire la langue', text: "Dans les scènes de la Passion, un soldat grimaçant tire la langue au Christ. Les sculpteurs du XVe siècle ne manquaient pas d'humour, même au cœur du drame." },
         { title: 'Deux baptêmes pour un', text: "Le Baptême du Christ apparaît deux fois sur le calvaire, une particularité que relèvent tous les spécialistes." },
         { title: 'Un ange coiffeur', text: "Dans l'inventaire des croix du Finistère, Yves-Pascal Castel signale, parmi les scènes, un ange occupé à écarter la chevelure d'un personnage. Cherche-le en faisant le tour." },
-        { title: 'La terre de saint Maudez', text: "Les fidèles prélevaient de la terre au pied du pilier de saint Maudez, réputée salutaire aux malades. La fontaine voisine, elle aussi dédiée à saint Maudez, passait pour soigner les piqûres." },
+        { title: 'La terre de saint Maudez', text: "Les fidèles prélevaient de la terre au pied du pilier de saint Maudez, réputée salutaire aux malades. La fontaine voisine, elle aussi dédiée à saint Maudez, passait pour soigner les piqûres. On raconte que le saint chassait les bêtes venimeuses ; pour un remède vraiment efficace, il fallait mêler l'eau de la fontaine à un peu de terre prise au pied de sa statue." },
+        { title: 'Les « bravigou » de la fontaine', text: "À la fontaine Saint-Maudez, on pratiquait la tradition des bravigou, les « jolies petites choses » : selon ses moyens, on jetait au fond du bassin une pièce ou un morceau de porcelaine en offrande. L'eau alimente aussi un lavoir en pierres de taille et une mare." },
+        { title: 'Des armes brisées pour les dieux', text: "Le site, sur un promontoire qui domine la baie d'Audierne, a servi de place forte et de sanctuaire aux Gaulois dès le premier âge du fer. Les fouilles de Paul du Chatellier, à la fin du XIXe siècle, ont révélé des dizaines d'armes en fer, épées, lances, pièces de bouclier, chaînes de ceinture, volontairement mutilées et déposées en offrande dans les fossés du sanctuaire." },
+        { title: 'Le guetteur et la fin du monde', text: "Le visage sculpté du « guetteur » fait courir plusieurs récits. On raconte qu'il a été placé là pour surveiller la Vierge du calvaire, représentée la poitrine nue, et la protéger des regards indiscrets. D'autres disent que si l'on entend le guetteur siffler pendant une très grosse tempête, c'est l'annonce de la fin du monde." },
+        { title: 'Le calvaire en boîte de conserve', text: "En 1926, une conserverie s'installe à Saint-Jean-Trolimon. Ses petits pois venaient d'abord des cultures de Tronoën, et l'usine vendait jusqu'à Paris et Lyon sous la marque « Le Calvaire de Tronoan »." },
+        { title: 'Le guêpier au bout de son monde', text: "Les dunes de Tronoën abritent le gravelot à collier interrompu, une espèce protégée qui niche en haut de plage, et le guêpier d'Europe, un oiseau multicolore qui atteint ici la limite nord de son aire de reproduction. Le chardon bleu des dunes, le panicaut de mer, y est lui aussi protégé." },
         { title: 'Un décor de cinéma', text: "Le site a servi de décor à plusieurs films, dont Les Naufrageurs (1958), Doucement les basses (1970) et Vos gueules, les mouettes ! (1974)." },
         { title: 'Les peintres à Tronoën', text: "Dès 1846, le calvaire est dessiné par Auguste Mayer et gravé par Victor Petit. En 1912, Germain David-Nillet le peint ; son tableau est aujourd'hui conservé au musée des Beaux-Arts de Nantes." },
         { title: 'Des surfeurs au pardon', text: "Chaque année, à deux pas des vagues de la Torche, un pardon des surfeurs fait bénir les planches devant la chapelle. Un rendez-vous filmé par France 3 Bretagne." },
@@ -103,9 +112,11 @@ export default {
     { year: 'v. 1450-1470', text: 'Sculpture du calvaire (vers 1450-1460 selon René Couffon).' },
     { year: '1846', text: 'Le calvaire dessiné par Auguste Mayer et gravé par Victor Petit.' },
     { year: '1876', text: 'Des fouilles dans les champs de Tronoën révèlent des centaines de figurines de Vénus et plus de cent monnaies romaines.' },
+    { year: '1877', text: 'Fouilles de Paul du Chatellier sur l\'oppidum : armes gauloises mutilées déposées en offrande.' },
     { year: '1894', text: 'Classement du calvaire au titre des monuments historiques, le 13 juin.' },
     { year: '1907', text: 'Classement de la chapelle, le 27 août.' },
     { year: '1958', text: 'Tournage du film Les Naufrageurs.' },
+    { year: '1990', text: 'Pose des vitraux modernes de l\'atelier Michel Petit.' },
     { year: '2000', text: 'Restauration de la fontaine de Tronoën.' },
   ],
   archives: [
@@ -194,9 +205,9 @@ export default {
   practical: [
     { icon: 'car', title: 'Accès', text: 'Depuis Pont-l\'Abbé, prends la direction de Plomeur puis suis les panneaux vers Saint-Jean-Trolimon et Tronoën. Parking près de la chapelle, rue de Tronoën.' },
     { icon: 'hike', title: 'À pied', text: 'La plage de Tronoën est toute proche, et le GR34 longe le cordon dunaire. À marée basse, tu peux rejoindre la pointe de la Torche par la grève.' },
-    { icon: 'clock', title: 'Visite', text: 'Le calvaire se visite librement toute l\'année. La chapelle est surtout ouverte en été : vérifie les horaires auprès de l\'office de tourisme avant de venir.' },
+    { icon: 'clock', title: 'Visite', text: 'Le calvaire se visite librement toute l\'année. La chapelle est surtout ouverte en été, grâce à une permanence assurée par les bénévoles de la paroisse : vérifie les horaires auprès de l\'office de tourisme avant de venir.' },
     { icon: 'users', title: 'Pardon', text: 'Pardon de Tronoën le troisième dimanche de septembre, avec une messe à 10 h 30 (21 septembre en 2025).' },
-    { icon: 'warn', title: 'Respect du lieu', text: 'Ne grimpe pas sur le socle du calvaire : le granite, usé par le sel et le vent, est fragile.' },
+    { icon: 'warn', title: 'Respect du lieu', text: 'Ne grimpe pas sur le socle du calvaire : le granite, usé par le sel et le vent, est fragile. Dans les dunes, reste sur les sentiers balisés et respecte les ganivelles et clôtures qui protègent la flore et les oiseaux nicheurs.' },
   ],
   sources: [
     { label: "R.-F. Le Men : Tronoën et ses antiquités, Bulletin de la Société archéologique du Finistère (1878)", url: 'https://societe-archeologique.du-finistere.org/bulletin_article/saf1878_0131_0165.html' },
@@ -208,6 +219,15 @@ export default {
     { label: 'Conservatoire du littoral : site de la baie d\'Audierne (sanctuaire gaulois et temple gallo-romain)', url: 'https://www.conservatoire-du-littoral.fr/siteLittoral/156/28-baie-d-audierne-29_finistere.htm' },
     { label: 'Tourisme Bretagne : plage de Tronoën', url: 'https://www.tourismebretagne.com/preparer-mon-sejour/bouger-visiter/toutes-les-activites/plage-de-tronoen-saint-jean-trolimon-fr-1981494/' },
     { label: 'Diocèse de Quimper et Léon : calendrier des messes 2025 (pardon de Tronoën)', url: 'https://www.diocese-quimper.fr/wp-content/uploads/2020/07/3-2025-livret-calendrier-des-messes-jas-au-19-06-25.pdf' },
+    { label: 'Patrimoine de Saint-Jean-Trolimon : Tronoën, la chapelle (statuaire, vitraux, pardon)', url: 'https://patrimoinesjt.fr/tronoen-chapelle/' },
+    { label: 'Patrimoine de Saint-Jean-Trolimon : Tronoën, la fontaine Saint-Maudez', url: 'https://patrimoinesjt.fr/tronoen-fontaine/' },
+    { label: 'Patrimoine de Saint-Jean-Trolimon : Tronoën, l\'oppidum (J.-R. Chatillon, 2016)', url: 'https://patrimoinesjt.fr/tronoen-oppidum/' },
+    { label: 'Patrimoine de Saint-Jean-Trolimon : Tronoën, sacristie et bâtiments connexes', url: 'https://patrimoinesjt.fr/tronoen-sacristie-et-batiments-connexes/' },
+    { label: 'Patrimoine de Saint-Jean-Trolimon : Tronoën, le milieu dunaire', url: 'https://patrimoinesjt.fr/tronoen-milieu-dunaire/' },
+    { label: 'Patrimoine de Saint-Jean-Trolimon : le patrimoine de la commune', url: 'https://patrimoinesjt.fr/patrimoine/' },
+    { label: 'Patrimoine de Saint-Jean-Trolimon : Saint-Évy, le calvaire (Pietà d\'origine à Tronoën)', url: 'https://patrimoinesjt.fr/st-evy-calvaire/' },
+    { label: 'Patrimoine de Saint-Jean-Trolimon : « Évolution de la commune », dossier de lycéens (2002)', url: 'https://patrimoinesjt.fr/evolution-de-la-commune/' },
+    { label: 'Patrimoine de Saint-Jean-Trolimon : actualités (permanence d\'été des bénévoles)', url: 'https://patrimoinesjt.fr/actualite/' },
     { label: 'Wikipédia : Calvaire et chapelle de Tronoën', url: 'https://fr.wikipedia.org/wiki/Calvaire_et_chapelle_de_Trono%C3%ABn' },
   ],
   pois: [

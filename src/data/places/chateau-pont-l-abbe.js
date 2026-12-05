@@ -3,6 +3,8 @@
 // révolte du papier timbré), Tourisme Bretagne, Destination Pays Bigouden (château, coiffe), Ouest-France et
 // Tout commence en Finistère (travaux du Musée bigouden), France 3 Bretagne (Fête des brodeuses), Ina,
 // et Wikipédia (Pont-l'Abbé, Coiffe bigoudène, Révolte du papier timbré) comme base de départ.
+// Enrichie le 5 décembre 2026 : Ville de Pont-l'Abbé (histoire par A. et L. Paubert, château, circuit d'interprétation,
+// monument aux Bigoudens), site du Musée bigouden (présentation, blog), notices Dastum (titres).
 import { C } from './media.js';
 
 export default {
@@ -40,7 +42,7 @@ export default {
       paragraphs: [
         "Pont-l'Abbé, Pont-n-Abad en breton, est née là où un pont franchissait la rivière, au fond de son estuaire. Le nom apparaît dès 1289 sous la forme Pons Abbatis. Capitale du pays bigouden, la ville a été le siège d'une des plus puissantes seigneuries de Cornouaille, celle des barons du Pont.",
         "Leur château, bâti au XIVe siècle au bord de l'étang, garde un grand corps de logis encadré par une grosse tour. Il a été pillé et incendié en 1675 par les paysans révoltés, puis restauré au XVIIIe siècle. Racheté par la ville en 1836, il abrite aujourd'hui la mairie. Il est inscrit monument historique depuis 1926.",
-        "Dans le donjon, le Musée bigouden, ouvert au milieu des années 1950, présente les costumes, les broderies et les coiffes du pays. Il est fermé pour d'importants travaux de restauration ; sa réouverture est annoncée pour 2027.",
+        "Dans le donjon, le Musée bigouden, créé en 1955, présente les costumes, les broderies et les coiffes du pays. Il est fermé pour d'importants travaux de restauration ; sa réouverture est annoncée pour 2027.",
       ],
     },
     {
@@ -51,6 +53,8 @@ export default {
         "Au XIIIe siècle, les seigneurs du Pont ont une motte féodale au bord de l'eau. Au XIVe siècle, Hervé, baron du Pont, fait construire un château de pierre : un grand logis rectangulaire avec une grosse tour à chaque extrémité. L'une a gardé sa tourelle d'escalier, l'autre a été rasée. Les barons tiennent la ville, le port et ses pêcheries ; ils perçoivent des droits sur les bateaux qui pêchent et sèchent le poisson jusqu'à l'île Chevalier.",
         "Pendant les guerres de la Ligue, à la fin du XVIe siècle, le château est assiégé et pillé à plusieurs reprises. Puis, en juin 1675, les paysans révoltés le mettent à sac et y mettent le feu : un procès-verbal du 24 juin 1675 décrit les archives dispersées et brûlées. Les lucarnes que tu vois aujourd'hui ont été refaites à la fin du XVIIe siècle, après cet incendie ; le château est ensuite restauré au début du XVIIIe siècle.",
         "À la Révolution, le château sert de prison, puis il est vendu comme bien national et en grande partie démoli vers 1820. La ville le rachète en 1836 pour y loger la gendarmerie et la mairie. Il est inscrit monument historique par arrêté du 2 décembre 1926.",
+        "Que reste-t-il de la forteresse ? Selon la Ville, la tour Est, élevée au XVe siècle, et un corps de logis reconstruit au XVIIIe siècle sur les sous-sols médiévaux, toujours en place. Les dépendances, les communs, la chapelle, les deux murailles et le pont-levis ont disparu, surtout au XIXe siècle, et bien des pierres du château ont servi à bâtir les quais. Quand la ville rachète les restes en 1836, elle récupère le logis, le donjon privé de ses mâchicoulis et une tour tronquée. Elle y loge la mairie, mais aussi la justice de paix, l'école des garçons, une prison municipale et des logements de fonction.",
+        "Le château a pourtant failli disparaître. En 1916, l'architecte des monuments historiques donne un avis défavorable à son classement ; c'est l'État qui l'inscrit d'office en 1926. En 1944, la commune demande même l'autorisation de détruire la tour médiévale. Le préfet du Finistère s'y oppose et note que « le toit est démuni d'ardoises sur le tiers de sa surface et il est à craindre qu'il ne tombe en bloc sur la tête des passants ». L'idée d'y créer un musée finit par l'emporter, une dizaine d'années plus tard.",
       ],
     },
     {
@@ -61,6 +65,7 @@ export default {
         "En 1675, Louis XIV a besoin d'argent pour sa guerre contre la Hollande. De nouvelles taxes, sur le papier timbré, le tabac et la vaisselle d'étain, font éclater la colère en Bretagne. En Basse-Bretagne, les paysans coiffés de bonnets rouges se soulèvent contre les seigneurs. Le 23 juin 1675, l'insurrection éclate à Combrit, de l'autre côté de la rivière, et le manoir du Cosquer est pillé ; dans la foulée, le château du Pont est mis à sac et incendié.",
         "En juillet 1675, à la chapelle de Tréminou, près de Pont-l'Abbé, les délégués de quatorze paroisses rédigent un « Code paysan » qui réclame la fin de nombreuses corvées et redevances seigneuriales. La répression, menée par le duc de Chaulnes, gouverneur de Bretagne, est terrible : des paysans sont pendus, et plusieurs églises voient leur clocher abattu, pour punir les paroisses révoltées.",
         "À Lambour, sur l'autre rive de la rivière, le clocher de l'église Saint-Jacques est abattu et ne sera jamais reconstruit. Ses ruines restent le témoin le plus visible de la révolte à Pont-l'Abbé.",
+        "Le récit de la Ville précise la journée du 24 juin 1675 : une foule de paysans de Combrit, grossie par le petit peuple de Lambour, envahit Pont-l'Abbé. Les agents du baron sont molestés, le feu est mis au château, et au couvent des Carmes les religieux doivent renoncer à de nombreux droits féodaux. Onze paroisses du Cap Caval se soulèvent. Dès août, les chefs des insurgés sont exécutés place du Marc'hallac'h, l'actuelle place Gambetta, et les clochers de sept paroisses révoltées sont abattus. Dix ans plus tard, en 1685, le marquis de Richelieu vend la baronnie et le château incendié à François Joseph d'Ernothon, conseiller au Parlement de Paris, qui relève le logis.",
       ],
     },
     {
@@ -71,6 +76,19 @@ export default {
       paragraphs: [
         "La coiffe bigoudène haute, celle de toutes les cartes postales, est une coiffe de cérémonie, et elle est récente. Vers 1880, la coiffe de cérémonie du pays ne mesure que quelques centimètres ; elle atteint une dizaine de centimètres dans les années 1910, une vingtaine dans les années 1920, puis 33 à 35 centimètres dans les années 1940. Pendant l'entre-deux-guerres, elle gagne près d'un centimètre par an.",
         "Pour tous les jours, les Bigoudènes portaient une coiffe bien plus simple, le vouloutenn, un ruban de velours noir autour du peigne qui cachait le chignon. La haute coiffe de dentelle était réservée aux dimanches, aux pardons et aux noces. Le Musée bigouden en conserve toute la série, de la plus ancienne coiffe bigoudène connue, d'avant 1830, aux grandes coiffes des années 1960.",
+        "Selon le musée, la première source connue qui distingue la coiffe de Pont-l'Abbé de ses voisines date de 1747. La broderie, d'abord limitée à un petit rectangle, gagne peu à peu toute la coiffe, jusqu'aux lacets brodés à la main vers 1900. Dans les années 1930, la Bigoudène devient la vedette des affiches, des livres d'école et des cartes postales, et détrône la coiffe de l'Aven, qui passait jusque-là pour le « costume national breton ».",
+        "En 1977, 3 567 Bigoudènes portent encore la coiffe tous les jours, soit environ 31 % des femmes de plus de 47 ans. En 1993, elles sont encore plus de 400 à porter la coiffe et le vêtement bigouden au quotidien. Mais après la guerre, hormis pour les communions, plus aucune mère ne pose la coiffe sur la tête de sa fille.",
+      ],
+    },
+    {
+      id: 'musee',
+      nav: 'Le musée',
+      fold: true,
+      title: "Le Musée bigouden, un « enfant de l'amour »",
+      paragraphs: [
+        "Le Musée bigouden naît en 1955, en moins d'une année, grâce à quatre personnalités : le maire Jean Lautrédou, Bernard de Parades, Jean Coroller et Auguste Le Berre, gérant de la maison de broderie Pichavant. Créé hors de tout cadre officiel, il est salué par Georges-Henri Rivière, le grand nom des musées d'arts et traditions populaires, qui l'appelle un « enfant de l'amour ». Il devient musée « contrôlé » en 1958, puis « Musée de France » en 2002.",
+        "Pour le musée, le château lui-même est « le premier objet de la collection ». Ses collections viennent toutes du pays bigouden, une vingtaine de communes : mobilier, outils, objets de la mer et surtout costumes et coiffes. Les gilets brodés y racontent la richesse des familles ; un détail les distingue : les gilets féminins ont des manches, les masculins n'en ont pas, car ils se portaient sous une veste.",
+        "Pendant les travaux, le musée vit hors les murs, au centre culturel Le Triskell. Aux Journées du patrimoine de septembre 2026, la Ville a ouvert pour la première fois une partie du chantier : les salles basses mises à nu, un nouvel escalier en chêne dans la tour arasée, une terrasse aménagée au sommet de cette tour et la salle du Conseil réhabilitée. Les deuxième et troisième étages du futur parcours seront consacrés au patrimoine du pays bigouden.",
       ],
     },
     {
@@ -78,15 +96,21 @@ export default {
       nav: 'Insolite',
       title: 'Anecdotes insolites',
       anecdotes: [
-        { title: 'Une légende qui ne tient pas', text: "On raconte souvent que les Bigoudènes ont élevé leur coiffe pour défier le roi qui avait fait abattre leurs clochers en 1675. C'est faux : la coiffe n'est devenue haute qu'au XXe siècle, plus de deux siècles après la révolte." },
-        { title: "L'horloge entendue de Concarneau", text: "En 1590, pendant la Ligue, l'horloge du château est emportée comme butin jusqu'à Concarneau. Un chroniqueur note avec ironie que l'« on ouït à Concarneau sonner l'horloge du Pont, encore qu'elle soit petite »." },
+        { title: 'Une légende qui ne tient pas', text: "On raconte souvent que les Bigoudènes ont élevé leur coiffe pour défier le roi qui avait fait abattre leurs clochers en 1675. C'est faux : la coiffe n'est devenue haute qu'au XXe siècle, plus de deux siècles après la révolte. La légende fait dire aux femmes de Combrit et de Lambour : « Le duc de Chaulnes a rasé nos clochers ? Désormais nous les porterons sur la tête ! »" },
+        { title: "L'horloge entendue de Concarneau", text: "En 1590, pendant la Ligue, l'horloge du château est emportée comme butin jusqu'à Concarneau. Un chroniqueur note avec ironie que l'« on ouït à Concarneau sonner l'horloge du Pont, encore qu'elle soit petite ». Selon la Ville, c'était « la meilleure de Bretagne », et elle orna la porte de la ville close de Concarneau." },
         { title: 'Une tête au sommet de la tour', text: "En 1595, toujours pendant les guerres de la Ligue, une tête fichée sur une pique fut exposée au sommet de la grosse tour du château, pour l'exemple." },
         { title: 'Le premier quai', text: "C'est un baron du Pont, Hervé IV, qui fit construire le premier quai de Pont-l'Abbé. Les barons tiraient une bonne part de leurs revenus des bateaux et des marchandises qui abordaient au port." },
         { title: 'La Fête des brodeuses', text: "Créée en 1954, la Fête des brodeuses se tient chaque année en juillet depuis 1955. On y élit chaque année une « reine des brodeuses », et cercles celtiques et musiciens en costume animent la ville. La 72e édition a eu lieu du 9 au 12 juillet 2026." },
         { title: "La plus bretonne des villes", text: "En 1879, Guy de Maupassant écrit que Pont-l'Abbé est « la ville la plus bretonne de toute cette Bretagne bretonnante qui va de la pointe du Raz au Morbihan »." },
         { title: 'Le berceau du kabig', text: "Sur le pont habité, la maison Le Minor, célèbre pour ses broderies, se présente comme la créatrice du kabig, la veste à capuche des marins et des paysans bretons. En 2026, elle a fêté ses 90 ans avec une exposition hors les murs du Musée bigouden." },
         { title: 'Un musée restauré pour la première fois', text: "Les travaux du Musée bigouden sont les premiers d'une telle ampleur depuis son ouverture, il y a 70 ans : joints à la chaux, traitement de l'humidité, et l'état du donjon impose même de déposer toute la charpente. Plus de 160 donateurs ont participé à la souscription lancée pour le restaurer." },
-        { title: 'Les Bigoudènes de granit', text: "En ville, le monument aux Bigoudens, sculpté dans le granit par François Bazin, montre quatre femmes et un enfant en costume, tournés vers la mer où luttent leurs hommes." },
+        { title: 'Les Bigoudènes de granit', text: "En ville, le monument aux Bigoudens, sculpté dans le granit par François Bazin, montre quatre femmes et un enfant en costume, tournés vers la mer où luttent leurs hommes. L'œuvre a obtenu le Prix national en 1929 et a été inaugurée en 1931 ; ses femmes portent l'habit bigouden des années 1910." },
+        { title: 'Une devise sans détour', text: "Les sires du Pont avaient une devise orgueilleuse en breton, « Heb Ken » ou « Heb Chench », que l'on traduit tant bien que mal par « ni plus ni moins », « nous-mêmes » ou « sans varier »." },
+        { title: 'La paroisse protestante du bout du royaume', text: "Au XVIe siècle, le baron Charles du Quélennec, influencé par sa mère, une Rohan, se convertit au protestantisme. Il chasse ses chapelains et installe un pasteur : Pont-l'Abbé devient la paroisse réformée la plus occidentale du royaume. En 1572, son fils, dit Soubise, est le seul seigneur breton tué lors de la Saint-Barthélemy." },
+        { title: 'Une noce dans la chapelle du château', text: "En 1766, dans la chapelle du château, Élie Fréron, fondateur de « L'Année littéraire » et ennemi juré de Voltaire, épouse sa cousine Annetic Royou. Voltaire avait écrit contre lui une épigramme restée célèbre : « Un serpent mordit Jean Fréron. Que croyez-vous qu'il se passât ? Ce fut le serpent qui crevât »." },
+        { title: 'Pont-Libre', text: "En 1793, la ville est rebaptisée « Pont-Libre » et l'église des Carmes devient « temple de la Raison ». Pendant la Terreur, le château sert de prison : Madame de Pompery, surnommée la « Sévigné bretonne », y est internée." },
+        { title: 'Flaubert pas convaincu', text: "Si Maupassant s'enthousiasme, Flaubert ne voit à Pont-l'Abbé qu'une « petite ville fort paisible », au bord d'un étang triste où se reflètent « les restes insignifiants du château ». Une photographie ancienne conservée par Dastum porte d'ailleurs ce titre : « Pont-l'Abbé (Finistère) : restes de l'ancien château »." },
+        { title: 'La maison Pichavant', text: "Lancé en 1868, l'atelier de broderie Pichavant a fonctionné jusqu'aux années 1950 ; il a fait de Pont-l'Abbé un centre du commerce de la dentelle quand la crise de la sardine, en 1902, plongeait le pays dans la misère. Son gérant, Auguste Le Berre, fut l'un des quatre fondateurs du musée. L'association Dastum conserve une photographie ancienne de l'« atelier de brodeurs » de la maison Pichavant." },
       ],
     },
   ],
@@ -94,12 +118,15 @@ export default {
     { year: '1289', text: 'Première mention du nom latin Pons Abbatis.' },
     { year: 'XIVe s.', text: 'Hervé, baron du Pont, fait construire le château.' },
     { year: '1383', text: 'Fondation du couvent des Carmes, le 4 mai.' },
+    { year: '1493', text: 'Charles VIII fait de Jean II du Pont un baron.' },
     { year: '1590', text: 'Pendant la Ligue, le château est pillé ; son horloge part à Concarneau.' },
     { year: '1675', text: 'Révolte des Bonnets rouges : le château est pillé et incendié en juin.' },
+    { year: '1685', text: 'Le château incendié est vendu à François Joseph d\'Ernothon, qui le relève.' },
     { year: 'v. 1820', text: 'Le château, vendu comme bien national, est en grande partie démoli.' },
     { year: '1836', text: 'La ville rachète le château pour y installer la mairie.' },
     { year: '1926', text: 'Inscription du château aux monuments historiques.' },
     { year: '1954', text: 'Première Fête des brodeuses ; le Musée bigouden s\'installe dans le donjon au milieu des années 1950.' },
+    { year: '1955', text: 'Création du Musée bigouden par quatre passionnés, dont le maire Jean Lautrédou.' },
     { year: '2027', text: 'Réouverture annoncée du Musée bigouden, après travaux.' },
   ],
   archives: [
@@ -199,9 +226,9 @@ export default {
     },
   ],
   practical: [
-    { icon: 'clock', title: 'Musée bigouden', text: "Fermé pour travaux de restauration ; réouverture annoncée pour 2027, sans date précise à ce jour. Vérifie avant de venir (02 98 66 00 40). Le château, qui abrite la mairie, se voit de l'extérieur toute l'année." },
+    { icon: 'clock', title: 'Musée bigouden', text: "Fermé pour travaux de restauration ; réouverture annoncée pour 2027, sans date précise à ce jour. Vérifie avant de venir (02 98 66 00 40). Le château, qui abrite la mairie, se voit de l'extérieur toute l'année. Pendant les travaux, le musée propose des expositions hors les murs au centre culturel Le Triskell." },
     { icon: 'car', title: 'Accès', text: "Pont-l'Abbé est à une vingtaine de kilomètres au sud-ouest de Quimper. Le château est en centre-ville, au bord de l'étang, à deux pas du pont habité." },
-    { icon: 'hike', title: 'Balade', text: "Suis le chemin de halage le long de la rivière de Pont-l'Abbé, puis le GR34 vers Loctudy. Sur l'autre rive, les ruines de Lambour sont en accès libre." },
+    { icon: 'hike', title: 'Balade', text: "Suis le chemin de halage le long de la rivière de Pont-l'Abbé, puis le GR34 vers Loctudy. Sur l'autre rive, les ruines de Lambour sont en accès libre. Au pied du château, le jardin des douves invite à une pause pique-nique." },
     { icon: 'users', title: 'Marché et fêtes', text: "Le jeudi, grand marché en centre-ville. En juillet, la Fête des brodeuses remplit la ville de costumes et de musique." },
   ],
   // Légendes & contes : récits transmis, à part des faits historiques (sources anciennes citées)
@@ -236,6 +263,19 @@ export default {
     { label: 'Ouest-France : le Musée bigouden change de visage avant sa réouverture', url: 'https://www.ouest-france.fr/bretagne/pont-labbe-29120/pas-question-de-se-louper-a-pont-labbe-le-musee-bigouden-change-de-visage-avant-sa-reouverture-f483740e-f9c9-11ef-8548-c974a9e992f2' },
     { label: "France 3 Bretagne : à Pont-l'Abbé, costumes et coiffes bretonnes sont à la fête", url: 'https://france3-regions.francetvinfo.fr/bretagne/pont-abbe-costumes-coiffes-bretonnes-sont-fete-1298323.html' },
     { label: "Ville de Pont-l'Abbé : plaquette du circuit du patrimoine", url: 'https://ville-pontlabbe.bzh/wp-content/uploads/2017/05/plaquette-du-circuit.pdf' },
+    { label: "Ville de Pont-l'Abbé : Pont-l'Abbé au fil de l'Histoire (André et Laurent Paubert)", url: 'https://ville-pontlabbe.bzh/lhistoire-de-pont-labbe/' },
+    { label: "Ville de Pont-l'Abbé : le château des Barons du Pont", url: 'https://ville-pontlabbe.bzh/le-chateau/' },
+    { label: "Ville de Pont-l'Abbé : le circuit d'interprétation", url: 'https://ville-pontlabbe.bzh/le-circuit-dinterpretation/' },
+    { label: "Ville de Pont-l'Abbé : le monument aux Bigoudens", url: 'https://ville-pontlabbe.bzh/le-monument-aux-bigoudens/' },
+    { label: 'Musée bigouden : présentation du musée', url: 'https://musee.ville-pontlabbe.bzh/le-musee/' },
+    { label: 'Musée bigouden : brève sur l\'histoire récente du château des Barons du Pont', url: 'https://musee.ville-pontlabbe.bzh/breve-sur-lhistoire-recente-du-chateau-des-barons-du-pont/' },
+    { label: 'Musée bigouden : l\'histoire de la plus célèbre coiffe bretonne', url: 'https://musee.ville-pontlabbe.bzh/lhistoire-de-la-plus-celebre-coiffe-bretonne/' },
+    { label: 'Musée bigouden : les grands gilets brodés bigoudens', url: 'https://musee.ville-pontlabbe.bzh/les-grands-gilets-brodes-bigoudens/' },
+    { label: 'Musée bigouden : des recherches sur la maison de broderie Pichavant', url: 'https://musee.ville-pontlabbe.bzh/des-recherches-sur-la-maison-de-broderie-pichavant/' },
+    { label: 'Musée bigouden : Journées européennes du patrimoine 2026', url: 'https://musee.ville-pontlabbe.bzh/les-journees-europeennes-du-patrimoine-2026/' },
+    { label: 'Musée bigouden : appel aux dons avant la réouverture', url: 'https://musee.ville-pontlabbe.bzh/appel-aux-dons-vos-greniers-recelent-peut-etre-des-tresors/' },
+    { label: 'Dastum : Pont-l\'Abbé (Finistère), restes de l\'ancien château, photographie', url: 'https://www.dastum.bzh/notice/pont-labbe-finistere-restes-de-lancien-chateau/' },
+    { label: 'Dastum : Atelier de brodeurs, Pont-l\'Abbé (maison Pichavant), photographie', url: 'https://www.dastum.bzh/notice/atelier-de-brodeurs-pont-labbe-maison-pichavant/' },
     { label: "Wikipédia : Pont-l'Abbé", url: 'https://fr.wikipedia.org/wiki/Pont-l%27Abb%C3%A9' },
     { label: 'Wikipédia : Coiffe bigoudène', url: 'https://fr.wikipedia.org/wiki/Coiffe_bigoud%C3%A8ne' },
     { label: 'Wikipédia : Révolte du papier timbré', url: 'https://fr.wikipedia.org/wiki/R%C3%A9volte_du_papier_timbr%C3%A9' },
