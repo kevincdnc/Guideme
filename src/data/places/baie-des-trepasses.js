@@ -99,6 +99,7 @@ export default {
         { title: "Le pays des moulins", text: "La baie se trouve sur la commune de Cléden-Cap-Sizun, qui comptait six moulins à vent en 1786 et dix-huit en 1950. Les plus anciens encore debout, Kertanguy et Kersaudy, figurent déjà sur la carte de Cassini ; Kersaudy porte les dates 1651, 1836 et 1839." },
         { title: "La pêche des Trépassés", text: "Le jour des Morts, après l'office, si le temps le permettait, les barques du Cap sortaient une dernière fois. Ce jour-là, les femmes des pêcheurs montaient à bord et c'étaient elles qui dirigeaient les bateaux et présidaient à la pêche. On appelait cela « Ober poulladic an Anaon », « faire la pêche des Trépassés ». La tradition la tenait pour l'une des plus fructueuses de l'année." },
         { title: "Accueillis à coups de fourche", text: "Le 5 juillet 1793, le Richemont, de Paimpol, chargé de vins pour Brest, perd son convoi et vient se réfugier dans la baie. Armés de fusils, de haches et de fourches, les patriotes de Cléden accourent sur la grève et empêchent l'équipage de débarquer jusqu'à ce que la garde nationale d'Audierne et les gendarmes de Pont-Croix aient vérifié d'où venait le navire." },
+        { title: "100 000 personnes contre la centrale", text: "Les 24 et 25 mai 1980, au plus fort de la lutte contre le projet de centrale nucléaire de Plogoff, environ 100 000 personnes se retrouvent pour une gigantesque fête à la baie des Trépassés : c'est la « Pentecôte antinucléaire », le sommet de la mobilisation. Un an plus tard, après l'élection de François Mitterrand, le projet est abandonné." },
       ],
     },
   ],
@@ -108,6 +109,7 @@ export default {
     { year: '1794', text: 'Jacques Cambry décrit la « baye des Trépassés » dans son Voyage dans le Finistère.' },
     { year: '1896', text: 'Anatole Le Braz évoque l\'« infinie solitude » de la baie des Âmes.' },
     { year: '1968', text: 'Catherine Arley publie son roman La Baie des Trépassés.' },
+    { year: '1980', text: '24 et 25 mai : la « Pentecôte antinucléaire » réunit environ 100 000 personnes dans la baie.' },
     { year: '1989', text: 'La baie entre dans l\'Opération Grand Site, avec les pointes du Raz et du Van.' },
   ],
   archives: [
@@ -208,6 +210,7 @@ export default {
     },
   ],
   sources: [
+    { label: "Bécédia (Gilles Simon, 2016) : La mobilisation de Plogoff", url: 'https://bcd.bzh/becedia/fr/la-mobilisation-de-plogoff' },
     { label: "H. Le Carguet : La morue du raz de Fontenay, Bulletin de la Société archéologique du Finistère (1910)", url: 'https://documents.cap-sizun.com/153-le-cap-sizun-suite-la-morue-du-raz-de-fontenay.html' },
     { label: "J.-M. Pilven : Le port d'Audierne, la défense des côtes, la pêche à la sardine, Bulletin de la Société archéologique du Finistère (1907)", url: 'https://documents.cap-sizun.com/145-le-port-d-audierne-la-defense-des-cotes-la-peche-a-la-sardine.html' },
     { label: "Audierne Info, Paul Cornec : Les pilleurs d'épave du Cap-Sizun, mythe ou réalité ?", url: "https://audierne.info/les-pilleurs-depave-du-cap-sizun-mythe-ou-realite/" },

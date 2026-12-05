@@ -90,7 +90,11 @@ export default {
         },
         {
           title: 'La centrale qui n\'a jamais vu le jour',
-          text: "Dans une crique de la face sud, à un kilomètre de la pointe, une source, Feunteun aod, « la fontaine de la côte », servait autrefois à ravitailler en eau les navires, car la mer y est très profonde près du rivage. C'est justement cette profondeur qui fit choisir Plogoff par EDF pour une centrale nucléaire : un petit port devait y accueillir l'énorme chaudière. De 1978 à 1981, la mobilisation des habitants est massive, et le projet est finalement abandonné.",
+          text: "Dans une crique de la face sud, à un kilomètre de la pointe, une source, Feunteun aod, « la fontaine de la côte », servait autrefois à ravitailler en eau les navires, car la mer y est très profonde près du rivage. C'est justement cette profondeur qui fit choisir Plogoff par EDF pour une centrale nucléaire : un petit port devait y accueillir l'énorme chaudière. De 1976 à 1981, la mobilisation des habitants est massive : les 9, 10 et 11 juin 1976, ils dressent jour et nuit des barrages pour empêcher les sondages géologiques d'EDF à Feunteun-Aod. Pendant l'enquête d'utilité publique, du 31 janvier au 14 mars 1980, on bâtit des barricades et l'on se retrouve chaque jour à la « messe de 17 h » ; le 16 mars, 50 000 personnes convergent à la pointe du Raz pour « fêter » la fin de l'enquête. Après l'élection de François Mitterrand, Louis Le Pensec, nouveau ministre de la Mer, annonce l'abandon du projet le 27 mai 1981.",
+        },
+        {
+          title: 'Un nom venu des Vikings',
+          text: "En breton, la pointe s'appelle Beg ar Raz : beg, « la pointe », et raz, « le courant rapide ». Mais le mot raz est lui-même un emprunt au français, issu du vieux norrois rás par le vieux normand : il est de la même famille que l'anglais race, « course ».",
         },
         {
           title: 'De la pointe du Raz à Venise',
@@ -118,7 +122,9 @@ export default {
     { year: '1887', text: 'Les feux de la pointe s\'éteignent à l\'allumage du phare de la Vieille.' },
     { year: '1987', text: 'Décret du 21 décembre : la pointe est classée parmi les sites du Finistère (369 hectares).' },
     { year: '1962', text: 'Construction de la cité commerciale contre le sémaphore.' },
-    { year: '1978', text: 'Début de la mobilisation contre le projet de centrale nucléaire de Plogoff.' },
+    { year: '1976', text: 'Les 9, 10 et 11 juin, les habitants bloquent les sondages d\'EDF : début de la mobilisation contre le projet de centrale nucléaire de Plogoff.' },
+    { year: '1980', text: '16 mars : 50 000 personnes à la pointe pour la fin de l\'enquête publique sur la centrale.' },
+    { year: '1981', text: '27 mai : le gouvernement annonce l\'abandon de la centrale de Plogoff.' },
     { year: '1989', text: 'Lancement de l\'Opération Grand Site, le 22 novembre.' },
     { year: '1997', text: 'Fin des démolitions : la lande reprend ses droits.' },
     { year: '2004', text: 'Label Grand Site de France, le 17 juin.' },
@@ -279,7 +285,7 @@ export default {
       "paragraphs": [
         "Autrefois, la pointe du Raz était couverte de milliers de moutons nains à la toison fauve, gardés par les jeunes filles de Lescoff. Quand un navire passait au ras des falaises, les bergères agitaient leur quenouille et lui chantaient en riant : « Petit navire, petit navire ! J'irai matelot à ton bord… Matelot ne serai pas, mais capitaine, je le veux bien ! »",
         "Un jour, l'appel fut entendu. Jeannette Le Nortman, « la plus belle fille de Plogoff », gardait les moutons sur l'Étrave du Raz avec sa compagne Marie Bourdon quand des hommes vêtus de rouge et de noir, l'épée au côté, débarquèrent à Bestrée. Jeannette s'enfuit par le Vieux Carn et la crête des Fossés, mais la courroie de sa galoche cassa. « Si j'avais pu atteindre la Mare aux blaireaux, jamais païen ne m'eût prise. »",
-        "En pleine mer, le capitaine lui offrit une bague d'argent et promit de l'épouser en Hollande. Elle répondit : « Mieux vaudrait, pour moi, aller à la mort, qu'avec toi, païen, dans ton pays. » La chanson la montre pourtant, plus tard, dansant sur le pavé de la Hollande, couverte d'or. Revenue un jour à Lescoff avec son mari, elle supplia sa mère de la suivre. Celle-ci refusa : « Je veux ma tombe au cimetière de Plogoff. »",
+        "En pleine mer, le capitaine lui offrit une bague d'argent et promit de l'épouser en Hollande. Elle répondit : « Mieux vaudrait, pour moi, aller à la mort, qu'avec toi, païen, dans ton pays. » En breton, dans la chanson recueillie par Le Carguet : « Gueloc'h-ve, ganin, mont d'ar maro, / Evit ganid-le, paian, d'az bro » (traduit du breton par Le Carguet). La chanson la montre pourtant, plus tard, dansant sur le pavé de la Hollande, couverte d'or. Revenue un jour à Lescoff avec son mari, elle supplia sa mère de la suivre. Celle-ci refusa : « Je veux ma tombe au cimetière de Plogoff. »",
         "Aux veillées, on ajoutait ce que la chanson ne dit pas : Marie Bourdon n'échappa aux ravisseurs que parce qu'elle était tombée en courant, son aiguille à tricoter plantée dans la joue. La vue du sang la fit s'évanouir, et on l'abandonna."
       ],
       "quote": {
@@ -347,6 +353,8 @@ export default {
     { label: "H. Le Carguet : La morue du raz de Fontenay, Bulletin de la Société archéologique du Finistère (1910)", url: 'https://documents.cap-sizun.com/153-le-cap-sizun-suite-la-morue-du-raz-de-fontenay.html' },
     { label: "Département du Finistère : Balades adaptées en Finistère, le sentier de la Pointe du Raz (2026)", url: "https://www.toutcommenceenfinistere.com/wp-content/uploads/2026/02/20260120-TCF-BaladeAdaptee_PointeDuRaz.pdf" },
     { label: 'Wikipédia : Pointe du Raz', url: 'https://fr.wikipedia.org/wiki/Pointe_du_Raz' },
+    { label: "Bécédia (Gilles Simon, 2016) : La mobilisation de Plogoff", url: 'https://bcd.bzh/becedia/fr/la-mobilisation-de-plogoff' },
+    { label: "Office public de la langue bretonne : les noms de lieux d'Audierne, Gwaien (2009), sens de « beg »", url: 'https://www.brezhoneg.bzh/include/viewFile.php?idtf=4089&path=c1%2F4089_936_Gwaien-2009.pdf' },
     { label: 'Wikipédia : Raz de Sein', url: 'https://fr.wikipedia.org/wiki/Raz_de_Sein' },
     { label: 'Wikipédia : Baie des Trépassés', url: 'https://fr.wikipedia.org/wiki/Baie_des_Tr%C3%A9pass%C3%A9s' },
     { label: 'Wikipédia : Projet de centrale nucléaire de Plogoff', url: 'https://fr.wikipedia.org/wiki/Projet_de_centrale_nucl%C3%A9aire_de_Plogoff' },

@@ -88,6 +88,7 @@ export default {
         { title: 'De 350 à 42 000 visiteurs', text: "350 visiteurs en 1959, 11 000 en 1966, 28 000 en 1969, puis 42 000 par an dans les années 1980. Depuis, la fréquentation a baissé, à 11 300 visiteurs en 2008, à mesure que les pingouins, vedettes du site, se raréfiaient." },
         { title: '90 % de mer', text: "Avec sa partie marine, qui s'avance jusqu'à un mille nautique au large, la réserve couvre plus de 560 hectares, dont 90 % en mer. La partie terrestre, elle, compte une cinquantaine d'hectares." },
         { title: '40 ans de moutons', text: "En juin 2026, la réserve a fêté les 40 ans du pâturage par les moutons avec une grande « Fête de la lande et du mouton »." },
+        { title: 'Pourquoi « Cap Sizun » ?', text: "En breton, le Cap se dit Ar C'hab, du latin caput, « tête » : la mention figure déjà dans le nom de Cléden en 1314. Sizun, lui, viendrait de l'île de Sein, Enez-Sun en breton, dont il serait la forme pleine, même si son origine reste incertaine. Les gens du Cap sont les Kapiz, les « Capistes » : ur C'haper pour un homme, ur Gapenn pour une femme." },
       ],
     },
   ],
@@ -140,6 +141,7 @@ export default {
     { icon: 'warn', title: 'Bon à savoir', text: 'Les oiseaux de mer nichent au printemps : c\'est la meilleure saison. Restez sur le sentier, les falaises sont hautes.' },
   ],
   sources: [
+    { label: "Office public de la langue bretonne : les noms de lieux de Cléden-Cap-Sizun, Kledenn-ar-C'hab (2009)", url: 'https://www.brezhoneg.bzh/include/viewFile.php?idtf=3422&path=d9%2F3422_955_Anviou-lec-h-Kledenn-ar-C-hab.pdf' },
     { label: 'Wikipédia : Réserve du cap Sizun', url: 'https://fr.wikipedia.org/wiki/R%C3%A9serve_du_cap_Sizun' },
     { label: 'Réserve du Cap Sizun (Bretagne Vivante) : présentation', url: 'https://www.reserve-cap-sizun.org/' },
     { label: 'Réserve du Cap Sizun : les grandes étapes', url: 'https://www.reserve-cap-sizun.org/les-grandes-etapes.php' },

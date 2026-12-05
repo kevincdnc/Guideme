@@ -102,6 +102,9 @@ export default {
         { title: "Voter jusqu’à onze heures du soir", text: "En février 1790, les citoyens de Pont-Croix élisent leur première municipalité. À onze heures du soir, un seul candidat a obtenu la majorité : comme la plupart des électeurs sont des ouvriers et des journaliers qui doivent travailler le lendemain, le second tour est renvoyé à plus tard." },
         { title: "L’école en chaussettes", text: "En 1790, l'école partage le bâtiment de l'hôpital. Pour ne pas déranger les malades, les enfants portent leurs sabots à la main en entrant, en sortant, et même en classe quand ils doivent quitter leur place." },
         { title: "Des cochons muselés", text: "Parmi les premiers arrêtés de la municipalité révolutionnaire : défense de laisser errer les bêtes, obligation de balayer devant sa porte, et ordre de museler les cochons et de leur mettre au cou un bâton d'un pied de chaque côté." },
+        { title: "Porzh al Listri, le port des navires", text: "Le premier débarcadère du port de Pont-Croix était l'anse de Porzh al Listri, entre le pont de Keridreuff et les quais de Pennanguer. En breton, porzh veut dire « port » ou « anse », et al listri « les navires, les vaisseaux » : le nom est attesté dès le XVe siècle, sous la forme Porz an listri. Les navires marchands, qui commerçaient par exemple avec l'Espagne, y remontaient l'estuaire et y déchargeaient à marée basse, car c'était un port d'échouage. Le long de la rive droite, d'anciens « magasins », greniers, celliers et entrepôts, en gardent la trace." },
+        { title: "Ar Pont, tout simplement", text: "En breton, la ville s'appelle Pontekroaz, mais les bretonnants disent aussi simplement Ar Pont, « le pont ». Les formes anciennes, Pontecrois en 1306 ou Pontem Crucis, « le pont de la Croix », en 1309, gardent le souvenir de la Sainte Croix : selon l'Office public de la langue bretonne, le site aurait été placé sous sa protection par les Templiers, qui avaient une aumônerie à Lochrist." },
+        { title: "Une modiste en deuil sur le monument aux morts", text: "Le monument aux morts de Pont-Croix, sculpté par René Quillivic, porte les noms de 87 soldats morts pendant la Première Guerre mondiale. La Bretonne qu'il représente est Marianne Olivier, dite Marianne-an-Tocar, une modiste qui avait perdu son mari et deux de ses enfants pendant la guerre. Au pied du monument, l'inscription est en breton, la langue maternelle de tous les poilus de la ville : « Hor gwad d'ar vro », « notre sang au pays », suivie de « notre âme à Dieu » (traduit du breton, d'après Wikipédia)." },
       ],
     },
   ],
@@ -160,6 +163,7 @@ export default {
   practical: [
     { icon: 'car', title: 'Accès', text: 'En amont d\'Audierne, au fond de la ria du Goyen. La visite se fait à pied : les rues Chères sont en pente et pavées.' },
     { icon: 'hike', title: 'À voir', text: 'Notre-Dame-de-Roscudon, le Marquisat (musée du patrimoine), les rues Chères, le pont et le moulin à marée, les balades au bord du Goyen.' },
+    { icon: 'ticket', title: 'Village médiéval Pont-Croix 1358', text: "Un archéosite où l'association La Maisnie de Tyvarlen reconstitue un village du XIVe siècle, en bâtissant chaque année une nouvelle maison avec les techniques de l'époque. Animations médiévales en été ; billets en vente à l'office de tourisme." },
   ],
   // Légendes & contes : récits transmis, à part des faits historiques (sources anciennes citées)
   legends: [
@@ -179,6 +183,9 @@ export default {
     },
   ],
   sources: [
+    { label: "Cap Sizun Tourisme : le Goyen, bras de mer, bras de vie (Porz an Listri)", url: "https://www.capsizuntourisme.fr/le-goyen-bras-de-mer-bras-de-vie" },
+    { label: "Office public de la langue bretonne : les noms de lieux de Pont-Croix, Pontekroaz (Porzh al Listri)", url: "https://www.brezhoneg.bzh/include/viewFile.php?idtf=3426&path=d0%2F3426_903_Anviou-lec-h-Pontekroaz.pdf" },
+    { label: "Cap Sizun Tourisme : Pont-Croix, Petite Cité de Caractère (village médiéval Pont-Croix 1358)", url: "https://www.capsizuntourisme.fr/cap-sizun-pointe-du-raz/incontournables/pont-croix-petite-cite-de-caracterer" },
     { label: "H. Le Carguet : La statuette votive gallo-romaine de Kervénénec en Pont-Croix, Bulletin de la Société archéologique du Finistère (1904)", url: 'https://documents.cap-sizun.com/139-la-statuette-votive-gallo-romaine-de-kervenenec-en-pont-croix.html' },
     { label: "J.-M. Abgrall : Exploration d'une chambre souterraine à Pont-Croix, Bulletin de la Société archéologique du Finistère (1884)", url: 'https://documents.cap-sizun.com/118-exploration-d-une-chambre-souterraine-a-pont-croix.html' },
     { label: "J.-M. Abgrall : Église de Pont-Croix, Bulletin de la Société archéologique du Finistère (1894)", url: 'https://documents.cap-sizun.com/129-eglise-de-pont-croix.html' },

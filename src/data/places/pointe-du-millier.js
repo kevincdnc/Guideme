@@ -83,6 +83,10 @@ export default {
       title: 'Anecdotes insolites',
       anecdotes: [
         {
+          title: 'Beg ar Milier, au Cap depuis mille ans',
+          text: "En breton, la pointe s'appelle Beg ar Milier, beg voulant dire « pointe ». Et sa commune, Beuzec-Cap-Sizun, porte la mention du Cap depuis la première moitié du XIe siècle, sous la forme latine Capsidum : en breton, le Cap se dit Ar C'hab, du latin caput, « tête ». Sur la pointe, au sud-ouest du phare, un minuscule vallon encaissé dans la falaise s'appelle Ar San, « le conduit » ou « le ruisseau ».",
+        },
+        {
           title: 'Le bateau de pierre de saint Conogan',
           text: "Sur la lande, à environ 500 mètres de la falaise, gît un énorme bloc de granit de huit mètres de long, 2,20 mètres de haut et trois de large, posé sur une pierre en travers. Il pèse une vingtaine de tonnes. La légende en a fait le vaisseau de pierre de saint Conogan. Pour l'archéologue Pierre-Roland Giot, ce serait plutôt un menhir couché… qui n'aurait jamais été dressé. Aucun panneau ne l'indique : il faut le chercher. Sa légende est inscrite à l'Inventaire du patrimoine culturel immatériel en France.",
         },
@@ -171,6 +175,7 @@ export default {
     { icon: 'warn', title: 'Sécurité', text: 'Falaises de 70 m : restez sur le sentier, surtout par vent fort.' },
   ],
   sources: [
+    { label: "Office public de la langue bretonne : les noms de lieux de Beuzec-Cap-Sizun, Beuzeg-ar-C'hab (Beg ar Milier, Ar San)", url: 'https://www.brezhoneg.bzh/include/viewFile.php?idtf=3423&path=18%2F3423_632_Anviou-lec-h-Beuzeg-ar-C-hab.pdf' },
     { label: 'Office de tourisme Cap Sizun : la réserve du Cap Sizun à Goulien', url: 'https://www.capsizuntourisme.fr/en/cap-sizun-pointe-du-raz/our-top-spots/cap-sizun-nature-reserve' },
     { label: 'Wikipédia : Pointe du Millier', url: 'https://fr.wikipedia.org/wiki/Pointe_du_Millier' },
     { label: 'Wikipédia : Beuzec-Cap-Sizun', url: 'https://fr.wikipedia.org/wiki/Beuzec-Cap-Sizun' },

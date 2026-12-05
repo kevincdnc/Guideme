@@ -112,7 +112,8 @@ export default {
           title: "Le phare qui a annoncé de Gaulle",
           text: "Le 22 juin 1940, c'est par le gardien d'Ar-Men que les habitants de Sein apprennent que l'appel du général de Gaulle sera rediffusé le soir même à la BBC.",
         },
-        { title: "Quatorze ans de chantier", text: "Selon l'Inventaire, le phare a été construit entre juin 1867 et août 1881, sur les plans de l'ingénieur Georges de Joly. Il est inscrit monument historique, soubassement compris, sur le rocher d'Ar-Men à l'extrémité ouest de la chaussée de Sein." },
+        { title: "Quatorze ans de chantier", text: "Selon l'Inventaire, le phare a été construit entre juin 1867 et août 1881, sur les plans de l'ingénieur Georges de Joly. Il est protégé monument historique, soubassement compris (inscrit le 31 décembre 2015, puis classé le 20 avril 2017), sur le rocher d'Ar-Men à l'extrémité ouest de la chaussée de Sein." },
+        { title: "Les quatre premiers gardiens", text: "Le 18 février 1881, le feu d'Ar-Men est allumé pour la première fois par les quatre premiers gardiens nommés : Jules Vénec, Germain Fouquet, Alain Menou et Michel Le Noret. La date est symbolique : presque un an jour pour jour après la mort du concepteur du phare, Léonce Reynaud, le 14 février 1880." },
       ],
     },
   ],
@@ -155,6 +156,8 @@ export default {
     { label: "Archives du Finistère : Ar Men", url: "https://archives.finistere.fr/histoires-animees/expositions-numeriques/phares-et-balises/ar-men" },
     { label: "Parc naturel marin d'Iroise : le phare d'Ar Men", url: "https://parc-marin-iroise.fr/editorial/le-phare-dar-men" },
     { label: "Inventaire du patrimoine (POP) : phare d'Ar-Men", url: "https://pop.culture.gouv.fr/notice/merimee/IA00006202" },
+    { label: "Monuments historiques (POP, Mérimée PA29000086) : phare d'Ar-Men, inscrit le 31 décembre 2015, classé le 20 avril 2017", url: "https://pop.culture.gouv.fr/notice/merimee/PA29000086" },
+    { label: "Bécédia (Jean-Christophe Fichou, 2019) : Le phare Ar-Men", url: "https://bcd.bzh/becedia/fr/le-phare-ar-men" },
   ],
   pois: [],
 };

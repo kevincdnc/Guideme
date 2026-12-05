@@ -112,6 +112,7 @@ export default {
         { title: "Des silex pour les briquets", text: "Les silex de Poulhan étaient autrefois très recherchés comme pierres à briquet. On venait les chercher de loin, et on les taillait sur les mégalithes eux-mêmes. En 1890, Le Carguet conseille donc de se méfier des « silex préhistoriques » ramassés sur le sol." },
         { title: "Un dolmen devenu soue à cochons", text: "En 1890, les mégalithes de Poulhan tombent « sous le marteau du maçon ». Au Souc'h, une seule chambre a encore sa table de couverture : appuyée contre une maison, elle sert de soue à porcs." },
         { title: "Huit haches de bronze", text: "En 1905, un cultivateur trouve huit haches plates en bronze à 1 200 mètres au sud du bourg de Plouhinec. Pour comprendre leurs défauts, un fondeur de Quimper en coule de semblables dans des moules secs et dans des moules humides : l'expérience montre qu'elles avaient été coulées dans un moule humide." },
+        { title: "Que veut dire Menez Dregan ?", text: "En breton, menez désigne une colline, une hauteur, et sur la côte le plateau de landes qui couronne les falaises. Dregan est plus ancien qu'il n'y paraît : on lit Tregan en 1670. Le nom associe tre(v), un établissement ou un village remontant au haut Moyen Âge, et kann, « blanc, brillant ». L'article breton, sous-entendu à l'oral, a transformé le T en D." },
       ],
     },
   ],
@@ -161,6 +162,7 @@ export default {
   videos: [],
   practical: [
     { icon: 'hike', title: 'Sentier de découverte', text: 'Un sentier le long du littoral relie Menez Dregan, la nécropole de la pointe du Souc\'h et l\'allée couverte de Pors Poulhan.' },
+    { icon: 'route', title: 'Le sentier de Menez Dregan (PR 23)', text: "Une boucle balisée de 11 km, environ 2 h 45, de niveau moyen, au départ du port-abri de Pors-Poulhan. En chemin : le site archéologique, sa maison d'interprétation et le moulin de Tréouzien, bâti en 1812 et ouvert au public depuis juin 2015." },
     { icon: 'book', title: 'Centre d\'interprétation', text: 'La maison de Menez Dregan présente le site et ses découvertes, tout près de la grotte.' },
     { icon: 'warn', title: 'Respect du site', text: 'Site archéologique fragile : restez sur les cheminements prévus.' },
   ],
@@ -227,6 +229,9 @@ export default {
     },
   ],
   sources: [
+    { label: "Office public de la langue bretonne : les noms de lieux de Plouhinec, Ploeneg (Menez Dregan, Dregan)", url: "https://www.brezhoneg.bzh/include/viewFile.php?idtf=3430&path=17%2F3430_083_Anviou-lec-h-Ploeneg.pdf" },
+    { label: "Cap Sizun Tourisme : le sentier de Menez Dregan, PR 23", url: "https://www.capsizuntourisme.fr/cap-sizun-pointe-du-raz/activites-nature/terre-de-randos/liste-des-boucles-prr/le-sentier-de-menez-dregan-pr-23-3546278" },
+    { label: "Cap Sizun Tourisme : moulins à vent et à eau (moulin de Tréouzien)", url: "https://www.capsizuntourisme.fr/cap-sizun-pointe-du-raz/coups-de-coeur/moulins-a-vent-et-a-eau" },
     { label: "P. du Châtellier : Trouvaille de haches en bronze faite en Plouhinec en 1905, Bulletin de la Société archéologique du Finistère (1906)", url: 'https://documents.cap-sizun.com/142-trouvailles-de-haches-en-bronze-faite-en-plouhinec-en-1905.html' },
     { label: 'Sciences Ouest (Espace des sciences) : la quête de nos premiers feux, 2021', url: 'https://www.espace-sciences.org/sciences-ouest/385/actualite/la-quete-de-nos-premiers-feux' },
     { label: 'Wikipédia : Menez Dregan', url: 'https://fr.wikipedia.org/wiki/Menez_Dregan' },

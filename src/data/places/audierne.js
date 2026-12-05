@@ -79,7 +79,7 @@ export default {
         { title: "Le seul vrai havre entre la Torche et le Raz", text: "Un port de refuge, malgré sa barre redoutée." },
         {
           title: 'Le train des mangeurs de bouillie',
-          text: "En 1894, une petite ligne à voie métrique relie Douarnenez à Audierne : 19,8 km en 50 à 55 minutes, à 22 km/h de moyenne. On la surnomme Ar Youter, « la ligne des mangeurs de bouillie », youd voulant dire bouillie en breton. Retards et petits accidents y sont légendaires, surtout les jours de marché à Pont-Croix. Depuis juin 2024, son tracé revit en voie verte de 12 km, le Youtar, d'Audierne à Pors-Péron.",
+          text: "En 1894, une petite ligne à voie métrique relie Douarnenez à Audierne : 19,8 km en 50 à 55 minutes, à 22 km/h de moyenne. On la surnomme Ar Youter, « la ligne des mangeurs de bouillie », youd voulant dire bouillie en breton. Retards et petits accidents y sont légendaires, surtout les jours de marché à Pont-Croix. Pour l'office de tourisme, le surnom de Youtar viendrait plutôt du sifflet du train, qui faisait « Youd ! Youd ! ». Concurrencée notamment par le car, la ligne est arrêtée en 1938. Depuis juin 2024, son tracé revit en voie verte de 12 km, le Youtar, d'Audierne à Pors-Péron.",
         },
         {
           title: 'Le « train carottes »',
@@ -129,6 +129,8 @@ export default {
         { title: "199 naufrages en 65 ans", text: "De 1724 à 1789, on a compté 199 naufrages entre Penmarc'h et le raz de Sein, dont 22 à Audierne même." },
         { title: "Le forgeron au ruban de soie", text: "Le forgeron qui avait le monopole des hameçons pour la pêche à la morue du raz avait un privilège rare : nouer ses cheveux sur la nuque avec un ruban de soie blanche, quand les autres roturiers n'avaient droit qu'à des brins d'étoupe de chanvre." },
         { title: "La morue du raz, jusqu’en Catalogne", text: "Salé puis séché, le poisson du raz partait d'Audierne vers Bordeaux, Bayonne, l'Espagne, le Portugal et jusqu'à Sète. On ne pouvait, écrit Le Carguet, « s'en procurer assez pour satisfaire les Catalans »." },
+        { title: "Lézongar, le dernier bastion allemand du Finistère", text: "Sur la rive ouest du Goyen, à Esquibien (aujourd'hui rattaché à Audierne), l'organisation Todt bâtit dès 1942 le bastion de Lézongar : 17 casemates et environ 300 soldats, visités par le maréchal Rommel en février 1944. Le 5 août 1944, les Allemands abandonnent Audierne en minant les quais et se replient sur Lézongar, d'où ils bombardent la ville. Assiégés par 500 à 600 FFI du Cap Sizun, ils tiennent encore après la reddition de Brest et de Crozon, le 18 septembre, et ne se rendent que le 20 septembre 1944, attaqués par des chars américains venus de Brest : Lézongar est le dernier bastion allemand libéré dans le Finistère. Son nom breton, lui, n'a rien de guerrier : Lez, « la cour seigneuriale », suivie du nom d'homme Hogar, qui signifie « aimable » en vieux breton." },
+        { title: "Gwaien pour le port, Audierne pour le bourg", text: "Pour l'Office public de la langue bretonne, les deux noms de la ville ne désignaient pas le même lieu : Gwaien, comme la rivière, faisait sans doute référence au port, et Audierne au bourg voisin. Si les toponymistes Albert Deshayes et Bernard Tanguy rattachent Gwaien à un saint breton, l'Office penche plutôt pour un dérivé de gwazh, « ruisseau ». Quant à Audierne, il viendrait du nom germanique Odgern, formé de od, « richesse », et gern, « généreux »." },
       ],
     },
   ],
@@ -139,6 +141,8 @@ export default {
     { year: "1872", text: "Première conserverie de sardines, des frères Pellier." },
     { year: '1894', text: 'Mise en service du train « youtar » Douarnenez–Audierne.' },
     { year: '1902', text: 'Apogée de la sardine : 16 conserveries, 656 bateaux.' },
+    { year: '1938', text: 'Arrêt du train « youtar ».' },
+    { year: '1944', text: 'Le 20 septembre, reddition du bastion de Lézongar, le dernier du Finistère.' },
     { year: "1947", text: "Construction des « grands viviers d'Audierne »." },
     { year: "1980", text: "Fermeture de la COOP, dernière conserverie." },
     { year: '2024', text: 'Inauguration de la voie verte du Youtar.' },
@@ -293,6 +297,10 @@ export default {
     },
   ],
   sources: [
+    { label: "Cap Sizun Tourisme : le Youtar, nouvel itinéraire aménagé", url: "https://www.capsizuntourisme.fr/cap-sizun-pointe-du-raz/activites-de-nature/vive-le-velo/le-youtar-nouvel-itineraire-amenage" },
+    { label: "Wikipédia : Esquibien (Seconde Guerre mondiale, bastion de Lézongar)", url: "https://fr.wikipedia.org/wiki/Esquibien" },
+    { label: "Office public de la langue bretonne : les noms de lieux d'Esquibien, an Eskevien (Lezongar)", url: "https://www.brezhoneg.bzh/include/viewFile.php?idtf=3425&path=a5%2F3425_238_Anviou-lec-h-an-Eskevien.pdf" },
+    { label: "Office public de la langue bretonne : les noms de lieux d'Audierne, Gwaien (2009)", url: "https://www.brezhoneg.bzh/include/viewFile.php?idtf=4089&path=c1%2F4089_936_Gwaien-2009.pdf" },
     { label: "Audierne à la fin de l'Ancien Régime, Bulletin de la Société archéologique du Finistère (1914)", url: 'https://documents.cap-sizun.com/159-audierne-a-la-fin-de-l-ancien-regime.html' },
     { label: 'Wikipédia : Audierne', url: 'https://fr.wikipedia.org/wiki/Audierne' },
     { label: "Cap Sizun Tourisme : Audierne, port et balnéaire", url: "https://www.capsizuntourisme.fr/cap-sizun-pointe-du-raz/incontournables/audierne-port-et-balneaire" },
