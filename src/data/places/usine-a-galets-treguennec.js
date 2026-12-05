@@ -3,7 +3,7 @@
 // (photographié en 2023), Conservatoire du littoral (fiche balade « Le marais de Saint-Vio »), DREAL Bretagne
 // (diagnostic du site de Trunvel 2011, liste des sites classés du Finistère, avis CSRPN 2025 sur la RNR des
 // dunes et paluds bigoudènes), Légifrance (Natura 2000), Infobretagne (naufrages à Plovan), Ouest-France,
-// Destination Pays Bigouden, et Wikipédia (Usine de concassage de galets de Tréguennec) comme base de départ.
+// Destination Pays Bigouden, fiche d'inventaire du PCI « la pierre de saint Vio » (Nominis), et Wikipédia (Usine de concassage de galets de Tréguennec) comme base de départ.
 import { C } from './media.js';
 
 export default {
@@ -104,6 +104,8 @@ export default {
         { title: 'Des buffles dans la roselière', text: "Pour garder les prairies humides ouvertes, utiles aux oiseaux, des éleveurs y ont fait pâturer des chevaux et même des buffles d'eau, au sud de Trunvel, en 2011. Au nord, ce sont des poneys Dartmoor qui entretiennent les prés." },
         { title: '10 000 oiseaux par été', text: "La station de baguage de Trunvel capture environ 10 000 oiseaux chaque année, de juillet à octobre. Mené avec le Muséum national d'histoire naturelle, ce suivi au long cours est d'importance nationale." },
         { title: 'Une dune interdite aux carriers dès 1934', text: "Bien avant la guerre, la fragilité du cordon était connue : un arrêté préfectoral de mars 1934 interdisait déjà toute extraction sur la côte de Plovan, juste au nord." },
+        { title: 'La pierre à virer le temps', text: "Près de la chapelle Saint-Vio, une stèle de l'âge du fer servait jusqu'à l'entre-deux-guerres à commander la météo. Lors des rogations, les hommes forts de Tréguennec retournaient avec des bâtons le morceau de pierre posé au sol, pour appeler la pluie ou le beau temps selon les besoins des récoltes. Henri Pérennou se souvient d'y avoir vu son père à l'ouvrage." },
+        { title: 'Une fontaine pour apprendre à marcher', text: "Au pardon de Saint-Vio, le quatrième dimanche de juin, la procession relie la chapelle à la fontaine, où le prêtre bénit l'eau. Réputée contre la fièvre, la fontaine aidait aussi les enfants qui tardaient à marcher : jusque dans les années 1960, on les y plongeait." },
       ],
     },
   ],
@@ -181,6 +183,23 @@ export default {
     { icon: 'warn', title: 'Respect du site', text: "Reste sur les sentiers : la dune et les roselières sont fragiles, et des oiseaux nichent au sol sur la plage. La palue est souvent inondée de novembre à mai ; prends des bottes et des jumelles. Ne grimpe pas sur les ruines de béton." },
     { icon: 'warn', title: 'Baignade', text: "Plage très exposée à la houle : le courant latéral y creuse des baïnes dangereuses. Renseigne-toi avant de te baigner." },
   ],
+  legends: [
+    {
+      kind: 'Légende',
+      title: 'La barque de pierre de saint Vio',
+      paragraphs: [
+        "On raconte que saint Vio, un évêque venu d'Irlande au temps des saints fondateurs, voulut gagner l'Armorique pour s'y faire ermite. Arrivé au bord de la mer, il monta sur un grand rocher et lui commanda, selon Albert Le Grand, « de quitter ce rivage et de lui servir de navire à passer où il plairoit à Dieu ». Le rocher obéit et l'emporta sur les flots.",
+        "Une fois le saint débarqué, une partie du vaisseau de pierre repartit d'où il était venu. À Tréguennec, c'est la pierre posée sur la dune, à deux pas de la chapelle élevée plus tard en son honneur, qu'on appelle la barque de saint Vio.",
+        "La pierre avait d'autres pouvoirs. Les femmes qui désiraient un enfant venaient la toucher ou s'y frotter, et le père d'Henri Pérennou racontait que des korrigans peuplaient la dune qui l'entoure. Depuis sa restauration, de jeunes mariées viennent volontiers s'y faire photographier.",
+      ],
+      truth: "La « barque » est une stèle hémisphérique à cupules de l'âge du fer (750 à 450 avant J.-C.), haute et large d'environ un mètre. Trouvée fendue en deux dans un creux, à une vingtaine de mètres, elle a été rapprochée de la chapelle et ressoudée à la chaux en 1988 par l'association des amis de la chapelle. Elle se trouve sur un terrain du Conservatoire du littoral, à une cinquantaine de mètres de la chapelle Saint-Vio.",
+      teller: "Albert Le Grand, « Les Vies des saints de la Bretagne Armorique » (1636), et tradition recueillie auprès d'Henri Pérennou, président des amis de la chapelle",
+      source: {
+        label: 'Fiche d\'inventaire du patrimoine culturel immatériel : la pierre de saint Vio, Tréguennec',
+        url: 'https://nominis.cef.fr/contenus/st-vio.pdf',
+      },
+    },
+  ],
   sources: [
     { label: "Archives départementales du Finistère : le concasseur de Tréguennec (fonds 1781 W de la DDTM)", url: 'https://archives.finistere.fr/bzh/node/245' },
     { label: "Conservatoire du littoral et CCPBS : panneau « L'usine de concassage à galets, Prat ar C'hastel » (photographié en 2023)", url: 'https://commons.wikimedia.org/wiki/File:Tr%C3%A9guennec_Usine_de_concassage_de_galets_(3).jpg' },
@@ -193,6 +212,7 @@ export default {
     { label: "Infobretagne : Les naufrages à Plovan (documents de l'Amirauté de Cornouaille)", url: 'https://www.infobretagne.com/plovan-naufrages.htm' },
     { label: 'Ouest-France : Tréguennec, un nouveau panneau explicatif à l\'ancienne usine à galets (2022)', url: 'https://www.ouest-france.fr/bretagne/treguennec-29720/treguennec-un-nouveau-panneau-explicatif-a-l-ancienne-usine-a-galet-52597d28-1988-11ed-8966-3007dca06e95' },
     { label: 'Destination Pays Bigouden : Maison de la baie d\'Audierne', url: 'https://www.destination-paysbigouden.com/en/things-to-see-and-do/visits/maison-de-la-baie-daudierne-treguennec-en-5425901/' },
+    { label: "Fiche d'inventaire du patrimoine culturel immatériel de la France : la pierre de saint Vio ou la barque de saint Vio (Tréguennec), témoignage d'Henri Pérennou", url: 'https://nominis.cef.fr/contenus/st-vio.pdf' },
     { label: 'Wikipédia : Usine de concassage de galets de Tréguennec (d\'après Y. Marzin, A. Le Berre, J. Morvan, « Ero Vili », 2019)', url: 'https://fr.wikipedia.org/wiki/Usine_de_concassage_de_galets_de_Tr%C3%A9guennec' },
     { label: 'Wikipédia : Plovan (étangs et cordon de galets)', url: 'https://fr.wikipedia.org/wiki/Plovan' },
   ],
