@@ -1,0 +1,40 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=1600"><meta name="robots" content="noindex"><title>GuideMe · design system</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Rubik:wght@400;500;600;700;800&family=Mochiy+Pop+One&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#ecebe6;color:#111;font:14px/1.45 Inter,system-ui,sans-serif}
+.ds{width:1600px;margin:0 auto;padding:56px 64px 96px}
+.ds-top{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:40px}
+.ds-top h1{margin:0;font:700 44px/1.05 Rubik,sans-serif;letter-spacing:-.02em}
+.ds-top p{margin:8px 0 0;color:#555;font-size:16px;max-width:820px}
+.ds-nav{display:flex;gap:8px}.ds-nav a{padding:9px 14px;border-radius:8px;background:#fff;color:#111;text-decoration:none;font-weight:600;border:1px solid rgba(0,0,0,.1)}.ds-nav a.on{background:#111;color:#fff}
+.ds-sec{margin-top:56px}
+.ds-sec>h2{margin:0 0 18px;font:700 26px/1.1 Rubik,sans-serif;letter-spacing:-.02em;display:flex;align-items:baseline;gap:12px}
+.ds-sec>h2 small{font:500 14px Inter,sans-serif;color:#666;letter-spacing:0}
+.ds-grid{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start}
+.ds-item{background:#fff;border-radius:14px;padding:16px 16px 18px;border:1px solid rgba(0,0,0,.08)}
+.ds-item.dark{background:#30302c}
+.ds-label{display:flex;justify-content:space-between;gap:16px;margin:0 0 12px;font:600 13px Inter,sans-serif;color:#111}
+.ds-label span{color:#888;font-weight:500}
+.ds-item.dark .ds-label{color:#fff}
+.ds-stage{background:#fbfaf6;border-radius:8px;padding:16px;display:flex;align-items:flex-start;justify-content:flex-start}
+.ds-item.dark .ds-stage{background:#3c3c37}
+.ds-note{margin:-8px 0 16px;color:#666;font-size:13px;max-width:900px}
+.sw{width:150px}.sw i{display:block;height:72px;border-radius:10px;border:1px solid rgba(0,0,0,.08)}.sw b{display:block;margin-top:8px;font-size:13px}.sw em{display:block;font-style:normal;color:#777;font-size:12px}
+.row{display:grid;grid-template-columns:260px 70px 1fr;gap:16px;align-items:center;padding:10px 0;border-top:1px solid rgba(0,0,0,.08)}
+.row code{font:12px ui-monospace,monospace;color:#555}
+.cnt{font:700 13px Inter;color:#111;background:#ffe28a;border-radius:6px;padding:2px 7px;justify-self:start}
+.ico{width:96px;text-align:center;font-size:11.5px;color:#555}.ico .box{height:64px;display:grid;place-items:center;background:#fff;border-radius:10px;border:1px solid rgba(0,0,0,.08);margin-bottom:6px}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+.panel{background:#fff;border-radius:14px;padding:20px 22px;border:1px solid rgba(0,0,0,.08)}
+.panel h3{margin:0 0 6px;font:700 17px Rubik,sans-serif}
+</style></head><body><div class="ds"><header class="ds-top"><div><h1>Design system GuideMe.bzh</h1><p>Kit Figma web + mobile généré depuis l'application le 6 décembre 2026 : 41 composants web, 38 composants mobile, fondations, 74 icônes, 51 pins.</p></div><nav class="ds-nav"><a href="index.html" class="on">Mode d'emploi</a><a href="fondations.html" class="">Fondations</a><a href="web.html" class="">Composants web</a><a href="mobile.html" class="">Composants mobile</a></nav></header><section class="ds-sec"><div class="cols">
+<div class="panel"><h3>1. Importer les pages dans Figma</h3><ol style="margin:8px 0 0;padding-left:20px;line-height:1.7">
+<li>Dans Figma, installe le plugin <b>html.to.design</b> (Plugins → Rechercher « html.to.design »).</li>
+<li>Lance-le, colle l'adresse d'une page ci-dessous, largeur <b>1600</b>, puis « Import ».</li>
+<li>Recommence pour les 3 pages : <b>Fondations</b>, <b>Composants web</b> (41), <b>Composants mobile</b> (38).</li>
+<li>Chaque composant arrive dans son cadre nommé, en calques éditables (textes, formes, SVG). Sélectionne un cadre et fais <b>Create component</b> (⌥⌘K) pour en faire un composant Figma.</li></ol></div>
+<div class="panel"><h3>2. Icônes, pins, logos : glisser-déposer</h3><p>Le dossier <code>design/figma/svg/</code> du dépôt (et le zip envoyé) contient tous les SVG : icônes d'interface, pictogrammes de types, pins (BD, Icônes, XS × normal, visité, to-do), logos de distinctions (clair, sombre, mono), drapeaux, logo. Glisse-les dans Figma : ils deviennent des vecteurs.</p></div>
+<div class="panel"><h3>3. Couleurs, rayons, polices en variables</h3><p><code>design/figma/tokens.json</code> (format W3C Design Tokens) : à importer avec le plugin <b>Tokens Studio</b> (ou un plugin d'import de variables) pour créer les variables Figma. Polices à installer : Inter, Rubik, Mochiy Pop One (Google Fonts).</p></div>
+<div class="panel"><h3>4. Ce qu'il faut savoir</h3><p>Les composants sont figés dans un état réel (données de la Pointe du Raz, 2 lieux visités, 1 en to-do). Les animations, survols et la carte elle-même (WebGL) ne sont pas importés : la carte est remplacée par les pins en SVG. La page Fondations recense les valeurs réellement utilisées, avec leur fréquence : c'est la liste de ce qu'il faut regrouper.</p></div>
+</div></section></div></body></html>
