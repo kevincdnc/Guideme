@@ -1,0 +1,76 @@
+import { useEffect, useRef, useState } from 'react';
+import Icon from './Icon.jsx';
+import useHoverOpen from '../hooks/useHoverOpen.js';
+import SafeImg from './SafeImg.jsx';
+import { sized } from '../lib/img.js';
+import { useVisited, useTodo, usePref, initialsOf } from '../state/index.js';
+import { getPlace } from '../data/placesLight.js';
+
+// Profil : avatar dans la barre noire ; ouvre la liste des favoris (étoile des fiches)
+// Avatar par défaut : silhouette blanche sur fond gris
+function AvatarPlaceholder() {
+  return (
+    <svg className="avatar-ph" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true">
+      <circle cx="12" cy="7.6" r="3.4" />
+      <path d="M5.5 19.5c1.2-3.3 3.6-5 6.5-5s5.3 1.7 6.5 5" />
+    </svg>
+  );
+}
+export default function ProfileMenu({ onOpen, onAccount }) {
+  const [fav, toggleFav] = useTodo();
+  const [visitedIds] = useVisited();
+  const initials = initialsOf(usePref('name'));
+  const [open, setOpen] = useState(false);
+  const hoverProfile = useHoverOpen(setOpen);
+  const boxRef = useRef(null);
+  useEffect(() => {
+    if (!open) return;
+    const close = (e) => { if (boxRef.current?.contains(e.target)) return; if (window.innerWidth < 900 && e.target.closest?.('.map, .map-tools, .zoom-chip')) return; /* mobile : la carte reste jouable */ setOpen(false); };
+    document.addEventListener('pointerdown', close);
+    return () => document.removeEventListener('pointerdown', close);
+  }, [open]);
+  const list = fav.map((id) => getPlace(id)).filter(Boolean);
+  const visitedList = visitedIds.map((id) => getPlace(id)).filter(Boolean);
+  return (
+    <div className="profile" ref={boxRef} {...hoverProfile}>
+      <button className={`profile-btn ${open ? 'is-open' : ''}`} onClick={() => setOpen((o) => !o)} aria-label="Ma conquête et ma to-do list" aria-expanded={open}>
+        {initials ? <span className="profile-initials">{initials}</span> : <AvatarPlaceholder />}
+      </button>
+      {open && (
+        <div className="profile-menu">
+          <button className="profile-id" onClick={() => { setOpen(false); onAccount(); }}>
+            <span className="profile-avatar">{initials || <AvatarPlaceholder />}</span>
+            <span><strong>Mon compte</strong><small>Enregistrée sur cet appareil</small></span>
+            <Icon name="chevron" size={16} />
+          </button>
+          <strong className="profile-title profile-title--done"><Icon name="check" size={16} stroke={2.6} /> Mes pépites visitées <em>{visitedList.length}</em></strong>
+          {visitedList.length === 0 && <p className="profile-empty">Et si on commençait ? Retrouve ici les pépites que tu as déjà visitées.</p>}
+          <ul className="profile-list--done">
+            {visitedList.slice(0, 4).map((p) => (
+              <li key={p.id}>
+                <button className="profile-item" onClick={() => { setOpen(false); onOpen(p.id); }}>
+                  <span className="profile-thumb">{(p.thumb || p.hero) && <SafeImg src={sized(p.thumb || p.hero.src, 120)} alt="" />}</span>
+                  <span>{p.shortTitle}<small>{p.commune.split(' · ')[0]}</small></span>
+                </button>
+              </li>
+            ))}
+          </ul>
+          {visitedList.length > 4 && <button className="profile-more" onClick={() => { setOpen(false); onAccount(1); }}>Voir les {visitedList.length} pépites visitées</button>}
+          <strong className="profile-title"><Icon name="star" size={16} /> Ma to-do list <em>{list.length}</em></strong>
+          {list.length === 0 && <p className="profile-empty">Le bout du monde t'attend ! Ajoute les pépites que tu aimerais découvrir.</p>}
+          <ul>
+            {list.map((p) => (
+              <li key={p.id}>
+                <button className="profile-item" onClick={() => { setOpen(false); onOpen(p.id); }}>
+                  <span className="profile-thumb">{(p.thumb || p.hero) && <SafeImg src={sized(p.thumb || p.hero.src, 120)} alt="" />}</span>
+                  <span>{p.shortTitle}<small>{p.commune.split(' · ')[0]}</small></span>
+                </button>
+                <button className="profile-remove" onClick={() => toggleFav(p.id)} aria-label={`Retirer ${p.shortTitle} de ma to-do list`}><Icon name="close" size={14} stroke={2.4} /></button>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+    </div>
+  );
+}

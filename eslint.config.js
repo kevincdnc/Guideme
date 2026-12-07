@@ -15,6 +15,7 @@ export default [
       ...js.configs.recommended.rules,
       'react/jsx-uses-vars': 'error',
       'react/jsx-uses-react': 'error',
+      'react/jsx-no-undef': 'error',
       'react-hooks/rules-of-hooks': 'error',
       'react-hooks/exhaustive-deps': 'warn',
       'no-irregular-whitespace': ['error', { skipStrings: true, skipJSXText: true, skipTemplates: true, skipRegExps: true, skipComments: true }],
