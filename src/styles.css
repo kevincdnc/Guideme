@@ -2146,8 +2146,8 @@ svg.type-icon { fill: none !important; flex: 0 0 auto; }
 .brand-loader.is-ending .loader-sprite img { opacity: 0; }
 .loader-sprite { position: relative; width: 280px; height: 93px; overflow: hidden; opacity: 0; will-change: opacity; }
 .loader-sprite img { display: block; width: 280px; height: calc(93px * 50); will-change: transform; transform: translate3d(0, 0, 0); }
-.brand-loader.is-play .loader-sprite { animation: ldr-fade .2s ease-out both; }
-.brand-loader.is-play .loader-sprite img { animation: ldr-play 1.1s steps(34, end) both; } /* un seul tour de lumière : images 10 → 44 (le faisceau part tout de suite) */
+.brand-loader.is-play .loader-sprite { animation: ldr-fade .2s ease-out both, ldr-out .35s ease-in 1.1s both; } /* le logo s'efface lui-même avec le fond (Safari n'applique pas toujours le fondu du parent à une animation imbriquée) */
+.brand-loader.is-play .loader-sprite img { animation: ldr-play 1.1s steps(34, end) both, ldr-out .35s ease-in 1.1s both; } /* un seul tour de lumière : images 10 → 44 (le faisceau part tout de suite) */
 @keyframes ldr-fade { from { opacity: 0; } to { opacity: 1; } }
 @keyframes ldr-play { from { transform: translate3d(0, -20%, 0); } to { transform: translate3d(0, -88%, 0); } }
 
