@@ -1,8 +1,8 @@
 // Publication depuis le Studio : les modifications sont enregistrées dans le dépôt GitHub du site, en un seul
 // commit (src/data/studioPublished.js + les photos ajoutées depuis l'ordinateur dans public/photos/studio/).
 // Le site se reconstruit tout seul après chaque commit sur main (.github/workflows/deploy.yml).
-// La clé d'accès (jeton GitHub « fine-grained », limité au dépôt, droit Contents en écriture) reste dans ce
-// navigateur : elle n'est jamais écrite dans le code du site.
+// La clé d'accès (jeton GitHub « fine-grained », limité au dépôt, droit Contents en écriture) reste dans cet
+// onglet du navigateur : elle n'est jamais écrite dans le code du site.
 const KEY = 'guideme:studio:github';
 const FILE = 'src/data/studioPublished.js';
 const HEADER = `// Modifications de fiches publiées depuis le Studio (/admin, bouton « Publier »).
@@ -11,11 +11,24 @@ const HEADER = `// Modifications de fiches publiées depuis le Studio (/admin, b
 // Les photos ajoutées depuis le Studio sont dans public/photos/studio/ (chemins relatifs « photos/… »).
 `;
 
+// Dépôt et branche : gardés dans ce navigateur. La clé, elle, n'est gardée que le temps de l'onglet
+// (sessionStorage) : le Studio partage l'adresse du site public, une clé qui y resterait en permanence
+// serait exposée à la moindre faille du site.
+const TOKEN_KEY = 'guideme:studio:token';
 export function readSettings() {
-  try { return { repo: 'kevincdnc/Guideme', branch: 'main', token: '', ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch { return { repo: 'kevincdnc/Guideme', branch: 'main', token: '' }; }
+  let s = {};
+  try { s = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch { /* stockage indisponible */ }
+  let token = '';
+  try {
+    token = sessionStorage.getItem(TOKEN_KEY) || '';
+    // ancienne version : clé enregistrée en permanence → déplacée dans l'onglet, puis effacée
+    if (s.token) { if (!token) { token = s.token; sessionStorage.setItem(TOKEN_KEY, token); } delete s.token; localStorage.setItem(KEY, JSON.stringify(s)); }
+  } catch { /* stockage indisponible */ }
+  return { repo: 'kevincdnc/Guideme', branch: 'main', ...s, token };
 }
-export function writeSettings(s) {
+export function writeSettings({ token, ...s }) {
   try { localStorage.setItem(KEY, JSON.stringify(s)); } catch { /* stockage indisponible */ }
+  try { if (token) sessionStorage.setItem(TOKEN_KEY, token); else sessionStorage.removeItem(TOKEN_KEY); } catch { /* stockage indisponible */ }
 }
 
 async function gh(s, path, opts = {}) {

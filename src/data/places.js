@@ -77,11 +77,13 @@ function readingMinutes(place) {
 const REGION_OF = Object.fromEntries(REGIONS.flatMap((r) => r.ids.map((id) => [id, r.id])));
 
 // Studio (/admin) : modifications publiées (fichier studioPublished.js, écrit par le bouton « Publier »)
-const BASE_URL = (import.meta.env && import.meta.env.BASE_URL) || '/Guideme/';
+const BASE_URL = (import.meta.env && import.meta.env.BASE_URL) || globalThis.process?.env?.GUIDEME_BASE || '/Guideme/';
 const fixSrc = (x) => (x && typeof x.src === 'string' && /^photos\//.test(x.src) ? { ...x, src: BASE_URL + x.src } : x);
 function withPublished(p) {
-  const o = PUBLISHED[p.id];
-  if (!o) return p;
+  const raw = PUBLISHED[p.id];
+  if (!raw) return p;
+  // chemins écrits avec l'ancienne adresse (/Guideme/) : ramenés à l'adresse du site (guideme.bzh → /)
+  const o = BASE_URL === '/Guideme/' ? raw : JSON.parse(JSON.stringify(raw).replaceAll('"/Guideme/', `"${BASE_URL}`));
   const q = { ...p, ...o };
   if (o.hero) q.hero = fixSrc(o.hero);
   if (o.photos) q.photos = o.photos.map(fixSrc);

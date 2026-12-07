@@ -2,7 +2,7 @@
 // Drapeau grisé tant qu'aucun spot du territoire n'est visité.
 import { regionOf, grandPaysOf } from '../data/meta.js';
 
-const BASE = (import.meta.env && import.meta.env.BASE_URL) || '/Guideme/';
+const BASE = (import.meta.env && import.meta.env.BASE_URL) || globalThis.process?.env?.GUIDEME_BASE || '/Guideme/';
 export const flagSrc = (r) => `${BASE}territoires/${r.id}.svg`;
 
 // Drapeau seul (celui du grand pays, ou du Finistère, en attendant le drapeau du pays)

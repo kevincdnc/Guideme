@@ -18,7 +18,10 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      # historique complet : dates de mise à jour des fiches (sitemap, données structurées) lues dans git
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -26,7 +29,13 @@ jobs:
       - run: npm ci
       # vignettes des photos ajoutées depuis le Studio (240 et 640 px)
       - run: pip install -q pillow && python3 scripts/build-thumbs.py
+      # Domaine : variable du dépôt GUIDEME_SITE (ex. https://guideme.bzh/). Sans elle, adresse GitHub Pages /Guideme/.
       - run: npm run build
+        env:
+          GUIDEME_BASE: ${{ vars.GUIDEME_SITE && '/' || '' }}
+          GUIDEME_SITE: ${{ vars.GUIDEME_SITE }}
+      - if: vars.GUIDEME_SITE
+        run: echo "${{ vars.GUIDEME_SITE }}" | sed -E 's#^https?://##; s#/.*$##' > dist/CNAME
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

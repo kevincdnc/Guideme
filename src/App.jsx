@@ -11,7 +11,6 @@ import { sized } from './lib/img.js';
 import { previewRect } from './lib/mapPreview.js';
 import SafeImg from './components/SafeImg.jsx';
 import Brand, { BrandLoader } from './components/Brand.jsx';
-import ColorTuner from './components/ColorTuner.jsx'; // TEMPORAIRE
 import { useVisited, useFavorites } from './hooks/useVisited.js';
 import { PLACES, TAGS, REGIONS, GRANDS_PAYS, getPlace, RANK, primaryTagOf } from './data/placesLight.js';
 import { TerritoryTile, TerritoryFlag } from './components/Territory.jsx';
@@ -521,17 +520,6 @@ function useHoverOpen(setOpen) {
 const norm = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const searchText = (p) => norm([p.title, p.shortTitle, p.commune, p.category, ...(p.tags || []).map((id) => TAG_BY_ID[id]?.label)].join(' '));
 
-// Réglages de la carte (TEMPORAIRE) : couleurs de la mer et de la terre
-function MapSettings({ mode }) {
-  const [open, setOpen] = useState(false);
-  return (
-    <div className="map-settings">
-      <button className={`tool-btn ${open ? 'is-open' : ''}`} onClick={() => setOpen((o) => !o)} aria-label="Réglages de la carte" aria-expanded={open}><Icon name="gear" size={21} /></button>
-      <ColorTuner open={open} mode={mode} />
-    </div>
-  );
-}
-
 // Profil : avatar dans la barre noire ; ouvre la liste des favoris (étoile des fiches)
 const INITIALS_KEY = 'guideme:initials';
 // Avatar par défaut : silhouette blanche sur fond gris
@@ -855,7 +843,14 @@ export default function App() {
   useEffect(() => { if (!place && hadPlace.current) setMapOn(true); hadPlace.current = !!place; }, [place]);
   // La fiche (et le contenu complet des lieux) se télécharge en arrière-plan, une fois l'accueil affiché :
   // l'ouverture d'une fiche reste instantanée sans alourdir le premier chargement
-  useEffect(() => { const idle = window.requestIdleCallback || ((f) => setTimeout(f, 1)); const t = setTimeout(() => idle(() => preloadGuide()), 3500); return () => clearTimeout(t); }, []);
+  useEffect(() => {
+    // après la carte (en 4G, la minuterie fixe passait avant elle) : 1 s de marge, puis au premier moment libre
+    const idle = window.requestIdleCallback || ((f) => setTimeout(f, 1));
+    let t;
+    const go = () => { t = setTimeout(() => idle(() => preloadGuide()), 1000); };
+    if (window.__gmMapReady) go(); else window.addEventListener('gm-map-ready', go, { once: true });
+    return () => { clearTimeout(t); window.removeEventListener('gm-map-ready', go); };
+  }, []);
   const [visited, toggleVisited] = useVisited();
   const [wanted, toggleWanted] = useFavorites();
   const visitedRef = useRef(visited);
@@ -1229,7 +1224,6 @@ export default function App() {
       {desktop && <ZoomChip store={zoomStore} left={SIDEBAR_W + 12} markerSize={markerSize} onMarkerSize={setMarkerSize} />}
       <div className="map-tools">
         <div className="tool-group">
-          {desktop && <MapSettings mode={markerSize} />}
           <button className="tool-btn tool-btn--locate" onClick={() => mapRef.current?.locate()} aria-label="Me localiser"><Icon name="navigate" size={16} /><i className="tool-dot" aria-hidden="true" /></button>
         </div>
         <button className="compass" onClick={(e) => {

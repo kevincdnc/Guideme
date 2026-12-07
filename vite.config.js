@@ -47,12 +47,15 @@ export default defineConfig({
         globPatterns: ['**/*.{js,css,html,svg,png,woff2}'],
         // Le Studio (admin) n'a pas besoin d'être disponible hors ligne ; les pages HTML des lieux et des pays
         // (référencement, ~2 Mo) non plus : dans l'app, les fiches s'ouvrent sans elles
-        globIgnores: ['**/assets/admin-*.js', '**/design-system/**', 'lieu/**', 'pays/**'],
+        // Polices : seuls les alphabets latins sont gardés hors ligne (les autres ne servent qu'à un texte
+        // dans une autre écriture, le navigateur les télécharge alors à la demande). Drapeau du Trégor : pas encore utilisé.
+        globIgnores: ['**/assets/admin-*.js', '**/design-system/**', 'lieu/**', 'pays/**',
+          '**/assets/*-{cyrillic,cyrillic-ext,greek,greek-ext,vietnamese,arabic,hebrew}-*.woff2', 'territoires/tregor.svg'],
         skipWaiting: false,
         clientsClaim: true,
         cleanupOutdatedCaches: true,
-        // Les pages de lieux sont de vraies pages : ne pas les remplacer par la carte
-        navigateFallbackDenylist: [/\/lieu\//, /\/admin\//],
+        // Les pages de lieux et de pays sont de vraies pages : ne pas les remplacer par la carte
+        navigateFallbackDenylist: [/\/lieu\//, /\/pays\//, /\/admin\//],
         // Hors ligne : tuiles de carte et images d'archives déjà vues restent disponibles
         // (utile à la Pointe du Raz, où le réseau est faible).
         runtimeCaching: [

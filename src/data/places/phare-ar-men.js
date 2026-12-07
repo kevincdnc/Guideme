@@ -1,7 +1,7 @@
 // Fiche : Phare d'Ar-Men (chaussée de Sein)
 import { heroOf, photosOf } from './phares-media.js';
 
-const BASE = (import.meta.env && import.meta.env.BASE_URL) || '/Guideme/'; // aussi lu par le pré-rendu (Node)
+const BASE = (import.meta.env && import.meta.env.BASE_URL) || globalThis.process?.env?.GUIDEME_BASE || '/Guideme/'; // aussi lu par le pré-rendu (Node)
 
 export default {
   id: 'phare-ar-men',

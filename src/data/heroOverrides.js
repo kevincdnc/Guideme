@@ -1,6 +1,6 @@
 // Photos principales du Cap Sizun (lumineuses, colorées, bonnes en carré), Wikimedia Commons.
 // L'ancienne photo principale est conservée en tête des autres photos.
-const BASE = (import.meta.env && import.meta.env.BASE_URL) || '/Guideme/'; // aussi lu par le script de pré-rendu (Node)
+const BASE = (import.meta.env && import.meta.env.BASE_URL) || globalThis.process?.env?.GUIDEME_BASE || '/Guideme/'; // aussi lu par le script de pré-rendu (Node)
 const LOCAL = (f) => `${BASE}photos/${f}`;
 // Photos fournies par l'équipe GuideMe.bzh (provenance et droits à préciser dans « credit »)
 const TEAM = 'Photo fournie par GuideMe.bzh';

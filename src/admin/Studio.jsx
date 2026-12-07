@@ -508,7 +508,7 @@ function GithubSettings({ value, onSave, onClose }) {
           <label className="st-field"><span>Dépôt</span><input value={v.repo} onChange={(e) => setV({ ...v, repo: e.target.value.trim() })} /></label>
           <label className="st-field"><span>Branche</span><input value={v.branch} onChange={(e) => setV({ ...v, branch: e.target.value.trim() })} /></label>
         </div>
-        <p className="st-modal-note">La clé reste dans ce navigateur, sur cet ordinateur : elle n'est jamais écrite dans le code du site. Toute personne qui utilise ce navigateur pourrait publier ; en cas de doute, supprime la clé sur GitHub et crée-en une nouvelle.</p>
+        <p className="st-modal-note">La clé reste dans cet onglet, le temps de ta session : elle est oubliée à la fermeture de l'onglet et n'est jamais écrite dans le code du site. Garde-la dans ton gestionnaire de mots de passe pour la recoller ; en cas de doute, supprime la clé sur GitHub et crée-en une nouvelle.</p>
         {test && <p className={`st-modal-test is-${test.state}`}>{test.state === 'run' ? 'Vérification…' : test.msg}</p>}
         <div className="st-modal-actions">
           {value.token && <button className="st-btn st-btn--ghost" onClick={() => { const n = { ...v, token: '' }; setV(n); onSave(n); setTest(null); }}>Effacer la clé</button>}

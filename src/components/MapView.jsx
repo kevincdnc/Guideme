@@ -1058,7 +1058,8 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     const list = pois.map((p) => {
       const el = document.createElement('div');
       el.className = 'gm-poi';
-      el.innerHTML = `<span class="gm-poi-dot"></span><span class="gm-poi-label">${p.name}</span>`;
+      el.innerHTML = '<span class="gm-poi-dot"></span><span class="gm-poi-label"></span>';
+      el.lastChild.textContent = p.name;
       const mk = new maplibregl.Marker({ element: el, anchor: 'left' }).setLngLat(p.coords).addTo(map.current);
       el.removeAttribute('aria-label'); el.setAttribute('aria-hidden', 'true');
       return mk;
@@ -1271,11 +1272,10 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       }
       if (m.getLayer('finistere-vert')) m.setLayoutProperty('finistere-vert', 'visibility', bd ? 'visible' : 'none');
       m.__clouds.style.display = bd ? '' : 'none';
-      // couleurs mer / terre du thème BD : réglage enregistré, sinon valeurs par défaut (appliquées avant l'affichage)
+      // couleurs mer / terre du thème BD
       if (!bd && m.getLayer('background')) m.setPaintProperty('background', 'background-pattern', null);
       if (bd) {
-        let t = {}; try { t = JSON.parse(localStorage.getItem('guideme:tuner-bd') || '{}'); } catch (e) { /* stockage indisponible */ }
-        const sea = /^#[0-9a-f]{6}$/i.test(t.mer || '') && !['#81c8ff', '#8fe0e6', '#80c8ff', '#a6d3f5'].includes(t.mer) ? t.mer : '#b8e0ff';
+        const sea = '#b8e0ff';
         m.setPaintProperty('background', 'background-color', sea); m.getContainer().style.background = sea;
         // Vagues du thème BD, version légère : la couleur de la mer et les vagues forment un seul motif répété
         // par le fond de carte (une seule surface à peindre, aucune géométrie à traiter), au lieu d'un calque
@@ -1283,7 +1283,6 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         const seaImg = `gm-sea-${sea.slice(1)}`;
         if (!m.hasImage(seaImg)) m.addImage(seaImg, patternImage((ctx, n) => { ctx.fillStyle = sea; ctx.fillRect(0, 0, n, n); drawWavesBD(ctx); }, 40), { pixelRatio: 2 });
         m.setPaintProperty('background', 'background-pattern', seaImg);
-        if (/^#[0-9a-f]{6}$/i.test(t.terre || '') && m.getLayer('terre-bd')) m.setPaintProperty('terre-bd', 'fill-color', t.terre);
       }
       m.__themed = true;
       if (bd) m.__placeClouds?.();

@@ -834,25 +834,8 @@ img { display: block; max-width: 100%; }
 }
 @media (hover: hover) { .gm-marker.is-available:hover .gm-pop-main, .gm-marker.is-available:hover .gm-pop-name { text-align: left; justify-content: flex-start; } }
 
-/* ---------- TEMPORAIRE : réglage de la couleur de fond de la carte ---------- */
-.tuner { position: absolute; z-index: 8; left: 0; top: calc(100% + 8px); width: 248px; padding: var(--sp-12); background: var(--g-900); color: var(--g-0); box-shadow: var(--shadow-lg); font-size: var(--fs-md); }
-.tuner-tabs { display: flex; gap: var(--sp-4); margin-bottom: var(--sp-8); }
-.tuner-tabs button { flex: 1; height: 28px; font-weight: var(--fw-semibold); color: var(--white-a60); background: var(--white-a8); }
-.tuner-tabs button.is-active { background: var(--g-0); color: var(--g-900); }
-.tuner-row { display: flex; align-items: center; gap: var(--sp-6); }
-.tuner-swatch { position: relative; flex: 0 0 34px; height: 34px; border-radius: var(--r-xs); border: 2px solid var(--white-a85); cursor: pointer; overflow: hidden; }
-.tuner-swatch input { position: absolute; inset: -6px; width: calc(100% + 12px); height: calc(100% + 12px); opacity: 0; cursor: pointer; }
-.tuner-hex { flex: 1; min-width: 0; height: 34px; padding: 0 var(--sp-8); border-radius: var(--r-xs); border: 1px solid var(--white-a30); background: var(--white-a8); color: var(--g-0); font: var(--fw-semibold) var(--fs-base) ui-monospace, SFMono-Regular, Menlo, monospace; text-transform: lowercase; outline: 0; }
-.tuner-hex:focus { border-color: var(--g-0); }
-.tuner-eye, .tuner-reset { flex: 0 0 34px; height: 34px; border-radius: var(--r-xs); display: grid; place-items: center; color: var(--g-0); background: var(--white-a8); font-size: var(--fs-lg); }
-.tuner-eye:hover, .tuner-reset:hover { background: var(--white-a15); }
 
-/* Réglages de la carte : bouton à côté des outils */
-.map-settings { position: relative; }
 .tool-btn.is-open { background: var(--ink); color: var(--g-0); border-color: var(--ink); }
-.tuner-default { width: 100%; height: 30px; margin-top: var(--sp-8); border-radius: var(--r-xs); font-weight: var(--fw-semibold); font-size: var(--fs-sm); color: var(--white-a85); background: var(--white-a8); }
-.tuner-default:hover { background: var(--white-a15); color: var(--g-0); }
-@media (max-width: 899px) { .tuner { left: auto; right: calc(100% + 8px); top: 0; } }
 .brand-bar { z-index: 5; }
 .brand-bar::before { content: ''; position: absolute; left: -10px; right: -10px; background: var(--bg); }
 .profile-initials { font-family: var(--font-title); font-weight: var(--fw-bold); letter-spacing: var(--ls-wide); }
@@ -1478,8 +1461,6 @@ img { display: block; max-width: 100%; }
 /* ---------- Crédits de la carte : repliés, discrets ---------- */
 .maplibregl-ctrl-attrib.maplibregl-compact { background: var(--white-a60) !important; transition: opacity .15s; }
 .maplibregl-ctrl-attrib.maplibregl-compact:hover, .maplibregl-ctrl-attrib.maplibregl-compact-show { opacity: 1; background: var(--white-a85) !important; }
-@media (max-width: 899px) { .tool-group .tuner { right: auto; left: calc(100% + 8px); top: 0; } }
-@media (min-width: 900px) { .tool-group .tuner { top: 0; left: calc(100% + 10px); } }
 
 /* ---------- Contrôles v3 : un bloc 32 px (réglages + localisation), aligné sur le haut de la barre noire ---------- */
 
@@ -1490,7 +1471,7 @@ img { display: block; max-width: 100%; }
 .brand-bar .progress-pct { top: -2px; }
 .brand-bar .progress-btn { padding-left: var(--sp-16) !important; }
 @media (min-width: 900px) {
-  .tool-group { height: 76px; border-radius: var(--r-sm); }
+  .tool-group { border-radius: var(--r-sm); }
   .tool-group .map-settings > .tool-btn { flex: 1; }
   .tool-group > :first-child, .tool-group .map-settings:first-child > .tool-btn { border-radius: var(--r-sm) var(--r-sm) 0 0 !important; }
   .tool-group > :last-child.tool-btn { border-radius: 0 0 var(--r-sm) var(--r-sm) !important; }
@@ -1528,9 +1509,6 @@ img { display: block; max-width: 100%; }
 }
 
 /* Réglage d'opacité de la carte */
-.tuner-opacity { display: flex; flex-direction: column; gap: var(--sp-6); margin-top: var(--sp-12); font-size: var(--fs-sm); color: var(--white-a85); }
-.tuner-opacity span { display: flex; justify-content: space-between; } .tuner-opacity b { color: var(--g-0); }
-.tuner-opacity input { width: 100%; accent-color: var(--y-500); }
 /* « 6 visités ✓ » calé sur le bord droit (aligné avec le bouton + des tags) */
 .sidebar-visited { margin-right: 0; }
 .sidebar-visited.is-active { padding-right: var(--sp-8); }
@@ -1556,11 +1534,12 @@ img { display: block; max-width: 100%; }
 .tool-group { border-radius: var(--r-sm) !important; }
 .tool-group > :first-child, .tool-group .map-settings:first-child > .tool-btn { border-radius: var(--r-sm) var(--r-sm) 0 0 !important; }
 .tool-group > :last-child.tool-btn { border-radius: 0 0 var(--r-sm) var(--r-sm) !important; }
+.tool-group > :only-child.tool-btn { border-radius: var(--r-sm) !important; }
 .pc-thumb, .place-card img, .pc-flag, .lightbox-thumb, .lightbox-stage img, .keyfig-tip, .prot-tip { border-radius: var(--r-sm) !important; }
 /* 8 px : tout ce qui se clique */
-.brand-bar, .progress-btn, .place-card, .action-btn, .fav-btn, .prot-chip, .listen-btn, .go-btn, .go-app, .sidebar-visited, .lightbox-nav, .minimap, .minimap-canvas, .gm-pop-flag, .tuner-tabs button { border-radius: var(--r-sm) !important; }
+.brand-bar, .progress-btn, .place-card, .action-btn, .fav-btn, .prot-chip, .listen-btn, .go-btn, .go-app, .sidebar-visited, .lightbox-nav, .minimap, .minimap-canvas, .gm-pop-flag { border-radius: var(--r-sm) !important; }
 /* 12 px : conteneurs */
-.profile-menu, .progress-menu, .tag-menu, .keyfig, .aside-card, .funfact, .record, .anec-card, .lh-id, .go-modal-box, .sec-figure button, .tuner, .acc-stat { border-radius: var(--r-md) !important; }
+.profile-menu, .progress-menu, .tag-menu, .keyfig, .aside-card, .funfact, .record, .anec-card, .lh-id, .go-modal-box, .sec-figure button, .acc-stat { border-radius: var(--r-md) !important; }
 .lh-id-art { border-radius: 0; }
 /* 16 px : la fiche */
 @media (min-width: 900px) { .guide--modal { border-radius: var(--r-lg) var(--r-lg) 0 0 !important; } }
@@ -1579,7 +1558,6 @@ h1, h2, h3, h4, .gm-pop-name, .funfact strong, .lh-id-name { letter-spacing: var
 /* ---------- Contrôles de carte à droite + boussole ---------- */
 .map-tools { left: auto !important; right: 12px !important; align-items: center; }
 
-.tool-group .tuner, .tool-group .map-settings .tuner { left: auto !important; right: calc(100% + 10px) !important; top: 0 !important; }
 .compass { width: 38px; height: 38px; padding: 0; border-radius: 50%; transition: transform .15s ease; }
 .compass svg { display: block; }
 .compass:hover { transform: scale(1.06); }

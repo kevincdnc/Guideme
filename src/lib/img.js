@@ -6,7 +6,7 @@
 //  - photos locales (public/photos/x.webp et photos/studio/x.webp) : versions réduites générées par scripts/build-thumbs.py
 import LOCAL from '../data/localPhotos.json';
 
-const BASE = (import.meta.env && import.meta.env.BASE_URL) || '/Guideme/';
+const BASE = (import.meta.env && import.meta.env.BASE_URL) || globalThis.process?.env?.GUIDEME_BASE || '/Guideme/';
 const COMMONS = [120, 250, 330, 500, 960, 1280];
 export function sized(src, w) {
   if (!src) return src;
