@@ -13,7 +13,7 @@ import SafeImg from './components/SafeImg.jsx';
 import Brand, { BrandLoader } from './components/Brand.jsx';
 import ColorTuner from './components/ColorTuner.jsx'; // TEMPORAIRE
 import { useVisited, useFavorites } from './hooks/useVisited.js';
-import { PLACES, TAGS, REGIONS, GRANDS_PAYS, getPlace, RANK } from './data/placesLight.js';
+import { PLACES, TAGS, REGIONS, GRANDS_PAYS, getPlace, RANK, primaryTagOf } from './data/placesLight.js';
 import { TerritoryTile, TerritoryFlag } from './components/Territory.jsx';
 import { protKeysOf } from './components/Protections.jsx';
 import { VisitStamp } from './components/VisitStamp.jsx';
@@ -902,9 +902,17 @@ export default function App() {
     if (!added || visited.length <= before.length) return undefined;
     const avail = (r) => r.ids.filter((id) => PLACES.some((p) => p.id === id && p.available));
     const done = [...REGIONS, ...GRANDS_PAYS].find((r) => r.ids?.includes(added) && avail(r).length > 1 && avail(r).every((id) => visited.includes(id)));
-    setCheer(done ? { title: `${ZONE_SUBJECT[done.id] || `Le ${done.label}`} n'a plus de secrets pour toi !`, text: 'Territoire complété à 100 %.', big: true }
-      : { title: 'Une pépite de plus !', text: 'Tu connais un peu mieux tes terres.' });
-    const t = setTimeout(() => setCheer(null), done ? 3600 : 2400);
+    const place = PLACES.find((p) => p.id === added);
+    const region = REGIONS.find((r) => r.ids.includes(added));
+    const name = place?.shortTitle || place?.title || 'Cette pépite';
+    // Ton GuideMe : tutoiement, fierté du Penn-ar-Bed (le « bout du monde »), conquête du Finistère pépite après pépite
+    const titles = ['Pépite conquise !', 'Et une de plus dans ta besace !', 'Le bout du monde te va bien !'];
+    const nIn = region ? avail(region).filter((id) => visited.includes(id)).length : 0;
+    const nTot = region ? avail(region).length : 0;
+    const text = region ? `${name} · ${region.label} ${nIn === nTot ? 'complet' : `${nIn}/${nTot}`}` : `${name} · un pas de plus dans ta conquête du Penn-ar-Bed`;
+    setCheer(done ? { title: `${ZONE_SUBJECT[done.id] || `Le ${done.label}`} n'a plus de secrets pour toi !`, text: 'Territoire complété à 100 %.', big: true, region: REGIONS.includes(done) ? done : null }
+      : { title: titles[visited.length % titles.length], text, type: place ? primaryTagOf(place) : null, region });
+    const t = setTimeout(() => setCheer(null), done ? 4600 : 3800);
     return () => clearTimeout(t);
   }, [visited]);
   const [welcomeOpen, closeWelcome] = useWelcome(!LANDED_ON_PLACE);
@@ -1247,7 +1255,7 @@ export default function App() {
           {filtersOpen ? (
             // Panneau de filtres : même composant que la page de filtres mobile (une seule interface)
             <FiltersPage panel tag={tag} zone={zone} types={types} prots={prots} actives={deskActives} count={visible.length}
-              visitedCount={allVisited.length} wantedCount={wanted.length} legend={legend} onLegend={setLegend} query={query} onQuery={setQuery}
+              visitedCount={allVisited.length} wantedCount={wanted.length} legend={legend} onLegend={setLegend}
               onTag={changeTag} onZone={changeZone} onTypes={changeTypes} onProts={changeProts} onClear={clearFilters} onClose={() => setFiltersOpen(false)} />
           ) : (<>
           {/* Titre « X pépites made in Penn-ar-Bed » + bouton Filtrer ; filtres actifs au-dessus des résultats */}
@@ -1258,11 +1266,8 @@ export default function App() {
               <Icon name="sliders" size={16} stroke={2.2} />Filtrer{deskActives.length > 0 && <span className="sheet-filter-n">{deskActives.length}</span>}
             </button>
           </div>
-          {(deskActives.length > 0 || visibleWanted > 0 || visibleVisited > 0) && (
+          {(visibleWanted > 0 || visibleVisited > 0) && (
             <div className="side-actives">
-              <div className="side-chips">{deskActives.map((f) => (
-                <button key={f.key} className="tag is-active mf-chip" onClick={f.remove} aria-label={`Retirer le filtre ${f.label}`}>{f.icon}<span>{f.label}</span><Icon name="close" size={13} stroke={2.6} /></button>
-              ))}</div>
               <span className="sidebar-status">
                 {visibleWanted > 0 && tag !== 'wanted' && (
                   <button className="sidebar-visited sidebar-wanted" onClick={() => changeTag('wanted')} title={`${visibleWanted} dans ta to-do list`} aria-label={`${visibleWanted} dans ta to-do list`}>
@@ -1335,7 +1340,7 @@ export default function App() {
           onTag={changeTag} onZone={changeZone} onTypes={changeTypes} onProts={changeProts} onClear={clearFilters} onClose={() => setFiltersOpen(false)} />
       )}
       {welcomeOpen && !place && <Welcome onClose={closeWelcome} />}
-      {cheer && <div className={`cheer ${cheer.big ? 'is-big' : ''}`} role="status" key={cheer.title + visited.length}><span className="cheer-ico">{cheer.big ? <Icon name="trophy" size={18} /> : <Icon name="check" size={16} stroke={3} />}</span><span><strong>{cheer.title}</strong><small>{cheer.text}</small></span></div>}
+      {cheer && <div className={`cheer ${cheer.big ? 'is-big' : ''}`} role="status" key={cheer.title + visited.length}><span className="cheer-ico">{cheer.big ? <Icon name="trophy" size={18} /> : cheer.type ? <TypeIcon name={cheer.type} size={22} mono="var(--green-500)" /> : <Icon name="check" size={16} stroke={3} />}</span><span className="cheer-txt"><strong>{cheer.title}</strong><small>{cheer.text}</small></span>{cheer.region && <span className="cheer-flag"><TerritoryFlag region={cheer.region} /></span>}</div>}
       {place && desktop && <div className="guide-backdrop" onClick={close} aria-hidden="true" />}
       {place && <Suspense fallback={<div className="guide-loading" aria-busy="true" />}><Guide key={place.id} place={place} onClose={close} variant="modal" /></Suspense>}
       {account && <AccountPage visited={visited} wanted={wanted} onClose={() => setAccount(false)} onOpen={(id) => { setAccount(false); open(id); }} />}

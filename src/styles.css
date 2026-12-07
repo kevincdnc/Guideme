@@ -40,6 +40,8 @@
   --y-500: #ffb900;
   --y-700: #b98200;
   --y-900: #6b4b00;
+  /* Onglets de section de la fiche (Le récit, Dates clés…) */
+  --nav-chip-h: 38px;
   /* Médailles (bloc « Ce qui le rend unique ») : palette illustrative hors gamme produit, reprise de la version d'origine.
      Par niveau : médaille, halo, bord, label, nuance foncée, lien, fond */
   --medal-or: #ffb900; --medal-or-glow: #ffc52e; --medal-or-edge: #e0a100; --medal-or-label: #e0a100; --medal-or-deep: #b86e00; --medal-or-ink: #8a4b05; --medal-or-tint: #fff3d6;
@@ -1770,14 +1772,14 @@ h1, h2, h3, h4, .gm-pop-name, .funfact strong, .lh-id-name { letter-spacing: var
    « Déjà visité » v3 : coche (0–0,34 s) → tampon un peu après (0,45 s)
    Le tampon tombe, frappe, puis s'enfonce avec la carte (même timing) et remonte avec elle.
    ===================================================================== */
-.pc-stamp.is-new { animation: stampV3 .8s linear .45s both !important; }
+.pc-stamp.is-new { animation: stampV3 .8s linear .25s both !important; }
 @keyframes stampV3 {
   0%   { transform: rotate(-8deg) scale(1.3);  opacity: 0;   animation-timing-function: cubic-bezier(.5,0,.9,.5); }
   35%  { transform: rotate(-8deg) scale(1);    opacity: .78; animation-timing-function: cubic-bezier(.25,.6,.35,1); }
   52%  { transform: rotate(-8deg) scale(.965); opacity: .7;  animation-timing-function: cubic-bezier(.45,0,.35,1); }
   100% { transform: rotate(-8deg) scale(1);    opacity: .62; }
 }
-.place-card:has(.pc-stamp.is-new) { animation: cardV3 .8s linear .45s both !important; }
+.place-card:has(.pc-stamp.is-new) { animation: cardV3 .8s linear .25s both !important; }
 @keyframes cardV3 {
   0%, 35% { transform: none; animation-timing-function: cubic-bezier(.25,.6,.35,1); }
   52%     { transform: scale(.988) translateY(1.5px); animation-timing-function: cubic-bezier(.45,0,.35,1); }
@@ -1863,7 +1865,7 @@ h1, h2, h3, h4, .gm-pop-name, .funfact strong, .lh-id-name { letter-spacing: var
   52%  { transform: rotate(-8deg) scale(.965); opacity: .7;  animation-timing-function: cubic-bezier(.45,0,.35,1); }
   100% { transform: rotate(-8deg) scale(1);    opacity: .62; }
 }
-.pc-stamp.is-new svg { animation: stampFadeIn .5s ease-out .45s both; }
+.pc-stamp.is-new svg { animation: stampFadeIn .5s ease-out .25s both; }
 @keyframes stampFadeIn { from { opacity: 0; } to { opacity: 1; } }
 
 /* ---------- Info-bulle de carte : rayons réduits, badges à droite du titre, pas de To-do si visité ---------- */
@@ -3325,8 +3327,8 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
   .idstrip-prot .prot-logo, .idstrip-prot .prot-logo svg { width: 17px; height: 17px; display: block; }
   /* compteur de photos : plus grand et lisible, mieux décollé du bord */
   .hero-pager { right: 10px !important; bottom: 10px !important; padding: 0 !important; opacity: 1 !important; transform: none !important; }
-  .hero-pager-count { min-width: 0; padding: var(--sp-6) var(--sp-12); font-size: var(--fs-md) !important; line-height: var(--lh-none) !important; }
-  .hero-pager-count small { font-size: var(--fs-md) !important; }
+  .hero-pager-count { min-width: 0; padding: var(--sp-6) var(--sp-12); font-size: var(--fs-sm) !important; line-height: var(--lh-none) !important; }
+  .hero-pager-count small { font-size: var(--fs-sm) !important; }
 }
 @media (max-width: 899px) { .idstrip { margin: var(--sp-12) 0 var(--sp-16) !important; } }
 
@@ -3809,8 +3811,8 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
 
 /* Message de réussite (pépite cochée, territoire complété) : bulle noire qui monte, style iOS */
 .cheer { position: fixed; z-index: 160; left: 50%; bottom: calc(24px + var(--safe-bottom, 0px)); transform: translateX(-50%); display: flex; align-items: center; gap: var(--sp-12); max-width: calc(100vw - 32px);
-  padding: var(--sp-12) var(--sp-16) var(--sp-12) var(--sp-12); background: var(--g-900); color: var(--g-0); box-shadow: var(--shadow-lg); animation: cheerIn 2.4s cubic-bezier(.32,.72,0,1) both; pointer-events: none; }
-.cheer.is-big { animation-duration: 3.6s; }
+  padding: var(--sp-12) var(--sp-16) var(--sp-12) var(--sp-12); background: var(--g-900); color: var(--g-0); box-shadow: var(--shadow-lg); animation: cheerIn 3.8s cubic-bezier(.32,.72,0,1) both; pointer-events: none; }
+.cheer.is-big { animation-duration: 4.6s; }
 .cheer-ico { flex: none; width: 36px; height: 36px; display: grid; place-items: center; background: var(--green-500); color: var(--g-0); }
 .cheer.is-big .cheer-ico { background: var(--y-500); color: var(--g-900); }
 .cheer strong { display: block; font: var(--fw-bold) var(--fs-lg)/var(--lh-tight) var(--font-title); }
@@ -4192,10 +4194,10 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
 
 /* Coche « visité » : animation pilotée par une classe explicite (.is-stamping) posée par la carte,
    sans dépendre de :has() (mal réévalué par Safari iOS quand on coche plusieurs cartes de suite) */
-.place-card.is-stamping .pc-stamp { animation: stampV3 .8s linear .45s both !important; }
-.place-card.is-stamping .pc-stamp svg { animation: stampFadeIn .5s ease-out .45s both; }
-.place-card.place-card.is-stamping { animation: cardV3 .8s linear .45s both !important; }
-.rail-wrap.is-list .sheet-list .place-card.place-card.is-stamping.is-stamping { animation: cardV3 .8s linear .45s both !important; }
+.place-card.is-stamping .pc-stamp { animation: stampV3 .8s linear .25s both !important; }
+.place-card.is-stamping .pc-stamp svg { animation: stampFadeIn .5s ease-out .25s both; }
+.place-card.place-card.is-stamping { animation: cardV3 .8s linear .25s both !important; }
+.rail-wrap.is-list .sheet-list .place-card.place-card.is-stamping.is-stamping { animation: cardV3 .8s linear .25s both !important; }
 .place-card.is-stamping .pc-flag--done.is-on.is-on { animation: todoRound .24s cubic-bezier(.3,.7,.3,1.2) both !important; }
 .place-card.is-stamping .pc-flag--done.is-on .pc-check-draw path { stroke-dasharray: 1; stroke-dashoffset: 1; animation: todoDraw .24s cubic-bezier(.4,0,.2,1) .1s forwards; }
 /* La coche cochée reste blanche, même si le doigt « survole » encore le bouton sur iPhone */
@@ -4266,7 +4268,6 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
   .side-filter.is-on { border-color: var(--g-900); }
   .side-filter .sheet-filter-n { position: absolute; top: -7px; right: -7px; min-width: 22px; height: 22px; padding: 0 var(--sp-6); border-radius: var(--r-md); display: grid; place-items: center; background: var(--y-500); color: var(--g-900); font: var(--fw-bold) var(--fs-sm) var(--font); border: 2px solid var(--g-0); }
   .side-actives { display: flex; align-items: flex-start; gap: var(--sp-12); padding: 0 var(--sp-8) var(--sp-4); }
-  .side-chips { flex: 1; min-width: 0; display: flex; flex-wrap: wrap; gap: var(--sp-6); }
   .side-actives .sidebar-status { margin: var(--sp-4) 0 0 auto !important; }
   .mf-chip { display: inline-flex; align-items: center; cursor: pointer; }
   .mf-chip svg:last-child { opacity: .7; }
@@ -4275,9 +4276,9 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
   .map-filters--desk .mf-chip { pointer-events: auto; box-shadow: var(--shadow-md); }
 
   /* Panneau de filtres : toute la colonne */
-  .mfilters--panel { flex: 1; min-height: 0; display: flex; flex-direction: column; background: var(--bg); animation: mfpIn .3s cubic-bezier(.32,.72,0,1) both; }
-  .mfilters--panel.is-out { animation: mfpOut .24s cubic-bezier(.32,.72,0,1) both; }
-  @keyframes mfpIn { from { opacity: 0; transform: translateX(-24px); } } @keyframes mfpOut { to { opacity: 0; transform: translateX(-24px); } }
+  .mfilters--panel { flex: 1; min-height: 0; display: flex; flex-direction: column; background: var(--bg); animation: mfpIn .32s cubic-bezier(.2,.8,.2,1) both; }
+  .mfilters--panel.is-out { animation: mfpOut .2s cubic-bezier(.4,0,1,1) both; pointer-events: none; }
+  @keyframes mfpIn { from { opacity: 0; transform: translateY(8px); } } @keyframes mfpOut { to { opacity: 0; transform: translateY(4px); } }
   .mfilters--panel .mf-head { display: grid; align-items: center; }
   .mfilters--panel .mf-head h2 { margin: 0; }
   .mfilters--panel .mf-close { width: 40px; height: 40px; border-radius: 50%; color: var(--g-900); display: grid; place-items: center; cursor: pointer; }
@@ -4285,9 +4286,6 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
   .mfilters--panel .mf-clear:disabled { color: var(--ink-3); text-decoration: none; opacity: .6; cursor: default; }
   .mfilters--panel .mf-body { flex: 1; overflow-y: auto; overscroll-behavior: contain; }
   .mfilters--panel .mf-actives { display: flex; flex-wrap: wrap; gap: var(--sp-6); margin-bottom: var(--sp-16); }
-  .mfilters--panel .mf-search { display: flex; align-items: center; gap: var(--sp-8); height: 44px; padding: 0 var(--sp-16); margin-bottom: var(--sp-16); border: 1px solid var(--line-2); border-radius: var(--r-md); background: var(--g-0); color: var(--ink-3); }
-  .mfilters--panel .mf-search input { flex: 1; min-width: 0; border: 0; outline: 0; background: none; font: var(--fw-regular) var(--fs-base) var(--font); color: var(--g-900); }
-  .mfilters--panel .mf-search:focus-within { border-color: var(--g-900); }
   .mfilters--panel .mf-label, .mfilters--panel .mf-sec h3 { text-transform: uppercase; }
   .mfilters--panel .mf-chips { display: flex; flex-wrap: wrap; }
   .mfilters--panel .mf-lists { display: flex; }
@@ -4345,7 +4343,7 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
 
 /* ---------- Ordinateur : accueil et filtres (maquette « Nav Web » / « Settings Web ») ---------- */
 @media (min-width: 900px) {
-  .side-hero { margin: 0; padding: var(--sp-40) var(--sp-8) 0; font: var(--fw-bold) var(--fs-3xl)/var(--lh-tight) var(--font-title); letter-spacing: var(--ls-tight); color: var(--g-900); }
+  .side-hero { margin: 0; padding: var(--sp-24) var(--sp-8) 0; font: var(--fw-bold) var(--fs-3xl)/var(--lh-tight) var(--font-title); letter-spacing: var(--ls-tight); color: var(--g-900); }
   .side-head { padding: var(--sp-24) var(--sp-8) var(--sp-4); }
   .side-title { font: var(--fw-regular) var(--fs-lg)/var(--lh-snug) var(--font); letter-spacing: 0; color: var(--g-500); }
   .side-title b { font: var(--fw-bold) var(--fs-lg) var(--font); color: var(--g-900); margin-right: var(--sp-4); }
@@ -4381,3 +4379,39 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
 /* Mini-carte : boutons de zoom stylés comme le reste (et non le style MapLibre par défaut) */
 .minimap .maplibregl-ctrl-group:not(:empty) { font-family: var(--font); background: var(--g-0); box-shadow: var(--shadow-md); }
 .minimap .maplibregl-ctrl-group button + button { border-top: 1px solid var(--line); }
+
+/* Bulle « visité » : icône du type de spot en blanc dans un rond vert, texte, drapeau du pays ; aérée, adaptée au mobile */
+.cheer { gap: var(--sp-16); padding: var(--sp-12) var(--sp-16) var(--sp-12) var(--sp-12); min-width: 0; max-width: min(440px, calc(100vw - 32px)); }
+.cheer-ico { width: 44px; height: 44px; border-radius: var(--r-round) !important; color: var(--g-0); }
+.cheer-txt { flex: 1 1 auto; min-width: 0; }
+.cheer strong { font-size: var(--fs-base); line-height: var(--lh-snug); }
+.cheer small { margin-top: var(--sp-4); line-height: var(--lh-snug); }
+.cheer-flag { flex: none; display: grid; place-items: center; width: 40px; height: 28px; }
+.cheer-flag .terr-flag { width: 100%; height: 100%; object-fit: contain; display: block; border-radius: var(--r-2xs); }
+
+/* ===== Ordinateur : colonne et panneau de filtres ===== */
+@media (min-width: 900px) {
+  /* Boutons to-do / visitées sous le titre : marges haut et bas réduites */
+  .sidebar-status .sidebar-visited, .sidebar-status .sidebar-visited:hover { height: auto; padding-top: calc(var(--sp-6) / 2) !important; padding-bottom: calc(var(--sp-6) / 2) !important; }
+  /* Ligne to-do / visitées : 25 % d'espace en moins au-dessus et en dessous */
+  .side-actives { margin-top: calc(var(--sp-2) * -1); padding-bottom: 0; }
+  .side-actives .sidebar-status { margin-top: 0 !important; }
+  .side-actives + .sidebar-list { padding-top: var(--sp-4); }
+  /* Titre « Filtrer » : à la hauteur de « Connais-tu vraiment le Finistère ? », un cran moins gras */
+  .mfilters--panel .mf-head { padding-top: calc(var(--sp-20) - var(--sp-2)); }
+  .mfilters--panel .mf-head h2 { font-weight: var(--fw-semibold) !important; line-height: var(--lh-none); }
+  /* « Effacer les filtres » : noir, graisse moyenne ; gris tant qu'aucun filtre n'est choisi */
+  .mfilters--panel .mf-clear, .mfilters--panel .mf-clear:not(:disabled) { font-weight: var(--fw-medium) !important; color: var(--g-900) !important; text-decoration: underline; text-decoration-color: var(--g-300) !important; opacity: 1; }
+  .mfilters--panel .mf-clear:not(:disabled):hover { text-decoration-color: currentColor !important; }
+  .mfilters--panel .mf-clear:disabled { color: var(--g-400) !important; text-decoration: none; opacity: 1; }
+  /* Retour à l'accueil de la colonne : apparition douce, sans saut */
+  .sidebar > .side-hero, .sidebar > .side-head, .sidebar > .side-actives, .sidebar > .sidebar-list, .sidebar > .sidebar-scroll { animation: sideIn .32s cubic-bezier(.2,.8,.2,1) both; }
+  @keyframes sideIn { from { opacity: 0; transform: translateY(6px); } }
+}
+@media (min-width: 900px) and (prefers-reduced-motion: reduce) { .sidebar > * { animation: none !important; } }
+
+/* ===== Mobile et web : tailles communes décidées ===== */
+/* Bouton Filtrer : 40 px partout, comme les tags */
+.sheet-filter, .side-filter { height: var(--tag-h) !important; }
+/* Onglets de la fiche (Le récit, Dates clés…) : 38 px partout */
+.guide .nav-chip { height: var(--nav-chip-h); display: inline-flex; align-items: center; padding-top: 0; padding-bottom: 0; }
