@@ -4365,3 +4365,19 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
 
   .mfilters--panel .mf-foot { display: none; }
 }
+
+/* ===== Mobile et web : mêmes détails visuels (seules la mise en page et l'UX diffèrent) ===== */
+/* Bouton Filtrer : même arrondi que les tags, pastille noire du nombre de filtres actifs */
+.sheet-filter, .side-filter { border-radius: var(--r-sm) !important; }
+.sheet-filter-n, .side-filter .sheet-filter-n { background: var(--g-900) !important; color: var(--g-0) !important; }
+/* Libellés de section des filtres : 12 px, capitales espacées, gris */
+.mf-label, .mf-sec h3, .mfilters--panel .mf-label, .mfilters--panel .mf-sec h3 { font: var(--fw-semibold) var(--fs-sm) var(--font) !important; letter-spacing: var(--ls-caps) !important; color: var(--g-500) !important; }
+/* Boutons to-do / visité des cartes de lieu : même gris au repos */
+.pc-flag:not(.is-on) { color: var(--g-500); }
+/* Texte de lecture des fiches : même couleur */
+.guide .para { color: var(--g-700); }
+/* Chiffres clés : surtitre lisible (11 px) partout */
+.guide .section .keyfigs.keyfigs .keyfig-kicker { font-size: var(--fs-xs); }
+/* Mini-carte : boutons de zoom stylés comme le reste (et non le style MapLibre par défaut) */
+.minimap .maplibregl-ctrl-group:not(:empty) { font-family: var(--font); background: var(--g-0); box-shadow: var(--shadow-md); }
+.minimap .maplibregl-ctrl-group button + button { border-top: 1px solid var(--line); }

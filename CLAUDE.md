@@ -20,3 +20,23 @@
   ni la présenter comme un fait. La garder en anecdote ou en légende (`legends`, selon le plus approprié),
   avec ce qu'on en sait vraiment dans le champ `truth` ou dans le texte (« selon la tradition »,
   « d'après l'hypothèse de… »), et sa source.
+
+## Design system (interface web et mobile)
+
+- **Source unique** : les tokens en tête de `src/styles.css` (bloc `:root`) — couleurs (`--g-*`, `--y-*`,
+  `--green-*`, `--blue-*`, `--red-*`), tailles de texte `--fs-*`, interlignages `--lh-*`, graisses `--fw-*`,
+  espacements de lettres `--ls-*`, espacements `--sp-*` (grille de 4 px), rayons `--r-*`, ombres `--shadow-*`,
+  tags `--tag-h` / `--tag-fs` / `--tag-r`, médailles `--medal-*` (palette illustrative à part).
+- **Modifier le design system à l'oral** : quand on demande « texte courant en 15 px », « rayon des cartes
+  plus grand », « jaune un peu plus chaud »… on change la valeur du token concerné, et tout le produit suit.
+  Toujours dire quel token a changé et où il est utilisé.
+- **Réutiliser avant de créer** : un nouvel écran se construit avec les composants existants (tag, bouton,
+  carte de lieu, en-tête de panneau, libellé de section…) et les tokens. Pas de nouvelle variante de taille,
+  de couleur ou d'arrondi sans l'avoir proposée et fait valider. Une valeur vraiment nouvelle devient d'abord
+  un token dans `:root`.
+- **Pas de valeur en dur ni de pixel à virgule** hors des tokens : le contrôle `npm run ds:check` (lancé à
+  chaque `npm run build`) bloque toute nouvelle valeur en dur. Les exceptions historiques assumées sont
+  listées dans `design/ds-baseline.json` ; après en avoir corrigé, `npm run ds:baseline` met la liste à jour.
+  Ne jamais y ajouter une valeur pour contourner le contrôle.
+- **Web et mobile** : mêmes composants et mêmes détails visuels (couleurs, pastilles, tailles, rayons) ;
+  seules la mise en page et l'UX propres à chaque support diffèrent (l'UX mobile est travaillée : ne pas la casser).
