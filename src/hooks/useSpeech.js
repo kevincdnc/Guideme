@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { prononce } from '../lib/prononciation.js';
 
 // Lecture audio d'une fiche avec la synthèse vocale du navigateur (Web Speech API).
 // Le texte est lu bloc par bloc : on sait ainsi quel paragraphe surligner,
@@ -21,11 +22,26 @@ function pickVoice(voices) {
   return pool.find((v) => v.localService) || pool[0];
 }
 
+// Voix du conteur (légendes) : une voix d'homme si l'appareil en propose une, plus grave et plus lente,
+// pour un récit au coin du feu. Les voix du navigateur ne savent pas imiter un accent : on joue sur le timbre et le rythme.
+const MALE = [/thomas/i, /henri/i, /paul/i, /nicolas/i, /daniel/i, /jacques/i, /antoine/i, /mathieu/i, /gr[ée]goire/i, /\bmale\b|homme|masculin/i];
+function pickConteur(voices, fallback) {
+  const fr = voices.filter((v) => /^fr(-|_|$)/i.test(v.lang));
+  for (const re of [/natural|neural|premium|enhanced/i, /./]) {
+    const v = fr.find((x) => MALE.some((m) => m.test(x.name)) && re.test(x.name));
+    if (v) return v;
+  }
+  return fallback;
+}
+// Profils de lecture : guide (ton neutre) et conteur (légendes)
+const PROFILES = { guide: { pitch: 1, rate: 1 }, conteur: { pitch: 0.72, rate: 0.86 } };
+
 export function useSpeech(blocks) {
   const [state, setState] = useState('idle'); // idle | playing | paused
   const [index, setIndex] = useState(0);
   const [rate, setRate] = useState(1);
   const [voice, setVoice] = useState(null);
+  const [conteur, setConteur] = useState(null);
   const [error, setError] = useState(null);
   const indexRef = useRef(0);
   const rateRef = useRef(1);
@@ -34,7 +50,7 @@ export function useSpeech(blocks) {
 
   useEffect(() => {
     if (!supported) return;
-    const load = () => setVoice(pickVoice(window.speechSynthesis.getVoices()));
+    const load = () => { const all = window.speechSynthesis.getVoices(); const v = pickVoice(all); setVoice(v); setConteur(pickConteur(all, v)); };
     load();
     window.speechSynthesis.addEventListener?.('voiceschanged', load);
     return () => window.speechSynthesis.removeEventListener?.('voiceschanged', load);
@@ -52,10 +68,14 @@ export function useSpeech(blocks) {
     setIndex(i);
     setS('playing');
     setError(null);
-    const u = new SpeechSynthesisUtterance(blocks[i].text);
+    const b = blocks[i];
+    const prof = PROFILES[b.voice] || PROFILES.guide;
+    const u = new SpeechSynthesisUtterance(prononce(b.text));
     u.lang = 'fr-FR';
-    if (voice) u.voice = voice;
-    u.rate = rateRef.current;
+    const v = b.voice === 'conteur' ? conteur : voice;
+    if (v) u.voice = v;
+    u.rate = rateRef.current * prof.rate;
+    u.pitch = prof.pitch;
     u.onend = () => {
       if (token !== tokenRef.current || stateRef.current !== 'playing') return;
       speakFrom(i + 1);
@@ -67,7 +87,7 @@ export function useSpeech(blocks) {
       setS('idle');
     };
     synth.speak(u);
-  }, [blocks, voice]);
+  }, [blocks, voice, conteur]);
 
   const play = useCallback((i) => speakFrom(typeof i === 'number' ? i : indexRef.current), [speakFrom]);
 

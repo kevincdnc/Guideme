@@ -4438,3 +4438,10 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
 .pc-records svg path:not([fill]) { fill: none !important; stroke: currentColor !important; }
 /* sur les photos des cartes mobiles (fond sombre) : jaune vif */
 .rail-wrap .rail .place-card .pc-records, .rail-wrap .rail .place-card .pc-records svg { color: var(--y-500) !important; }
+
+/* ===== Légendes : écoute par la voix du conteur ===== */
+.lg-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-4) var(--sp-20); }
+.lg-listen { display: inline-flex; align-items: center; gap: var(--sp-6); margin-top: var(--sp-2); padding: var(--sp-8) 0; border: 0; background: none; font: var(--fw-semibold) var(--fs-base) var(--font); color: var(--lg-accent); opacity: .8; cursor: pointer; }
+.lg-listen:hover { opacity: 1; }
+/* passage lu : même surlignage que les paragraphes du récit */
+.lg-card .is-reading { background: color-mix(in srgb, var(--lg-accent) 12%, transparent); box-shadow: 0 0 0 var(--sp-6) color-mix(in srgb, var(--lg-accent) 12%, transparent); border-radius: var(--r-xs); transition: background .25s, box-shadow .25s; }

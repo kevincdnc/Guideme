@@ -40,6 +40,15 @@ function buildBlocks(place) {
       });
     }
   });
+  // Légendes & contes : lus par la voix du conteur ; « Le fin mot » revient à la voix du guide
+  (place.legends || []).forEach((l, li) => {
+    l.paragraphs.forEach((p, j) => {
+      const intro = j === 0 ? `${li === 0 ? 'Légendes et contes. ' : ''}${l.kind || 'Légende'}. ${l.title}${/[?!.…]$/.test(l.title) ? '' : '.'} ` : '';
+      blocks.push({ id: `lg-${li}-${j}`, section: 'legendes', label: l.title, text: intro + p, voice: 'conteur' });
+    });
+    if (l.quote?.translation) blocks.push({ id: `lg-${li}-q`, section: 'legendes', label: l.title, text: l.quote.translation, voice: 'conteur' });
+    if (l.truth) blocks.push({ id: `lg-${li}-truth`, section: 'legendes', label: l.title, text: `Le fin mot. ${l.truth}` });
+  });
   return blocks;
 }
 
@@ -343,8 +352,12 @@ function Address({ place }) {
 // Légendes & contes : récits transmis (tradition orale, chansons, croyances), séparés des faits historiques.
 // Chaque récit : kind, title, paragraphs[], quote? { text, lang, translation }, teller, truth? (le fin mot), source { label, url }
 // premium: true = prévu pour une future offre payante (aucun verrou pour l'instant)
-function LegendCard({ legend, linkify }) {
+function LegendCard({ legend, li, linkify, currentId, onListen }) {
   const [open, setOpen] = useState(false);
+  // récit en cours de lecture : la légende s'ouvre, le paragraphe lu est surligné
+  const reading = currentId?.startsWith(`lg-${li}-`);
+  useEffect(() => { if (reading) setOpen(true); }, [reading]);
+  const rd = (k) => ({ 'data-block': `lg-${li}-${k}`, className: currentId === `lg-${li}-${k}` ? 'is-reading' : undefined });
   const [first, ...rest] = legend.paragraphs;
   // Illustration (fichiers dans public/photos/legendes/, avec une version 720 px « -720 » pour le mobile)
   const base = import.meta.env.BASE_URL || '/';
@@ -364,16 +377,16 @@ function LegendCard({ legend, linkify }) {
       <div className="lg-body">
       <span className="lg-kind"><Icon name="tLegende" size={13} />{legend.kind || 'Légende'}</span>
       <h3 className="lg-title">{legend.title}</h3>
-      <p className="lg-para lg-para--first">{linkify(first)}</p>
-      {open && rest.map((p, i) => <p key={i} className="lg-para">{linkify(p)}</p>)}
+      <p {...rd(0)} className={`lg-para lg-para--first ${rd(0).className || ''}`}>{linkify(first)}</p>
+      {open && rest.map((p, i) => <p key={i} {...rd(i + 1)} className={`lg-para ${rd(i + 1).className || ''}`}>{linkify(p)}</p>)}
       {open && legend.quote && (
-        <blockquote className="lg-quote">
+        <blockquote {...rd('q')} className={`lg-quote ${rd('q').className || ''}`}>
           <p lang={legend.quote.lang || undefined}>« {legend.quote.text} »</p>
           {legend.quote.translation && <footer>{legend.quote.translation}</footer>}
         </blockquote>
       )}
       {open && legend.truth && (
-        <aside className="lg-truth"><span className="lg-truth-ico"><Icon name="bulb" size={16} /></span><div><strong>Le fin mot</strong><p>{linkify(legend.truth)}</p></div></aside>
+        <aside {...rd('truth')} className={`lg-truth ${rd('truth').className || ''}`}><span className="lg-truth-ico"><Icon name="bulb" size={16} /></span><div><strong>Le fin mot</strong><p>{linkify(legend.truth)}</p></div></aside>
       )}
       {open && (
         <p className="lg-teller">
@@ -381,23 +394,26 @@ function LegendCard({ legend, linkify }) {
           {legend.source && <>{legend.teller ? ' · ' : ''}<a href={legend.source.url} target="_blank" rel="noopener noreferrer">{legend.source.label}<Icon name="external" size={12} /></a></>}
         </p>
       )}
-      {(rest.length > 0 || legend.quote || legend.truth || legend.teller) && (
-        <button className="lg-more" onClick={() => setOpen((v) => !v)} aria-expanded={open}>
-          {open ? 'Refermer le récit' : 'Lire la légende'}
-          <Icon name="chevron" size={14} style={{ transform: open ? 'rotate(-90deg)' : 'rotate(90deg)' }} />
-        </button>
-      )}
+      <div className="lg-actions">
+        {(rest.length > 0 || legend.quote || legend.truth || legend.teller) && (
+          <button className="lg-more" onClick={() => setOpen((v) => !v)} aria-expanded={open}>
+            {open ? 'Refermer le récit' : 'Lire la légende'}
+            <Icon name="chevron" size={14} style={{ transform: open ? 'rotate(-90deg)' : 'rotate(90deg)' }} />
+          </button>
+        )}
+        {onListen && <button className="lg-listen" onClick={onListen}><Icon name="headphones" size={14} /> Écouter le conteur</button>}
+      </div>
       </div>
     </article>
   );
 }
-function Legends({ items, linkify }) {
+function Legends({ items, linkify, currentId, onListen }) {
   if (!items?.length) return null;
   return (
     <section id="sec-legendes" data-nav="legendes" className="section legends" data-chap="Légendes & contes">
-      <div className="section-head"><h2>Légendes & contes</h2></div>
+      <div className="section-head"><h2>Légendes & contes</h2>{onListen && <div className="anec-ctrls"><button className="listen-btn" onClick={() => onListen(0)}><Icon name="headphones" size={15} /> Écouter</button></div>}</div>
       <p className="lg-intro">Ce que l'on raconte ici depuis des générations : des récits transmis de bouche à oreille, recueillis par les érudits du Cap Sizun. Pas de l'histoire prouvée, mais l'âme du lieu.</p>
-      <div className="lg-list">{items.map((l) => <LegendCard key={l.title} legend={l} linkify={linkify} />)}</div>
+      <div className="lg-list">{items.map((l, li) => <LegendCard key={l.title} legend={l} li={li} linkify={linkify} currentId={currentId} onListen={onListen ? () => onListen(li) : null} />)}</div>
     </section>
   );
 }
@@ -1327,7 +1343,7 @@ export default function Guide({ place: lite, onClose, variant = 'panel' }) {
         ))}
 
         {/* 6 bis. Légendes & contes (récits transmis, à part des faits) */}
-        <Legends items={place.legends} linkify={linkify} />
+        <Legends items={place.legends} linkify={linkify} currentId={currentId} onListen={speech.supported ? (li) => readFrom(`lg-${li}-0`) : null} />
 
         {/* 7. Le saviez-vous ? */}
         <FunFact fact={place.funFact} className="funfact--flow" linkify={linkify} />
