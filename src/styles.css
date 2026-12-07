@@ -3935,7 +3935,7 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
 .wl-sp { flex: 1; min-height: 12px; }
 .wl-head { display: flex; align-items: center; justify-content: space-between; }
 .wl-logo { height: 22px; width: auto; display: block; }
-.wl-hello { display: inline-flex; align-items: center; gap: var(--sp-6); font: var(--fw-black) var(--fs-md) var(--font); color: var(--g-0); }
+.wl-hello { display: inline-flex; align-items: center; gap: var(--sp-6); font: var(--fw-black) var(--fs-base) var(--font); color: var(--g-0); }
 .wl-wave { display: inline-block; transform: rotate(-8deg); font-size: var(--fs-base); }
 .wl-hello img { width: auto; border-radius: var(--r-2xs); box-shadow: var(--shadow-sm); }
 .wl-title { margin: 0; font: var(--fw-black) var(--fs-5xl)/var(--lh-tight) var(--font-title); letter-spacing: var(--ls-tight); color: var(--g-0); }
@@ -4199,7 +4199,7 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
 @media (max-height: 700px) { .wl-lead { margin-top: var(--sp-20); } }
 @media (max-height: 620px) { .wl-lead { margin-top: var(--sp-16); } }
 @media (max-width: 899px) and (max-height: 620px) { .wl-lead { margin-top: var(--sp-12); } }
-.wl-hello img { height: 15px; }
+.wl-hello img { height: 17px; }
 .wl-steps { margin-bottom: calc(var(--sp-6) * -1); }
 
 /* Coche « visité » : animation pilotée par une classe explicite (.is-stamping) posée par la carte,
