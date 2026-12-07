@@ -40,6 +40,7 @@
   --y-500: #ffb900;
   --y-700: #c27c00; /* jaune des textes et icônes sur fond clair : ambre vif, 3,4:1 sur blanc (textes gras et icônes) */
   --y-900: #6b4b00;
+  --y-solid: #f0a000; /* jaune plein sous texte blanc (tag « Ma to-do list » actif) : un cran plus foncé que --y-500 */
   /* Onglets de section de la fiche (Le récit, Dates clés…) */
   --nav-chip-h: 38px;
   /* Médailles (bloc « Ce qui le rend unique ») : palette illustrative hors gamme produit, reprise de la version d'origine.
@@ -4478,4 +4479,18 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
   .mfilters--panel .mf-clear { transition: opacity .2s; }
   .mfilters--panel .mf-clear:disabled { opacity: 0 !important; visibility: hidden; }
   .mfilters--panel .mf-body > .mf-sec:first-child { margin-top: 0; }
+}
+
+/* Tag « Ma to-do list » actif : jaune plein un peu plus foncé, texte, nombre et étoile en blanc (comme les boutons to-do) */
+.mfilters .tag.mf-want.is-on, .mfilters--panel .tag.mf-want.is-on { background: var(--y-solid) !important; border-color: var(--y-solid) !important; color: var(--g-0) !important; }
+.mfilters .tag.mf-want.is-on .mf-n, .mfilters--panel .tag.mf-want.is-on .mf-n { color: var(--g-0) !important; opacity: .85; }
+.mfilters .tag.mf-want.is-on svg, .mfilters--panel .tag.mf-want.is-on svg { color: var(--g-0) !important; fill: var(--g-0) !important; stroke: var(--g-0) !important; }
+
+/* Mini-cartes : l'étoile « to-do » se plante avec la même animation que dans la pop-over de la carte */
+.place-card .pc-flag--want.is-on svg { animation: flagPlant .5s cubic-bezier(.3,1.5,.5,1) both !important; transform-origin: 25% 90%; }
+
+/* Desktop : la pop-over d'un lieu sélectionné apparaît en fondu, une fois la carte arrivée */
+@keyframes gmPopIn { from { opacity: 0; translate: 0 -6px; } to { opacity: 1; translate: 0 0; } }
+@media (min-width: 900px) {
+  .gm-marker.is-pop.is-pop-in .gm-marker-label { animation: gmPopIn .2s cubic-bezier(.2,.8,.2,1) both; }
 }

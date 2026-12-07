@@ -435,7 +435,8 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       } else {
         // Ordinateur : pin à 30 % du haut de la carte, la pop-over s'ouvre toujours dessous, centrée sous le pin
         const h = m.getContainer().clientHeight;
-        m.flyTo({ center: coords, zoom, padding: { left: 0, right: 0, ...(padding || {}), top: 0, bottom: Math.round(h * 0.4) }, speed: 1.2, essential: true });
+        // glissement court et régulier (pas de « vol » en arc : moins de tuiles à recharger, pas d'à-coups)
+        m.easeTo({ center: coords, zoom, padding: { left: 0, right: 0, ...(padding || {}), top: 0, bottom: Math.round(h * 0.4) }, duration: 550, easing: (t) => 1 - (1 - t) ** 3, essential: true });
       }
     },
     flyTo(coords, zoom = 11.5) {
@@ -1017,13 +1018,22 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     // Sélection (clic sur une mini-carte ou un repère) : l'info-bulle s'ouvre, une fois la carte arrivée
     const el = selectedId && markers.current[selectedId]?.getElement();
     if (!el || !el.classList.contains('is-available')) return undefined;
-    const t = setTimeout(() => {
-      el.dispatchEvent(new Event('mouseenter')); // charge la photo
-      if (window.innerWidth >= 900) el.classList.add('pop-below'); // ordinateur : toujours sous le pin (placé à 30 % du haut)
+    const desk = window.innerWidth >= 900;
+    // la photo se charge dès le clic, pendant que la carte glisse
+    if (desk) el.dispatchEvent(new Event('mouseenter'));
+    let done = false;
+    const open = () => {
+      if (done) return; done = true;
+      if (!desk) el.dispatchEvent(new Event('mouseenter')); // charge la photo
+      if (desk) el.classList.add('pop-below', 'is-pop-in'); // ordinateur : toujours sous le pin (placé à 30 % du haut), en fondu
       el.classList.add('is-pop');
       map.current?.__syncPins?.();
-    }, window.innerWidth < 900 ? 30 : 650); // mobile : la pop-over s'ouvre dès le toucher
-    return () => clearTimeout(t);
+    };
+    // ordinateur : on ouvre quand la carte est arrivée (rien ne bouge sous la pop-over) ; mobile : dès le toucher
+    const m1 = map.current;
+    if (desk) m1?.once('moveend', open);
+    const t = setTimeout(open, desk ? 700 : 30);
+    return () => { clearTimeout(t); m1?.off('moveend', open); el.classList.remove('is-pop-in'); };
   }, [selectedId]);
 
   // Une autre info-bulle survolée, ou un clic sur le fond de carte : on referme celle de la sélection
