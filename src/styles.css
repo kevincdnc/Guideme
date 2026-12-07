@@ -1664,7 +1664,7 @@ img { display: block; max-width: 100%; }
 
 /* ---------- Popovers compte / progression : par-dessus les contrôles de la carte, qui s'effacent ---------- */
 @media (min-width: 900px) {
-  .brand-bar .progress-menu, .brand-bar .profile-menu { left: 496px !important; }
+  .brand-bar .progress-menu, .brand-bar .profile-menu { left: 492px !important; }
   .map-tools { transition: opacity .15s ease; }
 }
 
@@ -4377,7 +4377,7 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
   .mf-chip { display: inline-flex; align-items: center; cursor: pointer; }
   .mf-chip svg:last-child { opacity: .7; }
   .mf-chip .tag-zone-flag { width: 20px !important; }
-  .map-filters--desk { position: fixed; z-index: 20; top: 14px; right: 80px; display: flex; flex-wrap: wrap; gap: var(--sp-6); pointer-events: none; }
+  .map-filters--desk { position: fixed; z-index: 20; top: var(--sp-12); right: 80px; display: flex; flex-wrap: wrap; gap: var(--sp-6); pointer-events: none; }
   .map-filters--desk .mf-chip { pointer-events: auto; box-shadow: var(--shadow-md); }
 
   /* Panneau de filtres : toute la colonne */
@@ -5056,4 +5056,13 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
   .acc-hero-pct { font-size: var(--fs-5xl); }
   .acc-hero-pct small { font-size: var(--fs-xl); }
   .acc-minis .acc-tile b { font-size: var(--fs-3xl); }
+}
+
+/* Mon compte : onglets à la hauteur des tags (40 px, 48 px avec le fond) ; bloc Penn-ar-Bed : contour 1 px, 8 px entre drapeau et % */
+.acc-tabs button { height: var(--tag-h); }
+.acc-hero { border-width: 1px; }
+.acc-hero .acc-ring-in { gap: var(--sp-8); }
+/* Ordinateur : pop-overs du profil et de la progression au-dessus des filtres actifs de la carte, alignés sur eux (12 px du haut) */
+@media (min-width: 900px) {
+  .sidebar:has(.brand-bar .profile-menu, .brand-bar .progress-menu) { z-index: 25; }
 }
