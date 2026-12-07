@@ -3322,6 +3322,7 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
 /* Mobile : aperçu image de la carte, remplacé en fondu par la vraie carte */
 .map-preview { position: fixed; inset: 0; z-index: 1; overflow: hidden; background: #b8e0ff; pointer-events: none; transition: opacity .6s ease; }
 .map-preview.is-gone { opacity: 0; }
+.map-preview--desk { background: var(--map-sea); }
 .map-preview > img { position: absolute; max-width: none; user-select: none; }
 .map-preview-attrib { position: absolute; right: 8px; bottom: calc(var(--rail-h, 170px) + 6px); font: var(--fw-medium) var(--fs-micro)/var(--lh-none) var(--font); color: var(--ink-a40); }
 .map-preview-sky { position: absolute; inset: 0; }

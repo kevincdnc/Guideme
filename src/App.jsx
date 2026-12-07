@@ -670,9 +670,10 @@ function AccountPage({ visited, wanted, onClose, onOpen }) {
 // Mobile : aperçu image de la carte (public/map-preview.webp, scripts/build-map-preview.cjs), calé au pixel près
 // sur la vue d'ouverture. Affiché tout de suite ; la vraie carte, lourde, n'est chargée qu'au premier geste.
 // À la toute première visite, les nuages s'écartent sur l'aperçu (comme l'ouverture de la carte BD).
-function MapPreview({ gone }) {
-  const [r] = useState(() => previewRect(document.documentElement.clientWidth, window.innerHeight));
-  const [clouds] = useState(() => { try { const seen = localStorage.getItem('guideme:intro-seen') === '1'; localStorage.setItem('guideme:intro-seen', '1'); return !seen; } catch { return false; } });
+// Ordinateur (desk) : même principe, sans nuages, sous le loader et la popup d'accueil, jusqu'à ce que la carte soit prête.
+function MapPreview({ gone, desk = false }) {
+  const [r] = useState(() => previewRect(document.documentElement.clientWidth, window.innerHeight, desk));
+  const [clouds] = useState(() => { if (desk) return false; try { const seen = localStorage.getItem('guideme:intro-seen') === '1'; localStorage.setItem('guideme:intro-seen', '1'); return !seen; } catch { return false; } });
   const [out, setOut] = useState(false);
   useEffect(() => {
     if (!clouds) return undefined;
@@ -683,11 +684,11 @@ function MapPreview({ gone }) {
   }, [clouds]);
   const ready = () => { window.__gmPreviewReady = true; window.dispatchEvent(new Event('gm-preview-ready')); };
   return (
-    <div className={`map-preview ${gone ? 'is-gone' : ''}`} aria-hidden="true">
-      <img src={`${BASE}map-preview.webp`} alt="" fetchpriority="high" decoding="async" onLoad={ready} onError={ready}
+    <div className={`map-preview ${desk ? 'map-preview--desk' : ''} ${gone ? 'is-gone' : ''}`} aria-hidden="true">
+      <img src={`${BASE}${desk ? 'map-preview-desk' : 'map-preview'}.webp`} alt="" fetchpriority="high" decoding="async" onLoad={desk ? undefined : ready} onError={desk ? undefined : ready}
         style={{ left: r.left, top: r.top, width: r.width, height: r.height }} />
       {clouds && <div className={`map-preview-sky ${out ? 'is-out' : ''}`}>{[0, 1, 2, 3].map((i) => <img key={i} className={`pv-cloud pv-cloud--${i}`} src={`${BASE}cloud.svg`} alt="" />)}</div>}
-      <span className="map-preview-attrib">© OpenStreetMap</span>
+      {!desk && <span className="map-preview-attrib">© OpenStreetMap</span>}
     </div>
   );
 }
@@ -1203,6 +1204,7 @@ export default function App() {
     <div ref={appRef} className={`app ${place ? 'has-guide' : ''} ${tag === 'visited' ? 'is-visited-filter' : ''}`} style={{ '--panel-w': `${panelW}px` }}>
       {!LANDED_ON_PLACE && !LOADER_SEEN && !MOBILE_START && <BrandLoader />}
       {!desktop && !LANDED_ON_PLACE && !previewGone && <MapPreview gone={mapReady} />}
+      {desktop && !LANDED_ON_PLACE && !previewGone && markerSize === 'app' && <MapPreview desk gone={mapReady} />}
       {mapOn ? <Suspense fallback={<div className="map map--loading" aria-hidden="true" />}><MapView markerSize={desktop ? markerSize : 'bd'} onZoomChange={zoomStore.set} ref={mapRef} places={PLACES} selectedId={selected} onSelect={select} padding={padding} pois={selected ? getPlace(selected)?.pois : null} visibleIds={visible.map((p) => p.id)} visitedIds={visited} onToggleVisited={toggleVisited} wantedIds={wanted} onToggleWanted={toggleWanted} onOpenPlace={open} typeFilter={typeFilter} /></Suspense> : <div className="map map--loading" aria-hidden="true" />}
 
       {!desktop && !place && (
