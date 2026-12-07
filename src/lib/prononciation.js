@@ -15,7 +15,9 @@ const LEXIQUE = [
   [/\b(ville|cité) d'Ys\b/gi, "$1 d'Isse"],
   [/\bYs\b/g, 'Isse'],
   [/\bKer-Ys\b/g, 'Ker Isse'],
-  [/\bBigouden(s?)\b/g, 'Bigoudène$1'],
+  // Bigouden se dit « bigoudun » ; Bigoudène (au féminin) se lit déjà bien. Le (?![\wÀ-ÿ]) évite de couper « Bigoudène ».
+  [/\b([Bb])igouden(s?)(?![\wÀ-ÿ])/g, '$1igoudun$2'],
+  // Cap Sizun : « Sizun » se lit déjà « sizun », rien à corriger.
 ];
 
 export function prononce(text) {
