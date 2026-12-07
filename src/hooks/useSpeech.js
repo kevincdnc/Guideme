@@ -8,7 +8,7 @@ import { prononce } from '../lib/prononciation.js';
 const supported = typeof window !== 'undefined' && 'speechSynthesis' in window;
 
 // Voix françaises les plus naturelles selon les plateformes, par ordre de préférence.
-const PREFERRED = [/natural/i, /neural/i, /premium/i, /enhanced/i, /google/i, /audrey/i, /amélie|amelie/i, /thomas/i, /denise/i, /henri/i];
+const PREFERRED = [/natural/i, /online/i, /neural/i, /premium/i, /enhanced/i, /google/i, /audrey/i, /amélie|amelie/i, /thomas/i, /denise/i, /henri/i];
 
 function pickVoice(voices) {
   const fr = voices.filter((v) => /^fr(-|_|$)/i.test(v.lang));
@@ -34,7 +34,14 @@ function pickConteur(voices, fallback) {
   return fallback;
 }
 // Profils de lecture : guide (ton neutre) et conteur (légendes)
-const PROFILES = { guide: { pitch: 1, rate: 1 }, conteur: { pitch: 0.72, rate: 0.86 } };
+// Une hauteur trop basse rend les voix de synthèse métalliques : le conteur reste proche du naturel (0,92)
+// et c'est le rythme qui fait le conteur : plus lent, phrase par phrase, avec des silences.
+const PROFILES = {
+  guide: { pitch: 1, rate: 1, pause: 0, after: 0 },
+  conteur: { pitch: 0.92, rate: 0.88, pause: 450, after: 700 },
+};
+// Découpe en phrases (pour placer les silences du conteur)
+const sentences = (t) => t.split(/(?<=[.!?…»])\s+(?=[«A-ZÀ-ÖØ-Þ])/).filter(Boolean);
 
 export function useSpeech(blocks) {
   const [state, setState] = useState('idle'); // idle | playing | paused
@@ -70,23 +77,29 @@ export function useSpeech(blocks) {
     setError(null);
     const b = blocks[i];
     const prof = PROFILES[b.voice] || PROFILES.guide;
-    const u = new SpeechSynthesisUtterance(prononce(b.text));
-    u.lang = 'fr-FR';
     const v = b.voice === 'conteur' ? conteur : voice;
-    if (v) u.voice = v;
-    u.rate = rateRef.current * prof.rate;
-    u.pitch = prof.pitch;
-    u.onend = () => {
-      if (token !== tokenRef.current || stateRef.current !== 'playing') return;
-      speakFrom(i + 1);
+    const parts = prof.pause ? sentences(prononce(b.text)) : [prononce(b.text)];
+    const later = (ms, fn) => (ms ? setTimeout(fn, ms) : fn());
+    const say = (k) => {
+      const u = new SpeechSynthesisUtterance(parts[k]);
+      u.lang = 'fr-FR';
+      if (v) u.voice = v;
+      u.rate = rateRef.current * prof.rate;
+      u.pitch = prof.pitch;
+      u.onend = () => {
+        if (token !== tokenRef.current || stateRef.current !== 'playing') return;
+        if (k + 1 < parts.length) later(prof.pause, () => { if (token === tokenRef.current && stateRef.current === 'playing') say(k + 1); });
+        else later(prof.after, () => { if (token === tokenRef.current && stateRef.current === 'playing') speakFrom(i + 1); });
+      };
+      u.onerror = (e) => {
+        if (token !== tokenRef.current) return;
+        if (e.error === 'interrupted' || e.error === 'canceled') return;
+        setError("La lecture audio n'est pas disponible sur cet appareil. Vérifiez qu'une voix française est installée dans les réglages de synthèse vocale.");
+        setS('idle');
+      };
+      synth.speak(u);
     };
-    u.onerror = (e) => {
-      if (token !== tokenRef.current) return;
-      if (e.error === 'interrupted' || e.error === 'canceled') return;
-      setError("La lecture audio n'est pas disponible sur cet appareil. Vérifiez qu'une voix française est installée dans les réglages de synthèse vocale.");
-      setS('idle');
-    };
-    synth.speak(u);
+    say(0);
   }, [blocks, voice, conteur]);
 
   const play = useCallback((i) => speakFrom(typeof i === 'number' ? i : indexRef.current), [speakFrom]);
