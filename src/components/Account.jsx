@@ -101,13 +101,17 @@ function Conquest({ places, done, todo, visited, onShare }) {
             <strong>du Finistère conquis</strong>
             <span><em>{done.length}</em> pépite{done.length > 1 ? 's' : ''} visitée{done.length > 1 ? 's' : ''} sur {places.length}</span>
           </div>
-          <button className="acc-defi" onClick={onShare}><Icon name="share" size={16} />Défier mes amis</button>
+          <div className="acc-hero-btns">
+            <button className="acc-defi" onClick={() => onShare('defi')}><Icon name="trophy" size={16} />Défier mes amis</button>
+            <button className="acc-partage" onClick={() => onShare('share')}><Icon name="share" size={16} />Partager</button>
+          </div>
+          <p className="acc-rank"><Icon name="trophy" size={14} />Ton classement parmi les joueurs GuideMe arrive bientôt</p>
         </section>
         <section className="acc-mapcard"><MyMap visited={done} others={others} /><span className="acc-map-chip"><i className="acc-legend" />{done.length} pépite{done.length > 1 ? 's' : ''} cochée{done.length > 1 ? 's' : ''}</span></section>
         <div className="acc-minis">
           <div className="acc-tile acc-tile--done"><i><Icon name="check" size={16} stroke={2.8} /></i><b>{done.length}</b><small>visitée{done.length > 1 ? 's' : ''}</small></div>
           <div className="acc-tile acc-tile--want"><i><Icon name="star" size={16} stroke={2.2} /></i><b>{todo.length}</b><small>à faire</small></div>
-          <div className="acc-tile acc-tile--rest"><i><Icon name="pin" size={16} /></i><b>{rest}</b><small>à découvrir</small></div>
+          <div className="acc-tile acc-tile--rest"><i className="acc-eyes" aria-hidden="true">👀</i><b>{rest}</b><small>à découvrir</small></div>
         </div>
       </div>
       <section className="acc-sec">
@@ -176,7 +180,7 @@ function PlaceGrid({ list, kind, onOpen, onShare }) {
 }
 
 // Popup de partage : aperçu de l'image (post ou story) et partages classiques
-function ShareSheet({ stats, onClose }) {
+function ShareSheet({ stats, intent = 'share', onClose }) {
   const [format, setFormat] = useState('post');
   const [img, setImg] = useState({});
   const [msg, setMsg] = useState('');
@@ -189,7 +193,9 @@ function ShareSheet({ stats, onClose }) {
   useEffect(() => () => Object.values(img).forEach((u) => URL.revokeObjectURL(u)), []); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => { if (!msg) return undefined; const t = setTimeout(() => setMsg(''), 2600); return () => clearTimeout(t); }, [msg]);
   useEffect(() => { const k = (e) => { if (e.key === 'Escape') { e.stopPropagation(); onClose(); } }; window.addEventListener('keydown', k, true); return () => window.removeEventListener('keydown', k, true); }, [onClose]);
-  const text = `J'ai déjà conquis ${stats.pct} % du Finistère sur GuideMe.bzh 🏴 Et toi, combien de pépites du bout du monde connais-tu ?`;
+  const text = intent === 'defi'
+    ? `Je te défie ! J'ai déjà conquis ${stats.pct} % du Finistère sur GuideMe.bzh 🏴 Tu crois faire mieux ?`
+    : `J'ai déjà conquis ${stats.pct} % du Finistère sur GuideMe.bzh 🏴 Et toi, combien de pépites du bout du monde connais-tu ?`;
   const file = (f) => blobs.current[f] && new File([blobs.current[f]], `ma-conquete-guideme-${f}.png`, { type: 'image/png' });
   const download = (f) => {
     const u = img[f]; if (!u) return;
@@ -212,7 +218,7 @@ function ShareSheet({ stats, onClose }) {
       <div className="share-scrim" onClick={onClose} />
       <div className="share-box">
         <div className="share-head">
-          <h2>Partager ma conquête</h2>
+          <h2>{intent === 'defi' ? 'Défier mes amis' : 'Partager ma conquête'}</h2>
           <button className="acc-close" onClick={onClose} aria-label="Fermer"><Icon name="close" size={20} /></button>
         </div>
         <div className="seg seg--fill" role="tablist" aria-label="Format de l'image">
@@ -282,14 +288,14 @@ export default function AccountPage({ visited, wanted, tab: tab0 = 0, geoOn = fa
           </div>
         </header>
         <div className="acc-body" ref={body}>
-          {tab === 0 && <Conquest places={places} done={done} todo={todo} visited={visited} onShare={() => setShare(true)} />}
-          {tab === 1 && <PlaceGrid list={done} kind="done" onOpen={onOpen} onShare={() => setShare(true)} />}
+          {tab === 0 && <Conquest places={places} done={done} todo={todo} visited={visited} onShare={(k) => setShare(k)} />}
+          {tab === 1 && <PlaceGrid list={done} kind="done" onOpen={onOpen} onShare={() => setShare('share')} />}
           {tab === 2 && <PlaceGrid list={todo} kind="want" onOpen={onOpen} />}
           {tab === 3 && <Settings geoOn={geoOn} onGeo={onGeo} />}
           {tab !== 3 && <p className="acc-note">Ta progression est enregistrée sur cet appareil.</p>}
         </div>
       </div>
-      {share && <ShareSheet stats={stats} onClose={() => setShare(false)} />}
+      {share && <ShareSheet stats={stats} intent={share} onClose={() => setShare(false)} />}
     </div>
   );
 }

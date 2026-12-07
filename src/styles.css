@@ -5012,3 +5012,25 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
 }
 .acc-hero-herm { inset: auto var(--sp-20) var(--sp-16) auto; transform: rotate(-8deg); opacity: .07; }
 .acc-fam-head .acc-meter > span { background: var(--fam); }
+
+/* Ma conquête v3 : bloc plus haut, dégradé plus jaune vers le bas, Partager, police du logo pour les compteurs */
+.acc-mapcard { min-height: 400px; }
+.acc-hero { padding: var(--sp-40) var(--sp-32);
+  background: radial-gradient(60% 45% at 50% 40%, var(--g-0) 0%, transparent 100%), linear-gradient(180deg, var(--blue-50) 0%, var(--g-0) 38%, var(--y-50) 62%, var(--y-100) 85%, var(--y-200) 100%); border-color: var(--y-200); }
+.acc-hero::after { content: none; }
+.acc-hero-herm { color: var(--y-700); opacity: .12; }
+.acc-hero-pct, .acc-minis .acc-tile b { font-family: var(--font-brand); font-weight: var(--fw-regular); letter-spacing: 0; }
+.acc-hero-btns { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--sp-8); margin-top: var(--sp-8); }
+.acc-hero-btns .acc-defi { margin: 0; }
+.acc-partage { display: inline-flex; align-items: center; gap: var(--sp-8); height: var(--tag-h); padding: 0 var(--sp-16); border-radius: var(--tag-r); background: var(--g-0); border: 1px solid var(--line); color: var(--ink); font-size: var(--tag-fs); font-weight: var(--fw-semibold); box-shadow: var(--shadow-sm); }
+.acc-partage:hover { background: var(--g-50); }
+.acc-rank { display: inline-flex; align-items: center; gap: var(--sp-6); margin: 0; font-size: var(--fs-sm); color: var(--ink-3); }
+.acc-tile--rest { border-color: var(--blue-500); }
+.acc-tile--rest::before { background: radial-gradient(var(--white-a15) 1px, transparent 2px) 0 0 / var(--sp-12) var(--sp-12), linear-gradient(150deg, var(--blue-500) 0%, var(--blue-700) 100%); }
+.acc-tile--rest i.acc-eyes { background: var(--white-a15); font-style: normal; font-size: var(--fs-lg); line-height: var(--lh-none); }
+@media (max-width: 899px) {
+  .acc-mapcard { min-height: 0; }
+  .acc-hero { padding: var(--sp-32) var(--sp-20) var(--sp-24); }
+}
+.acc-rank { justify-content: center; text-align: center; }
+@media (max-width: 440px) { .acc-rank { font-size: var(--fs-xs); } }
