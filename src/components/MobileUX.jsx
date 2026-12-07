@@ -1,6 +1,6 @@
 // Expérience mobile simplifiée : popup d'accueil (règles du jeu), page de filtres plein écran,
 // filtres actifs posés sur la carte, ligne « X pépites… / Filtrer » du panneau du bas.
-import { useEffect, useId, useState } from 'react';
+import { useEffect, useId, useLayoutEffect, useRef, useState } from 'react';
 import { BrandMark } from './Brand.jsx';
 import Icon from './Icon.jsx';
 import TypeIcon from './TypeIcon.jsx';
@@ -179,6 +179,51 @@ export function SheetRow({ count, label, nActive, onOpen }) {
 }
 
 // ---------------------------------------------------------------------------------------------
+// Territoires : deux tags famille (Léon, Cornouaille). Un clic choisit la famille et déplie ses pays
+// juste en dessous, dans un bloc dont la pointe vise la famille ; un clic sur un pays affine (la famille
+// reste cerclée) ; re-cliquer le pays revient à la famille, re-cliquer la famille efface et replie.
+// sm : tags compacts (colonne ordinateur)
+// ---------------------------------------------------------------------------------------------
+export function TerrPicker({ zone, onZone, sm = false }) {
+  const fams = GRANDS_PAYS.filter((g) => g.pays.some((r) => r.ids.some((id) => PLACES.some((p) => p.id === id))));
+  const open = fams.find((g) => g.id === zone || g.pays.some((r) => r.id === zone)) || null;
+  const famRefs = useRef({});
+  const [ax, setAx] = useState(24);
+  useLayoutEffect(() => {
+    const el = open && famRefs.current[open.id];
+    if (el) setAx(el.offsetLeft + Math.min(el.offsetWidth / 2, 28) - 6);
+  }, [open?.id]);
+  const cls = `tag ${sm ? 'tag--sm ' : ''}tag--zone`;
+  return (
+    <div className="terr-pick">
+      <div className="terr-fams">
+        {fams.map((g) => {
+          const on = zone === g.id, part = open?.id === g.id && !on;
+          return (
+            <button key={g.id} ref={(el) => { famRefs.current[g.id] = el; }} className={`${cls} terr-fam ${on ? 'is-active' : ''} ${part ? 'is-part' : ''}`}
+              aria-pressed={on} aria-expanded={open?.id === g.id} onClick={() => onZone(open?.id === g.id && on ? null : g)}>
+              <span className="tag-zone-flag"><TerritoryFlag region={g} /></span>{g.label}
+            </button>
+          );
+        })}
+      </div>
+      {open && (
+        <div className="terr-subs" style={{ '--ax': `${ax}px` }}>
+          {open.pays.filter((r) => r.ids.some((id) => PLACES.some((p) => p.id === id))).map((r) => {
+            const on = zone === r.id;
+            return (
+              <button key={r.id} className={`${cls} ${on ? 'is-active' : ''}`} aria-pressed={on} onClick={() => onZone(on ? open : r)}>
+                <span className="tag-zone-flag"><TerritoryFlag region={r} /></span>{r.label}
+              </button>
+            );
+          })}
+        </div>
+      )}
+    </div>
+  );
+}
+
+// ---------------------------------------------------------------------------------------------
 // Page de filtres plein écran
 // ---------------------------------------------------------------------------------------------
 // panel : version ordinateur, dans la colonne de gauche (croix en haut à droite, Légendaires, recherche, toutes les distinctions)
@@ -231,18 +276,7 @@ export function FiltersPage({ tag, zone, types, prots, actives, count, visitedCo
         </section>
         <section className="mf-sec">
           <h3>Territoires</h3>
-          {/* Deux grandes familles (Léon, Cornouaille) ; en dessous, leurs pays pour affiner.
-              Un pays choisi garde sa famille mise en évidence : on reste « dans le Léon » */}
-          {GRANDS_PAYS.map((g) => {
-            const subs = g.pays.filter((r) => r.ids.some((id) => PLACES.find((p) => p.id === id)));
-            const inside = subs.some((r) => r.id === zone);
-            return (
-              <div key={g.id} className={`mf-family ${zone === g.id ? 'is-on' : ''} ${inside ? 'has-sub' : ''}`}>
-                {zoneChip(g, true)}
-                <div className="mf-subs">{subs.map((r) => zoneChip(r, false))}</div>
-              </div>
-            );
-          })}
+          <TerrPicker zone={zone} onZone={onZone} />
         </section>
         <section className="mf-sec">
           <h3>Distinctions</h3>

@@ -16,7 +16,7 @@ import { useVisited, useFavorites } from './hooks/useVisited.js';
 import { PLACES, TAGS, REGIONS, GRANDS_PAYS, getPlace, RANK } from './data/placesLight.js';
 import { TerritoryTile, TerritoryFlag } from './components/Territory.jsx';
 import { Logo, PROT_GROUPS, protKeysOf } from './components/Protections.jsx';
-import { Welcome, useWelcome, activeFilters, MapFilters, SheetRow, FiltersPage } from './components/MobileUX.jsx';
+import { Welcome, useWelcome, activeFilters, MapFilters, SheetRow, FiltersPage, TerrPicker } from './components/MobileUX.jsx';
 import { createPortal, flushSync } from 'react-dom';
 
 // Navigation par hash : #/ (carte) ou #/lieu/<id> (fiche)
@@ -1581,14 +1581,7 @@ export default function App() {
                 <button className={`tag tag--sm side-done ${tag === 'visited' ? 'is-active' : ''}`} aria-pressed={tag === 'visited'} onClick={() => changeTag(tag === 'visited' ? null : 'visited')}><Icon name="check" size={14} stroke={2.8} />Déjà visitées<em>{allVisited.length}</em></button>
               </div>
               <h3>Territoires</h3>
-              {GRANDS_PAYS.map((g) => (
-                <div key={g.id} className="lux-chips">
-                  <button className={`tag tag--sm tag--zone ${zone === g.id ? 'is-active' : ''}`} onClick={() => changeZone(zone === g.id ? null : g)}><span className="tag-zone-flag"><TerritoryFlag region={g} /></span>{g.label}</button>
-                  {g.pays.filter((r) => r.ids.some((id) => PLACES.find((p) => p.id === id))).map((r) => (
-                    <button key={r.id} className={`tag tag--sm ${r.flag ? 'tag--zone' : ''} ${zone === r.id ? 'is-active' : ''}`} onClick={() => changeZone(zone === r.id ? null : r)}>{r.flag && <span className="tag-zone-flag"><TerritoryFlag region={r} /></span>}{r.label}</button>
-                  ))}
-                </div>
-              ))}
+              <TerrPicker sm zone={zone} onZone={changeZone} />
               <h3>Types de pépites</h3>
               <div className="lux-chips">
                 <button className={`tag tag--sm ${legend ? 'is-active' : ''}`} onClick={() => setLegend(!legend)}><TypeIcon name="legende" size={14} />Légendaires</button>
@@ -1624,14 +1617,7 @@ export default function App() {
             <div className="lux-filters">
               <div className="lux-fhead"><p className="lux-kicker">Filtrer</p>{(zone || types.length || prots.length || legend) ? <button className="lux-clear" onClick={() => { changeZone(null); changeTypes([]); changeProts([]); setLegend(false); }}>Effacer les filtres</button> : null}</div>
               <h3>Territoires</h3>
-              {GRANDS_PAYS.map((g) => (
-                <div key={g.id} className="lux-chips">
-                  <button className={`tag tag--sm tag--zone ${zone === g.id ? 'is-active' : ''}`} onClick={() => changeZone(zone === g.id ? null : g)}><span className="tag-zone-flag"><TerritoryFlag region={g} /></span>{g.label}</button>
-                  {g.pays.filter((r) => r.ids.some((id) => PLACES.find((p) => p.id === id))).map((r) => (
-                    <button key={r.id} className={`tag tag--sm ${r.flag ? 'tag--zone' : ''} ${zone === r.id ? 'is-active' : ''}`} onClick={() => changeZone(zone === r.id ? null : r)}>{r.flag && <span className="tag-zone-flag"><TerritoryFlag region={r} /></span>}{r.label}</button>
-                    ))}
-                </div>
-              ))}
+              <TerrPicker sm zone={zone} onZone={changeZone} />
               <h3>Types de pépites</h3>
               <div className="lux-chips">
                 <button className={`tag tag--sm ${legend ? 'is-active' : ''}`} onClick={() => setLegend(!legend)}><TypeIcon name="legende" size={14} />Légendaires</button>
