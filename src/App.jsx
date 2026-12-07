@@ -1269,14 +1269,14 @@ export default function App() {
           {(visibleWanted > 0 || visibleVisited > 0) && (
             <div className="side-actives">
               <span className="sidebar-status">
-                {visibleWanted > 0 && tag !== 'wanted' && (
-                  <button className="sidebar-visited sidebar-wanted" onClick={() => changeTag('wanted')} title={`${visibleWanted} dans ta to-do list`} aria-label={`${visibleWanted} dans ta to-do list`}>
-                    {visibleWanted} to-do <Icon name="star" size={13} stroke={2.2} />
-                  </button>
-                )}
                 {visibleVisited > 0 && tag !== 'visited' && (
                   <button className="sidebar-visited" onClick={() => changeTag('visited')} title={`${visibleVisited} pépite${visibleVisited > 1 ? 's' : ''} visitée${visibleVisited > 1 ? 's' : ''}`} aria-label={`${visibleVisited} visitée${visibleVisited > 1 ? 's' : ''}`}>
                     {visibleVisited} visitée{visibleVisited > 1 ? 's' : ''} <Icon name="check" size={13} stroke={2.8} />
+                  </button>
+                )}
+                {visibleWanted > 0 && tag !== 'wanted' && (
+                  <button className="sidebar-visited sidebar-wanted" onClick={() => changeTag('wanted')} title={`${visibleWanted} dans ta to-do list`} aria-label={`${visibleWanted} dans ta to-do list`}>
+                    {visibleWanted} to-do <Icon name="star" size={13} stroke={2.2} />
                   </button>
                 )}
               </span>

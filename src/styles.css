@@ -4445,3 +4445,10 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
 .lg-listen:hover { opacity: 1; }
 /* passage lu : même surlignage que les paragraphes du récit */
 .lg-card .is-reading { background: color-mix(in srgb, var(--lg-accent) 12%, transparent); box-shadow: 0 0 0 var(--sp-6) color-mix(in srgb, var(--lg-accent) 12%, transparent); border-radius: var(--r-xs); transition: background .25s, box-shadow .25s; }
+
+/* Desktop : croix des filtres alignée sur l'avatar, compteurs visitées / to-do à gauche en 13 px */
+@media (min-width: 900px) {
+  .mfilters--panel .mf-head { gap: var(--sp-12); padding-right: var(--sp-12); }
+  .side-actives .sidebar-status { margin: 0 0 0 calc(var(--sp-8) * -1) !important; }
+  .sidebar-status .sidebar-visited { font-size: var(--fs-md); }
+}
