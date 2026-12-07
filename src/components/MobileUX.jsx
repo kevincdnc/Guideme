@@ -212,7 +212,7 @@ export function TerrPicker({ zone, onZone, sm = false }) {
 // ---------------------------------------------------------------------------------------------
 // Page de filtres plein écran
 // ---------------------------------------------------------------------------------------------
-// panel : version ordinateur, dans la colonne de gauche (croix en haut à droite, Légendaires, recherche, toutes les distinctions)
+// panel : version ordinateur, dans la colonne de gauche (croix en haut à droite, toutes les distinctions)
 export function FiltersPage({ tag, zone, types, prots, actives, count, visitedCount, wantedCount, onTag, onZone, onTypes, onProts, onClear, onClose, panel = false, legend = false, onLegend, protGroups }) {
   const [out, setOut] = useState(false);
   const leave = () => { setOut(true); setTimeout(onClose, 280); };
@@ -242,7 +242,6 @@ export function FiltersPage({ tag, zone, types, prots, actives, count, visitedCo
         <section className="mf-sec">
           <h3>Types de pépites</h3>
           <div className="mf-chips">
-            {panel && onLegend && <button className={`tag ${legend ? 'is-active' : ''}`} aria-pressed={legend} onClick={() => onLegend(!legend)}><TypeIcon name="legende" size={16} />Légendaires</button>}
             {TYPES.map((t) => {
               const on = types.includes(t.id);
               return <button key={t.id} className={`tag ${on ? 'is-active' : ''}`} aria-pressed={on} onClick={() => onTypes(toggle(types, t.id))}><TypeIcon name={t.type} size={16} />{t.label}</button>;

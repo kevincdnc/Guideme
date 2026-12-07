@@ -38,7 +38,7 @@
   --y-100: #ffefb8;
   --y-200: #ffe28a;
   --y-500: #ffb900;
-  --y-700: #b98200;
+  --y-700: #c27c00; /* jaune des textes et icônes sur fond clair : ambre vif, 3,4:1 sur blanc (textes gras et icônes) */
   --y-900: #6b4b00;
   /* Onglets de section de la fiche (Le récit, Dates clés…) */
   --nav-chip-h: 38px;
@@ -2020,7 +2020,7 @@ h1, h2, h3, h4, .sidebar .pc-body h3, .pc-body h3, .gm-pop-name, .funfact strong
   .map .gm-marker.is-available:hover .gm-pop-flag svg { width: 17px; height: 17px; }
   .map .gm-marker.is-available:hover .gm-pop-flag em { display: none !important; }
   .map .gm-pop-flag--want svg { fill: none; }
-  .map .gm-marker.is-available.is-wanted:hover .gm-pop-flag--want { background: var(--y-700) !important; border-color: var(--y-700) !important; color: var(--g-0) !important; }
+  .map .gm-marker.is-available.is-wanted:hover .gm-pop-flag--want { background: var(--flag-want) !important; border-color: var(--flag-want) !important; color: var(--g-0) !important; }
   .map .gm-marker.is-wanted .gm-pop-flag--want svg { fill: currentColor; }
   .map .gm-marker.is-available.is-visited:hover .gm-pop-flag--done { background: var(--green-500) !important; border-color: var(--green-500) !important; color: var(--g-0) !important; }
   .map .gm-marker.is-available.is-visited:hover .gm-pop-flag--want { display: none !important; }
@@ -4351,7 +4351,7 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
   .place-card.is-visited .pc-body h3, .place-card.is-visited .pc-title { color: var(--g-900); }
 
   .mfilters--panel .mf-head { grid-template-columns: 1fr auto 40px; gap: var(--sp-16); padding: var(--sp-32) var(--sp-16) var(--sp-8) var(--sp-20); border-bottom: 0; background: none; }
-  .mfilters--panel .mf-head h2 { font: var(--fw-bold) var(--fs-4xl) var(--font-title); letter-spacing: var(--ls-tight); }
+  .mfilters--panel .mf-head h2 { font: var(--fw-bold) var(--fs-3xl) var(--font-title); letter-spacing: var(--ls-tight); }
   .mfilters--panel .mf-clear { font: var(--fw-regular) var(--fs-base) var(--font); color: var(--g-500); }
   .mfilters--panel .mf-close { background: var(--g-0); border: 1px solid var(--line-2); }
   .mfilters--panel .mf-close:hover { background: var(--g-100); }
@@ -4420,3 +4420,21 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
 @media (min-width: 900px) {
   .map .gm-marker.is-available:hover .gm-marker-label, .map .gm-marker.is-available.is-pop .gm-marker-label { width: 336px !important; }
 }
+
+/* ===== Jaune unifié : un seul jaune pour les textes (--y-700), un seul pour les aplats to-do (--flag-want) ===== */
+/* Pop-over de la carte : bouton to-do coché du même jaune que sur les cartes de lieu */
+.map .gm-marker.is-wanted .gm-pop-flag--want, .map .gm-marker.is-available.is-wanted.is-pop .gm-pop-flag--want { background: var(--flag-want) !important; border-color: var(--flag-want) !important; }
+/* Tag « Ma to-do list » des filtres : texte ambre, étoile pleine jaune */
+.mf-want:not(.is-on), .mfilters--panel .tag.mf-want:not(.is-on) { color: var(--y-700) !important; }
+.mf-want:not(.is-on) .mf-n, .mfilters--panel .tag.mf-want:not(.is-on) .mf-n { color: var(--y-700) !important; opacity: .7; }
+.mf-want:not(.is-on) svg, .mfilters--panel .tag.mf-want:not(.is-on) svg { color: var(--flag-want) !important; fill: var(--flag-want) !important; stroke: var(--flag-want) !important; }
+/* « Effacer les filtres » (mobile) : même jaune que les autres textes */
+.mf-clear:not(:disabled) { color: var(--y-700) !important; text-decoration-color: var(--y-700) !important; }
+/* Médailles des cartes de lieu : une seule couleur, étoile blanche au centre */
+.pc-records, .pc-records svg { color: var(--y-700) !important; }
+.pc-records svg { fill: none !important; stroke: currentColor !important; }
+.pc-records svg circle { fill: currentColor !important; stroke: none !important; }
+.pc-records svg path[fill] { fill: var(--g-0) !important; stroke: none !important; }
+.pc-records svg path:not([fill]) { fill: none !important; stroke: currentColor !important; }
+/* sur les photos des cartes mobiles (fond sombre) : jaune vif */
+.rail-wrap .rail .place-card .pc-records, .rail-wrap .rail .place-card .pc-records svg { color: var(--y-500) !important; }
