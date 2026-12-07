@@ -11,7 +11,7 @@ import { sized } from './lib/img.js';
 import { previewRect } from './lib/mapPreview.js';
 import SafeImg from './components/SafeImg.jsx';
 import Brand, { BrandLoader } from './components/Brand.jsx';
-import { useVisited, useFavorites } from './hooks/useVisited.js';
+import { useVisited, useTodo, usePref, setPref, initialsOf, consumeIntro, isDev, prefs, setApp, useApp, when, closeMapPops } from './state/index.js';
 import { PLACES, TAGS, REGIONS, GRANDS_PAYS, getPlace, RANK, primaryTagOf } from './data/placesLight.js';
 import { TerritoryTile, TerritoryFlag } from './components/Territory.jsx';
 import { protKeysOf } from './components/Protections.jsx';
@@ -20,7 +20,6 @@ import { Welcome, useWelcome, activeFilters, MapFilters, SheetRow, FiltersPage }
 import { createPortal, flushSync } from 'react-dom';
 const AccountPage = lazy(() => import('./components/Account.jsx'));
 const GeoPrompt = lazy(() => import('./components/GeoPrompt.jsx'));
-import { getGeoPref, isDev } from './lib/geoPref.js';
 
 // Navigation par hash : #/ (carte) ou #/lieu/<id> (fiche)
 const BASE = import.meta.env.BASE_URL;
@@ -37,7 +36,7 @@ const LANDED_ON_PLACE = typeof window !== 'undefined' && !!readRoute();
 const LOADER_SEEN = false;
 // Téléphone : pas de loader, l'aperçu image de la carte s'affiche tout de suite (meilleur premier affichage)
 const MOBILE_START = typeof window !== 'undefined' && window.innerWidth < 900;
-if (LANDED_ON_PLACE || LOADER_SEEN || MOBILE_START) window.__gmLoaderDone = true;
+if (LANDED_ON_PLACE || LOADER_SEEN || MOBILE_START) setApp({ loaderDone: true });
 
 function useIsDesktop() {
   const q = '(min-width: 900px)';
@@ -258,7 +257,7 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
   }, [slide, open, mobile]);
   useEffect(() => { if (!open) { setSlide(0); setFocus(null); } }, [open]);
   // Fermeture de la popup : la zone du territoire disparaît de la carte
-  useEffect(() => { if (!open) { onOpenChange?.(false); onFocusType?.(null); window.dispatchEvent(new CustomEvent('gm:terrhover', { detail: false })); } if (!open && terr) { setTerr(null); onTerritory?.(null); } }, [open]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { if (!open) { onOpenChange?.(false); onFocusType?.(null); setApp({ terrHover: false }); } if (!open && terr) { setTerr(null); onTerritory?.(null); } }, [open]); // eslint-disable-line react-hooks/exhaustive-deps
   // Ouverture : la popup se place sous la barre GuideMe (même largeur) et la carte revient à 100 %
   const [pos, setPos] = useState(null);
   useEffect(() => {
@@ -408,13 +407,13 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
             );
             return (
               <>
-                <ul className="terr-grid terr-grid--big" aria-label="Progression par grand pays" onMouseEnter={() => { window.dispatchEvent(new Event('gm:closepops')); window.dispatchEvent(new CustomEvent('gm:terrhover', { detail: true })); }} onMouseLeave={() => window.dispatchEvent(new CustomEvent('gm:terrhover', { detail: false }))}>
+                <ul className="terr-grid terr-grid--big" aria-label="Progression par grand pays" onMouseEnter={() => { closeMapPops(); setApp({ terrHover: true }); }} onMouseLeave={() => setApp({ terrHover: false })}>
                   {GRANDS_PAYS.map((g) => <li key={g.id} onMouseEnter={() => previewTerritory(g)} onMouseLeave={() => previewTerritory(null)}>{tile(g, 64, { cls: big?.id === g.id ? 'is-parent' : '' })}</li>)}
                 </ul>
                 {(big ? [big] : mobile ? GRANDS_PAYS : []).map((big) => (
                   <div className="terr-sub" key={big.id}>
                     <p className="terr-sub-title">Les pays {big.id === 'leon' ? 'du' : 'de'} {big.label}</p>
-                    <ul className="terr-grid" aria-label={`Pays traditionnels : ${big.label}`} onMouseEnter={() => { window.dispatchEvent(new Event('gm:closepops')); window.dispatchEvent(new CustomEvent('gm:terrhover', { detail: true })); }} onMouseLeave={() => window.dispatchEvent(new CustomEvent('gm:terrhover', { detail: false }))}>
+                    <ul className="terr-grid" aria-label={`Pays traditionnels : ${big.label}`} onMouseEnter={() => { closeMapPops(); setApp({ terrHover: true }); }} onMouseLeave={() => setApp({ terrHover: false })}>
                       {big.pays.filter((p) => stat(p).total > 0 || p.showEmpty).map((p, _, list) => <li key={p.id} onMouseEnter={() => onHoverPays?.(p, list.map((x) => x.id))} onMouseLeave={() => onHoverPays?.(null)}>{tile(p, 44)}</li>)}
                     </ul>
                   </div>
@@ -519,7 +518,6 @@ const norm = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCa
 const searchText = (p) => norm([p.title, p.shortTitle, p.commune, p.category, ...(p.tags || []).map((id) => TAG_BY_ID[id]?.label)].join(' '));
 
 // Profil : avatar dans la barre noire ; ouvre la liste des favoris (étoile des fiches)
-const INITIALS_KEY = 'guideme:initials';
 // Avatar par défaut : silhouette blanche sur fond gris
 function AvatarPlaceholder() {
   return (
@@ -530,9 +528,9 @@ function AvatarPlaceholder() {
   );
 }
 function ProfileMenu({ onOpen, onAccount }) {
-  const [fav, toggleFav] = useFavorites();
+  const [fav, toggleFav] = useTodo();
   const [visitedIds] = useVisited();
-  const initials = (() => { try { return localStorage.getItem(INITIALS_KEY) || ''; } catch (e) { return ''; } })();
+  const initials = initialsOf(usePref('name'));
   const [open, setOpen] = useState(false);
   const hoverProfile = useHoverOpen(setOpen);
   const boxRef = useRef(null);
@@ -596,19 +594,17 @@ function ProfileMenu({ onOpen, onAccount }) {
 // Ordinateur (desk) : même principe, sans nuages, sous le loader et la popup d'accueil, jusqu'à ce que la carte soit prête.
 function MapPreview({ gone, desk = false }) {
   const [r] = useState(() => previewRect(document.documentElement.clientWidth, window.innerHeight, desk));
-  const [clouds] = useState(() => { if (desk) return false; try { const seen = localStorage.getItem('guideme:intro-seen') === '1'; localStorage.setItem('guideme:intro-seen', '1'); return !seen; } catch { return false; } });
+  const [clouds] = useState(() => (desk ? false : !consumeIntro()));
   const [out, setOut] = useState(false);
   useEffect(() => {
     if (!clouds) return undefined;
-    const go = () => setTimeout(() => setOut(true), 250);
-    if (window.__gmLoaderDone) { const t = go(); return () => clearTimeout(t); }
-    window.addEventListener('gm-loader-done', go, { once: true });
-    return () => window.removeEventListener('gm-loader-done', go);
+    let t;
+    const off = when('loaderDone', () => { t = setTimeout(() => setOut(true), 250); });
+    return () => { off(); clearTimeout(t); };
   }, [clouds]);
-  const ready = () => { window.__gmPreviewReady = true; window.dispatchEvent(new Event('gm-preview-ready')); };
   return (
     <div className={`map-preview ${desk ? 'map-preview--desk' : ''} ${gone ? 'is-gone' : ''}`} aria-hidden="true">
-      <img src={`${BASE}${desk ? 'map-preview-desk' : 'map-preview'}.webp`} alt="" fetchpriority="high" decoding="async" onLoad={desk ? undefined : ready} onError={desk ? undefined : ready}
+      <img src={`${BASE}${desk ? 'map-preview-desk' : 'map-preview'}.webp`} alt="" fetchpriority="high" decoding="async"
         style={{ left: r.left, top: r.top, width: r.width, height: r.height }} />
       {clouds && <div className={`map-preview-sky ${out ? 'is-out' : ''}`}>{[0, 1, 2, 3].map((i) => <img key={i} className={`pv-cloud pv-cloud--${i}`} src={`${BASE}cloud.svg`} alt="" />)}</div>}
       {!desk && <span className="map-preview-attrib">© OpenStreetMap</span>}
@@ -706,11 +702,11 @@ const RAIL_PAD = 16; // marge gauche du carrousel mobile = début de la ligne de
 export default function App() {
   const zoomStore = useMemo(createZoomStore, []);
   // Lieux sur la carte : « medium » = points (par défaut), « large » = repères
-  const [markerSize, setMarkerSizeState] = useState(() => { try { const v = localStorage.getItem('guideme:markers-mode'); return v === 'bd' ? 'bd' : 'app'; } catch { return 'app'; } });
+  const markerSize = usePref('markers');
   const setMarkerSize = (v) => {
     // passage à la carte BD : on rejoue l'animation d'ouverture (nuages puis zoom)
     if (v === 'bd' && markerSize !== 'bd') setTimeout(() => mapRef.current?.replayIntro(), 120);
-    setMarkerSizeState(v); try { localStorage.setItem('guideme:markers-mode', v); } catch { /* ignore */ }
+    setPref({ markers: v });
   };
   const desktop = useIsDesktop();
   // Arrivée sur une fiche depuis un mobile : la carte, cachée derrière la fiche, n'est créée
@@ -723,9 +719,9 @@ export default function App() {
   const [mapReady, setMapReady] = useState(false);
   const [previewGone, setPreviewGone] = useState(false);
   useEffect(() => {
-    const on = () => { setMapReady(true); setTimeout(() => setPreviewGone(true), 700); };
-    if (window.__gmMapReady) on(); else window.addEventListener('gm-map-ready', on, { once: true });
-    return () => window.removeEventListener('gm-map-ready', on);
+    let t;
+    const off = when('mapReady', () => { setMapReady(true); t = setTimeout(() => setPreviewGone(true), 700); });
+    return () => { off(); clearTimeout(t); };
   }, []);
   useEffect(() => {
     if (!LANDED_ON_PLACE && window.matchMedia('(min-width: 900px)').matches) { const r = requestAnimationFrame(() => requestAnimationFrame(() => setMapOn(true))); return () => cancelAnimationFrame(r); }
@@ -771,12 +767,11 @@ export default function App() {
     // après la carte (en 4G, la minuterie fixe passait avant elle) : 1 s de marge, puis au premier moment libre
     const idle = window.requestIdleCallback || ((f) => setTimeout(f, 1));
     let t;
-    const go = () => { t = setTimeout(() => idle(() => preloadGuide()), 1000); };
-    if (window.__gmMapReady) go(); else window.addEventListener('gm-map-ready', go, { once: true });
-    return () => { clearTimeout(t); window.removeEventListener('gm-map-ready', go); };
+    const off = when('mapReady', () => { t = setTimeout(() => idle(() => preloadGuide()), 1000); });
+    return () => { clearTimeout(t); off(); };
   }, []);
   const [visited, toggleVisited] = useVisited();
-  const [wanted, toggleWanted] = useFavorites();
+  const [wanted, toggleWanted] = useTodo();
   const visitedRef = useRef(visited);
   visitedRef.current = visited;
   const wantedRef = useRef(wanted);
@@ -790,12 +785,11 @@ export default function App() {
   const zoneRef = useRef(null);
   const [geoAsk, setGeoAsk] = useState(null); // pop-up « Activer ma position » : null | 'ask' | 'denied'
   // Bouton de géolocalisation : position déjà autorisée → on localise ; sinon, la pop-up explique avant la demande du navigateur
-  const [geoOn, setGeoOn] = useState(false); // position suivie sur la carte
-  useEffect(() => { const f = (e) => setGeoOn(!!e.detail?.on); window.addEventListener('gm-geo', f); return () => window.removeEventListener('gm-geo', f); }, []);
+  const geoOn = useApp('geo').on; // position suivie sur la carte
   const askLocate = () => {
     const m = mapRef.current;
     if (m?.isLocating()) { if (isDev()) m.stopLocate(); else m.locate(); return; } // mode test : recliquer coupe la géoloc
-    if (getGeoPref() === 'off') { setGeoAsk('ask'); return; }
+    if (prefs.get().geo === 'off') { setGeoAsk('ask'); return; }
     const go = (state) => (state === 'granted' ? m?.locate() : setGeoAsk(state === 'denied' ? 'denied' : 'ask'));
     if (!navigator.permissions?.query) { setGeoAsk('ask'); return; }
     navigator.permissions.query({ name: 'geolocation' }).then((p) => go(p.state)).catch(() => setGeoAsk('ask'));

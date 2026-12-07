@@ -28,7 +28,7 @@ const startSW = () => { if (startSW.done) return; startSW.done = true; updateSW 
     });
   },
 }); };
-window.addEventListener('gm-map-ready', () => setTimeout(startSW, 1500), { once: true });
+import('./state/app.js').then(({ when }) => when('mapReady', () => setTimeout(startSW, 1500)));
 setTimeout(startSW, 8000); // pages sans carte (et filet de sécurité)
 
 // L'app se charge à part : la page statique (titre, texte, photo) s'affiche sans attendre le JavaScript.

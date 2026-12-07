@@ -36,9 +36,11 @@ async function run(b, dev, opts) {
   await q.locator(V).first().click(); await q.waitForTimeout(300); // décoche : ar-men n'est plus ni visité ni en to-do
   await q.locator(F).first().click(); await q.waitForTimeout(300);
 
-  const stored = await q.evaluate(() => ({ v: localStorage.getItem('guideme:visited'), f: localStorage.getItem('guideme:favorites') }));
-  ok('stockage : visité', (stored.v || '').includes('pointe-du-raz') && !(stored.v || '').includes('phare-ar-men'), stored.v);
-  ok('stockage : to-do', (stored.f || '').includes('phare-ar-men'), stored.f);
+  const st = await q.evaluate(() => JSON.parse(localStorage.getItem('guideme:progress') || '{}'));
+  const on = (m) => Object.keys(m || {}).filter((id) => m[id].on);
+  ok('stockage : visité', on(st.visited).join() === 'pointe-du-raz', on(st.visited).join());
+  ok('stockage : to-do', on(st.todo).join() === 'phare-ar-men', on(st.todo).join());
+  ok('stockage : coches datées', !!st.visited?.['pointe-du-raz']?.at && st.visited?.['phare-ar-men']?.on === false);
 
   await q.goto(URL); await q.waitForTimeout(2500);
   const cta = await q.$('.wl-cta'); if (cta) { await cta.click(); await q.waitForTimeout(1200); }
@@ -55,8 +57,25 @@ async function run(b, dev, opts) {
   await c.close();
 }
 
+// Reprise des données enregistrées par l'ancienne version (listes simples) : personne ne perd ses coches.
+async function migration(b) {
+  console.log('\n— Reprise des anciennes données');
+  const c = await b.newContext({ viewport: { width: 1440, height: 900 }, reducedMotion: 'reduce' });
+  await c.addInitScript(() => { if (!sessionStorage.getItem('seeded')) { sessionStorage.setItem('seeded', '1'); localStorage.setItem('guideme:intro-seen', '1'); localStorage.setItem('guideme:started', '1'); localStorage.setItem('guideme:visited', JSON.stringify(['locronan', 'quimper', 'pont-aven'])); localStorage.setItem('guideme:favorites', JSON.stringify(['menez-hom'])); localStorage.setItem('guideme:name', 'Anne Le Goff'); localStorage.setItem('guideme:markers-mode', 'bd'); } });
+  const q = await c.newPage();
+  await q.goto(URL); await q.waitForSelector('.wl-cta', { timeout: 30000 }); await q.click('.wl-cta'); await q.waitForTimeout(1200);
+  ok('3 pépites reprises', count(await q.getAttribute('.progress-btn', 'aria-label')) === 3);
+  const st = await q.evaluate(() => ({ p: JSON.parse(localStorage.getItem('guideme:progress')), r: JSON.parse(localStorage.getItem('guideme:prefs')), old: localStorage.getItem('guideme:visited') }));
+  ok('to-do reprise', st.p.todo['menez-hom']?.on === true);
+  ok('prénom et thème repris', st.r.name === 'Anne Le Goff' && st.r.markers === 'bd');
+  ok('initiales affichées', (await q.textContent('.profile-btn')).includes('AL'));
+  ok('anciennes clés laissées intactes', st.old === JSON.stringify(['locronan', 'quimper', 'pont-aven']));
+  await c.close();
+}
+
 (async () => {
   const b = await chromium.launch();
+  await migration(b);
   await run(b, 'd', { viewport: { width: 1440, height: 900 } });
   await run(b, 'm', { ...devices['iPhone 13'], deviceScaleFactor: 1 });
   await b.close();

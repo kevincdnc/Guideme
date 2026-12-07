@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import logoSvg from '../assets/logo-guideme.svg?raw';
 import { DEFS, BACK, GLASS, BEAM_L, FLARE } from './brandAnim.js';
 import '../brand-anim.css';
+import { setApp, when } from '../state/index.js';
 
 const BASE = import.meta.env.BASE_URL;
 
@@ -42,9 +43,9 @@ function useLogoSpin(ref, delay = 500, auto = true) {
     if (!auto) return undefined;
     const go = () => setTimeout(() => spinLogo(ref.current), delay);
     let t;
-    if (window.__gmLoaderDone || window.innerWidth < 900) t = go();
-    else { const on = () => { t = go(); }; window.addEventListener('gm-loader-done', on, { once: true }); return () => { window.removeEventListener('gm-loader-done', on); clearTimeout(t); }; }
-    return () => clearTimeout(t);
+    if (window.innerWidth < 900) t = go();
+    const off = window.innerWidth < 900 ? () => {} : when('loaderDone', () => { t = go(); });
+    return () => { off(); clearTimeout(t); };
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
   return () => spinLogo(ref.current);
 }
@@ -88,7 +89,7 @@ export function BrandLoader() {
     let closed = false, started = false;
     const close = () => {
       if (closed) return;
-      closed = true; setState('off'); window.__gmLoaderDone = true; window.dispatchEvent(new Event('gm-loader-done'));
+      closed = true; setState('off'); setApp({ loaderDone: true });
     };
     const timers = [];
     const start = () => { if (started) return; started = true; setPlay(true); timers.push(setTimeout(close, 1500)); /* tour de lumière (1,1 s) + fondu (0,35 s) ; le fondu lui-même est en CSS */ };

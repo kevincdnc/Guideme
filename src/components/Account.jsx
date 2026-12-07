@@ -9,7 +9,7 @@ import { PLACES, TAGS, GRANDS_PAYS, getPlace } from '../data/placesLight.js';
 import { sized } from '../lib/img.js';
 import { ACCOUNT_MAP_WIDE, mapPoint } from '../lib/accountMap.js';
 import { renderShareImage, SHARE_FORMATS } from '../lib/shareImage.js';
-import { isDev } from '../lib/geoPref.js';
+import { isDev, usePref, setPref, onChange } from '../state/index.js';
 
 // Interrupteur (toggle) : réglages
 function Switch({ on, onChange, label }) {
@@ -22,8 +22,7 @@ function Settings({ geoOn, onGeo }) {
   const [denied, setDenied] = useState(false);
   useEffect(() => {
     navigator.permissions?.query({ name: 'geolocation' }).then((p) => setDenied(p.state === 'denied')).catch(() => {});
-    const f = (e) => { if (e.detail?.denied) { setDenied(true); setWant(null); } else if (e.detail?.on) { setDenied(false); setWant(null); } };
-    window.addEventListener('gm-geo', f); return () => window.removeEventListener('gm-geo', f);
+    return onChange('geo', (g) => { if (g.denied) { setDenied(true); setWant(null); } else if (g.on) { setDenied(false); setWant(null); } });
   }, []);
   const on = want ?? geoOn;
   return (
@@ -52,7 +51,6 @@ function Settings({ geoOn, onGeo }) {
 }
 
 const BASE = import.meta.env.BASE_URL;
-const NAME_KEY = 'guideme:name';
 const SITE = () => `${location.origin}${BASE}`;
 
 // Anneau de progression (même dessin que la popup de progression, version claire)
@@ -243,9 +241,9 @@ export default function AccountPage({ visited, wanted, tab: tab0 = 0, geoOn = fa
   const done = places.filter((p) => visited.includes(p.id));
   const todo = wanted.map((id) => getPlace(id)).filter(Boolean);
   const pct = places.length ? Math.round((done.length / places.length) * 100) : 0;
-  const [name, setName] = useState(() => { try { return localStorage.getItem(NAME_KEY) || ''; } catch { return ''; } });
+  const name = usePref('name');
   const [editing, setEditing] = useState(false);
-  const saveName = (v) => { const n = v.trim().slice(0, 40); setName(n); setEditing(false); try { if (n) localStorage.setItem(NAME_KEY, n); else localStorage.removeItem(NAME_KEY); localStorage.setItem('guideme:initials', n ? n.split(/\s+/).map((w) => w[0]).join('').slice(0, 2).toUpperCase() : ''); } catch { /* stockage indisponible */ } };
+  const saveName = (v) => { setPref({ name: v.trim().slice(0, 40) }); setEditing(false); };
   const body = useRef(null);
   useEffect(() => { body.current?.scrollTo({ top: 0 }); }, [tab]);
   useEffect(() => {

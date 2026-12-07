@@ -1,5 +1,5 @@
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
-import { getGeoPref, setGeoPref, emitGeo } from '../lib/geoPref.js';
+import { prefs, setPref, consumeIntro, app, setApp, when, onChange } from '../state/index.js';
 import maplibregl from 'maplibre-gl';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import { FINISTERE_BOUNDS, TAGS, primaryTagOf } from '../data/meta.js';
@@ -627,15 +627,15 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     },
     locate() {
       if (!navigator.geolocation) return;
-      setGeoPref('on');
+      setPref({ geo: 'on' });
       watchMe(true);
     },
     // coupe la géoloc dans l'app (réglage « Ma position » ou mode test) : plus de suivi, plus de point bleu
     stopLocate() {
-      setGeoPref('off');
+      setPref({ geo: 'off' });
       if (watchRef.current != null) { navigator.geolocation.clearWatch(watchRef.current); watchRef.current = null; }
       map.current?.__me?.remove(); if (map.current) map.current.__me = null;
-      emitGeo({ on: false });
+      setApp({ geo: { on: false, denied: false } });
     },
     isLocating() { return watchRef.current != null; },
   }));
@@ -664,19 +664,19 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     watchRef.current = navigator.geolocation.watchPosition(
       (pos) => {
         const c = [pos.coords.longitude, pos.coords.latitude];
-        placeMe(c); emitGeo({ on: true });
+        placeMe(c); if (!app.get().geo.on) setApp({ geo: { on: true, denied: false } });
         if (flyNext.current && map.current) { map.current.flyTo({ center: c, zoom: 12, padding: padding || undefined }); flyNext.current = false; }
       },
       (err) => {
         if (err.code !== 1) return; // 1 = refusée par l'utilisateur ou le navigateur
         if (watchRef.current != null) navigator.geolocation.clearWatch(watchRef.current);
-        watchRef.current = null; setGeoPref('off'); emitGeo({ on: false, denied: true });
+        watchRef.current = null; setPref({ geo: 'off' }); setApp({ geo: { on: false, denied: true } });
       },
       { enableHighAccuracy: true, maximumAge: 15000, timeout: 20000 },
     );
   }
   useEffect(() => {
-    if (getGeoPref() !== 'off') navigator.permissions?.query({ name: 'geolocation' }).then((p) => { if (p.state === 'granted') watchMe(false); }).catch(() => {});
+    if (prefs.get().geo !== 'off') navigator.permissions?.query({ name: 'geolocation' }).then((p) => { if (p.state === 'granted') watchMe(false); }).catch(() => {});
     return () => { if (watchRef.current != null) navigator.geolocation.clearWatch(watchRef.current); };
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -781,7 +781,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       m.__intro = () => {
         // Téléphone : la vue ne bouge pas, les nuages s'écartent (une seule fois : à la toute première visite)
         if (!desk) {
-          let seen = false; try { seen = localStorage.getItem('guideme:intro-seen') === '1'; localStorage.setItem('guideme:intro-seen', '1'); } catch (e) { /* stockage indisponible */ }
+          const seen = consumeIntro();
           if (seen) { m.__cloudOut = 1; m.__placeClouds?.(); return; }
           const t0 = performance.now();
           const step = (t) => { const k = Math.min(1, (t - t0) / 1400); m.__cloudOut = 1 - (1 - k) ** 3; m.__placeClouds?.(); if (k < 1) requestAnimationFrame(step); };
@@ -803,7 +803,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
           const nv = typeof v === 'number' ? k(v) : Array.isArray(v) && v[0] === 'interpolate' ? v.map((x, i) => (i >= 4 && i % 2 === 0 && typeof x === 'number' ? k(x) : x)) : v;
           try { m.setLayoutProperty(id, 'text-size', nv); } catch (e) { /* taille non modifiable */ }
         });
-        window.__gmMapReady = true; window.dispatchEvent(new Event('gm-map-ready'));
+        setApp({ mapReady: true });
         // relief (ordinateur) : chargé après l'ouverture, sauf en thème BD où il reste masqué
         if (m.getLayer('hillshade')) setTimeout(() => {
           m.__vis = m.__vis || {}; m.__vis.hillshade = 'visible';
@@ -811,8 +811,8 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         }, 1500);
         // l'ouverture dans les nuages démarre quand l'écran de chargement s'efface
         // popup d'accueil ouverte (ordinateur) : l'ouverture se joue quand on la ferme, pas cachée derrière
-        if (window.__gmWelcomeOpen && window.innerWidth >= 900) { m.jumpTo({ center: m.__home.center, zoom: m.__home.zoom }); window.addEventListener('gm-welcome-closed', () => m.__intro(), { once: true }); }
-        else if (window.__gmLoaderDone) m.__intro(); else { window.addEventListener('gm-loader-done', () => m.__intro(), { once: true }); m.jumpTo({ center: m.__home.center, zoom: m.__home.zoom }); }
+        if (app.get().welcomeOpen && window.innerWidth >= 900) { m.jumpTo({ center: m.__home.center, zoom: m.__home.zoom }); const off = onChange('welcomeOpen', (open) => { if (!open) { off(); m.__intro(); } }); }
+        else if (app.get().loaderDone) m.__intro(); else { when('loaderDone', () => m.__intro()); m.jumpTo({ center: m.__home.center, zoom: m.__home.zoom }); }
         const v = box.current?.querySelector('.map-veil');
         if (v) { v.classList.add('is-gone'); setTimeout(() => v.remove(), 600); }
       };
@@ -900,7 +900,8 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       box.current?.querySelector('.maplibregl-ctrl-attrib')?.classList.remove('maplibregl-compact-show');
     });
     map.current = m;
-    if (/[?&]snapshot=1/.test(location.search)) window.__gmMap = m; // capture de l'aperçu (scripts/build-map-preview.cjs)
+    // outils de capture de l'aperçu (scripts/build-map-preview*.cjs, build-account-map.cjs) : seulement avec ?snapshot=1
+    if (/[?&]snapshot=1/.test(location.search)) { window.__gmMap = m; when('mapReady', () => { window.__gmMapReady = true; }); }
     box.current.__map = m; // accès pour les tests
 
     // Repère « élément de page » créé à la demande (survol, sélection, mise en avant depuis la liste)
@@ -1154,11 +1155,10 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     node.addEventListener('pointerdown', close);
     // demandé ailleurs dans l'app (survol des territoires de la progression) : tout refermer
     const closeAll = () => node.querySelectorAll('.gm-marker.is-pop').forEach((x) => x.classList.remove('is-pop'));
-    window.addEventListener('gm:closepops', closeAll);
+    const offPops = onChange('closePops', closeAll);
     // survol des drapeaux de territoires : repères estompés et inactifs
-    const terr = (e) => { node.classList.toggle('is-terr-hover', !!e.detail); node.__map?.__syncPins?.(); };
-    window.addEventListener('gm:terrhover', terr);
-    return () => { node.removeEventListener('mouseover', close); node.removeEventListener('pointerdown', close); window.removeEventListener('gm:closepops', closeAll); window.removeEventListener('gm:terrhover', terr); };
+    const offTerr = onChange('terrHover', (on) => { node.classList.toggle('is-terr-hover', !!on); node.__map?.__syncPins?.(); });
+    return () => { node.removeEventListener('mouseover', close); node.removeEventListener('pointerdown', close); offPops(); offTerr(); };
   }, []);
 
   // Taille des repères choisie par l'utilisateur : petit (point), moyen (point avec pictogramme), gros (repère)

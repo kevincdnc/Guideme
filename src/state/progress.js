@@ -1,0 +1,67 @@
+import { createStore, useStore } from './store.js';
+import { storage } from './storage.js';
+
+// Progression du joueur : pépites visitées et to-do list.
+// Chaque coche garde sa date (« at ») et son état (« on »), même décochée : deux appareils pourront
+// ainsi fusionner leur progression (la coche la plus récente l'emporte), une fois les comptes en ligne.
+//   { v: 1, started, visited: { id: { on, at } }, todo: { id: { on, at } } }
+export const PROGRESS_KEY = 'guideme:progress';
+const LEGACY = { visited: 'guideme:visited', todo: 'guideme:favorites', started: 'guideme:started' };
+
+// Reprise des anciennes clés (listes simples, sans date). Elles restent en place, intactes.
+function migrate() {
+  const list = (k) => { const a = storage.json(k, []); return Array.isArray(a) ? a : []; };
+  const marks = (ids) => Object.fromEntries(ids.map((id) => [id, { on: true, at: null }]));
+  return { v: 1, started: storage.raw(LEGACY.started) === '1', visited: marks(list(LEGACY.visited)), todo: marks(list(LEGACY.todo)) };
+}
+
+function load() {
+  const saved = storage.json(PROGRESS_KEY);
+  if (saved?.v === 1 && saved.visited && saved.todo) return saved;
+  const data = migrate();
+  storage.setJson(PROGRESS_KEY, data);
+  return data;
+}
+
+const onIds = (marks) => Object.keys(marks).filter((id) => marks[id].on);
+const derive = (d) => ({ ...d, visitedIds: onIds(d.visited), todoIds: onIds(d.todo) });
+
+export const progress = createStore(derive(load()));
+
+function save(d) {
+  storage.setJson(PROGRESS_KEY, d);
+  progress.set(derive(d));
+}
+
+// Une coche cochée passe en fin de liste (ordre d'ajout, comme avant).
+function mark(marks, id, on) {
+  const { [id]: _old, ...rest } = marks;
+  return { ...rest, [id]: { on, at: new Date().toISOString() } };
+}
+
+export function toggleVisited(id) {
+  const { visitedIds: _v, todoIds: _t, ...d } = progress.get();
+  const on = !d.visited[id]?.on;
+  const next = { ...d, started: true, visited: mark(d.visited, id, on) };
+  // Visitée : la pépite quitte la to-do list (le bouton to-do est masqué une fois le lieu visité)
+  if (on && d.todo[id]?.on) next.todo = mark(d.todo, id, false);
+  save(next);
+}
+
+export function toggleTodo(id) {
+  const { visitedIds: _v, todoIds: _t, ...d } = progress.get();
+  save({ ...d, todo: mark(d.todo, id, !d.todo[id]?.on) });
+}
+
+// Autre onglet : on recharge.
+if (typeof window !== 'undefined') storage.watch((k) => { if (k === PROGRESS_KEY || k === null) progress.set(derive(load())); });
+
+export function useVisited() {
+  const ids = useStore(progress, (s) => s.visitedIds);
+  const started = useStore(progress, (s) => s.started);
+  return [ids, toggleVisited, started];
+}
+
+export function useTodo() {
+  return [useStore(progress, (s) => s.todoIds), toggleTodo];
+}

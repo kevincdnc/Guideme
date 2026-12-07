@@ -15,7 +15,7 @@ import { ADDRESSES } from '../data/addresses.js';
 
 const BASE = import.meta.env.BASE_URL;
 import { useSpeech } from '../hooks/useSpeech.js';
-import { useVisited, useFavorites } from '../hooks/useVisited.js';
+import { useVisited, useTodo } from '../state/index.js';
 import MAP_STYLE from '../data/mapFonts.js';
 import { FINISTERE_BOUNDS, TAGS, primaryTagOf, regionOf, grandPaysOf, getPlace as getFullPlace } from '../data/places.js';
 import { useLinkify, go } from './links.jsx';
@@ -945,7 +945,7 @@ export default function Guide({ place: lite, onClose, variant = 'panel' }) {
   const isPage = variant === 'page';
   const [visitedIds, toggleVisited] = useVisited();
   const isVisited = visitedIds.includes(place.id);
-  const [favIds, toggleFav] = useFavorites();
+  const [favIds, toggleFav] = useTodo();
   const isFav = favIds.includes(place.id);
   // En-tête : photo principale + autres photos (actuelles, puis archives)
   const pool = useMemo(() => [
