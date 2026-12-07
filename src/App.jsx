@@ -292,10 +292,6 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
   const places = PLACES.filter((p) => p.available);
   const done = places.filter((p) => visited.includes(p.id));
   const pct = places.length ? Math.round((done.length / places.length) * 100) : 0;
-  const left = places.length - done.length;
-  const encouragement = done.length === 0 ? 'Coche ta première pépite pour commencer !'
-    : left === 0 ? 'Bravo, tu as tout exploré !'
-    : `Plus que ${left} pépite${left > 1 ? 's' : ''} à découvrir.`;
   useEffect(() => {
     if (!open) return;
     const close = (e) => { if (boxRef.current?.contains(e.target)) return; if (window.innerWidth < 900 && e.target.closest?.('.map, .map-tools, .zoom-chip')) return; /* mobile : la carte reste jouable */ setOpen(false); };
@@ -361,13 +357,12 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
           <div className="progress-head">
             <img className="progress-head-flag" src={`${import.meta.env.BASE_URL}territoires/finistere.svg`} alt="Drapeau du Finistère" />
             <strong>Ma conquête du bout du monde</strong>
-            <span><b>{done.length}</b> pépite{done.length > 1 ? 's' : ''} visitée{done.length > 1 ? 's' : ''} sur {places.length}</span>
           </div>
           <div className="progress-bar-row">
             <div className="progress-bar"><span style={{ width: `${pct}%` }} /></div>
             <b className="progress-bar-pct">{pct} %</b>
           </div>
-          <p className="progress-hint">{encouragement}</p>
+          <p className="progress-count"><b>{done.length}</b> pépite{done.length > 1 ? 's' : ''} visitée{done.length > 1 ? 's' : ''} sur {places.length}</p>
           </>}
           </section>
           <section className="pm-slide">
@@ -449,7 +444,7 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
           </ul>
           </section>}
           </div>
-          {!mobile && <button className="progress-account" onClick={() => { setOpen(false); onAccount?.(1); }}>Voir toutes mes pépites visitées <Icon name="chevron" size={14} /></button>}
+          {!mobile && <button className="progress-account progress-stats" onClick={() => { setOpen(false); onAccount?.(0); }}>Voir toutes mes stats <Icon name="chevron" size={14} /></button>}
           {!mobile && <button className="progress-toggle" onClick={() => { setShowAll(true); setOpen(false); }} aria-haspopup="dialog">
             Afficher toutes les pépites
             <Icon name="chevron" size={15} />

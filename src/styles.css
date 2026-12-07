@@ -5034,3 +5034,26 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
 }
 .acc-rank { justify-content: center; text-align: center; }
 @media (max-width: 440px) { .acc-rank { font-size: var(--fs-xs); } }
+
+/* Pop-over de progression (ordinateur) : titre, barre, compteur ; sans traits autour des territoires ; « Voir toutes mes stats » */
+.progress-menu .progress-head { margin-bottom: var(--sp-16); }
+.progress-count { margin: var(--sp-8) 0 0; font-size: var(--fs-lg); color: var(--white-a60); }
+.progress-count b { color: var(--green-400); font-weight: var(--fw-bold); }
+.progress-menu .progress-sub { border-top: 0 !important; padding-top: 0 !important; margin-top: var(--sp-24) !important; }
+.progress-menu .progress-stats { margin: var(--sp-16) 0 var(--sp-16) !important; }
+
+/* Mon compte › bloc Finistère : contour en dégradé, plus brillant, compteurs réduits d'une taille */
+.acc-hero { border: 2px solid transparent;
+  background: radial-gradient(60% 45% at 50% 40%, var(--g-0) 0%, transparent 100%) padding-box, linear-gradient(180deg, var(--blue-50) 0%, var(--g-0) 38%, var(--y-50) 62%, var(--y-100) 85%, var(--y-200) 100%) padding-box, linear-gradient(170deg, var(--blue-100) 0%, var(--g-0) 45%, var(--y-200) 80%, var(--y-500) 100%) border-box;
+  box-shadow: var(--shadow-md); }
+.acc-hero::after { content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none; border-radius: inherit;
+  background: linear-gradient(115deg, transparent 30%, var(--white-a60) 45%, transparent 58%); opacity: .7; }
+.acc-hero-txt em { color: var(--blue-500); }
+.acc-hero-pct { font-size: var(--fs-6xl); }
+.acc-hero-pct small { font-size: var(--fs-2xl); }
+.acc-minis .acc-tile b { font-size: var(--fs-4xl); }
+@media (max-width: 899px) {
+  .acc-hero-pct { font-size: var(--fs-5xl); }
+  .acc-hero-pct small { font-size: var(--fs-xl); }
+  .acc-minis .acc-tile b { font-size: var(--fs-3xl); }
+}
