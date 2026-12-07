@@ -18,6 +18,7 @@ import { protKeysOf } from './components/Protections.jsx';
 import { VisitStamp } from './components/VisitStamp.jsx';
 import { Welcome, useWelcome, activeFilters, MapFilters, SheetRow, FiltersPage } from './components/MobileUX.jsx';
 import { createPortal, flushSync } from 'react-dom';
+const AccountPage = lazy(() => import('./components/Account.jsx'));
 
 // Navigation par hash : #/ (carte) ou #/lieu/<id> (fiche)
 const BASE = import.meta.env.BASE_URL;
@@ -350,7 +351,7 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
                 <ul className="pm-types" aria-label="Ta conquête par type de pépite">{typesRow}</ul>
                 <div className="pm-links">
                   <button className="progress-account pm-link-want" onClick={() => { setOpen(false); onTodo ? onTodo() : onAccount?.(); }}><Icon name="star" size={15} stroke={2.2} />Ma to-do list</button>
-                  <button className="progress-account pm-link-done" onClick={() => { setOpen(false); onAccount?.(); }}><Icon name="check" size={15} stroke={2.8} />Pépites visitées</button>
+                  <button className="progress-account pm-link-done" onClick={() => { setOpen(false); onAccount?.(1); }}><Icon name="check" size={15} stroke={2.8} />Pépites visitées</button>
                 </div>
               </div>
             );
@@ -446,7 +447,7 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
           </ul>
           </section>}
           </div>
-          {!mobile && <button className="progress-account" onClick={() => { setOpen(false); onAccount?.(); }}>Voir toutes mes pépites visitées <Icon name="chevron" size={14} /></button>}
+          {!mobile && <button className="progress-account" onClick={() => { setOpen(false); onAccount?.(1); }}>Voir toutes mes pépites visitées <Icon name="chevron" size={14} /></button>}
           {!mobile && <button className="progress-toggle" onClick={() => { setShowAll(true); setOpen(false); }} aria-haspopup="dialog">
             Afficher toutes les pépites
             <Icon name="chevron" size={15} />
@@ -555,7 +556,7 @@ function ProfileMenu({ onOpen, onAccount }) {
         <div className="profile-menu">
           <button className="profile-id" onClick={() => { setOpen(false); onAccount(); }}>
             <span className="profile-avatar">{initials || <AvatarPlaceholder />}</span>
-            <span><strong>Ma conquête</strong><small>Enregistrée sur cet appareil</small></span>
+            <span><strong>Mon compte</strong><small>Enregistrée sur cet appareil</small></span>
             <Icon name="chevron" size={16} />
           </button>
           <strong className="profile-title profile-title--done"><Icon name="check" size={16} stroke={2.6} /> Mes pépites visitées <em>{visitedList.length}</em></strong>
@@ -570,7 +571,7 @@ function ProfileMenu({ onOpen, onAccount }) {
               </li>
             ))}
           </ul>
-          {visitedList.length > 4 && <button className="profile-more" onClick={() => { setOpen(false); onAccount(); }}>Voir les {visitedList.length} pépites visitées</button>}
+          {visitedList.length > 4 && <button className="profile-more" onClick={() => { setOpen(false); onAccount(1); }}>Voir les {visitedList.length} pépites visitées</button>}
           <strong className="profile-title"><Icon name="star" size={16} /> Ma to-do list <em>{list.length}</em></strong>
           {list.length === 0 && <p className="profile-empty">Le bout du monde t'attend ! Ajoute les pépites que tu aimerais découvrir.</p>}
           <ul>
@@ -589,81 +590,6 @@ function ProfileMenu({ onOpen, onAccount }) {
     </div>
   );
 }
-
-// Page « Mon compte » : statistiques de conquête et liste des spots visités
-function AccountPage({ visited, wanted, onClose, onOpen }) {
-  const places = PLACES.filter((p) => p.available);
-  const done = places.filter((p) => visited.includes(p.id));
-  const pct = places.length ? Math.round((done.length / places.length) * 100) : 0;
-  const todo = wanted.map((id) => getPlace(id)).filter(Boolean);
-  useEffect(() => {
-    const k = (e) => e.key === 'Escape' && onClose();
-    window.addEventListener('keydown', k);
-    return () => window.removeEventListener('keydown', k);
-  }, [onClose]);
-  const bar = (n, total) => {
-    const c = total ? Math.round((n / total) * 100) : 0;
-    return <><span className="acc-bar"><span style={{ width: `${c}%` }} /></span><b>{c} %</b></>;
-  };
-  const thumb = (p) => (p.thumb || p.hero) && <SafeImg src={sized(p.thumb || p.hero.src, 250)} alt="" />;
-  return (
-    <div className="account" role="dialog" aria-modal="true" aria-label="Ma conquête">
-      <div className="account-backdrop" onClick={onClose} />
-      <div className="account-page">
-        <button className="account-close" onClick={onClose} aria-label="Fermer"><Icon name="close" size={20} /></button>
-        <header className="account-head">
-          <span className="profile-avatar account-avatar"><AvatarPlaceholder /></span>
-          <div><h1>Ma conquête</h1><p>Ta conquête du bout du monde, pépite après pépite. Ta progression est enregistrée sur cet appareil uniquement.</p></div>
-        </header>
-        <section className="acc-stats">
-          <div className="acc-stat acc-stat--main"><b>{pct} %</b><span>du Finistère conquis</span><span className="acc-bar acc-bar--lg"><span style={{ width: `${pct}%` }} /></span></div>
-          <div className="acc-stat"><b>{done.length}</b><span>pépites visitées sur {places.length}</span></div>
-          <div className="acc-stat"><b>{todo.length}</b><span>dans ta to-do list</span></div>
-          <div className="acc-stat"><b>{places.length - done.length}</b><span>encore à découvrir</span></div>
-        </section>
-        <div className="acc-grid">
-          <section className="acc-card">
-            <h2>Par catégorie</h2>
-            <ul className="acc-rows">
-              {TAGS.map((t) => {
-                const all = places.filter((p) => p.tags?.includes(t.id));
-                if (!all.length) return null;
-                const n = all.filter((p) => visited.includes(p.id)).length;
-                return <li key={t.id}><span><Icon name={t.icon} size={15} /> {t.label} <small>{n}/{all.length}</small></span>{bar(n, all.length)}</li>;
-              })}
-            </ul>
-          </section>
-          <section className="acc-card">
-            <h2>Par territoire</h2>
-            <ul className="acc-rows">
-              {REGIONS.filter((r) => r.ids.length).map((r) => {
-                const n = r.ids.filter((id) => visited.includes(id)).length;
-                return <li key={r.id}><span>{r.label} <small>{n}/{r.ids.length}</small></span>{bar(n, r.ids.length)}</li>;
-              })}
-            </ul>
-          </section>
-        </div>
-        <section className="acc-section">
-          <h2><Icon name="check" size={18} stroke={2.6} /> Mes pépites visitées <em>{done.length}</em></h2>
-          {done.length === 0 ? <p className="acc-empty">Et si on commençait ? Retrouve ici les pépites que tu as déjà visitées.</p> : (
-            <ul className="acc-tiles">
-              {done.map((p) => <li key={p.id}><button onClick={() => onOpen(p.id)}><span className="acc-tile-img">{thumb(p)}</span><strong>{p.shortTitle}</strong><small>{p.commune.split(' · ')[0]}</small></button></li>)}
-            </ul>
-          )}
-        </section>
-        <section className="acc-section">
-          <h2><Icon name="star" size={18} /> Ma to-do list <em>{todo.length}</em></h2>
-          {todo.length === 0 ? <p className="acc-empty">Le bout du monde t'attend ! Ajoute les pépites que tu aimerais découvrir.</p> : (
-            <ul className="acc-tiles">
-              {todo.map((p) => <li key={p.id}><button onClick={() => onOpen(p.id)}><span className="acc-tile-img">{thumb(p)}</span><strong>{p.shortTitle}</strong><small>{p.commune.split(' · ')[0]}</small></button></li>)}
-            </ul>
-          )}
-        </section>
-      </div>
-    </div>
-  );
-}
-
 
 // Indicateur de zoom (en haut à gauche de la carte) : apparaît en fondu pendant le zoom,
 // s'efface ~2,5 s après. 100 % = vue par défaut du Finistère. En dessous : taille des lieux.
@@ -865,7 +791,7 @@ export default function App() {
   const [prots, setProts] = useState([]); // filtre par distinctions (clés de logo : mh, grand-site…), plusieurs possibles
   const [types, setTypes] = useState([]); // types de spots choisis (plusieurs possibles)
   const zoneRef = useRef(null);
-  const [account, setAccount] = useState(false);
+  const [account, setAccount] = useState(null); // onglet ouvert de « Mon compte » (0 conquête, 1 visitées, 2 to-do)
   const [query, setQuery] = useState('');
   const visible = useMemo(() => {
     const q = norm(query.trim());
@@ -1210,8 +1136,8 @@ export default function App() {
       {!desktop && !place && (
         <header className="topbar">
           <Brand />
-          <ProgressFlag visited={visited} onPick={select} onAccount={() => setAccount(true)} onTerritory={showTerritory} onOpenChange={progressOpen} onTodo={() => changeTag('wanted')} onFocusType={(id) => mapRef.current?.focusType(id)} />
-          <ProfileMenu onOpen={open} onAccount={() => setAccount(true)} />
+          <ProgressFlag visited={visited} onPick={select} onAccount={(t = 0) => setAccount(t)} onTerritory={showTerritory} onOpenChange={progressOpen} onTodo={() => changeTag('wanted')} onFocusType={(id) => mapRef.current?.focusType(id)} />
+          <ProfileMenu onOpen={open} onAccount={(t = 0) => setAccount(t)} />
         </header>
       )}
 
@@ -1248,7 +1174,7 @@ export default function App() {
 
       {desktop && (
         <aside className="sidebar">
-          <header className="brand-bar"><Brand /><ProgressFlag visited={visited} onPick={select} onAccount={() => setAccount(true)} onTerritory={showTerritory} onOpenChange={(o) => o && mapRef.current?.goHome()} onFocusType={(id) => mapRef.current?.focusType(id)} onHoverPays={(r, ids) => mapRef.current?.hoverPays(r?.id, r?.color, ids)} /><ProfileMenu onOpen={open} onAccount={() => setAccount(true)} /></header>
+          <header className="brand-bar"><Brand /><ProgressFlag visited={visited} onPick={select} onAccount={(t = 0) => setAccount(t)} onTerritory={showTerritory} onOpenChange={(o) => o && mapRef.current?.goHome()} onFocusType={(id) => mapRef.current?.focusType(id)} onHoverPays={(r, ids) => mapRef.current?.hoverPays(r?.id, r?.color, ids)} /><ProfileMenu onOpen={open} onAccount={(t = 0) => setAccount(t)} /></header>
           {filtersOpen ? (
             // Panneau de filtres : même composant que la page de filtres mobile (une seule interface)
             <FiltersPage panel tag={tag} zone={zone} types={types} prots={prots} actives={deskActives} count={visible.length}
@@ -1340,7 +1266,7 @@ export default function App() {
       {cheer && <div className={`cheer ${cheer.big ? 'is-big' : ''}`} role="status" key={cheer.title + visited.length}><span className="cheer-ico">{cheer.big ? <Icon name="trophy" size={18} /> : cheer.type ? <TypeIcon name={cheer.type} size={22} mono="var(--green-500)" /> : <Icon name="check" size={16} stroke={3} />}</span><span className="cheer-txt"><strong>{cheer.title}</strong><small>{cheer.text}</small></span>{cheer.region && <span className="cheer-flag"><TerritoryFlag region={cheer.region} /></span>}</div>}
       {place && desktop && <div className="guide-backdrop" onClick={close} aria-hidden="true" />}
       {place && <Suspense fallback={<div className="guide-loading" aria-busy="true" />}><Guide key={place.id} place={place} onClose={close} variant="modal" /></Suspense>}
-      {account && <AccountPage visited={visited} wanted={wanted} onClose={() => setAccount(false)} onOpen={(id) => { setAccount(false); open(id); }} />}
+      {account != null && <Suspense fallback={null}><AccountPage tab={account} visited={visited} wanted={wanted} onClose={() => setAccount(null)} onOpen={(id) => { setAccount(null); open(id); }} /></Suspense>}
       {place && desktop && (
         <div className="modal-actions">
           <button className="modal-action" onClick={close} aria-label="Fermer la fiche"><Icon name="close" size={20} stroke={2.2} /></button>
