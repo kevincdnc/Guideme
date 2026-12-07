@@ -4976,3 +4976,39 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
   .acc-kicker { text-align: center; }
 }
 @media (max-width: 440px) { .geo-vs--light .geo-vs-n { display: none; } }
+
+/* Ma conquête v2 : bloc Finistère épuré (centré, grande hermine), tampons par famille Léon / Cornouaille */
+.acc-hero { align-items: center; justify-content: center; text-align: center; gap: var(--sp-16); padding: var(--sp-32);
+  background: radial-gradient(70% 55% at 50% 42%, var(--g-0) 0%, transparent 100%), linear-gradient(150deg, var(--blue-100) 0%, var(--blue-50) 40%, var(--y-50) 75%, var(--y-100) 100%); }
+.acc-hero::after { content: ''; position: absolute; left: 0; right: 0; top: 0; height: var(--sp-6); background: linear-gradient(90deg, var(--y-500) 0 50%, var(--blue-500) 50% 100%); }
+.acc-hero-herm { inset: auto calc(var(--sp-40) * -1) calc(var(--sp-40) * -1) auto; display: block; padding: 0; color: var(--blue-900); opacity: .05; transform: rotate(-12deg); }
+.acc-hero .acc-kicker { color: var(--blue-700); }
+.acc-hero .acc-ring { margin-top: var(--sp-4); }
+.acc-hero-flag { width: 56px; height: 38px; }
+.acc-hero-pct { font-size: var(--fs-7xl); }
+.acc-hero-txt { align-items: center; gap: var(--sp-4); }
+.acc-hero-txt strong { font-size: var(--fs-3xl); }
+.acc-defi { margin-top: var(--sp-8); }
+.acc-fam + .acc-fam { margin-top: var(--sp-24); }
+.acc-fam-head { display: flex; align-items: center; gap: var(--sp-8); margin-bottom: var(--sp-12); }
+.acc-fam-head strong { font-family: var(--font-title); font-size: var(--fs-lg); }
+.acc-fam-head small { font-size: var(--fs-md); color: var(--ink-3); }
+.acc-fam-head .acc-meter { flex: 0 1 160px; margin-left: auto; }
+.acc-fam-head b { min-width: 40px; text-align: right; font-family: var(--font-title); font-size: var(--fs-md); }
+.acc-stamps { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: var(--sp-12); }
+.acc-stamps li { padding: var(--sp-12) var(--sp-8); gap: var(--sp-2); }
+.acc-stamp-flag { width: 40px; height: 28px; margin-bottom: var(--sp-6); }
+.acc-stamps li strong { font-size: var(--fs-md); line-height: var(--lh-tight); }
+.acc-stamps li small { font-size: var(--fs-xs); }
+@media (max-width: 899px) {
+  .acc-hero { padding: var(--sp-24) var(--sp-20); }
+  .acc-hero .acc-ring { width: 168px !important; height: 168px !important; }
+  .acc-hero .acc-ring svg { width: 168px; height: 168px; }
+  .acc-hero-pct { font-size: var(--fs-7xl); }
+  .acc-hero-flag { width: 44px; height: 30px; }
+  .acc-hero-txt strong { font-size: var(--fs-2xl); }
+  .acc-stamps { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--sp-8); }
+  .acc-fam-head .acc-meter { flex-basis: 64px; }
+}
+.acc-hero-herm { inset: auto var(--sp-20) var(--sp-16) auto; transform: rotate(-8deg); opacity: .07; }
+.acc-fam-head .acc-meter > span { background: var(--fam); }

@@ -8,7 +8,6 @@ import { TerritoryFlag } from './Territory.jsx';
 import { PLACES, TAGS, GRANDS_PAYS, getPlace } from '../data/placesLight.js';
 import { sized } from '../lib/img.js';
 import { ACCOUNT_MAP_WIDE, mapPoint } from '../lib/accountMap.js';
-import VsBar from './VsBar.jsx';
 import { renderShareImage, SHARE_FORMATS } from '../lib/shareImage.js';
 import { isDev } from '../lib/geoPref.js';
 
@@ -56,16 +55,6 @@ const BASE = import.meta.env.BASE_URL;
 const NAME_KEY = 'guideme:name';
 const SITE = () => `${location.origin}${BASE}`;
 
-// Grades : progression du joueur, de mousse à légende (ligne sous le nom)
-const GRADES = [[0, 'Mousse'], [10, 'Matelot'], [25, 'Second'], [50, 'Capitaine'], [75, 'Amiral'], [100, 'Légende']];
-function gradeOf(done, total) {
-  const pct = total ? (done / total) * 100 : 0;
-  let i = 0; while (i + 1 < GRADES.length && pct >= GRADES[i + 1][0]) i++;
-  const next = GRADES[i + 1];
-  const need = next ? Math.max(1, Math.ceil((next[0] / 100) * total) - done) : 0;
-  return { title: GRADES[i][1], next: next?.[1], need };
-}
-
 // Anneau de progression (même dessin que la popup de progression, version claire)
 function Ring({ pct = 0, size = 72, stroke = 6, children }) {
   const r = (size - stroke) / 2; const L = 2 * Math.PI * r;
@@ -95,37 +84,24 @@ function MyMap({ visited, others }) {
   );
 }
 
-// Ton match Léon vs Cornouaille : la barre penche vers le pays le plus conquis
-function MyMatch({ visited }) {
-  const camp = (id) => { const g = GRANDS_PAYS.find((x) => x.id === id); const ids = g.pays.flatMap((r) => r.ids); const n = ids.filter((i) => visited.includes(i)).length; return { n, all: ids.length, c: ids.length ? Math.round((n / ids.length) * 100) : 0 }; };
-  const L = camp('leon'); const C = camp('cornouaille');
-  const caption = !L.n && !C.n ? 'Coche ta première pépite pour lancer le match !'
-    : L.c === C.c ? 'Égalité parfaite entre les deux pays !'
-      : `Ton cœur penche côté ${L.c > C.c ? 'Léon' : 'Cornouaille'}… l'autre pays t'attend !`;
-  return <VsBar className="geo-vs--light" l={L.c} r={C.c} tag={(id) => { const k = id === 'leon' ? L : C; return <><span className="geo-vs-n">{k.n}/{k.all} · </span>{k.c} %</>; }} caption={caption} />;
-}
-
 function Conquest({ places, done, todo, visited, onShare }) {
   const pct = places.length ? Math.round((done.length / places.length) * 100) : 0;
   const others = places.filter((p) => !visited.includes(p.id));
   const rest = places.length - done.length;
-  const pays = GRANDS_PAYS.flatMap((g) => g.pays.filter((r) => r.ids.length).map((r) => { const m = r.ids.filter((id) => visited.includes(id)).length; return { ...r, m, n: r.ids.length, c: Math.round((m / r.ids.length) * 100) }; }));
+  const pays = GRANDS_PAYS.flatMap((g) => g.pays.filter((r) => r.ids.length).map((r) => { const m = r.ids.filter((id) => visited.includes(id)).length; return { ...r, g: g.id, m, n: r.ids.length, c: Math.round((m / r.ids.length) * 100) }; }));
   const types = TAGS.map((t) => { const all = places.filter((p) => p.tags?.includes(t.id)); const n = all.filter((p) => visited.includes(p.id)).length; return { ...t, all: all.length, n, c: all.length ? Math.round((n / all.length) * 100) : 0 }; }).filter((t) => t.all);
   return (
     <>
       <div className="acc-bento">
         <section className="acc-hero">
-          <span className="acc-hero-herm" aria-hidden="true">{Array.from({ length: 24 }, (_, i) => <Icon key={i} name="hermine" size={20} />)}</span>
-          <span className="acc-kicker">Ma conquête du bout du monde</span>
-          <div className="acc-hero-main">
-            <Ring pct={pct} size={184} stroke={14}><img className="acc-hero-flag" src={`${BASE}territoires/finistere.svg`} alt="" /><b className="acc-hero-pct">{pct}<small>%</small></b></Ring>
-            <div className="acc-hero-txt">
-              <strong>du Finistère conquis</strong>
-              <span><em>{done.length}</em> pépite{done.length > 1 ? 's' : ''} visitée{done.length > 1 ? 's' : ''} sur {places.length}</span>
-              <button className="acc-defi" onClick={onShare}><Icon name="share" size={16} />Défier mes amis</button>
-            </div>
+          <span className="acc-hero-herm" aria-hidden="true"><Icon name="hermine" size={120} /></span>
+          <span className="acc-kicker">Ma conquête du Penn‑ar‑Bed</span>
+          <Ring pct={pct} size={208} stroke={14}><img className="acc-hero-flag" src={`${BASE}territoires/finistere.svg`} alt="" /><b className="acc-hero-pct">{pct}<small>%</small></b></Ring>
+          <div className="acc-hero-txt">
+            <strong>du Finistère conquis</strong>
+            <span><em>{done.length}</em> pépite{done.length > 1 ? 's' : ''} visitée{done.length > 1 ? 's' : ''} sur {places.length}</span>
           </div>
-          <MyMatch visited={visited} />
+          <button className="acc-defi" onClick={onShare}><Icon name="share" size={16} />Défier mes amis</button>
         </section>
         <section className="acc-mapcard"><MyMap visited={done} others={others} /><span className="acc-map-chip"><i className="acc-legend" />{done.length} pépite{done.length > 1 ? 's' : ''} cochée{done.length > 1 ? 's' : ''}</span></section>
         <div className="acc-minis">
@@ -136,15 +112,24 @@ function Conquest({ places, done, todo, visited, onShare }) {
       </div>
       <section className="acc-sec">
         <div className="acc-sec-head"><h2>Mes tampons de territoires</h2><small className="acc-count">{pays.filter((r) => r.m).length}/{pays.length} tamponnés</small></div>
-        <ul className="acc-stamps">
-          {pays.map((r, i) => (
-            <li key={r.id} className={r.m ? 'is-on' : ''} style={{ '--rot': `${((i * 37) % 9) - 4}deg` }}>
-              <span className="acc-stamp-flag"><TerritoryFlag region={r} /></span>
-              <strong>{r.label}</strong>
-              <small>{r.m ? `${r.m}/${r.n} · ${r.c} %` : `0/${r.n} · à tamponner`}</small>
-            </li>
-          ))}
-        </ul>
+        {GRANDS_PAYS.map((g) => {
+          const list = pays.filter((r) => r.g === g.id); if (!list.length) return null;
+          const n = list.reduce((t, r) => t + r.m, 0); const all = list.reduce((t, r) => t + r.n, 0); const c = Math.round((n / all) * 100);
+          return (
+            <div key={g.id} className="acc-fam" style={{ '--fam': g.color }}>
+              <div className="acc-fam-head"><span className="acc-flag acc-flag--lg"><TerritoryFlag region={g} /></span><strong>{g.label}</strong><small>{n}/{all} pépites</small><span className="acc-meter"><span style={{ width: `${c}%` }} /></span><b>{c} %</b></div>
+              <ul className="acc-stamps">
+                {list.map((r, i) => (
+                  <li key={r.id} className={r.m ? 'is-on' : ''} style={{ '--rot': `${((i * 37) % 7) - 3}deg` }}>
+                    <span className="acc-stamp-flag"><TerritoryFlag region={r} /></span>
+                    <strong>{r.label}</strong>
+                    <small>{r.m ? `${r.m}/${r.n} · ${r.c} %` : `0/${r.n}`}</small>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          );
+        })}
       </section>
       <section className="acc-sec">
         <div className="acc-sec-head"><h2>Ma collection de pépites</h2></div>
@@ -252,7 +237,6 @@ export default function AccountPage({ visited, wanted, tab: tab0 = 0, geoOn = fa
   const done = places.filter((p) => visited.includes(p.id));
   const todo = wanted.map((id) => getPlace(id)).filter(Boolean);
   const pct = places.length ? Math.round((done.length / places.length) * 100) : 0;
-  const grade = gradeOf(done.length, places.length);
   const [name, setName] = useState(() => { try { return localStorage.getItem(NAME_KEY) || ''; } catch { return ''; } });
   const [editing, setEditing] = useState(false);
   const saveName = (v) => { const n = v.trim().slice(0, 40); setName(n); setEditing(false); try { if (n) localStorage.setItem(NAME_KEY, n); else localStorage.removeItem(NAME_KEY); localStorage.setItem('guideme:initials', n ? n.split(/\s+/).map((w) => w[0]).join('').slice(0, 2).toUpperCase() : ''); } catch { /* stockage indisponible */ } };
@@ -293,7 +277,6 @@ export default function AccountPage({ visited, wanted, tab: tab0 = 0, geoOn = fa
                   <input name="n" defaultValue={name} placeholder="Ton prénom" autoFocus maxLength={40} onBlur={(e) => saveName(e.target.value)} aria-label="Ton prénom" />
                 </form>
               ) : <h1>{name || 'Mon compte'}</h1>}
-              <p><b>{grade.title} du Penn-ar-Bed</b>{grade.next ? <> · plus que {grade.need} pépite{grade.need > 1 ? 's' : ''} pour passer {grade.next}</> : ' · tu as tout conquis !'}</p>
             </div>
             <button className="acc-edit" onClick={() => setEditing(true)}><Pencil /><span className="seg-long">Modifier le profil</span><span className="seg-short">Modifier</span></button>
           </div>
