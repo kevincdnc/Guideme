@@ -4467,3 +4467,8 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
   .mfilters--panel .mf-cta.is-empty, .mfilters--panel .mf-cta:disabled { background: var(--g-100); color: var(--g-500); cursor: default; }
   .mfilters--panel .mf-empty { margin-top: var(--sp-8); line-height: var(--lh-snug); color: var(--g-500); }
 }
+
+/* Desktop : 4 px de moins entre la ligne « X pépites / Filtrer » et la première carte */
+@media (min-width: 900px) {
+  .side-head + .sidebar-list { padding-top: var(--sp-2); }
+}
