@@ -5,10 +5,8 @@ import Lightbox from './Lightbox.jsx';
 import SafeImg from './SafeImg.jsx';
 import { sized } from '../lib/img.js';
 import logoGrisRaw from '../assets/logo-guideme-gris.svg?raw';
-import logoRaw from '../assets/logo-guideme.svg?raw';
 import ENRICH from '../data/enrichScores.json';
 import Brand from './Brand.jsx';
-import Hermine from './Hermine.jsx';
 import { TerritoryFlag } from './Territory.jsx';
 import { sectionImages } from '../lib/sectionImages.js';
 import { protectionsOf, PROT_TYPES, Logo as ProtLogo, ProtTip, tipOf } from './Protections.jsx';
@@ -548,7 +546,6 @@ function Timeline({ items, linkify = (t) => t, texts = [], onMore }) {
   const box = useRef(null);
   const card = useRef(null);
   const n = items.length;
-  const t = items[cur];
   const x = (i) => (n > 1 ? (i / (n - 1)) * 100 : 50);
   // place la carte sous le point actif, sans sortir du cadre
   useLayoutEffect(() => {
@@ -671,24 +668,6 @@ function AnecdoteSlider({ section, place, currentId, onListen, linkify = (t) => 
   );
 }
 
-// Records : médailles compactes (colonne de droite sur desktop)
-function Records({ place, goTo, compact }) {
-  return (
-    <ul className={`records ${compact ? 'records--compact' : ''} ${place.records.length === 1 ? 'records--one' : ''}`} aria-label="Médailles">
-      {place.records.map((r) => (
-        <li key={r.title} className={`record record--${r.medal}`}>
-          <span className="record-medal"><Icon name="medal" size={compact ? 16 : 20} stroke={1.8} /></span>
-          <div className="record-body">
-            {r.scope && r.scope !== 'France' && <span className="record-scope">{r.scope}</span>}
-            <strong>{r.title}</strong>
-            <span className="record-text">{r.text}</span>
-          </div>
-          {r.more && <button className="record-more" onClick={() => goTo('records')}>En savoir plus <Icon name="chevron" size={13} /></button>}
-        </li>
-      ))}
-    </ul>
-  );
-}
 
 
 // ======================================================================
@@ -705,7 +684,6 @@ function Records({ place, goTo, compact }) {
 // (calculée au build par scripts/build-places-index.mjs, même méthode que le Studio)
 // Logo gris du pied de fiche (fourni par l'équipe, déjà en gris)
 const LOGO_GRIS = logoGrisRaw.replace('width="861" height="162"', 'width="110" height="21" aria-hidden="true" focusable="false"');
-const LOGO_MONO = logoRaw.replace(/<svg[^>]*>/, (t) => t.replace(/width="\d+" height="\d+"/, 'width="120" height="23"').replace('<svg', '<svg aria-hidden="true" focusable="false"')).replace(/fill="(?!none)[^"]*"/g, 'fill="currentColor"').replace(/stroke="(?!none)[^"]*"/g, 'stroke="currentColor"').replace(/opacity="[^"]*"/g, '');
 function GuideCredit({ id }) {
   const e = ENRICH[id];
   return (
@@ -837,23 +815,6 @@ function RouteModal({ place, onClose }) {
   );
 }
 
-// Paragraphes d'une partie du récit : les deux premiers visibles, la suite derrière « Lire la suite »
-function Paras({ s, currentId, linkify }) {
-  const [open, setOpen] = useState(false);
-  const N = 2;
-  const hidden = s.paragraphs.length - N;
-  const reading = s.paragraphs.findIndex((_, i) => currentId === `${s.id}-${i}`);
-  const show = open || hidden <= 1 || reading >= N;
-  const list = show ? s.paragraphs : s.paragraphs.slice(0, N);
-  return (
-    <>
-      {list.map((p, i) => (
-        <p key={i} data-block={`${s.id}-${i}`} className={`para ${currentId === `${s.id}-${i}` ? 'is-reading' : ''}`}>{linkify(p)}</p>
-      ))}
-      {!show && <button className="more-btn" onClick={() => setOpen(true)}>Lire la suite <Icon name="chevron" size={14} style={{ transform: 'rotate(90deg)' }} /></button>}
-    </>
-  );
-}
 
 // En images : onglets Archives / Photos / Vidéos, ouverts dès le départ, galerie en 2 colonnes
 function MediaTabs({ place, onOpen }) {
@@ -943,7 +904,6 @@ function Fold({ id, title, count, icon, children, className = '', open }) {
   );
 }
 
-const isWide = () => typeof window !== 'undefined' && window.matchMedia('(min-width: 900px)').matches;
 
 export default function Guide({ place: lite, onClose, variant = 'panel' }) {
   // L'accueil ne connaît qu'un résumé du lieu : la fiche prend le contenu complet (places.js)

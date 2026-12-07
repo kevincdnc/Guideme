@@ -1,5 +1,5 @@
 import { seoTitle, seoDescription } from './data/seo.js';
-import { lazy, memo, startTransition, Suspense, useCallback, useEffect, useId, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { lazy, memo, startTransition, Suspense, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 // Carte chargée à part (maplibre pèse ~800 Ko) : elle ne bloque pas l'affichage des fiches
 const MapView = lazy(() => import('./components/MapView.jsx'));
 // Fiche : chargée à part (avec le contenu complet des lieux), seulement quand on en ouvre une
@@ -15,9 +15,9 @@ import ColorTuner from './components/ColorTuner.jsx'; // TEMPORAIRE
 import { useVisited, useFavorites } from './hooks/useVisited.js';
 import { PLACES, TAGS, REGIONS, GRANDS_PAYS, getPlace, RANK } from './data/placesLight.js';
 import { TerritoryTile, TerritoryFlag } from './components/Territory.jsx';
-import { Logo, PROT_GROUPS, protKeysOf } from './components/Protections.jsx';
+import { protKeysOf } from './components/Protections.jsx';
 import { VisitStamp } from './components/VisitStamp.jsx';
-import { Welcome, useWelcome, activeFilters, MapFilters, SheetRow, FiltersPage, TerrPicker } from './components/MobileUX.jsx';
+import { Welcome, useWelcome, activeFilters, MapFilters, SheetRow, FiltersPage } from './components/MobileUX.jsx';
 import { createPortal, flushSync } from 'react-dom';
 
 // Navigation par hash : #/ (carte) ou #/lieu/<id> (fiche)
@@ -51,9 +51,6 @@ function useIsDesktop() {
 
 const TAG_BY_ID = Object.fromEntries(TAGS.map((t) => [t.id, t]));
 const SIDEBAR_W = 480;
-// Maquettes du mode liste (ordinateur), à choisir : ?liste=a (sommaire), b (pleine largeur), c (panneau de filtres)
-const LIST_UX = typeof location !== 'undefined' ? new URLSearchParams(location.search).get('liste') : null;
-const goAnchor = (id) => document.getElementById(`gl-${id}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
 async function sharePlace(place) {
   const url = `${location.origin}${import.meta.env.BASE_URL}lieu/${place.id}/`;
   try {
@@ -553,7 +550,7 @@ function AvatarPlaceholder() {
 }
 function ProfileMenu({ onOpen, onAccount }) {
   const [fav, toggleFav] = useFavorites();
-  const [visitedIds, toggleVisitedId] = useVisited();
+  const [visitedIds] = useVisited();
   const initials = (() => { try { return localStorage.getItem(INITIALS_KEY) || ''; } catch (e) { return ''; } })();
   const [open, setOpen] = useState(false);
   const hoverProfile = useHoverOpen(setOpen);
@@ -684,277 +681,6 @@ function AccountPage({ visited, wanted, onClose, onOpen }) {
   );
 }
 
-// Puces de catégories. Barre latérale : sur deux lignes, loupe en bout de ligne.
-// Mobile : une seule ligne, la loupe ouvre la recherche et la liste complète des tags.
-// Compteur d'une ligne du menu « + » : coche à sa gauche quand la ligne est active
-function MenuCount({ n, on }) {
-  return <span className="tag-menu-count">{on && <Icon name="check" size={13} stroke={3} />}<b>{n}</b></span>;
-}
-const BAR_HIDDEN = ['plage'];
-// Raccourci temporaire (phase de test sur le Cap Sizun) : puce du territoire juste après « Tous ». À retirer ensuite.
-const FOCUS_ZONE = null; // tag temporaire d'un territoire (ex. 'cap-sizun') juste après « Tous » ; null = aucun
-// Maquette C2 : vignette photo (photo en haut, titre, commune, médailles), boutons to-do / visité sur la photo
-function PlaceTile({ place, onOpen, visited, onToggleVisited, wanted, onToggleWanted, eager }) {
-  return (
-    <div role="button" tabIndex={0} className={`ptile ${visited ? 'is-visited' : ''}`} onClick={() => onOpen(place.id)} onKeyDown={(e) => e.key === 'Enter' && onOpen(place.id)}>
-      <div className="ptile-img">{place.hero && <SafeImg src={sized(place.thumb || place.hero.src, 640)} alt="" loading={eager ? 'eager' : 'lazy'} decoding="async" />}
-        <span className="ptile-btns">
-          <button className={`ptile-btn ${wanted ? 'is-on' : ''}`} onClick={(e) => { e.stopPropagation(); onToggleWanted?.(place.id); }} aria-label="To-do"><Icon name="star" size={15} stroke={2.2} /></button>
-          <button className={`ptile-btn ptile-btn--ok ${visited ? 'is-on' : ''}`} onClick={(e) => { e.stopPropagation(); onToggleVisited?.(place.id); }} aria-label="Déjà visité"><Icon name="check" size={15} stroke={2.6} /></button>
-        </span>
-      </div>
-      <div className="ptile-body"><h3>{place.shortTitle}</h3><span className="pc-meta"><span>{place.commune.split(' · ')[0].split(' & ')[0]}</span>{place.records?.length > 0 && <span className="pc-records"><Icon name="medalSolid" size={14} stroke={2.2} /> {place.records.length}</span>}</span></div>
-    </div>
-  );
-}
-
-// Mode liste : tous les spots en lignes, rangés par grand pays (Léon, Cornouaille) puis par pays, chacun avec son drapeau
-function GroupedList({ places, render }) {
-  const groups = GRANDS_PAYS.map((g) => ({ g, pays: g.pays.map((r) => ({ r, list: r.ids.map((id) => places.find((p) => p.id === id)).filter(Boolean) })).filter((x) => x.list.length) })).filter((x) => x.pays.length);
-  const placed = new Set(groups.flatMap((x) => x.pays.flatMap((y) => y.list.map((p) => p.id))));
-  const rest = places.filter((p) => !placed.has(p.id));
-  let i = 0;
-  return (
-    <div className="glist">
-      {groups.map(({ g, pays }) => (
-        <section key={g.id} id={`gl-${g.id}`} className="glist-g">
-          <h2 className="glist-gh"><span className="glist-flag"><TerritoryFlag region={g} /></span>{g.label}<em>{pays.reduce((n, x) => n + x.list.length, 0)}</em></h2>
-          {pays.map(({ r, list }) => (
-            <div key={r.id} id={`gl-${r.id}`} className="glist-r">
-              <h3 className="glist-rh">{r.flag && <span className="glist-flag glist-flag--s"><TerritoryFlag region={r} /></span>}{r.label}<em>{list.length}</em></h3>
-              <div className="glist-items">{list.map((p) => render(p, i++))}</div>
-            </div>
-          ))}
-        </section>
-      ))}
-      {rest.length > 0 && <div className="glist-r"><div className="glist-items">{rest.map((p) => render(p, i++))}</div></div>}
-    </div>
-  );
-}
-
-function TagBar({ value, onChange, places, wrap, activeOnly = false, twoRows = false, resultCount = null, statusOutside = false, query, onQuery, visitedCount = 0, wantedCount = 0, statusInMenu = false, zone = null, onZone, legend = false, onLegend, prots = [], onProts, types = [], onTypes }) {
-  const [open, setOpen] = useState(false);
-  const moreRef = useRef(null);
-  const menuRef = useRef(null);
-  // Sur ordinateur, le menu s'ouvre sur la carte, juste à droite du bouton « + » (aligné sur son haut)
-  const [menuPos, setMenuPos] = useState(null);
-  useEffect(() => {
-    if (!open || !moreRef.current || window.innerWidth < 900) { setMenuPos(null); return; }
-    const side = moreRef.current.closest('.sidebar');
-    // à droite de la barre latérale (sur la carte), aligné sur le haut du bouton « + »
-    const place = () => { const r = moreRef.current.getBoundingClientRect(); const right = side ? side.getBoundingClientRect().right : r.right; setMenuPos({ top: `${r.top}px`, left: `${right + 24}px`, maxHeight: `${Math.max(240, window.innerHeight - r.top - 16)}px` }); };
-    place();
-    side?.addEventListener('scroll', place, { passive: true });
-    return () => side?.removeEventListener('scroll', place);
-  }, [open]);
-  const boxRef = useRef(null);
-  const barRef = useRef(null);
-  // « Légendaire » n'est pas un type de spot : c'est un filtre à part (interrupteur dans le menu « + »)
-  const used = TAGS.filter((t) => t.id !== 'legende' && places.some((p) => p.tags?.includes(t.id)));
-  const zoneObj = zone ? [...GRANDS_PAYS, ...REGIONS].find((r) => r.id === zone) : null;
-  const zoneBig = zoneObj ? (zoneObj.pays ? zoneObj : GRANDS_PAYS.find((g) => g.id === zoneObj.parent)) : null;
-  const zoneCount = (r) => places.filter((p) => r.ids.includes(p.id)).length;
-  const protCount = (k) => places.filter((p) => protKeysOf(p).includes(k)).length;
-  const toggle = (arr, id) => (arr.includes(id) ? arr.filter((x) => x !== id) : [...arr, id]);
-  // Onglets du menu : ancres dans la liste (clic = défilement ; l'onglet suit le défilement)
-  const [sec, setSec] = useState('type');
-  const tabsRef = useRef(null);
-  const secOffset = () => (tabsRef.current?.offsetHeight || 0) + 6;
-  const goSec = (id) => {
-    const m = menuRef.current; const el = m?.querySelector(`[data-sec="${id}"]`);
-    if (!m || !el) return;
-    setSec(id);
-    m.scrollTo({ top: id === 'type' ? 0 : el.offsetTop - secOffset(), behavior: 'smooth' });
-  };
-  // Hauteur du menu : il s'arrête sous « Cornouaille » (le reste défile), sans dépasser l'écran
-  const [menuH, setMenuH] = useState(null);
-  useEffect(() => {
-    if (!open) { setMenuH(null); return; }
-    requestAnimationFrame(() => {
-      // hauteur : jusqu'au début des distinctions (titre + une ligne et demie), pour montrer qu'on peut faire défiler
-      const m = menuRef.current; const prot = m?.querySelector('[data-sec="prot"]');
-      const last = m?.querySelector('[data-sec="zone"] .tag-menu-zone:last-child > .tag-menu-item');
-      if (!m || (!prot && !last)) return;
-      if (prot) { setMenuH(prot.offsetTop + 96); return; }
-      const pad = parseFloat(getComputedStyle(m).paddingBottom) || 0;
-      setMenuH(last.offsetTop + last.offsetHeight + pad + 4);
-    });
-  }, [open]);
-  const onMenuScroll = () => {
-    const m = menuRef.current; if (!m) return;
-    m.classList.toggle('is-scrolled', m.scrollTop > 2);
-    let cur = 'type';
-    m.querySelectorAll('[data-sec]').forEach((el) => { if (el.offsetTop - secOffset() - 24 <= m.scrollTop) cur = el.dataset.sec; });
-    if (m.scrollTop > 0 && m.scrollTop + m.clientHeight >= m.scrollHeight - 2) cur = 'prot';
-    setSec(cur);
-  };
-  // Toutes les puces, dans l'ordre fixe ; la puce choisie passe en tête (en noir, alignée à gauche)
-  const all = [
-    { id: null, el: <button key="all" className={`tag ${!value && !types.length ? 'is-active' : ''}`} onClick={() => pick(null)} aria-pressed={!value && !types.length}>Tous</button> },
-    ...(() => { const f = REGIONS.find((r) => r.id === FOCUS_ZONE); if (!f) return []; const on = zone === FOCUS_ZONE; return [{ id: `focus-${f.id}`, el: (
-      <button key={`focus-${f.id}`} className={`tag tag--zone ${on ? 'is-active' : ''}`} onClick={() => onZone?.(on ? null : f)} aria-pressed={on} aria-label={on ? `Retirer le filtre ${f.label}` : undefined}>
-        <span className="tag-zone-flag"><TerritoryFlag region={f} /></span> {f.label}{on && <> <Icon name="close" size={13} stroke={2.6} /></>}
-      </button>) }]; })(),
-    // Mobile : mes visités et ma to-do, juste après « Tous », en version compacte (icône + nombre)
-    ...(!statusOutside && ((!statusInMenu && visitedCount > 0) || value === 'visited') ? [{ id: 'visited', el: (
-      <button key="visited" className={`tag tag--visited tag--count ${value === 'visited' ? 'is-active' : ''}`} onClick={() => pick(value === 'visited' ? null : 'visited')} aria-pressed={value === 'visited'} aria-label={`${visitedCount} pépite${visitedCount > 1 ? 's' : ''} visitée${visitedCount > 1 ? 's' : ''}`}>
-        <Icon name="check" size={14} stroke={2.8} /> {visitedCount}
-      </button>) }] : []),
-    ...(!statusOutside && ((!statusInMenu && wantedCount > 0) || value === 'wanted') ? [{ id: 'wanted', el: (
-      <button key="wanted" className={`tag tag--wanted tag--count ${value === 'wanted' ? 'is-active' : ''}`} onClick={() => pick(value === 'wanted' ? null : 'wanted')} aria-pressed={value === 'wanted'} aria-label={`${wantedCount} dans ta to-do list`}>
-        <Icon name="star" size={14} stroke={2.2} /> {wantedCount}
-      </button>) }] : []),
-    ...(legend ? [{ id: 'legend', el: (
-      <button key="legend" className="tag tag--legend is-active" onClick={() => onLegend?.(false)} aria-label="Retirer le filtre Légendaires">
-        <TypeIcon name="legende" size={15} /> Légendaires <Icon name="close" size={13} stroke={2.6} />
-      </button>) }] : []),
-    // Distinctions choisies (plusieurs possibles) : logo en version fond noir
-    ...PROT_GROUPS.filter((g) => prots.includes(g.key)).map((g) => ({ id: `prot-${g.key}`, el: (
-      <button key={`prot-${g.key}`} className="tag tag--prot is-active" onClick={() => onProts?.(prots.filter((k) => k !== g.key))} aria-label={`Retirer le filtre ${g.label}`}>
-        <span className="tag-prot-logo"><Logo type={g.key} dark /></span> {g.label} <Icon name="close" size={13} stroke={2.6} />
-      </button>) })),
-    // Grands pays (Léon, Cornouaille) toujours proposés ; le territoire choisi (grand pays ou pays) prend leur place, avec ×
-    ...GRANDS_PAYS.map((g) => {
-      const on = zoneObj && zoneObj.id !== FOCUS_ZONE && (zoneObj.id === g.id || zoneObj.parent === g.id) ? zoneObj : null;
-      return { id: `zone-${g.id}`, el: on ? (
-        <button key={`zone-${g.id}`} className="tag tag--zone is-active" onClick={() => onZone?.(null)} aria-label={`Retirer le filtre ${on.label}`}>
-          <span className="tag-zone-flag"><TerritoryFlag region={on} /></span> {on.label} <Icon name="close" size={13} stroke={2.6} />
-        </button>
-      ) : (
-        <button key={`zone-${g.id}`} className="tag tag--zone" onClick={() => onZone?.(g)}>
-          <span className="tag-zone-flag"><TerritoryFlag region={g} /></span> {g.label}
-        </button>
-      ) };
-    }),
-    // Barre : « Plage » (1 seul spot) n'y figure que s'il est choisi, pour tenir sur 2 lignes avec Léon et Cornouaille ;
-    // il reste dans le menu « + »
-    ...used.filter((t) => !BAR_HIDDEN.includes(t.id) || types.includes(t.id)).map((t) => ({ id: t.id, el: (
-      <button key={t.id} className={`tag ${types.includes(t.id) ? 'is-active' : ''}`} onClick={() => onTypes?.(toggle(types, t.id))} aria-pressed={types.includes(t.id)}>
-        <TypeIcon name={t.type} size={15} /> {t.label}
-      </button>) })),
-  ];
-  // Ordre fixe (« Tous » toujours en premier) ; la barre défile pour amener la puce choisie à gauche
-  const items = all;
-  useEffect(() => {
-    const bar = barRef.current; if (!bar || wrap) return; // tous les tags affichés : rien à faire défiler
-    const btn = value || types.length ? bar.querySelector('.tag.is-active') : null;
-    bar.style.paddingRight = '';
-    const left = btn ? btn.getBoundingClientRect().left - bar.getBoundingClientRect().left + bar.scrollLeft : 0;
-    // en fin de liste, un espace est ajouté à droite pour que la puce puisse quand même venir à gauche
-    const missing = left + bar.clientWidth - bar.scrollWidth;
-    if (missing > 0) bar.style.paddingRight = `${missing}px`;
-    bar.scrollTo({ left, behavior: 'smooth' });
-  }, [value, types.length]);
-  const count = (id) => places.filter((p) => p.tags?.includes(id)).length;
-  const q = norm(query.trim());
-  const menuTags = q ? used.filter((t) => norm(t.label).includes(q)) : used;
-  const pick = (id) => { onChange(id); setOpen(false); onQuery(''); };
-  useEffect(() => {
-    if (!open) return;
-    const close = (e) => { if (boxRef.current?.contains(e.target)) return; if (window.innerWidth < 900 && e.target.closest?.('.map, .map-tools, .zoom-chip')) return; /* mobile : la carte reste jouable */ setOpen(false); };
-    document.addEventListener('pointerdown', close);
-    return () => document.removeEventListener('pointerdown', close);
-  }, [open]);
-  // Liste (ordinateur) : seulement les filtres actifs, au-dessus des résultats ; rien si aucun filtre
-  if (activeOnly) {
-    const on = items.filter((it) => it.id !== null && String(it.el.props.className || '').includes('is-active'));
-    if (!on.length) return null;
-    return <div className="tagbar-wrap is-wrap is-active-only"><div className="tagbar" role="toolbar" aria-label="Filtres actifs">{on.map((it) => it.el)}</div></div>;
-  }
-  // Accueil (ordinateur) : 1re ligne « Tous » + territoires, 2e ligne les types (qui défilent) puis « + » en bout de ligne
-  const typeIds = new Set(used.map((t) => t.id));
-  const rows = twoRows && wrap;
-  return (
-    <div className={`tagbar-wrap ${wrap ? 'is-wrap' : ''} ${rows ? 'is-rows' : ''}`} ref={boxRef}>
-      <div className="tagbar" role="toolbar" aria-label="Filtrer par catégorie" ref={barRef}>
-        {rows ? <>
-          {items.filter((it) => !typeIds.has(it.id)).map((it) => it.el)}
-          <div className="tag-row2"><div className="tag-row2-scroll">{items.filter((it) => typeIds.has(it.id)).map((it) => it.el)}</div>
-            <button ref={moreRef} className={`tag tag-plus ${open || query ? 'is-open' : ''}`} onClick={() => setOpen((o) => !o)} aria-label="Toutes les catégories" aria-expanded={open}><Icon name="plus" size={15} stroke={2.4} /></button></div>
-        </> : items.map((it) => it.el)}
-        {wrap && !rows && (
-          <button ref={moreRef} className={`tag tag-plus ${open || query ? 'is-open' : ''}`} onClick={() => setOpen((o) => !o)} aria-label="Toutes les catégories" aria-expanded={open}>
-            <Icon name="plus" size={15} stroke={2.4} />
-          </button>
-        )}
-      </div>
-      {!wrap && <button ref={moreRef} className={`tag-more ${open || query ? 'is-open' : ''}`} onClick={() => setOpen((o) => !o)} aria-label="Toutes les catégories" aria-expanded={open}>
-        <Icon name="plus" size={16} stroke={2.4} />
-      </button>}
-      {open && <div className="tag-menu-scrim" onClick={() => setOpen(false)} aria-hidden="true" />}
-      {open && (
-        <div className="tag-menu" role="menu" style={menuPos ? { ...menuPos, ...(menuH ? { maxHeight: `min(${menuPos.maxHeight}, ${menuH}px)` } : {}) } : menuH ? { '--menu-h': `${menuH}px` } : undefined} ref={menuRef} onScroll={onMenuScroll}>
-          {/* Mobile : en-tête collant avec les filtres choisis (toucher un filtre le retire) */}
-          {(() => { const on = items.filter((it) => it.id !== null && String(it.el.props.className || '').includes('is-active')); return on.length ? <div className="tag-menu-active">{on.map((it) => it.el)}</div> : null; })()}
-          <button role="menuitemcheckbox" aria-checked={legend} className={`tag-menu-legend ${legend ? 'is-on' : ''}`} onClick={() => onLegend?.(!legend)}>
-            <span className="tag-menu-legend-ico"><TypeIcon name="legende" size={18} /></span>
-            <span className="tag-menu-legend-txt"><strong>Légendaires uniquement</strong></span>
-            <span className="tag-menu-legend-n">{places.filter((p) => p.tags?.includes('legende')).length}</span>
-            <i className="tag-switch" aria-hidden="true" />
-          </button>
-          {/* Une seule liste (types, puis territoires, puis distinctions) ; les onglets y font défiler */}
-          {!q && (
-            <div className="tag-menu-tabs" role="tablist" aria-label="Aller à" ref={tabsRef}>
-              {[['type', 'Type'], ['zone', 'Territoire'], ['prot', 'Distinction']].map(([id, label]) => (
-                <button key={id} role="tab" aria-selected={sec === id} className={sec === id ? 'is-on' : ''} onClick={() => goSec(id)}>
-                  {label}{(id === 'type' && types.length > 0) || (id === 'zone' && !!zone) || (id === 'prot' && prots.length > 0) ? <i className="tag-menu-dot" aria-hidden="true" /> : null}
-                </button>
-              ))}
-            </div>
-          )}
-          <div className="tag-menu-sec" data-sec="type">
-            {!q && <p className="tag-menu-title">Types de pépites</p>}
-            {menuTags.map((t) => (
-              <button key={t.id} role="menuitemcheckbox" aria-checked={types.includes(t.id)} className={`tag-menu-item ${types.includes(t.id) ? 'is-active' : ''}`} onClick={() => onTypes?.(toggle(types, t.id))}>
-                <TypeIcon name={t.type} size={17} /> <span>{t.label}</span> <MenuCount n={count(t.id)} on={types.includes(t.id)} />
-              </button>
-            ))}
-          </div>
-          {!q && (
-            <div className="tag-menu-sec" data-sec="zone">
-              <p className="tag-menu-title">Territoires</p>
-              {GRANDS_PAYS.map((g) => (
-                <div key={g.id} className="tag-menu-zone">
-                  <button role="menuitemradio" aria-checked={zone === g.id} aria-expanded={zoneBig?.id === g.id} className={`tag-menu-item tag-menu-item--zone ${zone === g.id ? 'is-active' : ''} ${zoneBig?.id === g.id ? 'is-open' : ''}`}
-                    onClick={(e) => {
-                      const btn = e.currentTarget;
-                      onZone?.(zone === g.id ? null : g);
-                      // le grand pays remonte en haut du menu : ses pays sont visibles juste en dessous
-                      requestAnimationFrame(() => menuRef.current?.scrollTo({ top: btn.offsetTop - 8, behavior: 'smooth' }));
-                    }}>
-                    <span className="tag-menu-flag"><TerritoryFlag region={g} /></span> <span>{g.label}</span> <MenuCount n={zoneCount(g)} on={zone === g.id} />
-                  </button>
-                  {zoneBig?.id === g.id && (
-                    <div className="tag-menu-pays">
-                      {g.pays.filter((r) => zoneCount(r) > 0 || r.showEmpty).map((r) => (
-                        <button key={r.id} role="menuitemradio" aria-checked={zone === r.id} className={`tag-menu-item tag-menu-item--pays ${zone === r.id ? 'is-active' : ''}`}
-                          onClick={() => onZone?.(zone === r.id ? g : r)}>
-                          <span className="tag-menu-flag tag-menu-flag--sm"><TerritoryFlag region={r} /></span> <span>{r.label}</span> <MenuCount n={zoneCount(r)} on={zone === r.id} />
-                        </button>
-                      ))}
-                    </div>
-                  )}
-                </div>
-              ))}
-            </div>
-          )}
-          {!q && (
-            <div className="tag-menu-sec" data-sec="prot">
-              <p className="tag-menu-title">Distinctions</p>
-              {PROT_GROUPS.filter((g) => protCount(g.key) > 0).map((g) => (
-                <button key={g.key} role="menuitemcheckbox" aria-checked={prots.includes(g.key)} className={`tag-menu-item tag-menu-item--prot ${prots.includes(g.key) ? 'is-active' : ''}`} onClick={() => onProts?.(toggle(prots, g.key))}>
-                  <span className="tag-menu-prot"><Logo type={g.key} /></span> <span>{g.label}</span> <MenuCount n={protCount(g.key)} on={prots.includes(g.key)} />
-                </button>
-              ))}
-            </div>
-          )}
-          {q && (() => { const n = places.filter((p) => searchText(p).includes(q)).length; return <p className="tag-menu-note">{n ? `${n} pépite${n > 1 ? 's' : ''} trouvée${n > 1 ? 's' : ''}, affichée${n > 1 ? 's' : ''} dans la liste.` : "Rien à l'horizon ! Essaie une autre recherche."}</p>; })()}
-          <button className="tag-menu-done" onClick={() => setOpen(false)}>{resultCount == null ? 'Voir la carte' : resultCount === 0 ? 'Aucune pépite par ici' : `Voir ${resultCount === 1 ? 'la pépite' : `les ${resultCount} pépites`}`}</button>
-        </div>
-      )}
-    </div>
-  );
-}
 
 // Indicateur de zoom (en haut à gauche de la carte) : apparaît en fondu pendant le zoom,
 // s'efface ~2,5 s après. 100 % = vue par défaut du Finistère. En dessous : taille des lieux.
@@ -1164,7 +890,6 @@ export default function App() {
     const t = setTimeout(() => mapRef.current?.fitPoints(visible.map((p) => p.coords)), 350);
     return () => clearTimeout(t);
   }, [query, visible]);
-  const available = visible.filter((p) => p.available).length;
   const allVisited = PLACES.filter((p) => visited.includes(p.id));
   // Mobile : page de filtres plein écran, filtres actifs (carte, panneau, page), popup d'accueil
   const [filtersOpen, setFiltersOpen] = useState(false);
@@ -1188,7 +913,6 @@ export default function App() {
   const statusBase = tag === 'visited' || tag === 'wanted' ? PLACES : visible;
   const visibleVisited = statusBase.filter((p) => visited.includes(p.id)).length;
   const visibleWanted = statusBase.filter((p) => wanted.includes(p.id)).length;
-  const totalSpots = PLACES.filter((p) => p.available).length;
   // Choix d'une distinction : filtre la liste et recadre la carte sur les lieux concernés
   const changeProts = (ks) => {
     setProts(ks);
@@ -1256,29 +980,6 @@ export default function App() {
   // Desktop : la fiche se pose par-dessus la navigation, la carte reste visible à droite
   const panelW = desktop ? Math.round(Math.max(560, Math.min(window.innerWidth * 0.44, 680))) : 0;
   // Espace laissé à la carte : carrousel en bas (mobile), liste et fiche à gauche (desktop)
-  const [deskView, setDeskView] = useState(LIST_UX ? 'list' : 'map'); // ordinateur : carte ou liste
-  const [tagsFloat, setTagsFloat] = useState(false);
-  // Tags collés en haut pendant le défilement de la colonne : classe .is-stuck (marge sous les tags)
-  useEffect(() => {
-    if (!desktop) return undefined;
-    const side = document.querySelector('.sidebar');
-    if (!side) return undefined;
-    const onScroll = () => {
-      // les tags de la colonne sont recherchés à chaque fois (la colonne change en mode liste : l'ancien élément
-      // détaché faisait croire que les tags étaient sortis de l'écran, d'où deux barres en haut de colonne)
-      const wrap = [...side.querySelectorAll('.tagbar-wrap')].find((w) => !w.closest('.tagbar-float'));
-      if (!wrap || side.scrollTop <= 0) { wrap?.classList.remove('is-stuck'); setTagsFloat(false); return; }
-      const stuck = wrap.getBoundingClientRect().top <= side.getBoundingClientRect().top + parseFloat(getComputedStyle(wrap).top || 0) + 0.5 && side.scrollTop > 0;
-      wrap.classList.toggle('is-stuck', stuck);
-      // tous les tags (sur plusieurs lignes) sortis de l'écran sous la barre du haut : la barre sur une ligne prend le relais
-      const bar = side.querySelector('.brand-bar');
-      const limit = (bar ? bar.getBoundingClientRect().bottom : side.getBoundingClientRect().top) + 4;
-      setTagsFloat(wrap.getBoundingClientRect().bottom < limit + 8);
-    };
-    side.addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
-    return () => side.removeEventListener('scroll', onScroll);
-  }, [desktop, deskView]);
   // Territoire choisi dans la popup de progression : zone colorée sur la carte, cadrée dans la partie
   // de l'écran que la popup ne cache pas (à sa droite sur ordinateur, en dessous sinon)
   // Mobile : espace libre de la carte entre la popup de progression (en haut) et le panneau du bas
@@ -1354,7 +1055,6 @@ export default function App() {
   const onRailScroll = useRef(null);
   // Feuille mobile, trois crans comme sur iOS : 'mini' (poignée + début des tags, la carte prend la place),
   // 'map' (cran intermédiaire : carrousel + tags) et 'list' (liste plein écran).
-  const listUx = deskView === 'list' ? (LIST_UX || 'c1') : null; // mode liste retenu : C1 (filtres à gauche)
   // Feuille façon iOS : elle suit le doigt, puis se cale sur un cran avec une courbe « ressort » ;
   // ouverture et fermeture animées. Les animations sont coupées si l'appareil demande moins de mouvement.
   const SPRING = 'cubic-bezier(.32,.72,0,1)';
@@ -1511,7 +1211,7 @@ export default function App() {
 
       {!desktop && !place && <ZoomBadge store={zoomStore} />}
       {!desktop && !place && <MapFilters actives={actives} onMore={() => setFiltersOpen(true)} />}
-      {desktop && !place && deskView === 'map' && deskActives.length > 0 && (
+      {desktop && !place && deskActives.length > 0 && (
         // Ordinateur : filtres actifs posés sur la carte (un clic retire le filtre), comme sur mobile
         <div className="map-filters map-filters--desk" role="toolbar" aria-label="Filtres actifs" style={{ left: SIDEBAR_W + 12 }}>
           {deskActives.map((f) => <button key={f.key} className="tag is-active mf-chip" onClick={f.remove} aria-label={`Retirer le filtre ${f.label}`}>{f.icon}<span>{f.label}</span><Icon name="close" size={13} stroke={2.6} /></button>)}
@@ -1541,7 +1241,7 @@ export default function App() {
         </button>
       </div>
 
-      {desktop && listUx !== 'b' && (
+      {desktop && (
         <aside className="sidebar">
           <header className="brand-bar"><Brand /><ProgressFlag visited={visited} onPick={select} onAccount={() => setAccount(true)} onTerritory={showTerritory} onOpenChange={(o) => o && mapRef.current?.goHome()} onFocusType={(id) => mapRef.current?.focusType(id)} onHoverPays={(r, ids) => mapRef.current?.hoverPays(r?.id, r?.color, ids)} /><ProfileMenu onOpen={open} onAccount={() => setAccount(true)} /></header>
           {filtersOpen ? (
@@ -1549,42 +1249,6 @@ export default function App() {
             <FiltersPage panel tag={tag} zone={zone} types={types} prots={prots} actives={deskActives} count={visible.length}
               visitedCount={allVisited.length} wantedCount={wanted.length} legend={legend} onLegend={setLegend} query={query} onQuery={setQuery}
               onTag={changeTag} onZone={changeZone} onTypes={changeTypes} onProts={changeProts} onClear={clearFilters} onClose={() => setFiltersOpen(false)} />
-          ) : (<>
-          {listUx === 'a' ? (
-            // Maquette A : la colonne devient le sommaire de la liste (territoires, drapeaux, compteurs)
-            <nav className="lux-toc" aria-label="Sommaire">
-              <p className="lux-kicker">Parcourir par territoire</p>
-              {GRANDS_PAYS.map((g) => { const n = visible.filter((p) => g.pays.some((r) => r.ids.includes(p.id))).length; if (!n) return null; return (
-                <div key={g.id} className="lux-toc-g">
-                  <button className="lux-toc-gh" onClick={() => goAnchor(g.id)}><span className="glist-flag"><TerritoryFlag region={g} /></span>{g.label}<em>{n}</em></button>
-                  {g.pays.map((r) => { const k = visible.filter((p) => r.ids.includes(p.id)).length; if (!k) return null; return (
-                    <button key={r.id} className="lux-toc-r" onClick={() => goAnchor(r.id)}>{r.flag ? <span className="glist-flag glist-flag--s"><TerritoryFlag region={r} /></span> : <i className="lux-dot" />}{r.label}<em>{k}</em></button>
-                  ); })}
-                </div>
-              ); })}
-              <div className="lux-progress"><b>{visited.length}</b> / {totalSpots} pépites visitées · <b>{wanted.length}</b> en to-do</div>
-            </nav>
-          ) : listUx?.startsWith('c') ? (
-            // Mode liste : la colonne devient un panneau de filtres tous dépliés, en tags (même style que la barre
-            // de la carte, un peu plus petits) ; les filtres sont communs à la carte et à la liste
-            <div className="lux-filters">
-              <div className="lux-fhead"><p className="lux-kicker">Filtrer</p>{(zone || types.length || prots.length || legend) ? <button className="lux-clear" onClick={() => { changeZone(null); changeTypes([]); changeProts([]); setLegend(false); }}>Effacer les filtres</button> : null}</div>
-              <h3>Territoires</h3>
-              <TerrPicker sm zone={zone} onZone={changeZone} />
-              <h3>Types de pépites</h3>
-              <div className="lux-chips">
-                <button className={`tag tag--sm ${legend ? 'is-active' : ''}`} onClick={() => setLegend(!legend)}><TypeIcon name="legende" size={14} />Légendaires</button>
-                {TAGS.filter((t) => t.id !== 'legende' && PLACES.some((p) => p.tags?.includes(t.id))).map((t) => (
-                  <button key={t.id} className={`tag tag--sm ${types.includes(t.id) ? 'is-active' : ''}`} onClick={() => changeTypes(types.includes(t.id) ? types.filter((x) => x !== t.id) : [...types, t.id])}><TypeIcon name={t.type} size={14} />{t.label}</button>
-                ))}
-              </div>
-              <h3>Distinctions</h3>
-              <div className="lux-chips">
-                {PROT_GROUPS.filter((g) => PLACES.some((p) => protKeysOf(p).includes(g.key))).map((g) => (
-                  <button key={g.key} className={`tag tag--sm ${prots.includes(g.key) ? 'is-active' : ''}`} onClick={() => changeProts(prots.includes(g.key) ? prots.filter((k) => k !== g.key) : [...prots, g.key])}><span className="lux-logo"><Logo type={g.key} dark={prots.includes(g.key)} /></span>{g.label}</button>
-                ))}
-              </div>
-            </div>
           ) : (<>
           {/* Titre « X pépites made in Penn-ar-Bed » + bouton Filtrer ; filtres actifs au-dessus des résultats */}
           <h1 className="side-hero">Connais-tu vraiment le Finistère{'\u202f'}?</h1>
@@ -1620,47 +1284,7 @@ export default function App() {
             ))}
           </div>
           </>)}
-          </>)}
         </aside>
-      )}
-
-      {desktop && !place && (
-        // Ordinateur : bascule Carte / Liste sur la carte ; la liste remplace la carte (spots en lignes, par région)
-        <>
-          {/* Ordinateur : plus de bascule Carte / Liste, la carte reste l'affichage unique */}
-          {deskView === 'list' && (
-            <div className={`list-view ${listUx ? `lux-${listUx}` : ''}`} style={{ left: listUx === 'b' ? 0 : SIDEBAR_W }}>
-              <div className="list-view-in">
-                {listUx === 'b' && <header className="lux-b-top"><Brand /><ProgressFlag visited={visited} onPick={select} onAccount={() => setAccount(true)} onTerritory={showTerritory} onOpenChange={() => {}} onFocusType={() => {}} onHoverPays={() => {}} /><ProfileMenu onOpen={open} onAccount={() => setAccount(true)} /></header>}
-                {(listUx === 'a' || listUx === 'b' || listUx === 'c1') && (
-                  <div className="lux-bar">
-                    {listUx === 'b' && <h1 className="lux-title">Connais-tu vraiment le Finistère ?</h1>}
-                    <TagBar value={tag} onChange={changeTag} places={PLACES} visitedCount={allVisited.length} wantedCount={wanted.length} query={query} onQuery={setQuery} statusInMenu wrap activeOnly={listUx === 'c1'} zone={zone} onZone={changeZone} legend={legend} onLegend={setLegend} prots={prots} onProts={changeProts} types={types} onTypes={changeTypes} />
-                  </div>
-                )}
-                {listUx === 'c1' ? (() => { const all = !tag && !types.length && !prots.length && !zone && !query?.trim() && !legend; return (
-                  <p className="sidebar-sub lux-sub"><b>{visible.length}</b> {listLabel({ tag, types, prots, zone, n: visible.length, query })}{all && <> <span className="sidebar-made">made in Penn-ar-Bed</span></>}</p>
-                ); })() : <p className="list-view-head"><b>{visible.length}</b> {listLabel({ tag, types, prots, zone, n: visible.length, query })}</p>}
-                {visible.length === 0 && <p className="sidebar-empty">{emptyText({ tag, query })}</p>}
-                {listUx === 'c3' && (zone || types.length || prots.length) ? (
-                  <div className="lux-active">{zone && <span>{[...GRANDS_PAYS, ...REGIONS].find((r) => r.id === zone)?.label} <button onClick={() => changeZone(null)}>×</button></span>}
-                    {types.map((t) => <span key={t}>{TAGS.find((x) => x.id === t)?.label} <button onClick={() => changeTypes(types.filter((x) => x !== t))}>×</button></span>)}
-                    {prots.map((k) => <span key={k}>{PROT_GROUPS.find((g) => g.key === k)?.label} <button onClick={() => changeProts(prots.filter((x) => x !== k))}>×</button></span>)}</div>
-                ) : null}
-                {listUx === 'c1' ? (
-                  // du plus légendaire au moins exceptionnel (même ordre que la colonne de la carte)
-                  <div className="glist-items">{visible.map((p, i) => (
-                    <PlaceCard key={p.id} place={p} eager={i < 6} selected={false} onOpen={open} onSelect={open} visited={visited.includes(p.id)} onToggleVisited={toggleVisited} wanted={wanted.includes(p.id)} onToggleWanted={toggleWanted} />
-                  ))}</div>
-                ) : <GroupedList places={visible} render={(p, i) => listUx === 'c2' ? (
-                  <PlaceTile key={p.id} place={p} eager={i < 6} onOpen={open} visited={visited.includes(p.id)} onToggleVisited={toggleVisited} wanted={wanted.includes(p.id)} onToggleWanted={toggleWanted} />
-                ) : (
-                  <PlaceCard key={p.id} place={p} eager={i < 6} selected={false} onOpen={open} onSelect={open} visited={visited.includes(p.id)} onToggleVisited={toggleVisited} wanted={wanted.includes(p.id)} onToggleWanted={toggleWanted} />
-                )} />}
-              </div>
-            </div>
-          )}
-        </>
       )}
 
       {!desktop && !place && (

@@ -1,6 +1,6 @@
 // Expérience mobile simplifiée : popup d'accueil (règles du jeu), page de filtres plein écran,
 // filtres actifs posés sur la carte, ligne « X pépites… / Filtrer » du panneau du bas.
-import { useEffect, useId, useLayoutEffect, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { VisitStamp } from './VisitStamp.jsx';
 import { BrandMark } from './Brand.jsx';
 import Icon from './Icon.jsx';
@@ -217,14 +217,7 @@ export function FiltersPage({ tag, zone, types, prots, actives, count, visitedCo
   const [out, setOut] = useState(false);
   const leave = () => { setOut(true); setTimeout(onClose, 280); };
   const toggle = (arr, id) => (arr.includes(id) ? arr.filter((x) => x !== id) : [...arr, id]);
-  const zoneChip = (r, main) => {
-    const on = zone === r.id;
-    return (
-      <button key={r.id} className={`tag tag--zone ${main ? 'mf-main' : ''} ${on ? 'is-active' : ''}`} aria-pressed={on} onClick={() => onZone(on ? null : r)}>
-        <span className="tag-zone-flag"><TerritoryFlag region={r} /></span>{r.label}
-      </button>
-    );
-  };
+
   const prot = (protGroups || PROT_GROUPS_MOBILE).filter((g) => PLACES.some((p) => protKeysOf(p).includes(g.key)));
   return (
     <div className={`mfilters ${panel ? 'mfilters--panel' : ''} ${out ? 'is-out' : ''}`} role="dialog" aria-modal={panel ? undefined : 'true'} aria-label="Filtrer les pépites">

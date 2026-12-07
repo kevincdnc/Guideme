@@ -55,14 +55,6 @@ const PIN_ICONS = {
 // Une seule couleur pour tous les types : noir GuideMe (pictogramme jaune) ; vert une fois visité
 const PIN_COLOR = '#111111';
 // Point (lng, lat) dans les terres du Finistère (contour simplifié)
-const ZONE_RINGS = (() => { const g = FINISTERE_ZONE.features ? FINISTERE_ZONE.features[0].geometry : FINISTERE_ZONE.geometries ? FINISTERE_ZONE.geometries[0] : FINISTERE_ZONE.geometry || FINISTERE_ZONE; return (g.type === 'Polygon' ? [g.coordinates] : g.coordinates).map((p) => p[0]); })();
-function inZone(x, y) {
-  let ins = false;
-  for (const r of ZONE_RINGS) for (let i = 0, j = r.length - 1; i < r.length; j = i++) {
-    if ((r[i][1] > y) !== (r[j][1] > y) && x < ((r[j][0] - r[i][0]) * (y - r[i][1])) / (r[j][1] - r[i][1]) + r[i][0]) ins = !ins;
-  }
-  return ins;
-}
 // Pictogramme du repère → icône du set validé
 const PIN_TYPE = { lighthouse: 'phare', beach: 'plage', cliff: 'nature', port: 'port', church: 'histoire', fire: 'prehistoire', town: 'villes' };
 // Type d'épingle : icône de la fiche, sinon sa première catégorie (jamais le phare par défaut)
@@ -104,8 +96,6 @@ const drawWavesBD = (ctx) => {
   const wave = (x, y) => { ctx.beginPath(); ctx.moveTo(x, y); ctx.quadraticCurveTo(x + 3.5, y - 3.2, x + 7, y); ctx.quadraticCurveTo(x + 10.5, y + 3.2, x + 14, y); ctx.stroke(); };
   wave(4, 10); wave(24, 30);
 };
-// Thème BD : réglages de la carte (mer bleu drapeau, côtes encrées, couleurs franches)
-const COTE_SIDE = 1; // côté de la bande de côte (1 ou -1 selon le sens des contours)
 const BD_PAINT = [
   // couleurs de la mer et de la terre : réglage « Mer / Terre » (valeurs par défaut propres au thème BD)
   ['water_shallow', 'line-opacity', 0], ['water_outline', 'line-opacity', 0],
@@ -187,7 +177,6 @@ const esc = (t) => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 const thumbOf = (p) => sized(p.thumb || p.hero?.src || '', 500);
 
 const STAR_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.3 5.9.9-4.25 4.1 1 5.8L12 16.9l-5.25 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg>';
-const FLAG_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21V4" fill="none"/><path d="M6 4.5c2.6-1.4 5-.2 7 .8s4.2 1.6 6-.3v8.4c-1.8 1.9-4 1.3-6 .3s-4.4-2.2-7-.8"/></svg>';
 
 // Info-bulle : type du lieu, même pictogramme que les tags (pastille noire qui s'ouvre au survol)
 function popTypeHtml(place) {
