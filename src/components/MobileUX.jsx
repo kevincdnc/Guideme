@@ -218,6 +218,12 @@ export function FiltersPage({ tag, zone, types, prots, actives, count, visitedCo
   const leave = () => { setOut(true); setTimeout(onClose, 280); };
   const toggle = (arr, id) => (arr.includes(id) ? arr.filter((x) => x !== id) : [...arr, id]);
 
+  const terrSec = (
+    <section className="mf-sec">
+      <h3>Territoires</h3>
+      <TerrPicker zone={zone} onZone={onZone} />
+    </section>
+  );
   const prot = (protGroups || PROT_GROUPS_MOBILE).filter((g) => PLACES.some((p) => protKeysOf(p).includes(g.key)));
   return (
     <div className={`mfilters ${panel ? 'mfilters--panel' : ''} ${out ? 'is-out' : ''}`} role="dialog" aria-modal={panel ? undefined : 'true'} aria-label="Filtrer les pépites">
@@ -242,6 +248,8 @@ export function FiltersPage({ tag, zone, types, prots, actives, count, visitedCo
           </button>
         </div>
         </>}
+        {/* Ordinateur : les territoires passent avant les types */}
+        {panel && terrSec}
         <section className="mf-sec">
           <h3>Types de pépites</h3>
           <div className="mf-chips">
@@ -251,10 +259,7 @@ export function FiltersPage({ tag, zone, types, prots, actives, count, visitedCo
             })}
           </div>
         </section>
-        <section className="mf-sec">
-          <h3>Territoires</h3>
-          <TerrPicker zone={zone} onZone={onZone} />
-        </section>
+        {!panel && terrSec}
         <section className="mf-sec">
           <h3>Distinctions</h3>
           <div className="mf-chips">
