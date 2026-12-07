@@ -19,6 +19,7 @@ import { VisitStamp } from './components/VisitStamp.jsx';
 import { Welcome, useWelcome, activeFilters, MapFilters, SheetRow, FiltersPage } from './components/MobileUX.jsx';
 import { createPortal, flushSync } from 'react-dom';
 const AccountPage = lazy(() => import('./components/Account.jsx'));
+const GeoPrompt = lazy(() => import('./components/GeoPrompt.jsx'));
 
 // Navigation par hash : #/ (carte) ou #/lieu/<id> (fiche)
 const BASE = import.meta.env.BASE_URL;
@@ -791,6 +792,13 @@ export default function App() {
   const [prots, setProts] = useState([]); // filtre par distinctions (clés de logo : mh, grand-site…), plusieurs possibles
   const [types, setTypes] = useState([]); // types de spots choisis (plusieurs possibles)
   const zoneRef = useRef(null);
+  const [geoAsk, setGeoAsk] = useState(null); // pop-up « Activer ma position » : null | 'ask' | 'denied'
+  // Bouton de géolocalisation : position déjà autorisée → on localise ; sinon, la pop-up explique avant la demande du navigateur
+  const askLocate = () => {
+    const go = (state) => (state === 'granted' ? mapRef.current?.locate() : setGeoAsk(state === 'denied' ? 'denied' : 'ask'));
+    if (!navigator.permissions?.query) { setGeoAsk('ask'); return; }
+    navigator.permissions.query({ name: 'geolocation' }).then((p) => go(p.state)).catch(() => setGeoAsk('ask'));
+  };
   const [account, setAccount] = useState(null); // onglet ouvert de « Mon compte » (0 conquête, 1 visitées, 2 to-do)
   const [query, setQuery] = useState('');
   const visible = useMemo(() => {
@@ -1152,7 +1160,7 @@ export default function App() {
       {desktop && <ZoomChip store={zoomStore} left={SIDEBAR_W + 12} markerSize={markerSize} onMarkerSize={setMarkerSize} />}
       <div className="map-tools">
         <div className="tool-group">
-          <button className="tool-btn tool-btn--locate" onClick={() => mapRef.current?.locate()} aria-label="Me localiser"><Icon name="navigate" size={16} /><i className="tool-dot" aria-hidden="true" /></button>
+          <button className="tool-btn tool-btn--locate" onClick={askLocate} aria-label="Me localiser"><Icon name="navigate" size={16} /><i className="tool-dot" aria-hidden="true" /></button>
         </div>
         <button className="compass" onClick={(e) => {
           const el = e.currentTarget;
@@ -1266,6 +1274,7 @@ export default function App() {
       {cheer && <div className={`cheer ${cheer.big ? 'is-big' : ''}`} role="status" key={cheer.title + visited.length}><span className="cheer-ico">{cheer.big ? <Icon name="trophy" size={18} /> : cheer.type ? <TypeIcon name={cheer.type} size={22} mono="var(--green-500)" /> : <Icon name="check" size={16} stroke={3} />}</span><span className="cheer-txt"><strong>{cheer.title}</strong><small>{cheer.text}</small></span>{cheer.region && <span className="cheer-flag"><TerritoryFlag region={cheer.region} /></span>}</div>}
       {place && desktop && <div className="guide-backdrop" onClick={close} aria-hidden="true" />}
       {place && <Suspense fallback={<div className="guide-loading" aria-busy="true" />}><Guide key={place.id} place={place} onClose={close} variant="modal" /></Suspense>}
+      {geoAsk && <Suspense fallback={null}><GeoPrompt denied={geoAsk === 'denied'} onClose={() => setGeoAsk(null)} onAccept={() => { setGeoAsk(null); mapRef.current?.locate(); }} /></Suspense>}
       {account != null && <Suspense fallback={null}><AccountPage tab={account} visited={visited} wanted={wanted} onClose={() => setAccount(null)} onOpen={(id) => { setAccount(null); open(id); }} /></Suspense>}
       {place && desktop && (
         <div className="modal-actions">
