@@ -29,10 +29,10 @@ function readRoute() {
 // Arrivée directe sur une fiche (lien partagé, moteur de recherche) : pas d'écran de chargement,
 // la fiche s'affiche tout de suite et la carte se prépare derrière.
 const LANDED_ON_PLACE = typeof window !== 'undefined' && !!readRoute();
-// Loader : une seule fois par session. Un rechargement (mise à jour, onglet libéré par le téléphone)
-// rouvre directement la carte, sans rejouer l'animation.
-const LOADER_SEEN = (() => { try { return sessionStorage.getItem('gm-loader-seen') === '1'; } catch { return false; } })();
-try { sessionStorage.setItem('gm-loader-seen', '1'); } catch { /* navigation privée */ }
+// Loader (ordinateur) : à chaque chargement de la page, comme la popup d'accueil (mode test) : le phare
+// tourne pendant que la carte et la popup se préparent, puis loader → popup → interface.
+// (Pour revenir à « une seule fois par session » : lire/écrire sessionStorage 'gm-loader-seen'.)
+const LOADER_SEEN = false;
 // Téléphone : pas de loader, l'aperçu image de la carte s'affiche tout de suite (meilleur premier affichage)
 const MOBILE_START = typeof window !== 'undefined' && window.innerWidth < 900;
 if (LANDED_ON_PLACE || LOADER_SEEN || MOBILE_START) window.__gmLoaderDone = true;

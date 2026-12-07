@@ -37,8 +37,9 @@ function spinLogo(el) {
 }
 
 // Le phare tourne au chargement de la page (après l'écran de chargement s'il y en a un), au survol et au toucher
-function useLogoSpin(ref, delay = 500) {
+function useLogoSpin(ref, delay = 500, auto = true) {
   useEffect(() => {
+    if (!auto) return undefined;
     const go = () => setTimeout(() => spinLogo(ref.current), delay);
     let t;
     if (window.__gmLoaderDone || window.innerWidth < 900) t = go();
@@ -59,10 +60,11 @@ export default function Brand() {
   );
 }
 
-// Logo seul (popup d'accueil) : même dessin et même animation que la barre, sans lien
+// Logo seul (popup d'accueil) : même dessin et même animation que la barre, sans lien.
+// Ordinateur : pas de tour automatique (le phare vient de tourner dans l'écran de chargement), au survol seulement.
 export function BrandMark({ className = '' }) {
   const ref = useRef(null);
-  const spin = useLogoSpin(ref, 350);
+  const spin = useLogoSpin(ref, 350, typeof window !== 'undefined' && window.innerWidth < 900);
   return (
     <span className={`brand ${className}`} ref={ref} role="img" aria-label="GuideMe.bzh" onPointerDown={spin}>
       <span className="brand-svg" onMouseEnter={spin} dangerouslySetInnerHTML={{ __html: LOGO }} />
@@ -92,6 +94,7 @@ export function BrandLoader() {
     const start = () => { if (started) return; started = true; setPlay(true); timers.push(setTimeout(() => { animDone = true; close(); }, 1320) /* le fondu de sortie commence pendant la fin du tour */);
       // la liste s'affiche sans attendre indéfiniment la carte : au plus ~1,5 s d'attente après le tour du phare
       timers.push(setTimeout(() => { mapReady = true; close(); }, 2800)); };
+    new Image().src = `${BASE}map-preview.webp`; // illustration de la popup d'accueil, prête à son ouverture
     const img = new Image(); img.onload = start; img.onerror = () => { animDone = true; close(); }; img.src = `${BASE}loader-phare.webp`;
     timers.push(setTimeout(start, 1500)); // si l'image tarde, on démarre quand même
     const onReady = () => { mapReady = true; close(); };
