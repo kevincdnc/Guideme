@@ -1,4 +1,5 @@
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
+import { getGeoPref, setGeoPref, emitGeo } from '../lib/geoPref.js';
 import maplibregl from 'maplibre-gl';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import { FINISTERE_BOUNDS, TAGS, primaryTagOf } from '../data/meta.js';
@@ -627,8 +628,17 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     },
     locate() {
       if (!navigator.geolocation) return;
+      setGeoPref('on');
       watchMe(true);
     },
+    // coupe la géoloc dans l'app (réglage « Ma position » ou mode test) : plus de suivi, plus de point bleu
+    stopLocate() {
+      setGeoPref('off');
+      if (watchRef.current != null) { navigator.geolocation.clearWatch(watchRef.current); watchRef.current = null; }
+      map.current?.__me?.remove(); if (map.current) map.current.__me = null;
+      emitGeo({ on: false });
+    },
+    isLocating() { return watchRef.current != null; },
   }));
 
   // Position de l'utilisateur : suivie en continu dès qu'il a autorisé la géolocalisation,
@@ -655,15 +665,19 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     watchRef.current = navigator.geolocation.watchPosition(
       (pos) => {
         const c = [pos.coords.longitude, pos.coords.latitude];
-        placeMe(c);
+        placeMe(c); emitGeo({ on: true });
         if (flyNext.current && map.current) { map.current.flyTo({ center: c, zoom: 12, padding: padding || undefined }); flyNext.current = false; }
       },
-      () => {},
+      (err) => {
+        if (err.code !== 1) return; // 1 = refusée par l'utilisateur ou le navigateur
+        if (watchRef.current != null) navigator.geolocation.clearWatch(watchRef.current);
+        watchRef.current = null; setGeoPref('off'); emitGeo({ on: false, denied: true });
+      },
       { enableHighAccuracy: true, maximumAge: 15000, timeout: 20000 },
     );
   }
   useEffect(() => {
-    navigator.permissions?.query({ name: 'geolocation' }).then((p) => { if (p.state === 'granted') watchMe(false); }).catch(() => {});
+    if (getGeoPref() !== 'off') navigator.permissions?.query({ name: 'geolocation' }).then((p) => { if (p.state === 'granted') watchMe(false); }).catch(() => {});
     return () => { if (watchRef.current != null) navigator.geolocation.clearWatch(watchRef.current); };
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
 

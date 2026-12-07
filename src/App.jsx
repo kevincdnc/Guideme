@@ -20,6 +20,7 @@ import { Welcome, useWelcome, activeFilters, MapFilters, SheetRow, FiltersPage }
 import { createPortal, flushSync } from 'react-dom';
 const AccountPage = lazy(() => import('./components/Account.jsx'));
 const GeoPrompt = lazy(() => import('./components/GeoPrompt.jsx'));
+import { getGeoPref, isDev } from './lib/geoPref.js';
 
 // Navigation par hash : #/ (carte) ou #/lieu/<id> (fiche)
 const BASE = import.meta.env.BASE_URL;
@@ -794,8 +795,13 @@ export default function App() {
   const zoneRef = useRef(null);
   const [geoAsk, setGeoAsk] = useState(null); // pop-up « Activer ma position » : null | 'ask' | 'denied'
   // Bouton de géolocalisation : position déjà autorisée → on localise ; sinon, la pop-up explique avant la demande du navigateur
+  const [geoOn, setGeoOn] = useState(false); // position suivie sur la carte
+  useEffect(() => { const f = (e) => setGeoOn(!!e.detail?.on); window.addEventListener('gm-geo', f); return () => window.removeEventListener('gm-geo', f); }, []);
   const askLocate = () => {
-    const go = (state) => (state === 'granted' ? mapRef.current?.locate() : setGeoAsk(state === 'denied' ? 'denied' : 'ask'));
+    const m = mapRef.current;
+    if (m?.isLocating()) { if (isDev()) m.stopLocate(); else m.locate(); return; } // mode test : recliquer coupe la géoloc
+    if (getGeoPref() === 'off') { setGeoAsk('ask'); return; }
+    const go = (state) => (state === 'granted' ? m?.locate() : setGeoAsk(state === 'denied' ? 'denied' : 'ask'));
     if (!navigator.permissions?.query) { setGeoAsk('ask'); return; }
     navigator.permissions.query({ name: 'geolocation' }).then((p) => go(p.state)).catch(() => setGeoAsk('ask'));
   };
@@ -1160,7 +1166,7 @@ export default function App() {
       {desktop && <ZoomChip store={zoomStore} left={SIDEBAR_W + 12} markerSize={markerSize} onMarkerSize={setMarkerSize} />}
       <div className="map-tools">
         <div className="tool-group">
-          <button className="tool-btn tool-btn--locate" onClick={askLocate} aria-label="Me localiser"><Icon name="navigate" size={16} /><i className="tool-dot" aria-hidden="true" /></button>
+          <button className={`tool-btn tool-btn--locate ${geoOn ? 'is-on' : ''}`} onClick={askLocate} aria-label="Me localiser" aria-pressed={geoOn}><Icon name="navigate" size={16} />{geoOn && <i className="tool-dot" aria-hidden="true" />}</button>
         </div>
         <button className="compass" onClick={(e) => {
           const el = e.currentTarget;
@@ -1275,7 +1281,7 @@ export default function App() {
       {place && desktop && <div className="guide-backdrop" onClick={close} aria-hidden="true" />}
       {place && <Suspense fallback={<div className="guide-loading" aria-busy="true" />}><Guide key={place.id} place={place} onClose={close} variant="modal" /></Suspense>}
       {geoAsk && <Suspense fallback={null}><GeoPrompt denied={geoAsk === 'denied'} onClose={() => setGeoAsk(null)} onAccept={() => { setGeoAsk(null); mapRef.current?.locate(); }} /></Suspense>}
-      {account != null && <Suspense fallback={null}><AccountPage tab={account} visited={visited} wanted={wanted} onClose={() => setAccount(null)} onOpen={(id) => { setAccount(null); open(id); }} /></Suspense>}
+      {account != null && <Suspense fallback={null}><AccountPage tab={account} geoOn={geoOn} onGeo={(on) => (on ? mapRef.current?.locate() : mapRef.current?.stopLocate())} visited={visited} wanted={wanted} onClose={() => setAccount(null)} onOpen={(id) => { setAccount(null); open(id); }} /></Suspense>}
       {place && desktop && (
         <div className="modal-actions">
           <button className="modal-action" onClick={close} aria-label="Fermer la fiche"><Icon name="close" size={20} stroke={2.2} /></button>

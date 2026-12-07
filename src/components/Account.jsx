@@ -9,6 +9,47 @@ import { PLACES, TAGS, GRANDS_PAYS, getPlace } from '../data/placesLight.js';
 import { sized } from '../lib/img.js';
 import { ACCOUNT_MAP, mapPoint } from '../lib/accountMap.js';
 import { renderShareImage, SHARE_FORMATS } from '../lib/shareImage.js';
+import { isDev } from '../lib/geoPref.js';
+
+// Interrupteur (toggle) : réglages
+function Switch({ on, onChange, label }) {
+  return <button type="button" role="switch" aria-checked={on} aria-label={label} className={`switch ${on ? 'is-on' : ''}`} onClick={() => onChange(!on)}><span /></button>;
+}
+
+// Onglet « Réglages »
+function Settings({ geoOn, onGeo }) {
+  const [want, setWant] = useState(null); // choix en attente de la réponse du navigateur
+  const [denied, setDenied] = useState(false);
+  useEffect(() => {
+    navigator.permissions?.query({ name: 'geolocation' }).then((p) => setDenied(p.state === 'denied')).catch(() => {});
+    const f = (e) => { if (e.detail?.denied) { setDenied(true); setWant(null); } else if (e.detail?.on) { setDenied(false); setWant(null); } };
+    window.addEventListener('gm-geo', f); return () => window.removeEventListener('gm-geo', f);
+  }, []);
+  const on = want ?? geoOn;
+  return (
+    <section className="acc-sec">
+      <div className="acc-sec-head"><h2>Réglages</h2></div>
+      <ul className="acc-settings">
+        <li>
+          <span className="acc-set-ico"><Icon name="navigate" size={18} /></span>
+          <span className="acc-set-txt"><strong>Ma position sur la carte</strong><small>Pour te voir sur la carte et repérer les pépites tout près. Ta position reste sur ton appareil&nbsp;: elle n'est ni enregistrée ni partagée.</small>
+            {denied && <em>La localisation est bloquée pour ce site&nbsp;: autorise-la dans les réglages de ton navigateur.</em>}</span>
+          <Switch on={on} label="Ma position sur la carte" onChange={(v) => { setWant(v ? true : null); onGeo(v); }} />
+        </li>
+        <li>
+          <span className="acc-set-ico"><Icon name="lock" size={18} /></span>
+          <span className="acc-set-txt"><strong>Ma progression</strong><small>Tes pépites visitées et ta to-do list sont enregistrées sur cet appareil.</small></span>
+        </li>
+        {isDev() && (
+          <li className="acc-set-dev">
+            <span className="acc-set-ico"><Icon name="gear" size={18} /></span>
+            <span className="acc-set-txt"><strong>Mode test activé</strong><small>Sur la carte, recliquer sur le bouton de localisation coupe la géoloc pour revoir la pop-up. Pour quitter le mode test : ajoute ?dev=0 à l'adresse.</small></span>
+          </li>
+        )}
+      </ul>
+    </section>
+  );
+}
 
 const BASE = import.meta.env.BASE_URL;
 const NAME_KEY = 'guideme:name';
@@ -196,7 +237,7 @@ function ShareSheet({ stats, onClose }) {
   );
 }
 
-export default function AccountPage({ visited, wanted, tab: tab0 = 0, onClose, onOpen }) {
+export default function AccountPage({ visited, wanted, tab: tab0 = 0, geoOn = false, onGeo = () => {}, onClose, onOpen }) {
   const [tab, setTab] = useState(tab0);
   const [share, setShare] = useState(false);
   const places = useMemo(() => PLACES.filter((p) => p.available), []);
@@ -219,6 +260,7 @@ export default function AccountPage({ visited, wanted, tab: tab0 = 0, onClose, o
     { label: 'Ma conquête', short: 'Conquête', icon: <Icon name="flag" size={16} /> },
     { label: 'Mes pépites visitées', short: 'Visitées', n: done.length, icon: <Icon name="check" size={16} stroke={2.8} />, cls: 'done' },
     { label: 'Ma to-do list', short: 'To-do', n: todo.length, icon: <Icon name="star" size={16} stroke={2.2} />, cls: 'want' },
+    { label: 'Réglages', short: '', icon: <Icon name="gear" size={16} />, cls: 'set', aria: 'Réglages' },
   ];
   return (
     <div className="account" role="dialog" aria-modal="true" aria-label="Mon compte">
@@ -228,7 +270,7 @@ export default function AccountPage({ visited, wanted, tab: tab0 = 0, onClose, o
           <div className="acc-tabsrow">
             <div className="seg acc-tabs" role="tablist" aria-label="Mon compte">
               {TABS.map((t, i) => (
-                <button key={t.label} role="tab" aria-selected={tab === i} className={`${tab === i ? 'is-on' : ''} seg-${t.cls || 'main'}`} onClick={() => setTab(i)}>
+                <button key={t.label} role="tab" aria-selected={tab === i} className={`${tab === i ? 'is-on' : ''} seg-${t.cls || 'main'}`} aria-label={t.aria} onClick={() => setTab(i)}>
                   {t.icon}<span className="seg-long">{t.label}</span><span className="seg-short">{t.short}</span>{t.n != null && <em>{t.n}</em>}
                 </button>
               ))}
@@ -252,7 +294,8 @@ export default function AccountPage({ visited, wanted, tab: tab0 = 0, onClose, o
           {tab === 0 && <Conquest places={places} done={done} todo={todo} visited={visited} onShare={() => setShare(true)} />}
           {tab === 1 && <PlaceGrid list={done} kind="done" onOpen={onOpen} onShare={() => setShare(true)} />}
           {tab === 2 && <PlaceGrid list={todo} kind="want" onOpen={onOpen} />}
-          <p className="acc-note">Ta progression est enregistrée sur cet appareil.</p>
+          {tab === 3 && <Settings geoOn={geoOn} onGeo={onGeo} />}
+          {tab !== 3 && <p className="acc-note">Ta progression est enregistrée sur cet appareil.</p>}
         </div>
       </div>
       {share && <ShareSheet stats={stats} onClose={() => setShare(false)} />}

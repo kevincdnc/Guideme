@@ -4864,3 +4864,27 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
   .geo-body h2 { font-size: var(--fs-2xl); }
   .geo-body > p { font-size: var(--fs-base); }
 }
+/* Mon compte › Réglages : lignes de réglage et interrupteur (toggle) */
+.acc-settings { list-style: none; margin: 0; padding: 0; border-radius: var(--r-md); background: var(--g-0); border: 1px solid var(--line); }
+.acc-settings li { display: flex; align-items: flex-start; gap: var(--sp-16); padding: var(--sp-20) var(--sp-24); }
+.acc-settings li + li { border-top: 1px solid var(--line); }
+.acc-set-ico { flex: none; display: grid; place-items: center; width: var(--tag-h); height: var(--tag-h); border-radius: var(--r-sm); background: var(--surface-2); color: var(--ink); }
+.acc-set-txt { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: var(--sp-4); }
+.acc-set-txt strong { font-family: var(--font-title); font-size: var(--fs-lg); }
+.acc-set-txt small { font-size: var(--fs-base); line-height: var(--lh-normal); color: var(--ink-3); }
+.acc-set-txt em { margin-top: var(--sp-4); font-style: normal; font-size: var(--fs-md); font-weight: var(--fw-semibold); color: var(--error-ink); }
+.acc-set-dev { background: var(--y-50); border-radius: 0 0 var(--r-md) var(--r-md); }
+.acc-set-dev .acc-set-ico { background: var(--y-500); color: var(--g-900); }
+.switch { flex: none; position: relative; width: 48px; height: 28px; margin-top: var(--sp-6); border-radius: var(--r-round); background: var(--g-300); transition: background .2s; }
+.switch > span { position: absolute; top: var(--sp-2); left: var(--sp-2); width: 24px; height: 24px; border-radius: 50%; background: var(--g-0); box-shadow: var(--shadow-sm); transition: transform .2s cubic-bezier(.3,1.4,.5,1); }
+.switch.is-on { background: var(--flag-done); }
+.switch.is-on > span { transform: translateX(20px); }
+.seg button.seg-set { flex: 0 0 auto; }
+@media (max-width: 899px) {
+  .acc-settings li { padding: var(--sp-16); gap: var(--sp-12); }
+  .acc-tabs button.seg-set { padding: 0 var(--sp-12); }
+}
+@media (max-width: 440px) {
+  .acc-tabs button:not(.seg-set) > svg { display: none; }
+  .acc-tabs button.seg-set { padding: 0 var(--sp-8); }
+}
