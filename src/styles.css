@@ -4452,3 +4452,18 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
   .side-actives .sidebar-status { margin: 0 0 0 calc(var(--sp-8) * -1) !important; }
   .sidebar-status .sidebar-visited { font-size: var(--fs-md); }
 }
+
+/* Filtres : 4 px de plus entre les libellés de section et les tags */
+@media (max-width: 899px) {
+  .mf-sec h3, .mf-label { margin-bottom: var(--sp-12) !important; }
+}
+@media (min-width: 900px) {
+  .mfilters--panel .mf-label, .mfilters--panel .mf-sec h3 { margin-bottom: var(--sp-16); }
+  /* Desktop : bouton « Voir les X pépites » collé en bas du panneau, la liste défile au-dessus */
+  .mfilters--panel .mf-foot { display: block; flex: none; padding: var(--sp-16) var(--sp-20) var(--sp-20); background: var(--bg); border-top: 1px solid var(--line); }
+  .mfilters--panel .mf-cta { transition: background .15s, transform .15s; }
+  .mfilters--panel .mf-cta:not(:disabled):hover { background: var(--g-800); }
+  .mfilters--panel .mf-cta:not(:disabled):active { transform: scale(.98); }
+  .mfilters--panel .mf-cta.is-empty, .mfilters--panel .mf-cta:disabled { background: var(--g-100); color: var(--g-500); cursor: default; }
+  .mfilters--panel .mf-empty { margin-top: var(--sp-8); line-height: var(--lh-snug); color: var(--g-500); }
+}

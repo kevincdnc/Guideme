@@ -263,8 +263,8 @@ export function FiltersPage({ tag, zone, types, prots, actives, count, visitedCo
         </section>
       </div>
       <footer className="mf-foot">
-        <button className={`mf-cta ${count ? '' : 'is-empty'}`} onClick={leave}>
-          {count ? `Voir ${count === 1 ? 'la pépite' : `les ${count} pépites`}` : 'Aucune pépite par ici'}
+        <button className={`mf-cta ${count ? '' : 'is-empty'}`} onClick={leave} disabled={panel && !count}>
+          {count ? `Voir ${count === 1 ? 'la pépite' : `les ${count} pépites`}` : panel ? 'Aucune pépite avec ces filtres' : 'Aucune pépite par ici'}
         </button>
         {!count && <p className="mf-empty">Modifie tes filtres pour poursuivre l'exploration.</p>}
       </footer>
