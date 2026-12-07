@@ -45,8 +45,9 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,woff2}'],
-        // Le Studio (admin) n'a pas besoin d'être disponible hors ligne
-        globIgnores: ['**/assets/admin-*.js', '**/design-system/**'],
+        // Le Studio (admin) n'a pas besoin d'être disponible hors ligne ; les pages HTML des lieux et des pays
+        // (référencement, ~2 Mo) non plus : dans l'app, les fiches s'ouvrent sans elles
+        globIgnores: ['**/assets/admin-*.js', '**/design-system/**', 'lieu/**', 'pays/**'],
         skipWaiting: false,
         clientsClaim: true,
         cleanupOutdatedCaches: true,

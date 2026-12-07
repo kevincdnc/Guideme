@@ -4,7 +4,8 @@ import { useEffect, useState } from 'react';
 
 const KEY = 'guideme:tuner';
 const TARGETS = {
-  mer: { label: 'Mer', def: '#4ec3e6' },
+  // mer du thème icône : token --map-sea (src/styles.css)
+  mer: { label: 'Mer', get def() { return getComputedStyle(document.documentElement).getPropertyValue('--map-sea').trim(); } },
   terre: { label: 'Terre', def: '#eef6dc' },
 };
 const HEX = /^#[0-9a-f]{6}$/i;
@@ -44,7 +45,7 @@ function Tuner({ open, T, store }) {
   const TARGETS = T; const KEY = store;
   const [target, setTarget] = useState('mer');
   const [colors, setColors] = useState(() => {
-    try { const saved = JSON.parse(localStorage.getItem(KEY) || '{}'); if (['#7fb9f0', '#80c8ff', '#a6d3f5', '#8fe0e6', '#81c8ff'].includes(saved.mer)) delete saved.mer; if (['#cfe6a2'].includes(saved.terre)) delete saved.terre; /* ancienne mer par défaut */ return { mer: TARGETS.mer.def, terre: TARGETS.terre.def, ...saved }; } catch (e) { return { mer: TARGETS.mer.def, terre: TARGETS.terre.def }; }
+    try { const saved = JSON.parse(localStorage.getItem(KEY) || '{}'); if (['#4ec3e6', '#7fb9f0', '#80c8ff', '#a6d3f5', '#8fe0e6', '#81c8ff'].includes(saved.mer)) delete saved.mer; if (['#cfe6a2'].includes(saved.terre)) delete saved.terre; /* ancienne mer par défaut */ return { mer: TARGETS.mer.def, terre: TARGETS.terre.def, ...saved }; } catch (e) { return { mer: TARGETS.mer.def, terre: TARGETS.terre.def }; }
   });
   const [text, setText] = useState(colors[target]);
   const hex = colors[target];

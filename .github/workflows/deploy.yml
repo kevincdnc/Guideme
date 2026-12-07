@@ -24,6 +24,8 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      # vignettes des photos ajoutées depuis le Studio (240 et 640 px)
+      - run: pip install -q pillow && python3 scripts/build-thumbs.py
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with:

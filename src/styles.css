@@ -48,6 +48,8 @@
   --medal-or: #ffb900; --medal-or-glow: #ffc52e; --medal-or-edge: #e0a100; --medal-or-label: #e0a100; --medal-or-deep: #b86e00; --medal-or-ink: #8a4b05; --medal-or-tint: #fff3d6;
   --medal-argent: #dfe3e8; --medal-argent-glow: #eef0f3; --medal-argent-edge: #a9b0bb; --medal-argent-label: #7b8492; --medal-argent-deep: #6b7380; --medal-argent-ink: #4b5563; --medal-argent-tint: #f1f2f5;
   --medal-bronze: #e0874a; --medal-bronze-glow: #f2a56b; --medal-bronze-edge: #c9682e; --medal-bronze-label: #c0622a; --medal-bronze-deep: #8a4019; --medal-bronze-ink: #7c3f17; --medal-bronze-tint: #fbe9dc;
+  /* Carte, thème icône : couleur de la mer (aussi dans src/data/map-style.json, couche « water ») */
+  --map-sea: #4c87e6;
   --green-50: #f2faf4;
   --green-100: #d8eedf;
   --green-400: #4ade80;
@@ -145,7 +147,7 @@ img { display: block; max-width: 100%; }
 
 /* ---------- Structure ---------- */
 .app { position: fixed; inset: 0; overflow: hidden; }
-.map, .map.maplibregl-map { position: absolute; inset: 0; background: #4ec3e6; }
+.map, .map.maplibregl-map { position: absolute; inset: 0; background: var(--map-sea); }
 
 /* ---------- Marque ---------- */
 .brand { display: inline-flex; align-items: center; gap: var(--sp-8); text-decoration: none; color: var(--ink); }
@@ -3614,10 +3616,12 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
 
 .lux-filters h3 { margin-bottom: var(--sp-12) !important; }
 
-/* Ordinateur : pop-over ouverte → les autres repères ne bougent plus et ne réagissent plus, ils pâlissent seulement */
+/* Ordinateur : pop-over survolée → les autres repères ne bougent plus et ne réagissent plus, ils pâlissent seulement.
+   Une pop-over ouverte au clic ne fige rien : dès que la souris la quitte, les autres pins redeviennent
+   nets et survolables (en survoler un referme la pop-over du clic). */
 @media (min-width: 900px) {
-  .map.is-popping .gm-marker:not(:hover):not(.is-pop), .map:has(.gm-marker.is-pop) .gm-marker:not(.is-pop):not(:hover) { pointer-events: none !important; opacity: .5; transition: opacity .15s ease; }
-  .map.is-popping .gm-marker:not(:hover):not(.is-pop) *, .map:has(.gm-marker.is-pop) .gm-marker:not(.is-pop):not(:hover) * { transition: none !important; animation: none !important; }
+  .map.is-popping .gm-marker:not(:hover):not(.is-pop) { pointer-events: none !important; opacity: .5; transition: opacity .15s ease; }
+  .map.is-popping .gm-marker:not(:hover):not(.is-pop) * { transition: none !important; animation: none !important; }
   .map.is-popping .gm-marker:not(:hover):not(.is-pop) .gm-marker-body { transform: none !important; }
 }
 

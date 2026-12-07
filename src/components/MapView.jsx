@@ -137,7 +137,7 @@ const MAX_BOUNDS = typeof window !== 'undefined' && window.innerWidth < 900
 // Précharge en arrière-plan les tuiles du Finistère aux petits zooms (mises en cache par
 // l'app hors ligne), pour que le zoom soit immédiat. Désactivé en mode « économie de données ».
 // Style de la carte selon l'appareil (perfs) :
-//  - relief (tuiles d'altitude, ~100 Ko chacune) limité au niveau 9 : il reste très discret (exagération 0,2)
+//  - relief (tuiles d'altitude, ~100 Ko chacune) limité au niveau 8 en 512 px : il reste très discret (exagération 0,2)
 //  - téléphones : pas de relief du tout (moins de données, moins de calcul pour la carte graphique)
 const COARSE = typeof window !== 'undefined' && window.matchMedia?.('(pointer: coarse)').matches;
 function mapStyle() {
@@ -145,7 +145,12 @@ function mapStyle() {
   if (COARSE) {
     delete st.sources.terrain;
     st.layers = MAP_STYLE.layers.filter((l) => l.source !== 'terrain');
-  } else if (st.sources.terrain) st.sources.terrain = { ...st.sources.terrain, maxzoom: 9 };
+  } else if (st.sources.terrain) {
+    // tuiles de 512 px : 4 fois moins de tuiles d'altitude pour le même relief discret ;
+    // relief masqué au départ, allumé une fois la carte affichée (il ne retarde plus l'ouverture)
+    st.sources.terrain = { ...st.sources.terrain, maxzoom: 8, tileSize: 512 };
+    st.layers = MAP_STYLE.layers.map((l) => (l.id === 'hillshade' ? { ...l, layout: { ...l.layout, visibility: 'none' } } : l));
+  }
   return st;
 }
 
@@ -505,7 +510,26 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       if (m.getLayer('territoire-voile')) m.setPaintProperty('territoire-voile', 'fill-opacity', window.innerWidth < 900 ? 0 : 0.5);
       // les plages (sable) débordent du trait de côte des zones : masquées tant qu'un territoire est affiché
       if (m.getLayer('landcover_sand')) m.setLayoutProperty('landcover_sand', 'visibility', 'none');
+      m.__terrSel.voile = window.innerWidth < 900 ? 0 : 0.5;
       if (pad) m.fitBounds(b, { padding: pad, maxZoom: 11, duration: 900, essential: true });
+      if (m.__terrDiscreet) this.territoryDiscreet(true);
+    },
+    // Zone du filtre territoire, filtres fermés : mer et carte reviennent à la normale (pas de voile,
+    // pas de teinte ni d'emblème), seul reste le contour de la zone, plus fin et plus léger.
+    // Filtres ouverts (on = false) : affichage complet de showTerritory.
+    territoryDiscreet(on) {
+      const m = map.current;
+      if (!m || !m.getLayer('territoire-fill')) return;
+      m.__terrDiscreet = on;
+      const sel = m.__terrSel;
+      if (!sel) return;
+      m.setPaintProperty('territoire-fill', 'fill-opacity', on ? 0 : sel.fill);
+      m.setPaintProperty('territoire-embleme', 'icon-opacity', on ? 0 : sel.emb);
+      m.setPaintProperty('territoire-line', 'line-opacity', on ? 0.6 : 0.9);
+      m.setPaintProperty('territoire-line', 'line-width', ['interpolate', ['linear'], ['zoom'], 7, on ? 1.2 : 2, 11, on ? 2 : 3]);
+      if (m.getLayer('territoire-voile')) m.setPaintProperty('territoire-voile', 'fill-opacity', on ? 0 : sel.voile);
+      if (m.getLayer('water_outline')) m.setPaintProperty('water_outline', 'line-opacity', on && !m.getContainer().classList.contains('m-bd') ? 1 : 0);
+      if (m.getLayer('landcover_sand')) m.setLayoutProperty('landcover_sand', 'visibility', on ? 'visible' : 'none');
     },
     // Survol d'un pays dans la popup de progression : le grand pays reste sélectionné, le pays survolé
     // ressort (sa couleur, liseré blanc), les autres pays du grand pays sont tracés en pointillés, sans emblème.
@@ -570,6 +594,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       m.setPaintProperty('territoire-line', 'line-opacity', 0);
       m.setPaintProperty('territoire-embleme', 'icon-opacity', 0);
       m.__terrSel = null;
+      m.setPaintProperty('territoire-line', 'line-width', ['interpolate', ['linear'], ['zoom'], 7, 2, 11, 3]);
       this.hoverPays(null);
       if (m.getLayer('landcover_sand')) m.setLayoutProperty('landcover_sand', 'visibility', 'visible');
       if (m.getLayer('territoire-voile')) m.setPaintProperty('territoire-voile', 'fill-opacity', 0);
@@ -747,6 +772,11 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
           try { m.setLayoutProperty(id, 'text-size', nv); } catch (e) { /* taille non modifiable */ }
         });
         window.__gmMapReady = true; window.dispatchEvent(new Event('gm-map-ready'));
+        // relief (ordinateur) : chargé après l'ouverture, sauf en thème BD où il reste masqué
+        if (m.getLayer('hillshade')) setTimeout(() => {
+          m.__vis = m.__vis || {}; m.__vis.hillshade = 'visible';
+          if (!m.getContainer().classList.contains('m-bd')) m.setLayoutProperty('hillshade', 'visibility', 'visible');
+        }, 1500);
         // l'ouverture dans les nuages démarre quand l'écran de chargement s'efface
         if (window.__gmLoaderDone) m.__intro(); else { window.addEventListener('gm-loader-done', () => m.__intro(), { once: true }); m.jumpTo({ center: m.__home.center, zoom: m.__home.zoom }); }
         const v = box.current?.querySelector('.map-veil');
@@ -812,19 +842,24 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       // Emblème du grand pays (lion du Léon, bélier de Cornouaille) en filigrane au milieu de sa zone
       m.addSource('territoire-emblemes', { type: 'geojson', data: EMPTY });
       if (m.getLayer('water_outline')) m.setPaintProperty('water_outline', 'line-opacity-transition', { duration: 450 });
-      loadZones().then((d) => {
+      // contours des zones : chargés une fois la carte au repos (ou plus tôt si un filtre de zone les demande)
+      const fillZones = () => { loadEmblemes(); return loadZones().then((d) => {
         m.getSource('territoires')?.setData(d);
         m.getSource('territoire-emblemes')?.setData({ type: 'FeatureCollection', features: EMBLEMES.map((id) => ({ type: 'Feature', properties: { id }, geometry: { type: 'Point', coordinates: labelPoint(id) } })) });
-      }).catch(() => {});
+      }).catch(() => {}); };
+      m.once('idle', () => (window.requestIdleCallback || setTimeout)(fillZones, { timeout: 3000 }));
       m.addLayer({ id: 'territoire-embleme', type: 'symbol', source: 'territoire-emblemes', filter: ['==', ['get', 'id'], ''],
         layout: { 'icon-image': ['concat', 'emb-', ['get', 'id']], 'icon-allow-overlap': true, 'icon-ignore-placement': true,
           'icon-size': ['interpolate', ['exponential', 2], ['zoom'], 7, ['*', EMBLEME_SCALE, 0.25], 9, ['*', EMBLEME_SCALE, 1]] },
         paint: { 'icon-opacity': 0, 'icon-opacity-transition': { duration: 450 } } });
-      EMBLEMES.forEach((id) => {
+      // emblèmes (~150 Ko) : chargés avec les contours, ils ne servent qu'au filtre de zone
+      const loadEmblemes = () => EMBLEMES.forEach((id) => {
+        if (m.hasImage(`emb-${id}`)) return;
         const img = new Image();
         img.onload = () => { if (!m.hasImage(`emb-${id}`)) m.addImage(`emb-${id}`, img, { pixelRatio: 2 }); };
         img.src = `${import.meta.env.BASE_URL}territoires/emblemes/${id}.svg`;
       });
+      if (zonesPromise) fillZones(); // zones déjà demandées (filtre de zone ouvert très tôt)
       // Préchargement après l'affichage initial
       m.once('idle', () => setTimeout(() => (window.requestIdleCallback || setTimeout)(prefetchTiles), 20000));
       // Attribution repliée par défaut (toujours accessible par le bouton « i »)
@@ -855,7 +890,8 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       el.addEventListener('mouseleave', () => setTimeout(() => { if (markers.current[id] && !keep(el)) m.__release(id); }, 260));
       // Pop-over ouverte au survol : les autres repères se figent (plus de survol, plus de mouvement) et pâlissent
       if (p.available && !NO_HOVER) {
-        el.addEventListener('mouseenter', () => { box.current?.classList.add('is-popping'); m.__syncPins?.(); });
+        // vrai survol seulement (la sélection simule un mouseenter pour précharger la photo : elle ne doit rien figer)
+        el.addEventListener('mouseenter', (e) => { if (!e.isTrusted) return; box.current?.classList.add('is-popping'); m.__syncPins?.(); });
         el.addEventListener('mouseleave', () => { box.current?.classList.remove('is-popping'); m.__syncPins?.(); });
       }
       markers.current[id] = mk;
@@ -872,6 +908,15 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     };
     m.__offsetMarkers = () => Object.entries(markers.current).forEach(([id, mk]) => { if (byId[id]?.tags?.includes('ville')) { const [x, y] = m.__offsetAt(id); mk.setOffset([x, y]); } });
     m.on('zoom', () => m.__offsetMarkers());
+    // Filet de sécurité : le navigateur n'envoie pas toujours « mouseleave » quand la souris quitte vite une grande
+    // pop-over (la carte restait figée, pins estompés et non survolables). On vérifie l'état réel au mouvement suivant.
+    box.current.addEventListener('mousemove', () => {
+      const b0 = box.current;
+      if (!b0?.classList.contains('is-popping') || b0.querySelector('.gm-marker:hover')) return;
+      b0.classList.remove('is-popping');
+      Object.entries(markers.current).forEach(([id, mk]) => { if (!keep(mk.getElement())) m.__release(id); });
+      m.__syncPins?.();
+    }, { passive: true });
     m.__release = (id) => { const mk = markers.current[id]; if (!mk) return; mk.remove(); delete markers.current[id]; m.__syncPins?.(); };
     // Couche des pins : thème (BD ou icônes), état (visité, to-do), filtre (catégories), opacité (aperçus)
     const pinData = () => ({ type: 'FeatureCollection', features: places.filter((p) => p.available).map((p) => ({ type: 'Feature', geometry: { type: 'Point', coordinates: p.coords },
@@ -886,7 +931,8 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       if (m.getLayer('gm-pin-labels')) m.setFilter('gm-pin-labels', flt);
       // estompés : survol des territoires, aperçu d'un type, lieu sélectionné (mobile)
       // d'après l'état réel (un repère retiré pendant le survol laissait la classe is-popping et estompait tout)
-      const popping = !!box.current?.querySelector('.gm-marker.is-pop, .gm-marker.is-available:hover');
+      // (pop-over survolée seulement : une pop-over ouverte au clic n'estompe pas les autres pins)
+      const popping = !!box.current?.querySelector('.gm-marker.is-available:hover');
       if (!popping) box.current?.classList.remove('is-popping');
       const op = box.current?.classList.contains('is-terr-hover') ? 0.35
         : popping && window.innerWidth >= 900 ? 0.5
@@ -1105,7 +1151,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         m.addSource('terre-bd', { type: 'geojson', data: `${import.meta.env.BASE_URL}territoires/terre.json`, tolerance: 0.25 });
         // Dégradé côtier : image pré-calculée (halo bleu autour des terres, îles comprises, sans relier les côtes).
         // Une seule image fixe, posée sur la carte : aucun calcul pendant le zoom.
-        m.addSource('cote-bd', { type: 'image', url: `${import.meta.env.BASE_URL}territoires/cote-glow.webp?v=3`, coordinates: [[-6.3, 49.5], [-0.9, 49.5], [-0.9, 46.7], [-6.3, 46.7]] });
+        m.addSource('cote-bd', { type: 'image', url: `${import.meta.env.BASE_URL}territoires/cote-glow.webp?v=4`, coordinates: [[-6.3, 49.5], [-0.9, 49.5], [-0.9, 46.7], [-6.3, 46.7]] });
         m.addLayer({ id: 'cote-bd', type: 'raster', source: 'cote-bd', paint: { 'raster-opacity': 1, 'raster-resampling': 'linear', 'raster-fade-duration': 0 } }, first);
         // (vagues : dessinées dans le fond de carte, voir plus bas — plus de calque posé sur toute la mer)
         // opacité < 1 : la terre est dessinée dans le même passage que la carte de chaleur, donc bien par-dessus

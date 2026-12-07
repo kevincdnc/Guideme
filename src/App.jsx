@@ -824,12 +824,12 @@ export default function App() {
     if (!LANDED_ON_PLACE && window.matchMedia('(min-width: 900px)').matches) { const r = requestAnimationFrame(() => requestAnimationFrame(() => setMapOn(true))); return () => cancelAnimationFrame(r); }
     if (!LANDED_ON_PLACE) {
       // téléphone : l'aperçu image suffit au premier affichage ; la vraie carte se prépare en arrière-plan
-      // 2,5 s après l'ouverture (navigateur au repos), ou tout de suite au premier geste
+      // 1 s après l'ouverture (navigateur au repos), ou tout de suite au premier geste
       const on = () => setMapOn(true);
       const evs = ['pointerdown', 'touchstart', 'wheel', 'keydown'];
       evs.forEach((e) => window.addEventListener(e, on, { once: true, passive: true }));
       const idle = window.requestIdleCallback || ((f) => setTimeout(f, 1));
-      const t = setTimeout(() => idle(on, { timeout: 1500 }), 2500);
+      const t = setTimeout(() => idle(on, { timeout: 1500 }), 1000);
       return () => { clearTimeout(t); evs.forEach((e) => window.removeEventListener(e, on)); };
     }
     if (!window.matchMedia('(min-width: 900px)').matches) return undefined;
@@ -893,6 +893,9 @@ export default function App() {
   const allVisited = PLACES.filter((p) => visited.includes(p.id));
   // Mobile : page de filtres plein écran, filtres actifs (carte, panneau, page), popup d'accueil
   const [filtersOpen, setFiltersOpen] = useState(false);
+  // Zone du filtre territoire : affichage complet tant que les filtres sont ouverts, contour discret ensuite
+  const filtersOpenRef = useRef(false);
+  useEffect(() => { filtersOpenRef.current = filtersOpen; mapRef.current?.territoryDiscreet(!!zone && !filtersOpen); }, [filtersOpen, zone]);
   // Touche bretonne au moment d'émotion : une pépite cochée, ou un territoire complété à 100 %
   const [cheer, setCheer] = useState(null);
   const prevVisited = useRef(visited);
@@ -1000,8 +1003,11 @@ export default function App() {
   };
   const showTerritory = (r) => {
     // fermeture de la popup de progression : la zone du filtre territoire (s'il y en a un) revient
-    if (!r && zoneRef.current) r = zoneRef.current;
+    const back = !r && !!zoneRef.current;
+    if (back) r = zoneRef.current;
     if (!r) { mapRef.current?.clearTerritory(); return; }
+    // popup ouverte : zone affichée en entier ; à sa fermeture, la zone du filtre reprend son contour discret
+    mapRef.current?.territoryDiscreet(back && !filtersOpenRef.current);
     // sur ordinateur la carte ne bouge pas (vue 100 %) ; sur mobile on cadre le territoire
     // mobile : la zone est cadrée sous la popup de progression (ouverte en haut), au-dessus du panneau du bas
     // mobile : Léon / Cornouaille → la carte ne bouge pas (vue du Finistère) ; un pays → cadrage sur son grand pays,
