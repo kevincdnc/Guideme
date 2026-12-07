@@ -27,3 +27,22 @@
     Département (avis du CESER de Bretagne, 2024 et 2025) — correction importante si confirmée ;
     visites guidées 2026 (« Les rendez-vous de la Pointe », « La Pointe du Raz à l'heure des Phares ») ;
     film Pathé-Baby « En Bretagne. Audierne et la pointe du Raz » (Princeton) ; court métrage « Plogoff » (2013).
+
+## 2026-12-07 — tour hebdomadaire (Île de Sein, Pointe du Raz)
+
+- Aucune proposition au statut « accepte » : rien à intégrer.
+- 2 agents de veille lancés : 9 pistes rapportées (5 pour l'île de Sein, 4 pour la pointe du Raz).
+- Sources relues une à une par l'éditeur de veille (pages et PDF lus en entier, sauf EchoGéo lu via WebFetch) :
+  dépliant 2026 et page du Département (toutcommenceenfinistere.com), page « Histoire du label » de la
+  communauté de communes (cap-sizun.bzh), fresques INA Region00078, Region00549, Region00535, oEmbed Vimeo
+  66922752, bilan 2020 du suivi des phoques gris (Parc naturel marin d'Iroise), notice 7143 de la
+  Cinémathèque de Bretagne, article d'Annaig Oiry (EchoGéo, 2012).
+- 9 propositions ajoutées : P-0014 à P-0022.
+- Retiré des propositions faute de lecture : avis du CESER (bretagne.bzh bloqué), fiche Unifrance.
+  La dissolution du Syndicat mixte de la pointe du Raz reste non vérifiée.
+- Écarts signalés, sans correction : noms et départ des visites (dépliant contre page web du Département) ;
+  point culminant de Sein à 9 m selon EchoGéo (15 m dans la fiche) ; distance Sein–pointe du Raz (5 km dans
+  la notice INA, 7,2 km dans la fiche).
+- Pistes toujours en attente (hôtes bloqués) : naissance d'un phoque (déc. 2024), canot SNSM de Sein et les
+  Sables-d'Olonne (2019, la piste semble fausse : canot prêté, pas gardé), Île de Sein Énergies, dépêche AFP
+  de mars 2022, film Pathé-Baby (Princeton).

@@ -359,5 +359,241 @@
     "proposeLe": "2026-11-30",
     "statut": "a-valider",
     "decision": ""
+  },
+  {
+    "id": "P-0014",
+    "fiche": "pointe-du-raz",
+    "type": "pratique",
+    "titre": "Visites guidées 2026 : programme, horaires et tarifs",
+    "contenu": "La Maison de site propose quatre visites guidées, d'avril à octobre. La visite « Au Raz de la Pointe » (1 h, adaptée aux familles) part du sémaphore, à 800 m du parking, à 14 h et 16 h : du lundi au vendredi en avril, mai et octobre, tous les jours de juin à septembre ; 5 €, 2 € en tarif réduit. La visite crépusculaire « La Pointe du Raz à l'heure dorée » (2 h 30, 2,7 km) part de la Maison de site le mardi soir, environ une heure et demie avant le coucher du soleil, et aussi le jeudi soir en juillet et août. Deux randonnées accompagnées complètent le programme : à la pointe du Van le mardi à 9 h (3 h, 5 km, départ du parking de la pointe du Van) et la « Randonnée découverte » de la pointe du Raz le jeudi à 9 h (3 h 30, niveau confirmé, départ de Lescoff à Plogoff). Visite crépusculaire et randonnées : 9 €, 6 € en tarif réduit (11-17 ans, étudiants, demandeurs d'emploi). Gratuit pour les moins de 10 ans. Réservation à la Maison de site (02 98 70 67 18) ou à l'office de tourisme. À noter : la page web du Département donne d'autres libellés (« Les Rendez-vous de la Pointe » pour la visite d'1 h ; départ de l'impasse Roz Kerveur et 10 km pour la randonnée, contre 9 km sur le dépliant) : à confirmer auprès de la Maison de site.",
+    "section": "pratique",
+    "sources": [
+      {
+        "url": "https://www.toutcommenceenfinistere.com/en/activities/visites-guidees-de-la-pointe-du-raz-en-cap-sizun-grand-site-de-france/",
+        "editeur": "Département du Finistère (Tout commence en Finistère)",
+        "titre": "Visites guidées proposées par la Maison de site de la Pointe du Raz",
+        "date": "2026-12-06"
+      },
+      {
+        "url": "https://www.toutcommenceenfinistere.com/wp-content/uploads/2026/03/2026-05-21-TCF_FlyerPointeDuRaz-pour-web_FRGB.pdf",
+        "editeur": "Département du Finistère",
+        "titre": "Dépliant La Pointe du Raz 2026",
+        "date": "2026-05-21"
+      }
+    ],
+    "media": null,
+    "confiance": "moyenne",
+    "note": "Remplacerait le bloc « Visites guidées » de la fiche, qui parle de « Au Raz de la Pointe » et d'une randonnée de 9 km depuis Lescoff. Source 1 : page lue en entier (curl) ; date de modification indiquée dans la page : 6 décembre 2026. La version française de l'URL redirige vers cette page en anglais, mais les noms des visites y sont en français. Elle dit exactement : « Les Rendez-vous de la Pointe » (départ du sémaphore, 1 h, avril-mai-octobre du lundi au vendredi à 14 h et 16 h, juin à septembre tous les jours), 5 € / 2 € / gratuit pour les moins de 10 ans ; « La Pointe du Raz in the golden hour » (départ de la Maison de site, 2 h 30, 2,7 km, mardi soir d'avril à octobre, mardi et jeudi en juillet-août) ; « Visite Rando Nature Pointe du Van » (mardi 9 h, 3 h, 5 km) ; « Visite Rando Découverte Pointe du Raz » (parking de l'impasse Roz Kerveur, jeudi 9 h, 3 h 30, 10 km) ; 9 € / 6 € pour les deux dernières formules et la visite crépusculaire. La page n'indique pas d'année. Source 2 : PDF lu en entier ; il garde l'ancien nom « Au Raz de la Pointe », donne le même nom « La Pointe du Raz à l'heure dorée » pour la visite crépusculaire, et indique encore la randonnée de 9 km au départ de Lescoff. Il indique aussi que le tarif réduit (2 € ou 6 €) vaut pour les 11-17 ans, les étudiants et les demandeurs d'emploi. Les deux sources du Département ne sont donc pas d'accord : la page web est la plus récente. Selon les agendas Unidivers et JDS (extraits de recherche seulement, pages non lues ou en erreur 404), « Les rendez-vous de la Pointe » figurait déjà sous ce nom au programme de l'été 2026. Écarté : « La Pointe du Raz à l'heure des Phares », un son et lumière vu seulement dans des extraits d'agenda (Unidivers) pour 2026 ; les pages toutcommenceenfinistere.com/?p=53379 et ?p=50923 renvoient une erreur 404. Programme à revérifier au printemps 2027.",
+    "statut": "a-valider",
+    "proposeLe": "2026-12-07",
+    "decision": ""
+  },
+  {
+    "id": "P-0015",
+    "fiche": "pointe-du-raz",
+    "type": "video",
+    "titre": "Archive INA : Plogoff en dissidence, février 1980",
+    "contenu": "En février 1980, en pleine enquête d'utilité publique, TF1 filme Plogoff « entré en dissidence ». EDF veut installer près de la pointe du Raz une centrale nucléaire de 1 300 mégawatts. Les forces de l'ordre gardent les camionnettes surnommées « mairies annexes » où sont déposés les dossiers de l'enquête. Selon le reportage, 1 700 des 2 300 habitants de la commune ont signé une pétition demandant au préfet de retirer les forces de l'ordre.",
+    "section": "film",
+    "sources": [
+      {
+        "url": "https://fresques.ina.fr/ouest-en-memoire/fiche-media/Region00078/le-nucleaire-conteste-a-plogoff.html",
+        "editeur": "INA, fresque L'Ouest en mémoire (TF1, magazine L'Événement)",
+        "titre": "Le nucléaire contesté à Plogoff",
+        "date": "1980-02-14"
+      }
+    ],
+    "media": {
+      "page": "https://fresques.ina.fr/ouest-en-memoire/fiche-media/Region00078/le-nucleaire-conteste-a-plogoff.html",
+      "embed": "https://fresques.ina.fr/ouest-en-memoire/export/player/Region00078",
+      "licence": "Lecteur officiel INA (fonction « Exporter » de la fresque)"
+    },
+    "confiance": "haute",
+    "note": "Fiche INA lue en entier, avec la notice, l'éclairage de l'historien Fabien Lostec et la transcription. Diffusion le 14 février 1980 sur TF1, magazine L'Événement, durée 5 min 40. Le résumé dit : « Le projet d'implantation d'une centrale nucléaire dans le Finistère à la pointe du Raz mobilise constamment depuis 4 ans la population de Plogoff. » Dans la transcription, le journaliste François Debré dit : « une centrale nucléaire de 1300 mégawatts », « Depuis 3 semaines, Plogoff est entré en dissidence », « 1700 des 2300 habitants de Plogoff ont défilé à la Mairie pour signer une pétition demandant au préfet de retirer les forces de l'ordre ». Les chiffres sont ceux du reportage : la formulation « selon le reportage » est voulue. L'adresse du lecteur d'export répond bien (HTTP 200) ; le code d'intégration exact (taille de l'iframe) est à reprendre depuis le bouton « Exporter » de la page. Cette vidéo est différente de l'archive de 1994 proposée en P-0008 et de celles citées dans sa note. Autre archive lue sur la même fresque, possible complément : « Plougoñ, dek vloaz goude [Plogoff, dix ans après] » (FR3, An taol lagad, 4 février 1990, 1 min 36, en breton), https://fresques.ina.fr/ouest-en-memoire/fiche-media/Region00546/plougon-dek-vloaz-goude-plogoff-dix-ans-apres.html. Son éclairage (Marie-Françoise Keramprant, CRBC-UBO) donne d'autres faits à recouper avant tout usage : un groupement foncier agricole achète 24 hectares sur les 160 nécessaires, 2 000 propriétaires de parcelles, 7 000 personnes à la « messe de cinq heures » le jour de clôture de l'enquête. Ce chiffre ne concorde pas avec les 50 000 personnes du 16 mars cités dans la fiche, mais il ne s'agit pas du même jour.",
+    "statut": "a-valider",
+    "proposeLe": "2026-12-07",
+    "decision": ""
+  },
+  {
+    "id": "P-0016",
+    "fiche": "pointe-du-raz",
+    "type": "video",
+    "titre": "Court métrage « Plogoff » (2013) : un piano sur la falaise",
+    "contenu": "Le 17 mars 2013, un piano apparaît sur le littoral de la pointe du Raz, à Plogoff. Il sort du court métrage « Plogoff » de Marin Esteban, tourné en 16 mm (12 minutes) : abandonner ce piano Holstein sur la falaise, après le tournage, faisait partie du projet. Le film se veut la réponse aux questions posées par sa présence.",
+    "section": "film",
+    "sources": [
+      {
+        "url": "https://vimeo.com/66922752",
+        "editeur": "Vimeo (chaîne de l'auteur, Marin Esteban)",
+        "titre": "PLOGOFF",
+        "date": "2013"
+      }
+    ],
+    "media": {
+      "page": "https://vimeo.com/66922752",
+      "embed": "https://player.vimeo.com/video/66922752",
+      "licence": "Lecteur Vimeo officiel, vidéo publiée par l'auteur lui-même (intégration autorisée, iframe fournie par l'oEmbed Vimeo)"
+    },
+    "confiance": "haute",
+    "note": "Page Vimeo lue (métadonnées et description complète, plus la réponse oEmbed officielle de Vimeo). Le compte qui publie est « Marin Esteban » (vimeo.com/marinesteban) ; durée de 724 s. La description dit exactement : « France • Bretagne (Finistère) • 2013 – 12 minutes • support 16 mm – Marin Esteban », et pour le synopsis : « Le 17 Mars 2013, à Plogoff, un piano est apparu sur le littoral de la Pointe du Raz […] L'abandon du piano Holstein, postérieur au tournage du film, est un geste inhérent au projet. Le film « Plogoff » serait la réponse aux questions suscitées par la présence du piano sur la falaise. » Générique : Jérémy D'Hiver (rôle), Camille Thouvenot (piano, musique improvisée), la chienne Kimera ; assistant réalisateur Clément Esteban. La notice Unifrance n'a PAS pu être lue (hôte bloqué). D'après un extrait de recherche seulement, ce serait un film de diplôme des Beaux-Arts de Paris, présenté en avant-première à la Maison de la Pointe du Raz le 25 octobre 2013 : non vérifié, ne pas l'intégrer. On ne sait pas ce qu'est devenu le piano. Film d'art sans dialogue : intérêt plutôt « insolite », à l'éditeur de juger s'il a sa place dans le bloc vidéo. Écarté faute de lecture : le film Pathé-Baby « En Bretagne. Audierne et la pointe du Raz » (catalogue Princeton, hôte bloqué ; d'après l'extrait seulement, 2 min 50).",
+    "statut": "a-valider",
+    "proposeLe": "2026-12-07",
+    "decision": ""
+  },
+  {
+    "id": "P-0017",
+    "fiche": "ile-de-sein",
+    "type": "fait",
+    "titre": "Une colonie de phoques gris suivie depuis 2014",
+    "contenu": "Les phoques gris ont élu domicile sur la chaussée de Sein. Depuis 2014, une fois par mois, l'équipe du Parc naturel marin d'Iroise vient les compter. En 2020, on en a recensé entre 56 (en octobre) et 94 (en juillet), 76 en moyenne, contre 42 en 2016. Certains sont des habitués : le phoque baptisé S107, reconnaissable à son pelage, a été observé 11 fois entre 2013 et 2019. L'été, la chaussée accueille près de 8 % des phoques gris de France.",
+    "section": "insolite",
+    "sources": [
+      {
+        "url": "https://bretagne-environnement.fr/sites/default/files/imports/Suivi-phoques-gris-Sein-bilan-2020.pdf",
+        "editeur": "Parc naturel marin d'Iroise (OFB), rédaction Livier Schweyer",
+        "titre": "Compte-rendu 2020 : suivi des phoques gris (Halichoerus grypus) sur la Chaussée de Sein",
+        "date": "2021-05"
+      },
+      {
+        "url": "https://parc-marin-iroise.fr/actualites/les-phoques-gris-se-plaisent-sur-la-chaussee-de-sein",
+        "editeur": "Parc naturel marin d'Iroise (OFB)",
+        "titre": "Les phoques gris se plaisent sur la chaussée de Sein",
+        "date": "2021-06-10"
+      }
+    ],
+    "media": null,
+    "confiance": "haute",
+    "note": "Les deux sources ont été LUES EN ENTIER. Le rapport PDF (16 p.) dit exactement : suivi mensuel « depuis 2014 sur la Chaussée de Sein (Site Natura 2000 FR5302007) » ; « les effectifs de phoques recensés vont de 56 individus pour le minimum (octobre) à 94 au maximum (juillet) » ; moyenne « 76 animaux sur l'année », « 42 en 2016, puis 51 en 2017, 60 en 2018, et enfin 75 en 2019 » ; « l'individu S107 aperçu 11 fois entre 2013 et 2019 » ; « les effectifs de la chaussée de Sein représentent entre 7,8 % de la population française en période estivale (contre 5,7 % en 2019) » ; et « Nous n'avons toujours pas observé de cas de reproduction dans la Chaussée de Sein ». L'actualité du Parc (10 juin 2021) parle de « la petite centaine d'individus présents sur le site de Sein » et dit que la partie sud de l'Iroise peut accueillir « près de 10 % de la population française ». Piste de la semaine dernière NON confirmée : la première naissance d'un phoque à Sein (déc. 2024) n'apparaît que dans un article du Figaro Nautisme (29 janv. 2025), hôte bloqué, et je n'ai trouvé aucune page du Parc à ce sujet. Elle n'est donc pas dans le texte proposé. Chiffres de 2020 : une mise à jour par un bilan plus récent serait bienvenue.",
+    "statut": "a-valider",
+    "proposeLe": "2026-12-07",
+    "decision": ""
+  },
+  {
+    "id": "P-0018",
+    "fiche": "ile-de-sein",
+    "type": "video",
+    "titre": "Film amateur : l'île de Sein de 1965 à 1978",
+    "contenu": "Entre 1965 et 1978, René Jouault filme l'île en super 8. Le bateau Velleda part relever les gardiens des phares de la Vieille et d'Ar-Men : un homme assis sur un sac est hissé à toute vitesse jusqu'au phare au bout d'une corde. On voit aussi les îliennes en coiffe, une évacuation en hélicoptère, l'écloserie de homards, et les ordures ménagères jetées à la mer du haut d'une digue. 23 minutes, couleur, muet.",
+    "section": "videos",
+    "sources": [
+      {
+        "url": "https://www.cinematheque-bretagne.bzh/voir-les-films-ile-de-sein-1965-1978-426-7143-0-1.html",
+        "editeur": "Cinémathèque de Bretagne",
+        "titre": "Ile de Sein 1965-1978 (René Jouault), notice n° 7143",
+        "date": ""
+      }
+    ],
+    "media": {
+      "page": "https://www.cinematheque-bretagne.bzh/voir-les-films-ile-de-sein-1965-1978-426-7143-0-1.html",
+      "embed": "https://diazcdb.oembed.diazinteregio.org/embed/7143?feature=oembed",
+      "licence": "Lecteur officiel de la Cinémathèque de Bretagne (film en accès libre ; conditions de réutilisation à confirmer auprès de la Cinémathèque)"
+    },
+    "confiance": "moyenne",
+    "note": "Notice LUE EN ENTIER : film amateur, 1965 à 1978, super 8, couleur, muet, 00:23:17. Résumé exact : « Départ du bateau \"la Velleda\" pour la relève des phares (le phare de la Vieille et le phare Armen), les îliennes en coiffe, une évacuation en hélicoptère, l'écloserie de homards, la vie sur l'île et le problème des ordures ménagères directement jetées à la mer du haut d'une digue. » La description de la relève (homme assis sur le sac « dit le ballon », « treuillé très vite par les hommes du phare ») vient du découpage en séquences de la même notice ; elle y est attribuée au phare de la Vieille. L'URL d'intégration est celle de l'iframe présente dans le code de la page ; l'hôte diazcdb.oembed.diazinteregio.org est bloqué depuis cette session, je n'ai donc pas pu tester le lecteur. Ce n'est pas le canal Vimeo utilisé pour « La Mer et les Jours » : vérifier que l'intégration hors du site est permise. Rien ne dit que cette Velleda soit le bateau du même nom parti en 1940 : ne pas faire le lien. Autres films Sein repérés dans la base (notices lues, mais plus courts ou moins riches) : « Ile de Sein 1959 » (Jean Vignol, 8 mm, 15 min), « Ile de Sein 1 » (René Jouault, 28 min, arrivée de l'Enez Sun, vie du port), « Île de Sein, 20 juillet 1952 » (Etienne Le Grand, 16 mm, cinquantenaire de l'église), « Ecole - Ile de Sein » (Joseph Fouquet, vers 1975).",
+    "statut": "a-valider",
+    "proposeLe": "2026-12-07",
+    "decision": ""
+  },
+  {
+    "id": "P-0019",
+    "fiche": "ile-de-sein",
+    "type": "video",
+    "titre": "Les Enez-Sun, bateaux de l'île, et la lame de 2007",
+    "contenu": "Le premier Enez-Sun sort en 1938 des chantiers Le Gall de Douarnenez ; les îliens le surnomment « Enez-Sun griz », pour sa coque de bois gris. Réquisitionné en 1940, il passe en Angleterre, où il est rebaptisé Watch Word. Coulé par un obus, il reste deux ans au fond avant d'être renfloué, et reprend la ligne de l'île en 1947. L'Enez-Sun III, le quatrième à porter ce nom, fait son voyage inaugural en décembre 1991. En mai 2007, avec 136 passagers à bord, par le travers des roches de Boukinou, une déferlante le frappe : deux passagers tombent à la mer, dix-sept sont blessés, mais tout le monde est sauvé.",
+    "section": "insolite",
+    "sources": [
+      {
+        "url": "https://fresques.ina.fr/ouest-en-memoire/fiche-media/Region00549/beaj-kentan-an-enez-sun-voyage-inaugural-de-l-enez-sun.html",
+        "editeur": "INA, fresque l'Ouest en mémoire (éclairage de Marie-Françoise Keramprant, CRBC, UBO)",
+        "titre": "Beaj kentañ an Enez Sun [Voyage inaugural de l'Enez Sun]",
+        "date": "1991-12-18"
+      }
+    ],
+    "media": {
+      "page": "https://fresques.ina.fr/ouest-en-memoire/fiche-media/Region00549/beaj-kentan-an-enez-sun-voyage-inaugural-de-l-enez-sun.html",
+      "embed": "https://fresques.ina.fr/ouest-en-memoire/export/player/Region00549",
+      "licence": "Lecteur officiel INA (fresque l'Ouest en mémoire), sujet de journal télévisé en breton, 59 s"
+    },
+    "confiance": "moyenne",
+    "note": "Page LUE EN ENTIER (notice et texte « Éclairage » en breton et en français). URL d'intégration lue dans la balise embedURL de la page et testée : elle répond (HTTP 200). L’éclairage dit « Comme en mai 2007. Ce jour-là, il y a 136 passagers à bord. Il est 12 h 45 » : il ne donne pas le jour exact. Il précise aussi : 80 passagers sur le pont, projetés sur le bastingage, 4 blessés graves ; Enez-Sun III : 250 passagers, 18 nœuds, rallongé de 2 m en 2010. Il affirme aussi que l'Ar Zenith fut « le premier bateau civil à quitter la France pour rallier l'Angleterre après l'appel du général De Gaulle » : affirmation non recoupée, laissée de côté. Même page : « Seulement 5 km séparent l'île de Sein de la Pointe-du-Raz », alors que la fiche dit 7,2 km ; ne pas reprendre ce chiffre. Le texte proposé dit « tout le monde est sauvé », comme la source (« Heureusement tout le monde sera sauvé »).",
+    "statut": "a-valider",
+    "proposeLe": "2026-12-07",
+    "decision": ""
+  },
+  {
+    "id": "P-0020",
+    "fiche": "ile-de-sein",
+    "type": "anecdote",
+    "titre": "Fañch ar Su, le pêcheur devenu recteur",
+    "contenu": "En 1613, le missionnaire Michel Le Nobletz débarque à Sein et y rencontre un pêcheur, François Guicher, dit Fañch ar Su. Il l'instruit, puis continue à le former par lettres. Élu capitaine de l'île, Fañch ar Su devient le vrai pasteur des îliens, faute de prêtre qui accepte d'y rester. Les chanoines de Quimper se moquent de son envie d'être prêtre, mais il est ordonné à Saint-Pol-de-Léon en 1641 et sert l'île pendant sept ans, jusqu'à sa mort. Son histoire a inspiré à Henri Queffélec son roman « Un recteur de l'île de Sein » (1944).",
+    "section": "insolite",
+    "sources": [
+      {
+        "url": "https://fresques.ina.fr/ouest-en-memoire/fiche-media/Region00535/ur-person-en-enez-sun-un-recteur-a-l-ile-de-sein.html",
+        "editeur": "INA, fresque l'Ouest en mémoire (éclairage de Marie-Françoise Keramprant, CRBC, UBO)",
+        "titre": "Ur person en Enez-Sun [Un recteur à l'Ile de Sein]",
+        "date": "1987-10-03"
+      }
+    ],
+    "media": {
+      "page": "https://fresques.ina.fr/ouest-en-memoire/fiche-media/Region00535/ur-person-en-enez-sun-un-recteur-a-l-ile-de-sein.html",
+      "embed": "https://fresques.ina.fr/ouest-en-memoire/export/player/Region00535",
+      "licence": "Lecteur officiel INA (fresque l'Ouest en mémoire), sujet en breton de l'émission An taol lagad, 1 min 27"
+    },
+    "confiance": "moyenne",
+    "note": "Page LUE EN ENTIER. Le récit de Fañch ar Su est dans l'« Éclairage » (version française) de M.-F. Keramprant, d'après Morvannou et Castel, « Michel Le Nobletz » (2002). Une seule source : idéalement à recouper (biographie de Le Nobletz, notice de Queffélec). La vidéo elle-même (1987, en breton) montre un recteur qui revient sur l'île de son enfance ; la transcription cite Félix Foucaut, fils de pêcheur de Sein, mais rien ne dit clairement que c'est lui le recteur : ne pas l'affirmer. Le même éclairage donne d'autres faits utiles : raz-de-marée de 1752 qui faillit engloutir l'île, puis digue et cale construites par le duc d'Aiguillon ; 20 équipages sauvés entre 1763 et 1817 selon Fréminville ; maquette « Star of Sea » offerte par le gouvernement britannique après le torpillage du War-Song ; 545 jeunes partis entre 1954 et 1975. La mention « surnommés les diables de mer [...] naufrageurs » est une réputation, pas un fait : ne pas la reprendre sans précaution. Texte proposé ne cite pas le film « Dieu a besoin des hommes » tiré du roman : non vérifié ici.",
+    "statut": "a-valider",
+    "proposeLe": "2026-12-07",
+    "decision": ""
+  },
+  {
+    "id": "P-0021",
+    "fiche": "ile-de-sein",
+    "type": "anecdote",
+    "titre": "« Plus menacés par la fermeture des cafés que par la vague »",
+    "contenu": "Vue du continent, Sein est l'île menacée par la mer. Les Sénans, eux, ne le voient pas forcément ainsi. Le 10 mars 2008, la tempête Johanna ouvre une brèche au quai des Paimpolais ; une autre fragilise la digue ouest en février 2011. Mais une submersion à marée haute dure au plus deux heures, le temps de s'organiser avant la marée suivante. En 2011, des îliens confient à la géographe Annaig Oiry : « on est plus menacé par la fermeture des cafés que par la vague », car « si la population s'en va, l'île va mourir à petit feu ».",
+    "section": "insolite",
+    "sources": [
+      {
+        "url": "https://journals.openedition.org/echogeo/12960",
+        "editeur": "EchoGéo n° 19 (OpenEdition Journals)",
+        "titre": "Annaig Oiry, « Vivre avec ou par le risque à l'île de Sein ? »",
+        "date": "2012-02-10"
+      }
+    ],
+    "media": null,
+    "confiance": "moyenne",
+    "note": "Article LU via l'outil de lecture web (curl bloqué par l'anti-robot Anubis d'OpenEdition ; l'outil a pu l'ouvrir et en citer des extraits, mais je n'ai pas vu le texte brut complet). Citations vérifiées mot pour mot dans les extraits : « on est plus menacé par la fermeture des cafés que par la vague » et « au moins avec une tempête, on sera mort d'un coup, mais si la population s'en va, l'île va mourir à petit feu, c'est encore pire » (entretiens avec des îliens, mars 2011) ; « les épisodes de submersion dus aux tempêtes de marée haute durent au maximum deux heures » ; tempête du 10 mars 2008 « rebaptisée tempête Johanna », brèche « à l'aplomb du Quai des Paimpolais » ; « une autre brèche est venue fragiliser la digue ouest de l'île en février 2011 ». Article de recherche de 2012 : présenter ces paroles comme recueillies en 2011. ATTENTION : l'article donne un point culminant de 9 m, la fiche dit 15 m (rocher du Kador) : à vérifier, pas de correction proposée faute de seconde source. Piste de la semaine dernière (AFP, mars 2022 : inquiétude face aux houles plutôt qu'à la montée des eaux) NON vérifiée : aucune dépêche AFP lisible (presse bloquée). Ne recoupe pas P-0004 (digue de l'usine de dessalement, 2023).",
+    "statut": "a-valider",
+    "proposeLe": "2026-12-07",
+    "decision": ""
+  },
+  {
+    "id": "P-0022",
+    "fiche": "pointe-du-raz",
+    "type": "correction",
+    "titre": "Qui gère la pointe aujourd'hui : le Département, le label à la communauté de communes",
+    "contenu": "Aujourd'hui, la pointe du Raz est un espace naturel du Département du Finistère, propriétaire du site, qui accueille les visiteurs à la Maison de site. Le label Grand Site de France (obtenu en 2004, renouvelé le 31 juillet 2019 sur près de 8 700 hectares) est désormais porté par la communauté de communes Cap Sizun-Pointe du Raz, qui prépare son renouvellement pour 2026-2033, avec la volonté d'étendre le périmètre aux dix communes du territoire et à l'île de Sein. Historiquement, la gestion avait été confiée en 1996 au Syndicat mixte de la Pointe du Raz (créé en 1991) ; sa dissolution n'a pas pu être vérifiée dans une source lisible ici.",
+    "section": "label",
+    "sources": [
+      {
+        "url": "https://www.cap-sizun.bzh/grand-site-de-france/",
+        "editeur": "Communauté de communes Cap Sizun-Pointe du Raz",
+        "titre": "Histoire du label",
+        "date": ""
+      },
+      {
+        "url": "https://www.toutcommenceenfinistere.com/wp-content/uploads/2026/03/2026-05-21-TCF_FlyerPointeDuRaz-pour-web_FRGB.pdf",
+        "editeur": "Département du Finistère",
+        "titre": "Dépliant La Pointe du Raz 2026",
+        "date": "2026-05-21"
+      }
+    ],
+    "media": null,
+    "confiance": "moyenne",
+    "note": "La fiche s'arrête au Syndicat mixte de la pointe du Raz, qui prend la gestion du site en 1996. Elle ne dit pas qui le gère aujourd'hui. Ce texte la complète sans rien affirmer de non lu. Source 1 : page lue en entier ; elle dit exactement : « Suite à la reprise du portage du label Grand Site de France par la communauté de communes en cette fin de label 2019-2025, une candidature pour le renouvellement du label pour la période 2026-2033 est en cours d'élaboration ». Elle est signée « Communauté de communes Cap Sizun - Pointe du Raz, Service Grand Site de France ». Source 2 : PDF lu en entier. Il parle d'« Espace naturel départemental de la Pointe du Raz » et de « 130 espaces naturels dont il [le Département] a la propriété […] dont la Pointe du Raz est l'emblème ». On y lit aussi : « L'équipe vous accueille à la Maison de site ». Les fiches du Département donnent l'adresse contact-pointeduraz@finistere.fr (page des visites guidées, lue). Source 3 : NON LUE, l'hôte bretagne.bzh est bloqué ; idem pour l'avis du 16 juin 2025, www.bretagne.bzh/app/uploads/sites/8/2025/06/Avis-du-CESER-sur-la-dissolution-du-syndicat-mixte-Pointe-du-Raz-session-du-16.06.25.pdf. D'après les seuls extraits de recherche, le Syndicat mixte serait dissous au 1er janvier 2025, le Département reprendrait le site en gestion directe et ses agents. La dissolution et sa date ne sont donc PAS vérifiées : il ne faut pas l'écrire dans la fiche avant de lire l'avis du CESER ou l'arrêté préfectoral (recueil des actes administratifs du Finistère, non trouvé). La fiche Banatic du syndicat (mise à jour le 18 décembre 2024, d'après un extrait) n'a pas pu être lue. Remarque annexe : la page de la communauté de communes parle d'un « classement de la Pointe du Raz en 1942 au titre de la loi de 1930 ». La fiche parle seulement d'une inscription avant le classement de 1987, et la liste des sites classés du Finistère (DREAL) ne donne que le décret du 21 décembre 1987. C'est probablement une confusion entre inscription et classement. Non proposé, à vérifier.",
+    "statut": "a-valider",
+    "proposeLe": "2026-12-07",
+    "decision": ""
   }
 ]
