@@ -246,6 +246,8 @@ function drawPin(theme, typeKey, state) {
 }
 
 // État XS (mobile, 100 % et moins) : point de 8 px de la couleur de l'état, contour noir de 2 px
+// Voile sombre sur la carte au survol d'un type ou d'un territoire dans la popup de progression (ordinateur ; était 0.5)
+const VOILE_PROGRESS = 0.3;
 const XS_PX = 12; // 8 px de couleur + 2 px de contour de chaque côté
 function drawDot(state) {
   const r = 2; const c = document.createElement('canvas'); c.width = c.height = XS_PX * r;
@@ -507,10 +509,12 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         m.jumpTo({ center, padding: { top: 0, right: 0, bottom: 0, left: 0 } });
       }
       // mobile : la carte reste à 100 % (pas de voile sombre autour du territoire)
-      if (m.getLayer('territoire-voile')) m.setPaintProperty('territoire-voile', 'fill-opacity', window.innerWidth < 900 ? 0 : 0.5);
+      // popup de progression (pas de cadrage, pad nul) : voile allégé ; filtre territoire : voile plein
+      const voile = window.innerWidth < 900 ? 0 : pad ? 0.5 : VOILE_PROGRESS;
+      if (m.getLayer('territoire-voile')) m.setPaintProperty('territoire-voile', 'fill-opacity', voile);
       // les plages (sable) débordent du trait de côte des zones : masquées tant qu'un territoire est affiché
       if (m.getLayer('landcover_sand')) m.setLayoutProperty('landcover_sand', 'visibility', 'none');
-      m.__terrSel.voile = window.innerWidth < 900 ? 0 : 0.5;
+      m.__terrSel.voile = voile;
       if (pad) m.fitBounds(b, { padding: pad, maxZoom: 11, duration: 900, essential: true });
       if (m.__terrDiscreet) this.territoryDiscreet(true);
     },
@@ -569,7 +573,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       });
       stateRef.current.focus = tagId || null;
       m.__syncPins?.();
-      if (m.getLayer('territoire-voile')) m.setPaintProperty('territoire-voile', 'fill-opacity', tagId ? (window.innerWidth < 900 ? 0.28 : 0.5) : 0);
+      if (m.getLayer('territoire-voile')) m.setPaintProperty('territoire-voile', 'fill-opacity', tagId ? (window.innerWidth < 900 ? 0.17 : VOILE_PROGRESS) : 0);
     },
     replayIntro() { map.current?.__intro?.(); },
     // Vue par défaut (100 %) : utilisée quand la popup de progression s'ouvre
@@ -778,7 +782,9 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
           if (!m.getContainer().classList.contains('m-bd')) m.setLayoutProperty('hillshade', 'visibility', 'visible');
         }, 1500);
         // l'ouverture dans les nuages démarre quand l'écran de chargement s'efface
-        if (window.__gmLoaderDone) m.__intro(); else { window.addEventListener('gm-loader-done', () => m.__intro(), { once: true }); m.jumpTo({ center: m.__home.center, zoom: m.__home.zoom }); }
+        // popup d'accueil ouverte (ordinateur) : l'ouverture se joue quand on la ferme, pas cachée derrière
+        if (window.__gmWelcomeOpen && window.innerWidth >= 900) { m.jumpTo({ center: m.__home.center, zoom: m.__home.zoom }); window.addEventListener('gm-welcome-closed', () => m.__intro(), { once: true }); }
+        else if (window.__gmLoaderDone) m.__intro(); else { window.addEventListener('gm-loader-done', () => m.__intro(), { once: true }); m.jumpTo({ center: m.__home.center, zoom: m.__home.zoom }); }
         const v = box.current?.querySelector('.map-veil');
         if (v) { v.classList.add('is-gone'); setTimeout(() => v.remove(), 600); }
       };
@@ -954,6 +960,11 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       const sizeAt = (z) => { if (z <= stops[0][0]) return stops[0][1]; for (let i = 1; i < stops.length; i++) { const [z1, v1] = stops[i]; const [z0, v0] = stops[i - 1]; if (z <= z1) return v0 + ((v1 - v0) * (z - z0)) / (z1 - z0); } return stops[stops.length - 1][1]; };
       const isXs = (z) => mobile && z < zx;
       const diamAt = (z) => (isXs(z) ? XS_PX : (theme === 'bd' ? 44 : 36) * sizeAt(z));
+      // Écart entre pins voisins : serré en vue d'ensemble (les pins se chevauchent d’environ 40 % à 100 %),
+      // puis complet à partir de 300 % de zoom, où les pins sont grands et bien séparés
+      // (ordinateur seulement : sur mobile, points et petits pins gardent leur écart)
+      const tight = (z) => (mobile ? 1 : Math.min(1, Math.max(0.6, 0.6 + (0.4 * (z - h)) / Math.log2(3))));
+      const gapAt = (z) => (tight(z) < 1 ? diamAt(z) * tight(z) - 2 : diamAt(z));
       const pinImg = ['concat', theme === 'bd' ? 'bd' : 'app', '-', ['get', 'type'], '-', ['get', 'st']];
       m.setLayoutProperty('gm-pins', 'icon-image', mobile ? ['step', ['zoom'], ['concat', 'xs-', ['get', 'st']], zx, pinImg] : pinImg);
       m.setLayoutProperty('gm-pins', 'icon-size', ['interpolate', ['linear'], ['zoom'], ...stops.flat()]);
@@ -963,7 +974,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       for (let z = z0; z <= h + 6; z += 0.25) zs.push(+z.toFixed(3));
       if (mobile) zs.push(zx - 0.001, zx);
       zs.sort((a, b) => a - b);
-      const offs = pinOffsets(places, zs, diamAt);
+      const offs = pinOffsets(places, zs, gapAt);
       m.__pinOff = { zs, offs };
       const at = (i, f) => { const ids = Object.keys(offs[i]); return ids.length ? ['match', ['get', 'id'], ...ids.flatMap((id) => [id, ['literal', f(offs[i][id], zs[i])]]), ['literal', f([0, 0], zs[i])]] : ['literal', f([0, 0], zs[i])]; };
       const curve = (f) => ['interpolate', ['linear'], ['zoom'], ...zs.flatMap((z, i) => [z, at(i, f)])];
@@ -1151,7 +1162,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         m.addSource('terre-bd', { type: 'geojson', data: `${import.meta.env.BASE_URL}territoires/terre.json`, tolerance: 0.25 });
         // Dégradé côtier : image pré-calculée (halo bleu autour des terres, îles comprises, sans relier les côtes).
         // Une seule image fixe, posée sur la carte : aucun calcul pendant le zoom.
-        m.addSource('cote-bd', { type: 'image', url: `${import.meta.env.BASE_URL}territoires/cote-glow.webp?v=4`, coordinates: [[-6.3, 49.5], [-0.9, 49.5], [-0.9, 46.7], [-6.3, 46.7]] });
+        m.addSource('cote-bd', { type: 'image', url: `${import.meta.env.BASE_URL}territoires/cote-glow.webp?v=5`, coordinates: [[-6.3, 49.5], [-0.9, 49.5], [-0.9, 46.7], [-6.3, 46.7]] });
         m.addLayer({ id: 'cote-bd', type: 'raster', source: 'cote-bd', paint: { 'raster-opacity': 1, 'raster-resampling': 'linear', 'raster-fade-duration': 0 } }, first);
         // (vagues : dessinées dans le fond de carte, voir plus bas — plus de calque posé sur toute la mer)
         // opacité < 1 : la terre est dessinée dans le même passage que la carte de chaleur, donc bien par-dessus

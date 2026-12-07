@@ -83,27 +83,20 @@ export function BrandLoader() {
   // l'écran noir de démarrage (index.html) passe la main au loader
   useEffect(() => { document.documentElement.classList.remove('gm-booting'); }, []);
   useEffect(() => {
-    let animDone = false, mapReady = !!window.__gmMapReady, closed = false, started = false;
+    // Le loader ne dure que le tour de lumière : la carte continue de se charger derrière la popup d'accueil
+    // (déjà ouverte sous le loader sur ordinateur), elle n'a plus besoin d'être prête pour fermer le loader.
+    let closed = false, started = false;
     const close = () => {
-      if (closed || !animDone || !mapReady) return;
-      closed = true; setState('end'); // le logo s'efface d'abord en douceur…
-      setTimeout(() => setState('out'), 380); // …puis l'écran noir
-      setTimeout(() => { setState('off'); window.__gmLoaderDone = true; window.dispatchEvent(new Event('gm-loader-done')); }, 880);
+      if (closed) return;
+      closed = true; setState('off'); window.__gmLoaderDone = true; window.dispatchEvent(new Event('gm-loader-done'));
     };
     const timers = [];
-    const start = () => { if (started) return; started = true; setPlay(true); timers.push(setTimeout(() => { animDone = true; close(); }, 1320) /* le fondu de sortie commence pendant la fin du tour */);
-      // la liste s'affiche sans attendre indéfiniment la carte : au plus ~1,5 s d'attente après le tour du phare
-      timers.push(setTimeout(() => { mapReady = true; close(); }, 2800)); };
-    new Image().src = `${BASE}map-preview.webp`; // illustration de la popup d'accueil, prête à son ouverture
-    const img = new Image(); img.onload = start; img.onerror = () => { animDone = true; close(); }; img.src = `${BASE}loader-phare.webp`;
-    timers.push(setTimeout(start, 1500)); // si l'image tarde, on démarre quand même
-    const onReady = () => { mapReady = true; close(); };
-    window.addEventListener('gm-map-ready', onReady);
-    // mobile : l'aperçu image de la carte suffit pour ouvrir l'app
-    if (window.__gmPreviewReady) mapReady = true;
-    window.addEventListener('gm-preview-ready', onReady);
-    timers.push(setTimeout(() => { mapReady = true; animDone = true; close(); }, 9000)); // filet de sécurité
-    return () => { timers.forEach(clearTimeout); window.removeEventListener('gm-map-ready', onReady); window.removeEventListener('gm-preview-ready', onReady); };
+    const start = () => { if (started) return; started = true; setPlay(true); timers.push(setTimeout(close, 1900)); /* tour de lumière (1,6 s) ; le fondu lui-même est en CSS */ };
+    new Image().src = `${BASE}map-preview.webp`; // illustration de la popup d'accueil
+    const img = new Image(); img.onload = start; img.onerror = close; img.src = `${BASE}loader-phare.webp`;
+    timers.push(setTimeout(start, 800)); // si l'image tarde, on démarre quand même
+    timers.push(setTimeout(close, 4000)); // filet de sécurité
+    return () => timers.forEach(clearTimeout);
   }, []);
   if (state === 'off') return null;
   return (

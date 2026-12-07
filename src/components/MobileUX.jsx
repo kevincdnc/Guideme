@@ -25,14 +25,15 @@ export function useWelcome(enabled) {
     try { seen = localStorage.getItem(WELCOME_KEY) === '1'; } catch { /* stockage indisponible */ }
     // TEST : la popup s'affiche à chaque chargement, sur mobile et sur ordinateur (déclenchement à réajuster plus tard)
     void seen;
-    // ordinateur : après le loader ; mobile (pas de loader) : dès que l'aperçu de la carte est là
-    const show = () => setOpen(true);
-    if (window.__gmLoaderDone || window.innerWidth < 900) { const t = setTimeout(show, 450); return () => clearTimeout(t); }
-    window.addEventListener('gm-loader-done', show, { once: true });
-    const t = setTimeout(show, 4000); // filet de sécurité
-    return () => { window.removeEventListener('gm-loader-done', show); clearTimeout(t); };
+    // ordinateur : ouverte dès le départ, sous le loader (elle est déjà là quand le phare s'efface) ;
+    // mobile (pas de loader) : dès que l'aperçu de la carte est là
+    if (window.innerWidth >= 900) { setOpen(true); return undefined; }
+    const t = setTimeout(() => setOpen(true), 450);
+    return () => clearTimeout(t);
   }, [enabled]);
-  const close = () => { try { localStorage.setItem(WELCOME_KEY, '1'); } catch { /* ignore */ } setOpen(false); };
+  // la carte joue son ouverture (zoom d'entrée) à la fermeture de la popup, pas derrière elle
+  const close = () => { try { localStorage.setItem(WELCOME_KEY, '1'); } catch { /* ignore */ } setOpen(false); window.__gmWelcomeOpen = false; window.dispatchEvent(new Event('gm-welcome-closed')); };
+  if (open) window.__gmWelcomeOpen = true;
   return [open, close];
 }
 
@@ -41,16 +42,39 @@ function WelcomeStamp() {
   return <VisitStamp className="wl-stamp" stops={[[0, 1], [0.45, 0.78], [0.7, 0.95], [1, 0.7]]} />;
 }
 
-// Anneau de progression (même composant que la popup de progression)
-function WelcomeRing({ pct = 96, size = 42, stroke = 4 }) {
+// Anneau de progression (même dessin que la popup de progression) : il se remplit jusqu'à 100 % à l'ouverture
+function WelcomeRing({ pct = 100, size = 48, stroke = 5 }) {
   const r = (size - stroke) / 2; const c = 2 * Math.PI * r;
   return (
     <span className="wl-ring" style={{ width: size, height: size }}>
       <svg viewBox={`0 0 ${size} ${size}`} width={size} height={size} aria-hidden="true">
         <circle cx={size / 2} cy={size / 2} r={r} fill="none" stroke="rgba(255,255,255,.12)" strokeWidth={stroke} />
-        <circle cx={size / 2} cy={size / 2} r={r} fill="none" stroke="#22c55e" strokeWidth={stroke} strokeLinecap="round" strokeDasharray={`${(pct / 100) * c} ${c}`} transform={`rotate(-90 ${size / 2} ${size / 2})`} />
+        <circle className="wl-ring-arc" cx={size / 2} cy={size / 2} r={r} fill="none" stroke="#22c55e" strokeWidth={stroke} strokeLinecap="round" strokeDasharray={c} strokeDashoffset={c * (1 - pct / 100)} style={{ '--c': `${c}px` }} transform={`rotate(-90 ${size / 2} ${size / 2})`} />
       </svg>
       <b>{pct}<small>%</small></b>
+    </span>
+  );
+}
+
+// Étape 1 : la carte avec une mini pop-over ouverte (photo + nom), comme quand on survole un pin
+function WelcomeMap() {
+  return (
+    <span className="wl-map" style={{ backgroundImage: `url(${BASE}map-preview.webp)` }}>
+      <span className="wl-pop">
+        <img src={`${BASE}photos/w240/pointe-du-raz-2.webp`} alt="" />
+        <span className="wl-pop-t"><b>Pointe du Raz</b><small>Plogoff</small></span>
+      </span>
+    </span>
+  );
+}
+
+// Étape 2 : une page de fiche en parchemin (contes & légendes), avec une médaille (l'insolite, les records)
+const BOOK = <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M2.5 5.5c2.6-1 5.6-.9 9.5 1 3.9-1.9 6.9-2 9.5-1V19c-2.6-1-5.6-.9-9.5 1-3.9-1.9-6.9-2-9.5-1z" /><path d="M12 6.5V20" /></svg>;
+function WelcomeTale() {
+  return (
+    <span className="wl-tale" aria-hidden="true">
+      <span className="wl-tale-page"><i>{BOOK}</i><span /><span /><span /></span>
+      <span className="wl-tale-medal"><Icon name="medalSolid" size={14} stroke={2.2} /></span>
     </span>
   );
 }
@@ -85,9 +109,9 @@ export function Welcome({ onClose }) {
         <p className="wl-lead"><b>{n} pépites</b> spectaculaires et insolites du bout du monde, sélectionnées avec passion.</p>
         <div className="wl-sp" />
         <ol className="wl-steps">
-          <li><i>1</i><span className="wl-map" style={{ backgroundImage: `url(${BASE}map-preview.webp)` }} /><span className="wl-step-t"><b>Explore</b><br />la carte</span></li>
-          <li><i>2</i><span className="wl-ill"><span className="wl-stamp-wrap"><WelcomeStamp /><span className="wl-ok">{CHECK}</span></span></span><span className="wl-step-t"><b>Coche</b><br />tes visites</span></li>
-          <li><i>3</i><span className="wl-ill"><WelcomeRing /></span><span className="wl-step-t"><b>Vise</b><br />les 100&nbsp;%</span></li>
+          <li className="wl-step-map"><i>1</i><WelcomeMap /><span className="wl-step-t"><b>Explore</b><br />la carte</span></li>
+          <li><i>2</i><span className="wl-ill"><WelcomeTale /></span><span className="wl-step-t"><b>Découvre</b><br />contes &amp; insolite</span></li>
+          <li><i>3</i><span className="wl-ill"><span className="wl-stamp-wrap"><WelcomeStamp /><span className="wl-ok">{CHECK}</span></span></span><span className="wl-step-t"><b>Coche</b><br />tes visites</span></li>
         </ol>
         <div className="wl-sp wl-sp-steps" />
         <div className="wl-types" aria-label="Types de pépites">
@@ -107,7 +131,11 @@ export function Welcome({ onClose }) {
         </div>
         <p className="wl-type-label" aria-live="polite">{TYPES[cur]?.label}</p>
         <div className="wl-sp" />
-        <p className="wl-dare">Le Penn-ar-Bed, c’est chez toi&nbsp;?<br /><b>Alors montre-le&nbsp;! <span className="emoji" aria-hidden="true">😜</span></b></p>
+        {/* objectif du jeu : l'anneau se remplit jusqu'à 100 % à côté du défi */}
+        <div className="wl-goal">
+          <WelcomeRing />
+          <p className="wl-dare">Le Penn-ar-Bed, c’est chez toi&nbsp;?<br /><b>Vise les 100&nbsp;%&nbsp;! <span className="emoji" aria-hidden="true">😜</span></b></p>
+        </div>
         <div className="wl-sp" />
         <button className="wl-cta" onClick={leave}>Je relève le défi <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></button>
       </div>
