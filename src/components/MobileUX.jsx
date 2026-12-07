@@ -43,7 +43,7 @@ function WelcomeStamp() {
 }
 
 // Anneau de progression (même dessin que la popup de progression) : il se remplit jusqu'à 100 % à l'ouverture
-function WelcomeRing({ pct = 100, size = 48, stroke = 5 }) {
+function WelcomeRing({ pct = 100, size = 48, stroke = 5, label = true }) {
   const r = (size - stroke) / 2; const c = 2 * Math.PI * r;
   return (
     <span className="wl-ring" style={{ width: size, height: size }}>
@@ -51,22 +51,22 @@ function WelcomeRing({ pct = 100, size = 48, stroke = 5 }) {
         <circle cx={size / 2} cy={size / 2} r={r} fill="none" stroke="rgba(255,255,255,.12)" strokeWidth={stroke} />
         <circle className="wl-ring-arc" cx={size / 2} cy={size / 2} r={r} fill="none" stroke="#22c55e" strokeWidth={stroke} strokeLinecap="round" strokeDasharray={c} strokeDashoffset={c * (1 - pct / 100)} style={{ '--c': `${c}px` }} transform={`rotate(-90 ${size / 2} ${size / 2})`} />
       </svg>
-      <b>{pct}<small>%</small></b>
+      {label && <b>{pct}<small>%</small></b>}
     </span>
   );
 }
 
-// Étape 1 : la carte avec une mini pop-over ouverte (photo + nom), comme quand on survole un pin
-// Étape 1 : tout le Finistère, avec un vrai repère (phare d'Eckmühl, à la pointe de Penmarc'h, en bas de la carte)
-// et sa photo en mini pop-over, posée pile au-dessus du pin. Coordonnées du pin dans map-preview.webp (1240 × 1600) :
-// centre 591 × 952, haut du pin à 936.
-const PIN = { x: 591 / 1240, y: 952 / 1600, top: 936 / 1600 };
+// Étape 1 : tout le Finistère (vue centrée sur le département) et un vrai repère sur la côte sud, Concarneau,
+// avec sa photo en mini pop-over posée pile au-dessus du pin. Coordonnées dans map-preview.webp (1240 × 1600) :
+// pin centré en 762 × 917, haut du pin à 896 ; centre de la vue en 545 × 718.
+const PIN = { x: 762 / 1240, top: 896 / 1600 };
+const VIEW = { x: 545 / 1240, y: 718 / 1600 };
 function WelcomeMap() {
   return (
     <span className="wl-map" aria-hidden="true">
-      <span className="wl-map-bg" style={{ backgroundImage: `url(${BASE}map-preview.webp)`, '--px': PIN.x, '--py': PIN.y }}>
+      <span className="wl-map-bg" style={{ backgroundImage: `url(${BASE}map-preview.webp)`, '--px': VIEW.x, '--py': VIEW.y }}>
         <span className="wl-pop" style={{ left: `${PIN.x * 100}%`, '--pin-top': PIN.top }}>
-          <img src={`${BASE}photos/w240/phare-eckmuhl.webp`} alt="" />
+          <img src={`${BASE}photos/w240/c-concarneau-2-06f8b7.webp`} alt="" />
         </span>
       </span>
     </span>
@@ -114,9 +114,8 @@ export function Welcome({ onClose }) {
         <div className="wl-sp" />
         <ol className="wl-steps">
           <li className="wl-step-map"><i>1</i><WelcomeMap /><span className="wl-step-t"><b>Explore</b><br />la carte</span></li>
-          <li><i>2</i><span className="wl-ill"><WelcomeTale /></span><span className="wl-step-t"><b>Découvre</b><br />contes &amp; insolite</span></li>
-          <li><i>3</i><span className="wl-ill"><span className="wl-stamp-wrap"><WelcomeStamp /><span className="wl-ok">{CHECK}</span></span></span><span className="wl-step-t"><b>Coche</b><br />tes visites</span></li>
-          <li><i>4</i><span className="wl-ill"><WelcomeRing /></span><span className="wl-step-t"><b>Vise</b><br />les 100&nbsp;%</span></li>
+          <li><i>2</i><span className="wl-ill"><WelcomeTale /></span><span className="wl-step-t"><b>Dévoile</b><br />leurs secrets</span></li>
+          <li><i>3</i><span className="wl-ill"><span className="wl-stamp-wrap"><WelcomeStamp /><span className="wl-ok">{CHECK}</span></span></span><span className="wl-step-t"><b>Coche</b><br />tes visites</span><span className="wl-step-goal"><WelcomeRing size={16} stroke={3} label={false} />Vise les 100&nbsp;%</span></li>
         </ol>
         <div className="wl-sp wl-sp-steps" />
         <div className="wl-types" aria-label="Types de pépites">
