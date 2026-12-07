@@ -4509,16 +4509,16 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
 .mfilters.is-full.has-tag .mf-body .mf-lists .tag:not(.is-on):not(.is-active):not(.is-part) { opacity: 1; pointer-events: auto; }
 .mf-max { margin: 0 0 var(--sp-16); font-size: var(--fs-sm); line-height: var(--lh-snug); color: var(--g-500); }
 
-/* Pop-up de bienvenue, ordinateur : deux fois plus large et moins haute. Titre à gauche, types qui défilent
-   à droite ; étapes 1-2-3 en grand dessous ; même marge (32 px) sur tous les bords, CTA compris. */
+/* Pop-up de bienvenue, ordinateur : plus large et moins haute. Titre à gauche, types qui défilent juste
+   à sa droite ; étapes 1-2-3 en grand dessous ; même marge (48 px) sur tous les bords, CTA compris. */
 @media (min-width: 900px) {
-  .wl-card { width: min(960px, 100%); height: auto; max-height: calc(100dvh - 24px); border-radius: var(--r-lg); padding: var(--sp-32);
-    display: grid; grid-template-columns: 1fr 1fr; column-gap: var(--sp-32);
-    grid-template-areas: "head head" "title types" "lead label" "steps steps" "dare dare" "cta cta"; }
+  .wl-card { width: min(800px, 100%); height: auto; max-height: calc(100dvh - 24px); border-radius: var(--r-lg); padding: var(--sp-48);
+    display: grid; grid-template-columns: auto 1fr; column-gap: var(--sp-32);
+    grid-template-areas: "head head" "title types" "title label" "lead lead" "steps steps" "dare dare" "cta cta"; }
   .wl-card > .wl-sp { display: none; }
   .wl-head { grid-area: head; margin-bottom: var(--sp-32); }
   .wl-title { grid-area: title; align-self: center; }
-  .wl-lead { grid-area: lead; margin-top: var(--sp-20); }
+  .wl-lead { grid-area: lead; margin-top: var(--sp-24); }
   .wl-types { grid-area: types; align-self: end; margin: 0; height: 72px !important; transform: scale(1.25); transform-origin: 50% 100%; }
   .wl-type { top: 13px !important; }
   .wl-type-label { grid-area: label; align-self: start; margin-top: var(--sp-8) !important; font-size: var(--fs-sm); }
@@ -4539,6 +4539,7 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
 }
 /* ordinateur, écran peu haut : étapes plus compactes, la pop-up tient sans défiler */
 @media (min-width: 900px) and (max-height: 800px) {
+  .wl-card { padding: var(--sp-40); }
   .wl-head { margin-bottom: var(--sp-20); }
   .wl-title { font-size: var(--fs-4xl); }
   .wl-steps { margin-top: var(--sp-32); }
