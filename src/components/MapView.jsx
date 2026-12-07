@@ -355,6 +355,21 @@ function markerEl(place, onSelect, onToggleVisited, onToggleWanted, onOpenPlace,
     // mobile : le lieu est recentré à chaque sélection, la pop-over a toujours la place au-dessus
     // déjà ouverte (sélection) : la pop-over garde sa place, elle ne saute pas au survol
     if (!el.classList.contains('is-pop')) el.classList.toggle('pop-below', window.innerWidth >= 900 && above < need && below > above);
+    // Ordinateur : la pop-over ne passe jamais sous la colonne de gauche ni hors de la carte. Elle glisse sur le côté
+    // (la carte, elle, ne bouge pas) et garde le même écart que les tags du haut avec le bord de la colonne (--sp-12).
+    if (window.innerWidth >= 900) {
+      const l = el.querySelector('.gm-marker-label');
+      el.style.removeProperty('--pop-dx');
+      const lr = l?.getBoundingClientRect();
+      if (lr?.width > 200) {
+        const gap = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--sp-12')) || 12;
+        const side = document.querySelector('.sidebar')?.getBoundingClientRect();
+        const minL = Math.max(map?.left || 0, side && side.width ? side.right : 0) + gap;
+        const maxR = (map?.right || window.innerWidth) - gap;
+        const dx = lr.left < minL ? minL - lr.left : lr.right > maxR ? maxR - lr.right : 0;
+        if (dx) el.style.setProperty('--pop-dx', `${Math.round(dx)}px`);
+      }
+    }
     requestAnimationFrame(() => {
       const l = el.querySelector('.gm-marker-label'); const h = l?.getBoundingClientRect().height; if (h > 200) el.__popH = h;
       // titre : toujours sur une ligne (on réduit la taille seulement si le nom est très long)

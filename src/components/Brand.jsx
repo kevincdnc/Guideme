@@ -91,7 +91,7 @@ export function BrandLoader() {
       closed = true; setState('off'); window.__gmLoaderDone = true; window.dispatchEvent(new Event('gm-loader-done'));
     };
     const timers = [];
-    const start = () => { if (started) return; started = true; setPlay(true); timers.push(setTimeout(close, 1900)); /* tour de lumière (1,6 s) ; le fondu lui-même est en CSS */ };
+    const start = () => { if (started) return; started = true; setPlay(true); timers.push(setTimeout(close, 1500)); /* tour de lumière (1,1 s) + fondu (0,35 s) ; le fondu lui-même est en CSS */ };
     new Image().src = `${BASE}map-preview.webp`; // illustration de la popup d'accueil
     const img = new Image(); img.onload = start; img.onerror = close; img.src = `${BASE}loader-phare.webp`;
     timers.push(setTimeout(start, 800)); // si l'image tarde, on démarre quand même

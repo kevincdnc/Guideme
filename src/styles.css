@@ -959,7 +959,9 @@ img { display: block; max-width: 100%; }
 
 /* ---------- Info-bulle : sous le repère si besoin, cases pleine largeur, lien discret à gauche ---------- */
 @media (hover: hover) {
-  .gm-marker.pop-below:hover .gm-marker-label { position: absolute; top: calc(100% + 4px); left: 50%; transform: translateX(-50%); }
+  .gm-marker.pop-below:hover .gm-marker-label { position: absolute; top: calc(100% + 4px); left: 50%; transform: translateX(calc(var(--pop-dx, 0px) - 50%)); }
+  /* --pop-dx : glissement latéral calculé au survol (ordinateur) pour rester hors de la colonne de gauche */
+  .gm-marker.is-available:is(:hover, .is-pop):not(.pop-below) .gm-marker-label { transform: translateX(var(--pop-dx, 0px)); }
   .gm-marker.is-available:hover .gm-pop-actions { gap: var(--sp-6); }
   .gm-pop-flag { flex: 1; width: auto; height: 32px; gap: var(--sp-6); display: inline-flex; align-items: center; justify-content: center; font-family: var(--font); font-size: var(--fs-sm); font-weight: var(--fw-semibold); color: var(--white-a60); }
   .gm-pop-flag em { font-style: normal; }
@@ -2142,10 +2144,10 @@ svg.type-icon { fill: none !important; flex: 0 0 auto; }
 .brand-loader.is-ending .loader-sprite img { opacity: 0; }
 .loader-sprite { position: relative; width: 280px; height: 93px; overflow: hidden; opacity: 0; will-change: opacity; }
 .loader-sprite img { display: block; width: 280px; height: calc(93px * 50); will-change: transform; transform: translate3d(0, 0, 0); }
-.brand-loader.is-play .loader-sprite { animation: ldr-fade .45s ease-out both; }
-.brand-loader.is-play .loader-sprite img { animation: ldr-play 1.6s steps(49, end) both; } /* démarre avec le fondu */
+.brand-loader.is-play .loader-sprite { animation: ldr-fade .2s ease-out both; }
+.brand-loader.is-play .loader-sprite img { animation: ldr-play 1.1s steps(34, end) both; } /* un seul tour de lumière : images 10 → 44 (le faisceau part tout de suite) */
 @keyframes ldr-fade { from { opacity: 0; } to { opacity: 1; } }
-@keyframes ldr-play { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(0, -98%, 0); } }
+@keyframes ldr-play { from { transform: translate3d(0, -20%, 0); } to { transform: translate3d(0, -88%, 0); } }
 
 @media (prefers-reduced-motion: reduce) { .brand-loader.is-play .loader-sprite img { animation: none; } }
 
@@ -4604,10 +4606,11 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
    derrière la popup d'accueil a la couleur de la mer (pas de voile gris ni de rond de chargement) */
 /* le fondu de sortie est une animation CSS calée sur le tour de lumière (1,6 s) : il ne dépend pas du
    JavaScript, occupé à préparer la carte au même moment, et part donc pile à l'heure */
-.brand-loader.is-play { animation: ldr-out .4s ease-in 1.5s both; }
+.brand-loader.is-play { animation: ldr-out .35s ease-in 1.1s both; } /* fondu dès la fin du tour */
 @keyframes ldr-out { to { opacity: 0; visibility: hidden; } }
 @media (prefers-reduced-motion: reduce) { .brand-loader.is-play { animation-delay: .6s; } }
 @media (min-width: 900px) {
   .map-veil, .map.map--loading { background: var(--map-sea); }
   .map-veil span { display: none; }
 }
+
