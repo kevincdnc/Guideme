@@ -7,7 +7,8 @@ import SafeImg from './SafeImg.jsx';
 import { TerritoryFlag } from './Territory.jsx';
 import { PLACES, TAGS, GRANDS_PAYS, getPlace } from '../data/placesLight.js';
 import { sized } from '../lib/img.js';
-import { ACCOUNT_MAP, mapPoint } from '../lib/accountMap.js';
+import { ACCOUNT_MAP_WIDE, mapPoint } from '../lib/accountMap.js';
+import VsBar from './VsBar.jsx';
 import { renderShareImage, SHARE_FORMATS } from '../lib/shareImage.js';
 import { isDev } from '../lib/geoPref.js';
 
@@ -82,74 +83,81 @@ function Ring({ pct = 0, size = 72, stroke = 6, children }) {
 
 const Pencil = () => <svg className="acc-pencil" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z" /><path d="M13.5 6.5l4 4" /></svg>;
 
-// Carte du Finistère (fond BD à 100 %) avec les pépites cochées en vert
+// Carte du Finistère entier (fond BD, version large) avec les pépites cochées en vert
 function MyMap({ visited, others }) {
-  const { width: W, height: H } = ACCOUNT_MAP;
+  const M = ACCOUNT_MAP_WIDE;
   return (
-    <svg className="acc-map" viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="xMidYMid slice" role="img" aria-label={`Carte du Finistère : ${visited.length} pépites cochées`}>
-      <image href={`${BASE}account-map.webp`} width={W} height={H} />
-      {others.map((p) => { const [x, y] = mapPoint(p.coords); return <circle key={p.id} cx={x} cy={y} r="7" className="acc-map-dot" />; })}
-      {visited.map((p) => { const [x, y] = mapPoint(p.coords); return <circle key={p.id} cx={x} cy={y} r="15" className="acc-map-dot is-on" />; })}
+    <svg className="acc-map" viewBox={`0 0 ${M.width} ${M.height}`} preserveAspectRatio="xMidYMid slice" role="img" aria-label={`Carte du Finistère : ${visited.length} pépites cochées`}>
+      <image href={`${BASE}${M.src}`} width={M.width} height={M.height} />
+      {others.map((p) => { const [x, y] = mapPoint(p.coords, M); return <circle key={p.id} cx={x} cy={y} r="8" className="acc-map-dot" />; })}
+      {visited.map((p) => { const [x, y] = mapPoint(p.coords, M); return <circle key={p.id} cx={x} cy={y} r="16" className="acc-map-dot is-on" />; })}
     </svg>
   );
+}
+
+// Ton match Léon vs Cornouaille : la barre penche vers le pays le plus conquis
+function MyMatch({ visited }) {
+  const camp = (id) => { const g = GRANDS_PAYS.find((x) => x.id === id); const ids = g.pays.flatMap((r) => r.ids); const n = ids.filter((i) => visited.includes(i)).length; return { n, all: ids.length, c: ids.length ? Math.round((n / ids.length) * 100) : 0 }; };
+  const L = camp('leon'); const C = camp('cornouaille');
+  const caption = !L.n && !C.n ? 'Coche ta première pépite pour lancer le match !'
+    : L.c === C.c ? 'Égalité parfaite entre les deux pays !'
+      : `Ton cœur penche côté ${L.c > C.c ? 'Léon' : 'Cornouaille'}… l'autre pays t'attend !`;
+  return <VsBar className="geo-vs--light" l={L.c} r={C.c} tag={(id) => { const k = id === 'leon' ? L : C; return <><span className="geo-vs-n">{k.n}/{k.all} · </span>{k.c} %</>; }} caption={caption} />;
 }
 
 function Conquest({ places, done, todo, visited, onShare }) {
   const pct = places.length ? Math.round((done.length / places.length) * 100) : 0;
   const others = places.filter((p) => !visited.includes(p.id));
+  const rest = places.length - done.length;
+  const pays = GRANDS_PAYS.flatMap((g) => g.pays.filter((r) => r.ids.length).map((r) => { const m = r.ids.filter((id) => visited.includes(id)).length; return { ...r, m, n: r.ids.length, c: Math.round((m / r.ids.length) * 100) }; }));
+  const types = TAGS.map((t) => { const all = places.filter((p) => p.tags?.includes(t.id)); const n = all.filter((p) => visited.includes(p.id)).length; return { ...t, all: all.length, n, c: all.length ? Math.round((n / all.length) * 100) : 0 }; }).filter((t) => t.all);
   return (
     <>
-      <section className="acc-sec">
-        <div className="acc-sec-head">
-          <h2>Ma conquête</h2>
-          <button className="acc-share-btn" onClick={onShare}><Icon name="share" size={16} /><span>Partager ma conquête</span></button>
-        </div>
-        <div className="acc-row">
-          <div className="acc-tiles4">
-            <div className="acc-tile acc-tile--main"><img className="acc-tile-flag" src={`${BASE}territoires/finistere.svg`} alt="" /><b>{pct} %</b><small>du Finistère conquis</small><span className="acc-meter"><span style={{ width: `${pct}%` }} /></span></div>
-            <div className="acc-tile acc-tile--done"><i><Icon name="check" size={16} stroke={2.8} /></i><b>{done.length}</b><small>pépite{done.length > 1 ? 's' : ''} visitée{done.length > 1 ? 's' : ''} sur {places.length}</small></div>
-            <div className="acc-tile acc-tile--want"><i><Icon name="star" size={16} stroke={2.2} /></i><b>{todo.length}</b><small>dans ta to-do list</small></div>
-            <div className="acc-tile acc-tile--rest"><i><Icon name="pin" size={16} /></i><b>{places.length - done.length}</b><small>pépite{places.length - done.length > 1 ? 's' : ''} t'attende{places.length - done.length > 1 ? 'nt' : ''} encore</small></div>
+      <div className="acc-bento">
+        <section className="acc-hero">
+          <span className="acc-hero-herm" aria-hidden="true">{Array.from({ length: 24 }, (_, i) => <Icon key={i} name="hermine" size={20} />)}</span>
+          <span className="acc-kicker">Ma conquête du bout du monde</span>
+          <div className="acc-hero-main">
+            <Ring pct={pct} size={184} stroke={14}><img className="acc-hero-flag" src={`${BASE}territoires/finistere.svg`} alt="" /><b className="acc-hero-pct">{pct}<small>%</small></b></Ring>
+            <div className="acc-hero-txt">
+              <strong>du Finistère conquis</strong>
+              <span><em>{done.length}</em> pépite{done.length > 1 ? 's' : ''} visitée{done.length > 1 ? 's' : ''} sur {places.length}</span>
+              <button className="acc-defi" onClick={onShare}><Icon name="share" size={16} />Défier mes amis</button>
+            </div>
           </div>
-          <div className="acc-card acc-mapcard">
-            <div className="acc-card-head"><h3>Ma carte</h3><small><i className="acc-legend" />{done.length} pépite{done.length > 1 ? 's' : ''} cochée{done.length > 1 ? 's' : ''}</small></div>
-            <MyMap visited={done} others={others} />
-          </div>
-        </div>
-      </section>
-      <div className="acc-row acc-row--even">
-        <section className="acc-card">
-          <div className="acc-card-head"><h3>Par type de pépite</h3></div>
-          <ul className="acc-types">
-            {TAGS.map((t) => {
-              const all = places.filter((p) => p.tags?.includes(t.id)); if (!all.length) return null;
-              const n = all.filter((p) => visited.includes(p.id)).length; const c = Math.round((n / all.length) * 100);
-              return <li key={t.id}><Ring pct={c}><TypeIcon name={t.type} size={24} /></Ring><span>{t.label}</span><b>{c} %</b><small>{n}/{all.length}</small></li>;
-            })}
-          </ul>
+          <MyMatch visited={visited} />
         </section>
-        <section className="acc-card">
-          <div className="acc-card-head"><h3>Par territoire</h3></div>
-          <div className="acc-terr">
-            {GRANDS_PAYS.map((g) => {
-              const pays = g.pays.filter((r) => r.ids.length);
-              const ids = pays.flatMap((r) => r.ids); if (!ids.length) return null;
-              const n = ids.filter((id) => visited.includes(id)).length;
-              return (
-                <div key={g.id} className="acc-terr-group">
-                  <div className="acc-terr-head"><span className="acc-flag acc-flag--lg"><TerritoryFlag region={g} /></span><strong>{g.label}</strong><small>{n}/{ids.length}</small><b>{Math.round((n / ids.length) * 100)} %</b></div>
-                  <ul>
-                    {pays.map((r) => {
-                      const m = r.ids.filter((id) => visited.includes(id)).length; const c = Math.round((m / r.ids.length) * 100);
-                      return <li key={r.id}><span className="acc-flag"><TerritoryFlag region={r} /></span><span className="acc-terr-name">{r.label}<small>{m}/{r.ids.length}</small></span><span className="acc-meter"><span style={{ width: `${c}%` }} /></span><b>{c} %</b></li>;
-                    })}
-                  </ul>
-                </div>
-              );
-            })}
-          </div>
-        </section>
+        <section className="acc-mapcard"><MyMap visited={done} others={others} /><span className="acc-map-chip"><i className="acc-legend" />{done.length} pépite{done.length > 1 ? 's' : ''} cochée{done.length > 1 ? 's' : ''}</span></section>
+        <div className="acc-minis">
+          <div className="acc-tile acc-tile--done"><i><Icon name="check" size={16} stroke={2.8} /></i><b>{done.length}</b><small>visitée{done.length > 1 ? 's' : ''}</small></div>
+          <div className="acc-tile acc-tile--want"><i><Icon name="star" size={16} stroke={2.2} /></i><b>{todo.length}</b><small>à faire</small></div>
+          <div className="acc-tile acc-tile--rest"><i><Icon name="pin" size={16} /></i><b>{rest}</b><small>à découvrir</small></div>
+        </div>
       </div>
+      <section className="acc-sec">
+        <div className="acc-sec-head"><h2>Mes tampons de territoires</h2><small className="acc-count">{pays.filter((r) => r.m).length}/{pays.length} tamponnés</small></div>
+        <ul className="acc-stamps">
+          {pays.map((r, i) => (
+            <li key={r.id} className={r.m ? 'is-on' : ''} style={{ '--rot': `${((i * 37) % 9) - 4}deg` }}>
+              <span className="acc-stamp-flag"><TerritoryFlag region={r} /></span>
+              <strong>{r.label}</strong>
+              <small>{r.m ? `${r.m}/${r.n} · ${r.c} %` : `0/${r.n} · à tamponner`}</small>
+            </li>
+          ))}
+        </ul>
+      </section>
+      <section className="acc-sec">
+        <div className="acc-sec-head"><h2>Ma collection de pépites</h2></div>
+        <ul className="acc-badges">
+          {types.map((t) => (
+            <li key={t.id} className={t.n ? 'is-on' : ''}>
+              <span className="acc-badge"><TypeIcon name={t.type} size={28} /></span>
+              <strong>{t.label}</strong><small>{t.n}/{t.all}</small>
+              <span className="acc-meter"><span style={{ width: `${t.c}%` }} /></span>
+            </li>
+          ))}
+        </ul>
+      </section>
     </>
   );
 }

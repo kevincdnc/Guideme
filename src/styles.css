@@ -4888,3 +4888,91 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
   .acc-tabs button:not(.seg-set) > svg { display: none; }
   .acc-tabs button.seg-set { padding: 0 var(--sp-8); }
 }
+
+/* ===== Mon compte › Ma conquête : bento (compteur Finistère, carte, compteurs), tampons, collection ===== */
+.acc-bento { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); grid-template-rows: 1fr auto; gap: var(--sp-12); }
+.acc-hero { grid-row: 1 / span 2; position: relative; isolation: isolate; overflow: hidden; display: flex; flex-direction: column; gap: var(--sp-20); padding: var(--sp-32) var(--sp-32) var(--sp-24); border-radius: var(--r-lg); border: 1px solid var(--blue-100); color: var(--ink);
+  background: radial-gradient(90% 70% at 100% 0%, var(--y-100) 0%, transparent 60%), radial-gradient(90% 80% at 0% 100%, var(--blue-100) 0%, transparent 65%), linear-gradient(160deg, var(--blue-50) 0%, var(--g-0) 50%, var(--y-50) 100%); }
+.acc-hero-herm { position: absolute; inset: 0; z-index: -1; display: grid; grid-template-columns: repeat(6, 1fr); place-items: center; padding: var(--sp-16); color: var(--blue-900); opacity: .05; }
+.acc-kicker { font-size: var(--fs-xs); font-weight: var(--fw-bold); letter-spacing: var(--ls-caps); text-transform: uppercase; color: var(--blue-700); }
+.acc-hero-main { display: flex; align-items: center; gap: var(--sp-24); }
+.acc-hero .acc-ring { flex: none; filter: drop-shadow(0 8px 20px var(--ink-a8)); }
+.acc-hero .acc-ring-track { stroke: var(--g-0); }
+.acc-hero .acc-ring-arc { stroke: var(--blue-500); }
+.acc-hero .acc-ring-in { gap: var(--sp-4); }
+.acc-hero-flag { width: 48px; height: 32px; object-fit: contain; }
+.acc-hero-pct { font-family: var(--font-title); font-size: var(--fs-7xl); font-weight: var(--fw-black); line-height: var(--lh-none); letter-spacing: var(--ls-tight); color: var(--blue-700); }
+.acc-hero-pct small { font-size: var(--fs-4xl); margin-left: var(--sp-2); }
+.acc-hero-txt { display: flex; flex-direction: column; align-items: flex-start; gap: var(--sp-8); min-width: 0; }
+.acc-hero-txt strong { font-family: var(--font-title); font-size: var(--fs-4xl); line-height: var(--lh-tight); letter-spacing: var(--ls-tight); }
+.acc-hero-txt span { font-size: var(--fs-lg); color: var(--ink-2); }
+.acc-hero-txt em { font-style: normal; font-weight: var(--fw-bold); color: var(--green-700); }
+.acc-defi { margin-top: var(--sp-12); display: inline-flex; align-items: center; gap: var(--sp-8); height: var(--tag-h); padding: 0 var(--sp-20); border-radius: var(--tag-r); background: var(--blue-500); color: var(--g-0); font-size: var(--tag-fs); font-weight: var(--fw-bold); box-shadow: var(--shadow-md); transition: background .15s, transform .15s; }
+.acc-defi:hover { background: var(--blue-600); transform: translateY(-1px); }
+.acc-hero .geo-vs { margin: auto 0 0; }
+.geo-vs--light { background: var(--white-a85); border: 1px solid var(--line); color: var(--ink); }
+.geo-vs--light .geo-vs-side small { color: var(--ink-3); }
+.geo-vs--light .geo-vs-cap { color: var(--ink-3); }
+.acc-mapcard { position: relative; overflow: hidden; border-radius: var(--r-lg); border: 1px solid var(--line); background: var(--blue-100); padding: 0; min-height: 300px; }
+.acc-mapcard .acc-map { position: absolute; inset: 0; width: 100%; height: 100%; min-height: 0; border-radius: 0; }
+.acc-map-chip { position: absolute; right: var(--sp-12); bottom: var(--sp-12); display: inline-flex; align-items: center; gap: var(--sp-8); height: 32px; padding: 0 var(--sp-12); border-radius: var(--r-sm); background: var(--white-a95); box-shadow: var(--shadow-sm); font-size: var(--fs-md); font-weight: var(--fw-semibold); }
+.acc-minis { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--sp-12); }
+.acc-minis .acc-tile { min-height: 132px; padding: var(--sp-16); }
+.acc-minis .acc-tile b { font-size: var(--fs-5xl); margin-top: var(--sp-12); }
+/* « à découvrir » : terre inconnue, gris ardoise propre semé de points */
+.acc-tile--rest { border-color: var(--g-600); }
+.acc-tile--rest::before { background: radial-gradient(var(--white-a15) 1px, transparent 2px) 0 0 / var(--sp-12) var(--sp-12), linear-gradient(150deg, var(--g-500) 0%, var(--g-700) 100%); }
+.acc-tile--rest b { color: var(--g-0); }
+.acc-count { white-space: nowrap; margin-left: auto; font-size: var(--fs-md); color: var(--ink-3); }
+.acc-sec + .acc-sec, .acc-bento + .acc-sec { margin-top: var(--sp-32); }
+.acc-stamps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--sp-16); }
+.acc-stamps li { display: flex; flex-direction: column; align-items: center; text-align: center; gap: var(--sp-4); padding: var(--sp-20) var(--sp-12) var(--sp-16); border-radius: var(--r-md); border: 2px dashed var(--g-300); color: var(--ink-3); }
+.acc-stamps li strong { font-family: var(--font-title); font-size: var(--fs-base); }
+.acc-stamps li small { font-size: var(--fs-sm); }
+.acc-stamp-flag { width: 56px; height: 40px; display: grid; place-items: center; margin-bottom: var(--sp-8); filter: grayscale(1); opacity: .45; }
+.acc-stamp-flag img { width: 100%; height: 100%; object-fit: contain; }
+.acc-stamps li.is-on { transform: rotate(var(--rot)); border: 2px solid var(--green-500); background: var(--green-50); color: var(--green-700); box-shadow: var(--shadow-sm); }
+.acc-stamps li.is-on strong { color: var(--ink); }
+.acc-stamps li.is-on .acc-stamp-flag { filter: none; opacity: 1; }
+.acc-badges { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--sp-12); }
+.acc-badges li { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: var(--sp-8) var(--sp-12); padding: var(--sp-16); border-radius: var(--r-md); border: 2px dashed var(--g-300); color: var(--ink-3); }
+.acc-badges li.is-on { background: var(--g-0); border: 1px solid var(--line); color: var(--ink); box-shadow: var(--shadow-sm); }
+.acc-badges strong { font-size: var(--fs-base); }
+.acc-badges small { font-size: var(--fs-md); color: var(--ink-3); font-weight: var(--fw-semibold); }
+.acc-badges .acc-meter { grid-column: 1 / -1; flex: none; }
+.acc-badges li:not(.is-on) .acc-meter { background: var(--g-100); }
+.acc-badge { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; border: 2px solid var(--g-300); color: var(--g-400); }
+.acc-badges li.is-on .acc-badge { background: var(--g-0); border-color: var(--g-900); color: var(--g-900); box-shadow: var(--shadow-md); transform: rotate(-6deg); }
+@media (max-width: 899px) {
+  .acc-bento { grid-template-columns: 1fr; grid-template-rows: none; }
+  .acc-hero { grid-row: auto; padding: var(--sp-20); gap: var(--sp-16); }
+  .acc-hero-main { gap: var(--sp-16); }
+  .acc-hero .acc-ring { width: 132px !important; height: 132px !important; }
+  .acc-hero .acc-ring svg { width: 132px; height: 132px; }
+  .acc-hero-flag { width: 36px; height: 24px; }
+  .acc-hero-pct { font-size: var(--fs-6xl); }
+  .acc-hero-pct small { font-size: var(--fs-2xl); }
+  .acc-hero-txt strong { font-size: var(--fs-2xl); }
+  .acc-hero-txt span { font-size: var(--fs-base); }
+  .acc-defi { margin-top: var(--sp-4); }
+  .acc-mapcard { min-height: 0; aspect-ratio: 4 / 3; }
+  .acc-minis .acc-tile { min-height: 116px; }
+  .acc-minis .acc-tile b { font-size: var(--fs-4xl); }
+  .acc-stamps { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--sp-8); }
+  .acc-stamp-flag { width: 44px; height: 32px; }
+  .acc-stamps li { padding: var(--sp-16) var(--sp-8) var(--sp-12); }
+  .acc-stamps li strong { font-size: var(--fs-md); }
+  .acc-badges { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .acc-badges li { grid-template-columns: auto minmax(0, 1fr); padding: var(--sp-12); }
+  .acc-badges li small { grid-column: 2; margin-top: calc(var(--sp-8) * -1); }
+  .acc-badge { width: 40px; height: 40px; }
+}
+.geo-vs-side small, .acc-defi { white-space: nowrap; }
+@media (max-width: 899px) {
+  .acc-hero-main { flex-direction: column; text-align: center; }
+  .acc-hero-txt { align-items: center; }
+  .acc-hero .acc-ring { width: 160px !important; height: 160px !important; }
+  .acc-hero .acc-ring svg { width: 160px; height: 160px; }
+  .acc-kicker { text-align: center; }
+}
+@media (max-width: 440px) { .geo-vs--light .geo-vs-n { display: none; } }

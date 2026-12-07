@@ -2,8 +2,7 @@
 // Illustration : repère 3D qui pivote puis flotte, ondes au sol (repris de Routdoor), aux couleurs GuideMe.
 import { useEffect } from 'react';
 import Icon from './Icon.jsx';
-import { TerritoryFlag } from './Territory.jsx';
-import { GRANDS_PAYS } from '../data/meta.js';
+import VsBar from './VsBar.jsx';
 
 const PIN = 'M24 2C13.5 2 5 10.3 5 20.6 5 34 24 54 24 54s19-20 19-33.4C43 10.3 34.5 2 24 2Zm0 11.2a7.4 7.4 0 1 1 0 14.8 7.4 7.4 0 0 1 0-14.8Z';
 const LAYERS = Array.from({ length: 11 }, (_, i) => i - 5);
@@ -48,23 +47,9 @@ function GeoIllustration() {
 
 // Le match Léon vs Cornouaille : part des joueurs de chaque camp.
 // score = { leon, cornouaille } (nombre de joueurs) ; sans données (pas encore de comptage), barre à égalité (50 / 50).
-function VsBar({ score }) {
-  const [leon, corn] = ['leon', 'cornouaille'].map((id) => GRANDS_PAYS.find((g) => g.id === id));
+function Match({ score }) {
   const total = score ? score.leon + score.cornouaille : 0;
-  const pl = total ? Math.round((score.leon / total) * 100) : 50;
-  return (
-    <div className="geo-vs" style={{ '--leon': leon.color, '--corn': corn.color }}>
-      <div className="geo-vs-head">
-        <span className="geo-vs-side"><span className="geo-vs-flag"><TerritoryFlag region={leon} /></span>{leon.label}<small>{pl} %</small></span>
-        <span className="geo-vs-side geo-vs-side--r"><small>{100 - pl} %</small>{corn.label}<span className="geo-vs-flag"><TerritoryFlag region={corn} /></span></span>
-      </div>
-      <div className="geo-vs-bar" role="img" aria-label={total ? `Léon ${pl} %, Cornouaille ${100 - pl} %` : 'Léon et Cornouaille à égalité'}>
-        <span className="geo-vs-l" style={{ width: `${pl}%` }} /><span className="geo-vs-r" />
-        <i className="geo-vs-badge" style={{ left: `${pl}%` }}>VS</i>
-      </div>
-      <p className="geo-vs-cap">{total ? 'Le match des joueurs : fais gagner ton camp !' : 'Le match ne fait que commencer : marque le premier point pour ton camp !'}</p>
-    </div>
-  );
+  return <VsBar l={score?.leon || 0} r={score?.cornouaille || 0} caption={total ? 'Le match des joueurs : fais gagner ton camp !' : 'Le match ne fait que commencer : marque le premier point pour ton camp !'} />;
 }
 
 export default function GeoPrompt({ score = null,  denied = false, onAccept, onClose }) {
@@ -85,7 +70,7 @@ export default function GeoPrompt({ score = null,  denied = false, onAccept, onC
             <li><span><Icon name="navigate" size={16} /></span>Repérer d'un coup d'œil celles qui sont tout près</li>
             <li><span><Icon name="lock" size={16} /></span>Ta position reste sur ton appareil&nbsp;: elle n'est ni enregistrée ni partagée</li>
           </ul>
-          <VsBar score={score} />
+          <Match score={score} />
           {denied && <p className="geo-denied">La localisation est bloquée pour ce site. Autorise-la dans les réglages de ton navigateur, puis réessaie.</p>}
           <div className="geo-actions">
             <button className="geo-btn geo-btn--ghost" onClick={onClose}>Pas maintenant</button>
