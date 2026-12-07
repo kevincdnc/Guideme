@@ -11,6 +11,7 @@ import { PLACES, TAGS, GRANDS_PAYS } from '../data/placesLight.js';
 
 const BASE = import.meta.env.BASE_URL;
 const WELCOME_KEY = 'guideme:welcome-seen';
+export const MAX_FILTERS = 6;
 const TYPES = TAGS.filter((t) => t.id !== 'legende' && PLACES.some((p) => p.tags?.includes(t.id)));
 
 // ---------------------------------------------------------------------------------------------
@@ -22,8 +23,8 @@ export function useWelcome(enabled) {
     if (!enabled) return undefined;
     let seen = false;
     try { seen = localStorage.getItem(WELCOME_KEY) === '1'; } catch { /* stockage indisponible */ }
-    // TEST : sur mobile, la popup s'affiche à chaque chargement (déclenchement à réajuster plus tard)
-    if (seen && window.innerWidth >= 900) return undefined;
+    // TEST : la popup s'affiche à chaque chargement, sur mobile et sur ordinateur (déclenchement à réajuster plus tard)
+    void seen;
     // ordinateur : après le loader ; mobile (pas de loader) : dès que l'aperçu de la carte est là
     const show = () => setOpen(true);
     if (window.__gmLoaderDone || window.innerWidth < 900) { const t = setTimeout(show, 450); return () => clearTimeout(t); }
@@ -224,9 +225,11 @@ export function FiltersPage({ tag, zone, types, prots, actives, count, visitedCo
       <TerrPicker zone={zone} onZone={onZone} />
     </section>
   );
+  // 6 filtres au plus : au-delà, les filtres non choisis sont grisés (on peut toujours en retirer ou en échanger un)
+  const full = actives.length >= MAX_FILTERS;
   const prot = (protGroups || PROT_GROUPS).filter((g) => PLACES.some((p) => protKeysOf(p).includes(g.key)));
   return (
-    <div className={`mfilters ${panel ? 'mfilters--panel' : ''} ${out ? 'is-out' : ''}`} role="dialog" aria-modal={panel ? undefined : 'true'} aria-label="Filtrer les pépites">
+    <div className={`mfilters ${panel ? 'mfilters--panel' : ''} ${out ? 'is-out' : ''} ${full ? 'is-full' : ''} ${zone ? 'has-zone' : ''} ${tag ? 'has-tag' : ''}`} role="dialog" aria-modal={panel ? undefined : 'true'} aria-label="Filtrer les pépites">
       <header className="mf-head">
         <h2>Filtrer</h2>
         <button className="mf-clear" onClick={onClear} disabled={!actives.length}>Effacer les filtres</button>
@@ -235,6 +238,7 @@ export function FiltersPage({ tag, zone, types, prots, actives, count, visitedCo
       <div className="mf-body">
         {/* Ordinateur : pas de filtres actifs en tête, ils sont déjà cochés dans la liste et visibles sur la carte */}
         {!panel && actives.length > 0 && <div className="mf-actives">{actives.map((f) => <ActiveChip key={f.key} f={f} />)}</div>}
+        {full && <p className="mf-max">{MAX_FILTERS} filtres maximum : retire un filtre pour en choisir un autre.</p>}
         {/* Mes listes : to-do et déjà visités, en tags compacts */}
         <h3 className="mf-label">Mes listes</h3>
         <div className="mf-chips mf-lists">

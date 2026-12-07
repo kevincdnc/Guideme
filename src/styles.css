@@ -4494,3 +4494,16 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
 @media (min-width: 900px) {
   .gm-marker.is-pop.is-pop-in .gm-marker-label { animation: gmPopIn .2s cubic-bezier(.2,.8,.2,1) both; }
 }
+
+/* Pastille du nombre de filtres (bouton Filtrer, web et mobile) : rond parfait, chiffre centré avec de l'air autour (1 à 6) */
+.sheet-filter-n, .side-filter .sheet-filter-n { width: 24px !important; min-width: 0 !important; height: 24px !important; padding: 0 !important; top: calc(var(--sp-8) * -1) !important; right: calc(var(--sp-8) * -1) !important;
+  border-radius: var(--r-round) !important; font: var(--fw-bold) var(--fs-xs) / var(--lh-none) var(--font) !important; font-variant-numeric: tabular-nums; box-sizing: border-box; }
+
+/* 6 filtres au plus : les filtres non choisis sont grisés (on peut encore changer de territoire ou de liste) */
+.mfilters.is-full .mf-body .tag:not(.is-on):not(.is-active):not(.is-part) { opacity: .4; pointer-events: none; }
+.mfilters.is-full.has-zone .mf-body .tag--zone:not(.is-on):not(.is-active):not(.is-part) { opacity: 1; pointer-events: auto; }
+.mfilters.is-full.has-tag .mf-body .mf-lists .tag:not(.is-on):not(.is-active):not(.is-part) { opacity: 1; pointer-events: auto; }
+.mf-max { margin: 0 0 var(--sp-16); font-size: var(--fs-sm); line-height: var(--lh-snug); color: var(--g-500); }
+
+/* Pop-up de bienvenue : un peu plus large sur ordinateur */
+@media (min-width: 900px) { .wl-card { width: min(480px, 100%); } }
