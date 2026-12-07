@@ -57,16 +57,16 @@ function WelcomeRing({ pct = 100, size = 48, stroke = 5 }) {
 }
 
 // Étape 1 : la carte avec une mini pop-over ouverte (photo + nom), comme quand on survole un pin
-// Étape 1 : la carte zoomée sur un vrai repère (phare de l'Île Vierge, bien isolé sur la côte nord), avec sa photo
-// en mini pop-over, posée pile au-dessus du pin. Coordonnées du pin dans map-preview.webp (1240 × 1600) :
-// centre 717 × 430, haut du pin à 414.
-const PIN = { x: 717 / 1240, y: 430 / 1600, top: 414 / 1600 };
+// Étape 1 : tout le Finistère, avec un vrai repère (phare d'Eckmühl, à la pointe de Penmarc'h, en bas de la carte)
+// et sa photo en mini pop-over, posée pile au-dessus du pin. Coordonnées du pin dans map-preview.webp (1240 × 1600) :
+// centre 591 × 952, haut du pin à 936.
+const PIN = { x: 591 / 1240, y: 952 / 1600, top: 936 / 1600 };
 function WelcomeMap() {
   return (
     <span className="wl-map" aria-hidden="true">
       <span className="wl-map-bg" style={{ backgroundImage: `url(${BASE}map-preview.webp)`, '--px': PIN.x, '--py': PIN.y }}>
         <span className="wl-pop" style={{ left: `${PIN.x * 100}%`, '--pin-top': PIN.top }}>
-          <img src={`${BASE}photos/w240/phare-ile-vierge.webp`} alt="" />
+          <img src={`${BASE}photos/w240/phare-eckmuhl.webp`} alt="" />
         </span>
       </span>
     </span>
@@ -116,6 +116,7 @@ export function Welcome({ onClose }) {
           <li className="wl-step-map"><i>1</i><WelcomeMap /><span className="wl-step-t"><b>Explore</b><br />la carte</span></li>
           <li><i>2</i><span className="wl-ill"><WelcomeTale /></span><span className="wl-step-t"><b>Découvre</b><br />contes &amp; insolite</span></li>
           <li><i>3</i><span className="wl-ill"><span className="wl-stamp-wrap"><WelcomeStamp /><span className="wl-ok">{CHECK}</span></span></span><span className="wl-step-t"><b>Coche</b><br />tes visites</span></li>
+          <li><i>4</i><span className="wl-ill"><WelcomeRing /></span><span className="wl-step-t"><b>Vise</b><br />les 100&nbsp;%</span></li>
         </ol>
         <div className="wl-sp wl-sp-steps" />
         <div className="wl-types" aria-label="Types de pépites">
@@ -135,11 +136,8 @@ export function Welcome({ onClose }) {
         </div>
         <p className="wl-type-label" aria-live="polite">{TYPES[cur]?.label}</p>
         <div className="wl-sp" />
-        {/* objectif du jeu : l'anneau se remplit jusqu'à 100 % à côté du défi */}
-        <div className="wl-goal">
-          <WelcomeRing />
-          <p className="wl-dare">Le Penn-ar-Bed, c’est chez toi&nbsp;?<br /><b>Vise les 100&nbsp;%&nbsp;! <span className="emoji" aria-hidden="true">😜</span></b></p>
-        </div>
+        {/* le défi (l'objectif des 100 % est devenu l'étape 4) */}
+        <p className="wl-dare">Le Penn-ar-Bed, c’est chez toi&nbsp;?<br /><b>Alors montre-le&nbsp;! <span className="emoji" aria-hidden="true">😜</span></b></p>
         <div className="wl-sp" />
         <button className="wl-cta" onClick={leave}>Je relève le défi <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></button>
       </div>

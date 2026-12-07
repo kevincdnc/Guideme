@@ -49,7 +49,8 @@
   --medal-argent: #dfe3e8; --medal-argent-glow: #eef0f3; --medal-argent-edge: #a9b0bb; --medal-argent-label: #7b8492; --medal-argent-deep: #6b7380; --medal-argent-ink: #4b5563; --medal-argent-tint: #f1f2f5;
   --medal-bronze: #e0874a; --medal-bronze-glow: #f2a56b; --medal-bronze-edge: #c9682e; --medal-bronze-label: #c0622a; --medal-bronze-deep: #8a4019; --medal-bronze-ink: #7c3f17; --medal-bronze-tint: #fbe9dc;
   /* Parchemin (Légendes & contes dans la fiche, étape « Découvre » de l'accueil) */
-  --wl-map-zoom: 2.2; /* accueil, étape 1 : agrandissement de la carte autour du repère */
+  --wl-map-zoom: 1; --wl-map-zoom-desk: 1.3; /* accueil, étape 1 : agrandissement de la carte (tout le Finistère visible) */
+  --wl-ill-h: 56px; --wl-ill-h-small: 40px; --wl-ill-h-desk: 80px; --wl-ill-h-desk-compact: 64px; /* accueil : hauteur des illustrations des étapes */
   --lg-paper: #f7f1e4; --lg-ink: #3b2f22; --lg-line: #e6dcc6; --lg-accent: #9a6b2f;
   /* Carte, thème icône : couleur de la mer (aussi dans src/data/map-style.json, couche « water ») */
   --map-sea: #4c87e6;
@@ -4539,7 +4540,6 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
   .wl-stamp { transform: rotate(-8deg) scale(1.3); }
   .wl-tale { transform: scale(1.3); }
   .wl-step-t { font-size: var(--fs-lg); }
-  .wl-goal { grid-area: dare; margin: var(--sp-40) 0 var(--sp-32); }
   .wl-dare { font-size: var(--fs-lg); }
   .wl-cta { grid-area: cta; }
 }
@@ -4552,7 +4552,6 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
   .wl-steps li, .wl-steps li:nth-child(n) { padding: var(--sp-20) var(--sp-16) var(--sp-16); }
   .wl-map, .wl-ill { height: 64px; }
   .wl-stamp, .wl-tale { scale: .8; }
-  .wl-goal { margin: calc(var(--sp-20) + var(--sp-8)) 0 var(--sp-24); }
 }
 
 /* Popup de progression, ordinateur : types de pépites en anneaux, comme sur mobile (4 par ligne) */
@@ -4571,7 +4570,7 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
 /* 1. carte zoomée sur un vrai repère, sa photo en mini pop-over juste au-dessus (marges de la carte réduites) */
 .wl-map { position: relative; overflow: hidden; }
 /* l'image de la carte, agrandie (--wl-map-zoom) et décalée pour que le repère tombe au milieu, aux 4/5 de la hauteur */
-.wl-map-bg { position: absolute; left: 50%; top: 84%; width: calc(var(--wl-map-zoom) * 100%); aspect-ratio: 1240 / 1600;
+.wl-map-bg { position: absolute; left: 50%; top: 88%; width: calc(var(--wl-map-zoom) * 100%); aspect-ratio: 1240 / 1600;
   background: center / 100% 100% no-repeat; transform: translate(calc(var(--px) * -100%), calc(var(--py) * -100%)); }
 .wl-pop { position: absolute; bottom: calc((1 - var(--pin-top)) * 100% + var(--sp-6)); transform: translateX(-50%) rotate(-3deg);
   padding: var(--sp-2); border-radius: var(--r-xs); background: var(--g-900); box-shadow: var(--shadow-sm); }
@@ -4587,10 +4586,6 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
 .wl-tale-page > span { display: block; height: var(--sp-2); border-radius: var(--r-round); background: var(--lg-line); }
 .wl-tale-page > span:last-child { width: 60%; }
 .wl-tale-medal { position: absolute; right: calc(var(--sp-12) * -1); bottom: calc(var(--sp-8) * -1); width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--g-900); color: var(--medal-or); box-shadow: var(--shadow-sm); }
-/* objectif : anneau qui se remplit jusqu'à 100 %, à gauche du défi */
-.wl-goal { display: flex; align-items: center; justify-content: center; gap: var(--sp-12); }
-.wl-goal .wl-dare { text-align: left; }
-.wl-goal .wl-ring b { font-size: var(--fs-sm); }
 .wl-ring-arc { animation: wlRingFill 1.6s .6s cubic-bezier(.32,.72,0,1) both; }
 @keyframes wlRingFill { from { stroke-dashoffset: var(--c); } }
 @media (prefers-reduced-motion: reduce) { .wl-ring-arc { animation: none; } }
@@ -4598,7 +4593,6 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
   .wl-pop { padding: var(--sp-4); }
   .wl-pop img { width: 40px; height: 40px; }
   .wl-steps li.wl-step-map { padding: var(--sp-20) var(--sp-12) var(--sp-20); }
-  .wl-goal .wl-ring { transform: scale(1.15); }
 }
 @media (min-width: 900px) and (max-height: 800px) { .wl-steps li.wl-step-map { padding: var(--sp-16) var(--sp-12) var(--sp-16); } .wl-pop img { width: 32px; height: 32px; } }
 
@@ -4614,3 +4608,54 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
   .map-veil span { display: none; }
 }
 
+
+/* ---------- Accueil : 4 étapes (Explore · Découvre · Coche · Vise les 100 %), textes tous au même niveau ----------
+   Toutes les cartes ont le même haut (marge + illustration de --wl-ill-h) ; la carte 1 a moins de marge en haut
+   et une carte plus haute d'autant, pour l'agrandir sans décaler son texte. Mobile : 2 × 2 ; ordinateur : 4 en ligne. */
+.wl-steps { height: auto; display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-20) var(--sp-12); margin-top: var(--sp-16); }
+.wl-steps li, .wl-steps li:nth-child(n) { position: relative; top: auto; left: auto; width: auto; justify-content: flex-start; gap: var(--sp-8); padding: var(--sp-16) var(--sp-8) var(--sp-12); }
+.wl-steps li:nth-child(1) { transform: rotate(-3deg); }
+.wl-steps li:nth-child(2) { transform: rotate(2deg); }
+.wl-steps li:nth-child(3) { transform: rotate(-2deg); }
+.wl-steps li:nth-child(4) { transform: rotate(3deg); }
+.wl-steps li.wl-step-map { padding-top: var(--sp-8); }
+.wl-ill { height: var(--wl-ill-h); }
+.wl-map { height: calc(var(--wl-ill-h) + var(--sp-8)); }
+.wl-dare { text-align: center; }
+@media (max-width: 899px) and (max-height: 620px) { .wl-steps { gap: var(--sp-16) var(--sp-8); margin-top: var(--sp-12); } .wl-steps li, .wl-steps li:nth-child(n) { padding-bottom: var(--sp-8); } }
+@media (min-width: 900px) {
+  .wl-steps { grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: var(--sp-16); margin-top: var(--sp-48); }
+  .wl-steps li, .wl-steps li:nth-child(n) { gap: var(--sp-12); padding: var(--sp-24) var(--sp-12) var(--sp-20); }
+  .wl-steps li:nth-child(1) { transform: rotate(-2deg); }
+  .wl-steps li:nth-child(2) { transform: rotate(1deg); }
+  .wl-steps li:nth-child(3) { transform: rotate(2.5deg); }
+  .wl-steps li:nth-child(4) { transform: rotate(-1.5deg); }
+  .wl-steps li.wl-step-map { padding: var(--sp-8) var(--sp-8) var(--sp-20); }
+  .wl-ill { height: var(--wl-ill-h-desk); }
+  .wl-map { height: calc(var(--wl-ill-h-desk) + var(--sp-16)); }
+  .wl-map-bg { width: calc(var(--wl-map-zoom-desk) * 100%); }
+  .wl-stamp { transform: rotate(-8deg) scale(1.15); }
+  .wl-tale { transform: scale(1.2); }
+  .wl-steps .wl-ring { transform: scale(1.3); }
+  .wl-dare { grid-area: dare; margin: var(--sp-40) 0 var(--sp-32); }
+}
+@media (min-width: 900px) and (max-height: 800px) {
+  .wl-steps { margin-top: var(--sp-32); }
+  .wl-steps li, .wl-steps li:nth-child(n) { padding: var(--sp-20) var(--sp-12) var(--sp-16); }
+  .wl-steps li.wl-step-map { padding: var(--sp-8) var(--sp-8) var(--sp-16); }
+  .wl-ill { height: var(--wl-ill-h-desk-compact); }
+  .wl-map { height: calc(var(--wl-ill-h-desk-compact) + var(--sp-12)); }
+  .wl-steps .wl-ring { transform: scale(1.1); }
+  .wl-dare { margin: calc(var(--sp-20) + var(--sp-8)) 0 var(--sp-24); }
+}
+/* téléphone peu haut (≤ 760 px) : les 4 étapes en ligne, plus petites, pour que la pop-up tienne sans défiler */
+@media (max-width: 899px) and (max-height: 760px) {
+  .wl-steps { grid-template-columns: repeat(4, 1fr); gap: var(--sp-8); }
+  .wl-steps li, .wl-steps li:nth-child(n) { gap: var(--sp-6); padding: var(--sp-16) var(--sp-4) var(--sp-8); }
+  .wl-steps li.wl-step-map { padding-top: var(--sp-8); }
+  .wl-ill { height: var(--wl-ill-h-small); }
+  .wl-map { height: calc(var(--wl-ill-h-small) + var(--sp-8)); }
+  .wl-steps .wl-stamp-wrap, .wl-steps .wl-tale, .wl-steps .wl-ring { scale: .75; }
+  .wl-pop img { width: 20px; height: 20px; }
+  .wl-steps i { width: 20px; height: 20px; top: calc(var(--sp-12) * -1); margin-left: calc(var(--sp-12) * -1); font-size: var(--fs-xs); }
+}
