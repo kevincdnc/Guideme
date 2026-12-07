@@ -4829,3 +4829,15 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
   .geo-prompt { place-items: end center; padding: 0; }
   .geo-box { width: 100%; border-radius: var(--r-lg) var(--r-lg) 0 0; padding-bottom: env(safe-area-inset-bottom); }
 }
+/* Pop-up géoloc : le match Léon vs Cornouaille (couleurs des territoires, src/data/meta.js) */
+.geo-vs { margin-top: var(--sp-16); padding: var(--sp-12) var(--sp-16) var(--sp-12); border-radius: var(--r-md); background: var(--white-a8); }
+.geo-vs-head { display: flex; justify-content: space-between; gap: var(--sp-8); }
+.geo-vs-side { display: inline-flex; align-items: center; gap: var(--sp-8); font: var(--fw-bold) var(--fs-base) var(--font-title); }
+.geo-vs-side b { font-size: var(--fs-md); color: var(--white-a85); }
+.geo-vs-flag { display: grid; place-items: center; width: 28px; height: 20px; }
+.geo-vs-flag img { width: 100%; height: 100%; object-fit: contain; }
+.geo-vs-bar { position: relative; display: flex; height: 12px; margin: var(--sp-12) 0 var(--sp-8); border-radius: var(--r-xs); }
+.geo-vs-l { height: 100%; border-radius: var(--r-xs) 0 0 var(--r-xs); background: var(--leon); transition: width .6s ease; }
+.geo-vs-r { flex: 1; height: 100%; border-radius: 0 var(--r-xs) var(--r-xs) 0; background: var(--corn); }
+.geo-vs-badge { position: absolute; top: 50%; transform: translate(-50%, -50%) rotate(-6deg); display: grid; place-items: center; width: 32px; height: 24px; border-radius: var(--r-xs); background: var(--g-900); border: 2px solid var(--g-0); font: var(--fw-black) var(--fs-xs) var(--font-title); font-style: normal; color: var(--g-0); }
+.geo-vs-cap { margin: 0; font-size: var(--fs-sm); line-height: var(--lh-snug); color: var(--white-a60); text-align: center; }
