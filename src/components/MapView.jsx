@@ -344,7 +344,8 @@ function markerEl(place, onSelect, onToggleVisited, onToggleWanted, onOpenPlace,
     const need = (el.__popH || 500) + 24;
     const above = r.bottom - (map?.top || 0) - 40, below = (map?.bottom || window.innerHeight) - r.bottom;
     // mobile : le lieu est recentré à chaque sélection, la pop-over a toujours la place au-dessus
-    el.classList.toggle('pop-below', window.innerWidth >= 900 && above < need && below > above);
+    // déjà ouverte (sélection) : la pop-over garde sa place, elle ne saute pas au survol
+    if (!el.classList.contains('is-pop')) el.classList.toggle('pop-below', window.innerWidth >= 900 && above < need && below > above);
     requestAnimationFrame(() => {
       const l = el.querySelector('.gm-marker-label'); const h = l?.getBoundingClientRect().height; if (h > 200) el.__popH = h;
       // titre : toujours sur une ligne (on réduit la taille seulement si le nom est très long)
@@ -431,7 +432,11 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         const bottom = panel ? Math.max(0, h - panel.top) : 200;
         // la pop-over s'ouvre au-dessus du pin : on centre l'ensemble pin + pop-over
         m.easeTo({ center: coords, zoom: target, padding: { top, bottom, left: 0, right: 0 }, offset: [0, 62], duration: 420, easing: (t) => 1 - (1 - t) ** 3, essential: true });
-      } else m.flyTo({ center: coords, zoom, padding: padding || undefined, speed: 1.2, essential: true });
+      } else {
+        // Ordinateur : pin à 30 % du haut de la carte, la pop-over s'ouvre toujours dessous, centrée sous le pin
+        const h = m.getContainer().clientHeight;
+        m.flyTo({ center: coords, zoom, padding: { left: 0, right: 0, ...(padding || {}), top: 0, bottom: Math.round(h * 0.4) }, speed: 1.2, essential: true });
+      }
     },
     flyTo(coords, zoom = 11.5) {
       map.current?.flyTo({ center: coords, zoom, padding: padding || undefined, speed: 1.4, essential: true });
@@ -875,7 +880,9 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       const vis = st.visible ? ['in', ['get', 'id'], ['literal', st.visible]] : true;
       m.setFilter('gm-pins', ['all', vis, ['!', ['in', ['get', 'id'], ['literal', Object.keys(markers.current)]]]]);
       // estompés : survol des territoires, aperçu d'un type, lieu sélectionné (mobile)
-      const popping = box.current?.classList.contains('is-popping') || !!box.current?.querySelector('.gm-marker.is-pop');
+      // d'après l'état réel (un repère retiré pendant le survol laissait la classe is-popping et estompait tout)
+      const popping = !!box.current?.querySelector('.gm-marker.is-pop, .gm-marker.is-available:hover');
+      if (!popping) box.current?.classList.remove('is-popping');
       const op = box.current?.classList.contains('is-terr-hover') ? 0.35
         : popping && window.innerWidth >= 900 ? 0.5
         : st.focus ? ['case', ['in', st.focus, ['get', 'tags']], 1, 0.1]
@@ -1011,7 +1018,8 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     const el = selectedId && markers.current[selectedId]?.getElement();
     if (!el || !el.classList.contains('is-available')) return undefined;
     const t = setTimeout(() => {
-      el.dispatchEvent(new Event('mouseenter')); // charge la photo et choisit dessus / dessous
+      el.dispatchEvent(new Event('mouseenter')); // charge la photo
+      if (window.innerWidth >= 900) el.classList.add('pop-below'); // ordinateur : toujours sous le pin (placé à 30 % du haut)
       el.classList.add('is-pop');
       map.current?.__syncPins?.();
     }, window.innerWidth < 900 ? 30 : 650); // mobile : la pop-over s'ouvre dès le toucher

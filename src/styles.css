@@ -4415,3 +4415,8 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
 .sheet-filter, .side-filter { height: var(--tag-h) !important; }
 /* Onglets de la fiche (Le récit, Dates clés…) : 38 px partout */
 .guide .nav-chip { height: var(--nav-chip-h); display: inline-flex; align-items: center; padding-top: 0; padding-bottom: 0; }
+
+/* Ordinateur : pop-over des lieux 20 % plus large (280 → 336 px) */
+@media (min-width: 900px) {
+  .map .gm-marker.is-available:hover .gm-marker-label, .map .gm-marker.is-available.is-pop .gm-marker-label { width: 336px !important; }
+}
