@@ -4841,3 +4841,26 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
 .geo-vs-r { flex: 1; height: 100%; border-radius: 0 var(--r-xs) var(--r-xs) 0; background: var(--corn); }
 .geo-vs-badge { position: absolute; top: 50%; transform: translate(-50%, -50%) rotate(-6deg); display: grid; place-items: center; width: 32px; height: 24px; border-radius: var(--r-xs); background: var(--g-900); border: 2px solid var(--g-0); font: var(--fw-black) var(--fs-xs) var(--font-title); font-style: normal; color: var(--g-0); }
 .geo-vs-cap { margin: 0; font-size: var(--fs-sm); line-height: var(--lh-snug); color: var(--white-a60); text-align: center; }
+/* Pop-up géoloc, v2 : plus large et aérée, illustration en retrait (même marge en haut que sur les côtés), semis d'hermines,
+   match Léon vs Cornouaille juste au-dessus des boutons, avec le pourcentage de chaque camp */
+.geo-box { width: min(480px, 100%); padding: var(--sp-16); }
+.geo-ill { height: 180px; border-radius: var(--r-md); }
+.geo-herm { position: absolute; inset: calc(var(--sp-8) * -1); display: grid; grid-template-columns: repeat(10, 1fr); place-items: center; row-gap: var(--sp-8); color: var(--y-500); opacity: .14;
+  -webkit-mask-image: radial-gradient(70% 90% at 50% 55%, var(--g-900) 0%, transparent 85%); mask-image: radial-gradient(70% 90% at 50% 55%, var(--g-900) 0%, transparent 85%); }
+.geo-herm svg:nth-child(20n + 11), .geo-herm svg:nth-child(20n + 12), .geo-herm svg:nth-child(20n + 13), .geo-herm svg:nth-child(20n + 14), .geo-herm svg:nth-child(20n + 15),
+.geo-herm svg:nth-child(20n + 16), .geo-herm svg:nth-child(20n + 17), .geo-herm svg:nth-child(20n + 18), .geo-herm svg:nth-child(20n + 19), .geo-herm svg:nth-child(20n + 20) { transform: translateX(50%); }
+.geo-ground, .geo-float { z-index: 1; }
+.geo-body { padding: var(--sp-24) var(--sp-16) var(--sp-8); }
+.geo-body h2 { font-size: var(--fs-3xl); }
+.geo-body > p { margin-top: var(--sp-12); font-size: var(--fs-lg); }
+.geo-reasons { margin-top: var(--sp-20); gap: var(--sp-16); }
+.geo-vs { margin-top: var(--sp-24); padding: var(--sp-16) var(--sp-16) var(--sp-12); }
+.geo-vs-side small { font: var(--fw-semibold) var(--fs-sm) var(--font); color: var(--white-a60); }
+.geo-actions { margin-top: var(--sp-24); }
+@media (max-width: 899px) {
+  .geo-box { padding: var(--sp-12) var(--sp-12) calc(var(--sp-12) + env(safe-area-inset-bottom)); }
+  .geo-ill { height: 150px; }
+  .geo-body { padding: var(--sp-20) var(--sp-8) var(--sp-4); }
+  .geo-body h2 { font-size: var(--fs-2xl); }
+  .geo-body > p { font-size: var(--fs-base); }
+}

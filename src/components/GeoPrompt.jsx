@@ -11,6 +11,8 @@ const LAYERS = Array.from({ length: 11 }, (_, i) => i - 5);
 function GeoIllustration() {
   return (
     <div className="geo-ill" aria-hidden="true">
+      {/* semis d'hermines bretonnes derrière le repère */}
+      <div className="geo-herm">{Array.from({ length: 40 }, (_, i) => <Icon key={i} name="hermine" size={18} />)}</div>
       {/* sol : ondes qui s'élargissent sous le repère */}
       <div className="geo-ground">
         <div className="geo-plane">
@@ -45,7 +47,7 @@ function GeoIllustration() {
 }
 
 // Le match Léon vs Cornouaille : part des joueurs de chaque camp.
-// score = { leon, cornouaille } (nombre de joueurs) ; sans données (pas encore de comptage), barre à égalité et sans chiffres.
+// score = { leon, cornouaille } (nombre de joueurs) ; sans données (pas encore de comptage), barre à égalité (50 / 50).
 function VsBar({ score }) {
   const [leon, corn] = ['leon', 'cornouaille'].map((id) => GRANDS_PAYS.find((g) => g.id === id));
   const total = score ? score.leon + score.cornouaille : 0;
@@ -53,8 +55,8 @@ function VsBar({ score }) {
   return (
     <div className="geo-vs" style={{ '--leon': leon.color, '--corn': corn.color }}>
       <div className="geo-vs-head">
-        <span className="geo-vs-side"><span className="geo-vs-flag"><TerritoryFlag region={leon} /></span>{leon.label}{total > 0 && <b>{pl} %</b>}</span>
-        <span className="geo-vs-side geo-vs-side--r">{total > 0 && <b>{100 - pl} %</b>}{corn.label}<span className="geo-vs-flag"><TerritoryFlag region={corn} /></span></span>
+        <span className="geo-vs-side"><span className="geo-vs-flag"><TerritoryFlag region={leon} /></span>{leon.label}<small>{pl} %</small></span>
+        <span className="geo-vs-side geo-vs-side--r"><small>{100 - pl} %</small>{corn.label}<span className="geo-vs-flag"><TerritoryFlag region={corn} /></span></span>
       </div>
       <div className="geo-vs-bar" role="img" aria-label={total ? `Léon ${pl} %, Cornouaille ${100 - pl} %` : 'Léon et Cornouaille à égalité'}>
         <span className="geo-vs-l" style={{ width: `${pl}%` }} /><span className="geo-vs-r" />
@@ -79,11 +81,11 @@ export default function GeoPrompt({ score = null,  denied = false, onAccept, onC
         <div className="geo-body">
           <h2 id="geo-title">Et toi, tu es où dans le Penn&#8209;ar&#8209;Bed&nbsp;?</h2>
           <p>Active ta position et pars à la chasse aux pépites autour de toi&nbsp;:</p>
-          <VsBar score={score} />
           <ul className="geo-reasons">
             <li><span><Icon name="navigate" size={16} /></span>Repérer d'un coup d'œil celles qui sont tout près</li>
             <li><span><Icon name="lock" size={16} /></span>Ta position reste sur ton appareil&nbsp;: elle n'est ni enregistrée ni partagée</li>
           </ul>
+          <VsBar score={score} />
           {denied && <p className="geo-denied">La localisation est bloquée pour ce site. Autorise-la dans les réglages de ton navigateur, puis réessaie.</p>}
           <div className="geo-actions">
             <button className="geo-btn geo-btn--ghost" onClick={onClose}>Pas maintenant</button>
