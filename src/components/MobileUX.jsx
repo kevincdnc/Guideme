@@ -230,6 +230,8 @@ export function FiltersPage({ tag, zone, types, prots, actives, count, visitedCo
         {/* Ordinateur : pas de filtres actifs en tête, ils sont déjà cochés dans la liste et visibles sur la carte */}
         {!panel && actives.length > 0 && <div className="mf-actives">{actives.map((f) => <ActiveChip key={f.key} f={f} />)}</div>}
         {/* Mes listes : to-do et déjà visités, en tags compacts */}
+        {/* Ordinateur : « Mes listes » n'apparaît que si la to-do list ou les visites contiennent quelque chose */}
+        {(!panel || wantedCount > 0 || visitedCount > 0 || tag) && <>
         <h3 className="mf-label">Mes listes</h3>
         <div className="mf-chips mf-lists">
           <button className={`tag mf-want ${tag === 'wanted' ? 'is-on' : ''}`} aria-pressed={tag === 'wanted'} onClick={() => onTag(tag === 'wanted' ? null : 'wanted')}>
@@ -239,6 +241,7 @@ export function FiltersPage({ tag, zone, types, prots, actives, count, visitedCo
             <Icon name="check" size={16} stroke={2.8} />Visitées<span className="mf-n">{visitedCount}</span>
           </button>
         </div>
+        </>}
         <section className="mf-sec">
           <h3>Types de pépites</h3>
           <div className="mf-chips">

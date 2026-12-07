@@ -4472,3 +4472,10 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
 @media (min-width: 900px) {
   .side-head + .sidebar-list { padding-top: var(--sp-2); }
 }
+
+/* Desktop : « Effacer les filtres » n'apparaît que lorsqu'un filtre est actif (la place reste réservée) */
+@media (min-width: 900px) {
+  .mfilters--panel .mf-clear { transition: opacity .2s; }
+  .mfilters--panel .mf-clear:disabled { opacity: 0 !important; visibility: hidden; }
+  .mfilters--panel .mf-body > .mf-sec:first-child { margin-top: 0; }
+}
