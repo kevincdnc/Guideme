@@ -58,14 +58,9 @@ export function protectionsOf(place) {
 }
 
 // Filtre « Distinction » (menu « + ») : une entrée par logo (MH classé et inscrit regroupés).
-export const PROT_GROUPS = [
-  { key: 'mh', label: 'Monument historique' }, { key: 'grand-site', label: 'Grand Site de France' }, { key: 'site-classe', label: 'Site classé' },
-  { key: 'conservatoire', label: 'Conservatoire du littoral' }, { key: 'natura2000', label: 'Natura 2000' }, { key: 'pcc', label: 'Petite Cité de Caractère' },
-  { key: 'pci', label: 'Patrimoine culturel immatériel' }, { key: 'liberation', label: 'Compagnon de la Libération' },
-];
-// Mobile : liste volontairement courte ; les autres distinctions s'affichent seulement dans les fiches
-const MOBILE_KEYS = ['mh', 'grand-site', 'site-classe', 'conservatoire', 'natura2000'];
-export const PROT_GROUPS_MOBILE = PROT_GROUPS.filter((g) => MOBILE_KEYS.includes(g.key));
+// Toutes les distinctions connues, une entrée par logo (MH classé et inscrit regroupés) ; les filtres n'affichent
+// que celles portées par au moins une fiche
+export const PROT_GROUPS = [...new Map(Object.entries(TYPES).map(([type, t]) => [iconKey(type), { key: iconKey(type), label: t.label }])).values()];
 export const protKeysOf = (place) => [...new Set(protectionsOf(place).filter((x) => TYPES[x.type]).map((x) => iconKey(x.type)))];
 
 export function ProtectionBadges({ place }) {

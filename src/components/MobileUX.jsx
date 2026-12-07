@@ -6,7 +6,7 @@ import { BrandMark } from './Brand.jsx';
 import Icon from './Icon.jsx';
 import TypeIcon from './TypeIcon.jsx';
 import { TerritoryFlag } from './Territory.jsx';
-import { Logo, PROT_GROUPS, PROT_GROUPS_MOBILE, protKeysOf } from './Protections.jsx';
+import { Logo, PROT_GROUPS, protKeysOf } from './Protections.jsx';
 import { PLACES, TAGS, GRANDS_PAYS } from '../data/placesLight.js';
 
 const BASE = import.meta.env.BASE_URL;
@@ -224,7 +224,7 @@ export function FiltersPage({ tag, zone, types, prots, actives, count, visitedCo
       <TerrPicker zone={zone} onZone={onZone} />
     </section>
   );
-  const prot = (protGroups || PROT_GROUPS_MOBILE).filter((g) => PLACES.some((p) => protKeysOf(p).includes(g.key)));
+  const prot = (protGroups || PROT_GROUPS).filter((g) => PLACES.some((p) => protKeysOf(p).includes(g.key)));
   return (
     <div className={`mfilters ${panel ? 'mfilters--panel' : ''} ${out ? 'is-out' : ''}`} role="dialog" aria-modal={panel ? undefined : 'true'} aria-label="Filtrer les pépites">
       <header className="mf-head">
@@ -236,18 +236,15 @@ export function FiltersPage({ tag, zone, types, prots, actives, count, visitedCo
         {/* Ordinateur : pas de filtres actifs en tête, ils sont déjà cochés dans la liste et visibles sur la carte */}
         {!panel && actives.length > 0 && <div className="mf-actives">{actives.map((f) => <ActiveChip key={f.key} f={f} />)}</div>}
         {/* Mes listes : to-do et déjà visités, en tags compacts */}
-        {/* Ordinateur : « Mes listes » n'apparaît que si la to-do list ou les visites contiennent quelque chose */}
-        {(!panel || wantedCount > 0 || visitedCount > 0 || tag) && <>
         <h3 className="mf-label">Mes listes</h3>
         <div className="mf-chips mf-lists">
-          <button className={`tag mf-want ${tag === 'wanted' ? 'is-on' : ''}`} aria-pressed={tag === 'wanted'} onClick={() => onTag(tag === 'wanted' ? null : 'wanted')}>
-            <Icon name="star" size={16} stroke={2.2} />Ma to-do list<span className="mf-n">{wantedCount}</span>
-          </button>
           <button className={`tag mf-done ${tag === 'visited' ? 'is-on' : ''}`} aria-pressed={tag === 'visited'} onClick={() => onTag(tag === 'visited' ? null : 'visited')}>
             <Icon name="check" size={16} stroke={2.8} />Visitées<span className="mf-n">{visitedCount}</span>
           </button>
+          <button className={`tag mf-want ${tag === 'wanted' ? 'is-on' : ''}`} aria-pressed={tag === 'wanted'} onClick={() => onTag(tag === 'wanted' ? null : 'wanted')}>
+            <Icon name="star" size={16} stroke={2.2} />Ma to-do list<span className="mf-n">{wantedCount}</span>
+          </button>
         </div>
-        </>}
         {/* Ordinateur : les territoires passent avant les types */}
         {panel && terrSec}
         <section className="mf-sec">
