@@ -4775,3 +4775,13 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
   .mfilters .mf-close { width: 40px; height: 40px; border-radius: 50%; background: var(--g-0); border: 1px solid var(--line-2); color: var(--g-900); display: grid; place-items: center; }
   .mfilters .mf-close:active { background: var(--g-100); }
 }
+
+/* Pop-up de bienvenue : phrase « Penn-ar-Bed » sur 2 lignes séparées de 8 px ; petites lignes sous les étapes */
+.wl-dare b { display: block; margin-top: var(--sp-8); }
+.wl-step-sub { white-space: normal; text-align: center; line-height: var(--lh-tight); }
+@media (min-width: 900px) {
+  .wl-lead { margin-top: calc(var(--sp-32) + var(--sp-4)); font-size: var(--fs-lg); }
+  .wl-step-t { font-size: var(--fs-base); }
+  .wl-step-goal { font-size: var(--fs-sm); }
+  .wl-dare { font-size: var(--fs-xl); }
+}

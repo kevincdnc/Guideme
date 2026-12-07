@@ -110,11 +110,11 @@ export function Welcome({ onClose }) {
         </header>
         <div className="wl-sp" />
         <h2 id="welcome-title" className="wl-title">Connais-tu<br />vraiment<br /><span className="wl-mark">le Finistère&nbsp;?</span></h2>
-        <p className="wl-lead"><b>{n} pépites</b> spectaculaires et insolites du bout du monde, sélectionnées avec passion.</p>
+        <p className="wl-lead"><b>{n} pépites</b> spectaculaires et insolites du bout du monde à découvrir.</p>
         <div className="wl-sp" />
         <ol className="wl-steps">
-          <li className="wl-step-map"><i>1</i><WelcomeMap /><span className="wl-step-t"><b>Explore</b><br />la carte</span></li>
-          <li><i>2</i><span className="wl-ill"><WelcomeTale /></span><span className="wl-step-t"><b>Dévoile</b><br />leurs secrets</span></li>
+          <li className="wl-step-map"><i>1</i><WelcomeMap /><span className="wl-step-t"><b>Explore</b><br />les pépites</span><span className="wl-step-goal wl-step-sub">sur la carte</span></li>
+          <li><i>2</i><span className="wl-ill"><WelcomeTale /></span><span className="wl-step-t"><b>Dévoile</b><br />leurs secrets</span><span className="wl-step-goal wl-step-sub">Histoire &amp; légendes</span></li>
           <li><i>3</i><span className="wl-ill"><span className="wl-stamp-wrap"><WelcomeStamp /><span className="wl-ok">{CHECK}</span></span></span><span className="wl-step-t"><b>Coche</b><br />tes visites</span><span className="wl-step-goal"><WelcomeRing size={16} stroke={3} label={false} />Vise les 100&nbsp;%</span></li>
         </ol>
         <div className="wl-sp wl-sp-steps" />
@@ -136,7 +136,7 @@ export function Welcome({ onClose }) {
         <p className="wl-type-label" aria-live="polite">{TYPES[cur]?.label}</p>
         <div className="wl-sp" />
         {/* le défi (l'objectif des 100 % est devenu l'étape 4) */}
-        <p className="wl-dare">Le Penn-ar-Bed, c’est chez toi&nbsp;?<br /><b>Alors montre-le&nbsp;! <span className="emoji" aria-hidden="true">😜</span></b></p>
+        <p className="wl-dare">Le Penn-ar-Bed, c’est chez toi&nbsp;?<b>Alors montre-le&nbsp;! <span className="emoji" aria-hidden="true">😜</span></b></p>
         <div className="wl-sp" />
         <button className="wl-cta" onClick={leave}>Combien j’en connais&nbsp;? <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></button>
       </div>
