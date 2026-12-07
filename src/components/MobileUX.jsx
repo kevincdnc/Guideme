@@ -1,6 +1,7 @@
 // Expérience mobile simplifiée : popup d'accueil (règles du jeu), page de filtres plein écran,
 // filtres actifs posés sur la carte, ligne « X pépites… / Filtrer » du panneau du bas.
 import { useEffect, useId, useLayoutEffect, useRef, useState } from 'react';
+import { VisitStamp } from './VisitStamp.jsx';
 import { BrandMark } from './Brand.jsx';
 import Icon from './Icon.jsx';
 import TypeIcon from './TypeIcon.jsx';
@@ -36,22 +37,7 @@ export function useWelcome(enabled) {
 
 // Tampon « VISITÉ · PENN-AR-BED » de l'appli, encre verte claire pour le fond noir
 function WelcomeStamp() {
-  const id = `wink${useId().replace(/:/g, '')}`;
-  const ink = `url(#${id})`;
-  return (
-    <svg className="wl-stamp" viewBox="0 0 104 56" aria-hidden="true">
-      <defs>
-        <linearGradient id={id} x1="0" y1="0" x2="1" y2="0.6">
-          <stop offset="0" stopColor="currentColor" /><stop offset=".45" stopColor="currentColor" stopOpacity=".78" />
-          <stop offset=".7" stopColor="currentColor" stopOpacity=".95" /><stop offset="1" stopColor="currentColor" stopOpacity=".7" />
-        </linearGradient>
-      </defs>
-      <rect x="2" y="2" width="100" height="52" rx="9" fill="none" stroke={ink} strokeWidth="3" />
-      <rect x="8" y="8" width="88" height="40" rx="5" fill="none" stroke={ink} strokeWidth="1.2" strokeDasharray="3 2.5" />
-      <text x="52" y="29.5" textAnchor="middle" fontFamily="'Mochiy Pop One', sans-serif" fontSize="16" fill={ink} textLength="74" lengthAdjust="spacingAndGlyphs">VISITÉ</text>
-      <text x="52" y="40.5" textAnchor="middle" fontFamily="'Mochiy Pop One', sans-serif" fontSize="7.6" fill={ink} textLength="74" lengthAdjust="spacing">PENN-AR-BED</text>
-    </svg>
-  );
+  return <VisitStamp className="wl-stamp" stops={[[0, 1], [0.45, 0.78], [0.7, 0.95], [1, 0.7]]} />;
 }
 
 // Anneau de progression (même composant que la popup de progression)

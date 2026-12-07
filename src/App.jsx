@@ -16,6 +16,7 @@ import { useVisited, useFavorites } from './hooks/useVisited.js';
 import { PLACES, TAGS, REGIONS, GRANDS_PAYS, getPlace, RANK } from './data/placesLight.js';
 import { TerritoryTile, TerritoryFlag } from './components/Territory.jsx';
 import { Logo, PROT_GROUPS, protKeysOf } from './components/Protections.jsx';
+import { VisitStamp } from './components/VisitStamp.jsx';
 import { Welcome, useWelcome, activeFilters, MapFilters, SheetRow, FiltersPage, TerrPicker } from './components/MobileUX.jsx';
 import { createPortal, flushSync } from 'react-dom';
 
@@ -111,26 +112,8 @@ function countLabel(tag, n, query) {
 
 // Petit tampon « Breizh validé » posé à côté de la coche des lieux visités
 function BreizhStamp({ animate }) {
-  // Tampon passeport « VISITÉ · PENN-AR-BED » (typo du logo), encre irrégulière (dégradé) pour un rendu réel
-  const gid = useId().replace(/:/g, '');
-  const ink = `url(#ink${gid})`;
   return (
-    <span className={`pc-stamp ${animate ? 'is-new' : ''}`} aria-label="Déjà visité" role="img">
-      <svg viewBox="0 0 104 56" aria-hidden="true">
-        <defs>
-          <linearGradient id={`ink${gid}`} x1="0" y1="0" x2="1" y2="0.6">
-            <stop offset="0" stopColor="currentColor" stopOpacity="1" />
-            <stop offset="0.45" stopColor="currentColor" stopOpacity="0.62" />
-            <stop offset="0.7" stopColor="currentColor" stopOpacity="0.95" />
-            <stop offset="1" stopColor="currentColor" stopOpacity="0.5" />
-          </linearGradient>
-        </defs>
-        <rect x="2" y="2" width="100" height="52" rx="9" fill="none" stroke={ink} strokeWidth="3" />
-        <rect x="8" y="8" width="88" height="40" rx="5" fill="none" stroke={ink} strokeWidth="1.2" strokeDasharray="3 2.5" />
-        <text x="52" y="29.5" textAnchor="middle" fontFamily="'Mochiy Pop One', sans-serif" fontSize="16" fill={ink} textLength="74" lengthAdjust="spacingAndGlyphs">VISITÉ</text>
-        <text x="52" y="40.5" textAnchor="middle" fontFamily="'Mochiy Pop One', sans-serif" fontSize="7.6" fill={ink} textLength="74" lengthAdjust="spacing">PENN-AR-BED</text>
-      </svg>
-    </span>
+    <span className={`pc-stamp ${animate ? 'is-new' : ''}`} aria-label="Déjà visité" role="img"><VisitStamp /></span>
   );
 }
 
@@ -1246,7 +1229,7 @@ export default function App() {
     ...actives,
     ...(query.trim() ? [{ key: 'q', label: `« ${query.trim()} »`, icon: <Icon name="search" size={14} stroke={2.4} />, remove: () => setQuery('') }] : []),
   ];
-  const deskTitle = deskActives.length ? listLabel({ tag, types, prots, zone, n: visible.length, query }) : `${visible.length > 1 ? 'pépites' : 'pépite'} made in Penn\u2011ar\u2011Bed`;
+  const deskTitle = deskActives.length ? listLabel({ tag, types, prots, zone, n: visible.length, query }) : `${visible.length > 1 ? 'Pépites' : 'Pépite'} made in Penn\u2011ar\u2011Bed`;
   const clearFilters = () => { setTag(null); setTypes([]); setProts([]); setLegend(false); setQuery(''); changeZone(null); };
   // une ligne : la phrase suit les filtres ; au-delà de 3 filtres, une mention générique
   const sheetLabel = actives.length > 3 ? `pépite${visible.length > 1 ? 's' : ''} pour tes ${actives.length} filtres`
@@ -1562,40 +1545,10 @@ export default function App() {
         <aside className="sidebar">
           <header className="brand-bar"><Brand /><ProgressFlag visited={visited} onPick={select} onAccount={() => setAccount(true)} onTerritory={showTerritory} onOpenChange={(o) => o && mapRef.current?.goHome()} onFocusType={(id) => mapRef.current?.focusType(id)} onHoverPays={(r, ids) => mapRef.current?.hoverPays(r?.id, r?.color, ids)} /><ProfileMenu onOpen={open} onAccount={() => setAccount(true)} /></header>
           {filtersOpen ? (
-            // Panneau de filtres (même interface que la vue liste) : la navigation reste en haut ;
-            // en dessous, « Effacer les filtres » et la croix pour revenir à la vue normale
-            <div className="lux-filters side-filters">
-              <div className="lux-fhead side-fhead">
-                <p className="lux-kicker">Filtrer</p>
-                <span className="side-fhead-act">
-                  {deskActives.length > 0 && <button className="lux-clear" onClick={clearFilters}>Effacer les filtres</button>}
-                  <button className="side-fclose" onClick={() => setFiltersOpen(false)} aria-label="Fermer les filtres"><Icon name="close" size={18} stroke={2.4} /></button>
-                </span>
-              </div>
-              <label className="side-search"><Icon name="search" size={16} stroke={2.2} />
-                <input type="search" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Rechercher une pépite, une commune…" aria-label="Rechercher" />
-              </label>
-              <h3>Mes listes</h3>
-              <div className="lux-chips">
-                <button className={`tag tag--sm side-want ${tag === 'wanted' ? 'is-active' : ''}`} aria-pressed={tag === 'wanted'} onClick={() => changeTag(tag === 'wanted' ? null : 'wanted')}><Icon name="star" size={14} stroke={2.2} />To-do<em>{wanted.length}</em></button>
-                <button className={`tag tag--sm side-done ${tag === 'visited' ? 'is-active' : ''}`} aria-pressed={tag === 'visited'} onClick={() => changeTag(tag === 'visited' ? null : 'visited')}><Icon name="check" size={14} stroke={2.8} />Déjà visitées<em>{allVisited.length}</em></button>
-              </div>
-              <h3>Territoires</h3>
-              <TerrPicker sm zone={zone} onZone={changeZone} />
-              <h3>Types de pépites</h3>
-              <div className="lux-chips">
-                <button className={`tag tag--sm ${legend ? 'is-active' : ''}`} onClick={() => setLegend(!legend)}><TypeIcon name="legende" size={14} />Légendaires</button>
-                {TAGS.filter((t) => t.id !== 'legende' && PLACES.some((p) => p.tags?.includes(t.id))).map((t) => (
-                  <button key={t.id} className={`tag tag--sm ${types.includes(t.id) ? 'is-active' : ''}`} onClick={() => changeTypes(types.includes(t.id) ? types.filter((x) => x !== t.id) : [...types, t.id])}><TypeIcon name={t.type} size={14} />{t.label}</button>
-                ))}
-              </div>
-              <h3>Distinctions</h3>
-              <div className="lux-chips">
-                {PROT_GROUPS.filter((g) => PLACES.some((p) => protKeysOf(p).includes(g.key))).map((g) => (
-                  <button key={g.key} className={`tag tag--sm ${prots.includes(g.key) ? 'is-active' : ''}`} onClick={() => changeProts(prots.includes(g.key) ? prots.filter((k) => k !== g.key) : [...prots, g.key])}><span className="lux-logo"><Logo type={g.key} dark={prots.includes(g.key)} /></span>{g.label}</button>
-                ))}
-              </div>
-            </div>
+            // Panneau de filtres : même composant que la page de filtres mobile (une seule interface)
+            <FiltersPage panel tag={tag} zone={zone} types={types} prots={prots} actives={deskActives} count={visible.length}
+              visitedCount={allVisited.length} wantedCount={wanted.length} legend={legend} onLegend={setLegend} query={query} onQuery={setQuery}
+              onTag={changeTag} onZone={changeZone} onTypes={changeTypes} onProts={changeProts} onClear={clearFilters} onClose={() => setFiltersOpen(false)} />
           ) : (<>
           {listUx === 'a' ? (
             // Maquette A : la colonne devient le sommaire de la liste (territoires, drapeaux, compteurs)
@@ -1634,8 +1587,9 @@ export default function App() {
             </div>
           ) : (<>
           {/* Titre « X pépites made in Penn-ar-Bed » + bouton Filtrer ; filtres actifs au-dessus des résultats */}
+          <h1 className="side-hero">Connais-tu vraiment le Finistère{'\u202f'}?</h1>
           <div className="side-head">
-            <h1 className="side-title"><b>{visible.length}</b> {deskTitle}</h1>
+            <p className="side-title"><b>{visible.length}</b> {deskTitle}</p>
             <button className={`sheet-filter side-filter ${deskActives.length ? 'is-on' : ''}`} onClick={() => setFiltersOpen(true)} aria-label={deskActives.length ? `Filtrer (${deskActives.length} filtre${deskActives.length > 1 ? 's' : ''} actif${deskActives.length > 1 ? 's' : ''})` : 'Filtrer'}>
               <Icon name="sliders" size={16} stroke={2.2} />Filtrer{deskActives.length > 0 && <span className="sheet-filter-n">{deskActives.length}</span>}
             </button>
