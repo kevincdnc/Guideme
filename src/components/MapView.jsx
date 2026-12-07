@@ -477,7 +477,6 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     zoomOutMax() {
       const m = map.current;
       if (!m) return;
-      const h = m.__home || { center: m.getCenter(), zoom: m.getZoom() };
       // Finistère au centre de la partie visible de la carte (à droite de la colonne sur ordinateur)
       const [[w, s], [e, n]] = FINISTERE_BOUNDS;
       const pad = window.innerWidth >= 900 ? { top: 0, bottom: 0, left: 480, right: 0 } : { top: 70, bottom: 160, left: 0, right: 0 };
@@ -1174,7 +1173,6 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       if (!m) return false;
       if (!m.__fonts) m.__fonts = Object.fromEntries(m.getStyle().layers.filter((l) => l.layout?.['text-font'] && !l.id.startsWith('gm-pin')).map((l) => [l.id, [l.layout['text-font'], l.layout['text-size']]]));
       // noms de lieux (villes, villages) : 36 % plus petits ; mers et rivières : 20 %
-      const small = (v, k) => (typeof v === 'number' ? v * k : Array.isArray(v) && v[0] === 'interpolate' ? v.map((x, i) => (i > 3 && i % 2 === 1 && typeof x === 'number' ? +(x * k).toFixed(2) : x)) : v);
       Object.entries(m.__fonts).forEach(([id, [f, size]]) => {
         try { m.setLayoutProperty(id, 'text-font', markerSize === 'bd' ? ['Mochiy Pop One Regular'] : f); /* tailles d'origine (la réduction prévue pour le thème BD n'a jamais été appliquée : le rendu validé la garde ainsi) */ } catch (e) { /* calque absent */ }
       });
@@ -1254,7 +1252,6 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         host.appendChild(o); // devant la carte et les repères (on traverse les nuages en zoomant)
         const els = [...o.children];
         els.slice(0, 4).forEach((el) => cloudImage(el.firstChild));
-        let last = '';
         const place = () => {
           if (o.style.display === 'none') return;
           const r = 2 ** (m.getZoom() - m.__home.zoom); // 1 = 100 % ; ouverture à 90 %

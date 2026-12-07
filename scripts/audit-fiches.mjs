@@ -9,7 +9,6 @@ const region = REGIONS.find((r) => r.id === regionId);
 const BASE = JSON.parse(fs.readFileSync(new URL('../src/admin/data/wiki-baseline.json', import.meta.url)));
 // distinctions : champ protections, sinon la ligne « Protection » des phares
 const protectionsOf = (p) => p.protections || ((t) => { const m = t.match(/(Classé|Inscrit) monument historique \((\d{4})\)/); return m ? [{ type: 'mh', detail: m[2] }] : []; })(p.lighthouse?.protection || '');
-const LOCAL = JSON.parse(fs.readFileSync(new URL('../src/data/localPhotos.json', import.meta.url)));
 const words = (p) => [p.teaser, ...(p.sections || []).flatMap((s) => [...(s.paragraphs || []), ...(s.anecdotes || []).map((a) => a.text)]), ...(p.timeline || []).map((t) => t.text)].join(' ').split(/\s+/).filter(Boolean).length;
 const hasPractical = (p, re) => (p.practical || []).some((x) => re.test(`${x.title} ${x.text}`));
 const out = [];

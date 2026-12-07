@@ -391,7 +391,7 @@ function Videos({ items, onChange }) {
       <div className="st-row st-ph-url">
         <Text label="Ajouter une vidéo : colle son lien (YouTube, Vimeo, Facebook, Dailymotion)" value={url} onChange={setUrl} />
         <button className="st-btn st-btn--ghost" disabled={!found}
-          onClick={() => { const { host, ...v } = found; onChange([...items, { title: '', caption: '', credit: '', ...v }]); setUrl(''); }}>
+          onClick={() => { const { host: _host, ...v } = found; onChange([...items, { title: '', caption: '', credit: '', ...v }]); setUrl(''); }}>
           Ajouter
         </button>
       </div>
