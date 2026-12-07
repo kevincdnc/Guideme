@@ -57,24 +57,28 @@ function WelcomeRing({ pct = 100, size = 48, stroke = 5 }) {
 }
 
 // Étape 1 : la carte avec une mini pop-over ouverte (photo + nom), comme quand on survole un pin
+// Étape 1 : la carte zoomée sur un vrai repère (phare de l'Île Vierge, bien isolé sur la côte nord), avec sa photo
+// en mini pop-over, posée pile au-dessus du pin. Coordonnées du pin dans map-preview.webp (1240 × 1600) :
+// centre 717 × 430, haut du pin à 414.
+const PIN = { x: 717 / 1240, y: 430 / 1600, top: 414 / 1600 };
 function WelcomeMap() {
   return (
-    <span className="wl-map" style={{ backgroundImage: `url(${BASE}map-preview.webp)` }}>
-      <span className="wl-pop">
-        <img src={`${BASE}photos/w240/pointe-du-raz-2.webp`} alt="" />
-        <span className="wl-pop-t"><b>Pointe du Raz</b><small>Plogoff</small></span>
+    <span className="wl-map" aria-hidden="true">
+      <span className="wl-map-bg" style={{ backgroundImage: `url(${BASE}map-preview.webp)`, '--px': PIN.x, '--py': PIN.y }}>
+        <span className="wl-pop" style={{ left: `${PIN.x * 100}%`, '--pin-top': PIN.top }}>
+          <img src={`${BASE}photos/w240/phare-ile-vierge.webp`} alt="" />
+        </span>
       </span>
     </span>
   );
 }
 
-// Étape 2 : une page de fiche en parchemin (contes & légendes), avec une médaille (l'insolite, les records)
-const BOOK = <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M2.5 5.5c2.6-1 5.6-.9 9.5 1 3.9-1.9 6.9-2 9.5-1V19c-2.6-1-5.6-.9-9.5 1-3.9-1.9-6.9-2-9.5-1z" /><path d="M12 6.5V20" /></svg>;
+// Étape 2 : une page de fiche en parchemin (contes & légendes) et sa médaille (l'insolite, les records)
 function WelcomeTale() {
   return (
     <span className="wl-tale" aria-hidden="true">
-      <span className="wl-tale-page"><i>{BOOK}</i><span /><span /><span /></span>
-      <span className="wl-tale-medal"><Icon name="medalSolid" size={14} stroke={2.2} /></span>
+      <span className="wl-tale-page"><b /><span /><span /><span /></span>
+      <span className="wl-tale-medal"><Icon name="medalSolid" size={16} stroke={2.2} /></span>
     </span>
   );
 }

@@ -49,6 +49,7 @@
   --medal-argent: #dfe3e8; --medal-argent-glow: #eef0f3; --medal-argent-edge: #a9b0bb; --medal-argent-label: #7b8492; --medal-argent-deep: #6b7380; --medal-argent-ink: #4b5563; --medal-argent-tint: #f1f2f5;
   --medal-bronze: #e0874a; --medal-bronze-glow: #f2a56b; --medal-bronze-edge: #c9682e; --medal-bronze-label: #c0622a; --medal-bronze-deep: #8a4019; --medal-bronze-ink: #7c3f17; --medal-bronze-tint: #fbe9dc;
   /* Parchemin (Légendes & contes dans la fiche, étape « Découvre » de l'accueil) */
+  --wl-map-zoom: 2.2; /* accueil, étape 1 : agrandissement de la carte autour du repère */
   --lg-paper: #f7f1e4; --lg-ink: #3b2f22; --lg-line: #e6dcc6; --lg-accent: #9a6b2f;
   /* Carte, thème icône : couleur de la mer (aussi dans src/data/map-style.json, couche « water ») */
   --map-sea: #4c87e6;
@@ -4567,24 +4568,25 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
 }
 
 /* ---------- Accueil : étapes 1 Explore · 2 Découvre · 3 Coche, objectif 100 % à côté du défi ---------- */
-/* 1. carte avec une mini pop-over ouverte (photo + nom), marges de la carte réduites pour l'agrandir */
-.wl-map { position: relative; }
-.wl-pop { position: absolute; left: 50%; top: var(--sp-4); transform: translateX(-50%) rotate(-2deg); display: flex; align-items: center; gap: var(--sp-4);
-  padding: var(--sp-2) var(--sp-6) var(--sp-2) var(--sp-2); border-radius: var(--r-xs); background: var(--g-900); box-shadow: var(--shadow-sm); white-space: nowrap; }
+/* 1. carte zoomée sur un vrai repère, sa photo en mini pop-over juste au-dessus (marges de la carte réduites) */
+.wl-map { position: relative; overflow: hidden; }
+/* l'image de la carte, agrandie (--wl-map-zoom) et décalée pour que le repère tombe au milieu, aux 4/5 de la hauteur */
+.wl-map-bg { position: absolute; left: 50%; top: 84%; width: calc(var(--wl-map-zoom) * 100%); aspect-ratio: 1240 / 1600;
+  background: center / 100% 100% no-repeat; transform: translate(calc(var(--px) * -100%), calc(var(--py) * -100%)); }
+.wl-pop { position: absolute; bottom: calc((1 - var(--pin-top)) * 100% + var(--sp-6)); transform: translateX(-50%) rotate(-3deg);
+  padding: var(--sp-2); border-radius: var(--r-xs); background: var(--g-900); box-shadow: var(--shadow-sm); }
 .wl-pop::after { content: ''; position: absolute; left: 50%; bottom: calc(var(--sp-4) * -1); margin-left: calc(var(--sp-4) * -1); border: var(--sp-4) solid transparent; border-bottom: 0; border-top-color: var(--g-900); }
-.wl-pop img { width: 20px; height: 20px; border-radius: var(--r-2xs); object-fit: cover; display: block; }
-.wl-pop-t { display: flex; flex-direction: column; gap: 1px; text-align: left; }
-.wl-pop-t b { font: var(--fw-bold) var(--fs-micro)/var(--lh-none) var(--font); color: var(--g-0); }
-.wl-pop-t small { font: var(--fw-medium) var(--fs-micro)/var(--lh-none) var(--font); color: var(--white-a60); }
+.wl-pop img { width: 28px; height: 28px; border-radius: var(--r-2xs); object-fit: cover; display: block; }
 .wl-steps li.wl-step-map { padding-top: var(--sp-4); padding-left: var(--sp-4); padding-right: var(--sp-4); }
-/* 2. page de fiche en parchemin (contes & légendes) + médaille (l'insolite) */
+/* 3. tampon « Visité » un peu plus vert (était --green-100 pur) */
+.wl-stamp { color: color-mix(in srgb, var(--green-100) 78%, var(--green-400)); }
+/* 2. page de fiche en parchemin (titre + lignes) et sa médaille */
 .wl-tale { position: relative; display: inline-block; }
-.wl-tale-page { display: flex; flex-direction: column; gap: var(--sp-4); width: 48px; padding: var(--sp-6); border-radius: var(--r-xs); background: var(--lg-paper); border: 1px solid var(--lg-line); transform: rotate(-6deg); box-shadow: var(--shadow-sm); }
-.wl-tale-page i { display: block; width: 16px; height: 16px; color: var(--lg-accent); }
-.wl-tale-page i svg { width: 100%; height: 100%; display: block; }
+.wl-tale-page { display: flex; flex-direction: column; gap: var(--sp-4); width: 52px; padding: var(--sp-8) var(--sp-6); border-radius: var(--r-xs); background: var(--lg-paper); border: 1px solid var(--lg-line); transform: rotate(-4deg); box-shadow: var(--shadow-sm); }
+.wl-tale-page > b { display: block; width: 70%; height: var(--sp-4); margin-bottom: var(--sp-2); border-radius: var(--r-round); background: var(--lg-accent); }
 .wl-tale-page > span { display: block; height: var(--sp-2); border-radius: var(--r-round); background: var(--lg-line); }
 .wl-tale-page > span:last-child { width: 60%; }
-.wl-tale-medal { position: absolute; right: calc(var(--sp-12) * -1); bottom: calc(var(--sp-8) * -1); width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; background: var(--g-900); color: var(--medal-or); outline: 2px solid var(--g-900); }
+.wl-tale-medal { position: absolute; right: calc(var(--sp-12) * -1); bottom: calc(var(--sp-8) * -1); width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--g-900); color: var(--medal-or); box-shadow: var(--shadow-sm); }
 /* objectif : anneau qui se remplit jusqu'à 100 %, à gauche du défi */
 .wl-goal { display: flex; align-items: center; justify-content: center; gap: var(--sp-12); }
 .wl-goal .wl-dare { text-align: left; }
@@ -4593,14 +4595,12 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
 @keyframes wlRingFill { from { stroke-dashoffset: var(--c); } }
 @media (prefers-reduced-motion: reduce) { .wl-ring-arc { animation: none; } }
 @media (min-width: 900px) {
-  .wl-pop { top: var(--sp-6); gap: var(--sp-6); padding: var(--sp-4) var(--sp-8) var(--sp-4) var(--sp-4); }
-  .wl-pop img { width: 28px; height: 28px; }
-  .wl-pop-t { gap: var(--sp-2); }
-  .wl-pop-t b { font-size: var(--fs-xs); }
+  .wl-pop { padding: var(--sp-4); }
+  .wl-pop img { width: 40px; height: 40px; }
   .wl-steps li.wl-step-map { padding: var(--sp-20) var(--sp-12) var(--sp-20); }
   .wl-goal .wl-ring { transform: scale(1.15); }
 }
-@media (min-width: 900px) and (max-height: 800px) { .wl-steps li.wl-step-map { padding: var(--sp-16) var(--sp-12) var(--sp-16); } }
+@media (min-width: 900px) and (max-height: 800px) { .wl-steps li.wl-step-map { padding: var(--sp-16) var(--sp-12) var(--sp-16); } .wl-pop img { width: 32px; height: 32px; } }
 
 /* Chargement (ordinateur) : le loader s'efface d'un bloc à la fin du tour de lumière ; la carte qui se prépare
    derrière la popup d'accueil a la couleur de la mer (pas de voile gris ni de rond de chargement) */
