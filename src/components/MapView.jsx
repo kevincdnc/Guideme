@@ -20,11 +20,13 @@ const MEDAL_SVG = '<svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="
 const EMBLEMES = ['leon', 'cornouaille'];
 // mobile : teinte légère et identique pour les grands pays et les pays (l'emblème reste sur Léon et Cornouaille)
 const ZONE_FILL_MOBILE = 0.2;
-const EMBLEME_OPACITY = { leon: 0.36, cornouaille: 0.8 };
+// lion noir du Léon plus présent (il paraissait sous le calque jaune) ; bélier blanc de Cornouaille inchangé
+const EMBLEME_OPACITY = { leon: 0.6, cornouaille: 0.8 };
 // Bélier plus haut que large : réduit pour peser visuellement autant que le lion
 const EMBLEME_SCALE = ['match', ['get', 'id'], 'cornouaille', 0.8, 1];
 // Grands pays : teinte plus foncée et plus couvrante, pour faire ressortir l'emblème
-const GRAND_FILL = { leon: { color: '#E6B800', opacity: 0.42 }, cornouaille: { color: '#1E46D8', opacity: 0.4 } };
+// intérieur plus transparent (la carte se lit dessous), contour de la même couleur, inchangé
+const GRAND_FILL = { leon: { color: '#E6B800', opacity: 0.24 }, cornouaille: { color: '#1E46D8', opacity: 0.22 } };
 // Contours des zones (public/territoires/zones.json, ~190 Ko) : chargés à la première utilisation
 let TERRITOIRES = null;
 let zonesPromise = null;
@@ -879,7 +881,9 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       if (!m.getLayer('gm-pins')) return;
       const st = stateRef.current;
       const vis = st.visible ? ['in', ['get', 'id'], ['literal', st.visible]] : true;
-      m.setFilter('gm-pins', ['all', vis, ['!', ['in', ['get', 'id'], ['literal', Object.keys(markers.current)]]]]);
+      const flt = ['all', vis, ['!', ['in', ['get', 'id'], ['literal', Object.keys(markers.current)]]]];
+      m.setFilter('gm-pins', flt);
+      if (m.getLayer('gm-pin-labels')) m.setFilter('gm-pin-labels', flt);
       // estompés : survol des territoires, aperçu d'un type, lieu sélectionné (mobile)
       // d'après l'état réel (un repère retiré pendant le survol laissait la classe is-popping et estompait tout)
       const popping = !!box.current?.querySelector('.gm-marker.is-pop, .gm-marker.is-available:hover');
@@ -889,6 +893,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         : st.focus ? ['case', ['in', st.focus, ['get', 'tags']], 1, 0.1]
         : st.selected && window.innerWidth < 900 ? 0.8 : 1;
       m.setPaintProperty('gm-pins', 'icon-opacity', op);
+      if (m.getLayer('gm-pin-labels')) { m.setPaintProperty('gm-pin-labels', 'icon-opacity', op); m.setPaintProperty('gm-pin-labels', 'text-opacity', op); }
     };
     m.__pinTheme = (theme) => {
       if (!m.getLayer('gm-pins')) return;
@@ -917,7 +922,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       const at = (i, f) => { const ids = Object.keys(offs[i]); return ids.length ? ['match', ['get', 'id'], ...ids.flatMap((id) => [id, ['literal', f(offs[i][id], zs[i])]]), ['literal', f([0, 0], zs[i])]] : ['literal', f([0, 0], zs[i])]; };
       const curve = (f) => ['interpolate', ['linear'], ['zoom'], ...zs.flatMap((z, i) => [z, at(i, f)])];
       m.setLayoutProperty('gm-pins', 'icon-offset', curve(([x, y], z) => [x / sizeAt(z), y / sizeAt(z)]));
-      m.setLayoutProperty('gm-pins', 'text-offset', curve(([x, y]) => [x / 12, 1.6 + y / 12]));
+      if (m.getLayer('gm-pin-labels')) m.setLayoutProperty('gm-pin-labels', 'text-offset', curve(([x, y]) => [x / 13, (theme === 'bd' ? 2.8 : 2.4) + y / 13]));
       m.__offsetMarkers?.();
       const types = [...new Set([...places.map((p) => pinType(p)), ...Object.values(FILTER_TYPE)])];
       types.forEach((t) => PIN_STATES.forEach((st) => {
@@ -931,9 +936,20 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       const zl = (m.__home?.zoom ?? 9.4) + 2;
       m.addLayer({ id: 'gm-pins', type: 'symbol', source: 'gm-places',
         layout: { 'icon-allow-overlap': true, 'icon-ignore-placement': true, 'icon-anchor': 'center', 'icon-image': '',
-          // noms des lieux en zoom rapproché, sous le pin
-          'text-field': ['step', ['zoom'], '', zl, ['get', 'name']], 'text-font': ['Rubik SemiBold'], 'text-size': 12, 'text-offset': [0, 1.6], 'text-anchor': 'top', 'text-optional': true },
-        paint: { 'text-color': '#111', 'text-halo-color': '#fff', 'text-halo-width': 1.6, 'icon-opacity-transition': { duration: 200 } } });
+        },
+        paint: { 'icon-opacity-transition': { duration: 200 } } });
+      // Noms des lieux en zoom rapproché : étiquette noire, texte blanc (même rendu que le nom au survol)
+      const tok = (n) => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+      if (!m.hasImage('gm-label-bg')) {
+        const r = 8 * 2, w = 48 * 2, hh = 32 * 2; // rayon --r-sm, image étirable (x2 pour les écrans Retina)
+        const cv = document.createElement('canvas'); cv.width = w; cv.height = hh;
+        const cx = cv.getContext('2d'); cx.fillStyle = tok('--g-900'); cx.beginPath(); cx.roundRect(0, 0, w, hh, r); cx.fill();
+        m.addImage('gm-label-bg', cx.getImageData(0, 0, w, hh), { pixelRatio: 2, stretchX: [[r, w - r]], stretchY: [[r, hh - r]], content: [8, 8, w - 8, hh - 8] });
+      }
+      m.addLayer({ id: 'gm-pin-labels', type: 'symbol', source: 'gm-places', minzoom: zl,
+        layout: { 'text-field': ['get', 'name'], 'text-font': ['Rubik SemiBold'], 'text-size': 13, 'text-anchor': 'top', 'text-offset': [0, 2], 'text-optional': true,
+          'icon-image': 'gm-label-bg', 'icon-text-fit': 'both', 'icon-text-fit-padding': [1, 8, 1, 8], 'icon-anchor': 'top', 'icon-offset': [0, 0] },
+        paint: { 'text-color': tok('--g-0'), 'icon-opacity-transition': { duration: 200 }, 'text-opacity-transition': { duration: 200 } } }, 'gm-pins');
       m.__pinTheme(stateRef.current.theme);
       m.__syncPins();
       // survol (souris) : le repère « page » prend le relais pour l'info-bulle ; toucher : sélection
@@ -1069,7 +1085,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     let m;
     const fonts = () => {
       if (!m) return false;
-      if (!m.__fonts) m.__fonts = Object.fromEntries(m.getStyle().layers.filter((l) => l.layout?.['text-font']).map((l) => [l.id, [l.layout['text-font'], l.layout['text-size']]]));
+      if (!m.__fonts) m.__fonts = Object.fromEntries(m.getStyle().layers.filter((l) => l.layout?.['text-font'] && !l.id.startsWith('gm-pin')).map((l) => [l.id, [l.layout['text-font'], l.layout['text-size']]]));
       // noms de lieux (villes, villages) : 36 % plus petits ; mers et rivières : 20 %
       const small = (v, k) => (typeof v === 'number' ? v * k : Array.isArray(v) && v[0] === 'interpolate' ? v.map((x, i) => (i > 3 && i % 2 === 1 && typeof x === 'number' ? +(x * k).toFixed(2) : x)) : v);
       Object.entries(m.__fonts).forEach(([id, [f, size]]) => {
