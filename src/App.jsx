@@ -428,8 +428,9 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
           </section>
           {!mobile && <section className="pm-slide">
           {!mobile && <h5 className="progress-sub progress-sub--types">Les types de pépites</h5>}
-          <ul className={`progress-cats ${mobile ? 'progress-cats--rings' : ''}`} aria-label="Progression par catégorie">
-            {TAGS.map((t) => {
+          <ul className="progress-cats progress-cats--rings" aria-label="Progression par catégorie">
+            {/* anneaux de progression (comme sur mobile) ; « Légendaire » retiré de l'ordinateur pour le moment */}
+            {TAGS.filter((t) => mobile || t.id !== 'legende').map((t) => {
               const all = places.filter((p) => p.tags?.includes(t.id));
               if (!all.length) return null;
               const n = all.filter((p) => visited.includes(p.id)).length;
@@ -437,15 +438,9 @@ function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, o
               return (
                 <li key={t.id} className={focus === t.id ? 'is-on' : ''} onMouseEnter={() => onFocusType?.(t.id)} onMouseLeave={() => onFocusType?.(null)}
                   onClick={mobile ? () => { const v = focus === t.id ? null : t.id; if (terr) { setTerr(null); onTerritory?.(null); } setFocus(v); onFocusType?.(v); } : undefined}>
-                  {mobile ? <>
-                    <Ring pct={c} size={58} stroke={6}><TypeIcon name={t.type} size={20} /></Ring>
-                    <span className="pm-ring-label">{t.label}</span>
-                    <b>{c} %</b>
-                  </> : <>
-                  <span className="progress-cat-label"><TypeIcon name={t.type} size={18} /> {t.label}</span>
-                  <span className="progress-bar progress-bar--sm"><span style={{ width: `${c}%` }} /></span>
+                  <Ring pct={c} size={58} stroke={6}><TypeIcon name={t.type} size={20} /></Ring>
+                  <span className="pm-ring-label">{t.label}</span>
                   <b>{c} %</b>
-                  </>}
                 </li>
               );
             })}

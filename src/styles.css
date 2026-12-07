@@ -4549,3 +4549,15 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
   .wl-stamp, .wl-ring { scale: .8; }
   .wl-dare { margin: calc(var(--sp-20) + var(--sp-8)) 0 var(--sp-24); }
 }
+
+/* Popup de progression, ordinateur : types de pépites en anneaux, comme sur mobile (4 par ligne) */
+@media (min-width: 900px) {
+  .progress-menu .progress-cats.progress-cats--rings { grid-template-columns: repeat(4, 1fr) !important; column-gap: var(--sp-8) !important; row-gap: var(--sp-12) !important; padding-top: var(--sp-4) !important; }
+  .progress-cats--rings li { display: flex; flex-direction: column; align-items: center; gap: var(--sp-4); min-height: 0; padding: var(--sp-8) var(--sp-2); border-radius: var(--r-md); cursor: pointer; transition: background .15s; }
+  .progress-cats--rings li:hover, .progress-cats--rings li.is-on { background: var(--white-a8); }
+  .progress-cats--rings .pm-ring-in { position: absolute; inset: 0; display: grid; place-items: center; }
+  .progress-cats--rings .pm-ring-in svg { display: block; margin: 0; color: var(--g-0); }
+  .progress-cats--rings .pm-ring-label { font-size: var(--fs-sm); color: var(--white-a85); text-align: center; line-height: var(--lh-tight); }
+  .progress-cats--rings li:hover .pm-ring-label { color: var(--g-0); }
+  .progress-cats--rings b { min-width: 0 !important; text-align: center !important; font-size: var(--fs-md) !important; color: var(--green-400) !important; }
+}
