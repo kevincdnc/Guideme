@@ -4652,3 +4652,31 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
   .wl-map { height: calc(var(--wl-ill-h-desk-compact) + var(--sp-12)); }
   .wl-dare { margin: calc(var(--sp-20) + var(--sp-8)) 0 var(--sp-24); }
 }
+
+/* Coche « déjà visité » sur écran tactile (iPhone) : le survol reste « collé » après un toucher et donnait un état
+   noir intermédiaire. Couleurs verrouillées pour :hover, :active et :focus ; pas d'enfoncement (scale) sur la coche.
+   Mini-cartes du carrousel alignées sur le web : la coche s'arrondit en vert avec le même rebond. */
+@media (hover: none) {
+  .pc-flag:not(.is-on), .pc-flag:not(.is-on):hover, .pc-flag:not(.is-on):active, .pc-flag:not(.is-on):focus { color: var(--g-500) !important; background: var(--g-0) !important; border-color: var(--line) !important; }
+  .pc-flag--done.is-on, .pc-flag--done.is-on:hover, .pc-flag--done.is-on:active, .pc-flag--done.is-on:focus { color: var(--g-0) !important; background: var(--flag-done) !important; border-color: transparent !important; }
+  .pc-flag--want.is-on, .pc-flag--want.is-on:hover, .pc-flag--want.is-on:active, .pc-flag--want.is-on:focus { color: var(--g-0) !important; background: var(--flag-want) !important; border-color: var(--flag-want) !important; }
+  .pc-flag:active, .place-card .pc-flag:active { transform: none !important; }
+  .pc-flag:focus { outline: none; }
+  .gm-pop-flag:not(:focus-visible) { outline: none; }
+  .gm-tip { display: none !important; }
+}
+@media (max-width: 899px) {
+  .rail-wrap .rail .place-card .pc-flag--done { transition: border-radius .22s cubic-bezier(.3,.7,.3,1), background-color .18s ease, border-color .18s ease !important; }
+  .rail-wrap .rail .place-card .pc-flag--done.is-on { border-radius: 50% !important; }
+}
+
+/* Filtres : même en-tête sur mobile et sur ordinateur. Titre, « Effacer les filtres » (gris, demi-gras, souligné
+   discret ; caché tant qu'aucun filtre n'est choisi) et croix ronde de fermeture à droite. */
+.mfilters .mf-clear, .mfilters .mf-clear:not(:disabled) { font-weight: var(--fw-semibold) !important; color: var(--g-500) !important; text-decoration: underline; text-decoration-color: var(--g-300) !important; text-underline-offset: 3px; opacity: 1; transition: opacity .2s, color .15s; }
+.mfilters .mf-clear:not(:disabled):hover { color: var(--g-900) !important; text-decoration-color: currentColor !important; }
+.mfilters .mf-clear:disabled { opacity: 0 !important; visibility: hidden; }
+@media (max-width: 899px) {
+  .mfilters .mf-head { grid-template-columns: 1fr auto 40px !important; gap: var(--sp-12); padding-right: var(--sp-12) !important; }
+  .mfilters .mf-close { width: 40px; height: 40px; border-radius: 50%; background: var(--g-0); border: 1px solid var(--line-2); color: var(--g-900); display: grid; place-items: center; }
+  .mfilters .mf-close:active { background: var(--g-100); }
+}

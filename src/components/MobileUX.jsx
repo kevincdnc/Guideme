@@ -262,11 +262,10 @@ export function FiltersPage({ tag, zone, types, prots, actives, count, visitedCo
       <header className="mf-head">
         <h2>Filtrer</h2>
         <button className="mf-clear" onClick={onClear} disabled={!actives.length}>Effacer les filtres</button>
-        {panel && <button className="mf-close" onClick={leave} aria-label="Fermer les filtres"><Icon name="close" size={18} stroke={2.4} /></button>}
+        <button className="mf-close" onClick={leave} aria-label="Fermer les filtres"><Icon name="close" size={18} stroke={2.4} /></button>
       </header>
       <div className="mf-body">
-        {/* Ordinateur : pas de filtres actifs en tête, ils sont déjà cochés dans la liste et visibles sur la carte */}
-        {!panel && actives.length > 0 && <div className="mf-actives">{actives.map((f) => <ActiveChip key={f.key} f={f} />)}</div>}
+        {/* pas de filtres actifs en tête (ordinateur comme mobile) : ils sont déjà sélectionnés (en noir) dans la liste */}
         {full && <p className="mf-max">{MAX_FILTERS} filtres maximum : retire un filtre pour en choisir un autre.</p>}
         {/* Mes listes : to-do et déjà visités, en tags compacts */}
         <h3 className="mf-label">Mes listes</h3>
