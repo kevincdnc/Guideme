@@ -40,6 +40,11 @@
   --y-500: #ffb900;
   --y-700: #b98200;
   --y-900: #6b4b00;
+  /* Médailles « Ce qui le rend unique » : palette illustrative (hors gamme produit), une teinte par niveau :
+     médaille (base), label et bord (deep), lien (ink), fond (tint) */
+  --medal-or: #f5c13d; --medal-or-deep: #a87a10; --medal-or-ink: #7d5608; --medal-or-tint: #fff4d8;
+  --medal-argent: #dde3ea; --medal-argent-deep: #7b8696; --medal-argent-ink: #4b5565; --medal-argent-tint: #eef1f5;
+  --medal-bronze: #e39058; --medal-bronze-deep: #b8622d; --medal-bronze-ink: #7c3f17; --medal-bronze-tint: #fbeadd;
   --green-50: #f2faf4;
   --green-100: #d8eedf;
   --green-400: #4ade80;
@@ -2653,11 +2658,11 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
 /* ===== Drapeaux presque carrés des pays de Cornouaille : affichés en entier, sans cadre ajouté ===== */
 
 /* ===== Records : version « jeu » — texte à gauche, médaille en tuile 3D à droite (comme les pins) ===== */
-.uniq-item { --m1: var(--y-400); --m2: var(--y-600); --m3: var(--y-700); --tint: var(--y-50); --ink-m: var(--y-900);
+.uniq-item { --m1: var(--medal-or); --m2: var(--medal-or-deep); --m3: var(--medal-or-deep); --tint: var(--medal-or-tint); --ink-m: var(--medal-or-ink);
   position: relative; align-items: center !important;
   border: 1px solid color-mix(in srgb, var(--m2) 35%, transparent) !important; }
-.uniq--argent { --m1: var(--g-100); --m2: var(--g-400); --m3: var(--g-500); --tint: var(--g-100); --ink-m: var(--g-600); }
-.uniq--bronze { --m1: var(--y-500); --m2: var(--y-700); --m3: var(--y-900); --tint: var(--g-200); --ink-m: var(--y-900); }
+.uniq--argent { --m1: var(--medal-argent); --m2: var(--medal-argent-deep); --m3: var(--medal-argent-deep); --tint: var(--medal-argent-tint); --ink-m: var(--medal-argent-ink); }
+.uniq--bronze { --m1: var(--medal-bronze); --m2: var(--medal-bronze-deep); --m3: var(--medal-bronze-deep); --tint: var(--medal-bronze-tint); --ink-m: var(--medal-bronze-ink); }
 .uniq-body .uniq-tag { display: inline-flex; align-items: center; gap: var(--sp-4); font-family: var(--font-brand) !important; font-weight: var(--fw-regular) !important; }
 .uniq-body em { color: var(--ink-3); }
 .uniq-link { display: inline-flex; align-items: center; gap: 1px; margin-left: var(--sp-6); padding: 0; border: 0; background: none; cursor: pointer; font: inherit; font-weight: var(--fw-bold); color: var(--ink-m); text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--ink-m) 35%, transparent); text-underline-offset: 3px; white-space: nowrap; }
@@ -2670,21 +2675,15 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
 /* Étincelles */
 .uniq-spark { position: absolute; width: 10px; height: 10px; clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%); animation: uniqSpark 2.4s ease-in-out infinite; }
 .uniq-spark--b { animation-delay: 1.2s; }
-.uniq--argent .uniq-spark { background: var(--g-300); }
 @keyframes uniqSpark { 0%, 100% { transform: scale(.4) rotate(0); opacity: .2; } 50% { transform: scale(1) rotate(45deg); opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .uniq-spark { animation: none; } }
 @media (max-width: 560px) { .uniq-item { flex-wrap: nowrap !important; } }
 .uniq-spark { background: var(--m2); }
 /* Records : niveau écrit directement en couleur (police du logo), médaille façon pin BD */
 .uniq-body .uniq-tag { box-shadow: none !important; text-shadow: none !important; letter-spacing: var(--ls-caps) !important; }
-.uniq--or .uniq-tag, .uniq-item:not(.uniq--argent):not(.uniq--bronze) .uniq-tag { color: var(--y-700) !important; }
 .uniq-medal { place-items: center; }
 .uniq-medal-tile { border-radius: 50%; transform: rotate(-6deg); background: var(--m1); border: 2.5px solid var(--g-900); box-shadow: 3px 3px 0 var(--g-900); color: var(--g-900); }
 .uniq-medal-tile svg { filter: none; }
-.uniq--or .uniq-medal-tile { background: var(--y-500); }
-.uniq--argent .uniq-medal-tile { background: var(--g-200); color: var(--g-900); }
-.uniq--argent .uniq-medal-tile svg { filter: none; }
-.uniq--bronze .uniq-medal-tile { background: var(--y-700); }
 .uniq-item:hover .uniq-medal-tile { transform: rotate(8deg) scale(1.08); box-shadow: 4px 4px 0 var(--g-900); }
 .uniq-item { min-height: 128px; padding: var(--sp-24) var(--sp-24) var(--sp-24) var(--sp-24) !important; gap: var(--sp-24) !important; }
 .uniq-body { gap: var(--sp-8) !important; }
@@ -2706,11 +2705,8 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
 .uniq-medal { width: 50px; height: 50px; }
 .uniq-medal-tile { width: 44px; height: 44px; }
 .uniq-medal-tile svg circle { fill: var(--g-0); }
-.uniq-body .uniq-tag { border: 0 !important; border-radius: var(--r-xs) !important; font-size: var(--fs-micro) !important; color: var(--g-0) !important; background: var(--y-600) !important; }
-.uniq--argent .uniq-tag { background: var(--g-500) !important; color: var(--g-0) !important; }
-.uniq--bronze .uniq-tag { background: var(--y-700) !important; color: var(--g-0) !important; }
+.uniq-body .uniq-tag { border: 0 !important; border-radius: var(--r-xs) !important; font-size: var(--fs-micro) !important; color: var(--g-0) !important; background: var(--m2) !important; }
 @media (max-width: 560px) { .uniq-medal { width: 44px; height: 44px; } .uniq-medal-tile { width: 40px; height: 40px; } }
-.uniq--or .uniq-tag, .uniq-item:not(.uniq--argent):not(.uniq--bronze) .uniq-body .uniq-tag { color: var(--g-0) !important; }
 /* Records : tag plus haut, plus d'air sous le tag, titre et description rapprochés ; carte discrète (sans tranche en bas) */
 .uniq-body .uniq-tag { padding: var(--sp-6) var(--sp-8) var(--sp-4) !important; margin-bottom: var(--sp-6) !important; }
 .uniq-body em { margin-top: calc(var(--sp-4) * -1) !important; }
