@@ -1,7 +1,8 @@
 // Test de parcours : les coches « visité » et « to-do » doivent se refléter partout
 // (jauge de la carte, Mon compte, stockage) et survivre à un rechargement.
 //   node qa/journey.cjs        (le site doit tourner : npx vite preview --port 4179)
-const { chromium, devices } = require('playwright');
+const { devices } = require('playwright');
+const { launch } = require('./browser.cjs');
 const URL = process.env.QA_URL || 'http://localhost:4179/Guideme/';
 
 const V = '.visit-btn:visible';
@@ -74,7 +75,7 @@ async function migration(b) {
 }
 
 (async () => {
-  const b = await chromium.launch();
+  const b = await launch();
   await migration(b);
   await run(b, 'd', { viewport: { width: 1440, height: 900 } });
   await run(b, 'm', { ...devices['iPhone 13'], deviceScaleFactor: 1 });

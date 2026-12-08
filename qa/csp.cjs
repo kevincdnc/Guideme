@@ -1,19 +1,21 @@
 // Vérifie que la politique de sécurité (CSP) ne bloque rien : carte, fiche avec vidéo, photo en grand,
 // page fiche prérendue, sur ordinateur et téléphone. Échoue au premier blocage relevé.
 // Usage : npm run build && npx vite preview --port 4179 --strictPort, puis node qa/csp.cjs
-const { chromium, devices } = require('playwright');
+const { devices } = require('playwright');
+const { launch } = require('./browser.cjs');
 const BASE = process.env.QA_URL || 'http://localhost:4179/Guideme/';
 
 (async () => {
-  const b = await chromium.launch();
+  const b = await launch();
   const issues = [];
   for (const [label, opts] of [['ordinateur', { viewport: { width: 1440, height: 900 } }], ['téléphone', devices['iPhone 13']]]) {
     const c = await b.newContext(opts);
     await c.addInitScript(() => { try { localStorage.setItem('guideme:started', '1'); localStorage.setItem('guideme:intro-seen', '1'); } catch (e) { /* */ } });
     const q = await c.newPage();
     q.on('console', (m) => { if (/Content Security Policy|Refused to/i.test(m.text())) issues.push(`${label} : ${m.text().slice(0, 220)}`); });
-    // (« turnstile » : erreur interne du lecteur Vimeo quand son anti-robot est injoignable, hors de notre page)
-    q.on('pageerror', (e) => { if (!/turnstile/.test(e.message)) issues.push(`${label} : erreur ${e.message}`); });
+    // erreurs de notre code seulement (les lecteurs vidéo intégrés ont leurs propres erreurs, hors de notre page)
+    const host = new URL(BASE).host;
+    q.on('pageerror', (e) => { if (String(e.stack || '').includes(host)) issues.push(`${label} : erreur ${e.message}`); });
     await q.goto(`${BASE}?snapshot=1`);
     await q.waitForFunction(() => window.__gmMapReady, null, { timeout: 30000 });
     await q.waitForTimeout(1500);

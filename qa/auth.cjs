@@ -1,10 +1,11 @@
 // Comptes (mode test ?dev=1, comptes simulés sur l'appareil) : connexion par code, prénom, fusion de la
 // progression, déconnexion ; sans mode test ni comptes configurés, l'avatar garde son menu habituel.
-const { chromium, devices } = require('playwright');
+const { devices } = require('playwright');
+const { launch } = require('./browser.cjs');
 const URL = process.env.QA_URL || 'http://localhost:4179/Guideme/';
 const SHOT = process.env.QA_SHOTS; // dossier où enregistrer les captures des écrans de connexion
 (async () => {
-  const b = await chromium.launch(); let ko = 0;
+  const b = await launch(); let ko = 0;
   const ok = (n, c, d = '') => { if (!c) ko++; console.log(`${c ? '✓' : '✗'} ${n}${d ? ` (${d})` : ''}`); };
   for (const [dev, opts] of [['d', { viewport: { width: 1440, height: 900 } }], ['m', { ...devices['iPhone 13'] }]]) {
     console.log(`\n— ${dev === 'd' ? 'Ordinateur' : 'Mobile'}`);

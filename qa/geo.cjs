@@ -1,8 +1,8 @@
 // Géolocalisation : bouton « Me localiser », réglage « Ma position » de Mon compte, mode test (?dev=1).
-const { chromium } = require('playwright');
+const { launch } = require('./browser.cjs');
 const URL = process.env.QA_URL || 'http://localhost:4179/Guideme/';
 (async () => {
-  const b = await chromium.launch(); let ko = 0;
+  const b = await launch(); let ko = 0;
   const ok = (n, c) => { if (!c) ko++; console.log(`${c ? '✓' : '✗'} ${n}`); };
   const c = await b.newContext({ viewport: { width: 1440, height: 900 }, permissions: ['geolocation'], geolocation: { latitude: 48.04, longitude: -4.7 } });
   await c.addInitScript(() => localStorage.setItem('guideme:intro-seen', '1'));
