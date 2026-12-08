@@ -8,6 +8,7 @@ import { sized } from '../lib/img.js';
 import { setApp, closeMapPops } from '../state/index.js';
 import { PLACES, TAGS, REGIONS, GRANDS_PAYS } from '../data/placesLight.js';
 import { TerritoryTile, TerritoryFlag } from './Territory.jsx';
+import Ring from './Ring.jsx';
 
 // Jauge de conquête de la barre noire et sa pop-over (ordinateur) / son volet (mobile), et la fenêtre « Toutes les pépites ».
 // Contour du bloc de progression : la jauge fait le tour du bloc (comme l'ancien anneau, en rectangle)
@@ -38,20 +39,8 @@ function ProgressOutline({ pct, radius = 8 }) {
 
 // Progression : part des lieux du Finistère déjà visités. Apparaît au premier lieu coché.
 // Anneau de progression (style « activité » iOS) : piste discrète, arc vert, contenu au centre
-function Ring({ pct = 0, size = 64, stroke = 6, children }) {
-  const r = (size - stroke) / 2;
-  const c = 2 * Math.PI * r;
-  return (
-    <span className="pm-ring" style={{ width: size, height: size }}>
-      <svg viewBox={`0 0 ${size} ${size}`} width={size} height={size} aria-hidden="true">
-        <circle cx={size / 2} cy={size / 2} r={r} fill="none" stroke="rgba(255,255,255,.12)" strokeWidth={stroke} />
-        <circle cx={size / 2} cy={size / 2} r={r} fill="none" stroke="#22c55e" strokeWidth={stroke} strokeLinecap="round"
-          strokeDasharray={`${(Math.max(pct, pct > 0 ? 2 : 0) / 100) * c} ${c}`} transform={`rotate(-90 ${size / 2} ${size / 2})`} />
-      </svg>
-      <span className="pm-ring-in">{children}</span>
-    </span>
-  );
-}
+// Anneaux de la popup : couleurs fixes (fond sombre)
+const PmRing = (props) => <Ring cls="pm-ring" size={64} track="rgba(255,255,255,.12)" arc="#22c55e" {...props} />;
 
 export default function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, onFocusType, onHoverPays, onTodo }) {
   const [open, setOpen] = useState(false);
@@ -150,7 +139,7 @@ export default function ProgressFlag({ visited, onPick, onAccount, onTerritory, 
               return (
                 <li key={t.id} className={focus === t.id ? 'is-on' : ''}>
                   <button onClick={() => { const v = focus === t.id ? null : t.id; if (terr) { setTerr(null); onTerritory?.(null); } setFocus(v); onFocusType?.(v); }} aria-pressed={focus === t.id}>
-                    <Ring pct={c} size={54} stroke={5}><TypeIcon name={t.type} size={20} /></Ring>
+                    <PmRing pct={c} size={54} stroke={5}><TypeIcon name={t.type} size={20} /></PmRing>
                     <span className="pm-ring-label">{t.label}</span>
                     <b>{c} %</b>
                   </button>
@@ -160,7 +149,7 @@ export default function ProgressFlag({ visited, onPick, onAccount, onTerritory, 
             return (
               <div className="pm-game">
                 <div className="pm-hero">
-                  <Ring pct={pct} size={58} stroke={6}><b>{pct}<small>%</small></b></Ring>
+                  <PmRing pct={pct} size={58} stroke={6}><b>{pct}<small>%</small></b></PmRing>
                   <div className="pm-hero-txt">
                     <strong>Ma conquête<br />du bout du monde</strong>
                     <span><b>{done.length}</b> pépite{done.length > 1 ? 's' : ''} visitée{done.length > 1 ? 's' : ''} sur {places.length}</span>
@@ -256,7 +245,7 @@ export default function ProgressFlag({ visited, onPick, onAccount, onTerritory, 
               return (
                 <li key={t.id} className={focus === t.id ? 'is-on' : ''} onMouseEnter={() => onFocusType?.(t.id)} onMouseLeave={() => onFocusType?.(null)}
                   onClick={mobile ? () => { const v = focus === t.id ? null : t.id; if (terr) { setTerr(null); onTerritory?.(null); } setFocus(v); onFocusType?.(v); } : undefined}>
-                  <Ring pct={c} size={58} stroke={6}><TypeIcon name={t.type} size={20} /></Ring>
+                  <PmRing pct={c} size={58} stroke={6}><TypeIcon name={t.type} size={20} /></PmRing>
                   <span className="pm-ring-label">{t.label}</span>
                   <b>{c} %</b>
                 </li>

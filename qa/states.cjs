@@ -23,6 +23,12 @@ localStorage.setItem('guideme:visited',${JSON.stringify(JSON.stringify(VISITED))
 const DENIED = `try{const q=navigator.permissions.query.bind(navigator.permissions);navigator.permissions.query=(d)=>d&&d.name==='geolocation'?Promise.resolve({state:'denied',onchange:null,addEventListener(){},removeEventListener(){}}):q(d);}catch(e){}`;
 
 const settle = (q, ms = 700) => q.waitForTimeout(ms);
+// Carte prête puis immobile (fin des recentrages animés) : sinon le zoom capturé dépend de l'instant
+async function mapStill(q) {
+  await q.waitForFunction(() => window.__gmMapReady, null, { timeout: 20000 });
+  await q.waitForTimeout(150);
+  await q.waitForFunction(() => !window.__gmMap.isMoving() && !window.__gmMap.isEasing(), null, { timeout: 10000 }).catch(() => {});
+}
 const ficheScroller = () => [...document.querySelectorAll('*')].find((x) => x.closest('.guide, .panel, .sheet') && x.scrollHeight > x.clientHeight + 200 && /auto|scroll/.test(getComputedStyle(x).overflowY));
 
 async function openAccount(q, tab) {
@@ -85,7 +91,7 @@ const STATES = [
     await settle(q, 900);
   }],
   // Progression
-  ['progression', async (q) => { await q.click('.progress-btn'); await settle(q, 900); }, { core: true }],
+  ['progression', async (q) => { await mapStill(q); await q.click('.progress-btn'); await settle(q, 900); await mapStill(q); }, { core: true }],
   ['progression-2', async (q) => { await q.click('.progress-btn'); await settle(q, 900); await q.locator('.pm-pager button').nth(1).click(); await settle(q, 900); }, { only: 'm' }],
   ['pepites', async (q) => { await q.click('.progress-btn'); await settle(q, 900); await q.click('.progress-toggle'); await settle(q, 1000); }, { only: 'd' }],
   // Profil et Mon compte

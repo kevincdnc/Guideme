@@ -4,6 +4,9 @@ import { TYPE_ICONS } from '../../data/typeIcons.js';
 import { MEDAL_SVG, PIN_ICONS, PIN_COLOR, pinType } from './theme.js';
 import { PIN_PATH, LOCK, CHECK_SVG, esc, thumbOf, STAR_SVG } from './pins.js';
 
+// Hauteur mesurée de la bulle de chaque repère (pour savoir s'il faut l'ouvrir vers le bas)
+const popHeight = new WeakMap();
+
 // Bulle d'un repère (survol / toucher) : contenu HTML, actions visité / to-do, styles recopiés pour l'ouverture par programme.
 // Info-bulle : type du lieu, même pictogramme que les tags (pastille noire qui s'ouvre au survol)
 export function popTypeHtml(place) {
@@ -89,7 +92,7 @@ export function markerEl(place, onSelect, onToggleVisited, onToggleWanted, onOpe
     // place nécessaire au-dessus = hauteur réelle de l'info-bulle (mesurée une fois) + marge ; sinon dessous
     const map = el.closest('.map')?.getBoundingClientRect();
     const r = el.getBoundingClientRect();
-    const need = (el.__popH || 500) + 24;
+    const need = (popHeight.get(el) || 500) + 24;
     const above = r.bottom - (map?.top || 0) - 40, below = (map?.bottom || window.innerHeight) - r.bottom;
     // mobile : le lieu est recentré à chaque sélection, la pop-over a toujours la place au-dessus
     // déjà ouverte (sélection) : la pop-over garde sa place, elle ne saute pas au survol
@@ -110,7 +113,7 @@ export function markerEl(place, onSelect, onToggleVisited, onToggleWanted, onOpe
       }
     }
     requestAnimationFrame(() => {
-      const l = el.querySelector('.gm-marker-label'); const h = l?.getBoundingClientRect().height; if (h > 200) el.__popH = h;
+      const l = el.querySelector('.gm-marker-label'); const h = l?.getBoundingClientRect().height; if (h > 200) popHeight.set(el, h);
       // titre : toujours sur une ligne (on réduit la taille seulement si le nom est très long)
       const t = el.querySelector('.gm-pop-name');
       if (t) {

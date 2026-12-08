@@ -25,7 +25,7 @@ const OUT = WIDE ? ['account-map-wide.webp', 'accountMapWide.json'] : ['account-
   await p.goto(URL);
   await p.waitForFunction(() => window.__gmMap && window.__gmMapReady, null, { timeout: 60000 });
   await p.waitForTimeout(1500);
-  const home = await p.evaluate(() => { const m = window.__gmMap; return { center: m.__home.center.toArray(), zoom: m.__home.zoom }; });
+  const home = await p.evaluate(() => { const h = window.__gmState.home; return { center: h.center.toArray(), zoom: h.zoom }; });
   await p.evaluate(({ WIDE, C0, ...h }) => {
     const m = window.__gmMap; m.stop();
     m.jumpTo({ center: WIDE ? [(C0.west + C0.east) / 2, (C0.north + C0.south) / 2] : h.center, zoom: h.zoom - (WIDE ? 0.35 : 0), padding: { top: 0, right: 0, bottom: 0, left: 0 } });

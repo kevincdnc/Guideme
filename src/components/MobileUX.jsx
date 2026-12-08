@@ -206,7 +206,7 @@ export function TerrPicker({ zone, onZone, sm = false }) {
   useLayoutEffect(() => {
     const el = open && famRefs.current[open.id];
     if (el) setAx(el.offsetLeft + Math.min(el.offsetWidth / 2, 28) - 6);
-  }, [open?.id]);
+  }, [open?.id]); // eslint-disable-line react-hooks/exhaustive-deps -- recalcul seulement quand la famille ouverte change
   const cls = `tag ${sm ? 'tag--sm ' : ''}tag--zone`;
   return (
     <div className="terr-pick">

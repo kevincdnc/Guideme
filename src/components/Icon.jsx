@@ -91,7 +91,11 @@ const PATHS = {
   lighthouse: (<><path d="M10 4.5h4v3.5h-4z" /><path d="M10.5 4.5Q12 2.2 13.5 4.5" /><path d="M8 9h8" /><path d="M9.3 9.5L8.4 20h7.2l-.9-10.5" /><path d="M8.9 14.5h6.2" /><path d="M6 20.5h12" /><path d="M16.5 5.2l3.5-1.4M16.5 7.3l3.5 1.4M7.5 5.2L4 3.8M7.5 7.3L4 8.7" /></>),
 };
 
-export default function Icon({ name, size = 20, stroke = 2, className, style }) {
+// Orientation d'une icône dessinée vers la droite (chevron) : gauche, haut, bas
+const TURN = { left: 'rotate(180deg)', up: 'rotate(-90deg)', down: 'rotate(90deg)' };
+
+export default function Icon({ name, size = 20, stroke = 2, className, style, dir }) {
+  if (dir) style = { ...style, transform: TURN[dir] };
   return (
     <svg
       viewBox="0 0 24 24"

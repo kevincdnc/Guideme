@@ -10,6 +10,7 @@ import { sized } from '../lib/img.js';
 import { ACCOUNT_MAP_WIDE, mapPoint } from '../lib/accountMap.js';
 import { renderShareImage, SHARE_FORMATS } from '../lib/shareImage.js';
 import { isDev, usePref, setPref, onChange, useAuth, signOut, AUTH_CONFIGURED } from '../state/index.js';
+import Ring from './Ring.jsx';
 const Auth = lazy(() => import('./Auth.jsx'));
 
 // Interrupteur (toggle) : réglages
@@ -68,19 +69,7 @@ const BASE = import.meta.env.BASE_URL;
 const SITE = () => `${location.origin}${BASE}`;
 
 // Anneau de progression (même dessin que la popup de progression, version claire)
-function Ring({ pct = 0, size = 72, stroke = 6, children }) {
-  const r = (size - stroke) / 2; const L = 2 * Math.PI * r;
-  return (
-    <span className="acc-ring" style={{ width: size, height: size }}>
-      <svg viewBox={`0 0 ${size} ${size}`} width={size} height={size} aria-hidden="true">
-        <circle cx={size / 2} cy={size / 2} r={r} fill="none" className="acc-ring-track" strokeWidth={stroke} />
-        <circle cx={size / 2} cy={size / 2} r={r} fill="none" className="acc-ring-arc" strokeWidth={stroke} strokeLinecap="round"
-          strokeDasharray={`${(Math.max(pct, pct > 0 ? 2 : 0) / 100) * L} ${L}`} transform={`rotate(-90 ${size / 2} ${size / 2})`} />
-      </svg>
-      <span className="acc-ring-in">{children}</span>
-    </span>
-  );
-}
+const AccRing = (props) => <Ring cls="acc-ring" size={72} {...props} />;
 
 const Pencil = () => <svg className="acc-pencil" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z" /><path d="M13.5 6.5l4 4" /></svg>;
 
@@ -108,7 +97,7 @@ function Conquest({ places, done, todo, visited, onShare }) {
         <section className="acc-hero">
           <span className="acc-hero-herm" aria-hidden="true"><Icon name="hermine" size={120} /></span>
           <span className="acc-kicker">Ma conquête du Penn‑ar‑Bed</span>
-          <Ring pct={pct} size={208} stroke={14}><img className="acc-hero-flag" src={`${BASE}territoires/finistere.svg`} alt="" /><b className="acc-hero-pct">{pct}<small>%</small></b></Ring>
+          <AccRing pct={pct} size={208} stroke={14}><img className="acc-hero-flag" src={`${BASE}territoires/finistere.svg`} alt="" /><b className="acc-hero-pct">{pct}<small>%</small></b></AccRing>
           <div className="acc-hero-txt">
             <strong>du Finistère conquis</strong>
             <span><em>{done.length}</em> pépite{done.length > 1 ? 's' : ''} visitée{done.length > 1 ? 's' : ''} sur {places.length}</span>

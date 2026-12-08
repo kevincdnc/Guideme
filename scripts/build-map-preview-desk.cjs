@@ -22,7 +22,7 @@ const W = 2560; const H = 1440; // zone couverte (écrans larges compris)
   await p.waitForFunction(() => window.__gmMap && window.__gmMapReady, null, { timeout: 60000 });
   await p.waitForTimeout(1500);
   // vue d'ouverture (100 %) d'un écran de 1440 × 900 : même centre et même zoom sur un canevas plus grand
-  const home = await p.evaluate(() => { const m = window.__gmMap; return { center: m.__home.center.toArray(), zoom: m.__home.zoom }; });
+  const home = await p.evaluate(() => { const h = window.__gmState.home; return { center: h.center.toArray(), zoom: h.zoom }; });
   await p.setViewportSize({ width: W, height: H });
   await p.evaluate((h) => { const m = window.__gmMap; m.setMaxBounds(null); m.setMinZoom(0); m.resize(); m.stop(); m.jumpTo({ center: h.center, zoom: h.zoom, padding: { top: 0, right: 0, bottom: 0, left: 0 } });
     // relief : la vraie carte ne l'affiche que 1,5 s après son ouverture
