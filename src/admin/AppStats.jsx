@@ -7,7 +7,7 @@ import { createClient } from '@supabase/supabase-js';
 import { getPlace } from '../data/placesLight.js';
 import './appstats.css';
 
-const SB_URL = import.meta.env.VITE_SUPABASE_URL;
+import { SUPABASE_URL as SB_URL } from '../lib/supabaseUrl.js';
 const SB_KEY = import.meta.env.VITE_SUPABASE_ANON_KEY;
 const BASE = import.meta.env.BASE_URL;
 const PERIODS = [7, 30, 90];

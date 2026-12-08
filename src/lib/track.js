@@ -10,7 +10,7 @@
 // Rien n'est envoyé : sans Supabase configuré, en mode test (?dev=1), depuis un navigateur automatisé
 // (robots, tests) ou depuis le navigateur de l'administrateur (marqué à l'ouverture du Studio).
 
-const URL_ = import.meta.env.VITE_SUPABASE_URL;
+import { SUPABASE_URL as URL_ } from './supabaseUrl.js';
 const KEY = import.meta.env.VITE_SUPABASE_ANON_KEY;
 const BASE = import.meta.env.BASE_URL;
 import { NO_TRACK_KEY } from './trackKey.js';

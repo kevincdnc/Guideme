@@ -5,7 +5,7 @@ import { isDev } from './prefs.js';
 // Le fournisseur (Supabase) n'est chargé qu'au besoin : la carte n'attend jamais la connexion.
 // Configuration (npm run build) : VITE_SUPABASE_URL et VITE_SUPABASE_ANON_KEY (clé publique du projet).
 //   status : 'guest' (pas connecté) | 'signed' (connecté) ; user : { id, email, name, avatar }
-const URL = import.meta.env.VITE_SUPABASE_URL;
+import { SUPABASE_URL as URL } from '../lib/supabaseUrl.js';
 const KEY = import.meta.env.VITE_SUPABASE_ANON_KEY;
 export const AUTH_CONFIGURED = !!(URL && KEY);
 
