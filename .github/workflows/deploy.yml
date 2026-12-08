@@ -44,6 +44,8 @@ jobs:
       # Parcours dans un vrai navigateur : visité / to-do, connexion, position, politique de sécurité (CSP)
       - name: Tests navigateur
         env:
+          # même adresse de base que le build (sinon le serveur de test sert les fichiers au mauvais endroit)
+          GUIDEME_BASE: ${{ vars.GUIDEME_SITE && '/' || '' }}
           QA_URL: http://localhost:4179${{ vars.GUIDEME_SITE && '/' || '/Guideme/' }}
         run: |
           npm i --no-save playwright@1.63.0
