@@ -1,0 +1,212 @@
+/* Jetons du design system */
+
+/* ── Jetons ── */
+/* ================= PALETTE GuideMe (source unique des couleurs) =================
+   Gris chauds g-0 → g-900 · Marque (jaune, absorbe l'ancien orange) · Visité (vert) · Primaire (bleu) · Erreur (rouge)
+   Transparences : encre (ink-a*) et blanc (white-a*). Ne pas écrire de couleur en dur ailleurs. */
+:root {
+  /* Tailles de texte */
+  --fs-micro: 9px;
+  --fs-xs: 11px;
+  --fs-sm: 12px;
+  --fs-md: 13px;
+  --fs-base: 14px;
+  --fs-lg: 16px;
+  --fs-xl: 18px;
+  --fs-2xl: 20px;
+  --fs-3xl: 24px;
+  --fs-4xl: 28px;
+  --fs-5xl: 32px;
+  --fs-6xl: 40px;
+  --fs-7xl: 56px;
+  /* Interlignage */
+  --lh-none: 1;
+  --lh-tight: 1.2;
+  --lh-snug: 1.35;
+  --lh-normal: 1.5;
+  --lh-loose: 1.65;
+  /* Graisses */
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+  --fw-black: 800;
+  /* Espacement des lettres */
+  --ls-tight: -0.02em;
+  --ls-snug: -0.01em;
+  --ls-wide: 0.04em;
+  --ls-caps: 0.08em;
+  /* Espacements (grille de 4 px, + 2 et 6 pour les petits détails) */
+  --sp-2: 2px;
+  --sp-4: 4px;
+  --sp-6: 6px;
+  --sp-8: 8px;
+  --sp-12: 12px;
+  --sp-16: 16px;
+  --sp-20: 20px;
+  --sp-24: 24px;
+  --sp-32: 32px;
+  --sp-40: 40px;
+  --sp-48: 48px;
+  --sp-64: 64px;
+  --sp-80: 80px;
+  /* Rayons */
+  --r-2xs: 2px;
+  --r-xs: 4px;
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 16px;
+  --r-xl: 24px;
+  --r-round: 999px;
+  /* Ombres */
+  --shadow-sm: 0 1px 3px var(--ink-a8);
+  --shadow-md: 0 4px 14px var(--ink-a8), 0 1px 3px var(--ink-a4);
+  --shadow-lg: 0 16px 40px var(--ink-a14), 0 2px 8px var(--ink-a4);
+  --tag-h: 40px;
+  --tag-fs: 14px;
+  --tag-r: var(--r-sm);
+  --g-0: #ffffff;
+  --g-50: #fbfaf6;
+  --g-100: #f5f4ef;
+  --g-200: #ebe9e3;
+  --g-300: #d6d3cc;
+  --g-400: #a3a09a;
+  --g-500: #79766f;
+  --g-600: #57544e;
+  --g-700: #403e3a;
+  --g-800: #262522;
+  --g-900: #111111;
+  --y-50: #fff8e0;
+  --y-100: #ffefb8;
+  --y-200: #ffe28a;
+  --y-500: #ffb900;
+  --y-700: #c27c00;
+  /* jaune des textes et icônes sur fond clair : ambre vif, 3,4:1 sur blanc (textes gras et icônes) */
+  --y-900: #6b4b00;
+  --y-solid: #f0a000;
+  /* jaune plein sous texte blanc (tag « Ma to-do list » actif) : un cran plus foncé que --y-500 */
+  /* Onglets de section de la fiche (Le récit, Dates clés…) */
+  --nav-chip-h: 38px;
+  /* Médailles (bloc « Ce qui le rend unique ») : palette illustrative hors gamme produit, reprise de la version d'origine.
+     Par niveau : médaille, halo, bord, label, nuance foncée, lien, fond */
+  --medal-or: #ffb900;
+  --medal-or-glow: #ffc52e;
+  --medal-or-edge: #e0a100;
+  --medal-or-label: #e0a100;
+  --medal-or-deep: #b86e00;
+  --medal-or-ink: #8a4b05;
+  --medal-or-tint: #fff3d6;
+  --medal-argent: #dfe3e8;
+  --medal-argent-glow: #eef0f3;
+  --medal-argent-edge: #a9b0bb;
+  --medal-argent-label: #7b8492;
+  --medal-argent-deep: #6b7380;
+  --medal-argent-ink: #4b5563;
+  --medal-argent-tint: #f1f2f5;
+  --medal-bronze: #e0874a;
+  --medal-bronze-glow: #f2a56b;
+  --medal-bronze-edge: #c9682e;
+  --medal-bronze-label: #c0622a;
+  --medal-bronze-deep: #8a4019;
+  --medal-bronze-ink: #7c3f17;
+  --medal-bronze-tint: #fbe9dc;
+  /* Parchemin (Légendes & contes dans la fiche, étape « Découvre » de l'accueil) */
+  --wl-map-zoom: 1.3;
+  /* accueil, étape 1 : agrandissement de la carte (tout le Finistère visible) */
+  --wl-ill-h: 56px;
+  --wl-ill-h-small: 40px;
+  --wl-ill-h-desk: 80px;
+  --wl-ill-h-desk-compact: 64px;
+  /* accueil : hauteur des illustrations des étapes */
+  --lg-paper: #f7f1e4;
+  --lg-ink: #3b2f22;
+  --lg-line: #e6dcc6;
+  --lg-accent: #9a6b2f;
+  /* Carte, thème icône : couleur de la mer (aussi dans src/data/map-style.json, couche « water ») */
+  --map-sea: #4c87e6;
+  --green-50: #f2faf4;
+  --green-100: #d8eedf;
+  --green-400: #4ade80;
+  --green-500: #16a34a;
+  --green-700: #15803d;
+  --blue-50: #eaf2ff;
+  --blue-100: #d6e6ff;
+  --blue-500: #0a6cff;
+  --blue-600: #0058e6;
+  --blue-700: #0051c7;
+  --blue-900: #0f2a4a;
+  --red-50: #fef2f2;
+  --red-200: #fecaca;
+  --red-500: #dc2626;
+  --red-700: #b91c1c;
+  --ink-a4: rgba(17, 17, 17, 0.04);
+  --ink-a8: rgba(17, 17, 17, 0.08);
+  --ink-a14: rgba(17, 17, 17, 0.14);
+  --ink-a25: rgba(17, 17, 17, 0.25);
+  --ink-a40: rgba(17, 17, 17, 0.4);
+  --ink-a60: rgba(17, 17, 17, 0.6);
+  --ink-a85: rgba(17, 17, 17, 0.85);
+  --white-a8: rgba(255, 255, 255, 0.08);
+  --white-a15: rgba(255, 255, 255, 0.15);
+  --white-a30: rgba(255, 255, 255, 0.3);
+  --white-a60: rgba(255, 255, 255, 0.6);
+  --white-a85: rgba(255, 255, 255, 0.85);
+  --white-a95: rgba(255, 255, 255, 0.95);
+  --success: var(--green-500);
+  --error: var(--red-500);
+  --error-soft: var(--red-50);
+  --error-line: var(--red-200);
+  --error-ink: var(--red-700);
+  /* Palette jaune unique (couleur principale var(--y-500) = --y-500) : tous les jaunes du site en sont issus */
+  --y-300: var(--y-200);
+  --y-400: var(--y-500);
+  --y-600: var(--y-500);
+  --y-800: var(--y-700);
+  --bg: var(--g-50);
+  /* fond très clair, légèrement chaud */
+  --surface: var(--g-0);
+  --surface-2: var(--g-100);
+  --ink: var(--g-900);
+  /* encre : titres, barre, tags actifs (~18:1 sur blanc) */
+  --ink-2: var(--g-700);
+  /* texte courant */
+  --ink-4: var(--g-400);
+  /* désactivé, placeholders */
+  --ink-3: var(--g-500);
+  /* texte secondaire et icônes (4,7:1 sur blanc) */
+  --line: var(--ink-a8);
+  --line-2: var(--ink-a14);
+  --primary: var(--blue-500);
+  /* action principale : bleu vif */
+  --primary-hover: var(--blue-600);
+  --primary-soft: var(--blue-50);
+  --primary-ink: var(--blue-700);
+  /* bleu lisible en texte sur fond clair */
+  --navy: var(--blue-900);
+  --sea: var(--blue-500);
+  --accent: var(--y-500);
+  /* repères disponibles */
+  --accent-soft: var(--y-50);
+  --accent-ink: var(--y-900);
+  --gold: var(--y-400);
+  --soon: var(--g-400);
+  /* 6 vignettes et badges · 8 tout ce qui se clique · 12 conteneurs · 16 fiche */
+  /* boutons et puces : angles légèrement adoucis, plus de pilules */
+  --font: 'Inter Variable', 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-brand: 'Mochiy Pop One', 'Inter Variable', ui-sans-serif, sans-serif;
+  /* logo et compteurs */
+  --font-title: 'Rubik Variable', 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+  /* titres : Rubik (alternatives testées : design/typo-titres et typo-titres-2) */
+  --font-title-axes: normal;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  color-scheme: light;
+  --hermine: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 66 100'%3E%3Cpath d='M32.4 0L39.4 14.1L32.4 28.2L25.5 14.1Z'/%3E%3Cpath d='M0 32.4L14.1 25.5L28.2 32.4L14.1 39.4Z'/%3E%3Cpath d='M37 32.4L51.1 25.5L65.2 32.4L51.1 39.4Z'/%3E%3Cpath d='M32.8 37.5L54 82.5L43 79.5L32.7 100L22.3 79.5L11 82.5Z'/%3E%3C/svg%3E");
+  --flag-done: var(--green-500);
+  --flag-done-soft: var(--green-50);
+  --flag-want: var(--y-500);
+  --flag-want-soft: var(--y-50);
+  --flag-want-ink: var(--y-900);
+  font-synthesis: none;
+  --brand-y: var(--y-500);
+}

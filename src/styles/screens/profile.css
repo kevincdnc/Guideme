@@ -1,0 +1,395 @@
+/* Menu du profil */
+
+/* ── .profile ── */
+.profile {
+  position: relative;
+}
+.profile-btn {
+  position: relative;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: var(--white-a85);
+  width: 30px;
+  height: 30px;
+  background: var(--g-800);
+  border: 1px solid var(--white-a15);
+  overflow: visible;
+}
+/* Menus et pop-overs au-dessus de toute l'interface */
+/* 12 px : conteneurs */
+.profile-menu {
+  position: absolute;
+  top: calc(100% + 12px);
+  width: 300px;
+  border: 1px solid var(--line);
+  animation: fade .15s ease;
+  left: -6px;
+  right: auto;
+  z-index: 60;
+  max-height: calc(100vh - 110px);
+  overflow-y: auto;
+  background: var(--g-900);
+  color: var(--g-0);
+  border-color: var(--g-900);
+  box-shadow: var(--shadow-lg);
+  border-radius: var(--r-md);
+  padding: var(--sp-16);
+}
+.profile-title {
+  font-family: var(--font-title);
+  font-size: var(--fs-lg);
+  margin-bottom: var(--sp-8);
+  display: flex;
+  align-items: center;
+  gap: var(--sp-8);
+  margin-top: var(--sp-6);
+}
+.profile-empty {
+  margin: var(--sp-4) 0;
+  font-size: var(--fs-md);
+  color: var(--ink-3);
+}
+.profile-item {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--sp-12);
+  padding: var(--sp-6);
+  border-radius: var(--r-sm);
+  text-align: left;
+}
+.profile-item:hover {
+  background: var(--surface-2);
+}
+.profile-item span {
+  display: flex;
+  flex-direction: column;
+  font-size: var(--fs-base);
+  font-weight: var(--fw-semibold);
+  min-width: 0;
+}
+.profile-item small {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-medium);
+  color: var(--ink-3);
+}
+.profile-remove {
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  border-radius: var(--r-xs);
+  color: var(--ink-3);
+}
+.profile-remove:hover {
+  background: var(--surface-2);
+  color: var(--ink);
+}
+.profile-btn:hover,
+.profile-btn.is-open {
+  color: var(--g-0);
+  background: var(--white-a8);
+}
+.profile-initials {
+  font-family: var(--font-title);
+  font-weight: var(--fw-bold);
+  letter-spacing: var(--ls-wide);
+  font-size: var(--fs-xs);
+  color: var(--white-a85);
+}
+.profile-id {
+  margin-bottom: var(--sp-12);
+  border-bottom: 1px solid var(--line);
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+  border-radius: var(--r-sm);
+  padding: var(--sp-4) var(--sp-6) var(--sp-12);
+  display: flex;
+  align-items: center;
+  gap: var(--sp-12);
+}
+.profile-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--g-900);
+  color: var(--g-0);
+  font-family: var(--font-title);
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-lg);
+  flex: 0 0 auto;
+  overflow: hidden;
+}
+.profile-id > span:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  min-width: 0;
+}
+.profile-id input {
+  width: 120px;
+  border: 0;
+  border-bottom: 1px dashed var(--line-2);
+  padding: var(--sp-2) 0;
+  font: inherit;
+  font-size: var(--fs-md);
+  color: var(--ink-2);
+  outline: 0;
+  background: none;
+  text-transform: uppercase;
+}
+.profile-id input:focus {
+  border-bottom-color: var(--ink);
+}
+.profile-title svg {
+  color: var(--flag-want);
+  fill: var(--flag-want);
+}
+.profile-avatar:has(.avatar-ph) {
+  background: var(--g-300);
+}
+.profile-btn:has(.avatar-ph) {
+  width: 30px;
+  height: 30px;
+  background: var(--g-800);
+  border: 1px solid var(--white-a15);
+}
+.profile-btn:hover,
+.profile-btn.is-open {
+  border-color: var(--white-a30);
+}
+.profile-btn:has(.avatar-ph) {
+  overflow: visible;
+}
+/* Profil à gauche du compteur, compteur tout à droite */
+.brand-bar .profile {
+  margin-left: auto;
+  flex: none;
+}
+.profile-id:hover strong {
+  text-decoration: underline;
+}
+.profile-id small {
+  font-size: var(--fs-sm);
+  color: var(--ink-3);
+}
+.profile-menu ul + .profile-title {
+  margin-top: var(--sp-16);
+  padding-top: var(--sp-12);
+  border-top: 1px solid var(--line);
+  border-top-color: var(--white-a15);
+}
+.profile-more {
+  width: 100%;
+  margin: var(--sp-2) 0 var(--sp-4);
+  padding: var(--sp-6);
+  border-radius: var(--r-sm);
+  font-size: var(--fs-md);
+  font-weight: var(--fw-semibold);
+  color: var(--primary-ink);
+  text-align: left;
+}
+.profile-more:hover {
+  background: var(--surface-2);
+}
+.profile-id > span:nth-child(2) {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+}
+.profile-menu .profile-id {
+  border-bottom-color: var(--white-a15);
+}
+.profile-menu .profile-id small,
+.profile-menu .profile-item small,
+.profile-menu .profile-empty {
+  color: var(--white-a60);
+}
+.profile-menu .profile-item {
+  color: var(--g-0);
+}
+.profile-menu .profile-item:hover,
+.profile-menu .profile-remove:hover,
+.profile-menu .profile-more:hover {
+  background: var(--white-a8);
+}
+.profile-menu .profile-remove {
+  color: var(--white-a60);
+}
+.profile-menu .profile-more {
+  color: var(--green-400);
+  margin-top: var(--sp-6);
+}
+.profile-menu .profile-title--done svg {
+  color: var(--green-400);
+}
+.profile-thumb {
+  position: relative;
+  flex: 0 0 38px;
+  width: 38px;
+  height: 38px;
+  border-radius: var(--r-xs);
+  overflow: hidden;
+  background: var(--g-800);
+}
+.brand-bar .profile-btn:has(.avatar-ph),
+.brand-bar .profile-btn {
+  width: 40px !important;
+  height: 40px !important;
+  border-radius: 50%;
+  border: 1px solid var(--g-700);
+  display: grid;
+  place-items: center;
+  background: var(--g-800) !important;
+  border-color: var(--g-700);
+}
+/* Menu du compte : même avatar que le bouton, titres moins gras, compteurs comme les filtres, plus d'air */
+.profile-menu .profile-avatar:has(.avatar-ph),
+.profile-menu .profile-avatar {
+  background: var(--g-800);
+  border: 1px solid var(--white-a15);
+}
+.profile-menu .profile-title {
+  font-weight: var(--fw-semibold);
+  margin: var(--sp-20) 0 var(--sp-12) !important;
+}
+.profile-menu .profile-title em {
+  margin-left: auto;
+  font-style: normal;
+  font-family: var(--font);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-bold);
+  color: var(--white-a60);
+  background: var(--white-a8);
+  padding: var(--sp-4) var(--sp-8);
+  border-radius: var(--r-sm);
+  min-width: 24px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.profile-photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+@media (max-width: 899px) {
+  .topbar .profile-btn {
+    flex: none;
+    width: 36px !important;
+    height: 36px !important;
+    border-radius: 50%;
+    background: var(--g-800) !important;
+    border: 1px solid var(--g-700);
+    display: grid;
+    place-items: center;
+  }
+  .topbar .profile-btn:has(.avatar-ph) {
+    width: 36px !important;
+    height: 36px !important;
+    border-radius: 50%;
+    background: var(--g-800) !important;
+    border: 1px solid var(--g-700);
+    display: grid;
+    place-items: center;
+  }
+  /* Menu du compte : dans l'écran, aligné sur le bord droit de la barre noire */
+  /* Menus compte et progression : 8 px sous la barre noire, mêmes bords et même arrondi qu'elle */
+  .topbar .profile-menu {
+    position: fixed;
+    left: auto;
+    width: min(300px, calc(100vw - 24px)) !important;
+    max-height: calc(100vh - 100px);
+    z-index: 70;
+    transform-origin: top right;
+    animation: popIOS .34s cubic-bezier(.32,.72,0,1) both !important;
+    border-radius: var(--r-sm);
+    right: 8px;
+    top: calc(74px + var(--safe-top));
+  }
+  .topbar .profile-menu .profile-avatar:has(.avatar-ph),
+  .topbar .profile-menu .profile-avatar {
+    width: 40px;
+    height: 40px;
+    background: var(--g-800) !important;
+    border: 1px solid var(--g-700);
+    display: grid;
+    place-items: center;
+  }
+}
+@media (min-width: 900px) {
+  /* ---------- Popovers Mon compte et Progression : à droite, sur la carte, alignés avec la barre noire ---------- */
+  /* ---------- Popovers compte / progression : par-dessus les contrôles de la carte, qui s'effacent ---------- */
+  .brand-bar .profile-menu {
+    position: fixed;
+    top: 12px;
+    right: auto;
+    bottom: auto;
+    z-index: 60;
+    margin: 0;
+    left: 492px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .topbar .profile-menu {
+    animation: none !important;
+  }
+}
+
+/* ── .avatar ── */
+.avatar-ph {
+  width: 100%;
+  height: 100%;
+  color: var(--g-200);
+  display: block;
+}
+.profile-avatar .avatar-ph {
+  color: var(--g-0);
+}
+.profile-btn .avatar-ph {
+  color: var(--g-500);
+  border-radius: 50%;
+  overflow: hidden;
+}
+.brand-bar .profile-btn .avatar-ph {
+  width: 22px;
+  height: 22px;
+  color: var(--g-500);
+  border-radius: 0;
+  overflow: visible;
+  opacity: .6;
+}
+.brand-bar .profile-btn:hover .avatar-ph,
+.brand-bar .profile-btn.is-open .avatar-ph {
+  color: var(--g-300);
+}
+.profile-menu .profile-avatar .avatar-ph {
+  color: var(--g-500);
+}
+@media (max-width: 899px) {
+  .topbar .profile-btn .avatar-ph {
+    width: 20px !important;
+    height: 20px !important;
+    color: var(--g-500);
+    opacity: .6;
+    border-radius: 0;
+  }
+  .topbar .profile-menu .profile-avatar .avatar-ph {
+    width: 22px !important;
+    height: 22px !important;
+    color: var(--g-500);
+    opacity: .6;
+  }
+}
+
+/* ── Animations ── */
+@keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+
+@keyframes popIOS { from { transform: scale(.94) translateY(-6px); opacity: 0; } to { transform: none; opacity: 1; } }

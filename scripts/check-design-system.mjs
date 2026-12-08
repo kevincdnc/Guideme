@@ -1,6 +1,6 @@
 // Contrôle du design system, lancé à chaque compilation (npm run build).
 //
-// Règle : hors des tokens (blocs :root de src/styles.css), aucune valeur en dur pour
+// Règle : hors des tokens (src/styles/tokens.css), aucune valeur en dur pour
 // les couleurs, tailles de texte, rayons, ombres, espacements, ni de pixel à virgule.
 // Les exceptions assumées qui existaient au moment de la mise en place sont listées dans
 // design/ds-baseline.json : elles passent, mais toute NOUVELLE valeur en dur bloque la compilation.
@@ -13,7 +13,9 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
-const CSS_FILES = ['src/styles.css', 'src/brand-anim.css'];
+// Toutes les feuilles de l'appli : src/styles/**/*.css, plus l'animation du logo (générée)
+const cssIn = (dir) => fs.readdirSync(path.join(ROOT, dir), { withFileTypes: true }).flatMap((f) => (f.isDirectory() ? cssIn(path.join(dir, f.name)) : f.name.endsWith('.css') ? [path.join(dir, f.name)] : []));
+const CSS_FILES = [...cssIn('src/styles'), 'src/brand-anim.css'];
 const JS_DIRS = ['src'];
 const BASELINE = path.join(ROOT, 'design/ds-baseline.json');
 const update = process.argv.includes('--update');
@@ -74,7 +76,9 @@ function cssViolations(file) {
     if (/^border(?:-[a-z]+)*-radius$/.test(d.prop) && PX.test(v)) cats.push('rayon');
     if (d.prop === 'box-shadow' && PX.test(v) && !/^var\(\)$/.test(v)) cats.push('ombre');
     if (SPACING.test(d.prop) && /(?<![\w.-])(?:[3-9]|\d{2,})(?:\.\d+)?px\b/.test(v) && !/calc\(/.test(v)) cats.push('espacement');
-    for (const cat of cats) res.push({ key: `${cat} | ${file} | ${d.ctx ? d.ctx + ' | ' : ''}${d.sel} | ${d.prop}: ${d.value}`, where: `${file}:${d.line}`, cat });
+    // une exception par sélecteur (une liste « .a, .b » compte pour chacun), indépendamment du fichier où elle est rangée
+    for (const sel of d.sel.split(/,(?![^()]*\))/).map((x) => x.trim()))
+      for (const cat of cats) res.push({ key: `${cat} | ${d.ctx ? d.ctx + ' | ' : ''}${sel} | ${d.prop}: ${d.value}`, where: `${file}:${d.line}`, cat });
   }
   return res;
 }
@@ -123,7 +127,7 @@ const gone = Object.keys(base).filter((k) => !now.has(k)).length;
 if (added.length) {
   console.error(`\n✗ Design system : ${added.length} valeur(s) en dur ajoutée(s), à remplacer par un token (var(--…)) :\n`);
   for (const v of added) console.error(`  ${v.where}  [${v.cat}]  ${v.key.split(' | ').slice(-1)[0]}`);
-  console.error(`\n  Tokens disponibles : tête de src/styles.css (--fs-*, --sp-*, --r-*, --shadow-*, couleurs --g-*, --y-*…).`);
+  console.error(`\n  Tokens disponibles : src/styles/tokens.css (--fs-*, --sp-*, --r-*, --shadow-*, couleurs --g-*, --y-*…).`);
   console.error(`  Besoin d'une nouvelle valeur ? Ajoute d'abord un token dans :root, puis utilise-le.\n`);
   process.exit(1);
 }

@@ -46,7 +46,7 @@ GUIDEME_BASE=/ GUIDEME_SITE=https://guideme.bzh/ npm run build
 | `src/components/Guide.jsx` | Fiche lieu et lecteur audio |
 | `src/hooks/useSpeech.js` | Lecture audio par la synthèse vocale de l'appareil (Web Speech API) |
 | `src/components/Lightbox.jsx` | Visionneuse d'images plein écran |
-| `src/styles.css` | Thème clair (jetons de couleur en tête de fichier) |
+| `src/styles/` | Styles rangés par composant (`index.css` fixe l'ordre ; jetons dans `tokens.css`) |
 
 ## Ajouter un lieu
 

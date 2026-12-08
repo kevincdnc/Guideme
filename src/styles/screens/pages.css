@@ -1,0 +1,16 @@
+/* Pages de référencement */
+
+/* ── .seo-* ── */
+.seo-crumbs li + li::before {
+  content: '›';
+  margin-right: var(--sp-6);
+}
+.seo-article figure {
+  margin: var(--sp-16) 0;
+}
+.seo-cards {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: var(--sp-16);
+}

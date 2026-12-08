@@ -12,6 +12,11 @@ const URL = process.env.QA_URL || 'http://localhost:4179/Guideme/';
   await q.click('.tool-btn--locate'); await q.waitForTimeout(600);
   ok('mode test : recliquer coupe la géoloc', !(await q.$('.gm-me')));
   ok('préférence enregistrée « off »', (await q.evaluate(() => JSON.parse(localStorage.getItem('guideme:prefs')).geo)) === 'off');
+  // en mode test, un visiteur qui touche l'avatar arrive sur la connexion : compte simulé (code 123456)
+  await q.click('.profile-btn'); await q.waitForSelector('.auth');
+  await q.fill('#auth-email', 'geo@exemple.bzh'); await q.click('.auth-submit'); await q.waitForSelector('.auth-code');
+  await q.fill('.auth-code', '123456'); await q.waitForSelector('.auth-input[autocomplete="given-name"]');
+  await q.fill('.auth-input[autocomplete="given-name"]', 'Géo'); await q.click('.auth-submit'); await q.waitForTimeout(500);
   await q.click('.profile-btn'); await q.waitForTimeout(400); await q.click('.profile-id'); await q.waitForSelector('.acc-body');
   await q.locator('.acc-tabs button').nth(3).click(); await q.waitForTimeout(400);
   ok('réglage « Ma position » éteint', (await q.getAttribute('.switch', 'aria-checked')) === 'false');

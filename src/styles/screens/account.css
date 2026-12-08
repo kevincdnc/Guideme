@@ -1,0 +1,1483 @@
+/* Mon compte */
+
+/* ── .account ── */
+.account {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  display: flex;
+  justify-content: center;
+  animation: fade .2s ease;
+}
+.account-backdrop {
+  position: absolute;
+  inset: 0;
+  background: var(--ink-a85);
+}
+.account-page {
+  position: relative;
+  width: min(1080px, 100%);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  box-shadow: var(--shadow-lg);
+}
+@media (max-width: 899px) {
+  .account-page {
+    width: 100%;
+  }
+}
+
+/* ── .acc-* ── */
+.acc-top {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: var(--bg);
+  padding: var(--sp-24) var(--sp-48) var(--sp-20);
+  border-bottom: 1px solid var(--line);
+}
+.acc-tabsrow {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-12);
+}
+.acc-close {
+  flex: 0 0 auto;
+  margin-left: auto;
+  width: var(--tag-h);
+  height: var(--tag-h);
+  border-radius: var(--r-sm);
+  display: grid;
+  place-items: center;
+  color: var(--ink);
+  background: var(--g-0);
+  border: 1px solid var(--line);
+}
+.acc-close:hover {
+  background: var(--surface-2);
+}
+.acc-tabs {
+  flex: 0 1 auto;
+}
+.acc-id {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-16);
+  margin-top: var(--sp-20);
+}
+.acc-avatar {
+  flex: 0 0 auto;
+  width: 56px;
+  height: 56px;
+  font-size: var(--fs-2xl);
+}
+.acc-id-txt {
+  min-width: 0;
+  flex: 1;
+}
+.acc-id h1 {
+  font-size: var(--fs-5xl);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-tight);
+}
+.acc-id p {
+  margin: var(--sp-4) 0 0;
+  font-size: var(--fs-base);
+  color: var(--ink-3);
+}
+.acc-id p b {
+  color: var(--ink);
+  font-weight: var(--fw-semibold);
+}
+.acc-name-form input {
+  width: min(320px, 100%);
+  height: var(--tag-h);
+  padding: 0 var(--sp-12);
+  border: 1px solid var(--line-2);
+  border-radius: var(--r-sm);
+  font: var(--fw-bold) var(--fs-2xl) var(--font-title);
+  background: var(--g-0);
+}
+.acc-edit {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-8);
+  height: var(--tag-h);
+  padding: 0 var(--sp-16);
+  border-radius: var(--tag-r);
+  border: 1px solid var(--line-2);
+  background: var(--g-0);
+  font-size: var(--tag-fs);
+  font-weight: var(--fw-semibold);
+  color: var(--ink-2);
+}
+.acc-edit:hover {
+  background: var(--surface-2);
+}
+.acc-pencil {
+  width: 16px;
+  height: 16px;
+}
+.acc-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: var(--sp-32) var(--sp-48) var(--sp-64);
+}
+.acc-sec-head {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-12);
+  margin-bottom: var(--sp-16);
+}
+.acc-sec-head h2 {
+  font-size: var(--fs-3xl);
+  letter-spacing: var(--ls-tight);
+  display: flex;
+  align-items: center;
+  gap: var(--sp-8);
+}
+.acc-sec-head h2 em {
+  font-style: normal;
+  font-family: var(--font);
+  font-size: var(--fs-md);
+  color: var(--ink-3);
+  background: var(--g-0);
+  border: 1px solid var(--line);
+  padding: var(--sp-2) var(--sp-8);
+  border-radius: var(--r-xs);
+}
+/* Bouton « Partager ma conquête » : noir, texte blanc */
+.acc-share-btn {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-8);
+  height: var(--tag-h);
+  padding: 0 var(--sp-16);
+  border-radius: var(--tag-r);
+  background: var(--g-900);
+  color: var(--g-0);
+  font-size: var(--tag-fs);
+  font-weight: var(--fw-semibold);
+}
+.acc-share-btn:hover {
+  background: var(--g-700);
+}
+.acc-legend {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--green-500);
+  border: 2px solid var(--g-0);
+  outline: 1px solid var(--green-500);
+}
+.acc-tile {
+  --t1: var(--g-200);
+  --t2: var(--g-100);
+  --glow: var(--g-0);
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+  padding: var(--sp-20);
+  border-radius: var(--r-md);
+  border: 1px solid color-mix(in srgb, var(--t1) 60%, transparent);
+  color: var(--ink);
+  min-height: 172px;
+}
+.acc-tile::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: radial-gradient(120% 140% at 100% 0%, color-mix(in srgb, var(--glow) 55%, transparent) 0%, transparent 55%), linear-gradient(135deg, var(--g-0) 0%, var(--t2) 100%);
+}
+.acc-tile i {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  margin-bottom: auto;
+}
+
+/* ── .gm-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.gm-tile i {
+  position: absolute;
+  right: -2px;
+  top: -2px;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  display: none;
+  place-items: center;
+  box-shadow: var(--shadow-sm);
+}
+
+/* ── .acc-* ── */
+.acc-tile b {
+  margin-top: var(--sp-16);
+  font-family: var(--font-title);
+  font-size: var(--fs-6xl);
+  line-height: var(--lh-none);
+  letter-spacing: var(--ls-tight);
+}
+.acc-tile small {
+  font-size: var(--fs-base);
+  line-height: var(--lh-snug);
+  color: var(--ink-2);
+}
+/* 2 · visitées : vert */
+.acc-tile--done {
+  --t1: var(--green-400);
+  --t2: var(--green-50);
+  --glow: var(--green-100);
+}
+.acc-tile--done i {
+  background: var(--flag-done);
+  color: var(--g-0);
+}
+.acc-tile--done b {
+  color: var(--green-700);
+}
+/* 3 · to-do : jaune */
+.acc-tile--want {
+  --t1: var(--y-500);
+  --t2: var(--y-50);
+  --glow: var(--y-200);
+}
+.acc-tile--want i {
+  background: var(--flag-want);
+  color: var(--g-0);
+}
+.acc-tile--want i svg {
+  fill: var(--g-0);
+}
+.acc-tile--want b {
+  color: var(--y-700);
+}
+/* 4 · à découvrir : noir et blanc, grisé, textes blancs */
+.acc-tile--rest {
+  --t1: var(--g-500);
+  color: var(--g-0);
+  border-color: var(--blue-500);
+}
+.acc-tile--rest i {
+  background: var(--white-a15);
+  color: var(--g-0);
+}
+.acc-tile--rest small {
+  color: var(--white-a85);
+}
+.acc-meter {
+  display: block;
+  flex: 1;
+  height: 8px;
+  border-radius: var(--r-xs);
+  background: var(--surface-2);
+  overflow: hidden;
+}
+.acc-meter > span {
+  display: block;
+  height: 100%;
+  border-radius: var(--r-xs);
+  background: linear-gradient(90deg, var(--green-500), var(--green-400));
+}
+
+/* ── .map (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.map-veil span {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 3px solid var(--ink-a14);
+  border-top-color: var(--ink-a40);
+  animation: veil-spin .9s linear infinite;
+}
+
+/* ── .acc-* ── */
+/* Ma conquête v3 : bloc plus haut, dégradé plus jaune vers le bas, Partager, police du logo pour les compteurs */
+.acc-mapcard {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--r-lg);
+  border: 1px solid var(--line);
+  background: var(--blue-100);
+  padding: 0;
+  min-height: 400px;
+}
+.acc-map {
+  display: block;
+  width: 100%;
+  flex: 1;
+  min-height: 300px;
+  border-radius: var(--r-sm);
+  background: var(--blue-100);
+}
+.acc-map-dot {
+  fill: var(--g-0);
+  stroke: var(--g-400);
+  stroke-width: 3;
+}
+.acc-map-dot.is-on {
+  fill: var(--green-500);
+  stroke: var(--g-0);
+  stroke-width: 5;
+}
+.acc-ring {
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+.acc-ring svg {
+  position: absolute;
+  inset: 0;
+}
+.acc-ring-track {
+  stroke: var(--g-100);
+}
+.acc-ring-arc {
+  stroke: var(--green-500);
+}
+.acc-ring-in {
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+.acc-flag {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 20px;
+}
+.acc-flag img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.acc-flag--lg {
+  width: 40px;
+  height: 28px;
+}
+/* Grilles de pépites (visitées, to-do) : grande photo + nom */
+.acc-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--sp-24) var(--sp-16);
+}
+.acc-grid button {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  text-align: left;
+}
+.acc-grid-img {
+  position: relative;
+  display: block;
+  aspect-ratio: 4 / 3;
+  border-radius: var(--r-md);
+  overflow: hidden;
+  background: var(--surface-2);
+  margin-bottom: var(--sp-8);
+}
+.acc-grid-img > picture,
+.acc-grid-img > img {
+  position: absolute !important;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover;
+  transition: transform .3s;
+}
+.acc-grid button:hover .acc-grid-img > img {
+  transform: scale(1.04);
+}
+.acc-grid-badge {
+  position: absolute;
+  top: var(--sp-12);
+  right: var(--sp-12);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: var(--g-0);
+  box-shadow: var(--shadow-md);
+}
+.acc-grid-badge--done {
+  background: var(--flag-done);
+}
+.acc-grid-badge--want {
+  background: var(--flag-want);
+}
+.acc-grid-badge--want svg {
+  fill: var(--g-0);
+}
+.acc-grid strong {
+  font-family: var(--font-title);
+  font-size: var(--fs-xl);
+  line-height: var(--lh-tight);
+}
+.acc-grid small {
+  font-size: var(--fs-md);
+  color: var(--ink-3);
+}
+.acc-empty {
+  color: var(--ink-3);
+  font-size: var(--fs-lg);
+}
+.acc-note {
+  margin: var(--sp-40) 0 0;
+  text-align: center;
+  font-size: var(--fs-sm);
+  color: var(--ink-3);
+}
+/* Mon compte › Réglages : lignes de réglage et interrupteur (toggle) */
+.acc-settings {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-radius: var(--r-md);
+  background: var(--g-0);
+  border: 1px solid var(--line);
+}
+.acc-settings li {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-16);
+  padding: var(--sp-20) var(--sp-24);
+}
+.acc-settings li + li {
+  border-top: 1px solid var(--line);
+}
+.acc-set-ico {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: var(--tag-h);
+  height: var(--tag-h);
+  border-radius: var(--r-sm);
+  background: var(--surface-2);
+  color: var(--ink);
+}
+.acc-set-txt {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+}
+.acc-set-txt strong {
+  font-family: var(--font-title);
+  font-size: var(--fs-lg);
+}
+.acc-set-txt em {
+  margin-top: var(--sp-4);
+  font-style: normal;
+  font-size: var(--fs-md);
+  font-weight: var(--fw-semibold);
+  color: var(--error-ink);
+}
+.acc-set-dev {
+  background: var(--y-50);
+  border-radius: 0 0 var(--r-md) var(--r-md);
+}
+.acc-set-dev .acc-set-ico {
+  background: var(--y-500);
+  color: var(--g-900);
+}
+/* ===== Mon compte › Ma conquête : bento (compteur Finistère, carte, compteurs), tampons, collection ===== */
+.acc-bento {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  grid-template-rows: 1fr auto;
+  gap: var(--sp-12);
+}
+.acc-hero {
+  grid-row: 1 / span 2;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--r-lg);
+  color: var(--ink);
+}
+.acc-hero-herm {
+  position: absolute;
+  z-index: -1;
+  grid-template-columns: repeat(6, 1fr);
+  place-items: center;
+  display: block;
+  padding: 0;
+  inset: auto var(--sp-20) var(--sp-16) auto;
+  transform: rotate(-8deg);
+  color: var(--y-700);
+  opacity: .12;
+}
+.acc-kicker {
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-bold);
+  letter-spacing: var(--ls-caps);
+  text-transform: uppercase;
+  color: var(--blue-700);
+}
+.acc-hero .acc-ring {
+  flex: none;
+  filter: drop-shadow(0 8px 20px var(--ink-a8));
+  margin-top: var(--sp-4);
+}
+.acc-hero .acc-ring-track {
+  stroke: var(--g-0);
+}
+.acc-hero .acc-ring-arc {
+  stroke: var(--blue-500);
+}
+.acc-hero-flag {
+  object-fit: contain;
+  width: 56px;
+  height: 38px;
+}
+.acc-hero-pct {
+  line-height: var(--lh-none);
+  color: var(--blue-700);
+  font-family: var(--font-brand);
+  font-weight: var(--fw-regular);
+  letter-spacing: 0;
+  font-size: var(--fs-6xl);
+}
+.acc-hero-txt strong {
+  font-family: var(--font-title);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-tight);
+  font-size: var(--fs-3xl);
+}
+.acc-hero-txt em {
+  font-style: normal;
+  font-weight: var(--fw-bold);
+  color: var(--blue-500);
+}
+.acc-defi:hover {
+  background: var(--blue-600);
+  transform: translateY(-1px);
+}
+.acc-mapcard .acc-map {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  border-radius: 0;
+}
+.acc-map-chip {
+  position: absolute;
+  right: var(--sp-12);
+  bottom: var(--sp-12);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-8);
+  height: 32px;
+  padding: 0 var(--sp-12);
+  border-radius: var(--r-sm);
+  background: var(--white-a95);
+  box-shadow: var(--shadow-sm);
+  font-size: var(--fs-md);
+  font-weight: var(--fw-semibold);
+}
+.acc-minis {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--sp-12);
+}
+.acc-minis .acc-tile {
+  min-height: 132px;
+  padding: var(--sp-16);
+}
+.acc-minis .acc-tile b {
+  margin-top: var(--sp-12);
+  font-family: var(--font-brand);
+  font-weight: var(--fw-regular);
+  letter-spacing: 0;
+  font-size: var(--fs-4xl);
+}
+.acc-tile--rest b {
+  color: var(--g-0);
+}
+.acc-count {
+  white-space: nowrap;
+  margin-left: auto;
+  font-size: var(--fs-md);
+  color: var(--ink-3);
+}
+.acc-sec + .acc-sec,
+.acc-bento + .acc-sec {
+  margin-top: var(--sp-32);
+}
+.acc-stamps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: var(--sp-12);
+}
+.acc-stamps li strong {
+  font-family: var(--font-title);
+}
+.acc-stamps li.is-on .acc-stamp-flag {
+  filter: none;
+  opacity: 1;
+}
+.acc-badges {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--sp-12);
+}
+.acc-badges li {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: var(--sp-8) var(--sp-12);
+  padding: var(--sp-16);
+  border-radius: var(--r-md);
+  border: 2px dashed var(--g-300);
+  color: var(--ink-3);
+}
+.acc-badges strong {
+  font-size: var(--fs-base);
+}
+.acc-badges .acc-meter {
+  grid-column: 1 / -1;
+  flex: none;
+}
+.acc-badges li:not(.is-on) .acc-meter {
+  background: var(--g-100);
+}
+.acc-badge {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 2px solid var(--g-300);
+  color: var(--g-400);
+}
+.acc-badges li.is-on .acc-badge {
+  background: var(--g-0);
+  border-color: var(--g-900);
+  color: var(--g-900);
+  box-shadow: var(--shadow-md);
+  transform: rotate(-6deg);
+}
+.acc-hero::after {
+  left: 0;
+  right: 0;
+  top: 0;
+  height: var(--sp-6);
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  border-radius: inherit;
+  background: linear-gradient(115deg, transparent 30%, var(--white-a60) 45%, transparent 58%);
+  opacity: .7;
+}
+.acc-hero .acc-kicker {
+  color: var(--blue-700);
+}
+.acc-fam + .acc-fam {
+  margin-top: var(--sp-24);
+}
+.acc-fam-head {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-8);
+  margin-bottom: var(--sp-12);
+}
+.acc-fam-head strong {
+  font-family: var(--font-title);
+  font-size: var(--fs-lg);
+}
+.acc-fam-head .acc-meter {
+  flex: 0 1 160px;
+  margin-left: auto;
+}
+.acc-stamps li small {
+  font-size: var(--fs-xs);
+}
+.acc-fam-head .acc-meter > span {
+  background: var(--fam);
+}
+.acc-hero {
+  padding: var(--sp-40) var(--sp-32);
+}
+.acc-hero-btns {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--sp-8);
+  margin-top: var(--sp-8);
+}
+.acc-hero-btns .acc-defi {
+  margin: 0;
+}
+.acc-partage {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-8);
+  height: var(--tag-h);
+  padding: 0 var(--sp-16);
+  border-radius: var(--tag-r);
+  background: var(--g-0);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  font-size: var(--tag-fs);
+  font-weight: var(--fw-semibold);
+  box-shadow: var(--shadow-sm);
+}
+.acc-partage:hover {
+  background: var(--g-50);
+}
+.acc-rank {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-6);
+  margin: 0;
+  font-size: var(--fs-sm);
+  color: var(--ink-3);
+  justify-content: center;
+  text-align: center;
+}
+.acc-tile--rest::before {
+  background: radial-gradient(var(--white-a15) 1px, transparent 2px) 0 0 / var(--sp-12) var(--sp-12), linear-gradient(150deg, var(--blue-500) 0%, var(--blue-700) 100%);
+}
+.acc-tile--rest i.acc-eyes {
+  background: var(--white-a15);
+  font-style: normal;
+  font-size: var(--fs-lg);
+  line-height: var(--lh-none);
+}
+/* Mon compte › bloc Finistère : contour en dégradé, plus brillant, compteurs réduits d'une taille */
+.acc-hero {
+  border: 2px solid transparent;
+  background: radial-gradient(60% 45% at 50% 40%, var(--g-0) 0%, transparent 100%) padding-box, linear-gradient(180deg, var(--blue-50) 0%, var(--g-0) 38%, var(--y-50) 62%, var(--y-100) 85%, var(--y-200) 100%) padding-box, linear-gradient(170deg, var(--blue-100) 0%, var(--g-0) 45%, var(--y-200) 80%, var(--y-500) 100%) border-box;
+  box-shadow: var(--shadow-md);
+}
+/* Mon compte : onglets à la hauteur des tags (40 px, 48 px avec le fond) ; bloc Penn-ar-Bed : contour 1 px, 8 px entre drapeau et % */
+.acc-tabs button {
+  height: var(--tag-h);
+}
+.acc-hero {
+  border-width: 1px;
+}
+.acc-hero .acc-ring-in {
+  gap: var(--sp-8);
+}
+.acc-settings .acc-partage {
+  flex: none;
+}
+.acc-set-txt small b {
+  color: var(--ink);
+  font-weight: var(--fw-semibold);
+}
+@media (max-width: 440px) {
+  .acc-tabs button em {
+    display: none;
+  }
+  .acc-tabs button {
+    gap: var(--sp-4);
+  }
+  .acc-tabs button:not(.seg-set) > svg {
+    display: none;
+  }
+  .acc-rank {
+    font-size: var(--fs-xs);
+  }
+  .acc-settings li:has(.acc-set-btn, .acc-partage) {
+    flex-wrap: wrap;
+  }
+  .acc-settings li .acc-set-btn,
+  .acc-settings li .acc-partage {
+    margin-left: calc(var(--tag-h) + var(--sp-16));
+  }
+}
+@media (max-width: 899px) {
+  .acc-top {
+    padding: var(--sp-12) var(--sp-16) var(--sp-16);
+  }
+  .acc-tabs {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+  .acc-tabs button {
+    padding: 0 var(--sp-8);
+  }
+  .acc-id {
+    margin-top: var(--sp-16);
+    gap: var(--sp-12);
+  }
+  .acc-avatar {
+    width: 44px;
+    height: 44px;
+  }
+  .acc-id h1 {
+    font-size: var(--fs-3xl);
+  }
+  .acc-id p {
+    font-size: var(--fs-md);
+  }
+  .acc-edit {
+    padding: 0 var(--sp-12);
+  }
+  .acc-body {
+    padding: var(--sp-24) var(--sp-16) calc(var(--sp-48) + env(safe-area-inset-bottom));
+  }
+  .acc-sec-head h2 {
+    font-size: var(--fs-2xl);
+  }
+  .acc-tile {
+    min-height: 148px;
+    padding: var(--sp-16);
+  }
+  .acc-tile b {
+    font-size: var(--fs-5xl);
+  }
+  .acc-map {
+    min-height: 0;
+    aspect-ratio: 1200 / 1090;
+  }
+  .acc-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--sp-20) var(--sp-12);
+  }
+  .acc-grid strong {
+    font-size: var(--fs-lg);
+  }
+  .acc-settings li {
+    padding: var(--sp-16);
+    gap: var(--sp-12);
+  }
+  .acc-bento {
+    grid-template-columns: 1fr;
+    grid-template-rows: none;
+  }
+  .acc-hero {
+    grid-row: auto;
+    gap: var(--sp-16);
+  }
+}
+/* Ma conquête v2 : bloc Finistère épuré (centré, grande hermine), tampons par famille Léon / Cornouaille */
+.acc-hero {
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: var(--sp-16);
+}
+@media (max-width: 899px) {
+  .acc-defi {
+    margin-top: var(--sp-4);
+  }
+}
+.acc-defi {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-8);
+  height: var(--tag-h);
+  padding: 0 var(--sp-20);
+  border-radius: var(--tag-r);
+  background: var(--blue-500);
+  color: var(--g-0);
+  font-size: var(--tag-fs);
+  font-weight: var(--fw-bold);
+  box-shadow: var(--shadow-md);
+  transition: background .15s, transform .15s;
+  white-space: nowrap;
+  margin-top: var(--sp-8);
+}
+.acc-set-btn {
+  margin-top: 0;
+  flex: none;
+}
+@media (max-width: 899px) {
+  .acc-mapcard {
+    aspect-ratio: 4 / 3;
+    min-height: 0;
+  }
+  .acc-minis .acc-tile {
+    min-height: 116px;
+  }
+  .acc-stamp-flag {
+    width: 44px;
+    height: 32px;
+  }
+}
+.acc-stamp-flag {
+  display: grid;
+  place-items: center;
+  filter: grayscale(1);
+  opacity: .45;
+  width: 40px;
+  height: 28px;
+  margin-bottom: var(--sp-6);
+}
+@media (max-width: 899px) {
+  .acc-stamps li {
+    padding: var(--sp-16) var(--sp-8) var(--sp-12);
+  }
+}
+.acc-stamps li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  border-radius: var(--r-md);
+  border: 2px dashed var(--g-300);
+  color: var(--ink-3);
+  padding: var(--sp-12) var(--sp-8);
+  gap: var(--sp-2);
+}
+@media (max-width: 899px) {
+  .acc-stamps li strong {
+    font-size: var(--fs-md);
+  }
+}
+.acc-stamps li strong {
+  font-size: var(--fs-md);
+  line-height: var(--lh-tight);
+}
+@media (max-width: 899px) {
+  .acc-badges {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .acc-badges li {
+    grid-template-columns: auto minmax(0, 1fr);
+    padding: var(--sp-12);
+  }
+  .acc-badges li small {
+    grid-column: 2;
+    margin-top: calc(var(--sp-8) * -1);
+  }
+  .acc-badge {
+    width: 40px;
+    height: 40px;
+  }
+  .acc-hero-txt {
+    align-items: center;
+  }
+}
+.acc-hero-txt {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  align-items: center;
+  gap: var(--sp-4);
+}
+@media (max-width: 899px) {
+  .acc-kicker {
+    text-align: center;
+  }
+  .acc-hero .acc-ring {
+    width: 168px !important;
+    height: 168px !important;
+  }
+  .acc-hero .acc-ring svg {
+    width: 168px;
+    height: 168px;
+  }
+  .acc-hero-flag {
+    width: 44px;
+    height: 30px;
+  }
+  .acc-hero-txt strong {
+    font-size: var(--fs-2xl);
+  }
+  .acc-stamps {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--sp-8);
+  }
+  .acc-fam-head .acc-meter {
+    flex-basis: 64px;
+  }
+  .acc-hero {
+    padding: var(--sp-32) var(--sp-20) var(--sp-24);
+  }
+  .acc-hero-pct {
+    font-size: var(--fs-5xl);
+  }
+  .acc-minis .acc-tile b {
+    font-size: var(--fs-3xl);
+  }
+}
+
+/* ── .prot (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.prot span {
+  display: flex;
+  flex-direction: column;
+  line-height: var(--lh-tight);
+}
+
+/* ── .acc-* ── */
+.acc-hero-txt span {
+  font-size: var(--fs-lg);
+  color: var(--ink-2);
+}
+@media (max-width: 899px) {
+  .acc-hero-txt span {
+    font-size: var(--fs-base);
+  }
+}
+
+/* ── .prot (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.prot b {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-bold);
+}
+
+/* ── .place-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.place-address b {
+  display: block;
+  color: var(--ink);
+  font-weight: var(--fw-bold);
+}
+
+/* ── .practical (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.practical--compact b {
+  color: var(--ink);
+  font-weight: var(--fw-semibold);
+}
+
+/* ── .prot (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.prot small {
+  font-size: var(--fs-xs);
+  color: var(--ink-3);
+}
+
+/* ── .anec (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.anec-num small {
+  color: var(--ink-3);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+}
+
+/* ── .go-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.go-app span {
+  flex: 1;
+}
+
+/* ── .sec-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.sec-figure img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  max-height: 380px;
+  object-fit: cover;
+  transition: transform .4s ease;
+}
+
+/* ── .map (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.map-preview > img {
+  position: absolute;
+  max-width: none;
+  user-select: none;
+}
+
+/* ── .sec-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.sec-figure small {
+  margin-left: var(--sp-6);
+  font-size: var(--fs-xs);
+  opacity: .8;
+}
+
+/* ── .terr-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.terr-badge-text small {
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-semibold);
+  letter-spacing: var(--ls-wide);
+  text-transform: uppercase;
+  color: var(--g-500);
+}
+.terr-badge-text b {
+  font-family: var(--font-title);
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-bold);
+  color: var(--g-900);
+}
+@media (max-width: 899px) {
+  .terr-col-flag img {
+    width: 20px;
+    height: 14px;
+    border-radius: var(--r-2xs);
+    display: block;
+  }
+}
+
+/* ── .allspots (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.allspots-head span {
+  font-size: var(--fs-md);
+  color: var(--white-a60);
+}
+.allspots-flag img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ── .uniq (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.uniq-body small {
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-bold);
+  letter-spacing: var(--ls-wide);
+  text-transform: uppercase;
+  color: var(--y-900);
+}
+
+/* ── .pop (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.pop b {
+  display: block;
+  font-size: var(--fs-md);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-tight);
+}
+
+/* ── .gm-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.gm-tip b {
+  display: block;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-tight);
+  color: var(--g-0) !important;
+}
+
+/* ── .progress (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.progress-count b {
+  color: var(--green-400);
+  font-weight: var(--fw-bold);
+}
+
+/* ── .uniq (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.uniq-body b {
+  color: var(--ink);
+  font-size: var(--fs-xl) !important;
+  line-height: var(--lh-snug);
+}
+
+/* ── .pop (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.pop small {
+  display: block;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-medium);
+  color: var(--white-a60);
+  line-height: var(--lh-snug);
+}
+
+/* ── .gm-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.gm-tip small {
+  display: block;
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-medium);
+  color: var(--white-a60) !important;
+}
+
+/* ── .guide (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.guide-credit small {
+  font-size: var(--fs-sm);
+  color: var(--g-400);
+  max-width: 340px;
+  line-height: var(--lh-normal);
+}
+
+/* ── .hero (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.hero-pager-count small {
+  font-size: var(--fs-sm);
+  color: var(--white-a60);
+}
+
+/* ── .acc-* ── */
+.acc-set-txt small {
+  font-size: var(--fs-base);
+  line-height: var(--lh-normal);
+  color: var(--ink-3);
+}
+
+/* ── .pop (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.pop-flag img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ── .ptip (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.ptip b {
+  color: var(--g-0) !important;
+  font-size: var(--fs-md);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-tight);
+}
+
+/* ── .progress (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+@media (max-width: 899px) {
+  .progress-cats--rings b {
+    min-width: 0 !important;
+    text-align: center !important;
+    font-size: var(--fs-md) !important;
+    color: var(--green-400) !important;
+  }
+}
+@media (min-width: 900px) {
+  .progress-cats--rings b {
+    min-width: 0 !important;
+    text-align: center;
+    font-size: var(--fs-md) !important;
+    color: var(--green-400) !important;
+  }
+}
+
+/* ── .acc-* ── */
+.acc-fam-head b {
+  min-width: 40px;
+  text-align: right;
+  font-family: var(--font-title);
+  font-size: var(--fs-md);
+}
+
+/* ── .ptip (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.ptip small {
+  display: block;
+  font-size: var(--fs-xs);
+  line-height: var(--lh-snug);
+  font-weight: var(--fw-regular);
+  color: var(--white-a60) !important;
+}
+
+/* ── .acc-* ── */
+.acc-hero-pct small {
+  margin-left: var(--sp-2);
+  font-size: var(--fs-2xl);
+}
+.acc-badges small {
+  font-size: var(--fs-md);
+  color: var(--ink-3);
+  font-weight: var(--fw-semibold);
+}
+@media (max-width: 899px) {
+  .acc-hero-pct small {
+    font-size: var(--fs-xl);
+  }
+}
+
+/* ── .pm-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+@media (max-width: 899px) {
+  .pm-pager i {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--white-a30);
+    transition: width .2s, background .2s;
+  }
+  .pm-types b {
+    font: var(--fw-bold) var(--fs-sm) var(--font);
+    color: var(--green-400);
+    font-size: var(--fs-xs) !important;
+    margin: 0 !important;
+    line-height: var(--lh-none) !important;
+  }
+}
+
+/* ── .idstrip (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+@media (max-width: 899px) {
+  .idstrip-flag img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+}
+
+/* ── .sheet-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+@media (max-width: 899px) {
+  .sheet-handle i {
+    display: block;
+    width: 42px;
+    height: 5px;
+    margin: var(--sp-8) auto 0;
+    border-radius: var(--r-xs);
+    background: var(--ink-a25);
+  }
+}
+
+/* ── .mf-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+@media (max-width: 899px) {
+  .mf-cta b {
+    font: var(--fw-regular) var(--fs-xl) var(--font-brand);
+    color: var(--y-500);
+    margin: 0 var(--sp-2);
+  }
+}
+
+/* ── .cheer (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.cheer small {
+  display: block;
+  font-size: var(--fs-sm);
+  color: var(--white-a60);
+  margin-top: var(--sp-4);
+  line-height: var(--lh-snug);
+}
+
+/* ── .acc-* ── */
+.acc-fam-head small {
+  font-size: var(--fs-md);
+  color: var(--ink-3);
+}
+
+/* ── .wl-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.wl-lead b {
+  color: var(--g-0);
+  font-weight: var(--fw-bold);
+}
+.wl-steps i {
+  position: absolute;
+  z-index: 2;
+  top: -11px;
+  left: 50%;
+  margin-left: calc(var(--sp-12) * -1);
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--y-500);
+  color: var(--g-900);
+  font: var(--fw-black) var(--fs-sm)/var(--lh-none) var(--font);
+  font-style: normal;
+  box-shadow: 0 0 0 3px var(--g-900);
+}
+.wl-step-t b {
+  font-weight: var(--fw-bold);
+  color: var(--g-0);
+}
+.wl-ring b {
+  position: relative;
+  font: var(--fw-regular) var(--fs-xs) var(--font-brand);
+  color: var(--g-0);
+}
+.wl-ring small {
+  font-size: .6em;
+}
+/* Pop-up de bienvenue : phrase « Penn-ar-Bed » sur 2 lignes séparées de 8 px ; petites lignes sous les étapes */
+.wl-dare b {
+  color: var(--g-0);
+  font-weight: var(--fw-bold);
+  display: block;
+  margin-top: var(--sp-8);
+}
+.wl-tale-page > b {
+  display: block;
+  width: 70%;
+  height: var(--sp-4);
+  margin-bottom: var(--sp-2);
+  border-radius: var(--r-round);
+  background: var(--lg-accent);
+}
+.wl-tale-page > span {
+  display: block;
+  height: var(--sp-2);
+  border-radius: var(--r-round);
+  background: var(--lg-line);
+}
+
+/* ── .map (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+@media (min-width: 900px) {
+  .map-veil span {
+    display: none;
+  }
+}
+
+/* ── .wl-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+@media (min-width: 900px) {
+  .wl-steps i {
+    width: 32px;
+    height: 32px;
+    top: -16px;
+    margin-left: calc(var(--sp-16) * -1);
+    font-size: var(--fs-lg);
+  }
+}
+
+/* ── .lg-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.lg-fig img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: 30% center;
+  border-radius: var(--r-sm);
+  background: var(--lg-line);
+}
+@container (max-width: 560px) {
+  .lg-fig img {
+    aspect-ratio: 16 / 10;
+    object-position: 40% 35%;
+  }
+}
+
+/* ── .acc-* ── */
+.acc-stamp-flag img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* ── .side-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+@media (min-width: 900px) {
+  .side-title b {
+    font: var(--fw-bold) var(--fs-lg) var(--font);
+    color: var(--g-900);
+    margin-right: var(--sp-4);
+  }
+}
+
+/* ── .geo-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.geo-vs-side b {
+  font-size: var(--fs-md);
+  color: var(--white-a85);
+}
+.geo-vs-flag img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.geo-vs-side small {
+  font: var(--fw-semibold) var(--fs-sm) var(--font);
+  color: var(--white-a60);
+  white-space: nowrap;
+}
+
+/* ── .switch (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.switch > span {
+  position: absolute;
+  top: var(--sp-2);
+  left: var(--sp-2);
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--g-0);
+  box-shadow: var(--shadow-sm);
+  transition: transform .2s cubic-bezier(.3,1.4,.5,1);
+}
+
+/* ── Animations ── */
+@keyframes veil-spin { to { transform: rotate(360deg); } }

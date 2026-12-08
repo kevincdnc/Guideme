@@ -1,0 +1,792 @@
+/* Fenêtres : position, connexion, partage */
+
+/* ── .modal ── */
+@media (min-width: 900px) {
+  .modal-actions {
+    position: absolute;
+    z-index: 21;
+    left: calc(50% + var(--modal-w) / 2 + 16px);
+    display: flex;
+    flex-direction: column;
+    gap: var(--sp-12);
+    animation: fade .25s ease;
+    top: 30px;
+  }
+}
+
+/* ── .share ── */
+/* Popup de partage */
+.share {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: grid;
+  place-items: center;
+  animation: fade .2s ease;
+}
+.share-scrim {
+  position: absolute;
+  inset: 0;
+  background: var(--ink-a60);
+}
+.share-box {
+  position: relative;
+  width: min(440px, calc(100% - var(--sp-32)));
+  max-height: calc(100% - var(--sp-48));
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-16);
+  padding: var(--sp-20) var(--sp-24) var(--sp-16);
+  border-radius: var(--r-lg);
+  background: var(--g-0);
+  box-shadow: var(--shadow-lg);
+}
+.share-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.share-head h2 {
+  font-size: var(--fs-2xl);
+  letter-spacing: var(--ls-tight);
+}
+.share-preview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  height: min(46vh, 420px);
+  border-radius: var(--r-md);
+  background: var(--surface-2);
+  padding: var(--sp-12);
+}
+.share-preview img {
+  height: 100%;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  border-radius: var(--r-sm);
+  box-shadow: var(--shadow-md);
+}
+.share-loading {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 3px solid var(--line-2);
+  border-top-color: var(--ink);
+  animation: spin .8s linear infinite;
+}
+.share-actions {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: var(--sp-8);
+}
+.share-actions button {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-6);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-medium);
+  color: var(--ink-2);
+  text-align: center;
+  line-height: var(--lh-tight);
+}
+.share-ico {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--surface-2);
+  color: var(--ink);
+  transition: transform .15s;
+}
+.share-ico svg {
+  width: 22px;
+  height: 22px;
+}
+.share-actions button:hover .share-ico {
+  transform: scale(1.06);
+}
+.share-ico--story {
+  color: var(--g-0);
+  background: linear-gradient(45deg, var(--y-500), var(--red-500), var(--blue-500));
+}
+.share-ico--fb {
+  color: var(--g-0);
+  background: var(--blue-500);
+}
+.share-ico--save {
+  color: var(--g-0);
+  background: var(--g-900);
+}
+.share-msg {
+  min-height: 1lh;
+  margin: 0;
+  text-align: center;
+  font-size: var(--fs-md);
+  font-weight: var(--fw-semibold);
+  color: var(--green-700);
+  opacity: 0;
+  transition: opacity .2s;
+}
+.share-msg.is-on {
+  opacity: 1;
+}
+/* ===== Bouton partage de la fiche : même taille que le bouton to-do, sans cadre ni fond (sauf au survol) ===== */
+.share-btn {
+  width: 42px;
+  padding: 0;
+  justify-content: center;
+  background: transparent !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+  color: var(--ink-3);
+  opacity: .55;
+}
+.share-btn:hover,
+.share-btn:focus-visible {
+  background: var(--surface-2) !important;
+  border-color: var(--line-2) !important;
+  color: var(--ink);
+  opacity: 1;
+}
+/* Boutons de la fiche : to-do et partager au même format (trait 2, 20 px, même gris), proche de la case « Je l'ai déjà visité » */
+.guide-actions .share-btn svg {
+  width: 20px !important;
+  height: 20px !important;
+}
+.guide-actions .share-btn:focus-visible,
+.guide-actions .share-btn {
+  opacity: 1 !important;
+  color: var(--g-500);
+}
+.guide-actions .share-btn:hover {
+  opacity: 1 !important;
+  color: var(--ink);
+}
+@media (max-width: 899px) {
+  .share {
+    place-items: end center;
+  }
+  .share-box {
+    width: 100%;
+    max-height: 92%;
+    border-radius: var(--r-lg) var(--r-lg) 0 0;
+    padding-bottom: calc(var(--sp-16) + env(safe-area-inset-bottom));
+  }
+}
+
+/* ── .prot (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.prot svg {
+  width: 22px;
+  height: 22px;
+  flex: 0 0 auto;
+}
+
+/* ── .place-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.place-address > svg {
+  flex: none;
+  margin-top: var(--sp-2);
+  color: var(--ink-3);
+}
+
+/* ── .gm-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.gm-pop-flag svg {
+  flex: 0 0 auto;
+}
+
+/* ── .prot (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.prot-chip > svg {
+  width: 22px;
+  height: 22px;
+}
+
+/* ── .compass (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.compass svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* ── .gm-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.gm-pop-badge svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* ── .idc (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.idc-label svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* ── .gm-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+@media (hover: hover) {
+  .gm-pop-type svg {
+    width: 16px;
+    height: 16px;
+    flex: 0 0 16px;
+    color: var(--g-0);
+  }
+}
+.gm-pop-medals svg {
+  flex: 0 0 auto;
+}
+
+/* ── .guide (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.guide-credit-logo svg {
+  width: 110px;
+  height: auto;
+}
+
+/* ── .share ── */
+.share-btn svg {
+  width: 22px;
+  height: 22px;
+}
+
+/* ── .zoom-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+@media (max-width: 899px) {
+  .zoom-chip--mobile svg {
+    color: var(--g-500);
+  }
+}
+
+/* ── .idc (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.idc-access-dd > svg {
+  color: var(--ink-3);
+  transition: transform .2s;
+}
+
+/* ── .tlx-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.tlx-kind svg {
+  flex: 0 0 auto;
+}
+.tlx-dot svg {
+  width: 13px;
+  height: 13px;
+}
+
+/* ── .prot (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.prot-logo svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* ── .tag (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.tag-prot-logo svg {
+  width: 16px;
+  height: 16px;
+  display: block;
+}
+
+/* ── .prot (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.prot-mono svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* ── .minimap (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.minimap-label svg {
+  display: none;
+}
+
+/* ── .geo-* ── */
+/* ===== Pop-up « Activer ma position » (src/components/GeoPrompt.jsx) : animation reprise de Routdoor, couleurs GuideMe ===== */
+.geo-prompt {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: grid;
+  place-items: center;
+  padding: var(--sp-16);
+  animation: fade .2s ease;
+}
+.geo-scrim {
+  position: absolute;
+  inset: 0;
+  background: var(--ink-a60);
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(2px);
+}
+.geo-box {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--r-lg);
+  background: var(--g-900);
+  border: 1px solid var(--white-a8);
+  box-shadow: var(--shadow-lg);
+  color: var(--g-0);
+  animation: geoIn .35s cubic-bezier(.2,.9,.3,1.2) both;
+}
+.geo-ill {
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(120% 90% at 50% 70%, color-mix(in srgb, var(--y-500) 22%, var(--g-900)) 0%, var(--g-900) 70%);
+  height: 180px;
+  border-radius: var(--r-md);
+}
+.geo-ground {
+  position: absolute;
+  left: 50%;
+  top: 74%;
+  transform: translate(-50%, -50%);
+  perspective: 400px;
+  z-index: 1;
+}
+.geo-plane {
+  position: relative;
+  width: 160px;
+  height: 160px;
+  transform: rotateX(72deg);
+  transform-style: preserve-3d;
+}
+.geo-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px solid var(--y-500);
+  opacity: 0;
+  animation: geoRing 4.2s ease-out infinite;
+}
+.geo-shadow {
+  position: absolute;
+  left: 58px;
+  top: 58px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--ink-a60), transparent 70%);
+  animation: geoShadow 2.8s ease-in-out 1.1s infinite;
+}
+.geo-float {
+  position: relative;
+  width: 52px;
+  height: 60px;
+  margin-top: calc(var(--sp-4) * -1);
+  perspective: 500px;
+  animation: geoFloat 2.8s ease-in-out 1.1s infinite;
+  z-index: 1;
+}
+.geo-spin {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+  animation: geoSpin 1.1s cubic-bezier(.22,.8,.3,1) 1 both;
+}
+.geo-layer {
+  position: absolute;
+  inset: 0;
+  backface-visibility: visible;
+}
+.geo-stop-1 {
+  stop-color: var(--y-200);
+}
+.geo-stop-2 {
+  stop-color: var(--y-500);
+}
+.geo-stop-3 {
+  stop-color: var(--y-700);
+}
+.geo-side {
+  fill: var(--y-900);
+}
+.geo-body h2 {
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-tight);
+  font-size: var(--fs-3xl);
+}
+.geo-body > p {
+  margin: var(--sp-8) 0 0;
+  line-height: var(--lh-normal);
+  color: var(--white-a60);
+  margin-top: var(--sp-12);
+  font-size: var(--fs-lg);
+}
+.geo-reasons {
+  list-style: none;
+  margin: var(--sp-16) 0 0;
+  padding: 0;
+  display: grid;
+  margin-top: var(--sp-20);
+  gap: var(--sp-16);
+}
+.geo-reasons li {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-12);
+  font-size: var(--fs-base);
+  line-height: var(--lh-snug);
+  color: var(--white-a85);
+}
+.geo-reasons li > span {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--white-a8);
+  color: var(--y-500);
+}
+.geo-reasons li:last-child {
+  color: var(--white-a60);
+}
+.geo-reasons li:last-child > span {
+  color: var(--green-400);
+}
+.geo-actions {
+  display: flex;
+  gap: var(--sp-12);
+  margin-top: var(--sp-24);
+}
+.geo-btn {
+  flex: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-8);
+  height: var(--tag-h);
+  padding: 0 var(--sp-12);
+  border-radius: var(--tag-r);
+  font: var(--fw-semibold) var(--tag-fs) var(--font);
+  white-space: nowrap;
+  transition: background .15s, transform .12s;
+}
+.geo-btn--ghost {
+  color: var(--white-a85);
+  border: 1px solid var(--white-a15);
+  background: transparent;
+}
+.geo-btn--ghost:hover {
+  background: var(--white-a8);
+}
+.geo-btn--go {
+  flex: 1.4;
+  color: var(--g-900);
+  background: var(--y-500);
+  font-weight: var(--fw-bold);
+}
+.geo-btn--go:hover {
+  background: var(--y-200);
+}
+.geo-btn:active {
+  transform: translateY(1px);
+}
+/* Pop-up géoloc : le match Léon vs Cornouaille (couleurs des territoires, src/data/meta.js) */
+.geo-vs {
+  border-radius: var(--r-md);
+  background: var(--white-a8);
+  margin-top: var(--sp-24);
+  padding: var(--sp-16) var(--sp-16) var(--sp-12);
+}
+.geo-vs-head {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--sp-8);
+}
+.geo-vs-side {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-8);
+  font: var(--fw-bold) var(--fs-base) var(--font-title);
+}
+.geo-vs-flag {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 20px;
+}
+.geo-vs-bar {
+  position: relative;
+  display: flex;
+  height: 12px;
+  margin: var(--sp-12) 0 var(--sp-8);
+  border-radius: var(--r-xs);
+}
+.geo-vs-l {
+  height: 100%;
+  border-radius: var(--r-xs) 0 0 var(--r-xs);
+  background: var(--leon);
+  transition: width .6s ease;
+}
+.geo-vs-r {
+  flex: 1;
+  height: 100%;
+  border-radius: 0 var(--r-xs) var(--r-xs) 0;
+  background: var(--corn);
+}
+.geo-vs-badge {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%) rotate(-6deg);
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 24px;
+  border-radius: var(--r-xs);
+  background: var(--g-900);
+  border: 2px solid var(--g-0);
+  font: var(--fw-black) var(--fs-xs) var(--font-title);
+  font-style: normal;
+  color: var(--g-0);
+}
+.geo-vs-cap {
+  margin: 0;
+  font-size: var(--fs-sm);
+  line-height: var(--lh-snug);
+  color: var(--white-a60);
+  text-align: center;
+}
+.geo-herm {
+  position: absolute;
+  inset: calc(var(--sp-8) * -1);
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  place-items: center;
+  row-gap: var(--sp-8);
+  color: var(--y-500);
+  opacity: .14;
+  -webkit-mask-image: radial-gradient(70% 90% at 50% 55%, var(--g-900) 0%, transparent 85%);
+  mask-image: radial-gradient(70% 90% at 50% 55%, var(--g-900) 0%, transparent 85%);
+}
+.geo-herm svg:nth-child(20n + 11),
+.geo-herm svg:nth-child(20n + 12),
+.geo-herm svg:nth-child(20n + 13),
+.geo-herm svg:nth-child(20n + 14),
+.geo-herm svg:nth-child(20n + 15),
+.geo-herm svg:nth-child(20n + 16),
+.geo-herm svg:nth-child(20n + 17),
+.geo-herm svg:nth-child(20n + 18),
+.geo-herm svg:nth-child(20n + 19),
+.geo-herm svg:nth-child(20n + 20) {
+  transform: translateX(50%);
+}
+.geo-body {
+  padding: var(--sp-24) var(--sp-16) var(--sp-8);
+}
+.acc-hero .geo-vs {
+  margin: auto 0 0;
+}
+/* ==========================================================================
+   Connexion / création de compte (src/components/Auth.jsx) : même pop-up que « Activer ma position »
+   ========================================================================== */
+.auth .geo-body {
+  padding-top: var(--sp-32);
+}
+.auth .geo-body p {
+  margin: var(--sp-8) 0 0;
+  font-size: var(--fs-base);
+  line-height: var(--lh-normal);
+  color: var(--white-a60);
+}
+.auth .geo-body p b {
+  color: var(--g-0);
+  font-weight: var(--fw-semibold);
+}
+@media (max-width: 899px) {
+  .geo-prompt {
+    place-items: end center;
+    padding: 0;
+  }
+  .geo-box {
+    width: 100%;
+    border-radius: var(--r-lg) var(--r-lg) 0 0;
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+}
+/* Pop-up géoloc, v2 : plus large et aérée, illustration en retrait (même marge en haut que sur les côtés), semis d'hermines,
+   match Léon vs Cornouaille juste au-dessus des boutons, avec le pourcentage de chaque camp */
+.geo-box {
+  width: min(480px, 100%);
+  padding: var(--sp-16);
+}
+@media (max-width: 899px) {
+  .geo-box {
+    padding: var(--sp-12) var(--sp-12) calc(var(--sp-12) + env(safe-area-inset-bottom));
+  }
+  .geo-ill {
+    height: 150px;
+  }
+  .geo-body {
+    padding: var(--sp-20) var(--sp-8) var(--sp-4);
+  }
+  .geo-body h2 {
+    font-size: var(--fs-2xl);
+  }
+  .geo-body > p {
+    font-size: var(--fs-base);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .geo-ring {
+    animation: none;
+    opacity: .4;
+  }
+  .geo-shadow,
+  .geo-float,
+  .geo-spin {
+    animation: none;
+  }
+}
+
+/* ── .auth ── */
+.auth-close {
+  position: absolute;
+  top: var(--sp-12);
+  right: var(--sp-12);
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--white-a8);
+  color: var(--white-a85);
+}
+.auth-close:hover {
+  background: var(--white-a15);
+}
+.auth-ico {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin-bottom: var(--sp-16);
+  border-radius: 50%;
+  background: var(--white-a8);
+  color: var(--y-500);
+}
+.auth-google {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-12);
+  width: 100%;
+  height: var(--tag-h);
+  margin-top: var(--sp-24);
+  border-radius: var(--tag-r);
+  background: var(--g-0);
+  color: var(--g-900);
+  font: var(--fw-bold) var(--fs-base) var(--font);
+}
+.auth-google:hover {
+  background: var(--g-100);
+}
+.auth-or {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-12);
+  margin: var(--sp-16) 0;
+  color: var(--white-a60);
+  font-size: var(--fs-sm);
+}
+.auth-or::before,
+.auth-or::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--white-a15);
+}
+.auth-label {
+  display: block;
+  margin-bottom: var(--sp-8);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  color: var(--white-a85);
+}
+.auth-input {
+  display: block;
+  width: 100%;
+  height: var(--tag-h);
+  padding: 0 var(--sp-16);
+  border-radius: var(--tag-r);
+  border: 1px solid var(--white-a15);
+  background: var(--white-a8);
+  color: var(--g-0);
+  font: var(--fw-medium) var(--fs-base) var(--font);
+  outline: none;
+}
+.auth-input::placeholder {
+  color: var(--white-a30);
+}
+.auth-input:focus {
+  border-color: var(--y-500);
+  background: var(--white-a15);
+}
+.auth p + .auth-input {
+  margin-top: var(--sp-24);
+}
+.auth-code {
+  text-align: center;
+  letter-spacing: var(--ls-wide);
+  font: var(--fw-bold) var(--fs-xl) var(--font-brand);
+}
+.auth-submit {
+  width: 100%;
+  margin-top: var(--sp-12);
+}
+.auth-submit:disabled,
+.auth-google:disabled {
+  opacity: .5;
+  cursor: default;
+}
+.auth .geo-body p.auth-note {
+  margin-top: var(--sp-16);
+  font-size: var(--fs-sm);
+  color: var(--white-a60);
+}
+.auth-links {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--sp-12);
+  margin-top: var(--sp-16);
+}
+.auth-links button {
+  font-size: var(--fs-sm);
+  color: var(--white-a85);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.auth-guest {
+  font-size: var(--fs-sm);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  display: block;
+  margin: var(--sp-20) auto 0;
+  color: var(--white-a60);
+}
+.auth-links button:disabled {
+  color: var(--white-a30);
+  text-decoration: none;
+  cursor: default;
+}
+.auth-guest:hover,
+.auth-links button:not(:disabled):hover {
+  color: var(--g-0);
+}
+
+/* ── Animations ── */
+@keyframes spin { to { transform: rotate(360deg); } }
+
+@keyframes geoIn { from { opacity: 0; transform: translateY(12px) scale(.97); } to { opacity: 1; transform: none; } }
+
+@keyframes geoSpin { from { transform: rotateY(-180deg); } to { transform: rotateY(0deg); } }
+
+@keyframes geoFloat { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+
+@keyframes geoRing { 0% { transform: scale(.3); opacity: .45; } 100% { transform: scale(1.2); opacity: 0; } }
+
+@keyframes geoShadow { 0%, 100% { transform: scale(1); opacity: .9; } 50% { transform: scale(.75); opacity: .55; } }

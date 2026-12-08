@@ -1,0 +1,249 @@
+/* Socle : remise à zéro, éléments HTML, états génériques */
+
+/* ── Éléments HTML ── */
+/* ==========================================================================
+   guideme.bzh — thème clair, contrasté, mobile d'abord.
+   Typographie : Inter (texte), Sora (logo et titres).
+   ========================================================================== */
+* {
+  box-sizing: border-box;
+}
+html {
+  height: 100%;
+  margin: 0;
+}
+body {
+  height: 100%;
+  margin: 0;
+  font-family: var(--font);
+  color: var(--ink);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior: none;
+  overflow: hidden;
+}
+#root {
+  height: 100%;
+  margin: 0;
+}
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  border: 0;
+  background: none;
+  padding: 0;
+}
+a {
+  color: var(--sea);
+}
+/* Titres (Rubik) en 700 partout, y compris dans les cartes */
+h1,
+h2,
+h3 {
+  font-family: var(--font-title);
+  margin: 0;
+  letter-spacing: var(--ls-snug);
+  font-weight: var(--fw-bold) !important;
+}
+img {
+  display: block;
+  max-width: 100%;
+}
+:focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--blue-700) 55%, transparent);
+  outline-offset: 2px;
+  border-radius: var(--r-sm);
+}
+h4 {
+  letter-spacing: var(--ls-snug);
+  font-weight: var(--fw-bold) !important;
+}
+@media (max-width: 899px) {
+  button,
+  [role="button"] {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* ── .is-* ── */
+.progress-menu li button.is-done {
+  color: var(--ink);
+  font-weight: var(--fw-semibold);
+}
+.practical li.is-warn {
+  background: var(--g-100);
+  border-color: var(--y-100);
+}
+.seg button.is-on em {
+  color: var(--g-0);
+  background: var(--g-900);
+}
+.practical--compact li.is-warn svg {
+  color: var(--y-700);
+}
+.media-tabs button.is-on {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--g-0);
+}
+.media-tabs button.is-on em {
+  color: var(--white-a60);
+}
+/* passage lu : même surlignage que les paragraphes du récit */
+.lg-card .is-reading {
+  background: color-mix(in srgb, var(--lg-accent) 12%, transparent);
+  box-shadow: 0 0 0 var(--sp-6) color-mix(in srgb, var(--lg-accent) 12%, transparent);
+  border-radius: var(--r-xs);
+  transition: background .25s, box-shadow .25s;
+}
+.acc-stamps li.is-on {
+  transform: rotate(var(--rot));
+  border: 2px solid var(--green-500);
+  background: var(--green-50);
+  color: var(--green-700);
+  box-shadow: var(--shadow-sm);
+}
+.acc-stamps li.is-on strong {
+  color: var(--ink);
+}
+.acc-badges li.is-on {
+  background: var(--g-0);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  box-shadow: var(--shadow-sm);
+}
+@media (hover: hover) {
+  .map .gm-marker.is-available:hover .gm-pop-facts b.is-long {
+    font-size: var(--fs-sm);
+  }
+  .map .gm-marker.is-available:hover .gm-pop-facts b.is-xlong {
+    font-size: var(--fs-xs);
+  }
+}
+@media (max-width: 899px) {
+  .progress-menu--sheet .progress-cats li.is-on {
+    background: var(--white-a15);
+  }
+  .pm-pager button.is-on i {
+    width: 18px;
+    border-radius: var(--r-xs);
+    background: var(--g-0);
+  }
+  .topbar .progress-menu--sheet .pm-pager button.is-on i {
+    width: 7px !important;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--g-0);
+  }
+  .progress-cats--rings li.is-on {
+    background: var(--white-a8);
+  }
+  .terr-col-big > button.is-on {
+    color: var(--g-900);
+    background: var(--g-0) !important;
+  }
+  .terr-col-list button.is-on {
+    background: var(--white-a15);
+    color: var(--g-0) !important;
+  }
+  .pm-types li.is-on button {
+    background: var(--white-a15) !important;
+  }
+}
+@media (min-width: 900px) {
+  .aside-card .practical li.is-warn {
+    background: var(--accent-soft);
+  }
+  .progress-cats--rings li.is-on {
+    background: var(--white-a8);
+  }
+}
+
+/* ── .mobile-only ── */
+@media (min-width: 900px) {
+  .guide--page .mobile-only {
+    display: none !important;
+  }
+  /* ---------- Fiche en pop-up (desktop) : largeur fixe, deux colonnes, carte du Finistère à droite ---------- */
+  .guide--modal .mobile-only {
+    display: none !important;
+  }
+}
+
+/* ── .img-fallback ── */
+/* Repli quand une image ne charge pas */
+.img-fallback {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  min-height: 100%;
+  color: #a3a3a3;
+  background: repeating-linear-gradient(135deg, var(--g-100) 0 8px, var(--g-100) 8px 16px);
+}
+.gallery-btn .img-fallback {
+  aspect-ratio: 4 / 3;
+  height: auto;
+}
+.hero .img-fallback {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, #9dd8f5, #0a6cff);
+  color: rgba(255,255,255,.8);
+}
+.allspots-thumb .img-fallback {
+  width: 100%;
+  height: 100%;
+  background: #2a2a2a !important;
+  color: #666;
+  display: grid;
+  place-items: center;
+}
+
+/* ── .draw-check ── */
+.draw-check path {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 3.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: drawCheck .32s cubic-bezier(.65,0,.35,1) .06s forwards;
+}
+
+/* ── .type-icon ── */
+.tag:not(.is-active):hover svg.type-icon {
+  opacity: .85;
+}
+
+/* ── .has-* ── */
+/* Bulle du bouton to-do : même style que les autres popovers */
+.has-pop {
+  position: relative;
+  overflow: visible !important;
+}
+
+/* ── .emoji ── */
+/* =============================================================================================
+   Popup d'accueil v12 (maquette design/accueil/v12.html) : carte noire, stepper 1-2-3, types qui défilent
+   ============================================================================================= */
+/* Emojis : on privilégie le rendu Apple (iOS / macOS) partout où il est disponible */
+.emoji {
+  font-family: 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif;
+  font-style: normal;
+  font-weight: var(--fw-regular);
+}
+
+/* ── Animations ── */
+@keyframes drawCheck { to { stroke-dashoffset: 0; } }

@@ -23,7 +23,7 @@
 
 ## Design system (interface web et mobile)
 
-- **Source unique** : les tokens en tête de `src/styles.css` (bloc `:root`) — couleurs (`--g-*`, `--y-*`,
+- **Source unique** : les tokens de `src/styles/tokens.css` (bloc `:root`) — couleurs (`--g-*`, `--y-*`,
   `--green-*`, `--blue-*`, `--red-*`), tailles de texte `--fs-*`, interlignages `--lh-*`, graisses `--fw-*`,
   espacements de lettres `--ls-*`, espacements `--sp-*` (grille de 4 px), rayons `--r-*`, ombres `--shadow-*`,
   tags `--tag-h` / `--tag-fs` / `--tag-r`, médailles `--medal-*` (palette illustrative à part).
@@ -34,6 +34,9 @@
   carte de lieu, en-tête de panneau, libellé de section…) et les tokens. Pas de nouvelle variante de taille,
   de couleur ou d'arrondi sans l'avoir proposée et fait valider. Une valeur vraiment nouvelle devient d'abord
   un token dans `:root`.
+- **Rangement du CSS** : `src/styles/index.css` importe les feuilles dans l'ordre de la cascade (jetons, socle,
+  composants partagés dans `components/`, écrans dans `screens/`). Une règle va dans le fichier de son composant
+  (classe la plus à droite du sélecteur). Ne pas changer l'ordre des imports sans relancer `qa/snap.cjs` / `qa/diff.cjs`.
 - **Pas de valeur en dur ni de pixel à virgule** hors des tokens : le contrôle `npm run ds:check` (lancé à
   chaque `npm run build`) bloque toute nouvelle valeur en dur. Les exceptions historiques assumées sont
   listées dans `design/ds-baseline.json` ; après en avoir corrigé, `npm run ds:baseline` met la liste à jour.

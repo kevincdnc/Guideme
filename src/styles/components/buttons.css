@@ -1,0 +1,371 @@
+/* Boutons */
+
+/* ── .icon-btn ── */
+.icon-btn {
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  display: grid;
+  place-items: center;
+  border-radius: var(--r-md);
+  background: var(--white-a95);
+  color: var(--ink);
+  box-shadow: 0 2px 10px color-mix(in srgb, var(--blue-900) 18%, transparent);
+}
+.guide-bar.is-compact .icon-btn {
+  box-shadow: none;
+  background: var(--surface-2);
+}
+.icon-btn--dark {
+  background: var(--white-a15);
+  color: var(--g-0);
+  box-shadow: none;
+}
+.icon-btn--share svg {
+  transition: opacity .15s;
+  opacity: 1 !important;
+}
+.icon-btn--share:hover svg,
+.icon-btn--share:focus-visible svg {
+  opacity: 1;
+}
+@media (min-width: 900px) {
+  .guide--modal .guide-bar > .icon-btn {
+    display: none;
+  }
+}
+
+/* ── .action-btn ── */
+/* 8 px : tout ce qui se clique */
+/* « Je l'ai déjà visité » et boutons voisins : contour plus léger */
+.action-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-8);
+  height: 42px;
+  padding: 0 var(--sp-16);
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-semibold);
+  color: var(--ink);
+  background: var(--surface);
+  border: 1.5px solid var(--line-2);
+  transition: background .15s, border-color .15s, color .15s, transform .1s;
+  border-radius: var(--r-sm) !important;
+  border-color: var(--line-2) !important;
+}
+.action-btn:active {
+  transform: scale(.97);
+}
+.guide-actions .action-btn:not(.share-btn):not(.is-checked):not(.is-on) {
+  border-color: var(--line-2) !important;
+}
+@media (min-width: 900px) {
+  .guide--modal .bar-actions .action-btn {
+    height: 38px;
+    font-size: var(--fs-base);
+  }
+}
+
+/* ── .visit-* ── */
+.visit-box {
+  width: 20px;
+  height: 20px;
+  border-radius: var(--r-sm);
+  border: 2px solid var(--line-2);
+  display: grid;
+  place-items: center;
+  background: var(--g-0);
+  transition: background .15s, border-color .15s;
+}
+.visit-btn.is-checked {
+  background: var(--green-50);
+  color: var(--green-700);
+  border-color: var(--green-400) !important;
+}
+.visit-btn.is-checked .visit-box {
+  background: var(--green-500);
+  border-color: var(--green-500);
+  color: var(--g-0);
+  animation: boxFill .22s ease-out;
+}
+.visit-btn .visit-box {
+  width: 18px;
+  height: 18px;
+  border-radius: var(--r-xs);
+  border-width: 1.5px;
+  border-color: var(--line-2) !important;
+}
+.visit-btn:not(.is-checked) .visit-box {
+  border-color: var(--ink-a25) !important;
+}
+
+/* ── .nav-chip ── */
+.nav-chip {
+  flex: 0 0 auto;
+  padding: var(--sp-8) var(--sp-12);
+  border-radius: var(--r-sm);
+  font-size: var(--fs-base);
+  font-weight: var(--fw-semibold);
+  color: var(--ink-2);
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+.nav-chip.is-active {
+  background: var(--g-900) !important;
+  color: var(--g-0);
+  border-color: var(--g-900);
+}
+/* Onglets de la fiche (Le récit, Dates clés…) : 38 px partout */
+.guide .nav-chip {
+  height: var(--nav-chip-h);
+  display: inline-flex;
+  align-items: center;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+@media (min-width: 900px) {
+  /* En-tête : onglets à la hauteur des boutons de droite */
+  .guide--modal .guide-bar.is-compact .nav-chip {
+    height: 38px;
+    display: inline-flex;
+    align-items: center;
+    padding: 0 var(--sp-16);
+  }
+}
+
+/* ── .listen-btn ── */
+.listen-btn {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-6);
+  padding: var(--sp-8) var(--sp-12);
+  font-size: var(--fs-md);
+  font-weight: var(--fw-semibold);
+  border-radius: var(--r-sm) !important;
+  background: var(--y-100) !important;
+  color: var(--y-900);
+}
+.listen-btn:hover {
+  background: var(--y-200) !important;
+}
+
+/* ── .close-btn ── */
+@media (min-width: 900px) {
+  .close-btn:hover {
+    background: var(--g-0);
+    color: var(--primary-ink);
+  }
+  .guide-bar.is-compact .close-btn {
+    box-shadow: none;
+    background: var(--surface-2);
+  }
+  .guide--modal .guide-bar .close-btn {
+    display: none;
+  }
+}
+
+/* ── .pill-btn ── */
+@media (max-width: 899px) {
+  .pill-btn {
+    display: inline-grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    border-radius: var(--r-md);
+    background: var(--white-a95);
+    color: var(--ink);
+    box-shadow: var(--shadow-md);
+  }
+  .pill-btn span {
+    display: none;
+  }
+  .guide-bar.is-compact .pill-btn {
+    box-shadow: none;
+    background: var(--surface-2);
+  }
+}
+@media (min-width: 900px) {
+  .pill-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--sp-6);
+    height: 42px;
+    padding: 0 var(--sp-16) 0 var(--sp-12);
+    border-radius: var(--r-sm);
+    font-weight: var(--fw-semibold);
+    font-size: var(--fs-base);
+    text-decoration: none;
+    background: var(--white-a95);
+    color: var(--ink);
+    box-shadow: var(--shadow-md);
+  }
+  .pill-btn:hover {
+    background: var(--g-0);
+    color: var(--primary-ink);
+  }
+  .guide-bar.is-compact .pill-btn:not(.pill-btn--primary) {
+    box-shadow: none;
+    background: var(--surface-2);
+  }
+}
+
+/* ── .modal-action ── */
+/* En haut à droite : partager de la même couleur que la croix de fermeture */
+.modal-action--share svg {
+  transition: opacity .15s;
+  opacity: 1 !important;
+}
+.modal-action--share:hover svg,
+.modal-action--share:focus-visible svg {
+  opacity: 1;
+}
+@media (min-width: 900px) {
+  .modal-action {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: var(--g-0);
+    color: var(--ink);
+    box-shadow: var(--shadow-lg);
+    transition: transform .12s, background .15s;
+  }
+}
+.modal-action--share {
+  color: var(--ink);
+}
+@media (min-width: 900px) {
+  .modal-action:hover {
+    transform: scale(1.06);
+  }
+  .modal-action:active {
+    transform: scale(.95);
+  }
+}
+
+/* ── .fav-btn ── */
+.guide-actions .fav-btn:not(.is-on):hover {
+  color: var(--ink) !important;
+}
+@media (min-width: 900px) {
+  .guide--modal .bar-actions .fav-btn {
+    width: 38px;
+  }
+}
+
+/* ── .seg ── */
+/* Onglets segmentés : même composant que « Icônes / BD » (.zoom-sizes), à la hauteur des tags (--tag-h) */
+.seg {
+  display: flex;
+  gap: var(--sp-2);
+  padding: var(--sp-4);
+  border-radius: var(--r-sm);
+  background: var(--g-200);
+}
+.seg button {
+  flex: 1 1 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-6);
+  height: calc(var(--tag-h) - var(--sp-8));
+  padding: 0 var(--sp-16);
+  border-radius: var(--r-sm);
+  font: var(--fw-semibold) var(--tag-fs) var(--font);
+  color: var(--g-600);
+  white-space: nowrap;
+}
+.seg button:hover {
+  color: var(--g-900);
+  background: var(--white-a60);
+}
+
+/* ── .is-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.seg button.is-on {
+  background: var(--g-0);
+  color: var(--g-900);
+  box-shadow: var(--shadow-sm);
+}
+
+/* ── .seg ── */
+.seg button em {
+  font-style: normal;
+  font-size: var(--fs-sm);
+  color: var(--g-500);
+  background: var(--ink-a8);
+  padding: var(--sp-2) var(--sp-6);
+  border-radius: var(--r-xs);
+}
+.seg button.seg-done svg {
+  color: var(--flag-done);
+}
+.seg button.seg-want svg {
+  color: var(--flag-want);
+  fill: var(--flag-want);
+}
+.seg-short {
+  display: none;
+}
+.seg--fill {
+  width: 100%;
+}
+.seg button.seg-set {
+  flex: 0 0 auto;
+}
+@media (max-width: 380px) {
+  .acc-edit .seg-short {
+    display: none;
+  }
+}
+@media (max-width: 899px) {
+  .seg-long {
+    display: none;
+  }
+  .seg-short {
+    display: inline;
+  }
+  .acc-tabs button.seg-set {
+    padding: 0 var(--sp-12);
+  }
+}
+@media (max-width: 440px) {
+  .acc-tabs button.seg-set {
+    padding: 0 var(--sp-8);
+  }
+}
+
+/* ── .more-btn ── */
+/* Lire la suite */
+.more-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-6);
+  margin-top: var(--sp-2);
+  padding: var(--sp-8) var(--sp-12);
+  border-radius: var(--r-sm);
+  border: 1px solid var(--line-2);
+  background: var(--surface);
+  font-size: var(--fs-base);
+  font-weight: var(--fw-semibold);
+  color: var(--ink);
+  cursor: pointer;
+}
+.more-btn:hover {
+  background: var(--surface-2);
+}
+.media .more-btn {
+  margin-top: var(--sp-16);
+}
+
+/* ── .switch ── */
+.switch.is-on {
+  background: var(--flag-done);
+}
+.switch.is-on > span {
+  transform: translateX(20px);
+}
+
+/* ── Animations ── */
+@keyframes boxFill { 0% { transform: scale(.85); } 60% { transform: scale(1.08); } 100% { transform: none; } }

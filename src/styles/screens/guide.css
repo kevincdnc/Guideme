@@ -1,0 +1,1012 @@
+/* Fiche : structure */
+
+/* ── .guide ── */
+.guide {
+  position: absolute;
+  z-index: 20;
+  inset: 0;
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+  animation: guideIn .32s cubic-bezier(.2,.8,.25,1);
+}
+.guide-scroll {
+  flex: 1;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scroll-behavior: auto;
+}
+/* Onglets : dans la barre du haut, seulement une fois l'en-tête dépassé */
+.guide-bar {
+  position: absolute;
+  z-index: 4;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--sp-12);
+  padding: calc(10px + var(--safe-top)) 12px 10px;
+  transition: background .2s, box-shadow .2s;
+  flex-wrap: wrap;
+}
+/* Barre de la fiche au défilement : titre en Rubik */
+.guide-bar-title {
+  flex: 1;
+  font-weight: var(--fw-bold);
+  opacity: 0;
+  transform: translateY(4px);
+  transition: .2s;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-family: var(--font-title) !important;
+  font-size: var(--fs-2xl) !important;
+}
+.guide-bar.is-compact {
+  background: var(--white-a95);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 1px 0 var(--line);
+}
+.guide-bar.is-compact .guide-bar-title {
+  opacity: 1;
+  transform: none;
+}
+.guide-bar:not(.is-compact) {
+  justify-content: space-between;
+}
+.guide-head {
+  position: relative;
+  margin-top: calc(var(--sp-16) * -1);
+  background: var(--bg);
+  border-radius: var(--r-md) var(--r-md) 0 0;
+  padding: var(--sp-20) var(--sp-20) var(--sp-6);
+}
+.guide-head h1 {
+  font-size: clamp(28px, 7.6vw, 40px);
+  font-weight: var(--fw-bold);
+  margin: var(--sp-4) 0 var(--sp-12);
+  line-height: var(--lh-tight) !important;
+  letter-spacing: var(--ls-tight) !important;
+}
+.guide-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-8);
+  margin-top: var(--sp-16);
+}
+.guide-teaser {
+  font-size: var(--fs-lg);
+  line-height: var(--lh-normal);
+  color: var(--ink-2);
+  margin: var(--sp-16) 0 0;
+  max-width: none !important;
+}
+.guide-nav {
+  display: none;
+  order: 10;
+  flex: 0 0 calc(100% + 24px);
+  margin: var(--sp-8) calc(var(--sp-12) * -1) calc(var(--sp-2) * -1);
+  padding: 0 var(--sp-12) var(--sp-2);
+  gap: var(--sp-6);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.guide-nav::-webkit-scrollbar {
+  display: none;
+}
+.guide-bar.is-compact .guide-nav {
+  display: flex;
+}
+/* Boutons : visité + to-do à gauche, écouter à droite */
+.guide-actions--split {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-12);
+}
+.guide-actions-left {
+  display: flex;
+  gap: var(--sp-8);
+}
+.guide-head > .guide-actions--split {
+  margin: 0 0 var(--sp-48);
+}
+.guide h1 {
+  line-height: var(--lh-tight) !important;
+  letter-spacing: var(--ls-tight) !important;
+}
+/* Fil de lecture : chapitres numérotés, plus d'air entre les grandes parties */
+.guide-main {
+  counter-reset: chap;
+}
+/* ===== À voir autour : bloc à part, sous l'article, séparé par un filet et plus d'espace ===== */
+.guide-after {
+  margin-top: var(--sp-48);
+  padding-top: var(--sp-8);
+  border-top: 1px solid var(--line-2);
+}
+/* Pied de fiche : logo GuideMe gris et part des infos absentes de Wikipédia */
+/* Bas de fiche : moins d'espace au-dessus (-30 %) et au-dessous (-50 %) du bloc GuideMe */
+.guide-credit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-8);
+  margin: var(--sp-8) auto 0;
+  padding: var(--sp-32) var(--sp-24) var(--sp-48);
+  text-align: center;
+  color: var(--g-400);
+  margin-top: 0 !important;
+  padding-top: var(--sp-20);
+  padding-bottom: 0;
+}
+.guide-credit-logo {
+  line-height: 0;
+}
+.guide-credit p b {
+  color: var(--g-900);
+  font-weight: var(--fw-bold);
+}
+.guide-end {
+  height: calc(83px + var(--safe-bottom)) !important;
+}
+@media (max-width: 899px) {
+  .guide-aside {
+    display: none;
+  }
+  /* =====================================================================
+     Fiche mobile : retouches d'espacements, chiffres clés du récit dans un seul bloc, frise des dates sans fond
+     ===================================================================== */
+  /* bouton « Je l'ai déjà visité » → tags : -20 % */
+  .guide-head .guide-actions {
+    margin-bottom: var(--sp-40) !important;
+  }
+}
+@media (min-width: 900px) {
+  /* Barre du haut commune */
+  .guide-bar {
+    padding: var(--sp-16) var(--sp-24);
+    gap: var(--sp-12);
+  }
+  .guide-back {
+    display: none;
+  }
+  .guide-bar:not(.is-compact) {
+    justify-content: flex-end;
+  }
+  .guide-bar:not(.is-compact) .guide-bar-title {
+    flex: 1;
+    opacity: 0;
+  }
+  /* Fiche ouverte à droite de la liste, qui reste visible ; la carte garde une bande à droite */
+  .guide--panel {
+    right: auto;
+    left: 0;
+    width: var(--panel-w, 600px);
+    border-right: 1px solid var(--line);
+    animation: guideInSide .3s cubic-bezier(.2,.8,.25,1);
+    border-left: 0;
+    box-shadow: var(--shadow-lg);
+  }
+  .guide--panel .guide-aside {
+    display: none;
+  }
+  .guide--panel .guide-teaser {
+    max-width: 36em;
+  }
+  .guide--page {
+    animation: none;
+  }
+  .guide-brand {
+    margin-right: auto;
+  }
+  .guide--page .guide-bar:not(.is-compact) .guide-bar-title {
+    display: none;
+  }
+  .guide--page .guide-layout {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 0 var(--sp-32);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 340px;
+    gap: var(--sp-48);
+    align-items: start;
+  }
+  .guide--page .guide-main {
+    min-width: 0;
+  }
+  .guide--page .guide-head {
+    margin-top: calc(var(--sp-48) * -1);
+    padding: var(--sp-32) var(--sp-32) var(--sp-8);
+    border-radius: var(--r-lg);
+    margin-left: calc(var(--sp-32) * -1);
+    margin-right: calc(var(--sp-32) * -1);
+  }
+  .guide--page .guide-head h1 {
+    font-size: var(--fs-7xl);
+  }
+  .guide--page .guide-teaser {
+    font-size: var(--fs-2xl);
+    max-width: 40em;
+  }
+  .guide--page .guide-aside {
+    position: sticky;
+    top: 86px;
+    margin-top: var(--sp-32);
+    display: flex;
+    flex-direction: column;
+    gap: var(--sp-16);
+  }
+  .guide--panel .guide-head {
+    padding: var(--sp-24) var(--sp-32) var(--sp-6);
+  }
+  .guide--panel .guide-head h1 {
+    font-size: var(--fs-5xl);
+    line-height: var(--lh-none);
+  }
+  .guide--panel .guide-teaser {
+    font-size: var(--fs-lg);
+    line-height: var(--lh-normal);
+  }
+  .guide--modal .guide-bar:not(.is-compact) .guide-bar-title {
+    display: none;
+  }
+  .guide--modal .guide-layout {
+    max-width: none;
+    margin: 0;
+    display: grid;
+    align-items: start;
+    padding: 0 var(--sp-48);
+    gap: var(--sp-48);
+    grid-template-columns: minmax(0, 1fr) 340px;
+  }
+  .guide--modal .guide-main {
+    min-width: 0;
+  }
+  /* Cartes : punaise discrète devant la commune */
+  .guide--modal .guide-aside {
+    display: flex;
+    flex-direction: column;
+    top: 120px;
+    margin-top: var(--sp-48);
+    position: static;
+    gap: var(--sp-16);
+    align-self: stretch;
+  }
+}
+.guide--modal .guide-aside {
+  gap: var(--sp-16);
+}
+@media (min-width: 900px) {
+  /* Fond uni derrière la fiche, façon page de livre */
+  .guide-backdrop {
+    position: absolute;
+    z-index: 19;
+    inset: 0;
+    animation: fade .2s ease;
+    backdrop-filter: none;
+    background: var(--g-300);
+  }
+  /* 16 px : la fiche */
+  .guide--modal {
+    transform: translateX(-50%);
+    overflow: hidden;
+    box-shadow: var(--shadow-lg);
+    animation: guideModalIn .28s cubic-bezier(.2,.8,.25,1);
+    inset: 0 auto 0 50%;
+    width: var(--modal-w);
+    box-shadow: 0 0 0 1px color-mix(in srgb, var(--y-900) 6%, transparent), 0 24px 70px color-mix(in srgb, var(--y-900) 18%, transparent);
+    top: 14px;
+    border-radius: var(--r-lg) var(--r-lg) 0 0;
+  }
+  .guide--modal .guide-head {
+    margin: 0;
+    padding: var(--sp-40) 0 var(--sp-8);
+    border-radius: 0;
+    background: none;
+    padding-top: var(--sp-48);
+  }
+  .guide--modal .guide-head h1 {
+    line-height: var(--lh-tight);
+    font-size: var(--fs-6xl);
+    letter-spacing: var(--ls-tight);
+  }
+  .guide--modal .guide-bar {
+    padding-right: var(--sp-80);
+    padding-left: var(--sp-48);
+  }
+  .guide--modal .guide-teaser {
+    margin-top: var(--sp-20);
+    font-size: var(--fs-xl);
+    line-height: var(--lh-loose);
+    color: var(--ink-2);
+    max-width: 36em;
+  }
+  .guide--modal .guide-bar.is-compact {
+    align-items: center;
+    padding-top: var(--sp-20);
+  }
+  .guide--modal .guide-bar.is-compact .guide-bar-title {
+    line-height: var(--lh-tight);
+    padding-top: var(--sp-2);
+    flex: 0 0 100%;
+  }
+  .guide--modal .guide-bar.is-compact .guide-nav {
+    flex: 1 1 0;
+    min-width: 0;
+    margin-right: 0;
+    align-items: center;
+  }
+  .guide--modal .guide-after,
+  .guide--page .guide-after {
+    margin-left: 0;
+    margin-right: 0;
+  }
+  .guide-end {
+    height: 88px !important;
+  }
+}
+
+/* ── .hero ── */
+.hero {
+  position: relative;
+  height: min(40vh, 340px);
+  background: #9fb6c7;
+  overflow: hidden;
+  display: grid;
+  gap: var(--sp-4);
+  grid-template-columns: 2fr 1fr;
+  grid-template-rows: 1fr 1fr;
+}
+.hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.hero-empty {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: rgba(255,255,255,.85);
+  background: linear-gradient(135deg, #7cc6ee, #0a6cff);
+}
+.hero-strip {
+  position: relative;
+  background: var(--g-0) !important;
+}
+/* En-tête de fiche : flèches discrètes pour faire défiler les photos sans ouvrir la visionneuse */
+/* la hauteur max ne doit jamais rétrécir la largeur (bande vide à droite) */
+.hero-strip-track {
+  display: flex;
+  height: min(44vh, 420px);
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  scrollbar-width: none;
+  scroll-behavior: smooth;
+  width: 100% !important;
+  gap: var(--sp-4);
+}
+.hero-strip-item {
+  flex: 0 0 auto;
+  height: 100%;
+  scroll-snap-align: start;
+  min-width: 220px;
+  display: flex;
+  justify-content: center;
+  background: transparent !important;
+}
+.hero-strip-item:hover img {
+  opacity: .9;
+}
+.hero-strip-track::-webkit-scrollbar {
+  display: none;
+}
+.hero-pager {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  padding: var(--sp-4);
+  border-radius: var(--r-round);
+  background: var(--ink-a60);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: var(--g-0);
+  opacity: 0;
+  transform: translateY(4px);
+  transition: opacity .2s, transform .2s;
+}
+.hero-strip:hover .hero-pager,
+.hero-pager:focus-within {
+  opacity: 1;
+  transform: none;
+}
+.hero-pager button {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 0;
+  background: transparent;
+  color: var(--g-0);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: background .15s, opacity .15s;
+}
+.hero-pager button:hover:not(:disabled) {
+  background: var(--white-a15);
+}
+.hero-pager button:disabled {
+  opacity: .35;
+  cursor: default;
+}
+.hero-pager-count {
+  min-width: 44px;
+  text-align: center;
+  font: var(--fw-semibold) var(--fs-sm)/var(--lh-none) var(--font);
+  font-variant-numeric: tabular-nums;
+}
+/* Couverture : toutes les photos au format de la photo principale (paysage), recadrées au centre */
+.hero-strip-item.hero-uni {
+  min-width: 0;
+  height: 100%;
+  width: auto;
+  flex: 0 0 auto;
+}
+.hero-strip-item.hero-uni img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+@media (hover: none) {
+  .hero-pager {
+    opacity: 1;
+    transform: none;
+  }
+  .hero-pager button {
+    display: none;
+  }
+}
+@media (max-width: 899px) {
+  .hero-strip-track {
+    height: 225px !important;
+  }
+  /* compteur de photos : plus grand et lisible, mieux décollé du bord */
+  .hero-pager {
+    right: 10px;
+    bottom: 10px;
+    padding: 0;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .hero-pager-count {
+    min-width: 0;
+    padding: var(--sp-6) var(--sp-12);
+    font-size: var(--fs-sm) !important;
+    line-height: var(--lh-none) !important;
+  }
+  .hero-pager-count small {
+    font-size: var(--fs-sm) !important;
+  }
+  .hero-strip-item.hero-uni {
+    max-width: 92vw;
+  }
+}
+@media (min-width: 900px) {
+  .guide--page .hero {
+    height: min(52vh, 480px);
+  }
+  .guide--panel .hero {
+    height: min(40vh, 360px);
+  }
+  /* Pop-up : photos en couverture, puis deux colonnes alignées sur le même plan, plus d'air */
+  .guide--modal .hero {
+    height: min(40vh, 380px);
+  }
+  /* Couverture moins haute : plus de contenu visible d'emblée */
+  .hero-strip-track {
+    height: min(34vh, 330px);
+  }
+}
+
+/* ── .section ── */
+.section {
+  padding: var(--sp-24) var(--sp-20) var(--sp-6);
+  scroll-margin-top: 120px;
+}
+.section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-12);
+  margin-bottom: var(--sp-12);
+}
+/* Bande Gwenn-ha-Du : 5 bandes noires, 4 blanches */
+/* Moucheture d'hermine devant les titres de section */
+.section h2 {
+  font-size: var(--fs-4xl);
+  line-height: var(--lh-none);
+  font-weight: var(--fw-bold);
+  display: flex;
+  align-items: center;
+  gap: var(--sp-12);
+}
+.section-sub {
+  margin: calc(var(--sp-4) * -1) 0 var(--sp-16);
+  color: var(--ink-3);
+  font-size: var(--fs-lg);
+}
+.section h2::before {
+  content: '';
+  flex: 0 0 auto;
+  width: 16px;
+  height: 16px;
+  background: var(--ink);
+  -webkit-mask: var(--hermine) center / contain no-repeat;
+  mask: var(--hermine) center / contain no-repeat;
+}
+/* Anecdotes : cartes qui défilent */
+.anec-slider .section-head {
+  align-items: center;
+}
+.folds .section-head {
+  margin-bottom: var(--sp-4);
+}
+.guide-main .section[data-chap] {
+  counter-increment: chap;
+  margin-top: var(--sp-16);
+  padding-top: var(--sp-40);
+}
+/* Info-bulle : photo un peu plus haute (entre 4:3 et 3:2) */
+/* Fiches : accent jaune (numéros de chapitre, bouton Écouter, numéros d'anecdotes) ; « Le saviez-vous ? » reste bleu */
+.guide-main .section[data-chap]::before {
+  content: counter(chap, decimal-leading-zero) "  ·  " attr(data-chap);
+  display: block;
+  white-space: pre;
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-black);
+  letter-spacing: var(--ls-caps);
+  text-transform: uppercase;
+  margin-bottom: var(--sp-12);
+  color: var(--y-700);
+}
+.guide-main .section[data-chap] + .section:not([data-chap]) {
+  padding-top: var(--sp-12);
+}
+.story .film .section-head {
+  margin-bottom: var(--sp-8);
+}
+/* Moins de traits entre les parties de la fiche */
+.guide-main .section + .section {
+  border-top: 0 !important;
+}
+.guide .section-head {
+  margin-bottom: var(--sp-16);
+}
+@media (min-width: 900px) {
+  .guide--page .section {
+    padding: var(--sp-32) 0 var(--sp-6);
+  }
+  .guide--page .section h2 {
+    font-size: var(--fs-5xl);
+  }
+  .guide--panel .section {
+    padding: var(--sp-32) var(--sp-32) var(--sp-6);
+  }
+  .guide--panel .section h2 {
+    font-size: var(--fs-4xl);
+  }
+  .guide--modal .section {
+    padding: var(--sp-64) 0 var(--sp-8);
+    border-top: 1px solid var(--line);
+    margin-top: var(--sp-48);
+    padding-top: var(--sp-40);
+  }
+  .guide--modal .section h2 {
+    font-size: var(--fs-4xl);
+    letter-spacing: var(--ls-tight);
+  }
+  .guide--modal .section-head,
+  .guide--page .section-head {
+    margin-bottom: var(--sp-20);
+  }
+}
+
+/* ── .para ── */
+.para {
+  font-size: var(--fs-lg);
+  line-height: var(--lh-loose);
+  color: var(--ink);
+  margin: 0 0 var(--sp-16);
+  padding: var(--sp-2) 0;
+  border-radius: var(--r-sm);
+  transition: background .25s, box-shadow .25s;
+}
+.para.is-reading {
+  background: var(--y-50);
+  box-shadow: 0 0 0 8px var(--y-50);
+}
+.fold-body > .para:first-child {
+  margin-top: 0;
+}
+.guide .story .para {
+  max-width: none;
+}
+/* ===== Chiffres clés : plus hauts, moins de marge intérieure, chiffres dans la police du logo ===== */
+.guide .story .para--lead {
+  margin-bottom: var(--sp-16);
+}
+.guide .para a:hover {
+  color: var(--y-600) !important;
+  border-bottom-color: var(--y-500) !important;
+}
+@media (min-width: 900px) {
+  .guide--page .para {
+    font-size: var(--fs-xl);
+    max-width: 40em;
+  }
+  .guide--panel .para {
+    font-size: var(--fs-lg);
+    line-height: var(--lh-loose);
+    max-width: none;
+  }
+  .guide--modal .para {
+    line-height: var(--lh-loose);
+    margin: 0 0 var(--sp-20);
+    font-size: var(--fs-xl);
+    color: var(--g-700);
+    max-width: 38em;
+  }
+}
+.story-preview .para {
+  margin-bottom: 0;
+}
+/* Texte de lecture des fiches : même couleur */
+.guide .para {
+  color: var(--g-700);
+}
+
+/* ── .sources ── */
+.sources {
+  color: var(--ink-3);
+  font-size: var(--fs-base);
+  line-height: var(--lh-normal);
+}
+.sources h2 {
+  font-size: var(--fs-2xl);
+  color: var(--ink);
+  margin-bottom: var(--sp-6);
+}
+.sources h2::before {
+  display: none;
+}
+/* Sources repliées par défaut : la flèche les ouvre */
+details.sources > summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: var(--sp-12);
+  cursor: pointer;
+  user-select: none;
+}
+details.sources > summary::-webkit-details-marker {
+  display: none;
+}
+details.sources > summary h2 {
+  margin: 0 !important;
+  display: flex;
+  align-items: center;
+  gap: var(--sp-8);
+}
+details.sources > summary h2 em {
+  font-style: normal;
+  font-family: var(--font);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-bold);
+  color: var(--ink-3);
+  background: var(--surface-2);
+  padding: var(--sp-4) var(--sp-8);
+  border-radius: var(--r-sm);
+}
+details.sources[open] > summary {
+  margin-bottom: var(--sp-8);
+}
+.sources-contact {
+  margin-top: var(--sp-12);
+  padding-top: var(--sp-12);
+  border-top: 1px solid var(--ink-a8);
+  color: var(--ink-2);
+}
+.sources-contact a {
+  font-weight: var(--fw-semibold);
+}
+
+/* ── .credit ── */
+.credit-link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-4);
+  font-size: var(--fs-sm);
+  color: var(--sea);
+  text-decoration: none;
+}
+.lightbox-caption .credit-link {
+  color: #9cc7ff;
+}
+
+/* ── .aside-* ── */
+/* Carte collante : fond opaque, les records défilent dessous */
+.guide--modal .guide-aside > .aside-card:first-child {
+  background: var(--g-0);
+  box-shadow: var(--shadow-lg);
+}
+.aside-card {
+  border-radius: var(--r-md) !important;
+}
+/* Colonne de droite : carte d'identité + carte, collées ensemble au défilement */
+.aside-stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-16);
+}
+@media (min-width: 900px) {
+  .aside-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--r-md);
+    padding: var(--sp-16);
+    box-shadow: var(--shadow-md);
+  }
+  .guide--modal .aside-card {
+    padding: var(--sp-20);
+    border-radius: var(--r-md);
+  }
+  .guide--modal .guide-aside > .aside-card:first-child {
+    position: sticky;
+    top: 112px;
+    z-index: 3;
+  }
+  .guide--page .guide-aside > .aside-stack {
+    position: sticky;
+    top: 112px;
+  }
+  .guide--modal .guide-aside > .aside-stack {
+    position: sticky;
+    top: 140px;
+  }
+}
+
+/* ── .sec-* ── */
+.sec-figure {
+  margin: var(--sp-4) 0 var(--sp-16);
+}
+.sec-figure button {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: var(--g-200);
+  overflow: hidden;
+  cursor: zoom-in;
+  border-radius: var(--r-md) !important;
+}
+.sec-figure button:hover img {
+  transform: scale(1.02);
+}
+.sec-figure figcaption {
+  margin-top: var(--sp-8);
+  font-size: var(--fs-md);
+  color: var(--ink-3);
+  line-height: var(--lh-snug);
+}
+.fold .sec-figure {
+  margin-top: 0;
+}
+.story .sec-figure {
+  margin: var(--sp-6) 0 var(--sp-16);
+}
+
+/* ── .zoom-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.zoom-sizes button {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-6);
+  height: 26px;
+  padding: 0 var(--sp-8);
+  border-radius: var(--r-sm);
+  font: var(--fw-medium) var(--fs-sm) var(--font);
+  color: var(--g-500);
+}
+
+/* ── .fold ── */
+.fold > summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: var(--sp-12);
+  padding: var(--sp-16) var(--sp-2);
+  cursor: pointer;
+  font-family: var(--font-title);
+  font-size: var(--fs-xl);
+  font-weight: var(--fw-semibold);
+  color: var(--ink);
+}
+.fold > summary::-webkit-details-marker {
+  display: none;
+}
+.fold > summary:hover .fold-title {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.fold-title {
+  flex: 1;
+  min-width: 0;
+}
+.fold-count {
+  font-style: normal;
+  font-family: var(--font);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-bold);
+  color: var(--ink-3);
+  background: var(--surface-2);
+  border-radius: var(--r-sm);
+  padding: var(--sp-2) var(--sp-8);
+}
+.fold[open] > summary .fold-arrow {
+  transform: rotate(-90deg);
+}
+.fold-body {
+  padding: 0 var(--sp-2) var(--sp-20);
+}
+.fold.sources {
+  color: var(--ink-3);
+}
+.fold.sources > summary h2 {
+  display: none;
+}
+.folds .fold {
+  border: 0 !important;
+  background: var(--surface-2);
+  border-radius: var(--r-lg);
+  padding: 0 var(--sp-16);
+}
+.folds .fold + .fold {
+  margin-top: var(--sp-12);
+}
+.folds .fold:last-child {
+  border-bottom: 0 !important;
+}
+.folds .fold > summary {
+  padding: var(--sp-16) 0;
+}
+.folds .fold .fold-ico,
+.folds .fold .fold-count {
+  background: var(--white-a85);
+}
+.folds .fold > summary:hover .fold-title {
+  text-decoration: none;
+}
+.folds .fold:hover {
+  background: color-mix(in srgb, var(--surface-2) 85%, var(--g-900) 4%);
+}
+
+/* ── .nearby ── */
+/* À voir autour */
+.nearby-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--sp-12);
+}
+.nearby-list a {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-8);
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ── .seo-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.seo-crumbs a {
+  color: inherit;
+}
+
+/* ── .nearby ── */
+.nearby-img {
+  display: block;
+  aspect-ratio: 4 / 3;
+  border-radius: var(--r-sm);
+  overflow: hidden;
+  background: var(--surface-2);
+}
+.nearby-list a:hover img {
+  transform: scale(1.04);
+}
+.nearby-txt {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+.nearby-txt small {
+  font-size: var(--fs-sm);
+  color: var(--ink-3);
+}
+.guide .nearby {
+  margin-top: var(--sp-8);
+}
+.nearby h2::before {
+  display: none !important;
+}
+.guide-after .nearby {
+  border-top: 0;
+  margin-top: 0 !important;
+  padding-top: var(--sp-32);
+  padding-bottom: var(--sp-32);
+}
+@media (min-width: 900px) {
+  .nearby-list {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .guide--modal .guide-after .nearby,
+  .guide--page .guide-after .nearby {
+    padding-left: var(--sp-32);
+    padding-right: var(--sp-32);
+  }
+}
+
+/* ── .bar-* ── */
+/* En-tête compact : titre plus bas, boutons « visité » / to-do à droite des onglets, alignés sur la carte d'identité */
+.bar-actions {
+  display: none;
+}
+@media (min-width: 900px) {
+  .guide--modal .guide-bar.is-compact .bar-actions {
+    display: flex;
+    order: 11;
+    gap: var(--sp-8);
+    align-items: center;
+    margin: var(--sp-8) 0 calc(var(--sp-2) * -1) auto;
+    margin-right: calc(var(--sp-32) * -1);
+  }
+}
+
+/* ── .idstrip ── */
+/* Fiche : bandeau « en bref » (mobile seulement) */
+.idstrip {
+  display: none;
+}
+@media (max-width: 899px) {
+  /* couverture -25 % : plus de contenu visible */
+  .idstrip {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--sp-6);
+    list-style: none;
+    padding: 0;
+    margin: var(--sp-12) 0 var(--sp-16) !important;
+  }
+  .idstrip li > svg {
+    color: var(--ink-3);
+    flex: none;
+  }
+  .idstrip-flag {
+    display: inline-flex;
+    width: 22px;
+    height: 16px;
+  }
+}
+
+/* ── Animations ── */
+@keyframes guideIn { from { transform: translateY(28px); opacity: 0; } to { transform: none; opacity: 1; } }
+
+@keyframes guideInSide { from { transform: translateX(-24px); opacity: 0; } to { transform: none; opacity: 1; } }
+
+@keyframes guideModalIn { from { opacity: 0; transform: translate(-50%, 18px) scale(.985); } to { opacity: 1; transform: translateX(-50%); } }

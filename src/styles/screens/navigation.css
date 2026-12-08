@@ -1,0 +1,1032 @@
+/* Navigation : barre, panneau latéral, feuille mobile */
+
+/* ── .app ── */
+.app {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+}
+.app:not(.has-guide) {
+  --rail-h: var(--rail-measured, 170px);
+}
+@media (min-width: 900px) {
+  .app {
+    --rail-h: 0px;
+    --modal-w: min(1320px, calc(100vw - 140px));
+  }
+  .app:not(.has-guide) {
+    --rail-h: 0px;
+  }
+}
+
+/* ── .topbar ── */
+.topbar {
+  position: absolute;
+  z-index: 7;
+  top: calc(10px + var(--safe-top));
+  left: 12px;
+  right: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid var(--line);
+  border-radius: var(--r-sm);
+  background: var(--g-900);
+  border-color: var(--g-900);
+  box-shadow: var(--shadow-md);
+  padding: var(--sp-6) var(--sp-6) var(--sp-6) var(--sp-16);
+}
+@media (max-width: 899px) {
+  /* =====================================================================
+     MOBILE (< 900 px) : app mobile first
+     ===================================================================== */
+  /* Barre GuideMe : même allure que sur ordinateur (padding, rayon), 8 px du bord, accès au compte */
+  /* Barre GuideMe : un peu plus haute, moins arrondie ; compteur plus grand ; avatar plus léger */
+  /* retour de la liste vers la carte : barre et tags glissent ensemble, même courbe, même durée */
+  .topbar {
+    top: 8px;
+    left: 8px;
+    right: 8px;
+    gap: var(--sp-12);
+    display: flex;
+    align-items: center;
+    height: 62px !important;
+    padding: 0 var(--sp-12) 0 var(--sp-16);
+    transition: transform .42s cubic-bezier(.32,.72,0,1), opacity .2s ease !important;
+    border-radius: var(--r-md);
+  }
+  /* Liste ouverte (mobile) : la barre GuideMe s'efface, seuls les tags actifs restent, tout en haut */
+  body:has(.rail-wrap.is-list) .topbar {
+    pointer-events: none;
+    transform: translateY(calc(-100% - 12px - var(--safe-top))) !important;
+    opacity: 0 !important;
+    transition: transform .42s cubic-bezier(.32,.72,0,1), opacity .3s ease .1s !important;
+  }
+  body:has(.rail-wrap.is-list[data-closing]) .topbar {
+    transform: none !important;
+    opacity: 1 !important;
+    pointer-events: auto;
+    transition: transform .42s cubic-bezier(.32,.72,0,1), opacity .2s ease !important;
+  }
+}
+
+/* ── .rail ── */
+.rail-wrap {
+  position: absolute;
+  z-index: 5;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 10px 0 calc(12px + var(--safe-bottom));
+  pointer-events: none;
+  background: linear-gradient(180deg, transparent 0%, var(--white-a85) 40%);
+}
+.rail-wrap > * {
+  pointer-events: auto;
+}
+
+/* ── .map (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+/* Voile de chargement : la carte apparaît d'un coup, une fois prête */
+.map-veil {
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+  background: var(--g-200);
+  display: grid;
+  place-items: center;
+  transition: opacity .5s ease;
+  pointer-events: none;
+}
+/* Mobile : aperçu image de la carte, remplacé en fondu par la vraie carte */
+.map-preview {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  overflow: hidden;
+  background: #b8e0ff;
+  pointer-events: none;
+  transition: opacity .6s ease;
+}
+.map-preview--desk {
+  background: var(--map-sea);
+}
+@media (min-width: 900px) {
+  .map-side-fade {
+    display: block;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 480px;
+    width: 280px;
+    pointer-events: none;
+    background: linear-gradient(90deg, var(--white-a30), transparent);
+    opacity: 1;
+    transition: opacity 1.8s ease-in-out;
+  }
+  .map-veil {
+    background: var(--map-sea);
+  }
+}
+
+/* ── .gm-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+/* Thème BD « vue du ciel » : nuages doux et flous, mouettes */
+.gm-sky {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 4;
+  overflow: hidden;
+}
+.gm-tip {
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  display: none;
+  flex-direction: column;
+  gap: 1px;
+  padding: var(--sp-8) var(--sp-12);
+  border-radius: var(--r-sm);
+  text-align: left;
+  white-space: nowrap;
+  pointer-events: none;
+  font-family: var(--font);
+  background: var(--g-900) !important;
+  color: var(--g-0) !important;
+  border: 1px solid var(--white-a15);
+  box-shadow: var(--shadow-lg) !important;
+  z-index: 60;
+}
+
+/* ── .maplibregl (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+@media (max-width: 899px) {
+  .maplibregl-ctrl-attrib-button {
+    width: 24px !important;
+    height: 24px !important;
+    background-size: 24px 24px !important;
+    background-position: center !important;
+    border-radius: 50% !important;
+    margin: 0 !important;
+    position: static !important;
+  }
+}
+
+/* ── .gm-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.gm-pop-open {
+  display: none;
+  border-radius: var(--r-sm) !important;
+}
+.gm-pop-flag {
+  border-radius: var(--r-sm) !important;
+}
+
+/* ── .rail ── */
+.rail {
+  display: flex;
+  gap: var(--sp-12);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding: var(--sp-4) var(--sp-16) var(--sp-6);
+  scroll-padding: 0 16px;
+  scrollbar-width: none;
+}
+.rail::-webkit-scrollbar {
+  display: none;
+}
+@media (max-width: 899px) {
+  /* Mobile : la liste monte jusqu'en haut et prend tout l'écran */
+  /* Mobile : animations façon iOS (courbe « ressort »), sans changer l'interface */
+  .rail-wrap.is-list {
+    position: fixed;
+    bottom: 0;
+    display: flex;
+    flex-direction: column;
+    padding: var(--sp-6) 0 0;
+    background: var(--g-50) !important;
+    box-shadow: var(--shadow-lg);
+    top: 0;
+    border-radius: 0;
+    padding-top: calc(6px + env(safe-area-inset-top, 0px));
+    z-index: 30;
+    animation: sheetUpIOS .46s cubic-bezier(.32,.72,0,1) backwards !important;
+    will-change: transform;
+  }
+  /* Panneau du bas déjà sur fond blanc : on comprend qu'il se tire vers le haut */
+  .rail-wrap:not(.is-list) {
+    background: var(--g-0) !important;
+    border-radius: var(--r-lg) var(--r-lg) 0 0;
+    box-shadow: var(--shadow-lg);
+    padding-top: var(--sp-4);
+    pointer-events: auto;
+    animation: panelInIOS .38s cubic-bezier(.32,.72,0,1) backwards;
+    will-change: transform;
+    padding-bottom: calc(8px + var(--safe-bottom, 0px));
+  }
+  /* Mobile : le menu des filtres (« + ») couvre tout l'écran, 16 px de marge partout */
+  .rail-wrap:has(.tag-menu) {
+    z-index: 90;
+    will-change: auto;
+    transform: none !important;
+  }
+  /* Mobile : la carte sélectionnée se cale à gauche, alignée sur le premier tag (et non au centre) */
+  .rail {
+    scroll-padding: 0 16px;
+    padding-right: var(--sp-16);
+    padding-top: var(--sp-2);
+    padding-bottom: var(--sp-4);
+  }
+  /* Retour de la liste au cran intermédiaire : pas d'animation d'entrée du panneau (elle provoquait un saut) */
+  .rail-wrap.from-list:not(.is-list) {
+    animation: none !important;
+  }
+  /* Mode liste (mobile) : ouverture d'un seul bloc depuis la position du panneau (géré en JS),
+     filtres actifs gardés en haut sur le fond de la carte, la liste commence juste en dessous */
+  .rail-wrap.is-list.has-filters {
+    top: var(--list-top, 130px);
+    border-radius: var(--r-lg) var(--r-lg) 0 0;
+    padding-top: var(--sp-6);
+    z-index: 30;
+  }
+  /* Panneau réduit mobile, version C : cartes photo (story) plus larges, titre sur une ligne */
+  .rail-wrap .rail {
+    gap: var(--sp-8);
+    padding-right: var(--sp-16);
+    scroll-padding: 0 16px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rail-wrap,
+  .rail-wrap.is-list {
+    animation: none !important;
+  }
+}
+
+/* ── .pc-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+/* Infobulle de la case « déjà visité » */
+.pc-tip {
+  position: absolute;
+  right: calc(100% + 8px);
+  top: 50%;
+  transform: translate(4px, -50%);
+  pointer-events: none;
+  opacity: 0;
+  white-space: nowrap;
+  padding: var(--sp-8) var(--sp-12);
+  border-radius: var(--r-sm);
+  background: var(--ink);
+  color: var(--g-0);
+  font-size: var(--fs-md);
+  font-weight: var(--fw-semibold);
+  box-shadow: var(--shadow-lg);
+  transition: opacity .12s, transform .12s;
+  z-index: 4;
+}
+/* Tampon : plus grand, plus discret */
+.pc-stamp {
+  position: absolute;
+  top: 50%;
+  color: var(--green-700);
+  pointer-events: none;
+  mix-blend-mode: multiply;
+  transform: rotate(-8deg);
+  width: 77px !important;
+  height: 45px !important;
+  margin-top: calc(var(--sp-20) * -1) !important;
+  right: 54px;
+  opacity: .8 !important;
+  will-change: transform;
+}
+
+/* ── .sidebar ── */
+/* Barre collée à 12 px du haut, tags collés juste dessous (mesures sans marge de défilement) */
+.sidebar {
+  position: absolute;
+  z-index: 6;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 480px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-16);
+  padding: var(--sp-20) var(--sp-16) 0;
+  background: var(--bg);
+  border-right: 1px solid var(--line);
+  box-shadow: var(--shadow-lg);
+  overflow-y: auto;
+  padding-top: 0;
+  --bar-top: 12px;
+  padding-left: var(--sp-12);
+  padding-right: var(--sp-12);
+}
+/* Un peu plus d'air entre les tags et la première carte */
+.sidebar-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-8);
+  padding-top: var(--sp-6);
+}
+.sidebar-empty {
+  margin: var(--sp-8) var(--sp-8);
+  font-size: var(--fs-base);
+  color: var(--ink-3);
+}
+/* Réglage d'opacité de la carte */
+/* « 6 visités ✓ » calé sur le bord droit (aligné avec le bouton + des tags) */
+/* Compteurs to-do / visités : même marge dans tous les états (celle du survol) → plus aucun décalage */
+.sidebar-visited {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-6);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  color: var(--green-700);
+  background: transparent;
+  transition: background .15s, border-color .15s;
+  margin-right: 0;
+  border: 1px solid transparent;
+  border-radius: var(--r-sm) !important;
+  padding: var(--sp-4) var(--sp-8) var(--sp-4) var(--sp-8) !important;
+}
+.sidebar-visited:hover {
+  background: var(--green-50);
+  padding: var(--sp-4) var(--sp-8) var(--sp-4) var(--sp-8);
+}
+.sidebar-visited.is-active {
+  background: var(--green-500);
+  color: var(--g-0);
+  border: 1px solid transparent;
+  padding: var(--sp-4) var(--sp-8) var(--sp-4) var(--sp-8);
+}
+/* ---------- Compteurs « to-do / visités » : même place dans tous les états, calés sur le bouton + ---------- */
+/* Compteurs to-do / visités : petit élément → rayon et marges plus serrés */
+.sidebar-status {
+  display: inline-flex;
+  flex: none;
+  margin-right: calc(var(--sp-8) * -1);
+  gap: var(--sp-2);
+  min-height: 28px;
+  align-items: center;
+}
+.sidebar-wanted:hover {
+  background: var(--g-50) !important;
+}
+.sidebar-wanted.is-active svg {
+  color: var(--g-0) !important;
+  fill: var(--g-0) !important;
+}
+/* Jaune to-do et records plus vif : var(--y-700), à la limite de l'accessibilité (3:1, seuil des textes gras/larges et des icônes) */
+.sidebar-wanted svg {
+  color: var(--y-700) !important;
+  fill: var(--y-700) !important;
+}
+.sidebar-wanted {
+  color: var(--y-700);
+  fill: var(--y-700);
+}
+.sidebar-wanted.is-active {
+  background: var(--y-700) !important;
+  color: var(--g-0);
+}
+.sidebar-status .sidebar-visited {
+  height: 28px;
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+}
+@media (min-width: 900px) {
+  /* =====================================================================
+     Colonne de gauche : une seule ligne d'alignement à 16 px
+     (barre, titre, compteurs, tags et cartes partent du même bord)
+     ===================================================================== */
+  .sidebar {
+    padding-left: var(--sp-16);
+    padding-right: var(--sp-16);
+  }
+  /* Boutons to-do / visitées sous le titre : marges haut et bas réduites */
+  .sidebar-status .sidebar-visited:hover {
+    height: auto;
+    padding-top: calc(var(--sp-6) / 2) !important;
+    padding-bottom: calc(var(--sp-6) / 2) !important;
+  }
+  .sidebar-status .sidebar-visited {
+    height: auto;
+    padding-top: calc(var(--sp-6) / 2) !important;
+    padding-bottom: calc(var(--sp-6) / 2) !important;
+    font-size: var(--fs-md);
+  }
+  .side-actives + .sidebar-list {
+    padding-top: var(--sp-4);
+  }
+  /* Retour à l'accueil de la colonne : apparition douce, sans saut */
+  .sidebar > .sidebar-list {
+    animation: sideIn .32s cubic-bezier(.2,.8,.2,1) both;
+  }
+  .side-actives .sidebar-status {
+    margin: 0 0 0 calc(var(--sp-8) * -1) !important;
+  }
+  /* Desktop : 4 px de moins entre la ligne « X pépites / Filtrer » et la première carte */
+  .side-head + .sidebar-list {
+    padding-top: var(--sp-2);
+  }
+  /* Ordinateur : pop-overs du profil et de la progression au-dessus des filtres actifs de la carte, alignés sur eux (12 px du haut) */
+  .sidebar:has(.brand-bar .profile-menu, .brand-bar .progress-menu) {
+    z-index: 25;
+  }
+}
+@media (min-width: 900px) and (prefers-reduced-motion: reduce) {
+  .sidebar > * {
+    animation: none !important;
+  }
+}
+
+/* ── .prot (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.prot-tip {
+  position: absolute;
+  z-index: 30;
+  bottom: calc(100% + 10px);
+  left: 50%;
+  transform: translate(-50%, 4px);
+  width: max-content;
+  max-width: 260px;
+  padding: var(--sp-8) var(--sp-12);
+  background: var(--g-900);
+  color: var(--g-0);
+  font: var(--fw-semibold) var(--fs-md)/var(--lh-snug) var(--font);
+  text-align: center;
+  box-shadow: var(--shadow-lg);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .15s, transform .15s;
+  border-radius: var(--r-sm) !important;
+}
+
+/* ── .terr-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+/* Drapeaux des pays de Cornouaille : utilisés tels quels, sans bordure ni ombre */
+.terr-flag--raw {
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  outline: 0;
+}
+
+/* ── .sheet-* ── */
+.sheet-handle,
+.sheet-list {
+  display: none;
+}
+/* ===== Mobile et web : mêmes détails visuels (seules la mise en page et l'UX diffèrent) ===== */
+/* Bouton Filtrer : même arrondi que les tags, pastille noire du nombre de filtres actifs */
+/* Bouton Filtrer : 40 px partout, comme les tags */
+.sheet-filter {
+  border-radius: var(--r-sm) !important;
+  height: var(--tag-h) !important;
+}
+@media (max-width: 899px) {
+  .sheet-handle {
+    display: block;
+    width: 100%;
+    margin: calc(var(--sp-6) * -1) 0 var(--sp-2);
+    padding: 0;
+    background: none;
+    border: 0;
+    touch-action: none;
+    cursor: grab;
+    height: 18px !important;
+  }
+  .rail-wrap.is-list .sheet-handle {
+    margin: 0 0 var(--sp-2);
+  }
+  /* liste : 4 px entre les cartes, 2 px de moins entre le titre et la description */
+  .sheet-list {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 4px 12px calc(90px + var(--safe-bottom, 0px));
+    gap: var(--sp-4);
+  }
+  /* Mobile : poignée du panneau (barre grise) : 4 px de moins au-dessus, 8 px de plus en dessous */
+  .rail-wrap:not(.is-list) .sheet-handle {
+    margin-top: 0 !important;
+    height: 26px !important;
+    display: flex;
+    align-items: flex-start;
+  }
+  .rail-wrap:not(.is-list) .sheet-handle i {
+    margin-top: var(--sp-8) !important;
+  }
+  /* panneau : ligne alignée verticalement, hauteurs resserrées */
+  .sheet-row {
+    display: flex;
+    gap: var(--sp-12);
+    padding: 0 var(--sp-16) var(--sp-12);
+    align-items: center;
+    padding-bottom: var(--sp-6);
+  }
+  /* Ligne du panneau : chiffre et texte à la taille du bouton « Filtrer » (14 px), 1 px de moins entre les deux */
+  .sheet-row-txt {
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+    color: var(--ink-3);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    line-height: 44px;
+    font-size: var(--fs-base) !important;
+  }
+  /* la typo du logo reste réservée aux % : compteurs du panneau et pastille du bouton en Inter */
+  .sheet-row-txt b {
+    color: var(--g-900);
+    font: var(--fw-bold) var(--fs-base) var(--font) !important;
+    vertical-align: baseline;
+    font-size: var(--fs-base) !important;
+    margin-right: 1px !important;
+  }
+  .sheet-filter {
+    position: relative;
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    gap: var(--sp-8);
+    height: 44px;
+    padding: 0 var(--sp-16);
+    border-radius: var(--r-md);
+    border: 1px solid var(--line-2);
+    background: var(--g-0);
+    color: var(--g-900);
+    font: var(--fw-semibold) var(--fs-base) var(--font);
+    cursor: pointer;
+  }
+  .sheet-filter.is-on {
+    border-color: var(--g-900);
+  }
+  /* pastille du bouton Filtrer : noire, texte blanc */
+  .sheet-filter-n {
+    position: absolute;
+    top: -7px;
+    right: -7px;
+    min-width: 22px;
+    height: 22px;
+    padding: 0 var(--sp-6);
+    border-radius: var(--r-md);
+    display: grid;
+    place-items: center;
+    border: 2px solid var(--g-0);
+    font: var(--fw-bold) var(--fs-sm) var(--font) !important;
+    background: var(--g-900) !important;
+    color: var(--g-0) !important;
+  }
+}
+
+/* ── .pm-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+@media (max-width: 899px) {
+  .pm-game > * {
+    min-width: 0;
+    max-width: 100%;
+  }
+  .pm-hero-txt {
+    display: flex;
+    flex-direction: column;
+    gap: var(--sp-4);
+    flex: 1;
+    min-width: 0;
+  }
+}
+
+/* ── .sheet-* ── */
+/* Pastille du nombre de filtres (bouton Filtrer, web et mobile) : rond parfait, chiffre centré avec de l'air autour (1 à 6) */
+.sheet-filter-n {
+  background: var(--g-900) !important;
+  color: var(--g-0) !important;
+  width: 24px !important;
+  min-width: 0 !important;
+  height: 24px !important;
+  padding: 0 !important;
+  top: calc(var(--sp-8) * -1) !important;
+  right: calc(var(--sp-8) * -1) !important;
+  border-radius: var(--r-round) !important;
+  font: var(--fw-bold) var(--fs-xs) / var(--lh-none) var(--font) !important;
+  font-variant-numeric: tabular-nums;
+  box-sizing: border-box;
+}
+@media (max-width: 899px) {
+  .rail-wrap.is-list .sheet-row {
+    padding-top: var(--sp-4);
+  }
+  /* Mobile : fermeture du mode liste en fondu enchaîné (la liste s'efface en descendant, les cartes photo arrivent) */
+  .rail-wrap.is-list[data-closing] .sheet-list {
+    opacity: 0;
+    transform: translateY(14px);
+    transition: opacity .2s ease, transform .36s cubic-bezier(.32,.72,0,1);
+  }
+}
+@media (min-width: 900px) {
+  .side-filter .sheet-filter-n {
+    position: absolute;
+    top: -7px;
+    right: -7px;
+    min-width: 22px;
+    height: 22px;
+    padding: 0 var(--sp-6);
+    border-radius: var(--r-md);
+    display: grid;
+    place-items: center;
+    background: var(--y-500);
+    color: var(--g-900);
+    font: var(--fw-bold) var(--fs-sm) var(--font);
+    border: 2px solid var(--g-0);
+  }
+}
+.side-filter .sheet-filter-n {
+  background: var(--g-900) !important;
+  color: var(--g-0) !important;
+  width: 24px !important;
+  min-width: 0;
+  height: 24px !important;
+  padding: 0;
+  top: calc(var(--sp-8) * -1);
+  right: calc(var(--sp-8) * -1);
+  border-radius: var(--r-round);
+  font: var(--fw-bold) var(--fs-xs) / var(--lh-none) var(--font) !important;
+  font-variant-numeric: tabular-nums;
+  box-sizing: border-box;
+}
+
+/* ── .cheer ── */
+/* Message de réussite (pépite cochée, territoire complété) : bulle noire qui monte, style iOS */
+/* Bulle « visité » : icône du type de spot en blanc dans un rond vert, texte, drapeau du pays ; aérée, adaptée au mobile */
+.cheer {
+  position: fixed;
+  z-index: 160;
+  left: 50%;
+  bottom: calc(24px + var(--safe-bottom, 0px));
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  max-width: calc(100vw - 32px);
+  background: var(--g-900);
+  color: var(--g-0);
+  box-shadow: var(--shadow-lg);
+  animation: cheerIn 3.8s cubic-bezier(.32,.72,0,1) both;
+  pointer-events: none;
+  width: max-content;
+  border-radius: var(--r-md) !important;
+  gap: var(--sp-16);
+  padding: var(--sp-12) var(--sp-16) var(--sp-12) var(--sp-12);
+  min-width: 0;
+  max-width: min(440px, calc(100vw - 32px));
+}
+.cheer.is-big {
+  animation-duration: 4.6s;
+}
+.cheer-ico {
+  flex: none;
+  display: grid;
+  place-items: center;
+  background: var(--green-500);
+  width: 44px;
+  height: 44px;
+  border-radius: var(--r-round) !important;
+  color: var(--g-0);
+}
+.cheer.is-big .cheer-ico {
+  background: var(--y-500);
+  color: var(--g-900);
+}
+.cheer strong {
+  display: block;
+  font: var(--fw-bold) var(--fs-lg)/var(--lh-tight) var(--font-title);
+}
+
+/* ── .terr-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+@media (max-width: 899px) {
+  .terr-col-big strong {
+    font-size: var(--fs-base);
+  }
+}
+
+/* ── .cheer ── */
+.cheer > span:last-child {
+  min-width: 0;
+}
+.cheer-txt {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.cheer-flag {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 28px;
+}
+@media (max-width: 899px) {
+  .cheer {
+    bottom: calc(var(--rail-h, 170px) + 12px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cheer {
+    animation: none;
+  }
+}
+
+/* ── .wl-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.wl-sp {
+  flex: 1;
+  min-height: 12px;
+}
+.wl-card > * {
+  position: relative;
+  z-index: 1;
+  flex-shrink: 0;
+}
+/* stepper : 3 cartes inclinées, numéro en rond à cheval sur le haut */
+.wl-steps {
+  list-style: none;
+  margin: var(--sp-8) 0 0;
+  padding: 0;
+  position: relative;
+}
+/* ---------- Accueil : étapes 1 Explore · 2 Découvre · 3 Coche, objectif 100 % à côté du défi ---------- */
+/* 1. carte zoomée sur un vrai repère, sa photo en mini pop-over juste au-dessus (marges de la carte réduites) */
+.wl-map {
+  display: block;
+  width: 100%;
+  border-radius: var(--r-sm);
+  background: #a9d3f5 42% 44% / 115% auto no-repeat;
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.12);
+  position: relative;
+  overflow: hidden;
+  height: calc(var(--wl-ill-h) + var(--sp-8));
+}
+.wl-stamp-wrap {
+  position: relative;
+  display: inline-block;
+}
+.wl-ok {
+  position: absolute;
+  right: -12px;
+  bottom: -11px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--flag-done);
+  box-shadow: 0 0 0 2px var(--g-900);
+}
+.wl-ring {
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+/* types : celui du milieu en blanc, les autres en gris uni sans fond */
+/* Accueil : -20 % sur les types, sans pied de page ; la popup se cale exactement sur la barre GuideMe (mobile) */
+.wl-types {
+  position: relative;
+  margin: 0 calc(var(--sp-20) * -1);
+  overflow: hidden;
+  height: 58px !important;
+}
+.wl-type {
+  position: absolute;
+  left: 50%;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: var(--g-500);
+  transition: transform .5s cubic-bezier(.32,.72,0,1), opacity .4s, background .3s, color .3s;
+}
+.wl-steps {
+  margin-bottom: calc(var(--sp-6) * -1);
+}
+/* l'image de la carte, agrandie (--wl-map-zoom) et décalée pour que le repère tombe au milieu, aux 4/5 de la hauteur */
+.wl-map-bg {
+  position: absolute;
+  left: 50%;
+  width: calc(var(--wl-map-zoom) * 100%);
+  aspect-ratio: 1240 / 1600;
+  background: center / 100% 100% no-repeat;
+  transform: translate(calc(var(--px) * -100%), calc(var(--py) * -100%));
+  top: 50%;
+}
+.wl-pop {
+  position: absolute;
+  bottom: calc((1 - var(--pin-top)) * 100% + var(--sp-6));
+  transform: translateX(-50%) rotate(-3deg);
+  padding: var(--sp-2);
+  border-radius: var(--r-xs);
+  background: var(--g-900);
+  box-shadow: var(--shadow-sm);
+}
+/* 2. page de fiche en parchemin (titre + lignes) et sa médaille */
+.wl-tale {
+  position: relative;
+  display: inline-block;
+}
+.wl-tale-page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+  width: 52px;
+  padding: var(--sp-8) var(--sp-6);
+  border-radius: var(--r-2xs);
+  background: var(--lg-paper);
+  border: 1px solid var(--lg-line);
+  transform: rotate(-4deg);
+  box-shadow: var(--shadow-sm);
+}
+.wl-tale-medal {
+  position: absolute;
+  right: calc(var(--sp-12) * -1);
+  bottom: calc(var(--sp-8) * -1);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--g-900);
+  color: var(--medal-or);
+  box-shadow: var(--shadow-sm);
+}
+@media (max-height: 620px) {
+  .wl-sp {
+    min-height: 8px;
+  }
+  .wl-steps {
+    height: 128px;
+    margin-top: var(--sp-12);
+  }
+  .wl-type {
+    top: 1px;
+  }
+}
+.wl-type {
+  top: 6px;
+  width: 46px;
+  height: 46px;
+  margin-left: calc(var(--sp-24) * -1);
+  transform: translateX(calc(var(--d) * 50px)) scale(.8);
+}
+@media (max-width: 899px) {
+  .wl-sp-steps {
+    flex-grow: .8;
+  }
+}
+@media (max-width: 899px) and (max-height: 620px) {
+  .wl-steps {
+    height: 118px;
+    margin-top: var(--sp-16);
+  }
+}
+@media (max-width: 899px) and (max-height: 760px) {
+  .wl-map {
+    height: calc(var(--wl-ill-h-small) + var(--sp-8));
+  }
+}
+@media (min-width: 900px) {
+  .wl-types {
+    grid-area: types;
+    align-self: end;
+    margin: 0;
+    height: 72px !important;
+  }
+  .wl-type {
+    top: 13px;
+  }
+  /* étapes : trois cartes côte à côte, en grand */
+  .wl-steps {
+    grid-area: steps;
+    height: auto;
+    margin: var(--sp-48) 0 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+/* ---------- Accueil : 3 étapes de même hauteur (Explore · Dévoile · Coche + objectif 100 % en discret) ----------
+   Toutes les illustrations ont la même hauteur (--wl-ill-h) : les textes partent au même niveau ; la carte 1 a moins
+   de marge en haut et une hauteur plus grande d'autant, pour l'agrandir sans décaler son texte. */
+.wl-steps {
+  height: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--sp-8);
+  margin-top: var(--sp-16);
+}
+@media (min-width: 900px) {
+  .wl-pop {
+    padding: var(--sp-4);
+  }
+  .wl-steps {
+    gap: var(--sp-24);
+    margin-top: var(--sp-48);
+  }
+  .wl-map {
+    height: calc(var(--wl-ill-h-desk) + var(--sp-16));
+  }
+}
+@media (min-width: 900px) and (max-height: 800px) {
+  .wl-steps {
+    margin-top: var(--sp-32);
+  }
+  .wl-map {
+    height: calc(var(--wl-ill-h-desk-compact) + var(--sp-12));
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .wl-type {
+    transition: none;
+  }
+}
+
+/* ── .lg-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.lg-truth strong {
+  display: block;
+  font: var(--fw-bold) var(--fs-md) var(--font);
+  color: var(--g-900);
+  margin-bottom: var(--sp-2);
+}
+
+/* ── .cheer ── */
+.cheer strong {
+  font-size: var(--fs-base);
+  line-height: var(--lh-snug);
+}
+
+/* ── .side-* ── */
+.side-filter {
+  border-radius: var(--r-sm) !important;
+  height: var(--tag-h) !important;
+}
+@media (min-width: 900px) {
+  /* ---------- Ordinateur : colonne alignée sur le mobile (titre + Filtrer, filtres actifs, panneau de filtres) ---------- */
+  .side-head {
+    display: flex;
+    align-items: center;
+    gap: var(--sp-12);
+    padding: var(--sp-24) var(--sp-8) var(--sp-4);
+  }
+  .side-title {
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+    text-wrap: balance;
+    font: var(--fw-regular) var(--fs-lg)/var(--lh-snug) var(--font);
+    letter-spacing: 0;
+    color: var(--g-500);
+  }
+  .side-filter {
+    position: relative;
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    gap: var(--sp-8);
+    padding: 0 var(--sp-16);
+    border: 1px solid var(--line-2);
+    background: var(--g-0);
+    color: var(--g-900);
+    font: var(--fw-semibold) var(--fs-base) var(--font);
+    cursor: pointer;
+    height: 40px;
+    border-radius: var(--r-sm);
+  }
+  .side-filter:hover,
+  .side-filter.is-on {
+    border-color: var(--g-900);
+  }
+  /* Ligne to-do / visitées : 25 % d'espace en moins au-dessus et en dessous */
+  .side-actives {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--sp-12);
+    padding: 0 var(--sp-8) var(--sp-4);
+    margin-top: calc(var(--sp-2) * -1);
+    padding-bottom: 0;
+  }
+  .side-hero {
+    margin: 0;
+    padding: var(--sp-24) var(--sp-8) 0;
+    font: var(--fw-bold) var(--fs-3xl)/var(--lh-tight) var(--font-title);
+    letter-spacing: var(--ls-tight);
+    color: var(--g-900);
+  }
+  .sidebar > .side-hero,
+  .sidebar > .side-head,
+  .sidebar > .side-actives {
+    animation: sideIn .32s cubic-bezier(.2,.8,.2,1) both;
+  }
+}
+
+/* ── Animations ── */
+@keyframes sheetUpIOS { from { transform: translateY(58%); } to { transform: none; } }
+
+@keyframes panelInIOS { from { transform: translateY(40px); } to { transform: none; } }
+
+@keyframes cheerIn { 0% { opacity: 0; transform: translate(-50%, 16px) scale(.96); } 10%, 85% { opacity: 1; transform: translate(-50%, 0); } 100% { opacity: 0; transform: translate(-50%, 6px); } }
+
+@keyframes sideIn { from { opacity: 0; transform: translateY(6px); } }

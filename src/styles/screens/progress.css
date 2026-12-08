@@ -1,0 +1,1730 @@
+/* Progression et territoires */
+
+/* ── .progress ── */
+.progress {
+  position: relative;
+}
+/* Drapeau du Finistère + anneau de progression (pourcentage au centre), à droite du logo */
+.progress-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-12);
+  padding: var(--sp-4) var(--sp-4) var(--sp-4) var(--sp-8);
+  transition: background .15s;
+  border-radius: var(--r-sm) !important;
+}
+.progress-btn:hover,
+.progress-btn.is-open {
+  background: var(--ink-a4);
+}
+/* Drapeau du Finistère (version flat) avec une légère ombre noire */
+.progress-flag {
+  height: 19px;
+  width: auto;
+  border-radius: var(--r-2xs);
+  filter: drop-shadow(0 1px 2px var(--ink-a60));
+}
+/* Compteurs et chiffres de jeu */
+.progress-pct {
+  position: relative;
+  font-size: var(--fs-xs);
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+  font-family: var(--font-brand) !important;
+  font-weight: var(--fw-regular) !important;
+  letter-spacing: 0;
+}
+.progress-pct small {
+  font-size: var(--fs-micro);
+  margin-left: 0.5px;
+  color: var(--ink-3);
+  font-family: var(--font-brand) !important;
+  font-weight: var(--fw-regular) !important;
+  letter-spacing: 0;
+}
+.topbar .progress {
+  position: static;
+}
+.topbar .progress-menu {
+  top: calc(100% + 8px);
+  left: 0;
+  right: 0;
+  bottom: auto;
+  width: auto;
+}
+.progress-menu {
+  position: absolute;
+  top: 0;
+  right: calc(100% + 8px);
+  border: 1px solid var(--line);
+  animation: fade .15s ease;
+  background: var(--g-900);
+  color: var(--g-0);
+  border-color: var(--g-900);
+  box-shadow: var(--shadow-lg);
+  padding: var(--sp-20);
+  width: 340px;
+  max-height: calc(100vh - 40px);
+  overflow-y: auto;
+  z-index: 60;
+  border-radius: var(--r-md);
+}
+/* Popup de progression : titre et compteur à gauche, drapeau du Finistère aligné à droite */
+.progress-head {
+  flex-direction: column;
+  gap: var(--sp-4);
+  margin-bottom: var(--sp-12);
+  display: grid;
+  column-gap: var(--sp-12);
+  align-items: center;
+  grid-template-columns: 1fr auto;
+}
+.progress-head strong {
+  font-family: var(--font-title);
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-2xl);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-tight);
+  color: var(--g-0);
+  grid-column: 1;
+  text-align: left;
+}
+.progress-head span {
+  font-size: var(--fs-lg);
+  color: var(--white-a60);
+}
+.progress-bar-row {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-12);
+}
+.progress-bar-row .progress-bar {
+  flex: 1;
+  margin: 0;
+}
+.progress-bar-pct {
+  font-size: var(--fs-lg);
+  min-width: 42px;
+  text-align: right;
+  color: var(--green-400);
+  font-family: var(--font-brand) !important;
+  font-weight: var(--fw-regular) !important;
+  letter-spacing: 0 !important;
+}
+.progress-toggle {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: var(--sp-8);
+  padding: var(--sp-12) var(--sp-2) var(--sp-2);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-base);
+  font-weight: var(--fw-semibold);
+  color: var(--g-0);
+  border-top-color: var(--white-a15);
+}
+.progress-bar {
+  height: 10px;
+  border-radius: var(--r-xs);
+  overflow: hidden;
+  margin-bottom: var(--sp-12);
+  background: var(--white-a15);
+}
+.progress-bar span {
+  display: block;
+  height: 100%;
+  border-radius: var(--r-xs);
+  transition: width .5s ease;
+  background: linear-gradient(90deg, var(--green-500), var(--green-400));
+}
+.progress-menu ul {
+  list-style: none;
+  margin: var(--sp-6) 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+.progress-menu li button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: var(--sp-12);
+  padding: var(--sp-8) var(--sp-6);
+  border-radius: var(--r-sm);
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-medium);
+  text-align: left;
+  color: var(--ink-2);
+}
+.progress-menu li button:hover {
+  background: var(--surface-2);
+}
+.brand-bar .progress-btn:hover,
+.brand-bar .progress-btn.is-open {
+  background: var(--white-a15);
+  border-color: var(--g-600);
+}
+.topbar .progress-btn.is-open {
+  background: var(--white-a15);
+}
+/* Mobile : même bloc de progression que sur desktop */
+/* =====================================================================
+   Système unifié : une famille de neutres (var(--g-900) · var(--g-700) · var(--g-500) · var(--g-400))
+   et 4 rayons (6 · 8 · 12 · 16), fond papier var(--g-50) + surfaces blanches.
+   ===================================================================== */
+/* Barre noire : même gris pour le bloc drapeau et l'avatar */
+.topbar .progress-btn {
+  gap: var(--sp-8);
+  padding: var(--sp-4) var(--sp-4) var(--sp-4) var(--sp-12);
+  position: relative;
+  isolation: isolate;
+  border-radius: var(--r-sm) !important;
+  overflow: visible !important;
+  border: 0;
+  background: var(--g-800) !important;
+}
+/* Popup de progression : compteur de la même taille que sa ligne ; « Afficher tous les spots » mieux centré dans le bas */
+.progress-head span b {
+  color: var(--green-400);
+  font-size: inherit !important;
+  font-weight: var(--fw-bold) !important;
+}
+.progress-cats {
+  list-style: none;
+  margin: var(--sp-16) 0 var(--sp-4);
+  padding: var(--sp-12) 0 0;
+  border-top: 1px solid var(--white-a15);
+  display: grid;
+  gap: var(--sp-8);
+}
+.progress-cats li {
+  display: grid;
+  grid-template-columns: 120px 1fr 42px;
+  align-items: center;
+  gap: var(--sp-12);
+  font-size: var(--fs-md);
+  cursor: default;
+  min-height: 27px;
+  padding: 1px 0;
+  transition: color .2s;
+}
+.progress-bar--sm {
+  height: 6px;
+  margin: 0;
+  border-radius: var(--r-xs);
+  display: block;
+}
+.progress-cats b {
+  font-size: var(--fs-sm);
+  color: var(--g-0);
+}
+.progress-menu .progress-cats {
+  display: grid;
+  margin: var(--sp-16) 0 var(--sp-4);
+  padding: var(--sp-16) 0 var(--sp-2);
+  gap: var(--sp-8);
+  margin-bottom: var(--sp-6) !important;
+}
+.progress-menu.is-wide .progress-cats {
+  grid-template-columns: 1fr 1fr;
+  column-gap: var(--sp-24);
+}
+.brand-bar .progress {
+  margin-left: 0;
+  flex: none;
+}
+.progress-account {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-4);
+  margin: var(--sp-12) 0 0;
+  font-size: var(--fs-md);
+  font-weight: var(--fw-bold);
+  color: var(--green-400);
+}
+.progress-account:hover {
+  text-decoration: underline;
+}
+.brand-bar .progress-btn {
+  position: relative;
+  isolation: isolate;
+  gap: var(--sp-12);
+  border-radius: var(--r-sm) !important;
+  transition: border-color .15s;
+  overflow: visible;
+  border: 0;
+  height: 46px !important;
+  padding: var(--sp-2) var(--sp-16) 0 var(--sp-12);
+  padding-left: var(--sp-16);
+  background: var(--g-800) !important;
+}
+.brand-bar .progress-flag {
+  border-radius: var(--r-2xs);
+  height: 18px !important;
+  position: relative;
+  top: -1px;
+}
+/* Barre noire : le % en Mochiy paraissait plus fin que le logo (même police, plus petit) → léger épaississement */
+/* % de la barre noire : épaississement plus léger */
+.brand-bar .progress-pct {
+  font-family: var(--font-brand) !important;
+  font-weight: var(--fw-regular) !important;
+  letter-spacing: 0;
+  color: var(--g-0);
+  line-height: var(--lh-none);
+  text-shadow: 0 1px 2px var(--ink-a25);
+  font-size: var(--fs-base) !important;
+  top: -2px;
+  -webkit-text-stroke: .45px currentColor;
+  paint-order: stroke fill;
+  -webkit-text-stroke-width: .35px;
+}
+.brand-bar .progress-pct small {
+  font-family: var(--font-brand);
+  margin-left: 1px;
+  color: var(--white-a60) !important;
+  font-size: var(--fs-micro) !important;
+  -webkit-text-stroke: .3px currentColor;
+}
+.topbar .progress-pct {
+  font-family: var(--font-brand);
+  font-weight: var(--fw-regular);
+  letter-spacing: 0;
+  color: var(--g-0);
+  font-size: var(--fs-md) !important;
+  -webkit-text-stroke: .45px currentColor;
+  paint-order: stroke fill;
+  -webkit-text-stroke-width: .35px;
+}
+.topbar .progress-pct small {
+  color: var(--white-a60) !important;
+  font-size: var(--fs-micro) !important;
+  -webkit-text-stroke: .3px currentColor;
+}
+.progress-outline {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: visible;
+}
+.progress-outline-track {
+  fill: none;
+  stroke: var(--g-700);
+}
+.progress-outline-value {
+  fill: none;
+  stroke: var(--green-400);
+  stroke-linecap: round;
+  transition: stroke-dasharray .7s cubic-bezier(.3,1.2,.5,1);
+  filter: none;
+}
+.brand-bar .progress-btn:hover .progress-outline-track,
+.brand-bar .progress-btn.is-open .progress-outline-track {
+  stroke: var(--g-600);
+}
+.topbar .progress-flag {
+  height: 16px !important;
+}
+.progress-head-flag {
+  height: 30px;
+  width: auto;
+  border-radius: var(--r-xs);
+  filter: drop-shadow(0 1px 3px var(--ink-a40));
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  justify-self: end;
+}
+.progress-cats b {
+  font-family: var(--font-brand) !important;
+  font-weight: var(--fw-regular) !important;
+  letter-spacing: 0;
+}
+/* Popover : « N lieux visités » dans la phrase, en Inter */
+.progress-head b {
+  letter-spacing: 0;
+  font-family: var(--font) !important;
+  font-weight: var(--fw-black) !important;
+}
+.progress-cats b {
+  white-space: nowrap;
+  min-width: 46px;
+  text-align: right;
+}
+/* ---------- Territoires : drapeaux ronds, anneau de progression (popup), badge sur la fiche ---------- */
+.progress-sub {
+  margin: var(--sp-16) 0 var(--sp-12);
+  padding-top: var(--sp-16);
+  border-top: 1px solid var(--white-a15);
+  font-family: var(--font-title);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  letter-spacing: var(--ls-caps);
+  text-transform: uppercase;
+  color: var(--white-a60);
+}
+.progress-sub + .progress-cats {
+  margin-top: 0 !important;
+  padding-top: 0;
+  border-top: 0;
+}
+.progress-menu .progress-toggle {
+  padding-top: var(--sp-16);
+}
+.progress-menu .progress-account {
+  margin-bottom: var(--sp-4);
+}
+.progress-menu .progress-sub.progress-sub--types {
+  margin-bottom: var(--sp-16) !important;
+}
+.progress-cats li .progress-bar--sm {
+  transition: background-color .2s, filter .2s;
+}
+.progress-cats li:hover .progress-bar--sm {
+  background-color: var(--white-a30);
+  filter: brightness(1.35);
+}
+.allspots-region > .progress-bar {
+  margin-bottom: var(--sp-12);
+}
+/* Pop-over de progression (ordinateur) : titre, barre, compteur ; sans traits autour des territoires ; « Voir toutes mes stats » */
+.progress-menu .progress-head {
+  margin-bottom: var(--sp-16);
+}
+.progress-count {
+  margin: var(--sp-8) 0 0;
+  font-size: var(--fs-lg);
+  color: var(--white-a60);
+}
+.progress-menu .progress-stats {
+  margin: var(--sp-16) 0 var(--sp-16) !important;
+}
+@media (max-width: 899px) {
+  /* Mobile : panneau bas par-dessus la navigation, 1/3 de l'écran, la carte reste visible au-dessus */
+  /* Progression : s'ouvre sous la barre GuideMe ; on glisse entre les 3 volets (points de pagination) */
+  /* Progression : hauteur ajustée au contenu */
+  /* Mobile : la progression s'ouvre par-dessus la barre noire (moins de hauteur prise), hauteur fixe un peu réduite */
+  /* la popup de progression prend la hauteur de son contenu (plus de coupure) */
+  .topbar .progress-menu.progress-menu--sheet {
+    position: fixed;
+    left: 8px;
+    right: 8px;
+    width: auto !important;
+    padding: 0;
+    overflow: hidden;
+    bottom: auto;
+    min-height: 0;
+    transform-origin: top right;
+    animation: popIOS .34s cubic-bezier(.32,.72,0,1) both !important;
+    border-radius: var(--r-sm);
+    display: flex;
+    flex-direction: column;
+    height: auto !important;
+    top: calc(8px + var(--safe-top));
+    z-index: 90;
+    max-height: calc(100dvh - 24px - var(--safe-top) - var(--safe-bottom, 0px));
+  }
+  .progress-menu--sheet .progress-sub {
+    margin-top: var(--sp-4) !important;
+  }
+}
+.progress-menu .progress-sub {
+  border-top: 0;
+  padding-top: 0;
+  margin-top: var(--sp-24) !important;
+}
+@media (max-width: 899px) {
+  .progress-menu--sheet .progress-head {
+    margin-top: var(--sp-4);
+  }
+  .pm-links .progress-account {
+    flex: 1;
+    justify-content: center;
+    margin: 0 !important;
+    padding: var(--sp-12) var(--sp-8);
+    border-radius: var(--r-md);
+    background: var(--white-a8);
+    font-size: var(--fs-md);
+  }
+  .progress-menu--sheet .progress-cats li {
+    cursor: pointer;
+    border-radius: var(--r-sm);
+    padding-left: var(--sp-6);
+    padding-right: var(--sp-6);
+    margin: 0 calc(var(--sp-6) * -1);
+    transition: background .15s;
+  }
+  .progress-menu--sheet .pm-slide > .progress-sub:first-child {
+    border-top: 0;
+    padding-top: 0;
+    margin-top: var(--sp-2) !important;
+  }
+  /* Mobile : barre GuideMe alignée sur celle de l'ordinateur (mêmes tailles de drapeau, compteur, avatar) */
+  /* Compteur de progression : une seule bordure (le contour de progression), comme sur ordinateur */
+  .topbar .progress-btn {
+    height: 40px !important;
+    padding: var(--sp-2) var(--sp-12) 0 var(--sp-12);
+    gap: var(--sp-12);
+    background: var(--g-800) !important;
+    border: 0;
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    border-radius: var(--r-sm) !important;
+  }
+  .topbar .progress-flag {
+    height: 18px !important;
+  }
+  .topbar .progress-pct {
+    font-size: var(--fs-base) !important;
+    padding-right: 0;
+  }
+  .topbar .progress-pct small {
+    font-size: var(--fs-micro) !important;
+    margin-left: 0;
+  }
+  /* volet 3 : anneaux par type, icône au centre, 3 par ligne */
+  .progress-menu .progress-cats.progress-cats--rings {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--sp-12) var(--sp-6);
+    margin: var(--sp-2) 0 0 !important;
+    padding: 0;
+    border: 0;
+  }
+  .progress-cats--rings li {
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--sp-4);
+    min-height: 0;
+    padding: var(--sp-6) var(--sp-2) !important;
+    margin: 0 !important;
+    border-radius: var(--r-md);
+    cursor: pointer;
+  }
+  /* boutons du bas en blanc */
+  .pm-game .pm-links .progress-account {
+    height: 36px !important;
+    padding: 0 var(--sp-12);
+    color: var(--g-0);
+    font-size: var(--fs-md);
+    white-space: nowrap;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--sp-6);
+    border-radius: var(--r-md) !important;
+    border: 0;
+    font-weight: var(--fw-bold);
+  }
+  .terr-col-big > button.is-on .progress-outline-track {
+    stroke: var(--g-300);
+  }
+}
+@media (min-width: 900px) {
+  .brand-bar .progress-menu {
+    width: 360px;
+    position: fixed;
+    top: 12px;
+    right: auto;
+    bottom: auto;
+    z-index: 60;
+    margin: 0;
+    left: 492px;
+  }
+  .brand-bar .progress-menu.is-wide {
+    width: min(780px, calc(100vw - 520px));
+  }
+  .brand-bar .progress-menu:not(.is-wide) {
+    width: 400px !important;
+  }
+  /* Popup de progression : sous la barre GuideMe, même largeur et même arrondi */
+  .brand-bar .progress-menu.is-docked {
+    position: fixed;
+    top: var(--pm-top);
+    left: var(--pm-left);
+    width: var(--pm-w) !important;
+    max-height: var(--pm-h);
+    right: auto;
+    bottom: auto;
+    border-radius: var(--r-md);
+    box-sizing: border-box;
+    overflow-y: auto;
+  }
+  /* Popup de progression, ordinateur : types de pépites en anneaux, comme sur mobile (4 par ligne) */
+  .progress-menu .progress-cats.progress-cats--rings {
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: var(--sp-8);
+    row-gap: var(--sp-12);
+    padding-top: var(--sp-4);
+  }
+  .progress-cats--rings li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--sp-4);
+    min-height: 0;
+    padding: var(--sp-8) var(--sp-2);
+    border-radius: var(--r-md);
+    cursor: pointer;
+    transition: background .15s;
+  }
+  .progress-cats--rings li:hover {
+    background: var(--white-a8);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .topbar .progress-menu {
+    animation: none !important;
+  }
+}
+
+/* ── .gm-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+@media (hover: hover) {
+  .gm-pop-facts > span {
+    border-radius: var(--r-xs);
+    font-family: var(--font);
+    font-weight: var(--fw-medium);
+    line-height: var(--lh-tight);
+    flex-direction: row;
+    align-items: baseline;
+    gap: var(--sp-6);
+    padding: 0;
+    background: none;
+    font-size: var(--fs-sm);
+    color: var(--white-a60);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: block;
+  }
+}
+
+/* ── .progress ── */
+.progress-head > span {
+  grid-column: 1;
+  text-align: left;
+}
+
+/* ── .gm-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+@media (hover: hover) {
+  .gm-pop-facts b {
+    font-size: var(--fs-sm);
+    margin-right: var(--sp-6);
+  }
+}
+
+/* ── .sources (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.sources ul {
+  margin: var(--sp-6) 0;
+  padding-left: var(--sp-16);
+}
+
+/* ── .profile (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.profile-menu ul {
+  list-style: none;
+  padding: 0;
+  flex-direction: column;
+  max-height: 50vh;
+  overflow-y: auto;
+  display: grid;
+  gap: var(--sp-4);
+  margin: 0 0 var(--sp-6) !important;
+}
+
+/* ── .terr-* ── */
+.progress-menu .terr-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--sp-16) var(--sp-6);
+  margin-bottom: var(--sp-12);
+}
+.progress-menu.is-wide .terr-grid {
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+.progress-menu .terr-grid li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-4);
+  text-align: center;
+  min-width: 0;
+}
+.terr-grid strong {
+  margin-top: var(--sp-4);
+  font-family: var(--font-title);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-tight);
+  color: var(--g-0);
+}
+.terr-grid li:has(.is-soon) strong {
+  color: var(--white-a30);
+}
+.progress-menu .terr-grid li button {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-2);
+  padding: var(--sp-6) var(--sp-2) var(--sp-8);
+  border-radius: var(--r-md);
+  background: none;
+  color: inherit;
+  text-align: center;
+  font: inherit;
+  transition: background .2s;
+}
+.progress-menu .terr-grid li button:hover {
+  background: var(--white-a8);
+}
+
+/* ── .is-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.progress-menu .terr-grid li button.is-on {
+  background: var(--white-a15);
+  box-shadow: inset 0 0 0 1px var(--white-a15);
+}
+.progress-menu .terr-grid--big li button.is-parent {
+  background: var(--white-a8);
+  box-shadow: inset 0 0 0 1px var(--white-a15);
+}
+
+/* ── .terr-* ── */
+.terr-tile {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 auto;
+}
+.terr-tile > svg {
+  position: absolute;
+  inset: 0;
+  overflow: visible;
+}
+.terr-track {
+  fill: none;
+  stroke: var(--white-a15);
+}
+.terr-arc {
+  fill: none;
+  stroke: var(--green-400);
+  stroke-linecap: round;
+  filter: drop-shadow(0 0 3px color-mix(in srgb, var(--green-400) 50%, transparent));
+  animation: terr-arc .9s cubic-bezier(.2,.8,.2,1) both;
+}
+.terr-tile-flag {
+  position: relative;
+  border-radius: var(--r-xs);
+  overflow: hidden;
+  background: var(--g-800);
+  box-shadow: var(--shadow-md);
+  transition: transform .2s;
+}
+.terr-tile-flag .terr-flag {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: filter .3s, opacity .3s;
+}
+.terr-tile.is-none .terr-flag,
+.terr-tile.is-soon .terr-flag {
+  filter: grayscale(1);
+  opacity: .45;
+}
+.terr-grid li button:hover .terr-tile-flag {
+  transform: scale(1.05);
+}
+.terr-grid li button:hover .terr-flag {
+  opacity: 1;
+}
+.terr-grid li button.is-on .terr-flag {
+  filter: none;
+  opacity: 1;
+}
+/* Territoire terminé (100 %) : pastille verte avec un check */
+.terr-crown {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  line-height: 18px;
+  text-align: center;
+  box-shadow: 0 0 0 2px var(--g-900);
+  background: var(--green-400) !important;
+  color: var(--g-0) !important;
+  display: grid !important;
+  place-items: center;
+  font-size: 0 !important;
+}
+.terr-count {
+  font-size: var(--fs-xs);
+  color: var(--white-a60);
+  white-space: nowrap;
+}
+.terr-count b {
+  font-family: var(--font-brand);
+  font-weight: var(--fw-regular);
+  color: var(--green-400);
+}
+.terr-grid li:has(.is-none) .terr-count b {
+  color: var(--white-a60);
+}
+/* Badge territoire sur la fiche */
+.terr-badge {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-12);
+}
+
+/* ── .prot (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+/* ===== Distinctions : icônes fournies (couleur dans la carte d'identité, gris dans l'info-bulle de la carte) ===== */
+.prot-logo,
+.prot-mono {
+  display: inline-grid;
+  place-items: center;
+  line-height: 0;
+}
+
+/* ── .sec-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+/* L'essentiel : outils (écouter, réduire) et texte réduit */
+.sec-tools {
+  display: inline-flex;
+  gap: var(--sp-8);
+  align-items: center;
+}
+
+/* ── .terr-* ── */
+.terr-badge-flag {
+  flex: 0 0 auto;
+  width: 42px;
+  height: 30px;
+  border-radius: var(--r-sm);
+  overflow: hidden;
+  box-shadow: 0 0 0 1px var(--ink-a8), 0 2px 6px var(--ink-a14);
+  background: var(--g-200);
+}
+.terr-badge-flag .terr-flag {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.terr-badge-text {
+  display: flex;
+  flex-direction: column;
+  line-height: var(--lh-tight);
+  min-width: 0;
+}
+/* Popup : deux grands pays (Léon, Cornouaille), puis les pays traditionnels du grand pays choisi */
+.progress-menu .terr-grid--big {
+  grid-template-columns: 1fr 1fr !important;
+  gap: var(--sp-8);
+}
+.progress-menu .terr-grid--big li button {
+  padding: var(--sp-12) var(--sp-4) var(--sp-12);
+  background: var(--white-a8);
+}
+.progress-menu .terr-grid--big strong {
+  font-size: var(--fs-base);
+}
+.progress-menu .terr-sub .terr-grid {
+  margin-bottom: 0;
+}
+/* Popup : trait vert de 1 px autour de Léon et Cornouaille ; un peu d'air sous les types de spots et sous « Voir tous mes lieux visités » */
+.progress-menu .terr-grid--big .terr-arc {
+  stroke-width: 1px;
+}
+.idc-bigflag > .terr-flag {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: var(--r-sm);
+  box-shadow: 0 0 0 1px var(--ink-a8);
+}
+.tag.tag--zone .tag-zone-flag .terr-flag {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  border-radius: var(--r-2xs);
+}
+.terr-fams {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-8);
+  position: relative;
+}
+.terr-subs {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-8);
+  padding: var(--sp-12);
+  border-radius: var(--r-lg);
+  background: var(--g-100);
+  animation: terr-open .18s ease-out;
+}
+.terr-subs::before {
+  content: '';
+  position: absolute;
+  top: -6px;
+  left: var(--ax, 24px);
+  width: 12px;
+  height: 12px;
+  background: inherit;
+  transform: rotate(45deg);
+  border-radius: var(--r-2xs);
+}
+.cheer-flag .terr-flag {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  border-radius: var(--r-2xs);
+}
+@media (max-width: 899px) {
+  /* territoires : grands pays en bandeau compact (petit drapeau), pays dessous en ligne défilante */
+  .progress-menu--sheet .terr-grid--big {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--sp-8);
+    margin-top: var(--sp-2) !important;
+  }
+  .progress-menu--sheet .terr-grid--big button {
+    display: grid !important;
+    grid-template-columns: auto 1fr;
+    grid-template-rows: auto auto;
+    column-gap: var(--sp-12);
+    align-items: center;
+    text-align: left;
+    padding: var(--sp-8) var(--sp-12) !important;
+    min-height: 0 !important;
+  }
+  .progress-menu--sheet .terr-grid--big button > :first-child {
+    grid-row: span 2;
+    width: 44px !important;
+    height: 32px !important;
+    margin: 0 !important;
+  }
+  .progress-menu--sheet .terr-grid--big button > :first-child * {
+    max-width: 100%;
+    max-height: 100%;
+  }
+  .progress-menu--sheet .terr-grid--big strong {
+    font-size: var(--fs-base);
+  }
+  /* territoires : les pays sur 2 lignes (plus de défilement horizontal) */
+  .progress-menu--sheet .terr-sub .terr-grid {
+    flex-wrap: nowrap !important;
+    overflow-x: auto;
+    scrollbar-width: none;
+    flex-direction: row !important;
+    align-items: stretch;
+    height: auto !important;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    overflow: visible;
+    margin: 0 !important;
+    padding: 0;
+    gap: var(--sp-6);
+  }
+  .progress-menu--sheet .terr-sub .terr-grid::-webkit-scrollbar {
+    display: none;
+  }
+  /* tuiles des grands pays : petit drapeau à gauche (les tailles en ligne du composant sont écrasées) */
+  .progress-menu--sheet .terr-grid--big .terr-tile {
+    grid-row: span 2;
+    width: 44px !important;
+    height: 34px !important;
+    margin: 0 !important;
+  }
+  .progress-menu--sheet .terr-grid--big .terr-tile > svg {
+    width: 44px !important;
+    height: 34px !important;
+    display: none !important;
+  }
+  .progress-menu--sheet .terr-grid--big .terr-tile-flag {
+    width: 34px !important;
+    height: 24px !important;
+  }
+  .progress-menu--sheet .terr-grid--big .terr-count {
+    grid-column: 2;
+  }
+  .progress-menu--sheet .terr-sub .terr-grid button {
+    width: 100%;
+    padding: var(--sp-6) var(--sp-2) !important;
+  }
+  .progress-menu--sheet .terr-sub .terr-grid li {
+    width: auto !important;
+    flex: none !important;
+  }
+  /* territoires : Léon | Cornouaille, leurs pays en dessous */
+  .terr-cols {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--sp-8);
+    align-items: start;
+  }
+  .terr-col {
+    display: flex;
+    flex-direction: column;
+    gap: var(--sp-6);
+    min-width: 0;
+  }
+  .terr-col-big > button {
+    width: 100%;
+    display: grid !important;
+    grid-template-columns: auto 1fr;
+    grid-template-rows: auto auto;
+    column-gap: var(--sp-8);
+    align-items: center;
+    text-align: left;
+    padding: var(--sp-12) !important;
+    border-radius: var(--r-md) !important;
+    color: var(--g-0);
+    position: relative;
+    background: var(--g-800) !important;
+    border: 0 !important;
+  }
+  .terr-col-big .terr-tile {
+    grid-row: span 2;
+    width: 40px !important;
+    height: 30px !important;
+    margin: 0 !important;
+  }
+  .terr-col-big .terr-tile > svg {
+    display: none !important;
+  }
+  .terr-col-big .terr-tile-flag {
+    width: 34px !important;
+    height: 24px !important;
+  }
+  .terr-col-big .terr-count {
+    grid-column: 2;
+    font-size: var(--fs-xs);
+  }
+  .terr-col-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: var(--sp-2);
+  }
+  .terr-col-list button {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: var(--sp-8);
+    padding: var(--sp-6) var(--sp-6);
+    border: 0;
+    border-radius: var(--r-sm);
+    background: none;
+    font: var(--fw-medium) var(--fs-sm) var(--font);
+    text-align: left;
+    cursor: pointer;
+    opacity: 1 !important;
+    color: var(--white-a85) !important;
+  }
+  .terr-col-flag {
+    flex: none;
+    width: 20px;
+    height: 14px;
+    display: grid;
+    place-items: center;
+  }
+  .terr-col-flag svg {
+    width: 20px;
+    height: 14px;
+    border-radius: var(--r-2xs);
+    display: block;
+  }
+  .terr-col-name {
+    flex: 1;
+    min-width: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .terr-col-pct {
+    flex: none;
+    font-size: var(--fs-xs);
+    color: var(--white-a30);
+    font-variant-numeric: tabular-nums;
+  }
+}
+@media (min-width: 900px) {
+  .terr-fams {
+    gap: var(--sp-6);
+  }
+  .terr-subs {
+    gap: var(--sp-6);
+    padding: var(--sp-8);
+    border-radius: var(--r-md);
+  }
+  .mfilters--panel .terr-fams,
+  .mfilters--panel .terr-subs {
+    gap: var(--sp-8);
+  }
+}
+
+/* ── .allspots ── */
+/* Tous les spots par pays : grande fenêtre noire par-dessus la carte */
+.allspots-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  background: var(--ink-a40);
+  animation: fade .2s ease;
+}
+.allspots {
+  position: absolute;
+  top: 12px;
+  bottom: 12px;
+  left: 12px;
+  right: 12px;
+  background: var(--g-900);
+  color: var(--g-0);
+  border-radius: var(--r-md);
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.allspots-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-12);
+  padding: var(--sp-20) var(--sp-24) var(--sp-16);
+  border-bottom: 1px solid var(--white-a8);
+}
+.allspots-head strong {
+  display: block;
+  font-family: var(--font-title);
+  font-size: var(--fs-2xl);
+}
+.allspots-head b {
+  color: var(--green-400);
+}
+.allspots-close {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--r-sm);
+  display: grid;
+  place-items: center;
+  color: var(--g-0);
+  background: var(--white-a8);
+}
+.allspots-close:hover {
+  background: var(--white-a15);
+}
+.allspots-grid {
+  flex: 1;
+  overflow-y: auto;
+  padding: var(--sp-20) var(--sp-24) var(--sp-24);
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--sp-24) var(--sp-20);
+  align-content: start;
+}
+.allspots-region h4 {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-12);
+  margin: 0 0 var(--sp-8);
+  font-size: var(--fs-lg);
+}
+.allspots-flag {
+  width: 34px;
+  height: 24px;
+  border-radius: var(--r-xs);
+  overflow: hidden;
+  flex: none;
+}
+.allspots-title {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  line-height: var(--lh-tight);
+}
+.allspots-title small {
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-medium);
+  color: var(--white-a60);
+  text-transform: uppercase;
+  letter-spacing: var(--ls-caps);
+}
+.allspots-region h4 em {
+  font-style: normal;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-bold);
+  color: var(--white-a60);
+  background: var(--white-a8);
+  padding: var(--sp-4) var(--sp-8);
+  border-radius: var(--r-sm);
+}
+.allspots-region ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--sp-6);
+}
+.allspots-region li button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: var(--sp-12);
+  padding: var(--sp-6);
+  border-radius: var(--r-sm);
+  color: var(--g-0);
+  text-align: left;
+  transition: background .15s;
+}
+.allspots-region li button:hover {
+  background: var(--white-a8);
+}
+.allspots-thumb {
+  width: 52px;
+  height: 40px;
+  border-radius: var(--r-sm);
+  overflow: hidden;
+  background: var(--g-800);
+  flex: none;
+}
+.allspots-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.allspots-name {
+  flex: 1;
+  font-size: var(--fs-base);
+  font-weight: var(--fw-semibold);
+  display: flex;
+  flex-direction: column;
+}
+.allspots-name small {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-regular);
+  color: var(--white-a60);
+}
+.allspots-region li button.is-done .allspots-name {
+  color: var(--green-400);
+}
+.allspots-check {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--green-500);
+  display: grid;
+  place-items: center;
+  flex: none;
+}
+@media (min-width: 900px) {
+  .allspots {
+    left: 492px;
+  }
+}
+
+/* ── .fold (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.fold-ico {
+  flex: 0 0 30px;
+  height: 30px;
+  border-radius: var(--r-sm);
+  display: grid;
+  place-items: center;
+  background: var(--surface-2);
+  color: var(--ink-2);
+}
+
+/* ── .is-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.is-flash {
+  animation: recFlash 3.2s ease-out;
+  border-radius: var(--r-sm);
+}
+
+/* ── .fold (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.fold-arrow {
+  color: var(--ink-3);
+  transform: rotate(90deg);
+  transition: transform .2s;
+  display: inline-flex;
+}
+
+/* ── .nearby (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.nearby-txt b {
+  font-size: var(--fs-base);
+  line-height: var(--lh-tight);
+}
+
+/* ── .pm-* ── */
+/* Progression : volets (ordinateur : simples blocs à la suite, rendu inchangé) */
+.pm-slides,
+.pm-slide {
+  display: block;
+}
+/* =====================================================================
+   Mobile : popup « Ta conquête » plus jeu (anneaux), pagination iOS centrée, menus et panneau fermé
+   ===================================================================== */
+.pm-ring {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+}
+.pm-ring > svg {
+  position: absolute;
+  inset: 0;
+}
+.pm-ring circle:last-child {
+  transition: stroke-dasharray .6s cubic-bezier(.32,.72,0,1);
+}
+.pm-ring-in {
+  position: relative;
+  display: grid;
+  place-items: center;
+  color: var(--g-0);
+}
+@media (max-width: 899px) {
+  /* Popup de progression (mobile) : croix plus grande et plus haut (zone tactile de 40 px, sans fond),
+     fonds des types plus discrets, jauge verte autour de Léon / Cornouaille comme le bouton Finistère */
+  .pm-top {
+    flex: none;
+    display: flex;
+    align-items: center;
+    gap: var(--sp-8);
+    padding: var(--sp-12) var(--sp-12) var(--sp-6) var(--sp-12);
+    padding-top: var(--sp-4);
+  }
+  .pm-close {
+    flex: none;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    width: 40px !important;
+    height: 40px !important;
+    margin: calc(var(--sp-6) * -1) calc(var(--sp-6) * -1) calc(var(--sp-6) * -1) 0;
+    color: var(--white-a60) !important;
+  }
+  /* Popup de progression mobile : hauteur ajustée au contenu, drapeau à droite, croix discrète,
+     blocs de types aux marges régulières, liens aux couleurs des listes, territoires en 2 colonnes */
+  .progress-menu--sheet .pm-slides {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    overscroll-behavior-x: contain;
+    align-items: flex-start;
+    max-height: inherit;
+    transition: height .32s cubic-bezier(.32,.72,0,1);
+    overflow-y: hidden;
+  }
+  .progress-menu--sheet .pm-slides::-webkit-scrollbar {
+    display: none;
+  }
+  .progress-menu--sheet .pm-slide {
+    scroll-snap-align: start;
+    padding: var(--sp-6) var(--sp-16) var(--sp-16);
+    box-sizing: border-box;
+    overscroll-behavior: contain;
+    overflow: visible !important;
+    flex: 0 0 100% !important;
+    width: 100% !important;
+    min-width: 0;
+    max-width: 100%;
+    overflow-y: auto !important;
+    max-height: calc(100dvh - 90px);
+  }
+  .pm-links {
+    margin-top: var(--sp-12);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--sp-8);
+  }
+  .pm-title {
+    flex: 1;
+    font: var(--fw-bold) var(--fs-base) var(--font);
+    color: var(--g-0);
+    display: flex;
+    align-items: center;
+    gap: var(--sp-8);
+  }
+  .pm-pager {
+    display: flex;
+    gap: var(--sp-2);
+  }
+  .pm-pager button {
+    width: 18px;
+    height: 24px;
+    display: grid;
+    place-items: center;
+    padding: 0;
+  }
+  /* pagination : 3 points ronds, centrés (comme iOS) */
+  .topbar .progress-menu--sheet .pm-top {
+    position: relative;
+  }
+  .topbar .progress-menu--sheet .pm-pager {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    gap: 0;
+  }
+  .topbar .progress-menu--sheet .pm-pager button {
+    width: 16px;
+    height: 24px;
+  }
+  .topbar .progress-menu--sheet .pm-pager i {
+    width: 7px !important;
+    height: 7px;
+    border-radius: 50%;
+  }
+  /* volet 1 : anneau + texte, puis 3 compteurs, puis liens ; occupe toute la hauteur */
+  .pm-game {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    gap: var(--sp-12);
+    min-width: 0;
+    max-width: 100%;
+  }
+  .pm-hero .pm-ring-in b {
+    font: var(--fw-regular) var(--fs-4xl) var(--font-brand);
+    color: var(--g-0);
+    font-size: var(--fs-lg) !important;
+  }
+  .pm-hero .pm-ring-in small {
+    margin-left: 1px;
+    font-size: var(--fs-xs) !important;
+  }
+  .pm-hero-txt strong {
+    font: var(--fw-bold) var(--fs-xl)/var(--lh-tight) var(--font-title);
+    color: var(--g-0);
+    font-size: var(--fs-lg);
+    display: flex;
+    align-items: center;
+    gap: var(--sp-8);
+  }
+  .pm-hero-txt span {
+    font-size: var(--fs-md);
+    color: var(--white-a60);
+  }
+  .pm-hero-txt span b {
+    color: var(--green-400);
+  }
+  .pm-hero-txt em {
+    font-style: normal;
+    font-size: var(--fs-sm);
+    color: var(--white-a60);
+  }
+  .pm-game .pm-links {
+    margin-top: auto;
+  }
+  .progress-cats--rings .pm-ring-in svg {
+    color: var(--g-0);
+  }
+  .progress-cats--rings .pm-ring-label {
+    font-size: var(--fs-sm);
+    color: var(--white-a85);
+    text-align: center;
+    line-height: var(--lh-tight);
+  }
+  .progress-menu--sheet .pm-slide:first-child {
+    padding-bottom: var(--sp-12);
+    overflow: hidden;
+  }
+  /* types : ligne horizontale défilante, 3,5 visibles */
+  /* types sur 2 lignes, compteurs plus petits */
+  .pm-types {
+    list-style: none;
+    overflow-x: auto;
+    scrollbar-width: none;
+    scroll-snap-type: x proximity;
+    flex-direction: row !important;
+    align-items: stretch;
+    height: auto !important;
+    width: 100% !important;
+    max-width: none;
+    margin: 0 !important;
+    padding: 0 !important;
+    display: grid !important;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--sp-6);
+    overflow: visible;
+  }
+  .pm-types::-webkit-scrollbar {
+    display: none;
+  }
+  .pm-types li {
+    scroll-snap-align: start;
+    min-width: 0 !important;
+    flex: none !important;
+    height: auto !important;
+    width: auto !important;
+    max-width: none !important;
+  }
+  .pm-types button {
+    width: 100%;
+    border: 0;
+    border-radius: var(--r-md);
+    color: var(--g-0) !important;
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--sp-6) !important;
+    padding: var(--sp-12) var(--sp-4) var(--sp-8) !important;
+    min-height: 0 !important;
+    height: 100%;
+    background: var(--white-a8) !important;
+  }
+  .pm-types .pm-ring-label {
+    color: var(--white-a85);
+    font-size: var(--fs-xs);
+    display: block;
+    width: 100%;
+    margin: 0 !important;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    line-height: var(--lh-tight);
+  }
+  /* icônes bien centrées dans leur anneau */
+  .pm-ring-in {
+    position: absolute;
+    inset: 0;
+    display: grid !important;
+    place-items: center;
+  }
+  .pm-ring-in svg {
+    display: block;
+    margin: 0 !important;
+    position: static !important;
+  }
+  .pm-types .pm-ring {
+    width: 40px !important;
+    height: 40px !important;
+    margin: 0 !important;
+  }
+  .pm-types .pm-ring > svg {
+    width: 40px;
+    height: 40px;
+  }
+  .pm-types .pm-ring-in svg {
+    width: 16px;
+    height: 16px;
+  }
+  .pm-hero {
+    display: flex;
+    align-items: center;
+    gap: var(--sp-12);
+  }
+  /* popup progression : drapeau -30 %, to-do discrète à gauche, pépites visitées à droite */
+  .pm-hero-flag {
+    flex: none;
+    width: auto;
+    border-radius: var(--r-xs);
+    box-shadow: var(--shadow-md);
+    height: 32px !important;
+  }
+  .pm-game .pm-links .pm-link-done {
+    background: var(--green-500) !important;
+    color: var(--g-0);
+  }
+  .pm-game .pm-links .pm-link-want {
+    background: var(--white-a15) !important;
+    color: var(--g-0);
+  }
+  .pm-close svg {
+    width: 20px !important;
+    height: 20px !important;
+  }
+}
+@media (min-width: 900px) {
+  .progress-cats--rings .pm-ring-in {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+  }
+  .progress-cats--rings .pm-ring-in svg {
+    display: block;
+    margin: 0;
+    color: var(--g-0);
+  }
+  .progress-cats--rings .pm-ring-label {
+    font-size: var(--fs-sm);
+    color: var(--white-a85);
+    text-align: center;
+    line-height: var(--lh-tight);
+  }
+  .progress-cats--rings li:hover .pm-ring-label {
+    color: var(--g-0);
+  }
+}
+
+/* ── .som-* ── */
+@media (max-width: 899px) {
+  /* Liste mobile : sommaire discret par pays (version B), sans barre de séparation, grandes marges */
+  .sheet-list .som-h {
+    display: flex;
+    align-items: center;
+    gap: var(--sp-8);
+    margin: var(--sp-24) var(--sp-4) var(--sp-12);
+    font: var(--fw-semibold) var(--fs-md)/var(--lh-tight) var(--font, 'Inter Variable', sans-serif);
+    color: var(--g-500);
+  }
+  .sheet-list .som-h:first-child {
+    margin-top: var(--sp-8);
+  }
+  .sheet-list .som-h .som-flag {
+    width: 20px !important;
+    height: 14px !important;
+    border-radius: var(--r-xs);
+    object-fit: cover;
+    opacity: .9;
+    flex: none;
+    box-shadow: none !important;
+    border: 0 !important;
+  }
+  .sheet-list .som-h small {
+    font-weight: var(--fw-medium);
+    font-size: var(--fs-sm);
+    color: var(--g-400);
+  }
+  .sheet-list .som-h small::before {
+    content: '·';
+    margin-right: var(--sp-6);
+  }
+  .sheet-list .som-h .som-sp {
+    flex: 1;
+  }
+  .sheet-list .som-h b {
+    font-weight: var(--fw-medium);
+    font-size: var(--fs-xs);
+    color: var(--g-400);
+    letter-spacing: var(--ls-wide);
+  }
+}
+
+/* ── .lg-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.lg-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-16);
+  container-type: inline-size;
+}
+.lg-card {
+  position: relative;
+  padding: var(--sp-20) var(--sp-20) var(--sp-16);
+  border-radius: var(--r-md);
+  background: var(--lg-paper);
+  border: 1px solid var(--lg-line);
+  color: var(--lg-ink);
+}
+.lg-kind {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-6);
+  font: var(--fw-bold) var(--fs-xs)/var(--lh-none) var(--font);
+  letter-spacing: var(--ls-caps);
+  text-transform: uppercase;
+  color: var(--lg-accent);
+}
+.lg-truth {
+  display: flex;
+  gap: var(--sp-12);
+  margin: var(--sp-16) 0 var(--sp-12);
+  padding: var(--sp-12) var(--sp-16);
+  border-radius: var(--r-sm);
+  background: var(--g-0);
+  border: 1px solid var(--lg-line);
+}
+.lg-truth-ico {
+  flex: none;
+  width: 28px;
+  height: 28px;
+  border-radius: var(--r-sm);
+  display: grid;
+  place-items: center;
+  background: var(--y-50);
+  color: var(--lg-accent);
+}
+.lg-more {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-6);
+  margin-top: var(--sp-2);
+  padding: var(--sp-8) 0;
+  border: 0;
+  background: none;
+  font: var(--fw-bold) var(--fs-base) var(--font);
+  color: var(--lg-accent);
+  cursor: pointer;
+}
+.lg-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-4) var(--sp-20);
+}
+.lg-listen {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-6);
+  margin-top: var(--sp-2);
+  padding: var(--sp-8) 0;
+  border: 0;
+  background: none;
+  font: var(--fw-semibold) var(--fs-base) var(--font);
+  color: var(--lg-accent);
+  opacity: .8;
+  cursor: pointer;
+}
+
+/* ── .geo-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.geo-denied {
+  margin: var(--sp-16) 0 0 !important;
+  padding: var(--sp-12);
+  border-radius: var(--r-sm);
+  background: var(--white-a8);
+  color: var(--g-0) !important;
+  font-size: var(--fs-md) !important;
+}
+
+/* ── .switch (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
+.switch {
+  flex: none;
+  position: relative;
+  width: 48px;
+  height: 28px;
+  margin-top: var(--sp-6);
+  border-radius: var(--r-round);
+  background: var(--g-300);
+  transition: background .2s;
+}
+
+/* ── Animations ── */
+@keyframes terr-arc { from { stroke-dasharray: 0 100; } }
+
+@keyframes recFlash {
+  0%, 55% { background: color-mix(in srgb, var(--y-500) 28%, transparent); box-shadow: 0 0 0 6px color-mix(in srgb, var(--y-500) 28%, transparent); }
+  100% { background: transparent; box-shadow: 0 0 0 6px transparent; }
+}
+
+@keyframes terr-open { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }

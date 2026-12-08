@@ -1,0 +1,109 @@
+/* Visionneuse */
+
+/* ── .lightbox ── */
+.lightbox-caption .lightbox-desc {
+  font-size: var(--fs-md);
+  opacity: .75;
+  margin-top: var(--sp-2);
+}
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background: var(--ink-a85);
+  color: var(--g-0);
+  display: flex;
+  flex-direction: column;
+  animation: fade .18s ease;
+}
+.lightbox-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: calc(10px + var(--safe-top)) 12px 6px 18px;
+}
+.lightbox-count {
+  font-family: var(--font);
+  font-weight: var(--fw-semibold);
+  font-size: var(--fs-lg);
+  color: var(--white-a85);
+}
+.lightbox-stage {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  place-items: center;
+  padding: var(--sp-8);
+  overflow: hidden;
+}
+.lightbox-stage img {
+  max-width: 100%;
+  object-fit: contain;
+  max-height: calc(100vh - 230px);
+  border-radius: var(--r-sm) !important;
+}
+.lightbox-nav {
+  position: absolute;
+  top: 50%;
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  background: var(--white-a15);
+  color: var(--g-0);
+  border-radius: var(--r-sm) !important;
+}
+.lightbox-nav--prev {
+  left: 10px;
+}
+.lightbox-nav--next {
+  right: 10px;
+}
+.lightbox-caption {
+  padding: 12px 18px calc(18px + var(--safe-bottom));
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-6);
+  align-items: center;
+  text-align: center;
+}
+.lightbox-caption p {
+  margin: 0;
+  font-size: var(--fs-lg);
+  line-height: var(--lh-normal);
+}
+.lightbox-thumbs {
+  display: flex;
+  gap: var(--sp-8);
+  padding: var(--sp-6) var(--sp-16) var(--sp-2);
+  overflow-x: auto;
+  scrollbar-width: none;
+  justify-content: safe center;
+}
+.lightbox-thumbs::-webkit-scrollbar {
+  display: none;
+}
+.lightbox-thumb {
+  flex: 0 0 auto;
+  width: 76px;
+  height: 56px;
+  overflow: hidden;
+  opacity: .5;
+  border: 2px solid transparent;
+  transition: opacity .15s, border-color .15s;
+  background: var(--g-800);
+  border-radius: var(--r-sm) !important;
+}
+.lightbox-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.lightbox-thumb:hover {
+  opacity: .85;
+}
+.lightbox-thumb.is-active {
+  opacity: 1;
+  border-color: var(--g-0);
+}
