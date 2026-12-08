@@ -6,8 +6,11 @@ Pour tester les écrans sans compte réel, ajoute `?dev=1` à l'adresse. C'est l
 
 ## 1. Créer le projet Supabase (gratuit)
 1. Crée un projet sur supabase.com, région Europe (Paris ou Francfort).
-2. Ouvre SQL Editor, colle le contenu de `supabase/schema.sql`, puis clique sur Run.
-3. Dans Project Settings › API, relève deux valeurs :
+2. Ouvre SQL Editor, colle le contenu de `supabase/schema.sql`, puis clique sur Run. Le script crée les comptes et la mesure d'audience. Il peut être relancé sans risque.
+3. Donne-toi l'accès aux statistiques du Studio : dans une nouvelle requête SQL, lance
+   `insert into public.admins (email) values ('ton-adresse@gmail.com');` avec l'adresse de ton compte Google.
+   Seules les adresses de cette table peuvent lire les chiffres.
+4. Dans Project Settings › API, relève deux valeurs :
    - Project URL ;
    - la clé publique `anon`. Elle est faite pour être visible dans le site.
 
