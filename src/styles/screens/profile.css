@@ -226,6 +226,22 @@
   color: var(--green-400);
   margin-top: var(--sp-6);
 }
+.profile-logout {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-8);
+  width: 100%;
+  margin-top: var(--sp-12);
+  padding: var(--sp-12) var(--sp-6) var(--sp-4);
+  border-top: 1px solid var(--white-a15);
+  font-size: var(--fs-md);
+  font-weight: var(--fw-semibold);
+  color: var(--white-a60);
+  text-align: left;
+}
+.profile-logout:hover {
+  color: var(--g-0);
+}
 .profile-menu .profile-title--done svg {
   color: var(--green-400);
 }

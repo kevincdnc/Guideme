@@ -3,7 +3,7 @@ import Icon from './Icon.jsx';
 import useHoverOpen from '../hooks/useHoverOpen.js';
 import SafeImg from './SafeImg.jsx';
 import { sized } from '../lib/img.js';
-import { useVisited, useTodo, usePref, initialsOf, useAuth, isDev, AUTH_CONFIGURED } from '../state/index.js';
+import { useVisited, useTodo, usePref, initialsOf, useAuth, signOut, isDev, AUTH_CONFIGURED } from '../state/index.js';
 const Auth = lazy(() => import('./Auth.jsx'));
 import { getPlace } from '../data/placesLight.js';
 
@@ -79,6 +79,7 @@ export default function ProfileMenu({ onOpen, onAccount }) {
               </li>
             ))}
           </ul>
+          {status === 'signed' && <button className="profile-logout" onClick={() => { setOpen(false); signOut(); }}><Icon name="back" size={16} />Se déconnecter</button>}
         </div>
       )}
     </div>

@@ -790,8 +790,10 @@
     line-height: var(--lh-tight);
     padding: 0;
   }
+  /* sous-titre et médaille remontés de 2 px : plus d'air sous la description */
   .rail-wrap:not(.is-list) .rail .place-card .pc-meta {
-    margin-top: 0 !important;
+    margin-top: calc(-1 * var(--sp-2)) !important;
+    margin-bottom: var(--sp-2);
   }
   .rail-wrap .rail .place-card .pc-flag--done {
     transition: border-radius .22s cubic-bezier(.3,.7,.3,1), background-color .18s ease, border-color .18s ease !important;
