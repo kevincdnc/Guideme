@@ -11,13 +11,21 @@ const SITE = process.env.GUIDEME_SITE || `https://kevincdnc.github.io${BASE}`;
 
 // Carte : BASE (#/lieu/<id> ouvre la fiche en panneau).
 // Fiche complète : BASE + lieu/<id>/ (vraie page HTML, générée au build pour le référencement).
+// Version mise en ligne (Studio › Configuration la compare au dernier commit) : fournie par GitHub Actions
+process.env.VITE_BUILD_SHA = process.env.GITHUB_SHA || '';
+process.env.VITE_BUILD_TIME = new Date().toISOString();
+
 export default defineConfig({
   base: BASE,
   build: {
     chunkSizeWarningLimit: 900,
     rollupOptions: {
       input: { main: 'index.html', admin: 'admin/index.html' }, // site + studio (/admin)
-      output: { manualChunks: { maplibre: ['maplibre-gl'] } },
+      output: {
+        manualChunks: { maplibre: ['maplibre-gl'], supabase: ['@supabase/supabase-js'] },
+        // Morceaux propres au Studio : préfixe « studio- », pour les laisser hors du cache hors ligne du site
+        chunkFileNames: (c) => (c.moduleIds.length && c.moduleIds.every((id) => /[\\/]src[\\/]admin[\\/]/.test(id)) ? 'assets/studio-[name]-[hash].js' : 'assets/[name]-[hash].js'),
+      },
     },
   },
   plugins: [
@@ -47,11 +55,12 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,woff2}'],
-        // Le Studio (admin) n'a pas besoin d'être disponible hors ligne ; les pages HTML des lieux et des pays
+        // Le Studio (admin) n'a pas besoin d'être disponible hors ligne, ni le client des comptes (supabase-*,
+        // chargé seulement par les joueurs qui se connectent) ; les pages HTML des lieux et des pays
         // (référencement, ~2 Mo) non plus : dans l'app, les fiches s'ouvrent sans elles
         // Polices : seuls les alphabets latins sont gardés hors ligne (les autres ne servent qu'à un texte
         // dans une autre écriture, le navigateur les télécharge alors à la demande). Drapeau du Trégor : pas encore utilisé.
-        globIgnores: ['**/assets/admin-*.js', '**/assets/AppStats-*', '**/design-system/**', 'lieu/**', 'pays/**', 'confidentialite/**',
+        globIgnores: ['**/assets/admin-*', '**/assets/studio-*', '**/assets/supabase-*', '**/design-system/**', 'lieu/**', 'pays/**', 'confidentialite/**',
           '**/assets/*-{cyrillic,cyrillic-ext,greek,greek-ext,vietnamese,arabic,hebrew}-*.woff2', 'territoires/tregor.svg'],
         skipWaiting: false,
         clientsClaim: true,

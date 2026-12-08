@@ -157,3 +157,55 @@ begin
 end $$;
 revoke all on function public.admin_stats(int) from public, anon;
 grant execute on function public.admin_stats(int) to authenticated;
+
+-- =====================================================================================
+-- 3. Studio › App › Comptes et e-mails, Configuration (réservé aux adresses de la table admins)
+-- =====================================================================================
+-- Tous les comptes, connexion Google comprise : adresse e-mail, moyen de connexion, dates, progression
+create or replace function public.admin_users() returns jsonb
+language plpgsql security definer set search_path = public as $$
+begin
+  if not is_admin() then raise exception 'not_admin' using errcode = '42501'; end if;
+  return coalesce((select jsonb_agg(x order by x.created_at desc) from (
+    select u.id, lower(u.email) as email, u.created_at, u.last_sign_in_at,
+      coalesce(u.raw_app_meta_data ->> 'provider', 'email') as provider,
+      coalesce(u.raw_app_meta_data -> 'providers', '[]'::jsonb) as providers,
+      coalesce(nullif(p.name, ''), u.raw_user_meta_data ->> 'full_name', u.raw_user_meta_data ->> 'name', '') as name,
+      (select count(*) from jsonb_each(coalesce(p.progress -> 'visited', '{}'::jsonb)) m where coalesce(m.value ->> 'on', 'true') <> 'false') as visited,
+      (select count(*) from jsonb_each(coalesce(p.progress -> 'todo', '{}'::jsonb)) m where coalesce(m.value ->> 'on', 'true') <> 'false') as todo,
+      p.updated_at as synced_at,
+      exists (select 1 from admins a where a.email = lower(u.email)) as admin
+    from auth.users u left join profiles p on p.id = u.id
+    where u.email is not null) x), '[]'::jsonb);
+end $$;
+revoke all on function public.admin_users() from public, anon;
+grant execute on function public.admin_users() to authenticated;
+
+-- État de la base : version de ce script, présence des tables et fonctions, protections, derniers événements.
+-- À chaque modification de ce fichier, augmenter « version » (et SCHEMA_VERSION dans src/admin/AppConfig.jsx).
+create or replace function public.admin_health() returns jsonb
+language plpgsql security definer set search_path = public as $$
+begin
+  if not is_admin() then raise exception 'not_admin' using errcode = '42501'; end if;
+  return jsonb_build_object(
+    'version', '2026-12-08',
+    'me', lower(coalesce(auth.jwt() ->> 'email', '')),
+    'tables', (select jsonb_object_agg(t, to_regclass('public.' || t) is not null) from unnest(array['profiles', 'events', 'admins']) t),
+    'rls', (select jsonb_object_agg(c.relname, c.relrowsecurity) from pg_class c join pg_namespace n on n.oid = c.relnamespace
+      where n.nspname = 'public' and c.relname in ('profiles', 'events', 'admins')),
+    'functions', (select jsonb_object_agg(f, to_regprocedure('public.' || f) is not null)
+      from unnest(array['track(jsonb)', 'admin_stats(integer)', 'delete_my_account()', 'admin_users()', 'is_admin()']) f),
+    'anon_track', has_function_privilege('anon', 'public.track(jsonb)', 'execute'),
+    'anon_stats', has_function_privilege('anon', 'public.admin_stats(integer)', 'execute'),
+    'users', (select count(*) from auth.users),
+    'users_week', (select count(*) from auth.users where created_at >= now() - interval '7 days'),
+    'profiles', (select count(*) from profiles),
+    'admins', (select count(*) from admins),
+    'events', (select count(*) from events),
+    'events_day', (select count(*) from events where ts >= now() - interval '24 hours'),
+    'last_event', (select max(ts) from events),
+    'first_event', (select min(ts) from events)
+  );
+end $$;
+revoke all on function public.admin_health() from public, anon;
+grant execute on function public.admin_health() to authenticated;

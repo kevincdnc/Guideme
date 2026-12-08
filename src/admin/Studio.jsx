@@ -10,20 +10,33 @@ import { rightsOf, RIGHTS } from '../lib/photoRights.js';
 import SpotsCompare from './SpotsCompare.jsx';
 import { NO_TRACK_KEY } from '../lib/trackKey.js';
 
-const AppStats = lazy(() => import('./AppStats.jsx'));
 import { enrichment } from './enrichment.js';
 import { sectionImages, imagePool } from '../lib/sectionImages.js';
+
+// Onglets App : chargés à la demande (ils embarquent le client Supabase)
+const AppStats = lazy(() => import('./AppStats.jsx'));
+const AppAccounts = lazy(() => import('./AppAccounts.jsx'));
+const AppConfig = lazy(() => import('./AppConfig.jsx'));
 
 const BASE = import.meta.env.BASE_URL;
 const LOGO = logoSvg.replace(/<svg width="296" height="56"/, '<svg width="124" height="24"');
 const OPEN_REGIONS = ['cap-sizun']; // fiches éditables pour ce premier test
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 
-// Deux familles : le contenu des fiches, et l'application elle-même
+// Deux familles : le contenu des fiches, et l'application elle-même (icônes au trait, 24 × 24)
 const NAV = [
-  { title: 'Contenu', items: [['fiches', 'Fiches', 'M4 5h16M4 12h16M4 19h10'], ['spots', 'Liste des spots', 'M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z'], ['stats', 'Statistiques', 'M4 20V10M10 20V4M16 20v-7M22 20H2']] },
-  { title: 'App', items: [['app-stats', 'Statistiques', 'M3 17l6-6 4 4 8-8M15 7h6v6']] },
+  { title: 'Contenu', items: [
+    ['fiches', 'Fiches', 'M4 5h16M4 12h16M4 19h10'],
+    ['spots', 'Liste des spots', 'M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z'],
+    ['stats', 'Statistiques', 'M4 20V10M10 20V4M16 20v-7M22 20H2'],
+  ] },
+  { title: 'App', items: [
+    ['app-stats', 'Statistiques', 'M3 17l6-6 4 4 8-8M15 7h6v6'],
+    ['app-accounts', 'Comptes et e-mails', 'M16 19v-1a4 4 0 00-4-4H7a4 4 0 00-4 4v1M9.5 10a3.5 3.5 0 100-7 3.5 3.5 0 000 7zM21 19v-1a4 4 0 00-3-3.9M16 3.1a3.5 3.5 0 010 6.8'],
+    ['app-config', 'Configuration', 'M12 15a3 3 0 100-6 3 3 0 000 6zM19.4 15a1.7 1.7 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.8-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1.1-1.5 1.7 1.7 0 00-1.8.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.8 1.7 1.7 0 00-1.5-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.5-1.1 1.7 1.7 0 00-.3-1.8l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.8.3H9a1.7 1.7 0 001-1.5V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.8-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.8V9a1.7 1.7 0 001.5 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z'],
+  ] },
 ];
+const Ico = ({ d, size = 18 }) => <svg viewBox="0 0 24 24" width={size} height={size} fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={d} /></svg>;
 
 export default function Studio() {
   // Onglet : d'après l'adresse (#…) ; au retour de la connexion Google, celui mémorisé avant de partir
@@ -34,29 +47,37 @@ export default function Studio() {
   useEffect(() => { history.replaceState(null, '', `${location.pathname}${location.search}#${tab}`); }, [tab]);
   // Le navigateur de l'administrateur n'est pas compté dans les statistiques du site
   useEffect(() => { try { localStorage.setItem(NO_TRACK_KEY, '1'); } catch { /* ignore */ } }, []);
+  const page = <div className="st-page" />;
   return (
     <div className="st">
       <aside className="st-nav">
-        <a className="st-logo" href={BASE} title="Voir le site"><span dangerouslySetInnerHTML={{ __html: LOGO }} /></a>
-        <span className="st-kicker">Studio</span>
+        <a className="st-logo" href={BASE} title="Voir le site">
+          <span dangerouslySetInnerHTML={{ __html: LOGO }} />
+          <span className="st-logo-tag">Studio</span>
+        </a>
         {NAV.map((group) => (
           <nav key={group.title} aria-label={group.title}>
             <span className="st-nav-group">{group.title}</span>
             {group.items.map(([id, label, d]) => (
-              <button key={id} className={tab === id ? 'is-on' : ''} onClick={() => setTab(id)}>
-                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d={d} /></svg>
-                {label}
+              <button key={id} className={tab === id ? 'is-on' : ''} aria-current={tab === id ? 'page' : undefined} onClick={() => setTab(id)}>
+                <Ico d={d} />{label}
               </button>
             ))}
           </nav>
         ))}
-        <p className="st-nav-foot">Accès admin seul · page non référencée</p>
+        <div className="st-nav-foot">
+          <a href={BASE} target="_blank" rel="noreferrer"><Ico d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1h5" size={16} />Voir le site</a>
+          <button onClick={() => location.reload()}><Ico d="M4 12a8 8 0 0113.7-5.7L20 8.6M20 4v4.6h-4.6M20 12a8 8 0 01-13.7 5.7L4 15.4M4 20v-4.6h4.6" size={16} />Actualiser</button>
+          <small>Accès admin seul · page non référencée</small>
+        </div>
       </aside>
       <main className="st-main">
         {tab === 'fiches' && <Fiches />}
         {tab === 'spots' && <SpotsCompare />}
         {tab === 'stats' && <Stats />}
-        {tab === 'app-stats' && <Suspense fallback={<div className="st-page" />}><AppStats /></Suspense>}
+        {tab === 'app-stats' && <Suspense fallback={page}><AppStats /></Suspense>}
+        {tab === 'app-accounts' && <Suspense fallback={page}><AppAccounts /></Suspense>}
+        {tab === 'app-config' && <Suspense fallback={page}><AppConfig /></Suspense>}
       </main>
     </div>
   );
@@ -659,10 +680,7 @@ function Stats() {
   return (
     <div className="st-page">
       <h1>Statistiques</h1>
-      <div className="st-empty">
-        <b>Audience</b>
-        <p>Visites, fiches les plus lues, lieux cochés… Cet onglet affichera le trafic de l'application dès qu'un outil de mesure sera branché.</p>
-      </div>
+      <p className="st-page-lead">Le contenu des fiches en chiffres. L'audience du site (visites, fiches les plus lues, pépites cochées) est dans App › Statistiques.</p>
       <h2>Enrichissement par rapport à Wikipédia</h2>
       <EnrichTable live={live} />
       <h2>Volume</h2>

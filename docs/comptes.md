@@ -45,6 +45,16 @@ Le déploiement suivant ouvre les comptes. En local, ces deux lignes vont dans u
 - **Sans Supabase** : le bouton « Voir avec des données d'exemple » montre le tableau de bord avec des chiffres fictifs.
 - **Nouveau bouton à suivre** : ajouter `data-track="mon-bouton"` sur l'élément, et son libellé lisible dans `LABELS` (`src/admin/AppStats.jsx`).
 
+## Comptes et e-mails (Studio › App › Comptes et e-mails)
+- Tous les comptes, connexion Google comprise : prénom, adresse e-mail, moyen de connexion, pépites visitées et to-do, rôle, dates. Recherche, export CSV (Excel, séparateur « ; ») de tous les comptes ou des seules adresses, bouton « Copier toutes les adresses ».
+- Données : `admin_users()` (`supabase/schema.sql`), réservé aux adresses de la table `admins`.
+- Les adresses ont été données pour se connecter : avant toute newsletter, recueillir l'accord de chacun (case « Recevoir les nouveautés ») et mettre à jour la page Confidentialité.
+
+## Configuration (Studio › App › Configuration)
+- Vérifie en direct : https, version en ligne comparée au dernier commit de `main` (et état de la dernière mise en ligne), page Confidentialité, sitemap et robots.txt, Supabase (réponse, clé bien publique), connexion Google, inscriptions ouvertes, connexion par code e-mail, puis côté base (administrateur connecté) : version de `schema.sql`, tables et fonctions présentes, protections, administrateurs, comptes, dernières mesures d'audience.
+- Données de la base : `admin_health()`. **À chaque modification de `supabase/schema.sql`**, augmenter la date `version` dans `admin_health()` et `SCHEMA_VERSION` dans `src/admin/AppConfig.jsx` : l'onglet signale alors une base pas à jour tant que le script n'a pas été recollé.
+- Valeurs à recopier (Google Cloud, Supabase) affichées avec un bouton « Copier ».
+
 ## Confidentialité et suppression de compte
 - Page publique : `https://guideme.bzh/confidentialite/` (générée par `scripts/prerender.mjs`), à indiquer dans Google Cloud › Branding. À mettre à jour si un nouveau service externe est ajouté (envoi d'e-mails Brevo…).
 - « Supprimer mon compte » (Mon compte › Réglages) appelle `delete_my_account()` : après toute mise à jour de `supabase/schema.sql`, le recoller dans SQL Editor et lancer **Run**.

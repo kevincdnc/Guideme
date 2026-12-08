@@ -3,18 +3,12 @@
 // Connexion : compte Google de l'administrateur (même session que sur le site). Sans Supabase branché,
 // ou pour voir la maquette, des données de démonstration sont proposées.
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import { createClient } from '@supabase/supabase-js';
 import { getPlace } from '../data/placesLight.js';
-import './appstats.css';
+import { sb, SB_URL, SB_KEY, signIn as adminSignIn } from './adminAuth.js';
+import { Who } from './ui.jsx';
 
-import { SUPABASE_URL as SB_URL } from '../lib/supabaseUrl.js';
-const SB_KEY = import.meta.env.VITE_SUPABASE_ANON_KEY;
 const BASE = import.meta.env.BASE_URL;
 const PERIODS = [7, 30, 90];
-export const TAB_KEY = 'guideme:studio-tab';
-
-let sbClient = null;
-const sb = () => (sbClient ||= createClient(SB_URL, SB_KEY, { auth: { flowType: 'pkce', detectSessionInUrl: true, persistSession: true } }));
 
 // ---------------------------------------------------------------- mise en forme
 const num = (n) => Math.round(n || 0).toLocaleString('fr-FR');
@@ -48,7 +42,7 @@ const CHANNELS = [
   { id: 'paid', label: 'Publicité', color: 'var(--red-500)', hint: 'Liens sponsorisés (utm_medium=cpc…)' },
   { id: 'search', label: 'Moteurs de recherche', color: 'var(--blue-500)', hint: 'Google, Bing, Qwant, Ecosia, DuckDuckGo…' },
   { id: 'social', label: 'Réseaux sociaux', color: 'var(--y-500)', hint: 'Instagram, Facebook, TikTok, Pinterest, YouTube…' },
-  { id: 'ai', label: 'Assistants IA', color: 'var(--navy)', hint: 'ChatGPT, Perplexity, Claude, Gemini, Copilot' },
+  { id: 'ai', label: 'Assistants IA', color: 'var(--blue-100)', hint: 'ChatGPT, Perplexity, Claude, Gemini, Copilot' },
   { id: 'email', label: 'E-mail', color: 'var(--y-700)', hint: 'Newsletters et e-mails (utm_medium=email, webmails)' },
   { id: 'referral', label: 'Sites référents', color: 'var(--green-500)', hint: 'Liens depuis d’autres sites (offices de tourisme, blogs…)' },
   { id: 'direct', label: 'Accès direct', color: 'var(--g-400)', hint: 'Adresse tapée, favori, application, lien sans origine' },
@@ -335,7 +329,7 @@ function Origins({ rows }) {
   );
 }
 
-function Dashboard({ raw, period, setPeriod, onRefresh, loading }) {
+function Dashboard({ raw, period, setPeriod, onRefresh, loading, email }) {
   const m = useMemo(() => model(raw), [raw]);
   const s = { visitors: m.uniq(), sessions: m.metric('sessions'), views: m.metric('view'), cta: m.metric('cta'), fiche: m.metric('fiche'), visit: m.metric('visit'), signup: m.metric('signup') };
   const origins = raw.origins || [];
@@ -348,6 +342,7 @@ function Dashboard({ raw, period, setPeriod, onRefresh, loading }) {
           <p className="as-muted">Du {date(raw.from, { day: 'numeric', month: 'long' })} au {date(raw.to, { day: 'numeric', month: 'long', year: 'numeric' })} · comparé aux {raw.days} jours précédents</p>
         </div>
         <div className="as-head-actions">
+          <Who email={raw.demo ? '' : email} />
           <a className="st-btn st-btn--ghost" href={BASE} target="_blank" rel="noreferrer">Ouvrir le site ↗</a>
           {!raw.demo && <button className="st-btn st-btn--ghost" onClick={onRefresh} disabled={loading}>{loading ? 'Chargement…' : 'Actualiser'}</button>}
           <select className="as-period" value={period} onChange={(e) => setPeriod(Number(e.target.value))} aria-label="Période">
@@ -385,6 +380,7 @@ export default function AppStats() {
   const [period, setPeriod] = useState(30);
   const [state, setState] = useState({ phase: SB_URL && SB_KEY ? 'checking' : 'off' });
   const [isDemo, setDemo] = useState(false);
+  const [email, setEmail] = useState('');
 
   const load = useCallback(async (days) => {
     setState((s) => ({ ...s, loading: true }));
@@ -395,6 +391,7 @@ export default function AppStats() {
   useEffect(() => {
     if (!SB_URL || !SB_KEY) return undefined;
     const { data } = sb().auth.onAuthStateChange((_e, session) => {
+      setEmail((session?.user?.email || '').toLowerCase());
       if (session) { if (/[?&]code=/.test(location.search)) history.replaceState(null, '', location.pathname + location.hash); load(period); }
       else setState({ phase: 'signin' });
     });
@@ -402,14 +399,11 @@ export default function AppStats() {
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => { if (state.phase === 'ready') load(period); }, [period]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  const signIn = async () => {
-    try { localStorage.setItem(TAB_KEY, 'app-stats'); } catch { /* ignore */ }
-    await sb().auth.signInWithOAuth({ provider: 'google', options: { redirectTo: `${location.origin}${location.pathname}` } });
-  };
+  const signIn = () => adminSignIn('app-stats');
   const demoRaw = useMemo(() => (isDemo ? demo(period) : null), [isDemo, period]);
 
   if (demoRaw) return <div className="st-page as"><Dashboard raw={demoRaw} period={period} setPeriod={setPeriod} /><button className="st-btn st-btn--ghost as-leave" onClick={() => setDemo(false)}>Quitter la démonstration</button></div>;
-  if (state.phase === 'ready') return <div className="st-page as"><Dashboard raw={state.raw} period={period} setPeriod={setPeriod} loading={state.loading} onRefresh={() => load(period)} /></div>;
+  if (state.phase === 'ready') return <div className="st-page as"><Dashboard raw={state.raw} period={period} setPeriod={setPeriod} loading={state.loading} onRefresh={() => load(period)} email={email} /></div>;
   const msg = {
     off: ['Mesure d’audience pas encore branchée', 'Les chiffres apparaîtront ici dès que Supabase sera relié au site (docs/comptes.md). En attendant, tu peux voir le tableau de bord avec des données d’exemple.'],
     checking: ['Connexion…', ''],
