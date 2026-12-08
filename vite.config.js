@@ -27,7 +27,7 @@ export default defineConfig({
     VitePWA({
       registerType: 'prompt', // mise à jour appliquée quand l'onglet est caché (src/main.jsx)
       injectRegister: false, // enregistrement fait dans main.jsx (mise à jour immédiate)
-      includeAssets: ['icons/icon.svg', 'icons/apple-touch-icon.png'],
+      includeAssets: ['icons/icon.svg', 'icons/apple-touch-icon.png', 'sprite/*.json'],
       manifest: {
         name: 'guideme.bzh — Guides du Finistère',
         short_name: 'guideme.bzh',

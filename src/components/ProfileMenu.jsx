@@ -20,9 +20,10 @@ function AvatarPlaceholder() {
 export default function ProfileMenu({ onOpen, onAccount }) {
   const [fav, toggleFav] = useTodo();
   const [visitedIds] = useVisited();
-  const initials = initialsOf(usePref('name'));
+  const name = usePref('name');
   const [open, setOpen] = useState(false);
   const { status, user } = useAuth();
+  const initials = initialsOf(name || user?.name || '') || (user?.email?.[0] || '').toUpperCase();
   // Pas connecté : l'avatar ouvre la connexion (dès que les comptes sont ouverts, ou en mode test)
   const guest = status !== 'signed' && (AUTH_CONFIGURED || isDev());
   const [signIn, setSignIn] = useState(false);
@@ -41,7 +42,8 @@ export default function ProfileMenu({ onOpen, onAccount }) {
   return (
     <div className="profile" ref={boxRef} {...hoverProfile}>
       <button className={`profile-btn ${open ? 'is-open' : ''}`} onClick={() => (guest && !open ? setSignIn(true) : setOpen((o) => !o))} aria-label={guest ? 'Me connecter' : 'Ma conquête et ma to-do list'} aria-expanded={open}>
-        {avatar || (initials ? <span className="profile-initials">{initials}</span> : <AvatarPlaceholder />)}
+        {/* pas connecté : silhouette (le clic ouvre la connexion) ; connecté : photo ou initiales, et le menu */}
+        {guest ? <AvatarPlaceholder /> : avatar || (initials ? <span className="profile-initials">{initials}</span> : <AvatarPlaceholder />)}
       </button>
       {signIn && <Suspense fallback={null}><Auth onClose={() => setSignIn(false)} onGuest={() => { setSignIn(false); setOpen(true); }} /></Suspense>}
       {open && (

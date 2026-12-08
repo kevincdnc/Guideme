@@ -41,6 +41,7 @@ const SHOT = process.env.QA_SHOTS; // dossier où enregistrer les captures des �
     // un autre appareil a coché une autre pépite : à la reconnexion, les deux sont gardées
     await q.click('.acc-settings .acc-partage'); await q.waitForTimeout(400);
     ok('déconnecté', (await q.textContent('.acc-settings')).includes('Se connecter'));
+    ok('déconnecté : silhouette sur l\'avatar (plus d\'initiales)', !!(await q.$('.profile-btn .avatar-ph')) && !(await q.$('.profile-btn .profile-initials')));
     await q.evaluate(() => { const db = JSON.parse(localStorage.getItem('guideme:demo-profiles')); db['demo-anne@exemple.bzh'].progress.visited.quimper = { on: true, at: new Date().toISOString() }; localStorage.setItem('guideme:demo-profiles', JSON.stringify(db)); });
     await q.click('.acc-set-btn'); await q.fill('#auth-email', 'anne@exemple.bzh'); await q.click('.auth-submit'); await q.waitForSelector('.auth-code');
     await q.fill('.auth-code', '123456'); await q.waitForSelector('.auth', { state: 'detached', timeout: 10000 });

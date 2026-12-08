@@ -214,7 +214,8 @@ const WOOD_TREES = { id: 'wood_trees', type: 'fill', source: 'openmaptiles', 'so
   paint: { 'fill-pattern': 'gm-trees', 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 10.5, 0, 12, 1] } };
 
 export function mapStyle(theme, screen = {}, bd = null) {
-  const st = { ...MAP_STYLE, sources: { ...MAP_STYLE.sources } };
+  // planche d'icônes locale : le seul point des villes, au lieu de toute la planche d'OpenFreeMap (scripts/build-map-sprite.py)
+  const st = { ...MAP_STYLE, sources: { ...MAP_STYLE.sources }, sprite: new URL(`${import.meta.env.BASE_URL}sprite/gm`, location.href).href };
   if (COARSE) {
     delete st.sources.terrain;
     st.layers = MAP_STYLE.layers.filter((l) => l.source !== 'terrain');
