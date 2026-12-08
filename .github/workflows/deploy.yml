@@ -37,6 +37,23 @@ jobs:
           # Comptes (docs/comptes.md) : sans ces variables, les comptes restent fermés
           VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
           VITE_SUPABASE_ANON_KEY: ${{ vars.VITE_SUPABASE_ANON_KEY }}
+      # ---- Contrôles avant mise en ligne : un échec bloque le déploiement ----
+      # (le build a déjà vérifié le design system, le lint et les tests unitaires : voir « prebuild »)
+      # Dépendances de production : aucune faille élevée ou critique
+      - run: npm audit --omit=dev --audit-level=high
+      # Parcours dans un vrai navigateur : visité / to-do, connexion, position, politique de sécurité (CSP)
+      - name: Tests navigateur
+        env:
+          QA_URL: http://localhost:4179${{ vars.GUIDEME_SITE && '/' || '/Guideme/' }}
+        run: |
+          npm i --no-save playwright@1.63.0
+          npx playwright install --with-deps chromium
+          (npx vite preview --port 4179 --strictPort > preview.log 2>&1 &)
+          for i in $(seq 60); do curl -sf -o /dev/null "$QA_URL" && break; sleep 1; done
+          node qa/journey.cjs
+          node qa/auth.cjs
+          node qa/geo.cjs
+          node qa/csp.cjs
       - if: vars.GUIDEME_SITE
         run: echo "${{ vars.GUIDEME_SITE }}" | sed -E 's#^https?://##; s#/.*$##' > dist/CNAME
       - uses: actions/upload-pages-artifact@v3

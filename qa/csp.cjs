@@ -2,7 +2,7 @@
 // page fiche prérendue, sur ordinateur et téléphone. Échoue au premier blocage relevé.
 // Usage : npm run build && npx vite preview --port 4179 --strictPort, puis node qa/csp.cjs
 const { chromium, devices } = require('playwright');
-const BASE = process.env.QA_BASE || 'http://localhost:4179/Guideme/';
+const BASE = process.env.QA_URL || 'http://localhost:4179/Guideme/';
 
 (async () => {
   const b = await chromium.launch();

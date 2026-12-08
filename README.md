@@ -36,6 +36,8 @@ GUIDEME_BASE=/ GUIDEME_SITE=https://guideme.bzh/ npm run build
 
 ## Organisation
 
+Vue d'ensemble, flux et contrôles automatiques : [ARCHITECTURE.md](ARCHITECTURE.md).
+
 | Fichier | Rôle |
 |---|---|
 | `src/data/places.js` | Liste des lieux, catégories (`TAGS`), lieux « bientôt », durée d'écoute calculée |
@@ -43,7 +45,7 @@ GUIDEME_BASE=/ GUIDEME_SITE=https://guideme.bzh/ npm run build
 | `src/data/map-style.json` | Style de carte, généré par `node scripts/build-map-style.mjs` |
 | `src/App.jsx` | Écran carte : carrousel mobile, panneau desktop, navigation |
 | `src/components/MapView.jsx` | Carte MapLibre (tuiles vectorielles OpenFreeMap + relief), repères, regroupement, points secondaires |
-| `src/components/Guide.jsx` | Fiche lieu et lecteur audio |
+| `src/components/Guide.jsx` | Fiche lieu ; ses blocs dans `src/components/guide/` (identité, frise, médias, audio…) |
 | `src/hooks/useSpeech.js` | Lecture audio par la synthèse vocale de l'appareil (Web Speech API) |
 | `src/components/Lightbox.jsx` | Visionneuse d'images plein écran |
 | `src/styles/` | Styles rangés par composant (`index.css` fixe l'ordre ; jetons dans `tokens.css`) |

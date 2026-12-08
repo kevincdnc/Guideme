@@ -7,7 +7,7 @@
   "scripts": {
     "predev": "node scripts/build-places-index.mjs",
     "dev": "vite",
-    "prebuild": "node scripts/build-places-index.mjs && node scripts/check-design-system.mjs && eslint .",
+    "prebuild": "node scripts/build-places-index.mjs && node scripts/check-design-system.mjs && eslint . && vitest run",
     "ds:check": "node scripts/check-design-system.mjs",
     "ds:baseline": "node scripts/check-design-system.mjs --update",
     "build": "vite build",
@@ -21,7 +21,8 @@
     "qa:journey": "node qa/journey.cjs",
     "qa:geo": "node qa/geo.cjs",
     "qa:auth": "node qa/auth.cjs",
-    "test": "vitest run"
+    "test": "vitest run",
+    "qa:csp": "node qa/csp.cjs"
   },
   "dependencies": {
     "@fontsource-variable/inter": "^5.3.0",

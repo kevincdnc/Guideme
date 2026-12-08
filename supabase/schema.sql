@@ -3,7 +3,8 @@
 create table if not exists public.profiles (
   id uuid primary key references auth.users (id) on delete cascade,
   name text check (char_length(name) <= 40),
-  progress jsonb not null default '{}'::jsonb,   -- { v, started, visited: { id: { on, at } }, todo: { … } }
+  progress jsonb not null default '{}'::jsonb     -- { v, started, visited: { id: { on, at } }, todo: { … } }
+    check (pg_column_size(progress) < 262144),    -- 256 Ko au plus (≈ 5 000 coches) : protège l'offre gratuite
   updated_at timestamptz not null default now()
 );
 
