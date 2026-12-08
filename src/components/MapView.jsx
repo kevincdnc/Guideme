@@ -9,6 +9,12 @@ import { EMBLEMES, ZONE_FILL_MOBILE, EMBLEME_OPACITY, EMBLEME_SCALE, GRAND_FILL,
 import { PIN_STATES, drawPin, VOILE_PROGRESS, XS_PX, drawDot, pinOffsets } from './map/pins.js';
 import { markerEl, clonePopCss } from './map/popover.js';
 
+// Mobile : repères S (avec pictogramme) à partir de 280 % de la vue par défaut, noms des lieux à partir de 600 %
+// (ordinateur : 400 %)
+const PIN_S_FROM = 2.8;
+const LABELS_MOBILE = Math.log2(6);
+const LABEL_GAP_KEEP = 0.4; // écart repère / étiquette gardé (−60 %)
+
 // ── Thème BD : sources, calques et couleur de mer, posés dans le style de départ (mapStyle) ──
 const BD_SEA = '#b8e0ff';
 // sources et calques propres au thème BD (le fond est la mer, la terre IGN passe au-dessus du dégradé côtier)
@@ -368,12 +374,14 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     const onZoom = () => {
       const z = m.getZoom();
       const off = window.innerWidth < 900 ? 0.5 : 0;
-      const zl = view.current.home ? view.current.home.zoom + 2 : 11.4; // noms des lieux affichés dès 400 % de la vue par défaut (petits au début)
+      // noms des lieux affichés dès 400 % de la vue par défaut (ordinateur), dès 600 % sur mobile
+      const zl = view.current.home ? view.current.home.zoom + (window.innerWidth < 900 ? LABELS_MOBILE : 2) : 11.4;
       const c = box.current?.classList;
       if (!c) return;
       c.toggle('z-dots', z < 9.6 + off);
-      c.toggle('z-pins', z >= 9.6 + off && z < zl + off);
-      c.toggle('z-labels', z >= zl + off);
+      const zlo = window.innerWidth < 900 ? 0 : off;
+      c.toggle('z-pins', z >= 9.6 + off && z < zl + zlo);
+      c.toggle('z-labels', z >= zl + zlo);
       // Niveau de zoom pour l'indicateur (une mise à jour par image au plus)
       if (view.current.home) view.current.z0 = view.current.home.zoom; // 100 % = vue par défaut
       // Au-delà de 120 % de la vue par défaut, les points (et petits repères) grossissent progressivement (jusqu'à ×1,6 vers 300 %)
@@ -383,7 +391,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         box.current.style.setProperty('--mk', (1 + 0.6 * k * k * (3 - 2 * k)).toFixed(3));
         box.current.style.setProperty('--zp', pct.toFixed(3)); // niveau de zoom relatif (1 = vue par défaut)
         // Mobile : repères plus petits, de 30 % jusqu'à 200 % de zoom (tailles XS et S), de 15 % au-delà (comme la couche des pins)
-        box.current.style.setProperty('--pin-k', window.innerWidth < 900 ? (pct <= 2 ? '0.7' : '0.85') : '1');
+        box.current.style.setProperty('--pin-k', window.innerWidth < 900 ? (pct < PIN_S_FROM ? '0.7' : '0.85') : '1');
       }
       if (!view.current.raf) view.current.raf = requestAnimationFrame(() => { view.current.raf = 0; const zz = m.getZoom(); onZoomRef.current?.({ z: zz, z0: view.current.z0 ?? zz }); });
       // Anciennes classes (styles existants)
@@ -561,6 +569,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       const vis = st.visible ? ['in', ['get', 'id'], ['literal', st.visible]] : true;
       const flt = ['all', vis, ['!', ['in', ['get', 'id'], ['literal', Object.keys(markers.current)]]]];
       m.setFilter('gm-pins', flt);
+      if (m.getLayer('gm-dots')) m.setFilter('gm-dots', flt);
       if (m.getLayer('gm-pin-labels')) m.setFilter('gm-pin-labels', flt);
       // estompés : survol des territoires, aperçu d'un type, lieu sélectionné (mobile)
       // d'après l'état réel (un repère retiré pendant le survol laissait la classe is-popping et estompait tout)
@@ -572,6 +581,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         : st.focus ? ['case', ['in', st.focus, ['get', 'tags']], 1, 0.1]
         : st.selected && window.innerWidth < 900 ? 0.8 : 1;
       m.setPaintProperty('gm-pins', 'icon-opacity', op);
+      if (m.getLayer('gm-dots')) m.setPaintProperty('gm-dots', 'icon-opacity', op);
       if (m.getLayer('gm-pin-labels')) { m.setPaintProperty('gm-pin-labels', 'icon-opacity', op); m.setPaintProperty('gm-pin-labels', 'text-opacity', op); }
     };
     view.current.pinTheme = (theme) => {
@@ -580,21 +590,32 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       const base = theme === 'bd' ? (window.innerWidth < 900 ? 0.773 : 0.8) : (window.innerWidth < 900 ? 1.207 : 0.875); // mobile : +15 % puis +20 % // = tailles des repères « page »
       const [lo, hi] = theme === 'bd' ? [0.7, 0.95] : [0.6, 0.92];
       const mobile = window.innerWidth < 900;
-      // Mobile : XS (point) jusqu'à 100 %, S de 101 à 200 %, taille normale au-delà de 200 %
-      const zx = h + Math.log2(1.005);
+      // Mobile : point XS jusqu'à 280 %, qui grossit avec le zoom (plus discret à 70 %, plus lisible vers 200 %),
+      // puis petit repère S avec pictogramme à 280 %, qui grandit jusqu'à la taille normale vers 400 %
+      const zx = h + Math.log2(PIN_S_FROM);
       const S = lo * base * 0.7; const L = hi * base * 0.85;
-      const stops = mobile ? [[zx - 0.001, 1], [zx, S], [h + 1, S], [h + 1.05, L]] : [[h, lo * base], [h + 0.64, hi * base]];
+      const at = (pct) => h + Math.log2(pct);
+      const stops = mobile ? [[at(0.7), 0.75], [at(1.2), 1], [at(2), 1.25], [zx - 0.001, 1.4], [zx, S * 1.15], [at(4), L]] : [[h, lo * base], [h + 0.64, hi * base]];
       const sizeAt = (z) => { if (z <= stops[0][0]) return stops[0][1]; for (let i = 1; i < stops.length; i++) { const [z1, v1] = stops[i]; const [z0, v0] = stops[i - 1]; if (z <= z1) return v0 + ((v1 - v0) * (z - z0)) / (z1 - z0); } return stops[stops.length - 1][1]; };
       const isXs = (z) => mobile && z < zx;
-      const diamAt = (z) => (isXs(z) ? XS_PX : (theme === 'bd' ? 44 : 36) * sizeAt(z));
+      const diamAt = (z) => (isXs(z) ? XS_PX * sizeAt(z) : (theme === 'bd' ? 44 : 36) * sizeAt(z));
       // Écart entre pins voisins : serré en vue d'ensemble (les pins se chevauchent d’environ 40 % à 100 %),
       // puis complet à partir de 300 % de zoom, où les pins sont grands et bien séparés
       // (ordinateur seulement : sur mobile, points et petits pins gardent leur écart)
       const tight = (z) => (mobile ? 1 : Math.min(1, Math.max(0.6, 0.6 + (0.4 * (z - h)) / Math.log2(3))));
       const gapAt = (z) => (tight(z) < 1 ? diamAt(z) * tight(z) - 2 : diamAt(z));
       const pinImg = ['concat', theme === 'bd' ? 'bd' : 'app', '-', ['get', 'type'], '-', ['get', 'st']];
-      m.setLayoutProperty('gm-pins', 'icon-image', mobile ? ['step', ['zoom'], ['concat', 'xs-', ['get', 'st']], zx, pinImg] : pinImg);
-      m.setLayoutProperty('gm-pins', 'icon-size', ['interpolate', ['linear'], ['zoom'], ...stops.flat()]);
+      // Mobile : points et repères dans deux calques séparés, qui se relaient exactement à 280 % (une image qui
+      // change avec le zoom n'est recalculée qu'aux niveaux entiers des tuiles : le relais tombait plus loin,
+      // et les points prenaient entre-temps la taille, minuscule pour eux, des repères)
+      m.setLayoutProperty('gm-pins', 'icon-image', pinImg);
+      m.setLayoutProperty('gm-pins', 'icon-size', ['interpolate', ['linear'], ['zoom'], ...(mobile ? stops.filter(([z]) => z >= zx) : stops).flat()]);
+      if (mobile && m.getLayer('gm-dots')) {
+        m.setLayoutProperty('gm-dots', 'icon-image', ['concat', 'xs-', ['get', 'st']]);
+        m.setLayoutProperty('gm-dots', 'icon-size', ['interpolate', ['linear'], ['zoom'], ...stops.filter(([z]) => z < zx).flat()]);
+        m.setLayerZoomRange('gm-dots', 0, zx);
+        m.setLayerZoomRange('gm-pins', zx, 24);
+      }
       PIN_STATES.forEach((st) => { if (!m.hasImage(`xs-${st}`)) m.addImage(`xs-${st}`, drawDot(st), { pixelRatio: 2 }); });
       // Décalage des villes trop proches d'un autre lieu (en px écran, converti dans l'unité de icon-offset)
       const z0 = m.getMinZoom(); const zs = [];
@@ -603,10 +624,15 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       zs.sort((a, b) => a - b);
       const offs = pinOffsets(places, zs, gapAt);
       view.current.pinOff = { zs, offs };
-      const at = (i, f) => { const ids = Object.keys(offs[i]); return ids.length ? ['match', ['get', 'id'], ...ids.flatMap((id) => [id, ['literal', f(offs[i][id], zs[i])]]), ['literal', f([0, 0], zs[i])]] : ['literal', f([0, 0], zs[i])]; };
-      const curve = (f) => ['interpolate', ['linear'], ['zoom'], ...zs.flatMap((z, i) => [z, at(i, f)])];
+      const atI = (i, f) => { const ids = Object.keys(offs[i]); return ids.length ? ['match', ['get', 'id'], ...ids.flatMap((id) => [id, ['literal', f(offs[i][id], zs[i])]]), ['literal', f([0, 0], zs[i])]] : ['literal', f([0, 0], zs[i])]; };
+      const curve = (f) => ['interpolate', ['linear'], ['zoom'], ...zs.flatMap((z, i) => [z, atI(i, f)])];
       m.setLayoutProperty('gm-pins', 'icon-offset', curve(([x, y], z) => [x / sizeAt(z), y / sizeAt(z)]));
-      if (m.getLayer('gm-pin-labels')) m.setLayoutProperty('gm-pin-labels', 'text-offset', curve(([x, y]) => [x / 13, (theme === 'bd' ? 2.8 : 2.4) + y / 13]));
+      if (m.getLayer('gm-dots')) m.setLayoutProperty('gm-dots', 'icon-offset', curve(([x, y], z) => [x / sizeAt(z), y / sizeAt(z)]));
+      // Étiquette sous le pin : écart entre le bas du repère et l'étiquette réduit de 60 % (ordinateur et mobile)
+      const zLab = h + (mobile ? LABELS_MOBILE : 2);
+      const r = diamAt(zLab) / 2; const before = (theme === 'bd' ? 2.8 : 2.4) * 13;
+      const lab = (r + LABEL_GAP_KEEP * (before - r)) / 13;
+      if (m.getLayer('gm-pin-labels')) m.setLayoutProperty('gm-pin-labels', 'text-offset', curve(([x, y]) => [x / 13, lab + y / 13]));
       view.current.offsetMarkers?.();
       const types = [...new Set([...places.map((p) => pinType(p)), ...Object.values(FILTER_TYPE)])];
       types.forEach((t) => PIN_STATES.forEach((st) => {
@@ -617,10 +643,14 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     const addPins = () => {
       if (m.getSource('gm-places')) return;
       m.addSource('gm-places', { type: 'geojson', data: pinData() });
-      const zl = (view.current.home?.zoom ?? 9.4) + 2;
+      const zl = (view.current.home?.zoom ?? 9.4) + (window.innerWidth < 900 ? LABELS_MOBILE : 2);
       m.addLayer({ id: 'gm-pins', type: 'symbol', source: 'gm-places',
         layout: { 'icon-allow-overlap': true, 'icon-ignore-placement': true, 'icon-anchor': 'center', 'icon-image': '',
         },
+        paint: { 'icon-opacity-transition': { duration: 200 } } });
+      // Mobile : points (vue d'ensemble), relayés par les repères à 280 % (voir pinTheme)
+      if (window.innerWidth < 900) m.addLayer({ id: 'gm-dots', type: 'symbol', source: 'gm-places',
+        layout: { 'icon-allow-overlap': true, 'icon-ignore-placement': true, 'icon-anchor': 'center', 'icon-image': '' },
         paint: { 'icon-opacity-transition': { duration: 200 } } });
       // Noms des lieux en zoom rapproché : étiquette noire, texte blanc (même rendu que le nom au survol)
       const tok = (n) => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
@@ -642,6 +672,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       m.on('mousemove', 'gm-pins', (e) => { if (box.current?.classList.contains('is-terr-hover') || NO_HOVER || box.current?.classList.contains('is-popping')) return; /* écran tactile : pas de survol (sinon le pin touché est remplacé avant le clic) */ m.getCanvas().style.cursor = 'pointer'; const id = e.features?.[0]?.properties.id; if (id) { tidy(id); view.current.ensure(id); } });
       m.on('mouseleave', 'gm-pins', () => { m.getCanvas().style.cursor = ''; setTimeout(() => tidy(null), 300); });
       m.on('click', 'gm-pins', (e) => { const id = e.features?.[0]?.properties.id; if (id) onSelectRef.current(id, true); });
+      if (m.getLayer('gm-dots')) m.on('click', 'gm-dots', (e) => { const id = e.features?.[0]?.properties.id; if (id) onSelectRef.current(id, true); });
     };
     if (m.loaded()) addPins(); else m.once('load', addPins);
     onZoom();
