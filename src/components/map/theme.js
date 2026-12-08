@@ -180,6 +180,7 @@ export function homeZoom(W, H, pad) {
   return Math.max(fit, fill);
 }
 // Noms de villes, villages et lieux-dits
+const LABELS_FROM = Math.log2(1.4);
 const PLACE_LABEL = /^label_(city|town|village|other)/;
 const MOBILE_LABELS = ['label_city', 'label_city_capital', 'label_town', 'label_village', 'label_other'];
 const smaller = (v) => {
@@ -195,10 +196,10 @@ function screenStyle(st, { home, mobile }) {
   const layers = [];
   for (const l of st.layers) {
     let o = l;
-    if (PLACE_LABEL.test(l.id)) {
-      o = { ...o, filter: ['all', l.filter, ['within', LABEL_ZONE]] };
-      if (home != null) o.minzoom = Math.max(l.minzoom || 0, home + Math.log2(1.11));
-    }
+    if (PLACE_LABEL.test(l.id)) o = { ...o, filter: ['all', l.filter, ['within', LABEL_ZONE]] };
+    // Aucun nom sur la carte en vue large : villes, mers, rivières et routes n'apparaissent qu'à partir de 140 %
+    // (la police de la carte n'est téléchargée qu'à ce moment-là)
+    if (home != null && l.type === 'symbol' && l.layout?.['text-field']) o = { ...o, minzoom: Math.max(l.minzoom || 0, home + LABELS_FROM) };
     if (mobile && MOBILE_LABELS.includes(l.id)) o = { ...o, layout: { ...o.layout, 'text-size': smaller(l.layout['text-size']) } };
     if (l.id === 'water_shallow') layers.push({ id: 'water_waves', type: 'fill', source: 'openmaptiles', 'source-layer': 'water', minzoom: 8,
       paint: { 'fill-pattern': 'gm-waves', 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 8, 0, 9.5, 0.9] } });
