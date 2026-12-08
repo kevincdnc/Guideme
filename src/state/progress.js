@@ -65,3 +65,26 @@ export function useVisited() {
 export function useTodo() {
   return [useStore(progress, (s) => s.todoIds), toggleTodo];
 }
+
+// --- Comptes : fusion de deux progressions (cet appareil + le compte en ligne) ---
+// Pour chaque pépite, la coche la plus récente l'emporte ; une coche sans date (ancienne version) cède
+// devant une coche datée. Une coche présente d'un seul côté est gardée.
+export function mergeProgress(a, b) {
+  if (!b?.visited) return a;
+  const merge = (x = {}, y = {}) => {
+    const out = { ...x };
+    for (const [id, m] of Object.entries(y)) {
+      const cur = out[id];
+      if (!cur || (m.at && (!cur.at || m.at > cur.at))) out[id] = m;
+    }
+    return out;
+  };
+  return { v: 1, started: !!(a.started || b.started), visited: merge(a.visited, b.visited), todo: merge(a.todo, b.todo) };
+}
+
+// Progression brute (telle qu'enregistrée) et remplacement après fusion
+export function rawProgress() {
+  const { visitedIds: _v, todoIds: _t, ...d } = progress.get();
+  return d;
+}
+export function replaceProgress(d) { save(d); }

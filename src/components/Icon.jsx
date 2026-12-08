@@ -82,6 +82,7 @@ const PATHS = {
   // Drapeau planté (« je veux y aller » / « j'y suis allé »)
   flag: (<><path d="M6 21V4" /><path d="M6 4.5c2.6-1.4 5-.2 7 .8s4.2 1.6 6-.3v8.4c-1.8 1.9-4 1.3-6 .3s-4.4-2.2-7-.8" /></>),
   star: <path d="M12 3.5l2.6 5.3 5.9.9-4.25 4.1 1 5.8L12 16.9l-5.25 2.7 1-5.8L3.5 9.7l5.9-.9z" />,
+  mail: (<><rect x="3" y="5" width="18" height="14" rx="2.5" /><path d="M3.5 7l8.5 6 8.5-6" /></>),
   user: (<><circle cx="12" cy="8.5" r="3.8" /><path d="M4.5 20c1.2-3.6 4-5.5 7.5-5.5s6.3 1.9 7.5 5.5" /></>),
   // Bigouden : coiffe haute, rubans, nœud aux épaules, robe
   bigouden: (<><path d="M9.6 2.2h4.8l-1.5 5.6h-1.8z" /><circle cx="12" cy="9.6" r="1.9" /><path d="M13.6 8.6l3.6 1.4M13.4 9.6l2.2 1.6" /><path d="M6.4 13.6c1.9-1.3 3.7-1.9 5.6-1.9s3.7.6 5.6 1.9c-1.3.6-2.4.7-3.4.3M6.4 13.6c1.3.6 2.4.7 3.4.3" /><path d="M10.6 12.4L7.2 21.6c3.2-.9 6.4-.9 9.6 0l-3.4-9.2" /></>),

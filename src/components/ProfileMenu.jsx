@@ -1,9 +1,10 @@
-import { useEffect, useRef, useState } from 'react';
+import { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import Icon from './Icon.jsx';
 import useHoverOpen from '../hooks/useHoverOpen.js';
 import SafeImg from './SafeImg.jsx';
 import { sized } from '../lib/img.js';
-import { useVisited, useTodo, usePref, initialsOf } from '../state/index.js';
+import { useVisited, useTodo, usePref, initialsOf, useAuth, isDev, AUTH_CONFIGURED } from '../state/index.js';
+const Auth = lazy(() => import('./Auth.jsx'));
 import { getPlace } from '../data/placesLight.js';
 
 // Profil : avatar dans la barre noire ; ouvre la liste des favoris (étoile des fiches)
@@ -21,7 +22,13 @@ export default function ProfileMenu({ onOpen, onAccount }) {
   const [visitedIds] = useVisited();
   const initials = initialsOf(usePref('name'));
   const [open, setOpen] = useState(false);
-  const hoverProfile = useHoverOpen(setOpen);
+  const { status, user } = useAuth();
+  // Pas connecté : l'avatar ouvre la connexion (dès que les comptes sont ouverts, ou en mode test)
+  const guest = status !== 'signed' && (AUTH_CONFIGURED || isDev());
+  const [signIn, setSignIn] = useState(false);
+  const hoverOpen = useHoverOpen(setOpen);
+  const hoverProfile = guest ? {} : hoverOpen;
+  const avatar = user?.avatar ? <img className="profile-photo" src={user.avatar} alt="" referrerPolicy="no-referrer" /> : null;
   const boxRef = useRef(null);
   useEffect(() => {
     if (!open) return;
@@ -33,14 +40,15 @@ export default function ProfileMenu({ onOpen, onAccount }) {
   const visitedList = visitedIds.map((id) => getPlace(id)).filter(Boolean);
   return (
     <div className="profile" ref={boxRef} {...hoverProfile}>
-      <button className={`profile-btn ${open ? 'is-open' : ''}`} onClick={() => setOpen((o) => !o)} aria-label="Ma conquête et ma to-do list" aria-expanded={open}>
-        {initials ? <span className="profile-initials">{initials}</span> : <AvatarPlaceholder />}
+      <button className={`profile-btn ${open ? 'is-open' : ''}`} onClick={() => (guest && !open ? setSignIn(true) : setOpen((o) => !o))} aria-label={guest ? 'Me connecter' : 'Ma conquête et ma to-do list'} aria-expanded={open}>
+        {avatar || (initials ? <span className="profile-initials">{initials}</span> : <AvatarPlaceholder />)}
       </button>
+      {signIn && <Suspense fallback={null}><Auth onClose={() => setSignIn(false)} onGuest={() => { setSignIn(false); setOpen(true); }} /></Suspense>}
       {open && (
         <div className="profile-menu">
           <button className="profile-id" onClick={() => { setOpen(false); onAccount(); }}>
-            <span className="profile-avatar">{initials || <AvatarPlaceholder />}</span>
-            <span><strong>Mon compte</strong><small>Enregistrée sur cet appareil</small></span>
+            <span className="profile-avatar">{avatar || initials || <AvatarPlaceholder />}</span>
+            <span><strong>Mon compte</strong><small>{user?.email || 'Enregistrée sur cet appareil'}</small></span>
             <Icon name="chevron" size={16} />
           </button>
           <strong className="profile-title profile-title--done"><Icon name="check" size={16} stroke={2.6} /> Mes pépites visitées <em>{visitedList.length}</em></strong>

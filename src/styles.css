@@ -5009,3 +5009,39 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
 @media (min-width: 900px) {
   .sidebar:has(.brand-bar .profile-menu, .brand-bar .progress-menu) { z-index: 25; }
 }
+
+/* ==========================================================================
+   Connexion / création de compte (src/components/Auth.jsx) : même pop-up que « Activer ma position »
+   ========================================================================== */
+.auth .geo-body { padding-top: var(--sp-32); }
+.auth .geo-body p { margin: var(--sp-8) 0 0; font-size: var(--fs-base); line-height: var(--lh-normal); color: var(--white-a60); }
+.auth .geo-body p b { color: var(--g-0); font-weight: var(--fw-semibold); }
+.auth-close { position: absolute; top: var(--sp-12); right: var(--sp-12); z-index: 1; display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--white-a8); color: var(--white-a85); }
+.auth-close:hover { background: var(--white-a15); }
+.auth-ico { display: grid; place-items: center; width: 44px; height: 44px; margin-bottom: var(--sp-16); border-radius: 50%; background: var(--white-a8); color: var(--y-500); }
+.auth-google { display: flex; align-items: center; justify-content: center; gap: var(--sp-12); width: 100%; height: var(--tag-h); margin-top: var(--sp-24); border-radius: var(--tag-r); background: var(--g-0); color: var(--g-900); font: var(--fw-bold) var(--fs-base) var(--font); }
+.auth-google:hover { background: var(--g-100); }
+.auth-or { display: flex; align-items: center; gap: var(--sp-12); margin: var(--sp-16) 0; color: var(--white-a60); font-size: var(--fs-sm); }
+.auth-or::before, .auth-or::after { content: ''; flex: 1; height: 1px; background: var(--white-a15); }
+.auth-label { display: block; margin-bottom: var(--sp-8); font-size: var(--fs-sm); font-weight: var(--fw-semibold); color: var(--white-a85); }
+.auth-input { display: block; width: 100%; height: var(--tag-h); padding: 0 var(--sp-16); border-radius: var(--tag-r); border: 1px solid var(--white-a15); background: var(--white-a8); color: var(--g-0); font: var(--fw-medium) var(--fs-base) var(--font); outline: none; }
+.auth-input::placeholder { color: var(--white-a30); }
+.auth-input:focus { border-color: var(--y-500); background: var(--white-a15); }
+.auth p + .auth-input { margin-top: var(--sp-24); }
+.auth-code { text-align: center; letter-spacing: var(--ls-wide); font: var(--fw-bold) var(--fs-xl) var(--font-brand); }
+.auth-submit { width: 100%; margin-top: var(--sp-12); }
+.auth-submit:disabled, .auth-google:disabled { opacity: .5; cursor: default; }
+.auth .geo-body p.auth-note { margin-top: var(--sp-16); font-size: var(--fs-sm); color: var(--white-a60); }
+.auth-links { display: flex; justify-content: space-between; gap: var(--sp-12); margin-top: var(--sp-16); }
+.auth-links button, .auth-guest { font-size: var(--fs-sm); color: var(--white-a85); text-decoration: underline; text-underline-offset: 3px; }
+.auth-links button:disabled { color: var(--white-a30); text-decoration: none; cursor: default; }
+.auth-guest { display: block; margin: var(--sp-20) auto 0; color: var(--white-a60); }
+.auth-guest:hover, .auth-links button:not(:disabled):hover { color: var(--g-0); }
+.acc-set-btn { margin-top: 0; flex: none; }
+.acc-settings .acc-partage { flex: none; }
+.acc-set-txt small b { color: var(--ink); font-weight: var(--fw-semibold); }
+.profile-photo { display: block; width: 100%; height: 100%; border-radius: 50%; object-fit: cover; }
+@media (max-width: 440px) {
+  .acc-settings li:has(.acc-set-btn, .acc-partage) { flex-wrap: wrap; }
+  .acc-settings li .acc-set-btn, .acc-settings li .acc-partage { margin-left: calc(var(--tag-h) + var(--sp-16)); }
+}

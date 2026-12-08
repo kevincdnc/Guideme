@@ -34,6 +34,9 @@ jobs:
         env:
           GUIDEME_BASE: ${{ vars.GUIDEME_SITE && '/' || '' }}
           GUIDEME_SITE: ${{ vars.GUIDEME_SITE }}
+          # Comptes (docs/comptes.md) : sans ces variables, les comptes restent fermés
+          VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
+          VITE_SUPABASE_ANON_KEY: ${{ vars.VITE_SUPABASE_ANON_KEY }}
       - if: vars.GUIDEME_SITE
         run: echo "${{ vars.GUIDEME_SITE }}" | sed -E 's#^https?://##; s#/.*$##' > dist/CNAME
       - uses: actions/upload-pages-artifact@v3

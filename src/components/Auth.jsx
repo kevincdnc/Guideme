@@ -1,0 +1,95 @@
+// Connexion / création de compte : une seule porte d'entrée, sans mot de passe.
+// Google en un clic, ou un code à 6 chiffres reçu par e-mail (même parcours pour un nouveau compte).
+// Même pop-up que « Activer ma position » (GeoPrompt) : classes geo-* partagées.
+import { useEffect, useRef, useState } from 'react';
+import Icon from './Icon.jsx';
+import { signInWithGoogle, sendCode, verifyCode, authError, useAuth, usePref, setPref, isDev, AUTH_CONFIGURED } from '../state/index.js';
+
+const BASE = import.meta.env.BASE_URL;
+const EMAIL = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
+
+export default function Auth({ onClose, onGuest }) {
+  const { status, synced } = useAuth();
+  const name = usePref('name');
+  const [step, setStep] = useState('start'); // start → code → (name) → fini
+  const [email, setEmail] = useState('');
+  const [code, setCode] = useState('');
+  const [first, setFirst] = useState('');
+  const [busy, setBusy] = useState(false);
+  const [err, setErr] = useState('');
+  const [wait, setWait] = useState(0); // secondes avant de pouvoir renvoyer un code
+  const codeRef = useRef(null);
+
+  useEffect(() => {
+    const k = (e) => e.key === 'Escape' && onClose();
+    window.addEventListener('keydown', k);
+    return () => window.removeEventListener('keydown', k);
+  }, [onClose]);
+  useEffect(() => { if (!wait) return undefined; const t = setTimeout(() => setWait(wait - 1), 1000); return () => clearTimeout(t); }, [wait]);
+  // Connecté et progression fusionnée : on demande le prénom s'il manque, sinon c'est fini
+  useEffect(() => {
+    if (status !== 'signed' || !synced) return;
+    if (name) onClose(); else setStep('name');
+  }, [status, synced]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  const run = async (f) => { setErr(''); setBusy(true); try { await f(); } catch (e) { setErr(authError(e)); } finally { setBusy(false); } };
+  const google = () => run(signInWithGoogle);
+  const askCode = (e) => {
+    e?.preventDefault();
+    if (!EMAIL.test(email.trim())) { setErr('Entre une adresse e-mail valide, par exemple anne@gmail.com.'); return; }
+    run(async () => { await sendCode(email); setCode(''); setStep('code'); setWait(30); setTimeout(() => codeRef.current?.focus(), 50); });
+  };
+  const check = (v) => run(async () => { await verifyCode(email, v); });
+  const onCode = (v) => { const c = v.replace(/\D/g, '').slice(0, 6); setCode(c); setErr(''); if (c.length === 6) check(c); };
+  const saveName = (e) => { e.preventDefault(); const n = first.trim().slice(0, 40); if (!n) return; setPref({ name: n }); onClose(); };
+
+  return (
+    <div className="geo-prompt auth" role="dialog" aria-modal="true" aria-labelledby="auth-title">
+      <div className="geo-scrim" onClick={onClose} />
+      <div className="geo-box">
+        <button className="auth-close" onClick={onClose} aria-label="Fermer"><Icon name="close" size={18} stroke={2.4} /></button>
+        <div className="geo-body">
+          {step === 'start' && (
+            <>
+              <span className="auth-ico" aria-hidden="true"><Icon name="hermine" size={22} /></span>
+              <h2 id="auth-title">Garde ta conquête du Penn&#8209;ar&#8209;Bed</h2>
+              <p>Connecte-toi pour retrouver tes pépites visitées et ta to-do sur tous tes appareils.</p>
+              <button className="auth-google" onClick={google} disabled={busy}><img src={`${BASE}icons/google.svg`} alt="" width="18" height="18" />Continuer avec Google</button>
+              <div className="auth-or"><span>ou</span></div>
+              <form onSubmit={askCode} noValidate>
+                <label className="auth-label" htmlFor="auth-email">Ton e-mail</label>
+                <input id="auth-email" className="auth-input" type="email" inputMode="email" autoComplete="email" placeholder="anne@gmail.com" value={email} onChange={(e) => { setEmail(e.target.value); setErr(''); }} />
+                <button className="geo-btn geo-btn--go auth-submit" disabled={busy}><Icon name="mail" size={16} />Recevoir mon code</button>
+              </form>
+              <p className="auth-note">Pas de mot de passe : on t'envoie un code à 6 chiffres. Nouveau ? Ton compte est créé au passage.</p>
+            </>
+          )}
+          {step === 'code' && (
+            <>
+              <span className="auth-ico" aria-hidden="true"><Icon name="mail" size={22} /></span>
+              <h2 id="auth-title">Regarde tes e-mails</h2>
+              <p>Entre le code à 6 chiffres envoyé à <b>{email.trim()}</b>.</p>
+              <input ref={codeRef} className="auth-input auth-code" inputMode="numeric" autoComplete="one-time-code" maxLength={6} placeholder="••••••" aria-label="Code à 6 chiffres" value={code} onChange={(e) => onCode(e.target.value)} disabled={busy} />
+              <div className="auth-links">
+                <button onClick={() => { setStep('start'); setErr(''); }}>Changer d'adresse</button>
+                <button onClick={() => askCode()} disabled={wait > 0 || busy}>{wait ? `Renvoyer le code (${wait} s)` : 'Renvoyer le code'}</button>
+              </div>
+            </>
+          )}
+          {step === 'name' && (
+            <form onSubmit={saveName}>
+              <span className="auth-ico" aria-hidden="true"><Icon name="flag" size={22} /></span>
+              <h2 id="auth-title">Bienvenue à bord !</h2>
+              <p>Comment tu t'appelles ? Ton prénom s'affiche sur ta conquête.</p>
+              <input className="auth-input" autoComplete="given-name" placeholder="Ton prénom" value={first} onChange={(e) => setFirst(e.target.value)} autoFocus />
+              <button className="geo-btn geo-btn--go auth-submit" disabled={!first.trim()}>C'est parti</button>
+            </form>
+          )}
+          {err && <p className="geo-denied" role="alert">{err}</p>}
+          {step === 'start' && <button className="auth-guest" onClick={onGuest}>Continuer sans compte</button>}
+          {!AUTH_CONFIGURED && isDev() && <p className="auth-note">Mode test : comptes simulés sur cet appareil (code 123456).</p>}
+        </div>
+      </div>
+    </div>
+  );
+}

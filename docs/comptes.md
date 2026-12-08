@@ -1,0 +1,36 @@
+# Comptes GuideMe : mise en route
+
+Les écrans de connexion sont prêts. Tant que les étapes ci-dessous ne sont pas faites, rien ne change pour les visiteurs : l'avatar ouvre le menu habituel et la progression reste sur l'appareil.
+
+Pour tester les écrans sans compte réel, ajoute `?dev=1` à l'adresse. C'est le mode test : les comptes y sont simulés sur l'appareil et le code est 123456.
+
+## 1. Créer le projet Supabase (gratuit)
+1. Crée un projet sur supabase.com, région Europe (Paris ou Francfort).
+2. Ouvre SQL Editor, colle le contenu de `supabase/schema.sql`, puis clique sur Run.
+3. Dans Project Settings › API, relève deux valeurs :
+   - Project URL ;
+   - la clé publique `anon`. Elle est faite pour être visible dans le site.
+
+## 2. Connexion par e-mail (code à 6 chiffres)
+- Authentication › Emails › Magic Link : remplace le modèle par un texte qui affiche le code `{{ .Token }}`. Par exemple : « Ton code GuideMe : {{ .Token }} (valable 1 heure) ».
+- Pour envoyer des e-mails en nombre, branche un service d'envoi : Authentication › Emails › SMTP Settings, par exemple Brevo ou Resend. Le service intégré à Supabase est limité à quelques e-mails par heure.
+
+## 3. Connexion Google
+1. Dans Google Cloud Console › APIs & Services › Credentials, crée un identifiant OAuth de type « Application Web ».
+   - URI de redirection autorisée : `https://<ton-projet>.supabase.co/auth/v1/callback`.
+2. Dans Supabase › Authentication › Providers › Google : colle l'identifiant client et le secret, puis active.
+3. Dans Supabase › Authentication › URL Configuration :
+   - Site URL : `https://guideme.bzh/` ;
+   - Redirect URLs : `https://guideme.bzh/**`, plus `http://localhost:5173/**` pour les essais.
+
+## 4. Brancher le site
+Dans GitHub › dépôt › Settings › Secrets and variables › Actions › Variables, ajoute deux variables :
+- `VITE_SUPABASE_URL` : le Project URL ;
+- `VITE_SUPABASE_ANON_KEY` : la clé publique `anon`.
+
+Le déploiement suivant ouvre les comptes. En local, ces deux lignes vont dans un fichier `.env.local`, qui n'est pas versionné.
+
+## Fonctionnement
+- **Clic sur l'avatar sans être connecté** : la pop-up de connexion s'ouvre, avec deux choix (Google, ou e-mail puis code). Un nouveau compte est créé au passage, puis le prénom est demandé. « Continuer sans compte » ouvre le menu habituel.
+- **Première connexion** : la progression de l'appareil est fusionnée avec celle du compte. Pour chaque pépite, la coche la plus récente l'emporte, donc rien n'est perdu. Ensuite, chaque coche est envoyée au compte.
+- **Déconnexion** : Mon compte › Réglages.

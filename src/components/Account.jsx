@@ -1,6 +1,6 @@
 // Page « Mon compte » : onglets Ma conquête / Mes pépites visitées / Ma to-do list (ordinateur et mobile),
 // et popup « Partager ma conquête » (image de partage dessinée par src/lib/shareImage.js).
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import Icon from './Icon.jsx';
 import TypeIcon from './TypeIcon.jsx';
 import SafeImg from './SafeImg.jsx';
@@ -9,7 +9,8 @@ import { PLACES, TAGS, GRANDS_PAYS, getPlace } from '../data/placesLight.js';
 import { sized } from '../lib/img.js';
 import { ACCOUNT_MAP_WIDE, mapPoint } from '../lib/accountMap.js';
 import { renderShareImage, SHARE_FORMATS } from '../lib/shareImage.js';
-import { isDev, usePref, setPref, onChange } from '../state/index.js';
+import { isDev, usePref, setPref, onChange, useAuth, signOut, AUTH_CONFIGURED } from '../state/index.js';
+const Auth = lazy(() => import('./Auth.jsx'));
 
 // Interrupteur (toggle) : réglages
 function Switch({ on, onChange, label }) {
@@ -25,6 +26,9 @@ function Settings({ geoOn, onGeo }) {
     return onChange('geo', (g) => { if (g.denied) { setDenied(true); setWant(null); } else if (g.on) { setDenied(false); setWant(null); } });
   }, []);
   const on = want ?? geoOn;
+  const { status, user } = useAuth();
+  const accounts = AUTH_CONFIGURED || isDev();
+  const [signIn, setSignIn] = useState(false);
   return (
     <section className="acc-sec">
       <div className="acc-sec-head"><h2>Réglages</h2></div>
@@ -35,10 +39,19 @@ function Settings({ geoOn, onGeo }) {
             {denied && <em>La localisation est bloquée pour ce site&nbsp;: autorise-la dans les réglages de ton navigateur.</em>}</span>
           <Switch on={on} label="Ma position sur la carte" onChange={(v) => { setWant(v ? true : null); onGeo(v); }} />
         </li>
-        <li>
-          <span className="acc-set-ico"><Icon name="lock" size={18} /></span>
-          <span className="acc-set-txt"><strong>Ma progression</strong><small>Tes pépites visitées et ta to-do list sont enregistrées sur cet appareil.</small></span>
-        </li>
+        {status === 'signed' ? (
+          <li>
+            <span className="acc-set-ico"><Icon name="user" size={18} /></span>
+            <span className="acc-set-txt"><strong>Mon compte GuideMe</strong><small>Connecté avec <b>{user.email}</b>. Tes pépites visitées et ta to-do list te suivent sur tous tes appareils.</small></span>
+            <button className="acc-partage" onClick={() => signOut()}>Se déconnecter</button>
+          </li>
+        ) : (
+          <li>
+            <span className="acc-set-ico"><Icon name="lock" size={18} /></span>
+            <span className="acc-set-txt"><strong>Ma progression</strong><small>Tes pépites visitées et ta to-do list sont enregistrées sur cet appareil.{accounts && ' Connecte-toi pour les retrouver sur tous tes appareils.'}</small></span>
+            {accounts && <button className="acc-defi acc-set-btn" onClick={() => setSignIn(true)}>Se connecter</button>}
+          </li>
+        )}
         {isDev() && (
           <li className="acc-set-dev">
             <span className="acc-set-ico"><Icon name="gear" size={18} /></span>
@@ -46,6 +59,7 @@ function Settings({ geoOn, onGeo }) {
           </li>
         )}
       </ul>
+      {signIn && <Suspense fallback={null}><Auth onClose={() => setSignIn(false)} onGuest={() => setSignIn(false)} /></Suspense>}
     </section>
   );
 }

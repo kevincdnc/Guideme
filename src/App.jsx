@@ -20,7 +20,7 @@ import { Welcome, useWelcome, activeFilters, MapFilters, SheetRow, FiltersPage }
 import { protKeysOf } from './components/Protections.jsx';
 import { TerritoryFlag } from './components/Territory.jsx';
 import useIsDesktop from './hooks/useIsDesktop.js';
-import { useVisited, useTodo, usePref, setPref, isDev, prefs, setApp, useApp, when } from './state/index.js';
+import { useVisited, useTodo, usePref, setPref, isDev, prefs, setApp, useApp, when, initAuth } from './state/index.js';
 import { PLACES, REGIONS, GRANDS_PAYS, getPlace, RANK, primaryTagOf } from './data/placesLight.js';
 import { TAG_BY_ID, listLabel, emptyText, ZONE_SUBJECT, norm, searchText } from './lib/listLabels.js';
 import { sharePlace } from './lib/sharePlace.js';
@@ -41,6 +41,8 @@ const LOADER_SEEN = false;
 // Téléphone : pas de loader, l'aperçu image de la carte s'affiche tout de suite (meilleur premier affichage)
 const MOBILE_START = typeof window !== 'undefined' && window.innerWidth < 900;
 if (LANDED_ON_PLACE || LOADER_SEEN || MOBILE_START) setApp({ loaderDone: true });
+// Compte : session déjà ouverte sur cet appareil, ou retour de Google
+initAuth();
 
 
 const SIDEBAR_W = 480;
