@@ -15,9 +15,9 @@ export const useAuth = () => useStore(auth);
 let providerP = null;
 function provider() {
   if (!providerP) {
-    providerP = AUTH_CONFIGURED
-      ? import('./providers/supabase.js').then((m) => m.create(URL, KEY))
-      : isDev() ? import('./providers/demo.js').then((m) => m.create()) : Promise.resolve(null);
+    // mode test (?dev=1) : comptes simulés sur l'appareil, même quand Supabase est branché (tests, essais)
+    providerP = isDev() ? import('./providers/demo.js').then((m) => m.create())
+      : AUTH_CONFIGURED ? import('./providers/supabase.js').then((m) => m.create(URL, KEY)) : Promise.resolve(null);
     providerP.then((p) => p?.onChange((user) => auth.set({ status: user ? 'signed' : 'guest', user, ready: true })));
   }
   return providerP;

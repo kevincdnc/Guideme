@@ -47,6 +47,8 @@ jobs:
           # même adresse de base que le build (sinon le serveur de test sert les fichiers au mauvais endroit)
           GUIDEME_BASE: ${{ vars.GUIDEME_SITE && '/' || '' }}
           QA_URL: http://localhost:4179${{ vars.GUIDEME_SITE && '/' || '/Guideme/' }}
+          # comptes ouverts (variables Supabase présentes) : les tests vérifient l'écran de connexion
+          QA_ACCOUNTS: ${{ vars.VITE_SUPABASE_URL && '1' || '' }}
         run: |
           npm i --no-save playwright@1.63.0
           npx playwright install --with-deps chromium

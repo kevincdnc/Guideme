@@ -110,7 +110,7 @@ export default function ProgressFlag({ visited, onPick, onAccount, onTerritory, 
   }, [open]);
   return (
     <div className="progress" ref={boxRef} {...hoverProgress}>
-      <button className={`progress-btn ${open ? 'is-open' : ''}`} onClick={() => { if (pinned.current) { pinned.current = false; setOpen(false); } else { pinned.current = true; setOpen(true); } }} aria-expanded={open} aria-label={`Ta conquête : ${done.length} pépite${done.length > 1 ? 's' : ''} visitée${done.length > 1 ? 's' : ''} sur ${places.length}`}>
+      <button className={`progress-btn ${open ? 'is-open' : ''}`} data-track="jauge" onClick={() => { if (pinned.current) { pinned.current = false; setOpen(false); } else { pinned.current = true; setOpen(true); } }} aria-expanded={open} aria-label={`Ta conquête : ${done.length} pépite${done.length > 1 ? 's' : ''} visitée${done.length > 1 ? 's' : ''} sur ${places.length}`}>
         <img className="progress-flag" src={`${import.meta.env.BASE_URL}territoires/finistere.svg`} alt="" />
         <ProgressOutline pct={pct} />
         <span className="progress-pct">{pct}<small>%</small></span>

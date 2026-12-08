@@ -23,8 +23,11 @@ auth.subscribe(async (s) => {
   if (!id) { auth.set({ synced: false }); return; }
   provider = await authProvider();
   let remote = null;
-  try { remote = await provider.load(id); } catch { /* compte injoignable : on garde l'appareil */ }
+  let loaded = false;
+  try { remote = await provider.load(id); loaded = true; } catch { /* compte injoignable : on garde l'appareil */ }
   if (userId !== id) return;
+  // Pas encore de profil enregistré : compte tout neuf (mesure d'audience, src/lib/track.js)
+  if (loaded && !remote) { try { window.dispatchEvent(new Event('gm-signup')); } catch { /* hors navigateur */ } }
   replaceProgress(mergeProgress(rawProgress(), remote?.progress));
   const name = cleanName(remote?.name) || prefs.get().name || cleanName(s.user.name);
   if (name !== prefs.get().name) setPref({ name });

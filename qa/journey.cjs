@@ -49,6 +49,7 @@ async function run(b, dev, opts) {
   ok('après rechargement, jauge à 1', count(await gauge()) === 1, await gauge());
 
   await q.click('.profile-btn'); await q.waitForTimeout(500);
+  if (process.env.QA_ACCOUNTS) { await q.click('.auth-guest'); await q.waitForTimeout(400); } // comptes ouverts : « Continuer sans compte »
   await q.click('.profile-id'); await q.waitForSelector('.acc-body'); await q.waitForTimeout(800);
   const hero = await q.textContent('.acc-hero-txt em');
   ok('Mon compte : 1 pépite visitée', hero.trim() === '1', hero);
@@ -70,7 +71,9 @@ async function migration(b) {
   const st = await q.evaluate(() => ({ p: JSON.parse(localStorage.getItem('guideme:progress')), r: JSON.parse(localStorage.getItem('guideme:prefs')), old: localStorage.getItem('guideme:visited') }));
   ok('to-do reprise', st.p.todo['menez-hom']?.on === true);
   ok('prénom et thème repris', st.r.name === 'Anne Le Goff' && st.r.markers === 'bd');
-  ok('initiales affichées', (await q.textContent('.profile-btn')).includes('AL'));
+  // comptes ouverts : pas connecté → silhouette (les initiales n'apparaissent qu'une fois connecté)
+  if (process.env.QA_ACCOUNTS) ok('silhouette affichée (pas connecté)', !!(await q.$('.profile-btn .avatar-ph')));
+  else ok('initiales affichées', (await q.textContent('.profile-btn')).includes('AL'));
   ok('anciennes clés laissées intactes', st.old === JSON.stringify(['locronan', 'quimper', 'pont-aven']));
   await c.close();
 }

@@ -15,7 +15,7 @@ import path from 'node:path';
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 // Toutes les feuilles de l'appli : src/styles/**/*.css, plus l'animation du logo (générée)
 const cssIn = (dir) => fs.readdirSync(path.join(ROOT, dir), { withFileTypes: true }).flatMap((f) => (f.isDirectory() ? cssIn(path.join(dir, f.name)) : f.name.endsWith('.css') ? [path.join(dir, f.name)] : []));
-const CSS_FILES = [...cssIn('src/styles'), 'src/brand-anim.css'];
+const CSS_FILES = [...cssIn('src/styles'), 'src/brand-anim.css', 'src/admin/appstats.css'];
 const JS_DIRS = ['src'];
 const BASELINE = path.join(ROOT, 'design/ds-baseline.json');
 const update = process.argv.includes('--update');

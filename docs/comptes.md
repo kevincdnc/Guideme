@@ -29,7 +29,7 @@ Pour tester les écrans sans compte réel, ajoute `?dev=1` à l'adresse. C'est l
 ## 4. Brancher le site
 Dans GitHub › dépôt › Settings › Secrets and variables › Actions › Variables, ajoute deux variables :
 - `VITE_SUPABASE_URL` : le Project URL ;
-- `VITE_SUPABASE_ANON_KEY` : la clé publique `anon`.
+- `VITE_SUPABASE_ANON_KEY` : la clé publique `anon` (ou la nouvelle clé `sb_publishable_…`), jamais la clé secrète.
 
 Le déploiement suivant ouvre les comptes. En local, ces deux lignes vont dans un fichier `.env.local`, qui n'est pas versionné.
 
@@ -37,3 +37,10 @@ Le déploiement suivant ouvre les comptes. En local, ces deux lignes vont dans u
 - **Clic sur l'avatar sans être connecté** : la pop-up de connexion s'ouvre, avec deux choix (Google, ou e-mail puis code). Un nouveau compte est créé au passage, puis le prénom est demandé. « Continuer sans compte » ouvre le menu habituel.
 - **Première connexion** : la progression de l'appareil est fusionnée avec celle du compte. Pour chaque pépite, la coche la plus récente l'emporte, donc rien n'est perdu. Ensuite, chaque coche est envoyée au compte.
 - **Déconnexion** : Mon compte › Réglages.
+
+## Statistiques de l'app (Studio › App › Statistiques)
+- **Mesure** : `src/lib/track.js`, chargé seulement quand Supabase est branché. Ni cookie, ni adresse IP, ni e-mail : identifiants tirés au hasard (gardés en empreinte), pays d'après le fuseau horaire, domaine d'origine seul, purge après 25 mois. Rien n'est envoyé en mode test (`?dev=1`), par les robots et tests automatisés, ni depuis le navigateur de l'administrateur (marqué à l'ouverture du Studio).
+- **Événements** : page vue, fiche ouverte, pépite cochée « visité » ou ajoutée à la to-do (avec l'endroit : fiche, carte, liste, compte), clic sur un bouton marqué `data-track="…"`, compte créé.
+- **Lecture** : le Studio se connecte avec Google et appelle `admin_stats()`, réservé aux adresses de la table `admins` (étape 1). La page `https://guideme.bzh/admin/` est couverte par la Redirect URL `https://guideme.bzh/**` (étape 3).
+- **Sans Supabase** : le bouton « Voir avec des données d'exemple » montre le tableau de bord avec des chiffres fictifs.
+- **Nouveau bouton à suivre** : ajouter `data-track="mon-bouton"` sur l'élément, et son libellé lisible dans `LABELS` (`src/admin/AppStats.jsx`).

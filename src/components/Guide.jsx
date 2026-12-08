@@ -267,7 +267,7 @@ export default function Guide({ place: lite, onClose, variant = 'panel' }) {
             <span className="pop pop--btn" role="tooltip" aria-hidden="true"><b>{isFav ? 'Dans ma to-do list' : 'Ajouter à ma to-do list'}</b>{isFav && <small>Cliquer pour retirer</small>}</span>
           </button>}
         </div>
-        <button className="icon-btn icon-btn--share" onClick={share} aria-label="Partager"><Icon name="share" size={20} stroke={2} /></button>
+        <button className="icon-btn icon-btn--share" data-track="partager-fiche" onClick={share} aria-label="Partager"><Icon name="share" size={20} stroke={2} /></button>
         {isPage ? (
           <a className="pill-btn" href={`${BASE}#/lieu/${place.id}`}><Icon name="map" size={17} /> <span>Voir sur la carte</span></a>
         ) : (
@@ -316,7 +316,7 @@ export default function Guide({ place: lite, onClose, variant = 'panel' }) {
                 <Icon name="star" size={18} stroke={2} />
                 <span className="pop pop--btn" role="tooltip" aria-hidden="true"><b>{isFav ? 'Dans ma to-do list' : 'Ajouter à ma to-do list'}</b>{isFav && <small>Cliquer pour retirer</small>}</span>
               </button>}
-              <button className="action-btn share-btn has-pop" onClick={share} aria-label="Partager">
+              <button className="action-btn share-btn has-pop" data-track="partager-fiche" onClick={share} aria-label="Partager">
                 <Icon name="share" size={20} stroke={2} />
                 <span className="pop pop--btn" role="tooltip" aria-hidden="true"><b>Partager</b></span>
               </button>

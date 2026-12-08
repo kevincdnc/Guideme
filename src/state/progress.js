@@ -47,11 +47,17 @@ export function toggleVisited(id) {
   // Visitée : la pépite quitte la to-do list (le bouton to-do est masqué une fois le lieu visité)
   if (on && d.todo[id]?.on) next.todo = mark(d.todo, id, false);
   save(next);
+  if (on) emitMark('visit');
 }
+
+// Mesure d'audience (src/lib/track.js) : une coche vient d'être posée
+const emitMark = (kind) => { try { window.dispatchEvent(new CustomEvent('gm-mark', { detail: { kind } })); } catch { /* hors navigateur */ } };
 
 export function toggleTodo(id) {
   const { visitedIds: _v, todoIds: _t, ...d } = progress.get();
-  save({ ...d, todo: mark(d.todo, id, !d.todo[id]?.on) });
+  const on = !d.todo[id]?.on;
+  save({ ...d, todo: mark(d.todo, id, on) });
+  if (on) emitMark('todo');
 }
 
 // Autre onglet : on recharge.

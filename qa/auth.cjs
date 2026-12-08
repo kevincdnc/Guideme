@@ -51,11 +51,20 @@ const SHOT = process.env.QA_SHOTS; // dossier où enregistrer les captures des �
     ok('aucune erreur JavaScript', !errs.length, errs.join(' | '));
     await c.close();
   }
-  // sans mode test (et sans comptes configurés) : rien ne change pour les visiteurs
+  // Sans mode test : comptes fermés (Supabase pas branché) → menu habituel ; comptes ouverts → connexion
+  // (QA_ACCOUNTS=1 quand le build a les variables Supabase, voir .github/workflows/deploy.yml)
   const c = await b.newContext({ viewport: { width: 1440, height: 900 } }); const q = await c.newPage();
   await q.goto(URL); await q.waitForSelector('.wl-cta', { timeout: 30000 }); await q.click('.wl-cta'); await q.waitForTimeout(1200);
   await q.click('.profile-btn'); await q.waitForTimeout(500);
-  console.log('\n— Visiteur sans comptes ouverts');
-  ok('avatar → menu habituel', !!(await q.$('.profile-menu')) && !(await q.$('.auth')));
+  if (process.env.QA_ACCOUNTS) {
+    console.log('\n— Visiteur, comptes ouverts');
+    ok('avatar (pas connecté) → connexion', !!(await q.$('.auth')) && !(await q.$('.profile-menu')));
+    ok('silhouette sur l\'avatar', !!(await q.$('.profile-btn .avatar-ph')));
+    await q.click('.auth-guest'); await q.waitForTimeout(400);
+    ok('« Continuer sans compte » → menu habituel', !!(await q.$('.profile-menu')) && !(await q.$('.auth')));
+  } else {
+    console.log('\n— Visiteur sans comptes ouverts');
+    ok('avatar → menu habituel', !!(await q.$('.profile-menu')) && !(await q.$('.auth')));
+  }
   await b.close(); process.exit(ko ? 1 : 0);
 })();

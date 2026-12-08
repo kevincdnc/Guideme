@@ -44,7 +44,7 @@ function Settings({ geoOn, onGeo }) {
           <li>
             <span className="acc-set-ico"><Icon name="user" size={18} /></span>
             <span className="acc-set-txt"><strong>Mon compte GuideMe</strong><small>Connecté avec <b>{user.email}</b>. Tes pépites visitées et ta to-do list te suivent sur tous tes appareils.</small></span>
-            <button className="acc-partage" onClick={() => signOut()}>Se déconnecter</button>
+            <button className="acc-partage" data-track="partager-conquete" onClick={() => signOut()}>Se déconnecter</button>
           </li>
         ) : (
           <li>
@@ -104,7 +104,7 @@ function Conquest({ places, done, todo, visited, onShare }) {
           </div>
           <div className="acc-hero-btns">
             <button className="acc-defi" onClick={() => onShare('defi')}><Icon name="trophy" size={16} />Défier mes amis</button>
-            <button className="acc-partage" onClick={() => onShare('share')}><Icon name="share" size={16} />Partager</button>
+            <button className="acc-partage" data-track="partager-conquete" onClick={() => onShare('share')}><Icon name="share" size={16} />Partager</button>
           </div>
           <p className="acc-rank"><Icon name="trophy" size={14} />Ton classement parmi les joueurs GuideMe arrive bientôt</p>
         </section>
@@ -158,7 +158,7 @@ function PlaceGrid({ list, kind, onOpen, onShare }) {
     <section className="acc-sec">
       <div className="acc-sec-head">
         <h2>{title} <em>{list.length}</em></h2>
-        {kind === 'done' && list.length > 0 && <button className="acc-share-btn" onClick={onShare}><Icon name="share" size={16} /><span>Partager</span></button>}
+        {kind === 'done' && list.length > 0 && <button className="acc-share-btn" data-track="partager-conquete" onClick={onShare}><Icon name="share" size={16} /><span>Partager</span></button>}
       </div>
       {list.length === 0 ? (
         <p className="acc-empty">{kind === 'done' ? 'Et si on commençait ? Coche les pépites que tu as déjà visitées, elles apparaîtront ici.' : 'Le bout du monde t\'attend ! Ajoute à ta to-do list les pépites que tu aimerais découvrir.'}</p>

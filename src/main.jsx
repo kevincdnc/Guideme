@@ -34,3 +34,6 @@ setTimeout(startSW, 8000); // pages sans carte (et filet de sécurité)
 // L'app se charge à part : la page statique (titre, texte, photo) s'affiche sans attendre le JavaScript.
 // Les pages « pays » (pays/<id>/) restent de simples pages HTML : pas de carte à charger.
 if (!/\/pays\/[\w-]+\/?$/.test(location.pathname)) import('./boot.jsx');
+
+// Mesure d'audience (src/lib/track.js) : seulement quand Supabase est configuré, chargée à part (2 Ko)
+if (import.meta.env.VITE_SUPABASE_URL) import('./lib/track.js').then((m) => m.initTrack()).catch(() => {});

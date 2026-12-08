@@ -3,7 +3,7 @@
 // Même pop-up que « Activer ma position » (GeoPrompt) : classes geo-* partagées.
 import { useEffect, useRef, useState } from 'react';
 import Icon from './Icon.jsx';
-import { signInWithGoogle, sendCode, verifyCode, authError, useAuth, usePref, setPref, isDev, AUTH_CONFIGURED } from '../state/index.js';
+import { signInWithGoogle, sendCode, verifyCode, authError, useAuth, usePref, setPref, isDev } from '../state/index.js';
 
 const BASE = import.meta.env.BASE_URL;
 const EMAIL = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
@@ -54,12 +54,12 @@ export default function Auth({ onClose, onGuest }) {
               <span className="auth-ico" aria-hidden="true"><Icon name="hermine" size={22} /></span>
               <h2 id="auth-title">Garde ta conquête du Penn&#8209;ar&#8209;Bed</h2>
               <p>Connecte-toi pour retrouver tes pépites visitées et ta to-do sur tous tes appareils.</p>
-              <button className="auth-google" onClick={google} disabled={busy}><img src={`${BASE}icons/google.svg`} alt="" width="18" height="18" />Continuer avec Google</button>
+              <button className="auth-google" data-track="connexion-google" onClick={google} disabled={busy}><img src={`${BASE}icons/google.svg`} alt="" width="18" height="18" />Continuer avec Google</button>
               <div className="auth-or"><span>ou</span></div>
               <form onSubmit={askCode} noValidate>
                 <label className="auth-label" htmlFor="auth-email">Ton e-mail</label>
                 <input id="auth-email" className="auth-input" type="email" inputMode="email" autoComplete="email" placeholder="anne@gmail.com" value={email} onChange={(e) => { setEmail(e.target.value); setErr(''); }} />
-                <button className="geo-btn geo-btn--go auth-submit" disabled={busy}><Icon name="mail" size={16} />Recevoir mon code</button>
+                <button className="geo-btn geo-btn--go auth-submit" data-track="connexion-email" disabled={busy}><Icon name="mail" size={16} />Recevoir mon code</button>
               </form>
               <p className="auth-note">Pas de mot de passe : on t'envoie un code à 6 chiffres. Nouveau ? Ton compte est créé au passage.</p>
             </>
@@ -86,8 +86,8 @@ export default function Auth({ onClose, onGuest }) {
             </form>
           )}
           {err && <p className="geo-denied" role="alert">{err}</p>}
-          {step === 'start' && <button className="auth-guest" onClick={onGuest}>Continuer sans compte</button>}
-          {!AUTH_CONFIGURED && isDev() && <p className="auth-note">Mode test : comptes simulés sur cet appareil (code 123456).</p>}
+          {step === 'start' && <button className="auth-guest" data-track="continuer-sans-compte" onClick={onGuest}>Continuer sans compte</button>}
+          {isDev() && <p className="auth-note">Mode test : comptes simulés sur cet appareil (code 123456).</p>}
         </div>
       </div>
     </div>

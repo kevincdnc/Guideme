@@ -41,7 +41,7 @@ export default function ProfileMenu({ onOpen, onAccount }) {
   const visitedList = visitedIds.map((id) => getPlace(id)).filter(Boolean);
   return (
     <div className="profile" ref={boxRef} {...hoverProfile}>
-      <button className={`profile-btn ${open ? 'is-open' : ''}`} onClick={() => (guest && !open ? setSignIn(true) : setOpen((o) => !o))} aria-label={guest ? 'Me connecter' : 'Ma conquête et ma to-do list'} aria-expanded={open}>
+      <button className={`profile-btn ${open ? 'is-open' : ''}`} data-track="avatar" onClick={() => (guest && !open ? setSignIn(true) : setOpen((o) => !o))} aria-label={guest ? 'Me connecter' : 'Ma conquête et ma to-do list'} aria-expanded={open}>
         {/* pas connecté : silhouette (le clic ouvre la connexion) ; connecté : photo ou initiales, et le menu */}
         {guest ? <AvatarPlaceholder /> : avatar || (initials ? <span className="profile-initials">{initials}</span> : <AvatarPlaceholder />)}
       </button>

@@ -457,7 +457,7 @@ export default function App() {
       {desktop && <ZoomChip store={zoomStore} left={SIDEBAR_W + 12} markerSize={markerSize} onMarkerSize={setMarkerSize} />}
       <div className="map-tools">
         <div className="tool-group">
-          <button className={`tool-btn tool-btn--locate ${geoOn ? 'is-on' : ''}`} onClick={askLocate} aria-label="Me localiser" aria-pressed={geoOn}><Icon name="navigate" size={16} />{geoOn && <i className="tool-dot" aria-hidden="true" />}</button>
+          <button className={`tool-btn tool-btn--locate ${geoOn ? 'is-on' : ''}`} data-track="localiser" onClick={askLocate} aria-label="Me localiser" aria-pressed={geoOn}><Icon name="navigate" size={16} />{geoOn && <i className="tool-dot" aria-hidden="true" />}</button>
         </div>
         <button className="compass" onClick={(e) => {
           const el = e.currentTarget;
@@ -490,7 +490,7 @@ export default function App() {
           <h1 className="side-hero">Connais-tu vraiment le Finistère{'\u202f'}?</h1>
           <div className="side-head">
             <p className="side-title"><b>{visible.length}</b> {deskTitle}</p>
-            <button className={`sheet-filter side-filter ${deskActives.length ? 'is-on' : ''}`} onClick={() => setFiltersOpen(true)} aria-label={deskActives.length ? `Filtrer (${deskActives.length} filtre${deskActives.length > 1 ? 's' : ''} actif${deskActives.length > 1 ? 's' : ''})` : 'Filtrer'}>
+            <button className={`sheet-filter side-filter ${deskActives.length ? 'is-on' : ''}`} data-track="filtres" onClick={() => setFiltersOpen(true)} aria-label={deskActives.length ? `Filtrer (${deskActives.length} filtre${deskActives.length > 1 ? 's' : ''} actif${deskActives.length > 1 ? 's' : ''})` : 'Filtrer'}>
               <Icon name="sliders" size={16} stroke={2.2} />Filtrer{deskActives.length > 0 && <span className="sheet-filter-n">{deskActives.length}</span>}
             </button>
           </div>
@@ -576,7 +576,7 @@ export default function App() {
       {place && desktop && (
         <div className="modal-actions">
           <button className="modal-action" onClick={close} aria-label="Fermer la fiche"><Icon name="close" size={20} stroke={2.2} /></button>
-          <button className="modal-action modal-action--share" onClick={() => sharePlace(place)} aria-label="Partager"><Icon name="share" size={20} stroke={2.2} /></button>
+          <button className="modal-action modal-action--share" data-track="partager-fiche" onClick={() => sharePlace(place)} aria-label="Partager"><Icon name="share" size={20} stroke={2.2} /></button>
         </div>
       )}
     </div>

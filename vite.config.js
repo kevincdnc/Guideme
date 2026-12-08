@@ -51,7 +51,7 @@ export default defineConfig({
         // (référencement, ~2 Mo) non plus : dans l'app, les fiches s'ouvrent sans elles
         // Polices : seuls les alphabets latins sont gardés hors ligne (les autres ne servent qu'à un texte
         // dans une autre écriture, le navigateur les télécharge alors à la demande). Drapeau du Trégor : pas encore utilisé.
-        globIgnores: ['**/assets/admin-*.js', '**/design-system/**', 'lieu/**', 'pays/**',
+        globIgnores: ['**/assets/admin-*.js', '**/assets/AppStats-*', '**/design-system/**', 'lieu/**', 'pays/**',
           '**/assets/*-{cyrillic,cyrillic-ext,greek,greek-ext,vietnamese,arabic,hebrew}-*.woff2', 'territoires/tregor.svg'],
         skipWaiting: false,
         clientsClaim: true,

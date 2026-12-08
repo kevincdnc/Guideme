@@ -1,6 +1,6 @@
 // Studio GuideMe.bzh (/admin) : back-office pour corriger les fiches, comparer les listes de spots
 // et, plus tard, suivre l'audience. Pas de compte pour l'instant (un seul utilisateur).
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import { PLACES, REGIONS, TAGS } from '../data/places.js';
 import logoSvg from '../assets/logo-guideme.svg?raw';
 import { readDrafts, writeDrafts, pick } from './drafts.js';
@@ -8,6 +8,9 @@ import { readSettings, writeSettings, testAccess, publish, deployStatus } from '
 import { videoFromLink, hostOf } from '../lib/videoLink.js';
 import { rightsOf, RIGHTS } from '../lib/photoRights.js';
 import SpotsCompare from './SpotsCompare.jsx';
+import { NO_TRACK_KEY } from '../lib/trackKey.js';
+
+const AppStats = lazy(() => import('./AppStats.jsx'));
 import { enrichment } from './enrichment.js';
 import { sectionImages, imagePool } from '../lib/sectionImages.js';
 
@@ -16,28 +19,44 @@ const LOGO = logoSvg.replace(/<svg width="296" height="56"/, '<svg width="124" h
 const OPEN_REGIONS = ['cap-sizun']; // fiches éditables pour ce premier test
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 
+// Deux familles : le contenu des fiches, et l'application elle-même
+const NAV = [
+  { title: 'Contenu', items: [['fiches', 'Fiches', 'M4 5h16M4 12h16M4 19h10'], ['spots', 'Liste des spots', 'M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z'], ['stats', 'Statistiques', 'M4 20V10M10 20V4M16 20v-7M22 20H2']] },
+  { title: 'App', items: [['app-stats', 'Statistiques', 'M3 17l6-6 4 4 8-8M15 7h6v6']] },
+];
+
 export default function Studio() {
-  const [tab, setTab] = useState(() => (location.hash.slice(1) || 'fiches'));
-  useEffect(() => { history.replaceState(null, '', `#${tab}`); }, [tab]);
+  // Onglet : d'après l'adresse (#…) ; au retour de la connexion Google, celui mémorisé avant de partir
+  const [tab, setTab] = useState(() => {
+    let saved = null; try { saved = localStorage.getItem('guideme:studio-tab'); localStorage.removeItem('guideme:studio-tab'); } catch { /* ignore */ }
+    return saved || location.hash.slice(1) || 'fiches';
+  });
+  useEffect(() => { history.replaceState(null, '', `${location.pathname}${location.search}#${tab}`); }, [tab]);
+  // Le navigateur de l'administrateur n'est pas compté dans les statistiques du site
+  useEffect(() => { try { localStorage.setItem(NO_TRACK_KEY, '1'); } catch { /* ignore */ } }, []);
   return (
     <div className="st">
       <aside className="st-nav">
         <a className="st-logo" href={BASE} title="Voir le site"><span dangerouslySetInnerHTML={{ __html: LOGO }} /></a>
         <span className="st-kicker">Studio</span>
-        <nav>
-          {[['fiches', 'Fiches', 'M4 5h16M4 12h16M4 19h10'], ['spots', 'Liste des spots', 'M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z'], ['stats', 'Statistiques', 'M4 20V10M10 20V4M16 20v-7M22 20H2']].map(([id, label, d]) => (
-            <button key={id} className={tab === id ? 'is-on' : ''} onClick={() => setTab(id)}>
-              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d={d} /></svg>
-              {label}
-            </button>
-          ))}
-        </nav>
+        {NAV.map((group) => (
+          <nav key={group.title} aria-label={group.title}>
+            <span className="st-nav-group">{group.title}</span>
+            {group.items.map(([id, label, d]) => (
+              <button key={id} className={tab === id ? 'is-on' : ''} onClick={() => setTab(id)}>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d={d} /></svg>
+                {label}
+              </button>
+            ))}
+          </nav>
+        ))}
         <p className="st-nav-foot">Accès admin seul · page non référencée</p>
       </aside>
       <main className="st-main">
         {tab === 'fiches' && <Fiches />}
         {tab === 'spots' && <SpotsCompare />}
         {tab === 'stats' && <Stats />}
+        {tab === 'app-stats' && <Suspense fallback={<div className="st-page" />}><AppStats /></Suspense>}
       </main>
     </div>
   );

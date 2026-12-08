@@ -59,7 +59,7 @@ export function RouteMenu({ place }) {
   }, [open]);
   return (
     <div className="go-wrap" ref={box}>
-      <button className={`go-btn ${open ? 'is-open' : ''}`} onClick={() => setOpen((o) => !o)} aria-expanded={open} aria-haspopup="menu"><Icon name="route" size={18} /> Itinéraire</button>
+      <button className={`go-btn ${open ? 'is-open' : ''}`} data-track="itineraire" onClick={() => setOpen((o) => !o)} aria-expanded={open} aria-haspopup="menu"><Icon name="route" size={18} /> Itinéraire</button>
       {open && (
         <div className="go-pop" role="menu" aria-label="Choisir une application">
           {routeLinks(place).map((r) => (
