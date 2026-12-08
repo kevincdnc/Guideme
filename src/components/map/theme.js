@@ -1,5 +1,6 @@
 import { FINISTERE_BOUNDS } from '../../data/meta.js';
 import MAP_STYLE from '../../data/mapFonts.js';
+import LABEL_ZONE from '../../data/finistere-labels.json';
 
 // Style de la carte : fond vectoriel, territoires (Léon / Cornouaille), motifs de vagues et d'arbres, limites.
 // Carte vectorielle (tuiles OpenFreeMap, style construit par scripts/build-map-style.mjs) :
@@ -132,7 +133,86 @@ export const MAX_BOUNDS = typeof window !== 'undefined' && window.innerWidth < 9
 //  - relief (tuiles d'altitude, ~100 Ko chacune) limité au niveau 8 en 512 px : il reste très discret (exagération 0,2)
 //  - téléphones : pas de relief du tout (moins de données, moins de calcul pour la carte graphique)
 export const COARSE = typeof window !== 'undefined' && window.matchMedia?.('(pointer: coarse)').matches;
-export function mapStyle() {
+// Thème BD, appliqué au style avant la création de la carte (et non après son chargement) : la carte ne
+// télécharge que la police BD et ne met ses tuiles en page qu'une fois. La bascule vers Icônes (et retour)
+// reste faite par MapView, qui lit les valeurs d'origine dans le style Icônes (appLayer).
+export const BD_FONT = ['Mochiy Pop One Regular'];
+// Carte très épurée : détails masqués en BD (bâtiments, petites routes, voies ferrées, limites communales)
+export const BD_CLEAN = /^(hillshade|park|building|road_(minor|service|path|major_rail|transit_rail|link)|bridge_(street|service|path|major_rail|transit_rail|link)|boundary_3|highway-name-minor|landuse_residential)/;
+// L'eau d'OpenMapTiles ne sert plus qu'aux lacs et rivières (au-dessus de la terre)
+export const bdWaterFilter = (f) => ['all', f, ['!=', ['get', 'class'], 'ocean'], ['!=', ['get', 'class'], 'sea']];
+// Calque tel qu'il est dans le style Icônes (valeurs d'origine pour revenir de BD à Icônes)
+let APP_LAYERS = null;
+export const appLayer = (id) => (APP_LAYERS ||= mapStyle('app').layers).find((l) => l.id === id);
+
+// bd : sources, calques et couleur de mer propres au thème BD (définis dans MapView)
+function applyBD(st, bd) {
+  const paint = new Map();
+  BD_PAINT.forEach(([id, k, v]) => { if (!paint.has(id)) paint.set(id, {}); paint.get(id)[k] = v; });
+  let layers = st.layers.map((l) => {
+    let o = l;
+    const set = (key, patch) => { o = { ...o, [key]: { ...(o[key] || {}), ...patch } }; };
+    if (paint.has(l.id)) set('paint', paint.get(l.id));
+    if (l.layout?.['text-font']) set('layout', { 'text-font': BD_FONT });
+    if (BD_CLEAN.test(l.id)) set('layout', { visibility: 'none' });
+    if (l.id === 'water') o = { ...o, filter: bdWaterFilter(l.filter) };
+    if (l.id === 'background') set('paint', { 'background-color': bd.sea });
+    return o;
+  });
+  const ne = layers.findIndex((l) => l.id === 'natural_earth');
+  layers = [layers[0], ...bd.under, ...layers.slice(1, ne < 0 ? layers.length : ne), bd.vert, ...(ne < 0 ? [] : layers.slice(ne))];
+  return { ...st, sources: { ...st.sources, ...bd.sources }, layers };
+}
+
+// Zoom de la vue par défaut (100 %) : même calcul que MapLibre pour cadrer le Finistère avec ces marges
+// (tuiles de 512 px, projection Mercator) ; marges = celles de l'app (recadrage de MapView) s'il y en a. Connu avant la création de la carte : les réglages qui en
+// dépendent vont dans le style de départ, au lieu de modifier les calques après coup.
+export const homePadding = (w) => (w >= 900 ? { top: 16, bottom: 16, left: 480 + 16, right: 16 } : { top: 80, bottom: 170, left: 12, right: 12 });
+export function homeZoom(W, H, pad) {
+  const p = { top: 0, bottom: 0, left: 0, right: 0, ...(pad || homePadding(W)) };
+  const [[w, s], [e, n]] = FINISTERE_BOUNDS;
+  const y = (lat) => (1 - Math.log(Math.tan(Math.PI / 4 + (lat * Math.PI) / 360)) / Math.PI) / 2;
+  const fx = (e - w) / 360, fy = y(s) - y(n);
+  const fit = Math.log2(Math.min((W - p.left - p.right) / (fx * 512), (H - p.top - p.bottom) / (fy * 512)));
+  // petit écran : la carte ne peut pas montrer plus que ses limites de déplacement (MAX_BOUNDS), elle zoome
+  const [[bw, bs], [be, bn]] = MAX_BOUNDS;
+  const fill = Math.log2(Math.max(W / (((be - bw) / 360) * 512), H / ((y(bs) - y(bn)) * 512)));
+  return Math.max(fit, fill);
+}
+// Noms de villes, villages et lieux-dits
+const PLACE_LABEL = /^label_(city|town|village|other)/;
+const MOBILE_LABELS = ['label_city', 'label_city_capital', 'label_town', 'label_village', 'label_other'];
+const smaller = (v) => {
+  const k = (x) => +(x * 0.75).toFixed(2);
+  return typeof v === 'number' ? k(v) : Array.isArray(v) && v[0] === 'interpolate' ? v.map((x, i) => (i >= 4 && i % 2 === 0 && typeof x === 'number' ? k(x) : x)) : v;
+};
+// Réglages qui dépendent de l'écran, posés dans le style de départ (chaque modification d'un calque après
+// coup obligerait la carte à refaire la mise en page de toutes ses tuiles) :
+//  - noms de villes : seulement dans le Finistère, îles et côtes comprises (contour : scripts/build-label-zone.py), à partir de 111 % de la vue par défaut ;
+//  - téléphone : noms 25 % plus petits ;
+//  - motifs de vagues (Icônes) et d'arbres (images ajoutées par MapView à la demande : styleimagemissing).
+function screenStyle(st, { home, mobile }) {
+  const layers = [];
+  for (const l of st.layers) {
+    let o = l;
+    if (PLACE_LABEL.test(l.id)) {
+      o = { ...o, filter: ['all', l.filter, ['within', LABEL_ZONE]] };
+      if (home != null) o.minzoom = Math.max(l.minzoom || 0, home + Math.log2(1.11));
+    }
+    if (mobile && MOBILE_LABELS.includes(l.id)) o = { ...o, layout: { ...o.layout, 'text-size': smaller(l.layout['text-size']) } };
+    if (l.id === 'water_shallow') layers.push({ id: 'water_waves', type: 'fill', source: 'openmaptiles', 'source-layer': 'water', minzoom: 8,
+      paint: { 'fill-pattern': 'gm-waves', 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 8, 0, 9.5, 0.9] } });
+    if (l.id === 'hillshade') layers.push(WOOD_TREES);
+    layers.push(o);
+  }
+  if (!layers.includes(WOOD_TREES)) layers.push(WOOD_TREES);
+  return { ...st, layers };
+}
+const WOOD_TREES = { id: 'wood_trees', type: 'fill', source: 'openmaptiles', 'source-layer': 'landcover', minzoom: 10.5,
+  filter: ['==', ['get', 'class'], 'wood'],
+  paint: { 'fill-pattern': 'gm-trees', 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 10.5, 0, 12, 1] } };
+
+export function mapStyle(theme, screen = {}, bd = null) {
   const st = { ...MAP_STYLE, sources: { ...MAP_STYLE.sources } };
   if (COARSE) {
     delete st.sources.terrain;
@@ -143,7 +223,8 @@ export function mapStyle() {
     st.sources.terrain = { ...st.sources.terrain, maxzoom: 8, tileSize: 512 };
     st.layers = MAP_STYLE.layers.map((l) => (l.id === 'hillshade' ? { ...l, layout: { ...l.layout, visibility: 'none' } } : l));
   }
-  return st;
+  const out = screenStyle(st, screen);
+  return theme === 'bd' && bd ? applyBD(out, bd) : out;
 }
 
 // Préchargement des tuiles du Finistère pour le hors-ligne : seulement sur ordinateur, en wifi ou filaire,

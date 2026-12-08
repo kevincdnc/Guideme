@@ -5,9 +5,33 @@ import 'maplibre-gl/dist/maplibre-gl.css';
 import { FINISTERE_BOUNDS } from '../data/meta.js';
 import FINISTERE_MASK from '../data/finistere.json';
 import FINISTERE_ZONE from '../data/finistere-zone.json';
-import { EMBLEMES, ZONE_FILL_MOBILE, EMBLEME_OPACITY, EMBLEME_SCALE, GRAND_FILL, TERRITOIRES, zonesPromise, loadZones, labelPoint, FILTER_TYPE, pinType, patternImage, drawWaves, drawWavesBD, BD_PAINT, drawTrees, NO_HOVER, MAX_BOUNDS, mapStyle, prefetchTiles } from './map/theme.js';
+import { EMBLEMES, ZONE_FILL_MOBILE, EMBLEME_OPACITY, EMBLEME_SCALE, GRAND_FILL, TERRITOIRES, zonesPromise, loadZones, labelPoint, FILTER_TYPE, pinType, patternImage, drawWaves, drawWavesBD, homeZoom, homePadding, BD_PAINT, BD_FONT, BD_CLEAN, bdWaterFilter, appLayer, drawTrees, NO_HOVER, MAX_BOUNDS, mapStyle, prefetchTiles } from './map/theme.js';
 import { PIN_STATES, drawPin, VOILE_PROGRESS, XS_PX, drawDot, pinOffsets } from './map/pins.js';
 import { markerEl, clonePopCss } from './map/popover.js';
+
+// ── Thème BD : sources, calques et couleur de mer, posés dans le style de départ (mapStyle) ──
+const BD_SEA = '#b8e0ff';
+// sources et calques propres au thème BD (le fond est la mer, la terre IGN passe au-dessus du dégradé côtier)
+const BD_SOURCES = {
+  'terre-bd': { type: 'geojson', data: `${import.meta.env.BASE_URL}territoires/terre.json`, tolerance: 0.25 },
+  // Dégradé côtier : image pré-calculée (halo bleu autour des terres), posée sur la carte : aucun calcul au zoom
+  'cote-bd': { type: 'image', url: `${import.meta.env.BASE_URL}territoires/cote-glow.webp?v=6`, coordinates: [[-6.3, 49.5], [-0.9, 49.5], [-0.9, 46.7], [-6.3, 46.7]] },
+  'rive-29': { type: 'geojson', data: `${import.meta.env.BASE_URL}territoires/rive-29.json`, tolerance: 0.25 },
+  'finistere-zone': { type: 'geojson', data: FINISTERE_ZONE },
+};
+// juste au-dessus du fond, dans cet ordre ; puis le voile vert du Finistère sous natural_earth
+const BD_UNDER = [
+  { id: 'cote-bd', type: 'raster', source: 'cote-bd', paint: { 'raster-opacity': 1, 'raster-resampling': 'linear', 'raster-fade-duration': 0 } },
+  // opacité < 1 : la terre est dessinée dans le même passage que la carte de chaleur, donc bien par-dessus
+  { id: 'terre-bd', type: 'fill', source: 'terre-bd', paint: { 'fill-color': '#e2f2c4', 'fill-opacity': 0.999, 'fill-antialias': true } },
+  { id: 'terre-bd-rive', type: 'line', source: 'terre-bd', layout: { 'line-join': 'round' },
+    paint: { 'line-color': '#ffffff', 'line-opacity': 0.35, 'line-width': ['interpolate', ['linear'], ['zoom'], 6, 0.6, 10, 1, 14, 1.6] } },
+  { id: 'rive-29', type: 'line', source: 'rive-29', layout: { 'line-join': 'round' },
+    paint: { 'line-color': '#ffffff', 'line-opacity': 1, 'line-width': ['interpolate', ['linear'], ['zoom'], 6, 1.6, 10, 3, 14, 5] } },
+];
+// Finistère un peu plus vert (léger voile vert limité au département)
+const BD_VERT = { id: 'finistere-vert', type: 'fill', source: 'finistere-zone', paint: { 'fill-color': '#a9dc7e', 'fill-opacity': 0.28 } };
+const BD = { sea: BD_SEA, sources: BD_SOURCES, under: BD_UNDER, vert: BD_VERT };
 
 const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange, places, selectedId, onSelect, padding, pois, visibleIds, visitedIds, onToggleVisited, wantedIds, onToggleWanted, onOpenPlace, typeFilter = null }, ref) {
   const box = useRef(null);
@@ -290,12 +314,14 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
 
   useEffect(() => {
     view.current = {}; // nouvelle carte (liste des lieux changée) : état repart de zéro, comme l'ancien objet carte
+    // Style complet dès la création (thème, réglages de l'écran) : la carte ne met ses tuiles en page qu'une fois
+    const W = box.current.clientWidth || window.innerWidth, H = box.current.clientHeight || window.innerHeight;
     const m = new maplibregl.Map({
       container: box.current,
-      style: mapStyle(),
+      style: mapStyle(stateRef.current.theme, { home: homeZoom(W, H, padding), mobile: window.innerWidth < 900 }, BD),
       bounds: FINISTERE_BOUNDS,
       // Vue par défaut : tout le Finistère, centré dans la partie visible (à droite de la colonne sur ordinateur), cadré serré
-      fitBoundsOptions: { padding: window.innerWidth >= 900 ? { top: 16, bottom: 16, left: 480 + 16, right: 16 } : { top: 80, bottom: 170, left: 12, right: 12 } },
+      fitBoundsOptions: { padding: homePadding(window.innerWidth) },
       maxBounds: MAX_BOUNDS,
       minZoom: 6,
       maxZoom: 17,
@@ -313,6 +339,9 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       touchPitch: false,
     });
     m.touchZoomRotate.disableRotation();
+    // motifs du style (vagues, arbres) : dessinés à la demande
+    const PATTERNS = { 'gm-waves': () => patternImage(drawWaves, 88), 'gm-trees': () => patternImage(drawTrees, 40) };
+    m.on('styleimagemissing', (e) => { if (PATTERNS[e.id] && !m.hasImage(e.id)) m.addImage(e.id, PATTERNS[e.id](), { pixelRatio: 2 }); });
     // Fondu blanc le long de la colonne de navigation (sous les repères : inséré juste après le canevas)
     {
       const g = document.createElement('div'); g.className = 'map-side-fade'; m.getCanvasContainer().insertBefore(g, m.getCanvas().nextSibling);
@@ -387,14 +416,6 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       // Tout apparaît d'un coup : un voile couvre la carte jusqu'à ce que le thème et les tuiles soient prêts
       const reveal = () => {
         if (view.current.revealed) return; view.current.revealed = true;
-        // mobile : noms de villes et de villages 25 % plus petits
-        if (window.innerWidth < 900) ['label_city', 'label_city_capital', 'label_town', 'label_village', 'label_other'].forEach((id) => {
-          if (!m.getLayer(id)) return;
-          const v = m.getLayoutProperty(id, 'text-size');
-          const k = (x) => +(x * 0.75).toFixed(2);
-          const nv = typeof v === 'number' ? k(v) : Array.isArray(v) && v[0] === 'interpolate' ? v.map((x, i) => (i >= 4 && i % 2 === 0 && typeof x === 'number' ? k(x) : x)) : v;
-          try { m.setLayoutProperty(id, 'text-size', nv); } catch (e) { /* taille non modifiable */ }
-        });
         setApp({ mapReady: true });
         // relief (ordinateur) : chargé après l'ouverture, sauf en thème BD où il reste masqué
         if (m.getLayer('hillshade')) setTimeout(() => {
@@ -412,13 +433,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       waitTheme();
       setTimeout(reveal, 5000); // filet de sécurité
       onZoom();
-      m.addImage('gm-waves', patternImage(drawWaves, 88), { pixelRatio: 2 });
-      m.addImage('gm-trees', patternImage(drawTrees, 40), { pixelRatio: 2 });
-      m.addLayer({ id: 'water_waves', type: 'fill', source: 'openmaptiles', 'source-layer': 'water', minzoom: 8,
-        paint: { 'fill-pattern': 'gm-waves', 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 8, 0, 9.5, 0.9] } }, 'water_shallow');
-      m.addLayer({ id: 'wood_trees', type: 'fill', source: 'openmaptiles', 'source-layer': 'landcover', minzoom: 10.5,
-        filter: ['==', ['get', 'class'], 'wood'],
-        paint: { 'fill-pattern': 'gm-trees', 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 10.5, 0, 12, 1] } }, m.getLayer('hillshade') ? 'hillshade' : undefined);
+      // (vagues, arbres, noms de villes : réglés dans le style de départ, voir mapStyle)
       // Le Finistère en avant : le reste est grisé, la limite du département est dessinée
       m.addSource('finistere', { type: 'geojson', data: FINISTERE_MASK, tolerance: 0.6 });
       // Tous ces calques passent SOUS les noms de lieux : les textes restent nets et entiers
@@ -434,14 +449,6 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       m.addLayer({ id: 'finistere-limite', type: 'line', source: 'finistere', filter: ['==', ['get', 'role'], 'limite'],
         layout: { 'line-cap': 'round', 'line-join': 'round' },
         paint: { 'line-color': '#7b6cf6', 'line-width': ['interpolate', ['linear'], ['zoom'], 7, 2, 12, 3.5], 'line-dasharray': [1.5, 1.6] } }, firstLabel);
-      // Noms de villes masqués en vue d'ensemble : ils apparaissent à partir de 111 %
-      m.getStyle().layers.filter((l) => /^label_(city|town|village|other)/.test(l.id)).forEach((l) => {
-        try { m.setLayerZoomRange(l.id, Math.max(l.minzoom || 0, view.current.home.zoom + Math.log2(1.11)), l.maxzoom ?? 24); } catch (e) { /* calque absent */ }
-      });
-      // Noms de villes hors du Finistère : en retrait (plus transparents)
-      m.getStyle().layers.filter((l) => /^label_(city|town|village|other)/.test(l.id)).forEach((l) => {
-        try { m.setPaintProperty(l.id, 'text-opacity', ['case', ['within', FINISTERE_ZONE.geometries ? FINISTERE_ZONE.geometries[0] : FINISTERE_ZONE], 1, 0.4]); } catch (e) { /* expression non prise en charge */ }
-      });
       // Territoire mis en avant depuis la popup de progression (caché par défaut)
       const EMPTY = { type: 'FeatureCollection', features: [] };
       m.addSource('territoires', { type: 'geojson', data: EMPTY, tolerance: 0.2 });
@@ -639,7 +646,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     if (m.loaded()) addPins(); else m.once('load', addPins);
     onZoom();
     return () => m.remove();
-  }, [places]);
+  }, [places]); // eslint-disable-line react-hooks/exhaustive-deps -- marges de départ seulement (le recadrage suit padding)
 
   // Recadrage quand la place disponible change (panneau latéral, carrousel)
   useEffect(() => {
@@ -762,35 +769,26 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     let m;
     const fonts = () => {
       if (!m) return false;
-      if (!view.current.fonts) view.current.fonts = Object.fromEntries(m.getStyle().layers.filter((l) => l.layout?.['text-font'] && !l.id.startsWith('gm-pin')).map((l) => [l.id, [l.layout['text-font'], l.layout['text-size']]]));
+      // polices d'origine : celles du style Icônes (la carte a pu être créée directement en BD)
+      if (!view.current.fonts) view.current.fonts = Object.fromEntries(m.getStyle().layers.filter((l) => l.layout?.['text-font'] && !l.id.startsWith('gm-pin')).map((l) => [l.id, [appLayer(l.id)?.layout?.['text-font'] || l.layout['text-font'], l.layout['text-size']]]));
       // noms de lieux (villes, villages) : 36 % plus petits ; mers et rivières : 20 %
       Object.entries(view.current.fonts).forEach(([id, [f, size]]) => {
-        try { m.setLayoutProperty(id, 'text-font', markerSize === 'bd' ? ['Mochiy Pop One Regular'] : f); /* tailles d'origine (la réduction prévue pour le thème BD n'a jamais été appliquée : le rendu validé la garde ainsi) */ } catch (e) { /* calque absent */ }
+        try { m.setLayoutProperty(id, 'text-font', markerSize === 'bd' ? BD_FONT : f); /* tailles d'origine (la réduction prévue pour le thème BD n'a jamais été appliquée : le rendu validé la garde ainsi) */ } catch (e) { /* calque absent */ }
       });
       return true;
     };
     const theme = () => {
       if (!view.current.home) return false; // (fonts() vient de modifier le style : isStyleLoaded() peut être faux)
       const bd = markerSize === 'bd';
-      if (!view.current.bdOrig) view.current.bdOrig = BD_PAINT.map(([id, k]) => [id, k, m.getLayer(id) ? m.getPaintProperty(id, k) : undefined]);
+      if (!view.current.bdOrig) view.current.bdOrig = BD_PAINT.map(([id, k]) => [id, k, appLayer(id) ? appLayer(id).paint?.[k] : m.getLayer(id) ? m.getPaintProperty(id, k) : undefined]);
       (bd ? BD_PAINT : view.current.bdOrig).forEach(([id, k, v]) => { if (m.getLayer(id)) try { m.setPaintProperty(id, k, v === undefined ? null : v); } catch (e) { /* propriété absente */ } });
       // Thème BD « carte jouet » : le fond est la mer, une couche « terre » (contours IGN) passe au-dessus
       // du dégradé côtier : le bleu ne déborde jamais sur les terres.
+      // (carte créée en Icônes puis passée en BD : mêmes sources et calques que mapStyle('bd'), voir theme.js)
       if (bd && !m.getSource('terre-bd')) {
         const first = m.getStyle().layers[1].id; // juste au-dessus du fond
-        m.addSource('terre-bd', { type: 'geojson', data: `${import.meta.env.BASE_URL}territoires/terre.json`, tolerance: 0.25 });
-        // Dégradé côtier : image pré-calculée (halo bleu autour des terres, îles comprises, sans relier les côtes).
-        // Une seule image fixe, posée sur la carte : aucun calcul pendant le zoom.
-        m.addSource('cote-bd', { type: 'image', url: `${import.meta.env.BASE_URL}territoires/cote-glow.webp?v=5`, coordinates: [[-6.3, 49.5], [-0.9, 49.5], [-0.9, 46.7], [-6.3, 46.7]] });
-        m.addLayer({ id: 'cote-bd', type: 'raster', source: 'cote-bd', paint: { 'raster-opacity': 1, 'raster-resampling': 'linear', 'raster-fade-duration': 0 } }, first);
-        // (vagues : dessinées dans le fond de carte, voir plus bas — plus de calque posé sur toute la mer)
-        // opacité < 1 : la terre est dessinée dans le même passage que la carte de chaleur, donc bien par-dessus
-        m.addLayer({ id: 'terre-bd', type: 'fill', source: 'terre-bd', paint: { 'fill-color': '#e2f2c4', 'fill-opacity': 0.999, 'fill-antialias': true } }, first);
-        m.addSource('rive-29', { type: 'geojson', data: `${import.meta.env.BASE_URL}territoires/rive-29.json`, tolerance: 0.25 });
-        m.addLayer({ id: 'terre-bd-rive', type: 'line', source: 'terre-bd', layout: { 'line-join': 'round' },
-          paint: { 'line-color': '#ffffff', 'line-opacity': 0.35, 'line-width': ['interpolate', ['linear'], ['zoom'], 6, 0.6, 10, 1, 14, 1.6] } }, first);
-        m.addLayer({ id: 'rive-29', type: 'line', source: 'rive-29', layout: { 'line-join': 'round' },
-          paint: { 'line-color': '#ffffff', 'line-opacity': 1, 'line-width': ['interpolate', ['linear'], ['zoom'], 6, 1.6, 10, 3, 14, 5] } }, first);
+        ['terre-bd', 'cote-bd', 'rive-29'].forEach((id) => m.addSource(id, BD_SOURCES[id]));
+        BD_UNDER.forEach((l) => m.addLayer(l, first));
       }
       // Vue du ciel : 4 gros nuages aux coins de la partie visible (référence : vue 110 %).
       // Performances : chaque nuage est dessiné une seule fois en image (flou compris) ; ensuite on ne fait que
@@ -869,15 +867,15 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       }
       // Finistère un peu plus vert (léger voile vert limité au département)
       if (bd && !m.getLayer('finistere-vert')) {
-        m.addSource('finistere-zone', { type: 'geojson', data: FINISTERE_ZONE });
-        m.addLayer({ id: 'finistere-vert', type: 'fill', source: 'finistere-zone', paint: { 'fill-color': '#a9dc7e', 'fill-opacity': 0.28 } }, m.getStyle().layers.find((l) => l.id === 'natural_earth') ? 'natural_earth' : undefined);
+        if (!m.getSource('finistere-zone')) m.addSource('finistere-zone', BD_SOURCES['finistere-zone']);
+        m.addLayer(BD_VERT, m.getLayer('natural_earth') ? 'natural_earth' : undefined);
       }
       if (m.getLayer('finistere-vert')) m.setLayoutProperty('finistere-vert', 'visibility', bd ? 'visible' : 'none');
       view.current.clouds.style.display = bd ? '' : 'none';
       // couleurs mer / terre du thème BD
       if (!bd && m.getLayer('background')) m.setPaintProperty('background', 'background-pattern', null);
       if (bd) {
-        const sea = '#b8e0ff';
+        const sea = BD_SEA;
         m.setPaintProperty('background', 'background-color', sea); m.getContainer().style.background = sea;
         // Vagues du thème BD, version légère : la couleur de la mer et les vagues forment un seul motif répété
         // par le fond de carte (une seule surface à peindre, aucune géométrie à traiter), au lieu d'un calque
@@ -890,11 +888,11 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       if (bd) view.current.placeClouds?.();
       ['cote-bd', 'water_waves_bd', 'terre-bd', 'terre-bd-rive', 'rive-29'].forEach((id) => { if (m.getLayer(id)) m.setLayoutProperty(id, 'visibility', bd ? 'visible' : 'none'); });
       // Carte très épurée : on masque les détails (bâtiments, petites routes, voies ferrées, limites communales)
-      const CLEAN = m.getStyle().layers.filter((l) => /^(hillshade|park|building|road_(minor|service|path|major_rail|transit_rail|link)|bridge_(street|service|path|major_rail|transit_rail|link)|boundary_3|highway-name-minor|landuse_residential)/.test(l.id)).map((l) => l.id);
-      CLEAN.forEach((id) => { if (!view.current.vis) view.current.vis = {}; if (!(id in view.current.vis)) view.current.vis[id] = m.getLayoutProperty(id, 'visibility') || 'visible'; m.setLayoutProperty(id, 'visibility', bd ? 'none' : view.current.vis[id]); });
+      const CLEAN = m.getStyle().layers.filter((l) => BD_CLEAN.test(l.id)).map((l) => l.id);
+      CLEAN.forEach((id) => { if (!view.current.vis) view.current.vis = {}; if (!(id in view.current.vis)) view.current.vis[id] = appLayer(id)?.layout?.visibility || 'visible'; m.setLayoutProperty(id, 'visibility', bd ? 'none' : view.current.vis[id]); });
       // L'eau d'OpenMapTiles ne sert plus qu'aux lacs et rivières (au-dessus de la terre)
-      if (!('water' in (view.current.filt || {}))) { view.current.filt = { water: m.getFilter('water') }; }
-      m.setFilter('water', bd ? ['all', view.current.filt.water, ['!=', ['get', 'class'], 'ocean'], ['!=', ['get', 'class'], 'sea']] : view.current.filt.water);
+      if (!('water' in (view.current.filt || {}))) { view.current.filt = { water: appLayer('water')?.filter ?? m.getFilter('water') }; }
+      m.setFilter('water', bd ? bdWaterFilter(view.current.filt.water) : view.current.filt.water);
       
       return true;
     };

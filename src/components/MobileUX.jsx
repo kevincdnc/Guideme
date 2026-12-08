@@ -8,7 +8,7 @@ import TypeIcon from './TypeIcon.jsx';
 import { TerritoryFlag } from './Territory.jsx';
 import { Logo, PROT_GROUPS, protKeysOf } from './Protections.jsx';
 import { PLACES, TAGS, GRANDS_PAYS } from '../data/placesLight.js';
-import { prefs, setPref, setApp } from '../state/index.js';
+import { prefs, setPref, setApp, when } from '../state/index.js';
 
 const BASE = import.meta.env.BASE_URL;
 export const MAX_FILTERS = 6;
@@ -24,13 +24,17 @@ export function useWelcome(enabled) {
     const seen = prefs.get().welcomeSeen;
     // TEST : la popup s'affiche à chaque chargement, sur mobile et sur ordinateur (déclenchement à réajuster plus tard)
     void seen;
-    // ordinateur : ouverte dès le départ, sous le loader (elle est déjà là quand le phare s'efface) ;
+    // ordinateur : d'abord le produit, carte chargée (le loader tourne jusque-là), puis la popup 2 s plus tard ;
     // mobile (pas de loader) : dès que l'aperçu de la carte est là
-    if (window.innerWidth >= 900) { setOpen(true); setApp({ welcomeOpen: true }); return undefined; }
+    if (window.innerWidth >= 900) {
+      let t;
+      const show = () => { t = setTimeout(() => { setOpen(true); setApp({ welcomeOpen: true }); }, 2000); };
+      const off = when('loaderDone', show); // le loader attend la carte (12 s au plus)
+      return () => { off(); clearTimeout(t); };
+    }
     const t = setTimeout(() => { setOpen(true); setApp({ welcomeOpen: true }); }, 450);
     return () => clearTimeout(t);
   }, [enabled]);
-  // la carte joue son ouverture (zoom d'entrée) à la fermeture de la popup, pas derrière elle
   const close = () => { setPref({ welcomeSeen: true }); setOpen(false); setApp({ welcomeOpen: false }); };
   return [open, close];
 }

@@ -43,8 +43,9 @@ async function run(b, dev, opts) {
   ok('stockage : to-do', on(st.todo).join() === 'phare-ar-men', on(st.todo).join());
   ok('stockage : coches datées', !!st.visited?.['pointe-du-raz']?.at && st.visited?.['phare-ar-men']?.on === false);
 
-  await q.goto(URL); await q.waitForTimeout(2500);
-  const cta = await q.$('.wl-cta'); if (cta) { await cta.click(); await q.waitForTimeout(1200); }
+  // la popup d'accueil arrive après la carte (2 s après le loader sur ordinateur) : on l'attend puis on la ferme
+  await q.goto(URL);
+  const cta = await q.waitForSelector('.wl-cta', { timeout: 20000 }).catch(() => null); if (cta) { await cta.click(); await q.waitForTimeout(1200); }
   ok('après rechargement, jauge à 1', count(await gauge()) === 1, await gauge());
 
   await q.click('.profile-btn'); await q.waitForTimeout(500);

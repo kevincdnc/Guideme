@@ -23,7 +23,7 @@ const ROOT = path.join(__dirname, '..');
   const home = await p.evaluate(() => { const m = window.__gmMap; return { center: m.getCenter().toArray(), zoom: m.getZoom() }; });
   // écran plus grand (mêmes centre et zoom) : l'image couvre aussi les téléphones plus grands
   await p.setViewportSize({ width: 620, height: 800 }); // sans dépasser les limites de la carte (maxBounds)
-  await p.addStyleTag({ content: '.topbar,.rail-wrap,.map-tools,.maplibregl-control-container,.gm-sky,.map-veil,.brand-loader,.zoom-chip{display:none!important}.gm-marker-label{display:none!important}' });
+  await p.addStyleTag({ content: '.welcome,.topbar,.rail-wrap,.map-tools,.maplibregl-control-container,.gm-sky,.map-veil,.brand-loader,.zoom-chip{display:none!important}.gm-marker-label{display:none!important}' });
   await p.evaluate((h) => { const m = window.__gmMap; m.resize(); m.jumpTo({ center: h.center, zoom: h.zoom }); }, home);
   await p.waitForFunction(() => window.__gmMap.loaded() && window.__gmMap.areTilesLoaded(), null, { timeout: 30000 }).catch(() => {});
   await p.waitForTimeout(2500);
@@ -36,6 +36,9 @@ const ROOT = path.join(__dirname, '..');
   await p.screenshot({ path: png, clip: box });
   await b.close();
   execFileSync('python3', ['-I', '-c', `from PIL import Image; Image.open(${JSON.stringify(png)}).convert('RGB').save(${JSON.stringify(path.join(ROOT, 'public', 'map-preview.webp'))}, 'WEBP', quality=72, method=6)`]);
+  // empreinte des repères dessinés dans l'image (vérifiée par tests/preview.test.js)
+  const { previewKey } = await import('../src/lib/previewKey.js');
+  meta.pins = previewKey(JSON.parse(fs.readFileSync(path.join(ROOT, 'src', 'data', 'placesIndex.json'), 'utf8')));
   fs.writeFileSync(path.join(ROOT, 'src', 'data', 'mapPreview.json'), JSON.stringify(meta, null, 1) + '\n');
   console.log('aperçu :', meta, Math.round(fs.statSync(path.join(ROOT, 'public', 'map-preview.webp')).size / 1024) + ' Ko');
 })();

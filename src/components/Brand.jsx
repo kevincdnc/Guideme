@@ -73,8 +73,8 @@ export function BrandMark({ className = '' }) {
   );
 }
 
-// Écran de chargement : fond noir, logo au centre, un tour du feu du phare, puis la page s'ouvre
-// quand la carte est prête. L'animation est une planche d'images pré-rendue (public/loader-phare.webp,
+// Écran de chargement : fond noir, logo au centre, le feu du phare tourne jusqu'à ce que la carte soit
+// prête, puis la page s'ouvre. L'animation est une planche d'images pré-rendue (public/loader-phare.webp,
 // scripts/build-loader-sprite.cjs) jouée uniquement avec transform/opacity : la carte graphique la
 // déroule seule, elle reste fluide même pendant le chargement de la carte.
 const SPRITE_FRAMES = 50;
@@ -84,24 +84,27 @@ export function BrandLoader() {
   // l'écran noir de démarrage (index.html) passe la main au loader
   useEffect(() => { document.documentElement.classList.remove('gm-booting'); }, []);
   useEffect(() => {
-    // Le loader ne dure que le tour de lumière : la carte continue de se charger derrière la popup d'accueil
-    // (déjà ouverte sous le loader sur ordinateur), elle n'a plus besoin d'être prête pour fermer le loader.
-    let closed = false, started = false;
+    // Le phare tourne (en boucle) jusqu'à ce que la carte soit prête, au moins un tour : on arrive ensuite
+    // directement sur le produit, carte chargée. La popup d'accueil s'ouvre après (useWelcome).
+    let closed = false, started = false, turned = false, ready = false;
+    const timers = [];
     const close = () => {
       if (closed) return;
-      closed = true; setState('off'); setApp({ loaderDone: true });
+      closed = true; setState('out'); setApp({ loaderDone: true }); // l'ouverture de la carte part avec le fondu
+      timers.push(setTimeout(() => setState('off'), 500));
     };
-    const timers = [];
-    const start = () => { if (started) return; started = true; setPlay(true); timers.push(setTimeout(close, 1500)); /* tour de lumière (1,1 s) + fondu (0,35 s) ; le fondu lui-même est en CSS */ };
+    const maybe = () => { if (turned && ready) close(); };
+    const offReady = when('mapReady', () => { ready = true; maybe(); });
+    const start = () => { if (started) return; started = true; setPlay(true); timers.push(setTimeout(() => { turned = true; maybe(); }, 1100)); };
     new Image().src = `${BASE}map-preview.webp`; // illustration de la popup d'accueil
     const img = new Image(); img.onload = start; img.onerror = close; img.src = `${BASE}loader-phare.webp`;
     timers.push(setTimeout(start, 800)); // si l'image tarde, on démarre quand même
-    timers.push(setTimeout(close, 4000)); // filet de sécurité
-    return () => timers.forEach(clearTimeout);
+    timers.push(setTimeout(close, 12000)); // filet de sécurité (connexion très lente : l'aperçu de la carte est déjà là)
+    return () => { offReady(); timers.forEach(clearTimeout); };
   }, []);
   if (state === 'off') return null;
   return (
-    <div className={`brand-loader ${state === 'out' ? 'is-out is-ending' : state === 'end' ? 'is-ending' : ''} ${play ? 'is-play' : ''}`} role="status" aria-label="Chargement de GuideMe.bzh">
+    <div className={`brand-loader ${state === 'out' ? 'is-out' : ''} ${play ? 'is-play' : ''}`} role="status" aria-label="Chargement de GuideMe.bzh">
       <div className="loader-sprite">
         <img src={`${BASE}loader-phare.webp`} alt="" style={{ '--frames': SPRITE_FRAMES }} />
       </div>
