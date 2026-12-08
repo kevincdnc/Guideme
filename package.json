@@ -17,6 +17,7 @@
     "lint": "eslint .",
     "qa:snap": "node qa/snap.cjs",
     "qa:diff": "node qa/diff.cjs",
+    "metrics": "node scripts/metrics.mjs",
     "qa:journey": "node qa/journey.cjs",
     "qa:geo": "node qa/geo.cjs",
     "qa:auth": "node qa/auth.cjs"
