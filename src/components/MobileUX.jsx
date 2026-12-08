@@ -5,7 +5,7 @@ import { VisitStamp } from './VisitStamp.jsx';
 import { BrandMark } from './Brand.jsx';
 import Icon from './Icon.jsx';
 import TypeIcon from './TypeIcon.jsx';
-import { TerritoryFlag } from './Territory.jsx';
+import { TerritoryFlag, preloadFlags } from './Territory.jsx';
 import { Logo, PROT_GROUPS, protKeysOf } from './Protections.jsx';
 import { PLACES, TAGS, GRANDS_PAYS } from '../data/placesLight.js';
 import { prefs, setPref, setApp, when } from '../state/index.js';
@@ -211,6 +211,8 @@ export function TerrPicker({ zone, onZone, sm = false }) {
     const el = open && famRefs.current[open.id];
     if (el) setAx(el.offsetLeft + Math.min(el.offsetWidth / 2, 28) - 6);
   }, [open?.id]); // eslint-disable-line react-hooks/exhaustive-deps -- recalcul seulement quand la famille ouverte change
+  // Drapeaux des pays chargés dès l'ouverture des filtres : ils s'affichent d'un coup quand une famille se déplie
+  useEffect(() => { preloadFlags(fams.flatMap((g) => g.pays)); }, []); // eslint-disable-line react-hooks/exhaustive-deps -- une fois
   const cls = `tag ${sm ? 'tag--sm ' : ''}tag--zone`;
   return (
     <div className="terr-pick">
@@ -279,8 +281,8 @@ export function FiltersPage({ tag, zone, types, prots, actives, count, visitedCo
             <Icon name="star" size={16} stroke={2.2} />Ma to-do list<span className="mf-n">{wantedCount}</span>
           </button>
         </div>
-        {/* Ordinateur : les territoires passent avant les types */}
-        {panel && terrSec}
+        {/* Territoires avant les types (ordinateur comme mobile) */}
+        {terrSec}
         <section className="mf-sec">
           <h3>Types de pépites</h3>
           <div className="mf-chips">
@@ -290,7 +292,6 @@ export function FiltersPage({ tag, zone, types, prots, actives, count, visitedCo
             })}
           </div>
         </section>
-        {!panel && terrSec}
         <section className="mf-sec">
           <h3>Distinctions</h3>
           <div className="mf-chips">

@@ -5,10 +5,18 @@ import { regionOf, grandPaysOf } from '../data/meta.js';
 const BASE = (import.meta.env && import.meta.env.BASE_URL) || globalThis.process?.env?.GUIDEME_BASE || '/Guideme/';
 export const flagSrc = (r) => `${BASE}territoires/${r.id}.svg`;
 
-// Drapeau seul (celui du grand pays, ou du Finistère, en attendant le drapeau du pays)
+// Drapeau affiché pour un territoire : le sien, celui du grand pays, ou du Finistère en attendant
+const flagOf = (region) => { const parent = grandPaysOf(region); return region.flag ? flagSrc(region) : parent?.flag ? flagSrc(parent) : `${BASE}territoires/finistere.svg`; };
+
+// Précharge des drapeaux (pas de carrés blancs quand une liste de pays s'affiche)
+const preloaded = new Set();
+export function preloadFlags(regions) {
+  regions.forEach((r) => { const src = flagOf(r); if (preloaded.has(src)) return; preloaded.add(src); const img = new Image(); img.decoding = 'async'; img.src = src; });
+}
+
+// Drapeau seul
 export function TerritoryFlag({ region, className = '' }) {
-  const parent = grandPaysOf(region);
-  const src = region.flag ? flagSrc(region) : parent?.flag ? flagSrc(parent) : `${BASE}territoires/finistere.svg`;
+  const src = flagOf(region);
   // drapeaux des pays de Cornouaille : affichés tels quels (coins arrondis dans le dessin), sans contour
   const raw = region.flag && region.parent === 'cornouaille';
   return <img className={`terr-flag ${raw ? 'terr-flag--raw' : ''} ${className}`} src={src} alt="" draggable="false" />;
