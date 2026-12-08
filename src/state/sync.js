@@ -1,6 +1,7 @@
 import { auth, authProvider } from './auth.js';
 import { progress, mergeProgress, rawProgress, replaceProgress } from './progress.js';
 import { prefs, setPref } from './prefs.js';
+import { cleanName } from './validate.js';
 
 // Synchronisation avec le compte : à la connexion, la progression de cet appareil et celle du compte
 // sont fusionnées (rien n'est perdu) ; ensuite, chaque coche est envoyée au compte (regroupées par 1,5 s).
@@ -25,7 +26,7 @@ auth.subscribe(async (s) => {
   try { remote = await provider.load(id); } catch { /* compte injoignable : on garde l'appareil */ }
   if (userId !== id) return;
   replaceProgress(mergeProgress(rawProgress(), remote?.progress));
-  const name = remote?.name || prefs.get().name || s.user.name || '';
+  const name = cleanName(remote?.name) || prefs.get().name || cleanName(s.user.name);
   if (name !== prefs.get().name) setPref({ name });
   auth.set({ synced: true });
   push();

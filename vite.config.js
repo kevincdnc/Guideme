@@ -2,6 +2,7 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
 import prerender from './scripts/prerender.mjs';
+import csp from './scripts/csp.mjs';
 
 // Adresse publique du site. Par défaut GitHub Pages (/Guideme/) ; pour guideme.bzh :
 //   GUIDEME_BASE=/ GUIDEME_SITE=https://guideme.bzh/ npm run build
@@ -21,6 +22,7 @@ export default defineConfig({
   },
   plugins: [
     react(),
+    csp(),
     prerender({ base: BASE, site: SITE }),
     VitePWA({
       registerType: 'prompt', // mise à jour appliquée quand l'onglet est caché (src/main.jsx)

@@ -1,5 +1,6 @@
 // Labels et protections officielles d'un lieu, avec un logo par type.
 import { PROT_ICONS } from '../data/protIcons.js';
+import { escapeHtml } from '../lib/html.js';
 // Données : place.protections (fiches du Cap Sizun) ou, pour les phares, la ligne « Protection ».
 const TYPES = {
   'mh-classe': { label: 'Monument historique', sub: 'classé' },
@@ -111,7 +112,6 @@ export function LogoMono({ type }) {
   const html = logoSvg(type);
   return html ? <span className="prot-mono" aria-hidden="true" dangerouslySetInnerHTML={{ __html: html }} /> : null;
 }
-const escAttr = (t) => String(t).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 // Info-bulle d'une distinction : même apparence sur la carte et sur la fiche (logo en couleur vive sur noir,
 // nom, date discrète). Sur la fiche (rich), on ajoute l'ancienneté, l'objet protégé et ce que signifie la distinction.
 const VERB = { 'mh-classe': 'Classé', 'mh-inscrit': 'Inscrit', 'grand-site': 'Labellisé', 'site-classe': 'Classé', conservatoire: 'Protégé', pci: 'Inscrit', pcc: 'Labellisée', natura2000: 'Désigné', liberation: 'Décorée', pbvf: 'Labellisé', vah: 'Labellisée', 'musee-france': 'Appellation', jardin: 'Labellisé', ramsar: 'Désigné' };
@@ -139,15 +139,15 @@ export function protTipInner(x, rich = false) {
   const what = parts.filter((p) => p && !/\d{4}/.test(p)).join(', ');
   const ago = year ? new Date().getFullYear() - Number(year) : 0;
   const when = year ? `${VERB[x.type] || 'Depuis'} en ${year}${rich && ago > 1 ? ` · il y a ${ago} ans` : ''}` : '';
-  return `<i class="ptip-logo">${logoSvg(x.type, 'dark')}</i><span class="ptip-body"><b>${escAttr(name)}</b>`
-    + (when ? `<em>${escAttr(when)}</em>` : '')
-    + (rich && what ? `<small class="ptip-what">${escAttr(what)}</small>` : '')
-    + (rich && MEANS[x.type] ? `<small class="ptip-means">${escAttr(MEANS[x.type])}</small>` : '') + '</span>';
+  return `<i class="ptip-logo">${logoSvg(x.type, 'dark')}</i><span class="ptip-body"><b>${escapeHtml(name)}</b>`
+    + (when ? `<em>${escapeHtml(when)}</em>` : '')
+    + (rich && what ? `<small class="ptip-what">${escapeHtml(what)}</small>` : '')
+    + (rich && MEANS[x.type] ? `<small class="ptip-means">${escapeHtml(MEANS[x.type])}</small>` : '') + '</span>';
 }
 export function protectionBadgesHtml(place) {
   return protectionsOf(place).filter((x) => TYPES[x.type]).map((x) => {
     const svg = logoSvg(x.type);
-    return svg ? `<span class="gm-pop-badge gm-has-pop" tabindex="0" aria-label="${escAttr(tipOf(x))}">${svg}<span class="gm-tip gm-tip--prot ptip" role="tooltip">${protTipInner(x)}</span></span>` : '';
+    return svg ? `<span class="gm-pop-badge gm-has-pop" tabindex="0" aria-label="${escapeHtml(tipOf(x))}">${svg}<span class="gm-tip gm-tip--prot ptip" role="tooltip">${protTipInner(x)}</span></span>` : '';
   }).join('');
 }
 // Même info-bulle sur la fiche, avec plus d'informations

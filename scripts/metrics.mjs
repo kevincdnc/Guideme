@@ -62,8 +62,8 @@ const m = {
     globales_window: count(jsTxt, /window\.__gm/g), proprietes_carte_privees: count(jsTxt, /\bm\.__\w+/g),
     lint,
   },
-  securite: { audit_npm_prod: audit, csp: fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8').includes('Content-Security-Policy') },
-  tests: { unitaires: walk(path.join(ROOT, 'src'), ['.test.js', '.test.jsx']).length + walk(path.join(ROOT, 'tests'), ['.test.js', '.test.mjs']).length },
+  securite: { audit_npm_prod: audit, csp: ['dist/index.html', 'index.html'].some((f) => fs.existsSync(path.join(ROOT, f)) && fs.readFileSync(path.join(ROOT, f), 'utf8').includes('Content-Security-Policy')) }, // CSP ajoutée au build (scripts/csp.mjs)
+  tests: { fichiers_de_tests: walk(path.join(ROOT, 'src'), ['.test.js', '.test.jsx']).length + walk(path.join(ROOT, 'tests'), ['.test.js', '.test.mjs']).length }, // nombre de tests : npm test
   poids_gzip_ko: assets.length ? {
     js_total: sum(assets.filter((f) => f.endsWith('.js'))), css_total: sum(assets.filter((f) => f.endsWith('.css'))),
     demarrage: sum(assets.filter((f) => /\/(main|boot)-[^/]*\.(js|css)$/.test(f))), hors_admin_js: sum(assets.filter((f) => f.endsWith('.js') && !/\/admin-/.test(f))),

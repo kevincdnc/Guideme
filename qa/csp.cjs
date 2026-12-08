@@ -1,0 +1,37 @@
+// Vérifie que la politique de sécurité (CSP) ne bloque rien : carte, fiche avec vidéo, photo en grand,
+// page fiche prérendue, sur ordinateur et téléphone. Échoue au premier blocage relevé.
+// Usage : npm run build && npx vite preview --port 4179 --strictPort, puis node qa/csp.cjs
+const { chromium, devices } = require('playwright');
+const BASE = process.env.QA_BASE || 'http://localhost:4179/Guideme/';
+
+(async () => {
+  const b = await chromium.launch();
+  const issues = [];
+  for (const [label, opts] of [['ordinateur', { viewport: { width: 1440, height: 900 } }], ['téléphone', devices['iPhone 13']]]) {
+    const c = await b.newContext(opts);
+    await c.addInitScript(() => { try { localStorage.setItem('guideme:started', '1'); localStorage.setItem('guideme:intro-seen', '1'); } catch (e) { /* */ } });
+    const q = await c.newPage();
+    q.on('console', (m) => { if (/Content Security Policy|Refused to/i.test(m.text())) issues.push(`${label} : ${m.text().slice(0, 220)}`); });
+    // (« turnstile » : erreur interne du lecteur Vimeo quand son anti-robot est injoignable, hors de notre page)
+    q.on('pageerror', (e) => { if (!/turnstile/.test(e.message)) issues.push(`${label} : erreur ${e.message}`); });
+    await q.goto(`${BASE}?snapshot=1`);
+    await q.waitForFunction(() => window.__gmMapReady, null, { timeout: 30000 });
+    await q.waitForTimeout(1500);
+    // fiche avec vidéo Vimeo, puis photo en grand
+    await q.goto(`${BASE}?snapshot=1#/lieu/ile-de-sein`);
+    await q.waitForTimeout(3000);
+    await q.evaluate(() => { const s = [...document.querySelectorAll('*')].find((x) => x.scrollHeight > x.clientHeight + 200 && /auto|scroll/.test(getComputedStyle(x).overflowY)); if (s) s.scrollTop = s.scrollHeight; });
+    await q.waitForTimeout(2000);
+    const frames = await q.evaluate(() => [...document.querySelectorAll('iframe')].map((f) => f.src));
+    if (label === 'ordinateur') console.log('lecteurs vidéo trouvés :', frames.length);
+    const img = q.locator('.guide img').first();
+    if (await img.count()) { await img.click({ force: true }).catch(() => {}); await q.waitForTimeout(800); }
+    // page fiche prérendue (référencement)
+    await q.goto(`${BASE}lieu/phare-ar-men/`);
+    await q.waitForTimeout(2500);
+    await c.close();
+  }
+  await b.close();
+  if (issues.length) { console.log('✗ CSP :\n  ' + [...new Set(issues)].join('\n  ')); process.exit(1); }
+  console.log('✓ CSP : aucun blocage (carte, fiche avec vidéo, photo, page fiche ; ordinateur et téléphone)');
+})();

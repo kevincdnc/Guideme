@@ -1,5 +1,6 @@
 import { createStore, useStore } from './store.js';
 import { storage } from './storage.js';
+import { cleanProgress } from './validate.js';
 
 // Progression du joueur : pépites visitées et to-do list.
 // Chaque coche garde sa date (« at ») et son état (« on »), même décochée : deux appareils pourront
@@ -17,7 +18,7 @@ function migrate() {
 
 function load() {
   const saved = storage.json(PROGRESS_KEY);
-  if (saved?.v === 1 && saved.visited && saved.todo) return saved;
+  if (saved?.v === 1 && saved.visited && saved.todo) return cleanProgress(saved);
   const data = migrate();
   storage.setJson(PROGRESS_KEY, data);
   return data;
@@ -69,8 +70,9 @@ export function useTodo() {
 // --- Comptes : fusion de deux progressions (cet appareil + le compte en ligne) ---
 // Pour chaque pépite, la coche la plus récente l'emporte ; une coche sans date (ancienne version) cède
 // devant une coche datée. Une coche présente d'un seul côté est gardée.
-export function mergeProgress(a, b) {
-  if (!b?.visited) return a;
+export function mergeProgress(a, remote) {
+  const b = cleanProgress(remote); // progression du compte : données extérieures, vérifiées
+  if (!b) return a;
   const merge = (x = {}, y = {}) => {
     const out = { ...x };
     for (const [id, m] of Object.entries(y)) {

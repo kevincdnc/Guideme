@@ -5,7 +5,7 @@ import { TYPE_ICONS } from '../../data/typeIcons.js';
 export const PIN_PATH = 'M22 53C22 53 3 37.5 3 22A19 19 0 1 1 41 22C41 37.5 22 53 22 53Z';
 export const LOCK = '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/>';
 export const CHECK_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
-export const esc = (t) => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
+export { escapeHtml as esc } from '../../lib/html.js';
 // Vignette légère (120 px) pour l'info-bulle
 export const thumbOf = (p) => sized(p.thumb || p.hero?.src || '', 500);
 
