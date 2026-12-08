@@ -83,14 +83,9 @@
   --white-a85: rgba(255, 255, 255, 0.85);
   --white-a95: rgba(255, 255, 255, 0.95);
   --success: var(--green-500); --error: var(--red-500); --error-soft: var(--red-50); --error-line: var(--red-200); --error-ink: var(--red-700);
-}
-/* ================= FIN PALETTE ================= */
-/* ==========================================================================
-   guideme.bzh — thème clair, contrasté, mobile d'abord.
-   Typographie : Inter (texte), Sora (logo et titres).
-   ========================================================================== */
 
-:root {
+
+  /* --- Tokens regroupés ici (anciennement déclarés plus bas dans le fichier) --- */
   /* Palette jaune unique (couleur principale var(--y-500) = --y-500) : tous les jaunes du site en sont issus */
 
   --y-300: var(--y-200);
@@ -129,7 +124,18 @@
   --safe-top: env(safe-area-inset-top, 0px);
   --safe-bottom: env(safe-area-inset-bottom, 0px);
   color-scheme: light;
+  --hermine: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 66 100'%3E%3Cpath d='M32.4 0L39.4 14.1L32.4 28.2L25.5 14.1Z'/%3E%3Cpath d='M0 32.4L14.1 25.5L28.2 32.4L14.1 39.4Z'/%3E%3Cpath d='M37 32.4L51.1 25.5L65.2 32.4L51.1 39.4Z'/%3E%3Cpath d='M32.8 37.5L54 82.5L43 79.5L32.7 100L22.3 79.5L11 82.5Z'/%3E%3C/svg%3E");
+  --flag-done: var(--green-500); --flag-done-soft: var(--green-50);
+  --flag-want: var(--y-500); --flag-want-soft: var(--y-50); --flag-want-ink: var(--y-900);
+  font-synthesis: none;
+  --brand-y: var(--y-500);
 }
+/* ================= FIN PALETTE ================= */
+/* ==========================================================================
+   guideme.bzh — thème clair, contrasté, mobile d'abord.
+   Typographie : Inter (texte), Sora (logo et titres).
+   ========================================================================== */
+
 
 * { box-sizing: border-box; }
 html, body, #root { height: 100%; margin: 0; }
@@ -603,9 +609,6 @@ img { display: block; max-width: 100%; }
   -webkit-mask: var(--hermine) center / contain no-repeat; mask: var(--hermine) center / contain no-repeat;
 }
 .sources h2::before { display: none; }
-:root {
-  --hermine: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 66 100'%3E%3Cpath d='M32.4 0L39.4 14.1L32.4 28.2L25.5 14.1Z'/%3E%3Cpath d='M0 32.4L14.1 25.5L28.2 32.4L14.1 39.4Z'/%3E%3Cpath d='M37 32.4L51.1 25.5L65.2 32.4L51.1 39.4Z'/%3E%3Cpath d='M32.8 37.5L54 82.5L43 79.5L32.7 100L22.3 79.5L11 82.5Z'/%3E%3C/svg%3E");
-}
 
 /* ---------- Barre de marque noire, pleine largeur ---------- */
 .brand-bar { display: flex; align-items: center; }
@@ -834,7 +837,6 @@ img { display: block; max-width: 100%; }
 }
 @media (hover: hover) { .gm-marker.is-available:hover .gm-pop-main, .gm-marker.is-available:hover .gm-pop-name { text-align: left; justify-content: flex-start; } }
 
-
 .tool-btn.is-open { background: var(--ink); color: var(--g-0); border-color: var(--ink); }
 .brand-bar { z-index: 5; }
 .brand-bar::before { content: ''; position: absolute; left: -10px; right: -10px; background: var(--bg); }
@@ -850,7 +852,6 @@ img { display: block; max-width: 100%; }
 .brand-bar { margin-top: var(--sp-12); }
 
 /* ---------- Drapeaux : gris = rien, orange = je veux y aller, vert = j'y suis allé ---------- */
-:root { --flag-done: var(--green-500); --flag-done-soft: var(--green-50); }
 .pc-flags { position: absolute; right: 8px; display: flex; flex-direction: column; }
 .pc-flag { position: relative; display: grid; place-items: center; color: var(--g-400); border: 1px solid var(--line); background: var(--g-0); transition: color .15s, background .15s, border-color .15s; }
 .pc-flag:hover { color: var(--ink-2); border-color: var(--line-2); }
@@ -894,7 +895,6 @@ img { display: block; max-width: 100%; }
 .profile-avatar .avatar-ph { color: var(--g-0); }
 
 /* ---------- Drapeaux : jaune « à visiter », vert « j'y suis allé » ---------- */
-:root { --flag-want: var(--y-500); --flag-want-soft: var(--y-50); --flag-want-ink: var(--y-900); }
 /* Animation : le drapeau se plante et ondule */
 @keyframes flagPlant { 0% { transform: translateY(5px) scale(.5) rotate(-18deg); opacity: .3; } 55% { transform: translateY(-2px) scale(1.15) rotate(6deg); opacity: 1; } 75% { transform: scale(.96) rotate(-3deg); } 100% { transform: none; } }
 .pc-flag.is-on svg, .gm-marker.is-visited .gm-pop-flag--done svg, .gm-marker.is-wanted .gm-pop-flag--want svg, .gm-marker.is-visited .gm-check svg { transform-origin: 25% 90%; animation: flagPlant .5s cubic-bezier(.3,1.5,.5,1); }
@@ -1108,34 +1108,19 @@ img { display: block; max-width: 100%; }
 .acc-edit:hover { background: var(--surface-2); }
 .acc-pencil { width: 16px; height: 16px; }
 .acc-body { flex: 1; overflow-y: auto; padding: var(--sp-32) var(--sp-48) var(--sp-64); }
-.acc-sec + .acc-row, .acc-row + .acc-row { margin-top: var(--sp-16); }
 .acc-sec-head { display: flex; align-items: center; gap: var(--sp-12); margin-bottom: var(--sp-16); }
 .acc-sec-head h2 { font-size: var(--fs-3xl); letter-spacing: var(--ls-tight); display: flex; align-items: center; gap: var(--sp-8); }
 .acc-sec-head h2 em { font-style: normal; font-family: var(--font); font-size: var(--fs-md); color: var(--ink-3); background: var(--g-0); border: 1px solid var(--line); padding: var(--sp-2) var(--sp-8); border-radius: var(--r-xs); }
 /* Bouton « Partager ma conquête » : noir, texte blanc */
 .acc-share-btn { margin-left: auto; display: inline-flex; align-items: center; gap: var(--sp-8); height: var(--tag-h); padding: 0 var(--sp-16); border-radius: var(--tag-r); background: var(--g-900); color: var(--g-0); font-size: var(--tag-fs); font-weight: var(--fw-semibold); }
 .acc-share-btn:hover { background: var(--g-700); }
-.acc-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--sp-16); }
-.acc-row--even { align-items: start; }
-.acc-card { padding: var(--sp-24); border-radius: var(--r-md); background: var(--g-0); border: 1px solid var(--line); }
-.acc-card-head { display: flex; align-items: baseline; justify-content: space-between; gap: var(--sp-8); margin-bottom: var(--sp-16); }
-.acc-card-head h3 { font-size: var(--fs-xl); letter-spacing: var(--ls-tight); }
-.acc-card-head small { display: inline-flex; align-items: center; gap: var(--sp-6); font-size: var(--fs-md); color: var(--ink-3); }
 .acc-legend { width: 12px; height: 12px; border-radius: 50%; background: var(--green-500); border: 2px solid var(--g-0); outline: 1px solid var(--green-500); }
-/* Tuiles de statistiques : dégradé discret comme les records de la fiche (.uniq-item::before) */
-.acc-tiles4 { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-12); }
 .acc-tile { --t1: var(--g-200); --t2: var(--g-100); --glow: var(--g-0); position: relative; isolation: isolate; overflow: hidden; display: flex; flex-direction: column; gap: var(--sp-4); padding: var(--sp-20); border-radius: var(--r-md); border: 1px solid color-mix(in srgb, var(--t1) 60%, transparent); color: var(--ink); min-height: 172px; }
 .acc-tile::before { content: ''; position: absolute; inset: 0; z-index: -1;
   background: radial-gradient(120% 140% at 100% 0%, color-mix(in srgb, var(--glow) 55%, transparent) 0%, transparent 55%), linear-gradient(135deg, var(--g-0) 0%, var(--t2) 100%); }
 .acc-tile i { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; margin-bottom: auto; }
 .acc-tile b { margin-top: var(--sp-16); font-family: var(--font-title); font-size: var(--fs-6xl); line-height: var(--lh-none); letter-spacing: var(--ls-tight); }
 .acc-tile small { font-size: var(--fs-base); line-height: var(--lh-snug); color: var(--ink-2); }
-.acc-tile-flag { width: 52px; height: 36px; object-fit: contain; object-position: left center; margin-bottom: auto; }
-/* 1 · Finistère : bleu et jaune du drapeau */
-.acc-tile--main { --t1: var(--blue-500); --t2: var(--blue-100); --glow: var(--y-500); }
-.acc-tile--main b { color: var(--blue-700); }
-.acc-tile--main .acc-meter { flex: none; background: var(--white-a60); margin-top: var(--sp-12); }
-.acc-tile--main .acc-meter > span { background: linear-gradient(90deg, var(--blue-500), var(--y-500)); }
 /* 2 · visitées : vert */
 .acc-tile--done { --t1: var(--green-400); --t2: var(--green-50); --glow: var(--green-100); }
 .acc-tile--done i { background: var(--flag-done); color: var(--g-0); }
@@ -1156,28 +1141,11 @@ img { display: block; max-width: 100%; }
 .acc-map { display: block; width: 100%; flex: 1; min-height: 300px; border-radius: var(--r-sm); background: var(--blue-100); }
 .acc-map-dot { fill: var(--g-0); stroke: var(--g-400); stroke-width: 3; }
 .acc-map-dot.is-on { fill: var(--green-500); stroke: var(--g-0); stroke-width: 5; }
-/* Anneaux par type (plus grands que dans la popup de progression) */
-.acc-types { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--sp-24) var(--sp-12); }
-.acc-types li { display: flex; flex-direction: column; align-items: center; text-align: center; gap: var(--sp-4); }
-.acc-types li > span:not(.acc-ring) { margin-top: var(--sp-8); font-size: var(--fs-base); font-weight: var(--fw-semibold); }
-.acc-types b { font-family: var(--font-title); font-size: var(--fs-lg); }
-.acc-types small { font-size: var(--fs-sm); color: var(--ink-3); }
 .acc-ring { position: relative; display: grid; place-items: center; }
 .acc-ring svg { position: absolute; inset: 0; }
 .acc-ring-track { stroke: var(--g-100); }
 .acc-ring-arc { stroke: var(--green-500); }
 .acc-ring-in { position: relative; display: grid; place-items: center; }
-/* Territoires : Léon / Cornouaille, lignes aérées */
-.acc-terr-group + .acc-terr-group { margin-top: var(--sp-24); padding-top: var(--sp-24); border-top: 1px solid var(--line); }
-.acc-terr-head { display: flex; align-items: center; gap: var(--sp-12); padding-bottom: var(--sp-12); }
-.acc-terr-head strong { font-family: var(--font-title); font-size: var(--fs-xl); }
-.acc-terr-head small { font-size: var(--fs-md); color: var(--ink-3); }
-.acc-terr-head b { margin-left: auto; font-family: var(--font-title); font-size: var(--fs-lg); }
-.acc-terr ul { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--sp-16); }
-.acc-terr li { display: grid; grid-template-columns: 28px 140px 1fr 44px; align-items: center; gap: var(--sp-12); padding: var(--sp-4) 0; font-size: var(--fs-base); }
-.acc-terr li b { text-align: right; font-family: var(--font-title); font-size: var(--fs-md); }
-.acc-terr-name { display: flex; flex-direction: column; line-height: var(--lh-tight); }
-.acc-terr-name small { font-size: var(--fs-sm); color: var(--ink-3); }
 .acc-flag { display: grid; place-items: center; width: 28px; height: 20px; }
 .acc-flag img { width: 100%; height: 100%; object-fit: contain; }
 .acc-flag--lg { width: 40px; height: 28px; }
@@ -1229,25 +1197,22 @@ img { display: block; max-width: 100%; }
   .acc-edit { padding: 0 var(--sp-12); }
   .acc-body { padding: var(--sp-24) var(--sp-16) calc(var(--sp-48) + env(safe-area-inset-bottom)); }
   .acc-sec-head h2 { font-size: var(--fs-2xl); }
-  .acc-row { grid-template-columns: 1fr; }
   .acc-tile { min-height: 148px; padding: var(--sp-16); }
   .acc-tile b { font-size: var(--fs-5xl); }
   .acc-map { min-height: 0; aspect-ratio: 1200 / 1090; }
-  .acc-terr li { grid-template-columns: 28px 112px 1fr 40px; }
   .acc-grid { grid-template-columns: 1fr 1fr; gap: var(--sp-20) var(--sp-12); }
   .acc-grid strong { font-size: var(--fs-lg); }
   .share { place-items: end center; }
   .share-box { width: 100%; max-height: 92%; border-radius: var(--r-lg) var(--r-lg) 0 0; padding-bottom: calc(var(--sp-16) + env(safe-area-inset-bottom)); }
 }
 @media (max-width: 440px) { .acc-tabs button em { display: none; } .acc-tabs button { gap: var(--sp-4); } }
-@media (max-width: 380px) { .acc-edit .seg-short { display: none; } .acc-terr li { grid-template-columns: 24px 96px 1fr 38px; } }
+@media (max-width: 380px) { .acc-edit .seg-short { display: none; } }
 .profile-id > span:nth-child(2) { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
 .profile-id { display: flex; align-items: center; gap: var(--sp-12); }
 
 /* ---------- Tampon « Breizh validé » (lieux visités) ---------- */
 .pc-stamp { position: absolute; top: 50%; color: var(--green-700); pointer-events: none; mix-blend-mode: multiply; }
 .pc-stamp svg { width: 100%; height: 100%; display: block; }
-
 
 .pc-flag--done.is-on svg { animation: checkPop .45s cubic-bezier(.3,1.8,.5,1); }
 @keyframes checkPop { 0% { transform: scale(.2) rotate(-40deg); } 60% { transform: scale(1.3) rotate(6deg); } 100% { transform: none; } }
@@ -1533,7 +1498,6 @@ img { display: block; max-width: 100%; }
 .brand-bar .profile-btn:hover .avatar-ph, .brand-bar .profile-btn.is-open .avatar-ph { color: var(--g-300); }
 
 /* ---------- Typographie unifiée : Mochiy Pop One (une seule graisse) + Inter ---------- */
-:root { font-synthesis: none; }
 /* Compteurs et chiffres de jeu */
 .keyfig dt, .lh-id-big dd, .progress-pct, .topbar .progress-pct, .progress-pct small { font-family: var(--font-brand) !important; font-weight: var(--fw-regular) !important; letter-spacing: 0 !important; }
 /* Mobile : même bloc de progression que sur desktop */
@@ -1688,7 +1652,6 @@ h1, h2, h3, h4, .gm-pop-name, .funfact strong, .lh-id-name { letter-spacing: var
 @media (max-width: 899px) { .compass { width: 32px; height: 32px; } }
 .tool-group > .tool-btn, .tool-group .map-settings > .tool-btn { background: transparent !important; }
 
-
 /* ---------- Contrôles de carte : retour au blanc, boussole blanche ---------- */
 .tool-group { background: var(--g-0) !important; box-shadow: 0 1px 4px var(--ink-a14), 0 0 0 1px var(--ink-a4) !important; }
 .tool-group > .tool-btn, .tool-group .map-settings > .tool-btn { color: var(--g-500) !important; }
@@ -1722,7 +1685,6 @@ h1, h2, h3, h4, .gm-pop-name, .funfact strong, .lh-id-name { letter-spacing: var
 
 .progress-outline-value { filter: none; }
 
-
 /* ---------- Cartes de lieux v3 ---------- */
 /* Photo 78 px ; les deux cases occupent toute la hauteur utile */
 .place-card .pc-thumb, .place-card .pc-thumb img { width: 78px !important; height: 78px !important; flex-basis: 78px !important; border-radius: var(--r-xs) !important; }
@@ -1735,7 +1697,6 @@ h1, h2, h3, h4, .gm-pop-name, .funfact strong, .lh-id-name { letter-spacing: var
 
 /* Tampon : plus grand, plus discret */
 .pc-stamp { width: 77px !important; height: 45px !important; margin-top: calc(var(--sp-20) * -1) !important; right: 54px !important; opacity: .8 !important; }
-
 
 .place-card .pc-flags { position: absolute; top: 7px !important; bottom: 7px !important; right: 8px; transform: none !important; justify-content: space-between !important; gap: 0 !important; }
 .place-card.is-visited .pc-flags { justify-content: center !important; }
@@ -1823,10 +1784,7 @@ h1, h2, h3, h4, .gm-pop-name, .funfact strong, .lh-id-name { letter-spacing: var
 .place-card .pc-flag.is-on svg { animation: checkSnap .22s cubic-bezier(.2,.9,.3,1.25) both !important; transform-origin: 50% 50%; }
 @keyframes checkSnap { from { transform: scale(.4); opacity: 0; } to { transform: none; opacity: 1; } }
 
-
-
 .pc-stamp, .pc-flag { will-change: transform; }
-
 
 /* Menu « + » des catégories : s'ouvre à droite sur la carte, aligné sur la barre noire (comme compte et progression) */
 @media (min-width: 900px) {
@@ -1847,8 +1805,6 @@ h1, h2, h3, h4, .gm-pop-name, .funfact strong, .lh-id-name { letter-spacing: var
 .place-card:has(.pc-stamp.is-new) .pc-flag--done.is-on .pc-check-draw path { stroke-dasharray: 1; stroke-dashoffset: 1; animation: todoDraw .24s cubic-bezier(.4,0,.2,1) .1s forwards; }
 @keyframes todoRound { 0% { transform: scale(1); } 45% { transform: scale(.86); } 100% { transform: scale(1); } }
 @keyframes todoDraw { to { stroke-dashoffset: 0; } }
-
-
 
 /* ---------- Indicateur de zoom ---------- */
 .zoom-chip { position: absolute; z-index: 5; top: 12px; display: inline-flex; align-items: center; height: 32px; border-radius: var(--r-sm);
@@ -3661,9 +3617,6 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
     position: fixed !important; top: calc(16px + env(safe-area-inset-top, 0px)) !important; bottom: calc(16px + env(safe-area-inset-bottom, 0px)) !important;
     left: 16px !important; right: 16px !important; width: auto !important; height: auto !important; max-height: none !important; overflow-y: auto !important; z-index: 90 !important; }
 }
-@media (max-width: 899px) {
-  
-}
 
 /* Mobile : la carte sélectionnée se cale à gauche, alignée sur le premier tag (et non au centre) */
 @media (max-width: 899px) {
@@ -3928,7 +3881,6 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
 @media (prefers-reduced-motion: reduce) { .cheer { animation: none; } }
 .cheer { width: max-content; min-width: 260px; }
 .cheer > span:last-child { min-width: 0; }
-
 
 /* =====================================================================
    Page Filtrer (retours Figma) et ligne du panneau
@@ -4214,7 +4166,6 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
 }
 /* Un seul jaune de marque pour les textes mis en avant (médailles, « Effacer les filtres »…) : celui du logo,
    un peu plus orangé pour rester lisible sur fond clair */
-:root { --brand-y: var(--y-500); }
 .pc-records, .pc-records svg, .rail-wrap .rail .place-card .pc-records { color: var(--brand-y) !important; }
 .pc-records svg { fill: var(--brand-y) !important; stroke: var(--brand-y) !important; }
 .mf-clear { color: var(--brand-y) !important; text-decoration-color: var(--brand-y) !important; }
@@ -4510,7 +4461,7 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
   .mfilters--panel .mf-clear:not(:disabled):hover { text-decoration-color: currentColor !important; }
   .mfilters--panel .mf-clear:disabled { color: var(--g-400) !important; text-decoration: none; opacity: 1; }
   /* Retour à l'accueil de la colonne : apparition douce, sans saut */
-  .sidebar > .side-hero, .sidebar > .side-head, .sidebar > .side-actives, .sidebar > .sidebar-list, .sidebar > .sidebar-scroll { animation: sideIn .32s cubic-bezier(.2,.8,.2,1) both; }
+  .sidebar > .side-hero, .sidebar > .side-head, .sidebar > .side-actives, .sidebar > .sidebar-list { animation: sideIn .32s cubic-bezier(.2,.8,.2,1) both; }
   @keyframes sideIn { from { opacity: 0; transform: translateY(6px); } }
 }
 @media (min-width: 900px) and (prefers-reduced-motion: reduce) { .sidebar > * { animation: none !important; } }
@@ -4703,7 +4654,6 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
   .map-veil span { display: none; }
 }
 
-
 /* ---------- Accueil : 3 étapes de même hauteur (Explore · Dévoile · Coche + objectif 100 % en discret) ----------
    Toutes les illustrations ont la même hauteur (--wl-ill-h) : les textes partent au même niveau ; la carte 1 a moins
    de marge en haut et une hauteur plus grande d'autant, pour l'agrandir sans décaler son texte. */
@@ -4895,7 +4845,6 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
   background: radial-gradient(90% 70% at 100% 0%, var(--y-100) 0%, transparent 60%), radial-gradient(90% 80% at 0% 100%, var(--blue-100) 0%, transparent 65%), linear-gradient(160deg, var(--blue-50) 0%, var(--g-0) 50%, var(--y-50) 100%); }
 .acc-hero-herm { position: absolute; inset: 0; z-index: -1; display: grid; grid-template-columns: repeat(6, 1fr); place-items: center; padding: var(--sp-16); color: var(--blue-900); opacity: .05; }
 .acc-kicker { font-size: var(--fs-xs); font-weight: var(--fw-bold); letter-spacing: var(--ls-caps); text-transform: uppercase; color: var(--blue-700); }
-.acc-hero-main { display: flex; align-items: center; gap: var(--sp-24); }
 .acc-hero .acc-ring { flex: none; filter: drop-shadow(0 8px 20px var(--ink-a8)); }
 .acc-hero .acc-ring-track { stroke: var(--g-0); }
 .acc-hero .acc-ring-arc { stroke: var(--blue-500); }
@@ -4910,9 +4859,6 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
 .acc-defi { margin-top: var(--sp-12); display: inline-flex; align-items: center; gap: var(--sp-8); height: var(--tag-h); padding: 0 var(--sp-20); border-radius: var(--tag-r); background: var(--blue-500); color: var(--g-0); font-size: var(--tag-fs); font-weight: var(--fw-bold); box-shadow: var(--shadow-md); transition: background .15s, transform .15s; }
 .acc-defi:hover { background: var(--blue-600); transform: translateY(-1px); }
 .acc-hero .geo-vs { margin: auto 0 0; }
-.geo-vs--light { background: var(--white-a85); border: 1px solid var(--line); color: var(--ink); }
-.geo-vs--light .geo-vs-side small { color: var(--ink-3); }
-.geo-vs--light .geo-vs-cap { color: var(--ink-3); }
 .acc-mapcard { position: relative; overflow: hidden; border-radius: var(--r-lg); border: 1px solid var(--line); background: var(--blue-100); padding: 0; min-height: 300px; }
 .acc-mapcard .acc-map { position: absolute; inset: 0; width: 100%; height: 100%; min-height: 0; border-radius: 0; }
 .acc-map-chip { position: absolute; right: var(--sp-12); bottom: var(--sp-12); display: inline-flex; align-items: center; gap: var(--sp-8); height: 32px; padding: 0 var(--sp-12); border-radius: var(--r-sm); background: var(--white-a95); box-shadow: var(--shadow-sm); font-size: var(--fs-md); font-weight: var(--fw-semibold); }
@@ -4946,7 +4892,6 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
 @media (max-width: 899px) {
   .acc-bento { grid-template-columns: 1fr; grid-template-rows: none; }
   .acc-hero { grid-row: auto; padding: var(--sp-20); gap: var(--sp-16); }
-  .acc-hero-main { gap: var(--sp-16); }
   .acc-hero .acc-ring { width: 132px !important; height: 132px !important; }
   .acc-hero .acc-ring svg { width: 132px; height: 132px; }
   .acc-hero-flag { width: 36px; height: 24px; }
@@ -4969,13 +4914,11 @@ details.sources[open] > summary { margin-bottom: var(--sp-8); }
 }
 .geo-vs-side small, .acc-defi { white-space: nowrap; }
 @media (max-width: 899px) {
-  .acc-hero-main { flex-direction: column; text-align: center; }
   .acc-hero-txt { align-items: center; }
   .acc-hero .acc-ring { width: 160px !important; height: 160px !important; }
   .acc-hero .acc-ring svg { width: 160px; height: 160px; }
   .acc-kicker { text-align: center; }
 }
-@media (max-width: 440px) { .geo-vs--light .geo-vs-n { display: none; } }
 
 /* Ma conquête v2 : bloc Finistère épuré (centré, grande hermine), tampons par famille Léon / Cornouaille */
 .acc-hero { align-items: center; justify-content: center; text-align: center; gap: var(--sp-16); padding: var(--sp-32);
