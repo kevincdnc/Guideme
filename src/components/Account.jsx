@@ -9,7 +9,7 @@ import { PLACES, TAGS, GRANDS_PAYS, getPlace } from '../data/placesLight.js';
 import { sized } from '../lib/img.js';
 import { ACCOUNT_MAP_WIDE, mapPoint } from '../lib/accountMap.js';
 import { renderShareImage, SHARE_FORMATS } from '../lib/shareImage.js';
-import { isDev, usePref, setPref, onChange, useAuth, signOut, AUTH_CONFIGURED } from '../state/index.js';
+import { isDev, usePref, setPref, onChange, useAuth, signOut, deleteAccount, authError, AUTH_CONFIGURED } from '../state/index.js';
 import Ring from './Ring.jsx';
 const Auth = lazy(() => import('./Auth.jsx'));
 
@@ -30,6 +30,11 @@ function Settings({ geoOn, onGeo }) {
   const { status, user } = useAuth();
   const accounts = AUTH_CONFIGURED || isDev();
   const [signIn, setSignIn] = useState(false);
+  const [delErr, setDelErr] = useState('');
+  const removeAccount = async () => {
+    if (!window.confirm(`Supprimer définitivement ton compte GuideMe (${user.email}) et la progression enregistrée dessus ?`)) return;
+    try { setDelErr(''); await deleteAccount(); } catch (e) { setDelErr(authError(e)); }
+  };
   return (
     <section className="acc-sec">
       <div className="acc-sec-head"><h2>Réglages</h2></div>
@@ -44,7 +49,15 @@ function Settings({ geoOn, onGeo }) {
           <li>
             <span className="acc-set-ico"><Icon name="user" size={18} /></span>
             <span className="acc-set-txt"><strong>Mon compte GuideMe</strong><small>Connecté avec <b>{user.email}</b>. Tes pépites visitées et ta to-do list te suivent sur tous tes appareils.</small></span>
-            <button className="acc-partage" data-track="partager-conquete" onClick={() => signOut()}>Se déconnecter</button>
+            <button className="acc-partage" onClick={() => signOut()}>Se déconnecter</button>
+          </li>
+        ) : null}
+        {status === 'signed' ? (
+          <li>
+            <span className="acc-set-ico"><Icon name="warn" size={18} /></span>
+            <span className="acc-set-txt"><strong>Supprimer mon compte</strong><small>Efface définitivement ton compte et la progression enregistrée dessus. Ce qui est déjà sur cet appareil y reste.</small>
+              {delErr && <em role="alert">{delErr}</em>}</span>
+            <button className="acc-partage" onClick={removeAccount}>Supprimer</button>
           </li>
         ) : (
           <li>
@@ -53,6 +66,11 @@ function Settings({ geoOn, onGeo }) {
             {accounts && <button className="acc-defi acc-set-btn" onClick={() => setSignIn(true)}>Se connecter</button>}
           </li>
         )}
+        <li>
+          <span className="acc-set-ico"><Icon name="info" size={18} /></span>
+          <span className="acc-set-txt"><strong>Confidentialité</strong><small>Les données gardées par GuideMe, pourquoi, combien de temps, et tes droits.</small></span>
+          <a className="acc-partage" href={`${import.meta.env.BASE_URL}confidentialite/`} target="_blank" rel="noreferrer">Lire</a>
+        </li>
         {isDev() && (
           <li className="acc-set-dev">
             <span className="acc-set-ico"><Icon name="gear" size={18} /></span>

@@ -31,6 +31,12 @@ export function create(url, key) {
       return toUser(data.user);
     },
     async signOut() { await sb.auth.signOut(); },
+    // Suppression définitive du compte et de son profil (fonction delete_my_account, supabase/schema.sql)
+    async deleteAccount() {
+      const { error } = await sb.rpc('delete_my_account');
+      if (error) throw error;
+      await sb.auth.signOut({ scope: 'local' });
+    },
     // Profil du joueur (progression, prénom) : une ligne par compte, protégée par les règles d'accès de la base
     async load(id) {
       const { data, error } = await sb.from('profiles').select('name, progress').eq('id', id).maybeSingle();

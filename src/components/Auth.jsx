@@ -6,6 +6,8 @@ import Icon from './Icon.jsx';
 import { signInWithGoogle, sendCode, verifyCode, authError, useAuth, usePref, setPref, isDev } from '../state/index.js';
 
 const BASE = import.meta.env.BASE_URL;
+// Connexion par code e-mail : seulement quand l'envoi d'e-mails est branché (SMTP, docs/comptes.md) ou en mode test
+const EMAIL_LOGIN = isDev() || import.meta.env.VITE_AUTH_EMAIL === '1';
 const EMAIL = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
 
 export default function Auth({ onClose, onGuest }) {
@@ -55,13 +57,18 @@ export default function Auth({ onClose, onGuest }) {
               <h2 id="auth-title">Garde ta conquête du Penn&#8209;ar&#8209;Bed</h2>
               <p>Connecte-toi pour retrouver tes pépites visitées et ta to-do sur tous tes appareils.</p>
               <button className="auth-google" data-track="connexion-google" onClick={google} disabled={busy}><img src={`${BASE}icons/google.svg`} alt="" width="18" height="18" />Continuer avec Google</button>
-              <div className="auth-or"><span>ou</span></div>
-              <form onSubmit={askCode} noValidate>
-                <label className="auth-label" htmlFor="auth-email">Ton e-mail</label>
-                <input id="auth-email" className="auth-input" type="email" inputMode="email" autoComplete="email" placeholder="anne@gmail.com" value={email} onChange={(e) => { setEmail(e.target.value); setErr(''); }} />
-                <button className="geo-btn geo-btn--go auth-submit" data-track="connexion-email" disabled={busy}><Icon name="mail" size={16} />Recevoir mon code</button>
-              </form>
-              <p className="auth-note">Pas de mot de passe : on t'envoie un code à 6 chiffres. Nouveau ? Ton compte est créé au passage.</p>
+              {EMAIL_LOGIN && (
+                <>
+                  <div className="auth-or"><span>ou</span></div>
+                  <form onSubmit={askCode} noValidate>
+                    <label className="auth-label" htmlFor="auth-email">Ton e-mail</label>
+                    <input id="auth-email" className="auth-input" type="email" inputMode="email" autoComplete="email" placeholder="anne@gmail.com" value={email} onChange={(e) => { setEmail(e.target.value); setErr(''); }} />
+                    <button className="geo-btn geo-btn--go auth-submit" data-track="connexion-email" disabled={busy}><Icon name="mail" size={16} />Recevoir mon code</button>
+                  </form>
+                  <p className="auth-note">Pas de mot de passe : on t'envoie un code à 6 chiffres. Nouveau ? Ton compte est créé au passage.</p>
+                </>
+              )}
+              <p className="auth-note">Ce que deviennent tes données : <a href={`${BASE}confidentialite/`} target="_blank" rel="noreferrer">confidentialité</a>.</p>
             </>
           )}
           {step === 'code' && (

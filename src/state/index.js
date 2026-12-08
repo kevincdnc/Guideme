@@ -3,5 +3,5 @@ export { useVisited, useTodo, toggleVisited, toggleTodo, progress } from './prog
 export { prefs, setPref, usePref, initialsOf, consumeIntro, isDev } from './prefs.js';
 export { app, setApp, useApp, when, onChange, closeMapPops } from './app.js';
 export { storage, useAdapter } from './storage.js';
-export { auth, useAuth, initAuth, signInWithGoogle, sendCode, verifyCode, signOut, authError, AUTH_CONFIGURED } from './auth.js';
+export { auth, useAuth, initAuth, signInWithGoogle, sendCode, verifyCode, signOut, deleteAccount, authError, AUTH_CONFIGURED } from './auth.js';
 import './sync.js';

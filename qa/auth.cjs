@@ -48,6 +48,12 @@ const SHOT = process.env.QA_SHOTS; // dossier où enregistrer les captures des �
     await q.waitForTimeout(500);
     const vis = await q.evaluate(() => Object.entries(JSON.parse(localStorage.getItem('guideme:progress')).visited).filter(([, m]) => m.on).map(([id]) => id).sort().join());
     ok('reconnexion : progression fusionnée', vis === 'locronan,quimper', vis);
+    // suppression du compte (Réglages) : le compte disparaît, la progression de l'appareil reste
+    q.once('dialog', (d) => d.accept());
+    await q.getByRole('button', { name: 'Supprimer', exact: true }).click(); await q.waitForTimeout(600);
+    const gone = await q.evaluate(() => !JSON.parse(localStorage.getItem('guideme:demo-profiles') || '{}')['demo-anne@exemple.bzh']);
+    ok('compte supprimé', gone && (await q.textContent('.acc-settings')).includes('Se connecter'));
+    ok('Réglages : lien Confidentialité', !!(await q.$('.acc-settings a[href$="confidentialite/"]')));
     ok('aucune erreur JavaScript', !errs.length, errs.join(' | '));
     await c.close();
   }

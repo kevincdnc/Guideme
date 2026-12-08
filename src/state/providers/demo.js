@@ -18,6 +18,7 @@ export function create() {
       const u = { id: `demo-${email}`, email, name: '', avatar: '' }; set(u); return u;
     },
     async signOut() { set(null); },
+    async deleteAccount() { const u = read(KEY, null); const db = read(DB, {}); if (u) delete db[u.id]; localStorage.setItem(DB, JSON.stringify(db)); set(null); },
     async load(id) { return read(DB, {})[id] || null; },
     async save(id, row) { const db = read(DB, {}); db[id] = { ...db[id], ...row }; localStorage.setItem(DB, JSON.stringify(db)); },
   };

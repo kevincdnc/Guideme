@@ -37,6 +37,7 @@ jobs:
           # Comptes (docs/comptes.md) : sans ces variables, les comptes restent fermés
           VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
           VITE_SUPABASE_ANON_KEY: ${{ vars.VITE_SUPABASE_ANON_KEY }}
+          VITE_AUTH_EMAIL: ${{ vars.VITE_AUTH_EMAIL }}
       # ---- Contrôles avant mise en ligne : un échec bloque le déploiement ----
       # (le build a déjà vérifié le design system, le lint et les tests unitaires : voir « prebuild »)
       # Dépendances de production : aucune faille élevée ou critique

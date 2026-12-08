@@ -22,6 +22,16 @@ create policy "Lire mon profil" on public.profiles for select using (auth.uid() 
 create policy "Créer mon profil" on public.profiles for insert with check (auth.uid() = id);
 create policy "Modifier mon profil" on public.profiles for update using (auth.uid() = id) with check (auth.uid() = id);
 
+-- Supprimer mon compte (Mon compte › Réglages, droit à l'effacement) : le compte et son profil disparaissent
+create or replace function public.delete_my_account() returns void
+language plpgsql security definer set search_path = public as $$
+begin
+  if auth.uid() is null then raise exception 'not_signed'; end if;
+  delete from auth.users where id = auth.uid(); -- le profil suit (on delete cascade)
+end $$;
+revoke all on function public.delete_my_account() from public, anon;
+grant execute on function public.delete_my_account() to authenticated;
+
 -- =====================================================================================
 -- 2. Mesure d'audience (onglet App › Statistiques du Studio)
 -- Respect de la vie privée (mesure exemptée de consentement, recommandations CNIL) :

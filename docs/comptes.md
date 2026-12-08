@@ -44,3 +44,8 @@ Le déploiement suivant ouvre les comptes. En local, ces deux lignes vont dans u
 - **Lecture** : le Studio se connecte avec Google et appelle `admin_stats()`, réservé aux adresses de la table `admins` (étape 1). La page `https://guideme.bzh/admin/` est couverte par la Redirect URL `https://guideme.bzh/**` (étape 3).
 - **Sans Supabase** : le bouton « Voir avec des données d'exemple » montre le tableau de bord avec des chiffres fictifs.
 - **Nouveau bouton à suivre** : ajouter `data-track="mon-bouton"` sur l'élément, et son libellé lisible dans `LABELS` (`src/admin/AppStats.jsx`).
+
+## Confidentialité et suppression de compte
+- Page publique : `https://guideme.bzh/confidentialite/` (générée par `scripts/prerender.mjs`), à indiquer dans Google Cloud › Branding. À mettre à jour si un nouveau service externe est ajouté (envoi d'e-mails Brevo…).
+- « Supprimer mon compte » (Mon compte › Réglages) appelle `delete_my_account()` : après toute mise à jour de `supabase/schema.sql`, le recoller dans SQL Editor et lancer **Run**.
+- Connexion par code e-mail : masquée tant que l'envoi d'e-mails (SMTP) n'est pas branché. Une fois Brevo branché et le modèle d'e-mail modifié (étape 2), ajouter la variable GitHub `VITE_AUTH_EMAIL` = `1`.

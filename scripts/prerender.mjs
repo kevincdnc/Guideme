@@ -251,6 +251,72 @@ export default function prerender({ base, site }) {
         sitemap.unshift({ url: site, lastmod: gitDate('src/data/places'), images: [] });
       }
 
+      // ---------- Confidentialité et mentions légales (lien demandé par Google pour la connexion) ----------
+      {
+        const url = `${site}confidentialite/`;
+        const title = `Confidentialité et mentions légales | ${BRAND}`;
+        const desc = 'Les données gardées par GuideMe.bzh (compte, progression, mesure d\'audience sans cookie), pourquoi, combien de temps, et comment exercer tes droits.';
+        const mail = '<a href="mailto:contact@guideme.bzh">contact@guideme.bzh</a>';
+        const body = `<header class="seo-top"><a class="seo-brand" href="${base}">GuideMe<span>.bzh</span></a><a class="seo-map" href="${base}">Voir la carte</a></header>
+  <article class="seo-article">
+    <h1>Confidentialité</h1>
+    <p><em>Mise à jour : 8 décembre 2026</em></p>
+    <p>En bref : GuideMe.bzh garde le moins de données possible, n'affiche pas de publicité et ne vend ni ne partage tes données. Sans compte, ta progression reste sur ton appareil.</p>
+
+    <h2>Qui est responsable</h2>
+    <p>Kevin Cudennec, éditeur de GuideMe.bzh (pour la société GuideMe.bzh, en cours de création). Contact : ${mail}.</p>
+
+    <h2>Sans compte</h2>
+    <p>Tes pépites visitées, ta to-do list et tes réglages (prénom, affichage de ta position…) sont enregistrés dans ton navigateur (stockage local), sur ton appareil. Ils ne sont pas envoyés à GuideMe. Ta position, si tu l'actives, sert seulement à te placer sur la carte : elle n'est ni enregistrée ni transmise.</p>
+
+    <h2>Avec un compte</h2>
+    <ul>
+      <li><strong>Données gardées</strong> : ton adresse e-mail, ton prénom, et si tu te connectes avec Google, ton nom et ta photo de profil transmis par Google ; ta progression (pépites cochées « visité » ou « to-do », avec leur date).</li>
+      <li><strong>Pourquoi</strong> : te connecter et retrouver ta progression sur tous tes appareils (fonctionnement du service que tu demandes).</li>
+      <li><strong>Combien de temps</strong> : tant que ton compte existe. Quand tu le supprimes, ton compte et ta progression sont effacés aussitôt.</li>
+      <li><strong>Où</strong> : chez Supabase, qui héberge les comptes de GuideMe dans un centre de données de l'Union européenne.</li>
+    </ul>
+
+    <h2>Connexion avec Google</h2>
+    <p>Si tu choisis « Continuer avec Google », Google te demande ton accord puis transmet à GuideMe ton nom, ton adresse e-mail et ta photo de profil. GuideMe ne reçoit pas ton mot de passe et n'a accès à rien d'autre dans ton compte Google. La façon dont Google traite tes données est décrite dans ses <a href="https://policies.google.com/privacy?hl=fr" rel="noreferrer">règles de confidentialité</a>.</p>
+
+    <h2>Mesure d'audience</h2>
+    <p>Pour savoir quelles pages et quelles pépites intéressent, et d'où viennent les visiteurs, GuideMe compte les visites avec son propre outil, conçu pour respecter les conditions d'exemption de consentement de la CNIL :</p>
+    <ul>
+      <li>pas de cookie, pas d'adresse IP, pas d'e-mail ni de nom ;</li>
+      <li>ton navigateur tire au hasard un identifiant, que GuideMe ne garde que sous forme d'empreinte ; le pays est estimé d'après le fuseau horaire ; de la page d'où tu viens, seul le nom du site est gardé (ex. instagram.com) ;</li>
+      <li>sont comptés : les pages vues, les fiches ouvertes, les pépites cochées, les clics sur quelques boutons, le type d'appareil (mobile, tablette, ordinateur) ;</li>
+      <li>ces chiffres servent uniquement à des statistiques, ne sont jamais croisés avec un compte ni transmis à qui que ce soit, et sont supprimés au bout de 25 mois.</li>
+    </ul>
+    <p>Tu peux t'y opposer sur cet appareil : <button type="button" class="seo-map" id="gm-optout">Ne plus compter mes visites</button></p>
+
+    <h2>Services extérieurs</h2>
+    <p>Pour afficher certains contenus, ton navigateur se connecte directement à d'autres services, qui reçoivent alors ton adresse IP comme pour tout site web :</p>
+    <ul>
+      <li><strong>Hébergement du site</strong> : GitHub Pages (GitHub, Inc., États-Unis).</li>
+      <li><strong>Carte</strong> : fonds de carte OpenFreeMap, relief Amazon Web Services.</li>
+      <li><strong>Photos</strong> : Wikimedia Commons et fonds d'archives, cités sous chaque photo.</li>
+      <li><strong>Vidéos</strong> : lecteurs officiels de YouTube (mode sans cookie), Vimeo, Dailymotion ou Facebook. La plupart ne se chargent que lorsque tu lances la vidéo ; les films d'archives Vimeo s'affichent avec la fiche.</li>
+    </ul>
+
+    <h2>Cookies</h2>
+    <p>GuideMe ne dépose aucun cookie publicitaire ni de mesure d'audience. Il utilise le stockage local de ton navigateur uniquement pour faire fonctionner l'app : ta progression, tes réglages, ta session de connexion et l'identifiant de mesure décrit plus haut. Tu peux tout effacer depuis les réglages de ton navigateur (données du site guideme.bzh).</p>
+
+    <h2>Tes droits</h2>
+    <p>Tu peux accéder à tes données, les corriger, les récupérer, les faire effacer, t'opposer à leur utilisation ou la limiter. Pour supprimer ton compte : <strong>Mon compte › Réglages › Supprimer mon compte</strong>. Pour tout le reste, écris à ${mail} : réponse sous un mois au plus tard. Si tu estimes que tes droits ne sont pas respectés, tu peux adresser une réclamation à la <a href="https://www.cnil.fr/fr/plaintes" rel="noreferrer">CNIL</a>.</p>
+
+    <h2>Mentions légales</h2>
+    <dl>
+      <dt>Éditeur</dt><dd>Kevin Cudennec, pour la société GuideMe.bzh (en cours de création) · ${mail}</dd>
+      <dt>Directeur de la publication</dt><dd>Kevin Cudennec</dd>
+      <dt>Hébergeur</dt><dd>GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis</dd>
+    </dl>
+    <p><a href="${base}">Retour à la carte des pépites du Finistère</a></p>
+  </article>`;
+        const ld = { '@context': 'https://schema.org', '@graph': [ORG, { '@type': 'WebPage', '@id': `${url}#page`, url, name: title, description: desc, inLanguage: 'fr-FR', publisher: { '@id': `${site}#org` } }] };
+        write('confidentialite', render(head({ title, desc, url, ld }), body));
+      }
+
       // ---------- 404 (GitHub Pages) ----------
       fs.writeFileSync(path.join(outDir, '404.html'), shell
         .replace(/<title>[\s\S]*?<\/title>/, `<title>Page introuvable | ${BRAND}</title>`)

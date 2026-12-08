@@ -1,4 +1,5 @@
 import { registerSW } from 'virtual:pwa-register';
+import { NO_TRACK_KEY } from './lib/trackKey.js';
 
 // Mises à jour sans interrompre la visite : une nouvelle version est téléchargée en arrière-plan, puis
 // appliquée (rechargement) seulement quand l'onglet n'est plus affiché, jamais pendant qu'on s'en sert.
@@ -33,7 +34,16 @@ setTimeout(startSW, 8000); // pages sans carte (et filet de sécurité)
 
 // L'app se charge à part : la page statique (titre, texte, photo) s'affiche sans attendre le JavaScript.
 // Les pages « pays » (pays/<id>/) restent de simples pages HTML : pas de carte à charger.
-if (!/\/pays\/[\w-]+\/?$/.test(location.pathname)) import('./boot.jsx');
+const STATIC_PAGE = /\/pays\/[\w-]+\/?$|\/confidentialite\/?$/.test(location.pathname);
+if (!STATIC_PAGE) import('./boot.jsx');
+
+// Page Confidentialité : « Ne plus compter mes visites » (mesure d'audience coupée sur cet appareil)
+const optout = document.getElementById('gm-optout');
+if (optout) {
+  const show = () => { let off = false; try { off = !!localStorage.getItem(NO_TRACK_KEY); } catch { /* ignore */ } if (off) { optout.textContent = 'Tes visites ne sont plus comptées sur cet appareil'; optout.disabled = true; } };
+  optout.addEventListener('click', () => { try { localStorage.setItem(NO_TRACK_KEY, '1'); } catch { /* ignore */ } show(); });
+  show();
+}
 
 // Mesure d'audience (src/lib/track.js) : seulement quand Supabase est configuré, chargée à part (2 Ko)
 if (import.meta.env.VITE_SUPABASE_URL) import('./lib/track.js').then((m) => m.initTrack()).catch(() => {});

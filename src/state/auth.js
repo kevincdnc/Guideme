@@ -40,6 +40,7 @@ export const signInWithGoogle = async () => (await need()).google();
 export const sendCode = async (email) => (await need()).sendCode(email.trim().toLowerCase());
 export const verifyCode = async (email, code) => (await need()).verifyCode(email.trim().toLowerCase(), code.trim());
 export const signOut = async () => (await need()).signOut();
+export const deleteAccount = async () => (await need()).deleteAccount();
 export const authProvider = () => provider();
 
 // Messages d'erreur lisibles (les fournisseurs répondent en anglais)
