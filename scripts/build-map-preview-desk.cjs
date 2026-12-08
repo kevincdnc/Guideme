@@ -1,4 +1,4 @@
-// Aperçu image de la carte sur ordinateur → public/map-preview-desk.webp + src/data/mapPreviewDesk.json
+// Aperçu image de la carte BD sur ordinateur → public/map-preview-desk.webp + src/data/mapPreviewDesk.json
 // Au premier chargement, cette image s'affiche tout de suite à la place de la carte (sous le loader et la popup
 // d'accueil), puis la vraie carte la remplace en fondu dès qu'elle est prête. L'image couvre une zone plus grande
 // qu'un écran de 1440 × 900, à l'échelle de sa vue d'ouverture : elle est recalée sur la vue de chaque écran
@@ -26,7 +26,9 @@ const W = 2560; const H = 1440; // zone couverte (écrans larges compris)
   await p.setViewportSize({ width: W, height: H });
   await p.evaluate((h) => { const m = window.__gmMap; m.setMaxBounds(null); m.setMinZoom(0); m.resize(); m.stop(); m.jumpTo({ center: h.center, zoom: h.zoom, padding: { top: 0, right: 0, bottom: 0, left: 0 } });
     // relief : la vraie carte ne l'affiche que 1,5 s après son ouverture
-    if (m.getLayer('hillshade')) m.setLayoutProperty('hillshade', 'visibility', 'none'); }, home);
+    if (m.getLayer('hillshade')) m.setLayoutProperty('hillshade', 'visibility', 'none');
+    // repères : dessinés par la vraie carte (avec les coches de l'utilisateur), pas figés dans l'image
+    ['gm-pins', 'gm-pin-labels'].forEach((id) => { if (m.getLayer(id)) m.setLayoutProperty(id, 'visibility', 'none'); }); }, home);
   await p.waitForFunction(() => window.__gmMap.loaded() && window.__gmMap.areTilesLoaded(), null, { timeout: 30000 }).catch(() => {});
   await p.waitForTimeout(3000);
   // image du canevas, lue pendant le rendu (le tampon de dessin est encore disponible à ce moment-là)

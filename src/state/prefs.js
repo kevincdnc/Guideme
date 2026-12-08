@@ -10,10 +10,10 @@ const DEV_KEY = 'guideme:dev';
 
 function migrate() {
   return {
-    v: 1,
+    v: 2,
     name: storage.raw(LEGACY.name) || '',
     geo: storage.raw(LEGACY.geo) || null,
-    markers: storage.raw(LEGACY.markers) === 'bd' ? 'bd' : 'app',
+    markers: 'bd', // thème BD par défaut partout (Icônes reste au choix sur ordinateur)
     introSeen: storage.raw(LEGACY.introSeen) === '1',
     welcomeSeen: storage.raw(LEGACY.welcomeSeen) === '1',
   };
@@ -21,7 +21,9 @@ function migrate() {
 
 function load() {
   const saved = storage.json(PREFS_KEY);
-  if (saved?.v === 1) return saved;
+  if (saved?.v === 2) return saved;
+  // v1 : le thème Icônes était enregistré par défaut sur ordinateur, sans choix de l'utilisateur → BD, une fois
+  if (saved?.v === 1) { const data = { ...saved, v: 2, markers: 'bd' }; storage.setJson(PREFS_KEY, data); return data; }
   const data = migrate();
   storage.setJson(PREFS_KEY, data);
   return data;

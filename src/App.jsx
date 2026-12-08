@@ -435,7 +435,7 @@ export default function App() {
     <div ref={appRef} className={`app ${place ? 'has-guide' : ''} ${tag === 'visited' ? 'is-visited-filter' : ''}`} style={{ '--panel-w': `${panelW}px` }}>
       {!LANDED_ON_PLACE && !LOADER_SEEN && !MOBILE_START && <BrandLoader />}
       {!desktop && !LANDED_ON_PLACE && !previewGone && <MapPreview gone={mapReady} />}
-      {desktop && !LANDED_ON_PLACE && !previewGone && markerSize === 'app' && <MapPreview desk gone={mapReady} />}
+      {desktop && !LANDED_ON_PLACE && !previewGone && markerSize === 'bd' && <MapPreview desk gone={mapReady} />}
       {mapOn ? <Suspense fallback={<div className="map map--loading" aria-hidden="true" />}><MapView markerSize={desktop ? markerSize : 'bd'} onZoomChange={zoomStore.set} ref={mapRef} places={PLACES} selectedId={selected} onSelect={select} padding={padding} pois={selected ? getPlace(selected)?.pois : null} visibleIds={visible.map((p) => p.id)} visitedIds={visited} onToggleVisited={toggleVisited} wantedIds={wanted} onToggleWanted={toggleWanted} onOpenPlace={open} typeFilter={typeFilter} /></Suspense> : <div className="map map--loading" aria-hidden="true" />}
 
       {!desktop && !place && (
