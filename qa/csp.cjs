@@ -17,7 +17,10 @@ const BASE = process.env.QA_URL || 'http://localhost:4179/Guideme/';
     const host = new URL(BASE).host;
     q.on('pageerror', (e) => { if (String(e.stack || '').includes(host)) issues.push(`${label} : erreur ${e.message}`); });
     await q.goto(`${BASE}?snapshot=1`);
-    await q.waitForFunction(() => window.__gmMapReady, null, { timeout: 30000 });
+    // sur téléphone, la vraie carte ne se charge qu'au premier geste : on en simule un
+    await q.mouse.wheel(0, 1).catch(() => {});
+    // carte prête (ses tuiles, son relief et ses polices passent alors par la CSP) ; lente en rendu logiciel
+    await q.waitForFunction(() => window.__gmMapReady, null, { timeout: 60000 }).catch(() => issues.push(`${label} : carte pas prête en 60 s`));
     await q.waitForTimeout(1500);
     // fiche avec vidéo Vimeo, puis photo en grand
     await q.goto(`${BASE}?snapshot=1#/lieu/ile-de-sein`);
