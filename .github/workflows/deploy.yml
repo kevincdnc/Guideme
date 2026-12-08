@@ -51,6 +51,7 @@ jobs:
           (npx vite preview --port 4179 --strictPort > preview.log 2>&1 &)
           for i in $(seq 60); do curl -sf -o /dev/null "$QA_URL" && break; sleep 1; done
           curl -sf -o /dev/null "$QA_URL" || { echo "Le site ne répond pas sur $QA_URL"; cat preview.log; exit 1; }
+          node qa/diag.cjs || true
           node qa/journey.cjs
           node qa/auth.cjs
           node qa/geo.cjs
