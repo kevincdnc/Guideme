@@ -557,7 +557,7 @@ export default function App() {
               onTag={changeTag} onZone={changeZone} onTypes={changeTypes} onProts={changeProts} onClear={clearFilters} onClose={() => setFiltersOpen(false)} />
           ) : (<>
           {/* Titre « X pépites made in Penn-ar-Bed » + bouton Filtrer ; filtres actifs au-dessus des résultats */}
-          <h1 className="side-hero">À la conquête du Finistère</h1>
+          <h1 className="side-hero">À la conquête du Finistère&nbsp;!</h1>
           <div className="side-head">
             <p className="side-title"><b>{visible.length}</b> {deskTitle}</p>
             <button className={`sheet-filter side-filter ${deskActives.length ? 'is-on' : ''}`} data-track="filtres" onClick={() => setFiltersOpen(true)} aria-label={deskActives.length ? `Filtrer (${deskActives.length} filtre${deskActives.length > 1 ? 's' : ''} actif${deskActives.length > 1 ? 's' : ''})` : 'Filtrer'}>
