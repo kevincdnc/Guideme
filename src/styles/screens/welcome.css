@@ -129,8 +129,10 @@
     margin-left: calc(var(--sp-4) * -1) !important;
     margin-right: calc(var(--sp-4) * -1) !important;
   }
-  .wl-logo .brand-logo {
-    height: 22px;
+  .wl-head .wl-logo,
+  .wl-logo .brand-logo,
+  .wl-logo svg {
+    height: 25px; /* logo SVG : 22 px + 15 % */
     width: auto;
   }
 }
@@ -296,19 +298,21 @@
   display: inline-flex;
   align-items: center;
   gap: var(--sp-6);
-  font: var(--fw-black) var(--fs-base) var(--font);
+  font: var(--fw-black) var(--fs-lg)/var(--lh-none) var(--font);
   color: var(--g-0);
 }
+/* « Demat », la main et le drapeau à la même hauteur (celle du texte, 16 px) */
 .wl-wave {
   display: inline-block;
   transform: rotate(-8deg);
-  font-size: var(--fs-base);
+  font-size: 1em;
+  line-height: 1;
 }
 .wl-hello img {
   width: auto;
   border-radius: var(--r-2xs);
   box-shadow: var(--shadow-sm);
-  height: 17px;
+  height: 1em;
 }
 .wl-title {
   margin: 0;
@@ -558,6 +562,7 @@
   }
   .wl-head {
     grid-area: head;
+    align-items: flex-end; /* « Demat » posé sur la même ligne que « GuideMe » (le phare dépasse au-dessus) */
     margin-bottom: var(--sp-40);
   }
   .wl-title {
