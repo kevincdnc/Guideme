@@ -23,11 +23,11 @@ export function useWelcome(enabled) {
     const seen = prefs.get().welcomeSeen;
     // TEST : la popup s'affiche à chaque chargement, sur mobile et sur ordinateur (déclenchement à réajuster plus tard)
     void seen;
-    // ordinateur : d'abord le produit, carte chargée (le loader tourne jusque-là), puis la popup 2 s plus tard ;
+    // ordinateur : d'abord le produit, carte chargée (le loader tourne jusque-là), puis la popup 1,4 s plus tard ;
     // mobile (pas de loader) : dès que l'aperçu de la carte est là
     if (window.innerWidth >= 900) {
       let t;
-      const show = () => { t = setTimeout(() => { setOpen(true); setApp({ welcomeOpen: true }); }, 2000); };
+      const show = () => { t = setTimeout(() => { setOpen(true); setApp({ welcomeOpen: true }); }, 1400); };
       const off = when('loaderDone', show); // le loader attend la carte (12 s au plus)
       return () => { off(); clearTimeout(t); };
     }
@@ -69,7 +69,7 @@ export function Welcome({ onClose }) {
           <span className="wl-hello">Demat <span className="emoji wl-wave" aria-hidden="true">👋</span><img src={`${BASE}territoires/finistere.svg`} alt="" width="28" height="20" /></span>
         </header>
         <div className="wl-sp" />
-        <h2 id="welcome-title" className="wl-title">Connais-tu<br className="wl-br-m" /> vraiment<br /><span className="wl-mark">le Finistère&nbsp;?</span></h2>
+        <h2 id="welcome-title" className="wl-title">Connais-tu vraiment<br /><span className="wl-mark">le Finistère&nbsp;?</span></h2>
         <p className="wl-lead"><b>{n} pépites</b> du bout du monde, des siècles d'histoire et de légendes.</p>
         <div className="wl-sp" />
         <ol className="wl-steps">

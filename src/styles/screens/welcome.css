@@ -450,6 +450,12 @@
     padding: var(--sp-16) var(--sp-16) var(--sp-12);
   }
 }
+/* titre sur 2 lignes : « Connais-tu vraiment » doit tenir sur une ligne (petits téléphones) */
+@media (max-width: 379px) {
+  .wl-title {
+    font-size: var(--fs-4xl);
+  }
+}
 @media (max-height: 700px) {
   .wl-title {
     font-size: var(--fs-4xl);
@@ -747,3 +753,9 @@
   }
 }
 @keyframes ficheBarGrow { from { width: 455px; } }
+/* très petits téléphones : après les règles de hauteur pour toujours l'emporter */
+@media (max-width: 339px) {
+  .wl-title {
+    font-size: var(--fs-3xl);
+  }
+}

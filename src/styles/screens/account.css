@@ -1299,9 +1299,8 @@
 .wl-steps i {
   position: absolute;
   z-index: 2;
-  top: -11px;
-  left: 50%;
-  margin-left: calc(var(--sp-12) * -1);
+  top: var(--sp-6);
+  left: var(--sp-6);
   width: 22px;
   height: 22px;
   border-radius: 50%;
@@ -1311,8 +1310,6 @@
   color: var(--white-a60);
   font: var(--fw-bold) var(--fs-xs)/var(--lh-none) var(--font);
   font-style: normal;
-  box-shadow: 0 0 0 3px var(--g-900);
-  border: 1px solid var(--white-a15);
 }
 .wl-step-t b {
   font-weight: var(--fw-bold);
@@ -1336,8 +1333,8 @@
   .wl-steps i {
     width: 24px;
     height: 24px;
-    top: -12px;
-    margin-left: calc(var(--sp-12) * -1);
+    top: var(--sp-8);
+    left: var(--sp-8);
     font-size: var(--fs-sm);
   }
 }
@@ -1425,10 +1422,7 @@
   transform: none;
 }
 @media (min-width: 900px) {
-  /* titre sur 2 lignes : « Connais-tu vraiment » puis « le Finistère ? » ; types un peu plus petits */
-  .wl-br-m {
-    display: none;
-  }
+  /* types un peu plus petits */
   .wl-types {
     height: 60px !important;
   }

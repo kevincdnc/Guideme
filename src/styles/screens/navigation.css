@@ -921,7 +921,7 @@
   .side-hero {
     margin: 0;
     padding: var(--sp-24) var(--sp-8) 0;
-    font: var(--fw-bold) var(--fs-hero)/var(--lh-tight) var(--font-title);
+    font: var(--fw-bold) var(--fs-4xl)/var(--lh-tight) var(--font-title);
     letter-spacing: var(--ls-tight);
     color: var(--g-900);
   }
