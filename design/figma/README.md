@@ -5,3 +5,4 @@
 - `svg/` : icones, types, pins, distinctions, drapeaux, marque
 
 Régénérer : scripts de capture dans le scratchpad de session (Playwright + styles calculés).
+- Page « Écrans » (9 décembre 2026) : https://guideme.bzh/design-system/ecrans.html (largeur 1600) : pop-up d'accueil, connexion (3 étapes), activer sa position (+ variante bloquée), ordinateur 1440 × 900 et mobile 390 × 844 ; images de partage 1200 × 630 et 1200 × 1200 ; signature e-mail 600 × 160. PNG de chaque écran dans `public/design-system/ecrans/`.
