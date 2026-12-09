@@ -67,8 +67,17 @@ alter table public.admins enable row level security; -- table fermée, remplie �
 
 create or replace function public.is_admin() returns boolean
 language sql stable security definer set search_path = public as $$
-  select exists (select 1 from admins where email = lower(coalesce(auth.jwt() ->> 'email', '')))
+  -- Admin = compte réellement connecté (auth.uid), adresse confirmée, connexion Google, et adresse dans admins.
+  -- Une inscription par e-mail avec la même adresse ne suffit donc pas.
+  select exists (
+    select 1 from auth.users u join admins a on a.email = lower(u.email)
+    where u.id = auth.uid()
+      and u.email_confirmed_at is not null
+      and coalesce(u.raw_app_meta_data -> 'providers', '[]'::jsonb) ? 'google'
+  )
 $$;
+revoke all on function public.is_admin() from public, anon;
+grant execute on function public.is_admin() to authenticated;
 
 -- Un événement envoyé par le site (texte JSON court) ; tout ce qui sort des clous est ignoré
 create or replace function public.track(e jsonb) returns void
@@ -188,7 +197,7 @@ language plpgsql security definer set search_path = public as $$
 begin
   if not is_admin() then raise exception 'not_admin' using errcode = '42501'; end if;
   return jsonb_build_object(
-    'version', '2026-12-08',
+    'version', '2026-12-09',
     'me', lower(coalesce(auth.jwt() ->> 'email', '')),
     'tables', (select jsonb_object_agg(t, to_regclass('public.' || t) is not null) from unnest(array['profiles', 'events', 'admins']) t),
     'rls', (select jsonb_object_agg(c.relname, c.relrowsecurity) from pg_class c join pg_namespace n on n.oid = c.relnamespace
