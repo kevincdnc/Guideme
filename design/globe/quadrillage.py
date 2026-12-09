@@ -10,8 +10,8 @@ def save(name, img):
     return bg.convert('RGB')
 
 TIP = (510, 900)  # pointe du Raz dans la capture
-SHIFT = 6   # pointe décalée de ~6 px à gauche de l'axe vertical
-TILT = 14   # inclinaison (degrés) : le haut du globe bascule vers nous, le Finistère nord se voit mieux
+SHIFT = 21  # pointe décalée de ~21 px à gauche de l'axe vertical
+TILT = 0   # inclinaison vers le nord (degrés) : 0 = aucune, essai à 14° abandonné
 
 def globe(name, half=620, feather=14, grid=.18, spec=.10, amb=.72, tilt=TILT, shift=SHIFT):
     y, x = np.mgrid[0:N, 0:N].astype(np.float32); nx, ny = (x - N / 2) / R, (y - N / 2) / R
