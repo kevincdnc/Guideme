@@ -682,8 +682,11 @@
 @media (min-width: 900px) {
   .wl-steps {
     grid-area: steps;
-    margin-top: calc(var(--sp-32) - var(--sp-2));
-    padding: var(--sp-24) var(--sp-8) calc(var(--sp-40) + var(--sp-4));
+    margin-top: calc(var(--sp-32) + var(--sp-4));
+    padding: calc(var(--sp-24) + var(--sp-4)) var(--sp-8) calc(var(--sp-40) + var(--sp-4));
+  }
+  .wl-card {
+    padding-bottom: calc(var(--sp-48) + var(--sp-4));
   }
   .wl-steps i {
     font-size: var(--fs-base);
@@ -708,7 +711,7 @@
   }
   .wl-dare {
     grid-area: dare;
-    margin: var(--sp-32) 0;
+    margin: var(--sp-48) 0 calc(var(--sp-40) + var(--sp-6));
     font-size: var(--fs-xl);
   }
 }
@@ -717,7 +720,7 @@
   .wl-steps {
     flex: 1 1 auto;
     align-content: center;
-    margin: var(--sp-8) 0 var(--sp-24);
+    margin: var(--sp-8) calc(var(--sp-12) * -1) var(--sp-24); /* marge extérieure réduite de moitié (24 → 12 px) */
     padding: var(--sp-24) var(--sp-4);
   }
   .wl-steps i {
@@ -751,6 +754,9 @@
   /* ordinateur, écran peu haut : étapes plus compactes, la pop-up tient sans défiler */
   .wl-steps {
     padding: var(--sp-16) var(--sp-8) var(--sp-24);
+  }
+  .wl-card {
+    padding-bottom: var(--sp-40);
   }
   .wl-ill {
     width: 180px;
