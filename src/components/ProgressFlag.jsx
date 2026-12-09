@@ -1,10 +1,7 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
-import { createPortal } from 'react-dom';
 import Icon from './Icon.jsx';
 import useHoverOpen from '../hooks/useHoverOpen.js';
 import TypeIcon from './TypeIcon.jsx';
-import SafeImg from './SafeImg.jsx';
-import { sized } from '../lib/img.js';
 import { setApp, closeMapPops } from '../state/index.js';
 import { PLACES, TAGS, REGIONS, GRANDS_PAYS } from '../data/placesLight.js';
 import { TerritoryTile, TerritoryFlag } from './Territory.jsx';
@@ -42,7 +39,7 @@ function ProgressOutline({ pct, radius = 8 }) {
 // Anneaux de la popup : couleurs fixes (fond sombre)
 const PmRing = (props) => <Ring cls="pm-ring" size={64} track="rgba(255,255,255,.12)" arc="#22c55e" {...props} />;
 
-export default function ProgressFlag({ visited, onPick, onAccount, onTerritory, onOpenChange, onFocusType, onHoverPays, onTodo }) {
+export default function ProgressFlag({ visited, onAccount, onTerritory, onOpenChange, onFocusType, onHoverPays, onTodo, onExplore }) {
   const [open, setOpen] = useState(false);
   // Au clic, la popup reste ouverte (épinglée) ; au survol, elle se ferme en sortant
   const pinned = useRef(false);
@@ -97,7 +94,6 @@ export default function ProgressFlag({ visited, onPick, onAccount, onTerritory, 
     }, g ? 120 : 200);
   };
   useEffect(() => () => clearTimeout(hoverT.current), []);
-  const [showAll, setShowAll] = useState(false);
   const boxRef = useRef(null);
   const places = PLACES.filter((p) => p.available);
   const done = places.filter((p) => visited.includes(p.id));
@@ -255,59 +251,12 @@ export default function ProgressFlag({ visited, onPick, onAccount, onTerritory, 
           </section>}
           </div>
           {!mobile && <button className="progress-account progress-stats" onClick={() => { setOpen(false); onAccount?.(0); }}>Voir toutes mes stats <Icon name="chevron" size={14} /></button>}
-          {!mobile && <button className="progress-toggle" onClick={() => { setShowAll(true); setOpen(false); }} aria-haspopup="dialog">
+          {!mobile && <button className="progress-toggle" onClick={() => { setOpen(false); onExplore?.(); }} aria-haspopup="dialog">
             Afficher toutes les pépites
             <Icon name="chevron" size={15} />
           </button>}
         </div>
       )}
-      {showAll && createPortal(<AllSpots places={places} visited={visited} onClose={() => setShowAll(false)} onPick={(id) => { setShowAll(false); onPick(id); }} />, document.body)}
-    </div>
-  );
-}
-
-// Grande fenêtre noire par-dessus la carte : tous les spots, rangés par pays (Cap Sizun, Pays Bigouden…)
-function AllSpots({ places, visited, onClose, onPick }) {
-  useEffect(() => {
-    const k = (e) => e.key === 'Escape' && onClose();
-    window.addEventListener('keydown', k);
-    return () => window.removeEventListener('keydown', k);
-  }, [onClose]);
-  const regions = REGIONS.map((r) => ({ r, list: r.ids.map((id) => places.find((p) => p.id === id)).filter(Boolean) })).filter((x) => x.list.length);
-  const done = places.filter((p) => visited.includes(p.id)).length;
-  return (
-    <div className="allspots-backdrop" onPointerDown={(e) => e.target === e.currentTarget && onClose()}>
-      <div className="allspots" role="dialog" aria-modal="true" aria-label="Toutes les pépites, par territoire">
-        <header className="allspots-head">
-          <div><strong>Toutes les pépites</strong><span><b>{done}</b> visitée{done > 1 ? 's' : ''} sur {places.length}</span></div>
-          <button className="allspots-close" onClick={onClose} aria-label="Fermer"><Icon name="close" size={18} stroke={2.4} /></button>
-        </header>
-        <div className="allspots-grid">
-          {regions.map(({ r, list }) => {
-            const n = list.filter((p) => visited.includes(p.id)).length;
-            return (
-              <section key={r.id} className="allspots-region">
-                <h4><span className="allspots-flag"><TerritoryFlag region={r} /></span><span className="allspots-title"><small>{GRANDS_PAYS.find((g) => g.id === r.parent)?.label}</small>{r.label}</span><em>{n}/{list.length}</em></h4>
-                <span className="progress-bar progress-bar--sm"><span style={{ width: `${Math.round((n / list.length) * 100)}%` }} /></span>
-                <ul>
-                  {list.map((p) => {
-                    const v = visited.includes(p.id);
-                    return (
-                      <li key={p.id}>
-                        <button className={v ? 'is-done' : ''} onClick={() => onPick(p.id)}>
-                          <span className="allspots-thumb">{(p.thumb || p.hero) && <SafeImg src={sized(p.thumb || p.hero.src, 240)} alt="" />}</span>
-                          <span className="allspots-name">{p.shortTitle}<small>{p.commune.split(' · ')[0]}</small></span>
-                          {v && <span className="allspots-check"><Icon name="check" size={12} stroke={3.4} /></span>}
-                        </button>
-                      </li>
-                    );
-                  })}
-                </ul>
-              </section>
-            );
-          })}
-        </div>
-      </div>
     </div>
   );
 }

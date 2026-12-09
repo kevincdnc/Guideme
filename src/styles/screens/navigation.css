@@ -1030,3 +1030,17 @@
 @keyframes cheerIn { 0% { opacity: 0; transform: translate(-50%, 16px) scale(.96); } 10%, 85% { opacity: 1; transform: translate(-50%, 0); } 100% { opacity: 0; transform: translate(-50%, 6px); } }
 
 @keyframes sideIn { from { opacity: 0; transform: translateY(6px); } }
+
+/* ── .topbar--fiche ── */
+/* Fiche (mobile) : barre GuideMe en haut de la page, qui défile avec elle (rien de collé pendant la lecture) */
+@media (max-width: 899px) {
+  .topbar.topbar--fiche {
+    position: relative;
+    top: auto;
+    left: auto;
+    right: auto;
+    z-index: 1;
+    margin: calc(var(--sp-8) + var(--safe-top)) var(--sp-8) var(--sp-8);
+    gap: var(--sp-8);
+  }
+}

@@ -2970,3 +2970,45 @@
 @keyframes tlxIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
 
 @keyframes goPop { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+
+/* ── .minimap--btn ── */
+/* Mini-carte devenue bouton : carte figée, « Voir sur la carte » au survol (toujours affiché au toucher) */
+.minimap--btn {
+  width: 100%;
+  padding: 0;
+  cursor: pointer;
+}
+.minimap-go {
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: inline-flex;
+  align-items: center;
+  height: 36px;
+  padding: 0 var(--sp-12);
+  border-radius: var(--r-sm);
+  background: var(--g-900);
+  color: var(--g-0);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity .15s;
+  pointer-events: none;
+}
+.minimap--btn:hover .minimap-go,
+.minimap--btn:focus-visible .minimap-go {
+  opacity: 1;
+}
+@media (hover: none) {
+  .minimap-go {
+    top: auto;
+    left: auto;
+    right: 8px;
+    bottom: 8px;
+    transform: none;
+    opacity: 1;
+  }
+}

@@ -1010,3 +1010,130 @@ details.sources[open] > summary {
 @keyframes guideInSide { from { transform: translateX(-24px); opacity: 0; } to { transform: none; opacity: 1; } }
 
 @keyframes guideModalIn { from { opacity: 0; transform: translate(-50%, 18px) scale(.985); } to { opacity: 1; transform: translateX(-50%); } }
+
+/* ── .guide--full ── */
+/* Fiche en page complète (ordinateur) : sous la barre GuideMe élargie, contenu centré à la largeur de l'ancienne pop-up */
+@media (min-width: 900px) {
+  .guide--modal.guide--full {
+    inset: 0;
+    width: auto;
+    transform: none;
+    border-radius: 0;
+    box-shadow: none;
+    padding-top: calc(var(--sp-80) + var(--sp-20)); /* barre GuideMe : 12 + 76 + 12 */
+    animation: fade .2s ease;
+  }
+  .guide--full .guide-scroll {
+    padding: 0 max(var(--sp-12), calc((100% - var(--modal-w)) / 2));
+  }
+  .guide--full .hero-strip {
+    border-radius: var(--r-lg);
+    overflow: hidden;
+  }
+  /* barre de lecture (titre, sections, drapeaux) : seulement au défilement, sous la barre GuideMe */
+  .guide--modal.guide--full .guide-bar {
+    top: 100px;
+    left: max(var(--sp-12), calc((100% - var(--modal-w)) / 2));
+    right: max(var(--sp-12), calc((100% - var(--modal-w)) / 2));
+    padding-left: var(--sp-24);
+    padding-right: var(--sp-24);
+    border-radius: 0 0 var(--r-md) var(--r-md);
+  }
+  .guide--full .guide-bar:not(.is-compact) {
+    visibility: hidden;
+  }
+  .guide--full .guide-bar .icon-btn--share,
+  .guide--full .guide-bar .close-btn {
+    display: none;
+  }
+}
+
+/* ── .crumbs ── */
+/* Fil d'Ariane de la fiche : Finistère › grand pays › pays › lieu */
+.crumbs {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--sp-6);
+  padding: var(--sp-4) var(--sp-4) var(--sp-12);
+  font-size: var(--fs-sm);
+  color: var(--ink-2);
+}
+.crumbs button {
+  color: inherit;
+  font-weight: var(--fw-semibold);
+}
+.crumbs button:hover {
+  color: var(--ink);
+  text-decoration: underline;
+}
+.crumbs svg {
+  color: var(--g-400);
+}
+.crumbs [aria-current] {
+  color: var(--ink);
+  font-weight: var(--fw-semibold);
+}
+
+/* ── .hero-map-btn ── */
+/* Mobile : « Voir sur la carte », bouton noir en bas à gauche de la photo (face au compteur de photos) */
+.hero-map-btn {
+  position: absolute;
+  z-index: 3;
+  left: 14px;
+  bottom: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-6);
+  height: 36px;
+  padding: 0 var(--sp-12);
+  border-radius: var(--r-sm);
+  background: var(--g-900);
+  color: var(--g-0);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  box-shadow: var(--shadow-md);
+}
+
+/* ── .nearby-end ── */
+/* Fin de fiche (mobile) : pépites voisines puis grand bouton vers la carte de la région */
+.nearby-end-list {
+  display: grid;
+  gap: var(--sp-8);
+}
+.nearby-end-cta {
+  width: 100%;
+  margin-top: var(--sp-16);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-8);
+  min-height: 52px;
+  padding: var(--sp-12) var(--sp-16);
+  border-radius: var(--r-sm);
+  background: var(--g-900);
+  color: var(--g-0);
+  font-size: var(--fs-base);
+  font-weight: var(--fw-bold);
+  text-align: center;
+}
+
+/* ── .desk-only ── */
+@media (max-width: 899px) {
+  .guide .desk-only {
+    display: none !important;
+  }
+  /* la photo n'a plus de bouton retour ni partager : la barre de lecture n'apparaît qu'au défilement */
+  .guide-bar:not(.is-compact) {
+    visibility: hidden;
+  }
+  /* un seul bouton Partager : celui de la rangée « Déjà visité · ★ · Partager » */
+  .guide-bar .icon-btn--share {
+    display: none;
+  }
+  /* bouton carte et compteur de photos au-dessus de l'arrondi du bloc titre */
+  .hero-map-btn,
+  .guide .hero-pager {
+    bottom: 30px;
+  }
+}

@@ -12,6 +12,7 @@
 @import './screens/filters.css';
 @import './screens/guide-blocks.css';
 @import './components/dialogs.css';
+@import './components/explorer.css';
 @import './screens/progress.css';
 @import './screens/lightbox.css';
 @import './screens/welcome.css';

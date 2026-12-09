@@ -825,3 +825,23 @@
 }
 @keyframes wlcPop { from { transform: translateY(40px) scale(.92); opacity: 0; } 60% { opacity: 1; } }
 @keyframes wlcRise { from { transform: translateY(14px); opacity: 0; } }
+
+/* ── .fiche-bar ── */
+/* Fiche (ordinateur) : la barre GuideMe reste exactement à sa place (logo, hauteur, arrondi)
+   et s'élargit sur toute la largeur de l'écran */
+@media (min-width: 900px) {
+  .brand-bar.fiche-bar {
+    position: fixed;
+    top: 12px;
+    left: 12px;
+    width: calc(100vw - 24px);
+    margin: 0 !important;
+    z-index: 30;
+    gap: var(--sp-8);
+    animation: ficheBarGrow .38s cubic-bezier(.32,.72,0,1);
+  }
+  .fiche-bar .progress {
+    margin-left: var(--sp-8);
+  }
+}
+@keyframes ficheBarGrow { from { width: 455px; } }

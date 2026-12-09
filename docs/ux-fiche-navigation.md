@@ -34,3 +34,15 @@ catégories) sera retravaillé à part : ce document ne couvre que la navigation
 - Explorer : plein écran (recherche, régions, lieux, « Voir la région sur la carte »).
 
 Maquettes : planches générées pendant la session (options A v3/v4, mobile C, fin de fiche E).
+
+## Mise en œuvre (décembre 2026)
+
+- `src/components/Explorer.jsx` (+ `src/styles/components/explorer.css`) : un seul composant, ouvert depuis
+  « Explorer » (fiche, ordinateur et mobile), le fil d'Ariane, et « Afficher toutes les pépites » de la popup de
+  progression (il remplace l'ancienne fenêtre « Toutes les pépites »). Depuis la carte, un lieu choisi est mis en
+  avant sur la carte ; depuis une fiche, sa fiche s'ouvre.
+- `App.jsx` : `goMap` ferme la fiche puis, la carte prête, centre le lieu (pop-over ouverte) ou cadre une région.
+- Ordinateur : barre `.fiche-bar` (barre GuideMe fixe, élargie), fiche `guide--full`, fil d'Ariane `.crumbs`,
+  mini-carte en bouton.
+- Mobile : barre `.topbar--fiche` dans la page, bouton `.hero-map-btn` sur la photo, fin de fiche `NearbyEnd`.
+  La barre de lecture compacte (titre, sections, ‹) reste au défilement ; à revoir avec le travail sur les fiches.

@@ -1,0 +1,351 @@
+/* Explorer : toutes les pépites par territoire (pop-over noire sur ordinateur, plein écran sur mobile).
+   Même univers que la popup de progression : fond var(--g-900), texte blanc, coche verte des lieux visités. */
+
+/* ── .xp-backdrop ── */
+.xp-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+}
+.xp-backdrop.is-sheet {
+  background: var(--g-900);
+}
+
+/* ── .xp ── */
+.xp {
+  background: var(--g-900);
+  color: var(--g-0);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.xp--pop {
+  position: fixed;
+  width: 720px;
+  max-width: calc(100vw - 24px);
+  max-height: min(640px, calc(100vh - 120px));
+  border-radius: var(--r-md);
+  box-shadow: var(--shadow-lg);
+  animation: fade .15s ease;
+}
+.xp--sheet {
+  position: absolute;
+  inset: 0;
+  padding-top: var(--safe-top, 0px);
+  animation: fade .18s ease;
+}
+.xp-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-12);
+  padding: var(--sp-20) var(--sp-24) var(--sp-12);
+}
+.xp-head strong {
+  display: block;
+  font-family: var(--font-title);
+  font-size: var(--fs-2xl);
+  line-height: var(--lh-tight);
+}
+.xp-head span {
+  font-size: var(--fs-sm);
+  color: var(--white-a60);
+}
+.xp-head b {
+  color: var(--green-400);
+}
+.xp-close {
+  width: 36px;
+  height: 36px;
+  flex: none;
+  border-radius: var(--r-sm);
+  display: grid;
+  place-items: center;
+  color: var(--g-0);
+  background: var(--white-a8);
+}
+.xp-close:hover {
+  background: var(--white-a15);
+}
+.xp-top {
+  padding: 0 var(--sp-24) var(--sp-16);
+  border-bottom: 1px solid var(--white-a8);
+}
+.xp-search {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-8);
+  height: var(--tag-h);
+  padding: 0 var(--sp-12);
+  border-radius: var(--r-sm);
+  background: var(--g-800);
+  color: var(--white-a60);
+}
+.xp-search:focus-within {
+  background: var(--g-700);
+}
+.xp-search input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: none;
+  color: var(--g-0);
+  font: inherit;
+  font-size: var(--fs-base);
+}
+.xp-search input::placeholder {
+  color: var(--white-a60);
+}
+.xp-search input::-webkit-search-cancel-button {
+  display: none;
+}
+.xp-clear {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: var(--g-0);
+  background: var(--white-a15);
+}
+.xp-label {
+  margin: 0 0 var(--sp-6);
+  padding: 0 var(--sp-6);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-semibold);
+  color: var(--white-a60);
+  text-transform: uppercase;
+  letter-spacing: var(--ls-caps);
+}
+
+/* Ordinateur : territoires à gauche, lieux du pays choisi à droite */
+.xp-cols {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+}
+.xp-regions {
+  overflow-y: auto;
+  padding: var(--sp-16) var(--sp-12) var(--sp-16) var(--sp-16);
+  border-right: 1px solid var(--white-a8);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-16);
+}
+.xp-region {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: var(--sp-8);
+  padding: var(--sp-6);
+  border-radius: var(--r-sm);
+  color: var(--g-0);
+  text-align: left;
+  font-size: var(--fs-base);
+  font-weight: var(--fw-semibold);
+  transition: background .15s;
+}
+.xp-region:hover {
+  background: var(--white-a8);
+}
+.xp-region.is-on {
+  background: var(--white-a15);
+}
+.xp-region-name {
+  flex: 1;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.xp-region em {
+  font-style: normal;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-bold);
+  color: var(--white-a60);
+}
+.xp-flag {
+  width: 28px;
+  height: 20px;
+  flex: none;
+  border-radius: var(--r-2xs);
+  overflow: hidden;
+  display: block;
+}
+.xp-flag > * {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.xp-places {
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+.xp-places > .xp-list {
+  flex: 1;
+  overflow-y: auto;
+  padding: var(--sp-16) var(--sp-16) var(--sp-8);
+}
+.xp-places > .xp-cta {
+  margin: var(--sp-8) var(--sp-16) var(--sp-16);
+}
+.xp-results {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: var(--sp-16);
+}
+
+/* Lieux */
+.xp-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--sp-2);
+}
+.xp-place {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: var(--sp-12);
+  padding: var(--sp-6);
+  border-radius: var(--r-sm);
+  color: var(--g-0);
+  text-align: left;
+  transition: background .15s;
+}
+.xp-place:hover,
+.xp-place.is-current {
+  background: var(--white-a8);
+}
+.xp-thumb {
+  width: 52px;
+  height: 40px;
+  flex: none;
+  border-radius: var(--r-sm);
+  overflow: hidden;
+  background: var(--g-800);
+}
+.xp-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.xp-name {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  font-size: var(--fs-base);
+  font-weight: var(--fw-semibold);
+}
+.xp-name small {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-regular);
+  color: var(--white-a60);
+}
+.xp-place.is-done .xp-name {
+  color: var(--green-400);
+}
+.xp-check {
+  width: 22px;
+  height: 22px;
+  flex: none;
+  border-radius: 50%;
+  background: var(--green-500);
+  display: grid;
+  place-items: center;
+}
+/* « Voir <pays> sur la carte » : bouton blanc, comme « Voir la fiche » des pop-overs de la carte */
+.xp-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-8);
+  height: var(--tag-h);
+  padding: 0 var(--sp-16);
+  border-radius: var(--r-sm);
+  background: var(--g-0);
+  color: var(--g-900);
+  font-size: var(--fs-base);
+  font-weight: var(--fw-bold);
+  transition: background .15s;
+}
+.xp-cta:hover {
+  background: var(--g-100);
+}
+
+/* Mobile : puces des pays, liste, bouton en bas */
+.xp-chips {
+  display: flex;
+  gap: var(--sp-8);
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding: var(--sp-12) var(--sp-16);
+  border-bottom: 1px solid var(--white-a8);
+  flex: none;
+}
+.xp-chips::-webkit-scrollbar {
+  display: none;
+}
+.xp-chip {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-8);
+  height: var(--tag-h);
+  padding: 0 var(--sp-12) 0 var(--sp-8);
+  border-radius: var(--tag-r);
+  font-size: var(--tag-fs);
+  font-weight: var(--fw-semibold);
+  color: var(--g-0);
+  background: var(--g-800);
+}
+.xp-chip small {
+  font-size: var(--fs-xs);
+  color: var(--white-a60);
+}
+.xp-chip.is-on {
+  background: var(--g-0);
+  color: var(--g-900);
+}
+.xp-chip.is-on small {
+  color: var(--g-500);
+}
+.xp-chip .xp-flag {
+  width: 24px;
+  height: 17px;
+}
+.xp-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: var(--sp-16) var(--sp-12);
+}
+.xp--sheet .xp-head {
+  padding: var(--sp-16) var(--sp-16) var(--sp-12);
+}
+.xp--sheet .xp-top {
+  padding: 0 var(--sp-16) var(--sp-12);
+  border-bottom: 0;
+}
+.xp--sheet .xp-results {
+  padding: var(--sp-16) var(--sp-12);
+}
+.xp-foot {
+  flex: none;
+  padding: var(--sp-12) var(--sp-16) calc(var(--sp-12) + var(--safe-bottom, 0px));
+  border-top: 1px solid var(--white-a8);
+}
+.xp-foot .xp-cta {
+  width: 100%;
+}
+.xp-thumb .img-fallback {
+  background: var(--g-800) !important;
+  color: var(--g-600);
+}

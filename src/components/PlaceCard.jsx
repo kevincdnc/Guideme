@@ -12,7 +12,8 @@ function BreizhStamp({ animate }) {
 }
 
 // Carte de lieu : vignette, nom, commune et durée ; case « déjà visité » en haut à droite
-const PlaceCard = memo(function PlaceCard({ place, selected, onOpen, onSelect, visited, onToggleVisited, wanted, onToggleWanted, eager = false, big = false }) {
+// km (optionnel) : distance affichée devant la commune (pépites voisines en fin de fiche)
+const PlaceCard = memo(function PlaceCard({ place, selected, onOpen, onSelect, visited, onToggleVisited, wanted, onToggleWanted, eager = false, big = false, km = null }) {
   const soon = !place.available;
   // Animation du tampon seulement au moment où l'on coche (pas au chargement)
   // La coche s'affiche tout de suite (état local), la mise à jour du reste de l'appli (carte, compteurs) suit
@@ -53,7 +54,7 @@ const PlaceCard = memo(function PlaceCard({ place, selected, onOpen, onSelect, v
       <div className="pc-body">
         <h3>{soon ? place.shortTitle : <button className="pc-title" onClick={(e) => { e.stopPropagation(); onOpen(place.id); }}>{place.shortTitle}</button>}</h3>
         <span className="pc-meta">
-          <span>{place.commune.split(' · ')[0].split(' & ')[0]}</span>
+          <span>{km != null && `${km < 1 ? 'à moins d\'1 km' : `à ${Math.round(km)} km`} · `}{place.commune.split(' · ')[0].split(' & ')[0]}</span>
           {place.records?.length > 0 && <span className="pc-records" title={`${place.records.length} médaille${place.records.length > 1 ? 's' : ''}`}><Icon name="medalSolid" size={14} stroke={2.2} /> {place.records.length}</span>}
         </span>
       </div>

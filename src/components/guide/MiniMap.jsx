@@ -4,9 +4,10 @@ import FINISTERE_MASK from '../../data/finistere.json';
 import MAP_STYLE from '../../data/mapFonts.js';
 import { FINISTERE_BOUNDS } from '../../data/places.js';
 
-// Petite carte du lieu (non interactive) : un clic ouvre la grande carte
-export function MiniMap({ place, overview }) {
+// Petite carte du lieu. Avec onMap, c'est un bouton (carte figée) : un clic ouvre la grande carte, centrée sur le lieu
+export function MiniMap({ place, overview, onMap }) {
   const ref = useRef(null);
+  const isBtn = !!onMap;
   useEffect(() => {
     if (!ref.current) return undefined;
     let map, alive = true;
@@ -20,11 +21,13 @@ export function MiniMap({ place, overview }) {
           map = new maplibregl.Map({
             container: ref.current, style: MAP_STYLE,
             ...(overview ? { bounds: FINISTERE_BOUNDS, fitBoundsOptions: { padding: 14 } } : { center: place.coords, zoom: place.miniZoom || 10.4 }),
-            interactive: true, dragRotate: false, pitchWithRotate: false, touchPitch: false, cooperativeGestures: false,
+            interactive: !isBtn, dragRotate: false, pitchWithRotate: false, touchPitch: false, cooperativeGestures: false,
             minZoom: 6.5, maxZoom: 15, attributionControl: false, fadeDuration: 0,
           });
-          map.touchZoomRotate.disableRotation();
-          map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
+          if (!isBtn) {
+            map.touchZoomRotate.disableRotation();
+            map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
+          }
           // Le reste de la Bretagne grisé, la limite du Finistère dessinée (comme sur la grande carte)
           map.on('load', () => {
             const first = map.getStyle().layers.find((l) => l.type === 'symbol')?.id;
@@ -41,11 +44,18 @@ export function MiniMap({ place, overview }) {
     }, { rootMargin: '300px' });
     io.observe(ref.current);
     return () => { alive = false; io.disconnect(); map?.remove(); };
-  }, [place, overview]);
+  }, [place, overview, isBtn]);
+  const inner = (<>
+    <div ref={ref} className="minimap-canvas" />
+    <span className="minimap-label">{place.commune.split(' · ')[0]}</span>
+  </>);
+  if (onMap) return (
+    <button type="button" className={`minimap minimap--btn ${overview ? 'minimap--overview' : ''}`} onClick={() => onMap(place.id)} aria-label={`Voir ${place.shortTitle} sur la carte`}>
+      {inner}
+      <span className="minimap-go" aria-hidden="true">Voir sur la carte</span>
+    </button>
+  );
   return (
-    <div className={`minimap ${overview ? 'minimap--overview' : ''}`} aria-label={`Carte : ${place.shortTitle}`}>
-      <div ref={ref} className="minimap-canvas" />
-      <span className="minimap-label">{place.commune.split(' · ')[0]}</span>
-    </div>
+    <div className={`minimap ${overview ? 'minimap--overview' : ''}`} aria-label={`Carte : ${place.shortTitle}`}>{inner}</div>
   );
 }

@@ -15,6 +15,7 @@ import Brand, { BrandLoader } from './components/Brand.jsx';
 import PlaceCard from './components/PlaceCard.jsx';
 import ProgressFlag from './components/ProgressFlag.jsx';
 import ProfileMenu from './components/ProfileMenu.jsx';
+import Explorer from './components/Explorer.jsx';
 import MapPreview from './components/MapPreview.jsx';
 import ZoomChip, { ZoomBadge, createZoomStore } from './components/ZoomControls.jsx';
 import { Welcome, useWelcome, activeFilters, MapFilters, SheetRow, FiltersPage } from './components/MobileUX.jsx';
@@ -22,9 +23,8 @@ import { protKeysOf } from './components/Protections.jsx';
 import { TerritoryFlag } from './components/Territory.jsx';
 import useIsDesktop from './hooks/useIsDesktop.js';
 import { useVisited, useTodo, usePref, setPref, isDev, prefs, setApp, useApp, when, initAuth } from './state/index.js';
-import { PLACES, REGIONS, GRANDS_PAYS, getPlace, RANK, primaryTagOf } from './data/placesLight.js';
+import { PLACES, REGIONS, GRANDS_PAYS, getPlace, RANK, primaryTagOf, regionOf, grandPaysOf } from './data/placesLight.js';
 import { TAG_BY_ID, listLabel, emptyText, ZONE_SUBJECT, norm, searchText } from './lib/listLabels.js';
-import { sharePlace } from './lib/sharePlace.js';
 
 // Navigation par hash : #/ (carte) ou #/lieu/<id> (fiche)
 const BASE = import.meta.env.BASE_URL;
@@ -334,6 +334,43 @@ export default function App() {
     fromRail.current = false;
   }, [open]);
 
+  // Retour à la carte depuis une fiche (bouton Carte, mini-carte, bouton de la photo, Explorer) : la fiche se ferme,
+  // puis, la carte prête, elle se centre sur le lieu (pop-over ouverte) ou cadre les pépites d'une région
+  const pendingMap = useRef(null);
+  const goMap = useCallback((target) => { pendingMap.current = target; close(); }, [close]);
+  const goMapPlace = useCallback((id) => goMap({ id }), [goMap]);
+  const goMapRegion = useCallback((r) => goMap({ region: r }), [goMap]);
+  const showRegion = (r) => {
+    const pts = PLACES.filter((p) => r.ids.includes(p.id)).map((p) => p.coords);
+    mapRef.current?.fitPoints(pts);
+  };
+  useEffect(() => {
+    if (place || !pendingMap.current) return undefined;
+    const t = pendingMap.current; pendingMap.current = null;
+    setSelected(null); // lieu : re-sélection (la pop-over s'ouvre à nouveau) ; région : aucune pop-over
+    let timer;
+    const off = when('mapReady', () => { timer = setTimeout(() => (t.id ? select(t.id) : showRegion(t.region)), 160); });
+    return () => { off(); clearTimeout(timer); };
+  }, [place]); // eslint-disable-line react-hooks/exhaustive-deps
+  // Explorer : pop-over (ordinateur) ou plein écran (mobile). Depuis la carte, un lieu choisi est mis en avant
+  // sur la carte ; depuis une fiche, sa fiche s'ouvre.
+  const [explore, setExplore] = useState(null); // { region, anchor }
+  const exploreBtn = useRef(null);
+  const openExplorer = (region = null) => {
+    if (!desktop) { setExplore({ region }); return; }
+    if (!place) { setExplore({ region, anchor: { top: 12, left: SIDEBAR_W + 12 } }); return; }
+    const b = exploreBtn.current?.getBoundingClientRect();
+    setExplore({ region, anchor: b ? { top: b.bottom + 12, left: Math.max(12, Math.min(b.left, window.innerWidth - 732)) } : { top: 100, right: 12 } });
+  };
+  useEffect(() => { setExplore(null); }, [route]);
+  // Ordinateur : la fiche reste en page complète, la barre GuideMe élargie au-dessus ; le logo ramène à la carte
+  const logoToMap = (e) => {
+    if (!e.target.closest('.brand') || e.metaKey || e.ctrlKey || e.shiftKey) return;
+    e.preventDefault(); close();
+  };
+  const crumbRegion = place ? regionOf(place.id) : null;
+  const crumbGp = grandPaysOf(crumbRegion);
+
   // Quand on ouvre une fiche, la carte montre tout le Finistère, le lieu mis en avant
   useEffect(() => {
     if (!place) return;
@@ -441,7 +478,7 @@ export default function App() {
       {!desktop && !place && (
         <header className="topbar">
           <Brand />
-          <ProgressFlag visited={visited} onPick={select} onAccount={(t = 0) => setAccount(t)} onTerritory={showTerritory} onOpenChange={progressOpen} onTodo={() => changeTag('wanted')} onFocusType={(id) => mapRef.current?.focusType(id)} />
+          <ProgressFlag visited={visited} onAccount={(t = 0) => setAccount(t)} onTerritory={showTerritory} onOpenChange={progressOpen} onTodo={() => changeTag('wanted')} onFocusType={(id) => mapRef.current?.focusType(id)} />
           <ProfileMenu onOpen={open} onAccount={(t = 0) => setAccount(t)} />
         </header>
       )}
@@ -479,7 +516,7 @@ export default function App() {
 
       {desktop && (
         <aside className="sidebar">
-          <header className="brand-bar"><Brand /><ProgressFlag visited={visited} onPick={select} onAccount={(t = 0) => setAccount(t)} onTerritory={showTerritory} onOpenChange={(o) => o && mapRef.current?.goHome()} onFocusType={(id) => mapRef.current?.focusType(id)} onHoverPays={(r, ids) => mapRef.current?.hoverPays(r?.id, r?.color, ids)} /><ProfileMenu onOpen={open} onAccount={(t = 0) => setAccount(t)} /></header>
+          <header className="brand-bar"><Brand /><ProgressFlag visited={visited} onExplore={() => openExplorer()} onAccount={(t = 0) => setAccount(t)} onTerritory={showTerritory} onOpenChange={(o) => o && mapRef.current?.goHome()} onFocusType={(id) => mapRef.current?.focusType(id)} onHoverPays={(r, ids) => mapRef.current?.hoverPays(r?.id, r?.color, ids)} /><ProfileMenu onOpen={open} onAccount={(t = 0) => setAccount(t)} /></header>
           {filtersOpen ? (
             // Panneau de filtres : même composant que la page de filtres mobile (une seule interface)
             <FiltersPage panel tag={tag} zone={zone} types={types} prots={prots} actives={deskActives} count={visible.length}
@@ -569,16 +606,40 @@ export default function App() {
       )}
       {welcomeOpen && !place && <Welcome onClose={closeWelcome} />}
       {cheer && <div className={`cheer ${cheer.big ? 'is-big' : ''}`} role="status" key={cheer.title + visited.length}><span className="cheer-ico">{cheer.big ? <Icon name="trophy" size={18} /> : cheer.type ? <TypeIcon name={cheer.type} size={22} mono="var(--green-500)" /> : <Icon name="check" size={16} stroke={3} />}</span><span className="cheer-txt"><strong>{cheer.title}</strong><small>{cheer.text}</small></span>{cheer.region && <span className="cheer-flag"><TerritoryFlag region={cheer.region} /></span>}</div>}
-      {place && desktop && <div className="guide-backdrop" onClick={close} aria-hidden="true" />}
-      {place && <Suspense fallback={<div className="guide-loading" aria-busy="true" />}><Guide key={place.id} place={place} onClose={close} variant="modal" /></Suspense>}
+      {place && desktop && (
+        // Ordinateur : la barre GuideMe reste à sa place et s'élargit sur toute la largeur au-dessus de la fiche
+        <header className="brand-bar fiche-bar" onClickCapture={logoToMap}>
+          <Brand />
+          <button ref={exploreBtn} className={`bar-btn ${explore ? 'is-open' : ''}`} data-track="explorer" onClick={() => (explore ? setExplore(null) : openExplorer())} aria-expanded={!!explore} aria-haspopup="dialog">Explorer <Icon name="chevron" size={14} stroke={2.6} dir="down" /></button>
+          <button className="bar-btn" data-track="fiche-carte" onClick={() => goMapPlace(place.id)}><Icon name="map" size={17} /> Carte</button>
+          <ProgressFlag visited={visited} onAccount={(t = 0) => setAccount(t)} onExplore={() => openExplorer()} />
+          <ProfileMenu onOpen={open} onAccount={(t = 0) => setAccount(t)} />
+        </header>
+      )}
+      {place && <Suspense fallback={<div className="guide-loading" aria-busy="true" />}><Guide key={place.id} place={place} onClose={close} variant="modal" full={desktop} onMap={goMapPlace} onMapRegion={goMapRegion}
+        top={desktop ? (
+          // Fil d'Ariane : Finistère (la carte) › grand pays › pays (Explorer ouvert sur ce territoire) › lieu
+          <nav className="crumbs" aria-label="Fil d'Ariane">
+            <button onClick={close}>Finistère</button>
+            {crumbGp && <><Icon name="chevron" size={12} stroke={2.6} /><button onClick={() => openExplorer(crumbGp.pays.find((r) => r.ids.length) || crumbRegion)}>{crumbGp.label}</button></>}
+            {crumbRegion && <><Icon name="chevron" size={12} stroke={2.6} /><button onClick={() => openExplorer(crumbRegion)}>{crumbRegion.label}</button></>}
+            <Icon name="chevron" size={12} stroke={2.6} /><span aria-current="page">{place.shortTitle}</span>
+          </nav>
+        ) : (
+          // Mobile : barre GuideMe en haut de la fiche (logo, Explorer, compte), qui défile avec la page
+          <header className="topbar topbar--fiche" onClickCapture={logoToMap}>
+            <Brand />
+            <button className="bar-btn" data-track="explorer" onClick={() => openExplorer()} aria-haspopup="dialog">Explorer <Icon name="chevron" size={14} stroke={2.6} dir="down" /></button>
+            <ProfileMenu onOpen={open} onAccount={(t = 0) => setAccount(t)} />
+          </header>
+        )} /></Suspense>}
+      {explore && (
+        <Explorer visited={visited} currentId={place?.id || selected} initialRegion={explore.region?.id} mobile={!desktop} anchor={explore.anchor} onClose={() => setExplore(null)}
+          onPick={(id) => { setExplore(null); if (place) open(id); else select(id); }}
+          onShowRegion={(r) => { setExplore(null); if (place) goMapRegion(r); else showRegion(r); }} />
+      )}
       {geoAsk && <Suspense fallback={null}><GeoPrompt denied={geoAsk === 'denied'} onClose={() => setGeoAsk(null)} onAccept={() => { setGeoAsk(null); mapRef.current?.locate(); }} /></Suspense>}
       {account != null && <Suspense fallback={null}><AccountPage tab={account} geoOn={geoOn} onGeo={(on) => (on ? mapRef.current?.locate() : mapRef.current?.stopLocate())} visited={visited} wanted={wanted} onClose={() => setAccount(null)} onOpen={(id) => { setAccount(null); open(id); }} /></Suspense>}
-      {place && desktop && (
-        <div className="modal-actions">
-          <button className="modal-action" onClick={close} aria-label="Fermer la fiche"><Icon name="close" size={20} stroke={2.2} /></button>
-          <button className="modal-action modal-action--share" data-track="partager-fiche" onClick={() => sharePlace(place)} aria-label="Partager"><Icon name="share" size={20} stroke={2.2} /></button>
-        </div>
-      )}
     </div>
   );
 }

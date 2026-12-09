@@ -1,5 +1,9 @@
 // Fiche : petits blocs communs (sections repliables, lieux proches, pied de fiche).
 import { useMemo } from 'react';
+import { PLACES, regionOf } from '../../data/placesLight.js';
+import { ZONE_SUBJECT } from '../../lib/listLabels.js';
+import { useTodo, useVisited } from '../../state/index.js';
+import PlaceCard from '../PlaceCard.jsx';
 import logoGrisRaw from '../../assets/logo-guideme-gris.svg?raw';
 import ENRICH from '../../data/enrichScores.json';
 import { nearbyPlaces } from '../../data/links.js';
@@ -42,6 +46,41 @@ export function Nearby({ place }) {
           </li>
         ))}
       </ul>
+    </section>
+  );
+}
+
+// « du Cap Sizun », « de la Cornouaille », « de l'Aven », « d'Ouessant »
+const ofZone = (r) => {
+  const s = ZONE_SUBJECT[r.id] || r.label;
+  if (/^Le /.test(s)) return `du ${s.slice(3)}`;
+  if (/^La /.test(s)) return `de la ${s.slice(3)}`;
+  if (/^L'/.test(s)) return `de l'${s.slice(2)}`;
+  return /^[AEIOUÉÈYH]/i.test(s) ? `d'${s}` : `de ${s}`;
+};
+const openPlace = (id) => { history.pushState(null, '', `${BASE}lieu/${id}/`); window.dispatchEvent(new PopStateEvent('popstate')); };
+
+// Fin de fiche (mobile) : les pépites voisines (photo, distance, ★ ✓), puis un grand bouton vers la carte de la région
+export function NearbyEnd({ place, onMapRegion }) {
+  const list = useMemo(() => nearbyPlaces(place, 4), [place]);
+  const [visited, toggleVisited] = useVisited();
+  const [wanted, toggleWanted] = useTodo();
+  const region = regionOf(place.id);
+  const n = region ? PLACES.filter((p) => p.available && region.ids.includes(p.id)).length : 0;
+  if (!list.length) return null;
+  return (
+    <section className="section nearby-end">
+      <div className="section-head"><h2>Les pépites autour</h2></div>
+      <div className="nearby-end-list">
+        {list.map(({ place: p, km }) => (
+          <PlaceCard key={p.id} place={p} km={km} onOpen={openPlace} onSelect={openPlace} visited={visited.includes(p.id)} onToggleVisited={toggleVisited} wanted={wanted.includes(p.id)} onToggleWanted={toggleWanted} />
+        ))}
+      </div>
+      {region && onMapRegion && (
+        <button className="nearby-end-cta" onClick={() => onMapRegion(region)}>
+          <Icon name="map" size={18} /> Voir les {n} pépites {ofZone(region)} sur la carte
+        </button>
+      )}
     </section>
   );
 }

@@ -384,9 +384,6 @@
   background-color: var(--white-a30);
   filter: brightness(1.35);
 }
-.allspots-region > .progress-bar {
-  margin-bottom: var(--sp-12);
-}
 /* Pop-over de progression (ordinateur) : titre, barre, compteur ; sans traits autour des territoires ; « Voir toutes mes stats » */
 .progress-menu .progress-head {
   margin-bottom: var(--sp-16);
@@ -1075,167 +1072,6 @@
   }
 }
 
-/* ── .allspots ── */
-/* Tous les spots par pays : grande fenêtre noire par-dessus la carte */
-.allspots-backdrop {
-  position: fixed;
-  inset: 0;
-  z-index: 80;
-  background: var(--ink-a40);
-  animation: fade .2s ease;
-}
-.allspots {
-  position: absolute;
-  top: 12px;
-  bottom: 12px;
-  left: 12px;
-  right: 12px;
-  background: var(--g-900);
-  color: var(--g-0);
-  border-radius: var(--r-md);
-  box-shadow: var(--shadow-lg);
-  display: flex;
-  flex-direction: column;
-  overflow: hidden;
-}
-.allspots-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--sp-12);
-  padding: var(--sp-20) var(--sp-24) var(--sp-16);
-  border-bottom: 1px solid var(--white-a8);
-}
-.allspots-head strong {
-  display: block;
-  font-family: var(--font-title);
-  font-size: var(--fs-2xl);
-}
-.allspots-head b {
-  color: var(--green-400);
-}
-.allspots-close {
-  width: 36px;
-  height: 36px;
-  border-radius: var(--r-sm);
-  display: grid;
-  place-items: center;
-  color: var(--g-0);
-  background: var(--white-a8);
-}
-.allspots-close:hover {
-  background: var(--white-a15);
-}
-.allspots-grid {
-  flex: 1;
-  overflow-y: auto;
-  padding: var(--sp-20) var(--sp-24) var(--sp-24);
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-  gap: var(--sp-24) var(--sp-20);
-  align-content: start;
-}
-.allspots-region h4 {
-  display: flex;
-  align-items: center;
-  gap: var(--sp-12);
-  margin: 0 0 var(--sp-8);
-  font-size: var(--fs-lg);
-}
-.allspots-flag {
-  width: 34px;
-  height: 24px;
-  border-radius: var(--r-xs);
-  overflow: hidden;
-  flex: none;
-}
-.allspots-title {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  line-height: var(--lh-tight);
-}
-.allspots-title small {
-  font-size: var(--fs-xs);
-  font-weight: var(--fw-medium);
-  color: var(--white-a60);
-  text-transform: uppercase;
-  letter-spacing: var(--ls-caps);
-}
-.allspots-region h4 em {
-  font-style: normal;
-  font-size: var(--fs-sm);
-  font-weight: var(--fw-bold);
-  color: var(--white-a60);
-  background: var(--white-a8);
-  padding: var(--sp-4) var(--sp-8);
-  border-radius: var(--r-sm);
-}
-.allspots-region ul {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: grid;
-  gap: var(--sp-6);
-}
-.allspots-region li button {
-  width: 100%;
-  display: flex;
-  align-items: center;
-  gap: var(--sp-12);
-  padding: var(--sp-6);
-  border-radius: var(--r-sm);
-  color: var(--g-0);
-  text-align: left;
-  transition: background .15s;
-}
-.allspots-region li button:hover {
-  background: var(--white-a8);
-}
-.allspots-thumb {
-  width: 52px;
-  height: 40px;
-  border-radius: var(--r-sm);
-  overflow: hidden;
-  background: var(--g-800);
-  flex: none;
-}
-.allspots-thumb img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
-.allspots-name {
-  flex: 1;
-  font-size: var(--fs-base);
-  font-weight: var(--fw-semibold);
-  display: flex;
-  flex-direction: column;
-}
-.allspots-name small {
-  font-size: var(--fs-sm);
-  font-weight: var(--fw-regular);
-  color: var(--white-a60);
-}
-.allspots-region li button.is-done .allspots-name {
-  color: var(--green-400);
-}
-.allspots-check {
-  width: 22px;
-  height: 22px;
-  border-radius: 50%;
-  background: var(--green-500);
-  display: grid;
-  place-items: center;
-  flex: none;
-}
-@media (min-width: 900px) {
-  .allspots {
-    left: 492px;
-  }
-}
-
 /* ── .fold (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
 .fold-ico {
   flex: 0 0 30px;
@@ -1728,3 +1564,13 @@
 }
 
 @keyframes terr-open { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+
+/* ── .progress-menu (fiche) ── */
+/* Barre élargie de la fiche : la popup de progression s'ouvre sous la jauge, à droite */
+@media (min-width: 900px) {
+  .fiche-bar .progress-menu.is-docked {
+    left: auto;
+    right: 12px;
+    width: 400px !important;
+  }
+}

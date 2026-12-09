@@ -132,7 +132,7 @@ export function IdStrip({ place }) {
 
 // Carte d'identité : une ligne par info (libellé à gauche, valeur à droite), labels, puis carte carrée,
 // adresse et itinéraire dans le même bloc
-export function IdentityCard({ place, onRoute }) {
+export function IdentityCard({ place, onRoute, onMap }) {
   const region = regionOf(place.id);
   const gp = grandPaysOf(region);
   const type = TAGS.find((t) => t.id === primaryTagOf(place));
@@ -172,7 +172,7 @@ export function IdentityCard({ place, onRoute }) {
           </dd></div>
         )}
       </dl>
-      <div className="idc-map"><MiniMap place={place} overview /></div>
+      <div className="idc-map"><MiniMap place={place} overview onMap={onMap} /></div>
       {place.access && <AccessRow access={place.access} />}
       <Address place={place} />
       <RouteMenu place={place} />

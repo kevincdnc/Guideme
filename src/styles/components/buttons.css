@@ -369,3 +369,34 @@
 
 /* ── Animations ── */
 @keyframes boxFill { 0% { transform: scale(.85); } 60% { transform: scale(1.08); } 100% { transform: none; } }
+
+/* ── .bar-btn ── */
+/* Bouton de la barre noire GuideMe (Explorer, Carte) : même gris et même hauteur que la jauge de progression */
+.bar-btn {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-8);
+  height: 46px;
+  padding: 0 var(--sp-16);
+  border-radius: var(--r-sm);
+  background: var(--g-800);
+  color: var(--g-0);
+  font-size: var(--fs-base);
+  font-weight: var(--fw-semibold);
+  transition: background .15s;
+}
+.bar-btn:hover,
+.bar-btn.is-open {
+  background: var(--white-a15);
+}
+.bar-btn.is-open svg {
+  transform: rotate(-90deg) !important;
+}
+@media (max-width: 899px) {
+  .bar-btn {
+    height: var(--tag-h);
+    padding: 0 var(--sp-12);
+    gap: var(--sp-6);
+  }
+}

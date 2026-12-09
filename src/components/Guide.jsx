@@ -10,7 +10,7 @@ import { factIcon, factInfo, factKicker, isDate } from './guide/facts.js';
 import { IdStrip, IdentityCard, LighthouseSheet } from './guide/Identity.jsx';
 import { Legends } from './guide/Legends.jsx';
 import { FilmBlock, MediaTabs, SectionFigure } from './guide/Media.jsx';
-import { BASE, Fold, GuideCredit, Nearby } from './guide/parts.jsx';
+import { BASE, Fold, GuideCredit, Nearby, NearbyEnd } from './guide/parts.jsx';
 import { RouteModal } from './guide/Route.jsx';
 import { AnecdoteSlider, FunFact } from './guide/Stories.jsx';
 import { Timeline } from './guide/Timeline.jsx';
@@ -29,7 +29,10 @@ import SafeImg from './SafeImg.jsx';
 //   timeline[], funFact, archives[], photos[], videos[], film, practical[], sources[].
 // ======================================================================
 
-export default function Guide({ place: lite, onClose, variant = 'panel' }) {
+// full : fiche en page complète sous la barre GuideMe (ordinateur) ; top : bloc posé en haut de la page
+// (barre GuideMe sur mobile, fil d'Ariane sur ordinateur) ; onMap / onMapRegion : retour à la carte, centrée
+// sur le lieu ou sur sa région
+export default function Guide({ place: lite, onClose, variant = 'panel', full = false, top = null, onMap, onMapRegion }) {
   // L'accueil ne connaît qu'un résumé du lieu : la fiche prend le contenu complet (places.js)
   const place = getFullPlace(lite.id) || lite;
   const anecdoteSections = place.sections.filter((s) => s.anecdotes && !s.paragraphs);
@@ -170,7 +173,7 @@ export default function Guide({ place: lite, onClose, variant = 'panel' }) {
 
   // Échap ferme la fiche (desktop)
   useEffect(() => {
-    const onKey = (e) => { if (e.key === 'Escape' && !lightbox && onClose) onClose(); };
+    const onKey = (e) => { if (e.key === 'Escape' && !lightbox && onClose && !document.querySelector('.xp-backdrop, .progress-menu')) onClose(); };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
   }, [lightbox, onClose]);
@@ -244,12 +247,12 @@ export default function Guide({ place: lite, onClose, variant = 'panel' }) {
   };
 
   return (
-    <article className={`guide guide--${variant}`} aria-label={place.title}>
+    <article className={`guide guide--${variant} ${full ? 'guide--full' : ''}`} aria-label={place.title}>
       <div className={`guide-bar ${compact ? 'is-compact' : ''}`}>
         {isPage ? (
           <span className="guide-brand"><Brand /></span>
         ) : (
-          <button className="icon-btn guide-back" onClick={onClose} aria-label="Retour à la carte"><Icon name="back" /></button>
+          <button className="icon-btn guide-back" onClick={() => (onMap ? onMap(place.id) : onClose())} aria-label="Retour à la carte"><Icon name="back" /></button>
         )}
         <span className="guide-bar-title">{place.shortTitle}</span>
         <nav className="guide-nav" aria-label="Sections">
@@ -280,6 +283,7 @@ export default function Guide({ place: lite, onClose, variant = 'panel' }) {
       </div>
 
       <div className="guide-scroll" ref={scroller}>
+        {top}
         <header className="hero-strip" ref={heroRef}>
           {allImages.length ? (
             <div className="hero-strip-track" ref={stripRef} onScroll={updateStrip}>
@@ -292,6 +296,8 @@ export default function Guide({ place: lite, onClose, variant = 'panel' }) {
           ) : (
             <div className="hero-empty"><Icon name={place.icon || 'pin'} size={56} stroke={1.6} /></div>
           )}
+          {/* Mobile : retour à la carte, centrée sur le lieu (bouton noir en bas à gauche de la photo) */}
+          {onMap && <button className="hero-map-btn mobile-only" onClick={() => onMap(place.id)}><Icon name="map" size={16} /> Voir sur la carte</button>}
           {allImages.length > 1 && <>
             {/* navigation discrète en bas à droite (visible au survol) : précédent, compteur, suivant */}
             <div className="hero-pager">
@@ -462,7 +468,7 @@ export default function Guide({ place: lite, onClose, variant = 'panel' }) {
         {/* 9. Infos pratiques (la carte et l'itinéraire sont dans la carte d'identité) */}
         <section id="sec-pratique" data-nav="pratique" className="section folds" data-chap="Y aller">
           <div className="section-head"><h2>Y aller</h2></div>
-          <div className="pratique-mobile"><IdentityCard place={place} onRoute={() => setRouteOpen(true)} /></div>
+          <div className="pratique-mobile"><IdentityCard place={place} onRoute={() => setRouteOpen(true)} onMap={onMap} /></div>
           {place.practical?.length > 0 && (
             <Fold title="Infos pratiques" count={place.practical.length} icon="pin">
               <ul className="practical practical--compact">
@@ -493,12 +499,14 @@ export default function Guide({ place: lite, onClose, variant = 'panel' }) {
 
         <aside className="guide-aside">
           <div className="aside-stack">
-            <IdentityCard place={place} onRoute={() => setRouteOpen(true)} />
+            <IdentityCard place={place} onRoute={() => setRouteOpen(true)} onMap={onMap} />
           </div>
         </aside>
         </div>
         {/* Tout en bas, hors de l'article : les lieux voisins */}
-        <div className="guide-after"><Nearby place={place} /></div>
+        {/* ordinateur : « À voir autour » ; mobile : pépites voisines puis bouton vers la carte de la région */}
+        <div className="guide-after desk-only"><Nearby place={place} /></div>
+        <div className="guide-after mobile-only"><NearbyEnd place={place} onMapRegion={onMapRegion} /></div>
         <GuideCredit id={place.id} />
         {routeOpen && <RouteModal place={place} onClose={() => setRouteOpen(false)} />}
         <div className="guide-end" />
