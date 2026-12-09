@@ -1307,11 +1307,12 @@
   border-radius: 50%;
   display: grid;
   place-items: center;
-  background: var(--y-500);
-  color: var(--g-900);
-  font: var(--fw-black) var(--fs-sm)/var(--lh-none) var(--font);
+  background: var(--g-800);
+  color: var(--white-a60);
+  font: var(--fw-bold) var(--fs-xs)/var(--lh-none) var(--font);
   font-style: normal;
   box-shadow: 0 0 0 3px var(--g-900);
+  border: 1px solid var(--white-a15);
 }
 .wl-step-t b {
   font-weight: var(--fw-bold);
@@ -1322,7 +1323,7 @@
   color: var(--g-0);
   font-weight: var(--fw-bold);
   display: block;
-  margin-top: var(--sp-8);
+  margin-top: var(--sp-6);
 }
 /* ── .map (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
 @media (min-width: 900px) {
@@ -1333,11 +1334,11 @@
 /* ── .wl-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
 @media (min-width: 900px) {
   .wl-steps i {
-    width: 32px;
-    height: 32px;
-    top: -16px;
-    margin-left: calc(var(--sp-16) * -1);
-    font-size: var(--fs-lg);
+    width: 24px;
+    height: 24px;
+    top: -12px;
+    margin-left: calc(var(--sp-12) * -1);
+    font-size: var(--fs-sm);
   }
 }
 /* ── .lg-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
@@ -1399,3 +1400,46 @@
 }
 /* ── Animations ── */
 @keyframes veil-spin { to { transform: rotate(360deg); } }
+
+/* ── Popup d'accueil : illustrations des étapes (public/welcome/), cartes droites ── */
+.wl-map img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 30% 45%;
+}
+.wl-steps .wl-ill {
+  position: relative;
+  width: 100%;
+}
+.wl-ill-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.wl-steps li,
+.wl-steps li:nth-child(n) {
+  transform: none;
+}
+@media (min-width: 900px) {
+  /* titre sur 2 lignes : « Connais-tu vraiment » puis « le Finistère ? » ; types un peu plus petits */
+  .wl-br-m {
+    display: none;
+  }
+  .wl-types {
+    height: 60px !important;
+  }
+  .wl-type {
+    top: 10px;
+    width: 40px;
+    height: 40px;
+    margin-left: calc(var(--sp-20) * -1);
+    transform: translateX(calc(var(--d) * 44px)) scale(.8);
+  }
+  .wl-type.is-on {
+    transform: translateX(0) scale(1);
+  }
+}

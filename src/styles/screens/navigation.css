@@ -746,22 +746,7 @@
   overflow: hidden;
   height: calc(var(--wl-ill-h) + var(--sp-8));
 }
-.wl-stamp-wrap {
-  position: relative;
-  display: inline-block;
-}
-.wl-ok {
-  position: absolute;
-  right: -12px;
-  bottom: -11px;
-  width: 24px;
-  height: 24px;
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  background: var(--flag-done);
-  box-shadow: 0 0 0 2px var(--g-900);
-}
+
 /* types : celui du milieu en blanc, les autres en gris uni sans fond */
 /* Accueil : -20 % sur les types, sans pied de page ; la popup se cale exactement sur la barre GuideMe (mobile) */
 .wl-types {
@@ -782,89 +767,7 @@
 .wl-steps {
   margin-bottom: calc(var(--sp-6) * -1);
 }
-/* l'image de la carte, agrandie (--wl-map-zoom) et décalée pour que le repère tombe au milieu, aux 4/5 de la hauteur */
-.wl-map-bg {
-  position: absolute;
-  left: 50%;
-  width: calc(var(--wl-map-zoom) * 100%);
-  aspect-ratio: 1240 / 1600;
-  background: center / 100% 100% no-repeat;
-  transform: translate(calc(var(--px) * -100%), calc(var(--py) * -100%));
-  top: 50%;
-}
-.wl-pop {
-  position: absolute;
-  bottom: calc((1 - var(--pin-top)) * 100% + var(--sp-6));
-  transform: translateX(-50%) rotate(-3deg);
-  padding: var(--sp-2);
-  border-radius: var(--r-xs);
-  background: var(--g-900);
-  box-shadow: var(--shadow-sm);
-}
-/* 2. page de fiche en parchemin (titre + lignes) et sa médaille */
-.wl-tale {
-  position: relative;
-  display: inline-block;
-}
-.wl-tale svg {
-  display: block;
-  overflow: visible;
-}
-.wl-tale-s1 {
-  stop-color: var(--lg-paper);
-}
-.wl-tale-s2 {
-  stop-color: var(--lg-parchment);
-}
-.wl-tale-b0 {
-  stop-color: var(--lg-accent);
-  stop-opacity: 0;
-}
-.wl-tale-b1 {
-  stop-color: var(--lg-accent);
-  stop-opacity: .4;
-}
-.wl-tale-shadow {
-  fill: var(--ink-a40);
-}
-.wl-tale-sheet {
-  stroke: var(--lg-accent);
-  stroke-width: .6;
-}
-.wl-tale-curl {
-  fill: var(--lg-parchment);
-  stroke: var(--lg-accent);
-  stroke-width: .6;
-  stroke-linejoin: round;
-}
-.wl-tale-tri path {
-  fill: none;
-  stroke: var(--lg-accent);
-  stroke-width: 1.5;
-  stroke-linecap: round;
-}
-.wl-tale-lines path {
-  stroke: var(--lg-accent);
-  stroke-opacity: .4;
-  stroke-width: 1.6;
-  stroke-linecap: round;
-}
-.wl-tale-ribbon {
-  fill: var(--blue-500);
-}
-.wl-tale-coin {
-  fill: var(--medal-or);
-  stroke: var(--medal-or-deep);
-  stroke-width: 1.2;
-}
-.wl-tale-ring {
-  fill: none;
-  stroke: var(--medal-or-deep);
-  stroke-width: .6;
-}
-.wl-tale-star {
-  fill: var(--medal-or-ink);
-}
+
 
 @media (max-height: 620px) {
   .wl-sp {
@@ -931,9 +834,7 @@
   margin-top: var(--sp-16);
 }
 @media (min-width: 900px) {
-  .wl-pop {
-    padding: var(--sp-4);
-  }
+
   .wl-steps {
     gap: var(--sp-24);
     margin-top: var(--sp-48);
