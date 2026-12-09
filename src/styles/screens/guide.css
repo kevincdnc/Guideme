@@ -1023,9 +1023,16 @@ details.sources[open] > summary {
     animation: fade .2s ease;
   }
   /* l'espace de la barre GuideMe est dans le contenu qui défile (la barre part avec la page) */
+  /* photos de couverture à la largeur de la barre GuideMe (12 px des bords), collées sous la barre ;
+     le reste de la fiche garde sa largeur de lecture, centré */
   .guide--full .guide-scroll {
-    padding: 0 max(var(--sp-12), calc((100% - var(--modal-w)) / 2));
-    padding-top: calc(var(--sp-80) + var(--sp-20)); /* barre GuideMe : 12 + 76 + 12 */
+    padding: 0 var(--sp-12);
+    padding-top: calc(var(--sp-80) + var(--sp-8)); /* barre GuideMe : 12 + 76 */
+  }
+  .guide--full .guide-scroll > :not(.hero-strip) {
+    max-width: var(--modal-w);
+    margin-left: auto;
+    margin-right: auto;
   }
   .guide--full .guide-layout {
     padding: 0 var(--sp-24);
