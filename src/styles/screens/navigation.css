@@ -836,7 +836,7 @@
 @media (min-width: 900px) {
 
   .wl-steps {
-    gap: var(--sp-24);
+    gap: calc(var(--sp-4) + var(--sp-6)); /* 10 px (24 px − 60 %) */
     margin-top: var(--sp-48);
   }
   .wl-map {

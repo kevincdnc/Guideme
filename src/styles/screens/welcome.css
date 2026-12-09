@@ -545,9 +545,9 @@
   }
   /* Pop-up de bienvenue, ordinateur : plus large et moins haute. Titre à gauche, types qui défilent juste
      à sa droite ; étapes 1-2-3 en grand dessous ; même marge (48 px) sur tous les bords, CTA compris.
-     Largeur 680 px (−15 %), logo → titre 40 px, titre → description 28 px, phrase « Penn-ar-Bed » en 16 px. */
+     Largeur 748 px (680 px + 10 %), logo → titre 40 px, titre → description 28 px, description en 18 px. */
   .wl-card {
-    width: min(680px, 100%);
+    width: min(748px, 100%);
     height: auto;
     max-height: calc(100dvh - 24px);
     border-radius: var(--r-lg);
@@ -572,7 +572,7 @@
   .wl-lead {
     grid-area: lead;
     margin-top: calc(var(--sp-32) + var(--sp-4));
-    font-size: var(--fs-lg);
+    font-size: var(--fs-xl);
   }
   .wl-type-label {
     grid-area: label;
@@ -636,10 +636,10 @@
   .wl-steps li:nth-child(n),
   .wl-steps li {
     gap: var(--sp-12);
-    padding: var(--sp-24) var(--sp-16) var(--sp-20);
+    padding: calc(var(--sp-24) + var(--sp-4)) var(--sp-16) calc(var(--sp-24) + var(--sp-4));
   }
   .wl-steps li.wl-step-map {
-    padding: var(--sp-8) var(--sp-8) var(--sp-20);
+    padding: var(--sp-12) var(--sp-8) calc(var(--sp-24) + var(--sp-4));
   }
   .wl-ill {
     height: var(--wl-ill-h-desk);
@@ -647,7 +647,7 @@
 
   .wl-dare {
     grid-area: dare;
-    margin: var(--sp-40) 0 var(--sp-32);
+    margin: var(--sp-48) 0 var(--sp-40);
     font-size: var(--fs-xl);
   }
   .wl-step-t {
