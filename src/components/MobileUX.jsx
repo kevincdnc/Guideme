@@ -70,7 +70,7 @@ export function Welcome({ onClose }) {
         </header>
         <div className="wl-sp" />
         <h2 id="welcome-title" className="wl-title">Connais-tu<br className="wl-br-m" /> vraiment<br /><span className="wl-mark">le Finistère&nbsp;?</span></h2>
-        <p className="wl-lead"><b>{n} pépites</b> spectaculaires et insolites du bout du monde à découvrir.</p>
+        <p className="wl-lead"><b>{n} pépites</b> du bout du monde, des siècles d'histoire et de légendes.</p>
         <div className="wl-sp" />
         <ol className="wl-steps">
           <li className="wl-step-map"><i>1</i><WelcomeMap /><span className="wl-step-t"><b>Explore</b><br />les pépites</span></li>

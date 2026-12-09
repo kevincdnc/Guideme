@@ -365,6 +365,19 @@ ${sitemap.map((s) => `  <url><loc>${s.url}</loc><lastmod>${s.lastmod}</lastmod>$
 </urlset>
 `);
       fs.writeFileSync(path.join(outDir, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: ${base}admin/\n\nSitemap: ${site}sitemap.xml\n`);
+      // ---------- llms.txt : présentation du site pour les assistants IA (format llmstxt.org), invisible pour les visiteurs ----------
+      const llms = [
+        `# ${BRAND}`, '',
+        `> Guide gratuit et ludique du Finistère (Bretagne) : ${places.length} lieux remarquables (pointes, phares, chapelles, mégalithes, ports…) racontés en français, avec leur histoire, leurs anecdotes, leurs légendes et des infos pratiques. Le visiteur coche les lieux qu'il a vus et part à la conquête du Finistère.`, '',
+        'Les textes sont rédigés à partir de sources citées sur chaque fiche (Wikipédia, base Mérimée, archives de l’INA, sites officiels) et de recherches sur le terrain. Les faits établis sont distingués des traditions et des légendes. Les photos sont libres de droits (Wikimedia Commons), avec auteur et licence ; les images générées par IA sont signalées. Chaque fiche indique sa date de mise à jour.', '',
+        ...GRANDS_PAYS.flatMap((g) => {
+          const rs = g.pays.filter((r) => ranked(r.ids).length);
+          if (!rs.length) return [];
+          return [`## ${g.label}`, '', `- [Tous les lieux : ${g.label}](${paysUrl(g)})`, ...rs.flatMap((r) => [`- [${r.label}](${paysUrl(r)})`, ...ranked(r.ids).map((p) => `  - [${p.title}](${pageUrl(p)}) : ${p.teaser.split(/(?<=[.!?])\s/)[0]}`)]), ''];
+        }),
+        '## Optional', '', `- [Plan du site](${site}sitemap.xml)`, '',
+      ].join('\n');
+      fs.writeFileSync(path.join(outDir, 'llms.txt'), llms);
       console.log(`prerender : ${places.length} pages de lieux, ${hubs} pages de pays, accueil, sitemap.xml (${sitemap.length} URL)`);
     },
   };
