@@ -39,7 +39,9 @@ export function useWelcome(enabled) {
 }
 
 // Illustrations des 3 étapes (public/welcome/, dessinées dans Figma) : globe, parchemin des légendes, tampon « Visité ».
-const STEPS = [['explore', 'Explore', 'Les pépites'], ['devoile', 'Dévoile leurs secrets', 'Histoires & Légendes'], ['coche', 'Coche', 'Tes visites']];
+// Mobile : une ligne de titre et une de description, d'où un libellé plus court pour l'étape 2 (4e et 5e valeurs).
+const STEPS = [['explore', 'Explore', 'Les pépites'], ['devoile', 'Dévoile leurs secrets', 'Histoires & Légendes', 'Dévoile', 'Leurs secrets'], ['coche', 'Coche', 'Tes visites']];
+const Alt = ({ d, m }) => (m ? <><span className="wl-only-d">{d}</span><span className="wl-only-m">{m}</span></> : d);
 
 export function Welcome({ onClose }) {
   const n = PLACES.filter((p) => p.available).length;
@@ -69,8 +71,8 @@ export function Welcome({ onClose }) {
         <p className="wl-lead"><b>{n} pépites</b> du bout du monde, des siècles d'histoire et de légendes.</p>
         <div className="wl-sp" />
         <ol className="wl-steps">
-          {STEPS.map(([img, t, sub], i) => (
-            <li key={img}><i>{i + 1}</i><img className="wl-ill" src={`${BASE}welcome/${img}.svg?v=2`} alt="" width="212" height="161" decoding="async" /><span className="wl-step-t"><b>{t}</b>{sub}</span></li>
+          {STEPS.map(([img, t, sub, tm, sm], i) => (
+            <li key={img}><i>{i + 1}</i><img className="wl-ill" src={`${BASE}welcome/${img}.svg?v=2`} alt="" width="212" height="161" decoding="async" /><span className="wl-step-t"><b><Alt d={t} m={tm} /></b><span><Alt d={sub} m={sm} /></span></span></li>
           ))}
         </ol>
         <div className="wl-sp wl-sp-steps" />

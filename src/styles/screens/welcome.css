@@ -784,3 +784,60 @@
     margin: var(--sp-16) 0;
   }
 }
+/* ---------- Pop-up d'accueil, mobile (retouches de décembre 2026) ----------
+   « Demat » et la main un cran plus petits (drapeau inchangé), titre −25 % (32 → 24 px), 2 px de moins entre
+   ses deux lignes, 4 px de plus avant la description ; étapes sur une ligne de titre et une de description ;
+   bouton aligné sur les bords du cadre des étapes, même marge (12 px) en dessous. */
+.wl-only-m {
+  display: none;
+}
+@media (max-width: 899px) {
+  .wl-only-d {
+    display: none;
+  }
+  .wl-only-m {
+    display: inline;
+  }
+  .wl-hello {
+    font-size: var(--fs-base);
+  }
+  .wl-hello img {
+    height: var(--fs-lg);
+  }
+  .wl-title {
+    font-size: var(--fs-3xl);
+  }
+  .wl-mark {
+    margin-top: calc(var(--sp-12) - var(--sp-2));
+  }
+  .wl-lead {
+    margin-top: calc(var(--sp-32) + var(--sp-4));
+  }
+  .wl-step-t b,
+  .wl-step-t > span {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 100%;
+  }
+  .wl-cta {
+    width: auto;
+    margin: 0 calc(var(--sp-12) * -1);
+  }
+  .wl-card {
+    padding-bottom: calc(var(--sp-12) + env(safe-area-inset-bottom));
+  }
+}
+@media (max-width: 899px) and (max-height: 700px) {
+  .wl-lead {
+    margin-top: var(--sp-24);
+  }
+}
+@media (max-width: 899px) and (max-height: 620px) {
+  .wl-mark {
+    margin-top: var(--sp-4);
+  }
+  .wl-lead {
+    margin-top: var(--sp-16);
+  }
+}
