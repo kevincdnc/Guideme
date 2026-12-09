@@ -101,14 +101,12 @@ export default function App() {
       return () => evs.forEach((e) => window.removeEventListener(e, on, true));
     }
     if (!LANDED_ON_PLACE) {
-      // téléphone : l'aperçu image suffit au premier affichage ; la vraie carte se prépare en arrière-plan
-      // 1 s après l'ouverture (navigateur au repos), ou tout de suite au premier geste
-      const on = () => setMapOn(true);
+      // téléphone : l'aperçu image suffit au premier affichage ; la vraie carte (lourde à dessiner) se crée au
+      // premier geste, en pratique le bouton de la pop-up d'accueil (comme sur ordinateur)
       const evs = ['pointerdown', 'touchstart', 'wheel', 'keydown'];
-      evs.forEach((e) => window.addEventListener(e, on, { once: true, passive: true }));
-      const idle = window.requestIdleCallback || ((f) => setTimeout(f, 1));
-      const t = setTimeout(() => idle(on, { timeout: 1500 }), 1000);
-      return () => { clearTimeout(t); evs.forEach((e) => window.removeEventListener(e, on)); };
+      const on = () => { evs.forEach((e) => window.removeEventListener(e, on, true)); setMapOn(true); };
+      evs.forEach((e) => window.addEventListener(e, on, { capture: true, passive: true }));
+      return () => evs.forEach((e) => window.removeEventListener(e, on, true));
     }
     if (!window.matchMedia('(min-width: 900px)').matches) return undefined;
     // Ordinateur, arrivée sur une fiche (plein écran, la carte est cachée derrière) : la carte se prépare dès que
