@@ -59,3 +59,16 @@ Le déploiement suivant ouvre les comptes. En local, ces deux lignes vont dans u
 - Page publique : `https://guideme.bzh/confidentialite/` (générée par `scripts/prerender.mjs`), à indiquer dans Google Cloud › Branding. À mettre à jour si un nouveau service externe est ajouté (envoi d'e-mails Brevo…).
 - « Supprimer mon compte » (Mon compte › Réglages) appelle `delete_my_account()` : après toute mise à jour de `supabase/schema.sql`, le recoller dans SQL Editor et lancer **Run**.
 - Connexion par code e-mail : masquée tant que l'envoi d'e-mails (SMTP) n'est pas branché. Une fois Brevo branché et le modèle d'e-mail modifié (étape 2), ajouter la variable GitHub `VITE_AUTH_EMAIL` = `1`.
+
+## Connexion à l'admin par Face ID / empreinte (clés d'accès)
+
+Tout l'admin (`/admin/`) est derrière la connexion : il ne s'ouvre que pour un compte de la table `admins`
+(vérifié par la base, fonction `is_admin`).
+
+1. Supabase › **Authentication › Passkeys** : activer « Enable Passkey authentication ».
+   Relying Party Display Name : `GuideMe.bzh` · Relying Party ID : `guideme.bzh` · Origins : `https://guideme.bzh`.
+   Ne plus changer le Relying Party ID ensuite (les clés existantes ne marcheraient plus).
+2. Se connecter à l'admin avec Google, puis **Configuration › Accès à l'admin › Ajouter Face ID / empreinte**,
+   sur chaque appareil (iPhone, Mac…).
+3. Se déconnecter puis se reconnecter avec « Se connecter avec Face ID ou empreinte ».
+4. Une fois que ça marche : réserver l'admin aux seules clés d'accès (à faire dans `is_admin`, `supabase/schema.sql`).

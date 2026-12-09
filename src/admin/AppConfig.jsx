@@ -2,7 +2,7 @@
 // (jamais de secret affiché). Côté navigateur : version en ligne, Supabase, connexion Google, pages publiques ;
 // côté base (administrateur connecté) : fonction admin_health() de supabase/schema.sql.
 import { useCallback, useEffect, useState } from 'react';
-import { useAdminSession, rpc, signIn, SB_URL, SB_KEY, hasSupabase } from './adminAuth.js';
+import { useAdminSession, rpc, SB_URL, SB_KEY, hasSupabase, viaPasskey, passkeyReady, listPasskeys, addPasskey, removePasskey } from './adminAuth.js';
 import { readSettings } from './github.js';
 import { Section, Copy, Who, ago, day, num } from './ui.jsx';
 
@@ -55,7 +55,7 @@ function siteSteps(b) {
   else version = { s: 'wait', d: `En ligne : ${short(BUILD_SHA)} · dernière version : ${short(head.sha)}. Recharge la page (la version en ligne a peut-être déjà changé).` };
   const urls = (b.sitemap?.v?.match(/<loc>/g) || []).length;
   return [
-    { t: 'Adresse sécurisée (HTTPS)', s: https ? 'ok' : local ? 'info' : 'ko', d: https ? `${location.host} répond en https : le cadenas s’affiche.` : local ? 'Aperçu local, sans https : normal sur cet ordinateur.' : 'Le Studio est ouvert en http : vérifie GitHub › Settings › Pages › « Enforce HTTPS ».' },
+    { t: 'Adresse sécurisée (HTTPS)', s: https ? 'ok' : local ? 'info' : 'ko', d: https ? `${location.host} répond en https : le cadenas s’affiche.` : local ? 'Aperçu local, sans https : normal sur cet ordinateur.' : 'L’admin est ouvert en http : vérifie GitHub › Settings › Pages › « Enforce HTTPS ».' },
     { t: 'Version en ligne', ...version },
     { t: 'Page Confidentialité et mentions légales', s: b.privacy?.v ? 'ok' : 'ko', d: b.privacy?.v ? 'En ligne.' : `Introuvable (${b.privacy?.e}).`, copy: [['Lien (Google Cloud › Branding)', `${SITE}/confidentialite/`]] },
     { t: 'Référencement (sitemap et robots.txt)', s: b.sitemap?.v && b.robots?.v ? 'ok' : 'ko', d: b.sitemap?.v ? `${num(urls)} pages déclarées aux moteurs de recherche${b.robots?.v ? '' : ' · robots.txt introuvable'}.` : `sitemap.xml introuvable (${b.sitemap?.e}).` },
@@ -98,6 +98,47 @@ function baseSteps(h) {
   ];
 }
 
+// Accès à l'admin : clés d'accès (Face ID, empreinte) enregistrées pour ton compte, et méthode de la connexion en cours
+function usePasskeys(ready) {
+  const [st, setSt] = useState({ list: null, busy: false, msg: '' });
+  const load = useCallback(() => { listPasskeys().then((list) => setSt((x) => ({ ...x, list })), (e) => setSt((x) => ({ ...x, list: [], msg: e.text }))); }, []);
+  useEffect(() => { if (ready) load(); }, [ready, load]);
+  const act = (fn, ok) => async () => {
+    setSt((x) => ({ ...x, busy: true, msg: '' }));
+    try { await fn(); setSt((x) => ({ ...x, busy: false, msg: ok })); load(); } catch (e) { setSt((x) => ({ ...x, busy: false, msg: e.text || e.message })); }
+  };
+  return { ...st, add: act(addPasskey, 'Clé d’accès ajoutée : déconnecte-toi puis reconnecte-toi avec Face ID ou ton empreinte pour tester.'), remove: (id) => act(() => removePasskey(id), 'Clé d’accès supprimée.')() };
+}
+function accessSteps(s, pk) {
+  const n = pk.list?.length || 0;
+  const via = viaPasskey(s.methods);
+  return [
+    { t: 'Connexion par Face ID ou empreinte', s: pk.list == null ? 'wait' : n ? 'ok' : 'todo',
+      d: pk.list == null ? 'Vérification…' : n ? `${n} clé${n > 1 ? 's' : ''} d’accès enregistrée${n > 1 ? 's' : ''} pour ton compte. Ajoutes-en une sur chaque appareil (iPhone, Mac…) pour ne jamais être bloqué.`
+        : passkeyReady() ? 'Aucune clé d’accès : ajoute celle de cet appareil, puis reconnecte-toi avec Face ID ou ton empreinte.' : 'Ce navigateur ne gère pas les clés d’accès.',
+      children: (
+        <>
+          {n > 0 && (
+            <ul className="st-keys">
+              {pk.list.map((k) => (
+                <li key={k.id}>
+                  <b>{k.friendly_name || 'Clé d’accès'}</b>
+                  <span className="st-muted">ajoutée le {day(k.created_at)}{k.last_used_at ? ` · utilisée ${ago(k.last_used_at)}` : ''}</span>
+                  <button type="button" className="st-link" disabled={pk.busy || n < 2} title={n < 2 ? 'Garde au moins une clé' : undefined} onClick={() => pk.remove(k.id)}>Supprimer</button>
+                </li>
+              ))}
+            </ul>
+          )}
+          {passkeyReady() && <button className="st-btn st-btn--primary st-step-btn" disabled={pk.busy} onClick={pk.add}>{pk.busy ? 'Patiente…' : 'Ajouter Face ID / empreinte de cet appareil'}</button>}
+          {pk.msg && <p className="st-keys-msg">{pk.msg}</p>}
+        </>
+      ) },
+    { t: 'Connexion en cours', s: via ? 'ok' : 'info',
+      d: via ? 'Ouverte avec une clé d’accès (Face ID, empreinte ou code de l’appareil).'
+        : `Ouverte avec Google${s.methods?.length ? ` (${s.methods.join(', ')})` : ''}. Une fois la connexion par Face ID testée, l’admin pourra être réservé aux seules clés d’accès.` },
+  ];
+}
+
 function Steps({ steps, from = 1 }) {
   return (
     <div className="st-card st-steps">
@@ -126,18 +167,20 @@ export default function AppConfig() {
   }, [s.phase]);
   useEffect(run, [run]);
 
+  const pk = usePasskeys(s.phase === 'ready');
+  const access = s.phase === 'ready' ? accessSteps(s, pk) : [];
   const gh = readSettings();
   const site = b ? siteSteps(b) : [];
   const auth = b ? authSteps(b) : [];
-  const studio = [{ t: 'Publication depuis le Studio', s: gh.token ? 'ok' : 'info', d: gh.token ? `Clé GitHub chargée dans cet onglet (${gh.repo}, branche ${gh.branch}).` : 'La clé GitHub se colle au moment de publier (Fiches › roue crantée) et reste le temps de l’onglet.' }];
+  const studio = [{ t: 'Publication depuis l’admin', s: gh.token ? 'ok' : 'info', d: gh.token ? `Clé GitHub chargée dans cet onglet (${gh.repo}, branche ${gh.branch}).` : 'La clé GitHub se colle au moment de publier (Fiches › roue crantée) et reste le temps de l’onglet.' }];
   let base = [];
   if (s.phase === 'off') base = [];
-  else if (s.phase !== 'ready') base = [{ t: 'Base de données', s: 'todo', d: 'Connecte-toi avec ton compte administrateur pour vérifier la base.', children: s.phase === 'signin' && <button className="st-btn st-btn--primary st-step-btn" onClick={() => signIn('app-config')}>Se connecter avec Google</button> }];
+  else if (s.phase !== 'ready') base = [{ t: 'Base de données', s: 'wait', d: 'Connexion…' }];
   else if (!h) base = [{ t: 'Base de données', s: 'wait', d: 'Vérification…' }];
   else if (h.e) base = [{ t: 'Base de données', s: 'ko', d: h.e.code === 'missing' ? 'La fonction de vérification n’existe pas encore : recolle tout supabase/schema.sql dans Supabase › SQL Editor, puis « Run ».' : h.e.code === 'not_admin' ? `${s.email} n’est pas dans la table admins.` : h.e.message }];
   else base = baseSteps(h.v);
 
-  const all = [...site, ...auth, ...base, ...studio];
+  const all = [...site, ...auth, ...access, ...base, ...studio];
   const ko = all.filter((x) => x.s === 'ko').length; const wait = all.filter((x) => x.s === 'wait' || x.s === 'todo').length;
   const done = all.filter((x) => x.s === 'ok').length; const checked = all.filter((x) => x.s !== 'info').length;
 
@@ -162,8 +205,9 @@ export default function AppConfig() {
       )}
       <Section title="Site en ligne" count={b ? `${site.filter((x) => x.s === 'ok').length}/${site.length}` : null}>{b ? <Steps steps={site} /> : <div className="st-card st-steps st-loading">Vérification…</div>}</Section>
       <Section title="Comptes et connexion" count={b ? `${auth.filter((x) => x.s === 'ok').length}/${auth.length}` : null}>{b ? <Steps steps={auth} from={site.length + 1} /> : <div className="st-card st-steps st-loading">Vérification…</div>}</Section>
-      {base.length > 0 && <Section title="Base de données" count={h?.v ? `${base.filter((x) => x.s === 'ok').length}/${base.length}` : null}><Steps steps={base} from={site.length + auth.length + 1} /></Section>}
-      <Section title="Studio"><Steps steps={studio} from={site.length + auth.length + base.length + 1} /></Section>
+      {access.length > 0 && <Section title="Accès à l’admin"><Steps steps={access} from={site.length + auth.length + 1} /></Section>}
+      {base.length > 0 && <Section title="Base de données" count={h?.v ? `${base.filter((x) => x.s === 'ok').length}/${base.length}` : null}><Steps steps={base} from={site.length + auth.length + access.length + 1} /></Section>}
+      <Section title="Publication"><Steps steps={studio} from={site.length + auth.length + access.length + base.length + 1} /></Section>
       <p className="st-foot">Après une modification dans Supabase ou GitHub : attends la fin de la mise en ligne (2 à 3 min), puis « Revérifier ».</p>
     </div>
   );

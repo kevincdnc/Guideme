@@ -5,7 +5,7 @@
 // onglet du navigateur : elle n'est jamais écrite dans le code du site.
 const KEY = 'guideme:studio:github';
 const FILE = 'src/data/studioPublished.js';
-const HEADER = `// Modifications de fiches publiées depuis le Studio (/admin, bouton « Publier »).
+const HEADER = `// Modifications de fiches publiées depuis l'admin (/admin, bouton « Publier »).
 // Ce fichier est réécrit par le Studio via l'API GitHub : ne pas l'éditer à la main pendant qu'une
 // publication est en cours. Les valeurs ci-dessous remplacent les champs des fiches (src/data/places.js).
 // Les photos ajoutées depuis le Studio sont dans public/photos/studio/ (chemins relatifs « photos/… »).
@@ -106,7 +106,7 @@ export async function publish(s, drafts, names, base) {
   const fileBlob = await gh(s, '/git/blobs', { method: 'POST', body: JSON.stringify({ content: b64utf8(content), encoding: 'base64' }) });
   tree.push({ path: FILE, mode: '100644', type: 'blob', sha: fileBlob.sha });
   const newTree = await gh(s, '/git/trees', { method: 'POST', body: JSON.stringify({ base_tree: commit.tree.sha, tree }) });
-  const message = `Studio : ${names.length > 1 ? `${names.length} fiches` : 'fiche'} ${names.join(', ')}\n\nPublié depuis le Studio (/admin).`;
+  const message = `Admin : ${names.length > 1 ? `${names.length} fiches` : 'fiche'} ${names.join(', ')}\n\nPublié depuis l'admin (/admin).`;
   const c = await gh(s, '/git/commits', { method: 'POST', body: JSON.stringify({ message, tree: newTree.sha, parents: [head] }) });
   await gh(s, `/git/refs/heads/${s.branch}`, { method: 'PATCH', body: JSON.stringify({ sha: c.sha, force: false }) });
   return { sha: c.sha, url: `https://github.com/${s.repo}/commit/${c.sha}`, drafts: nextDrafts };

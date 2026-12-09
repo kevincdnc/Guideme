@@ -9,6 +9,7 @@ import { videoFromLink, hostOf } from '../lib/videoLink.js';
 import { rightsOf, RIGHTS } from '../lib/photoRights.js';
 import SpotsCompare from './SpotsCompare.jsx';
 import { NO_TRACK_KEY } from '../lib/trackKey.js';
+import { useAdminSession, rpc, signIn, signOut, signInPasskey, passkeyReady } from './adminAuth.js';
 
 import { enrichment } from './enrichment.js';
 import { sectionImages, imagePool } from '../lib/sectionImages.js';
@@ -38,7 +39,56 @@ const NAV = [
 ];
 const Ico = ({ d, size = 18 }) => <svg viewBox="0 0 24 24" width={size} height={size} fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={d} /></svg>;
 
-export default function Studio() {
+// Tout l'admin est derrière la connexion : compte présent dans la table admins de Supabase, vérifié par la base
+// (is_admin). Sans Supabase (aperçu local), l'admin s'ouvre directement.
+export default function Admin() {
+  const s = useAdminSession();
+  const [ok, setOk] = useState(null);
+  useEffect(() => {
+    if (s.phase !== 'ready') { setOk(null); return; }
+    rpc('is_admin').then((v) => setOk(v ? 'yes' : 'not_admin'), (e) => setOk(e.code === 'not_admin' ? 'not_admin' : 'error'));
+  }, [s.phase, s.email]);
+  if (s.phase === 'off' || ok === 'yes') return <Studio />;
+  return <Login phase={s.phase === 'ready' && ok ? ok : s.phase === 'signin' ? 'signin' : 'checking'} email={s.email} />;
+}
+
+function Login({ phase, email }) {
+  const [msg, setMsg] = useState('');
+  const [busy, setBusy] = useState(false);
+  const face = async () => {
+    setBusy(true); setMsg('');
+    try { await signInPasskey(); } catch (e) { setMsg(e.text || e.message); }
+    setBusy(false);
+  };
+  const tab = location.hash.slice(1) || 'fiches';
+  return (
+    <div className="st st-login">
+      <div className="st-card st-login-box">
+        <span className="st-logo"><span dangerouslySetInnerHTML={{ __html: LOGO }} /><span className="st-logo-tag">Admin</span></span>
+        {phase === 'checking' && <p className="st-muted">Connexion…</p>}
+        {phase === 'signin' && (
+          <>
+            <h1>Connexion à l’admin</h1>
+            <p className="st-muted">Réservé à l’administrateur de GuideMe.bzh.</p>
+            {passkeyReady() && <button className="st-btn st-btn--primary" disabled={busy} onClick={face}>{busy ? 'Patiente…' : 'Se connecter avec Face ID ou empreinte'}</button>}
+            <button className="st-btn st-btn--ghost" onClick={() => signIn(tab)}>Continuer avec Google</button>
+            {msg && <p className="st-login-msg">{msg}</p>}
+            <small className="st-muted">Première fois ou nouvel appareil : connecte-toi avec Google, puis ajoute Face ID ou ton empreinte dans Configuration › Accès à l’admin.</small>
+          </>
+        )}
+        {(phase === 'not_admin' || phase === 'error') && (
+          <>
+            <h1>{phase === 'not_admin' ? 'Accès refusé' : 'Vérification impossible'}</h1>
+            <p className="st-muted">{phase === 'not_admin' ? `${email} n’est pas administrateur de GuideMe.bzh.` : 'La base de données ne répond pas : réessaie dans un instant.'}</p>
+            <button className="st-btn st-btn--ghost" onClick={signOut}>{phase === 'not_admin' ? 'Changer de compte' : 'Se déconnecter'}</button>
+          </>
+        )}
+      </div>
+    </div>
+  );
+}
+
+function Studio() {
   // Onglet : d'après l'adresse (#…) ; au retour de la connexion Google, celui mémorisé avant de partir
   const [tab, setTab] = useState(() => {
     let saved = null; try { saved = localStorage.getItem('guideme:studio-tab'); localStorage.removeItem('guideme:studio-tab'); } catch { /* ignore */ }
@@ -53,7 +103,7 @@ export default function Studio() {
       <aside className="st-nav">
         <a className="st-logo" href={BASE} title="Voir le site">
           <span dangerouslySetInnerHTML={{ __html: LOGO }} />
-          <span className="st-logo-tag">Studio</span>
+          <span className="st-logo-tag">Admin</span>
         </a>
         {NAV.map((group) => (
           <nav key={group.title} aria-label={group.title}>
@@ -536,7 +586,7 @@ function GithubSettings({ value, onSave, onClose }) {
         <p>Le bouton « Publier » enregistre tes modifications dans le dépôt GitHub du site, qui se met à jour tout seul en 2 à 3 minutes. Il lui faut une <b>clé d'accès GitHub</b>, à créer une seule fois :</p>
         <ol>
           <li>Ouvre <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noreferrer">GitHub › Settings › Fine-grained tokens › Generate new token</a>.</li>
-          <li>Nom : « Studio GuideMe ». Expiration : 1 an (ou ce que tu préfères).</li>
+          <li>Nom : « Admin GuideMe ». Expiration : 1 an (ou ce que tu préfères).</li>
           <li><b>Repository access</b> : « Only select repositories » › <b>Guideme</b>.</li>
           <li><b>Permissions</b> › Repository permissions : <b>Contents : Read and write</b>. Facultatif : <b>Actions : Read-only</b> (pour suivre la mise en ligne ici).</li>
           <li>« Generate token », copie la clé (elle commence par <code>github_pat_</code>) et colle-la ci-dessous.</li>

@@ -405,3 +405,20 @@ h1 .st-tag { margin-left: var(--sp-12); }
 .st-modal-test.is-ok { color: var(--st-ok) !important; }
 .st-modal-test.is-err { color: var(--red-200) !important; }
 .st-modal-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: var(--sp-8); }
+
+/* ── Connexion à l'admin ── */
+.st-login { display: grid; grid-template-columns: 1fr; place-items: center; padding: var(--sp-24); }
+.st-login-box { display: flex; flex-direction: column; align-items: stretch; gap: var(--sp-12); width: 100%; max-width: 400px; padding: var(--sp-32); }
+.st-login-box .st-logo { justify-content: center; margin: 0 0 var(--sp-8); padding: 0; }
+.st-login-box h1 { font-size: var(--fs-2xl); text-align: center; }
+.st-login-box > p, .st-login-box small { margin: 0; text-align: center; }
+.st-login-box small { font-size: var(--fs-sm); line-height: var(--lh-normal); }
+.st-login-box .st-btn { justify-content: center; }
+.st-login-msg { margin: 0; color: var(--st-wait); font-size: var(--fs-sm); text-align: center; }
+
+/* Clés d'accès (Configuration › Accès à l'admin) */
+.st-keys { list-style: none; margin: var(--sp-8) 0 0; padding: 0; display: flex; flex-direction: column; gap: var(--sp-4); }
+.st-keys li { display: flex; align-items: center; gap: var(--sp-12); flex-wrap: wrap; font-size: var(--fs-sm); }
+.st-keys li .st-link { margin-left: auto; font-size: var(--fs-sm); }
+.st-keys li .st-link:disabled { color: var(--st-faint); cursor: default; }
+.st-keys-msg { margin: var(--sp-8) 0 0; color: var(--st-wait); font-size: var(--fs-sm); }
