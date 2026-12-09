@@ -16,7 +16,6 @@ export default function VsBar({ l = 0, r = 0, tag = (id, p) => `${p} %`, caption
       </div>
       <div className="geo-vs-bar" role="img" aria-label={total ? `Léon ${pl} %, Cornouaille ${100 - pl} %` : 'Léon et Cornouaille à égalité'}>
         <span className="geo-vs-l" style={{ width: `${pl}%` }} /><span className="geo-vs-r" />
-        <i className="geo-vs-badge" style={{ left: `${pl}%` }}>VS</i>
       </div>
       {caption && <p className="geo-vs-cap">{caption}</p>}
     </div>

@@ -3,6 +3,7 @@
 // Même pop-up que « Activer ma position » (GeoPrompt) : classes geo-* partagées.
 import { useEffect, useRef, useState } from 'react';
 import Icon from './Icon.jsx';
+import { BrandMark } from './Brand.jsx';
 import { signInWithGoogle, sendCode, verifyCode, authError, useAuth, usePref, setPref, isDev } from '../state/index.js';
 
 const BASE = import.meta.env.BASE_URL;
@@ -48,14 +49,19 @@ export default function Auth({ onClose, onGuest }) {
   return (
     <div className="geo-prompt auth" role="dialog" aria-modal="true" aria-labelledby="auth-title">
       <div className="geo-scrim" onClick={onClose} />
-      <div className="geo-box">
+      <div className={`geo-box ${step === 'start' ? 'auth-has-cover' : ''}`}>
         <button className="auth-close" onClick={onClose} aria-label="Fermer"><Icon name="close" size={18} stroke={2.4} /></button>
+        {/* mini-couverture GuideMe.bzh : la carte du Finistère (même image que la popup d'accueil) sous un voile noir, logo par-dessus */}
+        {step === 'start' && (
+          <div className="auth-cover" aria-hidden="true" style={{ backgroundImage: `url(${BASE}map-preview.webp)` }}>
+            <BrandMark className="auth-logo" />
+          </div>
+        )}
         <div className="geo-body">
           {step === 'start' && (
             <>
-              <span className="auth-ico" aria-hidden="true"><Icon name="hermine" size={22} /></span>
-              <h2 id="auth-title">Garde ta conquête du Penn&#8209;ar&#8209;Bed</h2>
-              <p>Connecte-toi pour retrouver tes pépites visitées et ta to-do sur tous tes appareils.</p>
+              <h2 id="auth-title">Ton Penn&#8209;ar&#8209;Bed en poche</h2>
+              <p>Ta conquête te suit sur tous tes écrans.</p>
               <button className="auth-google" data-track="connexion-google" onClick={google} disabled={busy}><img src={`${BASE}icons/google.svg`} alt="" width="18" height="18" />Continuer avec Google</button>
               {EMAIL_LOGIN && (
                 <>
@@ -68,7 +74,7 @@ export default function Auth({ onClose, onGuest }) {
                   <p className="auth-note">Pas de mot de passe : on t'envoie un code à 6 chiffres. Nouveau ? Ton compte est créé au passage.</p>
                 </>
               )}
-              <p className="auth-note">Ce que deviennent tes données : <a href={`${BASE}confidentialite/`} target="_blank" rel="noreferrer">confidentialité</a>.</p>
+              <p className="auth-note auth-privacy">Zéro pub, aucune revente de tes données. <a href={`${BASE}confidentialite/`} target="_blank" rel="noreferrer">En savoir plus</a></p>
             </>
           )}
           {step === 'code' && (

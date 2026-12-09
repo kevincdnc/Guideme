@@ -122,6 +122,7 @@
   --lg-ink: #3b2f22;
   --lg-line: #e6dcc6;
   --lg-accent: #9a6b2f;
+  --lg-parchment: #e6cf9f;
   /* Carte, thème icône : couleur de la mer (aussi dans src/data/map-style.json, couche « water ») */
   --map-sea: #4c87e6;
   --green-50: #f2faf4;

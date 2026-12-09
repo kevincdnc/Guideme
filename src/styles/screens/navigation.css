@@ -18,7 +18,6 @@
     --rail-h: 0px;
   }
 }
-
 /* ── .topbar ── */
 .topbar {
   position: absolute;
@@ -69,7 +68,6 @@
     transition: transform .42s cubic-bezier(.32,.72,0,1), opacity .2s ease !important;
   }
 }
-
 /* ── .rail ── */
 .rail-wrap {
   position: absolute;
@@ -84,7 +82,6 @@
 .rail-wrap > * {
   pointer-events: auto;
 }
-
 /* ── .map (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
 /* Voile de chargement : la carte apparaît d'un coup, une fois prête */
 .map-veil {
@@ -127,7 +124,6 @@
     background: var(--map-sea);
   }
 }
-
 /* ── .gm-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
 /* Thème BD « vue du ciel » : nuages doux et flous, mouettes */
 .gm-sky {
@@ -157,7 +153,6 @@
   box-shadow: var(--shadow-lg) !important;
   z-index: 60;
 }
-
 /* ── .maplibregl (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
 @media (max-width: 899px) {
   .maplibregl-ctrl-attrib-button {
@@ -170,7 +165,6 @@
     position: static !important;
   }
 }
-
 /* ── .gm-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
 .gm-pop-open {
   display: none;
@@ -179,7 +173,6 @@
 .gm-pop-flag {
   border-radius: var(--r-sm) !important;
 }
-
 /* ── .rail ── */
 .rail {
   display: flex;
@@ -260,7 +253,6 @@
     animation: none !important;
   }
 }
-
 /* ── .pc-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
 /* Infobulle de la case « déjà visité » */
 .pc-tip {
@@ -296,7 +288,6 @@
   opacity: .8 !important;
   will-change: transform;
 }
-
 /* ── .sidebar ── */
 /* Barre collée à 12 px du haut, tags collés juste dessous (mesures sans marge de défilement) */
 .sidebar {
@@ -440,7 +431,6 @@
     animation: none !important;
   }
 }
-
 /* ── .prot (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
 .prot-tip {
   position: absolute;
@@ -461,7 +451,6 @@
   transition: opacity .15s, transform .15s;
   border-radius: var(--r-sm) !important;
 }
-
 /* ── .terr-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
 /* Drapeaux des pays de Cornouaille : utilisés tels quels, sans bordure ni ombre */
 .terr-flag--raw {
@@ -469,7 +458,6 @@
   box-shadow: none !important;
   outline: 0;
 }
-
 /* ── .sheet-* ── */
 .sheet-handle,
 .sheet-list {
@@ -581,7 +569,6 @@
     color: var(--g-0) !important;
   }
 }
-
 /* ── .pm-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
 @media (max-width: 899px) {
   .pm-game > * {
@@ -596,7 +583,6 @@
     min-width: 0;
   }
 }
-
 /* ── .sheet-* ── */
 /* Pastille du nombre de filtres (bouton Filtrer, web et mobile) : rond parfait, chiffre centré avec de l'air autour (1 à 6) */
 .sheet-filter-n {
@@ -655,7 +641,6 @@
   font-variant-numeric: tabular-nums;
   box-sizing: border-box;
 }
-
 /* ── .cheer ── */
 /* Message de réussite (pépite cochée, territoire complété) : bulle noire qui monte, style iOS */
 /* Bulle « visité » : icône du type de spot en blanc dans un rond vert, texte, drapeau du pays ; aérée, adaptée au mobile */
@@ -701,14 +686,12 @@
   display: block;
   font: var(--fw-bold) var(--fs-lg)/var(--lh-tight) var(--font-title);
 }
-
 /* ── .terr-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
 @media (max-width: 899px) {
   .terr-col-big strong {
     font-size: var(--fs-base);
   }
 }
-
 /* ── .cheer ── */
 .cheer > span:last-child {
   min-width: 0;
@@ -734,7 +717,6 @@
     animation: none;
   }
 }
-
 /* ── .wl-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
 .wl-sp {
   flex: 1;
@@ -780,11 +762,6 @@
   background: var(--flag-done);
   box-shadow: 0 0 0 2px var(--g-900);
 }
-.wl-ring {
-  position: relative;
-  display: grid;
-  place-items: center;
-}
 /* types : celui du milieu en blanc, les autres en gris uni sans fond */
 /* Accueil : -20 % sur les types, sans pied de page ; la popup se cale exactement sur la barre GuideMe (mobile) */
 .wl-types {
@@ -829,31 +806,66 @@
   position: relative;
   display: inline-block;
 }
-.wl-tale-page {
-  display: flex;
-  flex-direction: column;
-  gap: var(--sp-4);
-  width: 52px;
-  padding: var(--sp-8) var(--sp-6);
-  border-radius: var(--r-2xs);
-  background: var(--lg-paper);
-  border: 1px solid var(--lg-line);
-  transform: rotate(-4deg);
-  box-shadow: var(--shadow-sm);
+.wl-tale svg {
+  display: block;
+  overflow: visible;
 }
-.wl-tale-medal {
-  position: absolute;
-  right: calc(var(--sp-12) * -1);
-  bottom: calc(var(--sp-8) * -1);
-  width: 28px;
-  height: 28px;
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  background: var(--g-900);
-  color: var(--medal-or);
-  box-shadow: var(--shadow-sm);
+.wl-tale-s1 {
+  stop-color: var(--lg-paper);
 }
+.wl-tale-s2 {
+  stop-color: var(--lg-parchment);
+}
+.wl-tale-b0 {
+  stop-color: var(--lg-accent);
+  stop-opacity: 0;
+}
+.wl-tale-b1 {
+  stop-color: var(--lg-accent);
+  stop-opacity: .4;
+}
+.wl-tale-shadow {
+  fill: var(--ink-a40);
+}
+.wl-tale-sheet {
+  stroke: var(--lg-accent);
+  stroke-width: .6;
+}
+.wl-tale-curl {
+  fill: var(--lg-parchment);
+  stroke: var(--lg-accent);
+  stroke-width: .6;
+  stroke-linejoin: round;
+}
+.wl-tale-tri path {
+  fill: none;
+  stroke: var(--lg-accent);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+}
+.wl-tale-lines path {
+  stroke: var(--lg-accent);
+  stroke-opacity: .4;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+}
+.wl-tale-ribbon {
+  fill: var(--blue-500);
+}
+.wl-tale-coin {
+  fill: var(--medal-or);
+  stroke: var(--medal-or-deep);
+  stroke-width: 1.2;
+}
+.wl-tale-ring {
+  fill: none;
+  stroke: var(--medal-or-deep);
+  stroke-width: .6;
+}
+.wl-tale-star {
+  fill: var(--medal-or-ink);
+}
+
 @media (max-height: 620px) {
   .wl-sp {
     min-height: 8px;
@@ -943,7 +955,6 @@
     transition: none;
   }
 }
-
 /* ── .lg-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
 .lg-truth strong {
   display: block;
@@ -951,13 +962,11 @@
   color: var(--g-900);
   margin-bottom: var(--sp-2);
 }
-
 /* ── .cheer ── */
 .cheer strong {
   font-size: var(--fs-base);
   line-height: var(--lh-snug);
 }
-
 /* ── .side-* ── */
 .side-filter {
   border-radius: var(--r-sm) !important;
@@ -1021,7 +1030,6 @@
     animation: sideIn .32s cubic-bezier(.2,.8,.2,1) both;
   }
 }
-
 /* ── Animations ── */
 @keyframes sheetUpIOS { from { transform: translateY(58%); } to { transform: none; } }
 
@@ -1030,7 +1038,6 @@
 @keyframes cheerIn { 0% { opacity: 0; transform: translate(-50%, 16px) scale(.96); } 10%, 85% { opacity: 1; transform: translate(-50%, 0); } 100% { opacity: 0; transform: translate(-50%, 6px); } }
 
 @keyframes sideIn { from { opacity: 0; transform: translateY(6px); } }
-
 /* ── .topbar--fiche ── */
 /* Fiche (mobile) : barre GuideMe en haut de la page, qui défile avec elle (rien de collé pendant la lecture) */
 @media (max-width: 899px) {

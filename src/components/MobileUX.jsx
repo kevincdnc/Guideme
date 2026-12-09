@@ -44,20 +44,6 @@ function WelcomeStamp() {
   return <VisitStamp className="wl-stamp" stops={[[0, 1], [0.45, 0.78], [0.7, 0.95], [1, 0.7]]} />;
 }
 
-// Anneau de progression (même dessin que la popup de progression) : il se remplit jusqu'à 100 % à l'ouverture
-function WelcomeRing({ pct = 100, size = 48, stroke = 5, label = true }) {
-  const r = (size - stroke) / 2; const c = 2 * Math.PI * r;
-  return (
-    <span className="wl-ring" style={{ width: size, height: size }}>
-      <svg viewBox={`0 0 ${size} ${size}`} width={size} height={size} aria-hidden="true">
-        <circle cx={size / 2} cy={size / 2} r={r} fill="none" stroke="rgba(255,255,255,.12)" strokeWidth={stroke} />
-        <circle className="wl-ring-arc" cx={size / 2} cy={size / 2} r={r} fill="none" stroke="#22c55e" strokeWidth={stroke} strokeLinecap="round" strokeDasharray={c} strokeDashoffset={c * (1 - pct / 100)} style={{ '--c': `${c}px` }} transform={`rotate(-90 ${size / 2} ${size / 2})`} />
-      </svg>
-      {label && <b>{pct}<small>%</small></b>}
-    </span>
-  );
-}
-
 // Étape 1 : tout le Finistère (vue centrée sur le département) et un vrai repère sur la côte sud, Concarneau,
 // avec sa photo en mini pop-over posée pile au-dessus du pin. Coordonnées dans map-preview.webp (1240 × 1600) :
 // pin centré en 762 × 917, haut du pin à 896 ; centre de la vue en 545 × 718.
@@ -75,12 +61,36 @@ function WelcomeMap() {
   );
 }
 
-// Étape 2 : une page de fiche en parchemin (contes & légendes) et sa médaille (l'insolite, les records)
+// Étape 2 : une feuille de parchemin (papier vieilli, bords irréguliers, coin qui rebique) avec le triskel
+// des légendes en en-tête et la médaille d'or des records épinglée dessus. Couleurs : tokens --lg-* et --medal-or-*.
+const TRISKEL_ARM = 'M0 0C0-3.6 3.4-5.6 5.8-3.9S7.2 1.4 4.4 1.4 1.9-.9 3.4-2';
 function WelcomeTale() {
   return (
     <span className="wl-tale" aria-hidden="true">
-      <span className="wl-tale-page"><b /><span /><span /><span /></span>
-      <span className="wl-tale-medal"><Icon name="medalSolid" size={16} stroke={2.2} /></span>
+      <svg viewBox="0 0 64 64" width="64" height="64">
+        <defs>
+          <linearGradient id="wl-paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" className="wl-tale-s1" /><stop offset="1" className="wl-tale-s2" /></linearGradient>
+          <radialGradient id="wl-burn" cx=".5" cy=".5" r=".75"><stop offset=".6" className="wl-tale-b0" /><stop offset="1" className="wl-tale-b1" /></radialGradient>
+        </defs>
+        <g transform="rotate(-5 32 34)">
+          <path className="wl-tale-shadow" d="M13 10.5 21 9.7 30 10.6 39 9.4 47.5 10.2 48.4 20 47.6 31 48.5 42 46 56.5 34 57.3 24 56.6 13.6 57.4 12.8 46 13.5 34 12.7 22Z" transform="translate(1.5 2)" />
+          <path className="wl-tale-sheet" d="M13 10.5 21 9.7 30 10.6 39 9.4 47.5 10.2 48.4 20 47.6 31 48.5 42 46 56.5 34 57.3 24 56.6 13.6 57.4 12.8 46 13.5 34 12.7 22Z" fill="url(#wl-paper)" />
+          <path d="M13 10.5 21 9.7 30 10.6 39 9.4 47.5 10.2 48.4 20 47.6 31 48.5 42 46 56.5 34 57.3 24 56.6 13.6 57.4 12.8 46 13.5 34 12.7 22Z" fill="url(#wl-burn)" />
+          <path className="wl-tale-curl" d="M46 56.5 48.5 42Q44.5 47 41 49.5 44 52 46 56.5Z" />
+          <g className="wl-tale-tri" transform="translate(21 18.5) scale(.95)">
+            {[0, 120, 240].map((r) => <path key={r} d={TRISKEL_ARM} transform={`rotate(${r})`} />)}
+          </g>
+          <g className="wl-tale-lines">
+            <path d="M18 29h22M18 34.5h24M18 40h19M18 45.5h14" />
+          </g>
+        </g>
+        <g className="wl-tale-medal" transform="translate(48 15)">
+          <path className="wl-tale-ribbon" d="M-5.5-14 0-3 5.5-14Z" />
+          <circle r="8" className="wl-tale-coin" />
+          <circle r="5.4" className="wl-tale-ring" />
+          <path className="wl-tale-star" d="M0-3.4 1 -1.1 3.4-1 1.6.6 2.2 3 0 1.7-2.2 3-1.6.6-3.4-1-1-1.1Z" />
+        </g>
+      </svg>
     </span>
   );
 }
@@ -115,9 +125,9 @@ export function Welcome({ onClose }) {
         <p className="wl-lead"><b>{n} pépites</b> spectaculaires et insolites du bout du monde à découvrir.</p>
         <div className="wl-sp" />
         <ol className="wl-steps">
-          <li className="wl-step-map"><i>1</i><WelcomeMap /><span className="wl-step-t"><b>Explore</b><br />les pépites</span><span className="wl-step-goal wl-step-sub">sur la carte</span></li>
-          <li><i>2</i><span className="wl-ill"><WelcomeTale /></span><span className="wl-step-t"><b>Dévoile</b><br />leurs secrets</span><span className="wl-step-goal wl-step-sub">Histoire &amp; légendes</span></li>
-          <li><i>3</i><span className="wl-ill"><span className="wl-stamp-wrap"><WelcomeStamp /><span className="wl-ok">{CHECK}</span></span></span><span className="wl-step-t"><b>Coche</b><br />tes visites</span><span className="wl-step-goal"><WelcomeRing size={16} stroke={3} label={false} />Vise les 100&nbsp;%</span></li>
+          <li className="wl-step-map"><i>1</i><WelcomeMap /><span className="wl-step-t"><b>Explore</b><br />les pépites</span></li>
+          <li><i>2</i><span className="wl-ill"><WelcomeTale /></span><span className="wl-step-t"><b>Dévoile</b><br />leurs secrets</span></li>
+          <li><i>3</i><span className="wl-ill"><span className="wl-stamp-wrap"><WelcomeStamp /><span className="wl-ok">{CHECK}</span></span></span><span className="wl-step-t"><b>Coche</b><br />tes visites</span></li>
         </ol>
         <div className="wl-sp wl-sp-steps" />
         <div className="wl-types" role="group" aria-label="Types de pépites">

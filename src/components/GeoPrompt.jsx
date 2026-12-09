@@ -10,8 +10,6 @@ const LAYERS = Array.from({ length: 11 }, (_, i) => i - 5);
 function GeoIllustration() {
   return (
     <div className="geo-ill" aria-hidden="true">
-      {/* semis d'hermines bretonnes derrière le repère */}
-      <div className="geo-herm">{Array.from({ length: 40 }, (_, i) => <Icon key={i} name="hermine" size={18} />)}</div>
       {/* sol : ondes qui s'élargissent sous le repère */}
       <div className="geo-ground">
         <div className="geo-plane">
@@ -49,7 +47,7 @@ function GeoIllustration() {
 // score = { leon, cornouaille } (nombre de joueurs) ; sans données (pas encore de comptage), barre à égalité (50 / 50).
 function Match({ score }) {
   const total = score ? score.leon + score.cornouaille : 0;
-  return <VsBar l={score?.leon || 0} r={score?.cornouaille || 0} caption={total ? 'Le match des joueurs : fais gagner ton camp !' : 'Le match ne fait que commencer : marque le premier point pour ton camp !'} />;
+  return <VsBar l={score?.leon || 0} r={score?.cornouaille || 0} caption={total ? 'Léon contre Cornouaille : fais gagner ton camp !' : 'Le match commence : marque le premier point !'} />;
 }
 
 export default function GeoPrompt({ score = null,  denied = false, onAccept, onClose }) {
@@ -64,11 +62,10 @@ export default function GeoPrompt({ score = null,  denied = false, onAccept, onC
       <div className="geo-box">
         <GeoIllustration />
         <div className="geo-body">
-          <h2 id="geo-title">Et toi, tu es où dans le Penn&#8209;ar&#8209;Bed&nbsp;?</h2>
-          <p>Active ta position et pars à la chasse aux pépites autour de toi&nbsp;:</p>
+          <h2 id="geo-title">Et toi, tu joues d'où&nbsp;?</h2>
           <ul className="geo-reasons">
-            <li><span><Icon name="navigate" size={16} /></span>Repérer d'un coup d'œil celles qui sont tout près</li>
-            <li><span><Icon name="lock" size={16} /></span>Ta position reste sur ton appareil&nbsp;: elle n'est ni enregistrée ni partagée</li>
+            <li><span><Icon name="navigate" size={16} /></span>Repère les pépites autour de toi</li>
+            <li><span><Icon name="lock" size={16} /></span>Ta position reste sur ton appareil</li>
           </ul>
           <Match score={score} />
           {denied && <p className="geo-denied">La localisation est bloquée pour ce site. Autorise-la dans les réglages de ton navigateur, puis réessaie.</p>}

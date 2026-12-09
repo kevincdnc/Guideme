@@ -334,7 +334,8 @@
   overflow: hidden;
   display: grid;
   place-items: center;
-  background: radial-gradient(120% 90% at 50% 70%, color-mix(in srgb, var(--y-500) 22%, var(--g-900)) 0%, var(--g-900) 70%);
+  /* fond discret : halo jaune léger sous le repère, qui se fond dans la pop-up */
+  background: radial-gradient(70% 85% at 50% 78%, color-mix(in srgb, var(--y-500) 12%, var(--g-900)) 0%, var(--g-900) 100%);
   height: 180px;
   border-radius: var(--r-md);
 }
@@ -420,8 +421,7 @@
   margin: var(--sp-16) 0 0;
   padding: 0;
   display: grid;
-  margin-top: var(--sp-20);
-  gap: var(--sp-16);
+  gap: var(--sp-12);
 }
 .geo-reasons li {
   display: flex;
@@ -486,11 +486,9 @@
   transform: translateY(1px);
 }
 /* Pop-up géoloc : le match Léon vs Cornouaille (couleurs des territoires, src/data/meta.js) */
+/* version épurée : ni encadré ni badge VS, deux segments arrondis séparés par un fin espace */
 .geo-vs {
-  border-radius: var(--r-md);
-  background: var(--white-a8);
   margin-top: var(--sp-24);
-  padding: var(--sp-16) var(--sp-16) var(--sp-12);
 }
 .geo-vs-head {
   display: flex;
@@ -501,78 +499,38 @@
   display: inline-flex;
   align-items: center;
   gap: var(--sp-8);
-  font: var(--fw-bold) var(--fs-base) var(--font-title);
+  font: var(--fw-bold) var(--fs-md) var(--font-title);
 }
 .geo-vs-flag {
   display: grid;
   place-items: center;
-  width: 28px;
-  height: 20px;
+  width: 22px;
+  height: 16px;
 }
 .geo-vs-bar {
   position: relative;
   display: flex;
-  height: 12px;
-  margin: var(--sp-12) 0 var(--sp-8);
-  border-radius: var(--r-xs);
+  gap: var(--sp-2);
+  height: var(--sp-6);
+  margin: var(--sp-8) 0;
 }
 .geo-vs-l {
   height: 100%;
-  border-radius: var(--r-xs) 0 0 var(--r-xs);
+  border-radius: var(--r-round);
   background: var(--leon);
   transition: width .6s ease;
 }
 .geo-vs-r {
   flex: 1;
   height: 100%;
-  border-radius: 0 var(--r-xs) var(--r-xs) 0;
+  border-radius: var(--r-round);
   background: var(--corn);
-}
-.geo-vs-badge {
-  position: absolute;
-  top: 50%;
-  transform: translate(-50%, -50%) rotate(-6deg);
-  display: grid;
-  place-items: center;
-  width: 32px;
-  height: 24px;
-  border-radius: var(--r-xs);
-  background: var(--g-900);
-  border: 2px solid var(--g-0);
-  font: var(--fw-black) var(--fs-xs) var(--font-title);
-  font-style: normal;
-  color: var(--g-0);
 }
 .geo-vs-cap {
   margin: 0;
   font-size: var(--fs-sm);
   line-height: var(--lh-snug);
   color: var(--white-a60);
-  text-align: center;
-}
-.geo-herm {
-  position: absolute;
-  inset: calc(var(--sp-8) * -1);
-  display: grid;
-  grid-template-columns: repeat(10, 1fr);
-  place-items: center;
-  row-gap: var(--sp-8);
-  color: var(--y-500);
-  opacity: .14;
-  -webkit-mask-image: radial-gradient(70% 90% at 50% 55%, var(--g-900) 0%, transparent 85%);
-  mask-image: radial-gradient(70% 90% at 50% 55%, var(--g-900) 0%, transparent 85%);
-}
-.geo-herm svg:nth-child(20n + 11),
-.geo-herm svg:nth-child(20n + 12),
-.geo-herm svg:nth-child(20n + 13),
-.geo-herm svg:nth-child(20n + 14),
-.geo-herm svg:nth-child(20n + 15),
-.geo-herm svg:nth-child(20n + 16),
-.geo-herm svg:nth-child(20n + 17),
-.geo-herm svg:nth-child(20n + 18),
-.geo-herm svg:nth-child(20n + 19),
-.geo-herm svg:nth-child(20n + 20) {
-  transform: translateX(50%);
 }
 .geo-body {
   padding: var(--sp-24) var(--sp-16) var(--sp-8);
@@ -643,6 +601,54 @@
 }
 
 /* ── .auth ── */
+/* Mini-couverture de la connexion : carte du Finistère sous un voile noir, logo GuideMe.bzh en bas à gauche
+   (même retrait et même arrondi que l'illustration de la pop-up géoloc) */
+.auth-cover {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  height: 112px;
+  padding: var(--sp-16);
+  border-radius: var(--r-md);
+  overflow: hidden;
+  background-size: cover;
+  background-position: 50% 42%;
+}
+.auth-cover::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, var(--ink-a40) 0%, var(--ink-a85) 100%);
+}
+.auth-logo {
+  position: relative;
+  --logo-bg: var(--g-900);
+  color: var(--g-0);
+}
+.auth-logo .brand-svg svg {
+  display: block;
+  width: auto;
+  height: 26px;
+}
+.auth .auth-has-cover .geo-body {
+  padding-top: var(--sp-20);
+}
+.auth-has-cover .auth-close {
+  top: var(--sp-24);
+  right: var(--sp-24);
+  background: var(--ink-a60);
+}
+.auth .geo-body p.auth-privacy {
+  text-align: center;
+}
+.auth-privacy a {
+  color: var(--g-0);
+  font-weight: var(--fw-semibold);
+  text-decoration: none;
+}
+.auth-privacy a:hover {
+  text-decoration: underline;
+}
 .auth-close {
   position: absolute;
   top: var(--sp-12);
@@ -762,8 +768,7 @@
 }
 .auth-guest {
   font-size: var(--fs-sm);
-  text-decoration: underline;
-  text-underline-offset: 3px;
+  font-weight: var(--fw-semibold);
   display: block;
   margin: var(--sp-20) auto 0;
   color: var(--white-a60);
