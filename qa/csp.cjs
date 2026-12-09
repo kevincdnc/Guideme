@@ -17,8 +17,10 @@ const BASE = process.env.QA_URL || 'http://localhost:4179/Guideme/';
     const host = new URL(BASE).host;
     q.on('pageerror', (e) => { if (String(e.stack || '').includes(host)) issues.push(`${label} : erreur ${e.message}`); });
     await q.goto(`${BASE}?snapshot=1`);
-    // sur téléphone, la vraie carte ne se charge qu'au premier geste : on en simule un
-    await q.mouse.wheel(0, 1).catch(() => {});
+    // la vraie carte ne se charge qu'au premier geste (téléphone et ordinateur) : on en simule un,
+    // une fois l'app affichée (un geste plus tôt n'est pas encore écouté)
+    await q.waitForSelector('.sidebar, .topbar', { timeout: 30000 }).catch(() => {});
+    await q.mouse.move(700, 450).catch(() => {}); await q.mouse.wheel(0, 1).catch(() => {});
     // carte prête (ses tuiles, son relief et ses polices passent alors par la CSP) ; lente en rendu logiciel
     await q.waitForFunction(() => window.__gmMapReady, null, { timeout: 60000 }).catch(() => issues.push(`${label} : carte pas prête en 60 s`));
     await q.waitForTimeout(1500);
