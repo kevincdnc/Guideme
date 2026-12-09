@@ -32,11 +32,18 @@ if (mode === 'list') {
   if (!urls.length) { console.log('IndexNow : aucune page nouvelle ou modifiée'); process.exit(0); }
   if (!KEY) { console.error('IndexNow : clé absente de public/'); process.exit(1); }
   const host = new URL(SITE).host;
-  const r = await fetch('https://api.indexnow.org/indexnow', {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json; charset=utf-8' },
-    body: JSON.stringify({ host, key: KEY, keyLocation: `${SITE}${KEY}.txt`, urlList: urls.slice(0, 10000) }),
-  });
+  const body = JSON.stringify({ host, key: KEY, keyLocation: `${SITE}${KEY}.txt`, urlList: urls.slice(0, 10000) });
+  // Service commun, puis Bing directement s'il est indisponible (erreur 5xx passagère) ; deux essais chacun
+  let r;
+  for (const api of ['https://api.indexnow.org/indexnow', 'https://api.indexnow.org/indexnow', 'https://www.bing.com/indexnow', 'https://www.bing.com/indexnow']) {
+    try {
+      r = await fetch(api, { method: 'POST', headers: { 'Content-Type': 'application/json; charset=utf-8' }, body, signal: AbortSignal.timeout(20000) });
+      console.log(`${api} : ${r.status}`);
+      if (r.status < 500) break;
+    } catch (e) { console.log(`${api} : ${e.message}`); }
+    await new Promise((ok) => setTimeout(ok, 10000));
+  }
+  if (!r) { console.log('::warning::IndexNow injoignable'); process.exit(0); }
   console.log(`IndexNow : ${urls.length} adresse(s) envoyée(s), réponse ${r.status}`);
   urls.forEach((u) => console.log(`  ${u}`));
   // 200 / 202 : reçu. Une erreur n'empêche pas la mise en ligne (déjà faite) : simple avertissement.
