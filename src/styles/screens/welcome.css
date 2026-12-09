@@ -689,7 +689,7 @@
     padding-bottom: calc(var(--sp-48) + var(--sp-4));
   }
   .wl-steps i {
-    font-size: var(--fs-base);
+    font-size: var(--fs-lg);
   }
   .wl-head {
     margin-bottom: var(--sp-48);
@@ -707,7 +707,7 @@
     font-size: var(--fs-base);
   }
   .wl-step-t b {
-    font-size: var(--fs-base);
+    font-size: var(--fs-lg);
   }
   .wl-dare {
     grid-area: dare;
