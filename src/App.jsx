@@ -552,8 +552,8 @@ export default function App() {
               </span>
             </div>
           )}
-          <h2 className="sr-only">Les pépites</h2>
           <div className="sidebar-list">
+            <h2 className="sr-only">Les pépites</h2>
             {visible.length === 0 && <p className="sidebar-empty">{emptyText({ tag, query })}</p>}
             {visible.map((p, i) => (
               <PlaceCard key={p.id} place={p} eager={i < 3} selected={selected === p.id} onOpen={open} onSelect={select} visited={visited.includes(p.id)} onToggleVisited={toggleVisited} wanted={wanted.includes(p.id)} onToggleWanted={toggleWanted} />
