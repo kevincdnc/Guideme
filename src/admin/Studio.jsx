@@ -369,7 +369,7 @@ function Fiches() {
 // Glisser-déposer pour réordonner ; ajout par lien (Wikimedia Commons…) ou par fichier (redimensionné).
 function Photos({ value, onChange }) {
   const list = [
-    ...(value.hero?.src ? [{ src: value.hero.src, caption: value.hero.alt, credit: value.hero.credit, page: value.hero.page, ...(value.hero.rights ? { rights: value.hero.rights } : {}) }] : []),
+    ...(value.hero?.src ? [{ src: value.hero.src, caption: value.hero.alt, credit: value.hero.credit, page: value.hero.page, ...(value.hero.rights ? { rights: value.hero.rights } : {}), ...(value.hero.ai ? { ai: true } : {}) }] : []),
     ...(value.photos || []),
   ];
   const [drag, setDrag] = useState(null);
@@ -378,7 +378,7 @@ function Photos({ value, onChange }) {
   const [url, setUrl] = useState('');
   const commit = (l) => {
     const [h, ...rest] = l;
-    onChange(h ? { src: h.src, alt: h.caption || '', credit: h.credit || '', ...(h.page ? { page: h.page } : {}), ...(h.rights ? { rights: h.rights } : {}) } : value.hero, rest);
+    onChange(h ? { src: h.src, alt: h.caption || '', credit: h.credit || '', ...(h.page ? { page: h.page } : {}), ...(h.rights ? { rights: h.rights } : {}), ...(h.ai ? { ai: true } : {}) } : value.hero, rest);
   };
   const move = (from, to) => { if (from === to || from == null) return; const l = [...list]; const [x] = l.splice(from, 1); l.splice(to, 0, x); commit(l); setSel(to); };
   const addFile = (file) => {
@@ -446,6 +446,10 @@ function Photos({ value, onChange }) {
               </label>
             </div>
           ); })()}
+          <label className="st-ph-ai">
+            <input type="checkbox" checked={!!cur.ai} onChange={(e) => edit('ai', e.target.checked || undefined)} />
+            <span>Image générée ou retouchée par IA <small>affiche « Image générée par IA » à côté du crédit</small></span>
+          </label>
         </div>
       )}
     </div>

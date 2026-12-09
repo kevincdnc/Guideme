@@ -162,7 +162,8 @@ export default {
         "src": "photos/legendes/ys-gradlon.webp",
         "small": "photos/legendes/ys-gradlon-720.webp",
         "alt": "Le roi Gradlon, couronné, et sa fille devant la ville d'Ys et ses remparts battus par la mer",
-        "credit": "Illustration GuideMe.bzh, évocation de la légende"
+        "credit": "Illustration GuideMe.bzh, évocation de la légende",
+        "ai": true
       },
       "paragraphs": [
         "Au fond de la vallée, au-dessus de l'étang de Laoual, la tradition place une ancienne chapelle dédiée à saint Guénolé. Chaque dimanche, dit-on, les grands seigneurs de la cour du roi Gradlon venaient de la ville d'Ys pour y entendre la messe.",

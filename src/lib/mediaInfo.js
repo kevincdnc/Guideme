@@ -3,6 +3,10 @@
 // Les métadonnées Commons viennent de scripts/fetch-media-meta.mjs (src/data/mediaMeta.json).
 import META from '../data/mediaMeta.json';
 
+// Mention affichée à côté du crédit des images générées ou restaurées par IA (case à cocher du Studio)
+export const AI_NOTE = 'Image générée par IA';
+export const withAi = (credit, it) => (it && it.ai ? [credit, AI_NOTE].filter(Boolean).join(' · ') : credit);
+
 const MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
 const fileOf = (src) => { const m = String(src || '').match(/upload\.wikimedia\.org\/wikipedia\/commons\/(?:thumb\/)?[0-9a-f]\/[0-9a-f]{2}\/([^/]+)/); return m ? decodeURIComponent(m[1]) : null; };
 const frDate = (d) => {
@@ -31,5 +35,5 @@ export function mediaInfo(it) {
   const date = it.year ? (m?.date && /^\d{4}/.test(m.date) && !String(it.year).includes(m.date.slice(0, 4)) ? String(it.year) : frDate(m?.date) || String(it.year)) : frDate(m?.date);
   const licence = m?.licence || (/(CC[ -][A-Z-]+ ?[\d.]*|domaine public|CC0)/i.exec(it.credit || '') || [])[0] || '';
   const line = [auteur, date, licence].filter(Boolean).filter((x, i, l) => l.indexOf(x) === i).join(' · ');
-  return { caption, description, line: line || it.credit || '' };
+  return { caption, description, line: withAi(line || it.credit || '', it) };
 }

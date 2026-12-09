@@ -427,3 +427,8 @@ h1 .st-tag { margin-left: var(--sp-12); }
 .st-keys li .st-link { margin-left: auto; font-size: var(--fs-sm); }
 .st-keys li .st-link:disabled { color: var(--st-faint); cursor: default; }
 .st-keys-msg { margin: var(--sp-8) 0 0; color: var(--st-wait); font-size: var(--fs-sm); }
+
+/* Case « image générée par IA » sous l'éditeur de photo */
+.st-ph-ai { display: flex; align-items: center; gap: var(--sp-8); margin-top: var(--sp-8); font-size: var(--fs-sm); font-weight: var(--fw-semibold); cursor: pointer; }
+.st-ph-ai input { accent-color: var(--y-500); }
+.st-ph-ai small { display: block; font-weight: var(--fw-regular); opacity: .7; }

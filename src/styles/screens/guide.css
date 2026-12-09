@@ -1161,3 +1161,7 @@ details.sources[open] > summary {
     bottom: 30px;
   }
 }
+.sources-updated {
+  color: var(--ink-3);
+  font-size: var(--fs-sm);
+}

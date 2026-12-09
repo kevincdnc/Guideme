@@ -4,6 +4,7 @@ import { sized } from '../../lib/img.js';
 import { mediaInfo } from '../../lib/mediaInfo.js';
 import { hostOf } from '../../lib/videoLink.js';
 import Icon from '../Icon.jsx';
+import { withAi } from '../../lib/mediaInfo.js';
 import SafeImg from '../SafeImg.jsx';
 
 function Gallery({ items, onOpen, variant }) {
@@ -75,7 +76,7 @@ export function SectionFigure({ img, onOpen }) {
   return (
     <figure className="sec-figure">
       <button onClick={onOpen} aria-label={`Agrandir : ${img.caption}`}><img src={sized(img.src, 960)} alt={img.caption} loading="lazy" decoding="async" /></button>
-      <figcaption>{img.caption} <small>{img.credit}</small></figcaption>
+      <figcaption>{img.caption} <small>{withAi(img.credit, img)}</small></figcaption>
     </figure>
   );
 }
@@ -87,7 +88,7 @@ export function MediaTabs({ place, onOpen }) {
   const uniq = (l) => l.filter((x, i) => x && x.src && l.findIndex((y) => y && y.src === x.src) === i);
   const plan = place.lighthouse?.plan;
   const archives = uniq([...(place.archives || []), ...(plan ? [{ ...plan, src: /^(https?:|\/)/.test(plan.src) ? plan.src : `${import.meta.env.BASE_URL}${plan.src}` }] : [])]);
-  const photos = uniq([...(place.hero ? [{ src: place.hero.src, caption: place.hero.alt, credit: place.hero.credit, page: place.hero.page }] : []), ...(place.photos || [])])
+  const photos = uniq([...(place.hero ? [{ src: place.hero.src, caption: place.hero.alt, credit: place.hero.credit, page: place.hero.page, ai: place.hero.ai }] : []), ...(place.photos || [])])
     .filter((x) => !archives.some((a) => a.src === x.src));
   const videos = [...(place.film ? [{ title: `« ${place.film.title} » (${place.film.year})`, caption: place.film.details?.map((d) => `${d.label} : ${d.value}`).join(' · ') || '', embed: place.film.embed, page: place.film.page, credit: 'Voir le film sur Vimeo' }] : []), ...(place.videos || [])];
   const tabs = [

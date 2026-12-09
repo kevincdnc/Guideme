@@ -146,7 +146,7 @@ export default function prerender({ base, site }) {
           return L.splitLinks(t, p.id, new Set(), only).map((x) => (x.id ? `<a href="${base}lieu/${x.id}/">${esc(x.text)}</a>` : esc(x.text))).join('');
         };
         const imgs = [
-          ...(p.hero ? [{ src: p.hero.src, caption: p.hero.alt, credit: p.hero.credit, page: p.hero.page, rights: p.hero.rights }] : []),
+          ...(p.hero ? [{ src: p.hero.src, caption: p.hero.alt, credit: p.hero.credit, page: p.hero.page, rights: p.hero.rights, ai: p.hero.ai }] : []),
           ...(p.photos || []), ...(p.archives || []),
         ].filter((m, i, arr) => arr.findIndex((x) => x.src === m.src) === i);
         const crumbs = [
@@ -165,7 +165,7 @@ export default function prerender({ base, site }) {
     ${crumbsHtml(crumbs)}
     <h1>${esc(p.title)}</h1>
     <p>${esc(p.teaser)}</p>
-    ${imgs[0] ? `<figure>${imgTag(imgs[0].src, imgs[0].caption, true)}<figcaption>${esc(imgs[0].caption)} · ${esc(imgs[0].credit)}</figcaption></figure>` : ''}
+    ${imgs[0] ? `<figure>${imgTag(imgs[0].src, imgs[0].caption, true)}<figcaption>${esc(imgs[0].caption)} · ${esc(imgs[0].credit)}${imgs[0].ai ? ' · Image générée par IA' : ''}</figcaption></figure>` : ''}
     <dl>${(p.facts || []).map((f) => `<dt>${esc(f.value)}</dt><dd>${esc(f.label)}</dd>`).join('')}</dl>
     ${p.records?.length ? `<section><h2>Médailles</h2><ul>${p.records.map((r) => `<li><strong>${esc(r.title)}</strong> ${esc(r.text || '')}${r.more ? ` ${T(r.more)}` : ''}</li>`).join('')}</ul></section>` : ''}
     ${story.map((s, i) => `<section><h2>${esc(i === 0 ? 'Le récit' : s.title)}</h2>${s.paragraphs.map((t) => `<p>${T(t)}</p>`).join('')}</section>`).join('\n    ')}
@@ -174,7 +174,7 @@ export default function prerender({ base, site }) {
     ${p.legends?.length ? `<section><h2>Légendes &amp; contes</h2>${p.legends.map((l) => `<article><h3>${esc(l.title)}</h3><p>${T(l.paragraphs[0])}</p></article>`).join('')}</section>` : ''}
     ${p.funFact ? `<aside><h2>Le savais-tu ?</h2><h3>${esc(p.funFact.title)}</h3><p>${T(p.funFact.text)}</p></aside>` : ''}
     ${p.film ? `<section><h2>Film d'archives : « ${esc(p.film.title)} » (${esc(p.film.year)})</h2><dl>${p.film.details.map((d) => `<dt>${esc(d.label)}</dt><dd>${esc(d.value)}</dd>`).join('')}</dl>${p.film.summary.map((t) => `<p>${esc(t)}</p>`).join('')}<p><a href="${esc(p.film.page)}">Voir le film</a></p></section>` : ''}
-    ${imgs.length > 1 ? `<section><h2>En images</h2>${imgs.slice(1).map((m) => `<figure>${imgTag(m.src, m.caption)}<figcaption>${m.year ? `${esc(m.year)} · ` : ''}${esc(m.caption)} · ${esc(m.credit)}</figcaption></figure>`).join('')}</section>` : ''}
+    ${imgs.length > 1 ? `<section><h2>En images</h2>${imgs.slice(1).map((m) => `<figure>${imgTag(m.src, m.caption)}<figcaption>${m.year ? `${esc(m.year)} · ` : ''}${esc(m.caption)} · ${esc(m.credit)}${m.ai ? ' · Image générée par IA' : ''}</figcaption></figure>`).join('')}</section>` : ''}
     <section><h2>Y aller</h2>
       ${a ? `<address>${esc(a.line)}${a.commune ? `, ${esc(a.cp)} ${esc(a.commune)}` : ''}, Finistère, Bretagne</address>` : ''}
       ${p.practical?.length ? `<ul>${p.practical.map((t) => `<li><strong>${esc(t.title)}.</strong> ${esc(t.text)}</li>`).join('')}</ul>` : ''}
@@ -183,6 +183,7 @@ export default function prerender({ base, site }) {
     ${near.length ? `<section><h2>À voir autour de ${esc(p.shortTitle)}</h2><ul>${near.map((n) => `<li><a href="${base}lieu/${n.place.id}/">${esc(n.place.title)}</a>, à ${Math.max(1, Math.round(n.km))} km : ${esc(n.place.teaser.split(/(?<=[.!?])\s/)[0])}</li>`).join('')}</ul></section>` : ''}
     ${region ? `<p><a href="${base}pays/${region.id}/">Toutes les pépites ${esc(inZone(region))}</a> · <a href="${base}">Carte des pépites du Finistère</a></p>` : ''}
     <section><h2>Sources</h2><ul>${(p.sources || []).map((s) => `<li><a href="${esc(s.url)}" rel="nofollow noopener">${esc(s.label)}</a></li>`).join('')}</ul></section>
+    ${modified ? `<p>Fiche mise à jour le <time datetime="${modified.slice(0, 10)}">${new Date(modified).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })}</time>.</p>` : ''}
   </article>`;
         const ld = {
           '@context': 'https://schema.org',

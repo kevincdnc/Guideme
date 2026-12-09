@@ -7,6 +7,7 @@ import { TerritoryFlag } from '../Territory.jsx';
 import TypeIcon from '../TypeIcon.jsx';
 import { MiniMap } from './MiniMap.jsx';
 import { BASE } from './parts.jsx';
+import { withAi } from '../../lib/mediaInfo.js';
 import { RouteMenu } from './Route.jsx';
 
 // Épingle pleine (même jeu d'icônes que les types de spots) : commune et adresse de la carte d'identité
@@ -81,7 +82,7 @@ export function LighthouseSheet({ place }) {
     ['Portée', num('range', /^[\d,]+/), 'milles'],
   ].filter(([, v]) => v);
   const dots = lightDots(lh.light);
-  const art = lh.plan || (place.hero?.src ? { src: place.hero.src, credit: place.hero.credit, photo: true } : null);
+  const art = lh.plan || (place.hero?.src ? { src: place.hero.src, credit: place.hero.credit, ai: place.hero.ai, photo: true } : null);
   return (
     <section id="sec-identite" data-nav="identite" className="section">
       <div className="section-head"><h2>Carte d'identité</h2></div>
@@ -89,7 +90,7 @@ export function LighthouseSheet({ place }) {
         {art && (
           <figure className="lh-id-art" style={{ '--art': `url("${/^(https?:|\/)/.test(art.src) ? art.src : BASE + art.src}")` }}>
             <img src={/^(https?:|\/)/.test(art.src) ? art.src : BASE + art.src} alt={art.caption || `Phare ${place.shortTitle}`} loading="lazy" />
-            <figcaption>{art.caption ? `${art.caption} · ` : ''}{art.credit}</figcaption>
+            <figcaption>{art.caption ? `${art.caption} · ` : ''}{withAi(art.credit, art)}</figcaption>
           </figure>
         )}
         <div className="lh-id-body">

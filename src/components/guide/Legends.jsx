@@ -1,6 +1,7 @@
 // Fiche : légendes et contes.
 import { useEffect, useState } from 'react';
 import Icon from '../Icon.jsx';
+import { withAi } from '../../lib/mediaInfo.js';
 
 // Légendes & contes : récits transmis (tradition orale, chansons, croyances), séparés des faits historiques.
 // Chaque récit : kind, title, paragraphs[], quote? { text, lang, translation }, teller, truth? (le fin mot), source { label, url }
@@ -24,7 +25,7 @@ function LegendCard({ legend, li, linkify, currentId, onListen }) {
       {img && (
         <figure className="lg-fig">
           <img src={img.src} srcSet={img.srcSet} sizes="(max-width: 640px) 100vw, 320px" alt={legend.image.alt || ''} loading="lazy" decoding="async" style={legend.image.position ? { objectPosition: legend.image.position } : undefined} />
-          {legend.image.credit && <figcaption>{legend.image.credit}</figcaption>}
+          {(legend.image.credit || legend.image.ai) && <figcaption>{withAi(legend.image.credit, legend.image)}</figcaption>}
         </figure>
       )}
       <div className="lg-body">

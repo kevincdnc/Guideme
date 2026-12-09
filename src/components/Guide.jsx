@@ -1,5 +1,6 @@
 import { Fragment, useEffect, useMemo, useRef, useState } from 'react';
 import { loadPlace } from '../data/placeLoader.js';
+import UPDATED from '../data/updatedDates.json';
 import { useSpeech } from '../hooks/useSpeech.js';
 import { sized } from '../lib/img.js';
 import { sectionImages } from '../lib/sectionImages.js';
@@ -71,7 +72,7 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
   const isFav = favIds.includes(place.id);
   // En-tête : photo principale + autres photos (actuelles, puis archives)
   const pool = useMemo(() => [
-    ...(place.hero ? [{ src: place.hero.src, caption: place.hero.alt, credit: place.hero.credit }] : []),
+    ...(place.hero ? [{ src: place.hero.src, caption: place.hero.alt, credit: place.hero.credit, ai: place.hero.ai }] : []),
     ...(place.photos || []),
     ...(place.archives || []),
   ], [place]);
@@ -500,6 +501,7 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
               ))}
             </ul>
             <p>Images et vidéos : Wikimedia Commons, auteurs et licences indiqués sous chaque média (touchez une image pour voir le lien).</p>
+            {UPDATED[place.id] && <p className="sources-updated">Fiche mise à jour le {new Date(UPDATED[place.id]).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })}.</p>}
             <p className="sources-contact">Une information inexacte ou incomplète ? Écris-nous à <a href="mailto:contact@guideme.bzh">contact@guideme.bzh</a>.</p>
           </Fold>
         </section>
