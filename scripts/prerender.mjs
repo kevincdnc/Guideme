@@ -15,7 +15,18 @@ const pep = (n) => `${n} pépite${n > 1 ? 's' : ''}`;
 import fs from 'node:fs';
 import path from 'node:path';
 import { execSync } from 'node:child_process';
+import { rightsOf } from '../src/lib/photoRights.js';
 
+// Licence libre lue dans un crédit (« Auteur, CC BY-SA 4.0 », « …, domaine public », « CC0 »).
+const licenseOf = (credit = '') => {
+  let r = /\bCC[ -]?BY(-SA)?[ -]?(\d\.\d)\b/i.exec(credit);
+  if (r) return { at: r.index, url: `https://creativecommons.org/licenses/by${r[1] ? '-sa' : ''}/${r[2]}/` };
+  r = /\bCC0\b/.exec(credit);
+  if (r) return { at: r.index, url: 'https://creativecommons.org/publicdomain/zero/1.0/' };
+  r = /domaine public|public domain/i.exec(credit);
+  if (r) return { at: r.index, url: 'https://creativecommons.org/publicdomain/mark/1.0/' };
+  return null;
+};
 const esc = (s = '') => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 // Date de dernière modification d'un fichier (git), sinon aujourd'hui
@@ -58,6 +69,23 @@ export default function prerender({ base, site }) {
       const sizeOf = (src) => {
         if (/^https?:/.test(src)) return [1280, 853]; // vignettes Wikimedia en 1280 px de large (3:2 le plus souvent)
         return webpSize(path.join(pubDir, src.replace(base, ''))) || [1280, 853];
+      };
+      // Métadonnées d'image (Google « Métadonnées d'image ») : auteur, licence et page de la licence,
+      // déduits uniquement du crédit et de la page source Commons. Rien n'est affirmé pour une photo
+      // sous droits ou dont la licence n'est pas libre et connue (seul le crédit est donné).
+      const imageLd = (m, extra = {}) => {
+        const o = { '@type': 'ImageObject', url: abs(m.src), ...extra, creditText: m.credit };
+        if (rightsOf(m).level !== 'libre') return o;
+        const lic = licenseOf(m.credit);
+        if (!lic) return o;
+        const file = /upload\.wikimedia\.org\/.+?\/[0-9a-f]\/[0-9a-f]{2}\/([^/]+)/.exec(m.src)?.[1];
+        const page = m.page || (file ? `https://commons.wikimedia.org/wiki/File:${file}` : null);
+        if (!page) return o;
+        const author = (m.credit || '').slice(0, lic.at).replace(/^(photo|via)\s+/i, '').replace(/[\s,;(]+$/, '').trim();
+        return {
+          ...o, license: lic.url, acquireLicensePage: page, copyrightNotice: m.credit,
+          ...(author && !/^(wikimedia commons|auteur crédité|inconnu|anonyme)/i.test(author) ? { creator: { '@type': 'Person', name: author } } : {}),
+        };
       };
       const ORG = { '@type': 'Organization', '@id': `${site}#org`, name: BRAND, url: site, logo: { '@type': 'ImageObject', url: abs(`${base}icons/icon-512.png`), width: 512, height: 512 } };
       const pageUrl = (p) => `${site}lieu/${p.id}/`;
@@ -118,7 +146,7 @@ export default function prerender({ base, site }) {
           return L.splitLinks(t, p.id, new Set(), only).map((x) => (x.id ? `<a href="${base}lieu/${x.id}/">${esc(x.text)}</a>` : esc(x.text))).join('');
         };
         const imgs = [
-          ...(p.hero ? [{ src: p.hero.src, caption: p.hero.alt, credit: p.hero.credit }] : []),
+          ...(p.hero ? [{ src: p.hero.src, caption: p.hero.alt, credit: p.hero.credit, page: p.hero.page, rights: p.hero.rights }] : []),
           ...(p.photos || []), ...(p.archives || []),
         ].filter((m, i, arr) => arr.findIndex((x) => x.src === m.src) === i);
         const crumbs = [
@@ -163,7 +191,7 @@ export default function prerender({ base, site }) {
             {
               '@type': 'WebPage', '@id': `${url}#page`, url, name: title, description: desc, inLanguage: 'fr-FR',
               isPartOf: { '@type': 'WebSite', '@id': `${site}#site`, name: BRAND, url: site, publisher: { '@id': `${site}#org` } },
-              ...(imgs[0] ? { primaryImageOfPage: { '@type': 'ImageObject', url: abs(imgs[0].src) } } : {}),
+              ...(imgs[0] ? { primaryImageOfPage: imageLd(imgs[0]) } : {}),
               datePublished: published, dateModified: modified,
               publisher: { '@id': `${site}#org` }, author: { '@id': `${site}#org` },
               breadcrumb: { '@id': `${url}#crumbs` }, about: { '@id': `${url}#lieu` },
@@ -171,7 +199,7 @@ export default function prerender({ base, site }) {
             },
             {
               '@type': attrTypes, '@id': `${url}#lieu`, name: p.shortTitle, alternateName: p.title, description: p.teaser, url,
-              image: imgs.slice(0, 8).map((m) => ({ '@type': 'ImageObject', url: abs(m.src), caption: m.caption, creditText: m.credit, width: sizeOf(m.src)[0], height: sizeOf(m.src)[1] })),
+              image: imgs.slice(0, 8).map((m) => imageLd(m, { caption: m.caption, width: sizeOf(m.src)[0], height: sizeOf(m.src)[1] })),
               geo: { '@type': 'GeoCoordinates', latitude: p.coords[1], longitude: p.coords[0] },
               hasMap: `https://www.openstreetmap.org/?mlat=${p.coords[1]}&mlon=${p.coords[0]}#map=14/${p.coords[1]}/${p.coords[0]}`,
               address: { '@type': 'PostalAddress', streetAddress: a?.line, postalCode: a?.cp, addressLocality: a?.commune || p.commune.split(' · ')[0], addressRegion: 'Bretagne', addressCountry: 'FR' },
