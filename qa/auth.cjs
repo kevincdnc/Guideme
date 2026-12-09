@@ -60,7 +60,14 @@ const SHOT = process.env.QA_SHOTS; // dossier où enregistrer les captures des �
   // Sans mode test : comptes fermés (Supabase pas branché) → menu habituel ; comptes ouverts → connexion
   // (QA_ACCOUNTS=1 quand le build a les variables Supabase, voir .github/workflows/deploy.yml)
   const c = await b.newContext({ viewport: { width: 1440, height: 900 } }); const q = await c.newPage();
+  const logs = []; q.on('pageerror', (e) => logs.push('erreur : ' + e.message)); q.on('crash', () => logs.push('onglet planté'));
+  q.on('framenavigated', (f) => f === q.mainFrame() && logs.push('navigation : ' + f.url()));
   await q.goto(URL); await q.waitForSelector('.wl-cta', { timeout: 30000 }); await q.click('.wl-cta'); await q.waitForTimeout(1200);
+  // diagnostic si l'avatar n'apparaît pas (échec vu seulement sur la machine d'intégration)
+  if (!(await q.waitForSelector('.profile-btn', { timeout: 20000 }).catch(() => null))) {
+    console.log('✗ avatar introuvable', logs.join(' | '));
+    console.log(await q.evaluate(() => `${location.href} · ${innerWidth}px · #root : ${[...document.getElementById('root')?.children || []].map((e) => e.className).join(' / ')} · ${document.body.innerText.slice(0, 300).replace(/\s+/g, ' ')}`).catch((e) => 'page illisible : ' + e.message));
+  }
   await q.click('.profile-btn'); await q.waitForTimeout(500);
   if (process.env.QA_ACCOUNTS) {
     console.log('\n— Visiteur, comptes ouverts');
