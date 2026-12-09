@@ -337,36 +337,6 @@
   color: var(--white-a60);
   margin-top: var(--sp-32);
 }
-.wl-steps li {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  border-radius: var(--r-md);
-  text-align: center;
-  background: linear-gradient(160deg, var(--g-800), var(--g-900));
-  border: 1px solid var(--white-a15);
-  box-shadow: 0 12px 26px var(--ink-a60), inset 0 1px 0 var(--white-a8);
-}
-.wl-steps li:nth-child(1) {
-  top: 10px;
-  left: 2px;
-  padding: var(--sp-6) var(--sp-6) var(--sp-12);
-}
-.wl-steps li:nth-child(2) {
-  top: 0;
-  left: calc(33.3% + 4px);
-}
-.wl-steps li:nth-child(3) {
-  top: 12px;
-  left: calc(66.6% + 6px);
-}
-.wl-step-t {
-  display: block;
-  width: 100%;
-  font: var(--fw-medium) var(--fs-xs)/var(--lh-tight) var(--font);
-  color: var(--white-a60);
-}
-
 .wl-type.is-on {
   transform: translateX(0) scale(1);
   background: var(--g-0);
@@ -420,19 +390,12 @@
 .wl-type.is-jump {
   transition: opacity .4s ease !important;
 }
-.wl-card > .wl-sp-steps {
-  flex-grow: .2 !important;
-}
-
 @media (max-height: 620px) {
   .wl-mark {
     margin-top: var(--sp-6);
   }
   .wl-head + .wl-sp {
     min-height: 12px;
-  }
-  .wl-steps li {
-    width: 30%;
   }
   .wl-cta {
     height: 50px;
@@ -505,21 +468,6 @@
     font-size: var(--fs-md);
     margin-top: var(--sp-12);
   }
-  .wl-steps li {
-    gap: var(--sp-6);
-    padding-bottom: var(--sp-8);
-  }
-  .wl-map {
-    height: 50px;
-  }
-  .wl-ill {
-    height: 42px;
-  }
-}
-.wl-ill {
-  display: grid;
-  place-items: center;
-  height: var(--wl-ill-h);
 }
 @media (max-width: 899px) and (max-height: 620px) {
   .wl-dare {
@@ -532,12 +480,6 @@
   .wl-head + .wl-sp {
     min-height: 20px;
   }
-}
-@media (max-width: 899px) and (max-height: 760px) {
-  .wl-ill {
-    height: var(--wl-ill-h-small);
-  }
-
 }
 @media (min-width: 900px) {
   .wl-logo {
@@ -581,78 +523,15 @@
     margin-top: var(--sp-8) !important;
     font-size: var(--fs-sm);
   }
-  .wl-steps li:nth-child(n) {
-    position: relative;
-    top: auto;
-    left: auto;
-    width: auto;
-  }
-}
-.wl-steps li:nth-child(n) {
-  position: relative;
-  top: auto;
-  left: auto;
-  width: auto;
-  justify-content: flex-start;
-  gap: var(--sp-8);
-  padding: var(--sp-16) var(--sp-6) var(--sp-12);
-}
-.wl-steps li.wl-step-map {
-  padding: var(--sp-8) var(--sp-4) var(--sp-12);
-}
-@media (max-width: 899px) and (max-height: 760px) {
-  .wl-steps li:nth-child(n) {
-    gap: var(--sp-6);
-    padding-bottom: var(--sp-8);
-  }
-}
-@media (min-width: 900px) {
-  .wl-steps li {
-    position: relative;
-    top: auto;
-    left: auto;
-    width: auto;
-  }
-}
-.wl-steps li {
-  position: relative;
-  top: auto;
-  left: auto;
-  width: auto;
-  justify-content: flex-start;
-  gap: var(--sp-8);
-  padding: var(--sp-16) var(--sp-6) var(--sp-12);
-}
-@media (max-width: 899px) and (max-height: 760px) {
-  .wl-steps li {
-    gap: var(--sp-6);
-    padding-bottom: var(--sp-8);
-  }
 }
 @media (min-width: 900px) {
   .wl-cta {
     grid-area: cta;
   }
-
-  .wl-steps li:nth-child(n),
-  .wl-steps li {
-    gap: var(--sp-12);
-    padding: calc(var(--sp-24) + var(--sp-4)) var(--sp-16) calc(var(--sp-24) + var(--sp-4));
-  }
-  .wl-steps li.wl-step-map {
-    padding: var(--sp-12) var(--sp-8) calc(var(--sp-24) + var(--sp-4));
-  }
-  .wl-ill {
-    height: var(--wl-ill-h-desk);
-  }
-
   .wl-dare {
     grid-area: dare;
     margin: var(--sp-48) 0 var(--sp-40);
     font-size: var(--fs-xl);
-  }
-  .wl-step-t {
-    font-size: var(--fs-base);
   }
 }
 @media (min-width: 900px) and (max-height: 800px) {
@@ -665,17 +544,6 @@
   }
   .wl-title {
     font-size: var(--fs-4xl);
-  }
-
-  .wl-steps li,
-  .wl-steps li:nth-child(n) {
-    padding: var(--sp-20) var(--sp-16) var(--sp-16);
-  }
-  .wl-steps li.wl-step-map {
-    padding: var(--sp-8) var(--sp-8) var(--sp-16);
-  }
-  .wl-ill {
-    height: var(--wl-ill-h-desk-compact);
   }
   .wl-dare {
     margin: calc(var(--sp-20) + var(--sp-8)) 0 var(--sp-24);
@@ -763,5 +631,150 @@
 @media (max-width: 339px) {
   .wl-title {
     font-size: var(--fs-3xl);
+  }
+}
+/* ---------- Pop-up d'accueil : étapes 1 · 2 · 3 (maquette Figma de décembre 2026) ----------
+   Un seul cadre, trois colonnes : numéro (police du logo), illustration (public/welcome/*.svg, fond transparent),
+   titre et sous-titre. Fond du cadre : le gris des illustrations (#1D1D1B), obtenu à partir des gris du système. */
+.wl-steps {
+  list-style: none;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  background: color-mix(in srgb, var(--g-800) 60%, var(--g-900));
+  border: 1px solid var(--white-a8);
+  border-radius: var(--r-lg);
+  padding: var(--sp-24) var(--sp-4) var(--sp-24);
+}
+.wl-steps li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  min-width: 0;
+}
+.wl-steps i {
+  font: var(--fs-lg) / var(--lh-none) var(--font-brand);
+  font-style: normal;
+  color: var(--white-a85);
+}
+.wl-ill {
+  display: block;
+  width: 100%;
+  max-width: 212px;
+  height: auto;
+  margin-top: var(--sp-4);
+}
+.wl-step-t {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  margin-top: var(--sp-8);
+  font-size: var(--fs-sm);
+  line-height: var(--lh-tight);
+  color: var(--white-a60);
+}
+.wl-step-t b {
+  font-size: var(--fs-md);
+  font-weight: var(--fw-bold);
+  color: var(--on-dark);
+}
+@media (min-width: 900px) {
+  .wl-steps {
+    grid-area: steps;
+    margin-top: calc(var(--sp-32) - var(--sp-2));
+    padding: var(--sp-24) var(--sp-8) calc(var(--sp-40) + var(--sp-4));
+  }
+  .wl-steps i {
+    font-size: var(--fs-base);
+  }
+  .wl-head {
+    margin-bottom: var(--sp-48);
+  }
+  .wl-lead {
+    margin-top: var(--sp-40);
+  }
+  .wl-ill {
+    width: 212px;
+    margin-top: calc(var(--sp-4) * -1);
+  }
+  .wl-step-t {
+    gap: var(--sp-4);
+    margin-top: 0;
+    font-size: var(--fs-base);
+  }
+  .wl-step-t b {
+    font-size: var(--fs-base);
+  }
+  .wl-dare {
+    grid-area: dare;
+    margin: var(--sp-32) 0;
+    font-size: var(--fs-xl);
+  }
+}
+@media (max-width: 899px) {
+  /* mobile : le cadre des étapes prend la hauteur libre de l'écran, contenu centré, et respire avant les types */
+  .wl-steps {
+    flex: 1 1 auto;
+    align-content: center;
+    margin: var(--sp-8) 0 var(--sp-24);
+    padding: var(--sp-24) var(--sp-4);
+  }
+  .wl-steps i {
+    font-size: var(--fs-base);
+  }
+  .wl-ill {
+    width: 125%; /* les illustrations ont de la marge autour du dessin : on les agrandit sans élargir la colonne */
+    max-width: none;
+    margin: var(--sp-8) -12.5% 0;
+  }
+  .wl-step-t {
+    margin-top: var(--sp-12);
+  }
+}
+@media (max-width: 899px) and (max-height: 740px) {
+  /* petits écrans (iPhone SE…) : cadre plus compact pour que le bouton reste visible sans défiler */
+  .wl-steps {
+    flex-grow: 0;
+    margin-bottom: var(--sp-12);
+    padding: var(--sp-12) var(--sp-4) var(--sp-16);
+  }
+  .wl-ill {
+    width: 100%;
+    margin: var(--sp-4) 0 0;
+  }
+  .wl-step-t {
+    margin-top: var(--sp-4);
+  }
+}
+@media (min-width: 900px) and (max-height: 800px) {
+  /* ordinateur, écran peu haut : étapes plus compactes, la pop-up tient sans défiler */
+  .wl-steps {
+    padding: var(--sp-16) var(--sp-8) var(--sp-24);
+  }
+  .wl-ill {
+    width: 180px;
+  }
+  .wl-dare {
+    margin: var(--sp-24) 0;
+  }
+}
+@media (min-width: 900px) and (max-height: 720px) {
+  .wl-head {
+    margin-bottom: var(--sp-24);
+  }
+  .wl-lead {
+    margin-top: var(--sp-24);
+  }
+  .wl-steps {
+    margin-top: var(--sp-24);
+    padding: var(--sp-12) var(--sp-8) var(--sp-16);
+  }
+  .wl-ill {
+    width: 132px;
+    margin-top: 0;
+  }
+  .wl-dare {
+    margin: var(--sp-16) 0;
   }
 }

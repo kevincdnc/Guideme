@@ -1296,25 +1296,6 @@
   color: var(--on-dark);
   font-weight: var(--fw-bold);
 }
-.wl-steps i {
-  position: absolute;
-  z-index: 2;
-  top: var(--sp-6);
-  left: var(--sp-6);
-  width: 22px;
-  height: 22px;
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  background: var(--g-800);
-  color: var(--white-a60);
-  font: var(--fw-bold) var(--fs-xs)/var(--lh-none) var(--font);
-  font-style: normal;
-}
-.wl-step-t b {
-  font-weight: var(--fw-bold);
-  color: var(--on-dark);
-}
 /* Pop-up de bienvenue : phrase « Penn-ar-Bed » sur 2 lignes séparées de 8 px ; petites lignes sous les étapes */
 .wl-dare b {
   color: var(--on-dark);
@@ -1329,15 +1310,6 @@
   }
 }
 /* ── .wl-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
-@media (min-width: 900px) {
-  .wl-steps i {
-    width: 24px;
-    height: 24px;
-    top: var(--sp-8);
-    left: var(--sp-8);
-    font-size: var(--fs-sm);
-  }
-}
 /* ── .lg-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
 .lg-fig img {
   display: block;
@@ -1398,29 +1370,6 @@
 /* ── Animations ── */
 @keyframes veil-spin { to { transform: rotate(360deg); } }
 
-/* ── Popup d'accueil : illustrations des étapes (public/welcome/), cartes droites ── */
-.wl-map img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: 30% 45%;
-}
-.wl-steps .wl-ill {
-  position: relative;
-  width: 100%;
-}
-.wl-ill-img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-}
-.wl-steps li,
-.wl-steps li:nth-child(n) {
-  transform: none;
-}
 @media (min-width: 900px) {
   /* types un peu plus petits */
   .wl-types {

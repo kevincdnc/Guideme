@@ -727,26 +727,8 @@
   z-index: 1;
   flex-shrink: 0;
 }
-/* stepper : 3 cartes inclinées, numéro en rond à cheval sur le haut */
-.wl-steps {
-  list-style: none;
-  margin: var(--sp-8) 0 0;
-  padding: 0;
-  position: relative;
-}
-/* ---------- Accueil : étapes 1 Explore · 2 Découvre · 3 Coche, objectif 100 % à côté du défi ---------- */
+/* stepper : 3 cartes inclinées, numéro en rond à cheval sur le haut *//* ---------- Accueil : étapes 1 Explore · 2 Découvre · 3 Coche, objectif 100 % à côté du défi ---------- */
 /* 1. carte zoomée sur un vrai repère, sa photo en mini pop-over juste au-dessus (marges de la carte réduites) */
-.wl-map {
-  display: block;
-  width: 100%;
-  border-radius: var(--r-sm);
-  background: #a9d3f5 42% 44% / 115% auto no-repeat;
-  box-shadow: inset 0 0 0 1px rgba(255,255,255,.12);
-  position: relative;
-  overflow: hidden;
-  height: calc(var(--wl-ill-h) + var(--sp-8));
-}
-
 /* types : celui du milieu en blanc, les autres en gris uni sans fond */
 /* Accueil : -20 % sur les types, sans pied de page ; la popup se cale exactement sur la barre GuideMe (mobile) */
 .wl-types {
@@ -764,18 +746,10 @@
   color: var(--g-500);
   transition: transform .5s cubic-bezier(.32,.72,0,1), opacity .4s, background .3s, color .3s;
 }
-.wl-steps {
-  margin-bottom: calc(var(--sp-6) * -1);
-}
-
 
 @media (max-height: 620px) {
   .wl-sp {
     min-height: 8px;
-  }
-  .wl-steps {
-    height: 128px;
-    margin-top: var(--sp-12);
   }
   .wl-type {
     top: 1px;
@@ -788,22 +762,6 @@
   margin-left: calc(var(--sp-24) * -1);
   transform: translateX(calc(var(--d) * 50px)) scale(.8);
 }
-@media (max-width: 899px) {
-  .wl-sp-steps {
-    flex-grow: .8;
-  }
-}
-@media (max-width: 899px) and (max-height: 620px) {
-  .wl-steps {
-    height: 118px;
-    margin-top: var(--sp-16);
-  }
-}
-@media (max-width: 899px) and (max-height: 760px) {
-  .wl-map {
-    height: calc(var(--wl-ill-h-small) + var(--sp-8));
-  }
-}
 @media (min-width: 900px) {
   .wl-types {
     grid-area: types;
@@ -813,42 +771,6 @@
   }
   .wl-type {
     top: 13px;
-  }
-  /* étapes : trois cartes côte à côte, en grand */
-  .wl-steps {
-    grid-area: steps;
-    height: auto;
-    margin: var(--sp-48) 0 0;
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-  }
-}
-/* ---------- Accueil : 3 étapes de même hauteur (Explore · Dévoile · Coche + objectif 100 % en discret) ----------
-   Toutes les illustrations ont la même hauteur (--wl-ill-h) : les textes partent au même niveau ; la carte 1 a moins
-   de marge en haut et une hauteur plus grande d'autant, pour l'agrandir sans décaler son texte. */
-.wl-steps {
-  height: auto;
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: var(--sp-8);
-  margin-top: var(--sp-16);
-}
-@media (min-width: 900px) {
-
-  .wl-steps {
-    gap: calc(var(--sp-4) + var(--sp-6)); /* 10 px (24 px − 60 %) */
-    margin-top: var(--sp-48);
-  }
-  .wl-map {
-    height: calc(var(--wl-ill-h-desk) + var(--sp-16));
-  }
-}
-@media (min-width: 900px) and (max-height: 800px) {
-  .wl-steps {
-    margin-top: var(--sp-32);
-  }
-  .wl-map {
-    height: calc(var(--wl-ill-h-desk-compact) + var(--sp-12));
   }
 }
 @media (prefers-reduced-motion: reduce) {

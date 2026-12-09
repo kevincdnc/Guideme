@@ -97,7 +97,7 @@ export function BrandLoader() {
     const maybe = () => { if (turned && (ready || !app.get().mapWanted)) close(); };
     const offReady = when('mapReady', () => { ready = true; maybe(); });
     const start = () => { if (started) return; started = true; setPlay(true); timers.push(setTimeout(() => { turned = true; maybe(); }, 1100)); };
-    new Image().src = `${BASE}welcome/carte.webp`; // illustration de la popup d'accueil
+    new Image().src = `${BASE}welcome/explore.svg`; // illustration de la popup d'accueil
     const img = new Image(); img.onload = start; img.onerror = close; img.src = `${BASE}loader-phare.webp`;
     timers.push(setTimeout(start, 800)); // si l'image tarde, on démarre quand même
     timers.push(setTimeout(close, 12000)); // filet de sécurité (connexion très lente : l'aperçu de la carte est déjà là)

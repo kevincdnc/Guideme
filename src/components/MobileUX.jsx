@@ -38,12 +38,8 @@ export function useWelcome(enabled) {
   return [open, close];
 }
 
-// Illustrations des 3 étapes (public/welcome/, fournies par le design) : carte du Finistère avec un phare en
-// pop-over, parchemin des légendes avec sa médaille, tampon « Visité ».
-function WelcomeMap() {
-  return <span className="wl-map" aria-hidden="true"><img src={`${BASE}welcome/carte.webp`} alt="" width="720" height="544" decoding="async" /></span>;
-}
-const WelcomeIll = ({ name }) => <img className={`wl-ill-img wl-ill-${name}`} src={`${BASE}welcome/${name}.svg`} alt="" decoding="async" />;
+// Illustrations des 3 étapes (public/welcome/, dessinées dans Figma) : globe, parchemin des légendes, tampon « Visité ».
+const STEPS = [['explore', 'Explore', 'Les pépites'], ['devoile', 'Dévoile leurs secrets', 'Histoires & Légendes'], ['coche', 'Coche', 'Tes visites']];
 
 export function Welcome({ onClose }) {
   const n = PLACES.filter((p) => p.available).length;
@@ -73,9 +69,9 @@ export function Welcome({ onClose }) {
         <p className="wl-lead"><b>{n} pépites</b> du bout du monde, des siècles d'histoire et de légendes.</p>
         <div className="wl-sp" />
         <ol className="wl-steps">
-          <li className="wl-step-map"><i>1</i><WelcomeMap /><span className="wl-step-t"><b>Explore</b><br />les pépites</span></li>
-          <li><i>2</i><span className="wl-ill"><WelcomeIll name="devoile" /></span><span className="wl-step-t"><b>Dévoile</b><br />leurs secrets</span></li>
-          <li><i>3</i><span className="wl-ill"><WelcomeIll name="coche" /></span><span className="wl-step-t"><b>Coche</b><br />tes visites</span></li>
+          {STEPS.map(([img, t, sub], i) => (
+            <li key={img}><i>{i + 1}</i><img className="wl-ill" src={`${BASE}welcome/${img}.svg`} alt="" width="212" height="161" decoding="async" /><span className="wl-step-t"><b>{t}</b>{sub}</span></li>
+          ))}
         </ol>
         <div className="wl-sp wl-sp-steps" />
         <div className="wl-types" role="group" aria-label="Types de pépites">
