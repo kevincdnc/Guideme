@@ -70,7 +70,7 @@ export function Welcome({ onClose }) {
         <div className="wl-sp" />
         <ol className="wl-steps">
           {STEPS.map(([img, t, sub], i) => (
-            <li key={img}><i>{i + 1}</i><img className="wl-ill" src={`${BASE}welcome/${img}.svg`} alt="" width="212" height="161" decoding="async" /><span className="wl-step-t"><b>{t}</b>{sub}</span></li>
+            <li key={img}><i>{i + 1}</i><img className="wl-ill" src={`${BASE}welcome/${img}.svg?v=2`} alt="" width="212" height="161" decoding="async" /><span className="wl-step-t"><b>{t}</b>{sub}</span></li>
           ))}
         </ol>
         <div className="wl-sp wl-sp-steps" />

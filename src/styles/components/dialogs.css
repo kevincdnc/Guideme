@@ -329,81 +329,6 @@
   color: var(--on-dark);
   animation: geoIn .35s cubic-bezier(.2,.9,.3,1.2) both;
 }
-.geo-ill {
-  position: relative;
-  overflow: hidden;
-  display: grid;
-  place-items: center;
-  /* fond discret : halo jaune léger sous le repère, qui se fond dans la pop-up */
-  background: radial-gradient(70% 85% at 50% 78%, color-mix(in srgb, var(--y-500) 12%, var(--g-900)) 0%, var(--g-900) 100%);
-  height: 180px;
-  border-radius: var(--r-md);
-}
-.geo-ground {
-  position: absolute;
-  left: 50%;
-  top: 74%;
-  transform: translate(-50%, -50%);
-  perspective: 400px;
-  z-index: 1;
-}
-.geo-plane {
-  position: relative;
-  width: 160px;
-  height: 160px;
-  transform: rotateX(72deg);
-  transform-style: preserve-3d;
-}
-.geo-ring {
-  position: absolute;
-  inset: 0;
-  border-radius: 50%;
-  border: 2px solid var(--y-500);
-  opacity: 0;
-  animation: geoRing 4.2s ease-out infinite;
-}
-.geo-shadow {
-  position: absolute;
-  left: 58px;
-  top: 58px;
-  width: 44px;
-  height: 44px;
-  border-radius: 50%;
-  background: radial-gradient(circle, var(--ink-a60), transparent 70%);
-  animation: geoShadow 2.8s ease-in-out 1.1s infinite;
-}
-.geo-float {
-  position: relative;
-  width: 52px;
-  height: 60px;
-  margin-top: calc(var(--sp-4) * -1);
-  perspective: 500px;
-  animation: geoFloat 2.8s ease-in-out 1.1s infinite;
-  z-index: 1;
-}
-.geo-spin {
-  position: absolute;
-  inset: 0;
-  transform-style: preserve-3d;
-  animation: geoSpin 1.1s cubic-bezier(.22,.8,.3,1) 1 both;
-}
-.geo-layer {
-  position: absolute;
-  inset: 0;
-  backface-visibility: visible;
-}
-.geo-stop-1 {
-  stop-color: var(--y-200);
-}
-.geo-stop-2 {
-  stop-color: var(--y-500);
-}
-.geo-stop-3 {
-  stop-color: var(--y-700);
-}
-.geo-side {
-  fill: var(--y-900);
-}
 .geo-body h2 {
   line-height: var(--lh-tight);
   letter-spacing: var(--ls-tight);
@@ -415,42 +340,6 @@
   color: var(--white-a60);
   margin-top: var(--sp-12);
   font-size: var(--fs-lg);
-}
-.geo-reasons {
-  list-style: none;
-  margin: var(--sp-16) 0 0;
-  padding: 0;
-  display: grid;
-  gap: var(--sp-12);
-}
-.geo-reasons li {
-  display: flex;
-  align-items: center;
-  gap: var(--sp-12);
-  font-size: var(--fs-base);
-  line-height: var(--lh-snug);
-  color: var(--white-a85);
-}
-.geo-reasons li > span {
-  flex: none;
-  display: grid;
-  place-items: center;
-  width: 32px;
-  height: 32px;
-  border-radius: 50%;
-  background: var(--white-a8);
-  color: var(--y-500);
-}
-.geo-reasons li:last-child {
-  color: var(--white-a60);
-}
-.geo-reasons li:last-child > span {
-  color: var(--green-400);
-}
-.geo-actions {
-  display: flex;
-  gap: var(--sp-12);
-  margin-top: var(--sp-24);
 }
 .geo-btn {
   flex: 1;
@@ -464,14 +353,6 @@
   font: var(--fw-semibold) var(--tag-fs) var(--font);
   white-space: nowrap;
   transition: background .15s, transform .12s;
-}
-.geo-btn--ghost {
-  color: var(--white-a85);
-  border: 1px solid var(--white-a15);
-  background: transparent;
-}
-.geo-btn--ghost:hover {
-  background: var(--white-a8);
 }
 .geo-btn--go {
   flex: 1.4;
@@ -575,9 +456,6 @@
   .geo-box {
     padding: var(--sp-12) var(--sp-12) calc(var(--sp-12) + env(safe-area-inset-bottom));
   }
-  .geo-ill {
-    height: 150px;
-  }
   .geo-body {
     padding: var(--sp-20) var(--sp-8) var(--sp-4);
   }
@@ -589,13 +467,8 @@
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .geo-ring {
-    animation: none;
-    opacity: .4;
-  }
-  .geo-shadow,
-  .geo-float,
-  .geo-spin {
+  .geo-pin-ring,
+  .geo-pin-float {
     animation: none;
   }
 }
@@ -783,15 +656,183 @@
   color: var(--on-dark);
 }
 
+/* ── .geo-pop ── */
+/* Pophover « Activer ma position » (src/components/GeoPrompt.jsx) : accrochée au bouton de géoloc, sans voile.
+   Haut : pin animé, titre, bouton, confidentialité ; pied un ton plus clair : le match Léon vs Cornouaille */
+.geo-pop-catch {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+}
+.geo-pop {
+  position: fixed;
+  z-index: 81;
+  width: 320px;
+  overflow: hidden;
+  border-radius: var(--r-lg);
+  background: var(--g-900);
+  border: 1px solid var(--white-a8);
+  box-shadow: var(--shadow-lg);
+  color: var(--on-dark);
+  animation: geoIn .3s cubic-bezier(.2,.9,.3,1.2) both;
+}
+.geo-pop-x {
+  position: absolute;
+  top: var(--sp-12);
+  right: var(--sp-12);
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: var(--r-round);
+  background: var(--white-a8);
+  color: var(--white-a60);
+  transition: background .15s, color .15s;
+}
+.geo-pop-x:hover {
+  background: var(--white-a15);
+  color: var(--on-dark);
+}
+.geo-pop-main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: var(--sp-20) var(--sp-24) var(--sp-24);
+}
+.geo-pop-main h2 {
+  margin: var(--sp-12) 0 0;
+  font: var(--fw-bold) var(--fs-xl) / var(--lh-tight) var(--font-title);
+  letter-spacing: var(--ls-tight);
+}
+.geo-pop-main > p {
+  margin: var(--sp-6) 0 0;
+  font-size: var(--fs-md);
+  line-height: var(--lh-snug);
+  color: var(--white-a60);
+}
+.geo-pop-main .geo-btn {
+  flex: none;
+  align-self: stretch;
+  margin-top: var(--sp-20);
+}
+.geo-pop-priv {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-6);
+  margin-top: var(--sp-12);
+  font-size: var(--fs-xs);
+  color: var(--white-a60);
+}
+.geo-pop-foot {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-12);
+  padding: var(--sp-20) var(--sp-24) var(--sp-24);
+  background: color-mix(in srgb, var(--g-800) 60%, var(--g-900));
+  border-top: 1px solid var(--white-a8);
+}
+.geo-pop-foot p {
+  margin: 0;
+  text-align: center;
+  font-size: var(--fs-sm);
+  line-height: var(--lh-snug);
+  color: var(--white-a60);
+}
+.geo-pop-foot b {
+  color: var(--on-dark);
+  font-weight: var(--fw-bold);
+}
+/* barre VS compacte : drapeaux aux deux bouts, pastille « VS » au milieu */
+.geo-vs--flags {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-8);
+  margin: 0;
+}
+.geo-vs--flags .geo-vs-flag {
+  flex: none;
+}
+.geo-vs--flags .geo-vs-bar {
+  flex: 1;
+  height: var(--sp-8);
+  margin: 0;
+}
+.geo-vs-x {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  padding: var(--sp-4) var(--sp-6);
+  border: 1px solid var(--white-a15);
+  border-radius: var(--r-round);
+  background: var(--g-900);
+  color: var(--on-dark);
+  font: var(--fs-micro) / var(--lh-none) var(--font-brand);
+}
+.geo-pop .geo-denied {
+  margin: var(--sp-12) 0 0 !important;
+  text-align: left;
+}
+/* pin GPS : aplat jaune, trait noir ; il flotte et des ondes s'élargissent au sol */
+.geo-pin {
+  display: block;
+  overflow: visible;
+}
+.geo-pin-ring {
+  fill: none;
+  stroke: var(--y-500);
+  stroke-width: 2;
+  opacity: 0;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: geoRing 4.2s ease-out infinite;
+}
+.geo-pin-shadow {
+  fill: var(--ink-a60);
+}
+.geo-pin-float {
+  animation: geoFloat 2.8s ease-in-out infinite;
+}
+.geo-pin-body {
+  fill: var(--y-500);
+  stroke: var(--g-900);
+  stroke-width: 3.5;
+  stroke-linejoin: round;
+}
+.geo-pin-shine {
+  fill: none;
+  stroke: var(--y-200);
+  stroke-width: 4;
+  stroke-linecap: round;
+}
+.geo-pin-eye {
+  fill: var(--g-0);
+  stroke: var(--g-900);
+  stroke-width: 3;
+}
+.geo-pin-dot {
+  fill: var(--g-900);
+}
+@media (max-width: 899px) {
+  .geo-pop {
+    width: 300px;
+  }
+  .geo-pop-main {
+    padding: var(--sp-16) var(--sp-20) var(--sp-20);
+  }
+  .geo-pop-foot {
+    padding: var(--sp-16) var(--sp-20) var(--sp-20);
+  }
+}
+
 /* ── Animations ── */
 @keyframes spin { to { transform: rotate(360deg); } }
 
 @keyframes geoIn { from { opacity: 0; transform: translateY(12px) scale(.97); } to { opacity: 1; transform: none; } }
 
-@keyframes geoSpin { from { transform: rotateY(-180deg); } to { transform: rotateY(0deg); } }
-
 @keyframes geoFloat { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
 
 @keyframes geoRing { 0% { transform: scale(.3); opacity: .45; } 100% { transform: scale(1.2); opacity: 0; } }
 
-@keyframes geoShadow { 0%, 100% { transform: scale(1); opacity: .9; } 50% { transform: scale(.75); opacity: .55; } }
