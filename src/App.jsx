@@ -6,7 +6,9 @@ import useSheetDrag from './hooks/useSheetDrag.js';
 const MapView = lazy(() => import('./components/MapView.jsx'));
 // Fiche : chargée à part (avec le contenu complet des lieux), seulement quand on en ouvre une
 const Guide = lazy(() => import('./components/Guide.jsx'));
-const preloadGuide = () => import('./components/Guide.jsx');
+// préchargement : un échec (page quittée pendant le téléchargement, réseau coupé) n'est pas une erreur,
+// la fiche sera de nouveau demandée à son ouverture
+const preloadGuide = () => import('./components/Guide.jsx').catch(() => {});
 const AccountPage = lazy(() => import('./components/Account.jsx'));
 const GeoPrompt = lazy(() => import('./components/GeoPrompt.jsx'));
 import Icon from './components/Icon.jsx';
