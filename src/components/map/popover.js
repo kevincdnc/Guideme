@@ -2,7 +2,7 @@ import { TAGS, primaryTagOf } from '../../data/meta.js';
 import { protectionBadgesHtml } from '../Protections.jsx';
 import { TYPE_ICONS } from '../../data/typeIcons.js';
 import { MEDAL_SVG, PIN_ICONS, PIN_COLOR, pinType } from './theme.js';
-import { PIN_PATH, LOCK, CHECK_SVG, esc, thumbOf, STAR_SVG } from './pins.js';
+import { LOCK, CHECK_SVG, esc, thumbOf, STAR_SVG } from './pins.js';
 
 // Hauteur mesurée de la bulle de chaque repère (pour savoir s'il faut l'ouvrir vers le bas)
 const popHeight = new WeakMap();
@@ -61,23 +61,7 @@ export function markerEl(place, onSelect, onToggleVisited, onToggleWanted, onOpe
         ${place.available ? `<span class="gm-pop-actions"><span class="gm-pop-open" role="button" tabindex="0">Voir la fiche <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span><span class="gm-pop-flag gm-pop-flag--want gm-has-pop" role="button" tabindex="0" aria-label="Ajouter à ma to-do list">${STAR_SVG}<span class="gm-tip" role="tooltip"><b class="gm-off">Ajouter à ma to-do list</b><b class="gm-on">Dans ma to-do list</b></span></span><span class="gm-pop-flag gm-pop-flag--done gm-has-pop" role="button" tabindex="0" aria-label="Déjà visité">${CHECK_SVG}<span class="gm-tip" role="tooltip"><b class="gm-off">Déjà visité</b><b class="gm-on">Déjà visité</b></span></span></span>` : ''}
       </span>
     </span>
-    <span class="gm-pin">
-      <svg class="gm-pin-shape" viewBox="0 0 44 56" aria-hidden="true">
-        <path d="${PIN_PATH}" transform="translate(0 2.5)" fill="rgba(0,0,0,.22)"/>
-        <path d="${PIN_PATH}" fill="var(--c)" stroke="#fff" stroke-width="3.6" stroke-linejoin="round"/>
-        <path d="M22 53C22 53 10.5 41.5 6.4 31.5H37.6C33.5 41.5 22 53 22 53Z" fill="rgba(0,0,0,.14)"/>
-        <circle cx="22" cy="22" r="12.6" fill="rgba(0,0,0,.16)"/>
-        <circle cx="22" cy="22" r="12.6" fill="none" stroke="rgba(255,255,255,.38)" stroke-width="1.3"/>
-        <path d="M9.6 16.5A13.5 13.5 0 0 1 18 8.6" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2.2" stroke-linecap="round"/>
-      </svg>
-      ${typeSvg('gm-pin-icon')}
-      <span class="gm-want" aria-hidden="true">${STAR_SVG}</span>
-      <span class="gm-check" aria-hidden="true">${CHECK_SVG}</span>
-    </span>
-    <span class="gm-dot" aria-hidden="true">${typeSvg('gm-dot-icon')}<span class="gm-dot-check">${CHECK_SVG}</span></span>
-    <span class="gm-tile" aria-hidden="true"><svg class="gm-tile-shape" viewBox="-3 -3 42 42"><rect width="36" height="36" rx="10"/></svg>${typeSvg('gm-tile-icon')}<i class="gm-tile-check">${CHECK_SVG}</i><i class="gm-tile-want">${STAR_SVG}</i></span>
     <span class="gm-ink" aria-hidden="true">${typeSvg('gm-ink-icon')}</span>
-    <span class="gm-marker-ground"></span>
   </span>`;
   el.addEventListener('click', (e) => {
     e.stopPropagation();

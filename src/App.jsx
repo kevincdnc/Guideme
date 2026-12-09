@@ -25,7 +25,7 @@ import { Welcome, useWelcome, activeFilters, MapFilters, SheetRow, FiltersPage }
 import { protKeysOf } from './components/Protections.jsx';
 import { TerritoryFlag } from './components/Territory.jsx';
 import useIsDesktop from './hooks/useIsDesktop.js';
-import { useVisited, useTodo, usePref, setPref, isDev, prefs, setApp, useApp, when, initAuth } from './state/index.js';
+import { useVisited, useTodo, isDev, prefs, setApp, useApp, when, initAuth } from './state/index.js';
 import { PLACES, REGIONS, GRANDS_PAYS, getPlace, RANK, primaryTagOf } from './data/placesLight.js';
 import { TAG_BY_ID, listLabel, emptyText, ZONE_SUBJECT, norm, searchText } from './lib/listLabels.js';
 
@@ -64,13 +64,6 @@ const RAIL_PAD = 16; // marge gauche du carrousel mobile = début de la ligne de
 
 export default function App() {
   const zoomStore = useMemo(createZoomStore, []);
-  // Lieux sur la carte : « medium » = points (par défaut), « large » = repères
-  const markerSize = usePref('markers');
-  const setMarkerSize = (v) => {
-    // passage à la carte BD : on rejoue l'animation d'ouverture (nuages puis zoom)
-    if (v === 'bd' && markerSize !== 'bd') setTimeout(() => mapRef.current?.replayIntro(), 120);
-    setPref({ markers: v });
-  };
   const desktop = useIsDesktop();
   // Arrivée sur une fiche depuis un mobile : la carte, cachée derrière la fiche, n'est créée
   // qu'au retour vers la carte (affichage de la fiche plus rapide, moins de calcul au chargement)
@@ -93,8 +86,6 @@ export default function App() {
     // Ordinateur, accueil : l'aperçu image de la carte s'affiche tout de suite ; la vraie carte (lourde à dessiner)
     // se crée au premier geste du visiteur (souris, molette, clavier…), qui arrive en pratique dès l'ouverture
     if (!LANDED_ON_PLACE && window.matchMedia('(min-width: 900px)').matches) {
-      // (sans aperçu image, réglage « repères classiques » : la carte se crée tout de suite, comme avant)
-      if (markerSize !== 'bd') { const r = requestAnimationFrame(() => requestAnimationFrame(() => setMapOn(true))); return () => cancelAnimationFrame(r); }
       const evs = ['pointermove', 'pointerdown', 'wheel', 'keydown', 'touchstart'];
       const on = () => { evs.forEach((e) => window.removeEventListener(e, on, true)); setMapOn(true); };
       evs.forEach((e) => window.addEventListener(e, on, { capture: true, passive: true }));
@@ -505,8 +496,8 @@ export default function App() {
     <div ref={appRef} className={`app ${place ? 'has-guide' : ''} ${tag === 'visited' ? 'is-visited-filter' : ''}`} style={{ '--panel-w': `${panelW}px` }}>
       {!LANDED_ON_PLACE && !LOADER_SEEN && !MOBILE_START && <BrandLoader />}
       {!desktop && !LANDED_ON_PLACE && !previewGone && <MapPreview gone={mapReady} />}
-      {desktop && !LANDED_ON_PLACE && !previewGone && markerSize === 'bd' && <MapPreview desk gone={mapReady} />}
-      {mapOn ? <Suspense fallback={<div className="map map--loading" aria-hidden="true" />}><MapView markerSize={desktop ? markerSize : 'bd'} onZoomChange={zoomStore.set} ref={mapRef} places={PLACES} selectedId={selected} onSelect={select} padding={padding} pois={selected ? getPlace(selected)?.pois : null} visibleIds={visible.map((p) => p.id)} visitedIds={visited} onToggleVisited={toggleVisited} wantedIds={wanted} onToggleWanted={toggleWanted} onOpenPlace={open} typeFilter={typeFilter} /></Suspense> : <div className="map map--loading" aria-hidden="true" />}
+      {desktop && !LANDED_ON_PLACE && !previewGone && <MapPreview desk gone={mapReady} />}
+      {mapOn ? <Suspense fallback={<div className="map map--loading" aria-hidden="true" />}><MapView onZoomChange={zoomStore.set} ref={mapRef} places={PLACES} selectedId={selected} onSelect={select} padding={padding} pois={selected ? getPlace(selected)?.pois : null} visibleIds={visible.map((p) => p.id)} visitedIds={visited} onToggleVisited={toggleVisited} wantedIds={wanted} onToggleWanted={toggleWanted} onOpenPlace={open} typeFilter={typeFilter} /></Suspense> : <div className="map map--loading" aria-hidden="true" />}
 
       {!desktop && !place && (
         <header className="topbar">
@@ -524,7 +515,7 @@ export default function App() {
           {deskActives.map((f) => <button key={f.key} className="tag is-active mf-chip" onClick={f.remove} aria-label={`Retirer le filtre ${f.label}`}>{f.icon}<span>{f.label}</span><Icon name="close" size={13} stroke={2.6} /></button>)}
         </div>
       )}
-      {desktop && <ZoomChip store={zoomStore} left={SIDEBAR_W + 12} markerSize={markerSize} onMarkerSize={setMarkerSize} />}
+      {desktop && <ZoomChip store={zoomStore} left={SIDEBAR_W + 12} />}
       <div className="map-tools">
         <div className="tool-group">
           <button className={`tool-btn tool-btn--locate ${geoOn ? 'is-on' : ''}`} data-track="localiser" onClick={askLocate} aria-label="Me localiser" aria-pressed={geoOn}><Icon name="navigate" size={16} />{geoOn && <i className="tool-dot" aria-hidden="true" />}</button>

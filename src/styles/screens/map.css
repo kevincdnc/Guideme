@@ -266,48 +266,6 @@
   transition: transform .22s cubic-bezier(.3,1.6,.5,1);
   will-change: transform;
 }
-.gm-pin {
-  position: relative;
-  width: 44px;
-  height: 56px;
-}
-.gm-pin-shape {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  overflow: visible;
-}
-.gm-pin-icon {
-  position: absolute;
-  left: 11px;
-  top: 10px;
-  width: 22px;
-  height: 22px;
-}
-.gm-check {
-  position: absolute;
-  right: -4px;
-  top: -3px;
-  width: 20px;
-  height: 20px;
-  border-radius: 50%;
-  display: none;
-  place-items: center;
-  background: var(--green-500);
-  border: 2.5px solid var(--g-0);
-  box-shadow: var(--shadow-sm);
-}
-.gm-marker.is-visited .gm-check {
-  display: grid;
-}
-.gm-marker-ground {
-  width: 18px;
-  height: 6px;
-  margin-top: calc(var(--sp-4) * -1);
-  border-radius: 50%;
-  background: radial-gradient(color-mix(in srgb, var(--green-700) 35%, transparent), transparent 70%);
-}
 .gm-marker:hover .gm-marker-body {
   transform: translateY(-4px) scale(1.06);
 }
@@ -316,16 +274,6 @@
 }
 .gm-marker.is-selected .gm-marker-body {
   transform: scale(1.18);
-}
-.gm-marker.is-soon .gm-pin {
-  width: 32px;
-  height: 41px;
-}
-.gm-marker.is-soon .gm-pin-icon {
-  left: 8px;
-  top: 7px;
-  width: 16px;
-  height: 16px;
 }
 /* Étiquette : la coche reste sur la ligne du nom */
 .gm-marker-label {
@@ -357,45 +305,7 @@
   color: var(--on-dark);
 }
 /* De loin : simples pastilles colorées (vue d'ensemble du Finistère) */
-.map.z-far .gm-pin,
-.map.z-far .gm-marker-ground {
-  display: none;
-}
-.map.z-far .gm-dot {
-  display: block;
-  width: 16px;
-  height: 16px;
-  border-radius: 50%;
-  background: var(--c);
-  border: 3px solid var(--g-0);
-  box-shadow: var(--shadow-md);
-}
-.map.z-far .gm-marker.is-soon .gm-dot {
-  width: 11px;
-  height: 11px;
-  border-width: 2px;
-}
 /* À mi-distance : épingles réduites, sans étiquette */
-.map.z-mid .gm-pin {
-  width: 32px;
-  height: 41px;
-}
-.map.z-mid .gm-pin-icon {
-  left: 8px;
-  top: 7px;
-  width: 16px;
-  height: 16px;
-}
-.map.z-mid .gm-marker.is-soon .gm-pin {
-  width: 24px;
-  height: 31px;
-}
-.map.z-mid .gm-marker.is-soon .gm-pin-icon {
-  left: 6px;
-  top: 5px;
-  width: 12px;
-  height: 12px;
-}
 .map.z-far .gm-marker-label,
 .map.z-mid .gm-marker-label {
   display: none;
@@ -446,32 +356,12 @@
 }
 /* Lieux visités repliés en bas de la liste */
 /* Sur la carte : un lieu visité reste un petit point vert, à tous les zooms */
-.gm-marker.is-visited .gm-pin,
-.gm-marker.is-visited .gm-marker-ground {
-  display: none;
-}
 /* Point visité : petit drapeau coché */
-.gm-marker.is-visited .gm-dot {
-  border-radius: 50%;
-  box-shadow: var(--shadow-sm);
-  display: grid;
-  place-items: center;
-  width: 18px;
-  height: 18px;
-  background: var(--green-500);
-  border: 2.5px solid var(--g-0);
-}
 .gm-marker.is-visited:hover .gm-marker-label,
 .gm-marker.is-visited.is-selected .gm-marker-label {
   display: inline-flex;
   background: var(--green-700);
   color: var(--g-0);
-}
-.map.z-far .gm-marker.is-visited .gm-dot {
-  box-shadow: var(--shadow-sm);
-  width: 14px;
-  height: 14px;
-  border-width: 2px;
 }
 .gm-marker:hover .gm-marker-label {
   background: var(--ink);
@@ -498,59 +388,13 @@
   color: var(--green-700);
 }
 /* Lieu sélectionné : onde qui pulse sous le repère */
-.gm-marker.is-selected .gm-marker-ground {
-  position: relative;
-}
-.gm-marker.is-selected .gm-marker-ground::after {
-  content: '';
-  position: absolute;
-  left: 50%;
-  top: 50%;
-  width: 46px;
-  height: 18px;
-  margin: calc(var(--sp-8) * -1) 0 0 calc(var(--sp-24) * -1);
-  border-radius: 50%;
-  border: 2.5px solid var(--c);
-  animation: gmPulse 1.6s ease-out infinite;
-}
 .is-visited-filter .gm-marker.is-visited {
   --c: var(--green-500) !important;
-}
-.is-visited-filter .map .gm-marker.is-visited .gm-marker-ground {
-  display: block !important;
-}
-.is-visited-filter .map .gm-marker.is-visited .gm-pin {
-  display: block !important;
-  width: 44px;
-  height: 56px;
-}
-.is-visited-filter .map .gm-marker.is-visited .gm-dot {
-  display: none !important;
 }
 .is-visited-filter .map .gm-marker.is-visited .gm-marker-label {
   display: inline-flex !important;
 }
 /* Lieu ouvert : grand repère même en vue d'ensemble */
-.map.z-far .gm-marker.is-selected .gm-marker-ground,
-.map.z-mid .gm-marker.is-selected .gm-marker-ground {
-  display: block;
-}
-.map.z-far .gm-marker.is-selected .gm-pin,
-.map.z-mid .gm-marker.is-selected .gm-pin {
-  display: block;
-  width: 44px;
-  height: 56px;
-}
-.map.z-far .gm-marker.is-selected .gm-pin-icon,
-.map.z-mid .gm-marker.is-selected .gm-pin-icon {
-  left: 11px;
-  top: 10px;
-  width: 22px;
-  height: 22px;
-}
-.map.z-far .gm-marker.is-selected .gm-dot {
-  display: none !important;
-}
 .map.z-far .gm-marker.is-selected .gm-marker-body {
   transform: none;
 }
@@ -574,29 +418,6 @@
   z-index: 6;
 }
 /* Carte : petit drapeau orange sur les repères « je veux y aller » */
-.gm-want {
-  position: absolute;
-  left: -6px;
-  top: -4px;
-  width: 20px;
-  height: 20px;
-  border-radius: 50%;
-  display: none;
-  place-items: center;
-  background: var(--flag-want);
-  border: 2.5px solid var(--g-0);
-  box-shadow: var(--shadow-sm);
-}
-.gm-want svg {
-  width: 11px;
-  height: 11px;
-}
-.gm-marker.is-wanted .gm-want {
-  display: grid;
-}
-.gm-marker.is-wanted .gm-dot {
-  box-shadow: 0 0 0 3px var(--flag-want), 0 2px 5px var(--ink-a40);
-}
 .gm-pop-facts,
 .gm-pop-actions {
   display: none;
@@ -608,50 +429,7 @@
   width: 15px;
   height: 15px;
 }
-.gm-marker.is-visited .gm-dot::after {
-  content: '';
-  width: 7px;
-  height: 4px;
-  border: solid var(--g-0);
-  border-width: 0 0 2.4px 2.4px;
-  background: none;
-  transform: translateY(-1px) rotate(-45deg);
-}
-.gm-want svg path {
-  fill: var(--y-900);
-  stroke: var(--y-900);
-}
-.gm-want svg path:first-child {
-  fill: var(--y-900);
-}
-.map.z-far .gm-marker.is-visited .gm-dot::after {
-  width: 5px;
-  height: 3px;
-  border-width: 0 0 2px 2px;
-  border-style: solid;
-  border-color: var(--g-0);
-}
 /* ---------- Filtre « déjà visité » : points verts cochés de loin, repères détaillés de près ---------- */
-.is-visited-filter .map.z-far .gm-marker.is-visited .gm-pin,
-.is-visited-filter .map.z-far .gm-marker.is-visited .gm-marker-ground,
-.is-visited-filter .map.z-mid .gm-marker.is-visited .gm-pin,
-.is-visited-filter .map.z-mid .gm-marker.is-visited .gm-marker-ground {
-  display: none !important;
-}
-.is-visited-filter .map.z-far .gm-marker.is-visited .gm-dot,
-.is-visited-filter .map.z-mid .gm-marker.is-visited .gm-dot {
-  display: grid !important;
-  width: 22px;
-  height: 22px;
-  border-width: 2.5px;
-  box-shadow: var(--shadow-md);
-}
-.is-visited-filter .map.z-far .gm-marker.is-visited .gm-dot::after,
-.is-visited-filter .map.z-mid .gm-marker.is-visited .gm-dot::after {
-  width: 8px;
-  height: 4.5px;
-  border-width: 0 0 2.6px 2.6px;
-}
 .is-visited-filter .map.z-far .gm-marker.is-visited .gm-marker-label,
 .is-visited-filter .map.z-mid .gm-marker.is-visited .gm-marker-label {
   display: none !important;
@@ -666,43 +444,7 @@
    Repères de carte v2 : points (vue d'ensemble) → repères (zoom) → repères + nom
    ===================================================================== */
 /* 1. Vue d'ensemble : un point par lieu, tous identiques ; vert si visité */
-.map.z-dots .gm-marker .gm-pin,
-.map.z-dots .gm-marker .gm-marker-ground {
-  display: none !important;
-}
 /* Points et petits repères de la vue d'ensemble : grossissent avec le zoom (variable --mk) */
-.map.z-dots .gm-marker .gm-dot {
-  display: block !important;
-  width: 14px !important;
-  height: 14px !important;
-  border-radius: 50%;
-  border: 2.5px solid var(--g-0) !important;
-  background: var(--c) !important;
-  box-shadow: var(--shadow-sm) !important;
-  transform: scale(var(--mk, 1));
-  transition: transform .12s linear;
-}
-.map.z-dots .gm-marker.is-soon .gm-dot {
-  display: block !important;
-  width: 14px !important;
-  height: 14px !important;
-  border-radius: 50%;
-  border: 2.5px solid var(--g-0) !important;
-  background: var(--c) !important;
-  box-shadow: var(--shadow-sm) !important;
-  transition: transform .15s ease;
-}
-.map.z-dots .gm-marker.is-visited .gm-dot {
-  display: block !important;
-  width: 14px !important;
-  height: 14px !important;
-  border-radius: 50%;
-  border: 2.5px solid var(--g-0) !important;
-  box-shadow: var(--shadow-sm) !important;
-  transition: transform .15s ease;
-  background: var(--green-500) !important;
-}
-.map.z-dots .gm-marker .gm-dot::after,
 .map.z-dots .gm-marker .gm-marker-label {
   display: none !important;
 }
@@ -710,45 +452,11 @@
   display: inline-flex !important;
 }
 /* Le lieu sélectionné ressort en repère même de loin */
-.map.z-dots .gm-marker.is-selected .gm-dot {
-  display: none !important;
-}
-.map.z-dots .gm-marker.is-selected .gm-marker-ground,
-.map.z-dots .gm-marker.is-selected .gm-pin {
-  display: block !important;
-}
 .map.z-dots .gm-marker.is-selected .gm-marker-label {
   display: inline-flex !important;
 }
 /* 2. Zoom local : repères arrondis avec pictogramme, pour tous (visités compris) */
-.map.z-pins .gm-marker .gm-dot,
-.map.z-labels .gm-marker .gm-dot {
-  display: none !important;
-}
-.map.z-pins .gm-marker .gm-pin,
-.map.z-labels .gm-marker .gm-pin {
-  display: block !important;
-  width: 38px !important;
-  height: 48px !important;
-}
 /* Lieu sélectionné : repère un peu plus grand */
-.map .gm-marker.is-selected .gm-pin {
-  display: block !important;
-  width: 38px !important;
-  height: 48px !important;
-  transform: scale(1.12);
-  transform-origin: 50% 100%;
-}
-.map.z-pins .gm-marker .gm-marker-ground,
-.map.z-labels .gm-marker .gm-marker-ground {
-  display: block !important;
-}
-.map .gm-marker .gm-pin-icon {
-  left: 9.5px !important;
-  top: 9.5px !important;
-  width: 19px !important;
-  height: 19px !important;
-}
 .map.z-pins .gm-marker .gm-marker-label {
   display: none !important;
 }
@@ -759,24 +467,6 @@
 /* Lieu visité : repère vert, coche à la place du pictogramme */
 .map .gm-marker.is-visited {
   --c: var(--green-500) !important;
-}
-.map .gm-marker.is-visited .gm-pin-icon {
-  display: none !important;
-}
-.map .gm-marker.is-visited .gm-check {
-  display: grid !important;
-  position: absolute;
-  left: 9.5px;
-  top: 9.5px;
-  width: 19px;
-  height: 19px;
-  margin: 0;
-  padding: 0;
-  background: none !important;
-  border: 0 !important;
-  box-shadow: none !important;
-  color: var(--g-0);
-  place-items: center;
 }
 /* 3. Zoom rapproché : le nom s'affiche */
 .map.z-labels .gm-marker .gm-marker-label {
@@ -793,160 +483,18 @@
   font-family: var(--font-title) !important;
   font-weight: var(--fw-semibold) !important;
 }
-.map .gm-marker.is-visited .gm-check svg {
-  width: 15px !important;
-  height: 15px !important;
-}
 /* =====================================================================
    Repères selon la taille choisie (au-delà de la vue d'ensemble)
    ===================================================================== */
-.gm-dot {
-  position: relative;
-}
-.gm-dot-icon,
-.gm-dot-check {
-  display: none;
-}
 /* Petit : points partout */
-.map.m-small.z-pins .gm-marker .gm-marker-ground,
-.map.m-small.z-labels .gm-marker .gm-marker-ground,
-.map.m-small .gm-marker.is-selected .gm-marker-ground,
-.map.m-small.z-pins .gm-marker .gm-pin,
-.map.m-small.z-labels .gm-marker .gm-pin,
-.map.m-small .gm-marker.is-selected .gm-pin {
-  display: none !important;
-}
-.map.m-small .gm-marker.is-selected .gm-dot,
-.map.m-small .gm-marker .gm-dot {
-  display: block !important;
-  width: 16px !important;
-  height: 16px !important;
-  border-radius: 50%;
-  border: 2.5px solid var(--g-0) !important;
-  background: var(--c) !important;
-  box-shadow: var(--shadow-sm) !important;
-}
-.map.m-small .gm-marker.is-visited .gm-dot {
-  background: var(--green-500) !important;
-}
-.map.m-small .gm-marker .gm-dot::after {
-  display: none !important;
-}
 /* Moyen : point agrandi, pictogramme blanc au centre (coche si visité) */
-.map.m-medium.z-pins .gm-marker .gm-marker-ground,
-.map.m-medium.z-labels .gm-marker .gm-marker-ground,
-.map.m-medium .gm-marker.is-selected .gm-marker-ground,
-.map.m-medium.z-pins .gm-marker .gm-pin,
-.map.m-medium.z-labels .gm-marker .gm-pin,
-.map.m-medium .gm-marker.is-selected .gm-pin {
-  display: none !important;
-}
 /* ---------- Points moyens « jeton de jeu » : relief plat (bas ombré, reflet, ombre portée nette) ---------- */
-.map.m-medium.z-pins .gm-marker .gm-dot,
-.map.m-medium.z-labels .gm-marker .gm-dot {
-  display: grid !important;
-  place-items: center;
-  border-radius: 50%;
-  border: 3px solid var(--g-0) !important;
-  background: radial-gradient(circle at 32% 28%, var(--white-a30), transparent 55%), var(--c) !important;
-  transition: transform .15s ease;
-  width: 32px !important;
-  height: 32px !important;
-  box-shadow: inset 0 -4px 0 var(--ink-a14), inset 0 0 0 5px var(--ink-a8), 0 2px 0 var(--ink-a25), 0 4px 10px var(--ink-a14) !important;
-}
-.map.m-medium .gm-marker.is-selected .gm-dot {
-  display: grid !important;
-  place-items: center;
-  border-radius: 50%;
-  border: 3px solid var(--g-0) !important;
-  background: radial-gradient(circle at 32% 28%, var(--white-a30), transparent 55%), var(--c) !important;
-  transition: transform .15s ease;
-  transform: scale(1.12);
-  width: 32px !important;
-  height: 32px !important;
-  box-shadow: inset 0 -4px 0 var(--ink-a14), inset 0 0 0 5px var(--ink-a8), 0 2px 0 var(--ink-a25), 0 4px 10px var(--ink-a14) !important;
-}
-.map.m-medium .gm-marker .gm-dot::after {
-  display: none !important;
-}
-.map.m-medium.z-pins .gm-marker .gm-dot-icon,
-.map.m-medium.z-labels .gm-marker .gm-dot-icon,
-.map.m-medium .gm-marker.is-selected .gm-dot-icon {
-  display: block;
-  width: 15px;
-  height: 15px;
-  margin-top: calc(var(--sp-2) * -1);
-}
-.map.m-medium .gm-marker.is-visited .gm-dot {
-  background: radial-gradient(circle at 32% 28%, var(--white-a30), transparent 55%), var(--green-500) !important;
-}
-.map.m-medium .gm-marker.is-visited .gm-dot-icon {
-  display: none !important;
-}
-.map.m-medium.z-pins .gm-marker.is-visited .gm-dot-check,
-.map.m-medium.z-labels .gm-marker.is-visited .gm-dot-check {
-  display: grid;
-  place-items: center;
-  color: var(--g-0);
-}
-.map.m-medium .gm-dot-check svg {
-  width: 13px;
-  height: 13px;
-}
-.map.m-medium .gm-marker:hover .gm-dot {
-  transform: scale(1.12);
-}
 /* ---------- Mode Repères : repères à tous les niveaux ; en vue d'ensemble, petits et sans pictogramme ---------- */
-.map.m-large.z-dots .gm-marker .gm-dot {
-  display: none !important;
-}
-.map.m-large.z-dots .gm-marker .gm-marker-ground {
-  display: block !important;
-}
 /* =====================================================================
    Mode Repères : pictogramme toujours visible (vert si visité, sans coche),
    repères pleine taille dessinés à 74 % en vue d'ensemble puis grossissant dès 120 %
    ===================================================================== */
-.map.m-large.z-dots .gm-marker .gm-pin {
-  display: block !important;
-  width: 38px !important;
-  height: 48px !important;
-}
-.map.m-large.z-dots .gm-marker .gm-want,
-.map.m-large.z-dots .gm-marker .gm-pin-icon {
-  display: none !important;
-}
-.map.m-large.z-dots .gm-marker.is-selected .gm-pin {
-  width: 38px !important;
-  height: 48px !important;
-}
-.map.m-large.z-dots .gm-marker.is-selected .gm-pin-icon {
-  display: block !important;
-}
-.map.m-large.z-dots .gm-marker.is-selected.is-visited .gm-pin-icon {
-  display: none !important;
-}
-.map.m-large.z-dots .gm-marker.is-selected.is-visited .gm-check {
-  display: grid !important;
-}
 /* ---------- Mode Points : en vue d'ensemble petits points, y compris pour le lieu sélectionné ---------- */
-.map.m-medium.z-dots .gm-marker.is-selected .gm-dot {
-  width: 30px !important;
-  height: 30px !important;
-}
-.map.m-medium.z-dots .gm-marker.is-selected .gm-dot-icon {
-  display: block;
-  width: 14px;
-  height: 14px;
-}
-.map.m-medium.z-dots .gm-marker.is-selected.is-visited .gm-dot-icon {
-  display: none !important;
-}
-.map.m-medium.z-dots .gm-marker.is-selected.is-visited .gm-dot-check {
-  display: grid;
-  place-items: center;
-  color: var(--g-0);
-}
 .gm-pop-badges {
   display: none;
 }
@@ -958,81 +506,11 @@
   border-radius: var(--r-sm);
   background: var(--g-0);
 }
-.map.m-medium .gm-dot-check {
-  margin-top: calc(var(--sp-2) * -1);
-}
-.map.z-dots .gm-marker:hover .gm-dot {
-  transform: scale(calc(var(--mk, 1) * 1.35));
-}
-.map.m-large.z-dots .gm-marker:not(.is-selected) .gm-pin {
-  transition: transform .12s linear;
-  transform: scale(calc(.74 * (1 + (var(--mk, 1) - 1) * .6))) !important;
-  transform-origin: 50% 100%;
-}
-.map.m-large .gm-marker.is-available .gm-pin-icon,
-.map.m-large.z-dots .gm-marker.is-available .gm-pin-icon,
-.map.m-large .gm-marker.is-available.is-visited .gm-pin-icon,
-.map.m-large.z-dots .gm-marker.is-available.is-visited .gm-pin-icon {
-  display: block !important;
-}
-.map.m-large .gm-marker.is-visited .gm-check,
-.map.m-large.z-dots .gm-marker.is-visited .gm-check {
-  display: none !important;
-}
 /* Carte : repères aux couleurs GuideMe, sans couleur par type. Noir + pictogramme jaune ; visité = vert + pictogramme blanc */
-.gm-marker.is-available .gm-pin-icon,
-.gm-marker.is-available .gm-dot-icon {
-  stroke: var(--y-500);
-}
-.gm-marker.is-available.is-visited .gm-pin-icon,
-.gm-marker.is-available.is-visited .gm-dot-icon {
-  stroke: var(--g-0);
-}
-.gm-tile,
 .gm-ink {
   display: none;
 }
-.map.m-app .gm-marker .gm-tile {
-  display: block;
-  position: relative;
-  width: 42px;
-  height: 42px;
-  margin-bottom: calc(var(--sp-20) * -1);
-  transform-origin: 50% 50%;
-  transition: transform .15s ease;
-}
-.gm-tile-shape rect {
-  fill: var(--g-900);
-  stroke: var(--g-0);
-  stroke-width: 5;
-  stroke-linejoin: round;
-  paint-order: stroke;
-}
-.gm-marker.is-visited .gm-tile-shape rect {
-  fill: var(--green-500);
-}
-.gm-tile i svg {
-  width: 10px;
-  height: 10px;
-}
-.gm-tile .gm-tile-check {
-  background: var(--g-0);
-  color: var(--green-500);
-}
-.gm-marker.is-visited .gm-tile-check,
-.gm-marker.is-wanted:not(.is-visited) .gm-tile-want {
-  display: grid;
-}
-.map.m-app.z-pins .gm-marker:not(.is-selected) .gm-tile {
-  transform: scale(.92);
-}
-.map.m-app.z-dots .gm-marker:not(.is-selected) .gm-tile {
-  transform: scale(clamp(.6, calc(.6 + (var(--zp, 1) - 1) * .55), .92));
-}
 /* 100 % : .6 → 160 % : .93 */
-.map.m-app.z-dots .gm-marker:not(.is-selected) .gm-tile i {
-  display: none;
-}
 /* Carte BD : pins réduits de 20 %, à tous les niveaux de zoom */
 .map.m-bd .gm-marker .gm-ink {
   display: grid;
@@ -1076,15 +554,6 @@
   border-radius: var(--r-sm) !important;
 }
 /* Style Icônes : non visité = icône blanche ; to-do = icône jaune ; visité = case verte (icône blanche) */
-.map.m-app .gm-marker svg.gm-tile-icon {
-  color: var(--g-0);
-}
-.map.m-app .gm-marker.is-wanted:not(.is-visited) svg.gm-tile-icon {
-  color: var(--y-500);
-}
-.map.m-app .gm-marker.is-wanted:not(.is-visited) .gm-tile-want {
-  display: none;
-}
 /* Carte de lieu survolée dans la colonne : nom affiché sur le repère */
 .map .gm-marker.is-hinted {
   z-index: 5;
@@ -1115,9 +584,6 @@
   z-index: 4;
 }
 /* Pas de transition sur la taille des repères liée au zoom : sinon ils « rattrapent » la carte après le zoom */
-.map .gm-marker .gm-dot,
-.map .gm-marker .gm-pin,
-.map .gm-marker .gm-tile,
 .map .gm-marker .gm-ink {
   transition: none !important;
 }
@@ -1375,13 +841,8 @@
     fill: none;
   }
 }
-.gm-check svg,
 .gm-label-check svg {
   fill: none;
-}
-.gm-want svg {
-  fill: var(--y-900);
-  stroke: var(--y-900);
 }
 .gm-label-check svg {
   width: 11px !important;
@@ -1419,10 +880,6 @@
   animation: flagPlant .5s cubic-bezier(.3,1.5,.5,1);
   color: var(--g-0);
   fill: var(--g-0);
-}
-.gm-marker.is-visited .gm-check svg {
-  animation: flagPlant .45s cubic-bezier(.3,1.5,.5,1);
-  transform-origin: 50% 50%;
 }
 .gm-marker.is-visited svg.gm-type {
   color: var(--g-0);
@@ -1666,10 +1123,6 @@
     display: none !important;
   }
 }
-.map.m-app.m-app .gm-marker.gm-marker :is(.gm-pin, .gm-dot, .gm-marker-ground),
-.map.m-bd.m-bd .gm-marker.gm-marker :is(.gm-pin, .gm-dot, .gm-marker-ground) {
-  display: none !important;
-}
 @media (hover: hover) {
   /* ==========================================================================
      Info-bulle de la carte (nov. 2026) : plus d'infos utiles, plus sobre, angles resserrés
@@ -1751,9 +1204,6 @@
   /* Carte BD : info-bulle sous le repère à 8 px du pictogramme, comme au-dessus */
   .map.m-bd .gm-marker.pop-below:hover .gm-marker-label {
     top: calc(100% + 23px) !important;
-  }
-  .map.m-app .gm-marker.pop-below:hover .gm-marker-label {
-    top: calc(100% + 22px) !important;
   }
   .map .gm-marker.is-available:hover .gm-pop-facts > span + span {
     padding: var(--sp-8) var(--sp-12) !important;
@@ -1854,8 +1304,7 @@
   .map .gm-marker:hover .gm-marker-body {
     transform: none !important;
   }
-  .map .gm-marker.is-available:hover .gm-ink,
-  .map .gm-marker.is-available:hover .gm-tile {
+  .map .gm-marker.is-available:hover .gm-ink {
     transform: translateY(-2px);
     transition: transform .15s;
   }
@@ -1911,9 +1360,6 @@
   .map .gm-marker.is-available:is(:hover, .is-pop) .gm-marker-body {
     pointer-events: none !important;
   }
-  .map .gm-marker.is-available:is(:hover, .is-pop) :is(.gm-marker-label, .gm-tile, .gm-ink, .gm-pin, .gm-dot) {
-    pointer-events: auto !important;
-  }
   /* Info-bulle : photo à mi-chemin entre le format précédent et le carré */
   /* Info-bulle : compteurs plus aérés ; punaise discrète devant la commune */
   .map .gm-marker.is-available:is(:hover, .is-pop) .gm-pop-facts {
@@ -1921,16 +1367,11 @@
     margin: var(--sp-16) 0 var(--sp-4) !important;
   }
   /* Repère survolé : léger agrandissement pour un meilleur focus (les autres sont estompés) */
-  .map .gm-marker.is-available .gm-tile,
   .map .gm-marker.is-available .gm-ink {
     transition: transform .15s ease, scale .18s cubic-bezier(.3,1.5,.5,1) !important;
   }
-  .map .gm-marker.is-available:is(:hover, .is-pop) .gm-tile,
   .map .gm-marker.is-available:is(:hover, .is-pop) .gm-ink {
     scale: 1.18;
-  }
-  .map .gm-marker.is-available:is(:hover, .is-pop) .gm-tile-shape {
-    filter: drop-shadow(0 4px 8px var(--ink-a40));
   }
   /* Info-bulle : photo +15 px de haut */
   /* Info-bulle : noir plein dès le bas du titre (83 % de la photo), dégradé progressif au-dessus, un peu plus soutenu */
@@ -2261,11 +1702,6 @@
 }
 
 /* ── .gm-* ── */
-.gm-tile .gm-tile-want {
-  background: var(--y-500);
-  color: var(--g-900);
-  box-shadow: 0 0 0 2px var(--g-0), 0 1px 3px var(--ink-a25);
-}
 
 /* ── .maplibregl ── */
 .maplibregl-ctrl-attrib.maplibregl-compact {
@@ -2422,14 +1858,6 @@
 }
 
 /* ── .gm-* ── */
-.gm-tile-shape {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  overflow: visible;
-  filter: drop-shadow(0 2px 4px var(--ink-a25));
-}
 .gm-cloud-pos {
   position: absolute;
   left: -160px;
@@ -2535,36 +1963,10 @@
 .zoom-hud .zoom-chip svg {
   color: var(--g-500);
 }
-.zoom-sizes {
-  display: flex;
-  gap: var(--sp-2);
-  padding: var(--sp-4);
-  border-radius: var(--r-sm);
-  background: var(--white-a60);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-  box-shadow: var(--shadow-sm);
-}
-.zoom-sizes button:hover {
-  color: var(--g-700);
-  background: var(--white-a60);
-}
 
 /* ── .is-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
-.zoom-sizes button.is-on {
-  background: var(--g-0);
-  color: var(--g-900);
-  box-shadow: var(--shadow-sm);
-}
 
 /* ── .zoom-* ── */
-.zoom-sizes i {
-  display: inline-block;
-  background: var(--y-500);
-  border: 1.5px solid var(--g-0);
-  box-shadow: 0 0 0 1px var(--ink-a14);
-  border-radius: 50%;
-}
 /* Mobile : niveau de zoom en haut à gauche de la carte, sous la barre (même hauteur que le bouton de position) */
 .zoom-chip--mobile {
   display: none;
@@ -2615,39 +2017,6 @@
 }
 
 /* ── .zs-* ── */
-.zoom-sizes .zs-small {
-  width: 7px;
-  height: 7px;
-}
-.zoom-sizes .zs-medium {
-  width: 11px;
-  height: 11px;
-}
-.zoom-sizes .zs-large {
-  width: 10px;
-  height: 13px;
-  border-radius: 50% 50% 50% 50% / 45% 45% 55% 55%;
-  clip-path: path('M5 13C5 13 0 8 0 5A5 5 0 1 1 10 5C10 8 5 13 5 13Z');
-  border: 0;
-  box-shadow: none;
-}
-.zoom-sizes i.zs-large {
-  width: 9px;
-  height: 12px;
-}
-.zoom-sizes .zs-app {
-  width: 11px;
-  height: 11px;
-  border-radius: var(--r-xs);
-  background: var(--g-900);
-}
-.zoom-sizes .zs-bd {
-  width: 11px;
-  height: 11px;
-  background: var(--g-0);
-  border: 1.5px solid var(--g-900);
-  box-shadow: 1.5px 1.5px 0 var(--g-900);
-}
 
 /* ── .type-icon (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
 /* Tags non sélectionnés : icône pleine adoucie (même teinte, moins dense) */

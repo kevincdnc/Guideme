@@ -256,7 +256,7 @@
 }
 
 /* ── .seg ── */
-/* Onglets segmentés : même composant que « Icônes / BD » (.zoom-sizes), à la hauteur des tags (--tag-h) */
+/* Onglets segmentés, à la hauteur des tags (--tag-h) */
 .seg {
   display: flex;
   gap: var(--sp-2);

@@ -75,13 +75,6 @@ export function patternImage(draw, size) {
   draw(ctx, size);
   return { width: c.width, height: c.height, data: ctx.getImageData(0, 0, c.width, c.height).data };
 }
-export const drawWaves = (ctx, n) => {
-  ctx.strokeStyle = 'rgba(255,255,255,0.7)';
-  ctx.lineWidth = 1.6;
-  ctx.lineCap = 'round';
-  const wave = (x, y) => { ctx.beginPath(); ctx.moveTo(x, y); ctx.quadraticCurveTo(x + 4, y - 4, x + 8, y); ctx.quadraticCurveTo(x + 12, y + 4, x + 16, y); ctx.stroke(); };
-  wave(10, 18); wave(n / 2 + 14, n / 2 + 24);
-};
 // Thème BD : vagues en grille, grosses et très discrètes
 export const drawWavesBD = (ctx) => {
   // grille serrée de petites vagues très discrètes (quinconce)
@@ -91,17 +84,15 @@ export const drawWavesBD = (ctx) => {
   const wave = (x, y) => { ctx.beginPath(); ctx.moveTo(x, y); ctx.quadraticCurveTo(x + 3.5, y - 3.2, x + 7, y); ctx.quadraticCurveTo(x + 10.5, y + 3.2, x + 14, y); ctx.stroke(); };
   wave(4, 10); wave(24, 30);
 };
-export const BD_PAINT = [
+const BD_PAINT = [
   // couleurs de la mer et de la terre : réglage « Mer / Terre » (valeurs par défaut propres au thème BD)
   ['water_shallow', 'line-opacity', 0], ['water_outline', 'line-opacity', 0],
-  ['water_waves', 'fill-opacity', 0],
   // Tons pastel et clairs : la carte s'efface derrière les repères
   ['landuse_residential', 'fill-color', '#F1E8C8'],
   ['landcover_wood', 'fill-color', '#AEDB94'], ['landcover_grass', 'fill-color', '#D3EDB5'], ['park', 'fill-color', '#AEDB94'],
   ['landcover_wood', 'fill-opacity', 0.85], ['landcover_grass', 'fill-opacity', 0.7],
   ['landcover_sand', 'fill-color', '#FFE7A3'],
   ['waterway_river', 'line-color', '#8ccff7'], ['waterway_other', 'line-color', '#8ccff7'],
-  ['hillshade', 'hillshade-exaggeration', 0.2],
   ['voile', 'fill-opacity', 0],
   // noms en brun foncé tiré du jaune GuideMe (côté authentique, « nature »), halo crème
   ['label_city', 'text-color', '#2a190a'], ['label_town', 'text-color', '#2a190a'], ['label_village', 'text-color', '#382412'], ['label_other', 'text-color', '#54412e'],
@@ -134,16 +125,12 @@ export const MAX_BOUNDS = typeof window !== 'undefined' && window.innerWidth < 9
 //  - téléphones : pas de relief du tout (moins de données, moins de calcul pour la carte graphique)
 export const COARSE = typeof window !== 'undefined' && window.matchMedia?.('(pointer: coarse)').matches;
 // Thème BD, appliqué au style avant la création de la carte (et non après son chargement) : la carte ne
-// télécharge que la police BD et ne met ses tuiles en page qu'une fois. La bascule vers Icônes (et retour)
-// reste faite par MapView, qui lit les valeurs d'origine dans le style Icônes (appLayer).
-export const BD_FONT = ['Mochiy Pop One Regular'];
+// télécharge que la police BD et ne met ses tuiles en page qu'une fois.
+const BD_FONT = ['Mochiy Pop One Regular'];
 // Carte très épurée : détails masqués en BD (bâtiments, petites routes, voies ferrées, limites communales)
-export const BD_CLEAN = /^(hillshade|park|building|road_(minor|service|path|major_rail|transit_rail|link)|bridge_(street|service|path|major_rail|transit_rail|link)|boundary_3|highway-name-minor|landuse_residential)/;
+const BD_CLEAN = /^(hillshade|park|building|road_(minor|service|path|major_rail|transit_rail|link)|bridge_(street|service|path|major_rail|transit_rail|link)|boundary_3|highway-name-minor|landuse_residential)/;
 // L'eau d'OpenMapTiles ne sert plus qu'aux lacs et rivières (au-dessus de la terre)
-export const bdWaterFilter = (f) => ['all', f, ['!=', ['get', 'class'], 'ocean'], ['!=', ['get', 'class'], 'sea']];
-// Calque tel qu'il est dans le style Icônes (valeurs d'origine pour revenir de BD à Icônes)
-let APP_LAYERS = null;
-export const appLayer = (id) => (APP_LAYERS ||= mapStyle('app').layers).find((l) => l.id === id);
+const bdWaterFilter = (f) => ['all', f, ['!=', ['get', 'class'], 'ocean'], ['!=', ['get', 'class'], 'sea']];
 
 // bd : sources, calques et couleur de mer propres au thème BD (définis dans MapView)
 function applyBD(st, bd) {
@@ -191,7 +178,7 @@ const smaller = (v) => {
 // coup obligerait la carte à refaire la mise en page de toutes ses tuiles) :
 //  - noms de villes : seulement dans le Finistère, îles et côtes comprises (contour : scripts/build-label-zone.py), à partir de 111 % de la vue par défaut ;
 //  - téléphone : noms 25 % plus petits ;
-//  - motifs de vagues (Icônes) et d'arbres (images ajoutées par MapView à la demande : styleimagemissing).
+//  - motif d'arbres (images ajoutées par MapView à la demande : styleimagemissing).
 function screenStyle(st, { home, mobile }) {
   const layers = [];
   for (const l of st.layers) {
@@ -201,8 +188,6 @@ function screenStyle(st, { home, mobile }) {
     // (la police de la carte n'est téléchargée qu'à ce moment-là)
     if (home != null && l.type === 'symbol' && l.layout?.['text-field']) o = { ...o, minzoom: Math.max(l.minzoom || 0, home + LABELS_FROM) };
     if (mobile && MOBILE_LABELS.includes(l.id)) o = { ...o, layout: { ...o.layout, 'text-size': smaller(l.layout['text-size']) } };
-    if (l.id === 'water_shallow') layers.push({ id: 'water_waves', type: 'fill', source: 'openmaptiles', 'source-layer': 'water', minzoom: 8,
-      paint: { 'fill-pattern': 'gm-waves', 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 8, 0, 9.5, 0.9] } });
     if (l.id === 'hillshade') layers.push(WOOD_TREES);
     layers.push(o);
   }
@@ -213,20 +198,14 @@ const WOOD_TREES = { id: 'wood_trees', type: 'fill', source: 'openmaptiles', 'so
   filter: ['==', ['get', 'class'], 'wood'],
   paint: { 'fill-pattern': 'gm-trees', 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 10.5, 0, 12, 1] } };
 
-export function mapStyle(theme, screen = {}, bd = null) {
+// Style de départ de la carte, déjà au thème BD (le seul) : aucune bascule de style après la création.
+// Pas de relief : le thème BD le masque, ses tuiles d'altitude ne sont donc jamais déclarées.
+export function mapStyle(screen = {}, bd) {
   // planche d'icônes locale : le seul point des villes, au lieu de toute la planche d'OpenFreeMap (scripts/build-map-sprite.py)
   const st = { ...MAP_STYLE, sources: { ...MAP_STYLE.sources }, sprite: new URL(`${import.meta.env.BASE_URL}sprite/gm`, location.href).href };
-  if (COARSE) {
-    delete st.sources.terrain;
-    st.layers = MAP_STYLE.layers.filter((l) => l.source !== 'terrain');
-  } else if (st.sources.terrain) {
-    // tuiles de 512 px : 4 fois moins de tuiles d'altitude pour le même relief discret ;
-    // relief masqué au départ, allumé une fois la carte affichée (il ne retarde plus l'ouverture)
-    st.sources.terrain = { ...st.sources.terrain, maxzoom: 8, tileSize: 512 };
-    st.layers = MAP_STYLE.layers.map((l) => (l.id === 'hillshade' ? { ...l, layout: { ...l.layout, visibility: 'none' } } : l));
-  }
-  const out = screenStyle(st, screen);
-  return theme === 'bd' && bd ? applyBD(out, bd) : out;
+  const noRelief = (x) => { const { terrain, ...sources } = x.sources; void terrain; return { ...x, sources, layers: x.layers.filter((l) => l.source !== 'terrain') }; };
+  // (ordinateur : le relief est retiré après screenStyle, qui range les arbres juste au-dessus de lui ; même ordre des calques qu'avant)
+  return applyBD(noRelief(screenStyle(COARSE ? noRelief(st) : st, screen)), bd);
 }
 
 // Préchargement des tuiles du Finistère pour le hors-ligne : seulement sur ordinateur, en wifi ou filaire,

@@ -89,7 +89,7 @@ export function Welcome({ onClose }) {
             );
           })}
         </div>
-        <p className="wl-type-label" aria-live="polite">{TYPES[cur]?.label}</p>
+        <p className="wl-type-label" aria-live="polite">{TYPES[cur]?.plural || TYPES[cur]?.label}</p>
         <div className="wl-sp" />
         {/* le défi (l'objectif des 100 % est devenu l'étape 4) */}
         <p className="wl-dare">Le Penn-ar-Bed, c’est chez toi&nbsp;?<b>Alors montre-le&nbsp;! <span className="emoji" aria-hidden="true">😜</span></b></p>

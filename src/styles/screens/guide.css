@@ -813,16 +813,6 @@ details.sources[open] > summary {
 }
 
 /* ── .zoom-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
-.zoom-sizes button {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--sp-6);
-  height: 26px;
-  padding: 0 var(--sp-8);
-  border-radius: var(--r-sm);
-  font: var(--fw-medium) var(--fs-sm) var(--font);
-  color: var(--g-500);
-}
 
 /* ── .fold ── */
 .fold > summary {

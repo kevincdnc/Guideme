@@ -23,7 +23,9 @@ const startSW = () => { if (startSW.done) return; startSW.done = true; updateSW 
   immediate: true,
   onNeedRefresh() {
     pending = true;
-    if (!touched && Date.now() - started < 15000) updateSW(true);
+    // nouvelle version trouvée en début de visite : appliquée tout de suite si rien n'a été touché, ou si la
+    // popup d'accueil est encore ouverte (téléphone : sans ça, l'ancienne version restait affichée longtemps)
+    if ((!touched || appState?.get().welcomeOpen) && Date.now() - started < 60000) updateSW(true);
   },
   onRegisteredSW(_url, reg) {
     if (!reg) return;
@@ -34,7 +36,8 @@ const startSW = () => { if (startSW.done) return; startSW.done = true; updateSW 
     });
   },
 }); };
-import('./state/app.js').then(({ when }) => when('mapReady', () => setTimeout(startSW, 1500)));
+let appState = null;
+import('./state/app.js').then(({ app, when }) => { appState = app; when('mapReady', () => setTimeout(startSW, 1500)); });
 setTimeout(startSW, 8000); // pages sans carte (et filet de sécurité)
 
 // L'app se charge à part : la page statique (titre, texte, photo) s'affiche sans attendre le JavaScript.

@@ -24,11 +24,6 @@
 
 /* ── .gm-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
 /* Repères : drapeau vert au lieu de la coche */
-.gm-check svg {
-  width: 11px;
-  height: 11px;
-  color: var(--g-0);
-}
 .gm-pop-flag--done svg {
   fill: none !important;
   width: 15px;

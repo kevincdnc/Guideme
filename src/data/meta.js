@@ -9,14 +9,14 @@ export const FINISTERE_BOUNDS = [
 // Type principal d'une fiche : « Villes & villages » passe avant tout autre tag, sinon le premier tag
 export const primaryTagOf = (p) => { const t = p?.tags || []; return t.includes('ville') ? 'ville' : t[0]; };
 export const TAGS = [
-  { id: 'nature', type: 'nature', label: 'Site naturel', icon: 'tNature' },
-  { id: 'prehistoire', type: 'prehistoire', label: 'Préhistoire', icon: 'tPrehistoire' },
-  { id: 'phare', type: 'phare', label: 'Phare', icon: 'tPhare' },
+  { id: 'nature', type: 'nature', label: 'Site naturel', plural: 'Sites naturels', icon: 'tNature' },
+  { id: 'prehistoire', type: 'prehistoire', label: 'Préhistoire', plural: 'Sites préhistoriques', icon: 'tPrehistoire' },
+  { id: 'phare', type: 'phare', label: 'Phare', plural: 'Phares', icon: 'tPhare' },
   { id: 'histoire', type: 'histoire', label: 'Patrimoine', icon: 'tPatrimoine' },
   { id: 'ville', type: 'villes', label: 'Villes & villages', icon: 'tVille' },
   { id: 'legende', type: 'legende', label: 'Légendaire', icon: 'tLegende' }, // sélection des spots les plus extraordinaires (records, histoires hors normes)
-  { id: 'plage', type: 'plage', label: 'Plage', icon: 'tPlage' },
-  { id: 'port', type: 'port', label: 'Port', icon: 'tPort' },
+  { id: 'plage', type: 'plage', label: 'Plage', plural: 'Plages', icon: 'tPlage' },
+  { id: 'port', type: 'port', label: 'Port', plural: 'Ports', icon: 'tPort' },
 ];
 
 // Territoires : deux grands pays historiques (Léon au nord, Cornouaille au sud), chacun découpé en pays

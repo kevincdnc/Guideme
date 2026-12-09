@@ -12,31 +12,23 @@ export const thumbOf = (p) => sized(p.thumb || p.hero?.src || '', 500);
 export const STAR_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.3 5.9.9-4.25 4.1 1 5.8L12 16.9l-5.25 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg>';
 
 export const PIN_STATES = ['n', 'v', 'w']; // normal, visité, to-do
-export function drawPin(theme, typeKey, state) {
+// Repère BD : disque cerné de noir, ombre portée décalée, pictogramme du type au centre
+export function drawPin(typeKey, state) {
   return new Promise((resolve) => {
     const r = 2; // haute densité
-    const W = theme === 'bd' ? 47 : 48;
+    const W = 47;
     const c = document.createElement('canvas'); c.width = c.height = W * r;
     const ctx = c.getContext('2d'); ctx.scale(r, r);
-    const iconColor = theme === 'bd' ? (state === 'v' ? '#fff' : '#111') : (state === 'w' ? '#FFB900' : '#fff');
+    const iconColor = state === 'v' ? '#fff' : '#111';
     const svg = TYPE_ICONS[typeKey] ? `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="96" height="96" color="${iconColor}" fill="none">${TYPE_ICONS[typeKey].replace(/__U__/g, 'gl')}</svg>` : '';
-    if (theme === 'bd') {
-      // disque blanc cerné de noir, ombre portée décalée (style BD)
-      const fill = state === 'v' ? '#16a34a' : state === 'w' ? '#FFB900' : '#fff';
-      ctx.fillStyle = '#111'; ctx.beginPath(); ctx.arc(23.5 + 3, 23.5 + 3, 20.5, 0, Math.PI * 2); ctx.fill();
-      ctx.fillStyle = fill; ctx.beginPath(); ctx.arc(23.5, 23.5, 19.25, 0, Math.PI * 2); ctx.fill();
-      ctx.lineWidth = 2.5; ctx.strokeStyle = '#111'; ctx.stroke();
-    } else {
-      // tuile noire arrondie, liseré blanc, ombre douce
-      const fill = state === 'v' ? '#16a34a' : '#111';
-      ctx.save(); ctx.shadowColor = 'rgba(17,17,17,.3)'; ctx.shadowBlur = 4; ctx.shadowOffsetY = 2;
-      ctx.beginPath(); ctx.roundRect(6, 6, 36, 36, 10); ctx.fillStyle = fill; ctx.fill(); ctx.restore();
-      ctx.beginPath(); ctx.roundRect(6, 6, 36, 36, 10); ctx.lineWidth = 2.5; ctx.strokeStyle = '#fff'; ctx.stroke();
-    }
+    const fill = state === 'v' ? '#16a34a' : state === 'w' ? '#FFB900' : '#fff';
+    ctx.fillStyle = '#111'; ctx.beginPath(); ctx.arc(23.5 + 3, 23.5 + 3, 20.5, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = fill; ctx.beginPath(); ctx.arc(23.5, 23.5, 19.25, 0, Math.PI * 2); ctx.fill();
+    ctx.lineWidth = 2.5; ctx.strokeStyle = '#111'; ctx.stroke();
     const done = () => resolve({ width: c.width, height: c.height, data: ctx.getImageData(0, 0, c.width, c.height).data });
     if (!svg) { done(); return; }
     const img = new Image();
-    img.onload = () => { const s = theme === 'bd' ? 22.5 : 20; ctx.drawImage(img, (W - s) / 2, (W - s) / 2, s, s); done(); };
+    img.onload = () => { const s = 22.5; ctx.drawImage(img, (W - s) / 2, (W - s) / 2, s, s); done(); };
     img.onerror = done;
     img.src = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
   });

@@ -5,7 +5,7 @@ import 'maplibre-gl/dist/maplibre-gl.css';
 import { FINISTERE_BOUNDS } from '../data/meta.js';
 import FINISTERE_MASK from '../data/finistere.json';
 import FINISTERE_ZONE from '../data/finistere-zone.json';
-import { EMBLEMES, ZONE_FILL_MOBILE, EMBLEME_OPACITY, EMBLEME_SCALE, GRAND_FILL, TERRITOIRES, zonesPromise, loadZones, labelPoint, FILTER_TYPE, pinType, patternImage, drawWaves, drawWavesBD, homeZoom, homePadding, BD_PAINT, BD_FONT, BD_CLEAN, bdWaterFilter, appLayer, drawTrees, NO_HOVER, MAX_BOUNDS, mapStyle, prefetchTiles } from './map/theme.js';
+import { EMBLEMES, ZONE_FILL_MOBILE, EMBLEME_OPACITY, EMBLEME_SCALE, GRAND_FILL, TERRITOIRES, zonesPromise, loadZones, labelPoint, FILTER_TYPE, pinType, patternImage, drawWavesBD, homeZoom, homePadding, drawTrees, NO_HOVER, MAX_BOUNDS, mapStyle, prefetchTiles } from './map/theme.js';
 import { PIN_STATES, drawPin, VOILE_PROGRESS, XS_PX, drawDot, pinOffsets } from './map/pins.js';
 import { markerEl, clonePopCss } from './map/popover.js';
 
@@ -39,7 +39,7 @@ const BD_UNDER = [
 const BD_VERT = { id: 'finistere-vert', type: 'fill', source: 'finistere-zone', paint: { 'fill-color': '#a9dc7e', 'fill-opacity': 0.28 } };
 const BD = { sea: BD_SEA, sources: BD_SOURCES, under: BD_UNDER, vert: BD_VERT };
 
-const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange, places, selectedId, onSelect, padding, pois, visibleIds, visitedIds, onToggleVisited, wantedIds, onToggleWanted, onOpenPlace, typeFilter = null }, ref) {
+const MapView = forwardRef(function MapView({ onZoomChange, places, selectedId, onSelect, padding, pois, visibleIds, visitedIds, onToggleVisited, wantedIds, onToggleWanted, onOpenPlace, typeFilter = null }, ref) {
   const box = useRef(null);
   const onZoomRef = useRef(onZoomChange);
   onZoomRef.current = onZoomChange;
@@ -50,7 +50,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
   const markers = useRef({});
   // état courant, lu par les pins de la carte et par les repères « page » créés à la demande
   const stateRef = useRef({});
-  stateRef.current = { visited: visitedIds, wanted: wantedIds, visible: visibleIds, selected: selectedId, theme: markerSize, focus: stateRef.current.focus, typeFilter };
+  stateRef.current = { visited: visitedIds, wanted: wantedIds, visible: visibleIds, selected: selectedId, focus: stateRef.current.focus, typeFilter };
   const onSelectRef = useRef(onSelect);
   onSelectRef.current = onSelect;
   const onToggleRef = useRef(onToggleVisited);
@@ -169,7 +169,6 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       m.setPaintProperty('territoire-line', 'line-opacity', on ? 0.6 : 0.9);
       m.setPaintProperty('territoire-line', 'line-width', ['interpolate', ['linear'], ['zoom'], 7, on ? 1.2 : 2, 11, on ? 2 : 3]);
       if (m.getLayer('territoire-voile')) m.setPaintProperty('territoire-voile', 'fill-opacity', on ? 0 : sel.voile);
-      if (m.getLayer('water_outline')) m.setPaintProperty('water_outline', 'line-opacity', on && !m.getContainer().classList.contains('m-bd') ? 1 : 0);
       if (m.getLayer('landcover_sand')) m.setLayoutProperty('landcover_sand', 'visibility', on ? 'visible' : 'none');
     },
     // Survol d'un pays dans la popup de progression : le grand pays reste sélectionné, le pays survolé
@@ -240,7 +239,6 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       this.hoverPays(null);
       if (m.getLayer('landcover_sand')) m.setLayoutProperty('landcover_sand', 'visibility', 'visible');
       if (m.getLayer('territoire-voile')) m.setPaintProperty('territoire-voile', 'fill-opacity', 0);
-      if (m.getLayer('water_outline')) m.setPaintProperty('water_outline', 'line-opacity', m.getContainer().classList.contains('m-bd') ? 0 : 1); // thème BD : pas de liseré d'eau
     },
     zoomBy(d) {
       map.current?.easeTo({ zoom: map.current.getZoom() + d, duration: 300 });
@@ -324,7 +322,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     const W = box.current.clientWidth || window.innerWidth, H = box.current.clientHeight || window.innerHeight;
     const m = new maplibregl.Map({
       container: box.current,
-      style: mapStyle(stateRef.current.theme, { home: homeZoom(W, H, padding), mobile: window.innerWidth < 900 }, BD),
+      style: mapStyle({ home: homeZoom(W, H, padding), mobile: window.innerWidth < 900 }, BD),
       bounds: FINISTERE_BOUNDS,
       // Vue par défaut : tout le Finistère, centré dans la partie visible (à droite de la colonne sur ordinateur), cadré serré
       fitBoundsOptions: { padding: homePadding(window.innerWidth) },
@@ -346,7 +344,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     });
     m.touchZoomRotate.disableRotation();
     // motifs du style (vagues, arbres) : dessinés à la demande
-    const PATTERNS = { 'gm-waves': () => patternImage(drawWaves, 88), 'gm-trees': () => patternImage(drawTrees, 40) };
+    const PATTERNS = { 'gm-trees': () => patternImage(drawTrees, 40) };
     m.on('styleimagemissing', (e) => { if (PATTERNS[e.id] && !m.hasImage(e.id)) m.addImage(e.id, PATTERNS[e.id](), { pixelRatio: 2 }); });
     // Fondu blanc le long de la colonne de navigation (sous les repères : inséré juste après le canevas)
     {
@@ -401,7 +399,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     m.on('zoom', onZoom);
     m.once('load', () => {
       // Vue par défaut = 100 % ; on ne peut pas dézoomer en dessous de 70 %
-      view.current.home = { center: m.getCenter(), zoom: m.getZoom() }; view.current.pinTheme?.(stateRef.current.theme); // tailles et décalages calés sur la vraie vue 100 %
+      view.current.home = { center: m.getCenter(), zoom: m.getZoom() }; view.current.pinTheme?.(); // tailles et décalages calés sur la vraie vue 100 %
       // Vue de départ : 110 % sur ordinateur (100 % reste la référence de l'indicateur de zoom).
       // On entre « dans les nuages » à 100 % puis une courte animation amène à 110 % (view.current.intro).
       const desk = window.innerWidth >= 900;
@@ -425,11 +423,6 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       const reveal = () => {
         if (view.current.revealed) return; view.current.revealed = true;
         setApp({ mapReady: true });
-        // relief (ordinateur) : chargé après l'ouverture, sauf en thème BD où il reste masqué
-        if (m.getLayer('hillshade')) setTimeout(() => {
-          view.current.vis = view.current.vis || {}; view.current.vis.hillshade = 'visible';
-          if (!m.getContainer().classList.contains('m-bd')) m.setLayoutProperty('hillshade', 'visibility', 'visible');
-        }, 1500);
         // l'ouverture dans les nuages démarre quand l'écran de chargement s'efface
         // popup d'accueil ouverte (ordinateur) : l'ouverture se joue quand on la ferme, pas cachée derrière
         if (app.get().welcomeOpen && window.innerWidth >= 900) { m.jumpTo({ center: view.current.home.center, zoom: view.current.home.zoom }); const off = onChange('welcomeOpen', (open) => { if (!open) { off(); view.current.intro(); } }); }
@@ -584,11 +577,11 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       if (m.getLayer('gm-dots')) m.setPaintProperty('gm-dots', 'icon-opacity', op);
       if (m.getLayer('gm-pin-labels')) { m.setPaintProperty('gm-pin-labels', 'icon-opacity', op); m.setPaintProperty('gm-pin-labels', 'text-opacity', op); }
     };
-    view.current.pinTheme = (theme) => {
+    view.current.pinTheme = () => {
       if (!m.getLayer('gm-pins')) return;
       const h = view.current.home?.zoom ?? 7.4;
-      const base = theme === 'bd' ? (window.innerWidth < 900 ? 0.773 : 0.8) : (window.innerWidth < 900 ? 1.207 : 0.875); // mobile : +15 % puis +20 % // = tailles des repères « page »
-      const [lo, hi] = theme === 'bd' ? [0.7, 0.95] : [0.6, 0.92];
+      const base = window.innerWidth < 900 ? 0.773 : 0.8; // = tailles des repères « page »
+      const [lo, hi] = [0.7, 0.95];
       const mobile = window.innerWidth < 900;
       // Mobile : point XS jusqu'à 280 %, qui grossit avec le zoom (plus discret à 70 %, plus lisible vers 200 %),
       // puis petit repère S avec pictogramme à 280 %, qui grandit jusqu'à la taille normale vers 400 %
@@ -598,13 +591,13 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       const stops = mobile ? [[at(0.7), 0.75], [at(1.2), 1], [at(2), 1.25], [zx - 0.001, 1.4], [zx, S * 1.15], [at(4), L]] : [[h, lo * base], [h + 0.64, hi * base]];
       const sizeAt = (z) => { if (z <= stops[0][0]) return stops[0][1]; for (let i = 1; i < stops.length; i++) { const [z1, v1] = stops[i]; const [z0, v0] = stops[i - 1]; if (z <= z1) return v0 + ((v1 - v0) * (z - z0)) / (z1 - z0); } return stops[stops.length - 1][1]; };
       const isXs = (z) => mobile && z < zx;
-      const diamAt = (z) => (isXs(z) ? XS_PX * sizeAt(z) : (theme === 'bd' ? 44 : 36) * sizeAt(z));
+      const diamAt = (z) => (isXs(z) ? XS_PX * sizeAt(z) : 44 * sizeAt(z));
       // Écart entre pins voisins : serré en vue d'ensemble (les pins se chevauchent d’environ 40 % à 100 %),
       // puis complet à partir de 300 % de zoom, où les pins sont grands et bien séparés
       // (ordinateur seulement : sur mobile, points et petits pins gardent leur écart)
       const tight = (z) => (mobile ? 1 : Math.min(1, Math.max(0.6, 0.6 + (0.4 * (z - h)) / Math.log2(3))));
       const gapAt = (z) => (tight(z) < 1 ? diamAt(z) * tight(z) - 2 : diamAt(z));
-      const pinImg = ['concat', theme === 'bd' ? 'bd' : 'app', '-', ['get', 'type'], '-', ['get', 'st']];
+      const pinImg = ['concat', 'bd-', ['get', 'type'], '-', ['get', 'st']];
       // Mobile : points et repères dans deux calques séparés, qui se relaient exactement à 280 % (une image qui
       // change avec le zoom n'est recalculée qu'aux niveaux entiers des tuiles : le relais tombait plus loin,
       // et les points prenaient entre-temps la taille, minuscule pour eux, des repères)
@@ -630,14 +623,14 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
       if (m.getLayer('gm-dots')) m.setLayoutProperty('gm-dots', 'icon-offset', curve(([x, y], z) => [x / sizeAt(z), y / sizeAt(z)]));
       // Étiquette sous le pin : écart entre le bas du repère et l'étiquette réduit de 60 % (ordinateur et mobile)
       const zLab = h + (mobile ? LABELS_MOBILE : 2);
-      const r = diamAt(zLab) / 2; const before = (theme === 'bd' ? 2.8 : 2.4) * 13;
+      const r = diamAt(zLab) / 2; const before = 2.8 * 13;
       const lab = (r + LABEL_GAP_KEEP * (before - r)) / 13;
       if (m.getLayer('gm-pin-labels')) m.setLayoutProperty('gm-pin-labels', 'text-offset', curve(([x, y]) => [x / 13, lab + y / 13]));
       view.current.offsetMarkers?.();
       const types = [...new Set([...places.map((p) => pinType(p)), ...Object.values(FILTER_TYPE)])];
       types.forEach((t) => PIN_STATES.forEach((st) => {
-        const name = `${theme === 'bd' ? 'bd' : 'app'}-${t}-${st}`;
-        if (!m.hasImage(name)) drawPin(theme === 'bd' ? 'bd' : 'app', t, st).then((im) => { if (!m.hasImage(name)) m.addImage(name, im, { pixelRatio: 2 }); });
+        const name = `bd-${t}-${st}`;
+        if (!m.hasImage(name)) drawPin(t, st).then((im) => { if (!m.hasImage(name)) m.addImage(name, im, { pixelRatio: 2 }); });
       }));
     };
     const addPins = () => {
@@ -664,7 +657,7 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         layout: { 'text-field': ['get', 'name'], 'text-font': ['Rubik SemiBold'], 'text-size': 13, 'text-anchor': 'top', 'text-offset': [0, 2], 'text-optional': true,
           'icon-image': 'gm-label-bg', 'icon-text-fit': 'both', 'icon-text-fit-padding': [1, 8, 1, 8], 'icon-anchor': 'top', 'icon-offset': [0, 0] },
         paint: { 'text-color': tok('--g-0'), 'icon-opacity-transition': { duration: 200 }, 'text-opacity-transition': { duration: 200 } } }, 'gm-pins');
-      view.current.pinTheme(stateRef.current.theme);
+      view.current.pinTheme();
       view.current.syncPins();
       // survol (souris) : le repère « page » prend le relais pour l'info-bulle ; toucher : sélection
       // les repères « page » qui ne servent plus (ni survolés, ni sélectionnés, ni mis en avant) redeviennent des pins
@@ -790,37 +783,13 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
     return () => { node.removeEventListener('mouseover', close); node.removeEventListener('pointerdown', close); offPops(); offTerr(); };
   }, []);
 
-  // Taille des repères choisie par l'utilisateur : petit (point), moyen (point avec pictogramme), gros (repère)
+  // Décor de la carte (thème BD, le seul) : nuages, mer et vagues en motif de fond. Le reste du thème
+  // (couleurs, police, calques terre / côte, détails masqués) est posé dans le style de départ (mapStyle).
   useEffect(() => {
-    const c = box.current?.classList;
-    if (!c) return;
-    ['small', 'medium', 'large', 'app', 'bd'].forEach((s) => c.toggle(`m-${s}`, s === markerSize));
-    view.current.pinTheme?.(markerSize);
-    // Style BD : les textes de la carte passent dans la typo du logo (Mochiy Pop One)
+    box.current?.classList.add('m-bd');
     let m;
-    const fonts = () => {
-      if (!m) return false;
-      // polices d'origine : celles du style Icônes (la carte a pu être créée directement en BD)
-      if (!view.current.fonts) view.current.fonts = Object.fromEntries(m.getStyle().layers.filter((l) => l.layout?.['text-font'] && !l.id.startsWith('gm-pin')).map((l) => [l.id, [appLayer(l.id)?.layout?.['text-font'] || l.layout['text-font'], l.layout['text-size']]]));
-      // noms de lieux (villes, villages) : 36 % plus petits ; mers et rivières : 20 %
-      Object.entries(view.current.fonts).forEach(([id, [f, size]]) => {
-        try { m.setLayoutProperty(id, 'text-font', markerSize === 'bd' ? BD_FONT : f); /* tailles d'origine (la réduction prévue pour le thème BD n'a jamais été appliquée : le rendu validé la garde ainsi) */ } catch (e) { /* calque absent */ }
-      });
-      return true;
-    };
     const theme = () => {
-      if (!view.current.home) return false; // (fonts() vient de modifier le style : isStyleLoaded() peut être faux)
-      const bd = markerSize === 'bd';
-      if (!view.current.bdOrig) view.current.bdOrig = BD_PAINT.map(([id, k]) => [id, k, appLayer(id) ? appLayer(id).paint?.[k] : m.getLayer(id) ? m.getPaintProperty(id, k) : undefined]);
-      (bd ? BD_PAINT : view.current.bdOrig).forEach(([id, k, v]) => { if (m.getLayer(id)) try { m.setPaintProperty(id, k, v === undefined ? null : v); } catch (e) { /* propriété absente */ } });
-      // Thème BD « carte jouet » : le fond est la mer, une couche « terre » (contours IGN) passe au-dessus
-      // du dégradé côtier : le bleu ne déborde jamais sur les terres.
-      // (carte créée en Icônes puis passée en BD : mêmes sources et calques que mapStyle('bd'), voir theme.js)
-      if (bd && !m.getSource('terre-bd')) {
-        const first = m.getStyle().layers[1].id; // juste au-dessus du fond
-        ['terre-bd', 'cote-bd', 'rive-29'].forEach((id) => m.addSource(id, BD_SOURCES[id]));
-        BD_UNDER.forEach((l) => m.addLayer(l, first));
-      }
+      if (!view.current.home) return false;
       // Vue du ciel : 4 gros nuages aux coins de la partie visible (référence : vue 110 %).
       // Performances : chaque nuage est dessiné une seule fois en image (flou compris) ; ensuite on ne fait que
       // le déplacer / l'agrandir (transform, géré par la carte graphique), uniquement quand la carte bouge.
@@ -895,43 +864,22 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
         m.on('move', place); m.on('resize', place); place();
         view.current.clouds = o; view.current.placeClouds = place;
       }
-      // Finistère un peu plus vert (léger voile vert limité au département)
-      if (bd && !m.getLayer('finistere-vert')) {
-        if (!m.getSource('finistere-zone')) m.addSource('finistere-zone', BD_SOURCES['finistere-zone']);
-        m.addLayer(BD_VERT, m.getLayer('natural_earth') ? 'natural_earth' : undefined);
-      }
-      if (m.getLayer('finistere-vert')) m.setLayoutProperty('finistere-vert', 'visibility', bd ? 'visible' : 'none');
-      view.current.clouds.style.display = bd ? '' : 'none';
-      // couleurs mer / terre du thème BD
-      if (!bd && m.getLayer('background')) m.setPaintProperty('background', 'background-pattern', null);
-      if (bd) {
-        const sea = BD_SEA;
-        m.setPaintProperty('background', 'background-color', sea); m.getContainer().style.background = sea;
-        // Vagues du thème BD, version légère : la couleur de la mer et les vagues forment un seul motif répété
-        // par le fond de carte (une seule surface à peindre, aucune géométrie à traiter), au lieu d'un calque
-        // de motif posé sur tous les polygones d'eau des tuiles.
-        const seaImg = `gm-sea-${sea.slice(1)}`;
-        if (!m.hasImage(seaImg)) m.addImage(seaImg, patternImage((ctx, n) => { ctx.fillStyle = sea; ctx.fillRect(0, 0, n, n); drawWavesBD(ctx); }, 40), { pixelRatio: 2 });
-        m.setPaintProperty('background', 'background-pattern', seaImg);
-      }
+      // Couleur de la mer et vagues : un seul motif répété par le fond de carte (une seule surface à peindre,
+      // aucune géométrie à traiter), au lieu d'un calque de motif posé sur tous les polygones d'eau des tuiles.
+      m.getContainer().style.background = BD_SEA;
+      const seaImg = `gm-sea-${BD_SEA.slice(1)}`;
+      if (!m.hasImage(seaImg)) m.addImage(seaImg, patternImage((ctx, n) => { ctx.fillStyle = BD_SEA; ctx.fillRect(0, 0, n, n); drawWavesBD(ctx); }, 40), { pixelRatio: 2 });
+      m.setPaintProperty('background', 'background-pattern', seaImg);
       view.current.themed = true;
-      if (bd) view.current.placeClouds?.();
-      ['cote-bd', 'water_waves_bd', 'terre-bd', 'terre-bd-rive', 'rive-29'].forEach((id) => { if (m.getLayer(id)) m.setLayoutProperty(id, 'visibility', bd ? 'visible' : 'none'); });
-      // Carte très épurée : on masque les détails (bâtiments, petites routes, voies ferrées, limites communales)
-      const CLEAN = m.getStyle().layers.filter((l) => BD_CLEAN.test(l.id)).map((l) => l.id);
-      CLEAN.forEach((id) => { if (!view.current.vis) view.current.vis = {}; if (!(id in view.current.vis)) view.current.vis[id] = appLayer(id)?.layout?.visibility || 'visible'; m.setLayoutProperty(id, 'visibility', bd ? 'none' : view.current.vis[id]); });
-      // L'eau d'OpenMapTiles ne sert plus qu'aux lacs et rivières (au-dessus de la terre)
-      if (!('water' in (view.current.filt || {}))) { view.current.filt = { water: appLayer('water')?.filter ?? m.getFilter('water') }; }
-      m.setFilter('water', bd ? bdWaterFilter(view.current.filt.water) : view.current.filt.water);
-      
+      view.current.placeClouds?.();
       return true;
     };
     // La carte peut ne pas être prête au premier rendu : on réessaie jusqu'à ce qu'elle le soit
     let t;
-    const run = () => { m = map.current; if (!m || !m.isStyleLoaded() || !view.current.home) { t = setTimeout(run, 250); return; } theme(); fonts(); };
+    const run = () => { m = map.current; if (!m || !m.isStyleLoaded() || !view.current.home) { t = setTimeout(run, 250); return; } theme(); };
     run();
     return () => clearTimeout(t);
-  }, [markerSize]);
+  }, []);
 
   return <div ref={box} className="map" data-pop="t-tall" role="application" aria-label="Carte du Finistère" />; // info-bulle : photo plein cadre, titre sur le fondu
 });

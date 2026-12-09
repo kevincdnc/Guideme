@@ -727,13 +727,6 @@
 }
 
 /* ── .gm-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
-.gm-tile svg.gm-tile-icon {
-  position: absolute;
-  left: 11px;
-  top: 11px;
-  width: 20px;
-  height: 20px;
-}
 
 /* ── .tag (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
 .map-filters .tag-zone-flag svg {

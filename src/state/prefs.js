@@ -3,9 +3,9 @@ import { storage } from './storage.js';
 
 // Préférences de l'utilisateur, gardées sur l'appareil.
 //   name : prénom (Mon compte) ; geo : 'on' | 'off' | null (réglage « Ma position » ; la position elle-même
-//   n'est jamais enregistrée) ; markers : thème de la carte 'app' | 'bd' ; introSeen / welcomeSeen : déjà vus.
+//   n'est jamais enregistrée) ; introSeen / welcomeSeen : déjà vus. (La carte n'a plus qu'un thème, BD : l'ancien réglage « markers » est ignoré.)
 export const PREFS_KEY = 'guideme:prefs';
-const LEGACY = { name: 'guideme:name', geo: 'guideme:geo', markers: 'guideme:markers-mode', introSeen: 'guideme:intro-seen', welcomeSeen: 'guideme:welcome-seen' };
+const LEGACY = { name: 'guideme:name', geo: 'guideme:geo', introSeen: 'guideme:intro-seen', welcomeSeen: 'guideme:welcome-seen' };
 const DEV_KEY = 'guideme:dev';
 
 function migrate() {
@@ -13,7 +13,6 @@ function migrate() {
     v: 2,
     name: storage.raw(LEGACY.name) || '',
     geo: storage.raw(LEGACY.geo) || null,
-    markers: 'bd', // thème BD par défaut partout (Icônes reste au choix sur ordinateur)
     introSeen: storage.raw(LEGACY.introSeen) === '1',
     welcomeSeen: storage.raw(LEGACY.welcomeSeen) === '1',
   };
@@ -22,8 +21,7 @@ function migrate() {
 function load() {
   const saved = storage.json(PREFS_KEY);
   if (saved?.v === 2) return saved;
-  // v1 : le thème Icônes était enregistré par défaut sur ordinateur, sans choix de l'utilisateur → BD, une fois
-  if (saved?.v === 1) { const data = { ...saved, v: 2, markers: 'bd' }; storage.setJson(PREFS_KEY, data); return data; }
+  if (saved?.v === 1) { const data = { ...saved, v: 2 }; storage.setJson(PREFS_KEY, data); return data; }
   const data = migrate();
   storage.setJson(PREFS_KEY, data);
   return data;

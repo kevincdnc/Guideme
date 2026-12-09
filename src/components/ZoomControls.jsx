@@ -1,14 +1,13 @@
 import { useEffect, useRef, useState } from 'react';
 
 // Indicateur de zoom (en haut à gauche de la carte) : apparaît en fondu pendant le zoom,
-// s'efface ~2,5 s après. 100 % = vue par défaut du Finistère. En dessous : taille des lieux.
-export const MARKER_MODES = [['app', 'Icônes'], ['bd', 'BD']]; // styles des lieux sur la carte
+// s'efface ~2,5 s après. 100 % = vue par défaut du Finistère.
 // Niveau de zoom partagé sans faire re-rendre toute l'application à chaque image du zoom
 export function createZoomStore() {
   let v = null; const subs = new Set();
   return { set: (x) => { v = x; subs.forEach((f) => f(x)); }, get: () => v, sub: (f) => { subs.add(f); return () => subs.delete(f); } };
 }
-export default function ZoomChip({ store, left, markerSize, onMarkerSize }) {
+export default function ZoomChip({ store, left }) {
   // seul ce petit composant se met à jour pendant le zoom (et seulement quand le pourcentage change)
   const [zoom, setZoom] = useState(() => store.get());
   useEffect(() => store.sub((z) => setZoom((prev) => (prev && z && Math.round(2 ** (prev.z - prev.z0) * 100) === Math.round(2 ** (z.z - z.z0) * 100) ? prev : z))), [store]);
@@ -49,13 +48,6 @@ export default function ZoomChip({ store, left, markerSize, onMarkerSize }) {
           <circle cx="10" cy="10" r="7.2" /><path d="M15.4 15.4L20.5 20.5" />
         </svg>
         <span>{pct} %</span>
-      </div>
-      <div className="zoom-sizes" role="group" aria-label="Affichage des pépites sur la carte">
-        {MARKER_MODES.map(([id, label]) => (
-          <button key={id} className={markerSize === id ? 'is-on' : ''} onClick={() => onMarkerSize(id)} aria-pressed={markerSize === id}>
-            <i className={`zs-${id}`} aria-hidden="true" />{label}
-          </button>
-        ))}
       </div>
     </div>
   );
