@@ -59,7 +59,7 @@ export default function prerender({ base, site }) {
     configResolved(cfg) { outDir = cfg.build.outDir; },
     async closeBundle() {
       const v = `?t=${Date.now()}`;
-      const { PLACES, REGIONS, GRANDS_PAYS, TAGS, regionOf, grandPaysOf } = await import(new URL('../src/data/places.js', import.meta.url).href + v);
+      const { PLACES, REGIONS, GRANDS_PAYS, TAGS, RANK, regionOf, grandPaysOf } = await import(new URL('../src/data/places.js', import.meta.url).href + v);
       const L = await import(new URL('../src/data/links.js', import.meta.url).href + v);
       const { ADDRESSES } = await import(new URL('../src/data/addresses.js', import.meta.url).href + v);
       const { seoTitle, seoDescription, BRAND } = await import(new URL('../src/data/seo.js', import.meta.url).href + v);
@@ -275,7 +275,13 @@ export default function prerender({ base, site }) {
           ],
         };
         const img = places[0]?.hero;
-        fs.writeFileSync(path.join(outDir, 'index.html'), render(head({ title, desc, url: site, img: img?.src, imgAlt: img?.alt, ld }), body, true));
+        // Téléphone : la photo de la première carte de lieu (le plus grand élément affiché) est demandée tout de
+        // suite, sans attendre l'app (même ordre et même taille que la liste : RANK, vignette 640 px)
+        const rank = (id) => { const i = RANK.indexOf(id); return i < 0 ? 999 : i; };
+        const first = [...places].sort((a, b) => rank(a.id) - rank(b.id))[0];
+        const m = String(first?.thumb || first?.hero?.src || '').match(/^(.*\/photos\/(?:studio\/)?)([^/]+\.webp)$/);
+        const railImg = m ? `<link rel="preload" as="image" href="${esc(`${m[1]}w640/${m[2]}`)}" type="image/webp" media="(max-width: 899px)" fetchpriority="high" />` : '';
+        fs.writeFileSync(path.join(outDir, 'index.html'), render(`${head({ title, desc, url: site, img: img?.src, imgAlt: img?.alt, ld })}\n    ${railImg}`, body, true));
         sitemap.unshift({ url: site, lastmod: gitDate('src/data/places'), images: [] });
       }
 

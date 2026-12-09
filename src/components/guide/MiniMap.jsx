@@ -1,5 +1,6 @@
 // Fiche : petite carte du lieu.
 import { useEffect, useRef } from 'react';
+import 'maplibre-gl/dist/maplibre-gl.css'; // positionnement du repère (Marker), même si la grande carte n'est pas encore chargée
 import FINISTERE_MASK from '../../data/finistere.json';
 import MAP_STYLE from '../../data/mapFonts.js';
 import { FINISTERE_BOUNDS } from '../../data/meta.js';

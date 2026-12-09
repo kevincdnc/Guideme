@@ -2,6 +2,7 @@ import { seoTitle, seoDescription } from './data/seo.js';
 import { lazy, Suspense, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { flushSync } from 'react-dom';
 import useSheetDrag from './hooks/useSheetDrag.js';
+import { loadPlace } from './data/placeLoader.js';
 // Carte chargée à part (maplibre pèse ~800 Ko) : elle ne bloque pas l'affichage des fiches
 const MapView = lazy(() => import('./components/MapView.jsx'));
 // Fiche : chargée à part (avec le contenu complet des lieux), seulement quand on en ouvre une
@@ -37,6 +38,8 @@ function readRoute() {
 // Arrivée directe sur une fiche (lien partagé, moteur de recherche) : pas d'écran de chargement,
 // la fiche s'affiche tout de suite et la carte se prépare derrière.
 const LANDED_ON_PLACE = typeof window !== 'undefined' && !!readRoute();
+// … et son code et son contenu se téléchargent tout de suite, en parallèle du reste (pas l'un après l'autre)
+if (LANDED_ON_PLACE) { preloadGuide(); loadPlace(readRoute()).catch(() => {}); }
 // Loader (ordinateur) : à chaque chargement de la page, comme la popup d'accueil (mode test) : le phare
 // tourne pendant que la carte et la popup se préparent, puis loader → popup → interface.
 // (Pour revenir à « une seule fois par session » : lire/écrire sessionStorage 'gm-loader-seen'.)
@@ -73,7 +76,7 @@ export default function App() {
   // qu'au retour vers la carte (affichage de la fiche plus rapide, moins de calcul au chargement)
   // Perfs : la carte (lourde) n'est jamais créée avant le premier affichage de la page.
   //  - accueil : juste après le premier rendu (la liste s'affiche d'abord) ;
-  //  - arrivée sur une fiche, sur ordinateur : quand le navigateur est au repos (la fiche d'abord).
+  //  - arrivée sur une fiche, sur ordinateur : au premier geste du visiteur (la fiche d'abord, voir plus bas).
   const [mapOn, setMapOn] = useState(false);
   // la vraie carte prête : l'aperçu s'efface en fondu puis disparaît
   const [mapReady, setMapReady] = useState(false);
@@ -96,9 +99,15 @@ export default function App() {
       return () => { clearTimeout(t); evs.forEach((e) => window.removeEventListener(e, on)); };
     }
     if (!window.matchMedia('(min-width: 900px)').matches) return undefined;
-    const idle = window.requestIdleCallback || ((f) => setTimeout(f, 1500));
-    const t = setTimeout(() => idle(() => setMapOn(true), { timeout: 4000 }), 2500);
-    return () => clearTimeout(t);
+    // Ordinateur, arrivée sur une fiche (plein écran, la carte est cachée derrière) : la carte se prépare dès que
+    // le visiteur est là (souris, défilement, clavier), pour être prête quand il y revient ; pas avant, pour
+    // laisser toute la place à la fiche au chargement
+    const idle = window.requestIdleCallback || ((f) => setTimeout(f, 1));
+    let t;
+    const evs = ['pointermove', 'pointerdown', 'wheel', 'scroll', 'keydown', 'touchstart'];
+    const on = () => { evs.forEach((e) => window.removeEventListener(e, on, true)); t = setTimeout(() => idle(() => setMapOn(true), { timeout: 2000 }), 300); };
+    evs.forEach((e) => window.addEventListener(e, on, { capture: true, passive: true }));
+    return () => { clearTimeout(t); evs.forEach((e) => window.removeEventListener(e, on, true)); };
   }, []);
   const mapRef = useRef(null);
   const railRef = useRef(null);
