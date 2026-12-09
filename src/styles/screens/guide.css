@@ -1020,11 +1020,15 @@ details.sources[open] > summary {
     transform: none;
     border-radius: 0;
     box-shadow: none;
-    padding-top: calc(var(--sp-80) + var(--sp-20)); /* barre GuideMe : 12 + 76 + 12 */
     animation: fade .2s ease;
   }
+  /* l'espace de la barre GuideMe est dans le contenu qui défile (la barre part avec la page) */
   .guide--full .guide-scroll {
     padding: 0 max(var(--sp-12), calc((100% - var(--modal-w)) / 2));
+    padding-top: calc(var(--sp-80) + var(--sp-20)); /* barre GuideMe : 12 + 76 + 12 */
+  }
+  .guide--full .guide-layout {
+    padding: 0 var(--sp-24);
   }
   .guide--full .hero-strip {
     border-radius: var(--r-lg);
@@ -1032,7 +1036,7 @@ details.sources[open] > summary {
   }
   /* barre de lecture (titre, sections, drapeaux) : seulement au défilement, sous la barre GuideMe */
   .guide--modal.guide--full .guide-bar {
-    top: 100px;
+    top: max(0px, calc(var(--sp-80) + var(--sp-20) - var(--fiche-off, 0px)));
     left: max(var(--sp-12), calc((100% - var(--modal-w)) / 2));
     right: max(var(--sp-12), calc((100% - var(--modal-w)) / 2));
     padding-left: var(--sp-24);
@@ -1049,30 +1053,42 @@ details.sources[open] > summary {
 }
 
 /* ── .crumbs ── */
-/* Fil d'Ariane de la fiche : Finistère › grand pays › pays › lieu */
+/* Fil d'Ariane de la fiche (ordinateur) : Carte › lieu, en pastille sur la photo de couverture
+   (même verre fumé que les flèches des photos) ; la page d'où l'on vient est en retrait */
 .crumbs {
-  display: flex;
+  position: absolute;
+  z-index: 3;
+  top: var(--sp-12);
+  left: var(--sp-12);
+  display: inline-flex;
   align-items: center;
-  flex-wrap: wrap;
   gap: var(--sp-6);
-  padding: var(--sp-4) var(--sp-4) var(--sp-12);
+  height: var(--tag-h);
+  padding: 0 var(--sp-12);
+  border-radius: var(--r-round);
+  background: var(--ink-a60);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
   font-size: var(--fs-sm);
-  color: var(--ink-2);
+  color: var(--g-0);
 }
 .crumbs a {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-4);
   color: inherit;
   font-weight: var(--fw-semibold);
   text-decoration: none;
+  opacity: .7;
+  transition: opacity .15s;
 }
 .crumbs a:hover {
-  color: var(--ink);
-  text-decoration: underline;
+  opacity: 1;
 }
 .crumbs svg {
-  color: var(--g-400);
+  opacity: .7;
 }
 .crumbs [aria-current] {
-  color: var(--ink);
   font-weight: var(--fw-semibold);
 }
 

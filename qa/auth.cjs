@@ -66,7 +66,14 @@ const SHOT = process.env.QA_SHOTS; // dossier où enregistrer les captures des �
   // diagnostic si l'avatar n'apparaît pas (échec vu seulement sur la machine d'intégration)
   if (!(await q.waitForSelector('.profile-btn', { timeout: 20000 }).catch(() => null))) {
     console.log('✗ avatar introuvable', logs.join(' | '));
-    console.log(await q.evaluate(() => `${location.href} · ${innerWidth}px · #root : ${[...document.getElementById('root')?.children || []].map((e) => e.className).join(' / ')} · ${document.body.innerText.slice(0, 300).replace(/\s+/g, ' ')}`).catch((e) => 'page illisible : ' + e.message));
+    console.log(await q.evaluate(() => {
+      const b = document.querySelector('.profile-btn');
+      if (!b) return `pas de .profile-btn · ${document.querySelectorAll('.profile').length} .profile · ${document.querySelector('.brand-bar')?.outerHTML.slice(0, 400)}`;
+      const r = b.getBoundingClientRect(); const chain = [];
+      for (let e = b; e && e !== document.body; e = e.parentElement) { const cs = getComputedStyle(e); if (cs.display === 'none' || cs.visibility !== 'visible' || +cs.opacity < 1) chain.push(`${e.tagName}.${e.className} d=${cs.display} v=${cs.visibility} o=${cs.opacity}`); }
+      return `.profile-btn ${Math.round(r.x)},${Math.round(r.y)} ${Math.round(r.width)}×${Math.round(r.height)} · ${chain.join(' | ')} · html=${document.documentElement.className} body=${document.body.className}`;
+    }).catch((e) => 'page illisible : ' + e.message));
+    await q.screenshot({ path: 'qa-avatar.png' }).catch(() => {});
   }
   await q.click('.profile-btn'); await q.waitForTimeout(500);
   if (process.env.QA_ACCOUNTS) {

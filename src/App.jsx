@@ -26,7 +26,7 @@ import { protKeysOf } from './components/Protections.jsx';
 import { TerritoryFlag } from './components/Territory.jsx';
 import useIsDesktop from './hooks/useIsDesktop.js';
 import { useVisited, useTodo, usePref, setPref, isDev, prefs, setApp, useApp, when, initAuth } from './state/index.js';
-import { PLACES, REGIONS, GRANDS_PAYS, getPlace, RANK, primaryTagOf, regionOf, grandPaysOf } from './data/placesLight.js';
+import { PLACES, REGIONS, GRANDS_PAYS, getPlace, RANK, primaryTagOf } from './data/placesLight.js';
 import { TAG_BY_ID, listLabel, emptyText, ZONE_SUBJECT, norm, searchText } from './lib/listLabels.js';
 
 // Navigation par hash : #/ (carte) ou #/lieu/<id> (fiche)
@@ -389,13 +389,22 @@ export default function App() {
     setExplore({ region, anchor: b ? { top: b.bottom + 12, left: Math.max(12, Math.min(b.left, window.innerWidth - 732)) } : { top: 100, right: 12 } });
   };
   useEffect(() => { setExplore(null); }, [route]);
+  // Fiche (ordinateur) : la barre GuideMe n'est pas collée en haut, elle part avec la page au défilement
+  // (confort de lecture) ; la fiche défile dans son propre conteneur, d'où le décalage suivi ici
+  useEffect(() => {
+    const el = appRef.current; if (!place || !desktop || !el) return undefined;
+    const onScroll = (e) => {
+      if (!e.target.classList?.contains('guide-scroll')) return;
+      el.style.setProperty('--fiche-off', `${Math.min(e.target.scrollTop, 120)}px`);
+    };
+    document.addEventListener('scroll', onScroll, true);
+    return () => { document.removeEventListener('scroll', onScroll, true); el.style.removeProperty('--fiche-off'); };
+  }, [place, desktop]);
   // Ordinateur : la fiche reste en page complète, la barre GuideMe élargie au-dessus ; le logo ramène à la carte
   const logoToMap = (e) => {
     if (!e.target.closest('.brand') || e.metaKey || e.ctrlKey || e.shiftKey) return;
     e.preventDefault(); close();
   };
-  const crumbRegion = place ? regionOf(place.id) : null;
-  const crumbGp = grandPaysOf(crumbRegion);
 
   // Quand on ouvre une fiche, la carte montre tout le Finistère, le lieu mis en avant
   useEffect(() => {
@@ -644,15 +653,14 @@ export default function App() {
         </header>
       )}
       {place && <Suspense fallback={<div className="guide-loading" aria-busy="true" />}><Guide key={place.id} place={place} onClose={close} variant="modal" full={desktop} onMap={goMapPlace} onMapRegion={goMapRegion}
-        top={desktop ? (
-          // Fil d'Ariane : Finistère (la carte) › grand pays › pays (Explorer ouvert sur ce territoire) › lieu
+        heroTop={desktop ? (
+          // Fil d'Ariane, posé sur la photo : la carte (d'où l'on vient) › le lieu
           <nav className="crumbs" aria-label="Fil d'Ariane">
-            <a href={BASE} onClick={(e) => { if (plainClick(e)) close(); }}>Finistère</a>
-            {crumbGp && <><Icon name="chevron" size={12} stroke={2.6} /><a href={`${BASE}pays/${crumbGp.id}/`} onClick={(e) => { if (plainClick(e)) openExplorer(crumbGp.pays.find((r) => r.ids.length) || crumbRegion); }}>{crumbGp.label}</a></>}
-            {crumbRegion && <><Icon name="chevron" size={12} stroke={2.6} /><a href={`${BASE}pays/${crumbRegion.id}/`} onClick={(e) => { if (plainClick(e)) openExplorer(crumbRegion); }}>{crumbRegion.label}</a></>}
+            <a href={BASE} onClick={(e) => { if (plainClick(e)) close(); }}><Icon name="map" size={14} /> Carte</a>
             <Icon name="chevron" size={12} stroke={2.6} /><span aria-current="page">{place.shortTitle}</span>
           </nav>
-        ) : (
+        ) : null}
+        top={desktop ? null : (
           // Mobile : barre GuideMe en haut de la fiche (logo, Explorer, compte), qui défile avec la page
           <header className="topbar topbar--fiche" onClickCapture={logoToMap}>
             <Brand />

@@ -839,6 +839,7 @@
     z-index: 30;
     gap: var(--sp-8);
     animation: ficheBarGrow .38s cubic-bezier(.32,.72,0,1);
+    transform: translateY(calc(var(--fiche-off, 0px) * -1));
   }
   .fiche-bar .progress {
     margin-left: var(--sp-8);

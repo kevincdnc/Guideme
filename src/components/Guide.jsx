@@ -45,7 +45,7 @@ export default function Guide(props) {
   return <GuideBody {...props} place={loaded} />;
 }
 
-function GuideBody({ place, onClose, variant = 'panel', full = false, top = null, onMap, onMapRegion }) {
+function GuideBody({ place, onClose, variant = 'panel', full = false, top = null, heroTop = null, onMap, onMapRegion }) {
   const anecdoteSections = place.sections.filter((s) => s.anecdotes && !s.paragraphs);
   // Récit : 1re partie = L'essentiel ; parties « fold » = Pour aller plus loin (repliées)
   const storyParts = place.sections.filter((s) => s.paragraphs?.length);
@@ -296,6 +296,7 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
       <div className="guide-scroll" ref={scroller}>
         {top}
         <header className="hero-strip" ref={heroRef}>
+          {heroTop}
           {allImages.length ? (
             <div className="hero-strip-track" ref={stripRef} onScroll={updateStrip}>
               {allImages.map((m, i) => (
