@@ -6,9 +6,9 @@
 
 /* ── Rôles des couleurs dans le Studio (alias de tokens) ── */
 .st {
-  --st-bg: var(--g-900);
-  --st-raise: color-mix(in srgb, var(--g-800) 55%, var(--g-900));
-  --st-raise-2: var(--g-800);
+  --st-bg: var(--g-800);
+  --st-raise: color-mix(in srgb, var(--g-700) 40%, var(--g-800));
+  --st-raise-2: color-mix(in srgb, var(--g-700) 70%, var(--g-800));
   --st-hover: var(--white-a8);
   --st-line: var(--white-a8);
   --st-line-2: var(--white-a15);
@@ -23,9 +23,36 @@
   --st-info: var(--blue-500);
   color-scheme: dark;
 }
+/* Édition d'une fiche : thème clair (mêmes rôles, valeurs claires). La navigation et les autres pages restent sombres. */
+.st .st-editor {
+  --st-bg: var(--g-0);
+  --st-raise: var(--g-0);
+  --st-raise-2: var(--g-100);
+  --st-hover: var(--ink-a4);
+  --st-line: var(--line);
+  --st-line-2: var(--line-2);
+  --st-text: var(--g-900);
+  --st-text-2: var(--g-700);
+  --st-muted: var(--g-500);
+  --st-faint: var(--g-400);
+  --st-accent: var(--y-700);
+  --st-ok: var(--green-700);
+  --st-wait: var(--y-700);
+  --st-ko: var(--red-700);
+  --st-info: var(--blue-600);
+  color-scheme: light;
+  background: var(--g-50);
+  color: var(--st-text);
+}
+.st-editor .st-btn--primary { background: var(--y-500); }
+.st-editor .st-banner--ok { border-color: var(--green-100); background: var(--green-50); color: var(--green-700); }
+.st-editor .st-banner--err { border-color: var(--red-200); background: var(--red-50); color: var(--red-700); }
+.st-editor .st-enrich-blocs span.is-full { background: var(--y-100); color: var(--y-900); }
+.st-editor .st-ph-rights { outline-color: var(--g-0); }
+.st-editor .st-ph.is-over { outline-color: var(--g-900); }
 
 * { box-sizing: border-box; }
-html, body { margin: 0; height: 100%; background: var(--g-900); }
+html, body { margin: 0; height: 100%; background: var(--g-800); }
 body { color: var(--g-0); font: var(--fw-regular) var(--fs-base) / var(--lh-normal) var(--font); -webkit-font-smoothing: antialiased; }
 button, input, textarea, select { font: inherit; color: inherit; }
 button { cursor: pointer; background: none; border: 0; padding: 0; }
@@ -73,7 +100,7 @@ code { font-family: var(--font); }
   width: 100%; min-height: 36px; padding: var(--sp-8) var(--sp-12); border: 1px solid var(--st-line-2); border-radius: var(--r-sm); background: var(--st-bg); color: var(--st-text); outline: 0; font-size: var(--fs-md); transition: border-color .15s, box-shadow .15s;
 }
 .st-input::placeholder, .st-field input::placeholder, .st-search::placeholder { color: var(--st-faint); }
-.st-input:focus, .st-field input:focus, .st-field textarea:focus, .st-field select:focus, .st-search:focus, .st-modal-box input:focus { border-color: var(--st-accent); outline: 3px solid var(--white-a8); }
+.st-input:focus, .st-field input:focus, .st-field textarea:focus, .st-field select:focus, .st-search:focus, .st-modal-box input:focus { border-color: var(--st-accent); outline: 3px solid var(--st-hover); }
 .st-field select option { background: var(--g-800); color: var(--g-0); }
 .st-tag { display: inline-flex; align-items: center; height: 24px; padding: 0 var(--sp-8); border-radius: var(--r-round); border: 1px solid var(--st-line-2); color: var(--st-text-2); font-size: var(--fs-xs); font-weight: var(--fw-semibold); white-space: nowrap; vertical-align: middle; }
 .st-tag--y { border-color: var(--y-700); background: var(--y-900); color: var(--y-200); }
@@ -213,7 +240,7 @@ h1 .st-tag { margin-left: var(--sp-12); }
 .st-chips { display: flex; flex-wrap: wrap; gap: var(--sp-6); }
 .st-chips button { height: 32px; padding: 0 var(--sp-12); border-radius: var(--r-sm); border: 1px solid var(--st-line-2); color: var(--st-text-2); font-size: var(--fs-md); font-weight: var(--fw-medium); }
 .st-chips button:hover { background: var(--st-hover); }
-.st-chips button.is-on { background: var(--st-text); border-color: var(--st-text); color: var(--g-900); }
+.st-chips button.is-on { background: var(--st-text); border-color: var(--st-text); color: var(--st-bg); }
 .st-checks { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--sp-6); }
 .st-checks li { padding: var(--sp-2) var(--sp-8); border-radius: var(--r-round); background: var(--st-hover); font-size: var(--fs-sm); font-weight: var(--fw-semibold); }
 .st-checks .ok { color: var(--st-ok); }
