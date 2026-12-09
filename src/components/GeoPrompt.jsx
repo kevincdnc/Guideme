@@ -64,7 +64,7 @@ export default function GeoPrompt({ score = null, denied = false, onAccept, onCl
         </div>
         <div className="geo-pop-foot">
           <VsBar flags l={score?.leon || 0} r={score?.cornouaille || 0} />
-          <p><b>Léon ou Cornouaille&nbsp;?</b> Marque un point pour ton camp.</p>
+          <p><b>Léon ou Cornouaille&nbsp;?</b><br />Marque un point pour ta team.</p>
         </div>
       </div>
     </>
