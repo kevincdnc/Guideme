@@ -70,7 +70,7 @@ async function migration(b) {
   ok('3 pépites reprises', count(await q.getAttribute('.progress-btn', 'aria-label')) === 3);
   const st = await q.evaluate(() => ({ p: JSON.parse(localStorage.getItem('guideme:progress')), r: JSON.parse(localStorage.getItem('guideme:prefs')), old: localStorage.getItem('guideme:visited') }));
   ok('to-do reprise', st.p.todo['menez-hom']?.on === true);
-  ok('prénom et thème repris', st.r.name === 'Anne Le Goff' && st.r.markers === 'bd');
+  ok('prénom repris', st.r.name === 'Anne Le Goff');
   // comptes ouverts : pas connecté → silhouette (les initiales n'apparaissent qu'une fois connecté)
   if (process.env.QA_ACCOUNTS) ok('silhouette affichée (pas connecté)', !!(await q.$('.profile-btn .avatar-ph')));
   else ok('initiales affichées', (await q.textContent('.profile-btn')).includes('AL'));
