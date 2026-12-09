@@ -31,8 +31,11 @@ const BASE = process.env.QA_URL || 'http://localhost:4179/Guideme/';
     if (label === 'ordinateur') console.log('lecteurs vidéo trouvés :', frames.length);
     const img = q.locator('.guide img').first();
     if (await img.count()) { await img.click({ force: true }).catch(() => {}); await q.waitForTimeout(800); }
+    // le défilement a lancé la création de la carte (ordinateur, premier geste) : on la laisse finir,
+    // le rendu logiciel des machines d'intégration bloque la page plusieurs secondes
+    await q.waitForFunction(() => window.__gmMapReady, null, { timeout: 60000 }).catch(() => {});
     // page fiche prérendue (référencement)
-    await q.goto(`${BASE}lieu/phare-ar-men/`);
+    await q.goto(`${BASE}lieu/phare-ar-men/`, { timeout: 60000 });
     await q.waitForTimeout(2500);
     await c.close();
   }
