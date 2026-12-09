@@ -17,6 +17,7 @@ import { sectionImages, imagePool } from '../lib/sectionImages.js';
 // Onglets App : chargés à la demande (ils embarquent le client Supabase)
 const AppStats = lazy(() => import('./AppStats.jsx'));
 const AppAccounts = lazy(() => import('./AppAccounts.jsx'));
+const AppLeaderboard = lazy(() => import('./AppLeaderboard.jsx'));
 const AppConfig = lazy(() => import('./AppConfig.jsx'));
 
 const BASE = import.meta.env.BASE_URL;
@@ -33,6 +34,7 @@ const NAV = [
   ] },
   { title: 'App', items: [
     ['app-stats', 'Statistiques', 'M3 17l6-6 4 4 8-8M15 7h6v6'],
+    ['app-leaderboard', 'Classement', 'M8 21h8M12 17v4M7 4h10v5a5 5 0 01-10 0V4zM7 6H4v2a3 3 0 003 3M17 6h3v2a3 3 0 01-3 3'],
     ['app-accounts', 'Comptes et e-mails', 'M16 19v-1a4 4 0 00-4-4H7a4 4 0 00-4 4v1M9.5 10a3.5 3.5 0 100-7 3.5 3.5 0 000 7zM21 19v-1a4 4 0 00-3-3.9M16 3.1a3.5 3.5 0 010 6.8'],
     ['app-config', 'Configuration', 'M12 15a3 3 0 100-6 3 3 0 000 6zM19.4 15a1.7 1.7 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.8-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1.1-1.5 1.7 1.7 0 00-1.8.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.8 1.7 1.7 0 00-1.5-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.5-1.1 1.7 1.7 0 00-.3-1.8l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.8.3H9a1.7 1.7 0 001-1.5V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.8-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.8V9a1.7 1.7 0 001.5 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z'],
   ] },
@@ -127,6 +129,7 @@ function Studio() {
         {tab === 'stats' && <Stats />}
         {tab === 'app-stats' && <Suspense fallback={page}><AppStats /></Suspense>}
         {tab === 'app-accounts' && <Suspense fallback={page}><AppAccounts /></Suspense>}
+        {tab === 'app-leaderboard' && <Suspense fallback={page}><AppLeaderboard /></Suspense>}
         {tab === 'app-config' && <Suspense fallback={page}><AppConfig /></Suspense>}
       </main>
     </div>

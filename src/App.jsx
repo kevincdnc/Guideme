@@ -75,9 +75,12 @@ export default function App() {
   // Arrivée sur une fiche depuis un mobile : la carte, cachée derrière la fiche, n'est créée
   // qu'au retour vers la carte (affichage de la fiche plus rapide, moins de calcul au chargement)
   // Perfs : la carte (lourde) n'est jamais créée avant le premier affichage de la page.
-  //  - accueil : juste après le premier rendu (la liste s'affiche d'abord) ;
+  //  - accueil, ordinateur : au premier geste du visiteur (l'aperçu image de la carte est affiché en attendant) ;
+  //  - accueil, téléphone : 1 s après l'ouverture ou au premier geste ;
   //  - arrivée sur une fiche, sur ordinateur : au premier geste du visiteur (la fiche d'abord, voir plus bas).
-  const [mapOn, setMapOn] = useState(false);
+  const [mapOn, setMapOnState] = useState(false);
+  // (mapWanted : l'écran de chargement n'attend la carte que si elle a été demandée)
+  const setMapOn = useCallback((v) => { if (v) setApp({ mapWanted: true }); setMapOnState(v); }, []);
   // la vraie carte prête : l'aperçu s'efface en fondu puis disparaît
   const [mapReady, setMapReady] = useState(false);
   const [previewGone, setPreviewGone] = useState(false);
@@ -87,7 +90,16 @@ export default function App() {
     return () => { off(); clearTimeout(t); };
   }, []);
   useEffect(() => {
-    if (!LANDED_ON_PLACE && window.matchMedia('(min-width: 900px)').matches) { const r = requestAnimationFrame(() => requestAnimationFrame(() => setMapOn(true))); return () => cancelAnimationFrame(r); }
+    // Ordinateur, accueil : l'aperçu image de la carte s'affiche tout de suite ; la vraie carte (lourde à dessiner)
+    // se crée au premier geste du visiteur (souris, molette, clavier…), qui arrive en pratique dès l'ouverture
+    if (!LANDED_ON_PLACE && window.matchMedia('(min-width: 900px)').matches) {
+      // (sans aperçu image, réglage « repères classiques » : la carte se crée tout de suite, comme avant)
+      if (markerSize !== 'bd') { const r = requestAnimationFrame(() => requestAnimationFrame(() => setMapOn(true))); return () => cancelAnimationFrame(r); }
+      const evs = ['pointermove', 'pointerdown', 'wheel', 'keydown', 'touchstart'];
+      const on = () => { evs.forEach((e) => window.removeEventListener(e, on, true)); setMapOn(true); };
+      evs.forEach((e) => window.addEventListener(e, on, { capture: true, passive: true }));
+      return () => evs.forEach((e) => window.removeEventListener(e, on, true));
+    }
     if (!LANDED_ON_PLACE) {
       // téléphone : l'aperçu image suffit au premier affichage ; la vraie carte se prépare en arrière-plan
       // 1 s après l'ouverture (navigateur au repos), ou tout de suite au premier geste
@@ -108,7 +120,7 @@ export default function App() {
     const on = () => { evs.forEach((e) => window.removeEventListener(e, on, true)); t = setTimeout(() => idle(() => setMapOn(true), { timeout: 2000 }), 300); };
     evs.forEach((e) => window.addEventListener(e, on, { capture: true, passive: true }));
     return () => { clearTimeout(t); evs.forEach((e) => window.removeEventListener(e, on, true)); };
-  }, []);
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
   const mapRef = useRef(null);
   const railRef = useRef(null);
   const railWrapRef = useRef(null);
@@ -129,7 +141,7 @@ export default function App() {
   const place = route ? getPlace(route) : null;
   // retour à la carte après une fiche ouverte au chargement (mobile) : on crée la carte à ce moment-là
   const hadPlace = useRef(!!place);
-  useEffect(() => { if (!place && hadPlace.current) setMapOn(true); hadPlace.current = !!place; }, [place]);
+  useEffect(() => { if (!place && hadPlace.current) setMapOn(true); hadPlace.current = !!place; }, [place, setMapOn]);
   // La fiche (et le contenu complet des lieux) se télécharge en arrière-plan, une fois l'accueil affiché :
   // l'ouverture d'une fiche reste instantanée sans alourdir le premier chargement
   useEffect(() => {

@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import logoSvg from '../assets/logo-guideme.svg?raw';
 import { DEFS, BACK, GLASS, BEAM_L, FLARE } from './brandAnim.js';
 import '../brand-anim.css';
-import { setApp, when } from '../state/index.js';
+import { app, setApp, when } from '../state/index.js';
 
 const BASE = import.meta.env.BASE_URL;
 
@@ -93,7 +93,8 @@ export function BrandLoader() {
       closed = true; setState('out'); setApp({ loaderDone: true }); // l'ouverture de la carte part avec le fondu
       timers.push(setTimeout(() => setState('off'), 500));
     };
-    const maybe = () => { if (turned && ready) close(); };
+    // carte pas encore demandée (elle se crée au premier geste) : l'aperçu image de la carte prend le relais
+    const maybe = () => { if (turned && (ready || !app.get().mapWanted)) close(); };
     const offReady = when('mapReady', () => { ready = true; maybe(); });
     const start = () => { if (started) return; started = true; setPlay(true); timers.push(setTimeout(() => { turned = true; maybe(); }, 1100)); };
     new Image().src = `${BASE}map-preview.webp`; // illustration de la popup d'accueil

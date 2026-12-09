@@ -5,7 +5,7 @@ import { createStore, useStore } from './store.js';
 //   loaderDone : l'écran de chargement (phare) a disparu ; mapReady : la carte est prête ;
 //   welcomeOpen : la popup d'accueil est ouverte ; geo : { on, denied } ;
 //   terrHover : la souris survole les territoires de la pop-over ; closePops : demande de fermer les bulles de la carte.
-export const app = createStore({ loaderDone: false, mapReady: false, welcomeOpen: false, geo: { on: false, denied: false }, terrHover: false, closePops: 0 });
+export const app = createStore({ loaderDone: false, mapWanted: false, mapReady: false, welcomeOpen: false, geo: { on: false, denied: false }, terrHover: false, closePops: 0 });
 
 export const setApp = (patch) => app.set(patch);
 export const useApp = (k) => useStore(app, (s) => s[k]);
