@@ -482,7 +482,7 @@ export default function Guide({ place: lite, onClose, variant = 'panel' }) {
               ))}
             </ul>
             <p>Images et vidéos : Wikimedia Commons, auteurs et licences indiqués sous chaque média (touchez une image pour voir le lien).</p>
-            <p className="sources-contact">Une information inexacte ou incomplète ? Écris-nous à <a href="mailto:support@guideme.bzh">support@guideme.bzh</a>.</p>
+            <p className="sources-contact">Une information inexacte ou incomplète ? Écris-nous à <a href="mailto:contact@guideme.bzh">contact@guideme.bzh</a>.</p>
           </Fold>
         </section>
 
