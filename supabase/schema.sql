@@ -209,3 +209,6 @@ begin
 end $$;
 revoke all on function public.admin_health() from public, anon;
 grant execute on function public.admin_health() to authenticated;
+
+-- Recharge le cache de l'API Supabase : les nouvelles fonctions sont visibles tout de suite.
+notify pgrst, 'reload schema';
