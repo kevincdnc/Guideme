@@ -124,7 +124,7 @@
   background: var(--blue-500);
 }
 .share-ico--save {
-  color: var(--g-0);
+  color: var(--on-dark);
   background: var(--g-900);
 }
 .share-msg {
@@ -234,7 +234,7 @@
     width: 16px;
     height: 16px;
     flex: 0 0 16px;
-    color: var(--g-0);
+    color: var(--on-dark);
   }
 }
 .gm-pop-medals svg {
@@ -326,7 +326,7 @@
   background: var(--g-900);
   border: 1px solid var(--white-a8);
   box-shadow: var(--shadow-lg);
-  color: var(--g-0);
+  color: var(--on-dark);
   animation: geoIn .35s cubic-bezier(.2,.9,.3,1.2) both;
 }
 .geo-ill {
@@ -551,7 +551,7 @@
   color: var(--white-a60);
 }
 .auth .geo-body p b {
-  color: var(--g-0);
+  color: var(--on-dark);
   font-weight: var(--fw-semibold);
 }
 @media (max-width: 899px) {
@@ -642,7 +642,7 @@
   text-align: center;
 }
 .auth-privacy a {
-  color: var(--g-0);
+  color: var(--on-dark);
   font-weight: var(--fw-semibold);
   text-decoration: none;
 }
@@ -721,7 +721,7 @@
   border-radius: var(--tag-r);
   border: 1px solid var(--white-a15);
   background: var(--white-a8);
-  color: var(--g-0);
+  color: var(--on-dark);
   font: var(--fw-medium) var(--fs-base) var(--font);
   outline: none;
 }
@@ -780,7 +780,7 @@
 }
 .auth-guest:hover,
 .auth-links button:not(:disabled):hover {
-  color: var(--g-0);
+  color: var(--on-dark);
 }
 
 /* ── Animations ── */

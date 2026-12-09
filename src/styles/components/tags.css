@@ -46,12 +46,12 @@
   border-color: var(--ink-a25);
 }
 .tag.is-active svg {
-  color: var(--g-0);
+  color: var(--on-dark);
 }
 .sidebar .tag.is-active {
   background: var(--g-900) !important;
   border-color: var(--g-900) !important;
-  color: var(--g-0);
+  color: var(--on-dark);
 }
 .tag.tag--zone {
   display: inline-flex;
@@ -91,7 +91,7 @@
 }
 .tag.tag--sm.is-active em {
   background: var(--white-a15) !important;
-  color: var(--g-0) !important;
+  color: var(--on-dark) !important;
 }
 .tag.tag--sm .tag-zone-flag {
   width: 22px !important;
@@ -315,7 +315,7 @@
   padding: var(--sp-4) var(--sp-8);
   border-radius: var(--r-sm);
   background: var(--g-900) !important;
-  color: var(--g-0) !important;
+  color: var(--on-dark) !important;
   font-family: var(--font-brand) !important;
   font-weight: var(--fw-regular) !important;
   letter-spacing: var(--ls-wide);
@@ -327,7 +327,7 @@
   top: 8px;
   box-shadow: var(--shadow-md);
   background: var(--g-900) !important;
-  color: var(--g-0) !important;
+  color: var(--on-dark) !important;
   font-family: var(--font-brand) !important;
   font-weight: var(--fw-regular) !important;
   letter-spacing: var(--ls-wide);
@@ -394,7 +394,7 @@
 .tag.is-active {
   background: var(--g-900) !important;
   border-color: var(--g-900) !important;
-  color: var(--g-0);
+  color: var(--on-dark);
 }
 
 /* ── .profile (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
@@ -532,7 +532,7 @@ svg.type-icon {
   padding: var(--sp-12) var(--sp-12);
   border-radius: var(--r-md);
   background: var(--g-900);
-  color: var(--g-0);
+  color: var(--on-dark);
   text-align: left;
   box-shadow: var(--shadow-lg);
   pointer-events: none;
@@ -579,7 +579,7 @@ svg.type-icon {
   padding: var(--sp-8) var(--sp-12);
   border-radius: var(--r-md);
   background: var(--g-900);
-  color: var(--g-0);
+  color: var(--on-dark);
   text-align: left;
   white-space: nowrap;
   box-shadow: var(--shadow-lg);

@@ -85,7 +85,7 @@ h4 {
   border-color: var(--y-100);
 }
 .seg button.is-on em {
-  color: var(--g-0);
+  color: var(--on-dark);
   background: var(--g-900);
 }
 .practical--compact li.is-warn svg {
@@ -94,7 +94,7 @@ h4 {
 .media-tabs button.is-on {
   background: var(--ink);
   border-color: var(--ink);
-  color: var(--g-0);
+  color: var(--on-dark);
 }
 .media-tabs button.is-on em {
   color: var(--white-a60);
@@ -154,7 +154,7 @@ h4 {
   }
   .terr-col-list button.is-on {
     background: var(--white-a15);
-    color: var(--g-0) !important;
+    color: var(--on-dark) !important;
   }
   .pm-types li.is-on button {
     background: var(--white-a15) !important;

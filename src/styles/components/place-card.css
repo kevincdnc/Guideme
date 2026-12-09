@@ -114,7 +114,7 @@
 }
 /* sur fond sombre (carte des repères) : blancs, jaunes au survol */
 .guide .tlx-card .place-link {
-  color: var(--g-0) !important;
+  color: var(--on-dark) !important;
   border-bottom-color: var(--white-a30);
 }
 .guide .tlx-card .place-link:hover {

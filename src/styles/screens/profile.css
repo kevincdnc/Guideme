@@ -30,7 +30,7 @@
   max-height: calc(100vh - 110px);
   overflow-y: auto;
   background: var(--g-900);
-  color: var(--g-0);
+  color: var(--on-dark);
   border-color: var(--g-900);
   box-shadow: var(--shadow-lg);
   border-radius: var(--r-md);
@@ -89,7 +89,7 @@
 }
 .profile-btn:hover,
 .profile-btn.is-open {
-  color: var(--g-0);
+  color: var(--on-dark);
   background: var(--white-a8);
 }
 .profile-initials {
@@ -118,7 +118,7 @@
   display: grid;
   place-items: center;
   background: var(--g-900);
-  color: var(--g-0);
+  color: var(--on-dark);
   font-family: var(--font-title);
   font-weight: var(--fw-bold);
   font-size: var(--fs-lg);
@@ -212,7 +212,7 @@
   color: var(--white-a60);
 }
 .profile-menu .profile-item {
-  color: var(--g-0);
+  color: var(--on-dark);
 }
 .profile-menu .profile-item:hover,
 .profile-menu .profile-remove:hover,
@@ -240,7 +240,7 @@
   text-align: left;
 }
 .profile-logout:hover {
-  color: var(--g-0);
+  color: var(--on-dark);
 }
 .profile-menu .profile-title--done svg {
   color: var(--green-400);
@@ -367,7 +367,7 @@
   display: block;
 }
 .profile-avatar .avatar-ph {
-  color: var(--g-0);
+  color: var(--on-dark);
 }
 .profile-btn .avatar-ph {
   color: var(--g-500);

@@ -79,6 +79,9 @@
   --g-700: #403e3a;
   --g-800: #262522;
   --g-900: #111111;
+  /* texte et icônes posés sur fond sombre (pop-ups, barre noire, étiquettes de la carte…) : blanc cassé chaud, moins éblouissant
+     que le blanc pur ; le logo et le texte sur fond coloré (vert, jaune, bleu) ou sur photo restent en --g-0 */
+  --on-dark: var(--g-100);
   --y-50: #fff8e0;
   --y-100: #ffefb8;
   --y-200: #ffe28a;

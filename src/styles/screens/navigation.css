@@ -148,7 +148,7 @@
   pointer-events: none;
   font-family: var(--font);
   background: var(--g-900) !important;
-  color: var(--g-0) !important;
+  color: var(--on-dark) !important;
   border: 1px solid var(--white-a15);
   box-shadow: var(--shadow-lg) !important;
   z-index: 60;
@@ -266,7 +266,7 @@
   padding: var(--sp-8) var(--sp-12);
   border-radius: var(--r-sm);
   background: var(--ink);
-  color: var(--g-0);
+  color: var(--on-dark);
   font-size: var(--fs-md);
   font-weight: var(--fw-semibold);
   box-shadow: var(--shadow-lg);
@@ -442,7 +442,7 @@
   max-width: 260px;
   padding: var(--sp-8) var(--sp-12);
   background: var(--g-900);
-  color: var(--g-0);
+  color: var(--on-dark);
   font: var(--fw-semibold) var(--fs-md)/var(--lh-snug) var(--font);
   text-align: center;
   box-shadow: var(--shadow-lg);
@@ -566,7 +566,7 @@
     border: 2px solid var(--g-0);
     font: var(--fw-bold) var(--fs-sm) var(--font) !important;
     background: var(--g-900) !important;
-    color: var(--g-0) !important;
+    color: var(--on-dark) !important;
   }
 }
 /* ── .pm-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
@@ -587,7 +587,7 @@
 /* Pastille du nombre de filtres (bouton Filtrer, web et mobile) : rond parfait, chiffre centré avec de l'air autour (1 à 6) */
 .sheet-filter-n {
   background: var(--g-900) !important;
-  color: var(--g-0) !important;
+  color: var(--on-dark) !important;
   width: 24px !important;
   min-width: 0 !important;
   height: 24px !important;
@@ -629,7 +629,7 @@
 }
 .side-filter .sheet-filter-n {
   background: var(--g-900) !important;
-  color: var(--g-0) !important;
+  color: var(--on-dark) !important;
   width: 24px !important;
   min-width: 0;
   height: 24px !important;
@@ -654,7 +654,7 @@
   align-items: center;
   max-width: calc(100vw - 32px);
   background: var(--g-900);
-  color: var(--g-0);
+  color: var(--on-dark);
   box-shadow: var(--shadow-lg);
   animation: cheerIn 3.8s cubic-bezier(.32,.72,0,1) both;
   pointer-events: none;

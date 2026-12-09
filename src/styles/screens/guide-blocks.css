@@ -378,7 +378,7 @@
   width: 230px;
   padding: var(--sp-12) var(--sp-12);
   background: var(--g-900);
-  color: var(--g-0);
+  color: var(--on-dark);
   font: var(--fw-medium) var(--fs-md)/var(--lh-normal) var(--font);
   font-style: normal;
   text-align: left;
@@ -987,7 +987,7 @@
     padding: 0 var(--sp-6) !important;
     border-radius: var(--r-sm) !important;
     background: var(--ink-a85) !important;
-    color: var(--g-0) !important;
+    color: var(--on-dark) !important;
     text-transform: none !important;
     letter-spacing: 0;
     transition: gap .2s ease;
@@ -1173,7 +1173,7 @@
   align-items: center;
   justify-content: center;
   gap: var(--sp-8);
-  color: var(--g-0);
+  color: var(--on-dark);
   font-weight: var(--fw-bold);
   font-size: var(--fs-lg);
   border-radius: var(--r-sm) !important;
@@ -2376,7 +2376,7 @@
   border-radius: var(--r-round);
   border: 0;
   background: var(--g-900);
-  color: var(--g-0);
+  color: var(--on-dark);
   font-size: var(--fs-base);
   font-weight: var(--fw-semibold);
   box-shadow: var(--shadow-lg);
@@ -2733,7 +2733,7 @@
 .tlx-info:hover,
 .tlx-more.is-open .tlx-info {
   background: var(--g-900);
-  color: var(--g-0);
+  color: var(--on-dark);
 }
 .tlx-pop {
   margin-top: var(--sp-12);
@@ -2990,7 +2990,7 @@
   padding: 0 var(--sp-12);
   border-radius: var(--r-sm);
   background: var(--g-900);
-  color: var(--g-0);
+  color: var(--on-dark);
   font-size: var(--fs-sm);
   font-weight: var(--fw-semibold);
   white-space: nowrap;

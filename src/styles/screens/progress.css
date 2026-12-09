@@ -59,7 +59,7 @@
   border: 1px solid var(--line);
   animation: fade .15s ease;
   background: var(--g-900);
-  color: var(--g-0);
+  color: var(--on-dark);
   border-color: var(--g-900);
   box-shadow: var(--shadow-lg);
   padding: var(--sp-20);
@@ -85,7 +85,7 @@
   font-size: var(--fs-2xl);
   line-height: var(--lh-tight);
   letter-spacing: var(--ls-tight);
-  color: var(--g-0);
+  color: var(--on-dark);
   grid-column: 1;
   text-align: left;
 }
@@ -121,7 +121,7 @@
   border-top: 1px solid var(--line);
   font-size: var(--fs-base);
   font-weight: var(--fw-semibold);
-  color: var(--g-0);
+  color: var(--on-dark);
   border-top-color: var(--white-a15);
 }
 .progress-bar {
@@ -217,7 +217,7 @@
 }
 .progress-cats b {
   font-size: var(--fs-sm);
-  color: var(--g-0);
+  color: var(--on-dark);
 }
 .progress-menu .progress-cats {
   display: grid;
@@ -271,7 +271,7 @@
   font-family: var(--font-brand) !important;
   font-weight: var(--fw-regular) !important;
   letter-spacing: 0;
-  color: var(--g-0);
+  color: var(--on-dark);
   line-height: var(--lh-none);
   text-shadow: 0 1px 2px var(--ink-a25);
   font-size: var(--fs-base) !important;
@@ -291,7 +291,7 @@
   font-family: var(--font-brand);
   font-weight: var(--fw-regular);
   letter-spacing: 0;
-  color: var(--g-0);
+  color: var(--on-dark);
   font-size: var(--fs-md) !important;
   -webkit-text-stroke: .45px currentColor;
   paint-order: stroke fill;
@@ -504,7 +504,7 @@
   .pm-game .pm-links .progress-account {
     height: 36px !important;
     padding: 0 var(--sp-12);
-    color: var(--g-0);
+    color: var(--on-dark);
     font-size: var(--fs-md);
     white-space: nowrap;
     display: inline-flex;
@@ -657,7 +657,7 @@
   font-size: var(--fs-sm);
   font-weight: var(--fw-semibold);
   line-height: var(--lh-tight);
-  color: var(--g-0);
+  color: var(--on-dark);
 }
 .terr-grid li:has(.is-soon) strong {
   color: var(--white-a30);
@@ -985,7 +985,7 @@
     text-align: left;
     padding: var(--sp-12) !important;
     border-radius: var(--r-md) !important;
-    color: var(--g-0);
+    color: var(--on-dark);
     position: relative;
     background: var(--g-800) !important;
     border: 0 !important;
@@ -1129,7 +1129,7 @@
   position: relative;
   display: grid;
   place-items: center;
-  color: var(--g-0);
+  color: var(--on-dark);
 }
 @media (max-width: 899px) {
   /* Popup de progression (mobile) : croix plus grande et plus haut (zone tactile de 40 px, sans fond),
@@ -1195,7 +1195,7 @@
   .pm-title {
     flex: 1;
     font: var(--fw-bold) var(--fs-base) var(--font);
-    color: var(--g-0);
+    color: var(--on-dark);
     display: flex;
     align-items: center;
     gap: var(--sp-8);
@@ -1241,7 +1241,7 @@
   }
   .pm-hero .pm-ring-in b {
     font: var(--fw-regular) var(--fs-4xl) var(--font-brand);
-    color: var(--g-0);
+    color: var(--on-dark);
     font-size: var(--fs-lg) !important;
   }
   .pm-hero .pm-ring-in small {
@@ -1250,7 +1250,7 @@
   }
   .pm-hero-txt strong {
     font: var(--fw-bold) var(--fs-xl)/var(--lh-tight) var(--font-title);
-    color: var(--g-0);
+    color: var(--on-dark);
     font-size: var(--fs-lg);
     display: flex;
     align-items: center;
@@ -1272,7 +1272,7 @@
     margin-top: auto;
   }
   .progress-cats--rings .pm-ring-in svg {
-    color: var(--g-0);
+    color: var(--on-dark);
   }
   .progress-cats--rings .pm-ring-label {
     font-size: var(--fs-sm);
@@ -1318,7 +1318,7 @@
     width: 100%;
     border: 0;
     border-radius: var(--r-md);
-    color: var(--g-0) !important;
+    color: var(--on-dark) !important;
     display: flex !important;
     flex-direction: column;
     align-items: center;
@@ -1384,7 +1384,7 @@
   }
   .pm-game .pm-links .pm-link-want {
     background: var(--white-a15) !important;
-    color: var(--g-0);
+    color: var(--on-dark);
   }
   .pm-close svg {
     width: 20px !important;
@@ -1401,7 +1401,7 @@
   .progress-cats--rings .pm-ring-in svg {
     display: block;
     margin: 0;
-    color: var(--g-0);
+    color: var(--on-dark);
   }
   .progress-cats--rings .pm-ring-label {
     font-size: var(--fs-sm);
@@ -1410,7 +1410,7 @@
     line-height: var(--lh-tight);
   }
   .progress-cats--rings li:hover .pm-ring-label {
-    color: var(--g-0);
+    color: var(--on-dark);
   }
 }
 
@@ -1539,7 +1539,7 @@
   padding: var(--sp-12);
   border-radius: var(--r-sm);
   background: var(--white-a8);
-  color: var(--g-0) !important;
+  color: var(--on-dark) !important;
   font-size: var(--fs-md) !important;
 }
 

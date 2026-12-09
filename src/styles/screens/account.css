@@ -158,7 +158,7 @@
   padding: 0 var(--sp-16);
   border-radius: var(--tag-r);
   background: var(--g-900);
-  color: var(--g-0);
+  color: var(--on-dark);
   font-size: var(--tag-fs);
   font-weight: var(--fw-semibold);
 }
@@ -261,12 +261,12 @@
 /* 4 · à découvrir : noir et blanc, grisé, textes blancs */
 .acc-tile--rest {
   --t1: var(--g-500);
-  color: var(--g-0);
+  color: var(--on-dark);
   border-color: var(--blue-500);
 }
 .acc-tile--rest i {
   background: var(--white-a15);
-  color: var(--g-0);
+  color: var(--on-dark);
 }
 .acc-tile--rest small {
   color: var(--white-a85);
@@ -606,7 +606,7 @@
   font-size: var(--fs-4xl);
 }
 .acc-tile--rest b {
-  color: var(--g-0);
+  color: var(--on-dark);
 }
 .acc-count {
   white-space: nowrap;
@@ -1128,7 +1128,7 @@
   font-size: var(--fs-sm);
   font-weight: var(--fw-bold);
   line-height: var(--lh-tight);
-  color: var(--g-0) !important;
+  color: var(--on-dark) !important;
 }
 /* ── .progress (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
 .progress-count b {
@@ -1182,7 +1182,7 @@
 }
 /* ── .ptip (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
 .ptip b {
-  color: var(--g-0) !important;
+  color: var(--on-dark) !important;
   font-size: var(--fs-md);
   font-weight: var(--fw-bold);
   line-height: var(--lh-tight);
@@ -1293,7 +1293,7 @@
 }
 /* ── .wl-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
 .wl-lead b {
-  color: var(--g-0);
+  color: var(--on-dark);
   font-weight: var(--fw-bold);
 }
 .wl-steps i {
@@ -1313,11 +1313,11 @@
 }
 .wl-step-t b {
   font-weight: var(--fw-bold);
-  color: var(--g-0);
+  color: var(--on-dark);
 }
 /* Pop-up de bienvenue : phrase « Penn-ar-Bed » sur 2 lignes séparées de 8 px ; petites lignes sous les étapes */
 .wl-dare b {
-  color: var(--g-0);
+  color: var(--on-dark);
   font-weight: var(--fw-bold);
   display: block;
   margin-top: var(--sp-6);

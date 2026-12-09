@@ -18,7 +18,7 @@
 }
 .icon-btn--dark {
   background: var(--white-a15);
-  color: var(--g-0);
+  color: var(--on-dark);
   box-shadow: none;
 }
 .icon-btn--share svg {
@@ -112,7 +112,7 @@
 }
 .nav-chip.is-active {
   background: var(--g-900) !important;
-  color: var(--g-0);
+  color: var(--on-dark);
   border-color: var(--g-900);
 }
 /* Onglets de la fiche (Le récit, Dates clés…) : 38 px partout */
@@ -381,7 +381,7 @@
   padding: 0 var(--sp-16);
   border-radius: var(--r-sm);
   background: var(--g-800);
-  color: var(--g-0);
+  color: var(--on-dark);
   font-size: var(--fs-base);
   font-weight: var(--fw-semibold);
   transition: background .15s;

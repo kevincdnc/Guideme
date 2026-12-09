@@ -154,7 +154,7 @@
 }
 .tool-btn.is-open {
   background: var(--ink);
-  color: var(--g-0);
+  color: var(--on-dark);
   border-color: var(--ink);
 }
 .tool-group > .tool-btn {
@@ -175,7 +175,7 @@
 }
 .tool-group .tool-btn.is-open {
   background: var(--ink);
-  color: var(--g-0);
+  color: var(--on-dark);
 }
 .tool-group .tool-btn.is-open svg circle {
   fill: var(--ink);
@@ -354,7 +354,7 @@
 }
 .gm-marker.is-selected .gm-marker-label {
   background: var(--ink);
-  color: var(--g-0);
+  color: var(--on-dark);
 }
 /* De loin : simples pastilles colorées (vue d'ensemble du Finistère) */
 .map.z-far .gm-pin,
@@ -475,7 +475,7 @@
 }
 .gm-marker:hover .gm-marker-label {
   background: var(--ink);
-  color: var(--g-0);
+  color: var(--on-dark);
 }
 .gm-marker.is-visited .gm-marker-label {
   display: none;
@@ -1307,7 +1307,7 @@
 @media (hover: hover) {
   .gm-marker.is-available:hover .gm-marker-label {
     background: var(--g-900) !important;
-    color: var(--g-0) !important;
+    color: var(--on-dark) !important;
     box-shadow: var(--shadow-lg);
     flex-direction: column;
     align-items: stretch;
@@ -1354,7 +1354,7 @@
   .gm-pop-facts b {
     font-family: var(--font-title);
     font-weight: var(--fw-bold);
-    color: var(--g-0);
+    color: var(--on-dark);
     letter-spacing: var(--ls-snug);
   }
   .gm-marker.is-available:hover .gm-pop-actions {
@@ -1491,7 +1491,7 @@
     padding: 0 var(--sp-6) !important;
   }
   .map .gm-marker.is-available:hover .gm-pop-name {
-    color: var(--g-0) !important;
+    color: var(--on-dark) !important;
     font: var(--fw-bold) var(--fs-xl)/var(--lh-tight) var(--font-title) !important;
     margin: var(--sp-12) 0 0 !important;
     font-family: var(--font-title);
@@ -1589,13 +1589,13 @@
 /* Noms des lieux (zoom rapproché, toutes cartes) : étiquette noire, texte blanc */
 .map.z-labels .gm-marker:not(:hover) .gm-marker-label {
   background: var(--g-900) !important;
-  color: var(--g-0) !important;
+  color: var(--on-dark) !important;
   box-shadow: var(--shadow-md) !important;
 }
 .map .gm-marker.is-hinted:not(:hover) .gm-marker-label {
   display: inline-flex !important;
   background: var(--g-900) !important;
-  color: var(--g-0) !important;
+  color: var(--on-dark) !important;
   font-size: var(--fs-md) !important;
   line-height: var(--lh-tight) !important;
   padding: var(--sp-6) var(--sp-12) !important;
@@ -1623,7 +1623,7 @@
   }
   .map .gm-marker.is-available:hover .gm-pop-flag:hover {
     background: var(--white-a15) !important;
-    color: var(--g-0) !important;
+    color: var(--on-dark) !important;
   }
   .map .gm-marker.is-available:hover .gm-pop-flag svg {
     width: 17px;
@@ -1733,7 +1733,7 @@
 }
 .map[data-pop="white"] .gm-marker.is-available:hover .gm-pop-open {
   background: var(--g-900) !important;
-  color: var(--g-0) !important;
+  color: var(--on-dark) !important;
 }
 .map[data-pop="bd"] .gm-marker.is-available:hover .gm-pop-open {
   background: var(--y-300) !important;
@@ -1764,7 +1764,7 @@
   /* ===== Info-bulle noire : chiffres en blanc, plus d'air au-dessus du titre, photo avec 4 px de marge en plus ===== */
   .map:not([data-pop]) .gm-marker.is-available:hover .gm-pop-facts b,
   .map[data-pop^="t-"] .gm-marker.is-available:hover .gm-pop-facts b {
-    color: var(--g-0) !important;
+    color: var(--on-dark) !important;
   }
   .map .gm-marker.is-available:hover .gm-marker-label {
     padding: var(--sp-8) var(--sp-8) var(--sp-16) !important;
@@ -1985,7 +1985,7 @@
     align-items: center;
     max-width: calc(100vw - 32px);
     background: var(--g-900) !important;
-    color: var(--g-0) !important;
+    color: var(--on-dark) !important;
     white-space: normal;
     box-shadow: var(--shadow-lg) !important;
     font-family: var(--font) !important;
@@ -2026,7 +2026,7 @@
     line-height: var(--lh-tight);
     overflow: hidden;
     text-overflow: ellipsis;
-    color: var(--g-0);
+    color: var(--on-dark);
     min-width: 0;
     font-size: var(--fs-lg) !important;
     white-space: normal !important;
@@ -2079,7 +2079,7 @@
     place-items: center;
     border-radius: var(--r-sm);
     border: 1px solid var(--white-a15);
-    color: var(--g-0);
+    color: var(--on-dark);
     width: 36px;
     height: 36px;
     flex: none;

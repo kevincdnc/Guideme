@@ -11,7 +11,7 @@
   inset: 0;
   z-index: 50;
   background: var(--ink-a85);
-  color: var(--g-0);
+  color: var(--on-dark);
   display: flex;
   flex-direction: column;
   animation: fade .18s ease;
@@ -50,7 +50,7 @@
   display: grid;
   place-items: center;
   background: var(--white-a15);
-  color: var(--g-0);
+  color: var(--on-dark);
   border-radius: var(--r-sm) !important;
 }
 .lightbox-nav--prev {

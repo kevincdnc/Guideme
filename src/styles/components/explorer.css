@@ -14,7 +14,7 @@
 /* ── .xp ── */
 .xp {
   background: var(--g-900);
-  color: var(--g-0);
+  color: var(--on-dark);
   display: flex;
   flex-direction: column;
   overflow: hidden;
@@ -61,7 +61,7 @@
   border-radius: var(--r-sm);
   display: grid;
   place-items: center;
-  color: var(--g-0);
+  color: var(--on-dark);
   background: var(--white-a8);
 }
 .xp-close:hover {
@@ -90,7 +90,7 @@
   border: 0;
   outline: 0;
   background: none;
-  color: var(--g-0);
+  color: var(--on-dark);
   font: inherit;
   font-size: var(--fs-base);
 }
@@ -106,7 +106,7 @@
   border-radius: 50%;
   display: grid;
   place-items: center;
-  color: var(--g-0);
+  color: var(--on-dark);
   background: var(--white-a15);
 }
 .xp-label {
@@ -141,7 +141,7 @@
   gap: var(--sp-8);
   padding: var(--sp-6);
   border-radius: var(--r-sm);
-  color: var(--g-0);
+  color: var(--on-dark);
   text-align: left;
   font-size: var(--fs-base);
   font-weight: var(--fw-semibold);
@@ -215,7 +215,7 @@
   gap: var(--sp-12);
   padding: var(--sp-6);
   border-radius: var(--r-sm);
-  color: var(--g-0);
+  color: var(--on-dark);
   text-align: left;
   transition: background .15s;
 }
@@ -304,7 +304,7 @@
   border-radius: var(--tag-r);
   font-size: var(--tag-fs);
   font-weight: var(--fw-semibold);
-  color: var(--g-0);
+  color: var(--on-dark);
   background: var(--g-800);
 }
 .xp-chip small {

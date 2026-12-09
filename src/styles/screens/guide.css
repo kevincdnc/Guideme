@@ -417,7 +417,7 @@
   background: var(--ink-a60);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
-  color: var(--g-0);
+  color: var(--on-dark);
   opacity: 0;
   transform: translateY(4px);
   transition: opacity .2s, transform .2s;
@@ -433,7 +433,7 @@
   border-radius: 50%;
   border: 0;
   background: transparent;
-  color: var(--g-0);
+  color: var(--on-dark);
   display: grid;
   place-items: center;
   cursor: pointer;
@@ -1077,7 +1077,7 @@ details.sources[open] > summary {
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
   font-size: var(--fs-sm);
-  color: var(--g-0);
+  color: var(--on-dark);
 }
 .crumbs a {
   display: inline-flex;
@@ -1113,7 +1113,7 @@ details.sources[open] > summary {
   padding: 0 var(--sp-12);
   border-radius: var(--r-sm);
   background: var(--g-900);
-  color: var(--g-0);
+  color: var(--on-dark);
   font-size: var(--fs-sm);
   font-weight: var(--fw-semibold);
   box-shadow: var(--shadow-md);
@@ -1136,7 +1136,7 @@ details.sources[open] > summary {
   padding: var(--sp-12) var(--sp-16);
   border-radius: var(--r-sm);
   background: var(--g-900);
-  color: var(--g-0);
+  color: var(--on-dark);
   font-size: var(--fs-base);
   font-weight: var(--fw-bold);
   text-align: center;

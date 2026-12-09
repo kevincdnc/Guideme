@@ -144,7 +144,7 @@
     border: 0;
     border-radius: var(--r-md);
     background: var(--g-900);
-    color: var(--g-0);
+    color: var(--on-dark);
     font: var(--fw-bold) var(--fs-lg) var(--font);
   }
   .mf-cta:disabled {
@@ -372,7 +372,7 @@
     border: 0;
     border-radius: var(--r-md);
     background: var(--g-900);
-    color: var(--g-0);
+    color: var(--on-dark);
     font: var(--fw-bold) var(--fs-lg) var(--font);
     cursor: pointer;
     transition: background .15s, transform .15s;
