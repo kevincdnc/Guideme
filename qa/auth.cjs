@@ -1,7 +1,7 @@
 // Comptes (mode test ?dev=1, comptes simulés sur l'appareil) : connexion par code, prénom, fusion de la
 // progression, déconnexion ; sans mode test ni comptes configurés, l'avatar garde son menu habituel.
 const { devices } = require('playwright');
-const { launch } = require('./browser.cjs');
+const { launch, settle } = require('./browser.cjs');
 const URL = process.env.QA_URL || 'http://localhost:4179/Guideme/';
 const SHOT = process.env.QA_SHOTS; // dossier où enregistrer les captures des écrans de connexion
 (async () => {
@@ -13,7 +13,7 @@ const SHOT = process.env.QA_SHOTS; // dossier où enregistrer les captures des �
     await c.addInitScript(() => { if (!sessionStorage.getItem('s')) { sessionStorage.setItem('s', '1'); localStorage.setItem('guideme:intro-seen', '1'); localStorage.setItem('guideme:visited', JSON.stringify(['locronan'])); } });
     const q = await c.newPage(); const errs = []; q.on('pageerror', (e) => errs.push(e.message));
     const shot = async (n) => { if (SHOT) await q.screenshot({ path: `${SHOT}/auth-${n}-${dev}.png` }); };
-    await q.goto(URL + '?dev=1'); await q.waitForSelector('.wl-cta', { timeout: 30000 }); await q.click('.wl-cta'); await q.waitForTimeout(1500);
+    await q.goto(URL + '?dev=1'); await q.waitForSelector('.wl-cta', { timeout: 30000 }); await q.click('.wl-cta'); await settle(q); await q.waitForTimeout(1500);
     await q.click('.profile-btn'); await q.waitForSelector('.auth', { timeout: 10000 });
     ok('avatar (pas connecté) → connexion', true); await q.waitForTimeout(400); await shot('1-depart');
     await q.click('.auth-submit'); await q.waitForTimeout(200);
@@ -62,7 +62,7 @@ const SHOT = process.env.QA_SHOTS; // dossier où enregistrer les captures des �
   const c = await b.newContext({ viewport: { width: 1440, height: 900 } }); const q = await c.newPage();
   const logs = []; q.on('pageerror', (e) => logs.push('erreur : ' + e.message)); q.on('crash', () => logs.push('onglet planté'));
   q.on('framenavigated', (f) => f === q.mainFrame() && logs.push('navigation : ' + f.url()));
-  await q.goto(URL); await q.waitForSelector('.wl-cta', { timeout: 30000 }); await q.click('.wl-cta'); await q.waitForTimeout(1200);
+  await q.goto(URL); await q.waitForSelector('.wl-cta', { timeout: 30000 }); await q.click('.wl-cta'); await settle(q); await q.waitForTimeout(1200);
   // diagnostic si l'avatar n'apparaît pas (échec vu seulement sur la machine d'intégration)
   if (!(await q.waitForSelector('.profile-btn', { timeout: 20000 }).catch(() => null))) {
     console.log('✗ avatar introuvable', logs.join(' | '));

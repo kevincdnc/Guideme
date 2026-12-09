@@ -2,7 +2,7 @@
 // (jauge de la carte, Mon compte, stockage) et survivre à un rechargement.
 //   node qa/journey.cjs        (le site doit tourner : npx vite preview --port 4179)
 const { devices } = require('playwright');
-const { launch } = require('./browser.cjs');
+const { launch, settle } = require('./browser.cjs');
 const URL = process.env.QA_URL || 'http://localhost:4179/Guideme/';
 
 const V = '.visit-btn:visible';
@@ -21,7 +21,7 @@ async function run(b, dev, opts) {
   const gauge = async () => { if (!(await q.$('.progress-btn'))) { await q.goto(URL); await q.waitForSelector('.progress-btn', { timeout: 20000 }); } return q.getAttribute('.progress-btn', 'aria-label'); };
   const fiche = async (id) => { await q.goto(`${URL}#/lieu/${id}`); await q.locator(V).first().waitFor({ timeout: 20000 }); await q.waitForTimeout(600); };
 
-  await q.goto(URL); await q.waitForSelector('.wl-cta', { timeout: 30000 }); await q.click('.wl-cta'); await q.waitForTimeout(1500);
+  await q.goto(URL); await q.waitForSelector('.wl-cta', { timeout: 30000 }); await q.click('.wl-cta'); await settle(q); await q.waitForTimeout(1500);
   ok('départ à zéro', count(await gauge()) === 0, await gauge());
 
   await fiche('pointe-du-raz');
@@ -45,7 +45,7 @@ async function run(b, dev, opts) {
 
   // la popup d'accueil arrive après la carte (2 s après le loader sur ordinateur) : on l'attend puis on la ferme
   await q.goto(URL);
-  const cta = await q.waitForSelector('.wl-cta', { timeout: 20000 }).catch(() => null); if (cta) { await cta.click(); await q.waitForTimeout(1200); }
+  const cta = await q.waitForSelector('.wl-cta', { timeout: 20000 }).catch(() => null); if (cta) { await cta.click(); await settle(q); await q.waitForTimeout(1200); }
   ok('après rechargement, jauge à 1', count(await gauge()) === 1, await gauge());
 
   await q.click('.profile-btn'); await q.waitForTimeout(500);
@@ -66,7 +66,7 @@ async function migration(b) {
   const c = await b.newContext({ viewport: { width: 1440, height: 900 }, reducedMotion: 'reduce' });
   await c.addInitScript(() => { if (!sessionStorage.getItem('seeded')) { sessionStorage.setItem('seeded', '1'); localStorage.setItem('guideme:intro-seen', '1'); localStorage.setItem('guideme:started', '1'); localStorage.setItem('guideme:visited', JSON.stringify(['locronan', 'quimper', 'pont-aven'])); localStorage.setItem('guideme:favorites', JSON.stringify(['menez-hom'])); localStorage.setItem('guideme:name', 'Anne Le Goff'); localStorage.setItem('guideme:markers-mode', 'bd'); } });
   const q = await c.newPage();
-  await q.goto(URL); await q.waitForSelector('.wl-cta', { timeout: 30000 }); await q.click('.wl-cta'); await q.waitForTimeout(1200);
+  await q.goto(URL); await q.waitForSelector('.wl-cta', { timeout: 30000 }); await q.click('.wl-cta'); await settle(q); await q.waitForTimeout(1200);
   ok('3 pépites reprises', count(await q.getAttribute('.progress-btn', 'aria-label')) === 3);
   const st = await q.evaluate(() => ({ p: JSON.parse(localStorage.getItem('guideme:progress')), r: JSON.parse(localStorage.getItem('guideme:prefs')), old: localStorage.getItem('guideme:visited') }));
   ok('to-do reprise', st.p.todo['menez-hom']?.on === true);

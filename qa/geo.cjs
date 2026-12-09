@@ -1,5 +1,5 @@
 // Géolocalisation : bouton « Me localiser », réglage « Ma position » de Mon compte, mode test (?dev=1).
-const { launch } = require('./browser.cjs');
+const { launch, settle } = require('./browser.cjs');
 const URL = process.env.QA_URL || 'http://localhost:4179/Guideme/';
 (async () => {
   const b = await launch(); let ko = 0;
@@ -7,7 +7,7 @@ const URL = process.env.QA_URL || 'http://localhost:4179/Guideme/';
   const c = await b.newContext({ viewport: { width: 1440, height: 900 }, permissions: ['geolocation'], geolocation: { latitude: 48.04, longitude: -4.7 } });
   await c.addInitScript(() => localStorage.setItem('guideme:intro-seen', '1'));
   const q = await c.newPage(); const errs = []; q.on('pageerror', (e) => errs.push(e.message));
-  await q.goto(URL + '?dev=1'); await q.waitForSelector('.wl-cta', { timeout: 30000 }); await q.click('.wl-cta'); await q.waitForTimeout(2500);
+  await q.goto(URL + '?dev=1'); await q.waitForSelector('.wl-cta', { timeout: 30000 }); await q.click('.wl-cta'); await settle(q); await q.waitForTimeout(2500);
   ok('position suivie d\'office (autorisation déjà donnée)', !!(await q.$('.gm-me')));
   await q.click('.tool-btn--locate'); await q.waitForTimeout(600);
   ok('mode test : recliquer coupe la géoloc', !(await q.$('.gm-me')));
