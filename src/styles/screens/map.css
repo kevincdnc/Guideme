@@ -1097,7 +1097,7 @@
   animation: gm-drift 60s ease-in-out infinite alternate;
   will-change: transform;
 }
-.gm-cloud:not([src]) {
+.gm-cloud:not(.is-ready) {
   visibility: hidden;
 }
 .gm-gull path {

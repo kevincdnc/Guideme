@@ -8,7 +8,7 @@ export default [
   { ignores: ['dist/**', 'node_modules/**', 'mock/**', 'public/**', 'qa/out/**', 'dev-dist/**'] },
   {
     files: ['src/**/*.{js,jsx}'],
-    languageOptions: { ecmaVersion: 2023, sourceType: 'module', globals: { ...globals.browser }, parserOptions: { ecmaFeatures: { jsx: true } } },
+    languageOptions: { ecmaVersion: 2025, sourceType: 'module', globals: { ...globals.browser }, parserOptions: { ecmaFeatures: { jsx: true } } },
     settings: { react: { version: '18.3' } },
     plugins: { react, 'react-hooks': hooks },
     rules: {
@@ -25,7 +25,7 @@ export default [
   },
   {
     files: ['scripts/**/*.{js,mjs,cjs}', 'qa/**/*.cjs', '*.config.js'],
-    languageOptions: { ecmaVersion: 2023, globals: { ...globals.node, ...globals.browser } },
+    languageOptions: { ecmaVersion: 2025, globals: { ...globals.node, ...globals.browser } },
     rules: { ...js.configs.recommended.rules, 'no-unused-vars': ['error', { args: 'none', caughtErrors: 'none' }], 'no-empty': ['error', { allowEmptyCatch: true }] },
   },
 ];

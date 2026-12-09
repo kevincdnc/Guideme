@@ -1,6 +1,6 @@
 // Fiche : carte d'identité (commune, adresse, accessibilité, fiche technique des phares).
 import { ADDRESSES } from '../../data/addresses.js';
-import { TAGS, grandPaysOf, primaryTagOf, regionOf } from '../../data/places.js';
+import { TAGS, grandPaysOf, primaryTagOf, regionOf } from '../../data/meta.js';
 import Icon from '../Icon.jsx';
 import { Logo as ProtLogo, PROT_TYPES, ProtTip, protectionsOf, tipOf } from '../Protections.jsx';
 import { TerritoryFlag } from '../Territory.jsx';

@@ -1,7 +1,7 @@
 // Liens internes dans les textes d'une fiche (voir src/data/links.js)
 import { useMemo } from 'react';
 import { planLinks, splitLinks } from '../data/links.js';
-import { getPlace } from '../data/places.js';
+import { getPlace } from '../data/placesLight.js';
 
 const BASE = import.meta.env.BASE_URL;
 

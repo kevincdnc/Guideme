@@ -2,7 +2,7 @@
 // fiche devient un lien vers sa page. Utilisé par l'app (liens cliquables) et par le prérendu
 // (vraies balises <a> dans le HTML statique). Les nouveaux lieux sont pris en compte
 // automatiquement via leur shortTitle ; ajouter ici des variantes d'écriture si besoin.
-import { PLACES } from './places.js';
+import { PLACES } from './placesLight.js';
 
 // Autres façons d'écrire le nom d'un lieu dans les textes (sensibles à la casse)
 const ALIASES = {

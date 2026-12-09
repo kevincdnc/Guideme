@@ -108,7 +108,7 @@ export function Welcome({ onClose }) {
       <div className="wl-card">
         <header className="wl-head">
           <BrandMark className="wl-logo" />
-          <span className="wl-hello">Demat <span className="emoji wl-wave" aria-hidden="true">👋</span><img src={`${BASE}territoires/finistere.svg`} alt="" /></span>
+          <span className="wl-hello">Demat <span className="emoji wl-wave" aria-hidden="true">👋</span><img src={`${BASE}territoires/finistere.svg`} alt="" width="28" height="20" /></span>
         </header>
         <div className="wl-sp" />
         <h2 id="welcome-title" className="wl-title">Connais-tu<br />vraiment<br /><span className="wl-mark">le Finistère&nbsp;?</span></h2>
@@ -120,7 +120,7 @@ export function Welcome({ onClose }) {
           <li><i>3</i><span className="wl-ill"><span className="wl-stamp-wrap"><WelcomeStamp /><span className="wl-ok">{CHECK}</span></span></span><span className="wl-step-t"><b>Coche</b><br />tes visites</span><span className="wl-step-goal"><WelcomeRing size={16} stroke={3} label={false} />Vise les 100&nbsp;%</span></li>
         </ol>
         <div className="wl-sp wl-sp-steps" />
-        <div className="wl-types" aria-label="Types de pépites">
+        <div className="wl-types" role="group" aria-label="Types de pépites">
           {TYPES.map((t, i) => {
             let d = (((i - cur) % L) + L) % L; if (d > maxD) d -= L; // d de -(L-1-maxD) à maxD, sans ambiguïté
             // l'emplacement caché (d = maxD) est placé à gauche : l'icône sort en glissant et en s'effaçant,

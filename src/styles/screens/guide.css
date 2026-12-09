@@ -1059,11 +1059,12 @@ details.sources[open] > summary {
   font-size: var(--fs-sm);
   color: var(--ink-2);
 }
-.crumbs button {
+.crumbs a {
   color: inherit;
   font-weight: var(--fw-semibold);
+  text-decoration: none;
 }
-.crumbs button:hover {
+.crumbs a:hover {
   color: var(--ink);
   text-decoration: underline;
 }

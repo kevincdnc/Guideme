@@ -54,6 +54,9 @@ const SIDEBAR_W = 480;
 
 
 
+// Vrai lien (suivi par les moteurs) qui garde le comportement de l'app au clic simple ; Cmd/Ctrl-clic : nouvel onglet
+const plainClick = (e) => { if (e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1) return false; e.preventDefault(); return true; };
+
 const RAIL_PAD = 16; // marge gauche du carrousel mobile = début de la ligne de tags
 
 export default function App() {
@@ -549,6 +552,7 @@ export default function App() {
               </span>
             </div>
           )}
+          <h2 className="sr-only">Les pépites</h2>
           <div className="sidebar-list">
             {visible.length === 0 && <p className="sidebar-empty">{emptyText({ tag, query })}</p>}
             {visible.map((p, i) => (
@@ -622,9 +626,9 @@ export default function App() {
         top={desktop ? (
           // Fil d'Ariane : Finistère (la carte) › grand pays › pays (Explorer ouvert sur ce territoire) › lieu
           <nav className="crumbs" aria-label="Fil d'Ariane">
-            <button onClick={close}>Finistère</button>
-            {crumbGp && <><Icon name="chevron" size={12} stroke={2.6} /><button onClick={() => openExplorer(crumbGp.pays.find((r) => r.ids.length) || crumbRegion)}>{crumbGp.label}</button></>}
-            {crumbRegion && <><Icon name="chevron" size={12} stroke={2.6} /><button onClick={() => openExplorer(crumbRegion)}>{crumbRegion.label}</button></>}
+            <a href={BASE} onClick={(e) => { if (plainClick(e)) close(); }}>Finistère</a>
+            {crumbGp && <><Icon name="chevron" size={12} stroke={2.6} /><a href={`${BASE}pays/${crumbGp.id}/`} onClick={(e) => { if (plainClick(e)) openExplorer(crumbGp.pays.find((r) => r.ids.length) || crumbRegion); }}>{crumbGp.label}</a></>}
+            {crumbRegion && <><Icon name="chevron" size={12} stroke={2.6} /><a href={`${BASE}pays/${crumbRegion.id}/`} onClick={(e) => { if (plainClick(e)) openExplorer(crumbRegion); }}>{crumbRegion.label}</a></>}
             <Icon name="chevron" size={12} stroke={2.6} /><span aria-current="page">{place.shortTitle}</span>
           </nav>
         ) : (

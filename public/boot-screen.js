@@ -7,3 +7,10 @@ if (!gmSeen && window.innerWidth >= 900 && !/\/(lieu|pays)\/|#\/lieu\//.test(loc
   document.documentElement.classList.add('gm-booting');
   setTimeout(function () { document.documentElement.classList.remove('gm-booting'); }, 12000);
 }
+// Accueil (la carte) : le texte de la page destiné aux moteurs de recherche n'est pas montré le temps que l'app
+// démarre (sinon il s'affiche une fraction de seconde puis la carte le remplace : saut de mise en page).
+// Il reste dans le code de la page ; filet de sécurité si l'app ne démarre pas.
+if (!/\/(lieu|pays|confidentialite)\/|#\/lieu\//.test(location.pathname + location.hash)) {
+  document.documentElement.classList.add('gm-home');
+  setTimeout(function () { document.documentElement.classList.remove('gm-home'); }, 12000);
+}

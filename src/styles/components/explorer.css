@@ -209,6 +209,7 @@
 }
 .xp-place {
   width: 100%;
+  text-decoration: none;
   display: flex;
   align-items: center;
   gap: var(--sp-12);

@@ -17,6 +17,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      indexnow: ${{ steps.indexnow.outputs.urls }}
     steps:
       # historique complet : dates de mise à jour des fiches (sitemap, données structurées) lues dans git
       - uses: actions/checkout@v4
@@ -63,6 +65,10 @@ jobs:
           node qa/csp.cjs
       - if: vars.GUIDEME_SITE
         run: echo "${{ vars.GUIDEME_SITE }}" | sed -E 's#^https?://##; s#/.*$##' > dist/CNAME
+      # IndexNow : pages nouvelles ou modifiées par rapport au site en ligne (envoyées après la mise en ligne)
+      - id: indexnow
+        if: vars.GUIDEME_SITE
+        run: echo "urls=$(node scripts/indexnow.mjs list '${{ vars.GUIDEME_SITE }}')" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
@@ -88,3 +94,22 @@ jobs:
       - id: deployment3
         if: steps.deployment.outcome == 'failure' && steps.deployment2.outcome == 'failure'
         uses: actions/deploy-pages@v4
+  # Signale aux moteurs (Bing…) les pages nouvelles ou modifiées. Un échec n'annule pas la mise en ligne.
+  indexnow:
+    needs: [build, deploy]
+    if: vars.GUIDEME_SITE && needs.build.outputs.indexnow != '' && needs.build.outputs.indexnow != '[]'
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts/indexnow.mjs
+            public
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/indexnow.mjs send '${{ vars.GUIDEME_SITE }}'
+        env:
+          INDEXNOW_URLS: ${{ needs.build.outputs.indexnow }}

@@ -19,11 +19,11 @@ function Row({ p, visited, current, onPick }) {
   const v = visited.includes(p.id);
   return (
     <li>
-      <button className={`xp-place ${current ? 'is-current' : ''} ${v ? 'is-done' : ''}`} onClick={() => onPick(p.id)} aria-current={current ? 'page' : undefined}>
+      <a className={`xp-place ${current ? 'is-current' : ''} ${v ? 'is-done' : ''}`} href={`${import.meta.env.BASE_URL}lieu/${p.id}/`} onClick={(e) => { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); onPick(p.id); }} aria-current={current ? 'page' : undefined}>
         <span className="xp-thumb">{(p.thumb || p.hero) && <SafeImg src={sized(p.thumb || p.hero.src, 240)} alt="" loading="lazy" decoding="async" />}</span>
         <span className="xp-name">{p.shortTitle}<small>{p.commune.split(' · ')[0]}</small></span>
-        {v && <span className="xp-check" aria-label="Déjà visité"><Icon name="check" size={12} stroke={3.4} /></span>}
-      </button>
+        {v && <span className="xp-check" role="img" aria-label="Déjà visité"><Icon name="check" size={12} stroke={3.4} /></span>}
+      </a>
     </li>
   );
 }

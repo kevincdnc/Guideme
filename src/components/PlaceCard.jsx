@@ -52,7 +52,7 @@ const PlaceCard = memo(function PlaceCard({ place, selected, onOpen, onSelect, v
         {place.thumb || place.hero ? <SafeImg src={sized(place.thumb || place.hero.src, big ? 640 : 240)} alt="" width="240" height="240" loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : undefined} decoding="async" /> : <span className="pc-thumb-empty"><Icon name={place.icon || 'pin'} size={22} /></span>}
       </div>
       <div className="pc-body">
-        <h3>{soon ? place.shortTitle : <button className="pc-title" onClick={(e) => { e.stopPropagation(); onOpen(place.id); }}>{place.shortTitle}</button>}</h3>
+        <h3>{soon ? place.shortTitle : <a className="pc-title" href={`${import.meta.env.BASE_URL}lieu/${place.id}/`} onClick={(e) => { e.stopPropagation(); if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); onOpen(place.id); }}>{place.shortTitle}</a>}</h3>
         <span className="pc-meta">
           <span>{km != null && `${km < 1 ? 'à moins d\'1 km' : `à ${Math.round(km)} km`} · `}{place.commune.split(' · ')[0].split(' & ')[0]}</span>
           {place.records?.length > 0 && <span className="pc-records" title={`${place.records.length} médaille${place.records.length > 1 ? 's' : ''}`}><Icon name="medalSolid" size={14} stroke={2.2} /> {place.records.length}</span>}

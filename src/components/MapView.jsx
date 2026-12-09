@@ -858,16 +858,15 @@ const MapView = forwardRef(function MapView({ markerSize = 'large', onZoomChange
             holes += `<ellipse cx="${(70 + rnd() * 180).toFixed(0)}" cy="${(60 + rnd() * 45).toFixed(0)}" rx="${(30 + rnd() * 35).toFixed(0)}" ry="${(18 + rnd() * 20).toFixed(0)}" fill="url(#h${h})"/>`;
           }
           const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 160" width="640" height="320"><defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset=".2" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity=".7"/></linearGradient>${grads}<filter id="f" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur stdDeviation="5"/></filter></defs><mask id="mk"><rect width="320" height="160" fill="#fff"/>${holes}</mask><g filter="url(#f)"><path d="${d}" transform="translate(8 18)" fill="rgba(20,70,110,.14)"/><path d="${d}" fill="url(#lg)" mask="url(#mk)"/></g></svg>`;
+          // dessiné une fois dans un <canvas> (même rendu qu'une image) : un décor n'est pas pris par les
+          // navigateurs pour le « plus grand élément affiché » de la page (mesure LCP des Core Web Vitals)
           const img = new Image();
           img.onload = () => {
-            try {
-              const c = document.createElement('canvas'); c.width = 640; c.height = 320;
-              c.getContext('2d').drawImage(img, 0, 0); el.src = c.toDataURL('image/png');
-            } catch (e) { el.src = img.src; }
+            try { el.getContext('2d').drawImage(img, 0, 0); el.classList.add('is-ready'); } catch (e) { /* nuage absent */ }
           };
           img.src = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
         };
-        o.innerHTML = clouds.map((cl, i) => `<div class="gm-cloud-pos"><img class="gm-cloud" alt="" style="animation-duration:${(46 + rnd() * 30).toFixed(0)}s;animation-delay:-${(rnd() * 40).toFixed(0)}s;animation-direction:${i % 2 ? 'alternate' : 'alternate-reverse'}"></div>`).join('')
+        o.innerHTML = clouds.map((cl, i) => `<div class="gm-cloud-pos"><canvas class="gm-cloud" width="640" height="320" aria-hidden="true" style="animation-duration:${(46 + rnd() * 30).toFixed(0)}s;animation-delay:-${(rnd() * 40).toFixed(0)}s;animation-direction:${i % 2 ? 'alternate' : 'alternate-reverse'}"></canvas></div>`).join('')
           + GULLS.map(() => '<svg class="gm-gull" viewBox="0 0 22 10"><path d="M1 8 Q6 1 11 7 Q16 1 21 8"/></svg>').join('');
         host.appendChild(o); // devant la carte et les repères (on traverse les nuages en zoomant)
         const els = [...o.children];

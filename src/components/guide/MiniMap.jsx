@@ -2,7 +2,7 @@
 import { useEffect, useRef } from 'react';
 import FINISTERE_MASK from '../../data/finistere.json';
 import MAP_STYLE from '../../data/mapFonts.js';
-import { FINISTERE_BOUNDS } from '../../data/places.js';
+import { FINISTERE_BOUNDS } from '../../data/meta.js';
 
 // Petite carte du lieu. Avec onMap, c'est un bouton (carte figée) : un clic ouvre la grande carte, centrée sur le lieu
 export function MiniMap({ place, overview, onMap }) {

@@ -44,7 +44,7 @@ export default function ZoomChip({ store, left, markerSize, onMarkerSize }) {
     <div className={`zoom-hud ${shown ? 'is-shown' : ''}`} style={{ left }}
       onMouseEnter={() => { hover.current = true; clearTimeout(timer.current); setShown(true); }}
       onMouseLeave={() => { hover.current = false; hideLater(); }}>
-      <div className="zoom-chip" aria-label={`Zoom ${pct} %`}>
+      <div className="zoom-chip" role="group" aria-label={`Zoom ${pct} %`}>
         <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden="true">
           <circle cx="10" cy="10" r="7.2" /><path d="M15.4 15.4L20.5 20.5" />
         </svg>
@@ -78,7 +78,7 @@ export function ZoomBadge({ store }) {
   }, [pct]);
   useEffect(() => () => clearTimeout(timer.current), []);
   return (
-    <div className={`zoom-chip zoom-chip--mobile ${shown ? 'is-shown' : ''}`} aria-label={`Zoom ${pct} %`}>
+    <div className={`zoom-chip zoom-chip--mobile ${shown ? 'is-shown' : ''}`} role="group" aria-label={`Zoom ${pct} %`}>
       <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden="true">
         <circle cx="10" cy="10" r="7.2" /><path d="M15.4 15.4L20.5 20.5" />
       </svg>

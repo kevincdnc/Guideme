@@ -1,5 +1,5 @@
 import { Fragment, useEffect, useMemo, useRef, useState } from 'react';
-import { getPlace as getFullPlace } from '../data/places.js';
+import { loadPlace } from '../data/placeLoader.js';
 import { useSpeech } from '../hooks/useSpeech.js';
 import { sized } from '../lib/img.js';
 import { sectionImages } from '../lib/sectionImages.js';
@@ -32,9 +32,20 @@ import SafeImg from './SafeImg.jsx';
 // full : fiche en page complète sous la barre GuideMe (ordinateur) ; top : bloc posé en haut de la page
 // (barre GuideMe sur mobile, fil d'Ariane sur ordinateur) ; onMap / onMapRegion : retour à la carte, centrée
 // sur le lieu ou sur sa région
-export default function Guide({ place: lite, onClose, variant = 'panel', full = false, top = null, onMap, onMapRegion }) {
-  // L'accueil ne connaît qu'un résumé du lieu : la fiche prend le contenu complet (places.js)
-  const place = getFullPlace(lite.id) || lite;
+// L'accueil ne connaît qu'un résumé du lieu : la fiche charge son contenu complet (un fichier par lieu)
+export default function Guide(props) {
+  const id = props.place.id;
+  const [loaded, setLoaded] = useState(null);
+  useEffect(() => {
+    let alive = true;
+    loadPlace(id).then((p) => { if (alive) setLoaded(p || props.place); }, () => { if (alive) setLoaded(props.place); });
+    return () => { alive = false; };
+  }, [id]); // eslint-disable-line react-hooks/exhaustive-deps
+  if (!loaded || loaded.id !== id) return <div className="guide-loading" aria-busy="true" />;
+  return <GuideBody {...props} place={loaded} />;
+}
+
+function GuideBody({ place, onClose, variant = 'panel', full = false, top = null, onMap, onMapRegion }) {
   const anecdoteSections = place.sections.filter((s) => s.anecdotes && !s.paragraphs);
   // Récit : 1re partie = L'essentiel ; parties « fold » = Pour aller plus loin (repliées)
   const storyParts = place.sections.filter((s) => s.paragraphs?.length);
@@ -260,7 +271,7 @@ export default function Guide({ place: lite, onClose, variant = 'panel', full = 
             <button key={n.id} className={`nav-chip ${activeNav === n.id ? 'is-active' : ''} ${n.mobileOnly ? 'mobile-only' : ''}`} onClick={() => goTo(n.id)}>{n.label}</button>
           ))}
         </nav>
-        <div className="bar-actions" aria-label="Mes drapeaux">
+        <div className="bar-actions" role="group" aria-label="Mes drapeaux">
           <button role="checkbox" aria-checked={isVisited} className={`action-btn visit-btn ${isVisited ? 'is-checked' : ''}`} onClick={() => toggleVisited(place.id)}>
             <span className="visit-box">{isVisited && <svg className="draw-check" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" pathLength="1" /></svg>}</span>
             {isVisited ? 'Visitée' : 'Déjà visité'}
@@ -381,7 +392,7 @@ export default function Guide({ place: lite, onClose, variant = 'panel', full = 
                     {factImages[i] && <span className="keyfig-bg" style={{ backgroundImage: `url("${factImages[i]}")` }} aria-hidden="true" />}
                     <span className="keyfig-ico" aria-hidden="true"><Icon name={f.icon || factIcon(f)} size={15} /></span>
                     {factInfo(place, f) && (
-                      <span className="keyfig-info" tabIndex={0} aria-label={factInfo(place, f)}>
+                      <span className="keyfig-info" role="img" tabIndex={0} aria-label={factInfo(place, f)}>
                         <span aria-hidden="true">i</span>
                         <span className="keyfig-tip" role="tooltip">{factInfo(place, f)}</span>
                       </span>

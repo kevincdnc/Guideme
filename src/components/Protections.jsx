@@ -100,7 +100,7 @@ export function ProtectionChips({ place }) {
   const list = protectionsOf(place).filter((x) => TYPES[x.type]);
   if (!list.length) return null;
   return list.map((x) => (
-    <span key={x.type + (x.detail || '')} className={`prot-chip prot--${x.type}`} tabIndex={0} aria-label={tipOf(x)}>
+    <span key={x.type + (x.detail || '')} className={`prot-chip prot--${x.type}`} role="img" tabIndex={0} aria-label={tipOf(x)}>
       <Logo type={x.type} />
       <span className="prot-tip" role="tooltip">{tipOf(x)}</span>
     </span>
