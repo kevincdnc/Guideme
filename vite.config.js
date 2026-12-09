@@ -66,7 +66,7 @@ export default defineConfig({
         clientsClaim: true,
         cleanupOutdatedCaches: true,
         // Les pages de lieux et de pays sont de vraies pages : ne pas les remplacer par la carte
-        navigateFallbackDenylist: [/\/lieu\//, /\/pays\//, /\/admin\//, /\/confidentialite\//],
+        navigateFallbackDenylist: [/\/(lieu|pays)\//, /\/(admin|confidentialite)(\/|$|\?)/],
         // Hors ligne : tuiles de carte et images d'archives déjà vues restent disponibles
         // (utile à la Pointe du Raz, où le réseau est faible).
         runtimeCaching: [

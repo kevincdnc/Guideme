@@ -1,6 +1,11 @@
 import { registerSW } from 'virtual:pwa-register';
 import { NO_TRACK_KEY } from './lib/trackKey.js';
 
+// « guideme.bzh/admin » tapé sans barre finale : une ancienne version hors ligne du site pouvait répondre à la
+// place de l'admin. On renvoie vers la vraie page (/admin/, /confidentialite/).
+const SUB = /\/(admin|confidentialite)$/.exec(location.pathname);
+if (SUB) location.replace(`${location.pathname}/${location.search}${location.hash}`);
+
 // Mises à jour sans interrompre la visite : une nouvelle version est téléchargée en arrière-plan, puis
 // appliquée (rechargement) seulement quand l'onglet n'est plus affiché, jamais pendant qu'on s'en sert.
 // Avant, l'app se rechargeait d'elle-même dans la minute après chaque publication : le loader revenait.
