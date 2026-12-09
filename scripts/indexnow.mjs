@@ -2,6 +2,7 @@
 // pour qu'ils les explorent sans attendre leur prochain passage. Lancé par le déploiement (.github/workflows/deploy.yml).
 //   node scripts/indexnow.mjs list <site>   (avant la mise en ligne) compare dist/sitemap.xml au sitemap en ligne
 //                                           et écrit la liste des adresses changées (JSON) sur la sortie
+//   (INDEXNOW_TOUT=1 : toutes les adresses, via « Run workflow » sur GitHub)
 //   node scripts/indexnow.mjs send <site>   (après la mise en ligne) envoie la liste lue dans INDEXNOW_URLS
 // La clé est publique par nature : le fichier public/<clé>.txt prouve aux moteurs que le site nous appartient.
 import { readFileSync, readdirSync } from 'node:fs';
@@ -24,7 +25,7 @@ if (mode === 'list') {
   // Adresses nouvelles ou dont la date de mise à jour a changé (l'accueil change à chaque déploiement : ignoré
   // s'il est seul, pour ne pas solliciter les moteurs sans raison)
   const changed = [...next].filter(([loc, mod]) => live.get(loc) !== mod).map(([loc]) => loc);
-  const out = changed.length === 1 && changed[0] === SITE ? [] : changed;
+  const out = process.env.INDEXNOW_TOUT ? [...next.keys()] : changed.length === 1 && changed[0] === SITE ? [] : changed;
   process.stdout.write(JSON.stringify(out));
 } else if (mode === 'send') {
   const urls = JSON.parse(process.env.INDEXNOW_URLS || '[]');

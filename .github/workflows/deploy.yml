@@ -4,6 +4,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      indexnow_tout:
+        description: "IndexNow : signaler toutes les pages (pas seulement les nouvelles ou modifiées)"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -69,6 +74,8 @@ jobs:
       - id: indexnow
         if: vars.GUIDEME_SITE
         run: echo "urls=$(node scripts/indexnow.mjs list '${{ vars.GUIDEME_SITE }}')" >> "$GITHUB_OUTPUT"
+        env:
+          INDEXNOW_TOUT: ${{ inputs.indexnow_tout && '1' || '' }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
