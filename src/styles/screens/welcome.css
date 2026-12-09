@@ -402,7 +402,8 @@
   cursor: pointer;
   font: var(--fw-bold) var(--fs-xl) var(--font);
   color: var(--g-900);
-  background: linear-gradient(180deg, var(--y-200), var(--y-500));
+  /* jaune du « Finistère » (--y-500) au milieu, un peu plus clair en haut, un peu plus profond en bas */
+  background: linear-gradient(180deg, color-mix(in srgb, var(--y-500) 60%, var(--y-200)), var(--y-500) 50%, color-mix(in srgb, var(--y-500) 50%, var(--y-solid)));
   box-shadow: var(--shadow-cta);
   transition: transform .12s, box-shadow .12s;
 }
