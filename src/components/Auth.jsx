@@ -23,6 +23,7 @@ export default function Auth({ onClose, onGuest, place }) {
   const [code, setCode] = useState('');
   const [first, setFirst] = useState('');
   const [busy, setBusy] = useState(false);
+  const [mail, setMail] = useState(false); // connexion de base : champ e-mail ouvert par le lien discret
   const [err, setErr] = useState('');
   const [wait, setWait] = useState(0); // secondes avant de pouvoir renvoyer un code
   const codeRef = useRef(null);
@@ -97,7 +98,11 @@ export default function Auth({ onClose, onGuest, place }) {
                 {['100 % gratuit', 'Zéro pub', 'Sans mot de passe'].map((t) => <li key={t}><Icon name="check" size={14} stroke={3} />{t}</li>)}
               </ul>
               <button className="auth-google" data-track="connexion-google" onClick={google} disabled={busy}><img src={`${BASE}icons/google.svg`} alt="" width="18" height="18" />Continuer avec Google</button>
-              {EMAIL_LOGIN && (
+              {/* l'e-mail reste possible (pas de compte Google, iPhone…) mais discret : un lien qui ouvre le champ */}
+              {EMAIL_LOGIN && !mail && !email && (
+                <button className="auth-mail" data-track="connexion-email-lien" onClick={() => { setMail(true); setTimeout(() => document.getElementById('auth-email')?.focus(), 50); }}>Pas de compte Google&nbsp;? <u>Continuer avec un e-mail</u></button>
+              )}
+              {EMAIL_LOGIN && (mail || email) && (
                 <>
                   <div className="auth-or"><span>ou</span></div>
                   <form onSubmit={askCode} noValidate>

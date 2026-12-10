@@ -8,7 +8,6 @@ import { GRANDS_PAYS } from '../data/meta.js';
 import { useTeam, setTeam, useAuth, useApp, progress } from '../state/index.js';
 import { TEAMS } from '../state/validate.js';
 import { fetchTeamScore } from '../lib/teamScore.js';
-import { teamAt } from '../lib/teamAt.js';
 
 // Pin GPS à l'hermine (dessin fourni, aplat jaune, trait noir) : il flotte, et des ondes s'élargissent au sol
 function GeoPin() {
@@ -53,18 +52,21 @@ function TeamVote({ onSignIn }) {
     return () => { on = false; clearTimeout(t); };
   }, [team, status, synced]);
   const [leon, corn] = TEAMS.map((id) => GRANDS_PAYS.find((g) => g.id === id));
-  // le vote du joueur compte tout de suite à l'écran, même avant que le serveur l'ait reçu
+  // le vote du joueur compte tout de suite à l'écran, même avant que le serveur l'ait reçu ; totaux
+  // illisibles (hors ligne, fonction team_score absente) : on part de zéro, son vote seul est compté
+  // pl : part du Léon affichée en chiffres ; bar : position de la jauge (bornée pour garder les deux couleurs)
   let pl = 50;
-  if (team && score) {
-    const c = { ...score };
+  if (team) {
+    const c = { leon: 0, cornouaille: 0, ...score };
     if (base !== team) {
       if (base && c[base] > 0) c[base] -= 1;
       c[team] += 1;
     }
     const total = c.leon + c.cornouaille;
-    if (total) pl = Math.min(92, Math.max(8, Math.round((c.leon / total) * 100)));
+    if (total) pl = Math.round((c.leon / total) * 100);
   }
-  const pct = team && score;
+  const bar = Math.min(92, Math.max(8, pl));
+  const pct = !!team;
   // tout le côté (drapeau + sélecteur) est cliquable : zone de clic plus large, surtout sur mobile
   const side = (g, i) => (
     <button className={`geo-team-side ${team === g.id ? 'is-on' : ''}`} role="radio" aria-checked={team === g.id} aria-label={`Je joue pour ${i ? 'la ' : 'le '}${g.label}`} data-track={`camp-${g.id}`} onClick={() => setTeam(g.id)}>
@@ -73,12 +75,13 @@ function TeamVote({ onSignIn }) {
     </button>
   );
   return (
-    <div className={`geo-team ${pct ? 'is-voted' : ''}`} role="radiogroup" aria-label="Léon ou Cornouaille ?" style={{ '--leon': leon.color, '--corn': corn.color, '--pl': `${pl}%` }}>
+    <div className={`geo-team ${pct ? 'is-voted' : ''}`} role="radiogroup" aria-label="Léon ou Cornouaille ?" style={{ '--leon': leon.color, '--corn': corn.color, '--pl': `${bar}%` }}>
       {side(leon, 0)}
       <div className="geo-team-mid">
         <div className="geo-team-bar" role="img" aria-label={pct ? `Léon ${pl} %, Cornouaille ${100 - pl} %` : 'Léon et Cornouaille à égalité'}>
-          <span className="geo-team-l">{pct && <b>{pl}&nbsp;%</b>}</span>
-          <span className="geo-team-r">{pct && <b>{100 - pl}&nbsp;%</b>}</span>
+          {/* un camp à 0 % n'affiche pas de chiffre : sa part de jauge est trop courte (le VS la couvre) */}
+          <span className="geo-team-l">{pct && pl > 0 && <b>{pl}&nbsp;%</b>}</span>
+          <span className="geo-team-r">{pct && pl < 100 && <b>{100 - pl}&nbsp;%</b>}</span>
           <b className="geo-team-x" aria-hidden="true">VS</b>
         </div>
         <p aria-live="polite">{team
@@ -107,16 +110,8 @@ function place(el) {
 export default function GeoPrompt({ denied = false, onAccept, onClose, onSignIn }) {
   const ref = useRef(null);
   const [pos, setPos] = useState(null);
-  // « Me localiser » laisse la pop-up ouverte : une fois localisé dans le Léon ou en Cornouaille, la case du camp
-  // se coche toute seule (sauf vote déjà fait), et le joueur peut encore la changer
+  // « Me localiser » ne choisit pas de camp à la place du joueur : aucun camp coché tant qu'il n'a pas cliqué
   const geo = useApp('geo');
-  const at = geo.on ? geo.at : null;
-  useEffect(() => {
-    if (!at) return;
-    let on = true;
-    teamAt(at).then((t) => { if (on && t && !progress.get().team) setTeam(t); });
-    return () => { on = false; };
-  }, [at]);
   useLayoutEffect(() => {
     const up = () => setPos(place(ref.current));
     up();

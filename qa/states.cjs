@@ -106,10 +106,10 @@ const STATES = [
   ['defi', async (q) => { await openAccount(q, 0); await q.click('.acc-defi'); await q.waitForFunction(() => !document.querySelector('.share-loading'), null, { timeout: 15000 }).catch(() => {}); await settle(q, 600); }],
   // Comptes (mode test : comptes simulés)
   ['auth', async (q) => { await q.click('.profile-btn'); await q.waitForSelector('.auth'); await settle(q, 600); }, { query: '?dev=1', seed: 'guest', core: true }],
-  ['auth-code', async (q) => { await q.click('.profile-btn'); await q.waitForSelector('.auth'); await q.fill('#auth-email', 'anne@exemple.bzh'); await q.click('.auth-submit'); await q.waitForSelector('.auth-code'); await settle(q, 600); }, { query: '?dev=1', seed: 'guest' }],
-  ['auth-erreur', async (q) => { await q.click('.profile-btn'); await q.waitForSelector('.auth'); await q.click('.auth-submit'); await settle(q, 400); }, { query: '?dev=1', seed: 'guest' }],
+  ['auth-code', async (q) => { await q.click('.profile-btn'); await q.waitForSelector('.auth'); await q.click('.auth-mail'); await q.fill('#auth-email', 'anne@exemple.bzh'); await q.click('.auth-submit'); await q.waitForSelector('.auth-code'); await settle(q, 600); }, { query: '?dev=1', seed: 'guest' }],
+  ['auth-erreur', async (q) => { await q.click('.profile-btn'); await q.waitForSelector('.auth'); await q.click('.auth-mail'); await q.click('.auth-submit'); await settle(q, 400); }, { query: '?dev=1', seed: 'guest' }],
   ['auth-prenom', async (q) => {
-    await q.click('.profile-btn'); await q.waitForSelector('.auth'); await q.fill('#auth-email', 'anne@exemple.bzh'); await q.click('.auth-submit');
+    await q.click('.profile-btn'); await q.waitForSelector('.auth'); await q.click('.auth-mail'); await q.fill('#auth-email', 'anne@exemple.bzh'); await q.click('.auth-submit');
     await q.waitForSelector('.auth-code'); await q.fill('.auth-code', '123456'); await q.waitForSelector('.auth-input[autocomplete="given-name"]'); await settle(q, 600);
   }, { query: '?dev=1', seed: 'guest' }],
   // Géolocalisation

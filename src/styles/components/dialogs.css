@@ -499,7 +499,7 @@
 }
 .login-illu {
   display: block;
-  width: 356px;
+  width: 300px; /* 356 px du dessin réduit de 15 % */
   max-width: calc(100% - var(--sp-24));
   height: auto;
 }
@@ -516,6 +516,26 @@
 /* sur mobile la pop-up est rendue dans la barre du haut : on retire la marge auto de son logo (.topbar .brand) */
 .auth .login-cover .auth-logo {
   margin: 0;
+}
+/* plus large que celle du 11e (478 px) : plus aérée, la description tient sur 2 lignes */
+@media (min-width: 900px) {
+  .auth .gate-box.login-box {
+    width: 540px;
+  }
+}
+/* lien discret sous Google : ouvre le champ e-mail */
+.auth-mail {
+  display: block;
+  margin: var(--sp-16) auto 0;
+  color: var(--white-a60);
+  font-size: var(--fs-sm);
+}
+.auth-mail u {
+  color: var(--g-0);
+  text-underline-offset: var(--sp-2);
+}
+.auth-mail:hover {
+  color: var(--g-0);
 }
 .auth .login-box .geo-body {
   padding-top: var(--sp-8);

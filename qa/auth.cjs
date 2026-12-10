@@ -16,7 +16,7 @@ const SHOT = process.env.QA_SHOTS; // dossier où enregistrer les captures des �
     await q.goto(URL + '?dev=1'); await q.waitForSelector('.wl-cta', { timeout: 30000 }); await q.click('.wl-cta'); await settle(q); await q.waitForTimeout(1500);
     await q.click('.profile-btn'); await q.waitForSelector('.auth', { timeout: 10000 });
     ok('avatar (pas connecté) → connexion', true); await q.waitForTimeout(400); await shot('1-depart');
-    await q.click('.auth-submit'); await q.waitForTimeout(200);
+    await q.click('.auth-mail'); await q.click('.auth-submit'); await q.waitForTimeout(200);
     ok('e-mail vide refusé', (await q.textContent('.auth .geo-denied')).includes('valide'));
     await q.fill('#auth-email', 'anne@exemple.bzh'); await q.click('.auth-submit'); await q.waitForSelector('.auth-code');
     await q.waitForTimeout(300); await shot('2-code');
@@ -43,7 +43,7 @@ const SHOT = process.env.QA_SHOTS; // dossier où enregistrer les captures des �
     ok('déconnecté', (await q.textContent('.acc-settings')).includes('Se connecter'));
     ok('déconnecté : silhouette sur l\'avatar (plus d\'initiales)', !!(await q.$('.profile-btn .avatar-ph')) && !(await q.$('.profile-btn .profile-initials')));
     await q.evaluate(() => { const db = JSON.parse(localStorage.getItem('guideme:demo-profiles')); db['demo-anne@exemple.bzh'].progress.visited.quimper = { on: true, at: new Date().toISOString() }; localStorage.setItem('guideme:demo-profiles', JSON.stringify(db)); });
-    await q.click('.acc-set-btn'); await q.fill('#auth-email', 'anne@exemple.bzh'); await q.click('.auth-submit'); await q.waitForSelector('.auth-code');
+    await q.click('.acc-set-btn'); await q.click('.auth-mail'); await q.fill('#auth-email', 'anne@exemple.bzh'); await q.click('.auth-submit'); await q.waitForSelector('.auth-code');
     await q.fill('.auth-code', '123456'); await q.waitForSelector('.auth', { state: 'detached', timeout: 10000 });
     await q.waitForTimeout(500);
     const vis = await q.evaluate(() => Object.entries(JSON.parse(localStorage.getItem('guideme:progress')).visited).filter(([, m]) => m.on).map(([id]) => id).sort().join());
