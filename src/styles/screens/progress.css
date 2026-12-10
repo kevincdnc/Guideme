@@ -834,9 +834,9 @@
 .progress-menu .terr-sub .terr-grid {
   margin-bottom: 0;
 }
-/* Popup : trait vert de 1 px autour de Léon et Cornouaille ; un peu d'air sous les types de spots et sous « Voir tous mes lieux visités » */
+/* Popup : trait vert de 3 px (plus épais que le gris de 1 px, centré dessus) autour de Léon et Cornouaille ; un peu d'air sous les types de spots et sous « Voir tous mes lieux visités » */
 .progress-menu .terr-grid--big .terr-arc {
-  stroke-width: 1px;
+  stroke-width: 3px;
 }
 .idc-bigflag > .terr-flag {
   width: 100%;
