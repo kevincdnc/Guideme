@@ -6,6 +6,15 @@ import { NO_TRACK_KEY } from './lib/trackKey.js';
 const SUB = /\/(admin|confidentialite)$/.exec(location.pathname);
 if (SUB) location.replace(`${location.pathname}/${location.search}${location.hash}`);
 
+// Test des favicons A / B : « ?favicon=a » ou « ?favicon=b » change l'icône de l'onglet et s'en souvient
+// sur cet appareil (« ?favicon=0 » revient à l'icône par défaut, B). À retirer une fois le choix fait.
+try {
+  const f = new URLSearchParams(location.search).get('favicon');
+  if (f) localStorage.setItem('guideme:favicon', f);
+  const v = localStorage.getItem('guideme:favicon');
+  if (v === 'a' || v === 'b') document.querySelector('link[rel="icon"]')?.setAttribute('href', `${import.meta.env.BASE_URL}icons/favicon-${v}.svg`);
+} catch { /* stockage bloqué : icône par défaut */ }
+
 // Mises à jour sans interrompre la visite : une nouvelle version est téléchargée en arrière-plan, puis
 // appliquée (rechargement) seulement quand l'onglet n'est plus affiché, jamais pendant qu'on s'en sert.
 // Avant, l'app se rechargeait d'elle-même dans la minute après chaque publication : le loader revenait.
