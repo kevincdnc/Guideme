@@ -170,9 +170,10 @@ export default function App() {
   const geoOn = useApp('geo').on; // position suivie sur la carte
   const askLocate = () => {
     const m = mapRef.current;
-    if (m?.isLocating()) { if (isDev()) m.stopLocate(); else m.locate(); return; } // mode test : recliquer coupe la géoloc
+    // déjà localisé : on recentre et la pophover se rouvre quand même (statut « Localisé » + match Léon vs Cornouaille)
+    if (m?.isLocating()) { if (isDev()) m.stopLocate(); else { m.locate(); setGeoAsk('ask'); } return; } // mode test : recliquer coupe la géoloc
     if (prefs.get().geo === 'off') { setGeoAsk('ask'); return; }
-    const go = (state) => (state === 'granted' ? m?.locate() : setGeoAsk(state === 'denied' ? 'denied' : 'ask'));
+    const go = (state) => { if (state === 'granted') m?.locate(); setGeoAsk(state === 'denied' ? 'denied' : 'ask'); };
     if (!navigator.permissions?.query) { setGeoAsk('ask'); return; }
     navigator.permissions.query({ name: 'geolocation' }).then((p) => go(p.state)).catch(() => setGeoAsk('ask'));
   };
