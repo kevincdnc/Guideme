@@ -625,6 +625,14 @@
   .fiche-bar .progress {
     margin-left: var(--sp-8);
   }
+  /* le fil d'Ariane suit le logo : le logo ne prend plus toute la place libre */
+  .fiche-bar .brand {
+    flex: 0 0 auto;
+  }
+  /* fiche : les photos montent derrière la barre, pas de cache au-dessus */
+  .brand-bar.fiche-bar::before {
+    content: none;
+  }
 }
 @keyframes ficheBarGrow { from { width: 455px; } }
 /* très petits téléphones : après les règles de hauteur pour toujours l'emporter */

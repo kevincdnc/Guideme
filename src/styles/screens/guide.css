@@ -1017,7 +1017,6 @@ details.sources[open] > summary {
      le reste de la fiche garde sa largeur de lecture, centré */
   .guide--full .guide-scroll {
     padding: 0 var(--sp-12);
-    padding-top: calc(var(--sp-80) + var(--sp-8)); /* barre GuideMe : 12 + 76 */
   }
   .guide--full .guide-scroll > :not(.hero-strip) {
     max-width: var(--modal-w);
@@ -1027,9 +1026,14 @@ details.sources[open] > summary {
   .guide--full .guide-layout {
     padding: 0 var(--sp-24);
   }
+  /* photos zoomées jusqu'en haut de l'écran, la barre GuideMe posée dessus ; elles finissent au même endroit
+     qu'avant (barre 12 + 76 + hauteur d'origine), le titre ne descend pas */
   .guide--full .hero-strip {
-    border-radius: var(--r-lg);
+    border-radius: 0 0 var(--r-lg) var(--r-lg);
     overflow: hidden;
+  }
+  .guide--full .hero-strip-track {
+    height: calc(min(34vh, 330px) + var(--sp-80) + var(--sp-8));
   }
   /* barre de lecture (titre, sections, drapeaux) : seulement au défilement, sous la barre GuideMe */
   .guide--modal.guide--full .guide-bar {
@@ -1050,24 +1054,18 @@ details.sources[open] > summary {
 }
 
 /* ── .crumbs ── */
-/* Fil d'Ariane de la fiche (ordinateur) : Carte › lieu, en pastille sur la photo de couverture
-   (même verre fumé que les flèches des photos) ; la page d'où l'on vient est en retrait */
+/* Fil d'Ariane de la fiche (ordinateur) : Carte › lieu, dans la barre GuideMe, juste à côté du logo ;
+   la page d'où l'on vient est en retrait */
 .crumbs {
-  position: absolute;
-  z-index: 3;
-  top: var(--sp-12);
-  left: var(--sp-12);
   display: inline-flex;
   align-items: center;
   gap: var(--sp-6);
-  height: var(--tag-h);
-  padding: 0 var(--sp-12);
-  border-radius: var(--r-round);
-  background: var(--ink-a60);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
+  flex: 1;
+  min-width: 0;
+  margin-left: var(--sp-16);
   font-size: var(--fs-sm);
   color: var(--on-dark);
+  white-space: nowrap;
 }
 .crumbs a {
   display: inline-flex;
