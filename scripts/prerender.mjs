@@ -66,7 +66,10 @@ export default function prerender({ base, site }) {
       const shell = fs.readFileSync(path.join(outDir, 'index.html'), 'utf8');
       const places = PLACES.filter((x) => x.available);
       const pubDir = path.resolve('public');
+      // Image de partage de l'accueil (dessinée à la main : design/og/final/og-image.svg, exportée en JPEG 1200 × 630)
+      const OG_HOME = `${base}og-image.jpg`;
       const sizeOf = (src) => {
+        if (src === OG_HOME) return [1200, 630];
         if (/^https?:/.test(src)) return [1280, 853]; // vignettes Wikimedia en 1280 px de large (3:2 le plus souvent)
         return webpSize(path.join(pubDir, src.replace(base, ''))) || [1280, 853];
       };
@@ -275,14 +278,13 @@ export default function prerender({ base, site }) {
             { '@type': 'ItemList', name: 'Que voir dans le Finistère', numberOfItems: n, itemListElement: places.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: pageUrl(p), name: p.shortTitle })) },
           ],
         };
-        const img = places[0]?.hero;
         // Téléphone : la photo de la première carte de lieu (le plus grand élément affiché) est demandée tout de
         // suite, sans attendre l'app (même ordre et même taille que la liste : RANK, vignette 640 px)
         const rank = (id) => { const i = RANK.indexOf(id); return i < 0 ? 999 : i; };
         const first = [...places].sort((a, b) => rank(a.id) - rank(b.id))[0];
         const m = String(first?.thumb || first?.hero?.src || '').match(/^(.*\/photos\/(?:studio\/)?)([^/]+\.webp)$/);
         const railImg = m ? `<link rel="preload" as="image" href="${esc(`${m[1]}w640/${m[2]}`)}" type="image/webp" media="(max-width: 899px)" fetchpriority="high" />` : '';
-        fs.writeFileSync(path.join(outDir, 'index.html'), render(`${head({ title, desc, url: site, img: img?.src, imgAlt: img?.alt, ld })}\n    ${railImg}`, body, true));
+        fs.writeFileSync(path.join(outDir, 'index.html'), render(`${head({ title, desc, url: site, img: OG_HOME, imgAlt: 'GuideMe.bzh : à la conquête du Finistère, la carte des pépites du Penn-ar-bed', ld })}\n    ${railImg}`, body, true));
         sitemap.unshift({ url: site, lastmod: gitDate('src/data/places'), images: [] });
       }
 
