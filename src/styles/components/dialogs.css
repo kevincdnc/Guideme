@@ -755,6 +755,9 @@
   flex-direction: column;
   align-items: center;
   gap: var(--sp-12);
+  padding: var(--sp-4);
+  margin: calc(-1 * var(--sp-4));
+  border-radius: var(--r-sm);
 }
 .geo-team .geo-vs-flag {
   width: calc(var(--sp-32) + var(--sp-2));
@@ -763,20 +766,20 @@
 .geo-team-pick {
   display: grid;
   place-items: center;
-  width: var(--sp-20);
-  height: var(--sp-20);
+  width: calc(var(--sp-20) + var(--sp-2));
+  height: calc(var(--sp-20) + var(--sp-2));
   border: 2px solid var(--white-a60);
   border-radius: var(--r-round);
   color: var(--g-900);
   transition: background .2s, border-color .2s, transform .12s;
 }
-.geo-team-pick:hover {
+.geo-team-side:hover .geo-team-pick {
   border-color: var(--on-dark);
 }
-.geo-team-pick:active {
+.geo-team-side:active .geo-team-pick {
   transform: scale(.92);
 }
-.geo-team-pick.is-on {
+.geo-team-side.is-on .geo-team-pick {
   border-color: var(--y-500);
   background: var(--y-500);
 }

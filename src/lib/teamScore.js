@@ -5,9 +5,10 @@ import { SUPABASE_URL as URL_ } from './supabaseUrl.js';
 const KEY = import.meta.env.VITE_SUPABASE_ANON_KEY;
 
 let cache = null;
-export async function fetchTeamScore() {
+// fresh : relire les totaux sans le cache d'une minute (juste après un vote, pour voir son point compté)
+export async function fetchTeamScore(fresh = false) {
   if (!URL_ || !KEY) return null;
-  if (cache && Date.now() - cache.t < 60000) return cache.v;
+  if (!fresh && cache && Date.now() - cache.t < 60000) return cache.v;
   try {
     const r = await fetch(`${URL_}/rest/v1/rpc/team_score`, { method: 'POST', headers: { apikey: KEY, 'Content-Type': 'application/json' }, body: '{}' });
     if (!r.ok) return null;

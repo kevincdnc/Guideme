@@ -35,26 +35,42 @@ function GeoPin() {
 // après, elle s'épaissit et glisse aux vrais pourcentages (comptes, fonction team_score), « VS » à la limite.
 function TeamVote({ onSignIn }) {
   const team = useTeam();
-  const { status } = useAuth();
+  const { status, synced } = useAuth();
+  // score : totaux du serveur ; base : camp de ce compte déjà compté dans ces totaux (connecté et synchronisé)
   const [score, setScore] = useState(null);
-  useEffect(() => { let on = true; fetchTeamScore().then((v) => on && setScore(v)); return () => { on = false; }; }, []);
+  const [base, setBase] = useState(null);
+  useEffect(() => {
+    let on = true;
+    const known = status === 'signed' && synced ? progress.get().team?.id || null : null;
+    fetchTeamScore().then((v) => { if (on) { setScore(v); setBase(known); } });
+    return () => { on = false; };
+  }, [status, synced]);
+  // après un vote connecté : le camp part au compte (1,5 s) ; on relit les totaux pour qu'ils l'incluent
+  useEffect(() => {
+    if (!team || status !== 'signed' || !synced) return;
+    let on = true;
+    const t = setTimeout(() => fetchTeamScore(true).then((v) => { if (on && v) { setScore(v); setBase(team); } }), 3000);
+    return () => { on = false; clearTimeout(t); };
+  }, [team, status, synced]);
   const [leon, corn] = TEAMS.map((id) => GRANDS_PAYS.find((g) => g.id === id));
-  // le vote du joueur compte tout de suite à l'écran ; il n'est dans les totaux du serveur qu'avec un compte
+  // le vote du joueur compte tout de suite à l'écran, même avant que le serveur l'ait reçu
   let pl = 50;
   if (team && score) {
     const c = { ...score };
-    if (status !== 'signed') c[team] += 1;
+    if (base !== team) {
+      if (base && c[base] > 0) c[base] -= 1;
+      c[team] += 1;
+    }
     const total = c.leon + c.cornouaille;
     if (total) pl = Math.min(92, Math.max(8, Math.round((c.leon / total) * 100)));
   }
   const pct = team && score;
+  // tout le côté (drapeau + sélecteur) est cliquable : zone de clic plus large, surtout sur mobile
   const side = (g, i) => (
-    <div className="geo-team-side">
+    <button className={`geo-team-side ${team === g.id ? 'is-on' : ''}`} role="radio" aria-checked={team === g.id} aria-label={`Je joue pour ${i ? 'la ' : 'le '}${g.label}`} data-track={`camp-${g.id}`} onClick={() => setTeam(g.id)}>
       <span className="geo-vs-flag"><TerritoryFlag region={g} /></span>
-      <button className={`geo-team-pick ${team === g.id ? 'is-on' : ''}`} role="radio" aria-checked={team === g.id} aria-label={`Je joue pour ${i ? 'la ' : 'le '}${g.label}`} data-track={`camp-${g.id}`} onClick={() => setTeam(g.id)}>
-        {team === g.id && <Icon name="check" size={12} />}
-      </button>
-    </div>
+      <span className="geo-team-pick" aria-hidden="true">{team === g.id && <Icon name="check" size={14} stroke={3} />}</span>
+    </button>
   );
   return (
     <div className={`geo-team ${team ? 'is-voted' : ''}`} role="radiogroup" aria-label="Léon ou Cornouaille ?" style={{ '--leon': leon.color, '--corn': corn.color, '--pl': `${pl}%` }}>

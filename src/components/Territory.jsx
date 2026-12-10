@@ -22,7 +22,8 @@ export function TerritoryFlag({ region, className = '' }) {
   return <img className={`terr-flag ${raw ? 'terr-flag--raw' : ''} ${className}`} src={src} alt="" draggable="false" />;
 }
 
-// Drapeau rectangulaire entouré d'un contour de progression (même principe que la jauge de la barre)
+// Drapeau rectangulaire entouré d'un contour de progression (même principe que la jauge de la barre) :
+// trait vert de 4 px (posé à 2 px du bord pour ne pas être rogné), contour gris de 1 px
 export function TerritoryTile({ region, n, total, w = 64 }) {
   const h = Math.round(w / (1.4));
   const gap = 8; // espace entre le drapeau et le contour
@@ -33,7 +34,7 @@ export function TerritoryTile({ region, n, total, w = 64 }) {
     <span className={`terr-tile is-${state}`} style={{ width: W, height: H }}>
       <svg width={W} height={H} aria-hidden="true">
         <rect className="terr-track" x={inset} y={inset} width={W - inset * 2} height={H - inset * 2} rx={r} ry={r} strokeWidth={1} />
-        {pct > 0 && <rect className="terr-arc" x={inset} y={inset} width={W - inset * 2} height={H - inset * 2} rx={r} ry={r} strokeWidth={3} pathLength="100" strokeDasharray={`${pct} 100`} />}
+        {pct > 0 && <rect className="terr-arc" x={2} y={2} width={W - 4} height={H - 4} rx={r} ry={r} strokeWidth={4} pathLength="100" strokeDasharray={`${pct} 100`} />}
       </svg>
       <span className="terr-tile-flag" style={{ width: w, height: h }}><TerritoryFlag region={region} /></span>
       {state === 'full' && <span className="terr-crown" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" strokeWidth="3.4" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg></span>}
