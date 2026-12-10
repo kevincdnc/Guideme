@@ -1,10 +1,13 @@
 // Studio › App › Classement : les joueurs triés par pépites déjà visitées (ou par favoris, au clic sur l'en-tête).
 // Données : fonction admin_users() (supabase/schema.sql), la même que « Comptes et e-mails » :
-// visited = pépites cochées « déjà visité », todo = favoris (« je veux y aller »).
+// visited = pépites cochées « déjà visité », todo = favoris (« je veux y aller »), team = camp voté (Léon / Cornouaille).
+// En haut : le match Léon vs Cornouaille (nombre de votants de chaque camp, barre VS).
 import { useEffect, useMemo, useState } from 'react';
 import { useAdminSession, rpc } from './adminAuth.js';
 import { Section, Gate, Who, ago, num } from './ui.jsx';
 import { PLACES } from '../data/placesLight.js';
+import { GRANDS_PAYS } from '../data/meta.js';
+import { TerritoryFlag } from '../components/Territory.jsx';
 
 const TOTAL = PLACES.filter((p) => p.available).length;
 
@@ -12,7 +15,30 @@ const TOTAL = PLACES.filter((p) => p.available).length;
 const DEMO = [
   ['Maëlle', 'maelle@example.com', 14, 6, 1], ['', 'yann.k@example.com', 3, 9, 2], ['Soizic', 'soizic@example.com', 22, 0, 0],
   ['Erwan', 'erwan@example.com', 1, 4, 5], ['', 'gwen@example.com', 0, 2, 12], ['Nolwenn', 'nolwenn@example.com', 9, 11, 3],
-].map(([name, email, visited, todo, d], i) => ({ id: String(i), name, email, visited, todo, last_sign_in_at: new Date(Date.now() - d * 864e5).toISOString() }));
+].map(([name, email, visited, todo, d], i) => ({ id: String(i), name, email, visited, todo, team: ['leon', 'cornouaille', 'cornouaille', null, 'leon', 'cornouaille'][i], last_sign_in_at: new Date(Date.now() - d * 864e5).toISOString() }));
+
+// Match Léon vs Cornouaille : votants de chaque camp (comptes seulement) et barre VS aux pourcentages
+function TeamMatch({ users }) {
+  const [leon, corn] = ['leon', 'cornouaille'].map((id) => GRANDS_PAYS.find((g) => g.id === id));
+  const n = (id) => users.filter((u) => u.team === id).length;
+  const l = n('leon'), r = n('cornouaille'), total = l + r;
+  const pl = total ? Math.round((l / total) * 100) : 50;
+  const side = (g, v, pct, right) => (
+    <div className={`st-vs-side ${right ? 'is-r' : ''}`}>
+      <span className="st-vs-flag"><TerritoryFlag region={g} /></span>
+      <div><b>{g.label}</b><span>{num(v)} votant{v > 1 ? 's' : ''}{total ? ` · ${pct} %` : ''}</span></div>
+    </div>
+  );
+  return (
+    <div className="st-card st-vs" style={{ '--leon': leon.color, '--corn': corn.color, '--pl': `${pl}%` }}>
+      <div className="st-vs-head">{side(leon, l, pl)}{side(corn, r, 100 - pl, true)}</div>
+      <div className="st-vs-bar" role="img" aria-label={total ? `Léon ${pl} %, Cornouaille ${100 - pl} %` : 'Aucun vote pour le moment'}>
+        <span className="st-vs-l" /><span className="st-vs-r" /><b className="st-vs-x" aria-hidden="true">VS</b>
+      </div>
+      <p className="st-muted">{total ? `${num(total)} votant${total > 1 ? 's' : ''} sur ${num(users.length)} joueur${users.length > 1 ? 's' : ''}` : 'Aucun vote pour le moment'} · vote dans la pop-up de géolocalisation, compté seulement avec un compte.</p>
+    </div>
+  );
+}
 
 const COLS = { visited: 'Déjà visités', todo: 'Favoris' };
 
@@ -81,11 +107,14 @@ export default function AppLeaderboard() {
   return (
     <div className="st-page">
       {head}
+      <Section title="Léon vs Cornouaille" count={num(users.filter((u) => u.team).length)}>
+        <TeamMatch users={users} />
+      </Section>
       <Section title="Joueurs" count={num(users.length)}>
         <div className="st-card">
           <div className="st-tablebox">
             <table className="st-grid">
-              <thead><tr><th className="is-num">Rang</th><th>Prénom</th><th>E-mail</th>{th('visited')}{th('todo')}<th>Dernière connexion</th></tr></thead>
+              <thead><tr><th className="is-num">Rang</th><th>Prénom</th><th>E-mail</th>{th('visited')}{th('todo')}<th>Camp</th><th>Dernière connexion</th></tr></thead>
               <tbody>
                 {rows.map((u, i) => (
                   <tr key={u.id}>
@@ -94,10 +123,11 @@ export default function AppLeaderboard() {
                     <td className="st-strong">{u.email}</td>
                     <td className="is-num">{num(u.visited)} <span className="st-muted">/ {num(TOTAL)}</span></td>
                     <td className="is-num">{num(u.todo)}</td>
+                    <td>{u.team ? <span className="st-team"><span className="st-vs-flag"><TerritoryFlag region={GRANDS_PAYS.find((g) => g.id === u.team)} /></span>{GRANDS_PAYS.find((g) => g.id === u.team)?.label}</span> : <span className="st-muted">—</span>}</td>
                     <td className="st-muted">{ago(u.last_sign_in_at)}</td>
                   </tr>
                 ))}
-                {!rows.length && <tr><td colSpan={6} className="st-muted">Aucun joueur pour le moment.</td></tr>}
+                {!rows.length && <tr><td colSpan={7} className="st-muted">Aucun joueur pour le moment.</td></tr>}
               </tbody>
             </table>
           </div>

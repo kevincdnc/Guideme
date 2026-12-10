@@ -194,6 +194,7 @@ begin
       coalesce(nullif(p.name, ''), u.raw_user_meta_data ->> 'full_name', u.raw_user_meta_data ->> 'name', '') as name,
       (select count(*) from jsonb_each(coalesce(p.progress -> 'visited', '{}'::jsonb)) m where coalesce(m.value ->> 'on', 'true') <> 'false') as visited,
       (select count(*) from jsonb_each(coalesce(p.progress -> 'todo', '{}'::jsonb)) m where coalesce(m.value ->> 'on', 'true') <> 'false') as todo,
+      p.progress -> 'team' ->> 'id' as team,
       p.updated_at as synced_at,
       exists (select 1 from admins a where a.email = lower(u.email)) as admin
     from auth.users u left join profiles p on p.id = u.id

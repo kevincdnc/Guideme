@@ -432,3 +432,23 @@ h1 .st-tag { margin-left: var(--sp-12); }
 .st-ph-ai { display: flex; align-items: center; gap: var(--sp-8); margin-top: var(--sp-8); font-size: var(--fs-sm); font-weight: var(--fw-semibold); cursor: pointer; }
 .st-ph-ai input { accent-color: var(--y-500); }
 .st-ph-ai small { display: block; font-weight: var(--fw-regular); opacity: .7; }
+
+/* Classement : match Léon vs Cornouaille (votants de chaque camp, barre VS aux couleurs des territoires) */
+.st-vs { display: flex; flex-direction: column; gap: var(--sp-16); padding: var(--sp-20); }
+.st-vs-head { display: flex; justify-content: space-between; gap: var(--sp-16); }
+.st-vs-side { display: flex; align-items: center; gap: var(--sp-12); }
+.st-vs-side.is-r { flex-direction: row-reverse; text-align: right; }
+.st-vs-side div { display: flex; flex-direction: column; gap: var(--sp-2); }
+.st-vs-side b { font: var(--fw-semibold) var(--fs-lg) / var(--lh-tight) var(--font-title); }
+.st-vs-side span { color: var(--st-muted); font-size: var(--fs-md); }
+.st-vs-flag { display: inline-flex; flex: none; }
+.st-vs-flag img { display: block; width: var(--sp-32); height: auto; border-radius: var(--r-2xs); }
+.st-vs-side .st-vs-flag img { width: var(--sp-48); border-radius: var(--r-xs); }
+.st-vs-bar { position: relative; display: flex; gap: var(--sp-2); height: var(--sp-16); }
+.st-vs-l, .st-vs-r { height: 100%; border-radius: var(--r-round); }
+.st-vs-l { width: var(--pl); background: var(--leon); transition: width .5s ease; }
+.st-vs-r { flex: 1; background: var(--corn); }
+.st-vs-x { position: absolute; top: 50%; left: var(--pl); transform: translate(-50%, -50%); display: grid; place-items: center; height: var(--sp-24); padding: 0 var(--sp-8); border-radius: var(--r-round); background: var(--g-900); color: var(--g-0); font: var(--fs-sm) / var(--lh-none) var(--font-brand); transition: left .5s ease; }
+.st-vs p { margin: 0; font-size: var(--fs-md); }
+.st-team { display: inline-flex; align-items: center; gap: var(--sp-8); }
+.st-team .st-vs-flag img { width: var(--sp-24); }
