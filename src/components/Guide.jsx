@@ -102,10 +102,14 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
     const r = ratios && pool[0] ? ratios[pool[0].src] : null;
     return r || 1.5;
   }, [ratios, pool]);
+  // Fiche en page complète (ordinateur) : les photos en largeur sont un peu plus larges (au moins 16:10,
+  // recadrées au centre en hauteur) ; les photos en hauteur gardent leur format
+  const WIDE = 1.6;
+  const widen = (r) => (full && r >= 1 ? Math.max(r, WIDE) : r);
   const ratioOf = (m, i) => {
     const r = ratios ? ratios[m.src] : null;
-    if (i === 0 || !r) return mainRatio;
-    return r < 1 ? r : Math.min(r, Math.max(mainRatio, 1));
+    if (i === 0 || !r) return widen(mainRatio);
+    return widen(r < 1 ? r : Math.min(r, Math.max(mainRatio, 1)));
   };
   // Défilement des photos de l'en-tête sans ouvrir la visionneuse (flèches discrètes au survol)
   const stripRef = useRef(null);

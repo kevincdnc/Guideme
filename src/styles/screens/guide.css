@@ -1028,6 +1028,18 @@ details.sources[open] > summary {
   }
   /* photos zoomées jusqu'en haut de l'écran, la barre GuideMe posée dessus ; elles finissent au même endroit
      qu'avant (barre 12 + 76 + hauteur d'origine), le titre ne descend pas */
+  /* dégradé sombre en haut des photos : la barre GuideMe transparente reste lisible */
+  .guide--full .hero-strip::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 2;
+    height: calc(var(--sp-80) * 2 + var(--sp-20));
+    background: linear-gradient(180deg, var(--ink-a60), var(--ink-a25) 55%, transparent);
+    pointer-events: none;
+  }
   /* photos bord à bord : sans marge sur les côtés ni arrondi */
   .guide--full .hero-strip {
     margin-left: calc(-1 * var(--sp-12));
@@ -1076,7 +1088,8 @@ details.sources[open] > summary {
   margin-top: var(--sp-6); /* descend de 3 px : le texte sur la ligne de base du texte du logo */
   padding: 0 var(--sp-12);
   border-radius: var(--tag-r);
-  background: var(--white-a8);
+  background: var(--white-a15);
+  backdrop-filter: blur(var(--sp-12));
   font-size: var(--fs-sm);
   color: var(--on-dark);
   white-space: nowrap;

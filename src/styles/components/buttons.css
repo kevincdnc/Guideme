@@ -400,3 +400,15 @@
     gap: var(--sp-6);
   }
 }
+
+/* Fiche (ordinateur) : boutons de la barre transparente, en verre clair sur les photos */
+@media (min-width: 900px) {
+  .fiche-bar .bar-btn {
+    background: var(--white-a15);
+    backdrop-filter: blur(var(--sp-12));
+  }
+  .fiche-bar .bar-btn:hover,
+  .fiche-bar .bar-btn.is-open {
+    background: var(--white-a30);
+  }
+}

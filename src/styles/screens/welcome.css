@@ -633,6 +633,12 @@
   .brand-bar.fiche-bar::before {
     content: none;
   }
+  /* fiche : barre transparente posée sur les photos (un dégradé sombre en haut des photos assure la lecture) ;
+     seul le fond change : logo, hauteur et marges identiques à la barre de l'accueil */
+  .brand-bar.fiche-bar {
+    background: transparent !important;
+    box-shadow: none;
+  }
 }
 @keyframes ficheBarGrow { from { width: 455px; } }
 /* très petits téléphones : après les règles de hauteur pour toujours l'emporter */
