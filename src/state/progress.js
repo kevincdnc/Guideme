@@ -40,9 +40,16 @@ function mark(marks, id, on) {
   return { ...rest, [id]: { on, at: new Date().toISOString() } };
 }
 
+// Pépites cochables sans compte : à la suivante, l'app peut demander la connexion (pop-up « Crée ton compte… »,
+// branchée par setVisitGate dans App.jsx) ; la coche n'est posée qu'une fois connecté
+export const FREE_VISITS = 10;
+let visitGate = null;
+export const setVisitGate = (f) => { visitGate = f; };
+
 export function toggleVisited(id) {
   const { visitedIds: _v, todoIds: _t, ...d } = progress.get();
   const on = !d.visited[id]?.on;
+  if (on && visitGate?.(id, Object.values(d.visited).filter((v) => v.on).length)) return;
   const next = { ...d, started: true, visited: mark(d.visited, id, on) };
   // Visitée : la pépite quitte la to-do list (le bouton to-do est masqué une fois le lieu visité)
   if (on && d.todo[id]?.on) next.todo = mark(d.todo, id, false);

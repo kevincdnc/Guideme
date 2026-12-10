@@ -26,7 +26,7 @@ import { Welcome, useWelcome, activeFilters, MapFilters, SheetRow, FiltersPage }
 import { protKeysOf } from './components/Protections.jsx';
 import { TerritoryFlag } from './components/Territory.jsx';
 import useIsDesktop from './hooks/useIsDesktop.js';
-import { useVisited, useTodo, isDev, prefs, setApp, useApp, when, initAuth, auth } from './state/index.js';
+import { useVisited, useTodo, isDev, prefs, setApp, useApp, when, initAuth, auth, progress, setVisitGate, FREE_VISITS, AUTH_CONFIGURED } from './state/index.js';
 import { PLACES, REGIONS, GRANDS_PAYS, getPlace, RANK, primaryTagOf } from './data/placesLight.js';
 import { TAG_BY_ID, listLabel, emptyText, ZONE_SUBJECT, norm, searchText } from './lib/listLabels.js';
 
@@ -156,6 +156,16 @@ export default function App() {
   const zoneRef = useRef(null);
   const [geoAsk, setGeoAsk] = useState(null); // pop-up « Activer ma position » : null | 'ask' | 'denied'
   const [signIn, setSignIn] = useState(false); // connexion ouverte depuis la pop-up géoloc (vote) ou « Voir toutes mes stats » ('stats' : stats ouvertes une fois connecté)
+  // 11e « Déjà visité » sans compte : pop-up « Crée ton compte pour continuer ta conquête » avec la photo de la pépite ;
+  // la coche est posée une fois connecté (« Plus tard » : rien n'est coché)
+  const [gate, setGate] = useState(null);
+  useEffect(() => {
+    setVisitGate((id, n) => {
+      if (n < FREE_VISITS || auth.get().status === 'signed' || !(AUTH_CONFIGURED || isDev())) return false;
+      setGate(id); return true;
+    });
+    return () => setVisitGate(null);
+  }, []);
   // Bouton de géolocalisation : position déjà autorisée → on localise ; sinon, la pop-up explique avant la demande du navigateur
   const geoOn = useApp('geo').on; // position suivie sur la carte
   const askLocate = () => {
@@ -665,6 +675,7 @@ export default function App() {
           onShowRegion={(r) => { setExplore(null); if (place) goMapRegion(r); else showRegion(r); }} />
       )}
       {geoAsk && <Suspense fallback={null}><GeoPrompt denied={geoAsk === 'denied'} onClose={() => setGeoAsk(null)} onAccept={() => mapRef.current?.locate()} onSignIn={() => { setGeoAsk(null); setSignIn(true); }} /></Suspense>}
+      {gate && <Suspense fallback={null}><Auth place={getPlace(gate)} onClose={() => { if (auth.get().status === 'signed' && !progress.get().visited[gate]?.on) toggleVisited(gate); setGate(null); }} onGuest={() => setGate(null)} /></Suspense>}
       {signIn && <Suspense fallback={null}><Auth onClose={() => { if (signIn === 'stats' && auth.get().status === 'signed') setAccount(0); setSignIn(false); }} onGuest={() => setSignIn(false)} /></Suspense>}
       {account != null && <Suspense fallback={null}><AccountPage tab={account} geoOn={geoOn} onGeo={(on) => (on ? mapRef.current?.locate() : mapRef.current?.stopLocate())} visited={visited} wanted={wanted} onClose={() => setAccount(null)} onOpen={(id) => { setAccount(null); open(id); }} /></Suspense>}
     </div>

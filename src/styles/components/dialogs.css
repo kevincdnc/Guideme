@@ -939,3 +939,136 @@
 
 @keyframes geoRing { 0% { transform: scale(.3); opacity: .45; } 100% { transform: scale(1.2); opacity: 0; } }
 
+
+/* ── .gate ── */
+/* Pop-up du 11e « Déjà visité » sans compte (Auth.jsx, prop place) : maquette Figma « Web 382px » / « Mobile 356px ».
+   Haut (262 px) : photo de la pépite en polaroïd incliné + tampon VISITÉ (public/stamp-visite-photo.svg, tiré de la maquette) */
+.auth .gate-box {
+  width: 382px;
+  max-width: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: var(--r-md);
+  background: color-mix(in srgb, var(--g-800) 60%, var(--g-900));
+}
+.gate-box .auth-close {
+  top: var(--sp-12);
+  right: var(--sp-24);
+  width: 28px;
+  height: 28px;
+  color: var(--white-a60);
+}
+.gate-cover {
+  position: relative;
+  height: 262px;
+}
+.gate-photo {
+  position: absolute;
+  left: 91px;
+  top: 34px;
+  width: 168px;
+  height: 168px;
+  padding: var(--sp-6);
+  border-radius: var(--r-md);
+  background: var(--g-0);
+  box-shadow: var(--shadow-lg);
+  transform: rotate(-1deg);
+}
+.gate-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: var(--r-sm);
+}
+.gate-stamp {
+  position: absolute;
+  left: 167px;
+  top: 138px;
+  width: 146px;
+  height: 101px;
+}
+.auth .gate-box .geo-body {
+  padding: calc(var(--sp-16) + var(--sp-2)) var(--sp-24) calc(var(--sp-24) + var(--sp-2));
+  text-align: center;
+}
+.gate-box .geo-body h2 {
+  margin: 0 auto;
+  max-width: 260px;
+  font: var(--fw-bold) var(--fs-2xl) / var(--lh-tight) var(--font-title);
+  letter-spacing: var(--ls-snug);
+}
+.auth .gate-box .geo-body > p {
+  margin-top: calc(var(--sp-12) - var(--sp-2));
+  font-size: var(--fs-base);
+}
+.gate-box .geo-body sup {
+  font-size: .7em;
+}
+.gate-perks {
+  display: flex;
+  justify-content: center;
+  gap: var(--sp-16);
+  margin: var(--sp-24) 0 0;
+  padding: 0;
+  list-style: none;
+  color: var(--green-400);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  white-space: nowrap;
+}
+.gate-perks li {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-6);
+}
+.gate-perks svg {
+  flex: none;
+  width: 14px;
+  height: 14px;
+}
+.gate-box .auth-google {
+  height: var(--sp-48);
+  margin-top: var(--sp-40);
+  border-radius: var(--r-md);
+}
+.gate-box .auth-or {
+  margin: var(--sp-12) 0;
+}
+.gate-box .auth-input {
+  height: 44px;
+  border-radius: var(--r-md);
+  font-weight: var(--fw-regular);
+}
+.gate-box .auth-input::placeholder {
+  color: var(--white-a60);
+}
+.gate-box .auth-submit {
+  height: var(--sp-48);
+  margin-top: var(--sp-8);
+  border-radius: var(--r-md);
+  font-size: var(--fs-base);
+}
+.gate-box .auth-guest {
+  margin-top: var(--sp-12);
+  font-size: var(--fs-md);
+}
+.gate-m {
+  display: none;
+}
+@media (max-width: 899px) {
+  .auth:has(.gate-box) {
+    place-items: center;
+    padding: var(--sp-16);
+  }
+  .auth .gate-box {
+    width: 356px;
+    padding-bottom: 0;
+  }
+  .gate-cover {
+    zoom: .87;
+  }
+  .gate-m {
+    display: inline;
+  }
+}

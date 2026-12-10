@@ -7,7 +7,7 @@ import TypeIcon from './TypeIcon.jsx';
 import { TerritoryFlag, preloadFlags } from './Territory.jsx';
 import { Logo, PROT_GROUPS, protKeysOf } from './Protections.jsx';
 import { PLACES, TAGS, GRANDS_PAYS } from '../data/placesLight.js';
-import { prefs, setPref, setApp, when } from '../state/index.js';
+import { prefs, setPref, setApp, when, auth } from '../state/index.js';
 
 const BASE = import.meta.env.BASE_URL;
 export const MAX_FILTERS = 6;
@@ -20,6 +20,12 @@ export function useWelcome(enabled) {
   const [open, setOpen] = useState(false);
   useEffect(() => {
     if (!enabled) return undefined;
+    // déjà connecté (session ouverte ou gardée sur l'appareil) : pas de popup d'accueil
+    const signed = () => {
+      if (auth.get().status === 'signed') return true;
+      try { return Object.keys(localStorage).some((k) => /^sb-.*-auth-token$|^guideme:demo-auth$/.test(k)); } catch { return false; }
+    };
+    if (signed()) return undefined;
     const seen = prefs.get().welcomeSeen;
     // TEST : la popup s'affiche à chaque chargement, sur mobile et sur ordinateur (déclenchement à réajuster plus tard)
     void seen;
@@ -27,11 +33,11 @@ export function useWelcome(enabled) {
     // mobile (pas de loader) : dès que l'aperçu de la carte est là
     if (window.innerWidth >= 900) {
       let t;
-      const show = () => { t = setTimeout(() => { setOpen(true); setApp({ welcomeOpen: true }); }, 1400); };
+      const show = () => { t = setTimeout(() => { if (signed()) return; setOpen(true); setApp({ welcomeOpen: true }); }, 1400); };
       const off = when('loaderDone', show); // le loader attend la carte (12 s au plus)
       return () => { off(); clearTimeout(t); };
     }
-    const t = setTimeout(() => { setOpen(true); setApp({ welcomeOpen: true }); }, 450);
+    const t = setTimeout(() => { if (signed()) return; setOpen(true); setApp({ welcomeOpen: true }); }, 450);
     return () => clearTimeout(t);
   }, [enabled]);
   const close = () => { setPref({ welcomeSeen: true }); setOpen(false); setApp({ welcomeOpen: false }); };
