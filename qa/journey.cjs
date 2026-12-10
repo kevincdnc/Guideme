@@ -51,8 +51,8 @@ async function run(b, dev, opts) {
   await q.click('.profile-btn'); await q.waitForTimeout(500);
   if (process.env.QA_ACCOUNTS) { await q.click('.auth-guest'); await q.waitForTimeout(400); } // comptes ouverts : « Continuer sans compte »
   await q.click('.profile-id'); await q.waitForSelector('.acc-body'); await q.waitForTimeout(800);
-  const hero = await q.textContent('.acc-hero-txt em');
-  ok('Mon compte : 1 pépite visitée', hero.trim() === '1', hero);
+  const hero = await q.textContent('.conq-txt b');
+  ok('Mon compte : 1 pépite visitée', hero.trim().startsWith('1/'), hero);
   await q.locator('.acc-tabs button').nth(2).click(); await q.waitForTimeout(500);
   ok('Mon compte : Ar-Men dans la to-do', (await q.textContent('.acc-body')).includes('Ar-Men'));
 

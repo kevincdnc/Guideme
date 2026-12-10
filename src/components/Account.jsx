@@ -86,8 +86,6 @@ function Settings({ geoOn, onGeo }) {
 const BASE = import.meta.env.BASE_URL;
 const SITE = () => `${location.origin}${BASE}`;
 
-// Anneau de progression (même dessin que la popup de progression, version claire)
-const AccRing = (props) => <Ring cls="acc-ring" size={72} {...props} />;
 
 const Pencil = () => <svg className="acc-pencil" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z" /><path d="M13.5 6.5l4 4" /></svg>;
 
@@ -108,23 +106,32 @@ function Conquest({ places, done, todo, visited, onShare }) {
   const others = places.filter((p) => !visited.includes(p.id));
   const rest = places.length - done.length;
   const pays = GRANDS_PAYS.flatMap((g) => g.pays.filter((r) => r.ids.length).map((r) => { const m = r.ids.filter((id) => visited.includes(id)).length; return { ...r, g: g.id, m, n: r.ids.length, c: Math.round((m / r.ids.length) * 100) }; }));
+  // Léon / Cornouaille : part des pépites de chaque grand pays (comme « Mes tampons de territoires »)
+  const fams = GRANDS_PAYS.map((g) => { const list = pays.filter((r) => r.g === g.id); const n = list.reduce((t, r) => t + r.m, 0); const all = list.reduce((t, r) => t + r.n, 0); return { g, all, c: all ? Math.round((n / all) * 100) : 0 }; }).filter((f) => f.all);
   const types = TAGS.map((t) => { const all = places.filter((p) => p.tags?.includes(t.id)); const n = all.filter((p) => visited.includes(p.id)).length; return { ...t, all: all.length, n, c: all.length ? Math.round((n / all.length) * 100) : 0 }; }).filter((t) => t.all);
   return (
     <>
       <div className="acc-bento">
-        <section className="acc-hero">
-          <span className="acc-hero-herm" aria-hidden="true"><Icon name="hermine" size={120} /></span>
-          <span className="acc-kicker">Ma conquête du Penn‑ar‑Bed</span>
-          <AccRing pct={pct} size={208} stroke={14}><img className="acc-hero-flag" src={`${BASE}territoires/finistere.svg`} alt="" /><b className="acc-hero-pct">{pct}<small>%</small></b></AccRing>
-          <div className="acc-hero-txt">
+        {/* Ma conquête du Finistère : même style que l'illustration de la connexion (photo de côte assombrie,
+            titre + étiquette jaune, anneau jaune, Léon / Cornouaille dans deux pastilles noires) */}
+        <section className="acc-hero" style={{ '--conq-bg': `url(${BASE}conquete-fond.webp)` }}>
+          <div className="conq-head">
+            <h2 className="conq-title">Ma Conquête <span className="conq-tag">du Finistère</span></h2>
+            <img className="conq-flag" src={`${BASE}territoires/finistere.svg`} alt="" width="56" height="40" />
+          </div>
+          <Ring cls="conq-ring" pct={pct} size={200} stroke={18}><b className="conq-pct">{pct}<small>%</small></b></Ring>
+          <div className="conq-txt">
             <strong>du Finistère conquis</strong>
-            <span><em>{done.length}</em> pépite{done.length > 1 ? 's' : ''} visitée{done.length > 1 ? 's' : ''} sur {places.length}</span>
+            <span>Pépites visitées <b>{done.length}/{places.length}</b></span>
           </div>
-          <div className="acc-hero-btns">
-            <button className="acc-defi" onClick={() => onShare('defi')}><Icon name="trophy" size={16} />Défier mes amis</button>
-            <button className="acc-partage" data-track="partager-conquete" onClick={() => onShare('share')}><Icon name="share" size={16} />Partager</button>
+          <ul className="conq-fams">
+            {fams.map((f) => <li key={f.g.id}><span className="conq-fam-flag"><TerritoryFlag region={f.g} /></span><b>{f.c}&nbsp;%</b><span className="sr-only">{f.g.label}</span></li>)}
+          </ul>
+          <div className="conq-btns">
+            <button className="conq-btn conq-btn--light" onClick={() => onShare('defi')}><Icon name="trophy" size={16} />Défier mes amis</button>
+            <button className="conq-btn conq-btn--dark" data-track="partager-conquete" onClick={() => onShare('share')}><Icon name="share" size={16} />Partager</button>
           </div>
-          <p className="acc-rank"><Icon name="trophy" size={14} />Ton classement parmi les joueurs GuideMe arrive bientôt</p>
+          <p className="conq-rank"><Icon name="trophy" size={14} />Ton classement parmi les joueurs GuideMe arrive bientôt</p>
         </section>
         <section className="acc-mapcard"><MyMap visited={done} others={others} /><span className="acc-map-chip"><i className="acc-legend" />{done.length} pépite{done.length > 1 ? 's' : ''} cochée{done.length > 1 ? 's' : ''}</span></section>
         <div className="acc-minis">

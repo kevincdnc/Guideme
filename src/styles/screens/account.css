@@ -1,5 +1,4 @@
 /* Mon compte */
-
 /* ── .account ── */
 .account {
   position: fixed;
@@ -314,26 +313,6 @@
   stroke: var(--g-0);
   stroke-width: 5;
 }
-.acc-ring {
-  position: relative;
-  display: grid;
-  place-items: center;
-}
-.acc-ring svg {
-  position: absolute;
-  inset: 0;
-}
-.acc-ring-track {
-  stroke: var(--g-100);
-}
-.acc-ring-arc {
-  stroke: var(--green-500);
-}
-.acc-ring-in {
-  position: relative;
-  display: grid;
-  place-items: center;
-}
 .acc-flag {
   display: grid;
   place-items: center;
@@ -487,70 +466,6 @@
   grid-template-rows: 1fr auto;
   gap: var(--sp-12);
 }
-.acc-hero {
-  grid-row: 1 / span 2;
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
-  display: flex;
-  flex-direction: column;
-  border-radius: var(--r-lg);
-  color: var(--ink);
-}
-.acc-hero-herm {
-  position: absolute;
-  z-index: -1;
-  grid-template-columns: repeat(6, 1fr);
-  place-items: center;
-  display: block;
-  padding: 0;
-  inset: auto var(--sp-20) var(--sp-16) auto;
-  transform: rotate(-8deg);
-  color: var(--y-700);
-  opacity: .12;
-}
-.acc-kicker {
-  font-size: var(--fs-xs);
-  font-weight: var(--fw-bold);
-  letter-spacing: var(--ls-caps);
-  text-transform: uppercase;
-  color: var(--blue-700);
-}
-.acc-hero .acc-ring {
-  flex: none;
-  filter: drop-shadow(0 8px 20px var(--ink-a8));
-  margin-top: var(--sp-4);
-}
-.acc-hero .acc-ring-track {
-  stroke: var(--g-0);
-}
-.acc-hero .acc-ring-arc {
-  stroke: var(--blue-500);
-}
-.acc-hero-flag {
-  object-fit: contain;
-  width: 56px;
-  height: 38px;
-}
-.acc-hero-pct {
-  line-height: var(--lh-none);
-  color: var(--blue-700);
-  font-family: var(--font-brand);
-  font-weight: var(--fw-regular);
-  letter-spacing: 0;
-  font-size: var(--fs-6xl);
-}
-.acc-hero-txt strong {
-  font-family: var(--font-title);
-  line-height: var(--lh-tight);
-  letter-spacing: var(--ls-tight);
-  font-size: var(--fs-3xl);
-}
-.acc-hero-txt em {
-  font-style: normal;
-  font-weight: var(--fw-bold);
-  color: var(--blue-500);
-}
 .acc-defi:hover {
   background: var(--blue-600);
   transform: translateY(-1px);
@@ -666,23 +581,6 @@
   box-shadow: var(--shadow-md);
   transform: rotate(-6deg);
 }
-.acc-hero::after {
-  left: 0;
-  right: 0;
-  top: 0;
-  height: var(--sp-6);
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  border-radius: inherit;
-  background: linear-gradient(115deg, transparent 30%, var(--white-a60) 45%, transparent 58%);
-  opacity: .7;
-}
-.acc-hero .acc-kicker {
-  color: var(--blue-700);
-}
 .acc-fam + .acc-fam {
   margin-top: var(--sp-24);
 }
@@ -706,19 +604,6 @@
 .acc-fam-head .acc-meter > span {
   background: var(--fam);
 }
-.acc-hero {
-  padding: var(--sp-40) var(--sp-32);
-}
-.acc-hero-btns {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: var(--sp-8);
-  margin-top: var(--sp-8);
-}
-.acc-hero-btns .acc-defi {
-  margin: 0;
-}
 .acc-partage {
   display: inline-flex;
   align-items: center;
@@ -736,16 +621,6 @@
 .acc-partage:hover {
   background: var(--g-50);
 }
-.acc-rank {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--sp-6);
-  margin: 0;
-  font-size: var(--fs-sm);
-  color: var(--ink-3);
-  justify-content: center;
-  text-align: center;
-}
 .acc-tile--rest::before {
   background: radial-gradient(var(--white-a15) 1px, transparent 2px) 0 0 / var(--sp-12) var(--sp-12), linear-gradient(150deg, var(--blue-500) 0%, var(--blue-700) 100%);
 }
@@ -756,20 +631,9 @@
   line-height: var(--lh-none);
 }
 /* Mon compte › bloc Finistère : contour en dégradé, plus brillant, compteurs réduits d'une taille */
-.acc-hero {
-  border: 2px solid transparent;
-  background: radial-gradient(60% 45% at 50% 40%, var(--g-0) 0%, transparent 100%) padding-box, linear-gradient(180deg, var(--blue-50) 0%, var(--g-0) 38%, var(--y-50) 62%, var(--y-100) 85%, var(--y-200) 100%) padding-box, linear-gradient(170deg, var(--blue-100) 0%, var(--g-0) 45%, var(--y-200) 80%, var(--y-500) 100%) border-box;
-  box-shadow: var(--shadow-md);
-}
 /* Mon compte : onglets à la hauteur des tags (40 px, 48 px avec le fond) ; bloc Penn-ar-Bed : contour 1 px, 8 px entre drapeau et % */
 .acc-tabs button {
   height: var(--tag-h);
-}
-.acc-hero {
-  border-width: 1px;
-}
-.acc-hero .acc-ring-in {
-  gap: var(--sp-8);
 }
 .acc-settings .acc-partage {
   flex: none;
@@ -787,9 +651,6 @@
   }
   .acc-tabs button:not(.seg-set) > svg {
     display: none;
-  }
-  .acc-rank {
-    font-size: var(--fs-xs);
   }
   .acc-settings li:has(.acc-set-btn, .acc-partage) {
     flex-wrap: wrap;
@@ -859,18 +720,8 @@
     grid-template-columns: 1fr;
     grid-template-rows: none;
   }
-  .acc-hero {
-    grid-row: auto;
-    gap: var(--sp-16);
-  }
 }
 /* Ma conquête v2 : bloc Finistère épuré (centré, grande hermine), tampons par famille Léon / Cornouaille */
-.acc-hero {
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  gap: var(--sp-16);
-}
 @media (max-width: 899px) {
   .acc-defi {
     margin-top: var(--sp-4);
@@ -959,48 +810,14 @@
     width: 40px;
     height: 40px;
   }
-  .acc-hero-txt {
-    align-items: center;
-  }
-}
-.acc-hero-txt {
-  display: flex;
-  flex-direction: column;
-  min-width: 0;
-  align-items: center;
-  gap: var(--sp-4);
 }
 @media (max-width: 899px) {
-  .acc-kicker {
-    text-align: center;
-  }
-  .acc-hero .acc-ring {
-    width: 168px !important;
-    height: 168px !important;
-  }
-  .acc-hero .acc-ring svg {
-    width: 168px;
-    height: 168px;
-  }
-  .acc-hero-flag {
-    width: 44px;
-    height: 30px;
-  }
-  .acc-hero-txt strong {
-    font-size: var(--fs-2xl);
-  }
   .acc-stamps {
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: var(--sp-8);
   }
   .acc-fam-head .acc-meter {
     flex-basis: 64px;
-  }
-  .acc-hero {
-    padding: var(--sp-32) var(--sp-20) var(--sp-24);
-  }
-  .acc-hero-pct {
-    font-size: var(--fs-5xl);
   }
   .acc-minis .acc-tile b {
     font-size: var(--fs-3xl);
@@ -1013,15 +830,6 @@
   line-height: var(--lh-tight);
 }
 /* ── .acc-* ── */
-.acc-hero-txt span {
-  font-size: var(--fs-lg);
-  color: var(--ink-2);
-}
-@media (max-width: 899px) {
-  .acc-hero-txt span {
-    font-size: var(--fs-base);
-  }
-}
 /* ── .prot (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
 .prot b {
   font-size: var(--fs-sm);
@@ -1209,19 +1017,10 @@
   color: var(--white-a60) !important;
 }
 /* ── .acc-* ── */
-.acc-hero-pct small {
-  margin-left: var(--sp-2);
-  font-size: var(--fs-2xl);
-}
 .acc-badges small {
   font-size: var(--fs-md);
   color: var(--ink-3);
   font-weight: var(--fw-semibold);
-}
-@media (max-width: 899px) {
-  .acc-hero-pct small {
-    font-size: var(--fs-xl);
-  }
 }
 /* ── .pm-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
 @media (max-width: 899px) {
@@ -1358,7 +1157,6 @@
 }
 /* ── Animations ── */
 @keyframes veil-spin { to { transform: rotate(360deg); } }
-
 @media (min-width: 900px) {
   /* types un peu plus petits */
   .wl-types {
@@ -1373,5 +1171,192 @@
   }
   .wl-type.is-on {
     transform: translateX(0) scale(1);
+  }
+}
+/* ===== Mon compte › Ma conquête du Finistère (bloc principal) : maquette Figma « Frame 188 », même style que
+   l'illustration de la connexion. Photo de côte (public/conquete-fond.webp) assombrie, titre + étiquette jaune
+   inclinée, drapeau du Finistère en haut à droite, anneau jaune, Léon / Cornouaille dans deux pastilles noires,
+   boutons blanc (Défier) et noir (Partager). ===== */
+.acc-hero {
+  grid-row: 1 / span 2;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-16);
+  padding: var(--sp-24);
+  border-radius: var(--r-lg);
+  background: linear-gradient(var(--ink-a40), var(--ink-a40)), var(--conq-bg) center / cover no-repeat, var(--g-900);
+  box-shadow: var(--shadow-md);
+  color: var(--g-0);
+  text-align: center;
+}
+.conq-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--sp-16);
+  align-self: stretch;
+  text-align: left;
+}
+.conq-title {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--sp-6);
+  margin: 0;
+  font: var(--fw-bold) var(--fs-3xl) / var(--lh-tight) var(--font-title);
+  letter-spacing: var(--ls-tight);
+}
+.conq-tag {
+  padding: 0 var(--sp-8);
+  border-radius: var(--r-xs);
+  background: var(--y-500);
+  box-shadow: var(--sp-2) var(--sp-2) 0 var(--g-0);
+  color: var(--g-900);
+  transform: rotate(-2deg);
+}
+.conq-flag {
+  flex: none;
+  display: block;
+  width: 56px;
+  height: 40px;
+  object-fit: contain;
+}
+.conq-ring {
+  position: relative;
+  display: grid;
+  place-items: center;
+  flex: none;
+  margin-top: var(--sp-8);
+}
+.conq-ring svg {
+  position: absolute;
+  inset: 0;
+}
+.conq-ring-track {
+  stroke: var(--white-a30);
+}
+.conq-ring-arc {
+  stroke: var(--y-500);
+}
+.conq-ring-in {
+  position: relative;
+}
+.conq-pct {
+  font: var(--fw-bold) var(--fs-6xl) / var(--lh-none) var(--font-title);
+  letter-spacing: var(--ls-tight);
+}
+.conq-pct small {
+  margin-left: var(--sp-2);
+  font-size: var(--fs-2xl);
+  color: var(--white-a60);
+}
+.conq-txt {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+}
+.conq-txt strong {
+  font: var(--fw-bold) var(--fs-2xl) / var(--lh-tight) var(--font-title);
+  letter-spacing: var(--ls-tight);
+}
+.conq-txt span {
+  font-size: var(--fs-base);
+  color: var(--white-a60);
+}
+.conq-txt b {
+  color: var(--white-a85);
+}
+.conq-fams {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--sp-8);
+  align-self: stretch;
+  margin: var(--sp-4) 0 0;
+  padding: 0;
+  list-style: none;
+}
+.conq-fams li {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-12);
+  height: calc(var(--sp-48) + var(--sp-8));
+  border-radius: var(--r-md);
+  background: var(--ink-a60);
+  backdrop-filter: blur(var(--sp-8));
+}
+.conq-fam-flag {
+  display: grid;
+  width: 40px;
+  height: 28px;
+}
+.conq-fams b {
+  font: var(--fw-bold) var(--fs-2xl) / var(--lh-none) var(--font-title);
+}
+.conq-btns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--sp-8);
+  align-self: stretch;
+}
+.conq-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-8);
+  height: var(--tag-h);
+  border-radius: var(--tag-r);
+  font-size: var(--tag-fs);
+  font-weight: var(--fw-bold);
+  white-space: nowrap;
+  transition: background .15s, transform .15s;
+}
+.conq-btn:hover {
+  transform: translateY(-1px);
+}
+.conq-btn--light {
+  background: var(--g-0);
+  color: var(--g-900);
+}
+.conq-btn--light:hover {
+  background: var(--g-50);
+}
+.conq-btn--dark {
+  background: var(--g-900);
+  border: 1px solid var(--white-a15);
+  color: var(--g-0);
+}
+.conq-btn--dark:hover {
+  background: var(--g-800);
+}
+.conq-rank {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-6);
+  margin: 0;
+  font-size: var(--fs-sm);
+  color: var(--white-a60);
+}
+@media (max-width: 899px) {
+  .acc-hero {
+    grid-row: auto;
+    padding: var(--sp-20);
+  }
+  .conq-title {
+    font-size: var(--fs-2xl);
+  }
+  .conq-flag {
+    width: 44px;
+    height: 32px;
+  }
+  .conq-fams b,
+  .conq-txt strong {
+    font-size: var(--fs-xl);
+  }
+  .conq-rank {
+    font-size: var(--fs-xs);
   }
 }

@@ -430,9 +430,6 @@
 .geo-body {
   padding: var(--sp-24) var(--sp-16) var(--sp-8);
 }
-.acc-hero .geo-vs {
-  margin: auto 0 0;
-}
 /* ==========================================================================
    Connexion / création de compte (src/components/Auth.jsx) : même pop-up que « Activer ma position »
    ========================================================================== */
@@ -500,6 +497,8 @@
 .login-illu {
   display: block;
   width: 324px; /* 356 px du dessin réduit de 9 % */
+  /* ombre douce qui suit les formes (carte, photo, tampon) : donne de la profondeur sur le fond sombre */
+  filter: drop-shadow(0 var(--sp-12) var(--sp-16) var(--ink-a60)) drop-shadow(0 var(--sp-2) var(--sp-4) var(--ink-a40));
   max-width: calc(100% - var(--sp-24));
   height: auto;
 }
@@ -528,7 +527,7 @@
   margin-top: var(--sp-32);
 }
 .gate-box.login-box .auth-guest {
-  margin-top: var(--sp-32);
+  margin-top: var(--sp-40);
 }
 /* infobulle des mentions (données, mode test) : bouton « i » en haut à gauche, en miroir de la croix */
 .auth-info {
