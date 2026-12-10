@@ -58,14 +58,17 @@ export default function Auth({ onClose, onGuest, place }) {
       <div className={`geo-box ${step === 'start' ? (place ? 'gate-box' : 'gate-box login-box') : ''} ${place ? 'is-gate' : ''}`}>
         <button className="auth-close" onClick={onClose} aria-label="Fermer"><Icon name="close" size={step === 'start' ? 14 : 18} stroke={step === 'start' ? 2.5 : 2.4} /></button>
         {step === 'start' && place && (
-          <div className="gate-cover" aria-hidden="true">
+          <div className="login-cover" aria-hidden="true">
+          <BrandMark className="auth-logo" />
+          <div className="gate-cover">
             <span className="gate-photo">{(place.hero?.src || place.thumb) && <SafeImg src={sized(place.hero?.src || place.thumb, 480)} alt="" width="156" height="156" />}</span>
             <img className="gate-stamp" src={`${BASE}stamp-visite-photo.svg`} alt="" width="146" height="101" />
+          </div>
           </div>
         )}
         {/* connexion de base : les mentions (données, mode test) rangées dans une infobulle en haut à gauche,
             ouverte au survol ou au toucher, pour garder le bas de la pop-up aéré */}
-        {step === 'start' && !place && (
+        {step === 'start' && (
           <div className={`auth-info ${info ? 'is-open' : ''}`}>
             <button className="auth-info-btn" aria-label="Tes données" aria-expanded={info} onClick={() => setInfo(!info)}><Icon name="info" size={16} /></button>
             <div className="auth-info-tip" role="note">
@@ -91,7 +94,10 @@ export default function Auth({ onClose, onGuest, place }) {
                 {['100 % gratuit', 'Zéro pub', 'Sans mot de passe'].map((t) => <li key={t}><Icon name="check" size={14} stroke={3} />{t}</li>)}
               </ul>
               <button className="auth-google" data-track="gate-google" onClick={google} disabled={busy}><img src={`${BASE}icons/google.svg`} alt="" width="18" height="18" />Continuer avec Google</button>
-              {EMAIL_LOGIN && (
+              {EMAIL_LOGIN && !mail && !email && (
+                <button className="auth-mail" data-track="gate-email-lien" onClick={() => { setMail(true); setTimeout(() => document.getElementById('auth-email')?.focus(), 50); }}>Pas de compte Google&nbsp;? <u>Continuer avec un e-mail</u></button>
+              )}
+              {EMAIL_LOGIN && (mail || email) && (
                 <>
                   <div className="auth-or"><span>ou</span></div>
                   <form onSubmit={askCode} noValidate>
