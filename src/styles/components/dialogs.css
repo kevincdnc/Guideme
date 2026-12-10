@@ -488,24 +488,20 @@
 }
 
 /* ── .auth ── */
-/* Mini-couverture de la connexion : carte du Finistère sous un voile noir, logo GuideMe.bzh en bas à gauche
-   (même retrait et même arrondi que l'illustration de la pop-up géoloc) */
-.auth-cover {
-  position: relative;
+/* Connexion de base (avatar, « Voir toutes mes stats », vote) : même pop-up que celle du 11e « Déjà visité » (.gate-box),
+   en haut le logo GuideMe.bzh puis l'illustration « Ma conquête du Finistère » (public/login-illu.webp, 356 × 228) */
+.login-cover {
   display: flex;
-  align-items: flex-end;
-  height: 112px;
-  padding: var(--sp-16);
-  border-radius: var(--r-md);
-  overflow: hidden;
-  background-size: cover;
-  background-position: 50% 42%;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-16);
+  padding-top: calc(var(--sp-24) + var(--sp-4));
 }
-.auth-cover::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(180deg, var(--ink-a40) 0%, var(--ink-a85) 100%);
+.login-illu {
+  display: block;
+  width: 356px;
+  max-width: calc(100% - var(--sp-24));
+  height: auto;
 }
 .auth-logo {
   position: relative;
@@ -517,15 +513,15 @@
   width: auto;
   height: 26px;
 }
-.auth .auth-has-cover .geo-body {
-  padding-top: var(--sp-20);
+/* sur mobile la pop-up est rendue dans la barre du haut : on retire la marge auto de son logo (.topbar .brand) */
+.auth .login-cover .auth-logo {
+  margin: 0;
 }
-.auth-has-cover .auth-close {
-  top: var(--sp-24);
-  right: var(--sp-24);
-  background: var(--ink-a60);
+.auth .login-box .geo-body {
+  padding-top: var(--sp-8);
 }
 .auth .geo-body p.auth-privacy {
+  margin-top: var(--sp-8);
   text-align: center;
 }
 .auth-privacy a {
@@ -1077,12 +1073,16 @@
   display: none;
 }
 @media (max-width: 899px) {
+  /* plus haute que l'écran (petits téléphones, connexion de base avec logo + illustration) : on fait défiler
+     la pop-up au lieu de couper son haut (marges auto : centrée quand elle tient, collée en haut sinon) */
   .auth:has(.gate-box) {
     place-items: center;
     padding: var(--sp-16);
+    overflow-y: auto;
   }
   .auth .gate-box {
     width: 356px;
+    margin: auto;
     padding-bottom: 0;
   }
   .gate-cover {

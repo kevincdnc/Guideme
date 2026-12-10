@@ -53,9 +53,8 @@ export default function Auth({ onClose, onGuest, place }) {
   return (
     <div className="geo-prompt auth" role="dialog" aria-modal="true" aria-labelledby="auth-title">
       <div className="geo-scrim" onClick={onClose} />
-      <div className={`geo-box ${step === 'start' ? (place ? 'gate-box' : 'auth-has-cover') : ''} ${place ? 'is-gate' : ''}`}>
-        <button className="auth-close" onClick={onClose} aria-label="Fermer"><Icon name="close" size={place ? 14 : 18} stroke={place ? 2.5 : 2.4} /></button>
-        {/* mini-couverture GuideMe.bzh : la carte du Finistère (même image que la popup d'accueil) sous un voile noir, logo par-dessus */}
+      <div className={`geo-box ${step === 'start' ? (place ? 'gate-box' : 'gate-box login-box') : ''} ${place ? 'is-gate' : ''}`}>
+        <button className="auth-close" onClick={onClose} aria-label="Fermer"><Icon name="close" size={step === 'start' ? 14 : 18} stroke={step === 'start' ? 2.5 : 2.4} /></button>
         {step === 'start' && place && (
           <div className="gate-cover" aria-hidden="true">
             <span className="gate-photo">{(place.hero?.src || place.thumb) && <SafeImg src={sized(place.hero?.src || place.thumb, 480)} alt="" width="156" height="156" />}</span>
@@ -63,8 +62,11 @@ export default function Auth({ onClose, onGuest, place }) {
           </div>
         )}
         {step === 'start' && !place && (
-          <div className="auth-cover" aria-hidden="true" style={{ backgroundImage: `url(${BASE}map-preview.webp)` }}>
+          // connexion de base (avatar, « Voir toutes mes stats », vote) : logo GuideMe.bzh puis l'illustration
+          // « Ma conquête du Finistère » + photo tamponnée (dessinée sur Figma, design/illustrations/login-basic.svg)
+          <div className="login-cover" aria-hidden="true">
             <BrandMark className="auth-logo" />
+            <img className="login-illu" src={`${BASE}login-illu.webp`} alt="" width="356" height="228" />
           </div>
         )}
         <div className="geo-body">
@@ -89,21 +91,21 @@ export default function Auth({ onClose, onGuest, place }) {
           )}
           {step === 'start' && !place && (
             <>
-              <h2 id="auth-title">Ton Penn&#8209;ar&#8209;Bed en poche</h2>
-              <p>Ta conquête te suit sur tous tes écrans.</p>
+              <h2 id="auth-title">Garde tous tes tampons</h2>
+              <p>Retrouve tes stats et partage ta conquête du Finistère. Nouveau ou déjà inscrit, c'est le même bouton.</p>
+              <ul className="gate-perks">
+                {['100 % gratuit', 'Zéro pub', 'Sans mot de passe'].map((t) => <li key={t}><Icon name="check" size={14} stroke={3} />{t}</li>)}
+              </ul>
               <button className="auth-google" data-track="connexion-google" onClick={google} disabled={busy}><img src={`${BASE}icons/google.svg`} alt="" width="18" height="18" />Continuer avec Google</button>
               {EMAIL_LOGIN && (
                 <>
                   <div className="auth-or"><span>ou</span></div>
                   <form onSubmit={askCode} noValidate>
-                    <label className="auth-label" htmlFor="auth-email">Ton e-mail</label>
-                    <input id="auth-email" className="auth-input" type="email" inputMode="email" autoComplete="email" placeholder="anne@gmail.com" value={email} onChange={(e) => { setEmail(e.target.value); setErr(''); }} />
-                    <button className="geo-btn geo-btn--go auth-submit" data-track="connexion-email" disabled={busy}><Icon name="mail" size={16} />Recevoir mon code</button>
+                    <input id="auth-email" className="auth-input" type="email" inputMode="email" autoComplete="email" placeholder="Ton e-mail" aria-label="Ton e-mail" value={email} onChange={(e) => { setEmail(e.target.value); setErr(''); }} />
+                    <button className="geo-btn geo-btn--go auth-submit" data-track="connexion-email" disabled={busy}><span>Recevoir mon code<span className="gate-m"> par email</span></span></button>
                   </form>
-                  <p className="auth-note">Pas de mot de passe : on t'envoie un code à 6 chiffres. Nouveau ? Ton compte est créé au passage.</p>
                 </>
               )}
-              <p className="auth-note auth-privacy">Zéro pub, aucune revente de tes données. <a href={`${BASE}confidentialite/`} target="_blank" rel="noreferrer">En savoir plus</a></p>
             </>
           )}
           {step === 'code' && (
@@ -129,6 +131,7 @@ export default function Auth({ onClose, onGuest, place }) {
           )}
           {err && <p className="geo-denied" role="alert">{err}</p>}
           {step === 'start' && <button className="auth-guest" data-track={place ? 'gate-plus-tard' : 'continuer-sans-compte'} onClick={onGuest}>{place ? 'Plus tard' : 'Continuer sans compte'}</button>}
+          {step === 'start' && !place && <p className="auth-note auth-privacy">Aucune revente de tes données. <a href={`${BASE}confidentialite/`} target="_blank" rel="noreferrer">En savoir plus</a></p>}
           {isDev() && !place && <p className="auth-note">Mode test : comptes simulés sur cet appareil (code 123456).</p>}
         </div>
       </div>
