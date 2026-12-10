@@ -497,8 +497,7 @@
 .login-illu {
   display: block;
   width: 324px; /* 356 px du dessin réduit de 9 % */
-  /* ombre douce qui suit les formes (carte, photo, tampon) : donne de la profondeur sur le fond sombre */
-  filter: drop-shadow(0 var(--sp-12) var(--sp-16) var(--ink-a60)) drop-shadow(0 var(--sp-2) var(--sp-4) var(--ink-a40));
+  /* les ombres sont dans le dessin (design/illustrations/login-basic.svg) */
   max-width: calc(100% - var(--sp-24));
   height: auto;
 }
