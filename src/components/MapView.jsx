@@ -290,8 +290,9 @@ const MapView = forwardRef(function MapView({ onZoomChange, places, selectedId, 
         const c = [pos.coords.longitude, pos.coords.latitude];
         if (!app.get().geo.on) {
           setApp({ geo: { on: true, denied: false, at: c } }); // at : 1re position
-          // ville du joueur (une fois par activation) : gardée dans sa progression et comptée dans le Studio
-          cityAt(c).then((city) => { if (city && setCity(city)) window.dispatchEvent(new CustomEvent('gm-city', { detail: city })); });
+          // ville du joueur (une fois par activation) : gardée dans sa progression et comptée dans le Studio,
+          // même si elle n'a pas changé (sinon un joueur déjà localisé avant la mesure d'audience n'était jamais compté)
+          cityAt(c).then((city) => { if (city) { setCity(city); window.dispatchEvent(new CustomEvent('gm-city', { detail: city })); } });
         }
         placeMe(c);
         if (flyNext.current && map.current) { map.current.flyTo({ center: c, zoom: 12, padding: padding || undefined }); flyNext.current = false; }

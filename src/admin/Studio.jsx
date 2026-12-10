@@ -2,6 +2,7 @@
 // et, plus tard, suivre l'audience. Pas de compte pour l'instant (un seul utilisateur).
 import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import { PLACES, REGIONS, TAGS } from '../data/places.js';
+import { GRANDS_PAYS } from '../data/meta.js';
 import logoSvg from '../assets/logo-guideme.svg?raw';
 import { readDrafts, writeDrafts, pick } from './drafts.js';
 import { readSettings, writeSettings, testAccess, publish, deployStatus } from './github.js';
@@ -729,8 +730,13 @@ function EnrichTable({ live }) {
   );
 }
 
+// Filtre des statistiques : tout le Finistère, un grand pays (Léon, Cornouaille) ou un pays traditionnel
+const ZONES = GRANDS_PAYS.flatMap((g) => [g, ...g.pays.filter((p) => p.ids.length)]);
 function Stats() {
-  const live = PLACES.filter((p) => p.available);
+  const [zone, setZone] = useState('');
+  const z = ZONES.find((x) => x.id === zone);
+  const live = PLACES.filter((p) => p.available && (!z || z.ids.includes(p.id)));
+  const nRegions = z ? (z.pays ? z.pays.filter((r) => r.ids.some((id) => live.some((p) => p.id === id))).length : 1) : REGIONS.length;
   const words = live.reduce((n, p) => n + (p.sections || []).flatMap((s) => [...(s.paragraphs || []), ...(s.anecdotes || []).map((a) => a.text)]).join(' ').split(/\s+/).length, 0);
   const photos = live.reduce((n, p) => n + (p.photos?.length || 0) + (p.archives?.length || 0) + (p.hero ? 1 : 0), 0);
   const sources = live.reduce((n, p) => n + (p.sources?.length || 0), 0);
@@ -738,11 +744,20 @@ function Stats() {
     <div className="st-page">
       <h1>Statistiques</h1>
       <p className="st-page-lead">Le contenu des fiches en chiffres. L'audience du site (visites, fiches les plus lues, pépites cochées) est dans App › Statistiques.</p>
+      <select className="as-period" value={zone} onChange={(e) => setZone(e.target.value)} aria-label="Territoire">
+        <option value="">Tout le Finistère</option>
+        {GRANDS_PAYS.map((g) => (
+          <optgroup key={g.id} label={g.label}>
+            <option value={g.id}>{g.id === 'cornouaille' ? 'Toute la' : 'Tout le'} {g.label}</option>
+            {g.pays.filter((p) => p.ids.length).map((p) => <option key={p.id} value={p.id}>{p.label}</option>)}
+          </optgroup>
+        ))}
+      </select>
       <h2>Enrichissement par rapport à Wikipédia</h2>
       <EnrichTable live={live} />
       <h2>Volume</h2>
       <div className="st-kpis">
-        {[[live.length, 'fiches en ligne'], [REGIONS.length, 'régions'], [words.toLocaleString('fr-FR'), 'mots rédigés'], [photos, 'photos et archives'], [sources, 'sources citées']].map(([v, l]) => (
+        {[[live.length, 'fiches en ligne'], [nRegions, nRegions > 1 ? 'régions' : 'région'], [words.toLocaleString('fr-FR'), 'mots rédigés'], [photos, 'photos et archives'], [sources, 'sources citées']].map(([v, l]) => (
           <div key={l} className="st-kpi"><b>{v}</b><span>{l}</span></div>
         ))}
       </div>
