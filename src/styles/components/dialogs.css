@@ -944,7 +944,7 @@
 /* Pop-up du 11e « Déjà visité » sans compte (Auth.jsx, prop place) : maquette Figma « Web 382px » / « Mobile 356px ».
    Haut (262 px) : photo de la pépite en polaroïd incliné + tampon VISITÉ (public/stamp-visite-photo.svg, tiré de la maquette) */
 .auth .gate-box {
-  width: 382px;
+  width: 478px; /* 382 px de la maquette + 25 % */
   max-width: 100%;
   padding: 0;
   border: 0;
@@ -953,19 +953,23 @@
 }
 .gate-box .auth-close {
   top: var(--sp-12);
-  right: var(--sp-24);
+  right: var(--sp-12);
   width: 28px;
   height: 28px;
   color: var(--white-a60);
 }
+/* illustration réduite de 15 % (zoom) et centrée, descendue de 15 px (18 px avant réduction) */
 .gate-cover {
   position: relative;
-  height: 262px;
+  width: 382px;
+  height: 280px;
+  margin: 0 auto;
+  zoom: .85;
 }
 .gate-photo {
   position: absolute;
   left: 91px;
-  top: 34px;
+  top: 52px;
   width: 168px;
   height: 168px;
   padding: var(--sp-6);
@@ -984,7 +988,7 @@
 .gate-stamp {
   position: absolute;
   left: 167px;
-  top: 138px;
+  top: 156px;
   width: 146px;
   height: 101px;
 }
@@ -994,8 +998,7 @@
 }
 .gate-box .geo-body h2 {
   margin: 0 auto;
-  max-width: 260px;
-  font: var(--fw-bold) var(--fs-2xl) / var(--lh-tight) var(--font-title);
+  font: var(--fw-bold) var(--fs-4xl) / var(--lh-tight) var(--font-title);
   letter-spacing: var(--ls-snug);
 }
 .auth .gate-box .geo-body > p {
@@ -1028,7 +1031,7 @@
   height: 14px;
 }
 .gate-box .auth-google {
-  height: var(--sp-48);
+  height: calc(var(--sp-48) + var(--sp-8));
   margin-top: var(--sp-40);
   border-radius: var(--r-md);
 }
@@ -1044,7 +1047,7 @@
   color: var(--white-a60);
 }
 .gate-box .auth-submit {
-  height: var(--sp-48);
+  height: calc(var(--sp-48) + var(--sp-8));
   margin-top: var(--sp-8);
   border-radius: var(--r-md);
   font-size: var(--fs-base);
@@ -1066,7 +1069,17 @@
     padding-bottom: 0;
   }
   .gate-cover {
-    zoom: .87;
+    zoom: .74; /* .87 × .85 */
+  }
+  .gate-box .geo-body h2 {
+    font-size: var(--fs-3xl);
+  }
+  /* les trois avantages tiennent sur une ligne (ils dépassaient de 11 px) */
+  .gate-perks {
+    gap: var(--sp-12);
+  }
+  .gate-perks li {
+    gap: var(--sp-4);
   }
   .gate-m {
     display: inline;

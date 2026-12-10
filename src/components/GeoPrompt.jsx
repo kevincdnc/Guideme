@@ -116,7 +116,7 @@ export default function GeoPrompt({ denied = false, onAccept, onClose, onSignIn 
     <>
       <div className="geo-pop-catch" onClick={onClose} />
       <div ref={ref} className="geo-pop" role="dialog" aria-modal="false" aria-labelledby="geo-title" style={pos || { visibility: 'hidden' }}>
-        <button className="geo-pop-x" onClick={onClose} aria-label="Fermer"><Icon name="close" size={14} /></button>
+        <button className="geo-pop-x" onClick={onClose} aria-label="Fermer"><Icon name="close" size={14} stroke={2.5} /></button>
         <div className="geo-pop-main">
           <GeoPin />
           <h2 id="geo-title">Et toi, tu joues d'où&nbsp;?</h2>

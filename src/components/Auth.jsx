@@ -54,7 +54,7 @@ export default function Auth({ onClose, onGuest, place }) {
     <div className="geo-prompt auth" role="dialog" aria-modal="true" aria-labelledby="auth-title">
       <div className="geo-scrim" onClick={onClose} />
       <div className={`geo-box ${step === 'start' ? (place ? 'gate-box' : 'auth-has-cover') : ''} ${place ? 'is-gate' : ''}`}>
-        <button className="auth-close" onClick={onClose} aria-label="Fermer"><Icon name="close" size={place ? 14 : 18} stroke={place ? 2 : 2.4} /></button>
+        <button className="auth-close" onClick={onClose} aria-label="Fermer"><Icon name="close" size={place ? 14 : 18} stroke={place ? 2.5 : 2.4} /></button>
         {/* mini-couverture GuideMe.bzh : la carte du Finistère (même image que la popup d'accueil) sous un voile noir, logo par-dessus */}
         {step === 'start' && place && (
           <div className="gate-cover" aria-hidden="true">
@@ -70,8 +70,8 @@ export default function Auth({ onClose, onGuest, place }) {
         <div className="geo-body">
           {step === 'start' && place && (
             <>
-              <h2 id="auth-title">Crée ton compte pour continuer ta conquête</h2>
-              <p>et tamponner ta 11<sup>e</sup> pépite&nbsp;!</p>
+              <h2 id="auth-title">Continue ta conquête&nbsp;!</h2>
+              <p>Crée ton compte pour tamponner ta 11<sup>e</sup> pépite.</p>
               <ul className="gate-perks">
                 {['100 % gratuit', 'Zéro pub', 'Sans mot de passe'].map((t) => <li key={t}><Icon name="check" size={14} stroke={3} />{t}</li>)}
               </ul>

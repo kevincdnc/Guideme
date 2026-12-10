@@ -78,6 +78,8 @@ const SHOT = process.env.QA_SHOTS; // dossier où enregistrer les captures des �
   await q.click('.profile-btn'); await q.waitForTimeout(500);
   if (process.env.QA_ACCOUNTS) {
     console.log('\n— Visiteur, comptes ouverts');
+    // l'écran de connexion est chargé à la demande : on lui laisse le temps d'arriver (machine d'intégration lente)
+    await q.waitForSelector('.auth', { timeout: 8000 }).catch(() => {});
     ok('avatar (pas connecté) → connexion', !!(await q.$('.auth')) && !(await q.$('.profile-menu')));
     ok('silhouette sur l\'avatar', !!(await q.$('.profile-btn .avatar-ph')));
     await q.click('.auth-guest'); await q.waitForTimeout(400);
