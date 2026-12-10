@@ -494,12 +494,12 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: var(--sp-16);
+  gap: var(--sp-24); /* 8 px de plus sous le logo */
   padding-top: calc(var(--sp-24) + var(--sp-4));
 }
 .login-illu {
   display: block;
-  width: 300px; /* 356 px du dessin réduit de 15 % */
+  width: 324px; /* 356 px du dessin réduit de 9 % */
   max-width: calc(100% - var(--sp-24));
   height: auto;
 }
@@ -523,6 +523,62 @@
     width: 540px;
   }
 }
+/* moins d'écart entre les atouts et Google ; « Continuer sans compte » plus bas, détaché du lien e-mail */
+.gate-box.login-box .auth-google {
+  margin-top: var(--sp-32);
+}
+.gate-box.login-box .auth-guest {
+  margin-top: var(--sp-32);
+}
+/* infobulle des mentions (données, mode test) : bouton « i » en haut à gauche, en miroir de la croix */
+.auth-info {
+  position: absolute;
+  top: var(--sp-12);
+  left: var(--sp-12);
+  z-index: 2;
+}
+.auth-info-btn {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--white-a8);
+  color: var(--white-a60);
+}
+.auth-info-btn:hover,
+.auth-info.is-open .auth-info-btn {
+  background: var(--white-a15);
+  color: var(--g-0);
+}
+.auth-info-tip {
+  position: absolute;
+  top: calc(100% + var(--sp-8));
+  left: 0;
+  width: 240px;
+  padding: var(--sp-12);
+  border-radius: var(--r-sm);
+  background: var(--g-800);
+  box-shadow: var(--shadow-md);
+  color: var(--white-a85);
+  font-size: var(--fs-sm);
+  line-height: var(--lh-normal);
+  text-align: left;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity .15s ease, visibility .15s;
+}
+.auth-info:hover .auth-info-tip,
+.auth-info:focus-within .auth-info-tip,
+.auth-info.is-open .auth-info-tip {
+  opacity: 1;
+  visibility: visible;
+}
+.auth-info-tip a {
+  color: var(--g-0);
+  font-weight: var(--fw-semibold);
+  text-decoration: underline;
+}
 /* lien discret sous Google : ouvre le champ e-mail */
 .auth-mail {
   display: block;
@@ -539,18 +595,6 @@
 }
 .auth .login-box .geo-body {
   padding-top: var(--sp-8);
-}
-.auth .geo-body p.auth-privacy {
-  margin-top: var(--sp-8);
-  text-align: center;
-}
-.auth-privacy a {
-  color: var(--on-dark);
-  font-weight: var(--fw-semibold);
-  text-decoration: none;
-}
-.auth-privacy a:hover {
-  text-decoration: underline;
 }
 .auth-close {
   position: absolute;
@@ -1120,5 +1164,8 @@
   }
   .gate-m {
     display: inline;
+  }
+  .login-br {
+    display: none;
   }
 }

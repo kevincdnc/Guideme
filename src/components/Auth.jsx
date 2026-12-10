@@ -23,6 +23,7 @@ export default function Auth({ onClose, onGuest, place }) {
   const [code, setCode] = useState('');
   const [first, setFirst] = useState('');
   const [busy, setBusy] = useState(false);
+  const [info, setInfo] = useState(false); // infobulle des mentions (connexion de base)
   const [mail, setMail] = useState(false); // connexion de base : champ e-mail ouvert par le lien discret
   const [err, setErr] = useState('');
   const [wait, setWait] = useState(0); // secondes avant de pouvoir renvoyer un code
@@ -62,6 +63,17 @@ export default function Auth({ onClose, onGuest, place }) {
             <img className="gate-stamp" src={`${BASE}stamp-visite-photo.svg`} alt="" width="146" height="101" />
           </div>
         )}
+        {/* connexion de base : les mentions (données, mode test) rangées dans une infobulle en haut à gauche,
+            ouverte au survol ou au toucher, pour garder le bas de la pop-up aéré */}
+        {step === 'start' && !place && (
+          <div className={`auth-info ${info ? 'is-open' : ''}`}>
+            <button className="auth-info-btn" aria-label="Tes données" aria-expanded={info} onClick={() => setInfo(!info)}><Icon name="info" size={16} /></button>
+            <div className="auth-info-tip" role="note">
+              Aucune revente de tes données. <a href={`${BASE}confidentialite/`} target="_blank" rel="noreferrer">En savoir plus</a>
+              {isDev() && <><br />Mode test : comptes simulés sur cet appareil (code 123456).</>}
+            </div>
+          </div>
+        )}
         {step === 'start' && !place && (
           // connexion de base (avatar, « Voir toutes mes stats », vote) : logo GuideMe.bzh puis l'illustration
           // « Ma conquête du Finistère » + photo tamponnée (dessinée sur Figma, design/illustrations/login-basic.svg)
@@ -93,7 +105,7 @@ export default function Auth({ onClose, onGuest, place }) {
           {step === 'start' && !place && (
             <>
               <h2 id="auth-title">Garde tous tes tampons</h2>
-              <p>Retrouve tes stats et partage ta conquête du Finistère. Nouveau ou déjà inscrit, c'est le même bouton.</p>
+              <p>Retrouve tes stats et partage ta conquête du Finistère.<br className="login-br" /> Nouveau ou déjà inscrit, c'est le même bouton.</p>
               <ul className="gate-perks">
                 {['100 % gratuit', 'Zéro pub', 'Sans mot de passe'].map((t) => <li key={t}><Icon name="check" size={14} stroke={3} />{t}</li>)}
               </ul>
@@ -136,8 +148,7 @@ export default function Auth({ onClose, onGuest, place }) {
           )}
           {err && <p className="geo-denied" role="alert">{err}</p>}
           {step === 'start' && <button className="auth-guest" data-track={place ? 'gate-plus-tard' : 'continuer-sans-compte'} onClick={onGuest}>{place ? 'Plus tard' : 'Continuer sans compte'}</button>}
-          {step === 'start' && !place && <p className="auth-note auth-privacy">Aucune revente de tes données. <a href={`${BASE}confidentialite/`} target="_blank" rel="noreferrer">En savoir plus</a></p>}
-          {isDev() && !place && <p className="auth-note">Mode test : comptes simulés sur cet appareil (code 123456).</p>}
+          {isDev() && !place && step !== 'start' && <p className="auth-note">Mode test : comptes simulés sur cet appareil (code 123456).</p>}
         </div>
       </div>
     </div>
