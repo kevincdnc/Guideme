@@ -7,7 +7,7 @@ import { readSettings } from './github.js';
 import { Section, Copy, Who, ago, day, num } from './ui.jsx';
 
 // Version de supabase/schema.sql attendue par le site (même valeur que « version » dans admin_health)
-const SCHEMA_VERSION = '2026-12-09';
+const SCHEMA_VERSION = '2026-12-10';
 const BASE = import.meta.env.BASE_URL;
 const BUILD_SHA = import.meta.env.VITE_BUILD_SHA || '';
 const BUILD_TIME = import.meta.env.VITE_BUILD_TIME || '';

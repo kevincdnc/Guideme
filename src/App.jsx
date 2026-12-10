@@ -12,6 +12,7 @@ const Guide = lazy(() => import('./components/Guide.jsx'));
 const preloadGuide = () => import('./components/Guide.jsx').catch(() => {});
 const AccountPage = lazy(() => import('./components/Account.jsx'));
 const GeoPrompt = lazy(() => import('./components/GeoPrompt.jsx'));
+const Auth = lazy(() => import('./components/Auth.jsx'));
 import Icon from './components/Icon.jsx';
 import TypeIcon from './components/TypeIcon.jsx';
 import Brand, { BrandLoader } from './components/Brand.jsx';
@@ -154,6 +155,7 @@ export default function App() {
   const [types, setTypes] = useState([]); // types de spots choisis (plusieurs possibles)
   const zoneRef = useRef(null);
   const [geoAsk, setGeoAsk] = useState(null); // pop-up « Activer ma position » : null | 'ask' | 'denied'
+  const [signIn, setSignIn] = useState(false); // connexion ouverte depuis la pop-up géoloc (vote Léon vs Cornouaille)
   // Bouton de géolocalisation : position déjà autorisée → on localise ; sinon, la pop-up explique avant la demande du navigateur
   const geoOn = useApp('geo').on; // position suivie sur la carte
   const askLocate = () => {
@@ -662,7 +664,8 @@ export default function App() {
           onPick={(id) => { setExplore(null); if (place) open(id); else select(id); }}
           onShowRegion={(r) => { setExplore(null); if (place) goMapRegion(r); else showRegion(r); }} />
       )}
-      {geoAsk && <Suspense fallback={null}><GeoPrompt denied={geoAsk === 'denied'} onClose={() => setGeoAsk(null)} onAccept={() => { setGeoAsk(null); mapRef.current?.locate(); }} /></Suspense>}
+      {geoAsk && <Suspense fallback={null}><GeoPrompt denied={geoAsk === 'denied'} onClose={() => setGeoAsk(null)} onAccept={() => mapRef.current?.locate()} onSignIn={() => { setGeoAsk(null); setSignIn(true); }} /></Suspense>}
+      {signIn && <Suspense fallback={null}><Auth onClose={() => setSignIn(false)} onGuest={() => setSignIn(false)} /></Suspense>}
       {account != null && <Suspense fallback={null}><AccountPage tab={account} geoOn={geoOn} onGeo={(on) => (on ? mapRef.current?.locate() : mapRef.current?.stopLocate())} visited={visited} wanted={wanted} onClose={() => setAccount(null)} onOpen={(id) => { setAccount(null); open(id); }} /></Suspense>}
     </div>
   );

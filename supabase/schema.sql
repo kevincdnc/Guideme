@@ -32,6 +32,18 @@ end $$;
 revoke all on function public.delete_my_account() from public, anon;
 grant execute on function public.delete_my_account() to authenticated;
 
+-- Match Léon vs Cornouaille (pop-up de géolocalisation) : nombre de comptes dans chaque camp.
+-- Le camp est dans la progression du joueur (progress.team.id). Seuls les deux totaux sortent, lisibles par tous.
+create or replace function public.team_score() returns jsonb
+language sql stable security definer set search_path = public as $$
+  select jsonb_build_object(
+    'leon', count(*) filter (where progress -> 'team' ->> 'id' = 'leon'),
+    'cornouaille', count(*) filter (where progress -> 'team' ->> 'id' = 'cornouaille')
+  ) from profiles
+$$;
+revoke all on function public.team_score() from public;
+grant execute on function public.team_score() to anon, authenticated;
+
 -- =====================================================================================
 -- 2. Mesure d'audience (onglet App › Statistiques du Studio)
 -- Respect de la vie privée (mesure exemptée de consentement, recommandations CNIL) :
@@ -197,13 +209,13 @@ language plpgsql security definer set search_path = public as $$
 begin
   if not is_admin() then raise exception 'not_admin' using errcode = '42501'; end if;
   return jsonb_build_object(
-    'version', '2026-12-09',
+    'version', '2026-12-10',
     'me', lower(coalesce(auth.jwt() ->> 'email', '')),
     'tables', (select jsonb_object_agg(t, to_regclass('public.' || t) is not null) from unnest(array['profiles', 'events', 'admins']) t),
     'rls', (select jsonb_object_agg(c.relname, c.relrowsecurity) from pg_class c join pg_namespace n on n.oid = c.relnamespace
       where n.nspname = 'public' and c.relname in ('profiles', 'events', 'admins')),
     'functions', (select jsonb_object_agg(f, to_regprocedure('public.' || f) is not null)
-      from unnest(array['track(jsonb)', 'admin_stats(integer)', 'delete_my_account()', 'admin_users()', 'is_admin()']) f),
+      from unnest(array['track(jsonb)', 'admin_stats(integer)', 'delete_my_account()', 'admin_users()', 'is_admin()', 'team_score()']) f),
     'anon_track', has_function_privilege('anon', 'public.track(jsonb)', 'execute'),
     'anon_stats', has_function_privilege('anon', 'public.admin_stats(integer)', 'execute'),
     'users', (select count(*) from auth.users),

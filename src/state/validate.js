@@ -17,10 +17,20 @@ function cleanMarks(m) {
   return out;
 }
 
-// Progression : { v: 1, started, visited, todo }, ou null si ce n'en est pas une
+// Camp choisi dans le match Léon vs Cornouaille : { id, at }, ou rien
+export const TEAMS = ['leon', 'cornouaille'];
+function cleanTeam(t) {
+  if (!t || typeof t !== 'object' || !TEAMS.includes(t.id)) return undefined;
+  return { id: t.id, at: isDate(t.at) ? t.at : null };
+}
+
+// Progression : { v: 1, started, visited, todo, team? }, ou null si ce n'en est pas une
 export function cleanProgress(d) {
   if (!d || typeof d !== 'object' || d.v !== 1) return null;
-  return { v: 1, started: d.started === true, visited: cleanMarks(d.visited), todo: cleanMarks(d.todo) };
+  const out = { v: 1, started: d.started === true, visited: cleanMarks(d.visited), todo: cleanMarks(d.todo) };
+  const team = cleanTeam(d.team);
+  if (team) out.team = team;
+  return out;
 }
 
 // Prénom : texte court, sans caractères de contrôle

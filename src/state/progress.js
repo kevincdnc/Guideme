@@ -5,7 +5,7 @@ import { cleanProgress } from './validate.js';
 // Progression du joueur : pépites visitées et to-do list.
 // Chaque coche garde sa date (« at ») et son état (« on »), même décochée : deux appareils pourront
 // ainsi fusionner leur progression (la coche la plus récente l'emporte), une fois les comptes en ligne.
-//   { v: 1, started, visited: { id: { on, at } }, todo: { id: { on, at } } }
+//   { v: 1, started, visited: { id: { on, at } }, todo: { id: { on, at } }, team?: { id, at } }
 export const PROGRESS_KEY = 'guideme:progress';
 const LEGACY = { visited: 'guideme:visited', todo: 'guideme:favorites', started: 'guideme:started' };
 
@@ -69,6 +69,14 @@ export function useVisited() {
   return [ids, toggleVisited, started];
 }
 
+// Match Léon vs Cornouaille : camp choisi par le joueur (enregistré avec sa progression, donc dans son compte)
+export function setTeam(id) {
+  const { visitedIds: _v, todoIds: _t, ...d } = progress.get();
+  if (d.team?.id === id) return;
+  save({ ...d, team: { id, at: new Date().toISOString() } });
+}
+export const useTeam = () => useStore(progress, (s) => s.team?.id || null);
+
 export function useTodo() {
   return [useStore(progress, (s) => s.todoIds), toggleTodo];
 }
@@ -87,7 +95,12 @@ export function mergeProgress(a, remote) {
     }
     return out;
   };
-  return { v: 1, started: !!(a.started || b.started), visited: merge(a.visited, b.visited), todo: merge(a.todo, b.todo) };
+  const out = { v: 1, started: !!(a.started || b.started), visited: merge(a.visited, b.visited), todo: merge(a.todo, b.todo) };
+  // camp : le choix le plus récent l'emporte
+  const ta = a.team, tb = b.team;
+  const team = !ta ? tb : !tb ? ta : (tb.at && (!ta.at || tb.at > ta.at) ? tb : ta);
+  if (team) out.team = team;
+  return out;
 }
 
 // Progression brute (telle qu'enregistrée) et remplacement après fusion

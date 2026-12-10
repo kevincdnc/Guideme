@@ -366,6 +366,20 @@
 .geo-btn:active {
   transform: translateY(1px);
 }
+/* « Me localiser » une fois la position trouvée : statut actif « Localisé », point vert sur fond noir */
+.geo-btn--go.is-on,
+.geo-btn--go.is-on:hover {
+  color: var(--white);
+  background: var(--g-900);
+  border: 1px solid var(--white-a15);
+}
+.geo-btn-dot {
+  width: var(--sp-8);
+  height: var(--sp-8);
+  border-radius: 50%;
+  background: var(--green-400);
+  box-shadow: 0 0 0 var(--sp-4) var(--white-a8);
+}
 /* Pop-up géoloc : le match Léon vs Cornouaille (couleurs des territoires, src/data/meta.js) */
 /* version épurée : ni encadré ni badge VS, deux segments arrondis séparés par un fin espace */
 .geo-vs {
@@ -667,10 +681,11 @@
 .geo-pop {
   position: fixed;
   z-index: 81;
-  width: 320px;
+  width: 356px;
+  max-width: calc(100vw - var(--sp-24));
   overflow: hidden;
   border-radius: var(--r-lg);
-  background: var(--g-900);
+  background: color-mix(in srgb, var(--g-800) 60%, var(--g-900));
   border: 1px solid var(--white-a8);
   box-shadow: var(--shadow-lg);
   color: var(--on-dark);
@@ -699,10 +714,10 @@
   flex-direction: column;
   align-items: center;
   text-align: center;
-  padding: var(--sp-20) var(--sp-24) var(--sp-24);
+  padding: calc(var(--sp-32) - var(--sp-2)) var(--sp-24) calc(var(--sp-24) + var(--sp-4));
 }
 .geo-pop-main h2 {
-  margin: var(--sp-12) 0 0;
+  margin: calc(var(--sp-24) + var(--sp-4)) 0 0;
   font: var(--fw-bold) var(--fs-xl) / var(--lh-tight) var(--font-title);
   letter-spacing: var(--ls-tight);
 }
@@ -726,23 +741,128 @@
   color: var(--white-a60);
 }
 .geo-pop-foot {
-  display: flex;
-  flex-direction: column;
-  gap: var(--sp-12);
-  padding: var(--sp-20) var(--sp-24) var(--sp-24);
-  background: color-mix(in srgb, var(--g-800) 60%, var(--g-900));
+  padding: calc(var(--sp-24) + var(--sp-4)) var(--sp-24);
   border-top: 1px solid var(--white-a8);
 }
-.geo-pop-foot p {
-  margin: 0;
+/* match Léon vs Cornouaille : drapeau + sélecteur de chaque côté, barre et texte au milieu, lien sous le tout */
+.geo-team {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  column-gap: calc(var(--sp-12) + var(--sp-2));
+}
+.geo-team-side {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-12);
+}
+.geo-team .geo-vs-flag {
+  width: calc(var(--sp-32) + var(--sp-2));
+  height: var(--sp-24);
+}
+.geo-team-pick {
+  display: grid;
+  place-items: center;
+  width: var(--sp-20);
+  height: var(--sp-20);
+  border: 2px solid var(--white-a60);
+  border-radius: var(--r-round);
+  color: var(--g-900);
+  transition: background .2s, border-color .2s, transform .12s;
+}
+.geo-team-pick:hover {
+  border-color: var(--on-dark);
+}
+.geo-team-pick:active {
+  transform: scale(.92);
+}
+.geo-team-pick.is-on {
+  border-color: var(--y-500);
+  background: var(--y-500);
+}
+.geo-team-mid {
+  min-width: 0;
+}
+.geo-team-bar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  height: var(--sp-24);
+}
+.geo-team-l,
+.geo-team-r {
+  display: flex;
+  align-items: center;
+  height: var(--sp-8);
+  border-radius: var(--r-round);
+  overflow: hidden;
+  font: var(--fw-bold) var(--fs-xs) / var(--lh-none) var(--font);
+  white-space: nowrap;
+  transition: width .6s cubic-bezier(.32,.72,0,1), height .3s ease;
+}
+.geo-team-l {
+  width: var(--pl);
+  padding-left: var(--sp-8);
+  background: var(--leon);
+  color: var(--g-900);
+}
+.geo-team-r {
+  flex: 1;
+  justify-content: flex-end;
+  padding-right: var(--sp-8);
+  background: var(--corn);
+  color: var(--g-0);
+}
+.geo-team.is-voted .geo-team-l,
+.geo-team.is-voted .geo-team-r {
+  height: var(--sp-16);
+}
+.geo-team-x {
+  position: absolute;
+  top: 50%;
+  left: var(--pl);
+  transform: translate(-50%, -50%);
+  display: grid;
+  place-items: center;
+  height: var(--sp-24);
+  padding: 0 var(--sp-6);
+  border: 1px solid var(--white-a15);
+  border-radius: var(--r-round);
+  background: var(--g-900);
+  color: var(--on-dark);
+  font: var(--fs-sm) / var(--lh-none) var(--font-brand);
+  transition: left .6s cubic-bezier(.32,.72,0,1);
+}
+.geo-team-mid p {
+  margin: calc(var(--sp-12) + var(--sp-2)) 0 0;
   text-align: center;
-  font-size: var(--fs-sm);
+  font-size: var(--fs-md);
   line-height: var(--lh-snug);
   color: var(--white-a60);
 }
-.geo-pop-foot b {
+.geo-team-mid p b {
   color: var(--on-dark);
   font-weight: var(--fw-bold);
+}
+.geo-team-link {
+  grid-column: 1 / -1;
+  justify-self: center;
+  margin-top: calc(var(--sp-24) + var(--sp-4));
+  color: var(--y-500);
+  font: var(--fw-bold) var(--fs-md) var(--font);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.geo-team-link:hover {
+  color: var(--y-200);
+}
+@media (prefers-reduced-motion: reduce) {
+  .geo-team-l,
+  .geo-team-r,
+  .geo-team-x {
+    transition: none;
+  }
 }
 /* barre VS compacte : drapeaux aux deux bouts, pastille « VS » au milieu */
 .geo-vs--flags {
@@ -798,33 +918,16 @@
 .geo-pin-body {
   fill: var(--y-500);
   stroke: var(--g-900);
-  stroke-width: 3.5;
   stroke-linejoin: round;
+}
+.geo-pin-herm {
+  fill: var(--g-900);
 }
 .geo-pin-shine {
   fill: none;
   stroke: var(--y-200);
   stroke-width: 4;
   stroke-linecap: round;
-}
-.geo-pin-eye {
-  fill: var(--g-0);
-  stroke: var(--g-900);
-  stroke-width: 3;
-}
-.geo-pin-dot {
-  fill: var(--g-900);
-}
-@media (max-width: 899px) {
-  .geo-pop {
-    width: 300px;
-  }
-  .geo-pop-main {
-    padding: var(--sp-16) var(--sp-20) var(--sp-20);
-  }
-  .geo-pop-foot {
-    padding: var(--sp-16) var(--sp-20) var(--sp-20);
-  }
 }
 
 /* ── Animations ── */

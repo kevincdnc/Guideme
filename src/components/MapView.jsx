@@ -285,7 +285,7 @@ const MapView = forwardRef(function MapView({ onZoomChange, places, selectedId, 
     watchRef.current = navigator.geolocation.watchPosition(
       (pos) => {
         const c = [pos.coords.longitude, pos.coords.latitude];
-        placeMe(c); if (!app.get().geo.on) setApp({ geo: { on: true, denied: false } });
+        placeMe(c); if (!app.get().geo.on) setApp({ geo: { on: true, denied: false, at: c } }); // at : 1re position (camp Léon / Cornouaille)
         if (flyNext.current && map.current) { map.current.flyTo({ center: c, zoom: 12, padding: padding || undefined }); flyNext.current = false; }
       },
       (err) => {
