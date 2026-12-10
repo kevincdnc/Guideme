@@ -76,10 +76,11 @@ export function useVisited() {
   return [ids, toggleVisited, started];
 }
 
-// Match Léon vs Cornouaille : camp choisi par le joueur (enregistré avec sa progression, donc dans son compte)
+// Match Léon vs Cornouaille : camp choisi par le joueur (enregistré avec sa progression, donc dans son compte).
+// id null : vote retiré (gardé daté, pour que le retrait l'emporte sur l'ancien vote du compte)
 export function setTeam(id) {
   const { visitedIds: _v, todoIds: _t, ...d } = progress.get();
-  if (d.team?.id === id) return;
+  if ((d.team?.id || null) === id) return;
   save({ ...d, team: { id, at: new Date().toISOString() } });
 }
 // Ville où le joueur s'est localisé (enregistrée avec sa progression, donc dans son compte s'il en a un)

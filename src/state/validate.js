@@ -20,7 +20,10 @@ function cleanMarks(m) {
 // Camp choisi dans le match Léon vs Cornouaille : { id, at }, ou rien
 export const TEAMS = ['leon', 'cornouaille'];
 function cleanTeam(t) {
-  if (!t || typeof t !== 'object' || !TEAMS.includes(t.id)) return undefined;
+  if (!t || typeof t !== 'object') return undefined;
+  // vote retiré : { id: null, at } (daté, pour que le retrait l'emporte aussi à la fusion avec le compte)
+  if (t.id === null && isDate(t.at)) return { id: null, at: t.at };
+  if (!TEAMS.includes(t.id)) return undefined;
   return { id: t.id, at: isDate(t.at) ? t.at : null };
 }
 

@@ -44,9 +44,9 @@ function TeamVote({ onSignIn }) {
     fetchTeamScore().then((v) => { if (on) { setScore(v); setBase(known); } });
     return () => { on = false; };
   }, [status, synced]);
-  // après un vote connecté : le camp part au compte (1,5 s) ; on relit les totaux pour qu'ils l'incluent
+  // après un vote (ou son retrait) connecté : le camp part au compte (1,5 s) ; on relit les totaux pour qu'ils en tiennent compte
   useEffect(() => {
-    if (!team || status !== 'signed' || !synced) return;
+    if (status !== 'signed' || !synced) return;
     let on = true;
     const t = setTimeout(() => fetchTeamScore(true).then((v) => { if (on && v) { setScore(v); setBase(team); } }), 3000);
     return () => { on = false; clearTimeout(t); };
@@ -67,9 +67,10 @@ function TeamVote({ onSignIn }) {
   }
   const bar = Math.min(92, Math.max(8, pl));
   const pct = !!team;
-  // tout le côté (drapeau + sélecteur) est cliquable : zone de clic plus large, surtout sur mobile
+  // tout le côté (drapeau + sélecteur) est cliquable : zone de clic plus large, surtout sur mobile ;
+  // recliquer sur le camp coché retire le vote (la jauge revient fine, à 50/50, sans chiffres)
   const side = (g, i) => (
-    <button className={`geo-team-side ${team === g.id ? 'is-on' : ''}`} role="radio" aria-checked={team === g.id} aria-label={`Je joue pour ${i ? 'la ' : 'le '}${g.label}`} data-track={`camp-${g.id}`} onClick={() => setTeam(g.id)}>
+    <button className={`geo-team-side ${team === g.id ? 'is-on' : ''}`} role="radio" aria-checked={team === g.id} aria-label={`Je joue pour ${i ? 'la ' : 'le '}${g.label}`} data-track={`camp-${g.id}`} onClick={() => setTeam(team === g.id ? null : g.id)}>
       <span className="geo-vs-flag"><TerritoryFlag region={g} /></span>
       <span className="geo-team-pick" aria-hidden="true">{team === g.id && <Icon name="check" size={14} stroke={3} />}</span>
     </button>
