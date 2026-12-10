@@ -105,13 +105,13 @@ const MapView = forwardRef(function MapView({ onZoomChange, places, selectedId, 
       m.flyTo({ center: [(w + e) / 2, (s + n) / 2], zoom: m.getMinZoom(), padding: pad, duration: 900 });
     },
     // Met un territoire en avant (calque couleur) et le cadre dans la partie visible de la carte
-    showTerritory(id, color, pad, fitId = null) {
+    showTerritory(id, color, pad, fitId = null, hover = false) {
       // Aperçu d'un territoire : aucune info-bulle de lieu ne reste ouverte sur la carte
       box.current?.querySelectorAll('.gm-marker.is-pop').forEach((x) => x.classList.remove('is-pop'));
       if (document.activeElement?.closest?.('.gm-marker')) document.activeElement.blur();
       const m = map.current;
       if (!m || !m.getLayer('territoire-fill')) return;
-      if (!TERRITOIRES) { loadZones().then(() => this.showTerritory(id, color, pad, fitId)).catch(() => {}); return; }
+      if (!TERRITOIRES) { loadZones().then(() => this.showTerritory(id, color, pad, fitId, hover)).catch(() => {}); return; }
       const f = TERRITOIRES.features.find((x) => x.properties.id === id);
       if (!f) return;
       const filter = ['==', ['get', 'id'], id];
@@ -119,7 +119,8 @@ const MapView = forwardRef(function MapView({ onZoomChange, places, selectedId, 
       const g = GRAND_FILL[id];
       m.setPaintProperty('territoire-fill', 'fill-color', g?.color || color);
       m.setPaintProperty('territoire-line', 'line-color', g?.color || color);
-      const fillOp = window.innerWidth < 900 ? ZONE_FILL_MOBILE : (g?.opacity || 0.16);
+      // survol de Léon / Cornouaille dans la popup de progression : jaune / bleu un peu plus foncé qu'ailleurs
+      const fillOp = window.innerWidth < 900 ? ZONE_FILL_MOBILE : (g ? g.opacity + (hover ? 0.1 : 0) : 0.16);
       m.setPaintProperty('territoire-fill', 'fill-opacity', fillOp);
       m.setPaintProperty('territoire-line', 'line-opacity', 0.9);
       // Liseré blanc du trait de côte masqué : le contour coloré encadre seul la côte

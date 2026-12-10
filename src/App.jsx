@@ -304,7 +304,7 @@ export default function App() {
     const panelH = parseFloat(getComputedStyle(appRef.current || document.body).getPropertyValue('--rail-measured')) || 120;
     return { top: menuBottom + m, bottom: panelH + m, left: m, right: m };
   };
-  const showTerritory = (r) => {
+  const showTerritory = (r, _rect, hover = false) => {
     // fermeture de la popup de progression : la zone du filtre territoire (s'il y en a un) revient
     const back = !r && !!zoneRef.current;
     if (back) r = zoneRef.current;
@@ -315,7 +315,7 @@ export default function App() {
     // mobile : la zone est cadrée sous la popup de progression (ouverte en haut), au-dessus du panneau du bas
     // mobile : Léon / Cornouaille → la carte ne bouge pas (vue du Finistère) ; un pays → cadrage sur son grand pays,
     // pour que la carte bouge peu d'un pays à l'autre
-    mapRef.current?.showTerritory(r.id, r.color, desktop || !r.parent ? null : mobileGap(24), r.parent || null);
+    mapRef.current?.showTerritory(r.id, r.color, desktop || !r.parent ? null : mobileGap(24), r.parent || null, hover);
   };
   const [sheet, setSheet] = useState('map');
   const padding = useMemo(

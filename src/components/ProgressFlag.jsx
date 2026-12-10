@@ -93,7 +93,8 @@ export default function ProgressFlag({ visited, onAccount, onSignIn, onTerritory
     clearTimeout(hoverT.current);
     hoverT.current = setTimeout(() => {
       const target = g || [...GRANDS_PAYS, ...REGIONS].find((r) => r.id === terr) || null;
-      onTerritory?.(target, menuRef.current?.getBoundingClientRect());
+      // survol d'une tuile Léon / Cornouaille : le calque de couleur un peu plus soutenu (seulement ici)
+      onTerritory?.(target, menuRef.current?.getBoundingClientRect(), !!g);
     }, g ? 120 : 200);
   };
   useEffect(() => () => clearTimeout(hoverT.current), []);
