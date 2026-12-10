@@ -704,7 +704,7 @@
   .wl-step-t {
     gap: var(--sp-6);
     margin-top: 0;
-    font-size: var(--fs-base);
+    font-size: var(--fs-lg);
   }
   .wl-step-t b {
     font-size: var(--fs-lg);
@@ -803,6 +803,20 @@
   }
   .wl-hello img {
     height: var(--fs-lg);
+  }
+  /* « Demat » 1 px plus bas, la main et le drapeau restent en place */
+  .wl-hello {
+    position: relative;
+    top: calc(var(--sp-2) / 2);
+  }
+  .wl-hello .wl-wave,
+  .wl-hello img {
+    position: relative;
+    top: calc(var(--sp-2) / -2);
+  }
+  /* défilement des types -20 % : plus d'air entre les étapes et le bouton */
+  .wl-types {
+    zoom: .8;
   }
   .wl-title {
     font-size: var(--fs-3xl);
