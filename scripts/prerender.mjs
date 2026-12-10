@@ -295,18 +295,21 @@ export default function prerender({ base, site }) {
         const body = `<header class="seo-top"><a class="seo-brand" href="${base}">GuideMe<span>.bzh</span></a><a class="seo-map" href="${base}">Voir la carte</a></header>
   <article class="seo-article">
     <h1>Confidentialité</h1>
-    <p><em>Mise à jour : 8 décembre 2026</em></p>
+    <p><em>Mise à jour : 10 décembre 2026</em></p>
     <p>En bref : GuideMe.bzh garde le moins de données possible, n'affiche pas de publicité et ne vend ni ne partage tes données. Sans compte, ta progression reste sur ton appareil.</p>
 
     <h2>Qui est responsable</h2>
     <p>Kevin Cudennec, éditeur de GuideMe.bzh (pour la société GuideMe.bzh, en cours de création). Contact : ${mail}.</p>
 
     <h2>Sans compte</h2>
-    <p>Tes pépites visitées, ta to-do list et tes réglages (prénom, affichage de ta position…) sont enregistrés dans ton navigateur (stockage local), sur ton appareil. Ils ne sont pas envoyés à GuideMe. Ta position, si tu l'actives, sert seulement à te placer sur la carte : elle n'est ni enregistrée ni transmise.</p>
+    <p>Tes pépites visitées, ta to-do list et tes réglages (prénom, affichage de ta position…) sont enregistrés dans ton navigateur (stockage local), sur ton appareil. Ils ne sont pas envoyés à GuideMe. Ta position, si tu l'actives, sert à te placer sur la carte et à connaître ta ville (voir « Ta ville » plus bas) : ta position précise n'est ni enregistrée ni transmise à GuideMe.</p>
+
+    <h2>Ta ville</h2>
+    <p>Quand tu actives ta position, GuideMe demande le nom de ta commune à l'API Géo de l'État (geo.api.gouv.fr), en lui envoyant ta position arrondie à environ 100 mètres. Seule la commune est gardée : sur ton appareil, dans ton compte si tu en as un, et dans la mesure d'audience ci-dessous (pour savoir d'où viennent les joueurs).</p>
 
     <h2>Avec un compte</h2>
     <ul>
-      <li><strong>Données gardées</strong> : ton adresse e-mail, ton prénom, et si tu te connectes avec Google, ton nom et ta photo de profil transmis par Google ; ta progression (pépites cochées « visité » ou « to-do », avec leur date).</li>
+      <li><strong>Données gardées</strong> : ton adresse e-mail, ton prénom, et si tu te connectes avec Google, ton nom et ta photo de profil transmis par Google ; ta progression (pépites cochées « visité » ou « to-do », avec leur date), ton camp Léon ou Cornouaille et ta commune si tu as activé ta position.</li>
       <li><strong>Pourquoi</strong> : te connecter et retrouver ta progression sur tous tes appareils (fonctionnement du service que tu demandes).</li>
       <li><strong>Combien de temps</strong> : tant que ton compte existe. Quand tu le supprimes, ton compte et ta progression sont effacés aussitôt.</li>
       <li><strong>Où</strong> : chez Supabase, qui héberge les comptes de GuideMe dans un centre de données de l'Union européenne.</li>
@@ -320,7 +323,7 @@ export default function prerender({ base, site }) {
     <ul>
       <li>pas de cookie, pas d'adresse IP, pas d'e-mail ni de nom ;</li>
       <li>ton navigateur tire au hasard un identifiant, que GuideMe ne garde que sous forme d'empreinte ; le pays est estimé d'après le fuseau horaire ; de la page d'où tu viens, seul le nom du site est gardé (ex. instagram.com) ;</li>
-      <li>sont comptés : les pages vues, les fiches ouvertes, les pépites cochées, les clics sur quelques boutons, le type d'appareil (mobile, tablette, ordinateur) ;</li>
+      <li>sont comptés : les pages vues, les fiches ouvertes, les pépites cochées, les clics sur quelques boutons (dont le vote Léon ou Cornouaille), la commune quand tu actives ta position, le type d'appareil (mobile, tablette, ordinateur) ;</li>
       <li>ces chiffres servent uniquement à des statistiques, ne sont jamais croisés avec un compte ni transmis à qui que ce soit, et sont supprimés au bout de 25 mois.</li>
     </ul>
     <p>Tu peux t'y opposer sur cet appareil : <button type="button" class="seo-map" id="gm-optout">Ne plus compter mes visites</button></p>
@@ -330,6 +333,7 @@ export default function prerender({ base, site }) {
     <ul>
       <li><strong>Hébergement du site</strong> : GitHub Pages (GitHub, Inc., États-Unis).</li>
       <li><strong>Carte</strong> : fonds de carte OpenFreeMap, relief Amazon Web Services.</li>
+      <li><strong>Ta commune</strong> : API Géo de l'État (geo.api.gouv.fr), seulement si tu actives ta position.</li>
       <li><strong>Photos</strong> : Wikimedia Commons et fonds d'archives, cités sous chaque photo.</li>
       <li><strong>Vidéos</strong> : lecteurs officiels de YouTube (mode sans cookie), Vimeo, Dailymotion ou Facebook. La plupart ne se chargent que lorsque tu lances la vidéo ; les films d'archives Vimeo s'affichent avec la fiche.</li>
     </ul>

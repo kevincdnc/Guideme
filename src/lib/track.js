@@ -6,7 +6,7 @@
 // empreinte) ; pays estimé d'après le fuseau horaire ; de l'adresse d'origine, seul le domaine est envoyé.
 //
 // Événements : view (page vue), fiche (fiche ouverte), visit / todo (coche, avec l'endroit : fiche, carte,
-// liste…), cta (clic sur un élément marqué data-track="…"), signup (compte créé).
+// liste…), cta (clic sur un élément marqué data-track="…"), signup (compte créé), geo (ville trouvée à la géolocalisation).
 // Rien n'est envoyé : sans Supabase configuré, en mode test (?dev=1), depuis un navigateur automatisé
 // (robots, tests) ou depuis le navigateur de l'administrateur (marqué à l'ouverture du Studio).
 
@@ -106,4 +106,6 @@ export function initTrack() {
   document.addEventListener('click', (e) => { const t = e.target.closest?.('[data-track]'); if (t) send({ n: 'cta', l: t.getAttribute('data-track') }); }, { capture: true });
   window.addEventListener('gm-mark', (e) => send({ n: e.detail.kind, l: where || 'autre' }));
   window.addEventListener('gm-signup', () => send({ n: 'signup' }));
+  // ville trouvée à la géolocalisation (code INSEE et nom), avec ou sans compte
+  window.addEventListener('gm-city', (e) => send({ n: 'geo', l: `${e.detail.code}:${e.detail.name.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-')}` }));
 }

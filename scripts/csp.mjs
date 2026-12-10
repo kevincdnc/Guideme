@@ -5,13 +5,13 @@
 // Ce qu'elle garantit : aucun script ne s'exécute s'il ne vient pas du site lui-même (pas de script en ligne,
 // pas de domaine tiers), pas de plugin (object), pas de détournement de formulaire ni de <base>.
 // Les autres règles listent exactement ce que l'app charge :
-//   - connect : tuiles et polices de carte (OpenFreeMap), relief (tuiles d'altitude AWS), comptes (Supabase) ;
+//   - connect : tuiles et polices de carte (OpenFreeMap), relief (tuiles d'altitude AWS), comptes (Supabase), ville du joueur (API Géo de l'État) ;
 //   - frame : lecteurs vidéo officiels (YouTube sans cookie, Vimeo, Dailymotion, Facebook) ;
 //   - img / media : photos libres de droits venant de nombreux fonds d'archives (https uniquement) ;
 //   - worker : la carte dessine dans un worker créé à partir d'un blob ;
 //   - style : 'unsafe-inline' nécessaire aux styles posés par la carte et par React (style="…").
 // Ajouter un service externe = ajouter son domaine ici.
-export const CONNECT = ['https://tiles.openfreemap.org', 'https://elevation-tiles-prod.s3.amazonaws.com', 'https://*.supabase.co'];
+export const CONNECT = ['https://tiles.openfreemap.org', 'https://elevation-tiles-prod.s3.amazonaws.com', 'https://*.supabase.co', 'https://geo.api.gouv.fr'];
 export const FRAMES = ['https://www.youtube-nocookie.com', 'https://player.vimeo.com', 'https://www.dailymotion.com', 'https://www.facebook.com'];
 
 export function cspContent(extraConnect = []) {

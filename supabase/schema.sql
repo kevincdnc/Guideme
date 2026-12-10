@@ -59,8 +59,8 @@ create table if not exists public.events (
   id bigint generated always as identity primary key,
   ts timestamptz not null default now(),
   day date not null default (now() at time zone 'Europe/Paris')::date,
-  name text not null,                  -- view, cta, fiche, visit, todo, signup
-  label text not null default '',      -- bouton cliqué, fiche ouverte, endroit de la coche…
+  name text not null,                  -- view, cta, fiche, visit, todo, signup, geo
+  label text not null default '',      -- bouton cliqué, fiche ouverte, endroit de la coche, ville (code INSEE:nom)…
   v int not null default 1,
   uid text not null default '',        -- visiteur (empreinte)
   sid text not null default '',        -- visite (empreinte)
@@ -101,7 +101,7 @@ declare
   clean text := '[^a-z0-9:_./-]';
   utm text := '[^a-z0-9._ -]';
 begin
-  if length(e::text) > 2048 or n not in ('view', 'cta', 'fiche', 'visit', 'todo', 'signup')
+  if length(e::text) > 2048 or n not in ('view', 'cta', 'fiche', 'visit', 'todo', 'signup', 'geo')
     or coalesce(e ->> 'u', '') !~ id_ok or coalesce(e ->> 's', '') !~ id_ok then return; end if;
   insert into events (name, label, v, uid, sid, page, ref, src, med, camp, device, country) values (
     n,
@@ -195,6 +195,7 @@ begin
       (select count(*) from jsonb_each(coalesce(p.progress -> 'visited', '{}'::jsonb)) m where coalesce(m.value ->> 'on', 'true') <> 'false') as visited,
       (select count(*) from jsonb_each(coalesce(p.progress -> 'todo', '{}'::jsonb)) m where coalesce(m.value ->> 'on', 'true') <> 'false') as todo,
       p.progress -> 'team' ->> 'id' as team,
+      p.progress -> 'city' ->> 'name' as city,
       p.updated_at as synced_at,
       exists (select 1 from admins a where a.email = lower(u.email)) as admin
     from auth.users u left join profiles p on p.id = u.id
@@ -203,6 +204,29 @@ end $$;
 revoke all on function public.admin_users() from public, anon;
 grant execute on function public.admin_users() to authenticated;
 
+-- Studio › App › Classement : votes Léon / Cornouaille et villes de TOUS les joueurs, avec ou sans compte,
+-- lus dans la mesure d'audience (25 mois au plus). Un visiteur = son dernier vote, sa dernière ville.
+-- (Le navigateur de l'administrateur et le mode test n'envoient rien : tes propres essais n'y figurent pas.)
+create or replace function public.admin_geo() returns jsonb
+language plpgsql security definer set search_path = public as $$
+begin
+  if not is_admin() then raise exception 'not_admin' using errcode = '42501'; end if;
+  return jsonb_build_object(
+    'votes', coalesce((select jsonb_object_agg(camp, n) from (
+      select camp, count(*) as n from (
+        select distinct on (uid) uid, substr(label, 6) as camp from events
+        where name = 'cta' and label in ('camp-leon', 'camp-cornouaille') order by uid, ts desc) v
+      group by camp) x), '{}'::jsonb),
+    'cities', coalesce((select jsonb_agg(x order by x.visitors desc) from (
+      select label, count(*) as visitors, max(ts) as last from (
+        select distinct on (uid) uid, label, ts from events where name = 'geo' and label <> '' order by uid, ts desc) c
+      group by label order by visitors desc limit 300) x), '[]'::jsonb),
+    'located', (select count(distinct uid) from events where name = 'geo')
+  );
+end $$;
+revoke all on function public.admin_geo() from public, anon;
+grant execute on function public.admin_geo() to authenticated;
+
 -- État de la base : version de ce script, présence des tables et fonctions, protections, derniers événements.
 -- À chaque modification de ce fichier, augmenter « version » (et SCHEMA_VERSION dans src/admin/AppConfig.jsx).
 create or replace function public.admin_health() returns jsonb
@@ -210,13 +234,13 @@ language plpgsql security definer set search_path = public as $$
 begin
   if not is_admin() then raise exception 'not_admin' using errcode = '42501'; end if;
   return jsonb_build_object(
-    'version', '2026-12-10',
+    'version', '2026-12-10.2',
     'me', lower(coalesce(auth.jwt() ->> 'email', '')),
     'tables', (select jsonb_object_agg(t, to_regclass('public.' || t) is not null) from unnest(array['profiles', 'events', 'admins']) t),
     'rls', (select jsonb_object_agg(c.relname, c.relrowsecurity) from pg_class c join pg_namespace n on n.oid = c.relnamespace
       where n.nspname = 'public' and c.relname in ('profiles', 'events', 'admins')),
     'functions', (select jsonb_object_agg(f, to_regprocedure('public.' || f) is not null)
-      from unnest(array['track(jsonb)', 'admin_stats(integer)', 'delete_my_account()', 'admin_users()', 'is_admin()', 'team_score()']) f),
+      from unnest(array['track(jsonb)', 'admin_stats(integer)', 'delete_my_account()', 'admin_users()', 'is_admin()', 'team_score()', 'admin_geo()']) f),
     'anon_track', has_function_privilege('anon', 'public.track(jsonb)', 'execute'),
     'anon_stats', has_function_privilege('anon', 'public.admin_stats(integer)', 'execute'),
     'users', (select count(*) from auth.users),

@@ -1,5 +1,6 @@
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
-import { prefs, setPref, consumeIntro, app, setApp, when, onChange } from '../state/index.js';
+import { prefs, setPref, consumeIntro, app, setApp, when, onChange, setCity } from '../state/index.js';
+import { cityAt } from '../lib/cityAt.js';
 import maplibregl from 'maplibre-gl';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import { FINISTERE_BOUNDS } from '../data/meta.js';
@@ -286,7 +287,12 @@ const MapView = forwardRef(function MapView({ onZoomChange, places, selectedId, 
     watchRef.current = navigator.geolocation.watchPosition(
       (pos) => {
         const c = [pos.coords.longitude, pos.coords.latitude];
-        placeMe(c); if (!app.get().geo.on) setApp({ geo: { on: true, denied: false, at: c } }); // at : 1re position (camp Léon / Cornouaille)
+        if (!app.get().geo.on) {
+          setApp({ geo: { on: true, denied: false, at: c } }); // at : 1re position
+          // ville du joueur (une fois par activation) : gardée dans sa progression et comptée dans le Studio
+          cityAt(c).then((city) => { if (city && setCity(city)) window.dispatchEvent(new CustomEvent('gm-city', { detail: city })); });
+        }
+        placeMe(c);
         if (flyNext.current && map.current) { map.current.flyTo({ center: c, zoom: 12, padding: padding || undefined }); flyNext.current = false; }
       },
       (err) => {

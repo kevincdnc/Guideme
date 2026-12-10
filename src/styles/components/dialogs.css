@@ -1056,8 +1056,14 @@
   height: 101px;
 }
 .auth .gate-box .geo-body {
-  padding: var(--sp-32) var(--sp-24) calc(var(--sp-24) + var(--sp-2)); /* 32 px entre l'illustration et le titre */
+  padding: var(--sp-32) var(--sp-24) var(--sp-8); /* 32 px entre l'illustration et le titre ; en bas, la zone « Plus tard » */
   text-align: center;
+}
+/* connexion de base sur ordinateur : 8 px de plus sous l'illustration */
+@media (min-width: 900px) {
+  .auth .login-box .geo-body {
+    padding-top: var(--sp-40);
+  }
 }
 .gate-box .geo-body h2 {
   margin: 0 auto;
@@ -1116,7 +1122,14 @@
   font-size: var(--fs-base);
 }
 .gate-box .auth-guest {
-  margin-top: var(--sp-40); /* détaché du lien e-mail */
+  /* « Plus tard » / « Continuer sans compte » : zone de la hauteur d'un bouton, 8 px sous le bouton (ou le lien
+     e-mail) et 8 px au-dessus du bas : le texte est centré dans l'espace restant, comme un second bouton */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: calc(var(--sp-48) + var(--sp-8));
+  margin-top: var(--sp-8);
   font-size: var(--fs-md);
 }
 .gate-m {

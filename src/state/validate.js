@@ -24,12 +24,23 @@ function cleanTeam(t) {
   return { id: t.id, at: isDate(t.at) ? t.at : null };
 }
 
-// Progression : { v: 1, started, visited, todo, team? }, ou null si ce n'en est pas une
+// Ville où le joueur s'est localisé (API Géo) : { name, code, dep, at }, ou rien
+export function cleanCity(c) {
+  if (!c || typeof c !== 'object' || typeof c.name !== 'string' || !/^[0-9AB]{5}$/.test(c.code || '')) return undefined;
+  // eslint-disable-next-line no-control-regex -- on retire justement les caractères de contrôle
+  const name = c.name.replace(/[\u0000-\u001f\u007f]/g, '').trim().slice(0, 60);
+  if (!name) return undefined;
+  return { name, code: c.code, dep: /^[0-9AB]{2,3}$/.test(c.dep || '') ? c.dep : c.code.slice(0, 2), at: isDate(c.at) ? c.at : null };
+}
+
+// Progression : { v: 1, started, visited, todo, team?, city? }, ou null si ce n'en est pas une
 export function cleanProgress(d) {
   if (!d || typeof d !== 'object' || d.v !== 1) return null;
   const out = { v: 1, started: d.started === true, visited: cleanMarks(d.visited), todo: cleanMarks(d.todo) };
   const team = cleanTeam(d.team);
   if (team) out.team = team;
+  const city = cleanCity(d.city);
+  if (city) out.city = city;
   return out;
 }
 

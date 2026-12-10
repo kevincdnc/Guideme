@@ -5,7 +5,7 @@ import { cleanProgress } from './validate.js';
 // Progression du joueur : pépites visitées et to-do list.
 // Chaque coche garde sa date (« at ») et son état (« on »), même décochée : deux appareils pourront
 // ainsi fusionner leur progression (la coche la plus récente l'emporte), une fois les comptes en ligne.
-//   { v: 1, started, visited: { id: { on, at } }, todo: { id: { on, at } }, team?: { id, at } }
+//   { v: 1, started, visited: { id: { on, at } }, todo: { id: { on, at } }, team?: { id, at }, city?: { name, code, dep, at } }
 export const PROGRESS_KEY = 'guideme:progress';
 const LEGACY = { visited: 'guideme:visited', todo: 'guideme:favorites', started: 'guideme:started' };
 
@@ -82,6 +82,13 @@ export function setTeam(id) {
   if (d.team?.id === id) return;
   save({ ...d, team: { id, at: new Date().toISOString() } });
 }
+// Ville où le joueur s'est localisé (enregistrée avec sa progression, donc dans son compte s'il en a un)
+export function setCity(c) {
+  const { visitedIds: _v, todoIds: _t, ...d } = progress.get();
+  if (d.city?.code === c.code) return false;
+  save({ ...d, city: { ...c, at: new Date().toISOString() } });
+  return true;
+}
 export const useTeam = () => useStore(progress, (s) => s.team?.id || null);
 
 export function useTodo() {
@@ -107,6 +114,10 @@ export function mergeProgress(a, remote) {
   const ta = a.team, tb = b.team;
   const team = !ta ? tb : !tb ? ta : (tb.at && (!ta.at || tb.at > ta.at) ? tb : ta);
   if (team) out.team = team;
+  // ville : la plus récente
+  const ca = a.city, cb = b.city;
+  const city = !ca ? cb : !cb ? ca : (cb.at && (!ca.at || cb.at > ca.at) ? cb : ca);
+  if (city) out.city = city;
   return out;
 }
 

@@ -7,7 +7,7 @@ import { readSettings } from './github.js';
 import { Section, Copy, Who, ago, day, num } from './ui.jsx';
 
 // Version de supabase/schema.sql attendue par le site (même valeur que « version » dans admin_health)
-const SCHEMA_VERSION = '2026-12-10';
+const SCHEMA_VERSION = '2026-12-10.2';
 const BASE = import.meta.env.BASE_URL;
 const BUILD_SHA = import.meta.env.VITE_BUILD_SHA || '';
 const BUILD_TIME = import.meta.env.VITE_BUILD_TIME || '';
@@ -85,7 +85,7 @@ function baseSteps(h) {
   const fresh = h.last_event && Date.now() - new Date(h.last_event).getTime() < 48 * 36e5;
   return [
     { t: 'Base de données à jour', s: h.version === SCHEMA_VERSION && !missing.length ? 'ok' : 'ko',
-      d: h.version === SCHEMA_VERSION && !missing.length ? `Script supabase/schema.sql du ${day(h.version, { day: 'numeric', month: 'long', year: 'numeric' })} : tables et fonctions en place.`
+      d: h.version === SCHEMA_VERSION && !missing.length ? `Script supabase/schema.sql du ${day(h.version.slice(0, 10), { day: 'numeric', month: 'long', year: 'numeric' })} : tables et fonctions en place.`
         : `${missing.length ? `Manque : ${missing.join(', ')}. ` : ''}Version ${h.version || 'inconnue'}, attendue ${SCHEMA_VERSION} : recolle tout supabase/schema.sql dans le SQL Editor, puis « Run ».` },
     { t: 'Données protégées', s: !rlsOff.length && !h.anon_stats && h.anon_track ? 'ok' : 'ko',
       d: !rlsOff.length && !h.anon_stats && h.anon_track ? 'Chacun ne lit que son propre compte ; statistiques et comptes réservés aux administrateurs.'

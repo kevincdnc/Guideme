@@ -1,7 +1,9 @@
 // Studio › App › Classement : les joueurs triés par pépites déjà visitées (ou par favoris, au clic sur l'en-tête).
 // Données : fonction admin_users() (supabase/schema.sql), la même que « Comptes et e-mails » :
 // visited = pépites cochées « déjà visité », todo = favoris (« je veux y aller »), team = camp voté (Léon / Cornouaille).
-// En haut : le match Léon vs Cornouaille (nombre de votants de chaque camp, barre VS).
+// En haut : le match Léon vs Cornouaille (votants de chaque camp, barre VS), avec ou sans compte : fonction
+// admin_geo(), lue dans la mesure d'audience (clics camp-leon / camp-cornouaille, dernier vote de chaque visiteur).
+// Puis les villes où les joueurs se sont localisés (événements geo, même fonction), et le tableau des comptes.
 import { useEffect, useMemo, useState } from 'react';
 import { useAdminSession, rpc } from './adminAuth.js';
 import { Section, Gate, Who, ago, num } from './ui.jsx';
@@ -15,13 +17,22 @@ const TOTAL = PLACES.filter((p) => p.available).length;
 const DEMO = [
   ['Maëlle', 'maelle@example.com', 14, 6, 1], ['', 'yann.k@example.com', 3, 9, 2], ['Soizic', 'soizic@example.com', 22, 0, 0],
   ['Erwan', 'erwan@example.com', 1, 4, 5], ['', 'gwen@example.com', 0, 2, 12], ['Nolwenn', 'nolwenn@example.com', 9, 11, 3],
-].map(([name, email, visited, todo, d], i) => ({ id: String(i), name, email, visited, todo, team: ['leon', 'cornouaille', 'cornouaille', null, 'leon', 'cornouaille'][i], last_sign_in_at: new Date(Date.now() - d * 864e5).toISOString() }));
+].map(([name, email, visited, todo, d], i) => ({ id: String(i), name, email, visited, todo, team: ['leon', 'cornouaille', 'cornouaille', null, 'leon', 'cornouaille'][i], city: ['Brest', 'Quimper', 'Douarnenez', null, 'Morlaix', 'Rennes'][i], last_sign_in_at: new Date(Date.now() - d * 864e5).toISOString() }));
 
-// Match Léon vs Cornouaille : votants de chaque camp (comptes seulement) et barre VS aux pourcentages
-function TeamMatch({ users }) {
+const DEMO_GEO = { votes: { leon: 41, cornouaille: 57 }, located: 64, cities: [['29019:brest', 18], ['29232:quimper', 14], ['29046:douarnenez', 7], ['29151:morlaix', 5], ['35238:rennes', 4], ['75056:paris', 3]].map(([label, visitors]) => ({ label, visitors })) };
+
+// « 29019:brest » → « Brest » (le code INSEE donne le département : 29 = Finistère)
+const cityName = (label) => label.split(':')[1]?.replace(/-/g, ' ').replace(/(^|\s)\S/g, (c) => c.toUpperCase()) || label;
+const depOf = (label) => (label.startsWith('97') ? label.slice(0, 3) : label.slice(0, 2));
+
+// Match Léon vs Cornouaille : votants de chaque camp et barre VS aux pourcentages.
+// Avec la mesure d'audience (geo) : tous les votants, avec ou sans compte ; sinon : les comptes seulement.
+function TeamMatch({ users, geo }) {
   const [leon, corn] = ['leon', 'cornouaille'].map((id) => GRANDS_PAYS.find((g) => g.id === id));
-  const n = (id) => users.filter((u) => u.team === id).length;
-  const l = n('leon'), r = n('cornouaille'), total = l + r;
+  const acc = (id) => users.filter((u) => u.team === id).length;
+  const all = !!geo?.votes;
+  const n = (id) => (all ? Math.max(+geo.votes[id] || 0, acc(id)) : acc(id));
+  const l = n('leon'), r = n('cornouaille'), total = l + r, withAcc = acc('leon') + acc('cornouaille');
   const pl = total ? Math.round((l / total) * 100) : 50;
   const side = (g, v, pct, right) => (
     <div className={`st-vs-side ${right ? 'is-r' : ''}`}>
@@ -35,7 +46,11 @@ function TeamMatch({ users }) {
       <div className="st-vs-bar" role="img" aria-label={total ? `Léon ${pl} %, Cornouaille ${100 - pl} %` : 'Aucun vote pour le moment'}>
         <span className="st-vs-l" /><span className="st-vs-r" /><b className="st-vs-x" aria-hidden="true">VS</b>
       </div>
-      <p className="st-muted">{total ? `${num(total)} votant${total > 1 ? 's' : ''} sur ${num(users.length)} joueur${users.length > 1 ? 's' : ''}` : 'Aucun vote pour le moment'} · vote dans la pop-up de géolocalisation, compté seulement avec un compte.</p>
+      <p className="st-muted">
+        {total ? `${num(total)} votant${total > 1 ? 's' : ''}${all ? ` avec ou sans compte, dont ${num(withAcc)} avec un compte` : ` parmi les ${num(users.length)} compte${users.length > 1 ? 's' : ''}`}` : 'Aucun vote pour le moment'}
+        {all ? ' · votes sans compte : dernier vote de chaque visiteur (ton navigateur d’administrateur et le mode test ne sont pas comptés).'
+          : ' · votes sans compte indisponibles : recolle supabase/schema.sql (fonction admin_geo).'}
+      </p>
     </div>
   );
 }
@@ -45,16 +60,19 @@ const COLS = { visited: 'Déjà visités', todo: 'Favoris' };
 export default function AppLeaderboard() {
   const s = useAdminSession();
   const [data, setData] = useState({ phase: 'idle' });
+  const [geoData, setGeo] = useState(null);
   const [demo, setDemo] = useState(false);
   const [sort, setSort] = useState({ key: 'visited', dir: 'desc' });
 
   const load = () => {
     setData((d) => ({ ...d, loading: true }));
     rpc('admin_users').then((users) => setData({ phase: 'ready', users: users || [] })).catch((e) => setData({ phase: e.code, msg: e.message }));
+    rpc('admin_geo').then(setGeo).catch(() => setGeo(null)); // absente tant que schema.sql n'est pas recollé
   };
   useEffect(() => { if (s.phase === 'ready') load(); }, [s.phase]);
 
   const users = demo ? DEMO : data.users;
+  const geo = demo ? DEMO_GEO : geoData;
   // Tri par la colonne choisie ; à égalité, par l'autre critère puis par prénom / e-mail
   const rows = useMemo(() => {
     const other = sort.key === 'visited' ? 'todo' : 'visited';
@@ -107,14 +125,33 @@ export default function AppLeaderboard() {
   return (
     <div className="st-page">
       {head}
-      <Section title="Léon vs Cornouaille" count={num(users.filter((u) => u.team).length)}>
-        <TeamMatch users={users} />
+      <Section title="Léon vs Cornouaille">
+        <TeamMatch users={users} geo={geo} />
+      </Section>
+      <Section title="Villes des joueurs" count={geo ? num(geo.located || 0) : undefined} hint="Ville trouvée quand le joueur active sa position, avec ou sans compte (dernière ville de chaque visiteur).">
+        <div className="st-card">
+          <div className="st-tablebox">
+            <table className="st-grid">
+              <thead><tr><th>Ville</th><th>Département</th><th className="is-num">Joueurs</th></tr></thead>
+              <tbody>
+                {(geo?.cities || []).map((c) => (
+                  <tr key={c.label}>
+                    <td className="st-strong">{cityName(c.label)}</td>
+                    <td className="st-muted">{depOf(c.label) === '29' ? 'Finistère' : depOf(c.label)}</td>
+                    <td className="is-num">{num(c.visitors)}</td>
+                  </tr>
+                ))}
+                {!geo?.cities?.length && <tr><td colSpan={3} className="st-muted">{geo ? 'Aucune ville pour le moment : elle arrive quand un joueur active sa position.' : 'Indisponible : recolle supabase/schema.sql (fonction admin_geo).'}</td></tr>}
+              </tbody>
+            </table>
+          </div>
+        </div>
       </Section>
       <Section title="Joueurs" count={num(users.length)}>
         <div className="st-card">
           <div className="st-tablebox">
             <table className="st-grid">
-              <thead><tr><th className="is-num">Rang</th><th>Prénom</th><th>E-mail</th>{th('visited')}{th('todo')}<th>Camp</th><th>Dernière connexion</th></tr></thead>
+              <thead><tr><th className="is-num">Rang</th><th>Prénom</th><th>E-mail</th>{th('visited')}{th('todo')}<th>Camp</th><th>Ville</th><th>Dernière connexion</th></tr></thead>
               <tbody>
                 {rows.map((u, i) => (
                   <tr key={u.id}>
@@ -124,10 +161,11 @@ export default function AppLeaderboard() {
                     <td className="is-num">{num(u.visited)} <span className="st-muted">/ {num(TOTAL)}</span></td>
                     <td className="is-num">{num(u.todo)}</td>
                     <td>{u.team ? <span className="st-team"><span className="st-vs-flag"><TerritoryFlag region={GRANDS_PAYS.find((g) => g.id === u.team)} /></span>{GRANDS_PAYS.find((g) => g.id === u.team)?.label}</span> : <span className="st-muted">—</span>}</td>
+                    <td>{u.city || <span className="st-muted">—</span>}</td>
                     <td className="st-muted">{ago(u.last_sign_in_at)}</td>
                   </tr>
                 ))}
-                {!rows.length && <tr><td colSpan={7} className="st-muted">Aucun joueur pour le moment.</td></tr>}
+                {!rows.length && <tr><td colSpan={8} className="st-muted">Aucun joueur pour le moment.</td></tr>}
               </tbody>
             </table>
           </div>
