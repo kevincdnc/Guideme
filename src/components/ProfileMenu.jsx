@@ -5,7 +5,10 @@ import SafeImg from './SafeImg.jsx';
 import { sized } from '../lib/img.js';
 import { useVisited, useTodo, usePref, initialsOf, useAuth, signOut, isDev, AUTH_CONFIGURED } from '../state/index.js';
 const Auth = lazy(() => import('./Auth.jsx'));
-import { getPlace } from '../data/placesLight.js';
+import { getPlace, PLACES } from '../data/placesLight.js';
+
+const TOTAL = PLACES.filter((p) => p.available).length;
+const MAX = 3; // pépites visitées et to-do : 3 au plus, puis « Voir les N … »
 
 // Profil : avatar dans la barre noire ; ouvre la liste des favoris (étoile des fiches)
 // Avatar par défaut : silhouette blanche sur fond gris
@@ -53,10 +56,14 @@ export default function ProfileMenu({ onOpen, onAccount }) {
             <span><strong>Mon compte</strong><small>{user?.email || 'Enregistrée sur cet appareil'}</small></span>
             <Icon name="chevron" size={16} />
           </button>
+          {/* Même niveau pour les 4 rubriques : Ma conquête, Mes pépites visitées, Ma to-do list, Se déconnecter */}
+          <button className="profile-title profile-title--link" onClick={() => { setOpen(false); onAccount(0); }}>
+            <Icon name="flag" size={16} /> Ma conquête <em>{TOTAL ? Math.round((visitedList.filter((p) => p.available).length / TOTAL) * 100) : 0}&nbsp;%</em>
+          </button>
           <strong className="profile-title profile-title--done"><Icon name="check" size={16} stroke={2.6} /> Mes pépites visitées <em>{visitedList.length}</em></strong>
           {visitedList.length === 0 && <p className="profile-empty">Et si on commençait ? Retrouve ici les pépites que tu as déjà visitées.</p>}
           <ul className="profile-list--done">
-            {visitedList.slice(0, 4).map((p) => (
+            {visitedList.slice(0, MAX).map((p) => (
               <li key={p.id}>
                 <button className="profile-item" onClick={() => { setOpen(false); onOpen(p.id); }}>
                   <span className="profile-thumb">{(p.thumb || p.hero) && <SafeImg src={sized(p.thumb || p.hero.src, 120)} alt="" />}</span>
@@ -65,11 +72,11 @@ export default function ProfileMenu({ onOpen, onAccount }) {
               </li>
             ))}
           </ul>
-          {visitedList.length > 4 && <button className="profile-more" onClick={() => { setOpen(false); onAccount(1); }}>Voir les {visitedList.length} pépites visitées</button>}
-          <strong className="profile-title"><Icon name="star" size={16} /> Ma to-do list <em>{list.length}</em></strong>
+          {visitedList.length > MAX && <button className="profile-more" onClick={() => { setOpen(false); onAccount(1); }}>Voir les {visitedList.length} pépites visitées</button>}
+          <strong className="profile-title profile-title--todo"><Icon name="star" size={16} /> Ma to-do list <em>{list.length}</em></strong>
           {list.length === 0 && <p className="profile-empty">Le bout du monde t'attend ! Ajoute les pépites que tu aimerais découvrir.</p>}
           <ul>
-            {list.map((p) => (
+            {list.slice(0, MAX).map((p) => (
               <li key={p.id}>
                 <button className="profile-item" onClick={() => { setOpen(false); onOpen(p.id); }}>
                   <span className="profile-thumb">{(p.thumb || p.hero) && <SafeImg src={sized(p.thumb || p.hero.src, 120)} alt="" />}</span>
@@ -79,7 +86,8 @@ export default function ProfileMenu({ onOpen, onAccount }) {
               </li>
             ))}
           </ul>
-          {status === 'signed' && <button className="profile-logout" onClick={() => { setOpen(false); signOut(); }}><Icon name="back" size={16} />Se déconnecter</button>}
+          {list.length > MAX && <button className="profile-more profile-more--todo" onClick={() => { setOpen(false); onAccount(2); }}>Voir les {list.length} pépites de ma to-do list</button>}
+          {status === 'signed' && <button className="profile-title profile-logout" onClick={() => { setOpen(false); signOut(); }}><Icon name="logout" size={16} /> Se déconnecter</button>}
         </div>
       )}
     </div>

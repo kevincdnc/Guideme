@@ -562,6 +562,8 @@ export default function App() {
           ) : (<>
           {/* Titre « X pépites made in Penn-ar-Bed » + bouton Filtrer ; filtres actifs au-dessus des résultats */}
           <h1 className="side-hero">À la conquête du Finistère&nbsp;!</h1>
+          {/* ordinateur : compteur, Filtrer et visitées / to-do restent collés sous la barre au défilement */}
+          <div className="side-sticky">
           <div className="side-head">
             <p className="side-title"><b>{visible.length}</b> {deskTitle}</p>
             <button className={`sheet-filter side-filter ${deskActives.length ? 'is-on' : ''}`} data-track="filtres" onClick={() => setFiltersOpen(true)} aria-label={deskActives.length ? `Filtrer (${deskActives.length} filtre${deskActives.length > 1 ? 's' : ''} actif${deskActives.length > 1 ? 's' : ''})` : 'Filtrer'}>
@@ -584,6 +586,7 @@ export default function App() {
               </span>
             </div>
           )}
+          </div>
           <div className="sidebar-list">
             <h2 className="sr-only">Les pépites</h2>
             {visible.length === 0 && <p className="sidebar-empty">{emptyText({ tag, query })}</p>}

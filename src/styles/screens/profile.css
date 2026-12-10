@@ -409,3 +409,42 @@
 @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
 
 @keyframes popIOS { from { transform: scale(.94) translateY(-6px); opacity: 0; } to { transform: none; opacity: 1; } }
+
+/* Menu du profil : 4 rubriques au même niveau (même police, même icône 16 px, même filet au-dessus) :
+   Ma conquête (lien vers Mon compte), Mes pépites visitées, Ma to-do list, Se déconnecter (gris discret) */
+.profile-menu .profile-title ~ .profile-title {
+  margin-top: var(--sp-16) !important;
+  padding-top: var(--sp-16);
+  border-top: 1px solid var(--white-a15);
+}
+.profile-menu .profile-title--link {
+  width: 100%;
+  padding: 0;
+  color: var(--on-dark);
+  text-align: left;
+  cursor: pointer;
+}
+.profile-menu .profile-title--link:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.profile-menu .profile-title--link svg {
+  color: var(--green-400);
+  fill: none;
+}
+.profile-menu .profile-logout {
+  margin-bottom: var(--sp-4) !important;
+  padding-left: 0;
+  padding-right: 0;
+  padding-bottom: 0;
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-medium);
+  color: var(--white-a60);
+}
+.profile-menu .profile-logout svg {
+  color: currentColor;
+  fill: none;
+}
+.profile-menu .profile-logout:hover {
+  color: var(--on-dark);
+}

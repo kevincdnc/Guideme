@@ -9,7 +9,7 @@ import Ring from './Ring.jsx';
 
 // Jauge de conquête de la barre noire et sa pop-over (ordinateur) / son volet (mobile), et la fenêtre « Toutes les pépites ».
 // Contour du bloc de progression : la jauge fait le tour du bloc (comme l'ancien anneau, en rectangle)
-function ProgressOutline({ pct, radius = 8 }) {
+function ProgressOutline({ pct, radius = 8, stroke = 3 }) {
   const ref = useRef(null);
   const [size, setSize] = useState(null);
   useEffect(() => {
@@ -19,14 +19,14 @@ function ProgressOutline({ pct, radius = 8 }) {
     ro.observe(el);
     return () => ro.disconnect();
   }, []);
-  // Même tracé pour les deux lignes (centrées l'une sur l'autre) : contour gris 1 px, progression verte 2 px
+  // Même tracé pour les deux lignes (centrées l'une sur l'autre) : contour gris 1 px, progression verte 3 px (jauge de la barre), 4 px (Léon / Cornouaille)
   const inset = 1, r = radius - 1;
   return (
     <svg ref={ref} className="progress-outline" width={size?.w || 0} height={size?.h || 0} aria-hidden="true">
       {size && (
         <>
           <rect className="progress-outline-track" x={inset} y={inset} width={size.w - inset * 2} height={size.h - inset * 2} rx={r} ry={r} strokeWidth={1} />
-          <rect className="progress-outline-value" x={inset} y={inset} width={size.w - inset * 2} height={size.h - inset * 2} rx={r} ry={r} strokeWidth={2}
+          <rect className="progress-outline-value" x={inset} y={inset} width={size.w - inset * 2} height={size.h - inset * 2} rx={r} ry={r} strokeWidth={stroke}
             pathLength="100" strokeDasharray={`${pct} 100`} style={{ opacity: pct ? 1 : 0 }} />
         </>
       )}
@@ -187,7 +187,7 @@ export default function ProgressFlag({ visited, onAccount, onSignIn, onTerritory
                   <strong>{r.label}</strong>
                   <span className="terr-count"><b>{total ? Math.round((n / total) * 100) : 0} %</b> · {n}/{total}</span>
                   {/* même jauge verte autour du rectangle que le bouton Finistère de la barre */}
-                  {extra.outline && <ProgressOutline pct={total ? Math.round((n / total) * 100) : 0} radius={12} />}
+                  {extra.outline && <ProgressOutline pct={total ? Math.round((n / total) * 100) : 0} radius={12} stroke={4} />}
                 </button>
               );
             };

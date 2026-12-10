@@ -2,6 +2,8 @@
 const PATHS = {
   back: <path d="M15 18l-6-6 6-6" />,
   close: <path d="M18 6L6 18M6 6l12 12" />,
+  // se déconnecter : porte ouverte, flèche vers la sortie
+  logout: (<><path d="M14 4h4a2 2 0 012 2v12a2 2 0 01-2 2h-4" /><path d="M10 17l-5-5 5-5M5 12h11" /></>),
   play: <path d="M7 4.5v15l12.5-7.5z" fill="currentColor" stroke="none" />,
   pause: (<><rect x="6.5" y="5" width="4" height="14" rx="1" fill="currentColor" stroke="none" /><rect x="13.5" y="5" width="4" height="14" rx="1" fill="currentColor" stroke="none" /></>),
   next: (<><path d="M6 5l9 7-9 7z" fill="currentColor" stroke="none" /><path d="M18 5v14" /></>),

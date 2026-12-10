@@ -407,8 +407,9 @@
     padding-bottom: calc(var(--sp-6) / 2) !important;
     font-size: var(--fs-md);
   }
-  .side-actives + .sidebar-list {
-    padding-top: var(--sp-4);
+  /* 4 px de moins entre visitées / to-do et la première carte */
+  .side-sticky:has(.side-actives) + .sidebar-list {
+    padding-top: 0;
   }
   /* Retour à l'accueil de la colonne : apparition douce, sans saut */
   .sidebar > .sidebar-list {
@@ -418,8 +419,18 @@
     margin: 0 0 0 calc(var(--sp-8) * -1) !important;
   }
   /* Desktop : 4 px de moins entre la ligne « X pépites / Filtrer » et la première carte */
-  .side-head + .sidebar-list {
+  .side-sticky:not(:has(.side-actives)) + .sidebar-list {
     padding-top: var(--sp-2);
+  }
+  /* Compteur + Filtrer (+ visitées / to-do s'il y en a) collés sous la barre GuideMe au défilement */
+  .side-sticky {
+    display: flex;
+    flex-direction: column;
+    gap: var(--sp-16); /* même espacement que les blocs de la colonne */
+    position: sticky;
+    top: 76px;
+    z-index: 8;
+    background: var(--bg);
   }
   /* Ordinateur : pop-overs du profil et de la progression au-dessus des filtres actifs de la carte, alignés sur eux (12 px du haut) */
   .sidebar:has(.brand-bar .profile-menu, .brand-bar .progress-menu) {
@@ -837,7 +848,7 @@
     align-items: flex-start;
     gap: var(--sp-12);
     padding: 0 var(--sp-8) var(--sp-4);
-    margin-top: calc(var(--sp-2) * -1);
+    margin-top: calc((var(--sp-2) + var(--sp-4)) * -1); /* 4 px de moins sous la ligne « X pépites / Filtrer » */
     padding-bottom: 0;
   }
   .side-hero {
@@ -848,8 +859,7 @@
     color: var(--g-900);
   }
   .sidebar > .side-hero,
-  .sidebar > .side-head,
-  .sidebar > .side-actives {
+  .sidebar > .side-sticky {
     animation: sideIn .32s cubic-bezier(.2,.8,.2,1) both;
   }
 }

@@ -1360,6 +1360,10 @@
   .map .gm-marker.is-available:is(:hover, .is-pop) .gm-marker-body {
     pointer-events: none !important;
   }
+  /* l'info-bulle elle-même capte la souris (sinon on la perd en allant vers « Voir la fiche ») */
+  .map .gm-marker.is-available:hover .gm-marker-label {
+    pointer-events: auto !important;
+  }
   /* Info-bulle : photo à mi-chemin entre le format précédent et le carré */
   /* Info-bulle : compteurs plus aérés ; punaise discrète devant la commune */
   .map .gm-marker.is-available:is(:hover, .is-pop) .gm-pop-facts {
