@@ -31,8 +31,8 @@ function GeoPin() {
   );
 }
 
-// Match Léon vs Cornouaille : un sélecteur sous chaque drapeau. Avant le vote, barre fine à 50/50 ;
-// après, elle s'épaissit et glisse aux vrais pourcentages (comptes, fonction team_score), « VS » à la limite.
+// Match Léon vs Cornouaille : un sélecteur sous chaque drapeau. Barre fine à 50/50 tant qu'il n'y a pas de chiffres ;
+// au vote (dès que les pourcentages s'affichent), elle s'épaissit, glisse aux vrais pourcentages (comptes, fonction team_score), « VS » à la limite.
 function TeamVote({ onSignIn }) {
   const team = useTeam();
   const { status, synced } = useAuth();
@@ -73,7 +73,7 @@ function TeamVote({ onSignIn }) {
     </button>
   );
   return (
-    <div className={`geo-team ${team ? 'is-voted' : ''}`} role="radiogroup" aria-label="Léon ou Cornouaille ?" style={{ '--leon': leon.color, '--corn': corn.color, '--pl': `${pl}%` }}>
+    <div className={`geo-team ${pct ? 'is-voted' : ''}`} role="radiogroup" aria-label="Léon ou Cornouaille ?" style={{ '--leon': leon.color, '--corn': corn.color, '--pl': `${pl}%` }}>
       {side(leon, 0)}
       <div className="geo-team-mid">
         <div className="geo-team-bar" role="img" aria-label={pct ? `Léon ${pl} %, Cornouaille ${100 - pl} %` : 'Léon et Cornouaille à égalité'}>

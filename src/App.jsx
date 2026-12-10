@@ -652,10 +652,12 @@ export default function App() {
         <header className="brand-bar fiche-bar" onClickCapture={logoToMap}>
           <Brand />
           {/* fil d'Ariane, juste à côté du logo : la carte (d'où l'on vient) › le lieu */}
-          <nav className="crumbs" aria-label="Fil d'Ariane">
-            <a href={BASE} onClick={(e) => { if (plainClick(e)) close(); }}><Icon name="map" size={14} /> Carte</a>
-            <Icon name="chevron" size={12} stroke={2.6} /><span aria-current="page">{place.shortTitle}</span>
-          </nav>
+          <div className="crumbs-slot">
+            <nav className="crumbs" aria-label="Fil d'Ariane">
+              <a href={BASE} onClick={(e) => { if (plainClick(e)) close(); }}><Icon name="map" size={14} /> Carte</a>
+              <Icon name="chevron" size={12} stroke={2.6} /><span aria-current="page">{place.shortTitle}</span>
+            </nav>
+          </div>
           <button ref={exploreBtn} className={`bar-btn ${explore ? 'is-open' : ''}`} data-track="explorer" onClick={() => (explore ? setExplore(null) : openExplorer())} aria-expanded={!!explore} aria-haspopup="dialog">Explorer <Icon name="chevron" size={14} stroke={2.6} dir="down" /></button>
           <button className="bar-btn" data-track="fiche-carte" onClick={() => goMapPlace(place.id)}><Icon name="map" size={17} /> Carte</button>
           <ProgressFlag visited={visited} onSignIn={() => setSignIn('stats')} onAccount={(t = 0) => setAccount(t)} onExplore={() => openExplorer()} />

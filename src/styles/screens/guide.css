@@ -1028,8 +1028,11 @@ details.sources[open] > summary {
   }
   /* photos zoomées jusqu'en haut de l'écran, la barre GuideMe posée dessus ; elles finissent au même endroit
      qu'avant (barre 12 + 76 + hauteur d'origine), le titre ne descend pas */
+  /* photos bord à bord : sans marge sur les côtés ni arrondi */
   .guide--full .hero-strip {
-    border-radius: 0 0 var(--r-lg) var(--r-lg);
+    margin-left: calc(-1 * var(--sp-12));
+    margin-right: calc(-1 * var(--sp-12));
+    border-radius: 0;
     overflow: hidden;
   }
   .guide--full .hero-strip-track {
@@ -1054,15 +1057,26 @@ details.sources[open] > summary {
 }
 
 /* ── .crumbs ── */
-/* Fil d'Ariane de la fiche (ordinateur) : Carte › lieu, dans la barre GuideMe, juste à côté du logo ;
-   la page d'où l'on vient est en retrait */
+/* la place libre de la barre, entre le logo et les boutons : le tag du fil d'Ariane s'y cale à gauche */
+.crumbs-slot {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  min-width: 0;
+}
+/* Fil d'Ariane de la fiche (ordinateur) : Carte › lieu, petit tag (fond léger, sans contour) dans la barre
+   GuideMe, juste à côté du logo, le texte calé sur la ligne du texte du logo ; la page d'où l'on vient est en retrait */
 .crumbs {
   display: inline-flex;
   align-items: center;
   gap: var(--sp-6);
-  flex: 1;
   min-width: 0;
+  height: calc(var(--sp-24) + var(--sp-4));
   margin-left: var(--sp-16);
+  margin-top: var(--sp-6); /* descend de 3 px : le texte sur la ligne de base du texte du logo */
+  padding: 0 var(--sp-12);
+  border-radius: var(--tag-r);
+  background: var(--white-a8);
   font-size: var(--fs-sm);
   color: var(--on-dark);
   white-space: nowrap;

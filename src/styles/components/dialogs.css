@@ -802,7 +802,7 @@
   overflow: hidden;
   font: var(--fw-bold) var(--fs-xs) / var(--lh-none) var(--font);
   white-space: nowrap;
-  transition: width .6s cubic-bezier(.32,.72,0,1), height .3s ease;
+  transition: width .6s cubic-bezier(.32,.72,0,1) .1s, height .3s ease;
 }
 .geo-team-l {
   width: var(--pl);
@@ -817,10 +817,21 @@
   background: var(--corn);
   color: var(--g-0);
 }
+/* au vote : la barre s'épaissit (seulement quand les pourcentages s'affichent), les chiffres apparaissent en douceur
+   et la pastille VS glisse avec la jauge en rebondissant légèrement */
 .geo-team.is-voted .geo-team-l,
 .geo-team.is-voted .geo-team-r {
   height: var(--sp-16);
 }
+.geo-team.is-voted .geo-team-l b,
+.geo-team.is-voted .geo-team-r b {
+  animation: geoTeamNum .4s ease .3s both;
+}
+.geo-team.is-voted .geo-team-x {
+  animation: geoTeamVs .7s cubic-bezier(.34,1.56,.64,1);
+}
+@keyframes geoTeamNum { from { opacity: 0; transform: translateY(2px); } }
+@keyframes geoTeamVs { 45% { transform: translate(-50%, -50%) scale(1.12); } }
 .geo-team-x {
   position: absolute;
   top: 50%;
@@ -835,7 +846,7 @@
   background: var(--g-900);
   color: var(--on-dark);
   font: var(--fs-sm) / var(--lh-none) var(--font-brand);
-  transition: left .6s cubic-bezier(.32,.72,0,1);
+  transition: left .6s cubic-bezier(.32,.72,0,1) .1s;
 }
 .geo-team-mid p {
   margin: calc(var(--sp-12) + var(--sp-2)) 0 0;
@@ -863,8 +874,11 @@
 @media (prefers-reduced-motion: reduce) {
   .geo-team-l,
   .geo-team-r,
-  .geo-team-x {
+  .geo-team-x,
+  .geo-team-l b,
+  .geo-team-r b {
     transition: none;
+    animation: none !important;
   }
 }
 /* barre VS compacte : drapeaux aux deux bouts, pastille « VS » au milieu */
