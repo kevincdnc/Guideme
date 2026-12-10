@@ -613,9 +613,10 @@
 @media (min-width: 900px) {
   .brand-bar.fiche-bar {
     position: fixed;
-    top: 12px;
-    left: 12px;
-    width: calc(100vw - 24px);
+    top: 0;
+    left: 0;
+    width: 100vw;
+    border-radius: 0;
     margin: 0 !important;
     z-index: 30;
     gap: var(--sp-8);
@@ -623,7 +624,7 @@
     transform: translateY(calc(var(--fiche-off, 0px) * -1));
   }
   .fiche-bar .progress {
-    margin-left: var(--sp-8);
+    margin-left: 0;
   }
   /* le fil d'Ariane suit le logo : le logo ne prend plus toute la place libre */
   .fiche-bar .brand {
@@ -633,14 +634,14 @@
   .brand-bar.fiche-bar::before {
     content: none;
   }
-  /* fiche : barre transparente posée sur les photos (un dégradé sombre en haut des photos assure la lecture) ;
-     seul le fond change : logo, hauteur et marges identiques à la barre de l'accueil */
+  /* fiche : barre noire pleine largeur au-dessus des photos (maquette v18) ;
+     logo, hauteur et marges identiques à la barre de l'accueil */
   .brand-bar.fiche-bar {
-    background: transparent !important;
+    background: var(--g-900) !important;
     box-shadow: none;
   }
 }
-@keyframes ficheBarGrow { from { width: 455px; } }
+@keyframes ficheBarGrow { from { width: 455px; border-radius: var(--r-sm); } }
 /* très petits téléphones : après les règles de hauteur pour toujours l'emporter */
 @media (max-width: 339px) {
   .wl-title {

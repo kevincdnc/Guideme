@@ -81,7 +81,26 @@ export function SectionFigure({ img, onOpen }) {
   );
 }
 
-// En images : onglets Archives / Photos / Vidéos, ouverts dès le départ, galerie en 2 colonnes
+// Vignette vidéo de la grille « Tout » : affiche (poster) si elle existe, sinon l'image à 2 s de la vidéo
+function VideoThumb({ v }) {
+  if (v.poster) return <SafeImg src={v.poster} alt="" loading="lazy" decoding="async" />;
+  if (v.sources?.length) return <video muted playsInline preload="metadata" aria-hidden="true">{v.sources.map((x) => <source key={x.src} src={`${x.src}#t=2`} type={x.type} />)}</video>;
+  return <span className="mix-blank" />;
+}
+
+// Archives, vidéos et photos mélangées (archive, vidéo, photo, archive, photo, vidéo…), sans doublon
+function mixMedia(archives, videos, photos) {
+  const q = { a: archives.map((it, i) => ({ k: 'archive', it, i })), v: videos.map((it, i) => ({ k: 'video', it, i })), p: photos.map((it, i) => ({ k: 'photo', it, i })) };
+  const order = ['a', 'v', 'p', 'a', 'p', 'v'];
+  const out = [];
+  for (let n = 0; q.a.length + q.v.length + q.p.length; n++) {
+    const k = order[n % order.length];
+    if (q[k].length) out.push(q[k].shift());
+  }
+  return out;
+}
+
+// En images : onglet « Tout » (archives, vidéos et photos mélangées) puis Archives / Photos / Vidéos
 export function MediaTabs({ place, onOpen }) {
   // Tout ce que montre la fiche se retrouve ici : couverture, photos des parties du récit, archives,
   // plan du phare, film et vidéos (sans doublon)
@@ -91,21 +110,56 @@ export function MediaTabs({ place, onOpen }) {
   const photos = uniq([...(place.hero ? [{ src: place.hero.src, caption: place.hero.alt, credit: place.hero.credit, page: place.hero.page, ai: place.hero.ai }] : []), ...(place.photos || [])])
     .filter((x) => !archives.some((a) => a.src === x.src));
   const videos = [...(place.film ? [{ title: `« ${place.film.title} » (${place.film.year})`, caption: place.film.details?.map((d) => `${d.label} : ${d.value}`).join(' · ') || '', embed: place.film.embed, page: place.film.page, credit: 'Voir le film sur Vimeo' }] : []), ...(place.videos || [])];
-  const tabs = [
+  const cats = [
     ...(archives.length ? [{ id: 'archives', label: 'Archives', items: archives }] : []),
     ...(photos.length ? [{ id: 'photos', label: 'Photos', items: photos }] : []),
+    ...(videos.length ? [{ id: 'videos', label: 'Vidéos', items: videos }] : []),
   ];
+  const total = archives.length + photos.length + videos.length;
+  const tabs = cats.length > 1 ? [{ id: 'tout', label: 'Tout', items: { length: total } }, ...cats] : cats;
   const [tab, setTab] = useState(tabs[0]?.id);
   const [all, setAll] = useState(false);
   const cur = tabs.find((t) => t.id === tab) || tabs[0];
-  if (!cur && !videos.length) return null;
+  if (!cur) return null;
   const N = 4;
-  const list = cur ? (all ? cur.items : cur.items.slice(0, N)) : [];
+  const go = (id) => { setTab(id); setAll(false); };
+  const mix = cur.id === 'tout' ? mixMedia(archives, videos, photos) : [];
+  const list = cur.id === 'archives' || cur.id === 'photos' ? (all ? cur.items : cur.items.slice(0, N)) : [];
   return (
     <section id="sec-images" data-nav="images" className="section media" data-chap="En images">
       <div className="section-head"><h2>En images</h2></div>
-      {/* vidéos : toujours visibles, jamais rangées derrière un onglet */}
-      {videos.length > 0 && (
+      {tabs.length > 1 && (
+        <div className="media-tabs" role="tablist">
+          {tabs.map((t) => (
+            <button key={t.id} role="tab" aria-selected={t.id === cur.id} className={t.id === cur.id ? 'is-on' : ''} onClick={() => go(t.id)}>
+              {t.label} <em>{t.items.length}</em>
+            </button>
+          ))}
+        </div>
+      )}
+      {cur.id === 'tout' && (
+        <>
+          <div className={`media-mix${all ? ' is-all' : ''}`}>
+            {(all ? mix : mix.slice(0, 6)).map(({ k, it, i }) => {
+              const label = k === 'video' ? it.title : mediaInfo(it).caption;
+              const open = k === 'video' ? () => go('videos') : () => onOpen(k === 'archive' ? archives : photos, i);
+              return (
+                <figure key={`${k}-${i}`} className={`mix-item mix-item--${k}`}>
+                  <button type="button" className="mix-btn" onClick={open} aria-label={k === 'video' ? `Voir la vidéo : ${label}` : `Agrandir : ${label}`}>
+                    {k === 'video' ? <VideoThumb v={it} /> : <SafeImg src={sized(it.src, 500)} alt={label} loading="lazy" decoding="async" />}
+                    {k === 'video' && <span className="mix-play"><Icon name="play" size={18} /></span>}
+                    <span className={`mix-badge${k === 'photo' ? ' mix-badge--light' : ''}`}>{k === 'video' ? 'Vidéo' : k === 'photo' ? 'Photo' : (it.year || 'Archive')}</span>
+                  </button>
+                  {label && <figcaption>{label}</figcaption>}
+                </figure>
+              );
+            })}
+          </div>
+          {total > 4 && <button className="more-btn mix-more" onClick={() => setAll((v) => !v)}>{all ? 'Voir moins' : `Voir les ${total} images et vidéos`} <Icon name="chevron" size={14} dir={all ? 'up' : 'down'} /></button>}
+        </>
+      )}
+      {/* vidéos : lecteurs, titres, légendes et crédits */}
+      {cur.id === 'videos' && (
         <div className="videos media-grid media-videos">
           {videos.map((v) => (
             <figure key={v.title} className={`video${v.vertical ? ' video--vertical' : ''}`}>
@@ -117,18 +171,9 @@ export function MediaTabs({ place, onOpen }) {
           ))}
         </div>
       )}
-      {cur && tabs.length > 1 && (
-        <div className="media-tabs" role="tablist">
-          {tabs.map((t) => (
-            <button key={t.id} role="tab" aria-selected={t.id === cur.id} className={t.id === cur.id ? 'is-on' : ''} onClick={() => { setTab(t.id); setAll(false); }}>
-              {t.label} <em>{t.items.length}</em>
-            </button>
-          ))}
-        </div>
-      )}
-      {cur?.id === 'archives' && <p className="section-sub">{place.archivesIntro || 'Peintures, gravures et cartes postales anciennes, du domaine public.'}</p>}
-      {cur && <div className="media-grid"><Gallery items={list} variant={cur.id === 'archives' ? 'archive' : 'photo'} onOpen={(i) => onOpen(cur.items, i)} /></div>}
-      {cur && cur.items.length > N && <button className="more-btn" onClick={() => setAll((v) => !v)}>{all ? 'Voir moins' : `Voir les ${cur.items.length} ${cur.label.toLowerCase()}`} <Icon name="chevron" size={14} dir={all ? 'up' : 'down'} /></button>}
+      {cur.id === 'archives' && <p className="section-sub">{place.archivesIntro || 'Peintures, gravures et cartes postales anciennes, du domaine public.'}</p>}
+      {list.length > 0 && <div className="media-grid"><Gallery items={list} variant={cur.id === 'archives' ? 'archive' : 'photo'} onOpen={(i) => onOpen(cur.items, i)} /></div>}
+      {list.length > 0 && cur.items.length > N && <button className="more-btn" onClick={() => setAll((v) => !v)}>{all ? 'Voir moins' : `Voir les ${cur.items.length} ${cur.label.toLowerCase()}`} <Icon name="chevron" size={14} dir={all ? 'up' : 'down'} /></button>}
     </section>
   );
 }

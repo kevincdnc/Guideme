@@ -143,11 +143,11 @@
   font-size: var(--fs-md);
   font-weight: var(--fw-semibold);
   border-radius: var(--r-sm) !important;
-  background: var(--y-100) !important;
-  color: var(--y-900);
+  background: var(--g-100) !important;
+  color: var(--g-600);
 }
 .listen-btn:hover {
-  background: var(--y-200) !important;
+  background: var(--g-200) !important;
 }
 
 /* ── .close-btn ── */
@@ -401,14 +401,13 @@
   }
 }
 
-/* Fiche (ordinateur) : boutons de la barre transparente, en verre clair sur les photos */
+/* Fiche (ordinateur) : boutons de la barre noire, fond gris plus discret que le bouton de progression */
 @media (min-width: 900px) {
   .fiche-bar .bar-btn {
-    background: var(--white-a15);
-    backdrop-filter: blur(var(--sp-12));
+    background: color-mix(in srgb, var(--g-800) 60%, var(--g-900));
   }
   .fiche-bar .bar-btn:hover,
   .fiche-bar .bar-btn.is-open {
-    background: var(--white-a30);
+    background: var(--g-800);
   }
 }

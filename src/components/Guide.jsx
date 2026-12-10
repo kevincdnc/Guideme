@@ -9,6 +9,7 @@ import Brand from './Brand.jsx';
 import { AudioPlayer, buildBlocks } from './guide/audio.jsx';
 import { factIcon, factInfo, factKicker, isDate } from './guide/facts.js';
 import { IdStrip, IdentityCard, LighthouseSheet } from './guide/Identity.jsx';
+import { ChapterEntries, Medals } from './guide/Chapters.jsx';
 import { Legends } from './guide/Legends.jsx';
 import { FilmBlock, MediaTabs, SectionFigure } from './guide/Media.jsx';
 import { BASE, Fold, GuideCredit, Nearby, NearbyEnd } from './guide/parts.jsx';
@@ -64,7 +65,7 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
   const [routeOpen, setRouteOpen] = useState(false);
   const [storyOpen, setStoryOpen] = useState(false);
   const storyBlocks = useMemo(() => new Set([...(essentiel?.paragraphs.slice(leadCount).map((_, i) => `${essentiel.id}-${i + leadCount}`) || []), ...[...bodyParts, ...foldParts].flatMap((x) => x.paragraphs.map((_, i) => `${x.id}-${i}`))]), [place]); // eslint-disable-line react-hooks/exhaustive-deps
-  const storyHasMore = storyBlocks.size > 0 || place.records?.some((r) => r.more) || !!place.film;
+  const storyHasMore = storyBlocks.size > 0 || place.records?.length > 0 || !!place.film;
   const isPage = variant === 'page';
   const [visitedIds, toggleVisited] = useVisited();
   const isVisited = visitedIds.includes(place.id);
@@ -178,9 +179,9 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
 
   const hasMedia = place.archives?.length || place.photos?.length || place.videos?.length || place.film || place.hero || place.lighthouse?.plan;
   const nav = [
-    ...(essentiel ? [{ id: essentiel.id, label: 'Le récit' }] : []),
+    ...(essentiel ? [{ id: essentiel.id, label: "L'Histoire" }] : []),
     ...(place.timeline?.length ? [{ id: 'reperes', label: 'Dates clés' }] : []),
-    ...anecdoteSections.map((x) => ({ id: x.id, label: 'Le savais-tu ?' })),
+    ...anecdoteSections.map((x) => ({ id: x.id, label: 'Anecdotes' })),
     ...(place.legends?.length ? [{ id: 'legendes', label: 'Légendes' }] : []),
     ...(hasMedia ? [{ id: 'images', label: 'En images' }] : []),
     { id: 'pratique', label: 'Y aller' },
@@ -206,7 +207,7 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
     setTimeout(() => {
       const root = document.querySelector('.guide');
       if (!root) return;
-      let target = r.more ? [...root.querySelectorAll('[data-record]')].find((x) => x.dataset.record === r.title) : null;
+      let target = [...root.querySelectorAll('[data-record]')].find((x) => x.dataset.record === r.title) || null;
       if (!target) {
         const norm = (t) => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
         const keys = [...new Set(norm(`${r.title} ${r.text || ''}`).match(/[a-z0-9]{4,}/g) || [])]
@@ -348,37 +349,17 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
           <IdStrip place={place} />
           <h1>{place.title}</h1>
           <p className="guide-teaser">{place.teaser}</p>
-          {/* 2. Hors norme : les records du lieu */}
-          {place.records?.length > 0 && (
-            <section className="uniq" aria-label="Ses médailles">
-              <ul className={`uniq-list ${place.records.length >= 2 ? 'is-stack' : ''} ${place.records.length >= 3 ? 'is-compact' : ''}`}>
-                {place.records.map((r) => (
-                  <li key={r.title} className={`uniq-item uniq--${r.medal || 'or'}`} onClick={(e) => { if (!e.target.closest('a')) showRecordText(r); }}>
-                    <span className="uniq-body">
-                      <small className="uniq-tag">{r.medal === 'or' || !r.medal ? 'Or' : r.medal === 'argent' ? 'Argent' : 'Bronze'}</small>
-                      <b>{r.title}</b>
-                      <em>
-                        {r.text}
-                        {/* « En savoir plus » : le détail du record s'il existe, sinon l'histoire complète */}
-                        <button className="uniq-link" onClick={(e) => { e.stopPropagation(); showRecordText(r); }}>En savoir plus<Icon name="chevron" size={12} stroke={2.6} /></button>
-                      </em>
-                    </span>
-                    <span className="uniq-medal" aria-hidden="true">
-                      <span className="uniq-medal-tile"><Icon name="medal" size={26} stroke={2.2} /></span>
-                      <i className="uniq-spark uniq-spark--a" /><i className="uniq-spark uniq-spark--b" />
-                    </span>
-                  </li>
-                ))}
-              </ul>
-            </section>
-          )}
+          {/* Entrées de chapitre : l'Histoire, puis les Légendes (ou les anecdotes) */}
+          <ChapterEntries place={place} essentiel={essentiel} anecdotes={anecdoteSections} onGo={goTo} />
+          {/* 2. Hors norme : les records du lieu (mobile ; sur ordinateur, dans la colonne de droite) */}
+          <Medals records={place.records} onOpen={showRecordText} className="mobile-only" />
         </div>
 
         {/* 3. L'histoire : chiffres clés, début du récit, puis « Lire toute l'histoire » (le récit continu) */}
         {essentiel && (
-          <section id={`sec-${essentiel.id}`} data-nav={essentiel.id} className="section story" data-chap="Le récit">
+          <section id={`sec-${essentiel.id}`} data-nav={essentiel.id} className="section story" data-chap="L'Histoire">
             <div className="section-head">
-              <h2>Le récit</h2>
+              <h2>L'Histoire</h2>
               {speech.supported && (
                 <button className="listen-btn" onClick={() => (speech.state === 'playing' ? speech.pause() : readFrom(`${essentiel.id}-0`))}>
                   <Icon name={speech.state === 'playing' ? 'pause' : 'headphones'} size={15} /> {speech.state === 'playing' ? 'Pause' : 'Écouter'}
@@ -447,10 +428,10 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
                     ))}
                   </div>
                 ))}
-                {place.records?.some((r) => r.more) && (
+                {place.records?.length > 0 && (
                   <div id="sec-records" className="story-part">
                     <h3>Ses médailles, en détail</h3>
-                    {place.records.filter((r) => r.more).map((r) => <p key={r.title} className="para" data-record={r.title}><b>{r.title}.</b> {linkify(r.more)}</p>)}
+                    {place.records.map((r) => <p key={r.title} className="para" data-record={r.title}><b>{r.title}.</b> {r.text}{r.more && <> {linkify(r.more)}</>}</p>)}
                   </div>
                 )}
               </div>
@@ -487,13 +468,14 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
           <div className="section-head"><h2>Y aller</h2></div>
           <div className="pratique-mobile"><IdentityCard place={place} onRoute={() => setRouteOpen(true)} onMap={onMap} /></div>
           {place.practical?.length > 0 && (
-            <Fold title="Infos pratiques" count={place.practical.length} icon="pin">
-              <ul className="practical practical--compact">
+            <>
+              <h3 className="practical-title">Infos pratiques</h3>
+              <ul className="practical practical--rows">
                 {place.practical.map((x) => (
-                  <li key={x.title} className={x.icon === 'warn' ? 'is-warn' : ''}><Icon name={x.icon} size={15} /><span><b>{x.title}.</b> {x.text}</span></li>
+                  <li key={x.title} className={x.icon === 'warn' ? 'is-warn' : ''}><Icon name={x.icon} size={18} /><span><b>{x.title}</b> {x.text}</span></li>
                 ))}
               </ul>
-            </Fold>
+            </>
           )}
           {/* 10. Sources */}
           <Fold title="Sources & crédits" count={place.sources.length + 1} icon="book" className="sources">
@@ -518,6 +500,7 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
         <aside className="guide-aside">
           <div className="aside-stack">
             <IdentityCard place={place} onRoute={() => setRouteOpen(true)} onMap={onMap} />
+            <Medals records={place.records} onOpen={showRecordText} />
           </div>
         </aside>
         </div>

@@ -151,6 +151,101 @@
   color: var(--ink-3);
 }
 
+/* ── .mix-* ── */
+/* En images, onglet « Tout » (maquette v18) : archives, vidéos et photos mélangées, 3 colonnes (2 sur mobile) */
+.media-mix {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--sp-20) var(--sp-16);
+}
+.mix-item {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-8);
+  min-width: 0;
+}
+.mix-btn {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  padding: 0;
+  border: 0;
+  border-radius: var(--r-sm);
+  overflow: hidden;
+  background: var(--g-200);
+  cursor: zoom-in;
+}
+.mix-item--video .mix-btn {
+  cursor: pointer;
+}
+.mix-btn img,
+.mix-btn video,
+.mix-blank {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .3s;
+}
+.mix-blank {
+  background: var(--g-800);
+}
+.mix-btn:hover img,
+.mix-btn:hover video {
+  transform: scale(1.03);
+}
+.mix-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--ink-a60);
+  color: var(--g-0);
+  transform: translate(-50%, -50%);
+}
+.mix-badge {
+  position: absolute;
+  top: var(--sp-8);
+  left: var(--sp-8);
+  padding: var(--sp-4) var(--sp-8);
+  border-radius: var(--r-xs);
+  background: var(--g-900);
+  color: var(--g-0);
+  font: var(--fw-bold) var(--fs-xs)/var(--lh-none) var(--font);
+}
+.mix-badge--light {
+  background: var(--white-a85);
+  color: var(--g-900);
+}
+.mix-item figcaption {
+  font-size: var(--fs-sm);
+  line-height: var(--lh-tight);
+  color: var(--g-700);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.media .mix-more {
+  display: flex;
+  margin: var(--sp-24) auto 0;
+}
+@media (max-width: 899px) {
+  .media-mix {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  /* mobile : 4 vignettes tant que tout n'est pas déplié */
+  .media-mix:not(.is-all) > :nth-child(n+5) {
+    display: none;
+  }
+}
+
 /* ── .video ── */
 .video .video-credit {
   font-size: var(--fs-sm);

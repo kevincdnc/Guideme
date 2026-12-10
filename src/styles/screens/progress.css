@@ -1575,14 +1575,13 @@
   }
 }
 
-/* Fiche (ordinateur) : jauge de la barre transparente, en verre clair sur les photos */
+/* Fiche (ordinateur) : jauge de la barre noire, sur fond gris plein */
 @media (min-width: 900px) {
   .fiche-bar .progress-btn {
-    background: var(--white-a15) !important;
-    backdrop-filter: blur(var(--sp-12));
+    background: var(--g-800) !important;
   }
   .fiche-bar .progress-btn:hover,
   .fiche-bar .progress-btn.is-open {
-    background: var(--white-a30) !important;
+    background: var(--g-700) !important;
   }
 }

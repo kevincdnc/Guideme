@@ -560,21 +560,42 @@
 }
 .guide-main .section[data-chap] {
   counter-increment: chap;
-  margin-top: var(--sp-16);
+  margin-top: var(--sp-64);
   padding-top: var(--sp-40);
+}
+/* Parties de la fiche bien séparées (maquette v18) */
+.guide-main .section {
+  margin-top: var(--sp-64);
+}
+@media (min-width: 900px) {
+  .guide-main .section[data-chap] {
+    padding-top: var(--sp-8);
+  }
 }
 /* Info-bulle : photo un peu plus haute (entre 4:3 et 3:2) */
 /* Fiches : accent jaune (numéros de chapitre, bouton Écouter, numéros d'anecdotes) ; « Le saviez-vous ? » reste bleu */
+/* Pastille de chapitre (maquette v18) : grise par défaut, jaune pour l'Histoire, violette pour les Légendes */
 .guide-main .section[data-chap]::before {
   content: counter(chap, decimal-leading-zero) "  ·  " attr(data-chap);
-  display: block;
+  display: inline-block;
   white-space: pre;
+  padding: var(--sp-6) var(--sp-12);
+  border-radius: var(--r-round);
+  background: var(--g-100);
   font-size: var(--fs-xs);
   font-weight: var(--fw-black);
   letter-spacing: var(--ls-caps);
   text-transform: uppercase;
-  margin-bottom: var(--sp-12);
-  color: var(--y-700);
+  margin-bottom: var(--sp-16);
+  color: var(--g-600);
+}
+.guide-main section.story[data-chap]::before {
+  background: var(--y-100);
+  color: var(--y-900);
+}
+.guide-main section.legends[data-chap]::before {
+  background: var(--v-100);
+  color: var(--v-500);
 }
 .guide-main .section[data-chap] + .section:not([data-chap]) {
   padding-top: var(--sp-12);
@@ -776,9 +797,18 @@ details.sources[open] > summary {
     position: sticky;
     top: 112px;
   }
-  .guide--modal .guide-aside > .aside-stack {
-    position: sticky;
-    top: 140px;
+  /* fiche plein écran : le haut de la colonne de droite s'aligne sur le grand titre
+     (sous la rangée « Déjà visité » de 42 px et son espace de 48 px) */
+  .guide--full .guide-aside {
+    margin-top: calc(var(--sp-48) + var(--sp-80) + var(--sp-8) + var(--sp-2));
+  }
+  /* fiche (maquette v18) : colonne de droite à plat, sans carte ni ombre, qui défile avec la page */
+  .guide--modal .aside-card {
+    padding: 0;
+    border: 0;
+    border-radius: 0 !important;
+    background: none;
+    box-shadow: none;
   }
 }
 
@@ -1023,36 +1053,29 @@ details.sources[open] > summary {
     margin-left: auto;
     margin-right: auto;
   }
+  /* deux colonnes aérées : lecture 720 px, colonne de droite 320 px */
   .guide--full .guide-layout {
     padding: 0 var(--sp-24);
+    grid-template-columns: 720px 320px;
+    column-gap: calc(var(--sp-64) * 2);
+    justify-content: center;
   }
-  /* photos zoomées jusqu'en haut de l'écran, la barre GuideMe posée dessus ; elles finissent au même endroit
-     qu'avant (barre 12 + 76 + hauteur d'origine), le titre ne descend pas */
-  /* dégradé sombre en haut des photos : la barre GuideMe transparente reste lisible */
-  .guide--full .hero-strip::after {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    z-index: 2;
-    height: calc(var(--sp-80) * 2 + var(--sp-20));
-    background: linear-gradient(180deg, var(--ink-a60), var(--ink-a25) 55%, transparent);
-    pointer-events: none;
-  }
-  /* photos bord à bord : sans marge sur les côtés ni arrondi */
+  /* photos bord à bord sous la barre noire (76 px), séparées d'elle par le même blanc qu'entre deux photos */
   .guide--full .hero-strip {
     margin-left: calc(-1 * var(--sp-12));
     margin-right: calc(-1 * var(--sp-12));
+    margin-top: calc(var(--sp-64) + var(--sp-12));
+    padding-top: var(--sp-4);
     border-radius: 0;
     overflow: hidden;
   }
+  /* photos 20 % moins hautes qu'avant, même format */
   .guide--full .hero-strip-track {
-    height: calc(min(34vh, 330px) + var(--sp-80) + var(--sp-8));
+    height: calc((min(34vh, 330px) + var(--sp-80) + var(--sp-8)) * .8);
   }
   /* barre de lecture (titre, sections, drapeaux) : seulement au défilement, sous la barre GuideMe */
   .guide--modal.guide--full .guide-bar {
-    top: max(0px, calc(var(--sp-80) + var(--sp-20) - var(--fiche-off, 0px)));
+    top: max(0px, calc(var(--sp-64) + var(--sp-12) - var(--fiche-off, 0px)));
     left: max(var(--sp-12), calc((100% - var(--modal-w)) / 2));
     right: max(var(--sp-12), calc((100% - var(--modal-w)) / 2));
     padding-left: var(--sp-24);
@@ -1112,6 +1135,20 @@ details.sources[open] > summary {
 }
 .crumbs [aria-current] {
   font-weight: var(--fw-semibold);
+}
+
+/* Fiche (ordinateur) : dans la barre noire, le fil d'Ariane prend la hauteur et l'arrondi des boutons */
+@media (min-width: 900px) {
+  .fiche-bar .crumbs {
+    height: 46px;
+    margin-left: var(--sp-24);
+    margin-top: 0;
+    padding: 0 var(--sp-16);
+    border-radius: var(--r-sm);
+    background: color-mix(in srgb, var(--g-800) 60%, var(--g-900));
+    backdrop-filter: none;
+    font-size: var(--fs-base);
+  }
 }
 
 /* ── .hero-map-btn ── */

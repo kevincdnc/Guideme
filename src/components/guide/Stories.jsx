@@ -51,7 +51,7 @@ export function AnecdoteSlider({ section, place, currentId, onListen, linkify = 
   return (
     <section id={`sec-${section.id}`} data-nav={section.id} className="section anec-slider" data-chap="Les anecdotes">
       <div className="section-head">
-        <h2>{/Anecdotes/i.test(section.title) ? 'Le savais-tu ?' : section.title}</h2>
+        <h2>{/Anecdotes/i.test(section.title) ? 'Les anecdotes' : section.title}</h2>
         <div className="anec-ctrls">
           {onListen && <button className="listen-btn" onClick={onListen}><Icon name="headphones" size={15} /> Écouter</button>}
           {overflow && <button className="anec-nav" onClick={() => go(-1)} aria-label="Anecdote précédente"><Icon name="back" size={18} /></button>}

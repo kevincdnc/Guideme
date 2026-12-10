@@ -265,6 +265,14 @@
   background: var(--g-800) !important;
   border-color: var(--g-700);
 }
+/* Fiche (ordinateur) : avatar rond à la hauteur des boutons de la barre noire (46 px, comme le bouton Finistère) */
+@media (min-width: 900px) {
+  .brand-bar.fiche-bar .profile-btn:has(.avatar-ph),
+  .brand-bar.fiche-bar .profile-btn {
+    width: 46px !important;
+    height: 46px !important;
+  }
+}
 /* Menu du compte : même avatar que le bouton, titres moins gras, compteurs comme les filtres, plus d'air */
 .profile-menu .profile-avatar:has(.avatar-ph),
 .profile-menu .profile-avatar {

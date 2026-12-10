@@ -90,6 +90,11 @@
   /* jaune des textes et icônes sur fond clair : ambre vif, 3,4:1 sur blanc (textes gras et icônes) */
   --y-900: #6b4b00;
   --y-solid: #f0a000;
+  /* Violet des Légendes (fiche) : fond des récits, pastille, accent (liens, lettrine), texte */
+  --v-50: #f3effd;
+  --v-100: #e9e2ff;
+  --v-500: #5b3fd0;
+  --v-900: #2c2350;
   /* jaune plein sous texte blanc (tag « Ma to-do list » actif) : un cran plus foncé que --y-500 */
   /* Onglets de section de la fiche (Le récit, Dates clés…) */
   --nav-chip-h: 38px;

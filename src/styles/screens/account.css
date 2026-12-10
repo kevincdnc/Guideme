@@ -904,14 +904,6 @@
     display: block;
   }
 }
-/* ── .uniq (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
-.uniq-body small {
-  font-size: var(--fs-xs);
-  font-weight: var(--fw-bold);
-  letter-spacing: var(--ls-wide);
-  text-transform: uppercase;
-  color: var(--y-900);
-}
 /* ── .pop (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
 .pop b {
   display: block;
@@ -931,12 +923,6 @@
 .progress-count b {
   color: var(--green-400);
   font-weight: var(--fw-bold);
-}
-/* ── .uniq (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
-.uniq-body b {
-  color: var(--ink);
-  font-size: var(--fs-xl) !important;
-  line-height: var(--lh-snug);
 }
 /* ── .pop (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
 .pop small {
