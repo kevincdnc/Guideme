@@ -2,7 +2,7 @@ import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import Icon from './Icon.jsx';
 import useHoverOpen from '../hooks/useHoverOpen.js';
 import TypeIcon from './TypeIcon.jsx';
-import { setApp, closeMapPops } from '../state/index.js';
+import { setApp, closeMapPops, useAuth, isDev, AUTH_CONFIGURED } from '../state/index.js';
 import { PLACES, TAGS, REGIONS, GRANDS_PAYS } from '../data/placesLight.js';
 import { TerritoryTile, TerritoryFlag } from './Territory.jsx';
 import Ring from './Ring.jsx';
@@ -39,8 +39,11 @@ function ProgressOutline({ pct, radius = 8 }) {
 // Anneaux de la popup : couleurs fixes (fond sombre)
 const PmRing = (props) => <Ring cls="pm-ring" size={64} track="rgba(255,255,255,.12)" arc="#22c55e" {...props} />;
 
-export default function ProgressFlag({ visited, onAccount, onTerritory, onOpenChange, onFocusType, onHoverPays, onTodo, onExplore }) {
+export default function ProgressFlag({ visited, onAccount, onSignIn, onTerritory, onOpenChange, onFocusType, onHoverPays, onTodo, onExplore }) {
   const [open, setOpen] = useState(false);
+  // « Voir toutes mes stats » sans compte : la connexion d'abord, puis les stats une fois connecté
+  const { status } = useAuth();
+  const guest = status !== 'signed' && (AUTH_CONFIGURED || isDev());
   // Au clic, la popup reste ouverte (épinglée) ; au survol, elle se ferme en sortant
   const pinned = useRef(false);
   const hoverProgress = useHoverOpen((v) => { if (!v && pinned.current) return; setOpen(v); });
@@ -250,7 +253,7 @@ export default function ProgressFlag({ visited, onAccount, onTerritory, onOpenCh
           </ul>
           </section>}
           </div>
-          {!mobile && <button className="progress-account progress-stats" onClick={() => { setOpen(false); onAccount?.(0); }}>Voir toutes mes stats <Icon name="chevron" size={14} /></button>}
+          {!mobile && <button className="progress-account progress-stats" onClick={() => { setOpen(false); if (guest && onSignIn) onSignIn(); else onAccount?.(0); }}>Voir toutes mes stats <Icon name="chevron" size={14} /></button>}
           {!mobile && <button className="progress-toggle" onClick={() => { setOpen(false); onExplore?.(); }} aria-haspopup="dialog">
             Afficher toutes les pépites
             <Icon name="chevron" size={15} />

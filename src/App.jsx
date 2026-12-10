@@ -26,7 +26,7 @@ import { Welcome, useWelcome, activeFilters, MapFilters, SheetRow, FiltersPage }
 import { protKeysOf } from './components/Protections.jsx';
 import { TerritoryFlag } from './components/Territory.jsx';
 import useIsDesktop from './hooks/useIsDesktop.js';
-import { useVisited, useTodo, isDev, prefs, setApp, useApp, when, initAuth } from './state/index.js';
+import { useVisited, useTodo, isDev, prefs, setApp, useApp, when, initAuth, auth } from './state/index.js';
 import { PLACES, REGIONS, GRANDS_PAYS, getPlace, RANK, primaryTagOf } from './data/placesLight.js';
 import { TAG_BY_ID, listLabel, emptyText, ZONE_SUBJECT, norm, searchText } from './lib/listLabels.js';
 
@@ -155,7 +155,7 @@ export default function App() {
   const [types, setTypes] = useState([]); // types de spots choisis (plusieurs possibles)
   const zoneRef = useRef(null);
   const [geoAsk, setGeoAsk] = useState(null); // pop-up « Activer ma position » : null | 'ask' | 'denied'
-  const [signIn, setSignIn] = useState(false); // connexion ouverte depuis la pop-up géoloc (vote Léon vs Cornouaille)
+  const [signIn, setSignIn] = useState(false); // connexion ouverte depuis la pop-up géoloc (vote) ou « Voir toutes mes stats » ('stats' : stats ouvertes une fois connecté)
   // Bouton de géolocalisation : position déjà autorisée → on localise ; sinon, la pop-up explique avant la demande du navigateur
   const geoOn = useApp('geo').on; // position suivie sur la carte
   const askLocate = () => {
@@ -504,7 +504,7 @@ export default function App() {
       {!desktop && !place && (
         <header className="topbar">
           <Brand />
-          <ProgressFlag visited={visited} onAccount={(t = 0) => setAccount(t)} onTerritory={showTerritory} onOpenChange={progressOpen} onTodo={() => changeTag('wanted')} onFocusType={(id) => mapRef.current?.focusType(id)} />
+          <ProgressFlag visited={visited} onSignIn={() => setSignIn('stats')} onAccount={(t = 0) => setAccount(t)} onTerritory={showTerritory} onOpenChange={progressOpen} onTodo={() => changeTag('wanted')} onFocusType={(id) => mapRef.current?.focusType(id)} />
           <ProfileMenu onOpen={open} onAccount={(t = 0) => setAccount(t)} />
         </header>
       )}
@@ -542,7 +542,7 @@ export default function App() {
 
       {desktop && (
         <aside className="sidebar">
-          <header className="brand-bar"><Brand /><ProgressFlag visited={visited} onExplore={() => openExplorer()} onAccount={(t = 0) => setAccount(t)} onTerritory={showTerritory} onOpenChange={(o) => o && mapRef.current?.goHome()} onFocusType={(id) => mapRef.current?.focusType(id)} onHoverPays={(r, ids) => mapRef.current?.hoverPays(r?.id, r?.color, ids)} /><ProfileMenu onOpen={open} onAccount={(t = 0) => setAccount(t)} /></header>
+          <header className="brand-bar"><Brand /><ProgressFlag visited={visited} onSignIn={() => setSignIn('stats')} onExplore={() => openExplorer()} onAccount={(t = 0) => setAccount(t)} onTerritory={showTerritory} onOpenChange={(o) => o && mapRef.current?.goHome()} onFocusType={(id) => mapRef.current?.focusType(id)} onHoverPays={(r, ids) => mapRef.current?.hoverPays(r?.id, r?.color, ids)} /><ProfileMenu onOpen={open} onAccount={(t = 0) => setAccount(t)} /></header>
           {filtersOpen ? (
             // Panneau de filtres : même composant que la page de filtres mobile (une seule interface)
             <FiltersPage panel tag={tag} zone={zone} types={types} prots={prots} actives={deskActives} count={visible.length}
@@ -639,7 +639,7 @@ export default function App() {
           <Brand />
           <button ref={exploreBtn} className={`bar-btn ${explore ? 'is-open' : ''}`} data-track="explorer" onClick={() => (explore ? setExplore(null) : openExplorer())} aria-expanded={!!explore} aria-haspopup="dialog">Explorer <Icon name="chevron" size={14} stroke={2.6} dir="down" /></button>
           <button className="bar-btn" data-track="fiche-carte" onClick={() => goMapPlace(place.id)}><Icon name="map" size={17} /> Carte</button>
-          <ProgressFlag visited={visited} onAccount={(t = 0) => setAccount(t)} onExplore={() => openExplorer()} />
+          <ProgressFlag visited={visited} onSignIn={() => setSignIn('stats')} onAccount={(t = 0) => setAccount(t)} onExplore={() => openExplorer()} />
           <ProfileMenu onOpen={open} onAccount={(t = 0) => setAccount(t)} />
         </header>
       )}
@@ -665,7 +665,7 @@ export default function App() {
           onShowRegion={(r) => { setExplore(null); if (place) goMapRegion(r); else showRegion(r); }} />
       )}
       {geoAsk && <Suspense fallback={null}><GeoPrompt denied={geoAsk === 'denied'} onClose={() => setGeoAsk(null)} onAccept={() => mapRef.current?.locate()} onSignIn={() => { setGeoAsk(null); setSignIn(true); }} /></Suspense>}
-      {signIn && <Suspense fallback={null}><Auth onClose={() => setSignIn(false)} onGuest={() => setSignIn(false)} /></Suspense>}
+      {signIn && <Suspense fallback={null}><Auth onClose={() => { if (signIn === 'stats' && auth.get().status === 'signed') setAccount(0); setSignIn(false); }} onGuest={() => setSignIn(false)} /></Suspense>}
       {account != null && <Suspense fallback={null}><AccountPage tab={account} geoOn={geoOn} onGeo={(on) => (on ? mapRef.current?.locate() : mapRef.current?.stopLocate())} visited={visited} wanted={wanted} onClose={() => setAccount(null)} onOpen={(id) => { setAccount(null); open(id); }} /></Suspense>}
     </div>
   );
