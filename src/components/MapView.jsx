@@ -158,7 +158,7 @@ const MapView = forwardRef(function MapView({ onZoomChange, places, selectedId, 
       if (view.current.terrDiscreet) this.territoryDiscreet(true);
     },
     // Zone du filtre territoire, filtres fermés : mer et carte reviennent à la normale (pas de voile,
-    // pas de teinte ni d'emblème), seul reste le contour de la zone, plus fin et plus léger.
+    // pas de teinte ni d'emblème), seul reste le contour de la zone, épais et bien visible.
     // Filtres ouverts (on = false) : affichage complet de showTerritory.
     territoryDiscreet(on) {
       const m = map.current;
@@ -168,8 +168,9 @@ const MapView = forwardRef(function MapView({ onZoomChange, places, selectedId, 
       if (!sel) return;
       m.setPaintProperty('territoire-fill', 'fill-opacity', on ? 0 : sel.fill);
       m.setPaintProperty('territoire-embleme', 'icon-opacity', on ? 0 : sel.emb);
-      m.setPaintProperty('territoire-line', 'line-opacity', on ? 0.6 : 0.9);
-      m.setPaintProperty('territoire-line', 'line-width', ['interpolate', ['linear'], ['zoom'], 7, on ? 1.2 : 2, 11, on ? 2 : 3]);
+      m.setPaintProperty('territoire-line', 'line-opacity', 0.9);
+      // contour de la zone filtrée bien visible, même filtres fermés (1,2 px à peine visible avant)
+      m.setPaintProperty('territoire-line', 'line-width', ['interpolate', ['linear'], ['zoom'], 7, 3, 11, 4.5]);
       if (m.getLayer('territoire-voile')) m.setPaintProperty('territoire-voile', 'fill-opacity', on ? 0 : sel.voile);
       if (m.getLayer('landcover_sand')) m.setLayoutProperty('landcover_sand', 'visibility', on ? 'visible' : 'none');
     },
