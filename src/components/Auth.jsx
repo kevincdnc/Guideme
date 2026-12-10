@@ -104,8 +104,8 @@ export default function Auth({ onClose, onGuest, place }) {
           )}
           {step === 'start' && !place && (
             <>
-              <h2 id="auth-title">Garde tous tes tampons</h2>
-              <p>Retrouve tes stats et partage ta conquête du Finistère.<br className="login-br" /> Nouveau ou déjà inscrit, c'est le même bouton.</p>
+              <h2 id="auth-title">Connecte-toi à GuideMe</h2>
+              <p>Retrouve tes pépites et tes stats sur tous tes appareils.<br className="login-br" /> Nouveau ou déjà inscrit, c'est le même bouton.</p>
               <ul className="gate-perks">
                 {['100 % gratuit', 'Zéro pub', 'Sans mot de passe'].map((t) => <li key={t}><Icon name="check" size={14} stroke={3} />{t}</li>)}
               </ul>
