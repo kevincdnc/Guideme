@@ -357,11 +357,11 @@
 .geo-btn--go {
   flex: 1.4;
   color: var(--g-900);
-  background: var(--y-500);
+  background: var(--g-0);
   font-weight: var(--fw-bold);
 }
 .geo-btn--go:hover {
-  background: var(--y-200);
+  background: var(--g-100);
 }
 .geo-btn:active {
   transform: translateY(1px);
