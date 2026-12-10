@@ -245,7 +245,7 @@ export default function ProgressFlag({ visited, onAccount, onSignIn, onTerritory
               return (
                 <li key={t.id} className={focus === t.id ? 'is-on' : ''} onMouseEnter={() => onFocusType?.(t.id)} onMouseLeave={() => onFocusType?.(null)}
                   onClick={mobile ? () => { const v = focus === t.id ? null : t.id; if (terr) { setTerr(null); onTerritory?.(null); } setFocus(v); onFocusType?.(v); } : undefined}>
-                  <PmRing pct={c} size={58} stroke={6}><TypeIcon name={t.type} size={20} /></PmRing>
+                  <PmRing pct={c} size={58} stroke={4}><TypeIcon name={t.type} size={20} /></PmRing>
                   <span className="pm-ring-label">{t.label}</span>
                   <b>{c} %</b>
                 </li>
