@@ -13,6 +13,7 @@ import { NO_TRACK_KEY } from '../lib/trackKey.js';
 import { useAdminSession, rpc, signIn, signOut, signInPasskey, passkeyReady } from './adminAuth.js';
 
 import { enrichment } from './enrichment.js';
+import { Reserve, ideasOf, pendingCount } from './Reserve.jsx';
 import { sectionImages, imagePool } from '../lib/sectionImages.js';
 
 // Onglets App : chargés à la demande (ils embarquent le client Supabase)
@@ -23,7 +24,6 @@ const AppConfig = lazy(() => import('./AppConfig.jsx'));
 
 const BASE = import.meta.env.BASE_URL;
 const LOGO = logoSvg.replace(/<svg width="296" height="56"/, '<svg width="124" height="24"');
-const OPEN_REGIONS = ['cap-sizun']; // fiches éditables pour ce premier test
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 
 // Deux familles : le contenu des fiches, et l'application elle-même (icônes au trait, 24 × 24)
@@ -199,6 +199,12 @@ function Fiches() {
     setDrafts(d); writeDrafts(d);
   };
   const set = (k, v) => update({ ...value, [k]: v });
+  // Réserve : idées en attente, par fiche (brouillons compris)
+  const ideasPending = useMemo(() => Object.fromEntries(PLACES.filter((p) => ideasOf(p.id).length).map((p) => {
+    const o = pick(p);
+    return [p.id, pendingCount(p.id, drafts[p.id] ? { ...o, ...drafts[p.id] } : o, o)];
+  })), [drafts]);
+  const ideasTotal = Object.values(ideasPending).reduce((a, b) => a + b, 0);
   const reset = () => { if (confirm('Annuler toutes les modifications de cette fiche ?')) { const d = { ...drafts }; delete d[id]; setDrafts(d); writeDrafts(d); } };
 
   // Aperçu : la vraie page du site, avec les brouillons appliqués
@@ -212,23 +218,25 @@ function Fiches() {
     <div className="st-fiches">
       <div className="st-list">
         <h2>Fiches</h2>
-        {/* les régions ouvertes à l'édition (Cap Sizun pour le test) en premier */}
-        {[...REGIONS].sort((a, b) => Number(OPEN_REGIONS.includes(b.id)) - Number(OPEN_REGIONS.includes(a.id))).map((r) => {
-          const open = OPEN_REGIONS.includes(r.id);
-          return (
-            <section key={r.id} className={open ? '' : 'is-locked'}>
-              <h3>{r.label}{!open && <em>bientôt</em>}</h3>
-              {r.ids.map((pid) => {
-                const p = PLACES.find((x) => x.id === pid);
-                return (
-                  <button key={pid} disabled={!open} className={`st-item ${pid === id ? 'is-on' : ''}`} onClick={() => setId(pid)}>
-                    <span>{p.shortTitle}</span>{dirty(pid) && <i className="st-dot" title="Modifications non publiées" />}
-                  </button>
-                );
-              })}
-            </section>
-          );
-        })}
+        {ideasTotal > 0 && <p className="st-list-hint"><span className="st-tag st-tag--y">{ideasTotal}</span> idée{ideasTotal > 1 ? 's' : ''} en réserve, pas encore sur les fiches</p>}
+        {REGIONS.map((r) => (
+          <section key={r.id}>
+            <h3>{r.label}</h3>
+            {r.ids.map((pid) => {
+              const p = PLACES.find((x) => x.id === pid);
+              const n = ideasPending[pid] || 0;
+              return (
+                <button key={pid} className={`st-item ${pid === id ? 'is-on' : ''}`} onClick={() => setId(pid)}>
+                  <span>{p.shortTitle}</span>
+                  <span className="st-item-marks">
+                    {n > 0 && <span className="st-tag st-tag--y" title={`${n} idée${n > 1 ? 's' : ''} en réserve`}>{n}</span>}
+                    {dirty(pid) && <i className="st-dot" title="Modifications non publiées" />}
+                  </span>
+                </button>
+              );
+            })}
+          </section>
+        ))}
       </div>
 
       <div className="st-editor">
@@ -284,6 +292,12 @@ function Fiches() {
           <Group title="Accroche" changed={!same(value.teaser, original.teaser)}>
             <Teaser value={value.teaser} onChange={(v) => set('teaser', v)} />
           </Group>
+
+          {ideasOf(id).length > 0 && (
+            <Group title="Idées en réserve" hint={ideasPending[id] ? `${ideasPending[id]} à trier : pas encore sur la fiche` : 'Toutes triées'}>
+              <Reserve pid={id} value={value} original={original} onChange={update} />
+            </Group>
+          )}
 
           <Enrichment place={{ ...place, ...value }} />
 
