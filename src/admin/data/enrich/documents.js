@@ -32,8 +32,9 @@ export const COMMUNE_PAYS = {
   Lesneven: 'pays-pagan', 'Le Folgoët': 'pays-pagan',
   'Saint-Pol-de-Léon': 'haut-leon', Roscoff: 'haut-leon', Santec: 'haut-leon', Carantec: 'haut-leon', Plouescat: 'haut-leon',
   Sibiril: 'haut-leon', Taulé: 'haut-leon', Landivisiau: 'haut-leon',
-  Crozon: 'crozon', 'Camaret-sur-Mer': 'crozon', Landévennec: 'crozon',
+  Crozon: 'crozon', 'Camaret-sur-Mer': 'crozon', Landévennec: 'crozon', Roscanvel: 'crozon',
   Loctudy: 'pays-bigouden', 'Île-Tudy': 'pays-bigouden', Plozévet: 'pays-bigouden',
   Quimper: 'glazik', 'Ergué-Gabéric': 'glazik', Coray: 'glazik', Plogonnec: 'glazik', 'Plonévez-Porzay': 'glazik',
   Névez: 'aven', 'Riec-sur-Bélon': 'aven', Bannalec: 'aven', Trégunc: 'aven', Quimperlé: 'aven',
+  Huelgoat: 'poher', Brasparts: 'poher', 'Saint-Rivoal': 'poher', 'Saint-Goazec': 'poher', Pleyben: 'poher', 'Carhaix-Plouguer': 'poher',
 };

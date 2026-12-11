@@ -2,7 +2,7 @@
 // Wording : « pépite(s) » et la bonne préposition pour chaque territoire (en Cornouaille, à Ouessant, dans l'Aven…)
 const ZONE_IN = { leon: 'dans le Léon', cornouaille: 'en Cornouaille', 'bas-leon': 'dans le Bas Léon', ouessant: 'à Ouessant', 'pays-pagan': 'en Pays Pagan',
   'haut-leon': 'dans le Haut Léon', 'cap-sizun': 'dans le Cap Sizun', 'pays-bigouden': 'en Pays Bigouden', 'penn-sardin': 'en Penn Sardin',
-  aven: "dans l'Aven", glazik: 'dans le Glazik', crozon: "dans la presqu'île de Crozon" };
+  aven: "dans l'Aven", glazik: 'dans le Glazik', crozon: "dans la presqu'île de Crozon", poher: 'dans le Poher' };
 const inZone = (r) => ZONE_IN[r.id] || `dans le ${r.label}`;
 const pep = (n) => `${n} pépite${n > 1 ? 's' : ''}`;
 // Plugin Vite : après le build, génère les pages statiques lues par les moteurs de recherche

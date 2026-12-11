@@ -40,6 +40,8 @@ export const GRANDS_PAYS = [
     { id: 'aven', label: 'Aven', color: '#F39200', flag: true, ids: ['concarneau', 'phare-penfret', 'pont-aven'] },
     { id: 'glazik', label: 'Glazik', color: '#0068B4', flag: true, ids: ['quimper', 'cathedrale-quimper', 'locmaria-quimper', 'locronan', 'menez-hom', 'sainte-anne-la-palud', 'gorges-du-stangala', 'vire-court', 'kerdevot', 'quilinen'] },
     { id: 'crozon', label: 'Presqu\'île de Crozon', color: '#2E9B3E', flag: true, showEmpty: true, ids: [] },
+    // Poher : Cornouaille intérieure (Carhaix, Huelgoat, monts d'Arrée, Montagnes Noires, Pleyben)
+    { id: 'poher', label: 'Poher', color: '#E5000C', flag: true, showEmpty: true, ids: [] },
   ] },
 ];
 GRANDS_PAYS.forEach((g) => { g.ids = g.pays.flatMap((p) => p.ids); g.pays.forEach((p) => { p.parent = g.id; }); });

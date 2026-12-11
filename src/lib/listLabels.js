@@ -13,7 +13,7 @@ const COUNT_WORDS = {
 const ZONE_IN = {
   leon: 'dans le Léon', cornouaille: 'en Cornouaille', 'bas-leon': 'dans le Bas Léon', ouessant: 'à Ouessant', 'pays-pagan': 'en Pays Pagan',
   'haut-leon': 'dans le Haut Léon', 'cap-sizun': 'dans le Cap Sizun', 'pays-bigouden': 'en Pays Bigouden', 'penn-sardin': 'en Penn Sardin',
-  aven: "dans l'Aven", glazik: 'dans le Glazik', crozon: "dans la presqu'île de Crozon",
+  aven: "dans l'Aven", glazik: 'dans le Glazik', crozon: "dans la presqu'île de Crozon", poher: 'dans le Poher',
 };
 // Distinction : « 3 Grands Sites de France »
 const PROT_WORDS = {
@@ -42,7 +42,7 @@ export function emptyText({ tag, query }) {
 }
 // Sujet de phrase pour chaque territoire (« Le Cap Sizun », « La Cornouaille », « Ouessant »…)
 export const ZONE_SUBJECT = { leon: 'Le Léon', cornouaille: 'La Cornouaille', 'bas-leon': 'Le Bas Léon', ouessant: 'Ouessant', 'pays-pagan': 'Le Pays Pagan',
-  'haut-leon': 'Le Haut Léon', 'cap-sizun': 'Le Cap Sizun', 'pays-bigouden': 'Le Pays Bigouden', 'penn-sardin': 'Le Penn Sardin', aven: "L'Aven", glazik: 'Le Glazik' };
+  'haut-leon': 'Le Haut Léon', 'cap-sizun': 'Le Cap Sizun', 'pays-bigouden': 'Le Pays Bigouden', 'penn-sardin': 'Le Penn Sardin', aven: "L'Aven", glazik: 'Le Glazik', crozon: "La presqu'île de Crozon", poher: 'Le Poher' };
 export function countLabel(tag, n, query) {
   const many = n > 1;
   if (query?.trim()) return many ? 'pépites trouvées' : 'pépite trouvée';
