@@ -591,17 +591,6 @@
   position: relative;
   overflow: visible !important;
 }
-.gm-tip::after {
-  content: '';
-  position: absolute;
-  left: 50%;
-  bottom: -5px;
-  transform: translateX(-50%);
-  border: 5px solid transparent;
-  border-bottom: 0;
-  border-top-color: var(--g-0);
-  display: none !important;
-}
 .gm-has-pop:hover > .gm-tip,
 .gm-has-pop:focus-visible > .gm-tip {
   display: flex;
@@ -617,11 +606,6 @@
 .gm-pop-badges .gm-tip {
   left: auto;
   right: -6px;
-  transform: none;
-}
-.gm-pop-badges .gm-tip::after {
-  left: auto;
-  right: 12px;
   transform: none;
 }
 /* Survol d'un repère : les autres s'estompent en douceur, puis reviennent très vite */

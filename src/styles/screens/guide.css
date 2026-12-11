@@ -636,6 +636,9 @@
   .guide--modal .section-head,
   .guide--page .section-head {
     margin-bottom: var(--sp-20);
+  }  /* Ordinateur : pastille de chapitre plus proche du titre */
+  .guide-main .section[data-chap]::before {
+    margin-bottom: var(--sp-8);
   }
 }
 

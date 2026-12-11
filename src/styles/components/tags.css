@@ -439,15 +439,6 @@
 .prot-chip:focus-visible {
   border-color: var(--ink-3);
 }
-.prot-tip::after {
-  content: '';
-  position: absolute;
-  top: 100%;
-  left: 50%;
-  margin-left: calc(var(--sp-6) * -1);
-  border: 6px solid transparent;
-  border-top-color: var(--g-900);
-}
 .prot-chip:hover .prot-tip,
 .prot-chip:focus .prot-tip {
   opacity: 1;
@@ -524,7 +515,7 @@ svg.type-icon {
   top: calc(100% + 10px);
   display: none;
   min-width: 190px;
-  padding: var(--sp-12) var(--sp-12);
+  padding: var(--sp-12) var(--sp-16);
   border-radius: var(--r-md);
   background: var(--g-900);
   color: var(--on-dark);
@@ -534,15 +525,6 @@ svg.type-icon {
   flex-direction: column;
   gap: var(--sp-8);
   white-space: nowrap;
-}
-.idc-hover .pop::before {
-  content: '';
-  position: absolute;
-  right: 16px;
-  top: -6px;
-  border: 6px solid transparent;
-  border-top: 0;
-  border-bottom-color: var(--g-900);
 }
 .idc-hover:hover .pop,
 .idc-hover:focus .pop,
@@ -554,10 +536,10 @@ svg.type-icon {
   align-items: center;
   gap: var(--sp-12);
 }
-/* drapeau du pays dans l'info-bulle : à sa proportion et avec ses coins d'origine, sans rognage */
+/* drapeau du pays dans l'info-bulle : un peu plus grand que sur la fiche (env. +4 px de large), à sa proportion, sans rognage */
 .pop-flag {
   flex: 0 0 auto;
-  height: 36px;
+  height: 25px;
   display: inline-flex;
 }
 .has-pop .pop {
@@ -578,16 +560,6 @@ svg.type-icon {
   box-shadow: var(--shadow-lg);
   pointer-events: none;
 }
-.has-pop .pop::before {
-  content: '';
-  position: absolute;
-  left: 50%;
-  top: -6px;
-  transform: translateX(-50%);
-  border: 6px solid transparent;
-  border-top: 0;
-  border-bottom-color: var(--g-900);
-}
 .has-pop:hover .pop,
 .has-pop:focus-visible .pop {
   display: flex;
@@ -596,15 +568,6 @@ svg.type-icon {
   left: auto;
   right: -4px;
   transform: none;
-}
-.bar-actions .has-pop .pop::before {
-  left: auto;
-  right: 14px;
-  transform: none;
-}
-/* Bulles des boutons to-do et partage : juste le label sur fond noir, sans petite flèche */
-.guide-actions .has-pop .pop::before {
-  display: none;
 }
 .idc-bigflag:hover .pop,
 .idc-bigflag:focus .pop {
@@ -617,16 +580,13 @@ svg.type-icon {
   gap: var(--sp-12);
   width: 270px;
   min-width: 0;
-  padding: var(--sp-12) var(--sp-16) var(--sp-12) var(--sp-12);
+  padding: var(--sp-12) var(--sp-16);
   border-radius: var(--r-md);
   white-space: normal;
   text-align: left;
   background: var(--g-900);
   border: 1px solid var(--white-a15);
   box-shadow: var(--shadow-lg);
-}
-.idc-hover .pop.pop--prot::before {
-  display: none;
 }
 .idc-rows dd.idc-labels .idc-label.idc-hover .pop.pop--prot {
   right: 0;
