@@ -5,6 +5,7 @@
 // truth (texte qui remplace « ce qu'on en sait » de la légende `legend`), source (ajoutée aux sources),
 // note (point à vérifier à la main, sans bouton).
 // `sources` : ajoutées aux sources de la fiche avec l'idée. `origin` : rapport de recherche d'où vient l'idée.
+// `info` : id de l'info extraite d'un document (Studio › Enrichissement) dont l'idée est tirée.
 export default [
   {
     id: "audierne-gamelle-truth",
@@ -128,5 +129,50 @@ export default [
     title: "À vérifier : « rapporté en 1891 »",
     text: "Le Braz ne donne aucune date et le récit n'entre dans son livre qu'en 1923. Garder 1891 seulement si une autre source le confirme, sinon écrire « recueilli par Anatole Le Braz ». L'expression « nuit d'horreur » n'est pas chez Le Braz ; « L'Esprit de Tévennec » y est bien (p. 231).",
     origin: "design/recherche/legendes/verif-penn-phares.md"
+  },
+  {
+    "id": "biet-dz-greve-1905",
+    "place": "douarnenez",
+    "info": "biet-i035",
+    "type": "anecdote",
+    "title": "Vingt ans avant 1924, une première victoire",
+    "item": {
+      "title": "Vingt ans avant 1924, une première victoire",
+      "text": "En février 1905, les sardinières de Douarnenez sont payées au mille de sardines mises en boîte, pour des journées qui peuvent monter jusqu'à 18 heures. Elles réclament d'être payées à l'heure, et 400 femmes du syndicat des sardinières, mené par Angelina Gonidec, les rejoignent. Malgré les licenciements, la grève gagne les autres ports de la côte : les ouvrières obtiennent le paiement à l'heure."
+    },
+    "sources": [
+      {
+        "label": "Ville de Douarnenez, dossier de presse « Pemp real a vo ! Centenaire de la grève des sardinières » (2024), p. 2",
+        "url": "https://www.douarnenez.bzh/wp-content/uploads/2024/11/DP-centenaire-de-la-greve_20241108-2.pdf"
+      }
+    ],
+    "origin": "Livre « Le Finistère d'antan » (Biet, 2020), p. 15 · recoupé"
+  },
+  {
+    "id": "biet-ste-marine-bac-date",
+    "place": "sainte-marine",
+    "info": "biet-i209",
+    "type": "note",
+    "title": "À vérifier : premier bac en 1817 ou en 1808 ?",
+    "text": "La fiche dit « premier vrai bac en 1817 ». La fiche de visite de l'office de tourisme (Destination Pays bigouden, plan de Combrit Sainte-Marine, 2024, point 2) dit « Le premier bac entre Bénodet et Sainte-Marine est apparu en 1808 ». À trancher avec une source d'archives. Le livre ajoute une rampe améliorée en 1889 et la régie confiée aux Ponts et Chaussées en 1891 : aucune deuxième source trouvée.",
+    "origin": "Livre « Le Finistère d'antan » (Biet, 2020), p. 61"
+  },
+  {
+    "id": "biet-raz-davier",
+    "place": "pointe-du-raz",
+    "info": "biet-i056",
+    "type": "note",
+    "title": "À vérifier : les daviers à goémon",
+    "text": "Le livre décrit le « davier », grue à goémon sur socle de pierre en haut des falaises (pointes du Raz et du Van). Piste sérieuse : le dossier de l'Inventaire « Les daviers à goémon en Bretagne » (IA29005126, relecture.patrimoine.bzh), qui parlerait de pierres dressées encore très nombreuses dans le Cap Sizun. Le site était indisponible : à relire avant de rédiger une anecdote.",
+    "origin": "Livre « Le Finistère d'antan » (Biet, 2020), p. 21"
+  },
+  {
+    "id": "biet-pla-soule",
+    "place": "chateau-pont-l-abbe",
+    "info": "biet-i387",
+    "type": "note",
+    "title": "À vérifier : la soule mortelle de 1888",
+    "text": "Le livre écrit que la soule fit des morts « à Pont-l'Abbé en 1888 ». Aucune deuxième source pour cette date. Un dossier du Festival de Cornouaille (Camille Plouzennec, 2024) dirait que la soule y fut interdite après la noyade de plus de 40 hommes, sans date : à lire avant de rédiger.",
+    "origin": "Livre « Le Finistère d'antan » (Biet, 2020), p. 108"
   }
 ];

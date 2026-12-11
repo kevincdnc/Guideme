@@ -1,6 +1,6 @@
 // Studio GuideMe.bzh (/admin) : back-office pour corriger les fiches, comparer les listes de spots
 // et, plus tard, suivre l'audience. Pas de compte pour l'instant (un seul utilisateur).
-import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { PLACES, REGIONS, TAGS } from '../data/places.js';
 import { GRANDS_PAYS } from '../data/meta.js';
 import logoSvg from '../assets/logo-guideme.svg?raw';
@@ -21,6 +21,8 @@ const AppStats = lazy(() => import('./AppStats.jsx'));
 const AppAccounts = lazy(() => import('./AppAccounts.jsx'));
 const AppLeaderboard = lazy(() => import('./AppLeaderboard.jsx'));
 const AppConfig = lazy(() => import('./AppConfig.jsx'));
+// Enrichissement : chargé à la demande (il embarque les infos extraites des documents)
+const Enrichissement = lazy(() => import('./Enrichissement.jsx'));
 
 const BASE = import.meta.env.BASE_URL;
 const LOGO = logoSvg.replace(/<svg width="296" height="56"/, '<svg width="124" height="24"');
@@ -30,6 +32,7 @@ const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 const NAV = [
   { title: 'Contenu', items: [
     ['fiches', 'Fiches', 'M4 5h16M4 12h16M4 19h10'],
+    ['enrich', 'Enrichissement', 'M5 4h11a3 3 0 013 3v13H8a3 3 0 01-3-3V4zM5 17a3 3 0 013-3h11'],
     ['spots', 'Liste des spots', 'M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z'],
     ['stats', 'Statistiques', 'M4 20V10M10 20V4M16 20v-7M22 20H2'],
   ] },
@@ -101,6 +104,8 @@ function Studio() {
   // Le navigateur de l'administrateur n'est pas compté dans les statistiques du site
   useEffect(() => { try { localStorage.setItem(NO_TRACK_KEY, '1'); } catch { /* ignore */ } }, []);
   const page = <div className="st-page" />;
+  // Depuis l'Enrichissement : ouvrir une fiche dans l'onglet Fiches
+  const openFiche = useCallback((pid) => { history.replaceState(null, '', `${location.pathname}?fiche=${pid}#fiches`); setTab('fiches'); }, []);
   return (
     <div className="st">
       <aside className="st-nav">
@@ -126,6 +131,7 @@ function Studio() {
       </aside>
       <main className="st-main">
         {tab === 'fiches' && <Fiches />}
+        {tab === 'enrich' && <Suspense fallback={page}><Enrichissement openFiche={openFiche} /></Suspense>}
         {tab === 'spots' && <SpotsCompare />}
         {tab === 'stats' && <Stats />}
         {tab === 'app-stats' && <Suspense fallback={page}><AppStats /></Suspense>}

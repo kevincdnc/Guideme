@@ -13,7 +13,7 @@ import BASELINE_JSON from './data/wiki-baseline.json';
 let BASELINE = BASELINE_JSON;
 export function setBaseline(b) { BASELINE = b; }
 
-const norm = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[’`]/g, "'").replace(/[  ]/g, ' ');
+export const norm = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[’`]/g, "'").replace(/[  ]/g, ' ');
 const numNorm = (s) => s.replace(/[\s  ]/g, '').replace(',', '.');
 
 // Mots à majuscule qui ne sont pas des noms propres (débuts de phrase fréquents, mois…)
