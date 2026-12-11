@@ -796,6 +796,9 @@
   color: var(--g-900);
   margin-bottom: var(--sp-2);
 }
+@media (min-width: 900px) {
+  .lg-truth strong { font-size: var(--fs-base); }
+}
 /* ── .cheer ── */
 .cheer strong {
   font-size: var(--fs-base);
