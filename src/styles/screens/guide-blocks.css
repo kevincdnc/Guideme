@@ -2196,6 +2196,10 @@
   color: var(--chap-title);
 }
 .chap-entry p {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3; /* le début du récit, pour donner envie de lire la suite */
+  overflow: hidden;
   margin: 0;
   font-size: var(--fs-md);
   line-height: var(--lh-loose);

@@ -43,13 +43,16 @@ function Entry({ kind, art, kicker, title, text, link, onGo }) {
 export function ChapterEntries({ place, anecdotes = [], onGo }) {
   const nLeg = place.legends?.length || 0;
   const nAnec = anecdotes.reduce((n, s) => n + s.anecdotes.filter((a) => !dupOfFun(place, a)).length, 0);
+  // la première légende et la première anecdote (les plus populaires, placées en tête) : titre et début du récit
+  const lg = place.legends?.[0];
+  const an = anecdotes.flatMap((s) => s.anecdotes).find((a) => !dupOfFun(place, a));
   const leg = nLeg > 0 && (
-    <Entry kind="leg" art={<FireArt />} kicker={`Les Légendes · ${nLeg} récit${nLeg > 1 ? 's' : ''}`} title="Ce qu'on raconte au coin du feu"
-      text="Chansons, légendes et croyances transmises de bouche à oreille." link="Lire les légendes" onGo={() => onGo('legendes')} />
+    <Entry kind="leg" art={<FireArt />} kicker={`Les Légendes · ${nLeg} récit${nLeg > 1 ? 's' : ''}`} title={lg.title}
+      text={lg.paragraphs?.[0]} link="Lire les légendes" onGo={() => onGo('legendes')} />
   );
   const anec = nAnec > 0 && (
-    <Entry kind="anec" art={<BookArt />} kicker={`Les anecdotes · ${nAnec}`} title="Les petites histoires du lieu"
-      text="Des faits vrais et surprenants, à lire en deux minutes." link="Lire les anecdotes" onGo={() => onGo(anecdotes[0].id)} />
+    <Entry kind="anec" art={<BookArt />} kicker={`Les anecdotes · ${nAnec}`} title={an.title}
+      text={an.text} link="Lire les anecdotes" onGo={() => onGo(anecdotes[0].id)} />
   );
   if (!leg && !anec) return null;
   return (

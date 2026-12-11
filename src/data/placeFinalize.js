@@ -4,6 +4,7 @@
 import { HERO_OVERRIDES, DROP_OLD_HERO } from './heroOverrides.js';
 import { REGIONS } from './meta.js';
 import PUBLISHED from './studioPublished.js';
+import { withFeatured } from './featured.js';
 
 // Durée de lecture à voix haute (~150 mots par minute)
 function readingMinutes(place) {
@@ -51,4 +52,5 @@ export function withHero(p) {
 
 
 // Fiche prête à afficher
-export const finalizePlace = (p) => (p.available ? { ...p, region: REGION_OF[p.id], readingMinutes: readingMinutes(p) } : p);
+// (la légende et l'anecdote les plus populaires passent en tête de leur liste)
+export const finalizePlace = (p) => (p.available ? { ...withFeatured(p), region: REGION_OF[p.id], readingMinutes: readingMinutes(p) } : p);
