@@ -620,7 +620,6 @@
     margin: 0 !important;
     z-index: 30;
     gap: var(--sp-8);
-    animation: ficheBarGrow .38s cubic-bezier(.32,.72,0,1);
     transform: translateY(calc(var(--fiche-off, 0px) * -1));
   }
   .fiche-bar .progress {
@@ -641,7 +640,33 @@
     box-shadow: none;
   }
 }
-@keyframes ficheBarGrow { from { width: 455px; border-radius: var(--r-sm); } }
+/* Carte → fiche (ordinateur) : la barre part exactement de la carte noire de la colonne (12 px du bord, 455 px de
+   large, arrondie), logo compris, puis s'élargit en remontant ; le fil d'Ariane et les boutons apparaissent en douceur.
+   Rapide (0,3 s) : on garde le côté instantané. */
+@media (min-width: 900px) {
+  .brand-bar.fiche-bar.is-from-map {
+    animation: ficheBarGrow .3s cubic-bezier(.32, .72, 0, 1);
+  }
+  .fiche-bar.is-from-map .crumbs-slot {
+    animation: ficheBarCrumbs .24s .08s ease-out backwards;
+  }
+  .fiche-bar.is-from-map > :is(.bar-btn, .progress, .profile) {
+    animation: ficheBarFade .2s .12s ease-out backwards;
+  }
+}
+@media (min-width: 900px) and (prefers-reduced-motion: reduce) {
+  .brand-bar.fiche-bar.is-from-map,
+  .fiche-bar.is-from-map .crumbs-slot,
+  .fiche-bar.is-from-map > :is(.bar-btn, .progress, .profile) {
+    animation: none;
+  }
+}
+@keyframes ficheBarGrow {
+  from { translate: var(--sp-12) var(--sp-12); clip-path: inset(0 calc(100% - 455px) 0 0 round var(--r-sm)); }
+  to { translate: 0 0; clip-path: inset(0 0 0 0 round 0); }
+}
+@keyframes ficheBarCrumbs { from { opacity: 0; translate: calc(var(--sp-8) * -1) 0; } }
+@keyframes ficheBarFade { from { opacity: 0; } }
 /* très petits téléphones : après les règles de hauteur pour toujours l'emporter */
 @media (max-width: 339px) {
   .wl-title {

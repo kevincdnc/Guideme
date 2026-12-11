@@ -115,6 +115,7 @@ export default function App() {
   const railRef = useRef(null);
   const railWrapRef = useRef(null);
   const appRef = useRef(null);
+  const sawMap = useRef(false);
   // Hauteur réelle du bandeau du bas (mobile) : les contrôles de carte se posent juste au-dessus
   useEffect(() => {
     const el = railWrapRef.current;
@@ -505,6 +506,9 @@ export default function App() {
     onRailScroll.current = setTimeout(() => pickCentered(false), 120);
   };
 
+  // Ordinateur : la barre de la fiche ne s'anime (carte → fiche) que si l'on vient de la carte, pas à l'arrivée directe sur une fiche
+  if (!place) sawMap.current = true;
+
   return (
     <div ref={appRef} className={`app ${place ? 'has-guide' : ''} ${tag === 'visited' ? 'is-visited-filter' : ''}`} style={{ '--panel-w': `${panelW}px` }}>
       {!LANDED_ON_PLACE && !LOADER_SEEN && !MOBILE_START && <BrandLoader />}
@@ -649,7 +653,7 @@ export default function App() {
       {cheer && <div className={`cheer ${cheer.big ? 'is-big' : ''}`} role="status" key={cheer.title + visited.length}><span className="cheer-ico">{cheer.big ? <Icon name="trophy" size={18} /> : cheer.type ? <TypeIcon name={cheer.type} size={22} mono="var(--green-500)" /> : <Icon name="check" size={16} stroke={3} />}</span><span className="cheer-txt"><strong>{cheer.title}</strong><small>{cheer.text}</small></span>{cheer.region && <span className="cheer-flag"><TerritoryFlag region={cheer.region} /></span>}</div>}
       {place && desktop && (
         // Ordinateur : la barre GuideMe reste à sa place et s'élargit sur toute la largeur au-dessus de la fiche
-        <header className="brand-bar fiche-bar" onClickCapture={logoToMap}>
+        <header className={`brand-bar fiche-bar ${sawMap.current ? 'is-from-map' : ''}`} onClickCapture={logoToMap}>
           <Brand />
           {/* fil d'Ariane, juste à côté du logo : la carte (d'où l'on vient) › le lieu */}
           <div className="crumbs-slot">
