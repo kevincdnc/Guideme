@@ -223,6 +223,26 @@ export default {
       poster: 'https://i.ytimg.com/vi/TWifKnwScrk/hqdefault.jpg',
     },
   ],
+  legends: [
+    {
+      kind: "Tradition",
+      title: "Penmarc'h, la ville aussi grande que Nantes",
+      paragraphs: [
+        "Entre Kérity et Penmarc'h, de vieux murs et des débris couvraient autrefois la lande. Les voyageurs du XIXe siècle y ont vu les restes d'une ville immense. Selon « la tradition du pays », Penmarc'h aurait été jadis aussi considérable que Nantes.",
+        "On racontait aussi sa chute. La découverte du banc de Terre-Neuve aurait détourné les pêcheurs de morue, puis une tempête effroyable aurait englouti en une nuit 800 bateaux de la ville, montés chacun de sept hommes. Le sac de Penmarc'h par le ligueur La Fontenelle, à la fin du XVIe siècle, aurait achevé sa ruine.",
+        "D'autres allaient plus loin encore. Jacques Cambry, en 1794, écrit que ces ruines sont pour les gens du pays celles de la ville d'Ys."
+      ],
+      quote: {
+        text: "Si l'on s'en rapporte à la tradition du pays, Penmarc'h fut autrefois aussi considérable que Nantes."
+      },
+      truth: "Penmarc'h a bien été un bourg de pêche prospère : on y séchait et salait le congre, la julienne et la morue, et les ruines sont réelles. Mais dès 1907, le géographe Camille Vallaux montre que la « grande ville rivale de Nantes » est une « tradition d'origine toute récente et livresque », née d'une ligne mal comprise de l'historien Bertrand d'Argentré et de phrases hasardées du chevalier de Fréminville. Le port n'était qu'un petit port de cabotage. Quant à la ville d'Ys, Souvestre lui-même corrige Cambry en 1836 : « les habitans n'ont jamais parlé de la ville d'Is à propos de ces débris ». Le chiffre de 800 bateaux n'est pas vérifiable.",
+      teller: "Note d'Émile Souvestre à la réédition de Cambry (1836) ; Jacques Cambry (1794-1795)",
+      source: {
+        label: "Cambry, Voyage dans le Finistère, éd. revue par É. Souvestre, Brest, Come, 1836, p. 158, note 3 ; Cambry, éd. 1799, t. 3, p. 60-61 ; Annales de Bretagne, t. XXII, 1906-1907, p. 522-523 (Vallaux)",
+        url: "https://archive.org/details/bub_gb_Rm32310wpkIC/page/158/mode/1up"
+      }
+    },
+  ],
   practical: [
     { icon: 'hike', title: 'Visite', text: 'Le phare se visite (entrée payante) : 307 marches jusqu\'à la lanterne.' },
     { icon: 'ticket', title: 'Papa Poydenot', text: "Tout près du phare, l'abri du canot de sauvetage Papa Poydenot se visite librement en saison (en 2026 : du 1er avril au 30 septembre, de 14 h à 18 h), avec une exposition sur les naufrages et les sauveteurs de Penmarc'h. Vérifie les dates avant de venir." },
@@ -243,6 +263,18 @@ export default {
     { label: "Archives nationales (F/14) : plans du phare d'Eckmühl, via Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:Phare_d%27Eckm%C3%BChl_-_plans.jpg" },
     { label: "POP, base Mérimée PA29000049 : Phares de la pointe de Penmarc'h (classement du 23 mai 2011, inscription de 2005 annulée)", url: "https://pop.culture.gouv.fr/notice/merimee/PA29000049" },
     { label: "Office public de la langue bretonne : Les noms de lieux de Penmarc'h, étude normative des toponymes (2009, PDF)", url: "https://www.fr.brezhoneg.bzh/include/viewFile.php?idtf=2570&path=7a%2F2570_008_Penmarc-h-2009.pdf" },
+    {
+      label: "Cambry, Voyage dans le Finistère, éd. revue par É. Souvestre, Brest, Come, 1836, p. 158, note 3 ; Cambry, éd. 1799, t. 3, p. 60-61 ; Annales de Bretagne, t. XXII, 1906-1907, p. 522-523 (Vallaux)",
+      url: "https://archive.org/details/bub_gb_Rm32310wpkIC/page/158/mode/1up"
+    },
+    {
+      label: "Jacques Cambry, Voyage dans le Finistère, Paris, an VII (1799), t. 3, p. 60-61",
+      url: "https://archive.org/details/voyagedanslefini03camb/page/61/mode/1up"
+    },
+    {
+      label: "Camille Vallaux, compte rendu, Annales de Bretagne, t. XXII, 1906-1907, p. 522-523",
+      url: "https://archive.org/details/annalesdebretag00humagoog"
+    }
   ],
   pois: [],
 };

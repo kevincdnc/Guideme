@@ -79,6 +79,17 @@ export default {
         "Le parcours va de l'appareil conçu en 1823 par Augustin Fresnel pour le phare de Cordouan jusqu'aux appareils contemporains, avec des objets remontés d'épaves au large d'Ouessant et des films sur la vie des gardiens.",
       ],
     },
+    {
+      id: "insolite",
+      nav: "Insolite",
+      title: "Anecdotes insolites",
+      anecdotes: [
+        {
+          title: "« Qui voit Ouessant voit son sang »",
+          text: "En 1899, Paul Gruyer ouvre son reportage sur Ouessant, « l'île de l'épouvante », par un proverbe breton : « Qui voit Belle-Île voit son île, Qui voit Groix voit sa joie, Qui voit Ouessant voit son sang. » Il cite plus loin Chateaubriand, pris dans une tempête au large de l'île à son retour d'Amérique, en 1791-1792 : « Les matelots bretons ont ce proverbe »."
+        }
+      ]
+    },
   ],
   timeline: [
     { year: '1863', text: 'Allumage du premier feu.' },
@@ -98,6 +109,10 @@ export default {
     { label: "Wikipédia : Phare du Créac'h", url: "https://fr.wikipedia.org/wiki/Phare_du_Cr%C3%A9ac%27h" },
     { label: 'Figaro Nautisme : Ouessant, le bout du monde (2018)', url: 'https://figaronautisme.meteoconsult.fr/actus-nautisme-escales/2018-08-22/33924-a-ouessant-le-bout-du-monde-attire-tous-les-regards' },
     { label: 'Routard : Phare du Créac\'h', url: 'https://www.routard.com/fr/guide/france/bretagne/finistere/ile-d-ouessant-eusa/phare-du-creac-h' },
+    {
+      label: "Paul Gruyer, « Ouessant », Le Tour du monde, 1899, p. 289 et 294 (Wikisource)",
+      url: "https://fr.wikisource.org/wiki/OUESSANT"
+    }
   ],
   pois: [],
 };

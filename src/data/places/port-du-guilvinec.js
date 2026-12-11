@@ -212,6 +212,26 @@ export default {
       poster: 'https://i.ytimg.com/vi/AOJiugC3YAc/hqdefault.jpg',
     },
   ],
+  legends: [
+    {
+      kind: "Tradition",
+      title: "La messe sur les pierres englouties",
+      paragraphs: [
+        "Au large, entre Le Guilvinec et Penmarc'h, les vieux marins disaient voir par quinze ou vingt pieds de fond de grandes pierres dressées, qu'on aperçoit aux plus basses marées.",
+        "Ces pierres étaient si vénérées qu'une fois par an, on venait dire la messe dans un bateau juste au-dessus d'elles. Les barques de toute la baie se rassemblaient autour, et la foule priait à genoux sur l'eau.",
+        "Pour les pilotes que rencontra Émile Souvestre, ce n'étaient rien d'autre que les autels d'une cité engloutie, dont les ruines de Penmarc'h seraient les derniers restes."
+      ],
+      quote: {
+        text: "Les anciens marins disent avoir vu, au large, entre le Guilvinec et Penmarck des pierres Druidiques, à quinze ou vingt pieds de profondeur sous l'eau, tellement vénérées, qu'on disoit la messe dans un bateau au-dessus d'elles une fois chaque année."
+      },
+      truth: "Cambry tient le récit d'« anciens marins » en 1794-1795. Souvestre le reprend en 1836 en disant que la cérémonie avait encore lieu « il y a trente ans », mais il suit souvent Cambry de près. On ne connaît aucun autre témoignage de cette messe. Rien ne permet non plus de dire que ces pierres sous-marines soient des mégalithes : le mot « druidique » est celui des lettrés de l'époque.",
+      teller: "Rapporté par Jacques Cambry (1794-1795), repris par Émile Souvestre (1836)",
+      source: {
+        label: "Jacques Cambry, Voyage dans le Finistère, Paris, an VII (1799), t. 3, p. 56 ; Émile Souvestre, Les Derniers Bretons, t. 1, 1836, p. 112-113",
+        url: "https://archive.org/details/voyagedanslefini03camb/page/56/mode/1up"
+      }
+    },
+  ],
   practical: [
     { icon: 'clock', title: 'Retour de pêche', text: "Du lundi au vendredi, en fin d'après-midi (à partir de 16 h environ). Pas de retour de pêche le week-end. La terrasse d'Haliotika, au-dessus de la criée, est en accès libre." },
     { icon: 'info', title: 'Haliotika', text: "Tarifs 2026 : 9,90 € adulte, 6,90 € de 5 à 12 ans, gratuit avant 5 ans ; visite + criée à 15,90 € adulte. Horaires et jours d'ouverture variables selon la saison : vérifie avant de venir (02 98 58 28 38)." },
@@ -236,6 +256,14 @@ export default {
     { label: 'Wikipédia : Le Guilvinec', url: 'https://fr.wikipedia.org/wiki/Le_Guilvinec' },
     { label: "FranceAgriMer : données de vente déclarées en halles à marée en 2024 (édition mai 2025, PDF)", url: "https://www.franceagrimer.fr/sites/default/files/2025-06/BIL-MER-VENTES_HAM-A24.pdf" },
     { label: "Office public de la langue bretonne : Les noms de lieux du Guilvinec (2009, PDF)", url: "https://www.fr.brezhoneg.bzh/include/viewFile.php?idtf=4137&path=cc%2F4137_440_Ar-Gelveneg-2009.pdf" },
+    {
+      label: "Jacques Cambry, Voyage dans le Finistère, Paris, an VII (1799), t. 3, p. 56 ; Émile Souvestre, Les Derniers Bretons, t. 1, 1836, p. 112-113",
+      url: "https://archive.org/details/voyagedanslefini03camb/page/56/mode/1up"
+    },
+    {
+      label: "Émile Souvestre, Les Derniers Bretons, t. 1, Paris, Charpentier, 1836, p. 112-113 (Wikisource)",
+      url: "https://fr.wikisource.org/wiki/Les_Derniers_Bretons/Tome_1/Texte_entier"
+    }
   ],
   pois: [
     { name: 'Haliotika, la cité de la pêche', coords: [-4.2834, 47.7931] },

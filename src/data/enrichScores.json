@@ -1,13 +1,13 @@
 {
  "pointe-du-raz": {
   "part": 59,
-  "nouveaux": 87,
-  "total": 148
+  "nouveaux": 91,
+  "total": 154
  },
  "baie-des-trepasses": {
-  "part": 57,
-  "nouveaux": 54,
-  "total": 94
+  "part": 58,
+  "nouveaux": 56,
+  "total": 97
  },
  "pointe-du-van": {
   "part": 67,
@@ -15,9 +15,9 @@
   "total": 104
  },
  "ile-de-sein": {
-  "part": 58,
-  "nouveaux": 102,
-  "total": 176
+  "part": 60,
+  "nouveaux": 113,
+  "total": 189
  },
  "audierne": {
   "part": 48,
@@ -45,9 +45,9 @@
   "total": 129
  },
  "douarnenez": {
-  "part": 44,
-  "nouveaux": 133,
-  "total": 301
+  "part": 45,
+  "nouveaux": 141,
+  "total": 313
  },
  "locronan": {
   "part": 54,
@@ -55,9 +55,9 @@
   "total": 214
  },
  "phare-eckmuhl": {
-  "part": 55,
-  "nouveaux": 54,
-  "total": 99
+  "part": 61,
+  "nouveaux": 69,
+  "total": 114
  },
  "concarneau": {
   "part": 39,
@@ -100,9 +100,9 @@
   "total": 45
  },
  "phare-creach": {
-  "part": 38,
-  "nouveaux": 19,
-  "total": 50
+  "part": 46,
+  "nouveaux": 27,
+  "total": 59
  },
  "phare-stiff": {
   "part": 46,
@@ -125,9 +125,9 @@
   "total": 39
  },
  "phare-saint-mathieu": {
-  "part": 39,
-  "nouveaux": 13,
-  "total": 33
+  "part": 51,
+  "nouveaux": 23,
+  "total": 45
  },
  "phare-petit-minou": {
   "part": 38,
@@ -140,9 +140,9 @@
   "total": 24
  },
  "phare-batz": {
-  "part": 33,
-  "nouveaux": 9,
-  "total": 27
+  "part": 49,
+  "nouveaux": 19,
+  "total": 39
  },
  "phare-portzic": {
   "part": 40,
@@ -170,9 +170,9 @@
   "total": 101
  },
  "port-du-guilvinec": {
-  "part": 47,
-  "nouveaux": 55,
-  "total": 117
+  "part": 49,
+  "nouveaux": 61,
+  "total": 124
  },
  "rochers-saint-guenole": {
   "part": 58,
@@ -205,9 +205,9 @@
   "total": 60
  },
  "ile-tristan": {
-  "part": 43,
-  "nouveaux": 58,
-  "total": 134
+  "part": 47,
+  "nouveaux": 67,
+  "total": 143
  },
  "plomarch": {
   "part": 58,

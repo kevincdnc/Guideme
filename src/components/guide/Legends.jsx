@@ -67,7 +67,7 @@ export function Legends({ items, linkify, currentId, onListen }) {
   return (
     <section id="sec-legendes" data-nav="legendes" className="section legends" data-chap="Les Légendes">
       <div className="section-head"><h2>Les Légendes</h2>{onListen && <div className="anec-ctrls"><button className="listen-btn" onClick={() => onListen(0)}><Icon name="headphones" size={15} /> Écouter</button></div>}</div>
-      <p className="lg-intro">Ce que l'on raconte ici depuis des générations : des récits transmis de bouche à oreille, recueillis par les érudits du Cap Sizun. Pas de l'histoire prouvée, mais l'âme du lieu.</p>
+      <p className="lg-intro">Ce que l'on raconte ici depuis des générations : des récits transmis de bouche à oreille, recueillis par les conteurs et les érudits bretons. Pas de l'histoire prouvée, mais l'âme du lieu.</p>
       <div className="lg-list">{items.map((l, li) => <LegendCard key={l.title} legend={l} li={li} linkify={linkify} currentId={currentId} onListen={onListen ? () => onListen(li) : null} />)}</div>
     </section>
   );

@@ -275,6 +275,58 @@ export default {
         "url": "https://documents.cap-sizun.com/153-le-cap-sizun-suite-la-morue-du-raz-de-fontenay.html"
       }
     },
+    {
+      kind: "Dicton",
+      title: "Le cimetière des hommes",
+      paragraphs: [
+        "Sur l'île, le cimetière est minuscule, serré entre les maisons. Quand un visiteur s'en étonnait, les femmes de Sein avaient une réponse toute prête, un dicton breton aussi bref que terrible.",
+        "Le vrai cimetière des hommes de l'île n'est pas sur la terre : il est dans la mer, entre l'île et la pointe du Raz. C'est là, dans les courants du raz de Sein, que tant de pêcheurs ont disparu sans jamais revenir."
+      ],
+      quote: {
+        text: "Entre l'île et la Pointe (du Raz) est le cimetière des hommes."
+      },
+      truth: "Le dicton a été transmis à Anatole Le Braz par un correspondant d'Audierne, Le Bour, et publié en 1902. Le cimetière de l'île est en effet très petit, et le raz de Sein compte parmi les passages les plus dangereux des côtes françaises.",
+      teller: "Communiqué par Le Bour, d'Audierne, à Anatole Le Braz",
+      source: {
+        label: "Anatole Le Braz, La Légende de la mort chez les Bretons armoricains, éd. G. Dottin, Paris, Champion, 1902, t. 2, « Les noyés », p. 13",
+        url: "https://archive.org/details/lalgendedelamor00dottgoog/page/13/mode/1up"
+      }
+    },
+    {
+      kind: "Croyance",
+      title: "Les Crierien, les cris des naufragés",
+      paragraphs: [
+        "À Sein, on ne fermait les portes qu'à l'approche de la tempête. Elle s'annonçait par des sifflements, par un murmure lointain que les anciens reconnaissaient aussitôt : « Fermons les portes ! Écoutez les Crierien, le tourbillon les suit. »",
+        "Les Crierien, c'étaient les ombres des naufragés, leurs ossements restés sans sépulture. Ballottés par les éléments depuis leur mort, ils criaient leur désespoir et réclamaient une tombe."
+      ],
+      quote: {
+        text: "Ces Crierien sont les ombres, les ossemens des naufragés qui demandent la sépulture, désespérés d'être, depuis leur mort, balotés par les élémens."
+      },
+      truth: "Jacques Cambry note cette croyance lors de son enquête de 1794-1795. C'est le plus ancien témoignage écrit sur les croyances de l'île. On y retrouve une idée commune à toute la Basse-Bretagne : les noyés sans sépulture errent et se font entendre jusqu'à ce qu'on leur rende les devoirs funèbres.",
+      teller: "Rapporté par Jacques Cambry (enquête de 1794-1795, publiée en 1799)",
+      source: {
+        label: "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. 2, p. 252-253",
+        url: "https://archive.org/details/voyagedanslefini02camb/page/253/mode/1up"
+      }
+    },
+    {
+      kind: "Croyance",
+      title: "Le bateau-sorcier des veuves",
+      paragraphs: [
+        "On racontait à Sein que certaines veuves étaient nées avec le « don de vouer » : elles pouvaient vouer un homme à la mer, c'est-à-dire à la mort. Personne ne les nommait tout haut, mais chacun savait qui elles étaient.",
+        "La nuit, disait-on, elles rejoignaient les esprits mauvais des eaux aux « sabbats de la mer ». Pour y aller, elles s'accroupissaient dans une manne d'osier à goémon, le bag sorcerez, avec pour seul aviron le petit bâton qui sert à tenir la charge. Les pêcheurs qui les croisaient au large se gardaient bien d'en parler.",
+        "Celui qui voulait se venger allait trouver l'une d'elles, souvent derrière le gros rocher appelé An Iliz, « l'église ». Il donnait un nom et un délai. Le terme venu, l'ennemi ne rentrait pas de la pêche."
+      ],
+      quote: {
+        text: "Il y a dans l'île un certain nombre de veuves réputées pour avoir reçu en naissant le don de vouer."
+      },
+      truth: "C'est une croyance, recueillie en 1898 auprès d'une matrone de l'île. Le Braz la présente comme une pratique de vengeance dans une île où la propriété est très morcelée. En note, il la rapproche des prêtresses de Sena qui, selon Pomponius Mela, déchaînaient les tempêtes : c'est un rapprochement d'auteur, pas une filiation prouvée.",
+      teller: "Conté par Cheffa, matrone à l'île de Sein, en 1898, à Anatole Le Braz",
+      source: {
+        label: "Anatole Le Braz, La Légende de la mort chez les Bretons armoricains, Paris, Champion, 1902, t. 1, ch. V, « Le bateau-sorcier », p. 175 (éd. 1923, t. 1, p. 207-209)",
+        url: "https://archive.org/details/lalgendedelamo01lebruoft/page/207/mode/1up"
+      }
+    },
   ],
   sources: [
     { label: "H. Le Carguet : Le culte du soleil, la génération par le feu, Bulletin de la Société archéologique du Finistère (1898)", url: 'https://documents.cap-sizun.com/131-le-culte-du-soleil-la-generation-par-le-feu-folklore-du-cap-sizun-et-de-l-ile-de-sein.html' },
@@ -293,6 +345,18 @@ export default {
     { label: "Bécédia (Erwan Le Gall, 2020) : Charles de Gaulle et l'île de Sein", url: "https://bcd.bzh/becedia/fr/charles-de-gaulle-et-l-ile-de-sein" },
     { label: "Bécédia, Komzoù brezhoneg : François Spinec, Enez Sun / île de Sein (vidéo en breton)", url: "https://bcd.bzh/becedia/fr/francois-spinec-enez-sun-ile-de-sein" },
     { label: "Office public de la langue bretonne : les noms de lieux de Cléden-Cap-Sizun (2009), Ar C'hab et Sizun", url: "https://www.brezhoneg.bzh/include/viewFile.php?idtf=3422&path=d9%2F3422_955_Anviou-lec-h-Kledenn-ar-C-hab.pdf" },
+    {
+      label: "Anatole Le Braz, La Légende de la mort chez les Bretons armoricains, éd. G. Dottin, Paris, Champion, 1902, t. 2, « Les noyés », p. 13",
+      url: "https://archive.org/details/lalgendedelamor00dottgoog/page/13/mode/1up"
+    },
+    {
+      label: "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. 2, p. 252-253",
+      url: "https://archive.org/details/voyagedanslefini02camb/page/253/mode/1up"
+    },
+    {
+      label: "Anatole Le Braz, La Légende de la mort chez les Bretons armoricains, Paris, Champion, 1902, t. 1, ch. V, « Le bateau-sorcier », p. 175 (éd. 1923, t. 1, p. 207-209)",
+      url: "https://archive.org/details/lalgendedelamo01lebruoft/page/207/mode/1up"
+    }
   ],
   pois: [],
 };

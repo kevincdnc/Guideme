@@ -347,6 +347,23 @@ export default {
         "url": "https://documents.cap-sizun.com/134-les-epidemies-du-cap-sizun-le-repeuplement-de-la-pointe-du-raz-apres-la-peste-de-lescoff.html"
       }
     },
+    {
+      kind: "Dicton",
+      title: "Nul n'a passé le Raz sans frayeur",
+      paragraphs: [
+        "Entre la pointe et l'île de Sein, la passe est étroite, et une erreur de barre suffit à jeter un bateau sur les roches. Les marins en avaient fait un proverbe : personne n'a franchi le Raz sans dommage ou sans peur. Un autre ajoutait que celui qui y gouverne mal y périt à coup sûr.",
+        "Avant de s'y engager, ils murmuraient une courte prière, restée célèbre dans toute la Bretagne : « Secourez-moi, grand Dieu, dans le passage du Raz ; mon navire est si petit et la mer est si grande ! »"
+      ],
+      quote: {
+        text: "Nul n'a passé le Raz, dit un proverbe, sans mal ou sans frayeur."
+      },
+      truth: "Cambry note le proverbe et la prière en breton et en français vers 1794-1795. Souvestre reprend la prière en 1836 comme « la vieille prière du matelot breton », sans la rattacher au Raz : sous cette forme générale, elle est devenue une prière de marins connue bien au-delà du Cap Sizun.",
+      teller: "Proverbe et prière de marins notés par Jacques Cambry (1794-1795)",
+      source: {
+        label: "Jacques Cambry, Voyage dans le Finistère, Paris, an VII (1799), t. 2, p. 257-258",
+        url: "https://archive.org/details/voyagedanslefini02camb/page/257/mode/1up"
+      }
+    },
   ],
   sources: [
     { label: "Décision du 31 juillet 2019 renouvelant le label Grand Site de France (vise le décret de classement du 21 décembre 1987)", url: 'https://aida.ineris.fr/reglementation/decision-310719-relative-renouvellement-label-grand-site-france-pointe-raz-cap-sizun' },
@@ -366,5 +383,9 @@ export default {
     { label: "INA, L'Ouest en mémoire : la pointe du Raz", url: "https://fresques.ina.fr/ouest-en-memoire/fiche-media/Region00308/la-pointe-du-raz.html" },
     { label: "Inventaire du patrimoine (POP) : monument Notre-Dame-des-Naufragés", url: "https://pop.culture.gouv.fr/notice/merimee/IA00006276" },
     { label: "Inventaire du patrimoine (POP) : phare puis sémaphore de la pointe du Raz", url: "https://pop.culture.gouv.fr/notice/merimee/IA00006277" },
+    {
+      label: "Jacques Cambry, Voyage dans le Finistère, Paris, an VII (1799), t. 2, p. 257-258",
+      url: "https://archive.org/details/voyagedanslefini02camb/page/257/mode/1up"
+    }
   ],
 };

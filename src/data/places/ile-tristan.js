@@ -255,6 +255,23 @@ export default {
       teller: "Tradition locale, reprise par l'Office de tourisme du Pays de Douarnenez",
       source: { label: "Office de tourisme du Pays de Douarnenez : l'île Tristan", url: 'https://douarnenez-tourisme.com/decouvrir/bord-de-mer/ile-tristan/' },
     },
+    {
+      kind: "Légende",
+      title: "Les murs de Keris",
+      paragraphs: [
+        "Dans Le Foyer breton, Émile Souvestre fait raconter la fin de Keris, la ville d'Ys, par un vieux pêcheur. Un étranger barbu fait tourner la tête des danseurs, vole à la princesse Dahut les clefs d'argent des écluses, puis reprend sa forme de démon pour les ouvrir. La mer engloutit la ville, et le roi Grallon ne se sauve qu'en abandonnant sa fille aux flots.",
+        "Dans une note, l'écrivain va plus loin que le conteur : il veut croire que la ville a vraiment existé. Pour preuve, il cite un inventaire de l'époque révolutionnaire qui décrit, sur l'île Tristan, de très vieux pans de murs faits de petits carrés de granit liés au mortier."
+      ],
+      quote: {
+        text: "Nous soutenons que l'existence d'une grande ville entre le cap de la Chèvre et la pointe du Raz est attestée par le plus incontestable des témoignages, les ruines !"
+      },
+      truth: "Souvestre reconnaît lui-même que sa version « s'éloigne, en plusieurs points importants » de celle d'Albert Le Grand : c'est un conte récrit. Les vestiges de l'île sont réels (objets de l'âge du bronze, monnaies et objets romains, prieuré, fortifications de La Fontenelle), mais rien ne les relie à une ville engloutie. En 1905, Paul Sébillot juge probable qu'une agglomération a disparu sous la mer dans la baie, en s'appuyant sur un dolmen de l'ancien isthme de l'île Tristan qui ne découvre qu'aux grandes marées ; il ajoute qu'on ne sait pas si elle s'appelait Is ou Keris.",
+      teller: "Conte d'Émile Souvestre, Le Foyer breton (1844)",
+      source: {
+        label: "Émile Souvestre, Le Foyer breton, Michel Lévy, 1853, t. I, p. 232-245 et note p. 243-244 (archive.org)",
+        url: "https://archive.org/details/lefoyerbretonco02souvgoog"
+      }
+    },
   ],
   practical: [
     { icon: 'hike', title: 'Traversée à pied', text: "Départ de la cale du Guet, boulevard Camille-Réaud. Le passage à pied n'est autorisé qu'aux jours et heures du calendrier publié par la ville, selon les marées : c'est gratuit et sans réservation. Hors de ces créneaux, l'accès à l'île est interdit, sauf visites guidées. L'île rouvre au public à partir d'avril 2027." },
@@ -285,6 +302,10 @@ export default {
     { label: "Office public de la langue bretonne : noms de lieux de Douarnenez, étude normative (2005), notice Enez Tristan", url: 'https://www.fr.brezhoneg.bzh/include/viewFile.php?idtf=3442&path=55%2F3442_965_Douarnenez-2005.pdf' },
     { label: 'Wikipédia : Île Tristan', url: 'https://fr.wikipedia.org/wiki/%C3%8Ele_Tristan' },
     { label: 'Wikipédia : Pen Duick (Cora V de Jacques Richepin)', url: 'https://fr.wikipedia.org/wiki/Pen_Duick' },
+    {
+      label: "Émile Souvestre, Le Foyer breton, Michel Lévy, 1853, t. I, p. 232-245 et note p. 243-244 (archive.org)",
+      url: "https://archive.org/details/lefoyerbretonco02souvgoog"
+    }
   ],
   pois: [
     { name: 'Corps de garde crénelé et batterie', coords: [-4.338148, 48.102573] },

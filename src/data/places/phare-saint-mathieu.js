@@ -84,10 +84,35 @@ export default {
     { year: '2006', text: 'Départ des derniers gardiens, en février.' },
   ],
   photos: photosOf('phare-saint-mathieu'),
+  legends: [
+    {
+      kind: "Légende",
+      title: "Le rocher qui s'ouvrit pour l'apôtre",
+      paragraphs: [
+        "Selon Albert Le Grand, des marins léonards venus commercer en Égypte y enlèvent en secret le chef de l'apôtre et évangéliste saint Matthieu. En voulant doubler la pointe, le navire qui porte la relique heurte un grand écueil à fleur d'eau. L'équipage se croit perdu, mais le rocher s'ouvre en deux pour le laisser passer.",
+        "La relique est déposée à la pointe, et saint Tanguy, à qui la terre appartient, décide d'y bâtir un monastère. On veut le construire plus à l'abri, à cinq ou six cents pas ; mais chaque nuit, dit le récit, le travail de la journée se retrouve transporté au bout du cap. On finit par bâtir l'abbaye à l'endroit choisi par le saint."
+      ],
+      quote: {
+        text: "Mais (chose merveilleuse !) le roc se fendit en deux, donnant libre passage au vaisseau qui étoit chargé d'un trésor si precieux."
+      },
+      truth: "C'est une légende. Dès le XVIIIe siècle, dom Lobineau juge ces récits sur saint Tanguy « des fables si dénuées de toute apparence, qu'on doit les mettre au rang des plus misérables romans ». Un autre récit, connu par une traduction de Pierre Le Baud, place l'arrivée du corps de l'apôtre sous le roi Salomon, au IXe siècle. D'après l'historien Arthur de La Borderie, le corps est ensuite enlevé par des pirates et se trouve à Salerne, en Italie, en 954 ; l'abbaye affirma pourtant, tout au long du Moyen Âge, garder la plus grande partie du chef de son patron.",
+      teller: "Vie de saint Tanguy par Albert Le Grand (1637)",
+      source: {
+        label: "Albert Le Grand, Les Vies des saints de la Bretagne Armorique, 5e éd., Quimper, Salaün, 1901, p. 654-657 (archive.org)",
+        url: "https://archive.org/details/lesviesdessaints01legr/page/654"
+      }
+    },
+  ],
   practical: [
     { icon: 'clock', title: 'Visite', text: "Tous les jours en juillet et août, plusieurs jours par semaine le reste de l'année." },
     { icon: 'car', title: 'Accès', text: 'Par la route depuis Le Conquet ou Plougonvelin ; parking à la pointe.' },
   ],
-  sources: [{ label: 'Wikipédia : Phare de Saint-Mathieu', url: 'https://fr.wikipedia.org/wiki/Phare_de_Saint-Mathieu' }],
+  sources: [
+    { label: 'Wikipédia : Phare de Saint-Mathieu', url: 'https://fr.wikipedia.org/wiki/Phare_de_Saint-Mathieu' },
+    {
+      label: "Albert Le Grand, Les Vies des saints de la Bretagne Armorique, 5e éd., Quimper, Salaün, 1901, p. 654-657 (archive.org)",
+      url: "https://archive.org/details/lesviesdessaints01legr/page/654"
+    }
+  ],
   pois: [],
 };

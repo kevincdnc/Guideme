@@ -505,6 +505,40 @@ export default {
       teller: "Version d'Anna Soubenn-Divanac'h, enregistrée en 1963 par D. Laurent et R. Gargadennec, publiée par Michel Colleu",
       source: { label: "Dastum, Musique Bretonne n° 280 (nov. 2024), p. 32-37 : « Chansons des sardinières » (Michel Colleu)", url: 'https://www.dastum.bzh/wp-content/uploads/2024/11/MB280-32-37-Chansons-des-sardini%C3%A8res-recbd.pdf' },
     },
+    {
+      kind: "Légende",
+      title: "La messe sous la baie",
+      paragraphs: [
+        "Une nuit, des pêcheurs de Douarnenez mouillés dans la baie n'arrivent plus à remonter leur ancre. L'un d'eux, bon plongeur, descend le long de la chaîne. Il remonte stupéfait : l'ancre est prise dans les barreaux d'une fenêtre d'église, illuminée au fond de la mer.",
+        "Par le vitrail, il a vu une foule en riches habits et, à l'autel, un prêtre qui cherchait un enfant de chœur pour lui répondre la messe. Les marins vont tout raconter au recteur, qui leur explique ce qu'ils ont manqué."
+      ],
+      quote: {
+        text: "Vous avez vu la cathédrale d'Is. Si vous vous étiez proposé au prêtre pour lui répondre sa messe, la ville d'Is tout entière serait ressuscitée des flots et la France aurait changé de capitale."
+      },
+      truth: "C'est un récit populaire recueilli par Anatole Le Braz, pas un fait. Paul Sébillot le classe parmi les variantes d'un même motif : la ville engloutie n'est pas morte, et ses habitants attendent qu'on achève leur messe pour être délivrés. Il note aussi qu'après 1844 la légende d'Ys n'a plus été retrouvée qu'en fragments dans la tradition orale.",
+      teller: "Conté par Prosper Pierre, Douarnenez, 1887, recueilli par Anatole Le Braz",
+      source: {
+        label: "Anatole Le Braz, La Légende de la mort en Basse-Bretagne, Champion, 1893, p. 253-254 (Wikisource)",
+        url: "https://fr.wikisource.org/wiki/La_L%C3%A9gende_de_la_mort_en_Basse-Bretagne/Morts_violentes_et_morts_volontaires"
+      }
+    },
+    {
+      kind: "Croyance",
+      title: "Les noyés de la grotte de l'Autel",
+      paragraphs: [
+        "On croyait autour de la baie que, après un naufrage, la mer emportait les noyés jusqu'à la grotte de l'Autel, près de Morgat, sur l'autre rive. Leurs âmes y faisaient pénitence pendant huit jours avant de quitter ce monde, et quiconque entrait dans la grotte pendant ce temps risquait d'y mourir.",
+        "Le conteur ajoutait une histoire qui finit mieux. Après le naufrage d'un brick anglais sur les rochers de Beg ar Gador, des marins entendent des cris dans la grotte : ce sont les noyés, pensent-ils, et ils s'enfuient en se signant. Un douanier, lui, y entre en barque. Il y trouve une jeune Anglaise accrochée au rocher en forme d'autel qui a donné son nom à la grotte. Selon le récit, elle finit par épouser son sauveur."
+      ],
+      quote: {
+        text: "Quand il y a des naufrages dans la baie de Douarnenez, la mer transporte les noyés dans la grotte de l'Autel, près de Morgat. Leurs âmes séjournent en ce lieu pendant huit jours, avant de partir définitivement pour l'autre monde."
+      },
+      truth: "Croyance rapportée par Anatole Le Braz d'après un seul informateur douarneniste. L'histoire du brick anglais est donnée « on la raconte encore dans le pays », sans date ni nom de navire : elle n'est pas vérifiée. Le Braz indique que la grotte de l'Autel mesure 40 mètres de profondeur et compte parmi les curiosités les plus connues de la baie.",
+      teller: "Prosper Pierre, de Douarnenez, informateur d'Anatole Le Braz",
+      source: {
+        label: "Anatole Le Braz, La Légende de la mort en Basse-Bretagne, Champion, 1893, p. 232 (Wikisource)",
+        url: "https://fr.wikisource.org/wiki/Page:Le_Braz_-_La_l%C3%A9gende_de_la_mort_en_Basse_Bretagne_1893.djvu/307"
+      }
+    },
   ],
   practical: [
     { icon: 'hike', title: 'Les trois ports', text: 'Le Rosmeur (pêche), le Port-Rhu (port-musée) et Tréboul (plaisance, plages) se relient à pied le long de la rivière.' },
@@ -576,6 +610,14 @@ export default {
     { label: "Ina, L'Ouest en mémoire : le général de Gaulle en Bretagne (Actualités françaises, 27 juillet 1945)", url: 'https://fresques.ina.fr/ouest-en-memoire/fiche-media/Region00003/le-general-de-gaulle-en-bretagne.html' },
     { label: "Ina, L'Ouest en mémoire : une nouvelle usine Connétable à Douarnenez (FR3, 1997)", url: 'https://fresques.ina.fr/ouest-en-memoire/fiche-media/Region00309/une-nouvelle-usine-connetable-a-douarnenez.html' },
     { label: "Wikimedia Commons : Henri Rivière, Douarnenez, dessin (1904, BnF btv1b53233965v)", url: 'https://commons.wikimedia.org/wiki/File:Douarnenez_-_dessin_-_HR_(Henri_Rivi%C3%A8re)_(monogr.)_-_btv1b53233965v.jpg' },
+    {
+      label: "Anatole Le Braz, La Légende de la mort en Basse-Bretagne, Champion, 1893, p. 253-254 (Wikisource)",
+      url: "https://fr.wikisource.org/wiki/La_L%C3%A9gende_de_la_mort_en_Basse-Bretagne/Morts_violentes_et_morts_volontaires"
+    },
+    {
+      label: "Anatole Le Braz, La Légende de la mort en Basse-Bretagne, Champion, 1893, p. 232 (Wikisource)",
+      url: "https://fr.wikisource.org/wiki/Page:Le_Braz_-_La_l%C3%A9gende_de_la_mort_en_Basse_Bretagne_1893.djvu/307"
+    }
   ],
   pois: [],
 };

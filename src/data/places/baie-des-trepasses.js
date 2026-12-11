@@ -209,6 +209,24 @@ export default {
         "url": "https://documents.cap-sizun.com/134-les-epidemies-du-cap-sizun-le-repeuplement-de-la-pointe-du-raz-apres-la-peste-de-lescoff.html"
       }
     },
+    {
+      kind: "Croyance",
+      title: "Les âmes du jour des Morts",
+      paragraphs: [
+        "Le jour des Morts, disait-on dans les cabanes de pêcheurs de la baie, la mer se met à gémir. Les âmes de tous ceux qui ont péri en mer s'y donnent rendez-vous une fois l'an : on les voit courir sur la crête des vagues comme une écume blanchâtre.",
+        "Chaque lame porte une âme qui cherche un frère, un ami ou une bien-aimée. Quand deux âmes se retrouvent, elles poussent ensemble un triste murmure, puis le flot les emporte. Parfois toute la baie frémit d'un bruit confus de soupirs et de cris : ce sont les noyés qui se racontent leur histoire.",
+        "Le passant qui entendait ces voix depuis la terre devait se signer et dire la prière des morts. Les familles des disparus faisaient dire des messes pour ces âmes errantes."
+      ],
+      quote: {
+        text: "Là, vous apprendrez qu'au jour des Morts, la triste baie retentit de rumeurs plaintives."
+      },
+      truth: "Émile Souvestre rapporte cette croyance en 1836 sans nommer d'informateur, dans un livre écrit pour un public parisien et volontiers romantique. Elle rejoint une idée très répandue en Basse-Bretagne : les noyés privés de sépulture errent le long des côtes et réclament des prières. Le lien avec la Toussaint et le jour des Morts reste la seule précision locale du texte.",
+      teller: "Rapporté par Émile Souvestre (1836)",
+      source: {
+        label: "Émile Souvestre, Les Derniers Bretons, t. 1, Paris, Charpentier, 1836, « La Cornouaille », § II, p. 116-118",
+        url: "https://fr.wikisource.org/wiki/Page:Souvestre_-_Les_Derniers_Bretons_(tome_1),_1836.djvu/168"
+      }
+    },
   ],
   sources: [
     { label: "Bécédia (Gilles Simon, 2016) : La mobilisation de Plogoff", url: 'https://bcd.bzh/becedia/fr/la-mobilisation-de-plogoff' },
@@ -220,6 +238,10 @@ export default {
     { label: "Cap Sizun Tourisme : le tour de la pointe du Van (PR 13)", url: "https://www.capsizuntourisme.fr/cap-sizun-pointe-du-raz/activites-nature/terre-de-randos/liste-des-boucles-prr/le-tour-de-la-pointe-du-van-pr-13-2144546" },
     { label: "INPN (Muséum national d'histoire naturelle) : ZNIEFF dune de la baie des Trépassés et étang de Laoual", url: "https://inpn.mnhn.fr/zone/znieff/530030095" },
     { label: "Inventaire du patrimoine (POP) : les moulins de Cléden-Cap-Sizun", url: "https://pop.culture.gouv.fr/notice/merimee/IA00005987" },
+    {
+      label: "Émile Souvestre, Les Derniers Bretons, t. 1, Paris, Charpentier, 1836, « La Cornouaille », § II, p. 116-118",
+      url: "https://fr.wikisource.org/wiki/Page:Souvestre_-_Les_Derniers_Bretons_(tome_1),_1836.djvu/168"
+    }
   ],
   pois: [
   ],

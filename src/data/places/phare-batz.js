@@ -88,6 +88,25 @@ export default {
       "text": "Automatisation, en juillet."
     }
   ],
+  "legends": [
+    {
+      "kind": "Légende",
+      "title": "Saint Pol et le dragon de Batz",
+      "paragraphs": [
+        "Quand saint Pol arrive sur l'île de Batz, le comte qui y vit lui demande de délivrer l'île d'un dragon long de soixante pieds, couvert d'écailles, qui sort de sa caverne pour dévorer hommes, femmes et bêtes. Le saint passe la nuit en prière, dit la messe et marche vers la caverne. Seul un jeune noble de Cléder ose le suivre.",
+        "Le dragon sort en sifflant si fort que les rivages en résonnent. Saint Pol lui noue son étole au cou et le confie au jeune homme, qui le mène « comme un chien en lesse » jusqu'à la pointe nord de l'île. Là, le saint lui ordonne de se jeter à la mer. Le jeune noble reçoit le surnom de Kergournadec'h, « celui qui ne sait pas fuir »."
+      ],
+      "quote": {
+        "text": "Il luy osta son Estolle & luy commanda de se précipiter dans la mer ; ce qu'il fit, & s'apelle encore à present le lieu d'où il se jetta Toull-ar-Sarpant, c'est à dire, l'abysme du Serpent."
+      },
+      "truth": "C'est un récit d'hagiographie. Le dragon apparaît déjà dans la Vie de saint Paul Aurélien écrite en 884 par Wrmonoc, moine de Landévennec ; Albert Le Grand le reprend en 1637. En 1901, le chanoine Abgrall signale que l'église de l'île conserve une « étole de saint Pol-Aurélien », un tissu de soie ancien à motifs de cavaliers : on ne peut pas assurer, écrit-il, qu'elle ait servi contre le dragon.",
+      "teller": "Vie de saint Pol par Albert Le Grand (1637), d'après la Vie latine de Wrmonoc (884)",
+      "source": {
+        "label": "Albert Le Grand, Les Vies des saints de la Bretagne Armorique, 5e éd., Quimper, Salaün, 1901, p. 100-101 et 111 (archive.org)",
+        "url": "https://archive.org/details/lesviesdessaints01legr/page/100"
+      }
+    },
+  ],
   "practical": [
     {
       "icon": "route",
@@ -104,6 +123,10 @@ export default {
     {
       "label": "Wikipédia : Phare de l'île de Batz",
       "url": "https://fr.wikipedia.org/wiki/Phare_de_l%27%C3%AEle_de_Batz"
+    },
+    {
+      "label": "Albert Le Grand, Les Vies des saints de la Bretagne Armorique, 5e éd., Quimper, Salaün, 1901, p. 100-101 et 111 (archive.org)",
+      "url": "https://archive.org/details/lesviesdessaints01legr/page/100"
     }
   ],
   "hero": heroOf('phare-batz'),
