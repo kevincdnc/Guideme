@@ -17,6 +17,8 @@ const ROOT = path.join(__dirname, '..');
   const p = await ctx.newPage();
   await p.addInitScript(() => { try { sessionStorage.setItem('gm-loader-seen', '1'); localStorage.setItem('guideme:intro-seen', '1'); localStorage.removeItem('guideme:visited'); localStorage.removeItem('guideme:favorites'); } catch (e) { /* */ } });
   await p.goto(URL);
+  // la vraie carte se crée au premier geste : appui clavier neutre (Maj)
+  await p.waitForTimeout(800); await p.keyboard.press('Shift');
   await p.waitForFunction(() => window.__gmMap && window.__gmMapReady, null, { timeout: 60000 });
   await p.waitForTimeout(2500);
   // vue d'ouverture sur un écran de 390 px : on garde ce centre et ce zoom

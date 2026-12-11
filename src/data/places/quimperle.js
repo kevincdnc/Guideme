@@ -20,7 +20,6 @@ export default {
   category: 'Ville · Abbaye · Patrimoine',
   labels: ['Pays d\'art et d\'histoire', 'Abbatiale classée monument historique'],
   protections: [
-    { type: 'vah', detail: 'Pays de Quimperlé, Pays d\'art et d\'histoire · 2019' },
     { type: 'mh-classe', detail: 'église Sainte-Croix · 1840' },
     { type: 'mh-classe', detail: 'église Notre-Dame-de-l\'Assomption · 1915' },
     { type: 'mh-classe', detail: 'maison des Archers · 1972' },

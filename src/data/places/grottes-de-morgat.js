@@ -9,7 +9,7 @@ export default {
   id: 'grottes-de-morgat',
   available: true,
   icon: 'cliff',
-  tags: ['nature', 'port', 'plage'],
+  tags: ['nature'],
   title: 'Les grottes de Morgat, des palais de grès sur la mer',
   shortTitle: 'Grottes de Morgat',
   commune: 'Crozon · Presqu\'île de Crozon',

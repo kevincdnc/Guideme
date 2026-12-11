@@ -10,7 +10,7 @@ export default {
   id: 'pointe-de-dinan',
   available: true,
   icon: 'cliff',
-  tags: ['nature', 'legende', 'prehistoire'],
+  tags: ['nature'],
   title: 'La pointe de Dinan, le château sculpté par la mer',
   shortTitle: 'Pointe de Dinan',
   commune: 'Crozon · Presqu\'île de Crozon',
@@ -21,9 +21,9 @@ export default {
   teaser:
     "Des tours, des créneaux, un pont-levis : le « château » de Dinan n'a jamais eu de seigneur, c'est la mer qui l'a taillé dans le grès. On l'appelle aussi le château des Géants, et ses falaises cachent, dit-on, le boudoir de la Sirène et les grottes des Korrigans. Suis le sentier jusqu'au bout de la pointe.",
   hero: {
-    src: `${C}/thumb/7/78/Kastell_Dinn_et_les_Tas_de_Pois_-_panoramio.jpg/1280px-Kastell_Dinn_et_les_Tas_de_Pois_-_panoramio.jpg`,
-    alt: 'Le château de Dinan, rocher de grès relié à la pointe par une arche naturelle',
-    credit: "Besenbinder, CC BY-SA 3.0, Wikimedia Commons",
+    src: `${C}/thumb/9/91/052_La_Pointe_de_Dinan_et_les_Tas_de_Pois.JPG/1280px-052_La_Pointe_de_Dinan_et_les_Tas_de_Pois.JPG`,
+    alt: "La pointe de Dinan et, au loin, la pointe de Pen-Hir et les Tas de Pois",
+    credit: "Moreau.henri, CC BY-SA 3.0, Wikimedia Commons",
   },
   facts: [
     { value: '480 Ma', label: 'âge du Grès armoricain de la pointe', short: 'âge de la roche' },
@@ -117,10 +117,10 @@ export default {
   archives: [],
   photos: [
     {
-      src: `${C}/thumb/9/91/052_La_Pointe_de_Dinan_et_les_Tas_de_Pois.JPG/1280px-052_La_Pointe_de_Dinan_et_les_Tas_de_Pois.JPG`,
-      caption: "La pointe de Dinan et, au loin, la pointe de Pen-Hir et les Tas de Pois",
-      credit: "Moreau.henri, CC BY-SA 3.0",
-      page: 'https://commons.wikimedia.org/wiki/File:052_La_Pointe_de_Dinan_et_les_Tas_de_Pois.JPG',
+      src: `${C}/thumb/7/78/Kastell_Dinn_et_les_Tas_de_Pois_-_panoramio.jpg/1280px-Kastell_Dinn_et_les_Tas_de_Pois_-_panoramio.jpg`,
+      caption: 'Le château de Dinan, rocher de grès relié à la pointe par une arche naturelle',
+      credit: "Besenbinder, CC BY-SA 3.0",
+      page: 'https://commons.wikimedia.org/wiki/File:Kastell_Dinn_et_les_Tas_de_Pois_-_panoramio.jpg',
     },
     {
       src: `${C}/thumb/8/81/La_Pointe_de_Dinan_Presqu%27%C3%AEle_de_Crozon_1.jpg/1280px-La_Pointe_de_Dinan_Presqu%27%C3%AEle_de_Crozon_1.jpg`,

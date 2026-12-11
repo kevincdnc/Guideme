@@ -37,11 +37,11 @@ export const GRANDS_PAYS = [
     { id: 'cap-sizun', label: 'Cap Sizun', color: '#0173BC', flag: true, ids: ['pointe-du-raz', 'phare-vieille', 'baie-des-trepasses', 'pointe-du-van', 'phare-tevennec', 'audierne', 'menez-dregan', 'pointe-du-millier', 'reserve-cap-sizun', 'pont-croix', 'ile-de-sein', 'phare-sein', 'phare-ar-men'] },
     { id: 'pays-bigouden', label: 'Pays Bigouden', color: '#E20612', flag: true, ids: ['phare-eckmuhl', 'pointe-de-la-torche', 'tronoen', 'port-du-guilvinec', 'rochers-saint-guenole', 'chateau-pont-l-abbe', 'languidou', 'usine-a-galets-treguennec', 'sainte-marine', 'quelarn'] },
     { id: 'penn-sardin', label: 'Penn Sardin', color: '#F2B705', flag: true, ids: ['ile-tristan', 'plomarch', 'douarnenez', 'allee-couverte-lesconil', 'port-musee', 'diable-du-juch'] },
-    { id: 'aven', label: 'Aven', color: '#F39200', flag: true, ids: ['concarneau', 'phare-penfret', 'pont-aven'] },
+    { id: 'aven', label: 'Aven', color: '#F39200', flag: true, ids: ['concarneau', 'phare-penfret', 'pont-aven', 'archipel-glenan', 'quimperle'] },
     { id: 'glazik', label: 'Glazik', color: '#0068B4', flag: true, ids: ['quimper', 'cathedrale-quimper', 'locmaria-quimper', 'locronan', 'menez-hom', 'sainte-anne-la-palud', 'gorges-du-stangala', 'vire-court', 'kerdevot', 'quilinen'] },
-    { id: 'crozon', label: 'Presqu\'île de Crozon', color: '#2E9B3E', flag: true, showEmpty: true, ids: [] },
+    { id: 'crozon', label: 'Presqu\'île de Crozon', color: '#2E9B3E', flag: true, ids: ['pointe-de-pen-hir', 'camaret-tour-vauban', 'alignements-lagatjar', 'abbaye-landevennec', 'grottes-de-morgat', 'ile-vierge-crozon', 'pointe-de-dinan'] },
     // Poher : Cornouaille intérieure (Carhaix, Huelgoat, monts d'Arrée, Montagnes Noires, Pleyben)
-    { id: 'poher', label: 'Poher', color: '#E5000C', flag: true, showEmpty: true, ids: [] },
+    { id: 'poher', label: 'Poher', color: '#E5000C', flag: true, ids: ['huelgoat', 'mont-saint-michel-de-brasparts', 'trevarez', 'enclos-pleyben'] },
   ] },
 ];
 GRANDS_PAYS.forEach((g) => { g.ids = g.pays.flatMap((p) => p.ids); g.pays.forEach((p) => { p.parent = g.id; }); });

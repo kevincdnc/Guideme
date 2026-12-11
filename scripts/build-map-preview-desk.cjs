@@ -19,6 +19,8 @@ const W = 2560; const H = 1440; // zone couverte (écrans larges compris)
   const p = await ctx.newPage();
   await p.addInitScript(() => { try { localStorage.setItem('guideme:started', '1'); localStorage.setItem('guideme:intro-seen', '1'); localStorage.removeItem('guideme:markers-mode'); } catch (e) { /* */ } });
   await p.goto(URL);
+  // la vraie carte se crée au premier geste : appui clavier neutre (Maj)
+  await p.waitForTimeout(800); await p.keyboard.press('Shift');
   await p.waitForFunction(() => window.__gmMap && window.__gmMapReady, null, { timeout: 60000 });
   await p.waitForTimeout(1500);
   // vue d'ouverture (100 %) d'un écran de 1440 × 900 : même centre et même zoom sur un canevas plus grand

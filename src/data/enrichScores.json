@@ -50,8 +50,8 @@
   "total": 313
  },
  "locronan": {
-  "part": 54,
-  "nouveaux": 115,
+  "part": 53,
+  "nouveaux": 114,
   "total": 214
  },
  "phare-eckmuhl": {
@@ -273,5 +273,70 @@
   "part": 53,
   "nouveaux": 46,
   "total": 87
+ },
+ "pointe-de-pen-hir": {
+  "part": 25,
+  "nouveaux": 30,
+  "total": 119
+ },
+ "camaret-tour-vauban": {
+  "part": 28,
+  "nouveaux": 42,
+  "total": 150
+ },
+ "alignements-lagatjar": {
+  "part": 30,
+  "nouveaux": 36,
+  "total": 120
+ },
+ "abbaye-landevennec": {
+  "part": 28,
+  "nouveaux": 42,
+  "total": 148
+ },
+ "grottes-de-morgat": {
+  "part": 37,
+  "nouveaux": 34,
+  "total": 92
+ },
+ "ile-vierge-crozon": {
+  "part": 34,
+  "nouveaux": 21,
+  "total": 61
+ },
+ "pointe-de-dinan": {
+  "part": 26,
+  "nouveaux": 18,
+  "total": 70
+ },
+ "huelgoat": {
+  "part": 33,
+  "nouveaux": 37,
+  "total": 111
+ },
+ "mont-saint-michel-de-brasparts": {
+  "part": 33,
+  "nouveaux": 38,
+  "total": 115
+ },
+ "trevarez": {
+  "part": 34,
+  "nouveaux": 37,
+  "total": 109
+ },
+ "enclos-pleyben": {
+  "part": 35,
+  "nouveaux": 50,
+  "total": 141
+ },
+ "archipel-glenan": {
+  "part": 37,
+  "nouveaux": 48,
+  "total": 129
+ },
+ "quimperle": {
+  "part": 37,
+  "nouveaux": 55,
+  "total": 147
  }
 }

@@ -3,6 +3,19 @@
 // Une fiche absente (ou un titre introuvable) garde l'ordre de ses données. Ne pas choisir l'anecdote déjà
 // reprise en « Le saviez-vous ? » (funFact) : elle est masquée de la liste.
 export const FEATURED = {
+  'pointe-de-pen-hir': { anecdote: 'La Salle Verte' },
+  'camaret-tour-vauban': { legend: 'Notre-Dame renvoie le boulet', anecdote: 'Un sous-marin dans la rade en 1801' },
+  'alignements-lagatjar': { legend: 'Les six cents menhirs de Camaret', anecdote: "Le menhir qui n'était pas un dolmen" },
+  'abbaye-landevennec': { legend: "L'avertissement de Guénolé au roi Gradlon", anecdote: 'Les cloches devenues canons' },
+  'grottes-de-morgat': { legend: "L'autel des persécutés", anecdote: 'Un « couloir magique »' },
+  'ile-vierge-crozon': { legend: "L'engoulevent qui tétait les chèvres", anecdote: 'Ni île ni vierge' },
+  'pointe-de-dinan': { legend: 'Le château des Géants', anecdote: 'Le coton tombé du ciel' },
+  huelgoat: { legend: 'Le roi Arthur et le trésor de Merlin', anecdote: 'Segalen, mort au-dessus du gouffre' },
+  'mont-saint-michel-de-brasparts': { legend: 'La porte des Enfers', anecdote: 'Une charpente contre la foudre' },
+  trevarez: { anecdote: "L'eau jusque sous les combles" },
+  'enclos-pleyben': { legend: 'Le chien de Verouri et le bac de Trésiguidy', anecdote: 'Le reniement de saint Pierre' },
+  'archipel-glenan': { legend: 'Quand on allait aux Glénan à pied', anecdote: 'Fouquet a failli acheter les Glénan' },
+  quimperle: { legend: 'Gurthiern, le prince qui cherchait le pardon', anecdote: 'Passer sous le saint' },
   'allee-couverte-lesconil': { anecdote: 'Le nom officiel des korrigans' },
   audierne: { anecdote: 'Lézongar, le dernier bastion allemand du Finistère' },
   'baie-des-trepasses': { legend: 'Les âmes du jour des Morts', anecdote: "Johnny et Sylvie à la Ville d'Ys" },

@@ -34,15 +34,6 @@ export default {
     { value: '47,5 m', label: 'hauteur du clocher Saint-Germain', short: 'clocher' },
     { value: '1725', label: 'porte triomphale, « Porz ar Maro »', short: 'porte' },
   ],
-  records: [
-    {
-      medal: 'bronze',
-      scope: 'Bretagne',
-      title: 'Le clocher-porche copié par Saint-Thégonnec',
-      text: 'Élevé à partir de 1588, il a servi de modèle à son voisin du Léon.',
-      more: "Selon la notice du diocèse de Quimper, qui reprend l'étude du Congrès archéologique de 1914, les paroissiens de Pleyben accolent vers 1588-1591 « le magnifique clocher-porche qui devait faire la célébrité de Pleyben, et que Saint-Thégonnec s'empressa de copier dix ans plus tard ».",
-    },
-  ],
   funFact: {
     title: 'Des Bretons d\'Henri III au temps de Louis XIV',
     text: "Regarde bien les costumes des personnages du calvaire : soldats, bourreaux et saintes femmes sont habillés à la mode de la fin du XVIe siècle, celle des règnes d'Henri III et d'Henri IV. Pourtant, une partie des scènes a été sculptée en 1650, à l'aube du règne de Louis XIV.",
@@ -94,7 +85,11 @@ export default {
       nav: 'Insolite',
       title: 'Anecdotes insolites',
       anecdotes: [
-        { title: 'Une fosse au pied du calvaire', text: "Le 26 juillet 1693, au retour d'une procession de mission à Lothey, de l'autre côté de l'Aulne, le bac de Trésiguidy coule. Les registres paroissiaux ont gardé les noms et les âges des victimes : presque toutes étaient des enfants ou des jeunes gens. Soixante et une victimes de Pleyben sont enterrées dans une grande fosse au pied du calvaire, qui se trouvait alors près du porche sud." },
+        {
+            title: 'Un clocher copié par Saint-Thégonnec',
+            text: "Le clocher-porche, élevé vers 1588-1591, a fait la célébrité de Pleyben. Selon la notice du diocèse de Quimper, qui reprend le Congrès archéologique de 1914, la paroisse léonarde de Saint-Thégonnec « s'empressa de [le] copier dix ans plus tard ».",
+          },
+          { title: 'Une fosse au pied du calvaire', text: "Le 26 juillet 1693, au retour d'une procession de mission à Lothey, de l'autre côté de l'Aulne, le bac de Trésiguidy coule. Les registres paroissiaux ont gardé les noms et les âges des victimes : presque toutes étaient des enfants ou des jeunes gens. Soixante et une victimes de Pleyben sont enterrées dans une grande fosse au pied du calvaire, qui se trouvait alors près du porche sud." },
         { title: 'Une rixe et six autels', text: "En 1531, une rixe avec effusion de sang souille l'église : le délégué de l'évêque de Quimper doit consacrer à nouveau six autels." },
         { title: 'Calices vendus pour la rançon', text: "Pendant les guerres de la Ligue, en 1590, des notables de Pleyben sont emmenés en otages, certains jusque dans le repaire du brigand La Fontenelle. Pour payer rançons et amendes, les paroissiens doivent vendre les calices et les croix d'argent dont ils étaient si fiers, et le chantier du clocher s'arrête." },
         { title: 'Le reniement de saint Pierre', text: "Sur le calvaire, saint Pierre agenouillé devant un rocher pleure son reniement. Cette scène est unique parmi les sept grands calvaires de Bretagne. Le coq, perché au sommet de la butte, avait disparu : il a été replacé en 2025." },
