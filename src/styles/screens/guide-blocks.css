@@ -338,6 +338,12 @@
   border-radius: 0;
   background: none !important;
 }
+/* Ordinateur : 8 px d'air en plus au-dessus et en dessous du bloc des chiffres clés */
+@media (min-width: 900px) {
+  .guide .section .keyfigs.keyfigs {
+    margin: var(--sp-24) 0 calc(var(--sp-20) + var(--sp-8)) !important;
+  }
+}
 
 /* ── .keyfig ── */
 /* Chiffres clés : l'icône est dans le <dd> (HTML valide), replacée en haut de la carte */
@@ -2050,6 +2056,13 @@
   line-height: var(--lh-tight);
   color: var(--ink);
 }
+/* Ordinateur (colonne de droite) : même taille que le titre des entrées de chapitre (« Ce qu'on raconte au coin du feu »), moins gras */
+@media (min-width: 900px) {
+  .uniq-title {
+    font-size: var(--fs-xl);
+    font-weight: var(--fw-medium);
+  }
+}
 /* « En savoir plus » (aussi « Lire le passage » de la frise) */
 .uniq-link {
   display: inline-flex;
@@ -2115,11 +2128,12 @@
 
 
 /* ── .chap-entries ── */
-/* Sous l'accroche : une seule entrée de chapitre façon livre (les Légendes en violet, ou les anecdotes), sur toute
-   la largeur, calée à gauche, entre deux filets (l'Histoire suit juste en dessous, pas besoin d'y renvoyer) */
+/* Sous l'accroche : entrées de chapitre façon livre (les Légendes en violet, les anecdotes en jaune), entre deux filets,
+   côte à côte séparées par un filet vertical (empilées sur mobile) ; une seule entrée prend toute la largeur */
 .chap-entries {
   display: grid;
   grid-template-columns: 1fr;
+  gap: var(--sp-40);
   margin-top: var(--sp-40);
   padding: var(--sp-32) 0;
   border-top: 1px solid var(--g-200);
@@ -2135,6 +2149,18 @@
   align-items: flex-start;
   gap: var(--sp-12);
   padding: var(--sp-8) 0;
+}
+.chap-entries--duo {
+  grid-template-columns: 1fr 1px 1fr;
+}
+.chap-sep {
+  display: block;
+  background: var(--g-200);
+}
+.chap-entry--anec {
+  --chip-bg: var(--y-100);
+  --chip-ink: var(--y-900);
+  --chap-link: var(--y-700);
 }
 .chap-entry--leg {
   --chip-bg: var(--v-100);
@@ -2181,7 +2207,7 @@
   background: none;
   cursor: pointer;
   font: inherit;
-  font-size: var(--fs-md); /* même taille que la description juste au-dessus */
+  font-size: var(--fs-base); /* une taille au-dessus de la description */
   font-weight: var(--fw-bold);
   color: var(--chap-link);
 }
@@ -2191,8 +2217,15 @@
 }
 @media (max-width: 899px) {
   .chap-entries {
+    gap: var(--sp-24);
     margin-top: var(--sp-32);
     padding: var(--sp-24) 0;
+  }
+  .chap-entries--duo {
+    grid-template-columns: 1fr;
+  }
+  .chap-sep {
+    height: 1px;
   }
 }
 

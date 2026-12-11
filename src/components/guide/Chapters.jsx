@@ -1,7 +1,18 @@
-// Fiche : entrée de chapitre sous l'accroche (les Légendes, ou à défaut les anecdotes ; l'Histoire suit juste en dessous)
+// Fiche : entrées de chapitre sous l'accroche (les Légendes et les anecdotes, côte à côte ; l'Histoire suit juste en dessous)
 // et médailles (« Ce qui le rend unique »), version « livre » : sans fond, petite médaille et tag en en-tête.
 import Icon from '../Icon.jsx';
 import { dupOfFun } from './Stories.jsx';
+
+// Livre ouvert (anecdotes, jaune)
+function BookArt() {
+  return (
+    <svg className="chap-art" width="32" height="32" viewBox="0 0 48 48" aria-hidden="true">
+      <path d="M8 12c6-2 11-1 16 3v24c-5-4-10-5-16-3z" fill="var(--y-500)" />
+      <path d="M40 12c-6-2-11-1-16 3v24c5-4 10-5 16-3z" fill="var(--y-200)" />
+      <path d="M24 15v24" stroke="var(--y-700)" strokeWidth="2" />
+    </svg>
+  );
+}
 
 // Feu de camp et étincelles (Légendes, violet)
 const SPARKS = [[9, 9, 1.8], [38, 7, 2.4], [41, 17, 1.5], [14, 18, 1.3], [31, 3, 1.2]];
@@ -32,15 +43,22 @@ function Entry({ kind, art, kicker, title, text, link, onGo }) {
 export function ChapterEntries({ place, anecdotes = [], onGo }) {
   const nLeg = place.legends?.length || 0;
   const nAnec = anecdotes.reduce((n, s) => n + s.anecdotes.filter((a) => !dupOfFun(place, a)).length, 0);
-  const entry = nLeg ? (
+  const leg = nLeg > 0 && (
     <Entry kind="leg" art={<FireArt />} kicker={`Les Légendes · ${nLeg} récit${nLeg > 1 ? 's' : ''}`} title="Ce qu'on raconte au coin du feu"
       text="Chansons, légendes et croyances transmises de bouche à oreille." link="Lire les légendes" onGo={() => onGo('legendes')} />
-  ) : nAnec ? (
-    <Entry kind="anec" kicker={`Les anecdotes · ${nAnec}`} title="Les petites histoires du lieu"
+  );
+  const anec = nAnec > 0 && (
+    <Entry kind="anec" art={<BookArt />} kicker={`Les anecdotes · ${nAnec}`} title="Les petites histoires du lieu"
       text="Des faits vrais et surprenants, à lire en deux minutes." link="Lire les anecdotes" onGo={() => onGo(anecdotes[0].id)} />
-  ) : null;
-  if (!entry) return null;
-  return <nav className="chap-entries" aria-label="Chapitres">{entry}</nav>;
+  );
+  if (!leg && !anec) return null;
+  return (
+    <nav className={`chap-entries ${leg && anec ? 'chap-entries--duo' : ''}`} aria-label="Chapitres">
+      {leg}
+      {leg && anec && <i className="chap-sep" aria-hidden="true" />}
+      {anec}
+    </nav>
+  );
 }
 
 // Médailles : petite médaille + niveau en en-tête, titre, puis « En savoir plus » (la description et le détail
