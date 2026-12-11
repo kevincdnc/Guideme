@@ -1,9 +1,10 @@
 // La légende et l'anecdote les plus populaires de chaque fiche : toujours affichées en premier
 // (entrées de chapitre sous l'accroche, puis en tête de leur liste). Repérées par leur titre exact.
-// Une fiche absente (ou un titre introuvable) garde l'ordre de ses données.
+// Une fiche absente (ou un titre introuvable) garde l'ordre de ses données. Ne pas choisir l'anecdote déjà
+// reprise en « Le saviez-vous ? » (funFact) : elle est masquée de la liste.
 export const FEATURED = {
   'allee-couverte-lesconil': { anecdote: 'Le nom officiel des korrigans' },
-  audierne: { anecdote: 'Le train des mangeurs de bouillie' },
+  audierne: { anecdote: 'Lézongar, le dernier bastion allemand du Finistère' },
   'baie-des-trepasses': { legend: 'Les âmes du jour des Morts', anecdote: "Johnny et Sylvie à la Ville d'Ys" },
   'cathedrale-quimper': { legend: 'Le poisson de saint Corentin', anecdote: 'Le pain de Santig Du' },
   'chateau-pont-l-abbe': { anecdote: 'Le berceau du kabig' },
@@ -15,18 +16,18 @@ export const FEATURED = {
   'ile-tristan': { legend: "L'île de Tristan et Iseut", anecdote: 'Un brigand devenu pirate' },
   kerdevot: { legend: 'Le retable venu par la mer', anecdote: 'Le retable du Louvre' },
   'locmaria-quimper': { anecdote: 'Le bol à prénom' },
-  locronan: { legend: 'La Troménie, de son vivant ou après sa mort', anecdote: 'Les fils électriques enterrés par Polanski' },
+  locronan: { legend: 'La Troménie, de son vivant ou après sa mort', anecdote: 'Une reine en pèlerinage' },
   'menez-hom': { legend: "Le roi Marc'h et sa tombe trop basse", anecdote: 'Petit Bleu, le dernier loup' },
   'phare-ar-men': { anecdote: 'Quatorze ans de chantier' },
-  'phare-eckmuhl': { anecdote: 'Le championnat du monde… de montée de phare' },
+  'phare-eckmuhl': { anecdote: 'Le plus puissant du monde' },
   'phare-sein': { anecdote: 'Le premier tout en granite' },
   'phare-tevennec': { anecdote: '69 jours en solitaire' },
   'phare-vieille': { anecdote: 'Quatre gardiens pour la dernière nuit' },
   plomarch: { legend: "La ville d'Ys engloutie", anecdote: 'Du garum… et du bœuf salé' },
   'pointe-de-la-torche': { anecdote: "Le roi d'Hawaï à Plomeur" },
-  'pointe-du-millier': { anecdote: 'Le bateau de pierre de saint Conogan' },
+  'pointe-du-millier': { anecdote: 'Une fougère tropicale' },
   'pointe-du-raz': { legend: "Pourquoi le Trou de l'Enfer porte ce nom", anecdote: 'La centrale qui n\'a jamais vu le jour' },
-  'pointe-du-van': { legend: 'La sirène de Mary-Morgant', anecdote: 'La cloche qui sonne toute seule' },
+  'pointe-du-van': { legend: 'La sirène de Mary-Morgant', anecdote: 'Le cargo englouti sur une dune de maërl' },
   'pont-aven': { anecdote: 'La galette, née par accident' },
   'pont-croix': { anecdote: 'Le séminaire sauvé par Stéphane Bern' },
   'port-du-guilvinec': { anecdote: 'La Reine de la langoustine' },

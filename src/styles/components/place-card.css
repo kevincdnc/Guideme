@@ -100,7 +100,7 @@
   -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 17L17 7M9 7h8v8'/%3E%3C/svg%3E") center / contain no-repeat;
   mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 17L17 7M9 7h8v8'/%3E%3C/svg%3E") center / contain no-repeat;
 }
-.tlx-card p .place-link {
+.tlx-now-body p .place-link {
   text-decoration-color: var(--white-a30);
   color: var(--g-900) !important;
   border-bottom-color: var(--ink-a40) !important;
@@ -113,11 +113,11 @@
   color: var(--g-900) !important;
 }
 /* sur fond sombre (carte des repères) : blancs, jaunes au survol */
-.guide .tlx-card .place-link {
+.guide .tlx-now .place-link {
   color: var(--on-dark) !important;
   border-bottom-color: var(--white-a30);
 }
-.guide .tlx-card .place-link:hover {
+.guide .tlx-now .place-link:hover {
   color: var(--y-300) !important;
   border-bottom-color: currentColor;
 }

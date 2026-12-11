@@ -1,5 +1,5 @@
 // Fiche : frise des repères.
-import { useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { useMemo, useState } from 'react';
 import Icon from '../Icon.jsx';
 import TypeIcon from '../TypeIcon.jsx';
 
@@ -56,87 +56,59 @@ function yearContext(item, texts) {
   return out.slice(0, 2);
 }
 
-// Repères : frise interactive. Un axe avec toutes les dates ; sous l'axe, une carte qui glisse jusqu'au
-// repère choisi (survol sur ordinateur, toucher ou flèches partout), avec une flèche qui pointe le point.
+// Repères : frise (option C). Un axe avec toutes les pastilles ; en dessous, sans fond ni carte, une seule ligne :
+// l'année du repère choisi (survol sur ordinateur, toucher ou flèches partout), son type, sa phrase et les flèches.
 export function Timeline({ items, linkify = (t) => t, texts = [], onMore }) {
   const [info, setInfo] = useState(false);
   const [cur, setCur] = useState(0);
-  const [pos, setPos] = useState({ left: 0, notch: 0 });
-  const box = useRef(null);
-  const card = useRef(null);
   const n = items.length;
   const x = (i) => (n > 1 ? (i / (n - 1)) * 100 : 50);
-  // place la carte sous le point actif, sans sortir du cadre
-  useLayoutEffect(() => {
-    const place = () => {
-      // repères calculés dans la zone des cartes (intérieur du bloc) ; l'axe a sa propre marge de chaque côté
-      const rail = card.current?.parentElement, axis = box.current?.querySelector('.tlx-axis');
-      const W = rail?.clientWidth || 0, w = card.current?.offsetWidth || 0;
-      const axisPad = axis ? parseFloat(getComputedStyle(axis).marginLeft) || 0 : 14;
-      const dot = axisPad + (x(cur) / 100) * (W - axisPad * 2);
-      const left = Math.max(0, Math.min(W - w, dot - w / 2));
-      setPos({ left, notch: Math.max(18, Math.min(w - 18, dot - left)) });
-    };
-    place();
-    window.addEventListener('resize', place);
-    return () => window.removeEventListener('resize', place);
-  }, [cur, n]); // eslint-disable-line react-hooks/exhaustive-deps
   const go = (d) => { setInfo(false); setCur((c) => Math.max(0, Math.min(n - 1, c + d))); };
   const ctx = useMemo(() => items.map((it) => yearContext(it, texts)), [items, texts]);
+  const it = items[cur];
+  const kind = eventKind(it.text);
+  const ago = agoLabel(it.year);
   return (
     <section id="sec-reperes" data-nav="reperes" className="section tlx" data-chap="Dates clés">
       <div className="section-head"><h2>Dates clés</h2></div>
-      <div className="tlx-box" ref={box} onKeyDown={(e) => { if (e.key === 'ArrowRight') go(1); if (e.key === 'ArrowLeft') go(-1); }}>
-        <div className={`tlx-axis ${n > 8 ? 'is-dense' : ''}`}>
+      <div className="tlx-box" onKeyDown={(e) => { if (e.key === 'ArrowRight') go(1); if (e.key === 'ArrowLeft') go(-1); }}>
+        <div className="tlx-axis">
           <span className="tlx-line" aria-hidden="true"><span className="tlx-fill" style={{ width: `${x(cur)}%` }} /></span>
           <ol className="tlx-stops">
-            {items.map((it, i) => (
-              <li key={it.year + it.text} style={{ left: `${x(i)}%` }} className={`${i === cur ? 'is-on' : ''} ${i < cur ? 'is-past' : ''} ${i === 0 ? 'is-first' : ''} ${i === n - 1 ? 'is-last' : ''}`}>
-                <button onMouseEnter={() => { if (i !== cur) { setInfo(false); setCur(i); } }} onFocus={() => setCur(i)} onClick={() => setCur(i)} aria-label={`${it.year} : ${it.text}`} aria-current={i === cur}>
-                  <span className="tlx-year">{it.year}</span>
-                  <span className="tlx-dot" aria-hidden="true"><KindIcon kind={eventKind(it.text)} size={13} /></span>
+            {items.map((s, i) => (
+              <li key={s.year + s.text} style={{ left: `${x(i)}%` }} className={`${i === cur ? 'is-on' : ''} ${i < cur ? 'is-past' : ''} ${i === 0 ? 'is-first' : ''} ${i === n - 1 ? 'is-last' : ''}`}>
+                <button onMouseEnter={() => { if (i !== cur) { setInfo(false); setCur(i); } }} onFocus={() => setCur(i)} onClick={() => setCur(i)} aria-label={`${s.year} : ${s.text}`} aria-current={i === cur}>
+                  <span className="tlx-dot" aria-hidden="true"><KindIcon kind={eventKind(s.text)} size={13} /></span>
                 </button>
               </li>
             ))}
           </ol>
         </div>
-        <div className="tlx-rail">
-          {items.map((it, i) => {
-            const on = i === cur;
-            const kind = eventKind(it.text);
-            const agoI = agoLabel(it.year);
-            return (
-              <div key={it.year + it.text} className={`tlx-card ${on ? 'is-on' : ''}`} ref={on ? card : undefined} aria-hidden={!on}
-                style={{ transform: `translateX(${pos.left}px)`, '--notch': `${pos.notch}px` }} aria-live={on ? 'polite' : undefined}>
-                <div className="tlx-top">
-                  <span className="tlx-kind"><KindIcon kind={kind} size={13} /> {kind.label}</span>
-                  {agoI && <span className="tlx-ago">{agoI}</span>}
-                </div>
-                <span className="tlx-card-year">{it.year}</span>
-                <p>{linkify(it.text)}</p>
-                {ctx[i].length > 0 && (
-                  <div className={`tlx-more ${on && info ? 'is-open' : ''}`}>
-                    <button className="tlx-info" onClick={() => setInfo((v) => !v)} aria-expanded={on && info} tabIndex={on ? 0 : -1}>
-                      <Icon name="info" size={14} stroke={2} /> {on && info ? 'Masquer' : 'En savoir plus'}
-                    </button>
-                    {on && info && (
-                      <div className="tlx-pop" role="note">
-                        <span className="tlx-pop-k">Dans la fiche</span>
-                        {ctx[i].map((x) => <p key={x}>{linkify(x)}</p>)}
-                        {onMore && <button className="uniq-link" onClick={() => onMore(it)}>Lire le passage<Icon name="chevron" size={12} stroke={2.6} /></button>}
-                      </div>
-                    )}
+        <div className="tlx-ends" aria-hidden="true"><span>{items[0].year}</span><span>{items[n - 1].year}</span></div>
+        <div className="tlx-now" aria-live="polite">
+          <span className="tlx-now-year" key={`y${cur}`}>{it.year}</span>
+          <div className="tlx-now-body" key={`b${cur}`}>
+            <span className="tlx-now-kind"><KindIcon kind={kind} size={13} /> {kind.label}{ago && ` · ${ago}`}</span>
+            <p>{linkify(it.text)}</p>
+            {ctx[cur].length > 0 && (
+              <div className={`tlx-more ${info ? 'is-open' : ''}`}>
+                <button className="tlx-info" onClick={() => setInfo((v) => !v)} aria-expanded={info}>
+                  <Icon name="info" size={14} stroke={2} /> {info ? 'Masquer' : 'En savoir plus'}
+                </button>
+                {info && (
+                  <div className="tlx-pop" role="note">
+                    <span className="tlx-pop-k">Dans la fiche</span>
+                    {ctx[cur].map((t) => <p key={t}>{linkify(t)}</p>)}
+                    {onMore && <button className="uniq-link" onClick={() => onMore(it)}>Lire le passage<Icon name="chevron" size={12} stroke={2.6} /></button>}
                   </div>
                 )}
-                <div className="tlx-foot">
-                  <span className="tlx-nav">
-                    <button onClick={() => go(-1)} disabled={cur === 0} tabIndex={on ? 0 : -1} aria-label="Repère précédent"><Icon name="chevron" size={14} stroke={2.6} dir="left" /></button>
-                    <button onClick={() => go(1)} disabled={cur === n - 1} tabIndex={on ? 0 : -1} aria-label="Repère suivant"><Icon name="chevron" size={14} stroke={2.6} /></button>
-                  </span>
-                </div>
               </div>
-            );
-          })}
+            )}
+          </div>
+          <span className="tlx-nav">
+            <button onClick={() => go(-1)} disabled={cur === 0} aria-label="Repère précédent"><Icon name="chevron" size={14} stroke={2.6} dir="left" /></button>
+            <button onClick={() => go(1)} disabled={cur === n - 1} aria-label="Repère suivant"><Icon name="chevron" size={14} stroke={2.6} /></button>
+          </span>
         </div>
       </div>
     </section>

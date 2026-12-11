@@ -2147,11 +2147,12 @@
   display: flex;
   flex-direction: column;
   align-items: flex-start;
+  min-width: 0;
   gap: var(--sp-12);
   padding: var(--sp-8) 0;
 }
 .chap-entries--duo {
-  grid-template-columns: 1fr 1px 1fr;
+  grid-template-columns: minmax(0, 1fr) 1px minmax(0, 1fr);
 }
 .chap-sep {
   display: block;
@@ -2189,6 +2190,10 @@
   text-transform: uppercase;
 }
 .chap-entry h3 {
+  max-width: 100%;
+  overflow: hidden;
+  white-space: nowrap; /* une seule ligne : les deux entrées restent alignées */
+  text-overflow: ellipsis;
   margin: var(--sp-4) 0 0;
   font-size: var(--fs-xl);
   font-weight: var(--fw-bold);
@@ -2198,7 +2203,7 @@
 .chap-entry p {
   display: -webkit-box;
   -webkit-box-orient: vertical;
-  -webkit-line-clamp: 3; /* le début du récit, pour donner envie de lire la suite */
+  -webkit-line-clamp: 2; /* le début du récit, pour donner envie de lire la suite */
   overflow: hidden;
   margin: 0;
   font-size: var(--fs-md);
@@ -2206,6 +2211,7 @@
   color: var(--g-600);
 }
 .chap-link {
+  margin-top: auto; /* liens alignés en bas, même si une description est plus courte */
   padding: 0;
   border: 0;
   background: none;
@@ -2392,198 +2398,6 @@
   color: var(--ink-3);
   position: relative;
 }
-.tlx-year {
-  font-family: var(--font-brand);
-  line-height: var(--lh-none);
-  white-space: nowrap;
-  opacity: .75;
-  transition: opacity .2s, color .2s, transform .2s;
-  position: absolute;
-  left: 50%;
-  transform: translateX(-50%);
-  bottom: 40px !important;
-  font-size: var(--fs-xs) !important;
-}
-.tlx-stops li.is-on .tlx-year {
-  opacity: 1;
-  color: var(--ink);
-  transform: translateX(-50%) translateY(-3px) scale(1.25);
-  bottom: 44px !important;
-}
-.tlx-stops button:hover .tlx-year {
-  opacity: 1;
-  color: var(--ink);
-}
-/* trop de repères pour afficher toutes les dates : seules la première, la dernière et l'active restent écrites */
-.tlx-axis.is-dense .tlx-stops li:not(.is-on):not(.is-first):not(.is-last) .tlx-year {
-  visibility: hidden;
-}
-.tlx-stops li.is-first .tlx-year {
-  left: 0;
-  transform: none;
-  transform-origin: left bottom;
-}
-.tlx-stops li.is-last .tlx-year {
-  left: auto;
-  right: 0;
-  transform: none;
-  transform-origin: right bottom;
-}
-.tlx-stops li.is-first.is-on .tlx-year,
-.tlx-stops li.is-last.is-on .tlx-year {
-  transform: translateY(-3px) scale(1.25);
-}
-/* quand l'active est voisine d'une extrémité, on masque la date de l'extrémité pour éviter le chevauchement */
-.tlx-axis.is-dense .tlx-stops li.is-on + li.is-last .tlx-year {
-  visibility: hidden;
-}
-/* carte de détail : même famille que les chiffres clés */
-.tlx-card {
-  grid-template-columns: auto 1fr auto;
-  align-items: center;
-  gap: var(--sp-4) var(--sp-20);
-}
-.tlx-card-year {
-  font-family: var(--font-brand);
-  font-size: var(--fs-5xl);
-  line-height: var(--lh-none);
-  color: var(--y-300);
-  animation: tlxIn .3s ease;
-}
-.tlx-card p {
-  animation: tlxIn .3s ease;
-  position: relative;
-  line-height: var(--lh-normal) !important;
-  margin: var(--sp-4) 0 0 !important;
-  font-size: var(--fs-base) !important;
-  color: var(--ink-2) !important;
-  margin-top: var(--sp-6) !important;
-}
-.tlx-nav {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--sp-2);
-  padding: var(--sp-4);
-  border-radius: var(--r-round);
-  background: var(--ink-a25);
-}
-.tlx-nav button {
-  width: 30px;
-  height: 30px;
-  border-radius: 50%;
-  border: 0;
-  background: none;
-  color: var(--g-0);
-  display: grid;
-  place-items: center;
-  cursor: pointer;
-}
-.tlx-nav button:hover:not(:disabled) {
-  background: var(--white-a15);
-}
-.tlx-nav button:disabled {
-  opacity: .3;
-  cursor: default;
-}
-.tlx-nav em {
-  min-width: 40px;
-  text-align: center;
-  font: var(--fw-semibold) var(--fs-sm)/var(--lh-none) var(--font);
-  font-style: normal;
-  font-variant-numeric: tabular-nums;
-}
-.tlx-nav em small {
-  color: var(--white-a60);
-  font-size: var(--fs-sm);
-}
-.tlx-card:not(.has-pic) {
-  grid-template-columns: 1fr auto;
-}
-.tlx-card:not(.has-pic) .tlx-nav {
-  align-self: center;
-}
-.tlx-box {
-  position: relative;
-  background: var(--surface-2);
-  border-radius: var(--r-lg);
-  padding: var(--sp-16) var(--sp-16) var(--sp-16);
-}
-/* cartes empilées dans la même case : la hauteur est celle du repère le plus long, rien ne bouge en dessous */
-.tlx-rail {
-  position: relative;
-  display: grid;
-  padding-top: var(--sp-16);
-}
-.tlx-card {
-  position: relative;
-  min-height: 0;
-  display: block;
-  overflow: visible;
-  transition: transform .38s cubic-bezier(.3,.9,.3,1);
-}
-/* flèche qui pointe le point de la frise */
-.tlx-card::before {
-  content: '';
-  position: absolute;
-  left: var(--notch, 40px);
-  border-left: 2px solid var(--g-900);
-  border-top: 2px solid var(--g-900);
-  transform: rotate(45deg);
-  transition: left .38s cubic-bezier(.3,.9,.3,1);
-  top: -8px;
-  width: 12px !important;
-  height: 12px !important;
-  margin-left: calc(var(--sp-6) * -1);
-  border-width: 1.5px;
-  background: var(--g-0) !important;
-  border-color: var(--g-900);
-}
-.tlx-card {
-  clip-path: inset(-14px -8px -8px -8px round 14px);
-}
-.tlx-top {
-  position: relative;
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--sp-8);
-  padding-right: var(--sp-64);
-  align-items: center;
-}
-.tlx-ago {
-  font-weight: var(--fw-bold);
-  letter-spacing: var(--ls-wide);
-  animation: tlxIn .3s ease;
-  font-size: var(--fs-xs) !important;
-  background: var(--surface-2) !important;
-  color: var(--ink-3) !important;
-  border-radius: var(--r-sm) !important;
-  padding: var(--sp-4) var(--sp-8) var(--sp-2) !important;
-}
-.tlx-foot {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--sp-12);
-  position: absolute;
-  padding: 0;
-  border: 0;
-  top: 9px;
-  right: 9px;
-}
-.tlx-card .tlx-nav {
-  padding: 0;
-  background: none;
-  gap: var(--sp-4);
-}
-.tlx-card {
-  border-radius: var(--r-md);
-}
-.tlx-card .tlx-nav button {
-  width: 26px !important;
-  height: 26px !important;
-  background: var(--surface-2) !important;
-  color: var(--ink) !important;
-}
 .tlx-dot {
   width: 26px !important;
   height: 26px !important;
@@ -2618,33 +2432,6 @@
 .tlx-stops button:hover .tlx-dot {
   transform: scale(1.12);
   color: var(--ink);
-}
-.tlx-rail > .tlx-card {
-  grid-area: 1 / 1;
-  align-self: start;
-}
-.tlx-rail > .tlx-card:not(.is-on) {
-  visibility: hidden;
-  pointer-events: none;
-}
-.tlx-card {
-  background: var(--g-0) !important;
-  color: var(--ink);
-  border: 1.5px solid var(--g-900);
-  box-shadow: 3px 3px 0 var(--g-900) !important;
-}
-.tlx-kind {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--sp-6);
-  font-size: var(--fs-xs);
-  font-weight: var(--fw-black);
-  letter-spacing: var(--ls-caps);
-  text-transform: uppercase;
-  color: var(--y-700);
-}
-.tlx-card .tlx-nav button:hover:not(:disabled) {
-  background: var(--y-50) !important;
 }
 .tlx-more {
   margin-top: var(--sp-12);
@@ -2682,78 +2469,108 @@
   text-transform: uppercase;
   color: var(--ink-3);
 }
-.tlx-card .tlx-pop p {
-  margin: var(--sp-4) 0 0 !important;
-  font-size: var(--fs-md) !important;
-  line-height: var(--lh-normal) !important;
-  color: var(--ink-2) !important;
+
+
+/* Option C : axe sans fond, puis une seule ligne (année, type, phrase, flèches) */
+.tlx-axis {
+  height: 32px !important;
 }
-/* la carte ouverte peut dépasser la hauteur réservée (le reste du bloc suit) */
-.tlx-rail > .tlx-card.is-on {
-  z-index: 1;
+.tlx-ends {
+  display: flex;
+  justify-content: space-between;
+  margin-top: var(--sp-8);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  color: var(--ink-3);
+}
+.tlx-now {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-16);
+  margin-top: var(--sp-16);
+  padding-top: var(--sp-16);
+  border-top: 1px solid var(--g-200);
+}
+.tlx-now-year {
+  flex: none;
+  font: var(--fw-regular) var(--fs-4xl)/var(--lh-none) var(--font-brand);
+  color: var(--ink);
+  animation: tlxIn .3s ease;
+}
+.tlx-now-body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--sp-6);
+  animation: tlxIn .3s ease;
+}
+.tlx-now-kind {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-6);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-black);
+  letter-spacing: var(--ls-caps);
+  text-transform: uppercase;
+  color: var(--y-700);
+}
+.tlx-now-body > p {
+  margin: 0;
+  font-size: var(--fs-lg);
+  line-height: var(--lh-normal);
+  color: var(--ink);
+}
+.tlx-more {
+  margin-top: var(--sp-4);
+}
+.tlx-pop p {
+  margin: var(--sp-4) 0 0;
+  font-size: var(--fs-md);
+  line-height: var(--lh-normal);
+  color: var(--ink-2);
+}
+.tlx-nav {
+  flex: none;
+  display: flex;
+  gap: var(--sp-6);
+  margin-left: auto;
+}
+.tlx-nav button {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid var(--g-900);
+  background: var(--g-0);
+  color: var(--ink);
+  cursor: pointer;
+}
+.tlx-nav button:hover:not(:disabled) {
+  background: var(--y-50);
+}
+.tlx-nav button:disabled {
+  border-color: var(--g-200);
+  color: var(--g-300);
+  cursor: default;
 }
 @media (max-width: 640px) {
-  .tlx-stops li:not(.is-on):not(.is-first):not(.is-last) .tlx-year {
-    visibility: hidden;
+  .tlx-now {
+    flex-wrap: wrap;
+    gap: var(--sp-8) var(--sp-12);
   }
-  .tlx-card {
-    grid-template-columns: 1fr auto;
-    padding: var(--sp-16) var(--sp-16) var(--sp-16) var(--sp-16);
-  }
-}
-/* ===== Repères : carte plus large et aérée, tag « il y a » à coins arrondis comme les autres, « En savoir plus » ===== */
-.tlx-card {
-  width: min(440px, 100%) !important;
-  padding: var(--sp-16) var(--sp-16) var(--sp-16) var(--sp-20);
-}
-@media (max-width: 640px) {
-  .tlx-card-year {
+  .tlx-now-year {
     font-size: var(--fs-3xl);
   }
-  .tlx-card p {
-    grid-column: 1 / -1;
-    grid-row: 2;
+  .tlx-now-body {
+    order: 3;
+    flex-basis: 100%;
+  }
+  .tlx-now-body > p {
     font-size: var(--fs-base);
-  }
-  .tlx-nav {
-    grid-row: 1;
-    grid-column: 2;
-  }
-  .tlx-card .tlx-card-year {
-    font-size: var(--fs-4xl);
-  }
-}
-.tlx-card .tlx-card-year {
-  font: var(--fw-regular) var(--fs-4xl)/var(--lh-none) var(--font-brand);
-  display: block;
-  font-size: var(--fs-3xl);
-  color: var(--ink);
-  margin-top: var(--sp-8) !important;
-}
-@media (max-width: 640px) {
-  .tlx-card {
-    width: 100%;
-  }
-  .tlx-box {
-    padding: var(--sp-16) var(--sp-12) var(--sp-16);
-  }
-  .tlx-axis {
-    margin: 0 var(--sp-12) !important;
-  }
-}
-@media (max-width: 899px) {
-  /* Dates : plus de fond ; les bulles prennent toute la largeur du contenu et leur flèche tombe pile sous chaque point,
-     y compris le premier et le dernier */
-  .tlx-box {
-    background: none !important;
-    padding: 0;
-    border-radius: 0;
-  }
-  .tlx-axis {
-    margin: 0 var(--sp-20) !important;
-  }
-  .tlx-card {
-    width: 100% !important;
   }
 }
 

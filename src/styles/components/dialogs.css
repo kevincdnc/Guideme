@@ -267,7 +267,7 @@
 }
 
 /* ── .tlx-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
-.tlx-kind svg {
+.tlx-now-kind svg {
   flex: 0 0 auto;
 }
 .tlx-dot svg {
