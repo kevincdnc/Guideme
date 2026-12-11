@@ -50,6 +50,7 @@ export default function FicheCrumbs({ place, visited, onMap, onMapRegion, onOpen
           <span className="crumb-pop" role="menu">
             <span className="crumb-pop-head"><b>{region.label}</b><small>{spots.length} spots · {spots.filter((p) => visited.includes(p.id)).length} visité{spots.filter((p) => visited.includes(p.id)).length > 1 ? 's' : ''}</small></span>
             <ul>{spots.map((p) => <Row key={p.id} p={p} current={p.id === place.id} visited={visited.includes(p.id)} onOpen={onOpen} />)}</ul>
+            <button type="button" className="crumb-pop-cta crumb-pop-cta--ghost" onClick={() => onMapRegion(region)}><Icon name="map" size={14} /> Voir sur la carte</button>
           </span>
         </span>
       </>}
