@@ -212,13 +212,12 @@ export default function App() {
     const place = PLACES.find((p) => p.id === added);
     const region = REGIONS.find((r) => r.ids.includes(added));
     const name = place?.shortTitle || place?.title || 'Cette pépite';
-    // Ton GuideMe : tutoiement, fierté du Penn-ar-Bed (le « bout du monde »), conquête du Finistère pépite après pépite
-    const titles = ['Pépite conquise !', 'Et une de plus dans ta besace !', 'Le bout du monde te va bien !'];
+    // Titre : le nom du spot ; dessous, son pays et l'avancée (Cap Sizun 3/8)
     const nIn = region ? avail(region).filter((id) => visited.includes(id)).length : 0;
     const nTot = region ? avail(region).length : 0;
-    const text = region ? `${name} · ${region.label} ${nIn === nTot ? 'complet' : `${nIn}/${nTot}`}` : `${name} · un pas de plus dans ta conquête du Penn-ar-Bed`;
+    const text = region ? `${region.label} ${nIn === nTot ? 'complet' : `${nIn}/${nTot}`}` : 'Un pas de plus dans ta conquête du Penn-ar-Bed';
     setCheer(done ? { title: `${ZONE_SUBJECT[done.id] || `Le ${done.label}`} n'a plus de secrets pour toi !`, text: 'Territoire complété à 100 %.', big: true, region: REGIONS.includes(done) ? done : null }
-      : { title: titles[visited.length % titles.length], text, type: place ? primaryTagOf(place) : null, region });
+      : { title: name, text, type: place ? primaryTagOf(place) : null, region });
     const t = setTimeout(() => setCheer(null), done ? 4600 : 3800);
     return () => clearTimeout(t);
   }, [visited]);
