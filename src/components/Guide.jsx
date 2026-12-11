@@ -14,7 +14,7 @@ import { Legends } from './guide/Legends.jsx';
 import { FilmBlock, MediaTabs, SectionFigure } from './guide/Media.jsx';
 import { BASE, Fold, GuideCredit, Nearby, NearbyEnd } from './guide/parts.jsx';
 import { RouteModal } from './guide/Route.jsx';
-import { AnecdoteSlider, FunFact } from './guide/Stories.jsx';
+import { AnecdoteSlider, anecdoteSectionsOf } from './guide/Stories.jsx';
 import { Timeline } from './guide/Timeline.jsx';
 import Icon from './Icon.jsx';
 import Lightbox from './Lightbox.jsx';
@@ -48,7 +48,7 @@ export default function Guide(props) {
 }
 
 function GuideBody({ place, onClose, variant = 'panel', full = false, top = null, heroTop = null, onMap, onMapRegion }) {
-  const anecdoteSections = place.sections.filter((s) => s.anecdotes && !s.paragraphs);
+  const anecdoteSections = anecdoteSectionsOf(place);
   // Récit : 1re partie = L'essentiel ; parties « fold » = Pour aller plus loin (repliées)
   const storyParts = place.sections.filter((s) => s.paragraphs?.length);
   const essentiel = storyParts[0];
@@ -451,14 +451,11 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
         {place.timeline?.length > 0 && <Timeline items={place.timeline} linkify={linkify} texts={timelineTexts} onMore={showYearText} />}
 
         {anecdoteSections.map((s) => (
-          <AnecdoteSlider key={s.id} section={s} place={place} currentId={currentId} linkify={linkify} onListen={speech.supported ? () => readFrom(`${s.id}-0`) : null} />
+          <AnecdoteSlider key={s.id} section={s} currentId={currentId} linkify={linkify} onListen={speech.supported ? () => readFrom(`${s.id}-0`) : null} />
         ))}
 
         {/* 6 bis. Légendes & contes (récits transmis, à part des faits) */}
         <Legends items={place.legends} linkify={linkify} currentId={currentId} onListen={speech.supported ? (li) => readFrom(`lg-${li}-0`) : null} />
-
-        {/* 7. Le saviez-vous ? */}
-        <FunFact fact={place.funFact} className="funfact--flow" linkify={linkify} />
 
         {/* 8. En images : onglets ouverts dès le départ (archives d'abord) */}
         {hasMedia ? <MediaTabs place={place} onOpen={(items, i) => setLightbox({ items, start: i })} /> : null}

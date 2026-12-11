@@ -1,7 +1,6 @@
 // Fiche : entrées de chapitre sous l'accroche (les Légendes et les anecdotes, côte à côte ; l'Histoire suit juste en dessous)
 // et médailles (« Ce qui le rend unique »), version « livre » : sans fond, petite médaille et tag en en-tête.
 import Icon from '../Icon.jsx';
-import { dupOfFun } from './Stories.jsx';
 
 // Livre ouvert (anecdotes, jaune)
 function BookArt() {
@@ -42,10 +41,10 @@ function Entry({ kind, art, kicker, title, text, link, onGo }) {
 
 export function ChapterEntries({ place, anecdotes = [], onGo }) {
   const nLeg = place.legends?.length || 0;
-  const nAnec = anecdotes.reduce((n, s) => n + s.anecdotes.filter((a) => !dupOfFun(place, a)).length, 0);
+  const nAnec = anecdotes.reduce((n, s) => n + s.anecdotes.length, 0);
   // la première légende et la première anecdote (les plus populaires, placées en tête) : titre et début du récit
   const lg = place.legends?.[0];
-  const an = anecdotes.flatMap((s) => s.anecdotes).find((a) => !dupOfFun(place, a));
+  const an = anecdotes.flatMap((s) => s.anecdotes)[0];
   const leg = nLeg > 0 && (
     <Entry kind="leg" art={<FireArt />} kicker={`Les Légendes · ${nLeg} récit${nLeg > 1 ? 's' : ''}`} title={lg.title}
       text={lg.paragraphs?.[0]} link="Lire les légendes" onGo={() => onGo('legendes')} />

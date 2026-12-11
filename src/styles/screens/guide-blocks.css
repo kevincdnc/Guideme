@@ -2661,7 +2661,7 @@
 .lg-quote footer {
   margin-top: var(--sp-4);
   font-size: var(--fs-md);
-  color: var(--y-900);
+  color: var(--lg-ink);
 }
 .lg-truth p {
   margin: 0;
@@ -2673,7 +2673,7 @@
   margin: var(--sp-6) 0 var(--sp-4);
   font-size: var(--fs-sm);
   line-height: var(--lh-normal);
-  color: var(--y-900);
+  color: var(--lg-ink);
 }
 .lg-teller a {
   color: inherit;

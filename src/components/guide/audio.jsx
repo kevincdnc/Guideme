@@ -1,11 +1,15 @@
 // Fiche : lecture à voix haute (texte à lire, lecteur avec vitesse).
 import Icon from '../Icon.jsx';
-import { dupOfFun } from './Stories.jsx';
+import { anecdoteSectionsOf } from './Stories.jsx';
 
 // Texte lu à voix haute : titre, puis chaque paragraphe et chaque anecdote.
 export function buildBlocks(place) {
   const blocks = [];
-  place.sections.forEach((s) => {
+  // anecdotes telles qu'affichées (avec le « Le saviez-vous ? » intégré)
+  const anec = anecdoteSectionsOf(place);
+  const byId = new Map(anec.map((s) => [s.id, s]));
+  const sections = [...place.sections.map((s) => byId.get(s.id) || s), ...anec.filter((s) => !place.sections.some((x) => x.id === s.id))];
+  sections.forEach((s) => {
     if (s.paragraphs) {
       s.paragraphs.forEach((p, i) => {
         const intro = i === 0 ? `${blocks.length === 0 ? place.title.replace('&', 'et') + '. ' : ''}${s.title}. ` : '';
@@ -13,7 +17,7 @@ export function buildBlocks(place) {
       });
     }
     if (s.anecdotes) {
-      s.anecdotes.filter((a) => !dupOfFun(place, a)).forEach((a, i) => {
+      s.anecdotes.forEach((a, i) => {
         blocks.push({ id: `${s.id}-${i}`, section: s.id, label: a.title, text: `${i === 0 ? s.title + '. ' : ''}${a.title}. ${a.text}` });
       });
     }

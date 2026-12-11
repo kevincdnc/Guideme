@@ -1,20 +1,7 @@
-// Fiche : anecdotes et « Le saviez-vous ? ».
+// Fiche : anecdotes (le « Le saviez-vous ? » y est intégré).
 import { useEffect, useRef, useState } from 'react';
 import Icon from '../Icon.jsx';
-
-export function FunFact({ fact, className = '', linkify = (t) => t }) {
-  if (!fact) return null;
-  return (
-    <aside className={`funfact ${className}`}>
-      <span className="funfact-icon"><Icon name="spark" size={20} /></span>
-      <div>
-        <span className="funfact-kicker">Anecdote</span>
-        <strong>{fact.title}</strong>
-        <p>{linkify(fact.text)}</p>
-      </div>
-    </aside>
-  );
-}
+import { FEATURED } from '../../data/featured.js';
 
 // Anecdote qui reprend le « Le saviez-vous ? » : on ne la répète pas
 const words = (t) => new Set(String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').match(/[a-z0-9]{4,}/g) || []);
@@ -27,10 +14,27 @@ export function dupOfFun(place, a) {
   return f.size && n / f.size > 0.45;
 }
 
+// Sections d'anecdotes à afficher : le « Le saviez-vous ? » devient une anecdote, en 2e position
+// derrière l'anecdote vedette (en 1re s'il n'y en a pas) ; l'anecdote qui le répétait est retirée.
+export function anecdoteSectionsOf(place) {
+  const secs = (place.sections || []).filter((s) => s.anecdotes && !s.paragraphs);
+  const fun = place.funFact;
+  if (!fun?.title || !fun?.text) return secs;
+  const item = { title: fun.title, text: fun.text };
+  if (!secs.length) return [{ id: 'anecdotes', title: 'Anecdotes', anecdotes: [item] }];
+  return secs.map((s, k) => {
+    const list = s.anecdotes.filter((a) => !dupOfFun(place, a));
+    if (k) return { ...s, anecdotes: list };
+    const star = FEATURED[place.id]?.anecdote;
+    const at = star && list[0]?.title === star ? 1 : 0;
+    return { ...s, anecdotes: [...list.slice(0, at), item, ...list.slice(at)] };
+  });
+}
+
 // Anecdotes en cartes qui défilent (mobile d'abord : balayage, flèches sur desktop)
-export function AnecdoteSlider({ section, place, currentId, onListen, linkify = (t) => t }) {
+export function AnecdoteSlider({ section, currentId, onListen, linkify = (t) => t }) {
   const track = useRef(null);
-  const list = section.anecdotes.filter((a) => !dupOfFun(place, a));
+  const list = section.anecdotes;
   const [overflow, setOverflow] = useState(true);
   useEffect(() => {
     const t = track.current;

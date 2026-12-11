@@ -1486,9 +1486,10 @@
   display: flex;
   gap: var(--sp-12);
   margin: var(--sp-16) 0 var(--sp-12);
-  padding: var(--sp-12) var(--sp-16);
+  padding: var(--sp-20) var(--sp-16);
   border-radius: var(--r-sm);
-  background: var(--g-0);
+  /* à mi-chemin entre le blanc et le fond violet de la carte */
+  background: color-mix(in srgb, var(--g-0) 50%, var(--lg-paper));
   border: 1px solid var(--lg-line);
 }
 .lg-truth-ico {
