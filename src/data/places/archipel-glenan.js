@@ -27,9 +27,9 @@ export default {
   teaser:
     "Sable blanc, eau turquoise et une mer intérieure, la Chambre, qu'on compare à un lagon : à une dizaine de milles de Fouesnant, les Glénan ont des airs de tropiques. Ici fleurit en avril un narcisse qu'on ne trouve nulle part ailleurs, au pied d'un fort jamais achevé. Monte à bord !",
   hero: {
-    src: `${C}/thumb/f/f3/2002_Saint-Nicholas_view_from_%C3%8Ele_de_Bananec_%281%29.jpg/1280px-2002_Saint-Nicholas_view_from_%C3%8Ele_de_Bananec_%281%29.jpg`,
-    alt: "L'île Saint-Nicolas, sa plage de sable blanc et l'eau turquoise de l'archipel, vues de l'île de Bananec",
-    credit: 'Chris06, CC BY-SA 4.0, Wikimedia Commons',
+    src: `${C}/thumb/f/f7/Les_Gl%C3%A9nans-3.jpg/1280px-Les_Gl%C3%A9nans-3.jpg`,
+    alt: "Un banc de sable blanc entre les eaux turquoise de l'archipel, sur l'île Saint-Nicolas",
+    credit: 'Obecny P, CC BY-SA 4.0, Wikimedia Commons',
   },
   facts: [
     { value: '9', label: 'îles principales, et une multitude d\'îlots et de récifs', short: 'îles' },
@@ -159,8 +159,84 @@ export default {
     { year: '2013', text: 'Le fort Cigogne est classé monument historique.' },
     { year: '2024', text: 'Fin de la restauration du fort Cigogne.' },
   ],
-  archives: [],
-  photos: [],
+  archives: [
+    {
+      year: '1918',
+      src: `${C}/thumb/6/68/532_Ch%C3%A2teaulin_1_GM.jpg/1280px-532_Ch%C3%A2teaulin_1_GM.jpg`,
+      caption: "Un hydravion américain amerrit dans l'archipel des Glénan en 1918.",
+      credit: 'Jacques de Thézac, domaine public',
+      page: 'https://commons.wikimedia.org/wiki/File:532_Ch%C3%A2teaulin_1_GM.jpg',
+    },
+    {
+      year: '1935',
+      src: `${C}/thumb/a/a2/Arrondissements_de_Quimper._%2C_Le_Fort_Cigogne_-_Plaque_de_verascope_-_Iles_des_Gl%C3%A9nan_-_20_Ao%C3%BBt._1935_-_btv1b10107907w_%281_of_2%29.jpg/1280px-Arrondissements_de_Quimper._%2C_Le_Fort_Cigogne_-_Plaque_de_verascope_-_Iles_des_Gl%C3%A9nan_-_20_Ao%C3%BBt._1935_-_btv1b10107907w_%281_of_2%29.jpg`,
+      caption: 'Le fort Cigogne le 20 août 1935 (plaque de vérascope, BnF).',
+      credit: 'Auteur inconnu, domaine public',
+      page: 'https://commons.wikimedia.org/wiki/File:Arrondissements_de_Quimper._%2C_Le_Fort_Cigogne_-_Plaque_de_verascope_-_Iles_des_Gl%C3%A9nan_-_20_Ao%C3%BBt._1935_-_btv1b10107907w_%281_of_2%29.jpg',
+    },
+  ],
+  photos: [
+    {
+      src: `${C}/thumb/f/f3/2002_Saint-Nicholas_view_from_%C3%8Ele_de_Bananec_%281%29.jpg/1280px-2002_Saint-Nicholas_view_from_%C3%8Ele_de_Bananec_%281%29.jpg`,
+      caption: "L'île Saint-Nicolas et sa plage, vues de l'île de Bananec.",
+      credit: 'Chris06, CC BY-SA 4.0',
+      page: 'https://commons.wikimedia.org/wiki/File:2002_Saint-Nicholas_view_from_%C3%8Ele_de_Bananec_%281%29.jpg',
+    },
+    {
+      src: `${C}/thumb/8/84/Bananec_et_Saint-Nicolas_-_img_31875.jpg/1280px-Bananec_et_Saint-Nicolas_-_img_31875.jpg`,
+      caption: "La plage de Bananec, face à l'île Saint-Nicolas.",
+      credit: 'Pmau, CC BY-SA 4.0',
+      page: 'https://commons.wikimedia.org/wiki/File:Bananec_et_Saint-Nicolas_-_img_31875.jpg',
+    },
+    {
+      src: `${C}/thumb/8/81/Narcisse-des-Gl%C3%A9nan-00.jpg/1280px-Narcisse-des-Gl%C3%A9nan-00.jpg`,
+      caption: 'Le narcisse des Glénan, en fleur au mois de mars.',
+      credit: 'Nol Aders, CC BY-SA 4.0',
+      page: 'https://commons.wikimedia.org/wiki/File:Narcisse-des-Gl%C3%A9nan-00.jpg',
+    },
+    {
+      src: `${C}/thumb/d/d6/%C3%8Ele_Saint_Nicolas.jpg/1280px-%C3%8Ele_Saint_Nicolas.jpg`,
+      caption: "Sur l'île Saint-Nicolas, le site où pousse le narcisse des Glénan.",
+      credit: 'Chaumeny Annie, CC BY-SA 4.0',
+      page: 'https://commons.wikimedia.org/wiki/File:%C3%8Ele_Saint_Nicolas.jpg',
+    },
+    {
+      src: `${C}/thumb/9/9a/Fort_Cigogne_Gl%C3%A9nan.jpg/1280px-Fort_Cigogne_Gl%C3%A9nan.jpg`,
+      caption: 'Le fort Cigogne, commencé en 1755 et jamais achevé, avec sa tour-amer de 1911.',
+      credit: 'Yann Gwilhoù, CC BY-SA 4.0',
+      page: 'https://commons.wikimedia.org/wiki/File:Fort_Cigogne_Gl%C3%A9nan.jpg',
+    },
+    {
+      src: `${C}/thumb/7/74/2022_Fort_Cigogne_%28Gl%C3%A9nan%29_%2810%29.jpg/1280px-2022_Fort_Cigogne_%28Gl%C3%A9nan%29_%2810%29.jpg`,
+      caption: "Dans l'enceinte du fort Cigogne.",
+      credit: 'Chris06, CC BY-SA 4.0',
+      page: 'https://commons.wikimedia.org/wiki/File:2022_Fort_Cigogne_%28Gl%C3%A9nan%29_%2810%29.jpg',
+    },
+    {
+      src: `${C}/thumb/b/b7/483_%C3%8Ele_Saint-Nicolas.jpg/1280px-483_%C3%8Ele_Saint-Nicolas.jpg`,
+      caption: "Les anciens viviers de l'île Saint-Nicolas.",
+      credit: 'Moreau.henri, CC BY-SA 4.0',
+      page: 'https://commons.wikimedia.org/wiki/File:483_%C3%8Ele_Saint-Nicolas.jpg',
+    },
+    {
+      src: `${C}/thumb/5/53/2022_%C3%8Ele_Saint-Nicolas_%28Gl%C3%A9nan%29_%2813%29.jpg/1280px-2022_%C3%8Ele_Saint-Nicolas_%28Gl%C3%A9nan%29_%2813%29.jpg`,
+      caption: "Le platelage qui protège la dune de l'île Saint-Nicolas.",
+      credit: 'Chris06, CC BY-SA 4.0',
+      page: 'https://commons.wikimedia.org/wiki/File:2022_%C3%8Ele_Saint-Nicolas_%28Gl%C3%A9nan%29_%2813%29.jpg',
+    },
+    {
+      src: `${C}/thumb/1/15/Enez_Loc%27h_02.jpg/1280px-Enez_Loc%27h_02.jpg`,
+      caption: "L'étang de l'île du Loc'h, qui a donné son nom à l'île.",
+      credit: 'Yann Gwilhoù, CC BY-SA 4.0',
+      page: 'https://commons.wikimedia.org/wiki/File:Enez_Loc%27h_02.jpg',
+    },
+    {
+      src: `${C}/thumb/f/f0/Ile_de_Penfret_-_base_nautique_des_Gl%C3%A9nans_%289335432921%29.jpg/1280px-Ile_de_Penfret_-_base_nautique_des_Gl%C3%A9nans_%289335432921%29.jpg`,
+      caption: "La base de l'école de voile des Glénans sur l'île de Penfret.",
+      credit: 'Jean-Jacques Abalain, CC BY 2.0',
+      page: 'https://commons.wikimedia.org/wiki/File:Ile_de_Penfret_-_base_nautique_des_Gl%C3%A9nans_%289335432921%29.jpg',
+    },
+  ],
   videos: [],
   legends: [
     {

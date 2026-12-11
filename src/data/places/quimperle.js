@@ -1,0 +1,297 @@
+// Fiche : Quimperlé (ville basse, ville haute, abbatiale Sainte-Croix, Notre-Dame de l'Assomption)
+// Sources lues le 11 décembre 2026 : POP (Mérimée : église Sainte-Croix PA00090381, dossiers d'inventaire de
+// l'abbaye IA29000479 et de l'église Sainte-Croix IA29000480, église Notre-Dame-de-l'Assomption PA00090380 et
+// IA29000481, maison des Archers PA00090389, maisons de la rue Dom-Morice PA00090388 et PA00090390, maison du
+// 15 place Saint-Michel PA00090391, ruines de Saint-Colomban PA00090377), Infobretagne (Quimperlé ; légende de
+// saint Gurthiern d'après La Villemarqué), Tout commence en Finistère (villes historiques), et Wikipédia
+// (Quimperlé, Église Sainte-Croix de Quimperlé, Église Notre-Dame-de-l'Assomption de Quimperlé, Laïta,
+// Villes et Pays d'art et d'histoire, Temple de Lanleff) comme base de départ.
+import { C } from './media.js';
+
+export default {
+  id: 'quimperle',
+  available: true,
+  icon: 'town',
+  tags: ['ville', 'histoire'],
+  title: 'Quimperlé, la ville des trois rivières',
+  shortTitle: 'Quimperlé',
+  commune: 'Quimperlé · Kemperle',
+  coords: [-3.545, 47.8725],
+  category: 'Ville · Abbaye · Patrimoine',
+  labels: ['Pays d\'art et d\'histoire', 'Abbatiale classée monument historique'],
+  protections: [
+    { type: 'vah', detail: 'Pays de Quimperlé, Pays d\'art et d\'histoire · 2019' },
+    { type: 'mh-classe', detail: 'église Sainte-Croix · 1840' },
+    { type: 'mh-classe', detail: 'église Notre-Dame-de-l\'Assomption · 1915' },
+    { type: 'mh-classe', detail: 'maison des Archers · 1972' },
+    { type: 'mh-inscrit', detail: 'cloître de l\'abbaye Sainte-Croix · 1926' },
+  ],
+  teaser:
+    "À Quimperlé, deux rivières, l'Ellé et l'Isole, s'unissent pour former la Laïta, et la ville se partage entre le bas et le haut. En bas, une abbatiale ronde comme le Saint-Sépulcre, dont le clocher s'est effondré en 1862 ; en haut, une église gothique rebâtie grâce aux dons d'un duc. Suis les ruelles et les escaliers !",
+  hero: {
+    src: `${C}/thumb/7/72/Exterior_of_%C3%89glise_Sainte-Croix_de_Quimperl%C3%A9_%2802%29.jpg/1280px-Exterior_of_%C3%89glise_Sainte-Croix_de_Quimperl%C3%A9_%2802%29.jpg`,
+    alt: "L'abbatiale Sainte-Croix de Quimperlé, dans la ville basse",
+    credit: 'Chris06, CC BY-SA 4.0, Wikimedia Commons',
+  },
+  facts: [
+    { value: '3', label: 'rivières : l\'Ellé et l\'Isole se rejoignent pour former la Laïta', short: 'rivières' },
+    { value: 'v. 1050', label: 'fondation de l\'abbaye Sainte-Croix (1029 selon la tradition)', short: 'l\'abbaye' },
+    { value: '30 m', label: 'environ, le diamètre de la rotonde de Sainte-Croix', short: 'la rotonde' },
+    { value: '1862', label: 'effondrement du clocher de l\'abbatiale', short: 'la catastrophe' },
+  ],
+  records: [
+    {
+      medal: 'bronze',
+      scope: 'France',
+      title: 'Sur la toute première liste des monuments historiques',
+      text: 'L\'église Sainte-Croix est classée dès 1840.',
+    },
+  ],
+  funFact: {
+    title: 'Saint Michel sonnait les heures',
+    text: "Dès le XVIe siècle, la tour de Notre-Dame de l'Assomption abritait l'horloge de la ville, avec un mécanisme qui mettait en mouvement une statue de saint Michel. Détruite en 1590, pendant les guerres de la Ligue, elle a été rétablie en 1620. Lève les yeux : c'est la tour qui servait de beffroi.",
+  },
+  sections: [
+    {
+      id: 'essentiel',
+      nav: "L'essentiel",
+      title: "L'essentiel",
+      paragraphs: [
+        "Quimperlé, Kemperle en breton, est née au confluent de deux rivières : l'Ellé, longue de 76 kilomètres, et l'Isole, de 48 kilomètres. Leur réunion forme la Laïta, un aber soumis à la marée qui descend vers la mer au Pouldu. Le nom de la ville le dit : kemper signifie « confluent » en breton, et Kemperle, le confluent de l'Ellé.",
+        "On distingue depuis toujours deux villes. La ville basse, serrée entre les deux rivières et transformée en île par des douves, s'est développée autour de l'abbaye Sainte-Croix. La ville haute, sur la colline Saint-Michel, s'est formée autour de sa place, de ses foires et de l'église Notre-Dame de l'Assomption.",
+        "Port actif jusqu'au XIXe siècle, Quimperlé exportait des grains et importait vin, sel et pierre calcaire ; de belles maisons de marchands bordent encore les quais. Le Pays de Quimperlé porte depuis 2019 le label Pays d'art et d'histoire.",
+      ],
+    },
+    {
+      id: 'sainte-croix',
+      nav: 'Sainte-Croix',
+      title: 'Sainte-Croix, une abbatiale ronde',
+      paragraphs: [
+        "L'abbaye bénédictine Sainte-Croix est fondée vers 1050 par Alain Canhiart, comte de Cornouaille ; le cartulaire de l'abbaye donne la date du 14 septembre 1029, mais les historiens y voient une date arrangée. À la fin du XIe siècle, son fils Benoît, abbé de Sainte-Croix et évêque de Nantes, fait bâtir l'église pour abriter le tombeau du premier abbé, Gurloës. L'abbaye occupait à elle seule plus du quart de la ville basse.",
+        "Son plan est rare : une grande rotonde d'environ trente mètres de diamètre, couverte d'une coupole, entourée d'un bas-côté circulaire, sur laquelle se greffent quatre bras en croix. On y voit souvent une inspiration de l'église du Saint-Sépulcre de Jérusalem. Avec le temple de Lanleff, dans les Côtes-d'Armor, aujourd'hui en ruine, c'est l'une des très rares églises romanes de plan circulaire en Bretagne.",
+        "Sous l'ancien chœur des moines, la crypte romane du XIe siècle est la partie la plus ancienne : trois petits vaisseaux voûtés d'arêtes, et dix-huit chapiteaux d'origine sculptés de feuilles d'acanthe. Elle abrite le gisant de saint Gurloës et celui de l'abbé Henry de Lespervez, mort en 1434. Dans l'église, ne manque pas le grand retable de pierre commandé en 1541, large de 8,5 mètres, et la Mise au tombeau, un groupe de dix statues venu du couvent des Dominicains.",
+      ],
+    },
+    {
+      id: 'effondrement',
+      nav: '1862',
+      title: 'Le 21 mars 1862, le clocher s\'effondre',
+      paragraphs: [
+        "Entre 1679 et 1681, les moines bénédictins de la congrégation de Saint-Maur posent au-dessus de la rotonde une tour-lanterne, sur le projet de leur prieur Thomas Jouneaux. Trop lourde, elle fragilise l'édifice : dès 1728, il faut renforcer les piliers.",
+        "Classée parmi les monuments historiques dès 1840, l'église inquiète les architectes. En 1848, Jean-Baptiste Lassus recommande de démonter la tour ; la municipalité et le clergé refusent. On opte pour une consolidation, qui n'est menée qu'en 1862. Pendant le décintrement des échafaudages, la tour s'effondre en mars 1862, causant la mort de deux personnes. Seuls la crypte, le bas de l'ancien chœur et une partie du bras ouest sont épargnés.",
+        "De 1864 à 1868, sous la direction d'Émile Boeswillwald, l'architecte Joseph Bigot, aidé de son fils Gustave, reconstruit l'église depuis ses fondations, en reprenant le plan roman : selon l'Inventaire, c'est le plus important chantier de ce type jamais réalisé dans le département. Le clocher est désormais séparé de l'église : une tour isolée, élevée en 1903 à l'est du chevet sur un dessin du chanoine Abgrall.",
+      ],
+    },
+    {
+      id: 'ville-haute',
+      nav: 'Ville haute',
+      title: 'Notre-Dame de l\'Assomption, l\'église du duc',
+      paragraphs: [
+        "En haut de la ville, sur la place Saint-Michel, l'église Notre-Dame de l'Assomption, dite aussi Saint-Michel, était d'abord la chapelle de la communauté des bourgeois. De l'édifice bâti vers 1280 ne restent que les murs de la nef : le reste a été ruiné pendant la guerre de Succession de Bretagne, au milieu du XIVe siècle.",
+        "La grande reconstruction commence en 1416 ou 1418, grâce aux dons du duc Jean V, de l'abbé Henry de Lespervez et des familles de la ville, dont les armoiries ornent l'église. Le porche nord est achevé en 1425 et la charpente de la nef porte la date de 1430 ; ses sablières sculptées ont été redécouvertes lors de la restauration de 2011 à 2013. Les voûtes du chœur ne sont posées qu'entre 1520 et 1550.",
+        "Sa tour carrée, à galerie ajourée et clochetons, s'inspire de la cathédrale de Quimper. L'église est classée monument historique depuis le 6 mai 1915. Peintres et voyageurs l'ont souvent représentée, dominant la ville depuis les quais : Maurice Denis ou Henri Le Sidaner, entre autres.",
+      ],
+    },
+    {
+      id: 'rues',
+      nav: 'Rues et maisons',
+      fold: true,
+      title: 'La rue Dom-Morice et les maisons à pans de bois',
+      paragraphs: [
+        "En ville basse, la rue Dom-Morice porte le nom d'un enfant du pays : Pierre-Hyacinthe Morice de Beaubois, né en 1693, bénédictin de la congrégation de Saint-Maur et auteur d'une grande Histoire ecclésiastique et civile de Bretagne ; il meurt en 1750, l'année même où paraît son Histoire. La rue a gardé plusieurs maisons à pans de bois du XVIe siècle, protégées au titre des monuments historiques, aux numéros 4 et 9.",
+        "Au numéro 7, la maison des Archers, des XVe et XVIe siècles, est classée depuis 1972. Sa façade en pans de bois avance à chaque étage sur le précédent, portée par des corbeaux et des culs-de-lampe sculptés, et une tourelle abrite l'escalier. À l'intérieur, le premier étage a gardé des boiseries Louis XV. Restaurée dans les années 1970 et en 2011, elle appartient à la ville, qui y organise des expositions.",
+        "Ailleurs, la rue Brémond-d'Ars aligne ses hôtels particuliers ; il n'y reste de l'église Saint-Colomban qu'un pan de mur avec une porte en plein cintre, classé en 1949. Le pont Lovignon, dit aussi pont Fleuri, enjambe l'Ellé : en 1746, une crue emporta ses quatre arches centrales, remplacées par deux grandes arches.",
+      ],
+    },
+    {
+      id: 'rivieres',
+      nav: 'Les rivières',
+      fold: true,
+      title: 'Vivre avec l\'Ellé, l\'Isole et la Laïta',
+      paragraphs: [
+        "La Laïta, longue d'environ dix-sept kilomètres jusqu'au Pouldu, est une ria : une vallée envahie par la mer à la fin de la dernière glaciation. Son nom n'apparaît dans les écrits officiels qu'en 1825, sur le cadastre ; avant la Révolution, on appelait encore Ellé toute la rivière jusqu'à la mer. Jadis, des barques de cent tonneaux remontaient jusqu'aux quais, mais l'ensablement a peu à peu fermé le port.",
+        "L'Ellé était une rivière à saumons. Jusqu'au XVIIIe siècle, la pêche dépendait de l'abbaye, qui barrait la rivière de pêcheries, les gored ; on y prenait jusqu'à 8 000 saumons par an. Le parc des Gorets, en bord de rivière, garde le souvenir de ces pièges.",
+        "Le site encaissé expose la ville basse aux crues. L'histoire a retenu celle d'août 1746, qui emporta les arches de plusieurs ponts, et surtout celle de décembre 2000, la plus forte connue, qui coupa la ville en deux. Depuis, le lit de l'Isole a été creusé, un clapet mobile installé en amont du pont du centre-ville, et des batardeaux protègent les maisons des quais.",
+      ],
+    },
+    {
+      id: 'insolite',
+      nav: 'Insolite',
+      title: 'Anecdotes insolites',
+      anecdotes: [
+        { title: 'Passer sous le saint', text: "Le soubassement du tombeau de saint Gurloës, dans la crypte, est percé d'un conduit. Selon la tradition, on y faisait passer les fous et les personnes souffrant de maux de tête ou de la goutte, pour que le saint les guérisse. Les graffitis qui couvrent le tombeau témoignent de cette ferveur." },
+        { title: 'Un saint refusé par le pape', text: "En 1083, l'abbé Benoît fait exposer les reliques de Gurloës dans la crypte pour promouvoir son culte. Le pape Urbain II s'y oppose : il manquait des miracles dûment constatés." },
+        { title: 'Trois têtes volées', text: "En 1967, pendant la restauration de la Mise au tombeau de Sainte-Croix, un voleur a emporté les têtes de saint Jean et de deux des saintes femmes, qui étaient alors descellées." },
+        { title: 'Un duc dans l\'absidiole', text: "Dans l'absidiole sud de Sainte-Croix, une dalle sobre recouvre les restes du comte de Montfort, mort en 1345, en pleine guerre de Succession de Bretagne. Il avait d'abord été enterré à l'Abbaye Blanche, le couvent des Dominicains." },
+        { title: 'Le cartulaire sauvé', text: "À la Révolution, la riche bibliothèque de l'abbaye est pillée et dispersée. Seul le cartulaire de Sainte-Croix, le recueil de ses actes, échappe à la destruction grâce à Le Guillou, un médecin de Quimperlé." },
+        { title: 'Une sirène sur l\'église', text: "Sur le flanc nord de Notre-Dame de l'Assomption, un bas-relief montre une sirène, et une femme qui pourrait être Ève ou Dahut, l'héroïne de la légende de la ville d'Ys." },
+        { title: 'Un orgue venu d\'Allemagne', text: "Quimperlé n'avait plus d'orgue depuis l'effondrement de Sainte-Croix, en 1862. En 2020, un orgue de 1962 venu de Mülheim, en Allemagne, a été installé dans la nef de Notre-Dame de l'Assomption, dans un buffet neuf." },
+        { title: 'Les remparts devenus quai', text: "En 1680, la plupart des murailles de la ville close sont abattues, et leurs pierres servent à bâtir un quai : c'est l'actuel quai Brizeux, au bord de la Laïta." },
+        { title: 'La plus vieille maison ?', text: "La maison à encorbellement du 15, place Saint-Michel, inscrite monument historique en 1928, abrite une crêperie depuis 1924. Selon des analyses de dendrochronologie rapportées par la presse en 2021, ses bois auraient été abattus entre 1394 et 1409, ce qui en ferait la plus ancienne maison à pans de bois datée de Bretagne." },
+      ],
+    },
+  ],
+  timeline: [
+    { year: 'v. 1050', text: 'Fondation de l\'abbaye Sainte-Croix par Alain Canhiart, comte de Cornouaille.' },
+    { year: 'v. 1083', text: 'Construction de l\'église ronde, autour du tombeau de Gurloës.' },
+    { year: 'v. 1280', text: 'Construction de la chapelle Notre-Dame, en ville haute.' },
+    { year: '1418', text: 'Le duc Jean V finance la reconstruction de Notre-Dame.' },
+    { year: '1541', text: 'Commande du grand retable de pierre de Sainte-Croix.' },
+    { year: '1665', text: 'Les bénédictins de Saint-Maur prennent possession de l\'abbaye.' },
+    { year: '1681', text: 'Achèvement de la tour-lanterne au-dessus de la rotonde.' },
+    { year: '1746', text: 'Une crue emporte les arches de plusieurs ponts.' },
+    { year: '1840', text: 'Sainte-Croix est classée monument historique.' },
+    { year: '1862', text: 'Effondrement de la tour, qui ruine la plus grande partie de l\'église.' },
+    { year: '1868', text: 'Fin de la reconstruction de Sainte-Croix.' },
+    { year: '1915', text: 'Notre-Dame de l\'Assomption est classée monument historique.' },
+    { year: '2019', text: 'Le Pays de Quimperlé devient Pays d\'art et d\'histoire.' },
+  ],
+  archives: [
+    {
+      year: '1835',
+      src: `${C}/thumb/d/d6/0_Vue_g%C3%A9n%C3%A9rale_de_Quimperl%C3%A9_en_1835.JPG/1280px-0_Vue_g%C3%A9n%C3%A9rale_de_Quimperl%C3%A9_en_1835.JPG`,
+      caption: 'Vue générale de Quimperlé en 1835.',
+      credit: 'Jean-Pol Grandmont, CC BY 4.0',
+      page: 'https://commons.wikimedia.org/wiki/File:0_Vue_g%C3%A9n%C3%A9rale_de_Quimperl%C3%A9_en_1835.JPG',
+    },
+    {
+      year: 'v. 1860',
+      src: `${C}/thumb/e/e9/0_Vue_g%C3%A9n%C3%A9rale_de_l%27abbaye_Sainte-Croix_%C3%A0_Quimperl%C3%A9.JPG/1280px-0_Vue_g%C3%A9n%C3%A9rale_de_l%27abbaye_Sainte-Croix_%C3%A0_Quimperl%C3%A9.JPG`,
+      caption: "L'abbaye Sainte-Croix et la ville basse vers 1860, peu avant l'effondrement du clocher.",
+      credit: 'J. Duclos (École nationale des ponts et chaussées), domaine public',
+      page: 'https://commons.wikimedia.org/wiki/File:0_Vue_g%C3%A9n%C3%A9rale_de_l%27abbaye_Sainte-Croix_%C3%A0_Quimperl%C3%A9.JPG',
+    },
+    {
+      year: '1920',
+      src: `${C}/thumb/d/de/Le_confluent_de_l%27Isole_et_de_l%27Ell%C3%A9_-_A21774.jpg/1280px-Le_confluent_de_l%27Isole_et_de_l%27Ell%C3%A9_-_A21774.jpg`,
+      caption: "Le confluent de l'Isole et de l'Ellé, photographié en juin 1920.",
+      credit: 'Georges Chevalier, CC BY-SA 4.0',
+      page: 'https://commons.wikimedia.org/wiki/File:Le_confluent_de_l%27Isole_et_de_l%27Ell%C3%A9_-_A21774.jpg',
+    },
+    {
+      year: '1920',
+      src: `${C}/thumb/4/4d/La_La%C3%AFta_et_le_quai_Brizeux_-_A21789.jpg/1280px-La_La%C3%AFta_et_le_quai_Brizeux_-_A21789.jpg`,
+      caption: 'La Laïta et le quai Brizeux en juin 1920.',
+      credit: 'Georges Chevalier, CC BY-SA 4.0',
+      page: 'https://commons.wikimedia.org/wiki/File:La_La%C3%AFta_et_le_quai_Brizeux_-_A21789.jpg',
+    },
+  ],
+  photos: [
+    {
+      src: `${C}/thumb/f/f2/Exterior_of_%C3%89glise_Sainte-Croix_de_Quimperl%C3%A9_%2801%29.jpg/1280px-Exterior_of_%C3%89glise_Sainte-Croix_de_Quimperl%C3%A9_%2801%29.jpg`,
+      caption: "L'abbatiale Sainte-Croix, au cœur de la ville basse.",
+      credit: 'Chris06, CC BY-SA 4.0',
+      page: 'https://commons.wikimedia.org/wiki/File:Exterior_of_%C3%89glise_Sainte-Croix_de_Quimperl%C3%A9_%2801%29.jpg',
+    },
+    {
+      src: `${C}/thumb/d/d3/Exterior_of_%C3%89glise_Sainte-Croix_de_Quimperl%C3%A9_%2803%29.jpg/1280px-Exterior_of_%C3%89glise_Sainte-Croix_de_Quimperl%C3%A9_%2803%29.jpg`,
+      caption: "L'abbatiale Sainte-Croix, vue d'un autre angle.",
+      credit: 'Chris06, CC BY-SA 4.0',
+      page: 'https://commons.wikimedia.org/wiki/File:Exterior_of_%C3%89glise_Sainte-Croix_de_Quimperl%C3%A9_%2803%29.jpg',
+    },
+    {
+      src: `${C}/thumb/f/f8/%C3%89glise_Notre-Dame_de-l%27Assomption_de_Quimperl%C3%A9.JPG/1280px-%C3%89glise_Notre-Dame_de-l%27Assomption_de_Quimperl%C3%A9.JPG`,
+      caption: "La tour de Notre-Dame-de-l'Assomption, qui domine la ville haute.",
+      credit: 'LPLT, CC BY-SA 3.0',
+      page: 'https://commons.wikimedia.org/wiki/File:%C3%89glise_Notre-Dame_de-l%27Assomption_de_Quimperl%C3%A9.JPG',
+    },
+    {
+      src: `${C}/thumb/b/ba/0_La_Maison_des_Archers_%C3%A0_Quimperl%C3%A9.JPG/1280px-0_La_Maison_des_Archers_%C3%A0_Quimperl%C3%A9.JPG`,
+      caption: 'La maison des Archers, au n° 7 de la rue Dom-Morice.',
+      credit: 'Jean-Pol Grandmont, CC BY 4.0',
+      page: 'https://commons.wikimedia.org/wiki/File:0_La_Maison_des_Archers_%C3%A0_Quimperl%C3%A9.JPG',
+    },
+    {
+      src: `${C}/thumb/5/50/W9256_Quimperle_RueDomMorice_MaisonArchersXVI%C2%B0XVII%C2%B01738_29955Eos.jpg/1280px-W9256_Quimperle_RueDomMorice_MaisonArchersXVI%C2%B0XVII%C2%B01738_29955Eos.jpg`,
+      caption: 'La façade à colombages de la maison des Archers.',
+      credit: 'Llann Wé², CC BY-SA 4.0',
+      page: 'https://commons.wikimedia.org/wiki/File:W9256_Quimperle_RueDomMorice_MaisonArchersXVI%C2%B0XVII%C2%B01738_29955Eos.jpg',
+    },
+    {
+      src: `${C}/thumb/e/ec/Quimperl%C3%A9_maison_archers.JPG/1280px-Quimperl%C3%A9_maison_archers.JPG`,
+      caption: 'La maison des Archers, rue Dom-Morice.',
+      credit: 'Lanzonnet, CC BY-SA 3.0',
+      page: 'https://commons.wikimedia.org/wiki/File:Quimperl%C3%A9_maison_archers.JPG',
+    },
+    {
+      src: `${C}/thumb/b/b3/Quimperl%C3%A9_quai_Brizeux.JPG/1280px-Quimperl%C3%A9_quai_Brizeux.JPG`,
+      caption: 'Le quai Brizeux, au bord de la Laïta.',
+      credit: 'Lanzonnet, CC BY-SA 3.0',
+      page: 'https://commons.wikimedia.org/wiki/File:Quimperl%C3%A9_quai_Brizeux.JPG',
+    },
+    {
+      src: `${C}/thumb/9/97/Pont_Fleuri.jpg/1280px-Pont_Fleuri.jpg`,
+      caption: "Le pont fleuri sur l'Ellé.",
+      credit: 'Sferay, CC BY-SA 3.0',
+      page: 'https://commons.wikimedia.org/wiki/File:Pont_Fleuri.jpg',
+    },
+  ],
+  videos: [],
+  legends: [
+    {
+      kind: 'Légende',
+      title: 'Gurthiern, le prince qui cherchait le pardon',
+      paragraphs: [
+        "Gurthiern était un prince de la race des rois de l'île de Bretagne. Un soir de bataille, il abat d'une flèche un chef inconnu dont le collier d'or brille sous la lune. En lui ôtant son casque, il reconnaît le fils de sa sœur, son meilleur ami. Désespéré, il se retire dans un ravin sauvage du pays de Galles et passe plus d'une année à expier sous l'eau glacée d'un torrent.",
+        "Il traverse ensuite la mer, s'arrête dans l'île de Groix, puis remonte jusqu'à un îlot verdoyant entre deux rivières, l'Ellé et l'Isole. L'endroit s'appelle Anaurot, « les deux gués ». Gurthiern y plante une croix faite de deux branches de chêne et bâtit un oratoire. Autour de lui, les réfugiés viennent chercher asile : selon la légende, leurs trois premières cabanes furent les premières maisons de Quimperlé.",
+      ],
+      truth: "Saint Gurthiern a sans doute vécu au VIe siècle, mais son histoire nous vient d'une vie de saint recueillie par un laïc breton, Juthaël, et transcrite dans le cartulaire de Sainte-Croix par un moine mort en 1127. Au XIXe siècle, Théodore Hersart de La Villemarqué l'a enrichie de traditions populaires. Le monastère d'Anaurot aurait été détruit par les Normands au IXe siècle ; l'abbaye Sainte-Croix a été fondée vers 1050 dans la continuité de ce souvenir.",
+      teller: "Récit de Théodore Hersart de La Villemarqué, d'après le cartulaire de Quimperlé",
+      source: { label: 'Infobretagne : Quimperlé, légende de saint Gunthiern ou Gurthiern', url: 'https://www.infobretagne.com/quimperle-saint-gurthiern-gunthiern-guthiern.htm' },
+    },
+    {
+      kind: 'Tradition',
+      title: 'La croix d\'or du comte Alain',
+      paragraphs: [
+        "En l'an 1029, le comte de Cornouaille Alain Canhiart, gravement malade, voit en songe une croix d'or descendre dans sa bouche. Il envoie son frère Orscand, évêque de Quimper, et sa femme, la comtesse Judith, consulter le pape. Jean XIX lui conseille de fonder une abbaye en l'honneur de la sainte Croix.",
+        "Le comte guérit et tient son vœu : il fonde l'abbaye au confluent de l'Ellé et de l'Isole, à la place de l'ancien monastère d'Anaurot, et fait venir de Redon le moine Gurloës pour la diriger. La fondation aurait eu lieu un 14 septembre, jour de la fête de l'Exaltation de la sainte Croix.",
+      ],
+      truth: "Ce récit vient du cartulaire de l'abbaye. Les historiens pensent que la date de 1029 a été arrangée, sans doute lors d'un conflit avec l'abbaye de Redon, et placent la fondation vers 1045-1050. L'Inventaire du patrimoine retient « vers 1050 ».",
+      teller: "Cartulaire de Sainte-Croix de Quimperlé, résumé par Infobretagne",
+      source: { label: 'Infobretagne : Quimperlé (histoire et patrimoine)', url: 'https://www.infobretagne.com/quimperle.htm' },
+    },
+    {
+      kind: 'Légende',
+      title: 'Saint Gouesnou et l\'architecte vexé',
+      paragraphs: [
+        "Saint Gouesnou visitait l'église que saint Corbatius faisait construire au monastère d'Anaurot. Il n'en pensait pas grand bien et le dit. L'architecte, furieux d'entendre critiquer son ouvrage, l'aurait lâchement assassiné.",
+      ],
+      truth: "C'est un récit hagiographique, sans trace archéologique ni date sûre. Il rattache la mort de saint Gouesnou au premier monastère d'Anaurot, antérieur à l'abbaye Sainte-Croix.",
+      teller: 'Tradition rapportée par Infobretagne',
+      source: { label: 'Infobretagne : Quimperlé (histoire et patrimoine)', url: 'https://www.infobretagne.com/quimperle.htm' },
+    },
+  ],
+  practical: [
+    { icon: 'car', title: 'Accès', text: "Par la voie express RN 165, entre Quimper et Lorient : sortie de Kervidanou à l'ouest, de Kerfleury à l'est. La ville est à 19 km de Lorient et à 44 km de Quimper." },
+    { icon: 'hike', title: 'À pied', text: "La ville basse et la ville haute se rejoignent par des rues en pente et des escaliers. Commence par l'abbatiale Sainte-Croix et la rue Dom-Morice, puis monte à la place Saint-Michel." },
+    { icon: 'pin', title: 'Sainte-Croix', text: "L'abbatiale est une église paroissiale : visite-la en dehors des offices et en silence." },
+    { icon: 'info', title: 'Visites guidées', text: "Le service Pays d'art et d'histoire du Pays de Quimperlé propose des visites et des ateliers ; renseigne-toi sur son programme." },
+    { icon: 'warn', title: 'Crues', text: "Les quais de la ville basse peuvent être inondés lors des fortes crues d'hiver : respecte les consignes et les barrières." },
+  ],
+  sources: [
+    { label: 'POP (Mérimée) : église Sainte-Croix (PA00090381)', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00090381' },
+    { label: 'POP (Inventaire) : église paroissiale Sainte-Croix (IA29000480)', url: 'https://pop.culture.gouv.fr/notice/merimee/IA29000480' },
+    { label: 'POP (Inventaire) : abbaye Sainte-Croix (IA29000479)', url: 'https://pop.culture.gouv.fr/notice/merimee/IA29000479' },
+    { label: 'POP (Mérimée) : église Notre-Dame-de-l\'Assomption ou de Saint-Michel (PA00090380)', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00090380' },
+    { label: 'POP (Inventaire) : église paroissiale Notre-Dame et Saint-Michel (IA29000481)', url: 'https://pop.culture.gouv.fr/notice/merimee/IA29000481' },
+    { label: 'POP (Mérimée) : maison dite maison des Archers (PA00090389)', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00090389' },
+    { label: 'POP (Mérimée) : maison, 4 rue Dom-Morice (PA00090388)', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00090388' },
+    { label: 'POP (Mérimée) : maison du 16e siècle, rue Dom-Morice (PA00090390)', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00090390' },
+    { label: 'POP (Mérimée) : maison du 16e siècle, 15 place Saint-Michel (PA00090391)', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00090391' },
+    { label: 'POP (Mérimée) : ancienne abbaye de Saint-Colomban (PA00090377)', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00090377' },
+    { label: 'Infobretagne : Quimperlé (histoire et patrimoine)', url: 'https://www.infobretagne.com/quimperle.htm' },
+    { label: 'Infobretagne : Quimperlé, légende de saint Gunthiern ou Gurthiern', url: 'https://www.infobretagne.com/quimperle-saint-gurthiern-gunthiern-guthiern.htm' },
+    { label: 'Tout commence en Finistère : villes historiques (Quimperlé)', url: 'https://www.toutcommenceenfinistere.com/en/patrimoine/historic-towns/' },
+    { label: 'Wikipédia : Quimperlé', url: 'https://fr.wikipedia.org/wiki/Quimperl%C3%A9' },
+    { label: 'Wikipédia : Église Sainte-Croix de Quimperlé', url: 'https://fr.wikipedia.org/wiki/%C3%89glise_Sainte-Croix_de_Quimperl%C3%A9' },
+    { label: 'Wikipédia : Église Notre-Dame-de-l\'Assomption de Quimperlé', url: 'https://fr.wikipedia.org/wiki/%C3%89glise_Notre-Dame-de-l%27Assomption_de_Quimperl%C3%A9' },
+    { label: 'Wikipédia : Laïta', url: 'https://fr.wikipedia.org/wiki/La%C3%AFta' },
+    { label: 'Wikipédia : Villes et Pays d\'art et d\'histoire (Pays de Quimperlé, 2019)', url: 'https://fr.wikipedia.org/wiki/Villes_et_Pays_d%27art_et_d%27histoire' },
+    { label: 'Wikipédia : Temple de Lanleff', url: 'https://fr.wikipedia.org/wiki/Temple_de_Lanleff' },
+  ],
+  pois: [
+    { name: 'Abbatiale Sainte-Croix', coords: [-3.545, 47.8725] },
+    { name: 'Église Notre-Dame de l\'Assomption', coords: [-3.54806, 47.87111] },
+    { name: 'Confluence de l\'Ellé et de l\'Isole', coords: [-3.54528, 47.87083] },
+  ],
+};
