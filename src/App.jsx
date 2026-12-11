@@ -20,6 +20,7 @@ import PlaceCard from './components/PlaceCard.jsx';
 import ProgressFlag from './components/ProgressFlag.jsx';
 import ProfileMenu from './components/ProfileMenu.jsx';
 import Explorer from './components/Explorer.jsx';
+import FicheCrumbs from './components/FicheCrumbs.jsx';
 import MapPreview from './components/MapPreview.jsx';
 import ZoomChip, { ZoomBadge, createZoomStore } from './components/ZoomControls.jsx';
 import { Welcome, useWelcome, activeFilters, MapFilters, SheetRow, FiltersPage } from './components/MobileUX.jsx';
@@ -59,7 +60,6 @@ const SIDEBAR_W = 480;
 
 
 // Vrai lien (suivi par les moteurs) qui garde le comportement de l'app au clic simple ; Cmd/Ctrl-clic : nouvel onglet
-const plainClick = (e) => { if (e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1) return false; e.preventDefault(); return true; };
 
 const RAIL_PAD = 16; // marge gauche du carrousel mobile = début de la ligne de tags
 
@@ -655,14 +655,11 @@ export default function App() {
         // Ordinateur : la barre GuideMe reste à sa place et s'élargit sur toute la largeur au-dessus de la fiche
         <header className={`brand-bar fiche-bar ${sawMap.current ? 'is-from-map' : ''}`} onClickCapture={logoToMap}>
           <Brand />
-          {/* fil d'Ariane, juste à côté du logo : la carte (d'où l'on vient) › le lieu */}
+          {/* fil d'Ariane, juste à côté du logo : Carte › grand pays › pays › lieu (listes au survol des territoires) */}
           <div className="crumbs-slot">
-            <nav className="crumbs" aria-label="Fil d'Ariane">
-              <a href={BASE} onClick={(e) => { if (plainClick(e)) close(); }}><Icon name="map" size={14} /> Carte</a>
-              <Icon name="chevron" size={12} stroke={2.6} /><span aria-current="page">{place.shortTitle}</span>
-            </nav>
+            <FicheCrumbs place={place} visited={visited} exploreRef={exploreBtn} onMap={close} onMapRegion={goMapRegion} onOpen={open}
+              onExplore={(r) => (explore ? setExplore(null) : openExplorer(r))} />
           </div>
-          <button ref={exploreBtn} className={`bar-btn ${explore ? 'is-open' : ''}`} data-track="explorer" onClick={() => (explore ? setExplore(null) : openExplorer())} aria-expanded={!!explore} aria-haspopup="dialog">Explorer <Icon name="chevron" size={14} stroke={2.6} dir="down" /></button>
           <button className="bar-btn" data-track="fiche-carte" onClick={() => goMapPlace(place.id)}><Icon name="map" size={17} /> Carte</button>
           <ProgressFlag visited={visited} onSignIn={() => setSignIn('stats')} onAccount={(t = 0) => setAccount(t)} onExplore={() => openExplorer()} />
           <ProfileMenu onOpen={open} onAccount={(t = 0) => setAccount(t)} />

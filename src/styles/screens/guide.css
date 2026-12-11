@@ -1154,6 +1154,152 @@ details.sources[open] > summary {
   }
 }
 
+/* Territoires du fil d'Ariane (grand pays, pays) : mini-drapeau à la taille des icônes, liste au survol */
+.crumb-terr {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  align-self: stretch;
+}
+.crumb-terr-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-6);
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-weight: var(--fw-semibold);
+  cursor: pointer;
+  opacity: .7;
+  transition: opacity .15s;
+}
+.crumb-terr:hover .crumb-terr-btn,
+.crumb-terr:focus-within .crumb-terr-btn {
+  opacity: 1;
+}
+.crumb-flag {
+  display: inline-flex;
+  height: 12px;
+}
+.crumb-flag img {
+  width: auto;
+  height: 100%;
+  border-radius: var(--r-2xs);
+}
+/* Liste au survol : même info-bulle sombre que la fiche, sans flèche ; le haut transparent fait le pont avec le survol */
+.crumb-pop {
+  position: absolute;
+  z-index: 60;
+  top: 100%;
+  left: calc(var(--sp-12) * -1);
+  display: none;
+  flex-direction: column;
+  gap: var(--sp-8);
+  width: 280px;
+  padding: var(--sp-12) var(--sp-8) var(--sp-8);
+  border: 1px solid var(--white-a15);
+  border-radius: var(--r-md);
+  background: var(--g-900);
+  color: var(--on-dark);
+  box-shadow: var(--shadow-lg);
+  white-space: normal;
+}
+.crumb-pop::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 100%;
+  height: var(--sp-12);
+}
+.crumb-terr:hover .crumb-pop,
+.crumb-terr:focus-within .crumb-pop {
+  display: flex;
+  margin-top: var(--sp-8);
+}
+.crumb-pop-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--sp-8);
+  padding: 0 var(--sp-8);
+}
+.crumb-pop-head b {
+  font-size: var(--fs-md);
+  font-weight: var(--fw-bold);
+}
+.crumb-pop-head small {
+  font-size: var(--fs-sm);
+  color: var(--white-a60);
+}
+.crumb-pop ul {
+  display: flex;
+  flex-direction: column;
+  max-height: 360px;
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  list-style: none;
+}
+.crumbs .crumb-row {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-8);
+  padding: var(--sp-6) var(--sp-8);
+  border-radius: var(--r-sm);
+  font-weight: var(--fw-medium);
+  opacity: 1;
+}
+.crumbs .crumb-row:hover {
+  background: var(--white-a8);
+}
+.crumbs .crumb-row.is-current {
+  background: var(--white-a15);
+  cursor: default;
+}
+.crumb-row-ico {
+  display: inline-flex;
+  flex: none;
+}
+.crumbs .crumb-row svg {
+  opacity: 1;
+}
+.crumb-row-txt {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  flex-direction: column;
+  font-size: var(--fs-md);
+  line-height: var(--lh-tight);
+}
+.crumb-row-txt small {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-regular);
+  color: var(--white-a60);
+}
+.crumb-row-done {
+  display: inline-flex;
+  flex: none;
+  color: var(--green-400);
+}
+.crumb-pop-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-4);
+  height: 36px;
+  border: 0;
+  border-radius: var(--r-sm);
+  background: var(--y-500);
+  color: var(--g-900);
+  font: inherit;
+  font-size: var(--fs-md);
+  font-weight: var(--fw-bold);
+  cursor: pointer;
+}
+
 /* ── .hero-map-btn ── */
 /* Mobile : « Voir sur la carte », bouton noir en bas à gauche de la photo (face au compteur de photos) */
 .hero-map-btn {
