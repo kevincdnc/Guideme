@@ -554,12 +554,10 @@ svg.type-icon {
   align-items: center;
   gap: var(--sp-12);
 }
+/* drapeau du pays dans l'info-bulle : à sa proportion et avec ses coins d'origine, sans rognage */
 .pop-flag {
   flex: 0 0 auto;
-  width: 30px;
-  height: 20px;
-  border-radius: var(--r-xs);
-  overflow: hidden;
+  height: 36px;
   display: inline-flex;
 }
 .has-pop .pop {

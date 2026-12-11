@@ -959,9 +959,8 @@
 }
 /* ── .pop (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
 .pop-flag img {
-  width: 100%;
+  width: auto;
   height: 100%;
-  object-fit: cover;
 }
 /* ── .ptip (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
 .ptip b {

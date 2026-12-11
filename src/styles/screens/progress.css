@@ -839,9 +839,9 @@
   stroke-width: 3px;
 }
 .idc-bigflag > .terr-flag {
-  width: 100%;
+  width: auto;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   border-radius: var(--r-sm);
   box-shadow: 0 0 0 1px var(--ink-a8);
 }

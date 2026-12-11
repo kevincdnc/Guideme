@@ -1813,8 +1813,7 @@
   justify-content: center;
   cursor: default;
   outline: 0;
-  width: 30px !important;
-  height: 22px !important;
+  height: 22px !important; /* largeur : celle du drapeau à sa proportion (pas de rognage sur les côtés) */
 }
 .idc-rows .idc-ico svg {
   color: var(--ink);
@@ -2128,20 +2127,15 @@
 
 
 /* ── .chap-entries ── */
-/* Sous l'accroche : deux entrées de chapitre façon livre (l'Histoire en jaune, les Légendes en violet, ou les anecdotes),
-   entre deux filets, séparées par un filet vertical (horizontal sur mobile) */
+/* Sous l'accroche : une seule entrée de chapitre façon livre (les Légendes en violet, ou les anecdotes), sur toute
+   la largeur, calée à gauche, entre deux filets (l'Histoire suit juste en dessous, pas besoin d'y renvoyer) */
 .chap-entries {
   display: grid;
-  grid-template-columns: 1fr 1px 1fr;
-  gap: var(--sp-40);
+  grid-template-columns: 1fr;
   margin-top: var(--sp-40);
   padding: var(--sp-32) 0;
   border-top: 1px solid var(--g-200);
   border-bottom: 1px solid var(--g-200);
-}
-.chap-sep {
-  display: block;
-  background: var(--g-200);
 }
 .chap-entry {
   --chip-bg: var(--g-100);
@@ -2153,11 +2147,6 @@
   align-items: flex-start;
   gap: var(--sp-12);
   padding: var(--sp-8) 0;
-}
-.chap-entry--hist {
-  --chip-bg: var(--y-100);
-  --chip-ink: var(--y-900);
-  --chap-link: var(--y-700);
 }
 .chap-entry--leg {
   --chip-bg: var(--v-100);
@@ -2204,6 +2193,7 @@
   background: none;
   cursor: pointer;
   font: inherit;
+  font-size: var(--fs-md); /* même taille que la description juste au-dessus */
   font-weight: var(--fw-bold);
   color: var(--chap-link);
 }
@@ -2213,13 +2203,8 @@
 }
 @media (max-width: 899px) {
   .chap-entries {
-    grid-template-columns: 1fr;
-    gap: var(--sp-24);
     margin-top: var(--sp-32);
     padding: var(--sp-24) 0;
-  }
-  .chap-sep {
-    height: 1px;
   }
 }
 

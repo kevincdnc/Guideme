@@ -349,8 +349,8 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
           <IdStrip place={place} />
           <h1>{place.title}</h1>
           <p className="guide-teaser">{place.teaser}</p>
-          {/* Entrées de chapitre : l'Histoire, puis les Légendes (ou les anecdotes) */}
-          <ChapterEntries place={place} essentiel={essentiel} anecdotes={anecdoteSections} onGo={goTo} />
+          {/* Entrée de chapitre : les Légendes (ou les anecdotes) ; l'Histoire commence juste en dessous */}
+          <ChapterEntries place={place} anecdotes={anecdoteSections} onGo={goTo} />
           {/* 2. Hors norme : les records du lieu (mobile ; sur ordinateur, dans la colonne de droite) */}
           <Medals records={place.records} onOpen={showRecordText} className="mobile-only" />
         </div>
