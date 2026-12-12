@@ -534,3 +534,23 @@ h1 .st-tag { margin-left: var(--sp-12); }
 .en-bar { display: flex; width: 140px; height: 8px; border-radius: var(--r-round); overflow: hidden; background: var(--st-hover); }
 .en-bar i { background: var(--y-500); }
 @media (max-width: 1100px) { .en-cols { grid-template-columns: 1fr; } .en-head { flex-direction: column; } }
+
+/* Benchmark : un site par carte, captures à gauche, analyse à droite */
+.bm-list { display: flex; flex-direction: column; gap: var(--sp-24); }
+.bm-site { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: var(--sp-24); padding: var(--sp-20); }
+.bm-shots { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-12); align-content: start; }
+.bm-shots figure { margin: 0; display: flex; flex-direction: column; gap: var(--sp-4); }
+.bm-shots figure.is-main { grid-column: 1 / -1; }
+.bm-shots img { display: block; width: 100%; border-radius: var(--r-md); border: 1px solid var(--st-line); }
+.bm-shots figcaption { color: var(--st-muted); font-size: var(--fs-xs); }
+.bm-body { display: flex; flex-direction: column; gap: var(--sp-12); }
+.bm-body p { margin: 0; }
+.bm-head { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-12); }
+.bm-head h2 { margin: 0; font-size: var(--fs-2xl); }
+.bm-figures { display: flex; flex-wrap: wrap; gap: var(--sp-24); }
+.bm-figures span { display: flex; flex-direction: column; color: var(--st-muted); font-size: var(--fs-sm); }
+.bm-figures b { color: var(--st-text); font-family: var(--font-title); font-size: var(--fs-2xl); }
+.bm-cols { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-20); }
+.bm-cols h3 { margin: 0 0 var(--sp-6); font-size: var(--fs-base); }
+.bm-cols ul { margin: 0; padding-left: var(--sp-20); display: flex; flex-direction: column; gap: var(--sp-4); color: var(--st-text-2); }
+@media (max-width: 1100px) { .bm-site, .bm-cols { grid-template-columns: 1fr; } }

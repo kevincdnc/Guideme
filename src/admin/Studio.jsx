@@ -14,6 +14,7 @@ import { useAdminSession, rpc, signIn, signOut, signInPasskey, passkeyReady } fr
 
 import { enrichment } from './enrichment.js';
 import { Reserve, ideasOf, pendingCount } from './Reserve.jsx';
+import { Pending, pendingInfos } from './Pending.jsx';
 import { sectionImages, imagePool } from '../lib/sectionImages.js';
 
 // Onglets App : chargés à la demande (ils embarquent le client Supabase)
@@ -21,6 +22,7 @@ const AppStats = lazy(() => import('./AppStats.jsx'));
 const AppAccounts = lazy(() => import('./AppAccounts.jsx'));
 const AppLeaderboard = lazy(() => import('./AppLeaderboard.jsx'));
 const AppConfig = lazy(() => import('./AppConfig.jsx'));
+const Benchmark = lazy(() => import('./Benchmark.jsx'));
 // Enrichissement : chargé à la demande (il embarque les infos extraites des documents)
 const Enrichissement = lazy(() => import('./Enrichissement.jsx'));
 
@@ -41,6 +43,9 @@ const NAV = [
     ['app-leaderboard', 'Classement', 'M8 21h8M12 17v4M7 4h10v5a5 5 0 01-10 0V4zM7 6H4v2a3 3 0 003 3M17 6h3v2a3 3 0 01-3 3'],
     ['app-accounts', 'Comptes et e-mails', 'M16 19v-1a4 4 0 00-4-4H7a4 4 0 00-4 4v1M9.5 10a3.5 3.5 0 100-7 3.5 3.5 0 000 7zM21 19v-1a4 4 0 00-3-3.9M16 3.1a3.5 3.5 0 010 6.8'],
     ['app-config', 'Configuration', 'M12 15a3 3 0 100-6 3 3 0 000 6zM19.4 15a1.7 1.7 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.8-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1.1-1.5 1.7 1.7 0 00-1.8.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.8 1.7 1.7 0 00-1.5-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.5-1.1 1.7 1.7 0 00-.3-1.8l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.8.3H9a1.7 1.7 0 001-1.5V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.8-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.8V9a1.7 1.7 0 001.5 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z'],
+  ] },
+  { title: 'Veille', items: [
+    ['benchmark', 'Benchmark', 'M3 3v18h18M7 15l4-4 3 3 6-6M20 8V4h-4'],
   ] },
 ];
 const Ico = ({ d, size = 18 }) => <svg viewBox="0 0 24 24" width={size} height={size} fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={d} /></svg>;
@@ -138,6 +143,7 @@ function Studio() {
         {tab === 'app-accounts' && <Suspense fallback={page}><AppAccounts /></Suspense>}
         {tab === 'app-leaderboard' && <Suspense fallback={page}><AppLeaderboard /></Suspense>}
         {tab === 'app-config' && <Suspense fallback={page}><AppConfig /></Suspense>}
+        {tab === 'benchmark' && <Suspense fallback={page}><Benchmark /></Suspense>}
       </main>
     </div>
   );
@@ -167,8 +173,9 @@ function Fiches() {
   const [showGh, setShowGh] = useState(false);
   const [pub, setPub] = useState(() => { const p = readPending(); return p ? { phase: 'done', ...p } : { phase: 'idle' }; });
   const toPublish = Object.keys(drafts).filter((pid) => !(pub.ids || []).includes(pid) || pub.phase !== 'done' || !same(drafts[pid], pub.snap?.[pid]));
-  const doPublish = async () => {
+  const doPublish = async (list = drafts) => {
     if (!gh.token) { setShowGh(true); return; }
+    const drafts = list;
     const ids = Object.keys(drafts);
     const names = ids.map((pid) => PLACES.find((p) => p.id === pid)?.shortTitle || pid);
     if (!confirm(`Publier sur le site les modifications de ${names.length > 1 ? `${names.length} fiches` : 'la fiche'} : ${names.join(', ')} ?\n\nLe site sera à jour dans 2 à 3 minutes.`)) return;
@@ -203,13 +210,17 @@ function Fiches() {
     const diff = Object.fromEntries(Object.entries(next).filter(([k, v]) => !same(v, original[k])));
     if (Object.keys(diff).length) d[id] = diff; else delete d[id];
     setDrafts(d); writeDrafts(d);
+    return d;
   };
+  // « Publier » d'un contenu en attente : l'ajoute à la fiche puis publie aussitôt
+  const publishNow = (next) => doPublish(update(next));
   const set = (k, v) => update({ ...value, [k]: v });
   // Réserve : idées en attente, par fiche (brouillons compris)
-  const ideasPending = useMemo(() => Object.fromEntries(PLACES.filter((p) => ideasOf(p.id).length).map((p) => {
+  const ideasPending = useMemo(() => Object.fromEntries(PLACES.map((p) => {
     const o = pick(p);
-    return [p.id, pendingCount(p.id, drafts[p.id] ? { ...o, ...drafts[p.id] } : o, o)];
-  })), [drafts]);
+    const v = drafts[p.id] ? { ...o, ...drafts[p.id] } : o;
+    return [p.id, pendingCount(p.id, v, o) + pendingInfos(p.id, { ...p, ...v }).length];
+  }).filter(([, n]) => n > 0)), [drafts]);
   const ideasTotal = Object.values(ideasPending).reduce((a, b) => a + b, 0);
   const reset = () => { if (confirm('Annuler toutes les modifications de cette fiche ?')) { const d = { ...drafts }; delete d[id]; setDrafts(d); writeDrafts(d); } };
 
@@ -224,7 +235,7 @@ function Fiches() {
     <div className="st-fiches">
       <div className="st-list">
         <h2>Fiches</h2>
-        {ideasTotal > 0 && <p className="st-list-hint"><span className="st-tag st-tag--y">{ideasTotal}</span> idée{ideasTotal > 1 ? 's' : ''} en réserve, pas encore sur les fiches</p>}
+        {ideasTotal > 0 && <p className="st-list-hint"><span className="st-tag st-tag--y">{ideasTotal}</span> contenu{ideasTotal > 1 ? 's' : ''} en attente, pas encore sur les fiches</p>}
         {REGIONS.map((r) => (
           <section key={r.id}>
             <h3>{r.label}</h3>
@@ -235,7 +246,7 @@ function Fiches() {
                 <button key={pid} className={`st-item ${pid === id ? 'is-on' : ''}`} onClick={() => setId(pid)}>
                   <span>{p.shortTitle}</span>
                   <span className="st-item-marks">
-                    {n > 0 && <span className="st-tag st-tag--y" title={`${n} idée${n > 1 ? 's' : ''} en réserve`}>{n}</span>}
+                    {n > 0 && <span className="st-tag st-tag--y" title={`${n} contenu${n > 1 ? 's' : ''} en attente de publication`}>{n}</span>}
                     {dirty(pid) && <i className="st-dot" title="Modifications non publiées" />}
                   </span>
                 </button>
@@ -260,7 +271,7 @@ function Fiches() {
             <button className="st-btn st-btn--ghost st-btn--icon" onClick={() => setShowGh(true)} title="Réglages de publication (clé GitHub)" aria-label="Réglages de publication">
               <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="3" /><path d="M19.4 15a1.7 1.7 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.8-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1.1-1.5 1.7 1.7 0 00-1.8.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.8 1.7 1.7 0 00-1.5-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.5-1.1 1.7 1.7 0 00-.3-1.8l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.8.3H9a1.7 1.7 0 001-1.5V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.8-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.8V9a1.7 1.7 0 001.5 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z" /></svg>
             </button>
-            <button className="st-btn st-btn--primary" disabled={!toPublish.length || pub.phase === 'publishing'} onClick={doPublish}
+            <button className="st-btn st-btn--primary" disabled={!toPublish.length || pub.phase === 'publishing'} onClick={() => doPublish()}
               title={toPublish.length ? 'Enregistre tes modifications sur le site' : 'Aucune modification à publier'}>
               {pub.phase === 'publishing' ? 'Publication…' : toPublish.length ? `Publier${toPublish.length > 1 ? ` (${toPublish.length})` : ''}` : 'Publier'}
             </button>
@@ -299,9 +310,10 @@ function Fiches() {
             <Teaser value={value.teaser} onChange={(v) => set('teaser', v)} />
           </Group>
 
-          {ideasOf(id).length > 0 && (
-            <Group title="Idées en réserve" hint={ideasPending[id] ? `${ideasPending[id]} à trier : pas encore sur la fiche` : 'Toutes triées'}>
+          {(ideasOf(id).length > 0 || ideasPending[id] > 0) && (
+            <Group title="En attente de publication" hint={ideasPending[id] ? `${ideasPending[id]} contenu${ideasPending[id] > 1 ? 's' : ''} pas encore sur la fiche : choisis où le ranger, puis publie-le ou écarte-le` : 'Tout est trié'}>
               <Reserve pid={id} value={value} original={original} onChange={update} />
+              <Pending pid={id} value={{ ...place, ...value }} onChange={(next) => update(pick(next))} onPublish={(next) => publishNow(pick(next))} />
             </Group>
           )}
 
