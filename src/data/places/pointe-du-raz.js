@@ -120,11 +120,14 @@ export default {
   timeline: [
     { year: '1839', text: 'Allumage du phare du Bec du Raz, sur la pointe (aujourd\'hui le sémaphore).' },
     { year: '1887', text: 'Les feux de la pointe s\'éteignent à l\'allumage du phare de la Vieille.' },
+    { year: "1888", text: "Le conseil de Cléden demande au préfet d'interdire aux habitants du littoral de la pointe de brûler le goémon du 1er mai au 1er septembre : la fumée nuirait aux récoltes." },
+    { year: "1904", text: "Inauguration de Notre-Dame des Naufragés, le 3 juillet." },
     { year: '1987', text: 'Décret du 21 décembre : la pointe est classée parmi les sites du Finistère (369 hectares).' },
     { year: '1962', text: 'Construction de la cité commerciale contre le sémaphore.' },
     { year: '1976', text: 'Les 9, 10 et 11 juin, les habitants bloquent les sondages d\'EDF : début de la mobilisation contre le projet de centrale nucléaire de Plogoff.' },
     { year: '1980', text: '16 mars : 50 000 personnes à la pointe pour la fin de l\'enquête publique sur la centrale.' },
     { year: '1981', text: '27 mai : le gouvernement annonce l\'abandon de la centrale de Plogoff.' },
+    { year: "1981", text: "Le groupe Sonerien Du sort l'album Feunteun Aod, qui fait référence à la lutte de Plogoff." },
     { year: '1989', text: 'Lancement de l\'Opération Grand Site, le 22 novembre.' },
     { year: '1997', text: 'Fin des démolitions : la lande reprend ses droits.' },
     { year: '2004', text: 'Label Grand Site de France, le 17 juin.' },
@@ -386,6 +389,8 @@ export default {
     {
       label: "Jacques Cambry, Voyage dans le Finistère, Paris, an VII (1799), t. 2, p. 257-258",
       url: "https://archive.org/details/voyagedanslefini02camb/page/257/mode/1up"
-    }
+    },
+    { label: "Archives du Finistère, Cléden-Cap-Sizun : registre des délibérations du conseil municipal (1885-1929), 9 E-dépôt 3 (transcription Cap-Sizun.com)", url: "https://documents.cap-sizun.com/185-cleden-cap-sizun-registre-des-deliberations-du-conseil-municipal-1885-1929.html" },
+    { label: "Bécédia (Gilles Simon, 2022) : Sonerien Du, 50 ans de festoù-noz (1972-2022)", url: "https://bcd.bzh/becedia/fr/sonerien-du-50-ans-de-festou-noz-1972-2022" },
   ],
 };

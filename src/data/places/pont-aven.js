@@ -72,6 +72,38 @@ export default {
           title: '« Hâtez-vous d\'aller à Pont-Aven »',
           text: "Le poète François Coppée prévenait déjà : « Amateurs de voyages paisibles, hâtez-vous d'aller à Pont-Aven car, avant peu, les peintres et les touristes auront rendu l'endroit inhabitable. »",
         },
+        {
+          title: 'Un dicton moins flatteur',
+          text: "En 1831, Brousmiche cite une version moqueuse du vieux dicton : « Pont-Aven, ville sans renom », avec « autant de moulins que de maisons ». Le chiffre des quatorze moulins n'est pas un recensement : en 1845, on en compte huit.",
+        },
+        {
+          title: 'Le calendrier des perles',
+          text: "Les pêcheurs de mulettes de l'Aven avaient leur dicton : « les perles sont mûres quand les genêts fleurissent et quand l'avoine mûrit ».",
+        },
+        {
+          title: 'Le Talisman du Bois d\'Amour',
+          text: "En octobre 1888, au Bois d'Amour, un petit bois au-dessus de l'Aven, au nord de la ville, Paul Sérusier peint un petit paysage sous la direction de Gauguin. Gauguin lui conseille de prendre le vert le plus vert de sa palette et de peindre l'ombre la plus bleue possible. Le panneau, de 27 centimètres sur 21,5, porte au dos : « Fait en octobre 1888, sous la direction de Gauguin par P. Serusier Pont-Aven ». Rapporté à Paris, il devient l'emblème des nabis sous le nom de Talisman. Il est aujourd'hui au musée d'Orsay.",
+        },
+        {
+          title: 'La Belle Angèle avait un nom',
+          text: "Le modèle de La Belle Angèle, peinte par Gauguin en 1889, est Angélique Marie Satre (1868-1932). Le tableau est aujourd'hui au musée d'Orsay.",
+        },
+        {
+          title: 'Botrel et les Fleurs d\'Ajonc',
+          text: "Le chansonnier Théodore Botrel, l'auteur de La Paimpolaise, s'installe à Pont-Aven en 1905. La même année, il lance la fête des Fleurs d'Ajonc, présentée comme la première fête folklorique bretonne. Elle inspire la fête des Filets bleus de Concarneau. En 1910, il fait bâtir sa maison, Ker-Botrel. Il meurt à Pont-Aven en 1925 et y est enterré. Près du port, sa statue le montre dans une tenue de fantassin.",
+        },
+        {
+          title: 'Le colonel Rémy part pour Londres',
+          text: "Le 17 juin 1942, le chalutier Les Deux Anges quitte Pont-Aven pour l'Angleterre avec à son bord le résistant connu sous le nom de colonel Rémy. Le départ est organisé par des membres de la Confrérie Notre-Dame, conduits par Alphonse Tanguy. Une plaque rappelle cet embarquement.",
+        },
+        {
+          title: 'Xavier Grall à Bossulan',
+          text: "En 1973, le poète Xavier Grall achète une vieille ferme à restaurer à Bossulan. Il y écrit Rires et pleurs de l'Aven. Au bord de la rivière, une promenade et une stèle de granit avec son médaillon lui rendent hommage.",
+        },
+        {
+          title: 'Les Galettes de Pont-Aven, le film',
+          text: "En avril 1975, Joël Séria tourne à Pont-Aven son film Les Galettes de Pont-Aven.",
+        },
       ],
     },
   ],
@@ -82,8 +114,15 @@ export default {
     { year: '1883', text: 'Les débits de boisson doivent fermer à 22 heures.' },
     { year: '1886', text: 'Premier séjour de Paul Gauguin, à la pension Gloanec.' },
     { year: '1888', text: 'Naissance du synthétisme, avec Émile Bernard et Gauguin.' },
+    { year: '1888', text: 'En octobre, Sérusier peint le Talisman au Bois d\'Amour, sous la direction de Gauguin.' },
     { year: 'v. 1890', text: 'Isidore Penven invente la galette de Pont-Aven.' },
     { year: '1895', text: 'Gauguin quitte définitivement la France.' },
+    { year: '1905', text: 'Théodore Botrel s\'installe à Pont-Aven et lance la fête des Fleurs d\'Ajonc.' },
+    { year: '1925', text: 'Mort de Théodore Botrel, enterré à Pont-Aven.' },
+    { year: '1942', text: 'Le 17 juin, le colonel Rémy part pour l\'Angleterre à bord du chalutier Les Deux Anges.' },
+    { year: '1954', text: 'Pont-Aven fusionne avec la commune voisine de Nizon.' },
+    { year: '1973', text: 'Le poète Xavier Grall s\'installe à Bossulan.' },
+    { year: '1975', text: 'Tournage du film Les Galettes de Pont-Aven.' },
     { year: '1985', text: 'Ouverture du musée des beaux-arts.' },
   ],
   archives: [
@@ -164,6 +203,8 @@ export default {
   ],
   sources: [
     { label: 'Wikipédia : Pont-Aven', url: 'https://fr.wikipedia.org/wiki/Pont-Aven' },
+    { label: 'Wikipédia : Le Talisman (Sérusier)', url: 'https://fr.wikipedia.org/wiki/Le_Talisman_(S%C3%A9rusier)' },
+    { label: 'Wikipédia : Festival des Filets bleus (Botrel et la fête des Fleurs d\'Ajonc)', url: 'https://fr.wikipedia.org/wiki/Festival_des_Filets_bleus' },
   ],
   pois: [],
 };

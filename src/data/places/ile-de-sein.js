@@ -126,6 +126,10 @@ export default {
         { title: "Trois écus et des panais frits", text: "Un dicton garde le souvenir de l'offre du duc d'Aiguillon, au XVIIIe siècle, d'installer les Îliens sur le continent : trois écus, une culotte de toile et deux écuelles de soupe aux panais pour les hommes, une paire de bas et de vieux habits pour les femmes. Quelques-uns partirent, puis revinrent, pris par le mal du pays." },
         { title: "La noce sans les mariés", text: "Le décret qui décerne à l'île de Sein la croix de la Libération date du 1er janvier 1946. Mais le jour de la remise de la croix, fin août, la frégate Surprise qui doit amener le général de Gaulle et son épouse reste bloquée à Brest par un violent coup de vent. Drapeaux, fanions à croix de Lorraine et arc de triomphe en casiers attendent, et le repas d'apparat doit être mangé sans eux : les Îliens ont « fait la noce sans les mariés », écrit le journaliste Jean-Pierre Vivet dans Combat. Le Général arrive enfin le 30 août 1946, avec deux jours de retard, sous une pluie battante ; le vin d'honneur est servi à l'Abri du marin." },
         { title: "L'île qui a donné son nom au Cap", text: "Selon l'Office public de la langue bretonne, le nom du Cap Sizun vient sans doute de l'île : Sizun est la forme pleine de Sun, dans Enez-Sun, le nom breton de Sein. En breton, le Cap se dit simplement Ar C'hab, « le cap », et ses habitants sont les Kapiz, les « Capistes » : un homme du Cap est ur C'haper, une femme ur Gapenn. L'origine du mot Sizun reste, elle, incertaine." },
+        { title: "Un moulin à bras dans chaque maison", text: "Jusqu'à la construction du moulin à vent de l'île, vers 1875, chaque maison avait son braou, un moulin à bras. Après la prière du matin, le premier travail de la ménagère était de moudre la farine du pain de la journée. Le levier prenait appui dans une planche du plafond, et les pierres des braou venaient des coffres de pierre du tumulus de l'Efvran, sous la croix de l'île." },
+        { title: "Le maïs, abandonné faute de moulin", text: "En 1825, on essaie de cultiver le maïs sur l'île. La récolte est bonne, mais on y renonce vite : les braou, les moulins à bras, ne pouvaient pas moudre ce grain." },
+        { title: "La meule bavarde", text: "Sur l'île, le mot braou avait aussi un sens figuré. On appelait une femme bavarde eur Vrao, du nom du moulin à bras, comme la meule du dessus qui tourne toujours. Dans le Cap, on le disait d'une fillette qui ne tient pas en place." },
+        { title: "Des cuvettes dans la roche", text: "En 1893, Le Carguet note qu'on creusait encore peu de temps auparavant des cuvettes dans les rochers de l'île, pour recueillir l'eau de pluie, ou le sel laissé par l'évaporation de l'eau de mer." },
       ],
     },
   ],
@@ -356,7 +360,8 @@ export default {
     {
       label: "Anatole Le Braz, La Légende de la mort chez les Bretons armoricains, Paris, Champion, 1902, t. 1, ch. V, « Le bateau-sorcier », p. 175 (éd. 1923, t. 1, p. 207-209)",
       url: "https://archive.org/details/lalgendedelamo01lebruoft/page/207/mode/1up"
-    }
+    },
+    { label: "H. Le Carguet : Meules et molettes préhistoriques, gauloises et romaines trouvées dans le Cap-Sizun, Bulletin de la Société archéologique du Finistère (1893)", url: "https://documents.cap-sizun.com/128-meules-et-molettes-prehistoriques-gauloises-et-romaines-trouvees-dans-le-cap-sizun.html" },
   ],
   pois: [],
 };

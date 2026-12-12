@@ -83,6 +83,7 @@ export default {
       paragraphs: [
         "Le hameau de Saint-Hernot, avec ses maisons du XVIIe siècle, était autrefois un vrai pôle de la commune : en 1874, sa section électorale comptait 2 310 habitants. Il abrite aujourd'hui la Maison des Minéraux, un lieu d'éducation à l'environnement qui présente les roches et les minéraux de Bretagne et de la presqu'île, avec une belle collection de minéraux fluorescents et une partie de la collection réunie par François Le Bail.",
         "Les environs sont riches en vestiges préhistoriques. À 300 mètres au sud du village, un tumulus de 2,50 mètres de haut, fouillé en 1883, contenait trois sépultures, des poteries, une hache en pierre polie et des silex. Entre la pointe de Morgat et celle de Saint-Hernot, Paul du Châtellier décrit en 1873 une enceinte de gros blocs bruts à Montourgard, qu'il juge « probablement unique en France ».",
+        "Le hameau a sa chapelle, dédiée à saint Hernot. Elle a la forme d'une croix latine. Son clocher porte la date de 1689, le pignon du transept nord celle de 1694, et le mur du bras nord l'inscription « 1652. Y.D. ». Elle a été agrandie en 1855 et en 1874 avec les pierres des chapelles de la Palue et de Tromel, puis restaurée de 1969 à 1972. On y voit une statue en bois de saint Hernot. Une fontaine de dévotion l'accompagne.",
       ],
     },
     {
@@ -96,12 +97,19 @@ export default {
         { title: 'Les goélands, auxiliaires de pêche', text: "Avant les sonars, les pêcheurs repéraient les bancs de poissons grâce aux mouettes et aux goélands. En 1905, inquiets de leur raréfaction, patrons et marins alertent le préfet par pétition ; en 1909, un arrêté interdit la chasse des oiseaux marins." },
         { title: 'Le tumulus aux sept dépôts', text: "Au sud de Saint-Norgat, à la pointe de la Chèvre, un tumulus de 25 mètres de diamètre fouillé en 1883 cachait une chambre en pierres sèches couverte d'une table de dolmen, avec sept dépôts d'ossements incinérés posés sur sept dalles." },
         { title: 'La maison du Curé', text: "Près de Montourgard, en 1830, le chevalier de Fréminville décrit une enceinte carrée faite d'un double rang de pierres plantées, que les gens du pays appelaient « la maison du Curé »." },
+        { title: 'Ménez Guen, la Montagne Sacrée', text: "Parmi les lieux anciens du cap, le Conservatoire du littoral cite Ménez Guen, qu'il traduit par « la Montagne Sacrée ». On y célébrait, écrit-il, le printemps, le renouveau de la vie et la fertilité." },
+        { title: "Les améthystes de Porz Kregwenn", text: "Sur le tour du cap, dans l'anse de Porz Kregwenn (Porz-Creguen), des veines d'améthyste, un quartz violet, parcourent les falaises, d'après le Conservatoire du littoral. Ne les prélève pas : le ramassage des roches est interdit." },
+        { title: 'Le pêcheur à casquette', text: "Au nord-est du cap, un rocher appelé Sevellec kozh a la silhouette d'un « pêcheur à casquette ». Il servait de repère aux marins pour la navigation." },
+        { title: 'Les macareux sont partis', text: "Le cap de la Chèvre était autrefois un site de nidification pour les macareux, les pingouins torda et les guillemots de Troïl. Ces oiseaux de mer de la famille des alcidés ne font plus que passer au large." },
+        { title: 'Des minéraux qui brillent', text: "À Saint-Hernot, la Maison des Minéraux possède, selon le Conservatoire du littoral, la plus grande collection de minéraux fluorescents d'Europe : sous une lampe ultraviolette, ces pierres s'illuminent de couleurs vives." },
       ],
     },
   ],
   timeline: [
+    { year: '1689', text: 'Date portée par le clocher de la chapelle Saint-Hernot.' },
     { year: '1873', text: "Paul du Châtellier décrit l'enceinte de Montourgard." },
     { year: '1874', text: 'La section de Saint-Hernot compte 2 310 habitants.' },
+    { year: '1874', text: 'Agrandissement de la chapelle Saint-Hernot avec les pierres des chapelles de la Palue et de Tromel.' },
     { year: '1883', text: 'Fouille du tumulus de Saint-Hernot.' },
     { year: '1909', text: 'Arrêté interdisant la chasse des oiseaux marins.' },
     { year: '1971', text: 'Inauguration du sémaphore du cap de la Chèvre.' },
@@ -178,6 +186,7 @@ export default {
     { label: 'Wikipédia : Crozon', url: 'https://fr.wikipedia.org/wiki/Crozon' },
     { label: 'Wikipédia : Morgat (arches et tunnels de la côte)', url: 'https://fr.wikipedia.org/wiki/Morgat' },
     { label: 'Wikipédia : Surtourisme', url: 'https://fr.wikipedia.org/wiki/Surtourisme' },
+    { label: "Diocèse de Quimper : notice Crozon, églises et chapelles (chapelle Saint-Hernot, L. Gaonac'h)", url: 'https://www.diocese-quimper.fr/wp-content/uploads/2021/01/CROZON.pdf' },
   ],
   pois: [],
 };

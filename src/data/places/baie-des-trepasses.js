@@ -103,6 +103,9 @@ export default {
         { title: "La pêche des Trépassés", text: "Le jour des Morts, après l'office, si le temps le permettait, les barques du Cap sortaient une dernière fois. Ce jour-là, les femmes des pêcheurs montaient à bord et c'étaient elles qui dirigeaient les bateaux et présidaient à la pêche. On appelait cela « Ober poulladic an Anaon », « faire la pêche des Trépassés ». La tradition la tenait pour l'une des plus fructueuses de l'année." },
         { title: "Accueillis à coups de fourche", text: "Le 5 juillet 1793, le Richemont, de Paimpol, chargé de vins pour Brest, perd son convoi et vient se réfugier dans la baie. Armés de fusils, de haches et de fourches, les patriotes de Cléden accourent sur la grève et empêchent l'équipage de débarquer jusqu'à ce que la garde nationale d'Audierne et les gendarmes de Pont-Croix aient vérifié d'où venait le navire." },
         { title: "100 000 personnes contre la centrale", text: "Les 24 et 25 mai 1980, au plus fort de la lutte contre le projet de centrale nucléaire de Plogoff, environ 100 000 personnes se retrouvent pour une gigantesque fête à la baie des Trépassés : c'est la « Pentecôte antinucléaire », le sommet de la mobilisation. Un an plus tard, après l'élection de François Mitterrand, le projet est abandonné." },
+        { title: "Ar Yeun, le vrai nom de l'étang", text: "En breton, l'étang derrière la plage ne s'appelle pas « étang de Laoual ». Selon l'Office public de la langue bretonne, son nom est Ar Yeun, « le marais » : il désigne toute la zone basse entre Cléden-Cap-Sizun et Plogoff, avec son plan d'eau. Laoual est le nom d'un village de Plogoff, et le cadastre de 1836 parlait d'« étang du Loc'h »." },
+        { title: "Des prairies sous l'eau", text: "Le 16 juin 1901, le conseil municipal de Cléden demande que les propriétaires des terrains entre l'étang et la baie soient obligés d'ouvrir un passage vers la mer. Par grandes pluies, l'eau de l'étang n'a pas d'issue et noie les prairies voisines. En 1899, le conseil notait déjà que le chemin du bourg à la baie servait aux habitants à venir chercher les engrais marins." },
+        { title: "Une rivière détournée ?", text: "Pour Hyacinthe Le Carguet, en 1922, la rivière qui suit la vallée centrale du Cap Sizun se jetait autrefois dans la baie des Trépassés. Une colline, entre Kervizinic et Kergaradec, l'aurait ensuite repoussée vers l'est. Depuis, deux courants vont l'un vers l'autre dans le même lit, puis se rejoignent pour se jeter au sud, à l'anse du Loc'h. C'est son explication, pas une étude géologique." },
       ],
     },
   ],
@@ -114,6 +117,7 @@ export default {
     { year: '1968', text: 'Catherine Arley publie son roman La Baie des Trépassés.' },
     { year: '1980', text: '24 et 25 mai : la « Pentecôte antinucléaire » réunit environ 100 000 personnes dans la baie.' },
     { year: '1989', text: 'La baie entre dans l\'Opération Grand Site, avec les pointes du Raz et du Van.' },
+    { year: "1901", text: "Le conseil de Cléden demande un passage pour vider l'étang dans la baie, le 16 juin." },
   ],
   archives: [
     {
@@ -250,7 +254,10 @@ export default {
     {
       label: "Émile Souvestre, Les Derniers Bretons, t. 1, Paris, Charpentier, 1836, « La Cornouaille », § II, p. 116-118",
       url: "https://fr.wikisource.org/wiki/Page:Souvestre_-_Les_Derniers_Bretons_(tome_1),_1836.djvu/168"
-    }
+    },
+    { label: "Office public de la langue bretonne : les noms de lieux de Cléden-Cap-Sizun, Kledenn-ar-C'hab (2009)", url: "https://www.brezhoneg.bzh/include/viewFile.php?idtf=3422&path=d9%2F3422_955_Anviou-lec-h-Kledenn-ar-C-hab.pdf" },
+    { label: "Archives du Finistère, Cléden-Cap-Sizun : registre des délibérations du conseil municipal (1885-1929), 9 E-dépôt 3 (transcription Cap-Sizun.com)", url: "https://documents.cap-sizun.com/185-cleden-cap-sizun-registre-des-deliberations-du-conseil-municipal-1885-1929.html" },
+    { label: "H. Le Carguet : Le Cap Sizun à l'époque néolithique, Bulletin de la Société archéologique du Finistère (1922)", url: "https://documents.cap-sizun.com/161-le-cap-sizun-a-l-epoque-neolithique.html" },
   ],
   pois: [
   ],

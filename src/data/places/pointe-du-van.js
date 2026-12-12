@@ -96,6 +96,8 @@ export default {
         { title: "Les matrones de la fontaine", text: "En arrivant au pardon, les pèlerins commençaient par leurs ablutions à la fontaine. Des matrones leur versaient l'eau à pleine écuelle dans les manches et dans le cou, là où ils avaient mal : saint They était invoqué contre les douleurs et les rhumatismes." },
         { title: "Toute la paroisse sur le chantier", text: "Quand une réparation était décidée, chacun s'y mettait : les charrettes allaient chercher les métaux à Pont-Croix, les bateaux d'Audierne déposaient la chaux et les planches au Vorlen, dans la baie des Trépassés, et l'on abattait les chênes pour la charpente." },
         { title: "Castel-Meur, la cité gauloise brûlée", text: "Sur la même côte de Cléden, l'oppidum de Castel-Meur barre un promontoire au-dessus de la mer. Les fouilles de Paul du Châtellier (1890) y ont compté 95 habitations gauloises détruites par un incendie, et retrouvé une paire de meules encore en place au coin d'une hutte. Le site est classé monument historique depuis 1921." },
+        { title: "Saint They, alias saint Day", text: "En breton, la chapelle s'appelle Chapel Sant-Tei. Selon l'Office public de la langue bretonne, Tei est une forme très ancienne de Dei : on lit Sancti Tuocci vers 1118-1126, puis Sainctey en 1540. Le saint, présenté comme un disciple de saint Guénolé, est connu en Cornouailles britannique sous le nom de saint Day. Il a aussi donné son nom à la commune de Lothey. Pour distinguer cette chapelle de celles de Poullan et de Plouhinec, on dit parfois Sant Tei ar Raz, « saint They du Raz »." },
+        { title: "Des centaines de mégalithes", text: "En 1922, Hyacinthe Le Carguet décrit la falaise nord du Cap Sizun comme une suite de dolmens, de Beuzec jusqu'à la pointe du Van, entre la voie romaine et le bord de la falaise. Beaucoup de grosses pierres avaient fini dans les clôtures des champs. Le groupe le plus important était à Kériolet, près de Trouguer, en Cléden : un seul champ d'une quarantaine d'ares en était couvert. La plupart ont été brisés pour récupérer la pierre." },
       ],
     },
   ],
@@ -208,7 +210,21 @@ export default {
         "label": "Bulletin de la Société archéologique du Finistère, 1903, p. 200-211",
         "url": "https://documents.cap-sizun.com/138-les-chapelles-du-cap-sizun-suite-la-chapelle-de-saint-they-du-raz-de-sein.html"
       }
-    }
+    },
+    {
+      "kind": "Légende",
+      "title": "Men gouiek, la pierre qui sait",
+      "paragraphs": [
+        "À Kériolet, près de Trouguer, se dressait autrefois un grand menhir. On racontait que les premiers Bretons venus d'outre-Manche, arrivés dans le Cap Sizun et à Saint-They, s'étaient arrêtés devant ces pierres sans comprendre qui les avait dressées.",
+        "Après une longue discussion devant le plus haut menhir, l'un d'eux se serait écrié : « Cette pierre seule la sait ! », sous-entendu son histoire. Le menhir y aurait gagné son nom, men gouiek, « la pierre qui sait »."
+      ],
+      "truth": "C'est l'explication du nom proposée par Hyacinthe Le Carguet, pas un fait établi. Il précise que le menhir était déjà détruit en 1922.",
+      "teller": "Hyacinthe Le Carguet (1922)",
+      "source": {
+        "label": "Bulletin de la Société archéologique du Finistère, 1922, p. 99-104",
+        "url": "https://documents.cap-sizun.com/161-le-cap-sizun-a-l-epoque-neolithique.html"
+      }
+    },
   ],
   sources: [
     { label: "Ministère de la Culture, POP : chapelle de Saint-They (PA00089868)", url: 'https://pop.culture.gouv.fr/notice/merimee/PA00089868' },
@@ -221,6 +237,8 @@ export default {
     { label: "Cap Sizun Tourisme : la pointe du Van", url: "https://www.capsizuntourisme.fr/cap-sizun-pointe-du-raz/coups-de-coeur/pointe-du-van" },
     { label: "Inventaire du patrimoine (POP) : chapelle Saint-They", url: "https://pop.culture.gouv.fr/notice/merimee/IA00006147" },
     { label: "Inventaire du patrimoine (POP) : les moulins de Cléden-Cap-Sizun", url: "https://pop.culture.gouv.fr/notice/merimee/IA00005987" },
+    { label: "Office public de la langue bretonne : les noms de lieux de Cléden-Cap-Sizun, Kledenn-ar-C'hab (2009)", url: "https://www.brezhoneg.bzh/include/viewFile.php?idtf=3422&path=d9%2F3422_955_Anviou-lec-h-Kledenn-ar-C-hab.pdf" },
+    { label: "H. Le Carguet : Le Cap Sizun à l'époque néolithique, Bulletin de la Société archéologique du Finistère (1922)", url: "https://documents.cap-sizun.com/161-le-cap-sizun-a-l-epoque-neolithique.html" },
   ],
   pois: [
     { name: 'Chapelle Saint-They', coords: [-4.712046, 48.060158] },

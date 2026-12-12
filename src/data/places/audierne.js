@@ -131,6 +131,8 @@ export default {
         { title: "La morue du raz, jusqu’en Catalogne", text: "Salé puis séché, le poisson du raz partait d'Audierne vers Bordeaux, Bayonne, l'Espagne, le Portugal et jusqu'à Sète. On ne pouvait, écrit Le Carguet, « s'en procurer assez pour satisfaire les Catalans »." },
         { title: "Lézongar, le dernier bastion allemand du Finistère", text: "Sur la rive ouest du Goyen, à Esquibien (aujourd'hui rattaché à Audierne), l'organisation Todt bâtit dès 1942 le bastion de Lézongar : 17 casemates et environ 300 soldats, visités par le maréchal Rommel en février 1944. Le 5 août 1944, les Allemands abandonnent Audierne en minant les quais et se replient sur Lézongar, d'où ils bombardent la ville. Assiégés par 500 à 600 FFI du Cap Sizun, ils tiennent encore après la reddition de Brest et de Crozon, le 18 septembre, et ne se rendent que le 20 septembre 1944, attaqués par des chars américains venus de Brest : Lézongar est le dernier bastion allemand libéré dans le Finistère. Son nom breton, lui, n'a rien de guerrier : Lez, « la cour seigneuriale », suivie du nom d'homme Hogar, qui signifie « aimable » en vieux breton." },
         { title: "Gwaien pour le port, Audierne pour le bourg", text: "Pour l'Office public de la langue bretonne, les deux noms de la ville ne désignaient pas le même lieu : Gwaien, comme la rivière, faisait sans doute référence au port, et Audierne au bourg voisin. Si les toponymistes Albert Deshayes et Bernard Tanguy rattachent Gwaien à un saint breton, l'Office penche plutôt pour un dérivé de gwazh, « ruisseau ». Quant à Audierne, il viendrait du nom germanique Odgern, formé de od, « richesse », et gern, « généreux »." },
+        { title: "Un « trou de nain » sur la colline", text: "En 1884, Hyacinthe Le Carguet raconte qu'un 6 novembre, en défrichant un champ sur la colline de Roz-Criben, au nord du port, des ouvriers ont soulevé une dalle. « C'est un Toul Korrik », un trou de nain, s'écrie le plus âgé, qui en a déjà trouvé à Esquibien. Dessous, un coffre fait de six pierres contenait le squelette d'un enfant, la tête au nord, avec un éclat de silex et des débris de poterie. Le propriétaire du champ a voulu garder la tombe sur place." },
+        { title: "« L'art de plumer la poule sans la faire crier »", text: "Percepteur à Audierne, Hyacinthe Le Carguet a noté en 1907 les dictons du Cap Sizun sur l'impôt. « Qui possède, doit, mais il ne doit que sur ce qu'il a. » On ne doit taxer que « celui qui dort sur son bien », pas « celui qui n'a que la route pour marcher ». Les mauvaises années, le percepteur doit connaître « l'art de plumer la poule, sans la faire crier ». Sinon, on lui répond : « Là où il n'y a rien, le Roy perd ses droits. »" },
       ],
     },
   ],
@@ -295,6 +297,26 @@ export default {
         "url": "https://documents.cap-sizun.com/153-le-cap-sizun-suite-la-morue-du-raz-de-fontenay.html"
       }
     },
+    {
+      "kind": "Dicton",
+      "title": "Saint Rumon ou saint Ronan ?",
+      "paragraphs": [
+        "Dans les anciens actes paroissiaux d'Audierne, le patron de la ville s'appelle saint Rumon, avant de laisser la place à saint Raymond. Dans le Cap Sizun, on confondait souvent Rumon avec Ronan, le saint de Locronan.",
+        "À Plogoff, un dicton disait des anciens habitants : « Plogoniz-Coz, oud a ben a gornog da sant Ronan », « les anciens habitants de Plogoff, à l'ouest de saint Ronan ». Or Locronan est à quinze lieues. Pour Le Carguet, ce saint Ronan est donc celui d'Audierne, où une colline porte le nom de Cornic-Plogon, « le petit coin de Plogoff ».",
+        "Avant de baratter, les ménagères du Cap traçaient une croix sur le bord de la baratte, puis battaient la crème au rythme d'une invocation. Elles promettaient une écuelle de beurre à Notre-Dame de Bon-Voyage, une autre à saint Ronan, et gardaient la troisième pour elles."
+      ],
+      "quote": {
+        "text": "Mar a mefe teir skuellad, me gaso onan d'ar Vech-Vad, ac eun al da sant Ronan, ac an deir d'iu va unan !",
+        "lang": "br",
+        "translation": "« Si j'obtenais trois écuellées, j'en enverrais une à Notre-Dame de Bon-Voyage, une autre à saint Ronan, la troisième serait pour moi seule ! »"
+      },
+      "truth": "Le Carguet note qu'on remplaçait parfois Ronan par Rumen dans l'invocation, même si la rime n'y était plus, pour bien dire que l'offrande allait à l'église d'Audierne. Que Rumon et Ronan soient le même saint reste son hypothèse.",
+      "teller": "Dicton et invocation recueillis dans le Cap Sizun, surtout à Plogoff, par Hyacinthe Le Carguet (1902)",
+      "source": {
+        "label": "Bulletin de la Société archéologique du Finistère, 1902, p. 190-192",
+        "url": "https://documents.cap-sizun.com/136-les-chapelles-du-cap-sizun-suite-saint-rumon-ou-ronan-d-audierne.html"
+      }
+    },
   ],
   sources: [
     { label: "Cap Sizun Tourisme : le Youtar, nouvel itinéraire aménagé", url: "https://www.capsizuntourisme.fr/cap-sizun-pointe-du-raz/activites-de-nature/vive-le-velo/le-youtar-nouvel-itineraire-amenage" },
@@ -311,6 +333,9 @@ export default {
     { label: "Ministère de la Culture, POP : port et môle de Sainte-Evette", url: "https://pop.culture.gouv.fr/notice/merimee/IA29133571" },
     { label: "Ministère de la Culture, POP : présentation de la commune d'Audierne", url: "https://pop.culture.gouv.fr/notice/merimee/IA29002503" },
     { label: "Inventaire du patrimoine de Bretagne : cale et abri du canot de sauvetage SNSM de Sainte-Evette", url: "https://relecture.patrimoine.bzh/dossier/pdf/18d69621-80b2-4753-ba0d-184b92a04bb4/cale-et-abri-du-canot-de-sauvetage-snsm-de-sainte-evette-audierne-esquibien.pdf" },
+    { label: "H. Le Carguet : Les chapelles du Cap-Sizun, saint Rumon ou Ronan d'Audierne, Bulletin de la Société archéologique du Finistère (1902)", url: "https://documents.cap-sizun.com/136-les-chapelles-du-cap-sizun-suite-saint-rumon-ou-ronan-d-audierne.html" },
+    { label: "H. Le Carguet : Découverte d'une sépulture à Roz-Criben, près d'Audierne, Bulletin de la Société archéologique du Finistère (1884)", url: "https://documents.cap-sizun.com/120-decouverte-d-une-sepulture-a-roz-criben-pres-d-audierne.html" },
+    { label: "H. Le Carguet : L'impôt du vingtième à Audierne en 1751, Bulletin de la Société archéologique du Finistère (1907)", url: "https://documents.cap-sizun.com/144-l-impot-du-vingtieme-a-audierne-en-1751.html" },
   ],
   pois: [],
 };

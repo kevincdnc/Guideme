@@ -89,6 +89,8 @@ export default {
           text: "Le phare a été confié au Conservatoire du littoral en 2020. Le projet prévoit un lieu de visite, des gîtes patrimoniaux et des logements pour les ouvriers de passage. On peut y grimper de juin à septembre : 249 marches pour une vue imprenable sur le raz de Sein.",
         },
         { title: "Quatre éclats toutes les 25 secondes", text: "Le feu blanc d'origine du phare actuel lance quatre éclats groupés toutes les 25 secondes, visibles à plus de 27 milles. Le phare est inscrit monument historique depuis le 31 décembre 2015, avec les façades et toitures de ses bâtiments annexes." },
+        { title: "Le phare de Goulenez", text: "Pour le Conservatoire du littoral, le grand phare est le phare de Goulenez, à la pointe ouest de l'île. Le site qu'il gère autour couvre 25 hectares." },
+        { title: "Des façades refaites avec France Relance", text: "Dans le cadre du plan France Relance, les façades du phare et des bâtiments voisins ont été réhabilitées. La partie gîte patrimonial du projet est estimée à 600 000 euros." },
       ],
     },
   ],
@@ -100,6 +102,8 @@ export default {
     { year: '1944', text: 'Les Allemands font sauter le phare, le 4 août.' },
     { year: '1946', text: 'Une pierre du phare offerte au général de Gaulle.' },
     { year: '1952', text: 'Le phare actuel est allumé, le 16 février.' },
+    { year: "2015", text: "Inscription aux monuments historiques, le 31 décembre." },
+    { year: "2020", text: "Le phare est confié au Conservatoire du littoral." },
   ],
   photos: photosOf('phare-sein'),
   practical: [

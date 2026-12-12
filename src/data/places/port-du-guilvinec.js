@@ -101,6 +101,10 @@ export default {
         { title: 'Un chalutier sous le pont', text: "Dans la nuit du 15 au 16 octobre 1987, l'ouragan souffle à plus de 200 km/h. Au port, plusieurs bateaux rompent leurs amarres et vont se jeter contre le pont de Léchiagat ; l'« Athéna » passe même dessous et finit échoué au fond de l'arrière-port. Prévenus, les chalutiers étaient heureusement restés à quai." },
         { title: 'Une flotte qui s\'est réduite', text: "Après le Brexit, un plan d'accompagnement a financé la déconstruction de bateaux de pêche : 47 navires ont été déconstruits dans l'interrégion Nord Atlantique-Manche Ouest. Selon l'administration maritime, ces départs ont pesé en 2023 sur l'activité des criées de Lorient et du sud du Finistère." },
         { title: "Une lotte sur trois", text: "Selon le bilan national de FranceAgriMer pour 2024, seule la criée de Boulogne devance Le Guilvinec en valeur : 44,5 millions d'euros de ventes pour 9 199 tonnes. Pour la lotte, Le Guilvinec est premier, et de loin : 2 834 tonnes sur les 9 261 tonnes vendues dans toutes les halles à marée de France, soit près d'une lotte sur trois." },
+        { title: 'Un canon italien sous la mer', text: "Le 15 juin 1985, les plongeurs du club Ranniked Ar Mor découvrent près du Guilvinec un canon en bronze du XVIe siècle. Il a été fondu à Rimini, en Italie, par les frères Arano. Classé monument historique le 2 mai 2005, il est conservé au sous-sol de la mairie." },
+        { title: 'Les deux phares de l\'enclos', text: "En 1871, deux feux alignés sont construits pour guider les bateaux vers l'entrée du port : la grande tour carrée de Croas Malo et un petit phare carré sur la pointe de Léchiagat. Jugé trop petit, ce dernier est remplacé en 1902 par un phare rond de 7,20 m. Le gardien logeait dans la tour de Croas Malo. En breton, on les appelle An Tour Tan Braz, « le grand phare », et An Tour Tan Bihan, « le petit phare »." },
+        { title: 'Le cimetière des bateaux', text: "Dans la vase de l'arrière-port, le Steir, on voit encore une trentaine de carcasses de bateaux. Ce sont des pinasses de 12 à 15 mètres, construites à la fin des années 1920, et de petits chalutiers en bois construits après 1935." },
+        { title: 'Une mairie de conserveur', text: "En 1920, l'industriel Riom, propriétaire de la conserverie Aubin-Salles, se fait construire une demeure au bord de la grève du port, avec un escalier extérieur en pierre de taille et un jardin. Elle devient l'hôtel de ville en 1956." },
         { title: "Ar Gelveneg, un nom qui résiste", text: "En breton, Le Guilvinec se dit Ar Gelveneg (Kerluinec en 1381). Son sens reste une énigme. Le début serait une forme altérée de kêr, « village, lieu habité ». Pour la suite, l'historien Bernard Tanguy pensait à maeneg, « pierrier », mais l'Office public de la langue bretonne en doute : la forme de 1381 ne colle pas. D'autres pistes, « endroit ligneux » ou « pourvu d'une pointe », ne correspondent pas non plus aux formes anciennes." },
         { title: "Le rocher sous le béton", text: "Dans le port, un rocher s'appelait Maen Krenn, « la pierre arrondie et trapue » (traduit du breton par l'Office public de la langue bretonne). Il est aujourd'hui recouvert de ciment." },
       ],
@@ -111,9 +115,12 @@ export default {
     { year: '1870', text: 'Les premières conserveries de sardines s\'installent sur le port.' },
     { year: '1880', text: 'Le Guilvinec devient une commune, détachée de Plomeur (décret du 6 avril).' },
     { year: '1896', text: 'Tempête du 24 septembre : six chaloupes et 44 hommes disparus.' },
+    { year: '1871', text: 'Deux feux alignés, à Croas Malo et sur la pointe de Léchiagat, marquent l\'entrée du port.' },
+    { year: '1897-1900', text: 'Construction du môle en pierre de taille, avec un quai, des cales et un espace de vente.' },
     { year: '1900', text: 'Le 18 février, Jacques de Thézac ouvre au Guilvinec le premier Abri du marin.' },
     { year: '1902-1903', text: 'La crise sardinière plonge le port dans la misère.' },
     { year: '1919', text: 'Le Guilvinec devient chef-lieu de quartier maritime : les bateaux sont immatriculés GV.' },
+    { year: '1923', text: 'Le phare du musoir, terminé en 1922, est mis en service le 17 mars.' },
     { year: '1926', text: 'Grande grève des ouvrières des conserveries : « Pemp real a vo ».' },
     { year: '1934', text: 'Le port compte 381 bateaux, un record.' },
     { year: '1951', text: 'Un pont relie Le Guilvinec et Léchiagat.' },
@@ -231,6 +238,19 @@ export default {
         url: "https://archive.org/details/voyagedanslefini03camb/page/56/mode/1up"
       }
     },
+    {
+      kind: 'Légende',
+      title: 'Le rocher où naissent les petits Guilvinistes',
+      paragraphs: [
+        "Rue Jules-Guesde, au bord de la mer, la villa Le Corre est bâtie en 1910 près d'un grand rocher. Selon la légende, c'est sous le surplomb de ce rocher que naissent les petits Guilvinistes.",
+      ],
+      truth: "L'office de tourisme rapporte cette légende sans en dire l'origine. Le rocher, lui, est réel : c'est un bloc de granit laissé par l'érosion. La villa appartient à la famille Le Corre, qui descend d'un mareyeur. Celui-ci avait acheté le terrain en 1880 pour y installer un vivier.",
+      teller: "Office de tourisme du Guilvinec, dépliant « Patrimoine » (2014-2015)",
+      source: {
+        label: "Office de tourisme Le Guilvinec, Treffiagat-Léchiagat : dépliant Patrimoine (PDF)",
+        url: 'https://www.leguilvinec.com/userfile/documents/Brochures%20Tourisme/D%C3%A9pliant%20Patrimoine.pdf',
+      },
+    },
   ],
   practical: [
     { icon: 'clock', title: 'Retour de pêche', text: "Du lundi au vendredi, en fin d'après-midi (à partir de 16 h environ). Pas de retour de pêche le week-end. La terrasse d'Haliotika, au-dessus de la criée, est en accès libre." },
@@ -252,6 +272,7 @@ export default {
     { label: "Mairie du Guilvinec : Tranches d'histoire", url: 'https://www.leguilvinec.com/tranches-d-histoire' },
     { label: "Pierre-Jean Berrou : 120 années d'histoire au Guilvinec, faits marquants et grandes dates (mairie du Guilvinec, PDF)", url: 'https://www.leguilvinec.com/userfile/fichier-telechargement/1456412699-Historique-GV-.pdf' },
     { label: 'Les Abris du marin : historique (fondation des abris, fréquentation en 1919)', url: 'https://lesabrisdumarin.fr/index.php/historique/' },
+    { label: "Office de tourisme Le Guilvinec, Treffiagat-Léchiagat : dépliant Patrimoine, 2014-2015 (PDF)", url: 'https://www.leguilvinec.com/userfile/documents/Brochures%20Tourisme/D%C3%A9pliant%20Patrimoine.pdf' },
     { label: 'Infobretagne : Le Guilvinec', url: 'https://www.infobretagne.com/guilvinec.htm' },
     { label: 'Wikipédia : Le Guilvinec', url: 'https://fr.wikipedia.org/wiki/Le_Guilvinec' },
     { label: "FranceAgriMer : données de vente déclarées en halles à marée en 2024 (édition mai 2025, PDF)", url: "https://www.franceagrimer.fr/sites/default/files/2025-06/BIL-MER-VENTES_HAM-A24.pdf" },

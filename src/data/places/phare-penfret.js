@@ -83,6 +83,39 @@ export default {
         "Le phare de Penfret se dresse à l'extrémité nord-est de l'île du même nom, à l'est de l'archipel des Glénan, sur la commune de Fouesnant. C'est une tour pyramidale tronquée, blanche, à lanterne rouge, accolée à une maison, dans l'enceinte d'un ancien fort.",
         "Construit à partir de la fin 1836, il est allumé le 1er octobre 1838. Automatisé le 30 avril 1993, il est télécontrôlé depuis Concarneau. Il est classé monument historique depuis 2017."
       ]
+    },
+    {
+      "id": "histoire",
+      "nav": "Histoire",
+      "title": "Un phare dans un fort",
+      "paragraphs": [
+        "Penfret intéresse très tôt les marins : l'île a des puits d'eau douce et des mouillages abrités. Le phare y est le premier feu des Glénan. Son projet est dressé par l'ingénieur de Kermel et présenté le 17 janvier 1836, puis approuvé par le ministre le 7 septembre 1836. Les travaux sont confiés à l'entreprise Lavaurs. Le granit des moellons vient d'une carrière ouverte sur l'île, et le terrain est cédé gratuitement par son propriétaire.",
+        "Dès 1825, une commission de défense des côtes envisage un fort pour protéger le passage et les mouillages. Il est bâti de 1841 à 1847, autour du phare déjà en service : son enceinte crénelée, entourée de fossés, sert depuis de socle à la tour. En 1880, trois maisons accolées sont construites pour loger les gardiens.",
+        "Le feu a changé plusieurs fois de combustible : huile végétale en 1838, huile minérale vers 1875, vapeur de pétrole, gaz à partir de 1937. En 1951, il passe à l'électricité, produite sur place par un groupe électrogène et une éolienne de 1 800 watts. Des panneaux solaires sont installés en octobre 1992. Depuis 2012, l'association Plein Phare sur Penfret entretient le fort."
+      ]
+    },
+    {
+      "id": "insolite",
+      "nav": "Insolite",
+      "title": "Anecdotes insolites",
+      "anecdotes": [
+        {
+          "title": "Un feu blanc devenu rouge",
+          "text": "En 1838, le phare montre un feu fixe blanc, varié par des éclats toutes les quatre minutes. Le 20 janvier 1899, une nouvelle optique lui donne le feu rouge à un éclat toutes les cinq secondes qu'il a gardé depuis."
+        },
+        {
+          "title": "Le canot des gardiens",
+          "text": "Le 20 décembre 1891, le canot des gardiens du phare de Penfret fait naufrage. Trois hommes se noient : deux marins-pêcheurs et un gardien de phare."
+        },
+        {
+          "title": "Un second feu pour un danger",
+          "text": "Le 18 avril 1938, un feu supplémentaire est ajouté pour signaler un danger dans le secteur dit « en Ero ». Aujourd'hui encore, un feu blanc directionnel éclaire un étroit secteur de 20 degrés."
+        },
+        {
+          "title": "Les trois derniers gardiens",
+          "text": "Le 30 avril 1993, jour de l'automatisation, les trois derniers gardiens quittent le phare : Jean-Claude Amaudru, Serge Coatmeur et Guy Cajean."
+        }
+      ]
     }
   ],
   "timeline": [
@@ -91,12 +124,36 @@ export default {
       "text": "Allumage, le 1er octobre."
     },
     {
+      "year": "1841",
+      "text": "Début de la construction du fort autour du phare, achevé en 1847."
+    },
+    {
+      "year": "1880",
+      "text": "Construction de trois maisons pour les gardiens."
+    },
+    {
+      "year": "1891",
+      "text": "Le canot des gardiens fait naufrage, le 20 décembre : trois noyés."
+    },
+    {
       "year": "1898",
       "text": "Premier brûleur à vapeur de pétrole."
     },
     {
+      "year": "1899",
+      "text": "Nouvelle optique : le feu devient rouge, le 20 janvier."
+    },
+    {
+      "year": "1951",
+      "text": "Électrification, avec un groupe électrogène et une éolienne."
+    },
+    {
       "year": "1993",
       "text": "Automatisation, le 30 avril."
+    },
+    {
+      "year": "2012",
+      "text": "L'association Plein Phare sur Penfret prend en charge l'entretien du fort."
     }
   ],
   "practical": [
@@ -110,6 +167,18 @@ export default {
     {
       "label": "Wikipédia : Phare de Penfret",
       "url": "https://fr.wikipedia.org/wiki/Phare_de_Penfret"
+    },
+    {
+      "label": "POP (Mérimée) : phare et fort de Penfret (PA29000090)",
+      "url": "https://pop.culture.gouv.fr/notice/merimee/PA29000090"
+    },
+    {
+      "label": "POP (Inventaire) : phare de Penfret, établissement de signalisation maritime n° 741/000 (IA56000334)",
+      "url": "https://pop.culture.gouv.fr/notice/merimee/IA56000334"
+    },
+    {
+      "label": "Wikipédia : Archipel des Glénan (naufrage du canot des gardiens, 1891)",
+      "url": "https://fr.wikipedia.org/wiki/Archipel_des_Gl%C3%A9nan"
     }
   ],
   "hero": heroOf('phare-penfret'),

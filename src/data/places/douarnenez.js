@@ -212,6 +212,22 @@ export default {
           text: "Selon l'Office public de la langue bretonne, Tréboul, Treboull en breton, réunit trev, un établissement du haut Moyen Âge, et poull, l'anse. Le Rosmeur, Ar Rozveur, c'est « la grande colline », celle qui borde le port. Ploaré, Ploare, est l'ancienne paroisse (plou) de saint Herle, un saint venu d'outre-Manche dont on ne connaît pas la vie. Quant à la place de l'Enfer, Plasenn an Ifern, l'ancien maire Michel Mazéas y voyait plutôt le nom d'un ruisseau, Ilvern, mal compris.",
         },
         {
+          title: 'Le canot des ouvrières',
+          text: "En 1883, un canot assure la traversée entre Douarnenez et Tréboul. Le 19 novembre, il chavire : dix-sept ouvrières qui rentraient des usines Grivart et Chancerelle meurent, ainsi qu'un jeune homme. Il n'y a que trois rescapés. Le 9 décembre suivant, le pont en construction entre les deux rives s'effondre, et un ouvrier se noie.",
+        },
+        {
+          title: 'Feux de joie contre la senne',
+          text: "Le 21 janvier 1888, un décret interdit les grandes sennes Belot, de très grands filets tournants, à moins de trois milles des côtes et dans toute la baie de Douarnenez. La nouvelle est fêtée en ville : des groupes défilent, on danse sur la place, des maisons sont pavoisées et des feux de joie sont allumés.",
+        },
+        {
+          title: "L'hiver de la variole",
+          text: "Au cours du seul premier trimestre de 1888, une épidémie de variole emporte 228 personnes à Douarnenez.",
+        },
+        {
+          title: "Une usine brûlée à deux mois",
+          text: "Dans la nuit du 15 au 16 août 1877, un violent incendie détruit sur le port l'usine de la compagnie Pereire. Elle n'avait que deux mois.",
+        },
+        {
           title: 'Des cabines avec trappe',
           text: "Les quelque 70 cabines blanches de la plage du Ris sont là depuis les années 1930. Démontables à l'origine, elles l'ont été pendant la guerre. Certaines avaient une trappe donnant directement sur le sable, pratique pour garder quelques bouteilles au frais.",
         },
@@ -228,7 +244,9 @@ export default {
     { year: '1853', text: 'Première conserverie à Tréboul, future Chancerelle.' },
     { year: '1860', text: '300 millions de sardines pêchées.' },
     { year: '1877', text: 'Consécration de l\'église du Sacré-Cœur ; la crique de Pors Comoneuc est comblée.' },
+    { year: '1883', text: "Le 19 novembre, le canot de la traversée vers Tréboul chavire : dix-sept ouvrières meurent." },
     { year: '1884', text: 'Le train arrive à Tréboul.' },
+    { year: '1888', text: 'Le 21 janvier, un décret interdit les grandes sennes dans la baie. La variole fait 228 morts en trois mois.' },
     { year: '1900', text: 'Premier port français de pêche côtière.' },
     { year: '1905', text: 'Les ouvrières obtiennent d\'être payées à l\'heure et non plus au rendement.' },
     { year: '1914', text: 'Inauguration de l\'Abri du marin.' },
@@ -553,6 +571,9 @@ export default {
   ],
   sources: [
     { label: 'Wikipédia : Douarnenez', url: 'https://fr.wikipedia.org/wiki/Douarnenez' },
+    { label: "Saint-Guénolé par les champs et par les grèves : chronologie de l'année 1877 (incendie de l'usine Pereire)", url: 'https://saint-guenole.net/1877-2/' },
+    { label: "Saint-Guénolé par les champs et par les grèves : chronologie de l'année 1883 (naufrage du canot de Tréboul, effondrement du pont)", url: 'https://saint-guenole.net/1883-2/' },
+    { label: "Saint-Guénolé par les champs et par les grèves : chronologie de l'année 1888 (décret sur les sennes, variole à Douarnenez)", url: 'https://saint-guenole.net/1888-2/' },
     { label: 'Ville de Douarnenez : historique de la ville de Douarnenez', url: 'https://www.douarnenez.bzh/historique-de-la-ville-de-douarnenez/' },
     { label: 'Ville de Douarnenez : historique de Douarnenez (texte de Michel Mazéas, 1985)', url: 'https://www.douarnenez.bzh/historique-de-douarnenez/' },
     { label: 'Ville de Douarnenez : le patrimoine de Douarnenez', url: 'https://www.douarnenez.bzh/patrimoine-douarnenez/' },

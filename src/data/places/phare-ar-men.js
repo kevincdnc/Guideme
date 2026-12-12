@@ -119,8 +119,11 @@ export default {
   ],
   timeline: [
     { year: '1859', text: 'Naufrage de la corvette Sané sur la chaussée de Sein.' },
+    { year: "1861", text: "Trois tentatives de débarquement sur le rocher échouent." },
     { year: '1867', text: 'Début des travaux : 8 heures de travail effectif la première année.' },
+    { year: "1867", text: "Le 16 mai, L'Armorique quitte Brest. Le responsable du chantier note : « temps passé sur la roche, 15 minutes »." },
     { year: '1869', text: 'Pose des premières pierres, en mai.' },
+    { year: "1880", text: "Le 12 août, l'ingénieur en chef Fenoux écrit que « cet exploit impossible est réalisé »." },
     { year: '1881', text: 'Mise en service du feu, le 30 août.' },
     { year: '1923', text: 'Incendie dans la cuisine, après 26 jours de tempête.' },
     { year: '1990', text: 'Automatisation et départ des derniers gardiens, le 10 avril.' },

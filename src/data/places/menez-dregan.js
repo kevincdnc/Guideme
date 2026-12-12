@@ -113,6 +113,9 @@ export default {
         { title: "Un dolmen devenu soue à cochons", text: "En 1890, les mégalithes de Poulhan tombent « sous le marteau du maçon ». Au Souc'h, une seule chambre a encore sa table de couverture : appuyée contre une maison, elle sert de soue à porcs." },
         { title: "Huit haches de bronze", text: "En 1905, un cultivateur trouve huit haches plates en bronze à 1 200 mètres au sud du bourg de Plouhinec. Pour comprendre leurs défauts, un fondeur de Quimper en coule de semblables dans des moules secs et dans des moules humides : l'expérience montre qu'elles avaient été coulées dans un moule humide." },
         { title: "Que veut dire Menez Dregan ?", text: "En breton, menez désigne une colline, une hauteur, et sur la côte le plateau de landes qui couronne les falaises. Dregan est plus ancien qu'il n'y paraît : on lit Tregan en 1670. Le nom associe tre(v), un établissement ou un village remontant au haut Moyen Âge, et kann, « blanc, brillant ». L'article breton, sous-entendu à l'oral, a transformé le T en D." },
+        { title: "Pors Poulhan, le port de la mare", text: "En breton, le port voisin s'appelle Porzh Poulc'han. Selon l'Office public de la langue bretonne, porzh veut dire « port » et poull « mare, étendue d'eau ». La suite, écrite Poulcazan dès 1426, reste obscure : peut-être kazh, « le chat », ou kaz, « lieu étroit », sans preuve. Un manoir de Poulhan est cité en 1428." },
+        { title: "Tréouzien, le val de Gouzien", text: "Le moulin de Tréouzien, sur le sentier, porte un nom très ancien : on lit Tnougouzien en 1426. Selon l'Office public de la langue bretonne, il associe tnou, « val », et Gouzien, un vieux nom de personne. Pour les toponymistes Bernard Tanguy et Albert Deshayes, c'est ce même nom qui expliquerait Gwaien, le nom breton d'Audierne et du Goyen." },
+        { title: "Des haches cassées exprès", text: "Dans beaucoup de sépultures néolithiques du Cap Sizun, Le Carguet relève en 1922 un rite : les haches de pierre polie déposées avec les morts étaient neuves, et beaucoup avaient été brisées volontairement contre une paroi du monument, puis leurs morceaux jetés dans la tombe." },
       ],
     },
   ],
@@ -241,6 +244,7 @@ export default {
     { label: "Commune de Plouhinec : visite audio de Menez Dregan", url: "https://www.plouhinec.bzh/visite-audio-menez-dregan/" },
     { label: "INA, L'Ouest en mémoire : fouilles dans une ancienne grotte marine (2001)", url: "https://fresques.ina.fr/ouest-en-memoire/fiche-media/Region00320/fouilles-archeologiques-dans-une-ancienne-grotte-marine.html" },
     { label: "Monuments historiques (POP) : nécropole mégalithique de Plouhinec", url: "https://pop.culture.gouv.fr/notice/merimee/PA00090253" },
+    { label: "H. Le Carguet : Le Cap Sizun à l'époque néolithique, Bulletin de la Société archéologique du Finistère (1922)", url: "https://documents.cap-sizun.com/161-le-cap-sizun-a-l-epoque-neolithique.html" },
   ],
   pois: [],
 };

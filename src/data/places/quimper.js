@@ -101,10 +101,17 @@ export default {
         { title: 'Un bébé du Moyen Âge', text: "En 1998, les fouilles de la place Laënnec, au pied de la cathédrale, mettent au jour un cimetière médiéval. Dans un cercueil d'enfant de la fin du XIIIe siècle, l'argile très pure du sous-sol a conservé le corps d'un bébé de 18 mois, enveloppé dans un linceul de cuir, et jusqu'à son cerveau." },
         { title: 'Le paradis du Frugy', text: "Max Jacob aimait la colline boisée qui domine la ville. Il écrit : « Paradis, Paradis, ce serait sous les arbres du mont Frugy »." },
         { title: 'Kéréon, rue des cordonniers', text: "Kereon est le pluriel breton de kere, le cordonnier (traduit du breton par GuideMe)." },
+        { title: 'Quimper-Corentin chez La Fontaine', text: "Au XVIIe siècle, Jean de La Fontaine situe sa fable « Le Chartier embourbé » « près d'un certain canton de la basse Bretagne, appelé Quimpercorentin ». Il ajoute : « On sait assez que le destin adresse là les gens quand il veut qu'on enrage. Dieu nous préserve du voyage. »" },
+        { title: 'Un mot cousin du gallois', text: "Le nom Kemper apparaît dans les actes à la fin du XIe siècle. Les scribes le traduisent en latin par Confluentia en 1166, et la forme francisée Quimper est attestée dès 1236. Le mot breton kemper, « confluent », a des cousins dans les autres langues celtiques : cymer en gallois, commar en moyen irlandais. Pour les linguistes, il réunit ken, « ensemble », et ber, qui évoque l'eau qui coule (bera, « couler »)." },
+        { title: 'Glazik, le petit bleu', text: "En breton, glazik veut dire « petit bleu ». C'est le surnom traditionnel des Quimpérois et des habitants du pays de Quimper, d'après la couleur de la veste des hommes. Selon une explication courante, ce drap bleu venait de stocks destinés aux uniformes des troupes impériales, vendus sur les marchés de Quimper. Les femmes portaient la coiffe borledenn, qui a fini par leur donner son nom : une borledenn est une femme qui porte cette coiffe." },
+        { title: 'Fils de kemener', text: "Le père de Max Jacob était kemener, un tailleur-brodeur. Avant lui, le grand-père, marchand tailleur rue du Parc, avait présenté dix costumes bretons brodés à l'Exposition universelle de Paris en 1867, où il reçut une médaille d'argent. Jeune poète sans le sou à Paris, Max Jacob s'habillait parfois en costume glazik de son Quimper natal." },
+        { title: 'Le « Max » de Jean Moulin', text: "Entre janvier et juin 1943, Jean Moulin, qui organise la Résistance, prend le pseudonyme de « Max ». D'après le poète Pierre Seghers, c'est en souvenir de Max Jacob, rencontré au début des années 1930 à Quimper et au manoir de Coecilian, chez le poète Saint-Pol-Roux." },
+        { title: 'La crue de la Saint-Corentin', text: "Le 12 décembre 2000, jour de la Saint-Corentin, des pluies de plusieurs jours coïncident avec une forte marée. L'Odet monte à 3,97 mètres dans le centre-ville, la place Terre-au-Duc se retrouve sous deux mètres d'eau et 200 personnes sont évacuées dans la nuit. Il faut une semaine pour que l'eau se retire." },
       ],
     },
   ],
   timeline: [
+    { year: 'fin XIe s.', text: 'Première mention du nom Kemper dans les actes.' },
     { year: '1209', text: 'Guy de Thouars fonde un château à Quimper.' },
     { year: '1263', text: 'Début de la muraille de la ville close, achevée en 1275.' },
     { year: '1344', text: 'Charles de Blois met la ville à sac.' },
@@ -115,6 +122,7 @@ export default {
     { year: '1960', text: 'Kerfeunteun, Ergué-Armel et Penhars rejoignent Quimper.' },
     { year: '1981', text: 'Les Fêtes de Cornouaille deviennent le Festival de Cornouaille.' },
     { year: '1989', text: "Quimper reçoit le label Ville d'art et d'histoire." },
+    { year: '2000', text: "Le 12 décembre, une crue de l'Odet inonde le centre-ville : 200 personnes sont évacuées." },
   ],
   archives: [
     {
@@ -261,6 +269,8 @@ export default {
     { label: 'Infobretagne : les fortifications de Quimper', url: 'https://www.infobretagne.com/quimper-fortifications.htm' },
     { label: 'Wikipédia : Quimper', url: 'https://fr.wikipedia.org/wiki/Quimper' },
     { label: 'Wikipédia : Festival de Cornouaille', url: 'https://fr.wikipedia.org/wiki/Festival_de_Cornouaille' },
+    { label: 'Wikisource : Jean de La Fontaine, « Le Chartier embourbé » (Fables, éd. Barbin)', url: 'https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_(%C3%A9d._Barbin)/2/Le_Chartier_embourb%C3%A9' },
+    { label: 'Wikipédia : Max Jacob (famille, kemener, pseudonyme « Max » de Jean Moulin)', url: 'https://fr.wikipedia.org/wiki/Max_Jacob' },
   ],
   pois: [],
 };

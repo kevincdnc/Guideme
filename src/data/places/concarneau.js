@@ -27,6 +27,13 @@ export default {
   ],
   records: [
     { medal: 'or', scope: 'Bretagne', title: 'Monument préféré des Bretons', text: 'En 2014, devant Carnac et le phare d\'Eckmühl ; 6e en France.' },
+    {
+      medal: 'argent',
+      scope: 'Monde',
+      title: 'La plus ancienne station de biologie marine encore en activité',
+      text: 'Fondée en 1859 par Victor Coste, sur le port.',
+      more: "La station de biologie marine de Concarneau est créée officiellement en 1859 par Victor Coste, professeur au Collège de France. Ses bassins sont en service en 1862. Selon une publication du Collège de France, c'est la plus ancienne station marine du monde encore en activité. Une station plus ancienne avait existé à Ostende, en Belgique, fondée en 1843, mais elle a disparu. Depuis 1972, le Marinarium présente au public la faune et la flore de la région.",
+    },
   ],
   funFact: { title: 'La porte des pendus', text: 'La porte des Larrons doit son nom aux voleurs qu\'on y conduisait en barque jusqu\'au Passage, pour y être pendus. Elle n\'a été rouverte qu\'en 1991.' },
   sections: [
@@ -92,6 +99,34 @@ export default {
           title: 'Le monument préféré des Bretons',
           text: "En 2014, l'émission Le Monument préféré des Français élit la Ville Close premier monument de Bretagne, devant les alignements de Carnac et le phare d'Eckmühl. Elle termine sixième au classement national.",
         },
+        {
+          title: "Konk, l'anse de Cornouaille",
+          text: "Le nom breton de la ville est Konk-Kerne, la forme retenue par l'Office public de la langue bretonne. Konk vient du latin concha, « coquille », et désigne en breton une anse, un abri ou un port. Kerne est le nom breton de la Cornouaille. Les textes donnent Conc en 1279, Conq en 1457, puis Concarneau en 1489.",
+        },
+        {
+          title: 'Les remparts ont failli être vendus',
+          text: "À la fin du XIXe siècle, la Ville Close sert de caserne et de dépôt de munitions. En 1898, une fois la place déclassée, le ministère de la Guerre décide d'en vendre des parties. Le 19 novembre 1898, le conseil municipal proteste, appuyé par une pétition de 263 habitants. Sous la pression des habitants et des artistes, les remparts sont classés monument historique le 27 février 1899.",
+        },
+        {
+          title: 'Un prince portugais en exil',
+          text: "Vers 1582, dom Antoine, prétendant au trône de Portugal, trouve refuge à Concarneau. Des navires espagnols tentent de l'y capturer, mais il s'échappe avec son fils. Il gagne ensuite l'Angleterre, revient en France et meurt à Paris en 1595.",
+        },
+        {
+          title: 'Un vaisseau de 80 canons dans le port',
+          text: "En août 1806, le vaisseau Le Vétéran, commandé par Jérôme Bonaparte, est poursuivi par une escadre anglaise. Un matelot qui connaît la côte, Jean-Marie Furic, le guide entre les rochers jusqu'à la baie de La Forêt. Le navire est ensuite amené dans le port de Concarneau. Furic reçoit la Légion d'honneur en 1849, alors qu'il est déjà mort.",
+        },
+        {
+          title: 'Flaubert au laboratoire',
+          text: "En 1875, Gustave Flaubert séjourne à Concarneau, où il était déjà passé en 1847. Il y retrouve son ami Georges Pouchet, directeur de la station de biologie marine, et le regarde disséquer des animaux marins. C'est là qu'il commence La Légende de saint Julien l'Hospitalier.",
+        },
+        {
+          title: 'La première reine des Filets bleus',
+          text: "La première fête des Filets bleus a lieu le 10 septembre 1905. Le maire, Louis-Marie-Samuel Billette de Villeroche, s'inspire de la fête des Fleurs d'Ajonc que Théodore Botrel vient de lancer à Pont-Aven. La première reine, Pauline Le Bacon, est choisie parmi les ouvrières des conserveries, désignée par ses camarades.",
+        },
+        {
+          title: 'Des thoniers à voile au thon tropical',
+          text: "En 1906, L'Avenir est le premier thonier construit à Concarneau. Les marins achètent aussi de vieux dundees, des voiliers de pêche à deux mâts, à Fécamp ou à Boulogne. Du 17 au 21 septembre 1930, une tempête fait sombrer quatre thoniers de Concarneau : 47 marins disparaissent. Dans les années 1970, la plus grande partie de la flotte française de pêche au thon tropical est concarnoise.",
+        },
       ],
     },
   ],
@@ -100,11 +135,18 @@ export default {
     { year: '1342', text: 'Les Anglais prennent la ville.' },
     { year: '1373', text: 'Olivier Du Guesclin la reprend pour le roi de France.' },
     { year: '1451', text: 'Début de la reconstruction des remparts, achevée en 1476.' },
+    { year: 'v. 1582', text: 'Dom Antoine, prétendant au trône de Portugal, se réfugie à Concarneau.' },
     { year: '1619', text: 'Siège ordonné par Louis XIII.' },
     { year: 'v. 1680', text: 'Vauban fait renforcer les défenses.' },
+    { year: '1806', text: 'Le vaisseau Le Vétéran, de Jérôme Bonaparte, se réfugie à Concarneau.' },
     { year: '1851', text: 'Premières conserveries de sardine et de thon.' },
+    { year: '1859', text: 'Victor Coste fonde la station de biologie marine.' },
+    { year: '1899', text: 'Les remparts, menacés de vente, sont classés monument historique le 27 février.' },
     { year: '1905', text: 'Première fête des Filets Bleus, pour venir en aide aux familles de marins.' },
+    { year: '1906', text: 'L\'Avenir, premier thonier construit à Concarneau.' },
+    { year: '1930', text: 'Une tempête fait sombrer quatre thoniers concarnois, en septembre : 47 marins disparus.' },
     { year: '1961', text: 'Ouverture du musée de la Pêche dans l\'ancien arsenal.' },
+    { year: '1972', text: 'Ouverture du Marinarium, la vitrine de la station de biologie marine.' },
     { year: '2014', text: 'Élue monument préféré de Bretagne.' },
   ],
   archives: [
@@ -149,12 +191,30 @@ export default {
     },
   ],
   videos: [],
+  legends: [
+    {
+      kind: 'Tradition',
+      title: 'La mer qui s\'écarte pour la procession',
+      paragraphs: [
+        "En 1648, le géographe Philippe Briet rapporte une merveille de Concarneau : le jour de la Fête-Dieu, la procession du Saint-Sacrement traverse les grèves, et la mer se retire devant elle.",
+      ],
+      truth: "Pour l'historien Peyron, ce « prodige » s'explique par la géographie : un cordon de sable, praticable à marée basse, reliait sans doute la Ville Close à la terre ferme avant que l'on creuse un fossé et que l'on pose un pont-levis, probablement au XVIe siècle. La procession passait à marée basse, et l'on remarquait seulement qu'elle n'était jamais retardée.",
+      teller: 'Philippe Briet (1648), commenté par l\'historien Peyron',
+      source: { label: 'Infobretagne : Concarneau', url: 'https://www.infobretagne.com/concarneau.htm' },
+    },
+  ],
   practical: [
     { icon: 'hike', title: 'Chemin de ronde', text: 'Près de 800 mètres de chemin de ronde sont accessibles sur les remparts.' },
     { icon: 'book', title: 'Musée de la Pêche', text: "Installé depuis 1961 dans l'ancien arsenal de la rue Vauban, au cœur de la Ville Close." },
   ],
   sources: [
     { label: 'Wikipédia : Ville close de Concarneau', url: 'https://fr.wikipedia.org/wiki/Ville_close_de_Concarneau' },
+    { label: 'Bécédia : Manuelle Aquilina, « Fortifications de Concarneau : la ville close à travers les siècles » (2016)', url: 'https://bcd.bzh/becedia/fr/fortifications-de-concarneau-la-ville-close-a-travers-les-siecles' },
+    { label: 'Yves Le Gal, « 2009 : the Concarneau marine biology laboratory celebrates its 150th anniversary », La lettre du Collège de France, n° 4, 2008-2009', url: 'https://journals.openedition.org/lettre-cdf/779' },
+    { label: 'Infobretagne : Concarneau', url: 'https://www.infobretagne.com/concarneau.htm' },
+    { label: 'Wikipédia : Concarneau (toponymie, pêche, personnalités)', url: 'https://fr.wikipedia.org/wiki/Concarneau' },
+    { label: 'Wikipédia : Station de biologie marine de Concarneau', url: 'https://fr.wikipedia.org/wiki/Station_de_biologie_marine_de_Concarneau' },
+    { label: 'Wikipédia : Festival des Filets bleus', url: 'https://fr.wikipedia.org/wiki/Festival_des_Filets_bleus' },
   ],
   pois: [],
 };
