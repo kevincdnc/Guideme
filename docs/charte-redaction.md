@@ -46,6 +46,11 @@ sonnent pas « texte généré ». Deux registres, à ne pas mélanger :
   havre (hors citation), joyau, écrin, magique (hors citation), témoin de, à couper le souffle,
   il est important de, n'hésite pas à, plonge dans, laisse-toi séduire.
 - Les citations d'époque restent telles quelles, entre guillemets, avec leur auteur.
+- **Pas de limite de longueur pour une histoire qui en vaut la peine.** Phrases courtes ne veut pas
+  dire récit court : une légende riche ou un fait marquant se raconte en entier, sur plusieurs
+  paragraphes. Une longue histoire va en légende (`legends`, repliée derrière « Lire la légende »)
+  ou dans une partie du récit (`sections`). L'anecdote reste un format court (une carte).
+  Seule l'accroche (`teaser`) a une limite.
 
 ## 4. Les mots bretons
 
