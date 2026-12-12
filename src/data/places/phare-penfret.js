@@ -1,6 +1,18 @@
 // Fiche : Phare de Penfret, la sentinelle des Glénan
 import { heroOf, photosOf } from './phares-media.js';
 
+const BASE = (import.meta.env && import.meta.env.BASE_URL) || globalThis.process?.env?.GUIDEME_BASE || '/Guideme/'; // aussi lu par le pré-rendu (Node)
+
+// Photo Unsplash fournie par l'équipe
+const UNSPLASH = [
+  {
+    src: `${BASE}photos/archipel-glenan-penfret-unsplash.webp`,
+    caption: 'Le phare de Penfret, en noir et blanc.',
+    credit: 'Gwendal Bar, Unsplash',
+    page: 'https://unsplash.com/photos/-5PJ03INqos',
+  },
+];
+
 export default {
   "id": "phare-penfret",
   "available": true,
@@ -101,6 +113,6 @@ export default {
     }
   ],
   "hero": heroOf('phare-penfret'),
-  "photos": photosOf('phare-penfret'),
+  "photos": [...photosOf('phare-penfret'), ...UNSPLASH],
   "pois": []
 };
