@@ -1,93 +1,93 @@
 {
  "pointe-du-raz": {
-  "part": 59,
-  "nouveaux": 93,
-  "total": 157
+  "part": 64,
+  "nouveaux": 118,
+  "total": 183
  },
  "baie-des-trepasses": {
-  "part": 61,
-  "nouveaux": 64,
-  "total": 105
+  "part": 65,
+  "nouveaux": 75,
+  "total": 116
  },
  "pointe-du-van": {
-  "part": 72,
-  "nouveaux": 90,
-  "total": 125
+  "part": 75,
+  "nouveaux": 103,
+  "total": 138
  },
  "ile-de-sein": {
-  "part": 61,
-  "nouveaux": 118,
-  "total": 194
+  "part": 63,
+  "nouveaux": 146,
+  "total": 232
  },
  "audierne": {
-  "part": 49,
-  "nouveaux": 96,
-  "total": 197
+  "part": 48,
+  "nouveaux": 105,
+  "total": 218
  },
  "menez-dregan": {
-  "part": 46,
-  "nouveaux": 41,
-  "total": 89
+  "part": 52,
+  "nouveaux": 59,
+  "total": 114
  },
  "pointe-du-millier": {
-  "part": 55,
-  "nouveaux": 54,
-  "total": 99
+  "part": 52,
+  "nouveaux": 57,
+  "total": 109
  },
  "reserve-cap-sizun": {
-  "part": 73,
-  "nouveaux": 66,
-  "total": 91
+  "part": 76,
+  "nouveaux": 80,
+  "total": 105
  },
  "pont-croix": {
-  "part": 46,
-  "nouveaux": 66,
-  "total": 144
+  "part": 45,
+  "nouveaux": 77,
+  "total": 171
  },
  "douarnenez": {
   "part": 46,
-  "nouveaux": 146,
-  "total": 318
+  "nouveaux": 157,
+  "total": 339
  },
  "locronan": {
-  "part": 53,
-  "nouveaux": 129,
-  "total": 242
+  "part": 50,
+  "nouveaux": 151,
+  "total": 301
  },
  "phare-eckmuhl": {
-  "part": 58,
-  "nouveaux": 73,
-  "total": 125
+  "part": 60,
+  "nouveaux": 84,
+  "total": 140
  },
  "concarneau": {
-  "part": 61,
-  "nouveaux": 81,
-  "total": 132
+  "part": 67,
+  "nouveaux": 107,
+  "total": 160
  },
  "pont-aven": {
-  "part": 39,
-  "nouveaux": 37,
-  "total": 96
+  "part": 36,
+  "nouveaux": 45,
+  "total": 125
  },
  "phare-ar-men": {
-  "part": 46,
-  "nouveaux": 36,
-  "total": 78
+  "part": 47,
+  "nouveaux": 42,
+  "total": 89
  },
  "phare-tevennec": {
-  "part": 38,
-  "nouveaux": 25,
-  "total": 66
+  "part": 34,
+  "nouveaux": 28,
+  "total": 83
  },
  "phare-vieille": {
-  "part": 37,
-  "nouveaux": 26,
-  "total": 71
+  "part": 40,
+  "nouveaux": 36,
+  "total": 89
  },
  "phare-sein": {
-  "part": 81,
-  "nouveaux": 47,
-  "total": 58
+  "part": 82,
+  "nouveaux": 50,
+  "total": 61
  },
  "phare-kereon": {
   "part": 42,
@@ -150,9 +150,9 @@
   "total": 20
  },
  "phare-penfret": {
-  "part": 77,
-  "nouveaux": 34,
-  "total": 44
+  "part": 84,
+  "nouveaux": 51,
+  "total": 61
  },
  "phare-kermorvan": {
   "part": 35,
@@ -160,183 +160,183 @@
   "total": 26
  },
  "pointe-de-la-torche": {
-  "part": 54,
-  "nouveaux": 51,
-  "total": 94
+  "part": 61,
+  "nouveaux": 81,
+  "total": 133
  },
  "tronoen": {
-  "part": 44,
-  "nouveaux": 45,
-  "total": 102
+  "part": 48,
+  "nouveaux": 56,
+  "total": 116
  },
  "port-du-guilvinec": {
-  "part": 51,
-  "nouveaux": 77,
-  "total": 151
+  "part": 53,
+  "nouveaux": 94,
+  "total": 177
  },
  "rochers-saint-guenole": {
-  "part": 60,
-  "nouveaux": 98,
-  "total": 162
+  "part": 62,
+  "nouveaux": 108,
+  "total": 173
  },
  "chateau-pont-l-abbe": {
-  "part": 47,
-  "nouveaux": 73,
-  "total": 156
+  "part": 46,
+  "nouveaux": 75,
+  "total": 164
  },
  "languidou": {
-  "part": 40,
-  "nouveaux": 36,
-  "total": 90
+  "part": 42,
+  "nouveaux": 47,
+  "total": 112
  },
  "usine-a-galets-treguennec": {
-  "part": 50,
-  "nouveaux": 54,
-  "total": 108
+  "part": 49,
+  "nouveaux": 59,
+  "total": 121
  },
  "sainte-marine": {
-  "part": 46,
-  "nouveaux": 66,
-  "total": 145
+  "part": 51,
+  "nouveaux": 85,
+  "total": 167
  },
  "quelarn": {
-  "part": 56,
-  "nouveaux": 40,
-  "total": 72
+  "part": 60,
+  "nouveaux": 50,
+  "total": 84
  },
  "ile-tristan": {
   "part": 48,
-  "nouveaux": 73,
-  "total": 151
+  "nouveaux": 83,
+  "total": 172
  },
  "plomarch": {
-  "part": 58,
-  "nouveaux": 87,
-  "total": 151
+  "part": 55,
+  "nouveaux": 88,
+  "total": 161
  },
  "allee-couverte-lesconil": {
-  "part": 54,
-  "nouveaux": 56,
-  "total": 104
+  "part": 53,
+  "nouveaux": 59,
+  "total": 111
  },
  "port-musee": {
   "part": 62,
-  "nouveaux": 94,
-  "total": 152
+  "nouveaux": 99,
+  "total": 159
  },
  "diable-du-juch": {
-  "part": 53,
-  "nouveaux": 87,
-  "total": 163
+  "part": 52,
+  "nouveaux": 88,
+  "total": 168
  },
  "quimper": {
-  "part": 46,
-  "nouveaux": 78,
-  "total": 170
+  "part": 52,
+  "nouveaux": 122,
+  "total": 233
  },
  "cathedrale-quimper": {
-  "part": 61,
-  "nouveaux": 93,
-  "total": 152
+  "part": 59,
+  "nouveaux": 107,
+  "total": 181
  },
  "locmaria-quimper": {
-  "part": 58,
-  "nouveaux": 100,
-  "total": 172
+  "part": 55,
+  "nouveaux": 108,
+  "total": 195
  },
  "menez-hom": {
-  "part": 38,
-  "nouveaux": 76,
-  "total": 201
+  "part": 39,
+  "nouveaux": 92,
+  "total": 234
  },
  "sainte-anne-la-palud": {
-  "part": 44,
-  "nouveaux": 93,
-  "total": 210
+  "part": 47,
+  "nouveaux": 110,
+  "total": 236
  },
  "gorges-du-stangala": {
-  "part": 65,
-  "nouveaux": 67,
-  "total": 103
+  "part": 67,
+  "nouveaux": 80,
+  "total": 120
  },
  "vire-court": {
-  "part": 50,
-  "nouveaux": 55,
-  "total": 109
+  "part": 47,
+  "nouveaux": 64,
+  "total": 136
  },
  "kerdevot": {
   "part": 52,
-  "nouveaux": 90,
-  "total": 173
+  "nouveaux": 100,
+  "total": 193
  },
  "quilinen": {
-  "part": 57,
-  "nouveaux": 58,
-  "total": 102
+  "part": 56,
+  "nouveaux": 65,
+  "total": 117
  },
  "pointe-de-pen-hir": {
-  "part": 31,
-  "nouveaux": 45,
-  "total": 144
+  "part": 32,
+  "nouveaux": 50,
+  "total": 154
  },
  "camaret-tour-vauban": {
-  "part": 29,
-  "nouveaux": 52,
-  "total": 181
+  "part": 33,
+  "nouveaux": 75,
+  "total": 227
  },
  "alignements-lagatjar": {
-  "part": 31,
-  "nouveaux": 38,
-  "total": 124
+  "part": 32,
+  "nouveaux": 43,
+  "total": 136
  },
  "abbaye-landevennec": {
-  "part": 34,
-  "nouveaux": 65,
-  "total": 191
+  "part": 35,
+  "nouveaux": 76,
+  "total": 218
  },
  "grottes-de-morgat": {
-  "part": 41,
-  "nouveaux": 44,
-  "total": 107
+  "part": 40,
+  "nouveaux": 56,
+  "total": 140
  },
  "ile-vierge-crozon": {
-  "part": 39,
-  "nouveaux": 30,
-  "total": 76
+  "part": 43,
+  "nouveaux": 39,
+  "total": 90
  },
  "pointe-de-dinan": {
   "part": 26,
-  "nouveaux": 20,
-  "total": 78
+  "nouveaux": 24,
+  "total": 94
  },
  "huelgoat": {
   "part": 32,
-  "nouveaux": 46,
-  "total": 146
+  "nouveaux": 51,
+  "total": 159
  },
  "mont-saint-michel-de-brasparts": {
-  "part": 33,
-  "nouveaux": 45,
-  "total": 138
+  "part": 37,
+  "nouveaux": 55,
+  "total": 150
  },
  "trevarez": {
-  "part": 33,
-  "nouveaux": 42,
-  "total": 129
+  "part": 32,
+  "nouveaux": 46,
+  "total": 145
  },
  "enclos-pleyben": {
-  "part": 35,
-  "nouveaux": 56,
-  "total": 162
+  "part": 33,
+  "nouveaux": 58,
+  "total": 175
  },
  "archipel-glenan": {
-  "part": 39,
-  "nouveaux": 57,
-  "total": 146
+  "part": 40,
+  "nouveaux": 69,
+  "total": 174
  },
  "quimperle": {
-  "part": 43,
-  "nouveaux": 81,
-  "total": 190
+  "part": 42,
+  "nouveaux": 97,
+  "total": 229
  }
 }
