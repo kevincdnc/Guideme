@@ -4,7 +4,7 @@
 - Faits vérifiés uniquement : ne rien inventer, citer ses sources dans `sources`.
 - **Accroche (`teaser`) de chaque fiche** : toujours la (ré)écrire de façon accrocheuse et
   chaleureuse, en tutoyant le lecteur, avec 2 à 3 phrases courtes qui donnent envie de lire
-  la suite (terminer par une invitation : « Monte à bord », « Suis le sentier »…). Les faits
+  la suite (terminer par une invitation propre au lieu : « Les 198 marches t'attendent »…). Les faits
   cités doivent figurer dans la fiche.
 - **Ton et style des fiches** : suivre `docs/charte-redaction.md` (accroche vivante, histoire factuelle
   sans romancer, phrases simples, mot breton toujours avec son équivalent français). Agent : `redacteur`.
