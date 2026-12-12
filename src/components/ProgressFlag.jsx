@@ -39,7 +39,8 @@ function ProgressOutline({ pct, radius = 8, stroke = 3 }) {
 // Anneaux de la popup : couleurs fixes (fond sombre)
 const PmRing = (props) => <Ring cls="pm-ring" size={64} track="rgba(255,255,255,.12)" arc="#22c55e" {...props} />;
 
-export default function ProgressFlag({ visited, onAccount, onSignIn, onTerritory, onOpenChange, onFocusType, onHoverPays, onTodo, onExplore }) {
+// region : lien de territoire (guideme.bzh/cap-sizun/) : la jauge suit la conquête de ce territoire, avec son drapeau
+export default function ProgressFlag({ region = null, visited, onAccount, onSignIn, onTerritory, onOpenChange, onFocusType, onHoverPays, onTodo, onExplore }) {
   const [open, setOpen] = useState(false);
   // « Voir toutes mes stats » sans compte : la connexion d'abord, puis les stats une fois connecté
   const { status } = useAuth();
@@ -101,7 +102,11 @@ export default function ProgressFlag({ visited, onAccount, onSignIn, onTerritory
   const boxRef = useRef(null);
   const places = PLACES.filter((p) => p.available);
   const done = places.filter((p) => visited.includes(p.id));
-  const pct = places.length ? Math.round((done.length / places.length) * 100) : 0;
+  // jauge de la barre : le Finistère, ou le territoire du lien d'arrivée (la popup garde la vue d'ensemble)
+  const gauge = region ? places.filter((p) => region.ids.includes(p.id)) : places;
+  const gaugeDone = gauge.filter((p) => visited.includes(p.id));
+  const pctAll = places.length ? Math.round((done.length / places.length) * 100) : 0;
+  const pct = gauge.length ? Math.round((gaugeDone.length / gauge.length) * 100) : 0;
   useEffect(() => {
     if (!open) return;
     const close = (e) => { if (boxRef.current?.contains(e.target)) return; if (window.innerWidth < 900 && e.target.closest?.('.map, .map-tools, .zoom-chip')) return; /* mobile : la carte reste jouable */ setOpen(false); };
@@ -110,8 +115,8 @@ export default function ProgressFlag({ visited, onAccount, onSignIn, onTerritory
   }, [open]);
   return (
     <div className="progress" ref={boxRef} {...hoverProgress}>
-      <button className={`progress-btn ${open ? 'is-open' : ''}`} data-track="jauge" onClick={() => { if (pinned.current) { pinned.current = false; setOpen(false); } else { pinned.current = true; setOpen(true); } }} aria-expanded={open} aria-label={`Ta conquête : ${done.length} pépite${done.length > 1 ? 's' : ''} visitée${done.length > 1 ? 's' : ''} sur ${places.length}`}>
-        <img className="progress-flag" src={`${import.meta.env.BASE_URL}territoires/finistere.svg`} alt="" width="28" height="20" />
+      <button className={`progress-btn ${open ? 'is-open' : ''}`} data-track="jauge" onClick={() => { if (pinned.current) { pinned.current = false; setOpen(false); } else { pinned.current = true; setOpen(true); } }} aria-expanded={open} aria-label={`Ta conquête : ${gaugeDone.length} pépite${gaugeDone.length > 1 ? 's' : ''} visitée${gaugeDone.length > 1 ? 's' : ''} sur ${gauge.length}`}>
+        <img className="progress-flag" src={`${import.meta.env.BASE_URL}territoires/${region ? region.id : 'finistere'}.svg`} alt="" width="28" height="20" />
         <ProgressOutline pct={pct} />
         <span className="progress-pct">{pct}<small>%</small></span>
       </button>
@@ -149,7 +154,7 @@ export default function ProgressFlag({ visited, onAccount, onSignIn, onTerritory
             return (
               <div className="pm-game">
                 <div className="pm-hero">
-                  <PmRing pct={pct} size={58} stroke={6}><b>{pct}<small>%</small></b></PmRing>
+                  <PmRing pct={pctAll} size={58} stroke={6}><b>{pctAll}<small>%</small></b></PmRing>
                   <div className="pm-hero-txt">
                     <strong>Ma conquête<br />du bout du monde</strong>
                     <span><b>{done.length}</b> pépite{done.length > 1 ? 's' : ''} visitée{done.length > 1 ? 's' : ''} sur {places.length}</span>
@@ -169,8 +174,8 @@ export default function ProgressFlag({ visited, onAccount, onSignIn, onTerritory
             <strong>Ma conquête du bout du monde</strong>
           </div>
           <div className="progress-bar-row">
-            <div className="progress-bar"><span style={{ width: `${pct}%` }} /></div>
-            <b className="progress-bar-pct">{pct} %</b>
+            <div className="progress-bar"><span style={{ width: `${pctAll}%` }} /></div>
+            <b className="progress-bar-pct">{pctAll} %</b>
           </div>
           <p className="progress-count"><b>{done.length}</b> pépite{done.length > 1 ? 's' : ''} visitée{done.length > 1 ? 's' : ''} sur {places.length}</p>
           </>}

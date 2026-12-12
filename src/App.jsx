@@ -543,7 +543,7 @@ export default function App() {
       {!desktop && !place && (
         <header className="topbar">
           <Brand />
-          <ProgressFlag visited={visited} onSignIn={() => setSignIn('stats')} onAccount={(t = 0) => setAccount(t)} onTerritory={showTerritory} onOpenChange={progressOpen} onTodo={() => changeTag('wanted')} onFocusType={(id) => mapRef.current?.focusType(id)} />
+          <ProgressFlag region={landing} visited={visited} onSignIn={() => setSignIn('stats')} onAccount={(t = 0) => setAccount(t)} onTerritory={showTerritory} onOpenChange={progressOpen} onTodo={() => changeTag('wanted')} onFocusType={(id) => mapRef.current?.focusType(id)} />
           <ProfileMenu onOpen={open} onAccount={(t = 0) => setAccount(t)} />
         </header>
       )}
@@ -581,7 +581,7 @@ export default function App() {
 
       {desktop && (
         <aside className="sidebar">
-          <header className="brand-bar"><Brand /><ProgressFlag visited={visited} onSignIn={() => setSignIn('stats')} onExplore={() => openExplorer()} onAccount={(t = 0) => setAccount(t)} onTerritory={showTerritory} onOpenChange={(o) => o && mapRef.current?.goHome()} onFocusType={(id) => mapRef.current?.focusType(id)} onHoverPays={(r, ids) => mapRef.current?.hoverPays(r?.id, r?.color, ids)} /><ProfileMenu onOpen={open} onAccount={(t = 0) => setAccount(t)} /></header>
+          <header className="brand-bar"><Brand /><ProgressFlag region={landing} visited={visited} onSignIn={() => setSignIn('stats')} onExplore={() => openExplorer()} onAccount={(t = 0) => setAccount(t)} onTerritory={showTerritory} onOpenChange={(o) => o && mapRef.current?.goHome()} onFocusType={(id) => mapRef.current?.focusType(id)} onHoverPays={(r, ids) => mapRef.current?.hoverPays(r?.id, r?.color, ids)} /><ProfileMenu onOpen={open} onAccount={(t = 0) => setAccount(t)} /></header>
           {filtersOpen ? (
             // Panneau de filtres : même composant que la page de filtres mobile (une seule interface)
             <FiltersPage panel tag={tag} zone={zone} types={types} prots={prots} actives={deskActives} count={visible.length}
@@ -685,7 +685,7 @@ export default function App() {
               onExplore={(r) => (explore ? setExplore(null) : openExplorer(r))} />
           </div>
           <button className="bar-btn" data-track="fiche-carte" onClick={() => goMapPlace(place.id)}><Icon name="map" size={17} /> Carte</button>
-          <ProgressFlag visited={visited} onSignIn={() => setSignIn('stats')} onAccount={(t = 0) => setAccount(t)} onExplore={() => openExplorer()} />
+          <ProgressFlag region={landing} visited={visited} onSignIn={() => setSignIn('stats')} onAccount={(t = 0) => setAccount(t)} onExplore={() => openExplorer()} />
           <ProfileMenu onOpen={open} onAccount={(t = 0) => setAccount(t)} />
         </header>
       )}
