@@ -109,6 +109,9 @@ export default {
         { title: 'La meilleure tourbe, sous le mont', text: "Les meilleures tourbes du Yeun étaient celles du Yeun ar Park, sous le mont, et du Yeun Vras : une tourbe noire, mouded-du en breton, tirée de 1,20 à 2 mètres de profondeur. On la transportait jusqu'à la grand-route de Brasparts à Morlaix, près du café Ti Sant-Mikêl, « la maison Saint-Michel ». Là, on la chargeait sur des charrettes, après avoir payé une sorte de péage : prendre une consommation au café." },
         { title: 'Deux chansons pour un mont', text: "Le mont a inspiré la chanson en breton Tuchenn Mikael, l'un des noms bretons du mont, de Youenn Gwernig, et La Montagne de Brasparzh de Gilles Servat, qui raconte une histoire d'amour sur ses hauteurs." },
         { title: 'Le chèque de François Pinault', text: "Après les incendies de 2022, l'homme d'affaires breton François Pinault finance la restauration de la chapelle et du mont, avec ses 70 hectares d'espaces naturels sensibles. Une convention passée avec le conseil départemental du Finistère prévoit 550 000 euros." },
+        { title: "Un feu grand comme Lorient", text: "Les incendies de juillet 2022 commencent l'après-midi du 18, près de la ferme des artisans, au pied du mont. Un second feu part le soir à Brennilis. Les deux se rejoignent : 1 725 hectares brûlent, l'équivalent de la surface de la ville de Lorient. Environ 500 personnes sont évacuées. Jusqu'à 278 pompiers luttent contre les flammes, et trois de leurs véhicules sont détruits. Une quinzaine d'agriculteurs des environs viennent arroser les champs. Une enquête est ouverte : le départ de feu de Brennilis semblait d'origine criminelle." },
+        { title: "Un rempart contre le vent", text: "À partir de 1835, on entasse des pierres autour de la chapelle pour la protéger du vent. Elles étaient encore en place en 1903." },
+        { title: "Le Rocher du Diable foudroyé", text: "Au hameau de Roquinarc'h, à Saint-Rivoal, le village de Fanch Favennec dans la légende de la chapelle, se dresse un menhir surnommé le Rocher du Diable. Il se trouve dans un champ nommé Park ar Roc'h Hir, « le champ de la roche longue ». La foudre l'a en partie détruit en 1956. Il est classé monument historique depuis 1961." },
       ],
     },
   ],
@@ -252,6 +255,27 @@ export default {
       teller: 'Tradition locale',
       source: { label: 'Wikipédia : Mont Saint-Michel de Brasparts', url: 'https://fr.wikipedia.org/wiki/Mont_Saint-Michel_de_Brasparts' },
     },
+    {
+      kind: "Légende",
+      title: "La noce changée en pierres",
+      paragraphs: [
+        "Au pied du mont, une noce paysanne dansait sur le chemin. Le recteur de Brasparts passa, portant l'extrême-onction à un mourant, avec son enfant de chœur. Prise par le démon de la danse, la noce refusa de s'écarter. Le prêtre et l'enfant durent passer à travers la lande et les broussailles.",
+        "Les noceurs furent punis : à la dernière note de la dernière danse, ils furent changés en pierres. On les appelle depuis l'Eured Ven, « la noce de pierre » en breton.",
+      ],
+      truth: "L'Eured Ven est un alignement de 88 petits menhirs de quartzite et de quartz, long d'environ 300 mètres, aux confins du Yeun Elez. Le plus grand mesure 1,80 mètre. Des outils de pierre trouvés en 1978 datent le site du Néolithique, bien avant tout recteur de Brasparts.",
+      teller: "Tradition locale",
+      source: { label: "Wikipédia : Brasparts (la Noce de pierres)", url: "https://fr.wikipedia.org/wiki/Brasparts" },
+    },
+    {
+      kind: "Tradition",
+      title: "Une chapelle pour la fin d’une épidémie",
+      paragraphs: [
+        "Selon la tradition, la chapelle du sommet a été élevée pour remercier saint Michel d'avoir fait cesser une épidémie qui sévissait depuis longtemps dans la contrée.",
+      ],
+      truth: "Aucun document cité ne précise de quelle épidémie il s'agit. Ce qui est sûr : la décision de bâtir est prise en 1672, et la chapelle est consacrée le 29 septembre 1677.",
+      teller: "Tradition rapportée par Wikipédia",
+      source: { label: "Wikipédia : Mont Saint-Michel de Brasparts", url: "https://fr.wikipedia.org/wiki/Mont_Saint-Michel_de_Brasparts" },
+    },
   ],
   practical: [
     { icon: 'car', title: 'Accès', text: "Une petite route part de la D785, entre Brasparts et Morlaix, et monte jusqu'à un parking sous le sommet ; des escaliers mènent ensuite à la chapelle." },
@@ -270,6 +294,8 @@ export default {
     { label: 'Wikipédia : Centrale nucléaire de Brennilis', url: 'https://fr.wikipedia.org/wiki/Centrale_nucl%C3%A9aire_de_Brennilis' },
     { label: 'Wikipédia : Monts d\'Arrée', url: 'https://fr.wikipedia.org/wiki/Monts_d%27Arr%C3%A9e' },
     { label: 'Bécédia : Lena Gourmelen, « Le Yeun Elez vu par Anatole Le Braz »', url: 'https://bcd.bzh/becedia/fr/le-yeun-elez-vu-par-anatole-le-braz' },
+    { label: "Wikipédia : Brasparts (la Noce de pierres)", url: "https://fr.wikipedia.org/wiki/Brasparts" },
+    { label: "Wikipédia : Saint-Rivoal (menhir de Roquinarc’h)", url: "https://fr.wikipedia.org/wiki/Saint-Rivoal" },
   ],
   pois: [
     { name: 'Chapelle Saint-Michel', coords: [-3.94556, 48.35028] },

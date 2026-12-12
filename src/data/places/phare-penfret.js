@@ -114,11 +114,31 @@ export default {
         {
           "title": "Les trois derniers gardiens",
           "text": "Le 30 avril 1993, jour de l'automatisation, les trois derniers gardiens quittent le phare : Jean-Claude Amaudru, Serge Coatmeur et Guy Cajean."
+        },
+        {
+          "title": "Prisonniers des Anglais à Penfret",
+          "text": "Le 25 mai 1809, pendant les guerres contre l'Angleterre, les Anglais capturent un bateau de pêche de Pont-Aven. Son équipage est emmené prisonnier sur l'île de Penfret, alors tenue par eux."
+        },
+        {
+          "title": "Le granit de Penfret pour un autre phare",
+          "text": "En 1894, le journaliste Ardouin-Dumazet débarque à Penfret. À la cale, une grosse embarcation charge des pierres destinées à la construction d'un nouveau phare à Penmarc'h. Le granit de Penfret se débite facilement, et les abords de la cale sont devenus une carrière. Il décrit Penfret comme la plus vaste île du groupe : 1 600 mètres de long sur 500 de large."
+        },
+        {
+          "title": "Des canons contre les sous-marins",
+          "text": "En 1930, le journaliste Jean Courcuff trouve sur Penfret un phare avec ses deux gardiens, et un sémaphore avec un chef guetteur et un guetteur. Pendant la Première Guerre mondiale, raconte-t-il, une batterie destinée à tirer sur les sous-marins avait été installée dans le fort. L'un des gardiens, Louis Quéméré, est le fils du couple Quéméré de l'île aux Moutons : « l'on a la vocation dans la famille », note le journaliste."
+        },
+        {
+          "title": "Un cargo pour le Japon",
+          "text": "Le 18 décembre 1943, le Pietro Orseolo, un cargo italien de 6 344 tonneaux au mouillage dans l'anse du Cabellou, en baie de Concarneau, est attaqué par une vingtaine d'avions anglais. Il transportait des conserves de Concarneau et du matériel pour le Japon : machines-outils, barres d'acier, gazole et même des véhicules blindés. En tentant de s'échapper, il coule au nord de l'île de Penfret."
         }
       ]
     }
   ],
   "timeline": [
+    {
+      "year": "1809",
+      "text": "Des pêcheurs de Pont-Aven sont retenus prisonniers par les Anglais sur l'île."
+    },
     {
       "year": "1838",
       "text": "Allumage, le 1er octobre."
@@ -142,6 +162,10 @@ export default {
     {
       "year": "1899",
       "text": "Nouvelle optique : le feu devient rouge, le 20 janvier."
+    },
+    {
+      "year": "1943",
+      "text": "Le cargo italien Pietro Orseolo coule au nord de l'île, le 18 décembre."
     },
     {
       "year": "1951",
@@ -179,6 +203,14 @@ export default {
     {
       "label": "Wikipédia : Archipel des Glénan (naufrage du canot des gardiens, 1891)",
       "url": "https://fr.wikipedia.org/wiki/Archipel_des_Gl%C3%A9nan"
+    },
+    {
+      "label": "Wikipédia : Pont-Aven (pêcheurs prisonniers à Penfret, 1809)",
+      "url": "https://fr.wikipedia.org/wiki/Pont-Aven"
+    },
+    {
+      "label": "Wikipédia : Concarneau (naufrage du Pietro Orseolo, 1943)",
+      "url": "https://fr.wikipedia.org/wiki/Concarneau"
     }
   ],
   "hero": heroOf('phare-penfret'),
