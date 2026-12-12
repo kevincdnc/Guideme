@@ -616,8 +616,15 @@ function GithubSettings({ value, onSave, onClose }) {
   const [v, setV] = useState(value);
   const [test, setTest] = useState(null);
   const check = async () => {
+    if (!v.token) { setTest({ state: 'err', msg: 'Colle d\'abord ta clé GitHub (github_pat_…) dans le champ ci-dessus.' }); return; }
+    if (!/^(github_pat_|ghp_)/.test(v.token)) { setTest({ state: 'err', msg: 'Ce n\'est pas une clé GitHub : elle doit commencer par github_pat_.' }); return; }
     setTest({ state: 'run' });
-    try { const name = await testAccess(v); setTest({ state: 'ok', msg: `Clé valide : publication possible sur ${name}.` }); onSave(v); } catch (e) { setTest({ state: 'err', msg: e.message }); }
+    try {
+      const name = await testAccess(v);
+      setTest({ state: 'ok', msg: `Clé valide et enregistrée : publication possible sur ${name}.` });
+      onSave(v);
+      setTimeout(onClose, 1500);
+    } catch (e) { setTest({ state: 'err', msg: e.message === 'Failed to fetch' ? 'GitHub ne répond pas : vérifie ta connexion et réessaie.' : e.message }); }
   };
   return (
     <div className="st-modal" role="dialog" aria-modal="true" aria-label="Réglages de publication" onClick={(e) => { if (e.target === e.currentTarget) onClose(); }}>
@@ -638,12 +645,12 @@ function GithubSettings({ value, onSave, onClose }) {
           <label className="st-field"><span>Dépôt</span><input value={v.repo} onChange={(e) => setV({ ...v, repo: e.target.value.trim() })} /></label>
           <label className="st-field"><span>Branche</span><input value={v.branch} onChange={(e) => setV({ ...v, branch: e.target.value.trim() })} /></label>
         </div>
-        <p className="st-modal-note">La clé reste dans cet onglet, le temps de ta session : elle est oubliée à la fermeture de l'onglet et n'est jamais écrite dans le code du site. Garde-la dans ton gestionnaire de mots de passe pour la recoller ; en cas de doute, supprime la clé sur GitHub et crée-en une nouvelle.</p>
+        <p className="st-modal-note">La clé est enregistrée une fois pour toutes dans ce navigateur : plus besoin de la recoller. Elle n'est jamais écrite dans le code du site. Pour l'oublier, clique sur « Effacer la clé » ; en cas de doute, supprime la clé sur GitHub et crée-en une nouvelle.</p>
         {test && <p className={`st-modal-test is-${test.state}`}>{test.state === 'run' ? 'Vérification…' : test.msg}</p>}
         <div className="st-modal-actions">
           {value.token && <button className="st-btn st-btn--ghost" onClick={() => { const n = { ...v, token: '' }; setV(n); onSave(n); setTest(null); }}>Effacer la clé</button>}
           <button className="st-btn st-btn--ghost" onClick={onClose}>Fermer</button>
-          <button className="st-btn st-btn--primary" disabled={!v.token || test?.state === 'run'} onClick={check}>Vérifier et enregistrer</button>
+          <button className="st-btn st-btn--primary" disabled={test?.state === 'run'} onClick={check}>Vérifier et enregistrer</button>
         </div>
       </div>
     </div>

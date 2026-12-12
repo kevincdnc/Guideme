@@ -11,24 +11,26 @@ const HEADER = `// Modifications de fiches publiées depuis l'admin (/admin, bou
 // Les photos ajoutées depuis le Studio sont dans public/photos/studio/ (chemins relatifs « photos/… »).
 `;
 
-// Dépôt et branche : gardés dans ce navigateur. La clé, elle, n'est gardée que le temps de l'onglet
-// (sessionStorage) : le Studio partage l'adresse du site public, une clé qui y resterait en permanence
-// serait exposée à la moindre faille du site.
+// Dépôt, branche et clé : gardés dans ce navigateur (localStorage), pour ne saisir la clé qu'une fois.
+// Choix assumé (un seul administrateur) : la clé doit rester limitée au dépôt Guideme (Contents seulement),
+// pour qu'une éventuelle faille du site public ne puisse rien toucher d'autre.
 const TOKEN_KEY = 'guideme:studio:token';
 export function readSettings() {
   let s = {};
   try { s = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch { /* stockage indisponible */ }
   let token = '';
   try {
-    token = sessionStorage.getItem(TOKEN_KEY) || '';
-    // ancienne version : clé enregistrée en permanence → déplacée dans l'onglet, puis effacée
-    if (s.token) { if (!token) { token = s.token; sessionStorage.setItem(TOKEN_KEY, token); } delete s.token; localStorage.setItem(KEY, JSON.stringify(s)); }
+    token = localStorage.getItem(TOKEN_KEY) || sessionStorage.getItem(TOKEN_KEY) || s.token || '';
+    // anciennes versions (clé dans l'onglet, ou dans les réglages) : rangée à sa place définitive
+    if (token && !localStorage.getItem(TOKEN_KEY)) localStorage.setItem(TOKEN_KEY, token);
+    sessionStorage.removeItem(TOKEN_KEY);
+    if (s.token) { delete s.token; localStorage.setItem(KEY, JSON.stringify(s)); }
   } catch { /* stockage indisponible */ }
   return { repo: 'kevincdnc/Guideme', branch: 'main', ...s, token };
 }
 export function writeSettings({ token, ...s }) {
   try { localStorage.setItem(KEY, JSON.stringify(s)); } catch { /* stockage indisponible */ }
-  try { if (token) sessionStorage.setItem(TOKEN_KEY, token); else sessionStorage.removeItem(TOKEN_KEY); } catch { /* stockage indisponible */ }
+  try { if (token) localStorage.setItem(TOKEN_KEY, token); else localStorage.removeItem(TOKEN_KEY); } catch { /* stockage indisponible */ }
 }
 
 async function gh(s, path, opts = {}) {
@@ -40,11 +42,12 @@ async function gh(s, path, opts = {}) {
     let msg = '';
     try { msg = (await r.json()).message || ''; } catch { /* ignore */ }
     const why = r.status === 401 ? 'clé refusée (expirée ou mal copiée)'
+      : /rate limit/i.test(msg) ? 'GitHub limite le nombre d\'essais : patiente quelques minutes et réessaie'
       : r.status === 403 ? 'cette clé n\'a pas le droit d\'écrire dans le dépôt (permission « Contents : Read and write »)'
         : r.status === 404 ? 'dépôt introuvable avec cette clé (nom du dépôt, ou dépôt non sélectionné dans la clé)'
           : r.status === 409 || r.status === 422 ? 'le dépôt a changé pendant la publication : réessaie'
             : `erreur ${r.status}`;
-    throw new Error(`${why}${msg ? ` — ${msg}` : ''}`);
+    throw new Error(/rate limit/i.test(msg) ? why : `${why}${msg ? ` — ${msg}` : ''}`);
   }
   return r.status === 204 ? null : r.json();
 }
