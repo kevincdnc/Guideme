@@ -117,6 +117,10 @@ export default {
         { title: 'Des artilleurs contre le feu', text: "Dans la nuit du 24 au 25 février 1910, la chapelle Notre-Dame-de-Rocamadour brûle, à Camaret. Les pompiers sont aidés par des soldats de la 2e batterie du 18e bataillon d'artillerie, alors cantonnés à Lagatjar." },
         { title: 'L\'agresseur jugé par les siens', text: "Le soldat allemand qui a attaqué le manoir dans la nuit du 23 au 24 juin 1940 est arrêté par les autorités militaires allemandes. Jugé par un conseil de guerre à Brest, il est condamné à mort et fusillé." },
         { title: 'Des ruines qui gardent la mémoire du poète', text: "En 1990, pour les cinquante ans de la mort de Saint-Pol-Roux, le poète Jean-Pierre Rosnay lui rend hommage dans les ruines du manoir. En janvier 2019, une pétition pour sauver ces ruines réunit près de 4 000 signatures. Chaque été, l'association Des mots dans les nuages fait dire ses poèmes à Camaret." },
+        { title: 'Une file de 1 800 pieds', text: "En 1835 puis en 1844, le chevalier de Fréminville décrit le « monument de Toulinguet » et en dessine un plan sommaire : une file principale longue de 1 800 pieds, soit près de 600 mètres, coupée par deux files perpendiculaires. Il compte 67 pierres, dont deux menhirs de 5 à 6 pieds. Sa description est reprise en 1859 par Édouard Vallin." },
+        { title: 'Le relevé de 1876', text: "En 1876, le Bulletin de la Société archéologique du Finistère décrit, entre la pointe du Toulinguet et celle de Penhir, une file de 41 pierres plantées du nord au sud sur 600 mètres. Deux files de 12 et de 14 pierres la rejoignent à angle droit vers son milieu. À l'est se trouve un dolmen très abîmé, à l'ouest un menhir de 1,80 mètre, et deux autres dolmens près du moulin de Camaret." },
+        { title: 'Lagatjar ou Toulinguet ?', text: "Au XIXe siècle, les auteurs parlent du monument « du Toulinguet ». En 1878, Louis Flagelle le situe encore « à l'ouest de Lagat-Yar », qui est alors le nom du hameau voisin. Aujourd'hui encore, la notice des monuments historiques les nomme « alignements mégalithiques du Toulinguet »." },
+        { title: 'Jusqu\'aux Tas de Pois ?', text: "Pour Le Pontois, qui restaure le site en 1928, la grande file devait relier Lagatjar à des pierres visibles du côté des Tas de Pois. Selon Toudouze, les alignements commençaient au nord, près du quartier du Styvel et des dolmens du moulin de Lannic. D'après l'archéologue Jean Mornand, la grande file aurait alors pu mesurer 1,5 kilomètre. Ce ne sont que des hypothèses." },
       ],
     },
   ],
@@ -289,5 +293,6 @@ export default {
     { label: 'Wikipédia : Alignements de Lagatjar', url: 'https://fr.wikipedia.org/wiki/Alignements_de_Lagatjar' },
     { label: 'Wikipédia : Saint-Pol-Roux', url: 'https://fr.wikipedia.org/wiki/Saint-Pol-Roux' },
     { label: 'Wikipédia : Camaret-sur-Mer', url: 'https://fr.wikipedia.org/wiki/Camaret-sur-Mer' },
+    { label: 'Infobretagne : Camaret-sur-Mer (d\'après le Bulletin de la Société archéologique du Finistère, IV)', url: 'https://www.infobretagne.com/camaret-sur-mer.htm' },
   ],
 };
