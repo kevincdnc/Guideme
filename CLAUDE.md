@@ -6,6 +6,8 @@
   chaleureuse, en tutoyant le lecteur, avec 2 à 3 phrases courtes qui donnent envie de lire
   la suite (terminer par une invitation : « Monte à bord », « Suis le sentier »…). Les faits
   cités doivent figurer dans la fiche.
+- **Ton et style des fiches** : suivre `docs/charte-redaction.md` (accroche vivante, histoire factuelle
+  sans romancer, phrases simples, mot breton toujours avec son équivalent français). Agent : `redacteur`.
 - Photos : uniquement libres de droits (Wikimedia Commons…) avec auteur et licence.
 - **« Ce qui le rend unique » (`records`)** : uniquement des faits vraiment exceptionnels et vérifiés,
   à l'échelle de la France, de l'Europe ou du monde (un « premier », un « seul », un record mesurable).
