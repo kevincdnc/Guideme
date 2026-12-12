@@ -654,5 +654,60 @@ export default {
    }
   ],
   "coverOrdered": true
+ },
+ "pointe-du-van": {
+  "hero": {
+   "src": "photos/studio/pointe-du-van-870f7f5244.webp",
+   "alt": "Capture d’écran 2026-12-12 à 19.21.04",
+   "credit": "Photo fournie par GuideMe.bzh"
+  },
+  "photos": [
+   {
+    "src": "/photos/pointe-du-van-1.webp",
+    "caption": "Le sentier pavé de la pointe du Van dans la lande dorée, au bord des falaises",
+    "credit": "Photo fournie par GuideMe.bzh"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/259_Entre_Saint-They_et_Castelmeur.jpg/1280px-259_Entre_Saint-They_et_Castelmeur.jpg",
+    "caption": "Falaises et mer turquoise entre la chapelle Saint-They et Castelmeur",
+    "credit": "Moreau.henri, CC BY-SA 4.0, Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:259_Entre_Saint-They_et_Castelmeur.jpg"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Aerial_image_of_Pointe_du_Van_%28view_from_the_east%29.jpg/1280px-Aerial_image_of_Pointe_du_Van_%28view_from_the_east%29.jpg",
+    "caption": "La pointe du Van vue du ciel, ses avancées rocheuses et la lande",
+    "credit": "Carsten Steger, CC BY-SA 4.0, Wikimedia Commons"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Chapelle_Saint_They.jpg/1280px-Chapelle_Saint_They.jpg",
+    "caption": "La chapelle Saint-They au bord de la falaise, face au raz de Sein.",
+    "credit": "Berrucomons, CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chapelle_Saint_They.jpg"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/248_Cl%C3%A9den-Cap-Sizun_Chapelle_Saint-They.jpg/1280px-248_Cl%C3%A9den-Cap-Sizun_Chapelle_Saint-They.jpg",
+    "caption": "La chapelle et son enclos.",
+    "credit": "Moreau.henri, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:248_Cl%C3%A9den-Cap-Sizun_Chapelle_Saint-They.jpg"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/251_Cl%C3%A9den-Cap-Sizun_Chapelle_Saint-They.jpg/1280px-251_Cl%C3%A9den-Cap-Sizun_Chapelle_Saint-They.jpg",
+    "caption": "À l'intérieur, une bouée de sauvetage offerte en ex-voto sur un autel latéral.",
+    "credit": "Moreau.henri, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:251_Cl%C3%A9den-Cap-Sizun_Chapelle_Saint-They.jpg"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/BiacheB_PointeVan_DSC7989_DSC7992.jpg/1280px-BiacheB_PointeVan_DSC7989_DSC7992.jpg",
+    "caption": "Le bout de la pointe du Van : une pointe sans vraie pointe.",
+    "credit": "BiacheB, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:BiacheB_PointeVan_DSC7989_DSC7992.jpg"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/PaysBigoud-Pointe-du-Van.jpg/1280px-PaysBigoud-Pointe-du-Van.jpg",
+    "caption": "La pointe du Van, la baie des Trépassés et la chapelle Saint-They.",
+    "credit": "Rundvald, domaine public",
+    "page": "https://commons.wikimedia.org/wiki/File:PaysBigoud-Pointe-du-Van.jpg"
+   }
+  ]
  }
 };
