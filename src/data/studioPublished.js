@@ -1,4 +1,4 @@
-// Modifications de fiches publiées depuis le Studio (/admin, bouton « Publier »).
+// Modifications de fiches publiées depuis l'admin (/admin, bouton « Publier »).
 // Ce fichier est réécrit par le Studio via l'API GitHub : ne pas l'éditer à la main pendant qu'une
 // publication est en cours. Les valeurs ci-dessous remplacent les champs des fiches (src/data/places.js).
 // Les photos ajoutées depuis le Studio sont dans public/photos/studio/ (chemins relatifs « photos/… »).
@@ -357,6 +357,74 @@ export default {
     "caption": "Un îlot rocheux au pied des falaises de la côte nord.",
     "credit": "Moreau.henri, CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:455_Beuzec-Cap-Sizun.jpg"
+   }
+  ],
+  "coverOrdered": true
+ },
+ "menez-hom": {
+  "hero": {
+   "src": "photos/studio/menez-hom-c1931d2730.webp",
+   "alt": "Menez-Hom--23--redi",
+   "credit": "Photo fournie par GuideMe.bzh"
+  },
+  "photos": [
+   {
+    "src": "photos/studio/menez-hom-3605383d9c.webp",
+    "caption": "menez-hom-atlantique-ve-1920",
+    "credit": "Photo fournie par GuideMe.bzh"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/229_M%C3%A9nez-Hom.jpg/1280px-229_M%C3%A9nez-Hom.jpg",
+    "caption": "Le paysage de landes vu du sommet du Menez-Hom, vers Dinéault et Trégarvan",
+    "credit": "Moreau.henri, CC BY-SA 4.0, Wikimedia Commons"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/01_L%27Aulne_et_le_nouveau_pont_de_T%C3%A9r%C3%A9nez_vus_du_sommet_du_M%C3%A9nez-Hom.JPG/1280px-01_L%27Aulne_et_le_nouveau_pont_de_T%C3%A9r%C3%A9nez_vus_du_sommet_du_M%C3%A9nez-Hom.JPG",
+    "caption": "L'Aulne maritime et le pont de Térénez vus du sommet.",
+    "credit": "Moreau.henri, CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:01_L%27Aulne_et_le_nouveau_pont_de_T%C3%A9r%C3%A9nez_vus_du_sommet_du_M%C3%A9nez-Hom.JPG"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/230_M%C3%A9nez-Hom.jpg/1280px-230_M%C3%A9nez-Hom.jpg",
+    "caption": "Ar Bern Mein, « le tas de pierres », à l'est du sommet : la tombe du roi Marc'h selon la légende. Les promeneurs y ont beaucoup empilé de pierres.",
+    "credit": "Moreau.henri, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:230_M%C3%A9nez-Hom.jpg"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Enclos_Yelc%27h.jpg/1280px-Enclos_Yelc%27h.jpg",
+    "caption": "Une partie de l'enclos circulaire du flanc sud du Yelc'h, le petit Menez-Hom, à Saint-Nic.",
+    "credit": "Yann Gwilhoù, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Enclos_Yelc%27h.jpg"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/235_M%C3%A9nez-Hom.jpg/1280px-235_M%C3%A9nez-Hom.jpg",
+    "caption": "Parapentistes sur le flanc ouest ; l'Aulne à l'arrière-plan.",
+    "credit": "Moreau.henri, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:235_M%C3%A9nez-Hom.jpg"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Chapelle_Sainte-Marie-du-M%C3%A9nez-Hom_-_enclos.jpg/1280px-Chapelle_Sainte-Marie-du-M%C3%A9nez-Hom_-_enclos.jpg",
+    "caption": "L'enclos de Sainte-Marie-du-Menez-Hom, à Plomodiern : chapelle, calvaire et arc de triomphe.",
+    "credit": "Gzen92, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chapelle_Sainte-Marie-du-M%C3%A9nez-Hom_-_enclos.jpg"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/05_Sainte-Marie_du_M%C3%A9nez-Hom_La_chapelle_vue_d%27ensemble_du_plac%C3%AEtre.JPG/1280px-05_Sainte-Marie_du_M%C3%A9nez-Hom_La_chapelle_vue_d%27ensemble_du_plac%C3%AEtre.JPG",
+    "caption": "La chapelle Sainte-Marie vue du placître.",
+    "credit": "Moreau.henri, CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:05_Sainte-Marie_du_M%C3%A9nez-Hom_La_chapelle_vue_d%27ensemble_du_plac%C3%AEtre.JPG"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/23_Sainte-Marie_du_M%C3%A9nez-Hom_Plaque_comm%C3%A9morative_r%C3%A9sistance.JPG/1280px-23_Sainte-Marie_du_M%C3%A9nez-Hom_Plaque_comm%C3%A9morative_r%C3%A9sistance.JPG",
+    "caption": "La plaque qui rappelle la cache des aviateurs alliés dans la chapelle, en 1943.",
+    "credit": "Moreau.henri, CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:23_Sainte-Marie_du_M%C3%A9nez-Hom_Plaque_comm%C3%A9morative_r%C3%A9sistance.JPG"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/087_Din%C3%A9ault_Statue_de_divinit%C3%A9_Brigitte.jpg/1280px-087_Din%C3%A9ault_Statue_de_divinit%C3%A9_Brigitte.jpg",
+    "caption": "La déesse du Menez-Hom, photographiée à Dinéault (l'original est au musée de Bretagne, à Rennes).",
+    "credit": "Moreau.henri, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:087_Din%C3%A9ault_Statue_de_divinit%C3%A9_Brigitte.jpg"
    }
   ],
   "coverOrdered": true
