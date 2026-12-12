@@ -93,20 +93,27 @@ export default {
         { title: 'Au milieu des abeilles', text: "Dans ses mémoires, Jean-Marie Déguignet décrit le Stangala comme un « désert sauvagement merveilleux », où il aurait voulu vivre en ermite « au milieu de mes amies les abeilles ». Il ajoute : « c'est encore là que je passe les meilleurs moments de ma vie à regarder les eaux de l'Odet bondir de rocher en rocher »." },
         { title: 'Les rossignols du Stangala', text: "En 1948, des jeunes de Kerfeunteun fondent un cercle de danse bretonne qu'ils appellent Eostiged ar Stangala, « les rossignols du Stangala » en breton. Au milieu des années 1960, ce cercle est le premier à porter la danse bretonne sur une scène de spectacle." },
         { title: 'Stang, vallée ou étang ?', text: "Selon l'article Wikipédia consacré au site, stang est ici une forme courte de stankenn, « vallée encaissée ». Le sens d'« étang », que donnent aussi les dictionnaires, ne vaudrait que dans le Trégor, où le mot est emprunté à l'ancien français estanc." },
+        { title: "Cinq siècles de meunerie", text: "Le moulin de Meilh Poull est connu depuis 1426. Il a tourné jusqu'en 1924, soit pendant cinq siècles. Ergué-Gabéric a compté jusqu'à 17 moulins à eau, sur l'Odet et sur le Jet." },
+        { title: "Du Stangala à Sword Beach", text: "Gwenn-Aël Bolloré, de la famille des papetiers d'Odet, est né à Ergué-Gabéric en 1925. À 17 ans, il vend son cheval et traverse la Manche sur une petite embarcation pour rejoindre la France libre. Il cache son âge et sa forte myopie pour entrer aux commandos Kieffer, et débarque avec eux en Normandie le 6 juin 1944. Après la guerre, il crée un musée océanographique à Odet." },
+        { title: "Une carrière devenue réservoir", text: "Tout près du Stangala, la carrière de gneiss de Kerrous a fourni pendant une cinquantaine d'années des granulats pour les routes. Fermée en 2018, elle sert depuis 2020 de réserve d'eau de 1,2 million de mètres cubes, pompée dans l'Odet. Le site est devenu un lieu de promenade avec un belvédère, et une passerelle sur l'Odet le relie aux sentiers du Stangala." },
+        { title: "Un calvaire sans histoire", text: "Entre Stang Luzigou et Coat Piriou, le chemin du bief asséché passe devant le calvaire de Stang Luzigou. Personne ne sait qui l'a dressé ni pourquoi." },
       ],
     },
   ],
   timeline: [
+    { year: '1426', text: "Première mention du moulin de Meilh Poull." },
     { year: '1822', text: "Début des papeteries Bolloré à Odet, juste en amont des gorges." },
     { year: 'v. 1870', text: 'Jean-Marie Déguignet songe à se retirer en ermite au Stangala.' },
     { year: '1894', text: "Adolphe Paban publie ses premiers poèmes sur le Stangala ; un second recueil suit en 1899." },
     { year: '1896', text: 'Charles Guilloux peint la « Vallée du Stangala, près de Quimper ».' },
     { year: '1921', text: "Max Jacob évoque le Stangala dans « Le Roi de Béotie »." },
+    { year: '1924', text: "Le moulin de Meilh Poull s'arrête." },
     { year: '1928', text: "Un projet de barrage hydroélectrique est déposé, puis refusé." },
     { year: '1929', text: "Le 6 juillet, l'éperon du Griffonès est classé parmi les sites naturels." },
     { year: '1948', text: 'Fondation à Kerfeunteun du cercle Eostiged ar Stangala, « les rossignols du Stangala ».' },
     { year: '1983', text: "La papeterie d'Odet s'arrête définitivement en juillet." },
     { year: '1990', text: 'Le Département du Finistère devient propriétaire du site.' },
+    { year: '2018', text: "Fermeture de la carrière de Kerrous, devenue réserve d'eau en 2020." },
   ],
   archives: [
     {
@@ -196,6 +203,17 @@ export default {
       teller: "Croyances locales rapportées par l'office de tourisme de Quimper Cornouaille et par Unidivers",
       source: { label: 'Unidivers : « Ergué-Gabéric. Découvrez le site du Stangala » (2023)', url: 'https://unidivers.fr/ergue-gaberic-stangala/' },
     },
+    {
+      kind: 'Récit',
+      title: "Le cheval de Meilh Poull et le loup",
+      paragraphs: [
+        "Vers la fin du XIXe siècle, une nuit, le cheval du moulin de Meilh Poull est attaqué par un loup affamé. Il s'adosse à un vieux chêne étêté et fait face au loup toute la nuit.",
+        "Au petit matin, le loup a soif et descend boire à l'Odet. Le cheval en profite pour lui écraser la tête à coups de sabots.",
+      ],
+      truth: "L'histoire est dite « semi-légendaire » : personne n'a vu la scène. Selon le récit, on l'a reconstituée d'après le cadavre du loup et les traces laissées par les deux bêtes. Le moulin de Meilh Poull, lui, a bien existé, de 1426 à 1924.",
+      teller: "Récit d'Ergué-Gabéric, rapporté par Wikipédia",
+      source: { label: "Wikipédia : Ergué-Gabéric (moulins, cheval de Meilh Poull)", url: 'https://fr.wikipedia.org/wiki/Ergu%C3%A9-Gab%C3%A9ric' },
+    },
   ],
   practical: [
     { icon: 'car', title: 'Accès', text: "Le parking du Griffonès, près du village de Lestonan à Ergué-Gabéric, permet de rejoindre à pied l'éperon du Griffonès et son point de vue sur le défilé de l'Odet. D'autres parkings ont été aménagés sur le plateau." },
@@ -216,6 +234,7 @@ export default {
     { label: 'Wikipédia : Stangala (étymologie, géologie, kayak, perles de l\'Odet)', url: 'https://fr.wikipedia.org/wiki/Stangala' },
     { label: "Infobretagne : Ergué-Gabéric, histoire et patrimoine (papeterie d'Odet, manoir de Kerfors, chapelle du Quélennec)", url: 'https://www.infobretagne.com/ergue-gaberic.htm' },
     { label: 'Wikipédia : Eostiged ar Stangala', url: 'https://fr.wikipedia.org/wiki/Eostiged_ar_Stangala' },
+    { label: "Wikipédia : Gwenn-Aël Bolloré", url: 'https://fr.wikipedia.org/wiki/Gwenn-A%C3%ABl_Bollor%C3%A9' },
   ],
   pois: [],
 };
