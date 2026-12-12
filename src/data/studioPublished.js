@@ -557,7 +557,7 @@ export default {
     "page": "https://commons.wikimedia.org/wiki/File:850_Hercule_en_marbre_Plomarch.jpg"
    },
    {
-    "src": "photos/studio/plomarch-98ad9ff189.webp",
+    "src": "/photos/studio/plomarch-98ad9ff189.webp",
     "caption": "282f1287-d05f-46c9-b8d4-19bb0a80b6cf",
     "credit": "Photo fournie par GuideMe.bzh"
    },
@@ -574,7 +574,7 @@ export default {
     "page": "https://commons.wikimedia.org/wiki/File:857_Ustensiles_divers_Plomarch.jpg"
    },
    {
-    "src": "photos/studio/plomarch-b77c7b188a.webp",
+    "src": "/photos/studio/plomarch-b77c7b188a.webp",
     "caption": "luca-bravo-2Ep46vhKT_o-unsplash",
     "credit": "Photo fournie par GuideMe.bzh"
    },
@@ -601,6 +601,56 @@ export default {
     "caption": "La plage du Ris vue depuis le sentier des Plomarc'h.",
     "credit": "Moreau.henri, CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:032_Douarnenez_Plage_du_Ris.JPG"
+   }
+  ],
+  "coverOrdered": true
+ },
+ "pont-croix": {
+  "hero": {
+   "src": "photos/studio/pont-croix-3bf900a589.webp",
+   "alt": "crop-0-0-2000-1333-0-Pont-Croix-2019-J-Luc-4-1",
+   "credit": "Photo fournie par GuideMe.bzh"
+  },
+  "photos": [
+   {
+    "src": "photos/studio/pont-croix-2aae40d851.webp",
+    "caption": "Pont-Croix-8-1024x709",
+    "credit": "Photo fournie par GuideMe.bzh"
+   },
+   {
+    "src": "photos/studio/pont-croix-bdcf5a3fa5.webp",
+    "caption": "pontcroix-rives-du-goyen-et-moulin-alamoureux-1240x600 (1)",
+    "credit": "Photo fournie par GuideMe.bzh"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Exterior_of_Coll%C3%A9giale_Notre-Dame-de-Roscudon_%2803%29.jpg/1280px-Exterior_of_Coll%C3%A9giale_Notre-Dame-de-Roscudon_%2803%29.jpg",
+    "caption": "La flèche de Notre-Dame-de-Roscudon, modèle de celles de la cathédrale de Quimper.",
+    "credit": "Chris06, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Exterior_of_Coll%C3%A9giale_Notre-Dame-de-Roscudon_(03).jpg"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Pont-Croix_rive_gauche_Goyen.jpg/1280px-Pont-Croix_rive_gauche_Goyen.jpg",
+    "caption": "Pont-Croix vu de la rive gauche du Goyen.",
+    "credit": "Moreau.henri, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pont-Croix_rive_gauche_Goyen.jpg"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Pont-Croix_Grande_Rue_Ch%C3%A8re_%281%29.JPG/1280px-Pont-Croix_Grande_Rue_Ch%C3%A8re_%281%29.JPG",
+    "caption": "La Grande rue Chère, pavée, descend vers le Goyen.",
+    "credit": "Ji-Elle, CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pont-Croix_Grande_Rue_Ch%C3%A8re_(1).JPG"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Pont-Croix_Petite_Rue_Ch%C3%A8re.JPG/1280px-Pont-Croix_Petite_Rue_Ch%C3%A8re.JPG",
+    "caption": "La Petite rue Chère et ses marches pavées.",
+    "credit": "Ji-Elle, CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pont-Croix_Petite_Rue_Ch%C3%A8re.JPG"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Pont-Croix_-_petit_s%C3%A9minaire_01.jpg/1280px-Pont-Croix_-_petit_s%C3%A9minaire_01.jpg",
+    "caption": "Le petit séminaire, rénové et inauguré en 2024.",
+    "credit": "Fab5669, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pont-Croix_-_petit_s%C3%A9minaire_01.jpg"
    }
   ],
   "coverOrdered": true
