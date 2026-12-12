@@ -479,5 +479,68 @@ export default {
    }
   ],
   "coverOrdered": true
+ },
+ "diable-du-juch": {
+  "hero": {
+   "src": "photos/studio/diable-du-juch-673353a8ef.webp",
+   "alt": "diable du juch",
+   "credit": "Photo fournie par GuideMe.bzh"
+  },
+  "photos": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Le_Juch_-_%C3%A9glise_Notre-Dame-et-Saint-Maudez_15.jpg/1280px-Le_Juch_-_%C3%A9glise_Notre-Dame-et-Saint-Maudez_15.jpg",
+    "caption": "La façade sud de l'église Notre-Dame du Juch, avec son clocher à balustrades et son porche",
+    "credit": "Fab5669, CC BY-SA 4.0, Wikimedia Commons"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/261_Le_Juch_Eglise_paroissiale.jpg/1280px-261_Le_Juch_Eglise_paroissiale.jpg",
+    "caption": "Le diable du Juch, terrassé par saint Michel.",
+    "credit": "Moreau.henri, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:261_Le_Juch_Eglise_paroissiale.jpg"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/257_Le_Juch_Eglise_paroissiale.jpg/1280px-257_Le_Juch_Eglise_paroissiale.jpg",
+    "caption": "La nef, haute et sombre, sous sa voûte lambrissée.",
+    "credit": "Moreau.henri, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:257_Le_Juch_Eglise_paroissiale.jpg"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/266_Le_Juch_Eglise_paroissiale.jpg/1280px-266_Le_Juch_Eglise_paroissiale.jpg",
+    "caption": "Notre-Dame du Juch, entourée des ex-votos des fidèles.",
+    "credit": "Moreau.henri, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:266_Le_Juch_Eglise_paroissiale.jpg"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/269_Le_Juch_Eglise_paroissiale.jpg/1280px-269_Le_Juch_Eglise_paroissiale.jpg",
+    "caption": "La banderole qui rappelle le don des guérisons reçu par le père Maunoir en 1642.",
+    "credit": "Moreau.henri, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:269_Le_Juch_Eglise_paroissiale.jpg"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Le_Juch_-_%C3%A9glise_Notre-Dame-et-Saint-Maudez_12.jpg/1280px-Le_Juch_-_%C3%A9glise_Notre-Dame-et-Saint-Maudez_12.jpg",
+    "caption": "Le porche sud, la partie la plus ancienne de l'église.",
+    "credit": "Fab5669, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Le_Juch_-_%C3%A9glise_Notre-Dame-et-Saint-Maudez_12.jpg"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Le_Juch_-_%C3%A9glise_Notre-Dame-et-Saint-Maudez_18.jpg/1280px-Le_Juch_-_%C3%A9glise_Notre-Dame-et-Saint-Maudez_18.jpg",
+    "caption": "Le chevet à pans coupés, daté de 1668.",
+    "credit": "Fab5669, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Le_Juch_-_%C3%A9glise_Notre-Dame-et-Saint-Maudez_18.jpg"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Le_Juch_-_statue_du_baron_du_Juch.jpg/1280px-Le_Juch_-_statue_du_baron_du_Juch.jpg",
+    "caption": "La statue équestre du baron du Juch, par Hervé Goaer (1952).",
+    "credit": "Fab5669, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Le_Juch_-_statue_du_baron_du_Juch.jpg"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Pardon_du_JUCH_%28Finist%C3%A8re%29_%2851553825584%29.jpg/1280px-Pardon_du_JUCH_%28Finist%C3%A8re%29_%2851553825584%29.jpg",
+    "caption": "Au pardon du Juch, les fidèles passent sous les reliques.",
+    "credit": "Claude Lacourarie, CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pardon_du_JUCH_(Finist%C3%A8re)_(51553825584).jpg"
+   }
+  ],
+  "coverOrdered": true
  }
 };
