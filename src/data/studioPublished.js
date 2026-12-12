@@ -488,11 +488,6 @@ export default {
   },
   "photos": [
    {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Le_Juch_-_%C3%A9glise_Notre-Dame-et-Saint-Maudez_15.jpg/1280px-Le_Juch_-_%C3%A9glise_Notre-Dame-et-Saint-Maudez_15.jpg",
-    "caption": "La façade sud de l'église Notre-Dame du Juch, avec son clocher à balustrades et son porche",
-    "credit": "Fab5669, CC BY-SA 4.0, Wikimedia Commons"
-   },
-   {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/261_Le_Juch_Eglise_paroissiale.jpg/1280px-261_Le_Juch_Eglise_paroissiale.jpg",
     "caption": "Le diable du Juch, terrassé par saint Michel.",
     "credit": "Moreau.henri, CC BY-SA 4.0",
@@ -503,6 +498,16 @@ export default {
     "caption": "La nef, haute et sombre, sous sa voûte lambrissée.",
     "credit": "Moreau.henri, CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:257_Le_Juch_Eglise_paroissiale.jpg"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Le_Juch_-_%C3%A9glise_Notre-Dame-et-Saint-Maudez_15.jpg/1280px-Le_Juch_-_%C3%A9glise_Notre-Dame-et-Saint-Maudez_15.jpg",
+    "caption": "La façade sud de l'église Notre-Dame du Juch, avec son clocher à balustrades et son porche",
+    "credit": "Fab5669, CC BY-SA 4.0, Wikimedia Commons"
+   },
+   {
+    "src": "/photos/studio/diable-du-juch-673353a8ef.webp",
+    "caption": "diable du juch",
+    "credit": "Photo fournie par GuideMe.bzh"
    },
    {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/266_Le_Juch_Eglise_paroissiale.jpg/1280px-266_Le_Juch_Eglise_paroissiale.jpg",
