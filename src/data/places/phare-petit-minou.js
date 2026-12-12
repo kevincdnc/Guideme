@@ -1,6 +1,31 @@
 // Fiche : Phare du Petit Minou, le gardien du goulet
 import { heroOf, photosOf } from './phares-media.js';
 
+const BASE = (import.meta.env && import.meta.env.BASE_URL) || globalThis.process?.env?.GUIDEME_BASE || '/Guideme/'; // aussi lu par le pré-rendu (Node)
+const LOCAL = (f) => `${BASE}photos/${f}`;
+
+// Photos Unsplash fournies par l'équipe
+const UNSPLASH = [
+  {
+    src: LOCAL('phare-petit-minou-unsplash-1.webp'),
+    caption: "Le phare du Petit Minou à l'entrée du goulet de Brest.",
+    credit: 'Maurice Nguyen, Unsplash',
+    page: 'https://unsplash.com/photos/BPa8YUAopts',
+  },
+  {
+    src: LOCAL('phare-petit-minou-unsplash-2.webp'),
+    caption: 'Le phare et sa passerelle de pierre au-dessus des rochers.',
+    credit: 'Le Sixième Rêve, Unsplash',
+    page: 'https://unsplash.com/photos/ME1CMoX5SAM',
+  },
+  {
+    src: LOCAL('phare-petit-minou-unsplash-3.webp'),
+    caption: 'Le Petit Minou au coucher du soleil.',
+    credit: 'Roberto Gualini, Unsplash',
+    page: 'https://unsplash.com/photos/sJmOCY6MOMw',
+  },
+];
+
 export default {
   "id": "phare-petit-minou",
   "available": true,
@@ -132,6 +157,6 @@ export default {
     }
   ],
   "hero": heroOf('phare-petit-minou'),
-  "photos": photosOf('phare-petit-minou'),
+  "photos": [...photosOf('phare-petit-minou'), ...UNSPLASH],
   "pois": []
 };

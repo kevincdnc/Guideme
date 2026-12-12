@@ -1,6 +1,9 @@
 // Fiche : Baie des Trépassés
 import { C } from './media.js';
 
+const BASE = (import.meta.env && import.meta.env.BASE_URL) || globalThis.process?.env?.GUIDEME_BASE || '/Guideme/'; // aussi lu par le pré-rendu (Node)
+const LOCAL = (f) => `${BASE}photos/${f}`;
+
 export default {
   id: 'baie-des-trepasses',
   available: true,
@@ -129,6 +132,12 @@ export default {
     },
   ],
   photos: [
+    {
+      src: LOCAL('baie-des-trepasses-unsplash-1.webp'),
+      caption: "L'hôtel de la Baie des Trépassés, seul face à la plage.",
+      credit: 'Gilles Boutault, Unsplash',
+      page: 'https://unsplash.com/photos/noSkAMqCnl4',
+    },
     {
       src: `${C}/thumb/f/f7/038_Baie_des_Tr%C3%A9pass%C3%A9s_et_l%27%C3%A9tang_de_Laoual.JPG/1280px-038_Baie_des_Tr%C3%A9pass%C3%A9s_et_l%27%C3%A9tang_de_Laoual.JPG`,
       caption: 'La baie et l\'étang de Laoual, la pointe du Van à l\'arrière-plan.',

@@ -7,6 +7,9 @@
 // Les Glénans) comme base de départ. Le site de l'INPN (inpn.mnhn.fr) n'a pas pu être consulté (accès refusé).
 import { C } from './media.js';
 
+const BASE = (import.meta.env && import.meta.env.BASE_URL) || globalThis.process?.env?.GUIDEME_BASE || '/Guideme/'; // aussi lu par le pré-rendu (Node)
+const LOCAL = (f) => `${BASE}photos/${f}`;
+
 export default {
   id: 'archipel-glenan',
   available: true,
@@ -176,6 +179,12 @@ export default {
     },
   ],
   photos: [
+    {
+      src: LOCAL('archipel-glenan-penfret-unsplash.webp'),
+      caption: 'Le phare de Penfret, en noir et blanc.',
+      credit: 'Gwendal Bar, Unsplash',
+      page: 'https://unsplash.com/photos/-5PJ03INqos',
+    },
     {
       src: `${C}/thumb/f/f3/2002_Saint-Nicholas_view_from_%C3%8Ele_de_Bananec_%281%29.jpg/1280px-2002_Saint-Nicholas_view_from_%C3%8Ele_de_Bananec_%281%29.jpg`,
       caption: "L'île Saint-Nicolas et sa plage, vues de l'île de Bananec.",

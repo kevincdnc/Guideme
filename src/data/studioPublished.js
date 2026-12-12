@@ -296,6 +296,12 @@ export default {
     "caption": "La « barque » de saint Conogan : huit mètres de granit, une vingtaine de tonnes.",
     "credit": "Raphodon, CC BY-SA 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Barque_de_St_Conogan.JPG"
+   },
+   {
+    "src": "photos/pointe-du-millier-unsplash-1.webp",
+    "caption": "La maison-phare du Millier posée sur la pointe, face à la baie de Douarnenez.",
+    "credit": "Juliann Hervio, Unsplash",
+    "page": "https://unsplash.com/photos/5tFtphCFcvE"
    }
   ],
   "coverOrdered": true
