@@ -8,6 +8,7 @@ import { TerritoryFlag, preloadFlags } from './Territory.jsx';
 import { Logo, PROT_GROUPS, protKeysOf } from './Protections.jsx';
 import { PLACES, TAGS, GRANDS_PAYS } from '../data/placesLight.js';
 import { prefs, setPref, setApp, when, auth } from '../state/index.js';
+import { ZONE_SUBJECT } from '../lib/listLabels.js';
 
 const BASE = import.meta.env.BASE_URL;
 export const MAX_FILTERS = 6;
@@ -49,8 +50,11 @@ export function useWelcome(enabled) {
 const STEPS = [['explore', 'Explore', 'Les pépites'], ['devoile', 'Dévoile leurs secrets', 'Histoires & Légendes', 'Dévoile', 'Leurs secrets'], ['coche', 'Coche', 'Tes visites']];
 const Alt = ({ d, m }) => (m ? <><span className="wl-only-d">{d}</span><span className="wl-only-m">{m}</span></> : d);
 
-export function Welcome({ onClose }) {
-  const n = PLACES.filter((p) => p.available).length;
+// region : lien de territoire (guideme.bzh/cap-sizun/) : textes, nombre de pépites et drapeau de ce territoire
+export function Welcome({ onClose, region = null }) {
+  const n = PLACES.filter((p) => p.available && (!region || region.ids.includes(p.id))).length;
+  const subject = region ? ZONE_SUBJECT[region.id] || region.label : null; // « Le Cap Sizun »
+  const what = region ? subject.replace(/^Le /, 'le ').replace(/^La /, 'la ').replace(/^L'/, "l'") : 'le Finistère';
   const [out, setOut] = useState(false);
   const [cur, setCur] = useState(() => Math.max(0, TYPES.findIndex((t) => t.type === 'phare')));
   const leave = () => { setOut(true); setTimeout(onClose, 260); };
@@ -70,11 +74,11 @@ export function Welcome({ onClose }) {
       <div className="wl-card">
         <header className="wl-head">
           <BrandMark className="wl-logo" />
-          <span className="wl-hello">Demat <span className="emoji wl-wave" aria-hidden="true">👋</span><img src={`${BASE}territoires/finistere.svg`} alt="" width="28" height="20" /></span>
+          <span className="wl-hello">Demat <span className="emoji wl-wave" aria-hidden="true">👋</span><img src={`${BASE}territoires/${region ? region.id : 'finistere'}.svg`} alt="" width="28" height="20" /></span>
         </header>
         <div className="wl-sp" />
-        <h2 id="welcome-title" className="wl-title">Connais-tu vraiment<br /><span className="wl-mark">le Finistère&nbsp;?</span></h2>
-        <p className="wl-lead"><b>{n} pépites</b> du bout du monde, des siècles d'histoire et de légendes.</p>
+        <h2 id="welcome-title" className="wl-title">Connais-tu vraiment<br /><span className="wl-mark">{what}&nbsp;?</span></h2>
+        <p className="wl-lead">{region ? <><b>{n} pépites</b> à conquérir, des siècles d'histoire et de légendes.</> : <><b>{n} pépites</b> du bout du monde, des siècles d'histoire et de légendes.</>}</p>
         <div className="wl-sp" />
         <ol className="wl-steps">
           {STEPS.map(([img, t, sub, tm, sm], i) => (
@@ -100,7 +104,7 @@ export function Welcome({ onClose }) {
         <p className="wl-type-label" aria-live="polite">{TYPES[cur]?.plural || TYPES[cur]?.label}</p>
         <div className="wl-sp" />
         {/* le défi (l'objectif des 100 % est devenu l'étape 4) */}
-        <p className="wl-dare">Le Penn-ar-Bed, c’est chez toi&nbsp;?<b>Alors montre-le&nbsp;! <span className="emoji" aria-hidden="true">😜</span></b></p>
+        <p className="wl-dare">{subject || 'Le Penn-ar-Bed'}, c’est chez toi&nbsp;?<b>Alors montre-le&nbsp;! <span className="emoji" aria-hidden="true">😜</span></b></p>
         <div className="wl-sp" />
         <button className="wl-cta" data-track="accueil-cta" onClick={leave}>Je commence ma conquête <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></button>
       </div>

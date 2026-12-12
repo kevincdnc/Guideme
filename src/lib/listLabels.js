@@ -55,3 +55,14 @@ export function countLabel(tag, n, query) {
 // Recherche sans accents ni majuscules : nom, commune, catégorie et tags
 export const norm = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 export const searchText = (p) => norm([p.title, p.shortTitle, p.commune, p.category, ...(p.tags || []).map((id) => TAG_BY_ID[id]?.label)].join(' '));
+
+// « du Cap Sizun », « de la Cornouaille », « de l'Aven », « d'Ouessant » (liens de territoire : guideme.bzh/<id>/)
+export function zoneDe(id) {
+  const s = ZONE_SUBJECT[id];
+  if (!s) return '';
+  if (s.startsWith('Le ')) return `du ${s.slice(3)}`;
+  if (s.startsWith('La ')) return `de la ${s.slice(3)}`;
+  if (s.startsWith("L'")) return `de l'${s.slice(2)}`;
+  return /^[AEIOUYÉÈ]/.test(s) ? `d'${s}` : `de ${s}`;
+}
+export const conquestTitle = (id) => `À la conquête ${zoneDe(id)}`;

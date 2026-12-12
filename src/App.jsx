@@ -29,7 +29,7 @@ import { TerritoryFlag } from './components/Territory.jsx';
 import useIsDesktop from './hooks/useIsDesktop.js';
 import { useVisited, useTodo, isDev, prefs, setApp, useApp, when, initAuth, auth, progress, setVisitGate, FREE_VISITS, AUTH_CONFIGURED } from './state/index.js';
 import { PLACES, REGIONS, GRANDS_PAYS, getPlace, RANK, primaryTagOf } from './data/placesLight.js';
-import { TAG_BY_ID, listLabel, emptyText, ZONE_SUBJECT, norm, searchText } from './lib/listLabels.js';
+import { TAG_BY_ID, listLabel, emptyText, ZONE_SUBJECT, norm, searchText, conquestTitle } from './lib/listLabels.js';
 
 // Navigation par hash : #/ (carte) ou #/lieu/<id> (fiche)
 const BASE = import.meta.env.BASE_URL;
@@ -37,6 +37,18 @@ function readRoute() {
   const m = location.pathname.slice(BASE.length - 1).match(/^\/lieu\/([\w-]+)\/?$/) || location.hash.match(/^#\/lieu\/([\w-]+)/);
   return m && getPlace(m[1])?.available ? m[1] : null;
 }
+// Lien de territoire (guideme.bzh/cap-sizun/, aussi /capsizun/) : l'accueil s'ouvre filtré sur ce territoire,
+// avec son titre (« À la conquête du Cap Sizun ») et sa popup d'accueil. Retirer le filtre ramène à l'accueil.
+function readLanding() {
+  const m = location.pathname.slice(BASE.length - 1).match(/^\/([\w-]+)\/?$/);
+  if (!m) return null;
+  const k = m[1].toLowerCase().replace(/-/g, '');
+  return [...GRANDS_PAYS, ...REGIONS].find((r) => r.id.replace(/-/g, '') === k) || null;
+}
+const LANDING = typeof window !== 'undefined' ? readLanding() : null;
+// adresse écrite autrement (/capsizun/, /Cap-Sizun) : remise sous sa forme officielle
+if (LANDING && location.pathname !== `${BASE}${LANDING.id}/`) history.replaceState(null, '', `${BASE}${LANDING.id}/${location.search}`);
+const homeUrl = (landing) => (landing ? `${BASE}${landing.id}/` : BASE);
 // Arrivée directe sur une fiche (lien partagé, moteur de recherche) : pas d'écran de chargement,
 // la fiche s'affiche tout de suite et la carte se prépare derrière.
 const LANDED_ON_PLACE = typeof window !== 'undefined' && !!readRoute();
@@ -150,11 +162,12 @@ export default function App() {
   wantedRef.current = wanted;
   const [tag, setTag] = useState(null);
   // Filtre par territoire (grand pays ou pays), choisi dans le menu « + » ; sa zone est tracée sur la carte
-  const [zone, setZone] = useState(null);
+  const [zone, setZone] = useState(LANDING?.id || null);
+  const [landing, setLanding] = useState(LANDING); // territoire du lien d'arrivée, tant que son filtre est actif
   const [legend, setLegend] = useState(false);
   const [prots, setProts] = useState([]); // filtre par distinctions (clés de logo : mh, grand-site…), plusieurs possibles
   const [types, setTypes] = useState([]); // types de spots choisis (plusieurs possibles)
-  const zoneRef = useRef(null);
+  const zoneRef = useRef(LANDING);
   const [geoAsk, setGeoAsk] = useState(null); // pop-up « Activer ma position » : null | 'ask' | 'denied'
   const [signIn, setSignIn] = useState(false); // connexion ouverte depuis la pop-up géoloc (vote) ou « Voir toutes mes stats » ('stats' : stats ouvertes une fois connecté)
   // 11e « Déjà visité » sans compte : pop-up « Crée ton compte pour continuer ta conquête » avec la photo de la pépite ;
@@ -245,11 +258,20 @@ export default function App() {
   const changeZone = (r) => {
     zoneRef.current = r || null;
     setZone(r?.id || null);
+    // filtre du lien de territoire retiré ou remplacé : retour à l'adresse et au titre de l'accueil
+    if (landing && r?.id !== landing.id) { setLanding(null); if (!readRoute()) history.replaceState(null, '', BASE); }
     if (!r) { mapRef.current?.clearTerritory(); return; }
     const pad = desktop ? { top: 80, bottom: 80, left: SIDEBAR_W + 60, right: 80 } : { top: 120, bottom: 220, left: 30, right: 30 };
     mapRef.current?.showTerritory(r.id, r.color, pad);
     railRef.current?.scrollTo({ left: 0, behavior: 'smooth' });
   };
+  // Lien de territoire : sa zone est tracée et cadrée dès que la carte est prête
+  useEffect(() => {
+    if (!LANDING) return undefined;
+    let t;
+    const off = when('mapReady', () => { t = setTimeout(() => { if (zoneRef.current?.id === LANDING.id) changeZone(LANDING); }, 200); });
+    return () => { off(); clearTimeout(t); };
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps -- une seule fois, à l'arrivée
   const changeTag = useCallback((t) => {
     setTag(t);
     if (!t) setTypes([]); // « Tous » : aucun type
@@ -267,10 +289,11 @@ export default function App() {
     ...actives,
     ...(query.trim() ? [{ key: 'q', label: `« ${query.trim()} »`, icon: <Icon name="search" size={14} stroke={2.4} />, remove: () => setQuery('') }] : []),
   ];
+  const conquest = landing && zone === landing.id ? conquestTitle(landing.id) : null;
   const deskTitle = deskActives.length ? listLabel({ tag, types, prots, zone, n: visible.length, query }) : `${visible.length > 1 ? 'Pépites' : 'Pépite'} made in Penn\u2011ar\u2011Bed`;
   const clearFilters = () => { setTag(null); setTypes([]); setProts([]); setLegend(false); setQuery(''); changeZone(null); };
   // une ligne : la phrase suit les filtres ; au-delà de 3 filtres, une mention générique
-  const sheetLabel = actives.length > 3 ? `pépite${visible.length > 1 ? 's' : ''} pour tes ${actives.length} filtres`
+  const sheetLabel = conquest && actives.length === 1 && !query.trim() ? `${visible.length > 1 ? 'Pépites' : 'Pépite'} à conquérir` : actives.length > 3 ? `pépite${visible.length > 1 ? 's' : ''} pour tes ${actives.length} filtres`
     : `${listLabel({ tag, types, prots, zone, n: visible.length, query })}${actives.length || query?.trim() ? '' : ' made in Penn-ar-Bed'}`.replace(/^pépite/, 'Pépite');
   useEffect(() => {
     const on = () => { const r = readRoute(); setRoute(r); if (r) setSelected(r); };
@@ -326,6 +349,8 @@ export default function App() {
   // Retour arrière seulement si la fiche a été ouverte depuis l'app ;
   // arrivé par un lien direct, « Fermer » mène à la carte sans quitter le site.
   const openedInApp = useRef(false);
+  const landingRef = useRef(landing);
+  landingRef.current = landing;
   const open = useCallback((id) => {
     if (readRoute() === id) return;
     if (readRoute()) history.replaceState(null, '', `${BASE}lieu/${id}/`);
@@ -334,7 +359,7 @@ export default function App() {
   }, []);
   const close = useCallback(() => {
     if (openedInApp.current) { openedInApp.current = false; history.back(); }
-    else { history.pushState(null, '', BASE); setRoute(null); }
+    else { history.pushState(null, '', homeUrl(landingRef.current)); setRoute(null); }
   }, []);
 
   const selectedRef = useRef(selected);
@@ -564,7 +589,7 @@ export default function App() {
               onTag={changeTag} onZone={changeZone} onTypes={changeTypes} onProts={changeProts} onClear={clearFilters} onClose={() => setFiltersOpen(false)} />
           ) : (<>
           {/* Titre « X pépites made in Penn-ar-Bed » + bouton Filtrer ; filtres actifs au-dessus des résultats */}
-          <h1 className="side-hero">À la conquête du Finistère&nbsp;!</h1>
+          <h1 className="side-hero">{conquest || 'À la conquête du Finistère'}&nbsp;!</h1>
           {/* ordinateur : compteur, Filtrer et visitées / to-do restent collés sous la barre au défilement */}
           <div className="side-sticky">
           <div className="side-head">
@@ -648,7 +673,7 @@ export default function App() {
           visitedCount={allVisited.length} wantedCount={wanted.length}
           onTag={changeTag} onZone={changeZone} onTypes={changeTypes} onProts={changeProts} onClear={clearFilters} onClose={() => setFiltersOpen(false)} />
       )}
-      {welcomeOpen && !place && <Welcome onClose={closeWelcome} />}
+      {welcomeOpen && !place && <Welcome onClose={closeWelcome} region={landing} />}
       {cheer && <div className={`cheer ${cheer.big ? 'is-big' : ''}`} role="status" key={cheer.title + visited.length}><span className="cheer-ico">{cheer.big ? <Icon name="trophy" size={18} /> : cheer.type ? <TypeIcon name={cheer.type} size={22} mono="var(--green-500)" /> : <Icon name="check" size={16} stroke={3} />}</span><span className="cheer-txt"><strong>{cheer.title}</strong><small>{cheer.text}</small></span>{cheer.region && <span className="cheer-flag"><TerritoryFlag region={cheer.region} /></span>}</div>}
       {place && desktop && (
         // Ordinateur : la barre GuideMe reste à sa place et s'élargit sur toute la largeur au-dessus de la fiche

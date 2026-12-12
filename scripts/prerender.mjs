@@ -260,6 +260,24 @@ export default function prerender({ base, site }) {
       REGIONS.forEach((r) => { const list = ranked(r.ids); if (list.length) hub(r, list, grandPaysOf(r)); });
       GRANDS_PAYS.forEach((g) => { const list = ranked(g.ids); if (list.length) hub(g, list, null); });
 
+      // ---------- Liens de territoire (guideme.bzh/cap-sizun/, aussi /capsizun/) ----------
+      // L'appli s'y ouvre filtrée sur le territoire (titre « À la conquête du … », popup dédiée) : liens à
+      // envoyer aux collectivités. La page a son propre aperçu de partage ; la page indexée reste pays/<id>/.
+      const landing = async (r, list) => {
+        const { zoneDe } = await import(new URL('../src/lib/listLabels.js', import.meta.url).href + v);
+        const subject = zoneDe(r.id) || `du ${r.label}`;
+        const title = `À la conquête ${subject} ! | ${BRAND}`;
+        const desc = `${pep(list.length)} à conquérir ${inZone(r)} : ${list.slice(0, 3).map((p) => p.shortTitle).join(', ')}… Histoire, légendes et infos pratiques, sur la carte de GuideMe.bzh.`;
+        const img = list.find((p) => p.hero)?.hero;
+        const body = `<article class="seo-article"><h1>${esc(title.split(' | ')[0])}</h1><ul>${list.map((p) => `<li><a href="${base}lieu/${p.id}/">${esc(p.title)}</a></li>`).join('')}</ul><p><a href="${base}pays/${r.id}/">Que voir ${esc(inZone(r))} ?</a></p></article>`;
+        const ld = { '@context': 'https://schema.org', '@graph': [ORG] };
+        const html = render(head({ title, desc, url: paysUrl(r), img: img?.src, imgAlt: img?.alt, ld }), body, true)
+          .replace(/<meta property="og:url" content="[^"]*"/, `<meta property="og:url" content="${site}${r.id}/"`);
+        write(r.id, html);
+        if (r.id.includes('-')) write(r.id.replace(/-/g, ''), html);
+      };
+      for (const r of [...GRANDS_PAYS, ...REGIONS]) { const list = ranked(r.ids); if (list.length) await landing(r, list); }
+
       // ---------- Accueil : contenu indexable ----------
       {
         const n = places.length;
