@@ -482,7 +482,7 @@ export default {
  },
  "diable-du-juch": {
   "hero": {
-   "src": "photos/studio/diable-du-juch-673353a8ef.webp",
+   "src": "/photos/studio/diable-du-juch-673353a8ef.webp",
    "alt": "diable du juch",
    "credit": "Photo fournie par GuideMe.bzh"
   },
@@ -544,6 +544,63 @@ export default {
     "caption": "Au pardon du Juch, les fidèles passent sous les reliques.",
     "credit": "Claude Lacourarie, CC0",
     "page": "https://commons.wikimedia.org/wiki/File:Pardon_du_JUCH_(Finist%C3%A8re)_(51553825584).jpg"
+   }
+  ],
+  "coverOrdered": true
+ },
+ "plomarch": {
+  "photos": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/850_Hercule_en_marbre_Plomarch.jpg/1280px-850_Hercule_en_marbre_Plomarch.jpg",
+    "caption": "L'Hercule en marbre trouvé aux Plomarc'h, exposé au Port-musée en 2018 (collection du musée de Bretagne).",
+    "credit": "Moreau.henri, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:850_Hercule_en_marbre_Plomarch.jpg"
+   },
+   {
+    "src": "photos/studio/plomarch-98ad9ff189.webp",
+    "caption": "282f1287-d05f-46c9-b8d4-19bb0a80b6cf",
+    "credit": "Photo fournie par GuideMe.bzh"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/845_Vases_de_stockage_Plomarch.jpg/1280px-845_Vases_de_stockage_Plomarch.jpg",
+    "caption": "Vases de stockage du garum retrouvés aux Plomarc'h (Service régional de l'archéologie).",
+    "credit": "Moreau.henri, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:845_Vases_de_stockage_Plomarch.jpg"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/857_Ustensiles_divers_Plomarch.jpg/1280px-857_Ustensiles_divers_Plomarch.jpg",
+    "caption": "Ustensiles gallo-romains trouvés à Plomarc'h Pella.",
+    "credit": "Moreau.henri, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:857_Ustensiles_divers_Plomarch.jpg"
+   },
+   {
+    "src": "photos/studio/plomarch-b77c7b188a.webp",
+    "caption": "luca-bravo-2Ep46vhKT_o-unsplash",
+    "credit": "Photo fournie par GuideMe.bzh"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/884_C%C3%A9ramiques_Plomarch.jpg/1280px-884_C%C3%A9ramiques_Plomarch.jpg",
+    "caption": "Fragments de céramiques, dont de la sigillée, trouvés à Plomarc'h Pella.",
+    "credit": "Moreau.henri, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:884_C%C3%A9ramiques_Plomarch.jpg"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/045_Plomarc%27h_Anciennes_maisons.JPG/1280px-045_Plomarc%27h_Anciennes_maisons.JPG",
+    "caption": "Maisons en ruines de l'ancien village.",
+    "credit": "Moreau.henri, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:045_Plomarc'h_Anciennes_maisons.JPG"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Lavoir_aux_Plomarc%27h.JPG/1280px-Lavoir_aux_Plomarc%27h.JPG",
+    "caption": "Le lavoir des Plomarc'h aujourd'hui.",
+    "credit": "Tegwenn, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lavoir_aux_Plomarc'h.JPG"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/032_Douarnenez_Plage_du_Ris.JPG/1280px-032_Douarnenez_Plage_du_Ris.JPG",
+    "caption": "La plage du Ris vue depuis le sentier des Plomarc'h.",
+    "credit": "Moreau.henri, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:032_Douarnenez_Plage_du_Ris.JPG"
    }
   ],
   "coverOrdered": true
