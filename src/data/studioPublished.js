@@ -428,5 +428,56 @@ export default {
    }
   ],
   "coverOrdered": true
+ },
+ "sainte-marine": {
+  "hero": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Abri_du_Marin_de_la_commune_de_Combrit_Sainte-Marine.jpg/1280px-Abri_du_Marin_de_la_commune_de_Combrit_Sainte-Marine.jpg",
+   "alt": "La maison rose de l'Abri du marin, sur le quai Jacques-de-Thézac.",
+   "credit": "Adriouche94, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Abri_du_Marin_de_la_commune_de_Combrit_Sainte-Marine.jpg"
+  },
+  "photos": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/465_Sainte-Marine_vue_de_B%C3%A9nodet_Le_Picot.jpg/1280px-465_Sainte-Marine_vue_de_B%C3%A9nodet_Le_Picot.jpg",
+    "caption": "Sainte-Marine vue de Bénodet, avec le bac piéton qui traverse l'Odet.",
+    "credit": "Moreau.henri, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:465_Sainte-Marine_vue_de_B%C3%A9nodet_Le_Picot.jpg"
+   },
+   {
+    "src": "photos/studio/sainte-marine-1fca1766e0.webp",
+    "caption": "balade-au-port-de-sainte-marine-devant-labri-du-marin-1920x960-crop-1774625223",
+    "credit": "Photo fournie par GuideMe.bzh"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Sainte-Marine-07.jpg/1280px-Sainte-Marine-07.jpg",
+    "caption": "Le port de Sainte-Marine et ses bateaux au mouillage sur l'Odet",
+    "credit": "Wayne77, CC BY-SA 4.0, Wikimedia Commons"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Sainte-Marine_002_Chapelle_Sainte-Marine_1.JPG/1280px-Sainte-Marine_002_Chapelle_Sainte-Marine_1.JPG",
+    "caption": "La chapelle Sainte-Marine, autrefois dédiée à saint Moran.",
+    "credit": "Moreau.henri, CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sainte-Marine_002_Chapelle_Sainte-Marine_1.JPG"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Sainte-Marine_007_Le_port_%C3%A0_mar%C3%A9e_basse.JPG/1280px-Sainte-Marine_007_Le_port_%C3%A0_mar%C3%A9e_basse.JPG",
+    "caption": "Le port à marée basse, au bord de l'Odet.",
+    "credit": "Moreau.henri, CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sainte-Marine_007_Le_port_%C3%A0_mar%C3%A9e_basse.JPG"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Combrit_-_Saint-Marine_-_Fort_01.jpg/1280px-Combrit_-_Saint-Marine_-_Fort_01.jpg",
+    "caption": "Le fort de Sainte-Marine, daté de 1862, à la pointe de Combrit.",
+    "credit": "Kev22, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Combrit_-_Saint-Marine_-_Fort_01.jpg"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Sainte-Marine_Le_poste_de_garde.JPG/1280px-Sainte-Marine_Le_poste_de_garde.JPG",
+    "caption": "Le corps de garde du XVIIIe siècle, dit « Ti Napoléon ».",
+    "credit": "Moreau.henri, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sainte-Marine_Le_poste_de_garde.JPG"
+   }
+  ],
+  "coverOrdered": true
  }
 };
