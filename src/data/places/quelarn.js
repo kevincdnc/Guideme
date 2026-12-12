@@ -92,6 +92,7 @@ export default {
         { title: 'Un menhir sculpté de sept figures', text: "En juillet 1898, Paul du Châtellier fait déterrer, dans un champ au sud des monuments de Tronwal, un menhir en forme de cône tronqué, haut de 3 mètres. Sept figures d'environ 1,30 m y sont sculptées, réparties en quatre tableaux séparés par des bandes en dents de scie. Selon le recteur Henri Pérennès, la pierre se dressait en 1938 au manoir de Kernuz, en Plomeur." },
         { title: 'Des menhirs disparus', text: "Paul du Châtellier signalait à Plobannalec des menhirs à Kervintic (3,90 m), à Kerlay, au village de Tronwal (2 m) et sur les terres de Tronwal (3,50 m). En 1938, le recteur Pérennès note que ceux de Kervintic et des terres de Tronwal ont disparu. Il ajoute qu'à l'ouest de Tronwal, des cinq chambres décrites jadis, on n'en voit plus que deux." },
         { title: "Kelern, un nom qui garde son mystère", text: "L'Office public de la langue bretonne écrit le nom Kelern (Querlorn en 1738, Quelarne en 1739) et le juge difficile à expliquer. La forme de 1738 fait pencher pour kêr, « village », suivi peut-être de lern, « renards », ce qui rejoindrait l'idée d'Armand du Châtellier. Autre piste : kael, qui veut parfois dire « haie ». L'idée d'y voir kelorn, « seau », l'étonne un peu." },
+        { title: "La commune aux mégalithes", text: "Selon Paul du Châtellier, Plobannalec-Lesconil était, de toutes les communes de l'arrondissement de Quimper, celle qui comptait le plus de monuments mégalithiques. Les villages de Quélarn, du Moustoir, de Kerviniou, de Kerfeuns et de Kervadel avaient à eux seuls « pas loin de vingt à trente dolmens ou menhirs ». À Lesconil, une vaste nécropole couvrait dix à douze hectares." },
       ],
     },
   ],
@@ -173,6 +174,17 @@ export default {
         label: 'G. Guénin, Le Folklore préhistorique de la Bretagne (1936), cité par Wikipédia',
         url: 'https://fr.wikipedia.org/wiki/Ensemble_m%C3%A9galithique_de_Qu%C3%A9larn',
       },
+    },
+    {
+      kind: "Tradition",
+      title: "La roche des sorcières",
+      paragraphs: [
+        "Au large de Lesconil, un îlot de marée s'appelle Men ar Groaz, « la pierre de la croix ». On raconte qu'une croix de mission y avait été plantée lors d'une mission prêchée par le père Julien Maunoir, au XVIIe siècle.",
+        "Avec le temps, le nom serait devenu Men ar gwaz, « la roche aux fées », ou Maen ar Gwrac'hed, « la roche des sorcières ». À la nuit tombée, des femmes venaient y faire des incantations païennes pour avoir des enfants, encouragées, dit-on, par la proximité des mégalithes de Menez Goarem ar Feunteun.",
+      ],
+      truth: "C'est une tradition locale rapportée par Wikipédia, sans date précise. La croix de mission a disparu.",
+      teller: "Tradition de Plobannalec-Lesconil",
+      source: { label: "Wikipédia : Plobannalec-Lesconil, section Légendes et coutumes", url: "https://fr.wikipedia.org/wiki/Plobannalec-Lesconil" },
     },
   ],
   sources: [

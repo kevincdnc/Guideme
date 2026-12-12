@@ -102,6 +102,11 @@ export default {
         { title: "On s'y faisait enterrer dès le XVIIe siècle", text: "Les registres de Plovan montrent qu'on enterrait déjà dans la chapelle et son cimetière au XVIIe siècle. Le 9 mai 1648, on y inhume Jean Arlinant, originaire de la paroisse d'Ergué, au diocèse de Saint-Brieuc, qui demeurait au manoir de Lesnarvor. En 1720, René Le Quévélec est enterré dans la chapelle elle-même." },
         { title: 'Une croix du XVIe siècle', text: "L'Inventaire général du patrimoine date du XVIe siècle la croix monumentale du placître. Il donne aussi une autre lecture des inscriptions : pour lui, Auffray Le Guirec et Yves de Revesco ont reconstruit la chapelle au début du XVe siècle, sur un édifice d'origine du XIIe ou du XIIIe siècle." },
         { title: "Chapel Langido", text: "L'Office public de la langue bretonne écrit aujourd'hui le nom en breton Langido, et la chapelle Chapel Langido. Lann y désigne un lieu sacré, une fondation du haut Moyen Âge, et le nom de Kido est attesté anciennement sous la forme Citaw. Les anciens de Plovan prononcent « lan-gui-dou » ou « lin-gui-do »." },
+        { title: "Une caisse de médicaments", text: "Vers 1795, Jacques Cambry décrit un pillage d'épave sur la côte de Plovan et de Plozévet. Les habitants obligent la troupe à rentrer dans ses casernes, se jettent sur les débris du navire et boivent vins et eaux-de-vie. Selon lui, ils avalent aussi « une caisse entière de médicamens », qui fait mourir les uns et donne « d'affreuses convulsions » aux autres." },
+        { title: "La « Minerve » et l'amende de Plovan", text: "Le 5 juin 1817, la « Minerve », un brick de Saint-Malo, fait naufrage sur la côte de Plovan : quatre hommes meurent, huit sont sauvés. À peine à terre, les marins renoncent à s'opposer au pillage. Les douaniers et les gendarmes accourus sur place n'en viennent pas à bout non plus. La commune de Plovan est condamnée à payer une indemnité proportionnelle au dommage." },
+        { title: "Le bâton plombé du douanier", text: "En 1868, un poste de porte-amarres est créé à Plovan : on y gardait le matériel pour lancer une corde aux navires en détresse. Le 9 mai 1889, le bateau de pêche « Notre-Dame-de-Lorette », de Plovan, culbute sur des brisants à environ 300 mètres de la côte. Trois hommes gagnent la grève seuls. Un douanier sauve les deux autres grâce à un bâton plombé." },
+        { title: "Un avion sur la palue", text: "Le 19 juin 1956, en soirée, un avion de la base de Lanvéoc-Poulmic, à court de carburant, se pose en urgence sur la plage de la Palue, à Plovan. Les habitants aident le pilote à hisser l'appareil derrière la dune avant la marée haute." },
+        { title: "Des amis pour la chapelle", text: "En mai 1962, une Association des amis de la chapelle de Languidou est créée pour veiller sur la ruine." },
       ],
     },
   ],
@@ -111,9 +116,12 @@ export default {
     { year: '1751', text: 'Date gravée sur un pilier d\'entrée du placître, aujourd\'hui effacée.' },
     { year: '1794', text: 'La municipalité fait démonter la chapelle pour bâtir un corps de garde.' },
     { year: '1795', text: 'Vente aux enchères à Pont-Croix pour 1 825 livres.' },
+    { year: "1817", text: "Le 5 juin, naufrage et pillage de la « Minerve » sur la côte de Plovan." },
+    { year: "1868", text: "Création d'un poste de porte-amarres à Plovan." },
     { year: '1893', text: 'Jules Robuchon photographie la ruine envahie de lierre.' },
     { year: '1908', text: 'Classement aux monuments historiques, le 22 octobre.' },
     { year: '1934', text: 'Le recteur Henri Pérennès publie « Plovan et sa chapelle de Languidou ».' },
+    { year: "1962", text: "En mai, création de l'Association des amis de la chapelle de Languidou." },
   ],
   archives: [
     {
@@ -198,6 +206,18 @@ export default {
         url: 'https://fr.wikipedia.org/wiki/Plovan',
       },
     },
+    {
+      kind: "Légende",
+      title: "Le ménage de saint Kodelig",
+      paragraphs: [
+        "Dans un bois de Plovan, on montre le « ménage » de saint Kodelig (Stal-tiegez sant Kodelig en breton). Selon la légende, ce moine venu évangéliser l'Armorique aurait vécu là, et ses meubles, changés en pierre, seraient restés en place depuis le Ve siècle.",
+        "Une roche plate de deux mètres sur trois, creusée en forme de corps, est son lit. On y voit aussi la place de son chien et celle de son fusil. Un menhir trapu, d'environ 2,50 mètres de haut et autant de large, est son armoire. Elle renfermerait un trésor, mais ne s'ouvrirait qu'une nuit par an, à une date que personne ne connaît. Une petite stèle à onze faces est sa motte de beurre.",
+        "Pierre-Jakez Hélias raconte, dans « Le Cheval d'orgueil », l'expédition des enfants jusqu'à l'armoire de pierre, dont ils cherchaient en vain les portes avant d'y grimper.",
+      ],
+      truth: "Le site est un ensemble mégalithique : une stèle gauloise de l'âge du fer, un menhir néolithique et une roche naturelle creusée par l'érosion. Saint Kodelig n'est connu par aucun document. Marcel Kersual, ancien président de l'association du patrimoine de Pouldreuzic, pense qu'il s'agit d'une invention : un recteur de Pouldreuzic, caché dans ces bois pendant la Révolution, aurait ajouté le mot « saint » devant le nom de Kodelig.",
+      teller: "Tradition de Plovan, racontée par Pierre-Jakez Hélias (Le Cheval d'orgueil, 1975)",
+      source: { label: "Wikipédia : Ménage de saint Kodelig", url: "https://fr.wikipedia.org/wiki/M%C3%A9nage_de_saint_Kodelig" },
+    },
   ],
   sources: [
     { label: 'POP (Mérimée) : ruines de la chapelle de Languidou, PA00090275', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00090275' },
@@ -210,6 +230,8 @@ export default {
     { label: 'Wikipédia : Chapelle de Languidou', url: 'https://fr.wikipedia.org/wiki/Chapelle_de_Languidou' },
     { label: 'Wikipédia : Plovan', url: 'https://fr.wikipedia.org/wiki/Plovan' },
     { label: "Office public de la langue bretonne : Les noms de lieux de Plovan (2007, PDF)", url: "https://www.fr.brezhoneg.bzh/include/viewFile.php?idtf=2575&path=26%2F2575_770_Plovan-2007.pdf" },
+    { label: "Saint-Guénolé par les champs et par les grèves : chronologie de l'année 1956 (avion posé sur la plage de la Palue, à Plovan)", url: "https://saint-guenole.net/1956-2/" },
+    { label: "Saint-Guénolé par les champs et par les grèves : chronologie de l'année 1962 (Association des amis de la chapelle de Languidou)", url: "https://saint-guenole.net/1962-2/" },
   ],
   pois: [],
 };

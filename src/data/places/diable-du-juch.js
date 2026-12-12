@@ -107,6 +107,8 @@ export default {
         { title: "Les Diables du Juc'h", text: "Le club de football du village, créé en 1966, s'appelle les Diables du Juc'h, en hommage à la statue de l'église. En 2020, il a atteint le 4e tour de la Coupe de France." },
         { title: 'Pourquoi un J ?', text: "En breton, on dit Ar Yeuc'h, avec un son « y ». Selon l'Office public de la langue bretonne, le mot est parent de yoc'h, « le tas, le monceau », et viendrait d'un vieux celtique *iukko- désignant la place forte perchée au-dessus d'un ruisseau. Le J français serait né d'une erreur de lecture : dans les actes médiévaux (Jugum en 1254, Juch en 1373), le j se prononçait « y ». Le c'h final, que le français ne sait pas dire, est devenu un « k »." },
         { title: 'Le baron à cheval', text: "Près de l'église, une statue équestre représente le baron du Juch. Elle est l'œuvre d'Hervé Goaer, sculpteur du village, en 1952 ; on lui doit aussi le groupe de sainte Anne et de la Vierge dans l'église, en 1941." },
+        { title: "Un laissez-passer pour rentrer chez soi", text: "Pendant l'Occupation, Le Juch fait partie de la zone littorale interdite. Aucun voyageur ne peut y entrer sans un ausweis, un laissez-passer délivré par les autorités allemandes." },
+        { title: "Le maquis de Kélarné", text: "Début août 1944, un maquis s'installe pour quelque temps à Kélarné, sur la commune du Juch. Il compte environ 40 maquisards, dont Michel Mazéas, futur maire de Douarnenez. Un texte écrit par d'anciens maquisards, affiché dans l'église, rappelle qu'un maquis « ne pouvait exister sans la sympathie et l'aide de la population »." },
       ],
     },
   ],
@@ -123,6 +125,7 @@ export default {
     { year: '1884', text: 'Ouverture de la ligne de chemin de fer Quimper-Douarnenez, avec une gare au Juch (fermée en 1988).' },
     { year: '1916', text: "Classement de l'église et de la croix de l'enclos aux monuments historiques." },
     { year: '1930', text: "Louis Le Guennec décrit les chiques offertes au diable par les marins." },
+    { year: "1944", text: "Début août, environ 40 maquisards s'installent à Kélarné." },
     { year: '2016-2019', text: "Restauration de la charpente et de la voûte de l'église." },
   ],
   archives: [

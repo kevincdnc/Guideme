@@ -112,6 +112,7 @@ export default {
         { title: 'Une maison léguée aux moines', text: "En juillet 1264, l'évêque Guy et le chapitre de Quimper approuvent la décision de Guy Talaret, chanoine du Mans et de Quimper : les moines de Marmoutier lui avaient laissé pour sa vie les revenus de « la maison de l'île Saint-Tutuarn » ; à sa mort, elle leur reviendra libre de toutes charges, avec toutes les améliorations qu'il y aura faites." },
         { title: 'Des pierres venues par la mer', text: "Les géologues Louis Chauris et Josick Peuziat ont examiné les pierres des bâtiments de l'île. À côté de la roche locale, une trondhjémite, et des micaschistes des environs, on y trouve des pierres venues de loin : le granite clair de Locronan, le kersanton de la rade de Brest, le granite de Lanhélin. L'île est pour eux un nouvel exemple de ces carrières insulaires bretonnes qui expédiaient leur production par mer." },
         { title: 'Un gardien à l\'année', text: "Un gardien réside sur l'île toute l'année. En journée, il croise les huit agents de l'antenne du Parc naturel marin d'Iroise, installée à l'étage de l'ancienne conserverie." },
+        { title: "« Quand il eût eu devant 30 000 hommes »", text: "Avant d'assiéger l'île en 1597, le marquis de Sourdéac s'empare du château de Kerousi, à Penmarc'h, tenu par des soldats de La Fontenelle. Il fait ensuite venir les garnisons royales de Basse-Bretagne : Quimper, Dinan, Morlaix, Tonquédec, Guingamp, Corlay, Quintin, Concarneau, Pont-l'Abbé, et un régiment suisse mené par le capitaine Erlac. Pour le chanoine Moreau, qui raconte le siège, l'île était imprenable : « quand il eût eu devant 30.000 hommes […] ils n'y eussent rien fait ». Sourdéac quitte le camp en disant aller chercher des renforts en Léon, et laisse le commandement au baron de Mollac. Il ne revient pas, et finit par écrire qu'il faut lever le siège." },
       ],
     },
   ],
@@ -276,6 +277,17 @@ export default {
         label: "Émile Souvestre, Le Foyer breton, Michel Lévy, 1853, t. I, p. 232-245 et note p. 243-244 (archive.org)",
         url: "https://archive.org/details/lefoyerbretonco02souvgoog"
       }
+    },
+    {
+      kind: "Tradition",
+      title: "La mèche de cheveux de Coadelan",
+      paragraphs: [
+        "La Fontenelle épouse Marie Le Chevoir, fille du seigneur de Coadelan, un manoir de la paroisse de Prat. La tradition veut qu'il l'ait enlevée.",
+        "On raconte aussi qu'après l'exécution de son mari, en 1602, la dame de La Fontenelle reçut une mèche de ses cheveux. Elle l'aurait accrochée au-dessus de la porte, et les cheveux y seraient restés jusqu'à la Révolution. Elle serait morte de chagrin.",
+      ],
+      truth: "Un document de 1619, conservé aux Archives des Côtes-d'Armor (53 J 11), donne une autre version : ce sont Hervé de Parcevaux et Renée de Coetlogon, la mère de Marie, qui l'auraient livrée à La Fontenelle « pour la luy faire espouser sans advis de parents ni décret de justice ». On ne sait pas si ce fut par contrainte ou par nécessité. Après la mort de son époux, Marie Le Chevoir renonce à ses biens et meurt l'année suivante. L'histoire de la mèche de cheveux n'est connue que par la tradition.",
+      teller: "Tradition rapportée par infobretagne",
+      source: { label: "Infobretagne : Guy Eder de La Fontenelle", url: "https://www.infobretagne.com/fontenelle.htm" },
     },
   ],
   practical: [

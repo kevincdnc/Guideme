@@ -231,6 +231,9 @@ export default {
           title: 'Des cabines avec trappe',
           text: "Les quelque 70 cabines blanches de la plage du Ris sont là depuis les années 1930. Démontables à l'origine, elles l'ont été pendant la guerre. Certaines avaient une trappe donnant directement sur le sable, pratique pour garder quelques bouteilles au frais.",
         },
+        { title: "Un raid qui finit sur la grève", text: "Au début des guerres de la Ligue, à la fin du XVIe siècle, le capitaine royaliste Jacques de Guengat, réfugié à Brest, décide de surprendre Douarnenez par la mer. Selon le chanoine Moreau, dix à douze barques portant 300 à 400 hommes débarquent environ deux heures avant le jour. Les soldats pillent le bourg. Mais le tocsin sonne dans les paroisses voisines, et en moins de deux heures les paysans arrivent en nombre. Les pillards courent à leurs barques. La mer s'est retirée et les plus petites sont à sec. Beaucoup sont tués sur la grève. Une barque prise d'assaut par trop de soldats coule, et tous se noient. Guengat, lui, réussit à s'enfuir vers Brest." },
+        { title: "La fin de Daniel Le Flanchec", text: "Le maire de la grève de 1924 n'a pas survécu à la guerre. En janvier 1944, Daniel Le Flanchec est déporté après une dénonciation pour propagande communiste, faite par sa compagne. Il meurt au camp de Buchenwald, en Allemagne, le 11 mars 1944, à 62 ans." },
+        { title: "Les pinasses perdues", text: "La chronique de Saint-Guénolé note plusieurs naufrages de bateaux de Douarnenez. Les 22 et 23 avril 1936, pendant une tempête, le maquereautier « Marguerite et Margot » disparaît avec 17 hommes à bord. Le 28 avril 1941, la pinasse « Regina Pacis » fait naufrage avec 18 hommes à bord. Le 15 juillet 1950, la pinasse « Mathieu-Bihen » se perd sur la roche des Pourceaux, entre Le Conquet et Molène, avec 12 hommes : il n'y a aucun survivant. Le 9 janvier 1962, le « Michel et Manu » fait naufrage dans le chenal de Portsall : 10 victimes." },
       ],
     },
   ],
@@ -253,8 +256,10 @@ export default {
     { year: '1921', text: 'Premier maire communiste élu en France.' },
     { year: '1924', text: 'Grève des Penn Sardin, 46 jours ; accord signé le 6 janvier 1925, reprise du travail le 8.' },
     { year: '1925', text: 'Le 3 mai, Joséphine Pencalet est élue au conseil municipal.' },
+    { year: "1936", text: "Les 22 et 23 avril, le maquereautier « Marguerite et Margot » disparaît avec 17 hommes." },
     { year: '1938', text: 'Six peintres achèvent les seize toiles de la salle des fêtes, commandées en 1937.' },
     { year: '1943', text: 'Le 6 avril, le Dalc\'h Mad quitte Tréboul pour l\'Angleterre.' },
+    { year: "1944", text: "Le 11 mars, l'ancien maire Daniel Le Flanchec meurt en déportation à Buchenwald." },
     { year: '1945', text: 'Le 14 juin, naissance du Grand Douarnenez avec Ploaré, Pouldavid et Tréboul.' },
     { year: '1945', text: 'En juillet, le général de Gaulle passe sous une voûte de filets de pêche.' },
     { year: '1958', text: 'Achèvement du nouveau port de pêche, gagné sur la mer.' },
@@ -638,7 +643,13 @@ export default {
     {
       label: "Anatole Le Braz, La Légende de la mort en Basse-Bretagne, Champion, 1893, p. 232 (Wikisource)",
       url: "https://fr.wikisource.org/wiki/Page:Le_Braz_-_La_l%C3%A9gende_de_la_mort_en_Basse_Bretagne_1893.djvu/307"
-    }
+    },
+    { label: "Infobretagne : La Ligue à Douarnenez, d'après les mémoires du chanoine Moreau", url: "https://www.infobretagne.com/douarnenez-ligue.htm" },
+    { label: "Wikipédia : Daniel Le Flanchec", url: "https://fr.wikipedia.org/wiki/Daniel_Le_Flanchec" },
+    { label: "Saint-Guénolé par les champs et par les grèves : chronologie de l'année 1936 (naufrage du « Marguerite et Margot »)", url: "https://saint-guenole.net/1936-2/" },
+    { label: "Saint-Guénolé par les champs et par les grèves : chronologie de l'année 1941 (naufrage du « Regina Pacis »)", url: "https://saint-guenole.net/1941-2/" },
+    { label: "Saint-Guénolé par les champs et par les grèves : chronologie de l'année 1950 (naufrage du « Mathieu-Bihen »)", url: "https://saint-guenole.net/1950-2/" },
+    { label: "Saint-Guénolé par les champs et par les grèves : chronologie de l'année 1962 (naufrage du « Michel et Manu »)", url: "https://saint-guenole.net/1962-2/" },
   ],
   pois: [],
 };
