@@ -109,6 +109,13 @@ export default {
         { title: 'Le bain de la fontaine', text: "Au XIXe siècle, Jean-Marie Déguignet, paysan d'Ergué-Gabéric devenu écrivain, se souvient : « Tous les enfants scrofuleux, les teigneux, tous les hommes et les femmes affligés de plaies variqueuses ou cancéreuses allaient se plonger dans cette fontaine. » Entre 1855 et 1857, le peintre Eugène Boudin fait 23 croquis du pardon pour son tableau Un pardon près de Quimper, aujourd'hui disparu." },
         { title: 'Le blason de la fontaine', text: "La fontaine Notre-Dame n'est pas datée, mais son blason réunit les armes des Guengat, trois mains, et des Tromelin, un lévrier. Les deux familles se sont alliées en 1536, quand Marie de Guengat épouse Jacques de Tromelin et lui apporte le fief voisin de Botbodern, en Elliant. La fontaine daterait donc du XVIe siècle." },
         { title: 'La peste d\'Elliant dans le Barzaz Breiz', text: "La peste d'Elliant a aussi son chant. Théodore Hersart de La Villemarqué publie dans le Barzaz Breiz « La Peste d'Elliant » (Bosen Elliant en breton). Il dit que le chant fut chanté à sa mère par une veuve de Melgven. Le chant parle de 7 100 morts et de dix-huit charrettes au cimetière. Il ne nomme pas Kerdévot : c'est la tradition locale qui relie la chapelle à l'épidémie. La Villemarqué situait la peste au VIe siècle, une datation qui n'est pas établie." },
+        { title: 'Kerfricot, le village du banquet', text: "Le pardon n'était pas que prière. Dès le jeudi, commerçants, cabaretiers et saltimbanques s'installaient. Le dimanche, les messes se succédaient toutes les heures de 5 à 11 heures, et certains pèlerins faisaient le tour de la chapelle à genoux en récitant le chapelet. Puis venait la fête. À la fin du XIXe siècle, elle était si animée qu'on surnommait Kerdévot « Kerfricot », « le village du banquet »." },
+        { title: 'Le pardon des chevaux', text: "Chaque 25 juin, des centaines de chevaux, de juments et de poulains venaient à Kerdévot. Avec leurs maîtres, ils entraient dans l'enclos, faisaient le tour du calvaire et ressortaient, avant d'être bénis par le prêtre. La fête était placée sous l'invocation de saint Théleau, assimilé à saint Éloi, patron des maréchaux-ferrants, à cause de la ressemblance de leurs noms. Le pardon a disparu avec la mécanisation de l'agriculture." },
+        { title: 'Le pardon du silence', text: "Le premier pèlerinage de l'année avait lieu le Jeudi saint : le pardon mud, « le pardon muet ». Les paroissiens d'Ergué-Gabéric et des environs venaient à Kerdévot par petits groupes, en silence, en méditant. Disparu dans les années 1950, il a été relancé en 2009 par l'association des amis de la chapelle. En 2012, 85 pèlerins y ont participé." },
+        { title: 'La foire aux gages', text: "Chaque 8 décembre, jour de l'Immaculée Conception, les domestiques et les servantes des environs venaient sur le placître de Kerdévot se faire engager pour l'année par les fermiers. Ceux qui n'avaient pas trouvé de place pouvaient tenter leur chance le samedi suivant, à la foire aux gages de Saint-Corentin, à Quimper." },
+        { title: 'Le retable sous alarme', text: "Après plusieurs années de restauration, le retable flamand a retrouvé sa place dans le chœur le 3 avril 2013. Il est désormais protégé par un coffre vitré sous alarme, et la chapelle a reçu à cette occasion une alarme contre les intrusions." },
+        { title: 'Deux noms de la Révolution sur une cloche', text: "La deuxième cloche du clocher, fondue à Nantes en 1803 selon Wikipédia, est dédiée à saint Jean l'Évangéliste. Elle porte les noms du recteur Alain Dumoulin et de Jérôme Crédou, fabricien de Kerdévot. Ce sont les deux hommes de la Révolution : le recteur réfugié à Kerdévot avant de fuir jusqu'à Prague, et le prête-nom qui racheta la chapelle pour les paroissiens." },
+        { title: 'Les croix de la peste', text: "En 1868, le folkloriste François-Marie Luzel recueille à Plomeur une autre gwerz, une complainte, sur la peste d'Elliant, chantée par une femme de 70 ans. Il note que le chant est inconnu à Elliant, mais très répandu dans les Montagnes Noires et les monts d'Arrée. Il rappelle aussi que les croix de pierre au fût épineux sont appelées en breton Kroasiou ar vossenn, « les croix de la peste ». Regarde ensuite les fûts du calvaire de Kerdévot et leurs excroissances." },
       ],
     },
   ],
@@ -126,6 +133,7 @@ export default {
     { year: '1914', text: 'La chapelle et le calvaire sont classés ; le site est inscrit en 1931.' },
     { year: '1973', text: 'Nuit du 6 au 7 novembre : onze statuettes du retable et quatre de l\'autel du Baptême sont volées.' },
     { year: '2011', text: "Restauration du retable par l'atelier régional de restauration, après celle de 1976." },
+    { year: '2013', text: 'Le 3 avril, le retable revient dans le chœur, sous un coffre vitré protégé par une alarme.' },
   ],
   archives: [],
   photos: [
@@ -224,6 +232,17 @@ export default {
       teller: "Cantique breton de Kerdévot (1712), couplet 50",
       source: { label: 'Bulletin de la Société archéologique du Finistère, 1891 : abbé Favé, « L\'ancien cantique de Kerdevot »', url: 'https://societe-archeologique.du-finistere.org/bulletin/annee_1891.html' },
     },
+    {
+      kind: 'Légende',
+      title: 'La peste en vieille mendiante',
+      paragraphs: [
+        "Un meunier d'Elliant, dit la légende, revint un jour de Quimper avec une vieille mendiante. C'était la peste. Elle tua presque tous les habitants d'Elliant.",
+        "Quand elle s'approcha d'Ergué-Gabéric, la Vierge apparut et l'arrêta au ruisseau qui marquait la limite des deux paroisses. Pour la remercier, on bâtit un sanctuaire tout près du lieu du miracle, sur les terres du seigneur de Botbodern.",
+      ],
+      truth: "Cette version de la légende est résumée par Wikipédia d'après un ouvrage sur la chapelle (Rouz, 1987). Le meunier et la mendiante n'apparaissent pas dans la gwerz recueillie par Luzel, qui ne nomme pas non plus Kerdévot. Les épidémies, elles, sont bien réelles : la peste frappe la région de Quimper en 1349, puis plusieurs fois aux XVe et XVIe siècles. Le fief de Botbodern, en Elliant, appartenait au XVIe siècle aux Tromelin, dont les armes sont sur la fontaine.",
+      teller: "Tradition locale, d'après Wikipédia (Rouz, 1987)",
+      source: { label: 'Wikipédia : Chapelle Notre-Dame de Kerdévot', url: 'https://fr.wikipedia.org/wiki/Chapelle_Notre-Dame_de_Kerd%C3%A9vot' },
+    },
   ],
   practical: [
     { icon: 'car', title: 'Accès', text: "Au lieu-dit Kerdévot, à l'est du bourg d'Ergué-Gabéric, en direction d'Elliant. La chapelle se trouve aussi sur l'itinéraire du chemin de Saint-Jacques entre Quimper et Elliant proposé par l'office de tourisme de Quimper Cornouaille." },
@@ -245,6 +264,7 @@ export default {
     { label: 'Wikimedia Commons : catégorie Chapelle Notre-Dame de Kerdévot', url: 'https://commons.wikimedia.org/wiki/Category:Chapelle_Notre-Dame_de_Kerd%C3%A9vot' },
     { label: 'Wikisource : Barzaz Breiz (1846), « La Peste d\'Elliant », argument et notes de La Villemarqué', url: 'https://fr.wikisource.org/wiki/Barzaz_Breiz_1846/La_Peste_d%E2%80%99Elliant' },
     { label: 'Wikipédia : Chapelle Notre-Dame de Kerdévot', url: 'https://fr.wikipedia.org/wiki/Chapelle_Notre-Dame_de_Kerd%C3%A9vot' },
+    { label: 'Wikisource : F.-M. Luzel, Chants populaires de la Basse-Bretagne, « La peste d\'Elliant » et notes', url: 'https://fr.wikisource.org/wiki/Chants_populaires_de_la_Basse-Bretagne/La_peste_d%E2%80%99Elliant' },
   ],
   pois: [],
 };
