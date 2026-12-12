@@ -60,3 +60,68 @@ Chaque fait ajouté cite sa source dans `sources`. Ce document liste ce qui rest
 br.wikipedia.org (Wikipédia en breton), niverel.brezhoneg.bzh et kerofis.bzh (KerOfis), fv.kan.bzh (Kan ar Bobl),
 kervarker.org, grandterrier.net, sked.bzh, gallica.bnf.fr (bloqué par Cloudflare), archive.org (téléchargements),
 letelegramme.fr, ouest-france.fr (403). C'est là que se trouvent l'essentiel des chants, dictons et sources en breton.
+
+---
+
+# Deuxième passe : faits marquants, naufrages, légendes (12 décembre 2026)
+
+Six chercheurs, 57 fiches, uniquement des ajouts (aucune phrase existante réécrite ni supprimée).
+Faits marquants (naufrages, sauvetages, accidents, tempêtes, procès, tournages, guerre), légendes
+nouvelles avec leur part de vérité (`truth`), dates ajoutées aux frises.
+
+## Contradictions relevées (rien n'a été corrigé)
+
+**Quimper et Odet**
+- Cathédrale, foudre de 1620 : 16 février (fiche, Wikipédia cathédrale) ou 1er février (Wikipédia Quimper).
+- Locmaria : pont de 1354 détruit en 1724 (fiche) ou 1360 et crue de 1740 (Wikipédia). Classement de l'église : 1875 (fiche) ou 1855 (Wikipédia).
+- Quimper : halles de 1847 (fiche) ou construites de 1843 à 1845 (Wikipédia).
+
+**Locronan et Porzay**
+- Kerdévot, retable : 3,36 × 2,13 m (fiche, POP) ou 3,10–3,12 × 1,70 m (Abgrall, Wikipédia). Statues retrouvées en avril 1978 (fiche) ou en 1974 (Wikipédia).
+- Menez-Hom : foires quatre fois par an (fiche) ou trois en 1850 (Bachelot de la Pylaie).
+
+**Poher et Aven**
+- Quimperlé, effondrement de 1862 : deux morts (fiche) ou un seul selon une dépêche de l'époque.
+- Penfret : allumé le 1er octobre 1838 (fiche) ou en juin 1838 (Wikipédia Glénan).
+- Concarneau, tempête de 1954 : 26 ou 29 novembre (écrit « fin novembre »).
+- Trévarez, bombardement : 30 juillet ou nuit du 4 au 5 août 1944 (les deux sont cités).
+- Huelgoat : la légende de Gargantua serait reprise d'un récit du Léon écrit pour les guides de la Belle Époque (Wikipédia).
+
+**Presqu'île de Crozon**
+- Landévennec : bénédictins qui décident d'acheter le 18 juin 1950 (fiche) ou rachat en 1958 (INA).
+- Croix de Pen-Hir inaugurée le 15 juillet 1951 (fiche) ou « dans les années 1960 » (Wikipédia).
+- Rocamadour de Camaret, bulle : 1372 (fiche) ou 1373 (Infobretagne).
+
+**Pays Bigouden et Penn Sardin**
+- Sainte-Marine : bac sauté le 11 octobre 1944 (fiche) ou vendredi 11 août 1944 (saint-guenole.net ; le 11 août 1944 était bien un vendredi).
+- Eckmühl : explosifs posés fin de l'été 1943 (fiche) ou neuf mines du 1er au 4 août 1944 (chronique).
+- Plomarc'h : destruction « vers 360 » (fiche) ou fin du IIIe siècle, peut-être 276 (Wikipédia).
+- Château de Pont-l'Abbé : XIVe siècle (fiche) ou premier château de pierre en 1240 (Wikipédia).
+- Île Tristan, siège de 1597 : du 25 mai à fin août (fiche) ou « un mois ou six semaines » (chanoine Moreau).
+
+**Cap Sizun**
+- Réserve : massacre des cormorans le 3 juillet 1957 (fiche) ou le 4 (Wikipédia Goulien).
+- Pointe du Van : croix de 1772 (fiche) ou calvaires de 1630 et 1740 (Wikipédia Cléden).
+- Böhlen : 14 octobre et 36 hommes (Wikipédia) ou 15 octobre et 32 hommes (Archives du Finistère) ; 25 morts pour les deux.
+- Séduisant (1796) : bilans divergents (680 morts, ou 700 sauvés sur 1 500).
+- Anomalie technique : dans pointe-du-raz.js, la source « Lucien Boulain : La Croix de Pennéarc'h » est rangée dans `videos[0].sources` au lieu de `sources`.
+
+## Pistes pour d'autres fiches (matière trouvée, non intégrée)
+- Château de Lanniron (Quimper) : camp de prisonniers Frontstalag 135 (1940-1946).
+- Fouesnant : révolte de Nédellec (1792). Plomelin : Alexandre Massé, « inventeur du bouton à quatre trous ».
+- Plomodiern : hydravion écrasé dans le bourg le 12 janvier 1939 (3 morts).
+- Douarnenez : naufrage de l'Eliza à Trezmalaouen le 21 décembre 1856 (six morts).
+- Camaret / Toulinguet : sémaphore de 1952, grotte de saint Riok, choléra de 1834 (107 morts).
+- Penmarc'h : ouragan du 11 janvier 1962 (Moros et Matelot, 25 victimes).
+- Plogoff : navette Bestrée–Sein (1949-1971), arrêtée après une noyade de 3 personnes.
+- Beuzec : combats de Lesven, 26 août 1944. Saint-Goazec : équipe Jedburgh parachutée en juillet 1944.
+
+## Sources les plus riches de cette passe
+- saint-guenole.net : chronique année par année de 1840 à 1972, de loin la plus riche (naufrages, sauvetages, guerre, tournages).
+- Infobretagne : sous-pages de communes (faits divers de l'état civil, procès, gibets, miracles).
+- Wikipédia : articles des **communes voisines** plus riches que ceux des lieux eux-mêmes.
+- Archives du Finistère (exposition « Aff mar à la Une ! »), Wikisource (Boulain 1895, Barzaz Breiz, Luzel, Sarah Bernhardt), POP Inventaire, INA.
+
+## Encore bloqués
+grandterrier.net, letelegramme.fr, ouest-france.fr, wrecksite.eu, snsm.org, gallica.bnf.fr, bcd.bzh,
+cedre.fr, archeosousmarine.net, relecture.patrimoine.bzh, francecrashes39-45.net.

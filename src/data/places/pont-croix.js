@@ -109,6 +109,12 @@ export default {
         { title: "Pourquoi les rues sont « Chères »", text: "En breton, on dit Ru Cher Vihan et Ru Cher Vras, la petite et la grande rue Chère. Selon l'historien R. Gargadennec (1964), cité par l'Office public de la langue bretonne, elles menaient à l'ancien château. Leur nom viendrait de leur forte pente : « chère » aurait eu en vieux français le sens de « choir », tomber." },
         { title: "La fontaine qui soignait les yeux", text: "Au nord-est de la ville, au bout de la Venelle Noire, la fontaine de la Vierge, Feunteun ar Werc'hez en breton, était réputée guérir les maux de vue. En 1792, on la démolit pour récupérer ses pierres et bâtir la fontaine de la Croix. En 1857, une habitante obtient du maire le droit de quêter pour la rebâtir : elle est inaugurée l'année suivante." },
         { title: "La plus imposante de son école", text: "En 1909, l'architecte Charles Chaussepied étudie l'« école de Pont-Croix », dont il suit les églises de Pont-l'Abbé à Châteaulin. Pour lui, l'intérieur de Notre-Dame-de-Roscudon en est « l'œuvre la plus imposante » : huit travées dans la nef, quatre dans le chœur. Rien de roman ne se voit plus à l'extérieur, et les quatre piliers de la croisée ont été renforcés pour porter le clocher." },
+        { title: "534 soldats contre le séminaire", text: "Le 29 janvier 1907, après la loi de séparation des Églises et de l'État, 534 soldats et gendarmes, menés par le préfet, enfoncent les portes du petit séminaire. Ils expulsent professeurs, élèves et parents, qui ont passé la nuit à prier. Le séminaire, replié à Quimper, ne rouvre à Pont-Croix qu'en 1919." },
+        { title: "Un hôpital dans le séminaire", text: "Pendant la Première Guerre mondiale, le séminaire abrite l'hôpital complémentaire n° 37. Huit soldats venus d'ailleurs y meurent. Ils reposent dans le carré militaire du cimetière." },
+        { title: "L'incendie de 2006", text: "Dans la nuit du 27 octobre 2006, un incendie ravage plus de la moitié des bâtiments de l'ancien petit séminaire." },
+        { title: "Deux avocats guillotinés", text: "Olivier Jean Morvan et Guillaume Herpeu, avocats de Pont-Croix et membres du directoire du département, sont accusés de fédéralisme. Ils sont guillotinés à Brest le 22 mai 1794." },
+        { title: "Un roman qui fâche", text: "En 1931, Jeanne Nabert publie Le Cavalier de la mer, prix du premier roman. Derrière la ville de « Bourg-le-Cap », on reconnaît Pont-Croix et sa bourgeoisie. Le livre est mal reçu en ville. En 1933, l'autrice doit faire face à un procès." },
+        { title: "Ville de cinéma", text: "Pont-Croix a servi de décor à La Merveilleuse Visite de Marcel Carné (1974), à Vos gueules, les mouettes ! de Robert Dhéry (1974) et au film allemand Frau Ella (2013)." },
       ],
     },
   ],
@@ -117,8 +123,10 @@ export default {
     { year: 'v. 1450', text: 'Jean de Rosmadec fait élever le clocher et sa flèche.' },
     { year: '1652', text: 'Installation des Ursulines, dont le couvent deviendra le petit séminaire.' },
     { year: '1862', text: 'L\'église est classée monument historique.' },
+    { year: "1907", text: "Le 29 janvier, expulsion du petit séminaire par 534 soldats et gendarmes." },
     { year: '1987', text: 'La tempête abat la flèche de l\'église, restaurée ensuite.' },
     { year: '1993', text: 'Le Marquisat est inscrit monument historique.' },
+    { year: "2006", text: "Incendie de l'ancien petit séminaire, dans la nuit du 27 octobre." },
     { year: '2024', text: 'Fin de la rénovation du petit séminaire, inaugurée par Stéphane Bern.' },
     { year: '2025', text: 'Premier village de France élu « Best Tourism Village » par ONU Tourisme.' },
   ],
@@ -183,6 +191,20 @@ export default {
       "source": {
         "label": "Bulletin de la Société archéologique du Finistère, 1883, p. 33-51",
         "url": "https://documents.cap-sizun.com/117-notes-archeologiques-sur-le-cap-sizun-avec-indication-des-endroits-a-explorer.html"
+      }
+    },
+    {
+      "kind": "Croyance",
+      "title": "Le pont Physique",
+      "paragraphs": [
+        "Entre Audierne et Pont-Croix, le pont de Suguensou a longtemps été surnommé « pont Physique ». Le nom vient de l'abbé Roland Guizouarn, professeur de physique au petit séminaire, le « père Physique ». Il y menait les séminaristes en promenade le dimanche.",
+        "On racontait que des jeteurs de sort hantaient l'endroit. Des paysans qui revenaient de la foire de Pont-Croix y auraient été jetés dans le fossé et volés par une force surnaturelle."
+      ],
+      "truth": "Croyance populaire rapportée par Serge Duigou et Jean Failler (2013). Seule l'origine du surnom est attestée.",
+      "teller": "Serge Duigou et Jean Failler, La Cornouaille dans tous ses états (2013)",
+      "source": {
+        "label": "Wikipédia : Pont-Croix",
+        "url": "https://fr.wikipedia.org/wiki/Pont-Croix"
       }
     },
   ],

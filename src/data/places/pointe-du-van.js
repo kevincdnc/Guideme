@@ -98,6 +98,11 @@ export default {
         { title: "Castel-Meur, la cité gauloise brûlée", text: "Sur la même côte de Cléden, l'oppidum de Castel-Meur barre un promontoire au-dessus de la mer. Les fouilles de Paul du Châtellier (1890) y ont compté 95 habitations gauloises détruites par un incendie, et retrouvé une paire de meules encore en place au coin d'une hutte. Le site est classé monument historique depuis 1921." },
         { title: "Saint They, alias saint Day", text: "En breton, la chapelle s'appelle Chapel Sant-Tei. Selon l'Office public de la langue bretonne, Tei est une forme très ancienne de Dei : on lit Sancti Tuocci vers 1118-1126, puis Sainctey en 1540. Le saint, présenté comme un disciple de saint Guénolé, est connu en Cornouailles britannique sous le nom de saint Day. Il a aussi donné son nom à la commune de Lothey. Pour distinguer cette chapelle de celles de Poullan et de Plouhinec, on dit parfois Sant Tei ar Raz, « saint They du Raz »." },
         { title: "Des centaines de mégalithes", text: "En 1922, Hyacinthe Le Carguet décrit la falaise nord du Cap Sizun comme une suite de dolmens, de Beuzec jusqu'à la pointe du Van, entre la voie romaine et le bord de la falaise. Beaucoup de grosses pierres avaient fini dans les clôtures des champs. Le groupe le plus important était à Kériolet, près de Trouguer, en Cléden : un seul champ d'une quarantaine d'ares en était couvert. La plupart ont été brisés pour récupérer la pierre." },
+        { title: "« Plus beau que la pointe du Raz »", text: "Au début des années 1920, un lecteur du journal L'Ouest-Éclair écrit que la pointe du Van est « presque inconnue du touriste pour la bonne raison qu'il n'y a ni routes ni hôtels ». Pour lui, « c'est bien plus beau que la pointe du Raz »." },
+        { title: "Le port du Vorlen", text: "Au Vorlen, une cale et un débarcadère sont construits en 1892. En 1926, on agrandit la plateforme et on installe un treuil pour hisser les bateaux. Aujourd'hui, le port abrite des ligneurs du raz de Sein." },
+        { title: "Deux ex-votos de marins", text: "Dans la chapelle Saint-They, un autel latéral porte un voilier en ex-voto. L'autre porte une bouée de sauvetage." },
+        { title: "Les calvaires de Saint-They", text: "Près de la chapelle, un calvaire de 1630 porte une croix à statues dos à dos, sortie de l'atelier du sculpteur Roland Doré. Un autre, à croix monolithe, date de 1740." },
+        { title: "L'Étoile-du-Nord, 1893", text: "En septembre 1893, la chaloupe Étoile-du-Nord, qui revient de la pêche aux homards, fait naufrage au large de Cléden. Trois hommes meurent, un seul survit." },
       ],
     },
   ],
@@ -225,6 +230,20 @@ export default {
         "url": "https://documents.cap-sizun.com/161-le-cap-sizun-a-l-epoque-neolithique.html"
       }
     },
+    {
+      "kind": "Tradition",
+      "title": "La Fontenelle et la croix d'or",
+      "paragraphs": [
+        "Selon la tradition, le brigand ligueur La Fontenelle aurait eu un de ses repaires au Castel-Meur, pendant les guerres de la Ligue.",
+        "De là, il aurait fait des incursions dans les environs et volé la croix d'or de l'église de Cléden."
+      ],
+      "truth": "C'est une tradition rapportée par Daniel Bernard en 1910. Aucun document ne prouve la présence de La Fontenelle au Castel-Meur.",
+      "teller": "Tradition rapportée par Daniel Bernard (1910)",
+      "source": {
+        "label": "Wikipédia : Cléden-Cap-Sizun",
+        "url": "https://fr.wikipedia.org/wiki/Cl%C3%A9den-Cap-Sizun"
+      }
+    },
   ],
   sources: [
     { label: "Ministère de la Culture, POP : chapelle de Saint-They (PA00089868)", url: 'https://pop.culture.gouv.fr/notice/merimee/PA00089868' },
@@ -239,6 +258,7 @@ export default {
     { label: "Inventaire du patrimoine (POP) : les moulins de Cléden-Cap-Sizun", url: "https://pop.culture.gouv.fr/notice/merimee/IA00005987" },
     { label: "Office public de la langue bretonne : les noms de lieux de Cléden-Cap-Sizun, Kledenn-ar-C'hab (2009)", url: "https://www.brezhoneg.bzh/include/viewFile.php?idtf=3422&path=d9%2F3422_955_Anviou-lec-h-Kledenn-ar-C-hab.pdf" },
     { label: "H. Le Carguet : Le Cap Sizun à l'époque néolithique, Bulletin de la Société archéologique du Finistère (1922)", url: "https://documents.cap-sizun.com/161-le-cap-sizun-a-l-epoque-neolithique.html" },
+    { label: "Wikipédia : Cléden-Cap-Sizun", url: "https://fr.wikipedia.org/wiki/Cl%C3%A9den-Cap-Sizun" },
   ],
   pois: [
     { name: 'Chapelle Saint-They', coords: [-4.712046, 48.060158] },

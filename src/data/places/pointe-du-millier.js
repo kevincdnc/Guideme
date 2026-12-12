@@ -122,6 +122,8 @@ export default {
         { title: "Le moulin de la côte", text: "En breton, le moulin de Kériolet se dit Meilh Gerioled : meilh est la forme cornouaillaise de milin, « moulin ». Selon des habitants interrogés par l'Office public de la langue bretonne, il y avait deux moulins à cet endroit, aussi appelé Meilh an Aod, « le moulin de la côte ». Kerioled pourrait venir d'un vieux nom breton, Riuuoret, formé sur uuored, « secours », comme le suggère la forme Keryoret de 1617." },
         { title: "95 ares de lande", text: "Pour bâtir le phare, l'État achète 95 ares de lande à la ferme voisine de Kériolet. Le chantier est confié à Eugène Guillerm (ou Guillerme), entrepreneur à Pont-l'Abbé, qui l'accepte le 2 août 1879. La réception définitive des travaux a lieu le 5 avril 1882." },
         { title: "Une citerne et une étable", text: "Au pignon ouest, une citerne voûtée de 10 mètres cubes recueillait l'eau. Contre l'autre pignon s'adossait un petit bâtiment qui servait de lieux d'aisance et d'étable. Le garde-corps de la plate-forme du feu porte la date de 1880, et le toit de zinc de la lanterne une girouette à double flèche." },
+        { title: "Le départ du Moïse", text: "À Pors-Lanvers, petit port de Beuzec à l'est de la pointe, une plaque rappelle le départ du bateau Moïse vers l'Angleterre, dans la nuit du 23 au 24 août 1943." },
+        { title: "La fête de la mer", text: "Chaque été, en août, Pors-Lanvers organise la fête de la mer : sorties en mer avec la SNSM, poisson fumé, fabrication de casiers, chants de marins et randonnées sur le GR 34." },
       ],
     },
   ],
@@ -180,6 +182,23 @@ export default {
   practical: [
     { icon: 'hike', title: 'À pied', text: 'Le GR34 relie le phare, le moulin de Kériolet et le bateau de pierre, sur la lande à 500 m de la falaise.' },
     { icon: 'warn', title: 'Sécurité', text: 'Falaises de 70 m : restez sur le sentier, surtout par vent fort.' },
+  ],
+  legends: [
+    {
+      "kind": "Légende",
+      "title": "La princesse de Castel-Coz",
+      "paragraphs": [
+        "Sur la pointe voisine de Beuzec, l'éperon barré de Castel-Coz portait autrefois, dit-on, le château d'une princesse d'une grande beauté. Autour, des demeures somptueuses et des jardins suspendus.",
+        "Un roi voisin, jaloux, l'assiège et prend la forteresse. Vaincue, la princesse se jette du haut du promontoire dans la mer. Avant de sauter, elle jette un sort sur son domaine.",
+        "Quand le roi entre dans la place, il ne trouve plus qu'« un amas de cabanes sordides ». À la place des jardins, il n'y a plus « que de la fougère et de la mousse »."
+      ],
+      "truth": "Légende publiée par J. Courcuff dans L'Ouest-Éclair du 11 août 1930. Castel-Coz est un éperon barré, une fortification ancienne, pas un palais.",
+      "teller": "J. Courcuff, L'Ouest-Éclair (1930)",
+      "source": {
+        "label": "Wikipédia : Beuzec-Cap-Sizun",
+        "url": "https://fr.wikipedia.org/wiki/Beuzec-Cap-Sizun"
+      }
+    },
   ],
   sources: [
     { label: "Office public de la langue bretonne : les noms de lieux de Beuzec-Cap-Sizun, Beuzeg-ar-C'hab (Beg ar Milier, Ar San)", url: 'https://www.brezhoneg.bzh/include/viewFile.php?idtf=3423&path=18%2F3423_632_Anviou-lec-h-Beuzeg-ar-C-hab.pdf' },

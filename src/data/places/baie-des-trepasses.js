@@ -106,6 +106,8 @@ export default {
         { title: "Ar Yeun, le vrai nom de l'étang", text: "En breton, l'étang derrière la plage ne s'appelle pas « étang de Laoual ». Selon l'Office public de la langue bretonne, son nom est Ar Yeun, « le marais » : il désigne toute la zone basse entre Cléden-Cap-Sizun et Plogoff, avec son plan d'eau. Laoual est le nom d'un village de Plogoff, et le cadastre de 1836 parlait d'« étang du Loc'h »." },
         { title: "Des prairies sous l'eau", text: "Le 16 juin 1901, le conseil municipal de Cléden demande que les propriétaires des terrains entre l'étang et la baie soient obligés d'ouvrir un passage vers la mer. Par grandes pluies, l'eau de l'étang n'a pas d'issue et noie les prairies voisines. En 1899, le conseil notait déjà que le chemin du bourg à la baie servait aux habitants à venir chercher les engrais marins." },
         { title: "Une rivière détournée ?", text: "Pour Hyacinthe Le Carguet, en 1922, la rivière qui suit la vallée centrale du Cap Sizun se jetait autrefois dans la baie des Trépassés. Une colline, entre Kervizinic et Kergaradec, l'aurait ensuite repoussée vers l'est. Depuis, deux courants vont l'un vers l'autre dans le même lit, puis se rejoignent pour se jeter au sud, à l'anse du Loc'h. C'est son explication, pas une étude géologique." },
+        { title: "Un casino sur la baie ?", text: "En 1895, Lucien Boulain note qu'« il est question d'établir un casino dans le vallon donnant sur la Baie des Trépassés ». Le projet ne voit pas le jour." },
+        { title: "Sarah Bernhardt peint sur la plage", text: "Au début des années 1870, Sarah Bernhardt séjourne douze jours à Audierne. Après la pointe du Raz, elle descend chaque jour à la baie des Trépassés. Elle s'y baigne, déjeune, puis peint jusqu'au coucher du soleil. Les enfants du pays viennent chaque jour plus nombreux la regarder." },
       ],
     },
   ],
@@ -240,6 +242,33 @@ export default {
         url: "https://fr.wikisource.org/wiki/Page:Souvestre_-_Les_Derniers_Bretons_(tome_1),_1836.djvu/168"
       }
     },
+    {
+      "kind": "Croyance",
+      "title": "L'étang sans fond",
+      "paragraphs": [
+        "En 1895, Lucien Boulain se demande si l'église de Laoual, où quarante seigneurs de la ville d'Ys venaient à la messe, ne dort pas au fond de l'étang voisin.",
+        "Les riverains, écrit-il, disent l'étang de Laoual « insondable »."
+      ],
+      "truth": "Croyance rapportée par Boulain. Rien ne confirme qu'une église ait existé sous l'étang.",
+      "teller": "Lucien Boulain, Souvenirs de la Basse Cornouaille (1895)",
+      "source": {
+        "label": "Lucien Boulain : Souvenirs de la Basse Cornouaille, livraison 1, Cap-Sizun, d'Audierne au Bec du Raz (1895), Wikisource",
+        "url": "https://fr.wikisource.org/wiki/Souvenirs_de_la_Basse_Cornouaille/Livraison_1/Cap-Sizun._%E2%80%94_d%E2%80%99Audierne_au_Bec_du_Raz"
+      }
+    },
+    {
+      "kind": "Tradition",
+      "title": "Les lépreux de la voie romaine",
+      "paragraphs": [
+        "Au Moyen Âge, la lèpre atteint le Cap Sizun. Selon la tradition, les malades vivaient surtout le long de la voie romaine qui aboutit à Trouguer, face à la baie des Trépassés."
+      ],
+      "truth": "Hyacinthe Le Carguet rapporte cette tradition en 1893. Il s'appuie aussi sur des noms de lieux comme ar c'hlaon, « la maladrerie ». Le lieu exact n'est pas établi.",
+      "teller": "Hyacinthe Le Carguet (1893)",
+      "source": {
+        "label": "H. Le Carguet : Traditions populaires sur les épidémies dans le Cap-Sizun (1893), transcription Cap-Sizun.com",
+        "url": "https://documents.cap-sizun.com/127-traditions-populaires-sur-les-epidemies-dans-le-cap-sizun.html"
+      }
+    },
   ],
   sources: [
     { label: "Bécédia (Gilles Simon, 2016) : La mobilisation de Plogoff", url: 'https://bcd.bzh/becedia/fr/la-mobilisation-de-plogoff' },
@@ -258,6 +287,9 @@ export default {
     { label: "Office public de la langue bretonne : les noms de lieux de Cléden-Cap-Sizun, Kledenn-ar-C'hab (2009)", url: "https://www.brezhoneg.bzh/include/viewFile.php?idtf=3422&path=d9%2F3422_955_Anviou-lec-h-Kledenn-ar-C-hab.pdf" },
     { label: "Archives du Finistère, Cléden-Cap-Sizun : registre des délibérations du conseil municipal (1885-1929), 9 E-dépôt 3 (transcription Cap-Sizun.com)", url: "https://documents.cap-sizun.com/185-cleden-cap-sizun-registre-des-deliberations-du-conseil-municipal-1885-1929.html" },
     { label: "H. Le Carguet : Le Cap Sizun à l'époque néolithique, Bulletin de la Société archéologique du Finistère (1922)", url: "https://documents.cap-sizun.com/161-le-cap-sizun-a-l-epoque-neolithique.html" },
+    { label: "Lucien Boulain : Souvenirs de la Basse Cornouaille, livraison 1, Cap-Sizun, d'Audierne au Bec du Raz (1895), Wikisource", url: "https://fr.wikisource.org/wiki/Souvenirs_de_la_Basse_Cornouaille/Livraison_1/Cap-Sizun._%E2%80%94_d%E2%80%99Audierne_au_Bec_du_Raz" },
+    { label: "Sarah Bernhardt : Ma double vie, chapitre XXIII (1907), Wikisource", url: "https://fr.wikisource.org/wiki/Ma_double_vie/23" },
+    { label: "H. Le Carguet : Traditions populaires sur les épidémies dans le Cap-Sizun (1893), transcription Cap-Sizun.com", url: "https://documents.cap-sizun.com/127-traditions-populaires-sur-les-epidemies-dans-le-cap-sizun.html" },
   ],
   pois: [
   ],

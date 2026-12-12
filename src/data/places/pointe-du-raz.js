@@ -121,7 +121,12 @@ export default {
     { year: '1839', text: 'Allumage du phare du Bec du Raz, sur la pointe (aujourd\'hui le sémaphore).' },
     { year: '1887', text: 'Les feux de la pointe s\'éteignent à l\'allumage du phare de la Vieille.' },
     { year: "1888", text: "Le conseil de Cléden demande au préfet d'interdire aux habitants du littoral de la pointe de brûler le goémon du 1er mai au 1er septembre : la fumée nuirait aux récoltes." },
+    { year: "1903", text: "Le 27 février, le steamer anglais Ottercaps fait naufrage sur les rochers de Feuntenot, près de Plogoff. Douze corps sont inhumés à Plogoff le 1er mars." },
     { year: "1904", text: "Inauguration de Notre-Dame des Naufragés, le 3 juillet." },
+    { year: "1925", text: "Un touriste belge se tue en tombant dans le Trou de l'Enfer." },
+    { year: "1944", text: "Le 3 février, la pinasse Jouet des Flots, qui doit conduire les résistants Pierre Brossolette et Émile Bollaert vers une frégate anglaise, fait naufrage près de la pointe. Elle s'échoue à Feunteun Aod." },
+    { year: "1977", text: "Le 2 mai, 120 tonnes de pétrole du Böhlen sont versées dans d'anciens blockhaus de Plogoff, près de la pointe. Un soldat meurt emporté par la mer en nettoyant la côte." },
+    { year: "1979", text: "Le 29 juin, EDF demande la déclaration d'utilité publique : quatre réacteurs de 1 300 MW, une plateforme de 107 ha à terre et 77 ha en mer, entre Feunteun Aod et la pointe Diameur." },
     { year: '1987', text: 'Décret du 21 décembre : la pointe est classée parmi les sites du Finistère (369 hectares).' },
     { year: '1962', text: 'Construction de la cité commerciale contre le sémaphore.' },
     { year: '1976', text: 'Les 9, 10 et 11 juin, les habitants bloquent les sondages d\'EDF : début de la mobilisation contre le projet de centrale nucléaire de Plogoff.' },
@@ -367,6 +372,42 @@ export default {
         url: "https://archive.org/details/voyagedanslefini02camb/page/257/mode/1up"
       }
     },
+    {
+      "kind": "Récit",
+      "title": "Sarah Bernhardt dans l'Enfer de Plogoff",
+      "paragraphs": [
+        "Dans ses mémoires, Sarah Bernhardt raconte un séjour de douze jours à Audierne, chez le père Batifoullé. Chaque jour, elle part pour la pointe du Raz et la baie des Trépassés. Elle fait cinq fois le tour de la pointe en onze jours.",
+        "Elle veut descendre dans la crevasse de l'« Enfer du Plogoff ». Le gardien refuse longtemps. Elle obtient gain de cause avec cinq louis et un certificat qui le décharge de toute responsabilité. On lui attache une corde à la taille. Le gardien Lucas lui chausse les mains de sabots cloutés, pour se protéger des parois.",
+        "Avant la descente, l'homme se signe et murmure : « C'est les naufragés qui sont là sous les pierres, en bas. C'est eux qui dansent au clair de lune sur la plage des Trépassés. »",
+        "Au fond, elle voit des yeux partout autour d'elle. Remontée, elle raconte sa peur au gardien. Il se signe : « C'est les yeux des naufragés. Faut pas rester là. » Ce n'est qu'à l'hôtel qu'elle apprend ce qu'elle a vu : des pieuvres.",
+        "Elle passe ses derniers jours de congé assise dans une encoche de rocher « qu'on a surnommée le fauteuil Sarah Bernhardt »."
+      ],
+      "truth": "Le récit est de Sarah Bernhardt elle-même, en 1907, avec sa part de mise en scène. Elle situe le voyage « il y a trente-cinq ans », soit au début des années 1870. Le « fauteuil Sarah Bernhardt » n'est attesté ici que par ses mémoires.",
+      "teller": "Sarah Bernhardt, Ma double vie (1907)",
+      "source": {
+        "label": "Sarah Bernhardt : Ma double vie, chapitre XXIII (1907), Wikisource",
+        "url": "https://fr.wikisource.org/wiki/Ma_double_vie/23"
+      }
+    },
+    {
+      "kind": "Dicton",
+      "title": "Le gouvernail ou le rocher",
+      "paragraphs": [
+        "Dans le raz, par temps calme, la houle du large peut porter un voilier en travers des courants. Il ne peut plus gouverner. Les marins du Cap Sizun le disent en un proverbe.",
+        "En 1895, Lucien Boulain le cite. Il note aussi que les guides de la pointe montrent aux touristes des rochers à figures : un crocodile en granit, la pierre du moine couché, la grande cheminée."
+      ],
+      "quote": {
+        "text": "Nep ne sent ket ouc'h ar stur, ouc'h ar garrec a ra zur.",
+        "lang": "br",
+        "translation": "« Si le navire n'obéit pas au gouvernail, il le fera sûrement au rocher » (traduction de Lucien Boulain)."
+      },
+      "truth": "Dicton de marins rapporté par Lucien Boulain en 1895. Les noms des rochers sont, dit-il lui-même, « des noms de convention ».",
+      "teller": "Lucien Boulain, Souvenirs de la Basse Cornouaille (1895)",
+      "source": {
+        "label": "Lucien Boulain : Souvenirs de la Basse Cornouaille, livraison 1, Cap-Sizun, d'Audierne au Bec du Raz (1895), Wikisource",
+        "url": "https://fr.wikisource.org/wiki/Souvenirs_de_la_Basse_Cornouaille/Livraison_1/Cap-Sizun._%E2%80%94_d%E2%80%99Audierne_au_Bec_du_Raz"
+      }
+    },
   ],
   sources: [
     { label: "Décision du 31 juillet 2019 renouvelant le label Grand Site de France (vise le décret de classement du 21 décembre 1987)", url: 'https://aida.ineris.fr/reglementation/decision-310719-relative-renouvellement-label-grand-site-france-pointe-raz-cap-sizun' },
@@ -392,5 +433,11 @@ export default {
     },
     { label: "Archives du Finistère, Cléden-Cap-Sizun : registre des délibérations du conseil municipal (1885-1929), 9 E-dépôt 3 (transcription Cap-Sizun.com)", url: "https://documents.cap-sizun.com/185-cleden-cap-sizun-registre-des-deliberations-du-conseil-municipal-1885-1929.html" },
     { label: "Bécédia (Gilles Simon, 2022) : Sonerien Du, 50 ans de festoù-noz (1972-2022)", url: "https://bcd.bzh/becedia/fr/sonerien-du-50-ans-de-festou-noz-1972-2022" },
+    { label: "Sarah Bernhardt : Ma double vie, chapitre XXIII (1907), Wikisource", url: "https://fr.wikisource.org/wiki/Ma_double_vie/23" },
+    { label: "Lucien Boulain : Souvenirs de la Basse Cornouaille, livraison 1, Cap-Sizun, d'Audierne au Bec du Raz (1895), Wikisource", url: "https://fr.wikisource.org/wiki/Souvenirs_de_la_Basse_Cornouaille/Livraison_1/Cap-Sizun._%E2%80%94_d%E2%80%99Audierne_au_Bec_du_Raz" },
+    { label: "Wikipédia : Plogoff", url: "https://fr.wikipedia.org/wiki/Plogoff" },
+    { label: "Wikipédia : Böhlen (pétrolier)", url: "https://fr.wikipedia.org/wiki/B%C3%B6hlen_(p%C3%A9trolier)" },
+    { label: "Wikipédia : Audierne-Esquibien", url: "https://fr.wikipedia.org/wiki/Audierne-Esquibien" },
+    { label: "Archives du Finistère, Aff mar à la Une ! : projet de centrale nucléaire à Plogoff", url: "https://archives.finistere.fr/decouvrir/expositions-virtuelles/aff-mar-la-une/projet-de-centrale-nucleaire-plogoff" },
   ],
 };

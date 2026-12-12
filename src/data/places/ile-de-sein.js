@@ -130,17 +130,30 @@ export default {
         { title: "Le maïs, abandonné faute de moulin", text: "En 1825, on essaie de cultiver le maïs sur l'île. La récolte est bonne, mais on y renonce vite : les braou, les moulins à bras, ne pouvaient pas moudre ce grain." },
         { title: "La meule bavarde", text: "Sur l'île, le mot braou avait aussi un sens figuré. On appelait une femme bavarde eur Vrao, du nom du moulin à bras, comme la meule du dessus qui tourne toujours. Dans le Cap, on le disait d'une fillette qui ne tient pas en place." },
         { title: "Des cuvettes dans la roche", text: "En 1893, Le Carguet note qu'on creusait encore peu de temps auparavant des cuvettes dans les rochers de l'île, pour recueillir l'eau de pluie, ou le sel laissé par l'évaporation de l'eau de mer." },
+        { title: "Le Böhlen, octobre 1976", text: "Le 14 octobre 1976, le pétrolier est-allemand Böhlen coule dans la tempête au large de Sein. 25 marins meurent. Les pêcheurs de l'île n'ont pas été prévenus du naufrage. Ils sortent en voyant une chaloupe vide à la dérive. Le Patience, bateau d'un Sénan, recueille deux survivants. Au total, sept bateaux de l'île ramènent deux rescapés et les corps de huit personnes, deux femmes et six hommes. « On avait déjà vu des oiseaux mazoutés, mais pas encore des êtres humains… », confie un marin sénan au journal Mouez Enez Sun." },
+        { title: "La marée noire arrive d'abord à Sein", text: "Le pétrole du Böhlen touche d'abord les rivages de l'île, puis la côte. Trois jours après le naufrage, le maire, Alain Leroy, s'oppose aux produits dispersants, jugés nocifs. Au printemps 1977, le navire de forage Pétrel pompe les 2 500 tonnes de fioul restées dans l'épave. Les 40 tonnes de pétrole ramassées sur l'île sont enfouies près de Quimper, à Toulven. Elles polluent la nappe d'eau des agriculteurs et doivent être déterrées puis brûlées." },
+        { title: "Des bébés homards près du phare", text: "En 1950, il fallait 20 casiers pour prendre 20 homards autour de l'île. En 1975, il en faut 500. Cette année-là, l'île compte 835 habitants, et 173 des 180 hommes sont marins-pêcheurs. Une coopérative lance une écloserie, construite en 1976 près du grand phare. Elle vise 300 000 jeunes homards par an. L'eau est trop froide : en 1980, la production est nulle. On pense même utiliser l'eau chaude de la future centrale de Plogoff. L'écloserie fonctionne de 1978 à 1986." },
+        { title: "La coiffe noire", text: "Vers 1880, une épidémie de choléra frappe l'île. Avant, les coiffes des Sénanes étaient blanches. Après l'épidémie, la coiffe de deuil, noire, devient la coiffe de tous les jours." },
+        { title: "Une église portée sur la tête", text: "L'église de l'île est bâtie de 1898 à 1901. Une inscription en breton y rappelle que « les hommes ont extrait la pierre de la grève et les femmes l'ont transportée sur leur tête jusqu'ici »." },
+        { title: "Une musaraigne qui n'existe qu'ici", text: "Une sous-espèce de musaraigne ne vit que sur l'île : la crocidure de l'île de Sein (Crocidura suaveolens enez-sizunensis)." },
       ],
     },
   ],
   timeline: [
     { year: '−5500', text: 'Barrages et murs de granit, aujourd\'hui sous 9 m d\'eau.' },
     { year: 'Ier s.', text: 'Pomponius Mela évoque l\'oracle de « Sena ».' },
+    { year: "1756", text: "Une grande marée, ajoutée à une tornade, manque de dévaster l'île." },
+    { year: "1796", text: "Le 16 décembre, les Sénans sauvent environ 700 hommes du vaisseau Séduisant, brisé près de Tévennec (le bilan varie selon les sources)." },
+    { year: "1830", text: "La mer envahit l'île en plein jour." },
+    { year: "1896", text: "Tempête des 4 et 5 décembre : l'île est presque couverte par la mer, des maisons sont évacuées." },
     { year: '1919', text: 'Une tempête submerge toute l\'île.' },
     { year: '1940', text: '128 îliens rejoignent de Gaulle en Angleterre.' },
     { year: '1944', text: 'Les Allemands quittent l\'île le 4 août, après avoir détruit le grand phare.' },
     { year: '1958', text: 'Tournage de « La Mer et les Jours » ; Alain Kaminker y perd la vie.' },
+    { year: "1976", text: "Naufrage du pétrolier Böhlen, le 14 octobre : marée noire sur l'île." },
+    { year: "1978", text: "Le 12 janvier, l'escorteur d'escadre Duperré talonne dans le raz. Le canot de sauvetage de Sein évacue la majeure partie de l'équipage." },
     { year: '1980', text: 'Baptême du canot de sauvetage Ville de Paris.' },
+    { year: "2006", text: "Le 26 mai, l'industriel Édouard Michelin et le patron-pêcheur Guillaume Normant meurent dans le naufrage du ligneur Liberté. L'épave repose par 70 mètres de fond, à 15 km à l'ouest de l'île." },
     { year: '2017', text: 'Arrivée du canot tous temps Yves et François Olivaux.' },
   ],
   archives: [
@@ -331,6 +344,20 @@ export default {
         url: "https://archive.org/details/lalgendedelamo01lebruoft/page/207/mode/1up"
       }
     },
+    {
+      "kind": "Croyance",
+      "title": "Le buveur pétrifié",
+      "paragraphs": [
+        "Sur la côte ouest de l'île se dresse une énorme pierre branlante. Elle a, écrit Lucien Boulain en 1895, « la configuration complète d'un homme tirant la langue d'un pied vers la mer ».",
+        "Pour lui, « ce doit être un buveur pétrifié condamné au supplice de Tantale » : il a la mer à ses pieds, sans pouvoir boire."
+      ],
+      "truth": "C'est un jeu d'imagination de l'auteur, comme les rochers à figures de la pointe du Raz. Le texte ne situe pas précisément la pierre.",
+      "teller": "Lucien Boulain, Souvenirs de la Basse Cornouaille (1895)",
+      "source": {
+        "label": "Lucien Boulain : Souvenirs de la Basse Cornouaille, livraison 1, Cap-Sizun, d'Audierne au Bec du Raz (1895), Wikisource",
+        "url": "https://fr.wikisource.org/wiki/Souvenirs_de_la_Basse_Cornouaille/Livraison_1/Cap-Sizun._%E2%80%94_d%E2%80%99Audierne_au_Bec_du_Raz"
+      }
+    },
   ],
   sources: [
     { label: "H. Le Carguet : Le culte du soleil, la génération par le feu, Bulletin de la Société archéologique du Finistère (1898)", url: 'https://documents.cap-sizun.com/131-le-culte-du-soleil-la-generation-par-le-feu-folklore-du-cap-sizun-et-de-l-ile-de-sein.html' },
@@ -362,6 +389,11 @@ export default {
       url: "https://archive.org/details/lalgendedelamo01lebruoft/page/207/mode/1up"
     },
     { label: "H. Le Carguet : Meules et molettes préhistoriques, gauloises et romaines trouvées dans le Cap-Sizun, Bulletin de la Société archéologique du Finistère (1893)", url: "https://documents.cap-sizun.com/128-meules-et-molettes-prehistoriques-gauloises-et-romaines-trouvees-dans-le-cap-sizun.html" },
+    { label: "Wikipédia : Böhlen (pétrolier)", url: "https://fr.wikipedia.org/wiki/B%C3%B6hlen_(p%C3%A9trolier)" },
+    { label: "Archives du Finistère, Aff mar à la Une ! : perte de l'Olympic Bravery et du Böhlen", url: "https://archives.finistere.fr/histoires-animees/expositions-numeriques/aff-mar-la-une/perte-de-lolympic-bravery-et-du-bohlen" },
+    { label: "Archives du Finistère, Aff mar à la Une ! : l'écloserie à homards de l'Île-de-Sein", url: "https://archives.finistere.fr/decouvrir/expositions-virtuelles/aff-mar-la-une/lecloserie-homards-de-lile-de-sein" },
+    { label: "Wikipédia : Raz de Sein", url: "https://fr.wikipedia.org/wiki/Raz_de_Sein" },
+    { label: "Lucien Boulain : Souvenirs de la Basse Cornouaille, livraison 1, Cap-Sizun, d'Audierne au Bec du Raz (1895), Wikisource", url: "https://fr.wikisource.org/wiki/Souvenirs_de_la_Basse_Cornouaille/Livraison_1/Cap-Sizun._%E2%80%94_d%E2%80%99Audierne_au_Bec_du_Raz" },
   ],
   pois: [],
 };

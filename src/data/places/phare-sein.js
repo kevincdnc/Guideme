@@ -91,6 +91,7 @@ export default {
         { title: "Quatre éclats toutes les 25 secondes", text: "Le feu blanc d'origine du phare actuel lance quatre éclats groupés toutes les 25 secondes, visibles à plus de 27 milles. Le phare est inscrit monument historique depuis le 31 décembre 2015, avec les façades et toitures de ses bâtiments annexes." },
         { title: "Le phare de Goulenez", text: "Pour le Conservatoire du littoral, le grand phare est le phare de Goulenez, à la pointe ouest de l'île. Le site qu'il gère autour couvre 25 hectares." },
         { title: "Des façades refaites avec France Relance", text: "Dans le cadre du plan France Relance, les façades du phare et des bâtiments voisins ont été réhabilitées. La partie gîte patrimonial du projet est estimée à 600 000 euros." },
+        { title: "Des homards au pied du phare", text: "En 1976, la coopérative de l'île construit une écloserie à homards près du grand phare. Le site laisse de la place pour s'agrandir. Elle fonctionne de 1978 à 1986, sans atteindre ses objectifs : l'eau est trop froide." },
       ],
     },
   ],
@@ -116,6 +117,7 @@ export default {
     { label: "Conservatoire du littoral : restauration du phare de l'île de Sein", url: "https://www.conservatoire-du-littoral.fr/218-restauration-du-phare-de-l-ile-de-sein.htm" },
     { label: "Réserve de biosphère d'Iroise : phare de Goulénez", url: "https://www.reserve-biosphere-iroise.fr/point-d-interet/phare-de-goulenez/" },
     { label: "Inventaire du patrimoine (POP) : phare de l'île de Sein", url: "https://pop.culture.gouv.fr/notice/merimee/PA29000085" },
+    { label: "Archives du Finistère, Aff mar à la Une ! : l'écloserie à homards de l'Île-de-Sein", url: "https://archives.finistere.fr/decouvrir/expositions-virtuelles/aff-mar-la-une/lecloserie-homards-de-lile-de-sein" },
   ],
   pois: [],
 };
