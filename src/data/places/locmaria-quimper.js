@@ -120,6 +120,9 @@ export default {
         { title: "Des pompes à incendie dans l'église", text: "En février 1792, les 22 religieuses quittent le prieuré. L'église est fermée : le bras nord du transept sert de magasin de pompes à incendie, le bras sud est utilisé par l'armée. À partir de 1805, le prieuré devient la caserne Emeriau. L'église n'est rendue au culte qu'en 1857." },
         { title: "Une église peinte par Max Jacob", text: "En 1927, le poète Max Jacob peint l'église de Locmaria à la gouache. L'œuvre est conservée au musée des Beaux-Arts de Quimper." },
         { title: "Un cimetière carolingien", text: "Après l'abandon de la ville gallo-romaine, le site reste habité : un cimetière de l'époque carolingienne a été retrouvé sous la place Bérardier, au nord de l'église." },
+        { title: "Le tour à vache", text: "Dans les cours des faïenceries de Locmaria, on travaille d'abord la terre en plein air, dans des bacs, en sabots et en chapeau. Pour façonner les pièces, certains utilisent le « tour à vache » : une simple roue de charrette posée à plat, qu'on lance avec un bâton. Les pièces passent ensuite à l'atelier de peinture, puis au four, glissées dans des étuis de terre appelés gazettes." },
+        { title: "L'argile de Toulven", text: "La terre des faïences vient de l'anse de Toulven, un peu en aval sur l'Odet. On l'extrait à la belle saison, à la pelle et à la pioche, puis on la débarque place du Stivel, devant la Grande Maison. Elle viendrait de l'usure des granits du Stangala. Elle contient environ 60 % de silice et 25 % d'alumine. Très souple, elle se travaille aussi bien à la main qu'au tour." },
+        { title: "La fin des La Hubaudière", text: "Pendant près de 150 ans, les descendants d'Antoine de La Hubaudière dirigent la Grande Maison. La lignée s'arrête avec la Première Guerre mondiale : Guy, le dernier du nom, est tué au front. En 1917, Jules Verlingue, faïencier venu du Nord, rachète l'entreprise." },
       ],
     },
   ],
@@ -281,6 +284,7 @@ export default {
     { label: 'Wikipédia : Faïence de Quimper (inventaire de 1711, marques HB, AP, PB, HR, Keraluc, HB-Henriot)', url: 'https://fr.wikipedia.org/wiki/Fa%C3%AFence_de_Quimper' },
     { label: 'Wikipédia : Église Notre-Dame de Locmaria', url: 'https://fr.wikipedia.org/wiki/%C3%89glise_Notre-Dame_de_Locmaria' },
     { label: "Infobretagne : J. Trévédy, auditoires des justices et fourches patibulaires de Quimper (carcan de la prieure, 1679)", url: 'https://www.infobretagne.com/quimper-justice-fourches-patibulaires.htm' },
+    { label: "Marie-Christine Biet, Quimper d'antan, HC Éditions, 2012, p. 74 ; p. 72" },
   ],
   pois: [],
 };

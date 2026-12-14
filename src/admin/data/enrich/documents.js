@@ -4,6 +4,7 @@
 // Pour ajouter un document : notice ici + fichier <id>.json (infos, photos), puis l'importer dans DATA.
 import biet2020 from './biet-2020.json';
 import ptp2026 from './ptp-2026.json';
+import qda2012 from './qda-2012.json';
 
 export const DOCUMENTS = [
   {
@@ -60,9 +61,36 @@ export const DOCUMENTS = [
     },
     novelty: "Beaucoup de matière neuve et sourcée aux archives sur les chantiers et la vie des gardiens : 33 anecdotes ajoutées directement à 11 fiches de phares et à l'île de Sein, 2 mises en réserve (Ar-Men, pointe du Raz), 16 points à vérifier. Un phare sans fiche très documenté : Nividic (Ouessant), avec son téléphérique au-dessus de la mer. Environ 50 photos de tempête inventoriées par leur légende (droits réservés : à ne pas reprendre).",
   },
+  {
+    id: 'qda-2012',
+    type: 'Livre',
+    title: "Quimper d'antan",
+    author: 'Marie-Christine Biet (texte), Marc Cobac (iconographie)',
+    publisher: 'HC Éditions (Hervé Chopin), Paris, coll. « Images d\'antan »',
+    year: 2012,
+    pages: 96,
+    isbn: '978-2-35720-122-4',
+    scanned: '2026-12-14',
+    status: 'Lu',
+    missing: "Livre complet ; p. 48-49 et 51 rephotographiées à part. Beaucoup de petites légendes de cartes floues ou cachées par la main",
+    iconography: 'Près de 300 cartes postales anciennes (Collection Villard, G. Anglaret, Coll. E. H.…), années 1900-1930',
+    summary: "La même autrice que « Le Finistère d'antan », cette fois sur Quimper et ses environs, en six parties : le quartier de la cathédrale, la Terre-au-Duc, le long de l'Odet, vers Locmaria, les environs (vallée de l'Odet, Bénodet, Sainte-Marine, Loctudy, Beg-Meil) et le quotidien (faïenceries, petits métiers, pêche, marchés, costumes, fêtes, vie religieuse, loisirs). Chaque carte postale est commentée par un court texte d'histoire locale.",
+    novelty: "Beaucoup de petite histoire neuve pour la fiche de Quimper (théâtre né d'un legs, Pétain au 118e, décor de Lemordant, Lion-d'Or, Laënnec, Mont-Frugy, crêpe dentelle) et pour Locmaria (fabrication de la faïence). 10 anecdotes ajoutées directement aux fiches de Quimper et de Locmaria, les autres mises en réserve pour ne pas surcharger la fiche de ville. Le livre contient plusieurs erreurs (dates, noms) : 13 contradictions notées « à vérifier ».",
+    rating: {
+      score: 3,
+      verdict: "Bon pour Quimper et Locmaria, mais un livre de cartes postales : faits à recouper, et peu de chose hors de la ville.",
+      criteria: [
+        ['Faits neufs pour nos fiches', "157 infos neuves sur 271 (55 déjà sur nos fiches), surtout pour Quimper"],
+        ['Publié sur le site', "10 anecdotes dans 2 fiches (Quimper 7, Locmaria 3) ; 24 idées et points à vérifier en réserve"],
+        ['Matière pour de nouvelles fiches', "Bonne : Bénodet, Loctudy et Kerazan, Fouesnant et Beg-Meil, Lanniron, théâtre, préfecture, Mont-Frugy"],
+        ['Fiabilité', "Moyenne : plusieurs erreurs manifestes (Félix Faure en 1908, train en 1860, Le Nôtre au XVIIIe siècle) ; 13 contradictions notées"],
+        ['Images utilisables', "Cartes anciennes du domaine public probable, mais pas le scan : retrouver chaque original libre (Commons, Gallica)"],
+      ],
+    },
+  },
 ];
 
-export const DATA = { 'biet-2020': biet2020, 'ptp-2026': ptp2026 };
+export const DATA = { 'biet-2020': biet2020, 'ptp-2026': ptp2026, 'qda-2012': qda2012 };
 
 // Pays traditionnel d'une commune sans fiche (pour ranger les lieux à créer). Absent : « Autres pays ».
 export const COMMUNE_PAYS = {
@@ -72,8 +100,8 @@ export const COMMUNE_PAYS = {
   'Saint-Pol-de-Léon': 'haut-leon', Roscoff: 'haut-leon', Santec: 'haut-leon', Carantec: 'haut-leon', Plouescat: 'haut-leon',
   Sibiril: 'haut-leon', Taulé: 'haut-leon', Landivisiau: 'haut-leon',
   Crozon: 'crozon', 'Camaret-sur-Mer': 'crozon', Landévennec: 'crozon', Roscanvel: 'crozon',
-  Loctudy: 'pays-bigouden', 'Île-Tudy': 'pays-bigouden', Plozévet: 'pays-bigouden',
-  Quimper: 'glazik', 'Ergué-Gabéric': 'glazik', Coray: 'glazik', Plogonnec: 'glazik', 'Plonévez-Porzay': 'glazik',
+  Loctudy: 'pays-bigouden', 'Le Guilvinec': 'pays-bigouden', Concarneau: 'aven', 'Île-Tudy': 'pays-bigouden', Plozévet: 'pays-bigouden',
+  Quimper: 'glazik', 'Quimper (Ergué-Armel)': 'glazik', Plomelin: 'glazik', 'Ergué-Gabéric': 'glazik', Coray: 'glazik', Plogonnec: 'glazik', 'Plonévez-Porzay': 'glazik',
   Névez: 'aven', 'Riec-sur-Bélon': 'aven', Bannalec: 'aven', Trégunc: 'aven', Quimperlé: 'aven',
   Huelgoat: 'poher', Brasparts: 'poher', 'Saint-Rivoal': 'poher', 'Saint-Goazec': 'poher', Pleyben: 'poher', 'Carhaix-Plouguer': 'poher',
 };

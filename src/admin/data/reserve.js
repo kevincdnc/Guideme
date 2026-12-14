@@ -397,5 +397,359 @@ export default [
     "title": "À vérifier : dernière relève en octobre ou en novembre 2010 ?",
     "text": "La fiche date la dernière relève du 29 octobre 2010. Le livre écrit que les deux derniers gardiens, Guy Cajean et Jean-Philippe Rocher, descendent du phare en novembre 2010. Le livre donne aussi l'allumage du grand phare le 1er mars 1902 et le classement le 23 mai 2011, deux dates à ajouter si elles se confirment.",
     "origin": "Livre « Phares en tempête » (Guichard et Fichou, 2026), p. 87"
+  },
+  {
+    "id": "qda-quimper-trains-maree",
+    "place": "quimper",
+    "info": "qda-i121",
+    "type": "anecdote",
+    "title": "Les trains de marée",
+    "item": {
+      "title": "Les trains de marée",
+      "text": "Dès 1879, la gare de Quimper dispose d'une glacière. Les trains de marée peuvent alors emporter le poisson frais vers les grandes villes. Le maquereau du Guilvinec fait d'abord la route jusqu'à la gare, à une trentaine de kilomètres. Selon Marie-Christine Biet, 100 000 maquereaux pouvaient faire le trajet en deux heures, chargés dans 150 voitures à cheval."
+    },
+    "sources": [
+      {
+        "label": "Marie-Christine Biet, Quimper d'antan, HC Éditions, 2012, p. 42"
+      },
+      {
+        "label": "Commune du Guilvinec : historique de la ville (PDF)",
+        "url": "https://www.leguilvinec.com/userfile/fichier-telechargement/1456412699-Historique-GV-.pdf"
+      }
+    ],
+    "origin": "Livre « Quimper d'antan » (Biet, 2012), p. 42 · recoupé"
+  },
+  {
+    "id": "qda-quimper-likes-tunnel",
+    "place": "quimper",
+    "info": "qda-i055",
+    "type": "anecdote",
+    "title": "Un tunnel sous l'école",
+    "item": {
+      "title": "Un tunnel sous l'école",
+      "text": "Le 13 mai 1861, le tribunal de Quimper exproprie le sous-sol du Likès, l'école des Frères. Le bénéficiaire est la Compagnie du chemin de fer Paris-Orléans. Elle doit y percer un tunnel pour prolonger la ligne Paris-Quimper jusqu'à Landerneau."
+    },
+    "sources": [
+      {
+        "label": "Marie-Christine Biet, Quimper d'antan, HC Éditions, 2012, p. 21"
+      }
+    ],
+    "origin": "Livre « Quimper d'antan » (Biet, 2012), p. 21"
+  },
+  {
+    "id": "qda-quimper-kereon-1552",
+    "place": "quimper",
+    "info": "qda-i039",
+    "type": "anecdote",
+    "title": "Une date qui se lit JESUS",
+    "item": {
+      "title": "Une date qui se lit JESUS",
+      "text": "Rue Kéréon, une maison d'angle à pans de bois abrite dans une niche une Vierge appelée Notre-Dame-des-Portes. Son nom rappelle Porz-Men, l'ancien nom du lieu, qui était alors fermé par une porte. Sous le socle est gravée la date 1552. Ses chiffres ont presque la forme des lettres du mot JESUS."
+    },
+    "sources": [
+      {
+        "label": "Marie-Christine Biet, Quimper d'antan, HC Éditions, 2012, p. 16"
+      }
+    ],
+    "origin": "Livre « Quimper d'antan » (Biet, 2012), p. 16"
+  },
+  {
+    "id": "qda-quimper-vitesse-1908",
+    "place": "quimper",
+    "info": "qda-i091",
+    "type": "anecdote",
+    "title": "12 km/h dans Quimper",
+    "item": {
+      "title": "12 km/h dans Quimper",
+      "text": "Au début du XXe siècle, les premières automobiles longent l'Odet, rue du Parc. Leurs moteurs effraient les chevaux, encore très nombreux, et les piétons sont en danger. En 1908, le conseil municipal limite la vitesse à 12 km/h."
+    },
+    "sources": [
+      {
+        "label": "Marie-Christine Biet, Quimper d'antan, HC Éditions, 2012, p. 34"
+      }
+    ],
+    "origin": "Livre « Quimper d'antan » (Biet, 2012), p. 34"
+  },
+  {
+    "id": "qda-quimper-madec-begum",
+    "place": "quimper",
+    "info": "qda-i068",
+    "type": "anecdote",
+    "title": "La bégum de Penhars",
+    "item": {
+      "title": "La bégum de Penhars",
+      "text": "René Madec naît en 1736 dans l'auberge que tient sa mère, place Terre-au-Duc. Il est le huitième enfant de la famille. Devenu nabab en Inde, il revient en Bretagne avec une immense fortune. Il achète deux domaines à Penhars, Coatfao et Prat-an-Raz. En 1782, son épouse, la bégum, lui donne une troisième fille. Malade du paludisme, il meurt en 1784 de la gangrène, après une chute de cheval, dans son hôtel du n° 5 de la rue qui porte aujourd'hui son nom."
+    },
+    "sources": [
+      {
+        "label": "Marie-Christine Biet, Quimper d'antan, HC Éditions, 2012, p. 25"
+      }
+    ],
+    "origin": "Livre « Quimper d'antan » (Biet, 2012), p. 25"
+  },
+  {
+    "id": "qda-quimper-le-braz-luzel",
+    "place": "quimper",
+    "info": "qda-i047",
+    "type": "anecdote",
+    "title": "Le professeur et l'archiviste",
+    "item": {
+      "title": "Le professeur et l'archiviste",
+      "text": "En 1886, Anatole Le Braz est nommé professeur de lettres au lycée de Quimper. Il y rencontre François-Marie Luzel, archiviste du département. Ensemble, ils recueillent des chansons populaires bretonnes auprès des paysans et des marins. En 1890, ils les publient sous le titre « Soniou Breiz-Izel », « chansons de Basse-Bretagne ». Le Braz quitte Quimper en 1901 pour l'université de Rennes."
+    },
+    "sources": [
+      {
+        "label": "Marie-Christine Biet, Quimper d'antan, HC Éditions, 2012, p. 19"
+      },
+      {
+        "label": "Wikipédia : Anatole Le Braz",
+        "url": "https://fr.wikipedia.org/wiki/Anatole_Le_Braz"
+      }
+    ],
+    "origin": "Livre « Quimper d'antan » (Biet, 2012), p. 19 · recoupé"
+  },
+  {
+    "id": "qda-quimper-le-braz-cours",
+    "place": "quimper",
+    "info": "qda-i048",
+    "type": "note",
+    "title": "À vérifier : le cours de breton de Le Braz",
+    "text": "Le livre écrit que Le Braz a obtenu, avec l'appui d'Ernest Renan, l'autorisation de donner un cours facultatif de breton aux lycéens de Quimper, « le premier du genre en Bretagne ». Wikipédia dit l'inverse : la demande, faite après avoir consulté Renan, a été refusée. Ne pas utiliser sans une source d'archives (rectorat, lycée).",
+    "sources": [
+      {
+        "label": "Marie-Christine Biet, Quimper d'antan, HC Éditions, 2012, p. 19"
+      },
+      {
+        "label": "Wikipédia : Anatole Le Braz",
+        "url": "https://fr.wikipedia.org/wiki/Anatole_Le_Braz"
+      }
+    ],
+    "origin": "Livre « Quimper d'antan » (Biet, 2012), p. 19"
+  },
+  {
+    "id": "qda-quimper-max-jacob-naissance",
+    "place": "quimper",
+    "info": "qda-i096",
+    "type": "note",
+    "title": "À vérifier : la maison natale de Max Jacob",
+    "text": "Le livre fait naître Max Jacob au n° 18 de la rue du Parc. La fiche dit « né rue Saint-François », puis grandi au 8 rue du Parc. Wikipédia précise : né au 14 rue du Parc, à l'entresol du café qui fait l'angle avec la rue Saint-François. La fiche peut écrire « né à l'angle de la rue du Parc et de la rue Saint-François ». Le n° 18 du livre semble faux.",
+    "sources": [
+      {
+        "label": "Marie-Christine Biet, Quimper d'antan, HC Éditions, 2012, p. 36"
+      },
+      {
+        "label": "Wikipédia : Max Jacob",
+        "url": "https://fr.wikipedia.org/wiki/Max_Jacob"
+      }
+    ],
+    "origin": "Livre « Quimper d'antan » (Biet, 2012), p. 36"
+  },
+  {
+    "id": "qda-quimper-tour-auvergne-1908",
+    "place": "quimper",
+    "info": "qda-i078",
+    "type": "note",
+    "title": "À vérifier : qui a inauguré le monument de La Tour d'Auvergne ?",
+    "text": "Le livre dit que le monument de La Tour d'Auvergne et des morts pour la patrie, du sculpteur Hector Lemaire, a été inauguré par le président Félix Faure en 1908. C'est impossible : Félix Faure est mort en 1899. Les archives municipales de Quimper conservent une carte des fêtes d'inauguration de 1908, avec un discours du ministre de la Guerre. La date de 1908 semble juste, pas le nom du président. Le livre ajoute que le bronze a été fondu par les Allemands pendant la Seconde Guerre mondiale.",
+    "sources": [
+      {
+        "label": "Marie-Christine Biet, Quimper d'antan, HC Éditions, 2012, p. 28"
+      }
+    ],
+    "origin": "Livre « Quimper d'antan » (Biet, 2012), p. 28"
+  },
+  {
+    "id": "qda-quimper-buffalo-bill",
+    "place": "quimper",
+    "info": "qda-i102",
+    "type": "note",
+    "title": "À vérifier : Buffalo Bill à Quimper",
+    "text": "Le livre affirme que le cirque Buffalo Bill's Wild West s'est produit à Quimper pendant sa tournée européenne. La tournée française de 1905 a bien visité environ 110 villes, mais aucune source trouvée ne cite Quimper. À chercher dans la presse locale de 1905 (Gallica, archives du Finistère). Le livre cite aussi les visites du président Félix Faure et de la reine mère d'Italie, sans date.",
+    "sources": [
+      {
+        "label": "Marie-Christine Biet, Quimper d'antan, HC Éditions, 2012, p. 37"
+      }
+    ],
+    "origin": "Livre « Quimper d'antan » (Biet, 2012), p. 37"
+  },
+  {
+    "id": "qda-cathedrale-classement",
+    "place": "cathedrale-quimper",
+    "info": "qda-i010",
+    "type": "note",
+    "title": "À vérifier : classée en 1847 ou en 1862 ?",
+    "text": "Le livre date le classement monument historique de 1847, comme « Le Finistère d'antan » de la même autrice. La fiche et la notice Mérimée donnent 1862. Garder 1862, sauf preuve contraire. Le livre donne aussi 36 m pour les flèches (la fiche : plus de 75 m de hauteur totale, sans doute une autre mesure) et dit, p. 12, qu'elles dominent la ville « depuis 1857 » (fiche : achevées le 10 août 1856).",
+    "sources": [
+      {
+        "label": "Marie-Christine Biet, Quimper d'antan, HC Éditions, 2012, p. 11-12"
+      }
+    ],
+    "origin": "Livre « Quimper d'antan » (Biet, 2012), p. 11-12"
+  },
+  {
+    "id": "qda-locmaria-allees-ormes",
+    "place": "locmaria-quimper",
+    "info": "qda-i138",
+    "type": "note",
+    "title": "À vérifier : quand ont été plantées les allées de Locmaria ?",
+    "text": "Le livre dit que les arbres de la promenade ont été plantés d'abord par les bénédictines au XVIe siècle, puis que la ville a planté quatre rangées d'ormes au XVIIe siècle. La fiche dit que la ville plante des ormes le long de l'Odet vers 1740. À trancher avec une source d'archives. Le livre ajoute que Flaubert, de passage en 1847 avec Maxime Du Camp, a aimé cette promenade.",
+    "sources": [
+      {
+        "label": "Marie-Christine Biet, Quimper d'antan, HC Éditions, 2012, p. 51"
+      }
+    ],
+    "origin": "Livre « Quimper d'antan » (Biet, 2012), p. 51"
+  },
+  {
+    "id": "qda-quimper-blocus",
+    "place": "quimper",
+    "info": "qda-i502",
+    "type": "anecdote",
+    "title": "Le port qui profitait du blocus",
+    "item": {
+      "title": "Le port qui profitait du blocus",
+      "text": "Sous Napoléon, la flotte anglaise bloque les grands ports militaires français. Les navires ne peuvent plus entrer ni sortir de la rade de Brest. Quimper en profite : son petit port de l'Odet devient l'entrepôt des marchands et même de la marine de guerre. La paix de 1815 met fin à cette embellie, et le trafic de l'Odet retombe."
+    },
+    "sources": [
+      {
+        "label": "Marie-Christine Biet, Quimper d'antan, HC Éditions, 2012, p. 52"
+      }
+    ],
+    "origin": "Livre « Quimper d'antan » (Biet, 2012), p. 52"
+  },
+  {
+    "id": "qda-quimper-cap-horn",
+    "place": "quimper",
+    "info": "qda-i506",
+    "type": "anecdote",
+    "title": "Un Cap-Horn au bord de l'Odet",
+    "item": {
+      "title": "Un Cap-Horn au bord de l'Odet",
+      "text": "Pendant des siècles, les bateaux déchargent au confluent du Steïr et de l'Odet, au cœur de la ville. Au début du XXe siècle, le port descend d'un kilomètre vers l'aval, dans le quartier du Cap-Horn. Rien à voir avec le cap d'Amérique du Sud : selon une tradition rapportée par Marie-Christine Biet, le nom viendrait d'une veuve qui habitait le quartier. Aucune autre source ne le confirme. On y voyait aussi les gazomètres de la compagnie Lebon, qui produisaient du gaz de houille."
+    },
+    "sources": [
+      {
+        "label": "Marie-Christine Biet, Quimper d'antan, HC Éditions, 2012, p. 53"
+      }
+    ],
+    "origin": "Livre « Quimper d'antan » (Biet, 2012), p. 53"
+  },
+  {
+    "id": "qda-quimper-buffalo-bill-2",
+    "place": "quimper",
+    "info": "qda-i621",
+    "type": "anecdote",
+    "title": "Buffalo Bill à Quimper",
+    "item": {
+      "title": "Buffalo Bill à Quimper",
+      "text": "En 1905, le spectacle de Buffalo Bill, avec ses cow-boys et ses Indiens, fait le tour de la France. Il passe par plus d'une centaine de villes. Selon Marie-Christine Biet, sa venue à Quimper marque durablement les esprits. Quelques années plus tard, les Quimpérois découvrent un autre spectacle : le premier meeting aérien, à l'hippodrome de Cuzon."
+    },
+    "sources": [
+      {
+        "label": "Marie-Christine Biet, Quimper d'antan, HC Éditions, 2012, p. 91"
+      },
+      {
+        "label": "BnF, Les arts du cirque : Buffalo Bill et le Wild West Show (tournée française de 1905)",
+        "url": "https://cirque-cnac.bnf.fr/en/node/5193"
+      }
+    ],
+    "origin": "Livre « Quimper d'antan » (Biet, 2012), p. 91 · recoupé"
+  },
+  {
+    "id": "qda-locmaria-maison-rome",
+    "place": "locmaria-quimper",
+    "info": "qda-i519",
+    "type": "note",
+    "title": "À vérifier : Bousquet et la « maison Rome »",
+    "text": "Le livre cite l'acte d'inhumation de Jean-Baptiste Bousquet : enterré le 9 décembre 1708 dans l'église de Locmaria, mort la veille « dans la maison Rome », à environ 59 ans. Il explique le nom par des vestiges romains et y rattache les cabarets « Naples » et « Venise ». La fiche fait naître Rome, Naples et Venise après 1791 (guinguettes hors octroi, d'après Savina) et date l'arrivée de Bousquet de décembre 1699 ; le livre dit 1690 et « 18 ans passés à Quimper ». Vérifier l'acte dans les registres de Locmaria (archives du Finistère) avant d'écrire une anecdote : ce serait une belle preuve que le nom de Rome est bien plus ancien.",
+    "origin": "Livre « Quimper d'antan » (Biet, 2012), p. 57"
+  },
+  {
+    "id": "qda-locmaria-pont-1725",
+    "place": "locmaria-quimper",
+    "info": "qda-i504",
+    "type": "note",
+    "title": "À vérifier : le pont détruit en 1724 ou en 1725 ?",
+    "text": "La fiche dit le pont de Locmaria détruit en 1724, puis interdit de reconstruction par l'intendant. Le livre écrit 1725 et parle d'un « accident ». Il annonce aussi, au début du XXe siècle, un pont métallique tournant sur pile de pierre, alors que la fiche dit qu'aucun ouvrage n'a franchi l'Odet à Locmaria avant 1954 : ce pont du XXe siècle est sans doute ailleurs (centre-ville ?). À identifier avant usage.",
+    "origin": "Livre « Quimper d'antan » (Biet, 2012), p. 53"
+  },
+  {
+    "id": "qda-locmaria-fondation",
+    "place": "locmaria-quimper",
+    "info": "qda-i514",
+    "type": "note",
+    "title": "À vérifier : Locmaria rattaché à Saint-Sulpice dès 1030 ?",
+    "text": "Le livre dit qu'Alain Canhiart fonde le prieuré vers 1030 « avec la bénédiction » de Saint-Sulpice de Rennes. La fiche date le don à Saint-Sulpice de 1124, par Conan III. Garder la fiche.",
+    "origin": "Livre « Quimper d'antan » (Biet, 2012), p. 56"
+  },
+  {
+    "id": "qda-stangala-saint-eloi",
+    "place": "gorges-du-stangala",
+    "info": "qda-i525",
+    "type": "note",
+    "title": "À vérifier : le Stangala, défilé de saint Éloi ?",
+    "text": "Le livre écrit que le défilé du Stangala « porte le nom de Saint-Éloi ». La fiche explique le nom par saint Alar. Piste : en Bretagne, saint Alar est souvent assimilé à saint Éloi (tous deux patrons des chevaux). Si une source le confirme, cela pourrait compléter le « truth » de la légende du bond de saint Alar. Le livre donne aussi des falaises de 80 m et les rochers du Corbeau et du Commandant : à vérifier.",
+    "origin": "Livre « Quimper d'antan » (Biet, 2012), p. 60"
+  },
+  {
+    "id": "qda-vire-court-moine",
+    "place": "vire-court",
+    "info": "qda-i533",
+    "type": "note",
+    "title": "Variante : un moine au Saut-de-la-Pucelle",
+    "text": "Dans la version du livre, le poursuivant de la jeune fille n'est pas un galant mais un moine épris d'une bergère ; elle se retrouve par miracle sur l'autre rive et c'est lui qui se noie. Variante à mentionner éventuellement dans le « truth » de la légende, comme tradition, sans en faire la version principale.",
+    "origin": "Livre « Quimper d'antan » (Biet, 2012), p. 61"
+  },
+  {
+    "id": "qda-sainte-marine-deux-maisons",
+    "place": "sainte-marine",
+    "info": "qda-i550",
+    "type": "anecdote",
+    "title": "Deux maisons face au port",
+    "item": {
+      "title": "Deux maisons face au port",
+      "text": "Au début du XXe siècle, deux constructions neuves encadrent le petit port. Au sud, la famille de Penfentenyo fait bâtir une grande villa pour ses vacances. Au nord, Jacques de Thézac élève l'Abri du marin pour les pêcheurs. Deux façons très différentes, pour des familles nobles, de s'installer à Sainte-Marine."
+    },
+    "sources": [
+      {
+        "label": "Marie-Christine Biet, Quimper d'antan, HC Éditions, 2012, p. 65"
+      }
+    ],
+    "origin": "Livre « Quimper d'antan » (Biet, 2012), p. 65"
+  },
+  {
+    "id": "qda-sainte-marine-abris",
+    "place": "sainte-marine",
+    "info": "qda-i552",
+    "type": "note",
+    "title": "À vérifier : combien d'abris, et par quel architecte ?",
+    "text": "Le livre dit que Thézac construit « une douzaine » d'abris « avant la guerre », sur des plans de René Darde, presque tous dans le Finistère et un à Belle-Île. La fiche dit onze abris dans le Finistère et un dans le Morbihan entre 1900 et 1933. Le total concorde, pas la période. Le nom de l'architecte René Darde et le mariage de Thézac avec Anne de Lonlay sont nouveaux : à confirmer auprès de l'association des Abris du marin.",
+    "origin": "Livre « Quimper d'antan » (Biet, 2012), p. 65"
+  },
+  {
+    "id": "qda-pont-croix-1905",
+    "place": "pont-croix",
+    "info": "qda-i612",
+    "type": "note",
+    "title": "À vérifier : le séminaire « nationalisé en 1905 »",
+    "text": "Le livre dit le petit séminaire de Pont-Croix « nationalisé en 1905 » et ajoute que Mgr Duparc, évêque à partir de 1908, voulait le racheter. La fiche date l'expulsion du 29 janvier 1907. 1905 est sans doute la loi de séparation : garder la fiche.",
+    "origin": "Livre « Quimper d'antan » (Biet, 2012), p. 89"
+  },
+  {
+    "id": "qda-douarnenez-robida",
+    "place": "douarnenez",
+    "info": "qda-i629",
+    "type": "anecdote",
+    "title": "Robida n'aimait pas Douarnenez",
+    "item": {
+      "title": "Robida n'aimait pas Douarnenez",
+      "text": "Au début du XXe siècle, le dessinateur Albert Robida ne trouve à Douarnenez « aucun intérêt » : pour lui, ce n'est qu'une « immense sardinerie » sans monuments, d'où partent quelque 800 bateaux de pêche. Les usines le désolent. Il fait une exception pour la petite crique de bains face à l'île Tristan, un coin qu'aimaient aussi Max Jacob et Picasso."
+    },
+    "sources": [
+      {
+        "label": "Marie-Christine Biet, Quimper d'antan, HC Éditions, 2012, p. 93"
+      }
+    ],
+    "origin": "Livre « Quimper d'antan » (Biet, 2012), p. 93"
   }
 ];
