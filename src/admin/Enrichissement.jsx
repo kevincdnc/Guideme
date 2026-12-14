@@ -241,6 +241,7 @@ function Documents({ corpus, ctx, onOpen }) {
                 <h3>{doc.title}</h3>
                 <p>{doc.author} · {doc.year} · {doc.pages} p. · scanné le {new Date(doc.scanned).toLocaleDateString('fr-FR', { day: 'numeric', month: 'short', year: 'numeric' })}</p>
                 <span className="st-pill">{doc.status} · {data.infos.length} infos · {data.photos.length} photos</span>
+                {doc.rating && <span className="st-pill st-pill--draft">Note d'enrichissement : {doc.rating.score}/5</span>}
                 <DestSummary items={[...data.infos, ...data.photos].map((x) => ({ ...x, dests: x.dests.map(resolve) }))} />
               </div>
             </button>
@@ -264,6 +265,12 @@ function Book({ doc, corpus, ctx }) {
           <p className="en-meta">Images : {doc.iconography}{doc.missing ? ` · ${doc.missing}` : ''}</p>
           <p className="en-sum"><b>Résumé. </b>{doc.summary}</p>
           <p className="en-new"><b>Ce qu'il apporte de neuf : </b>{doc.novelty}</p>
+          {doc.rating && (
+            <>
+              <p className="en-new"><b>Note d'enrichissement : {doc.rating.score}/5. </b>{doc.rating.verdict}</p>
+              {doc.rating.criteria.map(([k, v]) => <p key={k} className="en-meta"><b>{k} : </b>{v}</p>)}
+            </>
+          )}
           <DestSummary items={[...infos, ...photos]} />
         </div>
       </div>

@@ -20,6 +20,18 @@ export const DOCUMENTS = [
     missing: 'p. 44-45 absentes du scan',
     iconography: 'Collections privées et Musée de la carte postale de Baud (Cartolis)',
     summary: "Un album de plus de 300 cartes postales anciennes (années 1900-1930) qui fait revivre le Finistère de la Belle Époque, en huit chapitres : la mer et ses ressources, la terre, fabriques et petits métiers, transports, les grandes villes (Brest, Quimper, Concarneau, Morlaix), vie quotidienne, foi et pardons, loisirs et débuts du tourisme. Le texte est court et de vulgarisation, sans notes ni sources détaillées : quelques dates et attributions sont fausses (voir les infos « à vérifier »). Sa vraie valeur, ce sont les images et leurs légendes imprimées (éditeur, numéro, lieu exact).",
+    // Note d'enrichissement (sur 5) : ce que le livre a vraiment apporté à guide.me, mêmes critères pour chaque livre.
+    rating: {
+      score: 2,
+      verdict: "Beau livre d'images, peu de faits neufs pour nos fiches : utile surtout pour créer de nouvelles fiches.",
+      criteria: [
+        ['Faits neufs pour nos fiches', "Une dizaine sur 122 infos qui concernent nos fiches ; le reste y figurait déjà"],
+        ['Publié sur le site', "Aucun ajout direct aux fiches ; quelques idées en réserve"],
+        ['Matière pour de nouvelles fiches', "Forte : 157 infos sur des lieux sans fiche (Brest, Plougastel, Morlaix, Crozon, Haut-Léon…)"],
+        ['Fiabilité', "Légendes de cartes postales : dates et lieux à recouper, peu de sources citées"],
+        ['Images utilisables', "294 cartes anciennes, mais pas le scan : retrouver chaque original libre (Commons, Gallica)"],
+      ],
+    },
     novelty: "Peu de faits neufs sur nos fiches du Cap Sizun, du Pays bigouden et de Penn Sardin (une dizaine), beaucoup de matière pour les lieux à créer (Brest, Plougastel, Morlaix, presqu'île de Crozon, Haut-Léon, Loctudy et Île-Tudy) et pour les thèmes généraux du Finistère. Environ 300 cartes d'époque, dont une cinquantaine illustrent une fiche existante : des pistes pour retrouver un original libre de droits.",
   },
   {
@@ -35,6 +47,17 @@ export const DOCUMENTS = [
     missing: 'Scan limité aux pages de texte sur les phares du Finistère (et les Triagoz) ; pages de photos non scannées, connues par leurs légendes',
     iconography: 'Photographies de tempête de Jean Guichard (prises en hélicoptère) ; documents d\'archives (Archives nationales F14 17513, plans aquarellés), photo de François Kollar (chantier de la Jument, vers 1906)',
     summary: "Un beau livre de photographies des phares en mer de Bretagne pris dans les tempêtes (dont la célèbre Jument du 21 décembre 1989 et les tempêtes de l'hiver 2013-2014), accompagné d'une histoire précise de chaque phare par l'historien Jean-Christophe Fichou : décisions de la commission des Phares, chantiers, accostages comptés, coûts, ingénieurs, entrepreneurs et derniers gardiens. Pour le Finistère : la Jument, Nividic, le Créac'h, Kéréon, le Four, Saint-Mathieu, les Pierres-Noires, la Vieille, Ar-Men, Sein, Tévennec et l'Île Vierge. Quelques dates divergent de nos fiches ou se contredisent d'une page à l'autre (voir les points « à vérifier »).",
+    rating: {
+      score: 4,
+      verdict: "Très rentable : histoire sourcée aux archives, presque tout concerne nos fiches de phares.",
+      criteria: [
+        ['Faits neufs pour nos fiches', "Nombreux : 209 infos sur 220 concernent nos fiches, une bonne part absente"],
+        ['Publié sur le site', "33 anecdotes dans 12 fiches, fiche du phare de Nividic en cours ; 2 idées en réserve"],
+        ['Matière pour de nouvelles fiches', "Limitée : Nividic, les Triagoz (hors Finistère, laissés de côté)"],
+        ['Fiabilité', "Bonne : archives citées (Archives nationales, Phares et Balises) ; 16 chiffres à recouper notés en réserve"],
+        ['Images utilisables', "Aucune : photos de Jean Guichard sous droits"],
+      ],
+    },
     novelty: "Beaucoup de matière neuve et sourcée aux archives sur les chantiers et la vie des gardiens : 33 anecdotes ajoutées directement à 11 fiches de phares et à l'île de Sein, 2 mises en réserve (Ar-Men, pointe du Raz), 16 points à vérifier. Un phare sans fiche très documenté : Nividic (Ouessant), avec son téléphérique au-dessus de la mer. Environ 50 photos de tempête inventoriées par leur légende (droits réservés : à ne pas reprendre).",
   },
 ];
