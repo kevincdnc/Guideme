@@ -46,3 +46,20 @@
 - Pistes toujours en attente (hôtes bloqués) : naissance d'un phoque (déc. 2024), canot SNSM de Sein et les
   Sables-d'Olonne (2019, la piste semble fausse : canot prêté, pas gardé), Île de Sein Énergies, dépêche AFP
   de mars 2022, film Pathé-Baby (Princeton).
+
+## 2026-12-14 — tour hebdomadaire (Île de Sein, Pointe du Raz)
+
+- Aucune proposition au statut « accepte » : rien à intégrer (22 propositions toujours à valider).
+- Priorité de la semaine, à la demande de l'éditeur : les sources en breton (traduction toujours tirée de la source).
+- 2 agents de veille lancés : 11 propositions rapportées (6 pour l'île de Sein, 5 pour la pointe du Raz).
+- Sources relues par l'éditeur de veille (citations bretonnes et traductions retrouvées mot pour mot) :
+  fresques INA Region00547, 00515, 00546, 00554 ; parcours INA 0017 (breton) et 0018 (français) sur Daniel Jéquel ;
+  PDF de la Monographie de l'île de Sein de L. Boulain (documents.cap-sizun.com, 1893) ; Bécédia (Empire Hall le 7 juillet 1940) ;
+  Cambry, Voyage dans le Finistère, t. 2 (archive.org, OCR imparfait) ; fiche DREAL BRE 0112 (baie des Trépassés).
+- 11 propositions ajoutées : P-0023 à P-0033. Le contrôle de doublons du script écartait à tort 3 propositions
+  (même page source qu'une autre proposition du même tour) : ajoutées à la main (P-0031 à P-0033).
+- Écarts signalés, sans correction : départs de Sein du 24 au 26 juin 1940 (fiche : soir du 22), Empire Hall le
+  7 juillet (fiche : 6), nombre de morts sénans (18, 27 ou 32 selon les sources) ; label Grand Site daté de 2000
+  par l'éclairage INA de 1984 (faux, 2004).
+- Bloqués : tob.kan.bzh (chants de l'île), www.patrimoine.bzh, devri.bzh, cheminsdememoire.gouv.fr, gallica,
+  gutenberg ; kerofis.bzh ne répond pas.

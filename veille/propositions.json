@@ -595,5 +595,275 @@
     "statut": "a-valider",
     "proposeLe": "2026-12-07",
     "decision": ""
+  },
+  {
+    "id": "P-0023",
+    "fiche": "ile-de-sein",
+    "type": "video",
+    "titre": "Archive INA en breton : un Sénan de 1940 raconte son départ (1990)",
+    "contenu": "Le 24 juin 1990, le journal en breton de FR3, An taol lagad (« le coup d'œil »), donne la parole à un ancien de l'île. Cinquante ans après, il raconte en breton son départ : il n'avait pas entendu l'appel lui-même, mais la nouvelle courait sur l'île. Il est arrivé à Penzance, y est resté environ cinq jours, puis a signé son engagement dans un camp à Londres. Sur les quatre ou cinq cents volontaires présents, se souvient-il, cent trente venaient de l'île. D'où le mot de De Gaulle, que la notice bilingue de l'INA donne en breton, « Enez-Sun, neuze, eur hard deuz ar Frañs », et en français : « Mais l'île de Sein, c'est un quart de la France ».",
+    "section": "film",
+    "sources": [
+      {
+        "url": "https://fresques.ina.fr/ouest-en-memoire/fiche-media/Region00547/50-vloaz-goude-galv-ar-jeneral-de-gaulle-50-ans-apres-l-appel-du-general-de-gaulle.html",
+        "editeur": "INA, L'Ouest en mémoire",
+        "titre": "50 vloaz goude galv ar Jeneral de Gaulle [50 ans après l'appel du général de Gaulle] (notice et contexte historique de Marie-Françoise Keramprant, CRBC-UBO ; transcription bretonne)",
+        "date": "1990-06-24"
+      }
+    ],
+    "media": {
+      "page": "https://fresques.ina.fr/ouest-en-memoire/fiche-media/Region00547/50-vloaz-goude-galv-ar-jeneral-de-gaulle-50-ans-apres-l-appel-du-general-de-gaulle.html",
+      "embed": "https://fresques.ina.fr/ouest-en-memoire/export/player/Region00547",
+      "licence": "Lecteur d'export officiel de l'INA (fresque L'Ouest en mémoire), intégration proposée par le site"
+    },
+    "confiance": "haute",
+    "note": "Vidéo en breton (2 min), FR3, collection An taol lagad. Complète la vidéo Bécédia de François Spinec : c'est un témoin direct de juin 1940. Le témoin n'est pas nommé (« Inconnu » dans la transcription). La page donne la transcription en breton mais pas sa traduction : le résumé ci-dessus du témoignage vient de la notice française de l'INA et de la transcription ; seule la phrase de De Gaulle est citée en breton, avec la version française de la notice. Les chiffres du témoin (130 sur 400 à 500) sont un souvenir : les garder au conditionnel. Différent des fiches INA déjà proposées (Region00535, 00549) et de celle déjà citée (Region00205).",
+    "proposeLe": "2026-12-14",
+    "statut": "a-valider",
+    "decision": ""
+  },
+  {
+    "id": "P-0024",
+    "fiche": "ile-de-sein",
+    "type": "anecdote",
+    "titre": "Une Passion de 145 couplets, enregistrée à la quatrième tentative",
+    "contenu": "Enfant, Daniel Jéquel avait entendu un homme dire à son père : « Sur le continent, ils ne savent pas chanter. À l'île de Sein, on chante une passion qui contient cent quarante-cinq couplets ! » En breton : « War Enez Sun e kaner ur basion a zo enni kant ha pemp poz ha daou ugent ! » À la fin des années 1980, devenu animateur à Radio Breiz Izel, il veut l'enregistrer. Première visite : seule Mme Spinec accepte de chanter quelques chansons. Deuxième : la mer est si mauvaise que le technicien doit prendre l'hélicoptère qui ravitaille l'île, à la place du pain, et le curé ne fait chanter que 94 couplets. Troisième : deux paroissiens s'installent sous les micros et chantent « aussi haut que faux ». La quatrième fois, l'été, dans l'église, une soixantaine de Sénans chantent la Passion en entier. Diffusée à la radio, elle a eu un grand succès.",
+    "section": "insolite",
+    "sources": [
+      {
+        "url": "https://fresques.ina.fr/ouest-en-memoire/parcours/0018/daniel-jequel-animateur-radio-et-ami-complice-des-auditeurs.html",
+        "editeur": "INA, L'Ouest en mémoire",
+        "titre": "Daniel Jéquel, animateur radio et ami complice des auditeurs, parcours d'Ifig Troadec (« Une Passion rebelle à l'enregistrement »)",
+        "date": ""
+      },
+      {
+        "url": "https://fresques.ina.fr/ouest-en-memoire/parcours/0017/daniel-jekel-kazetenner-radio-ha-mignon-tost-ouzh-ar-selaouerien.html",
+        "editeur": "INA, L'Ouest en mémoire",
+        "titre": "Daniel Jekel, kazetenner radio ha mignon tost ouzh ar selaouerien (version bretonne, « Ur basion start da bakañ ! »)",
+        "date": ""
+      }
+    ],
+    "media": null,
+    "confiance": "haute",
+    "note": "Source bilingue : la citation bretonne et sa traduction viennent des deux versions du même parcours INA. Pasion (ou basion après article) = la Passion, cantique de la Passion du Christ. Le récit est celui de Daniel Jéquel lui-même (souvenir) : on peut garder « raconte Daniel Jéquel ». L'enregistrement lui-même n'est pas en ligne sur la page (aucun lecteur pour ce passage).",
+    "proposeLe": "2026-12-14",
+    "statut": "a-valider",
+    "decision": ""
+  },
+  {
+    "id": "P-0025",
+    "fiche": "ile-de-sein",
+    "type": "anecdote",
+    "titre": "La crosse de saint Corentin qui commande au vent",
+    "contenu": "Dans la chapelle Saint-Corentin, la statue du saint porte une crosse mobile. En 1893, deux îliens assurent à Lucien Boulain qu'après des jours de mauvais temps, on vient faire tourner la crosse et la pointer vers le vent souhaité, en priant : « Autrou sant Korentin, avel Nord, ni o pedomp ! », « Monsieur saint Corentin, vent du Nord, nous vous prions ! » Boulain rapporte aussi une histoire qu'on lui a racontée loin de l'île : les mauvais jours de pêche, des marins auraient reproché sa disette au saint, et certains lui auraient même lancé leur chique au visage. Il ajoute lui-même : « n'y croyez pas, si vous voulez ».",
+    "section": "legends",
+    "sources": [
+      {
+        "url": "https://documents.cap-sizun.com/112-monographie-de-l-ile-de-sein.html",
+        "editeur": "Cap-Sizun.com, documents (texte du domaine public, transcription Wikisource)",
+        "titre": "Lucien Boulain, Monographie de l'Île de Sein, Souvenirs de la Basse Cornouaille, Quimper, Kerangal, 1893, p. 23-82",
+        "date": "1893"
+      }
+    ],
+    "media": null,
+    "confiance": "moyenne",
+    "note": "À mettre en légende (kind « Croyance »), à côté de « Siffler saint Antoine pour faire lever le vent ». Champ truth proposé : « Boulain tient la crosse tournée vers le vent de deux îliens, qui le lui affirment ; l'histoire de la chique, il l'a entendue loin de l'île et la donne lui-même pour douteuse. » Citation bretonne et traduction telles que dans le texte de 1893 (orthographe d'époque). Même auteur que le « buveur pétrifié » déjà dans la fiche, mais autre texte (la Monographie, pas la livraison sur le Cap-Sizun). Le PDF de cap-sizun.com a été lu en entier.",
+    "proposeLe": "2026-12-14",
+    "statut": "a-valider",
+    "decision": ""
+  },
+  {
+    "id": "P-0026",
+    "fiche": "pointe-du-raz",
+    "type": "video",
+    "titre": "Archive INA en breton : « Ar sezon o kregiñ e Beg ar Raz » (1984)",
+    "contenu": "Juillet 1984, dans le journal en breton de FR3, An taol lagad : la saison touristique commence à Beg ar Raz, la pointe du Raz. Les commerçants de la pointe, installés avant la réhabilitation, parlent de leur été et de leurs ventes, qui marchent plus ou moins bien. Légende proposée : « Ar sezon o kregiñ e Beg ar Raz » (« Début de la saison touristique à la pointe du Raz »), FR3, 1er juillet 1984, en breton.",
+    "section": "film",
+    "sources": [
+      {
+        "url": "https://fresques.ina.fr/ouest-en-memoire/fiche-media/Region00515/ar-sezon-o-kregin-e-beg-ar-raz-debut-de-la-saison-touristique-a-la-pointe-du-raz.html",
+        "editeur": "INA, L'Ouest en mémoire (éclairage de Daniel Le Bris, CRBC-UBO)",
+        "titre": "Ar sezon o kregiñ e Beg ar Raz [Début de la saison touristique à la Pointe du Raz]",
+        "date": "1984-07-01"
+      }
+    ],
+    "media": {
+      "page": "https://fresques.ina.fr/ouest-en-memoire/fiche-media/Region00515/ar-sezon-o-kregin-e-beg-ar-raz-debut-de-la-saison-touristique-a-la-pointe-du-raz.html",
+      "embed": "https://fresques.ina.fr/ouest-en-memoire/export/player/Region00515/wide",
+      "licence": "Visionneuse exportable officielle de l'INA (fonction « Exporter » de la fiche), 2 min 22 s"
+    },
+    "confiance": "haute",
+    "note": "Archive en breton, priorité de la semaine. Différente de P-0008 (reportage de 1994 en français). Le résumé bilingue est celui de l'INA. La transcription bretonne (le maire de l'époque, Guezengar, et ses douze ans d'achats de terrain) n'a pas de traduction française dans la source : ne pas la citer sans traduction validée. Attention, l'éclairage de l'INA date le classement en « Grand Site National » de 2000 : c'est faux (label en 2004), ne pas reprendre cette date.",
+    "proposeLe": "2026-12-14",
+    "statut": "a-valider",
+    "decision": ""
+  },
+  {
+    "id": "P-0027",
+    "fiche": "pointe-du-raz",
+    "type": "video",
+    "titre": "Plougoñ, dek vloaz goude : la « messe de cinq heures » racontée en breton (1990)",
+    "contenu": "Pendant l'enquête publique de 1980, les enquêteurs travaillent dans des camionnettes gardées par les gendarmes, que les habitants surnomment les « mairies annexes ». Chaque jour, vers cinq heures, quand elles repartent, pierres lancées à la fronde et grenades se répondent : c'est « la messe de cinq heures », an overenn pemp eur en breton. L'hélicoptère des forces de l'ordre a lui aussi son surnom : « la mère poule ». Pour compliquer les expropriations, la commune et ses habitants avaient aussi créé un groupement foncier agricole : 24 hectares achetés et partagés entre 2 000 propriétaires d'une minuscule parcelle. Dix ans plus tard, en 1990, l'émission en breton An taol lagad revient à Plogoff : les souvenirs sont intacts.",
+    "section": "insolite",
+    "sources": [
+      {
+        "url": "https://fresques.ina.fr/ouest-en-memoire/fiche-media/Region00546/plougon-dek-vloaz-goude-plogoff-dix-ans-apres.html",
+        "editeur": "INA, L'Ouest en mémoire (éclairage bilingue de Marie-Françoise Keramprant, CRBC-UBO)",
+        "titre": "Plougoñ, dek vloaz goude [Plogoff, dix ans après]",
+        "date": "1990-02-04"
+      }
+    ],
+    "media": {
+      "page": "https://fresques.ina.fr/ouest-en-memoire/fiche-media/Region00546/plougon-dek-vloaz-goude-plogoff-dix-ans-apres.html",
+      "embed": "https://fresques.ina.fr/ouest-en-memoire/export/player/Region00546/wide",
+      "licence": "Visionneuse exportable officielle de l'INA, 1 min 36 s, FR3, en breton"
+    },
+    "confiance": "haute",
+    "note": "Peut compléter l'anecdote « La centrale qui n'a jamais vu le jour » (la fiche dit déjà « messe de 17 h ») et servir de vidéo. Les équivalences bretonnes viennent de l'éclairage lui-même, rédigé en breton puis en français : « overenn pemp eur » / « la messe de cinq heures », « yar he fousined » / « la mère poule », « mairies annexes » (en français dans les deux versions). Ne pas reprendre d'autres phrases de la transcription bretonne (par exemple sur le rôle des femmes), qui n'ont pas de traduction dans la source. L'éclairage ne précise pas l'année du GFA (implicitement 1978, après le choix du 12 septembre) : on peut ne pas la donner. Différent de P-0015 (reportage de février 1980).",
+    "proposeLe": "2026-12-14",
+    "statut": "a-valider",
+    "decision": ""
+  },
+  {
+    "id": "P-0028",
+    "fiche": "pointe-du-raz",
+    "type": "fait",
+    "titre": "Le proverbe et la prière du Raz dans leur breton d'origine",
+    "contenu": "Cambry a noté le proverbe et la prière en breton, avec leur traduction. Le proverbe : « Biscoaz den ne dréménas ar Raz n[en] devezé [lecture à vérifier] aoun pe glas » (« Nul n'a passé le Raz, dit un proverbe, sans mal ou sans frayeur »). Le second : « Nep ne sent [quet ?] ouc'h ar stur ouc'h ar garrecq a ra sur » (« Qui ne gouverne pas sans erreur son vaisseau dans le Raz, y périt infailliblement »). La prière : « Va Doué, va sicouret da dremen ar Raz, va lestr a so bian ha[g] ar mor a so bras » (« Secourez-moi, grand Dieu, dans le passage du Raz ; mon navire est si petit et la mer est si grande ! »).",
+    "section": "legendes",
+    "sources": [
+      {
+        "url": "https://archive.org/stream/voyagedanslefini02camb/voyagedanslefini02camb_djvu.txt",
+        "editeur": "Internet Archive (texte océrisé)",
+        "titre": "Jacques Cambry, Voyage dans le Finistère, Paris, an VII (1799), t. 2, p. 257-258",
+        "date": "1799"
+      }
+    ],
+    "media": null,
+    "confiance": "moyenne",
+    "note": "Pour la légende « Nul n'a passé le Raz sans frayeur » : son champ quote n'a que le français. On pourrait mettre le breton dans quote.text (lang br) et la traduction de Cambry dans quote.translation. La source est déjà citée par la fiche ; l'apport est le texte breton, que la fiche n'a pas. Transcription faite sur l'OCR, qui est imparfait (« ne/i devezé », « gel onc'h », « JRos ») : avant intégration, relire les mots sur le fac-similé (archive.org, p. 257-258). Les formes « n'en », « quet », « hag ar mor » sont mes lectures de l'OCR, à vérifier. À noter : le second dicton est le même que celui cité par Boulain en 1895 (« Nep ne sent ket ouc'h ar stur… »), avec une autre traduction. Cambry le notait donc déjà un siècle plus tôt.",
+    "proposeLe": "2026-12-14",
+    "statut": "a-valider",
+    "decision": ""
+  },
+  {
+    "id": "P-0029",
+    "fiche": "pointe-du-raz",
+    "type": "fait",
+    "titre": "Deux roches dures et un fossé : pourquoi la baie des Trépassés est en creux",
+    "contenu": "La baie des Trépassés occupe un ancien fossé d'effondrement, vieux d'environ 300 millions d'années. Il est bordé au sud par les lames de leucogranite (un granite clair) de la pointe du Raz, et au nord par la trondhjémite (une autre roche cristalline) de la pointe du Van. Ce creux s'est rempli des débris des montagnes de la chaîne hercynienne. Au pied des falaises, aux deux bouts de la plage, on voit encore ce conglomérat : certains galets atteignent un mètre. Le site est inscrit à l'inventaire national du patrimoine géologique.",
+    "section": "nature",
+    "sources": [
+      {
+        "url": "https://www.bretagne.developpement-durable.gouv.fr/IMG/pdf/bre_0112_baie_des_trepasses.pdf",
+        "editeur": "DREAL Bretagne, fiche élaborée par la Société géologique et minéralogique de Bretagne (SGMB)",
+        "titre": "Site d'intérêt géologique : Conglomérat de la Baie des Trépassés (inventaire national du patrimoine géologique, BRE 0112)",
+        "date": "2018"
+      }
+    ],
+    "media": null,
+    "confiance": "haute",
+    "note": "La fiche ne dit rien de la géologie. Ce passage explique en une phrase le relief : deux caps durs et une baie en creux entre eux. Le mot « leucogranite » est expliqué entre parenthèses. Il y a aussi une info pratique utile : le site s'observe mal à marée haute.",
+    "proposeLe": "2026-12-14",
+    "statut": "a-valider",
+    "decision": ""
+  },
+  {
+    "id": "P-0030",
+    "fiche": "pointe-du-raz",
+    "type": "video",
+    "titre": "Archive radio : « Plogoff ne se fera pas » (France Inter, 28 mai 1981)",
+    "contenu": "Le 27 mai 1981, Louis Le Pensec, nouveau ministre de la Mer, téléphone lui-même la nouvelle à Amélie Kerloc'h, maire de Plogoff : le Conseil des ministres a abandonné la centrale. « Je suis restée sans parole. […] Je lui ai dit : \"Embrasse tout le monde !\". Je ne pensais plus que j'avais affaire à des ministres », raconte-t-elle le lendemain sur France Inter. Et elle conclut : « Plogoff ne se fera pas. »",
+    "section": "insolite",
+    "sources": [
+      {
+        "url": "https://fresques.ina.fr/ouest-en-memoire/fiche-media/Region00554/annulation-du-projet-de-centrale-nucleaire-a-plogoff.html",
+        "editeur": "INA, L'Ouest en mémoire",
+        "titre": "Annulation du projet de centrale nucléaire à Plogoff (France Inter, Inter actualités de 7 h)",
+        "date": "1981-05-28"
+      }
+    ],
+    "media": {
+      "page": "https://fresques.ina.fr/ouest-en-memoire/fiche-media/Region00554/annulation-du-projet-de-centrale-nucleaire-a-plogoff.html",
+      "embed": "https://fresques.ina.fr/ouest-en-memoire/export/player/Region00554/wide",
+      "licence": "Visionneuse exportable officielle de l'INA, audio, 1 min 39 s"
+    },
+    "confiance": "haute",
+    "note": "Peut conclure l'anecdote sur la centrale : la date du 27 mai 1981, déjà dans la fiche, est confirmée (« hier » dans le journal du 28). Les citations viennent de la transcription de l'INA. Archive en français, pas en breton. Ne pas reprendre l'éclairage de l'INA, qui contient des erreurs (« plus de 100 000 personnes en mars 1981 »).",
+    "proposeLe": "2026-12-14",
+    "statut": "a-valider",
+    "decision": ""
+  },
+  {
+    "id": "P-0031",
+    "fiche": "ile-de-sein",
+    "type": "correction",
+    "titre": "Départs de juin 1940 : du 24 au 26, pas le soir du 22",
+    "contenu": "Le 22 juin 1940, les Sénans entendent l'appel rediffusé par la BBC. Ils ne partent pas tout de suite. Le 24 juin, le maire reçoit une lettre de la préfecture : les 20 soldats en poste sur l'île doivent rejoindre Quimper, et les autorités veulent la liste des hommes valides de 15 à 50 ans. Les hommes décident alors de rejoindre De Gaulle. Le soir même, vers 22 heures, ils embarquent sur le Velleda et le Rouanez ar Mor. Trois autres bateaux suivent le 26 juin. Le 7 juillet, à l'Empire Hall de Londres, ils sont présentés au général de Gaulle.",
+    "section": "histoire",
+    "sources": [
+      {
+        "url": "https://fresques.ina.fr/ouest-en-memoire/fiche-media/Region00547/50-vloaz-goude-galv-ar-jeneral-de-gaulle-50-ans-apres-l-appel-du-general-de-gaulle.html",
+        "editeur": "INA, L'Ouest en mémoire",
+        "titre": "50 vloaz goude galv ar Jeneral de Gaulle : contexte historique (version française), Marie-Françoise Keramprant, CRBC-UBO",
+        "date": ""
+      },
+      {
+        "url": "https://bcd.bzh/becedia/fr/quand-l-ile-de-sein-etait-le-quart-de-la-france",
+        "editeur": "Bécédia (Bretagne Culture Diversité)",
+        "titre": "Quand l'Île de Sein était le quart de la France, Erwan Le Gall",
+        "date": "2020-06"
+      }
+    ],
+    "media": null,
+    "confiance": "haute",
+    "note": "La fiche (section 1940) dit : « Le soir même [22 juin], deux bateaux quittent l'île avec 90 personnes, dont 57 îliens. » Les deux sources disent que les départs s'échelonnent entre le 24 et le 26 juin (Bécédia), le premier le 24 vers 22 h (INA). Bécédia date la revue de l'Empire Hall du 7 juillet ; la fiche dit 6 juillet, l'INA « début juillet ». Les chiffres « 90 personnes, dont 57 îliens » ne figurent dans aucune des deux : à vérifier ou à retirer. Divergence aussi sur les morts : la fiche dit « 18 mourront au combat », l'INA « sur les 133 Sénans à avoir quitté l'île, 32 mourront, parmi eux 21 FFL » ; à harmoniser avec le record « 27 contre 21 ». Piste annexe (une seule source, l'INA) : le 19 juin, Ar Zenith, réquisitionné par des chasseurs alpins à Audierne, fait escale à Sein avec quatre marins sénans à bord ; la notice en fait « le premier bateau civil à atteindre les îles britanniques ».",
+    "proposeLe": "2026-12-14",
+    "statut": "a-valider",
+    "decision": ""
+  },
+  {
+    "id": "P-0032",
+    "fiche": "ile-de-sein",
+    "type": "anecdote",
+    "titre": "La prière du passage du Raz",
+    "contenu": "En 1893, la traversée d'Audierne à l'île dure environ deux heures. Au pied de la chapelle Notre-Dame-de-Bon-Voyage, ar Veac'h Vad, le patron de la barque se découvre et fait signe aux passagers d'en faire autant. On dit alors une courte prière : « Doue va sikourit, evit tremen ar raz, ar vag a zo bihan, ac ar mor a zo bras ! », « Seigneur secourez-moi au passage du Raz, la barque est petite et la mer est grande ! » Un proverbe connu dit aussi : « Biscoas den me tremenes ar raz nun deveze aoun pe glas », « Jamais personne ne passa le Raz sans peur ni mal ».",
+    "section": "legends",
+    "sources": [
+      {
+        "url": "https://documents.cap-sizun.com/112-monographie-de-l-ile-de-sein.html",
+        "editeur": "Cap-Sizun.com, documents (texte du domaine public, transcription Wikisource)",
+        "titre": "Lucien Boulain, Monographie de l'Île de Sein, Souvenirs de la Basse Cornouaille, 1893",
+        "date": "1893"
+      }
+    ],
+    "media": null,
+    "confiance": "haute",
+    "note": "Bloc de légende kind « Dicton », avec quote lang « br ». Citations et traductions reprises du texte de 1893. Attention : la transcription porte « Biscoas den me tremenes », très probablement une coquille pour « ne » ; à recopier telle quelle ou à vérifier sur le fac-similé avant correction. Cette prière est connue ailleurs dans d'autres versions ; ici, c'est la version recueillie sur la barque de Sein. Pourrait aussi servir à la fiche pointe-du-raz.",
+    "proposeLe": "2026-12-14",
+    "statut": "a-valider",
+    "decision": ""
+  },
+  {
+    "id": "P-0033",
+    "fiche": "ile-de-sein",
+    "type": "anecdote",
+    "titre": "Danser sans biniou, au son des voix",
+    "contenu": "En 1893, le biniou n'est pas connu sur l'île. On y danse pourtant, mais au son de « chants rythmés qui font lever les sabots ». Un jour de fête à Audierne, quelques îliens essaient de danser au son du biniou, puis s'écartent de la foule pour danser sur leurs propres chants : on fait cercle autour d'eux. À la même époque, l'île compte une soixantaine de vaches et un seul taureau, que les îliens appellent Coq Egen, « le coq du troupeau ».",
+    "section": "insolite",
+    "sources": [
+      {
+        "url": "https://documents.cap-sizun.com/112-monographie-de-l-ile-de-sein.html",
+        "editeur": "Cap-Sizun.com, documents (texte du domaine public, transcription Wikisource)",
+        "titre": "Lucien Boulain, Monographie de l'Île de Sein, Souvenirs de la Basse Cornouaille, 1893",
+        "date": "1893"
+      }
+    ],
+    "media": null,
+    "confiance": "moyenne",
+    "note": "Témoignage d'un seul auteur, en 1893 : écrire « en 1893, Lucien Boulain note que… ». « Coq Egen » et sa traduction sont ceux du texte (graphie d'époque). Le même texte donne 805 habitants l'hiver et 24 auberges, et note que la vraie femme de l'île porte la chupellienn, une cape noire, et jamais de coiffe blanche ; cela concorde avec l'anecdote « La coiffe noire » de la fiche et pourrait la compléter.",
+    "proposeLe": "2026-12-14",
+    "statut": "a-valider",
+    "decision": ""
   }
 ]
