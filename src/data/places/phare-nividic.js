@@ -1,0 +1,141 @@
+// Fiche : Phare de Nividic (pointe de Pern, Ouessant)
+import { heroOf, photosOf } from './phares-media.js';
+
+export default {
+  id: 'phare-nividic',
+  available: true,
+  icon: 'lighthouse',
+  tags: ['phare', 'histoire'],
+  title: 'Phare de Nividic, le phare sans gardien',
+  shortTitle: 'Phare de Nividic',
+  commune: 'Ouessant · Pointe de Pern',
+  coords: [-5.15083, 48.44556],
+  miniZoom: 11,
+  category: 'Phare en mer',
+  teaser:
+    "Le phare le plus à l'ouest de France métropolitaine n'a jamais eu de gardien. Il était commandé depuis le Créac'h, par une ligne tendue au-dessus de la mer sur deux pylônes encore debout. Va les repérer depuis les rochers de la pointe de Pern.",
+  hero: heroOf('phare-nividic'),
+  lighthouse: {
+    built: '1912 à 1936',
+    lit: '1936',
+    height: '35,55 m',
+    range: '6 milles, environ 11 km',
+    light: '9 scintillements blancs groupés toutes les 10 s',
+    keepers: 'Jamais gardé : conçu dès l\'origine pour fonctionner sans gardien',
+    visit: 'Non visitable : récif en mer, au large de la pointe de Pern',
+    visitors: 'Aucune : phare en mer, inaccessible',
+    protection: 'Classé monument historique (2017), avec ses deux pylônes',
+  },
+  facts: [
+    { value: '1936', label: 'premier allumage' },
+    { value: '24 ans', label: 'de chantier, de 1912 à 1936' },
+    { value: '900 m', label: 'de la pointe de Pern', icon: 'route' },
+    { value: '206', label: "atterrissages d'hélicoptère en 1959" },
+  ],
+  records: [
+    {
+      medal: 'or', scope: 'France métropolitaine', title: "Le phare le plus à l'ouest de France métropolitaine",
+      text: "Plus à l'ouest que la Jument et le Créac'h, ses voisins d'Ouessant.",
+      more: "Posé sur une roche au large de la pointe de Pern, à l'ouest d'Ouessant, Nividic est le phare situé le plus à l'ouest de la France métropolitaine. La liste des points extrêmes de la France le retient comme extrémité ouest du territoire métropolitain.",
+    },
+    {
+      medal: 'or', scope: 'France', title: 'Le premier phare français automatisé dès sa conception',
+      text: "Pensé dès 1912 pour fonctionner sans gardien, commandé depuis le Créac'h.",
+      more: "Dès le 22 juillet 1912, le service central des Phares étudie un feu et un signal sonore « à fonctionnement automatique ou dirigé à distance ». Le site est trop exposé pour relever des gardiens. Le feu et la sirène sont donc alimentés et commandés depuis la centrale électrique du phare du Créac'h. Selon la DRAC Bretagne, Nividic est le premier phare français automatisé dès sa conception.",
+    },
+    {
+      medal: 'or', scope: 'France', title: 'La première plateforme pour hélicoptère sur un phare en France',
+      text: 'Une plateforme en bois de 5 m sur 5, au-dessus de la lanterne, en 1958.',
+      more: "En 1958, pour atteindre le phare souvent inaccessible par la mer, le subdivisionnaire Quémeneur propose d'y faire venir l'hélicoptère de la Protection civile. Une plateforme en bois d'environ 5 mètres sur 5 est construite au sommet : c'est la première du genre en France. Les premiers essais ont lieu le 26 septembre 1958. Elle est remplacée en août 1971 par une plateforme en alliage léger.",
+    },
+  ],
+  funFact: { title: '206 atterrissages en un été', text: "En mai 1959 commence la rénovation du phare. Tout passe par les airs : cet été-là, l'hélicoptère Alouette de la Protection civile se pose 206 fois sur la plateforme du sommet." },
+  sections: [
+    {
+      id: 'essentiel',
+      nav: "L'essentiel",
+      title: "L'essentiel",
+      paragraphs: [
+        "Le phare de Nividic se dresse sur la roche du même nom, à 900 mètres de la pointe de Pern, à l'ouest d'Ouessant. C'est le phare le plus à l'ouest de la France métropolitaine. Sa tour octogonale en béton mesure 35,55 mètres. Elle repose sur un soubassement ovale en pierres apparentes.",
+        "Il n'a jamais eu de gardien. Dès sa conception, il devait fonctionner seul, alimenté et commandé depuis le phare du Créac'h par une ligne électrique tendue au-dessus de la mer. Construit de 1912 à 1936, il est classé monument historique depuis 2017, avec les deux pylônes de cette ligne.",
+      ],
+    },
+    {
+      id: 'chantier',
+      nav: 'Le chantier',
+      title: 'Vingt-quatre ans de chantier',
+      paragraphs: [
+        "La construction est approuvée le 5 janvier 1910. Le service des Phares veut profiter de l'équipe du chantier de la Jument, déjà rodée, et de son bateau de travaux, l'Eugène Potron. Le but est de compléter la signalisation de l'ouest d'Ouessant. La dépense est estimée à 160 000 francs-or.",
+        "Les travaux commencent sur la roche à l'été 1912. Ils sont dirigés par les ingénieurs Pigeaud et Montigny et, sur place, par le conducteur Heurté. La Première Guerre mondiale n'arrête pas le chantier : environ 50 mètres cubes de maçonnerie sont faits chaque année de 1913 à 1916. Mais l'équipe doit aussi consolider la Jument, et Nividic avance lentement.",
+        "En 1926, la tour atteint 26 mètres au-dessus de la roche. En 1929, elle est montée à 33 mètres et sa partie haute est évidée pour loger le matériel. L'ingénieur Coÿne doute alors de sa stabilité : la base est renforcée par des corsets de béton armé l'été suivant. Tout est prêt pour les essais au début de l'été 1933. Le feu est allumé en 1936.",
+      ],
+    },
+    {
+      id: 'ligne',
+      nav: 'La ligne',
+      title: 'Une ligne électrique au-dessus de la mer',
+      paragraphs: [
+        "Un feu automatique au gaz, comme ceux de l'époque, est écarté : on craint de ne pas pouvoir accoster assez souvent pour remplir le réservoir. On choisit l'électricité, produite par la centrale du Créac'h. En janvier 1913, l'ingénieur Ciolina écarte un câble sous-marin, trop cher et trop exposé près des roches. Il propose de prolonger au-dessus de la mer la ligne aérienne prévue entre le Créac'h et la côte de Pern.",
+        "En 1923, l'ingénieur Coÿne et le subdivisionnaire d'Ouessant Crouton reprennent l'idée. Crouton propose trois pylônes en béton armé, qui porteraient les câbles et un petit transporteur pour les hommes et le matériel. Deux seulement sont construits, sur les roches de Kerzu et de Concu. Ce « téléphérique » sert à l'entretien du phare de 1936 à 1939.",
+        "L'équipement est fixé par une décision ministérielle du 19 mars 1928 : un feu électrique alimenté par le Créac'h, un feu de secours au gaz et une sirène de brume. La sirène fonctionne avec deux compresseurs électriques qui démarrent seuls. Le haut de la tour abrite trois salles superposées pour ces machines et les réservoirs de gaz et d'air comprimé.",
+      ],
+    },
+    {
+      id: 'helicoptere',
+      nav: "L'hélicoptère",
+      title: "Sauvé par l'hélicoptère",
+      paragraphs: [
+        "Le phare fonctionne quatre ans. En juin 1940, à l'arrivée des troupes allemandes à Ouessant, le feu est éteint pour toute la guerre. Sans entretien, les câbles rouillent et se rompent en 1943. En 1945, on renonce au téléphérique : comme les autres tours en mer sans gardien, le phare ne sera visité que par beau temps.",
+        "Le feu est rallumé le 16 août 1952, au gaz, puis un nouveau câble électrique est posé en 1953. Mais le feu s'éteint souvent et le phare reste difficile à atteindre. En 1958, le subdivisionnaire Quémeneur propose d'y faire venir l'hélicoptère de la Protection civile. Une plateforme en bois de 5 mètres sur 5 est construite au sommet : la première du genre en France.",
+        "La rénovation commence en mai 1959, avec 206 atterrissages de l'hélicoptère Alouette cet été-là. En août 1971, une plateforme en alliage léger remplace celle en bois, et le feu repasse au gaz. Depuis 1996, il fonctionne à l'électricité grâce à des panneaux solaires et des batteries. La sirène de brume a été abandonnée. Aujourd'hui, une lampe à LED de 12 watts donne 9 scintillements blancs, visibles à 6 milles.",
+      ],
+    },
+    {
+      id: 'insolite',
+      nav: 'Insolite',
+      title: 'Anecdotes insolites',
+      anecdotes: [
+        { title: 'Un musicien défend les rochers', text: "Le 4 septembre 1928, Charles Tournemire, professeur au Conservatoire national de musique de Paris, écrit à l'ingénieur en chef du Finistère. Il se présente comme « humble propriétaire en Ouessant » et demande que la ligne vers Nividic soit enterrée, pour respecter la beauté des rochers du Créac'h. La ligne aérienne est pourtant construite." },
+        { title: 'Le Touring-Club prêt à payer', text: "Le syndicat d'initiative d'Ouessant s'inquiète lui aussi de ce câble tendu sur plus d'un kilomètre. Le Touring-Club de France propose de participer aux frais pour l'enterrer. Dès 1934, les services chargés de la protection des sites prennent le relais." },
+        { title: 'Deux kilomètres de câble au-dessus de l\'eau', text: "Selon les Phares et Balises, 2 000 mètres de câble, pesant environ six tonnes, ont été tendus entre l'île et le phare sans jamais toucher la mer. Une nacelle y faisait l'aller-retour pour les agents d'entretien." },
+        { title: '« Record du monde du génie français »', text: "À l'allumage, en 1936, la presse salue le phare comme le « record du monde du génie français », rapportent les Phares et Balises. La notice des monuments historiques va jusqu'à le présenter comme le premier phare automatisé construit au monde. La DRAC Bretagne, plus prudente, en fait le premier phare français automatisé dès sa conception." },
+        { title: 'Le plus beau site, la tour la plus laide', text: "Le photographe Jean Guichard, coauteur de Phares en tempête, tient le site de Nividic pour le plus beau site maritime de France. Il juge aussi sa tour en béton gris comme la plus laide qu'il connaisse. Pour lui, c'est par tempête que la beauté du site l'emporte." },
+        { title: 'Une vague de près de 20 mètres ?', text: "Le 1er février 2014, un coefficient de marée de 114 s'ajoute à la tempête, avec des rafales à 95 km/h. Jean Guichard photographie une vague qui arrive sur le phare. En la comparant à la tour, il estime sa hauteur à près de 20 mètres." },
+        { title: 'Le Créac\'h, poste de commande', text: "Le phare du Créac'h, à l'autre bout de la ligne, fournissait le courant et commandait Nividic. Aujourd'hui encore, il pilote ou surveille à distance Nividic, avec la Jument, Kéréon, le Stiff et les Pierres Noires." },
+      ],
+    },
+  ],
+  timeline: [
+    { year: '1910', text: 'Construction approuvée, le 5 janvier.' },
+    { year: '1912', text: 'Début du chantier sur la roche, en été.' },
+    { year: '1923', text: 'Projet de ligne aérienne et de téléphérique depuis le Créac\'h.' },
+    { year: '1929', text: 'La tour atteint 33 m. Sa base est ensuite renforcée.' },
+    { year: '1936', text: 'Premier allumage. Le téléphérique sert jusqu\'en 1939.' },
+    { year: '1940', text: 'Feu éteint en juin, pour toute la guerre.' },
+    { year: '1943', text: 'Les câbles de la ligne se rompent.' },
+    { year: '1952', text: 'Feu rallumé le 16 août.' },
+    { year: '1958', text: 'Première plateforme pour hélicoptère sur un phare en France.' },
+    { year: '1959', text: 'Rénovation : 206 atterrissages d\'hélicoptère.' },
+    { year: '1971', text: 'Plateforme en alliage léger, en août.' },
+    { year: '1996', text: 'Panneaux solaires et batteries.' },
+    { year: '2017', text: 'Classé monument historique avec ses deux pylônes, le 20 avril.' },
+  ],
+  photos: photosOf('phare-nividic'),
+  // Accessibilité (carte d'identité) : phare en mer, fermé au public ; règle GuideMe pour le cocher « visité »
+  access: { level: 'non', label: 'Phare en mer', text: "Phare en mer, inaccessible au public. Pour le compter comme visité sur GuideMe, il suffit de l'avoir vu de tes yeux, assez près pour te prendre en photo avec lui : depuis la côte ou lors d'une sortie en mer." },
+  practical: [
+    { icon: 'warn', title: 'Phare en mer', text: 'Inaccessible au public.' },
+    { icon: 'route', title: "Où l'apercevoir", text: "Depuis la pointe de Pern, à l'ouest d'Ouessant, après le phare du Créac'h. Bateau depuis Brest ou Le Conquet jusqu'au port du Stiff, puis à vélo ou à pied." },
+  ],
+  sources: [
+    { label: 'Wikipédia : Phare de Nividic', url: 'https://fr.wikipedia.org/wiki/Phare_de_Nividic' },
+    { label: "Wikipédia : Phare du Créac'h", url: 'https://fr.wikipedia.org/wiki/Phare_du_Cr%C3%A9ac%27h' },
+    { label: 'Wikipédia : Liste de points extrêmes de la France', url: 'https://fr.wikipedia.org/wiki/Liste_de_points_extr%C3%AAmes_de_la_France' },
+    { label: 'POP, base Mérimée : Phare de Nividic (PA29000083, protection)', url: 'https://pop.culture.gouv.fr/notice/merimee/PA29000083' },
+    { label: 'POP, base Mérimée : Phare de Nividic (IA29000452, Inventaire, Dreyer et Fichou)', url: 'https://pop.culture.gouv.fr/notice/merimee/IA29000452' },
+    { label: 'DRAC Bretagne : Phare de Nividic, protection au titre des monuments historiques (2017)', url: 'https://www.culture.gouv.fr/content/download/132862/file/29_Phare_Nividic.pdf' },
+    { label: 'DIRM Nord Atlantique-Manche Ouest : livret des phares (2025), p. 30', url: 'https://www.dirm.nord-atlantique-manche-ouest.developpement-durable.gouv.fr/IMG/pdf/livret_phares_2025_export_web_mini_cle527eb3.pdf' },
+    { label: 'Jean Guichard et Jean-Christophe Fichou, Phares en tempête, Éditions Ouest-France, 2026, p. 16, 22 et 23' },
+  ],
+  pois: [],
+};

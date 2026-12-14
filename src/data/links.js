@@ -15,6 +15,7 @@ const ALIASES = {
   'phare-sein': ['grand phare de Sein', 'phare de Sein'],
   'phare-kereon': ['Kéréon'],
   'phare-jument': ['phare de la Jument'],
+  'phare-nividic': ['phare de Nividic', 'Nividic'],
   'phare-eckmuhl': ['Eckmühl'],
   'phare-creach': ['phare du Créac\'h', 'Créac\'h'],
   'phare-ile-vierge': ['phare de l\'île Vierge', 'île Vierge'],

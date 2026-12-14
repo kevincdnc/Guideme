@@ -196,4 +196,15 @@ export const PHARES = [
     situation: v('cote'), finGardiennage: v('1994'),
     protectionMH: NR, protectionAnnee: NR,
   }),
+  phare('phare-nividic', {
+    commune: 'Ouessant', pays: 'ouessant', socle: EN_MER,
+    protections: [{ type: 'mh-classe', annee: '2017', note: 'Inscrit le 31 décembre 2015, classé le 20 avril 2017 avec ses deux pylônes' }],
+    allumage: v('1936'), constructionDebut: v('1912'), constructionFin: v('1936'),
+    hauteurTour: v(35.55, { note: 'Livre Phares en tempête : 35,50 m ; DRAC Bretagne : 32 m' }),
+    hauteurFeu: INC('À vérifier : Mérimée IA29000452 donne 30,40 m « au-dessus de la mer » et une focale à 32,70 m'),
+    portee: v(6, { note: 'DIRM 2025 et DRAC 2017 ; Wikipédia et Mérimée (2002) donnent 10 milles' }),
+    feuCouleurs: v(['blanc']), feuRythme: { etat: 'non-renseigne', note: 'Scintillant (9 scintillements groupés), absent de la liste' }, feuGroupe: v(9), feuPeriode: v(10),
+    situation: v('en-mer'), finGardiennage: { etat: 'sans-objet', note: 'Jamais gardé : automatisé dès sa conception' },
+    protectionMH: v('classe'), protectionAnnee: v('2017'), materiau: v('béton armé'), frequentation: SO, frequentationAnnee: SO,
+  }),
 ];

@@ -216,6 +216,42 @@ const MEDIA = {
       }
     ]
   },
+  "phare-nividic": {
+    "hero": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Nividic.jpg/1280px-Nividic.jpg",
+      "alt": "Le phare de Nividic et l'un de ses pylônes par gros temps, au large de la pointe de Pern",
+      "credit": "Samuel Lamotte d'Incamps, CC BY-SA 2.0 FR, Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Nividic.jpg"
+    },
+    "photos": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Pointe_de_Pern_%28Ouessant%29_%285%29.jpg/1280px-Pointe_de_Pern_%28Ouessant%29_%285%29.jpg",
+        "caption": "Le phare et les deux pylônes de l'ancienne ligne, dans la brume, depuis la pointe de Pern.",
+        "credit": "Gzen92, CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Pointe_de_Pern_(Ouessant)_(5).jpg"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Ouessant_-_Faro_di_Nividic.JPG/1280px-Ouessant_-_Faro_di_Nividic.JPG",
+        "caption": "La tour de béton et sa plateforme pour hélicoptère, au-dessus de la lanterne.",
+        "credit": "Cribegh, domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File:Ouessant_-_Faro_di_Nividic.JPG"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/1916_FRAD029_25S_0516_001.jpg/1280px-1916_FRAD029_25S_0516_001.jpg",
+        "caption": "1916 : plan et coupes de la tour, avec la maçonnerie faite à la fin de la campagne de 1915.",
+        "credit": "Auteur inconnu, Archives départementales du Finistère, CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:1916_FRAD029_25S_0516_001.jpg",
+        "year": "1916"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/1923_FRAD029_25S_0527_002.jpg/1280px-1923_FRAD029_25S_0527_002.jpg",
+        "caption": "1923 : projet de ligne entre Nividic et la pointe de Pern, avec ses colonnes sur les roches.",
+        "credit": "Auteur inconnu, Archives départementales du Finistère, CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:1923_FRAD029_25S_0527_002.jpg",
+        "year": "1923"
+      }
+    ]
+  },
   "phare-penfret": {
     "hero": {
       "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Phare_de_Penfret02.jpg/1280px-Phare_de_Penfret02.jpg",
