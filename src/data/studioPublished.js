@@ -46,51 +46,51 @@ export default {
     "anecdotes": [
      {
       "title": "L'Enfer de Plogoff",
-      "text": "Sous la pointe, la mer a creusé le Trou de l'Enfer, un gouffre où elle s'engouffre de trois côtés. Un tunnel d'une soixantaine de mètres traverse même la pointe d'est en ouest. La tradition voulait que le flot y dépose les noyés. Surtout, n'y descendez jamais : l'accès est extrêmement dangereux."
+      "text": "Sous la pointe, la mer a creusé le Trou de l'Enfer, un gouffre où elle s'engouffre de trois côtés. Un tunnel d'une soixantaine de mètres traverse même la pointe d'est en ouest. La tradition voulait que le flot y dépose les noyés. Surtout, n'y descendez jamais : l'accès est extrêmement dangereux.", "note": 6, "theme": "insolite"
      },
      {
       "title": "La baie des Trépassés… ou de la source ?",
-      "text": "Juste au nord, la baie des Trépassés devrait son nom aux corps de naufragés que les courants rejetaient sur la plage, ou aux druides morts qui y embarquaient pour l'île de Sein. L'explication la plus sérieuse, appuyée par le cadastre ancien, serait une erreur de traduction : Bae an Avon, « la baie de la source », serait devenue Bae an Anaon, « la baie des âmes »."
+      "text": "Juste au nord, la baie des Trépassés devrait son nom aux corps de naufragés que les courants rejetaient sur la plage, ou aux druides morts qui y embarquaient pour l'île de Sein. L'explication la plus sérieuse, appuyée par le cadastre ancien, serait une erreur de traduction : Bae an Avon, « la baie de la source », serait devenue Bae an Anaon, « la baie des âmes ».", "note": 6, "theme": "langue"
      },
      {
       "title": "La centrale qui n'a jamais vu le jour",
-      "text": "Dans une crique de la face sud, à un kilomètre de la pointe, une source, Feunteun aod, « la fontaine de la côte », servait autrefois à ravitailler en eau les navires, car la mer y est très profonde près du rivage. C'est justement cette profondeur qui fit choisir Plogoff par EDF pour une centrale nucléaire : un petit port devait y accueillir l'énorme chaudière. De 1978 à 1981, la mobilisation des habitants est massive, et le projet est finalement abandonné."
+      "text": "Dans une crique de la face sud, à un kilomètre de la pointe, une source, Feunteun aod, « la fontaine de la côte », servait autrefois à ravitailler en eau les navires, car la mer y est très profonde près du rivage. C'est justement cette profondeur qui fit choisir Plogoff par EDF pour une centrale nucléaire : un petit port devait y accueillir l'énorme chaudière. De 1978 à 1981, la mobilisation des habitants est massive, et le projet est finalement abandonné.", "note": 7, "theme": "vie-autrefois"
      },
      {
       "title": "De la pointe du Raz à Venise",
-      "text": "Le sentier européen de grande randonnée E5 part d'ici et rejoint Venise, 3 050 kilomètres plus loin. Moins ambitieux, le GR34, le sentier des douaniers, passe lui aussi par la pointe."
+      "text": "Le sentier européen de grande randonnée E5 part d'ici et rejoint Venise, 3 050 kilomètres plus loin. Moins ambitieux, le GR34, le sentier des douaniers, passe lui aussi par la pointe.", "note": 5, "theme": "insolite"
      },
      {
       "title": "Deux millions de pieds",
-      "text": "Avant la réhabilitation, la lande avait disparu au-delà du sémaphore, piétinée par deux millions de pieds chaque année. Pour la faire revenir, on a canalisé les visiteurs, semé des landes pilées et transplanté des mottes de végétation."
+      "text": "Avant la réhabilitation, la lande avait disparu au-delà du sémaphore, piétinée par deux millions de pieds chaque année. Pour la faire revenir, on a canalisé les visiteurs, semé des landes pilées et transplanté des mottes de végétation.", "note": 6, "theme": "patrimoine"
      },
      {
       "title": "« Au bout de 45 ans »",
-      "text": "Quand la pointe est réhabilitée, commerces et hôtels doivent partir. « Au bout de 45 ans, croyez-moi que j'éprouve beaucoup beaucoup de tristesse », confie Marie Le Coz à la télévision. L'opération coûte 40 millions de francs."
+      "text": "Quand la pointe est réhabilitée, commerces et hôtels doivent partir. « Au bout de 45 ans, croyez-moi que j'éprouve beaucoup beaucoup de tristesse », confie Marie Le Coz à la télévision. L'opération coûte 40 millions de francs.", "note": 7, "theme": "personnages"
      },
      {
       "title": "Une statue promise à un autre port",
-      "text": "Notre-Dame des Naufragés devait d'abord honorer les sauveteurs de Plounéour-Trez, dans les Côtes-d'Armor. Elle est finalement dressée à la pointe, à un endroit qui ne gêne pas la vue des guetteurs du sémaphore, et inaugurée le 3 juillet 1904 en remerciement des secours apportés pendant la crise de la sardine de 1903. Le groupe en marbre de Carrare, une Vierge à l'Enfant secourant un marin, mesure environ six mètres sur un socle de 4,50 mètres."
+      "text": "Notre-Dame des Naufragés devait d'abord honorer les sauveteurs de Plounéour-Trez, dans les Côtes-d'Armor. Elle est finalement dressée à la pointe, à un endroit qui ne gêne pas la vue des guetteurs du sémaphore, et inaugurée le 3 juillet 1904 en remerciement des secours apportés pendant la crise de la sardine de 1903. Le groupe en marbre de Carrare, une Vierge à l'Enfant secourant un marin, mesure environ six mètres sur un socle de 4,50 mètres.", "note": 9, "theme": "patrimoine", "une": true
      },
      {
       "title": "Le sémaphore était un phare",
-      "text": "Le sémaphore occupe l'ancien phare du Bec du Raz, allumé en 1839, dont le feu brillait à 80 mètres au-dessus de la mer. Éteint le 15 septembre 1887, quand la Vieille prend le relais, il est remis à la Marine en 1892 : son ancien sémaphore, bâti en 1861 plus à l'est, avait la vue bouchée par les rochers sur 16 degrés."
+      "text": "Le sémaphore occupe l'ancien phare du Bec du Raz, allumé en 1839, dont le feu brillait à 80 mètres au-dessus de la mer. Éteint le 15 septembre 1887, quand la Vieille prend le relais, il est remis à la Marine en 1892 : son ancien sémaphore, bâti en 1861 plus à l'est, avait la vue bouchée par les rochers sur 16 degrés.", "note": 8, "theme": "patrimoine"
      },
      {
       "title": "Une veille jour et nuit",
-      "text": "En 2023, le sémaphore reçoit une nouvelle chambre de veille aux larges baies vitrées. Avec Saint-Mathieu et Penmarc'h, il fait partie des 36 sémaphores français de première catégorie, qui surveillent en permanence, à vue et à la radio, la chaussée de Sein et les baies de Douarnenez et d'Audierne."
+      "text": "En 2023, le sémaphore reçoit une nouvelle chambre de veille aux larges baies vitrées. Avec Saint-Mathieu et Penmarc'h, il fait partie des 36 sémaphores français de première catégorie, qui surveillent en permanence, à vue et à la radio, la chaussée de Sein et les baies de Douarnenez et d'Audierne.", "note": 5, "theme": "patrimoine"
      },
      {
       "title": "Des canots suspendus aux falaises",
-      "text": "Chaque hiver, faute d'abri, les petits canots du Cap, les « coquets », étaient hissés à bout de bras le long des falaises et suspendus dans les rochers de la pointe, à soixante ou quatre-vingts pieds au-dessus de la mer. L'usage a duré jusqu'en 1884-1888, quand on a installé des treuils."
+      "text": "Chaque hiver, faute d'abri, les petits canots du Cap, les « coquets », étaient hissés à bout de bras le long des falaises et suspendus dans les rochers de la pointe, à soixante ou quatre-vingts pieds au-dessus de la mer. L'usage a duré jusqu'en 1884-1888, quand on a installé des treuils.", "note": 8, "theme": "vie-autrefois", "une": true
      },
      {
       "title": "Le raz de Fontenoy",
-      "text": "Sur les anciennes cartes marines, le raz de Sein s'appelait le raz de Fontenoy. Au début du XVIIe siècle, le petit port de Feunteun-od, sur la face sud de la pointe, était le centre d'une pêcherie de merlus séchés, revendus par Audierne jusqu'à Bordeaux et en Espagne. On trouvait encore, en 1910, des pierres à aiguiser sur l'emplacement des maisons de la falaise."
+      "text": "Sur les anciennes cartes marines, le raz de Sein s'appelait le raz de Fontenoy. Au début du XVIIe siècle, le petit port de Feunteun-od, sur la face sud de la pointe, était le centre d'une pêcherie de merlus séchés, revendus par Audierne jusqu'à Bordeaux et en Espagne. On trouvait encore, en 1910, des pierres à aiguiser sur l'emplacement des maisons de la falaise.", "note": 8, "theme": "vie-autrefois"
      },
      {
       "title": "Danser pour la gloire de Dieu",
-      "text": "Au XVIIe siècle, les missionnaires Michel Le Nobletz et Julien Maunoir durent combattre un vieil usage de la pointe : danser dans la chapelle de Lescoff. Les chansons qu'on y chantait, comme celle de Jeannette Le Nortman, servaient de mémoire au village."
+      "text": "Au XVIIe siècle, les missionnaires Michel Le Nobletz et Julien Maunoir durent combattre un vieil usage de la pointe : danser dans la chapelle de Lescoff. Les chansons qu'on y chantait, comme celle de Jeannette Le Nortman, servaient de mémoire au village.", "note": 8, "theme": "croyances", "une": true
      }
     ]
    }
@@ -135,47 +135,47 @@ export default {
     "anecdotes": [
      {
       "title": "L'incendie de 1923",
-      "text": "En décembre 1923, après vingt-six jours de tempête, le feu prend dans la cuisine. La tour devient une cheminée : les trois gardiens descendent par l'extérieur le long du câble du paratonnerre, puis luttent dix-sept heures avec des seaux d'eau de mer pour éviter que la cuve à fioul n'explose."
+      "text": "En décembre 1923, après vingt-six jours de tempête, le feu prend dans la cuisine. La tour devient une cheminée : les trois gardiens descendent par l'extérieur le long du câble du paratonnerre, puis luttent dix-sept heures avec des seaux d'eau de mer pour éviter que la cuve à fioul n'explose.", "note": 8, "theme": "drames-mer", "une": true
      },
      {
       "title": "Emporté par une lame",
-      "text": "Le 15 janvier 1921, le gardien-chef Sébastien Plouzennec est emporté par une vague alors qu'il observe un navire à la jumelle, au pied de la tour. Un garde-fou est installé après le drame."
+      "text": "Le 15 janvier 1921, le gardien-chef Sébastien Plouzennec est emporté par une vague alors qu'il observe un navire à la jumelle, au pied de la tour. Un garde-fou est installé après le drame.", "note": 8, "theme": "drames-mer"
      },
      {
       "title": "Le soldat et le cormoran",
-      "text": "Pendant l'Occupation, trois soldats allemands vivaient sur le phare. En octobre 1941, le gardien François Violant sauve de la noyade l'un d'eux, qui avait sauté à l'eau pour récupérer un cormoran qu'il venait d'abattre."
+      "text": "Pendant l'Occupation, trois soldats allemands vivaient sur le phare. En octobre 1941, le gardien François Violant sauve de la noyade l'un d'eux, qui avait sauté à l'eau pour récupérer un cormoran qu'il venait d'abattre.", "note": 9, "theme": "guerres", "une": true
      },
      {
       "title": "Un écrivain gardien",
-      "text": "L'écrivain Jean-Pierre Abraham a été gardien d'Ar-Men de 1959 à 1963. Il en a tiré Armen, journal de bord poétique d'un hiver sur le phare."
+      "text": "L'écrivain Jean-Pierre Abraham a été gardien d'Ar-Men de 1959 à 1963. Il en a tiré Armen, journal de bord poétique d'un hiver sur le phare.", "note": 7, "theme": "personnages"
      },
      {
       "title": "Cité par Jules Verne",
-      "text": "Dans L'Épave du Cynthia (1885), Jules Verne évoque le chantier, en racontant qu'une année, on n'avait pu travailler que huit heures sur le rocher."
+      "text": "Dans L'Épave du Cynthia (1885), Jules Verne évoque le chantier, en racontant qu'une année, on n'avait pu travailler que huit heures sur le rocher.", "note": 6, "theme": "patrimoine"
      },
      {
       "title": "Ceintures de sauvetage obligatoires",
-      "text": "Pour percer la roche, des marins sénans débarquaient sur le récif munis de ceintures de sauvetage. Pendant qu'ils travaillaient, une embarcation croisait tout près pour repêcher ceux que les lames emportaient."
+      "text": "Pour percer la roche, des marins sénans débarquaient sur le récif munis de ceintures de sauvetage. Pendant qu'ils travaillaient, une embarcation croisait tout près pour repêcher ceux que les lames emportaient.", "note": 7, "theme": "patrimoine", "une": true
      },
      {
       "title": "Une pierre de sculpteur",
-      "text": "La base du phare est en kersantite, une pierre au grain fin et serré extraite des carrières de la région de Daoulas, et les fondations ont été maçonnées avec un mortier gâché à l'eau de mer."
+      "text": "La base du phare est en kersantite, une pierre au grain fin et serré extraite des carrières de la région de Daoulas, et les fondations ont été maçonnées avec un mortier gâché à l'eau de mer.", "note": 4, "theme": "patrimoine"
      },
      {
       "title": "« Le phare s'est mis à vibrer »",
-      "text": "Un gardien se souvient d'un soir de janvier 1986, par vent de noroît : deux coups de boutoir, puis un grand bruit. « Le phare s'est mis à vibrer et on a senti l'ondulation jusqu'en haut. »"
+      "text": "Un gardien se souvient d'un soir de janvier 1986, par vent de noroît : deux coups de boutoir, puis un grand bruit. « Le phare s'est mis à vibrer et on a senti l'ondulation jusqu'en haut. »", "note": 7, "theme": "drames-mer"
      },
      {
       "title": "Une lentille sur un bain de mercure",
-      "text": "Pour tourner avec précision, l'optique d'Ar-Men flottait sur un bain de mercure. En 2019, il a été remplacé par des roulements à billes dans un bain d'huile. La lanterne, démontée en 2022 et restaurée dans les ateliers de Brest, a retrouvé sa place entre 2025 et 2026."
+      "text": "Pour tourner avec précision, l'optique d'Ar-Men flottait sur un bain de mercure. En 2019, il a été remplacé par des roulements à billes dans un bain d'huile. La lanterne, démontée en 2022 et restaurée dans les ateliers de Brest, a retrouvé sa place entre 2025 et 2026.", "note": 6, "theme": "patrimoine"
      },
      {
       "title": "Le phare qui a annoncé de Gaulle",
-      "text": "Le 22 juin 1940, c'est par le gardien d'Ar-Men que les habitants de Sein apprennent que l'appel du général de Gaulle sera rediffusé le soir même à la BBC."
+      "text": "Le 22 juin 1940, c'est par le gardien d'Ar-Men que les habitants de Sein apprennent que l'appel du général de Gaulle sera rediffusé le soir même à la BBC.", "note": 8, "theme": "guerres"
      },
      {
       "title": "Quatorze ans de chantier",
-      "text": "Selon l'Inventaire, le phare a été construit entre juin 1867 et août 1881, sur les plans de l'ingénieur Georges de Joly. Il est inscrit monument historique, soubassement compris, sur le rocher d'Ar-Men à l'extrémité ouest de la chaussée de Sein."
+      "text": "Selon l'Inventaire, le phare a été construit entre juin 1867 et août 1881, sur les plans de l'ingénieur Georges de Joly. Il est inscrit monument historique, soubassement compris, sur le rocher d'Ar-Men à l'extrémité ouest de la chaussée de Sein.", "note": 6, "theme": "patrimoine"
      }
     ]
    }

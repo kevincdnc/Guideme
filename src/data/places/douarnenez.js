@@ -141,99 +141,99 @@ export default {
       anecdotes: [
         {
           title: 'La ville d\'Ys, sous la baie',
-          text: "Selon la légende mise en forme au XIIe siècle, une cité prospère et insoumise, Ys, aurait été bâtie dans la baie avant d'être engloutie par l'océan en guise de punition divine.",
+          text: "Selon la légende mise en forme au XIIe siècle, une cité prospère et insoumise, Ys, aurait été bâtie dans la baie avant d'être engloutie par l'océan en guise de punition divine.", note: 2, theme: 'croyances',
         },
         {
           title: 'La « ville rouge »',
-          text: "En juillet 1921, Douarnenez élit Sébastien Velly, premier maire de France élu comme communiste. Son successeur, Daniel Le Flanchec, dirige la ville de 1924 à 1940 et soutient la grève des sardinières : la ville y gagne son surnom de « ville rouge ».",
+          text: "En juillet 1921, Douarnenez élit Sébastien Velly, premier maire de France élu comme communiste. Son successeur, Daniel Le Flanchec, dirige la ville de 1924 à 1940 et soutient la grève des sardinières : la ville y gagne son surnom de « ville rouge ».", note: 8, theme: 'personnages',
         },
         {
           title: 'Élue sans avoir le droit de vote',
-          text: "Le 3 mai 1925, Joséphine Pencalet, ouvrière d'usine et gréviste, devient l'une des dix premières femmes élues conseillères municipales en France. Elle siège six fois avant que le Conseil d'État n'annule son élection en novembre 1925.",
+          text: "Le 3 mai 1925, Joséphine Pencalet, ouvrière d'usine et gréviste, devient l'une des dix premières femmes élues conseillères municipales en France. Elle siège six fois avant que le Conseil d'État n'annule son élection en novembre 1925.", note: 9, theme: 'personnages', une: true,
         },
         {
           title: '« Tiens bon »',
-          text: "La devise de la ville, Dalc'h mad, « Tiens bon », vient du nom d'une barque empruntée par des résistants douarnenistes pour rejoindre l'Angleterre après l'appel du général de Gaulle.",
+          text: "La devise de la ville, Dalc'h mad, « Tiens bon », vient du nom d'une barque empruntée par des résistants douarnenistes pour rejoindre l'Angleterre après l'appel du général de Gaulle.", note: 8, theme: 'langue',
         },
         {
           title: 'La place de l\'Enfer',
-          text: "La place de l'Enfer, aménagée en 1901 avec un lavoir, occupe une ancienne anse marécageuse. Un marais se dit gwern en breton : le mot serait devenu Ivern, puis Ifer… et enfin « Enfer ».",
+          text: "La place de l'Enfer, aménagée en 1901 avec un lavoir, occupe une ancienne anse marécageuse. Un marais se dit gwern en breton : le mot serait devenu Ivern, puis Ifer… et enfin « Enfer ».", note: 7, theme: 'langue',
         },
         {
           title: 'Un port devenu musée',
-          text: "Le 22 mai 1993, Douarnenez inaugure son port-musée au Port-Rhu, avec un bassin à flot gardé par une écluse. Il est né de la collection d'une centaine de vieilles coques réunies par l'association Treizour.",
+          text: "Le 22 mai 1993, Douarnenez inaugure son port-musée au Port-Rhu, avec un bassin à flot gardé par une écluse. Il est né de la collection d'une centaine de vieilles coques réunies par l'association Treizour.", note: 6, theme: 'patrimoine',
         },
         {
           title: "Le Dalc'h Mad, 54 heures de mer",
-          text: "Le 6 avril 1943, le sardinier Dalc'h Mad quitte Tréboul en se glissant dans un convoi de bateaux autorisés à pêcher. À bord, un seul marin inscrit, le patron Louis Marec, 23 ans, et 18 passagers. Après 54 heures de mer démontée, il arrive à Newlyn le 9 avril. Le pavillon brodé des noms de l'équipage est exposé au Port-musée depuis 2012.",
+          text: "Le 6 avril 1943, le sardinier Dalc'h Mad quitte Tréboul en se glissant dans un convoi de bateaux autorisés à pêcher. À bord, un seul marin inscrit, le patron Louis Marec, 23 ans, et 18 passagers. Après 54 heures de mer démontée, il arrive à Newlyn le 9 avril. Le pavillon brodé des noms de l'équipage est exposé au Port-musée depuis 2012.", note: 10, theme: 'guerres', une: true,
         },
         {
           title: 'Le fou de Bassan de Sainte-Hélène',
-          text: "Lève les yeux vers le haut de la façade de la chapelle Sainte-Hélène, à gauche : un bas-relief, sans doute du XVIe siècle, montre un fou de Bassan qui plonge vers un banc de sardines, comme pour l'indiquer à trois pêcheurs dans leur barque. Toute l'histoire du village est là.",
+          text: "Lève les yeux vers le haut de la façade de la chapelle Sainte-Hélène, à gauche : un bas-relief, sans doute du XVIe siècle, montre un fou de Bassan qui plonge vers un banc de sardines, comme pour l'indiquer à trois pêcheurs dans leur barque. Toute l'histoire du village est là.", note: 8, theme: 'patrimoine',
         },
         {
           title: 'Des images sous clé',
-          text: "Le missionnaire Michel Le Nobletz, à Douarnenez de 1617 à 1639, enseignait avec des cartes peintes. En 1624, il les confie à des marchands et à des femmes du bourg, qui les expliquent dans le cimetière avant les vêpres. Interdiction de les prêter hors des maisons : elles dorment dans un coffre à deux serrures, chaque gardien n'ayant qu'une clé.",
+          text: "Le missionnaire Michel Le Nobletz, à Douarnenez de 1617 à 1639, enseignait avec des cartes peintes. En 1624, il les confie à des marchands et à des femmes du bourg, qui les expliquent dans le cimetière avant les vêpres. Interdiction de les prêter hors des maisons : elles dorment dans un coffre à deux serrures, chaque gardien n'ayant qu'une clé.", note: 9, theme: 'croyances', une: true,
         },
         {
           title: 'Un gâteau né d\'un jour de rush',
-          text: "Le kouign-amann, « gâteau au beurre » en breton, serait né par hasard vers 1860. Un jour de grosse affluence, à court de gâteaux, le boulanger Yves-René Scordia aurait improvisé avec ce qu'il avait sous la main : de la pâte à pain, du beurre et du sucre, pliés comme une pâte feuilletée.",
+          text: "Le kouign-amann, « gâteau au beurre » en breton, serait né par hasard vers 1860. Un jour de grosse affluence, à court de gâteaux, le boulanger Yves-René Scordia aurait improvisé avec ce qu'il avait sous la main : de la pâte à pain, du beurre et du sucre, pliés comme une pâte feuilletée.", note: 7, theme: 'vie-autrefois',
         },
         {
           title: 'Rue Sainte-Hélène devient rue Anatole-France',
-          text: "À l'automne 1924, quelques semaines avant la grève, le nouveau conseil municipal communiste rebaptise les rues du centre : la rue Sainte-Hélène devient rue Anatole-France et la place de la Croix, place Lénine. Il lance aussi des logements sociaux légers, les fameuses « baraques Flanchec ».",
+          text: "À l'automne 1924, quelques semaines avant la grève, le nouveau conseil municipal communiste rebaptise les rues du centre : la rue Sainte-Hélène devient rue Anatole-France et la place de la Croix, place Lénine. Il lance aussi des logements sociaux légers, les fameuses « baraques Flanchec ».", note: 7, theme: 'vie-autrefois',
         },
         {
           title: 'Un insigne taillé dans des pièces d\'argent',
-          text: "En juin 1944, le résistant Yves Le Berre façonne à la main, dans des pièces de 5 francs en argent, six exemplaires de l'insigne des FFI dessiné à Douarnenez. Il en tire ensuite 500 dans l'aluminium de « la Méta », peints aux couleurs tricolores avec sa femme. Le 7 septembre 1960, la ville offre l'un des six originaux au général de Gaulle.",
+          text: "En juin 1944, le résistant Yves Le Berre façonne à la main, dans des pièces de 5 francs en argent, six exemplaires de l'insigne des FFI dessiné à Douarnenez. Il en tire ensuite 500 dans l'aluminium de « la Méta », peints aux couleurs tricolores avec sa femme. Le 7 septembre 1960, la ville offre l'un des six originaux au général de Gaulle.", note: 8, theme: 'guerres',
         },
         {
           title: 'Le saint des objets perdus',
-          text: "Dans la chapelle Sainte-Hélène, une petite statue noire, le Santig Du, est invoquée pour retrouver les objets perdus, « souvent avec succès », assure le livret du patrimoine religieux. Ailleurs, comme à la cathédrale de Quimper, on lui apporte du pain pour les pauvres.",
+          text: "Dans la chapelle Sainte-Hélène, une petite statue noire, le Santig Du, est invoquée pour retrouver les objets perdus, « souvent avec succès », assure le livret du patrimoine religieux. Ailleurs, comme à la cathédrale de Quimper, on lui apporte du pain pour les pauvres.", note: 6, theme: 'croyances',
         },
         {
           title: 'Une ouvrière au monument aux morts',
-          text: "La porte monumentale du cimetière de Ploaré sert aussi de monument aux morts de 14-18. Regarde le bas-relief : il montre une penn sardin, une ouvrière d'usine, en pleurs. Au cimetière marin de Tréboul, l'un des quatorze de France, reposent John-Antoine Nau, premier prix Goncourt, et le poète Georges Perros.",
+          text: "La porte monumentale du cimetière de Ploaré sert aussi de monument aux morts de 14-18. Regarde le bas-relief : il montre une penn sardin, une ouvrière d'usine, en pleurs. Au cimetière marin de Tréboul, l'un des quatorze de France, reposent John-Antoine Nau, premier prix Goncourt, et le poète Georges Perros.", note: 9, theme: 'patrimoine',
         },
         {
           title: 'Sous une voûte de filets',
-          text: "En juillet 1945, le général de Gaulle fait le tour de la Bretagne libérée. À Douarnenez, les marins l'accueillent sous une voûte de filets de pêche si basse qu'il doit courber la tête : « les pêcheurs de sardines savent aussi être d'excellents décorateurs », commentent les Actualités françaises du 27 juillet 1945.",
+          text: "En juillet 1945, le général de Gaulle fait le tour de la Bretagne libérée. À Douarnenez, les marins l'accueillent sous une voûte de filets de pêche si basse qu'il doit courber la tête : « les pêcheurs de sardines savent aussi être d'excellents décorateurs », commentent les Actualités françaises du 27 juillet 1945.", note: 8, theme: 'personnages',
         },
         {
           title: '420 hommes ne sont pas revenus',
-          text: "Interrogé par France Inter en 1993, le patron pêcheur Édouard Ansquer, monté à bord à 12 ans pour la pêche au thon, raconte : de 1927 jusqu'à 1950, l'année où il a lui-même perdu son père en mer, « 420 hommes de ce quartier, mousses, hommes, ne sont pas revenus ». Les bateaux étaient petits, il n'y avait pas de météo, et des équipages de 18 ou 20 hommes disparaissaient d'un coup, chaque hiver.",
+          text: "Interrogé par France Inter en 1993, le patron pêcheur Édouard Ansquer, monté à bord à 12 ans pour la pêche au thon, raconte : de 1927 jusqu'à 1950, l'année où il a lui-même perdu son père en mer, « 420 hommes de ce quartier, mousses, hommes, ne sont pas revenus ». Les bateaux étaient petits, il n'y avait pas de météo, et des équipages de 18 ou 20 hommes disparaissaient d'un coup, chaque hiver.", note: 7, theme: 'drames-mer',
         },
         {
           title: 'Un maire tatoué',
-          text: "Daniel Le Flanchec, élu maire le 7 octobre 1924, était borgne et tatoué : « mort aux vaches » sur la main droite, « entre quatre murs, j'emmerde la sûreté » sur la gauche, raconte l'historien Jean-Michel Le Boulanger. Pendant la grève, il chantait à tue-tête au café L'Aurore quand les briseurs de grève lui ont tiré dessus, le 1er janvier 1925.",
+          text: "Daniel Le Flanchec, élu maire le 7 octobre 1924, était borgne et tatoué : « mort aux vaches » sur la main droite, « entre quatre murs, j'emmerde la sûreté » sur la gauche, raconte l'historien Jean-Michel Le Boulanger. Pendant la grève, il chantait à tue-tête au café L'Aurore quand les briseurs de grève lui ont tiré dessus, le 1er janvier 1925.", note: 8, theme: 'personnages',
         },
         {
           title: 'Ce que disent les noms',
-          text: "Selon l'Office public de la langue bretonne, Tréboul, Treboull en breton, réunit trev, un établissement du haut Moyen Âge, et poull, l'anse. Le Rosmeur, Ar Rozveur, c'est « la grande colline », celle qui borde le port. Ploaré, Ploare, est l'ancienne paroisse (plou) de saint Herle, un saint venu d'outre-Manche dont on ne connaît pas la vie. Quant à la place de l'Enfer, Plasenn an Ifern, l'ancien maire Michel Mazéas y voyait plutôt le nom d'un ruisseau, Ilvern, mal compris.",
+          text: "Selon l'Office public de la langue bretonne, Tréboul, Treboull en breton, réunit trev, un établissement du haut Moyen Âge, et poull, l'anse. Le Rosmeur, Ar Rozveur, c'est « la grande colline », celle qui borde le port. Ploaré, Ploare, est l'ancienne paroisse (plou) de saint Herle, un saint venu d'outre-Manche dont on ne connaît pas la vie. Quant à la place de l'Enfer, Plasenn an Ifern, l'ancien maire Michel Mazéas y voyait plutôt le nom d'un ruisseau, Ilvern, mal compris.", note: 5, theme: 'langue',
         },
         {
           title: 'Le canot des ouvrières',
-          text: "En 1883, un canot assure la traversée entre Douarnenez et Tréboul. Le 19 novembre, il chavire : dix-sept ouvrières qui rentraient des usines Grivart et Chancerelle meurent, ainsi qu'un jeune homme. Il n'y a que trois rescapés. Le 9 décembre suivant, le pont en construction entre les deux rives s'effondre, et un ouvrier se noie.",
+          text: "En 1883, un canot assure la traversée entre Douarnenez et Tréboul. Le 19 novembre, il chavire : dix-sept ouvrières qui rentraient des usines Grivart et Chancerelle meurent, ainsi qu'un jeune homme. Il n'y a que trois rescapés. Le 9 décembre suivant, le pont en construction entre les deux rives s'effondre, et un ouvrier se noie.", note: 8, theme: 'drames-mer',
         },
         {
           title: 'Feux de joie contre la senne',
-          text: "Le 21 janvier 1888, un décret interdit les grandes sennes Belot, de très grands filets tournants, à moins de trois milles des côtes et dans toute la baie de Douarnenez. La nouvelle est fêtée en ville : des groupes défilent, on danse sur la place, des maisons sont pavoisées et des feux de joie sont allumés.",
+          text: "Le 21 janvier 1888, un décret interdit les grandes sennes Belot, de très grands filets tournants, à moins de trois milles des côtes et dans toute la baie de Douarnenez. La nouvelle est fêtée en ville : des groupes défilent, on danse sur la place, des maisons sont pavoisées et des feux de joie sont allumés.", note: 8, theme: 'vie-autrefois',
         },
         {
           title: "L'hiver de la variole",
-          text: "Au cours du seul premier trimestre de 1888, une épidémie de variole emporte 228 personnes à Douarnenez.",
+          text: "Au cours du seul premier trimestre de 1888, une épidémie de variole emporte 228 personnes à Douarnenez.", note: 4, theme: 'drames-mer',
         },
         {
           title: "Une usine brûlée à deux mois",
-          text: "Dans la nuit du 15 au 16 août 1877, un violent incendie détruit sur le port l'usine de la compagnie Pereire. Elle n'avait que deux mois.",
+          text: "Dans la nuit du 15 au 16 août 1877, un violent incendie détruit sur le port l'usine de la compagnie Pereire. Elle n'avait que deux mois.", note: 5, theme: 'drames-mer',
         },
         {
           title: 'Des cabines avec trappe',
-          text: "Les quelque 70 cabines blanches de la plage du Ris sont là depuis les années 1930. Démontables à l'origine, elles l'ont été pendant la guerre. Certaines avaient une trappe donnant directement sur le sable, pratique pour garder quelques bouteilles au frais.",
+          text: "Les quelque 70 cabines blanches de la plage du Ris sont là depuis les années 1930. Démontables à l'origine, elles l'ont été pendant la guerre. Certaines avaient une trappe donnant directement sur le sable, pratique pour garder quelques bouteilles au frais.", note: 8, theme: 'vie-autrefois',
         },
-        { title: "Un raid qui finit sur la grève", text: "Au début des guerres de la Ligue, à la fin du XVIe siècle, le capitaine royaliste Jacques de Guengat, réfugié à Brest, décide de surprendre Douarnenez par la mer. Selon le chanoine Moreau, dix à douze barques portant 300 à 400 hommes débarquent environ deux heures avant le jour. Les soldats pillent le bourg. Mais le tocsin sonne dans les paroisses voisines, et en moins de deux heures les paysans arrivent en nombre. Les pillards courent à leurs barques. La mer s'est retirée et les plus petites sont à sec. Beaucoup sont tués sur la grève. Une barque prise d'assaut par trop de soldats coule, et tous se noient. Guengat, lui, réussit à s'enfuir vers Brest." },
-        { title: "La fin de Daniel Le Flanchec", text: "Le maire de la grève de 1924 n'a pas survécu à la guerre. En janvier 1944, Daniel Le Flanchec est déporté après une dénonciation pour propagande communiste, faite par sa compagne. Il meurt au camp de Buchenwald, en Allemagne, le 11 mars 1944, à 62 ans." },
-        { title: "Les pinasses perdues", text: "La chronique de Saint-Guénolé note plusieurs naufrages de bateaux de Douarnenez. Les 22 et 23 avril 1936, pendant une tempête, le maquereautier « Marguerite et Margot » disparaît avec 17 hommes à bord. Le 28 avril 1941, la pinasse « Regina Pacis » fait naufrage avec 18 hommes à bord. Le 15 juillet 1950, la pinasse « Mathieu-Bihen » se perd sur la roche des Pourceaux, entre Le Conquet et Molène, avec 12 hommes : il n'y a aucun survivant. Le 9 janvier 1962, le « Michel et Manu » fait naufrage dans le chenal de Portsall : 10 victimes." },
+        { title: "Un raid qui finit sur la grève", text: "Au début des guerres de la Ligue, à la fin du XVIe siècle, le capitaine royaliste Jacques de Guengat, réfugié à Brest, décide de surprendre Douarnenez par la mer. Selon le chanoine Moreau, dix à douze barques portant 300 à 400 hommes débarquent environ deux heures avant le jour. Les soldats pillent le bourg. Mais le tocsin sonne dans les paroisses voisines, et en moins de deux heures les paysans arrivent en nombre. Les pillards courent à leurs barques. La mer s'est retirée et les plus petites sont à sec. Beaucoup sont tués sur la grève. Une barque prise d'assaut par trop de soldats coule, et tous se noient. Guengat, lui, réussit à s'enfuir vers Brest.", note: 8, theme: 'guerres' },
+        { title: "La fin de Daniel Le Flanchec", text: "Le maire de la grève de 1924 n'a pas survécu à la guerre. En janvier 1944, Daniel Le Flanchec est déporté après une dénonciation pour propagande communiste, faite par sa compagne. Il meurt au camp de Buchenwald, en Allemagne, le 11 mars 1944, à 62 ans.", note: 7, theme: 'personnages' },
+        { title: "Les pinasses perdues", text: "La chronique de Saint-Guénolé note plusieurs naufrages de bateaux de Douarnenez. Les 22 et 23 avril 1936, pendant une tempête, le maquereautier « Marguerite et Margot » disparaît avec 17 hommes à bord. Le 28 avril 1941, la pinasse « Regina Pacis » fait naufrage avec 18 hommes à bord. Le 15 juillet 1950, la pinasse « Mathieu-Bihen » se perd sur la roche des Pourceaux, entre Le Conquet et Molène, avec 12 hommes : il n'y a aucun survivant. Le 9 janvier 1962, le « Michel et Manu » fait naufrage dans le chenal de Portsall : 10 victimes.", note: 4, theme: 'drames-mer' },
       ],
     },
   ],

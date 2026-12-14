@@ -73,64 +73,64 @@ export default {
       anecdotes: [
         {
           title: 'La porte des voleurs',
-          text: "La porte des Larrons doit son nom aux voleurs qu'on y faisait passer pour les emmener en barque de l'autre côté de la rive, au Passage, où ils étaient pendus. Murée pendant des siècles, elle n'a été rouverte qu'en 1991.",
+          text: "La porte des Larrons doit son nom aux voleurs qu'on y faisait passer pour les emmener en barque de l'autre côté de la rive, au Passage, où ils étaient pendus. Murée pendant des siècles, elle n'a été rouverte qu'en 1991.", note: 9, theme: 'patrimoine',
         },
         {
           title: 'Une fontaine au crocodile',
-          text: "Sur la place Saint-Guénolé, une fontaine de fonte des années 1855-1856 montre un crocodile tenant dans sa gueule un poisson qui porte un lampadaire, avec une loutre et une tortue à ses pieds. Elle servait à ravitailler les équipages en eau avant leur départ.",
+          text: "Sur la place Saint-Guénolé, une fontaine de fonte des années 1855-1856 montre un crocodile tenant dans sa gueule un poisson qui porte un lampadaire, avec une loutre et une tortue à ses pieds. Elle servait à ravitailler les équipages en eau avant leur départ.", note: 8, theme: 'patrimoine',
         },
         {
           title: 'Le puits du prince Youssoupoff',
-          text: "Dans la cour du Gouvernement se dresse un puits à dôme venu du château de Keriolet, offert à la ville par le prince Youssoupoff : granit gris de la région, colonnes de granit rose des Côtes-d'Armor et base de pierre noire de Kersanton.",
+          text: "Dans la cour du Gouvernement se dresse un puits à dôme venu du château de Keriolet, offert à la ville par le prince Youssoupoff : granit gris de la région, colonnes de granit rose des Côtes-d'Armor et base de pierre noire de Kersanton.", note: 8, theme: 'patrimoine',
         },
         {
           title: 'La maison du gouverneur sans gouverneur',
-          text: "La maison du Gouverneur, au XVIIe siècle, n'a jamais été habitée par un gouverneur. Elle fut même louée un temps à un menuisier.",
+          text: "La maison du Gouverneur, au XVIIe siècle, n'a jamais été habitée par un gouverneur. Elle fut même louée un temps à un menuisier.", note: 7, theme: 'insolite',
         },
         {
           title: 'Une chapelle aux mille vies',
-          text: "La chapelle de la Trinité, hôpital dès 1539, devient temple sous la Révolution, puis église paroissiale, école, maison close pendant la Première Guerre mondiale, dispensaire… et enfin lieu d'exposition.",
+          text: "La chapelle de la Trinité, hôpital dès 1539, devient temple sous la Révolution, puis église paroissiale, école, maison close pendant la Première Guerre mondiale, dispensaire… et enfin lieu d'exposition.", note: 9, theme: 'patrimoine',
         },
         {
           title: 'Le Chien jaune de Simenon',
-          text: "Georges Simenon a situé au Grand Hôtel de Concarneau l'intrigue de son roman Le Chien jaune, une enquête du commissaire Maigret.",
+          text: "Georges Simenon a situé au Grand Hôtel de Concarneau l'intrigue de son roman Le Chien jaune, une enquête du commissaire Maigret.", note: 7, theme: 'personnages',
         },
         {
           title: 'Le monument préféré des Bretons',
-          text: "En 2014, l'émission Le Monument préféré des Français élit la Ville Close premier monument de Bretagne, devant les alignements de Carnac et le phare d'Eckmühl. Elle termine sixième au classement national.",
+          text: "En 2014, l'émission Le Monument préféré des Français élit la Ville Close premier monument de Bretagne, devant les alignements de Carnac et le phare d'Eckmühl. Elle termine sixième au classement national.", note: 7, theme: 'patrimoine',
         },
         {
           title: "Konk, l'anse de Cornouaille",
-          text: "Le nom breton de la ville est Konk-Kerne, la forme retenue par l'Office public de la langue bretonne. Konk vient du latin concha, « coquille », et désigne en breton une anse, un abri ou un port. Kerne est le nom breton de la Cornouaille. Les textes donnent Conc en 1279, Conq en 1457, puis Concarneau en 1489.",
+          text: "Le nom breton de la ville est Konk-Kerne, la forme retenue par l'Office public de la langue bretonne. Konk vient du latin concha, « coquille », et désigne en breton une anse, un abri ou un port. Kerne est le nom breton de la Cornouaille. Les textes donnent Conc en 1279, Conq en 1457, puis Concarneau en 1489.", note: 6, theme: 'langue',
         },
         {
           title: 'Les remparts ont failli être vendus',
-          text: "À la fin du XIXe siècle, la Ville Close sert de caserne et de dépôt de munitions. En 1898, une fois la place déclassée, le ministère de la Guerre décide d'en vendre des parties. Le 19 novembre 1898, le conseil municipal proteste, appuyé par une pétition de 263 habitants. Sous la pression des habitants et des artistes, les remparts sont classés monument historique le 27 février 1899.",
+          text: "À la fin du XIXe siècle, la Ville Close sert de caserne et de dépôt de munitions. En 1898, une fois la place déclassée, le ministère de la Guerre décide d'en vendre des parties. Le 19 novembre 1898, le conseil municipal proteste, appuyé par une pétition de 263 habitants. Sous la pression des habitants et des artistes, les remparts sont classés monument historique le 27 février 1899.", note: 9, theme: 'patrimoine',
         },
         {
           title: 'Un prince portugais en exil',
-          text: "Vers 1582, dom Antoine, prétendant au trône de Portugal, trouve refuge à Concarneau. Des navires espagnols tentent de l'y capturer, mais il s'échappe avec son fils. Il gagne ensuite l'Angleterre, revient en France et meurt à Paris en 1595.",
+          text: "Vers 1582, dom Antoine, prétendant au trône de Portugal, trouve refuge à Concarneau. Des navires espagnols tentent de l'y capturer, mais il s'échappe avec son fils. Il gagne ensuite l'Angleterre, revient en France et meurt à Paris en 1595.", note: 8, theme: 'personnages',
         },
         {
           title: 'Un vaisseau de 80 canons dans le port',
-          text: "En août 1806, le vaisseau Le Vétéran, commandé par Jérôme Bonaparte, est poursuivi par une escadre anglaise. Un matelot qui connaît la côte, Jean-Marie Furic, le guide entre les rochers jusqu'à la baie de La Forêt. Le navire est ensuite amené dans le port de Concarneau. Furic reçoit la Légion d'honneur en 1849, alors qu'il est déjà mort.",
+          text: "En août 1806, le vaisseau Le Vétéran, commandé par Jérôme Bonaparte, est poursuivi par une escadre anglaise. Un matelot qui connaît la côte, Jean-Marie Furic, le guide entre les rochers jusqu'à la baie de La Forêt. Le navire est ensuite amené dans le port de Concarneau. Furic reçoit la Légion d'honneur en 1849, alors qu'il est déjà mort.", note: 9, theme: 'guerres', une: true,
         },
         {
           title: 'Flaubert au laboratoire',
-          text: "En 1875, Gustave Flaubert séjourne à Concarneau, où il était déjà passé en 1847. Il y retrouve son ami Georges Pouchet, directeur de la station de biologie marine, et le regarde disséquer des animaux marins. C'est là qu'il commence La Légende de saint Julien l'Hospitalier.",
+          text: "En 1875, Gustave Flaubert séjourne à Concarneau, où il était déjà passé en 1847. Il y retrouve son ami Georges Pouchet, directeur de la station de biologie marine, et le regarde disséquer des animaux marins. C'est là qu'il commence La Légende de saint Julien l'Hospitalier.", note: 8, theme: 'personnages',
         },
         {
           title: 'La première reine des Filets bleus',
-          text: "La première fête des Filets bleus a lieu le 10 septembre 1905. Le maire, Louis-Marie-Samuel Billette de Villeroche, s'inspire de la fête des Fleurs d'Ajonc que Théodore Botrel vient de lancer à Pont-Aven. La première reine, Pauline Le Bacon, est choisie parmi les ouvrières des conserveries, désignée par ses camarades.",
+          text: "La première fête des Filets bleus a lieu le 10 septembre 1905. Le maire, Louis-Marie-Samuel Billette de Villeroche, s'inspire de la fête des Fleurs d'Ajonc que Théodore Botrel vient de lancer à Pont-Aven. La première reine, Pauline Le Bacon, est choisie parmi les ouvrières des conserveries, désignée par ses camarades.", note: 8, theme: 'vie-autrefois',
         },
         {
           title: 'Des thoniers à voile au thon tropical',
-          text: "En 1906, L'Avenir est le premier thonier construit à Concarneau. Les marins achètent aussi de vieux dundees, des voiliers de pêche à deux mâts, à Fécamp ou à Boulogne. Du 17 au 21 septembre 1930, une tempête fait sombrer quatre thoniers de Concarneau : 47 marins disparaissent. Dans les années 1970, la plus grande partie de la flotte française de pêche au thon tropical est concarnoise.",
+          text: "En 1906, L'Avenir est le premier thonier construit à Concarneau. Les marins achètent aussi de vieux dundees, des voiliers de pêche à deux mâts, à Fécamp ou à Boulogne. Du 17 au 21 septembre 1930, une tempête fait sombrer quatre thoniers de Concarneau : 47 marins disparaissent. Dans les années 1970, la plus grande partie de la flotte française de pêche au thon tropical est concarnoise.", note: 6, theme: 'vie-autrefois',
         },
-        { title: "La jambe cassée de Gauguin", text: "Le 25 mai 1894, à Concarneau, le peintre Paul Gauguin se bat avec des marins qui avaient bousculé sa compagne, Annah la Javanaise. Il en sort avec le tibia brisé. Il en gardera une boiterie et des douleurs jusqu'à la fin de sa vie." },
-        { title: "Les oubliés de l'île Saint-Paul", text: "En mars 1930, sept personnes, surtout de Concarneau et des environs, restent sur l'île Saint-Paul, dans le sud de l'océan Indien, pour garder une pêcherie de langoustes. Le bateau de ravitaillement promis ne vient pas. Une petite fille, Paule, y naît et ne vit que deux mois. Le scorbut tue trois hommes, et un quatrième disparaît en mer en partant en canot. Quand un navire arrive enfin, en décembre 1930, il reste trois survivants. Un square de Concarneau porte le nom des « Oubliés de Saint-Paul »." },
-        { title: "La tempête de novembre 1954", text: "Fin novembre 1954, une tempête fait disparaître cinq chalutiers de Concarneau : le Perle d'Arvor, le Tourville, le Berceau de Moïse, l'Alain-Yvon, puis le Pierre-Nelly. 46 marins meurent. Ils laissent 36 veuves et 85 orphelins." },
-        { title: "Rock Hudson sur les plages", text: "En 1952, Raoul Walsh tourne en partie La Belle Espionne, avec Rock Hudson et Yvonne De Carlo, dans le bois du Porzou et sur les plages de Concarneau. En 1955, Christian-Jaque filme dans le port des scènes de Si tous les gars du monde, et en 1958 Pierre Schoendoerffer des séquences de Pêcheur d'Islande." },
+        { title: "La jambe cassée de Gauguin", text: "Le 25 mai 1894, à Concarneau, le peintre Paul Gauguin se bat avec des marins qui avaient bousculé sa compagne, Annah la Javanaise. Il en sort avec le tibia brisé. Il en gardera une boiterie et des douleurs jusqu'à la fin de sa vie.", note: 9, theme: 'personnages', une: true },
+        { title: "Les oubliés de l'île Saint-Paul", text: "En mars 1930, sept personnes, surtout de Concarneau et des environs, restent sur l'île Saint-Paul, dans le sud de l'océan Indien, pour garder une pêcherie de langoustes. Le bateau de ravitaillement promis ne vient pas. Une petite fille, Paule, y naît et ne vit que deux mois. Le scorbut tue trois hommes, et un quatrième disparaît en mer en partant en canot. Quand un navire arrive enfin, en décembre 1930, il reste trois survivants. Un square de Concarneau porte le nom des « Oubliés de Saint-Paul ».", note: 9, theme: 'drames-mer', une: true },
+        { title: "La tempête de novembre 1954", text: "Fin novembre 1954, une tempête fait disparaître cinq chalutiers de Concarneau : le Perle d'Arvor, le Tourville, le Berceau de Moïse, l'Alain-Yvon, puis le Pierre-Nelly. 46 marins meurent. Ils laissent 36 veuves et 85 orphelins.", note: 5, theme: 'drames-mer' },
+        { title: "Rock Hudson sur les plages", text: "En 1952, Raoul Walsh tourne en partie La Belle Espionne, avec Rock Hudson et Yvonne De Carlo, dans le bois du Porzou et sur les plages de Concarneau. En 1955, Christian-Jaque filme dans le port des scènes de Si tous les gars du monde, et en 1958 Pierre Schoendoerffer des séquences de Pêcheur d'Islande.", note: 7, theme: 'patrimoine' },
       ],
     },
   ],

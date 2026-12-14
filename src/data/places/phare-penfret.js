@@ -101,35 +101,35 @@ export default {
       "anecdotes": [
         {
           "title": "Un feu blanc devenu rouge",
-          "text": "En 1838, le phare montre un feu fixe blanc, varié par des éclats toutes les quatre minutes. Le 20 janvier 1899, une nouvelle optique lui donne le feu rouge à un éclat toutes les cinq secondes qu'il a gardé depuis."
+          "text": "En 1838, le phare montre un feu fixe blanc, varié par des éclats toutes les quatre minutes. Le 20 janvier 1899, une nouvelle optique lui donne le feu rouge à un éclat toutes les cinq secondes qu'il a gardé depuis.", note: 5, theme: 'patrimoine'
         },
         {
           "title": "Le canot des gardiens",
-          "text": "Le 20 décembre 1891, le canot des gardiens du phare de Penfret fait naufrage. Trois hommes se noient : deux marins-pêcheurs et un gardien de phare."
+          "text": "Le 20 décembre 1891, le canot des gardiens du phare de Penfret fait naufrage. Trois hommes se noient : deux marins-pêcheurs et un gardien de phare.", note: 5, theme: 'drames-mer'
         },
         {
           "title": "Un second feu pour un danger",
-          "text": "Le 18 avril 1938, un feu supplémentaire est ajouté pour signaler un danger dans le secteur dit « en Ero ». Aujourd'hui encore, un feu blanc directionnel éclaire un étroit secteur de 20 degrés."
+          "text": "Le 18 avril 1938, un feu supplémentaire est ajouté pour signaler un danger dans le secteur dit « en Ero ». Aujourd'hui encore, un feu blanc directionnel éclaire un étroit secteur de 20 degrés.", note: 5, theme: 'patrimoine'
         },
         {
           "title": "Les trois derniers gardiens",
-          "text": "Le 30 avril 1993, jour de l'automatisation, les trois derniers gardiens quittent le phare : Jean-Claude Amaudru, Serge Coatmeur et Guy Cajean."
+          "text": "Le 30 avril 1993, jour de l'automatisation, les trois derniers gardiens quittent le phare : Jean-Claude Amaudru, Serge Coatmeur et Guy Cajean.", note: 6, theme: 'personnages', une: true
         },
         {
           "title": "Prisonniers des Anglais à Penfret",
-          "text": "Le 25 mai 1809, pendant les guerres contre l'Angleterre, les Anglais capturent un bateau de pêche de Pont-Aven. Son équipage est emmené prisonnier sur l'île de Penfret, alors tenue par eux."
+          "text": "Le 25 mai 1809, pendant les guerres contre l'Angleterre, les Anglais capturent un bateau de pêche de Pont-Aven. Son équipage est emmené prisonnier sur l'île de Penfret, alors tenue par eux.", note: 8, theme: 'guerres', une: true
         },
         {
           "title": "Le granit de Penfret pour un autre phare",
-          "text": "En 1894, le journaliste Ardouin-Dumazet débarque à Penfret. À la cale, une grosse embarcation charge des pierres destinées à la construction d'un nouveau phare à Penmarc'h. Le granit de Penfret se débite facilement, et les abords de la cale sont devenus une carrière. Il décrit Penfret comme la plus vaste île du groupe : 1 600 mètres de long sur 500 de large."
+          "text": "En 1894, le journaliste Ardouin-Dumazet débarque à Penfret. À la cale, une grosse embarcation charge des pierres destinées à la construction d'un nouveau phare à Penmarc'h. Le granit de Penfret se débite facilement, et les abords de la cale sont devenus une carrière. Il décrit Penfret comme la plus vaste île du groupe : 1 600 mètres de long sur 500 de large.", note: 8, theme: 'patrimoine', une: true
         },
         {
           "title": "Des canons contre les sous-marins",
-          "text": "En 1930, le journaliste Jean Courcuff trouve sur Penfret un phare avec ses deux gardiens, et un sémaphore avec un chef guetteur et un guetteur. Pendant la Première Guerre mondiale, raconte-t-il, une batterie destinée à tirer sur les sous-marins avait été installée dans le fort. L'un des gardiens, Louis Quéméré, est le fils du couple Quéméré de l'île aux Moutons : « l'on a la vocation dans la famille », note le journaliste."
+          "text": "En 1930, le journaliste Jean Courcuff trouve sur Penfret un phare avec ses deux gardiens, et un sémaphore avec un chef guetteur et un guetteur. Pendant la Première Guerre mondiale, raconte-t-il, une batterie destinée à tirer sur les sous-marins avait été installée dans le fort. L'un des gardiens, Louis Quéméré, est le fils du couple Quéméré de l'île aux Moutons : « l'on a la vocation dans la famille », note le journaliste.", note: 6, theme: 'guerres'
         },
         {
           "title": "Un cargo pour le Japon",
-          "text": "Le 18 décembre 1943, le Pietro Orseolo, un cargo italien de 6 344 tonneaux au mouillage dans l'anse du Cabellou, en baie de Concarneau, est attaqué par une vingtaine d'avions anglais. Il transportait des conserves de Concarneau et du matériel pour le Japon : machines-outils, barres d'acier, gazole et même des véhicules blindés. En tentant de s'échapper, il coule au nord de l'île de Penfret."
+          "text": "Le 18 décembre 1943, le Pietro Orseolo, un cargo italien de 6 344 tonneaux au mouillage dans l'anse du Cabellou, en baie de Concarneau, est attaqué par une vingtaine d'avions anglais. Il transportait des conserves de Concarneau et du matériel pour le Japon : machines-outils, barres d'acier, gazole et même des véhicules blindés. En tentant de s'échapper, il coule au nord de l'île de Penfret.", note: 7, theme: 'guerres'
         }
       ]
     }

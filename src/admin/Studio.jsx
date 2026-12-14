@@ -368,7 +368,7 @@ function Fiches() {
               )}
               {s.anecdotes && (
                 <List items={s.anecdotes} onChange={(v) => set('sections', value.sections.map((x, i) => (i === si ? { ...x, anecdotes: v } : x)))} empty={{ title: '', text: '' }}
-                  fields={[{ k: 'title', label: 'Titre' }, { k: 'text', label: 'Texte', area: true }]} />
+                  fields={[{ k: 'title', label: 'Titre' }, { k: 'note', label: 'Note /10', w: 90, options: NOTE_OPTS, num: true }, { k: 'une', label: 'À la une', w: 90, options: [['', 'non'], ['true', 'oui']], bool: true }, { k: 'text', label: 'Texte', area: true }]} />
               )}
             </Group>
           ))}
@@ -708,6 +708,16 @@ function Teaser({ value = '', onChange }) {
 }
 
 // Liste d'éléments éditables (chiffres clés, records, sources…)
+// Anecdotes : note sur 10 (ordre d'affichage) et « à la une » (les 3 premières de la fiche)
+const NOTE_OPTS = [['', '—'], ...Array.from({ length: 11 }, (_, n) => [String(n), String(n)])];
+// Valeur d'une liste déroulante : nombre ou booléen si le champ le demande ; vide = champ retiré
+function parseOpt(f, v) {
+  if (v === '') return f.num || f.bool ? undefined : v;
+  if (f.num) return Number(v);
+  if (f.bool) return v === 'true';
+  return v;
+}
+
 function List({ items = [], onChange, fields, empty }) {
   const move = (i, d) => { const a = [...items]; const [x] = a.splice(i, 1); a.splice(i + d, 0, x); onChange(a); };
   return (
@@ -718,7 +728,9 @@ function List({ items = [], onChange, fields, empty }) {
             {fields.map((f) => (
               f.options ? (
                 <label key={f.k} className="st-field" style={{ flex: `0 0 ${f.w}px` }}><span>{f.label}</span>
-                  <select value={it[f.k] || ''} onChange={(e) => onChange(items.map((x, j) => (j === i ? { ...x, [f.k]: e.target.value } : x)))}>{f.options.map((o) => <option key={o}>{o}</option>)}</select>
+                  <select value={it[f.k] == null ? '' : String(it[f.k])} onChange={(e) => onChange(items.map((x, j) => (j === i ? { ...x, [f.k]: parseOpt(f, e.target.value) } : x)))}>
+                    {f.options.map((o) => (Array.isArray(o) ? <option key={o[0]} value={o[0]}>{o[1]}</option> : <option key={o}>{o}</option>))}
+                  </select>
                 </label>
               ) : (
                 <div key={f.k} style={f.w ? { flex: `0 0 ${f.w}px` } : { flex: f.area ? '1 1 100%' : 1 }}>

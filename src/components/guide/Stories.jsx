@@ -2,7 +2,6 @@
 import { useEffect, useState } from 'react';
 import Icon from '../Icon.jsx';
 import { FEATURED } from '../../data/featured.js';
-import RANK from '../../data/anecdoteRank.json';
 
 // Nombre d'anecdotes « à la une », visibles avant le bouton
 export const ANEC_TOP = 3;
@@ -18,22 +17,22 @@ export function dupOfFun(place, a) {
   return f.size && n / f.size > 0.45;
 }
 
-// Ordre des anecdotes d'après le tri (src/data/anecdoteRank.json) : les « à la une » d'abord, puis
-// les autres de la meilleure note à la moins bonne. Une anecdote pas encore notée compte pour 6 (note
-// médiane). Le « Le saviez-vous ? » (sans note) se place juste après les « à la une ».
-// Fiche sans tri : ordre d'origine.
-function ranked(place, list, fun) {
-  const r = RANK[place.id];
-  if (!r) return fun ? [list[0], fun, ...list.slice(1)].filter(Boolean) : list;
-  const score = (a) => r.s[a.title] ?? 6;
-  const une = r.u.map((t) => list.find((a) => a.title === t)).filter(Boolean);
-  const rest = list.filter((a) => !une.includes(a)).sort((a, b) => score(b) - score(a));
+// Ordre des anecdotes d'après leur note (champs `note` sur 10 et `une`, rangés dans chaque anecdote :
+// ils suivent l'anecdote si on change son titre). Les « à la une » d'abord, puis les autres de la
+// meilleure note à la moins bonne ; une anecdote sans note compte pour 6 (note médiane).
+// Le « Le saviez-vous ? » (sans note) se place juste après les « à la une ».
+const isRanked = (list) => list.some((a) => a.note != null);
+function ranked(list, fun) {
+  const score = (a) => Number(a.note ?? 6);
+  const sorted = [...list].sort((a, b) => score(b) - score(a));
+  const une = sorted.filter((a) => a.une).slice(0, ANEC_TOP);
+  const rest = sorted.filter((a) => !une.includes(a));
   while (une.length < ANEC_TOP && rest.length) une.push(rest.shift());
   return [...une, ...(fun ? [fun] : []), ...rest];
 }
 
 // Sections d'anecdotes à afficher : le « Le saviez-vous ? » devient une anecdote ; l'anecdote qui le
-// répétait est retirée. Sans tri, il se place en 2e position derrière l'anecdote vedette.
+// répétait est retirée. Sans notes, il se place en 2e position derrière l'anecdote vedette.
 export function anecdoteSectionsOf(place) {
   const secs = (place.sections || []).filter((s) => s.anecdotes && !s.paragraphs);
   const fun = place.funFact;
@@ -42,12 +41,12 @@ export function anecdoteSectionsOf(place) {
   return secs.map((s, k) => {
     const list = item ? s.anecdotes.filter((a) => !dupOfFun(place, a)) : s.anecdotes;
     if (k) return { ...s, anecdotes: list };
-    if (!RANK[place.id] && item) {
+    if (!isRanked(list) && item) {
       const star = FEATURED[place.id]?.anecdote;
       const at = star && list[0]?.title === star ? 1 : 0;
       return { ...s, anecdotes: [...list.slice(0, at), item, ...list.slice(at)] };
     }
-    return { ...s, anecdotes: ranked(place, list, item) };
+    return { ...s, anecdotes: isRanked(list) ? ranked(list, item) : list };
   });
 }
 

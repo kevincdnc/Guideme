@@ -1,6 +1,6 @@
 # Tri des anecdotes de Cornouaille (décembre 2026)
 
-1 115 anecdotes, 55 fiches. Données : `src/admin/data/anecdoteTri.json`. Aucune fiche modifiée.
+1 115 anecdotes, 55 fiches. Détail du tri : `src/admin/data/anecdoteTri.json`. La note (`note`, sur 10), le thème (`theme`) et « à la une » (`une`) sont aussi rangés dans chaque anecdote des fiches : ils suivent l'anecdote si son titre change, et se modifient dans le Studio.
 
 Grille : surprise, humain, lien au lieu, rareté, solidité (0 à 2 chacun, note sur 10). À la une = les 3 meilleures notes de 3 thèmes différents, hors tradition (solidité 0) et hors « à revoir ».
 
