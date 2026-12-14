@@ -1128,43 +1128,25 @@
   align-items: center;
   gap: var(--sp-6);
 }
-.anec-nav {
-  width: 34px;
-  height: 34px;
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  background: var(--g-0);
-  border: 1px solid var(--line-2);
-  color: var(--ink);
-}
-.anec-nav:hover {
-  border-color: var(--ink);
-}
-.anec-track {
+.anec-stack {
   list-style: none;
-  margin: 0 calc(var(--sp-20) * -1);
-  padding: var(--sp-4) var(--sp-20) var(--sp-16);
+  margin: 0;
+  padding: var(--sp-4) 0 0;
   display: flex;
+  flex-direction: column;
   gap: var(--sp-12);
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  scroll-padding: 0 20px;
-  scrollbar-width: none;
-}
-.anec-track::-webkit-scrollbar {
-  display: none;
 }
 .anec-card {
-  flex: 0 0 82%;
-  scroll-snap-align: start;
   display: flex;
   flex-direction: column;
   gap: var(--sp-8);
-  padding: var(--sp-20) var(--sp-20) var(--sp-20);
+  padding: var(--sp-20);
   background: var(--g-100);
   border: 1px solid transparent;
   border-radius: var(--r-md);
+}
+.anec-card[hidden] {
+  display: none;
 }
 .anec-num {
   font-family: var(--font-title);
@@ -1188,28 +1170,8 @@
   border-color: var(--primary);
   box-shadow: 0 0 0 2px var(--primary-soft);
 }
-.anec-track.is-static {
-  overflow: visible;
-  scroll-snap-type: none;
-}
-.anec-track.is-static .anec-card {
-  flex-grow: 1;
-}
-@media (max-width: 899px) {
-  .anec-nav {
-    display: none;
-  }
-}
-@media (min-width: 900px) {
-  /* une anecdote et le tiers de la suivante (maquette v18) */
-  .anec-card {
-    flex-basis: 73%;
-  }
-  .guide--modal .anec-track {
-    margin: 0 calc(var(--sp-48) * -1);
-    padding: var(--sp-4) var(--sp-48) var(--sp-16);
-    scroll-padding: 0 56px;
-  }
+.anec-more {
+  margin-top: var(--sp-16);
 }
 
 /* ── .go-* ── */

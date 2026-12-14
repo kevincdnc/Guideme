@@ -14,7 +14,7 @@ import { Legends } from './guide/Legends.jsx';
 import { FilmBlock, MediaTabs, SectionFigure } from './guide/Media.jsx';
 import { BASE, Fold, GuideCredit, Nearby, NearbyEnd } from './guide/parts.jsx';
 import { RouteModal } from './guide/Route.jsx';
-import { AnecdoteSlider, anecdoteSectionsOf } from './guide/Stories.jsx';
+import { AnecdoteList, anecdoteSectionsOf } from './guide/Stories.jsx';
 import { Timeline } from './guide/Timeline.jsx';
 import Icon from './Icon.jsx';
 import Lightbox from './Lightbox.jsx';
@@ -451,7 +451,7 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
         {place.timeline?.length > 0 && <Timeline items={place.timeline} linkify={linkify} texts={timelineTexts} onMore={showYearText} />}
 
         {anecdoteSections.map((s) => (
-          <AnecdoteSlider key={s.id} section={s} currentId={currentId} linkify={linkify} onListen={speech.supported ? () => readFrom(`${s.id}-0`) : null} />
+          <AnecdoteList key={s.id} section={s} currentId={currentId} linkify={linkify} onListen={speech.supported ? () => readFrom(`${s.id}-0`) : null} />
         ))}
 
         {/* 6 bis. Légendes & contes (récits transmis, à part des faits) */}

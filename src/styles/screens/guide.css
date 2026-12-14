@@ -552,7 +552,7 @@
   mask: var(--hermine) center / contain no-repeat;
 }
 /* Anecdotes : cartes qui défilent */
-.anec-slider .section-head {
+.anec-list .section-head {
   align-items: center;
 }
 .folds .section-head {
