@@ -174,5 +174,228 @@ export default [
     "title": "À vérifier : la soule mortelle de 1888",
     "text": "Le livre écrit que la soule fit des morts « à Pont-l'Abbé en 1888 ». Aucune deuxième source pour cette date. Un dossier du Festival de Cornouaille (Camille Plouzennec, 2024) dirait que la soule y fut interdite après la noyade de plus de 40 hommes, sans date : à lire avant de rédiger.",
     "origin": "Livre « Le Finistère d'antan » (Biet, 2020), p. 108"
+  },
+  {
+    "id": "ptp-jument-feu",
+    "place": "phare-jument",
+    "info": "ptp-i012",
+    "type": "note",
+    "title": "À vérifier : 12 ou 15 secondes ?",
+    "text": "Le livre décrit un feu rouge à trois éclats groupés toutes les 15 secondes. La fiche et Wikipédia donnent toutes les 12 secondes (Fl(3) R 12s). Le livre donne aussi 48 m de hauteur, contre 47 m sur la fiche. Garder la fiche, sauf avis contraire du livre des feux du SHOM.",
+    "origin": "Livre « Phares en tempête » (Guichard et Fichou, 2026), p. 8 et 10"
+  },
+  {
+    "id": "ptp-jument-drummond",
+    "place": "phare-jument",
+    "info": "ptp-i014",
+    "type": "note",
+    "title": "À vérifier : le bilan du Drummond Castle",
+    "text": "La fiche dit 258 morts. Le livre parle de 361 personnes à bord et de trois survivants. Wikipédia en anglais donne environ 245 personnes à bord (143 passagers, 102 membres d'équipage) et 242 morts. Les trois survivants sont sûrs ; le nombre de morts est à trancher avec une source d'archives. Le livre ajoute que le navire a coulé en quinze minutes.",
+    "origin": "Livre « Phares en tempête » (Guichard et Fichou, 2026), p. 8",
+    "sources": [
+      {
+        "label": "Jean Guichard et Jean-Christophe Fichou, Phares en tempête, Éditions Ouest-France, 2026, p. 8"
+      },
+      {
+        "label": "Wikipedia (en) : SS Drummond Castle",
+        "url": "https://en.wikipedia.org/wiki/SS_Drummond_Castle"
+      }
+    ]
+  },
+  {
+    "id": "ptp-creach-hauteur",
+    "place": "phare-creach",
+    "info": "ptp-i066",
+    "type": "note",
+    "title": "À vérifier : 47 ou 55 mètres, 19 ou 20 décembre 1863 ?",
+    "text": "Le livre donne une tour de 55 mètres, allumée le 20 décembre 1863. La fiche donne 47 m. Wikipédia donne 47 m dans son introduction, 54,85 m dans son infobox, et une mise en service le 19 décembre 1863. Le livre situe aussi le phare tantôt au nord-ouest (texte), tantôt au sud-ouest (légende p. 28) de l'île.",
+    "origin": "Livre « Phares en tempête » (Guichard et Fichou, 2026), p. 26 et 28",
+    "sources": [
+      {
+        "label": "Jean Guichard et Jean-Christophe Fichou, Phares en tempête, Éditions Ouest-France, 2026, p. 26 et 28"
+      },
+      {
+        "label": "Wikipédia : Phare du Créac'h",
+        "url": "https://fr.wikipedia.org/wiki/Phare_du_Cr%C3%A9ac%27h"
+      }
+    ]
+  },
+  {
+    "id": "ptp-kereon-marges",
+    "place": "phare-kereon",
+    "info": "ptp-i082",
+    "type": "note",
+    "title": "À vérifier : « les marges de sécurité les plus hautes du monde »",
+    "text": "Le livre affirme que les marges de sécurité de Kéréon restent les plus élevées jamais atteintes pour un phare en mer dans le monde. Aucune deuxième source : ne pas en faire un record. Le livre donne aussi 47,25 m de hauteur (fiche : 48 m) et l'heure du départ des gardiens, le 29 janvier 2004 à 13 h 15.",
+    "origin": "Livre « Phares en tempête » (Guichard et Fichou, 2026), p. 34 et 36"
+  },
+  {
+    "id": "ptp-four-dates",
+    "place": "phare-four",
+    "info": "ptp-i096",
+    "type": "note",
+    "title": "À vérifier : les dates du Four",
+    "text": "Le livre ne concorde ni avec la fiche ni avec lui-même. Mise en service : « avril 1874 » (légende p. 40), contre la nuit du 14 au 15 mars 1874 sur la fiche et Wikipédia. Automatisation : 26 septembre 1993 (légende p. 42) ou 7 octobre 1993 (texte p. 43), contre le 6 octobre 1993 sur la fiche. Début du chantier : premiers accostages en juillet 1868 selon le livre, avril 1869 sur la fiche. Le livre date aussi du 27 avril 1873 la noyade de Jézéquel, Leborgne et Le Brélivet.",
+    "origin": "Livre « Phares en tempête » (Guichard et Fichou, 2026), p. 40, 42 et 43",
+    "sources": [
+      {
+        "label": "Jean Guichard et Jean-Christophe Fichou, Phares en tempête, Éditions Ouest-France, 2026, p. 40, 42 et 43"
+      },
+      {
+        "label": "Wikipédia : Phare du Four",
+        "url": "https://fr.wikipedia.org/wiki/Phare_du_Four"
+      }
+    ]
+  },
+  {
+    "id": "ptp-four-ouessantine",
+    "place": "phare-four",
+    "info": "ptp-i112",
+    "type": "note",
+    "title": "À vérifier : le drame de l'Ouessantine (1978)",
+    "text": "La fiche dit que la vedette chavire en noyant Martin Perreaux et Jean-Yves Kernoas. Le livre dit que la vedette est balayée par la mer : le patron Auguste Tual et le matelot Jean Carval regagnent le bord, Jean-Yves « Kernoa » disparaît, et Martin Perreaux meurt quelques heures plus tard à l'hôpital des Armées de Brest. Vérifier l'orthographe du nom (Kernoa ou Kernoas) et nuancer « noyant ».",
+    "origin": "Livre « Phares en tempête » (Guichard et Fichou, 2026), p. 43",
+    "sources": [
+      {
+        "label": "Jean Guichard et Jean-Christophe Fichou, Phares en tempête, Éditions Ouest-France, 2026, p. 43"
+      },
+      {
+        "label": "Wikipédia : Phare du Four",
+        "url": "https://fr.wikipedia.org/wiki/Phare_du_Four"
+      }
+    ]
+  },
+  {
+    "id": "ptp-saint-mathieu-couleurs",
+    "place": "phare-saint-mathieu",
+    "info": "ptp-i124",
+    "type": "note",
+    "title": "À vérifier : les couleurs de 1963 et l'ingénieur Lamblardie",
+    "text": "Le livre dit qu'en juin 1963 la tour est peinte « par bandes rouges et blanches ». La fiche et Wikipédia décrivent une tour blanche marquée « SAINT-MATHIEU » en rouge, avec une bande rouge au sommet : garder la fiche. Le livre attribue aussi la tour à l'ingénieur Lamblardie (sans prénom), et date de février 1821 un feu à huit réflecteurs tournants de Bordier-Marcet (Wikipédia : 1820, réflecteurs Lenoir). À vérifier avant usage.",
+    "origin": "Livre « Phares en tempête » (Guichard et Fichou, 2026), p. 48",
+    "sources": [
+      {
+        "label": "Jean Guichard et Jean-Christophe Fichou, Phares en tempête, Éditions Ouest-France, 2026, p. 48"
+      },
+      {
+        "label": "Wikipédia : Phare de Saint-Mathieu",
+        "url": "https://fr.wikipedia.org/wiki/Phare_de_Saint-Mathieu"
+      }
+    ]
+  },
+  {
+    "id": "ptp-ar-men-31-aout",
+    "place": "phare-ar-men",
+    "info": "ptp-i334",
+    "type": "note",
+    "title": "À vérifier : feu allumé le 30 ou le 31 août 1881 ?",
+    "text": "La fiche dit « mise en service le 30 août 1881 » (carte d'identité, chiffres clés et frise). Le livre écrit que le feu, un feu fixe blanc, est allumé le 31 août 1881. À trancher avec l'avis aux navigateurs ou les Archives du Finistère.",
+    "origin": "Livre « Phares en tempête » (Guichard et Fichou, 2026), p. 64"
+  },
+  {
+    "id": "ptp-ar-men-armorique",
+    "place": "phare-ar-men",
+    "info": "ptp-i330",
+    "type": "note",
+    "title": "À vérifier : l'Armorique part de Brest ou de Sein ?",
+    "text": "La frise de la fiche dit que, le 16 mai 1867, l'Armorique « quitte Brest ». Le livre écrit que le canot de l'administration quitte le port de Sein pour rejoindre la roche. Le livre nomme aussi le responsable du chantier : le conducteur Lacroix.",
+    "origin": "Livre « Phares en tempête » (Guichard et Fichou, 2026), p. 64"
+  },
+  {
+    "id": "ptp-ar-men-accostages",
+    "place": "phare-ar-men",
+    "info": "ptp-i332",
+    "type": "note",
+    "title": "À vérifier : sept ou neuf accostages en 1867 ?",
+    "text": "Le record « 14 ans de travaux » de la fiche dit que les ouvriers ne purent débarquer que neuf fois en 1867. Le livre compte sept accostages pour la même campagne (huit heures sur le rocher et quinze trous, comme la fiche).",
+    "origin": "Livre « Phares en tempête » (Guichard et Fichou, 2026), p. 64"
+  },
+  {
+    "id": "ptp-ar-men-organeaux",
+    "place": "phare-ar-men",
+    "info": "ptp-i331",
+    "type": "anecdote",
+    "title": "Des anneaux pour accoster",
+    "item": {
+      "title": "Des anneaux pour accoster",
+      "text": "En 1867, les quinze trous percés dans le rocher d'Ar-Men, profonds de 30 à 40 centimètres, ont un but : recevoir des organeaux, de gros anneaux de fer pour amarrer les canots aux accostages suivants. Le conducteur des travaux Lacroix note tout dans son carnet. Le 7 juillet : « temps passé sur la roche, quarante-cinq minutes, retour au port à 11 h 30 »."
+    },
+    "sources": [
+      {
+        "label": "Jean Guichard et Jean-Christophe Fichou, Phares en tempête, Éditions Ouest-France, 2026, p. 64"
+      }
+    ],
+    "origin": "Livre « Phares en tempête » (Guichard et Fichou, 2026), p. 64"
+  },
+  {
+    "id": "ptp-vieille-feu",
+    "place": "phare-vieille",
+    "info": "ptp-i316",
+    "type": "note",
+    "title": "À vérifier : rythme du feu, 4 ou 12 secondes ?",
+    "text": "La carte d'identité de la fiche donne un feu « toutes les 4 secondes ». L'anecdote « Branché sur l'île de Sein » de la même fiche, et le livre, donnent trois occultations toutes les 12 secondes. Corriger la carte d'identité après vérification (livre des feux, DIRM).",
+    "origin": "Livre « Phares en tempête » (Guichard et Fichou, 2026), p. 56"
+  },
+  {
+    "id": "ptp-vieille-dates",
+    "place": "phare-vieille",
+    "info": "ptp-i317",
+    "type": "note",
+    "title": "À vérifier : chantier dès 1881 et tour de 24 m ?",
+    "text": "Le livre écrit que la tour est construite en régie entre 1881 et 1887 et qu'elle s'élève à 24 mètres au-dessus des pleines mers. La fiche dit 1882 à 1887 (maçonnerie commencée le 5 août 1882), une tour de 26,90 m et un feu à 33,90 m au-dessus de la mer. Les mesures n'ont peut-être pas la même référence.",
+    "origin": "Livre « Phares en tempête » (Guichard et Fichou, 2026), p. 56"
+  },
+  {
+    "id": "ptp-raz-marche-eau",
+    "place": "pointe-du-raz",
+    "info": "ptp-i328",
+    "type": "anecdote",
+    "title": "Une marche dans la mer",
+    "item": {
+      "title": "Une marche dans la mer",
+      "text": "Entre le phare de la Vieille et la pointe du Raz, le courant de marée est si fort qu'il forme une « marche d'eau » : une différence de niveau bien visible à la surface de la mer."
+    },
+    "sources": [
+      {
+        "label": "Jean Guichard et Jean-Christophe Fichou, Phares en tempête, Éditions Ouest-France, 2026, p. 60"
+      }
+    ],
+    "origin": "Livre « Phares en tempête » (Guichard et Fichou, 2026), p. 60"
+  },
+  {
+    "id": "ptp-sein-gardiens",
+    "place": "phare-sein",
+    "info": "ptp-i349",
+    "type": "note",
+    "title": "À vérifier : encore des gardiens au phare ?",
+    "text": "Le livre présente le phare de Sein comme l'un des rares de France encore habités par trois gardiens (texte probablement repris de l'édition de 2015). La fiche dit « aujourd'hui automatisé ». Selon bateaux.com (« Grand phare de l'île de Sein »), les derniers gardiens, Jacques Crenn et Michel Rozenn, sont partis le 23 décembre 2015. À dater précisément.",
+    "origin": "Livre « Phares en tempête » (Guichard et Fichou, 2026), p. 72"
+  },
+  {
+    "id": "ptp-sein-hauteurs",
+    "place": "phare-sein",
+    "info": "ptp-i345",
+    "type": "note",
+    "title": "À vérifier : hauteurs et dates du chantier",
+    "text": "Le livre donne 43 mètres à l'ancien phare (fiche : environ 45 m) et écrit que le phare actuel domine l'île de 43 mètres « comme l'ancien » (fiche : tour de 50,90 m). Il date aussi la construction de novembre 1949 à octobre 1950, l'allumage restant le 16 février 1952, alors que la fiche écrit « reconstruit de novembre 1949 à février 1952 ». Il décrit une tour « cylindrique », la fiche une tour « tronconique ».",
+    "origin": "Livre « Phares en tempête » (Guichard et Fichou, 2026), p. 72-73"
+  },
+  {
+    "id": "ptp-ile-vierge-hauteur",
+    "place": "phare-ile-vierge",
+    "info": "ptp-i379",
+    "type": "note",
+    "title": "À vérifier : 77 ou 82,5 mètres, 365 ou 397 marches ?",
+    "text": "Le livre donne au grand phare une tour de 77 mètres, « la plus haute tour du monde construite pour porter un appareil optique », et un escalier de 365 marches jusqu'au palier de la chambre de service. La fiche donne 82,5 mètres et 397 marches jusqu'à la lanterne. Il donne aussi 31 mètres au premier phare (fiche : 33 m). Les points de mesure diffèrent sans doute : à préciser avant de toucher aux records.",
+    "origin": "Livre « Phares en tempête » (Guichard et Fichou, 2026), p. 86-87"
+  },
+  {
+    "id": "ptp-ile-vierge-releve",
+    "place": "phare-ile-vierge",
+    "info": "ptp-i380",
+    "type": "note",
+    "title": "À vérifier : dernière relève en octobre ou en novembre 2010 ?",
+    "text": "La fiche date la dernière relève du 29 octobre 2010. Le livre écrit que les deux derniers gardiens, Guy Cajean et Jean-Philippe Rocher, descendent du phare en novembre 2010. Le livre donne aussi l'allumage du grand phare le 1er mars 1902 et le classement le 23 mai 2011, deux dates à ajouter si elles se confirment.",
+    "origin": "Livre « Phares en tempête » (Guichard et Fichou, 2026), p. 87"
   }
 ];

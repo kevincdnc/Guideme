@@ -74,6 +74,14 @@ export default {
         "Électrifié en mars 1932, le phare prend son aspect actuel en juin 1963 : tour blanche marquée « SAINT-MATHIEU » en rouge, et bande rouge au sommet. Automatisé en 1996, il n'est plus gardienné depuis février 2006.",
       ],
     },
+    {
+      id: 'anecdotes-phares-en-tempete',
+      nav: 'Anecdotes',
+      title: 'Anecdotes',
+      anecdotes: [
+        { title: "Une tour trop vieille pour Fresnel", text: "Au début du XIXe siècle, on veut installer à Saint-Mathieu une optique de Fresnel, bien plus puissante que les anciens feux. Mais la vieille tour de l'abbaye, d'origine médiévale, ne peut pas la porter. En 1830, on décide d'en bâtir une nouvelle, financée et suivie par le ministère de la Marine, et non par les Travaux publics. Le nouveau feu s'allume le 15 juin 1835. Les logements des gardiens, derrière la tour, ne sont achevés qu'en 1880." },
+      ],
+    },
   ],
   timeline: [
     { year: '1689', text: 'Première lanterne vitrée close sur la tour de l\'abbaye.' },
@@ -112,7 +120,8 @@ export default {
     {
       label: "Albert Le Grand, Les Vies des saints de la Bretagne Armorique, 5e éd., Quimper, Salaün, 1901, p. 654-657 (archive.org)",
       url: "https://archive.org/details/lesviesdessaints01legr/page/654"
-    }
+    },
+    { label: "Jean Guichard et Jean-Christophe Fichou, Phares en tempête, Éditions Ouest-France, 2026, p. 48" }
   ],
   pois: [],
 };

@@ -63,6 +63,17 @@ export default {
         "Frappé par la foudre en 1899, le phare a aussi connu deux drames : un gardien meurt le 13 février 1913 après avoir respiré des émanations de gazole, et le 9 décembre 1978, la vedette Ouessantine chavire pendant un ravitaillement, noyant Martin Perreaux et Jean-Yves Kernoas.",
       ],
     },
+    {
+      id: 'anecdotes-phares-en-tempete',
+      nav: 'Anecdotes',
+      title: 'Anecdotes',
+      anecdotes: [
+        { title: "Dessiné carré, bâti rond", text: "En 1862, l'ingénieur Armand Rousseau dessine pour le Four une tour carrée, copie du phare des Triagoz, alors en construction au large de Lannion. La forme carrée devait éviter de le confondre avec la tour ronde prévue aux Pierres-Noires. Le 21 janvier 1863, le ministère refuse et demande une tour ronde. On reprend alors les plans des Pierres-Noires : les deux phares deviennent jumeaux." },
+        { title: "Un chantier dont personne ne voulait", text: "Sur la roche du Four, les lames s'élèvent parfois à 20 mètres. Dès que la mer est un peu formée, impossible d'accoster. Aucun entrepreneur n'accepte le chantier : l'administration le mène elle-même. En 1869, on compte 27 accostages en juin, 20 en juillet, 24 en août et 5 en septembre. Le 5 juin 1870, par mer calme, une lame renverse le canot de service. Le chantier continue même pendant la guerre franco-allemande, en 1871." },
+        { title: "Kersanton dehors, granite de l'Aber dedans", text: "La maçonnerie du Four est achevée en 1872. Les pierres de taille du parement sont en kersanton, les moellons de remplissage en granite de l'Aber. Le parapet est posé le 6 août 1872, la lanterne le 16 août." },
+        { title: "De trois à deux gardiens", text: "Dans cette tour très étroite, trois gardiens se relaient jusqu'en 1910, puis deux. Les derniers, Louis Magueur et Bruno Gélébart, quittent le phare en octobre 1993, à l'automatisation." },
+      ],
+    },
   ],
   timeline: [
     { year: '1869', text: 'Début du chantier, en avril.' },
@@ -78,6 +89,7 @@ export default {
     { icon: 'warn', title: 'Phare en mer', text: 'Inaccessible au public.' },
     { icon: 'hike', title: "Où l'apercevoir", text: "Depuis le sentier côtier de Porspoder et d'Argenton (Landunvez), surtout par gros temps." },
   ],
-  sources: [{ label: 'Wikipédia : Phare du Four', url: 'https://fr.wikipedia.org/wiki/Phare_du_Four' }],
+  sources: [{ label: 'Wikipédia : Phare du Four', url: 'https://fr.wikipedia.org/wiki/Phare_du_Four' },
+    { label: "Jean Guichard et Jean-Christophe Fichou, Phares en tempête, Éditions Ouest-France, 2026, p. 42 et 43 ; p. 43" }],
   pois: [],
 };

@@ -74,6 +74,17 @@ export default {
         "Le phare est automatisé le 26 juillet 1991. En 2014, la cuve de mercure déborde encore pendant une tempête ; la lanterne est remplacée en 2015 par une optique à LED, et un panneau solaire est installé en 2023.",
       ],
     },
+    {
+      id: 'anecdotes-phares-en-tempete',
+      nav: 'Anecdotes',
+      title: 'Anecdotes',
+      anecdotes: [
+        { title: "Allumé en cachette des héritiers", text: "Le testament de Charles Eugène Potron, ouvert le 27 mars 1904, fixe un délai : si le phare n'est pas construit dans les six à sept ans, les 400 000 francs iront à la Société centrale de sauvetage des naufragés. Le chantier prend du retard. En 1911, on baptise même le nouveau bateau de service Eugène Potron, pour rassurer le notaire. La date limite du 28 mars 1911 passe sans que la tour soit finie. Le directeur des Phares, Ribière, fait alors allumer le feu sur la tour inachevée et cache son état aux héritiers. Le feu est inauguré le 15 octobre 1911, au milieu des maçons, serruriers et charpentiers encore au travail." },
+        { title: "Dix-sept accostages en une saison", text: "Sur la roche de la Jument, on ne peut travailler que par mer calme. Lors de la première campagne, à la fin de l'été 1904, les ouvriers n'accostent que 17 fois. En 1905, une soixantaine de sorties donnent 206 heures de travail, juste de quoi commencer le soubassement. En 1906, on ne compte que 39 accostages. Les bateaux de travaux attendent les accalmies au port de Lampaul, à Ouessant." },
+        { title: "Au départ, une simple tourelle", text: "Après le naufrage du Drummond Castle, en 1896, la commission des Phares veut entourer l'archipel d'Ouessant de feux. Le premier projet ne prévoit que de simples tourelles en béton, à feu automatique, sur les roches de la Jument, des Pierres-Vertes et de Men-Tensel. Le legs de Charles Eugène Potron change tout : comme les travaux préparatoires sont déjà faits à la Jument, on y construit un phare de premier ordre." },
+        { title: "Les deux derniers gardiens", text: "Le 26 juillet 1991, les deux derniers gardiens de la Jument, Théo Malgorn et Jean Grunweiser, quittent le phare pour la dernière fois. La tour avait été renforcée de 1912 à 1924, puis fixée à la roche en 1934 par trois câbles intérieurs scellés sous tension." },
+      ],
+    },
   ],
   timeline: [
     { year: '1896', text: 'Naufrage du Drummond Castle, 258 morts.' },
@@ -90,6 +101,7 @@ export default {
     { icon: 'warn', title: 'Phare en mer', text: 'Inaccessible au public.' },
     { icon: 'hike', title: "Où l'apercevoir", text: "Depuis la côte sud-ouest d'Ouessant, à pied ou à vélo depuis le bourg de Lampaul." },
   ],
-  sources: [{ label: 'Wikipédia : Phare de la Jument', url: 'https://fr.wikipedia.org/wiki/Phare_de_la_Jument' }],
+  sources: [{ label: 'Wikipédia : Phare de la Jument', url: 'https://fr.wikipedia.org/wiki/Phare_de_la_Jument' },
+    { label: "Jean Guichard et Jean-Christophe Fichou, Phares en tempête, Éditions Ouest-France, 2026, p. 10 ; p. 8 et 10" }],
   pois: [],
 };

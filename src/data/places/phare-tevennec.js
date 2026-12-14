@@ -108,6 +108,9 @@ export default {
         { title: "Un cargo de charbon", text: "Le 11 juillet 1897, le vapeur Jules Chagot, chargé de charbon, coule entre la Vieille et Tévennec. L'équipage est sauvé. Des pièces de l'épave sont exposées au musée de l'île de Sein." },
         { title: "L'hélicoptère de 1973", text: "Le 16 août 1973, un hélicoptère Alouette III de la base de Lanvéoc-Poulmic tombe en mer devant Tévennec. Quatre hommes disparaissent. Le seul survivant est recueilli par un plaisancier. Une plaque de marbre, dans l'escalier du phare, rappelle l'accident." },
         { title: "Une nuit filmée", text: "En octobre 2017, le youtubeur Mamytwink passe une nuit au phare avec deux amis et Marc Pointud, de l'association qui veut le sauver. La vidéo est vue plus d'un million de fois." },
+        { title: "Une succession jamais vue", text: "Tévennec devait être servi par un seul gardien. En trente-cinq ans, dix-neuf gardiens et quatre gardiennes y sont pourtant nommés, sans compter les auxiliaires et les remplaçants. Selon les auteurs, aucun phare de quatrième ordre en France n'avait connu une telle succession depuis la création du service des Phares." },
+        { title: "Deux ou trois fois à terre par an", text: "Léonce Reynaud, directeur des Phares, croyait l'îlot facile d'accès et agréable à vivre. Il y fait bâtir en 1869 une maison-phare de sa conception. Son gardien permanent n'a le droit de revenir à terre que deux ou trois fois par an." },
+        { title: "De « l'Enfer » au « lieu maudit »", text: "Le rocher portait déjà le surnom d'« Enfer ». Avec le phare, l'imagination populaire le soupçonne d'abriter des fantômes, et il gagne un second surnom : « lieu maudit »." },
       ],
     },
   ],
@@ -137,6 +140,7 @@ export default {
     { label: "DRAC Bretagne : protection des phares remarquables, phare de Tévennec (2016)", url: "https://www.culture.gouv.fr/content/download/132856/file/29_phare-de-tevennec.pdf" },
     { label: "Archives du Finistère, exposition Phares et balises : Tévennec", url: "https://archives.finistere.fr/histoires-animees/expositions-numeriques/phares-et-balises/tevennec" },
     { label: "Wikipédia : Île de Sein", url: "https://fr.wikipedia.org/wiki/%C3%8Ele_de_Sein" },
+    { label: "Jean Guichard et Jean-Christophe Fichou, Phares en tempête, Éditions Ouest-France, 2026, p. 78 ; p. 78-81 ; p. 85 (probable)" },
   ],
   pois: [],
 };

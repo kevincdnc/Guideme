@@ -1,0 +1,3532 @@
+{
+ "infos": [
+  {
+   "id": "ptp-i001",
+   "page": "6",
+   "dests": [
+    {
+     "kind": "finistere"
+    }
+   ],
+   "text": "Jean Guichard explique avoir commencé à photographier les phares en mer et leurs gardiens dans les années 1980, quand on commençait à parler de leur automatisation, en constatant que les médias s'y intéressaient peu."
+  },
+  {
+   "id": "ptp-i002",
+   "page": "6",
+   "dests": [
+    {
+     "kind": "finistere"
+    }
+   ],
+   "text": "Ses photos des tempêtes de 1989 ont connu un succès international et ont fait découvrir au grand public l'univers des phares en mer."
+  },
+  {
+   "id": "ptp-i003",
+   "page": "6",
+   "dests": [
+    {
+     "kind": "finistere"
+    }
+   ],
+   "text": "La plupart des phares ont été construits en masse aux XIXe et XXe siècles. Aujourd'hui, la navigation par satellite les rend moins indispensables et le métier de gardien a disparu."
+  },
+  {
+   "id": "ptp-i004",
+   "page": "6",
+   "dests": [
+    {
+     "kind": "finistere"
+    }
+   ],
+   "text": "Jusqu'aux années 2000, l'administration considérait encore les phares uniquement comme des « aides à la navigation », et non comme des monuments."
+  },
+  {
+   "id": "ptp-i005",
+   "page": "6",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-jument"
+    }
+   ],
+   "text": "La série de photos de la Jument prise le 21 décembre 1989 a été publiée dans les plus grands magazines du monde et a éveillé l'intérêt du public pour les phares en mer."
+  },
+  {
+   "id": "ptp-i006",
+   "page": "6",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-creach"
+    }
+   ],
+   "text": "Le 1er juin 2015, Jean Guichard a photographié de nuit le phare du Créac'h lors d'une mission sur les phares de l'Iroise menée avec l'équipe de l'émission Thalassa."
+  },
+  {
+   "id": "ptp-i007",
+   "page": "6",
+   "dests": [
+    {
+     "kind": "finistere"
+    }
+   ],
+   "text": "Dans le livre, les légendes des photos de tempête sont de Jean Guichard, celles des documents historiques de Jean-Christophe Fichou.",
+   "note": "information éditoriale, utile pour les crédits photo"
+  },
+  {
+   "id": "ptp-i008",
+   "page": "7",
+   "dests": [
+    {
+     "kind": "bretagne"
+    }
+   ],
+   "text": "Plus d'une centaine de phares français sont protégés au titre des monuments historiques. De nouveaux acteurs s'occupent de ce patrimoine aux côtés des Phares et balises : ministère de la Culture, parc naturel marin d'Iroise, collectivités, associations.",
+   "note": "chiffre national (France), à la date d'écriture du livre"
+  },
+  {
+   "id": "ptp-i009",
+   "page": "7",
+   "dests": [
+    {
+     "kind": "finistere"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-batz"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-penfret"
+    }
+   ],
+   "text": "Le 2 juillet 2015, la commission régionale du patrimoine et des sites de Bretagne a proposé de protéger tous les phares en mer de l'Iroise, ainsi que les Roches-Douvres, le phare de l'île de Batz et celui de Penfret.",
+   "note": "Cohérent avec les classements de 2017 portés sur les fiches (Jument, Kéréon, Four, Pierres-Noires, Batz, Penfret) : la proposition de 2015 est l'étape préalable, non mentionnée sur les fiches. Roches-Douvres : hors Finistère."
+  },
+  {
+   "id": "ptp-i010",
+   "page": "7",
+   "dests": [
+    {
+     "kind": "bretagne"
+    }
+   ],
+   "text": "Jean Guichard photographiait aussi en Grande-Bretagne : une photo le montre en mission en septembre 2001, devant un hélicoptère.",
+   "note": "hors Finistère"
+  },
+  {
+   "id": "ptp-i011",
+   "page": "8",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-jument"
+    }
+   ],
+   "text": "Le phare de la Jument se trouve près d'Ouessant, à l'extrémité sud-ouest du passage du Fromveur, sur la roche de la Jument."
+  },
+  {
+   "id": "ptp-i012",
+   "page": "8",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-jument"
+    }
+   ],
+   "text": "Selon le livre, son feu est rouge, à trois éclats groupés toutes les 15 secondes.",
+   "note": "La fiche (et Wikipédia, Fl(3) R 12s) donnent 3 éclats rouges toutes les 12 secondes.",
+   "flag": "doute"
+  },
+  {
+   "id": "ptp-i013",
+   "page": "8",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-jument"
+    }
+   ],
+   "text": "Un rapport de la Marine nationale de 1904 recense la perte de plus d'une trentaine de navires au large d'Ouessant depuis 1888.",
+   "note": "La fiche dit « 31 navires entre 1888 et 1904 dans le seul passage du Fromveur » ; le livre dit « au large d'Ouessant »."
+  },
+  {
+   "id": "ptp-i014",
+   "page": "8",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-jument"
+    }
+   ],
+   "text": "Le paquebot Drummond Castle heurte une roche de la chaussée des Pierres-Vertes dans la nuit du 16 juin 1896 et coule en quinze minutes dans le passage du Fromveur. Selon le livre, 361 personnes étaient à bord et trois seulement ont survécu.",
+   "note": "La fiche dit 258 morts ; Wikipédia (en) donne environ 245 personnes à bord (143 passagers, 102 membres d'équipage) et 242 morts. Les trois survivants sont confirmés partout ; le chiffre de 361 est isolé.",
+   "flag": "doute"
+  },
+  {
+   "id": "ptp-i015",
+   "page": "8",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-jument"
+    }
+   ],
+   "text": "Après ce naufrage, la commission des Phares décide de construire plusieurs ouvrages pour entourer l'archipel d'Ouessant d'un chapelet de feux."
+  },
+  {
+   "id": "ptp-i016",
+   "page": "8",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-jument"
+    }
+   ],
+   "text": "Une photo d'archives de François Kollar montre le chantier de la Jument, sans doute en 1906, avec le chaland Diana amarré au pied de la tour."
+  },
+  {
+   "id": "ptp-i017",
+   "page": "8",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-jument"
+    }
+   ],
+   "text": "Le 6 janvier 2014, pendant la tempête Hercules, Jean Guichard photographie la Jument dans une gerbe d'écume ouverte en éventail, qu'il compare à une roue de paon."
+  },
+  {
+   "id": "ptp-i018",
+   "page": "10",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-jument"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-kereon"
+    }
+   ],
+   "text": "Le premier projet prévoyait de simples tourelles en béton à feu automatique sur les roches de la Jument, des Pierres-Vertes et de Men-Tensel."
+  },
+  {
+   "id": "ptp-i019",
+   "page": "10",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-jument"
+    }
+   ],
+   "text": "Charles Eugène Potron, membre de la Société de géographie de Paris, meurt en 1904. Son testament, ouvert le 27 mars 1904, lègue 400 000 francs pour bâtir un phare « de matériaux de choix » et doté d'appareils d'éclairage perfectionnés.",
+   "note": "Date d'ouverture du testament : nouvelle."
+  },
+  {
+   "id": "ptp-i020",
+   "page": "10",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-jument"
+    }
+   ],
+   "text": "Conditions du testament : le phare doit s'élever dans les parages les plus dangereux de l'Atlantique, porter le nom du lieu, et une plaque doit rappeler le nom du donateur. S'il n'est pas construit dans les six à sept ans suivant le décès, la somme revient à la Société centrale de sauvetage des naufragés.",
+   "note": "Le bénéficiaire en cas d'échec (Société centrale de sauvetage des naufragés) est nouveau ; confirmé par Wikipédia."
+  },
+  {
+   "id": "ptp-i021",
+   "page": "10",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-jument"
+    }
+   ],
+   "text": "La direction des Phares, gênée par la clause de délai, accepte malgré tout le legs. Comme les travaux préparatoires sont déjà faits à la Jument, on transforme le projet de tourelle en phare de premier ordre."
+  },
+  {
+   "id": "ptp-i022",
+   "page": "10",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-jument"
+    }
+   ],
+   "text": "La première campagne commence à la fin de l'été 1904. Les bateaux de travaux sont basés au port de Lampaul, à Ouessant."
+  },
+  {
+   "id": "ptp-i023",
+   "page": "10",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-jument"
+    }
+   ],
+   "text": "Accostages sur la roche : 17 lors de la première campagne (1904), une soixantaine en 1905 pour 206 heures de travail (début du soubassement), 39 en 1906, à peine plus en 1908.",
+   "note": "La fiche dit « la première année, les ouvriers ne peuvent travailler que 52 heures » : unité différente (heures/accostages), pas de contradiction directe."
+  },
+  {
+   "id": "ptp-i024",
+   "page": "10",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-jument"
+    }
+   ],
+   "text": "En 1911, le nouveau bateau de service des Phares est baptisé Eugène Potron, du nom du donateur, pour tenter de convaincre son notaire de la bonne marche des travaux."
+  },
+  {
+   "id": "ptp-i025",
+   "page": "10",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-jument"
+    }
+   ],
+   "text": "Le phare n'est pas terminé à la date limite du 28 mars 1911. Le directeur Ribière fait allumer le feu sur la tour inachevée et cache son état aux héritiers.",
+   "note": "Wikipédia confirme l'allumage sur une tour inachevée (aménagements intérieurs finis trois ans plus tard), sans parler de dissimulation. Charles Ribière y est cité comme auteur d'un texte de 1911 sur le chantier."
+  },
+  {
+   "id": "ptp-i026",
+   "page": "10",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-jument"
+    }
+   ],
+   "text": "Le feu est inauguré le 15 octobre 1911, au milieu des maçons, serruriers et charpentiers encore au travail."
+  },
+  {
+   "id": "ptp-i027",
+   "page": "10",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-jument"
+    }
+   ],
+   "text": "Deux mois après l'allumage, la tempête du 21 au 23 décembre 1911 fait fortement vaciller la tour."
+  },
+  {
+   "id": "ptp-i028",
+   "page": "10",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-jument"
+    }
+   ],
+   "text": "Le soubassement, trop étroit, est renforcé par d'importants travaux de 1912 à 1924.",
+   "note": "La fiche parle d'un cuirassement en béton armé et d'un feu éteint en 1917, sans les dates 1912-1924."
+  },
+  {
+   "id": "ptp-i029",
+   "page": "10",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-jument"
+    }
+   ],
+   "text": "En 1934, le phare est fixé à la roche par trois câbles intérieurs scellés sous tension."
+  },
+  {
+   "id": "ptp-i030",
+   "page": "10",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-jument"
+    }
+   ],
+   "text": "Les deux derniers gardiens, Théo Malgorn et Jean Grunweiser, quittent le phare pour la dernière fois le 26 juillet 1991.",
+   "note": "La date est sur la fiche ; les noms des deux derniers gardiens sont nouveaux."
+  },
+  {
+   "id": "ptp-i031",
+   "page": "10",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-jument"
+    }
+   ],
+   "text": "La tour est octogonale, posée sur un soubassement ovoïde en maçonnerie ; le livre donne 48 mètres de hauteur.",
+   "note": "La fiche (et Wikipédia) donnent 47 m. Écart faible.",
+   "flag": "doute"
+  },
+  {
+   "id": "ptp-i032",
+   "page": "10",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-jument"
+    }
+   ],
+   "text": "En breton, la roche de la Jument s'appelle Ar Gazec. Elle fait moins de 100 m² et émerge à peine à marée basse.",
+   "note": "Le nom breton est sur la fiche (« Ar Gazeg ») ; la surface de la roche est nouvelle. Orthographe imprimée : « Ar Gazec »."
+  },
+  {
+   "id": "ptp-i033",
+   "page": "10",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-jument"
+    },
+    {
+     "kind": "bretagne"
+    }
+   ],
+   "text": "Le 6 janvier 2014, la tempête Hercules est due à une dépression exceptionnelle de 935 hPa sur l'Atlantique ; la houle dégage alors la base du phare et la roche."
+  },
+  {
+   "id": "ptp-i034",
+   "page": "10",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-jument"
+    }
+   ],
+   "text": "Le 8 février 2014, pendant la tempête Qumeira, la Jument est photographiée à l'entrée du Fromveur, avec Ouessant en arrière-plan."
+  },
+  {
+   "id": "ptp-i035",
+   "page": "16",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Phare de Nividic",
+     "commune": "Ouessant"
+    }
+   ],
+   "text": "Le phare de Nividic se dresse sur la roche du même nom, au large de la pointe de Pern, au nord-ouest d'Ouessant, à 900 mètres de la côte."
+  },
+  {
+   "id": "ptp-i036",
+   "page": "16",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Phare de Nividic",
+     "commune": "Ouessant"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-jument"
+    }
+   ],
+   "text": "Le service des Phares voulait profiter de l'équipe rodée du chantier de la Jument et de son bateau de travaux, l'Eugène Potron, pour construire une tourelle à la pointe nord de la baie de Lampaul et compléter le balisage de l'ouest de l'île."
+  },
+  {
+   "id": "ptp-i037",
+   "page": "16",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Phare de Nividic",
+     "commune": "Ouessant"
+    }
+   ],
+   "text": "Les travaux sont approuvés le 5 janvier 1910 ; l'avant-projet sommaire est présenté le 9 mars 1912.",
+   "note": "Date de 1910 confirmée par Wikipédia."
+  },
+  {
+   "id": "ptp-i038",
+   "page": "16",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Phare de Nividic",
+     "commune": "Ouessant"
+    }
+   ],
+   "text": "Le chantier commence sur la roche à l'été 1912, sous la direction des ingénieurs Pigeaud et Montigny et du conducteur Heurté, de la subdivision d'Ouessant. La dépense est estimée à 160 000 francs-or.",
+   "note": "Heurté est aussi cité sur la fiche de la Jument (Georges Clet Heurté) comme chef de chantier."
+  },
+  {
+   "id": "ptp-i039",
+   "page": "16",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Phare de Nividic",
+     "commune": "Ouessant"
+    }
+   ],
+   "text": "Dès le 22 juillet 1912, le service central étudie la possibilité d'un feu et d'un signal sonore automatiques ou commandés à distance."
+  },
+  {
+   "id": "ptp-i040",
+   "page": "16",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Phare de Nividic",
+     "commune": "Ouessant"
+    }
+   ],
+   "text": "La construction dure de 1912 à 1936. Pendant la Première Guerre mondiale, le chantier continue : environ 50 m³ de maçonnerie par an de 1913 à 1916. Mais les travaux de reprise de la Jument le ralentissent."
+  },
+  {
+   "id": "ptp-i041",
+   "page": "16",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Phare de Nividic",
+     "commune": "Ouessant"
+    }
+   ],
+   "text": "En 1926, la tour atteint 26 mètres au-dessus de la roche. On renonce au feu automatique au gaz, de peur de ne pas pouvoir accoster assez souvent pour remplir le réservoir, et on choisit l'électricité."
+  },
+  {
+   "id": "ptp-i042",
+   "page": "16",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Phare de Nividic",
+     "commune": "Ouessant"
+    }
+   ],
+   "text": "Le photographe juge le site du Nividic le plus beau site maritime de France, et le phare en béton le plus laid qu'il connaisse.",
+   "note": "Opinion de l'auteur, pas un fait."
+  },
+  {
+   "id": "ptp-i043",
+   "page": "22",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Phare de Nividic",
+     "commune": "Ouessant"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-creach"
+    }
+   ],
+   "text": "En janvier 1913, l'ingénieur Ciolina écarte un câble sous-marin entre la centrale électrique du Créac'h et Nividic (coût du câble, risque de le voir abîmé à l'atterrage) et propose de prolonger au-dessus de la mer la ligne aérienne prévue entre le Créac'h et la côte de Pern."
+  },
+  {
+   "id": "ptp-i044",
+   "page": "22",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Phare de Nividic",
+     "commune": "Ouessant"
+    }
+   ],
+   "text": "En 1923, l'ingénieur de Brest Coÿne et le subdivisionnaire d'Ouessant Crouton reprennent l'idée : Crouton propose trois pylônes en béton armé pour porter les câbles électriques et un petit transporteur pour les hommes et le matériel.",
+   "note": "Wikipédia date aussi de 1923 la décision du téléphérique."
+  },
+  {
+   "id": "ptp-i045",
+   "page": "22",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Phare de Nividic",
+     "commune": "Ouessant"
+    }
+   ],
+   "text": "Seuls deux pylônes sont construits, sur les roches de Kerzu et de Concu. Ils portent la ligne électrique et le « téléphérique » d'entretien, utilisé de 1936 à 1939.",
+   "note": "Confirmé par Wikipédia (roches de Concu et de Ker-Zu)."
+  },
+  {
+   "id": "ptp-i046",
+   "page": "22",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Phare de Nividic",
+     "commune": "Ouessant"
+    }
+   ],
+   "text": "La tour est montée à 33 mètres au-dessus de la roche ; sa partie haute est évidée pour loger compresseurs, sirène de brume, réservoirs de gaz et d'air comprimé."
+  },
+  {
+   "id": "ptp-i047",
+   "page": "22",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Phare de Nividic",
+     "commune": "Ouessant"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-creach"
+    }
+   ],
+   "text": "Équipement retenu : un feu principal électrique alimenté par la centrale du Créac'h, un feu de secours au gaz, et une sirène alimentée par deux électrocompresseurs à démarrage automatique."
+  },
+  {
+   "id": "ptp-i048",
+   "page": "22",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Phare de Nividic",
+     "commune": "Ouessant"
+    }
+   ],
+   "text": "En 1929, la tour est prête, mais l'ingénieur Coÿne doute de sa stabilité : sa base est renforcée par des corsets de béton armé l'été suivant. Tout est prêt pour les essais au début de l'été 1933.",
+   "note": "Wikipédia : tour terminée en 1929, gros œuvre achevé en 1933."
+  },
+  {
+   "id": "ptp-i049",
+   "page": "22",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Phare de Nividic",
+     "commune": "Ouessant"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-creach"
+    }
+   ],
+   "text": "Le 4 septembre 1928, le compositeur Charles Tournemire, professeur au Conservatoire de Paris et propriétaire à Ouessant, écrit à l'ingénieur en chef du Finistère pour demander que la ligne vers Nividic soit enterrée, au nom de la beauté des rochers du Créac'h.",
+   "note": "Courte citation possible : « humble propriétaire en Ouessant »."
+  },
+  {
+   "id": "ptp-i050",
+   "page": "22",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Phare de Nividic",
+     "commune": "Ouessant"
+    }
+   ],
+   "text": "Le syndicat d'initiative s'inquiète du câble tendu sur plus d'un kilomètre ; le Touring-Club de France propose de participer aux frais de son enfouissement, puis les services de protection des sites prennent le relais dès 1934."
+  },
+  {
+   "id": "ptp-i051",
+   "page": "22",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Phare de Nividic",
+     "commune": "Ouessant"
+    }
+   ],
+   "text": "Le livre présente l'automatisation de Nividic comme décidée dès 1929 et compte 24 ans de construction."
+  },
+  {
+   "id": "ptp-i052",
+   "page": "16",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Phare de Nividic",
+     "commune": "Ouessant"
+    }
+   ],
+   "text": "Le 1er février 2014, un coefficient de marée de 114, la tempête et des rafales à 95 km/h lèvent une houle énorme : le photographe estime à près de 20 mètres une vague arrivant sur le phare.",
+   "note": "Estimation du photographe."
+  },
+  {
+   "id": "ptp-i053",
+   "page": "23",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Phare de Nividic",
+     "commune": "Ouessant"
+    }
+   ],
+   "text": "Le feu est allumé en 1936 sur une tour octogonale en béton armé de 35,50 mètres, posée sur un soubassement ovoïde en pierres apparentes. La base est en béton plein, surmontée de trois chambres superposées.",
+   "note": "Wikipédia : 35,55 m."
+  },
+  {
+   "id": "ptp-i054",
+   "page": "23",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Phare de Nividic",
+     "commune": "Ouessant"
+    }
+   ],
+   "text": "En juin 1940, à l'arrivée des Allemands à Ouessant, le feu est éteint pour toute la guerre. Sans entretien, les câbles rouillent, se rompent en 1943 et disparaissent.",
+   "note": "Confirmé par Wikipédia (rupture en 1943)."
+  },
+  {
+   "id": "ptp-i055",
+   "page": "23",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Phare de Nividic",
+     "commune": "Ouessant"
+    }
+   ],
+   "text": "En 1945, on abandonne le téléphérique : comme les autres tours en mer non gardées, le phare ne sera visité que par beau temps."
+  },
+  {
+   "id": "ptp-i056",
+   "page": "23",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Phare de Nividic",
+     "commune": "Ouessant"
+    }
+   ],
+   "text": "Le feu est rallumé le 16 août 1952, mais ses pannes fréquentes et la difficulté d'accès le rendent peu fiable."
+  },
+  {
+   "id": "ptp-i057",
+   "page": "23",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Phare de Nividic",
+     "commune": "Ouessant"
+    }
+   ],
+   "text": "Le subdivisionnaire Quémeneur propose d'utiliser l'hélicoptère de la Protection civile. Une plateforme en bois d'environ 5 m sur 5 est construite au sommet en 1958 : la première du genre en France.",
+   "note": "Record possible (« première en France ») : Wikipédia dit aussi « une première en France »."
+  },
+  {
+   "id": "ptp-i058",
+   "page": "23",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Phare de Nividic",
+     "commune": "Ouessant"
+    }
+   ],
+   "text": "Premiers essais le 26 septembre 1958. En mai 1959 commencent les travaux de rénovation : cet été-là, l'hélicoptère Alouette se pose 206 fois sur le phare.",
+   "note": "206 rotations confirmées par Wikipédia."
+  },
+  {
+   "id": "ptp-i059",
+   "page": "23",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Phare de Nividic",
+     "commune": "Ouessant"
+    }
+   ],
+   "text": "En août 1971, la plateforme définitive en alliage léger remplace celle en bois ; des panneaux solaires sont installés en 1996.",
+   "note": "Confirmé par Wikipédia."
+  },
+  {
+   "id": "ptp-i060",
+   "page": "23",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Phare de Nividic",
+     "commune": "Ouessant"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-creach"
+    }
+   ],
+   "text": "Une photo du 6 janvier 2014 montre l'un des deux pylônes du téléphérique, et au loin la pointe de Pern et le phare du Créac'h."
+  },
+  {
+   "id": "ptp-i061",
+   "page": "26",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-creach"
+    }
+   ],
+   "text": "Le Créac'h est construit sur la côte nord-ouest d'Ouessant. Son feu est blanc, à deux éclats toutes les 10 secondes."
+  },
+  {
+   "id": "ptp-i062",
+   "page": "26",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-creach"
+    },
+    {
+     "kind": "finistere"
+    }
+   ],
+   "text": "Au XIXe siècle, la vapeur et l'hélice rendent les navires plus gros et plus rapides : il faut renforcer le balisage, surtout à la pointe du Finistère et autour d'Ouessant."
+  },
+  {
+   "id": "ptp-i063",
+   "page": "26",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-creach"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-stiff"
+    }
+   ],
+   "text": "Le phare du Stiff, allumé depuis le XVIIIe siècle, éclaire surtout le nord-est de l'île et ne permet pas d'approcher sûrement par l'ouest."
+  },
+  {
+   "id": "ptp-i064",
+   "page": "26",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-creach"
+    }
+   ],
+   "text": "En décembre 1856, la commission des Phares approuve une seconde tour à la pointe nord-ouest d'Ouessant, pour faciliter l'atterrissage des navires transocéaniques, en particulier par brume."
+  },
+  {
+   "id": "ptp-i065",
+   "page": "26",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-creach"
+    }
+   ],
+   "text": "L'île n'ayant ni pierre ni matériaux, la tour est bâtie en moellons bruts ; la pierre de taille est réservée au socle, à la porte, à l'encorbellement de la lanterne et aux décors. Les travaux sont confiés à l'entreprise brestoise Tritschler.",
+   "note": "Wikipédia cite Joseph Victor Édouard Tritschler comme entrepreneur."
+  },
+  {
+   "id": "ptp-i066",
+   "page": "26",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-creach"
+    }
+   ],
+   "text": "Le feu est allumé le 20 décembre 1863, au sommet d'une tour tronconique de 55 mètres de hauteur.",
+   "note": "La fiche donne 47 m (Wikipédia : 47 m dans l'introduction, 54,85 m dans l'infobox) ; Wikipédia date la mise en service du 19 décembre 1863.",
+   "flag": "doute"
+  },
+  {
+   "id": "ptp-i067",
+   "page": "26",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-creach"
+    }
+   ],
+   "text": "En 1867, une trompette à air comprimé est installée à la pointe de Pern contre la brume, qui masque souvent le faisceau.",
+   "note": "Wikipédia confirme une trompette en 1867 « à l'extrémité de l'île », sans nommer Pern."
+  },
+  {
+   "id": "ptp-i068",
+   "page": "26",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-creach"
+    }
+   ],
+   "text": "En 1863, le feu porte à 24 milles. Il est électrifié en novembre 1888 et reçoit une nouvelle optique en août 1901.",
+   "note": "Portée de 1863 et mois (novembre, août) nouveaux."
+  },
+  {
+   "id": "ptp-i069",
+   "page": "26",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-creach"
+    }
+   ],
+   "text": "Il reçoit ensuite la lanterne et le feu présentés à l'Exposition universelle de Paris de 1937 : c'est alors le feu le plus puissant du monde."
+  },
+  {
+   "id": "ptp-i070",
+   "page": "26",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-creach"
+    }
+   ],
+   "text": "Le photographe présente le Créac'h comme le phare le plus puissant d'Europe.",
+   "note": "La fiche dit prudemment « l'un des phares les plus puissants d'Europe »."
+  },
+  {
+   "id": "ptp-i071",
+   "page": "28",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-creach"
+    }
+   ],
+   "text": "Le Créac'h est classé monument historique depuis 2011 et accueille le musée des Phares et balises."
+  },
+  {
+   "id": "ptp-i072",
+   "page": "28",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-creach"
+    }
+   ],
+   "text": "La légende de la photo du 25 janvier 2001 situe le phare au sud-ouest de l'île, alors que le texte du livre le place au nord-ouest.",
+   "note": "Contradiction interne au livre (la citation de l'ingénieur p. 26 parle aussi d'« extrémité sud-ouest »). La fiche dit « à l'ouest ».",
+   "flag": "doute"
+  },
+  {
+   "id": "ptp-i073",
+   "page": "29",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-creach"
+    }
+   ],
+   "text": "Pour le photographe, le Créac'h et la pointe de Pern sont son paysage préféré, sculpté par des millions d'années de tempêtes (photo du 1er février 2014).",
+   "note": "Opinion de l'auteur."
+  },
+  {
+   "id": "ptp-i074",
+   "page": "34",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-kereon"
+    }
+   ],
+   "text": "Le phare de Kéréon se dresse à l'est du passage du Fromveur, entre Ouessant et Molène, sur la roche Men-Tensel. Son feu est blanc et rouge, à trois occultations."
+  },
+  {
+   "id": "ptp-i075",
+   "page": "34",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-kereon"
+    }
+   ],
+   "text": "À la fin du chantier de la Jument, une tourelle en béton est déjà bien avancée sur Men-Tensel, au nord de l'archipel de Molène."
+  },
+  {
+   "id": "ptp-i076",
+   "page": "34",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-kereon"
+    }
+   ],
+   "text": "Le 2 janvier 1910, Mme Jules Le Baudy écrit au ministre des Travaux publics pour offrir 585 000 francs, en mémoire de son grand-oncle Charles Marie Le Dall de Kéréon, à condition que le phare porte le nom de Kéréon.",
+   "note": "Le don est sur la fiche (Amicie Lebaudy, veuve de Jules Lebaudy) ; la lettre du 2 janvier 1910 et la condition du nom sont nouvelles."
+  },
+  {
+   "id": "ptp-i077",
+   "page": "34",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-kereon"
+    }
+   ],
+   "text": "La décision ministérielle du 31 janvier 1910 accepte le don et porte à 750 000 francs le total des dépenses autorisées."
+  },
+  {
+   "id": "ptp-i078",
+   "page": "34",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-kereon"
+    }
+   ],
+   "text": "Le projet devient un phare de 47,25 mètres : une tour cylindrique en pierre de taille apparente sur un soubassement ovoïde.",
+   "note": "La fiche (et Wikipédia) donnent 48 m. Écart faible.",
+   "flag": "doute"
+  },
+  {
+   "id": "ptp-i079",
+   "page": "34",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-kereon"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-jument"
+    }
+   ],
+   "text": "Un croquis conservé aux Archives nationales montre la technique de montage de Kéréon, plus moderne et plus sûre pour les maçons que celle utilisée à la Jument."
+  },
+  {
+   "id": "ptp-i080",
+   "page": "34",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-kereon"
+    }
+   ],
+   "text": "Une photo du 13 décembre 2000 montre l'un des derniers gardiens en service à Kéréon, observant la tempête."
+  },
+  {
+   "id": "ptp-i081",
+   "page": "36",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-kereon"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-jument"
+    }
+   ],
+   "text": "Pour éviter les erreurs de la Jument, Kéréon reçoit un soubassement et une tour bien plus massifs : près de 3 000 m³ de maçonnerie, contre 1 720 m³ à la Jument."
+  },
+  {
+   "id": "ptp-i082",
+   "page": "36",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-kereon"
+    }
+   ],
+   "text": "Selon le livre, les marges de sécurité de Kéréon restent les plus élevées jamais atteintes pour un phare en mer dans le monde.",
+   "note": "Affirmation non sourcée et difficile à mesurer : ne pas en faire un record.",
+   "flag": "doute"
+  },
+  {
+   "id": "ptp-i083",
+   "page": "36",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-kereon"
+    }
+   ],
+   "text": "Le feu est allumé le 25 octobre 1916, au sommet du dernier « phare-monument » construit en France.",
+   "note": "Le titre de dernier phare-monument est sur la fiche ; la date du 25 octobre est nouvelle."
+  },
+  {
+   "id": "ptp-i084",
+   "page": "36",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-kereon"
+    }
+   ],
+   "text": "Intérieur : lambris de chêne de Hongrie, parquets de chêne marquetés d'ébène et d'acajou, mosaïques dans l'escalier, lits clos ouvragés.",
+   "note": "Les lits clos ouvragés sont nouveaux."
+  },
+  {
+   "id": "ptp-i085",
+   "page": "36",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-kereon"
+    }
+   ],
+   "text": "Pour Jean-Christophe Fichou, ce luxe servait le prestige du service des Phares, pas la navigation : la tourelle achevée en 1907 aurait suffi.",
+   "note": "Jugement d'historien ; la fiche dit « construit de 1907 à 1916 »."
+  },
+  {
+   "id": "ptp-i086",
+   "page": "36",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-kereon"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-four"
+    }
+   ],
+   "text": "À son allumage, Kéréon a coûté près d'un million de francs : le prix de huit phares à terre ou de trois phares comme le Four.",
+   "note": "La fiche donne 941 000 francs (cohérent avec « près d'un million ») ; la comparaison est nouvelle."
+  },
+  {
+   "id": "ptp-i087",
+   "page": "36",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-kereon"
+    }
+   ],
+   "text": "Dans le vestibule, une plaque de marbre rappelle le don de Mme Jules Le Baudy en mémoire de son grand-oncle, enseigne de vaisseau condamné à mort à 19 ans, et précise que sa descendance masculine est éteinte.",
+   "note": "Âge cohérent avec Wikipédia (né le 21 juillet 1774, guillotiné en février 1794)."
+  },
+  {
+   "id": "ptp-i088",
+   "page": "36",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-kereon"
+    }
+   ],
+   "text": "Le jeudi 29 janvier 2004 à 13 h 15, les deux derniers gardiens quittent définitivement le phare.",
+   "note": "L'heure est nouvelle."
+  },
+  {
+   "id": "ptp-i089",
+   "page": "36",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-kereon"
+    }
+   ],
+   "text": "En 1989, le gardien Jean-Pierre Le Cocq est photographié dans la salle d'honneur ; au sol, l'étoile du service des Phares en ébène et acajou."
+  },
+  {
+   "id": "ptp-i090",
+   "page": "38-39",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-kereon"
+    }
+   ],
+   "text": "La photo de Kéréon englouti par une gerbe d'écume le 21 décembre 1989 est l'une des plus célèbres de ces tempêtes. Le phare a une élévation de 44 mètres.",
+   "note": "Élévation 44 m identique à la fiche ; la photo est nouvelle. Numéro de page non imprimé (déduit)."
+  },
+  {
+   "id": "ptp-i091",
+   "page": "40",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-four"
+    }
+   ],
+   "text": "Le phare du Four d'Argenton balise le côté est du chenal du Four, à l'extrémité sud-ouest des roches d'Argenton. Il ne faut pas le confondre avec le phare du Four du Croisic.",
+   "note": "La mention du Four du Croisic (Loire-Atlantique) est nouvelle."
+  },
+  {
+   "id": "ptp-i092",
+   "page": "40",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-four"
+    }
+   ],
+   "text": "Feu blanc à cinq éclats groupés toutes les 15 secondes, sur une tour tronconique de 28 mètres en pierre de taille apparente."
+  },
+  {
+   "id": "ptp-i093",
+   "page": "40",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-four"
+    },
+    {
+     "kind": "finistere"
+    }
+   ],
+   "text": "Aux XIXe et début du XXe siècle, de nombreux caboteurs et bateaux de pêche empruntaient le chenal du Four : longer la côte leur faisait gagner un à deux jours sur la route du large, par Ouessant et la chaussée de Sein."
+  },
+  {
+   "id": "ptp-i094",
+   "page": "40",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-four"
+    }
+   ],
+   "text": "Ce raccourci est dangereux : moins de 6 mètres de fond entre la Valbelle et les Plâtresses au nord, passages entre la Grande-Vinotière et les Vieux-Moines au sud, route sinueuse et forts courants."
+  },
+  {
+   "id": "ptp-i095",
+   "page": "40",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-four"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-saint-mathieu"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-kermorvan"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-pierres-noires"
+    }
+   ],
+   "text": "Les marins jugent insuffisants les seuls feux de Saint-Mathieu et de Kermorvan et réclament deux phares aux extrémités du chenal : au nord sur les roches d'Argenton, au sud sur la chaussée des Pierres-Noires. Poussée aussi par la Marine, la commission des Phares approuve les deux projets."
+  },
+  {
+   "id": "ptp-i096",
+   "page": "40",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-four"
+    }
+   ],
+   "text": "Selon la légende de la photo, le Four, jumeau des Pierres-Noires, est mis en service en avril 1874.",
+   "note": "La fiche (et Wikipédia) donnent la nuit du 14 au 15 mars 1874.",
+   "flag": "doute"
+  },
+  {
+   "id": "ptp-i097",
+   "page": "42",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-four"
+    }
+   ],
+   "text": "Le Four a été gardé par des équipes de trois gardiens jusqu'en 1910, puis de deux gardiens, dans une tour très étroite."
+  },
+  {
+   "id": "ptp-i098",
+   "page": "42",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-four"
+    }
+   ],
+   "text": "L'automatisation du Four est datée du 26 septembre 1993 dans une légende et du 7 octobre 1993 dans le texte du même livre.",
+   "note": "Contradiction interne au livre ; la fiche (et Wikipédia) donnent le 6 octobre 1993.",
+   "flag": "doute"
+  },
+  {
+   "id": "ptp-i099",
+   "page": "42",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-four"
+    }
+   ],
+   "text": "Le 3 juin 1862, une première descente sur la roche du Four permet des reconnaissances et des mesures.",
+   "note": "Wikipédia date du 9 octobre 1862 la reconnaissance du rocher par la Commission nautique."
+  },
+  {
+   "id": "ptp-i100",
+   "page": "42",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-four"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-pierres-noires"
+    },
+    {
+     "kind": "bretagne"
+    }
+   ],
+   "text": "L'ingénieur Armand Rousseau dessine d'abord une tour carrée, copie du phare des Triagoz alors en construction au large de Lannion, pour ne pas la confondre avec la tour ronde prévue aux Pierres-Noires.",
+   "note": "Triagoz : hors Finistère (Côtes-d'Armor)."
+  },
+  {
+   "id": "ptp-i101",
+   "page": "42",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-four"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-pierres-noires"
+    }
+   ],
+   "text": "Le 21 janvier 1863, une décision ministérielle rejette ce projet et demande une tour ronde : on reprend les plans du phare des Pierres-Noires, dus aux ingénieurs Planchat et Fenoux.",
+   "note": "La fiche cite Léonce Reynaud et Victor Fénoux, pas Planchat (cité par Wikipédia)."
+  },
+  {
+   "id": "ptp-i102",
+   "page": "42",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-four"
+    }
+   ],
+   "text": "Impossible d'accoster dès que la mer est un peu formée : les lames s'élèvent parfois à 20 mètres au-dessus de la roche. Aucun entrepreneur n'accepte le chantier, construit en régie par l'administration."
+  },
+  {
+   "id": "ptp-i103",
+   "page": "42",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-four"
+    }
+   ],
+   "text": "En juillet 1868 ont lieu les premiers accostages de préparation : roche nettoyée à l'acide chlorhydrique, taille d'une embase circulaire, percement des trous de scellement et des anneaux d'amarrage.",
+   "note": "La fiche dit que le chantier ne commence qu'en avril 1869 ; le livre écrit aussi que les chantiers du Four et des Pierres-Noires « commencent tous deux en 1868 » (fiche Pierres-Noires : 1867).",
+   "flag": "doute"
+  },
+  {
+   "id": "ptp-i104",
+   "page": "42",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-four"
+    }
+   ],
+   "text": "En 1869 : 27 accostages en juin (171 heures), 20 en juillet (141 heures), 24 en août (163 heures) et 5 en septembre (25 heures), sous la direction du conducteur Bouillon. Les ingénieurs avaient prévu au moins une centaine de descentes par campagne."
+  },
+  {
+   "id": "ptp-i105",
+   "page": "43",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-four"
+    }
+   ],
+   "text": "En 1870, du 15 mai au 7 septembre, les maçons passent 750 heures sur la roche, malgré un accident le 5 juin : par mer calme, une lame renverse le canot de service."
+  },
+  {
+   "id": "ptp-i106",
+   "page": "43",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-four"
+    }
+   ],
+   "text": "Pendant la guerre franco-allemande, le chantier continue en août et septembre 1871."
+  },
+  {
+   "id": "ptp-i107",
+   "page": "43",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-four"
+    }
+   ],
+   "text": "En 1872, la maçonnerie est achevée : parement en pierre de Kersanton, remplissage en granite de l'Aber. Le parapet est posé le 6 août et la lanterne le 16 août, sous la conduite du conducteur parisien Bertin."
+  },
+  {
+   "id": "ptp-i108",
+   "page": "43",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-four"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-pierres-noires"
+    }
+   ],
+   "text": "Le Four et les Pierres-Noires sont des tours jumelles : même allure, mêmes pierres, mêmes conditions de travail et même coût ; les plans ont été recopiés."
+  },
+  {
+   "id": "ptp-i109",
+   "page": "43",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-four"
+    }
+   ],
+   "text": "Disposition intérieure : huiles au rez-de-chaussée, citerne d'eau douce au 1er étage, cuisine au 2e, chambre à deux lits au 3e, salle technique avec la trompette à vapeur au 4e, chambre de service au dernier étage."
+  },
+  {
+   "id": "ptp-i110",
+   "page": "43",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-four"
+    }
+   ],
+   "text": "Une trompette à vapeur Lissajoux est installée pendant le chantier."
+  },
+  {
+   "id": "ptp-i111",
+   "page": "43",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-four"
+    }
+   ],
+   "text": "Le 27 avril 1873, le canot de service mené par Hervé Jézéquel et François Leborgne, avec le contremaître Le Brélivet, chavire sous une lame près du phare : les trois hommes se noient.",
+   "note": "La date du 27 avril 1873 est nouvelle."
+  },
+  {
+   "id": "ptp-i112",
+   "page": "43",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-four"
+    }
+   ],
+   "text": "Le 9 décembre 1978, la vedette Ouessantine est balayée par la mer devant le phare. Le patron Auguste Tual et le matelot Jean Carval regagnent le bord ; le gardien Jean-Yves Kernoa disparaît, et le gardien Martin Perreaux meurt à l'hôpital des Armées de Brest quelques heures plus tard.",
+   "note": "La fiche dit que la vedette « chavire » en « noyant » les deux gardiens et écrit « Kernoas » (comme Wikipédia). Le livre écrit « Kernoa » et précise que Perreaux meurt à l'hôpital.",
+   "flag": "doute"
+  },
+  {
+   "id": "ptp-i113",
+   "page": "43",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-four"
+    }
+   ],
+   "text": "Les derniers gardiens du Four, Louis Magueur et Bruno Gélébart, descendent pour la dernière fois le 7 octobre 1993.",
+   "note": "Noms nouveaux ; date en conflit (voir automatisation)."
+  },
+  {
+   "id": "ptp-i114",
+   "page": "42",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-four"
+    }
+   ],
+   "text": "Un plateau rocheux à l'ouest du phare fait exploser les vagues de façon spectaculaire (photo du 30 janvier 2003)."
+  },
+  {
+   "id": "ptp-i115",
+   "page": "48",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-saint-mathieu"
+    }
+   ],
+   "text": "Le phare de Saint-Mathieu lance un éclat toutes les 15 secondes, au sommet d'une tour tronconique de 37 mètres, centrée sur un bâtiment circulaire."
+  },
+  {
+   "id": "ptp-i116",
+   "page": "48",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-saint-mathieu"
+    }
+   ],
+   "text": "Selon le livre, la tour a été construite par l'ingénieur Lamblardie.",
+   "note": "Prénom non donné ; non retrouvé sur Wikipédia. À préciser avant usage.",
+   "flag": "doute"
+  },
+  {
+   "id": "ptp-i117",
+   "page": "48",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-saint-mathieu"
+    }
+   ],
+   "text": "Un feu a brûlé de façon certaine, mais par intermittence, sur une tour de l'abbaye, à quelques dizaines de mètres derrière le phare actuel, aux XVIIe et XVIIIe siècles."
+  },
+  {
+   "id": "ptp-i118",
+   "page": "48",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-saint-mathieu"
+    }
+   ],
+   "text": "Le développement du port de guerre de Brest exige un meilleur feu : en septembre 1692, l'inspecteur général de la Marine de Grassière fait restaurer la tour.",
+   "note": "La fiche date de 1692 le feu clos à Saint-Mathieu ; le nom de Grassière est nouveau."
+  },
+  {
+   "id": "ptp-i119",
+   "page": "48",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-saint-mathieu"
+    }
+   ],
+   "text": "Trois ans plus tard (1695), une lanterne vitrée à quinze lampions est installée sur la tour.",
+   "note": "Wikipédia : en décembre 1695, lanterne à quinze lampions de cuivre sur trois rangées. La fiche parle de lampions sans date."
+  },
+  {
+   "id": "ptp-i120",
+   "page": "48",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-saint-mathieu"
+    }
+   ],
+   "text": "En février 1821, un feu à huit réflecteurs tournants de Bordier-Marcet est installé.",
+   "note": "Wikipédia donne 1820 et des réflecteurs Lenoir avec lampes d'Argand. Rien sur la fiche.",
+   "flag": "doute"
+  },
+  {
+   "id": "ptp-i121",
+   "page": "48",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-saint-mathieu"
+    }
+   ],
+   "text": "La vieille tour d'origine médiévale ne peut pas porter une optique de Fresnel, bien plus puissante : en 1830, on décide d'en bâtir une neuve, financée et suivie par le ministère de la Marine, et non par les Travaux publics."
+  },
+  {
+   "id": "ptp-i122",
+   "page": "48",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-saint-mathieu"
+    }
+   ],
+   "text": "Le nouveau feu est allumé le 15 juin 1835."
+  },
+  {
+   "id": "ptp-i123",
+   "page": "48",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-saint-mathieu"
+    }
+   ],
+   "text": "Les logements des gardiens, derrière la tour, sont achevés en 1880."
+  },
+  {
+   "id": "ptp-i124",
+   "page": "48",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-saint-mathieu"
+    }
+   ],
+   "text": "En juin 1963, selon le livre, la tour est peinte de bandes rouges et blanches.",
+   "note": "La fiche (et Wikipédia) : tour blanche marquée « SAINT-MATHIEU » en rouge et bande rouge au sommet. Le livre parle de « bandes ».",
+   "flag": "doute"
+  },
+  {
+   "id": "ptp-i125",
+   "page": "48",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-saint-mathieu"
+    }
+   ],
+   "text": "Le phare est bâti à côté d'une abbaye bénédictine pillée et démolie pendant la Révolution."
+  },
+  {
+   "id": "ptp-i126",
+   "page": "48",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-saint-mathieu"
+    }
+   ],
+   "text": "Par beau temps, on peut voir depuis la pointe les éclats de la plupart des phares de l'Iroise."
+  },
+  {
+   "id": "ptp-i300",
+   "page": "50",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-pierres-noires"
+    }
+   ],
+   "text": "Le phare des Pierres-Noires est bâti sur la roche de la Grande-Pierre, dans la chaussée des Pierres-Noires, au sud de l'île de Molène.",
+   "note": "Fiche : « au sud de l'archipel de Molène » ; le nom de la roche (Grande-Pierre) est nouveau."
+  },
+  {
+   "id": "ptp-i301",
+   "page": "50",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-pierres-noires"
+    }
+   ],
+   "text": "Le projet, dessiné par les ingénieurs Planchat et Fenoux, est approuvé le 2 juillet 1862 ; la décision ministérielle définitive date du 3 mai 1865, pour une dépense estimée à 325 000 francs-or.",
+   "note": "Fiche : approbation en 1862 et 325 000 francs-or déjà présents ; noms des ingénieurs et date du 3 mai 1865 nouveaux."
+  },
+  {
+   "id": "ptp-i302",
+   "page": "50",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-pierres-noires"
+    }
+   ],
+   "text": "Le chantier est mené entièrement en régie, par l'administration elle-même : les ingénieurs savaient qu'aucun entrepreneur n'accepterait un tel ouvrage."
+  },
+  {
+   "id": "ptp-i303",
+   "page": "50",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-pierres-noires"
+    }
+   ],
+   "text": "En 1866, une première tentative de construction a lieu sur la roche du Diamant. L'écueil, trop bas sur l'eau et trop petit, est abandonné : la décision du 29 juin 1867 transfère le phare sur la Grande-Pierre."
+  },
+  {
+   "id": "ptp-i304",
+   "page": "50",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-pierres-noires"
+    }
+   ],
+   "text": "Pour rendre la tour aussi sûre que possible, on renonce à la base évasée habituelle (mot d'ordre cité : « Il faut faire lourd »). Le diamètre de la base et le volume de maçonnerie atteignent presque le double des normes appliquées jusque-là.",
+   "note": "Fiche : « base très peu évasée, forme innovante » ; le « presque double des normes » est nouveau."
+  },
+  {
+   "id": "ptp-i305",
+   "page": "50",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-pierres-noires"
+    }
+   ],
+   "text": "Le feu, un éclat rouge toutes les dix secondes, est allumé le 1er mai 1872 au sommet d'une tour tronconique en pierre de taille de 28 mètres, posée sur un soubassement à forts bossages. Les premiers gardiens nommés sont Nicolas Kerfriden, Jules Connan et Étienne Wimmel.",
+   "note": "Date, feu et hauteur déjà sur la fiche ; noms des premiers gardiens nouveaux."
+  },
+  {
+   "id": "ptp-i306",
+   "page": "50",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-pierres-noires"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-four"
+    }
+   ],
+   "text": "En août 1924, la tour, jugée peu visible, est peinte en blanc ; celle du Four, elle, reste sans peinture."
+  },
+  {
+   "id": "ptp-i307",
+   "page": "50",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-pierres-noires"
+    }
+   ],
+   "text": "Le feu des Pierres-Noires est automatisé en 1992."
+  },
+  {
+   "id": "ptp-i308",
+   "page": "50",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-pierres-noires"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-four"
+    }
+   ],
+   "text": "Le phare des Pierres-Noires est présenté comme le jumeau du phare du Four."
+  },
+  {
+   "id": "ptp-i309",
+   "page": "50",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-pierres-noires"
+    }
+   ],
+   "text": "Le 25 janvier 2001, un hélicoptère dépose sur le phare des techniciens du service Parc et Ateliers de Brest, dont André Favennec, présenté comme un acteur important de l'automatisation des phares d'Iroise."
+  },
+  {
+   "id": "ptp-i310",
+   "page": "52",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-pierres-noires"
+    }
+   ],
+   "text": "Par gros temps, les récifs de la chaussée des Pierres-Noires sont si nombreux que la mer, tout autour, se couvre d'une écume blanche comparable à de la neige (photo de la tempête du 8 février 2014)."
+  },
+  {
+   "id": "ptp-i311",
+   "page": "53",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-pierres-noires"
+    },
+    {
+     "kind": "finistere"
+    }
+   ],
+   "text": "Relevés de hauteur de houle à la bouée des Pierres-Noires cités par le livre : 16,70 m lors de la tempête du 6 janvier 2014 ; 18,90 m, avec des pics à 23 m, lors de la tempête Petra du 5 février 2014 ; 16,50 m, avec des pics à plus de 18 m, lors de la tempête Qumeira (graphie du livre) du 8 février 2014.",
+   "note": "Deuxième source non trouvée. Une étude Ifremer (Blaise et al., Géomorphologie, 2015) donne des hauteurs significatives de 12,3-12,4 m au large du Finistère pendant Petra et Ulla : les chiffres du livre sont sans doute des hauteurs maximales, non comparables. Le nom officiel de la tempête du 8 février 2014 est en général écrit « Qumaira »."
+  },
+  {
+   "id": "ptp-i312",
+   "page": "54",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-pierres-noires"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-four"
+    }
+   ],
+   "text": "Le phare des Pierres-Noires balise l'entrée sud du chenal du Four, et le phare du Four son entrée nord. Ils sont mis en service le 1er mai 1872 et le 14 mars 1874.",
+   "note": "Fiche Four : nuit du 14 au 15 mars 1874."
+  },
+  {
+   "id": "ptp-i313",
+   "page": "54",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-pierres-noires"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-saint-mathieu"
+    }
+   ],
+   "text": "Le chenal du Four, entre l'île de Béniguet et la pointe Saint-Mathieu, permettait aux navires de ne pas contourner Ouessant par le large."
+  },
+  {
+   "id": "ptp-i314",
+   "page": "54",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-pierres-noires"
+    }
+   ],
+   "text": "La tour tronconique des Pierres-Noires est bâtie en granit de l'Aber-Ildut et en kersanton."
+  },
+  {
+   "id": "ptp-i315",
+   "page": "56",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-vieille"
+    },
+    {
+     "kind": "fiche",
+     "id": "pointe-du-raz"
+    }
+   ],
+   "text": "Le phare de la Vieille se dresse à quelques encablures à l'ouest de la pointe du Raz, sur le rocher de la Vieille, aussi appelé Gorlebella."
+  },
+  {
+   "id": "ptp-i316",
+   "page": "56",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-vieille"
+    }
+   ],
+   "text": "Le feu actuel de la Vieille est à secteurs blanc, rouge et vert, à occultations, avec une période de douze secondes.",
+   "note": "La carte d'identité de la fiche dit « toutes les 4 secondes », mais l'anecdote « Branché sur l'île de Sein » de la même fiche dit « toutes les 12 secondes », comme le livre.",
+   "flag": "doute"
+  },
+  {
+   "id": "ptp-i317",
+   "page": "56",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-vieille"
+    }
+   ],
+   "text": "La tour carrée, construite en régie entre 1881 et 1887, s'élève à 24 mètres au-dessus du niveau des pleines mers.",
+   "note": "Fiche : chantier de 1882 à 1887 (maçonnerie commencée le 5 août 1882), tour de 26,90 m, feu à 33,90 m au-dessus de la mer. Les mesures ne sont peut-être pas prises au même point de référence.",
+   "flag": "doute"
+  },
+  {
+   "id": "ptp-i318",
+   "page": "56",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-vieille"
+    }
+   ],
+   "text": "Le 30 novembre 1861, la commission des Phares juge indispensable un feu sur la Vieille pour faciliter le passage du raz de Sein, alors la route maritime la plus fréquentée ; les crédits manquent.",
+   "note": "Fiche : « Dès 1861… » ; date précise nouvelle."
+  },
+  {
+   "id": "ptp-i319",
+   "page": "56",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-vieille"
+    }
+   ],
+   "text": "En juin 1872, le directeur du service des Phares écrit que le phare de la Vieille est ajourné à un avenir lointain et que les difficultés d'accostage pourraient même faire abandonner le projet.",
+   "note": "Déjà sur la fiche (anecdote « Un chantier jugé presque impossible »)."
+  },
+  {
+   "id": "ptp-i320",
+   "page": "56",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-vieille"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-ar-men"
+    }
+   ],
+   "text": "Le 14 janvier 1873, la commission des Phares confirme l'ajournement : les difficultés exceptionnelles de l'ouvrage, alors que le chantier comparable d'Ar-Men est en cours, imposent d'attendre.",
+   "note": "Lecture confirmée sur photos nettes de l'éditeur."
+  },
+  {
+   "id": "ptp-i321",
+   "page": "56",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-vieille"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-ar-men"
+    }
+   ],
+   "text": "Le projet de la Vieille n'est relancé qu'après l'allumage d'Ar-Men en février 1881 ; le feu de la Vieille est allumé le 15 septembre 1887.",
+   "note": "Dates concordantes avec les fiches."
+  },
+  {
+   "id": "ptp-i322",
+   "page": "56",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-vieille"
+    }
+   ],
+   "text": "Pendant l'été 1926, un système de relève des gardiens par chariot Temperley est installé ; on en voit encore les restes près du phare.",
+   "note": "Fiche : grue « Temperley » de 1926."
+  },
+  {
+   "id": "ptp-i323",
+   "page": "56",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-vieille"
+    }
+   ],
+   "text": "Ce système de relève est mis en place après l'affaire de deux gardiens corses, anciens combattants de la Grande Guerre, Mandolini et Ferraci, en poste de décembre 1925 à février 1926 : incapables de se déplacer seuls, ils se retrouvent enfermés dans leur tour.",
+   "note": "Lecture confirmée sur photos nettes. Fiche : affaire déjà racontée (record or) avec l'orthographe « Ferracci » ; le livre écrit « Ferraci ». Origine corse et dates de poste (décembre 1925-février 1926) nouvelles."
+  },
+  {
+   "id": "ptp-i324",
+   "page": "56",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-vieille"
+    }
+   ],
+   "text": "La presse parisienne s'empare de l'affaire et attaque le ministre des Travaux publics qui avait laissé affecter deux mutilés au phare ; l'affaire retombe ensuite peu à peu.",
+   "note": "Lecture confirmée. Fiche : l'affaire « remontée jusqu'au Parlement » ; le rôle de la presse parisienne est nouveau."
+  },
+  {
+   "id": "ptp-i325",
+   "page": "56",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-vieille"
+    }
+   ],
+   "text": "Le 14 novembre 1995, Noël Fouquet, Jean Donnart, Michel Rozenn et Guy Lasbleiz passent leur dernière nuit sur le phare avant l'automatisation.",
+   "note": "Lecture confirmée sur photos nettes ; identique à la fiche."
+  },
+  {
+   "id": "ptp-i326",
+   "page": "57",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-vieille"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-pierres-noires"
+    }
+   ],
+   "text": "Le 8 février 2014 (tempête Qumeira), une vague énorme déferle sur la Vieille ; la bouée des Pierres-Noires enregistre ce jour-là des vagues de 16,50 m, avec des pics à plus de 18 m. Le photographe précise qu'il était en hélicoptère."
+  },
+  {
+   "id": "ptp-i327",
+   "page": "58",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-vieille"
+    },
+    {
+     "kind": "fiche",
+     "id": "pointe-du-raz"
+    }
+   ],
+   "text": "Photo du 6 janvier 2014 : le phare de la Vieille et la tourelle de la Plate face à la pointe du Raz, dans une mer démontée."
+  },
+  {
+   "id": "ptp-i328",
+   "page": "60",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-vieille"
+    },
+    {
+     "kind": "fiche",
+     "id": "pointe-du-raz"
+    }
+   ],
+   "text": "Entre le phare de la Vieille et la côte de la pointe du Raz, le courant de marée forme une véritable « marche d'eau », une dénivellation visible à la surface de la mer."
+  },
+  {
+   "id": "ptp-i329",
+   "page": "61",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-vieille"
+    }
+   ],
+   "text": "Le mât de charge Temperley de la Vieille a disparu, emporté par une tempête en mars 2008 (comparaison de deux photos, dont une du 15 décembre 2011, tempête Joachim).",
+   "note": "Fiche : le 10 mars 2008."
+  },
+  {
+   "id": "ptp-i330",
+   "page": "64",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-ar-men"
+    }
+   ],
+   "text": "Le 16 mai 1867, le canot de l'administration, l'Armorique, part du port de Sein vers le rocher d'Ar-Men. Le conducteur des travaux Lacroix, responsable du chantier, note dans son carnet : « temps passé sur la roche, quinze minutes ».",
+   "note": "La frise de la fiche dit que l'Armorique « quitte Brest » ; le livre dit le port de Sein. Le nom de Lacroix est nouveau."
+  },
+  {
+   "id": "ptp-i331",
+   "page": "64",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-ar-men"
+    }
+   ],
+   "text": "Le 7 juillet 1867, Lacroix note « temps passé sur la roche, quarante-cinq minutes, retour au port à 11 h 30 »."
+  },
+  {
+   "id": "ptp-i332",
+   "page": "64",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-ar-men"
+    }
+   ],
+   "text": "La campagne de 1867 compte sept accostages, soit huit heures en tout sur le rocher, pour percer quinze trous de 30 à 40 cm de profondeur, destinés à recevoir des organeaux (gros anneaux de fer) pour faciliter les accostages suivants.",
+   "note": "Fiche (record bronze) : « neuf fois sur le rocher ». Huit heures et quinze trous concordent. Le but des trous (organeaux) est nouveau.",
+   "flag": "doute"
+  },
+  {
+   "id": "ptp-i333",
+   "page": "64",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-ar-men"
+    }
+   ],
+   "text": "La construction proprement dite commence en mai 1869 et s'achève en 1880."
+  },
+  {
+   "id": "ptp-i334",
+   "page": "64",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-ar-men"
+    }
+   ],
+   "text": "Le feu d'Ar-Men, un feu fixe blanc au sommet d'une tour tronconique en pierre de taille, est allumé le 31 août 1881, après quatorze ans d'efforts.",
+   "note": "Fiche : mise en service le 30 août 1881. Feu fixe blanc d'origine : nouveau.",
+   "flag": "doute"
+  },
+  {
+   "id": "ptp-i335",
+   "page": "64",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-ar-men"
+    }
+   ],
+   "text": "Le phare est automatisé en 1990 ; les deux derniers gardiens, Daniel Tréanton et Michel Le Ru, quittent le phare hélitreuillés par l'Alouette de la Sécurité civile.",
+   "note": "Fiche : 10 avril 1990 ; la mention de l'Alouette de la Sécurité civile est nouvelle."
+  },
+  {
+   "id": "ptp-i336",
+   "page": "65",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-ar-men"
+    }
+   ],
+   "text": "Pour le photographe, le charme d'Ar-Men, sa petite taille, son isolement et les quatorze années de chantier en font le phare le plus mythique d'Iroise.",
+   "note": "Opinion de l'auteur, pas un record."
+  },
+  {
+   "id": "ptp-i337",
+   "page": "66-67 (folio non visible)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-ar-men"
+    }
+   ],
+   "text": "Photo préférée du photographe (30 janvier 2003) : dans un grain, un rayon de soleil éclaire le phare au moment où arrive une vague dont la forme évoque un félin.",
+   "note": "Page déduite du contexte."
+  },
+  {
+   "id": "ptp-i338",
+   "page": "68",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-ar-men"
+    }
+   ],
+   "text": "Ar-Men, sur la chaussée de Sein, est bâti sur un rocher d'environ 100 m² à marée basse ; son feu, à seulement 29 m au-dessus de la mer, est souvent submergé par les vagues.",
+   "note": "Fiche : rocher de 105 m², élévation 29 m."
+  },
+  {
+   "id": "ptp-i339",
+   "page": "69",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-ar-men"
+    }
+   ],
+   "text": "La houle dessine autour des phares des filaments blancs entrelacés sur fond vert (photo du 15 décembre 2011, tempête Joachim).",
+   "note": "Remarque esthétique du photographe."
+  },
+  {
+   "id": "ptp-i340",
+   "page": "70-71",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-ar-men"
+    }
+   ],
+   "text": "Photo argentique en noir et blanc d'Ar-Men, prise le 19 mars 2007."
+  },
+  {
+   "id": "ptp-i341",
+   "page": "72",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-sein"
+    }
+   ],
+   "text": "Le phare de l'île de Sein est construit au nord-ouest de l'île.",
+   "note": "Fiche : « à la pointe ouest » (Goulenez)."
+  },
+  {
+   "id": "ptp-i342",
+   "page": "72",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-sein"
+    }
+   ],
+   "text": "En novembre 1814, le député Delattre demande un phare sur l'île de Sein. Le mois suivant, le directeur général des Ponts et Chaussées appuie la demande auprès du ministre de l'Intérieur : il évoque « l'île des Saints », entourée de roches qui s'avancent loin en mer et causent de fréquents naufrages. Les événements politiques interrompent les études."
+  },
+  {
+   "id": "ptp-i343",
+   "page": "72",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-sein"
+    }
+   ],
+   "text": "Le programme général de 1825 prévoit sur l'île un phare de deuxième ordre ; les études de l'été 1831 concluent qu'il faut un feu de premier ordre, le plus puissant possible."
+  },
+  {
+   "id": "ptp-i344",
+   "page": "72",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-sein"
+    }
+   ],
+   "text": "L'adjudication est approuvée le 2 août 1836 au profit de l'entrepreneur morlaisien Michel Piquemard ; les travaux sont conduits par l'ingénieur de Kermel.",
+   "note": "Fiche : de Kermel déjà cité ; Piquemard nouveau."
+  },
+  {
+   "id": "ptp-i345",
+   "page": "72",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-sein"
+    }
+   ],
+   "text": "Le premier feu est allumé le 15 mai 1839 au sommet d'une tour cylindrique en maçonnerie ; l'ensemble, avec son soubassement, mesure 43 mètres.",
+   "note": "Fiche : tour « haute d'environ 45 mètres ».",
+   "flag": "doute"
+  },
+  {
+   "id": "ptp-i346",
+   "page": "72",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-sein"
+    }
+   ],
+   "text": "Une usine de gaz d'huile est construite en 1896 pour le nouvel éclairage ; la centrale électrique date de 1932 et le feu est électrifié le 15 décembre 1935."
+  },
+  {
+   "id": "ptp-i347",
+   "page": "72",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-sein"
+    },
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "text": "La tour est détruite par les troupes allemandes le 4 août 1944. La reconstruction est décidée dès 1946.",
+   "note": "Destruction déjà sur la fiche ; décision de 1946 nouvelle."
+  },
+  {
+   "id": "ptp-i348",
+   "page": "72",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-sein"
+    }
+   ],
+   "text": "Le nouveau feu est allumé le 16 février 1952 au sommet d'une tour cylindrique en béton armé sur corps de logis, construite de novembre 1949 à octobre 1950 par l'entreprise brestoise Legall et Boyer, spécialiste du coffrage métallique. Il a fallu 1 800 m³ de béton.",
+   "note": "Fiche : « reconstruit de novembre 1949 à février 1952 », tour « tronconique » ; le livre distingue la construction (1949-1950) et l'allumage (1952).",
+   "flag": "doute"
+  },
+  {
+   "id": "ptp-i349",
+   "page": "72",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-sein"
+    }
+   ],
+   "text": "Le livre présente le phare de Sein comme l'un des rares phares de France encore habités par trois gardiens.",
+   "note": "Texte sans doute repris de l'édition de 2015. Fiche : « aujourd'hui automatisé ». Selon bateaux.com, les derniers gardiens, Jacques Crenn et Michel Rozenn, ont quitté le phare le 23 décembre 2015.",
+   "flag": "doute"
+  },
+  {
+   "id": "ptp-i350",
+   "page": "73",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-sein"
+    }
+   ],
+   "text": "L'optique du grand phare avait été démontée avant sa destruction par les Allemands en 1944."
+  },
+  {
+   "id": "ptp-i351",
+   "page": "73",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-sein"
+    }
+   ],
+   "text": "Selon la légende de la photo, le phare actuel domine l'île de 43 mètres, comme l'ancien.",
+   "note": "Fiche : tour de 50,90 m, feu à 49 m au-dessus de la mer.",
+   "flag": "doute"
+  },
+  {
+   "id": "ptp-i352",
+   "page": "74-75",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "text": "L'île de Sein a une altitude moyenne de 1,50 m."
+  },
+  {
+   "id": "ptp-i353",
+   "page": "74-75",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "text": "Au XIXe siècle, les Sénans durent parfois se réfugier sur leurs toits pendant les tempêtes ; des vagues de 20 m se lèvent parfois non loin de l'île (23 m à la bouée des Pierres-Noires le 5 février 2014, tempête Petra).",
+   "note": "Le réfuge sur les toits est une phrase de légende photo, sans date précise."
+  },
+  {
+   "id": "ptp-i354",
+   "page": "76-77",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-sein"
+    }
+   ],
+   "text": "Situé à l'ouest de l'île, le phare se prête aux couchers de soleil lors des passages de dépressions (photo du 19 mars 2007)."
+  },
+  {
+   "id": "ptp-i355",
+   "page": "78",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-tevennec"
+    },
+    {
+     "kind": "fiche",
+     "id": "pointe-du-van"
+    }
+   ],
+   "text": "Le phare de Tévennec est bâti sur un îlot au large de la pointe du Van ; il marque le nord du passage du raz de Sein."
+  },
+  {
+   "id": "ptp-i356",
+   "page": "78",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-tevennec"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-ar-men"
+    }
+   ],
+   "text": "Le chantier d'Ar-Men commence en mai 1867. Selon le directeur des Phares Léonce Reynaud, il fallait ouvrir un autre chantier tout près, où prendre des ouvriers à envoyer sur l'écueil les rares jours où l'on pouvait accoster : d'où le fanal de Tévennec, à quelques encablures au nord de la Vieille.",
+   "note": "Fiche Tévennec : anecdote « Les ouvriers d'Ar-Men en renfort »."
+  },
+  {
+   "id": "ptp-i357",
+   "page": "78",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-tevennec"
+    }
+   ],
+   "text": "Persuadé que l'îlot était facile d'accès et agréable à vivre, Reynaud choisit d'y bâtir une simple maison-phare, du type déjà construit en de nombreux points de la côte.",
+   "note": "Fiche : modèle de Reynaud, « erreur d'appréciation » selon la DRAC."
+  },
+  {
+   "id": "ptp-i358",
+   "page": "78",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-tevennec"
+    }
+   ],
+   "text": "Le chantier, bien plus difficile que prévu, dure de 1869 à 1874 ; le feu est allumé le 15 mars 1875.",
+   "note": "Le livre dit « six ans », la fiche « cinq ans » : simple différence de décompte (1869-1874)."
+  },
+  {
+   "id": "ptp-i359",
+   "page": "78",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-tevennec"
+    }
+   ],
+   "text": "Le feu devait être servi par un seul gardien."
+  },
+  {
+   "id": "ptp-i360",
+   "page": "78",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-tevennec"
+    }
+   ],
+   "text": "En trente-cinq ans, dix-neuf gardiens et quatre gardiennes, sans compter auxiliaires et remplaçants, sont nommés à Tévennec. Selon les auteurs, aucun établissement de quatrième ordre en France n'avait connu une telle succession depuis la création du service des Phares.",
+   "note": "Le total de 23 est sur la fiche ; la comparaison nationale est nouvelle (livre seul)."
+  },
+  {
+   "id": "ptp-i361",
+   "page": "78",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-tevennec"
+    }
+   ],
+   "text": "La légende s'installe : Tévennec rejoint la liste des lieux maudits de Basse-Bretagne."
+  },
+  {
+   "id": "ptp-i362",
+   "page": "78",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-tevennec"
+    }
+   ],
+   "text": "Pour en finir, le service des Phares automatise le feu en février 1910, après six mois d'essai d'un feu à gaz autonome.",
+   "note": "Fiche : automatique le 7 février 1910 ; les six mois d'essai sont nouveaux."
+  },
+  {
+   "id": "ptp-i363",
+   "page": "79",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-tevennec"
+    }
+   ],
+   "text": "Selon le photographe, l'austérité du site a nourri de nombreuses histoires, souvent fausses."
+  },
+  {
+   "id": "ptp-i364",
+   "page": "80-81",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-tevennec"
+    }
+   ],
+   "text": "En 1869, Léonce Reynaud (écrit « Raynaud » dans la légende) juge le lieu vivable et y fait bâtir une maison-phare de sa conception. L'unique gardien permanent n'est autorisé à revenir à terre que deux ou trois fois par an."
+  },
+  {
+   "id": "ptp-i365",
+   "page": "82-83",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-tevennec"
+    }
+   ],
+   "text": "Le record de démissions des gardiens pousse l'administration à renoncer au gardiennage en 1910."
+  },
+  {
+   "id": "ptp-i366",
+   "page": "85 (probable)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-tevennec"
+    }
+   ],
+   "text": "L'imagination populaire soupçonnait le phare d'abriter des fantômes ; au surnom d'« Enfer » qu'il portait déjà s'est ajouté celui de « lieu maudit ».",
+   "note": "Surnoms rapportés par le livre ; la fiche parle d'« esprit de Tévennec » et de l'Ankou, pas de ces surnoms.",
+   "flag": "tradition"
+  },
+  {
+   "id": "ptp-i367",
+   "page": "86",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-ile-vierge"
+    }
+   ],
+   "text": "Le phare de l'île Vierge est classé monument historique le 23 mai 2011.",
+   "note": "Fiche : « 2011 » sans date précise."
+  },
+  {
+   "id": "ptp-i368",
+   "page": "86",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-ile-vierge"
+    }
+   ],
+   "text": "Le phare se trouve sur l'île Vierge, au large de Plouguerneau, au nord de l'embouchure de l'Aber-Wrac'h."
+  },
+  {
+   "id": "ptp-i369",
+   "page": "86",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-ile-vierge"
+    }
+   ],
+   "text": "La première tour est construite de 1842 à 1845 par l'entrepreneur Brian et fils, d'Ancenis, en application du programme général de 1825."
+  },
+  {
+   "id": "ptp-i370",
+   "page": "86",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-ile-vierge"
+    }
+   ],
+   "text": "Ce premier feu est allumé le 15 août 1845 au sommet d'un bâtiment carré sur logement, à 31 mètres de hauteur.",
+   "note": "Fiche : « tour carrée de 33 mètres ».",
+   "flag": "doute"
+  },
+  {
+   "id": "ptp-i371",
+   "page": "86",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-ile-vierge"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-creach"
+    }
+   ],
+   "text": "Dès 1863, après l'allumage du Créac'h à Ouessant, on prévoit de renforcer le feu de l'île Vierge, dont la portée de 18 milles est jugée insuffisante."
+  },
+  {
+   "id": "ptp-i372",
+   "page": "86",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-ile-vierge"
+    }
+   ],
+   "text": "Le 22 avril 1896, on demande aux ingénieurs du Finistère d'augmenter au maximum la portée géographique du phare : le foyer doit être placé à environ 75 m au-dessus des plus hautes mers. L'ancienne tour, trop basse et trop étroite, ne peut recevoir une nouvelle lanterne : il faut un nouveau phare.",
+   "note": "Fiche : foyer à 75 m, déjà présent."
+  },
+  {
+   "id": "ptp-i373",
+   "page": "86",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-ile-vierge"
+    }
+   ],
+   "text": "Le projet des ingénieurs Considère et Pigeaud, présenté le 13 juin 1896, prévoit une tour ronde dont la galerie culmine à 70 m, avec un vide intérieur de 5 m de diamètre occupé par un escalier suspendu, et un fût en pierre de Kersanton."
+  },
+  {
+   "id": "ptp-i374",
+   "page": "86",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-ile-vierge"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-eckmuhl"
+    }
+   ],
+   "text": "En novembre 1896, le directeur du service des Phares reproche à Considère l'austérité de son projet, qui limite la pierre de taille au strict nécessaire. L'ingénieur de Quimper, pensant sans doute au phare d'Eckmühl alors presque achevé, présente un nouveau plan le 8 janvier 1897."
+  },
+  {
+   "id": "ptp-i375",
+   "page": "86-87",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-ile-vierge"
+    }
+   ],
+   "text": "Le plan retenu : un massif de fondation de 1 m de haut et 16 m de diamètre, un soubassement de 12,40 m, un fût de 53,10 m, puis la corniche et le couronnement."
+  },
+  {
+   "id": "ptp-i376",
+   "page": "87",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-ile-vierge"
+    }
+   ],
+   "text": "À l'intérieur, un escalier de 365 marches mène au palier de la chambre de service.",
+   "note": "Fiche : 397 marches jusqu'à la lanterne (5 + 360 + 32). Le livre compte peut-être seulement jusqu'à la chambre de service.",
+   "flag": "doute"
+  },
+  {
+   "id": "ptp-i377",
+   "page": "87",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-ile-vierge"
+    }
+   ],
+   "text": "L'adjudication est approuvée le 24 avril 1897 au profit de Gustave Corre, entrepreneur à Brest. Il meurt le 13 mars 1900 ; son fils Adolphe achève le chantier."
+  },
+  {
+   "id": "ptp-i378",
+   "page": "87",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-ile-vierge"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-eckmuhl"
+    }
+   ],
+   "text": "Le 30 novembre 1900, un marché de gré à gré est passé avec la Compagnie de Saint-Gobain pour fournir et poser 900 m² de plaques d'opaline sur les murs intérieurs et les embrasures des fenêtres. Déjà utilisée aux phares de la Canche et d'Eckmühl, l'opaline était alors le meilleur moyen d'éviter la condensation et d'assainir les tours.",
+   "note": "900 m² et Saint-Gobain déjà sur la fiche ; la date, la raison (condensation) et les précédents (la Canche, Eckmühl) sont nouveaux."
+  },
+  {
+   "id": "ptp-i379",
+   "page": "87",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-ile-vierge"
+    }
+   ],
+   "text": "Le feu est allumé le 1er mars 1902, au sommet d'une tour de pierre de taille de 77 m, présentée comme la plus haute tour du monde construite pour porter un appareil optique.",
+   "note": "Fiche : 82,5 m (record « plus haut phare en pierre de taille du monde ») et allumage en « 1902 » sans date. La date du 1er mars 1902 est nouvelle.",
+   "flag": "doute"
+  },
+  {
+   "id": "ptp-i380",
+   "page": "87",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-ile-vierge"
+    }
+   ],
+   "text": "Guy Cajean et Jean-Philippe Rocher sont les deux derniers gardiens à quitter le phare, en novembre 2010.",
+   "note": "Fiche : dernière relève le 29 octobre 2010. Noms des gardiens nouveaux.",
+   "flag": "doute"
+  },
+  {
+   "id": "ptp-i381",
+   "page": "88",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-ile-vierge"
+    }
+   ],
+   "text": "Du temps des gardiens, on trouvait sur l'île Vierge des moutons et même une chienne du phare, Vickye : selon le photographe, le seul autre « chien-gardien » qu'il connaisse était Castor, au phare des Sept-Îles. Il a photographié en 1989 le gardien Jean Malgorn, en poste à l'île Vierge pendant 27 ans, avec Vickye, dans la cage d'escalier tapissée de 12 500 plaques d'opaline.",
+   "note": "12 500 plaques déjà sur la fiche. Jean Malgorn nommé à l'île Vierge en 1976 selon plouguerneau.net ; « décédé l'an dernier » : année non datée (édition 2015 ?), ne pas en tirer de date."
+  },
+  {
+   "id": "ptp-i382",
+   "page": "90",
+   "dests": [
+    {
+     "kind": "bretagne"
+    }
+   ],
+   "text": "Le phare des Triagoz (prononcer « Triago ») est bâti sur la roche de Guen-Bras, dans le plateau des Triagoz, au nord de la baie de Lannion.",
+   "note": "Hors Finistère (Côtes-d'Armor)."
+  },
+  {
+   "id": "ptp-i383",
+   "page": "90",
+   "dests": [
+    {
+     "kind": "bretagne"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-creach"
+    }
+   ],
+   "text": "Le phare répond aux demandes des compagnies de navigation, surtout la Compagnie générale transatlantique (ligne Le Havre-New York). Le 12 mai 1860, Napoléon III signe un décret prévoyant les phares des Triagoz, du Créac'h et de la Coubre.",
+   "note": "Hors Finistère (Côtes-d'Armor). Mention du Créac'h (Ouessant) : à comparer avec la fiche phare-creach."
+  },
+  {
+   "id": "ptp-i384",
+   "page": "90",
+   "dests": [
+    {
+     "kind": "bretagne"
+    }
+   ],
+   "text": "Le rocher, difficile d'accès mais jamais submergé, ne demande pas le plan habituel de tour à empattement elliptique. Le chantier commence au printemps 1861 sous la direction de l'ingénieur Pelaud, sans difficulté particulière.",
+   "note": "Hors Finistère (Côtes-d'Armor)."
+  },
+  {
+   "id": "ptp-i385",
+   "page": "90",
+   "dests": [
+    {
+     "kind": "bretagne"
+    }
+   ],
+   "text": "Le feu des Triagoz est allumé le 15 novembre 1864, au sommet d'une tour de 25 m en granit rose de la carrière de La Clarté, d'où sa teinte rougeâtre.",
+   "note": "Hors Finistère (Côtes-d'Armor). La légende parle de granit rose « de Ploumanac'h » : La Clarté est à Perros-Guirec, près de Ploumanac'h (à vérifier).",
+   "flag": "doute"
+  },
+  {
+   "id": "ptp-i386",
+   "page": "90",
+   "dests": [
+    {
+     "kind": "bretagne"
+    }
+   ],
+   "text": "Henry Richard, Gérard Raoul et Le Carvennec sont les trois derniers gardiens des Triagoz ; ils quittent le phare en avril 1984.",
+   "note": "Hors Finistère (Côtes-d'Armor)."
+  },
+  {
+   "id": "ptp-i387",
+   "page": "90",
+   "dests": [
+    {
+     "kind": "bretagne"
+    }
+   ],
+   "text": "Avec son échauguette, le phare des Triagoz évoque un pavillon de chasse solognot. Électrifié en 1981, il a cédé sa coupole et son optique, exposées à l'entrée de la subdivision des Phares et Balises de Lézardrieux.",
+   "note": "Hors Finistère (Côtes-d'Armor)."
+  },
+  {
+   "id": "ptp-i388",
+   "page": "90",
+   "dests": [
+    {
+     "kind": "bretagne"
+    }
+   ],
+   "text": "Un plan aquarellé de 1862, avec un croquis du rocher par Dujardin, montre que les ingénieurs relevaient précisément la forme du rocher avant tout chantier.",
+   "note": "Hors Finistère (Côtes-d'Armor)."
+  },
+  {
+   "id": "ptp-i389",
+   "page": "non numérotée",
+   "dests": [
+    {
+     "kind": "finistere"
+    }
+   ],
+   "text": "Créé en 2007, le Parc naturel marin d'Iroise est le premier des parcs naturels marins français. Il couvre 3 500 km², du sud de l'île de Sein au nord d'Ouessant, jusqu'à la limite des eaux territoriales.",
+   "note": "Le livre parle de « dix parcs » à créer par l'Agence des aires marines protégées (texte de 2015)."
+  },
+  {
+   "id": "ptp-i390",
+   "page": "non numérotée",
+   "dests": [
+    {
+     "kind": "finistere"
+    }
+   ],
+   "text": "Le parc ne vise pas à faire de l'Iroise un sanctuaire : il associe protection du milieu marin et développement durable des activités économiques."
+  },
+  {
+   "id": "ptp-i391",
+   "page": "non numérotée",
+   "dests": [
+    {
+     "kind": "finistere"
+    }
+   ],
+   "text": "Son décret de création lui confie la valorisation du patrimoine paysager, architectural, maritime et archéologique ; son plan de gestion prévoit de mieux connaître et valoriser les phares en mer de l'Iroise et leur histoire humaine."
+  },
+  {
+   "id": "ptp-i392",
+   "page": "table des matières",
+   "dests": [
+    {
+     "kind": "bretagne"
+    }
+   ],
+   "text": "La Teignouse (Morbihan) : malgré le phare, le cuirassé France y fait naufrage le 23 août 1922. Le livre rapproche le nom de « la teigne » en gallo.",
+   "note": "Hors Finistère (Morbihan). Étymologie avancée par le photographe, non vérifiée.",
+   "flag": "doute"
+  },
+  {
+   "id": "ptp-i393",
+   "page": "4e de couverture",
+   "dests": [
+    {
+     "kind": "finistere"
+    },
+    {
+     "kind": "bretagne"
+    }
+   ],
+   "text": "Pendant l'hiver 2013-2014, les tempêtes Godehard, Xaver, Dirk, Hercules, Petra et Qumeira se succèdent sur l'Atlantique et la Manche ; Jean Guichard survole alors les phares, vingt-cinq ans après ses premiers reportages.",
+   "note": "Contexte du livre."
+  }
+ ],
+ "photos": [
+  {
+   "id": "ptp-p001",
+   "page": "pages de garde",
+   "kind": "Photographie",
+   "caption": "La Jument dans la tempête du 21 décembre 1989 : la série qui a fait connaître les phares en mer dans le monde entier.",
+   "shows": "non vu (pages de garde absentes du lot photographié)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-jument"
+    }
+   ],
+   "credit": "Jean Guichard (photographe du livre ; crédit non imprimé sous la photo, cf. note p. 6)",
+   "note": "photo non photographiée, légende p. 6"
+  },
+  {
+   "id": "ptp-p002",
+   "page": "ouverture (page de titre)",
+   "kind": "Photographie",
+   "caption": "Le Créac'h de nuit, le 1er juin 2015, lors d'une mission avec l'équipe de Thalassa.",
+   "shows": "non vu (seul un bord dépasse sur IMG_8011)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-creach"
+    }
+   ],
+   "credit": "Jean Guichard (photographe du livre ; crédit non imprimé sous la photo, cf. note p. 6)",
+   "note": "légende p. 6"
+  },
+  {
+   "id": "ptp-p003",
+   "page": "7",
+   "kind": "Photographie",
+   "caption": "Jean Guichard en mission en Grande-Bretagne, en septembre 2001.",
+   "shows": "photo noir et blanc : le photographe debout, appareil en main, devant un hélicoptère marqué « CASTLE AIR » sur un tarmac",
+   "dests": [
+    {
+     "kind": "bretagne"
+    }
+   ],
+   "note": "hors Finistère ; sans intérêt pour une fiche"
+  },
+  {
+   "id": "ptp-p004",
+   "page": "8",
+   "kind": "Document d'archives",
+   "caption": "Chantier du phare de la Jument, sans doute en 1906, avec le chaland Diana au pied de la tour.",
+   "shows": "photo noir et blanc : base maçonnée de la tour sur la roche, ouvriers, mât de charge, chaland contre la tour, mer agitée",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-jument"
+    }
+   ],
+   "credit": "Photo François Kollar"
+  },
+  {
+   "id": "ptp-p005",
+   "page": "9",
+   "kind": "Photographie",
+   "caption": "La Jument dans une gerbe d'écume en éventail (« roue de paon »), tempête Hercules, 6 janvier 2014.",
+   "shows": "la lanterne émerge d'une énorme gerbe d'écume ouverte en éventail",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-jument"
+    }
+   ],
+   "credit": "Jean Guichard (photographe du livre ; crédit non imprimé sous la photo, cf. note p. 6)"
+  },
+  {
+   "id": "ptp-p006",
+   "page": "11",
+   "kind": "Photographie",
+   "caption": "La houle de la tempête Hercules (6 janvier 2014) dégage la base du phare et la roche Ar Gazec, qui fait moins de 100 m².",
+   "shows": "vue aérienne rapprochée de la tour octogonale, galerie et fenêtres, enveloppée d'écume, base et roche découvertes",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-jument"
+    }
+   ],
+   "credit": "Jean Guichard (photographe du livre ; crédit non imprimé sous la photo, cf. note p. 6)"
+  },
+  {
+   "id": "ptp-p007",
+   "page": "12-13",
+   "kind": "Photographie",
+   "caption": "La Jument pendant la tempête Hercules, 6 janvier 2014, sous une dépression de 935 hPa : l'une des premières images des tempêtes de 2014.",
+   "shows": "non vu (pages absentes du lot)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-jument"
+    }
+   ],
+   "credit": "Jean Guichard (photographe du livre ; crédit non imprimé sous la photo, cf. note p. 6)",
+   "note": "légende lue p. 10"
+  },
+  {
+   "id": "ptp-p008",
+   "page": "14-15",
+   "kind": "Photographie",
+   "caption": "La Jument à l'entrée du Fromveur, Ouessant en arrière-plan, tempête Qumeira, 8 février 2014.",
+   "shows": "non vu (pages absentes du lot)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-jument"
+    }
+   ],
+   "credit": "Jean Guichard (photographe du livre ; crédit non imprimé sous la photo, cf. note p. 6)",
+   "note": "légende lue p. 10"
+  },
+  {
+   "id": "ptp-p009",
+   "page": "17",
+   "kind": "Photographie",
+   "caption": "Le phare de Nividic, à 900 m de la pointe de Pern, le 1er février 2014 ; le photographe oppose la beauté du site à la laideur de la tour.",
+   "shows": "vue aérienne de la tour octogonale en béton, plateforme et antennes au sommet, entre deux énormes gerbes d'écume, mer blanche",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Phare de Nividic",
+     "commune": "Ouessant"
+    }
+   ],
+   "credit": "Jean Guichard (photographe du livre ; crédit non imprimé sous la photo, cf. note p. 6)"
+  },
+  {
+   "id": "ptp-p010",
+   "page": "16-17 (?)",
+   "kind": "Photographie",
+   "caption": "Vague estimée à près de 20 m arrivant sur Nividic (35,50 m au-dessus de l'eau), coefficient de marée 114, 1er février 2014.",
+   "shows": "non vu",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Phare de Nividic",
+     "commune": "Ouessant"
+    }
+   ],
+   "credit": "Jean Guichard (photographe du livre ; crédit non imprimé sous la photo, cf. note p. 6)",
+   "note": "légende p. 22 intitulée « Pages 16-17 » alors que la photo vue p. 17 a une autre légende : renvoi de pages incertain"
+  },
+  {
+   "id": "ptp-p011",
+   "page": "18-19",
+   "kind": "Photographie",
+   "caption": "Nividic dans la houle du 1er février 2014 : coefficient 114, rafales à 95 km/h.",
+   "shows": "non vu (pages absentes du lot)",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Phare de Nividic",
+     "commune": "Ouessant"
+    }
+   ],
+   "credit": "Jean Guichard (photographe du livre ; crédit non imprimé sous la photo, cf. note p. 6)",
+   "note": "légende lue p. 22"
+  },
+  {
+   "id": "ptp-p012",
+   "page": "23",
+   "kind": "Photographie",
+   "caption": "Nividic dans la tempête Hercules (6 janvier 2014), avec un des deux pylônes du téléphérique et, au loin, la pointe de Pern et le Créac'h.",
+   "shows": "le Nividic dans une mer déchaînée, un pylône en béton sur sa roche au premier plan à gauche, au loin la pointe de Pern et la tour rayée du Créac'h",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Phare de Nividic",
+     "commune": "Ouessant"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-creach"
+    }
+   ],
+   "credit": "Jean Guichard (photographe du livre ; crédit non imprimé sous la photo, cf. note p. 6)"
+  },
+  {
+   "id": "ptp-p013",
+   "page": "24-25",
+   "kind": "Photographie",
+   "caption": "Nividic le 1er février 2014 ; la légende rappelle les innovations du phare (câble depuis le Créac'h, téléphérique, automatisation décidée en 1929, plateforme pour hélicoptère, 206 rotations en 1959) et ses 24 ans de chantier.",
+   "shows": "non vu (pages absentes du lot)",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Phare de Nividic",
+     "commune": "Ouessant"
+    }
+   ],
+   "credit": "Jean Guichard (photographe du livre ; crédit non imprimé sous la photo, cf. note p. 6)",
+   "note": "légende lue p. 22"
+  },
+  {
+   "id": "ptp-p014",
+   "page": "27",
+   "kind": "Photographie",
+   "caption": "Le Créac'h de nuit, le 1er juin 2015 : les faisceaux de la lanterne balaient l'île.",
+   "shows": "vue nocturne, lanterne allumée projetant deux faisceaux au-dessus de l'île dans l'obscurité, côte rocheuse et écume à gauche",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-creach"
+    }
+   ],
+   "credit": "Jean Guichard (photographe du livre ; crédit non imprimé sous la photo, cf. note p. 6)"
+  },
+  {
+   "id": "ptp-p015",
+   "page": "28-29",
+   "kind": "Photographie",
+   "caption": "Le Créac'h, classé monument historique en 2011 et siège du musée des Phares et balises, le 25 janvier 2001.",
+   "shows": "panoramique noir et blanc : mer agitée et scintillante, côte déchiquetée en silhouette avec la tour du Créac'h et une petite construction, ciel nuageux et embruns",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-creach"
+    }
+   ],
+   "credit": "Jean Guichard (photographe du livre ; crédit non imprimé sous la photo, cf. note p. 6)",
+   "note": "la légende situe le phare « au sud-ouest de l'île » : voir info sur la contradiction"
+  },
+  {
+   "id": "ptp-p016",
+   "page": "30-31",
+   "kind": "Photographie",
+   "caption": "Le Créac'h et la pointe de Pern, tempête du 1er février 2014.",
+   "shows": "non vu (pages absentes du lot)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-creach"
+    }
+   ],
+   "credit": "Jean Guichard (photographe du livre ; crédit non imprimé sous la photo, cf. note p. 6)",
+   "note": "légende lue p. 29"
+  },
+  {
+   "id": "ptp-p017",
+   "page": "32-33",
+   "kind": "Photographie",
+   "caption": "Le Créac'h sur la côte ouest d'Ouessant, vu d'hélicoptère à basse altitude, 1er février 2014.",
+   "shows": "non vu (pages absentes du lot)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-creach"
+    }
+   ],
+   "credit": "Jean Guichard (photographe du livre ; crédit non imprimé sous la photo, cf. note p. 6)",
+   "note": "légende lue p. 29"
+  },
+  {
+   "id": "ptp-p018",
+   "page": "34",
+   "kind": "Plan",
+   "caption": "Croquis de construction de Kéréon : une technique de montage plus moderne et plus sûre pour les maçons qu'à la Jument.",
+   "shows": "soubassement ovoïde surmonté d'un échafaudage métallique sur poteaux, plateforme et grue à flèche ; annotations manuscrites illisibles",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-kereon"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-jument"
+    }
+   ],
+   "credit": "Archives nationales F14 17513"
+  },
+  {
+   "id": "ptp-p019",
+   "page": "35",
+   "kind": "Photographie",
+   "caption": "Kéréon dans la tempête du 13 décembre 2000, avec l'un des derniers gardiens en service qui observe la mer.",
+   "shows": "photo aérienne noir et blanc de la tour dans une mer démontée, vagues et écume sur le soubassement, lanterne et galerie au sommet",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-kereon"
+    }
+   ],
+   "credit": "Jean Guichard (photographe du livre ; crédit non imprimé sous la photo, cf. note p. 6)"
+  },
+  {
+   "id": "ptp-p020",
+   "page": "36",
+   "kind": "Photographie",
+   "caption": "Le gardien Jean-Pierre Le Cocq dans la salle d'honneur de Kéréon en 1989 ; au sol, l'étoile du service en ébène et acajou.",
+   "shows": "boiseries sombres à panneaux et médaillons, un gardien assis à une table en train de lire, parquet marqueté d'une grande étoile",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-kereon"
+    }
+   ],
+   "credit": "Jean Guichard (photographe du livre ; crédit non imprimé sous la photo, cf. note p. 6)"
+  },
+  {
+   "id": "ptp-p021",
+   "page": "37",
+   "kind": "Photographie",
+   "caption": "Kéréon, au nord-est du Fromveur, le 27 octobre 2004.",
+   "shows": "la tour vue de côté, énorme gerbe d'écume derrière le soubassement, mer blanche, ciel gris",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-kereon"
+    }
+   ],
+   "credit": "Jean Guichard (photographe du livre ; crédit non imprimé sous la photo, cf. note p. 6)"
+  },
+  {
+   "id": "ptp-p022",
+   "page": "38-39 (déduit)",
+   "kind": "Photographie",
+   "caption": "Kéréon le 21 décembre 1989, l'une des images les plus célèbres de ces tempêtes ; le phare a une élévation de 44 m.",
+   "shows": "photo noir et blanc sur double page : le phare presque entièrement englouti par une gerbe d'écume qui dépasse la lanterne",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-kereon"
+    }
+   ],
+   "credit": "Jean Guichard (photographe du livre ; crédit non imprimé sous la photo, cf. note p. 6)"
+  },
+  {
+   "id": "ptp-p023",
+   "page": "41",
+   "kind": "Photographie",
+   "caption": "Le phare du Four (Porspoder), jumeau des Pierres-Noires, le 30 janvier 2003.",
+   "shows": "photo noir et blanc : la tour presque entièrement cachée par une énorme gerbe d'écume, seules la tour sombre et la lanterne émergent",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-four"
+    }
+   ],
+   "credit": "Jean Guichard (photographe du livre ; crédit non imprimé sous la photo, cf. note p. 6)"
+  },
+  {
+   "id": "ptp-p024",
+   "page": "42",
+   "kind": "Plan",
+   "caption": "Coupe du phare du Four montrant les pièces de service et de vie occupées par trois gardiens jusqu'en 1910, puis deux jusqu'à l'automatisation (datée ici du 26 septembre 1993).",
+   "shows": "planche aquarellée ancienne « PHARE DU FOUR » : coupe verticale de la tour sur sa roche (lanterne, étages voûtés, escalier dans le mur, marches taillées dans la roche) et quatre plans circulaires d'étages ; niveaux de marée à gauche",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-four"
+    }
+   ],
+   "credit": "Archives nationales F14 17513",
+   "note": "IMG_8024 et gros plan IMG_8025"
+  },
+  {
+   "id": "ptp-p025",
+   "page": "44-45",
+   "kind": "Photographie",
+   "caption": "Le plateau rocheux à l'ouest du Four fait exploser les vagues, 30 janvier 2003.",
+   "shows": "non vu (pages absentes du lot)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-four"
+    }
+   ],
+   "credit": "Jean Guichard (photographe du livre ; crédit non imprimé sous la photo, cf. note p. 6)",
+   "note": "légende lue p. 42"
+  },
+  {
+   "id": "ptp-p026",
+   "page": "46-47",
+   "kind": "Photographie",
+   "caption": "Le Four au crépuscule par mauvais temps : la pose lente donne à la vague un effet de « col Médicis », 28 février 2001.",
+   "shows": "non vu (pages absentes du lot)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-four"
+    }
+   ],
+   "credit": "Jean Guichard (photographe du livre ; crédit non imprimé sous la photo, cf. note p. 6)",
+   "note": "légende lue p. 42"
+  },
+  {
+   "id": "ptp-p027",
+   "page": "49",
+   "kind": "Photographie",
+   "caption": "La pointe Saint-Mathieu le 27 octobre 2004 : le phare à côté des ruines de l'abbaye bénédictine.",
+   "shows": "vue plongeante : rochers frappés par une gerbe d'écume, le phare (tour à bande, bâtiment circulaire à la base) près des ruines de l'abbaye et de maisons, campagne au fond",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-saint-mathieu"
+    }
+   ],
+   "credit": "Jean Guichard (photographe du livre ; crédit non imprimé sous la photo, cf. note p. 6)"
+  },
+  {
+   "id": "ptp-p100",
+   "page": "51",
+   "kind": "Photographie",
+   "caption": "Dépose en hélicoptère de techniciens de Brest, dont André Favennec, sur le phare des Pierres-Noires, jumeau du Four. 25 janvier 2001.",
+   "shows": "tour des Pierres-Noires (bande blanche « PIERRES-NOIRES »), gerbe d'écume à la base, hélicoptère en vol stationnaire au-dessus de la lanterne.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-pierres-noires"
+    }
+   ],
+   "credit": "aucun crédit imprimé (photos du livre : Jean Guichard)"
+  },
+  {
+   "id": "ptp-p101",
+   "page": "52",
+   "kind": "Photographie",
+   "caption": "Chaussée des Pierres-Noires couverte d'écume blanche par gros temps, tempête du 8 février 2014.",
+   "shows": "page non photographiée : légende seule connue (lue p. 50)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-pierres-noires"
+    }
+   ],
+   "credit": "aucun crédit imprimé (photos du livre : Jean Guichard)"
+  },
+  {
+   "id": "ptp-p102",
+   "page": "53",
+   "kind": "Photographie",
+   "caption": "Pierres-Noires dans la tempête du 8 février 2014 ; légende rappelant les hauteurs de houle relevées à la bouée en janvier-février 2014.",
+   "shows": "page non photographiée : légende seule connue (lue p. 50)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-pierres-noires"
+    }
+   ],
+   "credit": "aucun crédit imprimé (photos du livre : Jean Guichard)"
+  },
+  {
+   "id": "ptp-p103",
+   "page": "54-55",
+   "kind": "Photographie",
+   "caption": "Les Pierres-Noires, au sud du chenal du Four (le Four au nord) ; tour en granit de l'Aber-Ildut et kersanton. 13 décembre 2000.",
+   "shows": "tour blanche à partie haute sombre enveloppée par une grosse vague, ciel nuageux percé de lumière, récifs.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-pierres-noires"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-four"
+    }
+   ],
+   "credit": "aucun crédit imprimé (photos du livre : Jean Guichard)"
+  },
+  {
+   "id": "ptp-p104",
+   "page": "57",
+   "kind": "Photographie",
+   "caption": "La Vieille dans la tempête du 8 février 2014, photographiée d'hélicoptère.",
+   "shows": "tour carrée crénelée et lanterne de la Vieille frappée par une énorme vague, mer blanche d'écume.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-vieille"
+    }
+   ],
+   "credit": "aucun crédit imprimé (photos du livre : Jean Guichard)"
+  },
+  {
+   "id": "ptp-p105",
+   "page": "58-59",
+   "kind": "Photographie",
+   "caption": "Le phare de la Vieille et la tourelle de la Plate face à la pointe du Raz, 6 janvier 2014.",
+   "shows": "à gauche la Vieille dans l'écume, à droite la tourelle de la Plate battue par les vagues, au fond la côte de la pointe du Raz.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-vieille"
+    },
+    {
+     "kind": "fiche",
+     "id": "pointe-du-raz"
+    }
+   ],
+   "credit": "aucun crédit imprimé (photos du livre : Jean Guichard)"
+  },
+  {
+   "id": "ptp-p106",
+   "page": "60",
+   "kind": "Photographie",
+   "caption": "La Vieille et la pointe du Raz : le courant forme une « marche d'eau » entre le phare et la côte. 16 avril 1999.",
+   "shows": "page non photographiée : légende seule connue (lue p. 59)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-vieille"
+    },
+    {
+     "kind": "fiche",
+     "id": "pointe-du-raz"
+    }
+   ],
+   "credit": "aucun crédit imprimé (photos du livre : Jean Guichard)"
+  },
+  {
+   "id": "ptp-p107",
+   "page": "61",
+   "kind": "Photographie",
+   "caption": "La Vieille sans son mât de charge Temperley, emporté en mars 2008 ; tempête Joachim, 15 décembre 2011.",
+   "shows": "page non photographiée : légende seule connue (lue p. 59)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-vieille"
+    }
+   ],
+   "credit": "aucun crédit imprimé (photos du livre : Jean Guichard)"
+  },
+  {
+   "id": "ptp-p108",
+   "page": "64-65",
+   "kind": "Photographie",
+   "caption": "Ar-Men, présenté comme le phare le plus mythique d'Iroise. 30 janvier 2003.",
+   "shows": "petite tour isolée sur sa roche, mer sombre et agitée, ciel nuageux traversé de lumière.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-ar-men"
+    }
+   ],
+   "credit": "aucun crédit imprimé (photos du livre : Jean Guichard)"
+  },
+  {
+   "id": "ptp-p109",
+   "page": "66-67 (folio non visible)",
+   "kind": "Photographie",
+   "caption": "Photo préférée d'Ar-Men du photographe : rayon de lumière dans un grain et vague en forme de félin. 30 janvier 2003.",
+   "shows": "tour blanche d'Ar-Men, lanterne et galerie, prise dans une énorme gerbe d'écume ; à droite une crête de vague, ciel sombre.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-ar-men"
+    }
+   ],
+   "credit": "aucun crédit imprimé (photos du livre : Jean Guichard)"
+  },
+  {
+   "id": "ptp-p110",
+   "page": "68",
+   "kind": "Photographie",
+   "caption": "Ar-Men sur son rocher d'environ 100 m², souvent submergé ; tempête Joachim, 15 décembre 2011.",
+   "shows": "page non photographiée : légende seule connue (lue p. 66-67)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-ar-men"
+    }
+   ],
+   "credit": "aucun crédit imprimé (photos du livre : Jean Guichard)"
+  },
+  {
+   "id": "ptp-p111",
+   "page": "69",
+   "kind": "Photographie",
+   "caption": "Filaments d'écume blanche sur fond vert autour d'Ar-Men ; tempête Joachim, 15 décembre 2011.",
+   "shows": "page non photographiée : légende seule connue (lue p. 66-67)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-ar-men"
+    }
+   ],
+   "credit": "aucun crédit imprimé (photos du livre : Jean Guichard)"
+  },
+  {
+   "id": "ptp-p112",
+   "page": "70-71",
+   "kind": "Photographie",
+   "caption": "Ar-Men en photo argentique noir et blanc, 19 mars 2007.",
+   "shows": "page non photographiée : légende seule connue (lue p. 66-67)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-ar-men"
+    }
+   ],
+   "credit": "aucun crédit imprimé (photos du livre : Jean Guichard)"
+  },
+  {
+   "id": "ptp-p113",
+   "page": "73",
+   "kind": "Photographie",
+   "caption": "Le grand phare de Sein de nuit ; son optique avait été démontée avant la destruction de 1944. 1er juin 2015.",
+   "shows": "vue aérienne au crépuscule du haut du phare (lanterne allumée, bandeau « SEIN »), le village et les grèves en arrière-plan.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-sein"
+    },
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "credit": "aucun crédit imprimé (photos du livre : Jean Guichard)"
+  },
+  {
+   "id": "ptp-p114",
+   "page": "74-75",
+   "kind": "Photographie",
+   "caption": "Chaussée de Sein par gros temps : île basse (1,50 m en moyenne) face à des vagues de 20 m. 1er février 2014.",
+   "shows": "page non photographiée : légende seule connue (lue p. 72)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-sein"
+    }
+   ],
+   "credit": "aucun crédit imprimé (photos du livre : Jean Guichard)"
+  },
+  {
+   "id": "ptp-p115",
+   "page": "76-77",
+   "kind": "Photographie",
+   "caption": "Coucher de soleil sur le phare de Sein, à l'ouest de l'île, lors d'une dépression. 19 mars 2007.",
+   "shows": "page non photographiée : légende seule connue (lue p. 72)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-sein"
+    }
+   ],
+   "credit": "aucun crédit imprimé (photos du livre : Jean Guichard)"
+  },
+  {
+   "id": "ptp-p116",
+   "page": "79",
+   "kind": "Photographie",
+   "caption": "Tévennec de nuit : un site austère qui a nourri bien des histoires. 1er juin 2015.",
+   "shows": "maison-phare de Tévennec au loin, feu allumé ; rochers sombres et mer blanche d'écume au premier plan.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-tevennec"
+    }
+   ],
+   "credit": "aucun crédit imprimé (photos du livre : Jean Guichard)"
+  },
+  {
+   "id": "ptp-p117",
+   "page": "80-81",
+   "kind": "Photographie",
+   "caption": "Tévennec, maison-phare voulue par Léonce Reynaud ; un seul gardien, deux à trois retours à terre par an. 1er février 2014.",
+   "shows": "page non photographiée : légende seule connue (lue p. 78)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-tevennec"
+    }
+   ],
+   "credit": "aucun crédit imprimé (photos du livre : Jean Guichard)"
+  },
+  {
+   "id": "ptp-p118",
+   "page": "82-83",
+   "kind": "Photographie",
+   "caption": "Tévennec dans la tempête du 25 janvier 2001 ; record de démissions et fin du gardiennage en 1910.",
+   "shows": "page non photographiée : légende seule connue (lue p. 78)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-tevennec"
+    }
+   ],
+   "credit": "aucun crédit imprimé (photos du livre : Jean Guichard)"
+  },
+  {
+   "id": "ptp-p119",
+   "page": "84-85 (probable)",
+   "kind": "Photographie",
+   "caption": "Tévennec, surnommé « Enfer » puis « lieu maudit », soupçonné d'abriter des fantômes. 24 janvier 2001.",
+   "shows": "ciel d'orage percé de lumière, mer agitée ; en contre-jour, la tourelle et la maison carrée sur le rocher battu par les vagues.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-tevennec"
+    }
+   ],
+   "credit": "aucun crédit imprimé (photos du livre : Jean Guichard)"
+  },
+  {
+   "id": "ptp-p120",
+   "page": "87",
+   "kind": "Photographie",
+   "caption": "Phare de l'île Vierge, classé monument historique le 23 mai 2011. 28 février 2001.",
+   "shows": "la grande tour de 1902 et, devant, l'ancienne tour carrée de 1845 ; mer déchaînée, gerbe d'écume, rayons de soleil.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-ile-vierge"
+    }
+   ],
+   "credit": "aucun crédit imprimé (photos du livre : Jean Guichard)"
+  },
+  {
+   "id": "ptp-p121",
+   "page": "88-89",
+   "kind": "Photographie",
+   "caption": "Les deux phares de l'île Vierge ; souvenir des moutons, de la chienne Vickye et du gardien Jean Malgorn. 30 janvier 2003.",
+   "shows": "les deux tours au loin sur l'île, mer très agitée, rochers et gerbes d'écume, ciel nuageux.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-ile-vierge"
+    }
+   ],
+   "credit": "aucun crédit imprimé (photos du livre : Jean Guichard)"
+  },
+  {
+   "id": "ptp-p122",
+   "page": "90",
+   "kind": "Plan",
+   "caption": "Plan aquarellé du phare des Triagoz, avec un croquis du rocher par Dujardin, 1862.",
+   "shows": "plan ancien titré « PHARE DES TRIAGOZ » : coupe ou élévation de la tour et plan du rocher vu de dessus.",
+   "dests": [
+    {
+     "kind": "bretagne"
+    }
+   ],
+   "credit": "aucun crédit imprimé"
+  },
+  {
+   "id": "ptp-p123",
+   "page": "91",
+   "kind": "Photographie",
+   "caption": "Les Triagoz, phare en granit rose à échauguette, électrifié en 1981. 10 novembre 1998.",
+   "shows": "tour carrée à échauguette sur son rocher au loin ; mer agitée, rochers et gerbe d'écume au premier plan.",
+   "dests": [
+    {
+     "kind": "bretagne"
+    }
+   ],
+   "credit": "aucun crédit imprimé (photos du livre : Jean Guichard)"
+  },
+  {
+   "id": "ptp-p124",
+   "page": "table des matières",
+   "kind": "Photographie",
+   "caption": "La Teignouse, près de laquelle le cuirassé France a fait naufrage le 23 août 1922. 2 janvier 2003.",
+   "shows": "tour ronde blanche sur soubassement cylindrique, longues vagues déferlantes.",
+   "dests": [
+    {
+     "kind": "bretagne"
+    }
+   ],
+   "credit": "aucun crédit imprimé (photos du livre : Jean Guichard)"
+  },
+  {
+   "id": "ptp-p125",
+   "page": "4e de couverture",
+   "kind": "Photographie",
+   "caption": "sans légende (phare non nommé).",
+   "shows": "tour de phare en mer vue d'avion, enveloppée par une énorme vague.",
+   "dests": [
+    {
+     "kind": "bretagne"
+    }
+   ],
+   "credit": "aucun crédit imprimé (photos du livre : Jean Guichard)"
+  },
+  {
+   "id": "ptp-p126",
+   "page": "1re de couverture",
+   "kind": "Photographie",
+   "caption": "sans légende (phare non nommé).",
+   "shows": "haut d'une tour de phare en maçonnerie (fût octogonal à fenêtres, galerie à garde-corps) dans une énorme gerbe ; une silhouette se tient à la porte de la galerie.",
+   "dests": [
+    {
+     "kind": "bretagne"
+    }
+   ],
+   "credit": "aucun crédit imprimé (photos du livre : Jean Guichard)"
+  }
+ ]
+}

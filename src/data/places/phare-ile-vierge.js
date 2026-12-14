@@ -79,6 +79,18 @@ export default {
         "Les maçons paient huit francs par mois pour faire tremper leur soupe à la cantine trois fois par jour. Les manœuvres, eux, gagnent entre 2 et 2,50 francs et apportent leurs provisions.",
       ],
     },
+    {
+      id: 'anecdotes-phares-en-tempete',
+      nav: 'Anecdotes',
+      title: 'Anecdotes',
+      anecdotes: [
+        { title: "Un projet jugé trop austère", text: "Le premier projet de l'ingénieur Considère, en 1896, limite la pierre de taille au strict nécessaire. En novembre 1896, le directeur du service des Phares lui reproche cette austérité. L'ingénieur de Quimper revoit sa copie, sans doute en pensant au phare d'Eckmühl, alors presque achevé, et présente un nouveau plan le 8 janvier 1897." },
+        { title: "De l'opaline contre l'humidité", text: "Le 30 novembre 1900, la Compagnie de Saint-Gobain reçoit la commande de 900 m² de plaques d'opaline pour tapisser l'intérieur de la tour et les embrasures des fenêtres. Ce n'est pas qu'une décoration : l'opaline, déjà posée aux phares de la Canche et d'Eckmühl, était alors le meilleur moyen d'éviter la condensation et d'assainir les tours." },
+        { title: "Le père, puis le fils", text: "Le chantier du grand phare est confié le 24 avril 1897 à Gustave Corre, entrepreneur à Brest. Il meurt le 13 mars 1900, avant la fin des travaux. Son fils Adolphe prend la suite et achève la tour, allumée le 1er mars 1902." },
+        { title: "Un premier phare trop faible", text: "La première tour est bâtie de 1842 à 1845 par l'entreprise Brian et fils, d'Ancenis. Dès 1863, après l'allumage du Créac'h à Ouessant, sa portée de 18 milles paraît insuffisante. En 1896, on demande de placer le feu à environ 75 mètres au-dessus des plus hautes mers : l'ancienne tour, trop basse et trop étroite, ne peut pas porter une nouvelle lanterne." },
+        { title: "Vickye, la chienne du phare", text: "Du temps des gardiens, l'île Vierge avait ses moutons et même une chienne du phare, Vickye. Le photographe Jean Guichard dit ne connaître qu'un autre « chien-gardien » : Castor, au phare des Sept-Îles. En 1989, il photographie Vickye avec le gardien Jean Malgorn, nommé à l'île Vierge en 1976, dans l'escalier tapissé d'opaline." },
+      ],
+    },
   ],
   timeline: [
     { year: '1845', text: 'Allumage du premier phare, le 15 août.' },
@@ -91,6 +103,8 @@ export default {
     { icon: 'route', title: 'Accès', text: "En bateau depuis la côte de Plouguerneau, ou à pied lors des grandes marées." },
     { icon: 'hike', title: 'Visite', text: "Le grand phare se visite ; l'ancienne maison des gardiens est devenue un écogîte." },
   ],
-  sources: [{ label: "Wikipédia : Phare de l'île Vierge", url: "https://fr.wikipedia.org/wiki/Phare_de_l%27%C3%AEle_Vierge" }],
+  sources: [{ label: "Wikipédia : Phare de l'île Vierge", url: "https://fr.wikipedia.org/wiki/Phare_de_l%27%C3%AEle_Vierge" },
+    { label: "Jean Guichard et Jean-Christophe Fichou, Phares en tempête, Éditions Ouest-France, 2026, p. 86 ; p. 87 ; p. 88" },
+    { label: "André Nicolas, « Jean Malgorn », plouguerneau.net (2015, révisé en 2021)", url: "https://plouguerneau.net/wp-content/uploads/2022/02/20211122_Jean-Malgorn-1.pdf" }],
   pois: [],
 };

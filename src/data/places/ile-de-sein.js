@@ -136,6 +136,7 @@ export default {
         { title: "La coiffe noire", text: "Vers 1880, une épidémie de choléra frappe l'île. Avant, les coiffes des Sénanes étaient blanches. Après l'épidémie, la coiffe de deuil, noire, devient la coiffe de tous les jours." },
         { title: "Une église portée sur la tête", text: "L'église de l'île est bâtie de 1898 à 1901. Une inscription en breton y rappelle que « les hommes ont extrait la pierre de la grève et les femmes l'ont transportée sur leur tête jusqu'ici »." },
         { title: "Une musaraigne qui n'existe qu'ici", text: "Une sous-espèce de musaraigne ne vit que sur l'île : la crocidure de l'île de Sein (Crocidura suaveolens enez-sizunensis)." },
+        { title: "Réfugiés sur les toits", text: "L'île de Sein ne s'élève en moyenne qu'à 1,50 mètre au-dessus de la mer, et des vagues de 20 mètres se forment parfois tout près. Au XIXe siècle, pendant certaines tempêtes, les Sénans ont dû se réfugier sur leurs toits." },
       ],
     },
   ],
@@ -394,6 +395,7 @@ export default {
     { label: "Archives du Finistère, Aff mar à la Une ! : l'écloserie à homards de l'Île-de-Sein", url: "https://archives.finistere.fr/decouvrir/expositions-virtuelles/aff-mar-la-une/lecloserie-homards-de-lile-de-sein" },
     { label: "Wikipédia : Raz de Sein", url: "https://fr.wikipedia.org/wiki/Raz_de_Sein" },
     { label: "Lucien Boulain : Souvenirs de la Basse Cornouaille, livraison 1, Cap-Sizun, d'Audierne au Bec du Raz (1895), Wikisource", url: "https://fr.wikisource.org/wiki/Souvenirs_de_la_Basse_Cornouaille/Livraison_1/Cap-Sizun._%E2%80%94_d%E2%80%99Audierne_au_Bec_du_Raz" },
+    { label: "Jean Guichard et Jean-Christophe Fichou, Phares en tempête, Éditions Ouest-France, 2026, p. 74-75" },
   ],
   pois: [],
 };

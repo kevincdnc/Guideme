@@ -63,6 +63,18 @@ export default {
         "La nouvelle lanterne est remise en place en juillet 2018. Les travaux ont coûté 0,4 million d'euros.",
       ],
     },
+    {
+      id: 'anecdotes-phares-en-tempete',
+      nav: 'Anecdotes',
+      title: 'Anecdotes',
+      anecdotes: [
+        { title: "D'abord sur le Diamant", text: "Le phare ne devait pas se dresser là où il est. En 1866, un premier chantier commence sur la roche du Diamant. Mais l'écueil est trop bas sur l'eau et trop petit pour porter une tour. Le 29 juin 1867, une décision transfère le phare sur la roche voisine de la Grande-Pierre." },
+        { title: "« Il faut faire lourd »", text: "Pour cette tour en pleine chaussée de récifs, les ingénieurs abandonnent la base évasée alors en usage. Leur mot d'ordre : « Il faut faire lourd ». Le diamètre de la base et le volume de maçonnerie atteignent presque le double des normes de l'époque. Aucun entrepreneur n'aurait accepté le chantier : l'administration le mène elle-même, en régie." },
+        { title: "Peint en blanc pour être vu", text: "En août 1924, on trouve que la tour des Pierres-Noires se voit mal depuis la mer. Elle est donc peinte en blanc. Son jumeau, le phare du Four, garde au contraire la couleur de sa pierre." },
+        { title: "Les trois premiers gardiens", text: "Le 1er mai 1872, le premier feu des Pierres-Noires s'allume : un éclat rouge toutes les dix secondes. Trois gardiens sont nommés pour le servir : Nicolas Kerfriden, Jules Connan et Étienne Wimmel." },
+        { title: "Des vagues de plus de 18 mètres", text: "La bouée de mesure des Pierres-Noires enregistre la houle au large du phare. Selon les relevés cités par le livre, elle a mesuré 16,70 mètres le 6 janvier 2014, puis 18,90 mètres le 5 février 2014, pendant la tempête Petra, avec des vagues isolées jusqu'à 23 mètres." },
+      ],
+    },
   ],
   timeline: [
     { year: '1867', text: 'Début du chantier.' },
@@ -78,6 +90,7 @@ export default {
     { icon: 'warn', title: 'Phare en mer', text: 'Inaccessible au public.' },
     { icon: 'hike', title: "Où l'apercevoir", text: 'Depuis la pointe Saint-Mathieu et la côte du Conquet.' },
   ],
-  sources: [{ label: 'Wikipédia : Phare des Pierres Noires', url: 'https://fr.wikipedia.org/wiki/Phare_des_Pierres_Noires' }],
+  sources: [{ label: 'Wikipédia : Phare des Pierres Noires', url: 'https://fr.wikipedia.org/wiki/Phare_des_Pierres_Noires' },
+    { label: "Jean Guichard et Jean-Christophe Fichou, Phares en tempête, Éditions Ouest-France, 2026, p. 50 ; p. 53" }],
   pois: [],
 };

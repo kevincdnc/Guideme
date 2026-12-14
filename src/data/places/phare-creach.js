@@ -87,7 +87,11 @@ export default {
         {
           title: "« Qui voit Ouessant voit son sang »",
           text: "En 1899, Paul Gruyer ouvre son reportage sur Ouessant, « l'île de l'épouvante », par un proverbe breton : « Qui voit Belle-Île voit son île, Qui voit Groix voit sa joie, Qui voit Ouessant voit son sang. » Il cite plus loin Chateaubriand, pris dans une tempête au large de l'île à son retour d'Amérique, en 1791-1792 : « Les matelots bretons ont ce proverbe »."
-        }
+        },
+        { title: "Une tour en moellons bruts", text: "Ouessant n'a ni carrière de pierre de taille ni matériaux de construction. Le chantier du Créac'h, approuvé par la commission des Phares en décembre 1856, utilise donc surtout des moellons bruts. La pierre de taille est gardée pour le socle, la porte, l'encorbellement de la lanterne et les décors. L'entreprise brestoise Tritschler mène les travaux sans incident majeur." },
+        { title: "Une trompette contre la brume", text: "La brume cache souvent le faisceau du Créac'h. En 1867, quatre ans après l'allumage, une trompette à air comprimé est installée à la pointe de Pern pour avertir les navires par le son." },
+        { title: "Le Créac'h, centrale électrique de Nividic", text: "Le phare de Nividic, à 900 mètres de la pointe de Pern, devait recevoir son électricité de la centrale du Créac'h. Un câble sous-marin est jugé trop cher et trop fragile. On tend donc une ligne aérienne au-dessus de la mer, portée par deux pylônes en béton sur les roches de Kerzu et de Concu. Elle porte aussi un petit téléphérique pour les agents d'entretien, utilisé de 1936 à 1939. Sans entretien pendant la guerre, les câbles se rompent en 1943. On voit encore les deux pylônes depuis la pointe de Pern." },
+        { title: "Un compositeur contre le câble", text: "Le 4 septembre 1928, le compositeur Charles Tournemire, professeur au Conservatoire de Paris et « humble propriétaire en Ouessant », écrit à l'ingénieur en chef du Finistère. Il demande que la ligne électrique entre le Créac'h et le phare de Nividic soit enterrée, pour préserver la beauté des rochers du Créac'h. Le syndicat d'initiative et le Touring-Club de France le soutiennent. Le câble aérien, long de plus d'un kilomètre, est pourtant construit." }
       ]
     },
   ],
@@ -112,7 +116,9 @@ export default {
     {
       label: "Paul Gruyer, « Ouessant », Le Tour du monde, 1899, p. 289 et 294 (Wikisource)",
       url: "https://fr.wikisource.org/wiki/OUESSANT"
-    }
+    },
+    { label: "Jean Guichard et Jean-Christophe Fichou, Phares en tempête, Éditions Ouest-France, 2026, p. 26 ; p. 22 et 23" },
+    { label: "Wikipédia : Phare de Nividic", url: "https://fr.wikipedia.org/wiki/Phare_de_Nividic" }
   ],
   pois: [],
 };

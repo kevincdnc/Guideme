@@ -110,6 +110,8 @@ export default {
         { title: "Un pétrolier sur le rocher", text: "Le 25 octobre 1957, l'Élorn, ancien pétrolier des Forces navales françaises libres, talonne le rocher du phare. Il est remorqué en urgence à Brest, mais sa brèche est trop grande : on renonce à le réparer." },
         { title: "Un roman et un film", text: "Anatole Le Braz situe son roman Le Gardien du feu (1900) sur le rocher de Gorlebella et au phare de la Vieille. En 1992, le documentaire Les Gardiens du feu suit deux gardiens, quand le feu marche encore au pétrole." },
         { title: "Au pétrole jusqu'en 1995", text: "Le feu brûle de l'huile minérale à partir de 1887, puis de la vapeur de pétrole à partir de 1898. Il fonctionne ainsi jusqu'au début de 1995. Les groupes électrogènes servent seulement à la vie des gardiens. Deux vedettes des Phares et Balises, la Blodwen et la Velléda, viennent les ravitailler." },
+        { title: "Les deux Corses de la Vieille", text: "Les deux gardiens mutilés de 1926, Mandolini et Ferraci, étaient corses et anciens combattants de la Grande Guerre. En poste de décembre 1925 à février 1926, ils ne pouvaient pas quitter la tour par leurs propres moyens. La presse parisienne s'empare de l'affaire et accuse le ministre des Travaux publics d'avoir laissé monter deux mutilés au phare. Puis l'affaire retombe, et on oublie peu à peu « les deux compères corses de la Vieille »." },
+        { title: "Le chantier reporté à cause d'Ar-Men", text: "Le 14 janvier 1873, la commission des Phares confirme qu'il faut attendre : les difficultés de la Vieille sont exceptionnelles, et le chantier comparable d'Ar-Men est déjà en cours. Le projet n'est repris qu'après l'allumage d'Ar-Men, en février 1881." },
       ],
     },
   ],
@@ -139,6 +141,7 @@ export default {
     { label: "Archives du Finistère, exposition Phares et balises : la Vieille", url: "https://archives.finistere.fr/histoires-animees/expositions-numeriques/phares-et-balises/la-vieille" },
     { label: "Wikipédia : Plogoff", url: "https://fr.wikipedia.org/wiki/Plogoff" },
     { label: "Wikipédia : Raz de Sein", url: "https://fr.wikipedia.org/wiki/Raz_de_Sein" },
+    { label: "Jean Guichard et Jean-Christophe Fichou, Phares en tempête, Éditions Ouest-France, 2026, p. 56" },
   ],
   pois: [],
 };

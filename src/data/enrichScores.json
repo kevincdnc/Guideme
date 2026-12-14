@@ -16,8 +16,8 @@
  },
  "ile-de-sein": {
   "part": 63,
-  "nouveaux": 146,
-  "total": 232
+  "nouveaux": 147,
+  "total": 234
  },
  "audierne": {
   "part": 48,
@@ -75,34 +75,34 @@
   "total": 89
  },
  "phare-tevennec": {
-  "part": 34,
+  "part": 33,
   "nouveaux": 28,
-  "total": 83
+  "total": 86
  },
  "phare-vieille": {
-  "part": 40,
-  "nouveaux": 36,
-  "total": 89
+  "part": 43,
+  "nouveaux": 40,
+  "total": 94
  },
  "phare-sein": {
-  "part": 82,
-  "nouveaux": 50,
-  "total": 61
+  "part": 84,
+  "nouveaux": 59,
+  "total": 70
  },
  "phare-kereon": {
-  "part": 42,
-  "nouveaux": 13,
-  "total": 31
+  "part": 56,
+  "nouveaux": 24,
+  "total": 43
  },
  "phare-jument": {
-  "part": 44,
-  "nouveaux": 20,
-  "total": 45
+  "part": 50,
+  "nouveaux": 29,
+  "total": 58
  },
  "phare-creach": {
-  "part": 46,
-  "nouveaux": 27,
-  "total": 59
+  "part": 52,
+  "nouveaux": 38,
+  "total": 73
  },
  "phare-stiff": {
   "part": 46,
@@ -110,24 +110,24 @@
   "total": 39
  },
  "phare-four": {
-  "part": 29,
-  "nouveaux": 10,
-  "total": 35
+  "part": 42,
+  "nouveaux": 20,
+  "total": 48
  },
  "phare-pierres-noires": {
-  "part": 44,
-  "nouveaux": 15,
-  "total": 34
+  "part": 58,
+  "nouveaux": 28,
+  "total": 48
  },
  "phare-ile-vierge": {
-  "part": 36,
-  "nouveaux": 14,
-  "total": 39
+  "part": 51,
+  "nouveaux": 32,
+  "total": 63
  },
  "phare-saint-mathieu": {
-  "part": 51,
-  "nouveaux": 23,
-  "total": 45
+  "part": 55,
+  "nouveaux": 27,
+  "total": 49
  },
  "phare-petit-minou": {
   "part": 38,
