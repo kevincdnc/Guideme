@@ -5,6 +5,8 @@
 import biet2020 from './biet-2020.json';
 import ptp2026 from './ptp-2026.json';
 import qda2012 from './qda-2012.json';
+import dnz2000 from './dnz-2000.json';
+import gou2001 from './gou-2001.json';
 
 export const DOCUMENTS = [
   {
@@ -88,9 +90,65 @@ export const DOCUMENTS = [
       ],
     },
   },
+  {
+    id: 'dnz-2000',
+    type: 'Livre',
+    title: 'Douarnenez de 1800 à nos jours',
+    author: 'Jean-Michel Le Boulanger (préface de Paul Claval, postface de Michel Mazéas)',
+    publisher: 'Presses universitaires de Rennes, coll. « Histoire »',
+    year: 2000,
+    pages: 511,
+    isbn: '978-2-86847-515-2',
+    url: 'https://books.openedition.org/pur/11283',
+    scanned: '2026-12-14',
+    status: 'Lu',
+    missing: "Livre complet, lu en ligne en accès libre (OpenEdition Books). Pas de numéros de page imprimés : la référence est le chapitre et le paragraphe (§)",
+    iconography: 'Cartes et tableaux de l\'auteur ; illustrations « tous droits réservés » (non reprises)',
+    summary: "La thèse de géographie historique d'un historien douarneniste sur l'identité de sa ville, de 1800 à 2000 : naissance et âge d'or des conserveries, Douarnenez ville industrielle, grande crise de la sardine, grèves (1905, 1924-1925) et « ville rouge », port de pêche et ses crises (guerre de la bolinche, langoustiers « mauritaniens », Comité de survie de 1993), déclin démographique, puis l'image de la ville chez les écrivains et les peintres et la naissance du Port-Musée. Texte universitaire très documenté (archives, presse, témoins).",
+    rating: {
+      score: 4,
+      verdict: "Une mine pour Douarnenez et ses quartiers : histoire sociale sourcée, des dizaines d'anecdotes prêtes, mais presque tout pour une seule ville.",
+      criteria: [
+        ['Faits neufs pour nos fiches', "482 infos neuves sur 534 (36 déjà sur nos fiches), surtout pour Douarnenez, le Port-Musée, l'île Tristan et le Plomarc'h"],
+        ['Publié sur le site', "Rien encore : 186 idées rédigées en réserve (173 anecdotes, 13 points à vérifier), à trier"],
+        ['Matière pour de nouvelles fiches', "Bonne : Tréboul (gare, communaux, station balnéaire), Ploaré, Pouldavid"],
+        ['Fiabilité', "Très bonne : thèse universitaire fondée sur les archives ; 16 écarts avec nos fiches notés (grève de 1924, usine Pereire, conserverie de 1853…)"],
+        ['Images utilisables', "Aucune : illustrations sous droits"],
+      ],
+    },
+    novelty: "Beaucoup de matière neuve et sourcée sur Douarnenez : la sardine et les conserveurs (Pereire, Chancerelle, Béziers), les grèves de 1905 et 1924-1925 avec leurs personnages, la carrière de l'île Tristan arrêtée en 1938, le grand port refusé en 1927, la guerre de la bolinche (1951-1958), la crise du Port-Musée. 186 idées en réserve, dont des points à vérifier qui contredisent nos fiches. Le livre se lit gratuitement en ligne.",
+  },
+  {
+    id: 'gou-2001',
+    type: 'Livre',
+    title: 'Goulien, commune bretonne du cap Sizun. Entre XIXe siècle et IIIe millénaire',
+    author: 'Christian Pelras',
+    publisher: 'Presses universitaires de Rennes, coll. « Mémoire commune »',
+    year: 2001,
+    pages: 486,
+    isbn: '978-2-86847-649-4',
+    url: 'https://books.openedition.org/pur/44283',
+    scanned: '2026-12-14',
+    status: 'Lu',
+    missing: "Livre complet, lu en ligne en accès libre (OpenEdition Books). Pas de numéros de page imprimés : la référence est le chapitre et le paragraphe (§)",
+    iconography: 'Cartes, plans et photos de l\'auteur ; illustrations « tous droits réservés » (non reprises)',
+    summary: "La thèse d'ethnologie d'un chercheur du Musée de l'Homme installé à Goulien en 1962-1964 (dans le cadre des grandes enquêtes de Plozévet), rééditée avec son enquête de retour en l'an 2000. Première partie (la commune vers 1963) : le pays et les hommes, l'agriculture, le goémon et la pêche, la maison et la vie quotidienne, les traditions, croyances et légendes, la société. Deuxième partie : ce qui a changé en quarante ans (remembrement, fin des petites fermes, éoliennes, langue bretonne, religion, Plogoff 1980).",
+    rating: {
+      score: 3,
+      verdict: "Exceptionnel sur la vie d'autrefois et les croyances du Cap Sizun, mais centré sur une commune qui n'a pas encore de fiche.",
+      criteria: [
+        ['Faits neufs pour nos fiches', "616 infos neuves sur 623, mais 546 concernent Goulien (sans fiche) ; le reste pour la réserve du Cap Sizun, Audierne, Pont-Croix, la pointe du Raz"],
+        ['Publié sur le site', "Rien encore : 47 idées en réserve, dont 2 légendes (la sirène de Michel Goudédranche, l'enterrement fantôme de la route de Pont-Croix)"],
+        ['Matière pour de nouvelles fiches', "Très forte : de quoi écrire une fiche Goulien complète (chapelle de Lannourec, pardon et cloche de saint Goulven, moitiés du village), et des pistes pour Cléden, Primelin (saint Tugen), Beuzec"],
+        ['Fiabilité', "Très bonne : enquête de terrain d'un ethnologue ; les récits d'habitants sont des témoignages (marqués « tradition » ou « à vérifier »)"],
+        ['Images utilisables', "Aucune : illustrations sous droits"],
+      ],
+    },
+    novelty: "Une plongée rare dans le Cap Sizun des années 1960 : lits clos et drustilh, farz et four à pain, louée des domestiques à Pont-Croix, remembrement, goémon, inventaires de 1906, combats d'août 1944, sorciers et guérisseuses, Ankou, feux de la Saint-Jean, puis Plogoff 1980 vu de Goulien. Une contradiction avec nos fiches : Kastell ar Roc'h, camp de l'âge du fer pour Pelras. Le livre se lit gratuitement en ligne.",
+  },
 ];
 
-export const DATA = { 'biet-2020': biet2020, 'ptp-2026': ptp2026, 'qda-2012': qda2012 };
+export const DATA = { 'biet-2020': biet2020, 'ptp-2026': ptp2026, 'qda-2012': qda2012, 'dnz-2000': dnz2000, 'gou-2001': gou2001 };
 
 // Pays traditionnel d'une commune sans fiche (pour ranger les lieux à créer). Absent : « Autres pays ».
 export const COMMUNE_PAYS = {
@@ -101,6 +159,8 @@ export const COMMUNE_PAYS = {
   Sibiril: 'haut-leon', Taulé: 'haut-leon', Landivisiau: 'haut-leon',
   Crozon: 'crozon', 'Camaret-sur-Mer': 'crozon', Landévennec: 'crozon', Roscanvel: 'crozon',
   Loctudy: 'pays-bigouden', 'Le Guilvinec': 'pays-bigouden', Concarneau: 'aven', 'Île-Tudy': 'pays-bigouden', Plozévet: 'pays-bigouden',
+  Goulien: 'cap-sizun', 'Cléden-Cap-Sizun': 'cap-sizun', 'Beuzec-Cap-Sizun': 'cap-sizun', Primelin: 'cap-sizun', Esquibien: 'cap-sizun', Plogoff: 'cap-sizun', Plouhinec: 'cap-sizun', 'Confort-Meilars': 'cap-sizun', Audierne: 'cap-sizun',
+  Douarnenez: 'penn-sardin', Pouldergat: 'penn-sardin',
   Quimper: 'glazik', 'Quimper (Ergué-Armel)': 'glazik', Plomelin: 'glazik', 'Ergué-Gabéric': 'glazik', Coray: 'glazik', Plogonnec: 'glazik', 'Plonévez-Porzay': 'glazik',
   Névez: 'aven', 'Riec-sur-Bélon': 'aven', Bannalec: 'aven', Trégunc: 'aven', Quimperlé: 'aven',
   Huelgoat: 'poher', Brasparts: 'poher', 'Saint-Rivoal': 'poher', 'Saint-Goazec': 'poher', Pleyben: 'poher', 'Carhaix-Plouguer': 'poher',

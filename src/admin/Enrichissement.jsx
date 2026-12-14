@@ -107,7 +107,7 @@ function InfoRow({ info, ctx, showDoc }) {
         {info.dests.map((d) => <DestChip key={keyOf(d) + (d.name || '')} d={d} />)}
         {info.flag === 'doute' && <span className="en-flag en-flag--doute">À vérifier</span>}
         {info.flag === 'tradition' && <span className="en-flag">Tradition</span>}
-        <span className="en-page">{showDoc && `${short(docOf(info.doc))} · `}{info.page ? `p. ${info.page}` : ''}</span>
+        <span className="en-page">{showDoc && `${short(docOf(info.doc))} · `}{info.page ? (/^\d/.test(info.page) ? `p. ${info.page}` : info.page) : ''}</span>
       </div>
       <p><Rich text={info.text} /></p>
       {info.note && <small><Rich text={info.note} /></small>}
@@ -142,12 +142,12 @@ function PhotoCard({ p, showDoc }) {
   return (
     <article className="en-ph">
       <div className="en-ph-img">
-        <span>{p.page && !/^[A-Z]/.test(p.page) ? `p. ${p.page}` : p.page}</span>
-        <em>{card ? 'Carte postale' : 'Photographie'}{p.publisher ? ` · ${p.publisher.replace(/\s*\(.*$/, '')}` : ''}</em>
+        <span>{p.page && /^\d/.test(p.page) ? `p. ${p.page}` : p.page}</span>
+        <em>{card ? 'Carte postale' : p.kind || 'Photographie'}{p.publisher ? ` · ${p.publisher.replace(/\s*\(.*$/, '')}` : ''}</em>
       </div>
       <b title={p.caption}>{title}</b>
       <p>{p.shows}</p>
-      <span className="en-rights" title={card ? 'Carte ancienne : retrouver un original (Commons, Gallica, Cartolis) plutôt que le scan du livre' : undefined}><i className={`st-dot ${card ? 'st-dot--ok' : 'st-dot--wait'}`} />{card ? 'Domaine public probable' : 'Droits à identifier'}</span>
+      <span className="en-rights" title={card ? 'Carte ancienne : retrouver un original (Commons, Gallica, Cartolis) plutôt que le scan du livre' : undefined}><i className={`st-dot ${card ? 'st-dot--ok' : 'st-dot--wait'}`} />{card ? 'Domaine public probable' : p.rights || 'Droits à identifier'}</span>
       {(target || p.section) && <p className="en-ph-for">Pour : {p.section || target}</p>}
       <p className="en-ph-links">
         {showDoc && <span>{short(docOf(p.doc))}</span>}
@@ -261,7 +261,7 @@ function Book({ doc, corpus, ctx }) {
         <Cover doc={doc} big />
         <div>
           <h1>{doc.title}</h1>
-          <p className="en-meta">{doc.author} · {doc.publisher} · {doc.year} · {doc.pages} pages · ISBN {doc.isbn}</p>
+          <p className="en-meta">{doc.author} · {doc.publisher} · {doc.year} · {doc.pages} pages · ISBN {doc.isbn}{doc.url && <> · <a href={doc.url} target="_blank" rel="noreferrer">Lire en ligne</a></>}</p>
           <p className="en-meta">Images : {doc.iconography}{doc.missing ? ` · ${doc.missing}` : ''}</p>
           <p className="en-sum"><b>Résumé. </b>{doc.summary}</p>
           <p className="en-new"><b>Ce qu'il apporte de neuf : </b>{doc.novelty}</p>

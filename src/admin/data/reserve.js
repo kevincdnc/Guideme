@@ -751,5 +751,4209 @@ export default [
       }
     ],
     "origin": "Livre « Quimper d'antan » (Biet, 2012), p. 93"
+  },
+  {
+    "id": "dnz-ile-tristan-tutuarn",
+    "place": "ile-tristan",
+    "info": "dnz-i1001",
+    "type": "anecdote",
+    "title": "Tristan, un nom plus ancien qu'on ne croit ?",
+    "item": {
+      "title": "Tristan, un nom plus ancien qu'on ne croit ?",
+      "text": "Les textes médiévaux appellent l'île « Saint-Tutuarn », de sa première mention en 1118 jusqu'au milieu du XIVe siècle. Tutuarn serait une forme de Tugdual, un saint très connu en Bretagne. Pour l'historien Bernard Tanguy, ce nom est « bel et bien factice » : des gens d'Église l'auraient imposé, mais il ne serait jamais entré dans la langue populaire. Le retour de Tristan au XIVe siècle ne serait alors que la réapparition du nom que les habitants employaient depuis toujours. C'est l'interprétation d'un historien, pas un fait établi par les textes."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Introduction : en visitant Douarnenez",
+        "url": "https://books.openedition.org/pur/11289"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), Introduction, § 155"
+  },
+  {
+    "id": "dnz-douarnenez-leones",
+    "place": "douarnenez",
+    "info": "dnz-i1002",
+    "type": "anecdote",
+    "title": "Douarnenez s'appelait-elle Leones ?",
+    "item": {
+      "title": "Douarnenez s'appelait-elle Leones ?",
+      "text": "Dans le Roman de Tristan, le héros vient d'un pays appelé Loonois ou Leones, que des générations de chercheurs n'ont pas su situer. Pour l'historien Bernard Tanguy, ce Leones serait Legionense, un important centre romain, situé exactement à l'emplacement de Douarnenez. Il s'appuie sur les cartes d'un géographe arabe du XIIe siècle, Idrisi. Dans ce cas, inutile de chercher une autre explication au nom de l'île Tristan. La même idée éclairerait la légende d'Ys : en Cornouaille britannique, la ville engloutie s'appelle Lionesse. La disparition du centre romain et de son nom aurait nourri le mythe, avec deux appuis bien visibles : la baie, qui ressemble à une vaste plaine effondrée entre deux caps, et les grands murs de pierre des Plomarc'h, face à la mer, qu'on a pu prendre pour les restes d'une ville disparue. Jean-Michel Le Boulanger présente cette thèse comme celle de Tanguy, sans l'affirmer : « peut-être Douarnenez s'appelait-elle effectivement Leones »."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Introduction : en visitant Douarnenez",
+        "url": "https://books.openedition.org/pur/11289"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), Introduction, § 157-158 et 161"
+  },
+  {
+    "id": "dnz-douarnenez-sacre-coeur",
+    "place": "douarnenez",
+    "info": "dnz-i1014",
+    "type": "note",
+    "title": "À vérifier : l'église du Sacré-Cœur, 1877 ou 1940 ?",
+    "item": {
+      "title": "À vérifier : l'église du Sacré-Cœur, 1877 ou 1940 ?",
+      "text": "Le livre raconte que les industriels font bâtir une église plus grande que celle de Ploaré et que Douarnenez devient paroisse en 1875, avec un curé de rang supérieur (titre curial). Plus loin, il décrit l'église paroissiale du Sacré-Cœur comme « achevée en 1940 ». La fiche donne la consécration de l'église en 1877. Les deux dates peuvent correspondre à deux étapes (consécration, puis achèvement) : à vérifier avant de modifier la fiche."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Introduction : en visitant Douarnenez",
+        "url": "https://books.openedition.org/pur/11289"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), Introduction, § 75 et 178"
+  },
+  {
+    "id": "dnz-douarnenez-bolinche",
+    "place": "douarnenez",
+    "info": "dnz-i1020",
+    "type": "anecdote",
+    "title": "La guerre de la bolinche, en 1958",
+    "item": {
+      "title": "La guerre de la bolinche, en 1958",
+      "text": "La bolinche est une senne, une grande poche de filet qui encercle les bancs de sardines. Au XXe siècle, tous les ports la adoptent, du Pays basque à la pointe bretonne, sauf Douarnenez : dans la baie, une réglementation particulière l'interdit, et l'on y garde le vieux filet droit, le filet bleu des ancêtres. Les Douarnenistes utilisent pourtant la bolinche dans d'autres ports. En 1958, de jeunes marins bigoudens et audiernais, lassés de ces pratiques jugées peu rémunératrices, entrent dans la baie avec leurs bolinches et y pêchent. Une bataille navale éclate, à coups de tangons (espars) et de mâts cassés. Les Douarnenistes ont serré leurs bateaux à l'entrée du port, reliés par des bouts et des filins, pour barrer le passage. Rien n'y fait : à la force de leurs moteurs, les Bigoudens et les Audiernais rompent le barrage et accostent dans un grand tumulte, où s'invite la haine. Toutes les sardines du jour sont renvoyées à la mer. L'année suivante, la bolinche est admise à Douarnenez, et des dizaines de vieux marins quittent le métier. Pour Jean-Michel Le Boulanger, 1958 est une date aussi importante que 1853 : un siècle de grand port de pêche s'achève."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Introduction : en visitant Douarnenez",
+        "url": "https://books.openedition.org/pur/11289"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), Introduction, § 188-189"
+  },
+  {
+    "id": "dnz-douarnenez-port-refuse",
+    "place": "douarnenez",
+    "info": "dnz-i1018",
+    "type": "anecdote",
+    "title": "Le grand port que Douarnenez a refusé (1919-1927)",
+    "item": {
+      "title": "Le grand port que Douarnenez a refusé (1919-1927)",
+      "text": "De 1919 à 1927, un débat passionné parcourt les ruelles du port. L'État veut soutenir la construction d'un port industriel pour chalutiers sur la côte bretonne et choisit Douarnenez, grâce à l'influence d'un ministre originaire de la région. Mais les marins douarnenistes y voient une menace : ils travaillent en équipages artisanaux, avec un patron embarqué qui paie à la part, et craignent les armements capitalistes. Sous la houlette du maire Le Flanchec, la ville refuse les crédits, qui vont à Lorient-Keroman. Douarnenez reste sur les quais étroits et vétustes du Rosmeur. Elle décidera de bâtir un grand port dans les années 1930, mais il ne sera inauguré qu'en 1958, quarante ans après l'idée. Entre-temps, Lorient et Concarneau se lancent dans le chalutage, et Douarnenez ne rattrapera jamais son retard."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Introduction : en visitant Douarnenez",
+        "url": "https://books.openedition.org/pur/11289"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), Introduction, § 185"
+  },
+  {
+    "id": "dnz-douarnenez-mauritaniens",
+    "place": "douarnenez",
+    "info": "dnz-i1027",
+    "type": "anecdote",
+    "title": "Les Mauritaniens, pêcheurs de langouste au long cours",
+    "item": {
+      "title": "Les Mauritaniens, pêcheurs de langouste au long cours",
+      "text": "À Douarnenez, les pêcheurs de langouste du large de l'Afrique s'appellent les « Mauritaniens ». Leurs campagnes durent cinq, six, huit mois. Au retour, c'est la fête et la tournée des bars ; les femmes de Mauritaniens aiment étaler la richesse nouvelle. Avant le départ, tout l'équipage emmène famille et amis passer une journée dans la baie, puis les bateaux appareillent. Un fils de Mauritanien se souvient d'avoir vu son père trois ou quatre fois par an : ces marins mal rasés lui faisaient penser à des corsaires. La langouste verte finit par s'épuiser, la flottille se tourne vers la langouste rose, puis la pêche disparaît, vaincue par les chaluts. Ces récits viennent du livre de Jean-Claude Boulard (Les Aventuriers de la langouste verte, 1996) et d'une émission de France Inter de 1993 : Jean-Michel Le Boulanger les juge plus proches de l'épopée que de la rigueur historique."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Introduction : en visitant Douarnenez",
+        "url": "https://books.openedition.org/pur/11289"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), Introduction, § 97-102 et 114"
+  },
+  {
+    "id": "dnz-douarnenez-journee-1919",
+    "place": "douarnenez",
+    "info": "dnz-i1031",
+    "type": "anecdote",
+    "title": "Une journée d'ouvrière, en 1919",
+    "item": {
+      "title": "Une journée d'ouvrière, en 1919",
+      "text": "En 1993, l'émission « Là-bas si j'y suis », sur France Inter, recueille la parole de trois Douarnenistes de 87 à 91 ans. L'une raconte son premier jour de travail à l'usine, le 1er mai 1919, à 13 ans : de 8 h à midi, de 13 h 30 à 18 h, puis de 19 h à 22 h 30, debout toute la journée, soit près de douze heures. Il n'y a pas de vacances avant 1936. Cette année-là, ses quinze jours de congés servent à ramender, c'est-à-dire à réparer les filets ; il en reste un, qu'elle emploie à refaire la tapisserie de sa chambre. Il s'agit d'un témoignage oral recueilli en 1993, que le livre ne recoupe pas."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Introduction : en visitant Douarnenez",
+        "url": "https://books.openedition.org/pur/11289"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), Introduction, § 112"
+  },
+  {
+    "id": "dnz-douarnenez-flanchec-anarchiste",
+    "place": "douarnenez",
+    "info": "dnz-i1017",
+    "type": "anecdote",
+    "title": "Un maire passé par l'anarchisme",
+    "item": {
+      "title": "Un maire passé par l'anarchisme",
+      "text": "Selon Jean-Michel Le Boulanger, Daniel Le Flanchec, maire de Douarnenez à partir de 1924, est un ancien anarchiste proche de la bande à Bonnot, qui a connu les geôles de la République. Borgne et tatoué, il brandit le drapeau rouge, qui lui sert, écrit l'historien, à « embrocher » les bourgeois. Généreux, rigolard, sans peur, il imprime sa marque sur toute la ville. Le 1er janvier 1925, en pleine grève des sardinières, il chante dans un bistrot du centre quand des messieurs de Paris le demandent : on tire sur lui de sang-froid. On le croit mort, il se relève. D'après le livre, le tireur était armé par les conserveurs. Leur geste fait de Le Flanchec un héros et un martyr des luttes ouvrières, et l'affaire secoue la Chambre des députés. Le lien avec la bande à Bonnot est affirmé par l'auteur sans source précisée."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Introduction : en visitant Douarnenez",
+        "url": "https://books.openedition.org/pur/11289"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), Introduction, § 183"
+  },
+  {
+    "id": "dnz-douarnenez-trou-mats",
+    "place": "douarnenez",
+    "info": "dnz-i1040",
+    "type": "anecdote",
+    "title": "Le trou des mâts, rue Boudoulec",
+    "item": {
+      "title": "Le trou des mâts, rue Boudoulec",
+      "text": "Dans le vieux centre, peu de traces visibles rappellent la pêche, mais une lecture attentive des façades en révèle quelques-unes. Rue Boudoulec, au pied d'un mur, un trou dans le granit rappelle le passage des mâts de chaloupe : ils sortaient de la cave pour gagner la rue. Jean-Michel Le Boulanger y voit la preuve qu'« une écoute attentionnée des pierres » en apprend beaucoup."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Introduction : en visitant Douarnenez",
+        "url": "https://books.openedition.org/pur/11289"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), Introduction, § 50-51"
+  },
+  {
+    "id": "dnz-ile-tristan-chez-soi",
+    "place": "ile-tristan",
+    "info": "dnz-i1047",
+    "type": "anecdote",
+    "title": "On ne paie pas pour rentrer chez soi",
+    "item": {
+      "title": "On ne paie pas pour rentrer chez soi",
+      "text": "Pour les Douarnenistes, l'île Tristan touche aux fondements de l'identité locale. Avant la guerre, une extraction de pierre sur l'île avait mobilisé jusqu'à l'Académie. Quand le Conservatoire du littoral rachète l'île, privée depuis plus d'un siècle (la famille Richepin en est propriétaire depuis 1911), il organise une journée portes ouvertes payante, à prix modique : peu de Douarnenistes viennent. Quelques mois plus tard, des journées gratuites attirent une foule très importante. Jean-Michel Le Boulanger en conclut que l'île appartient aux gens du pays : « On ne paye pas pour rentrer chez soi. »"
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Introduction : en visitant Douarnenez",
+        "url": "https://books.openedition.org/pur/11289"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), Introduction, § 30-31"
+  },
+  {
+    "id": "dnz-douarnenez-loup-des-mers",
+    "place": "douarnenez",
+    "info": "dnz-i1052",
+    "type": "anecdote",
+    "title": "Le Loup des Mers sauve un équipage espagnol",
+    "item": {
+      "title": "Le Loup des Mers sauve un équipage espagnol",
+      "text": "À Douarnenez, l'Espagnol exportateur de poisson à bas prix passe pour l'ennemi depuis longtemps. Michel Mazéas, ancien maire, relève qu'une lettre de 1520 (étudiée par Jean Kerhervé), les cahiers de doléances des bourgeois de 1789 et les articles de presse depuis le traité de Rome (1957) dénoncent le même adversaire. Pourtant, une nuit de tempête, le patron François Boëzennec, surnommé le Loup des Mers, sauve tout l'équipage d'un chalutier en détresse et le ramène au port. C'étaient des Espagnols. Pour Mazéas, c'est une autre constante des gens de mer : la solidarité, le courage et le sens du sauvetage au mépris du danger. Le texte ne donne pas la date du sauvetage."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Postface",
+        "url": "https://books.openedition.org/pur/11306"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), Postface, § 6"
+  },
+  {
+    "id": "dnz-douarnenez-commune70",
+    "place": "douarnenez",
+    "info": "dnz-i2001",
+    "type": "anecdote",
+    "title": "Soixante-dix hectares et la baie pour jardin",
+    "item": {
+      "title": "Soixante-dix hectares et la baie pour jardin",
+      "text": "Quand Douarnenez devient commune en 1790, elle ne compte que 70 hectares : un morceau de rocher détaché de Ploaré, la plus petite commune du Finistère après les îles. Ses habitants ne cultivent pas la terre et se contentent de leur « jardin », la baie. Sur le plan religieux, la ville reste sous la tutelle de Ploaré jusqu'en 1875."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les conserveries, naissance et développement",
+        "url": "https://books.openedition.org/pur/11291"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. I, § 9"
+  },
+  {
+    "id": "dnz-douarnenez-chambre-lecture",
+    "place": "douarnenez",
+    "info": "dnz-i2005",
+    "type": "anecdote",
+    "title": "La chambre de lecture de 1787",
+    "item": {
+      "title": "La chambre de lecture de 1787",
+      "text": "En 1787, des bourgeois des presses fondent à Douarnenez une « chambre de lecture », à la manière des sociétés littéraires des villes. Instruits par les philosophes et informés par les revues, ils rêvent d'une commune libérée de la tutelle de Ploaré. Ils l'obtiennent en 1790. Les marins du Rosmeur, qui parlent breton, ne lisent ni Diderot ni Camille Desmoulins."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les conserveries, naissance et développement",
+        "url": "https://books.openedition.org/pur/11291"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. I, § 7-9"
+  },
+  {
+    "id": "dnz-douarnenez-pardon",
+    "place": "douarnenez",
+    "info": "dnz-i2006",
+    "type": "anecdote",
+    "title": "« Il n'y avait que des paysans »",
+    "item": {
+      "title": "« Il n'y avait que des paysans »",
+      "text": "Une phrase célèbre, répétée avec fierté à Douarnenez : « Y avait-il du monde aujourd'hui au Pardon ? Peuh ! personne, il n'y avait que des paysans ! » Pour l'auteur, elle montre une ville née entre la mer et une campagne qu'elle ne considère pas comme la sienne. Le livre ne précise pas de quel pardon il s'agit, ni qui a lancé la phrase."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les conserveries, naissance et développement",
+        "url": "https://books.openedition.org/pur/11291"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. I, § 73-74"
+  },
+  {
+    "id": "dnz-douarnenez-cholera-1849",
+    "place": "douarnenez",
+    "info": "dnz-i2007",
+    "type": "anecdote",
+    "title": "Le choléra de 1849",
+    "item": {
+      "title": "Le choléra de 1849",
+      "text": "En 1849, en deux mois, le choléra emporte 256 Douarnenistes. Avec Tréboul, Ploaré et Pouldavid, on compte 507 morts. Les valides soignent les malades et la ville fait venir les sœurs de Saint-Brieuc. Ce n'est qu'une des catastrophes d'une ville pauvre : l'hiver 1846 avait été marqué par le froid et la sécheresse, et en 1835 il n'y avait pas encore d'eau potable. Le texte imprime « 1949 », par erreur pour 1849."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les conserveries, naissance et développement",
+        "url": "https://books.openedition.org/pur/11291"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. I, § 12-13"
+  },
+  {
+    "id": "dnz-douarnenez-boites-bois",
+    "place": "douarnenez",
+    "info": "dnz-i2028",
+    "type": "anecdote",
+    "title": "Des sardines à l'huile dans des boîtes en bois",
+    "item": {
+      "title": "Des sardines à l'huile dans des boîtes en bois",
+      "text": "Eugène Clairian ouvre à Tréboul la première conserverie en 1853. Selon L'Illustration (1929), elle ferme au bout de deux ans, car il avait eu l'idée de conserver la sardine à l'huile dans des boîtes en bois, qui ne sont pas hermétiques. L'historien Jean-Michel Le Boulanger trouve l'erreur trop grossière pour un négociant qui connaissait les presses. Il se demande si Clairian a voulu ménager les habitudes de Douarnenistes attachés aux barils de bois et méfiants envers le fer-blanc. Faute d'archives, ce n'est qu'une supposition. Clairian fait faillite et, le 24 décembre 1855, vend tout aux Chancerelle."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les conserveries, naissance et développement",
+        "url": "https://books.openedition.org/pur/11291"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. I, § 89-98"
+  },
+  {
+    "id": "dnz-douarnenez-lemarchand",
+    "place": "douarnenez",
+    "info": "dnz-i2030",
+    "type": "anecdote",
+    "title": "La sardine sans arête de Lemarchand",
+    "item": {
+      "title": "La sardine sans arête de Lemarchand",
+      "text": "Jules Lemarchand ouvre une conserverie à Tréboul en 1853. Il dépose en 1855 un brevet pour fabriquer des sardines sans arête et sans incision, puis un second en 1864. Un journaliste parisien du Mois littéraire et pittoresque (1902) raconte son idée : invité à la table d'un industriel, Lemarchand aurait remarqué que les sardines grillées n'avaient pas d'arête. La cuisinière lui aurait montré comment inciser la queue et tirer d'un coup sec. L'historien Jean-Michel Le Boulanger doute de cette histoire : le cadastre décrit Lemarchand comme ferblantier à Nantes, non comme simple ouvrier."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les conserveries, naissance et développement",
+        "url": "https://books.openedition.org/pur/11291"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. I, § 99-101"
+  },
+  {
+    "id": "dnz-douarnenez-debon-cuisson",
+    "place": "douarnenez",
+    "info": "dnz-i2037",
+    "type": "anecdote",
+    "title": "Debon explique la cuisson des sardines",
+    "item": {
+      "title": "Debon explique la cuisson des sardines",
+      "text": "En 1862, le conserveur Debon veut déplacer sa fabrique rue d'Ys. Les voisins craignent l'odeur et le feu. Dans une lettre au préfet, il décrit sa méthode : le poisson cru et lavé passe sur des grilles à roulettes, posées sur un petit chemin de fer, dans un four de 3 mètres très chauffé. Deux minutes suffisent. L'huile n'est versée qu'à froid, dans la boîte soudée aussitôt, donc sans odeur. Le préfet autorise l'usine le 28 février 1863. L'historien y voit le premier argument économique d'un ancien « presseur » en faveur de la conserve."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les conserveries, naissance et développement",
+        "url": "https://books.openedition.org/pur/11291"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. I, § 134-138"
+  },
+  {
+    "id": "dnz-ile-tristan-sans-enquete",
+    "place": "ile-tristan",
+    "info": "dnz-i2038",
+    "type": "anecdote",
+    "title": "Une usine sans formalité",
+    "item": {
+      "title": "Une usine sans formalité",
+      "text": "En 1860, le maire de Douarnenez, Gustave Le Guillou de Pénanros, ouvre une conserverie dans son île Tristan. Deux ans plus tard, le conserveur Debon, qui demande à déplacer sa fabrique, doit passer par l'enquête publique sur les nuisances. Dans une lettre au préfet du 7 décembre 1862, il fait remarquer que le maire a établi son usine « sans aucune formalité ». Sur les trois fritures de la ville, une seule, celle de Rabot, avait connu l'enquête. Cette obligation venait d'être appliquée pour la première fois, en 1862."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les conserveries, naissance et développement",
+        "url": "https://books.openedition.org/pur/11291"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. I, § 129-134"
+  },
+  {
+    "id": "dnz-douarnenez-pereire-resistance",
+    "place": "douarnenez",
+    "info": "dnz-i2053",
+    "type": "anecdote",
+    "title": "Dix ans de résistance aux Pereire",
+    "item": {
+      "title": "Dix ans de résistance aux Pereire",
+      "text": "Les banquiers Pereire, déjà installés à Concarneau, veulent ouvrir une conserverie à Douarnenez. Le 7 décembre 1876, leur représentant dépose une demande pour l'immeuble du pharmacien Boyer, sur le grand port. Les voisins craignent le feu et les odeurs, la commission d'hygiène juge le quartier insalubre et le préfet refuse le 27 février 1877. Une pétition de 95 habitants, dont les Chancerelle, proteste sans succès. Le préfet note en marge de la lettre rageuse de Boyer de lui répondre « sévèrement ». Les demandes suivantes sont abandonnées ou refusées. Pereire n'entre à Douarnenez qu'en 1887, en achetant une usine déjà construite. L'historien y voit une résistance de dix ans."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les conserveries, naissance et développement",
+        "url": "https://books.openedition.org/pur/11291"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. I, § 231-254"
+  },
+  {
+    "id": "dnz-pont-croix-pharmacien-boyer",
+    "place": "pont-croix",
+    "info": "dnz-i2055",
+    "type": "anecdote",
+    "title": "Un pharmacien de Pont-Croix devenu conserveur",
+    "item": {
+      "title": "Un pharmacien de Pont-Croix devenu conserveur",
+      "text": "En 1881, le pharmacien Théodore Boyer écrit au préfet que son installation à Pont-Croix, quatre ans plus tôt, a tourné court. Il accuse les sœurs de charité de « droguer » les malades avant qu'ils viennent chez lui et de vendre purgatifs et fébrifuges à bas prix. Il dénonce aussi l'influence du clergé sur les maires de la région. Faute de clients, il relance son projet de transformer sa propriété de Douarnenez en conserverie : le préfet l'autorise le 30 juin 1881. L'historien Jean-Michel Le Boulanger y voit un épisode digne de Clochemerle. Ces accusations sont celles de Boyer, et aucune autre source ne les confirme."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les conserveries, naissance et développement",
+        "url": "https://books.openedition.org/pur/11291"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. I, § 255-262"
+  },
+  {
+    "id": "dnz-douarnenez-sardine-union",
+    "place": "douarnenez",
+    "info": "dnz-i2056",
+    "type": "anecdote",
+    "title": "La « Sardine Union Limited »",
+    "item": {
+      "title": "La « Sardine Union Limited »",
+      "text": "En 1890, un « abonné fricasseur » écrit au journal Le Finistère que des financiers veulent monopoliser les conserveries : produire moins que la demande pour faire monter les prix, avec les boîtes fabriquées à Nantes pour l'est et à Douarnenez pour l'ouest. En juillet 1890, la « Sardine Union Limited », capital de 25 millions de francs, est fondée à Londres sous l'impulsion d'Eugène Pereire. 105 des 109 usines existantes y adhèrent, et la société achète 61 bateaux de pêche. Les conserveurs de Douarnenez, qui avaient refusé l'usinier Pereire dix ans plus tôt, s'unissent donc derrière lui."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les conserveries, naissance et développement",
+        "url": "https://books.openedition.org/pur/11291"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. I, § 264-272"
+  },
+  {
+    "id": "dnz-douarnenez-pereire-incendie-1877",
+    "place": "douarnenez",
+    "info": "dnz-i2054",
+    "type": "note",
+    "title": "À vérifier : l'usine Pereire de 1877",
+    "text": "La fiche raconte qu'un incendie détruit, dans la nuit du 15 au 16 août 1877, l'usine de la compagnie Pereire, qui n'avait que deux mois. Le livre de Le Boulanger affirme au contraire que toutes les demandes des Pereire à Douarnenez en 1876-1877 sont refusées ou restent sans suite, et que Pereire n'ouvre une usine qu'en 1887, en rachetant celle de l'îlot Saint-Michel construite en 1879. Les deux versions ne concordent pas : aucune n'est corrigée ici.",
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les conserveries, naissance et développement",
+        "url": "https://books.openedition.org/pur/11291"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. I, § 235-253"
+  },
+  {
+    "id": "dnz-douarnenez-canot-1883-rescapes",
+    "place": "douarnenez",
+    "info": "dnz-i2051",
+    "type": "note",
+    "title": "À vérifier : combien de rescapés au canot de 1883 ?",
+    "text": "La fiche dit que le canot de Tréboul chavire le 19 novembre 1883 avec dix-sept ouvrières mortes, ainsi qu'un jeune homme, et « trois rescapés ». Le livre parle de vingt-et-une femmes et jeunes filles à bord du « treizhour », le bateau de passage, auxquelles s'était joint un jeune homme. Dix-sept femmes se noient, ainsi que lui. Le livre ne donne pas le nombre de survivants : selon ses chiffres, il y en aurait quatre, non trois. À vérifier avant de corriger la fiche.",
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les conserveries, naissance et développement",
+        "url": "https://books.openedition.org/pur/11291"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. I, § 229"
+  },
+  {
+    "id": "dnz-douarnenez-grivart-incendie",
+    "place": "douarnenez",
+    "info": "dnz-i2050",
+    "type": "anecdote",
+    "title": "L'usine Grivart du Guet, brûlée le 2 août 1914",
+    "item": {
+      "title": "L'usine Grivart du Guet, brûlée le 2 août 1914",
+      "text": "L'usine Grivart, au Guet, brûle le 2 août 1914. D'après un témoignage recueilli en breton, on voyait depuis Tréboul beaucoup de fumée noire s'en échapper. Quelqu'un était venu à la nage jusqu'au Guet pour signaler que quelque chose ne tournait pas rond, mais quand on est allé chercher de l'aide, il était trop tard. L'usine n'a jamais été reconstruite, et rien n'a été bâti depuis sur le terrain. C'est la même usine que celle où travaillaient une partie des ouvrières noyées en 1883."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les conserveries, naissance et développement",
+        "url": "https://books.openedition.org/pur/11291"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. I, § 226-229"
+  },
+  {
+    "id": "dnz-douarnenez-usine-rouge",
+    "place": "douarnenez",
+    "info": "dnz-i2070",
+    "type": "anecdote",
+    "title": "La naissance de l'« usine rouge »",
+    "item": {
+      "title": "La naissance de l'« usine rouge »",
+      "text": "L'usine Gaston Chancerelle, que l'on appelle « l'usine rouge », est autorisée le 6 juillet 1901 pour Charles et Auguste Chancerelle. Elle est bâtie sur un terrain acheté à la ville, au petit port, en bordure du quai. Selon L'Illustration (1929), elle est construite en ciment armé et présente tous les avantages de l'usine moderne. Quelques jours plus tôt, une autre usine avait été autorisée rue Monte-au-Ciel : elle ne fonctionne que deux ans."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les conserveries, naissance et développement",
+        "url": "https://books.openedition.org/pur/11291"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. I, § 324"
+  },
+  {
+    "id": "dnz-douarnenez-lesteven",
+    "place": "douarnenez",
+    "info": "dnz-i2059",
+    "type": "anecdote",
+    "title": "Le bruit des chanteuses de nuit",
+    "item": {
+      "title": "Le bruit des chanteuses de nuit",
+      "text": "En 1879, une enquête sur une future usine donne lieu à des oppositions de voisins. L'un redoute que la fumée « fasse mourir légumes et fruits » du jardin. Mme Lesteven craint pour son sommeil à cause du bruit des filles employées, « chants ou autres », qu'implique leur travail de nuit. L'historien Jean-Michel Le Boulanger juge cette phrase capable de résumer une bonne part de l'histoire sociale de Douarnenez. Un témoignage recueilli en breton ajoute : « Les femmes de Douarnenez chantent bien. Elles ont la voix aiguë, la voix haute. L'humidité de la mer ne rouille pas leur voix. »"
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les conserveries, naissance et développement",
+        "url": "https://books.openedition.org/pur/11291"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. I, § 284-288"
+  },
+  {
+    "id": "dnz-douarnenez-fritur-coat",
+    "place": "douarnenez",
+    "info": "dnz-i2061",
+    "type": "anecdote",
+    "title": "« Fritur coat », l'usine en bois",
+    "item": {
+      "title": "« Fritur coat », l'usine en bois",
+      "text": "En 1880, un seul habitant se déplace à l'enquête publique pour l'usine de Lucien Vermillard : Wenceslas Chancerelle. Il ne s'oppose pas au projet, mais demande des murs en maçonnerie et un toit d'ardoises plutôt que de bois et de tuiles. Sa demande n'est pas retenue. L'usine, plus tard Ramell puis Leray, reste dans la mémoire des Douarnenistes sous le nom de « fritur coat », l'usine en bois."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les conserveries, naissance et développement",
+        "url": "https://books.openedition.org/pur/11291"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. I, § 294"
+  },
+  {
+    "id": "dnz-douarnenez-tempete-1879",
+    "place": "douarnenez",
+    "info": "dnz-i2062",
+    "type": "anecdote",
+    "title": "La tempête de décembre 1879",
+    "item": {
+      "title": "La tempête de décembre 1879",
+      "text": "Les 3 et 4 décembre 1879, une tempête « subite et affreuse » venue de l'est détruit une partie de la flottille dans le port du Rosmeur : soixante bateaux sont brisés, dont quarante-cinq déjà armés pour la pêche d'hiver. Le curé Pouliquen, qui avait déjà lancé des appels à la générosité après la tempête du 3 septembre 1876, qui avait fait treize morts, ouvre de nouveau un comité de secours aux sinistrés."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les conserveries, naissance et développement",
+        "url": "https://books.openedition.org/pur/11291"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. I, § 291-292"
+  },
+  {
+    "id": "dnz-douarnenez-1884-sans-sardine",
+    "place": "douarnenez",
+    "info": "dnz-i2064",
+    "type": "anecdote",
+    "title": "1884 : pas une sardine à Douarnenez",
+    "item": {
+      "title": "1884 : pas une sardine à Douarnenez",
+      "text": "En 1880, la sardine débarquée ne représente que le cinquième de celle de 1879, et en 1884 aucune sardine n'est débarquée à Douarnenez. Les apports restent médiocres en 1885 et 1886 : ce n'est qu'à la fin de la campagne de 1887 que la sardine revient en abondance. Entre-temps, sur la côte, le nombre d'usines passe de près de deux cents en 1881 à cent six en 1886, dont six fermées à Douarnenez."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les conserveries, naissance et développement",
+        "url": "https://books.openedition.org/pur/11291"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. I, § 298-305"
+  },
+  {
+    "id": "dnz-douarnenez-pourquoi-sardine",
+    "place": "douarnenez",
+    "info": "dnz-i2065",
+    "type": "anecdote",
+    "title": "Pourquoi la sardine disparaît-elle ?",
+    "item": {
+      "title": "Pourquoi la sardine disparaît-elle ?",
+      "text": "Dans les années 1880, chacun a son explication. Des femmes de Sauzon, à Belle-Île, très hostiles au régime, jugent que si la République était coulée, la sardine reviendrait. En 1873, un pilote de Concarneau accuse les tirs de canon de la pointe de Gavres. En 1884, un scientifique, Couste, assure dans Le Finistère que la baie de Douarnenez restera poissonneuse « toujours », tant que durera la constitution physique du globe, et invite à dormir « sur ses deux oreilles » : le Gulf Stream ne bougera pas plus que l'axe du monde. En 1893, un journaliste du Temps rappelle que le professeur Pouchet avoue tout ignorer de la vie de la sardine."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les conserveries, naissance et développement",
+        "url": "https://books.openedition.org/pur/11291"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. I, § 299-303, 328"
+  },
+  {
+    "id": "dnz-douarnenez-recensement-1887",
+    "place": "douarnenez",
+    "info": "dnz-i2067",
+    "type": "anecdote",
+    "title": "Qui travaille dans les usines en 1887 ?",
+    "item": {
+      "title": "Qui travaille dans les usines en 1887 ?",
+      "text": "En 1887, Douarnenez compte 26 usines, dont certaines ne tournent que par intermittence. Les quinze retenues dans les statistiques industrielles emploient 1 445 personnes : 15 contremaîtres, 48 surveillants, 278 ouvriers, 115 manœuvres, 694 femmes et 295 enfants."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les conserveries, naissance et développement",
+        "url": "https://books.openedition.org/pur/11291"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. I, § 312"
+  },
+  {
+    "id": "dnz-douarnenez-1906-sardine",
+    "place": "douarnenez",
+    "info": "dnz-i2072",
+    "type": "anecdote",
+    "title": "89 tonnes de sardines en 1906",
+    "item": {
+      "title": "89 tonnes de sardines en 1906",
+      "text": "De 1902 à 1913, la crise de la sardine frappe toute la côte atlantique : la moyenne des apports passe de 32 300 tonnes par an (1894-1901) à 12 900 tonnes. À Douarnenez, la production ne dépasse pas 89 tonnes en 1906 et 218 tonnes en 1907. En 1902, Charles Le Goffic traduit des vers du poète H. Le Carguet qui dépeignent la faim, décharnée, arrivée en Bretagne."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les conserveries, naissance et développement",
+        "url": "https://books.openedition.org/pur/11291"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. I, § 328-332"
+  },
+  {
+    "id": "dnz-douarnenez-sardinerie-cooperative",
+    "place": "douarnenez",
+    "info": "dnz-i2073",
+    "type": "anecdote",
+    "title": "La sardinerie coopérative qui n'a jamais existé",
+    "item": {
+      "title": "La sardinerie coopérative qui n'a jamais existé",
+      "text": "En 1903, le socialiste nantais Charles Brunellière et la Fédération socialiste bretonne projettent une sardinerie coopérative ouvrière, sans doute à Douarnenez. Brunellière le nomme le « projet grandiose ». Le capital serait de 100 000 F, en actions de 50 F, avec l'aide de coopératives belges et anglaises. En janvier 1904, il renonce à une petite coopérative, car les chalutiers à vapeur menacent les petites usines. Les soudeurs de Douarnenez, en lutte contre les machines à sertir les boîtes, abandonnent le projet. L'historien parle d'une « autre usine rouge ». Une conserverie coopérative de petits pois et de thon est fondée à Nantes en 1906."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les conserveries, naissance et développement",
+        "url": "https://books.openedition.org/pur/11291"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. I, § 333-351"
+  },
+  {
+    "id": "dnz-douarnenez-bateaux-bourgeois",
+    "place": "douarnenez",
+    "info": "dnz-i2046",
+    "type": "anecdote",
+    "title": "Les « bagoù borc'hizien », bateaux de bourgeois",
+    "item": {
+      "title": "Les « bagoù borc'hizien », bateaux de bourgeois",
+      "text": "Au milieu du XIXe siècle, la plupart des chaloupes de Douarnenez appartiennent à des négociants : 595 sur 786 en 1865. Puis le rapport s'inverse : en 1904, sur 850 chaloupes, 776 appartiennent à des patrons qui embarquent eux-mêmes. En breton, on appelle les bateaux des armateurs « bagoù borc'hizien », bateaux de bourgeois. Les patrons ménagent la rogue, l'appât de morue, que les armateurs jettent en grande quantité, et leurs femmes et leurs filles réparent les filets. Beaucoup financent leur chaloupe grâce à la pêche d'hiver au maquereau, expédié par le train à Paris."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les conserveries, naissance et développement",
+        "url": "https://books.openedition.org/pur/11291"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. I, § 214-218"
+  },
+  {
+    "id": "dnz-douarnenez-partage-peche",
+    "place": "douarnenez",
+    "info": "dnz-i2047",
+    "type": "note",
+    "title": "À vérifier : le partage de la pêche à parts égales",
+    "text": "La fiche dit que les cinq hommes d'équipage se partagent le revenu à parts égales. Le livre décrit un partage à Douarnenez plus complexe : la moitié des ventes revient au patron pour son bateau, ses filets, leur réparation et la rogue. Sur l'autre moitié, on retire la nourriture à bord et les boissons prises à terre, puis on divise en autant de parts que d'hommes (le patron compte pour un homme, le mousse pour les trois quarts), plus une part mise de côté pour les invalides de l'équipage. Le livre ne donne pas de date. À vérifier avant de corriger la fiche.",
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les conserveries, naissance et développement",
+        "url": "https://books.openedition.org/pur/11291"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. I, § note 18"
+  },
+  {
+    "id": "dnz-concarneau-premieres-usines",
+    "place": "concarneau",
+    "info": "dnz-i2021",
+    "type": "note",
+    "title": "À vérifier : la première conserverie de Concarneau, 1840 ou 1851 ?",
+    "text": "La fiche dit qu'à partir de 1851, les premières conserveries de sardine et de thon remplacent les presses. Le livre de Le Boulanger donne une première usine à Concarneau en 1840, celle de Lemarie, puis l'arrivée de Philippe et Canaud en 1851, d'Ouizille et de Pereire en 1854, et de Rabot en 1861. Les deux versions ne concordent pas : aucune n'est corrigée ici.",
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les conserveries, naissance et développement",
+        "url": "https://books.openedition.org/pur/11291"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. I, § 63, 71"
+  },
+  {
+    "id": "dnz-concarneau-pereire-palmer",
+    "place": "concarneau",
+    "info": "dnz-i2052",
+    "type": "anecdote",
+    "title": "L'usine Palmer des Pereire",
+    "item": {
+      "title": "L'usine Palmer des Pereire",
+      "text": "En 1854, la Compagnie générale maritime des frères Pereire ouvre à Concarneau, au Passage Lanriec, un entrepôt de guano sud-américain et une fabrique de sardines à l'huile. En 1860, ils font démolir ces locaux presque neufs et transfèrent l'usine dans le quartier de la Croix. Ils la baptisent usine Palmer, du nom du château Palmer, propriété des Pereire dans le Bordelais. L'usine arme une trentaine de sardiniers, dont les noms rendent hommage aux savants : Berranger, Arago, Volta."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les conserveries, naissance et développement",
+        "url": "https://books.openedition.org/pur/11291"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. I, § 231-232"
+  },
+  {
+    "id": "dnz-port-du-guilvinec-premieres-usines",
+    "place": "port-du-guilvinec",
+    "info": "dnz-i2023",
+    "type": "note",
+    "title": "À vérifier : quand la conserve arrive-t-elle au Guilvinec ?",
+    "text": "La fiche dit que les premières conserveries s'installent sur le port du Guilvinec en 1870. Le livre de Le Boulanger cite Le Guilvinec parmi les ports où des « fritures » apparaissent dans les années 1850, avant Douarnenez-Tréboul (1853), « par l'intermédiaire d'un Danois et d'un Nantais », sans date précise. À vérifier avant toute modification.",
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les conserveries, naissance et développement",
+        "url": "https://books.openedition.org/pur/11291"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. I, § 71"
+  },
+  {
+    "id": "dnz-quimper-visite-1858",
+    "place": "quimper",
+    "info": "dnz-i2035",
+    "type": "note",
+    "title": "À vérifier : la date de la visite impériale de 1858",
+    "text": "La fiche dit que Napoléon III et l'impératrice Eugénie visitent Quimper le 2 août 1858. Le livre de Le Boulanger écrit que le commissaire de la Marine Mouflet est présenté au couple impérial « le 12 août 1858 », quand 78 embarcations de tous les ports de la région, dont douze chaloupes de Douarnenez, salueraient l'empereur sur l'Odet. Les deux dates ne concordent pas : aucune n'est corrigée ici.",
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les conserveries, naissance et développement",
+        "url": "https://books.openedition.org/pur/11291"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. I, § 126"
+  },
+  {
+    "id": "dnz-port-du-guilvinec-colonie-douarneniste",
+    "place": "port-du-guilvinec",
+    "info": "dnz-i2078",
+    "type": "anecdote",
+    "title": "Les Douarnenistes du Guilvinec",
+    "item": {
+      "title": "Les Douarnenistes du Guilvinec",
+      "text": "En 1859, le patron Pencalet découvre près du Guilvinec des parages très fréquentés par le maquereau. Peu à peu, des familles de pêcheurs de Douarnenez s'y installent. Chaque année, vers mai, des camions à chevaux emportent les canots de pêche, les meubles et les enfants. La famille reste jusqu'à la mi-novembre, puis repart. Certains convertissent ce séjour temporaire en installation définitive. D'après D'Avigneau (1958), en cinquante ans, à la place d'une lande déserte, s'élève une agglomération de 4 500 habitants."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Douarnenez, ville industrielle",
+        "url": "https://books.openedition.org/pur/11292"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. II, § 25"
+  },
+  {
+    "id": "dnz-douarnenez-fortunes-usiniers",
+    "place": "douarnenez",
+    "info": "dnz-i2080",
+    "type": "anecdote",
+    "title": "Deux mondes à Douarnenez",
+    "item": {
+      "title": "Deux mondes à Douarnenez",
+      "text": "En 1870, les biens d'Auguste Chancerelle et de Mathilde Grivart atteignent 142 833 F : maisons, chevaux, barils de rogue, huile, parts de navires. En 1871, un autre mariage réunit 110 000 F entre les Chancerelle et les Granger. À la même époque, un soudeur gagne un peu plus de 500 F par an. En 1872, Joseph Chancerelle, qui avait tiré un « mauvais numéro » au tirage au sort du service militaire, se fait remplacer pour 2 000 F par Gilles-Marie Normant, maçon de Cléden-Cap-Sizun."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Douarnenez, ville industrielle",
+        "url": "https://books.openedition.org/pur/11292"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. II, § 32-38"
+  },
+  {
+    "id": "dnz-douarnenez-algerie-1891",
+    "place": "douarnenez",
+    "info": "dnz-i2081",
+    "type": "anecdote",
+    "title": "Cinq chaloupes pour l'Algérie",
+    "item": {
+      "title": "Cinq chaloupes pour l'Algérie",
+      "text": "En 1887, la chambre de commerce de Philippeville et la municipalité de Stora, en Algérie, demandent à l'État d'envoyer des pêcheurs bretons pour la pêche à la sardine. L'État refuse d'abord, puis accepte, après des pétitions de Douarnenistes. En 1891, cinq chaloupes douarnenistes sont chargées sur le pont d'un vapeur. La pêche est bonne pendant quatre ans, puis nulle la cinquième année : les pêcheurs rentrent au pays déçus. L'historien y voit une tentative de « colonisation maritime »."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Douarnenez, ville industrielle",
+        "url": "https://books.openedition.org/pur/11292"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. II, § 46-47"
+  },
+  {
+    "id": "dnz-douarnenez-arrete-1874",
+    "place": "douarnenez",
+    "info": "dnz-i2086",
+    "type": "anecdote",
+    "title": "Ne plus rien jeter par les fenêtres",
+    "item": {
+      "title": "Ne plus rien jeter par les fenêtres",
+      "text": "Le 5 mars 1874, le maire Auguste Hurtel prend un arrêté sur la salubrité publique. Il interdit de jeter quoi que ce soit par les fenêtres et d'y déposer des immondices dans les rues. Le manque de latrines dans la plupart des maisons étant, dit-il, « la plus grande cause de l'intolérable malpropreté » de la ville, propriétaires et locataires ayant cour ou jardin doivent installer des fosses d'aisances avant le 1er juin 1874."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Douarnenez, ville industrielle",
+        "url": "https://books.openedition.org/pur/11292"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. II, § 72"
+  },
+  {
+    "id": "dnz-plomarch-rue-1875",
+    "place": "plomarch",
+    "info": "dnz-i2088",
+    "type": "anecdote",
+    "title": "La rue des Plomarc'h et le maire exproprié",
+    "item": {
+      "title": "La rue des Plomarc'h et le maire exproprié",
+      "text": "La rue des Plomarc'h est créée à partir de 1875 en reliant la rue du Coajou, en haut, et la rue de la Verdure, en bas. Le principe en est admis dès 1862. Mais un ancien maire, Daniélou, propriétaire de plusieurs parcelles sur le tracé, refuse de les céder. Il a été maire en 1855, puis de 1871 à 1873, il le sera encore de 1882 à 1888 et de 1892 à 1896. En 1875, son successeur Auguste Hurtel l'exproprie. La rue devient un axe extérieur qui dessert le port du Rosmeur sans passer par le centre : une sorte de rocade."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Douarnenez, ville industrielle",
+        "url": "https://books.openedition.org/pur/11292"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. II, § 78-79"
+  },
+  {
+    "id": "dnz-douarnenez-tal-ar-groas",
+    "place": "douarnenez",
+    "info": "dnz-i2090",
+    "type": "anecdote",
+    "title": "Tal ar Groas, le forum de Douarnenez",
+    "item": {
+      "title": "Tal ar Groas, le forum de Douarnenez",
+      "text": "La place de la Croix, Tal ar Groas en breton (« devant la croix »), est un carrefour de cinq routes. Selon un témoignage recueilli en breton, les manœuvres s'y asseyaient le matin avant d'aller travailler, et en cas de grève les gens s'y rassemblaient, assis au bord du trottoir, en attendant des nouvelles. En 1927, Mével la compare au forum des Romains : une petite place banale, grande comme un mouchoir de poche, avec une horloge qui sert de mur d'affichage. En 1924, Charles Tillon, pendant la grève, y affiche chaque matin les mots d'ordre de la CGTU, devant les quolibets des socialistes-libertaires."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Douarnenez, ville industrielle",
+        "url": "https://books.openedition.org/pur/11292"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. II, § 83-93"
+  },
+  {
+    "id": "dnz-douarnenez-bonnomig",
+    "place": "douarnenez",
+    "info": "dnz-i2091",
+    "type": "anecdote",
+    "title": "Le Bonnomig de la place de la Croix",
+    "item": {
+      "title": "Le Bonnomig de la place de la Croix",
+      "text": "En 1861, une fontaine publique est installée à la place d'une maison démolie, au centre de la Croix. Elle devient le principal point d'eau de la ville. Elle est surmontée du « Bonnomig », statuette d'un petit Égyptien que les Douarnenistes adoptent comme symbole. En 1888, une horloge à cinq pendules est dressée à côté. Les gens venus au marché y jetaient un coup d'œil pour voir s'ils n'avaient pas perdu trop de temps à bavarder."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Douarnenez, ville industrielle",
+        "url": "https://books.openedition.org/pur/11292"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. II, § 90-96"
+  },
+  {
+    "id": "dnz-douarnenez-route-neuve",
+    "place": "douarnenez",
+    "info": "dnz-i2093",
+    "type": "anecdote",
+    "title": "« Faire la route Neuve »",
+    "item": {
+      "title": "« Faire la route Neuve »",
+      "text": "La Route neuve, ouverte à partir de la place de la Croix, devient la promenade favorite des Douarnenistes : l'expression « faire la route Neuve » en est née. Elle passe par l'octroi, appelé « penn ar pont » (le bout du pont), et s'arrête au dernier réverbère, au Stankou. Plus tard s'ouvre près de ce réverbère le premier cinéma de la ville, la salle Venise."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Douarnenez, ville industrielle",
+        "url": "https://books.openedition.org/pur/11292"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. II, § 103"
+  },
+  {
+    "id": "dnz-douarnenez-monte-au-ciel",
+    "place": "douarnenez",
+    "info": "dnz-i2095",
+    "type": "anecdote",
+    "title": "Pourquoi la rue Monte-au-Ciel ?",
+    "item": {
+      "title": "Pourquoi la rue Monte-au-Ciel ?",
+      "text": "La rue Monte-au-Ciel s'appelait autrefois rue des Trépassés : les convois funèbres l'empruntaient pour mener les défunts de la chapelle Sainte-Hélène au cimetière de Ploaré. Selon le poète Roger Judrin, c'est « la seule rue que l'on monte en descendant ». Une école libre de filles y ouvre en 1869, au nom de Sœur Saint-Jean. Les sœurs du Saint-Esprit de Saint-Brieuc avaient été appelées par la municipalité dès 1854, avec 600 F par an."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Douarnenez, ville industrielle",
+        "url": "https://books.openedition.org/pur/11292"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. II, § 108"
+  },
+  {
+    "id": "dnz-douarnenez-ecole-filles",
+    "place": "douarnenez",
+    "info": "dnz-i2096",
+    "type": "anecdote",
+    "title": "Une école pour les filles, parce qu'elles tiennent les comptes",
+    "item": {
+      "title": "Une école pour les filles, parce qu'elles tiennent les comptes",
+      "text": "En 1829, Mlle Ducléguer ouvre à Douarnenez la première classe, avant la loi Guizot de 1833. En 1840, le maire plaide pour l'école des filles : « ce sont les femmes qui reçoivent le poisson et qui en prennent note, qui règlent le compte avec les saleuses, les ramailleuses, les tonneliers. C'est sur les femmes que repose tout le poids de l'administration. » Mlle Louise Lavaure reçoit 200 F par mois pour vingt petites filles, mais une quarantaine s'entassent parfois dans la pièce. L'école des garçons accueille 120 à 130 enfants, parfois 200 à 250 en trois classes."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Douarnenez, ville industrielle",
+        "url": "https://books.openedition.org/pur/11292"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. II, § 109-112"
+  },
+  {
+    "id": "dnz-douarnenez-halles-eglise",
+    "place": "douarnenez",
+    "info": "dnz-i2100",
+    "type": "anecdote",
+    "title": "Les halles transformées en église",
+    "item": {
+      "title": "Les halles transformées en église",
+      "text": "Le curé Yves Pouliquen fait poser la première pierre de l'église neuve le 20 avril 1873, mais les crédits manquent et la pierre reste seule pendant des mois. En 1874, le nouveau maire, Auguste Hurtel, lui prête les halles. Elles servent d'église provisoire les dimanches et jours de fête, sous le nom de Saint-Maurice, avec un autel et une chaire installés par adjudication. La première messe y est célébrée le 15 août 1875. Pendant ce temps, le curé est logé rue du Couëdic, dans une maison d'Auguste Chancerelle."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Douarnenez, ville industrielle",
+        "url": "https://books.openedition.org/pur/11292"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. II, § 133-143"
+  },
+  {
+    "id": "dnz-douarnenez-tour-flastret",
+    "place": "douarnenez",
+    "info": "dnz-i2102",
+    "type": "anecdote",
+    "title": "« Tour flastret ! »",
+    "item": {
+      "title": "« Tour flastret ! »",
+      "text": "L'église du Sacré-Cœur, consacrée en 1877, a un clocher inachevé. Selon un témoignage recueilli en breton, les gars de Tréboul criaient aux Douarnenistes : « Tour flastret ! », la tour écrasée. Les Douarnenistes répondaient : « Laer ar c'hilhog ! », voleurs de coq, car on ignorait où Tréboul avait trouvé le coq de son propre clocher. La flèche n'est construite qu'en 1939, soixante-deux ans après la consécration, par accord entre la municipalité et la paroisse. Le maire, Le Flanchec, qui avait été le plus grand pourfendeur d'ecclésiastiques du département, achève ainsi le chantier."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Douarnenez, ville industrielle",
+        "url": "https://books.openedition.org/pur/11292"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. II, § 149-154"
+  },
+  {
+    "id": "dnz-douarnenez-annexion-1894",
+    "place": "douarnenez",
+    "info": "dnz-i2105",
+    "type": "anecdote",
+    "title": "Un territoire trop étroit",
+    "item": {
+      "title": "Un territoire trop étroit",
+      "text": "Le 10 mars 1894, le maire Daniélou constate que Douarnenez, avec 69 hectares pour 11 000 habitants (14 000 en saison de pêche), a dû bâtir l'école primaire supérieure, l'abattoir, le cimetière, un lavoir et l'usine à gaz sur Ploaré. Il propose d'annexer la partie de Ploaré jusqu'au Ris. Les Ploaristes répondent d'un haussement d'épaules. Leurs maires sont des Halna du Fretay, de vieille noblesse installée au XVIIe siècle au manoir de Kerlouarnec : de 1810 à 1944, cette famille tient la mairie en alternance pendant 115 ans."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Douarnenez, ville industrielle",
+        "url": "https://books.openedition.org/pur/11292"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. II, § 164-169"
+  },
+  {
+    "id": "dnz-douarnenez-mole-1906",
+    "place": "douarnenez",
+    "info": "dnz-i2108",
+    "type": "anecdote",
+    "title": "Le môle du Rosmeur s'écroule en 1906",
+    "item": {
+      "title": "Le môle du Rosmeur s'écroule en 1906",
+      "text": "Le 22 et le 23 octobre 1906, une tempête fait s'effondrer une partie du môle du Rosmeur, à 90 mètres de son point d'origine. Le môle, décidé par un décret du 5 avril 1861, mesurait alors 285 mètres depuis son prolongement de 1886-1889. Les travaux de reconstruction sont menés en 1907."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Douarnenez, ville industrielle",
+        "url": "https://books.openedition.org/pur/11292"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. II, § 189, 198-199"
+  },
+  {
+    "id": "dnz-douarnenez-garde-corps",
+    "place": "douarnenez",
+    "info": "dnz-i2109",
+    "type": "anecdote",
+    "title": "Huit ans pour un garde-corps",
+    "item": {
+      "title": "Huit ans pour un garde-corps",
+      "text": "En juin 1894, le conseil municipal demande un garde-corps en fer sur le quai du petit môle, pour sécher les filets et éviter les accidents. Sans réponse, il redemande en février, le 31 mai et le 1er août 1896. Les Travaux maritimes s'y opposent, car l'ouvrage gênerait l'accostage. La décision est prise le 4 janvier 1901 et suivie d'effets en 1901-1902."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Douarnenez, ville industrielle",
+        "url": "https://books.openedition.org/pur/11292"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. II, § 194-195"
+  },
+  {
+    "id": "dnz-plomarch-reserve-verte",
+    "place": "plomarch",
+    "info": "dnz-i2111",
+    "type": "anecdote",
+    "title": "Les môles refusés des Plomarc'h",
+    "item": {
+      "title": "Les môles refusés des Plomarc'h",
+      "text": "Plusieurs fois, les marins et les élus de Douarnenez demandent un môle côté Plomarc'h. En 1892, le conseil municipal en réclame un qui parte des Plomarc'h. En 1908, les syndicats de marins-pêcheurs du Finistère en demandent un depuis la pointe du Goret. En 1911, les marins veulent un môle de 200 mètres et 350 mètres de quai à la pointe de Coataneach. L'administration refuse chaque fois. L'historien Jean-Michel Le Boulanger remarque qu'elle protège ainsi, sans le savoir, ce qui deviendra la « réserve verte » de Douarnenez : les Plomarc'h."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Douarnenez, ville industrielle",
+        "url": "https://books.openedition.org/pur/11292"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. II, § 190, 200-201"
+  },
+  {
+    "id": "dnz-port-musee-port-rhu-1864",
+    "place": "port-musee",
+    "info": "dnz-i2112",
+    "type": "anecdote",
+    "title": "Le Port-Rhu en 1864 : onze types de bateaux",
+    "item": {
+      "title": "Le Port-Rhu en 1864 : onze types de bateaux",
+      "text": "En 1864, 137 navires entrent au Port-Rhu : 65 lougres, 40 sloops, 18 goélettes, 4 bricks-goélettes, 3 chasse-marée, et un exemplaire de chaloupe, flambart, galiote, dogre, yacht et bisquine, soit onze types de bateaux. Treize navires étrangers (trois hollandais, dix norvégiens) apportent la rogue de Bergen, Christiansund ou Aalesund, ou du bois. La houille vient de Cardiff. En 1865, deux vapeurs brestois, le Paris-et-Londres et le Brestois, de l'armement Chevillote, ouvrent une ligne Brest-Bordeaux qui dure presque un siècle."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Douarnenez, ville industrielle",
+        "url": "https://books.openedition.org/pur/11292"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. II, § 215-224"
+  },
+  {
+    "id": "dnz-douarnenez-theuriet-lansyer",
+    "place": "douarnenez",
+    "info": "dnz-i2117",
+    "type": "anecdote",
+    "title": "La Rome des paysagistes",
+    "item": {
+      "title": "La Rome des paysagistes",
+      "text": "En 1881, l'écrivain André Theuriet se souvient de Douarnenez comme d'un bourg ignoré, où une vingtaine de peintres tout au plus venaient camper en été. Emmanuel Lansyer s'y installe en 1863 et y réalise l'essentiel de son œuvre. Cet été-là, il partage une maison avec toute une bande : Pablo Martinez, Georges Lafenestre, Jules Héreau, Sully Prudhomme, Hippolyte Moulin et José Maria de Hérédia. Le voyage à Douarnenez devient un pèlerinage, qu'on appelle « la Rome des paysagistes ». Virginie Demont-Breton, fille de Jules Breton, raconte que Lansyer se disait le Christophe Colomb du port, connu des industriels en sardines et des commis voyageurs en rogue de Norvège."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Douarnenez, ville industrielle",
+        "url": "https://books.openedition.org/pur/11292"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. II, § 237-244"
+  },
+  {
+    "id": "dnz-douarnenez-vedeler",
+    "place": "douarnenez",
+    "info": "dnz-i2118",
+    "type": "anecdote",
+    "title": "Georges Vedeler, l'hôtelier des artistes",
+    "item": {
+      "title": "Georges Vedeler, l'hôtelier des artistes",
+      "text": "Les artistes rencontrent la bourgeoisie locale à l'hôtel du Commerce, rue Jean-Bart. Son patron, Georges Vedeler, de nationalité norvégienne, passe pour le bienfaiteur des peintres : il pratique des prix modestes et un service à horaires spéciaux pour ces hôtes. Tout le Quartier latin connaît alors cette adresse."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Douarnenez, ville industrielle",
+        "url": "https://books.openedition.org/pur/11292"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. II, § 243"
+  },
+  {
+    "id": "dnz-douarnenez-plage-des-dames",
+    "place": "douarnenez",
+    "info": "dnz-i2119",
+    "type": "anecdote",
+    "title": "La plage des Dames et le costume de bain complet",
+    "item": {
+      "title": "La plage des Dames et le costume de bain complet",
+      "text": "La plage des Dames, à l'origine la grève du Pironic, est la première plage touristique de Douarnenez. Les demoiselles de bonne famille s'y baignent en jupon de dentelle. En 1871, le maire interdit de s'y baigner sans costume de bain complet, après des plaintes sur la tenue de certains baigneurs. Sur d'autres plages, les hommes doivent porter au moins un caleçon. Vers 1880, la revue Les Plages de France y décrit de grands arbres, des cabines de bain sur la rive et des gens qui y passent leurs matinées et leurs journées."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Douarnenez, ville industrielle",
+        "url": "https://books.openedition.org/pur/11292"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. II, § 245-250"
+  },
+  {
+    "id": "dnz-douarnenez-communaux-treboul",
+    "place": "douarnenez",
+    "info": "dnz-i2122",
+    "type": "anecdote",
+    "title": "Un avis dans le porche de l'église, en juin 1872",
+    "item": {
+      "title": "Un avis dans le porche de l'église, en juin 1872",
+      "text": "Le 16 et le 23 juin 1872, après la grand-messe, un avis est lu dans le porche de l'église de Tréboul-Poullan : tous les communaux de Tréboul seront vendus aux enchères. Ces landes (le Birou, le Rhun, le Roc'hou, Menez Poas) servaient à sécher les filets, à faire paître les vaches et les moutons, et à tirer des pierres. Les ventes ont lieu en juin 1874. Presque tous les acheteurs sont liés à la conserve : Gustave Le Guillou de Pénanros achète 46 des 109 parcelles pour 47 580 F. Les parcelles qui dominent la baie atteignent des prix très élevés. Pour l'historien, c'est ainsi que Tréboul devient une station touristique."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Douarnenez, ville industrielle",
+        "url": "https://books.openedition.org/pur/11292"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. II, § 262-282"
+  },
+  {
+    "id": "dnz-douarnenez-hotels-treboul",
+    "place": "douarnenez",
+    "info": "dnz-i2126",
+    "type": "anecdote",
+    "title": "Les premiers hôtels de Tréboul",
+    "item": {
+      "title": "Les premiers hôtels de Tréboul",
+      "text": "Au début du XXe siècle, les hôtels ouvrent un à un autour des Sables Blancs et de Saint-Jean, sur d'anciens communaux. L'hôtel des Sables Blancs est le premier, suivi de la pension de famille La Vacquinier, puis du Grand hôtel du Coteau et de la Mer en 1912. Le « bois d'Isis », lotissement huppé, est bâti sur les terres de Menez Rohou, avec des tennis. En 1898, la municipalité de Tréboul demande une recette des postes parce que les étrangers sont nombreux pendant la saison des bains."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Douarnenez, ville industrielle",
+        "url": "https://books.openedition.org/pur/11292"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. II, § 291-296"
+  },
+  {
+    "id": "dnz-douarnenez-clairian-1843",
+    "place": "douarnenez",
+    "info": "dnz-i2025",
+    "type": "anecdote",
+    "title": "Clairian, installé à Tréboul dix ans avant sa conserverie",
+    "item": {
+      "title": "Clairian, installé à Tréboul dix ans avant sa conserverie",
+      "text": "La première conserverie de Tréboul est ouverte début 1853 par le Nantais Eugène Clairian, mais il est installé dans la commune depuis longtemps. Le 19 mai 1843, sa société achète aux Chancerelle, à Nantes, un magasin qui deviendra l'usine. Il possède alors trois maisons avec presses et une ruine. En 1847, ses biens valent 31 000 F : à Douarnenez, une presse au Rosmeur et dix bateaux de pêche, dont La Proserpine, le Triton, Petit Maxime et La Fauvette, estimés ensemble 4 450 F. En 1852, il refuse avec six autres élus de prêter serment au prince-président Louis-Napoléon Bonaparte et quitte le conseil municipal."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les conserveries, naissance et développement",
+        "url": "https://books.openedition.org/pur/11291"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. I, § 82-86"
+  },
+  {
+    "id": "dnz-douarnenez-chancerelle-1868",
+    "place": "douarnenez",
+    "info": "dnz-i2041",
+    "type": "anecdote",
+    "title": "Robert Chancerelle et les pauvres",
+    "item": {
+      "title": "Robert Chancerelle et les pauvres",
+      "text": "Robert Chancerelle, installé à Douarnenez dès 1835, meurt en 1868. Il a eu quinze enfants, dont trois morts jeunes. Selon une notice du Répertoire général de bibliographie bretonne, citée par Jean-Michel Le Boulanger, il aurait réuni ses onze enfants autour de son lit de mort pour leur demander de prélever chacun 1 000 F sur leur part d'héritage au profit des pauvres. Cette notice vante sa « probité commerciale légendaire ». C'est un récit édifiant, qu'aucune autre source ne confirme."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les conserveries, naissance et développement",
+        "url": "https://books.openedition.org/pur/11291"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. I, § 154-155"
+  },
+  {
+    "id": "dnz-douarnenez-ploare-village",
+    "place": "douarnenez",
+    "info": "dnz-i2099",
+    "type": "anecdote",
+    "title": "Ploaré, « simple village »",
+    "item": {
+      "title": "Ploaré, « simple village »",
+      "text": "En 1869, Douarnenez demande à devenir paroisse à part entière. Le conseil municipal de Ploaré s'y oppose : son église est « des plus belles du diocèse », son clocher « un des plus beaux du Finistère », et Sainte-Hélène n'est qu'une petite chapelle de 300 places. En 1875, les Douarnenistes répondent par deux pétitions (380 et 93 signatures) : Ploaré n'est qu'un « simple village », alors que Douarnenez compte 6 000 habitants, 9 000 pendant quatre mois. Le décret du 3 juin 1875 leur donne gain de cause. Le maire Auguste Hurtel écrit sur sa note : « nous sommes paroissiens de Douarnenez »."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Douarnenez, ville industrielle",
+        "url": "https://books.openedition.org/pur/11292"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. II, § 123-141"
+  },
+  {
+    "id": "dnz-douarnenez-pors-laouen",
+    "place": "douarnenez",
+    "info": "dnz-i2039",
+    "type": "anecdote",
+    "title": "L'usine de Pors Laouen, 1866",
+    "item": {
+      "title": "L'usine de Pors Laouen, 1866",
+      "text": "Le 10 décembre 1865, Wenceslas Chancerelle achète à Joséphine Delécluse, veuve Guéguen, un grand magasin appelé « la Poissonnerie », alors presse, avec son appentis et le terrain, pour 5 500 F. Il en fait en 1866 l'usine de Pors Laouen. La même année, le ferblantier Ispa et le négociant nantais Hippolyte Dubois obtiennent eux aussi l'autorisation d'ouvrir une friture au Rosmeur. Pour l'historien Jean-Michel Le Boulanger, la date de 1866 marque la naissance d'un nouveau Douarnenez."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les conserveries, naissance et développement",
+        "url": "https://books.openedition.org/pur/11291"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. I, § 141-142, 154"
+  },
+  {
+    "id": "dnz-douarnenez-macons-pouldavid",
+    "place": "douarnenez",
+    "info": "dnz-i2084",
+    "type": "anecdote",
+    "title": "Les maçons-pêcheurs de Pouldavid",
+    "item": {
+      "title": "Les maçons-pêcheurs de Pouldavid",
+      "text": "Dans les décennies 1840 à 1860, de nombreux maçons et couvreurs, appelés par les chantiers de Douarnenez, s'installent rue de Pouldavid ou à Kérantré, à l'extérieur de la ville. À Pouldavid, ils forment bientôt un milieu social original de « maçons-pêcheurs » : ils maçonnent à terre, puis rejoignent les bateaux le temps de la saison de la sardine."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Douarnenez, ville industrielle",
+        "url": "https://books.openedition.org/pur/11292"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. II, § 65"
+  },
+  {
+    "id": "dnz-douarnenez-belugas",
+    "place": "douarnenez",
+    "info": "dnz-i3004",
+    "type": "anecdote",
+    "title": "La chasse aux « bélugas » de la baie",
+    "item": {
+      "title": "La chasse aux « bélugas » de la baie",
+      "text": "Dans les années de crise, on accuse des « bélugas », de grands poissons de 10 à 12 pieds, de déchirer les filets et de faire fuir les sardines. Pour s'en débarrasser, on tire au fusil Lebel, on bombarde la baie, on répand du sang de bœuf sur l'eau, on lance des pétards et même une mitrailleuse lourde. Rien n'y fait, selon l'historien Jean-Michel Le Boulanger : la sardine ne revient pas."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, La grande crise",
+        "url": "https://books.openedition.org/pur/11293"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. III, § 12"
+  },
+  {
+    "id": "dnz-douarnenez-inscrits",
+    "place": "douarnenez",
+    "info": "dnz-i3010",
+    "type": "anecdote",
+    "title": "Le port de France qui comptait le plus de marins",
+    "item": {
+      "title": "Le port de France qui comptait le plus de marins",
+      "text": "En 1927, Douarnenez compte 5 460 inscrits maritimes, c'est-à-dire des marins inscrits à l'administration de la Marine. C'est alors le plus grand nombre de tous les ports de France. Il ne cesse ensuite de baisser : 3 470 en 1937, 2 100 en 1954. Même à cette date, les chiffres donnés par l'historien Jean-Michel Le Boulanger placent encore Douarnenez en tête. La population vieillit : en 1938, quatre inscrits sur dix ont plus de 50 ans."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, La grande crise",
+        "url": "https://books.openedition.org/pur/11293"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. III, § 44-45"
+  },
+  {
+    "id": "dnz-douarnenez-pernes",
+    "place": "douarnenez",
+    "info": "dnz-i3013",
+    "type": "anecdote",
+    "title": "Les langoustes vertes du patron Pernes",
+    "item": {
+      "title": "Les langoustes vertes du patron Pernes",
+      "text": "Vers 1910, le patron Pernes part du port avec son dundee Philanthrope vers les côtes du Rio de Oro, au sud du Maroc. Il y a appris que la langouste verte, peu vive, se cache dans le creux des rochers. Ses casiers ne ramènent rien. Il passe aux filets droits, retire la moitié des lièges et les lest au maximum. La pêche change : 6 langoustes le premier jour, 50 le deuxième, 600 le troisième et 1 100 le quatrième. Ce récit, tiré d'un témoignage cité en 1956, est discuté : l'historien note qu'il « semble attesté » que d'autres ont ouvert la voie (voir les pionniers Moalig Prins et Laurent Le Nouy)."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, La grande crise",
+        "url": "https://books.openedition.org/pur/11293"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. III, § 52"
+  },
+  {
+    "id": "dnz-douarnenez-moalig",
+    "place": "douarnenez",
+    "info": "dnz-i3014",
+    "type": "anecdote",
+    "title": "Les premiers Douarnenistes en Mauritanie",
+    "item": {
+      "title": "Les premiers Douarnenistes en Mauritanie",
+      "text": "Qui a inauguré la pêche à la langouste sur les côtes d'Afrique ? Selon l'historien Jean-Michel Le Boulanger, il semble attesté que les premiers à partir pour la Mauritanie furent Jean-Baptiste Moallic, de Tréboul, surnommé « Moalig Prins », avec le Santez Anna, et Laurent Le Nouy, à bord de la Jeanne d'Arc. L'histoire du patron Pernes, souvent racontée, est donc à nuancer. Dès janvier 1911, un journal parle de bateaux de Douarnenez partis pêcher la langouste et la dorade vers Port-Étienne et le Cap-Blanc."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, La grande crise",
+        "url": "https://books.openedition.org/pur/11293"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. III, § 53"
+  },
+  {
+    "id": "dnz-douarnenez-touaregs",
+    "place": "douarnenez",
+    "info": "dnz-i3015",
+    "type": "anecdote",
+    "title": "« Les crustacés des Touaregs »",
+    "item": {
+      "title": "« Les crustacés des Touaregs »",
+      "text": "À Douarnenez, les premières langoustes rapportées d'Afrique s'appellent « les crustacés des Touaregs ». En décembre 1911 et janvier 1912, huit navires douarnenistes partent vers ces côtes avec 64 inscrits maritimes à bord, chacun aidé d'une subvention de 19 200 F de l'État. En 1913, 33 langoustiers bretons arment pour l'Afrique de l'Ouest : 17 sont de Douarnenez."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, La grande crise",
+        "url": "https://books.openedition.org/pur/11293"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. III, § 54 et n. 10"
+  },
+  {
+    "id": "dnz-douarnenez-mauritanie-paye",
+    "place": "douarnenez",
+    "info": "dnz-i3016",
+    "type": "anecdote",
+    "title": "Pourquoi partir en Mauritanie ?",
+    "item": {
+      "title": "Pourquoi partir en Mauritanie ?",
+      "text": "En 1913, la part d'un marin est de 550 F pour 45 jours à bord du Philanthrope, et de 1 000 F sur la Jeanne d'Arc. Or, la même année, un ouvrier ou un sardinier gagne à peu près 1 000 F en douze mois. L'attrait est évident. Chaque homme possède une centaine de filets. Le navire appartient au patron ou à sa famille, puis, après la guerre, à des quirataires : des actionnaires de la communauté locale qui financent le bateau."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, La grande crise",
+        "url": "https://books.openedition.org/pur/11293"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. III, § 57-58"
+  },
+  {
+    "id": "dnz-douarnenez-seigneurs",
+    "place": "douarnenez",
+    "info": "dnz-i3019",
+    "type": "anecdote",
+    "title": "Les « seigneurs de la mer »",
+    "item": {
+      "title": "Les « seigneurs de la mer »",
+      "text": "Les langoustiers de Mauritanie ouvrent dès 1912-1913 l'ère des pêches non saisonnières. Avec les thoniers, les maquereautiers et les palangriers, ils font la réputation des marins de Douarnenez. En 1927, un auteur les appelle les « seigneurs de la mer ». Pour l'historien Jean-Michel Le Boulanger, cette réputation vient de leur façon d'inventer sans cesse de nouvelles pêches, sans quitter le bateau familial."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, La grande crise",
+        "url": "https://books.openedition.org/pur/11293"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. III, § 62, 88"
+  },
+  {
+    "id": "dnz-douarnenez-veuves",
+    "place": "douarnenez",
+    "info": "dnz-i3022",
+    "type": "anecdote",
+    "title": "Une part pour les veuves",
+    "item": {
+      "title": "Une part pour les veuves",
+      "text": "Dans les années 1920, sur les bateaux qui pêchent le maquereau de dérive, jusqu'à 22 hommes embarquent : il vaut mieux moins de filets par homme que du chômage pour certains. Une veuve de pêcheur peut aussi faire embarquer ses filets sur un bateau. Elle reçoit alors une demi-part, l'autre demi-part allant à un homme embarqué sans filet. L'historien y voit « un vrai exemple de solidarité maritime »."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, La grande crise",
+        "url": "https://books.openedition.org/pur/11293"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. III, § 65"
+  },
+  {
+    "id": "dnz-douarnenez-mont-war-su",
+    "place": "douarnenez",
+    "info": "dnz-i3025",
+    "type": "anecdote",
+    "title": "Mont war su : « aller sur le sud »",
+    "item": {
+      "title": "Mont war su : « aller sur le sud »",
+      "text": "L'été, les sardiniers de Douarnenez partent dès le 15 juin pour la sardine de rogue, qu'ils pêchent dans les ports du sud : Belle-Île, Quiberon, l'île d'Yeu, les Sables-d'Olonne, La Rochelle, Royan, Arcachon. Ils disent « Mont war su », « aller sur le sud », en breton. Ils accompagnent ensuite la remontée du poisson jusqu'à la baie de Douarnenez, vers la Saint-Michel (fin septembre). La campagne s'achève en novembre ou en décembre, selon la présence de la sardine."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, La grande crise",
+        "url": "https://books.openedition.org/pur/11293"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. III, § 72"
+  },
+  {
+    "id": "dnz-douarnenez-criee",
+    "place": "douarnenez",
+    "info": "dnz-i3026",
+    "type": "anecdote",
+    "title": "La criée en breton, tous les jours",
+    "item": {
+      "title": "La criée en breton, tous les jours",
+      "text": "Jusqu'en 1933, la vente du poisson se fait à Douarnenez en breton, aux enchères descendantes, dans une salle de la rue du Rosmeur louée à un conserveur, René Béziers. Elle a lieu chaque jour, même le dimanche et les jours de fête. Une seule règle pour ces jours-là : la vente ne commence pas avant la fin de la messe de 6 heures à Sainte-Hélène."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, La grande crise",
+        "url": "https://books.openedition.org/pur/11293"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. III, § 78-79"
+  },
+  {
+    "id": "dnz-douarnenez-marchadour",
+    "place": "douarnenez",
+    "info": "dnz-i3032",
+    "type": "anecdote",
+    "title": "Le premier moteur sur un canot de sardine",
+    "item": {
+      "title": "Le premier moteur sur un canot de sardine",
+      "text": "Quand les petits canots reçoivent des moteurs, on proteste : « Ce n'est pas permis ! » Un marin se rappelle qu'on disait de Marc'hadour, le premier à s'équiper : « la sardine sent mauvais, il ne vendra pas son poisson ! » Mais, un jour sans vent, son petit canot pêche pendant que les autres n'avancent pas. Tous finissent par mettre un moteur. Ce souvenir est rapporté en 1988 par la revue Mémoire de la ville."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, La grande crise",
+        "url": "https://books.openedition.org/pur/11293"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. III, § 98"
+  },
+  {
+    "id": "dnz-douarnenez-deux-canots",
+    "place": "douarnenez",
+    "info": "dnz-i3033",
+    "type": "anecdote",
+    "title": "Un deuxième canot pour la sardine ?",
+    "item": {
+      "title": "Un deuxième canot pour la sardine ?",
+      "text": "Avec le canot annexe, qui sert à pêcher, les pêcheurs décident qu'il n'y en aura qu'un par bateau sardinier (deux seulement aux Sables-d'Olonne). Des Tréboulistes en prennent deux et pêchent bien plus. On crie à l'indignation : « Vous allez ruiner la baie ! » Une réunion interdit le deuxième canot, et les Douarnenistes obtiennent gain de cause pour un an. L'année suivante, les deux canots se généralisent."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, La grande crise",
+        "url": "https://books.openedition.org/pur/11293"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. III, § 99-100"
+  },
+  {
+    "id": "dnz-douarnenez-lundi",
+    "place": "douarnenez",
+    "info": "dnz-i3034",
+    "type": "anecdote",
+    "title": "Le lundi à terre, pour protéger la baie",
+    "item": {
+      "title": "Le lundi à terre, pour protéger la baie",
+      "text": "Dans les années 1920, les bateaux de Douarnenez doivent rester à terre le lundi, « tant le principe de limiter la pêche est sacré », écrit un témoin en 1926. Cet usage vient du souvenir d'effondrements de prix liés à la surproduction : à Douarnenez, on cherche à gérer la production au plus près et à protéger « sa » baie."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, La grande crise",
+        "url": "https://books.openedition.org/pur/11293"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. III, § 102"
+  },
+  {
+    "id": "dnz-douarnenez-saliou",
+    "place": "douarnenez",
+    "info": "dnz-i3035",
+    "type": "anecdote",
+    "title": "Le premier moteur d'une grande chaloupe, en 1924",
+    "item": {
+      "title": "Le premier moteur d'une grande chaloupe, en 1924",
+      "text": "En 1924, François Saliou, patron palangrier, équipe sa chaloupe Jeanne (DZ 388) d'un moteur Bolinder. C'est un moteur à gas-oil qu'il faut chauffer avec une lampe, comme une lampe à souder : « Une grosse boule de feu », se rappelle un témoin. On le surnomme Boular Gamm. Le succès est tel que près d'une demi-douzaine de bateaux ont un moteur l'année suivante, et toute la communauté suit en deux ou trois ans. Pour économiser, on fait d'abord tourner les moteurs au pétrole, moins cher, avant de passer à l'essence."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, La grande crise",
+        "url": "https://books.openedition.org/pur/11293"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. III, § 103-106"
+  },
+  {
+    "id": "dnz-douarnenez-ecole",
+    "place": "douarnenez",
+    "info": "dnz-i3040",
+    "type": "anecdote",
+    "title": "L'école de pêche trop petite dès l'ouverture",
+    "item": {
+      "title": "L'école de pêche trop petite dès l'ouverture",
+      "text": "L'École de navigation élémentaire et de pêche ouvre à Douarnenez le 20 novembre 1904. Il n'y a que 36 places, mais 58 marins adultes se présentent, avec presque autant d'enfants de 12 à 16 ans. Son directeur, M. Rivoal, organise dès le 10 décembre un cours le matin, de 8 h à 10 h, pour les marins qui ne peuvent suivre les cours du soir. Une revue y voit la preuve de l'empressement des marins pour l'étude de la navigation."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, La grande crise",
+        "url": "https://books.openedition.org/pur/11293"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. III, § 136-138"
+  },
+  {
+    "id": "dnz-douarnenez-abri",
+    "place": "douarnenez",
+    "info": "dnz-i3041",
+    "type": "anecdote",
+    "title": "L'Abri du marin et sa tisane d'eucalyptus",
+    "item": {
+      "title": "L'Abri du marin et sa tisane d'eucalyptus",
+      "text": "L'Abri du marin de Douarnenez ouvre en octobre 1914, rue du Môle. Il fait partie d'une douzaine d'abris fondés par Jacques de Thézac, qui a aussi créé l'Almanach du Marin Breton. On y propose aux marins des cours de perfectionnement, des conférences, du cinéma, une bibliothèque, des ateliers et de la tisane d'eucalyptus : l'alcool y est interdit. Vers 1947, un rapport décrit l'Abri comme un lieu de repos pour les vieux marins ayant peu de ressources."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, La grande crise",
+        "url": "https://books.openedition.org/pur/11293"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. III, § 139"
+  },
+  {
+    "id": "dnz-douarnenez-tabarka",
+    "place": "douarnenez",
+    "info": "dnz-i3044",
+    "type": "anecdote",
+    "title": "Des pêcheurs de Douarnenez à Tabarka",
+    "item": {
+      "title": "Des pêcheurs de Douarnenez à Tabarka",
+      "text": "En 1892, quarante pêcheurs bretons, dont huit de Douarnenez, arrivent avec femmes et enfants à La Goulette, près de Tunis, pour fonder une colonie de pêche. Chacun a reçu 100 F pour acheter des filets, mais ils n'ont ni filet ni bateau. Le consul les loge à l'hôtel, puis ils reçoivent 65 F par mois. Ils sont livrés à eux-mêmes et abandonnent Tabarka en 1892-1893. La société de pêche est liquidée en 1894, après avoir tiré quelques maigres ressources de l'élevage de porcs dans les forêts de Kroumirie. D'autres colonies bretonnes en Algérie (cap Matifou, 62 familles) n'en comptent plus que vingt en 1906."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, La grande crise",
+        "url": "https://books.openedition.org/pur/11293"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. III, § 151-152, 166"
+  },
+  {
+    "id": "dnz-douarnenez-soudeur",
+    "place": "douarnenez",
+    "info": "dnz-i3048",
+    "type": "anecdote",
+    "title": "Souder les boîtes à la main",
+    "item": {
+      "title": "Souder les boîtes à la main",
+      "text": "Avant les machines, chaque boîte de conserve est fermée par un soudeur. Avec un fer et un petit bâton d'étain, il fait fondre le métal tout le long du couvercle. La boîte est ensuite ébouillantée : si elle siffle, il y a un trou, et elle est perdue. En été, quand la sardine arrive, les soudeurs travaillent presque nuit et jour : on leur porte leur souper le soir, et ils travaillent souvent jusqu'à 23 h 30 avant de reprendre à 6 heures. En hiver, ils n'ont pas de travail. Ce témoignage est publié dans la revue Tud ha bro en 1982."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les turbulences sociales",
+        "url": "https://books.openedition.org/pur/11295"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. IV, § 1-2"
+  },
+  {
+    "id": "dnz-douarnenez-syndicat1896",
+    "place": "douarnenez",
+    "info": "dnz-i3053",
+    "type": "anecdote",
+    "title": "Un syndicat de soudeurs dès 1896",
+    "item": {
+      "title": "Un syndicat de soudeurs dès 1896",
+      "text": "Le 5 mars 1896, les ouvriers ferblantiers-boîtiers de Douarnenez créent leur chambre syndicale, pour se défendre contre l'arrivée des machines. Le 1er avril 1896, la Fédération des ouvriers ferblantiers-boîtiers de France est fondée à Chantenay, près de Nantes, avec 1 600 membres. Les syndicats se développent ensuite sur toute la côte sud."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les turbulences sociales",
+        "url": "https://books.openedition.org/pur/11295"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. IV, § 26"
+  },
+  {
+    "id": "dnz-douarnenez-greve1896",
+    "place": "douarnenez",
+    "info": "dnz-i3054",
+    "type": "anecdote",
+    "title": "La grève des soudeurs de juin 1896",
+    "item": {
+      "title": "La grève des soudeurs de juin 1896",
+      "text": "En juin 1896, les soudeurs demandent 0,25 F de plus de l'heure et un nouveau règlement. Le 28 juin, ils déclarent la grève générale : 18 usines sur 19 s'arrêtent, avec 230 soudeurs en grève sur 232. Les conserveurs cessent d'acheter du poisson, et les pêcheurs ne travaillent plus pendant huit jours. La tension est vive : les troupes sont appelées mais n'entrent pas dans la ville, et à Tréboul, les soudeurs qui veulent manifester devant l'usine Chancerelle se retirent devant les marins hostiles. Le 6 juillet, un compromis limite l'embauche d'apprentis. Les femmes soudeuses, moins payées, sont renvoyées."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les turbulences sociales",
+        "url": "https://books.openedition.org/pur/11295"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. IV, § 27-32"
+  },
+  {
+    "id": "dnz-douarnenez-masson",
+    "place": "douarnenez",
+    "info": "dnz-i3056",
+    "type": "anecdote",
+    "title": "Le saccage de l'usine Masson, 14 juillet 1902",
+    "item": {
+      "title": "Le saccage de l'usine Masson, 14 juillet 1902",
+      "text": "Le 14 juillet 1902, 500 à 600 personnes se réunissent salle Lozac'h. Le drapeau rouge porte « Vive la main-d'œuvre » et « À bas les machines », puis il est replié. Le cortège part au son de deux clairons. Sur le port, il passe près de l'usine Masson, qui vient d'installer des machines à sertir les boîtes. En quelques minutes, sans préméditation, les soudeurs la saccagent. Plusieurs sont arrêtés et condamnés à de la prison. Les dégâts sont estimés à 75 000 F, et 250 000 boîtes ont été défoncées. Les ouvriers restent ensuite longtemps sur la place du Leurré, étonnés de leur geste, partagés entre fierté et crainte."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les turbulences sociales",
+        "url": "https://books.openedition.org/pur/11295"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. IV, § 38"
+  },
+  {
+    "id": "dnz-douarnenez-poincon",
+    "place": "douarnenez",
+    "info": "dnz-i3059",
+    "type": "anecdote",
+    "title": "Le poinçon du soudeur",
+    "item": {
+      "title": "Le poinçon du soudeur",
+      "text": "Autrefois, chaque soudeur marque ses boîtes d'un trait de poinçon personnel. Si une boîte est mal soudée ou bombée, elle est mise sur son compte. Mais elle n'est pas jetée : elle est ressoudée, puis vendue comme sardines de seconde qualité. Une sertisseuse, en 1902, ferme 300 à 400 boîtes à l'heure, contre 60 à 70 pour un bon soudeur."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les turbulences sociales",
+        "url": "https://books.openedition.org/pur/11295"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. IV, § 41"
+  },
+  {
+    "id": "dnz-douarnenez-caira",
+    "place": "douarnenez",
+    "info": "dnz-i3063",
+    "type": "anecdote",
+    "title": "« Toutes les machines on les brisera »",
+    "item": {
+      "title": "« Toutes les machines on les brisera »",
+      "text": "En 1909, les soudeurs refusent les machines à sertir. Dans les manifestations, on chante une Carmagnole adaptée : « Ça ira, ça ira, ça ira, toutes les machines on les brisera. » À Concarneau, des machines sont détruites en une nuit. Le ministre Viviani rappelle aux ouvriers qu'ils n'ont pas le droit de briser des machines, et dit aux patrons : « vous n'avez pas le droit de briser des existences humaines ». Les soudeurs seront pourtant vaincus : dès 1911, les sertisseuses arrivent à Douarnenez sans grande opposition."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les turbulences sociales",
+        "url": "https://books.openedition.org/pur/11295"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. IV, § 61, 64"
+  },
+  {
+    "id": "dnz-douarnenez-1909",
+    "place": "douarnenez",
+    "info": "dnz-i3065",
+    "type": "anecdote",
+    "title": "1909, l'année terrible",
+    "item": {
+      "title": "1909, l'année terrible",
+      "text": "En 1909, la grève des soudeurs contre les machines se mêle à celle des marins, qui protestent contre l'effondrement du prix de la sardine. Début octobre, un cortège conduit par François Stéphan, dit « Fanch Al Lagad », du syndicat des marins, veut entrer dans les usines. Le préfet et quinze gendarmes l'en empêchent. Il y a des blessés, et le maire, François Pencalet, marin-pêcheur, démissionne. Le 10 octobre, un contrat est signé entre usiniers et marins. Aux élections partielles qui suivent, deux candidats socialistes, Stéphan et Guyader, sont élus."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les turbulences sociales",
+        "url": "https://books.openedition.org/pur/11295"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. IV, § 68-75"
+  },
+  {
+    "id": "dnz-douarnenez-troupes",
+    "place": "douarnenez",
+    "info": "dnz-i3066",
+    "type": "anecdote",
+    "title": "Un soldat pour dix Douarnenistes",
+    "item": {
+      "title": "Un soldat pour dix Douarnenistes",
+      "text": "En 1909, Douarnenez, qui compte alors 13 500 habitants, accueille jusqu'à 1 400 soldats : fantassins, dragons et gendarmes. Cela fait un militaire pour dix habitants, enfants et vieillards compris. Ils sont là pour garder les usines et les machines. Tous les ports de pêche sont alors occupés par l'armée. Le général Jourdy cite ensuite à l'ordre du corps d'armée ceux qui ont maintenu l'ordre."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les turbulences sociales",
+        "url": "https://books.openedition.org/pur/11295"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. IV, § 84"
+  },
+  {
+    "id": "dnz-douarnenez-heure1905",
+    "place": "douarnenez",
+    "info": "dnz-i3068",
+    "type": "anecdote",
+    "title": "1905 : le travail à l'heure",
+    "item": {
+      "title": "1905 : le travail à l'heure",
+      "text": "Au début du XXe siècle, les ouvrières sont payées « au mille » de sardines travaillées. Mais un mille peut en compter 1 100 ou 1 200, et les femmes soupçonnent les patrons de les voler. En 1905, elles réclament d'être payées à l'heure. Le 11 février, l'usinier Charles Chancerelle accepte le principe, et ses confrères le suivent le 16. Plusieurs refusent ensuite d'appliquer l'accord, et des ouvrières sont renvoyées. Un référendum et une guerre d'affiches opposent le syndicat « rouge » à un syndicat « jaune » proche des patrons. Le 17 juillet, 965 femmes votent pour le travail à l'heure, 21 contre. Louis de Pénanros accepte le principe le 25 août 1905."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les turbulences sociales",
+        "url": "https://books.openedition.org/pur/11295"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. IV, § 89-93"
+  },
+  {
+    "id": "dnz-douarnenez-belbeoch",
+    "place": "douarnenez",
+    "info": "dnz-i3069",
+    "type": "anecdote",
+    "title": "Enfant de Marie et au syndicat « rouge »",
+    "item": {
+      "title": "Enfant de Marie et au syndicat « rouge »",
+      "text": "En 1905, des prêtres refusent l'absolution aux ouvrières qui réclament le travail à l'heure. Marie Belbéoch signe alors une affiche : « Je suis Enfant de Marie et je crois en Dieu, personne ne m'empêchera de pratiquer. Néanmoins, je suis venue à votre syndicat « rouge » parce que les patrons, qui se disent religieux, ne le sont pas. » Elle appelle les autres femmes à se syndiquer « sans renoncer à leurs croyances »."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les turbulences sociales",
+        "url": "https://books.openedition.org/pur/11295"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. IV, § 93-95"
+  },
+  {
+    "id": "dnz-douarnenez-gloaguen",
+    "place": "douarnenez",
+    "info": "dnz-i3071",
+    "type": "anecdote",
+    "title": "Une sardinière reçue à Moscou",
+    "item": {
+      "title": "Une sardinière reçue à Moscou",
+      "text": "En 1927, pour les dix ans de la révolution d'octobre, Catherine Gloaguen, veuve de pêcheur de Douarnenez, est reçue à Moscou par le président de la République des Soviets, Kalinine. La CGT unitaire organise le voyage. Les autorités soviétiques et la CGTU saluent en elle la victoire des sardinières bretonnes, à l'issue de la « grève de la misère » de l'hiver 1924-1925."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les turbulences sociales",
+        "url": "https://books.openedition.org/pur/11295"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. IV, § 99"
+  },
+  {
+    "id": "dnz-douarnenez-velly",
+    "place": "douarnenez",
+    "info": "dnz-i3073",
+    "type": "anecdote",
+    "title": "Le maire démis pour ne pas habiter la ville",
+    "item": {
+      "title": "Le maire démis pour ne pas habiter la ville",
+      "text": "En décembre 1919, les socialistes prennent la mairie de Douarnenez avec Fernand Le Goïc, professeur. Après le congrès de Tours (fin 1920), la majorité du conseil rejoint le parti communiste, mais Le Goïc reste à la SFIO. Le 25 février 1921, le Conseil d'État le démet de son mandat pour non-résidence. Il vient alors habiter Douarnenez et est réélu conseiller. Les communistes, majoritaires, élisent maire Sébastien Velly, tapissier de 43 ans : la première fois en France qu'un communiste est élu maire. Velly meurt le 18 juillet 1924 d'une phtisie galopante."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les turbulences sociales",
+        "url": "https://books.openedition.org/pur/11295"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. IV, § 102"
+  },
+  {
+    "id": "dnz-douarnenez-velly-date",
+    "place": "douarnenez",
+    "info": "dnz-i3074",
+    "type": "note",
+    "title": "À vérifier : quand Sébastien Velly est-il élu maire ?",
+    "text": "La fiche date l'élection de Sébastien Velly de juillet 1921. Le livre de Jean-Michel Le Boulanger la place après les élections partielles qui suivent l'éviction du maire Le Goïc par le Conseil d'État (25 février 1921), sans donner de mois. À confirmer avant toute correction de la fiche.",
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les turbulences sociales",
+        "url": "https://books.openedition.org/pur/11295"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. IV, § 102"
+  },
+  {
+    "id": "dnz-douarnenez-flanchec-bio",
+    "place": "douarnenez",
+    "info": "dnz-i3076",
+    "type": "anecdote",
+    "title": "Un maire « laissé pour compte de Lambé »",
+    "item": {
+      "title": "Un maire « laissé pour compte de Lambé »",
+      "text": "Daniel Le Flanchec est né à Trédrez, près de Lannion, a grandi à Landerneau et s'était installé à Lambézellec, près de Brest. Avant 1914, il soutenait la Bande à Bonnot. Élu maire de Douarnenez le 7 octobre 1924, à 43 ans, il est attaqué sur une affiche comme « laissé pour compte de Lambé ». Il répond : « Ils disent : pas d'étrangers à la mairie. Tas de farceurs, alors que le recteur, le percepteur, le receveur, les mareyeurs et les voleurs sont soit de Saint-Thégonnec ou de Tombouctou, mais défendent l'intérêt de leur classe et nous autres, le nôtre. »"
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les turbulences sociales",
+        "url": "https://books.openedition.org/pur/11295"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. IV, § 104, 177"
+  },
+  {
+    "id": "dnz-douarnenez-debut-greve",
+    "place": "douarnenez",
+    "info": "dnz-i3079",
+    "type": "note",
+    "title": "À vérifier : le premier jour de la grève de 1924",
+    "text": "La fiche place le débrayage chez Carnaud le vendredi 21 novembre 1924. Le livre de Jean-Michel Le Boulanger dit que les femmes de chez Carnaud débrayent le 20 novembre, que le mouvement se généralise le 24 et que toutes les usines sont en grève le 25. À confirmer.",
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les turbulences sociales",
+        "url": "https://books.openedition.org/pur/11295"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. IV, § 107-108"
+  },
+  {
+    "id": "dnz-douarnenez-nb-grevistes",
+    "place": "douarnenez",
+    "info": "dnz-i3082",
+    "type": "note",
+    "title": "À vérifier : combien de grévistes en 1924 ?",
+    "text": "La fiche parle de 2 100 grévistes, dont 1 600 femmes. Le livre de Jean-Michel Le Boulanger évoque « trois mille ouvriers et ouvrières en grève » et un cortège de trois mille personnes le 15 décembre. Les chiffres peuvent compter des groupes différents (grévistes, soutiens, familles) : à confirmer.",
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les turbulences sociales",
+        "url": "https://books.openedition.org/pur/11295"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. IV, § 114"
+  },
+  {
+    "id": "dnz-douarnenez-besoin",
+    "place": "douarnenez",
+    "info": "dnz-i3083",
+    "type": "anecdote",
+    "title": "« C'était le besoin »",
+    "item": {
+      "title": "« C'était le besoin »",
+      "text": "Des témoins de la grève de 1924 se souviennent. « C'était le besoin. On n'arrivait pas. Douarnenez a eu beaucoup de misère. » Une enfant raconte : « Quand j'avais mangé ma soupe, ma mère m'envoyait chercher un peu de café à l'épicerie. Quand je voyais toutes les boîtes de conserve sur l'étagère ! J'avais faim, j'aurais bien mangé tout ça. » Une autre précise : « C'était une grève pour le besoin. On n'était pas politique. On allait à la messe de neuf heures. » Ces témoignages ont été recueillis par Martin (1994)."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les turbulences sociales",
+        "url": "https://books.openedition.org/pur/11295"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. IV, § 115-117"
+  },
+  {
+    "id": "dnz-douarnenez-soupe",
+    "place": "douarnenez",
+    "info": "dnz-i3085",
+    "type": "anecdote",
+    "title": "La soupe de sprat des grévistes",
+    "item": {
+      "title": "La soupe de sprat des grévistes",
+      "text": "Pendant la grève de 1924, les marins se relaient pour aller en mer et rapportent du sprat. Avec ce poisson, on fait la soupe populaire, servie dans la cantine scolaire mise à disposition par la municipalité : 413 grévistes viennent dès le premier jour, le 29 novembre. En décembre, 2 000 à 2 200 repas complets sont servis chaque jour. À partir du 27 décembre, les lundis, mercredis et vendredis, on distribue aussi des vivres à emporter. Tout cela grâce aux souscriptions des journaux et des syndicats de toute la France."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les turbulences sociales",
+        "url": "https://books.openedition.org/pur/11295"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. IV, § 119-120, 172"
+  },
+  {
+    "id": "dnz-douarnenez-procession",
+    "place": "douarnenez",
+    "info": "dnz-i3086",
+    "type": "anecdote",
+    "title": "La « procession » quotidienne des grévistes",
+    "item": {
+      "title": "La « procession » quotidienne des grévistes",
+      "text": "Pendant la grève de 1924, la journée suit un rythme. Le matin, on timbre les cartes de grève pour toucher les secours, payés salle de la Justice. Chaque jour, une « procession » défile : les femmes âgées aux cheveux blancs en tête, puis le drapeau rouge, le commissaire de police et le garde-champêtre. « Et on chantait, on chantait », raconte Charles Tillon. D'autres surveillent les usines, tiennent les cantines à l'ancienne école, achètent ou « chinent » des vivres dans les campagnes : « ceux de l'intendance, comme disait de Gaulle »."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les turbulences sociales",
+        "url": "https://books.openedition.org/pur/11295"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. IV, § 121-122"
+  },
+  {
+    "id": "dnz-douarnenez-suspension",
+    "place": "douarnenez",
+    "info": "dnz-i3087",
+    "type": "anecdote",
+    "title": "Le maire suspendu après l'affaire du pont",
+    "item": {
+      "title": "Le maire suspendu après l'affaire du pont",
+      "text": "Le 4 décembre 1924, un camionneur veut déposer des conserves à la gare, au bout du pont qui relie Douarnenez à Tréboul. Des grévistes barrent la route. Le maire Le Flanchec et le député parisien Henriet, ceints de leurs écharpes, tentent d'arrêter les chevaux. Il y a des cris et des bousculades. Le maire dit que les gendarmes ont chargé, les gendarmes disent l'inverse. Le lendemain à 18 heures, le préfet suspend Le Flanchec pour un mois. Son adjoint Le Cossec assure l'intérim. Le Flanchec continue pourtant à parler dans la rue, et sa popularité grandit."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les turbulences sociales",
+        "url": "https://books.openedition.org/pur/11295"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. IV, § 123-124"
+  },
+  {
+    "id": "dnz-douarnenez-angele",
+    "place": "douarnenez",
+    "info": "dnz-i3088",
+    "type": "anecdote",
+    "title": "La « belle Angèle » et l'hôtel de Bretagne",
+    "item": {
+      "title": "La « belle Angèle » et l'hôtel de Bretagne",
+      "text": "Pendant la grève de 1924, les militants venus de Paris logent chez la « belle Angèle », gérante du vieil hôtel de Bretagne, près de la place de la Croix. Les patrons se réunissent à deux pas, à l'hôtel de France, rue Jean-Bart. Le journaliste Daniel Renoult, de L'Humanité, envoie chaque jour sa chronique. Passent aussi le député Henriet, Simonin, Lucie Colliard et un jeune des Jeunesses communistes, Charré, qui crée une section."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les turbulences sociales",
+        "url": "https://books.openedition.org/pur/11295"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. IV, § 125-126"
+  },
+  {
+    "id": "dnz-douarnenez-godard",
+    "place": "douarnenez",
+    "info": "dnz-i3090",
+    "type": "anecdote",
+    "title": "Trois ouvrières chez le ministre",
+    "item": {
+      "title": "Trois ouvrières chez le ministre",
+      "text": "Le 15 décembre 1924, trois mille personnes accompagnent à la gare la délégation de grévistes qui part pour Paris. Trois ouvrières rencontrent le ministre du Travail, Justin Godard : Anna Julien, caoutchouteuse chez Carnaud, Morvan et Alexia Pocquet. Elles sont accompagnées de deux secrétaires de la CGTU et de Lucie Colliard. Elles posent pour la une de L'Humanité. Les patrons n'ont rien cédé. Le même jour, un langoustier est perdu en Mauritanie : trois matelots et un jeune mousse ne reviendront plus au port du Rosmeur."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les turbulences sociales",
+        "url": "https://books.openedition.org/pur/11295"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. IV, § 128"
+  },
+  {
+    "id": "dnz-plomarch-cachin",
+    "place": "plomarch",
+    "info": "dnz-i3094",
+    "type": "anecdote",
+    "title": "Marcel Cachin raconte la ville d'Ys aux Plomarc'h",
+    "item": {
+      "title": "Marcel Cachin raconte la ville d'Ys aux Plomarc'h",
+      "text": "Pendant la grève de 1924, Marcel Cachin, figure du jeune parti communiste, vient à Douarnenez. Selon Charles Tillon, il « parlait breton » et les femmes de Douarnenez l'adoraient. Il se promène longuement aux Plomarc'h et, devant la baie, raconte la légende de la ville d'Ys. Sa canne brandie, il revit la destinée de Dahut et du roi Gradlon."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les turbulences sociales",
+        "url": "https://books.openedition.org/pur/11295"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. IV, § 136"
+  },
+  {
+    "id": "dnz-douarnenez-attentat",
+    "place": "douarnenez",
+    "info": "dnz-i3096",
+    "type": "anecdote",
+    "title": "Le soir du 1er janvier 1925",
+    "item": {
+      "title": "Le soir du 1er janvier 1925",
+      "text": "Il pleut sur Douarnenez ce jour de l'an 1925. À 18 heures, Le Flanchec chante au café L'Aurore, devant la Croix, à l'angle des rues Duguay-Trouin et Jean-Jaurès, avec son neveu et le député Henriet. On le demande : des coups de feu éclatent. Le maire est à terre, son neveu gravement blessé. On pense Le Flanchec mort, mais il est transporté à Quimper et vivra. La foule met à sac l'hôtel de France. Les dirigeants de la grève improvisent un meeting aux halles pour détourner la foule des maisons d'usiniers. En 1926, le préfet reconnaîtra leur « attitude responsable »."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les turbulences sociales",
+        "url": "https://books.openedition.org/pur/11295"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. IV, § 139-143"
+  },
+  {
+    "id": "dnz-douarnenez-retour",
+    "place": "douarnenez",
+    "info": "dnz-i3098",
+    "type": "anecdote",
+    "title": "Le retour de Le Flanchec, sans voix",
+    "item": {
+      "title": "Le retour de Le Flanchec, sans voix",
+      "text": "Le 5 janvier 1925, Le Flanchec revient à Douarnenez. Dix mille manifestants l'attendent à la gare. Debout sur une estrade, il ne peut pas parler : la balle lui a traversé le cou et abîmé les cordes vocales. Un millimètre, peut-être, a séparé la vie de la mort. Son extraordinaire voix de tribun, qui tonnait sous les halles, est réduite à un souffle. Des ouvrières chantent pour lui : « Notre maire n'est pas mort, car il vit encore. »"
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les turbulences sociales",
+        "url": "https://books.openedition.org/pur/11295"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. IV, § 147-148"
+  },
+  {
+    "id": "dnz-douarnenez-chansons",
+    "place": "douarnenez",
+    "info": "dnz-i3100",
+    "type": "anecdote",
+    "title": "Les chansons de la grève pour Le Flanchec",
+    "item": {
+      "title": "Les chansons de la grève pour Le Flanchec",
+      "text": "Après l'attentat du 1er janvier 1925, les ouvrières de la conserverie chantent pour leur maire : « On racontait dans Douarnenez, que Le Flanchec était enterré. Non, non, non, non, notre maire n'est pas mort, car il vit encore. » Sur l'air d'un cantique, elles ajoutent : « C'est Le Flanchec, c'est notre père, c'est Le Flanchec, c'est notre Roi. » Chaque jour de la grève, les cortèges avaient chanté « C'est Le Flanchec, c'est notre maire »."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les turbulences sociales",
+        "url": "https://books.openedition.org/pur/11295"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. IV, § 151-152"
+  },
+  {
+    "id": "dnz-douarnenez-date-accord",
+    "place": "douarnenez",
+    "info": "dnz-i3099",
+    "type": "note",
+    "title": "À vérifier : la date de l'accord de janvier 1925",
+    "text": "La fiche indique un accord signé le 6 janvier 1925 chez le juge de paix, avec reprise du travail le 8. Le livre de Jean-Michel Le Boulanger place la démission des plus durs du syndicat patronal le 7 janvier, puis l'acceptation du contrat par le nouveau bureau le lendemain, soit au 46e jour de grève. La fiche dit aussi l'accord fêté le 7 janvier. À confirmer.",
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les turbulences sociales",
+        "url": "https://books.openedition.org/pur/11295"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. IV, § 150"
+  },
+  {
+    "id": "dnz-douarnenez-enfant-de-marie",
+    "place": "douarnenez",
+    "info": "dnz-i3105",
+    "type": "anecdote",
+    "title": "Gréviste et Enfant de Marie",
+    "item": {
+      "title": "Gréviste et Enfant de Marie",
+      "text": "Pendant la grève de 1924, les ouvrières vont à la messe le matin et aux meetings le soir. Selon Charles Tillon, le comité de grève, élu par la foule des grévistes, écarte tout ce qui pourrait diviser : « Toutes allaient à la messe. » Quand Lucie Colliard se laisse aller à de l'anticléricalisme dans une réunion, une petite sardinière lui dit : « Ne touchez pas à la religion, madame, parce que si je suis gréviste, je suis Enfant de Marie. » L'anecdote est rapportée à l'Assemblée nationale par le député Jadé. Une ouvrière se souvient : « Il y avait quelque chose à l'église ? On allait toutes à l'église chanter. »"
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les turbulences sociales",
+        "url": "https://books.openedition.org/pur/11295"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. IV, § 168-171"
+  },
+  {
+    "id": "dnz-douarnenez-pencalet",
+    "place": "douarnenez",
+    "info": "dnz-i3106",
+    "type": "anecdote",
+    "title": "Trouver une candidate : Joséphine Pencalet",
+    "item": {
+      "title": "Trouver une candidate : Joséphine Pencalet",
+      "text": "Aux municipales de mai 1925, la liste de Le Flanchec présente une femme. Charles Tillon raconte que le plus dur fut de trouver une citoyenne qui accepte de jouer les « suffragettes, comme en Angleterre ». « Pas un ménage n'accepta le sacrifice. » Seule une veuve, Joséphine Pencalet, veuve du marin Le Ray, se dévoua : elle avait souvent porté le drapeau rouge, savait se moquer des menaces du préfet, trinquer avec les pêcheurs et rembarrer les blagueurs. Elle fait partie des dix premières femmes élues en France lors des municipales des 3 et 10 mai 1925."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les turbulences sociales",
+        "url": "https://books.openedition.org/pur/11295"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. IV, § 174-175"
+  },
+  {
+    "id": "dnz-douarnenez-proces",
+    "place": "douarnenez",
+    "info": "dnz-i3108",
+    "type": "anecdote",
+    "title": "Les briseurs de grève acquittés",
+    "item": {
+      "title": "Les briseurs de grève acquittés",
+      "text": "En octobre 1925 s'ouvre le procès des « assassins du premier janvier ». Les jurés sont douze Léonards (originaires du Léon), aucun n'est ouvrier, et les témoins sont malmenés. Les « jaunes » sont acquittés. Toute la gauche, les syndicats et même le journal Ouest-Éclair s'indignent, sans résultat."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les turbulences sociales",
+        "url": "https://books.openedition.org/pur/11295"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. IV, § 178"
+  },
+  {
+    "id": "dnz-douarnenez-drapeau",
+    "place": "douarnenez",
+    "info": "dnz-i3110",
+    "type": "anecdote",
+    "title": "Le drapeau du 20 juin 1940",
+    "item": {
+      "title": "Le drapeau du 20 juin 1940",
+      "text": "Selon l'historien Jean-Michel Le Boulanger, l'ancien maire Daniel Le Flanchec, toujours en fonction, refuse à deux reprises de ramener le drapeau français quand les Allemands arrivent à Douarnenez, le 20 juin 1940. Il est aussitôt destitué et quitte la ville pour vivre près de Lannion. Vendu aux nazis par sa compagne, il meurt à Buchenwald. L'historien juge ce geste « rarissime »."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les turbulences sociales",
+        "url": "https://books.openedition.org/pur/11295"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. IV, § 181"
+  },
+  {
+    "id": "dnz-ile-tristan-projets1919",
+    "place": "ile-tristan",
+    "info": "dnz-i3114",
+    "type": "anecdote",
+    "title": "Un grand port prévu entre l'île et le Flimiou",
+    "item": {
+      "title": "Un grand port prévu entre l'île et le Flimiou",
+      "text": "En 1919, l'État annonce un crédit de 200 millions de francs pour les ports de pêche. Douarnenez demande sa part. Trois projets sont étudiés : prolonger le grand môle de 200 m, bâtir un port en eau profonde à Tréboul (le souhait de la chambre de commerce de Quimper), ou fermer la passe entre le rocher du Flimiou et l'île Tristan. Les marins choisissent le deuxième, le 19 mai 1919. Il coûterait plus de 20 millions de francs, selon l'État. Adopté à l'unanimité par le conseil municipal en février 1920, il est finalement abandonné en 1927."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Le port de pêche",
+        "url": "https://books.openedition.org/pur/11296"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. V, § 3-8"
+  },
+  {
+    "id": "dnz-douarnenez-refus1927",
+    "place": "douarnenez",
+    "info": "dnz-i3116",
+    "type": "anecdote",
+    "title": "1927 : la ville refuse son grand port",
+    "item": {
+      "title": "1927 : la ville refuse son grand port",
+      "text": "Après huit ans de discussions, le conseil municipal, composé en grande partie de marins-pêcheurs, vote le 17 février 1927 l'abandon « pur et simple » du port en eau profonde près de l'île Tristan. Les collectivités avaient pourtant réuni l'argent : 3 050 000 F pour l'État, 2 millions pour le département, un million pour la ville. Le conseil exigeait que les deux tiers soient payés par l'État, pour que « ce ne soient pas toujours les pêcheurs qui paient ». Les prix ayant monté (de 6,1 à 7,55 millions de francs), le conseil renonce, alors qu'on lui proposait une taxe de 2 % au plus sur le poisson débarqué. Le 11 août 1927, l'État annule son engagement. Un projet plus modeste, avec deux môles abritant le vieux port, ne sera confié à une entreprise qu'en octobre 1937."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Le port de pêche",
+        "url": "https://books.openedition.org/pur/11296"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. V, § 27-45"
+  },
+  {
+    "id": "dnz-locronan-danielou",
+    "place": "locronan",
+    "info": "dnz-i3119",
+    "type": "anecdote",
+    "title": "Un maire de Locronan, sous-secrétaire d'État à la Marine marchande",
+    "item": {
+      "title": "Un maire de Locronan, sous-secrétaire d'État à la Marine marchande",
+      "text": "Daniélou, maire républicain de Locronan, fils et petit-fils de maires de Douarnenez, devient sous-secrétaire d'État à la Marine marchande. Le 14 décembre 1925, il fixe la participation de l'État à la moitié du coût du grand port de Douarnenez. Mais la municipalité de Douarnenez refuse. Quand il n'est plus en poste, un Lorientais, M. Le Nail, lui succède. Les crédits prévus pour Douarnenez vont alors à Lorient-Keroman, dont la construction est décidée en 1927. Selon l'historien Jean-Michel Le Boulanger, une occasion est perdue."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Le port de pêche",
+        "url": "https://books.openedition.org/pur/11296"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. V, § 29, 60"
+  },
+  {
+    "id": "dnz-douarnenez-buvettes",
+    "place": "douarnenez",
+    "info": "dnz-i3120",
+    "type": "anecdote",
+    "title": "Un bistrot par équipage",
+    "item": {
+      "title": "Un bistrot par équipage",
+      "text": "Au Rosmeur, chaque équipage a son café. « Il y a près de 500 buvettes à Douarnenez, presque une par équipage. On s'y retrouve en famille avant, après la pêche, on y partage les gains, on s'y réconforte après des nuits de mer parfois terribles. On y contracte aussi des dettes », rapporte la revue Ar Vag (1978). Ce système crée une fidélité entre chaque équipage et son bistrot. Pour l'historien Jean-Michel Le Boulanger, les cafetiers ont pesé pour que le port ne soit pas déplacé loin du Rosmeur."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Le port de pêche",
+        "url": "https://books.openedition.org/pur/11296"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. V, § 57-58"
+  },
+  {
+    "id": "dnz-douarnenez-chaine",
+    "place": "douarnenez",
+    "info": "dnz-i3121",
+    "type": "anecdote",
+    "title": "La chaîne traversière du Rosmeur",
+    "item": {
+      "title": "La chaîne traversière du Rosmeur",
+      "text": "Le 8 octobre 1924, cinq thoniers viennent d'être jetés à la côte. Les pêcheurs demandent une chaîne tendue entre le môle et le vivier du Rosmeur. Quand un bateau dérive, son ancre doit s'accrocher à la chaîne avant que le navire ne soit projeté sur les roches. L'alignement est choisi avec les usagers, à 200 m de l'extrémité du môle. Les travaux ont lieu en 1925. Le port abrite alors environ 700 chaloupes et canots et une quarantaine de bateaux de 25 à 100 tonneaux. La chaîne est remplacée par une neuve en 1935."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Le port de pêche",
+        "url": "https://books.openedition.org/pur/11296"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. V, § 47-48, 65"
+  },
+  {
+    "id": "dnz-plomarch-echouages",
+    "place": "plomarch",
+    "info": "dnz-i3122",
+    "type": "anecdote",
+    "title": "Des bateaux jetés sur les falaises, entre les Plomarc'h et le Ris",
+    "item": {
+      "title": "Des bateaux jetés sur les falaises, entre les Plomarc'h et le Ris",
+      "text": "Le port du Rosmeur est mal abrité. La houle, renvoyée par la côte, rend le plan d'eau incertain. En 1918, trois thoniers sont jetés sur les falaises entre les Plomarc'h et le Ris. En 1926, c'est une goélette. En 1930, un thonier et trois chaloupes à moteur. Les ingénieurs réclament un grand port protégé : le môle abri de 200 m ne sera construit que de 1956 à 1958."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Le port de pêche",
+        "url": "https://books.openedition.org/pur/11296"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. V, § 65"
+  },
+  {
+    "id": "dnz-ile-tristan-carriere",
+    "place": "ile-tristan",
+    "info": "dnz-i3128",
+    "type": "anecdote",
+    "title": "1938 : une carrière sur l'île Tristan",
+    "item": {
+      "title": "1938 : une carrière sur l'île Tristan",
+      "text": "En 1938, le chantier du nouveau port de Douarnenez doit prendre ses enrochements à la pointe de l'île Tristan, où l'on ouvre une carrière. Les Beaux-Arts, la commission supérieure des sites et la commission départementale ont donné leur accord. Mais le propriétaire de l'île, Jacques Richepin, fils du poète Jean Richepin, engage une procédure. L'affaire fait grand bruit : Paris-Soir titre le 12 octobre 1938 : « On détruit l'île où Tristan aima Yseult. » L'ingénieur en chef répond que le fort et le phare resteront, et que l'opération fait économiser 1,5 million de francs."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Le port de pêche",
+        "url": "https://books.openedition.org/pur/11296"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. V, § 86-88"
+  },
+  {
+    "id": "dnz-ile-tristan-polemique",
+    "place": "ile-tristan",
+    "info": "dnz-i3130",
+    "type": "anecdote",
+    "title": "L'île Tristan et la légende de la ville engloutie",
+    "item": {
+      "title": "L'île Tristan et la légende de la ville engloutie",
+      "text": "En 1938, la carrière de l'île Tristan fait polémique. Les marins de Tréboul défendent la pointe, abri naturel d'une flottille de 180 bateaux. Le maire Daniel Le Flanchec écrit : « Qu'on laisse cette île bien tranquillement, reposer dans les flots. » Le propriétaire, François Richepin, ajoute qu'avec d'autres extractions « l'île Tristan tout entière sera engloutie sous les flots, à l'instar de telle autre cité bretonne de la légende ». Il propose aussi aux Ponts et Chaussées de prendre la carrière toute proche de Poullan."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Le port de pêche",
+        "url": "https://books.openedition.org/pur/11296"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. V, § 92-99"
+  },
+  {
+    "id": "dnz-ile-tristan-petition",
+    "place": "ile-tristan",
+    "info": "dnz-i3131",
+    "type": "anecdote",
+    "title": "La pétition « Sauver l'île Tristan »",
+    "item": {
+      "title": "La pétition « Sauver l'île Tristan »",
+      "text": "Le 8 décembre 1938, le journal Le Temps publie une pétition « Sauver l'île Tristan », lancée par la Société pour l'esthétique générale de la France. Elle est signée par de nombreuses personnalités, dont 33 membres de l'Institut, parmi lesquelles Georges Duhamel et le général Weygand : « La beauté de notre pays est le plus grand de nos biens ». Vingt jours plus tard, le 27 décembre 1938, le Conseil d'État ordonne l'arrêt de l'extraction. La carrière du Mont, à Poullan, la remplace dès janvier 1939, avec un surcoût de près de 3 millions de francs. Pour l'historien, l'affaire est un moment où la notion de patrimoine naît dans le débat public."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Le port de pêche",
+        "url": "https://books.openedition.org/pur/11296"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. V, § 100-104"
+  },
+  {
+    "id": "dnz-douarnenez-usines-date",
+    "place": "douarnenez",
+    "info": "dnz-i3137",
+    "type": "note",
+    "title": "À vérifier : les 18 usines et les 1 850 salariés, en 1933 ou en 1947 ?",
+    "text": "La fiche dit : « En 1933, 18 usines emploient encore jusqu'à 1 850 personnes ». Le livre de Jean-Michel Le Boulanger donne ces mêmes chiffres, 18 usines de conserves et 1 850 travailleurs, pour l'année 1947. À confirmer auprès d'une troisième source avant de corriger la fiche.",
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Le port de pêche",
+        "url": "https://books.openedition.org/pur/11296"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. V, § 122-124"
+  },
+  {
+    "id": "dnz-douarnenez-republique",
+    "place": "douarnenez",
+    "info": "dnz-i3140",
+    "type": "anecdote",
+    "title": "La « République de Douarnenez »",
+    "item": {
+      "title": "La « République de Douarnenez »",
+      "text": "Dans la baie, les Douarnenistes défendent le filet droit contre la bolinche, filet tournant. Leur baie, disent-ils, n'est pas un simple plan d'eau : ils la voient jusqu'à la ligne Saint-Mathieu-pointe du Van. En 1941, l'administration interdit le filet tournant à l'est d'une ligne Pen-Hir-Luguéné. L'arrêté du 16 juin 1951 fixe la limite du Toulinguet à la pointe du Van, en passant par la Parquette, la Basse Vieille et Tévennec. Pour les bolincheurs, la baie est interdite et son entrée devient un territoire frontière avec « la République de Douarnenez », expression de l'administrateur Jean Bélingard."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Le port de pêche",
+        "url": "https://books.openedition.org/pur/11296"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. V, § 134-136, 143"
+  },
+  {
+    "id": "dnz-douarnenez-1951",
+    "place": "douarnenez",
+    "info": "dnz-i3141",
+    "type": "anecdote",
+    "title": "Octobre 1951 : des pommes de terre dans la baie",
+    "item": {
+      "title": "Octobre 1951 : des pommes de terre dans la baie",
+      "text": "Les 8, 9 et 10 octobre 1951, des bolincheurs d'Audierne et du Guilvinec entrent dans la baie de Douarnenez. Une centaine de pinasses à filets droits et cinq thoniers les attendent, les empêchent de pêcher et les poursuivent jusque dans la zone autorisée, au nord du raz de Sein. Les tangons de thoniers démâtent deux pinasses, dont La Jeanine d'Audierne. Selon la presse, des coups de fusil auraient été tirés. Des pommes de terre, elles, ont certainement servi de projectiles. Des vedettes de l'inscription maritime et un navire de la Marine nationale, Le Grenadier, sillonnent la baie."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Le port de pêche",
+        "url": "https://books.openedition.org/pur/11296"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. V, § 137"
+  },
+  {
+    "id": "dnz-douarnenez-record1954",
+    "place": "douarnenez",
+    "info": "dnz-i3145",
+    "type": "anecdote",
+    "title": "1954 : record de sardines, puis disette",
+    "item": {
+      "title": "1954 : record de sardines, puis disette",
+      "text": "En 1954, Douarnenez pêche 5 465 tonnes de sardines, record absolu du port, qui redevient le premier port sardinier de France. Ouest-France titre : « Et vive le filet droit ». L'année suivante, la sardine disparaît : 387 tonnes seulement sont débarquées, puis 74 tonnes en 1957. Les ports finistériens reçoivent des crédits de solidarité. Douarnenez, « le port le plus touché », touche 4,1 millions de francs."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Le port de pêche",
+        "url": "https://books.openedition.org/pur/11296"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. V, § 144"
+  },
+  {
+    "id": "dnz-douarnenez-1958",
+    "place": "douarnenez",
+    "info": "dnz-i3147",
+    "type": "anecdote",
+    "title": "18 août 1958 : 110 tonnes de sardines dans le port",
+    "item": {
+      "title": "18 août 1958 : 110 tonnes de sardines dans le port",
+      "text": "Le 18 août 1958, les pinasses douarnenistes bloquent les entrées du port avec des chaînes et des amarres, pavillon tricolore au mât. Un bolincheur du Guilvinec, Le Patriote (110 CV), coupe une amarre et entre. D'autres le suivent, dont le Jean-Claude d'Audierne. Les chaînes se rompent, le bastingage de la Petite Thérèse est enfoncé et le mât du Jouet des flots brisé. Sur les quais, une foule bloque les intrus. Pêcheurs, bolincheurs et touristes se bombardent de sardines : 110 tonnes sont jetées dans le port. « J'te dis pas l'odeur quand elles ont commencé à flotter », se rappelle un témoin. Les pertes sont estimées à dix ou douze millions de francs."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Le port de pêche",
+        "url": "https://books.openedition.org/pur/11296"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. V, § 147"
+  },
+  {
+    "id": "dnz-douarnenez-gaby",
+    "place": "douarnenez",
+    "info": "dnz-i3148",
+    "type": "anecdote",
+    "title": "« Tonton Gaby », jambe amputée en 1958",
+    "item": {
+      "title": "« Tonton Gaby », jambe amputée en 1958",
+      "text": "Le 1er octobre 1958, des bolincheurs entrent dans la baie et vendent à la criée avant le retour des sardiniers. On place des troncs d'arbres sur les accès au port pour retenir les camions. Gaby Quéméner, secrétaire du syndicat CGT et conseiller municipal, ordonne à un camionneur de s'arrêter. Le camion accélère et passe sur sa jambe. Il est hospitalisé et amputé. Le lendemain, les dragueurs de mines de la Marine nationale mouillent devant le port. Le ministre supprime les limites de pêche en baie à partir du 1er janvier 1959."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Le port de pêche",
+        "url": "https://books.openedition.org/pur/11296"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. V, § 150-151"
+  },
+  {
+    "id": "dnz-port-musee-bolchevicks",
+    "place": "port-musee",
+    "info": "dnz-i3150",
+    "type": "anecdote",
+    "title": "Les « chantiers bolchevicks » du Port-Rhu",
+    "item": {
+      "title": "Les « chantiers bolchevicks » du Port-Rhu",
+      "text": "Les premiers Douarnenistes à pêcher à la bolinche dans la baie sont des Tréboulistes. Jean Poriel arme le Carpe Diem dès 1957. François Ralec a la Marie-Josèphe, Jean Nouy la Petite Sainte. Pierre Lastennet, lui, a le Massabielle, construit en 1951 aux « chantiers bolchevicks », sur le Port-Rhu. En 1958, pendant la « guerre de la bolinche », ils restent pourtant hors de la baie, pêchant en baie de Concarneau et vendant à Camaret ou Audierne : « On était interdit de séjour à Douarnenez », dit l'un d'eux."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Le port de pêche",
+        "url": "https://books.openedition.org/pur/11296"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. V, § 153"
+  },
+  {
+    "id": "dnz-douarnenez-70ha",
+    "place": "douarnenez",
+    "info": "dnz-i4002",
+    "type": "anecdote",
+    "title": "La plus petite commune du Finistère",
+    "item": {
+      "title": "La plus petite commune du Finistère",
+      "text": "Quand Douarnenez devient commune en 1790, on lui attribue seulement 70 hectares. En 1921, plus de 12 000 habitants s'y entassent. Elle reste, avec les îles à part, la plus petite commune du département. Lors de l'enquête de 1926 sur son extension, le commissaire enquêteur note que la ville n'a sur son territoire ni gare, ni cimetière, ni école primaire supérieure, ni usine à gaz, ni abattoirs. Elle déborde peu à peu sur Ploaré, Tréboul et Pouldavid. Les quatre communes ne fusionnent qu'en 1945."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Déclin démographique et banalisation urbaine",
+        "url": "https://books.openedition.org/pur/11298"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. VI, § 8, 11"
+  },
+  {
+    "id": "dnz-douarnenez-centre",
+    "place": "douarnenez",
+    "info": "dnz-i4009",
+    "type": "anecdote",
+    "title": "Le vieux Douarnenez se vide",
+    "item": {
+      "title": "Le vieux Douarnenez se vide",
+      "text": "Vers 1911, le quartier du port, Douarnenez-centre, compte 13 753 habitants, soit 57 % de l'agglomération. En 1990, il n'en compte plus que 3 893, soit 23,65 % des 16 457 habitants de l'ensemble. Les logements se sont construits ailleurs, à Ploaré et à Tréboul, et la mairie, la poste et les affaires maritimes ont quitté le centre. En 1990, la population de Tréboul est de 5 550 habitants."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Déclin démographique et banalisation urbaine",
+        "url": "https://books.openedition.org/pur/11298"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. VI, § 31-33"
+  },
+  {
+    "id": "dnz-douarnenez-bolomig",
+    "place": "douarnenez",
+    "info": "dnz-i4013",
+    "type": "anecdote",
+    "title": "Le Bolomig, symbole de la ville",
+    "item": {
+      "title": "Le Bolomig, symbole de la ville",
+      "text": "Le Bolomig est une statuette de style égyptien posée sur une fontaine de la place de la Croix. Elle est installée en 1861, l'année où l'eau arrive à Douarnenez-centre. En 1932, l'automobile la chasse. Elle revient en 1990, quand le centre devient en partie piéton. L'historien Jean-Michel Le Boulanger y voit le seul symbole de la ville, mais qui ne peut plus tenir ce rôle depuis que le centre s'est vidé. En mars 1997, lors de la manifestation « Douarnenez debout ! », un autocollant est collé sur son ventre."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Déclin démographique et banalisation urbaine",
+        "url": "https://books.openedition.org/pur/11298"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. VI, § 59"
+  },
+  {
+    "id": "dnz-douarnenez-matra",
+    "place": "douarnenez",
+    "info": "dnz-i4016",
+    "type": "anecdote",
+    "title": "Quand la sardine n'est plus le premier employeur",
+    "item": {
+      "title": "Quand la sardine n'est plus le premier employeur",
+      "text": "Dans les années 1990, le premier employeur de Douarnenez est Matra Communication, avec près de 550 salariés. L'usine, installée à Lannugat, a repris en 1979 l'usine de téléphones Depaepe, ouverte en 1972. Elle fabrique des Minitels, puis des visiophones et des radios de défense. Selon Jean-Michel Le Boulanger, c'est la première fois dans l'histoire de la ville qu'une activité maritime ne tient pas cette première place."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Déclin démographique et banalisation urbaine",
+        "url": "https://books.openedition.org/pur/11298"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. VI, § 75-76"
+  },
+  {
+    "id": "dnz-douarnenez-debits",
+    "place": "douarnenez",
+    "info": "dnz-i4021",
+    "type": "anecdote",
+    "title": "Un débit de boissons pour 112 habitants",
+    "item": {
+      "title": "Un débit de boissons pour 112 habitants",
+      "text": "Vers 1960, les enquêtes de Nicole Piriou et de Jean-Pierre Dubois comptent à Douarnenez un débit de boissons pour 112 habitants, contre un pour 339 en moyenne nationale. Les commerces d'alimentation sont aussi plus nombreux qu'ailleurs, un pour 113 habitants contre un pour 129. Les chercheurs y voient l'héritage d'une ville composée de quatre bourgs, chacun avec ses commerces."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Déclin démographique et banalisation urbaine",
+        "url": "https://books.openedition.org/pur/11298"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. VI, § 47"
+  },
+  {
+    "id": "dnz-douarnenez-pois",
+    "place": "douarnenez",
+    "info": "dnz-i4027",
+    "type": "anecdote",
+    "title": "Des petits pois dans les conserveries",
+    "item": {
+      "title": "Des petits pois dans les conserveries",
+      "text": "Dès les années 1910, huit usines de Douarnenez et de Tréboul mettent aussi en boîte des petits pois, achetés aux paysans du cap Sizun, du Porzay et du nord du pays bigouden. La campagne dure cinq à six semaines, en juin. Les légumes demandent beaucoup d'eau pour être lavés, or la ville en manque : en juin 1921, une sécheresse suspend la mise en boîte. En juillet 1929, la sardine arrive en pleine saison des pois. Certaines usines préfèrent finir les pois et n'achètent plus de poisson, ce qui conduit les pêcheurs à ne plus prendre la mer. L'écrivain Auguste Dupouy s'en inquiète dans La Dépêche de Brest du 4 juillet 1929."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, L'industrie de la conserve : le temps du reflux",
+        "url": "https://books.openedition.org/pur/11299"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. VII, § 7"
+  },
+  {
+    "id": "dnz-douarnenez-musique",
+    "place": "douarnenez",
+    "info": "dnz-i4030",
+    "type": "anecdote",
+    "title": "De la musique à l'usine Béziers",
+    "item": {
+      "title": "De la musique à l'usine Béziers",
+      "text": "Le 12 septembre 1931, La Dépêche de Brest visite l'usine Béziers de la rue d'Ys, où près de 200 femmes étêtent, cuisent et mettent en boîte la sardine. La direction vient d'y installer un poste de TSF, un amplificateur et des haut-parleurs, ainsi qu'un microphone pour transmettre les ordres. Le soir, quand la fatigue gagne les équipes, la musique est diffusée dans l'atelier, et des chanteuses viennent reprendre les refrains à la mode devant le micro. Le journal salue une « œuvre moralisatrice » destinée, pense-t-il, à se généraliser."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, L'industrie de la conserve : le temps du reflux",
+        "url": "https://books.openedition.org/pur/11299"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. VII, § 10"
+  },
+  {
+    "id": "dnz-douarnenez-sud",
+    "place": "douarnenez",
+    "info": "dnz-i4033",
+    "type": "anecdote",
+    "title": "Les ouvrières parties travailler au Pays basque",
+    "item": {
+      "title": "Les ouvrières parties travailler au Pays basque",
+      "text": "Entre les deux guerres, quand la sardine manque ou que les usines du sud ont besoin de bras, des femmes de Douarnenez et de Tréboul partent travailler à Ciboure (où les Chancerelle s'installent en 1917), à Saint-Jean-de-Luz (Béziers, 1927) ou chez Paulet. Elles voyagent en train par groupes, avec des changements à Quimper, Nantes et Bordeaux. Une ancienne se souvient : « On partait à 4 heures d'ici et on arrivait le lendemain à midi. » Elles logent six mois en dortoir, dans des lits de fer. Certaines familles interdisent le départ de leurs filles. D'autres jeunes femmes se marient sur place avec des Basques. Même les contremaîtresses et les gérants viennent du Finistère."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, L'industrie de la conserve : le temps du reflux",
+        "url": "https://books.openedition.org/pur/11299"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. VII, § 15"
+  },
+  {
+    "id": "dnz-douarnenez-delecluse",
+    "place": "douarnenez",
+    "info": "dnz-i4036",
+    "type": "anecdote",
+    "title": "Emmanuel Delécluse, maire et archéologue",
+    "item": {
+      "title": "Emmanuel Delécluse, maire et archéologue",
+      "text": "Emmanuel Delécluse, maire de Douarnenez de 1896 à 1905, préside la chambre de commerce et est vice-président de la Société archéologique du Finistère. Passionné de mégalithes et de ruines gallo-romaines, il parle breton avec aisance. À sa mort, en 1931, le président de la Société archéologique, Henri Waquet, écrit que personne ne connaissait mieux que lui les environs de Douarnenez et qu'il avait un sentiment très vif « des choses bretonnes ». L'auteur du livre rappelle qu'il ne représentait pas tous les conserveurs, dont beaucoup ne partageaient pas cette culture."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, L'industrie de la conserve : le temps du reflux",
+        "url": "https://books.openedition.org/pur/11299"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. VII, § 18"
+  },
+  {
+    "id": "dnz-douarnenez-guerre",
+    "place": "douarnenez",
+    "info": "dnz-i4038",
+    "type": "anecdote",
+    "title": "Des conserveurs dans la Résistance",
+    "item": {
+      "title": "Des conserveurs dans la Résistance",
+      "text": "Sous l'Occupation, les conserveries doivent livrer une partie de leur production au ravitaillement et à l'occupant. Certaines livrent aussi des caisses de poisson aux maquis de la région. Paul-Édouard Paulet, Jean Leray et Victor Audren fils partent pour l'Angleterre. Georges, Paul et Gonzague Chancerelle entrent dans la Résistance intérieure. Faute de poisson, on met en boîte d'autres produits, comme des « oreillons d'abricot »."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, L'industrie de la conserve : le temps du reflux",
+        "url": "https://books.openedition.org/pur/11299"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. VII, § 19"
+  },
+  {
+    "id": "dnz-douarnenez-olive",
+    "place": "douarnenez",
+    "info": "dnz-i4042",
+    "type": "anecdote",
+    "title": "Sardine à l'huile d'olive, ou à l'huile d'olive pure ?",
+    "item": {
+      "title": "Sardine à l'huile d'olive, ou à l'huile d'olive pure ?",
+      "text": "Au début des années 1950, deux étiquettes existent. « Sardine à l'huile d'olive pure » est réservée à un poisson cuit puis recouvert d'huile d'olive. Si la sardine est cuite dans de l'huile d'arachide, puis recouverte d'huile d'olive, elle devient « sardine à l'huile d'olive ». L'arachide vient alors d'Afrique-Occidentale française, l'olive d'Espagne, d'Italie, de Tunisie ou d'Algérie. Les usines de France consomment alors environ 7 000 tonnes d'huile par an."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, L'industrie de la conserve : le temps du reflux",
+        "url": "https://books.openedition.org/pur/11299"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. VII, § 24"
+  },
+  {
+    "id": "dnz-douarnenez-maroc",
+    "place": "douarnenez",
+    "info": "dnz-i4044",
+    "type": "anecdote",
+    "title": "Les sardines congelées du Maroc",
+    "item": {
+      "title": "Les sardines congelées du Maroc",
+      "text": "En 1961, un groupe de conserveurs, dont le Douarnéniste Paulet (120 ouvrières saisonnières et 10 ouvriers permanents), décide d'importer des sardines congelées du Maroc. 835 tonnes sont débarquées à Douarnenez, l'équivalent de 40 % du tonnage de sardines de rogue de l'année. Elles arrivent surtout en mars-juin et en octobre-décembre, quand la pêche locale est creuse. Le prix est très inférieur, la qualité aussi. Pour Jean-Michel Le Boulanger, c'est l'une des premières fractures de l'équation ancienne : pêche du port égale produit des usines."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, L'industrie de la conserve : le temps du reflux",
+        "url": "https://books.openedition.org/pur/11299"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. VII, § 28-29"
+  },
+  {
+    "id": "dnz-douarnenez-froid",
+    "place": "douarnenez",
+    "info": "dnz-i4046",
+    "type": "anecdote",
+    "title": "La fin du travail de nuit",
+    "item": {
+      "title": "La fin du travail de nuit",
+      "text": "Pendant un siècle, les femmes d'usine travaillent quand le poisson arrive, de jour comme de nuit. Les chambres froides changent cela dans les années 1950-1960. Elles permettent de congeler et d'importer, donc de donner du travail toute l'année, et rien n'oblige plus à travailler la nuit. L'auteur parle de « rupture radicale » : le temps du travail ne dépend plus de la fraîcheur du poisson. En ce début des années 1960, l'usine reste pourtant très locale : sur 139 employés de Leray, quatre seulement n'habitent pas Douarnenez."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, L'industrie de la conserve : le temps du reflux",
+        "url": "https://books.openedition.org/pur/11299"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. VII, § 32"
+  },
+  {
+    "id": "dnz-port-musee-lebris",
+    "place": "port-musee",
+    "info": "dnz-i4048",
+    "type": "anecdote",
+    "title": "Du garage de la rue Grivart au musée",
+    "item": {
+      "title": "Du garage de la rue Grivart au musée",
+      "text": "L'usine Le Bris naît en 1951 dans un garage de la rue Grivart. Joseph Le Bris, fils d'un menuisier devenu mareyeur vers 1925, et son épouse y produisent, avec un autoclave et une sertisseuse, 350 à 360 caisses de 100 boîtes la première année. Ils passent au thon au naturel en 1955, puis s'installent fin 1956 à Port-Rhu (50 postes). Ils mettent en boîte des haricots verts de 1961 à 1965, puis des sardines congelées du Maroc. L'usine emploie jusqu'à 156 salariés en 1977 et ferme dans les années 1980. En 1985, ses bâtiments de la place de l'Enfer accueillent le musée du Marin, devenu le Musée du bateau."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, L'industrie de la conserve : le temps du reflux",
+        "url": "https://books.openedition.org/pur/11299"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. VII, § 36"
+  },
+  {
+    "id": "dnz-douarnenez-hother",
+    "place": "douarnenez",
+    "info": "dnz-i4057",
+    "type": "anecdote",
+    "title": "Quatre nations au Port-Rhu, en juillet 1914",
+    "item": {
+      "title": "Quatre nations au Port-Rhu, en juillet 1914",
+      "text": "En juillet 1914, le Port-Rhu voit cohabiter quatre pays. Un brick allemand, le Hother, un trois-mâts danois, l'Acta, une goélette hollandaise, l'Agatha, et une goélette norvégienne, le Nordstiernen, viennent de livrer des barils de rogue de Bergen, l'appât de la sardine. Une goélette française, La Bretonne, armée par le conserveur concarnois Billette, apporte aussi de la rogue de Bergen. Le sloop Notre-Dame-de-Rumengol, commandé par Muzellec, décharge des voliges venues du Faou. Trente-cinq bateaux entrent dans la ria ce mois-là. La guerre met fin à ce trafic international."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Le destin contrasté des ports",
+        "url": "https://books.openedition.org/pur/11300"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. VIII, § 2-3"
+  },
+  {
+    "id": "dnz-douarnenez-record1934",
+    "place": "douarnenez",
+    "info": "dnz-i4059",
+    "type": "anecdote",
+    "title": "Le record du Port-Rhu : 393 navires en 1934",
+    "item": {
+      "title": "Le record du Port-Rhu : 393 navires en 1934",
+      "text": "Le record d'entrées de navires au Port-Rhu date de 1934 : 393 bateaux, presque tous français. On compte 302 dundees (voiliers à deux mâts), 46 vapeurs, 22 sloops, 11 bateaux à moteur, 10 goélettes, un trois-mâts et un cotre. Quelques caboteurs, qui font la liaison Brest-Douarnenez deux ou trois fois par mois, gonflent ce chiffre. En 1937, les entrées retombent à 295. Le dundee Reine-Léontine fréquente le port pendant vingt ans."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Le destin contrasté des ports",
+        "url": "https://books.openedition.org/pur/11300"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. VIII, § 8-9"
+  },
+  {
+    "id": "dnz-douarnenez-manoeuvres",
+    "place": "douarnenez",
+    "info": "dnz-i4063",
+    "type": "anecdote",
+    "title": "« Nous ne sommes pas des manœuvres »",
+    "item": {
+      "title": "« Nous ne sommes pas des manœuvres »",
+      "text": "Dans un texte de 1927, le docteur Mével raconte une scène vue sur le quai du Port-Rhu, un hiver de misère où les femmes faisaient la queue à la mairie pour les secours. Un charbonnier accoste. Le capitaine propose cent sous à des marins pour deux heures de déchargement. Le groupe reste immobile. L'un d'eux répond avec un léger haussement d'épaules : « Nous ne sommes pas des manœuvres. » Mével y voit une fierté de pêcheur, qui se contente de « labourer le champ de la mer ». L'auteur du livre en tire que le port de commerce n'a jamais été vraiment intégré à la communauté de Douarnenez."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Le destin contrasté des ports",
+        "url": "https://books.openedition.org/pur/11300"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. VIII, § 13-14"
+  },
+  {
+    "id": "dnz-port-musee-chaloupes",
+    "place": "port-musee",
+    "info": "dnz-i4065",
+    "type": "anecdote",
+    "title": "Aucune des 600 chaloupes ne subsiste",
+    "item": {
+      "title": "Aucune des 600 chaloupes ne subsiste",
+      "text": "Au début du XXe siècle, Douarnenez compte environ 600 chaloupes sardinières. Il n'en reste aucune. Pour l'historien Jean-Michel Le Boulanger, un bateau est un outil de travail, forcément éphémère. C'est ce constat qui pousse l'association Treizour, fondée en 1979, à collecter les bateaux qui pourrissent sur les grèves et dans les vases. La chaloupe An Eostig, construite en 1992, est donc une reproduction."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Le destin contrasté des ports",
+        "url": "https://books.openedition.org/pur/11300"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. VIII, § 34"
+  },
+  {
+    "id": "dnz-ile-tristan-voile",
+    "place": "ile-tristan",
+    "info": "dnz-i4070",
+    "type": "anecdote",
+    "title": "L'île Tristan, centre de voile manqué",
+    "item": {
+      "title": "L'île Tristan, centre de voile manqué",
+      "text": "En 1965, l'État veut créer des centres régionaux de voile. Douarnenez se porte candidate et pense à l'île Tristan, à l'entrée du futur port de plaisance. Le propriétaire, M. Richepin, refuse de vendre, même après une intervention du préfet. Le conseil municipal autorise l'expropriation le 11 juin 1966. Le maire Camille Réaud juge qu'il faut « mettre dans la balance » les quelques jours que M. Richepin passe à Douarnenez et l'intérêt de toute la jeunesse. Mais l'État choisit Beg Rohu, dans le Morbihan, et l'île reste privée."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Le destin contrasté des ports",
+        "url": "https://books.openedition.org/pur/11300"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. VIII, § 28"
+  },
+  {
+    "id": "dnz-ile-tristan-conservatoire",
+    "place": "ile-tristan",
+    "info": "dnz-i4071",
+    "type": "anecdote",
+    "title": "Une île difficile à acquérir",
+    "item": {
+      "title": "Une île difficile à acquérir",
+      "text": "Le 12 octobre 1990, le Conservatoire du littoral obtient une déclaration d'utilité publique pour acheter l'île Tristan. Il invoque le risque immobilier et le mauvais état de l'île, qui avait beaucoup souffert de l'ouragan de 1987. Un des propriétaires, Christian Richepin, conteste : l'île est déjà site classé depuis 1934. Le tribunal administratif lui donne raison, mais le Conseil d'État permet finalement l'acquisition. À l'époque, l'île n'est visitable que quelques jours par an, sous le contrôle du propriétaire."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Le destin contrasté des ports",
+        "url": "https://books.openedition.org/pur/11300"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. VIII, § 112-113"
+  },
+  {
+    "id": "dnz-port-musee-expo80",
+    "place": "port-musee",
+    "info": "dnz-i4073",
+    "type": "anecdote",
+    "title": "Des usines transformées en musée",
+    "item": {
+      "title": "Des usines transformées en musée",
+      "text": "En 1980, l'association Treizour organise sa première exposition dans une ancienne conserverie, l'usine Guy. En 1981, la revue Le Chasse-Marée et la fédération régionale pour le patrimoine maritime s'installent à Douarnenez. En 1985, le musée du Marin prend place dans l'usine Le Bris, place de l'Enfer. Il devient municipal et reçoit un conservateur. À côté, les Ateliers de l'Enfer forment aux métiers de la charpente marine."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Le destin contrasté des ports",
+        "url": "https://books.openedition.org/pur/11300"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. VIII, § 36-38"
+  },
+  {
+    "id": "dnz-port-musee-projet87",
+    "place": "port-musee",
+    "info": "dnz-i4075",
+    "type": "anecdote",
+    "title": "« Douarnenez-port de mer » : le projet de 1987",
+    "item": {
+      "title": "« Douarnenez-port de mer » : le projet de 1987",
+      "text": "En mars 1987, Le Chasse-Marée, la fédération régionale pour le patrimoine maritime et Treizour remettent à la mairie un dossier de 61 pages intitulé « Douarnenez-port de mer ». Il évoque un parc de loisirs marins, un port-musée et un centre des produits de la mer, avec trois ports (pêche, cabotage, yachts avec un yacht-club sur pilotis) et 500 000 visiteurs par an. Le Télégramme titre : « Un grand projet douarneniste » et Ouest-France : « un rêve incontournable ». Les auteurs reconnaissent que c'est une vision idéale, sans contraintes."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Le destin contrasté des ports",
+        "url": "https://books.openedition.org/pur/11300"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. VIII, § 40"
+  },
+  {
+    "id": "dnz-port-musee-dz88",
+    "place": "port-musee",
+    "info": "dnz-i4076",
+    "type": "anecdote",
+    "title": "Douarnenez 88 : 800 bateaux au Rosmeur",
+    "item": {
+      "title": "Douarnenez 88 : 800 bateaux au Rosmeur",
+      "text": "En 1988, la fête Douarnenez 88 réunit 800 bateaux au Rosmeur et, selon le livre, entre 350 000 et 500 000 visiteurs. L'éclairagiste douarnéniste Yann Kersalé illumine le port. Ce succès convainc l'État et la Région : en février 1989, l'avant-projet de port traditionnel, estimé à 47,50 millions de francs, est inscrit au contrat de plan."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Le destin contrasté des ports",
+        "url": "https://books.openedition.org/pur/11300"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. VIII, § 43"
+  },
+  {
+    "id": "dnz-port-musee-insalubre",
+    "place": "port-musee",
+    "info": "dnz-i4078",
+    "type": "anecdote",
+    "title": "Le Port-Rhu, ria « insalubre » et « aber » unique",
+    "item": {
+      "title": "Le Port-Rhu, ria « insalubre » et « aber » unique",
+      "text": "Avant les travaux, la ria du Port-Rhu est classée « insalubre » par arrêté préfectoral de 1980, car la conserverie Paulet, en amont, y rejette ses eaux. L'association de défense du site soutient que le Port-Rhu est le seul aber du littoral finistérien entièrement situé dans une zone urbaine. Le tribunal administratif rejette son recours : c'est un espace portuaire déjà aménagé. L'argument est celui d'une association opposée au projet, et la fiche ne le mentionne pas."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Le destin contrasté des ports",
+        "url": "https://books.openedition.org/pur/11300"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. VIII, § 50-52"
+  },
+  {
+    "id": "dnz-port-musee-visiteurs",
+    "place": "port-musee",
+    "info": "dnz-i4084",
+    "type": "anecdote",
+    "title": "Premier musée breton dès ses débuts",
+    "item": {
+      "title": "Premier musée breton dès ses débuts",
+      "text": "Pour équilibrer ses comptes, le Port-musée avait besoin de 240 000 visiteurs payants par an. Les études en annonçaient entre 300 000 et 700 000. De mai 1993 à mai 1994, 215 000 personnes visitent le site (180 000 sur l'exercice 1993). Il devient le premier musée de Bretagne et le troisième site payant de la région, après Océanopolis et l'aquarium de Vannes. Pourtant, le déficit de 1993 atteint 5,15 millions de francs."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Le destin contrasté des ports",
+        "url": "https://books.openedition.org/pur/11300"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. VIII, § 69-71"
+  },
+  {
+    "id": "dnz-port-musee-liquidation",
+    "place": "port-musee",
+    "info": "dnz-i4086",
+    "type": "anecdote",
+    "title": "Dix ans de Port-Rhu : la liquidation de 1995",
+    "item": {
+      "title": "Dix ans de Port-Rhu : la liquidation de 1995",
+      "text": "Le 28 décembre 1994, le tribunal de commerce place la société qui exploite le Port-musée en redressement judiciaire. La liquidation est prononcée le 23 juin 1995, avec deux mois d'activité prolongés. L'audience s'est tenue peu après les élections municipales du 18 juin, où la liste de gauche perd de 51 voix. Le département, la Région et l'État (Jacques Toubon, 15 millions de francs sur cinq ans) décident ensuite de soutenir le fonctionnement du musée. Le passif de 36,30 millions de francs est ramené à 10,57 millions en 1997. L'auteur, qui présidait la société, indique que le coût final pour la ville est d'environ 30 millions de francs, contre 60 pour l'aménagement de la pointe du Raz."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Le destin contrasté des ports",
+        "url": "https://books.openedition.org/pur/11300"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. VIII, § 83-108"
+  },
+  {
+    "id": "dnz-port-musee-clipper",
+    "place": "port-musee",
+    "info": "dnz-i4091",
+    "type": "anecdote",
+    "title": "Le clipper qui n'a jamais été achevé",
+    "item": {
+      "title": "Le clipper qui n'a jamais été achevé",
+      "text": "Dès l'origine, le projet prévoit de construire sur place un grand clipper des années 1850, le plus rapide des navires transatlantiques. Le chantier, estimé à plus de 50 millions de francs, devait durer plusieurs années. L'Office national des forêts fournit le bois et un groupe japonais, Suntory, envisage de financer. Les premiers couples sont hissés en 1992 sur la place de l'Enfer. La liquidation de 1995 arrête tout. Un clipper est ensuite construit aux Pays-Bas."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Le destin contrasté des ports",
+        "url": "https://books.openedition.org/pur/11300"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. VIII, § 114"
+  },
+  {
+    "id": "dnz-douarnenez-1944",
+    "place": "douarnenez",
+    "info": "dnz-i4093",
+    "type": "anecdote",
+    "title": "Un port, six métiers : le calendrier de 1944",
+    "item": {
+      "title": "Un port, six métiers : le calendrier de 1944",
+      "text": "En 1944, Charles Robert-Muller décrit un port « suffisant à lui seul à absorber l'activité de tout un quartier ». À l'automne, une centaine de sardiniers pêchent la sardine de dérive entre Douarnenez et Camaret. Quarante-cinq dundees thoniers partent en février chercher le maquereau en Angleterre, puis pêchent le thon dans le golfe de Gascogne jusqu'en octobre. On compte aussi 188 ligneurs, 30 canots à crevettes, 50 palangriers et 19 grands dundees à viviers qui pêchent la langouste en Mauritanie. En juin, tous retrouvent la sardine de rogue."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les désenchantements du port de pêche",
+        "url": "https://books.openedition.org/pur/11301"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. IX, § 3"
+  },
+  {
+    "id": "dnz-douarnenez-keroman",
+    "place": "douarnenez",
+    "info": "dnz-i4094",
+    "type": "anecdote",
+    "title": "Le grand port que Douarnenez aurait refusé",
+    "item": {
+      "title": "Le grand port que Douarnenez aurait refusé",
+      "text": "Une note d'ingénieurs de 1949 affirme que la municipalité de Douarnenez a refusé avant la guerre le grand projet de port en eau profonde, finalement réalisé à Lorient Keroman, et même des aménagements pour lesquels des crédits étaient votés. En 1959, le président du conseil général rappelle que les marins s'y opposaient déjà en 1923, de peur des grands chalutiers. Le livre ne cite que ces deux témoignages, sans dates précises des décisions municipales."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les désenchantements du port de pêche",
+        "url": "https://books.openedition.org/pur/11301"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. IX, § 3, 9"
+  },
+  {
+    "id": "dnz-douarnenez-veritas",
+    "place": "douarnenez",
+    "info": "dnz-i4097",
+    "type": "anecdote",
+    "title": "Le Véritas, premier vrai chalutier",
+    "item": {
+      "title": "Le Véritas, premier vrai chalutier",
+      "text": "En 1955, cinq chalutiers seulement travaillent pour Douarnenez et ils vendent leur poisson à Concarneau : 46 tonnes sont débarquées au Rosmeur cette année-là, sur 15 207 tonnes au total. En 1958, le Véritas (patron Guillaume Colin) et le Peccannini sont les premiers vrais chalutiers à vendre à Douarnenez. Le Véritas coûte 93 millions de francs. Son patron, qui se déplace en vélomoteur, cherche des actionnaires dans tout le département et apprend le métier en embarquant comme passager à Concarneau. Il est payé en huit ans."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les désenchantements du port de pêche",
+        "url": "https://books.openedition.org/pur/11301"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. IX, § 13-15, 24"
+  },
+  {
+    "id": "dnz-douarnenez-inscrits-2",
+    "place": "douarnenez",
+    "info": "dnz-i4103",
+    "type": "anecdote",
+    "title": "Les marins de Douarnenez en chiffres",
+    "item": {
+      "title": "Les marins de Douarnenez en chiffres",
+      "text": "En 1938, le quartier maritime de Douarnenez compte 3 462 inscrits maritimes, dont près de 40 % ont plus de 50 ans. En 1954, il y en a 2 420, et en 1984, 937. Les marins-pêcheurs sont 1 044 en 1969 et 811 en 1972. En 1997, 183 marins travaillent sur des navires immatriculés à Douarnenez et le port ne débarque plus que 6 400 tonnes, contre près de 20 000 au début des années 1980."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les désenchantements du port de pêche",
+        "url": "https://books.openedition.org/pur/11301"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. IX, § 35-36, 52-53"
+  },
+  {
+    "id": "dnz-douarnenez-bord",
+    "place": "douarnenez",
+    "info": "dnz-i4104",
+    "type": "anecdote",
+    "title": "La vie à bord des chalutiers",
+    "item": {
+      "title": "La vie à bord des chalutiers",
+      "text": "À la fin des années 1960, la baisse de la ressource oblige à pêcher jour et nuit. Les marins ne disposent jamais de plus de cinq heures de sommeil. Une marée de quinze jours est suivie de deux jours à terre, la suivante de quatre jours au port. À chaque marée, un homme de l'équipage reste à terre. Quand c'est le tour du patron, son second commande. Tout l'équipage touche sa part, même celui qui est resté au port."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les désenchantements du port de pêche",
+        "url": "https://books.openedition.org/pur/11301"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. IX, § 38"
+  },
+  {
+    "id": "dnz-douarnenez-langouste",
+    "place": "douarnenez",
+    "info": "dnz-i4105",
+    "type": "anecdote",
+    "title": "La langouste rose, second souffle des « Mauritaniens »",
+    "item": {
+      "title": "La langouste rose, second souffle des « Mauritaniens »",
+      "text": "En 1954, le bateau camarétois Ma Petite Folie (patron Callec) pêche la langouste rose au casier. Elle vit entre 100 et 300 mètres de fond. On la prend dans des casiers d'osier cylindriques, lestés et appâtés, mouillés par chapelets de 60 à 100. À Douarnenez et à Camaret apparaissent des bateaux frigorifiques, jusqu'à 38 mètres et 390 tonneaux, pour garder les queues de langoustes. On compte 12 langoustiers en 1954, 22 en 1959 et 50 en 1961. Les actionnaires, souvent étrangers au monde de la pêche, récupèrent leur mise en six ans."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les désenchantements du port de pêche",
+        "url": "https://books.openedition.org/pur/11301"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. IX, § 42-44"
+  },
+  {
+    "id": "dnz-douarnenez-finlangouste",
+    "place": "douarnenez",
+    "info": "dnz-i4107",
+    "type": "anecdote",
+    "title": "La fin des langoustiers en 1989",
+    "item": {
+      "title": "La fin des langoustiers en 1989",
+      "text": "La pêche de la langouste verte s'arrête en 1971 : 283 tonnes en 1960, 97 en 1964. Il reste quatre langoustiers à Douarnenez dans les années 1970 (Rio del Oro, Iroise, Claire Jeanne, Joliot Curie). Dans les années 1980, les Portugais, les Russes et les Japonais arrivent en nombre, et les droits de pêche exigés par les autorités locales passent de 80 dollars par tonneau en 1978 à 240 en 1981 et 1 600 en 1982. En 1989, les marins de l'armement France Langouste sont licenciés et les navires désarmés."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les désenchantements du port de pêche",
+        "url": "https://books.openedition.org/pur/11301"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. IX, § 47"
+  },
+  {
+    "id": "dnz-douarnenez-scad",
+    "place": "douarnenez",
+    "info": "dnz-i4109",
+    "type": "anecdote",
+    "title": "La fin des chalutiers semi-industriels (1991-1997)",
+    "item": {
+      "title": "La fin des chalutiers semi-industriels (1991-1997)",
+      "text": "Dans les années 1980, l'armement coopératif finistérien (ACF) possède dix chalutiers à Douarnenez, qui assurent la moitié des apports du port. Il est liquidé en 1991. Quatre navires sont repris en 1992 par la SCAD, qui s'endette de 32 millions de francs en 1997. Le 15 mars 1997, ses navires sont vendus au groupe Pétrel-Intermarché, alors qu'ils assurent encore 30 % des apports. Entre 1988 et 1997, le nombre de navires immatriculés passe de 117 à 51 et celui des marins de 506 à 183."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les désenchantements du port de pêche",
+        "url": "https://books.openedition.org/pur/11301"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. IX, § 54-58"
+  },
+  {
+    "id": "dnz-douarnenez-sardinier",
+    "place": "douarnenez",
+    "info": "dnz-i4111",
+    "type": "anecdote",
+    "title": "Il restait un sardinier",
+    "item": {
+      "title": "Il restait un sardinier",
+      "text": "En 1988, Douarnenez comptait encore quatre sardiniers, sept palangriers, huit ligneurs et quinze chalutiers polyvalents. En 1997, il n'en reste plus qu'un seul sardinier (un deuxième est signalé en 1998), deux palangriers, trois ligneurs et sept chalutiers. La pêche artisanale, qui faisait la moitié des apports dans les années 1980, en fait presque la totalité vers 2000."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les désenchantements du port de pêche",
+        "url": "https://books.openedition.org/pur/11301"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. IX, § 59"
+  },
+  {
+    "id": "dnz-douarnenez-survie",
+    "place": "douarnenez",
+    "info": "dnz-i4113",
+    "type": "anecdote",
+    "title": "Le Comité de survie de la pêche (1993)",
+    "item": {
+      "title": "Le Comité de survie de la pêche (1993)",
+      "text": "Le 13 février 1993, des professionnels créent à Douarnenez le « Comité de survie de la Pêche », qui veut représenter toute la profession. Son premier président est un patron artisan, Dominique Lappart, originaire d'Audierne et président du comité local des pêches de Douarnenez. Il réclame l'arrêt des importations sauvages et dénonce les dévaluations des monnaies concurrentes. En février 1993, des manifestants saccagent Rungis et un an plus tard, le 4 février 1994, la manifestation de Rennes se termine par l'incendie du parlement de Bretagne. À Douarnenez, les actions restent des manifestations de rue et des vœux du conseil municipal."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les désenchantements du port de pêche",
+        "url": "https://books.openedition.org/pur/11301"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. IX, § 63-65"
+  },
+  {
+    "id": "dnz-douarnenez-debout",
+    "place": "douarnenez",
+    "info": "dnz-i4115",
+    "type": "anecdote",
+    "title": "« Douarnenez debout ! », le 22 mars 1997",
+    "item": {
+      "title": "« Douarnenez debout ! », le 22 mars 1997",
+      "text": "Le 22 mars 1997, un collectif d'organisations politiques, syndicales et associatives organise la manifestation « Douarnenez debout ! ». Pour la presse, elle réunit 5 000 à 7 000 personnes. Ouest-France y voit un mouvement « du jamais vu depuis 1924 », comparable aux grands mouvements sardiniers. Les femmes de marins marchent en tête. Le Bolomig porte un autocollant du mot d'ordre. L'étincelle est le départ des navires de la SCAD. Un slogan résume : « Non à Douarnenez, ville morte, oui à la vie. Et la vie, c'est le port. » Le maire Jocelyne Poitevin avait lancé une « ville morte » le 19 mars, peu suivie, et rejoint le cortège à la dernière minute."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les désenchantements du port de pêche",
+        "url": "https://books.openedition.org/pur/11301"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. IX, § 66-70"
+  },
+  {
+    "id": "dnz-douarnenez-chancerelle1979",
+    "place": "douarnenez",
+    "info": "dnz-i4051",
+    "type": "note",
+    "title": "À vérifier : la plus ancienne conserverie « tourne toujours » ?",
+    "item": {
+      "title": "À vérifier : la plus ancienne conserverie « tourne toujours » ?",
+      "text": "La fiche écrit que la première conserverie de 1853, à Tréboul, rachetée en 1855 par les Chancerelle, « tourne toujours ». Le livre de Jean-Michel Le Boulanger (2000) dit que l'usine Auguste Chancerelle de Tréboul, installée dans les murs de la plus ancienne friture de la ville, celle où le Nantais Clairian avait réalisé ses premières boîtes en 1853, a cessé sa production en 1979. La marque Chancerelle (Le Connétable) continue, avec l'usine Wenceslas Chancerelle puis son installation à Lannugat. À vérifier : quelle usine peut se dire « la plus ancienne encore en activité »."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, L'industrie de la conserve : le temps du reflux",
+        "url": "https://books.openedition.org/pur/11299"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. VII, § 44"
+  },
+  {
+    "id": "dnz-douarnenez-poetes-1863",
+    "place": "douarnenez",
+    "info": "dnz-i5003",
+    "type": "anecdote",
+    "title": "Des poètes à Douarnenez dès 1863",
+    "item": {
+      "title": "Des poètes à Douarnenez dès 1863",
+      "text": "Douarnenez attire les écrivains et les peintres dès les années 1860. Selon l'historien Jean-Michel Le Boulanger, une équipe de peintres et de poètes arrive en 1863, avec Theuriet, Hérédia et Lemoine. Mallarmé séjourne en 1873, André Gide en septembre 1892, Pierre Louÿs en 1893. Le poète John-Antoine Nau, premier prix Goncourt, est aussi lié à la ville.\n\nCes visiteurs décrivent surtout la baie, les couleurs du ciel et de la mer, les voiles et les ajoncs. Les ouvrières d'usine et les marins, pourtant bien présents sur le port, sont absents de leurs poèmes. À l'hôtel Vedeler, ils rencontrent les bourgeois de la ville, qui parlent français. Ils ne dialoguent pas avec les Douarnenistes, qui parlent breton."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, L'image de Douarnenez à travers les livres",
+        "url": "https://books.openedition.org/pur/11303"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. X, § 3"
+  },
+  {
+    "id": "dnz-douarnenez-odeur-sardine",
+    "place": "douarnenez",
+    "info": "dnz-i5007",
+    "type": "anecdote",
+    "title": "Hérédia défend l'odeur de la sardine",
+    "item": {
+      "title": "Hérédia défend l'odeur de la sardine",
+      "text": "Tous les visiteurs ne supportent pas Douarnenez au XIXe siècle. Le critique littéraire Gaston Deschamps, du journal Le Temps, fuit la ville à cause des odeurs qui y flottent. Le poète José Maria de Hérédia lui répond avec vivacité : on ne sent plus la sardine quand on monte sur les falaises, parmi l'or des ajoncs et le rose des bruyères. Il y respire, dit-il, un parfum léger qui vient « des Florides », à condition d'avoir l'odorat fin et l'imagination en éveil.\n\nDes voyageurs britanniques notent eux aussi les odeurs et la saleté du port, tout en admirant la baie et sa flottille aux filets bleus."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, L'image de Douarnenez à travers les livres",
+        "url": "https://books.openedition.org/pur/11303"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. X, § 9"
+  },
+  {
+    "id": "dnz-douarnenez-seigneurs-mer",
+    "place": "douarnenez",
+    "info": "dnz-i5013",
+    "type": "anecdote",
+    "title": "Pourquoi les Douarnenistes sont « les Seigneurs de la Mer »",
+    "item": {
+      "title": "Pourquoi les Douarnenistes sont « les Seigneurs de la Mer »",
+      "text": "L'expression vient d'un livre du docteur Paul Mével, médecin à Douarnenez : Les Seigneurs de la Mer. Il est publié en 1927 par son neveu, après la mort de l'auteur. C'est le premier livre consacré uniquement à Douarnenez et à ses habitants.\n\nLe docteur explique son titre. L'image lui est venue en voyant les patrons de barque rentrer de leurs sorties de nuit, le chef droit et impassible à la barre. Il décrit le marin douarneniste comme fier, ombrageux et sociable, et le range parmi les plus hardis de Bretagne.\n\nLe titre a eu un succès durable : il est encore une bannière de la ville vers 2000. Pour l'historien Jean-Michel Le Boulanger, il a aussi servi de contrepoids à l'image de la « ville rouge », car le livre paraît en 1927, en pleine époque du maire Le Flanchec."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, L'image de Douarnenez à travers les livres",
+        "url": "https://books.openedition.org/pur/11303"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. X, § 29"
+  },
+  {
+    "id": "dnz-port-musee-charbonnier",
+    "place": "port-musee",
+    "info": "dnz-i5014",
+    "type": "anecdote",
+    "title": "« Nous ne sommes pas des manœuvres »",
+    "item": {
+      "title": "« Nous ne sommes pas des manœuvres »",
+      "text": "Dans Les Seigneurs de la Mer (1927), le docteur Paul Mével raconte une scène du Port-Rhu, en pleine crise économique. Un navire charbonnier arrive et doit être déchargé. Il y a pour deux heures de travail et une pièce de cent sous pour chaque homme. Le capitaine du bateau se fait pourtant interpeller par un cinglant « Nous ne sommes pas des manœuvres ».\n\nPour l'historien Jean-Michel Le Boulanger, cette fierté et cette indépendance d'esprit, ajoutées à la pauvreté récurrente, font des marins douarnenistes, selon le médecin, des « socialistes nés »."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, L'image de Douarnenez à travers les livres",
+        "url": "https://books.openedition.org/pur/11303"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. X, § 34"
+  },
+  {
+    "id": "dnz-douarnenez-max-jacob-amis",
+    "place": "douarnenez",
+    "info": "dnz-i5016",
+    "type": "anecdote",
+    "title": "Max Jacob et ses amis à Douarnenez",
+    "item": {
+      "title": "Max Jacob et ses amis à Douarnenez",
+      "text": "Le poète Max Jacob aimait beaucoup Douarnenez et sa baie. Il y attire les artistes de son époque, qui viennent par vagues, autour des familles Colle et Martin, qui l'hébergent : Derain, Vlaminck, Cocteau, Mac Orlan, Foujita, Picasso, Sauguet, Balthus, puis des Bretons comme Méheut, Floch ou Cottet, ou encore Jean Grenier et Louis Guilloux.\n\nDans une de ses lettres, Max Jacob parle de « la chère maison de Ploaré » comme du souvenir de ses plus belles heures. Selon l'historien Jean-Michel Le Boulanger, il fréquentait peu les Douarnenistes : la baie et les sites apparaissent dans son œuvre, les gens du port presque pas."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, L'image de Douarnenez à travers les livres",
+        "url": "https://books.openedition.org/pur/11303"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. X, § 42"
+  },
+  {
+    "id": "dnz-douarnenez-queffelec",
+    "place": "douarnenez",
+    "info": "dnz-i5019",
+    "type": "anecdote",
+    "title": "« Tempête sur Douarnenez », le roman de la ville",
+    "item": {
+      "title": "« Tempête sur Douarnenez », le roman de la ville",
+      "text": "En 1951, l'écrivain Henri Queffélec publie aux éditions du Mercure de France un roman dont Douarnenez est le cadre : Tempête sur Douarnenez. Dès les premières lignes, le père du héros, Louis, « partit pour la pêche, mais n'en revint pas ». Le livre refuse la carte postale. Il montre les mousses brimés à bord, les naufrages, les bistrots, les maisons serrées autour du port et l'opposition entre pêcheurs et usiniers.\n\nÀ sa sortie, le critique Charles Chassé y voit « l'épopée de Douarnenez » dans Le Télégramme de Brest (15-16 décembre 1951). Selon l'historien Jean-Michel Le Boulanger, le roman dit des faits qui ne sont jamais dans les archives des ports. Il note pourtant que l'accueil local est resté réservé : un héros qui boit et court les femmes semblait peu présentable.\n\nC'est un roman : les personnages et les scènes sont inventés."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, L'image de Douarnenez à travers les livres",
+        "url": "https://books.openedition.org/pur/11303"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. X, § 47"
+  },
+  {
+    "id": "dnz-douarnenez-douarneniste",
+    "place": "douarnenez",
+    "info": "dnz-i5028",
+    "type": "anecdote",
+    "title": "Le douarneniste, le français de Douarnenez",
+    "item": {
+      "title": "Le douarneniste, le français de Douarnenez",
+      "text": "À Douarnenez, on a longtemps parlé un français très particulier, nourri de breton : le douarneniste. Le linguiste Per Denez, professeur à l'université de Haute-Bretagne, y voit un « parler français de Douarnenez », installé dans la vie sociale, et non un français mal appris. Ce parler existe surtout à Douarnenez et, avec moins d'intensité, dans d'autres ports de pêche de la région. Il n'existe ni à Kerlaz ni à Poullan.\n\nEn 1975-1976, René Pichavant lance dans Le Télégramme une chronique hebdomadaire, « Le Douarneniste comme on cause », puis publie en 1978 un dictionnaire de 1 500 mots et expressions. La revue Champilla (1977) et les bandes dessinées de Charles Kérivel, comme Du Termaji chez les Penn Sardinn (1978), écrivent aussi cette langue.\n\nSelon l'historien Jean-Michel Le Boulanger, vers 2000, la langue parlée recule : elle ne vit plus que par quelques expressions et par des chansons comme la Plonjadenn de Georges Le Merdy (1978)."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, L'image de Douarnenez à travers les livres",
+        "url": "https://books.openedition.org/pur/11303"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. X, § 80"
+  },
+  {
+    "id": "dnz-douarnenez-cest-a-douarnenez",
+    "place": "douarnenez",
+    "info": "dnz-i5032",
+    "type": "anecdote",
+    "title": "« C'est à Douarnenez », la chanson des banquets",
+    "item": {
+      "title": "« C'est à Douarnenez », la chanson des banquets",
+      "text": "La chanson C'est à Douarnenez est imprimée le 24 mai 1936, pour être distribuée à la fête des Mouettes. Elle est écrite par G. Le Coz, qui signe Ellohuel. Son refrain dit que c'est à Douarnenez qu'on pêche la sardine. Vers 2000, elle est encore reprise dans les banquets et les carnavals, avec un « Oui, » ajouté au début du premier vers.\n\nSelon l'historien Jean-Michel Le Boulanger, Douarnenez vit alors l'apogée de ses pêches artisanales : son port est le plus important de France par le nombre de ses marins. La décision de construire un nouveau port, ouvert à la pêche industrielle, vient d'être prise."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, L'image de Douarnenez à travers les livres",
+        "url": "https://books.openedition.org/pur/11303"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. X, § 102"
+  },
+  {
+    "id": "dnz-douarnenez-maison-tillon",
+    "place": "douarnenez",
+    "info": "dnz-i5043",
+    "type": "anecdote",
+    "title": "La Maison Charles-Tillon, un nom disputé en 1994",
+    "item": {
+      "title": "La Maison Charles-Tillon, un nom disputé en 1994",
+      "text": "En 1994, quelques semaines après la mort de Charles Tillon, la ville débat du nom de son ancienne mairie, devenue Maison des associations. Tillon, ancien ministre, fondateur des FTP et organisateur des grèves de 1924, avait été élu dans ce bâtiment quand il était jeune. Seule la gauche vote pour la baptiser « Maison Charles Tillon ». Les élus de droite proposent le nom de Le Du, le patron de la vedette de sauvetage à la fin du XIXe siècle.\n\nSelon l'historien Jean-Michel Le Boulanger, soixante-dix ans après les grèves, l'image de « ville rouge » ne fait l'unanimité qu'au passé : réactivée dans le débat politique, elle divise encore."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Sur les constructions d'images",
+        "url": "https://books.openedition.org/pur/11304"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. XI, § 10"
+  },
+  {
+    "id": "dnz-douarnenez-benediction-mer",
+    "place": "douarnenez",
+    "info": "dnz-i5045",
+    "type": "anecdote",
+    "title": "La bénédiction de la mer, procession autour des cales",
+    "item": {
+      "title": "La bénédiction de la mer, procession autour des cales",
+      "text": "À Douarnenez, la bénédiction de la mer est un grand rendez-vous de l'année catholique. En 1830, un témoin nommé Brousmiche décrit le clergé qui, accompagné de tous les habitants, bénit la baie. Vers 1880, le folkloriste Paul Sébillot note que cet usage, autrefois répandu, ne se pratique plus dans le Finistère qu'à Douarnenez.\n\nSelon l'historien Jean-Michel Le Boulanger, la procession a lieu le premier dimanche d'août. Elle parcourt la ville et passe par cinq môles, dont ceux du Rosmeur, du Guet et du Port-Rhu, pour bénir les cales d'où partent les chaloupes. La foule suit une maquette de chaloupe. Le baptême d'un navire est aussi un rite très suivi, parfois même par des républicains peu croyants, par superstition. Les filets sont également bénis.\n\nCes fêtes religieuses perdent de leur importance au cours du XXe siècle."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Sur les constructions d'images",
+        "url": "https://books.openedition.org/pur/11304"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. XI, § 11"
+  },
+  {
+    "id": "dnz-douarnenez-carnaval-survie",
+    "place": "douarnenez",
+    "info": "dnz-i5048",
+    "type": "anecdote",
+    "title": "Pourquoi le carnaval a survécu à Douarnenez",
+    "item": {
+      "title": "Pourquoi le carnaval a survécu à Douarnenez",
+      "text": "Après la guerre de 1914-1918, le carnaval disparaît dans la plupart des villes de l'ouest de la Bretagne. Il subsiste à Douarnenez. Selon l'historien Jean-Michel Le Boulanger, deux raisons l'expliquent.\n\nLa première est le nombre de marins : plus de 4 000 dans les années 1920. La seconde est le calendrier des pêches. Les jours gras séparent les pêches d'hiver, irrégulières, du départ des équipages pour la pêche au maquereau, qui lance une nouvelle année, difficile comme les autres. Le clergé s'élève contre « les désordres et les péchés » de ces fêtes, mais les marins l'écoutent peu, et les municipalités laïques, socialistes puis communistes, n'interdisent rien.\n\nDans les années 1950, la chute du nombre de marins menace le carnaval. Un nouveau comité le relance en 1959. Vers 2000, les Gras attirent des dizaines de milliers de visiteurs de toute la Bretagne, dont de nombreux étudiants, et il y a plus d'acteurs que de spectateurs."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Sur les constructions d'images",
+        "url": "https://books.openedition.org/pur/11304"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. XI, § 15"
+  },
+  {
+    "id": "dnz-douarnenez-fete-mouettes",
+    "place": "douarnenez",
+    "info": "dnz-i5051",
+    "type": "anecdote",
+    "title": "La fête des Mouettes et sa reine sardinière",
+    "item": {
+      "title": "La fête des Mouettes et sa reine sardinière",
+      "text": "La fête des Mouettes est créée en 1907, pendant la crise sardinière, pour récolter de l'argent distribué aux plus pauvres. Une sardinière, ouvrière d'usine, y est élue « reine des Mouettes » et reine de Douarnenez. Le comité qui l'élit est dominé par le patronat et les notables. Les conserveurs recrutent même les candidates parmi leurs ouvrières : la reine n'est pas forcément une fille qui porte le drapeau rouge.\n\nCette fête est jumelle de la fête des Filets bleus de Concarneau. Elle disparaît en 1973, après un retour dans les années 1950 et 1960 où elle est devenue une fête de Douarnenistes. Elle renaît en 1998. La chanson C'est à Douarnenez a été imprimée pour la fête des Mouettes de 1936."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Sur les constructions d'images",
+        "url": "https://books.openedition.org/pur/11304"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. XI, § 21"
+  },
+  {
+    "id": "dnz-port-musee-ria-comblee",
+    "place": "port-musee",
+    "info": "dnz-i5057",
+    "type": "anecdote",
+    "title": "Une ria amputée de ses anses",
+    "item": {
+      "title": "Une ria amputée de ses anses",
+      "text": "Le Port-Rhu n'a plus la forme naturelle qu'il avait. Selon l'historien Jean-Michel Le Boulanger, la ria a perdu l'anse de Pouldavid, aménagée en zone industrielle, l'anse de l'Enfer, devenue place publique avec autrefois un grand lavoir, et la large échancrure de Tréboul, qui faisait de cet endroit un port naturel. Cette dernière a été comblée pour un parking derrière le port de plaisance.\n\nSur la rive gauche, l'installation de la voie ferrée a aussi entaillé la berge. Dès 1840, des projets de bassin à flot cherchent à remédier à un port accessible quelques heures seulement. Le Port-musée n'est donc pas un site naturel resté intact : c'est un site aménagé et réaménagé au fil des siècles."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Sur les constructions d'images",
+        "url": "https://books.openedition.org/pur/11304"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. XI, § 35"
+  },
+  {
+    "id": "dnz-port-musee-port-musee-nom",
+    "place": "port-musee",
+    "info": "dnz-i5060",
+    "type": "anecdote",
+    "title": "Un nom imposé et un calendrier mal choisi",
+    "item": {
+      "title": "Un nom imposé et un calendrier mal choisi",
+      "text": "Le nom « Port-Musée » n'est pas un choix local. Selon l'historien Jean-Michel Le Boulanger, il est imposé par la Direction des musées de France, principale financeuse de l'investissement, qui exigeait que le mot « musée » apparaisse. Les responsables locaux cèdent devant les arguments financiers.\n\nLe projet est conçu de 1989 à 1993, au moment où des informations alarmantes viennent du port de pêche du Rosmeur et où naît le Comité de survie. À Douarnenez, beaucoup acceptent mal de voir de l'argent public aller à un musée alors que le port de pêche est en crise. Dans le cadre du plan Mellick de réduction de la flotte de pêche, des navires quittent le Rosmeur et sont acquis sous conditions par le Port-Musée. En 1998, le port de pêche se maintient à 5 000 tonnes de poisson frais."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Sur les constructions d'images",
+        "url": "https://books.openedition.org/pur/11304"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. XI, § 41"
+  },
+  {
+    "id": "dnz-ile-tristan-carriere-1938",
+    "place": "ile-tristan",
+    "info": "dnz-i5062",
+    "type": "anecdote",
+    "title": "Une carrière qui fâche en 1938",
+    "item": {
+      "title": "Une carrière qui fâche en 1938",
+      "text": "En 1938, des travaux d'extraction de pierre ont lieu à la pointe de l'île Tristan. L'île est alors privée. La carrière est ouverte côté nord, hors des regards. Pourtant, selon l'historien Jean-Michel Le Boulanger, les Douarnenistes ressentent ces travaux comme une atteinte à un lieu sacré.\n\nPour lui, cet épisode montre l'attachement des habitants à une île très peu abordée, même si elle reste en dehors de la vie quotidienne de la ville."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Sur les constructions d'images",
+        "url": "https://books.openedition.org/pur/11304"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), chap. XI, § 40"
+  },
+  {
+    "id": "dnz-douarnenez-commune-1790",
+    "place": "douarnenez",
+    "info": "dnz-i5071",
+    "type": "anecdote",
+    "title": "70 hectares en 1790, la plus petite commune du Finistère",
+    "item": {
+      "title": "70 hectares en 1790, la plus petite commune du Finistère",
+      "text": "Douarnenez devient commune en 1790, détachée de la paroisse rurale de Ploaré, dont elle n'était qu'une petite trêve maritime. Avec 70 hectares, c'est alors la plus petite commune du Finistère, en dehors des îles.\n\nEn 1832, elle compte 3 500 habitants, dont 600 pêcheurs. Selon l'historien Jean-Michel Le Boulanger, tout l'espace y est organisé pour la mer, et la baie poissonneuse permet de vivre toute l'année de la pêche. Il y voit une exclusivité sur la côte bretonne : ici, pas de marin-paysan."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Conclusion générale et perspectives",
+        "url": "https://books.openedition.org/pur/11305"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), Conclusion générale, § 1"
+  },
+  {
+    "id": "dnz-douarnenez-breton-1902",
+    "place": "douarnenez",
+    "info": "dnz-i5073",
+    "type": "anecdote",
+    "title": "En 1902, quatre messes sur cinq en breton",
+    "item": {
+      "title": "En 1902, quatre messes sur cinq en breton",
+      "text": "En 1902, le curé Auffret décrit Douarnenez comme « une paroisse absolument bretonne bien qu'en ville ». Sur 14 000 paroissiens, dit-il, 12 000 sont bretons bretonnants et 2 000 français. Le dimanche, quatre des cinq messes sont dites en breton, et un cours de catéchisme sur deux aussi. Dans les bateaux, les usines, les ateliers, les jeux et les familles, c'est toujours le breton qui domine.\n\nSelon l'historien Jean-Michel Le Boulanger, la pratique religieuse est aussi très forte : en 1909, 95,68 % de la population fait ses Pâques, contre 58,32 % à Concarneau."
+    },
+    "sources": [
+      {
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Conclusion générale et perspectives",
+        "url": "https://books.openedition.org/pur/11305"
+      }
+    ],
+    "origin": "Livre « Douarnenez de 1800 à nos jours » (Le Boulanger, 2000), Conclusion générale, § 6"
+  },
+  {
+    "id": "gou-pointe-du-van-romaine",
+    "place": "pointe-du-van",
+    "info": "gou-i1012",
+    "type": "anecdote",
+    "title": "La voie romaine de la pointe du Van",
+    "item": {
+      "title": "Une voie romaine jusqu'au Van",
+      "text": "Selon l'ethnologue Christian Pelras, une voie romaine reliait Douarnenez à la pointe du Van. À Goulien, elle suit la crête du plateau, à 87 mètres au plus haut. Dans les années 1950, ce n'était plus qu'un chemin creux parmi d'autres : les riverains avaient fait avancer leurs champs sur son emprise. Elle est élargie, empierrée et goudronnée en 1953, et devient la route des touristes qui font le circuit Douarnenez, pointe du Van, pointe du Raz, Audierne."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, Le pays et les hommes",
+        "url": "https://books.openedition.org/pur/44291"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Le pays et les hommes, § 5, 85"
+  },
+  {
+    "id": "gou-reserve-cap-sizun-kastell",
+    "place": "reserve-cap-sizun",
+    "info": "gou-i1043",
+    "type": "note",
+    "title": "À vérifier : Kastell ar Roc'h, âge du fer ou haut Moyen Âge ?",
+    "item": {
+      "title": "À vérifier : l'âge de Kastell ar Roc'h",
+      "text": "La fiche présente Kastell ar Roc'h comme une fortification du haut Moyen Âge, avec les vestiges d'une tour. Dans sa thèse de 1965, Christian Pelras décrit à Kastell a'roh (« la citadelle du rocher ») un camp retranché qu'il rattache à l'âge du fer : promontoire dominant la baie de Douarnenez d'un à-pic de 88 mètres, étroit passage en surplomb, fonds de cabanes et muretins de pierres sèches, démantelés par des générations d'enfants. Les deux datations restent à confronter."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, Le pays et les hommes",
+        "url": "https://books.openedition.org/pur/44291"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Le pays et les hommes, § 98"
+  },
+  {
+    "id": "gou-reserve-cap-sizun-cloche",
+    "place": "reserve-cap-sizun",
+    "info": "gou-i1048",
+    "type": "anecdote",
+    "title": "La cloche de saint Goulien",
+    "item": {
+      "title": "La cloche de saint Goulien",
+      "text": "L'église de Goulien conserve une très ancienne cloche en cuivre, dite « cloche de saint Goulien ». Elle a la forme d'une pyramide tronquée, mesure 14 centimètres de haut et porte une anse au sommet, comme les cloches que l'iconographie prête aux moines du VIe siècle. L'attribution au saint reste une tradition : la Vie latine de saint Goulven ne dit rien d'un passage dans le Cap."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, Le pays et les hommes",
+        "url": "https://books.openedition.org/pur/44291"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Le pays et les hommes, § 108"
+  },
+  {
+    "id": "gou-douarnenez-morganez",
+    "place": "douarnenez",
+    "info": "gou-i1050",
+    "type": "anecdote",
+    "title": "Dahut, sirène de la baie",
+    "item": {
+      "title": "Dahut, la sirène de la baie",
+      "text": "Au début des années 1960, les vieux habitants du Cap racontaient encore que Dahut, la fille du roi Gradlon qui aurait livré la ville d'Ys aux flots, hante la baie de Douarnenez. Elle y serait devenue une morganez, une sirène, acharnée à perdre les pêcheurs qui s'aventurent en mer par gros temps. C'est une croyance orale, recueillie par l'ethnologue Christian Pelras, et non un fait."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, Le pays et les hommes",
+        "url": "https://books.openedition.org/pur/44291"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Le pays et les hommes, § 110"
+  },
+  {
+    "id": "gou-ile-tristan-aultret",
+    "place": "ile-tristan",
+    "info": "gou-i1058",
+    "type": "anecdote",
+    "title": "Le parrain venu du camp ennemi",
+    "item": {
+      "title": "Le filleul de La Fontenelle",
+      "text": "En 1594, La Fontenelle, installé à l'île Tristan, fait une incursion dans le Cap et tue René Aultret, sieur de Lezoualc'h, capitaine du roi dans trois paroisses. Son fils Claude, qui lui succède, voit ensuite le manoir de Lezoualc'h pillé et cinq villages brûlés par La Fontenelle. Pourtant, quand Claude fait baptiser son fils cadet, Guy, il prend La Fontenelle pour parrain. Guy Aultret donnera plus tard une nouvelle édition de la Vie des Saints d'Albert Le Grand et deviendra le correspondant à Quimper de la Gazette de Théophraste Renaudot."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, Le pays et les hommes",
+        "url": "https://books.openedition.org/pur/44291"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Le pays et les hommes, § 134-135"
+  },
+  {
+    "id": "gou-audierne-carriere",
+    "place": "audierne",
+    "info": "gou-i1082",
+    "type": "anecdote",
+    "title": "La carrière de la Croix-Rouge",
+    "item": {
+      "title": "La carrière de la Croix-Rouge",
+      "text": "En août 1944, une patrouille allemande intercepte un groupe de jeunes résistants sur la route d'Esquibien, près du carrefour de la Croix-Rouge, entre Esquibien et Audierne. On les fait descendre dans une carrière abandonnée et on les fusille. L'un d'eux, Pierre Kerloc'h, blessé, bondit dans la lande touffue qui entoure la carrière et s'enfuit : il deviendra garagiste à Goulien."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, Le pays et les hommes",
+        "url": "https://books.openedition.org/pur/44291"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Le pays et les hommes, § 180"
+  },
+  {
+    "id": "gou-ile-de-sein-moulins",
+    "place": "ile-de-sein",
+    "info": "gou-i1086",
+    "type": "anecdote",
+    "title": "Des moulins à main jusqu'au XIXe siècle",
+    "item": {
+      "title": "Des moulins à main en 1800",
+      "text": "Au début du XIXe siècle, l'île de Sein n'utilise encore que des moulins à main pour moudre le grain. Sur le continent, le Cap Sizun connaît depuis longtemps les moulins à eau et à vent, qui ont remplacé peu à peu les moulins à main. Le constat est de l'ethnologue Christian Pelras, dans sa thèse sur Goulien."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, Conclusion. La fin d'un monde",
+        "url": "https://books.openedition.org/pur/44296"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Conclusion, § 25"
+  },
+  {
+    "id": "gou-reserve-cap-sizun-ports",
+    "place": "reserve-cap-sizun",
+    "info": "gou-i2079",
+    "type": "anecdote",
+    "title": "Deux plages, jamais de vrai port",
+    "item": {
+      "title": "Deux plages, jamais de vrai port",
+      "text": "Dans les années 1960, l'ethnologue Christian Pelras note que la côte de Goulien, longue de plus de 3 km sur la baie de Douarnenez, ne compte que deux endroits où une barque peut aborder : Porz Kanapé, près de Kérisit, avec sa petite plage de galets, et Louédec, près de Porlodec, à la limite de Cléden, avec sa plage de sable. L'abri y reste trop précaire pour un port : ces plages sont inutilisées depuis longtemps. Les pêcheurs de Goulien allaient donc embarquer dans les communes voisines, à Toul-a'marh-du (Beuzec), à Hen-a'haz ou à Brézellec (Cléden)."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, Les moyens de subsistance",
+        "url": "https://books.openedition.org/pur/44292"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Les moyens de subsistance, § 327"
+  },
+  {
+    "id": "gou-pont-croix-louee",
+    "place": "pont-croix",
+    "info": "gou-i2027",
+    "type": "anecdote",
+    "title": "La louée des domestiques, en décembre",
+    "item": {
+      "title": "La louée des domestiques, en décembre",
+      "text": "Autour de 1900, c'est à Pont-Croix que les fermiers du Cap embauchaient leurs domestiques, lors de la « grande foire » de décembre, le troisième jeudi du mois. Les candidats se groupaient dans un coin du champ de foire, un mouchoir blanc dépassant de la poche pour se faire reconnaître. Quand un domestique et un paysan s'accordaient sur les conditions, il venait à la ferme le jour de la Saint-Étienne, lendemain de Noël. Si la maison lui plaisait, l'engagement était confirmé et il commençait à travailler le 1er janvier. Un domestique gagnait alors environ 100 francs par an, un premier domestique 200 : le prix de vingt sacs de blé ou d'une belle vache. Logés et nourris comme de la famille, certains restaient vingt, vingt-cinq, voire quarante ans dans la même ferme."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, Les moyens de subsistance",
+        "url": "https://books.openedition.org/pur/44292"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Les moyens de subsistance, § 141-142"
+  },
+  {
+    "id": "gou-audierne-crustaces",
+    "place": "audierne",
+    "info": "gou-i2090",
+    "type": "anecdote",
+    "title": "Quand les homards partaient à pied vers Audierne",
+    "item": {
+      "title": "Quand les homards partaient à pied vers Audierne",
+      "text": "Au début du XXe siècle, les pêcheurs de Goulien ne vendaient guère que des crustacés. Ils les portaient à pied à Audierne, ou les cédaient à des bateaux-viviers de Sein ou de Camaret qui passaient à Brézellec toutes les semaines ou tous les quinze jours, avant de les revendre à Douarnenez. Une douzaine de homards, d'au moins 21 cm de la corne à la queue, valait environ 30 francs ; les plus petits partaient pour presque rien. Après 1914, on se rendit à Audierne à vélo et on y vendit aussi crabes et araignées de mer, que l'on rejetait jusque-là à la mer faute d'acheteurs."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, Les moyens de subsistance",
+        "url": "https://books.openedition.org/pur/44292"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Les moyens de subsistance, § 342, 351-352"
+  },
+  {
+    "id": "gou-audierne-soudure",
+    "place": "audierne",
+    "info": "gou-i2078",
+    "type": "anecdote",
+    "title": "Souder les boîtes à la main",
+    "item": {
+      "title": "Souder les boîtes à la main",
+      "text": "Avant la mécanisation, les conserveries de sardines d'Audierne avaient besoin de beaucoup de bras, car les boîtes étaient soudées à la main. À la mauvaise saison, des pêcheurs, maçons ou ouvriers agricoles de Goulien, momentanément sans travail, s'y faisaient embaucher. Quand la soudure fut mécanisée, cette main-d'œuvre masculine devint inutile. Le recensement de 1911 compte encore un soudeur à Goulien, qui travaillait dans une conserverie d'Audierne, d'un travail saisonnier réservé aux plus pauvres."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, Les moyens de subsistance",
+        "url": "https://books.openedition.org/pur/44292"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Les moyens de subsistance, § 10, 427, 443"
+  },
+  {
+    "id": "gou-douarnenez-sardine",
+    "place": "douarnenez",
+    "info": "gou-i2077",
+    "type": "anecdote",
+    "title": "Des gens de Goulien à la campagne sardinière",
+    "item": {
+      "title": "Des gens de Goulien à la campagne sardinière",
+      "text": "Avant 1914, des habitants de Goulien partaient l'été à Douarnenez ou à Audierne pour la campagne sardinière. Il n'y avait pas seulement des pêcheurs : des maçons sans chantier et même de petits cultivateurs embarquaient aussi. Les gains pouvaient atteindre 45 francs par semaine les bonnes années, 20 à 25 en moyenne, et chacun avait le droit de rapporter 200 à 300 sardines chez lui pour les saler et les manger pendant l'hiver."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, Les moyens de subsistance",
+        "url": "https://books.openedition.org/pur/44292"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Les moyens de subsistance, § 324, 429"
+  },
+  {
+    "id": "gou-pointe-du-raz-ajonc",
+    "place": "pointe-du-raz",
+    "info": "gou-i2061",
+    "type": "anecdote",
+    "title": "À la recherche de l'ajonc, jusqu'à la pointe du Raz",
+    "item": {
+      "title": "À la recherche de l'ajonc, jusqu'à la pointe du Raz",
+      "text": "Au début des années 1960, le remembrement et les défrichements ont rendu l'ajonc rare à Goulien. Les paysans y tiennent pourtant, car ils jugent la litière d'ajonc, de paille et de fougère idéale pour faire leur fumier. Beaucoup perdent des journées entières à parcourir les villages des environs, jusqu'à la pointe du Raz, dans l'espoir d'acheter une parcelle de « lande ». Sur les pentes, on coupe encore l'ajonc à la faucille avec la « fourche à lande » : un bois fourchu qui repousse la tige devant le faucheur, puis sert de pince pour la poser, tant la plante est piquante."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, Les moyens de subsistance",
+        "url": "https://books.openedition.org/pur/44292"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Les moyens de subsistance, § 266"
+  },
+  {
+    "id": "gou-locronan-tisserands",
+    "place": "locronan",
+    "info": "gou-i2103",
+    "type": "anecdote",
+    "title": "Le dernier tisserand du Cap",
+    "item": {
+      "title": "Le dernier tisserand du Cap",
+      "text": "Dans le Cap Sizun, le métier de tisserand a disparu après la Première Guerre mondiale : les trois derniers tisserands de Goulien, âgés de 70 à 76 ans en 1911, n'ont pas eu de successeur ; celui d'Esquibien meurt en 1917, et le dernier du Cap, à Beuzec, a cessé en 1918. Dans beaucoup de fermes, on a gardé des écheveaux de chanvre préparés pour lui et jamais tissés. Selon Christian Pelras, les métiers du Cap devaient ressembler à ceux qui fonctionnaient encore en 1963 à Locronan. On y tissait au plus 2,50 m par jour, pour des rouleaux de 20 m mesurés à l'aune (our wal en breton, 1,13 m). Le tisserand recevait 9 à 10 sous l'aune ; on le nourrissait à la ferme et, quand il rapportait la toile, on lui offrait des crêpes arrosées de vin et de « cognac ». Il fabriquait aussi le pilhou, à chaîne de chanvre et trame mi-chanvre mi-laine, qui faisait des jupes et des tabliers imperméables au vent et à la pluie."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, Les moyens de subsistance",
+        "url": "https://books.openedition.org/pur/44292"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Les moyens de subsistance, § 375, 378-380"
+  },
+  {
+    "id": "gou-audierne-canots",
+    "place": "audierne",
+    "info": "gou-i2084",
+    "type": "anecdote",
+    "title": "Des canots d'Audierne portés en charrette",
+    "item": {
+      "title": "Des canots d'Audierne portés en charrette",
+      "text": "Les canots des pêcheurs de Goulien, à fond plat et sans quille, ne dépassaient pas 3,5 à 5 m, car les petits ports de la côte étaient trop exigus. Construits à Brézellec au début du XIXe siècle, ils sortirent ensuite des chantiers de Douarnenez et d'Audierne. Ceux d'Audierne voyageaient en charrette jusqu'à Goulien : il n'était pas question de les ramener par mer, à cause des parages redoutables du Raz de Sein. Vers 1900, un canot de 5 m valait environ 200 francs, le salaire annuel d'un domestique de ferme."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, Les moyens de subsistance",
+        "url": "https://books.openedition.org/pur/44292"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Les moyens de subsistance, § 331-333"
+  },
+  {
+    "id": "gou-pointe-du-raz-canots",
+    "place": "pointe-du-raz",
+    "info": "gou-i2084",
+    "type": "anecdote",
+    "title": "Le Raz de Sein redouté des petits canots",
+    "item": {
+      "title": "Le Raz de Sein redouté des petits canots",
+      "text": "Au XIXe siècle, les pêcheurs de Goulien faisaient construire leurs canots à Audierne, mais ne les ramenaient pas par mer : les parages du Raz de Sein étaient jugés trop redoutables pour ces petites embarcations à fond plat, de moins de 5 m. On les chargeait sur des charrettes pour les conduire jusqu'à Goulien."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, Les moyens de subsistance",
+        "url": "https://books.openedition.org/pur/44292"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Les moyens de subsistance, § 332"
+  },
+  {
+    "id": "gou-reserve-cap-sizun-chasse",
+    "place": "reserve-cap-sizun",
+    "info": "gou-i3066",
+    "type": "anecdote",
+    "title": "Les chasseurs face à la réserve, en 1963",
+    "item": {
+      "title": "Les chasseurs face à la réserve, en 1963",
+      "text": "En 1963, la commune de Goulien compte 40 permis de chasse, répartis entre 36 familles, soit environ une famille sur quatre. Une partie de la côte, terrain rocailleux et inculte où le gibier abonde, a été louée par la Société pour la Protection de la Nature du Finistère pour y créer une réserve d'oiseaux de mer. Seuls les propriétaires des terrains loués y ont gardé leur droit de chasse. Les chasseurs s'en plaignent, bien qu'il reste de la place hors de la réserve : ce qui les irrite, c'est surtout l'entrave à leur liberté d'aller où bon leur semble. Avant 1914, on chassait déjà autant, mais en braconnant : prendre un permis aurait passé pour une déchéance."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, Conditions concrètes de la vie quotidienne",
+        "url": "https://books.openedition.org/pur/44293"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), chap. Conditions concrètes de la vie quotidienne, § 288"
+  },
+  {
+    "id": "gou-reserve-cap-sizun-peche",
+    "place": "reserve-cap-sizun",
+    "info": "gou-i3068",
+    "type": "anecdote",
+    "title": "Pêcher sous la falaise",
+    "item": {
+      "title": "Pêcher sous la falaise",
+      "text": "Au début des années 1960, quarante à cinquante hommes de Goulien pêchent depuis le rivage, sans permis. Ils se contentent d'une ligne tenue à la main, avec un hameçon appâté de morceaux de crabes ramassés la veille dans la vase du Goayen. La descente de la falaise est périlleuse, surtout par mauvais temps ou grand vent, et il n'est pas rare que des pêcheurs glissent ou soient emportés par une lame de fond depuis leur rocher et se noient. Le ramassage des clovisses et des pousse-pieds est aussi très prisé."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, Conditions concrètes de la vie quotidienne",
+        "url": "https://books.openedition.org/pur/44293"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), chap. Conditions concrètes de la vie quotidienne, § 291"
+  },
+  {
+    "id": "gou-reserve-cap-sizun-epaves",
+    "place": "reserve-cap-sizun",
+    "info": "gou-i3102",
+    "type": "anecdote",
+    "title": "Une réputation d'épavistes",
+    "item": {
+      "title": "Une réputation d'épavistes",
+      "text": "À Goulien, les habitants du sud de la commune rappellent volontiers, par malice, la réputation de pilleurs d'épaves et de détrousseurs de noyés qu'avaient les gens du nord, côté mer. Il s'agit d'une médisance de voisins, que le livre ne documente pas. En 1963, une habitude plus modeste subsiste : quand la tempête souffle du nord-ouest, les vieux des villages de la côte descendent au fond des criques et font de petits tas, sur la grève, de tout ce qu'ils peuvent récupérer, surtout des morceaux de planches et de vieux flotteurs de filets de pêche."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, La société",
+        "url": "https://books.openedition.org/pur/44295"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), chap. La société, § 32"
+  },
+  {
+    "id": "gou-reserve-cap-sizun-louedec",
+    "place": "reserve-cap-sizun",
+    "info": "gou-i3128",
+    "type": "anecdote",
+    "title": "Porz Kleden et Porz Goulien",
+    "item": {
+      "title": "Porz Kleden et Porz Goulien",
+      "text": "Selon l'enquête de 1962-1964, la petite plage de Louedec marque la limite entre Goulien et Cléden. Par un accord tacite, les garçons des deux communes s'y baignaient chacun de leur côté, sur deux moitiés à peu près égales appelées Porz Kleden et Porz Goulien, « le port de Cléden » et « le port de Goulien ». De temps en temps, un « incident de frontière » tournait en violente bataille."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, La société",
+        "url": "https://books.openedition.org/pur/44295"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), chap. La société, § 178"
+  },
+  {
+    "id": "gou-baie-des-trepasses-baie",
+    "place": "baie-des-trepasses",
+    "info": "gou-i3129",
+    "type": "anecdote",
+    "title": "Batailles d'enfants à la baie",
+    "item": {
+      "title": "Batailles d'enfants à la baie",
+      "text": "Selon l'enquête de 1962-1964, les rivalités entre communes voisines du Cap se traduisaient en batailles d'enfants. Ceux de Cléden et de Plogoff, dont les communes se partagent la baie des Trépassés, s'y affrontaient habituellement."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, La société",
+        "url": "https://books.openedition.org/pur/44295"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), chap. La société, § 178"
+  },
+  {
+    "id": "gou-audierne-boeuf",
+    "place": "audierne",
+    "info": "gou-i3050",
+    "type": "anecdote",
+    "title": "Le bœuf du mardi gras venu d'Audierne",
+    "item": {
+      "title": "Le bœuf du mardi gras venu d'Audierne",
+      "text": "Avant 1914, la viande de bœuf ne se mange à Goulien qu'aux mariages et le dimanche précédant le mardi gras. Pour les jours gras, abattre une bête serait trop de viande. Le samedi précédent, on va donc au marché d'Audierne, où de nombreux bouchers viennent pour l'occasion. Quatre ou cinq clients se groupent pour acheter ensemble un quartier de viande. Le boucher le découpe en autant de parts à peu près égales qu'il y a d'acheteurs, et c'est le plus jeune qui les tire au sort."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, Conditions concrètes de la vie quotidienne",
+        "url": "https://books.openedition.org/pur/44293"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), chap. Conditions concrètes de la vie quotidienne, § 227-229"
+  },
+  {
+    "id": "gou-ile-de-sein-sein",
+    "place": "ile-de-sein",
+    "info": "gou-i3136",
+    "type": "anecdote",
+    "title": "Une vieille Sénane à Pont-Croix",
+    "item": {
+      "title": "Une vieille Sénane à Pont-Croix",
+      "text": "Pour montrer à quel point le monde extérieur était étranger aux gens du Cap, Christian Pelras raconte l'histoire d'une vieille femme de l'île de Sein qui, venue pour la première fois de sa vie à Pont-Croix, s'émerveillait de voir la terre si vaste. Elle s'y sentait pourtant si désorientée qu'elle ne désirait qu'une chose : retourner au plus vite sur son île. L'anecdote est rapportée sans nom ni date."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, La société",
+        "url": "https://books.openedition.org/pur/44295"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), chap. La société, § 210-211"
+  },
+  {
+    "id": "gou-baie-des-trepasses-toussaint",
+    "place": "baie-des-trepasses",
+    "info": "gou-i4003",
+    "type": "anecdote",
+    "title": "Quand les morts revenaient à la Toussaint",
+    "item": {
+      "title": "Quand les morts revenaient à la Toussaint",
+      "text": "À Goulien, commune voisine de Cléden-Cap-Sizun où se trouve la baie, le glas des vêpres des morts, le 1er novembre, annonçait selon la tradition l'arrivée invisible des âmes de tous ceux qui avaient vécu dans le pays. Dès qu'il sonnait, plus un homme ni une bête ne devait rester aux champs. Une quinzaine d'années avant 1963, dans certains villages, on ne laissait pas les enfants jouer dehors à cette heure. Hyacinthe Le Carguet avait noté la même croyance vers 1888 : ceux qui n'étaient pas à l'église restaient chez eux, pour ne pas décevoir leurs défunts. Selon Christian Pelras, qui l'a recueillie en 1963, cette visite concernait tous les morts du village, jusqu'à la neuvième génération. C'est son interprétation."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, Traditions, pratiques et croyances",
+        "url": "https://books.openedition.org/pur/44294"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Traditions, pratiques et croyances, § 24, 30, 37-38"
+  },
+  {
+    "id": "gou-baie-des-trepasses-noye",
+    "place": "baie-des-trepasses",
+    "info": "gou-i4006",
+    "type": "anecdote",
+    "title": "Retrouver le corps du noyé",
+    "item": {
+      "title": "Retrouver le corps du noyé",
+      "text": "Selon une croyance notée par Hyacinthe Le Carguet, l'âme d'un mort qui n'a pas reçu l'eau bénite ni la terre du cimetière est « dévoyée » (dianket) : elle erre sous diverses formes jusqu'à ce que son corps soit en terre consacrée. En 1963, Christian Pelras n'a jamais entendu cette idée exprimée clairement, mais elle lui semble survivre dans le Cap. Quand quelqu'un se noie, c'est une grande consolation pour la famille que le corps soit repêché. Sinon, elle fait dire de nombreuses messes pour qu'on le retrouve."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, Traditions, pratiques et croyances",
+        "url": "https://books.openedition.org/pur/44294"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Traditions, pratiques et croyances, § 257-258"
+  },
+  {
+    "id": "gou-reserve-cap-sizun-sirene",
+    "place": "reserve-cap-sizun",
+    "info": "gou-i4084",
+    "type": "legend",
+    "title": "La sirène de Michel Goudédranche",
+    "item": {
+      "kind": "Récit",
+      "title": "La sirène de Michel Goudédranche",
+      "paragraphs": [
+        "Vers 1890, Michel Goudédranche, de Goulien, a une vingtaine d'années. Avec trois autres jeunes, il achète un canot. Ils pêchent un peu, moins pour le gain que pour être inscrits maritimes et faire leur service dans la marine. Un soir, le temps se gâte et ils se dépêchent de rentrer au port. Une sirène approche et tourne autour de l'embarcation.",
+        "Peu impressionnés, ils essaient d'abord de la pêcher, sans succès. Elle devient menaçante et plonge plusieurs fois sous le canot, comme pour le faire chavirer. Ils tentent de l'assommer à coups de rames, en vain. Les vagues ont grossi et rendent inaccessible la petite crique qui leur sert de port. Il leur faut ramer plus d'une heure par un temps de plus en plus menaçant, toujours suivis par la sirène. Elle ne les quitte qu'à proximité du mouillage.",
+        "En 1963, Michel Goudédranche en parle encore, avec précision : une queue de poisson, un haut de corps de femme, une belle femme aux joues rouges et aux cheveux noirs qui flottaient sur l'eau. Il ne peut dire comment étaient sa poitrine ni ses mains, toujours sous l'eau. Il se moque pourtant de ceux qui croient aux revenants. Tout le monde rit de lui, à commencer par sa famille, et il se fâche : il est sûr de ne pas s'être trompé."
+      ],
+      "truth": "Récit recueilli par Christian Pelras en 1963, plus de soixante-dix ans après les faits. Pelras pense que l'animal était un phoque. Les pêcheurs de la baie de Douarnenez croyaient que la sirène, Man Morgan, apparaissait quand le temps tournait à la tempête, présage de noyade : les jeunes auraient vu ce que la tradition leur disait de voir.",
+      "teller": "Michel Goudédranche, doyen de Goulien, interrogé par Christian Pelras en 1963",
+      "source": {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, Traditions, pratiques et croyances",
+        "url": "https://books.openedition.org/pur/44294"
+      }
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, Traditions, pratiques et croyances",
+        "url": "https://books.openedition.org/pur/44294"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Traditions, pratiques et croyances, § 352-356"
+  },
+  {
+    "id": "gou-reserve-cap-sizun-louedec-2",
+    "place": "reserve-cap-sizun",
+    "info": "gou-i4035",
+    "type": "anecdote",
+    "title": "Bagarres à la plage frontière",
+    "item": {
+      "title": "Bagarres à la plage frontière",
+      "text": "Selon Christian Pelras, la petite plage de Louedec se trouve exactement sur la limite entre Goulien et Cléden. L'été, les enfants des deux communes s'y baignaient, chacun sur son territoire bien défini. La moindre transgression des frontières provoquait de violentes bagarres entre les deux camps, encore quelques dizaines d'années avant 1963. À l'intérieur de Goulien, les enfants du nord et ceux du sud se livraient aussi à des batailles rangées. Le livre ne dit pas si Louedec est la crique de Porz Loëdec citée plus haut : à confirmer."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, Traditions, pratiques et croyances",
+        "url": "https://books.openedition.org/pur/44294"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Traditions, pratiques et croyances, § 146"
+  },
+  {
+    "id": "gou-pont-croix-vif",
+    "place": "pont-croix",
+    "info": "gou-i4074",
+    "type": "anecdote",
+    "title": "Le Vif et la Physique, livres de prêtres",
+    "item": {
+      "title": "Le Vif et la Physique, livres de prêtres",
+      "text": "Selon les vieux du Cap, du temps de Hyacinthe Le Carguet, le Vif était un livre dangereux que les futurs prêtres apprenaient au séminaire de Quimper. Ce qu'on y lisait prenait vie, d'où son nom. Il fallait connaître sa force et savoir où s'arrêter de lire, sous peine d'être emporté par les diables en enfer. Pour leur échapper, on « déguisait le Vif », en le lisant à l'envers. Les laïcs qui savaient le lire pouvaient devenir sorciers. Le Carguet cite un ancien séminariste de Beuzec, redouté à des lieues, que le vicaire de sa paroisse finit par neutraliser. On croyait aussi que le petit séminaire de Pont-Croix enseignait un livre moins dangereux, ar Fizik, « la Physique », qui permettait de nombreux tours extraordinaires. Christian Pelras suppose que certains prêtres avaient appris un peu de « physique amusante » pour impressionner les sorciers."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, Traditions, pratiques et croyances",
+        "url": "https://books.openedition.org/pur/44294"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Traditions, pratiques et croyances, § 331-333"
+  },
+  {
+    "id": "gou-pont-croix-herbe-or",
+    "place": "pont-croix",
+    "info": "gou-i4067",
+    "type": "anecdote",
+    "title": "L'herbe d'or",
+    "item": {
+      "title": "L'herbe d'or",
+      "text": "Selon Hyacinthe Le Carguet, en 1890, l'« herbe d'or » (an aour yeotenn) était une herbe toujours verte, qui brillait la nuit d'un éclat mystérieux. On la trouvait à un endroit de Pont-Croix et à Cléden, dans la grande prairie du manoir de Kerazan. Celui qui la coupait selon les règles devenait sorcier, comprenait le langage des bêtes et ne connaissait plus de limites à sa force. Si les règles n'étaient pas respectées, le malheur retombait sur lui. Christian Pelras rapporte cette croyance sans en détailler les règles."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, Traditions, pratiques et croyances",
+        "url": "https://books.openedition.org/pur/44294"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Traditions, pratiques et croyances, § 310-311"
+  },
+  {
+    "id": "gou-pont-croix-cortege-fantome",
+    "place": "pont-croix",
+    "info": "gou-i4077",
+    "type": "legend",
+    "title": "L'enterrement fantôme de la route de Pont-Croix",
+    "item": {
+      "kind": "Légende",
+      "title": "L'enterrement fantôme de la route de Pont-Croix",
+      "paragraphs": [
+        "Un soir, un homme de Cléden rentre par la route de Pont-Croix. Il croise un long enterrement silencieux. Il le regarde passer sans oser faire un geste, et personne dans le cortège ne semble lui prêter attention.",
+        "La dernière personne s'arrête à sa hauteur et lui dit : « Il y aura demain à Pont-Croix un homme en grande difficulté. » Puis elle reprend sa route et le cortège disparaît dans la nuit. Le lendemain, on apprend que le directeur du collège de Pont-Croix est à la dernière extrémité."
+      ],
+      "truth": "Récit entendu à Goulien par Christian Pelras en 1963, sans date ni nom. Pour lui, ces rencontres de convois funèbres la nuit, sur les landes désertes, sont un thème classique en Bretagne, celui des âmes « dévoyées » qui n'ont pas rejoint l'autre monde. Dans le Cap, on cite beaucoup de personnes à qui cela serait arrivé. Rien ne permet de vérifier le récit.",
+      "teller": "Récit de Cléden recueilli à Goulien par Christian Pelras, 1963",
+      "source": {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, Traditions, pratiques et croyances",
+        "url": "https://books.openedition.org/pur/44294"
+      }
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, Traditions, pratiques et croyances",
+        "url": "https://books.openedition.org/pur/44294"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Traditions, pratiques et croyances, § 337-340"
+  },
+  {
+    "id": "gou-pointe-du-raz-arc-en-ciel",
+    "place": "pointe-du-raz",
+    "info": "gou-i4065",
+    "type": "anecdote",
+    "title": "Couper l'arc-en-ciel",
+    "item": {
+      "title": "Couper l'arc-en-ciel",
+      "text": "Dans le Cap, l'arc-en-ciel annonçait le mauvais temps. Pour conjurer ce présage, on le « coupait ». On crachait dans la paume de la main gauche, puis on tranchait le crachat d'un coup sec du tranchant de la main droite. On pouvait aussi tracer des croix dans le ciel avec un fil en disant « Troh, troh, kanevedenn, pe me troho gad ma neudenn », « Coupe, coupe, arc-en-ciel, ou c'est moi qui te couperai avec mon fil ». À Lescoff, selon Hyacinthe Le Carguet et Sauvé, on dressait des files de pierres levées dans la même intention."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, Traditions, pratiques et croyances",
+        "url": "https://books.openedition.org/pur/44294"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Traditions, pratiques et croyances, § 297-298"
+  },
+  {
+    "id": "gou-audierne-sorciere",
+    "place": "audierne",
+    "info": "gou-i4071",
+    "type": "anecdote",
+    "title": "La sorcière venue payer l'amende",
+    "item": {
+      "title": "La sorcière venue payer l'amende",
+      "text": "En 1889, quand Hyacinthe Le Carguet publie son premier article sur la sorcellerie du Cap, le percepteur d'Audierne pense qu'il n'existe plus de sorcières. Peu après, le hasard lui en fait rencontrer une. Elle vient à son bureau payer une amende infligée à son fils, injustement selon elle, et lance devant lui un sort contre l'auteur de l'injustice. Il réussit à l'amadouer et en fait son informatrice. Christian Pelras se demande ce que sont devenues ses notes manuscrites, car tout n'a sans doute pas été publié. Un fonds de notes de Le Carguet est conservé aux archives départementales à Quimper."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, Traditions, pratiques et croyances",
+        "url": "https://books.openedition.org/pur/44294"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Traditions, pratiques et croyances, § 315"
+  },
+  {
+    "id": "gou-audierne-sou-chance",
+    "place": "audierne",
+    "info": "gou-i4075",
+    "type": "anecdote",
+    "title": "Le « sou de la chance » de la foire",
+    "item": {
+      "title": "Le « sou de la chance » de la foire",
+      "text": "Selon Christian Pelras, en 1963, quand deux hommes discutent le prix d'une bête à la foire, l'un peut lancer « Lakit eun dra bennag ouspenn pe ne po ket chañs », « mettez quelque chose en plus, ou vous n'aurez pas de chance ». C'est une menace à peine voilée de jeter le mauvais œil sur la bête. Un informateur dit qu'à ces mots il a peur et ne discute plus. Le marché conclu, le vendeur donne à l'acheteur le « sou de la chance », en gage de bonne foi. Autrefois, l'acheteur en faisait l'aumône à l'un des nombreux pauvres qui mendiaient à la sortie de la foire. En 1963, il le garde."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, Traditions, pratiques et croyances",
+        "url": "https://books.openedition.org/pur/44294"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Traditions, pratiques et croyances, § 334"
+  },
+  {
+    "id": "gou-pont-croix-foire",
+    "place": "pont-croix",
+    "info": "gou-i5010",
+    "type": "anecdote",
+    "title": "La foire aux bestiaux s'arrête en 1970",
+    "item": {
+      "title": "La foire aux bestiaux s'arrête en 1970",
+      "text": "Pendant longtemps, les paysans des communes voisines, comme Goulien, menaient leurs bêtes à la foire aux bestiaux de Pont-Croix. Des transporteurs locaux y conduisaient truies pleines et porcelets. La foire cesse de fonctionner en 1970. À cette date, presque tout le monde a une voiture et les transporteurs n'ont plus de clients. En 2000, la foire de Pont-Croix existe toujours le jeudi, tous les quinze jours, mais ce n'est plus une foire aux bestiaux : on y vend des poulets, des fromages de chèvre, du miel, des fleurs et des vêtements."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, La population (enquête de l'an 2000)",
+        "url": "https://books.openedition.org/pur/44300"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), La population, § 34"
+  },
+  {
+    "id": "gou-audierne-marche",
+    "place": "audierne",
+    "info": "gou-i5048",
+    "type": "anecdote",
+    "title": "Le beurre des fermières au marché du samedi",
+    "item": {
+      "title": "Le beurre des fermières au marché du samedi",
+      "text": "Autrefois, le samedi, les femmes des fermes de Goulien descendaient au marché d'Audierne pour y vendre leur beurre. À Goulien, on a commencé à vendre le lait au lieu de la crème à partir de 1967. En 2000, le marché du samedi existe toujours, comme quarante ans plus tôt, mais les habitants des campagnes y font bien moins leurs achats : les supermarchés d'Audierne et des environs, apparus dans les années 1970, ont pris le relais."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, Les conditions de vie (enquête de l'an 2000)",
+        "url": "https://books.openedition.org/pur/44302"
+      },
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, L'agriculture (enquête de l'an 2000)",
+        "url": "https://books.openedition.org/pur/44301"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Les conditions de vie, § 29 ; L'agriculture, § 1, 47"
+  },
+  {
+    "id": "gou-reserve-cap-sizun-sentier",
+    "place": "reserve-cap-sizun",
+    "info": "gou-i5071",
+    "type": "anecdote",
+    "title": "Le sentier côtier s'arrête à la réserve (état de l'an 2000)",
+    "item": {
+      "title": "Le sentier côtier s'arrête à la réserve (état de l'an 2000)",
+      "text": "En 2000, l'ethnologue Christian Pelras note que le sentier côtier de la baie de Douarnenez, de Poullan-sur-Mer à la pointe du Van, est interrompu sur la côte de Goulien, à hauteur de la réserve ornithologique. La commune aurait voulu un droit permanent de libre passage pour les marcheurs. La SEPNB, qui gère la réserve, tenait à réglementer l'accès aux secteurs les plus sensibles pour les oiseaux. Ce désaccord date de 2000 : aujourd'hui, la réserve propose son propre sentier de visite, relié au GR34."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, Les conditions de vie (enquête de l'an 2000)",
+        "url": "https://books.openedition.org/pur/44302"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Les conditions de vie, § 78 et note 10"
+  },
+  {
+    "id": "gou-reserve-cap-sizun-panneau",
+    "place": "reserve-cap-sizun",
+    "info": "gou-i6012",
+    "type": "anecdote",
+    "title": "Un mot breton neuf pour la réserve",
+    "item": {
+      "title": "Un mot breton neuf pour la réserve",
+      "text": "En 2000, des panneaux bilingues indiquent à Goulien la mairie (Ti ker), la salle polyvalente (Ti an holl) et la cabine téléphonique (Pellgomz). Un autre montre la direction de la réserve ornithologique : Gouezva al laboused. Ce mot est un néologisme : personne à Goulien ne le connaissait avant les panneaux. D'autres plaques redonnent leur vrai nom breton à des lieux-dits déformés en français, comme Kroazhent pour « Croissant » ou Poulloui pour « Pont-Louis »."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, Langue, culture et identité (enquête de l'an 2000)",
+        "url": "https://books.openedition.org/pur/44303"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Langue, culture et identité, § 27"
+  },
+  {
+    "id": "gou-reserve-cap-sizun-cloche-2",
+    "place": "reserve-cap-sizun",
+    "info": "gou-i6026",
+    "type": "anecdote",
+    "title": "La cloche posée sur le front des fidèles",
+    "item": {
+      "title": "La cloche posée sur le front des fidèles",
+      "text": "Le pardon de saint Goulien se tient à Goulien le dernier dimanche de juillet. Selon la tradition, le saint patron est aussi le fondateur de la paroisse. Pendant la messe, on sort du trésor sa cloche de procession, qu'on dit d'époque mérovingienne et ayant appartenu au saint, et on la pose sur le front de chaque fidèle. L'après-midi, une procession réunit jeunes gens, jeunes filles, hommes mariés et femmes mariées derrière les bannières de leurs saints protecteurs. En 2000, la messe et la procession ont toujours lieu, mais les repas de famille du pardon se perdent."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, Pratique religieuse et mentalités (enquête de l'an 2000)",
+        "url": "https://books.openedition.org/pur/44304"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Pratique religieuse et mentalités, § 37"
+  },
+  {
+    "id": "gou-pointe-du-raz-dossiers",
+    "place": "pointe-du-raz",
+    "info": "gou-i6054",
+    "type": "anecdote",
+    "title": "À Goulien, la mairie refuse les dossiers de la centrale",
+    "item": {
+      "title": "À Goulien, la mairie refuse les dossiers de la centrale",
+      "text": "Pendant l'enquête sur le projet de centrale nucléaire de Plogoff, les dossiers doivent être consultés dans les mairies de Plogoff, Primelin, Cléden et Goulien. Le 30 janvier 1980, veille de l'ouverture de l'enquête, de vives manifestations s'opposent à leur dépôt. À Plogoff, les documents sont brûlés. À Goulien, le secrétaire de mairie, qui n'est pourtant pas vraiment hostile au projet, refuse simplement de les prendre en dépôt, en tenant compte de l'opposition d'une bonne partie de la population."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, Société villageoise et vie communale (enquête de l'an 2000)",
+        "url": "https://books.openedition.org/pur/44305"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Société villageoise et vie communale, § 68"
+  },
+  {
+    "id": "gou-pointe-du-raz-cantique",
+    "place": "pointe-du-raz",
+    "info": "gou-i6055",
+    "type": "anecdote",
+    "title": "Un cantique de 1904 repris contre la centrale",
+    "item": {
+      "title": "Un cantique de 1904 repris contre la centrale",
+      "text": "Selon des journalistes, on entend de nouveau, en janvier 1980, quand les dossiers de la centrale de Plogoff arrivent dans les mairies, le cantique « Da feiz hon tadou koz ni zalc'ho mad atao » (« À la foi de nos ancêtres nous tiendrons bon toujours »). Il aurait été composé en 1904 par l'abbé Abjean, vicaire de Goulien, pour des élections municipales opposant la droite catholique à la droite républicaine. Il avait déjà servi en 1906 contre l'intervention de la force publique lors des inventaires des biens d'église, après la loi de séparation de l'Église et de l'État."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, Société villageoise et vie communale (enquête de l'an 2000)",
+        "url": "https://books.openedition.org/pur/44305"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Société villageoise et vie communale, § 68"
+  },
+  {
+    "id": "gou-pointe-du-raz-mairies-annexes",
+    "place": "pointe-du-raz",
+    "info": "gou-i6056",
+    "type": "anecdote",
+    "title": "Les mairies annexes sur roues",
+    "item": {
+      "title": "Les mairies annexes sur roues",
+      "text": "Pendant l'enquête sur la centrale de Plogoff (31 janvier - 14 mars 1980), l'administration remplace les mairies qui refusent les dossiers par des « mairies annexes » : des camionnettes qui arrivent le matin avec les documents et repartent le soir, constamment gardées par des CRS. Chaque jour, des barrages de troncs d'arbres sont dressés à l'aube sur les routes pour les arrêter. Le départ du soir, vers Pont-Croix, est salué par des rassemblements surnommés « messe du soir », auxquels participent chaque jour de nombreux habitants de Goulien. Plusieurs témoins comparent l'ambiance à celle de l'Occupation."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, Société villageoise et vie communale (enquête de l'an 2000)",
+        "url": "https://books.openedition.org/pur/44305"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Société villageoise et vie communale, § 69"
+  },
+  {
+    "id": "gou-pont-croix-crs",
+    "place": "pont-croix",
+    "info": "gou-i6057",
+    "type": "anecdote",
+    "title": "400 CRS au petit séminaire",
+    "item": {
+      "title": "400 CRS au petit séminaire",
+      "text": "Pendant l'enquête d'utilité publique sur la centrale nucléaire de Plogoff (31 janvier - 14 mars 1980), 400 CRS sont cantonnés pour tout le Cap Sizun dans les bâtiments désaffectés du petit séminaire de Pont-Croix. Chaque soir, les camionnettes qui servent de « mairies annexes » y repartent sous escorte avec les dossiers de l'enquête."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, Société villageoise et vie communale (enquête de l'an 2000)",
+        "url": "https://books.openedition.org/pur/44305"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Société villageoise et vie communale, § 69"
+  },
+  {
+    "id": "gou-pointe-du-raz-enlevement",
+    "place": "pointe-du-raz",
+    "info": "gou-i6058",
+    "type": "anecdote",
+    "title": "Un CRS en civil promené les yeux bandés",
+    "item": {
+      "title": "Un CRS en civil promené les yeux bandés",
+      "text": "Le 3 mars 1980, en pleine enquête sur la centrale de Plogoff, trois hommes sont arrêtés pour avoir enlevé dans un bar de Pont-Croix un CRS en civil. Ils l'ont promené en voiture autour du Cap les yeux bandés avant de l'abandonner dans un vieux blockhaus, sans lui faire de mal mais en lui donnant « une bonne frousse ». Les murs des bourgs du Cap se couvrent d'inscriptions réclamant leur libération. Leur procès se tient à Quimper les 6 et 7 mars, dans un climat houleux, devant un tribunal entouré de centaines de partisans."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, Société villageoise et vie communale (enquête de l'an 2000)",
+        "url": "https://books.openedition.org/pur/44305"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Société villageoise et vie communale, § 70"
+  },
+  {
+    "id": "gou-pointe-du-raz-enterrement",
+    "place": "pointe-du-raz",
+    "info": "gou-i6060",
+    "type": "anecdote",
+    "title": "« L'enterrement du Cap » à Goulien",
+    "item": {
+      "title": "« L'enterrement du Cap » à Goulien",
+      "text": "Le dernier jour de l'enquête sur la centrale de Plogoff, à Goulien, les opposants organisent « l'enterrement du Cap ». Derrière un drapeau noir, aux accents du cantique « Sainte Anne, ô bonne mère, bénis tes Bretons », un faux cercueil est conduit en cortège de l'église à la mairie annexe, garée devant le cimetière et entourée d'un cordon de CRS. Un faux prêtre, vêtu d'un vieux kabig (manteau à capuche) et d'une écharpe violette en guise d'étole, une fausse religieuse et des femmes en coiffes de deuil chantent le « Libera ». Ils prient ironiquement pour « les pauvres CRS tenus éloignés de chez eux » et pour « les gendarmes fatigués par six semaines de Cap Sizun », puis donnent l'absoute avec un brin de buis."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, Société villageoise et vie communale (enquête de l'an 2000)",
+        "url": "https://books.openedition.org/pur/44305"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Société villageoise et vie communale, § 71"
+  },
+  {
+    "id": "gou-pont-croix-coiffes",
+    "place": "pont-croix",
+    "info": "gou-i6070",
+    "type": "anecdote",
+    "title": "Trois coiffes autour de Pont-Croix",
+    "item": {
+      "title": "Trois coiffes autour de Pont-Croix",
+      "text": "Autour de Pont-Croix, la coiffe changeait selon le pays. Dans le Cap profond (ar C'hab don), les femmes portaient la kapenn. Dans le « pays des Bruyères » (bro brug), à l'est, qui comprend la moitié est de Beuzec, Confort-Meilars et Mahalon, elles portaient la pen sardin, comme à Douarnenez. Pont-Croix, entre les deux, avait encore une autre coiffe, la pomponne."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, De l'espace proche au monde global (enquête de l'an 2000)",
+        "url": "https://books.openedition.org/pur/44306"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), De l'espace proche au monde global, § 26"
+  },
+  {
+    "id": "gou-audierne-municipalite",
+    "place": "audierne",
+    "info": "gou-i6077",
+    "type": "anecdote",
+    "title": "1789 : le vœu d'une « municipalité du Cap »",
+    "item": {
+      "title": "1789 : le vœu d'une « municipalité du Cap »",
+      "text": "En 1789, les représentantes des paroisses capistes de l'ancien marquisat de Pont-Croix souhaitent la création d'une « municipalité » du Cap. Plus de deux siècles après, la communauté de communes du Cap Sizun, créée le 17 décembre 1993, regroupe 11 des 12 communes du canton de Pont-Croix : l'île de Sein, qui n'a ni cadastre ni impôt local, reste à part. Son siège est à Audierne, dans l'ancien bâtiment d'EDF, depuis 1991, ce qui fait d'Audierne la deuxième « capitale » du Cap après Pont-Croix."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, De l'espace proche au monde global (enquête de l'an 2000)",
+        "url": "https://books.openedition.org/pur/44306"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), De l'espace proche au monde global, § 35"
+  },
+  {
+    "id": "gou-pont-croix-grains",
+    "place": "pont-croix",
+    "info": "gou-i6088",
+    "type": "anecdote",
+    "title": "Chevaux de monte et foire aux grains",
+    "item": {
+      "title": "Chevaux de monte et foire aux grains",
+      "text": "Au XIXe siècle, le Cap Sizun connaît plusieurs périodes prospères, probablement grâce à des productions de bon rapport : d'abord des chevaux de monte, élevés pour les haras de l'État, puis des céréales vendues à la foire aux grains de Pont-Croix. La seconde moitié du siècle est aussi celle des grands défrichements de landes. À Goulien, on en voit la trace dans les solides fermes du XIXe siècle : sur 59 maisons de ferme construites avant 1950 dont la date est connue, 27 datent de 1831 à 1870, souvent parmi les plus belles."
+    },
+    "sources": [
+      {
+        "label": "Christian Pelras, Goulien, commune bretonne du cap Sizun, Presses universitaires de Rennes, 2001, Épilogue (enquête de l'an 2000)",
+        "url": "https://books.openedition.org/pur/44356"
+      }
+    ],
+    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Épilogue, § 32"
   }
 ];
