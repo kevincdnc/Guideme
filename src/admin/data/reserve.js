@@ -4955,5 +4955,1621 @@ export default [
       }
     ],
     "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Épilogue, § 32"
+  },
+  {
+    "id": "hpb-chateau-ernothon",
+    "place": "chateau-pont-l-abbe",
+    "info": "hpb-i2003",
+    "type": "anecdote",
+    "title": "Le baron qui se jeta par la fenêtre",
+    "item": {
+      "title": "Le baron qui se jeta par la fenêtre",
+      "text": "Pendant une vingtaine d'années, au XVIIIe siècle, les barons du Pont, les d'Ernothon, vivent de nouveau au château. Le dernier à l'habiter, Jean-Théophile d'Ernothon, perd la raison et se jette d'une fenêtre du château ; il meurt en octobre 1738. Sa sœur, qui hérite de la baronnie, vit en Normandie : les seigneurs du Pont redeviennent des maîtres lointains."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 78-79"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 78-79 — publié directement (grille 8/10)"
+  },
+  {
+    "id": "hpb-chateau-greve-brodeuses",
+    "place": "chateau-pont-l-abbe",
+    "info": "hpb-i3069",
+    "type": "anecdote",
+    "title": "Les brodeuses en grève",
+    "item": {
+      "title": "Les brodeuses en grève",
+      "text": "Au printemps 1905, les brodeuses de Pont-l'Abbé cessent le travail. Le dimanche 21 mai, environ deux cents ouvrières parcourent les rues derrière le drapeau rouge, en chantant L'Internationale. Elles réclament de meilleurs salaires et refusent que les patrons forment des apprenties venues de la campagne ou donnent du travail hors de la ville. Elles obtiennent gain de cause : le 22 juin, les patrons s'engagent à n'employer que des ouvrières syndiquées."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 144"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 144 — publié directement (grille 8/10)"
+  },
+  {
+    "id": "hpb-chateau-sangsues",
+    "place": "chateau-pont-l-abbe",
+    "info": "hpb-i4016",
+    "type": "anecdote",
+    "title": "Des sangsues au bord de la rivière",
+    "item": {
+      "title": "Des sangsues au bord de la rivière",
+      "text": "En 1840, Hyacinthe Le Bleis, fils d'un cordonnier de Pont-l'Abbé, achète des terrains inondés le long de la rivière, près de Penglaouic. Il en fait des prairies plantées d'arbres et y creuse un bassin pour élever des sangsues : les apothicaires les vendaient vivantes, pour les poser sur la peau des malades jugés « trop sanguins ». En 1848, il achète les moulins du pont, les démolit et bâtit à leur place une minoterie de cinq étages, l'une des plus importantes de France selon Serge Duigou et Jean-Michel Le Boulanger."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 156"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 156 — publié directement (grille 8/10)"
+  },
+  {
+    "id": "hpb-guilvinec-greve-1927",
+    "place": "port-du-guilvinec",
+    "info": "hpb-i2087",
+    "type": "anecdote",
+    "title": "1927 : les marins en grève",
+    "item": {
+      "title": "1927 : les marins en grève",
+      "text": "En juin 1927, après une mauvaise campagne de maquereau, les marins de Penmarc'h se mettent en grève : les usiniers ont créé un comptoir qui achète seul le poisson, et la sardine est tombée à 300 francs les cent kilos, contre 1 100 francs l'année précédente. Le 7 juin, les marins du Guilvinec les rejoignent ; le 10, le syndicaliste Charles Tillon arrive. Fin juin, la grève gagne tous les ports de Bretagne. La faim s'installe : soupes populaires, crédit chez les boulangers, coquillages ramassés par les enfants. Le 8 juillet, les marins bigoudens reprennent la mer sans avoir rien obtenu."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 112-113"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 112-113 — publié directement (grille 8/10)"
+  },
+  {
+    "id": "hpb-guilvinec-cholera",
+    "place": "port-du-guilvinec",
+    "info": "hpb-i2076",
+    "type": "anecdote",
+    "title": "Le choléra de 1885",
+    "item": {
+      "title": "Le choléra de 1885",
+      "text": "En 1885, le choléra frappe Le Guilvinec, où la population s'entasse dans un bourg qui grandit trop vite et sans hygiène. Le maire, Le Berre, décrit les Douarnenistes venus pêcher le maquereau comme des « gens logés comme des animaux ». L'épidémie fait 133 morts dans la région. Pour soigner tout le pays, il n'y a alors que trois médecins à Pont-l'Abbé et un officier de santé à Plogastel-Saint-Germain, qui font leurs tournées à vélocipède."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 105"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 105 — publié directement (grille 8/10)"
+  },
+  {
+    "id": "hpb-saint-guenole-peron",
+    "place": "rochers-saint-guenole",
+    "info": "hpb-i5034",
+    "type": "anecdote",
+    "title": "Fusillé pour un coup de poing",
+    "item": {
+      "title": "Fusillé pour un coup de poing",
+      "text": "Le 20 novembre 1940, François Péron, marin pêcheur de Saint-Guénolé âgé de trente-six ans, est arrêté pour avoir donné un coup de poing à un sous-officier allemand. Condamné à mort, il tente de s'évader et se blesse gravement en sautant un mur de la prison de Mesgloaguen, à Quimper. Il est fusillé sur un brancard le 25 février 1941."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 198"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 198 — publié directement (grille 8/10)"
+  },
+  {
+    "id": "hpb-torche-tulipes",
+    "place": "pointe-de-la-torche",
+    "info": "hpb-i4063",
+    "type": "anecdote",
+    "title": "Des tulipes comme en Hollande",
+    "item": {
+      "title": "Des tulipes comme en Hollande",
+      "text": "Sur la palud de Plomeur, des champs entiers de tulipes sont cultivés. Entre mars et avril, la plaine se couvre de bandes multicolores au pied de la pointe. Les premiers bulbes de tulipes et d'iris y ont été plantés au début des années 1960 par la coopérative de Landerneau et quelques pionniers du pays ; l'aventure a été relancée en 1967, puis reprise en 1980 par un Hollandais, Kees Kaandorp."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 167"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 167 — publié directement (grille 7/10)"
+  },
+  {
+    "id": "hpb-torche-fusilles",
+    "place": "pointe-de-la-torche",
+    "info": "hpb-i5049",
+    "type": "anecdote",
+    "title": "La stèle qui recule devant la mer",
+    "item": {
+      "title": "La stèle qui recule devant la mer",
+      "text": "La stèle des quinze résistants de Lesconil fusillés en juin 1944 rappelle deux exécutions sur la dune : neuf hommes le 15 juin, après les rafles de Plomeur et de Lesconil, puis six autres le 23 juin. Ils ont d'abord été enterrés dans le sable. La stèle a dû être déplacée plusieurs fois, chassée par l'érosion de la dune : en 2002, elle avait déjà reculé de 300 mètres. Une première phase de réhabilitation a eu lieu en 2022."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 202"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 202 — publié directement (grille 8/10)"
+  },
+  {
+    "id": "hpb-menez-dregan-men-meur",
+    "place": "menez-dregan",
+    "info": "hpb-i0080",
+    "type": "anecdote",
+    "title": "Un dolmen dynamité, puis reconstruit",
+    "item": {
+      "title": "Un dolmen dynamité, puis reconstruit",
+      "text": "L'allée couverte de Menez Korriged, à Pors Poulhan, a été dynamitée par l'armée allemande pendant la Seconde Guerre mondiale. Elle a été restaurée en s'aidant de plans anciens, dont une lithographie du XIXe siècle. On y a aussi remployé plusieurs énormes dalles d'un autre monument, l'allée couverte de Men-Meur, au Guilvinec, longue de quatorze mètres et démontée vers 1960 : elles se reconnaissent à leur grain, différent du granit du Cap Sizun."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 34"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 34 — publié directement (grille 8/10)"
+  },
+  {
+    "id": "hpb-pointe-de-la-torche-plus-anciennes-maisons",
+    "place": "pointe-de-la-torche",
+    "info": "hpb-i0047",
+    "type": "anecdote",
+    "title": "Les plus anciennes maisons de la Torche",
+    "item": {
+      "title": "Les plus anciennes maisons de la Torche",
+      "text": "Sur le promontoire, des chasseurs-cueilleurs du Mésolithique ont laissé un énorme tas de coquilles et de cendres. Les amas de ce genre sont très rares sur la côte atlantique : on n'en connaît que trois, dont un seul en Finistère, visible en coupe sur le côté nord de l'isthme. Les neuf dixièmes du site ont été emportés par la mer. Parmi les vestiges, les fouilles ont dégagé des sols d'habitation ovales, faits de pierres plates cimentées à l'argile jaune et entourés de petits murets. Des cabanes de bois s'y dressaient sans doute, avec des foyers circulaires de gros galets rougis par le feu. Selon l'archéologue Pierre-Jean Berrou, ce serait un cas unique en Europe pour cette période : ils montrent les débuts de la sédentarisation."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 27-28"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 27-28 — grille 7/10"
+  },
+  {
+    "id": "hpb-pointe-de-la-torche-reformulation-proposee-six",
+    "place": "pointe-de-la-torche",
+    "info": "hpb-i0071",
+    "type": "note",
+    "title": "Reformulation proposée : Six cents menhirs vers le tumulus",
+    "item": {
+      "title": "Reformulation proposée : Six cents menhirs vers le tumulus",
+      "text": "Avant : La plupart ont depuis été brisées.\nAprès : La plupart ont depuis été brisées : il en restait encore 150 debout en 1866, mais les derniers ont été renversés lors du remembrement des années 1960, dans ce que le livre Histoire du Pays bigouden appelle la plus grande hécatombe de menhirs du Finistère. Depuis 1990, une cinquantaine de pierres récupérées ont été replantées, symboliquement, le long d'un champ."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 33"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 33 — grille 7/10"
+  },
+  {
+    "id": "hpb-pointe-de-la-torche-reformulation-proposee-torche",
+    "place": "pointe-de-la-torche",
+    "info": "hpb-i0056",
+    "type": "note",
+    "title": "Reformulation proposée : Une torche qui n'en est pas une",
+    "item": {
+      "title": "Reformulation proposée : Une torche qui n'en est pas une",
+      "text": "Avant : Les cartographes l'ont traduit, à tort, par « pointe de la Torche ».\nAprès : Les cartographes l'ont traduit, à tort, par « pointe de la Torche ». Pierre-Jean Berrou, dans l'Histoire du Pays bigouden, juge lui aussi cette traduction impropre et relie le nom à an dorchenn, le tumulus de terre qui couvrait le dolmen du sommet."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 29-31"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 29-31 — grille 4/10"
+  },
+  {
+    "id": "hpb-pointe-de-la-torche-verifier-alignements-lestriguiou",
+    "place": "pointe-de-la-torche",
+    "info": "hpb-i0070",
+    "type": "note",
+    "title": "À vérifier : les alignements de Lestriguiou, 600 menhirs sur 1 km ou 600 à 700 sur 800 m ?",
+    "item": {
+      "title": "À vérifier : les alignements de Lestriguiou, 600 menhirs sur 1 km ou 600 à 700 sur 800 m ?",
+      "text": "La fiche (anecdote « Six cents menhirs vers le tumulus ») donne 600 à 700 pierres sur quatre lignes longues de près de 800 mètres. Le livre Histoire du Pays bigouden (2002, p. 32) rapporte l'estimation de Paul du Châtellier : six cents menhirs en quatre rangées, séparées de douze mètres, sur un kilomètre de longueur. Les deux chiffres décrivent le même ensemble (La Madeleine-Lestriguiou) : à confronter à la source de la fiche avant toute correction."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 32"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 32 — grille 3/10"
+  },
+  {
+    "id": "hpb-menez-dregan-verifier-homo-erectus",
+    "place": "menez-dregan",
+    "info": "hpb-i0039",
+    "type": "note",
+    "title": "À vérifier : Homo erectus ou « pré-Néandertaliens » à Menez Dregan ?",
+    "item": {
+      "title": "À vérifier : Homo erectus ou « pré-Néandertaliens » à Menez Dregan ?",
+      "text": "La fiche (anecdote « La mer à dix kilomètres ») parle de « pré-Néandertaliens ». Le livre Histoire du Pays bigouden (2002, p. 26, chapitre de Pierre-Jean Berrou) écrit que les fouilles récentes de Menez Dregan ont montré qu'Homo erectus a parcouru le Cap Caval lors de ses chasses à l'éléphant. Deux appellations pour les mêmes occupants : à confronter à une source scientifique récente avant toute correction."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 26"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 26 — grille 4/10"
+  },
+  {
+    "id": "hpb-quelarn-vases-forme-pots",
+    "place": "quelarn",
+    "info": "hpb-i0060",
+    "type": "anecdote",
+    "title": "Des vases en forme de pots de fleurs",
+    "item": {
+      "title": "Des vases en forme de pots de fleurs",
+      "text": "À Quélarn, les six tombes du cairn s'ouvraient au sud par de longs couloirs de pierres sèches, une fois les défunts déposés, ces couloirs étaient fermés. Au pied de ces façades obturées, les fouilleurs ont trouvé de nombreux tessons et des vases en forme de pots de fleurs. Selon Pierre-Jean Berrou, ils indiquent sans doute que des cérémonies du souvenir se déroulaient devant les tombes."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 30-31"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 30-31 — grille 7/10"
+  },
+  {
+    "id": "hpb-quelarn-verifier-necropole-menez",
+    "place": "quelarn",
+    "info": "hpb-i0062",
+    "type": "note",
+    "title": "À vérifier : la nécropole de Menez Goarem ar Feunteun, 4 ou 10 à 12 hectares ?",
+    "item": {
+      "title": "À vérifier : la nécropole de Menez Goarem ar Feunteun, 4 ou 10 à 12 hectares ?",
+      "text": "La fiche (anecdote « La commune aux mégalithes ») écrit qu'à Lesconil une vaste nécropole couvrait dix à douze hectares. Le livre Histoire du Pays bigouden (2002, p. 31) décrit, à Menez Goarem ar Feunteun, à Lesconil : en 1861, sur quatre hectares, douze tumulus de plusieurs chambres chacun, plus tard ravagés par les carriers. Chiffres à confronter à la source de Paul du Châtellier avant toute correction."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 31"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 31 — grille 3/10"
+  },
+  {
+    "id": "hpb-sainte-marine-petite-coiffe-ouvrieres",
+    "place": "sainte-marine",
+    "info": "hpb-i0030",
+    "type": "anecdote",
+    "title": "La petite coiffe des ouvrières",
+    "item": {
+      "title": "La petite coiffe des ouvrières",
+      "text": "À Sainte-Marine et à l'Île-Tudy, les femmes ont gardé une coiffe bien plus petite que la haute coiffe bigoudène : celle des ouvrières d'usine. On l'appelle penn sardin (« tête de sardine »). C'est la sœur jumelle de la coiffe de Douarnenez. Kérity a la sienne aussi, sous un autre nom."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 21"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 21 — grille 7/10"
+  },
+  {
+    "id": "hpb-chateau-pont-l-abbe-reformulation-proposee-mot",
+    "place": "chateau-pont-l-abbe",
+    "info": "hpb-i0020",
+    "type": "note",
+    "title": "Reformulation proposée : Le mot « bigouden » désignait la pointe de la coiffe",
+    "item": {
+      "title": "Reformulation proposée : Le mot « bigouden » désignait la pointe de la coiffe",
+      "text": "Avant : Dans les années 1830, « bigouden » (en breton ar vigoudenn) ne désignait que la petite pointe au sommet de la coiffe.\nAprès : Dans les années 1830, « bigouden » (en breton ar vigoudenn) ne désignait que la petite pointe au sommet de la coiffe. On le lit pour la première fois, semble-t-il, le 27 juin 1833 dans le journal Le Finistère, à propos de coiffes « surmontées d'une pointe nommée bigouden » qui simulerait, dit-on, le clocher de la paroisse."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 20"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 20 — grille 6/10"
+  },
+  {
+    "id": "hpb-chateau-pont-l-abbe-vendre-diable-paire",
+    "place": "chateau-pont-l-abbe",
+    "info": "hpb-i0025",
+    "type": "anecdote",
+    "title": "Vendre au diable une paire de cornes neuves",
+    "item": {
+      "title": "Vendre au diable une paire de cornes neuves",
+      "text": "Les Bigoudens ont la réputation de compter chaque sou. L'écrivain Pierre-Jakez Hélias, bigouden lui-même, l'assume avec humour : lui et les siens, écrit-il, descendraient aux enfers sans hésiter s'ils avaient une chance de vendre au diable une paire de cornes neuves. Le livre Histoire du Pays bigouden y voit la trace d'un passé de pauvreté : le vent était dur, la terre sèche, et les palues (marais) étaient infertiles avant d'être mises en valeur."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 20"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 20 — grille 7/10"
+  },
+  {
+    "id": "hpb-chateau-pont-l-abbe-hepken-devise-tres",
+    "place": "chateau-pont-l-abbe",
+    "info": "hpb-i0033",
+    "type": "anecdote",
+    "title": "Hepken, une devise très récente",
+    "item": {
+      "title": "Hepken, une devise très récente",
+      "text": "On cite souvent Hepken (« seuls, sans personne ») comme la devise des Bigoudens, qui ont su, dit-on, se lever et vivre sans tutelle. Les auteurs de l'Histoire du Pays bigouden (2002) précisent pourtant que ce mot ne recouvre aucune ancienne devise : c'est, écrivent-ils, une invention récente et flatteuse."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 22"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 22 — grille 6/10"
+  },
+  {
+    "id": "hpb-rochers-saint-guenole-trou-enfer-sec",
+    "place": "rochers-saint-guenole",
+    "info": "hpb-i0040",
+    "type": "anecdote",
+    "title": "Le trou de l'Enfer à sec",
+    "item": {
+      "title": "Le trou de l'Enfer à sec",
+      "text": "Il y a plus de 200 000 ans, la mer était bien plus basse et la baie d'Audierne était à découvert. Les chasseurs d'éléphants qui parcouraient alors le Cap Caval ont sans doute vu le gouffre de Saint-Guénolé, le Trou de l'Enfer, complètement à sec. C'est l'hypothèse de l'archéologue Pierre-Jean Berrou dans l'Histoire du Pays bigouden."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 26"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 26 — grille 8/10"
+  },
+  {
+    "id": "hpb-rochers-saint-guenole-pierres-foudre-fermes",
+    "place": "rochers-saint-guenole",
+    "info": "hpb-i0073",
+    "type": "anecdote",
+    "title": "Des pierres de foudre dans les fermes",
+    "item": {
+      "title": "Des pierres de foudre dans les fermes",
+      "text": "Les haches de pierre polie du Néolithique sont nombreuses en Pays bigouden. Les agriculteurs y voyaient des pierres de foudre et les gardaient soigneusement. Les fondateurs du musée de la Préhistoire de Penmarc'h en ont fait une ample moisson en rendant visite aux fermiers. D'après l'analyse pétrographique de Charles Leroux, soixante-dix pour cent de ces haches viennent des carrières de Plussulien, dans les Côtes-d'Armor : elles ont voyagé par échanges commerciaux."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 33"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 33 — grille 7/10"
+  },
+  {
+    "id": "hpb-chateau-pont-l-abbe-seigneur-laisse-mort",
+    "place": "chateau-pont-l-abbe",
+    "info": "hpb-i1126",
+    "type": "anecdote",
+    "title": "Un seigneur laissé pour mort dans un fossé",
+    "item": {
+      "title": "Un seigneur laissé pour mort dans un fossé",
+      "text": "Le 23 juin 1675, après la messe à Combrit, les paroissiens se jettent sur Nicolas Euzénou de Kersalaün, seigneur du Cosquer. Traîné par les cheveux hors de l'église, il est abandonné dans un fossé. Mathieu Mendez, un paysan de Bodivit, le prend en pitié et l'emmène en bateau à Quimper. Il y meurt neuf jours plus tard."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 72"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 72 — grille 7/10"
+  },
+  {
+    "id": "hpb-chateau-pont-l-abbe-verifier-germain-blouz",
+    "place": "chateau-pont-l-abbe",
+    "info": "hpb-i1129",
+    "type": "note",
+    "title": "À vérifier : Germain Le Blouz ou Germain Le Blond ?",
+    "item": {
+      "title": "À vérifier : Germain Le Blouz ou Germain Le Blond ?",
+      "text": "Le meneur des Bonnets rouges de Combrit est nommé « Germain Le Blond » dans la fiche, d'après Wikipédia. L'Histoire du Pays bigouden (2002, p. 72 et 74) écrit « Germain Le Blouz ». Rien n'est corrigé ici."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 72"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 72 — grille 3/10"
+  },
+  {
+    "id": "hpb-chateau-pont-l-abbe-verifier-jean-jean",
+    "place": "chateau-pont-l-abbe",
+    "info": "hpb-i1079",
+    "type": "note",
+    "title": "À vérifier : Jean II ou Jean III du Pont, premier baron ?",
+    "item": {
+      "title": "À vérifier : Jean II ou Jean III du Pont, premier baron ?",
+      "text": "La chronologie de la fiche écrit qu'en 1493 Charles VIII fait de Jean II du Pont un baron. L'Histoire du Pays bigouden (2002, p. 50 et 53) indique que Jean II est mort en 1478 et que le titre est obtenu par Jean III. Rien n'est corrigé ici."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 53"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 53 — grille 3/10"
+  },
+  {
+    "id": "hpb-chateau-pont-l-abbe-verifier-soubise-fils",
+    "place": "chateau-pont-l-abbe",
+    "info": "hpb-i1107",
+    "type": "note",
+    "title": "À vérifier : Soubise, fils ou baron du Pont ?",
+    "item": {
+      "title": "À vérifier : Soubise, fils ou baron du Pont ?",
+      "text": "La fiche dit que le fils du baron Charles du Quélennec, dit Soubise, est tué à la Saint-Barthélemy. L'Histoire du Pays bigouden (2002, p. 63) identifie Soubise à Charles du Quélennec lui-même, baron du Pont, assassiné le 24 août 1572 à 25 ans. Rien n'est corrigé ici."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 63"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 63 — grille 4/10"
+  },
+  {
+    "id": "hpb-chateau-pont-l-abbe-verifier-six-sept",
+    "place": "chateau-pont-l-abbe",
+    "info": "hpb-i1138",
+    "type": "note",
+    "title": "À vérifier : six ou sept clochers abattus ?",
+    "item": {
+      "title": "À vérifier : six ou sept clochers abattus ?",
+      "text": "La fiche parle des clochers de sept paroisses abattus après 1675. L'Histoire du Pays bigouden (2002, p. 74) parle de six clochers (Combrit, Tréguennec, Lanvern, Lambourg, Languivoa-Saint-Honoré). Rien n'est corrigé ici."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 74"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 74 — grille 3/10"
+  },
+  {
+    "id": "hpb-tronoen-verifier-place-forte",
+    "place": "tronoen",
+    "info": "hpb-i1005",
+    "type": "note",
+    "title": "À vérifier : place forte gauloise ou simple sanctuaire ?",
+    "item": {
+      "title": "À vérifier : place forte gauloise ou simple sanctuaire ?",
+      "text": "La fiche écrit que le site a servi de place forte et de sanctuaire aux Gaulois. L'Histoire du Pays bigouden (2002, p. 36) rapporte une réévaluation récente : Tronoën ne serait qu'un sanctuaire d'avant J.-C. de la civilisation de La Tène. Rien n'est corrigé ici."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 36"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 36 — grille 5/10"
+  },
+  {
+    "id": "hpb-phare-eckmuhl-verifier-petit-port",
+    "place": "phare-eckmuhl",
+    "info": "hpb-i1090",
+    "type": "note",
+    "title": "À vérifier : un petit port ou le premier port d'armement de l'Atlantique ?",
+    "item": {
+      "title": "À vérifier : un petit port ou le premier port d'armement de l'Atlantique ?",
+      "text": "La fiche rapporte, d'après Vallaux (1907), que Penmarc'h n'était qu'un petit port de cabotage et que 800 bateaux n'est pas vérifiable. L'Histoire du Pays bigouden (2002, p. 59) donne environ 300 navires vers 1530 et 270 des 808 entrées à Arnemuiden en 1533-1534. Rien n'est corrigé ici."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 59"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 59 — grille 5/10"
+  },
+  {
+    "id": "hpb-tronoen-trolimon-village-saint",
+    "place": "tronoen",
+    "info": "hpb-i1043",
+    "type": "anecdote",
+    "title": "Trolimon, le village de saint Rumon",
+    "item": {
+      "title": "Trolimon, le village de saint Rumon",
+      "text": "Saint-Jean-Trolimon s'appelait autrefois Treff Rumon : treff, en breton, désigne une trève, une paroisse annexe. Rumon, ancien patron d'Audierne, est aussi honoré en Cornouaille britannique et dans le Devon. Selon l'historien Bernard Tanguy, sa Vie est adaptée de celle de saint Ronan."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 44"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 44 — grille 5/10"
+  },
+  {
+    "id": "hpb-usine-a-galets-treguennec-saint-vio-missel",
+    "place": "usine-a-galets-treguennec",
+    "info": "hpb-i1037",
+    "type": "anecdote",
+    "title": "Saint Vio dans un missel du XIe siècle",
+    "item": {
+      "title": "Saint Vio dans un missel du XIe siècle",
+      "text": "Saint Vio, honoré à Tréguennec, figure dans les litanies du Missel de saint Vougay, un manuscrit du XIe siècle. Il y est nommé Becheve. Selon la tradition, la chapelle Saint-Vio aurait conservé une partie de ses reliques."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 44"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 44 — grille 5/10"
+  },
+  {
+    "id": "hpb-pointe-de-la-torche-fort-gaulois-pointe",
+    "place": "pointe-de-la-torche",
+    "info": "hpb-i1006",
+    "type": "anecdote",
+    "title": "Un fort gaulois sur la pointe",
+    "item": {
+      "title": "Un fort gaulois sur la pointe",
+      "text": "La Torche, Beg an Dorchenn en breton, porte un éperon barré, un promontoire fermé du côté des terres par un fossé et un talus, sans doute doublés d'une palissade de bois. La mer protégeait les autres côtés. Des éperons semblables existent à Tréogat, Tréguennec et Goudoul."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 36"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 36 — grille 5/10"
+  },
+  {
+    "id": "hpb-phare-eckmuhl-116-foyers-pecheurs",
+    "place": "phare-eckmuhl",
+    "info": "hpb-i1085",
+    "type": "anecdote",
+    "title": "116 foyers de pêcheurs en 1395",
+    "item": {
+      "title": "116 foyers de pêcheurs en 1395",
+      "text": "En 1395, Tréoultré-Penmarc'h compte 116 foyers de pêcheurs, la plus grande communauté maritime du cap Caval. Les sécheries expédient le poisson séché, pêché de mars à juin, vers Nantes, La Rochelle et Bordeaux."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 56"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 56 — grille 7/10"
+  },
+  {
+    "id": "hpb-phare-eckmuhl-sergents-recus-coups",
+    "place": "phare-eckmuhl",
+    "info": "hpb-i1141",
+    "type": "anecdote",
+    "title": "Des sergents reçus à coups de pierre à Kérity",
+    "item": {
+      "title": "Des sergents reçus à coups de pierre à Kérity",
+      "text": "Le 15 janvier 1710, trois sergents viennent saisir des biens à Kérity pour le compte du baron du Pont. Le maître de chaloupe Daniel Daniélou les reçoit à coups de pierre et de bâton. Les pêcheurs de Penmarc'h contestaient des droits de pêche et de séchage."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 75"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 75 — grille 7/10"
+  },
+  {
+    "id": "hpb-phare-eckmuhl-tir-papegaut-penmarc",
+    "place": "phare-eckmuhl",
+    "info": "hpb-i1095",
+    "type": "anecdote",
+    "title": "Le tir au papegaut à Penmarc'h",
+    "item": {
+      "title": "Le tir au papegaut à Penmarc'h",
+      "text": "Sous Henri II, la paroisse de Penmarc'h obtient le rare privilège du tir au papegaut. Le papegaut est un oiseau de bois servant de cible aux tireurs."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 60"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 60 — grille 6/10"
+  },
+  {
+    "id": "hpb-chateau-pont-l-abbe-code-paysan-treminou",
+    "place": "chateau-pont-l-abbe",
+    "info": "hpb-i1132",
+    "type": "legend",
+    "title": "Le code paysan de La Tréminou",
+    "item": {
+      "title": "Le code paysan de La Tréminou",
+      "text": "Selon la tradition, le règlement des quatorze paroisses est proclamé le 2 juillet 1675 depuis la chaire extérieure de la chapelle de La Tréminou à Plomeur. Il prévoit une trêve, la fin des corvées, des dîmes et des colombiers, et même des mariages entre roturiers et filles nobles.",
+      "truth": "Le livre présente cette proclamation comme une tradition. Le texte lui-même est connu par le « règlement des quatorze paroisses », mais l'image du chef brandissant un code est un bois gravé du XXe siècle par René-Yves Creston."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 73"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 73 — grille 6/10"
+  },
+  {
+    "id": "hpb-chateau-pont-l-abbe-verifier-vient-nom",
+    "place": "chateau-pont-l-abbe",
+    "info": "hpb-i1060",
+    "type": "note",
+    "title": "À vérifier : d'où vient le nom Pont-l'Abbé ?",
+    "item": {
+      "title": "À vérifier : d'où vient le nom Pont-l'Abbé ?",
+      "text": "Selon une hypothèse d'Hervé Torchet, citée dans l'Histoire du Pays bigouden (2002, p. 48), des abbés laïcs de Tudi se sont éteints en quenouille. Leur héritière Marguerite aurait épousé un sire du Pont de la famille de Pont-Château, d'où le nom. Cela expliquerait la chapelle Saint-Tudi du château. L'hypothèse n'est pas établie."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 48"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 48 — grille 7/10"
+  },
+  {
+    "id": "hpb-languidou-reformulation-proposee-languidou",
+    "place": "languidou",
+    "info": "hpb-i1044",
+    "type": "note",
+    "title": "Reformulation proposée : Languidou et Citawe",
+    "item": {
+      "title": "Reformulation proposée : Languidou et Citawe",
+      "text": "Avant : Lann y désigne un lieu sacré, une fondation du haut Moyen Âge, et le nom de Kido est attesté anciennement sous la forme Citaw.\nAprès : Lann y désigne un lieu sacré, une fondation du haut Moyen Âge, et le nom de Kido est attesté anciennement sous la forme Citaw. Dans des litanies anglo-saxonnes du Xe siècle, il apparaît sous la forme Citawe, parmi d'autres saints de la région. Selon Bernard Tanguy, cela suggère que des clercs bigoudens se sont réfugiés outre-Manche pendant les invasions vikings."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 44"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 44 — grille 6/10"
+  },
+  {
+    "id": "hpb-chateau-pont-l-abbe-reformulation-proposee-noce",
+    "place": "chateau-pont-l-abbe",
+    "info": "hpb-i2005",
+    "type": "note",
+    "title": "Reformulation proposée : Une noce dans la chapelle du château",
+    "item": {
+      "title": "Reformulation proposée : Une noce dans la chapelle du château",
+      "text": "Avant : En 1766, dans la chapelle du château, Élie Fréron, fondateur de « L'Année littéraire » et ennemi juré de Voltaire, épouse sa cousine Annetic Royou.\nAprès : Le 4 septembre 1766, dans la chapelle du château, Élie Fréron, fondateur de « L'Année littéraire » et ennemi juré de Voltaire, épouse sa cousine Annetic Royou. Elle est la fille du procureur fiscal de la baronnie et son mari a trente ans de plus qu'elle."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 78-79"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 78-79 — grille 7/10"
+  },
+  {
+    "id": "hpb-chateau-pont-l-abbe-reformulation-proposee-premiere",
+    "place": "chateau-pont-l-abbe",
+    "info": "hpb-i2009",
+    "type": "note",
+    "title": "Reformulation proposée : Première image de la coiffe",
+    "item": {
+      "title": "Reformulation proposée : Première image de la coiffe",
+      "text": "Avant : Selon le musée, la première source connue qui distingue la coiffe de Pont-l'Abbé de ses voisines date de 1747.\nAprès : Selon le musée, la première source connue qui distingue la coiffe de Pont-l'Abbé de ses voisines date de 1747. La première image connue du costume, un dessin de Valentin publié en 1799 dans le Voyage dans le Finistère de Cambry, montre le « bigouden », la petite pointe de la coiffe, encore placé à l'arrière."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 79"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 79 — grille 7/10"
+  },
+  {
+    "id": "hpb-chateau-pont-l-abbe-reformulation-proposee-pont",
+    "place": "chateau-pont-l-abbe",
+    "info": "hpb-i2047",
+    "type": "note",
+    "title": "Reformulation proposée : Pont-Libre",
+    "item": {
+      "title": "Reformulation proposée : Pont-Libre",
+      "text": "Avant : Pendant la Terreur, le château sert de prison : Madame de Pompery, surnommée la « Sévigné bretonne », y est internée.\nAprès : Pendant la Terreur, le château sert de prison : Madame de Pompery, surnommée la « Sévigné bretonne », y est internée quinze jours. Elle reconnaît elle-même que le régime est supportable et les gardiens très courtois."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 94"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 94 — grille 7/10"
+  },
+  {
+    "id": "hpb-chateau-pont-l-abbe-verifier-lucarnes-reconstruction",
+    "place": "chateau-pont-l-abbe",
+    "info": "hpb-i2013",
+    "type": "note",
+    "title": "À vérifier : les lucarnes et la reconstruction du logis",
+    "item": {
+      "title": "À vérifier : les lucarnes et la reconstruction du logis",
+      "text": "La fiche indique que les lucarnes actuelles ont été refaites à la fin du XVIIe siècle, après l'incendie de 1675, et que le château est restauré au début du XVIIIe siècle. Le livre d'histoire du Pays bigouden date plutôt du début du XVIIIe siècle le style des lucarnes et situe vers 1720 la reconstruction du logis central par le baron d'Ernothon, avec des pierres de l'ancien château de Coatmeur. Les deux versions sont signalées sans choix."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 81"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 81 — grille 5/10"
+  },
+  {
+    "id": "hpb-chateau-pont-l-abbe-verifier-demoli-chateau",
+    "place": "chateau-pont-l-abbe",
+    "info": "hpb-i2059",
+    "type": "note",
+    "title": "À vérifier : qui a démoli le château, et quand ?",
+    "item": {
+      "title": "À vérifier : qui a démoli le château, et quand ?",
+      "text": "La fiche indique que le château est vendu comme bien national et en grande partie démoli vers 1820. Le livre d'histoire du Pays bigouden attribue aux républicains eux-mêmes, sous la Révolution, la démolition de la tour ouest et des mâchicoulis de la tour est, et situe l'achat par la Ville en 1836. Les deux versions sont signalées sans choix."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 97"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 97 — grille 5/10"
+  },
+  {
+    "id": "hpb-chateau-pont-l-abbe-1790-lambour-fait",
+    "place": "chateau-pont-l-abbe",
+    "info": "hpb-i2037",
+    "type": "anecdote",
+    "title": "1790 : Lambour fait sécession",
+    "item": {
+      "title": "1790 : Lambour fait sécession",
+      "text": "En 1790, les habitants de Lambour, le quartier populaire de la ville, refusent la municipalité des avocats. Les 5 et 7 avril, ils se réunissent dans la chapelle Saint-Sauveur et élisent leur propre maire, le cultivateur François Folgoas. Le département leur ordonne de rentrer dans la commune le 13 décembre. L'indépendance a duré huit mois."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 91"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 91 — grille 7/10"
+  },
+  {
+    "id": "hpb-chateau-pont-l-abbe-cloitre-carmes-parti",
+    "place": "chateau-pont-l-abbe",
+    "info": "hpb-i2012",
+    "type": "anecdote",
+    "title": "Le cloître des Carmes est parti à Quimper",
+    "item": {
+      "title": "Le cloître des Carmes est parti à Quimper",
+      "text": "Le couvent des Carmes avait un cloître ogival. Il est démonté à partir de 1880, puis remonté à Quimper, où il sert de préau au lycée Chaptal."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 80"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 80 — grille 7/10"
+  },
+  {
+    "id": "hpb-chateau-pont-l-abbe-1786-vol-goasven",
+    "place": "chateau-pont-l-abbe",
+    "info": "hpb-i2028",
+    "type": "anecdote",
+    "title": "1786 : le vol de Goasven et les six pendus de Lambour",
+    "item": {
+      "title": "1786 : le vol de Goasven et les six pendus de Lambour",
+      "text": "Dans la nuit du 25 au 26 février 1786, dix hommes pillent la ferme de Goasven, à Plomeur. Le paysan Michel Tanneau estime sa perte à environ 2 400 livres. Neuf voleurs de Pont-l'Abbé sont arrêtés et condamnés à mort, trois s'enfuient. Six sont pendus le 1er juin place du Marc'hallac'h."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 86-87"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 86-87 — grille 7/10"
+  },
+  {
+    "id": "hpb-chateau-pont-l-abbe-pierre-canevet-sonneur",
+    "place": "chateau-pont-l-abbe",
+    "info": "hpb-i2029",
+    "type": "anecdote",
+    "title": "Pierre Canevet, le sonneur pendu en 1786",
+    "item": {
+      "title": "Pierre Canevet, le sonneur pendu en 1786",
+      "text": "Parmi les pendus de 1786 figure Pierre Canevet, 24 ans, que l'on connaît comme « le sonneur ». Les corps de Canevet et de Julien Laonet sont exposés à Bringall. La mémoire des Sonerien Du, les sonneurs noirs, prend naissance dans le quartier de Lambour."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 86"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 86 — grille 7/10"
+  },
+  {
+    "id": "hpb-chateau-pont-l-abbe-stele-sonneurs-noirs",
+    "place": "chateau-pont-l-abbe",
+    "info": "hpb-i2030",
+    "type": "anecdote",
+    "title": "Une stèle pour les sonneurs noirs",
+    "item": {
+      "title": "Une stèle pour les sonneurs noirs",
+      "text": "Selon la tradition, la tombe de Bringall devient un lieu de pèlerinage. Une stèle en schiste de Patrig ar Goarnig est érigée en 1996 sur la colline. On y dépose des morceaux de faïence colorée, les bravigoù (jolies petites choses)."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 86"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 86 — grille 7/10"
+  },
+  {
+    "id": "hpb-pointe-de-la-torche-tous-bris-pillage",
+    "place": "pointe-de-la-torche",
+    "info": "hpb-i2020",
+    "type": "anecdote",
+    "title": "« Tous au bris » : le pillage des épaves",
+    "item": {
+      "title": "« Tous au bris » : le pillage des épaves",
+      "text": "Au XVIIIe siècle, la baie d'Audierne voit s'échouer beaucoup de navires. Dès qu'une épave arrive, les habitants accourent avec des charrettes en criant « Tous au bris » (tous au pillage). Le lieutenant de l'Amirauté n'arrive que vingt-quatre heures plus tard. Les tonneaux de vin sont mis en perce sur la grève."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 83-84"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 83-84 — grille 7/10"
+  },
+  {
+    "id": "hpb-pointe-de-la-torche-herve-pape-pendu",
+    "place": "pointe-de-la-torche",
+    "info": "hpb-i2021",
+    "type": "anecdote",
+    "title": "Hervé Le Pape, pendu en effigie",
+    "item": {
+      "title": "Hervé Le Pape, pendu en effigie",
+      "text": "En 1754, Hervé Le Pape, procureur terrien de Plomeur, est accusé d'avoir pillé les barriques de vin du Jeune Brasseur. Condamné à mort, il est pendu en effigie le 7 juillet 1757 sur la grève de Poulguen. Il meurt dans son lit à 71 ans, en 1758."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 84"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 84 — grille 8/10"
+  },
+  {
+    "id": "hpb-sainte-marine-reformulation-proposee-napoleon",
+    "place": "sainte-marine",
+    "info": "hpb-i2055",
+    "type": "note",
+    "title": "Reformulation proposée : Ti Napoléon",
+    "item": {
+      "title": "Reformulation proposée : Ti Napoléon",
+      "text": "Avant : À la pointe de Combrit, un corps de garde du XVIIIe siècle, couvert d'épaisses dalles de granit, commandait une batterie de trois canons.\nAprès : À la pointe de Combrit, un corps de garde du XVIIIe siècle, couvert d'épaisses dalles de granit, commandait une batterie de trois canons. Il fait partie du système de défense des côtes imaginé par Vauban sous Louis XIV et reprend du service en 1793."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 96"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 96 — grille 6/10"
+  },
+  {
+    "id": "hpb-port-du-guilvinec-verifier-franc",
+    "place": "port-du-guilvinec",
+    "info": "hpb-i2084",
+    "type": "note",
+    "title": "À vérifier : 1,25 ou 1,35 franc ?",
+    "item": {
+      "title": "À vérifier : 1,25 ou 1,35 franc ?",
+      "text": "La fiche indique que les patrons cèdent à « 1 franc 25 » en août 1926. Le livre d'histoire du Pays bigouden situe 1,25 franc comme l'offre refusée des patrons le 6 août et indique 1,35 franc pour les femmes et 2 francs pour les hommes, avec échelle mobile, le 10 août. Les deux versions sont signalées sans choix."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 110"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 110 — grille 6/10"
+  },
+  {
+    "id": "hpb-port-du-guilvinec-drapeau-rouge-alice",
+    "place": "port-du-guilvinec",
+    "info": "hpb-i2079",
+    "type": "anecdote",
+    "title": "Le drapeau rouge d'Alice Cossec",
+    "item": {
+      "title": "Le drapeau rouge d'Alice Cossec",
+      "text": "Le 31 juillet 1926, les ouvrières de Lesconil marchent vers Le Guilvinec. Alice Cossec porte le drapeau rouge, à côté de la déléguée du syndicat, Maria Sinou."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 106"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 106 — grille 8/10"
+  },
+  {
+    "id": "hpb-port-du-guilvinec-victoire-quelques-mois",
+    "place": "port-du-guilvinec",
+    "info": "hpb-i2086",
+    "type": "anecdote",
+    "title": "Une victoire de quelques mois",
+    "item": {
+      "title": "Une victoire de quelques mois",
+      "text": "Le 9 juin 1927, il ne reste rien des acquis du 10 août 1926. L'usine Maingourd, à Lesconil, propose aux ouvrières de s'engager à refuser toute organisation communiste. Aucune ne signe. Au bout de sept mois de chômage, 51 des 76 ouvrières reprennent la liste, et trois membres du comité de grève sont renvoyées."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 111"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 111 — grille 7/10"
+  },
+  {
+    "id": "hpb-port-du-guilvinec-vingt-trois-ans",
+    "place": "port-du-guilvinec",
+    "info": "hpb-i2056",
+    "type": "anecdote",
+    "title": "Vingt-trois ans de guerre",
+    "item": {
+      "title": "Vingt-trois ans de guerre",
+      "text": "À partir de mai 1792, les marins sont levés pour la flotte de la République. La guerre dure presque sans interruption jusqu'en 1815. Ils sont « chair à canon, chair à scorbut, chair à ponton, chair à Ankou » (l'Ankou est la figure bretonne de la Mort). Pour 27 enrôlés du Guilvinec-Léchiagat, le livre compte 15 prisonniers et 15 morts, chiffres qui ne s'additionnent pas."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 96"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 96 — grille 7/10"
+  },
+  {
+    "id": "hpb-port-du-guilvinec-deserter-trois-fois",
+    "place": "port-du-guilvinec",
+    "info": "hpb-i2057",
+    "type": "anecdote",
+    "title": "Déserter trois fois",
+    "item": {
+      "title": "Déserter trois fois",
+      "text": "Joseph Berrou et Yves Le Roux, du Guilvinec, désertent trois fois. Trois fois repris, ils sont ramenés à Brest. Un Îlien, Briec Le Corre, est condamné à « trois courses de bouline », une peine de fouet. Jacques Guéguen baptise sa chaloupe de 1815 « Désir de la Paix »."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 96"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 96 — grille 7/10"
+  },
+  {
+    "id": "hpb-chateau-pont-l-abbe-bigoudens-mongols",
+    "place": "chateau-pont-l-abbe",
+    "info": "hpb-i3028",
+    "type": "anecdote",
+    "title": "Les Bigoudens, des Mongols ?",
+    "item": {
+      "title": "Les Bigoudens, des Mongols ?",
+      "text": "Au XIXe siècle, on cherche des ancêtres exotiques aux Bigoudens. En 1892, Mahé de La Bourdonnais les rapproche des Lapons, des Mongols et des Kalmouks. À Quimper, on appelle déjà « les Chinois » les voisins du sud-ouest. En 1914, un poème de Charles Le Goffic évoque des yeux « vaguement tibétains ». Ces théories n'ont aucune base établie."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 124"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 124 — grille 7/10"
+  },
+  {
+    "id": "hpb-chateau-pont-l-abbe-mimi-queffelec-premiere",
+    "place": "chateau-pont-l-abbe",
+    "info": "hpb-i3075",
+    "type": "anecdote",
+    "title": "Mimi Queffélec, première reine des brodeuses",
+    "item": {
+      "title": "Mimi Queffélec, première reine des brodeuses",
+      "text": "En 1909, lors d'une cavalcade, Auguste Pichavant choisit Mimi Queffélec comme première reine des brodeuses. Elle est entourée de deux demoiselles d'honneur, Lisette Lucas et Amélie Bouguéon. La corporation aurait préféré une élection. Le portrait de la reine sur son char est très diffusé."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 145"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 145 — grille 7/10"
+  },
+  {
+    "id": "hpb-chateau-pont-l-abbe-protestant-brodeur-converti",
+    "place": "chateau-pont-l-abbe",
+    "info": "hpb-i3071",
+    "type": "anecdote",
+    "title": "Ar Protestant, le brodeur converti",
+    "item": {
+      "title": "Ar Protestant, le brodeur converti",
+      "text": "Vincent Nicolas, brodeur à Pont-l'Abbé, est à partir de 1904 la cheville ouvrière de la Société de secours mutuel, de gauche. Conseiller municipal, il va apporter la contradiction au pasteur protestant. Il sort ébranlé de la salle et se convertit. On le surnomme « le Philosophe » ou, en breton, Ar Protestant (« le Protestant »)."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 144"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 144 — grille 7/10"
+  },
+  {
+    "id": "hpb-chateau-pont-l-abbe-mavinig-champs-elysees",
+    "place": "chateau-pont-l-abbe",
+    "info": "hpb-i3074",
+    "type": "anecdote",
+    "title": "Mavinig aux Champs-Élysées",
+    "item": {
+      "title": "Mavinig aux Champs-Élysées",
+      "text": "Selon l'écrivain Pierre-Jakez Hélias, Corentine Pichavant, surnommée Mavinig, aurait descendu les Champs-Élysées à l'Exposition universelle de 1900, au bras du maire de Pont-l'Abbé. Elle portait des habits brodés d'or. L'épisode est rapporté au conditionnel : les auteurs de l'Histoire du Pays bigouden ajoutent qu'on ne prête qu'aux riches."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 145"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 145 — grille 7/10"
+  },
+  {
+    "id": "hpb-chateau-pont-l-abbe-grand-couturier-poupees",
+    "place": "chateau-pont-l-abbe",
+    "info": "hpb-i3081",
+    "type": "anecdote",
+    "title": "Le « grand couturier des poupées de terroir »",
+    "item": {
+      "title": "Le « grand couturier des poupées de terroir »",
+      "text": "En 1936, Marie Anne Le Minor ouvre à Pont-l'Abbé, au pied de la tour du château, un atelier d'habillage de poupées. Elles sont entièrement habillées par des Bigoudènes. Plus de 250 modèles figurent au catalogue. L'écrivaine Colette la qualifie de « grand couturier des poupées de terroir »."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 148"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 148 — grille 7/10"
+  },
+  {
+    "id": "hpb-chateau-pont-l-abbe-eglise-atelier-plein",
+    "place": "chateau-pont-l-abbe",
+    "info": "hpb-i3068",
+    "type": "anecdote",
+    "title": "L'église, atelier en plein air",
+    "item": {
+      "title": "L'église, atelier en plein air",
+      "text": "Au début du XXe siècle, le quartier de Lambour compte trente-quatre brodeuses sur les cinquante-neuf recensées à Pont-l'Abbé en 1901. L'été, brodeurs et brodeuses travaillent à l'ombre des murs de l'église Saint-Jacques et des arbres de son placître (l'enclos autour de l'église)."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 144"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 144 — grille 7/10"
+  },
+  {
+    "id": "hpb-chateau-pont-l-abbe-reformulation-proposee-habit",
+    "place": "chateau-pont-l-abbe",
+    "info": "hpb-i3076",
+    "type": "note",
+    "title": "Reformulation proposée : Un habit vert brodé à Pont-l'Abbé",
+    "item": {
+      "title": "Reformulation proposée : Un habit vert brodé à Pont-l'Abbé",
+      "text": "Avant : Son costume d'académicien est brodé à Pont-l'Abbé par Laouig Jégou, de la maison Pichavant.\nAprès : Son costume d'académicien est brodé à Pont-l'Abbé par Laouig Jégou, de la maison Pichavant. Quatre mois de travail sont nécessaires. Le peintre Jean-Julien Lemordant, président du comité créé en l'honneur du nouvel académicien, règle une facture d'environ 4 000 francs."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 146"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 146 — grille 7/10"
+  },
+  {
+    "id": "hpb-chateau-pont-l-abbe-verifier-premiere-coiffe",
+    "place": "chateau-pont-l-abbe",
+    "info": "hpb-i3053",
+    "type": "note",
+    "title": "À vérifier : la première coiffe de Pont-l'Abbé",
+    "item": {
+      "title": "À vérifier : la première coiffe de Pont-l'Abbé",
+      "text": "La fiche reprend l'affirmation du musée selon laquelle la première source connue qui distingue la coiffe de Pont-l'Abbé de ses voisines date de 1747. Selon Duigou et Le Boulanger (2002, p. 138), les sources judiciaires de 1747 distinguent les coiffes « à la mode de Plonéour » et de Mahalon. Pour Pont-l'Abbé, leur plus ancienne mention date de 1786 : « une coeffe à la mode du Pont-l'Abbé ». Les deux versions sont à rapprocher."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 138"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 138 — grille 6/10"
+  },
+  {
+    "id": "hpb-chateau-pont-l-abbe-bigou-hommage-architecte",
+    "place": "chateau-pont-l-abbe",
+    "info": "hpb-i3060",
+    "type": "anecdote",
+    "title": "Un « bigou » en hommage à un architecte ?",
+    "item": {
+      "title": "Un « bigou » en hommage à un architecte ?",
+      "text": "Selon une hypothèse présentée comme possible par Duigou et Le Boulanger (2002, p. 140), le mot « bigou », la petite pointe de la coiffe, ferait référence à l'architecte Étienne Bigot, qui recouronna la flèche de l'église de Combrit en 1775. L'origine du mot reste incertaine."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 140"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 140 — grille 4/10"
+  },
+  {
+    "id": "hpb-chateau-pont-l-abbe-reformulation-proposee-declin",
+    "place": "chateau-pont-l-abbe",
+    "info": "hpb-i3064",
+    "type": "note",
+    "title": "Reformulation proposée : Le déclin de la coiffe",
+    "item": {
+      "title": "Reformulation proposée : Le déclin de la coiffe",
+      "text": "Avant : En 1977, 3 567 Bigoudènes portent encore la coiffe tous les jours, soit environ 31 % des femmes de plus de 47 ans.\nAprès : En 1977, 3 567 Bigoudènes portent encore la coiffe tous les jours, soit environ 31 % des femmes de plus de 47 ans. Un nouveau recensement, en août 1992, dans les mêmes vingt communes, n'en compte plus que 643. La plus jeune porteuse est toujours née en 1930."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 141"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 141 — grille 6/10"
+  },
+  {
+    "id": "hpb-sainte-marine-zola-ecrit-joie",
+    "place": "sainte-marine",
+    "info": "hpb-i3021",
+    "type": "anecdote",
+    "title": "Zola écrit « La Joie de vivre » face à la rivière",
+    "item": {
+      "title": "Zola écrit « La Joie de vivre » face à la rivière",
+      "text": "Pendant son séjour de 1883 à Sainte-Marine, Émile Zola profite de ses vacances au bord de la mer et écrit un chapitre de son roman « La Joie de vivre ». Frédéric Le Guyader l'a accusé d'être venu chez les Bretons pour les salir. Duigou et Le Boulanger jugent cette accusation sans fondement."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 122"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 122 — grille 7/10"
+  },
+  {
+    "id": "hpb-sainte-marine-verifier-sejour-zola",
+    "place": "sainte-marine",
+    "info": "hpb-i3020",
+    "type": "note",
+    "title": "À vérifier : le séjour de Zola, juillet ou août 1883 ?",
+    "item": {
+      "title": "À vérifier : le séjour de Zola, juillet ou août 1883 ?",
+      "text": "La fiche situe l'arrivée d'Émile Zola à Sainte-Marine en août 1883, dans la villa de Kerbirinic. Duigou et Le Boulanger (Histoire du Pays bigouden, 2002, p. 122) écrivent « juillet 1883 » et orthographient Kerbirinik. À confirmer avec une source d'archives."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 122"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 122 — grille 4/10"
+  },
+  {
+    "id": "hpb-sainte-marine-lucien-simon-enterre",
+    "place": "sainte-marine",
+    "info": "hpb-i3040",
+    "type": "anecdote",
+    "title": "Lucien Simon, enterré à Combrit",
+    "item": {
+      "title": "Lucien Simon, enterré à Combrit",
+      "text": "Lucien Simon (1861-1945), né à Paris, est presque admis comme Bigouden : il est enterré au cimetière de l'église de Combrit. Ami de Jacques de Thézac, il s'intéresse beaucoup à l'Œuvre des Abris du marin, selon Henri Belbéoch."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 129"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 129 — grille 6/10"
+  },
+  {
+    "id": "hpb-quimper-chef-uvre-legue",
+    "place": "quimper",
+    "info": "hpb-i3032",
+    "type": "anecdote",
+    "title": "Un chef-d'œuvre légué par son modèle",
+    "item": {
+      "title": "Un chef-d'œuvre légué par son modèle",
+      "text": "En 1848, à vingt-trois ans, Marie-Thérèse de Cabarrus pose pour le peintre Théodore Chassériau. Devenue Madame Saint-Amand Martignon, elle fait construire en 1881 le « château » de Langoz, à Loctudy. Elle lègue son portrait au musée des Beaux-Arts de Quimper. Les auteurs de l'Histoire du Pays bigouden (2002, p. 126) le jugent chef-d'œuvre de la peinture française du XIXe siècle."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 126"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 126 — grille 7/10"
+  },
+  {
+    "id": "hpb-rochers-saint-guenole-reformulation-proposee-peintres",
+    "place": "rochers-saint-guenole",
+    "info": "hpb-i3045",
+    "type": "note",
+    "title": "Reformulation proposée : Les peintres à Penmarc'h",
+    "item": {
+      "title": "Reformulation proposée : Les peintres à Penmarc'h",
+      "text": "Avant : À la fin du XIXe siècle, les peintres découvrent Penmarc'h.\nAprès : À la fin du XIXe siècle, les peintres découvrent Penmarc'h. Dès 1867, Charles-François Daubigny et son fils Karl y découvrent la côte âpre de Kérity et de Saint-Guénolé. Karl signe en 1868 « Les Vanneuses à Kérity »."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 132"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 132 — grille 6/10"
+  },
+  {
+    "id": "hpb-rochers-saint-guenole-reformulation-proposee-fete",
+    "place": "rochers-saint-guenole",
+    "info": "hpb-i3049",
+    "type": "note",
+    "title": "Reformulation proposée : La fête des Cormorans",
+    "item": {
+      "title": "Reformulation proposée : La fête des Cormorans",
+      "text": "Avant : Le 12 septembre 1920, Saint-Guénolé organise la première fête des Cormorans, au profit des orphelins de pêcheurs et des victimes de la mer.\nAprès : Le 12 septembre 1920, Saint-Guénolé organise la première fête des Cormorans, au profit des orphelins de pêcheurs et des victimes de la mer. Le peintre Jean-Julien Lemordant, aveugle depuis octobre 1914, la promeut et la préside."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 133"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 133 — grille 7/10"
+  },
+  {
+    "id": "hpb-rochers-saint-guenole-verifier-arrivee-lemordant",
+    "place": "rochers-saint-guenole",
+    "info": "hpb-i3048",
+    "type": "note",
+    "title": "À vérifier : l'arrivée de Lemordant à Saint-Guénolé",
+    "item": {
+      "title": "À vérifier : l'arrivée de Lemordant à Saint-Guénolé",
+      "text": "La fiche situe l'achat de l'atelier de Du Châtellier par Lemordant en 1920, et la fiche de Quimper son installation en 1903. Duigou et Le Boulanger (2002, p. 133) écrivent qu'il s'installe en 1904 à Tal Ifern, dans un atelier construit par Paul du Chatellier. Ces dates sont à rapprocher."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 133"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 133 — grille 4/10"
+  },
+  {
+    "id": "hpb-port-du-guilvinec-fin-usine-chacun",
+    "place": "port-du-guilvinec",
+    "info": "hpb-i3003",
+    "type": "anecdote",
+    "title": "La fin de l'usine Chacun",
+    "item": {
+      "title": "La fin de l'usine Chacun",
+      "text": "L'usine Chacun, au Guilvinec, a changé de nom à plusieurs reprises : Olida, puis Exal, puis Sea Deal. En 1996, elle ferme et ses dirigeants proposent aux salariés d'aller travailler à Pont-Aven. Une manifestation a lieu en septembre. En 2002, seul subsiste de toutes les grandes usines de poisson d'autrefois le Capitaine Cook, à Plozévet."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 114"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 114 — grille 6/10"
+  },
+  {
+    "id": "hpb-chateau-pont-l-abbe-reformulation-proposee-monument",
+    "place": "chateau-pont-l-abbe",
+    "info": "hpb-i4120",
+    "type": "note",
+    "title": "Reformulation proposée : Le monument aux Bigoudens",
+    "item": {
+      "title": "Reformulation proposée : Le monument aux Bigoudens",
+      "text": "Avant : L'œuvre a obtenu le Prix national en 1929 et a été inaugurée en 1931 ; ses femmes portent l'habit bigouden des années 1910.\nAprès : L'œuvre a obtenu la médaille d'or du Salon de Paris en 1927, puis le Prix national en 1929. D'abord prévue à Penmarc'h, elle est inaugurée à Pont-l'Abbé, dans le bois Saint-Laurent, le 7 septembre 1931, lors d'une « fête bretonne ». Ses femmes portent l'habit bigouden des années 1910."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 189"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 189 — grille 7/10"
+  },
+  {
+    "id": "hpb-port-du-guilvinec-douarnenistes-arrivent-maquereau",
+    "place": "port-du-guilvinec",
+    "info": "hpb-i4067",
+    "type": "anecdote",
+    "title": "Les Douarnenistes arrivent avec le maquereau",
+    "item": {
+      "title": "Les Douarnenistes arrivent avec le maquereau",
+      "text": "Après l'arrivée du train à Quimper, en 1863, les pêcheurs de Douarnenez font du Guilvinec leur base avancée. Le port leur évite le passage du raz de Sein et les rapproche des champs de pêche de la baie d'Audierne et du sud de Penmarc'h. Chaque année, dès la fin février, après les jours gras, ils arrivent en nombre pour le maquereau de dérive. Selon Histoire du Pays bigouden, c'est une véritable transhumance : les marins viennent avec leurs femmes et leurs enfants, des mareyeurs, des aubergistes, des transporteurs et des ramendeurs, qui réparent les filets. Le petit port, avec sa seule cale, la cale Kozh construite en 1870, est alors plein à craquer."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 171"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 171 — grille 7/10"
+  },
+  {
+    "id": "hpb-port-du-guilvinec-chalutiers-baptises-pain",
+    "place": "port-du-guilvinec",
+    "info": "hpb-i4110",
+    "type": "anecdote",
+    "title": "Des chalutiers baptisés « Pain »",
+    "item": {
+      "title": "Des chalutiers baptisés « Pain »",
+      "text": "Les chalutiers de l'Armement bigouden portent des noms de pain. Le premier de la série, le Bara Pemdez (« Pain quotidien »), est lancé en 1979 au chantier Pierre Gléhen. Il mesure 24 mètres et développe 600 chevaux. L'armement est alors dirigé par Thomas Le Gall. En 1996, le neuvième Bara, le Bara ar Vro (« Pain du Pays »), est lancé. En 2002 vient le Bara Lodenn (« Part de Pain »), un 23,80 mètres."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 180"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 180 — grille 7/10"
+  },
+  {
+    "id": "hpb-sainte-marine-homard-angleterre",
+    "place": "sainte-marine",
+    "info": "hpb-i4083",
+    "type": "anecdote",
+    "title": "Du homard pour l'Angleterre",
+    "item": {
+      "title": "Du homard pour l'Angleterre",
+      "text": "Vers 1850, tous les dix jours environ, des caboteurs de la côte sud de l'Angleterre viennent à Bénodet et à Concarneau prendre livraison de homards. Ils sont pêchés par une centaine de chaloupes du littoral sud-finistérien. Le gain est assez important pour susciter des vocations, et Sainte-Marine se lance à la recherche du homard dans les parages des Glénan. Mais les fonds ne sont pas inépuisables : il faut diversifier les pêcheries. Des pêcheurs partent alors vers Le Croisic, avec un retour à l'automne pour la crevette au chalut dans la baie de Bénodet, jusqu'à Noël."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 174"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 174 — grille 7/10"
+  },
+  {
+    "id": "hpb-usine-a-galets-treguennec-escargots-dunes-conserve",
+    "place": "usine-a-galets-treguennec",
+    "info": "hpb-i4029",
+    "type": "anecdote",
+    "title": "Des escargots des dunes en conserve",
+    "item": {
+      "title": "Des escargots des dunes en conserve",
+      "text": "Jusqu'au début du XXe siècle, la palue bigoudène reste presque déserte : son sol sableux est inondable et seuls des troupeaux, souvent des moutons, viennent y paître. Ce sont les conserveries de Penmarc'h, grandes consommatrices de petits pois, qui permettent de la mettre en culture. Plus tard, une petite usine de Tréguennec met en conserve les épinards de la palue et les escargots des dunes, selon Histoire du Pays bigouden."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 158"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 158 — grille 7/10"
+  },
+  {
+    "id": "hpb-audierne-train-obligeait-changer",
+    "place": "audierne",
+    "info": "hpb-i4044",
+    "type": "anecdote",
+    "title": "Un train qui obligeait à changer de wagon",
+    "item": {
+      "title": "Un train qui obligeait à changer de wagon",
+      "text": "La ligne à voie étroite Pont-l'Abbé-Audierne est construite en 1911 et 1912 par la société des Chemins de fer armoricains. Elle est inaugurée le 1er octobre 1912. Les professionnels la boudent dès le départ : à Pont-l'Abbé, il faut transborder les marchandises d'un wagon du petit train à un wagon de la Compagnie d'Orléans. La route finit par l'emporter, et le train cesse son activité en 1935."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 161"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 161 — grille 6/10"
+  },
+  {
+    "id": "hpb-rochers-saint-guenole-reformulation-proposee-port",
+    "place": "rochers-saint-guenole",
+    "info": "hpb-i4070",
+    "type": "note",
+    "title": "Reformulation proposée : Un port né de la friture",
+    "item": {
+      "title": "Reformulation proposée : Un port né de la friture",
+      "text": "Avant : Le bourg de Saint-Guénolé tel qu'on le voit aujourd'hui est récent : en 1894, l'écrivain Puig de Ritalongi note que la bourgade ne date que d'environ 1880.\nAprès : Le bourg de Saint-Guénolé tel qu'on le voit aujourd'hui est récent : en 1894, l'écrivain Puig de Ritalongi note que la bourgade ne date que d'environ 1880. Elle s'est développée avec la friture de la sardine : neuf usines y sont dénombrées en 1880, alors qu'une seule existait en 1869. Le nombre de bateaux armés sur place passe de trois en 1869 à dix-huit en 1892."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 172"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 172 — grille 5/10"
+  },
+  {
+    "id": "hpb-sainte-marine-verifier-nombre-abris",
+    "place": "sainte-marine",
+    "info": "hpb-i4079",
+    "type": "note",
+    "title": "À vérifier : nombre d'Abris du marin ouverts de 1900 à 1933",
+    "item": {
+      "title": "À vérifier : nombre d'Abris du marin ouverts de 1900 à 1933",
+      "text": "La fiche indique onze abris dans le Finistère et un dans le Morbihan entre 1900 et 1933, soit douze. Histoire du Pays bigouden (p. 174) parle de treize Abris construits sur les côtes bretonnes de 1900 à 1933. Les Mémoires du pays dnz-2000 évoquent « une douzaine d'abris ». À vérifier auprès de l'association Les Abris du marin."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 174"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 174 — grille 3/10"
+  },
+  {
+    "id": "hpb-sainte-marine-verifier-reconnaissance-utilite",
+    "place": "sainte-marine",
+    "info": "hpb-i4082",
+    "type": "note",
+    "title": "À vérifier : reconnaissance d'utilité publique",
+    "item": {
+      "title": "À vérifier : reconnaissance d'utilité publique",
+      "text": "La fiche écrit que l'association Les Abris du marin est reconnue d'utilité publique en 1920. Histoire du Pays bigouden (p. 174) écrit que les Abris sont reconnus d'utilité publique en 1936, année de la mort de leur fondateur. Il peut s'agir de deux reconnaissances différentes, ou d'une erreur de date."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 174"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 174 — grille 3/10"
+  },
+  {
+    "id": "hpb-port-du-guilvinec-verifier-date-ouverture",
+    "place": "port-du-guilvinec",
+    "info": "hpb-i4081",
+    "type": "note",
+    "title": "À vérifier : date d'ouverture du premier Abri du marin",
+    "item": {
+      "title": "À vérifier : date d'ouverture du premier Abri du marin",
+      "text": "La fiche donne le 18 février 1900 pour l'ouverture de l'Abri du marin du Guilvinec. Une légende de photographie d'Histoire du Pays bigouden (p. 174) indique « au printemps 1900 ». Le livre écrit aussi « Ouizille » là où la fiche écrit « Ouzille » pour l'industriel qui a aidé à le construire."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 174"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 174 — grille 3/10"
+  },
+  {
+    "id": "hpb-port-du-guilvinec-verifier-repas-servis",
+    "place": "port-du-guilvinec",
+    "info": "hpb-i4085",
+    "type": "note",
+    "title": "À vérifier : les repas servis pendant la crise sardinière",
+    "item": {
+      "title": "À vérifier : les repas servis pendant la crise sardinière",
+      "text": "La fiche dit que dans l'usine Chancerelle, les religieuses servent jusqu'à 600 soupes par jour. Histoire du Pays bigouden (p. 175) dit que des distributions de soupe, de riz et de haricots ont lieu à partir de fin janvier 1903 à l'usine Chancerelle, dirigée par M. Kergoat, et qu'en février les religieuses de l'asile Sainte-Anne distribuent chaque jour des repas à trois cents personnes."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 175"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 175 — grille 4/10"
+  },
+  {
+    "id": "hpb-port-du-guilvinec-verifier-ouverture-criee",
+    "place": "port-du-guilvinec",
+    "info": "hpb-i4107",
+    "type": "note",
+    "title": "À vérifier : ouverture de la criée du Guilvinec",
+    "item": {
+      "title": "À vérifier : ouverture de la criée du Guilvinec",
+      "text": "La fiche dit que la criée ouvre en 1957 et que la vente à l'estime commence en mars 1959. Histoire du Pays bigouden (p. 180) dit que la salle de vente de 1951 ne fixe pas les chalutiers hauturiers et que la première halle à marée dotée d'une criée, celle du Guilvinec, date de 1959."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 180"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 180 — grille 4/10"
+  },
+  {
+    "id": "hpb-phare-eckmuhl-verifier-date-naufrage",
+    "place": "phare-eckmuhl",
+    "info": "hpb-i4099",
+    "type": "note",
+    "title": "À vérifier : date du naufrage des sauveteurs de Penmarc'h",
+    "item": {
+      "title": "À vérifier : date du naufrage des sauveteurs de Penmarc'h",
+      "text": "La fiche donne le 23 mai 1925. Histoire du Pays bigouden (p. 178) donne les deux dates : le 23 mai 1925 pour la tempête qui fait vingt-sept morts à Penmarc'h, puis « le 25 mai 1925 » pour le sacrifice des quinze sauveteurs de Kérity et de Saint-Pierre. Le livre se contredit lui-même : le 25 est sans doute une coquille."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 178"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 178 — grille 4/10"
+  },
+  {
+    "id": "hpb-chateau-pont-l-abbe-1930-defile-interdit",
+    "place": "chateau-pont-l-abbe",
+    "info": "hpb-i5009",
+    "type": "anecdote",
+    "title": "1930 : le défilé interdit devant le château",
+    "item": {
+      "title": "1930 : le défilé interdit devant le château",
+      "text": "Les 9 et 10 août 1930, Pont-l'Abbé accueille le rassemblement des patronages catholiques du Finistère : 35 patronages et 2 500 gymnastes autour de l'évêque de Quimper. Le maire de gauche, Auguste Coïc, interdit le grand défilé. Quelques sociétés défilent quand même le samedi soir. Une contre-manifestation laïque se forme et la rue tourne à la mêlée. Le dimanche, des gendarmes à cheval séparent les deux camps devant le château. Le gouvernement suspend ensuite le maire pendant un mois, et la gauche finistérienne se réunit à Pont-l'Abbé en soutien."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 192"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 192 — grille 8/10"
+  },
+  {
+    "id": "hpb-usine-a-galets-treguennec-verifier-patrouilleur-allemand",
+    "place": "usine-a-galets-treguennec",
+    "info": "hpb-i5050",
+    "type": "note",
+    "title": "À vérifier : le patrouilleur allemand échoué en baie d'Audierne",
+    "item": {
+      "title": "À vérifier : le patrouilleur allemand échoué en baie d'Audierne",
+      "text": "La fiche (chronique de Saint-Guénolé) place l'échouage d'un patrouilleur allemand « à la hauteur du concasseur » dans la nuit du 11 au 12 août 1944, avec 75 hommes d'équipage capturés. Le livre « Histoire du Pays bigouden » (2002, p. 202) raconte un combat naval le 23 août : le convoi allemand est attaqué par le croiseur Mauritius et les destroyers Ursa et Iroquois, et un patrouilleur échoue à Pouldreuzic, avec 119 prisonniers et une centaine de morts. Les dates, les lieux et les chiffres diffèrent : peut-être deux épisodes distincts."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 202"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 202 — grille 6/10"
+  },
+  {
+    "id": "hpb-port-du-guilvinec-reformulation-proposee-guilvinistes",
+    "place": "port-du-guilvinec",
+    "info": "hpb-i5037",
+    "type": "note",
+    "title": "Reformulation proposée : Des Guilvinistes dans la France libre",
+    "item": {
+      "title": "Reformulation proposée : Des Guilvinistes dans la France libre",
+      "text": "Avant : En juin 1940, à l'arrivée des Allemands, des marins du Guilvinec refusent de se constituer prisonniers.\nAprès : En juin 1940, à l'arrivée des Allemands, des marins du Guilvinec refusent de se constituer prisonniers. Le 23 juin, dans un bistrot du port nommé « Au retour des thoniers », six jeunes de 19 et 20 ans, dont Raymond Le Corre, Marcel Le Goff et Léon Cosquer, décident avec deux camarades un peu plus âgés de rejoindre l'Angleterre, sans aucun brevet de navigation."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 199"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 199 — grille 7/10"
+  },
+  {
+    "id": "hpb-port-du-guilvinec-reformulation-proposee-canot",
+    "place": "port-du-guilvinec",
+    "info": "hpb-i5030",
+    "type": "note",
+    "title": "Reformulation proposée : Un canot nommé « Karl Marx »",
+    "item": {
+      "title": "Reformulation proposée : Un canot nommé « Karl Marx »",
+      "text": "Avant : L'une de ses figures, le patron pêcheur Marc Scouarnec, menait un canot baptisé « Karl Marx ».\nAprès : L'une de ses figures, le patron pêcheur Marc Scouarnec, menait un canot baptisé « Karl Marx ». Élu maire en 1935 à la majorité relative, il le reste jusqu'en 1965, sauf pendant la guerre : destitué, il est alors interné à Voves."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 197"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 197 — grille 7/10"
+  },
+  {
+    "id": "hpb-usine-a-galets-treguennec-reformulation-proposee-galet",
+    "place": "usine-a-galets-treguennec",
+    "info": "hpb-i5036",
+    "type": "note",
+    "title": "Reformulation proposée : Du galet pour Lorient",
+    "item": {
+      "title": "Reformulation proposée : Du galet pour Lorient",
+      "text": "Avant : Quatre à six trains par jour partent vers Pont-l'Abbé puis la gare de Quimper, d'où le gravier est réparti vers les chantiers bretons du Mur de l'Atlantique.\nAprès : Quatre à six trains par jour partent vers Pont-l'Abbé puis la gare de Quimper, d'où le gravier est réparti vers les chantiers bretons du Mur de l'Atlantique. Selon une légende de photo du livre « Histoire du Pays bigouden », ce gravier alimente notamment la construction de la base de sous-marins de Lorient."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 199"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 199 — grille 5/10"
+  },
+  {
+    "id": "hpb-chateau-pont-l-abbe-reformulation-proposee-fete",
+    "place": "chateau-pont-l-abbe",
+    "info": "hpb-i5060",
+    "type": "note",
+    "title": "Reformulation proposée : La Fête des brodeuses",
+    "item": {
+      "title": "Reformulation proposée : La Fête des brodeuses",
+      "text": "Avant : Créée en 1954, la Fête des brodeuses se tient chaque année en juillet depuis 1955.\nAprès : Créée en 1954 à l'initiative du maire Jean Lautrédou, dit « Jean Bon Dieu », et d'Auguste Le Berre, président du Cercle celtique, la Fête des brodeuses se tient chaque année en juillet depuis 1955. Elle a pour cadre le théâtre de verdure du bois Saint-Laurent."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 205"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 205 — grille 6/10"
+  },
+  {
+    "id": "hpb-chateau-pont-l-abbe-treminou-pardon-deux",
+    "place": "chateau-pont-l-abbe",
+    "info": "hpb-i5020",
+    "type": "anecdote",
+    "title": "La Tréminou, un pardon en deux fêtes",
+    "item": {
+      "title": "La Tréminou, un pardon en deux fêtes",
+      "text": "Chaque quatrième dimanche de septembre, le pardon de la Tréminou se déroule en deux temps. Une longue procession gagne d'abord la chapelle de la Tréminou, sur la commune de Plomeur, où des délégués de quatorze paroisses ont rédigé en 1675 le Code paysan des Bonnets rouges. Une fête foraine se tient ensuite à Pont-l'Abbé, sur le Champ de Foire, l'actuelle place de la République : nougats pralinés, berlingots, loteries, mendiants, vrais infirmes et faux aveugles."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 195"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 195 — grille 6/10"
+  },
+  {
+    "id": "hpb-archipel-glenan-armes-remises-mer",
+    "place": "archipel-glenan",
+    "info": "hpb-i5043",
+    "type": "anecdote",
+    "title": "Des armes remises en mer, aux Glénan",
+    "item": {
+      "title": "Des armes remises en mer, aux Glénan",
+      "text": "Entre mars et août 1942, un groupe de résistants de Léchiagat réceptionne en mer, aux abords des Glénan, des armes et des explosifs destinés à la Résistance."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 200"
+      }
+    ],
+    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 200 — grille 6/10"
   }
 ];

@@ -8,6 +8,7 @@ import ptp2026 from './ptp-2026.json';
 import qda2012 from './qda-2012.json';
 import dnz2000 from './dnz-2000.json';
 import gou2001 from './gou-2001.json';
+import hpb2002 from './hpb-2002.json';
 
 export const DOCUMENTS = [
   {
@@ -150,9 +151,36 @@ export const DOCUMENTS = [
     },
     novelty: "Une plongée rare dans le Cap Sizun des années 1960 : lits clos et drustilh, farz et four à pain, louée des domestiques à Pont-Croix, remembrement, goémon, inventaires de 1906, combats d'août 1944, sorciers et guérisseuses, Ankou, feux de la Saint-Jean, puis Plogoff 1980 vu de Goulien. Une contradiction avec nos fiches : Kastell ar Roc'h, camp de l'âge du fer pour Pelras. Le livre se lit gratuitement en ligne.",
   },
+  {
+    id: 'hpb-2002',
+    type: 'Livre',
+    title: 'Histoire du Pays bigouden',
+    author: 'Serge Duigou et Jean-Michel Le Boulanger (avec Pierre-Jean Berrou, Annick Fleitour, Bernard Tanguy, Françoise Rousseau, Jakez Cornou, Jean-Claude Bodéré ; préface de François Bourgeon, postface de Jean-Pierre Abraham)',
+    publisher: 'Éditions Palantines, Plomelin',
+    year: 2002,
+    pages: 224,
+    isbn: '2-911434-23-4',
+    scanned: '2026-12-15',
+    status: 'Lu',
+    missing: "Livre complet photographié (114 doubles pages). Quelques bords de page coupés ou masqués par un doigt (p. 52, 56, 60, 62, 72-73, 93, 161), signalés dans les infos",
+    iconography: 'Très illustré : photos anciennes et actuelles, tableaux, cartes postales, documents d\'archives (crédits p. 224, tous droits réservés)',
+    summary: "La grande histoire illustrée du Pays bigouden, de la préhistoire (Menez Dregan, la Torche) à l'an 2000, en quatorze chapitres : Moyen Âge et barons du Pont, âge d'or de Penmarc'h au XVIe siècle, Bonnets rouges, XVIIIe siècle et Révolution, industries de la mer (soude, conserveries), voyageurs et peintres, broderie et coiffe, agriculture, pêche et Abris du marin, guerres du XXe siècle et Résistance, puis l'avenir du pays.",
+    novelty: "Beaucoup de matière neuve et précise, surtout pour Pont-l'Abbé, Le Guilvinec et la Torche : grèves (brodeuses en 1905, sardinières en 1926, marins en 1927), choléra de 1885, Résistance et fusillés de 1944, entrepreneurs du XIXe siècle. 9 éléments publiés directement dans 5 fiches (6 anecdotes nouvelles, 3 anecdotes complétées), 95 idées et points à vérifier en réserve. 30 écarts avec nos fiches notés « à vérifier » (dates des Abris du marin, grève de 1926, coiffe, Zola à Sainte-Marine…).",
+    rating: {
+      score: 4,
+      verdict: "La référence pour le Pays bigouden : écrite par deux historiens du pays, précise et datée, avec de quoi nourrir toutes nos fiches bigoudènes et en créer de nouvelles.",
+      criteria: [
+        ['Faits neufs pour nos fiches', "529 infos neuves sur 628 (69 déjà sur nos fiches), dont 213 jugées fortes"],
+        ['Publié sur le site', "9 éléments dans 5 fiches : château de Pont-l'Abbé 3, Le Guilvinec 2, la Torche 2, Saint-Guénolé 1, Menez Dregan 1 ; 95 idées en réserve"],
+        ['Matière pour de nouvelles fiches', "Très forte : Penmarc'h et Kérity, Loctudy, Lesconil, Plozévet, Île-Tudy, Saint-Urnel, Kerazan"],
+        ['Fiabilité', "Très bonne : historiens locaux, faits datés et sourcés ; 30 écarts avec nos fiches notés en réserve"],
+        ['Images utilisables', "Aucune : illustrations sous droits"],
+      ],
+    },
+  },
 ];
 
-export const DATA = { 'biet-2020': biet2020, 'ptp-2026': ptp2026, 'qda-2012': qda2012, 'dnz-2000': dnz2000, 'gou-2001': gou2001 };
+export const DATA = { 'biet-2020': biet2020, 'ptp-2026': ptp2026, 'qda-2012': qda2012, 'dnz-2000': dnz2000, 'gou-2001': gou2001, 'hpb-2002': hpb2002 };
 
 // Pays traditionnel d'une commune sans fiche (pour ranger les lieux à créer). Absent : « Autres pays ».
 export const COMMUNE_PAYS = {
@@ -163,6 +191,7 @@ export const COMMUNE_PAYS = {
   Sibiril: 'haut-leon', Taulé: 'haut-leon', Landivisiau: 'haut-leon',
   Crozon: 'crozon', 'Camaret-sur-Mer': 'crozon', Landévennec: 'crozon', Roscanvel: 'crozon',
   Loctudy: 'pays-bigouden', 'Le Guilvinec': 'pays-bigouden', Concarneau: 'aven', 'Île-Tudy': 'pays-bigouden', Plozévet: 'pays-bigouden',
+  "Pont-l'Abbé": 'pays-bigouden', "Penmarc'h": 'pays-bigouden', Plomeur: 'pays-bigouden', Pouldreuzic: 'pays-bigouden', Combrit: 'pays-bigouden', Plovan: 'pays-bigouden', Treffiagat: 'pays-bigouden', Lesconil: 'pays-bigouden', 'Plonéour-Lanvern': 'pays-bigouden', 'Saint-Jean-Trolimon': 'pays-bigouden', Peumerit: 'pays-bigouden', Tréguennec: 'pays-bigouden', Plobannalec: 'pays-bigouden', 'Plobannalec-Lesconil': 'pays-bigouden', Tréogat: 'pays-bigouden', Tréméoc: 'pays-bigouden', Landudec: 'pays-bigouden', 'Plogastel-Saint-Germain': 'pays-bigouden', 'Pays bigouden': 'pays-bigouden',
   Goulien: 'cap-sizun', 'Cléden-Cap-Sizun': 'cap-sizun', 'Beuzec-Cap-Sizun': 'cap-sizun', Primelin: 'cap-sizun', Esquibien: 'cap-sizun', Plogoff: 'cap-sizun', Plouhinec: 'cap-sizun', 'Confort-Meilars': 'cap-sizun', Audierne: 'cap-sizun',
   Douarnenez: 'penn-sardin', Pouldergat: 'penn-sardin',
   Quimper: 'glazik', 'Quimper (Ergué-Armel)': 'glazik', Plomelin: 'glazik', 'Ergué-Gabéric': 'glazik', Coray: 'glazik', Plogonnec: 'glazik', 'Plonévez-Porzay': 'glazik',

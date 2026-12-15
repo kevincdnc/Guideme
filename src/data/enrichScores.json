@@ -26,8 +26,8 @@
  },
  "menez-dregan": {
   "part": 52,
-  "nouveaux": 59,
-  "total": 114
+  "nouveaux": 61,
+  "total": 117
  },
  "pointe-du-millier": {
   "part": 52,
@@ -160,9 +160,9 @@
   "total": 26
  },
  "pointe-de-la-torche": {
-  "part": 61,
-  "nouveaux": 81,
-  "total": 133
+  "part": 62,
+  "nouveaux": 86,
+  "total": 138
  },
  "tronoen": {
   "part": 48,
@@ -170,19 +170,19 @@
   "total": 116
  },
  "port-du-guilvinec": {
-  "part": 53,
-  "nouveaux": 94,
-  "total": 177
+  "part": 54,
+  "nouveaux": 100,
+  "total": 186
  },
  "rochers-saint-guenole": {
-  "part": 62,
-  "nouveaux": 108,
-  "total": 173
+  "part": 63,
+  "nouveaux": 110,
+  "total": 176
  },
  "chateau-pont-l-abbe": {
   "part": 46,
-  "nouveaux": 75,
-  "total": 164
+  "nouveaux": 82,
+  "total": 177
  },
  "languidou": {
   "part": 42,

@@ -111,6 +111,7 @@ export default {
         { title: "La bataille vue du Menez", text: "En août 1944, pendant les combats navals de la baie d'Audierne, un navire allemand, le « Tellus », échappe aux destroyers britanniques et canadiens en longeant la Torche, Pors Carn, les rochers de Saint-Guénolé, le trou de l'Enfer et les Groumilli. Selon la chronique de Saint-Guénolé, une quinzaine de maisons du village sont touchées par les tirs alliés. Les nombreux curieux venus sur le Menez pour regarder le combat doivent fuir sous la mitraille : sept personnes sont blessées.", note: 7, theme: 'guerres' },
         { title: "La mer dans les rues, en 1958", text: "Le 14 décembre 1958, après une journée de vent de suroît, avec des rafales de 80 à 100 km/h, la mer commence à déferler dans les rues de Saint-Guénolé vers 5 h 30 du matin, de la coopérative jusqu'à l'Abri du marin. Quand elle se retire, le quartier du port n'est plus qu'un grand bourbier. Les bateaux, eux, n'ont pas souffert.", note: 6, theme: 'drames-mer' },
         { title: "Une corniche jusqu'au Préfet", text: "La corniche entre le port et le rocher du Préfet date de la fin des années 1960. En 1967, l'État accepte de subventionner une voie à l'arrière du mur de défense, et les travaux s'achèvent en janvier 1968. En octobre 1970, la chronique locale note le centenaire du drame de la famille Levainville, photo de la croix du rocher à l'appui.", note: 5, theme: 'patrimoine' },
+        { title: "Fusillé pour un coup de poing", text: "Le 20 novembre 1940, François Péron, marin pêcheur de Saint-Guénolé âgé de trente-six ans, est arrêté pour avoir donné un coup de poing à un sous-officier allemand. Condamné à mort, il tente de s'évader et se blesse gravement en sautant un mur de la prison de Mesgloaguen, à Quimper. Il est fusillé sur un brancard le 25 février 1941.", note: 8, theme: 'guerres' },
       ],
     },
   ],
@@ -267,6 +268,7 @@ export default {
     { icon: 'clock', title: 'Meilleur moment', text: "Par grande marée ou après une tempête pour le spectacle des vagues (à distance), en fin de journée pour la lumière sur le granit." },
   ],
   sources: [
+    { label: "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 198" },
     { label: 'France 3 Bretagne : Finistère, l\'histoire tragique du rocher du Préfet à Saint-Guénolé', url: 'https://france3-regions.franceinfo.fr/bretagne/finistere/quimper/finistere-histoire-tragique-du-rocher-du-prefet-saint-guenole-1881460.html' },
     { label: 'Ouest-France : le drame du rocher du préfet de Saint-Guénolé', url: 'https://www.ouest-france.fr/bretagne/penmarch-29760/le-drame-du-rocher-du-prefet-de-saint-guenole-6188727' },
     { label: 'Saint-Guénolé par les champs et par les grèves : le rocher du Préfet', url: 'http://saint-guenole.net/rocher-du-prefet/' },

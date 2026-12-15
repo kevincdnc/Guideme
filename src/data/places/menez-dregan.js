@@ -78,7 +78,7 @@ export default {
         },
         {
           title: 'Un dolmen dynamité, puis reconstruit',
-          text: "L'allée couverte de Menez Korriged, à Pors Poulhan, a été dynamitée par l'armée allemande pendant la Seconde Guerre mondiale. Elle a été restaurée en s'aidant de plans anciens, dont une lithographie du XIXe siècle.", note: 7, theme: 'guerres',
+          text: "L'allée couverte de Menez Korriged, à Pors Poulhan, a été dynamitée par l'armée allemande pendant la Seconde Guerre mondiale. Elle a été restaurée en s'aidant de plans anciens, dont une lithographie du XIXe siècle. On y a aussi remployé plusieurs énormes dalles d'un autre monument, l'allée couverte de Men-Meur, au Guilvinec, longue de quatorze mètres et démontée vers 1960 : elles se reconnaissent à leur grain, différent du granit du Cap Sizun.", note: 8, theme: 'guerres',
         },
         {
           title: 'La guérite des garde-côtes',
@@ -239,6 +239,7 @@ export default {
     },
   ],
   sources: [
+    { label: "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 34" },
     { label: "Office public de la langue bretonne : les noms de lieux de Plouhinec, Ploeneg (Menez Dregan, Dregan)", url: "https://www.brezhoneg.bzh/include/viewFile.php?idtf=3430&path=17%2F3430_083_Anviou-lec-h-Ploeneg.pdf" },
     { label: "Cap Sizun Tourisme : le sentier de Menez Dregan, PR 23", url: "https://www.capsizuntourisme.fr/cap-sizun-pointe-du-raz/activites-nature/terre-de-randos/liste-des-boucles-prr/le-sentier-de-menez-dregan-pr-23-3546278" },
     { label: "Cap Sizun Tourisme : moulins à vent et à eau (moulin de Tréouzien)", url: "https://www.capsizuntourisme.fr/cap-sizun-pointe-du-raz/coups-de-coeur/moulins-a-vent-et-a-eau" },
