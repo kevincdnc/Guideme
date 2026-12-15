@@ -297,7 +297,7 @@ function Book({ doc, corpus, ctx }) {
         <Cover doc={doc} size="big" />
         <div>
           <h1>{doc.title}</h1>
-          <p className="en-meta">{doc.author} · {doc.publisher} · {doc.year} · {doc.pages} pages · ISBN {doc.isbn}{doc.url && <> · <a href={doc.url} target="_blank" rel="noreferrer">Lire en ligne</a></>}</p>
+          <p className="en-meta">{doc.author} · {doc.publisher} · {doc.year}{doc.pages ? ` · ${doc.pages} pages` : ''} · ISBN {doc.isbn}{doc.url && <> · <a href={doc.url} target="_blank" rel="noreferrer">Lire en ligne</a></>}</p>
           <p className="en-meta">Images : {doc.iconography}{doc.missing ? ` · ${doc.missing}` : ''}</p>
           <p className="en-sum"><b>Résumé. </b>{doc.summary}</p>
           <p className="en-new"><b>Ce qu'il apporte de neuf : </b>{doc.novelty}</p>

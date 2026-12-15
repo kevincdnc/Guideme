@@ -111,6 +111,7 @@ export default {
         { title: "Une succession jamais vue", text: "Tévennec devait être servi par un seul gardien. En trente-cinq ans, dix-neuf gardiens et quatre gardiennes y sont pourtant nommés, sans compter les auxiliaires et les remplaçants. Selon les auteurs, aucun phare de quatrième ordre en France n'avait connu une telle succession depuis la création du service des Phares.", note: 7, theme: 'personnages' },
         { title: "Deux ou trois fois à terre par an", text: "Léonce Reynaud, directeur des Phares, croyait l'îlot facile d'accès et agréable à vivre. Il y fait bâtir en 1869 une maison-phare de sa conception. Son gardien permanent n'a le droit de revenir à terre que deux ou trois fois par an.", note: 8, theme: 'personnages' },
         { title: "De « l'Enfer » au « lieu maudit »", text: "Le rocher portait déjà le surnom d'« Enfer ». Avec le phare, l'imagination populaire le soupçonne d'abriter des fantômes, et il gagne un second surnom : « lieu maudit ».", note: 4, theme: 'langue' },
+        { title: "1943 : un aviateur repêché près de Tévennec", text: "En 1943, le langoustier Étoile du matin, de Cléden, pêche au nord-ouest de Tévennec quand deux avions allemands attaquent une forteresse volante. Selon Jean Kerloc'h, celle-ci riposte et abat l'un des deux. L'équipage recueille l'aviateur et le ramène au Vorlen, puis au bourg. En échange, il obtient le rapatriement de deux prisonniers de guerre français de Cléden, Hervé Kersaudy et Jean Coquet.", note: 8, theme: 'guerres' },
       ],
     },
   ],
@@ -135,6 +136,7 @@ export default {
     { icon: 'hike', title: "Où l'apercevoir", text: 'Depuis la pointe du Van et la pointe du Raz, ou lors de la traversée vers l\'île de Sein.' },
   ],
   sources: [
+    { label: "Jean Kerloc'h, avec Cécile Trémédet, Les derniers marins-paysans du cap Sizun, Keltia Graphic, coll. « La Plume à l'oreille », 2003, p. 67" },
     { label: 'Wikipédia : Phare du Tévennec', url: 'https://fr.wikipedia.org/wiki/Phare_du_T%C3%A9vennec' },
     { label: "DIRM Nord Atlantique-Manche Ouest : phare de Tévennec", url: "https://www.dirm.nord-atlantique-manche-ouest.developpement-durable.gouv.fr/phare-de-tevennec-a642.html?lang=fr" },
     { label: "DRAC Bretagne : protection des phares remarquables, phare de Tévennec (2016)", url: "https://www.culture.gouv.fr/content/download/132856/file/29_phare-de-tevennec.pdf" },

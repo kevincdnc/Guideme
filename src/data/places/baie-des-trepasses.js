@@ -108,6 +108,8 @@ export default {
         { title: "Une rivière détournée ?", text: "Pour Hyacinthe Le Carguet, en 1922, la rivière qui suit la vallée centrale du Cap Sizun se jetait autrefois dans la baie des Trépassés. Une colline, entre Kervizinic et Kergaradec, l'aurait ensuite repoussée vers l'est. Depuis, deux courants vont l'un vers l'autre dans le même lit, puis se rejoignent pour se jeter au sud, à l'anse du Loc'h. C'est son explication, pas une étude géologique.", note: 5, theme: 'insolite' },
         { title: "Un casino sur la baie ?", text: "En 1895, Lucien Boulain note qu'« il est question d'établir un casino dans le vallon donnant sur la Baie des Trépassés ». Le projet ne voit pas le jour.", note: 5, theme: 'insolite' },
         { title: "Sarah Bernhardt peint sur la plage", text: "Au début des années 1870, Sarah Bernhardt séjourne douze jours à Audierne. Après la pointe du Raz, elle descend chaque jour à la baie des Trépassés. Elle s'y baigne, déjeune, puis peint jusqu'au coucher du soleil. Les enfants du pays viennent chaque jour plus nombreux la regarder.", note: 9, theme: 'personnages', une: true },
+        { title: "Le Bretagne, réveillé par la falaise", text: "Peu avant la guerre, le Bretagne, un langoustier de Cléden construit à Camaret en 1930, rentre de Douarnenez vers le Vorlen par beau temps. Son homme de quart s'endort, et le bateau va se fracasser sur la côte sud de la baie des Trépassés, non loin de son mouillage. C'était un dimanche matin, jour du pardon de Saint-Trémeur. Clet Yven, du Tromp, qui était à bord, racontait qu'il préparait le café au poste avant quand le choc est venu : par l'entrée du poste, il a vu la falaise à une trentaine de mètres au-dessus de sa tête.", note: 8, theme: 'drames-mer' },
+        { title: "Des araignées de mer au soleil", text: "Un jour de mai 1954, Jean Kerloc'h, marin-paysan de Cléden, vide ses viviers d'araignées de mer sur la plage de la baie des Trépassés. Son mareyeur doit passer à 9 h ou 9 h 30 ; il arrive à 10 h 30. Les araignées ont passé deux heures au soleil et au vent : il les trouve « un peu fatiguées » et n'en offre que trente centimes le kilo, moins de la moitié du prix normal. Jean Kerloc'h accepte, mais se promet de ne plus jamais brader sa pêche. Le 6 janvier 1955, il passe son permis de conduire et achète une voiture pour vendre lui-même ses crustacés.", note: 8, theme: 'vie-autrefois' },
       ],
     },
   ],
@@ -271,6 +273,7 @@ export default {
     },
   ],
   sources: [
+    { label: "Jean Kerloc'h, avec Cécile Trémédet, Les derniers marins-paysans du cap Sizun, Keltia Graphic, coll. « La Plume à l'oreille », 2003, p. 22-23, 69" },
     { label: "Bécédia (Gilles Simon, 2016) : La mobilisation de Plogoff", url: 'https://bcd.bzh/becedia/fr/la-mobilisation-de-plogoff' },
     { label: "H. Le Carguet : La morue du raz de Fontenay, Bulletin de la Société archéologique du Finistère (1910)", url: 'https://documents.cap-sizun.com/153-le-cap-sizun-suite-la-morue-du-raz-de-fontenay.html' },
     { label: "J.-M. Pilven : Le port d'Audierne, la défense des côtes, la pêche à la sardine, Bulletin de la Société archéologique du Finistère (1907)", url: 'https://documents.cap-sizun.com/145-le-port-d-audierne-la-defense-des-cotes-la-peche-a-la-sardine.html' },

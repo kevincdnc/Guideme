@@ -7404,5 +7404,481 @@ export default [
       }
     ],
     "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 116 — grille 4/10"
+  },
+  {
+    "id": "mps-van-va-toujours-1946",
+    "place": "pointe-du-van",
+    "info": "mps-i0559",
+    "type": "anecdote",
+    "title": "7 mai 1946 : le Va toujours chavire devant le Vorlen",
+    "item": {
+      "title": "7 mai 1946 : le Va toujours chavire devant le Vorlen",
+      "text": "Le 7 mai 1946, à cause du mauvais temps, une quinzaine de grands langoustiers s'abritent au Vorlen. Quand le vent fraîchit, certains repartent. Le canot Va toujours, de Jean-Guillaume Urcun, de Kerglaguer, vient de doubler la pointe du Vorlen quand il chavire, à cent mètres de la côte, sans doute surpris par une rafale. Quatre hommes se noient : Jean-Guillaume Urcun, son beau-frère Henri Le Bour, son voisin Yves Hernot et Benoît Velly, de Kervizinic. Seul le chien est sauvé. Il n'y a eu aucun témoin."
+    },
+    "sources": [
+      {
+        "label": "Jean Kerloc'h, avec Cécile Trémédet, Les derniers marins-paysans du cap Sizun, Keltia Graphic, coll. « La Plume à l'oreille », 2003, p. 73"
+      }
+    ],
+    "origin": "Livre « Les derniers marins-paysans du cap Sizun » (Kerloc'h, 2003), p. 73 — publié directement (grille 8/10)"
+  },
+  {
+    "id": "mps-van-route-vorlen",
+    "place": "pointe-du-van",
+    "info": "mps-i0041",
+    "type": "anecdote",
+    "title": "Une route à la pioche et à la dynamite",
+    "item": {
+      "title": "Une route à la pioche et à la dynamite",
+      "text": "En 1955, la route s'arrête au village de Kerludu : au-delà, un simple sentier descend au Vorlen. Pour y amener les voitures des mareyeurs, le marin-paysan Jean Kerloc'h obtient l'accord des propriétaires, qui cèdent leurs terres gratuitement. Pendant deux hivers, les marins du Cap viennent bénévolement avec pelles et pioches. À Toul Fanch, au-dessus d'une grève de galets d'au moins trente mètres, la roche est si dure que la pioche mord à peine : le maire signe des bons de dynamite, qu'il faut aller chercher à Poullan chez le dynamiteur Henri Deuffic. Il faut trois charges pour passer. Au printemps 1956, le port est enfin accessible. Jean Kerloc'h remet la « médaille des crabes » aux 61 marins qui ont aidé, et inscrit leurs noms sur un tableau d'honneur. La première voiture à descendre est celle d'un dentiste d'Audierne, M. Guibourg, qui ne marchait qu'avec deux cannes."
+    },
+    "sources": [
+      {
+        "label": "Jean Kerloc'h, avec Cécile Trémédet, Les derniers marins-paysans du cap Sizun, Keltia Graphic, coll. « La Plume à l'oreille », 2003, p. 22-24"
+      }
+    ],
+    "origin": "Livre « Les derniers marins-paysans du cap Sizun » (Kerloc'h, 2003), p. 22-24 — publié directement (grille 8/10)"
+  },
+  {
+    "id": "mps-van-augustine-trouguer",
+    "place": "pointe-du-van",
+    "info": "mps-i0014",
+    "type": "anecdote",
+    "title": "Augustine, la femme marin de Trouguer",
+    "item": {
+      "title": "Augustine, la femme marin de Trouguer",
+      "text": "Chez les marins-paysans du Cap, les femmes tenaient la ferme pendant que les hommes étaient en mer. À Trouguer, Augustine faisait exception : elle pêchait tous les jours avec son mari, tonton Pierre Jadé. Jean Kerloc'h, qui l'a connue, pense qu'elle n'était sans doute pas « inscrite maritime ». Quand un casier remontait un homard, elle disait à son mari de le remouiller au même endroit : là où il y en a un, il doit y en avoir un deuxième."
+    },
+    "sources": [
+      {
+        "label": "Jean Kerloc'h, avec Cécile Trémédet, Les derniers marins-paysans du cap Sizun, Keltia Graphic, coll. « La Plume à l'oreille », 2003, p. 11"
+      }
+    ],
+    "origin": "Livre « Les derniers marins-paysans du cap Sizun » (Kerloc'h, 2003), p. 11 — publié directement (grille 8/10)"
+  },
+  {
+    "id": "mps-trepasses-bretagne",
+    "place": "baie-des-trepasses",
+    "info": "mps-i0551",
+    "type": "anecdote",
+    "title": "Le Bretagne, réveillé par la falaise",
+    "item": {
+      "title": "Le Bretagne, réveillé par la falaise",
+      "text": "Peu avant la guerre, le Bretagne, un langoustier de Cléden construit à Camaret en 1930, rentre de Douarnenez vers le Vorlen par beau temps. Son homme de quart s'endort, et le bateau va se fracasser sur la côte sud de la baie des Trépassés, non loin de son mouillage. C'était un dimanche matin, jour du pardon de Saint-Trémeur. Clet Yven, du Tromp, qui était à bord, racontait qu'il préparait le café au poste avant quand le choc est venu : par l'entrée du poste, il a vu la falaise à une trentaine de mètres au-dessus de sa tête."
+    },
+    "sources": [
+      {
+        "label": "Jean Kerloc'h, avec Cécile Trémédet, Les derniers marins-paysans du cap Sizun, Keltia Graphic, coll. « La Plume à l'oreille », 2003, p. 69"
+      }
+    ],
+    "origin": "Livre « Les derniers marins-paysans du cap Sizun » (Kerloc'h, 2003), p. 69 — publié directement (grille 8/10)"
+  },
+  {
+    "id": "mps-trepasses-araignees",
+    "place": "baie-des-trepasses",
+    "info": "mps-i0038",
+    "type": "anecdote",
+    "title": "Des araignées de mer au soleil",
+    "item": {
+      "title": "Des araignées de mer au soleil",
+      "text": "Un jour de mai 1954, Jean Kerloc'h, marin-paysan de Cléden, vide ses viviers d'araignées de mer sur la plage de la baie des Trépassés. Son mareyeur doit passer à 9 h ou 9 h 30 ; il arrive à 10 h 30. Les araignées ont passé deux heures au soleil et au vent : il les trouve « un peu fatiguées » et n'en offre que trente centimes le kilo, moins de la moitié du prix normal. Jean Kerloc'h accepte, mais se promet de ne plus jamais brader sa pêche. Le 6 janvier 1955, il passe son permis de conduire et achète une voiture pour vendre lui-même ses crustacés."
+    },
+    "sources": [
+      {
+        "label": "Jean Kerloc'h, avec Cécile Trémédet, Les derniers marins-paysans du cap Sizun, Keltia Graphic, coll. « La Plume à l'oreille », 2003, p. 22-23"
+      }
+    ],
+    "origin": "Livre « Les derniers marins-paysans du cap Sizun » (Kerloc'h, 2003), p. 22-23 — publié directement (grille 8/10)"
+  },
+  {
+    "id": "mps-tevennec-aviateur-1943",
+    "place": "phare-tevennec",
+    "info": "mps-i0546",
+    "type": "anecdote",
+    "title": "1943 : un aviateur repêché près de Tévennec",
+    "item": {
+      "title": "1943 : un aviateur repêché près de Tévennec",
+      "text": "En 1943, le langoustier Étoile du matin, de Cléden, pêche au nord-ouest de Tévennec quand deux avions allemands attaquent une forteresse volante. Selon Jean Kerloc'h, celle-ci riposte et abat l'un des deux. L'équipage recueille l'aviateur et le ramène au Vorlen, puis au bourg. En échange, il obtient le rapatriement de deux prisonniers de guerre français de Cléden, Hervé Kersaudy et Jean Coquet."
+    },
+    "sources": [
+      {
+        "label": "Jean Kerloc'h, avec Cécile Trémédet, Les derniers marins-paysans du cap Sizun, Keltia Graphic, coll. « La Plume à l'oreille », 2003, p. 67"
+      }
+    ],
+    "origin": "Livre « Les derniers marins-paysans du cap Sizun » (Kerloc'h, 2003), p. 67 — publié directement (grille 8/10)"
+  },
+  {
+    "id": "mps-pointe-du-van-medaille-crabes",
+    "place": "pointe-du-van",
+    "info": "mps-i0043",
+    "type": "anecdote",
+    "title": "La « médaille des crabes »",
+    "item": {
+      "title": "La « médaille des crabes »",
+      "text": "Au printemps 1956, la route du Vorlen est ouverte. Jean Kerloc'h remet alors la « médaille des crabes » aux 61 marins qui l'ont aidé à la construire, et inscrit leurs noms, village par village, sur un tableau d'honneur. Il remercie aussi les propriétaires riverains, de Kerhuet, Kerloch, Kerludu, Kertanguy et Trouguer, qui ont cédé leurs terres gratuitement. La première voiture à descendre au port est celle d'un dentiste d'Audierne, M. Guibourg, qui ne marche qu'avec deux cannes. Dès l'été 1956, les fourgons des mareyeurs viennent prendre la pêche et livrer des caisses d'appât aux grands langoustiers."
+    },
+    "sources": [
+      {
+        "label": "Jean Kerloc'h, avec Cécile Trémédet, Les derniers marins-paysans du cap Sizun, Keltia Graphic, coll. « La Plume à l'oreille », 2003, p. 23-24"
+      }
+    ],
+    "origin": "Livre « Les derniers marins-paysans du cap Sizun » (Kerloc'h, 2003), p. 23-24 — grille 8/10 — en partie publié dans l'anecdote « Une route à la pioche et à la dynamite » (pointe du Van)"
+  },
+  {
+    "id": "mps-pointe-du-van-embouteillage-vorlen",
+    "place": "pointe-du-van",
+    "info": "mps-i0046",
+    "type": "anecdote",
+    "title": "Embouteillage au Vorlen",
+    "item": {
+      "title": "Embouteillage au Vorlen",
+      "text": "Une fois la route ouverte, le parking du Vorlen pose vite problème. Des gens de Pont-Croix, de Douarnenez, de Quimper et d'ailleurs viennent pêcher l'araignée de mer depuis la côte avec des balancines, des jantes de vélo ou des cercles de ferraille garnis d'un filet et d'un appât. Ils se garent au plus près de la mer, souvent pour la journée, et bloquent les voitures des professionnels, arrivés les premiers au fond du parking. Quand un pêcheur doit rentrer ou aller vendre son poisson, on cherche le propriétaire du véhicule immatriculé tel numéro ; personne ne bouge, malgré une plaque « Réservé aux usagers du port ». On finit par demander aux gens présents de soulever la voiture à bras, ce qui ne se passe pas toujours à l'amiable. En 1967, la commune profite des engins du remembrement pour agrandir le parking."
+    },
+    "sources": [
+      {
+        "label": "Jean Kerloc'h, avec Cécile Trémédet, Les derniers marins-paysans du cap Sizun, Keltia Graphic, coll. « La Plume à l'oreille », 2003, p. 24-25"
+      }
+    ],
+    "origin": "Livre « Les derniers marins-paysans du cap Sizun » (Kerloc'h, 2003), p. 24-25 — grille 7/10"
+  },
+  {
+    "id": "mps-pointe-du-van-hisse-monter-canot",
+    "place": "pointe-du-van",
+    "info": "mps-i0033",
+    "type": "anecdote",
+    "title": "« Oh ! Hisse ! » : monter un canot au Vorlen",
+    "item": {
+      "title": "« Oh ! Hisse ! » : monter un canot au Vorlen",
+      "text": "Au Vorlen, la cale est très raide au sortir de l'eau. Par mauvais temps, il faut remonter les canots avant qu'une houle ne les remplisse. On le fait à la force des bras : les hommes s'alignent en tenant la « bosse », le gros cordage fixé à un goujon de ferraille et passé dans un trou de la quille. Un crieur lance « Oh ! » pour que chacun se prépare, puis « Hisse ! » pour tirer ensemble : à chaque coup, le canot gagne de 20 à 50 centimètres. On ne crochait le treuil qu'une fois la pente raide franchie et le canot hors de portée des vagues. Après une demi-douzaine de canots hissés, ce n'était pas le crieur qui avait fait le moins d'efforts."
+    },
+    "sources": [
+      {
+        "label": "Jean Kerloc'h, avec Cécile Trémédet, Les derniers marins-paysans du cap Sizun, Keltia Graphic, coll. « La Plume à l'oreille », 2003, p. 20"
+      }
+    ],
+    "origin": "Livre « Les derniers marins-paysans du cap Sizun » (Kerloc'h, 2003), p. 20 — grille 7/10"
+  },
+  {
+    "id": "mps-pointe-du-van-ble-jusqu-bord",
+    "place": "pointe-du-van",
+    "info": "mps-i0009",
+    "type": "anecdote",
+    "title": "Du blé jusqu'au bord de la falaise",
+    "item": {
+      "title": "Du blé jusqu'au bord de la falaise",
+      "text": "Vers 2003, Jean Kerloc'h note qu'entre la limite de Goulien et la pointe du Van, il n'y a plus un labour, ni une vache, ni un mouton : les terres appartiennent au Conservatoire du littoral, et ronces et fougères ont gagné. Autrefois, de nombreuses petites fermes occupaient l'espace entre la route de Douarnenez et la côte, la plus grande sur dix hectares. Presque toute la terre de la pointe était cultivée, jusqu'à la mer : blé, pommes de terre, un peu de maïs, choux-vaches, colza, betteraves. Seuls les endroits trop caillouteux restaient incultes : c'était le roz (landes et bruyère), où l'on laissait paître les chevaux et où l'on ramassait la fougère pour la litière. Chaque village avait aussi son « commun », une parcelle à tous où l'on attachait une ou deux bêtes à un pieu. Deux mots bretons distinguaient les paysans : le poch gwiniz, grand paysan aux foins, luzerne et froment nombreux, qui n'allait pas en mer, et le troc'her lann, petit paysan obligé d'être aussi marin pour vivre."
+    },
+    "sources": [
+      {
+        "label": "Jean Kerloc'h, avec Cécile Trémédet, Les derniers marins-paysans du cap Sizun, Keltia Graphic, coll. « La Plume à l'oreille », 2003, p. 10"
+      }
+    ],
+    "origin": "Livre « Les derniers marins-paysans du cap Sizun » (Kerloc'h, 2003), p. 10 — grille 6/10"
+  },
+  {
+    "id": "mps-pointe-du-van-reformulation-proposee-port",
+    "place": "pointe-du-van",
+    "info": "mps-i0032",
+    "type": "note",
+    "title": "Reformulation proposée : Le port du Vorlen, précisions",
+    "item": {
+      "title": "Reformulation proposée : Le port du Vorlen, précisions",
+      "text": "Avant : Au Vorlen, une cale et un débarcadère sont construits en 1892. En 1926, on agrandit la plateforme et on installe un treuil pour hisser les bateaux. Aujourd'hui, le port abrite des ligneurs du raz de Sein.\nAprès : Au Vorlen, une cale et un débarcadère sont construits en 1892. En 1926, on agrandit la plateforme et on installe un treuil pour hisser les bateaux. Avant la guerre, 32 marins-pêcheurs y travaillaient d'avril à octobre, selon Jean Kerloc'h, mais il faut attendre le printemps 1956 pour qu'une route atteigne le port, tracée à la pioche et à la dynamite par les marins eux-mêmes. Aujourd'hui, le port abrite des ligneurs du raz de Sein."
+    },
+    "sources": [
+      {
+        "label": "Jean Kerloc'h, avec Cécile Trémédet, Les derniers marins-paysans du cap Sizun, Keltia Graphic, coll. « La Plume à l'oreille », 2003, p. 19-20"
+      }
+    ],
+    "origin": "Livre « Les derniers marins-paysans du cap Sizun » (Kerloc'h, 2003), p. 19-20 — grille 6/10"
+  },
+  {
+    "id": "mps-audierne-sortir-audierne-chenal",
+    "place": "audierne",
+    "info": "mps-i0031",
+    "type": "anecdote",
+    "title": "Sortir d'Audierne : le chenal et les vives-eaux",
+    "item": {
+      "title": "Sortir d'Audierne : le chenal et les vives-eaux",
+      "text": "Pour les langoustiers du Cap, Audierne est un port à marées, au fort courant. Pour en sortir, il faut profiter des vives-eaux, quand l'eau du port s'écoule. Tous les bateaux empruntent alors le chenal étroit à la même heure. Parfois, un ou deux marins vont la veille ou très tôt « culer » le bateau, c'est-à-dire le tirer en arrière vers le chenal pour le déséchouer. Les échouages sur un banc de sable sont fréquents, surtout par vent debout ; avec des vents de sud, sortir est un exploit. Faute de bateau à moteur pour le tirer, on creuse à marée basse une souille, une sorte de tranchée sous la quille, on envoie une ancre le plus loin possible dans le chenal et, à la pleine mer, on tente de remettre le langoustier à flot. Échoué en fin de morte-eau, on ne peut espérer se dégager qu'à la pleine mer suivante ou le lendemain."
+    },
+    "sources": [
+      {
+        "label": "Jean Kerloc'h, avec Cécile Trémédet, Les derniers marins-paysans du cap Sizun, Keltia Graphic, coll. « La Plume à l'oreille », 2003, p. 19"
+      }
+    ],
+    "origin": "Livre « Les derniers marins-paysans du cap Sizun » (Kerloc'h, 2003), p. 19 — grille 7/10"
+  },
+  {
+    "id": "mps-audierne-reformulation-proposee-pourquoi",
+    "place": "audierne",
+    "info": "mps-i0049",
+    "type": "note",
+    "title": "Reformulation proposée : Pourquoi un sloop ?",
+    "item": {
+      "title": "Reformulation proposée : Pourquoi un sloop ?",
+      "text": "Avant : Le port de plaisance, construit en 1987, accueille 232 bateaux, dont le Cap-Sizun, réplique d'un sloop langoustier des années 1930.\nAprès : Le port de plaisance, construit en 1987, accueille 232 bateaux, dont le Cap-Sizun, réplique d'un sloop langoustier des années 1930. Ces langoustiers étaient gréés en sloop, un gréement plus manœuvrant, indispensable pour relever les nombreux orins (les cordes qui relient les casiers aux flotteurs), rapporte Jean Kerloc'h, ancien marin-paysan de Cléden."
+    },
+    "sources": [
+      {
+        "label": "Jean Kerloc'h, avec Cécile Trémédet, Les derniers marins-paysans du cap Sizun, Keltia Graphic, coll. « La Plume à l'oreille », 2003, p. 28"
+      }
+    ],
+    "origin": "Livre « Les derniers marins-paysans du cap Sizun » (Kerloc'h, 2003), p. 28 — grille 5/10"
+  },
+  {
+    "id": "mps-audierne-pain-devait-tenir",
+    "place": "audierne",
+    "info": "mps-i0055",
+    "type": "anecdote",
+    "title": "Le pain qui devait tenir huit jours en mer",
+    "item": {
+      "title": "Le pain qui devait tenir huit jours en mer",
+      "text": "Avant une marée de sept ou huit jours, les marins devaient commander leur pain au boulanger au moins un jour à l'avance : la morte-eau commençait le même jour pour tout le monde. À Audierne, 30 à 40 bateaux de six hommes s'apprêtaient à sortir ensemble, ce qui représentait une énorme quantité de gros pains ronds de 4 à 5 kilos. Le « pain marin » avait la même pâte que celui des « terriens » (ceux qui restent à terre), mais restait vingt minutes de plus au four, porte grande ouverte, pour bien se dessécher : il était alors kraz (croustillant) et léger. Pour les marées de quinze jours à trois semaines, comme à la pêche au thon, la mie prenait des teintes jaunâtres, bleues, voire noires. Trempé dans le café, il n'y paraissait plus, mais on avait hâte de manger une tranche de pain frais beurrée."
+    },
+    "sources": [
+      {
+        "label": "Jean Kerloc'h, avec Cécile Trémédet, Les derniers marins-paysans du cap Sizun, Keltia Graphic, coll. « La Plume à l'oreille », 2003, p. 32-33"
+      }
+    ],
+    "origin": "Livre « Les derniers marins-paysans du cap Sizun » (Kerloc'h, 2003), p. 32-33 — grille 6/10"
+  },
+  {
+    "id": "mps-camaret-tour-vauban-langoustier-valait-petite",
+    "place": "camaret-tour-vauban",
+    "info": "mps-i0048",
+    "type": "anecdote",
+    "title": "Un langoustier valait une petite maison",
+    "item": {
+      "title": "Un langoustier valait une petite maison",
+      "text": "Les grands langoustiers armés par des patrons de Cléden (Bretagne, Talisman, Saint-They, Étoile du matin…) étaient construits à Douarnenez, à Audierne et surtout à Camaret, dont les chantiers étaient les plus cotés. Leur double coque exigeait deux fois plus de bois et de temps de construction : chaque bateau coûtait aussi cher qu'une petite maison. Ces cotres de 15 à 25 tonneaux étaient armés de six hommes entre les années 1920 et 1960, parfois cinq et un mousse. Selon Jean Kerloc'h, les bateaux de Camaret, plus hauts sur l'eau, avaient la préférence : deux centimètres de coque en plus pouvaient suffire à ranger une rangée de casiers supplémentaire dans la cale. Au pied du mât, dans le « sabot » encastré dans la quille, on glissait toujours une pièce de monnaie porte-bonheur."
+    },
+    "sources": [
+      {
+        "label": "Jean Kerloc'h, avec Cécile Trémédet, Les derniers marins-paysans du cap Sizun, Keltia Graphic, coll. « La Plume à l'oreille », 2003, p. 27"
+      }
+    ],
+    "origin": "Livre « Les derniers marins-paysans du cap Sizun » (Kerloc'h, 2003), p. 27 — grille 5/10"
+  },
+  {
+    "id": "mps-camaret-tour-vauban-semaine-anglaise-langoustiers",
+    "place": "camaret-tour-vauban",
+    "info": "mps-i0067",
+    "type": "anecdote",
+    "title": "La « semaine anglaise » des langoustiers",
+    "item": {
+      "title": "La « semaine anglaise » des langoustiers",
+      "text": "Après le Portugal, les langoustiers de Camaret sont allés pêcher dans la Manche, le long des côtes anglaises, vers Saint-Ives ou Land's End, à l'intérieur de la limite des trois milles nautiques. Les garde-côtes anglais faisaient alors la « semaine anglaise » : ils ne travaillaient pas le samedi. On pêchait donc la nuit du samedi au dimanche, tous feux éteints pour ne pas être repéré. Selon Jean Kerloc'h, ce n'était pas toujours commode : en remontant les casiers, on entendait homards et langoustes taper de la queue, mais il fallait les prendre à la main, à l'aveuglette, et le « poisson » n'a pas besoin de lumière pour pincer."
+    },
+    "sources": [
+      {
+        "label": "Jean Kerloc'h, avec Cécile Trémédet, Les derniers marins-paysans du cap Sizun, Keltia Graphic, coll. « La Plume à l'oreille », 2003, p. 41"
+      }
+    ],
+    "origin": "Livre « Les derniers marins-paysans du cap Sizun » (Kerloc'h, 2003), p. 41 — grille 7/10"
+  },
+  {
+    "id": "mps-douarnenez-000-langoustes-journee",
+    "place": "douarnenez",
+    "info": "mps-i0068",
+    "type": "anecdote",
+    "title": "7 000 langoustes en une journée",
+    "item": {
+      "title": "7 000 langoustes en une journée",
+      "text": "Certains marins du Cap sont devenus long-courriers, les « Mauritaniens » de Douarnenez. Selon Jean Kerloc'h, Roger Lebeul, de Kermeur, pêchait la langouste de Mauritanie, puis celle du Brésil, avec le Got ; il lui serait arrivé d'en prendre 7 000 dans la journée, et jusqu'à 70 dans un seul casier. Les casiers y étaient deux fois plus grands que ceux du Cap, les langoustes trois fois plus petites : 300 grammes. En Mauritanie, un seul coup de chalut aurait ramené quinze tonnes, et le bateau serait rentré à Douarnenez avec douze tonnes dans le vivier et quinze tonnes congelées. Ce sont des chiffres rapportés de mémoire, sans date."
+    },
+    "sources": [
+      {
+        "label": "Jean Kerloc'h, avec Cécile Trémédet, Les derniers marins-paysans du cap Sizun, Keltia Graphic, coll. « La Plume à l'oreille », 2003, p. 41"
+      }
+    ],
+    "origin": "Livre « Les derniers marins-paysans du cap Sizun » (Kerloc'h, 2003), p. 41 — grille 7/10"
+  },
+  {
+    "id": "mps-baie-des-trepasses-reformulation-proposee-hotels",
+    "place": "baie-des-trepasses",
+    "info": "mps-i0061",
+    "type": "note",
+    "title": "Reformulation proposée : Les hôtels de la baie, clients des marins",
+    "item": {
+      "title": "Reformulation proposée : Les hôtels de la baie, clients des marins",
+      "text": "Avant : Deux hôtels se sont installés au bord de la plage : l'hôtel de la Baie des Trépassés, créé par Clet et Marie Normant avant la Seconde Guerre mondiale, et l'hôtel de la Ville d'Ys, devenu le Relais de la Pointe du Van, où Johnny Hallyday et Sylvie Vartan ont séjourné à plusieurs reprises dans les années 1960.\nAprès : Deux hôtels se sont installés au bord de la plage : l'hôtel de la Baie des Trépassés, créé par Clet et Marie Normant avant la Seconde Guerre mondiale, et l'hôtel de la Ville d'Ys, devenu le Relais de la Pointe du Van, où Johnny Hallyday et Sylvie Vartan ont séjourné à plusieurs reprises dans les années 1960. Le marin-paysan de Cléden Jean Kerloc'h, qui pêchait au petit canot, devait les approvisionner en poisson et crustacés avant midi."
+    },
+    "sources": [
+      {
+        "label": "Jean Kerloc'h, avec Cécile Trémédet, Les derniers marins-paysans du cap Sizun, Keltia Graphic, coll. « La Plume à l'oreille », 2003, p. 38"
+      }
+    ],
+    "origin": "Livre « Les derniers marins-paysans du cap Sizun » (Kerloc'h, 2003), p. 38 — grille 6/10"
+  },
+  {
+    "id": "mps-pointe-du-van-vague-vue-vorlen",
+    "place": "pointe-du-van",
+    "info": "mps-i0562",
+    "type": "anecdote",
+    "title": "La vague vue du Vorlen",
+    "item": {
+      "title": "La vague vue du Vorlen",
+      "text": "Un jour, les équipages attendent au Vorlen que le courant de la pointe du Van mollisse. Jean-Dominique Carval, patron du Saint-Tugdual, regarde vers le raz de Sein et voit une énorme vague monter jusqu'en haut du phare de la Vieille. Il lance : « Que personne n'embarque ! » La houle déferle peu après sur le mouillage : cinq canots coulent avec la première vague, les autres avec les suivantes. Selon le récit rapporté par Jean Kerloc'h, quelques minutes plus tôt, c'était la catastrophe."
+    },
+    "sources": [
+      {
+        "label": "Jean Kerloc'h, avec Cécile Trémédet, Les derniers marins-paysans du cap Sizun, Keltia Graphic, coll. « La Plume à l'oreille », 2003, p. 74"
+      }
+    ],
+    "origin": "Livre « Les derniers marins-paysans du cap Sizun » (Kerloc'h, 2003), p. 74 — grille 7/10"
+  },
+  {
+    "id": "mps-pointe-du-van-reformulation-proposee-port-2",
+    "place": "pointe-du-van",
+    "info": "mps-i0515",
+    "type": "note",
+    "title": "Reformulation proposée : Le port du Vorlen",
+    "item": {
+      "title": "Reformulation proposée : Le port du Vorlen",
+      "text": "Avant : En 1926, on agrandit la plateforme et on installe un treuil pour hisser les bateaux.\nAprès : En 1926, on agrandit la plateforme et on installe un treuil pour hisser les bateaux : selon Jean Kerloc'h, ancien pêcheur de Cléden, les canots côtiers y étaient hissés chaque automne sur la falaise, et jusqu'à une vingtaine de grands langoustiers venaient mouiller au Vorlen en quête d'appât avant la morte-eau suivante."
+    },
+    "sources": [
+      {
+        "label": "Jean Kerloc'h, avec Cécile Trémédet, Les derniers marins-paysans du cap Sizun, Keltia Graphic, coll. « La Plume à l'oreille », 2003, p. 49-50"
+      }
+    ],
+    "origin": "Livre « Les derniers marins-paysans du cap Sizun » (Kerloc'h, 2003), p. 49-50 — grille 6/10"
+  },
+  {
+    "id": "mps-pointe-du-van-pardon-ouvrait-saison",
+    "place": "pointe-du-van",
+    "info": "mps-i0520",
+    "type": "anecdote",
+    "title": "Le pardon qui ouvrait la saison de la langouste",
+    "item": {
+      "title": "Le pardon qui ouvrait la saison de la langouste",
+      "text": "Pour les pêcheurs de Cléden, le pardon de Saint-They, le premier dimanche de juillet, donnait le signal de la pêche à la langouste. D'après Jean Kerloc'h, qui a commencé à naviguer en 1932, une partie des casiers ronds du homard était alors mise à terre et remplacée par de longs casiers à langoustes. Les canots sortaient une fois par jour, deux à partir de la mi-juillet, à un ou deux milles de la terre."
+    },
+    "sources": [
+      {
+        "label": "Jean Kerloc'h, avec Cécile Trémédet, Les derniers marins-paysans du cap Sizun, Keltia Graphic, coll. « La Plume à l'oreille », 2003, p. 52"
+      }
+    ],
+    "origin": "Livre « Les derniers marins-paysans du cap Sizun » (Kerloc'h, 2003), p. 52 — grille 6/10"
+  },
+  {
+    "id": "mps-pointe-du-van-suis-ici",
+    "place": "pointe-du-van",
+    "info": "mps-i0545",
+    "type": "anecdote",
+    "title": "« Je suis ici ! »",
+    "item": {
+      "title": "« Je suis ici ! »",
+      "text": "En septembre 1946, en pleine tempête, le langoustier Saint-They fait route vers Douarnenez. Au large de la pointe du Van, un homme d'équipage s'aperçoit qu'il manque quelqu'un : « Priol est parti avec la mer ! » Une voix sort alors du goulot du vivier : « Je suis ici ! » L'équipage, soulagé, tire le pauvre homme de sa position précaire."
+    },
+    "sources": [
+      {
+        "label": "Jean Kerloc'h, avec Cécile Trémédet, Les derniers marins-paysans du cap Sizun, Keltia Graphic, coll. « La Plume à l'oreille », 2003, p. 67"
+      }
+    ],
+    "origin": "Livre « Les derniers marins-paysans du cap Sizun » (Kerloc'h, 2003), p. 67 — grille 8/10"
+  },
+  {
+    "id": "mps-phare-ar-men-bateau-fantome-juillet",
+    "place": "phare-ar-men",
+    "info": "mps-i0554",
+    "type": "anecdote",
+    "title": "Le « bateau fantôme » de juillet 1941",
+    "item": {
+      "title": "Le « bateau fantôme » de juillet 1941",
+      "text": "En juillet 1941, par nuit de brume au nord de l'Armen, Jean Kerloc'h, seul de quart sur le Santez Anna ar Palud, voit approcher un énorme « vaisseau » qui ne dévie pas malgré son fanal. Il réveille tout l'équipage, puis la brume s'éclaircit : c'est un ballon de barrage antiaérien arrivé de Brest, son câble cisaillé par un éclat de bombe lors d'un bombardement de la soirée. Il disparaît dans la nuit. L'équipage pensera plus tard avoir bien fait de ne pas récupérer l'enveloppe pour s'en faire des cirés : cela aurait pu valoir des histoires avec les Allemands."
+    },
+    "sources": [
+      {
+        "label": "Jean Kerloc'h, avec Cécile Trémédet, Les derniers marins-paysans du cap Sizun, Keltia Graphic, coll. « La Plume à l'oreille », 2003, p. 70-71"
+      }
+    ],
+    "origin": "Livre « Les derniers marins-paysans du cap Sizun » (Kerloc'h, 2003), p. 70-71 — grille 8/10"
+  },
+  {
+    "id": "mps-douarnenez-langoustier-enterre-port",
+    "place": "douarnenez",
+    "info": "mps-i0552",
+    "type": "anecdote",
+    "title": "Le langoustier enterré au Port-Rhu",
+    "item": {
+      "title": "Le langoustier enterré au Port-Rhu",
+      "text": "La Pérouse, langoustier à vivier armé par des gens de Cléden, était toujours immatriculé à Douarnenez. En 1943, il en part discrètement pour l'Angleterre avec un groupe de jeunes des Forces françaises libres. Désarmé en 1955, il finit au Port-Rhu, serré contre la falaise, quand celle-ci s'éboule : le bateau est enterré, une fin exceptionnelle pour un navire."
+    },
+    "sources": [
+      {
+        "label": "Jean Kerloc'h, avec Cécile Trémédet, Les derniers marins-paysans du cap Sizun, Keltia Graphic, coll. « La Plume à l'oreille », 2003, p. 69-70"
+      }
+    ],
+    "origin": "Livre « Les derniers marins-paysans du cap Sizun » (Kerloc'h, 2003), p. 69-70 — grille 7/10"
+  },
+  {
+    "id": "mps-ile-de-sein-paern-lom-patron",
+    "place": "ile-de-sein",
+    "info": "mps-i0541",
+    "type": "anecdote",
+    "title": "Paern Lom, le patron qui s'attachait à la barre",
+    "item": {
+      "title": "Paern Lom, le patron qui s'attachait à la barre",
+      "text": "Paern Lom (surnom breton) est une figure du Cap, connu à Audierne et à Douarnenez comme un grand patron. Handicapé, il boitait fortement et s'amarrait pour pouvoir tenir la barre par mauvais temps. En 1931, son langoustier Mère de l'espérance brûle dans le port de Sein : une étincelle, au démarrage du moteur, enflamme de l'essence tombée dans la cale et le bidon de 50 litres posé sur le pont explose. Paern Lom, brûlé à la figure et à la jambe, s'en sort par la cale encombrée de casiers. Son bateau suivant, le Santez Anna ar Palud, n'a d'abord pas eu de moteur."
+    },
+    "sources": [
+      {
+        "label": "Jean Kerloc'h, avec Cécile Trémédet, Les derniers marins-paysans du cap Sizun, Keltia Graphic, coll. « La Plume à l'oreille », 2003, p. 65-66"
+      }
+    ],
+    "origin": "Livre « Les derniers marins-paysans du cap Sizun » (Kerloc'h, 2003), p. 65-66 — grille 7/10"
+  },
+  {
+    "id": "mps-ile-de-sein-biscuits-survie-ile",
+    "place": "ile-de-sein",
+    "info": "mps-i0534",
+    "type": "anecdote",
+    "title": "Les biscuits de survie de l'île",
+    "item": {
+      "title": "Les biscuits de survie de l'île",
+      "text": "Avant la guerre, les pêcheurs de Cléden qui venaient vendre leurs crabes à Sein achetaient les biscuits de survie dits « Enez » (« île » en breton). Le boulanger de l'île, qui craignait de manquer de farine ou de bois de chauffage lors des longues périodes de mauvais temps d'hiver, les fabriquait ; quand il faut chauffer le four avec du goémon, la cuisson du pain laisse à désirer. Très durs, ils étaient très appréciés des enfants comme des grands, qui les trempaient dans leur café au lait."
+    },
+    "sources": [
+      {
+        "label": "Jean Kerloc'h, avec Cécile Trémédet, Les derniers marins-paysans du cap Sizun, Keltia Graphic, coll. « La Plume à l'oreille », 2003, p. 60"
+      }
+    ],
+    "origin": "Livre « Les derniers marins-paysans du cap Sizun » (Kerloc'h, 2003), p. 60 — grille 7/10"
+  },
+  {
+    "id": "mps-pointe-du-raz-boule-noire-semaphore",
+    "place": "pointe-du-raz",
+    "info": "mps-i0532",
+    "type": "anecdote",
+    "title": "La boule noire du sémaphore",
+    "item": {
+      "title": "La boule noire du sémaphore",
+      "text": "Pour vendre leur homard à Audierne, les pêcheurs côtiers de Cléden se groupaient par deux ou trois canots, en char à bancs. Quand le sémaphore de la pointe du Raz signalait du mauvais temps en hissant la boule noire, un patron se dévouait pour aller chercher son char à bancs à la maison, pendant que les équipages mettaient les crustacés à terre et montaient les canots sur la falaise."
+    },
+    "sources": [
+      {
+        "label": "Jean Kerloc'h, avec Cécile Trémédet, Les derniers marins-paysans du cap Sizun, Keltia Graphic, coll. « La Plume à l'oreille », 2003, p. 60"
+      }
+    ],
+    "origin": "Livre « Les derniers marins-paysans du cap Sizun » (Kerloc'h, 2003), p. 60 — grille 7/10"
+  },
+  {
+    "id": "mps-pointe-du-van-dernier-pecheur-vorlen",
+    "place": "pointe-du-van",
+    "info": "mps-i0573",
+    "type": "anecdote",
+    "title": "Le dernier pêcheur du Vorlen",
+    "item": {
+      "title": "Le dernier pêcheur du Vorlen",
+      "text": "Jean Kerloc'h, qui a commencé à pêcher en 1932, prend sa retraite en 1972 mais garde son canot, le Breiz Izel (« Basse-Bretagne »), jusqu'en 1980. Il se présente comme le dernier pêcheur professionnel de Cléden à fréquenter le Vorlen. Il pêche ensuite jusqu'en 1998 avec une annexe équipée d'un moteur hors-bord, jusqu'à ce que ses enfants lui retirent le petit canot : le raz de Sein n'est pas un endroit recommandé à plus de 80 ans."
+    },
+    "sources": [
+      {
+        "label": "Jean Kerloc'h, avec Cécile Trémédet, Les derniers marins-paysans du cap Sizun, Keltia Graphic, coll. « La Plume à l'oreille », 2003, p. 78"
+      }
+    ],
+    "origin": "Livre « Les derniers marins-paysans du cap Sizun » (Kerloc'h, 2003), p. 78 — grille 7/10"
   }
 ];

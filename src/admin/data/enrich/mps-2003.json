@@ -1,0 +1,2295 @@
+{
+ "infos": [
+  {
+   "id": "mps-i0001",
+   "page": "5",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Trouguer",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Dans la préface, Cécile Trémédet, de La Plume à l'oreille, raconte sa première visite à Jean Kerloc'h, à Trouguer, « dernier village du Cap avant la pointe du Van ». Elle le trouve en train de bêcher son jardin, puis il lui montre de petits cahiers d'écolier où son écriture fine retrace quatre-vingt-sept années de souvenirs de mer et de vent. Son souhait : transmettre, avant que « les voiles du temps » ne rattrapent son beau navire.",
+   "note": "Présente l'auteur : un octogénaire de Trouguer, village des environs de la pointe du Van (fiche pointe-du-van).",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0002",
+   "page": "6",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "La préfacière présente Jean Kerloc'h comme un « marin-paysan-poète » : il écrit aussi des lignes et des vers dans ses cahiers. Elle souhaite que le livre donne une idée de l'amour de ces hommes pour leur rude métier, de leur humour et de leur vitalité dans les situations les plus improbables.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0003",
+   "page": "7",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Selon Jean Kerloc'h, entre 1920 et 1960, Cléden-Cap-Sizun comptait près de cent marins-pêcheurs en activité. Ils vivaient du métier avec des familles de quatre, cinq, voire douze enfants. Les bateaux ont ensuite vieilli puis disparu, souvent en même temps que leurs patrons.",
+   "note": "Ordre de grandeur donné de mémoire par l'auteur ; aucun chiffre d'archive cité.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0004",
+   "page": "7",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Aucun fils de patron n'a remplacé son père ni fait construire de bateau, alors qu'il est dans la tradition du Cap que le fils prenne la relève. Le paysan de l'intérieur a été relevé par son fils ; ni le marin de Cléden ni le paysan de la côte n'ont trouvé de successeurs. Jean Kerloc'h y voit « sans doute » deux causes : la baisse du rendement de la pêche à la langouste dans les années 1950 et l'essor de la marine marchande, mieux payée et bien moins fatigante.",
+   "note": "Explication proposée par l'auteur (« sans doute »), pas un fait établi.",
+   "flag": "doute",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0005",
+   "page": "7",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Aujourd'hui (vers 2003), les marins qui résident à Cléden ne fréquentent plus que les ports d'Audierne ou de Douarnenez. Le 1er avril 1992, devant quatorze enfants de l'école Saint-Joseph, le maire de Cléden, Jean-Guillaume Donnart, déclarait qu'il n'y avait plus un seul marin professionnel à pêcher dans la commune (Le Télégramme, 1er avril 1992). Jean Kerloc'h écrit son livre pour que les enfants, et les adultes, sachent que cela n'a pas toujours été ainsi.",
+   "note": "Source citée par l'auteur : Le Télégramme du 1er avril 1992 (non vérifiée ici).",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0006",
+   "page": "7-8",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Jean Kerloc'h dit s'appuyer sur sa mémoire, sur des renseignements pris auprès d'anciens professionnels, dont Yvon Goudedranche, né en 1908, dont il a recueilli le témoignage à Quillivic en avril 1993, et sur l'inscription maritime, qui n'a plus toutes ses archives. Il ne peut donc citer qu'une partie des bateaux et des patrons.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0007",
+   "page": "9",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Le travail en mer était saisonnier : presque tous les pêcheurs de langouste avaient quelques terres, un cheval, quatre ou cinq vaches. Jean Sauvée, administrateur en chef des Affaires maritimes, retraité fin 1993, disait qu'un marin est un peu paysan dans le fond. L'hiver, le mauvais temps et le poisson absent désarmaient presque tous les bateaux ; seules les annexes restaient prêtes pour pêcher, par beau temps, la « godaille » familiale.",
+   "note": "« Godaille » : mot de marin pour le poisson destiné à la maison.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0008",
+   "page": "10",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-van"
+    },
+    {
+     "kind": "fiche",
+     "id": "reserve-cap-sizun"
+    }
+   ],
+   "text": "Entre la limite de Goulien et la pointe du Van, il n'y a plus (vers 2003) un labour, une vache ni un mouton. Ces terres sont devenues la propriété du Conservatoire du littoral et les ronces, fougères et aubépines ont repris la place ; on ne voit même plus les beaux murs en pierres sèches des anciens. L'auteur l'explique par les nombreux rochers et la très mince couche de terre sur les crêtes.",
+   "note": "Le livre parle des terres du Conservatoire du littoral entre Goulien et la pointe du Van, pas de la réserve elle-même, où des moutons pâturent depuis 1986 (fiche reserve-cap-sizun) : pas de contradiction.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0009",
+   "page": "10",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-van"
+    }
+   ],
+   "text": "Autrefois, de nombreuses petites fermes occupaient l'espace entre la route de Douarnenez et la côte, la plus grande couvrant dix hectares. On y voyait chevaux, moutons et troupeaux de vaches ; chaque ferme élevait au moins un cochon par an pour la famille. Presque toute la terre de la pointe était travaillée, et les paysans avaient le droit d'aller cultiver jusqu'à la mer : blé, pommes de terre, un peu de maïs, choux-vaches, colza, betteraves.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0010",
+   "page": "10",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-van"
+    }
+   ],
+   "text": "Les endroits trop caillouteux pour être cultivés s'appelaient le roz : une terre inculte de landes et de bruyère, souvent indivise, sur les collines, où l'on laissait paître les chevaux pendant la morte-eau et où l'on ramassait les fougères qui servaient de litière aux chevaux et aux vaches. Il y avait aussi les « communs de village » : une parcelle voisine du village, à tout le monde, où chacun pouvait attacher une ou deux bêtes à un pieu.",
+   "note": "Intégré au candidat « Du blé jusqu'au bord de la falaise ».",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0011",
+   "page": "10",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-van"
+    },
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Deux mots bretons pour deux types de paysans du Cap : le poch gwiniz était le grand paysan qui avait des foins, des trèfles, de la luzerne et beaucoup de froment, et qui n'allait pas en mer ; le troc'her lann était le petit paysan qui, en plus de la ferme, devait être aussi marin pour vivre.",
+   "note": "Déjà dans gou-2001 pour poch gwiniz (gou-i2001, gou-i6043 : « sacs de blé / de froment », les paysans aisés de Goulien). Troc'her lann : traduction littérale non donnée par le livre. Intégré au candidat « Du blé jusqu'au bord de la falaise ».",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0012",
+   "page": "11",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Les hommes des langoustiers, partis huit jours en mer pendant la morte-eau, restaient chacun à leur tour à la maison pour les travaux de la terre, s'ils étaient propriétaires d'une petite ferme. Le plus gros du travail était fait avant de partir (blé semé, terre à légumes labourée, bois coupé). Le reste se faisait pendant les vives-eaux, quand le courant trop fort interdisait de pêcher hormis l'appât : quatre hommes suffisaient alors pour pêcher l'appât au filet, et l'on pouvait se faire remplacer à bord, par exemple quand le langoustier était au mouillage au Vorlen. Un volontaire pour le remplacer permettait de rester deux jours de rang à terre.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0013",
+   "page": "11",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Quand le mari était en mer, sa femme, aidée des enfants, avait en plus du ménage toutes les tâches de la ferme : nourrir les bêtes, traire les vaches, les envoyer aux champs. Si l'on ne faisait pas travailler le cheval pendant la morte-eau, il fallait le conduire aux champs ou au roz où il passait la journée attaché ; certaines femmes n'hésitaient pas à le faire travailler. Et avant les bêtes, il fallait envoyer les enfants à l'école.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0014",
+   "page": "11",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Trouguer",
+     "commune": "Cléden-Cap-Sizun"
+    },
+    {
+     "kind": "fiche",
+     "id": "pointe-du-van"
+    }
+   ],
+   "text": "À Trouguer, il y a même eu une femme marin : Augustine, qui pêchait avec son mari, tonton Pierre Jadé. Elle était en mer tous les jours. Jean Kerloc'h ne sait pas si elle était « inscrite maritime », sans doute que non. Quand un casier ramenait un homard, elle disait à son mari de remouiller à la même place : là où il y en a un, il doit y en avoir un deuxième.",
+   "note": "Époque non précisée par le livre.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0015",
+   "page": "12",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "L'hiver, celui qui n'avait pas de petite ferme était commerçant, maçon ou manœuvre. Jean Kerloc'h tenait un café-épicerie-quincaillerie, avec des articles de pêche et de chasse, et y vendait un peu de poisson, de langouste, de homards ou de crabes selon la saison. Certains pêcheurs passaient l'hiver sur les chantiers de Brest, comme manœuvres ou dockers à l'occasion ; d'autres embarquaient sur des cargos de la marine marchande et revenaient au printemps reprendre leur place sur les langoustiers.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0016",
+   "page": "12",
+   "dests": [
+    {
+     "kind": "bretagne"
+    }
+   ],
+   "text": "Les marins du Cap pratiquaient des échanges avec des marins de Plogastel ou des Côtes-d'Armor. En hiver, ces derniers quittaient leur cargo pour pêcher la coquille Saint-Jacques sur leurs côtes et laissaient leur place à ceux de la langouste, qui se pêche en été. Dès le printemps, le Capiste débarquait de son cargo et le marin costarmoricain y rembarquait, une fois la saison des coquilles finie. Jean Kerloc'h conclut : « On s'arrangeait bien ainsi. »",
+   "note": "Plogastel : le livre ne précise pas la commune (Plogastel-Saint-Germain probable, non vérifié).",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0017",
+   "page": "12",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Pour « rester sur le rôle », le papier qui atteste le nom du capitaine et de son équipage, on armait les annexes en hiver : tant qu'on y figurait, on cotisait à la sécurité sociale et à la retraite. Comme les mineurs, les marins étaient considérés comme exerçant un métier à risques et pouvaient prendre leur retraite à 50 ans, avec 25 annuités. Dans les années 1950, la loi des 37 annuités et demie a obligé à ne plus désarmer le bateau. Pour une retraite de patron ou de mécanicien, il fallait vingt ans de cotisations avec le brevet, ramenés à dix ans dans les années 1960.",
+   "note": "Détails réglementaires donnés de mémoire par l'auteur : à recouper avant tout usage.",
+   "flag": "doute",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0018",
+   "page": "12",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Avant la guerre, le marin-pêcheur était considéré comme artisan : il avait le droit de payer les allocations familiales mais pas de les toucher, hormis conditions de nombre d'enfants. Après la guerre, il a enfin eu le droit de les percevoir, ce qui a poussé à rester sur le rôle.",
+   "note": "Passage en partie coupé sur la photo ; sens général seulement.",
+   "flag": "doute",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0019",
+   "page": "13",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Le cultivateur côtier allait aux champs avec une ligne dans sa poche. Si des oiseaux (goélands, mouettes, cormorans, fous de Bassan) se rassemblaient et s'activaient au-dessus d'un endroit, c'était le signe que de gros poissons, lieus ou bars, avaient coincé des petits (sprats, sardines, lançons) dans une grotte ou une anse fermée sur trois côtés. Le pêcheur à pied en profitait pour prendre quelques beaux poissons.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0020",
+   "page": "13",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Trévénan",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Il y a bien longtemps (« 170 ans » avant l'écriture du livre, soit vers 1830), une gardienne de troupeaux voit et entend de son champ un nommé Favé, de Trévénan en Cléden, qui dérive depuis la veille agrippé au mât de son bateau naufragé. Sauvé de justesse, il fait édifier un calvaire à l'entrée de son village. Selon Jean Kerloc'h, le monument témoigne encore de cet acte de solidarité entre gens de terre et gens de mer.",
+   "note": "Date approximative donnée par l'auteur (« 170 ans »). Le calvaire à l'entrée de Trévénan est à rechercher sur place.",
+   "flag": "doute",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0021",
+   "page": "13",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Plus récemment, Clet Kerloc'h, de Cléden, a été secouru dans les mêmes conditions après un naufrage : il dérivait vers les côtes. Heureusement, il s'était amarré au grand aviron de son bateau, ainsi que son frère. Ce dernier n'a pas survécu : on n'a pu récupérer que son corps.",
+   "note": "Date non précisée par le livre.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0022",
+   "page": "13-14",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Brézellec",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "En 1962, Jean Kerloc'h et son fils sont ramenés sains et saufs à terre avant que leur bateau ne soit drossé à la côte par un coup de vent du nord, alors que leur filet est pris dans l'hélice. M. Gloaguen, qui travaille dans son champ sur la côte ouest de la pointe de Brézellec, comprend qu'ils ne peuvent s'en sortir seuls et court jusqu'au café « Chez Germaine », au premier café sur la route du port, pour trouver des marins de retour de mer. L'équipage de la Jeanne (patron Clet Fily, matelots Jean-Louis Le Corre et Jean-Guillaume Berriet) répond présent, arrive juste à temps et les remorque jusqu'à Brézellec. L'hélice est dégagée le lendemain avec l'aide de l'équipage du canot Ar Vigouden.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0023",
+   "page": "14",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Selon l'auteur, les bateaux en difficulté ne doivent plus trop compter sur les promeneurs des falaises de Cléden : il n'y a plus (vers 2003) ni gardien de troupeaux, ni travailleur aux champs, ni pêcheur à pied pour les voir.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0024",
+   "page": "15",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    },
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Les grands ports du Cap pour la langouste étaient Douarnenez et Audierne, selon le temps et le vent. Depuis Cléden, on allait le plus souvent à Douarnenez : on n'avait pas à passer le raz de Sein et ses courants redoutables, et c'est un port en eau profonde, alors qu'Audierne est un port à marées. On fréquentait aussi les petits ports de la côte, proches de chez soi : la route pour rentrer à la maison était bien plus courte que depuis Audierne à pied.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0025",
+   "page": "15",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-van"
+    },
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    },
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Par mauvais temps de suroît, les canots du Vorlen se réfugiaient à Brézellec ; par nord-est, ceux de Brézellec se réfugiaient au Vorlen quand c'était possible. Au désarmement d'automne, les grands bateaux et les bateaux moyens partaient hiverner jusqu'en mars-avril à Port-Rhu (Douarnenez) ou à Audierne ; les petits côtiers étaient hissés sur les falaises, au Vorlen, à Brézellec, à Porz Théolen ou à Heign Haz. Les derniers remontés étaient ceux de la pêche d'hiver : homard, mulet ou aiguillette.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0026",
+   "page": "16",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Avant de partir en mer, il fallait vraiment avoir envie de café : sans électricité ni gaz, on devait allumer un feu de bois dans l'âtre, avoir pensé la veille à rentrer fougère, lande ou petit bois, souvent humides de la nuit. Les journaux étaient rares : le samedi, on achetait en général Le Petit Breton, un hebdomadaire, dont le papier servait surtout à allumer le feu quatre fois par jour. Presque tous les marins ont dû renoncer au café de trois ou quatre heures du matin, car il fallait être au port à l'heure de la marée ; on mangeait en route si l'on était en retard.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0027",
+   "page": "16",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Histoire entendue par l'auteur : un marin en retard mange son pain et son morceau de kig sal (lard salé) en marchant vers le port avant le jour. Le lard tombe, il le cherche à tâtons et le retrouve ; mais au moment de le porter à la bouche, un crapaud s'enfuit. Le marin lui lance qu'il est payé et qu'il sera mangé. Jean Kerloc'h précise lui-même : « c'était une histoire ».",
+   "note": "Récit rapporté, présenté comme une histoire par l'auteur.",
+   "flag": "tradition",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0028",
+   "page": "16-17",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Enfants, en allant à l'école au bourg, Jean Kerloc'h croisait les marins qui partaient pêcher : on les reconnaissait au bruit de leurs sabots cloutés, au rythme de leur pas lourd sur la route gelée, en fin de nuit ou au petit matin frisquet. La plupart étaient enveloppés de leur ciré (vêtement huilé contre la pluie) : un ciré complet était déjà un luxe. Souvent, on n'avait qu'un suroît, ou un capuchon, une veste et un pantalon, ou un grand manteau à capuche de coton imbibé de deux ou trois couches d'huile de lin. Si l'on avait laissé son ciré à bord et qu'il pleuvait le lendemain, on mettait sur les épaules un sac de jute, détrempé s'il pleuvait beaucoup ; au port, on enfilait son ciré sur des vêtements mouillés et on finissait la journée ainsi. À l'époque, aucune météo ne prévoyait le temps du lendemain.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0029",
+   "page": "17",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Les hommes qui armaient les grands langoustiers (parages d'Armen, Ouessant, Belle-Île, île d'Yeu, Portugal, Angleterre) venaient des villages côtiers, mais aussi de l'intérieur de Cléden et devaient se lever tôt et marcher. Du temps de Jean Kerloc'h, ils partaient de Quillivic, de Trouerenec ou de Keriolet pour rejoindre les bateaux à Brézellec, au Vorlen ou à Feunteun Aod. En vives-eaux, celui qui avait un vélo le laissait au port, mais s'il fallait changer de mouillage pour la nuit, il devait revenir le chercher : on était alors plus fatigué que par la marche du matin. Pour commencer la morte-eau, on pouvait aussi marcher jusqu'à Lescoff, Plogoff ou Le Loc'h, même sous la pluie, pour prendre le car de la S.A.T.O.S. vers Audierne ou Douarnenez, le sac de provisions et de rechange sur le dos, parfois avec un casier perdu à remplacer.",
+   "note": "S.A.T.O.S. : compagnie de cars, sigle non développé par le livre.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0030",
+   "page": "17-18",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Pour la pêche côtière, c'était au moins un aller-retour par jour. Avant la guerre, les bateaux n'étaient pas motorisés : on tirait sur le « bois mort », c'est-à-dire les avirons, et sur les orins (cordes des casiers), à l'aller comme au retour. Après une longue journée, il fallait encore faire plus de sept kilomètres à pied pour rentrer chez soi, et être de nouveau au port avant le jour le lendemain. Le soir, les sabots étaient lourds : le poisson et les crabes aussi, quand il y en avait.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0031",
+   "page": "19",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Le port d'Audierne est un port à marées avec un fort courant : il fallait absolument profiter des vives-eaux, quand le coefficient est le plus fort et que l'eau du port s'écoule, pour en sortir. Mais tous les usagers empruntaient le chenal, étroit, à la même heure ! Si l'on n'avait pas quitté le quai avant la morte-eau, il fallait rester là. Parfois un ou deux marins allaient la veille ou très tôt « culer » le bateau, c'est-à-dire le tirer vers l'arrière pour le déséchouer. Les échouages sur un banc de sable étaient assez fréquents, surtout par vent debout ; avec des vents de sud, sortir d'Audierne était un exploit. Si l'on s'échouait sans trouver de bateau à moteur pour tirer le langoustier, on creusait à la basse mer suivante une souille, sorte de tranchée sous la quille, on envoyait une ancre le plus loin possible dans le chenal, et à la pleine mer on pouvait remettre le bateau à flot. Échoué en fin de morte-eau, quand le coefficient augmente, on ne pouvait se dégager qu'à la pleine mer suivante ou le lendemain.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0032",
+   "page": "19-20",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-van"
+    }
+   ],
+   "text": "Le Vorlen est un abri naturel entre la baie des Trépassés et la pointe du Van, le port le moins abrité de la côte : par mauvais temps, ce n'était pas tenable. Les grands langoustiers y venaient pêcher l'appât. Avant-guerre, 32 marins-pêcheurs y faisaient de la petite pêche côtière d'été, d'avril à octobre. Il n'y avait au début qu'une petite cale d'accostage avec une échelle, qui permettait aussi de porter secours à l'équipage d'un bateau. La mer y est dangereuse comme la côte, avec les écueils et les courants très forts des parages des pointes du Raz et du Van.",
+   "note": "La fiche donne déjà la cale et le débarcadère (1892), le treuil (1926) et l'usage actuel ; le livre ajoute les 32 marins d'avant-guerre, l'échelle et le caractère exposé du site. Voir aussi csz-i2056 (Vorlenn, port abri).",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0033",
+   "page": "20",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-van"
+    }
+   ],
+   "text": "Au Vorlen, la cale est très raide au sortir de l'eau. Par mauvais temps, il fallait fournir un très gros effort pour remonter les canots avant qu'une houle ne les remplisse sur la pente. On manœuvrait à bras d'hommes, plus lent mais plus sûr : on ne crochait jamais le treuil au canot avant qu'il soit hors d'atteinte de la houle. Les hommes s'alignaient en tenant la « bosse » du canot, le gros cordage fixé à un goujon en ferraille et passé dans un trou de la quille ou de l'avant. Un crieur à forte voix lançait « Oh ! » pour qu'on se prépare, puis « Hisse ! » : tous tiraient ensemble et le canot montait de 20 à 50 centimètres. Après une bonne demi-douzaine de canots hissés, le crieur n'avait pas fait le moins d'efforts. Une fois la pente raide franchie, on crochait la chaîne du treuil et il ne restait plus qu'à tourner la manivelle.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0034",
+   "page": "20-21",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Brézellec",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Brézellec est le port-refuge de Cléden quand le mauvais temps vient de l'ouest, ce qui est souvent le cas. La pointe de Brézellec, haute de 60 mètres, abrite du vent et de la houle, mais pas d'une saute de vent de nord ou de nord-est. Comme le Vorlen, ce n'est qu'un abri naturel, sans aucune digue. Jean Kerloc'h évoque ironiquement le temps où l'on a parlé d'une grande digue pouvant abriter les grands pétroliers, « beau rêve » pour les habitants de la baie de Douarnenez, moins pour les moules et les pouce-pieds. La falaise de 60 mètres était un cauchemar quand il fallait livrer les araignées de mer : on montait les escaliers avec deux paniers de 35 kg sur le dos, le mareyeur étant toujours pressé, trempé autant par l'eau des paniers que par la sueur.",
+   "note": "Projet de digue pour pétroliers évoqué sans date ni source : à ne pas reprendre comme un fait. Brézellec déjà cité dans gou-2001 (gou-i2084, gou-i2090).",
+   "flag": "doute",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0035",
+   "page": "21",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Heign Haz",
+     "commune": "Cléden-Cap-Sizun"
+    },
+    {
+     "kind": "lieu",
+     "name": "Porz Tarz",
+     "commune": "Primelin"
+    }
+   ],
+   "text": "Heign Haz, le « dos du chat » en breton, est un port situé un peu plus loin dans la baie de Douarnenez, presque à la limite de la commune de Cléden. C'est plutôt un port privé pour deux ou trois canots. De là, on partait en général sacs au dos à travers champs, et le homard était livré directement au vivier de Porz Tarz, sur la côte sud de Primelin, l'ancien vivier naturel d'Audierne. L'auteur ajoute que c'était « le temps des boutoù koat », c'est-à-dire des sabots de bois ; sans route ni voiture, plus aucun marin ne pratiquerait ce métier aujourd'hui.",
+   "note": "Déjà dans gou-2001 (gou-i2081 : Hen-a'haz à Cléden) et csz-2014 (csz-i2028 : Pors Tarz, « les brisants », anciens viviers, Primelin). « Boutoù koat » : sens « sabots de bois » donné ici d'après l'expression, non traduit par le livre.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0036",
+   "page": "21",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Porz Théolen",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "À Cléden, Porz Théolen n'a de port que le nom : une cale, accostable seulement à marée haute et par mer très belle, sert à monter les canots pour l'hivernage et à les remettre à l'eau au printemps. Le lieu a servi de port d'échouage à un vapeur anglais, le Premier, chargé de 800 tonnes de charbon pour Saint-Nazaire et perdu dans l'anse de Théolen le 9 mars 1886. La famille Perhern, de Kernot en Cléden, a acheté l'épave et en a sauvé ce qu'elle pouvait. Les ancres ont été traînées par des chevaux jusqu'au pied de la rampe et y sont restées des années, jusqu'à ce qu'un ferrailleur équipé d'outils à tronçonner les découpe et les monte en morceaux jusqu'à la route.",
+   "note": "Naufrage donné avec date, tonnage et cargaison par l'auteur : à recouper avec les archives des naufrages avant d'être repris sur une fiche.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0037",
+   "page": "21",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-van"
+    },
+    {
+     "kind": "lieu",
+     "name": "Porz Théolen",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Dans les années 1960, l'équipage d'une pinasse de Douarnenez, l'Arc-en-ciel, qui allait d'Audierne vers Douarnenez, a frôlé un caillou devant Saint-They. Il a préféré mettre son embarcation au sec sur la plage plutôt que de risquer de la perdre en mer : mieux valait qu'elle soit démolie que totalement perdue.",
+   "note": "Le livre ne dit pas explicitement que la plage est celle de Porz Théolen (paragraphe consacré à ce lieu).",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0038",
+   "page": "22",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "baie-des-trepasses"
+    },
+    {
+     "kind": "fiche",
+     "id": "pointe-du-van"
+    }
+   ],
+   "text": "Un jour de mai 1954, Jean Kerloc'h a ses viviers à araignées de mer pleins. Son mareyeur lui dit de les mettre au sec sur la plage de la baie des Trépassés, où il sera à 9 h ou 9 h 30. Il n'arrive qu'à 10 h 30, après un détour par Audierne pour ses courses. Il juge alors les araignées « un peu fatiguées » après deux heures au soleil et au vent, et n'en offre que trente centimes le kilo, pas même la moitié du prix normal. Jean Kerloc'h accepte, mais promet à Auguste Fily, de Kerloch, et à Clet Norman, de la baie, qui l'ont aidé à charger le fourgon, de ne plus jamais donner les fruits de sa peine pour rien : il passera son permis et achètera une voiture pour aller vendre lui-même sa pêche.",
+   "note": "« Clet Norman, de la baie » : peut-être le Clet Normant de l'hôtel de la baie des Trépassés (fiche baie-des-trepasses) ; le livre ne le dit pas, ne pas l'affirmer.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0039",
+   "page": "22",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-van"
+    }
+   ],
+   "text": "Le 6 janvier 1955, Jean Kerloc'h passe son permis et le réussit. Le jour même, il achète une C4 noire d'occasion dans un garage. Mais pour l'utiliser jusqu'au port du Vorlen, il faut une route : celle-ci ne va pas plus loin que le village de Kerludu, et au-delà il n'y a qu'un sentier où, quand on est plusieurs, il faut marcher en file indienne.",
+   "note": "Intégré au candidat « Une route à la pioche et à la dynamite jusqu'au Vorlen ».",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0040",
+   "page": "22-23",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-van"
+    }
+   ],
+   "text": "Tout le terrain étant loti jusqu'à la côte, Jean Kerloc'h demande d'abord l'accord des propriétaires. Tous acceptent, à la seule condition de reconstruire ensuite les murs de clôture qu'il faudra démolir pour élargir la route au départ de Kerludu. Il demande ensuite à tous les marins fréquentant le port du Vorlen de donner un coup de main : à part un ou deux, les marins-pêcheurs, ceux de la marchande et même les propriétaires de terrains répondent présents, et ce pendant deux hivers de suite. Certains n'ont pas hésité à faire sept kilomètres à pied, pelles et pioches sur l'épaule, comme Paern Yvon, de Quillivic, et ses frères.",
+   "note": "Intégré au candidat « Une route à la pioche et à la dynamite jusqu'au Vorlen ».",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0041",
+   "page": "23",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-van"
+    }
+   ],
+   "text": "Les cent premiers mètres de la route du Vorlen sont vite faits. À Toul Fanch, l'endroit où la route surplombe à pic une grève de galets d'au moins trente mètres, la pioche ne mord presque pas dans la roche très dure. Après un mois de surplace, on décide d'aller voir Eugène, le maire, qui accepte de signer quelques bons de dynamite. Il faut aller la chercher à Poullan chez Henri Deuffic, de Kerléadin, le dynamiteur du village. Au début, le trou n'est pas assez profond et la poudre insuffisante ; au bout du troisième voyage à Poullan et de la troisième charge, en forçant un peu la dose, l'arête rocheuse est enfin franchie. Mais l'hiver était passé pendant ce temps.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0042",
+   "page": "23",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-van"
+    }
+   ],
+   "text": "Pendant le second hiver, on attaque la partie facile, de Toul Fanch jusqu'au treuil qui sert à hisser les canots, avec un talus de protection côté sud car, dans le virage, les rochers et la mer sont trente mètres en contrebas. Jean Kerloc'h rapporte qu'on raconte dans le pays qu'un ancien marin avait parié de sauter dans ce précipice et s'en était bien sorti, à part ses sabots de bois qui s'étaient fendus. La route est élargie au maximum, pour faciliter les demi-tours et dégager un parking, avec un bon remblai de protection.",
+   "note": "Le pari du marin est une histoire racontée « dans le pays », sans nom ni date.",
+   "flag": "tradition",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0043",
+   "page": "23-24",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-van"
+    }
+   ],
+   "text": "Au printemps 1956, on a enfin accès au port du Vorlen et Jean Kerloc'h remet la « médaille des crabes » aux 61 marins qui l'ont aidé à construire la route. La première voiture à y descendre est celle de M. Guibourg, dentiste à Audierne, qui ne marche qu'avec deux cannes. À l'été 1956, les fourgons des mareyeurs viennent aussi bien prendre la pêche que livrer des caisses d'appât aux grands langoustiers. Les noms des volontaires, village par village (dont Quillivic, Trouguer, Trouzent, Plogoff et la baie des Trépassés), et ceux des propriétaires riverains de Kerhuet, Kerloch, Kerludu, Kertanguy et Trouguer, qui ont cédé leurs terres gratuitement, sont inscrits sur un « tableau d'honneur ».",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0044",
+   "page": "24",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-van"
+    }
+   ],
+   "text": "La route du Vorlen sert aussi une nuit à l'équipage de Jean Kerloc'h, aux gendarmes d'Audierne et aux pompiers de Pont-Croix, pour aller chercher un touriste tombé de la falaise et qu'on ne peut récupérer par la côte. Jean Kerloc'h a des mots durs avec les gendarmes qui lui braquent leurs projecteurs dans les yeux alors qu'il manœuvre sur une zone difficile ; ils s'expliquent calmement ensuite. Huit heures après sa chute, le touriste arrive à l'hôpital de Douarnenez et peut être sauvé.",
+   "note": "Année non précisée (après l'ouverture de la route, 1956).",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0045",
+   "page": "24",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-van"
+    }
+   ],
+   "text": "La route du Vorlen, très pentue, était souvent ravinée ; on avait sur place les matériaux pour la réparer, avec l'autorisation des propriétaires de prendre tout ce dont on avait besoin. Elle a ensuite été empierrée et goudronnée en bonne partie, de même que celle du port de Brézellec.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0046",
+   "page": "24-25",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-van"
+    }
+   ],
+   "text": "Le parking du Vorlen a posé de gros problèmes dès le début. On y pêchait alors beaucoup d'araignées de mer depuis la côte avec des balancines : jantes de roues de vélo ou autres cercles en ferraille garnis d'un filet et d'un appât. Des gens venaient de Pont-Croix, de Douarnenez, de Quimper et d'ailleurs, avec leur voiture, qu'ils garaient au plus près de la mer, souvent pour la journée. Les professionnels, arrivés les premiers, se retrouvaient coincés au fond du parking. On cherchait le propriétaire du véhicule immatriculé tel numéro pour qu'il le déplace, mais personne ne bougeait, la voiture citée n'appartenant à personne ! On demandait alors aux gens présents de transporter à bras la voiture gênante, ce qui ne se passait pas toujours à l'amiable, malgré une plaque « Réservé aux usagers du port ». En 1967, la commune a profité de la présence des engins de remembrement pour agrandir le parking, puis a empierré et goudronné une partie de la route.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0047",
+   "page": "25-26",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Le tableau d'honneur de la route du Vorlen recense les volontaires de plus de vingt villages et hameaux : Kergleguer, Kerhermen, Kerhuet, Keriolet, Kerleo, Kerléodin, Kerloch, Kerninon, la Croix Kerninon, Kernot, Kerogel, Kerven, Kervizinic, Meil Kernot, la baie des Trépassés, Lescléden, Plogoff, Quillivic, le Tromp, Trouguer et Trouzent.",
+   "note": "Liste nominative de personnes non reproduite ici ; seuls les noms de villages sont retenus.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0048",
+   "page": "27",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "camaret-tour-vauban"
+    },
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Les grands langoustiers de Cléden, commandés par des patrons du pays, portaient des noms comme Bretagne, Talisman, Saint-They, Sainte-Thérèse, Union des marins, Étoile du matin, Santez Anna ou La Pérouse. Construits à Douarnenez, à Audierne et surtout à Camaret, ces bateaux à viviers demandaient une technique spéciale ; les chantiers camarétois étaient les plus cotés. À cause du vivier, ils coûtaient chacun aussi cher qu'une petite maison : leur double coque exigeait le bois nécessaire et deux fois plus de temps. Chacun de ces cotres jaugeait de 15 à 25 tonneaux et était armé de six hommes entre les années 1920 et 1960, parfois cinq et un mousse formé à la pêche côtière. Plus tard est venu le Michel-Maryvonne, un langoustier plus gros et plus puissant.",
+   "note": "Le Saint-They porte le nom du saint de la chapelle de la pointe du Van (fiche pointe-du-van) : lien de nom seulement, le livre ne dit rien de plus.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0049",
+   "page": "28",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "En général, pour ne pas dire toujours, ces langoustiers étaient gréés en sloop : ce gréement les rendait plus manœuvrants, ce qui était indispensable vu le nombre d'orins qu'ils avaient à relever. Le foc, amuré en bout-dehors, et la trinquette, voile d'étai amurée à l'étrave, facilitaient l'abattée. Selon Jean Kerloc'h, on n'a jamais vu chavirer un bateau comme ceux-là, qui n'avaient pas de châteaux sur le pont. Les sloops ont aujourd'hui disparu, remplacés par des vedettes plus rapides, et l'on ne trouverait plus un marin pour coudre à la main leurs grosses voiles.",
+   "note": "Étaye la mention du sloop langoustier Cap-Sizun sur la fiche audierne. L'affirmation « on n'a jamais vu chavirer » est celle de l'auteur.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0050",
+   "page": "28-29",
+   "dests": [
+    {
+     "kind": "finistere"
+    }
+   ],
+   "text": "Le vivier était comme un bateau dans le bateau. Dans la coque, des regards ovales laissaient l'eau se renouveler en permanence, essentiel pour conserver les crustacés ; certains bateaux ayant des trous ronds, moins efficaces, ont eu de la mortalité. Au pied du mât, le « sabot » encastré dans la quille contenait toujours une pièce de monnaie porte-bonheur. Au-dessus du vivier, la cale servait à ranger les casiers (par filières de 15 à 20) et à stocker l'appât, du grondin salé conservé dans des barriques récupérées des sardiniers. Plus la coque était haute sur l'eau, plus on pouvait loger de casiers : deux centimètres pouvaient suffire à ajouter une rangée, et les bateaux camarétois, plus hauts, étaient préférés à ceux de Douarnenez.",
+   "note": "La pièce porte-bonheur est une coutume rapportée par l'auteur. Détail du franc-bord intégré au candidat « Un langoustier valait une petite maison ».",
+   "flag": "tradition",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0051",
+   "page": "29-30",
+   "dests": [
+    {
+     "kind": "finistere"
+    }
+   ],
+   "text": "À bord, le poste-avant servait de réserve et de cuisine : pommes de terre, foyer et bois, cambuse (réserve de vin), café, sucre, poivre et sel ; on y rangeait aussi voiles, drisses, casiers de rechange, fanaux, pétrole, graisse de bœuf pour la ligne de sonde, appareil indispensable puisqu'on ne mouillait que sur un fond de roche. Le poste d'équipage, à l'arrière, servait de couchage et de salle à manger, avec deux couchettes bout à bout. Le patron logeait seul, couchette tribord avant, à cause des cartes, des instruments, de la pharmacie et des fusées. Contre la cloison de la table, il y avait le baromètre, le calendrier, l'Almanach du marin breton et les bouteilles d'huile et de vinaigre. Avec le moteur, on a dû supprimer la cloison et la table s'est retrouvée à cheval sur le moteur.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0052",
+   "page": "30-31",
+   "dests": [
+    {
+     "kind": "finistere"
+    }
+   ],
+   "text": "Avant la saison, le bateau était « mis en armement » : on lui posait ses poulies, drisses et voiles, on lavait la coque à grande eau et on la peignait à l'extérieur, puis on brossait le vivier. On y faisait aussi un feu de copeaux, de paille ou de fougères pour faire crever le goémon et les parasites, sans mettre le feu au bateau. Il fallait enfin bien arroser le pont pour détendre le bois et boucher les craquelures, sinon l'eau coulait au-dessus des couchettes.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0053",
+   "page": "31",
+   "dests": [
+    {
+     "kind": "finistere"
+    }
+   ],
+   "text": "Ces voiliers n'étaient pas prévus pour recevoir un moteur et une hélice. À l'époque, les moteurs n'étaient pas miniaturisés : un moteur de 25 chevaux avait la corpulence d'un moteur de 400 chevaux d'aujourd'hui. Il a fallu percer l'étambot (partie arrière de la quille) pour l'arbre porte-hélice, parfois en ajoutant un second étambot prévu pour être percé. Le moteur permettait de pêcher par vents contraires comme par temps calme, impossible à la voile à cause des forts courants des parages d'Armen, et d'entrer et sortir plus facilement des ports. Il a aussi fallu trouver où arrimer le carburant : des bidons de 50 litres sur le pont, car le bastingage était trop bas pour retenir des bidons de 200 litres.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0054",
+   "page": "32",
+   "dests": [
+    {
+     "kind": "finistere"
+    }
+   ],
+   "text": "La vie à bord, c'était surtout le travail : six à huit jours en mer pendant la morte-eau, sans beaucoup de sommeil, avec toujours quelqu'un de quart et les casiers mouillés dès qu'on trouvait un bon fond, même à trois heures du matin. Faute de frigo, on ne pouvait envoyer qu'un repas de viande fraîche, deux au maximum ; pour le reste, on prévoyait son morceau de kig sall (lard salé), comme chacun élevait un cochon. Le marin-paysan appréciait aussi le poisson frais : le ragot de vieille (groac'h) ou ragoût de vieille, poisson dont on prenait trois ou quatre livres pour avoir du « poisson à manger à la cuiller », sans arêtes. Une langouste qui avait passé huit jours dans la saumure pouvait, après deux à six heures dans l'eau de mer, servir de repas, cuite sur des pommes de terre en robe.",
+   "note": "« Groac'h » : mot donné par le livre pour la vieille (poisson) ; sens « vieille femme » non repris ici.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0055",
+   "page": "32-33",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Pour les langoustiers partis au large, la nourriture principale, pour ne pas dire unique, était le pain, qu'on devait commander au boulanger au moins un jour avant l'appareillage, car la morte-eau commençait pour tout le monde le même jour. À Audierne, où 30 à 40 bateaux s'apprêtaient à sortir pour sept ou huit jours de mer avec un équipage de six hommes par bateau, cela représentait une énorme quantité de gros pains ronds de 4 à 5 kilos. Le pain « marin » avait la même pâte que celui des « terriens », mais restait vingt minutes de plus au four, porte grande ouverte, pour bien se dessécher : on avait ainsi du pain bien kraz, léger. Lors de marées de quinze jours à trois semaines, comme pour le thon, la mie prenait des teintes jaunâtres, bleues, voire noires ; trempé dans le café, il n'y paraissait plus, mais on avait hâte de manger une tranche de pain frais beurrée.",
+   "note": "« Kraz » : traduction non donnée par le livre (sec, croustillant, d'après le contexte).",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0056",
+   "page": "33",
+   "dests": [
+    {
+     "kind": "finistere"
+    }
+   ],
+   "text": "Pour se désaltérer, on embarquait de l'eau dans des bidons posés sur le pont, qui avaient contenu de l'essence et gardaient un arrière-goût ; exposée au soleil, l'eau n'était pas agréable à boire. En fin de morte-eau, s'il en restait, on avait le droit de se raser aux approches du port. On embarquait une ou deux caisses de vin, dont on gardait un peu pour « marquer le cent » : dès que la centième langouste de la journée était à bord, on disait au cuisinier de déboucher une bouteille. L'auteur, qui a toujours fait la popote, était responsable de la cambuse. Jean Kerloc'h a vu des bateaux mettre deux jours pour venir de Douarnenez au Vorlen, faute de vent.",
+   "note": "Usage de bord rapporté par l'auteur, pas un fait daté.",
+   "flag": "tradition",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0057",
+   "page": "34",
+   "dests": [
+    {
+     "kind": "finistere"
+    }
+   ],
+   "text": "Pendant la guerre, chacun se débrouillait pour ses vivres : même avec des tickets de rationnement, on ne trouvait pas toujours ce qu'il fallait. Chacun fournissait son beurre à tartiner ; le beurre de cuisine, 50 grammes par ticket, ne durait pas. Les « patates-tickets », noires et abîmées par le transport, étaient surnommées « patates-cochons ». Pour les légumes, un paysan livrait à peu près ce dont on avait besoin.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0058",
+   "page": "34",
+   "dests": [
+    {
+     "kind": "finistere"
+    }
+   ],
+   "text": "À bord, la cuisson était un vrai problème : pas de bouteille de gaz, on brûlait du bois, à défaut de charbon, rarement sec. À fond de cale, sans cheminée ni tirage, le bois brûlait mal et fumait beaucoup ; la fumée obligeait à abandonner la place et à garder l'écoutille ouverte, quand une vague n'embarquait pas un paquet de mer qui éteignait feu et sauce. Quand le bateau virait de bord, la marmite pouvait se renverser. Jean Kerloc'h dit avoir parfois renoncé à allumer le feu et distribué une boîte de conserve pour un casse-croûte à la place du repas.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0059",
+   "page": "35",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "text": "Par beau temps en petite morte-eau, on ne perdait pas de temps pour le repas de midi : un casse-croûte, avec promesse de se rattraper le soir. Si l'affaire se passait pas trop loin, on venait mouiller à l'île de Sein pour manger tranquillement ; les touristes enviaient ces marins qui mangeaient sur le pont. Quand on finissait vers dix heures du soir, on était parfois si fatigué qu'une soupe Royco suffisait. Les jours de mauvais temps, on mangeait sur la table du poste d'équipage : la marmite était posée au milieu et chacun se servait dans sa gamelle, faute d'assiette à bord, car la soupe ou la sauce aurait passé par-dessus le bord ; on mangeait toujours la gamelle sur les genoux.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0060",
+   "page": "37",
+   "dests": [
+    {
+     "kind": "finistere"
+    }
+   ],
+   "text": "Les marins de Cléden pratiquaient la pêche au large et la pêche côtière. Les grands langoustiers partaient pour des marées de six à huit jours, le temps d'une morte-eau, voire de quinze jours à trois semaines vers Belle-Île, Roche Bonne, les côtes anglaises ou la Manche ; le Michel-Maryvonne allait même jusqu'au Portugal. Le marin-paysan de Cléden avait toujours l'œil sur l'Almanach du marin breton ou sur le ciel, qui lui indiquait le moment de la morte-eau, favorable à la pêche : chaque quartier de lune correspond à la morte-eau, période où le courant est moins fort ; les vives-eaux, au contraire, ont lieu à chaque pleine et nouvelle lune. Les côtiers de taille moyenne fréquentaient surtout les parages de Tévennec, tous les jours en été.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0061",
+   "page": "38",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "baie-des-trepasses"
+    }
+   ],
+   "text": "Les petits bateaux fréquentaient toute la côte du raz de Sein, depuis la pointe du Van, jusqu'à Goulien et rentraient tous les jours. Jean Kerloc'h n'allait pas loin car il devait fournir avant midi les deux hôtels de la baie des Trépassés. Par vent favorable, on se déplaçait à la voile, mais le plus souvent à la rame, à deux rameurs qui devaient avoir une entente parfaite pour fournir le même effort. Quand l'équipage comptait quatre hommes, ce qui était le cas en général, trois plus un mousse, il en restait un disponible pour préparer l'appât, qu'il fallait couper et enfiler sur la ficelle munie d'un bout de bois d'une dizaine de centimètres, gros comme un crayon.",
+   "note": "Époque non précisée ; la fiche baie-des-trepasses cite déjà les deux hôtels.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0062",
+   "page": "38",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-tevennec"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-ar-men"
+    }
+   ],
+   "text": "Les langoustiers de Cléden commençaient leur morte-eau, par noroît, à l'ouest de Tévennec, à mesure de la baisse du coefficient, puis faisaient des ronds à l'ouest d'Armen, parfois en vue de la bouée dite « Tonton Nounn » et du fameux Poul-mon-Jacques, une crête de rochers entourée de sable, pas facile à trouver sauf par temps très clair. Plus au sud, vers Merven, Armen, Ar Veret Nevez, il y avait davantage de rochers ; vers l'ouest, les Coquilles Brisées, où les langoustes étaient plus petites et plus claires. On y pêchait parfois des poissons aux couleurs vives, jaunes ou rouges, appelés « poissons corail ».",
+   "note": "Noms de fonds de pêche donnés sans localisation précise ; Ar Men (Armen) désigne ici les parages du phare.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0063",
+   "page": "39",
+   "dests": [
+    {
+     "kind": "finistere"
+    }
+   ],
+   "text": "En 1941, Jean Kerloc'h part en mer avec « Paern Lom », son parrain Guillaume, sur le Santez Anna ar Palud, un des plus grands langoustiers, construit en 1932 à Camaret mais sans moteur. Pendant la guerre, les textiles sont contingentés : il fallait des bons et des sous pour trouver des filets. Ils partent pêcher des pironneaux, de petites dorades, à l'île de Sein, mais la pêche est médiocre et au bout de trois jours la pêche est nulle : ni langouste ni crabe ne veulent du pironneau salé. Ils vont chercher grondins et chinchards à Concarneau et continuent vers Belle-Île, où ils pêchent près de la côte, parfois à 50 mètres, et ramènent langoustes et homards, juste de quoi payer les frais. Ils reviennent parce que c'était trop loin et que ceux restés sur Armen avaient fait bonne pêche.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0064",
+   "page": "39-40",
+   "dests": [
+    {
+     "kind": "finistere"
+    }
+   ],
+   "text": "L'année suivante, Jean Kerloc'h retourne à Belle-Île, sur le Général de Castelnau, avec Laurent Carval, de Kerherneau, et Paul Vichon, de Lescoff. Ils poussent jusqu'au plateau de Roche Bonne, où un coup de vent de nord-est leur casse l'étai d'étrave. Il y a risque de démâter. Le patron reste à la barre tout le long de la route, en diminuant la toile, car il ne veut pas se faire remplacer, craignant une fausse manœuvre dans le mauvais temps. En ce temps-là, il n'y avait ni radio ni fusée pour signaler un besoin de secours : c'était interdit pendant la guerre, les Allemands craignant qu'on puisse s'en servir pour donner un rendez-vous aux Anglais. Ils parviennent à entrer au Palais, à Belle-Île, trouvent un forgeron et attendent la fin des réparations : trois jours perdus, beaucoup sur une morte-eau. Quand on restait quinze jours sans avoir prévenu, les familles commençaient à s'inquiéter.",
+   "note": "Année déduite (« l'année suivante » après 1941, soit 1942) ; Roche Bonne : plateau au large de Belle-Île.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0065",
+   "page": "40",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Certains Audiernais, ou plutôt Plouhinécois (car si les bateaux étaient immatriculés à Audierne, les marins habitant à Audierne étaient peu nombreux), allaient pêcher à Belle-Île pendant quinze jours ou plus, mais prévenaient avant de partir. Ils emportaient leurs filets pour pêcher l'appât et, pendant la guerre, les tickets nécessaires au ravitaillement. L'avantage : on pouvait y travailler tous les jours, même pendant les vives-eaux, ce qui n'était pas possible vers Sein et moins encore sur Armen ; il y avait aussi moins de fond, de houle et de courant. On allait là-bas sans carte, avec l'Almanach du marin breton qui donne la route des feux, chaque phare ayant son code. Au retour, on s'arrêtait à Concarneau pour trouver de l'appât, puis on venait mouiller sur la côte à Feunteun Aod an Vorlen, quand le temps le permettait.",
+   "note": "Déjà dans csz-2014 (csz-i0009) pour les marins plouhinécois des bateaux immatriculés à Audierne.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0066",
+   "page": "40-41",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-pierres-noires"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-stiff"
+    }
+   ],
+   "text": "Après la guerre, les lieux de pêche ont changé : les bateaux étant équipés de moteurs, de treuils et d'orins en nylon, on est allé vers les Pierres Noires, à l'entrée du goulet de Brest, puis sur Ouessant, où l'on n'allait pas avant à cause du courant, de la profondeur et des croches (fonds accrocheurs). Restait le problème des cargos qui coupaient les orins : le « rail » n'existait pas et les cargos passaient au ras de la côte. Bien des casiers y sont restés. Le jour, on restait sur les casiers « en pêche » pour protéger les orins en faisant changer de route aux cargos ; la nuit, on préférait venir au mouillage à Lampaul ou au Stiff, de peur d'être envoyés par le fond par ces « mastodontes » de plus en plus puissants.",
+   "note": "« Rail » : dispositif de séparation du trafic au large d'Ouessant, mot non expliqué par le livre.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0067",
+   "page": "41",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "camaret-tour-vauban"
+    }
+   ],
+   "text": "Les langoustiers de Camaret descendaient vers le Portugal, puis ce fut la Manche : les côtes anglaises, Saint-Ives ou Land's End, où l'on travaillait à l'intérieur de la limite des trois milles nautiques, en général dans la nuit de samedi à dimanche. Les garde-côtes anglais faisaient la « semaine anglaise » : ils ne travaillaient pas le samedi. Les langoustiers pêchaient donc le samedi, de nuit, tous feux éteints pour ne pas être repérés. Jean Kerloc'h souligne que ce n'était pas toujours commode : en remontant les casiers à bord, on entendait homards et langoustes taper de la queue, mais il fallait les prendre à la main, à l'aveuglette.",
+   "note": "Le texte attribue la pratique aux « Camarétois » avec un « nous » ambigu ; pratique en limite de légalité, racontée sans date ni nom de bateau.",
+   "flag": "doute",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0068",
+   "page": "41",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Parmi les marins du Cap, il y avait aussi des long-courriers. Selon Jean Kerloc'h, Pierre Kersaudy, de Kerlaouen, a fait presque toute sa carrière à Douarnenez sur les maquereautiers fréquentant le large de l'Irlande, puis, de mai à octobre-novembre, les Açores à la recherche du thon. Roger Lebeul, de Kermeur, pêchait lui la langouste de Mauritanie, et même celle du Brésil avec le Got, où il lui est arrivé d'en pêcher 7 000 dans la journée, jusqu'à 70 dans le même casier. Les casiers étaient deux fois plus grands que ceux du Cap, les langoustes trois fois plus petites : 300 grammes. En Mauritanie, il lui est arrivé de pêcher quinze tonnes dans le même coup de chalut et de rentrer à Douarnenez avec douze tonnes dans le vivier et quinze tonnes congelées.",
+   "note": "Chiffres rapportés par l'auteur à propos d'un autre marin, sans date : à ne pas reprendre comme des faits.",
+   "flag": "doute",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0501",
+   "page": "42",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    },
+    {
+     "kind": "lieu",
+     "name": "Plateau d'Armen",
+     "commune": "au large de l'île de Sein"
+    }
+   ],
+   "text": "L'orin est le cordage qui relie les flotteurs aux casiers et sert à les remonter. Selon Jean Kerloc'h, c'était du sisal ou de la pite de 12 à 14 mm, long de 60 brasses (environ 100 m), prolongé si besoin d'un orin plus fin ; il portait trois ou quatre flotteurs en liège ou boules de verre. Sur l'Armen, où les fonds atteignent 120 m, on ajoutait une rallonge. Chaque orin portait trois casiers, soit en moyenne 18 orins par bateau.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0502",
+   "page": "42-43",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-tevennec"
+    },
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Fin 1948, à Tévennec, l'équipage de l'Union des marins met à l'eau une palangre de 300 hameçons à congres. Au moment de la jeter, un gros hameçon s'enfonce dans le pouce de Jean Kerloc'h et le traverse. Un marin comprend vite le danger, coupe l'avançon et le patron ne ralentit pas la manœuvre : deux minutes pour se libérer. L'hameçon est ensuite extrait à la lame de rasoir, avec un peu d'eau de cologne en guise de désinfectant. Les compagnons ont trouvé l'opérateur un peu pâle.",
+   "note": "Récit personnel de l'auteur ; l'Union des marins est décrite p.66.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0503",
+   "page": "43-44",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Autrefois, les petits cultivateurs et ceux qui ne pêchaient qu'en hiver fabriquaient leurs casiers eux-mêmes les jours de mauvais temps. On achetait des feuillards de châtaignier venus du Massif central ou des Pyrénées chez le marchand d'articles de pêche. Certains ont préféré des tiges d'ajonc, moins chères car le Cap comptait beaucoup de landes (on étêtait la lande broyée pour eux) ; l'aubépine noire se colorait trop clair, et c'est l'orme, solide, résistant à l'eau et facile à cercler, qui s'est imposé. Les goulots, petits cercles fragiles, demandaient une demi-journée chacun. Avec des pointes galvanisées, un casier pouvait durer deux ans et plus. Aujourd'hui les casiers sont en plastique moulé d'une pièce.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0504",
+   "page": "43-44",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Les marins évitaient les bois et les cailloux de lestage de couleur brun clair : la langouste, disaient-ils, se méfie de cette teinte qui lui rappelle la pieuvre, son ennemi numéro un. Pour lester leurs casiers, ils allaient à pied jusqu'au Loc'h chercher des galets bleus, douze environ dans un sac de jute, et faisaient des encoches dans les cailloux pour que la ficelle ne soit pas coupée par le frottement sur le fond.",
+   "note": "Croyance de pêcheurs rapportée par l'auteur (« conseil des anciens »).",
+   "flag": "tradition",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0505",
+   "page": "44-45",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Les casiers ont changé de forme : d'abord en bol renversé avec un goulot et deux appâts, puis cylindriques avec une entrée à chaque bout, enfin les casiers-cages dits camarétois (de Camaret), à fond plat et demi-cylindriques, qui tiennent mieux sur le fond par houle ou courant fort. Les goulots en plastique et le fil de nylon ont ensuite simplifié le travail ; le fil de chanvre, le sisal et la pite exigeaient un bain de cachou ou de sulfate de cuivre contre la pourriture.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0506",
+   "page": "45-46",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    },
+    {
+     "kind": "lieu",
+     "name": "Plateau d'Armen",
+     "commune": "au large de l'île de Sein"
+    }
+   ],
+   "text": "Quand les casiers dérivaient, on partait les chercher à l'aviron avec l'annexe, souvent vers le sud avec le jusant ; on mettait un « but » (balise) avec pavillon sur ceux qu'on ne pouvait décrocher. Il arrivait que les casiers fugueurs ramènent plus de langoustes que ceux bien mouillés. Au sud-ouest d'Armen, certains fonds sont couverts de coquillages morts où ils s'accrochaient.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0507",
+   "page": "46",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    },
+    {
+     "kind": "finistere"
+    }
+   ],
+   "text": "Pour récupérer le matériel perdu (orin coupé par l'hélice d'un cargo ou d'un chalutier, croches dans les roches ou les épaves, surtout à Ouessant), les marins ont mis au point le « scoubidou » : une barre de ferraille de plus d'un mètre, encochée tous les dix centimètres, précédée de deux à trois mètres de chaîne et traînée au bout d'un orin de 16 mm. On pouvait ainsi parfois remonter des filières entières ; en perdre une de 10 ou 12 casiers était une grosse perte.",
+   "note": "Le mot « scoubidou » est celui du livre ; objet décrit comme une sorte de grappin.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0508",
+   "page": "46-47",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "À ses débuts, un langoustier de Cléden mouillait 40 à 60 casiers. Puis un bateau en a ajouté 10, puis 20, les autres ont suivi, et avec les moteurs et les poulies, on a remonté des casiers de 80 m de fond : le nombre a été multiplié, parfois par dix. Selon Jean Kerloc'h, ce « progrès » a fait la fortune de certains patrons, mais surtout des mareyeurs, et a contribué à la diminution des ressources.",
+   "note": "Avis de l'auteur sur la raréfaction de la langouste.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0509",
+   "page": "47",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Quand Jean Kerloc'h commence à pêcher en 1932, un équipage de quatre hommes mouillait 16 casiers à langoustes pour la saison qui suivait le pardon de Saint-They ; trente ans plus tard, avec le Breiz Izel, il en embarque 110 pour trois hommes, plus les filets en trémail et les filets à raies.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0510",
+   "page": "47",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-van"
+    },
+    {
+     "kind": "lieu",
+     "name": "Basse Jaune",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Dans les années cinquante, Jean Kerloc'h, embarqué avec Henri Guilcher sur le Michel Nobletz, voyait avec mauvaise humeur le gros langoustier Saint-They venir mouiller ses casiers de Tévennec à la Basse Jaune et à la pointe du Van : il y restait en fin de saison pour faire sa morte-eau et ramenait autant que les bateaux d'Armen ou d'Ouessant.",
+   "note": "Les « années cinquante » sont dites par le livre (« dans les années cinquante »).",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0511",
+   "page": "47",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-van"
+    },
+    {
+     "kind": "lieu",
+     "name": "Le Vorlen",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Le matériel des langoustiers n'était jamais laissé à bord l'hiver : il aurait été volé ou le cordage aurait pourri. Pendant la guerre, faute de camion, on déchargeait casiers et orins au Vorlen avant de conduire les bateaux à Douarnenez pour hiverner. Comme il n'y avait pas de route jusqu'au port, il fallait transborder le matériel des bateaux aux annexes, puis à la cale, et le porter à bras ou sur le dos jusqu'à la charrette en haut de la butte, avec l'aide de volontaires : au Vorlen, mouillage ouvert, il n'y avait pas lieu de flâner.",
+   "note": "Complète la fiche pointe-du-van (anecdote « Le port du Vorlen »).",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0512",
+   "page": "48",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    },
+    {
+     "kind": "lieu",
+     "name": "Le Vorlen",
+     "commune": "Cléden-Cap-Sizun"
+    },
+    {
+     "kind": "lieu",
+     "name": "Brézellec",
+     "commune": "Goulien"
+    }
+   ],
+   "text": "Avant les moteurs, les pêcheurs côtiers ne pouvaient aller chercher l'appât chez le mareyeur d'Audierne ou de Douarnenez à la rame ou à la voile ; il leur fallait la chance qu'un grand langoustier s'arrête au Vorlen ou à Brézellec après la morte-eau et qu'un homme d'équipage profite du voyage pour aller aux grands ports. On rapportait des têtes de maquereaux des usines, lavées à l'eau de mer puis salées en barriques ou lessiveuses, et enfilées deux par deux sur la ficelle dans le goulot du casier.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0513",
+   "page": "48-49",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Poullan",
+     "commune": "Poullan-sur-Mer"
+    }
+   ],
+   "text": "Après la guerre, en voiture, avec son voisin Roger, Jean Kerloc'h rentre de Douarnenez avec deux lessiveuses de têtes de maquereaux pleines de sang. Près de Poullan, ses deux fils, en congé de la marine marchande, les croisent et font un appel de phares. Le coup de frein trop brusque envoie le trop-plein de saumure sur tout le monde : les jeunes repartent en riant, la voiture sentait encore le poisson pourri quinze jours après.",
+   "note": "Anecdote familiale, sans lien direct avec une fiche.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0514",
+   "page": "49",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Les pinces d'araignées et de tourteaux, cuites sur la braise, étaient un repas très apprécié : il y en avait dans tous les foyers. L'auteur prévient avec humour qu'il ne faut pas les cuire dans une cheminée de salon, au risque d'empester l'air d'une odeur tenace de calcaire brûlé.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0515",
+   "page": "49-50",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-van"
+    },
+    {
+     "kind": "lieu",
+     "name": "Le Vorlen",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Pendant la guerre, les Allemands avaient priorité pour le poisson. Les langoustiers qui manquaient de grondin pour appâter faisaient route vers le Vorlen ou Brézellec : selon Jean Kerloc'h, on pouvait voir jusqu'à vingt grands langoustiers au mouillage au Vorlen, tous à la recherche d'appât pour la prochaine morte-eau. Il y avait là ceux de Cléden, de Plogoff, d'Audierne, de Plouhinec et les Camarétois qui travaillaient sur les casiers ; tout le long de la côte, il y avait des filets, et dès que l'un montait sa filière, un autre prenait sa place.",
+   "note": "Complète la fiche pointe-du-van (« Le port du Vorlen »).",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0516",
+   "page": "50",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Les poissons pêchés vivants (vieilles, labres, castrecs) étaient placés dans un sac de jute traîné derrière l'annexe, puis vidés dans « le puits », une cage en bois dans le goulot du vivier, où ils survivaient quatre à cinq jours si la mer n'était pas trop agitée. Les pêcheurs de Cléden qui connaissaient les « pouls » (courants, endroits très pêchants un peu au large) profitaient de l'étale de pleine mer pour poser un filet relevé à marée basse et ramenaient en un coup autant que les autres en quatre jours.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0517",
+   "page": "50-51",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Le chinchard attirait congres, roussettes et juliennes, qui volaient l'appât ; la vieille salée résistait bien aux chapardeurs. Parfois on mettait de la julienne fraîche, très bon appât pour la langouste, et même des cormorans pris dans les filets quand ils plongeaient servaient d'appât pour le homard.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0518",
+   "page": "51",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Concarneau",
+     "commune": "Concarneau"
+    },
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "On allait acheter de l'appât (grondin, julienne) aux palangriers et chalutiers de Douarnenez, Concarneau et Lorient, quitte à attendre jusqu'à huit jours à Concarneau. Certains refusaient d'en donner à crédit après avoir été trompés par des pêcheurs peu honnêtes qui promettaient de payer « après » : un « après » qui ne venait jamais.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0519",
+   "page": "52",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Avant la guerre, certains canots de Cléden avaient une cinquantaine de casiers presque tous destinés au homard. La pêche commençait souvent à la mi-avril, « après avoir entendu le chant du coucou », par crainte des coups de vent et des marées d'équinoxe. Si le mauvais temps menaçait, on posait les casiers là où il y avait plus de profondeur et moins de roches ; en début d'année, on les plaçait devant les grottes de la côte, au risque de tout perdre en cas de coup de vent soudain.",
+   "note": "Le repère du coucou est donné comme un usage de pêcheurs.",
+   "flag": "tradition",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0520",
+   "page": "52",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-van"
+    },
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "À Cléden, on commençait à pêcher la langouste après le pardon de Saint-They, le premier dimanche de juillet. Les canots faisaient en général une sortie par jour, deux à partir de la mi-juillet jusqu'à fin août, à un ou deux milles de la terre. Une partie des casiers ronds à homards était mise à terre et remplacée par les casiers longs à langoustes, longs d'environ 80 cm, avec deux entrées.",
+   "note": "Date du pardon confirmée p.74 (Santez Barba) et p.47. La fiche pointe-du-van ne dit pas que le pardon marquait l'ouverture de la saison de la langouste.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0521",
+   "page": "53",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Le Beuven",
+     "commune": "Cap Sizun (commune non précisée)"
+    }
+   ],
+   "text": "À la belle saison, on pêchait le pironneau (petite daurade) à la côte, appâté avec des araignées ou des tourteaux écrasés ; le pêcheur à pied, lui, écrasait des moules avec un galet toujours au même endroit. Jean Kerloc'h pense que les trous ronds creusés dans les roches, comme au Beuven, viennent de ces kilos de moules écrasées, car la roche n'est pas friable. L'automne était la saison du passage des lieus ; selon lui, pironneaux et lieus sont devenus rares à cause des dragueurs.",
+   "note": "Explication des trous dans la roche = hypothèse de l'auteur (« il y a sûrement eu »). Commune de « Beuven » non précisée.",
+   "flag": "doute",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0522",
+   "page": "54",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Les araignées arrivaient en mars et les tourteaux en juillet-août ; ces crustacés migrateurs sont plus clairs, plus propres que ceux de la côte mais moins fournis en chair. Les araignées étaient le plus souvent rejetées car peu chères et encombrantes ; les gros tourteaux étaient réservés à la « godaille » (part de poisson que l'équipage garde pour sa consommation). On coupait le nerf des pinces pour éviter les blessures : une langouste perdue valait plus de 25 araignées.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0523",
+   "page": "54-55",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "L'hiver, seul un équipage de cinq hommes (trois à bord, deux au port prêts à venir en renfort) pratiquait la pêche aux casiers à homards : trois hommes suffisent à mettre un canot à l'eau, il en faut au moins cinq pour le remonter sur la falaise. Les équipages levaient 20 à 30 casiers et prenaient souvent moins de 10 homards ; ils restaient parfois vingt jours sans pouvoir sortir à cause du mauvais temps.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0524",
+   "page": "55",
+   "dests": [
+    {
+     "kind": "finistere"
+    }
+   ],
+   "text": "Le homard est sédentaire : en grandissant, il change de carapace, et reste planqué sous une roche ou une épave tant que la nouvelle est molle. L'auteur compare cette période au « Ramadan des crustacés ». Un passage de homards dits « à pattes rouges », plus clairs, essentiellement des mâles, est observé chaque année vers mai.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0525",
+   "page": "55-56",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Fin septembre, quand la mer devenait dure, les pêcheurs côtiers tentaient un dernier coup de palangre pour prendre des congres : les canots s'arrangeaient à deux ou trois équipages, et les grands langoustiers envoyaient leurs annexes au Vorlen ou à Brézellec, faute de marchands de poisson dans les villages. La palangre pouvait faire des kilomètres de long, avec des avançons de 80 cm. On profitait d'un vent de nord-est et des premiers froids, saison de passage des congres blancs venus du large.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0526",
+   "page": "56",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Le congre était salé et séché pour passer l'hiver, indispensable pour le vendredi, jour maigre. Les voitures de mareyeurs ambulants ne couraient pas la campagne : on vendait donc le poisson d'avance, surtout quand il y avait des « journées » d'entraide (foin, blé, patates, betteraves) ou le « koué » (la grande lessive) dans les grandes fermes. On retirait l'arête centrale, on salait les morceaux une nuit, puis on les enfilait sur une corde pour les faire sécher ; conservés dans une caisse ou un panier garni de paille, ils tenaient tout l'hiver. L'auteur précise qu'on sale et sèche encore le congre, moins depuis le congélateur.",
+   "note": "« Koué » est donné par le livre comme la grande lessive.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0527",
+   "page": "57",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "À l'automne, quand le bateau désarmait, le marin faisait partie d'un groupe de senneurs. La senne, grand filet tournant très cher, appartenait à plusieurs marins, voire à des paysans plus riches qu'eux. La pêche à l'aiguillette se faisait par beau temps : une équipe de terre, avec un « directeur » qui avait à la fois le bon œil et la voix puissante, repérait le banc du haut de la falaise ; le canot encerclait le banc, puis les deux équipes tiraient ensemble leurs cordages quand le chef criait « Fermez ! ». Plusieurs canots de Cléden comme de Plogoff profitaient de l'aubaine. On pouvait prendre 10 000 à 12 000 poissons, qu'il fallait mettre en partie à terre.",
+   "note": "Lieu précis non nommé ; falaises de Cléden et Plogoff.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0528",
+   "page": "58",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Dès la pêche assurée, on envoyait un jeune homme annoncer la nouvelle dans tous les débits et épiceries de la commune ; en chemin, il prenait un litre de vin dans un bistrot de la route du haut, vers la pointe du Van, moyen le plus sûr d'ébruiter la nouvelle. Les gens venaient avec paniers, sacs ou char à bancs ; on prenait des centaines de poissons pour tout le village. La plus grande partie était salée dans des bassines ou des pots de grès, et chaque jeudi soir on dessalait le repas du vendredi.",
+   "note": "Pas de fiche précise : vie d'autrefois à Cléden.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0529",
+   "page": "58-59",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Certaines fermes avaient leur part dans les sennes et un marin professionnel remplaçait le paysan pour le coup de senne : le poisson était partagé moitié-moitié. Les marins-pêcheurs, pas assez riches pour acheter une part, recevaient des demi-parts pour le vendredi en échange de leur coup de main ; seuls les marins de la marchande ou de la Royale en congé pouvaient s'acheter une part entière.",
+   "note": "Illustre le monde des marins-paysans.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0530",
+   "page": "58",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "baie-des-trepasses"
+    },
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "La senne à mulets réunissait une vingtaine de filets mis bout à bout, tirés à la côte ; deux canots, qui avaient embarqué chacun dix à quinze filets, encerclaient le banc en s'aidant de la houle, et on doublait le barrage vers le fond car le mulet saute. Un fou de Bassan signalait les mulets. Jean Kerloc'h dit avoir entendu son père raconter qu'il avait vu, à la queue leu leu, seize charrettes remplies de mulets allant de la baie des Trépassés jusqu'à Audierne.",
+   "note": "Souvenir de seconde main (le père de l'auteur), non daté.",
+   "flag": "tradition",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0531",
+   "page": "59",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    },
+    {
+     "kind": "lieu",
+     "name": "Penmarc'h",
+     "commune": "Penmarc'h"
+    }
+   ],
+   "text": "En hiver, on s'est aperçu que les langoustes se concentraient au large de Penmarc'h, dans la vase, où l'on pouvait travailler même par fort coefficient. Les femelles étaient toutes grainées et on détruisait « mères et petits ». Quand l'administrateur de la marine a limité la capture des femelles grainées à un pourcentage, la règle a été contournée : on brossait les œufs avec une brosse à chiendent pour les faire tomber. Au début, quelques « Capistes » (pêcheurs du Cap) restaient armés l'hiver pour ces langoustes de Penmarc'h ; arrivés à la Gamelle (plateau rocheux au large d'Audierne) par grosse houle, on faisait demi-tour.",
+   "note": "La fiche audierne parle de la Gamelle mais pas de cette pêche d'hiver.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0532",
+   "page": "60",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-raz"
+    },
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    },
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Pour la pêche côtière, le homard ne se vendait qu'à Audierne : on y allait en char à bancs, par groupes de deux ou trois canots. En cas de mauvais temps signalé au sémaphore de la pointe du Raz, quand la boule noire était hissée, un patron se dévouait pour aller chercher son char à bancs à la maison pendant que les équipages mettaient les crustacés à terre et montaient les canots sur la falaise.",
+   "note": "Fiche pointe-du-raz : le sémaphore y est décrit, mais pas son rôle de signal pour les pêcheurs.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0533",
+   "page": "60",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    },
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Avant la guerre, les pêcheurs de Cléden allaient parfois vendre crabes et araignées à l'île de Sein, mais pas aux îliens : des bateaux à vivier des environs de Paimpol venaient charger à l'île ou à Bestré. Les jours de beau temps, on traversait le raz de Sein, ce qui n'était pas toujours facile : certains y ont laissé leur vie et leur bateau. Sur l'île, si le bateau paimpolais était là, on vendait les araignées par couples (une grosse pince manquante ne comptait que pour une demie) ; sinon on cherchait un mareyeur de l'île avec un vivier libre.",
+   "note": "La fiche ile-de-sein cite les pêcheurs paimpolais d'été (1880).",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0534",
+   "page": "60",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "text": "Après la vente à Sein, les marins du Cap achetaient les biscuits de survie appelés « Enez » (« île » en breton). Le boulanger de l'île, qui craignait de manquer de farine ou de bois de chauffage pendant les longues périodes de mauvais temps d'hiver, les fabriquait ; quand il faut chauffer le four avec du goémon, dit l'auteur, la cuisson du pain laisse à désirer. Durs, ces biscuits étaient très appréciés des enfants comme des grands, qui les trempaient dans leur café au lait. Pour rentrer, on attendait l'étale et on ramait sept kilomètres en chantant, sous l'effet du « vin béni » des « chapelles » de l'île.",
+   "note": "« Enez » : le livre écrit « les biscuits de survie Enez » ; sens (« île ») et nom de marque non précisés. « Chapelles » entre guillemets : probablement les débits de boisson (interprétation).",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0535",
+   "page": "60-61",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Lescoff",
+     "commune": "Plogoff"
+    },
+    {
+     "kind": "lieu",
+     "name": "Le Vorlen",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Pour vendre son homard et sa langouste, il fallait ensuite partir pour Lescoff, en Plogoff, où venait le mareyeur chercher la pêche. À l'époque, aucune route ne reliait le Vorlen à Lescoff, seulement un maigre sentier : on arrivait « trempé » de sueur, d'eau de mer et de sang de homard. Le mareyeur avait sa bascule, la pêche était pesée aussitôt et rangée dans des paniers humidifiés. Plus tard, quand Daniel Scoarnec, mareyeur, s'est installé à Plogoff, il a accepté de venir à la Ville d'Ys en Cléden : on évitait la montée de Roz Pic et le sentier caillouteux de l'Aloual.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0536",
+   "page": "61-62",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    },
+    {
+     "kind": "lieu",
+     "name": "Poulgoazec",
+     "commune": "Plouhinec"
+    }
+   ],
+   "text": "Quand les bateaux du large rentraient ensemble à Audierne, il fallait trouver une cale pour débarquer et un vivier pour la pêche. Si l'on s'échouait en morte-eau, c'était du côté de Poulgoazec : il fallait traverser le chenal dans l'eau et la vase, les crustacés sur le dos. Le mareyeur fournissait paniers et charrette à bras ; la vente se faisait au poids et la pêche remise dans son vivier, contre un bon que l'équipage échangeait le lendemain à la banque.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0537",
+   "page": "62-63",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Le partage du produit de la pêche au large se faisait ainsi : trois parts pour le bateau, une part par homme d'équipage et une demi-part pour le mousse. On prélevait aussi une somme pour le « rôle » (droits d'équipage, payés une fois l'an en mars-avril), plus ou moins selon la pêche, ce qui obligeait à avoir mis de l'argent de côté pour l'hiver.",
+   "note": "Chiffres et vocabulaire donnés par l'auteur ; à croiser avec d'autres sources avant usage.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0538",
+   "page": "65",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    },
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Avant la guerre, aucun patron pêcheur n'avait été à l'école maritime ni n'avait de brevet : ils étaient formés sur le tas, avec l'école communale et, comme professeur de navigation, l'Almanach du marin breton. Pour les côtes anglaises, Belle-Île ou Roche Bonne, l'almanach indiquait le nombre d'éclats des phares pour les reconnaître. Selon Jean Kerloc'h, aucun bateau n'a été perdu par erreur de navigation. Plus tard, il a fallu passer un brevet de patron ou de mécanicien à l'école de pêche d'Audierne ; l'auteur a passé le sien à 40 ans, quand il a eu une voiture pour s'y rendre.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0539",
+   "page": "65",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Le A.D.K. (n° 1019), langoustier d'avant-guerre, était censé porter un nom latin parce que les deux beaux-frères du patron étaient curés ; ce n'étaient en fait que des initiales (Alain Donnard, de Kernot). Sloop tiers-ponté construit à Camaret, il allait pêcher jusqu'en Angleterre, avant d'être vendu à Roscanvel.",
+   "note": "Initiales : le livre donne « Alain Donnard, de Kernot ».",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0540",
+   "page": "65",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Le Sainte-Anne la Palud, langoustier à vivier de Guillaume Cajean, de Keriolet, s'est un jour échoué sur la côte de Crozon ; son patron, surnommé Paern Lom, est resté à bord du bateau plein d'eau jusqu'à ce que la marée le laisse à sec, et a ainsi pu récupérer son portefeuille tombé à fond de cale à marée basse.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0541",
+   "page": "65-66",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    },
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Le Mère de l'espérance (Ar Vam Douille, « Mère lotte »), langoustier à vivier construit pour remplacer le précédent avec le même patron, était un bateau « pas de chance » : en avril 1930, il a écrasé Yvon Kerloc'h, de Trouzent, qui brossait la carène sur la cale à Douarnenez quand la béquille s'est rompue ; marié, deux enfants. En 1931, à l'île de Sein, une étincelle au démarrage du moteur a mis le feu à l'essence tombée dans la cale ; le bidon de 50 litres sur le pont a explosé et le bateau a brûlé, le patron Paern Lom (identifié par le contexte à Jean-Pierre Cajean) étant brûlé à la figure et à la jambe, mais sauvé par la cale encombrée de casiers. Basé à Sein, le bateau pêchait l'hiver chiens de mer, raies et lottes d'où son surnom.",
+   "note": "Paern Lom = Jean-Pierre Cajean déduit du contexte p.66 ; confirmé p.70 (« brûlé dans le port de l'île de Sein en 1931 »).",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0542",
+   "page": "66",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "baie-des-trepasses"
+    },
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "L'Union des marins (n° 1223 AU), langoustier à vivier, voilier pur construit en 1924 à L'Hôpital-Camfrout en même temps que le n° 1222 de Jean Le Coz, de Kerguidi, pour obtenir un meilleur prix ; on a tiré à la courte paille pour savoir qui aurait le 1 et qui le 2. Capitaine Jean-Corentin Goraguer, de Lescléden ; 15 tonneaux 85 ; moteur Bolinder de 20-25 chevaux en 1947 ; démoli à la baie des Trépassés en 1953.",
+   "note": "Premier lieu : fiche baie-des-trepasses (démolition sur la plage).",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0543",
+   "page": "66",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-tevennec"
+    },
+    {
+     "kind": "lieu",
+     "name": "Brézellec",
+     "commune": "Goulien"
+    }
+   ],
+   "text": "Le Notre-Dame de bon voyage (n° 1402 AU), langoustier à vivier construit à Camaret en 1927 (10 tonneaux 68, moteur Bernard de 25 chevaux), pêchait la langouste aux abords de Tévennec et à l'ouverture de la baie de Douarnenez et rentrait tous les soirs à Brézellec. Patron Henri Perherin ; copropriétaires Jean Le Gal et Henri Kerloc'h.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0544",
+   "page": "66-67",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-van"
+    },
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "text": "Le Saint-They (n° 1468), langoustier à vivier de 17 tonneaux 44 construit à Camaret en 1928, avait un moteur Castelnau de 25 chevaux à essence et un moteur Vandeuvre de 17 chevaux pour le treuil à casiers ; il consommait beaucoup d'essence mais était bien équipé en voiles. Premier patron Jean-Guillaume Normant, de Keriolet, devenu maître de phare à Sein, remplacé par son cousin et voisin Guillaume Normant jusqu'à la retraite en 1951. En 1951, arrivé de nuit à Poul mon Jacques, il prend 175 langoustes avec 120 casiers dès la première levée, puis plus de 700 en quatre jours : le vivier est plein à ras bord et l'équipage rentre plus tôt que prévu.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0545",
+   "page": "67",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-van"
+    },
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "text": "En septembre 1946, lors d'une tempête, le Saint-They, au mouillage sous le phare de Sein, doit se dégager en laissant ses deux chaînes. Le vent ayant tourné, il fait route vers Douarnenez, assailli par les paquets de mer. Au large de la pointe du Van, on s'aperçoit en pleine tourmente qu'il manque un homme à bord : « Priol est parti avec la mer ! » Mais une voix sort du goulot du vivier : « Je suis ici ! » Au grand soulagement de l'équipage, on tire le pauvre homme de sa position précaire.",
+   "note": "Récit rapporté par Jean Kerloc'h, daté de septembre 1946.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0546",
+   "page": "67",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-tevennec"
+    },
+    {
+     "kind": "lieu",
+     "name": "Le Vorlen",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "L'Étoile du matin (n° 1549 AU), langoustier à vivier de 15 tonneaux 71 construit au chantier Le Gal au Port-Rhu en 1929, gréé en sloop avec moteur Bolinder, avait pour patron Clet Kerloc'h, de Meil Kernot ; il a pêché pendant 22 ans. Son bordé n'était pas cloué aux membrures : on s'en est aperçu à la démolition. Pris par un coup de vent de nord-ouest dans le raz de Sein, voiles arrachées, il a dû recourir au canot de sauvetage l'Aimable Anna pour rentrer à Audierne. En 1943, alors qu'il pêche au nord-ouest de Tévennec, deux avions allemands attaquent une forteresse volante qui riposte et abat l'un d'eux ; l'équipage de l'Étoile du matin sauve l'aviateur et le ramène au Vorlen puis au bourg. En échange, il obtient le rapatriement de deux prisonniers de guerre français, Hervé Kersaudy, de Kerhermen, et Jean Coquet, du bourg.",
+   "note": "Récit de l'auteur non recoupé ; à vérifier (archives de 1943, audition du pilote). Premier engagement aérien cité.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0547",
+   "page": "67-68",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-tevennec"
+    }
+   ],
+   "text": "Le Zéphir (n° 1550 AU), sloop de 16 tonneaux 80 construit et acheté à Camaret en 1929, pêchait le homard en début d'année puis la langouste jusqu'à fin septembre, avant d'hiverner à Douarnenez. Patron Jean-Marie Chever, de Pont Loch'ou, seul propriétaire à partir de 1931. En juin 1931, l'équipage compte cinq hommes avec trois orins de trois casiers par homme et un pour le mousse ; son meilleur jour, il prend 188 langoustes, vendues à Rostellec en rade de Brest. Considéré comme perdu lors de la tempête de septembre 1931 où périrent tant de pêcheurs de thons, il a rallié Douarnenez avec quatre tours de rouleaux ; il a fait naufrage vers Crozon en 1935, équipage sauvé.",
+   "note": "La fiche audierne signale le 25 septembre 1931 (trois barques perdent 8 hommes) : probablement la même tempête (non confirmé par le livre).",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0548",
+   "page": "68",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Brézellec",
+     "commune": "Goulien"
+    },
+    {
+     "kind": "lieu",
+     "name": "Plateau d'Armen",
+     "commune": "au large de l'île de Sein"
+    }
+   ],
+   "text": "Le Santez Thérésa (n° 1632 AU), construit en 1930 au chantier Alfred Le Gal à Douarnenez (16 tonneaux 04, moteur Baudoin de 36 chevaux), avait pour patron Jean-Michel Donnard. En 1943, au large d'Armen, son mât s'est ouvert dans le sens de la longueur et non au ras du pont ; il est rentré par ses propres moyens et a trouvé un mât tout prêt, celui du Magara qui venait d'être démoli à la baie des Trépassés. Plus tard, au mouillage de Brézellec avec La Pérouse, le vent a forci de nord avec un fort clapotis : les chaînes ont raidi, l'étrave de La Pérouse a « embrassé » si fort Santez Thérésa qu'elle a coulé ; le matin, seul un bout de mât dépassait. On a fait venir un chaland de Douarnenez, remorqué le tout, et le langoustier a repris du service jusqu'au 31 octobre 1957, avant d'être démoli en 1960.",
+   "note": "Événements du mouillage de Brézellec non datés (après 1943).",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0549",
+   "page": "68",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "baie-des-trepasses"
+    }
+   ],
+   "text": "Des langoustiers ont fini leur vie sur la plage de la baie des Trépassés : l'Union des marins y a été démoli en 1953 et le Magara l'a été avant 1943, puisque son mât a servi à remplacer celui du Santez Thérésa.",
+   "note": "Complète la fiche baie-des-trepasses (qui ne parle pas de la baie comme chantier de démolition).",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0550",
+   "page": "68-69",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Plateau d'Armen",
+     "commune": "au large de l'île de Sein"
+    }
+   ],
+   "text": "Le Talisman (n° 1679 AU), construit à Camaret en 1929, est acheté le 15 décembre 1934 par des Clédinois (27 tonneaux 50, moteur Bolinder de 25 chevaux) ; mené de main de maître par Jean-Michel Kerloc'h, c'était le plus gros langoustier du Cap, réputé solide, « comme un rocher dans la mer ». Selon l'auteur, il aurait rempli son vivier sur l'Armen de 1 200 langoustes en six jours de pêche, chiffre qui, admet-il, est « dur à croire aujourd'hui », même si d'autres ont fait mieux, comme le Toto. Quand les ressources ont diminué, il a repris la route des côtes anglaises, au risque d'être saisi en Angleterre à cause d'une facture oubliée par son ancien patron camarétois. Désarmé le 20 novembre 1953, il a été envoyé à Trez Malaouen, au fond de la baie de Douarnenez, pour être démoli en 1957.",
+   "note": "Chiffre de 1 200 langoustes en six jours : donné de mémoire, l'auteur l'estime lui-même « dur à croire ».",
+   "flag": "doute",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0551",
+   "page": "69",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "baie-des-trepasses"
+    },
+    {
+     "kind": "lieu",
+     "name": "Le Vorlen",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Le Bretagne, voilier pur sloop de 24 tonneaux construit à Camaret en 1930 et acheté en 1936 par Guillaume Lebeul (patron) et son associé Jean-Pierre Cajean, n'a pas fait une longue carrière avec les pêcheurs de Cléden. Peu avant la guerre, en route de Douarnenez vers le Vorlen par beau temps, vent d'est et houle modérée, il est allé se fracasser sur la côte sud de la baie des Trépassés, non loin de son mouillage, son homme de quart s'étant endormi. Le naufrage a eu lieu un dimanche matin, le jour du pardon de Saint-Trémeur. Clet Yven, du Tromp, qui était à bord, racontait qu'il était descendu au poste avant préparer le café quand le choc est venu ; par l'entrée du poste, il a vu la falaise à une trentaine de mètres au-dessus de sa tête. Les gars ont eu un réveil brutal et le bateau « un mouillage définitif ».",
+   "note": "Date : « peu avant la guerre » (livre). Le Raymonde est acheté ensuite pour le remplacer, « perdu par fortune de mer » (p.76).",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0552",
+   "page": "69-70",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    },
+    {
+     "kind": "lieu",
+     "name": "Le Vorlen",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "La Pérouse, langoustier à vivier gréé en sloop avec un moteur C.L.M. de 25 chevaux au gazole, avait pour patron Guillaume Goudedranche, avec ses frères Yves-Pierre et Jean et ses voisins Moan, Guezingar et Joly. Il a été tiré à la courte paille, construit en même temps et sur le même plan que le Sainte-Thérèse de Jean-Yves Thomas, de Lescoff. En 1949, en pêche au nord de l'Armen, il doit rentrer à la mi-morte-eau car son vivier est plein de langoustes. Désarmé en 1955, il connaît « une fin exceptionnelle » : alors qu'il est au Port-Rhu à Douarnenez, serré contre la falaise, celle-ci s'éboule et le bateau est enterré. Toujours immatriculé à Douarnenez, il en était parti discrètement en 1943 pour l'Angleterre avec un groupe de jeunes F.F.L. (Forces françaises libres).",
+   "note": "Le lien entre la fiche douarnenez et ce bateau est inféré (immatriculation) ; départ de 1943 non recoupé.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0553",
+   "page": "70",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    },
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Le Santez Anna ar Palud (n° 1747), sloop de 24 tonneaux 94 construit à Camaret au chantier Lastenet en 1932 pour remplacer le Mère de l'espérance, était le quatrième langoustier de Paern Lom, figure du Cap, connu à Audierne comme à Douarnenez comme un grand patron. Le premier, le Lorraine, avait été donné à son frère Noël ; le deuxième, Sainte-Anne, a été naufragé sur la côte de Crozon ; le troisième, Mère de l'espérance, a été brûlé dans le port de Sein en 1931. Handicapé, il boitait fortement et s'amarrait pour pouvoir tenir la barre par mauvais temps ; il n'a voulu d'abord aucun moteur à cause du mauvais souvenir de l'année précédente, et n'a cédé son bateau, contraint, qu'à Jean-Guillaume Piriou et Jean-Noël Floch, qui l'ont doté d'un moteur Abeille de 30-35 chevaux. Désarmé le 27 mars 1960.",
+   "note": "Portrait de Paern Lom ; incendie de 1931 détaillé p.66 (info précédente).",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0554",
+   "page": "70-71",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-ar-men"
+    },
+    {
+     "kind": "lieu",
+     "name": "Plateau d'Armen",
+     "commune": "au large de l'île de Sein"
+    }
+   ],
+   "text": "En juillet 1941, le Santez Anna ar Palud, commandé par Paern Lom, est mouillé par calme plat et brume épaisse au nord de l'Armen, à un endroit nommé Poul mon Jacques. Il y a eu un violent bombardement sur Brest dans la soirée. Vers une heure du matin, Jean Kerloc'h, seul de quart, croit voir un énorme voilier fantôme qui avance droit sur eux ; malgré le fanal agité à bout de bras, il ne dévie pas. Il réveille tout l'équipage ; quand la brume s'éclaircit, on comprend : c'est un ballon de barrage antiaérien arrivé de Brest, son câble cisaillé par un éclat de bombe. On entend le câble frotter sur le bord de l'annexe, puis le ballon disparaît dans la brume et la nuit. On a manqué l'occasion de récupérer l'enveloppe pour faire des cirés, mais on s'est dit plus tard qu'on avait bien fait : cela aurait pu valoir des histoires avec les Allemands.",
+   "note": "Récit personnel daté (juillet 1941). Le livre n'indique pas la suite du ballon.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0555",
+   "page": "71",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    },
+    {
+     "kind": "lieu",
+     "name": "Plateau d'Armen",
+     "commune": "au large de l'île de Sein"
+    }
+   ],
+   "text": "Le Michel Maryvonne (n° 279111 AU), langoustier à deux viviers construit en 1961 au chantier Cornouaille à Douarnenez (42 tonneaux 50, moteur Baudoin de 160 chevaux), avait pour patron Yvon Moan, de Lescléden, et pour copropriétaire Clet Cajean, de Keriolet. Il pêchait sur l'Armen et en Manche le homard, la langouste sur Ouessant et au Portugal, la coquille Saint-Jacques en baie de Seine, avec six hommes d'équipage. Sur Ouessant, une même filière de 20 casiers a donné jusqu'à 65 langoustes (7 dans le premier casier, 5 dans le deuxième, 7 dans le troisième) ; l'auteur évoque jusqu'à 300 langoustes dans la journée. Désarmé le 30 janvier 1984 et vendu pour Cherbourg.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0556",
+   "page": "71-72",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    },
+    {
+     "kind": "lieu",
+     "name": "Le Vorlen",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Les canots côtiers étaient de petits bateaux de 4 ou 5 mètres, jaugeant 1 à 2 tonneaux, avec un mât de misaine et trois avirons (deux grands pour ramer, un plus petit pour godiller et gouverner) ; il y avait deux rameurs et le patron ajoutait la godille. On comptait trois ou quatre canots plus grands, gréés en sloop et pontés, de 4 à 5 tonneaux, comme l'Alsace (Pierre Marchand, de Kertanguy), le Lorraine (Noël Cajean) ou le Mon rêve, pour le Vorlen.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0557",
+   "page": "72",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    },
+    {
+     "kind": "lieu",
+     "name": "Brézellec",
+     "commune": "Goulien"
+    }
+   ],
+   "text": "Le Jeanne d'Arc a été construit en 1931 au « chantier Bolchevik » à Douarnenez, gréé en sloop ; son patron, Guillaume Lebeul, de Kermeur, rentrait au mouillage de Brézellec tous les jours. En début d'année, ces bateaux pêchaient le homard avec une levée par jour, en principe à la maison tous les midis. À partir de fin juin-début juillet, c'était la langouste avec deux levées par jour, appâtée de vieilles fraîches ; les langoustes étaient mises dans de grandes caisses en bois d'un mètre sur 1,50 m et 80 cm de profondeur, servant de vivier, mouillées près du bateau.",
+   "note": "Le livre écrit « chantier Bolchevik » sans expliquer ; peut-être un nom ou un surnom de chantier de Douarnenez (non vérifié).",
+   "flag": "doute",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0558",
+   "page": "72-73",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Brézellec",
+     "commune": "Goulien"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-tevennec"
+    }
+   ],
+   "text": "Autres canots de Brézellec : l'Aquilon (Paul Urcun, de Kergaradec) et la Sainte-Marine (Aimé Kerisit, de Kerharo) pêchaient au large de la pointe du Van, à la Basse Jaune ; le Nicole, pinasse à moteur de Clet Donnard, de Kerfeurgel, équipé d'un vivier-caisse, envoyait sa pêche tous les quinze jours au mareyeur de Douarnenez ; le Notre-Dame de bon voyage (misainier à voile) allait jusqu'à Tévennec à l'aviron avec Jean Kerloc'h, de Kermerrien, et son frère Noël, ce qui « sert parfois d'être costaud ».",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0559",
+   "page": "73",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-van"
+    },
+    {
+     "kind": "lieu",
+     "name": "Le Vorlen",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Le 7 mai 1946, entre 10 h et 11 h du matin, à cause du mauvais temps, une quinzaine de grands langoustiers se réfugient au Vorlen, avec le canot Va toujours (à rames et misaine) de Jean-Guillaume Urcun, de Kerglaguer. Le vent fraîchissant, certains bateaux repartent vers Sein, d'autres vers leur mouillage de Brézellec. Le Va toujours, qui vient de doubler la pointe du Vorlen (50 m au-dessus de la mer) par vent arrière, manœuvre sa voile ; à cent mètres de la côte, sans doute surpris par une rafale, il chavire. Jean-Guillaume Urcun, son beau-frère Henri Le Bour, son voisin Yves Hernot, de Kerglaguer, et Benoît Velly, de Kervizinic, périssent noyés. Seul le chien est sauvé ; il n'y a eu aucun témoin.",
+   "note": "Date et noms donnés par le livre ; naufrage non cité dans la fiche pointe-du-van (qui cite 1925 et 1893).",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0560",
+   "page": "73",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    },
+    {
+     "kind": "lieu",
+     "name": "Le Vorlen",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Autres canots de Cléden : Ar Vigouden (Clet Raoul et Guillaume Riou) pêchait homards et langoustes à la pointe du Van et à la Basse Jaune, et était hissé à l'aide d'un treuil sur la falaise à Enézic pour hiverner ; le Méduse (Yvon Gloaguen, du moulin de Kerharo), l'Angèle (Henri Fily), l'Isachristi (Jean-Louis Le Corre, avec abri-cabine) pêchaient homards, langoustes et maquereaux de ligne.",
+   "note": "« Ar Vigouden » = « la Bigoudène » (nom du livre, non traduit ici).",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0561",
+   "page": "73-74",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    },
+    {
+     "kind": "lieu",
+     "name": "Le Vorlen",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Le Santez Barba (« Sainte Barbe »), canot à rames et misaine, avait pour patron Jean Normant, de Keriolet, et pour équipage ses enfants, six garçons, à tour de rôle. Il pêchait le homard d'avril à juin à compter du pardon de Saint-They (premier dimanche de juillet) et la langouste ; en septembre les canots étaient hissés sur la falaise au treuil, et le Santez Barba était souvent l'un des derniers hissés car il pratiquait la pêche d'hiver.",
+   "note": "Le treuil du Vorlen (1926) est déjà sur la fiche pointe-du-van ; le reste est nouveau. Incohérence apparente dans le livre : « d'avril à juin à compter du pardon, premier dimanche de juillet ».",
+   "interet": "moyen",
+   "statut": "deja"
+  },
+  {
+   "id": "mps-i0562",
+   "page": "74",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-van"
+    },
+    {
+     "kind": "lieu",
+     "name": "Le Vorlen",
+     "commune": "Cléden-Cap-Sizun"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-vieille"
+    }
+   ],
+   "text": "Un jour que tous les équipages sont au Vorlen à attendre que le courant, très fort à la pointe du Van, mollisse un peu, Jean-Dominique Carval, patron du Saint-Tugdual (canot à rames et voile, quatre hommes), jette un regard vers le raz de Sein et voit une énorme vague monter jusqu'en haut du phare de la Vieille. Il lance : « Que personne n'embarque ! » La grosse houle arrive peu après au Vorlen et déferle : cinq canots coulent avec la première vague, les autres avec les suivantes. À quelques minutes près, rappelle l'auteur, c'était la catastrophe.",
+   "note": "Date non précisée ; hauteur de la vague (« jusqu'en haut du phare de la Vieille ») rapportée par le patron Carval.",
+   "flag": "doute",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0563",
+   "page": "74",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-raz"
+    }
+   ],
+   "text": "Le Sainte-Anne puis le Belle rose, canots à rames et misaine avec quatre hommes d'équipage et casiers à homards et langoustes, pêchaient à la pointe du Raz ; le patron et propriétaire, Henri Guilcher, de Kertanguy, pêchait aussi le bar et se servait de sennes à mulets et aiguillettes en hiver.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0564",
+   "page": "74",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Jean Kerloc'h a été embarqué comme mousse le 20 mai 1932, sous le matricule 10 087, sur le Couronne de Marie, canot à rames et misaine dont le patron était Jean Toulier, de Trouguer. Quatre hommes à bord ; on pêchait homards, langoustes et bars sur des « bases » situées entre la pointe du Van et la pointe du Raz, avec une sortie à la tombée de la nuit (lecture incertaine) ; le canot était hissé sur la falaise au Vorlen pour hiverner.",
+   "note": "Début de carrière de l'auteur : 1932, cohérent avec p.47. Passage sur les lieux de pêche de lecture incertaine (page floue).",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0565",
+   "page": "74-75",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    },
+    {
+     "kind": "lieu",
+     "name": "Le Vorlen",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Après un changement de propriétaire en 1936, le Couronne de Marie reçoit un moteur ; en revenant de l'île de Sein où il avait fait provision d'essence, il chavire sous une rafale alors qu'il naviguait à la voile. Les deux marins du bord, Mathieu Riou et Jean Louarn, de Kertanguy, se noient.",
+   "note": "Date du naufrage non précisée (après 1936). Commune de Mathieu Riou illisible (page floue).",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0566",
+   "page": "75",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-van"
+    },
+    {
+     "kind": "lieu",
+     "name": "Le Vorlen",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Plusieurs canots du Vorlen ont été détruits au mouillage lors de tempêtes : le Pierre et Jean (Pierre Marchand, de Rosveur ; jeté à la côte en 1943 et jugé irréparable), le Sainte-Thérèse (spécialistes de la pointe du Raz au phare de la Vieille), le Vainqueur des jaloux (à rames, drossé à la côte), le Lutin (coulé en remorque du langoustier Muguet par vent de nord-est). Le Vorlen était un mouillage ouvert.",
+   "note": "Complète la fiche pointe-du-van (« Le port du Vorlen »).",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0567",
+   "page": "76",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-tevennec"
+    },
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Le canot à moteur La Mouette, de Guillaume Lebeul, du Tromp (acheté pour remplacer le Bretagne perdu, puis dirigé par son neveu Clet Berriet, de Kerléodin), était spécialiste de la pêche à Tévennec malgré son petit moteur Castelnau de 6 chevaux et ses 48 casiers : jusqu'à 65 homards et langoustes en une journée sur une filière de 12 casiers, 450 kg en dix jours de morte-eau selon le livre. Il hivernait au Port-Rhu à Douarnenez d'octobre à mars-avril.",
+   "note": "Chiffres à relire sur l'original (page floue). 450 kg de morte-eau cité aussi pour le Michel Nobletz à Tévennec.",
+   "flag": "doute",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0568",
+   "page": "76",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-tevennec"
+    }
+   ],
+   "text": "L'Oiseau blanc a pêché entre 1947 et 1960 : bateau ponté à cabines de 9 mètres avec moteur et vivier, construit à Audierne en 1947, équipage de cinq hommes (patron Pierre Piriou, de Croix Kerninon, ses frères Henri et Jos, un voisin Raoul et Savina). Il pêchait homards et langoustes de Tévennec à l'Armen, au nord et au sud de Sein, et hivernait à Douarnenez. Le patron a perdu la vie dans le port de Sein, on ne sait comment : on l'a retrouvé noyé en dessous de son bateau.",
+   "note": "Circonstances de la mort inconnues du livre.",
+   "flag": "doute",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0569",
+   "page": "76",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-tevennec"
+    }
+   ],
+   "text": "Le Michel Nobletz, canot ponté à moteur acheté à Douarnenez par son patron Henri Guilcher, de Kertanguy, avec quatre hommes, prenait homards et langoustes à Tévennec, 450 kg à la morte-eau. Un jour, il prend sur des hameçons placés entre les casiers deux énormes raies, des « dravants », de 120 kg chacune, que personne au port du Vorlen n'avait jamais vues si grosses ; elles sont vendues au mareyeur Scoarnec, de Plogoff.",
+   "note": "Poids donnés de mémoire (non daté). Mot « dravant » non traduit par le livre.",
+   "flag": "doute",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0570",
+   "page": "76-77",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-tevennec"
+    }
+   ],
+   "text": "Le Mamie, canot à moteur ponté de 6 m acheté à Douarnenez, patron Jean Toulier de Trouguer, pêchait homards et langoustes à Tévennec et allait vendre aux mareyeurs de Douarnenez après chaque morte-eau, aussi pour se ravitailler en carburant et en appâts (têtes de maquereaux et de thons, grondins, chinchards). Il hivernait au Port-Rhu d'octobre à mars.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0571",
+   "page": "77",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "baie-des-trepasses"
+    },
+    {
+     "kind": "lieu",
+     "name": "Le Vorlen",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Le Martine, canot à moteur à essence acheté à l'île de Sein, pêchait homards, langoustes et lieus à la ligne à Tévennec ; son patron François Barbeoc'h venait de la baie des Trépassés. Un jour, il rompt sa chaîne au mouillage du Vorlen après s'être fait malmener dans de forts rouleaux, puis vient s'échouer à la baie des Trépassés, à quelques mètres du domicile de son patron ; il est hissé sur la grève avec un tracteur, chargé sur une remorque et envoyé au chantier de réparation à Audierne.",
+   "note": "Non daté.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0572",
+   "page": "77",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    },
+    {
+     "kind": "lieu",
+     "name": "Le Vorlen",
+     "commune": "Cléden-Cap-Sizun"
+    },
+    {
+     "kind": "lieu",
+     "name": "Brézellec",
+     "commune": "Goulien"
+    }
+   ],
+   "text": "Le Breiz Izel (« Basse-Bretagne »), canot à moteur à essence acheté à l'île de Sein, trois hommes d'équipage, a pour patron Jean Kerloc'h, l'auteur, et pour copropriétaire Clet Kerloc'h ; il pratiquait surtout l'araignée pêchée aux casiers et filets dits « filets à raies », vendue à l'hôtel de la Baie et à un mareyeur d'Audierne qui prenait la pêche au Vorlen par camion. Il fallait appeler des volontaires pour monter à dos 30 à 40 paniers de 33 à 35 kg ; à Brézellec, il y avait 60 mètres à gravir. Ce canot pêchait aussi homards et langoustes avec 110 casiers en pleine saison, et l'auteur rentrait vers 11 h tous les jours, sans fréquenter Tévennec, trop loin de la côte. Les trois derniers canots (Martine, Jeanne, Breiz Izel) ont troqué leurs moteurs à essence pour des diesels Farryman, trop peu adaptés aux courants de Tévennec.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "mps-i0573",
+   "page": "78",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-van"
+    },
+    {
+     "kind": "lieu",
+     "name": "Le Vorlen",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Jean Kerloc'h prend sa retraite en 1972 mais garde le Breiz Izel jusqu'en 1980. Il se présente comme le dernier pêcheur professionnel de Cléden à fréquenter le Vorlen. Il continue à pêcher avec une annexe équipée d'un moteur hors-bord jusqu'en 1998 ; ses enfants lui retirent alors le petit canot quand ils apprennent qu'il a pêché seul le maquereau au raz de Sein : « Ce n'est pas un endroit recommandé pour une personne de plus de 80 ans ». Il pêche depuis à pied.",
+   "note": "Livre paru après 1998 ; année exacte à relever en lot A.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  }
+ ],
+ "photos": [
+  {
+   "id": "mps-p001",
+   "page": "couverture",
+   "kind": "Photographie",
+   "caption": "Sans légende imprimée. Première de couverture : portrait en noir et blanc d'un homme âgé et chauve, assis dans la lande, tenant sur ses genoux un casier en bois ; quatrième de couverture : gros plan sur un casier de brindilles à entrée ronde.",
+   "shows": "Homme âgé et casier (nasse à langoustes) en brindilles de bois.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  }
+ ]
+}

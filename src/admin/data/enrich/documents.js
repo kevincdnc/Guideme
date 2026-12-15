@@ -10,6 +10,7 @@ import dnz2000 from './dnz-2000.json';
 import gou2001 from './gou-2001.json';
 import hpb2002 from './hpb-2002.json';
 import csz2014 from './csz-2014.json';
+import mps2003 from './mps-2003.json';
 
 export const DOCUMENTS = [
   {
@@ -208,9 +209,35 @@ export const DOCUMENTS = [
       ],
     },
   },
+  {
+    id: 'mps-2003',
+    type: 'Livre',
+    title: 'Les derniers marins-paysans du cap Sizun',
+    author: "Jean Kerloc'h, avec Cécile Trémédet",
+    publisher: "Keltia Graphic, Spézet, coll. « La Plume à l'oreille »",
+    year: 2003,
+    isbn: '2-913953-63-8',
+    scanned: '2026-12-15',
+    status: 'Lu',
+    missing: "Livre complet photographié (43 doubles pages, un doublon, p. 64 blanche). Pages 74 à 76 floues mais lues",
+    iconography: "Aucune illustration intérieure",
+    summary: "Le témoignage d'un marin-paysan de Cléden-Cap-Sizun, des années 1920 aux années 1960 : la ferme et la mer, les petits ports du Cap (le Vorlen, Brézellec, Pors Loubous), la vie à bord des cotres langoustiers, les lieux de pêche, le matériel, l'appât, les retours de pêche, puis l'inventaire des langoustiers et canots côtiers du Cap avec leur histoire.",
+    novelty: "Des souvenirs de première main, datés et nommés, surtout autour du port du Vorlen (pointe du Van) : 6 anecdotes publiées directement (pointe du Van, baie des Trépassés, Tévennec), 28 idées en réserve.",
+    rating: {
+      score: 3,
+      verdict: "Un témoignage vivant et précis sur la pêche à la langouste au Cap Sizun, très riche pour la pointe du Van, plus mince ailleurs.",
+      criteria: [
+        ['Faits neufs pour nos fiches', "140 infos neuves sur 141, dont 47 jugées fortes, surtout pour la pointe du Van et le Vorlen"],
+        ['Publié sur le site', "6 anecdotes (pointe du Van : le Va toujours en 1946, la route du Vorlen, Augustine de Trouguer ; baie des Trépassés : le Bretagne, les araignées de mer ; Tévennec : l'aviateur de 1943) ; 28 idées en réserve"],
+        ['Matière pour de nouvelles fiches', "Forte pour un lieu Cléden-Cap-Sizun et ses ports (Vorlen, Brézellec, Pors Loubous)"],
+        ['Fiabilité', "Bonne pour les souvenirs datés de l'auteur ; récits rapportés et chiffres (prises, tonnages) à prendre avec prudence"],
+        ['Images utilisables', "Aucune : livre sans illustrations"],
+      ],
+    },
+  },
 ];
 
-export const DATA = { 'biet-2020': biet2020, 'ptp-2026': ptp2026, 'qda-2012': qda2012, 'dnz-2000': dnz2000, 'gou-2001': gou2001, 'hpb-2002': hpb2002, 'csz-2014': csz2014 };
+export const DATA = { 'biet-2020': biet2020, 'ptp-2026': ptp2026, 'qda-2012': qda2012, 'dnz-2000': dnz2000, 'gou-2001': gou2001, 'hpb-2002': hpb2002, 'csz-2014': csz2014, 'mps-2003': mps2003 };
 
 // Pays traditionnel d'une commune sans fiche (pour ranger les lieux à créer). Absent : « Autres pays ».
 export const COMMUNE_PAYS = {
