@@ -48,9 +48,15 @@
 
 ## Enrichissement par les livres (règles validées)
 
-- **15 anecdotes par défaut par fiche.** Une nouvelle n'entre que si elle bat la plus faible de la fiche (note de la grille),
-  qui part alors en réserve. Exception : depuis le Studio, l'utilisateur peut en ajouter une 16e (ou plus) à la main. En réserve, les idées d'une fiche se classent de la meilleure à la moins bonne.
-  Les fiches qui dépassent déjà 15 seront ramenées à 15 lors de la phase d'équilibrage.
+- **Anecdotes : la qualité avant le nombre.** Sur une fiche, seulement des anecdotes notées **6 ou plus**, et **15 au plus**
+  (mieux vaut 10 bonnes que 15 dont 5 faibles). Une nouvelle n'entre que si elle bat la plus faible de la fiche, qui part
+  alors en réserve. Une anecdote notée 5 ou moins va en réserve ; si le fait est fort mais mal raconté, la réécrire plutôt
+  que la sortir. Exception : depuis le Studio, l'utilisateur peut ajouter à la main une anecdote de plus ou plus faible.
+- **Réserve** : idées classées de la meilleure note à la moins bonne ; une anecdote notée sous 5 est rangée dans
+  « Archivées » (repliée, toujours ajoutable) dès que la fiche a au moins 10 anecdotes.
+- **Points à trancher** : chaque doute en attente d'une réponse extérieure (mairie, association, Inventaire…) est une note
+  « À vérifier » dans la réserve de la fiche, et listé dans `docs/points-a-trancher.md`. Ne jamais le trancher seul. En réserve, les idées d'une fiche se classent de la meilleure à la moins bonne.
+  Les fiches qui dépassent déjà ces règles seront mises en conformité lors de la phase d'équilibrage.
 - **Critère « sur place »** : à note égale, une anecdote dont on peut encore voir la trace sur place (route, cale, croix,
   ex-voto…) passe devant celle dont il ne reste rien.
 - **Témoignage d'une seule personne** (souvenir non recoupé) : toujours au conditionnel ou attribué (« selon… »),

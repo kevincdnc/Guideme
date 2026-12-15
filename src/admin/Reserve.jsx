@@ -36,12 +36,14 @@ export const ideaScore = (i) => {
   return Number.isFinite(n) ? n : null;
 };
 
-// Une fiche est « pleine » à 15 anecdotes (règle par défaut, voir CLAUDE.md)
+// Anecdotes d'une fiche : 15 au plus, toutes notées 6 ou plus ; à partir de 10 bonnes, la fiche est assez fournie
+// pour ranger les idées faibles (voir CLAUDE.md)
 export const ANEC_MAX = 15;
+export const ANEC_ENOUGH = 10;
 const anecCount = (v) => (v?.sections || []).reduce((s, x) => s + (x.anecdotes || []).length, 0);
 
-// Idée archivée : anecdote notée sous 5, sur une fiche qui a déjà ses 15 anecdotes
-const isArchived = (idea, v) => idea.type === 'anecdote' && ideaScore(idea) != null && ideaScore(idea) < 5 && anecCount(v) >= ANEC_MAX;
+// Idée archivée : anecdote notée sous 5, sur une fiche qui a déjà au moins 10 anecdotes
+const isArchived = (idea, v) => idea.type === 'anecdote' && ideaScore(idea) != null && ideaScore(idea) < 5 && anecCount(v) >= ANEC_ENOUGH;
 
 // Nombre d'idées en attente pour une fiche
 export const pendingCount = (pid, value, original) => ideasOf(pid).filter((i) => ideaState(i, value, original) === 'todo').length;
@@ -77,7 +79,7 @@ function Body({ idea }) {
     );
   }
   if (idea.type === 'anecdote') return <p>{idea.item.text}</p>;
-  return <p>{idea.text}</p>;
+  return <p>{idea.text ?? idea.item?.text}</p>;
 }
 
 export function Reserve({ pid, value, original, onChange }) {
@@ -107,7 +109,7 @@ export function Reserve({ pid, value, original, onChange }) {
           </header>
           {idea.type === 'truth' && <p className="st-idea-meta">Pour la légende « {idea.legend} »</p>}
           {idea.note && <p className="st-note"><b>À vérifier : </b>{idea.note}</p>}
-          {idea.type === 'note' && state !== 'out' && <p className="st-idea-text">{idea.text}</p>}
+          {idea.type === 'note' && state !== 'out' && <p className="st-idea-text">{idea.text ?? idea.item?.text}</p>}
           {state !== 'out' && idea.type !== 'note' && (
             <details className="st-idea-more">
               <summary>Lire le texte</summary>
@@ -132,7 +134,7 @@ export function Reserve({ pid, value, original, onChange }) {
       {rows.map(card)}
       {archived.length > 0 && (
         <details className="st-idea-more">
-          <summary>Archivées ({archived.length}) : notées sous 5, la fiche a déjà ses {ANEC_MAX} anecdotes</summary>
+          <summary>Archivées ({archived.length}) : notées sous 5, la fiche a déjà au moins {ANEC_ENOUGH} anecdotes</summary>
           <div className="st-ideas">{archived.map(card)}</div>
         </details>
       )}

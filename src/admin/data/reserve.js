@@ -7880,5 +7880,29 @@ export default [
       }
     ],
     "origin": "Livre « Les derniers marins-paysans du cap Sizun » (Kerloc'h, 2003), p. 78 — grille 7/10"
+  },
+  {
+    "id": "pilote-van-croix-dates",
+    "place": "pointe-du-van",
+    "type": "note",
+    "title": "À vérifier : une croix de 1772 ou des calvaires de 1630 et 1740 ?",
+    "text": "Le récit décrit une croix monumentale tronquée de 1772, avec saint Jacques d'un côté et une Vierge voilée de l'autre. Une anecdote parle d'un calvaire de 1630 à statues dos à dos, de l'atelier du sculpteur Roland Doré, et d'un autre à croix monolithe de 1740. S'agit-il des mêmes croix ? À demander à la mairie de Cléden-Cap-Sizun, à l'association Sant They Ar Van ou à l'Inventaire du patrimoine (Région Bretagne).",
+    "origin": "Fiche pilote pointe du Van, décembre 2026 : point à trancher"
+  },
+  {
+    "id": "pilote-van-decoupe",
+    "place": "pointe-du-van",
+    "type": "note",
+    "title": "À vérifier : pointe « moins découpée » que le Raz ?",
+    "text": "Une ancienne anecdote disait la pointe du Van « plus douce et moins découpée » que la pointe du Raz ; le récit dit au contraire qu'elle « s'évase en nombreuses avancées rocheuses, au point qu'on a du mal à en trouver l'extrémité ». Le récit a été gardé. À confirmer (Grand Site Pointe du Raz en Cap Sizun).",
+    "origin": "Fiche pilote pointe du Van, décembre 2026 : point à trancher"
+  },
+  {
+    "id": "mps-tevennec-aviateur-regle",
+    "place": "phare-tevennec",
+    "type": "note",
+    "title": "À vérifier : l'aviateur de 1943, un témoignage seul",
+    "text": "L'anecdote « 1943 : un aviateur repêché près de Tévennec » vient du seul souvenir de Jean Kerloc'h (Les derniers marins-paysans du cap Sizun, 2003, p. 67). Publiée juste avant la règle sur les témoignages d'une seule personne. À recouper (archives municipales de Cléden, familles Kersaudy et Coquet, presse de 1943) ; sinon, la remettre en réserve.",
+    "origin": "Point à trancher, décembre 2026"
   }
 ];
