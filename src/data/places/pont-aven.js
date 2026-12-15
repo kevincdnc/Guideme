@@ -51,14 +51,14 @@ export default {
       nav: 'Insolite',
       title: 'Anecdotes insolites',
       anecdotes: [
-        { title: "« La population la plus pauvre de France »", text: "Selon Madame de La Villemarqué, vers 1860.", note: 3, theme: 'vie-autrefois' },
+        { title: "« La population la plus pauvre de France »", text: "Selon Madame de La Villemarqué, vers 1860.", note: 2, theme: 'vie-autrefois' },
         {
           title: 'Couvre-feu pour les peintres',
-          text: "En 1883, la colonie d'artistes fait tant de bruit que la municipalité doit interdire les débits de boisson après 22 heures.", note: 8, theme: 'vie-autrefois',
+          text: "En 1883, la colonie d'artistes fait tant de bruit que la municipalité doit interdire les débits de boisson après 22 heures.", note: 3, theme: 'vie-autrefois',
         },
         {
           title: 'La galette, née par accident',
-          text: "Vers 1890, le boulanger Isidore Penven aurait inventé par accident la recette des galettes de Pont-Aven. Sa veuve épouse un autre boulanger, inventeur des palets, et ensemble ils créent la marque Traou Mad, « les bonnes choses ». En 1952, le fils d'Isidore ouvre sa propre biscuiterie… juste à côté.", note: 8, theme: 'vie-autrefois', une: true,
+          text: "Vers 1890, le boulanger Isidore Penven aurait inventé par accident la recette des galettes de Pont-Aven. Sa veuve épouse un autre boulanger, inventeur des palets, et ensemble ils créent la marque Traou Mad, « les bonnes choses ». En 1952, le fils d'Isidore ouvre sa propre biscuiterie… juste à côté.", note: 7, theme: 'vie-autrefois', une: true,
         },
         {
           title: 'Des perles dans la rivière',
@@ -74,41 +74,41 @@ export default {
         },
         {
           title: 'Un dicton moins flatteur',
-          text: "En 1831, Brousmiche cite une version moqueuse du vieux dicton : « Pont-Aven, ville sans renom », avec « autant de moulins que de maisons ». Le chiffre des quatorze moulins n'est pas un recensement : en 1845, on en compte huit.", note: 6, theme: 'langue',
+          text: "En 1831, Brousmiche cite une version moqueuse du vieux dicton : « Pont-Aven, ville sans renom », avec « autant de moulins que de maisons ». Le chiffre des quatorze moulins n'est pas un recensement : en 1845, on en compte huit.", note: 5, theme: 'langue',
         },
         {
           title: 'Le calendrier des perles',
-          text: "Les pêcheurs de mulettes de l'Aven avaient leur dicton : « les perles sont mûres quand les genêts fleurissent et quand l'avoine mûrit ».", note: 5, theme: 'vie-autrefois',
+          text: "Les pêcheurs de mulettes de l'Aven avaient leur dicton : « les perles sont mûres quand les genêts fleurissent et quand l'avoine mûrit ».", note: 4, theme: 'vie-autrefois',
         },
         {
           title: 'Le Talisman du Bois d\'Amour',
-          text: "En octobre 1888, au Bois d'Amour, un petit bois au-dessus de l'Aven, au nord de la ville, Paul Sérusier peint un petit paysage sous la direction de Gauguin. Gauguin lui conseille de prendre le vert le plus vert de sa palette et de peindre l'ombre la plus bleue possible. Le panneau, de 27 centimètres sur 21,5, porte au dos : « Fait en octobre 1888, sous la direction de Gauguin par P. Serusier Pont-Aven ». Rapporté à Paris, il devient l'emblème des nabis sous le nom de Talisman. Il est aujourd'hui au musée d'Orsay.", note: 10, theme: 'patrimoine', une: true,
+          text: "En octobre 1888, au Bois d'Amour, un petit bois au-dessus de l'Aven, au nord de la ville, Paul Sérusier peint un petit paysage sous la direction de Gauguin. Gauguin lui conseille de prendre le vert le plus vert de sa palette et de peindre l'ombre la plus bleue possible. Le panneau, de 27 centimètres sur 21,5, porte au dos : « Fait en octobre 1888, sous la direction de Gauguin par P. Serusier Pont-Aven ». Rapporté à Paris, il devient l'emblème des nabis sous le nom de Talisman. Il est aujourd'hui au musée d'Orsay.", note: 9, theme: 'patrimoine', une: true,
         },
         {
           title: 'La Belle Angèle avait un nom',
-          text: "Le modèle de La Belle Angèle, peinte par Gauguin en 1889, est Angélique Marie Satre (1868-1932). Le tableau est aujourd'hui au musée d'Orsay.", note: 6, theme: 'personnages',
+          text: "Le modèle de La Belle Angèle, peinte par Gauguin en 1889, est Angélique Marie Satre (1868-1932). Le tableau est aujourd'hui au musée d'Orsay.", note: 5, theme: 'personnages',
         },
         {
           title: 'Botrel et les Fleurs d\'Ajonc',
-          text: "Le chansonnier Théodore Botrel, l'auteur de La Paimpolaise, s'installe à Pont-Aven en 1905. La même année, il lance la fête des Fleurs d'Ajonc, présentée comme la première fête folklorique bretonne. Elle inspire la fête des Filets bleus de Concarneau. En 1910, il fait bâtir sa maison, Ker-Botrel. Il meurt à Pont-Aven en 1925 et y est enterré. Près du port, sa statue le montre dans une tenue de fantassin.", note: 8, theme: 'personnages',
+          text: "Le chansonnier Théodore Botrel, l'auteur de La Paimpolaise, s'installe à Pont-Aven en 1905. La même année, il lance la fête des Fleurs d'Ajonc, présentée comme la première fête folklorique bretonne. Elle inspire la fête des Filets bleus de Concarneau. En 1910, il fait bâtir sa maison, Ker-Botrel. Il meurt à Pont-Aven en 1925 et y est enterré. Près du port, sa statue le montre dans une tenue de fantassin.", note: 7, theme: 'personnages',
         },
         {
           title: 'Le colonel Rémy part pour Londres',
-          text: "Le 17 juin 1942, le chalutier Les Deux Anges quitte Pont-Aven pour l'Angleterre avec à son bord le résistant connu sous le nom de colonel Rémy. Le départ est organisé par des membres de la Confrérie Notre-Dame, conduits par Alphonse Tanguy. Une plaque rappelle cet embarquement.", note: 9, theme: 'guerres', une: true,
+          text: "Le 17 juin 1942, le chalutier Les Deux Anges quitte Pont-Aven pour l'Angleterre avec à son bord le résistant connu sous le nom de colonel Rémy. Le départ est organisé par des membres de la Confrérie Notre-Dame, conduits par Alphonse Tanguy. Une plaque rappelle cet embarquement.", note: 8, theme: 'guerres', une: true,
         },
         {
           title: 'Xavier Grall à Bossulan',
-          text: "En 1973, le poète Xavier Grall achète une vieille ferme à restaurer à Bossulan. Il y écrit Rires et pleurs de l'Aven. Au bord de la rivière, une promenade et une stèle de granit avec son médaillon lui rendent hommage.", note: 6, theme: 'personnages',
+          text: "En 1973, le poète Xavier Grall achète une vieille ferme à restaurer à Bossulan. Il y écrit Rires et pleurs de l'Aven. Au bord de la rivière, une promenade et une stèle de granit avec son médaillon lui rendent hommage.", note: 5, theme: 'personnages',
         },
         {
           title: 'Les Galettes de Pont-Aven, le film',
-          text: "En avril 1975, Joël Séria tourne à Pont-Aven son film Les Galettes de Pont-Aven.", note: 5, theme: 'insolite',
+          text: "En avril 1975, Joël Séria tourne à Pont-Aven son film Les Galettes de Pont-Aven.", note: 4, theme: 'insolite',
         },
         { title: "Les chouans à Pont-Aven", text: "Le 16 juillet 1795, 3 000 chouans débarquent à Raguénès, en Névez, sous les ordres de Jean Jan, pour faire diversion pendant le débarquement de Quiberon. Ils occupent Pont-Aven sans résistance. Pendant qu'ils se ravitaillent, 300 soldats républicains les prennent à revers. Les chouans se replient vers Arzano et Plouay, puis se dispersent.", note: 7, theme: 'guerres' },
-        { title: "Le maire dans les flammes", text: "Le 26 juin 1878, un grave incendie touche Pont-Aven. Le maire, Pierre David, sauve trois personnes des flammes et reçoit la Légion d'honneur. Deux autres habitants reçoivent une médaille d'or : le conseiller municipal Jérôme Le Rouzic et Mme Evenno, la femme du receveur des douanes.", note: 8, theme: 'drames-mer' },
-        { title: "Le Christ de Trémalo", text: "Le Christ jaune, peint par Gauguin en 1889, a un modèle : le Christ en croix en bois peint, du XVIIe siècle, de la chapelle de Trémalo, à Pont-Aven. Le tableau, lui, est conservé depuis 1946 à Buffalo, aux États-Unis.", note: 9, theme: 'patrimoine' },
+        { title: "Le maire dans les flammes", text: "Le 26 juin 1878, un grave incendie touche Pont-Aven. Le maire, Pierre David, sauve trois personnes des flammes et reçoit la Légion d'honneur. Deux autres habitants reçoivent une médaille d'or : le conseiller municipal Jérôme Le Rouzic et Mme Evenno, la femme du receveur des douanes.", note: 7, theme: 'drames-mer' },
+        { title: "Le Christ de Trémalo", text: "Le Christ jaune, peint par Gauguin en 1889, a un modèle : le Christ en croix en bois peint, du XVIIe siècle, de la chapelle de Trémalo, à Pont-Aven. Le tableau, lui, est conservé depuis 1946 à Buffalo, aux États-Unis.", note: 8, theme: 'patrimoine' },
         { title: "Deux abbés déportés", text: "Le 3 janvier 1944, la Gestapo arrête au presbytère de Pont-Aven les abbés Joseph et Francis Tanguy, qui avaient abrité des aviateurs américains. Déportés en Allemagne le 27 avril 1944, ils meurent tous deux dans les camps.", note: 8, theme: 'guerres' },
-        { title: "Un marin des services secrets", text: "Daniel Lomenech, originaire de Pont-Aven, s'engage dans les Forces navales françaises libres. Pendant la guerre, il fait une trentaine de voyages à bord du bateau N 51 pour les services secrets anglais, notamment avec le commandant David Birkin, le père de Jane Birkin.", note: 7, theme: 'personnages' },
+        { title: "Un marin des services secrets", text: "Daniel Lomenech, originaire de Pont-Aven, s'engage dans les Forces navales françaises libres. Pendant la guerre, il fait une trentaine de voyages à bord du bateau N 51 pour les services secrets anglais, notamment avec le commandant David Birkin, le père de Jane Birkin.", note: 6, theme: 'personnages' },
       ],
     },
   ],

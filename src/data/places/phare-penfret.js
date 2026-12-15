@@ -105,11 +105,11 @@ export default {
         },
         {
           "title": "Le canot des gardiens",
-          "text": "Le 20 décembre 1891, le canot des gardiens du phare de Penfret fait naufrage. Trois hommes se noient : deux marins-pêcheurs et un gardien de phare.", note: 5, theme: 'drames-mer'
+          "text": "Le 20 décembre 1891, le canot des gardiens du phare de Penfret fait naufrage. Trois hommes se noient : deux marins-pêcheurs et un gardien de phare.", note: 4, theme: 'drames-mer'
         },
         {
           "title": "Un second feu pour un danger",
-          "text": "Le 18 avril 1938, un feu supplémentaire est ajouté pour signaler un danger dans le secteur dit « en Ero ». Aujourd'hui encore, un feu blanc directionnel éclaire un étroit secteur de 20 degrés.", note: 5, theme: 'patrimoine'
+          "text": "Le 18 avril 1938, un feu supplémentaire est ajouté pour signaler un danger dans le secteur dit « en Ero ». Aujourd'hui encore, un feu blanc directionnel éclaire un étroit secteur de 20 degrés.", note: 4, theme: 'patrimoine'
         },
         {
           "title": "Les trois derniers gardiens",
@@ -117,11 +117,11 @@ export default {
         },
         {
           "title": "Prisonniers des Anglais à Penfret",
-          "text": "Le 25 mai 1809, pendant les guerres contre l'Angleterre, les Anglais capturent un bateau de pêche de Pont-Aven. Son équipage est emmené prisonnier sur l'île de Penfret, alors tenue par eux.", note: 8, theme: 'guerres', une: true
+          "text": "Le 25 mai 1809, pendant les guerres contre l'Angleterre, les Anglais capturent un bateau de pêche de Pont-Aven. Son équipage est emmené prisonnier sur l'île de Penfret, alors tenue par eux.", note: 6, theme: 'guerres', une: true
         },
         {
           "title": "Le granit de Penfret pour un autre phare",
-          "text": "En 1894, le journaliste Ardouin-Dumazet débarque à Penfret. À la cale, une grosse embarcation charge des pierres destinées à la construction d'un nouveau phare à Penmarc'h. Le granit de Penfret se débite facilement, et les abords de la cale sont devenus une carrière. Il décrit Penfret comme la plus vaste île du groupe : 1 600 mètres de long sur 500 de large.", note: 8, theme: 'patrimoine', une: true
+          "text": "En 1894, le journaliste Ardouin-Dumazet débarque à Penfret. À la cale, une grosse embarcation charge des pierres destinées à la construction d'un nouveau phare à Penmarc'h. Le granit de Penfret se débite facilement, et les abords de la cale sont devenus une carrière. Il décrit Penfret comme la plus vaste île du groupe : 1 600 mètres de long sur 500 de large.", note: 7, theme: 'patrimoine', une: true
         },
         {
           "title": "Des canons contre les sous-marins",

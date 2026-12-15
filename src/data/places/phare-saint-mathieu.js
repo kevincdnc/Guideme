@@ -79,7 +79,7 @@ export default {
       nav: 'Anecdotes',
       title: 'Anecdotes',
       anecdotes: [
-        { title: "Une tour trop vieille pour Fresnel", text: "Au début du XIXe siècle, on veut installer à Saint-Mathieu une optique de Fresnel, bien plus puissante que les anciens feux. Mais la vieille tour de l'abbaye, d'origine médiévale, ne peut pas la porter. En 1830, on décide d'en bâtir une nouvelle, financée et suivie par le ministère de la Marine, et non par les Travaux publics. Le nouveau feu s'allume le 15 juin 1835. Les logements des gardiens, derrière la tour, ne sont achevés qu'en 1880." },
+        { title: "Une tour trop vieille pour Fresnel", text: "Au début du XIXe siècle, on veut installer à Saint-Mathieu une optique de Fresnel, bien plus puissante que les anciens feux. Mais la vieille tour de l'abbaye, d'origine médiévale, ne peut pas la porter. En 1830, on décide d'en bâtir une nouvelle, financée et suivie par le ministère de la Marine, et non par les Travaux publics. Le nouveau feu s'allume le 15 juin 1835. Les logements des gardiens, derrière la tour, ne sont achevés qu'en 1880.", note: 5 },
       ],
     },
   ],
