@@ -46,6 +46,7 @@ export default {
     {
       id: 'port',
       nav: 'Le port',
+      image: `${C}/9/9e/Audierne_P%C3%AAcheurs_sur_le_port_vers_1900.jpg`,
       title: 'Un port aussi précieux que dangereux',
       paragraphs: [
         "Entre la pointe de la Torche et la pointe du Raz, Audierne était le seul véritable abri. Vers 1840, quelque deux cents navires y faisaient relâche chaque année. Mais l'entrée était redoutable : les courants du raz, le plateau de la Gamelle, des bancs de sable instables, et surtout une barre, une lame qui se lève à l'entrée du port. La tempête du 4 février 1899 coûte la vie à dix-sept marins-pêcheurs d'Audierne.",
@@ -159,6 +160,55 @@ export default {
     { year: '2024', text: 'Inauguration de la voie verte du Youtar.' },
   ],
   archives: [
+    {
+      year: 'v. 1900',
+      src: `${C}/9/9e/Audierne_P%C3%AAcheurs_sur_le_port_vers_1900.jpg`,
+      caption: "Pêcheurs sur le port vers 1900, au temps de la sardine. Carte postale ND Phot.",
+      credit: 'Neurdein (ND Phot.), domaine public',
+      page: 'https://commons.wikimedia.org/wiki/File:Audierne_P%C3%AAcheurs_sur_le_port_vers_1900.jpg',
+    },
+    {
+      year: 'v. 1900',
+      src: `${C}/thumb/6/6c/Audierne.H%C3%B4tel_du_Commerce_et_quai.jpg/960px-Audierne.H%C3%B4tel_du_Commerce_et_quai.jpg`,
+      caption: "L'hôtel du Commerce, sur le quai : le 28 janvier 1894, le banquet d'inauguration du Youtar y retarda de plus de deux heures le départ du train. Carte postale.",
+      credit: 'Anonyme, domaine public',
+      page: 'https://commons.wikimedia.org/wiki/File:Audierne.H%C3%B4tel_du_Commerce_et_quai.jpg',
+    },
+    {
+      year: 'v. 1900',
+      src: `${C}/thumb/8/8b/130_Train_Audierne.jpg/960px-130_Train_Audierne.jpg`,
+      caption: "Le « youtar » au pont de Suguensou, le long du Goyen. Carte postale ND Phot.",
+      credit: 'Neurdein (ND Phot.), domaine public',
+      page: 'https://commons.wikimedia.org/wiki/File:130_Train_Audierne.jpg',
+    },
+    {
+      year: 'v. 1900',
+      src: `${C}/thumb/2/25/165_Gare_Audierne.jpg/960px-165_Gare_Audierne.jpg`,
+      caption: "La gare d'Audierne, terminus de la ligne de Douarnenez. Carte postale ND Phot.",
+      credit: 'Neurdein (ND Phot.), domaine public',
+      page: 'https://commons.wikimedia.org/wiki/File:165_Gare_Audierne.jpg',
+    },
+    {
+      year: 'v. 1900',
+      src: `${C}/thumb/1/11/Audierne.Pont_du_Goyen_et_quartier_du_Stum.jpg/960px-Audierne.Pont_du_Goyen_et_quartier_du_Stum.jpg`,
+      caption: "Le pont du Goyen et le quartier du Stum, où l'usine brûlait les algues pour en tirer la soude. Carte postale.",
+      credit: 'Anonyme, domaine public',
+      page: 'https://commons.wikimedia.org/wiki/File:Audierne.Pont_du_Goyen_et_quartier_du_Stum.jpg',
+    },
+    {
+      year: 'v. 1910',
+      src: `${C}/thumb/e/eb/179_Abri_du_marin_Audierne.jpg/960px-179_Abri_du_marin_Audierne.jpg`,
+      caption: "L'Abri du marin ouvert par Jacques de Thézac en 1901. Carte postale ND Phot.",
+      credit: 'Neurdein (ND Phot.), CC BY-SA 4.0',
+      page: 'https://commons.wikimedia.org/wiki/File:179_Abri_du_marin_Audierne.jpg',
+    },
+    {
+      year: 'v. 1900',
+      src: `${C}/thumb/2/26/Audierne.Place_du_March%C3%A9.jpg/960px-Audierne.Place_du_March%C3%A9.jpg`,
+      caption: "La place du Marché. Carte postale.",
+      credit: 'Anonyme, domaine public',
+      page: 'https://commons.wikimedia.org/wiki/File:Audierne.Place_du_March%C3%A9.jpg',
+    },
     {
       year: 'v. 1900',
       src: `${C}/thumb/d/d7/Audierne_Vue_du_port_1900.jpg/500px-Audierne_Vue_du_port_1900.jpg`,
