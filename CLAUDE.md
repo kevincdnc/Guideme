@@ -45,3 +45,14 @@
   Ne jamais y ajouter une valeur pour contourner le contrôle.
 - **Web et mobile** : mêmes composants et mêmes détails visuels (couleurs, pastilles, tailles, rayons) ;
   seules la mise en page et l'UX propres à chaque support diffèrent (l'UX mobile est travaillée : ne pas la casser).
+
+## Enrichissement par les livres (règles validées)
+
+- **15 anecdotes au plus par fiche.** Une nouvelle n'entre que si elle bat la plus faible de la fiche (note de la grille),
+  qui part alors en réserve. En réserve, les idées d'une fiche se classent de la meilleure à la moins bonne.
+  Les fiches qui dépassent déjà 15 seront ramenées à 15 lors de la phase d'équilibrage.
+- **Témoignage d'une seule personne** (souvenir non recoupé) : toujours au conditionnel ou attribué (« selon… »),
+  plafonné à 7/10, donc jamais publié directement, sauf s'il est confirmé par une 2e source.
+- **Phase d'équilibrage** (après les derniers livres Cap Sizun et Pays bigouden) : quand le récit est court et les
+  anecdotes nombreuses, réécrire un peu le récit pour y intégrer les anecdotes qui collent au propos (avant / après
+  à faire valider). Ces fiches serviront de référence pour les sous-régions suivantes.
