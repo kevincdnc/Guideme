@@ -13,6 +13,7 @@ import { NO_TRACK_KEY } from '../lib/trackKey.js';
 import { useAdminSession, rpc, signIn, signOut, signInPasskey, passkeyReady } from './adminAuth.js';
 
 import { enrichment } from './enrichment.js';
+import { ficheScore, scoreLabel } from './ficheScore.js';
 import { Reserve, ideasOf, pendingCount } from './Reserve.jsx';
 import { Pending, pendingInfos } from './Pending.jsx';
 import { sectionImages, imagePool } from '../lib/sectionImages.js';
@@ -242,10 +243,12 @@ function Fiches() {
             {r.ids.map((pid) => {
               const p = PLACES.find((x) => x.id === pid);
               const n = ideasPending[pid] || 0;
+              const q = ficheScore(drafts[pid] ? { ...p, ...drafts[pid] } : p).total;
               return (
                 <button key={pid} className={`st-item ${pid === id ? 'is-on' : ''}`} onClick={() => setId(pid)}>
                   <span>{p.shortTitle}</span>
                   <span className="st-item-marks">
+                    <span className="st-tag" title="Note de qualité de la fiche, sur 10">{scoreLabel(q)}</span>
                     {n > 0 && <span className="st-tag st-tag--y" title={`${n} contenu${n > 1 ? 's' : ''} en attente de publication`}>{n}</span>}
                     {dirty(pid) && <i className="st-dot" title="Modifications non publiées" />}
                   </span>
@@ -259,7 +262,7 @@ function Fiches() {
       <div className="st-editor">
         <header className="st-bar">
           <div>
-            <h1>{value.shortTitle}<ScoreBadge place={{ ...place, ...value }} /></h1>
+            <h1>{value.shortTitle}<QualityBadge place={{ ...place, ...value }} /><ScoreBadge place={{ ...place, ...value }} /></h1>
             <p>{dirty(id) && pub.phase === 'done' && (pub.ids || []).includes(id) && same(drafts[id], pub.snap?.[id])
               ? <span className="st-pill st-pill--ok">Publié · en ligne dans quelques minutes</span>
               : dirty(id) ? <span className="st-pill st-pill--draft">Brouillon enregistré dans ce navigateur</span> : <span className="st-pill">À jour avec le site</span>}</p>
@@ -556,6 +559,13 @@ function SectionPhoto({ place, section, onChange }) {
       </div>
     </div>
   );
+}
+
+// Note de qualité sur 10 (barème dans ficheScore.js), détail au survol
+function QualityBadge({ place }) {
+  const s = useMemo(() => ficheScore(place), [place]);
+  const detail = s.parts.map((x) => `${x.label} : ${scoreLabel(x.pts)}/${scoreLabel(x.max)} · ${x.detail}`).join('\n');
+  return <span className="st-score" title={detail}><b>Qualité {scoreLabel(s.total)}/10</b></span>;
 }
 
 function ScoreBadge({ place }) {

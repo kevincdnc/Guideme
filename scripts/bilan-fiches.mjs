@@ -19,6 +19,7 @@ const books = fs.readdirSync(enrichDir).filter((f) => f.endsWith('.json'))
 const publishedSrc = fs.readFileSync(path.join(root, 'src/data/studioPublished.js'), 'utf8');
 const published = JSON.parse(publishedSrc.slice(publishedSrc.indexOf('{'), publishedSrc.lastIndexOf('}') + 1));
 
+const { ficheScore } = await import(pathToFileURL(path.join(root, 'src/admin/ficheScore.js')));
 const words = (s) => (s || '').split(/\s+/).filter(Boolean).length;
 const score = (i) => i.score ?? i.item?.note ?? Number((i.origin || '').match(/grille (\d+)\/10/)?.[1]);
 
@@ -55,7 +56,8 @@ for (const id of ids) {
   if (!(p.practical || []).length) missing.push('pas d\'infos pratiques');
   if ((p.sources || []).length < 5) missing.push(`${(p.sources || []).length} sources seulement`);
 
-  console.log(`\n## ${p.title} (${id})\n`);
+  const q = ficheScore(p);
+  console.log(`\n## ${p.title} (${id}) · qualité ${String(q.total).replace('.', ',')}/10\n`);
   console.log(`Récit ${words(recit.join(' '))} mots · anecdotes ${an.length} (dont ${good.length} à 6+) · légendes ${legends.length} · photos ${photos} · archives ${archives} · sources ${(p.sources || []).length}`);
   console.log('\n**Pour progresser**');
   console.log(missing.length ? missing.map((m) => `- ${m}`).join('\n') : '- rien d\'évident : relire pour la qualité');
