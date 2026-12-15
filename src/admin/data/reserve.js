@@ -7904,5 +7904,131 @@ export default [
     "title": "À vérifier : l'aviateur de 1943, un témoignage seul",
     "text": "L'anecdote « 1943 : un aviateur repêché près de Tévennec » vient du seul souvenir de Jean Kerloc'h (Les derniers marins-paysans du cap Sizun, 2003, p. 67). Publiée juste avant la règle sur les témoignages d'une seule personne. À recouper (archives municipales de Cléden, familles Kersaudy et Coquet, presse de 1943) ; sinon, la remettre en réserve.",
     "origin": "Point à trancher, décembre 2026"
+  },
+  {
+    "id": "pilote-van-le-cargo-englouti-sur-une-dune-de-marl",
+    "place": "pointe-du-van",
+    "type": "anecdote",
+    "title": "Le cargo englouti sur une dune de maërl",
+    "score": 5,
+    "item": {
+      "title": "Le cargo englouti sur une dune de maërl",
+      "text": "Le 15 mai 1924, pris dans la brume, le cargo norvégien Trane heurte les rochers près de l'île de Sein. Remorqué par le baliseur Léon-Bourdelles puis par le remorqueur Puissant, il coule à mi-chemin entre la pointe du Van et le phare de Tévennec, sur une grande dune de maërl.",
+      "note": 5,
+      "theme": "drames-mer"
+    },
+    "origin": "Retirée de la fiche lors du pilote d'équilibrage (décembre 2026) : note 5 : sous le seuil de 6. Sources : celles de la fiche."
+  },
+  {
+    "id": "pilote-van-l-arche-de-la-paix",
+    "place": "pointe-du-van",
+    "type": "anecdote",
+    "title": "L'Arche de la Paix",
+    "score": 5,
+    "item": {
+      "title": "L'Arche de la Paix",
+      "text": "En novembre 1925, le naufrage de l'Arche de la Paix, un bateau de Douarnenez, à la pointe du Van, fait huit victimes et laisse dix orphelins.",
+      "note": 5,
+      "theme": "drames-mer"
+    },
+    "origin": "Retirée de la fiche lors du pilote d'équilibrage (décembre 2026) : note 5 : sous le seuil de 6 ; fait fort mais récit très court, à étoffer si une source le permet. Sources : celles de la fiche."
+  },
+  {
+    "id": "pilote-van-un-dcor-de-cinma",
+    "place": "pointe-du-van",
+    "type": "anecdote",
+    "title": "Un décor de cinéma",
+    "score": 5,
+    "item": {
+      "title": "Un décor de cinéma",
+      "text": "La chapelle Saint-They a servi de décor au film Qui a envie d'être aimé ?, d'Anne Giafferi, sorti en 2011.",
+      "note": 5,
+      "theme": "insolite"
+    },
+    "origin": "Retirée de la fiche lors du pilote d'équilibrage (décembre 2026) : note 5 : sous le seuil de 6. Sources : celles de la fiche."
+  },
+  {
+    "id": "pilote-van-la-cloche-qui-sonne-toute-seule",
+    "place": "pointe-du-van",
+    "type": "anecdote",
+    "title": "La cloche qui sonne toute seule",
+    "score": 3,
+    "item": {
+      "title": "La cloche qui sonne toute seule",
+      "text": "On prétend que la cloche de la chapelle sonne d'elle-même pour avertir les bateaux d'un danger, et les inviter à se placer sous la protection du saint.",
+      "note": 3,
+      "theme": "croyances"
+    },
+    "origin": "Retirée de la fiche lors du pilote d'équilibrage (décembre 2026) : doublon du « Le saviez-vous ? ». Sources : celles de la fiche."
+  },
+  {
+    "id": "pilote-van-moins-expose-que-le-raz",
+    "place": "pointe-du-van",
+    "type": "anecdote",
+    "title": "Moins exposée que le Raz",
+    "score": 3,
+    "item": {
+      "title": "Moins exposée que le Raz",
+      "text": "Un peu plus abritée des houles de suroît que sa voisine, la pointe du Van offre un visage plus doux et moins découpé. Elle garde pourtant fièrement l'entrée de la baie de Douarnenez.",
+      "note": 3,
+      "theme": "insolite"
+    },
+    "origin": "Retirée de la fiche lors du pilote d'équilibrage (décembre 2026) : 1re phrase intégrée au récit ; « moins découpé » contredit le récit (voir point à trancher). Sources : celles de la fiche."
+  },
+  {
+    "id": "pilote-van-toute-la-paroisse-sur-le-chantier",
+    "place": "pointe-du-van",
+    "type": "anecdote",
+    "title": "Toute la paroisse sur le chantier",
+    "score": 4,
+    "item": {
+      "title": "Toute la paroisse sur le chantier",
+      "text": "Quand une réparation était décidée, chacun s'y mettait : les charrettes allaient chercher les métaux à Pont-Croix, les bateaux d'Audierne déposaient la chaux et les planches au Vorlen, dans la baie des Trépassés, et l'on abattait les chênes pour la charpente.",
+      "note": 4,
+      "theme": "vie-autrefois"
+    },
+    "origin": "Retirée de la fiche lors du pilote d'équilibrage (décembre 2026) : note 4. Sources : celles de la fiche."
+  },
+  {
+    "id": "pilote-van-des-centaines-de-mgalithes",
+    "place": "pointe-du-van",
+    "type": "anecdote",
+    "title": "Des centaines de mégalithes",
+    "score": 4,
+    "item": {
+      "title": "Des centaines de mégalithes",
+      "text": "En 1922, Hyacinthe Le Carguet décrit la falaise nord du Cap Sizun comme une suite de dolmens, de Beuzec jusqu'à la pointe du Van, entre la voie romaine et le bord de la falaise. Beaucoup de grosses pierres avaient fini dans les clôtures des champs. Le groupe le plus important était à Kériolet, près de Trouguer, en Cléden : un seul champ d'une quarantaine d'ares en était couvert. La plupart ont été brisés pour récupérer la pierre.",
+      "note": 4,
+      "theme": "patrimoine"
+    },
+    "origin": "Retirée de la fiche lors du pilote d'équilibrage (décembre 2026) : note 4. Sources : celles de la fiche."
+  },
+  {
+    "id": "pilote-van-l-toile-du-nord-1893",
+    "place": "pointe-du-van",
+    "type": "anecdote",
+    "title": "L'Étoile-du-Nord, 1893",
+    "score": 4,
+    "item": {
+      "title": "L'Étoile-du-Nord, 1893",
+      "text": "En septembre 1893, la chaloupe Étoile-du-Nord, qui revient de la pêche aux homards, fait naufrage au large de Cléden. Trois hommes meurent, un seul survit.",
+      "note": 4,
+      "theme": "drames-mer"
+    },
+    "origin": "Retirée de la fiche lors du pilote d'équilibrage (décembre 2026) : note 4. Sources : celles de la fiche."
+  },
+  {
+    "id": "pilote-van-une-route-la-pioche-et-la-dynamite",
+    "place": "pointe-du-van",
+    "type": "anecdote",
+    "title": "Une route à la pioche et à la dynamite",
+    "score": 7,
+    "item": {
+      "title": "Une route à la pioche et à la dynamite",
+      "text": "En 1955, la route s'arrête au village de Kerludu : au-delà, un simple sentier descend au Vorlen. Pour y amener les voitures des mareyeurs, le marin-paysan Jean Kerloc'h obtient l'accord des propriétaires, qui cèdent leurs terres gratuitement. Pendant deux hivers, les marins du Cap viennent bénévolement avec pelles et pioches. À Toul Fanch, au-dessus d'une grève de galets d'au moins trente mètres, la roche est si dure que la pioche mord à peine : le maire signe des bons de dynamite, qu'il faut aller chercher à Poullan chez le dynamiteur Henri Deuffic. Il faut trois charges pour passer. Au printemps 1956, le port est enfin accessible. Jean Kerloc'h remet la « médaille des crabes » aux 61 marins qui ont aidé, et inscrit leurs noms sur un tableau d'honneur. La première voiture à descendre est celle d'un dentiste d'Audierne, M. Guibourg, qui ne marchait qu'avec deux cannes.",
+      "note": 7,
+      "theme": "vie-autrefois"
+    },
+    "origin": "Retirée de la fiche lors du pilote d'équilibrage (décembre 2026) : résumée dans le récit (partie « Le Vorlen ») ; texte complet gardé ici. Sources : celles de la fiche."
   }
 ];
