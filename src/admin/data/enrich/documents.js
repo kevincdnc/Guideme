@@ -9,6 +9,7 @@ import qda2012 from './qda-2012.json';
 import dnz2000 from './dnz-2000.json';
 import gou2001 from './gou-2001.json';
 import hpb2002 from './hpb-2002.json';
+import csz2014 from './csz-2014.json';
 
 export const DOCUMENTS = [
   {
@@ -178,9 +179,36 @@ export const DOCUMENTS = [
       ],
     },
   },
+  {
+    id: 'csz-2014',
+    type: 'Livre',
+    title: "Le Cap Sizun, d'Audierne à l'île de Sein",
+    author: 'Henri Peuziat',
+    publisher: 'Éditions Sutton, Saint-Avertin, coll. « Mémoire en images »',
+    year: 2014,
+    pages: 128,
+    isbn: '978-2-8138-0805-9',
+    scanned: '2026-12-15',
+    status: 'Lu',
+    missing: "Livre complet photographié (68 doubles pages, quelques doublons). Plusieurs titres et numéros de cartes illisibles ou coupés",
+    iconography: "Environ 230 cartes postales anciennes et photos commentées : éditeurs ND Phot., LL, ELD, Collection Villard (avant 1930), puis Éditions Jean, Réma, Jack, Gaby (après-guerre). Pas de crédit par carte ; « droits réservés pour les ayants droit non identifiés »",
+    summary: "Un parcours en cartes postales anciennes d'Audierne à l'île de Sein : Poulgoazec et les rives du Goyen, le vieil Audierne (port, conserveries, Youtar, mât Fenoux, viviers, sauvetage), portraits et souvenirs (« Paroles de grand-père »), langoustiers et thoniers, Sainte-Évette, Esquibien, Primelin et Saint-Tugen, Plogoff, la pointe du Raz, les phares et l'île de Sein, puis les hôtels, les fêtes et la publicité d'autrefois. Chaque carte a un court commentaire d'un enfant du pays.",
+    novelty: "Surtout de la petite histoire d'Audierne (hôtels, usines, viviers, noms de bateaux, banquet du Youtar en 1894) : 1 anecdote publiée directement (Audierne), 49 idées et points à vérifier en réserve. Son vrai intérêt : un inventaire de 188 illustrations, dont une soixantaine de cartes postales suggérées pour illustrer le récit de nos fiches (Audierne, pointe du Raz, Ar-Men, Tévennec, Sein, Pont-Croix).",
+    rating: {
+      score: 2,
+      verdict: "Un beau livre de cartes postales, précieux pour choisir des images anciennes, mais léger en faits neufs hors d'Audierne.",
+      criteria: [
+        ['Faits neufs pour nos fiches', "168 infos neuves sur 193 (17 déjà sur nos fiches), dont 58 jugées fortes, surtout pour Audierne"],
+        ['Publié sur le site', "1 anecdote (Audierne : le banquet qui retarda le train) ; 49 idées en réserve"],
+        ['Matière pour de nouvelles fiches', "Moyenne : Sainte-Évette, Esquibien, Primelin et Saint-Tugen, Plogoff, Poulgoazec"],
+        ['Fiabilité', "Moyenne : souvenirs et commentaires d'un passionné, peu sourcés ; 8 écarts avec nos fiches notés (Tévennec, Grand Site, mât Fenoux…)"],
+        ['Images utilisables', "Pas le scan : retrouver les originaux. Les cartes d'avant 1930 (ND, LL, ELD, Villard) sont probablement libres ; celles d'après-guerre (Jean, Réma, Jack) sont sous droits"],
+      ],
+    },
+  },
 ];
 
-export const DATA = { 'biet-2020': biet2020, 'ptp-2026': ptp2026, 'qda-2012': qda2012, 'dnz-2000': dnz2000, 'gou-2001': gou2001, 'hpb-2002': hpb2002 };
+export const DATA = { 'biet-2020': biet2020, 'ptp-2026': ptp2026, 'qda-2012': qda2012, 'dnz-2000': dnz2000, 'gou-2001': gou2001, 'hpb-2002': hpb2002, 'csz-2014': csz2014 };
 
 // Pays traditionnel d'une commune sans fiche (pour ranger les lieux à créer). Absent : « Autres pays ».
 export const COMMUNE_PAYS = {

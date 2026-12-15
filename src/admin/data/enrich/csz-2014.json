@@ -1,0 +1,6366 @@
+{
+ "infos": [
+  {
+   "id": "csz-i0001",
+   "page": "2",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cap Sizun",
+     "commune": "Cap Sizun"
+    }
+   ],
+   "text": "Les habitants du Cap Sizun se disent « Capistes » : l'auteur, natif du Cap, parle de « Capistes de naissance ou de cœur ». Il dédie le livre à sa famille, réunie au quartier du Stiri, à Audierne, en 1937.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0002",
+   "page": "7",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cap Sizun",
+     "commune": "Cap Sizun"
+    }
+   ],
+   "text": "Selon l'auteur, plusieurs écrivains ont fait de brefs séjours au Cap Sizun et en ont tiré quelques pages : Jacques Cambry en 1795, Jean-François Brousmiche en 1841, Gustave Flaubert en 1847, François Coppée en 1880 et Guy de Maupassant en 1882.",
+   "note": "Cambry, Brousmiche et Maupassant sont déjà cités pour d'autres lieux dans dnz-2000 et hpb-2002 ; le séjour de Maupassant au Cap en 1882 n'est confirmé par aucun autre livre traité.",
+   "flag": "doute",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0003",
+   "page": "8",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-raz"
+    }
+   ],
+   "text": "En 1883, l'écrivain Émile Zola visite la pointe du Raz, d'après l'auteur du livre.",
+   "note": "Zola passe cet été-là à Sainte-Marine, près de Bénodet (hpb-i3020).",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0004",
+   "page": "8",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-raz"
+    }
+   ],
+   "text": "Selon l'auteur, trois ans avant la visite de Zola (donc en 1880), l'actrice Sarah Bernhardt aurait ponctué sa visite au phare du Raz d'un simple et émouvant « Quelle joie de me taire ! ».",
+   "note": "Livre : passage de Sarah Bernhardt en 1880 (trois ans avant Zola, 1883), au phare du Raz, avec la phrase « Quelle joie de me taire ! ». Fiche pointe-du-raz (légende) : séjour de douze jours à Audierne que les mémoires de l'actrice (1907) placent « il y a trente-cinq ans », soit au début des années 1870. La phrase n'est pas dans ce récit.",
+   "flag": "doute",
+   "interet": "fort",
+   "statut": "contredit"
+  },
+  {
+   "id": "csz-i0005",
+   "page": "8",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "L'auteur cite des toiles consacrées à Audierne : La Plage d'Audierne d'Emmanuel Lansyer (1870), Le Quai d'Audierne de Lucien Simon (1922), Le Port d'Audierne d'Albert Marquet (1928), Audierne, vue sur le port de Bernard Buffet (1973). Il ajoute trois peintres polonais, Roman Kramsztyk (Rue à Audierne et Port breton d'Audierne, 1911), Léopold Gottlieb (Le Port d'Audierne, 1912) et Jan Rubczak (Le Port à Audierne en Bretagne, 1914), et l'Américain Abel Warshawsky (Sardine boats in Audierne, 1927).",
+   "note": "La fiche (anecdote « Le port des peintres ») cite Signac, Marquet, Lucien Simon, Buffet et Gritchenko : Marquet, Simon et Buffet y sont déjà, pas leurs toiles datées ni Lansyer, Kramsztyk, Gottlieb, Rubczak et Warshawsky.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0006",
+   "page": "8",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cap Sizun",
+     "commune": "Cap Sizun"
+    }
+   ],
+   "text": "L'auteur associe aussi aux quais, plages, chemins et villages du Cap Sizun les chevalets de Jules Noël, Xavier de Langlais, Henri Royer, Da Silva et Henri Matisse, sans citer ni œuvre ni lieu précis.",
+   "note": "Aucune œuvre ni date : ne pas affirmer que Matisse a peint à Audierne.",
+   "flag": "doute",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0007",
+   "page": "9",
+   "dests": [
+    {
+     "kind": "bretagne"
+    }
+   ],
+   "text": "Légende d'une carte postale d'Audierne : Groix aurait été le premier port thonier de France de 1870 à 1940 et y aurait introduit la pêche au thon en Bretagne. Les premiers thoniers dits « dundee » (de l'anglais « dandy ») ont des coques affinées à « culs plats ». Dans les années 1940, la motorisation les relègue dans les cimetières marins.",
+   "note": "Déjà dans biet-2020 (biet-i037 : Groix et Étel se disputent le titre de premier port thonier ; biet-i038 : dundees « à cul plat »). Revendication de « premier port » contestée : à ne pas reprendre comme un fait.",
+   "flag": "doute",
+   "interet": "moyen",
+   "statut": "deja"
+  },
+  {
+   "id": "csz-i0008",
+   "page": "10",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Poulgoazec",
+     "commune": "Plouhinec"
+    },
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Vue panoramique prise de Poulgoazec : au premier plan le village, l'anse et le lavoir de Locquéran ; à l'arrière-plan l'extrémité est du quai d'Audierne, les hauteurs du Clos des Capucins et le chemin de halage vers la jetée du Raoulic.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0009",
+   "page": "10",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Selon l'auteur, les patrons pêcheurs et les marins plouhinécois (de Plouhinec, sur la rive d'en face) ont toujours formé la majorité des équipages des bateaux immatriculés à Audierne : pinasses, chaloupes, canots, pontés, sloops, chalutiers, langoustiers, « culs de poule » et thoniers.",
+   "note": "La fiche ne dit pas que les équipages venaient surtout de la rive de Plouhinec.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0010",
+   "page": "11",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Au bord du port d'Audierne, Ar chall kamm est le vieux môle de l'abri du marin, édifié dès 1766, rehaussé en 1791 et surélevé en 1830. Le livre ne traduit pas le nom breton (kamm signifie « courbe, tordu »).",
+   "note": "Le livre parle de « l'abri du marin » dès 1766 ; la fiche place l'Abri du marin de Jacques de Thézac en 1901 près de la grève des Capucins : il peut s'agir d'un autre abri ou d'un même site, à vérifier. Sens de chall non donné.",
+   "flag": "doute",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0011",
+   "page": "11",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Poulgoazec",
+     "commune": "Plouhinec"
+    },
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "À Poulgoazec, quais et cale de débarquement, usines ou « friteries » Chancerelle et Émile Goyen : le rôle maritime du village a toujours été de première importance. Le comblement de la crique du Scluz et de l'anse Saint-Jérôme a fait disparaître le lavoir et le chantier naval, en même temps que se développaient les équipements du port, comme la criée construite en 1976.",
+   "note": "La fiche situe la criée à Poulgoazec sans en donner l'année.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0012",
+   "page": "12",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    },
+    {
+     "kind": "fiche",
+     "id": "pont-croix"
+    }
+   ],
+   "text": "Le Goyen prend sa source au village de Pengoyen, à Ploneis. Près de Pont-Croix il reçoit deux affluents : le Lochrist (rive droite, vers Lanviscar) et le ruisseau de Poulguidou (rive gauche, à Keridreuff). Pas moins de 25 moulins, dont le moulin-mer de Pont-Croix, jalonnent son bassin versant.",
+   "note": "La fiche pont-croix parle déjà du moulin à marée ; pas du chiffre de 25 moulins.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0013",
+   "page": "12",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Un premier pont entre Audierne et Plouhinec date de 1856. Il est resté en service vingt-cinq ans avant d'être remplacé par le pont métallique en fer (celui de la carte postale).",
+   "note": "Livre : premier pont de 1856, remplacé au bout de 25 ans (vers 1881) par le pont de fer. Fiche : le pont de 1856 est lui-même « métallique à péage », fermé en 1880 et remplacé par un pont à travée mobile. Le livre ne dit pas de quoi était fait le pont de 1856.",
+   "flag": "doute",
+   "interet": "fort",
+   "statut": "contredit"
+  },
+  {
+   "id": "csz-i0014",
+   "page": "13",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Le pont de fer du Goyen comptait quatre travées fixes de 18 mètres et une volée centrale en deux parties mobiles levantes. La chaussée avait 2 mètres de large, bordée de deux trottoirs de 60 centimètres. L'anse du Stum pouvait abriter des centaines de chaloupes.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0015",
+   "page": "13",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Le livre indique que le pont métallique « rendit son tablier » en 1923 (phrase en suspens, sans précision sur ce qui lui est arrivé ni sur son remplaçant).",
+   "note": "Formulation ambiguë à vérifier.",
+   "flag": "doute",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0016",
+   "page": "16",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Dicton de marins cité en légende : « Vent du nord, poissons dans les ports. Rougeur du matin fait trembler le marin ; rougeur du soir lui apporte l'espoir. À la Sainte-Catherine, les sardines tournent l'échine ; à la Saint-Blaise, tiens donc elles reparaissent. » (les sardines quittent la côte à la Sainte-Catherine, le 25 novembre, et reviennent à la Saint-Blaise, le 3 février).",
+   "note": "Dicton, non vérifié comme règle.",
+   "flag": "tradition",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0017",
+   "page": "18",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Locquéran",
+     "commune": "Plouhinec"
+    }
+   ],
+   "text": "Sous la protection du château et des frondaisons du domaine de Locquéran, les bateaux de pêche ont longtemps utilisé le mouillage calme et sûr du lieu-dit Trochu, à la pointe de Paouen.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0018",
+   "page": "19",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Poulgoazec",
+     "commune": "Plouhinec"
+    },
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Au débouché du pont, l'usine Jean Hénaff (ancienne usine des frères Audigan) a fonctionné de 1919 à sa fermeture en 1973 : c'était le fleuron des conserveries du Cap Sizun. Elle emploie, comme les autres, une main-d'œuvre féminine à 80 %, surtout pour la préparation et la mise en boîtes. Vers 1950, le site compte environ 90 employés ; les hommes sont mécaniciens, manutentionnaires, conducteurs. En 1960, l'usine du Cap arrête sa filière « poisson ».",
+   "note": "1919 (rachat à Plouhinec par les fils Hénaff) et arrêt du poisson en 1960 déjà dans hpb-2002 (hpb-i4053, hpb-i4056). Nouveaux : usine précédente (Audigan frères), fermeture en 1973, 80 % de femmes, 90 employés.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0019",
+   "page": "19",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    },
+    {
+     "kind": "lieu",
+     "name": "Cap Sizun",
+     "commune": "Cap Sizun"
+    }
+   ],
+   "text": "Depuis les années 1880, le Cap Sizun a compté jusqu'à 24 friteries ou sardineries, dont 19 à Plouhinec et Audierne.",
+   "note": "La fiche donne 16 conserveries en 1902 et 12 en 1903 pour Audierne et Poulgoazec : décomptes différents, pas forcément contradictoires.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0020",
+   "page": "19",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Pouldreuzic",
+     "commune": "Pouldreuzic"
+    },
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Sur une facture de 1938, la maison Jean Hénaff Fils et Cie annonce des usines de culture et de production à Pouldreuzic et à Audierne, avec le pâté de porc pur en spécialité. Selon le livre, avant la Seconde Guerre mondiale, l'usine du pays bigouden commercialise déjà son pâté de porc emblématique.",
+   "note": "Déjà dans hpb-2002 (hpb-i4052, hpb-i4053).",
+   "interet": "moyen",
+   "statut": "deja"
+  },
+  {
+   "id": "csz-i0021",
+   "page": "20",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Fondée par Amédée de Lécluse dans les années 1870, l'usine du Stum traite les pains de soude obtenus en brûlant le goémon dans les nombreux fours qui jalonnent la côte sud du Cap Sizun. Elle emploie une trentaine d'ouvriers à ses débuts et encore une douzaine à l'arrêt de son activité, au début des années 1950.",
+   "note": "La fiche date l'installation de 1879 et l'arrêt de 1954 : compatible. Nouveau : nom du fondateur et effectifs. Une Mme Delécluse d'Audierne apparaît dans hpb-i3078.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0022",
+   "page": "20",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "En 1901, une facture de 180 francs est établie par la maison de Lécluse – Trévoëdal Frères, négociants à Audierne, au nom de Pierre Nédélec, de Guengat, pour 120 barriques de soude à 1,50 franc la barrique.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0023",
+   "page": "21",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Vers 1890, les premiers abords de l'anse du Stum sont remblayés pour recevoir les installations de la future gare d'Audierne, qui ouvre en 1894 avec cinq services : bâtiment des voyageurs, atelier, remise, halle locale et halle à marée. Le livre souligne alors la prospérité maritime et commerciale d'Audierne et l'importance des foires de Pont-Croix.",
+   "note": "L'année 1894 (mise en service du train) est déjà dans la fiche.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0024",
+   "page": "22",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Le Youtar en quelques chiffres : exploité de 1894 à 1938, il reprend du service de 1941 à 1946. La ligne de 20 kilomètres relie Audierne à Douarnenez ; quatre haltes (Pont-Croix, Beuzec, Poullan et Lestrivin) ; vitesse moyenne de 22 km/h ; trajet de 50 minutes ; trois trains par jour dans chaque sens. La gare de Pont-Croix est atteinte en une douzaine de minutes.",
+   "note": "La fiche (anecdote et frise) s'arrête en 1938 ; elle ne mentionne pas la reprise de 1941 à 1946 ni les haltes. 20 km (livre) et 19,8 km (fiche) concordent.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0025",
+   "page": "22",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Sur le Youtar, un chef de gare, François Pierre, et un mécanicien, Louis Boëdec, sont nommés dans le livre.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0026",
+   "page": "22",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Paysans, pêcheurs, marins d'État et de commerce, séminaristes et premiers touristes empruntent le Youtar : le livre lui prête un impact social et économique indéniable.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0027",
+   "page": "23",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "La locomotive Corpet-Louvet n° 12 « Landerneau » tractait le Youtar, un « mangeur de bouillie » qui allait de Pont-Croix à Douarnenez en une quarantaine de minutes et assurait aussi le transport du poisson, dans un parcours à la fois champêtre et fluvial.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0028",
+   "page": "24",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "En 1912-1913, la gare d'Audierne doit passer de trois à cinq voies pour accueillir aussi le « train carottes », qui relie Pont-l'Abbé en deux heures en passant par Pont-Croix, Plouhinec, Plozévet, Landudec (lecture partielle), Pouldreuzic, Plovan, Tréogat et Plonéour. Cette ligne ferme en 1935.",
+   "note": "Fiche : ouverture en 1912, fermeture en 1935 (déjà). Nouveaux : durée de deux heures, gare portée à cinq voies, liste des haltes (texte partiellement coupé sur la photo).",
+   "interet": "moyen",
+   "statut": "deja"
+  },
+  {
+   "id": "csz-i0029",
+   "page": "24",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Deux chansons sont citées en légende pour le Youtar : un refrain attribué à Richard Anthony (né en 1938), « J'entendrai siffler ce train toute ma vie », et une chanson populaire où les vaches, dans les champs, regardent passer le train.",
+   "note": "Citations de chansons, non vérifiées.",
+   "flag": "tradition",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0030",
+   "page": "25",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Selon le livre, l'estuaire du Goyen est le seul havre d'une certaine envergure en baie d'Audierne et accueille navires et gens de mer de tous horizons depuis des temps immémoriaux.",
+   "note": "Même idée que l'anecdote « Le seul vrai havre entre la Torche et le Raz ».",
+   "interet": "faible",
+   "statut": "deja"
+  },
+  {
+   "id": "csz-i0031",
+   "page": "26",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Les travaux d'aménagement des places d'Audierne sont entrepris à la Révolution ; des ruines de Poulgoazec, rachetées ou récupérées par la municipalité, servent de remblai pour combler la vasière. Le site s'organise autour de deux axes, les actuelles rues Louis Pasteur et Danton ; plus tard, le développement de la « ville » s'appuiera sur la trame tissée par l'implantation des usines.",
+   "note": "Début de phrase coupé sur la photo (verbe lu « [ache]tées ») : lecture partielle.",
+   "flag": "doute",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0032",
+   "page": "27",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Dès le XIVe siècle, l'activité des rouliers (navires de cabotage) se développe avec l'essor des pêcheries et des saleries : les Capistes vont vers Bordeaux et l'Espagne échanger poissons séchés, céréales, épices, toiles, bois et vin. Aux XVe et XVIe siècles, Audierne arme, selon l'auteur, 100 navires de 60 tonneaux en moyenne, son commerce va de Gibraltar aux Flandres, et elle devient, au tournant des XVIe et XVIIe siècles, « le premier port de cabotage de Bretagne ».",
+   "note": "Affirmation de l'auteur, sans source citée : la fiche ne parle que des environ 200 navires de 1840 et de la flotte perdue de 1618 (légende).",
+   "flag": "doute",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0033",
+   "page": "28",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Au XVIIIe siècle, la concurrence des Anglais et des Hollandais frappe le cabotage d'Audierne et fait fortement baisser la population ; le port est souvent décrit comme « en ruine ». En 1790, la ville ne compte plus que 1 100 habitants.",
+   "note": "La fiche cite 199 naufrages de 1724 à 1789 mais pas ce déclin.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0034",
+   "page": "28",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Au XIXe siècle, l'industrie sardinière apporte la prospérité : de 1860 à 1900, la population d'Audierne passe à 4 600 habitants. Le livre compte 500 chaloupes et plus de 2 500 marins qui partent à l'aube et reviennent en fin d'après-midi. Conserveries (« fritures »), môle du Raoulic, chemin de halage, quais, cales et signalisation améliorent l'accueil des bateaux.",
+   "note": "Livre p. 28 : plus de 2 500 marins ; livre p. 34 : 3 500 marins sur plus de 500 chaloupes ; fiche : 3 500 inscrits maritimes et près de 500 chaloupes en 1901. Chiffres de nature différente (marins embarqués / inscrits) ou imprécision : à ne pas trancher.",
+   "flag": "doute",
+   "interet": "moyen",
+   "statut": "contredit"
+  },
+  {
+   "id": "csz-i0035",
+   "page": "29",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Détritus de sardines, jus, huiles et saumures sont à l'origine de très fortes odeurs. Selon l'auteur, le manque d'hygiène provoque des épidémies catastrophiques : boues et ordures s'accumulent, il n'y a pas de planchers dans les habitations, les déchets de toute nature sont jetés directement dans le port (c'est la technique de la « jaille »). En 1885, le choléra fait plus de 140 victimes ; dix ans plus tôt, un curage du port avait été nécessaire parce que les détritus empêchaient d'accoster aux cales. Le Goyen est une eau quasi stagnante d'une saleté « indescriptible ».",
+   "note": "Le choléra de 1885 (144 morts) et les maisons sans plancher sont déjà dans la fiche (anecdote « Le choléra de 1885 ») ; nouveaux : l'origine par les déchets de sardines, les rejets dans le port et le curage de 1875.",
+   "interet": "fort",
+   "statut": "deja"
+  },
+  {
+   "id": "csz-i0036",
+   "page": "30",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "En 1896, des travaux d'assainissement sont menés à Audierne : des canalisations d'eau potable sont créées, la place du marché et la Grand-Rue sont pavées.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0037",
+   "page": "30",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Un lavoir est établi « en ville », sur la route de la pointe du Raz. Il existe aussi de nombreux lavoirs de quartier à Audierne : Pen Ar Liors, Stiri, Kervreac'h, Kerhuon, etc.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0038",
+   "page": "31",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Entre le centre et le pont, le quai et ses chaloupes, l'école et la gare toute proche forment un axe majeur d'Audierne et le théâtre d'une intense activité. Sur le quai se côtoient pêcheurs et Capistes de la campagne, au son du trot des chevaux et des roues de charrettes ; bérets et vareuses cohabitent avec blouses et chapeaux à guides.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0039",
+   "page": "32",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "À l'entrée de la ville, on voit se rencontrer chaque jour les milieux rural et maritime, en bateau, à pied, en charrette ou en char à bancs ; seule la bicyclette symbolise, selon l'auteur, les « privilèges » des représentants de l'Administration.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0040",
+   "page": "32",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    },
+    {
+     "kind": "lieu",
+     "name": "Trouguer",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Les maisons montent à l'assaut du Roz d'Audierne, coiffé de l'inévitable moulin à vent. Les années 1920 marquent la fin de la meunerie traditionnelle, concurrencée par les minoteries. Certains moulins sont parvenus jusqu'à nous, de l'abandon à la ruine ou, comme à Trouguer, à Cléden-Cap-Sizun, réhabilités.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0041",
+   "page": "33",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "La rogue, fabriquée surtout dans les pays scandinaves à partir d'œufs de morue, était l'appât de choix pour la pêche à la sardine ; elle arrivait en barils alignés le long des quais d'Audierne. Appâter demandait flair et doigté, et la « levée » de la sardine en dépendait. Le prix de la sardine était fixé au millier : un panier « audiernais » contenait 175 sardines, il en fallait six pour atteindre le millier « grand compte », soit 1 050 sardines (le nombre variait selon les ports).",
+   "note": "La rogue est déjà évoquée dans dnz-2000 et hpb-2002 (Douarnenez, Île-Tudy) mais pas ce détail du panier audiernais. Chiffre 175 partiellement coupé sur la photo, confirmé par 6 x 175 = 1 050.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0042",
+   "page": "34",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "À la fin du XIXe siècle, 3 500 marins sont embarqués sur plus de 500 chaloupes à Audierne : époque glorieuse de la pêche au petit poisson bleu.",
+   "note": "Même chiffres que la fiche (3 500 inscrits, près de 500 chaloupes en 1901).",
+   "interet": "moyen",
+   "statut": "deja"
+  },
+  {
+   "id": "csz-i0043",
+   "page": "34",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    },
+    {
+     "kind": "bretagne"
+    }
+   ],
+   "text": "D'après le livre, la technique de l'appertisation, mise au point par Nicolas Appert « dès 1790 », a fait voyager « Dame Sardine » dans le monde entier.",
+   "note": "Autres livres traités : premières conserves d'Appert vers 1796 (hpb-i2064, dnz-i2014). La date de 1790 est à vérifier.",
+   "flag": "doute",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0044",
+   "page": "34",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Un dicton local cité en légende : « Si tu sais pas quoi faire, t'as qu'à aller sur le port ; y'a toujours quéque chose à voir ! » Voici un siècle, les mots « loisirs » et « activités » restaient à inventer ; les allées et venues des bateaux rythmaient la vie quotidienne.",
+   "note": "Propos rapporté sans source.",
+   "flag": "tradition",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0045",
+   "page": "35",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Sur une carte animée du quai, une demi-douzaine de marins sont « spontés » (mot breton : effrayés) par le passage d'un homme accompagné d'une femme, qui plus est en pantalon blanc et chapeau fantaisie.",
+   "note": "Observation de l'auteur sur une carte postale, pas un fait documenté.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0046",
+   "page": "35",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    },
+    {
+     "kind": "lieu",
+     "name": "Poulgoazec",
+     "commune": "Plouhinec"
+    }
+   ],
+   "text": "Les Audiernais appellent le bassin du port « le poul » (breton poull, « mare, bassin ») ; sur l'autre bord, les quais de Poulgoazec, près desquels on reconnaît l'usine Chancerelle et l'abri du marin.",
+   "note": "Traduction de poull ajoutée (le livre ne la donne pas).",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0047",
+   "page": "36",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Sur une carte d'Audierne intitulée « Pêcheurs de Homards », un sloop demi-ponté, le A47 Coq du Loch, est amarré au quai, près de la cale désertée.",
+   "note": "À rapprocher du Cap-Sizun, réplique d'un sloop langoustier, cité par la fiche.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0048",
+   "page": "36",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    },
+    {
+     "kind": "fiche",
+     "id": "pont-croix"
+    }
+   ],
+   "text": "Si Audierne est le cœur maritime du Cap Sizun, le pays reste profondément rural : Pont-Croix s'enorgueillit de sa foire, Audierne se flatte de son « sacro-saint marché », et l'activité se concentre alors sur les places. Ventes et achats sont l'affaire des femmes ; les hommes ont d'autres préoccupations ; les charrettes transportent du bois en fagots. Chapellerie, mercerie et alimentation s'alignent en fond de place, les étals s'abritent sous des protections blanches.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0049",
+   "page": "37",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Sur la place du marché, face à l'hospice de vieillards, le cabinet dentaire de John Grossley occupait l'étage d'un immeuble (à gauche sur la carte postale).",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0050",
+   "page": "37",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Sur la place du marché d'Audierne, le marché aux sabots de bois, les boutou koad (« chaussures de bois »), se tient à même le sol : plusieurs tailles, mais un seul modèle.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0051",
+   "page": "38",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "En 1900, Audierne comptait 68 buvettes, dont beaucoup jalonnaient le quai et la Grand-Rue (actuelle rue Louis Pasteur). Plutôt sobre à bord, le marin pouvait sacrifier à quelques penchants une fois à terre. Sur la carte postale, le deuxième bâtiment à droite est la mairie.",
+   "note": "Chiffre donné par l'auteur sans source. La Grand-Rue porte aujourd'hui le nom de Louis Pasteur.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0052",
+   "page": "38",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Si les maris pouvaient faire l'objet d'une attention bien affûtée, ce sont les femmes qui se chargeaient de la vente du poisson sur le quai, tout en s'adonnant au « tricot-bavardage », sous l'œil vigilant ou complaisant du préposé de l'Administration.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0053",
+   "page": "39",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Les sloops sardiniers rentraient souvent à Audierne en louvoyant sous misaine. Par beau temps, certains tenaient le mouillage en rade de Sainte-Évette : les équipages venaient alors parfois à terre, les mousses étant chargés de garder le sloop.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0054",
+   "page": "40",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Selon le livre, les bateaux sculptés dans la pierre de l'église Saint-Raymond témoignent de la prospérité fondée sur la pêche et le cabotage international ainsi que du mécénat des armateurs d'Audierne.",
+   "note": "Livre : bateaux sculptés = signe du mécénat des armateurs d'Audierne. Fiche (anecdote « Des bateaux sculptés sur l'église ») : d'après l'historien Daniel Bernard, ce sont les marins qui les ont sculptés eux-mêmes, dans des édifices payés de leurs deniers.",
+   "flag": "doute",
+   "interet": "fort",
+   "statut": "contredit"
+  },
+  {
+   "id": "csz-i0055",
+   "page": "40",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Selon le livre, le clocher de l'église Saint-Raymond d'Audierne est le seul de style baroque en Cornouaille.",
+   "note": "Affirmation « le seul » non vérifiée : à confirmer (Mérimée / POP) avant tout usage.",
+   "flag": "doute",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0056",
+   "page": "40",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    },
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    },
+    {
+     "kind": "lieu",
+     "name": "Primelin",
+     "commune": "Primelin"
+    },
+    {
+     "kind": "lieu",
+     "name": "Poullan-sur-Mer",
+     "commune": "Poullan-sur-Mer"
+    },
+    {
+     "kind": "lieu",
+     "name": "Plogoff",
+     "commune": "Plogoff"
+    }
+   ],
+   "text": "Des chaloupes, des vaisseaux et des « carvelles » sont sculptés sur les églises de Cléden, Primelin, Poullan, Plogoff et Audierne. On y lit toutes les mâtures : mât de misaine, mât d'artimon, grand mât et beaupré.",
+   "note": "La fiche audierne ne cite que Saint-Raymond.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i0057",
+   "page": "41",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    },
+    {
+     "kind": "lieu",
+     "name": "Cap Sizun",
+     "commune": "Cap Sizun"
+    }
+   ],
+   "text": "Sur une photographie de mariage dans le Cap Sizun, trois types de coiffes sont représentés : la jibilinenn de l'île de Sein, la kapenn et la penn sardin. Les hommes portent bérets ou casquettes, accrochés à l'enseigne des contributions indirectes (le bureau de tabac).",
+   "note": "Kapenn déjà dans gou-2001 (gou-i1023) ; penn sardin déjà dans biet-2020, dnz-2000, gou-2001, hpb-2002. Le nom jibilinenn n'apparaît pas dans la fiche ile-de-sein ; le livre ne dit pas si c'est la coiffe blanche ou la noire.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1001",
+   "page": 42,
+   "dests": [
+    {
+     "kind": "finistere"
+    }
+   ],
+   "text": "Le patron et son mousse portent des sabots-bottes, les boutou kignou (en bois et cuir), et une grande cape à capuche descendant jusqu'aux pieds, le kapo braz (« grand capuchon »), en toile à voile doublée d'un kapo lenn, une couverture cousue à l'intérieur. Il leur arrivait de dormir tout habillés ainsi dans les abris.",
+   "note": "Le livre ne traduit pas kapo lenn autrement que par la description de la couverture. Traduction de kapo braz ajoutée hors livre.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1002",
+   "page": 42,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Les ouvrières des conserveries (sardinières coupant le poisson) commençaient à travailler dès 12-13 ans. Les journées étaient interminables, et l'hygiène comme les salaires n'étaient pas la priorité.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1003",
+   "page": 43,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Le noir est la couleur des habits du dimanche dans le costume d'Audierne (carte postale « Costume d'AUDIERNE »).",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1004",
+   "page": 43,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-croix"
+    }
+   ],
+   "text": "La foire lipig de Pont-Croix se tenait un jeudi par mois. Les ruraux s'y rendaient à pied, parfois avec un cochon, comme l'éleveur de Mahalon de la carte postale.",
+   "note": "Le livre ne donne pas le sens de « lipig ».",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1005",
+   "page": 44,
+   "dests": [
+    {
+     "kind": "finistere"
+    },
+    {
+     "kind": "lieu",
+     "name": "Plouhinec",
+     "commune": "Plouhinec"
+    },
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Les illustrations de pochettes du livre sont de Georges Géo Fourrier (1898-1966) : « Armor n° 10 : pêcheur du Cap Sizun », « Breiz Gwechall n° 7 : vieille femme de Plouhinec » et n° 5 « Jeune fille du Cap Sizun » (Cléden).",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1006",
+   "page": 46,
+   "dests": [
+    {
+     "kind": "finistere"
+    }
+   ],
+   "text": "La coiffe kapenn est plutôt portée par les femmes du milieu rural. Le livre la montre sur des portraits de studio signés Jean, avec un costume de cérémonie.",
+   "note": "Sens de kapenn non traduit dans le livre.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1007",
+   "page": 47,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Vingt prénoms masculins les plus courants dans le Cap Sizun entre 1940 et 1950 : Jean, Michel, André, Bernard, Pierre, Jacques, Alain, François, René, Daniel, Yves, Christian, Gérard, Marcel, Robert, Roger, Joseph, Gilbert, Patrick, Claude (photo de classes de maternelle de l'école Pierre Le Lec, 1955).",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1008",
+   "page": 47,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Vingt prénoms féminins courants : Marie, Annie, Monique, Anne, Nicole, Jacqueline, Danièle, Françoise, Annick, Martine, Jeannine, Josiane, Michelle, Yvette, Christiane, Yvonne, Éliane, Jeanne, Joëlle, Hélène (photo d'Audiernaises en colonie de vacances à Annecy en 1958 ou 1959).",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1009",
+   "page": 48,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "L'US Audierne joue au stade de Locquéran. Le livre donne les surnoms de clubs adverses : brochets de Plovan, marcassins de Tréogat, cormorans de Penmarc'h, crabes du Guilvinec, lapins de Guengat, écureuils de Plogonnec, chasseurs de Gourin.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1010",
+   "page": 49,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Les Audiernais ont un accent particulier, le goayenniz (de Goyen, nom de la rivière), que le grand-père du récit garde en parlant de « son » Audierne.",
+   "note": "Propos prêtés à un grand-père dans un récit stylisé.",
+   "flag": "doute",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1011",
+   "page": 50,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "La vedette Goyen a servi aux Affaires maritimes de 1937 à 1945. Vers 1940, les Allemands « de la GAST » l'ont prise pour surveiller la frontière.",
+   "note": "Sens de GAST non donné par le livre.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1012",
+   "page": 50,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    },
+    {
+     "kind": "lieu",
+     "name": "Primelin",
+     "commune": "Primelin"
+    }
+   ],
+   "text": "Le canot Capitaine de Vaisseau de Kerros servait en 1936 à Primelin (au Loc'h), patron Eugène Cissou, puis à Audierne de 1949 à 1951. Le livre le présente comme le premier canot à moteur des HSB (Hospitaliers sauveteurs bretons).",
+   "note": "Le « premier » canot à moteur est une affirmation du livre non vérifiée. La fiche indique un canot à moteur à Audierne dès décembre 1932.",
+   "flag": "doute",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1013",
+   "page": 51,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Avant le canot à moteur, Audierne a eu à partir de 1903 le canot à rames en bois Général Béziat. En février 1933, par nuit noire et brouillard, son équipage sauve tous les hommes de l'Estrid à la pointe de Lervily, après avoir longé la côte sur 3 km. Raymond Couillandre et Hervé Jadé étaient à la manœuvre. Priol du sémaphore, le chef guetteur Yven et l'administrateur du quartier Gouzer sont cités.",
+   "note": "Estrid et Général Béziat absents des fiches et des autres livres enrichis consultés.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1014",
+   "page": 51,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Le Nadault de Buffon arrive à Audierne en 1951. Son patron Jean Keravec le disait « insubmersible ».",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1015",
+   "page": 52,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "La vedette garde-pêche Rédacteur Ameline assure à partir de 1949 la surveillance et le contrôle des bateaux de pêche, à 12 nœuds.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1016",
+   "page": 52,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "L'usine Pellier Frères est l'ancienne friterie des Pellier « du Mans », les premiers arrivés. Elle est vendue vers « 45 » à Eugène Jacq de Douarnenez.",
+   "note": "Date ambiguë (1845 impossible, probablement 1945). La fiche donne 1872 pour la première friture des frères Pellier.",
+   "flag": "doute",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1017",
+   "page": 52,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Autres conserveurs d'Audierne cités : Béziers, Audigan, Saupiquet, Bonis, Ouizille, Rio Le Gall. En face, sur le quai : Émile Goyen et Chancerelle.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1018",
+   "page": 53,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "L'Abri du marin est une idée de Jacques de Thézac (1901). De Thézac meurt en 1936.",
+   "note": "Déjà dans audierne (Thézac, novembre 1901).",
+   "interet": "moyen",
+   "statut": "deja"
+  },
+  {
+   "id": "csz-i1019",
+   "page": 53,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "En 1915, l'Abri du marin sert au 118e régiment d'infanterie. Les marins de Douarnenez et du Guilvinec y dormaient souvent.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1020",
+   "page": 53,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "L'école de pêche (à partir de 1946) a quitté le Roz Ar Mor, vieux et peu pratique, pour un bâtiment voisin sur le chemin de halage.",
+   "note": "Déjà dans audierne (école des mousses 1942, 1946 dans l'ancien Abri).",
+   "interet": "moyen",
+   "statut": "deja"
+  },
+  {
+   "id": "csz-i1021",
+   "page": 54,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "La passerelle en bois est appelée « passerelle des Capucins » par les touristes et « le pont en bois » par les Audiernais. Elle mesure 120 m. Les chaloupes se glissaient dessous pour « cabaner » (s'abriter). En face se dresse l'église Saint-Julien de Poulgoazec.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1022",
+   "page": 54,
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Poulgoazec",
+     "commune": "Plouhinec"
+    }
+   ],
+   "text": "L'église Saint-Julien de Poulgoazec fait face à la passerelle d'Audierne.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1023",
+   "page": 55,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    },
+    {
+     "kind": "lieu",
+     "name": "Esquibien",
+     "commune": "Esquibien"
+    }
+   ],
+   "text": "Jean-Marie Priol, d'Esquibien, est à la barre du Saint-Ewete, bateau de pêche rentrant au port.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1024",
+   "page": 56,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Le chemin de halage est commencé en 1859.",
+   "note": "Déjà dans audierne.",
+   "interet": "moyen",
+   "statut": "deja"
+  },
+  {
+   "id": "csz-i1025",
+   "page": 56,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Le chemin de halage fait 530 m de maçonnerie, entièrement réalisés à la main.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1026",
+   "page": 56,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "La digue est la promenade préférée des Audiernais. Chaque année s'y tient la fête de la mer avec la bénédiction des bateaux, qui embarquent des passagers pour une virée.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1027",
+   "page": 56,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Les viviers de Jacques Le Gall sont au pied de la digue.",
+   "note": "Fiche : rachetés en 1965 par Le Gall-Dagorn.",
+   "interet": "moyen",
+   "statut": "deja"
+  },
+  {
+   "id": "csz-i1028",
+   "page": 57,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Les grands viviers datent de 1947 : le livre dit que ce sont « les plus grands viviers couverts d'Europe ». Tout est en eau de mer, renouvelée à chaque marée, pour stocker homards, langoustes, araignées et dormeurs. Henri Ansquer et Eugène Andro y ont travaillé.",
+   "note": "1947 déjà dans audierne. Le superlatif « plus grands viviers couverts d'Europe » est une affirmation du livre non vérifiée.",
+   "flag": "doute",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1029",
+   "page": 58,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Le livre date la tour ronde du mât Fenoux de 1830 (dernier chiffre partiellement caché). Fenoux est présenté comme un « gars d'Audierne, capitaine de la Royale ». Le mât porte une aile triangulaire, un drapeau rouge et une boule noire, sur 12 m.",
+   "note": "Livre : 1830. Fiche audierne : mât inventé en 1832 par Julien Fénoux, installé en 1841, déplacé en 1882. Hauteur 12 m et signaux identiques. Date du livre à confirmer.",
+   "flag": "doute",
+   "interet": "fort",
+   "statut": "contredit"
+  },
+  {
+   "id": "csz-i1030",
+   "page": 58,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Près de la tour : le café de l'Océan et les hôtels Roi Gradlon et Les Dunes.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1031",
+   "page": 59,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "L'épave du Marie Simone, ancien chalutier de La Rochelle transformé en patrouilleur par les Allemands (V729MS), avec trois brèches, mesure 40 m sur 6,50 m. Elle est vendue à un ferrailleur en 1947.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1032",
+   "page": 59,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Voiles des bateaux à l'entrée du port : foc, trinquette, grand-voile, voile de flèche.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1033",
+   "page": 60,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    },
+    {
+     "kind": "lieu",
+     "name": "Primelin",
+     "commune": "Primelin"
+    }
+   ],
+   "text": "M. Cloarec, de l'école de Primelin, a écrit un poème sur le port d'Audierne.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1034",
+   "page": 62,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Franchir la Gamelle (déferlante à l'entrée du port) exposait les hommes à tomber à la mer.",
+   "note": "Déjà dans audierne (Gamelle).",
+   "interet": "faible",
+   "statut": "deja"
+  },
+  {
+   "id": "csz-i1035",
+   "page": 63,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Cinq chaloupes (L'Ondine, Le Pivolo, La Petite Jeanne, Le Sans-Pareil, La Joséphine-Yvonne) doivent leur sauvetage au Général Béziat.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1036",
+   "page": 63,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "En 1906, le canot à rames Général Béziat s'est fracassé contre la coque de la chaloupe qu'il secourait. Son patron l'a quand même échoué : équipage et naufragés sont sortis indemnes.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1037",
+   "page": 66,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Toponymes cités dans les titres des cartes : Trez-gadec (Trescadec), pointe de Lervily, rochers du Poulda, Raoulic.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1038",
+   "page": 69,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Le chantier naval de Daniel et Olivier Le Moigne et l'ancienne friterie en bois Le Bour figurent sur une photo de Gaby.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1039",
+   "page": 69,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Le livre cite Octave Mirbeau (mort en 1917) sur les « petites ouvrières » et les odeurs de poisson.",
+   "note": "Le livre ne dit pas que le passage concerne Audierne.",
+   "flag": "doute",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1040",
+   "page": 70,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Les femmes préparent les sardines : étêtage, débouyautage (retrait des viscères), lavage, salage, rinçage, séchage au vent sur grilles, friture dans l'huile à 120°, mise en boîte. Le sertissage (fermeture des boîtes) est fait par les hommes, boîtiers-soudeurs ou ferblantiers.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1041",
+   "page": 70,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Les marins mangent la cotriade sur le port : pain de seigle en sac de toile, poisson bouilli étalé au pouce et au couteau, avec du gwin ru.",
+   "note": "Le livre ne traduit pas gwin ru (vin rouge, hors livre).",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1042",
+   "page": 71,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Quartiers cités sur la photo aérienne : Cadillac, Saint-Jean, Locquéran, Poulgoazec, Pont-Croix, Plouhinec.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1043",
+   "page": 72,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    },
+    {
+     "kind": "lieu",
+     "name": "Esquibien",
+     "commune": "Esquibien"
+    }
+   ],
+   "text": "Photos aériennes : Kendreuff, Kerivois, Le Stiri, « poul d'Audierne », bourg d'Esquibien, phare du Raoulic, plage de Trescadec, hauteurs de Lézongar et Kerboul, phare de Kergadec.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1044",
+   "page": 73,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Bâtiments disparus ou transformés : garages de l'hôtel de France, poste, groupe scolaire Pierre Le Lec, gare, chantiers navals Pierre Gléhen, écuries du château de Locquéran.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1045",
+   "page": 73,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Le pardon de Saint-Raymond a lieu le dernier dimanche d'août. S'y ajoute une fête foraine : chenille, monstre, loterie, casse-bouteilles, stands de tir, autos tamponneuses, machines à sous.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1046",
+   "page": 74,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Pinasse pontée Saint Michel (n° 1757) et dundee langoustier Saint-Jean-Bosco (n° 2297) amarrés à Poulgoazec dans les années 1950.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1047",
+   "page": 75,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Noms bretons de bateaux : Labous Gwen, Tor Pen, Chouec'h Gwennec'h, Kreis An Avel, Pesk Bihan, Bolontez Doue, Pen Had, Kalon Breiz.",
+   "note": "Traductions ajoutées hors livre : Labous Gwen « oiseau blanc », Pesk Bihan « petit poisson », Bolontez Doue « volonté de Dieu », Kalon Breiz « cœur de Bretagne ».",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1048",
+   "page": 75,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Saints et Notre-Dame sur les coques : Saint-Nicolas, Saint-Sauveur, Saint-Michel, Saint-Joseph, Notre-Dame-des-Vocations, N.-D.-du-Rosaire, N.-D.-de-la-Salette, N.-D.-du-Bon-Voyage.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1049",
+   "page": 76,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Noms inspirés de la nature et de la poésie : L'Oiseau Migrateur, Pluie de Roses, L'Albatros, Vers l'Horizon, Perle de l'Aube, Arc-en-Ciel, Le Condor, La Romance, Gypaète, Émeraude des Mers.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1050",
+   "page": 76,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Noms de valeurs : La Confiance, Patience, Mère de l'Espérance, Audacieux, Travailleurs, L'Indépendant, Triomphante, Chalet d'Espoir, Amour de l'Humanité, L'Aventurier.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1051",
+   "page": 77,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Noms inspirés du vent : Cyclone, Ouragan, Typhon, Fils de la Tempête, Rafale, Sirocco, Aquilon.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1052",
+   "page": 77,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Des bateaux portent des noms de personnages célèbres : Pasteur, La Joconde, Abbé Pierre, Président de Gaulle, Louison Bobet, Jean XXIII, Savorgnan de Brazza, Édouard Branly, Géminiani et Jacques de Thézac.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1053",
+   "page": 78,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Noms religieux : Pax Christi, Immaculée Conception, Vierge Marie, Allez en Paix, Alléluia, Pax Vobis, Rosier de Marie, Vierge de la Mer, Mater Christi, A Dieu Vat. Noms d'originalité : Routabille, La pièce est jouée, Tout Passe, Le Relaxe, Magicien, Risque Tout, Malgré Tout.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1054",
+   "page": 77,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-croix"
+    },
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Le thonier langoustier Notre-Dame-de-Roscudon, au nom de l'église de Pont-Croix, figure parmi les bateaux d'Audierne.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1055",
+   "page": 79,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "La pêche au thon se développe à partir de 1945. Au milieu des années 1960, la flottille compte 37 unités, avec un équipage moyen de 8 hommes. Audierne est alors le 5e port thonier de France.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1056",
+   "page": 79,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Les thoniers suivent le thon de l'ouest du Portugal en juin jusqu'aux eaux irlandaises en octobre.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1057",
+   "page": 79,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    },
+    {
+     "kind": "lieu",
+     "name": "Plouhinec",
+     "commune": "Plouhinec"
+    }
+   ],
+   "text": "Le langoustier thonier Stalingrad (AU 2301) a pour patron Jean Alain Gloaguen, de Plouhinec. Au milieu des années 1960, une trentaine de langoustiers sont à Audierne.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1058",
+   "page": 80,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Un thonier mesure 16 à 20 m sur 5-6 m. Deux tangons en bois, fixés au pied du mât avant (jusqu'à 20 m), sont presque verticaux à quai, à 45° en sortant du port et presque horizontaux sur la zone de pêche. Chaque tangon porte au moins six lignes, plus cinq à l'arrière.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1059",
+   "page": 80,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "La glacière de la rue du 14 Juillet, près du cinéma Le Roi d'Ys, fournit environ 20 t de glace en paillettes pour une campagne de 15 à 25 jours, parfois 30.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1060",
+   "page": 81,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Le thon est tué d'un coup de poinçon dans le crâne (Auguste Dupouy, 1872-1967, Pêcheurs bretons).",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1061",
+   "page": 81,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Les prises sont rangées dans des mattes, avec une cale-glacière à cloisons amovibles. D'octobre à mai-juin, l'eau refroidit et le thon part : les bateaux pêchent alors au casier ou au chalut.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1062",
+   "page": 81,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Patrons cités : Henri Ansquer (Émigré), Auguste Pellae (?) (Chalet d'Espoir), Louis Normant de Poulgoazec (Perle des Vagues).",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1063",
+   "page": 82,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Chez les thoniers, l'équipage de 8 est payé à la part : 10 parts, soit 2 pour le patron, 1,5 pour le mécanicien, 1,5 pour le second et 1 par marin.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1064",
+   "page": 82,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "L'Émigré jauge 40 tonneaux et a 170 chevaux.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1065",
+   "page": 83,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Un drapeau tricolore hissé en haut du mât ou du tangon est la tradition pour « inaugurer » le départ de la première campagne de la saison.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1066",
+   "page": 83,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "L'Oiseau Migrateur a débarqué environ 4 500 thons en une marée. Conserveurs et mareyeurs achètent le thon et la demande dépasse l'offre. La conserverie Gonidou et la cheminée de l'usine Coop de la Montagne se voient sur la carte postale.",
+   "note": "Chiffre rapporté par le livre, sans source. Coop de la montagne déjà dans audierne.",
+   "flag": "doute",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1067",
+   "page": 84,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    },
+    {
+     "kind": "lieu",
+     "name": "Locquéran",
+     "commune": "Audierne"
+    }
+   ],
+   "text": "Un cimetière de bateaux se trouve sous les arbres de Locquéran. Les chantiers Gléhen, Landrac et Kersaudy Gourlaouen y ont leur part.",
+   "note": "Gléhen déjà cité dans dnz-2000 et hpb-2002.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i1068",
+   "page": 85,
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    },
+    {
+     "kind": "lieu",
+     "name": "Sainte-Évette",
+     "commune": "Audierne"
+    }
+   ],
+   "text": "Depuis 1872, la loi autorise la location d'emplacements sur les plages. Des maires prennent ensuite des arrêtés : « le costume de bain est obligatoire », « il est interdit de se déshabiller à la vue du public ». Audierne compte une quarantaine de cabines pour les « élégants plagistes ».",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2001",
+   "page": "86",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Le Pouldu",
+     "commune": "Esquibien (Audierne-Esquibien)"
+    }
+   ],
+   "text": "Le Pouldu, extrémité bien abritée de la plage d'Esquibien, devient le lieu de rendez-vous des familles d'habitués. Les enfants rêvent d'escalader la « Banane », un gros rocher de forme allongée, et d'en sauter.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2002",
+   "page": "86",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Trescadec",
+     "commune": "Esquibien (Audierne-Esquibien)"
+    }
+   ],
+   "text": "Au temps des premiers bains de mer, la peau bronzée n'est pas un critère de beauté : on se découvre peu et on se baigne peu. À Trescadec, des ombrelles et des cabines de toile commencent à apparaître sur la plage.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2003",
+   "page": "87",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Plage d'Esquibien",
+     "commune": "Esquibien (Audierne-Esquibien)"
+    }
+   ],
+   "text": "La baignade s'installe progressivement chez les enfants, mais de nombreux adultes passent encore plusieurs heures sur la plage tout habillés, chaussures aux pieds.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2004",
+   "page": "87",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Plage d'Esquibien",
+     "commune": "Esquibien (Audierne-Esquibien)"
+    }
+   ],
+   "text": "La partie ouest de la plage connaît encore peu de développement immobilier du côté du Pouldu, de Lézongar et de Kerboul (de gauche à droite sur la carte postale). Esquibien est alors une commune à dominante rurale et agricole.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2005",
+   "page": "88",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Trescadec - Sainte-Évette - Pors Péré",
+     "commune": "Esquibien (Audierne-Esquibien)"
+    }
+   ],
+   "text": "Vers 1955, l'enfilade des plages de Trescadec, Sainte-Évette et Pors Péré compte deux hôtels-restaurants (Le Roi Gradlon et La Plage), deux pédalos et quelques agrès : le tourisme balnéaire va rapidement s'amplifier. Sur la gauche de la route se voit l'ancien dancing « La Potinière ».",
+   "note": "Gradlon (roi légendaire d'Ys) donné ici comme nom d'hôtel.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2006",
+   "page": "88",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Une carte postale montre l'épave du Marie Simone, bien visible le long de la digue du Raoulic (Audierne). Le livre ne donne ni la date ni les circonstances du naufrage.",
+   "note": "Épave absente de la fiche Audierne ; date à chercher.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2007",
+   "page": "89",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Plage d'Esquibien",
+     "commune": "Esquibien (Audierne-Esquibien)"
+    }
+   ],
+   "text": "Dans les années 1960, la plage vit au rythme des bandes de copains, du club des Dauphins (dirigé longtemps par MM. Olivier, Depierre et Lattre), des premiers tournois de volley, de la voile et du pédalo.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2008",
+   "page": "89",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Le Pouldu",
+     "commune": "Esquibien (Audierne-Esquibien)"
+    }
+   ],
+   "text": "Toboggan, tourniquet, trampoline, balançoires, agrès, ballon géant, concours Banania, Cacolac et La Pie qui chante : les clubs de plage enchantent les vacances d'été de milliers d'enfants et assurent la tranquillité de leurs parents. Au Pouldu, le club Mickey est dirigé par M. Calderon.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2009",
+   "page": "90",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Boulevard Manu Brusq",
+     "commune": "Esquibien (Audierne-Esquibien)"
+    }
+   ],
+   "text": "Vers 1960, le boulevard Manu Brusq est bordé de 2 CV, Ami 6, Méhari, Dauphine, 403, 404, Simca 1000, Renault 4, DS 19 ou Panhard PL17 ; beaucoup de jeunes se déplacent à Vespa, Solex ou mobylette.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2010",
+   "page": "90",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Café dancing de l'Océan (la Casba)",
+     "commune": "Esquibien (Audierne-Esquibien)"
+    }
+   ],
+   "text": "Au fond du boulevard, le café dancing de l'Océan et sa terrasse, la « Casba » de tonton Pierre, tante Jeanne et Jeannette, est célèbre. Le livre lui prête, avec humour, plus d'efficacité que les agences matrimoniales pour rapprocher les gens, grâce à ses matinées et ses soirées dansantes. Il cite en légende « Let's twist again » de Chubby Checker.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2011",
+   "page": "91",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Landrevette",
+     "commune": "Esquibien (Audierne-Esquibien)"
+    }
+   ],
+   "text": "Dans les années 1950, les champs d'Esquibien sont encore bien cultivés jusque sur la frange côtière, et l'actuel boulevard Jean Moulin n'est qu'en cours d'aménagement. On voit à gauche le village de Landrevette et sa chapelle ; au fond, la commune voisine de Plouhinec est déjà très développée.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2012",
+   "page": "92",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "À la fin des années 1950, Vaurien, Snipe, 420, 470 et Caravelle commencent à tirer des bords sur le plan d'eau d'Audierne-Esquibien. Cette activité nouvelle garde alors une image un peu élitiste, avant de se démocratiser.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2013",
+   "page": "93",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Moulin de Kerhas",
+     "commune": "Primelin"
+    }
+   ],
+   "text": "Le moulin de Kerhas, à Primelin, est édifié en 1828 : il porte les noms de Joseph Yves Riou et Marie Anne Kersaudy. Haut de 6 mètres pour 5 mètres de diamètre, il a deux meules d'1,5 mètre. Une longue queue en bois fait tourner la toiture et la charpente mobiles pour orienter les ailes selon le vent, qui tournent au plus à une dizaine de tours par minute. Il fonctionne jusqu'en 1945.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2014",
+   "page": "94-95",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Saint-Tugen",
+     "commune": "Primelin"
+    }
+   ],
+   "text": "L'abbé Velly, né en 1848, vit à Saint-Tugen de 1913 à 1933. Il y publie une monographie, « Saint-Tugen et son église, joyau architectural du Cap-Sizun » (7e édition avec supplément, 1930, 5 francs, vendue chez l'auteur à Saint-Tugen par Audierne), qui explique les nombreux symboles de l'édifice. Il y décrit aussi le pardon de Saint-Tugen tel qu'on le célébrait voici bientôt 150 ans.",
+   "note": "Pardon de Saint-Tugen (clés de pain contre la rage) déjà dans gou-2001 (gou-i4051), mais pas l'abbé Velly ni sa monographie.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2015",
+   "page": "94",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Saint-Tugen",
+     "commune": "Primelin"
+    }
+   ],
+   "text": "Henri Queffélec (1910-1992) voit dans l'église de Saint-Tugen la preuve que le Cap Sizun, malgré sa sauvagerie, est « plein de tendresse » : un monument trapu et gracieux, à l'échelle du paysage.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2016",
+   "page": "96",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Église de Primelin",
+     "commune": "Primelin"
+    }
+   ],
+   "text": "L'église de Primelin honore saint Primel lors de son pardon du premier dimanche d'août. Elle a un dôme à lanternon, une tourelle octogonale, un clocher de type baroque et un porche sud à tympan ajouré. Primelin possède aussi les chapelles de Saint-Chrysante, Saint-Théodore et Lézurec (privée).",
+   "note": "Proverbe météo sur la pluie au pardon de saint Primel déjà dans gou-2001 (gou-i4063).",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2017",
+   "page": "96",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Église de Primelin",
+     "commune": "Primelin"
+    }
+   ],
+   "text": "À la fin des années 1940, la sortie d'un baptême par le porche sud de l'église : les grands-parents sont habillés dans la plus pure tradition capiste (costume du Cap).",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2018",
+   "page": "96-97",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "École des garçons de Primelin",
+     "commune": "Primelin"
+    }
+   ],
+   "text": "En 1935, l'école des garçons de Primelin a pour instituteur Guillaume Peuziat. L'école des filles se trouve de l'autre côté d'un mur, au milieu duquel un puits a deux portes. Quand ces portes sont ouvertes en même temps, ce qui est assez rare, filles et garçons peuvent se voir d'une cour de récréation à l'autre.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2019",
+   "page": "98-99",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "École des garçons de Primelin",
+     "commune": "Primelin"
+    }
+   ],
+   "text": "En 1953, l'école de Primelin compte 66 garçons (on reconnaît Yves « Youn » Lijour, Guillaume Peuziat et Joseph Yven, de Plogoff). En 1956-1957, il y en a 55 et l'instituteur est le même qu'en 1935.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2020",
+   "page": "99",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "École des garçons de Primelin",
+     "commune": "Primelin"
+    }
+   ],
+   "text": "Les souvenirs d'écolier des années 1950 à Primelin : plumes Sergent-Major, encre violette, cartable à soufflets, osselets, billes, cantine (soupe au pain ou vermicelle, saucisse-purée ou morue aux pommes de terre, riz au lait, petit-beurre). Une promenade scolaire conduit les élèves au Huelgoat ; le cinéma éducateur passe un film de Charlot.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2021",
+   "page": "101",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "École de Primelin",
+     "commune": "Primelin"
+    }
+   ],
+   "text": "En 1954, les instituteurs de Primelin sont Guillaume Fablé, Guillaume Peuziat et Yves Lijour. À l'école des filles enseignent Mesdames Fablé, Salaun, Marteel et Landurant. Le tableau noir porte un problème d'arithmétique sur les salaires dans une conserverie : un homme y gagne un quart de plus qu'une femme, un apprenti les deux tiers du salaire d'une femme.",
+   "note": "L'énoncé est un exercice scolaire, pas une statistique.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2022",
+   "page": "102",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Digue du Loc'h",
+     "commune": "Primelin / Plogoff"
+    }
+   ],
+   "text": "Une digue brise-lames est construite en 1906 sur 76 mètres, allongée à 140 mètres en 1913, puis à 185 mètres en 1951 (longueur actuelle).",
+   "note": "Le livre ne nomme pas le port ; la photo figure dans la partie Primelin et le canot de sauvetage du Loc'h date de 1907 : il s'agit probablement du Loc'h.",
+   "flag": "doute",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2023",
+   "page": "102",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Pors Tarz",
+     "commune": "Primelin"
+    }
+   ],
+   "text": "La Nièvre, pétrolier ravitailleur de 74 mètres, s'échoue en mai 1937 après avoir talonné les rochers de Pors Tarz. La visibilité est nulle, mais les 59 hommes d'équipage évacuent le navire dans le plus grand calme.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2024",
+   "page": "103",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "La gare de Quimper est ouverte en 1863. Au début du XXe siècle, les premiers touristes, des personnes aisées souvent remarquables par leur recherche vestimentaire, accèdent « facilement » au Cap Sizun grâce au train Youtar.",
+   "note": "Youtar (ligne Douarnenez-Audierne, 1894) déjà sur la fiche Audierne ; l'arrivée des premiers touristes par ce train n'y figure pas.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2025",
+   "page": "104",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Plage du Loc'h",
+     "commune": "Primelin / Plogoff"
+    }
+   ],
+   "text": "La plage du Loc'h est le débouché du ruisseau du Yun, qui sépare Primelin de Plogoff.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2026",
+   "page": "104-105",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Le Loc'h",
+     "commune": "Primelin / Plogoff"
+    }
+   ],
+   "text": "Quelques commerces disparus du Loc'h : la boucherie de Noël et Jeanne Pichavant (nom partiellement lu), la boulangerie Ernest Cissou, la salle de danse Charles Pichon, le garage Dany Thomas, le restaurant de Pierre et Anne Chapalain. Dans les années 1950, Yves Urcun est maire (de Primelin) et Marianne Pell… (nom coupé) secrétaire de mairie.",
+   "note": "Commune de l'édile non précisée explicitement par le livre.",
+   "flag": "doute",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2027",
+   "page": "105",
+   "dests": [
+    {
+     "kind": "finistere"
+    }
+   ],
+   "text": "Pêche aux casiers : les orins (cordages) servent à mouiller et à remonter les casiers et les relient aux flotteurs (liège, plastique, boules de métal ou de verre). Des bouées à fanions, les « marques », repèrent leur emplacement. Les casiers sont faits de lattes de châtaignier et de tiges d'ajonc ou d'orme, lestés d'une pierre ou d'un galet à chaque extrémité, avec les côtés fermés par un filet.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2028",
+   "page": "106",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Pors Tarz",
+     "commune": "Primelin"
+    }
+   ],
+   "text": "Les bateaux du Loc'h fréquentent toute la côte jusqu'à Sein. Crabes, langoustes et homards aiment les fonds rocheux et on les appâte avec des têtes de maquereaux ou des crabes. Entre Saint-Tugen et Le Loc'h, la crique de Pors Tarz (« les brisants » en breton) abrite d'anciens viviers et est protégée par une petite jetée.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2029",
+   "page": "106",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Station de sauvetage du Loc'h",
+     "commune": "Primelin / Plogoff"
+    }
+   ],
+   "text": "Le canot de sauvetage à rames Paul Lemonnier équipe la station du Loc'h de 1907 à 1936. Il est remplacé par le canot motorisé Capitaine de Vaisseau de Kerros, en service jusqu'en 1949. L'ensablement progressif du port rend ses sorties délicates, pour ne pas dire impossibles.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2030",
+   "page": "107",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "text": "Sur le récif de Sein vivent des hommes et des familles, un village, une commune, une paroisse. Henri Queffélec écrit que l'audace et l'amour de la vie dure s'y transmettent par des successeurs aussi courageux que leurs aînés, et que l'héroïsme y pousse comme le chiendent.",
+   "note": "Le livre place cette citation sous le portrait d'une jeune femme en coiffe, sans la nommer.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2031",
+   "page": "108",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Pors Loubous",
+     "commune": "Plogoff"
+    }
+   ],
+   "text": "Pors Loubous (« le port aux oiseaux », selon le livre), enchâssé dans un écrin de falaises abruptes, est présenté comme un haut lieu de la Résistance et un remarquable exemple d'adaptation réciproque de l'homme et de la nature. Le livre ne donne aucun détail sur ce rôle.",
+   "note": "Détails de la Résistance à chercher ailleurs.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2032",
+   "page": "108",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Église de Plogoff",
+     "commune": "Plogoff"
+    }
+   ],
+   "text": "L'église de Plogoff associe un pignon ouest et un transept du XVIIe siècle, un clocher du XVIIIe siècle, une nef et un chœur du XIXe siècle.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2033",
+   "page": "109",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Chapelle Saint-Yves",
+     "commune": "Plogoff"
+    }
+   ],
+   "text": "Le Cap Sizun compte une dizaine d'églises et une vingtaine de chapelles. La chapelle Saint-Yves se situe entre Plogoff et Lescoff.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2034",
+   "page": "109",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-raz"
+    }
+   ],
+   "text": "Jules Michelet décrit la pointe du Raz comme « en quelque sorte le sanctuaire du monde celtique », un rocher « miné » à 300 pieds de hauteur d'où l'on voit 7 lieues de côtes.",
+   "note": "300 pieds (environ 97 m) chez Michelet, contre 72 m sur la fiche : mesure d'écrivain, à ne pas confondre.",
+   "flag": "doute",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2035",
+   "page": "110",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-vieille"
+    },
+    {
+     "kind": "fiche",
+     "id": "pointe-du-raz"
+    }
+   ],
+   "text": "Feunteun Aod et Bestrée sont les derniers ports abris de la côte sud avant la pointe du Raz. Bestrée est le point de départ du ravitaillement des gardiens de phare.",
+   "note": "Relève depuis Bestrée déjà sur la fiche Phare de la Vieille.",
+   "interet": "moyen",
+   "statut": "deja"
+  },
+  {
+   "id": "csz-i2036",
+   "page": "110",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "text": "Dans les années 1950 à 1970, le Tristan et la Santez Anna (François Arhan et Stanis Fouquet) assurent depuis Bestrée des rotations estivales quotidiennes avec l'île de Sein.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2037",
+   "page": "110",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-vieille"
+    },
+    {
+     "kind": "fiche",
+     "id": "pointe-du-raz"
+    }
+   ],
+   "text": "Un fanal et le phare du Bec du Raz, alignés avec le phare de Sein, permettaient aux pêcheurs de parer les récifs à l'ouest de la chaussée de Sein. En 1887, la Vieille s'allume et les deux feux de la pointe s'éteignent.",
+   "note": "Extinction du Bec du Raz en 1887 et « frontière de lumière » déjà sur les fiches ; l'alignement vu par les pêcheurs est un détail en plus.",
+   "interet": "moyen",
+   "statut": "deja"
+  },
+  {
+   "id": "csz-i2038",
+   "page": "111",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-raz"
+    },
+    {
+     "kind": "lieu",
+     "name": "Tourelle de la Plate",
+     "commune": "Plogoff (raz de Sein)"
+    }
+   ],
+   "text": "La tourelle de la Plate, à 200 mètres de la Vieille, a donné 22 ans de travaux à répétition depuis 1887. Presque terminée, elle est décapitée en 1896 par un vapeur anglais en perdition. Pour la reconstruction, on retient un entrecroisement de fers sur ossature octogonale.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2039",
+   "page": "111",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-tevennec"
+    }
+   ],
+   "text": "Légende d'une gravure de L'Illustration (1896) : le chantier du phare de Tévennec aurait duré quatre ans « à partir de 1887 ».",
+   "note": "Le livre : quatre ans de travaux à partir de 1887. La fiche (et ses sources) : chantier commencé en 1869, feu allumé le 15 mars 1875. Coquille probable du livre.",
+   "flag": "doute",
+   "interet": "fort",
+   "statut": "contredit"
+  },
+  {
+   "id": "csz-i2040",
+   "page": "111",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-tevennec"
+    }
+   ],
+   "text": "La maison du phare de Tévennec mesure 65 m² (cuisine, deux chambres et un grenier) et est édifiée à 15 mètres au-dessus des plus hautes eaux. Les gardiens y vivent seuls ou à deux et même, comme M. Quéméré, avec femme et enfants.",
+   "note": "Quéméré et sa famille déjà sur la fiche ; la surface de 65 m² est nouvelle.",
+   "interet": "moyen",
+   "statut": "deja"
+  },
+  {
+   "id": "csz-i2041",
+   "page": "112",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-ar-men"
+    }
+   ],
+   "text": "Dans le jargon des gardiens de phare, les phares se classent en trois catégories : ceux du continent sont « le Paradis », ceux d'une île « le Purgatoire », ceux de haute mer « l'Enfer ».",
+   "note": "Jargon rapporté sans source ni date.",
+   "flag": "tradition",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2042",
+   "page": "112",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-ar-men"
+    }
+   ],
+   "text": "En 1958, lors du tournage d'un film sur la relève des gardiens du phare d'Ar-Men, Alain Kaminker, frère de l'actrice Simone Signoret, est tué dans un accident et inhumé à Sein.",
+   "note": "Drame déjà sur les fiches ; l'inhumation à Sein n'y figure pas.",
+   "interet": "moyen",
+   "statut": "deja"
+  },
+  {
+   "id": "csz-i2043",
+   "page": "112",
+   "dests": [
+    {
+     "kind": "finistere"
+    }
+   ],
+   "text": "Une carte illustrée des phares bretons porte en légende : « Nos phares, tours de lumière de nos mers bretonnes, êtes-vous lumières de salut pour nos marins ou cierges des morts pour nos péris en mer ? », avec un texte en breton. Michelet : « On aime à s'asseoir près des phares… ».",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2044",
+   "page": "113",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-ar-men"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-vieille"
+    }
+   ],
+   "text": "Germain Carval passe quatorze ans de gardiennage à la Vieille et dix-sept à Ar-Men. Jean-Marie Fouquet reste « prisonnier » 100 jours (au phare d'Ar-Men, selon la lecture la plus probable de la légende). M. Plouzennec est éjecté de la plate-forme par une vague.",
+   "note": "Plouzennec (1921) déjà sur la fiche Ar-Men ; Carval et Fouquet y sont absents. Les 100 jours de Fouquet sont peut-être le record cité sur la fiche.",
+   "flag": "doute",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2045",
+   "page": "113",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-vieille"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-ar-men"
+    }
+   ],
+   "text": "Un phare et trois gardiens : le « montant » prend son service de deux semaines et rejoint le « restant », tandis que le « sortant » passe une semaine à terre. La relève est assurée par les vedettes Velléda, ici le Velléda III (1951-1968) du patron Henri Le Gall. Le mât de charge de la Vieille s'est écroulé en 2008.",
+   "note": "Mât de 2008, vedette Velléda et rotation des gardiens déjà sur les fiches ; le patron Henri Le Gall et les dates 1951-1968 sont nouveaux.",
+   "interet": "moyen",
+   "statut": "deja"
+  },
+  {
+   "id": "csz-i2046",
+   "page": "114",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "text": "À Sein, la culture des pommes de terre et des céréales et des pâturages très morcelés font l'activité agricole, aujourd'hui disparue. Le goémon (algues) amende un sol « riche » en sable et galets. On le brûle aussi pour fabriquer de la soude dans des fours en pierre ; laminaires et fucus sont également utilisés.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2047",
+   "page": "114",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "text": "Michelet, dans le Tableau de la France, écrit que la nature ne pardonne pas à l'homme de cette côte : par les nuits d'hiver, il va attirer par les écueils le varech flottant qui doit engraisser son champ stérile, et « le flot apporte l'herbe et emporte l'homme ». Le livre illustre ce passage à l'île de Sein.",
+   "note": "Le passage de Michelet vise la côte bretonne en général : l'attribuer à Sein est un choix du livre.",
+   "flag": "doute",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2048",
+   "page": "115",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "text": "Jacques Lescoat, géographe finistérien, joue avec le nom de l'île (« Sein est son nom ») : « Seinitude » rime avec plénitude, qui comprend beaucoup de bleu, de l'ombre, un peu de lumière, en abondance.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2049",
+   "page": "115",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-croix"
+    },
+    {
+     "kind": "fiche",
+     "id": "pointe-du-raz"
+    }
+   ],
+   "text": "Plogoff et le nucléaire : réquisitionné par l'État, l'ancien séminaire de Pont-Croix héberge quelques centaines de CRS chargés d'assurer le « bon » déroulement de l'enquête d'utilité publique sur la centrale de Plogoff, du 31 janvier au 14 mars 1980. Des cartes postales détournées (« Pont-Croix, mars 1980 ») reprennent ironiquement les slogans touristiques : « air vivifiant », « séjour tranquille », « centre idéal d'excursions ».",
+   "note": "Déjà dans gou-2001 (gou-i6057 : 400 CRS cantonnés au petit séminaire de Pont-Croix). Absent de la fiche Pont-Croix ; dates de l'enquête déjà sur la fiche Pointe du Raz.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2050",
+   "page": "116",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-raz"
+    },
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Vers la fin des années 1940, on peut séjourner en pension complète à l'hôtel du Raz de Sein, pointe du Raz (tenu par Le Bour-Keradennec, « même maison à Audierne : Hôtel de France »). Une autre maison d'Audierne, l'hôtel du Commerce (Mme Lapous), a une succursale « Hôtel de la Pointe du Raz ».",
+   "note": "La fiche Pointe du Raz évoque les hôtels rasés sans les nommer.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2051",
+   "page": "116",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-raz"
+    }
+   ],
+   "text": "Années 1990 : piétinement et stationnement anarchiques, disparition du tapis végétal, laideur et vétusté des constructions, ce sont « les verrues de la pointe du Raz ». Hiver 2012-2013 : le ministère de l'Écologie officialise l'attribution du label « Grand Site de France » à une frange côtière d'une vingtaine de kilomètres et de 2 000 hectares sur Plogoff, Cléden, Goulien et Beuzec.",
+   "note": "Le livre : label officialisé hiver 2012-2013. La fiche : label Grand Site de France attribué le 17 juin 2004, renouvelé en 2019. Peut-être l'extension du périmètre ; à vérifier.",
+   "flag": "doute",
+   "interet": "fort",
+   "statut": "contredit"
+  },
+  {
+   "id": "csz-i2052",
+   "page": "117",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "text": "Le Zénith, avant une série de quatre Enez Sun, assure en trois heures environ une liaison bi-hebdomadaire entre Audierne et Sein. Construit en 1938-1939 à Camaret, il est, en juin 1940, « le premier bateau français à entrer dans les eaux territoriales anglaises ». Revenu à Sein, il devient sablier dans la rivière du Trieux. Restauré, on peut le voir sous un préau-abri à Saint-Servan (Ille-et-Vilaine).",
+   "note": "Le Zénith ne figure pas parmi les cinq bateaux de juin 1940 cités sur la fiche : le « premier bateau » est à recouper.",
+   "flag": "doute",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2053",
+   "page": "117-118",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    },
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "L'Enez Sun II, dit « en fer », assure la liaison avec Sein de 1962 à 1971 (26 mètres sur 8, six ou sept hommes d'équipage, aux commandes de Joseph Guilcher puis de Vincent Fouquet). La commission de sécurité maritime y met fin au bout de seulement neuf ans. Un Enez Sun « gris » l'avait précédé et un Enez Sun « en bois » lui succède. En 1991-1992, l'actuel navire de 250 passagers prend le relais ; il a été rallongé et repeint de blanc en bleu.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2054",
+   "page": "117",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "La « nouvelle » école d'apprentissage maritime d'Audierne fonctionne de 1964 à 1995.",
+   "note": "Le livre : 1964-1995. La fiche : bâtiment neuf en 1965, fermeture en 1995.",
+   "flag": "doute",
+   "interet": "faible",
+   "statut": "contredit"
+  },
+  {
+   "id": "csz-i2055",
+   "page": "118",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-raz"
+    },
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "text": "Trois dictons célèbres : « À la pointe du Raz, mon vaisseau est si petit et la mer est si grande », « Nul n'a passé le Raz sans mal ou sans frayeur » et « Qui voit Sein voit sa fin ».",
+   "note": "Les deux derniers dictons sont déjà sur les fiches ; la première formule (prière de marin) semble absente.",
+   "flag": "tradition",
+   "interet": "moyen",
+   "statut": "deja"
+  },
+  {
+   "id": "csz-i2056",
+   "page": "120",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Le Vorlenn",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Une dizaine de ports abris ponctuent le littoral du Cap : promontoires, pentes, cales, treuils, jetées et quelques canots durement hissés sur la roche, lieux de pêche et de mouillage depuis des temps immémoriaux. Exemple : le Vorlenn, en Cléden.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2057",
+   "page": "120",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "baie-des-trepasses"
+    },
+    {
+     "kind": "fiche",
+     "id": "pointe-du-raz"
+    }
+   ],
+   "text": "À l'intérieur du Cap, une myriade de petits villages à longères et « pen ty » (maisons rurales traditionnelles) est souvent réhabilitée dans le respect de la construction ancienne : ici Trouzent et Kerogel, en retrait de la baie des Trépassés. À gauche sur la photographie, la pointe du Raz avec l'hôtel de l'Iroise.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2058",
+   "page": "121",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    },
+    {
+     "kind": "lieu",
+     "name": "Château de Locquéran",
+     "commune": "Audierne"
+    }
+   ],
+   "text": "Le château de Locquéran est construit en 1880 par Amédée de Lécluse, maire d'Audierne de 1871 à 1898. Il devient successivement asile de vieillards, centre de colonie de vacances de la ville de Créteil, logement des forces d'occupation et, de 1946 à 1955, centre d'apprentissage féminin (couture, cours ménagers) sous la direction de Mme Moan.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2059",
+   "page": "121",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    },
+    {
+     "kind": "lieu",
+     "name": "Château de Keristum",
+     "commune": "Audierne"
+    }
+   ],
+   "text": "Émile de Lécluse, frère d'Amédée, est maire d'Audierne de 1900 à 1908 et fait édifier le château de Keristum en 1877. La ville du Mans y installe ensuite régulièrement ses colonies de vacances.",
+   "note": "Le livre donne seulement « Émile, frère d'Amédée » : le nom de famille est déduit de la phrase précédente.",
+   "flag": "doute",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2060",
+   "page": "122",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    },
+    {
+     "kind": "lieu",
+     "name": "Hôtel du Commerce",
+     "commune": "Audierne"
+    }
+   ],
+   "text": "À l'angle du quai et de la place d'Audierne, Antoine Batifoulier, « personnage rabelaisien », dirige l'hôtel du Commerce des années 1850 à 1990 (sic, sans doute 1890). Victor Courtemanche puis Mme Lapous lui succèdent.",
+   "note": "Le livre imprime « 1990 », coquille probable pour 1890.",
+   "flag": "doute",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2061",
+   "page": "122",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Le 28 janvier 1894, l'hôtel du Commerce accueille le banquet d'inauguration du train Youtar. Le départ du train doit être retardé de plus de deux heures. Au menu : potage, huîtres, langouste, poisson, bouchée à la reine, bœuf, chevreuil, dinde, caneton, haricots, cèpes, jambon d'York, pâté de lièvre, fromage, pièces montées, dessert et café.",
+   "note": "Ligne Douarnenez-Audierne de 1894 déjà sur la fiche (sans la date du 28 janvier ni le banquet).",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2062",
+   "page": "123",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    },
+    {
+     "kind": "lieu",
+     "name": "Hôtel de France",
+     "commune": "Audierne"
+    }
+   ],
+   "text": "L'hôtel de France Lebour-Keradennec, rue du Cap à Audierne, connaît un beau succès avec le tourisme : grande salle, garages privés puis terrasse. Une facture montre un séjour de M. ou Mme Conan en pension complète du 26 au 29 novembre 1947.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2063",
+   "page": "124-125",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Aux banquets et repas de noces, il est de tradition de faire figurer la langouste « Bellevue » : langouste cuite entière dans l'eau salée bouillante, puis dressée en médaillons sur un plat long, décorée de tomate, persil, citron, œufs durs et macédoine ou mayonnaise. Elle figure sur un menu de noce de 1946 et sur celui de 1951 (« langouste en Belle-Vue » au déjeuner).",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2064",
+   "page": "125",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Restaurant Roma",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Au bourg de Cléden-Cap-Sizun, le restaurant Roma met en condition les amateurs de crustacés : un décor de crabes, homards, langoustes, tortue et maquettes de bateaux, autant visuel que gustatif.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2065",
+   "page": "126",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    },
+    {
+     "kind": "lieu",
+     "name": "Poulgoazec",
+     "commune": "Plouhinec"
+    }
+   ],
+   "text": "Pierre Quéré tient longtemps un négoce de vins en gros près du port de Poulgoazec, avec des étiquettes de bouteilles (« Le Rayon, vin d'Algérie 12° », « Le Boujaron », « Fil supérieur Ty Pierrick », rhums Saint-Julien et Marila) qui jouent sur la couleur locale, le folklore, voire l'exotisme.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2066",
+   "page": "126",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Jusqu'au début des années 1960, le vin d'Algérie arrive à Quimper par les pinardiers Saint-Joseph et Mater Dei de l'armement Nader. Plus tôt, de nombreux bateaux d'Audierne, tel le sloop de bornage AU 1596 Quimpérois, transportent du vin de Bordeaux. Le bornage est la navigation côtière.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2067",
+   "page": "127",
+   "dests": [
+    {
+     "kind": "finistere"
+    }
+   ],
+   "text": "Vocabulaire des cafés : un « malamok » est un verre de plus d'un quart de litre ; une bouteille est « un boulon de 12 » ; « tuer le chien » veut dire finir la bouteille.",
+   "note": "Homonyme du malamok guilviniste (chalutier) de la fiche port-du-guilvinec et de hpb-2002 : sens différent ici.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "csz-i2068",
+   "page": "128",
+   "dests": [
+    {
+     "kind": "finistere"
+    }
+   ],
+   "text": "Noms d'apéritifs qui ont langui sur les étagères des estaminets : Byrrh, Banyuls, Lillet (?), Saint-Raphaël, Noilly Prat, Clacquesin, Père Magloire, et le slogan « Dubo, Dubon, Dubonnet ».",
+   "note": "Lecture d'un nom incertaine (photo de travers).",
+   "flag": "doute",
+   "interet": "faible",
+   "statut": "nouvelle"
+  }
+ ],
+ "photos": [
+  {
+   "id": "csz-p001",
+   "page": "2",
+   "kind": "Photographie",
+   "caption": "Photographie de famille de 1937, au quartier du Stiri à Audierne (dédicace du livre).",
+   "shows": "Famille réunie au quartier du Stiri, en 1937.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p002",
+   "page": "4",
+   "kind": "Carte",
+   "caption": "Carte de situation « Pointe du Raz » du Cap Sizun, de Brezellec à Saint-Tugen.",
+   "shows": "Carte du Cap Sizun avec communes et sites, de la baie des Trépassés à Primelin.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-raz"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p003",
+   "page": "7",
+   "kind": "Gravure",
+   "caption": "Gravure de l'introduction (légende non relevée).",
+   "shows": "Gravure ancienne en page d'introduction.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p004",
+   "page": "9",
+   "kind": "Carte postale",
+   "caption": "AUDIERNE — Thonniers au Port",
+   "shows": "Thoniers amarrés au port d'Audierne.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "ND",
+   "titreCarte": "AUDIERNE — Thonniers au Port",
+   "numero": "60 (lecture incertaine)",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "audierne",
+    "score": 1,
+    "legende": "Des thoniers au port d'Audierne, quand la pêche au thon s'ajoutait à celle de la sardine."
+   }
+  },
+  {
+   "id": "csz-p005",
+   "page": "11",
+   "kind": "Carte postale",
+   "caption": "AUDIERNE. — L'Entrée du Port.",
+   "shows": "Entrée du port d'Audierne.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "LL",
+   "titreCarte": "AUDIERNE. — L'Entrée du Port.",
+   "numero": "16",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "audierne",
+    "score": 2,
+    "legende": "L'entrée du port d'Audierne, vue sur une carte ancienne."
+   }
+  },
+  {
+   "id": "csz-p006",
+   "page": "12",
+   "kind": "Carte postale",
+   "caption": "Château de Keristum (titre incomplet)",
+   "shows": "Château de Keristum, au bord du Goyen.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "(non relevé)",
+   "titreCarte": "Château de Keristum (titre incomplet)",
+   "numero": "52",
+   "date": "",
+   "collection": ""
+  },
+  {
+   "id": "csz-p007",
+   "page": "12",
+   "kind": "Carte postale",
+   "caption": "Vue Générale prise de Locquéran",
+   "shows": "Vue d'ensemble d'Audierne depuis Locquéran, rive de Plouhinec.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "(non relevé)",
+   "titreCarte": "Vue Générale prise de Locquéran",
+   "numero": "28",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "audierne",
+    "score": 3,
+    "legende": "Audierne vue de la rive de Plouhinec, depuis les hauteurs de Locquéran."
+   }
+  },
+  {
+   "id": "csz-p008",
+   "page": "13",
+   "kind": "Carte postale",
+   "caption": "Château de Locqueran et le Grand Pont du Goyen",
+   "shows": "Le château de Locquéran et le pont de fer sur le Goyen.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "(non relevé)",
+   "titreCarte": "Château de Locqueran et le Grand Pont du Goyen",
+   "numero": "190c",
+   "date": "7/9/09 (écrit à la main au dos ou au recto)",
+   "collection": "",
+   "suggestion": {
+    "place": "audierne",
+    "score": 3,
+    "legende": "Le pont de fer du Goyen, avec ses quatre travées fixes et sa volée levante, devant le château de Locquéran."
+   }
+  },
+  {
+   "id": "csz-p009",
+   "page": "13",
+   "kind": "Carte postale",
+   "caption": "Le Pont du Goyen et le quartier du Stum",
+   "shows": "Le pont du Goyen et l'anse du Stum.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "(non relevé)",
+   "titreCarte": "Le Pont du Goyen et le quartier du Stum",
+   "numero": "246",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "audierne",
+    "score": 3,
+    "legende": "Le pont du Goyen et le quartier du Stum, où l'usine à soude brûlait les algues."
+   }
+  },
+  {
+   "id": "csz-p010",
+   "page": "15",
+   "kind": "Carte postale",
+   "caption": "Langoustiers (titre non relevé exactement)",
+   "shows": "Langoustiers au port.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "(non relevé)",
+   "titreCarte": "Langoustiers (titre non relevé exactement)",
+   "numero": "",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "audierne",
+    "score": 3,
+    "legende": "Des langoustiers au port d'Audierne."
+   }
+  },
+  {
+   "id": "csz-p011",
+   "page": "19",
+   "kind": "Carte postale",
+   "caption": "Usine Hénaff, Poulgoazec (titre non relevé exactement)",
+   "shows": "L'usine Hénaff de Poulgoazec.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    },
+    {
+     "kind": "lieu",
+     "name": "Poulgoazec",
+     "commune": "Plouhinec"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "(non relevé)",
+   "titreCarte": "Usine Hénaff, Poulgoazec (titre non relevé exactement)",
+   "numero": "",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "audierne",
+    "score": 2,
+    "legende": "L'usine Hénaff, de 1919 à 1973 le fleuron des conserveries du Cap."
+   }
+  },
+  {
+   "id": "csz-p012",
+   "page": "19",
+   "kind": "Document d'archives",
+   "caption": "En-tête de facture Hénaff de 1938 (Pouldreuzic et Audierne, pâté de porc pur).",
+   "shows": "En-tête commercial de la maison Jean Hénaff Fils et Cie.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p013",
+   "page": "20",
+   "kind": "Document d'archives",
+   "caption": "Facture de 1901 de Lécluse – Trévoëdal Frères, négociants à Audierne, pour 120 barriques de soude.",
+   "shows": "Facture de 180 francs au nom de Pierre Nédélec, de Guengat.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p014",
+   "page": "20",
+   "kind": "Carte postale",
+   "caption": "Usine du Stum (titre non relevé exactement)",
+   "shows": "L'usine du Stum, près du pont.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "(non relevé)",
+   "titreCarte": "Usine du Stum (titre non relevé exactement)",
+   "numero": "",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "audierne",
+    "score": 3,
+    "legende": "L'usine du Stum, ouverte en 1879, tire de la soude des algues brûlées."
+   }
+  },
+  {
+   "id": "csz-p015",
+   "page": "21",
+   "kind": "Carte postale",
+   "caption": "La Gare d'Audierne (titre non relevé exactement)",
+   "shows": "La gare d'Audierne.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "(non relevé)",
+   "titreCarte": "La Gare d'Audierne (titre non relevé exactement)",
+   "numero": "",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "audierne",
+    "score": 2,
+    "legende": "La gare d'Audierne, ouverte en 1894 sur l'anse du Stum remblayée."
+   }
+  },
+  {
+   "id": "csz-p016",
+   "page": "22",
+   "kind": "Carte postale",
+   "caption": "De Douarnenez à Audierne — Le départ de Pont-Croix",
+   "shows": "Le Youtar au départ de Pont-Croix.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    },
+    {
+     "kind": "fiche",
+     "id": "pont-croix"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "(non relevé)",
+   "titreCarte": "De Douarnenez à Audierne — Le départ de Pont-Croix",
+   "numero": "172",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "audierne",
+    "score": 3,
+    "legende": "Le Youtar quittant Pont-Croix : il y arrivait une douzaine de minutes après Audierne."
+   }
+  },
+  {
+   "id": "csz-p017",
+   "page": "23",
+   "kind": "Carte postale",
+   "caption": "La locomotive du Youtar (titre non relevé)",
+   "shows": "Locomotive Corpet-Louvet n° 12 « Landerneau ».",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "(non relevé)",
+   "titreCarte": "La locomotive du Youtar (titre non relevé)",
+   "numero": "",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "audierne",
+    "score": 2,
+    "legende": "La locomotive « Landerneau » du Youtar, une Corpet-Louvet."
+   }
+  },
+  {
+   "id": "csz-p018",
+   "page": "24",
+   "kind": "Carte postale",
+   "caption": "De Douarnenez à Audierne — La Vallée du Goyen",
+   "shows": "Le Youtar dans la vallée du Goyen.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "(non relevé)",
+   "titreCarte": "De Douarnenez à Audierne — La Vallée du Goyen",
+   "numero": "173",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "audierne",
+    "score": 3,
+    "legende": "Le Youtar dans la vallée du Goyen."
+   }
+  },
+  {
+   "id": "csz-p019",
+   "page": "24",
+   "kind": "Carte postale",
+   "caption": "D'AUDIERNE à DOUARNENEZ",
+   "shows": "Train du Youtar entre Audierne et Douarnenez.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "(non relevé)",
+   "titreCarte": "D'AUDIERNE à DOUARNENEZ",
+   "numero": "38",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "audierne",
+    "score": 3,
+    "legende": "Le Youtar en marche entre Audierne et Douarnenez."
+   }
+  },
+  {
+   "id": "csz-p020",
+   "page": "28",
+   "kind": "Carte postale",
+   "caption": "Le Quai après la Pêche",
+   "shows": "Le quai d'Audierne après le retour de pêche.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "LL",
+   "titreCarte": "Le Quai après la Pêche",
+   "numero": "11",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "audierne",
+    "score": 3,
+    "legende": "Le quai d'Audierne après la pêche, au temps des 500 chaloupes."
+   }
+  },
+  {
+   "id": "csz-p021",
+   "page": "33",
+   "kind": "Carte postale",
+   "caption": "Le fond du Port et la Montagne",
+   "shows": "Fond du port d'Audierne et la Montagne.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "(non relevé)",
+   "titreCarte": "Le fond du Port et la Montagne",
+   "numero": "16",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "audierne",
+    "score": 2,
+    "legende": "Le fond du port d'Audierne, où arrivaient les barils de rogue."
+   }
+  },
+  {
+   "id": "csz-p022",
+   "page": "34",
+   "kind": "Carte postale",
+   "caption": "La Cale de la Place à l'Arrivée des Barques de Pêche",
+   "shows": "Arrivée des barques de pêche à la cale de la Place.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "(non relevé)",
+   "titreCarte": "La Cale de la Place à l'Arrivée des Barques de Pêche",
+   "numero": "6596",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "audierne",
+    "score": 3,
+    "legende": "Arrivée des barques sardinières à la cale de la Place."
+   }
+  },
+  {
+   "id": "csz-p023",
+   "page": "36",
+   "kind": "Carte postale",
+   "caption": "Les Quais — Pêcheurs de Homards",
+   "shows": "Pêcheurs de homards et sloop A47 Coq du Loch.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "(non relevé)",
+   "titreCarte": "Les Quais — Pêcheurs de Homards",
+   "numero": "379",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "audierne",
+    "score": 3,
+    "legende": "Un sloop langoustier, le A47 Coq du Loch, amarré au quai."
+   }
+  },
+  {
+   "id": "csz-p024",
+   "page": "37",
+   "kind": "Carte postale",
+   "caption": "Place du Marché (titre non relevé exactement)",
+   "shows": "Marché aux sabots sur la place.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "(non relevé)",
+   "titreCarte": "Place du Marché (titre non relevé exactement)",
+   "numero": "",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "audierne",
+    "score": 2,
+    "legende": "Le marché aux sabots d'Audierne."
+   }
+  },
+  {
+   "id": "csz-p025",
+   "page": "38",
+   "kind": "Carte postale",
+   "caption": "Le Quai (titre non relevé exactement)",
+   "shows": "Buvettes et mairie sur le quai.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "(non relevé)",
+   "titreCarte": "Le Quai (titre non relevé exactement)",
+   "numero": "",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "audierne",
+    "score": 2,
+    "legende": "Le quai d'Audierne : en 1900, la ville comptait 68 buvettes."
+   }
+  },
+  {
+   "id": "csz-p026",
+   "page": "39",
+   "kind": "Carte postale",
+   "caption": "Rade de Sainte-Évette (titre non relevé exactement)",
+   "shows": "Sloops sardiniers au mouillage.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "(non relevé)",
+   "titreCarte": "Rade de Sainte-Évette (titre non relevé exactement)",
+   "numero": "",
+   "date": "13 août 1903 (cachet ou mention manuscrite)",
+   "collection": "",
+   "suggestion": {
+    "place": "audierne",
+    "score": 2,
+    "legende": "Des sloops sardiniers au mouillage, gardés par les mousses."
+   }
+  },
+  {
+   "id": "csz-p027",
+   "page": "40",
+   "kind": "Carte postale",
+   "caption": "L'Église d'Audierne (titre non relevé exactement)",
+   "shows": "Église Saint-Raymond d'Audierne.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "(non relevé)",
+   "titreCarte": "L'Église d'Audierne (titre non relevé exactement)",
+   "numero": "",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "audierne",
+    "score": 2,
+    "legende": "L'église Saint-Raymond, dont les murs portent des bateaux sculptés."
+   }
+  },
+  {
+   "id": "csz-p028",
+   "page": "40",
+   "kind": "Photographie",
+   "caption": "Détails de bateaux sculptés sur les églises de Cléden, Primelin, Poullan, Plogoff et Audierne (trois photos).",
+   "shows": "Chaloupes et vaisseaux sculptés dans la pierre.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p029",
+   "page": "41",
+   "kind": "Photographie",
+   "caption": "Photographie d'un mariage dans le Cap Sizun : trois coiffes (jibilinenn de Sein, kapenn, penn sardin).",
+   "shows": "Cortège de mariage, hommes aux bérets accrochés à l'enseigne des contributions indirectes.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p301",
+   "page": 42,
+   "kind": "Carte postale",
+   "caption": "Le patron Guével et son mousse revenant de la pêche.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "finistere"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "Collection Villard, Quimper",
+   "titreCarte": "Nos Marins Bretons – Le Patron et son Mousse revenant de la Pêche",
+   "numero": "",
+   "date": "",
+   "collection": "Nos Marins Bretons"
+  },
+  {
+   "id": "csz-p302",
+   "page": 42,
+   "kind": "Carte postale",
+   "caption": "Sardinières coupant le poisson à Audierne.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "Villard, Quimper",
+   "titreCarte": "Série des Industries Bretonnes 1491 AUDIERNE Sardinières coupant le poisson",
+   "numero": "1491",
+   "date": "",
+   "collection": "Série des Industries Bretonnes",
+   "suggestion": {
+    "place": "audierne",
+    "score": 2,
+    "legende": "Des ouvrières coupent les sardines. Elles commençaient parfois dès 12-13 ans."
+   }
+  },
+  {
+   "id": "csz-p303",
+   "page": 43,
+   "kind": "Carte postale",
+   "caption": "Costume d'Audierne, le noir pour le dimanche.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "",
+   "titreCarte": "2339. Costume d'AUDIERNE",
+   "numero": "2339",
+   "date": "",
+   "collection": ""
+  },
+  {
+   "id": "csz-p304",
+   "page": 43,
+   "kind": "Carte postale",
+   "caption": "Un éleveur de Mahalon se rend à la foire de Pont-Croix avec son cochon.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-croix"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "Collection Villard, Quimper",
+   "titreCarte": "1268. Un Eleveur de MAHALON se rendant à la Foire de Pont-Croix",
+   "numero": "1268",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "pont-croix",
+    "score": 2,
+    "legende": "Un éleveur de Mahalon se rend à pied à la foire lipig de Pont-Croix, qui avait lieu un jeudi par mois."
+   }
+  },
+  {
+   "id": "csz-p305",
+   "page": 44,
+   "kind": "Gravure",
+   "caption": "Illustrations de pochettes de Georges Géo Fourrier : Armor n° 10 et Breiz Gwechall n° 7.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "finistere"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p306",
+   "page": 45,
+   "kind": "Gravure",
+   "caption": "Breiz Gwechall n° 5 : jeune fille du Cap Sizun (Cléden).",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p307",
+   "page": 45,
+   "kind": "Photographie",
+   "caption": "Portrait de studio (signé Jean) d'un vieil homme barbu.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "finistere"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p308",
+   "page": 46,
+   "kind": "Photographie",
+   "caption": "Portraits de studio signés Jean : coiffe kapenn et costume de cérémonie.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "finistere"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p309",
+   "page": 47,
+   "kind": "Photographie",
+   "caption": "Classes de maternelle de l'école Pierre Le Lec, 1955.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p310",
+   "page": 47,
+   "kind": "Photographie",
+   "caption": "Audiernaises en colonie de vacances à Annecy, 1958 ou 1959.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p311",
+   "page": 48,
+   "kind": "Photographie",
+   "caption": "L'US Audierne, vœux pour 1977 (équipe de football).",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p312",
+   "page": 49,
+   "kind": "Photographie",
+   "caption": "Le grand-père tenant l'enfant, chapitre « Paroles de grand-père ».",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p313",
+   "page": 50,
+   "kind": "Photographie",
+   "caption": "La vedette Goyen.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p314",
+   "page": 50,
+   "kind": "Photographie",
+   "caption": "Le canot Capitaine de Vaisseau de Kerros (photo Gaby).",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p315",
+   "page": 51,
+   "kind": "Carte postale",
+   "caption": "Vue générale d'Audierne vers le pont, avec un canot à rames pavoisé.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "LL",
+   "titreCarte": "71 — AUDIERNE — Vue générale vers le pont — LL",
+   "numero": "71",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "audierne",
+    "score": 2,
+    "legende": "Un canot à rames pavoisé est visible. Le Général Béziat a servi à Audierne à partir de 1903."
+   }
+  },
+  {
+   "id": "csz-p316",
+   "page": 51,
+   "kind": "Photographie",
+   "caption": "Le canot Nadault de Buffon, arrivé en 1951 (photo Jean).",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p317",
+   "page": 52,
+   "kind": "Photographie",
+   "caption": "La vedette garde-pêche Rédacteur Ameline (photo Jean).",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p318",
+   "page": 52,
+   "kind": "Carte postale",
+   "caption": "L'usine Pellier Frères, ancienne friterie.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "ELD",
+   "titreCarte": "21. AUDIERNE — Usine Pellier Frères",
+   "numero": "21",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "audierne",
+    "score": 3,
+    "legende": "L'ancienne friterie des Pellier, des Manceaux, est la première arrivée. Elle est vendue vers 45 à Eugène Jacq de Douarnenez."
+   }
+  },
+  {
+   "id": "csz-p319",
+   "page": 53,
+   "kind": "Carte postale",
+   "caption": "L'Abri du marin d'Audierne.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "",
+   "titreCarte": "Bretagne Finistère — 1073 · AUDIERNE, l'Abri du Marin",
+   "numero": "1073",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "audierne",
+    "score": 3,
+    "legende": "Idée de Jacques de Thézac en 1901, l'Abri du marin hébergea le 118e régiment d'infanterie en 1915."
+   }
+  },
+  {
+   "id": "csz-p320",
+   "page": 53,
+   "kind": "Carte postale",
+   "caption": "La passerelle, le chemin de halage et des élèves de l'école de pêche en train de jouer.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "Cap",
+   "titreCarte": "Passerelle et chemin de halage, école de pêche",
+   "numero": "",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "audierne",
+    "score": 2,
+    "legende": "L'école de pêche s'installe en 1946 sur le chemin de halage, avec des élèves qui jouent au premier plan."
+   }
+  },
+  {
+   "id": "csz-p321",
+   "page": 54,
+   "kind": "Carte postale",
+   "caption": "Vue de la digue et de la passerelle sur pieux, des hommes avec une charrette chargée au premier plan.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "",
+   "titreCarte": "169. AUDIERNE — Vue Générale de la Digue",
+   "numero": "169",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "audierne",
+    "score": 3,
+    "legende": "La passerelle sur pieux métalliques est visible, appelée « le pont en bois » par les Audiernais."
+   }
+  },
+  {
+   "id": "csz-p322",
+   "page": 54,
+   "kind": "Photographie",
+   "caption": "La passerelle en bois (photo Jean).",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p323",
+   "page": 55,
+   "kind": "Carte postale",
+   "caption": "Le Saint-Ewete rentre au port, Jean-Marie Priol d'Esquibien à la barre.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    },
+    {
+     "kind": "lieu",
+     "name": "Esquibien",
+     "commune": "Esquibien"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "ELD",
+   "titreCarte": "LA BRETAGNE 983 AUDIERNE — Bateau de Pêche rentrant au Port",
+   "numero": "983",
+   "date": "",
+   "collection": "LA BRETAGNE",
+   "suggestion": {
+    "place": "audierne",
+    "score": 2,
+    "legende": "Jean-Marie Priol, d'Esquibien, tient la barre du Saint-Ewete."
+   }
+  },
+  {
+   "id": "csz-p324",
+   "page": 55,
+   "kind": "Carte postale",
+   "caption": "L'entrée du port d'Audierne au clair de lune.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "",
+   "titreCarte": "2 AUDIERNE · L'Entrée du Port au clair de lune",
+   "numero": "2",
+   "date": "",
+   "collection": ""
+  },
+  {
+   "id": "csz-p325",
+   "page": 56,
+   "kind": "Carte postale",
+   "caption": "La jetée et la passerelle.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "ND",
+   "titreCarte": "33 AUDIERNE.— La Jetée et la Passerelle. — ND",
+   "numero": "33",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "audierne",
+    "score": 3,
+    "legende": "Le chemin de halage, commencé en 1859, fait 530 m de maçonnerie, entièrement à la main."
+   }
+  },
+  {
+   "id": "csz-p326",
+   "page": 56,
+   "kind": "Photographie",
+   "caption": "Les viviers de Jacques Le Gall au pied de la digue (photo Jean).",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p327",
+   "page": 57,
+   "kind": "Carte postale",
+   "caption": "Vues multiples des grands viviers d'Audierne.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "",
+   "titreCarte": "Les grands viviers",
+   "numero": "",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "audierne",
+    "score": 3,
+    "legende": "Les grands viviers datent de 1947, en eau de mer renouvelée à chaque marée."
+   }
+  },
+  {
+   "id": "csz-p328",
+   "page": 57,
+   "kind": "Carte postale",
+   "caption": "Ouvriers devant les viviers d'Audierne.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "",
+   "titreCarte": "Les VIVIERS d'AUDIERNE",
+   "numero": "",
+   "date": "",
+   "collection": ""
+  },
+  {
+   "id": "csz-p329",
+   "page": 58,
+   "kind": "Carte postale",
+   "caption": "La tour ronde avec le mât Fenoux.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "Cap",
+   "titreCarte": "Tour ronde et mât Fenoux",
+   "numero": "",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "audierne",
+    "score": 3,
+    "legende": "Le mât porte une aile triangulaire, un drapeau rouge et une boule noire."
+   }
+  },
+  {
+   "id": "csz-p330",
+   "page": 58,
+   "kind": "Carte postale",
+   "caption": "Vue prise du môle, le mât à aile triangulaire.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "LL",
+   "titreCarte": "AUDIERNE. — Vue prise du Môle — LL",
+   "numero": "",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "audierne",
+    "score": 2,
+    "legende": "Mât de 12 m avec aile triangulaire, drapeau rouge et boule noire."
+   }
+  },
+  {
+   "id": "csz-p331",
+   "page": 59,
+   "kind": "Photographie",
+   "caption": "L'épave du Marie Simone (photo signée Mozaïs ?).",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p332",
+   "page": 59,
+   "kind": "Carte postale",
+   "caption": "Bateaux à voile à l'entrée du port, phare au fond.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "Collection Villard, Quimper",
+   "titreCarte": "164. Audierne — L'Entrée du Port",
+   "numero": "164",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "audierne",
+    "score": 2,
+    "legende": "Foc, trinquette, grand-voile et voile de flèche : les voiles des bateaux sont nommées."
+   }
+  },
+  {
+   "id": "csz-p333",
+   "page": 60,
+   "kind": "Carte postale",
+   "caption": "La sortie du port côté Poulgoazec.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    },
+    {
+     "kind": "lieu",
+     "name": "Poulgoazec",
+     "commune": "Plouhinec"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "Collection Villard, Quimper",
+   "titreCarte": "3267. AUDIERNE — La Sortie du Port — Poulgoazec",
+   "numero": "3267",
+   "date": "",
+   "collection": ""
+  },
+  {
+   "id": "csz-p334",
+   "page": 60,
+   "kind": "Carte postale",
+   "caption": "Le phare et la rade au coucher du soleil.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "",
+   "titreCarte": "20. AUDIERNE — Le phare et la rade au coucher du soleil",
+   "numero": "20",
+   "date": "",
+   "collection": ""
+  },
+  {
+   "id": "csz-p335",
+   "page": 61,
+   "kind": "Carte postale",
+   "caption": "Le phare du môle, des hommes sur la jetée.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "",
+   "titreCarte": "13. - AUDIERNE (Finistère). - Le Phare du Môle",
+   "numero": "13",
+   "date": "",
+   "collection": ""
+  },
+  {
+   "id": "csz-p336",
+   "page": 61,
+   "kind": "Carte postale",
+   "caption": "Rentrée des bateaux sardiniers.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "",
+   "titreCarte": "49. - AUDIERNE (Finistère). - Rentrée des Bateaux Sardiniers",
+   "numero": "49",
+   "date": "",
+   "collection": ""
+  },
+  {
+   "id": "csz-p337",
+   "page": 62,
+   "kind": "Photographie",
+   "caption": "Canots à rames dans une grosse mer.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p338",
+   "page": 62,
+   "kind": "Photographie",
+   "caption": "La digue dans la tempête.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p339",
+   "page": 63,
+   "kind": "Carte postale",
+   "caption": "Chaloupe de pêche chavirant sur la barre par tempête.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "ELD",
+   "titreCarte": "977. AUDIERNE — Sur la Barre. Chaloupe de Pêche chavirant par Tempête",
+   "numero": "977",
+   "date": "",
+   "collection": "LA BRETAGNE",
+   "suggestion": {
+    "place": "audierne",
+    "score": 3,
+    "legende": "Le franchissement de la barre par gros temps. Le Général Béziat portait secours aux chaloupes."
+   }
+  },
+  {
+   "id": "csz-p340",
+   "page": 63,
+   "kind": "Carte postale",
+   "caption": "Des bateaux profitent d'une embellie pour passer la barre.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "ELD",
+   "titreCarte": "961. AUDIERNE — Le môle et les rochers du 'Raoulic' - Bateaux profitant d'une embellie pour passer la barre",
+   "numero": "961",
+   "date": "",
+   "collection": "LA BRETAGNE",
+   "suggestion": {
+    "place": "audierne",
+    "score": 3,
+    "legende": "Les bateaux guettent une embellie pour passer la barre, près du môle et des rochers du Raoulic."
+   }
+  },
+  {
+   "id": "csz-p341",
+   "page": 64,
+   "kind": "Carte postale",
+   "caption": "Effet d'orage sur la baie.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "E. Carnec, Douarnenez",
+   "titreCarte": "1. AUDIERNE Finistère — Effet d'orage sur la baie",
+   "numero": "1",
+   "date": "",
+   "collection": ""
+  },
+  {
+   "id": "csz-p342",
+   "page": 64,
+   "kind": "Carte postale",
+   "caption": "La plage d'Audierne.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "LL",
+   "titreCarte": "25 AUDIERNE. — La Plage. — LL",
+   "numero": "25",
+   "date": "",
+   "collection": ""
+  },
+  {
+   "id": "csz-p343",
+   "page": 65,
+   "kind": "Carte postale",
+   "caption": "Les rochers à marée montante.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "",
+   "titreCarte": "BRETAGNE Finistère — 1052 - AUDIERNE, les Rochers à marée montante",
+   "numero": "1052",
+   "date": "",
+   "collection": ""
+  },
+  {
+   "id": "csz-p344",
+   "page": 65,
+   "kind": "Carte postale",
+   "caption": "La plage par ressac d'équinoxe.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "",
+   "titreCarte": "Audierne pittoresque 7. — La plage. - Ressac d'équinoxe",
+   "numero": "7",
+   "date": "",
+   "collection": "Audierne pittoresque"
+  },
+  {
+   "id": "csz-p345",
+   "page": 66,
+   "kind": "Carte postale",
+   "caption": "La plage d'Audierne.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "LL",
+   "titreCarte": "96 AUDIERNE. — La Plage. — LL",
+   "numero": "96",
+   "date": "",
+   "collection": ""
+  },
+  {
+   "id": "csz-p346",
+   "page": 66,
+   "kind": "Carte postale",
+   "caption": "Dunes de Trez-gadec, le phare et la pointe de Lervily.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "ELD",
+   "titreCarte": "LA BRETAGNE AUDIERNE — A la plage - Sur les dunes de 'Trez-gadec' Le phare et la pointe de Lervily",
+   "numero": "",
+   "date": "",
+   "collection": "LA BRETAGNE"
+  },
+  {
+   "id": "csz-p347",
+   "page": 67,
+   "kind": "Carte postale",
+   "caption": "Pêcheurs de goémon.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "E. Carnec, Douarnenez",
+   "titreCarte": "2. AUDIERNE (Finistère) - Pêcheurs de Goémon",
+   "numero": "2",
+   "date": "",
+   "collection": ""
+  },
+  {
+   "id": "csz-p348",
+   "page": 67,
+   "kind": "Carte postale",
+   "caption": "La plage, les rochers du Poulda, les phares et les villas.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "ELD",
+   "titreCarte": "LA BRETAGNE 968. AUDIERNE — La plage, les rochers du Poulda - Les phares, les villas",
+   "numero": "968",
+   "date": "",
+   "collection": "LA BRETAGNE"
+  },
+  {
+   "id": "csz-p349",
+   "page": 68,
+   "kind": "Carte postale",
+   "caption": "La plage à marée basse, le môle.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "",
+   "titreCarte": "Audierne pittoresque 26. — La plage à marée basse. — Le môle",
+   "numero": "26",
+   "date": "",
+   "collection": "Audierne pittoresque"
+  },
+  {
+   "id": "csz-p350",
+   "page": 68,
+   "kind": "Carte postale",
+   "caption": "Entrée du port prise de la jetée.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "",
+   "titreCarte": "17 AUDIERNE - Entrée du Port, prise de la Jetée",
+   "numero": "17",
+   "date": "",
+   "collection": ""
+  },
+  {
+   "id": "csz-p351",
+   "page": 69,
+   "kind": "Photographie",
+   "caption": "La jetée et les promeneurs, quartier de la Montagne et viviers (photo Jean).",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p352",
+   "page": 69,
+   "kind": "Photographie",
+   "caption": "Le chantier naval Le Moigne et l'ancienne friterie Le Bour (photo Gaby).",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p353",
+   "page": 70,
+   "kind": "Photographie",
+   "caption": "Sardines sur grilles, ouvrières en coiffe.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p354",
+   "page": 70,
+   "kind": "Carte postale",
+   "caption": "Marins mangeant leur cotriade sur le port.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "",
+   "titreCarte": "Audierne — Barques au Port — Marins mangeant leur cotriade",
+   "numero": "",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "audierne",
+    "score": 2,
+    "legende": "Pain de seigle, poisson bouilli étalé au pouce et au couteau."
+   }
+  },
+  {
+   "id": "csz-p355",
+   "page": 71,
+   "kind": "Photographie",
+   "caption": "Vue aérienne d'Audierne.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p356",
+   "page": 72,
+   "kind": "Photographie",
+   "caption": "Vue aérienne vers l'ouest (Lapie service aérien).",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p357",
+   "page": 72,
+   "kind": "Photographie",
+   "caption": "Vue aérienne vers le nord-ouest : Raoulic, Trescadec, Lézongar (Lapie service aérien).",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p358",
+   "page": 73,
+   "kind": "Photographie",
+   "caption": "Vues aériennes d'Audierne (bâtiments disparus).",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p359",
+   "page": 73,
+   "kind": "Photographie",
+   "caption": "Vue aérienne : emplacement du pardon de Saint-Raymond.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p360",
+   "page": 74,
+   "kind": "Photographie",
+   "caption": "Pinasse pontée vers 1930.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p361",
+   "page": 74,
+   "kind": "Photographie",
+   "caption": "Pinasse Saint Michel et dundee Saint-Jean-Bosco à Poulgoazec (photo Greff).",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    },
+    {
+     "kind": "lieu",
+     "name": "Poulgoazec",
+     "commune": "Plouhinec"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p362",
+   "page": 75,
+   "kind": "Photographie",
+   "caption": "Bateaux n° 63 à quai.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p363",
+   "page": 75,
+   "kind": "Photographie",
+   "caption": "Quai avec marins et femmes.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p364",
+   "page": 76,
+   "kind": "Photographie",
+   "caption": "Bateaux aux noms de nature (photos Gaby).",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p365",
+   "page": 76,
+   "kind": "Photographie",
+   "caption": "Bateaux aux noms de valeurs (photos Gaby).",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p366",
+   "page": 77,
+   "kind": "Photographie",
+   "caption": "Bateaux aux noms de vent.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p367",
+   "page": 77,
+   "kind": "Photographie",
+   "caption": "Ligneur Annie 2419 (Photo Éditions Jack, Louannec).",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p368",
+   "page": 78,
+   "kind": "Photographie",
+   "caption": "Noms religieux, langoustier Paul Langevin (photo Jean).",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p369",
+   "page": 78,
+   "kind": "Photographie",
+   "caption": "Thoniers langoustiers Le Cap et L'Oiseau Migrateur (photo Jean).",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p370",
+   "page": 79,
+   "kind": "Photographie",
+   "caption": "Le Stalingrad et l'équipage du patron Gloaguen.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p371",
+   "page": 79,
+   "kind": "Photographie",
+   "caption": "Le quai avec bus et voitures.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p372",
+   "page": 80,
+   "kind": "Photographie",
+   "caption": "Thonier avec tangons (photo Jean).",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p373",
+   "page": 80,
+   "kind": "Photographie",
+   "caption": "Pèlerin de la Mer, Lapart Bihan II, Notre-Dame-de-Roscudon (photo Jean).",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    },
+    {
+     "kind": "fiche",
+     "id": "pont-croix"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p374",
+   "page": 81,
+   "kind": "Photographie",
+   "caption": "Hâlage à bord avec tangons.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p375",
+   "page": 81,
+   "kind": "Photographie",
+   "caption": "Émigré et Chalet d'Espoir.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p376",
+   "page": 82,
+   "kind": "Photographie",
+   "caption": "L'Émigré toutes voiles dehors (photo Jean).",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p377",
+   "page": 82,
+   "kind": "Photographie",
+   "caption": "Le Kael Coz (photo Jean).",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p378",
+   "page": 83,
+   "kind": "Carte postale",
+   "caption": "Carte multivues, souvenir d'Audierne.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "Jean",
+   "titreCarte": "Souvenir d'Audierne",
+   "numero": "",
+   "date": "",
+   "collection": ""
+  },
+  {
+   "id": "csz-p379",
+   "page": 83,
+   "kind": "Photographie",
+   "caption": "La digue et la passerelle, tricolore au mât (photo Jean).",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p380",
+   "page": 84,
+   "kind": "Photographie",
+   "caption": "Le Perle des Vagues, patron Louis Normant (photo Jean).",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    },
+    {
+     "kind": "lieu",
+     "name": "Poulgoazec",
+     "commune": "Plouhinec"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p381",
+   "page": 84,
+   "kind": "Photographie",
+   "caption": "Le cimetière de bateaux de Locquéran (photo Jean).",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p382",
+   "page": 85,
+   "kind": "Carte postale",
+   "caption": "La plage d'Audierne avec ses cabines.",
+   "shows": "",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "coll. Pierre",
+   "titreCarte": "AUDIERNE — La Plage",
+   "numero": "",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "audierne",
+    "score": 2,
+    "legende": "Une quarantaine de cabines de plage servent aux « élégants plagistes »."
+   }
+  },
+  {
+   "id": "csz-p601",
+   "page": "86",
+   "kind": "Carte postale",
+   "caption": "Vue générale de la plage prise du Pouldu : le Pouldu, plage abritée où se retrouvent les familles ; les enfants sautent de la Banane, gros rocher allongé.",
+   "shows": "Vue en plongée sur la longue plage, rochers noirs à gauche, cabines alignées et petit phare au loin.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Plage d'Esquibien",
+     "commune": "Esquibien (Audierne-Esquibien)"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "",
+   "titreCarte": "Audierne — Vue Générale de la Plage prise du Pouldu — General view of the beach taken from the Pouldu",
+   "numero": "",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "audierne",
+    "score": 1,
+    "legende": "La longue plage d'Audierne-Esquibien vue du Pouldu, avec ses cabines alignées au pied de la ville."
+   }
+  },
+  {
+   "id": "csz-p602",
+   "page": "86",
+   "kind": "Carte postale",
+   "caption": "Plage avec cabines de toile et ombrelles, au début des bains de mer (Trescadec).",
+   "shows": "Plage animée, tente rayée, cabines de toile, jetée et petit phare en fond.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Plage d'Esquibien",
+     "commune": "Esquibien (Audierne-Esquibien)"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "",
+   "titreCarte": "",
+   "numero": "",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "audierne",
+    "score": 1,
+    "legende": "Premiers baigneurs, ombrelles et cabines de toile à Trescadec."
+   }
+  },
+  {
+   "id": "csz-p603",
+   "page": "87",
+   "kind": "Carte postale",
+   "caption": "Enfants dans l'eau et adultes habillés sur la plage ; maisons sur la falaise.",
+   "shows": "Plage de sable, enfants qui pataugent, baigneurs vêtus, villa et maison à toit de pierre sur les rochers.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Plage d'Esquibien",
+     "commune": "Esquibien (Audierne-Esquibien)"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "Monogramme (CAP ou CHP, mal lisible)",
+   "titreCarte": "",
+   "numero": "",
+   "date": "",
+   "collection": ""
+  },
+  {
+   "id": "csz-p604",
+   "page": "87",
+   "kind": "Carte postale",
+   "caption": "Partie ouest de la plage vers Le Pouldu, Lézongar et Kerboul.",
+   "shows": "Grande plage et dunes, rochers au premier plan, pêcheur à l'épuisette, villas au fond.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Plage d'Esquibien",
+     "commune": "Esquibien (Audierne-Esquibien)"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "Morais",
+   "titreCarte": "",
+   "numero": "",
+   "date": "",
+   "collection": ""
+  },
+  {
+   "id": "csz-p605",
+   "page": "88",
+   "kind": "Carte postale",
+   "caption": "Vers 1955 : l'enfilade des plages de Trescadec, Sainte-Évette et Pors Péré ; deux hôtels-restaurants, deux pédalos.",
+   "shows": "Vue aérienne de la plage et de la route, grand bâtiment (ancien dancing La Potinière), hameaux au fond.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Plage d'Esquibien",
+     "commune": "Esquibien (Audierne-Esquibien)"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "Signature illisible (Oiry ?)",
+   "titreCarte": "",
+   "numero": "",
+   "date": "vers 1955",
+   "collection": ""
+  },
+  {
+   "id": "csz-p606",
+   "page": "88",
+   "kind": "Carte postale",
+   "caption": "Jeux collectifs sur la plage, digue du Raoulic et épave du Marie Simone.",
+   "shows": "Groupe d'enfants en cercle sur le sable, digue et phare au fond, épave sur l'eau.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "Monogramme (CAP)",
+   "titreCarte": "",
+   "numero": "",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "audierne",
+    "score": 2,
+    "legende": "Colonie ou sortie scolaire sur la plage, devant la digue du Raoulic et l'épave du Marie Simone."
+   }
+  },
+  {
+   "id": "csz-p607",
+   "page": "89",
+   "kind": "Carte postale",
+   "caption": "Plage version « sixties » : club des Dauphins, volley, voile, pédalo.",
+   "shows": "Plage bondée, mât de volley, voiliers et jetée avec phare.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Plage d'Esquibien",
+     "commune": "Esquibien (Audierne-Esquibien)"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "Jean",
+   "titreCarte": "",
+   "numero": "",
+   "date": "années 1960",
+   "collection": ""
+  },
+  {
+   "id": "csz-p608",
+   "page": "89",
+   "kind": "Carte postale",
+   "caption": "Club Mickey au Pouldu : toboggan, balançoires, filet de volley.",
+   "shows": "Plage avec agrès d'enfants, tente et maisons blanches sur la dune.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Plage d'Esquibien",
+     "commune": "Esquibien (Audierne-Esquibien)"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "Jean",
+   "titreCarte": "",
+   "numero": "",
+   "date": "années 1960",
+   "collection": ""
+  },
+  {
+   "id": "csz-p609",
+   "page": "90",
+   "kind": "Carte postale",
+   "caption": "Le boulevard Manu Brusq vers 1960, bordé de voitures.",
+   "shows": "Rue en bord de mer, 2 CV au premier plan, files de voitures, deux promeneurs.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Plage d'Esquibien",
+     "commune": "Esquibien (Audierne-Esquibien)"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "Jean",
+   "titreCarte": "",
+   "numero": "",
+   "date": "vers 1960",
+   "collection": ""
+  },
+  {
+   "id": "csz-p610",
+   "page": "90",
+   "kind": "Carte postale",
+   "caption": "Hôtel de la Plage et, au fond, le café dancing de l'Océan (la Casba) ; petit phare blanc.",
+   "shows": "Façade de l'hôtel de la Plage (enseigne lisible), maisons et phare blanc.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Plage d'Esquibien",
+     "commune": "Esquibien (Audierne-Esquibien)"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "Monogramme (Cap)",
+   "titreCarte": "",
+   "numero": "",
+   "date": "",
+   "collection": ""
+  },
+  {
+   "id": "csz-p611",
+   "page": "91",
+   "kind": "Carte postale",
+   "caption": "Années 1950 : champs cultivés, boulevard Jean Moulin en aménagement, Landrevette et sa chapelle.",
+   "shows": "Vue aérienne oblique de la côte, de la baie et du village de Landrevette.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Plage d'Esquibien",
+     "commune": "Esquibien (Audierne-Esquibien)"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "",
+   "titreCarte": "",
+   "numero": "",
+   "date": "années 1950",
+   "collection": ""
+  },
+  {
+   "id": "csz-p612",
+   "page": "91",
+   "kind": "Carte postale",
+   "caption": "La plage de Pors Péré, avec un message de vacances (23 août).",
+   "shows": "Petite crique rocheuse, quelques baigneurs, villas au sommet, pinède.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Plage d'Esquibien",
+     "commune": "Esquibien (Audierne-Esquibien)"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "Éditions Jack (22700 Louannec)",
+   "titreCarte": "",
+   "numero": "",
+   "date": "message du 23 août",
+   "collection": ""
+  },
+  {
+   "id": "csz-p613",
+   "page": "92",
+   "kind": "Carte postale",
+   "caption": "Fin des années 1950 : voile sur le plan d'eau d'Audierne-Esquibien.",
+   "shows": "Voilier à trois équipiers, plage et phare de Sainte-Évette, villas.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Plage d'Esquibien",
+     "commune": "Esquibien (Audierne-Esquibien)"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "",
+   "titreCarte": "",
+   "numero": "",
+   "date": "fin des années 1950",
+   "collection": ""
+  },
+  {
+   "id": "csz-p614",
+   "page": "92",
+   "kind": "Carte postale",
+   "caption": "La plage de Sainte-Évette, message du 26 juillet (caravane et bateau).",
+   "shows": "Plage, caravanes, voiliers tirés sur le sable, enfants.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Plage d'Esquibien",
+     "commune": "Esquibien (Audierne-Esquibien)"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "Jean",
+   "titreCarte": "",
+   "numero": "",
+   "date": "",
+   "collection": ""
+  },
+  {
+   "id": "csz-p615",
+   "page": "93",
+   "kind": "Carte postale",
+   "caption": "Le moulin de Kerhas, édifié en 1828 (Primelin).",
+   "shows": "Moulin-tour de pierre, toit mobile, longue queue de bois, ciel orageux.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Moulin de Kerhas",
+     "commune": "Primelin"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "Réma",
+   "titreCarte": "",
+   "numero": "",
+   "date": "années 1950 (probable)",
+   "collection": ""
+  },
+  {
+   "id": "csz-p616",
+   "page": "94",
+   "kind": "Carte postale",
+   "caption": "La tour de l'église de Saint-Tugen, avec un homme au premier plan.",
+   "shows": "Chemin creux, clocher à lanternon, personnage en chapeau.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Saint-Tugen",
+     "commune": "Primelin"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "",
+   "titreCarte": "La Tour de l'Église, Saint-Tugen (légende imprimée à peine lisible)",
+   "numero": "",
+   "date": "",
+   "collection": ""
+  },
+  {
+   "id": "csz-p617",
+   "page": "94",
+   "kind": "Carte postale",
+   "caption": "L'église de Saint-Tugen, vue du sud-ouest.",
+   "shows": "Église à clocher carré, mur d'enclos, calvaire, arbres.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Saint-Tugen",
+     "commune": "Primelin"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "Réma",
+   "titreCarte": "",
+   "numero": "",
+   "date": "",
+   "collection": ""
+  },
+  {
+   "id": "csz-p618",
+   "page": "95",
+   "kind": "Document d'archives",
+   "caption": "Couverture de la monographie « Saint-Tugen et son église » de l'abbé Velly, 7e édition, 1930, 5 francs.",
+   "shows": "Page de titre ornée d'un cadre Art nouveau.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Saint-Tugen",
+     "commune": "Primelin"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p619",
+   "page": "96",
+   "kind": "Carte postale",
+   "caption": "L'église de Primelin (clocher baroque, porche sud) honore saint Primel.",
+   "shows": "Église vue du sud avec tourelle, dôme à lanternon et mur en losanges.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Église de Primelin",
+     "commune": "Primelin"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "Jean",
+   "titreCarte": "",
+   "numero": "",
+   "date": "",
+   "collection": ""
+  },
+  {
+   "id": "csz-p620",
+   "page": "96",
+   "kind": "Photographie",
+   "caption": "Sortie d'un baptême par le porche sud de l'église, fin des années 1940.",
+   "shows": "Groupe de famille sous le porche ; grands-parents en costume capiste.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Église de Primelin",
+     "commune": "Primelin"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p621",
+   "page": "96-97",
+   "kind": "Photographie",
+   "caption": "L'école des garçons de Primelin en 1935, instituteur Guillaume Peuziat.",
+   "shows": "Classe de garçons en sabots devant l'école, ardoise « Primelin 1935 ».",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "École des garçons de Primelin",
+     "commune": "Primelin"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p622",
+   "page": "98",
+   "kind": "Photographie",
+   "caption": "Les 66 garçons de l'école de Primelin en 1953.",
+   "shows": "Photo de classe devant la porte de l'école, instituteurs à droite.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "École des garçons de Primelin",
+     "commune": "Primelin"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p623",
+   "page": "98-99",
+   "kind": "Photographie",
+   "caption": "L'école compte 55 garçons en 1956-1957.",
+   "shows": "Photo de classe sur quatre rangs.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "École des garçons de Primelin",
+     "commune": "Primelin"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p624",
+   "page": "100",
+   "kind": "Photographie",
+   "caption": "Sur les bancs de l'école de Primelin au milieu des années 1950.",
+   "shows": "Garçon souriant à son pupitre en bois, bibliothèque murale.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "École de Primelin",
+     "commune": "Primelin"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p625",
+   "page": "101",
+   "kind": "Photographie",
+   "caption": "Les instituteurs de 1954 : Guillaume Fablé, Guillaume Peuziat, Yves Lijour.",
+   "shows": "Trois hommes derrière un bureau, tableau noir avec un problème.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "École de Primelin",
+     "commune": "Primelin"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p626",
+   "page": "102",
+   "kind": "Carte postale",
+   "caption": "Digue brise-lames sous les vagues, vue vers les maisons du bourg.",
+   "shows": "Mer agitée, longue digue, maisons au fond.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Digue du Loc'h",
+     "commune": "Primelin / Plogoff"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "Jean",
+   "titreCarte": "",
+   "numero": "",
+   "date": "",
+   "collection": ""
+  },
+  {
+   "id": "csz-p627",
+   "page": "102",
+   "kind": "Photographie",
+   "caption": "La Nièvre, pétrolier ravitailleur de 74 mètres, échoué en mai 1937 sur les rochers de Pors Tarz.",
+   "shows": "Navire à deux mâts frappé par les vagues contre la côte.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Pors Tarz",
+     "commune": "Primelin"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p628",
+   "page": "103",
+   "kind": "Carte postale",
+   "caption": "Au Loch, une plate du Cap sous les rochers de Plogoff.",
+   "shows": "Quatre personnes dans l'eau autour d'une barque plate, rochers.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Le Loc'h",
+     "commune": "Primelin / Plogoff"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "Collection Villard, Quimper",
+   "titreCarte": "Route de la Pointe du Raz — Le Loch",
+   "numero": "1270",
+   "date": "",
+   "collection": ""
+  },
+  {
+   "id": "csz-p629",
+   "page": "103",
+   "kind": "Carte postale",
+   "caption": "Rochers et anse du Loc'h avec un promeneur en costume ; légende sur la gare de Quimper (1863) et les premiers touristes du Youtar.",
+   "shows": "Anse calme vue d'un rocher, homme en chapeau, côte au fond.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "",
+   "titreCarte": "(titre imprimé peu lisible, excursion de touristes)",
+   "numero": "",
+   "date": "",
+   "collection": ""
+  },
+  {
+   "id": "csz-p630",
+   "page": "104",
+   "kind": "Carte postale",
+   "caption": "La plage du Loc'h, débouché du ruisseau du Yun.",
+   "shows": "Anse en demi-lune, rochers au premier plan, village au fond.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Plage du Loc'h",
+     "commune": "Primelin / Plogoff"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "Réma",
+   "titreCarte": "",
+   "numero": "",
+   "date": "",
+   "collection": ""
+  },
+  {
+   "id": "csz-p631",
+   "page": "104",
+   "kind": "Carte postale",
+   "caption": "Deux nageurs entrent dans l'eau, le Loc'h au fond.",
+   "shows": "Plage vide, deux silhouettes dans l'eau, maisons et jetée au loin.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Plage du Loc'h",
+     "commune": "Primelin / Plogoff"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "Réma",
+   "titreCarte": "",
+   "numero": "",
+   "date": "",
+   "collection": ""
+  },
+  {
+   "id": "csz-p632",
+   "page": "104-105",
+   "kind": "Photographie",
+   "caption": "Vue plongeante sur Le Loc'h et Primelin ; commerces disparus.",
+   "shows": "Vue aérienne du hameau, de la plage, de la digue et des champs.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Le Loc'h",
+     "commune": "Primelin / Plogoff"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p633",
+   "page": "105",
+   "kind": "Photographie",
+   "caption": "Casiers à homards sur la plage du Loc'h avec flotteurs et bouées à fanions.",
+   "shows": "Tas de casiers en lattes, orins, bateaux au mouillage.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Le Loc'h",
+     "commune": "Primelin / Plogoff"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p634",
+   "page": "106",
+   "kind": "Carte postale",
+   "caption": "La crique de Pors Tarz, ses bateaux et sa petite jetée.",
+   "shows": "Barques au mouillage dans une anse, longue jetée, village sur la hauteur.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Pors Tarz",
+     "commune": "Primelin"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "Monogramme (Cim ?)",
+   "titreCarte": "",
+   "numero": "",
+   "date": "",
+   "collection": ""
+  },
+  {
+   "id": "csz-p635",
+   "page": "106",
+   "kind": "Photographie",
+   "caption": "Le canot de sauvetage motorisé Capitaine de Vaisseau de Kerros devant l'abri du Loc'h.",
+   "shows": "Canot sur sa cale devant le hangar à pignon crénelé.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Station de sauvetage du Loc'h",
+     "commune": "Primelin / Plogoff"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p636",
+   "page": "107",
+   "kind": "Photographie",
+   "caption": "Ouverture du chapitre Plogoff : portrait d'une jeune femme en coiffe, cité d'Henri Queffélec sur l'île de Sein.",
+   "shows": "Portrait en buste, coiffe sombre à ailes, châle et dentelle.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p637",
+   "page": "108",
+   "kind": "Carte postale",
+   "caption": "Porz Loubouz, les grottes (Plogoff) : « le port aux oiseaux », haut lieu de la Résistance.",
+   "shows": "Anse encaissée entre des falaises, jetée à droite.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Pors Loubous",
+     "commune": "Plogoff"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "Monogramme triangulaire (illisible)",
+   "titreCarte": "Porz Loubouz - Les Grottes",
+   "numero": "51",
+   "date": "",
+   "collection": ""
+  },
+  {
+   "id": "csz-p638",
+   "page": "108",
+   "kind": "Carte postale",
+   "caption": "L'église de Plogoff (pignon ouest, transept, clocher, nef et chœur).",
+   "shows": "Flèche de granit, maisons et porche, arbres.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Église de Plogoff",
+     "commune": "Plogoff"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "Collection Villard, Quimper (mention peu lisible)",
+   "titreCarte": "Plogoff - Vue Générale - L'Église - Environs de la Pointe du Raz",
+   "numero": "3271",
+   "date": "",
+   "collection": ""
+  },
+  {
+   "id": "csz-p639",
+   "page": "109",
+   "kind": "Carte postale",
+   "caption": "La vieille chapelle Saint-Yves, entre Plogoff et Lescoff.",
+   "shows": "Calvaire, chapelle et dépendance, une auto ancienne à gauche.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Chapelle Saint-Yves",
+     "commune": "Plogoff"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "Monogramme triangulaire (illisible)",
+   "titreCarte": "La Vieille Chapelle St-Yves",
+   "numero": "63",
+   "date": "",
+   "collection": ""
+  },
+  {
+   "id": "csz-p640",
+   "page": "109",
+   "kind": "Carte postale",
+   "caption": "Touristes sur la cime de la pointe du Raz ; cachet « Pâtisserie La Pointe du Raz ».",
+   "shows": "Groupe en vêtements d'époque sur les rochers, la Vieille et des écueils au large.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-raz"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "ND Phot.",
+   "titreCarte": "La Pointe du Raz. — Touristes sur la Cime de la Pointe.",
+   "numero": "7",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "pointe-du-raz",
+    "score": 3,
+    "legende": "Des touristes d'autrefois sur la cime de la pointe du Raz, avec le phare de la Vieille au large. Pour Michelet, la pointe était « le sanctuaire du monde celtique »."
+   }
+  },
+  {
+   "id": "csz-p641",
+   "page": "110",
+   "kind": "Carte postale",
+   "caption": "Le port de Bestrée, refuge des barques des pêcheurs ; casiers et pêcheurs sur le quai de roche.",
+   "shows": "Barque amarrée sous la falaise, casiers sur le quai, pêcheurs.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-raz"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-vieille"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "Collection Villard, Quimper",
+   "titreCarte": "La Pointe-du-Raz. Le Port de Bestrée. Le Refuge des barques des Pêcheurs",
+   "numero": "3278",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "pointe-du-raz",
+    "score": 2,
+    "legende": "Bestrée, refuge des barques de pêche au pied de la pointe du Raz, d'où l'on ravitaillait aussi les gardiens de phare."
+   }
+  },
+  {
+   "id": "csz-p642",
+   "page": "110",
+   "kind": "Carte postale",
+   "caption": "Fanal et phare du Bec du Raz, alignés par le phare de Sein.",
+   "shows": "Tour carrée à lanterne, maison de gardien, grand mât, mer et écueils.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-raz"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-vieille"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "",
+   "titreCarte": "",
+   "numero": "",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "pointe-du-raz",
+    "score": 2,
+    "legende": "Le phare du Bec du Raz (1839), qui s'éteint en 1887 quand la Vieille s'allume ; il est aujourd'hui le sémaphore."
+   }
+  },
+  {
+   "id": "csz-p643",
+   "page": "111",
+   "kind": "Photographie",
+   "caption": "La tourelle de la Plate en construction, à 200 mètres de la Vieille.",
+   "shows": "Ossature de fers sur un massif de maçonnerie, la Vieille derrière, vapeur.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-raz"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p644",
+   "page": "111",
+   "kind": "Gravure",
+   "caption": "Gravure du phare de Tévennec, L'Illustration, 1896.",
+   "shows": "Tour et maison sur un rocher dans la mer démontée.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-tevennec"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "suggestion": {
+    "place": "phare-tevennec",
+    "score": 3,
+    "legende": "Le phare de Tévennec sur son rocher, gravure de L'Illustration (1896)."
+   }
+  },
+  {
+   "id": "csz-p645",
+   "page": "112",
+   "kind": "Carte postale",
+   "caption": "Phare d'Ar-Men : transbordement d'un gardien.",
+   "shows": "Phare sur son socle, vapeur de relève, un homme suspendu au câble.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-ar-men"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "ND",
+   "titreCarte": "Phare d'Armen. — Transbordement d'un Gardien. — ND",
+   "numero": "?28 (chiffre de tête illisible)",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "phare-ar-men",
+    "score": 3,
+    "legende": "La relève d'Ar-Men : le gardien passe du bateau au phare, suspendu à un câble au-dessus des vagues."
+   }
+  },
+  {
+   "id": "csz-p646",
+   "page": "112",
+   "kind": "Carte",
+   "caption": "Carte illustrée des phares de Bretagne, avec liste de leurs caractéristiques.",
+   "shows": "Carte tourbillonnante peinte de la Bretagne et de ses phares, textes en français et en breton.",
+   "dests": [
+    {
+     "kind": "finistere"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p647",
+   "page": "113",
+   "kind": "Carte postale",
+   "caption": "Carte multivues du phare de la Vieille : relève des gardiens.",
+   "shows": "Six vues, dont la Vieille, la vedette et un gardien hissé au « ballon ».",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-vieille"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "Jean",
+   "titreCarte": "Phare de la Vieille",
+   "numero": "",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "phare-vieille",
+    "score": 2,
+    "legende": "La relève des gardiens de la Vieille : un gardien hissé par câble depuis la vedette."
+   }
+  },
+  {
+   "id": "csz-p648",
+   "page": "113",
+   "kind": "Carte postale",
+   "caption": "Carte multivues du phare d'Armen : relève par les vedettes Velléda.",
+   "shows": "Six vues, dont Ar-Men, la vedette et deux hommes qui hissent un câble.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-ar-men"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "Jean",
+   "titreCarte": "Phare d'Armen",
+   "numero": "",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "phare-ar-men",
+    "score": 2,
+    "legende": "La relève d'Ar-Men par la vedette Velléda III du patron Henri Le Gall (1951-1968)."
+   }
+  },
+  {
+   "id": "csz-p649",
+   "page": "114",
+   "kind": "Photographie",
+   "caption": "Culture, goémon et soude à Sein : une femme et un homme près d'un feu d'algues.",
+   "shows": "Femme debout en robe sombre, homme penché sur un feu fumant.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p650",
+   "page": "114",
+   "kind": "Photographie",
+   "caption": "À Sein, casiers à homards alignés dans la rue ; hommes qui réparent, femmes qui portent des charges.",
+   "shows": "Maisons de pierre, casiers, hommes assis, deux femmes avec un fardeau sur la tête.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p651",
+   "page": "115",
+   "kind": "Carte postale",
+   "caption": "Carte multivues « Île de Sein » (port, phare, église, menhirs, canot).",
+   "shows": "Blason de l'île et cinq vues : port, phare, église, deux menhirs, bateau.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "",
+   "titreCarte": "Île de Sein",
+   "numero": "",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "ile-de-sein",
+    "score": 2,
+    "legende": "Carte multivues de l'île de Sein : port, phare, église, menhirs (les Causeurs) et canot."
+   }
+  },
+  {
+   "id": "csz-p652",
+   "page": "115",
+   "kind": "Document d'archives",
+   "caption": "Photomontage « Pont-Croix, mars 1980 » : CRS et slogans touristiques détournés.",
+   "shows": "Vues de CRS dans la rue, clocher de la collégiale, légendes « air vivifiant », « séjour tranquille ».",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-croix"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p653",
+   "page": "116",
+   "kind": "Document d'archives",
+   "caption": "Facture de l'hôtel du Raz de Sein, pointe du Raz (fin des années 1940).",
+   "shows": "Note manuscrite en tête imprimée de l'hôtel.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-raz"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p654",
+   "page": "116",
+   "kind": "Photographie",
+   "caption": "Vue aérienne de la pointe du Raz avec parking, constructions et Notre-Dame des Naufragés.",
+   "shows": "Plateau avec sémaphore, bâtiments, voitures garées, statue au premier plan.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-raz"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p655",
+   "page": "117",
+   "kind": "Photographie",
+   "caption": "Le Zénith, liaison Audierne-Sein, construit en 1938-1939 ; ici restauré (AU 2378) avec vignette d'époque.",
+   "shows": "Longue coque en bois sous un préau, petite vue du bateau à flot.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p656",
+   "page": "117",
+   "kind": "Carte postale",
+   "caption": "L'Enez Sun II, dit « en fer », 1962-1971, devant Audierne.",
+   "shows": "Navire blanc à passerelle, ville et école maritime au fond.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    },
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "Jean",
+   "titreCarte": "",
+   "numero": "",
+   "date": "1962-1971",
+   "collection": "",
+   "suggestion": {
+    "place": "ile-de-sein",
+    "score": 2,
+    "legende": "L'Enez Sun II, bateau de la liaison Audierne-Sein de 1962 à 1971."
+   }
+  },
+  {
+   "id": "csz-p657",
+   "page": "118",
+   "kind": "Carte postale",
+   "caption": "Enez Sun II dans la houle du raz, phare de la Vieille au fond.",
+   "shows": "Navire de liaison, mer formée, phare sur un rocher.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-vieille"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "Jean",
+   "titreCarte": "",
+   "numero": "",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "ile-de-sein",
+    "score": 2,
+    "legende": "L'Enez Sun II dans la houle du raz de Sein, devant la Vieille."
+   }
+  },
+  {
+   "id": "csz-p658",
+   "page": "118",
+   "kind": "Carte postale",
+   "caption": "Retour de Sein : l'Enez Sun II plein de passagers.",
+   "shows": "Bateau chargé de passagers, côte basse au fond.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "Jean",
+   "titreCarte": "",
+   "numero": "",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "ile-de-sein",
+    "score": 2,
+    "legende": "Le retour de Sein : l'Enez Sun II chargé de passagers."
+   }
+  },
+  {
+   "id": "csz-p659",
+   "page": "119",
+   "kind": "Carte postale",
+   "caption": "La pointe du Van vue de Castelmeur.",
+   "shows": "Falaises, mer agitée, îlot lointain.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-van"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "Greff",
+   "titreCarte": "",
+   "numero": "",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "pointe-du-van",
+    "score": 1,
+    "legende": "La pointe du Van vue de Castelmeur."
+   }
+  },
+  {
+   "id": "csz-p660",
+   "page": "120",
+   "kind": "Photographie",
+   "caption": "Le Vorlenn en Cléden : canots hissés sur la roche.",
+   "shows": "Barques sur des rochers, jetée, mer.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Le Vorlenn",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p661",
+   "page": "120",
+   "kind": "Photographie",
+   "caption": "Les villages de Trouzent et Kerogel en retrait de la baie des Trépassés.",
+   "shows": "Hameaux de chaumières, meules, côte au fond.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "baie-des-trepasses"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p662",
+   "page": "121",
+   "kind": "Carte postale",
+   "caption": "Le château de Locquéran, construit en 1880 par Amédée de Lécluse.",
+   "shows": "Grand château à tourelles et mansardes, groupe de jeunes sur la pelouse, tronc couché.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Château de Locquéran",
+     "commune": "Audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "Gaby",
+   "titreCarte": "",
+   "numero": "",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "audierne",
+    "score": 2,
+    "legende": "Le château de Locquéran, élevé en 1880 par le maire Amédée de Lécluse, devenu colonie de vacances."
+   }
+  },
+  {
+   "id": "csz-p663",
+   "page": "121",
+   "kind": "Carte postale",
+   "caption": "Le château de Keristum, construit par Émile de Lécluse.",
+   "shows": "Château à mansardes, jardin à la française, enfants au pied.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Château de Keristum",
+     "commune": "Audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "Jean",
+   "titreCarte": "",
+   "numero": "",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "audierne",
+    "score": 2,
+    "legende": "Le château de Keristum, où la ville du Mans installe ses colonies de vacances."
+   }
+  },
+  {
+   "id": "csz-p664",
+   "page": "122",
+   "kind": "Carte postale",
+   "caption": "L'hôtel du Commerce et le quai d'Audierne.",
+   "shows": "Quai, voiliers à voile brune, grand hôtel d'angle, maisons de la colline.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "ND Phot.",
+   "titreCarte": "Audierne. L'Hôtel du Commerce et le Quai.",
+   "numero": "91",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "audierne",
+    "score": 3,
+    "legende": "L'hôtel du Commerce, sur le quai : le 28 janvier 1894, le banquet d'inauguration du Youtar y retarde de plus de deux heures le départ du train."
+   }
+  },
+  {
+   "id": "csz-p665",
+   "page": "122",
+   "kind": "Document d'archives",
+   "caption": "Facture de l'hôtel du Commerce, Mme Lapous (déjeuner 350 F, cidre 80 F).",
+   "shows": "Note manuscrite sur papier à en-tête, succursale « Hôtel de la Pointe du Raz ».",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p666",
+   "page": "123",
+   "kind": "Carte postale",
+   "caption": "L'hôtel de France et la rue du Cap, à Audierne.",
+   "shows": "Hôtel de France au centre, garage, rue bordée d'arbres.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "",
+   "titreCarte": "Audierne. L'Hôtel de France et la rue du Cap",
+   "numero": "22",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "audierne",
+    "score": 2,
+    "legende": "L'hôtel de France Lebour-Keradennec et la rue du Cap, à Audierne."
+   }
+  },
+  {
+   "id": "csz-p667",
+   "page": "123",
+   "kind": "Document d'archives",
+   "caption": "Facture de l'hôtel de France, séjour de M. ou Mme Conan du 26 au 29 novembre 1947.",
+   "shows": "Note manuscrite sur papier à en-tête.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p668",
+   "page": "124",
+   "kind": "Document d'archives",
+   "caption": "Menu de noce illustré (1946), mademoiselle Marie Granger.",
+   "shows": "Lettrine médiévale ornée, nom manuscrit.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p669",
+   "page": "124",
+   "kind": "Carte postale",
+   "caption": "Langouste « Bellevue » : recette illustrée.",
+   "shows": "Langouste décorée en médaillons sur un plat, cruche, sauce.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés",
+   "editeur": "Jean",
+   "titreCarte": "Langouste « Bellevue »",
+   "numero": "",
+   "date": "",
+   "collection": "",
+   "suggestion": {
+    "place": "audierne",
+    "score": 2,
+    "legende": "La langouste « Bellevue », plat de tradition des banquets et repas de noces."
+   }
+  },
+  {
+   "id": "csz-p670",
+   "page": "125",
+   "kind": "Document d'archives",
+   "caption": "Menu de noce de 1951 (déjeuner et dîner).",
+   "shows": "Deux colonnes de menu imprimé.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p671",
+   "page": "125",
+   "kind": "Photographie",
+   "caption": "Décor de crustacés du restaurant Roma, au bourg de Cléden-Cap-Sizun.",
+   "shows": "Mur couvert de crabes, homards, langoustes, tortue ; maquettes de navires.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Restaurant Roma",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p672",
+   "page": "126",
+   "kind": "Photographie",
+   "caption": "Devant un débit de boissons : quatre hommes en casquette sous l'enseigne « Vins ».",
+   "shows": "Façade de café, quatre hommes posant sur le trottoir.",
+   "dests": [
+    {
+     "kind": "finistere"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p673",
+   "page": "126",
+   "kind": "Document d'archives",
+   "caption": "Étiquette « Le Rayon, vin d'Algérie 12°, P. Quéré, Plouhinec ».",
+   "shows": "Étiquette ornée de raisins avec vue d'un port.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p674",
+   "page": "127",
+   "kind": "Document d'archives",
+   "caption": "Étiquette « Le Boujaron, eau de vie sélectionnée 30° » (PQ).",
+   "shows": "Marin barbu au béret.",
+   "dests": [
+    {
+     "kind": "finistere"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p675",
+   "page": "127",
+   "kind": "Document d'archives",
+   "caption": "Étiquette « Fil supérieur, Ty Pierrick ».",
+   "shows": "Vieux marin de profil au béret.",
+   "dests": [
+    {
+     "kind": "finistere"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p676",
+   "page": "128",
+   "kind": "Document d'archives",
+   "caption": "Étiquette « Rhum St Julien » (page photographiée de côté).",
+   "shows": "Personnage en tunique avec crucifix.",
+   "dests": [
+    {
+     "kind": "finistere"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  },
+  {
+   "id": "csz-p677",
+   "page": "129",
+   "kind": "Document d'archives",
+   "caption": "Étiquette « Rhum Marila », recommandé par sa pureté et son arôme, 30°, monogramme PQ (page photographiée de côté).",
+   "shows": "Femme coiffée d'un foulard, portant des cannes.",
+   "dests": [
+    {
+     "kind": "finistere"
+    }
+   ],
+   "rights": "Tous droits réservés"
+  }
+ ]
+}

@@ -138,6 +138,7 @@ export default {
         { title: "Brossolette arrêté sur la route d'Audierne", text: "Le 3 février 1944, la pinasse Jouet des Flots doit conduire Pierre Brossolette et Émile Bollaert, chefs de la Résistance, vers une frégate anglaise au large de Sein. Elle fait naufrage près de la pointe du Raz. Les deux hommes rejoignent Audierne en voiture à gazogène. Dénoncés, ils sont arrêtés à un contrôle allemand à Plouhinec.", note: 9, theme: 'guerres' },
         { title: "L'école des mousses", text: "En 1942, une école d'apprentissage maritime ouvre à Roz ar Mor. Les marins-pêcheurs la financent en versant 0,5 % de la vente de leur poisson. En 1945, elle compte 44 élèves. Elle s'installe en 1946 dans l'ancien Abri du marin, puis dans un bâtiment neuf en 1965. Elle ferme en 1995.", note: 6, theme: 'vie-autrefois' },
         { title: "La déferlante de 2007", text: "En mai 2007, une déferlante frappe l'Enez Sun, le bateau de Sein. Treize passagers sont blessés. Un homme et une femme tombent à la mer. Un chalutier les repêche, puis une vedette de la SNSM les prend en charge.", note: 6, theme: 'drames-mer' },
+        { title: "Le banquet qui retarda le train", text: "Le 28 janvier 1894, l'hôtel du Commerce, à l'angle du quai et de la place, sert le banquet d'inauguration du train Youtar. Au menu : potage, huîtres, langouste, poisson, bouchée à la reine, bœuf, chevreuil, dinde, caneton, haricots, cèpes, jambon d'York, pâté de lièvre, fromage, pièces montées, dessert et café. Le départ du train doit être retardé de plus de deux heures. L'hôtel est alors tenu par Antoine Batifoulier, un « personnage rabelaisien » selon Henri Peuziat.", note: 8, theme: 'vie-autrefois' },
       ],
     },
   ],
@@ -327,6 +328,7 @@ export default {
     },
   ],
   sources: [
+    { label: "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 122" },
     { label: "Cap Sizun Tourisme : le Youtar, nouvel itinéraire aménagé", url: "https://www.capsizuntourisme.fr/cap-sizun-pointe-du-raz/activites-de-nature/vive-le-velo/le-youtar-nouvel-itineraire-amenage" },
     { label: "Wikipédia : Esquibien (Seconde Guerre mondiale, bastion de Lézongar)", url: "https://fr.wikipedia.org/wiki/Esquibien" },
     { label: "Office public de la langue bretonne : les noms de lieux d'Esquibien, an Eskevien (Lezongar)", url: "https://www.brezhoneg.bzh/include/viewFile.php?idtf=3425&path=a5%2F3425_238_Anviou-lec-h-an-Eskevien.pdf" },

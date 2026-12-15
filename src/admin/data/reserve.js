@@ -5063,10 +5063,10 @@ export default [
     "place": "pointe-de-la-torche",
     "info": "hpb-i4063",
     "type": "anecdote",
-    "title": "Des tulipes comme en Hollande",
+    "title": "La fin des tulipes de la Torche",
     "item": {
-      "title": "Des tulipes comme en Hollande",
-      "text": "Sur la palud de Plomeur, des champs entiers de tulipes sont cultivés. Entre mars et avril, la plaine se couvre de bandes multicolores au pied de la pointe. Les premiers bulbes de tulipes et d'iris y ont été plantés au début des années 1960 par la coopérative de Landerneau et quelques pionniers du pays ; l'aventure a été relancée en 1967, puis reprise en 1980 par un Hollandais, Kees Kaandorp."
+      "title": "La fin des tulipes de la Torche",
+      "text": "Pendant des décennies, entre mars et avril, la palud de Plomeur s'est couverte de bandes multicolores au pied de la pointe, comme en Hollande. Les premiers bulbes de tulipes et d'iris y ont été plantés au début des années 1960 par la coopérative de Landerneau et quelques pionniers du pays ; l'aventure a été relancée en 1967, puis reprise en 1980 par un Hollandais, Kees Kaandorp. Le 17 novembre 2026, le tribunal de Quimper a prononcé la liquidation judiciaire de l'exploitation Kaandorp : les champs de fleurs et la fête des fleurs du printemps ont disparu avec elle."
     },
     "sources": [
       {
@@ -6571,5 +6571,838 @@ export default [
       }
     ],
     "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 200 — grille 6/10"
+  },
+  {
+    "id": "csz-audierne-banquet-youtar",
+    "place": "audierne",
+    "info": "csz-i2061",
+    "type": "anecdote",
+    "title": "Le banquet qui retarda le train",
+    "item": {
+      "title": "Le banquet qui retarda le train",
+      "text": "Le 28 janvier 1894, l'hôtel du Commerce, à l'angle du quai et de la place, sert le banquet d'inauguration du train Youtar. Au menu : potage, huîtres, langouste, poisson, bouchée à la reine, bœuf, chevreuil, dinde, caneton, haricots, cèpes, jambon d'York, pâté de lièvre, fromage, pièces montées, dessert et café. Le départ du train doit être retardé de plus de deux heures. L'hôtel est alors tenu par Antoine Batifoulier, un « personnage rabelaisien » selon Henri Peuziat."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 122"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 122 — publié directement (grille 8/10)"
+  },
+  {
+    "id": "csz-pointe-du-raz-verifier-passage-sarah",
+    "place": "pointe-du-raz",
+    "info": "csz-i0004",
+    "type": "note",
+    "title": "À vérifier : le passage de Sarah Bernhardt",
+    "item": {
+      "title": "À vérifier : le passage de Sarah Bernhardt",
+      "text": "La fiche, d'après les mémoires de l'actrice (1907), place son séjour à Audierne au début des années 1870. Un livre de 2014 (Henri Peuziat, Le Cap Sizun, p. 8) la situe en 1880, trois ans avant Zola, au phare du Raz, avec la phrase « Quelle joie de me taire ! ». Les deux versions n'ont pas été recoupées."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 8"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 8 — grille 6/10"
+  },
+  {
+    "id": "csz-pointe-du-raz-zola-pointe-raz",
+    "place": "pointe-du-raz",
+    "info": "csz-i0003",
+    "type": "anecdote",
+    "title": "Zola à la pointe du Raz",
+    "item": {
+      "title": "Zola à la pointe du Raz",
+      "text": "En 1883, l'écrivain Émile Zola visite la pointe du Raz, selon Henri Peuziat (Le Cap Sizun, 2014). Il passe cet été-là à Sainte-Marine, près de Bénodet."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 8"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 8 — grille 6/10"
+  },
+  {
+    "id": "csz-audierne-reformulation-proposee-peintres",
+    "place": "audierne",
+    "info": "csz-i0005",
+    "type": "note",
+    "title": "Reformulation proposée : Les peintres d'Audierne : des toiles datées",
+    "item": {
+      "title": "Reformulation proposée : Les peintres d'Audierne : des toiles datées",
+      "text": "Avant : Paul Signac, Albert Marquet, Lucien Simon, Bernard Buffet ou encore Alexis Gritchenko, dont la toile est au Centre Pompidou : de nombreux peintres ont posé leur chevalet sur les quais d'Audierne.\nAprès : Paul Signac, Albert Marquet (Le Port d'Audierne, 1928), Lucien Simon (Le Quai d'Audierne, 1922), Bernard Buffet (1973) ou encore Alexis Gritchenko, dont la toile est au Centre Pompidou : de nombreux peintres ont posé leur chevalet sur les quais d'Audierne. Avant eux, Emmanuel Lansyer y peignait déjà en 1870, et des peintres polonais, Kramsztyk, Gottlieb et Rubczak, y sont venus entre 1911 et 1914."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 8"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 8 — grille 7/10"
+  },
+  {
+    "id": "csz-audierne-reformulation-proposee-youtar",
+    "place": "audierne",
+    "info": "csz-i0024",
+    "type": "note",
+    "title": "Reformulation proposée : Le Youtar : une reprise après 1938",
+    "item": {
+      "title": "Reformulation proposée : Le Youtar : une reprise après 1938",
+      "text": "Avant : Concurrencée notamment par le car, la ligne est arrêtée en 1938.\nAprès : Concurrencée notamment par le car, la ligne est arrêtée en 1938. Elle reprend pourtant du service de 1941 à 1946, avec quatre haltes (Pont-Croix, Beuzec, Poullan et Lestrivin) et trois trains par jour dans chaque sens."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 22"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 22 — grille 7/10"
+  },
+  {
+    "id": "csz-audierne-chef-gare-mecanicien",
+    "place": "audierne",
+    "info": "csz-i0025",
+    "type": "anecdote",
+    "title": "Le chef de gare et le mécanicien du Youtar",
+    "item": {
+      "title": "Le chef de gare et le mécanicien du Youtar",
+      "text": "Sur la ligne du Youtar, un livre d'images anciennes nomme le chef de gare, François Pierre, et le mécanicien, Louis Boëdec. Le train transportait paysans, pêcheurs, marins, séminaristes et premiers touristes."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 22"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 22 — grille 5/10"
+  },
+  {
+    "id": "csz-audierne-verifier-premier-pont",
+    "place": "audierne",
+    "info": "csz-i0013",
+    "type": "note",
+    "title": "À vérifier : le premier pont d'Audierne",
+    "item": {
+      "title": "À vérifier : le premier pont d'Audierne",
+      "text": "La fiche indique un pont métallique à péage construit en 1856 et fermé en 1880. Henri Peuziat (Le Cap Sizun, 2014, p. 12) parle d'un premier pont de 1856, remplacé au bout de 25 ans par le pont de fer, sans préciser son matériau. Les deux versions ne s'opposent pas forcément."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 12"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 12 — grille 6/10"
+  },
+  {
+    "id": "csz-audierne-reformulation-proposee-usine",
+    "place": "audierne",
+    "info": "csz-i0021",
+    "type": "note",
+    "title": "Reformulation proposée : L'usine du Stum : fondateur et effectifs",
+    "item": {
+      "title": "Reformulation proposée : L'usine du Stum : fondateur et effectifs",
+      "text": "Avant : En 1879, l'usine du Stum s'installe en amont du pont : elle tire de l'iode, de la soude et des engrais des cendres d'algues brûlées par les goémoniers, jusqu'en 1954.\nAprès : En 1879, l'usine du Stum s'installe en amont du pont : fondée par Amédée de Lécluse, elle tire de l'iode, de la soude et des engrais des cendres d'algues brûlées par les goémoniers, jusqu'en 1954. Elle emploie une trentaine d'ouvriers à ses débuts et encore une douzaine à la fin."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 20"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 20 — grille 7/10"
+  },
+  {
+    "id": "csz-audierne-usine-henaff-poulgoazec",
+    "place": "audierne",
+    "info": "csz-i0018",
+    "type": "anecdote",
+    "title": "L'usine Hénaff de Poulgoazec : 80 % de femmes",
+    "item": {
+      "title": "L'usine Hénaff de Poulgoazec : 80 % de femmes",
+      "text": "De 1919 à sa fermeture en 1973, l'usine Hénaff de Poulgoazec, ancienne usine des frères Audigan, emploie 80 % de femmes. Vers 1950, elle compte environ 90 salariés. En 1960, elle arrête la filière poisson."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 19"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 19 — grille 6/10"
+  },
+  {
+    "id": "csz-audierne-reformulation-proposee-criee",
+    "place": "audierne",
+    "info": "csz-i0011",
+    "type": "note",
+    "title": "Reformulation proposée : La criée : année de construction",
+    "item": {
+      "title": "Reformulation proposée : La criée : année de construction",
+      "text": "Avant : La criée se trouve en face, à Poulgoazec, sur la rive de Plouhinec.\nAprès : La criée se trouve en face, à Poulgoazec, sur la rive de Plouhinec : elle a été construite en 1976, sur l'ancienne anse Saint-Jérôme comblée."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 11"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 11 — grille 6/10"
+  },
+  {
+    "id": "csz-audierne-equipages-venus-face",
+    "place": "audierne",
+    "info": "csz-i0009",
+    "type": "anecdote",
+    "title": "Des équipages venus d'en face",
+    "item": {
+      "title": "Des équipages venus d'en face",
+      "text": "Selon un livre d'images anciennes, les marins et patrons pêcheurs de Plouhinec, sur la rive d'en face, ont toujours formé la majorité des équipages des bateaux immatriculés à Audierne."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 10"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 10 — grille 6/10"
+  },
+  {
+    "id": "csz-audierne-audierne-port-cabotage",
+    "place": "audierne",
+    "info": "csz-i0032",
+    "type": "anecdote",
+    "title": "Audierne, port de cabotage",
+    "item": {
+      "title": "Audierne, port de cabotage",
+      "text": "Selon Henri Peuziat (Le Cap Sizun, 2014), Audierne arme aux XVe et XVIe siècles une centaine de navires de 60 tonneaux en moyenne et devient vers 1600 « le premier port de cabotage de Bretagne ». L'affirmation n'est pas sourcée."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 27"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 27 — grille 4/10"
+  },
+  {
+    "id": "csz-audierne-panier-audiernais-175",
+    "place": "audierne",
+    "info": "csz-i0041",
+    "type": "anecdote",
+    "title": "Le panier audiernais : 175 sardines",
+    "item": {
+      "title": "Le panier audiernais : 175 sardines",
+      "text": "À Audierne, la sardine se vendait au millier. Un panier contenait 175 sardines : il en fallait six pour faire le « grand compte » de 1 050. La rogue, des œufs de morue venus de Scandinavie en barils, servait d'appât."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 33"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 33 — grille 7/10"
+  },
+  {
+    "id": "csz-audierne-buvettes-1900",
+    "place": "audierne",
+    "info": "csz-i0051",
+    "type": "anecdote",
+    "title": "68 buvettes en 1900",
+    "item": {
+      "title": "68 buvettes en 1900",
+      "text": "En 1900, Audierne comptait 68 buvettes, dont beaucoup sur le quai et la Grand-Rue, devenue rue Louis Pasteur. Chiffre donné par Henri Peuziat (2014), sans source."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 38"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 38 — grille 6/10"
+  },
+  {
+    "id": "csz-audierne-marche-sabots",
+    "place": "audierne",
+    "info": "csz-i0050",
+    "type": "anecdote",
+    "title": "Le marché aux sabots",
+    "item": {
+      "title": "Le marché aux sabots",
+      "text": "Sur la place du marché d'Audierne, les sabots de bois, les boutou koad (« chaussures de bois »), se vendaient à même le sol : plusieurs tailles, mais un seul modèle."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 37"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 37 — grille 6/10"
+  },
+  {
+    "id": "csz-audierne-mousses-gardent-sloop",
+    "place": "audierne",
+    "info": "csz-i0053",
+    "type": "anecdote",
+    "title": "Les mousses gardent le sloop",
+    "item": {
+      "title": "Les mousses gardent le sloop",
+      "text": "Par beau temps, les sloops sardiniers tenaient le mouillage en rade de Sainte-Évette. Les équipages venaient parfois à terre, et les mousses restaient à bord pour garder le sloop."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 39"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 39 — grille 6/10"
+  },
+  {
+    "id": "csz-audierne-verifier-paye-bateaux",
+    "place": "audierne",
+    "info": "csz-i0054",
+    "type": "note",
+    "title": "À vérifier : qui a payé les bateaux sculptés ?",
+    "item": {
+      "title": "À vérifier : qui a payé les bateaux sculptés ?",
+      "text": "La fiche rapporte l'avis de l'historien Daniel Bernard : les marins auraient sculpté eux-mêmes les bateaux de Saint-Raymond. Henri Peuziat (Le Cap Sizun, 2014, p. 40) y voit le mécénat des armateurs d'Audierne. Les deux versions n'ont pas été recoupées."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 40"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 40 — grille 6/10"
+  },
+  {
+    "id": "csz-audierne-reformulation-proposee-cholera",
+    "place": "audierne",
+    "info": "csz-i0035",
+    "type": "note",
+    "title": "Reformulation proposée : Choléra de 1885 : les déchets de sardines",
+    "item": {
+      "title": "Reformulation proposée : Choléra de 1885 : les déchets de sardines",
+      "text": "Avant : L'épidémie de choléra de 1885-1886 fait 144 morts à Audierne.\nAprès : L'épidémie de choléra de 1885-1886 fait 144 morts à Audierne. Les déchets de sardines et les ordures jetés directement dans le port, curé dix ans plus tôt, y ont favorisé les épidémies, selon un livre d'images anciennes."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 29"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 29 — grille 7/10"
+  },
+  {
+    "id": "csz-ile-de-sein-reformulation-proposee-coiffe",
+    "place": "ile-de-sein",
+    "info": "csz-i0057",
+    "type": "note",
+    "title": "Reformulation proposée : La coiffe des Sénanes : son nom",
+    "item": {
+      "title": "Reformulation proposée : La coiffe des Sénanes : son nom",
+      "text": "Avant : Avant, les coiffes des Sénanes étaient blanches.\nAprès : Avant, les coiffes des Sénanes, la jibilinenn (nom breton de la coiffe de Sein), étaient blanches."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 41"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 41 — grille 4/10"
+  },
+  {
+    "id": "csz-audierne-ouvrieres-douze-ans",
+    "place": "audierne",
+    "info": "csz-i1002",
+    "type": "anecdote",
+    "title": "Ouvrières dès douze ans",
+    "item": {
+      "title": "Ouvrières dès douze ans",
+      "text": "Dans les conserveries d'Audierne, des ouvrières coupent le poisson dès 12-13 ans. Les journées sont interminables. L'hygiène et les salaires ne sont pas la priorité."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 42"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 42 — grille 6/10"
+  },
+  {
+    "id": "csz-pont-croix-foire-lipig-jeudi",
+    "place": "pont-croix",
+    "info": "csz-i1004",
+    "type": "anecdote",
+    "title": "La foire lipig, un jeudi par mois",
+    "item": {
+      "title": "La foire lipig, un jeudi par mois",
+      "text": "La foire de Pont-Croix a lieu un jeudi par mois. Les ruraux viennent à pied, parfois avec un cochon. Le livre l'appelle foire lipig sans en donner le sens."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 43"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 43 — grille 5/10"
+  },
+  {
+    "id": "csz-audierne-estrid-sauve-nuit",
+    "place": "audierne",
+    "info": "csz-i1013",
+    "type": "anecdote",
+    "title": "L'Estrid sauvé par une nuit de brouillard",
+    "item": {
+      "title": "L'Estrid sauvé par une nuit de brouillard",
+      "text": "En février 1933, par nuit noire et brouillard, le canot à rames Général Béziat longe la côte sur 3 km. Son équipage sauve tous les hommes de l'Estrid à la pointe de Lervily."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 51"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 51 — grille 7/10"
+  },
+  {
+    "id": "csz-audierne-canot-sauvetage-fracasse",
+    "place": "audierne",
+    "info": "csz-i1036",
+    "type": "anecdote",
+    "title": "Le canot de sauvetage fracassé",
+    "item": {
+      "title": "Le canot de sauvetage fracassé",
+      "text": "En 1906, le Général Béziat se fracasse contre la coque de la chaloupe qu'il secourt. Son patron l'échoue quand même. Équipage et naufragés sont indemnes."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 63"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 63 — grille 6/10"
+  },
+  {
+    "id": "csz-audierne-soldats-abri-marin",
+    "place": "audierne",
+    "info": "csz-i1019",
+    "type": "anecdote",
+    "title": "Soldats à l'Abri du marin",
+    "item": {
+      "title": "Soldats à l'Abri du marin",
+      "text": "En 1915, l'Abri du marin accueille le 118e régiment d'infanterie. Avant cela, les marins de Douarnenez et du Guilvinec y dormaient souvent."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 53"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 53 — grille 4/10"
+  },
+  {
+    "id": "csz-audierne-pont-bois",
+    "place": "audierne",
+    "info": "csz-i1021",
+    "type": "anecdote",
+    "title": "Le pont en bois",
+    "item": {
+      "title": "Le pont en bois",
+      "text": "Les touristes disent « passerelle des Capucins », les Audiernais disent « le pont en bois ». Longue de 120 m, elle abritait dessous les chaloupes, qui venaient y « cabaner » (s'abriter)."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 54"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 54 — grille 7/10"
+  },
+  {
+    "id": "csz-audierne-reformulation-proposee-chemin",
+    "place": "audierne",
+    "info": "csz-i1025",
+    "type": "note",
+    "title": "Reformulation proposée : Chemin de halage",
+    "item": {
+      "title": "Reformulation proposée : Chemin de halage",
+      "text": "Avant : Les vents du sud rendaient la sortie à la voile presque impossible : on halait donc les bateaux le long d'un chemin construit à partir de 1859.\nAprès : Les vents du sud rendaient la sortie à la voile presque impossible : on halait donc les bateaux le long d'un chemin construit à partir de 1859. Ce chemin de 530 m de maçonnerie a été fait entièrement à la main."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 56"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 56 — grille 5/10"
+  },
+  {
+    "id": "csz-audierne-digue-fete-mer",
+    "place": "audierne",
+    "info": "csz-i1026",
+    "type": "anecdote",
+    "title": "La digue et la fête de la mer",
+    "item": {
+      "title": "La digue et la fête de la mer",
+      "text": "La digue est la promenade préférée des Audiernais. Chaque année, la fête de la mer y bénit les bateaux, qui embarquent ensuite des passagers pour une virée."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 56"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 56 — grille 5/10"
+  },
+  {
+    "id": "csz-audierne-plus-grands-viviers",
+    "place": "audierne",
+    "info": "csz-i1028",
+    "type": "anecdote",
+    "title": "Les « plus grands viviers couverts d'Europe » ?",
+    "item": {
+      "title": "Les « plus grands viviers couverts d'Europe » ?",
+      "text": "Un livre local affirme que les viviers de 1947 sont les plus grands viviers couverts d'Europe. Le chiffre n'est pas vérifié. L'eau de mer y est renouvelée à chaque marée."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 57"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 57 — grille 5/10"
+  },
+  {
+    "id": "csz-audierne-verifier-date-mat",
+    "place": "audierne",
+    "info": "csz-i1029",
+    "type": "note",
+    "title": "À vérifier : la date du mât Fénoux",
+    "item": {
+      "title": "À vérifier : la date du mât Fénoux",
+      "text": "Un livre local date la tour du mât Fenoux de 1830 (dernier chiffre partiellement caché). La fiche indique un mât inventé en 1832 et installé en 1841. La date de 1830 est à confirmer."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 58"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 58 — grille 3/10"
+  },
+  {
+    "id": "csz-audierne-pardon-fete-foraine",
+    "place": "audierne",
+    "info": "csz-i1045",
+    "type": "anecdote",
+    "title": "Le pardon et la fête foraine",
+    "item": {
+      "title": "Le pardon et la fête foraine",
+      "text": "Le pardon de Saint-Raymond se tient le dernier dimanche d'août. S'y ajoute une fête foraine avec chenille, loterie, stands de tir et autos tamponneuses."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 73"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 73 — grille 5/10"
+  },
+  {
+    "id": "csz-audierne-thonier-nomme-louison",
+    "place": "audierne",
+    "info": "csz-i1052",
+    "type": "anecdote",
+    "title": "Un thonier nommé Louison Bobet",
+    "item": {
+      "title": "Un thonier nommé Louison Bobet",
+      "text": "À Audierne, des bateaux portent le nom de personnages célèbres : Pasteur, Abbé Pierre, le président de Gaulle, Louison Bobet, Jean XXIII ou Jacques de Thézac. L'un s'appelle même La Joconde."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 77"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 77 — grille 7/10"
+  },
+  {
+    "id": "csz-audierne-audierne-port-thonier",
+    "place": "audierne",
+    "info": "csz-i1055",
+    "type": "anecdote",
+    "title": "Audierne, 5e port thonier de France",
+    "item": {
+      "title": "Audierne, 5e port thonier de France",
+      "text": "La pêche au thon se développe à partir de 1945. Au milieu des années 1960, 37 unités de 8 hommes d'équipage en moyenne font d'Audierne le 5e port thonier de France."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 79"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 79 — grille 6/10"
+  },
+  {
+    "id": "csz-audierne-partage-thon-dix",
+    "place": "audierne",
+    "info": "csz-i1063",
+    "type": "anecdote",
+    "title": "Le partage du thon en dix parts",
+    "item": {
+      "title": "Le partage du thon en dix parts",
+      "text": "Sur un thonier de 8 hommes, le produit se partage en 10 parts. Le patron en reçoit 2, le mécanicien 1,5, le second 1,5 et chaque marin 1."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 82"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 82 — grille 6/10"
+  },
+  {
+    "id": "csz-audierne-tricolore-premiere-campagne",
+    "place": "audierne",
+    "info": "csz-i1065",
+    "type": "anecdote",
+    "title": "Le tricolore de la première campagne",
+    "item": {
+      "title": "Le tricolore de la première campagne",
+      "text": "Un drapeau tricolore hissé en haut du mât ou du tangon marque le départ de la première campagne de la saison. La tradition veut ainsi l'« inaugurer »."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 83"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 83 — grille 5/10"
+  },
+  {
+    "id": "csz-audierne-500-thons-maree",
+    "place": "audierne",
+    "info": "csz-i1066",
+    "type": "anecdote",
+    "title": "4 500 thons en une marée",
+    "item": {
+      "title": "4 500 thons en une marée",
+      "text": "Selon un livre local, L'Oiseau Migrateur aurait débarqué environ 4 500 thons en une marée. Le chiffre n'est pas vérifié."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 83"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 83 — grille 6/10"
+  },
+  {
+    "id": "csz-audierne-cimetiere-bateaux-locqueran",
+    "place": "audierne",
+    "info": "csz-i1067",
+    "type": "anecdote",
+    "title": "Le cimetière de bateaux de Locquéran",
+    "item": {
+      "title": "Le cimetière de bateaux de Locquéran",
+      "text": "Sous les arbres de Locquéran se trouve un cimetière de bateaux. Le livre cite les chantiers Gléhen, Landrac et Kersaudy Gourlaouen à ce sujet."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 84"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 84 — grille 5/10"
+  },
+  {
+    "id": "csz-audierne-costume-bain-obligatoire",
+    "place": "audierne",
+    "info": "csz-i1068",
+    "type": "anecdote",
+    "title": "Costume de bain obligatoire",
+    "item": {
+      "title": "Costume de bain obligatoire",
+      "text": "Depuis 1872, la loi permet de louer des emplacements sur les plages. Des maires imposent ensuite le costume de bain et interdisent de se déshabiller à la vue du public. Audierne compte une quarantaine de cabines."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 85"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 85 — grille 6/10"
+  },
+  {
+    "id": "csz-audierne-locqueran-keristum-chateaux",
+    "place": "audierne",
+    "info": "csz-i2058",
+    "type": "anecdote",
+    "title": "Locquéran et Keristum, les châteaux de deux frères maires",
+    "item": {
+      "title": "Locquéran et Keristum, les châteaux de deux frères maires",
+      "text": "Le château de Locquéran est construit en 1880 par Amédée de Lécluse, maire d'Audierne de 1871 à 1898. Il devient tour à tour asile de vieillards, colonie de vacances de la ville de Créteil, logement des forces d'occupation, puis, de 1946 à 1955, centre d'apprentissage féminin (couture, cours ménagers). Émile, frère d'Amédée et maire de 1900 à 1908, fait édifier le château de Keristum en 1877 : la ville du Mans y installe ensuite ses colonies de vacances."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 121"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 121 — grille 8/10"
+  },
+  {
+    "id": "csz-audierne-langouste-bellevue-repas",
+    "place": "audierne",
+    "info": "csz-i2063",
+    "type": "anecdote",
+    "title": "La langouste « Bellevue » des repas de noce",
+    "item": {
+      "title": "La langouste « Bellevue » des repas de noce",
+      "text": "Aux banquets et repas de noces d'Audierne, il est de tradition de servir la langouste « Bellevue » : cuite entière dans l'eau salée bouillante, puis dressée en médaillons sur un plat long, décorée de tomate, persil, citron, œufs durs et macédoine ou mayonnaise. Elle figure sur un menu de noce de 1946 et sur celui de 1951, où elle ouvre le déjeuner."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 124-125"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 124-125 — grille 7/10"
+  },
+  {
+    "id": "csz-pointe-du-raz-michelet-sanctuaire-monde",
+    "place": "pointe-du-raz",
+    "info": "csz-i2034",
+    "type": "anecdote",
+    "title": "Michelet : « le sanctuaire du monde celtique »",
+    "item": {
+      "title": "Michelet : « le sanctuaire du monde celtique »",
+      "text": "L'historien Jules Michelet décrit la pointe du Raz comme « en quelque sorte le sanctuaire du monde celtique ». Il s'y assoit sur un rocher « miné », à 300 pieds de hauteur (environ 97 mètres selon lui, la fiche donne 72 m), d'où l'on voit 7 lieues de côtes."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 109"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 109 — grille 7/10"
+  },
+  {
+    "id": "csz-pointe-du-raz-plate-decapitee-vapeur",
+    "place": "pointe-du-raz",
+    "info": "csz-i2038",
+    "type": "anecdote",
+    "title": "La Plate décapitée par un vapeur anglais",
+    "item": {
+      "title": "La Plate décapitée par un vapeur anglais",
+      "text": "La tourelle de la Plate, à 200 mètres de la Vieille, est un chantier de 22 ans de travaux à répétition à partir de 1887. Presque terminée, elle est décapitée en 1896 par un vapeur anglais en perdition. Pour la reconstruire, on retient un entrecroisement de fers sur ossature octogonale."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 111"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 111 — grille 7/10"
+  },
+  {
+    "id": "csz-pont-croix-crs-seminaire-hiver",
+    "place": "pont-croix",
+    "info": "csz-i2049",
+    "type": "anecdote",
+    "title": "Des CRS au séminaire, hiver 1980",
+    "item": {
+      "title": "Des CRS au séminaire, hiver 1980",
+      "text": "Du 31 janvier au 14 mars 1980, pendant l'enquête d'utilité publique sur la centrale nucléaire de Plogoff, l'ancien petit séminaire de Pont-Croix, réquisitionné par l'État, héberge quelques centaines de CRS (400 selon Christian Pelras). Des cartes postales détournées montrent ces CRS sous les slogans touristiques de la ville : « air vivifiant », « séjour tranquille », « centre idéal d'excursions »."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 115"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 115 — grille 7/10"
+  },
+  {
+    "id": "csz-phare-ar-men-paradis-purgatoire-enfer",
+    "place": "phare-ar-men",
+    "info": "csz-i2041",
+    "type": "anecdote",
+    "title": "Paradis, Purgatoire, Enfer",
+    "item": {
+      "title": "Paradis, Purgatoire, Enfer",
+      "text": "Dans le jargon des gardiens de phare, les phares se rangent en trois catégories. Ceux du continent sont « le Paradis », ceux d'une île « le Purgatoire », ceux de haute mer « l'Enfer ». Ar-Men, tout au bout de la chaussée de Sein, était l'« enfer des enfers »."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 112"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 112 — grille 7/10"
+  },
+  {
+    "id": "csz-phare-ar-men-carval-ans-phares",
+    "place": "phare-ar-men",
+    "info": "csz-i2044",
+    "type": "anecdote",
+    "title": "Carval, 31 ans de phares ; Fouquet, 100 jours de prison",
+    "item": {
+      "title": "Carval, 31 ans de phares ; Fouquet, 100 jours de prison",
+      "text": "Germain Carval a passé quatorze ans de gardiennage à la Vieille et dix-sept à Ar-Men. Jean-Marie Fouquet est resté « prisonnier » du phare pendant 100 jours, la mer rendant la relève impossible, et un gardien, M. Plouzennec, a été éjecté de la plate-forme par une vague. Les relèves se faisaient avec les vedettes Velléda, dont le Velléda III (1951-1968) du patron Henri Le Gall."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 113"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 113 — grille 7/10"
+  },
+  {
+    "id": "csz-ile-de-sein-enez-sun-enez",
+    "place": "ile-de-sein",
+    "info": "csz-i2053",
+    "type": "anecdote",
+    "title": "D'Enez Sun en Enez Sun",
+    "item": {
+      "title": "D'Enez Sun en Enez Sun",
+      "text": "Avant une série de quatre Enez Sun, le Zénith assure en trois heures environ une liaison bi-hebdomadaire entre Audierne et Sein. L'Enez Sun II, dit « en fer » (26 mètres sur 8, six ou sept hommes d'équipage), sert de 1962 à 1971 : la commission de sécurité maritime y met fin au bout de neuf ans. Un Enez Sun « gris » l'avait précédé, un « en bois » lui succède, puis le navire actuel de 250 passagers en 1991-1992, depuis rallongé et repeint de blanc en bleu."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 117-118"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 117-118 — grille 6/10"
+  },
+  {
+    "id": "csz-ile-de-sein-tristan-santez-anna",
+    "place": "ile-de-sein",
+    "info": "csz-i2036",
+    "type": "anecdote",
+    "title": "Le Tristan et la Santez Anna",
+    "item": {
+      "title": "Le Tristan et la Santez Anna",
+      "text": "Dans les années 1950 à 1970, deux bateaux, le Tristan et la Santez Anna (François Arhan et Stanis Fouquet), assurent depuis Bestrée, en Plogoff, des rotations estivales quotidiennes avec l'île de Sein."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 110"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 110 — grille 7/10"
+  },
+  {
+    "id": "csz-ile-de-sein-flot-apporte-herbe",
+    "place": "ile-de-sein",
+    "info": "csz-i2047",
+    "type": "anecdote",
+    "title": "Le flot apporte l'herbe et emporte l'homme",
+    "item": {
+      "title": "Le flot apporte l'herbe et emporte l'homme",
+      "text": "Michelet écrit que, dans les terribles nuits d'hiver, l'homme de cette côte va par les écueils attirer le varech flottant qui doit engraisser son champ stérile, et que « le flot apporte l'herbe et emporte l'homme ». À Sein, le goémon amende un sol de sable et de galets, ou est brûlé dans des fours de pierre pour produire de la soude."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 114"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 114 — grille 6/10"
+  },
+  {
+    "id": "csz-phare-tevennec-verifier-duree-chantier",
+    "place": "phare-tevennec",
+    "info": "csz-i2039",
+    "type": "note",
+    "title": "À vérifier : durée du chantier de Tévennec",
+    "item": {
+      "title": "À vérifier : durée du chantier de Tévennec",
+      "text": "Un livre sur le Cap Sizun (Le Cap Sizun, d'Audierne à l'île de Sein) légende une gravure de L'Illustration (1896) en parlant de quatre ans de travaux « à partir de 1887 ». La fiche indique un chantier commencé en 1869 et un feu allumé le 15 mars 1875. Le livre contient probablement une coquille."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 111"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 111 — grille 3/10"
+  },
+  {
+    "id": "csz-pointe-du-raz-verifier-label-grand",
+    "place": "pointe-du-raz",
+    "info": "csz-i2051",
+    "type": "note",
+    "title": "À vérifier : label Grand Site de France",
+    "item": {
+      "title": "À vérifier : label Grand Site de France",
+      "text": "La fiche indique que le label Grand Site de France est attribué le 17 juin 2004 et renouvelé en 2019. Le livre Le Cap Sizun, d'Audierne à l'île de Sein, écrit que le ministère de l'Écologie officialise l'attribution du label à un périmètre de 20 km et 2 000 hectares sur Plogoff, Cléden, Goulien et Beuzec à l'hiver 2012-2013. Il s'agit peut-être de l'extension du périmètre."
+    },
+    "sources": [
+      {
+        "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 116"
+      }
+    ],
+    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 116 — grille 4/10"
   }
 ];
