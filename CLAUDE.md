@@ -55,8 +55,11 @@
 - **Réserve** : idées classées de la meilleure note à la moins bonne ; une anecdote notée sous 5 est rangée dans
   « Archivées » (repliée, toujours ajoutable) dès que la fiche a au moins 10 anecdotes.
 - **Points à trancher** : chaque doute en attente d'une réponse extérieure (mairie, association, Inventaire…) est une note
-  « À vérifier » dans la réserve de la fiche, et listé dans `docs/points-a-trancher.md`. Ne jamais le trancher seul. En réserve, les idées d'une fiche se classent de la meilleure à la moins bonne.
-  Les fiches qui dépassent déjà ces règles seront mises en conformité lors de la phase d'équilibrage.
+  « À vérifier » dans la réserve de la fiche, et listé dans `docs/points-a-trancher.md`. Ne jamais le trancher seul.
+- **Fiches qui dépassent déjà ces règles** : mises en conformité lors de la phase d'équilibrage.
+- **Bilan pour les collectivités** : quand l'utilisateur demande ce qui manque ou ce qui reste à trancher sur des fiches
+  (« que manque-t-il aux fiches du Cap Sizun ? »), lancer `npm run fiches:bilan -- <pays ou id>`, puis compléter par une
+  lecture des fiches : ce qu'il faudrait ajouter pour monter la note, et les questions précises à poser.
 - **Critère « sur place »** : à note égale, une anecdote dont on peut encore voir la trace sur place (route, cale, croix,
   ex-voto…) passe devant celle dont il ne reste rien.
 - **Témoignage d'une seule personne** (souvenir non recoupé) : toujours au conditionnel ou attribué (« selon… »),
