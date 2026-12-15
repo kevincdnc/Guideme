@@ -161,6 +161,7 @@ export const DOCUMENTS = [
     year: 2002,
     pages: 224,
     isbn: '2-911434-23-4',
+    cover: 'https://multimedia.fnac.com/multimedia/images_produits/grandes110/5/3/2/9782911434235.gif', // affichée depuis le catalogue des médiathèques de Quimper, jamais copiée ici
     scanned: '2026-12-15',
     status: 'Lu',
     missing: "Livre complet photographié (114 doubles pages). Quelques bords de page coupés ou masqués par un doigt (p. 52, 56, 60, 62, 72-73, 93, 161), signalés dans les infos",
@@ -188,6 +189,7 @@ export const DOCUMENTS = [
     year: 2014,
     pages: 128,
     isbn: '978-2-8138-0805-9',
+    cover: 'https://media.electre-ng.com/images/image-id/41345158d040bf4fb5bb4de5d43fe4935f24409903888128a8637937e4094dec.jpg', // affichée depuis le catalogue des médiathèques de Quimper, jamais copiée ici
     scanned: '2026-12-15',
     status: 'Lu',
     missing: "Livre complet photographié (68 doubles pages, quelques doublons). Plusieurs titres et numéros de cartes illisibles ou coupés",

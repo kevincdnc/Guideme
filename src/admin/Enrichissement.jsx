@@ -228,7 +228,7 @@ const isbn10 = (isbn13) => {
 const coverUrls = (doc) => {
   const isbn = (doc.isbn || '').replace(/[^0-9X]/gi, '');
   return [doc.cover, isbn && `https://covers.openlibrary.org/b/isbn/${isbn}-M.jpg?default=false`,
-    isbn.length === 13 && isbn.startsWith('978') && `https://images-na.ssl-images-amazon.com/images/P/${isbn10(isbn)}.01.L.jpg`].filter(Boolean);
+    (isbn.length === 10 || (isbn.length === 13 && isbn.startsWith('978'))) && `https://images-na.ssl-images-amazon.com/images/P/${isbn.length === 10 ? isbn : isbn10(isbn)}.01.L.jpg`].filter(Boolean);
 };
 function Cover({ doc, size }) {
   const urls = coverUrls(doc);
