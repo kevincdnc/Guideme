@@ -48,9 +48,11 @@
 
 ## Enrichissement par les livres (règles validées)
 
-- **15 anecdotes au plus par fiche.** Une nouvelle n'entre que si elle bat la plus faible de la fiche (note de la grille),
-  qui part alors en réserve. En réserve, les idées d'une fiche se classent de la meilleure à la moins bonne.
+- **15 anecdotes par défaut par fiche.** Une nouvelle n'entre que si elle bat la plus faible de la fiche (note de la grille),
+  qui part alors en réserve. Exception : depuis le Studio, l'utilisateur peut en ajouter une 16e (ou plus) à la main. En réserve, les idées d'une fiche se classent de la meilleure à la moins bonne.
   Les fiches qui dépassent déjà 15 seront ramenées à 15 lors de la phase d'équilibrage.
+- **Critère « sur place »** : à note égale, une anecdote dont on peut encore voir la trace sur place (route, cale, croix,
+  ex-voto…) passe devant celle dont il ne reste rien.
 - **Témoignage d'une seule personne** (souvenir non recoupé) : toujours au conditionnel ou attribué (« selon… »),
   plafonné à 7/10, donc jamais publié directement, sauf s'il est confirmé par une 2e source.
 - **Phase d'équilibrage** (après les derniers livres Cap Sizun et Pays bigouden) : quand le récit est court et les
