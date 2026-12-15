@@ -2,6 +2,7 @@
 // Les scans restent privés (hors du dépôt, qui est public) : ici, seulement la notice, notre résumé
 // et, dans <id>.json, les infos reformulées et l'inventaire des images (page, légende imprimée, éditeur).
 // Pour ajouter un document : notice ici + fichier <id>.json (infos, photos), puis l'importer dans DATA.
+// Couverture : `cover` = URL d'un catalogue (jamais d'image dans le dépôt) ; sans elle, le Studio la cherche par l'ISBN.
 import biet2020 from './biet-2020.json';
 import ptp2026 from './ptp-2026.json';
 import qda2012 from './qda-2012.json';
@@ -72,6 +73,7 @@ export const DOCUMENTS = [
     year: 2012,
     pages: 96,
     isbn: '978-2-35720-122-4',
+    cover: 'https://multimedia.fnac.com/multimedia/images_produits/grandes110/4/2/2/9782357201224.gif', // affichée depuis le catalogue des médiathèques de Quimper, jamais copiée ici
     scanned: '2026-12-14',
     status: 'Lu',
     missing: "Livre complet ; p. 48-49 et 51 rephotographiées à part. Beaucoup de petites légendes de cartes floues ou cachées par la main",
@@ -99,6 +101,7 @@ export const DOCUMENTS = [
     year: 2000,
     pages: 511,
     isbn: '978-2-86847-515-2',
+    cover: 'https://media.electre-ng.com/images/image-id/d6245a3d9fdefff01c5c981b8eb4c54b644b3c964303bb410197d6aacc8bbaa4.jpg', // affichée depuis le catalogue des médiathèques de Quimper, jamais copiée ici
     url: 'https://books.openedition.org/pur/11283',
     scanned: '2026-12-14',
     status: 'Lu',
@@ -127,6 +130,7 @@ export const DOCUMENTS = [
     year: 2001,
     pages: 486,
     isbn: '978-2-86847-649-4',
+    cover: 'https://media.electre-ng.com/images/image-id/9d30d00d17410ebcc581b81a3a4525d58fe8ec55b35ae297905641b39b2fcd3f.jpg', // affichée depuis le catalogue des médiathèques de Quimper, jamais copiée ici
     url: 'https://books.openedition.org/pur/44283',
     scanned: '2026-12-14',
     status: 'Lu',

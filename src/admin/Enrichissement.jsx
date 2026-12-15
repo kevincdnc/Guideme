@@ -218,9 +218,35 @@ function DestSummary({ items }) {
   );
 }
 
-const Cover = ({ doc, big }) => <div className={`en-cover${big ? ' en-cover--big' : ''}`}><b>{doc.type}</b><span>{doc.year}</span></div>;
+// Couverture : jamais copiée dans le dépôt (public, droits de l'éditeur), seulement affichée depuis un catalogue.
+// Ordre d'essai : `cover` de la notice, Open Library puis Amazon par l'ISBN ; à défaut, la vignette grise.
+const isbn10 = (isbn13) => {
+  const d = isbn13.slice(3, 12);
+  const k = (11 - ([...d].reduce((s, c, i) => s + Number(c) * (10 - i), 0) % 11)) % 11;
+  return d + (k === 10 ? 'X' : k);
+};
+const coverUrls = (doc) => {
+  const isbn = (doc.isbn || '').replace(/[^0-9X]/gi, '');
+  return [doc.cover, isbn && `https://covers.openlibrary.org/b/isbn/${isbn}-M.jpg?default=false`,
+    isbn.length === 13 && isbn.startsWith('978') && `https://images-na.ssl-images-amazon.com/images/P/${isbn10(isbn)}.01.L.jpg`].filter(Boolean);
+};
+function Cover({ doc, size }) {
+  const urls = coverUrls(doc);
+  const [n, setN] = useState(0);
+  const cls = `en-cover${size ? ` en-cover--${size}` : ''}`;
+  // Une image de 1 px (Amazon sans couverture) compte comme absente
+  const next = (e) => (e.currentTarget.naturalWidth > 10 ? null : setN((i) => i + 1));
+  if (n < urls.length) return <img className={`${cls} en-cover--img`} src={urls[n]} alt={`Couverture : ${doc.title}`} loading="lazy" referrerPolicy="no-referrer" onLoad={next} onError={() => setN((i) => i + 1)} />;
+  return <div className={cls}><b>{doc.type}</b><span>{doc.year}</span></div>;
+}
+
+const SORTS = [['date', "Date d'ajout"], ['note', "Note d'enrichissement"]];
+const added = (doc) => `${doc.scanned}#${String(DOCUMENTS.indexOf(doc)).padStart(3, '0')}`;
+const fmtDate = (d) => new Date(d).toLocaleDateString('fr-FR', { day: 'numeric', month: 'short', year: 'numeric' });
 
 function Documents({ corpus, ctx, onOpen }) {
+  const [sort, setSort] = useState('date');
+  const docs = [...DOCUMENTS].sort((x, y) => (sort === 'note' ? (y.rating?.score ?? -1) - (x.rating?.score ?? -1) : 0) || added(y).localeCompare(added(x)));
   const lieux = new Set(corpus.infos.concat(corpus.photos).flatMap((x) => x.dests.filter((d) => d.kind === 'lieu').map(keyOf)));
   const fresh = corpus.infos.filter((i) => ctx.links[i.id]?.state === 'todo' || (!ctx.links[i.id] && ctx.novelty[i.id]?.state === 'new')).length;
   return (
@@ -230,24 +256,34 @@ function Documents({ corpus, ctx, onOpen }) {
           <div key={l} className="st-kpi"><b>{v}</b><span>{l}</span></div>
         ))}
       </div>
-      <h2 className="en-h2">Documents <em>{DOCUMENTS.length}</em></h2>
-      <div className="en-docs">
-        {DOCUMENTS.map((doc) => {
-          const data = DATA[doc.id];
-          return (
-            <button key={doc.id} className="st-card en-doc" onClick={() => onOpen(doc.id)}>
-              <Cover doc={doc} />
-              <div>
-                <h3>{doc.title}</h3>
-                <p>{doc.author} · {doc.year} · {doc.pages} p. · scanné le {new Date(doc.scanned).toLocaleDateString('fr-FR', { day: 'numeric', month: 'short', year: 'numeric' })}</p>
-                <span className="st-pill">{doc.status} · {data.infos.length} infos · {data.photos.length} photos</span>
-                {doc.rating && <span className="st-pill st-pill--draft">Note d'enrichissement : {doc.rating.score}/5</span>}
-                <DestSummary items={[...data.infos, ...data.photos].map((x) => ({ ...x, dests: x.dests.map(resolve) }))} />
-              </div>
-            </button>
-          );
-        })}
+      <div className="en-docs-head">
+        <h2 className="en-h2">Documents <em>{DOCUMENTS.length}</em></h2>
+        <div className="st-seg" role="group" aria-label="Trier les documents">
+          {SORTS.map(([k, l]) => <button key={k} className={sort === k ? 'is-on' : ''} onClick={() => setSort(k)}>{l}</button>)}
+        </div>
       </div>
+      <table className="st-table en-table en-doclist">
+        <thead><tr><th>Document</th><th>Ajouté le</th><th>Note</th><th>Matière</th><th>Destinations</th></tr></thead>
+        <tbody>
+          {docs.map((doc) => {
+            const data = DATA[doc.id];
+            return (
+              <tr key={doc.id} className="en-row" onClick={() => onOpen(doc.id)}>
+                <td>
+                  <div className="en-docline">
+                    <Cover doc={doc} size="sm" />
+                    <div><b>{doc.title}</b><small>{doc.author} · {doc.year}{doc.pages ? ` · ${doc.pages} p.` : ''}</small></div>
+                  </div>
+                </td>
+                <td>{fmtDate(doc.scanned)}</td>
+                <td>{doc.rating ? <span className="st-pill st-pill--draft">{doc.rating.score}/5</span> : '–'}</td>
+                <td>{data.infos.length} infos<small>{data.photos.length} photos</small></td>
+                <td><DestSummary items={[...data.infos, ...data.photos].map((x) => ({ ...x, dests: x.dests.map(resolve) }))} /></td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
     </>
   );
 }
@@ -258,7 +294,7 @@ function Book({ doc, corpus, ctx }) {
   return (
     <>
       <div className="st-card en-head">
-        <Cover doc={doc} big />
+        <Cover doc={doc} size="big" />
         <div>
           <h1>{doc.title}</h1>
           <p className="en-meta">{doc.author} · {doc.publisher} · {doc.year} · {doc.pages} pages · ISBN {doc.isbn}{doc.url && <> · <a href={doc.url} target="_blank" rel="noreferrer">Lire en ligne</a></>}</p>
