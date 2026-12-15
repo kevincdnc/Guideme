@@ -87,7 +87,7 @@ function useReserveLinks() {
 // Notes de lecture : *titre d'œuvre* en italique, `champ` sans les accents graves
 const Rich = ({ text }) => text.replace(/`([^`]+)`/g, '$1').split(/\*([^*]+)\*/).map((t, i) => (i % 2 ? <i key={i}>{t}</i> : t));
 
-const RESERVE_LABEL = { todo: 'Rédigée · en réserve', draft: 'Ajoutée · à publier', live: 'En ligne', out: 'Écartée' };
+const RESERVE_LABEL = { todo: 'Rédigée · en réserve', archive: 'Archivée (sous 5)', draft: 'Ajoutée · à publier', live: 'En ligne', out: 'Écartée' };
 
 function InfoRow({ info, ctx, showDoc }) {
   const { novelty, links, openFiche } = ctx;
