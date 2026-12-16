@@ -1,4 +1,4 @@
-// Fiche : entrées de chapitre sous l'accroche (les Légendes et les anecdotes, côte à côte ; l'Histoire suit juste en dessous)
+// Fiche : entrées de chapitre sous l'accroche (les anecdotes d'abord, à gauche, puis les Légendes, côte à côte ; l'Histoire suit juste en dessous)
 // et médailles (« Ce qui le rend unique »), version « livre » : sans fond, petite médaille et tag en en-tête.
 import Icon from '../Icon.jsx';
 
@@ -42,7 +42,7 @@ function Entry({ kind, art, kicker, title, text, link, onGo }) {
 export function ChapterEntries({ place, anecdotes = [], onGo }) {
   const nLeg = place.legends?.length || 0;
   const nAnec = anecdotes.reduce((n, s) => n + s.anecdotes.length, 0);
-  // la première légende et la première anecdote (les plus populaires, placées en tête) : titre et début du récit
+  // la première anecdote (la meilleure, placée en tête) et la première légende : titre et début du récit
   const lg = place.legends?.[0];
   const an = anecdotes.flatMap((s) => s.anecdotes)[0];
   const leg = nLeg > 0 && (
@@ -56,9 +56,9 @@ export function ChapterEntries({ place, anecdotes = [], onGo }) {
   if (!leg && !anec) return null;
   return (
     <nav className={`chap-entries ${leg && anec ? 'chap-entries--duo' : ''}`} aria-label="Chapitres">
-      {leg}
-      {leg && anec && <i className="chap-sep" aria-hidden="true" />}
       {anec}
+      {leg && anec && <i className="chap-sep" aria-hidden="true" />}
+      {leg}
     </nav>
   );
 }

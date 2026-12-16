@@ -2090,7 +2090,7 @@
 
 
 /* ── .chap-entries ── */
-/* Sous l'accroche : entrées de chapitre façon livre (les Légendes en violet, les anecdotes en jaune), entre deux filets,
+/* Sous l'accroche : entrées de chapitre façon livre (les anecdotes en jaune à gauche, les Légendes en violet à droite), entre deux filets,
    côte à côte séparées par un filet vertical (empilées sur mobile) ; une seule entrée prend toute la largeur */
 .chap-entries {
   display: grid;
