@@ -16461,5 +16461,249 @@ export default [
     ],
     "origin": "Articles de Hyacinthe Le Carguet (BSAF) — grille 6/10",
     "score": 6
+  },
+  {
+    "id": "lcg-menez-dregan-la-tete-du-korrig",
+    "place": "menez-dregan",
+    "type": "anecdote",
+    "title": "La tête du korrig",
+    "item": {
+      "title": "La tête du korrig",
+      "text": "Dans le Cap Sizun, les labours mettent souvent au jour des cercueils de pierre pleins d'ossements. Au début du XXe siècle, sachant qu'ils ne contiennent pas de trésor, les cultivateurs se contentent, selon Le Carguet, de « broyer la tête du Korrik d'un coup de pioche » et de disperser les restes.",
+      "note": 6,
+      "theme": "croyances"
+    },
+    "sources": [
+      {
+        "label": "Le Carguet, « Les coffrets de pierre et les squelettes de Feunteunigou en Plouhinec », BSAF 1911, p. 341 (note)"
+      }
+    ],
+    "origin": "Articles de Hyacinthe Le Carguet (BSAF) — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "lcg-menez-dregan-un-tumulus-change-en-four-a-goemon",
+    "place": "menez-dregan",
+    "type": "anecdote",
+    "title": "Un tumulus changé en four à goémon",
+    "item": {
+      "title": "Un tumulus changé en four à goémon",
+      "text": "Près du port de Poulhan, un tumulus de 15 à 20 mètres couvrait une petite galerie de dolmens. En 1890, ses pierres ont été brisées au ras du sol et ont servi à faire une fosse pour brûler le goémon, les algues dont on tirait la soude.",
+      "note": 6,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Le Carguet, « Les mégalithes du Soc'h en Plouhinec », BSAF 1890, p. 108-109"
+      }
+    ],
+    "origin": "Articles de Hyacinthe Le Carguet (BSAF) — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "lcg-menez-dregan-une-station-romaine-gardee-sous-le-coude",
+    "place": "menez-dregan",
+    "type": "anecdote",
+    "title": "Une station romaine gardée sous le coude",
+    "item": {
+      "title": "Une station romaine gardée sous le coude",
+      "text": "À côté du Souc'h, Le Carguet découvre en 1884 une station romaine. Il ne la signale qu'en 1911, 27 ans plus tard.",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [
+      {
+        "label": "Le Carguet, BSAF 1911, p. 335"
+      }
+    ],
+    "origin": "Articles de Hyacinthe Le Carguet (BSAF) — grille 5/10",
+    "score": 5
+  },
+  {
+    "id": "lcg-reserve-cap-sizun-une-terre-donnee-a-saint-guenole",
+    "place": "reserve-cap-sizun",
+    "type": "anecdote",
+    "title": "Une terre donnée à saint Guénolé",
+    "item": {
+      "title": "Une terre donnée à saint Guénolé",
+      "text": "Le cartulaire de l'abbaye de Landévennec rapporte qu'un certain Seluester donna à saint Guénolé la terre de Penkarn, et un lieu au-dessus de la mer, Tolmaen, pour y bâtir une tour. En 1899, Le Carguet rapproche Penkarn du village de Penharn, à Cléden, tout près de la réserve, où un dolmen a livré un tesson de poterie romaine. Il présente lui-même ce rapprochement comme une « simple curiosité ».",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [
+      {
+        "label": "Le Carguet, « Les chapelles du Cap-Sizun (suite) », BSAF 1899, p. 433-434 ; « Le Cap Sizun à l'époque néolithique », BSAF 1922, p. 103-104"
+      }
+    ],
+    "origin": "Articles de Hyacinthe Le Carguet (BSAF) — grille 5/10",
+    "score": 5
+  },
+  {
+    "id": "lcg-reserve-cap-sizun-les-soufflets-de-forge",
+    "place": "reserve-cap-sizun",
+    "type": "anecdote",
+    "title": "Les soufflets de forge",
+    "item": {
+      "title": "Les soufflets de forge",
+      "text": "Dans le Cap Sizun, les grottes où s'engouffre le vent d'ouest s'appellent Méginou, « les soufflets de forge » en breton. En 1922, Le Carguet avait relevé les noms d'une centaine de grottes autour du Cap, toutes inexplorées.",
+      "note": 5,
+      "theme": "langue"
+    },
+    "sources": [
+      {
+        "label": "Le Carguet, « Le Cap Sizun à l'époque néolithique », BSAF 1922, p. 100"
+      }
+    ],
+    "origin": "Articles de Hyacinthe Le Carguet (BSAF) — grille 5/10",
+    "score": 5
+  },
+  {
+    "id": "lcg-reserve-cap-sizun-le-rocher-de-l-ecuelle",
+    "place": "reserve-cap-sizun",
+    "type": "anecdote",
+    "title": "Le rocher de l'Écuelle",
+    "item": {
+      "title": "Le rocher de l'Écuelle",
+      "text": "Sur la côte de Goulien, un rocher porte des cuvettes creusées dans le granit : Carreg-ar-Skudel, « le rocher de l'Écuelle ». En 1893, Le Carguet se demande si de tels rochers ont servi de meules aux hommes de la préhistoire. Selon lui, la plupart de ces creux sont naturels.",
+      "note": 4,
+      "theme": "langue"
+    },
+    "sources": [
+      {
+        "label": "Le Carguet, « Meules et molettes… », BSAF 1893, p. 340"
+      }
+    ],
+    "origin": "Articles de Hyacinthe Le Carguet (BSAF) — grille 4/10",
+    "score": 4
+  },
+  {
+    "id": "lcg-pointe-du-millier-sainte-brigitte-demenage",
+    "place": "pointe-du-millier",
+    "type": "anecdote",
+    "title": "Sainte Brigitte déménage",
+    "item": {
+      "title": "Sainte Brigitte déménage",
+      "text": "La chapelle Sainte-Brigitte se trouvait autrefois à Lannuign, en Beuzec. En 1651, elle est transportée à Traon-Lannuguentel, en Esquibien. Les nourrices y invoquaient la sainte pour avoir du lait.",
+      "note": 5,
+      "theme": "croyances"
+    },
+    "sources": [
+      {
+        "label": "Le Carguet, « Les chapelles du Cap-Sizun (suite) », BSAF 1899, p. 428"
+      }
+    ],
+    "origin": "Articles de Hyacinthe Le Carguet (BSAF) — grille 5/10",
+    "score": 5
+  },
+  {
+    "id": "lcg-out-audierne-un-rivage-borde-d-or",
+    "place": "audierne",
+    "type": "anecdote",
+    "title": "Un rivage bordé d’or",
+    "item": {
+      "title": "Un rivage bordé d’or",
+      "text": "Le voyageur Jacques Cambry raconte avoir vu le rivage d'Audierne couvert de glace « bordé d'un cercle d'or » : un navire chargé d'oranges venait de se briser sur les écueils.",
+      "note": 7,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'ajout des articles de Le Carguet (décembre 2026) : remplacée par « « Mort en mer », puis une page blanche » (8). Parmi les 7, c'est la seule sans trace sur place ni source d'archive.. Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "lcg-audierne-la-mer-dans-la-cuisine",
+    "place": "audierne",
+    "type": "anecdote",
+    "title": "La mer dans la cuisine",
+    "item": {
+      "title": "La mer dans la cuisine",
+      "text": "En 1751, Pétronille Cabrillon, veuve de Simon Bolloré, déclare au fisc sa maison de la rue du Château, sur le quai de Douerin. Elle ne peut pas la louer : aux grandes marées d'équinoxe, au printemps et à l'automne, « il y entre 18 à 20 pouces d'eau de mer », environ 50 centimètres.",
+      "note": 7,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Le Carguet, « L'impôt du vingtième à Audierne en 1751 », BSAF 1907 (rôle des déclarations)"
+      }
+    ],
+    "origin": "Articles de Hyacinthe Le Carguet (BSAF) — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "lcg-audierne-le-sou-du-mauvais-il",
+    "place": "audierne",
+    "type": "anecdote",
+    "title": "Le sou du mauvais œil",
+    "item": {
+      "title": "Le sou du mauvais œil",
+      "text": "À Audierne, selon Le Carguet, toute marchandise pouvait être frappée d'un sort. Avant la vente, le vendeur donnait le sou du mauvais œil, après l'achat, l'acheteur donnait le denier à Dieu. Au XVIIe siècle, la fabrique de l'église détourne l'usage : une tirelire dans chaque maison recueille ce denier à Dieu.",
+      "note": 6,
+      "theme": "croyances"
+    },
+    "sources": [
+      {
+        "label": "Le Carguet, « Les chapelles du Cap-Sizun : l'église d'Audierne », BSAF 1899, p. 30"
+      }
+    ],
+    "origin": "Articles de Hyacinthe Le Carguet (BSAF) — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "lcg-audierne-des-ufs-d-autruche-pour-sainte-evette",
+    "place": "audierne",
+    "type": "anecdote",
+    "title": "Des œufs d'autruche pour sainte Evette",
+    "item": {
+      "title": "Des œufs d'autruche pour sainte Evette",
+      "text": "La chapelle Sainte-Evette était autrefois remplie d'ex-voto rapportés par les marins de la baie. En 1899, on y voyait encore quatre œufs d'autruche. Son calice, daté de 1651, servait à la messe des noyés.",
+      "note": 6,
+      "theme": "croyances"
+    },
+    "sources": [
+      {
+        "label": "Le Carguet, « La légende de sainte Evette », BSAF 1899, p. 199-200"
+      }
+    ],
+    "origin": "Articles de Hyacinthe Le Carguet (BSAF) — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "lcg-audierne-des-pots-enterres-pour-jeter-un-sort",
+    "place": "audierne",
+    "type": "anecdote",
+    "title": "Des pots enterrés pour jeter un sort",
+    "item": {
+      "title": "Des pots enterrés pour jeter un sort",
+      "text": "Dans le Cap Sizun, on enterrait sous un seuil, un lit ou à l'entrée d'un champ des pots remplis de plantes, de graines ou de morceaux d'animaux, pour jeter un sort. Le Carguet en signale à Audierne, à Kervréac'h et à Keridreuff, où ils contenaient des feuilles de chêne. À Audierne, la verveine servait au contraire à conjurer la mauvaise pêche.",
+      "note": 6,
+      "theme": "croyances"
+    },
+    "sources": [
+      {
+        "label": "Le Carguet, « Vases pour maléfices dans le Cap-Sizun », BSAF 1906, p. 70-76"
+      }
+    ],
+    "origin": "Articles de Hyacinthe Le Carguet (BSAF) — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "lcg-audierne-les-palets-des-korrigans",
+    "place": "audierne",
+    "type": "legend",
+    "title": "Les palets des korrigans",
+    "item": {
+      "kind": "Légende",
+      "title": "Les palets des korrigans",
+      "paragraphs": [
+        "À la pointe de Lervily, les tables des deux dolmens de Keriapoc, à Pors-Péré, mesuraient 4 mètres de côté. Selon la tradition recueillie par Le Carguet, les Korriquets (korrigans, des nains) s'en servaient pour jouer au palet à travers la baie, vers les mégalithes du Soc'h, en Plouhinec. Les dolmens ont disparu au XIXe siècle."
+      ]
+    },
+    "sources": [
+      {
+        "label": "Le Carguet, « Les sépultures préhistoriques de Keroullou », BSAF 1888, p. 331"
+      }
+    ],
+    "origin": "Articles de Hyacinthe Le Carguet (BSAF) — grille 6/10",
+    "score": 6
   }
 ];

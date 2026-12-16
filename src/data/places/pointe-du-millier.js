@@ -66,7 +66,7 @@ export default {
         "Selon la légende, ce bloc est l'embarcation de saint Conogan, venu traverser la Manche pour évangéliser la région. En touchant la côte, le vaisseau de pierre aurait heurté le Garreg-Toull, le « rocher troué » en breton, que l'on voit devant la plage de Porz-Peron, puis rebondi jusqu'en haut de la falaise. Juste à côté, une pierre plus petite passe pour l'annexe du bateau. D'autres y voient un dauphin ou un requin.",
         "Saint Conogan, aussi appelé Guénégan ou Guénoc, serait un moine venu du pays de Galles. Le seul fait historique avéré est son élection comme deuxième évêque de Quimper, après saint Corentin. Il serait mort en 456. À Beuzec-Cap-Sizun, le lieu-dit Lescogan, une fontaine et une chapelle portent son nom, et le bateau figure sur le blason de la commune.",
         "Les habitants tiennent la légende « de bouche à oreille, par les anciens », et le folkloriste Paul Sébillot l'a notée au début du XXe siècle. Elle est inscrite à l'Inventaire du patrimoine culturel immatériel en France. Ses ethnologues y voient une « légende savante », une nouvelle façon de raconter la même histoire.",
-        "Aujourd'hui, beaucoup cherchent une explication rationnelle : les moines seraient arrivés sur des curraghs, bateaux irlandais en cuir lestés de pierres, ou portant une auge de pierre pour tenir le mât ou garder le feu. Pour l'archéologue Pierre-Roland Giot, le bloc serait plutôt un menhir couché, qui n'aurait jamais été dressé.",
+        "Aujourd'hui, beaucoup cherchent une explication rationnelle : les moines seraient arrivés sur des curraghs, bateaux irlandais en cuir lestés de pierres, ou portant une auge de pierre pour tenir le mât ou garder le feu. Pour l'archéologue Pierre-Roland Giot, le bloc serait plutôt un menhir couché, qui n'aurait jamais été dressé. Les mégalithes ne manquent pas sur cette côte : en 1922, Hyacinthe Le Carguet en comptait « par multiples centaines » le long de la baie de Douarnenez, de Beuzec à la pointe du Van, des dolmens, mais aussi des files de grosses pierres venues de monuments détruits et prises dans les murs des champs.",
       ],
     },
     {
@@ -179,6 +179,7 @@ export default {
     { label: 'Wikipédia : Beuzec-Cap-Sizun', url: 'https://fr.wikipedia.org/wiki/Beuzec-Cap-Sizun' },
     { label: "Inventaire du patrimoine culturel immatériel en France (PCI Lab) : le bateau de pierre de saint Conogan", url: 'https://www.pci-lab.fr/component/fichesinventaire/fiche/98' },
     { label: 'Wikipédia : Bateau de pierre de saint Conogan', url: 'https://fr.wikipedia.org/wiki/Bateau_de_pierre_de_saint_Conogan' },
+    { label: "Hyacinthe Le Carguet, « Le Cap Sizun à l'époque néolithique », Bulletin de la Société archéologique du Finistère, 1922, p. 99-104", url: 'https://societe-archeologique.du-finistere.org/bulletin/annee_1922.html' },
     { label: "Conservatoire du littoral : pointe du Millier", url: "https://www.conservatoire-du-littoral.fr/siteLittoral/132/28-pointe-du-millier-29_finistere.htm" },
     { label: "Inventaire du patrimoine (POP) : phare du Millier, dit Tan-ar-Millier", url: "https://pop.culture.gouv.fr/notice/merimee/IA00006112" },
     { label: "Archives du Finistère, exposition Phares et balises : le Millier", url: "https://archives.finistere.fr/histoires-animees/expositions-numeriques/phares-et-balises/le-millier" },
