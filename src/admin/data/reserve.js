@@ -16317,5 +16317,149 @@ export default [
     "sources": [],
     "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 5, sous le seuil ; hors du propos du château, récit déjà long (non intégré). Sources : celles de la fiche.",
     "score": 5
+  },
+  {
+    "id": "lcg-out-ile-de-sein-pas-d-impot-sauf-sur-les-chiens",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "Pas d’impôt, sauf sur les chiens",
+    "item": {
+      "title": "Pas d’impôt, sauf sur les chiens",
+      "text": "En 1880, l'île compte 727 habitants, plus environ 350 pêcheurs paimpolais l'été. Ils ne paient ni impôt foncier, ni impôt mobilier, ni patente : la seule contribution inscrite au budget de la commune est la taxe municipale des chiens.",
+      "note": 7,
+      "theme": "insolite"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'ajout des articles de Le Carguet (décembre 2026) : remplacée par « Rendre de nuit » (8). Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "lcg-out-ile-de-sein-le-congre-de-sein-plat-de-fete",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "Le congre de Sein, plat de fête en Andorre",
+    "item": {
+      "title": "Le congre de Sein, plat de fête en Andorre",
+      "text": "Le congre séché au soleil a longtemps été l'une des grandes exportations de l'île. En 1910, il partait par Bordeaux jusqu'au val d'Andorre : les Andorrains ne concevaient pas un dîner de fête sans une brandade de congre sec.",
+      "note": 7,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'ajout des articles de Le Carguet (décembre 2026) : remplacée par « Le dernier nourrisson » (8). Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "lcg-ile-de-sein-la-foire-des-iliens",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "La foire des Îliens",
+    "item": {
+      "title": "La foire des Îliens",
+      "text": "Au XVIIIe siècle, les Îliens achètent leur toile de chanvre, la « Lien-Pont », à la foire de la Saint-Michel à Pont-Croix. Selon Le Carguet, ils la parcourent en file, hommes et femmes se tenant par la main ou par les pans de leurs habits de peur de se perdre. Ils paient sans marchander, avec l'argent du poisson sec vendu aux marchands d'Espagne.",
+      "note": 7,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Le Carguet, « L'île de Sein au XVIIIe siècle. État de la population », BSAF 1902, p. 275"
+      }
+    ],
+    "origin": "Articles de Hyacinthe Le Carguet (BSAF) — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "lcg-ile-de-sein-une-ile-sans-viande",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "Une île sans viande",
+    "item": {
+      "title": "Une île sans viande",
+      "text": "Au XVIIIe siècle, écrit Le Carguet d'après les registres et la tradition, la viande est inconnue à Sein. Les veaux nés sur l'île sont tués aussitôt et leur chair enterrée, car on la croit malsaine. Poisson frais ou séché et coquillages font presque toute la nourriture.",
+      "note": 7,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Le Carguet, « L'île de Sein au XVIIIe siècle. État de la population », BSAF 1902, p. 272"
+      }
+    ],
+    "origin": "Articles de Hyacinthe Le Carguet (BSAF) — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "lcg-ile-de-sein-le-goemon-seul-argent-comptant",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "Le goémon, seul argent comptant",
+    "item": {
+      "title": "Le goémon, seul argent comptant",
+      "text": "Au XVIIIe siècle, les femmes de Sein laissent pourrir le goémon en tas, puis le portent dans des paniers, sur leur tête, jusqu'aux bateaux de Saint-Nicolas, en Guipavas, venus le chercher comme engrais. C'est le seul commerce payé comptant de l'île. En 1769, la fabrique de l'église en tire 145 livres.",
+      "note": 7,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Le Carguet, « L'île de Sein au XVIIIe siècle. État de la population », BSAF 1902, p. 276-277"
+      }
+    ],
+    "origin": "Articles de Hyacinthe Le Carguet (BSAF) — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "lcg-ile-de-sein-la-marmite-de-la-sara",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "La marmite de la Sara",
+    "item": {
+      "title": "La marmite de la Sara",
+      "text": "Lors du pillage de la Sara, en 1724, David Porsmoguer et ses deux sœurs, « personnes de force et violentes » selon l'enquête, emportent la marmite de fer du navire. Le beurre y fondait bien mieux que dans les pots de terre de l'île : ils ne la rendirent jamais. En 1741, le recteur Le Gallo revient sur l'île pour célébrer le mariage de David.",
+      "note": 7,
+      "theme": "personnages"
+    },
+    "sources": [
+      {
+        "label": "Le Carguet, « L'île de Sein au XVIIIe siècle. Joachim-René Le Gallo », BSAF 1901, p. 322 et 333"
+      }
+    ],
+    "origin": "Articles de Hyacinthe Le Carguet (BSAF) — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "lcg-ile-de-sein-un-boulevard-pour-charrette-a-bras",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "Un boulevard pour charrette à bras",
+    "item": {
+      "title": "Un boulevard pour charrette à bras",
+      "text": "En 1901, Le Carguet croit qu'une maison partagée en 1732 par le recteur Le Gallo existe encore, pignon face au presbytère. Le maire veut l'abattre pour percer, lui confie-t-il, « un vaste boulevard, assez large pour qu'on y puisse traîner une charrette à bras ».",
+      "note": 6,
+      "theme": "insolite"
+    },
+    "sources": [
+      {
+        "label": "Le Carguet, BSAF 1901, p. 330"
+      }
+    ],
+    "origin": "Articles de Hyacinthe Le Carguet (BSAF) — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "lcg-ile-de-sein-mort-de-faim-dans-son-bateau",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "Mort de faim dans son bateau",
+    "item": {
+      "title": "Mort de faim dans son bateau",
+      "text": "Au printemps 1723, le pain et le poisson de l'hiver sont épuisés, et les coquillages ramassés jusqu'au dernier. Le 4 avril, un pêcheur de 45 ans, Corentin Couillandre, est trouvé mort de froid et de faim dans son bateau. C'est le premier acte écrit par le nouveau recteur, Joachim-René Le Gallo.",
+      "note": 6,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Le Carguet, BSAF 1901, p. 318-319"
+      }
+    ],
+    "origin": "Articles de Hyacinthe Le Carguet (BSAF) — grille 6/10",
+    "score": 6
   }
 ];
