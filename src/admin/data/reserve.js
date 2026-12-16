@@ -5124,7 +5124,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 27-28"
       }
     ],
-    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 27-28 — grille 7/10"
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 27-28 — grille 7/10"
   },
   {
     "id": "hpb-pointe-de-la-torche-reformulation-proposee-six",
@@ -14202,5 +14202,1295 @@ export default [
     },
     "sources": [],
     "origin": "Mise à jour du bloc « Y aller », décembre 2026"
+  },
+  {
+    "id": "eq-tronoen-sur-les-traces-de-venus",
+    "place": "tronoen",
+    "type": "anecdote",
+    "title": "Sur les traces de Vénus",
+    "item": {
+      "title": "Sur les traces de Vénus",
+      "text": "Selon la tradition reprise par le diocèse, la chapelle a été bâtie sur un très ancien lieu de culte de Vénus. Le Conservatoire du littoral confirme qu'au nord de la chapelle se trouvaient un sanctuaire gaulois puis un temple gallo-romain.",
+      "note": 4,
+      "theme": "croyances"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 4 : intégrée au récit (section essentiel, 3e paragraphe : tradition du culte de Vénus, sanctuaire gaulois et temple gallo-romain). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-tronoen-trois-siecles-de-monnaies-romaines",
+    "place": "tronoen",
+    "type": "anecdote",
+    "title": "Trois siècles de monnaies romaines",
+    "item": {
+      "title": "Trois siècles de monnaies romaines",
+      "text": "Les mêmes fouilles de 1876 livrent plus de cent monnaies romaines, presque toutes en bronze, qui vont d'Auguste à Constantin le Jeune, soit de l'an 27 avant J.-C. à 340 après J.-C. On trouve aussi une tête de statuette en bronze couronnée de laurier, séparée de son corps à coups de marteau : une mutilation volontaire, comme celle des figurines.",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 5 : intégrée au récit (section essentiel, nouveau 4e paragraphe sur les fouilles de 1876). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-tronoen-deux-baptemes-pour-un",
+    "place": "tronoen",
+    "type": "anecdote",
+    "title": "Deux baptêmes pour un",
+    "item": {
+      "title": "Deux baptêmes pour un",
+      "text": "Le Baptême du Christ apparaît deux fois sur le calvaire, une particularité que relèvent tous les spécialistes.",
+      "note": 6,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « Trois fois le baptême ». Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-tronoen-la-terre-de-saint-maudez",
+    "place": "tronoen",
+    "type": "anecdote",
+    "title": "La terre de saint Maudez",
+    "item": {
+      "title": "La terre de saint Maudez",
+      "text": "Les fidèles prélevaient de la terre au pied du pilier de saint Maudez, réputée salutaire aux malades. La fontaine voisine, elle aussi dédiée à saint Maudez, passait pour soigner les piqûres. On raconte que le saint chassait les bêtes venimeuses ; pour un remède vraiment efficace, il fallait mêler l'eau de la fontaine à un peu de terre prise au pied de sa statue.",
+      "note": 6,
+      "theme": "croyances"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « Les « bravigou » de saint Maudez » (la terre au pied du pilier, réputée guérir les malades, était déjà dans le récit, section chapelle). Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-tronoen-les-bravigou-de-la-fontaine",
+    "place": "tronoen",
+    "type": "anecdote",
+    "title": "Les « bravigou » de la fontaine",
+    "item": {
+      "title": "Les « bravigou » de la fontaine",
+      "text": "À la fontaine Saint-Maudez, on pratiquait la tradition des bravigou, les « jolies petites choses » : selon ses moyens, on jetait au fond du bassin une pièce ou un morceau de porcelaine en offrande. L'eau alimente aussi un lavoir en pierres de taille et une mare.",
+      "note": 7,
+      "theme": "croyances"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « Les « bravigou » de saint Maudez ». Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-tronoen-le-guepier-au-bout-de-son-monde",
+    "place": "tronoen",
+    "type": "anecdote",
+    "title": "Le guêpier au bout de son monde",
+    "item": {
+      "title": "Le guêpier au bout de son monde",
+      "text": "Les dunes de Tronoën abritent le gravelot à collier interrompu, une espèce protégée qui niche en haut de plage, et le guêpier d'Europe, un oiseau multicolore qui atteint ici la limite nord de son aire de reproduction. Le chardon bleu des dunes, le panicaut de mer, y est lui aussi protégé.",
+      "note": 5,
+      "theme": "insolite"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : réécrite sous le même titre, plus resserrée (note 5 → 6). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-tronoen-un-decor-de-cinema",
+    "place": "tronoen",
+    "type": "anecdote",
+    "title": "Un décor de cinéma",
+    "item": {
+      "title": "Un décor de cinéma",
+      "text": "Le site a servi de décor à plusieurs films, dont Les Naufrageurs (1958), Doucement les basses (1970) et Vos gueules, les mouettes ! (1974).",
+      "note": 4,
+      "theme": "insolite"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 4 : fusionnée dans « Une noce bretonne pour les Américains ». Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-tronoen-les-peintres-a-tronoen",
+    "place": "tronoen",
+    "type": "anecdote",
+    "title": "Les peintres à Tronoën",
+    "item": {
+      "title": "Les peintres à Tronoën",
+      "text": "Dès 1846, le calvaire est dessiné par Auguste Mayer et gravé par Victor Petit. En 1912, Germain David-Nillet le peint ; son tableau est aujourd'hui conservé au musée des Beaux-Arts de Nantes.",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 5 : intégrée au récit (section pierre, nouveau 3e paragraphe). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-tronoen-un-calvaire-illumine",
+    "place": "tronoen",
+    "type": "anecdote",
+    "title": "Un calvaire illuminé",
+    "item": {
+      "title": "Un calvaire illuminé",
+      "text": "L'association des sept calvaires monumentaux de Bretagne a organisé des illuminations nocturnes du calvaire, qui ont réuni environ 12 000 personnes.",
+      "note": 3,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 3 sous le seuil, fait non daté qui ne s'intègre pas au récit : sortie. Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-tronoen-une-annonciation-qu-on-croyait-de-pierre",
+    "place": "tronoen",
+    "type": "anecdote",
+    "title": "Une Annonciation qu'on croyait de pierre",
+    "item": {
+      "title": "Une Annonciation qu'on croyait de pierre",
+      "text": "Les deux statues de l'Annonciation, la Vierge et l'ange, encadrent le maître-autel. On les datait autrefois du XVIe siècle et on les croyait en pierre. La notice des monuments historiques corrige les deux points : elles sont en bois et datent de la fin du XVe siècle. Elles sont classées depuis le 10 novembre 1958.",
+      "note": 6,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section chapelle, 2e paragraphe). Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-tronoen-l-ange-qui-tient-le-vetement-du",
+    "place": "tronoen",
+    "type": "anecdote",
+    "title": "L'ange qui tient le vêtement du Christ",
+    "item": {
+      "title": "L'ange qui tient le vêtement du Christ",
+      "text": "Le baptême du Christ n'est pas seulement sculpté deux fois sur le calvaire. Dans la chapelle, une statue en bois du XVIIe siècle représente l'ange qui tient le vêtement du Christ pendant son baptême. Elle est classée depuis le 23 février 1960, comme les deux anges adorateurs du XVIIIe siècle, restaurés en 1990.",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « Trois fois le baptême » (classement 1960 et restauration 1990 des anges adorateurs : intégrés au récit, section chapelle). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-tronoen-tronoan-le-val-des-b-ufs",
+    "place": "tronoen",
+    "type": "anecdote",
+    "title": "Tronoan, le val des bœufs ?",
+    "item": {
+      "title": "Tronoan, le val des bœufs ?",
+      "text": "En breton, la chapelle s'appelle Chapel Itron-Varia Dronoan, et le lieu Tronoan (Tronohen en 1531). En 1835, le chevalier de Fréminville y voyait Traoñ Houarn, « la vallée du fer ». L'Office public de la langue bretonne écarte cette explication : le début du nom désigne bien un creux, une partie basse, mais la fin viendrait plutôt de oc'hen, « les bœufs », comme le propose Albert Deshayes, à moins qu'il ne s'agisse d'un ancien naouen, formé sur naou, « vallée ».",
+      "note": 5,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 5 : intégrée au récit (section essentiel, nouveau 5e paragraphe sur le nom breton). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-tronoen-les-steles-parties-au-musee",
+    "place": "tronoen",
+    "type": "anecdote",
+    "title": "Les stèles parties au musée",
+    "item": {
+      "title": "Les stèles parties au musée",
+      "text": "Le 19 août 1925, une entreprise de Pont-l'Abbé enlève les deux grandes stèles gauloises de Kerveltré, près de Tronoën, pour les dresser devant le musée de la Préhistoire, à Penmarc'h, ouvert deux ans plus tôt.",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 5 : intégrée au récit (section essentiel, 4e paragraphe). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-tronoen-une-noce-bretonne-pour-les-americains",
+    "place": "tronoen",
+    "type": "anecdote",
+    "title": "Une noce bretonne pour les Américains",
+    "item": {
+      "title": "Une noce bretonne pour les Américains",
+      "text": "Le 19 mai 1960, le groupe de danse Korollerien an aod tourne à Tronoën une noce bretonne, pour le compte d'Air France et du Commissariat au tourisme. Le film est destiné au public américain.",
+      "note": 7,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée avec « Un décor de cinéma » (même titre gardé, texte enrichi des films). Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-tronoen-des-saumons-a-tronoen",
+    "place": "tronoen",
+    "type": "anecdote",
+    "title": "Des saumons à Tronoën ?",
+    "item": {
+      "title": "Des saumons à Tronoën ?",
+      "text": "En juin 1972, le conseil municipal de Saint-Jean-Trolimon accueille favorablement un projet d'élevage de saumons près de Tronoën. Le projet est abandonné dès le mois de décembre.",
+      "note": 4,
+      "theme": "insolite"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 4 sous le seuil (projet abandonné, rien à voir sur place) : sortie. Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-tronoen-la-plage-qui-rend-les-noyes",
+    "place": "tronoen",
+    "type": "anecdote",
+    "title": "La plage qui rend les noyés",
+    "item": {
+      "title": "La plage qui rend les noyés",
+      "text": "La grande plage de Tronoën, ouverte aux houles de la baie, rend souvent les victimes de la mer. Le 29 juillet 1870, on y retrouve le corps de Joseph Jégou, 41 ans, marin de Penmarc'h. Le 19 octobre 1870, c'est celui de Marie-Louise Levainville, emportée neuf jours plus tôt par une lame sur les rochers de Saint-Guénolé.",
+      "note": 5,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : réécrite en « La grève qui rend les noyés » (note 6). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-languidou-une-enchere-a-1-825-livres",
+    "place": "languidou",
+    "type": "anecdote",
+    "title": "Une enchère à 1 825 livres",
+    "item": {
+      "title": "Une enchère à 1 825 livres",
+      "text": "Le 4 juin 1795, à une heure de l'après-midi, la chapelle est mise aux enchères à Pont-Croix. On passe de 300 livres au premier feu à 1 825 livres au troisième : Le Berre, Daniélou et Berrivin surenchérissent jusqu'au bout, et Berrivin l'emporte quand le dernier feu s'éteint.",
+      "note": 4,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 4 : intégrée au récit (section ruine, 4e paragraphe : heure, feux, enchérisseurs). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-languidou-un-inconnu-rendu-par-la-mer",
+    "place": "languidou",
+    "type": "anecdote",
+    "title": "Un inconnu rendu par la mer",
+    "item": {
+      "title": "Un inconnu rendu par la mer",
+      "text": "Le 9 avril 1783, on enterre à Languidou « un inconnu, défiguré et putréfié, jeté la veille par la mer sur les rivages de la paroisse », sur ordonnance du lieutenant de l'amirauté.",
+      "note": 4,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : réécrite sous le même titre (note 4 → 6), avec le contexte du cimetière de la paroisse. Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-languidou-la-croix-frappee-par-la-foudre",
+    "place": "languidou",
+    "type": "anecdote",
+    "title": "La croix frappée par la foudre",
+    "item": {
+      "title": "La croix frappée par la foudre",
+      "text": "À environ 200 mètres de la chapelle, à un croisement de sentiers, se dresse une très vieille croix monolithe, Kroaz Pilo. Selon le recteur Pérennès, elle a été frappée par la foudre en 1911 et a tenu bon.",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 5 : intégrée au récit (section essentiel, nouveau 4e paragraphe). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-languidou-une-fontaine-de-l-autre-cote-du",
+    "place": "languidou",
+    "type": "anecdote",
+    "title": "Une fontaine de l'autre côté du ruisseau",
+    "item": {
+      "title": "Une fontaine de l'autre côté du ruisseau",
+      "text": "La fontaine de dévotion de Languidou, à une centaine de mètres en aval, est dédiée à saint Gorgon et non à saint Kido. Une hypothèse veut que le ruisseau ait marqué la limite entre les domaines des deux saints.",
+      "note": 5,
+      "theme": "croyances"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 5 : intégrée au récit (section essentiel, nouveau 4e paragraphe, hypothèse gardée comme telle). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-languidou-un-clocher-disparu",
+    "place": "languidou",
+    "type": "anecdote",
+    "title": "Un clocher disparu",
+    "item": {
+      "title": "Un clocher disparu",
+      "text": "Le grand arc diaphragme qui séparait la nef du chœur était si épaulé qu'il devait porter un clocher central, comme dans les autres églises de l'école de Pont-Croix. Il n'en reste aucune pierre identifiée.",
+      "note": 4,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 4 : intégrée au récit (section essentiel, 2e paragraphe). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-languidou-la-tribune-a-bien-existe",
+    "place": "languidou",
+    "type": "anecdote",
+    "title": "La tribune a bien existé",
+    "item": {
+      "title": "La tribune a bien existé",
+      "text": "Les corbeaux de la façade ouest portaient sans doute une tribune. Un document de la Révolution le confirme : l'état des objets des chapelles du district de Pont-Croix cite, pour « Saint Guy », trois devants d'autel en bois, des boiseries, deux petites armoires et un Christ, « le tout estimé avec la tribune 60 livres ». L'inventaire du 4 février 1793 compte aussi dix chandeliers en bois.",
+      "note": 3,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 3 : intégrée au récit (section rosace, 3e paragraphe ; les dix chandeliers de 1793 dans la section ruine). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-languidou-on-s-y-faisait-enterrer-des-le",
+    "place": "languidou",
+    "type": "anecdote",
+    "title": "On s'y faisait enterrer dès le XVIIe siècle",
+    "item": {
+      "title": "On s'y faisait enterrer dès le XVIIe siècle",
+      "text": "Les registres de Plovan montrent qu'on enterrait déjà dans la chapelle et son cimetière au XVIIe siècle. Le 9 mai 1648, on y inhume Jean Arlinant, originaire de la paroisse d'Ergué, au diocèse de Saint-Brieuc, qui demeurait au manoir de Lesnarvor. En 1720, René Le Quévélec est enterré dans la chapelle elle-même.",
+      "note": 3,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 3 : intégrée au récit (section ruine, 1er paragraphe). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-languidou-une-croix-du-xvie-siecle",
+    "place": "languidou",
+    "type": "anecdote",
+    "title": "Une croix du XVIe siècle",
+    "item": {
+      "title": "Une croix du XVIe siècle",
+      "text": "L'Inventaire général du patrimoine date du XVIe siècle la croix monumentale du placître. Il donne aussi une autre lecture des inscriptions : pour lui, Auffray Le Guirec et Yves de Revesco ont reconstruit la chapelle au début du XVe siècle, sur un édifice d'origine du XIIe ou du XIIIe siècle.",
+      "note": 4,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 4 : intégrée au récit (croix datée : section essentiel, 4e paragraphe ; autre lecture des inscriptions : section date, 2e paragraphe). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-languidou-chapel-langido",
+    "place": "languidou",
+    "type": "anecdote",
+    "title": "Chapel Langido",
+    "item": {
+      "title": "Chapel Langido",
+      "text": "L'Office public de la langue bretonne écrit aujourd'hui le nom en breton Langido, et la chapelle Chapel Langido. Lann y désigne un lieu sacré, une fondation du haut Moyen Âge, et le nom de Kido est attesté anciennement sous la forme Citaw. Les anciens de Plovan prononcent « lan-gui-dou » ou « lin-gui-do ».",
+      "note": 3,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 3 : intégrée au récit (section essentiel, 1er paragraphe). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-languidou-le-baton-plombe-du-douanier",
+    "place": "languidou",
+    "type": "anecdote",
+    "title": "Le bâton plombé du douanier",
+    "item": {
+      "title": "Le bâton plombé du douanier",
+      "text": "En 1868, un poste de porte-amarres est créé à Plovan : on y gardait le matériel pour lancer une corde aux navires en détresse. Le 9 mai 1889, le bateau de pêche « Notre-Dame-de-Lorette », de Plovan, culbute sur des brisants à environ 300 mètres de la côte. Trois hommes gagnent la grève seuls. Un douanier sauve les deux autres grâce à un bâton plombé.",
+      "note": 5,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : réécrite sous le même titre, plus claire (note 5 → 6). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-languidou-des-amis-pour-la-chapelle",
+    "place": "languidou",
+    "type": "anecdote",
+    "title": "Des amis pour la chapelle",
+    "item": {
+      "title": "Des amis pour la chapelle",
+      "text": "En mai 1962, une Association des amis de la chapelle de Languidou est créée pour veiller sur la ruine.",
+      "note": 3,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 3 : intégrée au récit (section restauration, 2e paragraphe). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-phare-eckmuhl-la-premiere-attraction-du-pays-bigouden",
+    "place": "phare-eckmuhl",
+    "type": "anecdote",
+    "title": "La première attraction du pays bigouden",
+    "item": {
+      "title": "La première attraction du pays bigouden",
+      "text": "Selon les entrées payantes, le phare d'Eckmühl est la plus grande attraction touristique du pays bigouden, et la sixième du Finistère, avec près de 55 000 entrées en 2009. La visite mène, par 307 marches, jusqu'à la lanterne.",
+      "note": 3,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, paragraphe sur les visiteurs : 6e du Finistère, 307 marches). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-phare-eckmuhl-le-plus-puissant-du-monde",
+    "place": "phare-eckmuhl",
+    "type": "anecdote",
+    "title": "Le plus puissant du monde",
+    "item": {
+      "title": "Le plus puissant du monde",
+      "text": "Électrifié dès sa mise en service, le phare tourne d'abord grâce à des machines à vapeur qui brûlent 125 tonnes de charbon par an. En 1901, avec celui du Créac'h à Ouessant, c'est le phare le plus puissant du monde.",
+      "note": 7,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : doublon du bloc records (« Le phare le plus puissant du monde en 1901 ») ; intégrée aussi au récit (section palais, paragraphe sur le charbon). Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-phare-eckmuhl-mine-mais-epargne",
+    "place": "phare-eckmuhl",
+    "type": "anecdote",
+    "title": "Miné, mais épargné",
+    "item": {
+      "title": "Miné, mais épargné",
+      "text": "Sous l'Occupation, les soldats allemands s'installent dans le phare en 1940. À la fin de l'été 1943, ils y placent des explosifs. L'optique est mise à l'abri, mais la menace n'est jamais exécutée, et ils partent en juin 1944.",
+      "note": 5,
+      "theme": "guerres"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée avec « Neuf mines en août 1944 » (même titre, nouvelle version notée 6). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-phare-eckmuhl-neuf-mines-en-aout-1944",
+    "place": "phare-eckmuhl",
+    "type": "anecdote",
+    "title": "Neuf mines en août 1944",
+    "item": {
+      "title": "Neuf mines en août 1944",
+      "text": "Selon la chronique de Saint-Guénolé, entre le 1er et le 4 août 1944, les Allemands posent neuf mines sur le phare d'Eckmühl. Ils n'ont pas le temps de les faire exploser. Ils font seulement sauter un appareil de radiodétection en cours d'installation dans le vieux phare voisin.",
+      "note": 4,
+      "theme": "guerres"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « Miné, mais épargné ». Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-phare-eckmuhl-un-memorial-dans-la-salle-d-honneur",
+    "place": "phare-eckmuhl",
+    "type": "anecdote",
+    "title": "Un mémorial dans la salle d'honneur",
+    "item": {
+      "title": "Un mémorial dans la salle d'honneur",
+      "text": "Le 8 août 1926, jour de la fête des Cormorans, le journal « Le Matin » remet un mémorial aux marins de Penmarc'h. Ce sont les sauveteurs survivants du naufrage du 23 mai 1925 qui le portent jusqu'à la salle d'honneur du phare d'Eckmühl.",
+      "note": 5,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section sauveteurs, dernier paragraphe). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-phare-eckmuhl-un-memorial-tire-par-quatre-chevaux",
+    "place": "phare-eckmuhl",
+    "type": "anecdote",
+    "title": "Un mémorial tiré par quatre chevaux",
+    "item": {
+      "title": "Un mémorial tiré par quatre chevaux",
+      "text": "Le 27 juillet 1913, Saint-Guénolé fête ses sauveteurs. Le journal « Le Matin » y remet officiellement un mémorial, réalisé par la Société des frères Falize. On le pose sur le canot de sauvetage Maman Poydenot, que quatre chevaux tirent par la route de Saint-Guénolé jusqu'au phare d'Eckmühl. Environ 300 personnes suivent le cortège, avec la fanfare du 118e régiment d'infanterie, pendant que trois torpilleurs mouillent dans le port de Kérity.",
+      "note": 5,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section sauveteurs, nouveau 2e paragraphe). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-phare-eckmuhl-la-route-des-deux-phares-emportee",
+    "place": "phare-eckmuhl",
+    "type": "anecdote",
+    "title": "La route des deux phares emportée",
+    "item": {
+      "title": "La route des deux phares emportée",
+      "text": "Dans la nuit du 8 au 9 janvier 1924, une tempête et un raz de marée ravagent Penmarc'h. La presse parisienne décrit les champs entre Penmarc'h, Saint-Pierre et Saint-Guénolé changés en lac, et note que « la route entre l'ancien et le nouveau phare est défoncée ».",
+      "note": 4,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, nouveau paragraphe sur la tempête de 1924). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-phare-eckmuhl-le-phare-et-les-rochers-l-excursion",
+    "place": "phare-eckmuhl",
+    "type": "anecdote",
+    "title": "Le phare et les rochers, l'excursion obligée",
+    "item": {
+      "title": "Le phare et les rochers, l'excursion obligée",
+      "text": "Dès la fin du XIXe siècle, les touristes arrivés en train à Quimper font le voyage jusqu'à la pointe : à Penmarc'h, il faut visiter le phare d'Eckmühl et les rochers de Saint-Guénolé, rendus célèbres par le drame de 1870.",
+      "note": 4,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, paragraphe sur les visiteurs). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-phare-eckmuhl-une-fresque-au-pied-de-la-tour",
+    "place": "phare-eckmuhl",
+    "type": "anecdote",
+    "title": "Une fresque au pied de la tour",
+    "item": {
+      "title": "Une fresque au pied de la tour",
+      "text": "Lève aussi les yeux sur les murs de l'enceinte : une fresque monumentale y a été peinte en 1997. Son histoire est racontée dans l'un des courts métrages « Penmarc'h, d'hier et d'aujourd'hui » proposés par la commune.",
+      "note": 4,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, dernier paragraphe). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-phare-eckmuhl-une-date-erronee-sur-la-carte-postale",
+    "place": "phare-eckmuhl",
+    "type": "anecdote",
+    "title": "Une date erronée sur la carte postale",
+    "item": {
+      "title": "Une date erronée sur la carte postale",
+      "text": "Une ancienne carte postale du lieu du naufrage, conservée par Dastum, porte la légende « Catastrophe du 25 mai 1925, à cet endroit 27 marins furent noyés ». La date est fausse : le drame a bien eu lieu le 23 mai, comme le rappellent la chronique de l'époque et la commune.",
+      "note": 3,
+      "theme": "insolite"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 3 sous le seuil ; affirme que le 25 mai est faux alors que la date est un point à trancher (le livre hpb p. 178 donne aussi le 25). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-phare-eckmuhl-tour-tan-sant-per-le-phare-de",
+    "place": "phare-eckmuhl",
+    "type": "anecdote",
+    "title": "Tour-tan Sant Pêr, le phare de Saint-Pierre",
+    "item": {
+      "title": "Tour-tan Sant Pêr, le phare de Saint-Pierre",
+      "text": "En breton, le phare d'Eckmühl s'appelle Tour-tan Sant Pêr, « le phare de Saint-Pierre » (traduit du breton par l'Office public de la langue bretonne) : tour-tan, le mot breton pour « phare », est formé de tour et de tan, « feu ». Le nom vient de la tour de la chapelle Saint-Pierre, aménagée autrefois avec des feux, que le grand phare a remplacée. On l'appelle parfois Tour-tan bras Sant Pêr, « le grand phare », et son prédécesseur Tour-tan bihan, « le petit ».",
+      "note": 5,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, nouveau paragraphe sur le nom breton). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-phare-eckmuhl-un-marechal-en-bronze",
+    "place": "phare-eckmuhl",
+    "type": "anecdote",
+    "title": "Un maréchal en bronze",
+    "item": {
+      "title": "Un maréchal en bronze",
+      "text": "L'Inventaire du patrimoine signale, dans la tour, une sculpture en bronze du maréchal Davout. En haut, la lanterne de quatre mètres de diamètre est décorée de feuilles d'acanthe et de lions. Le boîtier de la sirène de 1897, signé Sautter-Harlé, est toujours là.",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section palais : sculpture de Davout, décor de la lanterne, sirène Sautter-Harlé). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-phare-eckmuhl-un-chantier-moins-exemplaire-qu-annonce",
+    "place": "phare-eckmuhl",
+    "type": "anecdote",
+    "title": "Un chantier moins exemplaire qu'annoncé",
+    "item": {
+      "title": "Un chantier moins exemplaire qu'annoncé",
+      "text": "L'inauguration était prévue en septembre 1895. Elle n'a eu lieu que deux ans plus tard. Selon l'Inventaire, les pierres arrivaient mal de la rade de Brest et leur prix montait, les équipes de maçons manquaient de bras, et certaines plaques d'opaline étaient de qualité douteuse. L'entrepreneur parisien Vabre a multiplié les réclamations, et l'administration a fini par solder les comptes à l'amiable.",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section legs, nouveau dernier paragraphe). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-phare-eckmuhl-le-charbon-du-phare-en-detresse",
+    "place": "phare-eckmuhl",
+    "type": "anecdote",
+    "title": "Le charbon du phare en détresse",
+    "item": {
+      "title": "Le charbon du phare en détresse",
+      "text": "Fin avril 1919, par vent d'ouest et mer démontée, le sloop « Étoile du matin », qui apporte du charbon pour le phare d'Eckmühl, doit être secouru près du Guilvinec.",
+      "note": 2,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section palais, paragraphe sur le charbon). Sources : celles de la fiche.",
+    "score": 2
+  },
+  {
+    "id": "eq-phare-eckmuhl-trois-secondes-dans-la-brume",
+    "place": "phare-eckmuhl",
+    "type": "anecdote",
+    "title": "Trois secondes dans la brume",
+    "item": {
+      "title": "Trois secondes dans la brume",
+      "text": "À partir du 1er décembre 1933, par temps de brume, la sirène du phare d'Eckmühl lance un son de trois secondes toutes les minutes.",
+      "note": 3,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section palais, paragraphe sur la sirène). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-pointe-de-la-torche-une-torche-qui-n-en-est-pas",
+    "place": "pointe-de-la-torche",
+    "type": "anecdote",
+    "title": "Une torche qui n'en est pas une",
+    "item": {
+      "title": "Une torche qui n'en est pas une",
+      "text": "Le nom breton Beg an Dorchenn n'a rien à voir avec une torche. Torchenn désigne un coussin ou un siège : l'abbé Abgrall y voyait le dos arrondi d'un « coussin colossal ». Les cartographes l'ont traduit, à tort, par « pointe de la Torche ».",
+      "note": 7,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « Torche, coussin ou butte ? ». Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-pointe-de-la-torche-torche-defendu-en-1951",
+    "place": "pointe-de-la-torche",
+    "type": "anecdote",
+    "title": "« Torche » défendu en 1951",
+    "item": {
+      "title": "« Torche » défendu en 1951",
+      "text": "En 1951, dans les Annales de Bretagne, H.-F. Buffet conteste l'idée d'un contresens. En breton, torchenn désignait le petit coussin que les femmes posaient sur leur tête pour porter les paniers, ou le sac de paille qui servait de selle. Selon lui, « torche » avait exactement le même sens dans les patois français de l'Ouest, et le dictionnaire de Littré donne ce sens en premier, avant celui de flambeau. Il proposait donc de garder le nom français.",
+      "note": 4,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « Torche, coussin ou butte ? ». Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-pointe-de-la-torche-ar-gogell-vras-la-grande-butte",
+    "place": "pointe-de-la-torche",
+    "type": "anecdote",
+    "title": "Ar Gogell Vras, la grande butte",
+    "item": {
+      "title": "Ar Gogell Vras, la grande butte",
+      "text": "Pour l'Office public de la langue bretonne, l'origine de Beg an Dorchenn reste incertaine. Torchenn peut venir du français « torche », au sens de coussin ou bouchon de paille, ou de flambeau ; en pays bigouden, « un dorchenn » peut aussi désigner un banc. Piste jugée plausible : un cousin de torgenn, « tertre, éminence ». Les gens de Saint-Guénolé, eux, appellent la pointe Ar Gogell Vras, un nom qui évoque une butte (« la grande butte », traduit du breton par GuideMe).",
+      "note": 4,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « Torche, coussin ou butte ? ». Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-pointe-de-la-torche-des-os-sauves-par-le-sable",
+    "place": "pointe-de-la-torche",
+    "type": "anecdote",
+    "title": "Des os sauvés par le sable",
+    "item": {
+      "title": "Des os sauvés par le sable",
+      "text": "En Bretagne, les sols acides dissolvent presque toujours les squelettes. Ici, les ossements reposaient dans du sable calcaire, qui les a conservés : une chance rare, qui a permis de les dater au carbone 14.",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « Du fil d'or et des os intacts ». Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-pointe-de-la-torche-de-l-or-dans-le-dolmen",
+    "place": "pointe-de-la-torche",
+    "type": "anecdote",
+    "title": "De l'or dans le dolmen",
+    "item": {
+      "title": "De l'or dans le dolmen",
+      "text": "Lors des fouilles de 1946, le couloir et la chambre centrale du dolmen ont livré des éclats de silex, des poteries et du fil d'or ; la chambre nord, un beau couteau de silex.",
+      "note": 6,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « Du fil d'or et des os intacts ». Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-pointe-de-la-torche-un-cimetiere-en-deux-temps",
+    "place": "pointe-de-la-torche",
+    "type": "anecdote",
+    "title": "Un cimetière en deux temps",
+    "item": {
+      "title": "Un cimetière en deux temps",
+      "text": "À l'est du tumulus, deux squelettes étaient enterrés sans tombe ni offrande. Pierre-Roland Giot a proposé une explication : les morts auraient d'abord été inhumés là, puis, une fois décharnés, transportés dans l'allée couverte, qui servait d'ossuaire.",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « Du fil d'or et des os intacts ». Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-pointe-de-la-torche-un-poste-de-garde-sur-la-tombe",
+    "place": "pointe-de-la-torche",
+    "type": "anecdote",
+    "title": "Un poste de garde sur la tombe",
+    "item": {
+      "title": "Un poste de garde sur la tombe",
+      "text": "Quand Paul du Châtellier explore le tumulus vers 1881, la construction d'un poste de garde-côtes l'a déjà fortement entamé. Au sommet, il ne trouve plus que des galeries violées, couvertes d'une seule dalle.",
+      "note": 3,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section Le tumulus). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-pointe-de-la-torche-la-torche-en-1893",
+    "place": "pointe-de-la-torche",
+    "type": "anecdote",
+    "title": "La Torche en 1893",
+    "item": {
+      "title": "La Torche en 1893",
+      "text": "En 1893, un certain M. Imbert décrit la pointe à la Société d'anthropologie de Paris. Le promontoire mesure 250 mètres sur 150. La mer y est si agitée qu'on ne peut pas y aborder en bateau, même à marée basse et par temps calme. Au sommet, il voit les restes d'un petit poste de douaniers, des pierres qui ressemblent à deux dolmens sans leurs dalles, et des trous d'extraction de pierre. Les habitants des environs exploitent aussi le sable, sans doute pour faire du mortier.",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section Le tumulus). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-pointe-de-la-torche-le-roi-d-hawai-a-plomeur",
+    "place": "pointe-de-la-torche",
+    "type": "anecdote",
+    "title": "Le roi d'Hawaï à Plomeur",
+    "item": {
+      "title": "Le roi d'Hawaï à Plomeur",
+      "text": "En 1986, l'Hawaïen Robby Naish, champion du monde en titre, gagne deux des trois épreuves de la coupe du monde de funboard à la Torche. Ce printemps-là, la petite pointe bigoudène fait le tour des écrans de télévision.",
+      "note": 3,
+      "theme": "personnages"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 3, doublon du récit (section La glisse, qui raconte déjà la victoire de Robby Naish en 1986). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-pointe-de-la-torche-la-dune-qui-rendait-ses-dechets",
+    "place": "pointe-de-la-torche",
+    "type": "anecdote",
+    "title": "La dune qui rendait ses déchets",
+    "item": {
+      "title": "La dune qui rendait ses déchets",
+      "text": "Entre 1967 et 1980, une décharge communale non autorisée a été exploitée dans la dune de la Torche. Avec l'érosion, les vieux déchets ont refait surface : le site a été inscrit au plan national de résorption des décharges littorales, et un marché de travaux a été signé en juillet 2023.",
+      "note": 5,
+      "theme": "insolite"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section La baie d'Audierne). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-pointe-de-la-torche-la-maree-noire-de-1967",
+    "place": "pointe-de-la-torche",
+    "type": "anecdote",
+    "title": "La marée noire de 1967",
+    "item": {
+      "title": "La marée noire de 1967",
+      "text": "Le 18 mars 1967, le pétrolier « Torrey Canyon » s'échoue sur les côtes des Cornouailles anglaises. Huit chalutiers de Saint-Guénolé partent répandre de la sciure sur les nappes au large de Penmarc'h. En mai, la pointe de la Torche est touchée à son tour par la pollution.",
+      "note": 5,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section La baie d'Audierne). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-pointe-de-la-torche-le-trois-mats-charge-d-orge",
+    "place": "pointe-de-la-torche",
+    "type": "anecdote",
+    "title": "Le trois-mâts chargé d'orge",
+    "item": {
+      "title": "Le trois-mâts chargé d'orge",
+      "text": "Le 2 décembre 1867, le trois-mâts « Georges », chargé d'orge, se brise sur la Torche. Huit hommes meurent, trois sont sauvés. Le 11 novembre 1874, c'est le « Anne et Marie », de Kérity, qui sombre dans les parages de la pointe : six morts, parmi lesquels deux frères et un mousse de 16 ans.",
+      "note": 5,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « Trente marins en sept ans ». Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-pointe-de-la-torche-seize-marins-en-une-nuit",
+    "place": "pointe-de-la-torche",
+    "type": "anecdote",
+    "title": "Seize marins en une nuit",
+    "item": {
+      "title": "Seize marins en une nuit",
+      "text": "Dans la nuit du 15 au 16 mars 1871, un coup de vent jette deux chaloupes à la côte, à la Torche : la « Marie-Jeannie » et le « Pierre », de Kérity. Chacune perd huit hommes. Le patron du « Pierre », Jean-Marie Jégou, était aussi pilote.",
+      "note": 6,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « Trente marins en sept ans ». Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-pointe-de-la-torche-le-charbonnier-qui-voulait-s-echouer",
+    "place": "pointe-de-la-torche",
+    "type": "anecdote",
+    "title": "Le charbonnier qui voulait s'échouer",
+    "item": {
+      "title": "Le charbonnier qui voulait s'échouer",
+      "text": "Le 3 décembre 1918, le « PLM 9 », un charbonnier de 3 150 tonneaux parti de Saint-Nazaire, s'échoue dans la brume devant Le Guilvinec. Il se remet à flot, mais ses avaries sont graves : son capitaine décide d'aller l'échouer dans l'anse de la Torche. La mer ne le permet pas. À 2 h 30 du matin, l'équipage quitte le navire dans les canots, assisté par le canot de sauvetage Maman Poydenot. Tous sont sauvés. Au lever du jour, le charbonnier a coulé.",
+      "note": 5,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 5 sous le seuil (tout l'équipage sauvé, peu de lien au lieu) ; le fait reste dans la frise (1918). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-pointe-de-la-torche-moteur-a-la-torche",
+    "place": "pointe-de-la-torche",
+    "type": "anecdote",
+    "title": "Moteur ! à la Torche",
+    "item": {
+      "title": "Moteur ! à la Torche",
+      "text": "Le 23 juillet 1958, les derniers plans du film « Les Naufrageurs », de Charles Brabant, avec Henri Vidal, Dany Carrel et Charles Vanel, sont tournés à la Torche. Dix ans plus tard, en octobre 1968, Jean-Gabriel Albicocco, le réalisateur du « Grand Meaulnes », y commence le tournage d'un sketch intitulé « Emmanuelle », pour le film « Faire l'amour : de la pilule à l'ordinateur ».",
+      "note": 5,
+      "theme": "insolite"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 5 sous le seuil (simple lieu de tournage) ; le tournage des « Naufrageurs » reste dans la frise (1958). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-pointe-de-la-torche-phrase-du-recit-section-la-baie-d",
+    "place": "pointe-de-la-torche",
+    "type": "anecdote",
+    "title": "Phrase du récit (section La baie d'Audierne)",
+    "item": {
+      "title": "Phrase du récit (section La baie d'Audierne)",
+      "text": "Pendant plus de quarante ans, au printemps, des champs de tulipes ont coloré la palud, jusqu'à la fermeture de l'exploitation en 2026.",
+      "note": null,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : phrase coupée : doublon de l'anecdote « La fin des tulipes de la Torche », qui donne les dates précises (années 1960, 1967, 1980, liquidation du 17 novembre 2026). Sources : celles de la fiche.",
+    "score": null
+  },
+  {
+    "id": "eq-pointe-de-la-torche-phrase-du-recit-section-bunkers-et-memoire",
+    "place": "pointe-de-la-torche",
+    "type": "anecdote",
+    "title": "Phrase du récit (section Bunkers et mémoire de la guerre)",
+    "item": {
+      "title": "Phrase du récit (section Bunkers et mémoire de la guerre)",
+      "text": "Déplacée à plusieurs reprises à cause de l'érosion de la dune, elle a fait l'objet d'une première réhabilitation en 2022.",
+      "note": null,
+      "theme": "guerres"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : phrase coupée : doublon de l'anecdote « La stèle qui recule devant la mer », qui donne les mêmes faits (déplacements, 300 m en 2002, réhabilitation 2022). Sources : celles de la fiche.",
+    "score": null
+  },
+  {
+    "id": "eq-rochers-saint-guenole-un-prefet-deja-remplace",
+    "place": "rochers-saint-guenole",
+    "type": "anecdote",
+    "title": "Un préfet déjà remplacé",
+    "item": {
+      "title": "Un préfet déjà remplacé",
+      "text": "On parle toujours du « rocher du Préfet », mais en octobre 1870 Gustave Levainville n'était plus en poste : il avait été remplacé à la chute de l'Empire, le 6 septembre. Il est mis à la retraite l'année suivante.",
+      "note": 3,
+      "theme": "personnages"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section drame, 1er paragraphe : remplacé le 6 septembre, retraite l'année suivante). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-rochers-saint-guenole-la-croix-et-le-panneau",
+    "place": "rochers-saint-guenole",
+    "type": "anecdote",
+    "title": "La croix et le panneau",
+    "item": {
+      "title": "La croix et le panneau",
+      "text": "Cherche la petite croix de fer scellée au sommet d'un rocher : elle marque l'endroit d'où la famille a été emportée. Le panneau posé à proximité raconte l'histoire et sert d'avertissement. Dès 1923, un garde-fou avait été installé pour dissuader les curieux d'approcher.",
+      "note": 3,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section drame, paragraphe de la croix : emplacement de la croix, panneau, garde-fou de 1923). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-rochers-saint-guenole-le-rocher-des-cartes-postales",
+    "place": "rochers-saint-guenole",
+    "type": "anecdote",
+    "title": "Le rocher des cartes postales",
+    "item": {
+      "title": "Le rocher des cartes postales",
+      "text": "Au début du XXe siècle, les éditeurs de cartes postales vendent le « Rocher des Victimes » comme une curiosité. Le drame est devenu une attraction, et a contribué à faire connaître Saint-Guénolé.",
+      "note": 5,
+      "theme": "insolite"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « Un rocher aux mille noms ». Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-rochers-saint-guenole-un-rocher-aux-mille-noms",
+    "place": "rochers-saint-guenole",
+    "type": "anecdote",
+    "title": "Un rocher aux mille noms",
+    "item": {
+      "title": "Un rocher aux mille noms",
+      "text": "Avant de devenir le « Rocher du Préfet », la roche du drame s'appelait Tal ifern vras. Ensuite, chacun l'a rebaptisée à sa façon : « Rocher des Cinq-Victimes » en 1892, « Rocher de la catastrophe » en 1902, et sur les cartes postales « Rocher de la croix », « La pierre tragique » ou « Le gouffre ». Le nom de « Rocher du préfet » est celui de la tradition orale.",
+      "note": 5,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : réécrite et fusionnée avec « Le rocher des cartes postales » (nouvelle version notée 6). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-rochers-saint-guenole-un-village-ne-vers-1880",
+    "place": "rochers-saint-guenole",
+    "type": "anecdote",
+    "title": "Un village né vers 1880",
+    "item": {
+      "title": "Un village né vers 1880",
+      "text": "Le bourg de Saint-Guénolé tel qu'on le voit aujourd'hui est récent : en 1894, l'écrivain Puig de Ritalongi note que la bourgade ne date que d'environ 1880.",
+      "note": 4,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, nouveau paragraphe sur le village). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-rochers-saint-guenole-le-dernier-abri-du-marin",
+    "place": "rochers-saint-guenole",
+    "type": "anecdote",
+    "title": "Le dernier Abri du marin",
+    "item": {
+      "title": "Le dernier Abri du marin",
+      "text": "C'est à Saint-Guénolé qu'a été construit, en 1952, le dernier des Abris du marin, ces maisons créées par Jacques de Thézac pour accueillir les pêcheurs. Le premier avait ouvert au Guilvinec en 1900.",
+      "note": 6,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, paragraphe sur le village). Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-rochers-saint-guenole-un-bloc-deplace-par-la-tempete",
+    "place": "rochers-saint-guenole",
+    "type": "anecdote",
+    "title": "Un bloc déplacé par la tempête",
+    "item": {
+      "title": "Un bloc déplacé par la tempête",
+      "text": "La chronique de 1874 note qu'une énorme roche de Tal ifern a été déplacée par l'une des nombreuses tempêtes de l'année.",
+      "note": 4,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section tempêtes, 1er paragraphe). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-rochers-saint-guenole-d-autres-victimes-apres-1870",
+    "place": "rochers-saint-guenole",
+    "type": "anecdote",
+    "title": "D'autres victimes après 1870",
+    "item": {
+      "title": "D'autres victimes après 1870",
+      "text": "Le drame du préfet n'est pas le dernier. Le 20 avril 1875, deux femmes de la Torche, Catherine Mévellec et Marie Cariou, sont emportées alors qu'elles ramassent des moules près du rocher. Le 22 avril 1913, au lendemain d'un mariage à Pont-l'Abbé, quatre invités de la noce sont balayés par une lame : Marie Anne Gourmelen, 18 ans, ne survit pas. Le 28 février 1922, c'est un excursionniste de Carhaix, âgé de 32 ans.",
+      "note": 5,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section drame, nouveau dernier paragraphe). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-rochers-saint-guenole-sauve-par-une-inconnue",
+    "place": "rochers-saint-guenole",
+    "type": "anecdote",
+    "title": "Sauvé par une inconnue",
+    "item": {
+      "title": "Sauvé par une inconnue",
+      "text": "Le 18 mars 1934, malgré les rafales, un jeune touriste descend sur les rochers rendus glissants par les embruns, près du rocher du Préfet. Il est sauvé de justesse par une jeune femme qui assistait à la scène. L'avertissement vaut toujours : le 5 septembre 1967, une jeune fille est encore emportée par une lame au trou de l'Enfer.",
+      "note": 5,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section drame, nouveau dernier paragraphe). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-rochers-saint-guenole-sant-wennole-le-saint-aux-syllabes-avalees",
+    "place": "rochers-saint-guenole",
+    "type": "anecdote",
+    "title": "Sant Wennole, le saint aux syllabes avalées",
+    "item": {
+      "title": "Sant Wennole, le saint aux syllabes avalées",
+      "text": "En breton, Saint-Guénolé se dit Sant Wennole : après sant, « saint », le g de Gwennole s'adoucit en w. Lors de son enquête auprès des bretonnants de Penmarc'h, l'Office public de la langue bretonne a noté que les anciens appuient si fort sur l'avant-dernière syllabe que les autres deviennent presque inaudibles. La pointe, elle, s'appelle Beg Sant Wennole.",
+      "note": 5,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, nouveau paragraphe sur le nom). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-rochers-saint-guenole-une-complainte-du-moyen-age",
+    "place": "rochers-saint-guenole",
+    "type": "anecdote",
+    "title": "Une complainte du Moyen Âge",
+    "item": {
+      "title": "Une complainte du Moyen Âge",
+      "text": "Au bout du plateau rocheux de la Joie, un grand rocher porte le nom d'Enes Dreo, « l'île de Dréo ». Dréo est un nom très ancien à Penmarc'h : la complainte bretonne Gwerz Penmarc'h, que l'ethnologue Donatien Laurent date du XIVe ou du XVe siècle, fait l'éloge d'un Dreo.",
+      "note": 5,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 5 sous le seuil, ne colle pas au propos du récit. Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-rochers-saint-guenole-la-mer-dans-les-rues-en-1958",
+    "place": "rochers-saint-guenole",
+    "type": "anecdote",
+    "title": "La mer dans les rues, en 1958",
+    "item": {
+      "title": "La mer dans les rues, en 1958",
+      "text": "Le 14 décembre 1958, après une journée de vent de suroît, avec des rafales de 80 à 100 km/h, la mer commence à déferler dans les rues de Saint-Guénolé vers 5 h 30 du matin, de la coopérative jusqu'à l'Abri du marin. Quand elle se retire, le quartier du port n'est plus qu'un grand bourbier. Les bateaux, eux, n'ont pas souffert.",
+      "note": 5,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section tempêtes, nouveau paragraphe). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-rochers-saint-guenole-une-corniche-jusqu-au-prefet",
+    "place": "rochers-saint-guenole",
+    "type": "anecdote",
+    "title": "Une corniche jusqu'au Préfet",
+    "item": {
+      "title": "Une corniche jusqu'au Préfet",
+      "text": "La corniche entre le port et le rocher du Préfet date de la fin des années 1960. En 1967, l'État accepte de subventionner une voie à l'arrière du mur de défense, et les travaux s'achèvent en janvier 1968. En octobre 1970, la chronique locale note le centenaire du drame de la famille Levainville, photo de la croix du rocher à l'appui.",
+      "note": 4,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (corniche 1967-1968 : section tempêtes ; centenaire de 1970 : section drame). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-usine-a-galets-treguennec-le-train-qui-deraille",
+    "place": "usine-a-galets-treguennec",
+    "type": "anecdote",
+    "title": "Le train qui déraille",
+    "item": {
+      "title": "Le train qui déraille",
+      "text": "Faute d'entretien, la voie ferrée se dégrade vite après la guerre : l'herbe pousse entre les rails. Le 28 février 1947, un train de gravier déraille à un kilomètre de Pen Enez ; le 6 mars, c'est la locomotive du chantier qui sort des rails.",
+      "note": 5,
+      "theme": "insolite"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section après-guerre). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-usine-a-galets-treguennec-comme-une-piste-d-atterrissage",
+    "place": "usine-a-galets-treguennec",
+    "type": "anecdote",
+    "title": "Comme une piste d'atterrissage",
+    "item": {
+      "title": "Comme une piste d'atterrissage",
+      "text": "Vu du ciel, le long mur de béton et l'ancienne plateforme de l'usine font penser à une piste d'atterrissage perdue au milieu des dunes.",
+      "note": 3,
+      "theme": "insolite"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 3 sous le seuil (simple ressemblance). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-usine-a-galets-treguennec-une-breche-creusee-expres",
+    "place": "usine-a-galets-treguennec",
+    "type": "anecdote",
+    "title": "Une brèche creusée exprès",
+    "item": {
+      "title": "Une brèche creusée exprès",
+      "text": "Jusque dans les années 1990, l'étang de Trunvel se vidait dans la mer par une brèche naturelle, et les truites de mer y remontaient. En septembre 2007, dans le cadre d'un programme européen pour le phragmite aquatique, Bretagne Vivante rouvre une brèche dans le cordon pour faire baisser le niveau de l'eau et rajeunir la roselière.",
+      "note": 6,
+      "theme": "insolite"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section Trunvel). Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-usine-a-galets-treguennec-10-000-oiseaux-par-ete",
+    "place": "usine-a-galets-treguennec",
+    "type": "anecdote",
+    "title": "10 000 oiseaux par été",
+    "item": {
+      "title": "10 000 oiseaux par été",
+      "text": "La station de baguage de Trunvel capture environ 10 000 oiseaux chaque année, de juillet à octobre. Mené avec le Muséum national d'histoire naturelle, ce suivi au long cours est d'importance nationale.",
+      "note": 6,
+      "theme": "insolite"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section Trunvel), doublon partiel du record. Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-usine-a-galets-treguennec-une-dune-interdite-aux-carriers-des-1934",
+    "place": "usine-a-galets-treguennec",
+    "type": "anecdote",
+    "title": "Une dune interdite aux carriers dès 1934",
+    "item": {
+      "title": "Une dune interdite aux carriers dès 1934",
+      "text": "Bien avant la guerre, la fragilité du cordon était connue : un arrêté préfectoral de mars 1934 interdisait déjà toute extraction sur la côte de Plovan, juste au nord.",
+      "note": 4,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section L'essentiel). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-usine-a-galets-treguennec-une-mine-sur-la-plage",
+    "place": "usine-a-galets-treguennec",
+    "type": "anecdote",
+    "title": "Une mine sur la plage",
+    "item": {
+      "title": "Une mine sur la plage",
+      "text": "Le 3 décembre 1920, une mine sous-marine s'échoue à Tréguennec et explose. On entend la détonation à plusieurs kilomètres, mais elle ne fait pas de dégâts.",
+      "note": 4,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 4 sous le seuil, sans suite ni trace sur place. Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-usine-a-galets-treguennec-deux-kilometres-de-dune-effondres-des-1948",
+    "place": "usine-a-galets-treguennec",
+    "type": "anecdote",
+    "title": "Deux kilomètres de dune effondrés dès 1948",
+    "item": {
+      "title": "Deux kilomètres de dune effondrés dès 1948",
+      "text": "Le mois même de la fermeture du site, en février 1948, les grandes marées font s'effondrer le cordon dunaire sur deux kilomètres, entre Prat ar C'hastel et Trunvel. En 1949, l'État vend les installations à une société privée, qui s'en sert pour traiter les pierres d'une carrière voisine. En 1950, on construit l'aqueduc de l'étang de Trunvel.",
+      "note": 4,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section après-guerre) ; seule la phrase « En 1950, on construit l'aqueduc de l'étang de Trunvel » n'est pas reprise (détail mineur, à garder en réserve). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-usine-a-galets-treguennec-prad-ar-c-hastell-la-prairie-du",
+    "place": "usine-a-galets-treguennec",
+    "type": "anecdote",
+    "title": "Prad ar C'hastell, la prairie du château",
+    "item": {
+      "title": "Prad ar C'hastell, la prairie du château",
+      "text": "Le lieu-dit de l'usine s'écrit en breton Prad ar C'hastell (Prat ar Hastel sur les panneaux) : « la prairie du château » (traduit du breton par l'Office public de la langue bretonne). Mais quel château, au milieu des marais ? L'Office s'interroge : peut-être un souvenir des anciens habitants dont on a retrouvé le cimetière préhistorique tout proche. Certains anciens de Tréguennec pensent plutôt au manoir de Kergifineg, dont les maîtres possédaient ces terres.",
+      "note": 5,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 5 sous le seuil (étymologie incertaine, deux hypothèses), non intégrée pour ne pas alourdir le récit. Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-usine-a-galets-treguennec-la-coupure-du-cordon",
+    "place": "usine-a-galets-treguennec",
+    "type": "anecdote",
+    "title": "La coupure du cordon",
+    "item": {
+      "title": "La coupure du cordon",
+      "text": "L'Office public de la langue bretonne écrit le nom du cordon An Erv Vili : erv, « cordon », et bili, « galets ». Les anciens parlaient aussi du Troc'h an Erv Vili, « la coupure dans le cordon de galets » : le débouché de l'étang de Trunvel (Loc'h Treñvel) sur la plage, une brèche qu'on nettoyait régulièrement pour assécher l'étang. On l'appelait encore Rog al Loc'h, « la déchirure de l'étang ».",
+      "note": 5,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section Trunvel) pour erv/bili (déjà dans L'essentiel) et Troc'h an Erv Vili ; non repris : Loc'h Treñvel et Rog al Loc'h (« la déchirure de l'étang »), pour garder un seul mot breton par paragraphe. Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-usine-a-galets-treguennec-des-fresques-sur-le-beton",
+    "place": "usine-a-galets-treguennec",
+    "type": "anecdote",
+    "title": "Des fresques sur le béton",
+    "item": {
+      "title": "Des fresques sur le béton",
+      "text": "Aujourd'hui, les murs du concasseur portent deux fresques signées de l'artiste Héol, au milieu de graffitis « plus ou moins réussis », note la mairie. Et pour les plus anciens du pays, l'usine reste simplement « le chantier ».",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section L'essentiel). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-usine-a-galets-treguennec-le-tren-bili-le-train-des-galets",
+    "place": "usine-a-galets-treguennec",
+    "type": "anecdote",
+    "title": "Le « treñ bili », le train des galets",
+    "item": {
+      "title": "Le « treñ bili », le train des galets",
+      "text": "La chronique de Saint-Guénolé appelle la voie ferrée du chantier le « treñ bili », le train des galets (treñ, « train », et bili, « galets », en breton). Selon elle, la ligne entre le chantier de Tréguennec et Pont-l'Abbé est mise en service le 1er juin 1942.",
+      "note": 4,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section Le chantier). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-usine-a-galets-treguennec-le-cordon-pille-malgre-l-interdiction",
+    "place": "usine-a-galets-treguennec",
+    "type": "anecdote",
+    "title": "Le cordon pillé malgré l'interdiction",
+    "item": {
+      "title": "Le cordon pillé malgré l'interdiction",
+      "text": "En 1956, la carrière communale voisine reprend du service : son exploitant n'a le droit de concasser qu'un reste de 8 000 m³ et de ramasser quelques galets à l'arrière de la dune. Malgré les interdictions répétées de l'administration, les ouvriers s'attaquent directement au cordon et en prélèvent environ 4 000 m³.",
+      "note": 6,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section après-guerre). Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-usine-a-galets-treguennec-sept-norvegiens-tires-de-la-plage",
+    "place": "usine-a-galets-treguennec",
+    "type": "anecdote",
+    "title": "Sept Norvégiens tirés de la plage",
+    "item": {
+      "title": "Sept Norvégiens tirés de la plage",
+      "text": "Le 4 décembre 1876, vers 11 heures, le brick-goélette « Henry », d'Arendal en Norvège, s'échoue sur la plage de Tréguennec, à 150 mètres du rivage. Sous la pluie et devant de nombreux témoins, Quéguiner, douanier à Kérity, lance une amarre avec un canon et installe un va-et-vient. Les sept marins sont sauvés, et la cargaison de liège et d'oranges est récupérée.",
+      "note": 7,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « Le va-et-vient des douaniers ». Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-usine-a-galets-treguennec-la-goelette-aux-21-000-morues",
+    "place": "usine-a-galets-treguennec",
+    "type": "anecdote",
+    "title": "La goélette aux 21 000 morues",
+    "item": {
+      "title": "La goélette aux 21 000 morues",
+      "text": "Le 19 octobre 1901, la goélette « René », de Saint-Malo, qui rentrait des bancs de Terre-Neuve avec 21 000 morues, s'échoue sur la côte de Tréguennec. Huit hommes se noient. Treize survivent : dix sont sauvés par les douaniers de Plovan grâce à un va-et-vient, une corde tendue entre la grève et le navire, et trois sont recueillis dans la mâture.",
+      "note": 6,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « Le va-et-vient des douaniers ». Sources : celles de la fiche.",
+    "score": 6
   }
 ];

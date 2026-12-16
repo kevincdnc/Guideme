@@ -59,7 +59,11 @@ export default {
       title: "L'essentiel",
       paragraphs: [
         "Sur la pointe de Saint-Pierre, à Penmarc'h, au sud-ouest du pays bigouden, le phare d'Eckmühl veille sur l'une des côtes les plus dangereuses de France, hérissée de récifs. Haut de plus de 60 mètres, c'est le plus grand des trois phares du site, à côté de la « Vieille tour » du XVe siècle et de l'ancien phare de 1835.",
-        "Inauguré le 17 octobre 1897, il est entièrement bâti en granit de Kersanton. Une première inscription aux monuments historiques, en 2005, a été annulée ; il est classé par arrêté du 23 mai 2011, avec l'ancien phare de Penmarc'h. Ouvert à la visite, c'est la première attraction payante du pays bigouden, avec près de 55 000 entrées en 2009.",
+        "En breton, le phare d'Eckmühl s'appelle Tour-tan Sant Pêr, « le phare de Saint-Pierre » (traduit du breton par l'Office public de la langue bretonne) : tour-tan, le mot breton pour « phare », est formé de tour et de tan, « feu ». Le nom vient de la tour de la chapelle Saint-Pierre, aménagée autrefois avec des feux, que le grand phare a remplacée. On l'appelle parfois Tour-tan bras Sant Pêr, « le grand phare », et son prédécesseur Tour-tan bihan, « le petit ».",
+        "La pointe reste exposée à la mer. Dans la nuit du 8 au 9 janvier 1924, une tempête et un raz de marée ravagent Penmarc'h. La presse parisienne décrit les champs entre Penmarc'h, Saint-Pierre et Saint-Guénolé changés en lac, et note que « la route entre l'ancien et le nouveau phare est défoncée ».",
+        "Inauguré le 17 octobre 1897, il est entièrement bâti en granit de Kersanton. Une première inscription aux monuments historiques, en 2005, a été annulée. Il est classé par arrêté du 23 mai 2011, avec l'ancien phare de Penmarc'h.",
+        "Le phare attire les visiteurs depuis longtemps. Dès la fin du XIXe siècle, les touristes arrivés en train à Quimper font le voyage jusqu'à la pointe : à Penmarc'h, il faut visiter le phare d'Eckmühl et les rochers de Saint-Guénolé, rendus célèbres par le drame de 1870. Aujourd'hui, selon les entrées payantes, c'est la première attraction touristique du pays bigouden et la sixième du Finistère, avec près de 55 000 entrées en 2009. La visite mène, par 307 marches, jusqu'à la lanterne.",
+        "Au pied de la tour, une fresque monumentale a été peinte en 1997 sur les murs de l'enceinte. Son histoire est racontée dans l'un des courts métrages « Penmarc'h, d'hier et d'aujourd'hui » proposés par la commune.",
       ],
     },
     {
@@ -70,6 +74,7 @@ export default {
         "Le 9 décembre 1892, une nouvelle inattendue arrive : la marquise Adélaïde-Louise d'Eckmühl de Blocqueville lègue 300 000 francs pour construire un phare. Il devra s'appeler « phare d'Eckmühl », en l'honneur de son père, le maréchal Davout, prince d'Eckmühl, du nom de la bataille qu'il mena en Bavière en 1809.",
         "La marquise espère ainsi que « les larmes versées par la fatalité des guerres » soient rachetées par les vies sauvées en mer. Pour respecter ses vœux, les ingénieurs font appel à un architecte parisien, Paul Marbeau, pour la décoration de la tour : une première dans l'histoire moderne des phares.",
         "Les travaux commencent en septembre 1893 et durent quatre ans. Ils coûtent 640 000 francs, plus du double du legs. Le granit, taillé à Brest, arrive par la mer jusqu'au port de Kérity. Le chantier connaît un grave accident : une chaîne d'échafaudage casse, et sept ouvriers font une chute de dix mètres.",
+        "L'inauguration était prévue en septembre 1895. Elle n'a lieu que deux ans plus tard. Selon l'Inventaire, les pierres arrivaient mal de la rade de Brest et leur prix montait, les équipes de maçons manquaient de bras, et certaines plaques d'opaline étaient de qualité douteuse. L'entrepreneur parisien Vabre a multiplié les réclamations, et l'administration a fini par solder les comptes à l'amiable.",
       ],
     },
     {
@@ -77,8 +82,10 @@ export default {
       nav: 'À l\'intérieur',
       title: 'Un palais de lumière',
       paragraphs: [
-        "L'intérieur est d'un luxe rare pour un phare. La cage d'escalier est tapissée de carreaux d'opaline bleutée fabriqués par Saint-Gobain, qui diffusent la lumière et gardent la tour au sec. L'escalier à vis compte 272 marches de granit, et sa rampe pèse plus de deux tonnes et demie de bronze. Au plafond, 22 plaques de marbre bleu turquin rayonnent autour d'une rosace de bronze.",
-        "Tout en haut, la « salle d'honneur » est lambrissée de chêne de France et de Hongrie. Le gardien de quart y avait un lit encastré dans les boiseries. Au-dessus, la lanterne de quatre mètres de diamètre abrite deux optiques jumelles, une première en France, qui tournent sur un bain de 100 kilos de mercure et lancent un éclat toutes les cinq secondes, visible à 25 milles.",
+        "L'intérieur est d'un luxe rare pour un phare. La cage d'escalier est tapissée de carreaux d'opaline bleutée fabriqués par Saint-Gobain, qui diffusent la lumière et gardent la tour au sec. L'escalier à vis compte 272 marches de granit, et sa rampe pèse plus de deux tonnes et demie de bronze. Au plafond, 22 plaques de marbre bleu turquin rayonnent autour d'une rosace de bronze. L'Inventaire du patrimoine signale aussi, dans la tour, une sculpture en bronze du maréchal Davout.",
+        "Tout en haut, la « salle d'honneur » est lambrissée de chêne de France et de Hongrie. Le gardien de quart y avait un lit encastré dans les boiseries. Au-dessus, la lanterne de quatre mètres de diamètre, décorée de feuilles d'acanthe et de lions, abrite deux optiques jumelles, une première en France. Elles tournent sur un bain de 100 kilos de mercure et lancent un éclat toutes les cinq secondes, visible à 25 milles.",
+        "Électrifié dès sa mise en service, le phare fonctionne d'abord grâce à des machines à vapeur qui brûlent 125 tonnes de charbon par an. En 1901, avec le phare du Créac'h, à Ouessant, c'est le phare le plus puissant du monde. Le charbon arrive par bateau : fin avril 1919, par vent d'ouest et mer démontée, le sloop « Étoile du matin », qui en apporte pour le phare, doit être secouru près du Guilvinec.",
+        "Le phare a aussi une voix pour les jours de brume. Le boîtier de sa sirène de 1897, signé Sautter-Harlé, est toujours là. À partir du 1er décembre 1933, par temps de brume, la sirène lance un son de trois secondes toutes les minutes.",
       ],
     },
     {
@@ -87,9 +94,10 @@ export default {
       title: 'Le 23 mai 1925, les sauveteurs de Saint-Pierre',
       paragraphs: [
         "Tout près du phare, la pointe de Saint-Pierre a eu son canot de sauvetage. Penmarc'h a compté trois stations : Kérity en 1868, Saint-Guénolé en 1889 et Saint-Pierre en 1901. Le premier canot de Saint-Pierre, le Papa Poydenot, avait été présenté à l'Exposition universelle de Paris en 1900. Un canot du même type, rebaptisé Papa Poydenot et classé monument historique en 1992, se visite aujourd'hui dans son abri, tout près du phare.",
+        "Le 27 juillet 1913, Saint-Guénolé fête ses sauveteurs. Le journal « Le Matin » y remet officiellement un mémorial, réalisé par la Société des frères Falize. On le pose sur le canot de sauvetage Maman Poydenot, que quatre chevaux tirent par la route de Saint-Guénolé jusqu'au phare d'Eckmühl. Environ 300 personnes suivent le cortège, avec la fanfare du 118e régiment d'infanterie, pendant que trois torpilleurs mouillent dans le port de Kérity.",
         "Le samedi 23 mai 1925, la flottille sort par beau temps. Peu avant midi, une violente tempête de sud se lève. Devant Kervily, deux barques, le Saint-Louis et le Berceau de Saint-Pierre, chavirent. Le sémaphore hisse le pavillon noir et tire deux coups de canon. Les canots de sauvetage de Kérity, le Comte et Comtesse Foucher, et de Saint-Pierre, le Léon Dufour, patron Jean Berrou, sont mis à l'eau vers 13 h 20.",
         "Vers 13 h 50, dans la passe entre le récif de Men-Laou et la tourelle de la Jument, des lames successives renversent le canot de Kérity. À 120 mètres de là, la même lame vide le Léon Dufour de son équipage : sur douze canotiers, quatre seulement sont sauvés. Deux bateaux de pêche, le Gérard Samuel et l'Arche d'Alliance, recueillent dix hommes. Le bilan est terrible : 27 morts, 15 sauveteurs et 12 marins, 23 veuves et 45 orphelins. Le plus jeune avait 18 ans, le plus âgé, un sauveteur en retraite, 68 ans.",
-        "Le 12 juin, la médaille de sauvetage en vermeil est attribuée à titre posthume aux canotiers disparus. Le 15 août, au pardon de Notre-Dame-de-la-Joie, le sous-secrétaire d'État à la Marine décore les sauveteurs devant 3 000 personnes. Cent ans plus tard, le 23 mai 2025, plus de 300 personnes, souvent descendants des victimes, se réunissent à Kérity et à Saint-Pierre : le pavillon noir flotte de nouveau en haut du sémaphore, et une plaque est dévoilée sur l'abri du Papa Poydenot.",
+        "Le 12 juin, la médaille de sauvetage en vermeil est attribuée à titre posthume aux canotiers disparus. Le 15 août, au pardon de Notre-Dame-de-la-Joie, le sous-secrétaire d'État à la Marine décore les sauveteurs devant 3 000 personnes. Le 8 août 1926, jour de la fête des Cormorans, « Le Matin » remet un mémorial aux marins de Penmarc'h : ce sont les sauveteurs survivants du naufrage qui le portent jusqu'à la salle d'honneur du phare. Cent ans plus tard, le 23 mai 2025, plus de 300 personnes, souvent descendants des victimes, se réunissent à Kérity et à Saint-Pierre : le pavillon noir flotte de nouveau en haut du sémaphore, et une plaque est dévoilée sur l'abri du Papa Poydenot.",
       ],
     },
     {
@@ -97,63 +105,31 @@ export default {
       nav: 'Insolite',
       title: 'Anecdotes insolites',
       anecdotes: [
-        { title: "La première attraction du pays bigouden", text: "Selon les entrées payantes, le phare d'Eckmühl est la plus grande attraction touristique du pays bigouden, et la sixième du Finistère, avec près de 55 000 entrées en 2009. La visite mène, par 307 marches, jusqu'à la lanterne.", note: 3, theme: 'vie-autrefois' },
         {
           title: 'Le championnat du monde… de montée de phare',
           text: "Depuis 2007, on court le « Championnat du monde de l'ascension du phare d'Eckmühl » : 290 marches, selon l'office de tourisme, à gravir le plus vite possible jusqu'à la salle de veille. Le record masculin est de 46 secondes 54, établi en 2015.", note: 8, theme: 'insolite', une: true,
         },
         {
-          title: 'Le plus puissant du monde',
-          text: "Électrifié dès sa mise en service, le phare tourne d'abord grâce à des machines à vapeur qui brûlent 125 tonnes de charbon par an. En 1901, avec celui du Créac'h à Ouessant, c'est le phare le plus puissant du monde.", note: 7, theme: 'patrimoine', une: true,
+          title: 'Des gardiens accusés de braconnage',
+          text: "En 1911, des habitants de Saint-Pierre portent plainte contre les gardiens : ils profiteraient des oiseaux migrateurs qui viennent s'écraser contre la lanterne, attirés par la lumière, pour en revendre la viande. Un gardien sera reconnu coupable.", note: 7, theme: 'vie-autrefois', une: true,
         },
+        { title: "Penmarc'h ou l'île Vierge ?", text: "Dans son testament du 2 février 1885, la marquise demande un phare « sur un point dangereux des côtes de France, non miné par la mer », « sur quelque terrain solide, granitique ». Elle veut aussi une plaque de marbre au nom de son père et de son frère. La commission du ministère des Travaux publics hésite entre deux sites, l'île Vierge et Penmarc'h. Penmarc'h obtient la majorité des voix, et la convention avec l'exécuteur testamentaire est signée le 22 décembre 1892.", note: 7, theme: 'personnages', une: true },
+        { title: "Le gardien en duplex avec Paris", text: "À la mi-mars 1950, un gala est donné au théâtre de la Gaîté-Lyrique, à Paris, au profit des familles des marins péris en mer. Pour l'occasion, un duplex téléphonique relie la salle au phare d'Eckmühl : le gardien et plusieurs sauveteurs prennent la parole en direct.", note: 7, theme: 'insolite' },
+        { title: "Des chasseurs trahis par le télégraphe", text: "En août 1913, un vendredi vers 7 heures du matin, deux hommes de Saint-Pierre, Corentin Stéphan et Denis Le Floc'h, déchargent une plate de goémon sur la grève, entre la chapelle de la Joie et le phare. Des touristes qui tirent les oiseaux de mer sur les rochers les blessent à la tête, puis filent en automobile vers Pont-l'Abbé. Les blessés préviennent le sémaphore de Saint-Pierre, qui télégraphie le numéro de la voiture à Pont-l'Abbé. Selon le journal cité par la chronique de Saint-Guénolé, les chasseurs s'y font prendre.", note: 6, theme: 'insolite' },
         {
           title: 'Une inauguration décalée pour la foire',
           text: "L'inauguration était prévue le 7 octobre 1897, cinquième anniversaire de la mort de la marquise. Elle fut repoussée au 17 pour ne pas tomber le même jour que la grande foire annuelle de Pont-l'Abbé.", note: 6, theme: 'insolite',
         },
         {
-          title: 'Des gardiens accusés de braconnage',
-          text: "En 1911, des habitants de Saint-Pierre portent plainte contre les gardiens : ils profiteraient des oiseaux migrateurs qui viennent s'écraser contre la lanterne, attirés par la lumière, pour en revendre la viande. Un gardien sera reconnu coupable.", note: 7, theme: 'insolite',
-        },
-        {
           title: 'Miné, mais épargné',
-          text: "Sous l'Occupation, les soldats allemands s'installent dans le phare en 1940. À la fin de l'été 1943, ils y placent des explosifs. L'optique est mise à l'abri, mais la menace n'est jamais exécutée, et ils partent en juin 1944.", note: 5, theme: 'guerres',
+          text: "Sous l'Occupation, les soldats allemands s'installent dans le phare en 1940. À la fin de l'été 1943, ils y placent des explosifs, et l'optique est mise à l'abri. La menace n'est pas exécutée. Une source date leur départ de juin 1944. Selon la chronique de Saint-Guénolé, ils posent pourtant neuf mines sur le phare entre le 1er et le 4 août 1944. Ils n'ont pas le temps de les faire exploser et font seulement sauter un appareil de radiodétection en cours d'installation dans le vieux phare voisin.", note: 6, theme: 'guerres',
         },
-        {
-          title: 'Un mémorial dans la salle d\'honneur',
-          text: "Le 8 août 1926, jour de la fête des Cormorans, le journal « Le Matin » remet un mémorial aux marins de Penmarc'h. Ce sont les sauveteurs survivants du naufrage du 23 mai 1925 qui le portent jusqu'à la salle d'honneur du phare d'Eckmühl.", note: 5, theme: 'drames-mer',
-        },
-        {
-          title: 'La route des deux phares emportée',
-          text: "Dans la nuit du 8 au 9 janvier 1924, une tempête et un raz de marée ravagent Penmarc'h. La presse parisienne décrit les champs entre Penmarc'h, Saint-Pierre et Saint-Guénolé changés en lac, et note que « la route entre l'ancien et le nouveau phare est défoncée ».", note: 4, theme: 'drames-mer',
-        },
-        {
-          title: 'Le phare et les rochers, l\'excursion obligée',
-          text: "Dès la fin du XIXe siècle, les touristes arrivés en train à Quimper font le voyage jusqu'à la pointe : à Penmarc'h, il faut visiter le phare d'Eckmühl et les rochers de Saint-Guénolé, rendus célèbres par le drame de 1870.", note: 4, theme: 'vie-autrefois',
-        },
-        {
-          title: 'Une fresque au pied de la tour',
-          text: "Lève aussi les yeux sur les murs de l'enceinte : une fresque monumentale y a été peinte en 1997. Son histoire est racontée dans l'un des courts métrages « Penmarc'h, d'hier et d'aujourd'hui » proposés par la commune.", note: 4, theme: 'patrimoine',
-        },
-        {
-          title: 'Une date erronée sur la carte postale',
-          text: "Une ancienne carte postale du lieu du naufrage, conservée par Dastum, porte la légende « Catastrophe du 25 mai 1925, à cet endroit 27 marins furent noyés ». La date est fausse : le drame a bien eu lieu le 23 mai, comme le rappellent la chronique de l'époque et la commune.", note: 3, theme: 'insolite',
-        },
+        { title: 'Un village bavarois mal orthographié', text: "L'Inventaire cite une formule d'époque : grâce au legs d'une Parisienne, « un phare des côtes bretonnes porte le nom, bien que mal orthographié, d'un village du fin fond de la Basse-Bavière ». Le nom vient de la bataille menée par Davout en Bavière en 1809.", note: 6, theme: 'langue' },
+        { title: "Penmarc'h, la tête du cheval", text: "Le nom de Penmarc'h associe penn, « tête, bout, extrémité », et marc'h, « cheval » (traduit du breton par l'Office public de la langue bretonne). Il traduit un nom plus ancien, Kab Kaval, en latin Caput Caballi, qui désignait un territoire bien plus vaste que la commune. Un rocher en mer, une pointe ou toute la péninsule en forme de tête de cheval ? L'Office ne tranche pas, mais note qu'un rocher s'appelle encore Penmarc'h Kozh.", note: 6, theme: 'langue' },
         {
           title: 'Au cinéma et en bande dessinée',
           text: "Son escalier apparaît dans Un long dimanche de fiançailles en 2004. Et son nom a inspiré celui de la capitale imaginaire des bandes dessinées Lanfeust de Troy, où le phare apparaît sur la dernière planche du premier album.", note: 6, theme: 'insolite',
         },
-        { title: "Tour-tan Sant Pêr, le phare de Saint-Pierre", text: "En breton, le phare d'Eckmühl s'appelle Tour-tan Sant Pêr, « le phare de Saint-Pierre » (traduit du breton par l'Office public de la langue bretonne) : tour-tan, le mot breton pour « phare », est formé de tour et de tan, « feu ». Le nom vient de la tour de la chapelle Saint-Pierre, aménagée autrefois avec des feux, que le grand phare a remplacée. On l'appelle parfois Tour-tan bras Sant Pêr, « le grand phare », et son prédécesseur Tour-tan bihan, « le petit ».", note: 5, theme: 'langue' },
-        { title: "Penmarc'h ou l'île Vierge ?", text: "Dans son testament du 2 février 1885, la marquise demande un phare « sur un point dangereux des côtes de France, non miné par la mer », « sur quelque terrain solide, granitique ». Elle veut aussi une plaque de marbre au nom de son père et de son frère. La commission du ministère des Travaux publics hésite entre deux sites, l'île Vierge et Penmarc'h. Penmarc'h obtient la majorité des voix, et la convention avec l'exécuteur testamentaire est signée le 22 décembre 1892.", note: 7, theme: 'personnages', une: true },
-        { title: 'Un maréchal en bronze', text: "L'Inventaire du patrimoine signale, dans la tour, une sculpture en bronze du maréchal Davout. En haut, la lanterne de quatre mètres de diamètre est décorée de feuilles d'acanthe et de lions. Le boîtier de la sirène de 1897, signé Sautter-Harlé, est toujours là.", note: 5, theme: 'patrimoine' },
-        { title: 'Un chantier moins exemplaire qu\'annoncé', text: "L'inauguration était prévue en septembre 1895. Elle n'a eu lieu que deux ans plus tard. Selon l'Inventaire, les pierres arrivaient mal de la rade de Brest et leur prix montait, les équipes de maçons manquaient de bras, et certaines plaques d'opaline étaient de qualité douteuse. L'entrepreneur parisien Vabre a multiplié les réclamations, et l'administration a fini par solder les comptes à l'amiable.", note: 5, theme: 'patrimoine' },
-        { title: 'Un village bavarois mal orthographié', text: "L'Inventaire cite une formule d'époque : grâce au legs d'une Parisienne, « un phare des côtes bretonnes porte le nom, bien que mal orthographié, d'un village du fin fond de la Basse-Bavière ». Le nom vient de la bataille menée par Davout en Bavière en 1809.", note: 6, theme: 'langue' },
-        { title: "Penmarc'h, la tête du cheval", text: "Le nom de Penmarc'h associe penn, « tête, bout, extrémité », et marc'h, « cheval » (traduit du breton par l'Office public de la langue bretonne). Il traduit un nom plus ancien, Kab Kaval, en latin Caput Caballi, qui désignait un territoire bien plus vaste que la commune. Un rocher en mer, une pointe ou toute la péninsule en forme de tête de cheval ? L'Office ne tranche pas, mais note qu'un rocher s'appelle encore Penmarc'h Kozh.", note: 6, theme: 'langue' },
-        { title: "Un mémorial tiré par quatre chevaux", text: "Le 27 juillet 1913, Saint-Guénolé fête ses sauveteurs. Le journal « Le Matin » y remet officiellement un mémorial, réalisé par la Société des frères Falize. On le pose sur le canot de sauvetage Maman Poydenot, que quatre chevaux tirent par la route de Saint-Guénolé jusqu'au phare d'Eckmühl. Environ 300 personnes suivent le cortège, avec la fanfare du 118e régiment d'infanterie, pendant que trois torpilleurs mouillent dans le port de Kérity.", note: 5, theme: 'drames-mer' },
-        { title: "Des chasseurs trahis par le télégraphe", text: "En août 1913, un vendredi vers 7 heures du matin, deux hommes de Saint-Pierre, Corentin Stéphan et Denis Le Floc'h, déchargent une plate de goémon sur la grève, entre la chapelle de la Joie et le phare. Des touristes qui tirent les oiseaux de mer sur les rochers les blessent à la tête, puis filent en automobile vers Pont-l'Abbé. Les blessés préviennent le sémaphore de Saint-Pierre, qui télégraphie le numéro de la voiture à Pont-l'Abbé. Selon le journal cité par la chronique de Saint-Guénolé, les chasseurs s'y font prendre.", note: 6, theme: 'insolite' },
-        { title: "Le charbon du phare en détresse", text: "Fin avril 1919, par vent d'ouest et mer démontée, le sloop « Étoile du matin », qui apporte du charbon pour le phare d'Eckmühl, doit être secouru près du Guilvinec.", note: 2, theme: 'drames-mer' },
-        { title: "Trois secondes dans la brume", text: "À partir du 1er décembre 1933, par temps de brume, la sirène du phare d'Eckmühl lance un son de trois secondes toutes les minutes.", note: 3, theme: 'patrimoine' },
-        { title: "Neuf mines en août 1944", text: "Selon la chronique de Saint-Guénolé, entre le 1er et le 4 août 1944, les Allemands posent neuf mines sur le phare d'Eckmühl. Ils n'ont pas le temps de les faire exploser. Ils font seulement sauter un appareil de radiodétection en cours d'installation dans le vieux phare voisin.", note: 4, theme: 'guerres' },
-        { title: "Le gardien en duplex avec Paris", text: "À la mi-mars 1950, un gala est donné au théâtre de la Gaîté-Lyrique, à Paris, au profit des familles des marins péris en mer. Pour l'occasion, un duplex téléphonique relie la salle au phare d'Eckmühl : le gardien et plusieurs sauveteurs prennent la parole en direct.", note: 7, theme: 'insolite' },
       ],
     },
   ],
