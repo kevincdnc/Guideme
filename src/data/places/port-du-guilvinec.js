@@ -63,7 +63,7 @@ export default {
       nav: "L'histoire",
       title: 'De la sardine à la langoustine',
       paragraphs: [
-        "En 1840, Le Guilvinec n'est qu'un hameau de Plomeur de 72 habitants. Le chemin de fer arrive à Quimper en 1863, et avec lui la possibilité d'expédier le poisson frais vers Paris : maquereaux et sardines font venir des centaines de chaloupes. En 1870, les premières conserveries s'installent sur le port. Quarante ans plus tard, le bourg est assez peuplé pour devenir une commune : il se sépare de Plomeur par décret le 6 avril 1880.",
+        "Dès 1794, Jacques Cambry cite le Guilvinec, avec l'Île-Tudy et Penmarc'h, parmi les lieux qui fournissent beaucoup d'officiers mariniers aux vaisseaux de l'État et « beaucoup de pilotes côtiers ». En 1840, Le Guilvinec n'est qu'un hameau de Plomeur de 72 habitants. Le chemin de fer arrive à Quimper en 1863, et avec lui la possibilité d'expédier le poisson frais vers Paris : maquereaux et sardines font venir des centaines de chaloupes. En 1870, les premières conserveries s'installent sur le port. Quarante ans plus tard, le bourg est assez peuplé pour devenir une commune : il se sépare de Plomeur par décret le 6 avril 1880.",
         "Le Guilvinec a un atout : au temps de la voile, son havre large et profond est le seul vraiment pratique entre Audierne et Concarneau. Après l'arrivée du train à Quimper, jusqu'à 300 chaloupes de toute la Cornouaille viennent y pêcher le maquereau au printemps, et jusqu'à 100 chars à bancs foncent de nuit vers la gare, à 30 kilomètres, pour attraper le train de Paris du matin. Selon l'historien guilviniste Pierre-Jean Berrou, le port devient alors le premier d'expédition du maquereau frais, devant Boulogne.",
         "Les pêcheurs de Douarnenez en font leur base avancée. Le port leur évite le passage du raz de Sein et les rapproche des lieux de pêche de la baie d'Audierne et du sud de Penmarc'h. Chaque année, dès la fin février, ils arrivent pour le maquereau avec leurs femmes et leurs enfants. Des mareyeurs, des aubergistes, des transporteurs et des ramendeurs, qui réparent les filets, les suivent. Le petit port n'a alors qu'une cale, la cale Kozh (« la vieille cale » en breton), construite en 1870 : selon Histoire du Pays bigouden, il est plein à craquer.",
         "Mais la sardine est capricieuse. En 1902-1903, elle disparaît des côtes : c'est la grande crise sardinière, qui plonge les familles de pêcheurs dans la misère et fait la une des journaux nationaux. Les femmes se tournent alors vers la dentelle au crochet, le picot, pour faire vivre les foyers. C'est sœur Pauline, de l'école Sainte-Anne, qui introduit vers 1903 ce point d'Irlande au Guilvinec. Pendant ce temps, dans l'usine Chancerelle, les religieuses servent jusqu'à 600 soupes par jour.",
@@ -229,7 +229,7 @@ export default {
       quote: {
         text: "Les anciens marins disent avoir vu, au large, entre le Guilvinec et Penmarck des pierres Druidiques, à quinze ou vingt pieds de profondeur sous l'eau, tellement vénérées, qu'on disoit la messe dans un bateau au-dessus d'elles une fois chaque année."
       },
-      truth: "Cambry tient le récit d'« anciens marins » en 1794-1795. Souvestre le reprend en 1836 en disant que la cérémonie avait encore lieu « il y a trente ans », mais il suit souvent Cambry de près. On ne connaît aucun autre témoignage de cette messe. Rien ne permet non plus de dire que ces pierres sous-marines soient des mégalithes : le mot « druidique » est celui des lettrés de l'époque.",
+      truth: "Cambry tient le récit d'« anciens marins » en 1794-1795. Souvestre le reprend en 1836 en disant que la cérémonie avait encore lieu « il y a trente ans », mais il suit souvent Cambry de près. En 1847, à Kérity, Gustave Flaubert entend une histoire voisine : les marins placent ici la ville d'Ys et parlent d'une messe dite en mer sur ses ruines, mais ils se contredisent entre eux. On ne connaît pas d'autre témoignage de cette messe. Rien ne permet non plus de dire que ces pierres sous-marines soient des mégalithes : le mot « druidique » est celui des lettrés de l'époque.",
       teller: "Rapporté par Jacques Cambry (1794-1795), repris par Émile Souvestre (1836)",
       source: {
         label: "Jacques Cambry, Voyage dans le Finistère, Paris, an VII (1799), t. 3, p. 56 ; Émile Souvestre, Les Derniers Bretons, t. 1, 1836, p. 112-113",
@@ -277,7 +277,7 @@ export default {
     { label: "FranceAgriMer : données de vente déclarées en halles à marée en 2024 (édition mai 2025, PDF)", url: "https://www.franceagrimer.fr/sites/default/files/2025-06/BIL-MER-VENTES_HAM-A24.pdf" },
     { label: "Office public de la langue bretonne : Les noms de lieux du Guilvinec (2009, PDF)", url: "https://www.fr.brezhoneg.bzh/include/viewFile.php?idtf=4137&path=cc%2F4137_440_Ar-Gelveneg-2009.pdf" },
     {
-      label: "Jacques Cambry, Voyage dans le Finistère, Paris, an VII (1799), t. 3, p. 56 ; Émile Souvestre, Les Derniers Bretons, t. 1, 1836, p. 112-113",
+      label: "Jacques Cambry, Voyage dans le Finistère, Paris, an VII (1799), t. 3, p. 46 (pilotes côtiers du Guilvinec) et p. 56 ; Émile Souvestre, Les Derniers Bretons, t. 1, 1836, p. 112-113",
       url: "https://archive.org/details/voyagedanslefini03camb/page/56/mode/1up"
     },
     {
@@ -294,6 +294,7 @@ export default {
     { label: "Saint-Guénolé par les champs et par les grèves : chronologie de l'année 1963 (arrivée du « Tronoën »)", url: "https://saint-guenole.net/1963-2/" },
     { label: "Saint-Guénolé par les champs et par les grèves : chronologie de l'année 1964 (sauvetage du « Bugali ar Mor »)", url: "https://saint-guenole.net/1964-2/" },
     { label: "Saint-Guénolé par les champs et par les grèves : chronologie de l'année 1967 (disparition du « Tronoën »)", url: "https://saint-guenole.net/1967-2/" },
+    { label: "Gustave Flaubert, Par les champs et par les grèves, partie Bretagne (voyage de 1847 avec Maxime Du Camp), Wikisource", url: 'https://fr.wikisource.org/wiki/Par_les_champs_et_par_les_gr%C3%A8ves/Bretagne' },
   ],
   pois: [
     { name: 'Haliotika, la cité de la pêche', coords: [-4.2834, 47.7931] },

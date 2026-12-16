@@ -214,6 +214,271 @@
    "text": "Le port d'Audierne ne sert que de relâche aux petits caboteurs qui attendent un vent favorable pour passer le Raz.",
    "interet": "faible",
    "statut": "nouvelle"
+  },
+  {
+   "id": "frem-i0016",
+   "page": "p. 99-100",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "usine-a-galets-treguennec"
+    }
+   ],
+   "text": "Une journée entière le long de la baie d'Audierne : ni maisons ni cultures, seulement le fracas des galets et les cris des goélands.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "frem-i0017",
+   "page": "p. 100",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Menhirs de Plovan",
+     "commune": "Plovan"
+    }
+   ],
+   "text": "Deux menhirs près de Plovan : l'un de 14 pieds, plus large au sommet qu'à la base, l'autre de 7 pieds.",
+   "interet": "moyen",
+   "statut": "contredit",
+   "flag": "doute"
+  },
+  {
+   "id": "frem-i0018",
+   "page": "p. 100-102",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-eckmuhl"
+    }
+   ],
+   "text": "Kerity-Penmarc'h : plateau couvert de ruines sur près d'une lieue carrée ; maisons des XIVe-XVe siècles fortifiées (murs crénelés, mâchicoulis, petit beffroi d'alarme) ; écusson des Cheffontaines sur l'une.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "frem-i0019",
+   "page": "p. 102-103",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Église Saint-Nonna",
+     "commune": "Penmarc'h"
+    }
+   ],
+   "text": "Église de Penmarc'h dédiée à saint Nona, la plus grande des six ; navires sculptés sur la façade, fleurs de lys découpées dans un remplage ; inscription datant la fondation de 1508 (lecture OCR « CCCCCVIII »), dons des armateurs.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "frem-i0020",
+   "page": "p. 103-105",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Église de Kérity (Sainte-Thumette)",
+     "commune": "Penmarc'h"
+    }
+   ],
+   "text": "Église de Kérity attribuée aux Templiers (fin XIIIe), un seul bas-côté, statues et maître-autel en albâtre ; donnée ensuite à la paroisse sous l'invocation de sainte Thumette.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "frem-i0021",
+   "page": "p. 105-106",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-eckmuhl"
+    }
+   ],
+   "text": "Église Saint-Pierre : tour carrée très solide, défense et clocher, tourelle en nid d'hirondelle, meurtrières pour arquebuses à croc, figures sculptées aux angles (l'une indécente) ; pas antérieure au XVe siècle.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "frem-i0022",
+   "page": "p. 106",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Chapelle Notre-Dame-de-la-Joie",
+     "commune": "Penmarc'h"
+    }
+   ],
+   "text": "Notre-Dame-de-la-Joie : Fréminville y voit un ancien lieu de culte païen à cause de son nom (théorie dépassée).",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "frem-i0023",
+   "page": "p. 107-108",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "rochers-saint-guenole"
+    }
+   ],
+   "text": "Église de Saint-Guénolé (Tour carrée) : élevée dans les 30 dernières années du XVe siècle, jamais achevée, sans flèche ni toit avant la Révolution ; armoiries de familles donatrices au porche ; chapelle Saint-Fiacre en face.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "frem-i0024",
+   "page": "p. 108-111",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-eckmuhl"
+    }
+   ],
+   "text": "Prospérité de Penmarc'h attribuée à la pêche de la morue/merlu sur un banc à 30-40 lieues à l'ouest et au commerce avec la Galice et les Asturies ; ordonnance ducale de 1404 contre l'exportation des vivres, que Fréminville rattache à Penmarc'h.",
+   "interet": "moyen",
+   "statut": "contredit",
+   "flag": "doute"
+  },
+  {
+   "id": "frem-i0025",
+   "page": "p. 111",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-eckmuhl"
+    }
+   ],
+   "text": "Vestiges d'une jetée de Kérity vers un rocher au large ; sentiers gardant des noms de rues : Grande Rue, rue des Marchands, rue des Argentiers.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "frem-i0026",
+   "page": "p. 111-113",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-eckmuhl"
+    }
+   ],
+   "text": "Déclin : Terre-Neuve (1500), puis privilège du papegaut accordé par Henri II en 1556 (45 tonneaux de vin francs de droits), corsaires, La Fontenelle.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "frem-i0027",
+   "page": "p. 113-114",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-eckmuhl"
+    }
+   ],
+   "text": "Ruines vues en 1819 puis en 1833 : la moitié a disparu, exploitée comme carrière.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "frem-i0028",
+   "page": "p. 114-115",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "tronoen"
+    }
+   ],
+   "text": "Chapelle de Traon-Houarn, isolée dans une campagne aride, très grande, voûtée de pierre, un seul bas-côté ; Fréminville la rattache aux Templiers. Description du calvaire illisible dans l'OCR.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "frem-i0029",
+   "page": "p. 115",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Chapelle Notre-Dame-du-Bueg (ruines)",
+     "commune": "Saint-Jean-Trolimon / Plomeur"
+    }
+   ],
+   "text": "Ruines pittoresques de Notre-Dame du Buec, avec une croix remarquable et un menhir renversé ; un menhir de 15 pieds entre Traon-Houarn et le Buec.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "frem-i0030",
+   "page": "p. 115-116",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Kérity",
+     "commune": "Penmarc'h"
+    }
+   ],
+   "text": "Un dolmen au milieu des maisons de Kérity, vu en 1819, détruit depuis ; un menhir près de Notre-Dame-de-la-Joie ; deux menhirs de 20 pieds près du bourg de Penmarc'h, au bord de la route de Pont-l'Abbé.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "frem-i0031",
+   "page": "p. 117-118",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Dolmens de Goënac'h et Ti-Chorriquet",
+     "commune": "Plomeur / Pont-l'Abbé"
+    }
+   ],
+   "text": "Sur la route de Penmarc'h à Pont-l'Abbé : dolmen du manoir de Gouénac'h, précédé d'une avenue, quatre cupules sur la table ; un dolmen effondré à table de 24 pieds ; un troisième dolmen bien conservé, appelé Ti-Chorriquet, « la maison des nains ».",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "frem-i0032",
+   "page": "p. 119-121",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "chateau-pont-l-abbe"
+    }
+   ],
+   "text": "Château vu « encore presque entier » (enceinte elliptique, tours, fossé en eau, deux portes) ; depuis, remparts et une grosse tour démolis, l'autre plâtrée. Chronologie des barons : Cordeliers de Quimper (1232), Montfort (1341), lettre d'Édouard III (1344), États de Rennes (1386), Hervé II tué au siège de Saint-James-de-Beuvron (1426), Saint-Aubin-du-Cormier (1488).",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "frem-i0033",
+   "page": "p. 121-122",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "chateau-pont-l-abbe"
+    }
+   ],
+   "text": "Couvent des Carmes : monument de la fin du XIVe siècle, cloître à arcades ogivales intact, tombes armoriées effacées.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "frem-i0034",
+   "page": "p. 122-128",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Église de Loctudy",
+     "commune": "Loctudy"
+    }
+   ],
+   "text": "Église de Loctudy, « lombarde » selon lui, qu'il attribue aux Templiers (donnée en 1187 par le duc Conan) ; chapiteaux à croix pattées ; saint Tudy y aurait bâti une église sur un rocher de l'embouchure. Longue digression sur les grands-maîtres du Temple (sans valeur).",
+   "interet": "moyen",
+   "statut": "nouvelle"
   }
  ],
  "photos": []

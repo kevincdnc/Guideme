@@ -175,7 +175,7 @@ export default {
         "Pour les fermiers de Lesconil, ces grandes pierres penchées n'étaient pas l'œuvre des hommes. On les appelait ty-corriket, la maison des nains ou des lutins : les korrigans, petits êtres de la lande, y avaient leur demeure. D'autres parlaient d'une galerie des fées.",
         "Le folklore raconte aussi que les korrigans se servaient des dalles du dolmen comme de palets pour leurs parties nocturnes. Voilà pourquoi, disait-on, tant de pierres traînent dans les champs des alentours.",
       ],
-      truth: "Les fouilles de 1881 ont montré qu'il s'agit d'une sépulture collective du Néolithique, réutilisée à l'époque romaine. Le nom de « maison des korrigans » est attesté par l'abbé Abgrall dès 1881 ; l'histoire des palets a été recueillie par Georges Guénin en 1936.",
+      truth: "Les fouilles de 1881 ont montré qu'il s'agit d'une sépulture collective du Néolithique, réutilisée à l'époque romaine. Le nom de « maison des korrigans » est attesté par l'abbé Abgrall dès 1881 ; l'histoire des palets a été recueillie par Georges Guénin en 1936. Le nom n'est pas propre à Poullan : dès 1794, Jacques Cambry note que les habitants de Pont-l'Abbé appellent les dolmens ti Gauriquet, et en 1835 le chevalier de Fréminville relève Ti-Chorriquet, « la maison des nains », près de Penmarc'h.",
       teller: "Fermiers de Lesconil, d'après le chanoine Abgrall (1881-1923) ; Georges Guénin, Le Folklore préhistorique de la Bretagne (1936)",
       source: {
         label: "Bulletin de la Société archéologique du Finistère, 1923, p. 172-174 (chanoine Abgrall, Souvenirs d'explorations)",
@@ -198,6 +198,8 @@ export default {
     { label: 'Wikipédia : Allée couverte de Lesconil (bibliographie : P. du Châtellier 1895, A. Burl 1987, G. Guénin 1936)', url: 'https://fr.wikipedia.org/wiki/All%C3%A9e_couverte_de_Lesconil' },
     { label: 'Wikipédia : Poullan-sur-Mer (mégalithes, tumulus de Kerviny)', url: 'https://fr.wikipedia.org/wiki/Poullan-sur-Mer' },
     { label: "Wikimedia Commons : catégorie Ty ar c'horriged", url: "https://commons.wikimedia.org/wiki/Category:Ty_ar_c'horriged" },
+    { label: "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. III, p. 52 (ti Gauriquet)", url: 'https://archive.org/details/voyagedanslefini03camb' },
+    { label: "Chevalier de Fréminville, Antiquités de la Bretagne. Finistère, seconde partie (Cornouaille), Brest, 1835, p. 118 (Ti-Chorriquet)", url: 'https://archive.org/details/bub_gb_8k4bAAAAYAAJ' },
   ],
   pois: [
     { name: 'Menhir de Tréota', coords: [-4.38535, 48.09785] },

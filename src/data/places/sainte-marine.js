@@ -77,7 +77,7 @@ export default {
       nav: 'Traverser',
       title: "Traverser l'Odet : du bac à rames au pont de Cornouaille",
       paragraphs: [
-        "Pendant des siècles, on passe l'Odet en barque. Jusqu'à la Révolution, les seigneurs de Kersalaün, à Combrit, et de Cheffontaines, à Clohars-Fouesnant, se partagent le droit de passage et l'afferment tous les six ans. Le premier vrai bac, à la rame et à la godille, est mis en service en 1817. Une tempête l'emporte en 1823.",
+        "Pendant des siècles, on passe l'Odet en barque. Jusqu'à la Révolution, les seigneurs de Kersalaün, à Combrit, et de Cheffontaines, à Clohars-Fouesnant, se partagent le droit de passage et l'afferment tous les six ans. Le premier vrai bac, à la rame et à la godille, est mis en service en 1817. Une tempête l'emporte en 1823. En 1847, Gustave Flaubert et Maxime Du Camp, qui vont à pied jusqu'à Pont-l'Abbé, traversent la rivière à Bénodet « dans un bac », puis se perdent à Combrit.",
         "Le 1er août 1911 arrive un bac à vapeur, tiré le long de chaînes immergées. Son successeur, inauguré le 26 juillet 1929, coule dans la nuit du 4 au 5 décembre suivant pendant un ouragan, puis il est renfloué. En août 1944, les Allemands détruisent les feux de Sainte-Marine et de Bénodet. Le même mois, François Cariou, de l'Île-Tudy, est tué par une rafale de mitrailleuse alors qu'il pêche devant Sainte-Marine. Le 11 octobre 1944, les Allemands dynamitent le bac. Le bac de 1951 embarque 20 voitures, mais il est vite débordé : 290 000 véhicules en 1971, avec parfois plus d'une heure d'attente.",
         "En 1972, le pont de Cornouaille ouvre enfin aux voitures, un peu en amont. Long d'environ 600 mètres, il franchit l'Odet d'une seule travée centrale de 200 mètres. Les piétons et les vélos, eux, ont toujours leur bateau : d'avril à septembre, le P'tit Bac traverse l'estuaire toutes les demi-heures.",
       ],
@@ -263,6 +263,7 @@ export default {
     { label: "Saint-Guénolé par les champs et par les grèves : chronologie de l'année 1944 (destruction des feux de Sainte-Marine, François Cariou)", url: "https://saint-guenole.net/1944-2/" },
     { label: "Saint-Guénolé par les champs et par les grèves : chronologie de l'année 1954 (échouage du sablier « Roger »)", url: "https://saint-guenole.net/1954-2/" },
     { label: "Saint-Guénolé par les champs et par les grèves : chronologie de l'année 1956 (échouage du cargo « Strib »)", url: "https://saint-guenole.net/1956-2/" },
+    { label: "Gustave Flaubert, Par les champs et par les grèves, partie Bretagne (voyage de 1847 avec Maxime Du Camp), Wikisource", url: 'https://fr.wikisource.org/wiki/Par_les_champs_et_par_les_gr%C3%A8ves/Bretagne' },
   ],
   pois: [],
 };

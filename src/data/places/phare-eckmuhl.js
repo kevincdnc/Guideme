@@ -59,7 +59,7 @@ export default {
       title: "L'essentiel",
       paragraphs: [
         "Sur la pointe de Saint-Pierre, à Penmarc'h, au sud-ouest du pays bigouden, le phare d'Eckmühl veille sur l'une des côtes les plus dangereuses de France, hérissée de récifs. Haut de plus de 60 mètres, c'est le plus grand des trois phares du site, à côté de la « Vieille tour » du XVe siècle et de l'ancien phare de 1835.",
-        "En breton, le phare d'Eckmühl s'appelle Tour-tan Sant Pêr, « le phare de Saint-Pierre » (traduit du breton par l'Office public de la langue bretonne) : tour-tan, le mot breton pour « phare », est formé de tour et de tan, « feu ». Le nom vient de la tour de la chapelle Saint-Pierre, aménagée autrefois avec des feux, que le grand phare a remplacée. On l'appelle parfois Tour-tan bras Sant Pêr, « le grand phare », et son prédécesseur Tour-tan bihan, « le petit ».",
+        "En breton, le phare d'Eckmühl s'appelle Tour-tan Sant Pêr, « le phare de Saint-Pierre » (traduit du breton par l'Office public de la langue bretonne) : tour-tan, le mot breton pour « phare », est formé de tour et de tan, « feu ». Le nom vient de la tour de la chapelle Saint-Pierre, aménagée autrefois avec des feux, que le grand phare a remplacée. On l'appelle parfois Tour-tan bras Sant Pêr, « le grand phare », et son prédécesseur Tour-tan bihan, « le petit ». En 1794, Jacques Cambry écrit qu'« on construit un phare à Penmarck » et qu'« il n'en est point de plus nécessaire aux marins ». Le jour de sa visite, l'écume portée par le vent du sud-ouest lui cache le phare et la tour carrée. En 1835, le chevalier de Fréminville décrit la tour de l'église Saint-Pierre : une tour carrée très solide, « qui servait à la fois de défense et de clocher », percée de meurtrières pour des arquebuses à croc.",
         "La pointe reste exposée à la mer. Dans la nuit du 8 au 9 janvier 1924, une tempête et un raz de marée ravagent Penmarc'h. La presse parisienne décrit les champs entre Penmarc'h, Saint-Pierre et Saint-Guénolé changés en lac, et note que « la route entre l'ancien et le nouveau phare est défoncée ».",
         "Inauguré le 17 octobre 1897, il est entièrement bâti en granit de Kersanton. Une première inscription aux monuments historiques, en 2005, a été annulée. Il est classé par arrêté du 23 mai 2011, avec l'ancien phare de Penmarc'h.",
         "Le phare attire les visiteurs depuis longtemps. Dès la fin du XIXe siècle, les touristes arrivés en train à Quimper font le voyage jusqu'à la pointe : à Penmarc'h, il faut visiter le phare d'Eckmühl et les rochers de Saint-Guénolé, rendus célèbres par le drame de 1870. Aujourd'hui, selon les entrées payantes, c'est la première attraction touristique du pays bigouden et la sixième du Finistère, avec près de 55 000 entrées en 2009. La visite mène, par 307 marches, jusqu'à la lanterne.",
@@ -128,7 +128,8 @@ export default {
         },
         { title: 'Un village bavarois mal orthographié', text: "L'Inventaire cite une formule d'époque : grâce au legs d'une Parisienne, « un phare des côtes bretonnes porte le nom, bien que mal orthographié, d'un village du fin fond de la Basse-Bavière ». Le nom vient de la bataille menée par Davout en Bavière en 1809.", note: 6, theme: 'langue' },
         { title: "Penmarc'h, la tête du cheval", text: "Le nom de Penmarc'h associe penn, « tête, bout, extrémité », et marc'h, « cheval » (traduit du breton par l'Office public de la langue bretonne). Il traduit un nom plus ancien, Kab Kaval, en latin Caput Caballi, qui désignait un territoire bien plus vaste que la commune. Un rocher en mer, une pointe ou toute la péninsule en forme de tête de cheval ? L'Office ne tranche pas, mais note qu'un rocher s'appelle encore Penmarc'h Kozh.", note: 6, theme: 'langue' },
-        { title: "Le tir au papegaut à Penmarc'h", text: "Sous Henri II, la paroisse de Penmarc'h obtient le rare privilège du tir au papegaut. Le papegaut est un oiseau de bois servant de cible aux tireurs.", note: 6, theme: 'vie-autrefois' },
+        { title: "Le tir au papegaut à Penmarc'h", text: "En 1556, le roi Henri II accorde à Penmarc'h le privilège du papegaut, un oiseau de bois perché en haut d'un mât, qui servait de cible aux tireurs. Selon le chevalier de Fréminville, l'arquebusier qui l'abattait pouvait vendre quarante-cinq tonneaux de vin sans payer de taxes. Pour lui, un tel privilège montre que la ville comptait encore au milieu du XVIe siècle.", note: 7, theme: 'vie-autrefois' },
+        { title: "Le curé aux trois poulardes", text: "En 1794, Jacques Cambry rejoint Penmarc'h un jour de tempête, par des chemins qu'il juge les plus mauvais de Bretagne : il dit avoir traversé plus de cent mares, où son cheval s'est mis quatre fois à la nage. Selon lui, sans le curé, il serait « mort de froid et de faim ». Le curé lui sert une poularde au riz, une poularde fricassée et une poularde rôtie, avec un excellent vin de Ségur trouvé sur le rivage, que les paysans lui avaient échangé contre quelques bouteilles de cidre. Cambry note aussi que sa soutane est faite de « cinq cents pièces de teintes différentes ».", note: 7, theme: 'personnages' },
         {
           title: 'Au cinéma et en bande dessinée',
           text: "Son escalier apparaît dans Un long dimanche de fiançailles en 2004. Et son nom a inspiré celui de la capitale imaginaire des bandes dessinées Lanfeust de Troy, où le phare apparaît sur la dernière planche du premier album.", note: 6, theme: 'insolite',
@@ -231,7 +232,7 @@ export default {
       quote: {
         text: "Si l'on s'en rapporte à la tradition du pays, Penmarc'h fut autrefois aussi considérable que Nantes."
       },
-      truth: "Penmarc'h a bien été un bourg de pêche prospère : on y séchait et salait le congre, la julienne et la morue, et les ruines sont réelles. Mais dès 1907, le géographe Camille Vallaux montre que la « grande ville rivale de Nantes » est une « tradition d'origine toute récente et livresque », née d'une ligne mal comprise de l'historien Bertrand d'Argentré et de phrases hasardées du chevalier de Fréminville. Le port n'était qu'un petit port de cabotage. Quant à la ville d'Ys, Souvestre lui-même corrige Cambry en 1836 : « les habitans n'ont jamais parlé de la ville d'Is à propos de ces débris ». Le chiffre de 800 bateaux n'est pas vérifiable.",
+      truth: "Penmarc'h a bien été un bourg de pêche prospère : on y séchait et salait le congre, la julienne et la morue, et les ruines sont réelles. Mais dès 1907, le géographe Camille Vallaux montre que la « grande ville rivale de Nantes » est une « tradition d'origine toute récente et livresque », née d'une ligne mal comprise de l'historien Bertrand d'Argentré et de phrases hasardées du chevalier de Fréminville. Les ruines, elles, ont vite fondu : Fréminville, venu en 1819 puis en 1833, n'en retrouve pas la moitié à sa seconde visite, car on s'en sert comme d'une carrière de pierres déjà taillées. Le port n'était qu'un petit port de cabotage. Quant à la ville d'Ys, Souvestre lui-même corrige Cambry en 1836 : « les habitans n'ont jamais parlé de la ville d'Is à propos de ces débris ». Le chiffre de 800 bateaux n'est pas vérifiable.",
       teller: "Note d'Émile Souvestre à la réédition de Cambry (1836) ; Jacques Cambry (1794-1795)",
       source: {
         label: "Cambry, Voyage dans le Finistère, éd. revue par É. Souvestre, Brest, Come, 1836, p. 158, note 3 ; Cambry, éd. 1799, t. 3, p. 60-61 ; Annales de Bretagne, t. XXII, 1906-1907, p. 522-523 (Vallaux)",
@@ -266,7 +267,7 @@ export default {
       url: "https://archive.org/details/bub_gb_Rm32310wpkIC/page/158/mode/1up"
     },
     {
-      label: "Jacques Cambry, Voyage dans le Finistère, Paris, an VII (1799), t. 3, p. 60-61",
+      label: "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. III, p. 59-62 (tempête, ruines, curé de Penmarc'h, phare en construction)",
       url: "https://archive.org/details/voyagedanslefini03camb/page/61/mode/1up"
     },
     {
@@ -278,6 +279,7 @@ export default {
     { label: "Saint-Guénolé par les champs et par les grèves : chronologie de l'année 1933 (sirène du phare d'Eckmühl)", url: "https://saint-guenole.net/1933-2/" },
     { label: "Saint-Guénolé par les champs et par les grèves : chronologie de l'année 1944 (mines posées sur le phare en août)", url: "https://saint-guenole.net/1944-2/" },
     { label: "Saint-Guénolé par les champs et par les grèves : chronologie de l'année 1950 (gala de la Gaîté-Lyrique et duplex avec le phare)", url: "https://saint-guenole.net/1950-2/" },
+    { label: "Chevalier de Fréminville, Antiquités de la Bretagne. Finistère, seconde partie (Cornouaille), Brest, 1835, p. 100-114 (Kerity-Penmarc'h, église Saint-Pierre, papegaut, ruines en 1819 et 1833)", url: 'https://archive.org/details/bub_gb_8k4bAAAAYAAJ' },
   ],
   pois: [],
 };

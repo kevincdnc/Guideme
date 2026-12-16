@@ -67,7 +67,7 @@ export default {
       title: 'Granite et Kersanton, deux pierres face au vent',
       paragraphs: [
         "Le calvaire est un ouvrage composite. Sa partie la plus ancienne, en granite à gros grain, est attribuée par l'historien Malo-Renault à un atelier de Scaër, celui qui a sculpté le calvaire de Kerbreudeur à Saint-Hernin. Les scènes en Kersanton, une pierre sombre et fine extraite près de la rade de Brest, permettent des détails plus délicats.",
-        "Exposé depuis plus de cinq siècles aux vents chargés de sel et de sable de la baie d'Audierne, le granite s'est usé : bien des visages sont aujourd'hui émoussés. Le Kersanton a beaucoup mieux résisté aux intempéries, ce qui explique la netteté des rois mages ou de la Visitation à côté des scènes voisines.",
+        "Exposé depuis plus de cinq siècles aux vents chargés de sel et de sable de la baie d'Audierne, le granite s'est usé : bien des visages sont aujourd'hui émoussés. En 1836 déjà, Émile Souvestre voyait ses bas-reliefs « rongés par les lichens et la mousse ». Le Kersanton a beaucoup mieux résisté aux intempéries, ce qui explique la netteté des rois mages ou de la Visitation à côté des scènes voisines.",
         "Le calvaire a tôt attiré les artistes. Dès 1846, il est dessiné par Auguste Mayer et gravé par Victor Petit. En 1912, Germain David-Nillet le peint. Son tableau est aujourd'hui conservé au musée des Beaux-Arts de Nantes.",
       ],
     },
@@ -77,7 +77,7 @@ export default {
       fold: true,
       title: 'Une chapelle voûtée de pierre',
       paragraphs: [
-        "Commencée au second quart du XVe siècle, la chapelle est l'un des très rares édifices de Bretagne entièrement voûtés de pierre. Son clocher, au centre, est encadré de deux clochetons. Il n'y a pas de porte à l'ouest ; on entre par le porche sud, dont les huit niches sont vides. La rose du chevet s'inspire de celle de l'église des Carmes de Pont-l'Abbé, les barons du Pont ayant soutenu la construction.",
+        "Commencée au second quart du XVe siècle, la chapelle est l'un des très rares édifices de Bretagne entièrement voûtés de pierre. Son clocher, au centre, est encadré de deux clochetons. Il n'y a pas de porte à l'ouest ; on entre par le porche sud, dont les huit niches sont vides. La rose du chevet s'inspire de celle de l'église des Carmes de Pont-l'Abbé, les barons du Pont ayant soutenu la construction. En 1835, le chevalier de Fréminville décrit une chapelle « très grande », isolée « au milieu d'une campagne aride et solitaire ». Il la rattache aux Templiers parce qu'elle n'a qu'un seul bas-côté : une idée de son époque, que rien ne confirme.",
         "À l'intérieur, le maître-autel en granite repose sur une table monolithe de 5,35 m. De chaque côté du maître-autel, observe les piscines finement ciselées de style flamboyant. Les deux statues de l'Annonciation, la Vierge et l'ange, encadrent le maître-autel. On les a longtemps datées du XVIe siècle et crues en pierre. La notice des monuments historiques corrige les deux points : elles sont en bois et datent de la fin du XVe siècle. Elles sont classées depuis le 10 novembre 1958. Remarque aussi sainte Barbe, deux anges adorateurs en bois du XVIIIe siècle, classés en 1960 et restaurés en 1990, et la statue de saint Maudez : autrefois, les fidèles prenaient un peu de terre au pied de son pilier, réputée guérir les malades. À une centaine de mètres, la fontaine de Tronoën a été restaurée en 2000.",
         "Le pardon de Tronoën a lieu le troisième dimanche de septembre, avec une messe à 10 h 30. La chapelle accueille aussi un pardon des surfeurs, au cours duquel les planches sont bénies.",
         "Les vitraux sont modernes : créés en 1990 par l'atelier Michel Petit, ils jouent le jaune pour le sable et le bleu pour la mer toute proche. La Pietà adossée à un pilier vient du calvaire de Saint-Évy, dans l'autre partie de la commune ; c'est une reproduction qui la remplace là-bas. Contre la chapelle, la sacristie et son annexe datent du XVIe siècle.",
@@ -103,6 +103,7 @@ export default {
         { title: 'Un ange coiffeur', text: "Dans l'inventaire des croix du Finistère, Yves-Pascal Castel signale, parmi les scènes, un ange occupé à écarter la chevelure d'un personnage. Cherche-le en faisant le tour.", note: 6, theme: 'patrimoine' },
         { title: 'La grève qui rend les noyés', text: "Ouverte aux houles de la baie d'Audierne, la grande plage de Tronoën rend souvent les victimes de la mer. En 1870, elle en rend deux en moins de trois mois. Le 29 juillet, on y retrouve le corps de Joseph Jégou, 41 ans, marin de Penmarc'h. Le 19 octobre, c'est celui de Marie-Louise Levainville, emportée neuf jours plus tôt par une lame sur les rochers de Saint-Guénolé.", note: 6, theme: 'drames-mer' },
         { title: 'Le guêpier au bout de son monde', text: "Le guêpier d'Europe, un oiseau multicolore, niche dans les dunes de Tronoën : il atteint ici la limite nord de son aire de reproduction. En haut de plage niche aussi le gravelot à collier interrompu, une espèce protégée. Le chardon bleu des dunes, le panicaut de mer, y est lui aussi protégé.", note: 6, theme: 'insolite' },
+        { title: "Les moutons noirs des dunes", text: "En 1794, Jacques Cambry note qu'on élève des moutons noirs à Penmarc'h, à Plomeur et à Saint-Jean, sans doute Saint-Jean-Trolimon. En 1847, entre la Torche et Plovan, Gustave Flaubert voit encore passer dans les dunes un « troupeau noir de moutons sautant par-dessus un enclos ».", note: 7, theme: 'vie-autrefois' },
       ],
     },
   ],
@@ -240,6 +241,10 @@ export default {
     { label: "Saint-Guénolé par les champs et par les grèves : chronologie de l'année 1925 (stèles de Kerveltré transportées au musée)", url: "https://saint-guenole.net/1925-2/" },
     { label: "Saint-Guénolé par les champs et par les grèves : chronologie de l'année 1960 (tournage d'une noce bretonne à Tronoën)", url: "https://saint-guenole.net/1960-2/" },
     { label: "Saint-Guénolé par les champs et par les grèves : chronologie de l'année 1972 (projet de salmoniculture près de Tronoën)", url: "https://saint-guenole.net/1972-2/" },
+    { label: "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. III, p. 40 (moutons noirs)", url: 'https://archive.org/details/voyagedanslefini03camb' },
+    { label: "Chevalier de Fréminville, Antiquités de la Bretagne. Finistère, seconde partie (Cornouaille), Brest, 1835, p. 114-115 (chapelle de Traon-Houarn)", url: 'https://archive.org/details/bub_gb_8k4bAAAAYAAJ' },
+    { label: "Jacques Cambry, Voyage dans le Finistère, nouvelle édition avec notes d'Émile Souvestre, Brest, 1836, Topographie pittoresque et historique, p. 78 (calvaire de Traon-Houarn)", url: 'https://archive.org/details/bub_gb_Rm32310wpkIC' },
+    { label: "Gustave Flaubert, Par les champs et par les grèves, partie Bretagne (voyage de 1847 avec Maxime Du Camp), Wikisource", url: 'https://fr.wikisource.org/wiki/Par_les_champs_et_par_les_gr%C3%A8ves/Bretagne' },
   ],
   pois: [
     { name: 'Plage de Tronoën', coords: [-4.3446, 47.8530] },

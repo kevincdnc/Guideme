@@ -1,33 +1,33 @@
 {
  "pointe-du-raz": {
   "part": 73,
-  "nouveaux": 173,
-  "total": 237
+  "nouveaux": 178,
+  "total": 244
  },
  "baie-des-trepasses": {
   "part": 71,
-  "nouveaux": 94,
-  "total": 133
+  "nouveaux": 115,
+  "total": 161
  },
  "pointe-du-van": {
   "part": 81,
-  "nouveaux": 129,
-  "total": 160
+  "nouveaux": 131,
+  "total": 162
  },
  "ile-de-sein": {
   "part": 64,
-  "nouveaux": 166,
-  "total": 260
+  "nouveaux": 164,
+  "total": 258
  },
  "audierne": {
-  "part": 54,
-  "nouveaux": 138,
-  "total": 257
+  "part": 55,
+  "nouveaux": 145,
+  "total": 266
  },
  "menez-dregan": {
-  "part": 51,
+  "part": 50,
   "nouveaux": 62,
-  "total": 122
+  "total": 125
  },
  "pointe-du-millier": {
   "part": 50,
@@ -35,14 +35,14 @@
   "total": 109
  },
  "reserve-cap-sizun": {
-  "part": 76,
-  "nouveaux": 81,
-  "total": 107
+  "part": 77,
+  "nouveaux": 86,
+  "total": 112
  },
  "pont-croix": {
-  "part": 51,
-  "nouveaux": 93,
-  "total": 181
+  "part": 52,
+  "nouveaux": 99,
+  "total": 189
  },
  "douarnenez": {
   "part": 47,
@@ -55,9 +55,9 @@
   "total": 301
  },
  "phare-eckmuhl": {
-  "part": 62,
-  "nouveaux": 90,
-  "total": 146
+  "part": 63,
+  "nouveaux": 96,
+  "total": 152
  },
  "concarneau": {
   "part": 67,
@@ -160,49 +160,49 @@
   "total": 26
  },
  "pointe-de-la-torche": {
-  "part": 59,
-  "nouveaux": 75,
-  "total": 127
+  "part": 62,
+  "nouveaux": 86,
+  "total": 139
  },
  "tronoen": {
-  "part": 47,
-  "nouveaux": 54,
-  "total": 114
+  "part": 50,
+  "nouveaux": 62,
+  "total": 123
  },
  "port-du-guilvinec": {
   "part": 53,
-  "nouveaux": 104,
-  "total": 197
+  "nouveaux": 106,
+  "total": 201
  },
  "rochers-saint-guenole": {
-  "part": 62,
-  "nouveaux": 107,
-  "total": 172
+  "part": 64,
+  "nouveaux": 119,
+  "total": 187
  },
  "chateau-pont-l-abbe": {
-  "part": 49,
-  "nouveaux": 97,
-  "total": 198
+  "part": 50,
+  "nouveaux": 103,
+  "total": 205
  },
  "languidou": {
   "part": 42,
-  "nouveaux": 47,
-  "total": 113
+  "nouveaux": 50,
+  "total": 120
  },
  "usine-a-galets-treguennec": {
-  "part": 49,
-  "nouveaux": 53,
-  "total": 109
+  "part": 50,
+  "nouveaux": 56,
+  "total": 113
  },
  "sainte-marine": {
-  "part": 49,
-  "nouveaux": 84,
-  "total": 170
+  "part": 50,
+  "nouveaux": 87,
+  "total": 174
  },
  "quelarn": {
-  "part": 59,
-  "nouveaux": 49,
-  "total": 83
+  "part": 63,
+  "nouveaux": 58,
+  "total": 92
  },
  "ile-tristan": {
   "part": 48,
@@ -215,9 +215,9 @@
   "total": 161
  },
  "allee-couverte-lesconil": {
-  "part": 53,
-  "nouveaux": 59,
-  "total": 111
+  "part": 55,
+  "nouveaux": 65,
+  "total": 118
  },
  "port-musee": {
   "part": 62,

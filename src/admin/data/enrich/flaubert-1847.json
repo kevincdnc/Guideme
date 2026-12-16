@@ -82,6 +82,140 @@
    "text": "Pardon de Saint-Tugen (« Saint-Hugin ») à Primelin, saint qui guérit et préserve de la rage ; statues décapitées, porche latéral peint ; paysans qui ne parlent que breton.",
    "interet": "moyen",
    "statut": "nouvelle"
+  },
+  {
+   "id": "flaubert-i0007",
+   "page": "chap. VII",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "sainte-marine"
+    }
+   ],
+   "text": "Traversée de l'Odet en bac à Bénodet, puis égarés à Combrit.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "flaubert-i0008",
+   "page": "chap. VII",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "chateau-pont-l-abbe"
+    }
+   ],
+   "text": "Pont-l'Abbé, « petite ville fort paisible », une large rue pavée ; à voir : « les restes insignifiants du château » et l'église badigeonnée ; chapelle de la Vierge couverte de fleurs.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "flaubert-i0009",
+   "page": "chap. VII",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "chateau-pont-l-abbe"
+    }
+   ],
+   "text": "Inauguration d'une aire à battre près de Pont-l'Abbé : deux sonneurs de biniou sur le mur de la cour, danse en longues files, cidre, eau-de-vie et noix ; le commissaire de police met fin à la fête.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "flaubert-i0010",
+   "page": "chap. VII",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "chateau-pont-l-abbe"
+    }
+   ],
+   "text": "Flaubert et Du Camp pansent deux femmes blessées à coups de râteau ; gendarmes et passeports.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "flaubert-i0011",
+   "page": "chap. VIII",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Église Saint-Nonna",
+     "commune": "Penmarc'h"
+    }
+   ],
+   "text": "Église de Penmarc'h : porches à portes jumelles, médaillon d'un homme embrassant une femme, intérieur plein d'oiseaux, ossuaire aux deux petites têtes de mort ; fût de croix à branches coupées au cimetière.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "flaubert-i0012",
+   "page": "chap. VIII",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Église de Kérity (Sainte-Thumette)",
+     "commune": "Penmarc'h"
+    },
+    {
+     "kind": "fiche",
+     "id": "port-du-guilvinec"
+    }
+   ],
+   "text": "Kérity : ruines de l'église « des Templiers », tour où ils montent ; les marins y placent Ys, parlent d'une messe en mer sur ses ruines (témoignages contradictoires) et de pierres taillées visibles sous l'eau.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "flaubert-i0013",
+   "page": "chap. VIII",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-de-la-torche"
+    }
+   ],
+   "text": "« La Torche. — Crevasse. Grand rocher comme un peulvan, vagues retombant en cascade. »",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "flaubert-i0014",
+   "page": "chap. VIII",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "languidou"
+    },
+    {
+     "kind": "fiche",
+     "id": "tronoen"
+    }
+   ],
+   "text": "De la Torche à Plovan : immense plaine vert pâle, sables, hutte aux canards sauvages, troupeau noir de moutons ; soirée à Plovan avec M. Bataille, douanier retraité (Inde, Waterloo), l'instituteur et un cordonnier.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "flaubert-i0015",
+   "page": "chap. VIII",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Côte de Plovan à Audierne",
+     "commune": "Pouldreuzic / Plozévet"
+    }
+   ],
+   "text": "De Plovan à Audierne au bord de la mer, une chapelle laissée à droite (probablement Penhors), paysans travaillant le varech.",
+   "interet": "faible",
+   "statut": "nouvelle"
   }
  ],
  "photos": []

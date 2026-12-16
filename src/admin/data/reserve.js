@@ -17208,5 +17208,252 @@ export default [
     ],
     "origin": "Textes anciens (Cambry, Fréminville, Flaubert) — grille 5/10",
     "score": 5
+  },
+  {
+    "id": "anc-chateau-pont-l-abbe-cent-vingt-navires-dans-le-port",
+    "place": "chateau-pont-l-abbe",
+    "type": "anecdote",
+    "title": "Cent vingt navires dans le port",
+    "item": {
+      "title": "Cent vingt navires dans le port",
+      "text": "En 1794, Jacques Cambry écrit que Pont-l'Abbé commerçait avec la Catalogne, Sète, Nantes et Bordeaux. Des barques de 20 à 150 tonneaux y chargeaient sardines, congres, merlus, juliennes et raies séchées. On aurait vu jusqu'à cent vingt bâtiments dans le port de la petite ville.",
+      "note": 6,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Cambry, Voyage dans le Finistère, 1799, t. III, p. 44"
+      }
+    ],
+    "origin": "Textes anciens (Cambry, Fréminville, Flaubert) — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "anc-chateau-pont-l-abbe-des-artichauts-de-vingt-et-un-pouces",
+    "place": "chateau-pont-l-abbe",
+    "type": "anecdote",
+    "title": "Des artichauts de vingt et un pouces",
+    "item": {
+      "title": "Des artichauts de vingt et un pouces",
+      "text": "En 1794, le maire de Pont-l'Abbé assure à Jacques Cambry avoir mesuré des artichauts de vingt et un pouces de tour, environ 57 centimètres, et des choux-fleurs de quinze à seize pouces de diamètre. Selon Cambry, fruits et légumes y mûrissent un mois plus tôt qu'à Quimper.",
+      "note": 6,
+      "theme": "insolite"
+    },
+    "sources": [
+      {
+        "label": "Cambry, Voyage dans le Finistère, 1799, t. III, p. 45"
+      }
+    ],
+    "origin": "Textes anciens (Cambry, Fréminville, Flaubert) — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "anc-chateau-pont-l-abbe-le-basvanal-aux-bas-depareilles",
+    "place": "chateau-pont-l-abbe",
+    "type": "anecdote",
+    "title": "Le basvanal aux bas dépareillés",
+    "item": {
+      "title": "Le basvanal aux bas dépareillés",
+      "text": "En 1794, Jacques Cambry note que dans les campagnes de Pont-l'Abbé, les mariages sont arrangés par des tailleurs, les basvanal. Pour réussir leur demande, ils portent un bas rouge et un bas bleu, et rebroussent chemin s'ils croisent une pie, oiseau de mauvais augure.",
+      "note": 6,
+      "theme": "croyances"
+    },
+    "sources": [
+      {
+        "label": "Cambry, Voyage dans le Finistère, 1799, t. III, p. 47"
+      }
+    ],
+    "origin": "Textes anciens (Cambry, Fréminville, Flaubert) — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "anc-chateau-pont-l-abbe-les-pecheuses-de-l-ile-tudy-sous",
+    "place": "chateau-pont-l-abbe",
+    "type": "anecdote",
+    "title": "Les pêcheuses de l'Île-Tudy sous la halle",
+    "item": {
+      "title": "Les pêcheuses de l'Île-Tudy sous la halle",
+      "text": "En 1794, Jacques Cambry décrit les femmes de l'Île-Tudy : en plein hiver, elles ramassent huîtres, crevettes et moules dans l'eau jusqu'à la taille. Trois heures avant le jour, mouillées et sans feu, elles attendent sous la halle de Pont-l'Abbé l'ouverture du marché.",
+      "note": 6,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Cambry, Voyage dans le Finistère, 1799, t. III, p. 49"
+      }
+    ],
+    "origin": "Textes anciens (Cambry, Fréminville, Flaubert) — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "anc-chateau-pont-l-abbe-la-fete-de-l-aire-neuve",
+    "place": "chateau-pont-l-abbe",
+    "type": "anecdote",
+    "title": "La fête de l'aire neuve",
+    "item": {
+      "title": "La fête de l'aire neuve",
+      "text": "En 1847, près de Pont-l'Abbé, Flaubert assiste à l'inauguration d'une aire à battre. Deux sonneurs de biniou, montés sur le mur de la cour, jouent sans s'arrêter, et deux longues files de danseurs tournent pendant près d'une heure. On vend des noix, du cidre et de l'eau-de-vie. À l'heure dite, le commissaire de police sort sa montre et fait disperser l'assemblée.",
+      "note": 6,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Flaubert, Par les champs et par les grèves, chap. VII"
+      }
+    ],
+    "origin": "Textes anciens (Cambry, Fréminville, Flaubert) — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "anc-chateau-pont-l-abbe-herve-ii-tombe-devant-saint-james",
+    "place": "chateau-pont-l-abbe",
+    "type": "anecdote",
+    "title": "Hervé II tombé devant Saint-James",
+    "item": {
+      "title": "Hervé II tombé devant Saint-James",
+      "text": "Le chevalier de Fréminville retrace en 1835 la carrière des barons du Pont : l'un d'eux aide à fonder les Cordeliers de Quimper en 1232, un autre reçoit en 1344 une lettre d'Édouard III d'Angleterre pour sa fidélité à Montfort, Hervé II est tué en 1426 au siège de Saint-James-de-Beuvron, et un baron se distingue à Saint-Aubin-du-Cormier en 1488.",
+      "note": 5,
+      "theme": "personnages"
+    },
+    "sources": [
+      {
+        "label": "Fréminville, Antiquités de la Bretagne. Finistère, 1835, p. 120-121"
+      }
+    ],
+    "origin": "Textes anciens (Cambry, Fréminville, Flaubert) — grille 5/10",
+    "score": 5
+  },
+  {
+    "id": "anc-phare-eckmuhl-la-rue-des-argentiers",
+    "place": "phare-eckmuhl",
+    "type": "anecdote",
+    "title": "La rue des Argentiers",
+    "item": {
+      "title": "La rue des Argentiers",
+      "text": "En 1835, le chevalier de Fréminville note qu'entre Penmarc'h et Kérity, les sentiers qui serpentent parmi les ruines gardent des noms de rues : la Grande Rue, la rue des Marchands, la rue des Argentiers, c'est-à-dire des orfèvres. Il signale aussi les restes d'une jetée en pierres de taille partant de Kérity.",
+      "note": 6,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Fréminville, Antiquités de la Bretagne. Finistère, 1835, p. 111"
+      }
+    ],
+    "origin": "Textes anciens (Cambry, Fréminville, Flaubert) — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "anc-phare-eckmuhl-les-maisons-fortes-de-kerity",
+    "place": "phare-eckmuhl",
+    "type": "anecdote",
+    "title": "Les maisons fortes de Kérity",
+    "item": {
+      "title": "Les maisons fortes de Kérity",
+      "text": "En 1835, Fréminville décrit à Kérity-Penmarc'h de grandes maisons des XIVe et XVe siècles, entourées d'un mur crénelé à mâchicoulis et flanquées d'une tour à petit beffroi, pour sonner l'alarme quand les pirates approchaient. Sur l'une d'elles, il voit l'écusson des Cheffontaines.",
+      "note": 6,
+      "theme": "patrimoine"
+    },
+    "sources": [
+      {
+        "label": "Fréminville, Antiquités de la Bretagne. Finistère, 1835, p. 101-102"
+      }
+    ],
+    "origin": "Textes anciens (Cambry, Fréminville, Flaubert) — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "anc-phare-eckmuhl-a-verifier-l-ordonnance-de-1404",
+    "place": "phare-eckmuhl",
+    "type": "anecdote",
+    "title": "À vérifier : l'ordonnance de 1404",
+    "item": {
+      "title": "À vérifier : l'ordonnance de 1404",
+      "text": "Fréminville cite une ordonnance du duc Jean V, qu'il date de 1404, interdisant d'exporter beurre, porcs, cuirs et autres vivres, sauf vins, poissons, froment, seigle et sel, parce que les paysans quittaient leurs champs pour le négoce. Il la rattache à Penmarc'h, ce que le texte cité ne dit pas.",
+      "note": 4,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Fréminville, Antiquités de la Bretagne. Finistère, 1835, p. 110-111"
+      }
+    ],
+    "origin": "Textes anciens (Cambry, Fréminville, Flaubert) — grille 4/10",
+    "score": 4
+  },
+  {
+    "id": "anc-usine-a-galets-treguennec-des-galets-comme-des-sables-mouvants",
+    "place": "usine-a-galets-treguennec",
+    "type": "anecdote",
+    "title": "Des galets comme des sables mouvants",
+    "item": {
+      "title": "Des galets comme des sables mouvants",
+      "text": "En 1794, Jacques Cambry rapporte un « effet très singulier » sur la côte de Plovan : quand l'eau douce met les galets en mouvement, ils s'affaissent comme des sables mouvants et pourraient engloutir hommes et chevaux.",
+      "note": 6,
+      "theme": "insolite"
+    },
+    "sources": [
+      {
+        "label": "Cambry, Voyage dans le Finistère, 1799, t. II, p. 265"
+      }
+    ],
+    "origin": "Textes anciens (Cambry, Fréminville, Flaubert) — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "anc-pointe-de-la-torche-une-digue-contre-les-sables",
+    "place": "pointe-de-la-torche",
+    "type": "anecdote",
+    "title": "Une digue contre les sables",
+    "item": {
+      "title": "Une digue contre les sables",
+      "text": "En 1794, Jacques Cambry juge « urgent » de faire une digue à Naot-Ven pour arrêter les sables qui menacent de couvrir les terres fécondes de la commune.",
+      "note": 4,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Cambry, Voyage dans le Finistère, 1799, t. III, p. 59 (lieu non identifié)"
+      }
+    ],
+    "origin": "Textes anciens (Cambry, Fréminville, Flaubert) — grille 4/10",
+    "score": 4
+  },
+  {
+    "id": "anc-tronoen-le-menhir-couche-du-buec",
+    "place": "tronoen",
+    "type": "anecdote",
+    "title": "Le menhir couché du Buec",
+    "item": {
+      "title": "Le menhir couché du Buec",
+      "text": "En 1835, le chevalier de Fréminville signale près de Traon-Houarn les ruines pittoresques de Notre-Dame du Buec, avec une croix remarquable et un menhir renversé. Entre les deux chapelles se dresse un autre menhir, haut de quinze pieds.",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [
+      {
+        "label": "Fréminville, Antiquités de la Bretagne. Finistère, 1835, p. 115"
+      }
+    ],
+    "origin": "Textes anciens (Cambry, Fréminville, Flaubert) — grille 5/10",
+    "score": 5
+  },
+  {
+    "id": "anc-sainte-marine-un-port-pour-la-compagnie-des-indes",
+    "place": "sainte-marine",
+    "type": "anecdote",
+    "title": "Un port pour la Compagnie des Indes ?",
+    "item": {
+      "title": "Un port pour la Compagnie des Indes ?",
+      "text": "En 1794, Jacques Cambry écrit que des frégates peuvent s'abriter dans la rade de Bénodet, et que la Compagnie des Indes aurait eu le projet d'y faire un port.",
+      "note": 5,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Cambry, Voyage dans le Finistère, 1799, t. III, p. 14-15"
+      }
+    ],
+    "origin": "Textes anciens (Cambry, Fréminville, Flaubert) — grille 5/10",
+    "score": 5
   }
 ];

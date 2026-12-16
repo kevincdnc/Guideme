@@ -723,6 +723,472 @@
    "interet": "faible",
    "statut": "contredit",
    "flag": "doute"
+  },
+  {
+   "id": "cambry-i0053",
+   "page": "t. III, p. 41-42",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "chateau-pont-l-abbe"
+    }
+   ],
+   "text": "En 1794, le château de Pont-l'Abbé est flanqué de deux tours : l'une est détruite, la municipalité occupe l'autre. Il est passé des Rohan aux Richelieu.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "cambry-i0054",
+   "page": "t. III, p. 42",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "chateau-pont-l-abbe"
+    }
+   ],
+   "text": "Les barons percevaient 50 sous par mariage et autant par nouvel habitant. Droit de « viande à garçon » : les métayers nourrissent le sergent venu réclamer les rentes, sans qu'il puisse emporter de viande. Les plus anciens titres des archives du château ne remontaient qu'à 1300. Les rentes de la baronnie : 40 à 50 000 livres.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "cambry-i0055",
+   "page": "t. III, p. 42-43",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "chateau-pont-l-abbe"
+    }
+   ],
+   "text": "Un grand voyer, vassal de Pont-l'Abbé, portait une baguette blanche aux jugements et en conduisant les prisonniers. Les seigneurs de Pont-Château et de Pont-l'Abbé se disaient barons des États.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "cambry-i0056",
+   "page": "t. III, p. 43",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "chateau-pont-l-abbe"
+    }
+   ],
+   "text": "Le couvent des Carmes, vendu comme bien national, est occupé par un particulier. On y a saisi cinq tableaux et 1 600 à 1 700 volumes envoyés à Quimper. On vantait la rose de l'église. Cambry recommande aux architectes les voûtes surbaissées des caves et cuisines du château.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "cambry-i0057",
+   "page": "t. III, p. 44",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "chateau-pont-l-abbe"
+    }
+   ],
+   "text": "Pont-l'Abbé commerçait avec la Catalogne, Sète, Nantes et Bordeaux : des barques de 20 à 150 tonneaux y portaient sardines, congres, merlus, juliennes et raies sèches. On a vu jusqu'à 120 bâtiments dans le port.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "cambry-i0058",
+   "page": "t. III, p. 44-45",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "chateau-pont-l-abbe"
+    }
+   ],
+   "text": "Terres « d'une incroyable fécondité » : primeurs en avance d'un mois sur Quimper. Le maire dit avoir mesuré des artichauts de 21 pouces de tour et des choux-fleurs de 15 à 16 pouces de diamètre.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "cambry-i0059",
+   "page": "t. III, p. 47",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "chateau-pont-l-abbe"
+    }
+   ],
+   "text": "La soule est proscrite depuis que plus de quarante hommes se sont noyés dans l'étang de Pont-l'Abbé en la poursuivant.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "cambry-i0060",
+   "page": "t. III, p. 47-48",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "chateau-pont-l-abbe"
+    }
+   ],
+   "text": "Coutumes du canton : le basvanal (tailleur entremetteur des mariages) porte un bas rouge et un bas bleu et rebrousse chemin s'il voit une pie ; pain noir au cou de l'enfant porté au baptême ; deux corbeaux présidant à chaque maison ; crêpes et repas pour les morts le 1er novembre ; courses de chevaux aux noces.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "cambry-i0061",
+   "page": "t. III, p. 49-50",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Île-Tudy",
+     "commune": "Île-Tudy"
+    }
+   ],
+   "text": "Les femmes de l'Île-Tudy, dans l'eau jusqu'à mi-corps en hiver pour les huîtres et les moules, attendent trois heures avant le jour sous la halle de Pont-l'Abbé l'ouverture du marché. Proverbe : « Ar gurunen o gloar » (« ils sont couronnés de gloire »).",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "cambry-i0062",
+   "page": "t. III, p. 50",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Île Chevalier",
+     "commune": "Pont-l'Abbé"
+    }
+   ],
+   "text": "L'île Chevalier, à une demi-lieue de Pont-l'Abbé, porte une ruine que l'on dit un château du roi Gradlon. Plus d'une lieue de tour, une douzaine de petits villages.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "cambry-i0063",
+   "page": "t. III, p. 46",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "port-du-guilvinec"
+    }
+   ],
+   "text": "L'Île-Tudy, Penmarc'h et le Guilvinec fournissent beaucoup d'hommes à la maistrance des vaisseaux de l'État et beaucoup de pilotes côtiers.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "cambry-i0064",
+   "page": "t. III, p. 40",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "tronoen"
+    }
+   ],
+   "text": "Moutons noirs à Penmarc'h, Plomeur et Saint-Jean (Trolimon). Pont-l'Abbé fournit beaucoup de légumes, Penmarc'h de superbes moissons de froment.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "cambry-i0065",
+   "page": "t. III, p. 52",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quelarn"
+    },
+    {
+     "kind": "fiche",
+     "id": "allee-couverte-lesconil"
+    }
+   ],
+   "text": "Les habitants de Pont-l'Abbé appellent les dolmens « ti Gauriquet », la maison des Gauric, génies qui dansent autour des pierres.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "cambry-i0066",
+   "page": "t. III, p. 53",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Dolmens de la route de Pont-l'Abbé à Penmarc'h",
+     "commune": "Plomeur"
+    }
+   ],
+   "text": "Cambry a vu des « monuments druidiques » sur la route de Pont-l'Abbé à Penmarc'h.",
+   "interet": "faible",
+   "statut": "deja"
+  },
+  {
+   "id": "cambry-i0067",
+   "page": "t. III, p. 56",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "port-du-guilvinec"
+    }
+   ],
+   "text": "Messe annuelle dite en bateau au-dessus de pierres immergées entre le Guilvinec et Penmarc'h.",
+   "interet": "fort",
+   "statut": "deja"
+  },
+  {
+   "id": "cambry-i0068",
+   "page": "t. III, p. 57-59",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "chateau-pont-l-abbe"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-eckmuhl"
+    }
+   ],
+   "text": "Travaux réclamés : le pont de Pont-l'Abbé, dangereux, où passent 50 charrettes par jour ; un quai de 90 toises dont 28 sont faites ; curer le port jusqu'à Rosquerneau ; faire sauter la pointe de l'île Garo ; réparer les ponts entre Penmarc'h, Kérity et Pont-l'Abbé. Les chemins de cette côte sont « les plus mauvais de la Bretagne » : plus de cent mares, cheval quatre fois à la nage. Une digue est urgente à Naot-Ven contre les sables.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "cambry-i0069",
+   "page": "t. III, p. 59-60",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "rochers-saint-guenole"
+    }
+   ],
+   "text": "Cambry attend une tempête pour aller à Penmarc'h ; les habitants quittent leur travail pour regarder la mer ; rien de ce qu'il a vu (Saint-Domingue, Gibraltar, Douvres en 1787, Amalfi) ne lui a donné l'idée de l'Océan frappant les rochers de Penmarc'h.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "cambry-i0070",
+   "page": "t. III, p. 60",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-de-la-torche"
+    }
+   ],
+   "text": "La torche de Penmarc'h est un rocher séparé de la terre par un passage nommé le Saut-du-Moine, où la mer se précipite ; on lui prête le bruit entendu au loin dans la campagne.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "cambry-i0071",
+   "page": "t. III, p. 61",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-eckmuhl"
+    }
+   ],
+   "text": "Les ruines de Penmarc'h « annoncent une très grande population » ; pour les gens du pays ce sont celles de la ville d'Ys ; on y faisait un immense commerce de salaisons.",
+   "interet": "moyen",
+   "statut": "deja"
+  },
+  {
+   "id": "cambry-i0072",
+   "page": "t. III, p. 61",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-eckmuhl"
+    }
+   ],
+   "text": "Le curé de Penmarc'h nourrit Cambry de trois poulardes et d'un vin de Ségur trouvé sur le rivage ; sa soutane est faite de 500 pièces.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "cambry-i0073",
+   "page": "t. III, p. 61-62",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-eckmuhl"
+    }
+   ],
+   "text": "« On construit un phare à Penmarck, il n'en est point de plus nécessaire aux marins. » Par vent de sud-ouest, l'écume cache le phare et la tour carrée jusqu'à Saint-Pierre.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "cambry-i0074",
+   "page": "t. III, p. 222-224 (note)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "rochers-saint-guenole"
+    },
+    {
+     "kind": "fiche",
+     "id": "usine-a-galets-treguennec"
+    }
+   ],
+   "text": "Thomas Yvin dit Philopen, de Saint-Guénolé, né à Tréguennec, 78 ans, a longtemps vécu dans les rochers de la côte de Penmarc'h ; invaincu à la lutte.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "cambry-i0075",
+   "page": "t. II, p. 81",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-eckmuhl"
+    }
+   ],
+   "text": "Cambry voit dans les côtes de Roscoff à Penmarc'h les traces de « grandes fractures du globe » : théorie, non reprise.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "cambry-i0076",
+   "page": "t. II, p. 245",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-eckmuhl"
+    }
+   ],
+   "text": "Selon Cambry, la côte de Penmarc'h au Raz était couverte de villes considérables (Ys, ruines de Penmarc'h…) : théorie celtomane, non reprise.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "cambry-i0077",
+   "page": "t. II, p. 262-263",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "languidou"
+    },
+    {
+     "kind": "fiche",
+     "id": "usine-a-galets-treguennec"
+    }
+   ],
+   "text": "Pillage des épaves : une « digue de cailloux vis-à-vis Plovan » où les habitants se rassemblent contre les soldats ; la même année, à Plozévet et Plovan, la troupe renvoyée et une caisse de médicaments avalée.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "cambry-i0078",
+   "page": "t. II, p. 263",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-de-la-torche"
+    }
+   ],
+   "text": "« Dans les tems reculés », on pendait un fanal à la tête d'une vache pour attirer les navires ; la même ruse est prêtée aux habitants du Pont-Euxin.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "cambry-i0079",
+   "page": "t. II, p. 263-264",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "La Gamelle",
+     "commune": "Audierne"
+    }
+   ],
+   "text": "Sur un rocher au large d'Audierne, on voit les âmes de Gradlon et de Dahut sous la forme de deux corbeaux.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "cambry-i0080",
+   "page": "t. II, p. 265",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "languidou"
+    }
+   ],
+   "text": "« On assure qu'autrefois Plovan était un port » : organeaux trouvés dans une prairie éloignée du rivage, fixés à de vieux murs.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "cambry-i0081",
+   "page": "t. II, p. 265",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "usine-a-galets-treguennec"
+    }
+   ],
+   "text": "Sur la côte de Plovan, quand l'eau douce met les galets en mouvement, ils s'affaissent comme des sables mouvants et pourraient engloutir hommes et chevaux.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "cambry-i0082",
+   "page": "t. II, p. 266",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "usine-a-galets-treguennec"
+    }
+   ],
+   "text": "La côte est plate d'Audierne à Penmarc'h, semée de débris de vaisseaux. Signaux mal placés entre Penmarc'h et Audierne : il faudrait des postes intermédiaires (Penhors, Plonéour).",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "cambry-i0083",
+   "page": "t. III, p. 14-15",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "sainte-marine"
+    }
+   ],
+   "text": "Des frégates peuvent s'abriter dans la rade de Bénodet ; la Compagnie des Indes aurait eu le projet d'y faire un port.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "cambry-i0084",
+   "page": "éd. 1836, p. 158 et notes",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Église Saint-Nonna",
+     "commune": "Penmarc'h"
+    }
+   ],
+   "text": "Statue d'albâtre de saint Jean, haute de sept pieds, barbe et cheveux dorés, vue par Cambry à Kérity ; en 1836, elle est dans l'église de Penmarc'h, à gauche du chœur, et quatre bas-reliefs d'albâtre du XIVe siècle sont au presbytère.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "cambry-i0085",
+   "page": "éd. 1836, note p. 163",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "chateau-pont-l-abbe"
+    }
+   ],
+   "text": "Note de l'édition 1836 : le couvent des Carmes fondé par Hervé (1383 selon la Topographie) garde un cloître gothique « parfaitement conservé » ; Pont-l'Abbé pris par les troupes du roi en 1591 (OCR « 1581 »).",
+   "interet": "faible",
+   "statut": "contredit",
+   "flag": "doute"
   }
  ],
  "photos": []
