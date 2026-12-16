@@ -9997,6 +9997,58 @@
    "text": "Bibliographie : Frédéric Tanter, « Notre-Dame des Naufragés », Société archéologique du Finistère, 1998 ; Hyacinthe Le Carguet, « La morue du Raz de Fontenoy », Bulletin SAF 1910 ; René Pichavant, Les Pierres de la liberté, 1980 ; Renée Conan et Annie Laurent, Femmes de Plogoff, 1981 ; Gérard Borvon, Plogoff, un combat pour demain, 2004.",
    "interet": "faible",
    "statut": "nouvelle"
+  },
+  {
+   "id": "cap-i960",
+   "page": "96",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "De 1847 à 1852, on construit le môle du Raoulic, complété par le chemin de halage à partir de 1859. En 1856, année faste, on construit le phare du Raoulic et le pont entre les deux rives du Goyen, qui met fin à l'existence chaotique d'un passeur.",
+   "interet": "moyen",
+   "statut": "deja"
+  },
+  {
+   "id": "cap-i961",
+   "page": "96",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Séverin Le Duff de Mésonan, militaire de carrière et fidèle de Napoléon III, participe au coup de main de Boulogne du 6 août 1840 et passe huit ans en prison. Quand le prince accède au pouvoir, sa fortune est faite : député en mars 1852, maire d'Audierne en 1857 (jusqu'en 1871), sénateur d'Empire, vice-président du Conseil général du Finistère. Il œuvre pour les routes et les ports du Cap-Sizun. Mort en 1872 à 91 ans, il est enterré à Audierne.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "cap-i962",
+   "page": "96",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Les Delécluse, présents dans le commerce maritime audiernais depuis 1640 environ, ajoutent au siècle suivant les presses à sardines, puis le nom de leur terre de Trévoëdal (en Beuzec). Jean-Baptiste, né à Audierne en 1751, est sénéchal du marquisat de Pont-Croix (1788-1790), juge de paix de Pont-Croix (1792-1797), puis président du tribunal civil. Leurs descendants tiennent les châteaux de Locquéran (Amédée, côté Plouhinec) et de Keristum (Émile de Lécluse, côté Audierne).",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "cap-i963",
+   "page": "habitat (J.-F. Simon)",
+   "dests": [
+    {
+     "kind": "pays",
+     "id": "cap-sizun"
+    }
+   ],
+   "text": "Maisons rurales du Cap-Sizun : façades régulières, espace de service (drustuilh) derrière la salle commune ; pierre de taille employée dès le début du XIXe siècle pour les chaînages et encadrements. Les soues à cochons ont une fausse ouverture où l'on verse la pâtée par une pierre inclinée jusqu'à l'auge ; le puits, près de la cuisine, a un conduit dans le mur qui verse l'eau dans une auge intérieure. Beaucoup de ces maisons sont aujourd'hui des gîtes ruraux.",
+   "interet": "faible",
+   "statut": "nouvelle"
   }
  ],
  "photos": [

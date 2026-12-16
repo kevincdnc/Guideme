@@ -9246,7 +9246,7 @@ export default [
     "title": "Tranché : début du chemin de halage",
     "item": {
       "title": "Tranché : début du chemin de halage",
-      "text": "La fiche dit le chemin de halage construit « à partir de 1859 ». Le livre Cap-Sizun (2005, p. 105) écrit « à partir de 1858 », pour 530 m du Raoulic au Vieux Môle, prolongés par la passerelle des Capucins (122 m). Tranché : On garde 1859, date de l'Inventaire du patrimoine (POP IA00006078) ; le livre dit 1858 (début des travaux probable)."
+      "text": "La fiche dit le chemin de halage construit « à partir de 1859 ». Le livre Cap-Sizun (2005, p. 105) écrit « à partir de 1858 », pour 530 m du Raoulic au Vieux Môle, prolongés par la passerelle des Capucins (122 m). Tranché : On garde 1859 : Inventaire du patrimoine (POP IA00006078), et le même livre écrit lui-même 1859 en p. 96."
     },
     "sources": [
       {
@@ -11635,5 +11635,45 @@ export default [
     ],
     "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 216 — grille 7/10",
     "score": 7
+  },
+  {
+    "id": "cap-audierne-le-duff-mesonan",
+    "place": "audierne",
+    "info": "cap-i961",
+    "type": "anecdote",
+    "title": "Le maire qui avait fait de la prison pour l'Empereur",
+    "item": {
+      "title": "Le maire qui avait fait de la prison pour l'Empereur",
+      "text": "Séverin Le Duff de Mésonan suit le futur Napoléon III dans sa tentative de coup de force à Boulogne, le 6 août 1840 : l'affaire échoue et lui vaut huit ans de prison. Quand le prince arrive au pouvoir, sa fidélité est récompensée : député en 1852, maire d'Audierne de 1857 à 1871, sénateur d'Empire. Il fait améliorer les routes et les ports du Cap-Sizun, et meurt en 1872, à 91 ans. Il est enterré à Audierne.",
+      "note": 7,
+      "theme": "personnages"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 96"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun… » (Duigou et Le Boulanger, 2005), p. 96 — grille 7/10 (à recouper)",
+    "score": 7
+  },
+  {
+    "id": "cap-audierne-delecluse",
+    "place": "audierne",
+    "info": "cap-i962",
+    "type": "anecdote",
+    "title": "Les Delécluse, une dynastie audiernaise",
+    "item": {
+      "title": "Les Delécluse, une dynastie audiernaise",
+      "text": "Présente dans le commerce maritime d'Audierne depuis 1640 environ, la famille Delécluse se lance au siècle suivant dans les presses à sardines. Jean-Baptiste, né à Audierne en 1751, devient sénéchal du marquisat de Pont-Croix, puis juge de paix et président du tribunal civil. Au XIXe siècle, les châteaux de Locquéran et de Keristum se font face de part et d'autre du Goyen.",
+      "note": 5,
+      "theme": "personnages"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 96"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun… » (Duigou et Le Boulanger, 2005), p. 96 — grille 5/10",
+    "score": 5
   }
 ];
