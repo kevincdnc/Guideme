@@ -14,6 +14,9 @@ import mps2003 from './mps-2003.json';
 import rds1893 from './rds-1893.json';
 import cap2005 from './cap-2005.json';
 import lcgBsaf from './lcg-bsaf.json';
+import cambry1799 from './cambry-1799.json';
+import frem1835 from './frem-1835.json';
+import flaubert1847 from './flaubert-1847.json';
 
 export const DOCUMENTS = [
   {
@@ -315,9 +318,81 @@ export const DOCUMENTS = [
       ],
     },
   },
+  {
+    id: 'cambry-1799',
+    type: 'Livre',
+    title: 'Voyage dans le Finistère, ou État de ce département en 1794 et 1795',
+    author: 'Jacques Cambry',
+    publisher: 'Paris, an VII (3 tomes) ; réédition annotée par Émile Souvestre, Brest, 1836 (domaine public)',
+    year: 1799,
+    url: 'https://archive.org/details/voyagedanslefini02camb',
+    scanned: '2026-12-16',
+    status: 'Lu',
+    missing: 'Texte reconnu automatiquement sur archive.org (coquilles) ; seuls les passages sur le Cap Sizun et le Pays bigouden ont été lus',
+    summary: "Le plus ancien état des lieux du Finistère, rédigé par le commissaire du département en l'an II : population, cultures, pêche, costumes, monuments, routes, district par district.",
+    novelty: "L'état des lieux de 1794 : île de Sein (344 habitants, un seul arbre), Audierne et Pont-Croix au sortir de l'Ancien Régime, le raz et la baie des Trépassés, Penmarc'h ruiné. Cambry est celtomane et parfois méprisant : ses constats de témoin sont repris, ses théories attribuées, ses jugements écartés.",
+    rating: {
+      score: 4,
+      verdict: "Le témoin le plus ancien : irremplaçable pour l'état des lieux de 1794, à lire avec recul.",
+      criteria: [
+        ['Faits neufs pour nos fiches', 'Constats datés de 1794 sur une dizaine de fiches'],
+        ['Publié sur le site', 'Récits et anecdotes complétés ; le reste en réserve'],
+        ['Fiabilité', "Bonne pour ce qu'il a vu ; théories druidiques et exagérations attribuées"],
+        ['Images utilisables', "Gravures de l'édition de 1836, libres de droits"],
+      ],
+    },
+  },
+  {
+    id: 'frem-1835',
+    type: 'Livre',
+    title: 'Antiquités de la Bretagne. Finistère, seconde partie (Cornouaille)',
+    author: 'Chevalier de Fréminville',
+    publisher: 'Brest, 1835 (domaine public)',
+    year: 1835,
+    url: 'https://archive.org/details/bub_gb_8k4bAAAAYAAJ',
+    scanned: '2026-12-16',
+    status: 'Lu',
+    missing: 'Texte reconnu automatiquement sur archive.org (très abîmé par endroits)',
+    summary: 'Inventaire des monuments anciens de Cornouaille vus vers 1830 : mégalithes, églises, châteaux, avec des textes anciens (dont le chanoine Moreau, vers 1600).',
+    novelty: "Des monuments décrits tels qu'ils étaient vers 1830, dont certains disparus depuis (allée couverte de Poulhan, chemin d'Ahès, ruines de Trouguer). Interprétations druidiques dépassées, toujours attribuées.",
+    rating: {
+      score: 3,
+      verdict: 'Un antiquaire précieux pour les monuments disparus, aux interprétations datées.',
+      criteria: [
+        ['Faits neufs pour nos fiches', 'Descriptions de monuments vers 1830'],
+        ['Publié sur le site', "Compléments de récits et d'anecdotes ; le reste en réserve"],
+        ['Fiabilité', 'Descriptions fiables ; dates et druides à prendre avec recul'],
+        ['Images utilisables', "Planches de l'ouvrage, libres de droits"],
+      ],
+    },
+  },
+  {
+    id: 'flaubert-1847',
+    type: 'Livre',
+    title: 'Par les champs et par les grèves (Bretagne)',
+    author: 'Gustave Flaubert (voyage de 1847 avec Maxime Du Camp)',
+    publisher: 'Texte publié en 1886, domaine public (Wikisource)',
+    year: 1847,
+    url: 'https://fr.wikisource.org/wiki/Par_les_champs_et_par_les_gr%C3%A8ves/Bretagne',
+    scanned: '2026-12-16',
+    status: 'Lu',
+    missing: 'Texte complet sur Wikisource',
+    summary: "Le voyage à pied de Flaubert et Du Camp en Bretagne en 1847 : Quimper, Pont-l'Abbé, Penmarc'h, Audierne, la pointe du Raz, Douarnenez, Crozon.",
+    novelty: "Le regard d'un grand écrivain sur nos lieux en 1847 : citations courtes dans les récits et les anecdotes (pointe du Raz, baie des Trépassés, Audierne, Pont-Croix, Pays bigouden). Pas une source d'histoire.",
+    rating: {
+      score: 3,
+      verdict: 'Des phrases fortes et des choses vues en 1847, à citer avec parcimonie.',
+      criteria: [
+        ['Faits neufs pour nos fiches', 'Peu de faits, surtout des impressions datées'],
+        ['Publié sur le site', 'Citations dans quelques récits et anecdotes'],
+        ['Fiabilité', "Témoin direct ; jugements d'écrivain, jamais repris comme faits"],
+        ['Images utilisables', 'Aucune'],
+      ],
+    },
+  },
 ];
 
-export const DATA = { 'biet-2020': biet2020, 'ptp-2026': ptp2026, 'qda-2012': qda2012, 'dnz-2000': dnz2000, 'gou-2001': gou2001, 'hpb-2002': hpb2002, 'csz-2014': csz2014, 'mps-2003': mps2003, 'rds-1893': rds1893, 'cap-2005': cap2005, 'lcg-bsaf': lcgBsaf };
+export const DATA = { 'biet-2020': biet2020, 'ptp-2026': ptp2026, 'qda-2012': qda2012, 'dnz-2000': dnz2000, 'gou-2001': gou2001, 'hpb-2002': hpb2002, 'csz-2014': csz2014, 'mps-2003': mps2003, 'rds-1893': rds1893, 'cap-2005': cap2005, 'lcg-bsaf': lcgBsaf, 'cambry-1799': cambry1799, 'frem-1835': frem1835, 'flaubert-1847': flaubert1847 };
 
 // Pays traditionnel d'une commune sans fiche (pour ranger les lieux à créer). Absent : « Autres pays ».
 export const COMMUNE_PAYS = {

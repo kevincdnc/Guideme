@@ -1,0 +1,729 @@
+{
+ "infos": [
+  {
+   "id": "cambry-i0001",
+   "page": "t. II, p. 241",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Sur la côte du district, on sèche au soleil congres, juliennes et merlus, vendus aux Catalans ; Audierne seule en expédiait pour 30 000 francs par an. On assurait que le congre ainsi préparé servait aux teintures espagnoles.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "cambry-i0002",
+   "page": "t. II, p. 264",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "La Gamelle (« le Cammer ») découvre de cinq pieds aux grandes marées et rend l'entrée d'Audierne dangereuse. Les habitants y voient le débris d'une ville fameuse étendue de Penmarc'h au Raz, et voient sur un rocher les âmes de Gradlon et de Dahut en deux corbeaux. On demande d'y bâtir une jetée.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "cambry-i0003",
+   "page": "t. II, p. 265",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Selon Cambry, le commerce se faisait autrefois plus directement d'Audierne que de Morlaix avec l'Espagne ; on y séchait même des morues. Un « impôt mal calculé » a ruiné la ville, le port s'est comblé, les quais abandonnés se sont démolis. On exportait aussi des grains, et les navires revenaient chargés de vins, de planches et de fers.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "cambry-i0004",
+   "page": "t. II, p. 266",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Témoignage de Cambry : un hiver, la côte d'Audierne, couverte de glace, était bordée d'oranges à perte de vue après le naufrage d'un navire ; des milliers de femmes et d'enfants en remplissaient leurs sacs.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "cambry-i0005",
+   "page": "t. II, p. 266",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "La côte est plate et semée de débris de navires d'Audierne à Penmarc'h. La chaîne de signaux entre Penmarc'h et l'entrée d'Audierne est interrompue, faute de postes intermédiaires (Cambry propose Penhors, Plonéour).",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "cambry-i0006",
+   "page": "t. II, p. 266-267",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "En 1794, les habitants d'Audierne demandent deux biscayennes à 24 avirons pour sauver les navires en perdition sur leur côte ; Cambry juge la demande urgente (71 ans avant le poste de sauvetage de 1865).",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "cambry-i0007",
+   "page": "t. II, p. 267-268",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Audierne en 1794 : quais en mauvais état qu'on commence à rétablir, rues dépavées ; « tout manque » (halles, lavoirs, hôpital, moulins, médecin, chirurgien, accoucheur) ; prison de trois places ; 164 des 300 soldats du district logés au couvent des Capucins ; un tiers de la population à l'armée ; le puits des Capucins, seul du canton, a 80 pieds de profondeur ; « la poissonnerie d'Audierne égale au moins celle de Douarnenez ».",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "cambry-i0008",
+   "page": "t. II, p. 240",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Les 1 500 volumes de la bibliothèque des Capucins d'Audierne sont les seuls moyens d'instruction du district ; le maître d'hydrographie Volthier avait beaucoup d'élèves, enlevés par la réquisition.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "cambry-i0009",
+   "page": "t. II, p. 304",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    },
+    {
+     "kind": "fiche",
+     "id": "pointe-du-raz"
+    }
+   ],
+   "text": "On trouve des cristaux à la pointe du Raz et près d'Audierne.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "cambry-i0010",
+   "page": "t. II, p. 234-236",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-croix"
+    }
+   ],
+   "text": "Le district de Pont-Croix (30 communes) est en 1794 « un pays calme » : prêtres assermentés tranquilles, aucune insurrection, administration très bien tenue ; un dixième de la population à l'armée. Les pommes de terre n'y sont cultivées que depuis un an ; ni forêts ni étangs, à peine 250 journaux de taillis ; on se chauffe à la lande et au genêt.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "cambry-i0011",
+   "page": "t. II, p. 236",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-croix"
+    }
+   ],
+   "text": "Des navires de 30 à 40 tonneaux remontent le Goyen jusqu'à Pont-Croix, à une lieue de l'embouchure. Le pont de Pont-Croix a besoin de réparations ; celui entre Meilars et Mahalon est impraticable. On désire une route de Pont-Croix à Pont-l'Abbé (six lieues).",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "cambry-i0012",
+   "page": "t. II, p. 237-238",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-croix"
+    }
+   ],
+   "text": "Aucune manufacture malgré la maison vide des Ursulines ; pas de tannerie, pas de papeterie. Eaux minérales à Port-ar-Hantic, « à une portée de fusil de Pont-Croix ». Autrefois les navires de Pont-Croix allaient à Saint-Sébastien porter des fèves et rapportaient du fer.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "cambry-i0013",
+   "page": "t. II, p. 238-240",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-croix"
+    }
+   ],
+   "text": "Pont-Croix en 1794 : pavés « détestables », descente au port dangereuse, halle louée 800 francs, boucheries et cimetière dans la ville, prisons « presque toujours vides », pas d'apothicaire, hôpital de 20 à 30 malades. Promenade jusqu'au moulin de Pennahaut ; pont de 115 pas vers Kéridreuff, village « qu'on dit plus ancien que Pont-Croix » ; montagne de Mené-Bihan à l'ouest. À Locrist, débris d'une ancienne ladrerie où des Cordeliers se sont établis.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "cambry-i0014",
+   "page": "éd. 1836, note",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-croix"
+    }
+   ],
+   "text": "En 1836, le couvent des Ursulines est devenu petit séminaire : environ 300 élèves, surtout des fils de paysans destinés à la prêtrise.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "cambry-i0015",
+   "page": "éd. 1836, p. 177 (extrait d'un texte antérieur de Cambry)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-croix"
+    }
+   ],
+   "text": "Les croix des environs de Pont-Croix portent sur des massifs carrés ou triangulaires de 10 à 12 pieds de large et 7 ou 8 de haut, ornés de moulures gothiques (passage tronqué par l'OCR).",
+   "interet": "faible",
+   "statut": "contredit",
+   "flag": "doute"
+  },
+  {
+   "id": "cambry-i0016",
+   "page": "t. II, p. 261",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "baie-des-trepasses"
+    }
+   ],
+   "text": "À Cléden, traces d'un chemin de pierre de taille, Hent-Ahès, large de 70 pieds, qui va jusqu'à la baie des Trépassés ; les terres du Raz sont cultivées par les femmes, les maris pêchent et naviguent.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "cambry-i0017",
+   "page": "t. II, p. 262-263",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Plozévet et Plovan",
+     "commune": "Plozévet"
+    }
+   ],
+   "text": "En 1794, lors d'un naufrage, les habitants de Plozévet et de Plovan forcent la troupe à se retirer et pillent l'épave ; certains avalent une caisse de médicaments, qui en tue plusieurs. Récit à charge, ton méprisant : à recouper avant tout usage.",
+   "interet": "moyen",
+   "statut": "contredit",
+   "flag": "doute"
+  },
+  {
+   "id": "cambry-i0018",
+   "page": "éd. 1836, topographie",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Chapelle de Confort",
+     "commune": "Confort-Meilars"
+    }
+   ],
+   "text": "La chapelle de Confort aurait appartenu, dit-on, aux Templiers, mais l'auteur ne croit pas sa construction antérieure au XVIe siècle.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "cambry-i0019",
+   "page": "t. II, p. 237",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "reserve-cap-sizun"
+    }
+   ],
+   "text": "Sur la côte du district de Pont-Croix, on nourrit une grande quantité de moutons excellents ; la laine part à Carhaix et Morlaix, vendue en juin. Les loups sont communs sur la côte, le gibier nombreux (p. 241).",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "cambry-i0020",
+   "page": "t. II, p. 241",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-raz"
+    }
+   ],
+   "text": "« On nomme l'enfer à Plogoff » un abîme où la mer s'engouffre avec un bruit épouvantable ; les rochers du fond sont rouges et l'écume les fait paraître en mouvement.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "cambry-i0021",
+   "page": "t. II, p. 241-242",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-raz"
+    }
+   ],
+   "text": "Cambry donne à la pointe du Raz trois cents pieds de haut (environ 97 m, contre 72 m) : chiffre non repris.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "cambry-i0022",
+   "page": "t. II, p. 242",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-raz"
+    }
+   ],
+   "text": "La vue de la pointe du Raz est « sublime », surtout au coucher du soleil : île de Sein, pointe de la Chèvre, côte du Conquet, Ouessant, baie d'Audierne, Penmarc'h.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "cambry-i0023",
+   "page": "t. II, p. 242",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "baie-des-trepasses"
+    }
+   ],
+   "text": "Le plus intrépide matelot ne passe jamais devant la baie des Trépassés sans implorer le Très-Haut ; comparaison avec Charybde et Scylla.",
+   "interet": "fort",
+   "statut": "deja"
+  },
+  {
+   "id": "cambry-i0024",
+   "page": "t. II, p. 243-245",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "baie-des-trepasses"
+    }
+   ],
+   "text": "Cambry place au cap Sizun les « bouches de l'enfer » des anciens : vers de Claudien (Contre Rufin) sur la plainte des ombres au bout de la Gaule, et fable de Tzétzès (d'après Procope) des pêcheurs qui mènent de nuit une barque chargée d'âmes invisibles vers une île des morts.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "cambry-i0025",
+   "page": "t. II, p. 244",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "text": "Cambry lie les « cris des morts et des noyés qu'on croit encore entendre dans l'île de Sein » aux traditions des Sènes gauloises.",
+   "interet": "moyen",
+   "statut": "deja"
+  },
+  {
+   "id": "cambry-i0026",
+   "page": "t. II, p. 247-248",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "text": "Texte et traduction de Pomponius Mela sur les neuf prêtresses de Sena ; Cambry imagine l'île autrefois boisée et habitée (hypothèse celtomane).",
+   "interet": "faible",
+   "statut": "deja"
+  },
+  {
+   "id": "cambry-i0027",
+   "page": "t. II, p. 250-251",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "text": "Selon Forcatulus (Étienne Forcadel, XVIe s.), l'enchanteur Merlin serait né à l'île de Sein ; Cambry le range parmi les « fables ».",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "cambry-i0028",
+   "page": "t. II, p. 251-252",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "text": "L'île fait trois quarts de lieue sur un quart, la chaussée de l'ouest s'étend à cinq lieues ; la partie la plus haute (nord) a trente pieds ; les grandes marées submergent les terres cultivées, surtout en mars.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "cambry-i0029",
+   "page": "t. II, p. 252",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "text": "Pas une ronce, quelques fougères et landes ; le curé soigne un seul pied d'arbre, brûlé par le vent du sud-ouest dès qu'il dépasse son mur.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "cambry-i0030",
+   "page": "t. II, p. 252",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "text": "Tous les hommes sont pêcheurs ; les femmes cultivent à la main ; les maris ignorent parfois où sont leurs champs ; partages et mesures faits avec les tabliers, sans querelles.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "cambry-i0031",
+   "page": "t. II, p. 252-253",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "text": "Croyance aux Crierien, ombres des naufragés qui réclament une sépulture.",
+   "interet": "fort",
+   "statut": "deja"
+  },
+  {
+   "id": "cambry-i0032",
+   "page": "t. II, p. 253",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "text": "Ce qui se perd dans l'île se retrouve à l'église, pendu aux cordes de la cloche.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "cambry-i0033",
+   "page": "t. II, p. 253",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "text": "La Révolution n'a rien changé : la cloche du soir sonne à cinq heures et tous vont à la prière ; le curé n'a pas quitté sa paroisse.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "cambry-i0034",
+   "page": "t. II, p. 253-254",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "text": "Mariages simples : le premier jour des noces, le marié ne lâche pas la main de sa promise ; on danse au chant, pas une musette dans l'île. (Propos moralisateur sur les filles lapidées : non repris.)",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "cambry-i0035",
+   "page": "t. II, p. 254",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "text": "344 habitants, soixante maisons, soixante feux, soixante vaches ; au mieux 400 boisseaux d'orge médiocre par an.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "cambry-i0036",
+   "page": "t. II, p. 254",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "text": "Pas un ouvrier dans l'île : tous s'aident à construire les maisons. Hommes en grandes culottes (bardocuculus) ; femmes avec un mauvais chapeau sur la coiffe de toile pour porter le goémon.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "cambry-i0037",
+   "page": "t. II, p. 255",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "text": "Les congres étaient séchés au soleil sans sel, portés à Bordeaux et achetés par des Catalans ; depuis la Révolution tout le poisson se vend à Brest.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "cambry-i0038",
+   "page": "t. II, p. 255-256",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "text": "Au canon d'alarme, toute l'île court au rivage ; le rescapé reçoit le meilleur lit ; ses effets sont respectés. Sauvetage d'un vaisseau de 74 de l'escadre d'Orvilliers (date non donnée) et du lougre l'Écureuil le 9 nivôse an III (29 décembre 1794).",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "cambry-i0039",
+   "page": "t. II, p. 256-257",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "text": "Le duc d'Aiguillon offre une installation sur le continent ; les Îliens supplient à genoux de rester. Il fait bâtir une digue au sud (près d'un quart de lieue, quatre pieds de haut) et distribuer tous les trois mois 150 quintaux de biscuit, 30 de lard, 8 de légumes, à parts égales ; la population a crû de quarante têtes depuis, sans hausse des vivres.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "cambry-i0040",
+   "page": "t. II, p. 257-258",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-raz"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-vieille"
+    }
+   ],
+   "text": "La passe du Raz n'a que trois quarts de lieue « entre Chat et la Vieille », avec trente-six brasses d'eau ; proverbes et prière des marins.",
+   "interet": "moyen",
+   "statut": "deja"
+  },
+  {
+   "id": "cambry-i0041",
+   "page": "t. II, p. 258",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "text": "En hiver, les tempêtes sont précédées de « feux qui courent sur la côte ».",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "cambry-i0042",
+   "page": "t. II, p. 258-259",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "text": "On y vit communément jusqu'à 70-74 ans ; maladies chroniques inconnues ; du vin et une poule bouillie sont les seuls remèdes.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "cambry-i0043",
+   "page": "t. II, p. 259",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "text": "Ni lapin, ni lièvre, ni un seul cheval ; pêche de lieus, congres, raies, turbots, vieilles et écrevisses ; les pêcheurs restent trois à cinq jours en mer sans quitter leur bateau.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "cambry-i0044",
+   "page": "t. II, p. 259",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "text": "Chapelle Saint-Corentin à l'ouest, avec maisonnette, jardin muré et puits de 16 à 20 pieds à l'eau très bonne ; selon les anciens, un ermite y vivait.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "cambry-i0045",
+   "page": "t. II, p. 259-260",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "text": "Un monument « druidique » (dolmen) sert de poudrière, 200 livres de poudre ; deux canons de 4 à l'entrée du port, un au sud, un à l'ouest face à la chapelle ; les habitants tirent à la cible et ont trente fusils.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "cambry-i0046",
+   "page": "t. II, p. 260",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "text": "Pas un vaisseau ne sort de Brest sans être aperçu de l'île ; vue sur le Raz, la côte d'Audierne, Saint-Mathieu, Crozon.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "cambry-i0047",
+   "page": "t. II, p. 261",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-raz"
+    }
+   ],
+   "text": "Les terres du Bec-du-Raz sont soigneusement cultivées par les femmes, riches en froment ; les maris pêchent et naviguent.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "cambry-i0048",
+   "page": "t. II, p. 261",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "baie-des-trepasses"
+    },
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "À Cléden, traces par intervalles d'un chemin de pierre de taille, Hent-Ahès, large de soixante-dix pieds, prolongé jusqu'à la baie des Trépassés ; « de savants voyageurs » l'attribuent aux Romains.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "cambry-i0049",
+   "page": "t. II, p. 239",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Plogoff",
+     "commune": "Plogoff"
+    }
+   ],
+   "text": "Beaucoup d'habitants de la pointe du Raz sont atteints d'« affections scrofuleuses ».",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "cambry-i0050",
+   "page": "t. II, p. 237-238",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cléden-Cap-Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Des échantillons de charbon de terre trouvés à Cléden ont été envoyés à l'inspecteur des mines ; les entrepreneurs de Poullaouen y ont ouvert deux puits et une galerie vers 1764, puis abandonné (cf. sédiments charbonneux de la baie des Trépassés).",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "cambry-i0051",
+   "page": "t. III (passage Pont-l'Abbé, page non relevée)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "text": "À propos de l'île Tudy, Cambry propose de donner à ses pilotes les mêmes vivres « qu'on distribue dans l'île de Sein ».",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "cambry-i0052",
+   "page": "t. III (passage Douarnenez, page non relevée)",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Beuzec-Cap-Sizun",
+     "commune": "Beuzec-Cap-Sizun"
+    }
+   ],
+   "text": "Une tour de la commune de Beuzec servait jadis d'amer aux marins ; renversée par la foudre, on en demande la reconstruction (page approximative, passage Douarnenez).",
+   "interet": "faible",
+   "statut": "contredit",
+   "flag": "doute"
+  }
+ ],
+ "photos": []
+}

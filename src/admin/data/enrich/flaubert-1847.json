@@ -1,0 +1,88 @@
+{
+ "infos": [
+  {
+   "id": "flaubert-i0001",
+   "page": "chap. VIII (notes de voyage)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "En 1847, Flaubert note à l'église d'Audierne, sous un porche latéral, « un monstre marin, une figure grotesque » et un bateau sur la façade, « moderne ». Le soir, promenade sur « le sable si beau que nous avons regret d'y marcher ».",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "flaubert-i0002",
+   "page": "chap. VIII (notes de voyage)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-croix"
+    }
+   ],
+   "text": "En 1847, près de Pont-Croix, les gendarmes demandent leurs passeports à Flaubert et Du Camp « sur notre mauvaise mine » ; « violent déjeuner » à Pont-Croix, chez un aubergiste officier de santé.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "flaubert-i0003",
+   "page": "chap. VIII (notes de voyage)",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Pardon de Saint-Tugen",
+     "commune": "Primelin"
+    }
+   ],
+   "text": "Le 19 juin 1847, Flaubert et Du Camp assistent au pardon de Saint-Tugen (« Saint-Hugin ») à Primelin, saint qui « guérit et préserve de la rage » : baraque de toile, statues décapitées, porche latéral tout peint ; personne ne parle français au village.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "flaubert-i0004",
+   "page": "ch. VIII (notes du 19 juin 1847)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-raz"
+    }
+   ],
+   "text": "Flaubert et Du Camp vont d'Audierne à Plogoff par le pardon de Primelin ; à la pointe, guidés par un enfant muet, Flaubert note le « trou satanique » et « L'homme n'est pas fait pour vivre là, pour supporter la nature à haute dose ». Nuit à l'auberge de Plogoff.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "flaubert-i0005",
+   "page": "ch. VIII (19 juin 1847)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "baie-des-trepasses"
+    }
+   ],
+   "text": "À l'entrée de la baie des Trépassés, un rocher debout couvert de mouettes qui « voltigent, crient, montent et s'entre-croisent ».",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "flaubert-i0006",
+   "page": "ch. VIII (19-20 juin 1847)",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Primelin",
+     "commune": "Primelin"
+    }
+   ],
+   "text": "Pardon de Saint-Tugen (« Saint-Hugin ») à Primelin, saint qui guérit et préserve de la rage ; statues décapitées, porche latéral peint ; paysans qui ne parlent que breton.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  }
+ ],
+ "photos": []
+}

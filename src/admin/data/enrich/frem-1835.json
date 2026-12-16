@@ -1,0 +1,220 @@
+{
+ "infos": [
+  {
+   "id": "frem-i0001",
+   "page": "p. 97",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Vers 1830-1835, Audierne « n'a aucun monument ancien » ; son port, à l'embouchure du Goyen, ne sert que de relâche aux petits caboteurs qui attendent un vent favorable pour passer le raz.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "frem-i0002",
+   "page": "p. 84-88",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-croix"
+    }
+   ],
+   "text": "Siège de Pont-Croix d'après Moreau : retranchements emportés, massacre dans les rues, défense du clocher ; après la capitulation, La Fontenelle fait attacher Villerouault à un pilier, violer sa femme sous ses yeux, puis pendre le gentilhomme et le vieux prêtre sur la place. Selon Fréminville, la plainte de la famille au parlement de Paris aurait fait juger La Fontenelle, roué en place de Grève le 27 septembre 1602.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "frem-i0003",
+   "page": "p. 98",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "menez-dregan"
+    }
+   ],
+   "text": "Pointe du Souc'h : enceinte (« sanctuaire druidique » selon lui) en parallélogramme, dont les pierres sont calées dans un empierrement de pierre sèche large de deux pieds, avec un dolmen près d'un angle ; deux autres dolmens aux tables endommagées près du corps de garde des guetteurs.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "frem-i0004",
+   "page": "p. 99",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "menez-dregan"
+    }
+   ],
+   "text": "Vers la crique de Poulhan, « l'un des plus beaux et des plus grands dolmens » du Finistère : 16 pierres sur deux files, table de trois dalles (une brisée), celle de l'est de 24 pieds sur 4,5 d'épaisseur ; longueur 43 pieds, hauteur 6,5 pieds, orientation est-ouest. Il l'imagine retraite des druides (interprétation dépassée).",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "frem-i0005",
+   "page": "p. 99-100",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Baie d'Audierne",
+     "commune": "Plouhinec à Penmarc'h"
+    }
+   ],
+   "text": "Il passe une journée à suivre la baie d'Audierne : « on se croirait transporté à mille lieues de toute contrée civilisée ; on n'y voit ni maisons, ni cultures », seulement le bruit des galets et les cris des goélands. Deux menhirs à Plovan (14 et 7 pieds).",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "frem-i0006",
+   "page": "p. 89-90",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-millier"
+    },
+    {
+     "kind": "fiche",
+     "id": "reserve-cap-sizun"
+    }
+   ],
+   "text": "Traversant les landes « incultes et désertes » jusqu'à Beuzec-Cap-Sizun et Goulien, Fréminville dit n'y avoir fait aucune découverte de monuments ; les églises sont du XVIe siècle, celle de Cléden « tout à fait moderne » (lecture OCR difficile). Il ne mentionne pas le bateau de pierre de saint Conogan.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "frem-i0007",
+   "page": "p. 95-97",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Dolmen-fontaine de Primelin",
+     "commune": "Primelin"
+    }
+   ],
+   "text": "À un quart de lieue de Primelin, un dolmen couvre une fontaine sacrée : table de 6 pieds portée par deux pierres, bassin dessous ; Fréminville le dit unique en France. Il n'a pas retrouvé la forteresse que Moreau situait près de Primelin. Églises de Plogoff et Notre-Dame-de-Bon-Voyage : XVIe siècle.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "frem-i0008",
+   "page": "montres de la noblesse (p. 110 et 470)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Aux montres de la noblesse figurent, pour Primelin, « Jehan du Mené Lesurec, archer en brigandine » (famille des « Roys du Cap »), et des nobles d'Esquibien et de Beuzec-Cap-Sizun.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "frem-i0009",
+   "page": "p. 43-44",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "text": "Fréminville raconte, d'après la Vie de saint Guénolé, que le saint se retira à l'île de Sein après son ordination, mais que les habitants, encore païens, le persécutèrent et l'obligèrent à partir. En note, il situe la ville d'Is « sur la pointe du Raz, du côté qui regarde la baie de Douarnenez » et la juge « fort problématique ».",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "frem-i0010",
+   "page": "p. 90-91",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cap Sizun",
+     "commune": "Cléden-Cap-Sizun"
+    }
+   ],
+   "text": "Fréminville parcourt les landes de Poullan à Beuzec et Goulien sans trouver de monument celtique ; églises du XVIe siècle ; celle de Cléden « tout à fait moderne », où il passe une nuit dans un « détestable gîte ».",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "frem-i0011",
+   "page": "p. 91-93",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-van"
+    },
+    {
+     "kind": "fiche",
+     "id": "baie-des-trepasses"
+    }
+   ],
+   "text": "Citation du chanoine Jean Moreau (1586) : sur la dernière pointe entre Cléden et Plogoff, face à Sein, une enceinte carrée « en forme d'un grand cloître » en petits cailloux cimentés, presque démolie en 1586 ; le procureur Jacques Mocam en interdit la démolition vers 1576 ; on y trouve des « auges » de pierre (des cercueils selon Fréminville) ; un pavé en partait vers Quimper (neuf lieues), un autre de Carhaix à Douarnenez. Moreau parle aussi d'une ville fortifiée à l'extrémité du cap (triple enceinte, escalier taillé dans le précipice) et d'une place forte près de Cléden. Fréminville cherche une journée entière sans rien retrouver.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
+  },
+  {
+   "id": "frem-i0012",
+   "page": "p. 94",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-raz"
+    }
+   ],
+   "text": "Seul monument ancien vu sur la pointe du Raz : un menhir près des mâts du poste de signaux, haut de onze pieds (environ 3,5 m) mais épais d'un pied et demi seulement, « comme une table posée sur champ ».",
+   "interet": "moyen",
+   "statut": "contredit",
+   "flag": "doute"
+  },
+  {
+   "id": "frem-i0013",
+   "page": "p. 94-95",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "text": "L'île s'appelle « de Sen » et non « des Saints » comme on la nomme souvent ; un grand dolmen y servait de poudrière à une petite batterie et fut détruit par les Anglais débarqués « pendant la guerre de la révolution ». Il nie que Sein ait été l'île des prêtresses de Mela (il les place à Groix) : étymologies dépassées.",
+   "interet": "moyen",
+   "statut": "contredit",
+   "flag": "doute"
+  },
+  {
+   "id": "frem-i0014",
+   "page": "p. 96",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Plogoff",
+     "commune": "Plogoff"
+    }
+   ],
+   "text": "L'église de Plogoff et la chapelle Notre-Dame de Bon-Voyage sont du XVIe siècle ; près de Primelin, plus de trace de la forteresse citée par Moreau.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "frem-i0015",
+   "page": "p. 97",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Audierne",
+     "commune": "Audierne"
+    }
+   ],
+   "text": "Le port d'Audierne ne sert que de relâche aux petits caboteurs qui attendent un vent favorable pour passer le Raz.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  }
+ ],
+ "photos": []
+}
