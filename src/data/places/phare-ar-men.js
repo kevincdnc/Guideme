@@ -60,17 +60,19 @@ export default {
       title: "L'essentiel",
       paragraphs: [
         "Ar-Men, « le rocher » en breton, est un phare en mer bâti à l'extrémité de la chaussée de Sein, une traînée de récifs qui s'étire sur près de 24 kilomètres à l'ouest de l'île de Sein, en mer d'Iroise. Il se dresse sur un rocher de 105 m² à peine, qui ne dépasse que de 4,2 mètres les plus basses eaux.",
-        "Pour les gardiens de phare, c'était le poste le plus redouté : par tempête, la houle faisait trembler toute la tour et décrochait ce qui était pendu aux murs. Ils l'avaient surnommé « l'enfer des enfers ». Le phare est classé monument historique depuis 2017.",
+        "Dans le jargon des gardiens, les phares du continent étaient « le Paradis », ceux des îles « le Purgatoire » et ceux de haute mer « l'Enfer ». Ar-Men, le poste le plus redouté, était « l'enfer des enfers » : par tempête, la houle faisait trembler toute la tour et décrochait ce qui était pendu aux murs. Le phare, soubassement compris, a été inscrit monument historique le 31 décembre 2015, puis classé le 20 avril 2017.",
+        "Le chantier a duré quatorze ans. À la fin de la saison 1868, seuls 25 mètres cubes de maçonnerie s'élevaient sur le rocher : un mètre cube par accostage, pour 42 heures et 10 minutes de travail effectif en tout.",
       ],
     },
     {
       id: 'chantier',
       nav: 'Le chantier',
+      image: `${BASE}photos/studio/phare-ar-men-efa9b7fc1f.webp`,
       title: 'Un chantier impossible',
       paragraphs: [
         "Tout commence dans la nuit du 23 au 24 septembre 1859, avec le naufrage de la corvette Sané sur la chaussée de Sein. Un bateau-feu est impossible ici : la mer est trop violente et l'eau trop profonde, plus de 70 mètres. Les ingénieurs jugent d'abord l'entreprise « gigantesque », puis choisissent Ar-Men comme la moins mauvaise solution.",
-        "Le chantier commence en 1867 avec une équipe de Sénans, débarqués deux par deux sur le rocher, en espadrilles antidérapantes et ceinture de liège. Les premières pierres sont posées en mai 1869, au ciment préparé à l'eau de mer. Un marin surveille en permanence l'arrivée des lames, et chaque hiver, les tempêtes détruisent une partie du travail.",
-        "Le feu est testé le 18 février 1881 et mis en service le 30 août. Mais les ingénieurs doutent : la tour, presque posée sur le rocher, est-elle assez lourde ? Les calculs leur donnent raison, et de 1897 à 1902, on l'alourdit et on renforce sa base d'une chape de ciment de 50 centimètres.",
+        "Selon l'Inventaire, le phare est construit de juin 1867 à août 1881, sur les plans de l'ingénieur Georges de Joly. Le chantier commence avec une équipe de Sénans, débarqués deux par deux sur le rocher, en espadrilles antidérapantes et ceinture de liège. Les premières pierres sont posées en mai 1869. La base du phare est en kersantite, une pierre au grain fin et serré tirée des carrières de la région de Daoulas, et les fondations sont maçonnées avec un mortier gâché à l'eau de mer. Un marin surveille en permanence l'arrivée des lames, et chaque hiver, les tempêtes détruisent une partie du travail.",
+        "Le 18 février 1881, le feu est allumé pour la première fois par les quatre premiers gardiens nommés : Jules Vénec, Germain Fouquet, Alain Menou et Michel Le Noret. Léonce Reynaud, présenté comme le concepteur du phare, était mort presque un an plus tôt, le 14 février 1880. Le feu est mis en service le 30 août 1881. Mais les ingénieurs doutent : la tour, presque posée sur le rocher, est-elle assez lourde ? Les calculs leur donnent raison, et de 1897 à 1902, on l'alourdit et on renforce sa base d'une chape de ciment de 50 centimètres.",
       ],
     },
     {
@@ -78,8 +80,9 @@ export default {
       nav: 'Les gardiens',
       title: "Vivre dans l'enfer des enfers",
       paragraphs: [
-        "Deux gardiens vivaient en permanence sur le phare et se relayaient jour et nuit ; un troisième se reposait sur l'île de Sein. Le phare n'était pas chauffé, longtemps éclairé à la lampe à pétrole, sans salle de bains. Par tempête, ils restaient enfermés des jours entiers, sans pouvoir ouvrir une fenêtre, à écouter les coups sourds des vagues.",
+        "Deux gardiens vivaient en permanence sur le phare et se relayaient jour et nuit. Un troisième se reposait sur l'île de Sein. Le phare n'était pas chauffé, longtemps éclairé à la lampe à pétrole, sans salle de bains. Par tempête, ils restaient enfermés des jours entiers, sans pouvoir ouvrir une fenêtre, à écouter les coups sourds des vagues.",
         "La relève se faisait rarement à quai : un câble était tendu entre le phare et le mât du bateau, et les hommes passaient au-dessus des vagues, assis sur un « ballon ». La dernière relève a eu lieu le 10 avril 1990 : les deux derniers gardiens, Daniel Tréanton et Michel Le Ru, ont été hélitreuillés.",
+        "Pour tourner avec précision, l'optique d'Ar-Men flottait sur un bain de mercure. En 2019, ce bain a été remplacé par des roulements à billes dans un bain d'huile. La lanterne, démontée en 2022 et restaurée dans les ateliers de Brest, a retrouvé sa place entre 2025 et 2026.",
       ],
     },
     {
@@ -87,35 +90,18 @@ export default {
       nav: 'Insolite',
       title: 'Anecdotes insolites',
       anecdotes: [
-        { title: "L'incendie de 1923", text: "En décembre 1923, après vingt-six jours de tempête, le feu prend dans la cuisine. La tour devient une cheminée : les trois gardiens descendent par l'extérieur le long du câble du paratonnerre, puis luttent dix-sept heures avec des seaux d'eau de mer pour éviter que la cuve à fioul n'explose." },
-        { title: 'Emporté par une lame', text: "Le 15 janvier 1921, le gardien-chef Sébastien Plouzennec est emporté par une vague alors qu'il observe un navire à la jumelle, au pied de la tour. Un garde-fou est installé après le drame." },
-        { title: 'Le soldat et le cormoran', text: "Pendant l'Occupation, trois soldats allemands vivaient sur le phare. En octobre 1941, le gardien François Violant sauve de la noyade l'un d'eux, qui avait sauté à l'eau pour récupérer un cormoran qu'il venait d'abattre." },
-        { title: 'Un écrivain gardien', text: "L'écrivain Jean-Pierre Abraham a été gardien d'Ar-Men de 1959 à 1963. Il en a tiré Armen, journal de bord poétique d'un hiver sur le phare." },
-        { title: 'Cité par Jules Verne', text: "Dans L'Épave du Cynthia (1885), Jules Verne évoque le chantier, en racontant qu'une année, on n'avait pu travailler que huit heures sur le rocher." },
-        {
-          title: "Ceintures de sauvetage obligatoires",
-          text: "Pour percer la roche, des marins sénans débarquaient sur le récif munis de ceintures de sauvetage. Pendant qu'ils travaillaient, une embarcation croisait tout près pour repêcher ceux que les lames emportaient. Selon le manuscrit du conducteur de travaux Lacroix, résumé par Lucien Boulain en 1893, le chantier n'a fait qu'un mort : un homme qui n'avait pas attaché les bretelles de sa ceinture. Elle a basculé et lui a maintenu la tête sous l'eau. Lacroix lui-même y perd la santé en quatre ans ; son successeur Probesteau, qui achève le phare, ne doit un jour la vie qu'à son couteau.",
-        },
-        {
-          title: "Une pierre de sculpteur",
-          text: "La base du phare est en kersantite, une pierre au grain fin et serré extraite des carrières de la région de Daoulas, et les fondations ont été maçonnées avec un mortier gâché à l'eau de mer.",
-        },
-        {
-          title: "« Le phare s'est mis à vibrer »",
-          text: "Un gardien se souvient d'un soir de janvier 1986, par vent de noroît : deux coups de boutoir, puis un grand bruit. « Le phare s'est mis à vibrer et on a senti l'ondulation jusqu'en haut. »",
-        },
-        {
-          title: "Une lentille sur un bain de mercure",
-          text: "Pour tourner avec précision, l'optique d'Ar-Men flottait sur un bain de mercure. En 2019, il a été remplacé par des roulements à billes dans un bain d'huile. La lanterne, démontée en 2022 et restaurée dans les ateliers de Brest, a retrouvé sa place entre 2025 et 2026.",
-        },
-        {
-          title: "Le phare qui a annoncé de Gaulle",
-          text: "Le 22 juin 1940, c'est par le gardien d'Ar-Men que les habitants de Sein apprennent que l'appel du général de Gaulle sera rediffusé le soir même à la BBC.",
-        },
+        { title: "L'incendie de 1923", text: "En décembre 1923, après vingt-six jours de tempête, le feu prend dans la cuisine. La tour devient une cheminée : les trois gardiens descendent par l'extérieur le long du câble du paratonnerre, puis luttent dix-sept heures avec des seaux d'eau de mer pour éviter que la cuve à fioul n'explose.", note: 9, theme: 'drames-mer', une: true },
+        { title: "Le phare qui a annoncé de Gaulle", text: "Le 22 juin 1940, c'est par le gardien d'Ar-Men que les habitants de Sein apprennent que l'appel du général de Gaulle sera rediffusé le soir même à la BBC.", note: 8, theme: 'guerres', une: true },
+        { title: "Un seul mort sur le chantier", text: "Pour percer la roche, des marins sénans débarquaient sur le récif munis de ceintures de sauvetage. Pendant qu'ils travaillaient, une embarcation croisait tout près pour repêcher ceux que les lames emportaient. Selon le manuscrit du conducteur de travaux Lacroix, résumé par Lucien Boulain en 1893, le chantier n'a fait qu'un mort : un homme qui n'avait pas attaché les bretelles de sa ceinture. Elle a basculé et lui a maintenu la tête sous l'eau. Lacroix lui-même y perd la santé en quatre ans. Son successeur Probesteau, qui achève le phare, ne doit un jour la vie qu'à son couteau.", note: 8, theme: 'patrimoine', une: true },
+        { title: "« Le nouveau cimetière »", text: "Sur huit milles à l'ouest de Sein, la chaussée est une herse de roches dont certaines ne se découvrent qu'aux grandes marées. Les Sénans l'appellent Ar vered nevez, « le nouveau cimetière ». En 1817, l'hydrographe Beautemps-Beaupré écrit sur sa carte que tout navire qui la traverse sans un bon pilote de l'île ne doit son salut qu'à un heureux hasard.", note: 8, theme: 'langue' },
+        { title: "Des digues contre des bras", text: "Pour recruter, l'ingénieur forme à Sein une commission avec le syndic, cinq pilotes et un vieux pêcheur qui avait aidé Beautemps-Beaupré. Les Sénans refusent d'abord : pour eux, seule la pêche est digne d'un marin, et ils proposent seulement de conduire les ouvriers du continent sur les rochers. Ils changent d'avis après le premier débarquement de 1867, quand l'État promet de réparer les digues de l'île, ébranlées par les raz-de-marée de 1865 et 1866. Beaucoup d'Îliens font alors équipe avec des maçons du Cap-Sizun.", note: 8, theme: 'personnages' },
         { title: "Un phare à un million", text: "Selon Lucien Boulain, Ar-Men a coûté 931 300 francs, plus 68 700 francs pour la lanterne : près d'un million, soit plus de 900 francs le mètre cube de maçonnerie. Pour comparer : le phare de l'île de Batz avait coûté 116 136 francs en 1836, celui des Pierres-Noires 325 000 francs en 1871, et le grand phare d'Eckmühl coûtera 640 000 francs en 1897. Un maçon gagnait alors environ 4,50 francs par jour. Ar-Men détient aussi le record de durée des phares en mer du XIXe siècle en Finistère : 14 ans de chantier, contre 4 à 6 ans pour les Pierres-Noires, le Four, Tévennec ou la Vieille. À son allumage, Ar-Men est donc, de loin, le phare le plus cher jamais construit dans la région. Il faudra attendre Kéréon, en 1916, pour dépasser ce prix : 975 000 francs, gonflés par la Grande Guerre, qui en font selon le ministère de la Culture « le plus coûteux de tous les phares français ». Mais le franc de 1916, rongé par l'inflation de la guerre, valait moins que celui de 1881 : en francs de son époque, le million d'Ar-Men pesait sans doute plus lourd.", note: 7, theme: 'patrimoine' },
         { title: "Ravitailler Ar-Men", text: "Au début des années 1890, Lucien Boulain monte à bord du vapeur Porstrein pour assister au ravitaillement du phare, par grande marée. Le bateau s'amarre à une bouée ; des cordages partent d'une lucarne de la tour, et barils, caisses et paniers font le va-et-vient. Un gardien se laisse glisser le long des cordages jusqu'au bateau, un autre grimpe à sa place. La mer devient menaçante : il faut rentrer, et l'on n'arrive à Sein qu'à une heure du matin. Le gardien descendu rit des frayeurs de Boulain : il rentrait à l'île pour trois mois de repos.", note: 7, theme: 'vie-autrefois' },
-        { title: "Quatorze ans de chantier", text: "Selon l'Inventaire, le phare a été construit entre juin 1867 et août 1881, sur les plans de l'ingénieur Georges de Joly. Il est protégé monument historique, soubassement compris (inscrit le 31 décembre 2015, puis classé le 20 avril 2017), sur le rocher d'Ar-Men à l'extrémité ouest de la chaussée de Sein." },
-        { title: "Les quatre premiers gardiens", text: "Le 18 février 1881, le feu d'Ar-Men est allumé pour la première fois par les quatre premiers gardiens nommés : Jules Vénec, Germain Fouquet, Alain Menou et Michel Le Noret. La date est symbolique : presque un an jour pour jour après la mort du concepteur du phare, Léonce Reynaud, le 14 février 1880." },
+        { title: "Emporté par une lame", text: "Le 15 janvier 1921, le gardien-chef Sébastien Plouzennec est emporté par une vague alors qu'il observe un navire à la jumelle, au pied de la tour. Un garde-fou est installé après le drame.", note: 7, theme: 'drames-mer' },
+        { title: "Le soldat et le cormoran", text: "Pendant l'Occupation, trois soldats allemands vivaient sur le phare. En octobre 1941, le gardien François Violant sauve de la noyade l'un d'eux, qui avait sauté à l'eau pour récupérer un cormoran qu'il venait d'abattre.", note: 7, theme: 'guerres' },
+        { title: "Un écrivain gardien", text: "L'écrivain Jean-Pierre Abraham a été gardien d'Ar-Men de 1959 à 1963. Il en a tiré Armen, journal de bord poétique d'un hiver sur le phare.", note: 7, theme: 'personnages' },
+        { title: "« Le phare s'est mis à vibrer »", text: "Un gardien se souvient d'un soir de janvier 1986, par vent de noroît : deux coups de boutoir, puis un grand bruit. « Le phare s'est mis à vibrer et on a senti l'ondulation jusqu'en haut. »", note: 6, theme: 'drames-mer' },
+        { title: "Cité par Jules Verne", text: "Dans L'Épave du Cynthia (1885), Jules Verne évoque le chantier, en racontant qu'une année, on n'avait pu travailler que huit heures sur le rocher.", note: 6, theme: 'patrimoine' },
       ],
     },
   ],
@@ -170,6 +156,8 @@ export default {
     { label: "Monuments historiques (POP, Mérimée PA29000086) : phare d'Ar-Men, inscrit le 31 décembre 2015, classé le 20 avril 2017", url: "https://pop.culture.gouv.fr/notice/merimee/PA29000086" },
     { label: "Bécédia (Jean-Christophe Fichou, 2019) : Le phare Ar-Men", url: "https://bcd.bzh/becedia/fr/le-phare-ar-men" },
     { label: "Wikipédia : Île de Sein", url: "https://fr.wikipedia.org/wiki/%C3%8Ele_de_Sein" },
+    { label: "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 169-170" },
+    { label: "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 112" },
   ],
   pois: [],
 };
