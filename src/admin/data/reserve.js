@@ -14174,5 +14174,21 @@ export default [
     "sources": [],
     "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 3 sous le seuil. Sources : celles de la fiche.",
     "score": 3
+  },
+  {
+    "id": "note-phare-sein-marches",
+    "place": "phare-sein",
+    "type": "note",
+    "title": "À vérifier : 249 ou « pas moins de 360 » marches ?",
+    "item": {
+      "title": "À vérifier : 249 ou « pas moins de 360 » marches ?",
+      "text": "La fiche dit que 249 marches mènent à la lanterne. La page « Phare de Goulenez » de Penn ar Bed (décembre 2026) parle de « pas moins de 360 marches ». Elle indiquait aussi une ouverture les week-ends de mai (11 h 30-16 h) et de juillet à fin août, alors que l'ancien récit disait « de juin à septembre ». À vérifier auprès de la mairie de Sein ou du Conservatoire du littoral."
+    },
+    "sources": [
+      {
+        "label": "Penn ar Bed (BreizhGo) : Phare de Goulenez, page « Visiter Sein » (consultée en décembre 2026)"
+      }
+    ],
+    "origin": "Capture d'écran envoyée par l'utilisateur, décembre 2026"
   }
 ];

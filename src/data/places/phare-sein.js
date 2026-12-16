@@ -46,7 +46,7 @@ export default {
         "Ce premier phare est l'œuvre des ingénieurs Léonor Fresnel, de Kermel puis Mille, entre 1836 et 1839 : une tour cylindrique de granit rose, haute d'environ 45 mètres, posée sur un soubassement de pierre de taille où logeait le gardien. La tour est peinte en blanc. En 1876, sa partie haute est passée au noir, sur 12 mètres. Le phare brûlait de l'huile de colza. Comme on craignait que l'île ne soit plus ravitaillée en hiver, une petite usine de gaz d'huile est construite à son pied en 1896.",
         "Le phare d'aujourd'hui est une tour tronconique en béton lisse, posée sur un soubassement carré de pierre de taille et de béton, flanqué des logements des gardiens. Elle mesure 50,90 mètres, son feu est placé à 46,90 mètres de hauteur et culmine à 52,90 mètres au-dessus de la mer. Ce feu blanc lance quatre éclats groupés toutes les 25 secondes. À l'origine, il était visible à plus de 27 milles, environ 50 kilomètres.",
         "Autour de la tour, l'enclos du phare couvre 8 375 m² : de vastes logements de gardiens, des ateliers, des locaux techniques et la centrale électrique qui fournit le courant à toute l'île. C'est elle qui a permis de garder le phare habité. Le 31 décembre 2015, l'État l'inscrit monument historique, avec la tour en totalité, les façades et toitures des bâtiments annexes et le sol du phare.",
-        "En 2020, le phare est confié au Conservatoire du littoral, qui gère autour de lui un site de 25 hectares. Dans le cadre du plan France Relance, les façades du phare et des bâtiments voisins ont été réhabilitées. Le projet prévoit un lieu de visite, des gîtes patrimoniaux et des logements pour les ouvriers de passage. La partie gîte est estimée à 600 000 euros. On peut monter au phare de juin à septembre : 249 marches mènent à la lanterne, avec la vue sur le raz de Sein.",
+        "En 2020, le phare est confié au Conservatoire du littoral, qui gère autour de lui un site de 25 hectares. Dans le cadre du plan France Relance, les façades du phare et des bâtiments voisins ont été réhabilitées. Le projet prévoit un lieu de visite, des gîtes patrimoniaux et des logements pour les ouvriers de passage. La partie gîte est estimée à 600 000 euros. On peut monter au phare à la belle saison : 249 marches mènent à la lanterne, avec la vue sur le raz de Sein.",
       ],
     },
     {
@@ -86,8 +86,10 @@ export default {
   photos: photosOf('phare-sein'),
   practical: [
     { icon: 'route', title: 'Accès', text: "Vedettes au départ d'Audierne (Sainte-Évette), puis à pied depuis le bourg de Sein." },
+    { icon: 'clock', title: 'Horaires', text: "Visite les week-ends de mai, de 11 h 30 à 16 h, puis de juillet à fin août." },
   ],
   sources: [
+    { label: "Penn ar Bed (BreizhGo) : Phare de Goulenez, page « Visiter Sein » (consultée en décembre 2026)" },
     { label: "Serge Duigou et Jean-Michel Le Boulanger : Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Palantines, 2005" },
     { label: "DRAC Bretagne : protection des phares remarquables, phare de l'île de Sein (2016)", url: "https://www.culture.gouv.fr/content/download/132866/file/29_Phare_Ile-Sein.pdf" },
     { label: "Wikipédia : Grand phare de l'île de Sein", url: "https://fr.wikipedia.org/wiki/Grand_phare_de_l%27%C3%AEle_de_Sein" },
