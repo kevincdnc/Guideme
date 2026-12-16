@@ -13,6 +13,7 @@ import csz2014 from './csz-2014.json';
 import mps2003 from './mps-2003.json';
 import rds1893 from './rds-1893.json';
 import cap2005 from './cap-2005.json';
+import lcgBsaf from './lcg-bsaf.json';
 
 export const DOCUMENTS = [
   {
@@ -288,9 +289,35 @@ export const DOCUMENTS = [
       ],
     },
   },
+  {
+    id: 'lcg-bsaf',
+    type: 'Articles',
+    title: "Articles sur le Cap Sizun et le Pays bigouden (Bulletin de la Société archéologique du Finistère)",
+    author: 'Hyacinthe Le Carguet',
+    publisher: 'Bulletin de la Société archéologique du Finistère, Quimper (auteur mort en 1924 : textes dans le domaine public ; bulletins en téléchargement libre)',
+    url: 'https://societe-archeologique.du-finistere.org/bulletin/annee_1899.html',
+    year: '1883-1923',
+    scanned: '2026-12-16',
+    status: 'Lu',
+    missing: "Texte issu de la reconnaissance automatique des bulletins (coquilles) ; 34 articles lus sur environ 45 (laissés de côté : impôts, cadastre, chronique de Saint-Tugen, anthropologie)",
+    iconography: "Gravures et plans des bulletins anciens, dans le domaine public (à reprendre depuis les PDF de la SAF si besoin)",
+    summary: "L'érudit du Cap Sizun, vice-président de la Société archéologique du Finistère : fouilles de mégalithes (Menez Dregan, Kerollou, Feunteunigou), registres paroissiaux d'Audierne et de Sein, peste de Lescoff, chapelle et cloche de Saint-They, ville d'Is, coiffes et usages bigoudens. Faits d'archives solides ; interprétations de son époque (druides, culte du soleil, étymologies) à prendre avec recul, et rien n'est repris de l'anthropologie raciale de certains articles.",
+    novelty: "Faits d'archives neufs (registres de Sein et d'Audierne, rôle du vingtième de 1751, coiffe bigoudène décrite en 1900) et traditions recueillies sur place ; ajoutés aux fiches île de Sein, Audierne, Pont-Croix, Menez Dregan, pointe du Millier, Réserve du Cap Sizun, Pont-l'Abbé, et aux fiches du Raz, du Van et des Trépassés.",
+    rating: {
+      score: 4,
+      verdict: "Une mine de faits d'archives et de traditions du Cap, à lire avec le recul de son époque.",
+      criteria: [
+        ['Faits neufs pour nos fiches', "Plusieurs dizaines de faits datés tirés des registres et des fouilles"],
+        ['Publié sur le site', "Récits complétés, nouvelles anecdotes et légendes sur une dizaine de fiches ; le reste en réserve"],
+        ['Matière pour de nouvelles fiches', "Forte : Saint-Tugen, Esquibien, Lescoff, Saint-They, Languivoa"],
+        ['Fiabilité', "Bonne pour les archives ; interprétations et étymologies datées, attribuées à Le Carguet"],
+        ['Images utilisables', "Gravures des bulletins anciens, libres de droits"],
+      ],
+    },
+  },
 ];
 
-export const DATA = { 'biet-2020': biet2020, 'ptp-2026': ptp2026, 'qda-2012': qda2012, 'dnz-2000': dnz2000, 'gou-2001': gou2001, 'hpb-2002': hpb2002, 'csz-2014': csz2014, 'mps-2003': mps2003, 'rds-1893': rds1893, 'cap-2005': cap2005 };
+export const DATA = { 'biet-2020': biet2020, 'ptp-2026': ptp2026, 'qda-2012': qda2012, 'dnz-2000': dnz2000, 'gou-2001': gou2001, 'hpb-2002': hpb2002, 'csz-2014': csz2014, 'mps-2003': mps2003, 'rds-1893': rds1893, 'cap-2005': cap2005, 'lcg-bsaf': lcgBsaf };
 
 // Pays traditionnel d'une commune sans fiche (pour ranger les lieux à créer). Absent : « Autres pays ».
 export const COMMUNE_PAYS = {

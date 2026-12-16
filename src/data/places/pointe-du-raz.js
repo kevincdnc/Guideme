@@ -83,7 +83,7 @@ export default {
       title: 'Anecdotes insolites',
       anecdotes: [
         { title: "Le guide qui suspendait les dames", text: "Jean Mével, de Lescoff, retraité de la Marine nationale, était guide à la pointe du Raz. Sa spécialité : tenir les dames en vacances par la taille, au-dessus du vide, le temps que le photographe prenne la photo. L'un de ces clichés a fait le tour du monde. Il a arrêté vers 1980-1982.", note: 8, theme: 'personnages', une: true },
-        { title: "Des canots suspendus aux falaises", text: "Chaque hiver, faute d'abri, les petits canots du Cap, les « coquets », étaient hissés à bout de bras le long des falaises et suspendus dans les rochers de la pointe, à soixante ou quatre-vingts pieds au-dessus de la mer. L'usage a duré jusqu'en 1884-1888, quand on a installé des treuils.", note: 8, theme: 'vie-autrefois', une: true },
+        { title: "Des canots suspendus aux falaises", text: "Chaque hiver, faute d'abri, les petits canots du Cap, les « coquets », étaient hissés à bout de bras le long des falaises et suspendus dans les rochers de la pointe, à soixante ou quatre-vingts pieds au-dessus de la mer. L'usage a duré jusqu'en 1884-1888, quand les communes ont installé des plates-formes et des treuils dans les criques, à l'initiative de Hyacinthe Le Carguet.", note: 8, theme: 'vie-autrefois', une: true },
         { title: "L'or du navire espagnol", text: "En 1477, un navire espagnol se brise à la pointe du Raz. Sa cargaison est estimée à 50 000 ou 60 000 écus d'or. Des habitants de Plogoff et de Cléden s'emparent de marchandises et vont les revendre hors du duché. L'affaire est découverte : les Capistes doivent payer 2 300 livres d'amende.", note: 8, theme: 'drames-mer', une: true },
         { title: "La centrale qui n'a jamais vu le jour", text: "Dans une crique de la face sud, à un kilomètre de la pointe, une source, Feunteun Aod, « la fontaine de la côte », servait autrefois à ravitailler en eau les navires, car la mer y est très profonde près du rivage. Vers 1321, l'atlas du Génois Petrus Vesconte la note déjà sous le nom de « Fontanao ». Des graffitis de navires sont gravés sur les parois rocheuses. C'est cette profondeur qui fit choisir Plogoff par EDF pour une centrale nucléaire : un petit port devait y accueillir l'énorme chaudière. Le 3 juin 1979, devant 15 000 manifestants, le maire Jean-Marie Kerloc'h pose à Feunteun Aod la première pierre d'une bergerie. Trois cents bénévoles la construisent en douze jours. Une deuxième suit, avec des brebis offertes par les paysans du Larzac.", note: 9, theme: 'vie-autrefois' },
         { title: "Pors Loubous, porte de la France libre", text: "Une des premières missions de la France libre passe par Plogoff. Le 5 septembre 1940, Jan Doornik débarque à Pors Loubous, suivi le 22 décembre du capitaine de corvette Honoré d'Estienne d'Orves, venu monter un réseau de renseignement. Trahis par leur radio, ils sont fusillés au Mont-Valérien le 29 août 1941 avec Maurice Barlier. Une famille de Penneac'h, en Plogoff, les avait aidés.", note: 8, theme: 'guerres' },
@@ -93,9 +93,10 @@ export default {
         { title: "Une statue promise à un autre port", text: "Notre-Dame des Naufragés devait d'abord honorer les sauveteurs de Plounéour-Trez, dans les Côtes-d'Armor. Son auteur, le sculpteur d'origine polonaise Cyprian Godebski, l'offre à Mgr Dubillard, évêque de Quimper, qui décide de l'installer à la pointe du Raz, pour ces parages « au renom sinistre ». Elle est dressée à un endroit qui ne gêne pas la vue des guetteurs du sémaphore, et inaugurée le 3 juillet 1904 en remerciement des secours apportés pendant la crise de la sardine de 1903. Le groupe en marbre de Carrare, une Vierge à l'Enfant secourant un marin, mesure environ six mètres sur un socle de 4,50 mètres.", note: 8, theme: 'patrimoine' },
         { title: "Le sémaphore était un phare", text: "Le sémaphore occupe l'ancien phare du Bec du Raz, allumé en 1839, dont le feu brillait à 80 mètres au-dessus de la mer. Éteint le 15 septembre 1887, quand la Vieille prend le relais, il est remis à la Marine en 1892 : son ancien sémaphore, bâti en 1861 plus à l'est, avait la vue bouchée par les rochers sur 16 degrés.", note: 8, theme: 'patrimoine' },
         { title: "Le Christ pêché au large de la Vieille", text: "Vers 1830, un vendredi saint, le marin Pierre Tréanton remonte dans sa palangre, à deux milles au large, près de la roche de la Vieille et par 25 brasses de fond, une croix de granit d'environ 1,20 m portant le Christ. Il la garde quelques années dans son jardin, puis le recteur la fait dresser sur une pierre du village de Pennéarc'h, en Plogoff. C'est sa fille qui raconte l'histoire en 1895 à l'écrivain Lucien Boulain : selon elle, tout le village vient prier au pied de la croix, faute de chapelle. Boulain, lui, y voit un indice de la ville d'Is engloutie.", note: 7, theme: 'croyances' },
-        { title: "Le raz de Fontenoy", text: "Sur les anciennes cartes marines, le raz de Sein s'appelait le raz de Fontenoy. Au début du XVIIe siècle, le petit port de Feunteun-od, sur la face sud de la pointe, était le centre d'une pêcherie de merlus séchés, revendus par Audierne jusqu'à Bordeaux et en Espagne. Dès le XVe siècle, on l'appelait la « sécherie au Duc », et elle devait 15 livres 15 sous par an au seigneur de Tyvarlan. On trouvait encore, en 1910, des pierres à aiguiser sur l'emplacement des maisons de la falaise.", note: 7, theme: 'vie-autrefois' },
+        { title: "Le raz de Fontenoy", text: "Sur les anciennes cartes marines, le raz de Sein s'appelait le raz de Fontenoy. Au début du XVIIe siècle, le petit port de Feunteun-od, sur la face sud de la pointe, était le centre d'une pêcherie de merlus séchés, revendus par Audierne jusqu'à Bordeaux et en Espagne. Dix à douze marchands y travaillaient alors : l'un d'eux, Jean Hervichon, est dit « Mercator Ispan », « marchand d'Espagne ». Dès le XVe siècle, on l'appelait la « sécherie au Duc », et elle devait 15 livres 15 sous par an au seigneur de Tyvarlan. On trouvait encore, en 1910, des pierres à aiguiser sur l'emplacement des maisons de la falaise, et au fond du port des ancres de pierre.", note: 7, theme: 'vie-autrefois' },
         { title: "Danser pour la gloire de Dieu", text: "Au XVIIe siècle, les missionnaires Michel Le Nobletz et Julien Maunoir durent combattre un vieil usage de la pointe : danser dans la chapelle de Lescoff. Les chansons qu'on y chantait, comme celle de Jeannette Le Nortman, servaient de mémoire au village.", note: 7, theme: 'croyances' },
         { title: "Un feu pour rentrer à Sein", text: "Les Îliens qui revenaient de campagne en mer allumaient un feu à la pointe du Raz. Chaque famille avait sa roche bien à elle. Dès que le signal était reconnu depuis l'île de Sein, une barque partait les chercher.", note: 7, theme: 'vie-autrefois' },
+        { title: "Faire le tour des rats", text: "Les pêcheurs de Sein prenaient le lieu à la voile dans le raz, avec un leurre qui devait « nager » derrière le bateau. Quand le vent tombait, le leurre coulait et les lieus le suçaient sans mordre : rester en panne dans le raz, c'était « ober eur chik leonok », « donner la chique aux lieus ». On sifflait alors en invoquant saint Antoine pour faire revenir la brise. Sinon, il fallait rentrer à l'aviron en faisant tout le tour de l'île, à contre-courant : c'était « faire le tour des rats », et l'équipage devenait la risée de Sein. Beaucoup préféraient risquer les courants du raz.", note: 7, theme: 'vie-autrefois' },
       ],
     },
   ],
@@ -203,8 +204,6 @@ export default {
       page: 'https://commons.wikimedia.org/wiki/File:Raz_de_Sein,_la_Plate_et_la_Vieille.ogv',
       poster: `${C}/thumb/b/b1/Tourelle_de_la_Plate-Phare_de_la_Vieille.jpg/1280px-Tourelle_de_la_Plate-Phare_de_la_Vieille.jpg`,
       sources: [
-    { label: "Serge Duigou et Jean-Michel Le Boulanger : Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Palantines, 2005" },
-    { label: "Lucien Boulain : La Croix de Pennéarc'h (1895), transcription documents.cap-sizun.com", url: 'https://documents.cap-sizun.com/108-la-croix-de-pennearc-h.html' },
         { src: `${T}/6/66/Raz_de_Sein%2C_la_Plate_et_la_Vieille.ogv/Raz_de_Sein%2C_la_Plate_et_la_Vieille.ogv.480p.vp9.webm`, type: 'video/webm' },
         { src: `${T}/6/66/Raz_de_Sein%2C_la_Plate_et_la_Vieille.ogv/Raz_de_Sein%2C_la_Plate_et_la_Vieille.ogv.360p.mpeg4.mov`, type: 'video/mp4' },
       ],
@@ -311,6 +310,7 @@ export default {
       "paragraphs": [
         "Selon la tradition, un navire sans équipage dériva un jour dans le raz, venant du nord. Une fumée blanche sortait de son pont. Le vent du sud la rabattit sur la côte, dans le vallon de Bestrée, et elle s'étendit sur Lescoff. Le mal était arrivé : on l'appelle encore Klenved Lescon, « la maladie de Lescoff ».",
         "Des gardes coupèrent la pointe du reste du pays. Dans les maisons, tant qu'il restait un vivant, la fumée montait de la cheminée ; quand elle cessait, on accourait murer portes et fenêtres. À Kervaroc, un petit enfant, seul survivant de sa famille, partit en roulant un petit gâteau devant lui et en chantant qu'il cherchait ses neuf frères. Il mourut avant d'atteindre le bourg.",
+        "À Mesmeur, Adélice Rozen et sa fille, malades, s'étaient cachées dans un champ d'avoine. La fille mourut et fut enterrée sur place. La mère supplia qu'on ne la laisse pas, elle aussi, « parmi l'avoine ». Un serviteur lui promit le cimetière de Plogoff et l'eau bénite du dimanche. À sa mort, il la porta sur son dos, de nuit, vers le bourg. Les gardes avaient ordre de tirer sur quiconque passait : il fut tué avant d'arriver.",
         "Enfin, une voix venue du ciel révéla le remède : le plantain des chemins. Le mal cessa. Mais sept villages avaient disparu, et Lescoff avait perdu plus des trois quarts de ses habitants."
       ],
       "quote": {
@@ -318,7 +318,7 @@ export default {
         "lang": "br",
         "translation": "« Roule, roule, mon petit gâteau, jusqu’à ce que j’aie retrouvé mes neuf petits frères ! »"
       },
-      "truth": "Le Carguet y voit une vraie épidémie de peste, apportée par un navire contaminé à la dérive. Les registres de Plogoff, qui commencent en 1600, n'en parlent pas : il la situe donc à la fin du XVIe siècle. On trouvait encore de son temps, à l'emplacement des villages disparus, des pans de murs et des poteries du Moyen Âge.",
+      "truth": "Le Carguet y voit une vraie épidémie de peste, apportée par un navire contaminé à la dérive. Les registres de Plogoff, qui commencent en 1600, n'en parlent pas : il la situe donc à la fin du XVIe siècle. On trouvait encore de son temps, à l'emplacement des villages disparus, des pans de murs et des poteries du Moyen Âge. Il nomme ces sept villages : Kergarn, Kerveur, Kereign, Kervaroc, Kôtiès, Kervassé et Foss-ar-Grill. Selon lui, les premiers morts furent enterrés dans la chapelle Saint-Collodan, à Lescoff, où des travaux avaient mis au jour de nombreux ossements sous le dallage. Les noms des victimes viennent du chant, que Le Carguet a mis plusieurs années à recueillir et dont il ne restait que des bribes.",
       "teller": "Tradition et chant (gwerz) recueillis à Lescoff par Hyacinthe Le Carguet, publiés en 1899",
       "source": {
         "label": "Bulletin de la Société archéologique du Finistère, 1899, p. 15-25",
@@ -331,12 +331,26 @@ export default {
       "paragraphs": [
         "On a longtemps cru, dans le Cap, que les habitants de l'île de Sein avaient un droit de suzeraineté sur la pointe du Raz. On les voyait en effet traverser le raz une fois l'an pour couper des mottes sur ses landes, comme s'ils en étaient les maîtres."
       ],
-      "truth": "Après la peste, la pointe dépeuplée s'est repeuplée grâce à des mariages avec des Îliens : entre 1602 et 1616, les registres de Plogoff comptent 24 unions entre hommes de la pointe et Îliennes. Les Îliens héritèrent ainsi de terres qu'ils laissaient en friche, ne venant qu'y couper des mottes. En 1900, quelques parcelles de l'extrême pointe, Ar Staon, « l'étrave de la terre », appartenaient encore en indivision à des familles de Sein.",
+      "truth": "Après la peste, la pointe dépeuplée s'est repeuplée grâce à des mariages avec des Îliens : entre 1602 et 1616, les registres de Plogoff comptent 24 unions entre hommes de la pointe et Îliennes, et 20 Îliens prennent femme à la pointe. De 1602 à 1635, 78 habitants de Sein s'unissent ainsi à des familles du continent. Dès 1602, des Îliens viennent aussi faire baptiser leurs enfants à Plogoff. Les Îliens héritèrent ainsi de terres qu'ils laissaient en friche, ne venant qu'y couper des mottes. En 1900, quelques parcelles de l'extrême pointe, Ar Staon, « l'étrave de la terre », appartenaient encore en indivision à des familles de Sein.",
       "teller": "Hyacinthe Le Carguet, d'après les registres paroissiaux de Plogoff, 1900",
       "source": {
         "label": "Bulletin de la Société archéologique du Finistère, 1900, p. 210-214",
         "url": "https://documents.cap-sizun.com/134-les-epidemies-du-cap-sizun-le-repeuplement-de-la-pointe-du-raz-apres-la-peste-de-lescoff.html"
       }
+    },
+    {
+      kind: 'Légende',
+      title: "Quand le raz n'existait pas",
+      paragraphs: [
+        "Selon la tradition recueillie par Le Carguet, le raz de Sein et la baie des Trépassés n'existaient pas autrefois. Une terre occupait tout l'espace entre la Basse-Jaune, Tévennec, l'île de Sein et la pointe du Raz. Elle tenait à la pointe du Van et à la côte de Cléden. L'île de Sein serait ce qu'il en reste.",
+        "C'est sur cette terre, dit une ancienne chanson, que se trouvait la ville d'Ys, avec ses dix écluses et une clef d'or pour les ouvrir. On plaçait ces écluses là où les roches du Gorlé prolongent la pointe du Raz vers l'île de Sein. D'autres situaient la ville au pied de Menez-Beziou, « la montagne des tombeaux », sur la côte de Cléden, là où se trouve aujourd'hui la Basse-Jaune.",
+      ],
+      truth: "Le Carguet rapporte ces traditions en 1920. Il y voit le souvenir d'un littoral bas, englouti peu à peu, et cherche l'emplacement d'Ys dans le cartulaire de Landévennec : ce sont ses hypothèses. La ville d'Ys reste une légende.",
+      teller: "Traditions du Cap Sizun recueillies par Hyacinthe Le Carguet (1920)",
+      source: {
+        label: "Bulletin de la Société archéologique du Finistère, 1920, p. 3-25",
+        url: 'https://societe-archeologique.du-finistere.org/bulletin/annee_1920.html',
+      },
     },
     {
       kind: "Dicton",
@@ -393,8 +407,14 @@ export default {
     },
   ],
   sources: [
+    { label: "Serge Duigou et Jean-Michel Le Boulanger : Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Palantines, 2005" },
+    { label: "Lucien Boulain : La Croix de Pennéarc'h (1895), transcription documents.cap-sizun.com", url: 'https://documents.cap-sizun.com/108-la-croix-de-pennearc-h.html' },
     { label: "Décision du 31 juillet 2019 renouvelant le label Grand Site de France (vise le décret de classement du 21 décembre 1987)", url: 'https://aida.ineris.fr/reglementation/decision-310719-relative-renouvellement-label-grand-site-france-pointe-raz-cap-sizun' },
-    { label: "H. Le Carguet : La morue du raz de Fontenay, Bulletin de la Société archéologique du Finistère (1910)", url: 'https://documents.cap-sizun.com/153-le-cap-sizun-suite-la-morue-du-raz-de-fontenay.html' },
+    { label: "Hyacinthe Le Carguet, « Le Cap-Sizun (suite). La morue du raz de Fontenoy », Bulletin de la Société archéologique du Finistère, 1910, p. 8-26", url: 'https://societe-archeologique.du-finistere.org/bulletin/annee_1910.html' },
+    { label: "Hyacinthe Le Carguet, « Les épidémies du Cap-Sizun. La peste de Lescoff », Bulletin de la Société archéologique du Finistère, 1899, p. 15-25", url: 'https://societe-archeologique.du-finistere.org/bulletin/annee_1899.html' },
+    { label: "Hyacinthe Le Carguet, « Les épidémies du Cap-Sizun. Le repeuplement de la pointe du Raz après la peste de Lescoff », Bulletin de la Société archéologique du Finistère, 1900, p. 210-214", url: 'https://societe-archeologique.du-finistere.org/bulletin/annee_1900.html' },
+    { label: "Hyacinthe Le Carguet, « Enlèvement d'une jeune fille à la pointe du Raz par les Hollandais au commencement du XVIIe siècle », Bulletin de la Société archéologique du Finistère, 1907, p. 324-329", url: 'https://societe-archeologique.du-finistere.org/bulletin/annee_1907.html' },
+    { label: "Hyacinthe Le Carguet, « La ville d'Is », Bulletin de la Société archéologique du Finistère, 1920, p. 3-25", url: 'https://societe-archeologique.du-finistere.org/bulletin/annee_1920.html' },
     { label: "Département du Finistère : Balades adaptées en Finistère, le sentier de la Pointe du Raz (2026)", url: "https://www.toutcommenceenfinistere.com/wp-content/uploads/2026/02/20260120-TCF-BaladeAdaptee_PointeDuRaz.pdf" },
     { label: 'Wikipédia : Pointe du Raz', url: 'https://fr.wikipedia.org/wiki/Pointe_du_Raz' },
     { label: "Bécédia (Gilles Simon, 2016) : La mobilisation de Plogoff", url: 'https://bcd.bzh/becedia/fr/la-mobilisation-de-plogoff' },

@@ -161,14 +161,15 @@ export default {
       },
       "paragraphs": [
         "Au fond de la vallée, au-dessus de l'étang de Laoual, la tradition place une ancienne chapelle dédiée à saint Guénolé. Chaque dimanche, dit-on, les grands seigneurs de la cour du roi Gradlon venaient de la ville d'Ys pour y entendre la messe.",
-        "Un vieux couplet breton les compte : quarante manteaux d'écarlate rouge, sans compter les autres."
+        "Un vieux couplet breton les compte : quarante manteaux d'écarlate rouge, sans compter les autres.",
+        "Dans une version publiée en 1920, Le Carguet compte soixante-sept manteaux d'écarlate. Il ajoute qu'un chemin pavé, bordé d'arbres, menait de la ville d'Ys à Laoual."
       ],
       "quote": {
         "text": "Daou-ugent mantel skarlad-ru, hep niveri ar re all, a ie, eus ar ger a Is, bep sul, d’an oferenn, da Laoual.",
         "lang": "br",
         "translation": "« Quarante manteaux d’écarlate rouge, sans compter les autres, allaient, de la ville d’Is, chaque dimanche, à la messe à Laoual. »"
       },
-      "truth": "Le Carguet signale à cet endroit des fondations, deux fontaines et une stèle cylindrique gravée de plusieurs lignes d'inscription qu'il n'a pas eu le temps de déchiffrer. La ville d'Ys, elle, reste une légende.",
+      "truth": "Le Carguet signale à cet endroit des fondations, deux fontaines et une stèle cylindrique gravée de plusieurs lignes d'inscription qu'il n'a pas eu le temps de déchiffrer. Selon lui, un vieux chant sur la ville d'Ys, le Gwerz ar ger a Is (« la complainte de la ville d'Ys »), ne se chantait que dans les villages de Cléden et de Plogoff qui bordent la baie. On a cessé de le chanter vers le milieu du XIXe siècle, quand la complainte imprimée d'Olivier Souvestre s'est vendue dans les pardons. Le Carguet n'en a retrouvé aucun fragment. La ville d'Ys, elle, reste une légende.",
       "teller": "Couplet recueilli par Hyacinthe Le Carguet, publié en 1899",
       "source": {
         "label": "Bulletin de la Société archéologique du Finistère, 1899, p. 417-439",
@@ -180,10 +181,10 @@ export default {
       "title": "Le Bouquet de Jean le Vieux",
       "paragraphs": [
         "Au lever du soleil, depuis la colline du Roujou, sur l'île de Sein, on voit parfois une fumée blanchâtre monter du fond de la vallée, au-dessus de l'étang de Laoual. Elle s'élève toute droite, puis s'épanouit très haut en formes « les plus féeriques » et reste immobile.",
-        "Les Îliens appellent ce nuage le Bouquet de Jean le Vieux, Boked Yann Gozh. Il les réjouit, car il leur annonce souvent un vent favorable pour la pêche."
+        "Les Îliens appellent ce nuage le Bouquet de Jean le Vieux, Boked Yann Gozh. Il les réjouit, car il leur annonce souvent un vent favorable. Selon le côté vers lequel il penche en s'épanouissant, ils y lisent un bon vent pour la pêche ou pour aller aux épaves."
       ],
       "truth": "Le Carguet remarque que le cartulaire de Landévennec décrit déjà une vallée d'où monte chaque matin au soleil levant « comme une fumée de brouillard ». Il y voit le paysage que contemplaient saint Guénolé et ses onze compagnons : c'est un rapprochement de l'auteur.",
-      "teller": "Tradition de l'île de Sein, rapportée par Hyacinthe Le Carguet (1891 et 1899)",
+      "teller": "Tradition de l'île de Sein, rapportée par Hyacinthe Le Carguet (1891, 1899 et 1920)",
       "source": {
         "label": "Bulletin de la Société archéologique du Finistère, 1899, p. 417-439",
         "url": "https://documents.cap-sizun.com/163-les-chapelles-du-cap-sizun-suite.html"
@@ -271,6 +272,7 @@ export default {
     { label: "H. Le Carguet : Le Cap Sizun à l'époque néolithique, Bulletin de la Société archéologique du Finistère (1922)", url: "https://documents.cap-sizun.com/161-le-cap-sizun-a-l-epoque-neolithique.html" },
     { label: "Lucien Boulain : Souvenirs de la Basse Cornouaille, livraison 1, Cap-Sizun, d'Audierne au Bec du Raz (1895), Wikisource", url: "https://fr.wikisource.org/wiki/Souvenirs_de_la_Basse_Cornouaille/Livraison_1/Cap-Sizun._%E2%80%94_d%E2%80%99Audierne_au_Bec_du_Raz" },
     { label: "Sarah Bernhardt : Ma double vie, chapitre XXIII (1907), Wikisource", url: "https://fr.wikisource.org/wiki/Ma_double_vie/23" },
+    { label: "Hyacinthe Le Carguet, « La ville d'Is », Bulletin de la Société archéologique du Finistère, 1920, p. 3-25", url: 'https://societe-archeologique.du-finistere.org/bulletin/annee_1920.html' },
     { label: "H. Le Carguet : Traditions populaires sur les épidémies dans le Cap-Sizun (1893), transcription Cap-Sizun.com", url: "https://documents.cap-sizun.com/127-traditions-populaires-sur-les-epidemies-dans-le-cap-sizun.html" },
   ],
   pois: [

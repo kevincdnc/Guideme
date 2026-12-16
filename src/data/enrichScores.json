@@ -1,48 +1,48 @@
 {
  "pointe-du-raz": {
-  "part": 71,
-  "nouveaux": 155,
-  "total": 219
+  "part": 73,
+  "nouveaux": 173,
+  "total": 237
  },
  "baie-des-trepasses": {
-  "part": 70,
-  "nouveaux": 91,
-  "total": 130
+  "part": 71,
+  "nouveaux": 94,
+  "total": 133
  },
  "pointe-du-van": {
-  "part": 79,
-  "nouveaux": 115,
-  "total": 145
+  "part": 81,
+  "nouveaux": 129,
+  "total": 160
  },
  "ile-de-sein": {
-  "part": 63,
-  "nouveaux": 150,
-  "total": 240
+  "part": 64,
+  "nouveaux": 166,
+  "total": 260
  },
  "audierne": {
-  "part": 51,
-  "nouveaux": 120,
-  "total": 236
+  "part": 54,
+  "nouveaux": 138,
+  "total": 257
  },
  "menez-dregan": {
-  "part": 50,
-  "nouveaux": 58,
-  "total": 116
+  "part": 51,
+  "nouveaux": 62,
+  "total": 122
  },
  "pointe-du-millier": {
-  "part": 49,
-  "nouveaux": 52,
-  "total": 107
+  "part": 50,
+  "nouveaux": 54,
+  "total": 109
  },
  "reserve-cap-sizun": {
-  "part": 75,
-  "nouveaux": 80,
-  "total": 106
+  "part": 76,
+  "nouveaux": 81,
+  "total": 107
  },
  "pont-croix": {
   "part": 51,
-  "nouveaux": 90,
-  "total": 178
+  "nouveaux": 93,
+  "total": 181
  },
  "douarnenez": {
   "part": 47,
@@ -180,9 +180,9 @@
   "total": 172
  },
  "chateau-pont-l-abbe": {
-  "part": 47,
-  "nouveaux": 83,
-  "total": 177
+  "part": 49,
+  "nouveaux": 97,
+  "total": 198
  },
  "languidou": {
   "part": 42,

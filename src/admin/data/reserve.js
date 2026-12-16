@@ -16853,5 +16853,81 @@ export default [
     ],
     "origin": "Articles de Hyacinthe Le Carguet (BSAF) — grille 6/10",
     "score": 6
+  },
+  {
+    "id": "lcg-pointe-du-van-des-arbaletriers-en-tete-de-procession",
+    "place": "pointe-du-van",
+    "type": "anecdote",
+    "title": "Des arbalétriers en tête de procession",
+    "item": {
+      "title": "Des arbalétriers en tête de procession",
+      "text": "Au XVIIe siècle, des tireurs d'arbalète marchaient en tête de la procession du pardon de Saint-They. C'était la seule attraction en dehors des prières. La fabrique leur offrait une collation : un gâteau de 8 sous.",
+      "note": 6,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Le Carguet, « La chapelle de Saint-They du Raz-de-Sein », BSAF 1903, p. 210"
+      }
+    ],
+    "origin": "Articles de Hyacinthe Le Carguet (BSAF) — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "lcg-pointe-du-van-la-maison-ou-l-on-fondit-la",
+    "place": "pointe-du-van",
+    "type": "anecdote",
+    "title": "La maison où l'on fondit la cloche",
+    "item": {
+      "title": "La maison où l'on fondit la cloche",
+      "text": "En 1638-1639, la cloche de Saint-They fut fondue dans une maison voisine de la chapelle. En 1905, un tas de décombres à l'angle sud-ouest du cimetière en marquait encore l'emplacement.",
+      "note": 6,
+      "theme": "patrimoine"
+    },
+    "sources": [
+      {
+        "label": "Le Carguet, « La cloche de Monsieur Sainct They », BSAF 1905, p. 178"
+      }
+    ],
+    "origin": "Articles de Hyacinthe Le Carguet (BSAF) — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "lcg-pointe-du-raz-les-huttes-de-la-mare-aux-moutons",
+    "place": "pointe-du-raz",
+    "type": "anecdote",
+    "title": "Les huttes de la Mare-aux-moutons",
+    "item": {
+      "title": "Les huttes de la Mare-aux-moutons",
+      "text": "Pendant la peste de Lescoff, selon la tradition, les survivants n'osaient plus rester chez eux. Les uns bâtirent des huttes à Poul-Denved, « la mare aux moutons ». Les autres vivaient autour de feux, en plein air, à Parc-ar-C'houlmed. Après l'épidémie, la pointe était si déserte qu'on grimpait sur les talus pour voir passer un homme.",
+      "note": 6,
+      "theme": "croyances"
+    },
+    "sources": [
+      {
+        "label": "Le Carguet, « La peste de Lescoff », BSAF 1899, p. 21"
+      }
+    ],
+    "origin": "Articles de Hyacinthe Le Carguet (BSAF) — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "lcg-pointe-du-raz-les-barques-de-camaret-au-raz",
+    "place": "pointe-du-raz",
+    "type": "anecdote",
+    "title": "Les barques de Camaret au Raz",
+    "item": {
+      "title": "Les barques de Camaret au Raz",
+      "text": "Dans la chanson de Jeannette Le Nortman, quand des hommes débarquent à Bestrée, sa compagne croit d'abord voir des barques de Camaret venues au Raz pour la morue. Le Carguet note que c'est la seule fois qu'il trouve la morue nommée dans un document ancien.",
+      "note": 5,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Le Carguet, « Enlèvement d'une jeune fille à la pointe du Raz… », BSAF 1907, p. 326"
+      }
+    ],
+    "origin": "Articles de Hyacinthe Le Carguet (BSAF) — grille 5/10",
+    "score": 5
   }
 ];
