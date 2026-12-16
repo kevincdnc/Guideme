@@ -8030,5 +8030,201 @@ export default [
       "theme": "vie-autrefois"
     },
     "origin": "Retirée de la fiche lors du pilote d'équilibrage (décembre 2026) : résumée dans le récit (partie « Le Vorlen ») ; texte complet gardé ici. Sources : celles de la fiche."
+  },
+  {
+    "id": "rds-sein-une-chapelle-rebatie-avec-ses-pierres",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "Une chapelle rebâtie avec ses pierres",
+    "score": 4,
+    "item": {
+      "title": "Une chapelle rebâtie avec ses pierres",
+      "text": "La chapelle Saint-Corentin, en ruine à la fin du XIXe siècle, a été reconstruite en 1972 avec les pierres de l'ancien édifice.",
+      "note": 4,
+      "theme": "patrimoine"
+    },
+    "origin": "Retirée de la fiche lors de l'ajout du livre Raz de Sein (décembre 2026) : fusionnée dans « Saint Corentin, maître du vent » (texte d'origine gardé ici). Sources : celles de la fiche."
+  },
+  {
+    "id": "rds-sein-enes-seun",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "Enes Seun",
+    "score": 5,
+    "item": {
+      "title": "Enes Seun",
+      "text": "Le nom d'« île des Saints » n'apparaît qu'au XVIIIe siècle. Son ancien nom breton est Enes Seun, que les Îliens prononçaient en une seule syllabe. En 1666, le biographe de Michel Le Nobletz l'appelle « l'île de Sizun ».",
+      "note": 5,
+      "theme": "langue"
+    },
+    "origin": "Retirée de la fiche lors de l'ajout du livre Raz de Sein (décembre 2026) : note 5, remplacée par les anecdotes tirées de Boulain (1893). Sources : celles de la fiche."
+  },
+  {
+    "id": "rds-sein-l-ile-qui-a-donne-son-nom-au-cap",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "L'île qui a donné son nom au Cap",
+    "score": 4,
+    "item": {
+      "title": "L'île qui a donné son nom au Cap",
+      "text": "Selon l'Office public de la langue bretonne, le nom du Cap Sizun vient sans doute de l'île : Sizun est la forme pleine de Sun, dans Enez-Sun, le nom breton de Sein. En breton, le Cap se dit simplement Ar C'hab, « le cap », et ses habitants sont les Kapiz, les « Capistes » : un homme du Cap est ur C'haper, une femme ur Gapenn. L'origine du mot Sizun reste, elle, incertaine.",
+      "note": 4,
+      "theme": "langue"
+    },
+    "origin": "Retirée de la fiche lors de l'ajout du livre Raz de Sein (décembre 2026) : note 4, remplacée par les anecdotes tirées de Boulain (1893). Sources : celles de la fiche."
+  },
+  {
+    "id": "rds-sein-la-meule-bavarde",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "La meule bavarde",
+    "score": 5,
+    "item": {
+      "title": "La meule bavarde",
+      "text": "Sur l'île, le mot braou avait aussi un sens figuré. On appelait une femme bavarde eur Vrao, du nom du moulin à bras, comme la meule du dessus qui tourne toujours. Dans le Cap, on le disait d'une fillette qui ne tient pas en place.",
+      "note": 5,
+      "theme": "langue"
+    },
+    "origin": "Retirée de la fiche lors de l'ajout du livre Raz de Sein (décembre 2026) : note 5, remplacée par les anecdotes tirées de Boulain (1893). Sources : celles de la fiche."
+  },
+  {
+    "id": "rds-sein-des-cuvettes-dans-la-roche",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "Des cuvettes dans la roche",
+    "score": 3,
+    "item": {
+      "title": "Des cuvettes dans la roche",
+      "text": "En 1893, Le Carguet note qu'on creusait encore peu de temps auparavant des cuvettes dans les rochers de l'île, pour recueillir l'eau de pluie, ou le sel laissé par l'évaporation de l'eau de mer.",
+      "note": 3,
+      "theme": "vie-autrefois"
+    },
+    "origin": "Retirée de la fiche lors de l'ajout du livre Raz de Sein (décembre 2026) : note 3, remplacée par les anecdotes tirées de Boulain (1893). Sources : celles de la fiche."
+  },
+  {
+    "id": "rds-sein-les-sirenes-de-sein",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "Les sirènes de Sein",
+    "score": 2,
+    "item": {
+      "title": "Les sirènes de Sein",
+      "text": "La légende veut que des Marie Morgane, les sirènes bretonnes, aient vécu dans les eaux de l'île.",
+      "note": 2,
+      "theme": "croyances"
+    },
+    "origin": "Retirée de la fiche lors de l'ajout du livre Raz de Sein (décembre 2026) : note 2, remplacée par les anecdotes tirées de Boulain (1893). Sources : celles de la fiche."
+  },
+  {
+    "id": "rds-ile-de-sein-je-n-aurais-jamais-cru-le-monde-aussi-grand",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "« Je n'aurais jamais cru le monde aussi grand »",
+    "score": 6,
+    "item": {
+      "title": "« Je n'aurais jamais cru le monde aussi grand »",
+      "text": "Lucien Boulain raconte qu'une femme de Sein, appelée comme témoin à Quimper, s'écria en voyant le pays : « Mon Dieu, je n'aurais jamais cru le monde aussi grand ! » Pour beaucoup d'Îliennes de l'époque, le continent se limitait à Audierne.",
+      "note": 6,
+      "theme": "vie-autrefois"
+    },
+    "origin": "Livre Raz de Sein (décembre 2026). Source : Lucien Boulain, Raz de Sein (1893), rééd. PyréMonde, 2007, p. 30-31."
+  },
+  {
+    "id": "rds-ile-de-sein-des-puits-sous-terre",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "Des puits sous terre",
+    "score": 6,
+    "item": {
+      "title": "Des puits sous terre",
+      "text": "En 1893, l'eau douce est rare : on la puise dans des puits creusés à 7 ou 8 mètres sous terre, où l'on descend par des escaliers de pierre. Les années de sécheresse, l'État fait venir de l'eau de Brest : 100 tonneaux coûtent 20 000 francs, selon Lucien Boulain.",
+      "note": 6,
+      "theme": "vie-autrefois"
+    },
+    "origin": "Livre Raz de Sein (décembre 2026). Source : Lucien Boulain, Raz de Sein (1893), rééd. PyréMonde, 2007, p. 41."
+  },
+  {
+    "id": "rds-ile-de-sein-des-champs-grands-comme-des-draps",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "Des champs grands comme des draps",
+    "score": 6,
+    "item": {
+      "title": "Des champs grands comme des draps",
+      "text": "Les champs de l'île, bombés pour que l'eau s'écoule, mesurent 3 ou 4 mètres sur 5. À la moisson, raconte Lucien Boulain en 1893, on étend un drap à côté pour ne pas perdre un grain.",
+      "note": 6,
+      "theme": "vie-autrefois"
+    },
+    "origin": "Livre Raz de Sein (décembre 2026). Source : Lucien Boulain, Raz de Sein (1893), rééd. PyréMonde, 2007, p. 40."
+  },
+  {
+    "id": "rds-ile-de-sein-le-canot-de-sein-et-ses-medailles",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "Le canot de Sein et ses médailles",
+    "score": 5,
+    "item": {
+      "title": "Le canot de Sein et ses médailles",
+      "text": "Après le sauvetage du Mesquidor, le patron Menou et ses hommes (Thymeur, Piton, Guilcher, Porsmoguer, Milliner, Cuillandre…) sont récompensés. Lucien Boulain cite aussi Rochard, sauveteur de la Baltique sept ans plus tôt, et rappelle que le vice-amiral Méquet a légué 20 000 francs aux marins de l'île.",
+      "note": 5,
+      "theme": "personnages"
+    },
+    "origin": "Livre Raz de Sein (décembre 2026). Source : Lucien Boulain, Raz de Sein (1893), rééd. PyréMonde, 2007, p. 50-52."
+  },
+  {
+    "id": "rds-phare-ar-men-un-phare-a-un-million",
+    "place": "phare-ar-men",
+    "type": "anecdote",
+    "title": "Un phare à un million",
+    "score": 6,
+    "item": {
+      "title": "Un phare à un million",
+      "text": "Selon Lucien Boulain, le phare a coûté 931 300 francs, plus 68 700 francs pour la lanterne : près d'un million, soit plus de 900 francs le mètre cube de maçonnerie. Le ministre aurait jugé l'entreprise « plus téméraire » que toutes les autres. Le feu s'allume le 30 août 1881 à minuit.",
+      "note": 6,
+      "theme": "patrimoine"
+    },
+    "origin": "Livre Raz de Sein (décembre 2026). Source : Lucien Boulain, Raz de Sein (1893), rééd. PyréMonde, 2007, p. 48."
+  },
+  {
+    "id": "rds-phare-ar-men-19-juin-1878-sauve-qui-peut",
+    "place": "phare-ar-men",
+    "type": "anecdote",
+    "title": "19 juin 1878, sauve-qui-peut",
+    "score": 6,
+    "item": {
+      "title": "19 juin 1878, sauve-qui-peut",
+      "text": "Le 19 juin 1878, une lame surprend les ouvriers d'Ar-Men au moment du rembarquement : les hommes, emportés, sont dispersés jusqu'à 200 mètres de la roche avant d'être repêchés, d'après le récit que Boulain tient du chantier.",
+      "note": 6,
+      "theme": "drames-mer"
+    },
+    "origin": "Livre Raz de Sein (décembre 2026). Source : Lucien Boulain, Raz de Sein (1893), rééd. PyréMonde, 2007, p. 54-55."
+  },
+  {
+    "id": "rds-pointe-du-raz-un-saint-sebastien-repeche",
+    "place": "pointe-du-raz",
+    "type": "anecdote",
+    "title": "Un saint Sébastien repêché",
+    "score": 5,
+    "item": {
+      "title": "Un saint Sébastien repêché",
+      "text": "Selon Lucien Boulain, des pêcheurs remontèrent un jour du raz une statue, qu'on disait espagnole. Faute de savoir qui elle représentait, on lui perça un trou et on y planta une flèche : elle devint un saint Sébastien. Lieu de la statue aujourd'hui inconnu.",
+      "note": 5,
+      "theme": "croyances"
+    },
+    "origin": "Livre Raz de Sein (décembre 2026). Source : Lucien Boulain, Raz de Sein (1893), rééd. PyréMonde, 2007, p. 14."
+  },
+  {
+    "id": "rds-audierne-le-patron-autret-et-ses-124-sauves",
+    "place": "audierne",
+    "type": "anecdote",
+    "title": "Le patron Autret et ses 124 sauvés",
+    "score": 6,
+    "item": {
+      "title": "Le patron Autret et ses 124 sauvés",
+      "text": "Lucien Boulain cite en 1893 le patron Autret, du canot de sauvetage d'Audierne (station ouverte en 1874), à qui l'on devait 124 vies sauvées, dont une sortie dans la nuit du 24 au 25 décembre.",
+      "note": 6,
+      "theme": "personnages"
+    },
+    "origin": "Livre Raz de Sein (décembre 2026). Source : Lucien Boulain, Raz de Sein (1893), rééd. PyréMonde, 2007, p. 54."
   }
 ];

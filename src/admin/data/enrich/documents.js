@@ -11,6 +11,7 @@ import gou2001 from './gou-2001.json';
 import hpb2002 from './hpb-2002.json';
 import csz2014 from './csz-2014.json';
 import mps2003 from './mps-2003.json';
+import rds1893 from './rds-1893.json';
 
 export const DOCUMENTS = [
   {
@@ -235,9 +236,35 @@ export const DOCUMENTS = [
       ],
     },
   },
+  {
+    id: 'rds-1893',
+    type: 'Livre',
+    title: "Raz de Sein. Petite histoire de l'île de Sein",
+    author: 'Lucien Boulain (mort en 1919 : texte dans le domaine public)',
+    publisher: 'PyréMonde / Princi Negue, 2007 (réédition du texte de 1893)',
+    year: 1893,
+    isbn: '2846185042',
+    scanned: '2026-12-16',
+    status: 'Lu',
+    missing: "Livre photographié en 48 doubles pages ; plusieurs pages floues lues à l'image",
+    iconography: "Illustrations de la réédition non réutilisables",
+    summary: "Monographie de l'île de Sein écrite en 1893 : légendes (Is, Dahut, la messe sous le raz), submersions et « affaissement du sol », construction et ravitaillement d'Ar-Men, sauvetages, vie quotidienne, costume et mentalité des Îliens.",
+    novelty: "Un regard de 1893 : la maison trouvée sous le sable en 1868, la révolte contre le phare, la crosse de saint Corentin, le pain cuit sous le goémon. 8 anecdotes publiées sur l'île de Sein et 1 sur Ar-Men, 1 légende, la version bretonne d'Is à Douarnenez ; 8 idées en réserve.",
+    rating: {
+      score: 3,
+      verdict: "Un témoin précieux de l'île à la fin du XIXe siècle, à lire avec le recul de son époque.",
+      criteria: [
+        ['Faits neufs pour nos fiches', "24 infos relevées, dont 15 fortes, surtout pour l'île de Sein et Ar-Men"],
+        ['Publié sur le site', "Île de Sein : 8 nouvelles anecdotes, 4 enrichies, 1 légende, 2 dates ; Ar-Men : 1 anecdote et 1 complément ; Douarnenez : version bretonne de la légende d'Is"],
+        ['Matière pour de nouvelles fiches', "Faible : tout concerne des lieux déjà en fiche"],
+        ['Fiabilité', "Bonne pour ce que l'auteur a vu ; ouï-dire et jugements d'époque attribués à Boulain"],
+        ['Images utilisables', "Aucune : celles de la réédition ne sont pas libres"],
+      ],
+    },
+  },
 ];
 
-export const DATA = { 'biet-2020': biet2020, 'ptp-2026': ptp2026, 'qda-2012': qda2012, 'dnz-2000': dnz2000, 'gou-2001': gou2001, 'hpb-2002': hpb2002, 'csz-2014': csz2014, 'mps-2003': mps2003 };
+export const DATA = { 'biet-2020': biet2020, 'ptp-2026': ptp2026, 'qda-2012': qda2012, 'dnz-2000': dnz2000, 'gou-2001': gou2001, 'hpb-2002': hpb2002, 'csz-2014': csz2014, 'mps-2003': mps2003, 'rds-1893': rds1893 };
 
 // Pays traditionnel d'une commune sans fiche (pour ranger les lieux à créer). Absent : « Autres pays ».
 export const COMMUNE_PAYS = {

@@ -94,7 +94,7 @@ export default {
         { title: 'Cité par Jules Verne', text: "Dans L'Épave du Cynthia (1885), Jules Verne évoque le chantier, en racontant qu'une année, on n'avait pu travailler que huit heures sur le rocher." },
         {
           title: "Ceintures de sauvetage obligatoires",
-          text: "Pour percer la roche, des marins sénans débarquaient sur le récif munis de ceintures de sauvetage. Pendant qu'ils travaillaient, une embarcation croisait tout près pour repêcher ceux que les lames emportaient.",
+          text: "Pour percer la roche, des marins sénans débarquaient sur le récif munis de ceintures de sauvetage. Pendant qu'ils travaillaient, une embarcation croisait tout près pour repêcher ceux que les lames emportaient. Selon le manuscrit du conducteur de travaux Lacroix, résumé par Lucien Boulain en 1893, le chantier n'a fait qu'un mort : un homme qui n'avait pas attaché les bretelles de sa ceinture. Elle a basculé et lui a maintenu la tête sous l'eau. Lacroix lui-même y perd la santé en quatre ans ; son successeur Probesteau, qui achève le phare, ne doit un jour la vie qu'à son couteau.",
         },
         {
           title: "Une pierre de sculpteur",
@@ -112,6 +112,7 @@ export default {
           title: "Le phare qui a annoncé de Gaulle",
           text: "Le 22 juin 1940, c'est par le gardien d'Ar-Men que les habitants de Sein apprennent que l'appel du général de Gaulle sera rediffusé le soir même à la BBC.",
         },
+        { title: "Ravitailler Ar-Men", text: "Au début des années 1890, Lucien Boulain monte à bord du vapeur Porstrein pour assister au ravitaillement du phare, par grande marée. Le bateau s'amarre à une bouée ; des cordages partent d'une lucarne de la tour, et barils, caisses et paniers font le va-et-vient. Un gardien se laisse glisser le long des cordages jusqu'au bateau, un autre grimpe à sa place. La mer devient menaçante : il faut rentrer, et l'on n'arrive à Sein qu'à une heure du matin. Le gardien descendu rit des frayeurs de Boulain : il rentrait à l'île pour trois mois de repos.", note: 7, theme: 'vie-autrefois' },
         { title: "Quatorze ans de chantier", text: "Selon l'Inventaire, le phare a été construit entre juin 1867 et août 1881, sur les plans de l'ingénieur Georges de Joly. Il est protégé monument historique, soubassement compris (inscrit le 31 décembre 2015, puis classé le 20 avril 2017), sur le rocher d'Ar-Men à l'extrémité ouest de la chaussée de Sein." },
         { title: "Les quatre premiers gardiens", text: "Le 18 février 1881, le feu d'Ar-Men est allumé pour la première fois par les quatre premiers gardiens nommés : Jules Vénec, Germain Fouquet, Alain Menou et Michel Le Noret. La date est symbolique : presque un an jour pour jour après la mort du concepteur du phare, Léonce Reynaud, le 14 février 1880." },
       ],
@@ -158,6 +159,7 @@ export default {
     { icon: 'route', title: "Depuis l'île de Sein", text: 'Vedettes au départ d\'Audierne (Sainte-Évette) ; le phare est à une dizaine de kilomètres à l\'ouest de l\'île.' },
   ],
   sources: [
+    { label: "Lucien Boulain : Raz de Sein. Légendes, études et monographie de l'île de Sein (1893), rééd. PyréMonde, 2007" },
     { label: "Wikipédia : Phare d'Ar-Men", url: "https://fr.wikipedia.org/wiki/Phare_d%27Ar-Men" },
     { label: "DIRM Nord Atlantique-Manche Ouest : phare d'Ar-Men", url: "https://www.dirm.nord-atlantique-manche-ouest.developpement-durable.gouv.fr/phare-d-ar-men-a76.html?lang=fr" },
     { label: "Archives du Finistère : Ar Men", url: "https://archives.finistere.fr/histoires-animees/expositions-numeriques/phares-et-balises/ar-men" },

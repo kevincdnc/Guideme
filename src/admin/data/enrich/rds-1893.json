@@ -1,0 +1,325 @@
+{
+ "infos": [
+  {
+   "id": "rds-i0001",
+   "page": "19-20",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Île de Sein"
+    }
+   ],
+   "text": "1868 : Lacroix découvre sous 1 m de sable, sur les grèves sud, une maison sur le roc avec un âtre encore plein de cendres ; escaliers de pierre que la mer ne découvre plus. Boulain conclut à un affaissement du sol.",
+   "interet": "fort",
+   "statut": "nouveau"
+  },
+  {
+   "id": "rds-i0002",
+   "page": "24",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Île de Sein"
+    }
+   ],
+   "text": "Avril 1892 : un animal marin, sans doute un morse, « aux longs cheveux », pris pour Dahut.",
+   "interet": "fort",
+   "statut": "nouveau"
+  },
+  {
+   "id": "rds-i0003",
+   "page": "24",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Île de Sein"
+    },
+    {
+     "kind": "lieu",
+     "name": "Pointe du Raz"
+    }
+   ],
+   "text": "Légende du prêtre englouti sous le raz qui attend les répons de sa messe (d'après de « vieux manuscrits »).",
+   "interet": "fort",
+   "statut": "nouveau"
+  },
+  {
+   "id": "rds-i0004",
+   "page": "10-13",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Douarnenez"
+    }
+   ],
+   "text": "Version bretonne chantée de la légende d'Is : Ahès devient Mari-Morgan, Guénolé arrive à minuit, trace du sabot du cheval de Gradlon dans le roc.",
+   "interet": "fort",
+   "statut": "nouveau"
+  },
+  {
+   "id": "rds-i0005",
+   "page": "30",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Île de Sein"
+    },
+    {
+     "kind": "lieu",
+     "name": "Phare d'Ar-Men"
+    }
+   ],
+   "text": "Révolte des Îliens contre les agents des Ponts et Chaussées venus étudier le phare ; les naufrages étaient une source de revenus (« la Providence »).",
+   "interet": "fort",
+   "statut": "nouveau"
+  },
+  {
+   "id": "rds-i0006",
+   "page": "30-31",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Île de Sein"
+    }
+   ],
+   "text": "Une Îlienne témoin à Quimper : « je n'aurais jamais cru le monde aussi grand ». Pèlerinages à Lourdes.",
+   "interet": "moyen",
+   "statut": "nouveau"
+  },
+  {
+   "id": "rds-i0007",
+   "page": "31-32",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Plouhinec"
+    }
+   ],
+   "text": "Jean Le Berre, de Plouhinec, sauveteur (Hortis).",
+   "interet": "faible",
+   "statut": "nouveau"
+  },
+  {
+   "id": "rds-i0008",
+   "page": "31-32",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Primelin"
+    }
+   ],
+   "text": "Thérèse Cabon, de Primelin, sauveteuse à la nage.",
+   "interet": "faible",
+   "statut": "nouveau"
+  },
+  {
+   "id": "rds-i0009",
+   "page": "37",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Île de Sein"
+    }
+   ],
+   "text": "21 auberges pour 805 habitants ; marins en mer 12 à 15 h.",
+   "interet": "moyen",
+   "statut": "nouveau"
+  },
+  {
+   "id": "rds-i0010",
+   "page": "40",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Île de Sein"
+    }
+   ],
+   "text": "Champs bombés de 3-4 m sur 5, moisson dans un drap ; moulin à vent du maire Milliner (« meunier »).",
+   "interet": "moyen",
+   "statut": "nouveau"
+  },
+  {
+   "id": "rds-i0011",
+   "page": "41",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Île de Sein"
+    }
+   ],
+   "text": "Puits à 7-8 m sous terre avec escaliers ; eau de Brest (100 tonneaux pour 20 000 F) ; Tombe des naufragés.",
+   "interet": "moyen",
+   "statut": "nouveau"
+  },
+  {
+   "id": "rds-i0012",
+   "page": "44",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Phare d'Ar-Men"
+    }
+   ],
+   "text": "Un seul mort sur le chantier (ceinture mal attachée) ; Lacroix 4 ans, santé ruinée ; Probesteau sauvé par son couteau.",
+   "interet": "fort",
+   "statut": "nouveau"
+  },
+  {
+   "id": "rds-i0013",
+   "page": "46-48",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Phare d'Ar-Men"
+    }
+   ],
+   "text": "Ingénieurs Planchat, Joly, Cahen ; coût 931 300 F + 68 700 F ; allumé le 30 août 1881 à minuit.",
+   "interet": "moyen",
+   "statut": "nouveau"
+  },
+  {
+   "id": "rds-i0014",
+   "page": "48-50",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Phare d'Ar-Men"
+    }
+   ],
+   "text": "Ravitaillement par cordages depuis la tour, relève des gardiens, 3 mois de repos.",
+   "interet": "fort",
+   "statut": "nouveau"
+  },
+  {
+   "id": "rds-i0015",
+   "page": "50-52",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Île de Sein"
+    }
+   ],
+   "text": "Sauvetage des 19 marins du Mesquidor ; capitaine noyé en rattrapant son chapeau, enterré à la Tombe des naufragés ; récompenses à Menou et son équipage.",
+   "interet": "fort",
+   "statut": "nouveau"
+  },
+  {
+   "id": "rds-i0016",
+   "page": "54",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Audierne"
+    }
+   ],
+   "text": "Patron Autret du canot d'Audierne, 124 vies sauvées, station depuis 1874.",
+   "interet": "moyen",
+   "statut": "nouveau"
+  },
+  {
+   "id": "rds-i0017",
+   "page": "54-55",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Phare d'Ar-Men"
+    }
+   ],
+   "text": "19 juin 1878 : ouvriers emportés au rembarquement, dispersés jusqu'à 200 m.",
+   "interet": "moyen",
+   "statut": "nouveau"
+  },
+  {
+   "id": "rds-i0018",
+   "page": "55",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Île de Sein"
+    }
+   ],
+   "text": "Août 1865 : la mer dans les rues, réfugiés sur les toits et dans le clocher ; sous Louis-Philippe, absolution de l'abbé Charles.",
+   "interet": "fort",
+   "statut": "nouveau"
+  },
+  {
+   "id": "rds-i0019",
+   "page": "56-57",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Île de Sein"
+    }
+   ],
+   "text": "1756 : île presque engloutie, terres promises refusées ; vivres jusqu'en 1810 ; « foire des Îliens » à Pont-Croix.",
+   "interet": "fort",
+   "statut": "nouveau"
+  },
+  {
+   "id": "rds-i0020",
+   "page": "60-61",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Île de Sein"
+    }
+   ],
+   "text": "Chapelle Saint-Corentin : crosse tournée vers le nord par mauvais temps, prière bretonne ; chique lancée à la statue.",
+   "interet": "fort",
+   "statut": "nouveau"
+  },
+  {
+   "id": "rds-i0021",
+   "page": "64",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Île de Sein"
+    }
+   ],
+   "text": "Pain d'hiver cuit sous un chaudron couvert de goémon brûlant.",
+   "interet": "fort",
+   "statut": "nouveau"
+  },
+  {
+   "id": "rds-i0022",
+   "page": "76",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Île de Sein"
+    }
+   ],
+   "text": "Paroles de marins : « elle est comme de l'huile » ; « nous ne mourons pas comme des chiens ».",
+   "interet": "fort",
+   "statut": "nouveau"
+  },
+  {
+   "id": "rds-i0023",
+   "page": "76-77",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Île de Sein"
+    }
+   ],
+   "text": "Costume : béret bleu, vareuse noire ; chupelienn, cape noire des femmes ; une coiffe blanche n'est jamais d'une Îlienne.",
+   "interet": "fort",
+   "statut": "nouveau"
+  },
+  {
+   "id": "rds-i0024",
+   "page": "14",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Pointe du Raz"
+    }
+   ],
+   "text": "Statue repêchée dans le raz, transformée en saint Sébastien.",
+   "interet": "moyen",
+   "statut": "nouveau"
+  }
+ ],
+ "photos": []
+}
