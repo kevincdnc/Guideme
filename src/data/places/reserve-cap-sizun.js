@@ -75,7 +75,7 @@ export default {
       fold: true,
       title: 'Une lande entretenue par les moutons',
       paragraphs: [
-        "Dans le Cap Sizun, les pentes qui descendent vers la mer s'appellent menod, de menez an aod, « montagne » ou « lande de mer » en breton. On y pêchait, on y coupait la litière et on y menait les bêtes, jusqu'à l'abandon de ces usages après 1945.",
+        "Dans le Cap Sizun, les pentes qui descendent vers la mer s'appellent menod, de menez an aod, « montagne » ou « lande de mer » en breton. On y pêchait, on y coupait la litière et on y menait les bêtes, jusqu'à l'abandon de ces usages après 1945. En 1794 déjà, le commissaire Jacques Cambry notait qu'on nourrissait sur la côte du district de Pont-Croix « une grande quantité » de moutons « excellents ». Leur laine partait à Carhaix et à Morlaix.",
         "En 1986, la réserve lance une expérience alors originale : faire pâturer la lande, comme autrefois. Des moutons « Landes de Bretagne », puis des moutons d'Ouessant, gardent la végétation rase. Des poneys Dartmoor complètent le travail une partie de l'année. En juin 2026, la réserve a fêté les 40 ans de ce pâturage avec une grande « Fête de la lande et du mouton ».",
         "Résultat : le crave à bec rouge, qui cherche des insectes dans les pelouses rases, est revenu nicher sur la réserve après de longues années d'absence. Depuis 2025, avec l'Office français de la biodiversité, un chantier restaure six hectares de landes sèches, suivies pendant trois ans pour en mesurer l'effet.",
       ],
@@ -147,6 +147,7 @@ export default {
     { icon: 'warn', title: 'Bon à savoir', text: 'Les oiseaux de mer nichent au printemps : c\'est la meilleure saison. Restez sur le sentier, les falaises sont hautes.' },
   ],
   sources: [
+    { label: "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. II, p. 237", url: 'https://archive.org/details/voyagedanslefini02camb' },
     { label: "Christian Pelras : Goulien, commune bretonne du cap Sizun. Entre XIXe siècle et IIIe millénaire, Presses universitaires de Rennes, 2001" },
     { label: "Serge Duigou et Jean-Michel Le Boulanger : Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Palantines, 2005" },
     { label: "Bretagne Vivante : rapport d'activité 2019-2021 des réserves (« la première réserve du Cap Sizun en 1958 »)", url: "https://bretagne-vivante.org/rapport-dactivite-2019-2022_reserve-de-nature-de-bretagne-vivante_compressed" },

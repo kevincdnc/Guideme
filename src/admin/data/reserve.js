@@ -16929,5 +16929,284 @@ export default [
     ],
     "origin": "Articles de Hyacinthe Le Carguet (BSAF) — grille 5/10",
     "score": 5
+  },
+  {
+    "id": "anc-pont-croix-flaubert-pris-pour-un-suspect",
+    "place": "pont-croix",
+    "type": "anecdote",
+    "title": "Flaubert pris pour un suspect",
+    "item": {
+      "title": "Flaubert pris pour un suspect",
+      "text": "En juin 1847, Gustave Flaubert et Maxime Du Camp arrivent à pied à Pont-Croix. Près de la ville, des gendarmes leur demandent leurs passeports « sur notre mauvaise mine », note Flaubert. Il évoque ensuite un « violent déjeuner » à Pont-Croix, chez un aubergiste qui était aussi officier de santé.",
+      "note": 7,
+      "theme": "personnages"
+    },
+    "sources": [
+      {
+        "label": "Flaubert, Par les champs et par les grèves, Bretagne, chap. VIII (voyage de 1847)"
+      }
+    ],
+    "origin": "Textes anciens (Cambry, Fréminville, Flaubert) — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "anc-pont-croix-des-eaux-minerales-au-bord-du-goyen",
+    "place": "pont-croix",
+    "type": "anecdote",
+    "title": "Des eaux minérales au bord du Goyen",
+    "item": {
+      "title": "Des eaux minérales au bord du Goyen",
+      "text": "En 1794, Jacques Cambry signale à Port-ar-Hantic, « à une portée de fusil de Pont-Croix », des eaux minérales « estimées par la médecine ».",
+      "note": 5,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Cambry, Voyage dans le Finistère, 1799, t. II, p. 238"
+      }
+    ],
+    "origin": "Textes anciens (Cambry, Fréminville, Flaubert) — grille 5/10",
+    "score": 5
+  },
+  {
+    "id": "anc-audierne-le-puits-des-capucins",
+    "place": "audierne",
+    "type": "anecdote",
+    "title": "Le puits des Capucins",
+    "item": {
+      "title": "Le puits des Capucins",
+      "text": "En 1794, Cambry note que le puits du couvent des Capucins d'Audierne, le seul du canton, a quatre-vingts pieds de profondeur, environ 26 mètres.",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [
+      {
+        "label": "Cambry, Voyage dans le Finistère, 1799, t. II, p. 268"
+      }
+    ],
+    "origin": "Textes anciens (Cambry, Fréminville, Flaubert) — grille 5/10",
+    "score": 5
+  },
+  {
+    "id": "anc-pointe-du-millier-le-chevalier-qui-n-a-rien-vu",
+    "place": "pointe-du-millier",
+    "type": "anecdote",
+    "title": "Le chevalier qui n'a rien vu",
+    "item": {
+      "title": "Le chevalier qui n'a rien vu",
+      "text": "Dans les années 1830, le chevalier de Fréminville traverse les landes jusqu'à Beuzec-Cap-Sizun et Goulien en cherchant des monuments anciens. Il écrit n'y avoir rien trouvé, et ne parle pas du bateau de pierre de saint Conogan. À vérifier sur un meilleur exemplaire : le texte numérisé est très abîmé à cet endroit.",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [
+      {
+        "label": "Fréminville, Antiquités de la Bretagne. Finistère, Cornouaille, 1835, p. 89-90"
+      }
+    ],
+    "origin": "Textes anciens (Cambry, Fréminville, Flaubert) — grille 5/10",
+    "score": 5
+  },
+  {
+    "id": "anc-audierne-une-greve-couverte-d-oranges",
+    "place": "audierne",
+    "type": "anecdote",
+    "title": "Une grève couverte d'oranges",
+    "item": {
+      "title": "Une grève couverte d'oranges",
+      "text": "Le commissaire Jacques Cambry raconte avoir vu, un hiver, la côte d'Audierne couverte de glace et bordée « d'un cercle d'or » à perte de vue : un navire chargé d'oranges s'était brisé sur les rochers. Des milliers de femmes et d'enfants en remplissaient leurs sacs et leurs paniers. Tous les chemins couverts de neige étaient semés de ce fruit des pays chauds. Il publie ce souvenir en 1799.",
+      "note": 7,
+      "theme": "insolite"
+    },
+    "sources": [
+      {
+        "label": "Cambry, Voyage dans le Finistère, 1799 (témoignage unique : plafonné à 7 selon la règle, à publier si une 2e source le confirme)"
+      }
+    ],
+    "origin": "Textes anciens (Cambry, Fréminville, Flaubert) — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "anc-out-ile-de-sein-la-coiffe-noire",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "La coiffe noire",
+    "item": {
+      "title": "La coiffe noire",
+      "text": "Pendant l'hiver 1885-1886, le choléra qui ravage le Finistère frappe aussi l'île : 24 morts, selon Serge Duigou et Jean-Michel Le Boulanger. Avant, les coiffes des Sénanes étaient blanches. Après l'épidémie, la coiffe de deuil, noire, devient la coiffe de tous les jours. En 1893, Lucien Boulain la décrit : la chupelienn, une cape de drap noir à deux battants qui retombent sur les épaules. Une coiffe blanche, dit-il, n'est jamais celle d'une femme de l'île.",
+      "note": 7,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'ajout des textes anciens (Cambry, Fréminville, Flaubert) (décembre 2026) : remplacée par « Des champs mesurés au tablier » (8) ; à note égale avec « Saint Corentin, maître du vent », celle-ci garde la trace sur place (chapelle). Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "anc-out-pointe-du-raz-faire-le-tour-des-rats",
+    "place": "pointe-du-raz",
+    "type": "anecdote",
+    "title": "Faire le tour des rats",
+    "item": {
+      "title": "Faire le tour des rats",
+      "text": "Les pêcheurs de Sein prenaient le lieu à la voile dans le raz, avec un leurre qui devait « nager » derrière le bateau. Quand le vent tombait, le leurre coulait et les lieus le suçaient sans mordre : rester en panne dans le raz, c'était « ober eur chik leonok », « donner la chique aux lieus ». On sifflait alors en invoquant saint Antoine pour faire revenir la brise. Sinon, il fallait rentrer à l'aviron en faisant tout le tour de l'île, à contre-courant : c'était « faire le tour des rats », et l'équipage devenait la risée de Sein. Beaucoup préféraient risquer les courants du raz.",
+      "note": 7,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'ajout des textes anciens (Cambry, Fréminville, Flaubert) (décembre 2026) : remplacée par « Flaubert : « la nature à haute dose » » (8) ; même histoire déjà racontée dans la légende « Siffler saint Antoine pour faire lever le vent » de la fiche île de Sein. Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "anc-ile-de-sein-merlin-ne-a-l-ile-de-sein",
+    "place": "ile-de-sein",
+    "type": "legend",
+    "title": "Merlin, né à l'île de Sein ?",
+    "item": {
+      "kind": "Légende",
+      "title": "Merlin, né à l'île de Sein ?",
+      "paragraphs": [
+        "Selon l'érudit Forcatulus (Étienne Forcadel, XVIe siècle), l'enchanteur Merlin, le compagnon du roi Arthur, serait né à l'île de Sein. Cambry rapporte l'affirmation en 1794 et la classe lui-même parmi les « fables » qui font la célébrité de l'île. Aucune tradition locale ne la confirme."
+      ]
+    },
+    "sources": [
+      {
+        "label": "Cambry, Voyage dans le Finistère, 1799, t. II, p. 250-251"
+      }
+    ],
+    "origin": "Textes anciens (Cambry, Fréminville, Flaubert) — grille 5/10",
+    "score": 5
+  },
+  {
+    "id": "anc-ile-de-sein-saint-guenole-chasse-de-l-ile",
+    "place": "ile-de-sein",
+    "type": "legend",
+    "title": "Saint Guénolé chassé de l'île",
+    "item": {
+      "kind": "Légende",
+      "title": "Saint Guénolé chassé de l'île",
+      "paragraphs": [
+        "Selon le récit que reprend le chevalier de Fréminville, saint Guénolé, à peine ordonné prêtre, quitta son maître Corentin pour se retirer à l'île de Sein, loin du monde. Mais les habitants, encore païens, le persécutèrent et l'obligèrent à repartir vers le continent."
+      ]
+    },
+    "sources": [
+      {
+        "label": "Fréminville, Antiquités de la Bretagne. Finistère (Cornouaille), 1835, p. 43-44"
+      }
+    ],
+    "origin": "Textes anciens (Cambry, Fréminville, Flaubert) — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "anc-ile-de-sein-la-revolution-n-a-rien-change",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "La Révolution n'a rien changé",
+    "item": {
+      "title": "La Révolution n'a rien changé",
+      "text": "En 1794, en pleine Révolution, Jacques Cambry trouve l'île inchangée : la cloche du soir sonne à cinq heures et tout le monde se rend à la prière. Le curé n'a pas quitté sa paroisse et ignore, écrit-il, les divisions de ses confrères. On s'y marie sans cérémonie : le premier jour des noces, le marié ne lâche pas la main de sa promise, et l'on danse au chant, car il n'y a pas une musette dans l'île.",
+      "note": 6,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Cambry, Voyage dans le Finistère, 1799, t. II, p. 253-254"
+      }
+    ],
+    "origin": "Textes anciens (Cambry, Fréminville, Flaubert) — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "anc-ile-de-sein-le-congre-des-catalans",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "Le congre des Catalans",
+    "item": {
+      "title": "Le congre des Catalans",
+      "text": "Avant la Révolution, les congres pêchés par les Îliens étaient séchés au soleil, sans sel. Des barques les portaient à Bordeaux, où des Catalans les achetaient. En 1794, note Cambry, tout le poisson de l'île se vend à Brest.",
+      "note": 6,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Cambry, Voyage dans le Finistère, 1799, t. II, p. 255"
+      }
+    ],
+    "origin": "Textes anciens (Cambry, Fréminville, Flaubert) — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "anc-ile-de-sein-quatre-canons-et-trente-fusils",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "Quatre canons et trente fusils",
+    "item": {
+      "title": "Quatre canons et trente fusils",
+      "text": "En 1794, l'île est défendue par quatre petits canons de quatre : deux à l'entrée du port, un au sud, un à l'ouest face à la chapelle Saint-Corentin. Les habitants s'exercent à la cible et possèdent trente fusils. Pas un vaisseau ne sort de Brest sans être aperçu de l'île.",
+      "note": 5,
+      "theme": "guerres"
+    },
+    "sources": [
+      {
+        "label": "Cambry, Voyage dans le Finistère, 1799, t. II, p. 260"
+      }
+    ],
+    "origin": "Textes anciens (Cambry, Fréminville, Flaubert) — grille 5/10",
+    "score": 5
+  },
+  {
+    "id": "anc-pointe-du-raz-le-menhir-du-poste-de-signaux",
+    "place": "pointe-du-raz",
+    "type": "anecdote",
+    "title": "Le menhir du poste de signaux",
+    "item": {
+      "title": "Le menhir du poste de signaux",
+      "text": "Vers 1830, le seul monument ancien que le chevalier de Fréminville trouve sur la pointe du Raz est un menhir planté près des mâts du poste de signaux. Haut de onze pieds, environ 3,5 mètres, il n'a qu'un pied et demi d'épaisseur : il ressemble, écrit-il, « à une table posée sur champ ».",
+      "note": 6,
+      "theme": "patrimoine"
+    },
+    "sources": [
+      {
+        "label": "Fréminville, Antiquités de la Bretagne. Finistère (Cornouaille), 1835, p. 94 — À vérifier : le menhir existe-t-il encore ?"
+      }
+    ],
+    "origin": "Textes anciens (Cambry, Fréminville, Flaubert) — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "anc-pointe-du-raz-les-femmes-aux-champs-les-hommes-en",
+    "place": "pointe-du-raz",
+    "type": "anecdote",
+    "title": "Les femmes aux champs, les hommes en mer",
+    "item": {
+      "title": "Les femmes aux champs, les hommes en mer",
+      "text": "En 1794, Jacques Cambry note que les terres du Bec-du-Raz sont « soigneusement cultivées par les femmes » et riches en froment, pendant que les maris pêchent et naviguent.",
+      "note": 5,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Cambry, Voyage dans le Finistère, 1799, t. II, p. 261"
+      }
+    ],
+    "origin": "Textes anciens (Cambry, Fréminville, Flaubert) — grille 5/10",
+    "score": 5
+  },
+  {
+    "id": "anc-ile-de-sein-les-feux-qui-courent-sur-la-cote",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "Les feux qui courent sur la côte",
+    "item": {
+      "title": "Les feux qui courent sur la côte",
+      "text": "En 1794, Cambry note qu'en hiver, sur ces rivages, les tempêtes sont annoncées par des « feux qui courent sur la côte ».",
+      "note": 5,
+      "theme": "croyances"
+    },
+    "sources": [
+      {
+        "label": "Cambry, Voyage dans le Finistère, 1799, t. II, p. 258"
+      }
+    ],
+    "origin": "Textes anciens (Cambry, Fréminville, Flaubert) — grille 5/10",
+    "score": 5
   }
 ];

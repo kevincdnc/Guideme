@@ -64,7 +64,7 @@ export default {
       paragraphs: [
         "Menez Dregan n'est pas seul. Un sentier de découverte, le long du sentier côtier, le relie à deux autres sites bien plus récents, du Néolithique. À la pointe du Souc'h, une nécropole de sept dolmens a donné son nom à un type de poterie, le vase du Souc'h. Les dalles des dolmens sont de gros galets ramassés sur l'estran, la partie du rivage découverte à marée basse. Certains percuteurs retrouvés sur place pèsent jusqu'à 50 kilos.",
         "En 1844, le chevalier de Fréminville décrit la nécropole comme un « sanctuaire druidique », une enceinte de 78,40 mètres sur 39,20. Alexis Grenot la fouille en 1870-1871. Il y recueille 2 500 silex, et sa collection rejoint celle de Paul du Châtellier, au château de Kernuz, près de Pont-l'Abbé. En 1890, Hyacinthe Le Carguet la décrit comme « l'une des plus belles stations néolithiques du département ». Elle est alors menacée par le partage en justice des terres communes de Poulhan, sur lesquelles elle se trouve. Le site sert pourtant de carrière de pierres jusque dans les années 1970. Au bord de la route de la Corniche, la nécropole est classée monument historique par arrêté du 9 avril 1979. Elle appartient au Département du Finistère. Michel Le Goffic la fouille de 2000 à 2007. Le cairn, l'amas de pierres qui recouvre les tombes, mesure 42 mètres sur 11.",
-        "Plus à l'est, à Pors Poulhan, l'allée couverte de Menez Korriged aligne seize piliers sur deux rangs, qui portent des dalles de couverture. Selon l'Office public de la langue bretonne, le nom breton du port, Porzh Poulc'han, commence par les mots « port » et « mare ».",
+        "Plus à l'est, à Pors Poulhan, l'allée couverte de Menez Korriged aligne seize piliers sur deux rangs, qui portent des dalles de couverture. Le chevalier de Fréminville, qui l'a décrite au XIXe siècle, la compte parmi les plus beaux et les plus grands dolmens du Finistère. Ses seize pierres dressées portaient alors une table de trois énormes dalles. Celle du milieu était brisée, celle de l'est mesurait 24 pieds de long, près de 8 mètres. Le monument faisait en tout 43 pieds, environ 14 mètres. Selon l'Office public de la langue bretonne, le nom breton du port, Porzh Poulc'han, commence par les mots « port » et « mare ».",
         "Sur le sentier, le moulin de Tréouzien porte un nom très ancien : on lit Tnougouzien en 1426. Selon l'Office public de la langue bretonne, il veut dire « le val de Gouzien », un vieux nom de personne. Pour les toponymistes Bernard Tanguy et Albert Deshayes, c'est ce même nom qui expliquerait Gwaien, le nom breton d'Audierne et du Goyen.",
       ],
     },
@@ -93,7 +93,7 @@ export default {
         },
         {
           title: 'La guérite des garde-côtes',
-          text: "À la pointe du Souc'h, un petit corps de garde construit en 1747 permettait aux garde-côtes de surveiller les pirates et les navires anglais. Passé aux douanes en 1815 puis abandonné, il a été restauré en 1997 et 1998.", note: 7, theme: 'patrimoine',
+          text: "À la pointe du Souc'h, un petit corps de garde construit en 1747 permettait aux garde-côtes de surveiller les pirates et les navires anglais. Passé aux douanes en 1815 puis abandonné, il a été restauré en 1997 et 1998. Au XIXe siècle, le chevalier de Fréminville voyait deux dolmens tout près de ce « corps de garde des guetteurs ».", note: 7, theme: 'patrimoine',
         },
         {
           title: 'Deux guerres au large de Pors Poulhan',
@@ -220,6 +220,8 @@ export default {
     },
   ],
   sources: [
+    { label: "Chevalier de Fréminville, Antiquités de la Bretagne. Finistère, seconde partie (Cornouaille), Brest, 1835, p. 98-99", url: 'https://archive.org/details/bub_gb_8k4bAAAAYAAJ' },
+    { label: "Jacques Cambry, Voyage dans le Finistère, nouvelle édition annotée par Émile Souvestre, Brest, 1836", url: 'https://archive.org/details/bub_gb_Rm32310wpkIC' },
     { label: "Serge Duigou et Jean-Michel Le Boulanger : Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Palantines, 2005" },
     { label: "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 34" },
     { label: "Office public de la langue bretonne : les noms de lieux de Plouhinec, Ploeneg (Menez Dregan, Dregan)", url: "https://www.brezhoneg.bzh/include/viewFile.php?idtf=3430&path=17%2F3430_083_Anviou-lec-h-Ploeneg.pdf" },

@@ -58,7 +58,7 @@ export default {
       nav: 'Écrivains',
       title: 'Ce qu\'en ont dit les écrivains',
       paragraphs: [
-        "En 1794, Jacques Cambry écrit dans son Voyage dans le Finistère que « le plus intrépide matelot ne passe jamais, sans implorer la pitié du Très-Haut, devant la baye des Trépassés », et compare le lieu aux tourbillons de Charybde et Scylla.",
+        "En 1794, Jacques Cambry écrit dans son Voyage dans le Finistère que « le plus intrépide matelot ne passe jamais, sans implorer la pitié du Très-Haut, devant la baye des Trépassés », et compare le lieu aux tourbillons de Charybde et Scylla. Le 19 juin 1847, Gustave Flaubert et son ami Maxime Du Camp, venus à pied d'Audierne, s'assoient au bout de la pointe du Raz. À l'entrée de la baie, Flaubert note un « rocher debout, couvert de mouettes » : « elles voltigent, crient, montent et s'entre-croisent ».",
         "Le poète Auguste Brizeux va plus loin encore : il décrit une baie « blanche comme la craie », dont « le sable pâle est fait des ossements broyés ». Et en 1896, Anatole Le Braz évoque l'hiver, l'« infinie solitude » de cette baie des Âmes, où la mer tantôt éclate en sanglots, tantôt se traîne en longs gémissements.",
         "En 1937, l'écrivain Julien Gracq découvre la baie et la pointe du Van. Reprenant une image de Flaubert, il décrit un choc, comme une sensation d'envol au-dessus de la mer. En 1968, la romancière Catherine Arley situe ici un roman à suspense, La Baie des Trépassés, succès traduit en plusieurs langues.",
       ],
@@ -84,6 +84,7 @@ export default {
         { title: "Le Bretagne, réveillé par la falaise", text: "Peu avant la guerre, le Bretagne, un langoustier de Cléden construit à Camaret en 1930, rentre de Douarnenez vers le Vorlen par beau temps. Son homme de quart s'endort, et le bateau va se fracasser sur la côte sud de la baie des Trépassés, non loin de son mouillage. C'était un dimanche matin, jour du pardon de Saint-Trémeur. Clet Yven, du Tromp, qui était à bord, racontait qu'il préparait le café au poste avant quand le choc est venu : par l'entrée du poste, il a vu la falaise à une trentaine de mètres au-dessus de sa tête.", note: 7, theme: 'drames-mer' },
         { title: "Des araignées de mer au soleil", text: "Un jour de mai 1954, Jean Kerloc'h, marin-paysan de Cléden, vide ses viviers d'araignées de mer sur la plage de la baie des Trépassés. Son mareyeur doit passer à 9 h ou 9 h 30. Il arrive à 10 h 30. Les araignées ont passé deux heures au soleil et au vent : il les trouve « un peu fatiguées » et n'en offre que trente centimes le kilo, moins de la moitié du prix normal. Jean Kerloc'h accepte, mais se promet de ne plus jamais brader sa pêche. Le 6 janvier 1955, il passe son permis de conduire et achète une voiture pour vendre lui-même ses crustacés.", note: 7, theme: 'vie-autrefois' },
         { title: "Les moulins en deuil", text: "Les moulins à vent du Cap Sizun, comme ceux de Trouguer, sur le tour de la pointe du Van, servaient de repères aux bateaux de pêche. Lors d'un décès, on plaçait leurs ailes en croix, tournées vers la maison du défunt jusqu'à l'enterrement. Cléden-Cap-Sizun, la commune du nord de la baie, comptait six moulins à vent en 1786 et dix-huit en 1950.", note: 7, theme: 'vie-autrefois' },
+        { title: "Le chemin d'Ahès", text: "En 1794, Jacques Cambry relève par endroits, dans la paroisse de Cléden, les traces d'un chemin de pierre de taille que les Bretons appellent Hent-Ahès, « le chemin d'Ahès », d'après une princesse de légende. Il se prolonge, écrit-il, jusqu'à la baie des Trépassés. Deux siècles plus tôt, vers 1586, le chanoine Jean Moreau décrivait déjà un « pavé » qui partait des grandes ruines du plateau au-dessus de la baie et menait jusqu'aux abords de Quimper, à neuf lieues. Vers 1830, l'antiquaire Christophe-Paulin de Fréminville le cherche une journée entière, sans en retrouver la moindre trace.", note: 7, theme: 'patrimoine' },
         { title: "Le poisson salé des Romains", text: "À l'époque gallo-romaine, on salait le poisson sur la côte du Cap dans des cuves enduites de béton rouge. On en voit encore dans la baie des Trépassés, comme à Beuzec, Goulien et Audierne.", note: 6, theme: 'vie-autrefois' },
         { title: "Neuf aquarelles au coucher du soleil", text: "En 1865, le peintre Paul Huet s'installe face à la baie des Trépassés. Il peint neuf aquarelles du même paysage, à mesure que le soleil se couche. Peindre ainsi un lieu sous des lumières successives annonce la démarche de Monet.", note: 6, theme: 'patrimoine' },
         { title: "Batailles d'enfants à la baie", text: "Selon l'enquête de 1962-1964, les rivalités entre communes voisines du Cap se traduisaient en batailles d'enfants. Ceux de Cléden et de Plogoff, dont les communes se partagent la baie des Trépassés, s'y affrontaient habituellement.", note: 6, theme: 'vie-autrefois' },
@@ -149,6 +150,24 @@ export default {
   ],
   // Légendes & contes : récits transmis, à part des faits historiques (sources anciennes citées)
   legends: [
+    {
+      kind: "Légende",
+      title: "La barque des âmes",
+      paragraphs: [
+        "Au IVe siècle, le poète latin Claudien évoque un lieu, au bout de la Gaule, face à l'Océan, où Ulysse aurait appelé le peuple des morts. On y entend, écrit-il, la plainte des ombres qui volent avec un léger sifflement, et les paysans y voient passer de pâles fantômes.",
+        "Des auteurs byzantins racontent une autre histoire. Sur une côte de l'Occident, des pêcheurs sont réveillés la nuit par une puissance invisible. Ils trouvent sur le rivage une barque prête, qui s'enfonce sous le poids de passagers qu'on ne voit pas. Ils la mènent jusqu'à une île où des êtres invisibles comptent et interrogent les morts. Puis les pêcheurs rentrent chez eux.",
+        "En 1794, Jacques Cambry place ces deux récits ici, entre la baie des Trépassés, l'« enfer de Plogoff » et l'île de Sein. Pour lui, c'est sur cet angle de terre que les anciens plaçaient les portes de l'enfer."
+      ],
+      quote: {
+        text: "C'est là, dis-je, que l'imagination des anciens plaça les bouches de l'enfer."
+      },
+      truth: "Ni Claudien (Contre Rufin, fin du IVe siècle) ni les auteurs byzantins ne nomment la baie. Le récit de la barque des âmes vient de l'historien Procope (VIe siècle), repris au XIIe siècle par Jean Tzétzès, que cite Cambry : il parle d'une côte située face à l'île de « Brittia ». C'est Cambry, grand amateur d'antiquités celtiques, qui le rattache au cap Sizun. C'est son interprétation, pas une tradition recueillie sur place.",
+      teller: "Rapporté par Jacques Cambry (enquête de 1794-1795, publiée en 1799), d'après Claudien et Tzétzès",
+      source: {
+        label: "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. 2, p. 243-245",
+        url: "https://archive.org/details/voyagedanslefini02camb/page/243/mode/1up"
+      }
+    },
     {
       "kind": "Légende",
       "title": "Les seigneurs d’Ys à la messe de Laoual",
@@ -252,6 +271,9 @@ export default {
   ],
   sources: [
     { label: "Serge Duigou et Jean-Michel Le Boulanger : Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Palantines, 2005" },
+    { label: "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. 2, p. 242-245 et 261", url: "https://archive.org/details/voyagedanslefini02camb/page/242/mode/1up" },
+    { label: "Chevalier de Fréminville, Antiquités de la Bretagne. Finistère, seconde partie (Cornouaille), Brest, 1835, p. 91-93 (citant le chanoine Jean Moreau)", url: "https://archive.org/details/bub_gb_8k4bAAAAYAAJ" },
+    { label: "Gustave Flaubert, Par les champs et par les grèves, notes du voyage en Bretagne de 1847 (chapitre VIII), Wikisource", url: "https://fr.wikisource.org/wiki/Par_les_champs_et_par_les_gr%C3%A8ves/Bretagne" },
     { label: "Christian Pelras : Goulien, commune bretonne du cap Sizun. Entre XIXe siècle et IIIe millénaire, 2001" },
     { label: "Jean Kerloc'h, avec Cécile Trémédet, Les derniers marins-paysans du cap Sizun, Keltia Graphic, coll. « La Plume à l'oreille », 2003, p. 22-23, 69" },
     { label: "Bécédia (Gilles Simon, 2016) : La mobilisation de Plogoff", url: 'https://bcd.bzh/becedia/fr/la-mobilisation-de-plogoff' },
