@@ -41,11 +41,12 @@ export default {
       nav: "L'essentiel",
       title: "L'essentiel",
       paragraphs: [
-        "Le grand phare de l'île de Sein a été reconstruit de novembre 1949 à février 1952, sur le site d'un premier phare allumé le 15 mai 1839. Avec la pointe du Raz, ce premier feu donnait l'alignement de la chaussée de Sein, avant la construction d'Ar-Men.",
-        "Ce premier phare est l'œuvre des ingénieurs Léonor Fresnel, de Kermel puis Mille, entre 1836 et 1839 : une tour cylindrique de granit rose, haute d'environ 45 mètres, posée sur un soubassement de pierre de taille où logeait le gardien. Il brûlait de l'huile de colza. Comme on craignait que l'île ne soit plus ravitaillée en hiver, une petite usine de gaz d'huile est construite à son pied en 1896.",
-        "Le phare d'aujourd'hui est une tour tronconique en béton lisse, posée sur un soubassement carré de pierre de taille et de béton, flanqué des logements des gardiens. Elle mesure 50,90 mètres, son feu est placé à 46,90 mètres de hauteur et culmine à 52,90 mètres au-dessus de la mer.",
-        "Dans le même enclos se trouve la centrale électrique qui fournit le courant à toute l'île : c'est elle qui a permis de garder le phare habité. Le 31 décembre 2015, l'État l'inscrit monument historique, avec la tour en totalité, les façades et toitures des bâtiments annexes et le sol du phare.",
-        "En 1911, le premier phare reçoit l'un des premiers radiophares des côtes françaises, qui émet sur une longueur d'onde de 150 mètres. Détruit en août 1944, il est rebâti en béton après la guerre, et l'on peut aujourd'hui monter jusqu'à sa lanterne, en saison.",
+        "Le grand phare de l'île de Sein a été reconstruit de novembre 1949 à février 1952, sur le site d'un premier phare allumé le 15 mai 1839. Avec la pointe du Raz, ce premier feu donnait l'alignement de la chaussée de Sein, avant la construction d'Ar-Men. Le phare se dresse à la pointe ouest de l'île. Pour le Conservatoire du littoral, c'est le phare de Goulenez.",
+        "En novembre 1814, le député Delattre demande un phare sur l'île de Sein. Un mois plus tard, le directeur général des Ponts et Chaussées appuie la demande : autour de « l'île des Saints », des roches s'avancent loin en mer et causent de fréquents naufrages. Les troubles politiques arrêtent les études. Le programme de 1825 prévoit un phare de deuxième ordre, puis les études de 1831 réclament un feu de premier ordre, le plus puissant. Le chantier est attribué en 1836 à un entrepreneur de Morlaix, Michel Piquemard.",
+        "Ce premier phare est l'œuvre des ingénieurs Léonor Fresnel, de Kermel puis Mille, entre 1836 et 1839 : une tour cylindrique de granit rose, haute d'environ 45 mètres, posée sur un soubassement de pierre de taille où logeait le gardien. La tour est peinte en blanc. En 1876, sa partie haute est passée au noir, sur 12 mètres. Le phare brûlait de l'huile de colza. Comme on craignait que l'île ne soit plus ravitaillée en hiver, une petite usine de gaz d'huile est construite à son pied en 1896.",
+        "Le phare d'aujourd'hui est une tour tronconique en béton lisse, posée sur un soubassement carré de pierre de taille et de béton, flanqué des logements des gardiens. Elle mesure 50,90 mètres, son feu est placé à 46,90 mètres de hauteur et culmine à 52,90 mètres au-dessus de la mer. Ce feu blanc lance quatre éclats groupés toutes les 25 secondes. À l'origine, il était visible à plus de 27 milles, environ 50 kilomètres.",
+        "Autour de la tour, l'enclos du phare couvre 8 375 m² : de vastes logements de gardiens, des ateliers, des locaux techniques et la centrale électrique qui fournit le courant à toute l'île. C'est elle qui a permis de garder le phare habité. Le 31 décembre 2015, l'État l'inscrit monument historique, avec la tour en totalité, les façades et toitures des bâtiments annexes et le sol du phare.",
+        "En 2020, le phare est confié au Conservatoire du littoral, qui gère autour de lui un site de 25 hectares. Dans le cadre du plan France Relance, les façades du phare et des bâtiments voisins ont été réhabilitées. Le projet prévoit un lieu de visite, des gîtes patrimoniaux et des logements pour les ouvriers de passage. La partie gîte est estimée à 600 000 euros. On peut monter au phare de juin à septembre : 249 marches mènent à la lanterne, avec la vue sur le raz de Sein.",
       ],
     },
     {
@@ -53,7 +54,7 @@ export default {
       nav: '1944',
       title: 'Le phare soufflé',
       paragraphs: [
-        "Le premier phare portait aussi l'un des premiers radiophares des côtes françaises, en 1911, avec celui du Stiff à Ouessant. Entre 1932 et 1935, on lui ajoute une centrale électrique et deux pylônes de 42 mètres, qui tiennent les antennes du radiophare et du poste de radiotéléphonie. Le feu devient électrique le 15 décembre 1935.",
+        "En 1911, le premier phare reçoit l'un des premiers radiophares des côtes françaises, avec celui du Stiff à Ouessant. Il émet sur une longueur d'onde de 150 mètres. Entre 1932 et 1935, on lui ajoute une centrale électrique et deux pylônes de 42 mètres, qui tiennent les antennes du radiophare et du poste de radiotéléphonie. Le feu devient électrique le 15 décembre 1935.",
         "Le 4 août 1944, les troupes allemandes battent en retraite et entassent grenades, mines et dynamite dans une cave du phare. L'explosion fait s'effondrer la tour : des pierres sont projetées à des centaines de mètres, et l'on voit encore des blocs de granit aux alentours.",
         "Les Allemands avaient pris soin de démonter l'optique : elle sort intacte de l'explosion. Un pylône métallique porte un feu provisoire dès juin 1945, puis un feu électrique en 1946.",
         "La nouvelle tour est confiée à l'entreprise brestoise Legall et Boyer, spécialiste du coffrage métallique, qui la bâtit sur les anciennes fondations. Elle est coulée selon un procédé nouveau, mis au point par l'ingénieur Ernest Scuiller : environ 1 800 m³ de béton pour moins de 40 tonnes d'armatures, une part d'acier très faible. Un escalier en vis de béton, à six révolutions, monte à la lanterne. Le feu est rallumé le 16 février 1952.",
@@ -64,35 +65,10 @@ export default {
       nav: 'Insolite',
       title: 'Anecdotes insolites',
       anecdotes: [
-        {
-          title: "Un bout de phare à Lille",
-          text: "La pierre offerte au général de Gaulle en 1946 sert aujourd'hui de socle à l'effigie du Général, sous les fenêtres de sa maison natale à Lille.", note: 6, theme: 'insolite',
-        },
-        {
-          title: "Une tête noire",
-          text: "En 1876, la partie haute du premier phare est peinte en noir, sur 12 mètres de hauteur.", note: 3, theme: 'patrimoine',
-        },
-        {
-          title: "Le premier tout en granite",
-          text: "Le phare de 1839, en granit rose, est le premier phare entièrement bâti en granite. Peint en blanc, sa partie haute est passée au noir en 1876.", note: 5, theme: 'patrimoine',
-        },
-        {
-          title: "Un enclos grand comme un quartier",
-          text: "Autour de la tour, l'enclos du phare couvre 8 375 m² : de vastes logements de gardiens, des ateliers, des locaux techniques et la centrale électrique de l'île.", note: 3, theme: 'patrimoine',
-        },
-        {
-          title: "L'eau et la lumière de l'île",
-          text: "Le phare n'éclaire pas que la mer : sa centrale électrique alimente l'île, et une station de désalinisation fournit l'eau douce aux habitants.", note: 4, theme: 'insolite',
-        },
-        {
-          title: "Un nouveau chapitre",
-          text: "Le phare a été confié au Conservatoire du littoral en 2020. Le projet prévoit un lieu de visite, des gîtes patrimoniaux et des logements pour les ouvriers de passage. On peut y grimper de juin à septembre : 249 marches pour une vue imprenable sur le raz de Sein.", note: 4, theme: 'patrimoine',
-        },
-        { title: "Quatre éclats toutes les 25 secondes", text: "Le feu blanc d'origine du phare actuel lance quatre éclats groupés toutes les 25 secondes, visibles à plus de 27 milles. Le phare est inscrit monument historique depuis le 31 décembre 2015, avec les façades et toitures de ses bâtiments annexes.", note: 2, theme: 'patrimoine' },
-        { title: "Le phare de Goulenez", text: "Pour le Conservatoire du littoral, le grand phare est le phare de Goulenez, à la pointe ouest de l'île. Le site qu'il gère autour couvre 25 hectares.", note: 3, theme: 'langue' },
-        { title: "Des façades refaites avec France Relance", text: "Dans le cadre du plan France Relance, les façades du phare et des bâtiments voisins ont été réhabilitées. La partie gîte patrimonial du projet est estimée à 600 000 euros.", note: 2, theme: 'patrimoine' },
-        { title: "Des homards au pied du phare", text: "En 1976, la coopérative de l'île construit une écloserie à homards près du grand phare. Le site laisse de la place pour s'agrandir. Elle fonctionne de 1978 à 1986, sans atteindre ses objectifs : l'eau est trop froide.", note: 6, theme: 'vie-autrefois', une: true },
-        { title: "Un phare réclamé dès 1814", text: "En novembre 1814, le député Delattre demande un phare sur l'île de Sein. Un mois plus tard, le directeur général des Ponts et Chaussées appuie la demande : autour de « l'île des Saints », des roches s'avancent loin en mer et causent de fréquents naufrages. Les troubles politiques arrêtent les études. Le programme de 1825 prévoit un phare de deuxième ordre, puis les études de 1831 réclament un feu de premier ordre. L'adjudication est accordée en 1836 à un entrepreneur de Morlaix, Michel Piquemard.", note: 5, theme: 'patrimoine' },
+        { title: "Le phare qui alimente l'île", text: "Le phare n'éclaire pas que la mer : sa centrale électrique alimente toute l'île, et une station de désalinisation fournit l'eau douce aux habitants. Les groupes électrogènes tournent au fioul apporté par bateau, car les courants du raz ont fait échouer tous les câbles posés jadis pour le télégraphe. En 2005, notent Serge Duigou et Jean-Michel Le Boulanger, un camion-citerne livre ce fioul jusqu'au phare. Les voitures sont rares sur l'île : autrefois, celle des gardiens servait à conduire les enfants à l'école les jours de tempête.", note: 8, theme: 'insolite', une: true },
+        { title: "Un bout de phare à Lille", text: "Fin août 1946, le général de Gaulle vient remettre la croix de la Libération à l'île. Les Sénans lui offrent une pierre de leur phare, détruit par les Allemands deux ans plus tôt. Cette pierre sert aujourd'hui de socle à l'effigie du Général, sous les fenêtres de sa maison natale, à Lille.", note: 7, theme: 'guerres', une: true },
+        { title: "Des homards au pied du phare", text: "En 1950, il fallait 20 casiers pour prendre 20 homards autour de l'île. En 1975, il en faut 500. En 1976, la coopérative de l'île construit une écloserie près du grand phare, sur un site qui laisse de la place pour s'agrandir. Elle vise 300 000 jeunes homards par an. Mais l'eau est trop froide : en 1980, la production est nulle. On pense même utiliser l'eau chaude de la future centrale de Plogoff. L'écloserie fonctionne de 1978 à 1986, sans atteindre ses objectifs.", note: 7, theme: 'vie-autrefois', une: true },
+        { title: "L'île vue du phare", text: "Les photos prises du haut du phare dans les années 1930 montrent une île cultivée jusqu'au moindre recoin. Le travail de la terre revenait aux femmes : selon le docteur Chabannes, en 1900, un homme se serait cru « déshonoré s'il prenait la bêche ».", note: 6, theme: 'vie-autrefois' },
       ],
     },
   ],
@@ -112,6 +88,7 @@ export default {
     { icon: 'route', title: 'Accès', text: "Vedettes au départ d'Audierne (Sainte-Évette), puis à pied depuis le bourg de Sein." },
   ],
   sources: [
+    { label: "Serge Duigou et Jean-Michel Le Boulanger : Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Palantines, 2005" },
     { label: "DRAC Bretagne : protection des phares remarquables, phare de l'île de Sein (2016)", url: "https://www.culture.gouv.fr/content/download/132866/file/29_Phare_Ile-Sein.pdf" },
     { label: "Wikipédia : Grand phare de l'île de Sein", url: "https://fr.wikipedia.org/wiki/Grand_phare_de_l%27%C3%AEle_de_Sein" },
     { label: "DIRM Nord Atlantique-Manche Ouest : phare de Sein", url: "https://www.dirm.nord-atlantique-manche-ouest.developpement-durable.gouv.fr/phare-de-sein-a99.html" },

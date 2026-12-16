@@ -4137,7 +4137,7 @@ export default [
         "url": "https://books.openedition.org/pur/44291"
       }
     ],
-    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Le pays et les hommes, § 108"
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Le pays et les hommes, § 108"
   },
   {
     "id": "gou-douarnenez-morganez",
@@ -4227,7 +4227,7 @@ export default [
         "url": "https://books.openedition.org/pur/44292"
       }
     ],
-    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Les moyens de subsistance, § 327"
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Les moyens de subsistance, § 327"
   },
   {
     "id": "gou-pont-croix-louee",
@@ -4389,7 +4389,7 @@ export default [
         "url": "https://books.openedition.org/pur/44293"
       }
     ],
-    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), chap. Conditions concrètes de la vie quotidienne, § 288"
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), chap. Conditions concrètes de la vie quotidienne, § 288"
   },
   {
     "id": "gou-reserve-cap-sizun-peche",
@@ -4407,7 +4407,7 @@ export default [
         "url": "https://books.openedition.org/pur/44293"
       }
     ],
-    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), chap. Conditions concrètes de la vie quotidienne, § 291"
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), chap. Conditions concrètes de la vie quotidienne, § 291"
   },
   {
     "id": "gou-reserve-cap-sizun-epaves",
@@ -4425,7 +4425,7 @@ export default [
         "url": "https://books.openedition.org/pur/44295"
       }
     ],
-    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), chap. La société, § 32"
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), chap. La société, § 32"
   },
   {
     "id": "gou-reserve-cap-sizun-louedec",
@@ -4443,7 +4443,7 @@ export default [
         "url": "https://books.openedition.org/pur/44295"
       }
     ],
-    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), chap. La société, § 178"
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), chap. La société, § 178"
   },
   {
     "id": "gou-baie-des-trepasses-baie",
@@ -4461,7 +4461,7 @@ export default [
         "url": "https://books.openedition.org/pur/44295"
       }
     ],
-    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), chap. La société, § 178"
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), chap. La société, § 178"
   },
   {
     "id": "gou-audierne-boeuf",
@@ -4580,7 +4580,7 @@ export default [
         "url": "https://books.openedition.org/pur/44294"
       }
     ],
-    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Traditions, pratiques et croyances, § 146"
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Traditions, pratiques et croyances, § 146"
   },
   {
     "id": "gou-pont-croix-vif",
@@ -4774,7 +4774,7 @@ export default [
         "url": "https://books.openedition.org/pur/44303"
       }
     ],
-    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Langue, culture et identité, § 27"
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Langue, culture et identité, § 27"
   },
   {
     "id": "gou-reserve-cap-sizun-cloche-2",
@@ -4792,7 +4792,7 @@ export default [
         "url": "https://books.openedition.org/pur/44304"
       }
     ],
-    "origin": "Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Pratique religieuse et mentalités, § 37"
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Goulien, commune bretonne du cap Sizun » (Pelras, 2001), Pratique religieuse et mentalités, § 37"
   },
   {
     "id": "gou-pointe-du-raz-dossiers",
@@ -7301,7 +7301,7 @@ export default [
         "label": "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 112"
       }
     ],
-    "origin": "Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 112 — grille 7/10"
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Le Cap Sizun, d'Audierne à l'île de Sein » (Peuziat, 2014), p. 112 — grille 7/10"
   },
   {
     "id": "csz-phare-ar-men-carval-ans-phares",
@@ -7709,7 +7709,7 @@ export default [
         "label": "Jean Kerloc'h, avec Cécile Trémédet, Les derniers marins-paysans du cap Sizun, Keltia Graphic, coll. « La Plume à l'oreille », 2003, p. 38"
       }
     ],
-    "origin": "Livre « Les derniers marins-paysans du cap Sizun » (Kerloc'h, 2003), p. 38 — grille 6/10"
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Les derniers marins-paysans du cap Sizun » (Kerloc'h, 2003), p. 38 — grille 6/10"
   },
   {
     "id": "mps-pointe-du-van-vague-vue-vorlen",
@@ -8238,7 +8238,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 45"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 45 — grille 8/10",
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 45 — grille 8/10",
     "score": 8
   },
   {
@@ -8278,7 +8278,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 39"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 39 — grille 7/10",
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 39 — grille 7/10",
     "score": 7
   },
   {
@@ -8335,7 +8335,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 39"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 39 — grille 6/10",
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 39 — grille 6/10",
     "score": 6
   },
   {
@@ -8435,7 +8435,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 26"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 26 — grille 6/10",
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 26 — grille 6/10",
     "score": 6
   },
   {
@@ -8597,7 +8597,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 22"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 22 — grille 6/10",
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 22 — grille 6/10",
     "score": 6
   },
   {
@@ -8617,7 +8617,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 10"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 10 — grille 6/10",
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 10 — grille 6/10",
     "score": 6
   },
   {
@@ -8637,7 +8637,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 75"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 75 — grille 8/10",
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 75 — grille 8/10",
     "score": 8
   },
   {
@@ -8657,7 +8657,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 48-50"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 48-50 — grille 8/10",
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 48-50 — grille 8/10",
     "score": 8
   },
   {
@@ -8675,7 +8675,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 46"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 46 — grille 7/10"
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 46 — grille 7/10"
   },
   {
     "id": "cap-pointe-du-raz-reformulation-proposee-secherie-duc",
@@ -8692,7 +8692,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 46"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 46 — grille 7/10"
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 46 — grille 7/10"
   },
   {
     "id": "cap-ile-de-sein-corsaires-sein",
@@ -8748,7 +8748,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 76-77"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 76-77 — grille 8/10",
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 76-77 — grille 8/10",
     "score": 8
   },
   {
@@ -8908,7 +8908,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 65"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 65 — grille 7/10",
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 65 — grille 7/10",
     "score": 7
   },
   {
@@ -9016,7 +9016,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 67"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 67 — grille 8/10",
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 67 — grille 8/10",
     "score": 8
   },
   {
@@ -9036,7 +9036,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 74"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 74 — grille 8/10",
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 74 — grille 8/10",
     "score": 8
   },
   {
@@ -9272,7 +9272,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 120"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 120 — grille 8/10",
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 120 — grille 8/10",
     "score": 8
   },
   {
@@ -9292,7 +9292,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 120"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 120 — grille 7/10",
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 120 — grille 7/10",
     "score": 7
   },
   {
@@ -9489,7 +9489,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 90"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 90 — grille 8/10",
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 90 — grille 8/10",
     "score": 8
   },
   {
@@ -9702,7 +9702,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 123"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 123 — grille 6/10"
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 123 — grille 6/10"
   },
   {
     "id": "cap-pont-croix-jeanne-nabert-fille-docteur",
@@ -9721,7 +9721,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 123"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 123 — grille 7/10",
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 123 — grille 7/10",
     "score": 7
   },
   {
@@ -9758,7 +9758,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 122, 124"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 122, 124 — grille 8/10",
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 122, 124 — grille 8/10",
     "score": 8
   },
   {
@@ -9995,7 +9995,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 128"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 128 — grille 6/10",
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 128 — grille 6/10",
     "score": 6
   },
   {
@@ -10112,7 +10112,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 134"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 134 — grille 8/10",
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 134 — grille 8/10",
     "score": 8
   },
   {
@@ -10132,7 +10132,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 134"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 134 — grille 7/10",
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 134 — grille 7/10",
     "score": 7
   },
   {
@@ -10152,7 +10152,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 134"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 134 — grille 7/10",
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 134 — grille 7/10",
     "score": 7
   },
   {
@@ -10172,7 +10172,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 134"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 134 — grille 7/10",
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 134 — grille 7/10",
     "score": 7
   },
   {
@@ -10480,7 +10480,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 147"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 147 — grille 8/10",
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 147 — grille 8/10",
     "score": 8
   },
   {
@@ -10597,7 +10597,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 149"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 149 — grille 8/10",
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 149 — grille 8/10",
     "score": 8
   },
   {
@@ -10654,7 +10654,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 151"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 151 — grille 7/10",
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 151 — grille 7/10",
     "score": 7
   },
   {
@@ -10674,7 +10674,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 151"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 151 — grille 6/10",
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 151 — grille 6/10",
     "score": 6
   },
   {
@@ -10694,7 +10694,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 152"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 152 — grille 6/10",
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 152 — grille 6/10",
     "score": 6
   },
   {
@@ -10788,7 +10788,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 160"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 160 — grille 6/10",
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 160 — grille 6/10",
     "score": 6
   },
   {
@@ -10825,7 +10825,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 161"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 161 — grille 7/10",
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 161 — grille 7/10",
     "score": 7
   },
   {
@@ -10865,7 +10865,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 170"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 170 — grille 9/10",
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 170 — grille 9/10",
     "score": 9
   },
   {
@@ -10885,7 +10885,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 169-170"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 169-170 — grille 8/10",
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 169-170 — grille 8/10",
     "score": 8
   },
   {
@@ -10905,7 +10905,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 169"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 169 — grille 8/10",
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 169 — grille 8/10",
     "score": 8
   },
   {
@@ -10942,7 +10942,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 178-179"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 178-179 — grille 8/10",
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 178-179 — grille 8/10",
     "score": 8
   },
   {
@@ -11013,7 +11013,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 170"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 170 — grille 7/10",
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 170 — grille 7/10",
     "score": 7
   },
   {
@@ -11033,7 +11033,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 171"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 171 — grille 7/10",
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 171 — grille 7/10",
     "score": 7
   },
   {
@@ -11073,7 +11073,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 165"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 165 — grille 7/10",
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 165 — grille 7/10",
     "score": 7
   },
   {
@@ -11093,7 +11093,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 168"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 168 — grille 7/10",
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 168 — grille 7/10",
     "score": 7
   },
   {
@@ -11151,7 +11151,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 162"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 162 — grille 6/10"
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 162 — grille 6/10"
   },
   {
     "id": "cap-ile-de-sein-faux-phare-elisa",
@@ -11282,7 +11282,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 203"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 203 — grille 5/10",
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 203 — grille 5/10",
     "score": 5
   },
   {
@@ -11394,7 +11394,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 227"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 227 — grille 8/10",
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 227 — grille 8/10",
     "score": 8
   },
   {
@@ -11414,7 +11414,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 226"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 226 — grille 8/10",
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 226 — grille 8/10",
     "score": 8
   },
   {
@@ -11434,7 +11434,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 206"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 206 — grille 8/10",
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 206 — grille 8/10",
     "score": 8
   },
   {
@@ -11537,7 +11537,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 234"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 234 — grille 8/10"
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 234 — grille 8/10"
   },
   {
     "id": "cap-phare-vieille-reformulation-proposee-gorle-petit",
@@ -11593,7 +11593,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 209"
       }
     ],
-    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 209 — grille 8/10",
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 209 — grille 8/10",
     "score": 8
   },
   {
@@ -11653,7 +11653,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 96"
       }
     ],
-    "origin": "Livre « Cap-Sizun… » (Duigou et Le Boulanger, 2005), p. 96 — grille 7/10 (à recouper)",
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun… » (Duigou et Le Boulanger, 2005), p. 96 — grille 7/10 (à recouper)",
     "score": 7
   },
   {
@@ -11675,5 +11675,2504 @@ export default [
     ],
     "origin": "Livre « Cap-Sizun… » (Duigou et Le Boulanger, 2005), p. 96 — grille 5/10",
     "score": 5
+  },
+  {
+    "id": "eq-audierne-le-seul-vrai-havre-entre-la-torche-et-le",
+    "place": "audierne",
+    "type": "anecdote",
+    "title": "Le seul vrai havre entre la Torche et le Raz",
+    "item": {
+      "title": "Le seul vrai havre entre la Torche et le Raz",
+      "text": "Un port de refuge, malgré sa barre redoutée.",
+      "note": 2,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 2 sous le seuil ; fait déjà dans le récit (section port : seul port où s'abriter, barre). Sources : celles de la fiche.",
+    "score": 2
+  },
+  {
+    "id": "eq-audierne-le-train-des-mangeurs-de-bouillie",
+    "place": "audierne",
+    "type": "anecdote",
+    "title": "Le train des mangeurs de bouillie",
+    "item": {
+      "title": "Le train des mangeurs de bouillie",
+      "text": "En 1894, une petite ligne à voie métrique relie Douarnenez à Audierne : 19,8 km en 50 à 55 minutes, à 22 km/h de moyenne. On la surnomme Ar Youter, « la ligne des mangeurs de bouillie », youd voulant dire bouillie en breton. Retards et petits accidents y sont légendaires, surtout les jours de marché à Pont-Croix. Pour l'office de tourisme, le surnom de Youtar viendrait plutôt du sifflet du train, qui faisait « Youd ! Youd ! ». Concurrencée notamment par le car, la ligne est arrêtée en 1938. Depuis juin 2024, son tracé revit en voie verte de 12 km, le Youtar, d'Audierne à Pors-Péron.",
+      "note": 3,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel) ; détails non repris dans le récit, gardés ici : 19,8 km en 50 à 55 minutes, retards et petits accidents surtout les jours de marché à Pont-Croix. Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-audierne-le-train-carottes",
+    "place": "audierne",
+    "type": "anecdote",
+    "title": "Le « train carottes »",
+    "item": {
+      "title": "Le « train carottes »",
+      "text": "Une autre ligne, ouverte en 1912, reliait Pont-l'Abbé à Audierne en traversant le pays bigouden. Surnommée le « train carottes », elle mêlait marchandises et voyageurs, et ne vécut que 33 ans : elle ferme en 1935.",
+      "note": 5,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 5 sous le seuil, non reprise pour ne pas allonger le récit ; attention : « 33 ans » est faux (1912-1935 = 23 ans). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-audierne-un-pont-qui-s-ouvrait-pour-les-bateaux",
+    "place": "audierne",
+    "type": "anecdote",
+    "title": "Un pont qui s'ouvrait pour les bateaux",
+    "item": {
+      "title": "Un pont qui s'ouvrait pour les bateaux",
+      "text": "En 1856, on construit sur le Goyen un pont métallique à péage dont une arche se lève pour laisser passer les navires vers Pont-Croix. Fermé en 1880, il est remplacé par un pont dont la travée centrale s'ouvre elle aussi au moyen de volées mobiles.",
+      "note": 6,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel). Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-audierne-un-abri-pour-les-marins",
+    "place": "audierne",
+    "type": "anecdote",
+    "title": "Un abri pour les marins",
+    "item": {
+      "title": "Un abri pour les marins",
+      "text": "En 1901, le port compte près de 500 chaloupes et 3 500 inscrits maritimes. Jacques de Thézac y ouvre en novembre un Abri du marin, près de la grève des Capucins, où les pêcheurs de passage échouaient leurs bateaux : un lieu chauffé où se reposer, lire et se retrouver ailleurs qu'au café. Il fermera en 1956.",
+      "note": 6,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section port). Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-audierne-le-port-des-peintres",
+    "place": "audierne",
+    "type": "anecdote",
+    "title": "Le port des peintres",
+    "item": {
+      "title": "Le port des peintres",
+      "text": "Paul Signac, Albert Marquet, Lucien Simon, Bernard Buffet ou encore Alexis Gritchenko, dont la toile est au Centre Pompidou : de nombreux peintres ont posé leur chevalet sur les quais d'Audierne.",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-audierne-port-dans-la-ville",
+    "place": "audierne",
+    "type": "anecdote",
+    "title": "Port dans la ville",
+    "item": {
+      "title": "Port dans la ville",
+      "text": "Audierne se découvre à pied, des venelles du centre aux églises perchées, jusqu'à la passerelle des Capucins et au môle du Raoulic. L'office de tourisme propose une visite guidée de la ville le mardi et le jeudi en saison, ainsi qu'une visite de la criée de Poulgoazec.",
+      "note": 2,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 2 sous le seuil (information pratique, à verser éventuellement dans `practical`). Sources : celles de la fiche.",
+    "score": 2
+  },
+  {
+    "id": "eq-audierne-412-metres-contre-la-houle",
+    "place": "audierne",
+    "type": "anecdote",
+    "title": "412 mètres contre la houle",
+    "item": {
+      "title": "412 mètres contre la houle",
+      "text": "Dans les années 1930, le port compte 450 bateaux et 3 800 inscrits maritimes, mais sa barre reste redoutable. On construit donc à Sainte-Evette un môle de 412 mètres, commencé en 1940 et achevé en 1952 après une pause pendant la guerre, avec une station de sauvetage. La cale d'embarquement pour l'île de Sein suit en 1966.",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section port). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-audierne-une-station-de-sauvetage-reclamee-par-un",
+    "place": "audierne",
+    "type": "anecdote",
+    "title": "Une station de sauvetage réclamée par un amiral",
+    "item": {
+      "title": "Une station de sauvetage réclamée par un amiral",
+      "text": "La digue de Sainte-Evette a rendu possible l'installation d'une station de sauvetage au bout du port. En décembre 1932, le vice-amiral Lacaze, président de la Société centrale de sauvetage des naufragés, plaide dans Le Petit Douarneniste pour une implantation rapide, afin de pouvoir lancer sans délai un canot à moteur. La cale et l'abri du canot de la SNSM sont aujourd'hui recensés au patrimoine régional.",
+      "note": 5,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 5 sous le seuil ; seule la station de sauvetage du môle est reprise dans le récit (section port) ; plaidoyer de Lacaze en 1932 et recensement de la cale et de l'abri SNSM gardés ici. Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-audierne-199-naufrages-en-65-ans",
+    "place": "audierne",
+    "type": "anecdote",
+    "title": "199 naufrages en 65 ans",
+    "item": {
+      "title": "199 naufrages en 65 ans",
+      "text": "De 1724 à 1789, on a compté 199 naufrages entre Penmarc'h et le raz de Sein, dont 22 à Audierne même.",
+      "note": 5,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section port). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-audierne-la-morue-du-raz-jusquen-catalogne",
+    "place": "audierne",
+    "type": "anecdote",
+    "title": "La morue du raz, jusqu’en Catalogne",
+    "item": {
+      "title": "La morue du raz, jusqu’en Catalogne",
+      "text": "Salé puis séché, le poisson du raz partait d'Audierne vers Bordeaux, Bayonne, l'Espagne, le Portugal et jusqu'à Sète. On ne pouvait, écrit Le Carguet, « s'en procurer assez pour satisfaire les Catalans ».",
+      "note": 5,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section port). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-audierne-gwaien-pour-le-port-audierne-pour-le-bou",
+    "place": "audierne",
+    "type": "anecdote",
+    "title": "Gwaien pour le port, Audierne pour le bourg",
+    "item": {
+      "title": "Gwaien pour le port, Audierne pour le bourg",
+      "text": "Pour l'Office public de la langue bretonne, les deux noms de la ville ne désignaient pas le même lieu : Gwaien, comme la rivière, faisait sans doute référence au port, et Audierne au bourg voisin. Si les toponymistes Albert Deshayes et Bernard Tanguy rattachent Gwaien à un saint breton, l'Office penche plutôt pour un dérivé de gwazh, « ruisseau ». Quant à Audierne, il viendrait du nom germanique Odgern, formé de od, « richesse », et gern, « généreux ».",
+      "note": 5,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, paragraphe sur les noms). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-audierne-l-art-de-plumer-la-poule-sans-la-faire-c",
+    "place": "audierne",
+    "type": "anecdote",
+    "title": "« L'art de plumer la poule sans la faire crier »",
+    "item": {
+      "title": "« L'art de plumer la poule sans la faire crier »",
+      "text": "Percepteur à Audierne, Hyacinthe Le Carguet a noté en 1907 les dictons du Cap Sizun sur l'impôt. « Qui possède, doit, mais il ne doit que sur ce qu'il a. » On ne doit taxer que « celui qui dort sur son bien », pas « celui qui n'a que la route pour marcher ». Les mauvaises années, le percepteur doit connaître « l'art de plumer la poule, sans la faire crier ». Sinon, on lui répond : « Là où il n'y a rien, le Roy perd ses droits. »",
+      "note": 6,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : plafond de 15, plus faible que les gardées (note 6). Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-audierne-le-bac-du-pardon-1725",
+    "place": "audierne",
+    "type": "anecdote",
+    "title": "Le bac du pardon, 1725",
+    "item": {
+      "title": "Le bac du pardon, 1725",
+      "text": "Le 17 juin 1725, jour du pardon de Saint-Tujan, le bac qui traverse d'Audierne à Poulgoazec fait naufrage. 52 personnes se noient.",
+      "note": 6,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section port). Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-audierne-le-cholera-de-1885",
+    "place": "audierne",
+    "type": "anecdote",
+    "title": "Le choléra de 1885",
+    "item": {
+      "title": "Le choléra de 1885",
+      "text": "L'épidémie de choléra de 1885-1886 fait 144 morts à Audierne. Envoyé sur place, le docteur Anner décrit des maisons sans plancher, où « le sol que les pieds foulent est la terre même ». L'abbé Mathieu Salaün, dévoué aux malades, reste longtemps vénéré.",
+      "note": 5,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 5 sous le seuil, non reprise pour ne pas allonger le récit. Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-audierne-l-ecole-des-mousses",
+    "place": "audierne",
+    "type": "anecdote",
+    "title": "L'école des mousses",
+    "item": {
+      "title": "L'école des mousses",
+      "text": "En 1942, une école d'apprentissage maritime ouvre à Roz ar Mor. Les marins-pêcheurs la financent en versant 0,5 % de la vente de leur poisson. En 1945, elle compte 44 élèves. Elle s'installe en 1946 dans l'ancien Abri du marin, puis dans un bâtiment neuf en 1964. Elle ferme en 1995.",
+      "note": 5,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 5 sous le seuil, non reprise pour ne pas allonger le récit. Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-audierne-la-deferlante-de-2007",
+    "place": "audierne",
+    "type": "anecdote",
+    "title": "La déferlante de 2007",
+    "item": {
+      "title": "La déferlante de 2007",
+      "text": "En mai 2007, une déferlante frappe l'Enez Sun, le bateau de Sein. Treize passagers sont blessés. Un homme et une femme tombent à la mer. Un chalutier les repêche, puis une vedette de la SNSM les prend en charge.",
+      "note": 5,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 5 sous le seuil. Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-audierne-le-forgeron-au-ruban-de-soie",
+    "place": "audierne",
+    "type": "anecdote",
+    "title": "Le forgeron au ruban de soie",
+    "item": {
+      "title": "Le forgeron au ruban de soie",
+      "text": "Le forgeron qui avait le monopole des hameçons pour la pêche à la morue du raz avait un privilège rare : nouer ses cheveux sur la nuque avec un ruban de soie blanche, quand les autres roturiers n'avaient droit qu'à des brins d'étoupe de chanvre.",
+      "note": 7,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section port, avec la morue du raz) ; plafond de 15. Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-audierne-le-banquet-qui-retarda-le-train",
+    "place": "audierne",
+    "type": "anecdote",
+    "title": "Le banquet qui retarda le train",
+    "item": {
+      "title": "Le banquet qui retarda le train",
+      "text": "Le 28 janvier 1894, l'hôtel du Commerce, à l'angle du quai et de la place, sert le banquet d'inauguration du train Youtar. Au menu : potage, huîtres, langouste, poisson, bouchée à la reine, bœuf, chevreuil, dinde, caneton, haricots, cèpes, jambon d'York, pâté de lièvre, fromage, pièces montées, dessert et café. Le départ du train doit être retardé de plus de deux heures. L'hôtel est celui d'Antoine Batifoulier, un « personnage rabelaisien » selon Henri Peuziat ; mort en 1889, il a laissé la place à son successeur, Victor Courtemanche, qui sert ce banquet.",
+      "note": 7,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « Batifoulier, l'aubergiste devenu un verbe » (menu abrégé ; « à l'angle du quai et de la place » et « personnage rabelaisien selon Henri Peuziat » non repris). Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-baie-des-trepasses-le-chant-des-ames-la-nuit-de-noel",
+    "place": "baie-des-trepasses",
+    "type": "anecdote",
+    "title": "Le chant des âmes, la nuit de Noël",
+    "item": {
+      "title": "Le chant des âmes, la nuit de Noël",
+      "text": "Selon une croyance bretonne, la nuit de Noël, la baie résonnerait des chants des âmes en peine, ballottées sur le bateau des morts.",
+      "note": 3,
+      "theme": "croyances"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 3 sous le seuil (croyance sans source précise ; la croyance du jour des Morts reste en légende). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-baie-des-trepasses-johnny-et-sylvie-a-la-ville-d-ys",
+    "place": "baie-des-trepasses",
+    "type": "anecdote",
+    "title": "Johnny et Sylvie à la Ville d'Ys",
+    "item": {
+      "title": "Johnny et Sylvie à la Ville d'Ys",
+      "text": "Deux hôtels se partagent la baie. L'un d'eux, l'hôtel de la Ville d'Ys, aujourd'hui Relais de la pointe du Van, a accueilli plusieurs fois Johnny Hallyday et Sylvie Vartan dans les années 1960.",
+      "note": 3,
+      "theme": "personnages"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 3 sous le seuil, doublon : le fait figure déjà dans le récit (section essentiel). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-baie-des-trepasses-un-polar-au-bout-du-monde",
+    "place": "baie-des-trepasses",
+    "type": "anecdote",
+    "title": "Un polar au bout du monde",
+    "item": {
+      "title": "Un polar au bout du monde",
+      "text": "En 1968, la romancière Catherine Arley situe ici un roman à suspense, La Baie des Trépassés, succès traduit en plusieurs langues.",
+      "note": 6,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section ecrivains). Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-baie-des-trepasses-une-baie-qui-n-a-pas-toujours-ete-la",
+    "place": "baie-des-trepasses",
+    "type": "anecdote",
+    "title": "Une baie qui n'a pas toujours été là",
+    "item": {
+      "title": "Une baie qui n'a pas toujours été là",
+      "text": "Les sédiments du fossé, parfois tourbeux ou charbonneux, sont d'anciens dépôts continentaux redressés par les grands mouvements de l'écorce terrestre. La baie est l'un des sites d'intérêt géologique de Bretagne.",
+      "note": 4,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, paragraphe géologie). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-baie-des-trepasses-sauvee-avec-la-pointe-du-raz",
+    "place": "baie-des-trepasses",
+    "type": "anecdote",
+    "title": "Sauvée avec la pointe du Raz",
+    "item": {
+      "title": "Sauvée avec la pointe du Raz",
+      "text": "La baie faisait partie de l'Opération Grand Site menée de 1989 à 1996 sur 200 hectares, avec la pointe du Raz et la pointe du Van, pour protéger ces espaces naturels d'une fréquentation devenue trop forte.",
+      "note": 2,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, 1er paragraphe). Sources : celles de la fiche.",
+    "score": 2
+  },
+  {
+    "id": "eq-baie-des-trepasses-une-dune-et-un-etang-proteges",
+    "place": "baie-des-trepasses",
+    "type": "anecdote",
+    "title": "Une dune et un étang protégés",
+    "item": {
+      "title": "Une dune et un étang protégés",
+      "text": "Derrière la plage, la dune de la baie et l'étang de Laoual sont inventoriés comme Zone naturelle d'intérêt écologique, faunistique et floristique (ZNIEFF), sous le nom « Dune de la baie des Trépassés et étang de Laoual ».",
+      "note": 3,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, paragraphe de l'étang) ; le nom officiel de la ZNIEFF n'est pas repris dans le texte (il reste dans la source INPN). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-baie-des-trepasses-le-pays-des-moulins",
+    "place": "baie-des-trepasses",
+    "type": "anecdote",
+    "title": "Le pays des moulins",
+    "item": {
+      "title": "Le pays des moulins",
+      "text": "La baie se trouve sur la commune de Cléden-Cap-Sizun, qui comptait six moulins à vent en 1786 et dix-huit en 1950. Les plus anciens encore debout, Kertanguy et Kersaudy, figurent déjà sur la carte de Cassini ; Kersaudy porte les dates 1651, 1836 et 1839.",
+      "note": 4,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « Les moulins en deuil » (nombre de moulins de Cléden) ; détails non repris : moulins de Kertanguy et Kersaudy, carte de Cassini, dates 1651, 1836 et 1839. Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-baie-des-trepasses-ar-yeun-le-vrai-nom-de-l-etang",
+    "place": "baie-des-trepasses",
+    "type": "anecdote",
+    "title": "Ar Yeun, le vrai nom de l'étang",
+    "item": {
+      "title": "Ar Yeun, le vrai nom de l'étang",
+      "text": "En breton, l'étang derrière la plage ne s'appelle pas « étang de Laoual ». Selon l'Office public de la langue bretonne, son nom est Ar Yeun, « le marais » : il désigne toute la zone basse entre Cléden-Cap-Sizun et Plogoff, avec son plan d'eau. Laoual est le nom d'un village de Plogoff, et le cadastre de 1836 parlait d'« étang du Loc'h ».",
+      "note": 5,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section nom, 3e paragraphe). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-baie-des-trepasses-des-prairies-sous-l-eau",
+    "place": "baie-des-trepasses",
+    "type": "anecdote",
+    "title": "Des prairies sous l'eau",
+    "item": {
+      "title": "Des prairies sous l'eau",
+      "text": "Le 16 juin 1901, le conseil municipal de Cléden demande que les propriétaires des terrains entre l'étang et la baie soient obligés d'ouvrir un passage vers la mer. Par grandes pluies, l'eau de l'étang n'a pas d'issue et noie les prairies voisines. En 1899, le conseil notait déjà que le chemin du bourg à la baie servait aux habitants à venir chercher les engrais marins.",
+      "note": 4,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, paragraphe de l'étang, délibération de 1901) ; la phrase sur 1899 (chemin du bourg à la baie et engrais marins) n'est pas reprise. Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-baie-des-trepasses-une-riviere-detournee",
+    "place": "baie-des-trepasses",
+    "type": "anecdote",
+    "title": "Une rivière détournée ?",
+    "item": {
+      "title": "Une rivière détournée ?",
+      "text": "Pour Hyacinthe Le Carguet, en 1922, la rivière qui suit la vallée centrale du Cap Sizun se jetait autrefois dans la baie des Trépassés. Une colline, entre Kervizinic et Kergaradec, l'aurait ensuite repoussée vers l'est. Depuis, deux courants vont l'un vers l'autre dans le même lit, puis se rejoignent pour se jeter au sud, à l'anse du Loc'h. C'est son explication, pas une étude géologique.",
+      "note": 4,
+      "theme": "insolite"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 4 sous le seuil (hypothèse d'auteur), sortie pour ne pas allonger le récit. Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-baie-des-trepasses-un-casino-sur-la-baie",
+    "place": "baie-des-trepasses",
+    "type": "anecdote",
+    "title": "Un casino sur la baie ?",
+    "item": {
+      "title": "Un casino sur la baie ?",
+      "text": "En 1895, Lucien Boulain note qu'« il est question d'établir un casino dans le vallon donnant sur la Baie des Trépassés ». Le projet ne voit pas le jour.",
+      "note": 4,
+      "theme": "insolite"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, paragraphe des hôtels). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-baie-des-trepasses-100-000-personnes-contre-la-centrale",
+    "place": "baie-des-trepasses",
+    "type": "anecdote",
+    "title": "100 000 personnes contre la centrale",
+    "item": {
+      "title": "100 000 personnes contre la centrale",
+      "text": "Les 24 et 25 mai 1980, au plus fort de la lutte contre le projet de centrale nucléaire de Plogoff, environ 100 000 personnes se retrouvent pour une gigantesque fête à la baie des Trépassés : c'est la « Pentecôte antinucléaire », le sommet de la mobilisation. Un an plus tard, après l'élection de François Mitterrand, le projet est abandonné.",
+      "note": 8,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « 100 000 personnes contre la centrale » (même titre, texte enrichi de la fête de 1975 et du drapeau du 31 janvier 1980). Sources : celles de la fiche.",
+    "score": 8
+  },
+  {
+    "id": "eq-ile-de-sein-qui-voit-sein-voit-sa-fin",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "« Qui voit Sein voit sa fin »",
+    "item": {
+      "title": "« Qui voit Sein voit sa fin »",
+      "text": "Ce dicton de marins rappelle les récifs qui entourent l'île. Depuis 2017, le sauvetage y est assuré par le canot tous temps Yves et François Olivaux : Sein a été la première station de France à recevoir ce nouveau modèle.",
+      "note": 5,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (L'essentiel, paragraphe sur les naufrages et le sauvetage). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-ile-de-sein-neuf-pretresses-et-un-oracle",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "Neuf prêtresses et un oracle",
+    "item": {
+      "title": "Neuf prêtresses et un oracle",
+      "text": "Au Ier siècle, le géographe romain Pomponius Mela parle de Sena, célèbre pour l'oracle d'une divinité gauloise servi par neuf prêtresses. On leur prêtait le pouvoir de prédire l'avenir, de guérir les maux incurables et de déchaîner la mer et les vents. Que Sena soit bien Sein reste discuté : un article de 1882 penchait plutôt pour Ouessant.",
+      "note": 7,
+      "theme": "croyances"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (L'essentiel, paragraphe Sena). Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-ile-de-sein-un-mur-de-7-000-ans-sous-la-mer",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "Un mur de 7 000 ans sous la mer",
+    "item": {
+      "title": "Un mur de 7 000 ans sous la mer",
+      "text": "Au large de l'île, par neuf mètres de fond, des archéologues ont étudié entre 2022 et 2024 onze structures de granit construites quand la mer était plus basse, entre 5800 et 5300 avant notre ère. La plus grande est un mur de 120 mètres ; certaines semblent être des barrages à poissons. C'est un géologue originaire de l'île, Yves Fouquet, ancien de l'Ifremer, qui les avait repérées dès 2017 sur des relevés lidar du fond marin, avant de faire vérifier ses intuitions par des plongeurs. L'étude, publiée en 2025, en fait l'une des plus anciennes constructions de pierre connues en Bretagne.",
+      "note": 3,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (L'essentiel, paragraphe sur les structures sous-marines ; reste aussi en funFact). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-ile-de-sein-les-causeurs",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "Les Causeurs",
+    "item": {
+      "title": "Les Causeurs",
+      "text": "Sur la place de l'église, deux menhirs classés monuments historiques, surnommés les Causeurs, se dressent toujours au milieu des maisons.",
+      "note": 6,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (L'essentiel, paragraphe mégalithes). Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-ile-de-sein-un-canot-baptise-par-le-maire-de-paris",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "Un canot baptisé par le maire de Paris",
+    "item": {
+      "title": "Un canot baptisé par le maire de Paris",
+      "text": "Le canot de sauvetage précédent, le Ville de Paris, mis en service en 1980, avait été financé par la capitale : Jacques Chirac, alors maire de Paris, est venu en personne assister à son baptême.",
+      "note": 6,
+      "theme": "personnages"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (L'essentiel, dernier paragraphe, sauvetage). Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-ile-de-sein-prevenus-par-le-gardien-d-ar-men",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "Prévenus par le gardien d'Ar-Men",
+    "item": {
+      "title": "Prévenus par le gardien d'Ar-Men",
+      "text": "C'est le gardien du phare d'Ar-Men qui apprend aux Sénans, le 22 juin 1940, que l'appel d'un général français sera rediffusé le soir même sur la BBC. À l'écoute du message, la décision de partir est vite prise.",
+      "note": 7,
+      "theme": "guerres"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (1940, 1er paragraphe). Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-ile-de-sein-cinq-bateaux-vers-l-angleterre",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "Cinq bateaux vers l'Angleterre",
+    "item": {
+      "title": "Cinq bateaux vers l'Angleterre",
+      "text": "Le Velleda, le Rouanez ar Mor, le Corbeau des mers, le Marius Stella et le Rouanez ar Péoc'h emmènent les volontaires, âgés de 14 à 54 ans. Le plus jeune, Louis Fouquet, servira sur le contre-torpilleur Léopard, qui escortait les convois de l'Atlantique.",
+      "note": 7,
+      "theme": "guerres"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (1940, 2e paragraphe). Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-ile-de-sein-l-abri-du-marin",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "L'abri du marin",
+    "item": {
+      "title": "L'abri du marin",
+      "text": "L'ethnographe et photographe Jacques de Thézac crée les Abris du marin pour offrir aux pêcheurs bretons un lieu d'accueil, de réunion et d'éducation, loin de l'alcool. Celui de Sein ouvre en 1900 ; un second bâtiment s'y ajoute en 1906, avec salles de jeux, atelier pour les voiles et logement du gardien. Il abrite aujourd'hui le musée des Sénans.",
+      "note": 7,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit en partie (L'essentiel, 3e paragraphe) : la création des Abris par Thézac, l'ouverture en 1900 et le musée des Sénans sont repris ; le second bâtiment de 1906 (salles de jeux, atelier pour les voiles, logement du gardien) n'est pas repris. Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-ile-de-sein-plutot-mourir",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "« Plutôt mourir »",
+    "item": {
+      "title": "« Plutôt mourir »",
+      "text": "Le 7 septembre 1960, de Gaulle revient sur l'île pour inaugurer le monument aux Forces françaises libres : un Sénan debout devant une croix de Lorraine en granit, sous la devise bretonne « Kentoc'h mervel », plutôt mourir.",
+      "note": 8,
+      "theme": "guerres"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (1940, dernier paragraphe). Sources : celles de la fiche.",
+    "score": 8
+  },
+  {
+    "id": "eq-ile-de-sein-molla-coustance-la-sage-femme-legendaire",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "Molla Coustance, la sage-femme légendaire",
+    "item": {
+      "title": "Molla Coustance, la sage-femme légendaire",
+      "text": "Constance Le Spinec, dite Molla Coustance, était la sage-femme de l'île dans la première moitié du XVIIIe siècle. En 1901, sa mémoire était encore si vive qu'au chevet d'un malade, la phrase « Molla Coustance aurait fait comme ceci » valait plus qu'une ordonnance de médecin.",
+      "note": 7,
+      "theme": "personnages"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « Vin d'épave et verveine ». Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-ile-de-sein-autant-de-meres-que-de-nourrices",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "Autant de mères que de nourrices",
+    "item": {
+      "title": "Autant de mères que de nourrices",
+      "text": "Au XVIIIe siècle, un enfant qui perdait sa mère n'était pas abandonné : il retrouvait parmi les femmes de l'île « autant de mères qu'il y avait de nourrices ». Chacune avait son jour pour l'allaiter et le soigner.",
+      "note": 6,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « Vin d'épave et verveine ». Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-ile-de-sein-la-verveine-contre-le-mauvais-il",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "La verveine contre le mauvais œil",
+    "item": {
+      "title": "La verveine contre le mauvais œil",
+      "text": "Les seuls remèdes connus sur l'île étaient le bouillon de poulet et le vin d'épave : tant qu'un malade prenait du vin, on gardait espoir. Seule plante utilisée, la verveine soignait les entorses et protégeait du mauvais œil. On allait la cueillir sur le continent, à la pointe de Lervily, en Esquibien.",
+      "note": 7,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « Vin d'épave et verveine ». Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-ile-de-sein-les-chevaux-de-lile",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "Les « chevaux de l’île »",
+    "item": {
+      "title": "Les « chevaux de l’île »",
+      "text": "Le monument mégalithique surmonté de la croix de 1776 a été démoli peu à peu : ses tables servaient à tailler les meules des braou, les moulins à bras de l'île, et les piliers restés debout étaient surnommés les « chevaux de l'île ». Au XVIIIe siècle, un dolmen servit de poudrière aux garde-côtes ; selon Serge Duigou et Jean-Michel Le Boulanger, les Anglais le firent sauter sous le Premier Empire. La destruction s'est achevée en 1897 pour construire une citerne.",
+      "note": 7,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (L'essentiel, paragraphe mégalithes). Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-ile-de-sein-un-moulin-a-bras-dans-chaque-maison",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "Un moulin à bras dans chaque maison",
+    "item": {
+      "title": "Un moulin à bras dans chaque maison",
+      "text": "Jusqu'à la construction du moulin à vent de l'île, vers 1875, chaque maison avait son braou, un moulin à bras. Après la prière du matin, le premier travail de la ménagère était de moudre la farine du pain de la journée. Le levier prenait appui dans une planche du plafond, et les pierres des braou venaient des coffres de pierre du tumulus de l'Efvran, sous la croix de l'île. Le moulin à vent, au centre de l'île, a été bâti par l'ancien maire Milliner, un « nom prédestiné », note Lucien Boulain, puisqu'il veut dire meunier.",
+      "note": 6,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : plafond de 15, plus faible que les gardées (note 6) ; un temps intégrée au récit puis retirée pour ne pas l'alourdir. Seule la mention des meules des moulins à bras taillées dans le monument de la croix reste dans le récit. Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-ile-de-sein-le-mais-abandonne-faute-de-moulin",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "Le maïs, abandonné faute de moulin",
+    "item": {
+      "title": "Le maïs, abandonné faute de moulin",
+      "text": "En 1825, on essaie de cultiver le maïs sur l'île. La récolte est bonne, mais on y renonce vite : les braou, les moulins à bras, ne pouvaient pas moudre ce grain.",
+      "note": 6,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : plafond de 15, plus faible que les gardées (note 6) ; récit déjà long. Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-ile-de-sein-la-maree-noire-arrive-d-abord-a-sein",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "La marée noire arrive d'abord à Sein",
+    "item": {
+      "title": "La marée noire arrive d'abord à Sein",
+      "text": "Le pétrole du Böhlen touche d'abord les rivages de l'île, puis la côte. Trois jours après le naufrage, le maire, Alain Leroy, s'oppose aux produits dispersants, jugés nocifs. Au printemps 1977, le navire de forage Pétrel pompe les 2 500 tonnes de fioul restées dans l'épave. Les 40 tonnes de pétrole ramassées sur l'île sont enfouies près de Quimper, à Toulven. Elles polluent la nappe d'eau des agriculteurs et doivent être déterrées puis brûlées.",
+      "note": 7,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : plafond de 15, plus faible que les gardées (note 7) ; le naufrage reste dans l'anecdote « Le Böhlen, octobre 1976 » et dans la frise. Pourrait compléter cette anecdote plus tard. Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-ile-de-sein-des-bebes-homards-pres-du-phare",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "Des bébés homards près du phare",
+    "item": {
+      "title": "Des bébés homards près du phare",
+      "text": "En 1950, il fallait 20 casiers pour prendre 20 homards autour de l'île. En 1975, il en faut 500. Cette année-là, l'île compte 835 habitants, et 173 des 180 hommes sont marins-pêcheurs. Une coopérative lance une écloserie, construite en 1976 près du grand phare. Elle vise 300 000 jeunes homards par an. L'eau est trop froide : en 1980, la production est nulle. On pense même utiliser l'eau chaude de la future centrale de Plogoff. L'écloserie fonctionne de 1978 à 1986.",
+      "note": 7,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : plafond de 15, plus faible que les gardées (note 7) ; le fait reste sur la fiche phare-sein (anecdote « Des homards au pied du phare »). Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-ile-de-sein-une-musaraigne-qui-n-existe-qu-ici",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "Une musaraigne qui n'existe qu'ici",
+    "item": {
+      "title": "Une musaraigne qui n'existe qu'ici",
+      "text": "Une sous-espèce de musaraigne ne vit que sur l'île : la crocidure de l'île de Sein (Crocidura suaveolens enez-sizunensis).",
+      "note": 6,
+      "theme": "insolite"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (L'essentiel, 1er paragraphe). Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-ile-de-sein-dahut-revenue-en-morse",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "Dahut revenue en morse ?",
+    "item": {
+      "title": "Dahut revenue en morse ?",
+      "text": "En avril 1892, après un hiver très froid, un animal marin, sans doute un morse selon Lucien Boulain, longe les côtes de l'île et cherche à accoster. Le soir, on voit sa tête dans les vagues, avec comme de longs cheveux. On dit alors que c'est Dahut, la fille du roi Gradlon, qui revient voir son ancien royaume englouti.",
+      "note": 7,
+      "theme": "croyances"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : plafond de 15, plus faible que les gardées (note 7, thème croyances déjà couvert par Saint Corentin et les légendes). Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-ile-de-sein-la-mer-mauvaise-elle-est-comme-de-l-huil",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "« La mer mauvaise ? Elle est comme de l'huile »",
+    "item": {
+      "title": "« La mer mauvaise ? Elle est comme de l'huile »",
+      "text": "Les marins de Sein, écrit Lucien Boulain en 1893, haussent les épaules quand on leur parle du danger. Si la mer paraît démontée : « La mer mauvaise ? Mais elle est comme de l'huile ! » ; s'il y a du vent : « Nous n'aurons pas à tirer sur la rame. » L'un d'eux lui raconte avoir vu son père se noyer à quelques mètres de son bateau, sans pouvoir le secourir. Puis il conclut : « Nous prions pour eux, car nous ne mourons pas comme des chiens, et Dieu est là pour nous attendre à notre tour. »",
+      "note": 7,
+      "theme": "personnages"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : plafond de 15, plus faible que les gardées (note 7, témoignage rapporté par Boulain). Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-ile-de-sein-le-chapeau-du-capitaine",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "Le chapeau du capitaine",
+    "item": {
+      "title": "Le chapeau du capitaine",
+      "text": "Au début des années 1890, au lendemain d'un ravitaillement d'Ar-Men, le canot de sauvetage de Sein sauve, après une lutte acharnée, 19 marins espagnols du Mesquidor, coulé avec son minerai de Bilbao. Leur capitaine, lui, s'est noyé en voulant rattraper son chapeau emporté par le vent. Un mois plus tard, on ramène son corps à l'île : il est enterré à la Tombe des naufragés, où reposent des marins de toutes les nations.",
+      "note": 7,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (L'essentiel, paragraphe sur les naufrages ; seul « après une lutte acharnée » n'est pas repris). Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-ile-de-sein-le-pain-cuit-sous-le-goemon",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "Le pain cuit sous le goémon",
+    "item": {
+      "title": "Le pain cuit sous le goémon",
+      "text": "L'été, le pain frais arrive du continent, et un boulanger s'installe même sur l'île. L'hiver, on le cuit soi-même : la pâte est posée sur une plaque de fer chauffée, recouverte d'un chaudron, puis d'une couche de goémon brûlant que l'on renouvelle pendant deux heures. Lucien Boulain, en 1893, le trouve « savoureux, doré ».",
+      "note": 7,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : plafond de 15, plus faible que les gardées (note 7) ; récit déjà long. Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-ile-de-sein-21-auberges-pour-805-habitants",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "21 auberges pour 805 habitants",
+    "item": {
+      "title": "21 auberges pour 805 habitants",
+      "text": "En 1893, l'île compte 21 auberges pour 805 habitants l'hiver. Lucien Boulain ne s'en étonne pas : le marin y rentre après 12 à 15 heures de mer, souvent trempé, avec pour tout repas un morceau de pain et de lard froid.",
+      "note": 6,
+      "theme": "insolite"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : plafond de 15, plus faible que les gardées (note 6). Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-ile-de-sein-refugies-sur-les-toits",
+    "place": "ile-de-sein",
+    "type": "anecdote",
+    "title": "Réfugiés sur les toits",
+    "item": {
+      "title": "Réfugiés sur les toits",
+      "text": "L'île de Sein ne s'élève en moyenne qu'à 1,50 mètre au-dessus de la mer, et des vagues de 20 mètres se forment parfois tout près. Au XIXe siècle, pendant certaines tempêtes, les Sénans ont dû se réfugier sur leurs toits. En août 1865, la mer passe par-dessus les rochers et se précipite dans les ruelles : des maisons sont détruites, et les habitants surpris dans leur sommeil se réfugient sur les toits et dans le clocher. Sous Louis-Philippe déjà, la mer avait envahi l'île en plein jour : le recteur, l'abbé Charles, avait donné l'absolution aux Îliens réfugiés dans le clocher.",
+      "note": 8,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (L'essentiel, 2e paragraphe). Sources : celles de la fiche.",
+    "score": 8
+  },
+  {
+    "id": "eq-menez-dregan-de-l-adn-dans-des-os-de-400-000-ans",
+    "place": "menez-dregan",
+    "type": "anecdote",
+    "title": "De l'ADN dans des os de 400 000 ans",
+    "item": {
+      "title": "De l'ADN dans des os de 400 000 ans",
+      "text": "En Bretagne, les sols acides dissolvent presque toujours les os. Ici, des conditions chimiques exceptionnelles en ont conservé quelques-uns. Trop abîmés pour être identifiés à l'œil, ils ont parlé grâce à l'ADN : on y a reconnu des animaux de la famille des chevaux et des rhinocéros, et d'autres de celle des cerfs et des bovins.",
+      "note": 3,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 3 (doublon du funFact) : intégrée au récit (section essentiel, 4e paragraphe), texte repris en entier. Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-menez-dregan-fouiller-avec-l-eau-de-mer",
+    "place": "menez-dregan",
+    "type": "anecdote",
+    "title": "Fouiller avec l'eau de mer",
+    "item": {
+      "title": "Fouiller avec l'eau de mer",
+      "text": "Pendant les fouilles, chaque objet était positionné au tachéomètre, et tous les sédiments étaient tamisés à l'eau de mer pour ne perdre aucun minuscule éclat de taille.",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 5 : intégrée au récit (section essentiel, paragraphe sur les fouilles). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-menez-dregan-la-mer-a-dix-kilometres",
+    "place": "menez-dregan",
+    "type": "anecdote",
+    "title": "La mer à dix kilomètres",
+    "item": {
+      "title": "La mer à dix kilomètres",
+      "text": "Quand les premiers occupants s'installent, le rivage est à une dizaine de kilomètres, sur une plaine aujourd'hui sous 40 mètres d'eau. Depuis leur abri, ces pré-Néandertaliens dominaient une steppe où ils chassaient éléphants, équidés et bovidés.",
+      "note": 3,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 3 : intégrée au récit (section essentiel, 3e paragraphe). Le terme « pré-Néandertaliens » n'est pas repris (point à vérifier en réserve : Homo erectus ou pré-Néandertaliens ?), remplacé par « les hommes ». Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-menez-dregan-80-000-ans-entre-deux-visites",
+    "place": "menez-dregan",
+    "type": "anecdote",
+    "title": "80 000 ans entre deux visites",
+    "item": {
+      "title": "80 000 ans entre deux visites",
+      "text": "Les fouilles ont livré plus de 150 000 objets et au moins six niveaux d'occupation. Entre deux séjours humains, il s'est parfois écoulé 80 000 ans : au gré des glaciations, la mer revenait noyer la grotte, puis se retirait.",
+      "note": 6,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 6 mais fait de contexte : intégrée au récit (section essentiel, paragraphe sur les niveaux d'occupation ; les 150 000 objets y figuraient déjà). Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-menez-dregan-un-pin-sylvestre-de-375-000-ans",
+    "place": "menez-dregan",
+    "type": "anecdote",
+    "title": "Un pin sylvestre de 375 000 ans",
+    "item": {
+      "title": "Un pin sylvestre de 375 000 ans",
+      "text": "Les charbons de bois des foyers racontent le climat. À la fin de la couche 5, il ne reste presque plus que du pin sylvestre : le signe d'une période interglaciaire qui s'achève et du basculement vers le froid.",
+      "note": 4,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 4 : intégrée au récit (section feu, 2e paragraphe). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-menez-dregan-une-necropole-classee-des-1979",
+    "place": "menez-dregan",
+    "type": "anecdote",
+    "title": "Une nécropole classée dès 1979",
+    "item": {
+      "title": "Une nécropole classée dès 1979",
+      "text": "La nécropole mégalithique de Menez Dregan, sur la route de la Corniche, est classée monument historique par arrêté du 9 avril 1979. Elle appartient au Département du Finistère.",
+      "note": 3,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 3 : intégrée au récit (section mégalithes, 2e paragraphe : arrêté du 9 avril 1979, route de la Corniche, propriété du Département). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-menez-dregan-que-veut-dire-menez-dregan",
+    "place": "menez-dregan",
+    "type": "anecdote",
+    "title": "Que veut dire Menez Dregan ?",
+    "item": {
+      "title": "Que veut dire Menez Dregan ?",
+      "text": "En breton, menez désigne une colline, une hauteur, et sur la côte le plateau de landes qui couronne les falaises. Dregan est plus ancien qu'il n'y paraît : on lit Tregan en 1670. Le nom associe tre(v), un établissement ou un village remontant au haut Moyen Âge, et kann, « blanc, brillant ». L'article breton, sous-entendu à l'oral, a transformé le T en D.",
+      "note": 5,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 5 : intégrée en partie au récit (section essentiel, 2e paragraphe : menez, plateau de landes, Tregan en 1670, village du haut Moyen Âge). Non repris dans le récit : le détail tre(v) + kann « blanc, brillant » et le passage du T au D par l'article breton. Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-menez-dregan-pors-poulhan-le-port-de-la-mare",
+    "place": "menez-dregan",
+    "type": "anecdote",
+    "title": "Pors Poulhan, le port de la mare",
+    "item": {
+      "title": "Pors Poulhan, le port de la mare",
+      "text": "En breton, le port voisin s'appelle Porzh Poulc'han. Selon l'Office public de la langue bretonne, porzh veut dire « port » et poull « mare, étendue d'eau ». La suite, écrite Poulcazan dès 1426, reste obscure : peut-être kazh, « le chat », ou kaz, « lieu étroit », sans preuve. Un manoir de Poulhan est cité en 1428.",
+      "note": 3,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 3 : intégrée en partie au récit (section mégalithes, 3e paragraphe : Porzh Poulc'han, « port » et « mare »). Non repris : forme Poulcazan de 1426, hypothèses kazh « chat » / kaz « lieu étroit », manoir de Poulhan cité en 1428. Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-menez-dregan-treouzien-le-val-de-gouzien",
+    "place": "menez-dregan",
+    "type": "anecdote",
+    "title": "Tréouzien, le val de Gouzien",
+    "item": {
+      "title": "Tréouzien, le val de Gouzien",
+      "text": "Le moulin de Tréouzien, sur le sentier, porte un nom très ancien : on lit Tnougouzien en 1426. Selon l'Office public de la langue bretonne, il associe tnou, « val », et Gouzien, un vieux nom de personne. Pour les toponymistes Bernard Tanguy et Albert Deshayes, c'est ce même nom qui expliquerait Gwaien, le nom breton d'Audierne et du Goyen.",
+      "note": 4,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 4 : intégrée au récit (section mégalithes, 4e paragraphe), texte repris en entier. Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-menez-dregan-un-sanctuaire-druidique",
+    "place": "menez-dregan",
+    "type": "anecdote",
+    "title": "Un « sanctuaire druidique »",
+    "item": {
+      "title": "Un « sanctuaire druidique »",
+      "text": "En 1844, le chevalier de Fréminville décrit la nécropole comme un « sanctuaire druidique », une enceinte de 78,40 mètres sur 39,20. Alexis Grenot la fouille en 1870-1871. Le site sert pourtant de carrière de pierres jusque dans les années 1970. Michel Le Goffic le fouille de 2000 à 2007. Le cairn mesure 42 mètres sur 11.",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 5 : intégrée au récit (section mégalithes, 2e paragraphe), texte repris en entier. Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-menez-dregan-deux-cargos-coules-en-1918",
+    "place": "menez-dregan",
+    "type": "anecdote",
+    "title": "Deux cargos coulés en 1918",
+    "item": {
+      "title": "Deux cargos coulés en 1918",
+      "text": "Le 3 août 1918, le sous-marin allemand UB-88 coule deux cargos américains, le Lake Portage et le Berwind, au sud de Pors Poulhan. Le Berwind sombre vite : quatre morts. Des bateaux français recueillent le reste de l'équipage.",
+      "note": 5,
+      "theme": "guerres"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 5 : fusionnée dans « Deux guerres au large de Pors Poulhan ». Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-menez-dregan-sauves-par-des-pecheurs",
+    "place": "menez-dregan",
+    "type": "anecdote",
+    "title": "Sauvés par des pêcheurs",
+    "item": {
+      "title": "Sauvés par des pêcheurs",
+      "text": "Le 20 mars 1944, un bombardier abattu tombe au large de Plouhinec. Ses aviateurs sont sauvés par l'équipage du bateau de pêche L'Avant-Garde, parti de Pors Poulhan à leur secours.",
+      "note": 6,
+      "theme": "guerres"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 6 : fusionnée dans « Deux guerres au large de Pors Poulhan ». Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-phare-ar-men-ceintures-de-sauvetage-obligatoires",
+    "place": "phare-ar-men",
+    "type": "anecdote",
+    "title": "Ceintures de sauvetage obligatoires",
+    "item": {
+      "title": "Ceintures de sauvetage obligatoires",
+      "text": "Pour percer la roche, des marins sénans débarquaient sur le récif munis de ceintures de sauvetage. Pendant qu'ils travaillaient, une embarcation croisait tout près pour repêcher ceux que les lames emportaient.",
+      "note": 3,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : version courte publiée (note 3) remplacée par la version longue du fichier (manuscrit Lacroix, résumé par Boulain), renommée « Un seul mort sur le chantier », note 8. Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-phare-ar-men-une-pierre-de-sculpteur",
+    "place": "phare-ar-men",
+    "type": "anecdote",
+    "title": "Une pierre de sculpteur",
+    "item": {
+      "title": "Une pierre de sculpteur",
+      "text": "La base du phare est en kersantite, une pierre au grain fin et serré extraite des carrières de la région de Daoulas, et les fondations ont été maçonnées avec un mortier gâché à l'eau de mer.",
+      "note": 4,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section chantier). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-phare-ar-men-une-lentille-sur-un-bain-de-mercure",
+    "place": "phare-ar-men",
+    "type": "anecdote",
+    "title": "Une lentille sur un bain de mercure",
+    "item": {
+      "title": "Une lentille sur un bain de mercure",
+      "text": "Pour tourner avec précision, l'optique d'Ar-Men flottait sur un bain de mercure. En 2019, il a été remplacé par des roulements à billes dans un bain d'huile. La lanterne, démontée en 2022 et restaurée dans les ateliers de Brest, a retrouvé sa place entre 2025 et 2026.",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section gardiens, nouveau paragraphe). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-phare-ar-men-quatorze-ans-de-chantier",
+    "place": "phare-ar-men",
+    "type": "anecdote",
+    "title": "Quatorze ans de chantier",
+    "item": {
+      "title": "Quatorze ans de chantier",
+      "text": "Selon l'Inventaire, le phare a été construit entre juin 1867 et août 1881, sur les plans de l'ingénieur Georges de Joly. Il est protégé monument historique, soubassement compris (inscrit le 31 décembre 2015, puis classé le 20 avril 2017), sur le rocher d'Ar-Men à l'extrémité ouest de la chaussée de Sein."
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (essentiel : dates d'inscription et de classement ; chantier : juin 1867 - août 1881, plans de Georges de Joly). Sources : celles de la fiche.",
+    "score": 0
+  },
+  {
+    "id": "eq-phare-ar-men-les-quatre-premiers-gardiens",
+    "place": "phare-ar-men",
+    "type": "anecdote",
+    "title": "Les quatre premiers gardiens",
+    "item": {
+      "title": "Les quatre premiers gardiens",
+      "text": "Le 18 février 1881, le feu d'Ar-Men est allumé pour la première fois par les quatre premiers gardiens nommés : Jules Vénec, Germain Fouquet, Alain Menou et Michel Le Noret. La date est symbolique : presque un an jour pour jour après la mort du concepteur du phare, Léonce Reynaud, le 14 février 1880."
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section chantier) ; « La date est symbolique » non repris (c'est une interprétation). Sources : celles de la fiche.",
+    "score": 0
+  },
+  {
+    "id": "eq-phare-sein-un-bout-de-phare-a-lille",
+    "place": "phare-sein",
+    "type": "anecdote",
+    "title": "Un bout de phare à Lille",
+    "item": {
+      "title": "Un bout de phare à Lille",
+      "text": "La pierre offerte au général de Gaulle en 1946 sert aujourd'hui de socle à l'effigie du Général, sous les fenêtres de sa maison natale à Lille.",
+      "note": 6,
+      "theme": "insolite"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : réécrite et gardée (contexte de 1946 ajouté depuis le funFact, note 6 → 7, thème insolite → guerres). Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-phare-sein-une-tete-noire",
+    "place": "phare-sein",
+    "type": "anecdote",
+    "title": "Une tête noire",
+    "item": {
+      "title": "Une tête noire",
+      "text": "En 1876, la partie haute du premier phare est peinte en noir, sur 12 mètres de hauteur.",
+      "note": 3,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (L'essentiel, paragraphe sur le premier phare). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-phare-sein-le-premier-tout-en-granite",
+    "place": "phare-sein",
+    "type": "anecdote",
+    "title": "Le premier tout en granite",
+    "item": {
+      "title": "Le premier tout en granite",
+      "text": "Le phare de 1839, en granit rose, est le premier phare entièrement bâti en granite. Peint en blanc, sa partie haute est passée au noir en 1876.",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit en partie (granit rose, peint en blanc, haut passé au noir en 1876) ; l'affirmation « premier phare entièrement bâti en granite » n'est pas reprise faute de source précise (voir doutes). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-phare-sein-un-enclos-grand-comme-un-quartier",
+    "place": "phare-sein",
+    "type": "anecdote",
+    "title": "Un enclos grand comme un quartier",
+    "item": {
+      "title": "Un enclos grand comme un quartier",
+      "text": "Autour de la tour, l'enclos du phare couvre 8 375 m² : de vastes logements de gardiens, des ateliers, des locaux techniques et la centrale électrique de l'île.",
+      "note": 3,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (L'essentiel, paragraphe sur l'enclos et la centrale). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-phare-sein-l-eau-et-la-lumiere-de-l-ile",
+    "place": "phare-sein",
+    "type": "anecdote",
+    "title": "L'eau et la lumière de l'île",
+    "item": {
+      "title": "L'eau et la lumière de l'île",
+      "text": "Le phare n'éclaire pas que la mer : sa centrale électrique alimente l'île, et une station de désalinisation fournit l'eau douce aux habitants.",
+      "note": 4,
+      "theme": "insolite"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « Le phare qui alimente l'île ». Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-phare-sein-un-nouveau-chapitre",
+    "place": "phare-sein",
+    "type": "anecdote",
+    "title": "Un nouveau chapitre",
+    "item": {
+      "title": "Un nouveau chapitre",
+      "text": "Le phare a été confié au Conservatoire du littoral en 2020. Le projet prévoit un lieu de visite, des gîtes patrimoniaux et des logements pour les ouvriers de passage. On peut y grimper de juin à septembre : 249 marches pour une vue imprenable sur le raz de Sein.",
+      "note": 4,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (L'essentiel, dernier paragraphe) ; « vue imprenable » devient « la vue sur le raz de Sein ». Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-phare-sein-quatre-eclats-toutes-les-25-secondes",
+    "place": "phare-sein",
+    "type": "anecdote",
+    "title": "Quatre éclats toutes les 25 secondes",
+    "item": {
+      "title": "Quatre éclats toutes les 25 secondes",
+      "text": "Le feu blanc d'origine du phare actuel lance quatre éclats groupés toutes les 25 secondes, visibles à plus de 27 milles. Le phare est inscrit monument historique depuis le 31 décembre 2015, avec les façades et toitures de ses bâtiments annexes.",
+      "note": 2,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (L'essentiel, paragraphe sur le phare actuel ; l'inscription de 2015 y figurait déjà). Sources : celles de la fiche.",
+    "score": 2
+  },
+  {
+    "id": "eq-phare-sein-le-phare-de-goulenez",
+    "place": "phare-sein",
+    "type": "anecdote",
+    "title": "Le phare de Goulenez",
+    "item": {
+      "title": "Le phare de Goulenez",
+      "text": "Pour le Conservatoire du littoral, le grand phare est le phare de Goulenez, à la pointe ouest de l'île. Le site qu'il gère autour couvre 25 hectares.",
+      "note": 3,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (L'essentiel, 1er et dernier paragraphes). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-phare-sein-des-facades-refaites-avec-france-relance",
+    "place": "phare-sein",
+    "type": "anecdote",
+    "title": "Des façades refaites avec France Relance",
+    "item": {
+      "title": "Des façades refaites avec France Relance",
+      "text": "Dans le cadre du plan France Relance, les façades du phare et des bâtiments voisins ont été réhabilitées. La partie gîte patrimonial du projet est estimée à 600 000 euros.",
+      "note": 2,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (L'essentiel, dernier paragraphe). Sources : celles de la fiche.",
+    "score": 2
+  },
+  {
+    "id": "eq-phare-sein-des-homards-au-pied-du-phare",
+    "place": "phare-sein",
+    "type": "anecdote",
+    "title": "Des homards au pied du phare",
+    "item": {
+      "title": "Des homards au pied du phare",
+      "text": "En 1976, la coopérative de l'île construit une écloserie à homards près du grand phare. Le site laisse de la place pour s'agrandir. Elle fonctionne de 1978 à 1986, sans atteindre ses objectifs : l'eau est trop froide.",
+      "note": 6,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : réécrite et gardée (chiffres de l'écloserie repris de la fiche île de Sein, même source Archives du Finistère ; note 6 → 7). Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-phare-sein-un-phare-reclame-des-1814",
+    "place": "phare-sein",
+    "type": "anecdote",
+    "title": "Un phare réclamé dès 1814",
+    "item": {
+      "title": "Un phare réclamé dès 1814",
+      "text": "En novembre 1814, le député Delattre demande un phare sur l'île de Sein. Un mois plus tard, le directeur général des Ponts et Chaussées appuie la demande : autour de « l'île des Saints », des roches s'avancent loin en mer et causent de fréquents naufrages. Les troubles politiques arrêtent les études. Le programme de 1825 prévoit un phare de deuxième ordre, puis les études de 1831 réclament un feu de premier ordre. L'adjudication est accordée en 1836 à un entrepreneur de Morlaix, Michel Piquemard.",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (L'essentiel, 2e paragraphe, nouveau). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-phare-tevennec-15-ans-de-service-le-record-du-phare",
+    "place": "phare-tevennec",
+    "type": "anecdote",
+    "title": "15 ans de service : le record du phare",
+    "item": {
+      "title": "15 ans de service : le record du phare",
+      "text": "Alors que la plupart des gardiens ne restaient que quelques mois, Corentin Coquet a tenu quinze ans à Tévennec, de 1881 à 1896 : le record absolu du phare. Viennent ensuite les Quéméré, cinq ans, de 1900 à 1905, avec leur vache venue de Sein.",
+      "note": 8,
+      "theme": "personnages"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « 23 gardiens, un seul record » (les Quéméré et leur vache restent dans le récit, le funFact et l'anecdote « Cinq ans sur une terrasse de quatre mètres »). Sources : celles de la fiche.",
+    "score": 8
+  },
+  {
+    "id": "eq-phare-tevennec-une-succession-jamais-vue",
+    "place": "phare-tevennec",
+    "type": "anecdote",
+    "title": "Une succession jamais vue",
+    "item": {
+      "title": "Une succession jamais vue",
+      "text": "Tévennec devait être servi par un seul gardien. En trente-cinq ans, dix-neuf gardiens et quatre gardiennes y sont pourtant nommés, sans compter les auxiliaires et les remplaçants. Selon les auteurs, aucun phare de quatrième ordre en France n'avait connu une telle succession depuis la création du service des Phares.",
+      "note": 7,
+      "theme": "personnages"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « 23 gardiens, un seul record ». Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-phare-tevennec-une-maison-de-vacances-en-plein-raz",
+    "place": "phare-tevennec",
+    "type": "anecdote",
+    "title": "Une maison de vacances en plein raz",
+    "item": {
+      "title": "Une maison de vacances en plein raz",
+      "text": "La maison accolée à la tour s'inspire des villas de bord de mer, un modèle bien peu adapté à un rocher aussi exposé. Pour la DRAC, cette « erreur d'appréciation » de l'administration centrale a fait de Tévennec l'un des phares les plus difficiles à vivre de Bretagne.",
+      "note": 7,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « Une villa de bord de mer en plein raz ». Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-phare-tevennec-deux-ou-trois-fois-a-terre-par-an",
+    "place": "phare-tevennec",
+    "type": "anecdote",
+    "title": "Deux ou trois fois à terre par an",
+    "item": {
+      "title": "Deux ou trois fois à terre par an",
+      "text": "Léonce Reynaud, directeur des Phares, croyait l'îlot facile d'accès et agréable à vivre. Il y fait bâtir en 1869 une maison-phare de sa conception. Son gardien permanent n'a le droit de revenir à terre que deux ou trois fois par an.",
+      "note": 8,
+      "theme": "personnages"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « Une villa de bord de mer en plein raz ». Sources : celles de la fiche.",
+    "score": 8
+  },
+  {
+    "id": "eq-phare-tevennec-sans-inauguration",
+    "place": "phare-tevennec",
+    "type": "anecdote",
+    "title": "Sans inauguration",
+    "item": {
+      "title": "Sans inauguration",
+      "text": "Pas de ministre ni de discours : un simple avis aux navigateurs annonce que le feu sera allumé le 15 mars 1875 à minuit. Un contraste saisissant avec les fêtes données pour d'autres phares.",
+      "note": 3,
+      "theme": "insolite"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, 4e paragraphe). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-phare-tevennec-mefie-toi-du-tevennec",
+    "place": "phare-tevennec",
+    "type": "anecdote",
+    "title": "« Méfie-toi du Tévennec »",
+    "item": {
+      "title": "« Méfie-toi du Tévennec »",
+      "text": "Le vieil adage sénan rappelle que le plateau rocheux caché sous le rocher barre la sortie nord du raz : tout navire en panne, pris par le courant de flot, y était inévitablement porté.",
+      "note": 5,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, 2e paragraphe). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-phare-tevennec-le-cri-du-rocher-explique",
+    "place": "phare-tevennec",
+    "type": "anecdote",
+    "title": "Le cri du rocher expliqué",
+    "item": {
+      "title": "Le cri du rocher expliqué",
+      "text": "À la fin des années 1980, deux plongeurs avancent une explication aux bruits inquiétants entendus sur l'îlot : la mer s'engouffrerait dans un tunnel sous-marin d'une vingtaine de mètres qui traverse le rocher de part en part.",
+      "note": 3,
+      "theme": "insolite"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section légende, 3e paragraphe). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-phare-tevennec-5-5-watts-pour-le-raz",
+    "place": "phare-tevennec",
+    "type": "anecdote",
+    "title": "5,5 watts pour le raz",
+    "item": {
+      "title": "5,5 watts pour le raz",
+      "text": "Le phare fonctionne aujourd'hui grâce à un générateur solaire, installé en 1994, et à une lampe LED de 5,5 watts. Elle porte pourtant à 9,5 milles dans le secteur blanc.",
+      "note": 6,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, 5e paragraphe). Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-phare-tevennec-un-chantier-de-sauvetage",
+    "place": "phare-tevennec",
+    "type": "anecdote",
+    "title": "Un chantier de sauvetage",
+    "item": {
+      "title": "Un chantier de sauvetage",
+      "text": "En 2022, la DIRM est lauréate du FIM, un fonds pour les monuments historiques, pour restaurer le phare. Les travaux, élaborés avec la DRAC, ont commencé en 2023 et s'étalent sur plusieurs années.",
+      "note": 3,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, 6e paragraphe). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-phare-tevennec-bati-avec-son-propre-rocher",
+    "place": "phare-tevennec",
+    "type": "anecdote",
+    "title": "Bâti avec son propre rocher",
+    "item": {
+      "title": "Bâti avec son propre rocher",
+      "text": "La tour carrée, de 11 mètres de haut et 2,40 mètres de côté, a été construite en grande partie avec des pierres extraites de l'îlot lui-même.",
+      "note": 6,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, 3e paragraphe). Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-phare-tevennec-les-ouvriers-d-ar-men-en-renfort",
+    "place": "phare-tevennec",
+    "type": "anecdote",
+    "title": "Les ouvriers d'Ar-Men en renfort",
+    "item": {
+      "title": "Les ouvriers d'Ar-Men en renfort",
+      "text": "Les chantiers de Tévennec, commencé en 1869, puis de la Vieille servaient aussi à occuper les équipes d'Ar-Men quand le mauvais temps les empêchait de travailler sur leur rocher.",
+      "note": 6,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, 4e paragraphe). Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-phare-tevennec-du-gaz-avant-l-automatisme",
+    "place": "phare-tevennec",
+    "type": "anecdote",
+    "title": "Du gaz avant l'automatisme",
+    "item": {
+      "title": "Du gaz avant l'automatisme",
+      "text": "Le feu passe au gaz le 10 novembre 1898, puis devient automatique le 7 février 1910. En 1939, un feu auxiliaire scintillant, blanc et rouge, est ajouté au sommet de la tourelle.",
+      "note": 3,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, 5e paragraphe). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-phare-tevennec-une-croix-de-pierre-puis-de-fer",
+    "place": "phare-tevennec",
+    "type": "anecdote",
+    "title": "Une croix de pierre, puis de fer",
+    "item": {
+      "title": "Une croix de pierre, puis de fer",
+      "text": "Selon les Archives du Finistère, la première croix dressée sur l'îlot était en pierre. Brisée par la tempête, elle a été remplacée par une croix de fer, « comme pour conjurer le site ». Depuis la mer, on monte au phare par un escalier taillé dans le rocher.",
+      "note": 4,
+      "theme": "croyances"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (croix : section légende, 2e paragraphe ; escalier : section essentiel, 3e paragraphe). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-phare-tevennec-dix-ans-pour-le-restaurer",
+    "place": "phare-tevennec",
+    "type": "anecdote",
+    "title": "Dix ans pour le restaurer",
+    "item": {
+      "title": "Dix ans pour le restaurer",
+      "text": "La Société nationale pour le patrimoine des phares et balises a signé avec l'État une convention qui l'autorise à occuper l'îlot pendant dix ans, à condition de restaurer le logement des gardiens. Selon les Archives du Finistère, le phare pourrait ensuite devenir une résidence d'artistes.",
+      "note": 3,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, 6e paragraphe). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-phare-tevennec-le-grand-stevennet",
+    "place": "phare-tevennec",
+    "type": "anecdote",
+    "title": "Le Grand Stevennet",
+    "item": {
+      "title": "Le Grand Stevennet",
+      "text": "Sur les cartes du XVIIIe siècle, le rocher s'appelle « le Grand Stevennet ». Le nom « Le Tévennec » apparaît au XIXe siècle sur les cartes de Beautemps-Beaupré.",
+      "note": 5,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, 1er paragraphe). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-phare-tevennec-un-cargo-de-charbon",
+    "place": "phare-tevennec",
+    "type": "anecdote",
+    "title": "Un cargo de charbon",
+    "item": {
+      "title": "Un cargo de charbon",
+      "text": "Le 11 juillet 1897, le vapeur Jules Chagot, chargé de charbon, coule entre la Vieille et Tévennec. L'équipage est sauvé. Des pièces de l'épave sont exposées au musée de l'île de Sein.",
+      "note": 5,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, 2e paragraphe). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-phare-tevennec-de-l-enfer-au-lieu-maudit",
+    "place": "phare-tevennec",
+    "type": "anecdote",
+    "title": "De « l'Enfer » au « lieu maudit »",
+    "item": {
+      "title": "De « l'Enfer » au « lieu maudit »",
+      "text": "Le rocher portait déjà le surnom d'« Enfer ». Avec le phare, l'imagination populaire le soupçonne d'abriter des fantômes, et il gagne un second surnom : « lieu maudit ».",
+      "note": 4,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section légende, 1er paragraphe). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-phare-vieille-1-000-francs-par-sauveteur",
+    "place": "phare-vieille",
+    "type": "anecdote",
+    "title": "1 000 francs par sauveteur",
+    "item": {
+      "title": "1 000 francs par sauveteur",
+      "text": "Les six sauveteurs de 1926 reçoivent chacun 1 000 francs du gouvernement d'Aristide Briand, et trois d'entre eux la médaille de la Société centrale de sauvetage des naufragés.",
+      "note": 5,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, 5e paragraphe). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-phare-vieille-le-mat-arrache",
+    "place": "phare-vieille",
+    "type": "anecdote",
+    "title": "Le mât arraché",
+    "item": {
+      "title": "Le mât arraché",
+      "text": "Le 10 mars 2008, une violente tempête arrache le mât de charge qui servait à hisser hommes et vivres. Il n'a jamais été remplacé.",
+      "note": 4,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, 6e paragraphe). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-phare-vieille-une-lanterne-en-helicoptere",
+    "place": "phare-vieille",
+    "type": "anecdote",
+    "title": "Une lanterne en hélicoptère",
+    "item": {
+      "title": "Une lanterne en hélicoptère",
+      "text": "À l'été 2019, la lanterne posée en 1886, qui prenait l'eau, a été enlevée par hélicoptère pour être restaurée à Brest.",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, 6e paragraphe). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-phare-vieille-un-chantier-juge-presque-impossible",
+    "place": "phare-vieille",
+    "type": "anecdote",
+    "title": "Un chantier jugé presque impossible",
+    "item": {
+      "title": "Un chantier jugé presque impossible",
+      "text": "Dès 1861, la Commission des phares réclame un feu sur la Vieille. En 1872, le directeur du service des phares envisage carrément l'abandon du projet, tant l'accostage est difficile, et l'on préfère se concentrer sur Ar-Men. Un crédit de 100 000 francs n'est voté qu'en avril 1882.",
+      "note": 3,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section chantier, paragraphes 1 et 2). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-phare-vieille-eteint-pendant-la-guerre",
+    "place": "phare-vieille",
+    "type": "anecdote",
+    "title": "Éteint pendant la guerre",
+    "item": {
+      "title": "Éteint pendant la guerre",
+      "text": "Le 21 janvier 1944, le feu de la Vieille est évacué. Il ne se rallume que le 1er juin 1945.",
+      "note": 4,
+      "theme": "guerres"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, 6e paragraphe). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-phare-vieille-une-voix-dans-la-brume",
+    "place": "phare-vieille",
+    "type": "anecdote",
+    "title": "Une voix dans la brume",
+    "item": {
+      "title": "Une voix dans la brume",
+      "text": "Depuis le 15 novembre 1913, le phare a aussi une voix : un signal de brume. Son vibrateur émet deux sons puis un, toutes les soixante secondes.",
+      "note": 4,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section architecture, 3e paragraphe). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-phare-vieille-le-cousin-des-triagoz",
+    "place": "phare-vieille",
+    "type": "anecdote",
+    "title": "Le cousin des Triagoz",
+    "item": {
+      "title": "Le cousin des Triagoz",
+      "text": "Après deux ans d'études, on retient pour la Vieille une tour inspirée de celle des Triagoz, dans les Côtes-d'Armor. Trois ingénieurs se succèdent sur le chantier, mené de 1882 à 1887 : Victor Fenoux, Armand Considère et Armand Miniac.",
+      "note": 3,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section chantier, 2e paragraphe). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-phare-vieille-une-grue-pour-la-releve",
+    "place": "phare-vieille",
+    "type": "anecdote",
+    "title": "Une grue pour la relève",
+    "item": {
+      "title": "Une grue pour la relève",
+      "text": "En 1926, une grue « Temperley » change la vie des gardiens : jusque-là, la relève se faisait en accostant directement sur le rocher.",
+      "note": 5,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, 4e paragraphe). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-phare-vieille-branche-sur-l-ile-de-sein",
+    "place": "phare-vieille",
+    "type": "anecdote",
+    "title": "Branché sur l'île de Sein",
+    "item": {
+      "title": "Branché sur l'île de Sein",
+      "text": "En 1992, le phare est relié électriquement à l'île de Sein, trois ans avant son automatisation. Son signal, trois occultations blanc, rouge et vert toutes les 12 secondes, date de 1939 : il porte à 17 milles en blanc et 13 milles en rouge et vert.",
+      "note": 3,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (1992 : section essentiel, 6e paragraphe ; signal : section architecture, 3e paragraphe). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-phare-vieille-monument-historique",
+    "place": "phare-vieille",
+    "type": "anecdote",
+    "title": "Monument historique",
+    "item": {
+      "title": "Monument historique",
+      "text": "Le phare de la Vieille est inscrit monument historique depuis le 31 décembre 2015, en totalité, soubassement compris.",
+      "note": 2,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, 2e paragraphe). Sources : celles de la fiche.",
+    "score": 2
+  },
+  {
+    "id": "eq-phare-vieille-l-ile-de-sein-base-arriere-du-chantier",
+    "place": "phare-vieille",
+    "type": "anecdote",
+    "title": "L'île de Sein, base arrière du chantier",
+    "item": {
+      "title": "L'île de Sein, base arrière du chantier",
+      "text": "Pendant les travaux, l'île de Sein sert de relais. Le conducteur des travaux y habite, les ouvriers y embarquent, et les pierres y sont stockées avant d'être portées jusqu'au rocher, puis hissées sur le chantier avec un mât de charge. Ar-Men, l'autre grand chantier du moment, est à quelque 18 kilomètres.",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section chantier, paragraphes 3 et 4). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-phare-vieille-une-pierre-de-sculpteur",
+    "place": "phare-vieille",
+    "type": "anecdote",
+    "title": "Une pierre de sculpteur",
+    "item": {
+      "title": "Une pierre de sculpteur",
+      "text": "Le kersanton des angles et des encadrements est une pierre de sculpteur, au grain fin et serré. Il vient des carrières du canton de Daoulas, dans l'arrondissement de Brest.",
+      "note": 4,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section architecture, 1er paragraphe). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-phare-vieille-la-releve-en-canot-de-peche",
+    "place": "phare-vieille",
+    "type": "anecdote",
+    "title": "La relève en canot de pêche",
+    "item": {
+      "title": "La relève en canot de pêche",
+      "text": "Jusque dans les années 1930, la relève des gardiens se fait depuis le port de Bestrée, à Plogoff. Ce sont de petits canots de pêcheurs qui tentent d'approcher le rocher. Des vedettes motorisées des Phares et Balises prennent ensuite le relais.",
+      "note": 5,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, 4e paragraphe). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-phare-vieille-isoles-par-la-tempete-de-1929",
+    "place": "phare-vieille",
+    "type": "anecdote",
+    "title": "Isolés par la tempête de 1929",
+    "item": {
+      "title": "Isolés par la tempête de 1929",
+      "text": "En décembre 1929, une tempête de plusieurs jours isole les gardiens de la Vieille. Le cargo danois Aclene fait naufrage près du Loch, entre la pointe du Raz et Plogoff. Selon le journal Le Matin, la côte est couverte d'épaves sur 10 km.",
+      "note": 5,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, 5e paragraphe). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-phare-vieille-au-petrole-jusqu-en-1995",
+    "place": "phare-vieille",
+    "type": "anecdote",
+    "title": "Au pétrole jusqu'en 1995",
+    "item": {
+      "title": "Au pétrole jusqu'en 1995",
+      "text": "Le feu brûle de l'huile minérale à partir de 1887, puis de la vapeur de pétrole à partir de 1898. Il fonctionne ainsi jusqu'au début de 1995. Les groupes électrogènes servent seulement à la vie des gardiens. Deux vedettes des Phares et Balises, la Blodwen et la Velléda, viennent les ravitailler.",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (feu : section architecture, 3e paragraphe ; vedettes : section essentiel, 4e paragraphe). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-phare-vieille-le-chantier-reporte-a-cause-d-ar-men",
+    "place": "phare-vieille",
+    "type": "anecdote",
+    "title": "Le chantier reporté à cause d'Ar-Men",
+    "item": {
+      "title": "Le chantier reporté à cause d'Ar-Men",
+      "text": "Le 14 janvier 1873, la commission des Phares confirme qu'il faut attendre : les difficultés de la Vieille sont exceptionnelles, et le chantier comparable d'Ar-Men est déjà en cours. Le projet n'est repris qu'après l'allumage d'Ar-Men, en février 1881.",
+      "note": 3,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section chantier, paragraphes 1 et 2). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-pointe-du-millier-beg-ar-milier-au-cap-depuis-mille-ans",
+    "place": "pointe-du-millier",
+    "type": "anecdote",
+    "title": "Beg ar Milier, au Cap depuis mille ans",
+    "item": {
+      "title": "Beg ar Milier, au Cap depuis mille ans",
+      "text": "En breton, la pointe s'appelle Beg ar Milier, beg voulant dire « pointe ». Et sa commune, Beuzec-Cap-Sizun, porte la mention du Cap depuis la première moitié du XIe siècle, sous la forme latine Capsidum : en breton, le Cap se dit Ar C'hab, du latin caput, « tête ». Sur la pointe, au sud-ouest du phare, un minuscule vallon encaissé dans la falaise s'appelle Ar San, « le conduit » ou « le ruisseau ».",
+      "note": 4,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 4 : intégrée en partie au récit (section essentiel : Beg ar Milier, beg « pointe »). Non repris : Capsidum (XIe siècle), Ar C'hab du latin caput, le vallon Ar San. Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-pointe-du-millier-le-bateau-de-pierre-de-saint-conogan",
+    "place": "pointe-du-millier",
+    "type": "anecdote",
+    "title": "Le bateau de pierre de saint Conogan",
+    "item": {
+      "title": "Le bateau de pierre de saint Conogan",
+      "text": "Sur la lande, à environ 500 mètres de la falaise, gît un énorme bloc de granit de huit mètres de long, 2,20 mètres de haut et trois de large, posé sur une pierre en travers. Il pèse une vingtaine de tonnes. La légende en a fait le vaisseau de pierre de saint Conogan. Pour l'archéologue Pierre-Roland Giot, ce serait plutôt un menhir couché… qui n'aurait jamais été dressé. Aucun panneau ne l'indique : il faut le chercher. Sa légende est inscrite à l'Inventaire du patrimoine culturel immatériel en France.",
+      "note": 3,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 3 (doublon du funFact et de la section légende) : intégrée au récit (section conogan, 1er et 5e paragraphes : 500 m, dimensions, pierre en travers, 20 t, aucun panneau, avis de Giot, inscription à l'Inventaire PCI). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-pointe-du-millier-sorti-des-broussailles",
+    "place": "pointe-du-millier",
+    "type": "anecdote",
+    "title": "Sorti des broussailles",
+    "item": {
+      "title": "Sorti des broussailles",
+      "text": "Après l'achat du site par le Conservatoire du littoral, à partir de 1984, le bateau de pierre, envahi par la végétation, a été dégagé dans les années 1990. Il fait depuis partie d'un circuit de randonnée, « le sentier des Korrigans », avec le moulin et le phare.",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 5 : intégrée au récit (section essentiel : achat par le Conservatoire à partir de 1984 ; section conogan : dégagé dans les années 1990, sentier des Korrigans). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-pointe-du-millier-des-meules-venues-d-ailleurs",
+    "place": "pointe-du-millier",
+    "type": "anecdote",
+    "title": "Des meules venues d'ailleurs",
+    "item": {
+      "title": "Des meules venues d'ailleurs",
+      "text": "Les meules du moulin de Kériolet ne sont pas d'origine : elles ont été récupérées au moulin de Lochrist.",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 5 : intégrée au récit (section moulin). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-pointe-du-millier-un-bois-abattu-pour-rendre-la-lande",
+    "place": "pointe-du-millier",
+    "type": "anecdote",
+    "title": "Un bois abattu pour rendre la lande",
+    "item": {
+      "title": "Un bois abattu pour rendre la lande",
+      "text": "En octobre 2020, un bois de cyprès vieillissants a été abattu au-dessus du vallon de Kériolet. Les arbres menaçaient les promeneurs et avaient obligé à dévier le GR34 en 2018. La coupe doit permettre aux landes sèches atlantiques, un milieu d'intérêt européen, de reprendre leur place.",
+      "note": 3,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 3 sous le seuil, non intégrée (récit déjà long). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-pointe-du-millier-une-fougere-tropicale",
+    "place": "pointe-du-millier",
+    "type": "anecdote",
+    "title": "Une fougère tropicale",
+    "item": {
+      "title": "Une fougère tropicale",
+      "text": "À la limite des hautes mers, dans les fissures de la falaise, pousse la doradille marine, une fougère à l'écologie tropicale. Plus haut, perce-pierre et cochléaire résistent aux embruns grâce à leurs tissus épais.",
+      "note": 5,
+      "theme": "insolite"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 5 sous le seuil, non intégrée (récit déjà long). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-pointe-du-millier-phoques-et-dauphins-en-face",
+    "place": "pointe-du-millier",
+    "type": "anecdote",
+    "title": "Phoques et dauphins en face",
+    "item": {
+      "title": "Phoques et dauphins en face",
+      "text": "Depuis les pointes du nord du Cap Sizun, on peut observer les mammifères marins de la baie de Douarnenez : phoque gris, dauphin commun, grand dauphin, dauphin de Risso, marsouin ou globicéphale.",
+      "note": 3,
+      "theme": "insolite"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 3 : intégrée au récit (section reserve, 3e paragraphe). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-pointe-du-millier-63-hectares-proteges",
+    "place": "pointe-du-millier",
+    "type": "anecdote",
+    "title": "63 hectares protégés",
+    "item": {
+      "title": "63 hectares protégés",
+      "text": "Le Conservatoire du littoral protège 63,59 hectares à la pointe du Millier. Les pointes du nord du Cap Sizun ont servi de refuges aux hommes à l'âge du fer.",
+      "note": 3,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 3 : 63,59 hectares intégrés au récit (section essentiel) ; « refuges de l'âge du fer » repris dans la nouvelle anecdote « Le vieux château de Beuzec ». Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-pointe-du-millier-un-phare-reclame-par-les-pecheurs",
+    "place": "pointe-du-millier",
+    "type": "anecdote",
+    "title": "Un phare réclamé par les pêcheurs",
+    "item": {
+      "title": "Un phare réclamé par les pêcheurs",
+      "text": "Dans les années 1870, les pêcheurs de Douarnenez n'avaient aucun moyen d'éviter, de nuit, les écueils du Bouc et de la Basse Vieille en rentrant au port. Ils voulaient un feu sur le cap de la Chèvre ; la commission nautique réunie en 1876 préfère la côte sud de la baie, et choisit la pointe du Millier plutôt que celle de Luguenez.",
+      "note": 6,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 6 mais fait de contexte : intégrée au récit (section phare, 1er paragraphe), texte repris en entier. Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-pointe-du-millier-bag-sant-konogan",
+    "place": "pointe-du-millier",
+    "type": "anecdote",
+    "title": "Bag Sant Konogan",
+    "item": {
+      "title": "Bag Sant Konogan",
+      "text": "En breton, le bateau de pierre s'appelle Bag Sant Konogan, « la barque de saint Conogan ». L'Office public de la langue bretonne le décrit comme une pierre couchée qui a l'aspect d'une coque de bateau : pour les spécialistes, un menhir abandonné.",
+      "note": 3,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 3 : nom breton intégré au récit (section conogan, 1er paragraphe). Non repris : la description de l'Office public de la langue bretonne (pierre couchée à l'aspect de coque, « un menhir abandonné » ; l'avis de Giot, menhir jamais dressé, est dans le récit). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-pointe-du-millier-le-moulin-de-la-cote",
+    "place": "pointe-du-millier",
+    "type": "anecdote",
+    "title": "Le moulin de la côte",
+    "item": {
+      "title": "Le moulin de la côte",
+      "text": "En breton, le moulin de Kériolet se dit Meilh Gerioled : meilh est la forme cornouaillaise de milin, « moulin ». Selon des habitants interrogés par l'Office public de la langue bretonne, il y avait deux moulins à cet endroit, aussi appelé Meilh an Aod, « le moulin de la côte ». Kerioled pourrait venir d'un vieux nom breton, Riuuoret, formé sur uuored, « secours », comme le suggère la forme Keryoret de 1617.",
+      "note": 5,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 5 sous le seuil, non intégrée (Meilh Gerioled, Meilh an Aod, deux moulins, étymologie Riuuoret / Keryoret 1617). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-pointe-du-millier-95-ares-de-lande",
+    "place": "pointe-du-millier",
+    "type": "anecdote",
+    "title": "95 ares de lande",
+    "item": {
+      "title": "95 ares de lande",
+      "text": "Pour bâtir le phare, l'État achète 95 ares de lande à la ferme voisine de Kériolet. Le chantier est confié à Eugène Guillerm (ou Guillerme), entrepreneur à Pont-l'Abbé, qui l'accepte le 2 août 1879. La réception définitive des travaux a lieu le 5 avril 1882.",
+      "note": 3,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 3 : seule la date d'adjudication (2 août 1879) est dans le récit (section phare). Non repris : 95 ares achetés à la ferme de Kériolet, Eugène Guillerm (ou Guillerme) de Pont-l'Abbé, réception le 5 avril 1882. Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-pointe-du-millier-une-citerne-et-une-etable",
+    "place": "pointe-du-millier",
+    "type": "anecdote",
+    "title": "Une citerne et une étable",
+    "item": {
+      "title": "Une citerne et une étable",
+      "text": "Au pignon ouest, une citerne voûtée de 10 mètres cubes recueillait l'eau. Contre l'autre pignon s'adossait un petit bâtiment qui servait de lieux d'aisance et d'étable. Le garde-corps de la plate-forme du feu porte la date de 1880, et le toit de zinc de la lanterne une girouette à double flèche.",
+      "note": 4,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 4 sous le seuil, non intégrée. Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-pointe-du-millier-la-fete-de-la-mer",
+    "place": "pointe-du-millier",
+    "type": "anecdote",
+    "title": "La fête de la mer",
+    "item": {
+      "title": "La fête de la mer",
+      "text": "Chaque été, en août, Pors-Lanvers organise la fête de la mer : sorties en mer avec la SNSM, poisson fumé, fabrication de casiers, chants de marins et randonnées sur le GR 34.",
+      "note": 3,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 3 sous le seuil, non intégrée (information pratique, pourrait aller dans practical). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-pointe-du-raz-l-enfer-de-plogoff",
+    "place": "pointe-du-raz",
+    "type": "anecdote",
+    "title": "L'Enfer de Plogoff",
+    "item": {
+      "title": "L'Enfer de Plogoff",
+      "text": "Sous la pointe, la mer a creusé le Trou de l'Enfer, un gouffre où elle s'engouffre de trois côtés. Un tunnel d'une soixantaine de mètres traverse même la pointe d'est en ouest. La tradition voulait que le flot y dépose les noyés. Surtout, n'y descendez jamais : l'accès est extrêmement dangereux.",
+      "note": 6,
+      "theme": "insolite"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, 5e paragraphe). Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-pointe-du-raz-la-baie-des-trepasses-ou-de-la-source",
+    "place": "pointe-du-raz",
+    "type": "anecdote",
+    "title": "La baie des Trépassés… ou de la source ?",
+    "item": {
+      "title": "La baie des Trépassés… ou de la source ?",
+      "text": "Juste au nord, la baie des Trépassés devrait son nom aux corps de naufragés que les courants rejetaient sur la plage, ou aux druides morts qui y embarquaient pour l'île de Sein. L'explication la plus sérieuse, appuyée par le cadastre ancien, serait une erreur de traduction : Bae an Avon, « la baie de la source », serait devenue Bae an Anaon, « la baie des âmes ».",
+      "note": 7,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : doublon : le sujet est raconté en détail dans la fiche baie des Trépassés (section « Le nom ») ; battue par des candidates notées 8, la baie reste citée deux fois dans le récit. Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-pointe-du-raz-de-la-pointe-du-raz-a-venise",
+    "place": "pointe-du-raz",
+    "type": "anecdote",
+    "title": "De la pointe du Raz à Venise",
+    "item": {
+      "title": "De la pointe du Raz à Venise",
+      "text": "Le sentier européen de grande randonnée E5 part d'ici et rejoint Venise, 3 050 kilomètres plus loin. Moins ambitieux, le GR34, le sentier des douaniers, passe lui aussi par la pointe.",
+      "note": 5,
+      "theme": "insolite"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 5 sous le seuil ; le fait E5 reste dans « Ce qui le rend unique » (records) et le GR34 dans la rubrique pratique « À pied ». Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-pointe-du-raz-deux-millions-de-pieds",
+    "place": "pointe-du-raz",
+    "type": "anecdote",
+    "title": "Deux millions de pieds",
+    "item": {
+      "title": "Deux millions de pieds",
+      "text": "En 1994, la télévision constate que, passé le sémaphore, la lande n'existe plus, piétinée par deux millions de pieds chaque année. Pour la faire revenir, on a canalisé les visiteurs, semé des landes pilées et transplanté des mottes de végétation.",
+      "note": 4,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section label, 3e et 4e paragraphes). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-pointe-du-raz-au-bout-de-45-ans",
+    "place": "pointe-du-raz",
+    "type": "anecdote",
+    "title": "« Au bout de 45 ans »",
+    "item": {
+      "title": "« Au bout de 45 ans »",
+      "text": "Quand la pointe est réhabilitée, commerces et hôtels doivent partir. « Au bout de 45 ans, croyez-moi que j'éprouve beaucoup beaucoup de tristesse », confie Marie Le Coz à la télévision. L'opération est annoncée à 40 millions de francs en 1994 ; elle en coûtera finalement près de 70, selon Serge Duigou et Jean-Michel Le Boulanger.",
+      "note": 6,
+      "theme": "personnages"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section label, 4e paragraphe, avec le coût tranché 40 → 70 millions). Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-pointe-du-raz-une-veille-jour-et-nuit",
+    "place": "pointe-du-raz",
+    "type": "anecdote",
+    "title": "Une veille jour et nuit",
+    "item": {
+      "title": "Une veille jour et nuit",
+      "text": "En 2023, le sémaphore reçoit une nouvelle chambre de veille aux larges baies vitrées. Avec Saint-Mathieu et Penmarc'h, il fait partie des 36 sémaphores français de première catégorie, qui surveillent en permanence, à vue et à la radio, la chaussée de Sein et les baies de Douarnenez et d'Audierne.",
+      "note": 4,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit en partie (section essentiel, 4e paragraphe : première catégorie, zones surveillées) ; non repris : la chambre de veille de 2023 et la comparaison avec Saint-Mathieu et Penmarc'h. Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-pointe-du-raz-un-nom-venu-des-vikings",
+    "place": "pointe-du-raz",
+    "type": "anecdote",
+    "title": "Un nom venu des Vikings",
+    "item": {
+      "title": "Un nom venu des Vikings",
+      "text": "En breton, la pointe s'appelle Beg ar Raz : beg, « la pointe », et raz, « le courant rapide ». Mais le mot raz est lui-même un emprunt au français, issu du vieux norrois rás par le vieux normand : il est de la même famille que l'anglais race, « course »."
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 5 (non notée, doublon du récit) : intégrée au récit (section essentiel, 1er et 2e paragraphes : beg = « la pointe », emprunt au français, anglais race). Sources : celles de la fiche.",
+    "score": 0
+  },
+  {
+    "id": "eq-pointe-du-raz-la-centrale-qui-n-a-jamais-vu-le-jour",
+    "place": "pointe-du-raz",
+    "type": "anecdote",
+    "title": "La centrale qui n'a jamais vu le jour",
+    "item": {
+      "title": "La centrale qui n'a jamais vu le jour",
+      "text": "Dans une crique de la face sud, à un kilomètre de la pointe, une source, Feunteun aod, « la fontaine de la côte », servait autrefois à ravitailler en eau les navires, car la mer y est très profonde près du rivage. C'est justement cette profondeur qui fit choisir Plogoff par EDF pour une centrale nucléaire : un petit port devait y accueillir l'énorme chaudière. De 1976 à 1981, la mobilisation des habitants est massive : les 9, 10 et 11 juin 1976, ils dressent jour et nuit des barrages pour empêcher les sondages géologiques d'EDF à Feunteun-Aod. Pendant l'enquête d'utilité publique, du 31 janvier au 14 mars 1980, on bâtit des barricades et l'on se retrouve chaque jour à la « messe de 17 h » ; le 16 mars, 50 000 personnes convergent à la pointe du Raz pour « fêter » la fin de l'enquête. Après l'élection de François Mitterrand, Louis Le Pensec, nouveau ministre de la Mer, annonce fin mai 1981 l'abandon du projet, confirmé par le Conseil des ministres le 3 juin.",
+      "note": 8,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « La centrale qui n'a jamais vu le jour » (bergerie de 1979, Fontanao 1321, graffitis) ; la chronologie de la lutte passe en résumé dans le récit (section label, 2e paragraphe) et reste détaillée dans la frise ; non repris mot pour mot : les barricades de l'enquête et le nom de Louis Le Pensec (présents dans la frise pour la date). Sources : celles de la fiche.",
+    "score": 8
+  },
+  {
+    "id": "eq-pont-croix-le-seminaire-sauve-par-stephane-bern",
+    "place": "pont-croix",
+    "type": "anecdote",
+    "title": "Le séminaire sauvé par Stéphane Bern",
+    "item": {
+      "title": "Le séminaire sauvé par Stéphane Bern",
+      "text": "Le petit séminaire, installé au XIXe siècle dans l'ancien couvent des Ursulines, a été racheté par la commune en 2015. Soutenue par la Mission Patrimoine, sa rénovation, 1,7 million d'euros, s'est achevée en 2024 et a été inaugurée par Stéphane Bern. On y trouve désormais des logements, un cabinet médical et un centre musical et culturel.",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section ruelles, paragraphe sur le petit séminaire). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-pont-croix-une-date-cachee-derriere-la-chaire",
+    "place": "pont-croix",
+    "type": "anecdote",
+    "title": "Une date cachée derrière la chaire",
+    "item": {
+      "title": "Une date cachée derrière la chaire",
+      "text": "Derrière la chaire, une inscription en minuscules gothiques porte « …ANNO MCCII », l'an 1202 : un indice de l'ancienneté de l'église, que les historiens datent du XIIIe siècle.",
+      "note": 6,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section roscudon, 1er paragraphe). Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-pont-croix-le-donateur-dans-le-vitrail",
+    "place": "pont-croix",
+    "type": "anecdote",
+    "title": "Le donateur dans le vitrail",
+    "item": {
+      "title": "Le donateur dans le vitrail",
+      "text": "Vers 1290, Sinquin de Pont-Croix fit agrandir l'église. Une enquête de 1403 rapporte que son portrait, offrant l'édifice à la Vierge, figurait dans la grande verrière du chœur.",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 5 sous le seuil (essayée dans le récit, retirée pour ne pas l'allonger). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-pont-croix-un-port-pour-la-haute-mer",
+    "place": "pont-croix",
+    "type": "anecdote",
+    "title": "Un port pour la haute mer",
+    "item": {
+      "title": "Un port pour la haute mer",
+      "text": "Aux grandes marées, les bateaux remontaient le Goyen jusqu'à Pont-Croix. Du XIVe au XIXe siècle, ce port à l'abri des tempêtes faisait vivre le commerce de la cité.",
+      "note": 3,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section ruelles, 2e paragraphe). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-pont-croix-porzh-al-listri-le-port-des-navires",
+    "place": "pont-croix",
+    "type": "anecdote",
+    "title": "Porzh al Listri, le port des navires",
+    "item": {
+      "title": "Porzh al Listri, le port des navires",
+      "text": "Le premier débarcadère du port de Pont-Croix était l'anse de Porzh al Listri, entre le pont de Keridreuff et les quais de Pennanguer. En breton, porzh veut dire « port » ou « anse », et al listri « les navires, les vaisseaux » : le nom est attesté dès le XVe siècle, sous la forme Porz an listri. Les navires marchands, qui commerçaient par exemple avec l'Espagne, y remontaient l'estuaire et y déchargeaient à marée basse, car c'était un port d'échouage. Le long de la rive droite, d'anciens « magasins », greniers, celliers et entrepôts, en gardent la trace.",
+      "note": 6,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée en partie au récit (section ruelles, 2e paragraphe : nom, sens, port d'échouage, commerce avec l'Espagne, entrepôts de la rive droite) ; restent ici l'emplacement exact (entre le pont de Keridreuff et les quais de Pennanguer) et la forme ancienne Porz an listri. Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-pont-croix-ar-pont-tout-simplement",
+    "place": "pont-croix",
+    "type": "anecdote",
+    "title": "Ar Pont, tout simplement",
+    "item": {
+      "title": "Ar Pont, tout simplement",
+      "text": "En breton, la ville s'appelle Pontekroaz, mais les bretonnants disent aussi simplement Ar Pont, « le pont ». Les formes anciennes, Pontecrois en 1306 ou Pontem Crucis, « le pont de la Croix », en 1309, gardent le souvenir de la Sainte Croix : selon l'Office public de la langue bretonne, le site aurait été placé sous sa protection par les Templiers, qui avaient une aumônerie à Lochrist.",
+      "note": 4,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 4 sous le seuil. Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-pont-croix-roskudon-la-colline-du-ramier",
+    "place": "pont-croix",
+    "type": "anecdote",
+    "title": "Roskudon, la colline du ramier ?",
+    "item": {
+      "title": "Roskudon, la colline du ramier ?",
+      "text": "En breton, l'église s'appelle Iliz Itron-Varia Roskudon, « l'église Notre-Dame de Roscudon », un nom déjà écrit en 1540. Selon l'Office public de la langue bretonne, roz désigne la colline, le coteau où elle a été bâtie. Kudon veut dire « pigeon ramier », mais c'est aussi un nom de famille.",
+      "note": 4,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 4 sous le seuil. Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-pont-croix-pourquoi-les-rues-sont-cheres",
+    "place": "pont-croix",
+    "type": "anecdote",
+    "title": "Pourquoi les rues sont « Chères »",
+    "item": {
+      "title": "Pourquoi les rues sont « Chères »",
+      "text": "En breton, on dit Ru Cher Vihan et Ru Cher Vras, la petite et la grande rue Chère. Selon l'historien R. Gargadennec (1964), cité par l'Office public de la langue bretonne, elles menaient à l'ancien château. Leur nom viendrait de leur forte pente : « chère » aurait eu en vieux français le sens de « choir », tomber.",
+      "note": 6,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée en partie au récit (section ruelles, 1er paragraphe : origine du nom selon Gargadennec) ; restent ici les noms bretons Ru Cher Vihan / Ru Cher Vras et le lien avec l'ancien château. Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-pont-croix-la-plus-imposante-de-son-ecole",
+    "place": "pont-croix",
+    "type": "anecdote",
+    "title": "La plus imposante de son école",
+    "item": {
+      "title": "La plus imposante de son école",
+      "text": "En 1909, l'architecte Charles Chaussepied étudie l'« école de Pont-Croix », dont il suit les églises de Pont-l'Abbé à Châteaulin. Pour lui, l'intérieur de Notre-Dame-de-Roscudon en est « l'œuvre la plus imposante » : huit travées dans la nef, quatre dans le chœur. Rien de roman ne se voit plus à l'extérieur, et les quatre piliers de la croisée ont été renforcés pour porter le clocher.",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 5 sous le seuil (essayée dans le récit, retirée pour ne pas l'allonger). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-pont-croix-un-hopital-dans-le-seminaire",
+    "place": "pont-croix",
+    "type": "anecdote",
+    "title": "Un hôpital dans le séminaire",
+    "item": {
+      "title": "Un hôpital dans le séminaire",
+      "text": "Pendant la Première Guerre mondiale, le séminaire abrite l'hôpital complémentaire n° 37. Huit soldats venus d'ailleurs y meurent. Ils reposent dans le carré militaire du cimetière.",
+      "note": 5,
+      "theme": "guerres"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 5 sous le seuil. Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-pont-croix-l-incendie-de-2006",
+    "place": "pont-croix",
+    "type": "anecdote",
+    "title": "L'incendie de 2006",
+    "item": {
+      "title": "L'incendie de 2006",
+      "text": "Dans la nuit du 27 octobre 2006, un incendie ravage plus de la moitié des bâtiments de l'ancien petit séminaire.",
+      "note": 4,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section ruelles, paragraphe sur le petit séminaire). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-pont-croix-deux-avocats-guillotines",
+    "place": "pont-croix",
+    "type": "anecdote",
+    "title": "Deux avocats guillotinés",
+    "item": {
+      "title": "Deux avocats guillotinés",
+      "text": "Olivier Jean Morvan et Guillaume Herpeu, avocats de Pont-Croix et membres du directoire du département, sont accusés de fédéralisme. Ils sont guillotinés à Brest le 22 mai 1794.",
+      "note": 7,
+      "theme": "guerres"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : plafond de 15, plus faible que les gardées (à note égale, les anecdotes « sur place » passent devant). Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-pont-croix-ville-de-cinema",
+    "place": "pont-croix",
+    "type": "anecdote",
+    "title": "Ville de cinéma",
+    "item": {
+      "title": "Ville de cinéma",
+      "text": "Pont-Croix a servi de décor à La Merveilleuse Visite de Marcel Carné (1974), à Vos gueules, les mouettes ! de Robert Dhéry (1974) et au film allemand Frau Ella (2013).",
+      "note": 5,
+      "theme": "insolite"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 5 sous le seuil. Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-pont-croix-voter-jusqua-onze-heures-du-soir",
+    "place": "pont-croix",
+    "type": "anecdote",
+    "title": "Voter jusqu’à onze heures du soir",
+    "item": {
+      "title": "Voter jusqu’à onze heures du soir",
+      "text": "En février 1790, les citoyens de Pont-Croix élisent leur première municipalité. À onze heures du soir, un seul candidat a obtenu la majorité : comme la plupart des électeurs sont des ouvriers et des journaliers qui doivent travailler le lendemain, le second tour est renvoyé à plus tard.",
+      "note": 7,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « Voter la nuit, museler les cochons ». Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-pont-croix-des-cochons-museles",
+    "place": "pont-croix",
+    "type": "anecdote",
+    "title": "Des cochons muselés",
+    "item": {
+      "title": "Des cochons muselés",
+      "text": "Parmi les premiers arrêtés de la municipalité révolutionnaire : défense de laisser errer les bêtes, obligation de balayer devant sa porte, et ordre de museler les cochons et de leur mettre au cou un bâton d'un pied de chaque côté.",
+      "note": 7,
+      "theme": "insolite"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « Voter la nuit, museler les cochons ». Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-reserve-cap-sizun-un-fourgon-pour-accueil",
+    "place": "reserve-cap-sizun",
+    "type": "anecdote",
+    "title": "Un fourgon pour accueil",
+    "item": {
+      "title": "Un fourgon pour accueil",
+      "text": "Pendant des années, les visiteurs étaient accueillis dans un vieux fourgon garé à l'entrée. Il n'a été remplacé qu'en 2001 par un petit stand d'accueil, plus discret.",
+      "note": 4,
+      "theme": "insolite"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « De 350 à 42 000 visiteurs ». Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-reserve-cap-sizun-les-boulettes-du-prestige",
+    "place": "reserve-cap-sizun",
+    "type": "anecdote",
+    "title": "Les boulettes du Prestige",
+    "item": {
+      "title": "Les boulettes du Prestige",
+      "text": "Au printemps 2003, des boulettes de fioul échappées des cuves du pétrolier Prestige ont souillé les criques de la réserve, comme Porz Hir et Porz ar Wreg. Les oiseaux de mer, eux, ont réussi leur saison.",
+      "note": 5,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section oiseaux, 4e paragraphe). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-reserve-cap-sizun-de-350-a-42-000-visiteurs",
+    "place": "reserve-cap-sizun",
+    "type": "anecdote",
+    "title": "De 350 à 42 000 visiteurs",
+    "item": {
+      "title": "De 350 à 42 000 visiteurs",
+      "text": "350 visiteurs en 1959, 11 000 en 1966, 28 000 en 1969, puis 42 000 par an dans les années 1980. Depuis, la fréquentation a baissé, à 11 300 visiteurs en 2008, à mesure que les pingouins, vedettes du site, se raréfiaient.",
+      "note": 5,
+      "theme": "insolite"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : réécrite et fusionnée avec « Un fourgon pour accueil » sous le même titre (note 5 → 7). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-reserve-cap-sizun-90-de-mer",
+    "place": "reserve-cap-sizun",
+    "type": "anecdote",
+    "title": "90 % de mer",
+    "item": {
+      "title": "90 % de mer",
+      "text": "Avec sa partie marine, qui s'avance jusqu'à un mille nautique au large, la réserve couvre plus de 560 hectares, dont 90 % en mer. La partie terrestre, elle, compte une cinquantaine d'hectares.",
+      "note": 3,
+      "theme": "insolite"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, 3e paragraphe). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-reserve-cap-sizun-40-ans-de-moutons",
+    "place": "reserve-cap-sizun",
+    "type": "anecdote",
+    "title": "40 ans de moutons",
+    "item": {
+      "title": "40 ans de moutons",
+      "text": "En juin 2026, la réserve a fêté les 40 ans du pâturage par les moutons avec une grande « Fête de la lande et du mouton ».",
+      "note": 2,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section gestion, 2e paragraphe). Sources : celles de la fiche.",
+    "score": 2
+  },
+  {
+    "id": "eq-reserve-cap-sizun-pourquoi-cap-sizun",
+    "place": "reserve-cap-sizun",
+    "type": "anecdote",
+    "title": "Pourquoi « Cap Sizun » ?",
+    "item": {
+      "title": "Pourquoi « Cap Sizun » ?",
+      "text": "En breton, le Cap se dit Ar C'hab, du latin caput, « tête » : la mention figure déjà dans le nom de Cléden en 1314. Sizun, lui, viendrait de l'île de Sein, Enez-Sun en breton, dont il serait la forme pleine, même si son origine reste incertaine. Les gens du Cap sont les Kapiz, les « Capistes » : ur C'haper pour un homme, ur Gapenn pour une femme.",
+      "note": 5,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 5 sous le seuil (fait propre à tout le Cap Sizun plus qu'à la réserve : à proposer plutôt sur une fiche générale ou sur Cléden). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-reserve-cap-sizun-une-roche-de-456-millions-d-annees",
+    "place": "reserve-cap-sizun",
+    "type": "anecdote",
+    "title": "Une roche de 456 millions d'années",
+    "item": {
+      "title": "Une roche de 456 millions d'années",
+      "text": "De la pointe du Van à Douarnenez, toute la côte nord du Cap Sizun est taillée dans la trondhjémite de Douarnenez, une roche claire. Elle s'est formée il y a 456 millions d'années, à partir d'un magma refroidi à plusieurs kilomètres sous terre, avant que l'érosion ne la fasse affleurer. Très dure, elle donne les falaises où nichent les oiseaux.",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, 4e paragraphe). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-reserve-cap-sizun-deux-vallons-jusqu-a-la-mer",
+    "place": "reserve-cap-sizun",
+    "type": "anecdote",
+    "title": "Deux vallons jusqu'à la mer",
+    "item": {
+      "title": "Deux vallons jusqu'à la mer",
+      "text": "Côté plateau, la réserve est entaillée par deux vallons : l'un débouche à Porz Kanape, à l'est, l'autre à Porz Loëdec, à l'ouest. Le point le plus haut de la réserve est à 85 mètres.",
+      "note": 3,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, 4e paragraphe). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-reserve-cap-sizun-le-rocher-de-l-ecuelle",
+    "place": "reserve-cap-sizun",
+    "type": "anecdote",
+    "title": "Le rocher de l'Écuelle",
+    "item": {
+      "title": "Le rocher de l'Écuelle",
+      "text": "Sur la côte de Goulien, un rocher porte le nom de Carrec-ar-Skuel, « le rocher de l'Écuelle », à cause des cuvettes creusées à sa surface. En 1893, Le Carguet note que la plupart de ces creux sont dus à l'usure de la roche, mais il se demande si certains n'ont pas servi à écraser le grain.",
+      "note": 4,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 4 sous le seuil. Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-reserve-cap-sizun-venus-avec-saint-goulven",
+    "place": "reserve-cap-sizun",
+    "type": "anecdote",
+    "title": "Venus avec saint Goulven ?",
+    "item": {
+      "title": "Venus avec saint Goulven ?",
+      "text": "Selon une tradition locale notée par Le Carguet en 1899, les habitants de Goulien seraient arrivés en Armorique avec saint Goulven. Il en voyait des indices dans le nom de la paroisse, dans la cloche carrée du saint conservée à l'église et dans le village de Ker-Muden, qui rappellerait le nom du serviteur du saint. Cela reste une tradition.",
+      "note": 5,
+      "theme": "croyances"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « La cloche sur le front ». Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-reserve-cap-sizun-kastell-ar-roc-h",
+    "place": "reserve-cap-sizun",
+    "type": "anecdote",
+    "title": "Kastell ar Roc'h",
+    "item": {
+      "title": "Kastell ar Roc'h",
+      "text": "Kastell ar Roc'h, l'une des plus hautes falaises du Cap Sizun, est aussi un poste d'observation des oiseaux de mer. On y voit l'enceinte d'une fortification du haut Moyen Âge, avec les vestiges d'une tour.",
+      "note": 6,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : réécrite sous le même titre : la datation « haut Moyen Âge » n'est plus présentée comme sûre, l'hypothèse de Pelras (âge du fer) est citée à côté. Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-reserve-cap-sizun-dix-sept-barriques-de-vin",
+    "place": "reserve-cap-sizun",
+    "type": "anecdote",
+    "title": "Dix-sept barriques de vin",
+    "item": {
+      "title": "Dix-sept barriques de vin",
+      "text": "Début février 1904, une tempête fait échouer sur la côte de Goulien 17 barriques de vin, venues d'on ne sait où. La mer les brise bientôt contre les rochers.",
+      "note": 6,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « Ce que la tempête apporte ». Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-reserve-cap-sizun-les-ruisseaux-de-porz-kanape",
+    "place": "reserve-cap-sizun",
+    "type": "anecdote",
+    "title": "Les ruisseaux de Porz Kanape",
+    "item": {
+      "title": "Les ruisseaux de Porz Kanape",
+      "text": "Dans la crique de Porz Kanape se jettent deux petits ruisseaux, Kouar Kanape et Kouar Kermaden. En breton, kouar signifie « ruisseau ».",
+      "note": 3,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 3 sous le seuil. Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-reserve-cap-sizun-la-reserve-en-film",
+    "place": "reserve-cap-sizun",
+    "type": "anecdote",
+    "title": "La réserve en film",
+    "item": {
+      "title": "La réserve en film",
+      "text": "En 1995, Yvon Le Gars tourne un documentaire de 26 minutes sur la réserve : L'aventure d'une réserve : Goulien, Cap Sizun.",
+      "note": 3,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 3 sous le seuil. Sources : celles de la fiche.",
+    "score": 3
   }
 ];
