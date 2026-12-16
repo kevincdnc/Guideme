@@ -67,3 +67,12 @@
 - **Phase d'équilibrage** (après les derniers livres Cap Sizun et Pays bigouden) : quand le récit est court et les
   anecdotes nombreuses, réécrire un peu le récit pour y intégrer les anecdotes qui collent au propos (avant / après
   à faire valider). Ces fiches serviront de référence pour les sous-régions suivantes.
+
+## Studio et textes des fiches (règle validée)
+
+- **Les textes se posent ici, dans les fichiers des fiches** (`src/data/places/<id>.js`), pas dans le Studio. Le Studio sert
+  aux photos (`hero`, `photos`, `coverOrdered`) jusqu'à la relecture par les collectivités, une fois l'équilibrage de la zone fini.
+  Les corrections de texte venues du Studio n'arrivent qu'après cette relecture.
+- **Avant de modifier le texte d'une fiche**, lancer `npm run studio:check` (aussi lancé à chaque build). Si une fiche a des
+  textes publiés depuis le Studio (`sections`, anecdotes…), ils masquent le fichier : les fusionner d'abord dans la fiche sans
+  rien perdre, retirer la clé de `src/data/studioPublished.js`, et le dire à l'utilisateur.

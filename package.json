@@ -7,8 +7,9 @@
   "scripts": {
     "predev": "node scripts/build-places-index.mjs",
     "dev": "vite",
-    "prebuild": "node scripts/build-places-index.mjs && node scripts/check-design-system.mjs && eslint . && vitest run",
+    "prebuild": "node scripts/build-places-index.mjs && node scripts/check-studio-texts.mjs && node scripts/check-design-system.mjs && eslint . && vitest run",
     "ds:check": "node scripts/check-design-system.mjs",
+    "studio:check": "node scripts/check-studio-texts.mjs",
     "ds:baseline": "node scripts/check-design-system.mjs --update",
     "build": "vite build",
     "preview": "vite preview",
