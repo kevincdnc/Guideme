@@ -1,7 +1,7 @@
 // Garde-fou : signale les textes publiés depuis le Studio (src/data/studioPublished.js).
 // Ils remplacent en ligne le texte des fiches : avant de réécrire une fiche, il faut les fusionner
 // dans src/data/places/<id>.js puis retirer la clé, sinon le nouveau texte reste masqué.
-// Le Studio sert aux photos ; seules ces clés sont attendues.
+// Clés de photos : sans conflit avec la rédaction des textes.
 import studio from '../src/data/studioPublished.js';
 
 const PHOTOS = new Set(['hero', 'photos', 'coverOrdered']);
@@ -13,5 +13,5 @@ if (found.length) {
   console.warn('⚠ Textes publiés depuis le Studio (ils masquent le texte des fiches) :');
   found.forEach(([id, keys]) => console.warn(`  - ${id} : ${keys.join(', ')}`));
 } else {
-  console.log('studio:check : le Studio ne remplace que des photos.');
+  console.log('studio:check : aucun texte publié depuis le Studio en attente de fusion.');
 }

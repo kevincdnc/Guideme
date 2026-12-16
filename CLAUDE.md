@@ -70,9 +70,13 @@
 
 ## Studio et textes des fiches (règle validée)
 
-- **Les textes se posent ici, dans les fichiers des fiches** (`src/data/places/<id>.js`), pas dans le Studio. Le Studio sert
-  aux photos (`hero`, `photos`, `coverOrdered`) jusqu'à la relecture par les collectivités, une fois l'équilibrage de la zone fini.
-  Les corrections de texte venues du Studio n'arrivent qu'après cette relecture.
-- **Avant de modifier le texte d'une fiche**, lancer `npm run studio:check` (aussi lancé à chaque build). Si une fiche a des
-  textes publiés depuis le Studio (`sections`, anecdotes…), ils masquent le fichier : les fusionner d'abord dans la fiche sans
-  rien perdre, retirer la clé de `src/data/studioPublished.js`, et le dire à l'utilisateur.
+- **Deux façons de modifier une fiche** : ici, dans les fichiers (`src/data/places/<id>.js`), et dans le Studio, qui peut
+  tout éditer (textes, anecdotes : tri, ordre, suppression, coquilles ; photos). Ses publications vont dans
+  `src/data/studioPublished.js` et **remplacent** en ligne les champs du fichier de la fiche.
+- **Répartition actuelle** : la rédaction (récit, anecdotes, wording) se fait ici avec l'utilisateur ; dans le Studio, il trie
+  et ordonne les anecdotes, corrige des coquilles, gère les photos. Le travail de fond sur le wording attend le retour des
+  collectivités, après l'équilibrage de la zone.
+- **Jamais de conflit** : avant de modifier le texte d'une fiche, lancer `npm run studio:check` (aussi lancé à chaque build).
+  Si la fiche a des champs de texte publiés depuis le Studio, partir de cette version publiée (c'est la plus récente pour ce
+  que l'utilisateur a touché), y apporter les changements, l'écrire dans le fichier de la fiche sans rien perdre, puis retirer
+  la clé de `studioPublished.js`, et le dire à l'utilisateur. Ne jamais écraser un tri, un ordre ou une correction faite au Studio.
