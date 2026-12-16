@@ -12,6 +12,7 @@ import hpb2002 from './hpb-2002.json';
 import csz2014 from './csz-2014.json';
 import mps2003 from './mps-2003.json';
 import rds1893 from './rds-1893.json';
+import cap2005 from './cap-2005.json';
 
 export const DOCUMENTS = [
   {
@@ -262,9 +263,34 @@ export const DOCUMENTS = [
       ],
     },
   },
+  {
+    id: 'cap-2005',
+    type: 'Livre',
+    title: "Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein",
+    author: 'Serge Duigou et Jean-Michel Le Boulanger (avec Pierre-Jean Berrou, Annick Fleitour, Pierre Portais, Sylvie Blottière, Bruno Cariou, Paul Cornec, Noël Le Hénaff, Jean-Yves Monnat, Josick Peuziat, Jean-François Simon, Bernard Tanguy, Bernard Thomas)',
+    publisher: 'Éditions Palantines, coll. « Histoire et géographie contemporaine »',
+    year: 2005,
+    scanned: '2026-12-16',
+    status: 'Lu',
+    missing: "Pages 14 à 17 et deux des pages 94 à 97 (dossier « La maison rurale ») non photographiées ; quelques légendes en partie illisibles (p. 55, 177, 183, 195)",
+    iconography: "231 illustrations inventoriées (légendes seulement), toutes sous droits : crédits p. 238",
+    summary: "Histoire complète du Cap Sizun en dix chapitres : territoire et identité, préhistoire, Moyen Âge et prospérité maritime, XVIIe-XVIIIe siècles, XIXe siècle, essor touristique et artistes, île de Sein, drames du XXe siècle, lutte de Plogoff, invention de la pointe du Raz jusqu'au Grand Site.",
+    novelty: "Le livre le plus complet sur le Cap : 680 infos, dont 201 fortes ; 123 anecdotes proposées en réserve (île de Sein, Audierne, pointe du Raz, Pont-Croix surtout, mais aussi les phares), 27 reformulations et 25 points à vérifier. Rien n'est publié directement : la sélection se fera à l'équilibrage des fiches.",
+    rating: {
+      score: 4,
+      verdict: "La référence sur le Cap Sizun : sérieux, sourcé, riche en personnages et en faits datés ; il nourrit toutes les fiches du secteur.",
+      criteria: [
+        ['Faits neufs pour nos fiches', "581 infos nouvelles sur 680, dont 201 jugées fortes"],
+        ['Publié sur le site', "Rien pour l'instant : 179 propositions en réserve (123 anecdotes, 4 légendes, 27 reformulations, 25 « À vérifier »), à trier lors de l'équilibrage"],
+        ['Matière pour de nouvelles fiches', "Forte : Plogoff (la lutte contre la centrale), Confort-Meilars, Saint-Tugen, Primelin, Esquibien, Plouhinec, Beuzec, Lescoff"],
+        ['Fiabilité', "Très bonne : historiens reconnus, dates précises ; 30 écarts avec nos fiches, notés « À vérifier »"],
+        ['Images utilisables', "Aucune du livre (sous droits) ; les crédits indiquent où chercher les originaux (Le Droff, Roger-Viollet, collections Le Gall…)"],
+      ],
+    },
+  },
 ];
 
-export const DATA = { 'biet-2020': biet2020, 'ptp-2026': ptp2026, 'qda-2012': qda2012, 'dnz-2000': dnz2000, 'gou-2001': gou2001, 'hpb-2002': hpb2002, 'csz-2014': csz2014, 'mps-2003': mps2003, 'rds-1893': rds1893 };
+export const DATA = { 'biet-2020': biet2020, 'ptp-2026': ptp2026, 'qda-2012': qda2012, 'dnz-2000': dnz2000, 'gou-2001': gou2001, 'hpb-2002': hpb2002, 'csz-2014': csz2014, 'mps-2003': mps2003, 'rds-1893': rds1893, 'cap-2005': cap2005 };
 
 // Pays traditionnel d'une commune sans fiche (pour ranger les lieux à créer). Absent : « Autres pays ».
 export const COMMUNE_PAYS = {

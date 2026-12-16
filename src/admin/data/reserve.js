@@ -8220,5 +8220,3420 @@ export default [
     "title": "À vérifier : 941 000 ou 975 000 francs ?",
     "text": "La fiche dit que Kéréon a coûté 941 000 francs. La fiche du ministère de la Culture (DRAC Bretagne, « Phare de Kéréon ») donne un coût final de 975 000 francs, gonflé par la Grande Guerre, et en fait « le plus coûteux de tous les phares français ». Les deux chiffres viennent peut-être de comptes différents (avec ou sans aménagements intérieurs). À trancher avec les archives du service des Phares et Balises.",
     "origin": "Comparaison des coûts des phares (décembre 2026), à partir du livre Raz de Sein (Boulain, 1893)"
+  },
+  {
+    "id": "cap-audierne-roys-cap",
+    "place": "audierne",
+    "info": "cap-i0131",
+    "type": "anecdote",
+    "title": "Les « Roys du Cap »",
+    "item": {
+      "title": "Les « Roys du Cap »",
+      "text": "Seigneurs de Lézurec à Primelin depuis le XVe siècle, les Du Ménez se disaient fondateurs de l'église Saint-Rumon d'Audierne et plaidèrent sur ce point contre les évêques de Quimper jusqu'à la Révolution. Au début du XVIIe siècle, l'évêque, agacé, rapportait qu'on surnommait Alain du Ménez et son père les « Roys du Cap ».",
+      "note": 8,
+      "theme": "personnages"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 45"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 45 — grille 8/10",
+    "score": 8
+  },
+  {
+    "id": "cap-ile-de-sein-ruee-vers-dolmens",
+    "place": "ile-de-sein",
+    "info": "cap-i0080",
+    "type": "anecdote",
+    "title": "La ruée vers l'or des dolmens",
+    "item": {
+      "title": "La ruée vers l'or des dolmens",
+      "text": "En 1872, un premier archéologue vient fouiller les monuments mégalithiques de Sein. Après son départ, des habitants se mettent à creuser à leur tour, persuadés d'y trouver de l'or : ils brisent tout ce qu'ils fouillent.",
+      "note": 7,
+      "theme": "insolite"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 34"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 34 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-pont-croix-thermes-romains-kervenenec",
+    "place": "pont-croix",
+    "info": "cap-i0115",
+    "type": "anecdote",
+    "title": "Des thermes romains à Kervénenec",
+    "item": {
+      "title": "Des thermes romains à Kervénenec",
+      "text": "La villa gallo-romaine de Kervénenec, d'où vient la statuette « DIVA », était un vaste domaine : 30 mètres de façade, neuf salles et des thermes chauffés par hypocauste, avec une piscine froide. Sa mosaïque octogonale du IIe siècle, ornée d'une étoile à huit branches, a été reconstituée au Musée départemental breton de Quimper.",
+      "note": 7,
+      "theme": "patrimoine"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 39"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 39 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-audierne-petite-jeanne",
+    "place": "audierne",
+    "info": "cap-i0020",
+    "type": "anecdote",
+    "title": "La Petite Jeanne",
+    "item": {
+      "title": "La Petite Jeanne",
+      "text": "Une photo des années 1920 montre le sloup langoustier Petite Jeanne, patron Mathieu Le Lay, franchissant la barre d'Audierne pour remonter le chenal du Goyen, sous foc et trinquette. Quelques années plus tard, le 10 mai 1928, le bateau disparaît en mer.",
+      "note": 7,
+      "theme": "drames-mer"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 19"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 19 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-baie-des-trepasses-murs-ker",
+    "place": "baie-des-trepasses",
+    "info": "cap-i0121",
+    "type": "legend",
+    "title": "Les murs de Ker Ys",
+    "item": {
+      "title": "Les murs de Ker Ys",
+      "text": "À Cléden, près de la baie des Trépassés, la tradition donnait à des ruines le nom de « Moguer Ker Ys », les murs de la ville d'Ys (moguer, « muraille »). Il s'agissait en réalité de vestiges anciens, comme ceux de Sein, qui ont nourri l'idée d'une cité engloutie."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 39"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 39 — grille 6/10"
+  },
+  {
+    "id": "cap-baie-des-trepasses-poisson-sale-romains",
+    "place": "baie-des-trepasses",
+    "info": "cap-i0119",
+    "type": "anecdote",
+    "title": "Le poisson salé des Romains",
+    "item": {
+      "title": "Le poisson salé des Romains",
+      "text": "À l'époque gallo-romaine, on salait le poisson sur la côte du Cap dans des cuves enduites de béton rouge. On en voit encore dans la baie des Trépassés, comme à Beuzec, Goulien et Audierne.",
+      "note": 6,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 39"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 39 — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "cap-pointe-du-van-muraille-grecs",
+    "place": "pointe-du-van",
+    "info": "cap-i0112",
+    "type": "anecdote",
+    "title": "La muraille des Grecs",
+    "item": {
+      "title": "La muraille des Grecs",
+      "text": "La route de la pointe du Van suit une voie romaine venue de Quimper par Douarnenez. À Trouguer, à Cléden, un poste militaire carré de 120 mètres de côté, appelé Moguer Greghi, « la muraille des Grecs », tenait encore debout au début du XXe siècle. On y a trouvé des statuettes de bronze, une fibule d'or et des monnaies.",
+      "note": 7,
+      "theme": "patrimoine"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 38"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 38 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-ile-de-sein-sein-sizun-meme-nom",
+    "place": "ile-de-sein",
+    "info": "cap-i0043",
+    "type": "anecdote",
+    "title": "Sein et Sizun, un même nom",
+    "item": {
+      "title": "Sein et Sizun, un même nom",
+      "text": "Selon le toponymiste Bernard Tanguy, le nom antique Sena est devenu Sina, puis s'est mêlé au latin sinus. Il a donné Sein en français et Sizun en breton : l'île et le Cap portent ainsi le même nom.",
+      "note": 7,
+      "theme": "langue"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 25"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 25 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-pointe-du-raz-rempart-pointe",
+    "place": "pointe-du-raz",
+    "info": "cap-i0104",
+    "type": "anecdote",
+    "title": "Le rempart de la pointe",
+    "item": {
+      "title": "Le rempart de la pointe",
+      "text": "Un rempart de pierre sèche de 80 mètres barre la pointe du Raz. D'après les auteurs, il remonterait selon toute vraisemblance au Néolithique.",
+      "note": 6,
+      "theme": "patrimoine"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 37"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 37 — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "cap-pointe-du-raz-dieu-mars-bout-monde",
+    "place": "pointe-du-raz",
+    "info": "cap-i0117",
+    "type": "anecdote",
+    "title": "Le dieu Mars au bout du monde",
+    "item": {
+      "title": "Le dieu Mars au bout du monde",
+      "text": "Des statuettes du dieu Mars ont été retrouvées à la pointe du Raz, comme à Trouguer, Goulien et Mahalon : signe que le culte romain avait atteint l'extrême pointe du Cap.",
+      "note": 5,
+      "theme": "croyances"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 39"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 39 — grille 5/10",
+    "score": 5
+  },
+  {
+    "id": "cap-pointe-du-millier-vieux-chateau-beuzec",
+    "place": "pointe-du-millier",
+    "info": "cap-i0054",
+    "type": "anecdote",
+    "title": "Le vieux château de Beuzec",
+    "item": {
+      "title": "Le vieux château de Beuzec",
+      "text": "Castel Coz, le « vieux château » de Beuzec, est un éperon barré de l'âge du Fer où l'on a compté 200 huttes : il aurait abrité peut-être un millier d'habitants. Deux lignes de petits menhirs accolés en défendaient l'entrée ; elles ont été abattues depuis.",
+      "note": 6,
+      "theme": "patrimoine"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 26"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 26 — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "cap-pont-croix-dolmen-cheminee",
+    "place": "pont-croix",
+    "info": "cap-i0082",
+    "type": "anecdote",
+    "title": "Un dolmen dans la cheminée",
+    "item": {
+      "title": "Un dolmen dans la cheminée",
+      "text": "Le grand dolmen de Canaec, à Esquibien, aurait été vendu pour servir à la cheminée du petit séminaire de Pont-Croix.",
+      "note": 5,
+      "theme": "insolite"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 34"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 34 — grille 5/10",
+    "score": 5
+  },
+  {
+    "id": "cap-pointe-du-millier-reformulation-proposee-depart-moise",
+    "place": "pointe-du-millier",
+    "info": "cap-i0057",
+    "type": "note",
+    "title": "Reformulation proposée : Le départ du Moïse",
+    "item": {
+      "title": "Reformulation proposée : Le départ du Moïse",
+      "text": "Avant : À Pors-Lanvers, petit port de Beuzec à l'est de la pointe, une plaque rappelle le départ du bateau Moïse vers l'Angleterre, dans la nuit du 23 au 24 août 1943.\nAprès : À Pors-Lanvers, petit port de Beuzec à l'est de la pointe, une plaque rappelle le départ du bateau Moïse vers l'Angleterre, dans la nuit du 23 au 24 août 1943. Le bateau de Jos Marec emportait 14 passagers."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 27"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 27 — grille 7/10"
+  },
+  {
+    "id": "cap-menez-dregan-reformulation-proposee-allee-couverte",
+    "place": "menez-dregan",
+    "info": "cap-i0085",
+    "type": "note",
+    "title": "Reformulation proposée : Allée couverte de Pors Poulhan",
+    "item": {
+      "title": "Reformulation proposée : Allée couverte de Pors Poulhan",
+      "text": "Avant : Plus à l'est, à Pors Poulhan, l'allée couverte de Menez Korriged aligne seize piliers sur deux rangs, qui portent des dalles de couverture.\nAprès : Plus à l'est, à Pors Poulhan, l'allée couverte de Menez Korriged aligne seize piliers sur deux rangs, qui portent des dalles de couverture. L'une d'elles pèse 15 tonnes, et un adulte d'1,80 mètre y passe sans se courber."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 34"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 34 — grille 7/10"
+  },
+  {
+    "id": "cap-ile-de-sein-dolmen-poudriere",
+    "place": "ile-de-sein",
+    "info": "cap-i0079",
+    "type": "note",
+    "title": "À vérifier : le dolmen-poudrière",
+    "item": {
+      "title": "À vérifier : le dolmen-poudrière",
+      "text": "À vérifier : la fiche dit qu'un dolmen servit de poudrière « sous la Révolution » ; Duigou et Le Boulanger (2005, p. 33) le placent au XVIIIe siècle, au service des garde-côtes, et précisent que les Anglais le firent sauter sous le Premier Empire."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 33"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 33 — grille 4/10"
+  },
+  {
+    "id": "cap-menez-dregan-galoche-debout-abattue",
+    "place": "menez-dregan",
+    "info": "cap-i0087",
+    "type": "note",
+    "title": "À vérifier : la Galoche debout ou abattue ?",
+    "item": {
+      "title": "À vérifier : la Galoche debout ou abattue ?",
+      "text": "À vérifier : la légende de la fiche dit que le menhir de la Galoche « se dresse » dans le vallon de Stang-Pors ; Duigou et Le Boulanger (2005, p. 34) écrivent qu'il a fini par être abattu."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 34"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 34 — grille 5/10"
+  },
+  {
+    "id": "cap-reserve-cap-sizun-1958-1959",
+    "place": "reserve-cap-sizun",
+    "info": "cap-i0035",
+    "type": "note",
+    "title": "À vérifier : 1958 ou 1959 ?",
+    "item": {
+      "title": "À vérifier : 1958 ou 1959 ?",
+      "text": "À vérifier : la fiche date la création de la réserve de 1959 ; J.-Y. Monnat (Cap-Sizun, 2005, p. 23) écrit que la SEPNB y établit sa toute première réserve en 1958."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 23"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 23 — grille 2/10"
+  },
+  {
+    "id": "cap-menez-dregan-objets-niveaux",
+    "place": "menez-dregan",
+    "info": "cap-i0070",
+    "type": "note",
+    "title": "À vérifier : objets et niveaux",
+    "item": {
+      "title": "À vérifier : objets et niveaux",
+      "text": "À vérifier : la fiche parle de 150 000 objets et six niveaux ; le livre de 2005 (p. 32) donne plus de 50 000 objets et trois niveaux. Chiffres probablement d'époques de fouille différentes."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 32"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 32 — grille 2/10"
+  },
+  {
+    "id": "cap-menez-dregan-plus-vieux-briquet",
+    "place": "menez-dregan",
+    "info": "cap-i0069",
+    "type": "anecdote",
+    "title": "Le plus vieux briquet ?",
+    "item": {
+      "title": "Le plus vieux briquet ?",
+      "text": "Les fouilles de 2004 ont livré un nodule ferreux frotté contre du silex. Selon les auteurs, ce serait le plus ancien briquet connu de l'humanité, une interprétation qui reste à confirmer.",
+      "note": 5,
+      "theme": "insolite"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 32"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 32 — grille 5/10",
+    "score": 5
+  },
+  {
+    "id": "cap-reserve-cap-sizun-menod-landes-mer",
+    "place": "reserve-cap-sizun",
+    "info": "cap-i0029",
+    "type": "anecdote",
+    "title": "Les menod, landes de mer",
+    "item": {
+      "title": "Les menod, landes de mer",
+      "text": "Les pentes qui descendent vers la mer s'appellent ici menod, de menez an aod, « montagne » ou « lande de mer ». On y pêchait, on y coupait la litière et on y menait les bêtes, jusqu'à l'abandon de ces usages après 1945.",
+      "note": 6,
+      "theme": "langue"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 22"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 22 — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "cap-baie-des-trepasses-vertige-julien-gracq",
+    "place": "baie-des-trepasses",
+    "info": "cap-i0001",
+    "type": "anecdote",
+    "title": "Le vertige de Julien Gracq",
+    "item": {
+      "title": "Le vertige de Julien Gracq",
+      "text": "En 1937, l'écrivain Julien Gracq découvre la baie des Trépassés et la pointe du Van. Reprenant une image de Flaubert, il décrit un choc, comme une sensation d'envol au-dessus de la mer.",
+      "note": 6,
+      "theme": "personnages"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 10"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 10 — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "cap-pointe-du-raz-grotte-pretres",
+    "place": "pointe-du-raz",
+    "info": "cap-i1108",
+    "type": "anecdote",
+    "title": "La Grotte des Prêtres",
+    "item": {
+      "title": "La Grotte des Prêtres",
+      "text": "Sous la Révolution, les prêtres qui refusent de prêter serment se cachent dans les grottes du Cap. L'une d'elles, à la pointe du Raz, est appelée la Grotte des Prêtres. On y descendait le long de la falaise avec des cordes. Un rapport de l'époque signale aussi, « près le Raz », une caverne où des déserteurs recevaient leur nourriture par un trou connu d'eux seuls.",
+      "note": 8,
+      "theme": "croyances"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 75"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 75 — grille 8/10",
+    "score": 8
+  },
+  {
+    "id": "cap-pointe-du-raz-navire-espagnol",
+    "place": "pointe-du-raz",
+    "info": "cap-i1019",
+    "type": "anecdote",
+    "title": "L'or du navire espagnol",
+    "item": {
+      "title": "L'or du navire espagnol",
+      "text": "En 1477, un navire espagnol se brise à la pointe du Raz. Sa cargaison est estimée à 50 000 ou 60 000 écus d'or. Des habitants de Plogoff et de Cléden s'emparent de marchandises et vont les revendre hors du duché. L'affaire est découverte : les Capistes doivent payer 2 300 livres d'amende.",
+      "note": 8,
+      "theme": "drames-mer"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 48-50"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 48-50 — grille 8/10",
+    "score": 8
+  },
+  {
+    "id": "cap-pointe-du-raz-reformulation-proposee-feunteun-aod",
+    "place": "pointe-du-raz",
+    "info": "cap-i1014",
+    "type": "note",
+    "title": "Reformulation proposée : Feunteun Aod sur les cartes du XIVe siècle",
+    "item": {
+      "title": "Reformulation proposée : Feunteun Aod sur les cartes du XIVe siècle",
+      "text": "Avant : Dans une crique de la face sud, à un kilomètre de la pointe, une source, Feunteun aod, « la fontaine de la côte », servait autrefois à ravitailler en eau les navires, car la mer y est très profonde près du rivage.\nAprès : Dans une crique de la face sud, à un kilomètre de la pointe, une source, Feunteun aod, « la fontaine de la côte », servait autrefois à ravitailler en eau les navires, car la mer y est très profonde près du rivage. Vers 1321, l'atlas du Génois Petrus Vesconte la note déjà sous le nom de « Fontanao ». Des graffitis de navires sont gravés sur les parois rocheuses."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 46"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 46 — grille 7/10"
+  },
+  {
+    "id": "cap-pointe-du-raz-reformulation-proposee-secherie-duc",
+    "place": "pointe-du-raz",
+    "info": "cap-i1009",
+    "type": "note",
+    "title": "Reformulation proposée : La sécherie au Duc",
+    "item": {
+      "title": "Reformulation proposée : La sécherie au Duc",
+      "text": "Avant : Au début du XVIIe siècle, le petit port de Feunteun-od, sur la face sud de la pointe, était le centre d'une pêcherie de merlus séchés, revendus par Audierne jusqu'à Bordeaux et en Espagne.\nAprès : Au début du XVIIe siècle, le petit port de Feunteun-od, sur la face sud de la pointe, était le centre d'une pêcherie de merlus séchés, revendus par Audierne jusqu'à Bordeaux et en Espagne. Dès le XVe siècle, on l'appelait la « sécherie au Duc » et elle devait 15 livres 15 sous par an au seigneur de Tyvarlan."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 46"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 46 — grille 7/10"
+  },
+  {
+    "id": "cap-ile-de-sein-corsaires-sein",
+    "place": "ile-de-sein",
+    "info": "cap-i1101",
+    "type": "anecdote",
+    "title": "Les corsaires de Sein",
+    "item": {
+      "title": "Les corsaires de Sein",
+      "text": "En 1744, pendant la guerre de Succession d'Autriche, l'île abrite un petit corsaire de 20 tonneaux, la Marthe. Il est armé et commandé par Valentin de Leisségues, sieur de Trévascoët. En 1761, ce sont les Sénans eux-mêmes qui capturent le Saint-Pierre, un navire de Guernesey. Il apportait des vivres à l'escadre anglaise qui bloquait Belle-Île.",
+      "note": 8,
+      "theme": "guerres"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 72"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 72 — grille 8/10",
+    "score": 8
+  },
+  {
+    "id": "cap-ile-de-sein-reformulation-proposee-pecheurs-sein",
+    "place": "ile-de-sein",
+    "info": "cap-i1098",
+    "type": "note",
+    "title": "Reformulation proposée : Les pêcheurs de Sein en 1728",
+    "item": {
+      "title": "Reformulation proposée : Les pêcheurs de Sein en 1728",
+      "text": "Avant : Le congre séché au soleil a longtemps été l'une des grandes exportations de l'île.\nAprès : Le congre séché au soleil a longtemps été l'une des grandes exportations de l'île. En 1728, environ 150 Sénans pêchent à la ligne toute l'année sur 18 chaloupes : congres, lieus, juliennes et lingues sont séchés et vendus à Brest et Landerneau."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 72"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 72 — grille 7/10"
+  },
+  {
+    "id": "cap-audierne-guezno-jacobin-sans-tache",
+    "place": "audierne",
+    "info": "cap-i1111",
+    "type": "anecdote",
+    "title": "Guezno, « le Jacobin sans tache »",
+    "item": {
+      "title": "Guezno, « le Jacobin sans tache »",
+      "text": "Mathieu-Claude Guezno naît à Audierne le 17 février 1763. Fils d'un négociant en grains et poissons, il rédige en 1788 le cahier de doléances de la ville. Député du Finistère à la Convention, il vote la mort de Louis XVI. En mission en Bretagne, il est l'un des rares conventionnels à parler breton. Exilé comme régicide en 1815, il revient en 1830 et meurt à Audierne le 6 juillet 1839. La rue Guezno porte son nom et sa tombe se trouve au cimetière de la ville.",
+      "note": 8,
+      "theme": "personnages"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 76-77"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 76-77 — grille 8/10",
+    "score": 8
+  },
+  {
+    "id": "cap-audierne-premier-chirurgien-cap",
+    "place": "audierne",
+    "info": "cap-i1064",
+    "type": "anecdote",
+    "title": "Le premier chirurgien du Cap",
+    "item": {
+      "title": "Le premier chirurgien du Cap",
+      "text": "En 1609, le roi accorde des lettres patentes aux gens du Cap. Elles les autorisent à garder Augustin Bédouere, un « opérateur », c'est-à-dire un chirurgien, installé à Audierne depuis trois ans. C'est le premier praticien de santé connu dans l'histoire du Cap.",
+      "note": 7,
+      "theme": "personnages"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 62"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 62 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-audierne-breton-audierne-sluis",
+    "place": "audierne",
+    "info": "cap-i1033",
+    "type": "anecdote",
+    "title": "Un Breton d'Audierne à Sluis",
+    "item": {
+      "title": "Un Breton d'Audierne à Sluis",
+      "text": "À L'Écluse (Sluis), ancien avant-port de Bruges, une dalle funéraire datée de 1532 porte trois hermines et le nom d'« Yvo Kerlouch, brito de Odierna », Breton d'Audierne. Ce marin était originaire de Cléden. Dès 1476, la caravelle Marie d'Audierne portait du vin de Bordeaux jusqu'à Sluis.",
+      "note": 7,
+      "theme": "personnages"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 51"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 51 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-audierne-secours-duc",
+    "place": "audierne",
+    "info": "cap-i1031",
+    "type": "anecdote",
+    "title": "Au secours du duc",
+    "item": {
+      "title": "Au secours du duc",
+      "text": "En 1487, le roi Charles VIII assiège le duc François II dans Nantes. Deux navires d'Audierne viennent l'aider : la Jehanne et la Marie de Cléden. Les Français lèvent le siège le 6 août. Le 29 août, le duc exempte à vie de fouage, l'impôt par foyer, les équipages du Cap-Sizun.",
+      "note": 7,
+      "theme": "guerres"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 50-51"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 50-51 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-audierne-pris-deux-fois-heure",
+    "place": "audierne",
+    "info": "cap-i1018",
+    "type": "anecdote",
+    "title": "Pris deux fois en une heure",
+    "item": {
+      "title": "Pris deux fois en une heure",
+      "text": "En 1461, l'escaffe Va-de-par-Dieu, d'Audierne, rapporte du vin de La Rochelle avec deux autres navires. Les trois navires de guerre du Croisic chargés de les escorter sont absents. Un baleinier anglais les capture. Une heure plus tard, les navires du Croisic les reprennent, puis les gardent comme « de bonne prise ». L'affaire finit devant la cour de Guérande.",
+      "note": 7,
+      "theme": "drames-mer"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 48"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 48 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-audierne-audierne-pillee-ligue",
+    "place": "audierne",
+    "info": "cap-i1051",
+    "type": "anecdote",
+    "title": "Audierne pillée par la Ligue",
+    "item": {
+      "title": "Audierne pillée par la Ligue",
+      "text": "En avril 1596, le ligueur vannetais Christophe d'Aradon, baron de Camors, prend Audierne avec 500 à 600 hommes. Les habitants s'enfuient à Quimper. Ses soldats mettent en perce les tonneaux d'un navire au mouillage dans le Goyen. Un mois plus tard, Sébastien de Rosmadec, seigneur de Pont-Croix, le chasse de la ville.",
+      "note": 7,
+      "theme": "guerres"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 57"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 57 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-audierne-porteuses-grains",
+    "place": "audierne",
+    "info": "cap-i1104",
+    "type": "anecdote",
+    "title": "Les porteuses de grains",
+    "item": {
+      "title": "Les porteuses de grains",
+      "text": "En 1775, le voyageur Marlin juge Audierne « un très pauvre lieu, aussi mal bâti que mal habité ». La ville compte alors environ 150 maisons. Un tiers ont deux à quatre étages : ce sont celles des capitaines et des négociants. Les femmes y travaillent comme « porteuses de grains » et chargent ou déchargent les navires à bras.",
+      "note": 7,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 73"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 73 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-audierne-testament-blouc",
+    "place": "audierne",
+    "info": "cap-i1072",
+    "type": "anecdote",
+    "title": "Le testament de Le Blouc'h",
+    "item": {
+      "title": "Le testament de Le Blouc'h",
+      "text": "Claude-Hyacinthe Le Blouc'h naît à Cléden en 1700. Il devient planteur à Saint-Domingue, où il exploite des esclaves. Il meurt sans enfant en 1753. Par testament, il affranchit plusieurs esclaves et lègue 60 000 livres, entre autres aux capucins, au clergé du Cap et aux pauvres d'Audierne.",
+      "note": 7,
+      "theme": "personnages"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 64"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 64 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-audierne-pourquoi-greve-capucins",
+    "place": "audierne",
+    "info": "cap-i1075",
+    "type": "anecdote",
+    "title": "Pourquoi la grève des Capucins",
+    "item": {
+      "title": "Pourquoi la grève des Capucins",
+      "text": "En 1656, Vincent du Ménez, aîné de la famille seigneuriale de Lézurec, à Primelin, se fait capucin. L'année suivante, en 1657, il fonde un couvent de capucins à Audierne. La grève voisine en a gardé le nom.",
+      "note": 7,
+      "theme": "patrimoine"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 65"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 65 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-audierne-reformulation-proposee-penn-merlus",
+    "place": "audierne",
+    "info": "cap-i1006",
+    "type": "note",
+    "title": "Reformulation proposée : Penn merlus dès 1732",
+    "item": {
+      "title": "Reformulation proposée : Penn merlus dès 1732",
+      "text": "Avant : Les habitants d'Audierne avaient pour surnom « Pen-merlus », têtes de merlu.\nAprès : Les habitants d'Audierne avaient pour surnom « Pen-merlus », têtes de merlu. Le surnom est déjà noté en 1732 par le lexicographe Grégoire de Rostrenen."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 46"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 46 — grille 6/10"
+  },
+  {
+    "id": "cap-audierne-reformulation-proposee-vaisseaux-saint",
+    "place": "audierne",
+    "info": "cap-i1059",
+    "type": "note",
+    "title": "Reformulation proposée : Les vaisseaux de Saint-Raymond",
+    "item": {
+      "title": "Reformulation proposée : Les vaisseaux de Saint-Raymond",
+      "text": "Avant : Sur les murs de l'église Saint-Raymond, des bas-reliefs représentent des bateaux de pêche.\nAprès : Sur les murs de l'église Saint-Raymond, des bas-reliefs représentent des bateaux de pêche. Le pignon ouest montre aussi une chaloupe à clins et un vaisseau, et le tympan du porche sud un trois-mâts, témoins de l'activité du port au XVIIe siècle."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 58-59"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 58-59 — grille 6/10"
+  },
+  {
+    "id": "cap-audierne-date-cause-flotte-perdue",
+    "place": "audierne",
+    "info": "cap-i1052",
+    "type": "note",
+    "title": "À vérifier : date et cause de la flotte perdue",
+    "item": {
+      "title": "À vérifier : date et cause de la flotte perdue",
+      "text": "Fiche (légende « La flotte perdue d'Audierne ») : pour Le Carguet, la perte de la flotte sur Penmarc'h est un fait réel, cause du déclin d'Audierne au milieu du XVIIe siècle. Duigou, Le Boulanger et al., Cap-Sizun (2005), p. 57 : la gwerz existe en au moins six versions (147, 100 ou 138 marins), elle renvoie à la rivalité des deux ports au XVIe siècle, et un feu de la tour Saint-Pierre de Penmarc'h, réputée tour à feu, a pu être mal interprété."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 57"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 57 — grille 5/10"
+  },
+  {
+    "id": "cap-audierne-premiers-navires-connus",
+    "place": "audierne",
+    "info": "cap-i1015",
+    "type": "anecdote",
+    "title": "Les premiers navires connus",
+    "item": {
+      "title": "Les premiers navires connus",
+      "text": "En 1308-1309, quatre navires d'Audierne chargent du vin à Bordeaux. Ils s'appellent la Dieudonnée, la Gagnepain et deux Notre-Dame. Le plus gros, la Notre-Dame de Jean Derrien, porte 125 tonneaux.",
+      "note": 6,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 47"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 47 — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "cap-pont-croix-reformulation-proposee-sort-capitaine",
+    "place": "pont-croix",
+    "info": "cap-i1049",
+    "type": "note",
+    "title": "Reformulation proposée : Le sort du capitaine de Pont-Croix",
+    "item": {
+      "title": "Reformulation proposée : Le sort du capitaine de Pont-Croix",
+      "text": "Avant : Une fois la tour ouverte, il ne tient pas parole : ses hommes pillent le trésor entassé dans l'église.\nAprès : Une fois la tour ouverte, il ne tient pas parole : ses hommes pillent le trésor entassé dans l'église. Le capitaine de la ville, le sieur de La Villerouault, est tué après que sa femme, Marie du Ménez, a été violentée sous ses yeux. Les prisonniers sont emmenés à l'île Tristan et la ville est mise à sac."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 56"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 56 — grille 7/10"
+  },
+  {
+    "id": "cap-pont-croix-fleau-faucille-juges",
+    "place": "pont-croix",
+    "info": "cap-i1085",
+    "type": "anecdote",
+    "title": "Le fléau et la faucille des juges",
+    "item": {
+      "title": "Le fléau et la faucille des juges",
+      "text": "Chaque 1er juillet, les juges de Pont-Croix se rendaient à la procession de Confort. Ils y offraient un fléau, des courroies, un crible et une faucille. Ce geste ouvrait la saison de la moisson.",
+      "note": 8,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 67"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 67 — grille 8/10",
+    "score": 8
+  },
+  {
+    "id": "cap-pont-croix-emeute-bles",
+    "place": "pont-croix",
+    "info": "cap-i1105",
+    "type": "anecdote",
+    "title": "L'émeute des blés",
+    "item": {
+      "title": "L'émeute des blés",
+      "text": "La récolte de 1788 est mauvaise. Le 3 octobre, la foule empêche par la force le chargement des blés sur les quais de Pont-Croix. Le subdélégué Denis Riou du Cosquer est atteint par une pierre. Le 12 décembre, 60 à 80 personnes partent vers Audierne au son des tambours et des cornes. Les émeutiers emprisonnés à Quimper sont libérés le 20 juillet 1789.",
+      "note": 8,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 74"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 74 — grille 8/10",
+    "score": 8
+  },
+  {
+    "id": "cap-pont-croix-petite-ville-justice",
+    "place": "pont-croix",
+    "info": "cap-i1084",
+    "type": "anecdote",
+    "title": "Une petite ville de justice",
+    "item": {
+      "title": "Une petite ville de justice",
+      "text": "En 1771, Pont-Croix compte un sénéchal, 8 procureurs, 17 notaires et 5 sergents. La prison et l'auditoire de justice occupent le même bâtiment. Sur la place du marché se dresse un pilori avec un collier de fer. Aux entrées de la ville, des fourches patibulaires à quatre piliers rappellent le droit du seigneur de juger.",
+      "note": 7,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 67"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 67 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-pont-croix-couvent-poudrerie",
+    "place": "pont-croix",
+    "info": "cap-i1119",
+    "type": "anecdote",
+    "title": "Du couvent à la poudrerie",
+    "item": {
+      "title": "Du couvent à la poudrerie",
+      "text": "En 1793, les 33 Ursulines de Pont-Croix sont expulsées. Leur couvent devient une caserne et une fabrique de poudre. En 1796, il est acheté par Louis Tréhot de Clermont, régisseur du marquisat devenu en 1790 le premier maire de la ville.",
+      "note": 7,
+      "theme": "patrimoine"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 81-82"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 81-82 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-pont-croix-fontaine-minerale",
+    "place": "pont-croix",
+    "info": "cap-i1091",
+    "type": "anecdote",
+    "title": "La fontaine minérale",
+    "item": {
+      "title": "La fontaine minérale",
+      "text": "Au XVIIIe siècle, Pont-Croix est fière de sa « fontaine minérale ». Selon le subdélégué Riou du Cosquer, dont l'épouse en avait éprouvé les vertus, jusqu'à vingt buveurs s'y pressaient à la fois.",
+      "note": 5,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 68-69"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 68-69 — grille 5/10",
+    "score": 5
+  },
+  {
+    "id": "cap-pont-croix-reformulation-proposee-marquisat-rosmadec",
+    "place": "pont-croix",
+    "info": "cap-i1086",
+    "type": "note",
+    "title": "Reformulation proposée : Du marquisat de Rosmadec au marquisat de Pont-Croix",
+    "item": {
+      "title": "Reformulation proposée : Du marquisat de Rosmadec au marquisat de Pont-Croix",
+      "text": "Avant : Il doit son nom à la marquise de Pont-Croix, Madame de Forcalquier, qui le possédait à la fin du XVIIIe siècle.\nAprès : Il doit son nom à la marquise de Pont-Croix, Madame de Forcalquier, qui le possédait à la fin du XVIIIe siècle. La seigneurie, érigée en marquisat de Rosmadec en 1608, prend le nom de marquisat de Pont-Croix en février 1719."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 67-68"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 67-68 — grille 5/10"
+  },
+  {
+    "id": "cap-pont-croix-reformulation-proposee-marins-encagoules",
+    "place": "pont-croix",
+    "info": "cap-i1062",
+    "type": "note",
+    "title": "Reformulation proposée : Les marins encagoulés de la sablière",
+    "item": {
+      "title": "Reformulation proposée : Les marins encagoulés de la sablière",
+      "text": "Avant : Lève les yeux dans le chœur de Notre-Dame-de-Roscudon : sur la sablière, la poutre sculptée qui court en haut du mur, un bateau de pêche est taillé en bas-relief.\nAprès : Lève les yeux dans le chœur de Notre-Dame-de-Roscudon : sur la sablière, la poutre sculptée qui court en haut du mur, un bateau de pêche est taillé en bas-relief. Sculptée au début du XVIe siècle, la barque est entourée de poissons démesurés et ses marins portent une capuche pointue qui leur enserre le visage."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 59"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 59 — grille 7/10"
+  },
+  {
+    "id": "cap-ile-tristan-filleul-fontenelle",
+    "place": "ile-tristan",
+    "info": "cap-i1082",
+    "type": "anecdote",
+    "title": "Le filleul de La Fontenelle",
+    "item": {
+      "title": "Le filleul de La Fontenelle",
+      "text": "Guy Autret de Missirien naît en 1599 au manoir de Lézoualc'h, à Goulien. Son parrain, qui lui donne son prénom, est Guy Eder de La Fontenelle. Quatre ans plus tôt, ce même ligueur avait pillé la demeure et fait tuer le grand-père de l'enfant. Guy Autret devient un érudit réputé, spécialiste des antiquités de Basse-Bretagne.",
+      "note": 8,
+      "theme": "personnages"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 66-67"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 66-67 — grille 8/10",
+    "score": 8
+  },
+  {
+    "id": "cap-menez-dregan-reformulation-proposee-corps-garde",
+    "place": "menez-dregan",
+    "info": "cap-i1117",
+    "type": "note",
+    "title": "Reformulation proposée : Le corps de garde sous la Révolution",
+    "item": {
+      "title": "Reformulation proposée : Le corps de garde sous la Révolution",
+      "text": "Avant : À la pointe du Souc'h, un petit corps de garde construit en 1747 permettait aux garde-côtes de surveiller les pirates et les navires anglais.\nAprès : À la pointe du Souc'h, un petit corps de garde construit en 1747 permettait aux garde-côtes de surveiller les pirates et les navires anglais. Il servait encore à la défense des côtes du Cap sous la Révolution."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 80"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 80 — grille 5/10"
+  },
+  {
+    "id": "cap-audierne-reformulation-proposee-tempete-1899",
+    "place": "audierne",
+    "info": "cap-i2001",
+    "type": "note",
+    "title": "Reformulation proposée : La tempête de 1899",
+    "item": {
+      "title": "Reformulation proposée : La tempête de 1899",
+      "text": "Avant : La tempête du 4 février 1899 coûte la vie à dix-sept marins-pêcheurs d'Audierne.\nAprès : La tempête du 4 février 1899 coûte la vie à dix-sept marins-pêcheurs d'Audierne. On ne retrouve que quatre corps, et un office est célébré pour les victimes à l'église Saint-Raymond."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 86"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 86 — grille 5/10"
+  },
+  {
+    "id": "cap-audierne-reformulation-proposee-youtar",
+    "place": "audierne",
+    "info": "cap-i2043",
+    "type": "note",
+    "title": "Reformulation proposée : Le Youtar",
+    "item": {
+      "title": "Reformulation proposée : Le Youtar",
+      "text": "Avant : Concurrencée notamment par le car, la ligne est arrêtée en 1938.\nAprès : Concurrencée notamment par le car, la ligne est arrêtée en 1938. Pourtant, en 1927, c'était la plus rentable des petites lignes du Finistère ; rouverte en novembre 1941, elle n'est déclassée qu'en 1946, après une cinquantaine d'années de service."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 102"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 102 — grille 6/10"
+  },
+  {
+    "id": "cap-audierne-tenait-hotel-commerce-1894",
+    "place": "audierne",
+    "info": "cap-i2090",
+    "type": "note",
+    "title": "À vérifier : qui tenait l'hôtel du Commerce en 1894 ?",
+    "item": {
+      "title": "À vérifier : qui tenait l'hôtel du Commerce en 1894 ?",
+      "text": "La fiche (« Le banquet qui retarda le train ») dit l'hôtel tenu en 1894 par Antoine Batifoulier. Le livre Cap-Sizun (Duigou, Le Boulanger, 2005, p. 120) le dit mort d'apoplexie en juillet 1889, à 61 ans, et précise que le banquet de 1894 fut servi par son successeur, Victor Courtemanche. Peuziat (csz-i2060) nomme aussi Courtemanche comme successeur."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 120"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 120 — grille 6/10"
+  },
+  {
+    "id": "cap-audierne-dates-mole-sainte-evette",
+    "place": "audierne",
+    "info": "cap-i2053",
+    "type": "note",
+    "title": "À vérifier : dates du môle de Sainte-Evette",
+    "item": {
+      "title": "À vérifier : dates du môle de Sainte-Evette",
+      "text": "La fiche dit le môle « commencé en 1940 et achevé en 1952 », et la cale pour Sein construite « en 1966 ». Le livre Cap-Sizun (2005, p. 105) parle d'une plate-forme et d'une cale de 35 m dès la fin du XIXe siècle, d'un môle achevé en 1951 et consolidé en 1976 (412 m), et date de 1966 l'abri du canot de sauvetage."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 105"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 105 — grille 4/10"
+  },
+  {
+    "id": "cap-audierne-debut-chemin-halage",
+    "place": "audierne",
+    "info": "cap-i2054",
+    "type": "note",
+    "title": "À vérifier : début du chemin de halage",
+    "item": {
+      "title": "À vérifier : début du chemin de halage",
+      "text": "La fiche dit le chemin de halage construit « à partir de 1859 ». Le livre Cap-Sizun (2005, p. 105) écrit « à partir de 1858 », pour 530 m du Raoulic au Vieux Môle, prolongés par la passerelle des Capucins (122 m)."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 105"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 105 — grille 4/10"
+  },
+  {
+    "id": "cap-audierne-batifoulier-aubergiste-gros-ventre",
+    "place": "audierne",
+    "info": "cap-i2089",
+    "type": "anecdote",
+    "title": "Batifoulier, l'aubergiste au gros ventre",
+    "item": {
+      "title": "Batifoulier, l'aubergiste au gros ventre",
+      "text": "Antoine Batifoulier, un Auvergnat, arrive à Audierne dans les années 1850 pour construire le pont de Locquéran. Il épouse Célestine Couillandre et tient l'hôtel du Commerce, sur le quai. Sa table attire écrivains et voyageurs : Maupassant y loge en 1882. En 1880, André Theuriet raconte que sa table est taillée en arrondi pour laisser passer son ventre, et qu'il découpe la langouste comme un grand prêtre. Il meurt en juillet 1889, à 61 ans.",
+      "note": 8,
+      "theme": "personnages"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 120"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 120 — grille 8/10",
+    "score": 8
+  },
+  {
+    "id": "cap-audierne-vas-batifoulier",
+    "place": "audierne",
+    "info": "cap-i2092",
+    "type": "anecdote",
+    "title": "« Tu vas batifoulier ! »",
+    "item": {
+      "title": "« Tu vas batifoulier ! »",
+      "text": "Le nom de l'aubergiste Antoine Batifoulier, célèbre pour son appétit et son ventre, est devenu un verbe à Audierne. Vers 1950, on disait encore aux enfants trop gourmands : « si tu continues, tu vas batifoulier ».",
+      "note": 7,
+      "theme": "langue"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 120"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 120 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-audierne-sardine-change-baie",
+    "place": "audierne",
+    "info": "cap-i2041",
+    "type": "anecdote",
+    "title": "La sardine change de baie",
+    "item": {
+      "title": "La sardine change de baie",
+      "text": "Dans les années 1870, la sardine quitte la baie de Douarnenez. En 1876, la moitié de la flottille du Rosmeur, 400 barques et 2 000 hommes, vient pêcher quatre mois par an à Audierne. En 1877, 700 barques venues d'ailleurs pêchent l'automne dans la baie. Chaque jour, environ 70 charrettes à cheval, chargées chacune de 700 kg de poisson, partent vers les usines de Douarnenez.",
+      "note": 7,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 99"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 99 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-audierne-reformulation-proposee-conserveries",
+    "place": "audierne",
+    "info": "cap-i2059",
+    "type": "note",
+    "title": "Reformulation proposée : Les conserveries",
+    "item": {
+      "title": "Reformulation proposée : Les conserveries",
+      "text": "Avant : Huit autres suivent entre 1878 et 1880.\nAprès : Huit autres suivent entre 1878 et 1880. Au plus fort, le Cap Sizun compte 24 usines, dont 19 à Audierne, et la ville passe de 1 663 habitants en 1861 à 4 378 en 1896."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 107"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 107 — grille 5/10"
+  },
+  {
+    "id": "cap-audierne-train-reculait-prendre-son",
+    "place": "audierne",
+    "info": "cap-i2044",
+    "type": "anecdote",
+    "title": "Le train qui reculait pour prendre son élan",
+    "item": {
+      "title": "Le train qui reculait pour prendre son élan",
+      "text": "Le Youtar met fin aux longues marches vers les foires. Mais ses passages à niveau ne sont pas gardés, et les accrochages sont parfois mortels. Les jours de gel, les rails glissent : le convoi cale à mi-pente, redescend en marche arrière, puis reprend son élan.",
+      "note": 6,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 102-103"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 102-103 — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "cap-audierne-rails-youtar-falaise",
+    "place": "audierne",
+    "info": "cap-i2047",
+    "type": "anecdote",
+    "title": "Des rails du Youtar sur la falaise",
+    "item": {
+      "title": "Des rails du Youtar sur la falaise",
+      "text": "Sur la côte d'Esquibien, entre Lervily et Pen-an-Enez, on voit encore des « daviers », avancées de pierre au-dessus du vide qui servaient à remonter le goémon. Des rails du Youtar ont été réemployés comme mâts de charge pour les treuils : on les voit le long du chemin des douaniers d'Esquibien.",
+      "note": 7,
+      "theme": "patrimoine"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 103"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 103 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-audierne-toul-korriked-trou-korrigans",
+    "place": "audierne",
+    "info": "cap-i2023",
+    "type": "anecdote",
+    "title": "Toul korriked, le trou des korrigans",
+    "item": {
+      "title": "Toul korriked, le trou des korrigans",
+      "text": "Sur les hauteurs du Roz, au-dessus du port, s'étendait une ancienne nécropole : tumulus, allée couverte, dolmen et menhir. Paul du Chatelier la fouille en 1882. On l'appelait Toul korriked, « le trou des korrigans », ces lutins des légendes bretonnes.",
+      "note": 6,
+      "theme": "croyances"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 92"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 92 — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "cap-audierne-place-faite-cailloux",
+    "place": "audierne",
+    "info": "cap-i2063",
+    "type": "anecdote",
+    "title": "Une place faite de cailloux",
+    "item": {
+      "title": "Une place faite de cailloux",
+      "text": "La place de la Liberté date de la Révolution. Pour combler la vasière, on demande aux habitants d'y jeter les cailloux qui encombrent les rues. La municipalité achète aussi des masures en ruine à Poulgoazec pour fournir des remblais.",
+      "note": 7,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 108"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 108 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-audierne-francois-coppee-election",
+    "place": "audierne",
+    "info": "cap-i2084",
+    "type": "anecdote",
+    "title": "François Coppée et l'élection",
+    "item": {
+      "title": "François Coppée et l'élection",
+      "text": "En août 1880, le poète François Coppée loge à l'hôtel des Voyageurs d'Audierne un jour d'élection au Conseil général. Rouges et blancs s'affrontent, les tonneaux sont mis en perce et les marins ont bu. Coppée parle d'un « souffle de rage populaire ».",
+      "note": 7,
+      "theme": "personnages"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 118"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 118 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-audierne-mirbeau-espion-criminel",
+    "place": "audierne",
+    "info": "cap-i2085",
+    "type": "anecdote",
+    "title": "Mirbeau, espion ou criminel ?",
+    "item": {
+      "title": "Mirbeau, espion ou criminel ?",
+      "text": "En 1883, Octave Mirbeau, malade et triste après un chagrin d'amour, vient se reposer à l'hôtel du Commerce, choyé par l'aubergiste Batifoulier. Les habitants s'interrogent : est-il un espion venu voler les secrets de la conserve, un officier chargé de relever les côtes, ou un dangereux criminel ? L'écrivain s'en amuse.",
+      "note": 7,
+      "theme": "personnages"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 118"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 118 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-audierne-medecin-van-gogh-bicyclette",
+    "place": "audierne",
+    "info": "cap-i2088",
+    "type": "anecdote",
+    "title": "Le médecin de Van Gogh à bicyclette",
+    "item": {
+      "title": "Le médecin de Van Gogh à bicyclette",
+      "text": "Le 18 septembre 1895, le docteur Mazery et sa femme roulent à bicyclette à 500 mètres d'Audierne. Un cheval fait un écart, et Mme Mazery tombe dans le fossé, avec de légères contusions. Ce médecin d'Auvers-sur-Oise, confrère du docteur Gachet, avait donné les premiers soins à Van Gogh le 27 juillet 1890.",
+      "note": 7,
+      "theme": "personnages"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 119"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 119 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-pont-croix-cinq-maires-quatre-ans",
+    "place": "pont-croix",
+    "info": "cap-i2018",
+    "type": "anecdote",
+    "title": "Cinq maires en quatre ans",
+    "item": {
+      "title": "Cinq maires en quatre ans",
+      "text": "En 1837, le maire Charles Hignard, négociant en vins et en grains, est révoqué. Il se venge en paralysant la vie municipale. Ses successeurs démissionnent ou meurent : en mars 1841, le médecin Gabriel Gigaud est le cinquième maire en quatre ans. Hignard et dix amis quittent le conseil, sont réélus trois fois et redémissionnent à chaque fois. Le préfet s'emporte : « qu'on me donne une brute, un fagot… ce sera toujours un maire ». Hignard redevient maire en 1848 et le reste jusqu'à sa mort, en 1875.",
+      "note": 8,
+      "theme": "personnages"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 90"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 90 — grille 8/10",
+    "score": 8
+  },
+  {
+    "id": "cap-pont-croix-ecole-ecurie",
+    "place": "pont-croix",
+    "info": "cap-i2005",
+    "type": "anecdote",
+    "title": "L'école dans l'écurie",
+    "item": {
+      "title": "L'école dans l'écurie",
+      "text": "Le petit séminaire est né d'une école clandestine. En 1807, l'abbé Rochedreux, ancien prêtre réfractaire déporté en Espagne, ouvre une école au manoir de Tréfrest, à Pont-Croix. Devenu recteur de Meilars en 1810, il fait la classe dans l'écurie du presbytère : 22 élèves de 13 à 27 ans, dont au moins 13 deviennent prêtres. Le préfet ferme l'école en 1812.",
+      "note": 7,
+      "theme": "personnages"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 86-87"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 86-87 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-pont-croix-skolaj",
+    "place": "pont-croix",
+    "info": "cap-i2007",
+    "type": "anecdote",
+    "title": "Ar skolaj",
+    "item": {
+      "title": "Ar skolaj",
+      "text": "Le petit séminaire ouvre le 18 octobre 1822 dans l'ancien couvent des Ursulines. On l'appelle ar skolaj, « le collège ». Il compte plus de cent élèves dès la première année, 246 en 1828. On y mange du pain de seigle.",
+      "note": 7,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 88"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 88 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-pont-croix-likes-pension",
+    "place": "pont-croix",
+    "info": "cap-i2011",
+    "type": "anecdote",
+    "title": "Les likès en pension",
+    "item": {
+      "title": "Les likès en pension",
+      "text": "En 1841, le petit séminaire compte 400 élèves. Beaucoup de likès (collégiens) logent chez l'habitant, pour 10 à 12 francs par mois. Les jours de marché, leurs parents leur apportent pain, beurre et crêpes.",
+      "note": 7,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 89"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 89 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-pont-croix-marches-creusees-sabots",
+    "place": "pont-croix",
+    "info": "cap-i2008",
+    "type": "anecdote",
+    "title": "Des marches creusées par les sabots",
+    "item": {
+      "title": "Des marches creusées par les sabots",
+      "text": "Le cloître du petit séminaire a des arcades en plein cintre sur piliers carrés. Les marches des escaliers qui menaient aux dortoirs ont été creusées par les sabots des élèves.",
+      "note": 6,
+      "theme": "patrimoine"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 88"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 88 — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "cap-pont-croix-vicaire-sorcier-professeur-physique",
+    "place": "pont-croix",
+    "info": "cap-i2017",
+    "type": "legend",
+    "title": "Le vicaire sorcier et le professeur de physique",
+    "item": {
+      "title": "Le vicaire sorcier et le professeur de physique",
+      "text": "Dans le Cap, la « physique » voulait dire la sorcellerie. Un vicaire de Beuzec passait pour le plus fort en physique de tous les prêtres du pays. Il retrouvait les bêtes perdues, ramonait les cheminées du presbytère sans y monter et aurait figé un fermier sur place pendant six heures. Un mardi gras, il aurait fait danser son recteur de neuf heures du soir à minuit pour un plat de bouillie. Mais un vieux professeur de physique du petit séminaire de Pont-Croix l'aurait remis à sa place en faisant tomber la foudre sur son parapluie.",
+      "truth": "Récit recueilli par Hyacinthe Le Carguet à la fin du XIXe siècle, rapporté dans Cap-Sizun (2005, p. 89). Aucun nom ni date : c'est une tradition orale."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 89"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 89 — grille 7/10"
+  },
+  {
+    "id": "cap-pont-croix-pilori-tour-chastel",
+    "place": "pont-croix",
+    "info": "cap-i2021",
+    "type": "anecdote",
+    "title": "Le pilori de la « tour de Chastel »",
+    "item": {
+      "title": "Le pilori de la « tour de Chastel »",
+      "text": "Les halles de Pont-Croix, parmi les plus belles de Cornouaille, sont bâties en 1666 par Sébastien de Rosmadec sur une ancienne motte féodale. La place s'appelait la « tour de Chastel », et c'est là que se dressait le pilori.",
+      "note": 7,
+      "theme": "patrimoine"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 90"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 90 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-pont-croix-aubergiste-colporteurs",
+    "place": "pont-croix",
+    "info": "cap-i2072",
+    "type": "anecdote",
+    "title": "L'aubergiste et les colporteurs",
+    "item": {
+      "title": "L'aubergiste et les colporteurs",
+      "text": "En 1759, l'auberge du Lion d'Or est tenue par « une fille nommée La Gloaguen ». Elle loge des colporteurs sans les déclarer au subdélégué, chargé de surveiller les gens suspects. Elle est condamnée à 30 livres d'amende, et la sentence est lue au prône de la grand-messe, devant toute la paroisse.",
+      "note": 7,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 116"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 116 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-pont-croix-meilleure-auberge-pire-cabaret",
+    "place": "pont-croix",
+    "info": "cap-i2073",
+    "type": "anecdote",
+    "title": "La meilleure auberge, le pire cabaret",
+    "item": {
+      "title": "La meilleure auberge, le pire cabaret",
+      "text": "En 1775, François Marlin, commis aux vivres de la Marine à Brest, descend au Treillis Vert. Il le juge « la meilleure auberge du lieu et le plus mauvais cabaret de tout le comté de Cornouaille ».",
+      "note": 7,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 116"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 116 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-pont-croix-violent-dejeuner-flaubert",
+    "place": "pont-croix",
+    "info": "cap-i2075",
+    "type": "anecdote",
+    "title": "Le « violent déjeuner » de Flaubert",
+    "item": {
+      "title": "Le « violent déjeuner » de Flaubert",
+      "text": "En 1847, Gustave Flaubert et Maxime du Camp traversent Pont-Croix à pied. Flaubert note un « violent déjeuner » : filets de bœuf, côtelettes de mouton, rognons, salade et vin de Bordeaux. Les gendarmes leur demandent leurs passeports. Le soir, à Plogoff, ils dorment dans la paille d'une écurie.",
+      "note": 7,
+      "theme": "personnages"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 116"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 116 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-pont-croix-reformulation-proposee-monument-morts",
+    "place": "pont-croix",
+    "info": "cap-i2070",
+    "type": "note",
+    "title": "Reformulation proposée : Le monument aux morts",
+    "item": {
+      "title": "Reformulation proposée : Le monument aux morts",
+      "text": "Avant : La Bretonne qu'il représente est Marianne Olivier, dite Marianne-an-Tocar, une modiste qui avait perdu son mari et deux de ses enfants pendant la guerre.\nAprès : La Bretonne qu'il représente est Marianne Olivier, dite Marianne-an-Tocar, une modiste qui avait perdu son mari et deux de ses enfants pendant la guerre. Elle porte la pomponne, coiffe de la petite bourgeoisie de Pont-Croix, peu portée et vite abandonnée, que cette statue a rendue célèbre."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 113"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 113 — grille 7/10"
+  },
+  {
+    "id": "cap-pont-croix-date-cavalier-mer",
+    "place": "pont-croix",
+    "info": "cap-i2109",
+    "type": "note",
+    "title": "À vérifier : date du Cavalier de la mer",
+    "item": {
+      "title": "À vérifier : date du Cavalier de la mer",
+      "text": "La fiche (« Un roman qui fâche ») dit : « En 1931, Jeanne Nabert publie Le Cavalier de la mer, prix du premier roman ». Le livre Cap-Sizun (2005, p. 123) précise que c'est le manuscrit qui reçoit en 1931 le prix du premier roman de la Revue hebdomadaire, et que le roman paraît en 1932 ; en décembre 1933, le tribunal civil de la Seine la condamne à 3 000 francs envers les héritières de l'ancien maire Adolphe Alavoine."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 123"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 123 — grille 6/10"
+  },
+  {
+    "id": "cap-pont-croix-jeanne-nabert-fille-docteur",
+    "place": "pont-croix",
+    "info": "cap-i2110",
+    "type": "anecdote",
+    "title": "Jeanne Nabert, fille du docteur",
+    "item": {
+      "title": "Jeanne Nabert, fille du docteur",
+      "text": "Jeanne Nabert naît à Pont-Croix en 1883. Son père, le docteur Christian Neis, médecin de marine, s'est installé dans le Cap en 1871 : il inspire le héros de son roman, le docteur Guyonwac'h. Elle épouse en 1908 le philosophe Jean Nabert. Morte en 1969, elle repose avec lui au cimetière de Pont-Croix.",
+      "note": 7,
+      "theme": "personnages"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 123"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 123 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-pointe-du-raz-date-venue-sarah-bernhardt",
+    "place": "pointe-du-raz",
+    "info": "cap-i2099",
+    "type": "note",
+    "title": "À vérifier : date de la venue de Sarah Bernhardt",
+    "item": {
+      "title": "À vérifier : date de la venue de Sarah Bernhardt",
+      "text": "La légende de la fiche (truth) situe le voyage « au début des années 1870 », d'après les mémoires de l'actrice (1907). Le livre Cap-Sizun (2005, p. 121-122) cite le registre des visiteurs du phare du Raz, signé le 1er août 1880 par Sarah Bernhardt (« quelle joie de me taire ») et son ami le comte Pierre Kapnist. Le livre mentionne aussi un rocher appelé depuis le « siège de Sarah Bernhardt », au conditionnel."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 121-122"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 121-122 — grille 7/10"
+  },
+  {
+    "id": "cap-pointe-du-raz-theatre-plogoff",
+    "place": "pointe-du-raz",
+    "info": "cap-i2102",
+    "type": "anecdote",
+    "title": "Le Théâtre de Plogoff",
+    "item": {
+      "title": "Le Théâtre de Plogoff",
+      "text": "Au printemps 1888, le grand tragédien Mounet-Sully, de la Comédie-Française, vient à la pointe du Raz après une représentation à Morlaix. Face au raz de Sein, il déclame Oceano Nox, le poème de Victor Hugo sur les marins disparus. Le journaliste Léon Durocher écrit : « Il fallait l'entendre là-bas, au Théâtre de Plogoff ».",
+      "note": 8,
+      "theme": "personnages"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 122, 124"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 122, 124 — grille 8/10",
+    "score": 8
+  },
+  {
+    "id": "cap-pointe-du-raz-chanteur-sauve-beurre",
+    "place": "pointe-du-raz",
+    "info": "cap-i2103",
+    "type": "anecdote",
+    "title": "Le chanteur sauvé par le beurre",
+    "item": {
+      "title": "Le chanteur sauvé par le beurre",
+      "text": "En septembre 1888, le baryton de l'Opéra Jean Lassalle glisse de la falaise et tombe de quelques mètres : il manque d'y perdre la vie et la voix. Selon Hyacinthe Le Carguet, il aurait été guéri grâce au beurre de la Semaine blanche, baratté entre la Pentecôte et la Trinité et censé se garder indéfiniment. Il en aurait trouvé vingt pots au village de Lescoff.",
+      "note": 7,
+      "theme": "croyances"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 124-125"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 124-125 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-pointe-du-raz-trou-satanique-flaubert",
+    "place": "pointe-du-raz",
+    "info": "cap-i2096",
+    "type": "anecdote",
+    "title": "Le « trou satanique » de Flaubert",
+    "item": {
+      "title": "Le « trou satanique » de Flaubert",
+      "text": "En 1847, Gustave Flaubert découvre la pointe du Raz. Il la qualifie de « trou satanique » et écrit que l'homme n'est pas fait pour vivre là, ni « pour supporter la nature à haute dose ».",
+      "note": 7,
+      "theme": "personnages"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 121"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 121 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-pointe-du-raz-touristes-assaillis-gare",
+    "place": "pointe-du-raz",
+    "info": "cap-i2077",
+    "type": "anecdote",
+    "title": "Touristes assaillis à la gare",
+    "item": {
+      "title": "Touristes assaillis à la gare",
+      "text": "Dès 1894, le train Youtar amène les touristes à Audierne, d'où cochers et voitures d'hôtels les conduisent à la pointe du Raz. La concurrence est rude : en juillet 1906, le commissaire de police signale des voyageurs assaillis par des commissionnaires rivaux, et réclame un service d'ordre à l'arrivée du train de 9 heures.",
+      "note": 7,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 116-118"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 116-118 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-pointe-du-raz-trois-hotels-bout-monde",
+    "place": "pointe-du-raz",
+    "info": "cap-i2080",
+    "type": "anecdote",
+    "title": "Trois hôtels au bout du monde",
+    "item": {
+      "title": "Trois hôtels au bout du monde",
+      "text": "En 1911, le guide Joanne recense trois hôtels à la pointe du Raz : l'hôtel de la Pointe, tenu par Madame Lapous, l'hôtel du Raz de Sein, bâti à 50 mètres du sémaphore, et l'Atlantic-Hôtel. Un pictogramme signale une chambre noire pour développer les photographies.",
+      "note": 7,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 118"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 118 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-pointe-du-raz-max-jacob-livre",
+    "place": "pointe-du-raz",
+    "info": "cap-i2086",
+    "type": "anecdote",
+    "title": "Max Jacob dans le livre d'or",
+    "item": {
+      "title": "Max Jacob dans le livre d'or",
+      "text": "Le livre d'or de la pension Lapous, à la pointe du Raz, est conservé au musée des Beaux-Arts de Quimper. On y trouve des dessins de Max Jacob, Lionel Floch et Henri Royer.",
+      "note": 7,
+      "theme": "patrimoine"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 118-119"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 118-119 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-pointe-du-raz-mon-ile-ils-sont",
+    "place": "pointe-du-raz",
+    "info": "cap-i2105",
+    "type": "anecdote",
+    "title": "« Sur mon île, ils sont encore plus pauvres »",
+    "item": {
+      "title": "« Sur mon île, ils sont encore plus pauvres »",
+      "text": "En 1903, un couple britannique, les Bell, loge à la pointe du Raz chez Madame Lapous, gérante d'hôtel et femme d'un marin de l'île de Sein. Selon leur récit, elle leur parle de « tant de veuves et d'enfants sans père », car la mer « un jour ou l'autre nous les prend ». Des enfants affamés guettent les restes des repas. Et elle ajoute : « Sur mon île, les gens sont encore plus pauvres ».",
+      "note": 7,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 125"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 125 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-ile-de-sein-date-cholera-coiffe-noire",
+    "place": "ile-de-sein",
+    "info": "cap-i2068",
+    "type": "note",
+    "title": "À vérifier : date du choléra et de la coiffe noire",
+    "item": {
+      "title": "À vérifier : date du choléra et de la coiffe noire",
+      "text": "La fiche (« La coiffe noire ») dit : « Vers 1880, une épidémie de choléra frappe l'île ». Le livre Cap-Sizun (2005, p. 113, d'après Henri Goardon) date le choléra de 1885-1886 et précise que la jibilinnen, coiffe noire des grands deuils portée un an, devient alors la coiffe de tous les jours."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 112-113"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 112-113 — grille 5/10"
+  },
+  {
+    "id": "cap-ile-de-sein-pilleurs-sauveteurs",
+    "place": "ile-de-sein",
+    "info": "cap-i2025",
+    "type": "anecdote",
+    "title": "De pilleurs à sauveteurs",
+    "item": {
+      "title": "De pilleurs à sauveteurs",
+      "text": "En 1841, le voyageur brestois Brousmiche note que, dans le Cap, on pille toujours les épaves, mais que les Sénans sont devenus des sauveteurs.",
+      "note": 6,
+      "theme": "drames-mer"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 93"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 93 — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "cap-ile-de-sein-ilien-pilleur-mer",
+    "place": "ile-de-sein",
+    "info": "cap-i2106",
+    "type": "anecdote",
+    "title": "L'îlien en pilleur de mer",
+    "item": {
+      "title": "L'îlien en pilleur de mer",
+      "text": "Dans les années 1840, le peintre Octave Penguilly L'Haridon peint l'« Homme de l'île de Sein » sous les traits d'un pilleur d'épaves, image qui colle alors à la réputation des îliens.",
+      "note": 7,
+      "theme": "patrimoine"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 125"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 125 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-ile-de-sein-reserve-pieds-marins",
+    "place": "ile-de-sein",
+    "info": "cap-i2081",
+    "type": "anecdote",
+    "title": "Réservé aux pieds marins",
+    "item": {
+      "title": "Réservé aux pieds marins",
+      "text": "En 1911, le guide Joanne signale deux hôtels à Sein, l'hôtel Valin et l'hôtel des Touristes. Mais il réserve l'excursion à ceux qui ne craignent pas la grande mer.",
+      "note": 6,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 118"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 118 — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "cap-ile-de-sein-ile-scene",
+    "place": "ile-de-sein",
+    "info": "cap-i2111",
+    "type": "anecdote",
+    "title": "L'île sur la scène",
+    "item": {
+      "title": "L'île sur la scène",
+      "text": "La romancière Jeanne Nabert, née à Pont-Croix, situe à l'île de Sein sa pièce La Lame sourde, montée par Charles Dullin au théâtre de l'Atelier, et son roman L'Îlienne, paru en 1946.",
+      "note": 7,
+      "theme": "patrimoine"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 123"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 123 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-baie-des-trepasses-neuf-aquarelles-coucher-soleil",
+    "place": "baie-des-trepasses",
+    "info": "cap-i3004",
+    "type": "anecdote",
+    "title": "Neuf aquarelles au coucher du soleil",
+    "item": {
+      "title": "Neuf aquarelles au coucher du soleil",
+      "text": "En 1865, le peintre Paul Huet s'installe face à la baie des Trépassés. Il peint neuf aquarelles du même paysage, à mesure que le soleil se couche. Peindre ainsi un lieu sous des lumières successives annonce la démarche de Monet.",
+      "note": 6,
+      "theme": "patrimoine"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 128"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 128 — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "cap-ile-de-sein-ile-tableaux-cottet",
+    "place": "ile-de-sein",
+    "info": "cap-i3010",
+    "type": "anecdote",
+    "title": "L'île dans les tableaux de Cottet",
+    "item": {
+      "title": "L'île dans les tableaux de Cottet",
+      "text": "Le peintre Charles Cottet travaille sur l'île au début du XXe siècle. Dans « La douleur », il peint le retour du corps d'un noyé sur le quai, au milieu des femmes en deuil. En 1909, il peint aussi « La jeune fille de l'île de Sein ».",
+      "note": 6,
+      "theme": "patrimoine"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 130"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 130 — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "cap-audierne-hotel-commerce-rendez-vous",
+    "place": "audierne",
+    "info": "cap-i3014",
+    "type": "anecdote",
+    "title": "L'hôtel du Commerce, rendez-vous des peintres",
+    "item": {
+      "title": "L'hôtel du Commerce, rendez-vous des peintres",
+      "text": "Entre les deux guerres, l'hôtel du Commerce accueille chaque été des peintres venus de toute l'Europe, mais aussi des États-Unis, du Canada et de Nouvelle-Zélande. Survage arrive en 1921, Ozenfant en 1929, Pierre de Belay en 1931.",
+      "note": 6,
+      "theme": "patrimoine"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 131"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 131 — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "cap-pointe-du-raz-reformulation-proposee-notre-dame",
+    "place": "pointe-du-raz",
+    "info": "cap-i3016",
+    "type": "note",
+    "title": "Reformulation proposée : Notre-Dame des Naufragés, un don",
+    "item": {
+      "title": "Reformulation proposée : Notre-Dame des Naufragés, un don",
+      "text": "Avant : Sur le plateau, la statue de Notre-Dame des Naufragés, œuvre du sculpteur Cyprian Godebski, regarde la mer, à côté du sémaphore.\nAprès : Sur le plateau, la statue de Notre-Dame des Naufragés, œuvre du sculpteur Cyprian Godebski, regarde la mer, à côté du sémaphore. Godebski en a fait don."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 131"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 131 — grille 6/10"
+  },
+  {
+    "id": "cap-pont-croix-hotel-peintres",
+    "place": "pont-croix",
+    "info": "cap-i3018",
+    "type": "anecdote",
+    "title": "Un hôtel pour les peintres",
+    "item": {
+      "title": "Un hôtel pour les peintres",
+      "text": "En 1891, François et Jeanne Gloaguen agrandissent l'hôtel des Voyageurs. Ils y aménagent trois ateliers de peintre et un billard. Des voitures emmènent les clients à la pointe du Raz. En 1897, le Portugais Da Silva peint sur un mur de la salle à manger quatre jeunes artistes barbus.",
+      "note": 6,
+      "theme": "patrimoine"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 132"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 132 — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "cap-pont-croix-peintres-bicyclette",
+    "place": "pont-croix",
+    "info": "cap-i3020",
+    "type": "anecdote",
+    "title": "Les peintres à bicyclette",
+    "item": {
+      "title": "Les peintres à bicyclette",
+      "text": "En 1896, le ferblantier Félix Albaret organise une sortie à bicyclette pour les peintres de Pont-Croix. Le groupe part à 6 heures et déjeune à Loctudy, à l'hôtel des Bains. Il rentre à 2 h 30 du matin, à la lueur de lanternes vénitiennes.",
+      "note": 6,
+      "theme": "insolite"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 133"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 133 — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "cap-pont-croix-matisse-chez-patissiere",
+    "place": "pont-croix",
+    "info": "cap-i3024",
+    "type": "anecdote",
+    "title": "Matisse chez la pâtissière",
+    "item": {
+      "title": "Matisse chez la pâtissière",
+      "text": "À l'été 1895, le jeune Henri Matisse quitte Belle-Île, découragé. Il s'installe à Pont-Croix avec sa compagne Camille. Il loge chez les Le Bars, pâtissiers rue d'Audierne, à l'angle actuel des rues Pasteur et des Marronniers. La pension lui coûte 60 francs par mois, moins de la moitié du prix de Belle-Île.",
+      "note": 8,
+      "theme": "personnages"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 134"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 134 — grille 8/10",
+    "score": 8
+  },
+  {
+    "id": "cap-pont-croix-desserte-nee-pont-croix",
+    "place": "pont-croix",
+    "info": "cap-i3025",
+    "type": "anecdote",
+    "title": "La Desserte est née à Pont-Croix",
+    "item": {
+      "title": "La Desserte est née à Pont-Croix",
+      "text": "En 1895, Matisse peint une vue de Pont-Croix depuis les berges du Goyen. À l'hôtel Gloaguen, il fait l'étude d'une table servie, avec une femme en coiffe du Cap. Cette étude est le point de départ de son tableau « La Desserte ».",
+      "note": 7,
+      "theme": "patrimoine"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 134"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 134 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-pointe-du-millier-matisse-beuzec",
+    "place": "pointe-du-millier",
+    "info": "cap-i3026",
+    "type": "anecdote",
+    "title": "Matisse à Beuzec",
+    "item": {
+      "title": "Matisse à Beuzec",
+      "text": "En 1895, Henri Matisse loge à Beuzec chez les Pérennès, qui tiennent à la fois une auberge, une épicerie et une cordonnerie. Il y peint « Village de Bretagne, la gardeuse de porc », conservé au musée Matisse de Nice.",
+      "note": 7,
+      "theme": "personnages"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 134"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 134 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-pointe-du-millier-chevalet-matisse-falaise",
+    "place": "pointe-du-millier",
+    "info": "cap-i3027",
+    "type": "anecdote",
+    "title": "Le chevalet de Matisse sur la falaise",
+    "item": {
+      "title": "Le chevalet de Matisse sur la falaise",
+      "text": "En 1895, deux fillettes de Beuzec, Marie, 12 ans, et Azénor, 9 ans, guident Matisse jusqu'à la falaise, près de la pointe du Millier. Selon le mari de Marie, Azénor portait la boîte de peinture et le peintre la faisait chanter. Bien plus tard, elle l'aurait revu à Nice, mais il ne l'aurait pas reconnue.",
+      "note": 7,
+      "theme": "personnages"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 134"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 134 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-pont-croix-modele-monument-morts",
+    "place": "pont-croix",
+    "info": "cap-i3039",
+    "type": "note",
+    "title": "À vérifier : le modèle du monument aux morts",
+    "item": {
+      "title": "À vérifier : le modèle du monument aux morts",
+      "text": "La fiche identifie le modèle comme Marianne Olivier, dite Marianne-an-Tocar, modiste qui a perdu son mari et deux enfants. Duigou et Le Boulanger (2005) parlent d'une femme qui a perdu trois fils, surnommée « Tante Marianne fri butun » (fri : nez, butun : tabac). Même personne sous deux surnoms, ou deux récits différents ? À vérifier auprès de la mairie ou des archives."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 137"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 137 — grille 6/10"
+  },
+  {
+    "id": "cap-ile-de-sein-point-culminant-largeur",
+    "place": "ile-de-sein",
+    "info": "cap-i3041",
+    "type": "note",
+    "title": "À vérifier : point culminant et largeur",
+    "item": {
+      "title": "À vérifier : point culminant et largeur",
+      "text": "La fiche donne un point culminant de 15 m au rocher du Kador et une largeur minimale de 30 m. Duigou et Le Boulanger (2005) donnent 6,50 m et 50 m. Le chiffre de 15 m vise peut-être le sommet du rocher et non le sol de l'île. À vérifier (IGN, mairie)."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 138"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 138 — grille 5/10"
+  },
+  {
+    "id": "cap-ile-de-sein-mer-droite-mer-gauche",
+    "place": "ile-de-sein",
+    "info": "cap-i3045",
+    "type": "anecdote",
+    "title": "La mer de droite et la mer de gauche",
+    "item": {
+      "title": "La mer de droite et la mer de gauche",
+      "text": "Les Sénans parlent de deux mers. Face au continent, la mer du sud est « mor diou », la mer de droite. La mer du nord est « mor kleï », la mer de gauche.",
+      "note": 7,
+      "theme": "langue"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 140"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 140 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-ile-de-sein-noms-rochers",
+    "place": "ile-de-sein",
+    "info": "cap-i3047",
+    "type": "anecdote",
+    "title": "Les noms des rochers",
+    "item": {
+      "title": "Les noms des rochers",
+      "text": "Autour de l'île, chaque rocher a son nom breton. Kestell veut dire « les châteaux », Guiveur « le grand chien », Meneï « la roche aux nids ». Miniounok, « la pierre écumante », est aussi appelé le Sphinx. Le monument de 1960 se dresse au Meneï.",
+      "note": 6,
+      "theme": "langue"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 140"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 140 — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "cap-ile-de-sein-pas-emporter-ile",
+    "place": "ile-de-sein",
+    "info": "cap-i3049",
+    "type": "anecdote",
+    "title": "Ne pas emporter l'île",
+    "item": {
+      "title": "Ne pas emporter l'île",
+      "text": "Les visiteurs repartaient souvent avec des galets. Des tonnes ont ainsi quitté l'île, pour être souvent jetées sur le continent. Les Sénans affichent donc ce message : « Si vous repartez avec des galets, c'est notre île que vous emportez ! »",
+      "note": 6,
+      "theme": "insolite"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 141"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 141 — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "cap-ile-de-sein-plus-besoin-vent-que",
+    "place": "ile-de-sein",
+    "info": "cap-i3051",
+    "type": "anecdote",
+    "title": "Plus besoin de vent que d'abri",
+    "item": {
+      "title": "Plus besoin de vent que d'abri",
+      "text": "Au début du XXe siècle, on propose aux Sénans de planter des pins maritimes pour protéger l'île. Ils refusent : ils ont « plus besoin de vent que d'abri ».",
+      "note": 6,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 141"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 141 — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "cap-ile-de-sein-digue-porkaik-1989",
+    "place": "ile-de-sein",
+    "info": "cap-i3057",
+    "type": "anecdote",
+    "title": "La digue de Porkaïk, 1989",
+    "item": {
+      "title": "La digue de Porkaïk, 1989",
+      "text": "Le 18 décembre 1989, la mer emporte la digue de Porkaïk. L'eau envahit une vingtaine de maisons. L'île, à 1,50 m d'altitude en moyenne, reste à la merci des grandes marées de tempête.",
+      "note": 6,
+      "theme": "drames-mer"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 143"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 143 — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "cap-ile-de-sein-date-cholera-nom-coiffe",
+    "place": "ile-de-sein",
+    "info": "cap-i3060",
+    "type": "note",
+    "title": "À vérifier : la date du choléra et le nom de la coiffe",
+    "item": {
+      "title": "À vérifier : la date du choléra et le nom de la coiffe",
+      "text": "La fiche place l'épidémie qui fait adopter la coiffe noire « vers 1880 » et nomme la coiffe « chupelienn ». Duigou et Le Boulanger (2005) datent l'épidémie de décembre 1885 à janvier 1886 (78 malades, 24 morts) et nomment la coiffe « jibilinnen ». Ils signalent aussi une épidémie en 1849. Graphie et date à vérifier."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 144"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 144 — grille 6/10"
+  },
+  {
+    "id": "cap-ile-de-sein-vache-pauline-figurante",
+    "place": "ile-de-sein",
+    "info": "cap-i3061",
+    "type": "anecdote",
+    "title": "La vache à Pauline, figurante",
+    "item": {
+      "title": "La vache à Pauline, figurante",
+      "text": "Les Sénans élevaient quelques vaches pour le lait. L'une d'elles, « la vache à Pauline », a fait de la figuration dans le film « Dieu a besoin des hommes », tourné sur l'île. La dernière vache de l'île disparaît en 1952.",
+      "note": 6,
+      "theme": "insolite"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 143"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 143 — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "cap-ile-de-sein-noms-quais",
+    "place": "ile-de-sein",
+    "info": "cap-i3062",
+    "type": "anecdote",
+    "title": "Les noms des quais",
+    "item": {
+      "title": "Les noms des quais",
+      "text": "Le quai Nord a longtemps été le « quai des Paimpolais » : les pêcheurs de Loguivy-de-la-Mer s'y installaient l'été. Le quai Sud, le « quai des Îliens », devient après la guerre le « quai des Français Libres », en souvenir de juin 1940.",
+      "note": 6,
+      "theme": "patrimoine"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 144"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 144 — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "cap-ile-de-sein-senans-port-bessin",
+    "place": "ile-de-sein",
+    "info": "cap-i3065",
+    "type": "anecdote",
+    "title": "Les Sénans de Port-en-Bessin",
+    "item": {
+      "title": "Les Sénans de Port-en-Bessin",
+      "text": "Dans les années 1950, les Sénans vont pêcher la coquille Saint-Jacques en rade de Brest. L'hiver 1962-1963, la rade gèle : ils partent vers la baie de Saint-Brieuc. En 1972, une quarantaine d'entre eux s'installent à Port-en-Bessin, en Normandie.",
+      "note": 5,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 144"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 144 — grille 5/10",
+    "score": 5
+  },
+  {
+    "id": "cap-ile-de-sein-fanch-senan-devenu-pretre",
+    "place": "ile-de-sein",
+    "info": "cap-i3067",
+    "type": "anecdote",
+    "title": "Fañch ar Su, le Sénan devenu prêtre",
+    "item": {
+      "title": "Fañch ar Su, le Sénan devenu prêtre",
+      "text": "En 1613, le missionnaire Michel Le Nobletz confie la vie religieuse de l'île à François Guilcher. On l'appelle « Fañch ar Su », François du Sud, car il est né près du quai Sud. Devenu veuf, il part à Landévennec pour devenir prêtre. Les Îliens paient sa pension.",
+      "note": 7,
+      "theme": "personnages"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 145"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 145 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-ile-de-sein-dates-inscription-eglise",
+    "place": "ile-de-sein",
+    "info": "cap-i3069",
+    "type": "note",
+    "title": "À vérifier : dates et inscription de l'église",
+    "item": {
+      "title": "À vérifier : dates et inscription de l'église",
+      "text": "La fiche date l'église de 1898 à 1901 et cite une inscription en breton. Duigou et Le Boulanger (2005) donnent 1901-1902 et citent une plaque latine : « Stat virtute Dei et sudore plebis ». Les deux inscriptions existent peut-être. À vérifier sur place et auprès de la paroisse."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 145"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 145 — grille 6/10"
+  },
+  {
+    "id": "cap-ile-de-sein-joie-defunts",
+    "place": "ile-de-sein",
+    "info": "cap-i3070",
+    "type": "anecdote",
+    "title": "Joie aux défunts",
+    "item": {
+      "title": "Joie aux défunts",
+      "text": "Selon Charles Le Goffic, les Sénans se saluaient autrefois par « Joa d'an anaon ! », joie aux défunts. On répondait : « Amen ! Ha war eneou ho re ! », Amen, et aux âmes des vôtres. Le souvenir des morts était présent jusque dans le bonjour.",
+      "note": 7,
+      "theme": "langue"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 146"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 146 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-ile-de-sein-noce-cimetiere",
+    "place": "ile-de-sein",
+    "info": "cap-i3071",
+    "type": "anecdote",
+    "title": "La noce au cimetière",
+    "item": {
+      "title": "La noce au cimetière",
+      "text": "À Sein, après le mariage, toute la noce se rend au cimetière. Chacun va « faire ses tombes » et prier sur celles de ses proches avant la fête.",
+      "note": 6,
+      "theme": "croyances"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 146"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 146 — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "cap-ile-de-sein-fausse-veuve-renouf",
+    "place": "ile-de-sein",
+    "info": "cap-i3073",
+    "type": "anecdote",
+    "title": "La fausse veuve de Renouf",
+    "item": {
+      "title": "La fausse veuve de Renouf",
+      "text": "En 1880, « La Veuve de l'île de Sein » d'Émile Renouf émeut le public du Salon. La scène est pourtant composée. Le cimetière est imaginaire et le modèle, Anna-Brigitte Thymeur, surnommée « Chitic », n'a jamais été mariée. Selon Le Goffic, on la montrait pourtant aux touristes comme la veuve du tableau.",
+      "note": 8,
+      "theme": "personnages"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 147"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 147 — grille 8/10",
+    "score": 8
+  },
+  {
+    "id": "cap-ile-de-sein-parker-1726",
+    "place": "ile-de-sein",
+    "info": "cap-i3075",
+    "type": "anecdote",
+    "title": "Le Parker, 1726",
+    "item": {
+      "title": "Le Parker, 1726",
+      "text": "Le 28 janvier 1726, le navire anglais Parker se perd devant l'île. Un pêcheur qui veut secourir l'équipage en est empêché. La cargaison de blé et de farine est ensuite pillée. C'est le seul cas de pillage de l'île jugé par l'Amirauté.",
+      "note": 5,
+      "theme": "drames-mer"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 148"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 148 — grille 5/10",
+    "score": 5
+  },
+  {
+    "id": "cap-ile-de-sein-helene-naufrage-cinema",
+    "place": "ile-de-sein",
+    "info": "cap-i3078",
+    "type": "anecdote",
+    "title": "L'Hélène, naufrage de cinéma",
+    "item": {
+      "title": "L'Hélène, naufrage de cinéma",
+      "text": "En décembre 1929, le vapeur danois Hélène s'échoue sur la grève de Biliog Vraz. Le remorqueur Iroise du commandant Malbert tente en vain de le sauver. 15 des 19 marins survivent. Roger Vercel en tire le roman « Remorques », adapté au cinéma par Jean Grémillon avec Jean Gabin et Michèle Morgan.",
+      "note": 7,
+      "theme": "drames-mer"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 148"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 148 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-phare-vieille-aclene-helene",
+    "place": "phare-vieille",
+    "info": "cap-i3079",
+    "type": "note",
+    "title": "À vérifier : l'Aclene ou l'Hélène ?",
+    "item": {
+      "title": "À vérifier : l'Aclene ou l'Hélène ?",
+      "text": "La fiche parle du cargo danois Aclene, perdu près du Loch en décembre 1929. Duigou et Le Boulanger (2005) parlent du vapeur danois Hélène, échoué à Sein sur la grève de Biliog Vraz le même mois. Même navire mal orthographié, ou deux naufrages de la même tempête ? À vérifier dans la presse de décembre 1929."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 148"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 148 — grille 5/10"
+  },
+  {
+    "id": "cap-ile-de-sein-navire-cote-eglise",
+    "place": "ile-de-sein",
+    "info": "cap-i3080",
+    "type": "anecdote",
+    "title": "Un navire à la côte pour l'église",
+    "item": {
+      "title": "Un navire à la côte pour l'église",
+      "text": "Vers 1900, le docteur Chabannes remarque dans les maisons des bouteilles étiquetées au nom d'un naufrage et à sa date : Gironde, Guyenne, Mercedes… Un habitant lui confie : « Ah ! Monsieur, il nous faudrait un navire à la côte pour nous aider à reconstruire notre église ! »",
+      "note": 6,
+      "theme": "insolite"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 149"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 149 — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "cap-ile-de-sein-galet-proprietaire",
+    "place": "ile-de-sein",
+    "info": "cap-i3081",
+    "type": "anecdote",
+    "title": "Le galet du propriétaire",
+    "item": {
+      "title": "Le galet du propriétaire",
+      "text": "Le bois rejeté par la mer est précieux sur une île sans arbres. Celui qui trouve une pièce d'épave pose un galet dessus : le bois est à lui, et personne n'y touche.",
+      "note": 6,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 149"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 149 — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "cap-ile-de-sein-noce-war-song-1918",
+    "place": "ile-de-sein",
+    "info": "cap-i3082",
+    "type": "anecdote",
+    "title": "La noce du War Song, 1918",
+    "item": {
+      "title": "La noce du War Song, 1918",
+      "text": "Le 15 janvier 1918, le vapeur britannique War Song est torpillé au large de Sein. Son canot chavire dans les brisants. Ce jour-là, on célèbre une noce. Les invités, dont des soldats en permission, quittent la table, hissent une barque par-dessus la digue et partent à la rame. Une partie de l'équipage est sauvée. Un tableau de la salle du conseil municipal rappelle ce sauvetage.",
+      "note": 8,
+      "theme": "drames-mer"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 149"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 149 — grille 8/10",
+    "score": 8
+  },
+  {
+    "id": "cap-phare-tevennec-reformulation-proposee-seduisant-1796",
+    "place": "phare-tevennec",
+    "info": "cap-i3085",
+    "type": "note",
+    "title": "Reformulation proposée : Le Séduisant, 1796",
+    "item": {
+      "title": "Reformulation proposée : Le Séduisant, 1796",
+      "text": "Avant : Plusieurs centaines d'hommes y meurent.\nAprès : Plusieurs centaines d'hommes y meurent. Les pêcheurs de Sein en ramènent pourtant environ 700, sur quelque 1 300 marins et soldats à bord. L'île, qui compte 350 habitants, partage ses réserves avec eux pendant plusieurs jours."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 150"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 150 — grille 6/10"
+  },
+  {
+    "id": "cap-ile-de-sein-trois-abris-canot",
+    "place": "ile-de-sein",
+    "info": "cap-i3086",
+    "type": "anecdote",
+    "title": "Trois abris pour un canot",
+    "item": {
+      "title": "Trois abris pour un canot",
+      "text": "Le premier canot de sauvetage de l'île, le Sainte-Marie, arrive en 1866. Son abri de Pordever est à sec à marée basse. Celui de Porkaïk, en 1878, oblige à haler le canot sur 500 m. Il faut attendre 1904 pour l'abri de Men-Brial, aujourd'hui musée du Sauvetage.",
+      "note": 6,
+      "theme": "patrimoine"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 150"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 150 — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "cap-phare-vieille-duperre-plate-1978",
+    "place": "phare-vieille",
+    "info": "cap-i3087",
+    "type": "anecdote",
+    "title": "Le Duperré sur la Plate, 1978",
+    "item": {
+      "title": "Le Duperré sur la Plate, 1978",
+      "text": "Dans la nuit du 12 au 13 janvier 1978, le Duperré s'échoue sur la Plate, à deux pas du phare de la Vieille. Le canot de sauvetage de Sein, mené par Édouard Guilcher, ramène 217 hommes. Le canot en sort très abîmé. Son équipage est reçu à l'Élysée le 14 juillet suivant.",
+      "note": 7,
+      "theme": "drames-mer"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 151"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 151 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-ile-de-sein-217-hommes-duperre",
+    "place": "ile-de-sein",
+    "info": "cap-i3088",
+    "type": "anecdote",
+    "title": "217 hommes du Duperré",
+    "item": {
+      "title": "217 hommes du Duperré",
+      "text": "En janvier 1978, le Duperré s'échoue près de la Vieille. Le canot de Sein, avec le patron Édouard Guilcher et le mécanicien Denis Porsmoguer, ramène 217 hommes. Guilcher reçoit la Légion d'honneur, et l'équipage est reçu à l'Élysée le 14 juillet.",
+      "note": 6,
+      "theme": "drames-mer"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 151"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 151 — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "cap-ile-de-sein-poste-hotel-ocean",
+    "place": "ile-de-sein",
+    "info": "cap-i3090",
+    "type": "anecdote",
+    "title": "Le poste de l'hôtel de l'Océan",
+    "item": {
+      "title": "Le poste de l'hôtel de l'Océan",
+      "text": "Le 22 juin 1940, l'appel du général de Gaulle est rediffusé. Les Sénans l'écoutent sur un poste à batteries posé à la fenêtre de l'hôtel de l'Océan, quai Sud. Ce poste a ensuite été donné à l'Ordre de la Libération.",
+      "note": 6,
+      "theme": "guerres"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 152"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 152 — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "cap-ile-de-sein-combien-engages-morts",
+    "place": "ile-de-sein",
+    "info": "cap-i3092",
+    "type": "note",
+    "title": "À vérifier : combien d'engagés et de morts ?",
+    "item": {
+      "title": "À vérifier : combien d'engagés et de morts ?",
+      "text": "La fiche compte 133 Îliens partis en Angleterre et 18 morts au combat. Duigou et Le Boulanger (2005) donnent 141 Sénans engagés et 32 morts. Les chiffres dépendent peut-être de qui l'on compte (départs de 1940, engagés plus tardifs, marins morts en mer). À vérifier auprès de la mairie ou de l'Ordre de la Libération."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 153"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 153 — grille 6/10"
+  },
+  {
+    "id": "cap-ile-de-sein-fest-vag-fete-bateau",
+    "place": "ile-de-sein",
+    "info": "cap-i3098",
+    "type": "anecdote",
+    "title": "Fest ar vag, la fête du bateau",
+    "item": {
+      "title": "Fest ar vag, la fête du bateau",
+      "text": "Le jeudi avant le dimanche gras, chaque équipage fête le « Fest ar vag », la fête du bateau. Un bateau taillé dans une croûte de pain pend au plafond. On le décroche et on partage le pain. Un nouveau bateau est taillé, hissé et descendu trois fois au chant du Veni Creator. Si la mer a pris un marin dans l'année, on chante le De profundis.",
+      "note": 7,
+      "theme": "croyances"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 156"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 156 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-ile-de-sein-118-bateaux-deux",
+    "place": "ile-de-sein",
+    "info": "cap-i3099",
+    "type": "anecdote",
+    "title": "De 118 bateaux à deux",
+    "item": {
+      "title": "De 118 bateaux à deux",
+      "text": "En 1930, 118 bateaux de pêche sont armés à Sein. En 2005, il n'en reste que deux, l'Ondine et le Patience. Les anciens craignent alors que le projet de parc marin limite encore la pêche.",
+      "note": 5,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 156"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 156 — grille 5/10",
+    "score": 5
+  },
+  {
+    "id": "cap-phare-sein-reformulation-proposee-homards-pied",
+    "place": "phare-sein",
+    "info": "cap-i3102",
+    "type": "note",
+    "title": "Reformulation proposée : Des homards au pied du phare",
+    "item": {
+      "title": "Reformulation proposée : Des homards au pied du phare",
+      "text": "Avant : Elle fonctionne de 1978 à 1986, sans atteindre ses objectifs : l'eau est trop froide.\nAprès : Elle fonctionne de 1978 à 1986, sans atteindre ses objectifs : l'eau est trop froide. Le site sert ensuite à l'affinage des huîtres, une activité à l'arrêt depuis 1999."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 160"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 160 — grille 5/10"
+  },
+  {
+    "id": "cap-phare-sein-ile-vue-phare",
+    "place": "phare-sein",
+    "info": "cap-i3103",
+    "type": "anecdote",
+    "title": "L'île vue du phare",
+    "item": {
+      "title": "L'île vue du phare",
+      "text": "Les photos prises du haut du phare dans les années 1930 montrent une île cultivée jusqu'au moindre recoin. Le travail de la terre revenait aux femmes : selon le docteur Chabannes, en 1900, un homme se serait cru « déshonoré s'il prenait la bêche ».",
+      "note": 6,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 160"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 160 — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "cap-ile-de-sein-auberges",
+    "place": "ile-de-sein",
+    "info": "cap-i3106",
+    "type": "note",
+    "title": "À vérifier : 21 ou 24 auberges ?",
+    "item": {
+      "title": "À vérifier : 21 ou 24 auberges ?",
+      "text": "La fiche cite Lucien Boulain (1893) : 21 auberges pour 805 habitants. Duigou et Le Boulanger (2005) citent le même auteur avec 24 auberges. Ils ajoutent « 27 débits et pas un hôtel » selon Le Goffic, et 23 débits en 1954 pour 1 131 habitants. Relire le texte de Boulain."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 160"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 160 — grille 4/10"
+  },
+  {
+    "id": "cap-phare-sein-voiture-gardiens",
+    "place": "phare-sein",
+    "info": "cap-i3108",
+    "type": "anecdote",
+    "title": "La voiture des gardiens",
+    "item": {
+      "title": "La voiture des gardiens",
+      "text": "Sein n'interdit pas les voitures, mais elles sont rares. Autrefois, les gardiens du phare en avaient une pour conduire les enfants à l'école les jours de tempête. Aujourd'hui, un camion-citerne livre le fioul des groupes électrogènes qui, au phare, produisent le courant de l'île.",
+      "note": 7,
+      "theme": "insolite"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 161"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 161 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-ile-de-sein-six-collegiens-trois-professeurs",
+    "place": "ile-de-sein",
+    "info": "cap-i3109",
+    "type": "anecdote",
+    "title": "Six collégiens, trois professeurs",
+    "item": {
+      "title": "Six collégiens, trois professeurs",
+      "text": "En 2004-2005, l'antenne du collège des Îles du Ponant à Sein compte 6 élèves répartis sur quatre niveaux, pour 3 professeurs. Le livre de Duigou et Le Boulanger la présente comme « le plus petit collège de France ».",
+      "note": 6,
+      "theme": "insolite"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 163"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 163 — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "cap-phare-tevennec-cinq-ans-terrasse-quatre",
+    "place": "phare-tevennec",
+    "info": "cap-i4037",
+    "type": "anecdote",
+    "title": "Cinq ans sur une terrasse de quatre mètres",
+    "item": {
+      "title": "Cinq ans sur une terrasse de quatre mètres",
+      "text": "En décembre 1900, Marie Le Gloanec, de Penmarc'h, rejoint à Tévennec son mari, le gardien Louis Quéméré, avec leur fils de neuf mois. Trois autres enfants naissent ensuite : après chaque accouchement, à Penmarc'h ou à Sein, elle revient sur le rocher. La famille vit cinq ans entre le bas du phare et une terrasse de quatre mètres sur deux. Pendant l'hiver 1903, elle n'est ravitaillée que deux fois en soixante jours, et l'eau de mer rend saumâtre l'eau de la citerne. Louis obtient ensuite un poste moins exposé, à l'île aux Moutons.",
+      "note": 9,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 170"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 170 — grille 9/10",
+    "score": 9
+  },
+  {
+    "id": "cap-phare-ar-men-digues-contre-bras",
+    "place": "phare-ar-men",
+    "info": "cap-i4029",
+    "type": "anecdote",
+    "title": "Des digues contre des bras",
+    "item": {
+      "title": "Des digues contre des bras",
+      "text": "Pour recruter, l'ingénieur forme à Sein une commission avec le syndic, cinq pilotes et un vieux pêcheur qui avait aidé Beautemps-Beaupré. Les Sénans refusent d'abord : pour eux, seule la pêche est digne d'un marin, et ils proposent seulement de conduire les ouvriers du continent sur les rochers. Ils changent d'avis après le premier débarquement de 1867, quand l'État promet de réparer les digues de l'île, ébranlées par les raz-de-marée de 1865 et 1866. Beaucoup d'Îliens font alors équipe avec des maçons du Cap-Sizun.",
+      "note": 8,
+      "theme": "personnages"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 169-170"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 169-170 — grille 8/10",
+    "score": 8
+  },
+  {
+    "id": "cap-phare-ar-men-nouveau-cimetiere",
+    "place": "phare-ar-men",
+    "info": "cap-i4027",
+    "type": "anecdote",
+    "title": "« Le nouveau cimetière »",
+    "item": {
+      "title": "« Le nouveau cimetière »",
+      "text": "Sur huit milles à l'ouest de Sein, la chaussée est une herse de roches dont certaines ne se découvrent qu'aux grandes marées. Les Sénans l'appellent Ar vered nevez, « le nouveau cimetière ». En 1817, l'hydrographe Beautemps-Beaupré écrit sur sa carte que tout navire qui la traverse sans un bon pilote de l'île ne doit son salut qu'à un heureux hasard.",
+      "note": 8,
+      "theme": "langue"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 169"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 169 — grille 8/10",
+    "score": 8
+  },
+  {
+    "id": "cap-ile-de-sein-reformulation-proposee-tournage-mer",
+    "place": "ile-de-sein",
+    "info": "cap-i4012",
+    "type": "note",
+    "title": "Reformulation proposée : Le tournage de La Mer et les jours",
+    "item": {
+      "title": "Reformulation proposée : Le tournage de La Mer et les jours",
+      "text": "Avant : Ils participèrent à un sauvetage en mer et à la relève des gardiens de phare par gros temps. Un naufrage réel a été filmé pendant le tournage. Puis vint le drame : pris par le mal de mer, Alain Kaminker refusa de rentrer, s'entêta, et fut emporté par une lame de fond.\nAprès : Ils participèrent à un sauvetage en mer et à la relève des gardiens de phare par gros temps. Un naufrage réel a été filmé pendant le tournage : celui de l'Anne-Gaston, chalutier de Concarneau perdu le 15 novembre 1958. Puis vint le drame : pris par le mal de mer, Alain Kaminker refusa de rentrer, s'entêta, et fut emporté par une lame de fond. C'était le 11 décembre 1958, à bord du canot de sauvetage Vice-Amiral Touchard. Son corps, retrouvé le lendemain sur une grève, repose dans le cimetière de l'île."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 164-165"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 164-165 — grille 8/10"
+  },
+  {
+    "id": "cap-pointe-du-raz-pors-loubous-porte-france",
+    "place": "pointe-du-raz",
+    "info": "cap-i4059",
+    "type": "anecdote",
+    "title": "Pors Loubous, porte de la France libre",
+    "item": {
+      "title": "Pors Loubous, porte de la France libre",
+      "text": "Une des premières missions de la France libre passe par Plogoff. Le 5 septembre 1940, Jan Doornik débarque à Pors Loubous, suivi le 22 décembre du capitaine de corvette Honoré d'Estienne d'Orves, venu monter un réseau de renseignement. Trahis par leur radio, ils sont fusillés au Mont-Valérien le 29 août 1941 avec Maurice Barlier. Une famille de Penneac'h, en Plogoff, les avait aidés.",
+      "note": 8,
+      "theme": "guerres"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 178-179"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 178-179 — grille 8/10",
+    "score": 8
+  },
+  {
+    "id": "cap-phare-ar-men-allume-aout-1881",
+    "place": "phare-ar-men",
+    "info": "cap-i4031",
+    "type": "note",
+    "title": "À vérifier : allumé le 8 ou le 30 août 1881 ?",
+    "item": {
+      "title": "À vérifier : allumé le 8 ou le 30 août 1881 ?",
+      "text": "La fiche donne une mise en service le 30 août 1881. Le livre Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein (Palantines, 2005) écrit que le phare est allumé le 8 août 1881. Vérifier dans les archives du service des Phares et balises."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 170"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 170 — grille 7/10"
+  },
+  {
+    "id": "cap-phare-ar-men-premier-debarquement-avril-mai",
+    "place": "phare-ar-men",
+    "info": "cap-i4030",
+    "type": "note",
+    "title": "À vérifier : premier débarquement le 16 avril ou le 16 mai 1867 ?",
+    "item": {
+      "title": "À vérifier : premier débarquement le 16 avril ou le 16 mai 1867 ?",
+      "text": "La frise de la fiche place le débarquement de 15 minutes sur la roche le 16 mai 1867. Le livre Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein (Palantines, 2005) le date du 16 avril 1867."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 170"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 170 — grille 7/10"
+  },
+  {
+    "id": "cap-phare-ar-men-reformulation-proposee-ecrivain-gardien",
+    "place": "phare-ar-men",
+    "info": "cap-i4007",
+    "type": "note",
+    "title": "Reformulation proposée : Un écrivain gardien",
+    "item": {
+      "title": "Reformulation proposée : Un écrivain gardien",
+      "text": "Avant : L'écrivain Jean-Pierre Abraham a été gardien d'Ar-Men de 1959 à 1963. Il en a tiré Armen, journal de bord poétique d'un hiver sur le phare.\nAprès : L'écrivain Jean-Pierre Abraham a été gardien d'Ar-Men de 1959 à 1963. Il en a tiré Armen, journal de bord poétique d'un hiver sur le phare. Il avait publié son premier livre, Le Vent, à 20 ans, et découvert Ar-Men pendant son service dans la Marine, avant de passer l'école des gardiens. Entre deux relèves, il logeait au Grand Monarque, la cité des gardiens de l'île de Sein."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 164"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 164 — grille 7/10"
+  },
+  {
+    "id": "cap-phare-tevennec-kerz-kuit",
+    "place": "phare-tevennec",
+    "info": "cap-i4035",
+    "type": "anecdote",
+    "title": "« Kerz kuit ! »",
+    "item": {
+      "title": "« Kerz kuit ! »",
+      "text": "Selon le récit transmis, les gardiens de Tévennec entendaient des voix leur crier « Kerz kuit ! Kerz kuit ! » (« Va-t'en ! Va-t'en ! »). L'exorcisme n'y changea rien. Pour l'auteur du livre, ces voix étaient sans doute celles de la mer qui s'engouffre dans une grotte sous le phare.",
+      "note": 7,
+      "theme": "croyances"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 170"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 170 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-phare-vieille-petite-vieille-decapitee",
+    "place": "phare-vieille",
+    "info": "cap-i4041",
+    "type": "anecdote",
+    "title": "La Petite Vieille décapitée",
+    "item": {
+      "title": "La Petite Vieille décapitée",
+      "text": "En 1887, on commence la tourelle de la Plate, surnommée « la Petite Vieille », au pied du phare. En 1896, presque achevée, elle est décapitée à deux mètres de sa base par un vapeur. Reconstruite de 1897 à 1905, elle aura demandé en tout plus de vingt ans de chantier. On la voit toujours depuis la pointe du Raz.",
+      "note": 7,
+      "theme": "drames-mer"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 171"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 171 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-ile-de-sein-meme-million",
+    "place": "ile-de-sein",
+    "info": "cap-i4010",
+    "type": "anecdote",
+    "title": "« Même pour un million ! »",
+    "item": {
+      "title": "« Même pour un million ! »",
+      "text": "Pendant l'hiver 1929-1930, Jean Epstein est le premier cinéaste à tourner à Sein, pour son film Mor Vran. Au début, aucun Îlien ne veut faire de figuration, « même pour un million ! ». La confiance vient peu à peu, et de nombreuses scènes de la vie de l'île sont tournées avec les habitants.",
+      "note": 7,
+      "theme": "personnages"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 164"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 164 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-ile-de-sein-modeles-veuve-ile-sein",
+    "place": "ile-de-sein",
+    "info": "cap-i4015",
+    "type": "anecdote",
+    "title": "Les modèles de La Veuve de l'île de Sein",
+    "item": {
+      "title": "Les modèles de La Veuve de l'île de Sein",
+      "text": "Deux Sénans ont posé pour Émile Renouf : une jeune femme, Anna-Brigitte Thymeur, dite « Chitic », et un enfant, Nicolas Guilcher. Le tableau reçoit une médaille au Salon de Paris de 1880 et le musée des Beaux-Arts de Quimper l'achète aussitôt.",
+      "note": 7,
+      "theme": "personnages"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 165"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 165 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-pointe-du-raz-feu-rentrer-sein",
+    "place": "pointe-du-raz",
+    "info": "cap-i4024",
+    "type": "anecdote",
+    "title": "Un feu pour rentrer à Sein",
+    "item": {
+      "title": "Un feu pour rentrer à Sein",
+      "text": "Les Îliens qui revenaient de campagne en mer allumaient un feu à la pointe du Raz. Chaque famille avait sa roche bien à elle. Dès que le signal était reconnu depuis Sein, une barque partait les chercher.",
+      "note": 7,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 168"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 168 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-pointe-du-raz-pas-trop-negative",
+    "place": "pointe-du-raz",
+    "info": "cap-i4103",
+    "type": "anecdote",
+    "title": "« Pas trop négative »",
+    "item": {
+      "title": "« Pas trop négative »",
+      "text": "Pour présenter la centrale prévue à Feunteun Aod, EDF publie une plaquette intitulée « Centrale de Plogoff, insertion dans le site ». Son architecte, P. Andreu, y conclut qu'une centrale nucléaire dans un lieu aussi chargé de valeur symbolique « n'est pas, au plan architectural, trop négative ». Le photomontage montre quatre réacteurs alignés au bord de la falaise.",
+      "note": 7,
+      "theme": "insolite"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 203"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 203 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-audierne-aventurier-pionnier-mauritanie",
+    "place": "audierne",
+    "info": "cap-i4066",
+    "type": "anecdote",
+    "title": "L'Aventurier, pionnier de la Mauritanie",
+    "item": {
+      "title": "L'Aventurier, pionnier de la Mauritanie",
+      "text": "En 1906, l'Audiernais Lojou part avec son bateau l'Aventurier et découvre les fonds à langoustes de Mauritanie. Ses compatriotes ne le suivent pas : ce sont les Douarnenistes qui exploitent ce « nouvel Eldorado » de la langouste rose.",
+      "note": 7,
+      "theme": "personnages"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 180"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 180 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-phare-sein-reformulation-proposee-courant-ile",
+    "place": "phare-sein",
+    "info": "cap-i4003",
+    "type": "note",
+    "title": "Reformulation proposée : Le courant de l'île",
+    "item": {
+      "title": "Reformulation proposée : Le courant de l'île",
+      "text": "Avant : Dans le même enclos se trouve la centrale électrique qui fournit le courant à toute l'île : c'est elle qui a permis de garder le phare habité. Le 31 décembre 2015, l'État l'inscrit monument historique, avec la tour en totalité, les façades et toitures des bâtiments annexes et le sol du phare.\nAprès : Dans le même enclos se trouve la centrale électrique qui fournit le courant à toute l'île : c'est elle qui a permis de garder le phare habité. Ses groupes électrogènes tournent au fioul apporté par bateau, car les courants du raz ont fait échouer tous les câbles posés jadis pour le télégraphe. Le 31 décembre 2015, l'État l'inscrit monument historique, avec la tour en totalité, les façades et toitures des bâtiments annexes et le sol du phare."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 162"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 162 — grille 6/10"
+  },
+  {
+    "id": "cap-ile-de-sein-faux-phare-elisa",
+    "place": "ile-de-sein",
+    "info": "cap-i4013",
+    "type": "anecdote",
+    "title": "Un faux phare pour Elisa",
+    "item": {
+      "title": "Un faux phare pour Elisa",
+      "text": "En 1994, Jean Becker tourne à Sein Elisa, avec Gérard Depardieu et Vanessa Paradis, et de nombreux Sénans font de la figuration. Pour la scène finale, la corne de brume du Guéveur est déguisée en phare.",
+      "note": 6,
+      "theme": "insolite"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 165"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 165 — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "cap-ile-de-sein-fumee-jean-vieux",
+    "place": "ile-de-sein",
+    "info": "cap-i4023",
+    "type": "legend",
+    "title": "La fumée de Jean le Vieux",
+    "item": {
+      "title": "La fumée de Jean le Vieux",
+      "text": "Sur le plateau du Toull tan (« le trou du feu »), à Lescoff, brûlait jadis un feu qu'on appelait « le bouquet de Jean le Vieux ». Les Sénans lisaient le temps dans sa fumée : vers la baie d'Audierne, vent d'amont ; vers la baie de Douarnenez, vent bas ; toute droite, tempête d'ouest et navires à la côte.",
+      "truth": "Tradition rapportée par Noël Le Hénaff dans le livre de 2005, sans autre source. La coutume de brûler de la paille au Toull tan se serait perdue à la fin du XVIIIe siècle."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 168"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 168 — grille 6/10"
+  },
+  {
+    "id": "cap-audierne-deux-bateaux-coules-1917",
+    "place": "audierne",
+    "info": "cap-i4044",
+    "type": "anecdote",
+    "title": "Deux bateaux coulés en 1917",
+    "item": {
+      "title": "Deux bateaux coulés en 1917",
+      "text": "Le 1er avril 1917, un sous-marin allemand coule deux bateaux d'Audierne, la Jolie Brise et la Providence de Dieu. Le naufrage fait 19 morts et laisse 43 orphelins.",
+      "note": 6,
+      "theme": "guerres"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 174"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 174 — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "cap-audierne-bal-hotel-dunes",
+    "place": "audierne",
+    "info": "cap-i4061",
+    "type": "anecdote",
+    "title": "Le bal de l'hôtel des Dunes",
+    "item": {
+      "title": "Le bal de l'hôtel des Dunes",
+      "text": "Sous l'Occupation, une patrouille allemande tire à travers les fenêtres de l'hôtel des Dunes, où des jeunes dansent. Un jeune est tué. D'autres sont arrêtés et déportés, et ne reviendront pas.",
+      "note": 6,
+      "theme": "guerres"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 179"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 179 — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "cap-phare-tevennec-reformulation-proposee-debut-chantier",
+    "place": "phare-tevennec",
+    "info": "cap-i4033",
+    "type": "note",
+    "title": "Reformulation proposée : Début du chantier",
+    "item": {
+      "title": "Reformulation proposée : Début du chantier",
+      "text": "Avant : La Commission des phares le réclamait dès 1860 ; le chantier, commencé en 1869, a duré cinq ans. Aujourd'hui, sa terrasse offre une vue à 360 degrés sur le raz de Sein et la mer d'Iroise.\nAprès : La Commission des phares le réclamait dès 1860. Le chantier, commencé le 12 mars 1869, a duré cinq ans. Aujourd'hui, sa terrasse offre une vue à 360 degrés sur le raz de Sein et la mer d'Iroise."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 170"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 170 — grille 5/10"
+  },
+  {
+    "id": "cap-phare-vieille-reformulation-proposee-ateliers-elite",
+    "place": "phare-vieille",
+    "info": "cap-i4038",
+    "type": "note",
+    "title": "Reformulation proposée : Les « ateliers d'élite »",
+    "item": {
+      "title": "Reformulation proposée : Les « ateliers d'élite »",
+      "text": "Avant : Relancé en 1879, il permet de faire travailler les ouvriers sur la Vieille quand le rocher d'Ar-Men est inabordable.\nAprès : Relancé en 1879, il permet de faire travailler les ouvriers sur la Vieille quand le rocher d'Ar-Men est inabordable. Le directeur des Phares, Léonce Reynaud, veut ainsi garder unis ses « ateliers d'élite ». Selon la météo, les mêmes ouvriers réparent aussi les digues de l'île de Sein."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 170-171"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 170-171 — grille 5/10"
+  },
+  {
+    "id": "cap-baie-des-trepasses-premiere-fete-antinucleaire",
+    "place": "baie-des-trepasses",
+    "info": "cap-i4101",
+    "type": "anecdote",
+    "title": "La première fête antinucléaire",
+    "item": {
+      "title": "La première fête antinucléaire",
+      "text": "Le 13 juillet 1975, une première fête antinucléaire réunit environ 5 000 personnes à la baie des Trépassés, contre le projet de centrale. Quelques mois plus tard naît l'association Evit Buhez ar C'hap (« Pour la vie du Cap »). Cinq ans plus tard, la fête de mai 1980 rassemble ici 100 000 personnes.",
+      "note": 5,
+      "theme": "insolite"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 203"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 203 — grille 5/10",
+    "score": 5
+  },
+  {
+    "id": "cap-audierne-taille-grands-viviers",
+    "place": "audierne",
+    "info": "cap-i4078",
+    "type": "note",
+    "title": "À vérifier : taille des grands viviers",
+    "item": {
+      "title": "À vérifier : taille des grands viviers",
+      "text": "La fiche décrit un bâtiment de béton de 75 mètres abritant 12 bassins. Le livre Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein (Palantines, 2005) parle de 12 bassins de 100 m de long et 17 m de large. Il ajoute que l'installation est unique en France et emploie près de 30 personnes en 2005."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 185-188"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 185-188 — grille 5/10"
+  },
+  {
+    "id": "cap-audierne-reformulation-proposee-pont-ouvrait",
+    "place": "audierne",
+    "info": "cap-i4084",
+    "type": "note",
+    "title": "Reformulation proposée : Un pont qui s'ouvrait pour les bateaux",
+    "item": {
+      "title": "Reformulation proposée : Un pont qui s'ouvrait pour les bateaux",
+      "text": "Avant : En 1856, on construit sur le Goyen un pont métallique à péage dont une arche se lève pour laisser passer les navires vers Pont-Croix. Fermé en 1880, il est remplacé par un pont dont la travée centrale s'ouvre elle aussi au moyen de volées mobiles.\nAprès : En 1856, on construit sur le Goyen un pont métallique à péage dont une arche se lève pour laisser passer les navires vers Pont-Croix. Fermé en 1880, il est remplacé par un pont dont la travée centrale s'ouvre elle aussi au moyen de volées mobiles. Restauré en 1926, il est entièrement refait en 1972 au profit des voitures : depuis, les bateaux à mâts ne peuvent plus remonter la rivière."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 190"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 190 — grille 5/10"
+  },
+  {
+    "id": "cap-audierne-fanch-gloaguen-maitre-poulgoazec",
+    "place": "audierne",
+    "info": "cap-i4079",
+    "type": "anecdote",
+    "title": "Fañch Gloaguen, le maître de Poulgoazec",
+    "item": {
+      "title": "Fañch Gloaguen, le maître de Poulgoazec",
+      "text": "Directeur de la coopérative maritime au début des années 1950, Fañch Gloaguen fait racheter une conserverie fermée, relancée en 1962 sous le nom de Pêcheurs de France. Il bâtit ensuite un armement de chalutiers et de thoniers jusque dans l'océan Indien. Il meurt en 1990 et son « empire » ne lui survit pas.",
+      "note": 5,
+      "theme": "personnages"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 185"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 185 — grille 5/10",
+    "score": 5
+  },
+  {
+    "id": "cap-pointe-du-raz-trou-feu",
+    "place": "pointe-du-raz",
+    "info": "cap-i4022",
+    "type": "legend",
+    "title": "Le trou du feu",
+    "item": {
+      "title": "Le trou du feu",
+      "text": "À Lescoff, un plateau porte le nom de Toull tan, « le trou du feu ». Selon la tradition, on y allumait des feux, à la Saint-Jean comme pour signaler des navires ennemis, et l'alerte passait de colline en colline au son d'une corne de vache. Un navire trompé par ce feu pouvait se briser sur les roches de la pointe du Raz.",
+      "truth": "Le livre de 2005 précise qu'on n'a jamais prouvé que ces feux servaient à égarer les navires. La datation gauloise des ruines est une hypothèse de l'auteur."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 168"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 168 — grille 5/10"
+  },
+  {
+    "id": "cap-pointe-du-raz-station-guet-allemande",
+    "place": "pointe-du-raz",
+    "info": "cap-i4054",
+    "type": "anecdote",
+    "title": "Une station de guet allemande",
+    "item": {
+      "title": "Une station de guet allemande",
+      "text": "Pendant l'Occupation, l'armée allemande installe à la pointe du Raz une station de détection aérienne servie par 150 à 200 hommes. Elle fait partie du dispositif du Cap-Sizun, dont le bastion principal est à Lézongar, en Esquibien.",
+      "note": 4,
+      "theme": "guerres"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 176"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 176 — grille 4/10",
+    "score": 4
+  },
+  {
+    "id": "cap-pointe-du-raz-guide-suspendait-dames",
+    "place": "pointe-du-raz",
+    "info": "cap-i5076",
+    "type": "anecdote",
+    "title": "Le guide qui suspendait les dames",
+    "item": {
+      "title": "Le guide qui suspendait les dames",
+      "text": "Jean Mével, de Lescoff, retraité de la Marine nationale, était guide à la pointe du Raz. Sa spécialité : tenir les dames en vacances par la taille, au-dessus du vide, le temps que le photographe prenne la photo. L'un de ces clichés a fait le tour du monde. Il a arrêté vers 1980-1982.",
+      "note": 8,
+      "theme": "personnages"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 227"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 227 — grille 8/10",
+    "score": 8
+  },
+  {
+    "id": "cap-pointe-du-raz-deconseille-femmes-jupe",
+    "place": "pointe-du-raz",
+    "info": "cap-i5067",
+    "type": "anecdote",
+    "title": "Déconseillé aux femmes en jupe",
+    "item": {
+      "title": "Déconseillé aux femmes en jupe",
+      "text": "Les premiers touristes arrivent par le train, à partir des années 1880. En 1900, le Guide Joanne décrit le tour de la pointe au-delà de l'Enfer de Plogoff : on s'y accroche des pieds et des mains aux rochers, au-dessus de la mer. Le guide le déconseille aux femmes en jupe, aux malades et aux enfants. Des guides du Cap, les « Capistes », se louaient à Lescoff pour accompagner les visiteurs.",
+      "note": 8,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 226"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 226 — grille 8/10",
+    "score": 8
+  },
+  {
+    "id": "cap-pointe-du-raz-bergerie-contre-centrale",
+    "place": "pointe-du-raz",
+    "info": "cap-i5010",
+    "type": "anecdote",
+    "title": "Une bergerie contre la centrale",
+    "item": {
+      "title": "Une bergerie contre la centrale",
+      "text": "Le 3 juin 1979, devant 15 000 manifestants, le maire Jean-Marie Kerloc'h pose la première pierre d'une bergerie à Feunteun Aod, là où EDF veut bâtir la centrale. Trois cents bénévoles la construisent en douze jours. Une deuxième bergerie suit, avec des brebis offertes par les paysans du Larzac.",
+      "note": 8,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 206"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 206 — grille 8/10",
+    "score": 8
+  },
+  {
+    "id": "cap-pointe-du-raz-classee-1942-1987",
+    "place": "pointe-du-raz",
+    "info": "cap-i5071",
+    "type": "note",
+    "title": "À vérifier : classée en 1942 ou en 1987 ?",
+    "item": {
+      "title": "À vérifier : classée en 1942 ou en 1987 ?",
+      "text": "La fiche dit que la pointe fut d'abord inscrite comme site, puis classée par décret du 21 décembre 1987. Le livre Cap-Sizun (Palantines, 2005, p. 227 et 232) indique qu'à la demande du Touring Club de France, après l'article « Sauvons la Pointe du Raz » de René Villard (L'Illustration, 1929), un classement est obtenu en 1942 pour la seule partie la plus avancée, puis étendu en 1987. Inscription ou classement en 1942 : à vérifier dans la liste des sites classés et inscrits du Finistère (DREAL Bretagne)."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 227"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 227 — grille 8/10"
+  },
+  {
+    "id": "cap-pointe-du-raz-millions-francs",
+    "place": "pointe-du-raz",
+    "info": "cap-i5090",
+    "type": "note",
+    "title": "À vérifier : 40 ou 70 millions de francs ?",
+    "item": {
+      "title": "À vérifier : 40 ou 70 millions de francs ?",
+      "text": "L'anecdote « Au bout de 45 ans » dit que la réhabilitation a coûté 40 millions de francs. Le livre Cap-Sizun (Palantines, 2005, p. 232) écrit qu'elle a été estimée à 20, puis à 50 millions de francs, et aurait finalement coûté près de 70 millions. Les deux chiffres ne couvrent peut-être pas le même périmètre (travaux seuls ou acquisitions comprises ; le même livre, p. 230, donne 10 millions d'euros acquisitions comprises). À vérifier auprès du Syndicat mixte ou du Conservatoire du littoral."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 232"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 232 — grille 6/10"
+  },
+  {
+    "id": "cap-pointe-du-raz-lande-elle-pousse-extreme",
+    "place": "pointe-du-raz",
+    "info": "cap-i5091",
+    "type": "note",
+    "title": "À vérifier : la lande a-t-elle poussé sur l'extrême pointe ?",
+    "item": {
+      "title": "À vérifier : la lande a-t-elle poussé sur l'extrême pointe ?",
+      "text": "L'anecdote « Deux millions de pieds » dit qu'avant la réhabilitation la lande avait disparu au-delà du sémaphore, piétinée. Le livre Cap-Sizun (Palantines, 2005, p. 232) affirme au contraire que la lande n'a jamais poussé sur l'extrême pointe, et y voit une image médiatique. Les deux peuvent se concilier (lande dégradée entre parking et sémaphore, roche nue au-delà) : à vérifier auprès des gestionnaires du Grand Site."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 232"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 232 — grille 5/10"
+  },
+  {
+    "id": "cap-pointe-du-raz-abandon-annonce-mai-1981",
+    "place": "pointe-du-raz",
+    "info": "cap-i5057",
+    "type": "note",
+    "title": "À vérifier : abandon annoncé le 27 ou le 28 mai 1981 ?",
+    "item": {
+      "title": "À vérifier : abandon annoncé le 27 ou le 28 mai 1981 ?",
+      "text": "La fiche (version source) date du 27 mai 1981 l'annonce de l'abandon de la centrale par Louis Le Pensec. Le livre Cap-Sizun (Palantines, 2005, p. 218) écrit le 28 mai, à la sortie du premier Conseil des ministres. À vérifier dans la presse de l'époque (Ouest-France, Le Télégramme)."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 218"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 218 — grille 4/10"
+  },
+  {
+    "id": "cap-pointe-du-raz-reformulation-proposee-premier-projet",
+    "place": "pointe-du-raz",
+    "info": "cap-i5079",
+    "type": "note",
+    "title": "Reformulation proposée : Le premier projet Grand Site (1976)",
+    "item": {
+      "title": "Reformulation proposée : Le premier projet Grand Site (1976)",
+      "text": "Avant : Mais c'est l'afflux de visiteurs, jusqu'à près d'un million certaines années, qui pousse l'État et les collectivités à agir : l'Opération Grand Site est décidée le 22 novembre 1989, sur près de 200 hectares entre la pointe du Raz, la baie des Trépassés et la pointe du Van.\nAprès : Dès 1969, la pointe figure sur une première liste nationale de « Grands Sites » à préserver. En 1976, Michel d'Ornano, ministre de la Qualité de la vie, en fait un projet pilote : raser le parking et tous les bâtiments sauf le sémaphore, et regrouper l'accueil à Lescoff. Le projet de centrale nucléaire le met de côté. Mais c'est l'afflux de visiteurs, jusqu'à près d'un million certaines années, qui pousse l'État et les collectivités à agir : l'Opération Grand Site est décidée le 22 novembre 1989, sur près de 200 hectares entre la pointe du Raz, la baie des Trépassés et la pointe du Van."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 228"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 228 — grille 8/10"
+  },
+  {
+    "id": "cap-pointe-du-raz-reformulation-proposee-statue-promise",
+    "place": "pointe-du-raz",
+    "info": "cap-i5094",
+    "type": "note",
+    "title": "Reformulation proposée : Une statue promise à un autre port",
+    "item": {
+      "title": "Reformulation proposée : Une statue promise à un autre port",
+      "text": "Avant : Notre-Dame des Naufragés devait d'abord honorer les sauveteurs de Plounéour-Trez, dans les Côtes-d'Armor.\nAprès : Notre-Dame des Naufragés devait d'abord honorer les sauveteurs de Plounéour-Trez, dans les Côtes-d'Armor. Son auteur, le sculpteur d'origine polonaise Cyprien Godebski, l'offre à Mgr Dubillard, évêque de Quimper, qui décide de l'installer à la pointe du Raz, pour ces parages « au renom sinistre »."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 234"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 234 — grille 8/10"
+  },
+  {
+    "id": "cap-phare-vieille-reformulation-proposee-gorle-petit",
+    "place": "phare-vieille",
+    "info": "cap-i5061",
+    "type": "note",
+    "title": "Reformulation proposée : Les gorlé du petit raz",
+    "item": {
+      "title": "Reformulation proposée : Les gorlé du petit raz",
+      "text": "Avant : Le phare de la Vieille se dresse sur le rocher de Gorlebella, « la roche la plus éloignée » en breton, à moins d'un mille à l'ouest de la pointe du Raz.\nAprès : Le phare de la Vieille se dresse sur le rocher de Gorlebella, « la roche la plus éloignée » en breton, à moins d'un mille à l'ouest de la pointe du Raz. C'est le dernier d'une file de rochers que l'on appelle des gorlé : le Gorleik, « le petit gorlé », puis le Gorlé Greiz, « le gorlé du centre », et enfin Gorlé bella, « le dernier gorlé, le plus lointain »."
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 222"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 222 — grille 7/10"
+  },
+  {
+    "id": "cap-pont-croix-400-crs-seminaire",
+    "place": "pont-croix",
+    "info": "cap-i5014",
+    "type": "anecdote",
+    "title": "400 CRS au séminaire",
+    "item": {
+      "title": "400 CRS au séminaire",
+      "text": "En 1980, pendant l'enquête publique sur la centrale nucléaire de Plogoff, l'État loue l'ancien petit séminaire pour y loger 400 CRS. Chaque soir à 17 heures, les camionnettes des « mairies annexes » quittent Plogoff sous escorte pour venir y dormir. Face à l'émotion, l'évêque de Quimper, Mgr Barbu, fait savoir que le séminaire a été réquisitionné.",
+      "note": 7,
+      "theme": "guerres"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 206"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 206 — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "cap-baie-des-trepasses-drapeau-sous-roues",
+    "place": "baie-des-trepasses",
+    "info": "cap-i5024",
+    "type": "anecdote",
+    "title": "Le drapeau sous les roues",
+    "item": {
+      "title": "Le drapeau sous les roues",
+      "text": "Le 31 janvier 1980, premier jour de l'enquête publique sur la centrale de Plogoff, une barricade barre la route à la baie des Trépassés. Les manifestants étalent un drapeau français sur la chaussée. Les véhicules des CRS roulent dessus, au grand scandale des anciens combattants du Cap.",
+      "note": 8,
+      "theme": "guerres"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 209"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 209 — grille 8/10",
+    "score": 8
+  },
+  {
+    "id": "cap-pointe-du-raz-drapeau-tete-marche",
+    "place": "pointe-du-raz",
+    "info": "cap-i5003",
+    "type": "anecdote",
+    "title": "Le drapeau en tête de la marche",
+    "item": {
+      "title": "Le drapeau en tête de la marche",
+      "text": "Le 17 septembre 1978, 5 000 personnes marchent vers Feunteun Aod, le site choisi pour la centrale, autour du maire Jean-Marie Kerloc'h. Le glas sonne au bourg, les bateaux font hurler leurs sirènes. En tête du cortège : le drapeau français, à quelques centaines de mètres de Porz Loubous, où Honoré d'Estienne d'Orves avait débarqué pendant la guerre.",
+      "note": 8,
+      "theme": "personnages"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 204"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 204 — grille 8/10",
+    "score": 8
+  },
+  {
+    "id": "cap-pointe-du-raz-plogoff-ame",
+    "place": "pointe-du-raz",
+    "info": "cap-i5047",
+    "type": "anecdote",
+    "title": "« Plogoff a une âme »",
+    "item": {
+      "title": "« Plogoff a une âme »",
+      "text": "Le 11 mars 1980, à trois jours de la fin de l'enquête publique, le maire Jean-Marie Kerloc'h écrit dans le registre qu'on a voulu tromper, effrayer et écraser la commune. Si l'on a échoué, dit-il, c'est que les habitants tiennent à leur bout du monde et que « Plogoff a une âme et veut la garder ».",
+      "note": 7,
+      "theme": "personnages"
+    },
+    "sources": [
+      {
+        "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 216"
+      }
+    ],
+    "origin": "Livre « Cap-Sizun, au pays de la pointe du Raz et de l'île de Sein » (Duigou et Le Boulanger, 2005), p. 216 — grille 7/10",
+    "score": 7
   }
 ];
