@@ -36,10 +36,11 @@ export default {
       nav: "L'essentiel",
       title: "L'essentiel",
       paragraphs: [
-        "La baie des Trépassés est la longue plage de sable qui relie la pointe du Raz, au sud, à la pointe du Van, au nord. Elle s'ouvre plein ouest sur l'Atlantique, partagée entre les communes de Plogoff et de Cléden-Cap-Sizun, et fait partie du Grand Site de France de la pointe du Raz en Cap Sizun.",
-        "Si la côte s'abaisse ici, c'est que la baie occupe un fossé tectonique vieux d'environ 290 millions d'années. Les roches tendres qui le remplissent ont été déblayées par l'érosion, tandis que les deux pointes, plus dures, forment de part et d'autre des plateaux de 70 à 80 mètres de haut. Derrière la plage, un petit fleuve côtier et l'étang de Laoual rappellent que l'eau douce rejoint ici la mer.",
+        "La baie des Trépassés est la longue plage de sable qui relie la pointe du Raz, au sud, à la pointe du Van, au nord. Elle s'ouvre plein ouest sur l'Atlantique, partagée entre les communes de Plogoff et de Cléden-Cap-Sizun. Elle fait partie du Grand Site de France de la pointe du Raz en Cap Sizun. De 1989 à 1996, l'Opération Grand Site, menée sur 200 hectares avec la pointe du Raz et la pointe du Van, a protégé ces espaces naturels d'une fréquentation devenue trop forte.",
+        "Si la côte s'abaisse ici, c'est que la baie occupe un fossé tectonique vieux d'environ 290 millions d'années. Les sédiments qui le remplissent, parfois tourbeux ou charbonneux, sont d'anciens dépôts continentaux redressés par les grands mouvements de l'écorce terrestre. Ces roches tendres ont été déblayées par l'érosion, tandis que les deux pointes, plus dures, forment de part et d'autre des plateaux de 70 à 80 mètres de haut. La baie compte parmi les sites d'intérêt géologique de Bretagne.",
+        "Derrière la plage, un petit fleuve côtier et l'étang de Laoual rappellent que l'eau douce rejoint ici la mer. La dune et l'étang sont inventoriés comme Zone naturelle d'intérêt écologique, faunistique et floristique (ZNIEFF). Par grandes pluies, l'eau de l'étang n'avait pas d'issue et noyait les prairies voisines. Le 16 juin 1901, le conseil municipal de Cléden demande donc que les propriétaires des terrains entre l'étang et la baie soient obligés d'ouvrir un passage vers la mer.",
         "Exposée au vent et à une houle souvent déferlante, la baie est aujourd'hui l'un des spots de surf les plus réputés de Bretagne.",
-        "Deux hôtels se sont installés au bord de la plage : l'hôtel de la Baie des Trépassés, créé par Clet et Marie Normant avant la Seconde Guerre mondiale, et l'hôtel de la Ville d'Ys, devenu le Relais de la Pointe du Van, où Johnny Hallyday et Sylvie Vartan ont séjourné à plusieurs reprises dans les années 1960.",
+        "En 1895, Lucien Boulain note qu'« il est question d'établir un casino dans le vallon donnant sur la Baie des Trépassés ». Le projet ne voit pas le jour. Deux hôtels se sont installés plus tard au bord de la plage : l'hôtel de la Baie des Trépassés, créé par Clet et Marie Normant avant la Seconde Guerre mondiale, et l'hôtel de la Ville d'Ys, devenu le Relais de la Pointe du Van, où Johnny Hallyday et Sylvie Vartan ont séjourné à plusieurs reprises dans les années 1960. Selon ses souvenirs, le marin-paysan de Cléden Jean Kerloc'h, qui pêchait au petit canot, devait les approvisionner en poisson et en crustacés avant midi.",
       ],
     },
     {
@@ -49,6 +50,7 @@ export default {
       paragraphs: [
         "En breton, on l'appelle Bae an Anaon, « la baie des âmes ». Une légende raconte que les corps des naufragés du raz de Sein venaient s'y échouer, poussés par les courants et les vents d'ouest. D'autres y voient la trace de naufrageurs, ou le lieu d'où les druides morts embarquaient pour leur dernier voyage vers l'île de Sein.",
         "L'explication la plus sérieuse est pourtant bien plus prosaïque. Le cadastre ancien parle de Bae an Avon, « la baie de la source » : un petit fleuve côtier s'y jette bel et bien. Une erreur de transcription, comme il en existe d'autres en Bretagne, aurait transformé la source en âmes, et les âmes en trépassés.",
+        "L'étang a lui aussi un nom trompeur. Selon l'Office public de la langue bretonne, son nom breton est Ar Yeun, « le marais » : il désigne toute la zone basse entre Cléden-Cap-Sizun et Plogoff, avec son plan d'eau. Laoual est le nom d'un village de Plogoff, et le cadastre de 1836 parlait d'« étang du Loc'h ».",
       ],
     },
     {
@@ -58,6 +60,7 @@ export default {
       paragraphs: [
         "En 1794, Jacques Cambry écrit dans son Voyage dans le Finistère que « le plus intrépide matelot ne passe jamais, sans implorer la pitié du Très-Haut, devant la baye des Trépassés », et compare le lieu aux tourbillons de Charybde et Scylla.",
         "Le poète Auguste Brizeux va plus loin encore : il décrit une baie « blanche comme la craie », dont « le sable pâle est fait des ossements broyés ». Et en 1896, Anatole Le Braz évoque l'hiver, l'« infinie solitude » de cette baie des Âmes, où la mer tantôt éclate en sanglots, tantôt se traîne en longs gémissements.",
+        "En 1937, l'écrivain Julien Gracq découvre la baie et la pointe du Van. Reprenant une image de Flaubert, il décrit un choc, comme une sensation d'envol au-dessus de la mer. En 1968, la romancière Catherine Arley situe ici un roman à suspense, La Baie des Trépassés, succès traduit en plusieurs langues.",
       ],
     },
     {
@@ -74,42 +77,16 @@ export default {
       nav: 'Insolite',
       title: 'Anecdotes insolites',
       anecdotes: [
-        {
-          title: 'Le chant des âmes, la nuit de Noël',
-          text: "Selon une croyance bretonne, la nuit de Noël, la baie résonnerait des chants des âmes en peine, ballottées sur le bateau des morts.", note: 3, theme: 'croyances',
-        },
-        {
-          title: 'Johnny et Sylvie à la Ville d\'Ys',
-          text: "Deux hôtels se partagent la baie. L'un d'eux, l'hôtel de la Ville d'Ys, aujourd'hui Relais de la pointe du Van, a accueilli plusieurs fois Johnny Hallyday et Sylvie Vartan dans les années 1960.", note: 3, theme: 'personnages',
-        },
-        {
-          title: 'Un polar au bout du monde',
-          text: "En 1968, la romancière Catherine Arley situe ici un roman à suspense, La Baie des Trépassés, succès traduit en plusieurs langues.", note: 6, theme: 'patrimoine',
-        },
-        {
-          title: 'Une baie qui n\'a pas toujours été là',
-          text: "Les sédiments du fossé, parfois tourbeux ou charbonneux, sont d'anciens dépôts continentaux redressés par les grands mouvements de l'écorce terrestre. La baie est l'un des sites d'intérêt géologique de Bretagne.", note: 4, theme: 'patrimoine',
-        },
-        {
-          title: "Les moulins en deuil",
-          text: "Les moulins à vent du Cap Sizun, comme ceux de Trouguer, sur le tour de la pointe du Van, servaient de repères aux bateaux de pêche. Lors d'un décès, on plaçait leurs ailes en croix, tournées vers la maison du défunt jusqu'à l'enterrement.", note: 7, theme: 'vie-autrefois',
-        },
-        {
-          title: "Sauvée avec la pointe du Raz",
-          text: "La baie faisait partie de l'Opération Grand Site menée de 1989 à 1996 sur 200 hectares, avec la pointe du Raz et la pointe du Van, pour protéger ces espaces naturels d'une fréquentation devenue trop forte.", note: 2, theme: 'patrimoine',
-        },
-        { title: "Une dune et un étang protégés", text: "Derrière la plage, la dune de la baie et l'étang de Laoual sont inventoriés comme Zone naturelle d'intérêt écologique, faunistique et floristique (ZNIEFF), sous le nom « Dune de la baie des Trépassés et étang de Laoual ».", note: 3, theme: 'patrimoine' },
-        { title: "Le pays des moulins", text: "La baie se trouve sur la commune de Cléden-Cap-Sizun, qui comptait six moulins à vent en 1786 et dix-huit en 1950. Les plus anciens encore debout, Kertanguy et Kersaudy, figurent déjà sur la carte de Cassini ; Kersaudy porte les dates 1651, 1836 et 1839.", note: 4, theme: 'patrimoine' },
-        { title: "La pêche des Trépassés", text: "Le jour des Morts, après l'office, si le temps le permettait, les barques du Cap sortaient une dernière fois. Ce jour-là, les femmes des pêcheurs montaient à bord et c'étaient elles qui dirigeaient les bateaux et présidaient à la pêche. On appelait cela « Ober poulladic an Anaon », « faire la pêche des Trépassés ». La tradition la tenait pour l'une des plus fructueuses de l'année.", note: 8, theme: 'vie-autrefois' },
+        { title: "100 000 personnes contre la centrale", text: "Le 13 juillet 1975, une première fête antinucléaire réunit environ 5 000 personnes à la baie des Trépassés, contre le projet de centrale de Plogoff. Le 31 janvier 1980, premier jour de l'enquête publique, une barricade barre la route de la baie. Les manifestants étalent un drapeau français sur la chaussée, et les véhicules des CRS roulent dessus, au grand scandale des anciens combattants du Cap. Les 24 et 25 mai 1980, environ 100 000 personnes se retrouvent ici pour la « Pentecôte antinucléaire », le sommet de la mobilisation. Un an plus tard, après l'élection de François Mitterrand, le projet est abandonné.", note: 9, theme: 'vie-autrefois', une: true },
+        { title: "Sarah Bernhardt peint sur la plage", text: "À l'été 1880, Sarah Bernhardt séjourne douze jours à Audierne. Selon ses mémoires, après la pointe du Raz, elle descend chaque jour à la baie des Trépassés. Elle s'y baigne, déjeune, puis peint jusqu'au coucher du soleil. Les enfants du pays viennent chaque jour plus nombreux la regarder.", note: 8, theme: 'personnages', une: true },
         { title: "Accueillis à coups de fourche", text: "Le 5 juillet 1793, le Richemont, de Paimpol, chargé de vins pour Brest, perd son convoi et vient se réfugier dans la baie. Armés de fusils, de haches et de fourches, les patriotes de Cléden accourent sur la grève et empêchent l'équipage de débarquer jusqu'à ce que la garde nationale d'Audierne et les gendarmes de Pont-Croix aient vérifié d'où venait le navire.", note: 8, theme: 'guerres', une: true },
-        { title: "100 000 personnes contre la centrale", text: "Les 24 et 25 mai 1980, au plus fort de la lutte contre le projet de centrale nucléaire de Plogoff, environ 100 000 personnes se retrouvent pour une gigantesque fête à la baie des Trépassés : c'est la « Pentecôte antinucléaire », le sommet de la mobilisation. Un an plus tard, après l'élection de François Mitterrand, le projet est abandonné.", note: 8, theme: 'vie-autrefois', une: true },
-        { title: "Ar Yeun, le vrai nom de l'étang", text: "En breton, l'étang derrière la plage ne s'appelle pas « étang de Laoual ». Selon l'Office public de la langue bretonne, son nom est Ar Yeun, « le marais » : il désigne toute la zone basse entre Cléden-Cap-Sizun et Plogoff, avec son plan d'eau. Laoual est le nom d'un village de Plogoff, et le cadastre de 1836 parlait d'« étang du Loc'h ».", note: 5, theme: 'langue' },
-        { title: "Des prairies sous l'eau", text: "Le 16 juin 1901, le conseil municipal de Cléden demande que les propriétaires des terrains entre l'étang et la baie soient obligés d'ouvrir un passage vers la mer. Par grandes pluies, l'eau de l'étang n'a pas d'issue et noie les prairies voisines. En 1899, le conseil notait déjà que le chemin du bourg à la baie servait aux habitants à venir chercher les engrais marins.", note: 4, theme: 'vie-autrefois' },
-        { title: "Une rivière détournée ?", text: "Pour Hyacinthe Le Carguet, en 1922, la rivière qui suit la vallée centrale du Cap Sizun se jetait autrefois dans la baie des Trépassés. Une colline, entre Kervizinic et Kergaradec, l'aurait ensuite repoussée vers l'est. Depuis, deux courants vont l'un vers l'autre dans le même lit, puis se rejoignent pour se jeter au sud, à l'anse du Loc'h. C'est son explication, pas une étude géologique.", note: 4, theme: 'insolite' },
-        { title: "Un casino sur la baie ?", text: "En 1895, Lucien Boulain note qu'« il est question d'établir un casino dans le vallon donnant sur la Baie des Trépassés ». Le projet ne voit pas le jour.", note: 4, theme: 'insolite' },
-        { title: "Sarah Bernhardt peint sur la plage", text: "Au début des années 1870, Sarah Bernhardt séjourne douze jours à Audierne. Après la pointe du Raz, elle descend chaque jour à la baie des Trépassés. Elle s'y baigne, déjeune, puis peint jusqu'au coucher du soleil. Les enfants du pays viennent chaque jour plus nombreux la regarder.", note: 8, theme: 'personnages', une: true },
+        { title: "La pêche des Trépassés", text: "Le jour des Morts, après l'office, si le temps le permettait, les barques du Cap sortaient une dernière fois. Ce jour-là, les femmes des pêcheurs montaient à bord et c'étaient elles qui dirigeaient les bateaux et présidaient à la pêche. On appelait cela « Ober poulladic an Anaon », « faire la pêche des Trépassés ». La tradition la tenait pour l'une des plus fructueuses de l'année.", note: 8, theme: 'vie-autrefois' },
         { title: "Le Bretagne, réveillé par la falaise", text: "Peu avant la guerre, le Bretagne, un langoustier de Cléden construit à Camaret en 1930, rentre de Douarnenez vers le Vorlen par beau temps. Son homme de quart s'endort, et le bateau va se fracasser sur la côte sud de la baie des Trépassés, non loin de son mouillage. C'était un dimanche matin, jour du pardon de Saint-Trémeur. Clet Yven, du Tromp, qui était à bord, racontait qu'il préparait le café au poste avant quand le choc est venu : par l'entrée du poste, il a vu la falaise à une trentaine de mètres au-dessus de sa tête.", note: 7, theme: 'drames-mer' },
-        { title: "Des araignées de mer au soleil", text: "Un jour de mai 1954, Jean Kerloc'h, marin-paysan de Cléden, vide ses viviers d'araignées de mer sur la plage de la baie des Trépassés. Son mareyeur doit passer à 9 h ou 9 h 30 ; il arrive à 10 h 30. Les araignées ont passé deux heures au soleil et au vent : il les trouve « un peu fatiguées » et n'en offre que trente centimes le kilo, moins de la moitié du prix normal. Jean Kerloc'h accepte, mais se promet de ne plus jamais brader sa pêche. Le 6 janvier 1955, il passe son permis de conduire et achète une voiture pour vendre lui-même ses crustacés.", note: 7, theme: 'vie-autrefois' },
+        { title: "Des araignées de mer au soleil", text: "Un jour de mai 1954, Jean Kerloc'h, marin-paysan de Cléden, vide ses viviers d'araignées de mer sur la plage de la baie des Trépassés. Son mareyeur doit passer à 9 h ou 9 h 30. Il arrive à 10 h 30. Les araignées ont passé deux heures au soleil et au vent : il les trouve « un peu fatiguées » et n'en offre que trente centimes le kilo, moins de la moitié du prix normal. Jean Kerloc'h accepte, mais se promet de ne plus jamais brader sa pêche. Le 6 janvier 1955, il passe son permis de conduire et achète une voiture pour vendre lui-même ses crustacés.", note: 7, theme: 'vie-autrefois' },
+        { title: "Les moulins en deuil", text: "Les moulins à vent du Cap Sizun, comme ceux de Trouguer, sur le tour de la pointe du Van, servaient de repères aux bateaux de pêche. Lors d'un décès, on plaçait leurs ailes en croix, tournées vers la maison du défunt jusqu'à l'enterrement. Cléden-Cap-Sizun, la commune du nord de la baie, comptait six moulins à vent en 1786 et dix-huit en 1950.", note: 7, theme: 'vie-autrefois' },
+        { title: "Le poisson salé des Romains", text: "À l'époque gallo-romaine, on salait le poisson sur la côte du Cap dans des cuves enduites de béton rouge. On en voit encore dans la baie des Trépassés, comme à Beuzec, Goulien et Audierne.", note: 6, theme: 'vie-autrefois' },
+        { title: "Neuf aquarelles au coucher du soleil", text: "En 1865, le peintre Paul Huet s'installe face à la baie des Trépassés. Il peint neuf aquarelles du même paysage, à mesure que le soleil se couche. Peindre ainsi un lieu sous des lumières successives annonce la démarche de Monet.", note: 6, theme: 'patrimoine' },
+        { title: "Batailles d'enfants à la baie", text: "Selon l'enquête de 1962-1964, les rivalités entre communes voisines du Cap se traduisaient en batailles d'enfants. Ceux de Cléden et de Plogoff, dont les communes se partagent la baie des Trépassés, s'y affrontaient habituellement.", note: 6, theme: 'vie-autrefois' },
       ],
     },
   ],
@@ -273,6 +250,8 @@ export default {
     },
   ],
   sources: [
+    { label: "Serge Duigou et Jean-Michel Le Boulanger : Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Palantines, 2005" },
+    { label: "Christian Pelras : Goulien, commune bretonne du cap Sizun. Entre XIXe siècle et IIIe millénaire, 2001" },
     { label: "Jean Kerloc'h, avec Cécile Trémédet, Les derniers marins-paysans du cap Sizun, Keltia Graphic, coll. « La Plume à l'oreille », 2003, p. 22-23, 69" },
     { label: "Bécédia (Gilles Simon, 2016) : La mobilisation de Plogoff", url: 'https://bcd.bzh/becedia/fr/la-mobilisation-de-plogoff' },
     { label: "H. Le Carguet : La morue du raz de Fontenay, Bulletin de la Société archéologique du Finistère (1910)", url: 'https://documents.cap-sizun.com/153-le-cap-sizun-suite-la-morue-du-raz-de-fontenay.html' },
