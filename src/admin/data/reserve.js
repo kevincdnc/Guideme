@@ -5243,7 +5243,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 21"
       }
     ],
-    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 21 — grille 7/10"
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 21 — grille 7/10"
   },
   {
     "id": "hpb-chateau-pont-l-abbe-reformulation-proposee-mot",
@@ -5328,7 +5328,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 33"
       }
     ],
-    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 33 — grille 7/10"
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 33 — grille 7/10"
   },
   {
     "id": "hpb-chateau-pont-l-abbe-seigneur-laisse-mort",
@@ -5515,7 +5515,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 56"
       }
     ],
-    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 56 — grille 7/10"
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 56 — grille 7/10"
   },
   {
     "id": "hpb-phare-eckmuhl-sergents-recus-coups",
@@ -5532,7 +5532,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 75"
       }
     ],
-    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 75 — grille 7/10"
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 75 — grille 7/10"
   },
   {
     "id": "hpb-phare-eckmuhl-tir-papegaut-penmarc",
@@ -5549,7 +5549,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 60"
       }
     ],
-    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 60 — grille 6/10"
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 60 — grille 6/10"
   },
   {
     "id": "hpb-chateau-pont-l-abbe-code-paysan-treminou",
@@ -5703,7 +5703,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 91"
       }
     ],
-    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 91 — grille 7/10"
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 91 — grille 7/10"
   },
   {
     "id": "hpb-chateau-pont-l-abbe-cloitre-carmes-parti",
@@ -5822,7 +5822,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 96"
       }
     ],
-    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 96 — grille 6/10"
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 96 — grille 6/10"
   },
   {
     "id": "hpb-port-du-guilvinec-verifier-franc",
@@ -5856,7 +5856,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 106"
       }
     ],
-    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 106 — grille 8/10"
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 106 — grille 8/10"
   },
   {
     "id": "hpb-port-du-guilvinec-victoire-quelques-mois",
@@ -5992,7 +5992,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 148"
       }
     ],
-    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 148 — grille 7/10"
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 148 — grille 7/10"
   },
   {
     "id": "hpb-chateau-pont-l-abbe-eglise-atelier-plein",
@@ -6094,7 +6094,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 122"
       }
     ],
-    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 122 — grille 7/10"
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 122 — grille 7/10"
   },
   {
     "id": "hpb-sainte-marine-verifier-sejour-zola",
@@ -6128,7 +6128,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 129"
       }
     ],
-    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 129 — grille 6/10"
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 129 — grille 6/10"
   },
   {
     "id": "hpb-quimper-chef-uvre-legue",
@@ -6247,7 +6247,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 171"
       }
     ],
-    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 171 — grille 7/10"
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 171 — grille 7/10"
   },
   {
     "id": "hpb-port-du-guilvinec-chalutiers-baptises-pain",
@@ -6264,7 +6264,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 180"
       }
     ],
-    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 180 — grille 7/10"
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 180 — grille 7/10"
   },
   {
     "id": "hpb-sainte-marine-homard-angleterre",
@@ -6281,7 +6281,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 174"
       }
     ],
-    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 174 — grille 7/10"
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 174 — grille 7/10"
   },
   {
     "id": "hpb-usine-a-galets-treguennec-escargots-dunes-conserve",
@@ -6451,7 +6451,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 192"
       }
     ],
-    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 192 — grille 8/10"
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 192 — grille 8/10"
   },
   {
     "id": "hpb-usine-a-galets-treguennec-verifier-patrouilleur-allemand",
@@ -6485,7 +6485,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 199"
       }
     ],
-    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 199 — grille 7/10"
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 199 — grille 7/10"
   },
   {
     "id": "hpb-port-du-guilvinec-reformulation-proposee-canot",
@@ -6502,7 +6502,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 197"
       }
     ],
-    "origin": "Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 197 — grille 7/10"
+    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Histoire du Pays bigouden » (Duigou et Le Boulanger, 2002), p. 197 — grille 7/10"
   },
   {
     "id": "hpb-usine-a-galets-treguennec-reformulation-proposee-galet",
@@ -15492,5 +15492,830 @@ export default [
     "sources": [],
     "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « Le va-et-vient des douaniers ». Sources : celles de la fiche.",
     "score": 6
+  },
+  {
+    "id": "eq-port-du-guilvinec-la-reine-de-la-langoustine",
+    "place": "port-du-guilvinec",
+    "type": "anecdote",
+    "title": "La Reine de la langoustine",
+    "item": {
+      "title": "La Reine de la langoustine",
+      "text": "Dès 1926, Le Guilvinec élit une « Reine de la langoustine », couronnée lors de la fête du port. Bien avant le marketing, la langoustine avait déjà sa souveraine.",
+      "note": 5,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section histoire, « Le port se réinvente »). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-port-du-guilvinec-un-hameau-de-72-habitants",
+    "place": "port-du-guilvinec",
+    "type": "anecdote",
+    "title": "Un hameau de 72 habitants",
+    "item": {
+      "title": "Un hameau de 72 habitants",
+      "text": "En 1840, Le Guilvinec ne comptait que 72 habitants. Quarante ans plus tard, porté par la sardine et le chemin de fer, il était assez peuplé pour devenir une commune à part entière, détachée de Plomeur en 1880.",
+      "note": 4,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section histoire, 1er paragraphe). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-port-du-guilvinec-la-lotte-avant-la-langoustine",
+    "place": "port-du-guilvinec",
+    "type": "anecdote",
+    "title": "La lotte avant la langoustine",
+    "item": {
+      "title": "La lotte avant la langoustine",
+      "text": "La langoustine fait la réputation du Guilvinec, mais ce n'est pas l'espèce la plus vendue : la lotte (baudroie) pèse à elle seule plus de 18 millions d'euros de ventes en 2025, presque deux fois plus que la langoustine.",
+      "note": 3,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, 2e paragraphe). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-port-du-guilvinec-la-criee-des-mareyeurs",
+    "place": "port-du-guilvinec",
+    "type": "anecdote",
+    "title": "La criée des mareyeurs",
+    "item": {
+      "title": "La criée des mareyeurs",
+      "text": "La criée du Guilvinec fournit 95 % des achats des mareyeurs installés autour du port : l'essentiel du poisson qu'ils préparent et expédient vient directement de la vente sous leurs fenêtres.",
+      "note": 4,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section retour de pêche, paragraphe sur la langoustine). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-port-du-guilvinec-une-flotte-qui-s-est-reduite",
+    "place": "port-du-guilvinec",
+    "type": "anecdote",
+    "title": "Une flotte qui s'est réduite",
+    "item": {
+      "title": "Une flotte qui s'est réduite",
+      "text": "Après le Brexit, un plan d'accompagnement a financé la déconstruction de bateaux de pêche : 47 navires ont été déconstruits dans l'interrégion Nord Atlantique-Manche Ouest. Selon l'administration maritime, ces départs ont pesé en 2023 sur l'activité des criées de Lorient et du sud du Finistère.",
+      "note": 2,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 2 sous le seuil, non intégrée (récit déjà long) : texte gardé ici. Sources : celles de la fiche.",
+    "score": 2
+  },
+  {
+    "id": "eq-port-du-guilvinec-une-lotte-sur-trois",
+    "place": "port-du-guilvinec",
+    "type": "anecdote",
+    "title": "Une lotte sur trois",
+    "item": {
+      "title": "Une lotte sur trois",
+      "text": "Selon le bilan national de FranceAgriMer pour 2024, seule la criée de Boulogne devance Le Guilvinec en valeur : 44,5 millions d'euros de ventes pour 9 199 tonnes. Pour la lotte, Le Guilvinec est premier, et de loin : 2 834 tonnes sur les 9 261 tonnes vendues dans toutes les halles à marée de France, soit près d'une lotte sur trois.",
+      "note": 3,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 3 sous le seuil ; la lotte est déjà dans le récit (chiffres 2025) et dans records : chiffres 2024 non repris, texte gardé ici. Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-port-du-guilvinec-les-deux-phares-de-l-enclos",
+    "place": "port-du-guilvinec",
+    "type": "anecdote",
+    "title": "Les deux phares de l'enclos",
+    "item": {
+      "title": "Les deux phares de l'enclos",
+      "text": "En 1871, deux feux alignés sont construits pour guider les bateaux vers l'entrée du port : la grande tour carrée de Croas Malo et un petit phare carré sur la pointe de Léchiagat. Jugé trop petit, ce dernier est remplacé en 1902 par un phare rond de 7,20 m. Le gardien logeait dans la tour de Croas Malo. En breton, on les appelle An Tour Tan Braz, « le grand phare », et An Tour Tan Bihan, « le petit phare ».",
+      "note": 6,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section retour de pêche, nouveau 2e paragraphe). Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-port-du-guilvinec-une-mairie-de-conserveur",
+    "place": "port-du-guilvinec",
+    "type": "anecdote",
+    "title": "Une mairie de conserveur",
+    "item": {
+      "title": "Une mairie de conserveur",
+      "text": "En 1920, l'industriel Riom, propriétaire de la conserverie Aubin-Salles, se fait construire une demeure au bord de la grève du port, avec un escalier extérieur en pierre de taille et un jardin. Elle devient l'hôtel de ville en 1956.",
+      "note": 6,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section histoire, paragraphe de la grève de 1926). Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-port-du-guilvinec-ar-gelveneg-un-nom-qui-resiste",
+    "place": "port-du-guilvinec",
+    "type": "anecdote",
+    "title": "Ar Gelveneg, un nom qui résiste",
+    "item": {
+      "title": "Ar Gelveneg, un nom qui résiste",
+      "text": "En breton, Le Guilvinec se dit Ar Gelveneg (Kerluinec en 1381). Son sens reste une énigme. Le début serait une forme altérée de kêr, « village, lieu habité ». Pour la suite, l'historien Bernard Tanguy pensait à maeneg, « pierrier », mais l'Office public de la langue bretonne en doute : la forme de 1381 ne colle pas. D'autres pistes, « endroit ligneux » ou « pourvu d'une pointe », ne correspondent pas non plus aux formes anciennes.",
+      "note": 5,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 5 ; intégrée en partie au récit (section essentiel : nom breton, forme de 1381, sens inconnu) ; le détail des hypothèses (kêr, maeneg) reste ici. Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-port-du-guilvinec-le-rocher-sous-le-beton",
+    "place": "port-du-guilvinec",
+    "type": "anecdote",
+    "title": "Le rocher sous le béton",
+    "item": {
+      "title": "Le rocher sous le béton",
+      "text": "Dans le port, un rocher s'appelait Maen Krenn, « la pierre arrondie et trapue » (traduit du breton par l'Office public de la langue bretonne). Il est aujourd'hui recouvert de ciment.",
+      "note": 4,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 4 sous le seuil, sans place naturelle dans le récit. Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-port-du-guilvinec-les-sauveteurs-du-guilvinec",
+    "place": "port-du-guilvinec",
+    "type": "anecdote",
+    "title": "Les sauveteurs du Guilvinec",
+    "item": {
+      "title": "Les sauveteurs du Guilvinec",
+      "text": "Le canot de sauvetage du Guilvinec a de beaux états de service. Un nouveau canot, l'« Alice », y est baptisé en septembre 1913, et le « Patron Jean-Louis Courtès » arrive en avril 1961. Le 27 octobre 1925, par tempête de sud-ouest, le canot porte secours à six bateaux de Douarnenez en danger devant l'entrée du port. Le 23 septembre 1935, il sauve les cinq marins du yacht anglais « The Blue Shadow ». Le 20 octobre 1937, dans une brume épaisse, il recueille l'équipage du vapeur rochelais « Dairiguerme », 2 600 tonneaux, perdu sur les Fourches. Le 11 janvier 1964, il sauve les six hommes du chalutier « Bugali ar Mor », de Loctudy, brisé sur une roche des Étocs.",
+      "note": 5,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 5 ; intégrée en partie au récit (section histoire, nouveau paragraphe sur le canot de sauvetage : 1925, 1937, 1964) ; non repris : baptême de l'« Alice » (1913), « Patron Jean-Louis Courtès » (1961), « The Blue Shadow » (1935), tonnage du « Dairiguerme ». Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-port-du-guilvinec-le-danton-perdu-aux-etocs",
+    "place": "port-du-guilvinec",
+    "type": "anecdote",
+    "title": "Le « Danton » perdu aux Étocs",
+    "item": {
+      "title": "Le « Danton » perdu aux Étocs",
+      "text": "Le 18 mars 1950, au deuxième jour d'une tempête, le chalutier « Danton », du Guilvinec, fait naufrage dans les parages des Étocs. Huit hommes meurent. Le service funèbre a lieu le 24 mars à l'église de Léchiagat, présidé par Mgr Fauvel, en présence du préfet.",
+      "note": 5,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section histoire, paragraphe « La mer prend aussi son tribut »). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-port-du-guilvinec-le-premier-abri-du-marin",
+    "place": "port-du-guilvinec",
+    "type": "anecdote",
+    "title": "Le premier Abri du marin",
+    "item": {
+      "title": "Le premier Abri du marin",
+      "text": "C'est au Guilvinec que Jacques de Thézac ouvre, le 18 février 1900, le tout premier de ses « Abris du marin », des maisons où les pêcheurs pouvaient se réchauffer, lire et se retrouver sans passer par le café. D'autres suivront sur la côte bretonne ; le dernier sera construit à Saint-Guénolé, en 1952.",
+      "note": 7,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « Le premier Abri du marin, la maison rose ». Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-port-du-guilvinec-la-maison-rose-de-l-arriere-port",
+    "place": "port-du-guilvinec",
+    "type": "anecdote",
+    "title": "La maison rose de l'arrière-port",
+    "item": {
+      "title": "La maison rose de l'arrière-port",
+      "text": "L'Abri du marin du Guilvinec, construit à Lostendro grâce à la générosité de l'industriel Ouzille, fut vite trop petit : en 1919, il enregistre 52 874 entrées de marins, deuxième abri le plus fréquenté après Douarnenez. Agrandi en 1923, il ferme en 1985. Sa devise en breton, « Doue, familh, dever, ar mor » (Dieu, famille, devoir, la mer), se lit encore sur la façade de la maison rose.",
+      "note": 8,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « Le premier Abri du marin, la maison rose ». Sources : celles de la fiche.",
+    "score": 8
+  },
+  {
+    "id": "eq-sainte-marine-le-homard-des-tables-parisiennes",
+    "place": "sainte-marine",
+    "type": "anecdote",
+    "title": "Le homard des tables parisiennes",
+    "item": {
+      "title": "Le homard des tables parisiennes",
+      "text": "Au début du XXe siècle, les poissons nobles et les crustacés de Sainte-Marine partent chez les mareyeurs de Concarneau et de Lesconil : le homard pêché autour des Glénan finit sur les meilleures tables de Paris.",
+      "note": 4,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, nouveau paragraphe sur l'apogée de 1910). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-sainte-marine-une-chapelle-faite-de-pierres-d-une",
+    "place": "sainte-marine",
+    "type": "anecdote",
+    "title": "Une chapelle faite de pierres d'une autre",
+    "item": {
+      "title": "Une chapelle faite de pierres d'une autre",
+      "text": "Pour agrandir la chapelle Sainte-Marine en 1962, on a utilisé les pierres de la chapelle Saint-Riou, en ruine, à Lanriec, de l'autre côté de la baie de Concarneau.",
+      "note": 7,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : doublon : le fait figure déjà dans le récit (section chapelle, 3e paragraphe, avec les architectes). Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-sainte-marine-7-457-visites-en-un-an",
+    "place": "sainte-marine",
+    "type": "anecdote",
+    "title": "7 457 visites en un an",
+    "item": {
+      "title": "7 457 visites en un an",
+      "text": "En 1919, l'Abri du marin de Sainte-Marine enregistre 7 457 entrées de marins. C'est peu face à celui de Douarnenez, qui en compte 129 085 la même année.",
+      "note": 4,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section Abri du marin, 3e paragraphe). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-sainte-marine-un-fort-pour-60-hommes",
+    "place": "sainte-marine",
+    "type": "anecdote",
+    "title": "Un fort pour 60 hommes",
+    "item": {
+      "title": "Un fort pour 60 hommes",
+      "text": "Le fort de Sainte-Marine, à la pointe de Combrit, porte la date de 1862 au-dessus de sa porte. Entouré d'un fossé, il était prévu pour 60 hommes. Ses salles voûtées accueillent aujourd'hui des expositions.",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, 3e paragraphe). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-sainte-marine-une-uvre-toujours-vivante",
+    "place": "sainte-marine",
+    "type": "anecdote",
+    "title": "Une œuvre toujours vivante",
+    "item": {
+      "title": "Une œuvre toujours vivante",
+      "text": "Les abris ont tous été vendus, mais l'œuvre fondée à Sainte-Marine existe toujours : devenue l'association Les Abris du marin, reconnue d'utilité publique en 1920, elle aide les familles de marins en difficulté. Entre 2020 et 2024, elle leur a attribué 331 000 euros de dons.",
+      "note": 4,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section Abri du marin, nouveau dernier paragraphe). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-sainte-marine-un-lycee-au-nom-de-thezac",
+    "place": "sainte-marine",
+    "type": "anecdote",
+    "title": "Un lycée au nom de Thézac",
+    "item": {
+      "title": "Un lycée au nom de Thézac",
+      "text": "Le 6 octobre 2023, le lycée professionnel maritime d'Étel, dans le Morbihan, a reçu le nom de Jacques de Thézac, en présence de ses arrière-petits-fils.",
+      "note": 3,
+      "theme": "personnages"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section Abri du marin, nouveau dernier paragraphe). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-sainte-marine-le-commissaire-dupin-a-l-abri",
+    "place": "sainte-marine",
+    "type": "anecdote",
+    "title": "Le commissaire Dupin à l'Abri",
+    "item": {
+      "title": "Le commissaire Dupin à l'Abri",
+      "text": "En 2023, l'Abri du marin a servi de décor au tournage d'un épisode de la série télévisée allemande tirée des enquêtes du commissaire Dupin, imaginées par l'auteur Jean-Luc Bannalec.",
+      "note": 5,
+      "theme": "insolite"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section Abri du marin, nouveau dernier paragraphe). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-sainte-marine-le-bureau-de-thezac-protege",
+    "place": "sainte-marine",
+    "type": "anecdote",
+    "title": "Le bureau de Thézac protégé",
+    "item": {
+      "title": "Le bureau de Thézac protégé",
+      "text": "Le bureau en bois de Jacques de Thézac, conservé à l'Abri du marin, est inscrit monument historique au titre des objets le 17 juillet 2024. Le meuble appartient à la commune de Combrit.",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section Abri du marin, nouveau dernier paragraphe). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-sainte-marine-thezac-photographe",
+    "place": "sainte-marine",
+    "type": "anecdote",
+    "title": "Thézac photographe",
+    "item": {
+      "title": "Thézac photographe",
+      "text": "Jacques de Thézac tenait aussi l'appareil photo. Les Archives départementales du Finistère conservent ses clichés, dont celui d'un hydravion de la base de l'US Navy installée à l'Île-Tudy, opérationnelle en 1918.",
+      "note": 4,
+      "theme": "personnages"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section Abri du marin, nouveau dernier paragraphe). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-sainte-marine-les-femmes-au-bois",
+    "place": "sainte-marine",
+    "type": "anecdote",
+    "title": "Les femmes au bois",
+    "item": {
+      "title": "Les femmes au bois",
+      "text": "En septembre 1880, une vingtaine de femmes de Sainte-Marine vont piller le bois de Kergillis Bihan, à Gouesnac'h.",
+      "note": 4,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 4 sous le seuil, fait trop maigre pour le récit. Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-sainte-marine-ti-napoleon",
+    "place": "sainte-marine",
+    "type": "anecdote",
+    "title": "Ti Napoléon",
+    "item": {
+      "title": "Ti Napoléon",
+      "text": "À la pointe de Combrit, un corps de garde du XVIIIe siècle, couvert d'épaisses dalles de granit, commandait une batterie de trois canons. On le surnomme « Ti Napoléon », la maison de Napoléon. Restauré par la commune, il est toujours debout.",
+      "note": 6,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : réécrite (même titre) avec la reformulation proposée en réserve : Vauban, reprise de service en 1793 ; note 6 → 7. Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-sainte-marine-les-chaloupes-qui-ne-sont-pas-rentrees",
+    "place": "sainte-marine",
+    "type": "anecdote",
+    "title": "Les chaloupes qui ne sont pas rentrées",
+    "item": {
+      "title": "Les chaloupes qui ne sont pas rentrées",
+      "text": "La chronique de Saint-Guénolé a gardé la trace de plusieurs naufrages de Sainte-Marine. Le 18 janvier 1872, la « Marie » sombre à deux milles du port : trois morts, quatre rescapés. Le 7 décembre 1875, la chaloupe « Marie », du patron Alain-Thomas Biger, fait naufrage devant l'Île-Tudy : six morts. Le 8 juillet 1889, une autre « Marie » chavire dans un grain aux Glénan : quatre morts. Fin mars 1922, aux Glénan encore, seuls deux des quatre marins du canot « Petit Jean » sont sauvés.",
+      "note": 4,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « Trois « Marie » perdues ». Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-sainte-marine-une-nuit-a-la-rame-jusqu-a",
+    "place": "sainte-marine",
+    "type": "anecdote",
+    "title": "Une nuit à la rame jusqu'à l'île aux Moutons",
+    "item": {
+      "title": "Une nuit à la rame jusqu'à l'île aux Moutons",
+      "text": "Le 27 décembre 1937, le chalutier concarnois « Labouz Moor » coule près des Glénan après une voie d'eau. Ses huit hommes prennent place dans le canot du bord et rament une partie de la nuit. Une barque de Sainte-Marine les recueille et les dépose sur l'île aux Moutons, où le gardien de phare et sa femme les prennent en charge.",
+      "note": 5,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « Trois « Marie » perdues ». Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-sainte-marine-un-port-de-caboteurs",
+    "place": "sainte-marine",
+    "type": "anecdote",
+    "title": "Un port de caboteurs",
+    "item": {
+      "title": "Un port de caboteurs",
+      "text": "Au XXe siècle, Sainte-Marine arme aussi des caboteurs. La goélette « Pêcheuse », de l'armement Donat de Sainte-Marine, sombre en mer d'Irlande le 11 janvier 1936, mais ses marins sont sauvés. Le 1er mai 1954, le sablier « Roger », du même armement, s'échoue sur la pointe de Mousterlin et n'est pas renfloué. Moins heureuse, la goélette « Elsa », de Pont-l'Abbé, partie de Cardiff le 10 décembre 1933 avec du charbon pour Concarneau, disparaît, sans doute dans la tempête du 13 décembre. Quatre de ses six hommes étaient de Sainte-Marine.",
+      "note": 3,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 3 ; intégrée en partie au récit (section essentiel : armement Donat, goélette « Pêcheuse » 1936) ; non repris : le sablier « Roger » (1954) et la goélette « Elsa » (1933, quatre marins de Sainte-Marine). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-sainte-marine-aout-1944-sur-l-odet",
+    "place": "sainte-marine",
+    "type": "anecdote",
+    "title": "Août 1944 sur l'Odet",
+    "item": {
+      "title": "Août 1944 sur l'Odet",
+      "text": "En août 1944, les Allemands détruisent les feux de Sainte-Marine et de Bénodet. Le même mois, François Cariou, de l'Île-Tudy, est tué par une rafale de mitrailleuse alors qu'il pêche devant Sainte-Marine.",
+      "note": 5,
+      "theme": "guerres"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section Traverser, 2e paragraphe). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-sainte-marine-un-cargo-danois-sur-la-greve",
+    "place": "sainte-marine",
+    "type": "anecdote",
+    "title": "Un cargo danois sur la grève",
+    "item": {
+      "title": "Un cargo danois sur la grève",
+      "text": "Le 29 septembre 1956, le cargo danois « Strib », victime d'une avarie de barre, s'échoue à Sainte-Marine.",
+      "note": 3,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 3 sous le seuil ; le fait reste dans la frise (1956). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-sainte-marine-comme-sur-la-mediterranee",
+    "place": "sainte-marine",
+    "type": "anecdote",
+    "title": "Comme sur la Méditerranée",
+    "item": {
+      "title": "Comme sur la Méditerranée",
+      "text": "En 1899, le géographe Louis Rousselet attend la barque du passeur à Sainte-Marine avec ses compagnons et leurs bicyclettes. Devant les yachts et les villas de Bénodet, il écrit qu'« on se croirait transporté sur quelque rivage de la Méditerranée ». Un matelot entre dans l'eau pour charger les vélos.",
+      "note": 5,
+      "theme": "personnages"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : gardée mais réécrite (ordre des faits plus clair) ; note 5 → 6. Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-quelarn-le-lieu-des-renards",
+    "place": "quelarn",
+    "type": "anecdote",
+    "title": "Le lieu des renards",
+    "item": {
+      "title": "Le lieu des renards",
+      "text": "En 1851, Armand du Châtellier proposait de voir dans le nom de Quélarn le breton ker-leern, « le lieu des renards ». Une étymologie à prendre avec prudence.",
+      "note": 2,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « Kelern, le village des renards ? ». Sources : celles de la fiche.",
+    "score": 2
+  },
+  {
+    "id": "eq-quelarn-kelern-un-nom-qui-garde-son-mystere",
+    "place": "quelarn",
+    "type": "anecdote",
+    "title": "Kelern, un nom qui garde son mystère",
+    "item": {
+      "title": "Kelern, un nom qui garde son mystère",
+      "text": "L'Office public de la langue bretonne écrit le nom Kelern (Querlorn en 1738, Quelarne en 1739) et le juge difficile à expliquer. La forme de 1738 fait pencher pour kêr, « village », suivi peut-être de lern, « renards », ce qui rejoindrait l'idée d'Armand du Châtellier. Autre piste : kael, qui veut parfois dire « haie ». L'idée d'y voir kelorn, « seau », l'étonne un peu.",
+      "note": 4,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « Kelern, le village des renards ? ». Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-quelarn-un-cairn-devenu-carriere",
+    "place": "quelarn",
+    "type": "anecdote",
+    "title": "Un cairn devenu carrière",
+    "item": {
+      "title": "Un cairn devenu carrière",
+      "text": "Au Moyen Âge, les paysans ont exploité le cairn comme une carrière, emportant jusqu'à 1 500 m³ de pierres.",
+      "note": 3,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, déjà présente : carrière du Moyen Âge, 1 000 à 1 500 m³). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-quelarn-une-porte-de-granite",
+    "place": "quelarn",
+    "type": "anecdote",
+    "title": "Une porte de granite ?",
+    "item": {
+      "title": "Une porte de granite ?",
+      "text": "À l'entrée du couloir de la chambre B, les fouilleurs ont trouvé une fosse garnie de plaquettes de granite posées de chant et à plat. Elle pourrait être le reste d'un dispositif de fermeture du couloir, mais sa fonction reste mystérieuse.",
+      "note": 3,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « Un « dolmen » qui n'en est pas un ». Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-quelarn-un-tumulus-disparu",
+    "place": "quelarn",
+    "type": "anecdote",
+    "title": "Un tumulus disparu",
+    "item": {
+      "title": "Un tumulus disparu",
+      "text": "Paul du Châtellier signalait, au nord des « 27 chambres de Tronwal », un grand tumulus de 32 mètres de diamètre. Dans les années 1930, il n'en restait déjà plus rien.",
+      "note": 3,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section fouilles). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-quelarn-des-visiteurs-gallo-romains-et-medievaux",
+    "place": "quelarn",
+    "type": "anecdote",
+    "title": "Des visiteurs gallo-romains et médiévaux",
+    "item": {
+      "title": "Des visiteurs gallo-romains et médiévaux",
+      "text": "Devant le cairn, les archéologues ont ramassé des tessons de poterie gallo-romaine et médiévale : le vieux monument a été fréquenté bien après la préhistoire.",
+      "note": 4,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section cairn, nouveau paragraphe). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-quelarn-des-menhirs-disparus",
+    "place": "quelarn",
+    "type": "anecdote",
+    "title": "Des menhirs disparus",
+    "item": {
+      "title": "Des menhirs disparus",
+      "text": "Paul du Châtellier signalait à Plobannalec des menhirs à Kervintic (3,90 m), à Kerlay, au village de Tronwal (2 m) et sur les terres de Tronwal (3,50 m). En 1938, le recteur Pérennès note que ceux de Kervintic et des terres de Tronwal ont disparu. Il ajoute qu'à l'ouest de Tronwal, des cinq chambres décrites jadis, on n'en voit plus que deux.",
+      "note": 3,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « La commune aux mégalithes ». Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-chateau-pont-l-abbe-une-tete-au-sommet-de-la-tour",
+    "place": "chateau-pont-l-abbe",
+    "type": "anecdote",
+    "title": "Une tête au sommet de la tour",
+    "item": {
+      "title": "Une tête au sommet de la tour",
+      "text": "En 1595, toujours pendant les guerres de la Ligue, une tête fichée sur une pique fut exposée au sommet de la grosse tour du château, pour l'exemple.",
+      "note": 5,
+      "theme": "guerres"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section château, paragraphe sur la Ligue). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-chateau-pont-l-abbe-le-premier-quai",
+    "place": "chateau-pont-l-abbe",
+    "type": "anecdote",
+    "title": "Le premier quai",
+    "item": {
+      "title": "Le premier quai",
+      "text": "C'est un baron du Pont, Hervé IV, qui fit construire le premier quai de Pont-l'Abbé. Les barons tiraient une bonne part de leurs revenus des bateaux et des marchandises qui abordaient au port.",
+      "note": 4,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section château, nouveau paragraphe sur les droits des barons). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-chateau-pont-l-abbe-la-fete-des-brodeuses",
+    "place": "chateau-pont-l-abbe",
+    "type": "anecdote",
+    "title": "La Fête des brodeuses",
+    "item": {
+      "title": "La Fête des brodeuses",
+      "text": "Créée en 1954, la Fête des brodeuses se tient chaque année en juillet depuis 1955. On y élit chaque année une « reine des brodeuses », et cercles celtiques et musiciens en costume animent la ville. La 72e édition a eu lieu du 9 au 12 juillet 2026.",
+      "note": 5,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section coiffe, dernier paragraphe). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-chateau-pont-l-abbe-la-plus-bretonne-des-villes",
+    "place": "chateau-pont-l-abbe",
+    "type": "anecdote",
+    "title": "La plus bretonne des villes",
+    "item": {
+      "title": "La plus bretonne des villes",
+      "text": "En 1879, Guy de Maupassant écrit que Pont-l'Abbé est « la ville la plus bretonne de toute cette Bretagne bretonnante qui va de la pointe du Raz au Morbihan ».",
+      "note": 6,
+      "theme": "personnages"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « Maupassant conquis, Flaubert pas convaincu ». Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-chateau-pont-l-abbe-flaubert-pas-convaincu",
+    "place": "chateau-pont-l-abbe",
+    "type": "anecdote",
+    "title": "Flaubert pas convaincu",
+    "item": {
+      "title": "Flaubert pas convaincu",
+      "text": "Si Maupassant s'enthousiasme, Flaubert ne voit à Pont-l'Abbé qu'une « petite ville fort paisible », au bord d'un étang triste où se reflètent « les restes insignifiants du château ». Une photographie ancienne conservée par Dastum porte d'ailleurs ce titre : « Pont-l'Abbé (Finistère) : restes de l'ancien château ».",
+      "note": 6,
+      "theme": "personnages"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « Maupassant conquis, Flaubert pas convaincu ». Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-chateau-pont-l-abbe-le-berceau-du-kabig",
+    "place": "chateau-pont-l-abbe",
+    "type": "anecdote",
+    "title": "Le berceau du kabig",
+    "item": {
+      "title": "Le berceau du kabig",
+      "text": "Sur le pont habité, la maison Le Minor, célèbre pour ses broderies, se présente comme la créatrice du kabig, la veste à capuche des marins et des paysans bretons. En 2026, elle a fêté ses 90 ans avec une exposition hors les murs du Musée bigouden.",
+      "note": 5,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section coiffe, paragraphe sur la broderie). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-chateau-pont-l-abbe-la-maison-pichavant",
+    "place": "chateau-pont-l-abbe",
+    "type": "anecdote",
+    "title": "La maison Pichavant",
+    "item": {
+      "title": "La maison Pichavant",
+      "text": "Lancé en 1868, l'atelier de broderie Pichavant a fonctionné jusqu'aux années 1950 ; il a fait de Pont-l'Abbé un centre du commerce de la dentelle quand la crise de la sardine, en 1902, plongeait le pays dans la misère. Son gérant, Auguste Le Berre, fut l'un des quatre fondateurs du musée. L'association Dastum conserve une photographie ancienne de l'« atelier de brodeurs » de la maison Pichavant.",
+      "note": 6,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section coiffe, paragraphe sur la broderie ; Auguste Le Berre déjà cité dans la section musée). Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-chateau-pont-l-abbe-un-musee-restaure-pour-la-premiere-fois",
+    "place": "chateau-pont-l-abbe",
+    "type": "anecdote",
+    "title": "Un musée restauré pour la première fois",
+    "item": {
+      "title": "Un musée restauré pour la première fois",
+      "text": "Les travaux du Musée bigouden sont les premiers d'une telle ampleur depuis son ouverture, il y a 70 ans : joints à la chaux, traitement de l'humidité, et l'état du donjon impose même de déposer toute la charpente. Plus de 160 donateurs ont participé à la souscription lancée pour le restaurer.",
+      "note": 4,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section musée, dernier paragraphe). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-chateau-pont-l-abbe-une-devise-sans-detour",
+    "place": "chateau-pont-l-abbe",
+    "type": "anecdote",
+    "title": "Une devise sans détour",
+    "item": {
+      "title": "Une devise sans détour",
+      "text": "Les sires du Pont avaient une devise orgueilleuse en breton, « Heb Ken » ou « Heb Chench », que l'on traduit tant bien que mal par « ni plus ni moins », « nous-mêmes » ou « sans varier ».",
+      "note": 5,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section château, paragraphe court). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-chateau-pont-l-abbe-pont-libre",
+    "place": "chateau-pont-l-abbe",
+    "type": "anecdote",
+    "title": "Pont-Libre",
+    "item": {
+      "title": "Pont-Libre",
+      "text": "En 1793, la ville est rebaptisée « Pont-Libre » et l'église des Carmes devient « temple de la Raison ». Pendant la Terreur, le château sert de prison : Madame de Pompery, surnommée la « Sévigné bretonne », y est internée.",
+      "note": 5,
+      "theme": "guerres"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section château, paragraphe sur la Révolution). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-chateau-pont-l-abbe-le-pont-de-l-abbe",
+    "place": "chateau-pont-l-abbe",
+    "type": "anecdote",
+    "title": "Le pont de l'abbé",
+    "item": {
+      "title": "Le pont de l'abbé",
+      "text": "En breton, Pont-'n-Abad veut dire littéralement « le pont de l'abbé » (traduit du breton par l'Office public de la langue bretonne) : le nom semble désigner un pont qui appartenait à l'ancien abbé de Loctudy. Jusqu'à la Révolution, Pont-l'Abbé n'était pas une paroisse mais une communauté de ville : le quartier du château, du couvent et du port dépendait de Loctudy, l'ouest de Plobannalec et le faubourg de Lambour, Lanvourc'h en breton, de Combrit. Le donjon, lui, s'appelle Tour ar C'hastell, « la tour du château ».",
+      "note": 4,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (essentiel : sens du nom et communauté de ville ; château : Tour ar C'hastell ; Bonnets rouges : Lanvourc'h). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-chateau-pont-l-abbe-la-foudre-sur-la-girouette",
+    "place": "chateau-pont-l-abbe",
+    "type": "anecdote",
+    "title": "La foudre sur la girouette",
+    "item": {
+      "title": "La foudre sur la girouette",
+      "text": "Le 25 juillet 1868, vers 11 heures du soir, un violent orage éclate sur le pays bigouden. La foudre tombe sur la girouette du château et cause des dégâts à l'intérieur du donjon.",
+      "note": 4,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section château, paragraphe « Que reste-t-il »). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-chateau-pont-l-abbe-une-place-forte-de-630-metres-de",
+    "place": "chateau-pont-l-abbe",
+    "type": "anecdote",
+    "title": "Une place forte de 630 mètres de tour",
+    "item": {
+      "title": "Une place forte de 630 mètres de tour",
+      "text": "D'après une ancienne description reprise par Wikipédia, le château n'était pas qu'un donjon. Son enceinte, presque ovale, faisait 630 mètres de tour. Une muraille de trois mètres d'épaisseur et de cinq à six mètres de haut, garnie de mâchicoulis et de tours, la protégeait. On y entrait par deux portes, au nord et au sud, côté ville. Des douves profondes, remplies par la rivière et l'étang, l'entouraient. Deux très grosses tours, à l'est et à l'ouest, faisaient du château une tête de pont armée de couleuvrines, de petits canons longs.",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section château, nouveau paragraphe sur l'enceinte). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-chateau-pont-l-abbe-la-chasse-gardee-des-barons",
+    "place": "chateau-pont-l-abbe",
+    "type": "anecdote",
+    "title": "La chasse gardée des barons",
+    "item": {
+      "title": "La chasse gardée des barons",
+      "text": "Deux aveux, des déclarations de biens et de droits, datés du 14 août 1694 et du 29 septembre 1732, énumèrent les privilèges des barons du Pont. On y trouve le droit de chasse sur toute la baronnie, y compris les palues, les prairies humides, de Plomeur et de Tréguennec, notamment celle de Tronoën. Les barons avaient aussi le droit de préséance aux États de Bretagne.",
+      "note": 4,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section château, paragraphe sur les droits des barons). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-chateau-pont-l-abbe-un-meneur-venu-de-combrit",
+    "place": "chateau-pont-l-abbe",
+    "type": "anecdote",
+    "title": "Un meneur venu de Combrit",
+    "item": {
+      "title": "Un meneur venu de Combrit",
+      "text": "Selon Wikipédia, les paroissiens de Lambour qui prennent part au pillage du château, en juin 1675, sont menés par Germain Le Blond, de Combrit. Ils mettent le château à sac et détruisent le chartrier, la salle où étaient gardés les titres et les archives de la baronnie.",
+      "note": 4,
+      "theme": "guerres"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section Bonnets rouges, récit du 24 juin 1675, attribution « selon Wikipédia » gardée). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-chateau-pont-l-abbe-un-tapis-sauve-en-quinze-jours",
+    "place": "chateau-pont-l-abbe",
+    "type": "anecdote",
+    "title": "Un tapis sauvé en quinze jours",
+    "item": {
+      "title": "Un tapis sauvé en quinze jours",
+      "text": "Fin 2010, un tapis tissé à l'école de Kerazan passe en salle des ventes. Le musée exerce son droit de préemption, qui lui permet de prendre la place du dernier enchérisseur. Un appel aux dons réunit la somme en quinze jours, en 2011.",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 5, sous le seuil ; détail de collection, récit déjà long (non intégré). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-chateau-pont-l-abbe-les-kouigns-plaked-de-kerity",
+    "place": "chateau-pont-l-abbe",
+    "type": "anecdote",
+    "title": "Les kouigns plaked de Kérity",
+    "item": {
+      "title": "Les kouigns plaked de Kérity",
+      "text": "Le musée a recueilli la recette des kouigns plaked, une spécialité de Kérity presque disparue : de petits pains sucrés à base d'œufs, de lait et de levure, roulés dans la farine puis cuits sur la billig, la plaque à crêpes. Il a aussi publié celle du bara dous, le « pain doux » bigouden, entre pain et brioche.",
+      "note": 5,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 5, sous le seuil ; hors du propos du château, récit déjà long (non intégré). Sources : celles de la fiche.",
+    "score": 5
   }
 ];

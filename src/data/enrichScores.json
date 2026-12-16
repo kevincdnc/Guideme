@@ -55,9 +55,9 @@
   "total": 301
  },
  "phare-eckmuhl": {
-  "part": 60,
-  "nouveaux": 84,
-  "total": 140
+  "part": 62,
+  "nouveaux": 90,
+  "total": 146
  },
  "concarneau": {
   "part": 67,
@@ -160,49 +160,49 @@
   "total": 26
  },
  "pointe-de-la-torche": {
-  "part": 62,
-  "nouveaux": 88,
-  "total": 141
+  "part": 59,
+  "nouveaux": 75,
+  "total": 127
  },
  "tronoen": {
-  "part": 48,
-  "nouveaux": 56,
-  "total": 116
+  "part": 47,
+  "nouveaux": 54,
+  "total": 114
  },
  "port-du-guilvinec": {
-  "part": 54,
-  "nouveaux": 100,
-  "total": 186
+  "part": 53,
+  "nouveaux": 104,
+  "total": 197
  },
  "rochers-saint-guenole": {
-  "part": 63,
-  "nouveaux": 110,
-  "total": 176
+  "part": 62,
+  "nouveaux": 107,
+  "total": 172
  },
  "chateau-pont-l-abbe": {
-  "part": 46,
-  "nouveaux": 82,
+  "part": 47,
+  "nouveaux": 83,
   "total": 177
  },
  "languidou": {
   "part": 42,
   "nouveaux": 47,
-  "total": 112
+  "total": 113
  },
  "usine-a-galets-treguennec": {
   "part": 49,
-  "nouveaux": 59,
-  "total": 121
+  "nouveaux": 53,
+  "total": 109
  },
  "sainte-marine": {
-  "part": 51,
-  "nouveaux": 85,
-  "total": 167
+  "part": 49,
+  "nouveaux": 84,
+  "total": 170
  },
  "quelarn": {
-  "part": 60,
-  "nouveaux": 50,
-  "total": 84
+  "part": 59,
+  "nouveaux": 49,
+  "total": 83
  },
  "ile-tristan": {
   "part": 48,

@@ -115,6 +115,8 @@ export default {
         },
         { title: "Penmarc'h ou l'île Vierge ?", text: "Dans son testament du 2 février 1885, la marquise demande un phare « sur un point dangereux des côtes de France, non miné par la mer », « sur quelque terrain solide, granitique ». Elle veut aussi une plaque de marbre au nom de son père et de son frère. La commission du ministère des Travaux publics hésite entre deux sites, l'île Vierge et Penmarc'h. Penmarc'h obtient la majorité des voix, et la convention avec l'exécuteur testamentaire est signée le 22 décembre 1892.", note: 7, theme: 'personnages', une: true },
         { title: "Le gardien en duplex avec Paris", text: "À la mi-mars 1950, un gala est donné au théâtre de la Gaîté-Lyrique, à Paris, au profit des familles des marins péris en mer. Pour l'occasion, un duplex téléphonique relie la salle au phare d'Eckmühl : le gardien et plusieurs sauveteurs prennent la parole en direct.", note: 7, theme: 'insolite' },
+        { title: "116 foyers de pêcheurs en 1395", text: "En 1395, Tréoultré-Penmarc'h compte 116 foyers de pêcheurs, la plus grande communauté maritime du cap Caval. Les sécheries expédient le poisson séché, pêché de mars à juin, vers Nantes, La Rochelle et Bordeaux.", note: 7, theme: 'vie-autrefois' },
+        { title: "Des sergents reçus à coups de pierre à Kérity", text: "Le 15 janvier 1710, trois sergents viennent saisir des biens à Kérity pour le compte du baron du Pont. Le maître de chaloupe Daniel Daniélou les reçoit à coups de pierre et de bâton. Les pêcheurs de Penmarc'h contestaient des droits de pêche et de séchage.", note: 7, theme: 'personnages' },
         { title: "Des chasseurs trahis par le télégraphe", text: "En août 1913, un vendredi vers 7 heures du matin, deux hommes de Saint-Pierre, Corentin Stéphan et Denis Le Floc'h, déchargent une plate de goémon sur la grève, entre la chapelle de la Joie et le phare. Des touristes qui tirent les oiseaux de mer sur les rochers les blessent à la tête, puis filent en automobile vers Pont-l'Abbé. Les blessés préviennent le sémaphore de Saint-Pierre, qui télégraphie le numéro de la voiture à Pont-l'Abbé. Selon le journal cité par la chronique de Saint-Guénolé, les chasseurs s'y font prendre.", note: 6, theme: 'insolite' },
         {
           title: 'Une inauguration décalée pour la foire',
@@ -126,6 +128,7 @@ export default {
         },
         { title: 'Un village bavarois mal orthographié', text: "L'Inventaire cite une formule d'époque : grâce au legs d'une Parisienne, « un phare des côtes bretonnes porte le nom, bien que mal orthographié, d'un village du fin fond de la Basse-Bavière ». Le nom vient de la bataille menée par Davout en Bavière en 1809.", note: 6, theme: 'langue' },
         { title: "Penmarc'h, la tête du cheval", text: "Le nom de Penmarc'h associe penn, « tête, bout, extrémité », et marc'h, « cheval » (traduit du breton par l'Office public de la langue bretonne). Il traduit un nom plus ancien, Kab Kaval, en latin Caput Caballi, qui désignait un territoire bien plus vaste que la commune. Un rocher en mer, une pointe ou toute la péninsule en forme de tête de cheval ? L'Office ne tranche pas, mais note qu'un rocher s'appelle encore Penmarc'h Kozh.", note: 6, theme: 'langue' },
+        { title: "Le tir au papegaut à Penmarc'h", text: "Sous Henri II, la paroisse de Penmarc'h obtient le rare privilège du tir au papegaut. Le papegaut est un oiseau de bois servant de cible aux tireurs.", note: 6, theme: 'vie-autrefois' },
         {
           title: 'Au cinéma et en bande dessinée',
           text: "Son escalier apparaît dans Un long dimanche de fiançailles en 2004. Et son nom a inspiré celui de la capitale imaginaire des bandes dessinées Lanfeust de Troy, où le phare apparaît sur la dernière planche du premier album.", note: 6, theme: 'insolite',
@@ -242,6 +245,7 @@ export default {
     { icon: 'warn', title: 'Rochers', text: 'Les rochers de la pointe sont glissants et balayés par les vagues : restez à distance par gros temps.' },
   ],
   sources: [
+    { label: "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 56, 60, 75" },
     { label: "Wikipédia : Phare d'Eckmühl", url: "https://fr.wikipedia.org/wiki/Phare_d%27Eckm%C3%BChl" },
     { label: "Commune de Penmarc'h : naufrage du 23 mai 1925, 300 personnes à la commémoration centenaire", url: 'https://www.penmarch.bzh/naufrage-du-23-mai-1925-commemoration/' },
     { label: "Commune de Penmarc'h : naufrage du 23 mai 1925, la commémoration du centenaire (récit extrait de Serge Duigou)", url: 'https://www.penmarch.bzh/naufrage-23-mai-1925-annonce-commemoration/' },
