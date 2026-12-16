@@ -64,6 +64,9 @@
   ex-voto…) passe devant celle dont il ne reste rien.
 - **Témoignage d'une seule personne** (souvenir non recoupé) : toujours au conditionnel ou attribué (« selon… »),
   plafonné à 7/10, donc jamais publié directement, sauf s'il est confirmé par une 2e source.
+  Exception validée : un **témoignage écrit ancien** (auteur publié des XVIIIe-XIXe siècles : Cambry, Fréminville,
+  Flaubert, Le Carguet, Boulain…) n'est pas plafonné s'il est vraiment intéressant ; il est toujours attribué
+  (« D'après les écrits de Cambry, publiés en 1799… »), jamais présenté comme un fait établi.
 - **Phase d'équilibrage** (après les derniers livres Cap Sizun et Pays bigouden) : quand le récit est court et les
   anecdotes nombreuses, réécrire un peu le récit pour y intégrer les anecdotes qui collent au propos (avant / après
   à faire valider). Ces fiches serviront de référence pour les sous-régions suivantes.

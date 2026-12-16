@@ -11653,7 +11653,7 @@ export default [
         "label": "Serge Duigou et Jean-Michel Le Boulanger, Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Éditions Palantines, 2005, p. 96"
       }
     ],
-    "origin": "Utilisée dans la fiche lors de l'équilibrage (décembre 2026), texte complet gardé ici. Livre « Cap-Sizun… » (Duigou et Le Boulanger, 2005), p. 96 — grille 7/10 (à recouper)",
+    "origin": "Retirée de la fiche en décembre 2026 (remplacée par « Une grève couverte d'oranges », note 7 sans trace sur place). Livre « Cap-Sizun… » (Duigou et Le Boulanger, 2005), p. 96 — grille 7/10 (à recouper)",
     "score": 7
   },
   {
@@ -17022,7 +17022,7 @@ export default [
         "label": "Cambry, Voyage dans le Finistère, 1799 (témoignage unique : plafonné à 7 selon la règle, à publier si une 2e source le confirme)"
       }
     ],
-    "origin": "Textes anciens (Cambry, Fréminville, Flaubert) — grille 7/10",
+    "origin": "Utilisée dans la fiche (décembre 2026), texte complet gardé ici. Textes anciens (Cambry, Fréminville, Flaubert) — grille 7/10",
     "score": 7
   },
   {
