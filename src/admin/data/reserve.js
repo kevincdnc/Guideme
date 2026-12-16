@@ -16705,5 +16705,153 @@ export default [
     ],
     "origin": "Articles de Hyacinthe Le Carguet (BSAF) — grille 6/10",
     "score": 6
+  },
+  {
+    "id": "lcg-out-chateau-pont-l-abbe-une-legende-qui-ne-tient-pas",
+    "place": "chateau-pont-l-abbe",
+    "type": "anecdote",
+    "title": "Une légende qui ne tient pas",
+    "item": {
+      "title": "Une légende qui ne tient pas",
+      "text": "On raconte souvent que les Bigoudènes ont élevé leur coiffe pour défier le roi qui avait fait abattre leurs clochers en 1675. C'est faux : la coiffe n'est devenue haute qu'au XXe siècle, plus de deux siècles après la révolte. La légende fait dire aux femmes de Combrit et de Lambour : « Le duc de Chaulnes a rasé nos clochers ? Désormais nous les porterons sur la tête ! »",
+      "note": 7,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'ajout des articles de Le Carguet (décembre 2026) : contenu repris intégralement (citation comprise) dans le champ truth de la nouvelle légende « Les coiffes coupées à la foire de la Saint-Michel », pour ne pas doubler la légende. Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "lcg-chateau-pont-l-abbe-c-est-un-bigouden",
+    "place": "chateau-pont-l-abbe",
+    "type": "anecdote",
+    "title": "« C'est un bigouden ! »",
+    "item": {
+      "title": "« C'est un bigouden ! »",
+      "text": "Selon Hyacinthe Le Carguet, en 1900, la Bigoudène à qui un étranger demande le nom de la pointe de sa coiffe répond toujours « C'est un bigouden ! », avec un sourire narquois : elle sait que c'est la réponse attendue. Pour lui, la pointe s'appelle en réalité an tach, « le clou », car elle servait de repère pour poser la coiffe bien droite.",
+      "note": 7,
+      "theme": "langue"
+    },
+    "sources": [
+      {
+        "label": "Le Carguet, « Étude ethnographique sur les Bigoudens », BSAF 1900, p. 335 (contredit le funFact : voir doutes)"
+      }
+    ],
+    "origin": "Articles de Hyacinthe Le Carguet (BSAF) — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "lcg-chateau-pont-l-abbe-des-epines-en-guise-d-epingles",
+    "place": "chateau-pont-l-abbe",
+    "type": "anecdote",
+    "title": "Des épines en guise d'épingles",
+    "item": {
+      "title": "Des épines en guise d'épingles",
+      "text": "Autrefois, les épingles étaient un luxe qu'on n'achetait qu'au passage du pillaouer, le chiffonnier ambulant. Selon des vieillards interrogés par Hyacinthe Le Carguet en 1877, on fixait donc l'ancienne coiffe bigoudène avec des épines : une à la nuque, une sous le menton et une de chaque côté.",
+      "note": 7,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Le Carguet, « Étude ethnographique sur les Bigoudens », BSAF 1900, p. 333"
+      }
+    ],
+    "origin": "Articles de Hyacinthe Le Carguet (BSAF) — grille 7/10",
+    "score": 7
+  },
+  {
+    "id": "lcg-chateau-pont-l-abbe-une-baratte-pour-miroir",
+    "place": "chateau-pont-l-abbe",
+    "type": "anecdote",
+    "title": "Une baratte pour miroir",
+    "item": {
+      "title": "Une baratte pour miroir",
+      "text": "Selon Hyacinthe Le Carguet (1900), la Bigoudène d'autrefois, sans miroir, se penchait au-dessus d'une baratte pleine d'eau pour poser sa coiffe. Elle était droite quand le pli du milieu s'alignait avec le nez.",
+      "note": 6,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Le Carguet, « Étude ethnographique sur les Bigoudens », BSAF 1900, p. 344"
+      }
+    ],
+    "origin": "Articles de Hyacinthe Le Carguet (BSAF) — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "lcg-chateau-pont-l-abbe-la-coiffe-des-mariees-taillee-en-six",
+    "place": "chateau-pont-l-abbe",
+    "type": "anecdote",
+    "title": "La coiffe des mariées taillée en six",
+    "item": {
+      "title": "La coiffe des mariées taillée en six",
+      "text": "Selon Mathel Pichon, veuve Le Pappe, interrogée par Hyacinthe Le Carguet en 1895, sa famille gardait une ancienne coiffe bigoudène en toile fine qui servait seulement aux mariées, depuis plusieurs générations. Vers 1855, on y aurait taillé six coiffes ordinaires.",
+      "note": 6,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Le Carguet, « Étude ethnographique sur les Bigoudens », BSAF 1900, p. 333-334 (témoignage unique)"
+      }
+    ],
+    "origin": "Articles de Hyacinthe Le Carguet (BSAF) — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "lcg-chateau-pont-l-abbe-ar-stal-vras-la-grande-boutique",
+    "place": "chateau-pont-l-abbe",
+    "type": "anecdote",
+    "title": "Ar Stal-vras, la grande boutique",
+    "item": {
+      "title": "Ar Stal-vras, la grande boutique",
+      "text": "Au XIXe siècle, les vieillards de Pont-l'Abbé se réunissaient le samedi soir sous l'auvent d'une vieille maison, entre la place des Échaudés et la place du Marc'hallac'h, pour parler du passé. On appelait l'endroit Ar Stal-vras, « la grande boutique ». Les récits commençaient par : « Je vais vous raconter ce que disait mon grand-père. »",
+      "note": 6,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Le Carguet, « Étude ethnographique sur les Bigoudens », BSAF 1900, p. 340 (repris dans la légende)"
+      }
+    ],
+    "origin": "Articles de Hyacinthe Le Carguet (BSAF) — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "lcg-chateau-pont-l-abbe-un-ruban-rouge-pour-les-pardons-d",
+    "place": "chateau-pont-l-abbe",
+    "type": "anecdote",
+    "title": "Un ruban rouge pour les pardons d'été",
+    "item": {
+      "title": "Un ruban rouge pour les pardons d'été",
+      "text": "Selon Hyacinthe Le Carguet (1902), aux pardons des Carmes de Pont-l'Abbé et de Tréminou, l'été, la Bigoudène attachait à sa coiffure un large ruban rouge.",
+      "note": 6,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Le Carguet, « L'élégance de la femme en Basse-Cornouaille », BSAF 1902, p. 35"
+      }
+    ],
+    "origin": "Articles de Hyacinthe Le Carguet (BSAF) — grille 6/10",
+    "score": 6
+  },
+  {
+    "id": "lcg-chateau-pont-l-abbe-lopez-et-love",
+    "place": "chateau-pont-l-abbe",
+    "type": "anecdote",
+    "title": "Lopez et love",
+    "item": {
+      "title": "Lopez et love",
+      "text": "Selon Hyacinthe Le Carguet (1900), le parler bigouden avait emprunté deux mots à l'étranger : une Bigoudène traitait un lourdaud de « lopez », mot venu de l'espagnol, et un égrillard de « love », venu de l'anglais.",
+      "note": 6,
+      "theme": "langue"
+    },
+    "sources": [
+      {
+        "label": "Le Carguet, « Étude ethnographique sur les Bigoudens », BSAF 1900, p. 366, note"
+      }
+    ],
+    "origin": "Articles de Hyacinthe Le Carguet (BSAF) — grille 6/10",
+    "score": 6
   }
 ];
