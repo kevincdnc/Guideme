@@ -66,7 +66,7 @@ export default {
       fold: true,
       title: 'Comment la pointe est devenue Grand Site',
       paragraphs: [
-        "Les premiers classements de sites du Cap Sizun remontent aux années 1910, et la pointe du Raz est d'abord inscrite comme site, avant d'être classée par décret du 21 décembre 1987, sur 369 hectares à Plogoff et Cléden-Cap-Sizun. Mais c'est l'afflux de visiteurs, jusqu'à près d'un million certaines années, qui pousse l'État et les collectivités à agir : l'Opération Grand Site est décidée le 22 novembre 1989, sur près de 200 hectares entre la pointe du Raz, la baie des Trépassés et la pointe du Van.",
+        "Les premiers classements de sites du Cap Sizun remontent aux années 1910, et la pointe du Raz est protégée dès 1942, avant d'être classée par décret du 21 décembre 1987, sur 369 hectares à Plogoff et Cléden-Cap-Sizun. Mais c'est l'afflux de visiteurs, jusqu'à près d'un million certaines années, qui pousse l'État et les collectivités à agir : l'Opération Grand Site est décidée le 22 novembre 1989, sur près de 200 hectares entre la pointe du Raz, la baie des Trépassés et la pointe du Van.",
         "Hôtels démolis, commerces et parkings repoussés à 800 mètres, lande replantée : à la fin des travaux, en 1996, le Syndicat mixte de la pointe du Raz, créé en 1991, prend la gestion du site. Le label Grand Site de France, créé en 2003, lui est attribué le 17 juin 2004, parmi les tout premiers en France.",
         "Le périmètre s'élargit ensuite à toute la côte nord du Cap Sizun. Renouvelé le 31 juillet 2019, le label couvre près de 8 700 hectares sur cinq communes : Beuzec-Cap-Sizun, Cléden-Cap-Sizun, Goulien, Plogoff et Primelin. La candidature pour 2026-2033 propose de l'étendre aux dix communes de la communauté de communes, île de Sein comprise.",
       ],
@@ -90,7 +90,7 @@ export default {
         },
         {
           title: 'La centrale qui n\'a jamais vu le jour',
-          text: "Dans une crique de la face sud, à un kilomètre de la pointe, une source, Feunteun aod, « la fontaine de la côte », servait autrefois à ravitailler en eau les navires, car la mer y est très profonde près du rivage. C'est justement cette profondeur qui fit choisir Plogoff par EDF pour une centrale nucléaire : un petit port devait y accueillir l'énorme chaudière. De 1976 à 1981, la mobilisation des habitants est massive : les 9, 10 et 11 juin 1976, ils dressent jour et nuit des barrages pour empêcher les sondages géologiques d'EDF à Feunteun-Aod. Pendant l'enquête d'utilité publique, du 31 janvier au 14 mars 1980, on bâtit des barricades et l'on se retrouve chaque jour à la « messe de 17 h » ; le 16 mars, 50 000 personnes convergent à la pointe du Raz pour « fêter » la fin de l'enquête. Après l'élection de François Mitterrand, Louis Le Pensec, nouveau ministre de la Mer, annonce l'abandon du projet le 27 mai 1981.",
+          text: "Dans une crique de la face sud, à un kilomètre de la pointe, une source, Feunteun aod, « la fontaine de la côte », servait autrefois à ravitailler en eau les navires, car la mer y est très profonde près du rivage. C'est justement cette profondeur qui fit choisir Plogoff par EDF pour une centrale nucléaire : un petit port devait y accueillir l'énorme chaudière. De 1976 à 1981, la mobilisation des habitants est massive : les 9, 10 et 11 juin 1976, ils dressent jour et nuit des barrages pour empêcher les sondages géologiques d'EDF à Feunteun-Aod. Pendant l'enquête d'utilité publique, du 31 janvier au 14 mars 1980, on bâtit des barricades et l'on se retrouve chaque jour à la « messe de 17 h » ; le 16 mars, 50 000 personnes convergent à la pointe du Raz pour « fêter » la fin de l'enquête. Après l'élection de François Mitterrand, Louis Le Pensec, nouveau ministre de la Mer, annonce fin mai 1981 l'abandon du projet, confirmé par le Conseil des ministres le 3 juin.",
         },
         {
           title: 'Un nom venu des Vikings',
@@ -102,11 +102,11 @@ export default {
         },
         {
           title: "Deux millions de pieds",
-          text: "Avant la réhabilitation, la lande avait disparu au-delà du sémaphore, piétinée par deux millions de pieds chaque année. Pour la faire revenir, on a canalisé les visiteurs, semé des landes pilées et transplanté des mottes de végétation.",
+          text: "En 1994, la télévision constate que, passé le sémaphore, la lande n'existe plus, piétinée par deux millions de pieds chaque année. Pour la faire revenir, on a canalisé les visiteurs, semé des landes pilées et transplanté des mottes de végétation.",
         },
         {
           title: "« Au bout de 45 ans »",
-          text: "Quand la pointe est réhabilitée, commerces et hôtels doivent partir. « Au bout de 45 ans, croyez-moi que j'éprouve beaucoup beaucoup de tristesse », confie Marie Le Coz à la télévision. L'opération coûte 40 millions de francs.",
+          text: "Quand la pointe est réhabilitée, commerces et hôtels doivent partir. « Au bout de 45 ans, croyez-moi que j'éprouve beaucoup beaucoup de tristesse », confie Marie Le Coz à la télévision. L'opération est annoncée à 40 millions de francs en 1994 ; elle en coûtera finalement près de 70, selon Serge Duigou et Jean-Michel Le Boulanger.",
         },
         { title: "Une statue promise à un autre port", text: "Notre-Dame des Naufragés devait d'abord honorer les sauveteurs de Plounéour-Trez, dans les Côtes-d'Armor. Elle est finalement dressée à la pointe, à un endroit qui ne gêne pas la vue des guetteurs du sémaphore, et inaugurée le 3 juillet 1904 en remerciement des secours apportés pendant la crise de la sardine de 1903. Le groupe en marbre de Carrare, une Vierge à l'Enfant secourant un marin, mesure environ six mètres sur un socle de 4,50 mètres." },
         { title: "Le sémaphore était un phare", text: "Le sémaphore occupe l'ancien phare du Bec du Raz, allumé en 1839, dont le feu brillait à 80 mètres au-dessus de la mer. Éteint le 15 septembre 1887, quand la Vieille prend le relais, il est remis à la Marine en 1892 : son ancien sémaphore, bâti en 1861 plus à l'est, avait la vue bouchée par les rochers sur 16 degrés." },
@@ -131,7 +131,7 @@ export default {
     { year: '1962', text: 'Construction de la cité commerciale contre le sémaphore.' },
     { year: '1976', text: 'Les 9, 10 et 11 juin, les habitants bloquent les sondages d\'EDF : début de la mobilisation contre le projet de centrale nucléaire de Plogoff.' },
     { year: '1980', text: '16 mars : 50 000 personnes à la pointe pour la fin de l\'enquête publique sur la centrale.' },
-    { year: '1981', text: '27 mai : le gouvernement annonce l\'abandon de la centrale de Plogoff.' },
+    { year: '1981', text: 'Fin mai, le gouvernement annonce l\'abandon de la centrale de Plogoff (confirmé le 3 juin).' },
     { year: "1981", text: "Le groupe Sonerien Du sort l'album Feunteun Aod, qui fait référence à la lutte de Plogoff." },
     { year: '1989', text: 'Lancement de l\'Opération Grand Site, le 22 novembre.' },
     { year: '1997', text: 'Fin des démolitions : la lande reprend ses droits.' },
@@ -221,6 +221,7 @@ export default {
       page: 'https://commons.wikimedia.org/wiki/File:Raz_de_Sein,_la_Plate_et_la_Vieille.ogv',
       poster: `${C}/thumb/b/b1/Tourelle_de_la_Plate-Phare_de_la_Vieille.jpg/1280px-Tourelle_de_la_Plate-Phare_de_la_Vieille.jpg`,
       sources: [
+    { label: "Serge Duigou et Jean-Michel Le Boulanger : Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Palantines, 2005" },
     { label: "Lucien Boulain : La Croix de Pennéarc'h (1895), transcription documents.cap-sizun.com", url: 'https://documents.cap-sizun.com/108-la-croix-de-pennearc-h.html' },
         { src: `${T}/6/66/Raz_de_Sein%2C_la_Plate_et_la_Vieille.ogv/Raz_de_Sein%2C_la_Plate_et_la_Vieille.ogv.480p.vp9.webm`, type: 'video/webm' },
         { src: `${T}/6/66/Raz_de_Sein%2C_la_Plate_et_la_Vieille.ogv/Raz_de_Sein%2C_la_Plate_et_la_Vieille.ogv.360p.mpeg4.mov`, type: 'video/mp4' },
@@ -382,7 +383,7 @@ export default {
         "Au fond, elle voit des yeux partout autour d'elle. Remontée, elle raconte sa peur au gardien. Il se signe : « C'est les yeux des naufragés. Faut pas rester là. » Ce n'est qu'à l'hôtel qu'elle apprend ce qu'elle a vu : des pieuvres.",
         "Elle passe ses derniers jours de congé assise dans une encoche de rocher « qu'on a surnommée le fauteuil Sarah Bernhardt »."
       ],
-      "truth": "Le récit est de Sarah Bernhardt elle-même, en 1907, avec sa part de mise en scène. Elle situe le voyage « il y a trente-cinq ans », soit au début des années 1870. Le « fauteuil Sarah Bernhardt » n'est attesté ici que par ses mémoires.",
+      "truth": "Le récit est de Sarah Bernhardt elle-même, en 1907, avec sa part de mise en scène. Elle situe le voyage « il y a trente-cinq ans », soit au début des années 1870, mais le registre des visiteurs du phare du Raz porte sa signature le 1er août 1880, d'après Serge Duigou, Jean-Michel Le Boulanger et Henri Peuziat : le séjour date donc de l'été 1880. Le « fauteuil Sarah Bernhardt » n'est attesté ici que par ses mémoires.",
       "teller": "Sarah Bernhardt, Ma double vie (1907)",
       "source": {
         "label": "Sarah Bernhardt : Ma double vie, chapitre XXIII (1907), Wikisource",

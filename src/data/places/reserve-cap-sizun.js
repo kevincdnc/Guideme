@@ -17,7 +17,7 @@ export default {
   labels: ['Bretagne Vivante', 'Accès libre et gratuit'],
   protections: [{ type: 'natura2000', detail: 'ZPS 1990 · ZSC 2014' }],
   teaser:
-    "Ici, ce sont les oiseaux qui ont gagné : en 1959, des naturalistes ont arraché ces falaises aux chasseurs pour en faire l'une des premières réserves naturelles de France. Fulmars, guillemots, craves et faucons pèlerins y nichent toujours. Prends tes jumelles et suis le sentier.",
+    "Ici, ce sont les oiseaux qui ont gagné : dès 1958, des naturalistes ont arraché ces falaises aux chasseurs pour en faire l'une des premières réserves naturelles de France. Fulmars, guillemots, craves et faucons pèlerins y nichent toujours. Prends tes jumelles et suis le sentier.",
   hero: {
     src: `${C}/thumb/2/23/397_Goulien.jpg/1280px-397_Goulien.jpg`,
     alt: 'Les hautes falaises de Goulien, couvertes de lande, plongent dans la mer d\'Iroise',
@@ -33,7 +33,7 @@ export default {
     text: "Depuis 1986, des moutons pâturent la réserve pour garder l'herbe rase. Le crave à bec rouge, qui y cherche les insectes, est revenu nicher. Au passage, la race « Landes de Bretagne », elle-même menacée de disparition, a été sauvée.",
   },
   records: [
-    { medal: 'argent', scope: 'France', title: 'L\'une des premières réserves naturelles de France', text: 'Créée en 1959 par la SEPNB, aujourd\'hui Bretagne Vivante.', more: "Selon le document d'objectifs Natura 2000 du Cap Sizun, la réserve « est une des premières réserves naturelles à avoir vu le jour en France ». Elle fut créée en 1959 à l'initiative de Michel-Hervé Julien, fondateur de l'association Bretagne Vivante, alors appelée SEPNB, pour protéger des colonies d'oiseaux menacées par la chasse de loisir." },
+    { medal: 'argent', scope: 'France', title: 'L\'une des premières réserves naturelles de France', text: 'Créée en 1958 et inaugurée en 1959 par la SEPNB, aujourd\'hui Bretagne Vivante.', more: "Selon le document d'objectifs Natura 2000 du Cap Sizun, la réserve « est une des premières réserves naturelles à avoir vu le jour en France ». Elle fut créée en 1958, et inaugurée le 14 juin 1959, à l'initiative de Michel-Hervé Julien, fondateur de l'association Bretagne Vivante, alors appelée SEPNB, pour protéger des colonies d'oiseaux menacées par la chasse de loisir." },
     { medal: 'bronze', scope: 'Finistère', title: 'L\'une des deux dernières colonies de guillemots de Troïl du Finistère', text: '4 couples à Goulien en 2023, 0 ou 1 à Camaret.' },
   ],
   sections: [
@@ -43,7 +43,7 @@ export default {
       title: "L'essentiel",
       paragraphs: [
         "Sur la côte nord du Cap Sizun, à Goulien et Cléden-Cap-Sizun, la réserve protège une cinquantaine d'hectares de hautes falaises de granit, d'îlots et de landes, face à la mer d'Iroise. Chaque printemps, les oiseaux du grand large viennent y nicher : fulmar boréal, guillemot de Troïl, océanite tempête. Sur la lande vivent toute l'année le grand corbeau, le crave à bec rouge et le faucon pèlerin, trois espèces devenues rarissimes en Bretagne.",
-        "La réserve est née en 1959 de la volonté d'une poignée de naturalistes. Elle est gérée par l'association Bretagne Vivante sur des terrains qui appartiennent surtout au Département du Finistère. Le sentier de découverte est en accès libre et gratuit toute l'année.",
+        "La réserve est née en 1958 de la volonté d'une poignée de naturalistes. Elle est gérée par l'association Bretagne Vivante sur des terrains qui appartiennent surtout au Département du Finistère. Le sentier de découverte est en accès libre et gratuit toute l'année.",
         "Avec sa partie marine, la réserve couvre en tout environ 560 hectares, dont 90 % en mer. En 1973, le Conseil général du Finistère, qui venait d'acquérir les terrains, en a confié la gestion à la SEPNB, devenue Bretagne Vivante.",
       ],
     },
@@ -150,6 +150,8 @@ export default {
     { icon: 'warn', title: 'Bon à savoir', text: 'Les oiseaux de mer nichent au printemps : c\'est la meilleure saison. Restez sur le sentier, les falaises sont hautes.' },
   ],
   sources: [
+    { label: "Serge Duigou et Jean-Michel Le Boulanger : Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Palantines, 2005" },
+    { label: "Bretagne Vivante : rapport d'activité 2019-2021 des réserves (« la première réserve du Cap Sizun en 1958 »)", url: "https://bretagne-vivante.org/rapport-dactivite-2019-2022_reserve-de-nature-de-bretagne-vivante_compressed" },
     { label: "Office public de la langue bretonne : les noms de lieux de Cléden-Cap-Sizun, Kledenn-ar-C'hab (2009)", url: 'https://www.brezhoneg.bzh/include/viewFile.php?idtf=3422&path=d9%2F3422_955_Anviou-lec-h-Kledenn-ar-C-hab.pdf' },
     { label: 'Wikipédia : Réserve du cap Sizun', url: 'https://fr.wikipedia.org/wiki/R%C3%A9serve_du_cap_Sizun' },
     { label: 'Réserve du Cap Sizun (Bretagne Vivante) : présentation', url: 'https://www.reserve-cap-sizun.org/' },

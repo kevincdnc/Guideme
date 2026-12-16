@@ -137,9 +137,9 @@ export default {
         { title: "Le bac du pardon, 1725", text: "Le 17 juin 1725, jour du pardon de Saint-Tujan, le bac qui traverse d'Audierne à Poulgoazec fait naufrage. 52 personnes se noient.", note: 6, theme: 'drames-mer' },
         { title: "Le choléra de 1885", text: "L'épidémie de choléra de 1885-1886 fait 144 morts à Audierne. Envoyé sur place, le docteur Anner décrit des maisons sans plancher, où « le sol que les pieds foulent est la terre même ». L'abbé Mathieu Salaün, dévoué aux malades, reste longtemps vénéré.", note: 5, theme: 'drames-mer' },
         { title: "Brossolette arrêté sur la route d'Audierne", text: "Le 3 février 1944, la pinasse Jouet des Flots doit conduire Pierre Brossolette et Émile Bollaert, chefs de la Résistance, vers une frégate anglaise au large de Sein. Elle fait naufrage près de la pointe du Raz. Les deux hommes rejoignent Audierne en voiture à gazogène. Dénoncés, ils sont arrêtés à un contrôle allemand à Plouhinec.", note: 8, theme: 'guerres' },
-        { title: "L'école des mousses", text: "En 1942, une école d'apprentissage maritime ouvre à Roz ar Mor. Les marins-pêcheurs la financent en versant 0,5 % de la vente de leur poisson. En 1945, elle compte 44 élèves. Elle s'installe en 1946 dans l'ancien Abri du marin, puis dans un bâtiment neuf en 1965. Elle ferme en 1995.", note: 5, theme: 'vie-autrefois' },
+        { title: "L'école des mousses", text: "En 1942, une école d'apprentissage maritime ouvre à Roz ar Mor. Les marins-pêcheurs la financent en versant 0,5 % de la vente de leur poisson. En 1945, elle compte 44 élèves. Elle s'installe en 1946 dans l'ancien Abri du marin, puis dans un bâtiment neuf en 1964. Elle ferme en 1995.", note: 5, theme: 'vie-autrefois' },
         { title: "La déferlante de 2007", text: "En mai 2007, une déferlante frappe l'Enez Sun, le bateau de Sein. Treize passagers sont blessés. Un homme et une femme tombent à la mer. Un chalutier les repêche, puis une vedette de la SNSM les prend en charge.", note: 5, theme: 'drames-mer' },
-        { title: "Le banquet qui retarda le train", text: "Le 28 janvier 1894, l'hôtel du Commerce, à l'angle du quai et de la place, sert le banquet d'inauguration du train Youtar. Au menu : potage, huîtres, langouste, poisson, bouchée à la reine, bœuf, chevreuil, dinde, caneton, haricots, cèpes, jambon d'York, pâté de lièvre, fromage, pièces montées, dessert et café. Le départ du train doit être retardé de plus de deux heures. L'hôtel est alors tenu par Antoine Batifoulier, un « personnage rabelaisien » selon Henri Peuziat.", note: 7, theme: 'vie-autrefois' },
+        { title: "Le banquet qui retarda le train", text: "Le 28 janvier 1894, l'hôtel du Commerce, à l'angle du quai et de la place, sert le banquet d'inauguration du train Youtar. Au menu : potage, huîtres, langouste, poisson, bouchée à la reine, bœuf, chevreuil, dinde, caneton, haricots, cèpes, jambon d'York, pâté de lièvre, fromage, pièces montées, dessert et café. Le départ du train doit être retardé de plus de deux heures. L'hôtel est celui d'Antoine Batifoulier, un « personnage rabelaisien » selon Henri Peuziat ; mort en 1889, il a laissé la place à son successeur, Victor Courtemanche, qui sert ce banquet.", note: 7, theme: 'vie-autrefois' },
       ],
     },
   ],
@@ -298,7 +298,7 @@ export default {
       "kind": "Chanson",
       "title": "La flotte perdue d’Audierne",
       "paragraphs": [
-        "Au début du XVIIe siècle, les riches marchands d'Audierne ne pensaient qu'à leur négoce. En 1618, le prédicateur Michel Le Nobletz monte en chaire. Dès son premier signe de croix, les bourgeois sortent de l'église en masse, « comme si le diable eût été à leurs trousses ». Il ne reste que des femmes. Indigné, il prédit que Dieu les privera de ces richesses qu'ils aiment tant.",
+        "Au début du XVIIe siècle, les riches marchands d'Audierne ne pensaient qu'à leur négoce. En 1618 selon Le Carguet (vers 1617 selon d'autres auteurs), le prédicateur Michel Le Nobletz monte en chaire. Dès son premier signe de croix, les bourgeois sortent de l'église en masse, « comme si le diable eût été à leurs trousses ». Il ne reste que des femmes. Indigné, il prédit que Dieu les privera de ces richesses qu'ils aiment tant.",
         "Peu après, toute la ville monte sur la Montagne pour voir la flotte partir vers Bordeaux. À peine les navires sont-ils en vue du large qu'une grande croix rouge, couleur de sang, apparaît dans le ciel au-dessus de la Gamelle : saint Rumon avertit les marins de rentrer. Personne n'y prend garde.",
         "Au retour, entre la Saint-Clément et la Sainte-Catherine, la flotte chargée de richesses prend pour des repères les feux allumés la nuit dans les églises de Penmarc'h, et se jette tout entière à la côte. Un seul navire en réchappe, le Mouton blanc. À Plozévet, on fait sécher les voiles dans les champs de fèves, et cent veuves d'Audierne viennent avec cent draps blancs."
       ],
@@ -307,7 +307,7 @@ export default {
         "lang": "br",
         "translation": "« N’avez-vous pas vu mon mari ? » « Comment voulez-vous que j’aie vu votre mari ? Il sert de pâture aux crabes jaunes ! »"
       },
-      "truth": "La perte de la flotte sur Penmarc'h est pour Le Carguet un fait réel, l'une des causes du déclin d'Audierne au milieu du XVIIe siècle. La prédiction et la croix dans le ciel relèvent de la légende. Le chant, lui, accuse les gens de Penmarc'h d'avoir allumé ces feux trompeurs.",
+      "truth": "La perte de la flotte sur Penmarc'h est pour Le Carguet un fait réel, survenu peu après la mission de 1618. Serge Duigou et Jean-Michel Le Boulanger la rattachent plutôt à la rivalité entre Audierne et Penmarc'h au XVIe siècle et doutent d'un acte volontaire. La prédiction et la croix dans le ciel relèvent de la légende. Le chant, lui, accuse les gens de Penmarc'h d'avoir allumé ces feux trompeurs.",
       "teller": "Gwerz « Flod Goaien », chantée par Pierre Yvenou, de Pennéac'h en Plogoff, le 22 juin 1890, recueillie et traduite par Hyacinthe Le Carguet",
       "source": {
         "label": "Bulletin de la Société archéologique du Finistère, 1899, p. 26-40",
@@ -378,6 +378,7 @@ export default {
     },
   ],
   sources: [
+    { label: "Serge Duigou et Jean-Michel Le Boulanger : Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Palantines, 2005" },
     { label: "Henri Peuziat, Le Cap Sizun, d'Audierne à l'île de Sein, Éditions Sutton, coll. « Mémoire en images », 2014, p. 122" },
     { label: "Cap Sizun Tourisme : le Youtar, nouvel itinéraire aménagé", url: "https://www.capsizuntourisme.fr/cap-sizun-pointe-du-raz/activites-de-nature/vive-le-velo/le-youtar-nouvel-itineraire-amenage" },
     { label: "Wikipédia : Esquibien (Seconde Guerre mondiale, bastion de Lézongar)", url: "https://fr.wikipedia.org/wiki/Esquibien" },

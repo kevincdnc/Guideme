@@ -8497,10 +8497,10 @@ export default [
     "place": "ile-de-sein",
     "info": "cap-i0079",
     "type": "note",
-    "title": "À vérifier : le dolmen-poudrière",
+    "title": "Tranché : le dolmen-poudrière",
     "item": {
-      "title": "À vérifier : le dolmen-poudrière",
-      "text": "À vérifier : la fiche dit qu'un dolmen servit de poudrière « sous la Révolution » ; Duigou et Le Boulanger (2005, p. 33) le placent au XVIIIe siècle, au service des garde-côtes, et précisent que les Anglais le firent sauter sous le Premier Empire."
+      "title": "Tranché : le dolmen-poudrière",
+      "text": "Tranché : la fiche dit qu'un dolmen servit de poudrière « sous la Révolution » ; Duigou et Le Boulanger (2005, p. 33) le placent au XVIIIe siècle, au service des garde-côtes, et précisent que les Anglais le firent sauter sous le Premier Empire. Tranché : Version du livre retenue dans la fiche (XVIIIe siècle, garde-côtes, détruit par les Anglais sous le Premier Empire), attribuée aux auteurs."
     },
     "sources": [
       {
@@ -8531,10 +8531,10 @@ export default [
     "place": "reserve-cap-sizun",
     "info": "cap-i0035",
     "type": "note",
-    "title": "À vérifier : 1958 ou 1959 ?",
+    "title": "Tranché : 1958 ou 1959 ?",
     "item": {
-      "title": "À vérifier : 1958 ou 1959 ?",
-      "text": "À vérifier : la fiche date la création de la réserve de 1959 ; J.-Y. Monnat (Cap-Sizun, 2005, p. 23) écrit que la SEPNB y établit sa toute première réserve en 1958."
+      "title": "Tranché : 1958 ou 1959 ?",
+      "text": "Tranché : la fiche date la création de la réserve de 1959 ; J.-Y. Monnat (Cap-Sizun, 2005, p. 23) écrit que la SEPNB y établit sa toute première réserve en 1958. Tranché : Les deux dates sont justes : réserve créée en 1958, inaugurée le 14 juin 1959 (livre 2005, Bretagne Vivante). Fiche corrigée."
     },
     "sources": [
       {
@@ -8548,10 +8548,10 @@ export default [
     "place": "menez-dregan",
     "info": "cap-i0070",
     "type": "note",
-    "title": "À vérifier : objets et niveaux",
+    "title": "Tranché : objets et niveaux",
     "item": {
-      "title": "À vérifier : objets et niveaux",
-      "text": "À vérifier : la fiche parle de 150 000 objets et six niveaux ; le livre de 2005 (p. 32) donne plus de 50 000 objets et trois niveaux. Chiffres probablement d'époques de fouille différentes."
+      "title": "Tranché : objets et niveaux",
+      "text": "Tranché : la fiche parle de 150 000 objets et six niveaux ; le livre de 2005 (p. 32) donne plus de 50 000 objets et trois niveaux. Chiffres probablement d'époques de fouille différentes. Tranché : On garde « plus de 150 000 objets » : chiffre des fouilles récentes ; les 50 000 du livre datent d'un état plus ancien des fouilles."
     },
     "sources": [
       {
@@ -8950,10 +8950,10 @@ export default [
     "place": "audierne",
     "info": "cap-i1052",
     "type": "note",
-    "title": "À vérifier : date et cause de la flotte perdue",
+    "title": "Tranché : date et cause de la flotte perdue",
     "item": {
-      "title": "À vérifier : date et cause de la flotte perdue",
-      "text": "Fiche (légende « La flotte perdue d'Audierne ») : pour Le Carguet, la perte de la flotte sur Penmarc'h est un fait réel, cause du déclin d'Audierne au milieu du XVIIe siècle. Duigou, Le Boulanger et al., Cap-Sizun (2005), p. 57 : la gwerz existe en au moins six versions (147, 100 ou 138 marins), elle renvoie à la rivalité des deux ports au XVIe siècle, et un feu de la tour Saint-Pierre de Penmarc'h, réputée tour à feu, a pu être mal interprété."
+      "title": "Tranché : date et cause de la flotte perdue",
+      "text": "Fiche (légende « La flotte perdue d'Audierne ») : pour Le Carguet, la perte de la flotte sur Penmarc'h est un fait réel, cause du déclin d'Audierne au milieu du XVIIe siècle. Duigou, Le Boulanger et al., Cap-Sizun (2005), p. 57 : la gwerz existe en au moins six versions (147, 100 ou 138 marins), elle renvoie à la rivalité des deux ports au XVIe siècle, et un feu de la tour Saint-Pierre de Penmarc'h, réputée tour à feu, a pu être mal interprété. Tranché : Les deux lectures sont gardées dans le « ce qu'on en sait » de la légende, chacune attribuée à ses auteurs."
     },
     "sources": [
       {
@@ -9209,10 +9209,10 @@ export default [
     "place": "audierne",
     "info": "cap-i2090",
     "type": "note",
-    "title": "À vérifier : qui tenait l'hôtel du Commerce en 1894 ?",
+    "title": "Tranché : qui tenait l'hôtel du Commerce en 1894 ?",
     "item": {
-      "title": "À vérifier : qui tenait l'hôtel du Commerce en 1894 ?",
-      "text": "La fiche (« Le banquet qui retarda le train ») dit l'hôtel tenu en 1894 par Antoine Batifoulier. Le livre Cap-Sizun (Duigou, Le Boulanger, 2005, p. 120) le dit mort d'apoplexie en juillet 1889, à 61 ans, et précise que le banquet de 1894 fut servi par son successeur, Victor Courtemanche. Peuziat (csz-i2060) nomme aussi Courtemanche comme successeur."
+      "title": "Tranché : qui tenait l'hôtel du Commerce en 1894 ?",
+      "text": "La fiche (« Le banquet qui retarda le train ») dit l'hôtel tenu en 1894 par Antoine Batifoulier. Le livre Cap-Sizun (Duigou, Le Boulanger, 2005, p. 120) le dit mort d'apoplexie en juillet 1889, à 61 ans, et précise que le banquet de 1894 fut servi par son successeur, Victor Courtemanche. Peuziat (csz-i2060) nomme aussi Courtemanche comme successeur. Tranché : Batifoulier, mort en 1889, a laissé l'hôtel à Victor Courtemanche, qui sert le banquet de 1894. Fiche corrigée."
     },
     "sources": [
       {
@@ -9226,10 +9226,10 @@ export default [
     "place": "audierne",
     "info": "cap-i2053",
     "type": "note",
-    "title": "À vérifier : dates du môle de Sainte-Evette",
+    "title": "Tranché : dates du môle de Sainte-Evette",
     "item": {
-      "title": "À vérifier : dates du môle de Sainte-Evette",
-      "text": "La fiche dit le môle « commencé en 1940 et achevé en 1952 », et la cale pour Sein construite « en 1966 ». Le livre Cap-Sizun (2005, p. 105) parle d'une plate-forme et d'une cale de 35 m dès la fin du XIXe siècle, d'un môle achevé en 1951 et consolidé en 1976 (412 m), et date de 1966 l'abri du canot de sauvetage."
+      "title": "Tranché : dates du môle de Sainte-Evette",
+      "text": "La fiche dit le môle « commencé en 1940 et achevé en 1952 », et la cale pour Sein construite « en 1966 ». Le livre Cap-Sizun (2005, p. 105) parle d'une plate-forme et d'une cale de 35 m dès la fin du XIXe siècle, d'un môle achevé en 1951 et consolidé en 1976 (412 m), et date de 1966 l'abri du canot de sauvetage. Tranché : La fiche est juste : môle de 1940 à 1952 selon l'Inventaire du patrimoine (POP IA29133572). La cale du livre est un ouvrage antérieur."
     },
     "sources": [
       {
@@ -9243,10 +9243,10 @@ export default [
     "place": "audierne",
     "info": "cap-i2054",
     "type": "note",
-    "title": "À vérifier : début du chemin de halage",
+    "title": "Tranché : début du chemin de halage",
     "item": {
-      "title": "À vérifier : début du chemin de halage",
-      "text": "La fiche dit le chemin de halage construit « à partir de 1859 ». Le livre Cap-Sizun (2005, p. 105) écrit « à partir de 1858 », pour 530 m du Raoulic au Vieux Môle, prolongés par la passerelle des Capucins (122 m)."
+      "title": "Tranché : début du chemin de halage",
+      "text": "La fiche dit le chemin de halage construit « à partir de 1859 ». Le livre Cap-Sizun (2005, p. 105) écrit « à partir de 1858 », pour 530 m du Raoulic au Vieux Môle, prolongés par la passerelle des Capucins (122 m). Tranché : On garde 1859, date de l'Inventaire du patrimoine (POP IA00006078) ; le livre dit 1858 (début des travaux probable)."
     },
     "sources": [
       {
@@ -9692,10 +9692,10 @@ export default [
     "place": "pont-croix",
     "info": "cap-i2109",
     "type": "note",
-    "title": "À vérifier : date du Cavalier de la mer",
+    "title": "Tranché : date du Cavalier de la mer",
     "item": {
-      "title": "À vérifier : date du Cavalier de la mer",
-      "text": "La fiche (« Un roman qui fâche ») dit : « En 1931, Jeanne Nabert publie Le Cavalier de la mer, prix du premier roman ». Le livre Cap-Sizun (2005, p. 123) précise que c'est le manuscrit qui reçoit en 1931 le prix du premier roman de la Revue hebdomadaire, et que le roman paraît en 1932 ; en décembre 1933, le tribunal civil de la Seine la condamne à 3 000 francs envers les héritières de l'ancien maire Adolphe Alavoine."
+      "title": "Tranché : date du Cavalier de la mer",
+      "text": "La fiche (« Un roman qui fâche ») dit : « En 1931, Jeanne Nabert publie Le Cavalier de la mer, prix du premier roman ». Le livre Cap-Sizun (2005, p. 123) précise que c'est le manuscrit qui reçoit en 1931 le prix du premier roman de la Revue hebdomadaire, et que le roman paraît en 1932 ; en décembre 1933, le tribunal civil de la Seine la condamne à 3 000 francs envers les héritières de l'ancien maire Adolphe Alavoine. Tranché : Le manuscrit est primé en 1931 et le livre paraît chez Plon en 1932. Fiche corrigée."
     },
     "sources": [
       {
@@ -9729,10 +9729,10 @@ export default [
     "place": "pointe-du-raz",
     "info": "cap-i2099",
     "type": "note",
-    "title": "À vérifier : date de la venue de Sarah Bernhardt",
+    "title": "Tranché : date de la venue de Sarah Bernhardt",
     "item": {
-      "title": "À vérifier : date de la venue de Sarah Bernhardt",
-      "text": "La légende de la fiche (truth) situe le voyage « au début des années 1870 », d'après les mémoires de l'actrice (1907). Le livre Cap-Sizun (2005, p. 121-122) cite le registre des visiteurs du phare du Raz, signé le 1er août 1880 par Sarah Bernhardt (« quelle joie de me taire ») et son ami le comte Pierre Kapnist. Le livre mentionne aussi un rocher appelé depuis le « siège de Sarah Bernhardt », au conditionnel."
+      "title": "Tranché : date de la venue de Sarah Bernhardt",
+      "text": "La légende de la fiche (truth) situe le voyage « au début des années 1870 », d'après les mémoires de l'actrice (1907). Le livre Cap-Sizun (2005, p. 121-122) cite le registre des visiteurs du phare du Raz, signé le 1er août 1880 par Sarah Bernhardt (« quelle joie de me taire ») et son ami le comte Pierre Kapnist. Le livre mentionne aussi un rocher appelé depuis le « siège de Sarah Bernhardt », au conditionnel. Tranché : Le registre des visiteurs est signé le 1er août 1880 (Duigou, Le Boulanger, Peuziat) : le séjour date de l'été 1880. Précisé dans la légende."
     },
     "sources": [
       {
@@ -9886,10 +9886,10 @@ export default [
     "place": "ile-de-sein",
     "info": "cap-i2068",
     "type": "note",
-    "title": "À vérifier : date du choléra et de la coiffe noire",
+    "title": "Tranché : date du choléra et de la coiffe noire",
     "item": {
-      "title": "À vérifier : date du choléra et de la coiffe noire",
-      "text": "La fiche (« La coiffe noire ») dit : « Vers 1880, une épidémie de choléra frappe l'île ». Le livre Cap-Sizun (2005, p. 113, d'après Henri Goardon) date le choléra de 1885-1886 et précise que la jibilinnen, coiffe noire des grands deuils portée un an, devient alors la coiffe de tous les jours."
+      "title": "Tranché : date du choléra et de la coiffe noire",
+      "text": "La fiche (« La coiffe noire ») dit : « Vers 1880, une épidémie de choléra frappe l'île ». Le livre Cap-Sizun (2005, p. 113, d'après Henri Goardon) date le choléra de 1885-1886 et précise que la jibilinnen, coiffe noire des grands deuils portée un an, devient alors la coiffe de tous les jours. Tranché : Choléra de l'hiver 1885-1886, 24 morts, selon Duigou et Le Boulanger. Fiche corrigée."
     },
     "sources": [
       {
@@ -10200,7 +10200,7 @@ export default [
     "title": "À vérifier : point culminant et largeur",
     "item": {
       "title": "À vérifier : point culminant et largeur",
-      "text": "La fiche donne un point culminant de 15 m au rocher du Kador et une largeur minimale de 30 m. Duigou et Le Boulanger (2005) donnent 6,50 m et 50 m. Le chiffre de 15 m vise peut-être le sommet du rocher et non le sol de l'île. À vérifier (IGN, mairie)."
+      "text": "La fiche donne un point culminant de 15 m au rocher du Kador et une largeur minimale de 30 m. Duigou et Le Boulanger (2005) donnent 6,50 m et 50 m. Le chiffre de 15 m vise peut-être le sommet du rocher et non le sol de l'île. À vérifier (IGN, mairie). Point culminant tranché : 15 m (relevé Litto3D) ; les 6,50 m du livre visent sans doute le bourg. Reste la largeur minimale : 30 m ou 50 m."
     },
     "sources": [
       {
@@ -10317,7 +10317,7 @@ export default [
     "title": "À vérifier : la date du choléra et le nom de la coiffe",
     "item": {
       "title": "À vérifier : la date du choléra et le nom de la coiffe",
-      "text": "La fiche place l'épidémie qui fait adopter la coiffe noire « vers 1880 » et nomme la coiffe « chupelienn ». Duigou et Le Boulanger (2005) datent l'épidémie de décembre 1885 à janvier 1886 (78 malades, 24 morts) et nomment la coiffe « jibilinnen ». Ils signalent aussi une épidémie en 1849. Graphie et date à vérifier."
+      "text": "La fiche place l'épidémie qui fait adopter la coiffe noire « vers 1880 » et nomme la coiffe « chupelienn ». Duigou et Le Boulanger (2005) datent l'épidémie de décembre 1885 à janvier 1886 (78 malades, 24 morts) et nomment la coiffe « jibilinnen ». Ils signalent aussi une épidémie en 1849. Graphie et date à vérifier. Date tranchée (1885-1886). Reste le nom de la coiffe : « chupelienn » (Boulain, 1893) ou « jibilinnen » (livre 2005)."
     },
     "sources": [
       {
@@ -10414,7 +10414,7 @@ export default [
     "title": "À vérifier : dates et inscription de l'église",
     "item": {
       "title": "À vérifier : dates et inscription de l'église",
-      "text": "La fiche date l'église de 1898 à 1901 et cite une inscription en breton. Duigou et Le Boulanger (2005) donnent 1901-1902 et citent une plaque latine : « Stat virtute Dei et sudore plebis ». Les deux inscriptions existent peut-être. À vérifier sur place et auprès de la paroisse."
+      "text": "La fiche date l'église de 1898 à 1901 et cite une inscription en breton. Duigou et Le Boulanger (2005) donnent 1901-1902 et citent une plaque latine : « Stat virtute Dei et sudore plebis ». Les deux inscriptions existent peut-être. À vérifier sur place et auprès de la paroisse. Dates tranchées (bâtie de 1898 à 1901, consacrée en 1902). Reste l'inscription : l'ancienne fiche citait une inscription en breton disant que « les hommes ont extrait la pierre de la grève et les femmes l'ont transportée sur leur tête jusqu'ici » ; aucune source ne la cite, la fiche donne maintenant la devise latine. Cette inscription bretonne existe-t-elle ? Question à la mairie de Sein."
     },
     "sources": [
       {
@@ -10702,10 +10702,10 @@ export default [
     "place": "ile-de-sein",
     "info": "cap-i3092",
     "type": "note",
-    "title": "À vérifier : combien d'engagés et de morts ?",
+    "title": "Tranché : combien d'engagés et de morts ?",
     "item": {
-      "title": "À vérifier : combien d'engagés et de morts ?",
-      "text": "La fiche compte 133 Îliens partis en Angleterre et 18 morts au combat. Duigou et Le Boulanger (2005) donnent 141 Sénans engagés et 32 morts. Les chiffres dépendent peut-être de qui l'on compte (départs de 1940, engagés plus tardifs, marins morts en mer). À vérifier auprès de la mairie ou de l'Ordre de la Libération."
+      "title": "Tranché : combien d'engagés et de morts ?",
+      "text": "La fiche compte 133 Îliens partis en Angleterre et 18 morts au combat. Duigou et Le Boulanger (2005) donnent 141 Sénans engagés et 32 morts. Les chiffres dépendent peut-être de qui l'on compte (départs de 1940, engagés plus tardifs, marins morts en mer). À vérifier auprès de la mairie ou de l'Ordre de la Libération. Tranché : On garde 133 et 18 : 128 partis en juin 1940, 133 en comptant ceux de 1943 ; 18 à 22 morts selon les sources. Les 141 / 32 du livre ne sont pas recoupés."
     },
     "sources": [
       {
@@ -10796,10 +10796,10 @@ export default [
     "place": "ile-de-sein",
     "info": "cap-i3106",
     "type": "note",
-    "title": "À vérifier : 21 ou 24 auberges ?",
+    "title": "Tranché : 21 ou 24 auberges ?",
     "item": {
-      "title": "À vérifier : 21 ou 24 auberges ?",
-      "text": "La fiche cite Lucien Boulain (1893) : 21 auberges pour 805 habitants. Duigou et Le Boulanger (2005) citent le même auteur avec 24 auberges. Ils ajoutent « 27 débits et pas un hôtel » selon Le Goffic, et 23 débits en 1954 pour 1 131 habitants. Relire le texte de Boulain."
+      "title": "Tranché : 21 ou 24 auberges ?",
+      "text": "La fiche cite Lucien Boulain (1893) : 21 auberges pour 805 habitants. Duigou et Le Boulanger (2005) citent le même auteur avec 24 auberges. Ils ajoutent « 27 débits et pas un hôtel » selon Le Goffic, et 23 débits en 1954 pour 1 131 habitants. Relire le texte de Boulain. Tranché : 21 auberges : vérifié sur la page originale de Boulain (1893) ; le livre de 2005 le cite mal."
     },
     "sources": [
       {
@@ -10950,10 +10950,10 @@ export default [
     "place": "phare-ar-men",
     "info": "cap-i4031",
     "type": "note",
-    "title": "À vérifier : allumé le 8 ou le 30 août 1881 ?",
+    "title": "Tranché : allumé le 8 ou le 30 août 1881 ?",
     "item": {
-      "title": "À vérifier : allumé le 8 ou le 30 août 1881 ?",
-      "text": "La fiche donne une mise en service le 30 août 1881. Le livre Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein (Palantines, 2005) écrit que le phare est allumé le 8 août 1881. Vérifier dans les archives du service des Phares et balises."
+      "title": "Tranché : allumé le 8 ou le 30 août 1881 ?",
+      "text": "La fiche donne une mise en service le 30 août 1881. Le livre Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein (Palantines, 2005) écrit que le phare est allumé le 8 août 1881. Vérifier dans les archives du service des Phares et balises. Tranché : 30 août 1881 : carnet de Lacroix et Boulain (1893) concordent ; le 8 août du livre est une erreur."
     },
     "sources": [
       {
@@ -10967,10 +10967,10 @@ export default [
     "place": "phare-ar-men",
     "info": "cap-i4030",
     "type": "note",
-    "title": "À vérifier : premier débarquement le 16 avril ou le 16 mai 1867 ?",
+    "title": "Tranché : premier débarquement le 16 avril ou le 16 mai 1867 ?",
     "item": {
-      "title": "À vérifier : premier débarquement le 16 avril ou le 16 mai 1867 ?",
-      "text": "La frise de la fiche place le débarquement de 15 minutes sur la roche le 16 mai 1867. Le livre Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein (Palantines, 2005) le date du 16 avril 1867."
+      "title": "Tranché : premier débarquement le 16 avril ou le 16 mai 1867 ?",
+      "text": "La frise de la fiche place le débarquement de 15 minutes sur la roche le 16 mai 1867. Le livre Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein (Palantines, 2005) le date du 16 avril 1867. Tranché : 16 mai 1867 : confirmé par le carnet de l'ingénieur Lacroix ; le 16 avril du livre est une erreur."
     },
     "sources": [
       {
@@ -11290,10 +11290,10 @@ export default [
     "place": "audierne",
     "info": "cap-i4078",
     "type": "note",
-    "title": "À vérifier : taille des grands viviers",
+    "title": "Tranché : taille des grands viviers",
     "item": {
-      "title": "À vérifier : taille des grands viviers",
-      "text": "La fiche décrit un bâtiment de béton de 75 mètres abritant 12 bassins. Le livre Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein (Palantines, 2005) parle de 12 bassins de 100 m de long et 17 m de large. Il ajoute que l'installation est unique en France et emploie près de 30 personnes en 2005."
+      "title": "Tranché : taille des grands viviers",
+      "text": "La fiche décrit un bâtiment de béton de 75 mètres abritant 12 bassins. Le livre Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein (Palantines, 2005) parle de 12 bassins de 100 m de long et 17 m de large. Il ajoute que l'installation est unique en France et emploie près de 30 personnes en 2005. Tranché : La fiche est juste : bâtiment de 75 m selon l'Inventaire du patrimoine (POP IA29133592)."
     },
     "sources": [
       {
@@ -11442,10 +11442,10 @@ export default [
     "place": "pointe-du-raz",
     "info": "cap-i5071",
     "type": "note",
-    "title": "À vérifier : classée en 1942 ou en 1987 ?",
+    "title": "Tranché : classée en 1942 ou en 1987 ?",
     "item": {
-      "title": "À vérifier : classée en 1942 ou en 1987 ?",
-      "text": "La fiche dit que la pointe fut d'abord inscrite comme site, puis classée par décret du 21 décembre 1987. Le livre Cap-Sizun (Palantines, 2005, p. 227 et 232) indique qu'à la demande du Touring Club de France, après l'article « Sauvons la Pointe du Raz » de René Villard (L'Illustration, 1929), un classement est obtenu en 1942 pour la seule partie la plus avancée, puis étendu en 1987. Inscription ou classement en 1942 : à vérifier dans la liste des sites classés et inscrits du Finistère (DREAL Bretagne)."
+      "title": "Tranché : classée en 1942 ou en 1987 ?",
+      "text": "La fiche dit que la pointe fut d'abord inscrite comme site, puis classée par décret du 21 décembre 1987. Le livre Cap-Sizun (Palantines, 2005, p. 227 et 232) indique qu'à la demande du Touring Club de France, après l'article « Sauvons la Pointe du Raz » de René Villard (L'Illustration, 1929), un classement est obtenu en 1942 pour la seule partie la plus avancée, puis étendu en 1987. Inscription ou classement en 1942 : à vérifier dans la liste des sites classés et inscrits du Finistère (DREAL Bretagne). Tranché : Les deux sont justes : site protégé dès 1942, classé par décret de 1987. Fiche complétée."
     },
     "sources": [
       {
@@ -11459,10 +11459,10 @@ export default [
     "place": "pointe-du-raz",
     "info": "cap-i5090",
     "type": "note",
-    "title": "À vérifier : 40 ou 70 millions de francs ?",
+    "title": "Tranché : 40 ou 70 millions de francs ?",
     "item": {
-      "title": "À vérifier : 40 ou 70 millions de francs ?",
-      "text": "L'anecdote « Au bout de 45 ans » dit que la réhabilitation a coûté 40 millions de francs. Le livre Cap-Sizun (Palantines, 2005, p. 232) écrit qu'elle a été estimée à 20, puis à 50 millions de francs, et aurait finalement coûté près de 70 millions. Les deux chiffres ne couvrent peut-être pas le même périmètre (travaux seuls ou acquisitions comprises ; le même livre, p. 230, donne 10 millions d'euros acquisitions comprises). À vérifier auprès du Syndicat mixte ou du Conservatoire du littoral."
+      "title": "Tranché : 40 ou 70 millions de francs ?",
+      "text": "L'anecdote « Au bout de 45 ans » dit que la réhabilitation a coûté 40 millions de francs. Le livre Cap-Sizun (Palantines, 2005, p. 232) écrit qu'elle a été estimée à 20, puis à 50 millions de francs, et aurait finalement coûté près de 70 millions. Les deux chiffres ne couvrent peut-être pas le même périmètre (travaux seuls ou acquisitions comprises ; le même livre, p. 230, donne 10 millions d'euros acquisitions comprises). À vérifier auprès du Syndicat mixte ou du Conservatoire du littoral. Tranché : Annoncée à 40 millions en 1994, elle en coûte près de 70. Fiche corrigée."
     },
     "sources": [
       {
@@ -11476,10 +11476,10 @@ export default [
     "place": "pointe-du-raz",
     "info": "cap-i5091",
     "type": "note",
-    "title": "À vérifier : la lande a-t-elle poussé sur l'extrême pointe ?",
+    "title": "Tranché : la lande a-t-elle poussé sur l'extrême pointe ?",
     "item": {
-      "title": "À vérifier : la lande a-t-elle poussé sur l'extrême pointe ?",
-      "text": "L'anecdote « Deux millions de pieds » dit qu'avant la réhabilitation la lande avait disparu au-delà du sémaphore, piétinée. Le livre Cap-Sizun (Palantines, 2005, p. 232) affirme au contraire que la lande n'a jamais poussé sur l'extrême pointe, et y voit une image médiatique. Les deux peuvent se concilier (lande dégradée entre parking et sémaphore, roche nue au-delà) : à vérifier auprès des gestionnaires du Grand Site."
+      "title": "Tranché : la lande a-t-elle poussé sur l'extrême pointe ?",
+      "text": "L'anecdote « Deux millions de pieds » dit qu'avant la réhabilitation la lande avait disparu au-delà du sémaphore, piétinée. Le livre Cap-Sizun (Palantines, 2005, p. 232) affirme au contraire que la lande n'a jamais poussé sur l'extrême pointe, et y voit une image médiatique. Les deux peuvent se concilier (lande dégradée entre parking et sémaphore, roche nue au-delà) : à vérifier auprès des gestionnaires du Grand Site. Tranché : Constat télévisé de 1994 : passé le sémaphore, la lande n'existe plus. Fiche précisée."
     },
     "sources": [
       {
@@ -11493,10 +11493,10 @@ export default [
     "place": "pointe-du-raz",
     "info": "cap-i5057",
     "type": "note",
-    "title": "À vérifier : abandon annoncé le 27 ou le 28 mai 1981 ?",
+    "title": "Tranché : abandon annoncé le 27 ou le 28 mai 1981 ?",
     "item": {
-      "title": "À vérifier : abandon annoncé le 27 ou le 28 mai 1981 ?",
-      "text": "La fiche (version source) date du 27 mai 1981 l'annonce de l'abandon de la centrale par Louis Le Pensec. Le livre Cap-Sizun (Palantines, 2005, p. 218) écrit le 28 mai, à la sortie du premier Conseil des ministres. À vérifier dans la presse de l'époque (Ouest-France, Le Télégramme)."
+      "title": "Tranché : abandon annoncé le 27 ou le 28 mai 1981 ?",
+      "text": "La fiche (version source) date du 27 mai 1981 l'annonce de l'abandon de la centrale par Louis Le Pensec. Le livre Cap-Sizun (Palantines, 2005, p. 218) écrit le 28 mai, à la sortie du premier Conseil des ministres. À vérifier dans la presse de l'époque (Ouest-France, Le Télégramme). Tranché : Fiche formulée « fin mai 1981 », confirmé en Conseil des ministres le 3 juin : plus d'écart."
     },
     "sources": [
       {

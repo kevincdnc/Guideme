@@ -102,7 +102,7 @@ export default {
         },
         {
           title: "80 000 ans entre deux visites",
-          text: "Les fouilles ont livré plus de 100 000 pièces et au moins six niveaux d'occupation. Entre deux séjours humains, il s'est parfois écoulé 80 000 ans : au gré des glaciations, la mer revenait noyer la grotte, puis se retirait.", note: 6, theme: 'patrimoine',
+          text: "Les fouilles ont livré plus de 150 000 objets et au moins six niveaux d'occupation. Entre deux séjours humains, il s'est parfois écoulé 80 000 ans : au gré des glaciations, la mer revenait noyer la grotte, puis se retirait.", note: 6, theme: 'patrimoine',
         },
         {
           title: "Un pin sylvestre de 375 000 ans",
@@ -182,7 +182,7 @@ export default {
       "kind": "Légende",
       "title": "Le coq rouge de la Galoche",
       "paragraphs": [
-        "De l'autre côté de l'anse de Poulhan, dans le vallon de Stang-Pors, se dresse un menhir de 3,50 mètres qu'on appelle la Galoche. Les korrigans, disait-on, y jouaient aux palets avec les dolmens de Poulhan. Sous la pierre dort un trésor, gardé par un coq rouge.",
+        "De l'autre côté de l'anse de Poulhan, dans le vallon de Stang-Pors, Le Carguet signalait en 1890 un menhir de 3,50 mètres qu'on appelait la Galoche (abattu depuis, selon Serge Duigou et Jean-Michel Le Boulanger). Les korrigans, disait-on, y jouaient aux palets avec les dolmens de Poulhan. Sous la pierre dort un trésor, gardé par un coq rouge.",
         "Un dimanche des Rameaux, le jour où les trésors cachés viennent s'étaler au soleil, un pâtre gardait ses moutons à cet endroit. Tout à coup, quelque chose lui saute sur les épaules : c'est le coq, qui bat des ailes et s'apprête à chanter. Effrayé, le pâtre l'attrape et le jette au loin.",
         "Alors le coq se met à parler. Depuis ce jour, le pâtre dépérit, et il mourut avant la fin de l'année."
       ],
@@ -239,6 +239,7 @@ export default {
     },
   ],
   sources: [
+    { label: "Serge Duigou et Jean-Michel Le Boulanger : Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Palantines, 2005" },
     { label: "Serge Duigou et Jean-Michel Le Boulanger, Histoire du Pays bigouden, Éditions Palantines, 2002, p. 34" },
     { label: "Office public de la langue bretonne : les noms de lieux de Plouhinec, Ploeneg (Menez Dregan, Dregan)", url: "https://www.brezhoneg.bzh/include/viewFile.php?idtf=3430&path=17%2F3430_083_Anviou-lec-h-Ploeneg.pdf" },
     { label: "Cap Sizun Tourisme : le sentier de Menez Dregan, PR 23", url: "https://www.capsizuntourisme.fr/cap-sizun-pointe-du-raz/activites-nature/terre-de-randos/liste-des-boucles-prr/le-sentier-de-menez-dregan-pr-23-3546278" },
