@@ -5559,7 +5559,7 @@ export default [
     "title": "Le code paysan de La Tréminou",
     "item": {
       "title": "Le code paysan de La Tréminou",
-      "text": "Selon la tradition, le règlement des quatorze paroisses est proclamé le 2 juillet 1675 depuis la chaire extérieure de la chapelle de La Tréminou à Plomeur. Il prévoit une trêve, la fin des corvées, des dîmes et des colombiers, et même des mariages entre roturiers et filles nobles.",
+      "paragraphs": ["Selon la tradition, le règlement des quatorze paroisses est proclamé le 2 juillet 1675 depuis la chaire extérieure de la chapelle de La Tréminou à Plomeur. Il prévoit une trêve, la fin des corvées, des dîmes et des colombiers, et même des mariages entre roturiers et filles nobles."],
       "truth": "Le livre présente cette proclamation comme une tradition. Le texte lui-même est connu par le « règlement des quatorze paroisses », mais l'image du chef brandissant un code est un bois gravé du XXe siècle par René-Yves Creston."
     },
     "sources": [
@@ -8309,7 +8309,7 @@ export default [
     "title": "Les murs de Ker Ys",
     "item": {
       "title": "Les murs de Ker Ys",
-      "text": "À Cléden, près de la baie des Trépassés, la tradition donnait à des ruines le nom de « Moguer Ker Ys », les murs de la ville d'Ys (moguer, « muraille »). Il s'agissait en réalité de vestiges anciens, comme ceux de Sein, qui ont nourri l'idée d'une cité engloutie."
+      "paragraphs": ["À Cléden, près de la baie des Trépassés, la tradition donnait à des ruines le nom de « Moguer Ker Ys », les murs de la ville d'Ys (moguer, « muraille »). Il s'agissait en réalité de vestiges anciens, comme ceux de Sein, qui ont nourri l'idée d'une cité engloutie."]
     },
     "sources": [
       {
@@ -9580,7 +9580,7 @@ export default [
     "title": "Le vicaire sorcier et le professeur de physique",
     "item": {
       "title": "Le vicaire sorcier et le professeur de physique",
-      "text": "Dans le Cap, la « physique » voulait dire la sorcellerie. Un vicaire de Beuzec passait pour le plus fort en physique de tous les prêtres du pays. Il retrouvait les bêtes perdues, ramonait les cheminées du presbytère sans y monter et aurait figé un fermier sur place pendant six heures. Un mardi gras, il aurait fait danser son recteur de neuf heures du soir à minuit pour un plat de bouillie. Mais un vieux professeur de physique du petit séminaire de Pont-Croix l'aurait remis à sa place en faisant tomber la foudre sur son parapluie.",
+      "paragraphs": ["Dans le Cap, la « physique » voulait dire la sorcellerie. Un vicaire de Beuzec passait pour le plus fort en physique de tous les prêtres du pays. Il retrouvait les bêtes perdues, ramonait les cheminées du presbytère sans y monter et aurait figé un fermier sur place pendant six heures. Un mardi gras, il aurait fait danser son recteur de neuf heures du soir à minuit pour un plat de bouillie. Mais un vieux professeur de physique du petit séminaire de Pont-Croix l'aurait remis à sa place en faisant tomber la foudre sur son parapluie."],
       "truth": "Récit recueilli par Hyacinthe Le Carguet à la fin du XIXe siècle, rapporté dans Cap-Sizun (2005, p. 89). Aucun nom ni date : c'est une tradition orale."
     },
     "sources": [
@@ -11181,7 +11181,7 @@ export default [
     "title": "La fumée de Jean le Vieux",
     "item": {
       "title": "La fumée de Jean le Vieux",
-      "text": "Sur le plateau du Toull tan (« le trou du feu »), à Lescoff, brûlait jadis un feu qu'on appelait « le bouquet de Jean le Vieux ». Les Sénans lisaient le temps dans sa fumée : vers la baie d'Audierne, vent d'amont ; vers la baie de Douarnenez, vent bas ; toute droite, tempête d'ouest et navires à la côte.",
+      "paragraphs": ["Sur le plateau du Toull tan (« le trou du feu »), à Lescoff, brûlait jadis un feu qu'on appelait « le bouquet de Jean le Vieux ». Les Sénans lisaient le temps dans sa fumée : vers la baie d'Audierne, vent d'amont ; vers la baie de Douarnenez, vent bas ; toute droite, tempête d'ouest et navires à la côte."],
       "truth": "Tradition rapportée par Noël Le Hénaff dans le livre de 2005, sans autre source. La coutume de brûler de la paille au Toull tan se serait perdue à la fin du XVIIIe siècle."
     },
     "sources": [
@@ -11347,7 +11347,7 @@ export default [
     "title": "Le trou du feu",
     "item": {
       "title": "Le trou du feu",
-      "text": "À Lescoff, un plateau porte le nom de Toull tan, « le trou du feu ». Selon la tradition, on y allumait des feux, à la Saint-Jean comme pour signaler des navires ennemis, et l'alerte passait de colline en colline au son d'une corne de vache. Un navire trompé par ce feu pouvait se briser sur les roches de la pointe du Raz.",
+      "paragraphs": ["À Lescoff, un plateau porte le nom de Toull tan, « le trou du feu ». Selon la tradition, on y allumait des feux, à la Saint-Jean comme pour signaler des navires ennemis, et l'alerte passait de colline en colline au son d'une corne de vache. Un navire trompé par ce feu pouvait se briser sur les roches de la pointe du Raz."],
       "truth": "Le livre de 2005 précise qu'on n'a jamais prouvé que ces feux servaient à égarer les navires. La datation gauloise des ruines est une hypothèse de l'auteur."
     },
     "sources": [

@@ -71,7 +71,7 @@ function Body({ idea }) {
     const l = idea.item;
     return (
       <>
-        {l.paragraphs.map((p, i) => <p key={i}>{p}</p>)}
+        {(l.paragraphs || (l.text ? [l.text] : [])).map((p, i) => <p key={i}>{p}</p>)}
         {l.quote && <blockquote>« {l.quote.text} »</blockquote>}
         {l.truth && <p><b>Ce qu'on en sait : </b>{l.truth}</p>}
         <p className="st-muted">{l.teller}</p>
