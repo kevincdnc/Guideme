@@ -319,6 +319,27 @@
    "text": "Statue repêchée dans le raz, transformée en saint Sébastien.",
    "interet": "moyen",
    "statut": "nouveau"
+  },
+  {
+   "id": "rds-i0025",
+   "page": "69-70",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Pointe du Millier"
+    },
+    {
+     "kind": "lieu",
+     "name": "Landerneau"
+    },
+    {
+     "kind": "lieu",
+     "name": "Landévennec"
+    }
+   ],
+   "text": "Les apôtres bretons venus dans des auges de pierre : tableau de Yan' Dargent à Saint-Houardon (Landerneau), barque de pierre de saint Cogan à Loscogan près du Millier, pierre de saint Guénolé à Landévennec.",
+   "interet": "fort",
+   "statut": "publié"
   }
  ],
  "photos": []

@@ -8172,20 +8172,6 @@ export default [
     "origin": "Livre Raz de Sein (décembre 2026). Source : Lucien Boulain, Raz de Sein (1893), rééd. PyréMonde, 2007, p. 50-52."
   },
   {
-    "id": "rds-phare-ar-men-un-phare-a-un-million",
-    "place": "phare-ar-men",
-    "type": "anecdote",
-    "title": "Un phare à un million",
-    "score": 6,
-    "item": {
-      "title": "Un phare à un million",
-      "text": "Selon Lucien Boulain, le phare a coûté 931 300 francs, plus 68 700 francs pour la lanterne : près d'un million, soit plus de 900 francs le mètre cube de maçonnerie. Le ministre aurait jugé l'entreprise « plus téméraire » que toutes les autres. Le feu s'allume le 30 août 1881 à minuit.",
-      "note": 6,
-      "theme": "patrimoine"
-    },
-    "origin": "Livre Raz de Sein (décembre 2026). Source : Lucien Boulain, Raz de Sein (1893), rééd. PyréMonde, 2007, p. 48."
-  },
-  {
     "id": "rds-phare-ar-men-19-juin-1878-sauve-qui-peut",
     "place": "phare-ar-men",
     "type": "anecdote",

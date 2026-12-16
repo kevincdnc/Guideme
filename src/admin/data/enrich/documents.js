@@ -249,13 +249,13 @@ export const DOCUMENTS = [
     missing: "Livre photographié en 48 doubles pages ; plusieurs pages floues lues à l'image",
     iconography: "Illustrations de la réédition non réutilisables",
     summary: "Monographie de l'île de Sein écrite en 1893 : légendes (Is, Dahut, la messe sous le raz), submersions et « affaissement du sol », construction et ravitaillement d'Ar-Men, sauvetages, vie quotidienne, costume et mentalité des Îliens.",
-    novelty: "Un regard de 1893 : la maison trouvée sous le sable en 1868, la révolte contre le phare, la crosse de saint Corentin, le pain cuit sous le goémon. 8 anecdotes publiées sur l'île de Sein et 1 sur Ar-Men, 1 légende, la version bretonne d'Is à Douarnenez ; 8 idées en réserve.",
+    novelty: "Un regard de 1893 : la maison trouvée sous le sable en 1868, la révolte contre le phare, la crosse de saint Corentin, le pain cuit sous le goémon. 8 anecdotes publiées sur l'île de Sein, 2 sur Ar-Men, 1 sur les bateaux de pierre (pointe du Millier), 1 légende, la version bretonne d'Is à Douarnenez ; 7 idées en réserve.",
     rating: {
       score: 3,
       verdict: "Un témoin précieux de l'île à la fin du XIXe siècle, à lire avec le recul de son époque.",
       criteria: [
-        ['Faits neufs pour nos fiches', "24 infos relevées, dont 15 fortes, surtout pour l'île de Sein et Ar-Men"],
-        ['Publié sur le site', "Île de Sein : 8 nouvelles anecdotes, 4 enrichies, 1 légende, 2 dates ; Ar-Men : 1 anecdote et 1 complément ; Douarnenez : version bretonne de la légende d'Is"],
+        ['Faits neufs pour nos fiches', "25 infos relevées, dont 15 fortes, surtout pour l'île de Sein et Ar-Men"],
+        ['Publié sur le site', "Île de Sein : 8 nouvelles anecdotes, 4 enrichies, 1 légende, 2 dates ; Ar-Men : 2 anecdotes (dont le coût comparé aux autres phares) et 1 complément ; pointe du Millier : les bateaux de pierre ; Douarnenez : version bretonne de la légende d'Is"],
         ['Matière pour de nouvelles fiches', "Faible : tout concerne des lieux déjà en fiche"],
         ['Fiabilité', "Bonne pour ce que l'auteur a vu ; ouï-dire et jugements d'époque attribués à Boulain"],
         ['Images utilisables', "Aucune : celles de la réédition ne sont pas libres"],
