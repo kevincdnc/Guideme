@@ -8212,5 +8212,13 @@ export default [
       "theme": "personnages"
     },
     "origin": "Livre Raz de Sein (décembre 2026). Source : Lucien Boulain, Raz de Sein (1893), rééd. PyréMonde, 2007, p. 54."
+  },
+  {
+    "id": "rds-kereon-cout",
+    "place": "phare-kereon",
+    "type": "note",
+    "title": "À vérifier : 941 000 ou 975 000 francs ?",
+    "text": "La fiche dit que Kéréon a coûté 941 000 francs. La fiche du ministère de la Culture (DRAC Bretagne, « Phare de Kéréon ») donne un coût final de 975 000 francs, gonflé par la Grande Guerre, et en fait « le plus coûteux de tous les phares français ». Les deux chiffres viennent peut-être de comptes différents (avec ou sans aménagements intérieurs). À trancher avec les archives du service des Phares et Balises.",
+    "origin": "Comparaison des coûts des phares (décembre 2026), à partir du livre Raz de Sein (Boulain, 1893)"
   }
 ];
