@@ -14190,5 +14190,17 @@ export default [
       }
     ],
     "origin": "Capture d'écran envoyée par l'utilisateur, décembre 2026"
+  },
+  {
+    "id": "note-ile-de-sein-douarnenez",
+    "place": "ile-de-sein",
+    "type": "note",
+    "title": "À vérifier : une traversée vers Sein depuis Douarnenez ?",
+    "item": {
+      "title": "À vérifier : une traversée vers Sein depuis Douarnenez ?",
+      "text": "L'ancien bloc « Traversée » disait : « aussi depuis Douarnenez ». Aucune source trouvée en décembre 2026 (Penn ar Bed part de Sainte-Évette à Audierne ; Finist'mer en haute saison). Retiré du bloc pratique en attendant une confirmation."
+    },
+    "sources": [],
+    "origin": "Mise à jour du bloc « Y aller », décembre 2026"
   }
 ];

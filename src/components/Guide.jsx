@@ -28,7 +28,7 @@ import SafeImg from './SafeImg.jsx';
 // ressources (repliées) · infos pratiques · sources.
 // Types de contenu d'une fiche (src/data/places/*.js) :
 //   teaser, records[], facts[], sections[] (paragraphs | anecdotes ; fold: true = replié),
-//   timeline[], funFact, archives[], photos[], videos[], film, practical[], sources[].
+//   timeline[], funFact, archives[], photos[], videos[], film, practical[] (option link : { label, url, track }), sources[].
 // ======================================================================
 
 // full : fiche en page complète sous la barre GuideMe (ordinateur) ; top : bloc posé en haut de la page
@@ -469,7 +469,10 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
               <h3 className="practical-title">Infos pratiques</h3>
               <ul className="practical practical--rows">
                 {place.practical.map((x) => (
-                  <li key={x.title} className={x.icon === 'warn' ? 'is-warn' : ''}><Icon name={x.icon} size={18} /><span><b>{x.title}</b> {x.text}</span></li>
+                  <li key={x.title} className={x.icon === 'warn' ? 'is-warn' : ''}><Icon name={x.icon} size={18} /><span><b>{x.title}</b> {x.text}
+                    {/* lien de réservation (option link : { label, url, track }) : clic compté dans nos stats (data-track) */}
+                    {x.link && <a className="action-btn practical-link" href={x.link.url} target="_blank" rel="noopener" data-track={x.link.track}>{x.link.label} <Icon name="chevron" size={14} stroke={2.6} /></a>}
+                  </span></li>
                 ))}
               </ul>
             </>

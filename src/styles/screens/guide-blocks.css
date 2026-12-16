@@ -168,6 +168,13 @@
 }
 /* « Y aller » (maquette v18) : une info par ligne, icône discrète sans fond, lignes aérées séparées par un filet ;
    la sécurité ressort dans un bloc jaune clair */
+/* bouton de réservation dans une info pratique (ex. traversée vers l'île de Sein) */
+.practical-link {
+  display: flex;
+  width: fit-content;
+  margin-top: var(--sp-12);
+  text-decoration: none;
+}
 .practical-title {
   margin: var(--sp-8) 0 0;
   font: var(--fw-bold) var(--fs-lg)/var(--lh-tight) var(--font-title);
