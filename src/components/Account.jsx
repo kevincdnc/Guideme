@@ -206,8 +206,29 @@ function PlaceGrid({ list, kind, onOpen, onShare }) {
 }
 
 // Popup de partage : aperçu de l'image (post ou story) et partages classiques
-function ShareSheet({ stats, intent = 'share', onClose }) {
-  const [format, setFormat] = useState('post');
+// Ordinateur : la story se publie depuis le téléphone (Instagram n'accepte pas d'image venue d'un site sur ordinateur)
+const TOUCH = () => typeof matchMedia !== 'undefined' && matchMedia('(pointer: coarse)').matches;
+function PhoneQr({ onBack }) {
+  const [svg, setSvg] = useState('');
+  useEffect(() => {
+    import('qrcode-generator').then(({ default: qrcode }) => {
+      const q = qrcode(0, 'M'); q.addData(`${SITE()}?partage=story`); q.make();
+      setSvg(q.createSvgTag({ cellSize: 6, margin: 2, scalable: true }));
+    });
+  }, []);
+  return (
+    <div className="share-qr">
+      <span className="share-qr-code" aria-label="QR code vers GuideMe sur ton téléphone" role="img" dangerouslySetInnerHTML={{ __html: svg }} />
+      <b>Ouvre GuideMe sur ton téléphone</b>
+      <p>Scanne ce code avec l'appareil photo : ta story s'ouvre, prête à publier sur Instagram. Si tu n'es pas encore connecté sur ton téléphone, GuideMe te le proposera.</p>
+      <button type="button" className="share-qr-back" onClick={onBack}><Icon name="back" size={16} /> Revenir à l'aperçu</button>
+    </div>
+  );
+}
+
+function ShareSheet({ stats, intent = 'share', format0 = 'post', onClose }) {
+  const [format, setFormat] = useState(format0);
+  const [qr, setQr] = useState(false);
   const [img, setImg] = useState({});
   const [msg, setMsg] = useState('');
   const blobs = useRef({});
@@ -232,10 +253,18 @@ function ShareSheet({ stats, intent = 'share', onClose }) {
     if (fl && navigator.canShare?.({ files: [fl] })) { try { await navigator.share({ files: [fl], text }); } catch { /* partage annulé */ } return; }
     download(f); setMsg(`Image enregistrée : publie-la en ${label}.`);
   };
+  // Facebook : sur téléphone, l'image part avec le partage du système (choisir Facebook) ;
+  // sur ordinateur, Facebook ne reçoit pas d'image d'un site : on l'enregistre et on ouvre Facebook pour l'ajouter
+  const shareFb = async () => {
+    const fl = file(format);
+    if (TOUCH() && fl && navigator.canShare?.({ files: [fl] })) { try { await navigator.share({ files: [fl], text }); } catch { /* partage annulé */ } return; }
+    download(format);
+    window.open('https://www.facebook.com/', '_blank', 'noopener');
+    setMsg('Image enregistrée : ajoute-la à ta publication Facebook.');
+  };
   const actions = [
-    { id: 'story', label: 'Story', icon: <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5" /><circle cx="12" cy="12" r="3.6" /><circle cx="17" cy="7" r="0.6" fill="currentColor" /></svg>, run: () => shareFile('story', 'story') },
-    { id: 'fb', label: 'Facebook', icon: <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21z" /></svg>, run: () => window.open(`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(SITE())}&quote=${encodeURIComponent(text)}`, '_blank', 'noopener,width=600,height=640') },
-    { id: 'copy', label: 'Copier le lien', icon: <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true"><path d="M10 14a4 4 0 005.7 0l3-3a4 4 0 00-5.7-5.7l-1 1" /><path d="M14 10a4 4 0 00-5.7 0l-3 3a4 4 0 005.7 5.7l1-1" /></svg>, run: async () => { try { await navigator.clipboard.writeText(`${text} ${SITE()}`); setMsg('Lien copié !'); } catch { setMsg('Copie impossible sur cet appareil.'); } } },
+    { id: 'story', label: 'Story', icon: <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5" /><circle cx="12" cy="12" r="3.6" /><circle cx="17" cy="7" r="0.6" fill="currentColor" /></svg>, run: () => { if (TOUCH()) shareFile('story', 'story'); else { setFormat('story'); setQr(true); } } },
+    { id: 'fb', label: 'Facebook', icon: <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21z" /></svg>, run: () => shareFb() },
     { id: 'save', label: 'Enregistrer', icon: <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5" /><path d="M5 19h14" /></svg>, run: () => { download(format); setMsg('Image enregistrée.'); } },
   ];
   if (typeof navigator !== 'undefined' && navigator.share) actions.push({ id: 'more', label: 'Plus', icon: <Icon name="share" size={20} />, run: () => shareFile(format, format === 'story' ? 'story' : 'post') });
@@ -248,11 +277,13 @@ function ShareSheet({ stats, intent = 'share', onClose }) {
           <button className="acc-close" onClick={onClose} aria-label="Fermer"><Icon name="close" size={20} /></button>
         </div>
         <div className="seg seg--fill" role="tablist" aria-label="Format de l'image">
-          {Object.entries(SHARE_FORMATS).map(([id, f]) => <button key={id} role="tab" aria-selected={format === id} className={format === id ? 'is-on' : ''} onClick={() => setFormat(id)}>{f.label}</button>)}
+          {Object.entries(SHARE_FORMATS).map(([id, f]) => <button key={id} role="tab" aria-selected={format === id} className={format === id ? 'is-on' : ''} onClick={() => { setFormat(id); setQr(false); }}>{f.label}</button>)}
         </div>
-        <div className={`share-preview share-preview--${format}`}>
-          {img[format] ? <img src={img[format]} alt={`Aperçu : ${stats.pct} % du Finistère conquis`} /> : <span className="share-loading" />}
-        </div>
+        {qr ? <PhoneQr onBack={() => setQr(false)} /> : (
+          <div className={`share-preview share-preview--${format}`}>
+            {img[format] ? <img src={img[format]} alt={`Aperçu : ${stats.pct} % du Finistère conquis`} /> : <span className="share-loading" />}
+          </div>
+        )}
         <ul className="share-actions">
           {actions.map((a) => <li key={a.id}><button onClick={a.run}><span className={`share-ico share-ico--${a.id}`}>{a.icon}</span>{a.label}</button></li>)}
         </ul>
@@ -262,9 +293,10 @@ function ShareSheet({ stats, intent = 'share', onClose }) {
   );
 }
 
-export default function AccountPage({ visited, wanted, tab: tab0 = 0, geoOn = false, onGeo = () => {}, onClose, onOpen }) {
+export default function AccountPage({ visited, wanted, tab: tab0 = 0, shareStory = false, geoOn = false, onGeo = () => {}, onClose, onOpen }) {
   const [tab, setTab] = useState(tab0);
-  const [share, setShare] = useState(false);
+  const [share, setShare] = useState(shareStory ? 'share' : false); // arrivée par le QR code : la story s'ouvre tout de suite
+  const [fmt0] = useState(shareStory ? 'story' : 'post');
   const places = useMemo(() => PLACES.filter((p) => p.available), []);
   const done = places.filter((p) => visited.includes(p.id));
   const todo = wanted.map((id) => getPlace(id)).filter(Boolean);
@@ -321,7 +353,7 @@ export default function AccountPage({ visited, wanted, tab: tab0 = 0, geoOn = fa
           {tab !== 3 && <p className="acc-note">Ta progression est enregistrée sur cet appareil.</p>}
         </div>
       </div>
-      {share && <ShareSheet stats={stats} intent={share} onClose={() => setShare(false)} />}
+      {share && <ShareSheet stats={stats} intent={share} format0={fmt0} onClose={() => setShare(false)} />}
     </div>
   );
 }

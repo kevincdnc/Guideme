@@ -78,6 +78,8 @@ const homeUrl = (landing) => (landing ? `${BASE}${landing.id}/` : BASE);
 // Arrivée directe sur une fiche (lien partagé, moteur de recherche) : pas d'écran de chargement,
 // la fiche s'affiche tout de suite et la carte se prépare derrière.
 const LANDED_ON_PLACE = typeof window !== 'undefined' && !!readRoute();
+// arrivée par le QR code « Story » : pas de popup d'accueil, la story s'ouvre directement
+const LANDED_SHARE = typeof window !== 'undefined' && /[?&]partage=story/.test(location.search);
 // … et son code et son contenu se téléchargent tout de suite, en parallèle du reste (pas l'un après l'autre)
 if (LANDED_ON_PLACE) { preloadGuide(); loadPlace(readRoute()).catch(() => {}); }
 // Loader (ordinateur) : à chaque chargement de la page, comme la popup d'accueil (mode test) : le phare
@@ -219,6 +221,20 @@ export default function App() {
     navigator.permissions.query({ name: 'geolocation' }).then((p) => go(p.state)).catch(() => setGeoAsk('ask'));
   };
   const [account, setAccount] = useState(null); // onglet ouvert de « Mon compte » (0 conquête, 1 visitées, 2 to-do)
+  // Arrivée par le QR code « Story » (ordinateur → téléphone) : ?partage=story ouvre ma conquête et sa story,
+  // après connexion si besoin
+  const [shareStory, setShareStory] = useState(false);
+  useEffect(() => {
+    if (!LANDED_SHARE) return undefined;
+    const q = new URLSearchParams(location.search);
+    if (q.has('partage')) { q.delete('partage'); history.replaceState(history.state, '', location.pathname + (q.toString() ? `?${q}` : '') + location.hash); }
+    const go = () => {
+      if (auth.get().status === 'signed' || !(AUTH_CONFIGURED || isDev())) { setShareStory(true); setAccount(0); } else setSignIn('story');
+    };
+    if (auth.get().ready) { go(); return undefined; }
+    let done = false;
+    return auth.subscribe((st) => { if (st.ready && !done) { done = true; go(); } });
+  }, []);
   const [query, setQuery] = useState('');
   const visible = useMemo(() => {
     const q = norm(query.trim());
@@ -263,7 +279,7 @@ export default function App() {
     const t = setTimeout(() => setCheer(null), done ? 4600 : 3800);
     return () => clearTimeout(t);
   }, [visited]);
-  const [welcomeOpen, closeWelcome] = useWelcome(!LANDED_ON_PLACE);
+  const [welcomeOpen, closeWelcome] = useWelcome(!LANDED_ON_PLACE && !LANDED_SHARE);
   // Compteurs to-do / visités : suivent la catégorie choisie, mais pas les filtres « visités » ou « to-do » eux-mêmes
   // (sinon ils changeraient de forme au clic)
   const statusBase = tag === 'visited' || tag === 'wanted' ? PLACES : visible;
@@ -745,8 +761,8 @@ export default function App() {
       )}
       {geoAsk && <Suspense fallback={null}><GeoPrompt denied={geoAsk === 'denied'} onClose={() => setGeoAsk(null)} onAccept={() => mapRef.current?.locate()} onSignIn={() => { setGeoAsk(null); setSignIn(true); }} /></Suspense>}
       {gate && <Suspense fallback={null}><Auth place={getPlace(gate)} onClose={() => { if (auth.get().status === 'signed' && !progress.get().visited[gate]?.on) toggleVisited(gate); setGate(null); }} onGuest={() => setGate(null)} /></Suspense>}
-      {signIn && <Suspense fallback={null}><Auth onClose={() => { if (signIn === 'stats' && auth.get().status === 'signed') setAccount(0); setSignIn(false); }} onGuest={() => setSignIn(false)} /></Suspense>}
-      {account != null && <Suspense fallback={null}><AccountPage tab={account} geoOn={geoOn} onGeo={(on) => (on ? mapRef.current?.locate() : mapRef.current?.stopLocate())} visited={visited} wanted={wanted} onClose={() => setAccount(null)} onOpen={(id) => { setAccount(null); open(id); }} /></Suspense>}
+      {signIn && <Suspense fallback={null}><Auth onClose={() => { if ((signIn === 'stats' || signIn === 'story') && auth.get().status === 'signed') { if (signIn === 'story') setShareStory(true); setAccount(0); } setSignIn(false); }} onGuest={() => setSignIn(false)} /></Suspense>}
+      {account != null && <Suspense fallback={null}><AccountPage tab={account} shareStory={shareStory} geoOn={geoOn} onGeo={(on) => (on ? mapRef.current?.locate() : mapRef.current?.stopLocate())} visited={visited} wanted={wanted} onClose={() => { setAccount(null); setShareStory(false); }} onOpen={(id) => { setAccount(null); setShareStory(false); open(id); }} /></Suspense>}
     </div>
   );
 }
