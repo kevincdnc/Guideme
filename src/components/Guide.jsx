@@ -21,6 +21,8 @@ import Lightbox from './Lightbox.jsx';
 import { useLinkify } from './links.jsx';
 import SafeImg from './SafeImg.jsx';
 
+const LISTEN_ON = false; // boutons « Écouter » masqués en attendant une vraie voix
+
 // ======================================================================
 // Gabarit commun à toutes les fiches (ordre éditorial) :
 // boutons · titre · accroche · « Hors norme » (records) · L'essentiel + chiffres clés ·
@@ -145,6 +147,8 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
   }, [place, ratios]);
   const blocks = useMemo(() => buildBlocks(place), [place]);
   const speech = useSpeech(blocks);
+  // Lecture à voix haute masquée : la voix de synthèse fait trop « IA ». À rallumer avec une vraie voix (ElevenLabs…).
+  const listenOn = LISTEN_ON && speech.supported;
   const scroller = useRef(null);
   const heroRef = useRef(null);
   const [compact, setCompact] = useState(false);
@@ -360,7 +364,7 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
           <section id={`sec-${essentiel.id}`} data-nav={essentiel.id} className="section story" data-chap="L'Histoire">
             <div className="section-head">
               <h2>L'Histoire</h2>
-              {speech.supported && (
+              {listenOn && (
                 <button className="listen-btn" onClick={() => (speech.state === 'playing' ? speech.pause() : readFrom(`${essentiel.id}-0`))}>
                   <Icon name={speech.state === 'playing' ? 'pause' : 'headphones'} size={15} /> {speech.state === 'playing' ? 'Pause' : 'Écouter'}
                 </button>
@@ -451,11 +455,11 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
         {place.timeline?.length > 0 && <Timeline items={place.timeline} linkify={linkify} texts={timelineTexts} onMore={showYearText} />}
 
         {anecdoteSections.map((s) => (
-          <AnecdoteList key={s.id} section={s} currentId={currentId} linkify={linkify} onListen={speech.supported ? () => readFrom(`${s.id}-0`) : null} />
+          <AnecdoteList key={s.id} section={s} currentId={currentId} linkify={linkify} onListen={listenOn ? () => readFrom(`${s.id}-0`) : null} />
         ))}
 
         {/* 6 bis. Légendes & contes (récits transmis, à part des faits) */}
-        <Legends items={place.legends} linkify={linkify} currentId={currentId} onListen={speech.supported ? (li) => readFrom(`lg-${li}-0`) : null} />
+        <Legends items={place.legends} linkify={linkify} currentId={currentId} onListen={listenOn ? (li) => readFrom(`lg-${li}-0`) : null} />
 
         {/* 8. En images : onglets ouverts dès le départ (archives d'abord) */}
         {hasMedia ? <MediaTabs place={place} onOpen={(items, i) => setLightbox({ items, start: i })} /> : null}
