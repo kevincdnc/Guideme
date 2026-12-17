@@ -1438,6 +1438,9 @@
   height: 1px;
   margin: 0 var(--sp-6);
   background: var(--line);
+  /* descendu d'1 px : le filet tombait au-dessus du centre optique du texte */
+  position: relative;
+  top: 1px;
 }
 .som-h small {
   font-weight: inherit;
