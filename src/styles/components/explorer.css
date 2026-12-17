@@ -52,7 +52,6 @@
   border-radius: var(--r-md);
   background: var(--g-0);
   color: var(--ink-3);
-  box-shadow: var(--shadow-sm);
   transition: border-color .15s;
 }
 /* contour noir seulement quand on tape dedans */
@@ -152,6 +151,9 @@
   aspect-ratio: 1;
   padding: 0;
   background: var(--white-a95);
+}
+.ex-chips .ex-dd--end {
+  margin-left: auto;
 }
 .ex-chips-measure {
   position: absolute;
@@ -409,20 +411,50 @@
 .ex-card-medal svg {
   color: var(--medal-or);
 }
-.ex-card-done {
+/* to-do list et déjà visité sur la photo : petits boutons blancs, comme sur les cartes du panneau mobile */
+.ex-grid > li {
+  position: relative;
+}
+.ex-flags {
   position: absolute;
   top: var(--sp-8);
-  left: var(--sp-8);
-  display: inline-flex;
-  align-items: center;
+  right: var(--sp-8);
+  z-index: 2;
+  display: flex;
   gap: var(--sp-4);
-  height: 24px;
-  padding: 0 var(--sp-8);
-  border-radius: var(--r-xs);
+}
+.ex-flag {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--r-sm);
+  background: var(--g-0);
+  color: var(--g-500);
+  cursor: pointer;
+  transition: color .15s, background .15s, border-color .15s;
+}
+@media (hover: hover) {
+  .ex-flag:hover {
+    color: var(--ink);
+  }
+}
+.ex-flag--want.is-on {
+  border-color: var(--y-500);
+  background: var(--y-500);
+  color: var(--g-0);
+}
+.ex-flag--done.is-on {
+  border-color: var(--green-500);
+  border-radius: 50%;
   background: var(--green-500);
   color: var(--g-0);
-  font-size: var(--fs-sm);
-  font-weight: var(--fw-bold);
+}
+.ex-flag:focus-visible {
+  outline: 2px solid var(--g-900);
+  outline-offset: 2px;
 }
 
 /* Mobile : barre GuideMe en haut de la page, filtres en rangées qui défilent, 2 colonnes */

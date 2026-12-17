@@ -50,7 +50,22 @@ function readUrl() {
   return { q: q.get('q') || '', type: TAG_BY_ID[q.get('type')] ? q.get('type') : null, terr: terrOf(q.get('t')), label: LABELS.find((g) => g.key === q.get('label'))?.key || null, medal: q.get('medaille') === '1', hide: q.get('cacher') === 'visitees' };
 }
 
-function Card({ p, done, onOpen, eager }) {
+// Boutons « to-do list » et « déjà visité » posés sur la photo, comme sur les cartes du panneau mobile
+// (hors du lien de la carte : un bouton ne peut pas être dans un lien)
+function Flags({ p, done, want, onDone, onWant }) {
+  return (
+    <span className="ex-flags">
+      <button type="button" className={`ex-flag ex-flag--want ${want ? 'is-on' : ''}`} aria-pressed={!!want} data-track="explorer-todo"
+        aria-label={want ? `${p.shortTitle} : retirer de ma to-do list` : `${p.shortTitle} : ajouter à ma to-do list`} title={want ? 'Dans ma to-do list' : 'Ajouter à ma to-do list'}
+        onClick={() => onWant(p.id)}><Icon name="star" size={14} stroke={2} /></button>
+      <button type="button" className={`ex-flag ex-flag--done ${done ? 'is-on' : ''}`} aria-pressed={!!done} data-track="explorer-visite"
+        aria-label={done ? `${p.shortTitle} : déjà visité (retirer)` : `Marquer ${p.shortTitle} comme déjà visité`} title={done ? 'Déjà visité' : 'Marquer comme visité'}
+        onClick={() => onDone(p.id)}><Icon name="check" size={14} stroke={2.8} /></button>
+    </span>
+  );
+}
+
+function Card({ p, done, want, onDone, onWant, onOpen, eager }) {
   const img = p.thumb || p.hero?.src;
   const type = TAG_BY_ID[primaryTagOf(p)];
   const medals = p.records?.length || 0;
@@ -59,7 +74,6 @@ function Card({ p, done, onOpen, eager }) {
       <a className="ex-card" href={`${BASE}lieu/${p.id}/`} data-track="explorer-fiche" onClick={(e) => { if (plainClick(e)) { e.preventDefault(); onOpen(p.id); } }}>
         <span className="ex-card-img skel">
           {img && <SafeImg src={sized(img, 640)} alt="" loading={eager ? 'eager' : 'lazy'} decoding="async" />}
-          {done && <span className="ex-card-done"><Icon name="check" size={13} stroke={3} /> Visité</span>}
         </span>
         <b>{p.shortTitle}</b>
         <small>
@@ -67,11 +81,12 @@ function Card({ p, done, onOpen, eager }) {
           {medals > 0 && <span className="ex-card-medal" aria-label={`${medals} médaille${medals > 1 ? 's' : ''}`}><Icon name="medalSolid" size={13} /> {medals}</span>}
         </small>
       </a>
+      {onDone && <Flags p={p} done={done} want={want} onDone={onDone} onWant={onWant} />}
     </li>
   );
 }
 
-export default function ExplorePage({ visited, onOpen, desktop }) {
+export default function ExplorePage({ visited, wanted = [], onToggleVisited, onToggleWanted, onOpen, desktop }) {
   const init = useMemo(readUrl, []);
   const [q, setQ] = useState(init.q);
   const [type, setType] = useState(init.type);
@@ -202,7 +217,7 @@ export default function ExplorePage({ visited, onOpen, desktop }) {
         {actives && <button type="button" className="ex-reset" onClick={clear}>Effacer les filtres</button>}
       </p>
       {!empty ? (
-        <ul className="ex-grid">{list.map((p, i) => <Card key={p.id} p={p} done={visited.includes(p.id)} onOpen={onOpen} eager={i < 8} />)}</ul>
+        <ul className="ex-grid">{list.map((p, i) => <Card key={p.id} p={p} done={visited.includes(p.id)} want={wanted.includes(p.id)} onDone={onToggleVisited} onWant={onToggleWanted} onOpen={onOpen} eager={i < 8} />)}</ul>
       ) : (
         <div className="ex-empty" ref={emptyLogo}>
           <BrandMark className="ex-empty-logo" />

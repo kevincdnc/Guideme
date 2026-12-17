@@ -192,9 +192,15 @@
     scroll-snap-align: start;
     border-radius: var(--r-md);
   }
-  .rail-wrap .rail .place-card.is-selected {
-    outline: 3px solid var(--y-500, var(--y-500));
-    outline-offset: -3px;
+  /* carte sélectionnée : cadre jaune posé sur toute la carte (au-dessus de la photo), sans animation */
+  .rail-wrap .rail .place-card.is-selected::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 3;
+    border: 3px solid var(--y-500);
+    border-radius: inherit;
+    pointer-events: none;
   }
   .rail-wrap.from-list:not(.is-list) .rail > .place-card {
     animation: railCardIn .42s cubic-bezier(.32,.72,0,1) both;
@@ -758,15 +764,6 @@
     top: 6px;
     right: 6px;
     z-index: 2;
-  }
-  .rail-wrap .rail .place-card.is-selected .pc-thumb::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    z-index: 3;
-    border: 3px solid var(--y-500, var(--y-500));
-    pointer-events: none;
-    border-radius: var(--r-md);
   }
   .rail-wrap .rail .place-card .pc-flag--want.is-on {
     background: var(--y-500) !important;

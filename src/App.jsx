@@ -761,7 +761,7 @@ export default function App() {
               <ProfileMenu onOpen={open} onAccount={(t = 0) => setAccount(t)} />
             </header>
           )}
-          <Suspense fallback={null}><ExplorePage visited={visited} desktop={desktop} onOpen={open} /></Suspense>
+          <Suspense fallback={null}><ExplorePage visited={visited} wanted={wanted} onToggleVisited={toggleVisited} onToggleWanted={toggleWanted} desktop={desktop} onOpen={open} /></Suspense>
         </div>
       )}
       {geoAsk && <Suspense fallback={null}><GeoPrompt denied={geoAsk === 'denied'} onClose={() => setGeoAsk(null)} onAccept={() => mapRef.current?.locate()} onSignIn={() => { setGeoAsk(null); setSignIn(true); }} /></Suspense>}
