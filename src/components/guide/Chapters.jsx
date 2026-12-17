@@ -42,7 +42,7 @@ export function ChapterEntries({ place, anecdotes = [], onGo }) {
   );
 }
 
-// Médailles : petite médaille + niveau en en-tête, titre, puis « En savoir plus » (la description et le détail
+// Médailles : petite médaille + niveau en en-tête, titre, puis une ligne de description terminée par « En savoir plus » (la description et le détail
 // s'ouvrent dans l'histoire, « Ses médailles, en détail »)
 export function Medals({ records, onOpen, className = '' }) {
   if (!records?.length) return null;
@@ -58,7 +58,10 @@ export function Medals({ records, onOpen, className = '' }) {
               <small className="uniq-tag">{r.medal === 'or' || !r.medal ? 'Or' : r.medal === 'argent' ? 'Argent' : 'Bronze'}</small>
             </span>
             <b className="uniq-title">{r.title}</b>
-            <button className="uniq-link" onClick={(e) => { e.stopPropagation(); onOpen(r); }}>En savoir plus<Icon name="chevron" size={12} stroke={2.6} /></button>
+            <p className="uniq-desc">
+              {r.text && <>{r.text} </>}
+              <button className="uniq-link" onClick={(e) => { e.stopPropagation(); onOpen(r); }}>En savoir plus<Icon name="chevron" size={12} stroke={2.6} /></button>
+            </p>
           </li>
         ))}
       </ul>
