@@ -1060,11 +1060,12 @@ details.sources[open] > summary {
     margin-left: auto;
     margin-right: auto;
   }
-  /* deux colonnes aérées : lecture 720 px, colonne de droite 320 px */
+  /* deux colonnes aérées : lecture 720 px au plus, colonne de droite 320 px ;
+     sous ~1 220 px, l'écart se resserre (128 → 48 px) puis la lecture rétrécit, sans rien couper */
   .guide--full .guide-layout {
     padding: 0 var(--sp-24);
-    grid-template-columns: 720px 320px;
-    column-gap: calc(var(--sp-64) * 2);
+    grid-template-columns: minmax(0, 720px) 320px;
+    column-gap: clamp(var(--sp-48), 100% - 720px - 320px, calc(var(--sp-64) * 2));
     justify-content: center;
   }
   /* photos bord à bord, collées sous la barre noire (72 px) ; le filet blanc de 1 px reste entre les photos */
