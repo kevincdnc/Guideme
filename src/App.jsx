@@ -20,7 +20,7 @@ import Brand, { BrandLoader } from './components/Brand.jsx';
 import PlaceCard from './components/PlaceCard.jsx';
 import ProgressFlag from './components/ProgressFlag.jsx';
 import ProfileMenu from './components/ProfileMenu.jsx';
-import FicheCrumbs from './components/FicheCrumbs.jsx';
+import FicheCrumbs, { MobileNav } from './components/FicheCrumbs.jsx';
 import MapPreview from './components/MapPreview.jsx';
 import ZoomChip, { ZoomBadge, createZoomStore } from './components/ZoomControls.jsx';
 import { Welcome, useWelcome, activeFilters, MapFilters, SheetRow, FiltersPage } from './components/MobileUX.jsx';
@@ -732,10 +732,10 @@ export default function App() {
       )}
       {place && <Suspense fallback={<div className="guide-loading" aria-busy="true" />}><Guide key={place.id} place={place} onClose={close} variant="modal" full={desktop} onMap={goMapPlace} onMapRegion={goMapRegion}
         top={desktop ? null : (
-          // Mobile : barre GuideMe en haut de la fiche (logo, Explorer, compte), qui défile avec la page
+          // Mobile : barre GuideMe en haut de la fiche (logo, bouton de navigation, compte), qui défile avec la page
           <header className="topbar topbar--fiche" onClickCapture={logoToMap}>
             <Brand />
-            <a className="bar-btn" data-track="explorer" href={`${BASE}explorer/`} onClick={(e) => { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); openExplorer(); }}><Icon name="search" size={14} stroke={2.4} /> Explorer</a>
+            <MobileNav place={place} onMap={toMap} onExplore={() => openExplorer()} />
             <ProfileMenu onOpen={open} onAccount={(t = 0) => setAccount(t)} />
           </header>
         )} /></Suspense>}

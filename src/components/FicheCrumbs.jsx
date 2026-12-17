@@ -3,7 +3,7 @@
 // puis la liste (pays : ses pépites ; grand pays : les plus proches du lieu, hors du pays), et en bas
 // « Voir sur la carte » (action principale), la page du territoire et l'Explorer.
 // Un clic sur un territoire ouvre sa page pays (pays/<id>/).
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { PLACES, grandPaysOf, regionOf } from '../data/placesLight.js';
 import { nearbyPlaces } from '../data/links.js';
 import { sized } from '../lib/img.js';
@@ -95,5 +95,46 @@ export default function FicheCrumbs({ place, visited, onMap, onMapRegion, onOpen
       ))}</>}
       {sep}<span aria-current="page">{place.shortTitle}</span>
     </nav>
+  );
+}
+
+// Mobile : un seul bouton dans la barre (drapeau et nom du pays) qui déplie, sous la barre, le fil d'Ariane
+// (Carte › grand pays › pays › lieu) et l'accès à l'Explorer. Se referme au toucher ailleurs ou avec Échap.
+export function MobileNav({ place, onMap, onExplore }) {
+  const [open, setOpen] = useState(false);
+  const wrap = useRef(null);
+  const region = regionOf(place.id);
+  const gp = grandPaysOf(region);
+  useEffect(() => {
+    if (!open) return undefined;
+    const out = (e) => { if (!wrap.current?.contains(e.target)) setOpen(false); };
+    const esc = (e) => { if (e.key === 'Escape') setOpen(false); };
+    document.addEventListener('pointerdown', out);
+    document.addEventListener('keydown', esc);
+    return () => { document.removeEventListener('pointerdown', out); document.removeEventListener('keydown', esc); };
+  }, [open]);
+  const sep = <span className="crumb-sep" aria-hidden="true">/</span>;
+  const terr = (r) => <a href={`${BASE}pays/${r.id}/`}><span className="crumb-flag"><TerritoryFlag region={r} /></span>{r.label}</a>;
+  return (
+    <div className="mnav" ref={wrap}>
+      <button type="button" className={`bar-btn mnav-btn ${open ? 'is-on' : ''}`} aria-expanded={open} aria-controls="mnav-panel" data-track="fiche-navigation" onClick={() => setOpen(!open)}>
+        {region && <span className="crumb-flag"><TerritoryFlag region={region} /></span>}
+        <span className="mnav-label">{region ? region.label : 'Naviguer'}</span>
+        <Icon name="chevron" size={13} stroke={2.4} dir={open ? 'up' : 'down'} />
+      </button>
+      {open && (
+        <div className="mnav-panel" id="mnav-panel">
+          <nav className="crumbs mnav-crumbs" aria-label="Fil d'Ariane">
+            <a href={BASE} onClick={(e) => { if (plainClick(e)) { e.preventDefault(); setOpen(false); onMap(); } }}><Icon name="map" size={14} /> Carte</a>
+            {gp && <>{sep}{terr(gp)}</>}
+            {region && <>{sep}{terr(region)}</>}
+            {sep}<span aria-current="page">{place.shortTitle}</span>
+          </nav>
+          <a className="mnav-explore" data-track="explorer" href={`${BASE}explorer/`} onClick={(e) => { if (plainClick(e)) { e.preventDefault(); setOpen(false); onExplore(); } }}>
+            <Icon name="search" size={16} stroke={2.4} /> Explorer les pépites
+          </a>
+        </div>
+      )}
+    </div>
   );
 }

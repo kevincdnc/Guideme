@@ -322,8 +322,6 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
           ) : (
             <div className="hero-empty"><Icon name={place.icon || 'pin'} size={56} stroke={1.6} /></div>
           )}
-          {/* Mobile : retour à la carte, centrée sur le lieu (bouton noir en bas à gauche de la photo) */}
-          {onMap && <button className="hero-map-btn mobile-only" onClick={() => onMap(place.id)}><Icon name="map" size={16} /> Voir sur la carte</button>}
           {allImages.length > 1 && <>
             {/* navigation discrète en bas à droite (visible au survol) : précédent, compteur, suivant */}
             <div className="hero-pager">
@@ -353,6 +351,8 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
                 <span className="pop pop--btn" role="tooltip" aria-hidden="true"><b>Partager</b></span>
               </button>
             </div>
+            {/* Mobile : retour à la carte, centrée sur le lieu (lien discret, aligné à droite des boutons) */}
+            {onMap && <button className="map-link mobile-only" data-track="fiche-carte" onClick={() => onMap(place.id)} aria-label="Voir sur la carte"><Icon name="map" size={18} /><span className="map-link-txt">Carte</span></button>}
           </div>
           <IdStrip place={place} />
           <h1>{place.title}</h1>
