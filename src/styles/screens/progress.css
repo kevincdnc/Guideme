@@ -1416,8 +1416,7 @@
 
 /* ── .som-* ── */
 /* Liste sans filtre (ordinateur et mobile) : sommaire discret par pays, une seule ligne :
-   grand pays à gauche (Cornouaille, Léon), pays, nombre et drapeau à droite.
-   Grand pays et pays : même taille, même graisse, même couleur ; seul le nombre est plus clair */
+   drapeau, pays et nombre à gauche, filet, grand pays (Cornouaille, Léon) au bout, plus clair */
 .som-h {
   display: flex;
   align-items: center;
@@ -1432,6 +1431,7 @@
 }
 .som-h b {
   font-weight: inherit;
+  color: var(--g-400);
 }
 .som-h .som-sp {
   flex: 1;
@@ -1440,18 +1440,19 @@
   background: var(--line);
 }
 .som-h small {
-  font-weight: var(--fw-medium);
+  font-weight: inherit;
   font-size: inherit;
-  color: var(--g-400);
+  color: var(--g-500);
 }
 .som-h small::before {
   content: '·';
   margin-right: var(--sp-6);
 }
 .som-h .som-flag {
-  width: 20px !important;
-  height: 14px !important;
-  margin-left: var(--sp-2);
+  width: 22px !important;
+  height: auto !important;
+  aspect-ratio: 10 / 7;
+  margin-right: var(--sp-2);
   border-radius: var(--r-xs);
   object-fit: cover;
   opacity: .9;

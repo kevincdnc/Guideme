@@ -44,14 +44,14 @@ function sommaireList(list, card) {
     if (!items.length) continue;
     out.push(
       <div className="som-h" key={`h-${r.id}`}>
-        <b>{g.label}</b><span className="som-sp" /><span>{r.label}</span><small>{items.length}</small><TerritoryFlag region={r} className="som-flag" />
+        <TerritoryFlag region={r} className="som-flag" /><span>{r.label}</span><small>{items.length}</small><span className="som-sp" /><b>{g.label}</b>
       </div>,
       ...items.map((p) => card(p, k++)),
     );
   }
   const seen = new Set(SOMMAIRE.flatMap((g) => g.ids));
   const rest = list.filter((p) => !seen.has(p.id));
-  if (rest.length) out.push(<div className="som-h" key="h-autres"><b>Autres pépites</b><span className="som-sp" /><small>{rest.length}</small></div>, ...rest.map((p) => card(p, k++)));
+  if (rest.length) out.push(<div className="som-h" key="h-autres"><span>Autres pépites</span><small>{rest.length}</small><span className="som-sp" /></div>, ...rest.map((p) => card(p, k++)));
   return out;
 }
 
