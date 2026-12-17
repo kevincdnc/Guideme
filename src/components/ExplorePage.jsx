@@ -13,6 +13,7 @@ import SafeImg from './SafeImg.jsx';
 import { TerritoryFlag } from './Territory.jsx';
 import { BrandMark, spinLogo } from './Brand.jsx';
 import { Logo, PROT_GROUPS, protKeysOf } from './Protections.jsx';
+import ExSelect from './ExSelect.jsx';
 
 const BASE = import.meta.env.BASE_URL;
 const rankOf = (id) => { const i = RANK.indexOf(id); return i < 0 ? 999 : i; };
@@ -25,6 +26,20 @@ const TYPES = TAGS.map((t) => ({ ...t, n: ALL.filter((p) => p.tags?.includes(t.i
 const allOf = (r) => { const z = ZONE_SUBJECT[r.id] || r.label; return z.startsWith('La ') ? `Toute la ${z.slice(3)}` : `Tout ${z.replace(/^Le /, 'le ')}`; };
 // Labels (Grand Site de France, monument historique, Natura 2000…) : ceux portés par au moins une pépite
 const LABELS = PROT_GROUPS.map((g) => ({ ...g, n: ALL.filter((p) => protKeysOf(p).includes(g.key)).length })).filter((g) => g.n);
+const FINISTERE = <img src={`${BASE}territoires/finistere.svg`} alt="" />;
+const flag = (r) => <span className="crumb-flag"><TerritoryFlag region={r} /></span>;
+// choix des menus : Finistère, puis chaque grand pays (Léon, Cornouaille) et ses pays, avec drapeau et nombre
+const TERR_OPTIONS = [
+  { value: '', text: 'Tout le Finistère', icon: <span className="crumb-flag">{FINISTERE}</span>, n: ALL.length },
+  ...GRANDS_PAYS.flatMap((g) => [
+    { value: g.id, text: allOf(g), icon: flag(g), n: inTerr(g).length, group: g.label },
+    ...g.pays.filter((r) => inTerr(r).length).map((r) => ({ value: r.id, text: r.label, icon: flag(r), n: inTerr(r).length, sub: true })),
+  ]),
+];
+const LABEL_OPTIONS = [
+  { value: '', text: 'Tous les labels', icon: <Icon name="medal" size={16} /> },
+  ...LABELS.map((g) => ({ value: g.key, text: g.label, icon: <span className="tag-prot-logo"><Logo type={g.key} /></span>, n: g.n })),
+];
 const plainClick = (e) => !(e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1);
 
 function readUrl() {
@@ -46,7 +61,7 @@ function Card({ p, done, onOpen, eager }) {
         <b>{p.shortTitle}</b>
         <small>
           {p.commune.split(' · ')[0]}{type && ` · ${type.label}`}
-          {medals > 0 && <span className="ex-card-medal" aria-label={`${medals} distinction${medals > 1 ? 's' : ''}`}><Icon name="medalSolid" size={13} /> {medals}</span>}
+          {medals > 0 && <span className="ex-card-medal" aria-label={`${medals} médaille${medals > 1 ? 's' : ''}`}><Icon name="medalSolid" size={13} /> {medals}</span>}
         </small>
       </a>
     </li>
@@ -123,28 +138,13 @@ export default function ExplorePage({ visited, onOpen, desktop }) {
           })}
         </div>
         <div className="ex-row2">
-          <label className={`tag ex-sel ${terr ? 'is-on' : ''}`}>
-            <span className="crumb-flag">{terr ? <TerritoryFlag region={terr} /> : <img src={`${BASE}territoires/finistere.svg`} alt="" />}</span>
-            <select value={terr?.id || ''} onChange={(e) => setTerr(terrOf(e.target.value))} aria-label="Territoire" data-track="explorer-territoire">
-              <option value="">Tout le Finistère</option>
-              {GRANDS_PAYS.map((g) => (
-                <optgroup key={g.id} label={g.label}>
-                  <option value={g.id}>{allOf(g)} ({inTerr(g).length})</option>
-                  {g.pays.filter((r) => inTerr(r).length).map((r) => <option key={r.id} value={r.id}>{r.label} ({inTerr(r).length})</option>)}
-                </optgroup>
-              ))}
-            </select>
-            <Icon name="chevron" size={13} stroke={2.4} dir="down" />
-          </label>
-          <label className={`tag ex-sel ${label ? 'is-on' : ''}`}>
-            {label ? <span className="tag-prot-logo"><Logo type={label} /></span> : <Icon name="medal" size={15} />}
-            <select value={label || ''} onChange={(e) => setLabel(e.target.value || null)} aria-label="Labels" data-track="explorer-labels">
-              <option value="">Tous les labels</option>
-              {LABELS.map((g) => <option key={g.key} value={g.key}>{g.label} ({g.n})</option>)}
-            </select>
-            <Icon name="chevron" size={13} stroke={2.4} dir="down" />
-          </label>
-          <button type="button" className={`tag ex-sel ${medal ? 'is-on' : ''}`} aria-pressed={medal} data-track="explorer-distinctions" onClick={() => setMedal(!medal)}><Icon name="medalSolid" size={15} /> Avec distinction</button>
+          <ExSelect label="Territoire" track="explorer-territoire" on={!!terr} value={terr?.id || ''} onChange={(v) => setTerr(terrOf(v))}
+            icon={<span className="crumb-flag">{terr ? <TerritoryFlag region={terr} /> : FINISTERE}</span>}
+            text={terr ? terr.label : 'Tout le Finistère'} options={TERR_OPTIONS} />
+          <ExSelect label="Labels" track="explorer-labels" on={!!label} value={label || ''} onChange={(v) => setLabel(v || null)}
+            icon={label ? <span className="tag-prot-logo"><Logo type={label} /></span> : <Icon name="medal" size={15} />}
+            text={label ? LABELS.find((g) => g.key === label)?.label : 'Tous les labels'} options={LABEL_OPTIONS} />
+          <button type="button" className={`tag ex-sel ${medal ? 'is-on' : ''}`} aria-pressed={medal} data-track="explorer-distinctions" onClick={() => setMedal(!medal)}><Icon name="medalSolid" size={15} /> Médaillées</button>
           {visited.length > 0 && <button type="button" className={`tag ex-sel ${hide ? 'is-on' : ''}`} aria-pressed={hide} data-track="explorer-masquer-visitees" onClick={() => setHide(!hide)}><Icon name="check" size={14} stroke={2.6} /> Masquer mes visitées</button>}
         </div>
       </div>

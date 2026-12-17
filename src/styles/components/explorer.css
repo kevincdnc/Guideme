@@ -125,20 +125,134 @@
   height: 100%;
   border-radius: var(--r-2xs);
 }
-/* territoire : vrai menu déroulant du système (accessible, natif sur mobile), habillé en tag */
-.ex-sel select {
-  appearance: none;
-  border: 0;
-  outline: 0;
-  background: none;
-  font: inherit;
-  color: inherit;
-  cursor: pointer;
-  field-sizing: content; /* le menu prend la largeur du choix affiché (navigateurs récents) */
-}
-.ex-sel:has(select:focus-visible) {
+.ex-sel:focus-visible {
   outline: 2px solid var(--g-900);
   outline-offset: 2px;
+}
+/* menus territoire et labels (ExSelect.jsx) : carte sombre du fil d'Ariane, un logo par choix */
+.ex-dd {
+  position: relative;
+  flex: none;
+}
+.ex-dd-veil {
+  display: none;
+}
+.ex-dd-pop {
+  position: absolute;
+  z-index: 30;
+  top: 100%;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-8);
+  width: 320px;
+  margin-top: var(--sp-8);
+  padding: var(--sp-12);
+  border: 1px solid var(--white-a8);
+  border-radius: var(--r-lg);
+  background: var(--g-900);
+  color: var(--on-dark);
+  box-shadow: var(--shadow-lg);
+  animation: fade .15s ease;
+}
+.ex-dd-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--sp-4) var(--sp-8) 0;
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-semibold);
+  letter-spacing: var(--ls-wide);
+  text-transform: uppercase;
+  color: var(--white-a60);
+}
+.ex-dd-x {
+  display: none;
+  padding: var(--sp-4);
+  border: 0;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+}
+.ex-dd-pop ul {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  max-height: 420px;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  list-style: none;
+  scrollbar-width: thin;
+}
+.ex-dd-group {
+  margin-top: var(--sp-8);
+  padding: var(--sp-8) var(--sp-8) var(--sp-4);
+  border-top: 1px solid var(--white-a8);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-semibold);
+  letter-spacing: var(--ls-wide);
+  text-transform: uppercase;
+  color: var(--white-a60);
+}
+.ex-dd-opt {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-12);
+  min-height: 40px;
+  padding: var(--sp-6) var(--sp-8);
+  border-radius: var(--r-sm);
+  font-size: var(--fs-base);
+  font-weight: var(--fw-semibold);
+  cursor: pointer;
+  outline: 0;
+}
+.ex-dd-opt.is-sub {
+  font-weight: var(--fw-regular);
+}
+.ex-dd-opt:focus-visible {
+  background: var(--white-a8);
+}
+@media (hover: hover) {
+  .ex-dd-opt:hover {
+    background: var(--white-a8);
+  }
+}
+.ex-dd-opt[aria-selected="true"] {
+  background: var(--white-a15);
+}
+.ex-dd-ico {
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  width: 24px;
+  height: 16px;
+}
+.ex-dd-ico .crumb-flag {
+  display: inline-flex;
+  height: 16px;
+}
+.ex-dd-ico .crumb-flag img {
+  width: auto;
+  height: 100%;
+  border-radius: var(--r-2xs);
+}
+.ex-dd-txt {
+  flex: 1;
+  min-width: 0;
+}
+.ex-dd-opt small {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-regular);
+  color: var(--white-a60);
+}
+.ex-dd-opt svg {
+  flex: none;
+  color: var(--green-400);
+}
+.ex-dd-ico svg {
+  color: inherit;
 }
 .ex-count {
   display: flex;
@@ -299,6 +413,36 @@
   }
   .ex-search input {
     font-size: var(--fs-lg);
+  }
+  .ex-dd-veil {
+    position: fixed;
+    inset: 0;
+    z-index: 30;
+    display: block;
+    background: var(--ink-a40);
+    animation: fade .15s ease;
+  }
+  .ex-dd-pop {
+    position: fixed;
+    z-index: 31;
+    top: auto;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: auto;
+    max-height: 75vh;
+    margin: 0;
+    padding: var(--sp-16) var(--sp-16) calc(var(--sp-16) + env(safe-area-inset-bottom));
+    border-radius: var(--r-lg) var(--r-lg) 0 0;
+  }
+  .ex-dd-pop ul {
+    max-height: none;
+  }
+  .ex-dd-x {
+    display: inline-flex;
+  }
+  .ex-dd-opt {
+    min-height: 48px;
   }
   .ex-chips,
   .ex-row2 {
