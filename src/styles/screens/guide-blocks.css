@@ -2248,6 +2248,33 @@
     height: 1px;
   }
 }
+/* Ordinateur, fenêtre étroite (≈ 900-1 080 px) : quand la colonne de lecture passe sous 640 px,
+   anecdotes et légendes s'empilent comme sur mobile (titres et textes lisibles en entier) */
+@media (min-width: 900px) {
+  .guide--full .guide-main {
+    container-type: inline-size;
+  }
+}
+@container (max-width: 639px) {
+  .chap-entries {
+    gap: var(--sp-24);
+  }
+  .chap-entries--duo {
+    grid-template-columns: 1fr;
+  }
+  .chap-sep {
+    height: 1px;
+  }
+}
+/* même cas : les chiffres clés se resserrent pour que « 7 nœuds » ne touche pas son voisin */
+@container (max-width: 639px) {
+  .guide .section .keyfigs .keyfig {
+    padding: var(--sp-16) var(--sp-12) !important;
+  }
+  .guide .section .keyfigs .keyfig dt {
+    font-size: var(--fs-2xl) !important;
+  }
+}
 
 /* ── .story ── */
 /* L'histoire : un récit continu, intertitres sans séparateurs */

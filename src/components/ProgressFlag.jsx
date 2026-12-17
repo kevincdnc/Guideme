@@ -261,7 +261,7 @@ export default function ProgressFlag({ region = null, visited, onAccount, onSign
           </div>
           {!mobile && <button className="progress-account progress-stats" onClick={() => { setOpen(false); if (guest && onSignIn) onSignIn(); else onAccount?.(0); }}>Voir toutes mes stats <Icon name="chevron" size={14} /></button>}
           {!mobile && <button className="progress-toggle" onClick={() => { setOpen(false); onExplore?.(); }} aria-haspopup="dialog">
-            Afficher toutes les pépites
+            Explorer toutes les pépites
             <Icon name="chevron" size={15} />
           </button>}
         </div>
