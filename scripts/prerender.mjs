@@ -233,6 +233,9 @@ export default function prerender({ base, site }) {
         .replace(/fill="#909194"/g, 'fill="currentColor" fill-opacity="0.55"')
         .replace(/fill="#05070D"/g, 'style="fill:var(--logo-bg, #111)"')
         .replace(/stroke="#05070D"/g, 'style="stroke:var(--logo-bg, #111)"');
+      // deux logos sur la page (barre ordinateur, barre mobile) : identifiants propres à chacun, sinon les dégradés
+      // du logo visible pointent vers ceux du logo masqué et ne s'affichent pas (faisceau du phare absent)
+      const logo = (k) => LOGO.replace(/id="([^"]+)"/g, `id="$1-${k}"`).replace(/#([A-Za-z][\w-]*)\)/g, `#$1-${k})`).replace(/href="#([^"]+)"/g, `href="#$1-${k}"`);
       const flagImg = (r, cls = '') => {
         const parent = grandPaysOf(r);
         const src = r.flag ? `${base}territoires/${r.id}.svg` : parent?.flag ? `${base}territoires/${parent.id}.svg` : `${base}territoires/finistere.svg`;
@@ -248,8 +251,8 @@ export default function prerender({ base, site }) {
       };
       // photo de profil par défaut, toujours affichée (incite à créer un compte) : mène à l'app
       const PFP = `<div class="profile"><a class="profile-btn" href="${base}" aria-label="Me connecter"><svg class="avatar-ph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="7.6" r="3.4"/><path d="M5.5 19.5c1.2-3.3 3.6-5 6.5-5s5.3 1.7 6.5 5"/></svg></a></div>`;
-      const paysBar = (r, parent) => `<header class="brand-bar fiche-bar pays-bar"><a class="brand" href="${base}" aria-label="GuideMe.bzh, accueil"><span class="brand-svg">${LOGO}</span></a><div class="crumbs-slot">${paysCrumbs(r, parent)}</div><a class="bar-btn" href="${base}">${MAP_ICO} Carte</a>${PFP}</header>
-  <header class="topbar topbar--fiche pays-topbar"><a class="brand" href="${base}" aria-label="GuideMe.bzh, accueil"><span class="brand-svg">${LOGO}</span></a><a class="bar-btn" href="${base}">${MAP_ICO.replace(/17/g, '14')} Carte</a>${PFP}</header>`;
+      const paysBar = (r, parent) => `<header class="brand-bar fiche-bar pays-bar"><a class="brand" href="${base}" aria-label="GuideMe.bzh, accueil"><span class="brand-svg">${logo('d')}</span></a><div class="crumbs-slot">${paysCrumbs(r, parent)}</div><a class="bar-btn" href="${base}">${MAP_ICO} Carte</a>${PFP}</header>
+  <header class="topbar topbar--fiche pays-topbar"><a class="brand" href="${base}" aria-label="GuideMe.bzh, accueil"><span class="brand-svg">${logo('m')}</span></a><a class="bar-btn" href="${base}">${MAP_ICO.replace(/17/g, '14')} Carte</a>${PFP}</header>`;
       const card = (p) => `<li class="pays-card"><a class="pays-card-img" href="${base}lieu/${p.id}/" tabindex="-1" aria-hidden="true">${p.hero ? imgTag(p.hero.src, p.hero.alt) : ''}</a><h2><a href="${base}lieu/${p.id}/">${esc(p.shortTitle)}</a></h2><p class="pays-card-meta">${esc(p.commune.split(' · ')[0])}${typeOf(p) ? ` · ${esc(typeOf(p).label)}` : ''}</p><p class="pays-card-txt">${esc(p.teaser)}</p><a class="pays-card-more" href="${base}lieu/${p.id}/">Voir la fiche <span aria-hidden="true">›</span><span class="sr-only"> ${esc(p.shortTitle)}</span></a></li>`;
       let hubs = 0;
       const hub = (r, list, parent) => {

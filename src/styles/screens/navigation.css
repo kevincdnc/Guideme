@@ -893,7 +893,10 @@
     right: auto;
     z-index: 1;
     margin: 0;
-    padding-top: calc(var(--sp-6) + var(--safe-top));
+    /* hauteur fixe de 62 px : contenu centré verticalement, la zone de l'encoche s'ajoute au-dessus */
+    height: calc(62px + var(--safe-top)) !important;
+    padding-top: var(--safe-top);
+    padding-bottom: 0;
     padding-right: calc(var(--sp-6) + var(--sp-4));
     border: 0;
     border-radius: 0;
