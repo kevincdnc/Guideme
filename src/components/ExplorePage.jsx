@@ -39,7 +39,7 @@ function Card({ p, done, onOpen, eager }) {
   return (
     <li>
       <a className="ex-card" href={`${BASE}lieu/${p.id}/`} data-track="explorer-fiche" onClick={(e) => { if (plainClick(e)) { e.preventDefault(); onOpen(p.id); } }}>
-        <span className="ex-card-img">
+        <span className="ex-card-img skel">
           {img && <SafeImg src={sized(img, 640)} alt="" loading={eager ? 'eager' : 'lazy'} decoding="async" />}
           {done && <span className="ex-card-done"><Icon name="check" size={13} stroke={3} /> Visité</span>}
         </span>

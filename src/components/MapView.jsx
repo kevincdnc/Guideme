@@ -8,6 +8,8 @@ import FINISTERE_MASK from '../data/finistere.json';
 import FINISTERE_ZONE from '../data/finistere-zone.json';
 import { EMBLEMES, ZONE_FILL_MOBILE, EMBLEME_OPACITY, EMBLEME_SCALE, GRAND_FILL, TERRITOIRES, zonesPromise, loadZones, labelPoint, FILTER_TYPE, pinType, patternImage, drawWavesBD, homeZoom, homePadding, drawTrees, NO_HOVER, MAX_BOUNDS, mapStyle, prefetchTiles } from './map/theme.js';
 import { PIN_STATES, drawPin, VOILE_PROGRESS, XS_PX, drawDot, pinOffsets } from './map/pins.js';
+// Survol réel : sur écran tactile, « :hover » reste collé au dernier repère touché (il restait allumé, sélectionné)
+const hovered = (el) => !NO_HOVER && el.matches(':hover');
 import { markerEl, clonePopCss } from './map/popover.js';
 
 // Mobile : repères S (avec pictogramme) à partir de 280 % de la vue par défaut, noms des lieux à partir de 600 %
@@ -316,11 +318,13 @@ const MapView = forwardRef(function MapView({ onZoomChange, places, selectedId, 
     let cur = null;
     const set = (id) => {
       if (id === cur) return;
-      if (cur) { const el = markers.current[cur]?.getElement(); el?.classList.remove('is-hinted'); if (el && !el.matches(':hover') && !el.classList.contains('is-selected') && !el.classList.contains('is-pop')) view.current.release?.(cur); }
+      if (cur) { const el = markers.current[cur]?.getElement(); el?.classList.remove('is-hinted'); if (el && !hovered(el) && !el.classList.contains('is-selected') && !el.classList.contains('is-pop')) view.current.release?.(cur); }
       cur = id;
       if (id) view.current.ensure?.(id)?.getElement().classList.add('is-hinted');
     };
-    const over = (e) => set(e.target.closest?.('.place-card[data-id]')?.dataset.id || null);
+    // souris seulement : au doigt (iPhone), ce « survol » modifiait la carte au premier toucher et Safari
+    // gardait ce tap pour le survol (il fallait toucher deux fois une carte de lieu ou son bouton)
+    const over = (e) => { if (e.pointerType === 'mouse') set(e.target.closest?.('.place-card[data-id]')?.dataset.id || null); };
     document.addEventListener('pointerover', over);
     return () => document.removeEventListener('pointerover', over);
   }, []);
@@ -514,7 +518,7 @@ const MapView = forwardRef(function MapView({ onZoomChange, places, selectedId, 
 
     // Repère « élément de page » créé à la demande (survol, sélection, mise en avant depuis la liste)
     const byId = Object.fromEntries(places.map((p) => [p.id, p]));
-    const keep = (el) => el.matches(':hover') || ['is-pop', 'is-selected', 'is-hinted'].some((c) => el.classList.contains(c));
+    const keep = (el) => hovered(el) || ['is-pop', 'is-selected', 'is-hinted'].some((c) => el.classList.contains(c));
     view.current.ensure = (id) => {
       if (markers.current[id] || !byId[id]) return markers.current[id];
       const p = byId[id];
@@ -747,7 +751,7 @@ const MapView = forwardRef(function MapView({ onZoomChange, places, selectedId, 
       mk.getElement().classList.toggle('is-selected', id === selectedId);
       mk.getElement().classList.remove('is-pop');
       // ancien lieu sélectionné, plus survolé : il redevient un simple pin de la carte
-      if (id !== selectedId) setTimeout(() => { const el = mk.getElement(); if (markers.current[id] === mk && !el.matches(':hover') && !el.classList.contains('is-hinted') && !el.classList.contains('is-pop')) view.current.release?.(id); }, 50);
+      if (id !== selectedId) setTimeout(() => { const el = mk.getElement(); if (markers.current[id] === mk && !hovered(el) && !el.classList.contains('is-hinted') && !el.classList.contains('is-pop')) view.current.release?.(id); }, 50);
     });
     // Sélection (clic sur une mini-carte ou un repère) : l'info-bulle s'ouvre, une fois la carte arrivée
     const el = selectedId && markers.current[selectedId]?.getElement();

@@ -11,5 +11,6 @@ export default function SafeImg({ src, alt, className, ...rest }) {
       </span>
     );
   }
-  return <img src={src} alt={alt} className={className} onError={() => setFailed(true)} {...rest} />;
+  // data-ok une fois l'image arrivée : le squelette de chargement (.skel) s'arrête et la photo apparaît en fondu
+  return <img src={src} alt={alt} className={className} onError={() => setFailed(true)} onLoad={(e) => { e.currentTarget.dataset.ok = '1'; }} {...rest} />;
 }

@@ -27,7 +27,7 @@ function Row({ p, km, current, visited, onOpen }) {
     <li>
       <a href={`${BASE}lieu/${p.id}/`} className={`crumb-row ${current ? 'is-current' : ''}`} aria-current={current ? 'page' : undefined}
         onClick={(e) => { if (!plainClick(e)) return; e.preventDefault(); if (!current) onOpen(p.id); }}>
-        <span className="crumb-row-img">{img && <SafeImg src={sized(img, 120)} alt="" loading="lazy" decoding="async" />}</span>
+        <span className="crumb-row-img skel">{img && <SafeImg src={sized(img, 120)} alt="" loading="lazy" decoding="async" />}</span>
         <span className="crumb-row-txt"><b>{p.shortTitle}</b><small>{km != null ? `à ${Math.max(1, Math.round(km))} km · ` : ''}{commune(p)}</small></span>
         {visited && <span className="crumb-row-done" role="img" aria-label="Visité"><Icon name="check" size={12} stroke={3} /></span>}
       </a>

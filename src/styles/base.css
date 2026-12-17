@@ -253,3 +253,35 @@ h4 {
   white-space: nowrap;
   border: 0;
 }
+
+/* Squelette de chargement des photos (vignettes de lieu, Explorer, menus) : un reflet clair balaie le fond gris
+   tant que la photo n'est pas arrivée (transform seul : animé par la carte graphique), puis la photo apparaît en fondu */
+@keyframes skelSweep { to { transform: translateX(100%); } }
+.skel {
+  position: relative;
+  overflow: hidden;
+}
+.skel::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  transform: translateX(-100%);
+  background: linear-gradient(90deg, transparent, var(--white-a60), transparent);
+  animation: skelSweep 1.3s ease-in-out infinite;
+}
+.skel:has(> img[data-ok], > .img-fallback, > .pc-thumb-empty)::before {
+  content: none;
+}
+.skel > img {
+  position: relative;
+  opacity: 0;
+  transition: opacity .25s ease;
+}
+.skel > img[data-ok] {
+  opacity: 1;
+}
+@media (prefers-reduced-motion: reduce) {
+  .skel::before {
+    animation: none;
+  }
+}

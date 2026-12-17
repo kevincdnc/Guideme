@@ -48,7 +48,7 @@ const PlaceCard = memo(function PlaceCard({ place, selected, onOpen, onSelect, v
       onKeyDown={(e) => e.target === e.currentTarget && (e.key === 'Enter' || e.key === ' ') && (e.preventDefault(), activate())}
       aria-label={soon ? `${place.shortTitle}, bientôt disponible` : selected ? `Ouvrir le guide : ${place.shortTitle}` : `Voir ${place.shortTitle} sur la carte`}
     >
-      <div className="pc-thumb">
+      <div className="pc-thumb skel">
         {place.thumb || place.hero ? <SafeImg src={sized(place.thumb || place.hero.src, big ? 640 : 240)} alt="" width="240" height="240" loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : undefined} decoding="async" /> : <span className="pc-thumb-empty"><Icon name={place.icon || 'pin'} size={22} /></span>}
       </div>
       <div className="pc-body">
