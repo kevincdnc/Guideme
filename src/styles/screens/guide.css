@@ -1106,10 +1106,10 @@ details.sources[open] > summary {
   flex: 1;
   min-width: 0;
 }
-/* le texte du fil d'Ariane posé sur la même ligne de base que « GuideMe » (le phare remonte le centre du logo) */
+/* le texte du fil d'Ariane descendu de 2 px : plus près de la ligne de « GuideMe », sans s'écarter du texte des boutons de droite */
 .fiche-bar .crumbs {
   position: relative;
-  top: 3px;
+  top: 2px;
 }
 /* Fil d'Ariane de la fiche (ordinateur) : Carte › lieu, petit tag (fond léger, sans contour) dans la barre
    GuideMe, juste à côté du logo, le texte calé sur la ligne du texte du logo ; la page d'où l'on vient est en retrait */
