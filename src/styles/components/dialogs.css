@@ -320,6 +320,14 @@
   backdrop-filter: blur(var(--sp-4));
   -webkit-backdrop-filter: blur(var(--sp-4));
 }
+/* ordinateur : fond encore plus couvrant (grand écran, beaucoup de choses derrière) */
+@media (min-width: 900px) {
+  .geo-scrim {
+    background: color-mix(in srgb, var(--g-900) 90%, transparent);
+    backdrop-filter: blur(var(--sp-8));
+    -webkit-backdrop-filter: blur(var(--sp-8));
+  }
+}
 .geo-box {
   position: relative;
   overflow: hidden;

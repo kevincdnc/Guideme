@@ -1138,6 +1138,7 @@ details.sources[open] > summary {
 }
 /* séparateur « / » discret entre les étapes du fil d'Ariane */
 .crumb-sep {
+  margin: 0 var(--sp-4); /* 10 px de chaque côté du « / » avec l'écart du fil */
   opacity: .35;
   font-weight: var(--fw-regular);
 }

@@ -1,3 +1,4 @@
+import { createPortal } from 'react-dom';
 import { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import Icon from './Icon.jsx';
 import useHoverOpen from '../hooks/useHoverOpen.js';
@@ -48,7 +49,8 @@ export default function ProfileMenu({ onOpen, onAccount }) {
         {/* pas connecté : silhouette (le clic ouvre la connexion) ; connecté : photo ou initiales, et le menu */}
         {guest ? <AvatarPlaceholder /> : avatar || (initials ? <span className="profile-initials">{initials}</span> : <AvatarPlaceholder />)}
       </button>
-      {signIn && <Suspense fallback={null}><Auth onClose={() => setSignIn(false)} onGuest={() => { setSignIn(false); setOpen(true); }} /></Suspense>}
+      {/* pop-up rendue à la racine de la page : dans la barre (déplacée par un transform sur la fiche), elle n'était pas centrée */}
+      {signIn && createPortal(<Suspense fallback={null}><Auth onClose={() => setSignIn(false)} onGuest={() => { setSignIn(false); setOpen(true); }} /></Suspense>, document.body)}
       {open && (
         <div className="profile-menu">
           <button className="profile-id" onClick={() => { setOpen(false); onAccount(); }}>

@@ -1,6 +1,6 @@
 // Fil d'Ariane de la fiche (ordinateur) : Carte › grand pays › pays › lieu, chaque territoire avec son mini-drapeau.
 // Au survol du pays : la liste de ses spots. Au survol du grand pays : les lieux les plus proches hors du pays,
-// et l'accès à l'Explorer. Un clic sur un territoire montre ses spots sur la carte (pas encore de page dédiée).
+// et l'accès à l'Explorer. Un clic sur un territoire ouvre sa page pays (pays/<id>/).
 import { useMemo } from 'react';
 import { PLACES, TAGS, grandPaysOf, primaryTagOf, regionOf } from '../data/placesLight.js';
 import { nearbyPlaces } from '../data/links.js';
@@ -36,7 +36,7 @@ export default function FicheCrumbs({ place, visited, onMap, onMapRegion, onOpen
       <a href={BASE} onClick={(e) => { if (plainClick(e)) { e.preventDefault(); onMap(); } }}><Icon name="map" size={14} /> Carte</a>
       {gp && <>{sep}
         <span className="crumb-terr" ref={exploreRef}>
-          <button type="button" className="crumb-terr-btn" onClick={() => onMapRegion(gp)} aria-haspopup="true"><span className="crumb-flag"><TerritoryFlag region={gp} /></span>{gp.label}</button>
+          <a className="crumb-terr-btn" href={`${BASE}pays/${gp.id}/`} aria-haspopup="true"><span className="crumb-flag"><TerritoryFlag region={gp} /></span>{gp.label}</a>
           <span className="crumb-pop" role="menu">
             <span className="crumb-pop-head"><b>{gp.label}</b><small>Les lieux les plus proches</small></span>
             <ul>{around.map(({ place: p, km }) => <Row key={p.id} p={p} km={km} visited={visited.includes(p.id)} onOpen={onOpen} />)}</ul>
@@ -46,7 +46,7 @@ export default function FicheCrumbs({ place, visited, onMap, onMapRegion, onOpen
       </>}
       {region && <>{sep}
         <span className="crumb-terr">
-          <button type="button" className="crumb-terr-btn" onClick={() => onMapRegion(region)} aria-haspopup="true"><span className="crumb-flag"><TerritoryFlag region={region} /></span>{region.label}</button>
+          <a className="crumb-terr-btn" href={`${BASE}pays/${region.id}/`} aria-haspopup="true"><span className="crumb-flag"><TerritoryFlag region={region} /></span>{region.label}</a>
           <span className="crumb-pop" role="menu">
             <span className="crumb-pop-head"><b>{region.label}</b><small>{spots.length} spots · {spots.filter((p) => visited.includes(p.id)).length} visité{spots.filter((p) => visited.includes(p.id)).length > 1 ? 's' : ''}</small></span>
             <ul>{spots.map((p) => <Row key={p.id} p={p} current={p.id === place.id} visited={visited.includes(p.id)} onOpen={onOpen} />)}</ul>
