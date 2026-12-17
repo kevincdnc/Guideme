@@ -1422,8 +1422,8 @@
   display: flex;
   align-items: center;
   gap: var(--sp-6);
-  /* web et mobile : 24 px au-dessus et 14 px en dessous, écart de 4 px entre cartes compris */
-  margin: calc(var(--sp-16) + var(--sp-4)) var(--sp-4) calc(var(--sp-6) + var(--sp-4));
+  /* web et mobile : 24 px au-dessus et 14 px en dessous, écart de 8 px entre cartes compris */
+  margin: var(--sp-16) var(--sp-4) var(--sp-6);
   font: var(--fw-semibold) var(--fs-md)/var(--lh-tight) var(--font, 'Inter Variable', sans-serif);
   color: var(--g-500);
 }
