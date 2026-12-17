@@ -45,7 +45,7 @@ export default {
       medal: 'or',
       scope: 'Monde',
       title: 'Une fleur qu\'on ne trouve nulle part ailleurs',
-      text: 'Le narcisse des Glénan, endémique de l\'archipel.',
+      text: 'C\'est le narcisse des Glénan, endémique de l\'archipel.',
       more: "Le narcisse des Glénan (Narcissus triandrus subsp. capax) est présenté par le Conservatoire du littoral comme une espèce endémique de l'archipel : il ne pousse qu'aux Glénan, surtout sur l'île Saint-Nicolas. Les botanistes discutent de son rang exact : certaines bases de référence le rangent dans l'espèce Narcissus triandrus, qui vit dans la péninsule Ibérique.",
     },
     {

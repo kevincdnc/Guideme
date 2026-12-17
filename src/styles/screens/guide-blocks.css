@@ -1949,6 +1949,9 @@
 }
 .uniq-item {
   --mtile: var(--medal-or);
+  --mglow: var(--medal-or-glow);
+  --medge: var(--medal-or-edge);
+  --mtint: var(--medal-or-tint);
   --mlabel: var(--medal-or-label);
   --ink-m: var(--medal-or-ink);
   --mtag-bg: var(--y-100);
@@ -1962,6 +1965,9 @@
 }
 .uniq--argent {
   --mtile: var(--medal-argent);
+  --mglow: var(--medal-argent-glow);
+  --medge: var(--medal-argent-edge);
+  --mtint: var(--medal-argent-tint);
   --mlabel: var(--medal-argent-label);
   --ink-m: var(--medal-argent-ink);
   --mtag-bg: var(--g-100);
@@ -1969,6 +1975,9 @@
 }
 .uniq--bronze {
   --mtile: var(--medal-bronze);
+  --mglow: var(--medal-bronze-glow);
+  --medge: var(--medal-bronze-edge);
+  --mtint: var(--medal-bronze-tint);
   --mlabel: var(--medal-bronze-label);
   --ink-m: var(--medal-bronze-ink);
   --mtag-bg: var(--medal-bronze-tint);
@@ -1982,32 +1991,43 @@
   align-items: center;
   gap: var(--sp-8);
 }
-/* petite médaille façon pin BD (rond coloré, contour noir, légère ombre) */
+/* médaille en volume (dégradé, reflet), à la taille du livre et du feu ; médaille noire au centre (MedalArt) */
 .uniq-medal {
   flex: none;
   display: grid;
   place-items: center;
-  width: var(--sp-24);
-  height: var(--sp-24);
+  width: calc(var(--sp-24) + var(--sp-2));
+  height: calc(var(--sp-24) + var(--sp-2));
 }
 .uniq-medal-tile {
-  display: grid;
-  place-items: center;
-  width: 22px;
-  height: 22px;
-  border-radius: 50%;
-  background: var(--mtile);
-  border: 1px solid var(--g-900);
-  color: var(--g-900);
+  display: block;
+  width: 100%;
+  height: 100%;
   transform: rotate(-6deg);
   transition: transform .3s cubic-bezier(.3,1.6,.5,1);
 }
 .uniq-medal-tile svg {
-  width: 13px;
-  height: 13px;
+  display: block;
+  width: 100%;
+  height: 100%;
 }
-.uniq-medal-tile svg circle {
-  fill: var(--g-0);
+.uniq-medal-gloss {
+  fill: none;
+  stroke: var(--g-0);
+  stroke-width: 1.1;
+  stroke-linecap: round;
+  opacity: .75;
+}
+.uniq-medal-ink {
+  fill: none;
+  stroke: var(--g-900);
+  stroke-width: 2.3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.uniq-medal-ink .uniq-medal-star {
+  fill: var(--g-900);
+  stroke: none;
 }
 .uniq-item:hover .uniq-medal-tile {
   transform: rotate(8deg) scale(1.08);

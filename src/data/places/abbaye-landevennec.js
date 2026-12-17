@@ -29,7 +29,7 @@ export default {
     credit: "Moreau.henri, CC BY-SA 3.0, Wikimedia Commons",
   },
   records: [
-    { medal: 'argent', scope: 'Archéologie', title: 'Un cloître carolingien encore visible', text: "La galerie du cloître du IXe siècle mise au jour par les fouilles est présentée comme le seul cloître de cette époque visible dans l'ancien empire carolingien." },
+    { medal: 'argent', scope: 'Archéologie', title: 'Un cloître carolingien encore visible', text: "Celui du IXe siècle, mis au jour par les fouilles, est présenté comme le seul de cette époque visible dans l'ancien empire carolingien." },
   ],
   facts: [
     { value: 'v. 485', label: 'fondation par saint Guénolé, selon la tradition', short: 'fondation' },

@@ -34,7 +34,7 @@ export default {
     { value: '800 000', label: 'visiteurs par an', info: 'Selon la communauté de communes. Certaines années, la pointe a approché le million de visiteurs.' },
   ],
   records: [
-    { medal: 'or', scope: 'Navigation', title: 'La route la plus courte entre l\'Atlantique et la Manche', text: 'Le raz de Sein, et aussi l\'une des plus dangereuses.' },
+    { medal: 'or', scope: 'Navigation', title: 'La route la plus courte entre l\'Atlantique et la Manche', text: 'Et aussi l\'une des plus dangereuses.' },
     { medal: 'argent', scope: 'Randonnée', title: 'Départ du sentier européen E5', text: 'Jusqu\'à Venise, 3 050 km plus loin.' },
   ],
   funFact: { title: 'Un parking en forme de piste d\'aviation', text: 'En 1962, quatorze boutiques et un parking de deux hectares en bitume rouge s\'installent contre le sémaphore. Tout est rasé en 1996-1997 : le parking est déplacé à 800 mètres, et la bruyère a repoussé.' },

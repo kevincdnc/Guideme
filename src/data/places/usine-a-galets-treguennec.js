@@ -45,7 +45,7 @@ export default {
       medal: 'or',
       scope: 'France',
       title: "Trunvel, la station qui a révélé la migration du phragmite aquatique",
-      text: 'Première station de France à mettre en évidence la migration littorale de ce passereau menacé.',
+      text: 'La première en France à mettre en évidence la migration littorale de ce passereau menacé.',
       more: "Depuis 1986, la station de baguage de l'étang de Trunvel, tenue par Bretagne Vivante, suit la migration des petits oiseaux des roselières. Elle est la première en France à avoir mis en évidence la migration post-nuptiale, le long du littoral, du phragmite aquatique, un passereau menacé à l'échelle mondiale. Entre 1986 et 2010, on y a capturé 1 919 phragmites aquatiques, soit 35 % de tous ceux capturés en France sur la période. Avec environ 10 000 oiseaux bagués par an, c'est l'une des plus importantes stations de baguage du pays.",
     },
   ],
