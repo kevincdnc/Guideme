@@ -1434,6 +1434,9 @@
 }
 .som-h .som-sp {
   flex: 1;
+  height: 1px;
+  margin: 0 var(--sp-6);
+  background: var(--line);
 }
 .som-h small {
   font-weight: var(--fw-medium);
