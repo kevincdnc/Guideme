@@ -27,8 +27,18 @@
   letter-spacing: var(--ls-tight);
   color: var(--g-900);
 }
+.ex-h1-mark {
+  /* Étiquette jaune sur sa propre ligne ; le texte s'aligne sur le « E » d'Explorer (le jaune déborde à gauche) */
+  display: table;
+  margin: calc(var(--sp-8) + var(--sp-2)) 0 0 calc(var(--sp-12) * -1);
+  padding: 0 var(--sp-12) var(--sp-2);
+  border-radius: var(--r-sm);
+  background: var(--y-500);
+  transform: rotate(-1.5deg);
+  transform-origin: left bottom;
+}
 .ex-lead {
-  margin: var(--sp-20) 0 var(--sp-24);
+  margin: calc(var(--sp-20) + var(--sp-8)) 0 var(--sp-24);
   font-size: var(--fs-lg);
   color: var(--ink-3);
 }
