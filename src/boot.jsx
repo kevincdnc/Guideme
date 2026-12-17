@@ -3,7 +3,6 @@
 import { createRoot } from 'react-dom/client';
 import '@fontsource-variable/inter';
 import '@fontsource/mochiy-pop-one/latin-400.css';
-import '@fontsource/lancelot/latin-400.css'; // lettrine des légendes (téléchargée seulement quand une légende s'affiche)
 import '@fontsource-variable/rubik';
 import './styles/index.css';
 import App from './App.jsx';

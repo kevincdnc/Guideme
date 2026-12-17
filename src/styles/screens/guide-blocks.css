@@ -2630,19 +2630,25 @@
   color: var(--lg-ink);
   font: var(--fw-regular) var(--fs-lg)/var(--lh-loose) var(--font) !important;
 }
+/* Lettrine des légendes : DS Caslon Gotisch (Typographer Mediengestaltung), réduite aux seules majuscules (14 Ko) */
+@font-face {
+  font-family: 'Caslon Gotisch';
+  src: url('../../assets/fonts/caslon-gotisch-lettrines.woff2') format('woff2');
+  font-display: swap;
+}
 .lg-para--first::first-letter {
-  /* lettrine Lancelot sur 2 lignes ; repli flottant pour les navigateurs sans initial-letter (Firefox) */
+  /* lettrine gothique sur 2 lignes ; repli flottant pour les navigateurs sans initial-letter (Firefox) */
   float: left;
   color: var(--lg-accent);
-  font-family: 'Lancelot', var(--font-title);
+  font-family: 'Caslon Gotisch', var(--font-title);
   font-size: 3.3em;
   line-height: .78;
   margin: var(--sp-6) var(--sp-8) 0 0;
-  /* Lancelot n'existe qu'en une graisse : un léger contour de la même couleur l'épaissit ;
+  /* la police n'existe qu'en une graisse, assez lourde : un liseré de la couleur du fond, peint par-dessus, l'affine ;
      un peu de marge à gauche pour que les lettres qui débordent (S, A, J…) ne soient jamais coupées */
   padding-left: .08em;
-  -webkit-text-stroke: .05em currentColor;
-  paint-order: stroke fill;
+  -webkit-text-stroke: .055em var(--lg-paper);
+  paint-order: fill stroke;
   font-weight: var(--fw-regular);
 }
 @supports (initial-letter: 2) or (-webkit-initial-letter: 2) {
