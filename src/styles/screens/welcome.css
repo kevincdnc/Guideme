@@ -301,18 +301,18 @@
   font: var(--fw-black) var(--fs-lg)/var(--lh-none) var(--font);
   color: var(--on-dark);
 }
-/* « Demat », la main et le drapeau à la même hauteur (celle du texte, 16 px) */
+/* Salut : la main (+25 %) et le drapeau (+15 %), sans le mot « Demat » */
 .wl-wave {
   display: inline-block;
   transform: rotate(-8deg);
-  font-size: 1em;
+  font-size: 1.25em;
   line-height: 1;
 }
 .wl-hello img {
   width: auto;
   border-radius: var(--r-2xs);
   box-shadow: var(--shadow-sm);
-  height: 1em;
+  height: 1.15em;
 }
 .wl-title {
   margin: 0;
@@ -842,17 +842,7 @@
     font-size: var(--fs-base);
   }
   .wl-hello img {
-    height: var(--fs-lg);
-  }
-  /* « Demat » 1 px plus bas, la main et le drapeau restent en place */
-  .wl-hello {
-    position: relative;
-    top: calc(var(--sp-2) / 2);
-  }
-  .wl-hello .wl-wave,
-  .wl-hello img {
-    position: relative;
-    top: calc(var(--sp-2) / -2);
+    height: calc(var(--fs-lg) * 1.15);
   }
   /* défilement des types -20 % : plus d'air entre les étapes et le bouton */
   .wl-types {
