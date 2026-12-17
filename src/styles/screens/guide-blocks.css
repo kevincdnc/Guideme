@@ -2639,7 +2639,7 @@
 .lg-para--first::first-letter {
   /* lettrine gothique sur 2 lignes ; repli flottant pour les navigateurs sans initial-letter (Firefox) */
   float: left;
-  color: var(--lg-accent);
+  color: var(--v-400);
   font-family: 'Caslon Gotisch', var(--font-title);
   font-size: 3.3em;
   line-height: .78;

@@ -93,6 +93,7 @@
   /* Violet des Légendes (fiche) : fond des récits, pastille, accent (liens, lettrine), texte */
   --v-50: #f3effd;
   --v-100: #e9e2ff;
+  --v-400: #6a50d7; /* lettrine des légendes : un cran plus doux que --v-500 */
   --v-500: #5b3fd0;
   --v-900: #2c2350;
   /* jaune plein sous texte blanc (tag « Ma to-do list » actif) : un cran plus foncé que --y-500 */
