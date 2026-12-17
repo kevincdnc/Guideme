@@ -14,3 +14,167 @@
   display: grid;
   gap: var(--sp-16);
 }
+
+/* ── .pays (page pays statique, version A) ── */
+/* Page HTML sans l'app : la page défile normalement (le socle bloque le défilement pour la carte) */
+html.gm-static,
+html.gm-static body,
+html.gm-static #root {
+  height: auto;
+  overflow: visible;
+}
+.pays {
+  max-width: calc(var(--sp-80) * 11);
+  margin: 0 auto;
+  padding: calc(72px + var(--sp-32)) var(--sp-24) var(--sp-64);
+  color: var(--ink-2);
+}
+.pays h1 {
+  margin: 0 0 var(--sp-12);
+  font-size: var(--fs-5xl);
+  line-height: var(--lh-tight);
+  color: var(--ink);
+}
+/* drapeau du pays dans la phrase, comme un emoji */
+.pays .pays-h1-flag {
+  display: inline-block;
+  width: auto;
+  height: .7em;
+  vertical-align: baseline;
+  border-radius: var(--r-xs);
+}
+.pays-lead {
+  margin: 0 0 var(--sp-32);
+  font-size: var(--fs-lg);
+  line-height: var(--lh-normal);
+}
+.pays-subs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-8);
+  margin: 0 0 var(--sp-32);
+  padding: 0;
+  list-style: none;
+}
+.pays-subs .tag {
+  text-decoration: none;
+  border: 1px solid var(--line);
+}
+.pays-subs .terr-flag {
+  width: auto;
+  height: var(--sp-12);
+  border-radius: var(--r-2xs);
+}
+.pays-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--sp-40) var(--sp-24);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.pays-card-img {
+  display: block;
+}
+.pays-card-img img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: var(--r-md);
+  background: var(--surface-2);
+}
+.pays-card h2 {
+  margin: var(--sp-12) 0 var(--sp-2);
+  font-size: var(--fs-xl);
+  line-height: var(--lh-tight);
+}
+.pays-card h2 a {
+  color: var(--ink);
+  text-decoration: none;
+}
+.pays-card-meta {
+  margin: 0 0 var(--sp-6);
+  font-size: var(--fs-md);
+  color: var(--ink-3);
+}
+/* accroche limitée à 2 lignes */
+.pays-card-txt {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+  margin: 0 0 var(--sp-8);
+  font-size: var(--fs-base);
+  line-height: var(--lh-normal);
+}
+.pays-card-more {
+  font-size: var(--fs-md);
+  font-weight: var(--fw-semibold);
+  color: var(--ink);
+  text-underline-offset: var(--sp-2);
+}
+.pays-end {
+  margin: var(--sp-48) 0 0;
+  font-size: var(--fs-base);
+}
+.pays-end a {
+  color: var(--ink);
+}
+/* barre : celle des fiches sur ordinateur, celle du téléphone en dessous de 900 px */
+:is(.pays-bar, .pays-topbar) .bar-btn {
+  text-decoration: none;
+}
+.pays-crumbs {
+  display: none;
+}
+.pays-bar .crumbs a,
+.pays-bar .crumb-terr-btn {
+  opacity: .7;
+}
+.pays-bar .crumbs [aria-current] {
+  opacity: 1;
+}
+.pays-bar .crumb-flag img,
+.pays-crumbs .crumb-flag img {
+  width: auto;
+  height: 100%;
+}
+@media (min-width: 900px) {
+  .pays-topbar {
+    display: none !important;
+  }
+}
+@media (max-width: 899px) {
+  .pays-bar {
+    display: none !important;
+  }
+  .pays {
+    padding: var(--sp-16) var(--sp-16) var(--sp-48);
+  }
+  .pays-crumbs {
+    display: block;
+    margin-bottom: var(--sp-12);
+  }
+  .pays-crumbs .crumbs {
+    margin: 0;
+    padding: 0;
+    height: auto;
+    background: none;
+    backdrop-filter: none;
+    color: var(--ink-3);
+    font-size: var(--fs-md);
+  }
+  .pays h1 {
+    font-size: var(--fs-3xl);
+  }
+  .pays-lead {
+    font-size: var(--fs-base);
+    margin-bottom: var(--sp-24);
+  }
+  .pays-cards {
+    grid-template-columns: 1fr;
+    gap: var(--sp-32);
+  }
+}

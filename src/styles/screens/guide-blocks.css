@@ -1745,6 +1745,10 @@
   width: 30px !important;
   flex: 0 0 30px !important;
 }
+/* type : 4 px de moins entre le libellé (« Site naturel ») et son icône, l'icône reste dans sa colonne */
+.idc-rows dd > .idc-ico {
+  margin-left: calc(var(--sp-4) * -1);
+}
 .idc-label:focus-visible {
   background: var(--surface-2) !important;
 }
@@ -2668,7 +2672,7 @@
   grid-row: 1;
   margin: 0;
   position: sticky;
-  top: 76px;
+  top: 72px;
 }
 .lg-fig figcaption {
   margin-top: var(--sp-6);

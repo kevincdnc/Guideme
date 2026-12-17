@@ -15,8 +15,8 @@
   justify-content: flex-start;
   z-index: 5;
   --logo-bg: var(--g-900);
-  height: 76px !important;
-  min-height: 76px;
+  height: 72px !important;
+  min-height: 72px;
   padding: 0 var(--sp-16) 0 var(--sp-24);
   gap: var(--sp-16);
   background: var(--g-900) !important;

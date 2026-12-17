@@ -222,7 +222,33 @@ export default function prerender({ base, site }) {
       }
 
       // ---------- Pages « pays » (hubs) ----------
-      const card = (p) => `<li><a href="${base}lieu/${p.id}/">${p.hero ? imgTag(p.hero.src, p.hero.alt) : ''}<strong>${esc(p.title)}</strong></a><p>${esc(p.commune.split(' · ')[0])} · ${esc(typeOf(p)?.label || '')}. ${esc(p.teaser)}</p></li>`;
+      // Page pays (version A validée) : même barre noire et même fil d'Ariane (drapeaux, « / ») que les fiches,
+      // grille de cartes photo : nom du spot, commune · type, accroche sur 2 lignes, lien « Voir la fiche ».
+      // Styles : la feuille de l'app (jetons du design system) + le bloc « Page pays » de pages.css.
+      const appCss = fs.readdirSync(path.join(outDir, 'assets')).find((x) => /^boot-.*\.css$/.test(x));
+      const LOGO = fs.readFileSync('src/assets/logo-guideme.svg', 'utf8')
+        .replace(/<svg width="296" height="56"/, '<svg class="brand-logo" width="148" height="28" role="img" aria-hidden="true" focusable="false"')
+        .replace(/fill="#F2F2F2"/g, 'fill="currentColor"')
+        .replace(/fill="#FEFEFE" fill-opacity="0.95"/g, 'fill="currentColor"')
+        .replace(/fill="#909194"/g, 'fill="currentColor" fill-opacity="0.55"')
+        .replace(/fill="#05070D"/g, 'style="fill:var(--logo-bg, #111)"')
+        .replace(/stroke="#05070D"/g, 'style="stroke:var(--logo-bg, #111)"');
+      const flagImg = (r, cls = '') => {
+        const parent = grandPaysOf(r);
+        const src = r.flag ? `${base}territoires/${r.id}.svg` : parent?.flag ? `${base}territoires/${parent.id}.svg` : `${base}territoires/finistere.svg`;
+        return `<img class="terr-flag ${r.flag && r.parent === 'cornouaille' ? 'terr-flag--raw' : ''} ${cls}" src="${src}" alt="" width="20" height="14">`;
+      };
+      const MAP_ICO = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6.5v13.5L9 17.5l6 2.5 6-2.5V4l-6 2.5z"/><path d="M9 4v13.5M15 6.5V20"/></svg>';
+      const paysCrumbs = (r, parent) => {
+        const sep = '<span class="crumb-sep" aria-hidden="true">/</span>';
+        const terr = (x, cur) => (cur
+          ? `<span aria-current="page" class="crumb-terr-btn"><span class="crumb-flag">${flagImg(x)}</span>${esc(x.label)}</span>`
+          : `<a href="${base}pays/${x.id}/"><span class="crumb-flag">${flagImg(x)}</span>${esc(x.label)}</a>`);
+        return `<nav class="crumbs" aria-label="Fil d'Ariane"><a href="${base}">${MAP_ICO.replace(/17/g, '14')} Carte</a>${parent ? `${sep}${terr(parent)}` : ''}${sep}${terr(r, true)}</nav>`;
+      };
+      const paysBar = (r, parent) => `<header class="brand-bar fiche-bar pays-bar"><a class="brand" href="${base}" aria-label="GuideMe.bzh, accueil"><span class="brand-svg">${LOGO}</span></a><div class="crumbs-slot">${paysCrumbs(r, parent)}</div><a class="bar-btn" href="${base}">${MAP_ICO} Carte</a></header>
+  <header class="topbar topbar--fiche pays-topbar"><a class="brand" href="${base}" aria-label="GuideMe.bzh, accueil"><span class="brand-svg">${LOGO}</span></a><a class="bar-btn" href="${base}">${MAP_ICO.replace(/17/g, '14')} Carte</a></header>`;
+      const card = (p) => `<li class="pays-card"><a class="pays-card-img" href="${base}lieu/${p.id}/" tabindex="-1" aria-hidden="true">${p.hero ? imgTag(p.hero.src, p.hero.alt) : ''}</a><h2><a href="${base}lieu/${p.id}/">${esc(p.shortTitle)}</a></h2><p class="pays-card-meta">${esc(p.commune.split(' · ')[0])}${typeOf(p) ? ` · ${esc(typeOf(p).label)}` : ''}</p><p class="pays-card-txt">${esc(p.teaser)}</p><a class="pays-card-more" href="${base}lieu/${p.id}/">Voir la fiche <span aria-hidden="true">›</span><span class="sr-only"> ${esc(p.shortTitle)}</span></a></li>`;
       let hubs = 0;
       const hub = (r, list, parent) => {
         hubs += 1;
@@ -233,16 +259,15 @@ export default function prerender({ base, site }) {
         if (desc.length > 155) desc = `${pep(n)} à voir ${inZone(r)} (Finistère) : ${list.slice(0, 2).map((p) => p.shortTitle).join(', ')}… Histoire, anecdotes et infos pratiques.`;
         const crumbs = [{ name: 'Finistère', url: site, href: base }, ...(parent ? [{ name: parent.label, url: paysUrl(parent), href: `${base}pays/${parent.id}/` }] : []), { name: r.label, url }];
         const subs = r.pays?.filter((x) => x.ids.some((id) => places.some((p) => p.id === id)));
-        const body = `<header class="seo-top"><a class="seo-brand" href="${base}">GuideMe<span>.bzh</span></a><a class="seo-map" href="${base}">Voir la carte</a></header>
-  <article class="seo-article">
-    ${crumbsHtml(crumbs)}
-    <h1>Que voir ${esc(inZone(r))} ?</h1>
-    <p>${pep(n)} ${esc(inZone(r))}, ${parent ? `${esc(inZone(parent))}, ` : ''}dans le Finistère, racontées par GuideMe.bzh : leur histoire, leurs anecdotes, des photos d'archives et les infos pratiques pour y aller.</p>
-    ${subs?.length ? `<h2>Les pays ${r.id === 'leon' ? 'du' : 'de'} ${esc(r.label)}</h2><ul>${subs.map((x) => `<li><a href="${base}pays/${x.id}/">${esc(x.label)}</a></li>`).join('')}</ul>` : ''}
-    <h2>Les pépites à découvrir</h2>
-    <ol class="seo-cards">${list.map(card).join('')}</ol>
-    <p><a href="${base}">Voir toutes les pépites sur la carte du Finistère</a></p>
-  </article>`;
+        const body = `${paysBar(r, parent)}
+  <main class="pays">
+    <nav class="pays-crumbs" aria-label="Fil d'Ariane">${paysCrumbs(r, parent)}</nav>
+    <h1>Que voir ${esc(inZone(r))}&nbsp;${flagImg(r, 'pays-h1-flag')}&nbsp;?</h1>
+    <p class="pays-lead">${pep(n)} ${esc(inZone(r))}, ${parent ? `${esc(inZone(parent))}, ` : ''}dans le Finistère, racontées par GuideMe.bzh : leur histoire, leurs anecdotes, des photos d'archives et les infos pratiques pour y aller.</p>
+    ${subs?.length ? `<ul class="pays-subs" aria-label="Les pays ${r.id === 'leon' ? 'du' : 'de'} ${esc(r.label)}">${subs.map((x) => `<li><a class="tag" href="${base}pays/${x.id}/">${flagImg(x)}${esc(x.label)}</a></li>`).join('')}</ul>` : ''}
+    <ol class="pays-cards">${list.map(card).join('')}</ol>
+    <p class="pays-end"><a href="${base}">Voir toutes les pépites sur la carte du Finistère</a></p>
+  </main>`;
         const ld = {
           '@context': 'https://schema.org',
           '@graph': [
@@ -253,7 +278,7 @@ export default function prerender({ base, site }) {
           ],
         };
         const img = list.find((p) => p.hero)?.hero;
-        write(path.join('pays', r.id), render(head({ title, desc, url, img: img?.src, imgAlt: img?.alt, ld }), body));
+        write(path.join('pays', r.id), render(`${head({ title, desc, url, img: img?.src, imgAlt: img?.alt, ld })}\n    ${appCss ? `<link rel="stylesheet" href="${base}assets/${appCss}" />` : ''}`, body).replace('<html lang="fr">', '<html lang="fr" class="gm-static">'));
         const lastmod = list.map((p) => gitDate(`src/data/places/${p.id}.js`)).sort().pop();
         sitemap.push({ url, lastmod, images: [] });
       };

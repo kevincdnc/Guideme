@@ -30,7 +30,7 @@ export default function FicheCrumbs({ place, visited, onMap, onMapRegion, onOpen
   const gp = grandPaysOf(region);
   const spots = useMemo(() => (region ? region.ids.map((id) => PLACES.find((p) => p.id === id)).filter((p) => p?.available) : []), [region]);
   const around = useMemo(() => (gp ? nearbyPlaces(place, 40).filter(({ place: p }) => gp.ids.includes(p.id) && !region.ids.includes(p.id)).slice(0, 6) : []), [place, gp, region]);
-  const sep = <Icon name="chevron" size={12} stroke={2.6} />;
+  const sep = <span className="crumb-sep" aria-hidden="true">/</span>;
   return (
     <nav className="crumbs" aria-label="Fil d'Ariane">
       <a href={BASE} onClick={(e) => { if (plainClick(e)) { e.preventDefault(); onMap(); } }}><Icon name="map" size={14} /> Carte</a>

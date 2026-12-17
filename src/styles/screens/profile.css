@@ -360,6 +360,14 @@
     margin: 0;
     left: 492px;
   }
+  /* Fiche (barre noire pleine largeur) : le menu du compte s'ouvre juste sous la photo de profil, calé à droite
+     (la barre est le repère : 72 px de haut, menu 8 px dessous) */
+  .brand-bar.fiche-bar .profile-menu {
+    top: calc(var(--sp-64) + var(--sp-16));
+    left: auto;
+    right: var(--sp-16); /* bord droit de la photo de profil */
+    transform-origin: top right;
+  }
 }
 @media (prefers-reduced-motion: reduce) {
   .topbar .profile-menu {
