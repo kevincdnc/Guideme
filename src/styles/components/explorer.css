@@ -124,6 +124,7 @@
   font: inherit;
   color: inherit;
   cursor: pointer;
+  field-sizing: content; /* le menu prend la largeur du choix affiché (navigateurs récents) */
 }
 .ex-sel:has(select:focus-visible) {
   outline: 2px solid var(--g-900);
@@ -152,9 +153,38 @@
   cursor: pointer;
 }
 .ex-empty {
-  padding: var(--sp-48) 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-16);
+  padding: var(--sp-64) 0;
   text-align: center;
   color: var(--ink-3);
+}
+.ex-empty p {
+  margin: 0;
+  line-height: var(--lh-normal);
+}
+.ex-empty b {
+  font-size: var(--fs-lg);
+  color: var(--ink);
+}
+/* état vide : le logo en « désactivé » (gris, pâle), le feu du phare tourne quand même */
+.ex-empty-logo {
+  --logo-bg: var(--g-0);
+  color: var(--g-900);
+  filter: grayscale(1);
+  opacity: .35;
+}
+.ex-empty-logo .brand-svg {
+  color: var(--g-900);
+}
+.ex-empty-logo .brand-logo {
+  width: 222px;
+  height: 42px;
+}
+.ex-sel .tag-prot-logo {
+  background: none;
 }
 .ex-grid {
   display: grid;

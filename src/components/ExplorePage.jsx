@@ -11,6 +11,8 @@ import Icon from './Icon.jsx';
 import TypeIcon from './TypeIcon.jsx';
 import SafeImg from './SafeImg.jsx';
 import { TerritoryFlag } from './Territory.jsx';
+import { BrandMark, spinLogo } from './Brand.jsx';
+import { Logo, PROT_GROUPS, protKeysOf } from './Protections.jsx';
 
 const BASE = import.meta.env.BASE_URL;
 const rankOf = (id) => { const i = RANK.indexOf(id); return i < 0 ? 999 : i; };
@@ -21,11 +23,13 @@ const inTerr = (r) => (r ? ALL.filter((p) => r.ids.includes(p.id)) : ALL);
 const TYPES = TAGS.map((t) => ({ ...t, n: ALL.filter((p) => p.tags?.includes(t.id)).length })).filter((t) => t.n);
 // « Toute la Cornouaille », « Tout le Léon »
 const allOf = (r) => { const z = ZONE_SUBJECT[r.id] || r.label; return z.startsWith('La ') ? `Toute la ${z.slice(3)}` : `Tout ${z.replace(/^Le /, 'le ')}`; };
+// Labels (Grand Site de France, monument historique, Natura 2000…) : ceux portés par au moins une pépite
+const LABELS = PROT_GROUPS.map((g) => ({ ...g, n: ALL.filter((p) => protKeysOf(p).includes(g.key)).length })).filter((g) => g.n);
 const plainClick = (e) => !(e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1);
 
 function readUrl() {
   const q = new URLSearchParams(location.search);
-  return { q: q.get('q') || '', type: TAG_BY_ID[q.get('type')] ? q.get('type') : null, terr: terrOf(q.get('t')), medal: q.get('medaille') === '1', hide: q.get('cacher') === 'visitees' };
+  return { q: q.get('q') || '', type: TAG_BY_ID[q.get('type')] ? q.get('type') : null, terr: terrOf(q.get('t')), label: LABELS.find((g) => g.key === q.get('label'))?.key || null, medal: q.get('medaille') === '1', hide: q.get('cacher') === 'visitees' };
 }
 
 function Card({ p, done, onOpen, eager }) {
@@ -54,6 +58,7 @@ export default function ExplorePage({ visited, onOpen, desktop }) {
   const [q, setQ] = useState(init.q);
   const [type, setType] = useState(init.type);
   const [terr, setTerr] = useState(init.terr);
+  const [label, setLabel] = useState(init.label);
   const [medal, setMedal] = useState(init.medal);
   const [hide, setHide] = useState(init.hide);
   const inputRef = useRef(null);
@@ -66,11 +71,12 @@ export default function ExplorePage({ visited, onOpen, desktop }) {
     if (q.trim()) s.set('q', q.trim());
     if (type) s.set('type', type);
     if (terr) s.set('t', terr.id);
+    if (label) s.set('label', label);
     if (medal) s.set('medaille', '1');
     if (hide) s.set('cacher', 'visitees');
     const url = `${BASE}explorer/${s.toString() ? `?${s}` : ''}`;
     if (location.pathname + location.search !== url) history.replaceState(history.state, '', url);
-  }, [q, type, terr, medal, hide]);
+  }, [q, type, terr, label, medal, hide]);
   const onSearch = (v) => {
     setQ(v);
     if (v.trim() && !searched.current) { searched.current = true; trackCta('explorer-recherche'); }
@@ -78,11 +84,21 @@ export default function ExplorePage({ visited, onOpen, desktop }) {
 
   const base = useMemo(() => {
     const n = norm(q.trim());
-    return inTerr(terr).filter((p) => (!n || searchText(p).includes(n)) && (!medal || p.records?.length) && (!hide || !visited.includes(p.id)));
-  }, [q, terr, medal, hide, visited]);
+    return inTerr(terr).filter((p) => (!n || searchText(p).includes(n)) && (!label || protKeysOf(p).includes(label)) && (!medal || p.records?.length) && (!hide || !visited.includes(p.id)));
+  }, [q, terr, label, medal, hide, visited]);
   const list = type ? base.filter((p) => p.tags?.includes(type)) : base;
-  const actives = !!(q.trim() || type || terr || medal || hide);
-  const clear = () => { setQ(''); setType(null); setTerr(null); setMedal(false); setHide(false); };
+  const actives = !!(q.trim() || type || terr || label || medal || hide);
+  const clear = () => { setQ(''); setType(null); setTerr(null); setLabel(null); setMedal(false); setHide(false); };
+  // aucun résultat : le logo, grisé, fait tourner le feu de son phare de temps en temps
+  const emptyLogo = useRef(null);
+  const empty = !list.length;
+  useEffect(() => {
+    if (!empty) return undefined;
+    const go = () => spinLogo(emptyLogo.current?.querySelector('.brand'));
+    const t = setTimeout(go, 300);
+    const i = setInterval(go, 3200);
+    return () => { clearTimeout(t); clearInterval(i); };
+  }, [empty]);
 
   return (
     <main className="ex-main">
@@ -108,7 +124,7 @@ export default function ExplorePage({ visited, onOpen, desktop }) {
         </div>
         <div className="ex-row2">
           <label className={`tag ex-sel ${terr ? 'is-on' : ''}`}>
-            {terr ? <span className="crumb-flag"><TerritoryFlag region={terr} /></span> : <Icon name="map" size={15} />}
+            <span className="crumb-flag">{terr ? <TerritoryFlag region={terr} /> : <img src={`${BASE}territoires/finistere.svg`} alt="" />}</span>
             <select value={terr?.id || ''} onChange={(e) => setTerr(terrOf(e.target.value))} aria-label="Territoire" data-track="explorer-territoire">
               <option value="">Tout le Finistère</option>
               {GRANDS_PAYS.map((g) => (
@@ -120,6 +136,14 @@ export default function ExplorePage({ visited, onOpen, desktop }) {
             </select>
             <Icon name="chevron" size={13} stroke={2.4} dir="down" />
           </label>
+          <label className={`tag ex-sel ${label ? 'is-on' : ''}`}>
+            {label ? <span className="tag-prot-logo"><Logo type={label} /></span> : <Icon name="medal" size={15} />}
+            <select value={label || ''} onChange={(e) => setLabel(e.target.value || null)} aria-label="Labels" data-track="explorer-labels">
+              <option value="">Tous les labels</option>
+              {LABELS.map((g) => <option key={g.key} value={g.key}>{g.label} ({g.n})</option>)}
+            </select>
+            <Icon name="chevron" size={13} stroke={2.4} dir="down" />
+          </label>
           <button type="button" className={`tag ex-sel ${medal ? 'is-on' : ''}`} aria-pressed={medal} data-track="explorer-distinctions" onClick={() => setMedal(!medal)}><Icon name="medalSolid" size={15} /> Avec distinction</button>
           {visited.length > 0 && <button type="button" className={`tag ex-sel ${hide ? 'is-on' : ''}`} aria-pressed={hide} data-track="explorer-masquer-visitees" onClick={() => setHide(!hide)}><Icon name="check" size={14} stroke={2.6} /> Masquer mes visitées</button>}
         </div>
@@ -128,10 +152,14 @@ export default function ExplorePage({ visited, onOpen, desktop }) {
         <b>{list.length}</b> {countLabel(type, list.length, q).replace(' à découvrir', '')}
         {actives && <button type="button" className="ex-reset" onClick={clear}>Effacer les filtres</button>}
       </p>
-      {list.length ? (
+      {!empty ? (
         <ul className="ex-grid">{list.map((p, i) => <Card key={p.id} p={p} done={visited.includes(p.id)} onOpen={onOpen} eager={i < 8} />)}</ul>
       ) : (
-        <p className="ex-empty">Aucune pépite ne correspond. <button type="button" className="ex-reset" onClick={clear}>Effacer les filtres</button></p>
+        <div className="ex-empty" ref={emptyLogo}>
+          <BrandMark className="ex-empty-logo" />
+          <p><b>Rien à l'horizon avec ces filtres.</b><br />Le phare a beau balayer, aucune pépite ne correspond.</p>
+          <button type="button" className="tag ex-sel" onClick={clear}><Icon name="close" size={13} stroke={2.6} /> Effacer les filtres</button>
+        </div>
       )}
     </main>
   );

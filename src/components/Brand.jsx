@@ -29,7 +29,7 @@ LOGO = LOGO.replace(/<path d="(M219\.057[^"]*)" fill="#FFB900"\/>/, '<path class
 LOGO = LOGO.replace('<defs>', `<defs>${DEFS}`);
 
 // Fait faire un tour au feu du phare (pas de redémarrage en cours de tour)
-function spinLogo(el) {
+export function spinLogo(el) {
   if (!el || el.classList.contains('is-spinning')) return;
   el.classList.add('is-spinning');
   const beam = el.querySelector('.gmb-beam-r');
