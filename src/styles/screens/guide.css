@@ -1468,11 +1468,6 @@ details.sources[open] > summary {
 .crumb-pop-cta:hover {
   background: var(--white-a15);
 }
-.crumb-pop-ghosts {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: var(--sp-8);
-}
 .crumbs .crumb-pop-ghost {
   display: flex;
   align-items: center;
@@ -1483,6 +1478,7 @@ details.sources[open] > summary {
   border-radius: var(--r-sm);
   background: var(--white-a8);
   font-size: var(--fs-md);
+  font-weight: var(--fw-regular);
   white-space: nowrap;
   opacity: 1;
 }

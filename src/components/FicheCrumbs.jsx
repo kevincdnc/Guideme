@@ -1,13 +1,13 @@
 // Fil d'Ariane de la fiche (ordinateur) : Carte › grand pays › pays › lieu, chaque territoire avec son mini-drapeau.
 // Au survol d'un territoire, un menu : drapeau, nom, pépites visitées (pourcentage et barre de progression),
 // puis la liste (pays : ses pépites ; grand pays : les plus proches du lieu, hors du pays), et en bas
-// « Voir sur la carte » (action principale), la page du territoire et l'Explorer.
+// « Voir sur la carte » (action principale), puis « Explorer la liste ».
 // Un clic sur un territoire ouvre sa page pays (pays/<id>/).
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { PLACES, grandPaysOf, regionOf } from '../data/placesLight.js';
 import { nearbyPlaces } from '../data/links.js';
 import { sized } from '../lib/img.js';
-import { ZONE_SUBJECT, zoneDe } from '../lib/listLabels.js';
+import { zoneDe } from '../lib/listLabels.js';
 import Icon from './Icon.jsx';
 import SafeImg from './SafeImg.jsx';
 import { TerritoryFlag } from './Territory.jsx';
@@ -18,8 +18,6 @@ const plainClick = (e) => !(e.metaKey || e.ctrlKey || e.shiftKey || e.button ===
 const AVAILABLE = PLACES.filter((p) => p.available);
 const listOf = (r) => r.ids.map((id) => AVAILABLE.find((p) => p.id === id)).filter(Boolean);
 const commune = (p) => p.commune.split(' · ')[0];
-// « Tout le Cap Sizun », « Toute la Cornouaille », « Tout l'Aven », « Tout Ouessant » (lien vers la page du territoire)
-const allOf = (r) => { const s = ZONE_SUBJECT[r.id] || r.label; return s.startsWith('La ') ? `Toute la ${s.slice(3)}` : `Tout ${s.replace(/^Le /, 'le ').replace(/^L'/, "l'")}`; };
 
 function Row({ p, km, current, visited, onOpen }) {
   const img = p.thumb || p.hero?.src;
@@ -35,10 +33,10 @@ function Row({ p, km, current, visited, onOpen }) {
   );
 }
 
-// Menu d'un territoire : en-tête avec la progression, liste, puis les accès (carte, page du territoire, Explorer)
+// Menu d'un territoire : en-tête avec la progression, liste, puis les accès (carte, puis Explorer)
 // La progression (« X visitées », pourcentage, barre) ne s'affiche qu'une fois connecté : un visiteur qui arrive
 // sur une fiche voit un menu simple.
-function Menu({ r, all, label, rows, visited, page, onMap, onExplore }) {
+function Menu({ r, all, label, rows, visited, onMap, onExplore }) {
   const signed = useAuth().status === 'signed';
   const n = all.filter((p) => visited.includes(p.id)).length;
   const pct = all.length ? Math.round((n / all.length) * 100) : 0;
@@ -54,10 +52,7 @@ function Menu({ r, all, label, rows, visited, page, onMap, onExplore }) {
       <ul className={rows.length > 5 ? 'is-scroll' : ''}>{rows}</ul>
       <span className="crumb-pop-foot">
         <button type="button" className="crumb-pop-cta" data-track="fil-carte" onClick={onMap}><Icon name="map" size={16} /> Voir sur la carte</button>
-        <span className="crumb-pop-ghosts">
-          <a className="crumb-pop-ghost" data-track="fil-pays" href={`${BASE}pays/${r.id}/`}>{page}</a>
-          <a className="crumb-pop-ghost" data-track="fil-explorer" href={`${BASE}explorer/?t=${r.id}`} onClick={(e) => { if (plainClick(e)) { e.preventDefault(); onExplore(r); } }}><Icon name="search" size={15} /> Explorer</a>
-        </span>
+        <a className="crumb-pop-ghost" data-track="fil-explorer" href={`${BASE}explorer/?t=${r.id}`} onClick={(e) => { if (plainClick(e)) { e.preventDefault(); onExplore(r); } }}><Icon name="search" size={15} /> Explorer la liste</a>
       </span>
     </span>
   );
@@ -86,12 +81,12 @@ export default function FicheCrumbs({ place, visited, onMap, onMapRegion, onOpen
       {gp && <>{sep}{terr(gp, (
         <Menu r={gp} all={gpAll} visited={visited} label="Les plus proches d'ici"
           rows={around.map(({ place: p, km }) => <Row key={p.id} p={p} km={km} visited={visited.includes(p.id)} onOpen={onOpen} />)}
-          page={allOf(gp)} onMap={() => onMapRegion(gp)} onExplore={onExplore} />
+          onMap={() => onMapRegion(gp)} onExplore={onExplore} />
       ))}</>}
       {region && <>{sep}{terr(region, (
         <Menu r={region} all={spots} visited={visited} label={`Les pépites ${zoneDe(region.id) || `de ${region.label}`}`}
           rows={spots.map((p) => <Row key={p.id} p={p} current={p.id === place.id} visited={visited.includes(p.id)} onOpen={onOpen} />)}
-          page={allOf(region)} onMap={() => onMapRegion(region)} onExplore={onExplore} />
+          onMap={() => onMapRegion(region)} onExplore={onExplore} />
       ))}</>}
       {sep}<span aria-current="page">{place.shortTitle}</span>
     </nav>
