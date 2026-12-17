@@ -657,6 +657,8 @@ export default function App() {
         // Mobile : cartes en carrousel sur la carte ; la poignée (ou un glissé vers le haut) ouvre la liste en feuille
         <div className={`rail-wrap ${sheet === 'list' ? 'is-list' : ''} ${sheet === 'mini' ? 'is-mini' : ''} ${fromList ? 'from-list' : ''}`} ref={railWrapRef} {...(sheet === 'list' ? sheetListDrag : panelSwipe)}>
           <button className="sheet-handle" aria-label={sheet === 'list' ? 'Revenir à la carte' : `Afficher la liste (${visible.length})`} aria-expanded={sheet === 'list'} {...sheetDrag}><i /></button>
+          {/* titre d'accueil, comme sur ordinateur : visible tant que la liste n'est pas ouverte en plein écran */}
+          {sheet !== 'list' && <h1 className="sheet-hero">{conquest || 'À la conquête du Finistère'}&nbsp;!</h1>}
           <SheetRow count={visible.length} label={sheetLabel} nActive={actives.length} onOpen={() => setFiltersOpen(true)} />
           {sheet !== 'list' ? (
             <div className="rail" ref={railRef} onScroll={handleRailScroll}>

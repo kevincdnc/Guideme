@@ -518,6 +518,14 @@
     margin-top: var(--sp-8) !important;
   }
   /* panneau : ligne alignée verticalement, hauteurs resserrées */
+  /* Panneau du bas : titre d'accueil « À la conquête du Finistère ! » (même police que la colonne ordinateur) */
+  .sheet-hero {
+    margin: 0;
+    padding: var(--sp-4) var(--sp-16) var(--sp-8);
+    font: var(--fw-bold) var(--fs-2xl)/var(--lh-tight) var(--font-title);
+    letter-spacing: var(--ls-tight);
+    color: var(--g-900);
+  }
   .sheet-row {
     display: flex;
     gap: var(--sp-12);
