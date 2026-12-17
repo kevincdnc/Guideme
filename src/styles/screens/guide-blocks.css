@@ -2625,6 +2625,11 @@
   font-size: 3.3em;
   line-height: .78;
   margin: var(--sp-6) var(--sp-8) 0 0;
+  /* Lancelot n'existe qu'en une graisse : un léger contour de la même couleur l'épaissit ;
+     un peu de marge à gauche pour que les lettres qui débordent (S, A, J…) ne soient jamais coupées */
+  padding-left: .08em;
+  -webkit-text-stroke: .03em currentColor;
+  paint-order: stroke fill;
   font-weight: var(--fw-regular);
 }
 @supports (initial-letter: 2) or (-webkit-initial-letter: 2) {
@@ -2635,6 +2640,7 @@
     font-size: inherit;
     line-height: inherit;
     margin: 0 var(--sp-8) 0 0;
+    padding-left: .08em;
   }
 }
 .lg-quote {

@@ -4,7 +4,7 @@ import Icon from '../Icon.jsx';
 
 // Icônes des chapitres (fichiers SVG éditables dans public/icones/) : livre à l'hermine (anecdotes), feu de camp (Légendes)
 const BASE = import.meta.env.BASE_URL;
-const BookArt = () => <img className="chap-art" src={`${BASE}icones/livre-anecdotes.svg`} width="30" height="30" alt="" />;
+const BookArt = () => <img className="chap-art" src={`${BASE}icones/livre-anecdotes.svg`} width="28" height="28" alt="" />;
 const FireArt = () => <img className="chap-art" src={`${BASE}icones/feu-legendes.svg`} width="30" height="30" alt="" />;
 
 function Entry({ kind, art, kicker, title, text, link, onGo }) {
