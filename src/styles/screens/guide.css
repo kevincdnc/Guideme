@@ -1464,6 +1464,7 @@ details.sources[open] > summary {
   color: inherit;
   font: inherit;
   font-size: var(--fs-md);
+  font-weight: var(--fw-medium);
   cursor: pointer;
 }
 .crumb-pop-cta:hover {
@@ -1479,7 +1480,7 @@ details.sources[open] > summary {
   border-radius: var(--r-sm);
   background: var(--white-a8);
   font-size: var(--fs-md);
-  font-weight: var(--fw-regular);
+  font-weight: var(--fw-medium);
   white-space: nowrap;
   opacity: 1;
 }
