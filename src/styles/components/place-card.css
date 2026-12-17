@@ -22,9 +22,12 @@
   padding: var(--sp-6) var(--sp-12) var(--sp-6) var(--sp-6);
   border-radius: var(--r-sm);
 }
-.place-card:hover {
-  border-color: var(--line-2);
-  background: var(--g-50);
+/* survol : seulement avec une souris (sur téléphone, le survol restait collé sur la dernière carte touchée : fond gris) */
+@media (hover: hover) {
+  .place-card:hover {
+    border-color: var(--line-2);
+    background: var(--g-50);
+  }
 }
 .place-card.is-soon h3 {
   color: var(--ink-2);
@@ -158,6 +161,10 @@
   .place-card:active {
     transform: scale(.97);
     transition: transform .12s ease;
+  }
+  /* appui sur ★ ou ✓ : la carte ne s'enfonce pas (sinon le bouton bougeait sous le doigt et le toucher se perdait) */
+  .place-card:active:has(.pc-flags:active) {
+    transform: none;
   }
   /* =====================================================================
      Retours : cartes du carrousel, typo des compteurs, filtres compacts, progression en 2 étapes
@@ -360,7 +367,12 @@
 .pc-flag--done:hover:not(.is-on) {
   color: var(--flag-done);
 }
-.pc-flag:hover .pc-tip,
+@media (hover: hover) {
+  .pc-flag:hover .pc-tip {
+    opacity: 1;
+    transform: translate(0, -50%);
+  }
+}
 .pc-flag:focus-visible .pc-tip {
   opacity: 1;
   transform: translate(0, -50%);

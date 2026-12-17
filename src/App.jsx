@@ -672,11 +672,11 @@ export default function App() {
           ) : (
             <div className="sheet-list">
               {visible.length === 0 && <p className="sidebar-empty">{emptyText({ tag, query })}</p>}
-              {/* dans la liste, toucher un lieu ouvre directement sa fiche */}
+              {/* dans la liste, toucher un lieu ouvre directement sa fiche : pas de sélection affichée (contour noir) */}
               {/* du plus légendaire au moins exceptionnel, comme sur ordinateur */}
               {/* sans filtre : sommaire par pays (Cornouaille puis Léon) ; avec un filtre : liste simple des résultats */}
               {(() => {
-                const card = (p, i) => <PlaceCard key={p.id} place={p} eager={i < 4} selected={selected === p.id} onOpen={open} onSelect={open} visited={visited.includes(p.id)} onToggleVisited={toggleVisited} wanted={wanted.includes(p.id)} onToggleWanted={toggleWanted} />;
+                const card = (p, i) => <PlaceCard key={p.id} place={p} eager={i < 4} selected={false} onOpen={open} onSelect={open} visited={visited.includes(p.id)} onToggleVisited={toggleVisited} wanted={wanted.includes(p.id)} onToggleWanted={toggleWanted} />;
                 return actives.length || legend || query.trim() ? visible.map(card) : sommaireList(visible, card);
               })()}
             </div>

@@ -55,7 +55,7 @@ export default function useSheetDrag({ sheet, setT, miniY, openSheet, closeSheet
   };
   // Liste : en haut de liste, tirer vers le bas fait descendre la feuille sous le doigt
   const sheetListDrag = {
-    onTouchStart: (e) => { const list = e.currentTarget.querySelector('.sheet-list'); const inList = list?.contains(e.target); if ((!inList || list.scrollTop <= 0) && !e.target.closest('.tag-menu')) startDrag(e.touches[0].clientY, e.touches[0].clientX, 'list'); },
+    onTouchStart: (e) => { const list = e.currentTarget.querySelector('.sheet-list'); const inList = list?.contains(e.target); if ((!inList || list.scrollTop <= 0) && !e.target.closest('.tag-menu, .pc-flags')) startDrag(e.touches[0].clientY, e.touches[0].clientX, 'list'); },
     onTouchMove: (e) => moveDrag(e.touches[0].clientY, e.touches[0].clientX, e),
     onTouchEnd: () => { endDrag(); },
   };
