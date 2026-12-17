@@ -245,6 +245,27 @@
   }
 }
 
+/* ── .bar-share ── */
+/* Partager, discret, à gauche de « Visité » dans la barre de lecture (fiche pleine page sur ordinateur seulement) */
+.bar-share {
+  display: none;
+}
+@media (min-width: 900px) {
+  .guide--full .bar-actions .bar-share {
+    display: inline-flex;
+    justify-content: center;
+    width: 38px;
+    padding: 0;
+    border-color: transparent !important;
+    background: none;
+    color: var(--ink-3);
+  }
+  .guide--full .bar-actions .bar-share:hover {
+    background: var(--g-100);
+    color: var(--ink);
+  }
+}
+
 /* ── .fav-btn ── */
 .guide-actions .fav-btn:not(.is-on):hover {
   color: var(--ink) !important;

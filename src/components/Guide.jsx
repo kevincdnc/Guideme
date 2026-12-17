@@ -282,6 +282,10 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
           ))}
         </nav>
         <div className="bar-actions" role="group" aria-label="Mes drapeaux">
+          <button className="action-btn bar-share has-pop" data-track="partager-fiche" onClick={share} aria-label="Partager">
+            <Icon name="share" size={18} stroke={2} />
+            <span className="pop pop--btn" role="tooltip" aria-hidden="true"><b>Partager</b></span>
+          </button>
           <button role="checkbox" aria-checked={isVisited} className={`action-btn visit-btn ${isVisited ? 'is-checked' : ''}`} onClick={() => toggleVisited(place.id)}>
             <span className="visit-box">{isVisited && <svg className="draw-check" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" pathLength="1" /></svg>}</span>
             {isVisited ? 'Visité' : 'Déjà visité'}

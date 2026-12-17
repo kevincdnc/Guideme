@@ -1083,11 +1083,12 @@ details.sources[open] > summary {
   /* barre de lecture (titre, sections, drapeaux) : seulement au défilement, sous la barre GuideMe */
   .guide--modal.guide--full .guide-bar {
     top: max(0px, calc(var(--sp-64) + var(--sp-8) - var(--fiche-off, 0px)));
-    left: max(var(--sp-12), calc((100% - var(--modal-w)) / 2));
-    right: max(var(--sp-12), calc((100% - var(--modal-w)) / 2));
-    padding-left: var(--sp-24);
-    padding-right: var(--sp-24);
-    border-radius: 0 0 var(--r-md) var(--r-md);
+    /* fond sur toute la largeur ; le contenu reste calé sur la colonne de la fiche */
+    left: 0;
+    right: 0;
+    padding-left: calc(max(var(--sp-12), (100% - var(--modal-w)) / 2) + var(--sp-24));
+    padding-right: calc(max(var(--sp-12), (100% - var(--modal-w)) / 2) + var(--sp-24));
+    border-radius: 0;
   }
   .guide--full .guide-bar:not(.is-compact) {
     visibility: hidden;
