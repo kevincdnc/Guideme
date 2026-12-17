@@ -387,7 +387,7 @@
   scrollbar-width: none;
   scroll-behavior: smooth;
   width: 100% !important;
-  gap: var(--sp-4);
+  gap: 1px;
 }
 .hero-strip-item {
   flex: 0 0 auto;
@@ -474,6 +474,10 @@
   }
 }
 @media (max-width: 899px) {
+  /* même filet blanc de 1 px sous la barre GuideMe qu'entre deux photos */
+  .hero-strip {
+    padding-top: 1px;
+  }
   .hero-strip-track {
     height: 225px !important;
   }
@@ -1063,12 +1067,12 @@ details.sources[open] > summary {
     column-gap: calc(var(--sp-64) * 2);
     justify-content: center;
   }
-  /* photos bord à bord sous la barre noire (76 px), séparées d'elle par le même blanc qu'entre deux photos */
+  /* photos bord à bord sous la barre noire (72 px), séparées d'elle par le même filet blanc qu'entre deux photos (1 px) */
   .guide--full .hero-strip {
     margin-left: calc(-1 * var(--sp-12));
     margin-right: calc(-1 * var(--sp-12));
-    margin-top: calc(var(--sp-64) + var(--sp-12));
-    padding-top: var(--sp-4);
+    margin-top: calc(var(--sp-64) + var(--sp-8));
+    padding-top: 1px;
     border-radius: 0;
     overflow: hidden;
   }
