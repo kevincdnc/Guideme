@@ -17455,5 +17455,13 @@ export default [
     ],
     "origin": "Textes anciens (Cambry, Fréminville, Flaubert) — grille 5/10",
     "score": 5
+  },
+  {
+    "id": "cap-pointe-du-raz-photo-mevel",
+    "place": "pointe-du-raz",
+    "type": "note",
+    "title": "À vérifier : retrouver la photo de Jean Mével",
+    "text": "L'anecdote « Le guide qui suspendait les dames » parle d'une photo qui « a fait le tour du monde ». Une version est reproduite dans le livre Cap-Sizun (Duigou et Le Boulanger, 2005, p. 227), créditée « Collection particulière, tous droits réservés » : pas publiable sans autorisation. Recherche en ligne (décembre 2026) : rien trouvé. Demander à la famille Mével (Lescoff), à la mairie de Plogoff ou à la maison de site si un tirage peut être publié avec leur accord.",
+    "origin": "Livre « Cap-Sizun » (Duigou et Le Boulanger, 2005), p. 227"
   }
 ];
