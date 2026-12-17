@@ -1236,6 +1236,11 @@ details.sources[open] > summary {
   display: flex;
   margin-top: var(--sp-8);
 }
+/* un seul menu à la fois (le survol l'emporte sur le focus d'un autre) ; fermé juste après un changement de fiche */
+.crumbs:hover .crumb-terr:focus-within:not(:hover) .crumb-pop,
+.crumbs.is-shut .crumb-pop {
+  display: none;
+}
 /* en-tête : drapeau, nom, « N pépites · X visitées », pourcentage et barre de progression verte */
 .crumb-pop-head {
   display: grid;

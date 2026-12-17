@@ -3,7 +3,7 @@
 // puis la liste (pays : ses pépites ; grand pays : les plus proches du lieu, hors du pays), et en bas
 // « Voir sur la carte » (action principale), la page du territoire et l'Explorer.
 // Un clic sur un territoire ouvre sa page pays (pays/<id>/).
-import { useMemo } from 'react';
+import { useMemo, useState } from 'react';
 import { PLACES, grandPaysOf, regionOf } from '../data/placesLight.js';
 import { nearbyPlaces } from '../data/links.js';
 import { sized } from '../lib/img.js';
@@ -63,7 +63,11 @@ function Menu({ r, all, label, rows, visited, page, onMap, onExplore }) {
   );
 }
 
-export default function FicheCrumbs({ place, visited, onMap, onMapRegion, onOpen, onExplore }) {
+export default function FicheCrumbs({ place, visited, onMap, onMapRegion, onOpen: open, onExplore }) {
+  // Après un choix dans un menu (autre fiche), le menu se referme : on retire le focus et on masque les menus
+  // jusqu'à ce que la souris quitte le territoire survolé.
+  const [shut, setShut] = useState(false);
+  const onOpen = (id) => { document.activeElement?.blur(); setShut(true); open(id); };
   const region = regionOf(place.id);
   const gp = grandPaysOf(region);
   const spots = useMemo(() => (region ? listOf(region) : []), [region]);
@@ -71,13 +75,13 @@ export default function FicheCrumbs({ place, visited, onMap, onMapRegion, onOpen
   const around = useMemo(() => (gp ? nearbyPlaces(place, 40).filter(({ place: p }) => gp.ids.includes(p.id) && !region.ids.includes(p.id)).slice(0, 5) : []), [place, gp, region]);
   const sep = <span className="crumb-sep" aria-hidden="true">/</span>;
   const terr = (r, menu) => (
-    <span className="crumb-terr">
+    <span className="crumb-terr" onMouseLeave={() => setShut(false)}>
       <a className="crumb-terr-btn" href={`${BASE}pays/${r.id}/`} aria-haspopup="true"><span className="crumb-flag"><TerritoryFlag region={r} /></span>{r.label}</a>
       {menu}
     </span>
   );
   return (
-    <nav className="crumbs" aria-label="Fil d'Ariane">
+    <nav className={`crumbs ${shut ? 'is-shut' : ''}`} aria-label="Fil d'Ariane">
       <a href={BASE} onClick={(e) => { if (plainClick(e)) { e.preventDefault(); onMap(); } }}><Icon name="map" size={14} /> Carte</a>
       {gp && <>{sep}{terr(gp, (
         <Menu r={gp} all={gpAll} visited={visited} label="Les plus proches d'ici"
