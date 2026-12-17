@@ -157,7 +157,7 @@ export default function ExplorePage({ visited, onOpen, desktop }) {
       ) : (
         <div className="ex-empty" ref={emptyLogo}>
           <BrandMark className="ex-empty-logo" />
-          <p><b>Rien à l'horizon avec ces filtres.</b><br />Le phare a beau balayer, aucune pépite ne correspond.</p>
+          <p><b>Rien à l'horizon avec ces filtres.</b><br />Aucune pépite ne correspond.</p>
           <button type="button" className="tag ex-sel" onClick={clear}><Icon name="close" size={13} stroke={2.6} /> Effacer les filtres</button>
         </div>
       )}
