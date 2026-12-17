@@ -102,7 +102,7 @@ export default function ExplorePage({ visited, onOpen, desktop }) {
 
   return (
     <main className="ex-main">
-      <h1 className="ex-h1">Explorer les pépites du Finistère</h1>
+      <h1 className="ex-h1">Explorer les <span className="ex-h1-mark">pépites du Finistère</span></h1>
       <p className="ex-lead">{ALL.length} pépites racontées, de la Cornouaille au Léon.</p>
       <label className="ex-search">
         <Icon name="search" size={desktop ? 22 : 20} />
