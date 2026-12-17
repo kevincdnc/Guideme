@@ -316,6 +316,8 @@ export default function App() {
     ...(query.trim() ? [{ key: 'q', label: `« ${query.trim()} »`, icon: <Icon name="search" size={14} stroke={2.4} />, remove: () => setQuery('') }] : []),
   ];
   const conquest = landing && zone === landing.id ? conquestTitle(landing.id) : null;
+  // Titre de la colonne (ordinateur) et du panneau (mobile) : suit la liste perso ouverte (visitées, to-do)
+  const heroTitle = tag === 'visited' ? 'Mes pépites déjà visitées' : tag === 'wanted' ? 'Ma to-do list' : `${conquest || 'À la conquête du Finistère'}\u00a0!`;
   const deskTitle = deskActives.length ? listLabel({ tag, types, prots, zone, n: visible.length, query }) : `${visible.length > 1 ? 'Pépites' : 'Pépite'} made in Penn\u2011ar\u2011Bed`;
   const clearFilters = () => { setTag(null); setTypes([]); setProts([]); setLegend(false); setQuery(''); changeZone(null); };
   // une ligne : la phrase suit les filtres ; au-delà de 3 filtres, une mention générique
@@ -615,7 +617,7 @@ export default function App() {
               onTag={changeTag} onZone={changeZone} onTypes={changeTypes} onProts={changeProts} onClear={clearFilters} onClose={() => setFiltersOpen(false)} />
           ) : (<>
           {/* Titre « X pépites made in Penn-ar-Bed » + bouton Filtrer ; filtres actifs au-dessus des résultats */}
-          <h1 className="side-hero">{conquest || 'À la conquête du Finistère'}&nbsp;!</h1>
+          <h1 className="side-hero">{heroTitle}</h1>
           {/* ordinateur : compteur, Filtrer et visitées / to-do restent collés sous la barre au défilement */}
           <div className="side-sticky">
           <div className="side-head">
@@ -624,7 +626,8 @@ export default function App() {
               <Icon name="sliders" size={16} stroke={2.2} />Filtrer{deskActives.length > 0 && <span className="sheet-filter-n">{deskActives.length}</span>}
             </button>
           </div>
-          {(visibleWanted > 0 || visibleVisited > 0) && (
+          {/* raccourcis « visitées » / « to-do » : la ligne n'existe que s'il y a un bouton à afficher (pas d'espace vide) */}
+          {((visibleVisited > 0 && tag !== 'visited') || (visibleWanted > 0 && tag !== 'wanted')) && (
             <div className="side-actives">
               <span className="sidebar-status">
                 {visibleVisited > 0 && tag !== 'visited' && (
@@ -658,7 +661,7 @@ export default function App() {
         <div className={`rail-wrap ${sheet === 'list' ? 'is-list' : ''} ${sheet === 'mini' ? 'is-mini' : ''} ${fromList ? 'from-list' : ''}`} ref={railWrapRef} {...(sheet === 'list' ? sheetListDrag : panelSwipe)}>
           <button className="sheet-handle" aria-label={sheet === 'list' ? 'Revenir à la carte' : `Afficher la liste (${visible.length})`} aria-expanded={sheet === 'list'} {...sheetDrag}><i /></button>
           {/* titre d'accueil, comme sur ordinateur : visible tant que la liste n'est pas ouverte en plein écran */}
-          {sheet !== 'list' && <h1 className="sheet-hero">{conquest || 'À la conquête du Finistère'}&nbsp;!</h1>}
+          {sheet !== 'list' && <h1 className="sheet-hero">{heroTitle}</h1>}
           <SheetRow count={visible.length} label={sheetLabel} nActive={actives.length} onOpen={() => setFiltersOpen(true)} />
           {sheet !== 'list' ? (
             <div className="rail" ref={railRef} onScroll={handleRailScroll}>
