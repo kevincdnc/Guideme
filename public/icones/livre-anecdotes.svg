@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="170 160 930 930">
+  <!-- Livre GuideMe (anecdotes) : calques du fond vers le dessus. Couleurs dans les dégradés ci-dessous. -->
+  <defs>
+    <!-- dos et quatrième de couverture : orange qui fonce vers le bas -->
+    <linearGradient id="dos" x1="0" y1="300" x2="0" y2="1015" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F59A02"/><stop offset=".72" stop-color="#E57803"/><stop offset="1" stop-color="#C85503"/>
+    </linearGradient>
+    <!-- reflet clair sur le bas de la couverture arrière -->
+    <linearGradient id="dos-reflet" x1="330" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFC20A" stop-opacity=".9"/><stop offset=".5" stop-color="#FFBA08"/><stop offset="1" stop-color="#FFAE05" stop-opacity=".6"/>
+    </linearGradient>
+    <!-- pages : ombre en haut sous la couverture, crème au milieu -->
+    <linearGradient id="pages" x1="0" y1="812" x2="0" y2="952" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E4B386"/><stop offset=".28" stop-color="#F5E3CA"/><stop offset=".75" stop-color="#F9ECD8"/><stop offset="1" stop-color="#F0D7BA"/>
+    </linearGradient>
+    <linearGradient id="pages-gauche" x1="280" y1="0" x2="380" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#D99A62" stop-opacity=".55"/><stop offset="1" stop-color="#D99A62" stop-opacity="0"/>
+    </linearGradient>
+    <!-- tranche de la couverture (dessous) -->
+    <linearGradient id="tranche" x1="280" y1="0" x2="1060" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#EB8604"/><stop offset=".12" stop-color="#DA6A02"/><stop offset=".85" stop-color="#CC5C02"/><stop offset="1" stop-color="#C04E02"/>
+    </linearGradient>
+    <!-- face de la couverture : jaune lumineux à gauche, orangé à droite -->
+    <linearGradient id="couverture" x1="215" y1="0" x2="1080" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#EE8A02"/><stop offset=".04" stop-color="#F8A402"/><stop offset=".09" stop-color="#FCC207"/>
+      <stop offset=".14" stop-color="#FDDC3A"/><stop offset=".22" stop-color="#FCCA12"/><stop offset=".5" stop-color="#FCBC04"/>
+      <stop offset=".9" stop-color="#FCAA02"/><stop offset=".97" stop-color="#F89508"/><stop offset="1" stop-color="#EC8006"/>
+    </linearGradient>
+    <linearGradient id="couverture-lumiere" x1="0" y1="185" x2="0" y2="780" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFE36A" stop-opacity=".55"/><stop offset=".12" stop-color="#FFE36A" stop-opacity="0"/>
+      <stop offset=".93" stop-color="#FFD84A" stop-opacity="0"/><stop offset="1" stop-color="#FFD84A" stop-opacity=".6"/>
+    </linearGradient>
+    <!-- nervures du dos -->
+    <linearGradient id="nervure" x1="215" y1="0" x2="380" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E06E00" stop-opacity=".9"/><stop offset=".6" stop-color="#F09A00" stop-opacity=".7"/><stop offset="1" stop-color="#F5A800" stop-opacity="0"/>
+    </linearGradient>
+    <!-- marque-page -->
+    <linearGradient id="signet" x1="0" y1="868" x2="0" y2="1082" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FDCD08"/><stop offset="1" stop-color="#F9BC00"/>
+    </linearGradient>
+    <linearGradient id="signet-bords" x1="408" y1="0" x2="568" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F2A600" stop-opacity=".6"/><stop offset=".2" stop-color="#F2A600" stop-opacity="0"/>
+      <stop offset=".8" stop-color="#F2A600" stop-opacity="0"/><stop offset="1" stop-color="#F2A600" stop-opacity=".6"/>
+    </linearGradient>
+    <filter id="flou" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="flou-fort" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="10"/></filter>
+    <clipPath id="clip-face"><path d="M240 300C246 232 296 186 385 184L900 183C990 183 1030 232 1036 300L1078 724C1081 755 1066 772 1040 774L400 779C320 781 270 790 236 806C216 815 200 808 199 790L203 700L222 450Z"/></clipPath>
+    <clipPath id="clip-livre"><path d="M240 300C246 232 296 186 385 184L900 183C990 183 1030 232 1036 300L1079 730C1080 752 1068 770 1062 790L1071 920C1073 975 1050 1012 990 1013L330 1013C250 1013 196 960 194 880L198 800L203 700L222 450Z"/></clipPath>
+  </defs>
+
+  <g id="livre">
+    <path id="dos-forme" fill="url(#dos)" d="M240 300C246 232 296 186 385 184L900 183C990 183 1030 232 1036 300L1079 730C1080 752 1068 770 1062 790L1071 920C1073 975 1050 1012 990 1013L330 1013C250 1013 196 960 194 880L198 800L203 700L222 450Z"/>
+    <g clip-path="url(#clip-livre)">
+      <rect id="dos-reflet-forme" x="320" y="962" width="690" height="34" rx="17" fill="url(#dos-reflet)" filter="url(#flou)"/>
+    </g>
+    <g id="dos-enroulement" clip-path="url(#clip-livre)" fill="none" stroke-linecap="round">
+      <path d="M380 786C280 790 236 830 236 885C236 940 280 982 380 984" stroke="#FFC31C" stroke-width="26" opacity=".75" filter="url(#flou)"/>
+      <path d="M330 1022C230 1020 186 960 186 880" stroke="#B94A02" stroke-width="22" opacity=".45" filter="url(#flou-fort)"/>
+    </g>
+    <path id="pages-forme" fill="url(#pages)" d="M1032 810L352 810C306 810 281 846 281 882C281 922 306 952 346 952L990 952C1018 952 1031 935 1031 905Z"/>
+    <path id="pages-ombre" fill="url(#pages-gauche)" d="M1032 810L352 810C306 810 281 846 281 882C281 922 306 952 346 952L990 952C1018 952 1031 935 1031 905Z"/>
+    <g id="pages-lignes" stroke="#E9CFAE" stroke-width="2.5" stroke-linecap="round" opacity=".7" fill="none">
+      <path d="M380 884H1015M360 908H1015M372 931H1010"/>
+    </g>
+    <path id="tranche-forme" fill="url(#tranche)" d="M264 822C292 800 334 781 400 779L1040 774C1052 773 1060 768 1064 760L1063 795C1055 806 1044 812 1032 813L352 813C318 813 296 822 280 836Z"/>
+    <path id="couverture-forme" fill="url(#couverture)" d="M240 300C246 232 296 186 385 184L900 183C990 183 1030 232 1036 300L1078 724C1081 755 1066 772 1040 774L400 779C320 781 270 790 236 806C216 815 200 808 199 790L203 700L222 450Z"/>
+    <g clip-path="url(#clip-face)">
+      <path id="couverture-lumiere-forme" fill="url(#couverture-lumiere)" d="M240 300C246 232 296 186 385 184L900 183C990 183 1030 232 1036 300L1078 724C1081 755 1066 772 1040 774L400 779C320 781 270 790 236 806C216 815 200 808 199 790L203 700L222 450Z"/>
+      <g id="nervures" fill="none" stroke="url(#nervure)" stroke-width="30" stroke-linecap="round" filter="url(#flou)">
+        <path d="M205 360C250 320 300 296 380 280"/>
+        <path d="M200 714C250 688 300 674 380 664"/>
+      </g>
+    </g>
+    <path id="signet-ombre" fill="#B4560A" opacity=".35" transform="translate(0 6)" filter="url(#flou)" d="M420 868H556Q568 868 568 880V1070Q568 1086 554 1078L488 1035L422 1078Q408 1086 408 1070V880Q408 868 420 868Z"/>
+    <path id="signet-forme" fill="url(#signet)" d="M420 868H556Q568 868 568 880V1070Q568 1086 554 1078L488 1035L422 1078Q408 1086 408 1070V880Q408 868 420 868Z"/>
+    <path id="signet-bords-forme" fill="url(#signet-bords)" d="M420 868H556Q568 868 568 880V1070Q568 1086 554 1078L488 1035L422 1078Q408 1086 408 1070V880Q408 868 420 868Z"/>
+    <path id="hermine" fill="#FFFDF8" fill-rule="evenodd" d="M665 255Q686 295 718 322Q686 346 665 384Q644 346 612 322Q644 295 665 255ZM583 353Q607 382 645 400Q607 418 583 446Q557 418 516 400Q557 382 583 353ZM747 353Q772 382 812 400Q772 418 747 446Q722 418 684 400Q722 382 747 353ZM665 400C652 470 606 566 531 630Q586 612 621 618C606 652 640 684 665 702C690 684 724 652 709 618Q744 612 799 630C724 566 678 470 665 400Z"/>
+  </g>
+</svg>
