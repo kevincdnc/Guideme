@@ -1422,7 +1422,8 @@
   display: flex;
   align-items: center;
   gap: var(--sp-6);
-  margin: var(--sp-24) var(--sp-4) var(--sp-12);
+  /* web et mobile : 24 px au-dessus et 14 px en dessous, écart de 4 px entre cartes compris */
+  margin: calc(var(--sp-16) + var(--sp-4)) var(--sp-4) calc(var(--sp-6) + var(--sp-4));
   font: var(--fw-semibold) var(--fs-md)/var(--lh-tight) var(--font, 'Inter Variable', sans-serif);
   color: var(--g-500);
 }
@@ -1457,14 +1458,6 @@
   flex: none;
   box-shadow: none !important;
   border: 0 !important;
-}
-@media (min-width: 900px) {
-  .sidebar-list .som-h {
-    margin: var(--sp-16) var(--sp-4) var(--sp-4);
-  }
-  .sidebar-list .som-h:first-child {
-    margin-top: var(--sp-4);
-  }
 }
 
 /* ── .lg-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
