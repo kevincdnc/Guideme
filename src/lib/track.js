@@ -109,3 +109,6 @@ export function initTrack() {
   // ville trouvée à la géolocalisation (code INSEE et nom), avec ou sans compte
   window.addEventListener('gm-city', (e) => send({ n: 'geo', l: `${e.detail.code}:${e.detail.name.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-')}` }));
 }
+
+// Geste compté sans clic sur un élément data-track (ex. première recherche tapée dans l'Explorer)
+export const trackCta = (label) => send({ n: 'cta', l: label });

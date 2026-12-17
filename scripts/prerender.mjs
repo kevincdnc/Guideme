@@ -406,6 +406,20 @@ export default function prerender({ base, site }) {
         write('confidentialite', render(head({ title, desc, url, ld }), body));
       }
 
+      // ---------- Explorer : catalogue de toutes les pépites (l'app s'y ouvre, filtres dans l'adresse) ----------
+      {
+        const n = places.length;
+        const url = `${site}explorer/`;
+        const title = `Explorer les ${n} pépites du Finistère | ${BRAND}`;
+        const desc = 'Toutes les pépites du Finistère en un coup d\'œil : phares, sites naturels, patrimoine, légendes… Cherche un lieu, une commune, et filtre par type ou par territoire.';
+        const rank = (id) => { const i = RANK.indexOf(id); return i < 0 ? 999 : i; };
+        const list = [...places].sort((a, b) => rank(a.id) - rank(b.id));
+        const body = `<article class="seo-article"><h1>Explorer les pépites du Finistère</h1><ul>${list.map((p) => `<li><a href="${base}lieu/${p.id}/">${esc(p.title)}</a> · ${esc(p.commune.split(' · ')[0])}</li>`).join('')}</ul></article>`;
+        const ld = { '@context': 'https://schema.org', '@graph': [ORG, { '@type': 'CollectionPage', '@id': `${url}#page`, url, name: title, description: desc, inLanguage: 'fr-FR', publisher: { '@id': `${site}#org` } }, { '@type': 'ItemList', numberOfItems: n, itemListElement: list.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: pageUrl(p), name: p.shortTitle })) }] };
+        write('explorer', render(head({ title, desc, url, img: OG_HOME, ld }), body));
+        sitemap.push({ url, lastmod: gitDate('src/data/places'), images: [] });
+      }
+
       // ---------- 404 (GitHub Pages) ----------
       fs.writeFileSync(path.join(outDir, '404.html'), shell
         .replace(/<title>[\s\S]*?<\/title>/, `<title>Page introuvable | ${BRAND}</title>`)

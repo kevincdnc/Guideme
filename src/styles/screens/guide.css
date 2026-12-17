@@ -1193,22 +1193,24 @@ details.sources[open] > summary {
   height: 100%;
   border-radius: var(--r-2xs);
 }
-/* Liste au survol : même info-bulle sombre que la fiche, sans flèche ; le haut transparent fait le pont avec le survol */
+/* Menu au survol d'un territoire : carte sombre aérée (drapeau, progression, liste, accès carte / page / Explorer) ;
+   le haut transparent fait le pont avec le survol */
 .crumb-pop {
   position: absolute;
   z-index: 60;
   top: 100%;
-  left: calc(var(--sp-12) * -1);
+  left: calc(var(--sp-20) * -1);
   display: none;
   flex-direction: column;
-  gap: var(--sp-8);
-  width: 280px;
-  padding: var(--sp-12) var(--sp-8) var(--sp-8);
-  border: 1px solid var(--white-a15);
-  border-radius: var(--r-md);
+  gap: var(--sp-16);
+  width: 360px;
+  padding: var(--sp-20);
+  border: 1px solid var(--white-a8);
+  border-radius: var(--r-lg);
   background: var(--g-900);
   color: var(--on-dark);
   box-shadow: var(--shadow-lg);
+  font-size: var(--fs-base);
   white-space: normal;
 }
 .crumb-pop::before {
@@ -1224,37 +1226,91 @@ details.sources[open] > summary {
   display: flex;
   margin-top: var(--sp-8);
 }
+/* en-tête : drapeau, nom, « N pépites · X visitées », pourcentage et barre de progression verte */
 .crumb-pop-head {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: var(--sp-12);
+}
+.crumb-pop-flag {
+  display: inline-flex;
+  height: 28px;
+}
+.crumb-pop-flag img {
+  width: auto;
+  height: 100%;
+  border-radius: var(--r-xs);
+}
+.crumb-pop-name {
   display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: var(--sp-8);
-  padding: 0 var(--sp-8);
+  flex-direction: column;
+  gap: var(--sp-2);
+  min-width: 0;
 }
-.crumb-pop-head b {
-  font-size: var(--fs-md);
+.crumb-pop-name b {
+  font-family: var(--font-title);
+  font-size: var(--fs-xl);
   font-weight: var(--fw-bold);
+  line-height: var(--lh-tight);
 }
-.crumb-pop-head small {
-  font-size: var(--fs-sm);
+.crumb-pop-name small {
+  font-size: var(--fs-md);
+  color: var(--white-a60);
+}
+.crumb-pop-name em {
+  font-style: normal;
+  font-weight: var(--fw-semibold);
+  color: var(--green-400);
+}
+.crumb-pop-pct {
+  font-family: var(--font-title);
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-bold);
+  line-height: 1;
+  color: var(--green-400);
+}
+.crumb-pop-bar {
+  grid-column: 1 / -1;
+  height: var(--sp-4);
+  overflow: hidden;
+  border-radius: var(--r-round);
+  background: var(--white-a8);
+}
+.crumb-pop-bar i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--green-500);
+}
+.crumb-pop-label {
+  padding-top: var(--sp-16);
+  border-top: 1px solid var(--white-a8);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-semibold);
+  letter-spacing: var(--ls-wide);
+  text-transform: uppercase;
   color: var(--white-a60);
 }
 .crumb-pop ul {
   display: flex;
   flex-direction: column;
-  max-height: 360px;
-  margin: 0;
+  gap: var(--sp-2);
+  margin: calc(var(--sp-8) * -1) calc(var(--sp-8) * -1) 0;
   padding: 0;
-  overflow-y: auto;
   list-style: none;
+}
+.crumb-pop ul.is-scroll {
+  max-height: 300px;
+  overflow-y: auto;
+  scrollbar-width: thin;
 }
 .crumbs .crumb-row {
   display: flex;
   align-items: center;
-  gap: var(--sp-8);
-  padding: var(--sp-6) var(--sp-8);
+  gap: var(--sp-12);
+  padding: var(--sp-8);
   border-radius: var(--r-sm);
-  font-weight: var(--fw-medium);
   opacity: 1;
 }
 .crumbs .crumb-row:hover {
@@ -1264,20 +1320,37 @@ details.sources[open] > summary {
   background: var(--white-a15);
   cursor: default;
 }
-.crumb-row-ico {
-  display: inline-flex;
+.crumb-row-img {
+  display: flex;
   flex: none;
+  width: 40px;
+  height: 40px;
+  overflow: hidden;
+  border-radius: var(--r-sm);
+  background: var(--g-700);
 }
-.crumbs .crumb-row svg {
-  opacity: 1;
+.crumb-row-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.crumb-row-img .img-fallback {
+  display: none;
 }
 .crumb-row-txt {
   display: flex;
   flex: 1;
   min-width: 0;
   flex-direction: column;
-  font-size: var(--fs-md);
+  gap: var(--sp-2);
   line-height: var(--lh-tight);
+}
+.crumb-row-txt b {
+  overflow: hidden;
+  font-size: var(--fs-base);
+  font-weight: var(--fw-semibold);
+  white-space: nowrap;
+  text-overflow: ellipsis;
 }
 .crumb-row-txt small {
   font-size: var(--fs-sm);
@@ -1285,34 +1358,67 @@ details.sources[open] > summary {
   color: var(--white-a60);
 }
 .crumb-row-done {
-  display: inline-flex;
+  display: grid;
   flex: none;
-  color: var(--green-400);
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: var(--r-round);
+  background: var(--green-500);
+  color: var(--g-0);
+}
+.crumbs .crumb-row-done svg {
+  opacity: 1;
+}
+/* pied : « Voir sur la carte » en bouton blanc, puis la page du territoire et l'Explorer, plus discrets */
+.crumb-pop-foot {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-8);
+  padding-top: var(--sp-16);
+  border-top: 1px solid var(--white-a8);
 }
 .crumb-pop-cta {
-  display: inline-flex;
+  display: flex;
   align-items: center;
   justify-content: center;
-  gap: var(--sp-4);
-  height: 36px;
+  gap: var(--sp-6);
+  height: 44px;
   border: 0;
   border-radius: var(--r-sm);
   background: var(--g-0);
   color: var(--g-900);
   font: inherit;
-  font-size: var(--fs-md);
+  font-size: var(--fs-base);
   font-weight: var(--fw-bold);
   cursor: pointer;
 }
-/* Cap Sizun : « Voir sur la carte », plus discret (contour léger, texte blanc) */
-.crumb-pop-cta--ghost {
-  border: 1px solid var(--white-a15);
-  background: none;
-  color: var(--on-dark);
-  font-weight: var(--fw-semibold);
+.crumb-pop-cta:hover {
+  background: var(--g-100);
 }
-.crumb-pop-cta--ghost:hover {
+.crumb-pop-ghosts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--sp-8);
+}
+.crumbs .crumb-pop-ghost {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-6);
+  height: 40px;
+  padding: 0 var(--sp-8);
+  border-radius: var(--r-sm);
   background: var(--white-a8);
+  font-size: var(--fs-md);
+  white-space: nowrap;
+  opacity: 1;
+}
+.crumbs .crumb-pop-ghost:hover {
+  background: var(--white-a15);
+}
+.crumbs .crumb-pop-ghost svg {
+  opacity: 1;
 }
 
 /* ── .hero-map-btn ── */

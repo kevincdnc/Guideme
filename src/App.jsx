@@ -11,6 +11,7 @@ const Guide = lazy(() => import('./components/Guide.jsx'));
 // la fiche sera de nouveau demandée à son ouverture
 const preloadGuide = () => import('./components/Guide.jsx').catch(() => {});
 const AccountPage = lazy(() => import('./components/Account.jsx'));
+const ExplorePage = lazy(() => import('./components/ExplorePage.jsx'));
 const GeoPrompt = lazy(() => import('./components/GeoPrompt.jsx'));
 const Auth = lazy(() => import('./components/Auth.jsx'));
 import Icon from './components/Icon.jsx';
@@ -19,7 +20,6 @@ import Brand, { BrandLoader } from './components/Brand.jsx';
 import PlaceCard from './components/PlaceCard.jsx';
 import ProgressFlag from './components/ProgressFlag.jsx';
 import ProfileMenu from './components/ProfileMenu.jsx';
-import Explorer from './components/Explorer.jsx';
 import FicheCrumbs from './components/FicheCrumbs.jsx';
 import MapPreview from './components/MapPreview.jsx';
 import ZoomChip, { ZoomBadge, createZoomStore } from './components/ZoomControls.jsx';
@@ -72,6 +72,8 @@ function readLanding() {
 const LANDING = typeof window !== 'undefined' ? readLanding() : null;
 // adresse écrite autrement (/capsizun/, /Cap-Sizun) : remise sous sa forme officielle
 if (LANDING && location.pathname !== `${BASE}${LANDING.id}/`) history.replaceState(null, '', `${BASE}${LANDING.id}/${location.search}`);
+// Page Explorer : guideme.bzh/explorer/ (catalogue de toutes les pépites, filtres dans l'adresse)
+const readExplore = () => /^\/explorer\/?$/.test(location.pathname.slice(BASE.length - 1));
 const homeUrl = (landing) => (landing ? `${BASE}${landing.id}/` : BASE);
 // Arrivée directe sur une fiche (lien partagé, moteur de recherche) : pas d'écran de chargement,
 // la fiche s'affiche tout de suite et la carte se prépare derrière.
@@ -162,6 +164,7 @@ export default function App() {
     return () => ro.disconnect();
   });
   const [route, setRoute] = useState(readRoute);
+  const [exploring, setExploring] = useState(readExplore);
   const [selected, setSelected] = useState(() => readRoute());
   const fromRail = useRef(false);
   const railJump = useRef(0); // défilement du carrousel fait par le code (et non au doigt)
@@ -324,7 +327,7 @@ export default function App() {
   const sheetLabel = conquest && actives.length === 1 && !query.trim() ? `${visible.length > 1 ? 'Pépites' : 'Pépite'} à conquérir` : actives.length > 3 ? `pépite${visible.length > 1 ? 's' : ''} pour tes ${actives.length} filtres`
     : `${listLabel({ tag, types, prots, zone, n: visible.length, query })}${actives.length || query?.trim() ? '' : ' made in Penn-ar-Bed'}`.replace(/^pépite/, 'Pépite');
   useEffect(() => {
-    const on = () => { const r = readRoute(); setRoute(r); if (r) setSelected(r); };
+    const on = () => { const r = readRoute(); setRoute(r); setExploring(readExplore()); if (r) setSelected(r); };
     window.addEventListener('popstate', on);
     window.addEventListener('hashchange', on);
     return () => { window.removeEventListener('popstate', on); window.removeEventListener('hashchange', on); };
@@ -335,12 +338,12 @@ export default function App() {
   // Titre de l'onglet, description et adresse canonique : les mêmes que les pages statiques (src/data/seo.js)
   useEffect(() => {
     const homeTitle = 'Que voir dans le Finistère ? Les pépites à découvrir | GuideMe.bzh';
-    document.title = place ? seoTitle(place) : homeTitle;
+    document.title = place ? seoTitle(place) : exploring ? 'Explorer les pépites du Finistère | GuideMe.bzh' : homeTitle;
     const set = (sel, make, attr, val) => { let el = document.head.querySelector(sel); if (!el) { el = make(); document.head.appendChild(el); } el.setAttribute(attr, val); };
     const site = `${location.origin}${BASE}`;
-    set('link[rel="canonical"]', () => Object.assign(document.createElement('link'), { rel: 'canonical' }), 'href', place ? `${site}lieu/${place.id}/` : site);
+    set('link[rel="canonical"]', () => Object.assign(document.createElement('link'), { rel: 'canonical' }), 'href', place ? `${site}lieu/${place.id}/` : exploring ? `${site}explorer/` : site);
     if (place) set('meta[name="description"]', () => Object.assign(document.createElement('meta'), { name: 'description' }), 'content', seoDescription(place));
-  }, [place]);
+  }, [place, exploring]);
 
   // Desktop : la fiche se pose par-dessus la navigation, la carte reste visible à droite
   const panelW = desktop ? Math.round(Math.max(560, Math.min(window.innerWidth * 0.44, 680))) : 0;
@@ -383,7 +386,7 @@ export default function App() {
     if (readRoute() === id) return;
     if (readRoute()) history.replaceState(null, '', `${BASE}lieu/${id}/`);
     else { openedInApp.current = true; history.pushState(null, '', `${BASE}lieu/${id}/`); }
-    setRoute(id); setSelected(id);
+    setRoute(id); setSelected(id); setExploring(false);
   }, []);
   const close = useCallback(() => {
     if (openedInApp.current) { openedInApp.current = false; history.back(); }
@@ -433,17 +436,19 @@ export default function App() {
     const off = when('mapReady', () => { timer = setTimeout(() => (t.id ? select(t.id) : showRegion(t.region)), 160); });
     return () => { off(); clearTimeout(timer); };
   }, [place]); // eslint-disable-line react-hooks/exhaustive-deps
-  // Explorer : pop-over (ordinateur) ou plein écran (mobile). Depuis la carte, un lieu choisi est mis en avant
-  // sur la carte ; depuis une fiche, sa fiche s'ouvre.
-  const [explore, setExplore] = useState(null); // { region, anchor }
-  const exploreBtn = useRef(null);
+  // Explorer : page entière (guideme.bzh/explorer/), au-dessus de la carte. Ouverte depuis une fiche, la jauge
+  // ou le menu d'un territoire du fil d'Ariane (filtré sur ce territoire). « Fermer » revient d'où l'on vient.
+  const exploreInApp = useRef(false);
   const openExplorer = (region = null) => {
-    if (!desktop) { setExplore({ region }); return; }
-    if (!place) { setExplore({ region, anchor: { top: 12, left: SIDEBAR_W + 12 } }); return; }
-    const b = exploreBtn.current?.getBoundingClientRect();
-    setExplore({ region, anchor: b ? { top: b.bottom + 12, left: Math.max(12, Math.min(b.left, window.innerWidth - 732)) } : { top: 100, right: 12 } });
+    if (readExplore()) return;
+    exploreInApp.current = true;
+    history.pushState(null, '', `${BASE}explorer/${region ? `?t=${region.id}` : ''}`);
+    setExploring(true); setRoute(null);
   };
-  useEffect(() => { setExplore(null); }, [route]);
+  const closeExplorer = () => {
+    if (exploreInApp.current) { exploreInApp.current = false; history.back(); return; }
+    history.pushState(null, '', homeUrl(landingRef.current)); setExploring(false);
+  };
   // Fiche (ordinateur) : la barre GuideMe n'est pas collée en haut, elle part avec la page au défilement
   // (confort de lecture) ; la fiche défile dans son propre conteneur, d'où le décalage suivi ici
   useEffect(() => {
@@ -689,7 +694,7 @@ export default function App() {
           visitedCount={allVisited.length} wantedCount={wanted.length}
           onTag={changeTag} onZone={changeZone} onTypes={changeTypes} onProts={changeProts} onClear={clearFilters} onClose={() => setFiltersOpen(false)} />
       )}
-      {welcomeOpen && !place && <Welcome onClose={closeWelcome} region={landing} />}
+      {welcomeOpen && !place && !exploring && <Welcome onClose={closeWelcome} region={landing} />}
       {cheer && <div className={`cheer ${cheer.big ? 'is-big' : ''}`} role="status" key={cheer.title + visited.length}><span className="cheer-ico">{cheer.big ? <Icon name="trophy" size={18} /> : cheer.type ? <TypeIcon name={cheer.type} size={22} mono="var(--green-500)" /> : <Icon name="check" size={16} stroke={3} />}</span><span className="cheer-txt"><strong>{cheer.title}</strong><small>{cheer.text}</small></span>{cheer.region && <span className="cheer-flag"><TerritoryFlag region={cheer.region} /></span>}</div>}
       {place && desktop && (
         // Ordinateur : la barre GuideMe reste à sa place et s'élargit sur toute la largeur au-dessus de la fiche
@@ -697,8 +702,7 @@ export default function App() {
           <Brand />
           {/* fil d'Ariane, juste à côté du logo : Carte › grand pays › pays › lieu (listes au survol des territoires) */}
           <div className="crumbs-slot">
-            <FicheCrumbs place={place} visited={visited} exploreRef={exploreBtn} onMap={close} onMapRegion={goMapRegion} onOpen={open}
-              onExplore={(r) => (explore ? setExplore(null) : openExplorer(r))} />
+            <FicheCrumbs place={place} visited={visited} onMap={close} onMapRegion={goMapRegion} onOpen={open} onExplore={openExplorer} />
           </div>
           <button className="bar-btn" data-track="fiche-carte" onClick={() => goMapPlace(place.id)}><Icon name="map" size={17} /> Carte</button>
           <ProgressFlag region={landing} visited={visited} onSignIn={() => setSignIn('stats')} onAccount={(t = 0) => setAccount(t)} onExplore={() => openExplorer()} />
@@ -710,14 +714,34 @@ export default function App() {
           // Mobile : barre GuideMe en haut de la fiche (logo, Explorer, compte), qui défile avec la page
           <header className="topbar topbar--fiche" onClickCapture={logoToMap}>
             <Brand />
-            <button className="bar-btn" data-track="explorer" onClick={() => openExplorer()} aria-haspopup="dialog">Explorer <Icon name="chevron" size={14} stroke={2.6} dir="down" /></button>
+            <a className="bar-btn" data-track="explorer" href={`${BASE}explorer/`} onClick={(e) => { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); openExplorer(); }}><Icon name="search" size={14} stroke={2.4} /> Explorer</a>
             <ProfileMenu onOpen={open} onAccount={(t = 0) => setAccount(t)} />
           </header>
         )} /></Suspense>}
-      {explore && (
-        <Explorer visited={visited} currentId={place?.id || selected} initialRegion={explore.region?.id} mobile={!desktop} anchor={explore.anchor} onClose={() => setExplore(null)}
-          onPick={(id) => { setExplore(null); if (place) open(id); else select(id); }}
-          onShowRegion={(r) => { setExplore(null); if (place) goMapRegion(r); else showRegion(r); }} />
+      {exploring && !place && (
+        <div className="explore">
+          {desktop ? (
+            <header className="brand-bar fiche-bar explore-bar" onClickCapture={(e) => { if (e.target.closest('.brand') && !(e.metaKey || e.ctrlKey || e.shiftKey)) { e.preventDefault(); closeExplorer(); } }}>
+              <Brand />
+              <div className="crumbs-slot">
+                <nav className="crumbs" aria-label="Fil d'Ariane">
+                  <a href={BASE} onClick={(e) => { if (!(e.metaKey || e.ctrlKey || e.shiftKey)) { e.preventDefault(); closeExplorer(); } }}><Icon name="map" size={14} /> Carte</a>
+                  <span className="crumb-sep" aria-hidden="true">/</span><span aria-current="page">Explorer</span>
+                </nav>
+              </div>
+              <button className="bar-btn" data-track="explorer-carte" onClick={closeExplorer}><Icon name="map" size={17} /> Carte</button>
+              <ProgressFlag region={landing} visited={visited} onSignIn={() => setSignIn('stats')} onAccount={(t = 0) => setAccount(t)} />
+              <ProfileMenu onOpen={open} onAccount={(t = 0) => setAccount(t)} />
+            </header>
+          ) : (
+            <header className="topbar topbar--fiche" onClickCapture={(e) => { if (e.target.closest('.brand') && !(e.metaKey || e.ctrlKey || e.shiftKey)) { e.preventDefault(); closeExplorer(); } }}>
+              <Brand />
+              <button className="bar-btn" data-track="explorer-carte" onClick={closeExplorer}><Icon name="map" size={14} /> Carte</button>
+              <ProfileMenu onOpen={open} onAccount={(t = 0) => setAccount(t)} />
+            </header>
+          )}
+          <Suspense fallback={null}><ExplorePage visited={visited} desktop={desktop} onOpen={open} /></Suspense>
+        </div>
       )}
       {geoAsk && <Suspense fallback={null}><GeoPrompt denied={geoAsk === 'denied'} onClose={() => setGeoAsk(null)} onAccept={() => mapRef.current?.locate()} onSignIn={() => { setGeoAsk(null); setSignIn(true); }} /></Suspense>}
       {gate && <Suspense fallback={null}><Auth place={getPlace(gate)} onClose={() => { if (auth.get().status === 'signed' && !progress.get().visited[gate]?.on) toggleVisited(gate); setGate(null); }} onGuest={() => setGate(null)} /></Suspense>}

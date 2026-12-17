@@ -1,0 +1,138 @@
+// Page Explorer (guideme.bzh/explorer/) : le catalogue de toutes les pépites, en grille de photos.
+// Recherche (sans accents), types en tags avec leur nombre, territoire, distinctions, « masquer mes visitées ».
+// Les filtres sont gardés dans l'adresse (?q=…&type=phare&t=cap-sizun) : une recherche se partage, et
+// chaque ouverture de la page est comptée dans la mesure d'audience (page vue /explorer/).
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { PLACES, TAGS, GRANDS_PAYS, REGIONS, RANK, primaryTagOf } from '../data/placesLight.js';
+import { TAG_BY_ID, ZONE_SUBJECT, countLabel, norm, searchText } from '../lib/listLabels.js';
+import { sized } from '../lib/img.js';
+import { trackCta } from '../lib/track.js';
+import Icon from './Icon.jsx';
+import TypeIcon from './TypeIcon.jsx';
+import SafeImg from './SafeImg.jsx';
+import { TerritoryFlag } from './Territory.jsx';
+
+const BASE = import.meta.env.BASE_URL;
+const rankOf = (id) => { const i = RANK.indexOf(id); return i < 0 ? 999 : i; };
+const ALL = PLACES.filter((p) => p.available).sort((a, b) => rankOf(a.id) - rankOf(b.id));
+const TERRS = [...GRANDS_PAYS, ...REGIONS];
+const terrOf = (id) => TERRS.find((r) => r.id === id) || null;
+const inTerr = (r) => (r ? ALL.filter((p) => r.ids.includes(p.id)) : ALL);
+const TYPES = TAGS.map((t) => ({ ...t, n: ALL.filter((p) => p.tags?.includes(t.id)).length })).filter((t) => t.n);
+// « Toute la Cornouaille », « Tout le Léon »
+const allOf = (r) => { const z = ZONE_SUBJECT[r.id] || r.label; return z.startsWith('La ') ? `Toute la ${z.slice(3)}` : `Tout ${z.replace(/^Le /, 'le ')}`; };
+const plainClick = (e) => !(e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1);
+
+function readUrl() {
+  const q = new URLSearchParams(location.search);
+  return { q: q.get('q') || '', type: TAG_BY_ID[q.get('type')] ? q.get('type') : null, terr: terrOf(q.get('t')), medal: q.get('medaille') === '1', hide: q.get('cacher') === 'visitees' };
+}
+
+function Card({ p, done, onOpen, eager }) {
+  const img = p.thumb || p.hero?.src;
+  const type = TAG_BY_ID[primaryTagOf(p)];
+  const medals = p.records?.length || 0;
+  return (
+    <li>
+      <a className="ex-card" href={`${BASE}lieu/${p.id}/`} data-track="explorer-fiche" onClick={(e) => { if (plainClick(e)) { e.preventDefault(); onOpen(p.id); } }}>
+        <span className="ex-card-img">
+          {img && <SafeImg src={sized(img, 640)} alt="" loading={eager ? 'eager' : 'lazy'} decoding="async" />}
+          {done && <span className="ex-card-done"><Icon name="check" size={13} stroke={3} /> Visité</span>}
+        </span>
+        <b>{p.shortTitle}</b>
+        <small>
+          {p.commune.split(' · ')[0]}{type && ` · ${type.label}`}
+          {medals > 0 && <span className="ex-card-medal" aria-label={`${medals} distinction${medals > 1 ? 's' : ''}`}><Icon name="medalSolid" size={13} /> {medals}</span>}
+        </small>
+      </a>
+    </li>
+  );
+}
+
+export default function ExplorePage({ visited, onOpen, desktop }) {
+  const init = useMemo(readUrl, []);
+  const [q, setQ] = useState(init.q);
+  const [type, setType] = useState(init.type);
+  const [terr, setTerr] = useState(init.terr);
+  const [medal, setMedal] = useState(init.medal);
+  const [hide, setHide] = useState(init.hide);
+  const inputRef = useRef(null);
+  const searched = useRef(false);
+  // ordinateur : on peut taper tout de suite ; mobile : pas de clavier qui surgit à l'arrivée
+  useEffect(() => { if (desktop) inputRef.current?.focus({ preventScroll: true }); }, [desktop]);
+  // filtres → adresse (sans nouvelle entrée dans l'historique)
+  useEffect(() => {
+    const s = new URLSearchParams();
+    if (q.trim()) s.set('q', q.trim());
+    if (type) s.set('type', type);
+    if (terr) s.set('t', terr.id);
+    if (medal) s.set('medaille', '1');
+    if (hide) s.set('cacher', 'visitees');
+    const url = `${BASE}explorer/${s.toString() ? `?${s}` : ''}`;
+    if (location.pathname + location.search !== url) history.replaceState(history.state, '', url);
+  }, [q, type, terr, medal, hide]);
+  const onSearch = (v) => {
+    setQ(v);
+    if (v.trim() && !searched.current) { searched.current = true; trackCta('explorer-recherche'); }
+  };
+
+  const base = useMemo(() => {
+    const n = norm(q.trim());
+    return inTerr(terr).filter((p) => (!n || searchText(p).includes(n)) && (!medal || p.records?.length) && (!hide || !visited.includes(p.id)));
+  }, [q, terr, medal, hide, visited]);
+  const list = type ? base.filter((p) => p.tags?.includes(type)) : base;
+  const actives = !!(q.trim() || type || terr || medal || hide);
+  const clear = () => { setQ(''); setType(null); setTerr(null); setMedal(false); setHide(false); };
+
+  return (
+    <main className="ex-main">
+      <h1 className="ex-h1">Explorer les pépites du Finistère</h1>
+      <p className="ex-lead">{ALL.length} pépites racontées, de la Cornouaille au Léon.</p>
+      <label className="ex-search">
+        <Icon name="search" size={desktop ? 22 : 20} />
+        <input ref={inputRef} type="search" value={q} onChange={(e) => onSearch(e.target.value)} placeholder="Un lieu, une commune, un phare…" aria-label="Chercher une pépite" enterKeyHint="search" />
+        {q && <button type="button" className="ex-clear" onClick={() => { setQ(''); inputRef.current?.focus(); }} aria-label="Effacer la recherche"><Icon name="close" size={16} stroke={2.6} /></button>}
+      </label>
+      <div className="ex-filters">
+        <div className="ex-chips" role="group" aria-label="Types">
+          <button type="button" className={`tag ex-chip ${!type ? 'is-on' : ''}`} aria-pressed={!type} onClick={() => setType(null)}>Tout <small>{base.length}</small></button>
+          {TYPES.map((t) => {
+            const n = base.filter((p) => p.tags?.includes(t.id)).length;
+            return (
+              <button key={t.id} type="button" className={`tag ex-chip ${type === t.id ? 'is-on' : ''}`} aria-pressed={type === t.id} data-track={`explorer-type-${t.id}`} disabled={!n && type !== t.id}
+                onClick={() => setType(type === t.id ? null : t.id)}>
+                <TypeIcon name={t.type} size={16} />{t.label}<small>{n}</small>
+              </button>
+            );
+          })}
+        </div>
+        <div className="ex-row2">
+          <label className={`tag ex-sel ${terr ? 'is-on' : ''}`}>
+            {terr ? <span className="crumb-flag"><TerritoryFlag region={terr} /></span> : <Icon name="map" size={15} />}
+            <select value={terr?.id || ''} onChange={(e) => setTerr(terrOf(e.target.value))} aria-label="Territoire" data-track="explorer-territoire">
+              <option value="">Tout le Finistère</option>
+              {GRANDS_PAYS.map((g) => (
+                <optgroup key={g.id} label={g.label}>
+                  <option value={g.id}>{allOf(g)} ({inTerr(g).length})</option>
+                  {g.pays.filter((r) => inTerr(r).length).map((r) => <option key={r.id} value={r.id}>{r.label} ({inTerr(r).length})</option>)}
+                </optgroup>
+              ))}
+            </select>
+            <Icon name="chevron" size={13} stroke={2.4} dir="down" />
+          </label>
+          <button type="button" className={`tag ex-sel ${medal ? 'is-on' : ''}`} aria-pressed={medal} data-track="explorer-distinctions" onClick={() => setMedal(!medal)}><Icon name="medalSolid" size={15} /> Avec distinction</button>
+          {visited.length > 0 && <button type="button" className={`tag ex-sel ${hide ? 'is-on' : ''}`} aria-pressed={hide} data-track="explorer-masquer-visitees" onClick={() => setHide(!hide)}><Icon name="check" size={14} stroke={2.6} /> Masquer mes visitées</button>}
+        </div>
+      </div>
+      <p className="ex-count" aria-live="polite">
+        <b>{list.length}</b> {countLabel(type, list.length, q).replace(' à découvrir', '')}
+        {actives && <button type="button" className="ex-reset" onClick={clear}>Effacer les filtres</button>}
+      </p>
+      {list.length ? (
+        <ul className="ex-grid">{list.map((p, i) => <Card key={p.id} p={p} done={visited.includes(p.id)} onOpen={onOpen} eager={i < 8} />)}</ul>
+      ) : (
+        <p className="ex-empty">Aucune pépite ne correspond. <button type="button" className="ex-reset" onClick={clear}>Effacer les filtres</button></p>
+      )}
+    </main>
+  );
+}
