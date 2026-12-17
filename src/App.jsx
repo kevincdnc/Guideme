@@ -461,6 +461,11 @@ export default function App() {
     history.pushState(null, '', `${BASE}explorer/${region ? `?t=${region.id}` : ''}`);
     setExploring(true); setRoute(null);
   };
+  // « Carte » du fil d'Ariane (fiche, Explorer) : toujours la carte, jamais un retour arrière vers la page précédente
+  const toMap = () => {
+    openedInApp.current = false; exploreInApp.current = false;
+    history.pushState(null, '', homeUrl(landingRef.current)); setRoute(null); setExploring(false);
+  };
   const closeExplorer = () => {
     if (exploreInApp.current) { exploreInApp.current = false; history.back(); return; }
     history.pushState(null, '', homeUrl(landingRef.current)); setExploring(false);
@@ -718,7 +723,7 @@ export default function App() {
           <Brand />
           {/* fil d'Ariane, juste à côté du logo : Carte › grand pays › pays › lieu (listes au survol des territoires) */}
           <div className="crumbs-slot">
-            <FicheCrumbs place={place} visited={visited} onMap={close} onMapRegion={goMapRegion} onOpen={open} onExplore={openExplorer} />
+            <FicheCrumbs place={place} visited={visited} onMap={toMap} onMapRegion={goMapRegion} onOpen={open} onExplore={openExplorer} />
           </div>
           <button className="bar-btn" data-track="fiche-carte" onClick={() => goMapPlace(place.id)}><Icon name="map" size={17} /> Carte</button>
           <ProgressFlag region={landing} visited={visited} onSignIn={() => setSignIn('stats')} onAccount={(t = 0) => setAccount(t)} onExplore={() => openExplorer()} />
@@ -741,18 +746,18 @@ export default function App() {
               <Brand />
               <div className="crumbs-slot">
                 <nav className="crumbs" aria-label="Fil d'Ariane">
-                  <a href={BASE} onClick={(e) => { if (!(e.metaKey || e.ctrlKey || e.shiftKey)) { e.preventDefault(); closeExplorer(); } }}><Icon name="map" size={14} /> Carte</a>
+                  <a href={BASE} onClick={(e) => { if (!(e.metaKey || e.ctrlKey || e.shiftKey)) { e.preventDefault(); toMap(); } }}><Icon name="map" size={14} /> Carte</a>
                   <span className="crumb-sep" aria-hidden="true">/</span><span aria-current="page">Explorer</span>
                 </nav>
               </div>
-              <button className="bar-btn" data-track="explorer-carte" onClick={closeExplorer}><Icon name="map" size={17} /> Carte</button>
+              <button className="bar-btn" data-track="explorer-carte" onClick={toMap}><Icon name="map" size={17} /> Carte</button>
               <ProgressFlag region={landing} visited={visited} onSignIn={() => setSignIn('stats')} onAccount={(t = 0) => setAccount(t)} />
               <ProfileMenu onOpen={open} onAccount={(t = 0) => setAccount(t)} />
             </header>
           ) : (
             <header className="topbar topbar--fiche" onClickCapture={(e) => { if (e.target.closest('.brand') && !(e.metaKey || e.ctrlKey || e.shiftKey)) { e.preventDefault(); closeExplorer(); } }}>
               <Brand />
-              <button className="bar-btn" data-track="explorer-carte" onClick={closeExplorer}><Icon name="map" size={14} /> Carte</button>
+              <button className="bar-btn" data-track="explorer-carte" onClick={toMap}><Icon name="map" size={14} /> Carte</button>
               <ProfileMenu onOpen={open} onAccount={(t = 0) => setAccount(t)} />
             </header>
           )}

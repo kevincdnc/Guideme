@@ -1398,18 +1398,17 @@ details.sources[open] > summary {
   align-items: center;
   justify-content: center;
   gap: var(--sp-6);
-  height: 44px;
+  height: 40px;
   border: 0;
   border-radius: var(--r-sm);
-  background: var(--g-0);
-  color: var(--g-900);
+  background: var(--white-a8);
+  color: inherit;
   font: inherit;
-  font-size: var(--fs-base);
-  font-weight: var(--fw-bold);
+  font-size: var(--fs-md);
   cursor: pointer;
 }
 .crumb-pop-cta:hover {
-  background: var(--g-100);
+  background: var(--white-a15);
 }
 .crumb-pop-ghosts {
   display: grid;
