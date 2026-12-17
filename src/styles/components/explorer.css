@@ -141,29 +141,43 @@
 .ex-dd-veil {
   display: none;
 }
-/* types sur une seule ligne : le « + » ouvre la liste complète ; la copie de mesure est invisible */
-.ex-chips {
-  position: relative;
+/* types sur une seule ligne qui défile, fondue sur les bords ; le « + » reste calé à droite */
+.ex-types {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-8);
+  min-width: 0;
+}
+.ex-filters .ex-chips {
+  flex: 1;
   flex-wrap: nowrap;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+  overscroll-behavior-x: contain;
+}
+.ex-filters .ex-chips::-webkit-scrollbar {
+  display: none;
+}
+.ex-chips.is-fade-end {
+  mask-image: linear-gradient(to right, var(--g-900) calc(100% - var(--sp-48)), transparent);
+}
+.ex-chips.is-fade-start {
+  mask-image: linear-gradient(to right, transparent, var(--g-900) var(--sp-48));
+}
+.ex-chips.is-fade-start.is-fade-end {
+  mask-image: linear-gradient(to right, transparent, var(--g-900) var(--sp-48), var(--g-900) calc(100% - var(--sp-48)), transparent);
+}
+.ex-chips .ex-chip {
+  flex: none;
 }
 .ex-more {
   justify-content: center;
   aspect-ratio: 1;
   padding: 0;
   background: var(--white-a95);
-}
-.ex-chips .ex-dd--end {
-  margin-left: auto;
-}
-.ex-chips-measure {
-  position: absolute;
-  top: 0;
-  left: 0;
-  display: flex;
-  gap: inherit;
-  visibility: hidden;
-  pointer-events: none;
-  white-space: nowrap;
 }
 .ex-dd--end .ex-dd-pop {
   left: auto;

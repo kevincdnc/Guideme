@@ -2,7 +2,7 @@
 // Recherche (sans accents), types en tags avec leur nombre, territoire, distinctions, « masquer mes visitées ».
 // Les filtres sont gardés dans l'adresse (?q=…&type=phare&t=cap-sizun) : une recherche se partage, et
 // chaque ouverture de la page est comptée dans la mesure d'audience (page vue /explorer/).
-import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { PLACES, TAGS, GRANDS_PAYS, REGIONS, RANK, primaryTagOf } from '../data/placesLight.js';
 import { TAG_BY_ID, ZONE_SUBJECT, countLabel, norm, searchText } from '../lib/listLabels.js';
 import { sized } from '../lib/img.js';
@@ -133,16 +133,16 @@ export default function ExplorePage({ visited, wanted = [], onToggleVisited, onT
     return () => { clearTimeout(t); clearInterval(i); };
   }, [empty]);
 
-  // Types sur une seule ligne (ordinateur) : autant de tags que la largeur le permet, le reste dans le menu « + ».
-  // Une copie invisible de tous les tags sert à mesurer leur largeur.
+  // Types sur une seule ligne qui défile (ordinateur et mobile), fondue sur les bords ; le « + » reste calé à droite
+  // et ouvre la liste complète.
   const countOf = (t) => (t ? base.filter((p) => p.tags?.includes(t.id)).length : base.length);
-  const chip = (t, measure) => {
+  const chip = (t) => {
     const n = countOf(t);
     const on = t ? type === t.id : !type;
     return (
-      <button key={t?.id || 'tout'} type="button" className={`tag ex-chip ${on ? 'is-on' : ''}`} tabIndex={measure ? -1 : undefined}
-        aria-pressed={measure ? undefined : on} data-track={t && !measure ? `explorer-type-${t.id}` : undefined} disabled={t && !n && !on}
-        onClick={measure ? undefined : () => setType(t ? (on ? null : t.id) : null)}>
+      <button key={t?.id || 'tout'} type="button" className={`tag ex-chip ${on ? 'is-on' : ''}`}
+        aria-pressed={on} data-track={t ? `explorer-type-${t.id}` : undefined} disabled={t && !n && !on}
+        onClick={() => setType(t ? (on ? null : t.id) : null)}>
         {t && <TypeIcon name={t.type} size={16} />}{t ? t.label : 'Tout'}<small>{n}</small>
       </button>
     );
@@ -150,31 +150,18 @@ export default function ExplorePage({ visited, wanted = [], onToggleVisited, onT
   const typeOptions = [{ value: '', text: 'Tous les types', icon: <Icon name="grid" size={16} />, n: base.length },
     ...TYPES.map((t) => ({ value: t.id, text: t.label, icon: <TypeIcon name={t.type} size={16} />, n: countOf(t) }))];
   const chipsRef = useRef(null);
-  const measureRef = useRef(null);
-  const [fit, setFit] = useState(TYPES.length);
-  const [rowW, setRowW] = useState(0);
+  const [edges, setEdges] = useState({ start: true, end: false });
+  const onChipsScroll = () => {
+    const el = chipsRef.current; if (!el) return;
+    const start = el.scrollLeft <= 2; const end = el.scrollLeft + el.clientWidth >= el.scrollWidth - 2;
+    if (start !== edges.start || end !== edges.end) setEdges({ start, end });
+  };
   useEffect(() => {
-    if (!desktop || !chipsRef.current) return undefined;
-    const ro = new ResizeObserver(([e]) => setRowW(e.contentRect.width));
-    ro.observe(chipsRef.current);
+    const el = chipsRef.current; if (!el) return undefined;
+    onChipsScroll();
+    const ro = new ResizeObserver(onChipsScroll); ro.observe(el);
     return () => ro.disconnect();
-  }, [desktop]);
-  const countsKey = TYPES.map(countOf).join();
-  useLayoutEffect(() => {
-    if (!desktop) { setFit(TYPES.length); return; }
-    const m = measureRef.current;
-    if (!m || !rowW) return;
-    const els = [...m.children];
-    const gap = parseFloat(getComputedStyle(m).columnGap) || 0;
-    const w = els.map((el) => el.getBoundingClientRect().width);
-    const more = w.pop();
-    const total = w.reduce((a, x) => a + x + gap, -gap);
-    if (total <= rowW) { setFit(TYPES.length); return; }
-    let used = w[0] + gap + more; // « Tout » et le « + »
-    let k = 0;
-    while (k < TYPES.length && used + w[k + 1] + gap <= rowW) { used += w[k + 1] + gap; k += 1; }
-    setFit(k);
-  }, [desktop, rowW, countsKey]);
+  }, [base.length]); // eslint-disable-line react-hooks/exhaustive-deps
 
   return (
     <main className="ex-main">
@@ -186,20 +173,14 @@ export default function ExplorePage({ visited, wanted = [], onToggleVisited, onT
         {q && <button type="button" className="ex-clear" onClick={() => { setQ(''); inputRef.current?.focus(); }} aria-label="Effacer la recherche"><Icon name="close" size={16} stroke={2.6} /></button>}
       </label>
       <div className="ex-filters">
-        <div className="ex-chips" role="group" aria-label="Types" ref={chipsRef}>
-          {chip(null)}
-          {TYPES.slice(0, fit).map((t) => chip(t))}
-          {fit < TYPES.length && (
-            <ExSelect label="Types de lieux" track="explorer-types-plus" end btnClass="ex-more" on={!!type && TYPES.findIndex((t) => t.id === type) >= fit}
-              value={type || ''} onChange={(v) => setType(v || null)} text="Plus de types"
-              trigger={<Icon name="plus" size={16} stroke={2.4} />} options={typeOptions} />
-          )}
-          {desktop && (
-            <span className="ex-chips-measure" ref={measureRef} aria-hidden="true">
-              {chip(null, true)}{TYPES.map((t) => chip(t, true))}
-              <span className="tag ex-sel ex-more"><Icon name="plus" size={16} stroke={2.4} /></span>
-            </span>
-          )}
+        <div className="ex-types">
+          <div className={`ex-chips ${edges.start ? '' : 'is-fade-start'} ${edges.end ? '' : 'is-fade-end'}`} role="group" aria-label="Types" ref={chipsRef} onScroll={onChipsScroll}>
+            {chip(null)}
+            {TYPES.map((t) => chip(t))}
+          </div>
+          <ExSelect label="Types de lieux" track="explorer-types-plus" end btnClass="ex-more" on={false}
+            value={type || ''} onChange={(v) => setType(v || null)} text="Plus de types"
+            trigger={<Icon name="plus" size={16} stroke={2.4} />} options={typeOptions} />
         </div>
         <div className="ex-row2">
           <ExSelect label="Territoire" track="explorer-territoire" on={!!terr} value={terr?.id || ''} onChange={(v) => setTerr(terrOf(v))}
