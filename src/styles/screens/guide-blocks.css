@@ -2743,7 +2743,7 @@
 .lg-title {
   margin: var(--sp-8) 0 var(--sp-12);
   color: var(--lg-ink);
-  font: var(--fw-bold) var(--fs-2xl)/var(--lh-tight) var(--font) !important;
+  font: var(--fw-bold) var(--fs-xl)/var(--lh-tight) var(--font) !important;
   letter-spacing: var(--ls-snug) !important;
 }
 .lg-para {
