@@ -469,7 +469,7 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
         {/* 9. Infos pratiques (la carte et l'itinéraire sont dans la carte d'identité) */}
         <section id="sec-pratique" data-nav="pratique" className="section folds" data-chap="Y aller">
           <div className="section-head"><h2>Y aller</h2></div>
-          <GoBlock place={place} />
+          <GoBlock place={place} onMap={onMap} />
           {(place.practical?.length > 0 || place.access) && (
             <>
               <h3 className="practical-title">Infos pratiques</h3>

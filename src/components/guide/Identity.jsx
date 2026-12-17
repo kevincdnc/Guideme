@@ -197,10 +197,12 @@ export function VisitTags({ place }) {
   );
 }
 
-// Section « Y aller » : adresse et tags à gauche, bouton d'itinéraire (Google Maps, Waze, Plans) à droite
-export function GoBlock({ place }) {
+// Section « Y aller » : adresse et tags à gauche, bouton d'itinéraire (Google Maps, Waze, Plans) à droite ;
+// sur mobile (pas de colonne de droite), la mini-carte vient en tête du bloc
+export function GoBlock({ place, onMap }) {
   return (
     <div className="go-block">
+      <div className="go-map idc-map"><MiniMap place={place} overview onMap={onMap} /></div>
       <div className="go-block-info">
         <Address place={place} />
         <VisitTags place={place} />
