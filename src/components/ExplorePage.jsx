@@ -2,7 +2,7 @@
 // Recherche (sans accents), types en tags avec leur nombre, territoire, distinctions, « masquer mes visitées ».
 // Les filtres sont gardés dans l'adresse (?q=…&type=phare&t=cap-sizun) : une recherche se partage, et
 // chaque ouverture de la page est comptée dans la mesure d'audience (page vue /explorer/).
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { PLACES, TAGS, GRANDS_PAYS, REGIONS, RANK, primaryTagOf } from '../data/placesLight.js';
 import { TAG_BY_ID, ZONE_SUBJECT, countLabel, norm, searchText } from '../lib/listLabels.js';
 import { sized } from '../lib/img.js';
@@ -21,7 +21,10 @@ const ALL = PLACES.filter((p) => p.available).sort((a, b) => rankOf(a.id) - rank
 const TERRS = [...GRANDS_PAYS, ...REGIONS];
 const terrOf = (id) => TERRS.find((r) => r.id === id) || null;
 const inTerr = (r) => (r ? ALL.filter((p) => r.ids.includes(p.id)) : ALL);
-const TYPES = TAGS.map((t) => ({ ...t, n: ALL.filter((p) => p.tags?.includes(t.id)).length })).filter((t) => t.n);
+// types dans l'ordre d'affichage : Légendaire d'abord, puis du paysage à la ville
+const TYPE_ORDER = ['legende', 'nature', 'prehistoire', 'phare', 'histoire', 'ville', 'plage', 'port'];
+const TYPES = TAGS.map((t) => ({ ...t, n: ALL.filter((p) => p.tags?.includes(t.id)).length })).filter((t) => t.n)
+  .sort((a, b) => (TYPE_ORDER.indexOf(a.id) + 99) % 99 - (TYPE_ORDER.indexOf(b.id) + 99) % 99);
 // « Toute la Cornouaille », « Tout le Léon »
 const allOf = (r) => { const z = ZONE_SUBJECT[r.id] || r.label; return z.startsWith('La ') ? `Toute la ${z.slice(3)}` : `Tout ${z.replace(/^Le /, 'le ')}`; };
 // Labels (Grand Site de France, monument historique, Natura 2000…) : ceux portés par au moins une pépite
@@ -115,6 +118,49 @@ export default function ExplorePage({ visited, onOpen, desktop }) {
     return () => { clearTimeout(t); clearInterval(i); };
   }, [empty]);
 
+  // Types sur une seule ligne (ordinateur) : autant de tags que la largeur le permet, le reste dans le menu « + ».
+  // Une copie invisible de tous les tags sert à mesurer leur largeur.
+  const countOf = (t) => (t ? base.filter((p) => p.tags?.includes(t.id)).length : base.length);
+  const chip = (t, measure) => {
+    const n = countOf(t);
+    const on = t ? type === t.id : !type;
+    return (
+      <button key={t?.id || 'tout'} type="button" className={`tag ex-chip ${on ? 'is-on' : ''}`} tabIndex={measure ? -1 : undefined}
+        aria-pressed={measure ? undefined : on} data-track={t && !measure ? `explorer-type-${t.id}` : undefined} disabled={t && !n && !on}
+        onClick={measure ? undefined : () => setType(t ? (on ? null : t.id) : null)}>
+        {t && <TypeIcon name={t.type} size={16} />}{t ? t.label : 'Tout'}<small>{n}</small>
+      </button>
+    );
+  };
+  const typeOptions = [{ value: '', text: 'Tous les types', icon: <Icon name="grid" size={16} />, n: base.length },
+    ...TYPES.map((t) => ({ value: t.id, text: t.label, icon: <TypeIcon name={t.type} size={16} />, n: countOf(t) }))];
+  const chipsRef = useRef(null);
+  const measureRef = useRef(null);
+  const [fit, setFit] = useState(TYPES.length);
+  const [rowW, setRowW] = useState(0);
+  useEffect(() => {
+    if (!desktop || !chipsRef.current) return undefined;
+    const ro = new ResizeObserver(([e]) => setRowW(e.contentRect.width));
+    ro.observe(chipsRef.current);
+    return () => ro.disconnect();
+  }, [desktop]);
+  const countsKey = TYPES.map(countOf).join();
+  useLayoutEffect(() => {
+    if (!desktop) { setFit(TYPES.length); return; }
+    const m = measureRef.current;
+    if (!m || !rowW) return;
+    const els = [...m.children];
+    const gap = parseFloat(getComputedStyle(m).columnGap) || 0;
+    const w = els.map((el) => el.getBoundingClientRect().width);
+    const more = w.pop();
+    const total = w.reduce((a, x) => a + x + gap, -gap);
+    if (total <= rowW) { setFit(TYPES.length); return; }
+    let used = w[0] + gap + more; // « Tout » et le « + »
+    let k = 0;
+    while (k < TYPES.length && used + w[k + 1] + gap <= rowW) { used += w[k + 1] + gap; k += 1; }
+    setFit(k);
+  }, [desktop, rowW, countsKey]);
+
   return (
     <main className="ex-main">
       <h1 className="ex-h1">Explorer les <span className="ex-h1-mark">pépites du Finistère</span></h1>
@@ -125,17 +171,20 @@ export default function ExplorePage({ visited, onOpen, desktop }) {
         {q && <button type="button" className="ex-clear" onClick={() => { setQ(''); inputRef.current?.focus(); }} aria-label="Effacer la recherche"><Icon name="close" size={16} stroke={2.6} /></button>}
       </label>
       <div className="ex-filters">
-        <div className="ex-chips" role="group" aria-label="Types">
-          <button type="button" className={`tag ex-chip ${!type ? 'is-on' : ''}`} aria-pressed={!type} onClick={() => setType(null)}>Tout <small>{base.length}</small></button>
-          {TYPES.map((t) => {
-            const n = base.filter((p) => p.tags?.includes(t.id)).length;
-            return (
-              <button key={t.id} type="button" className={`tag ex-chip ${type === t.id ? 'is-on' : ''}`} aria-pressed={type === t.id} data-track={`explorer-type-${t.id}`} disabled={!n && type !== t.id}
-                onClick={() => setType(type === t.id ? null : t.id)}>
-                <TypeIcon name={t.type} size={16} />{t.label}<small>{n}</small>
-              </button>
-            );
-          })}
+        <div className="ex-chips" role="group" aria-label="Types" ref={chipsRef}>
+          {chip(null)}
+          {TYPES.slice(0, fit).map((t) => chip(t))}
+          {fit < TYPES.length && (
+            <ExSelect label="Types de lieux" track="explorer-types-plus" end btnClass="ex-more" on={!!type && TYPES.findIndex((t) => t.id === type) >= fit}
+              value={type || ''} onChange={(v) => setType(v || null)} text="Plus de types"
+              trigger={<Icon name="plus" size={16} stroke={2.4} />} options={typeOptions} />
+          )}
+          {desktop && (
+            <span className="ex-chips-measure" ref={measureRef} aria-hidden="true">
+              {chip(null, true)}{TYPES.map((t) => chip(t, true))}
+              <span className="tag ex-sel ex-more"><Icon name="plus" size={16} stroke={2.4} /></span>
+            </span>
+          )}
         </div>
         <div className="ex-row2">
           <ExSelect label="Territoire" track="explorer-territoire" on={!!terr} value={terr?.id || ''} onChange={(v) => setTerr(terrOf(v))}

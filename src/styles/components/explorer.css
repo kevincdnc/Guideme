@@ -48,11 +48,16 @@
   gap: var(--sp-12);
   height: 60px;
   padding: 0 var(--sp-20);
-  border: 2px solid var(--g-900);
+  border: 2px solid var(--line-2);
   border-radius: var(--r-md);
   background: var(--g-0);
   color: var(--ink-3);
   box-shadow: var(--shadow-sm);
+  transition: border-color .15s;
+}
+/* contour noir seulement quand on tape dedans */
+.ex-search:focus-within {
+  border-color: var(--g-900);
 }
 .ex-search input {
   flex: 1;
@@ -136,6 +141,31 @@
 }
 .ex-dd-veil {
   display: none;
+}
+/* types sur une seule ligne : le « + » ouvre la liste complète ; la copie de mesure est invisible */
+.ex-chips {
+  position: relative;
+  flex-wrap: nowrap;
+}
+.ex-more {
+  justify-content: center;
+  aspect-ratio: 1;
+  padding: 0;
+  background: var(--white-a95);
+}
+.ex-chips-measure {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: flex;
+  gap: inherit;
+  visibility: hidden;
+  pointer-events: none;
+  white-space: nowrap;
+}
+.ex-dd--end .ex-dd-pop {
+  left: auto;
+  right: 0;
 }
 .ex-dd-pop {
   position: absolute;

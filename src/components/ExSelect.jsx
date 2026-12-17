@@ -5,7 +5,8 @@ import { useEffect, useId, useRef, useState } from 'react';
 import Icon from './Icon.jsx';
 
 // options : [{ value, text, icon, n, group }] ; group = titre de section affiché avant l'option
-export default function ExSelect({ value, options, onChange, label, track, icon, text, on }) {
+// trigger : contenu du bouton à la place de « logo, texte, chevron » (ex. le « + » des types) ; end : menu aligné à droite
+export default function ExSelect({ value, options, onChange, label, track, icon, text, on, trigger, end, btnClass = '' }) {
   const [open, setOpen] = useState(false);
   const wrap = useRef(null);
   const list = useRef(null);
@@ -35,10 +36,10 @@ export default function ExSelect({ value, options, onChange, label, track, icon,
   };
 
   return (
-    <div className="ex-dd" ref={wrap}>
-      <button type="button" className={`tag ex-sel ${on ? 'is-on' : ''}`} aria-haspopup="listbox" aria-expanded={open} aria-controls={id} aria-label={`${label} : ${text}`} data-track={track}
+    <div className={`ex-dd ${end ? 'ex-dd--end' : ''}`} ref={wrap}>
+      <button type="button" className={`tag ex-sel ${btnClass} ${on ? 'is-on' : ''}`} aria-haspopup="listbox" aria-expanded={open} aria-controls={id} aria-label={`${label} : ${text}`} data-track={track}
         onClick={() => setOpen(!open)} onKeyDown={(e) => { if (e.key === 'ArrowDown' && !open) { e.preventDefault(); setOpen(true); } }}>
-        {icon}{text}<Icon name="chevron" size={13} stroke={2.4} dir={open ? 'up' : 'down'} />
+        {trigger || <>{icon}{text}<Icon name="chevron" size={13} stroke={2.4} dir={open ? 'up' : 'down'} /></>}
       </button>
       {open && <>
         <span className="ex-dd-veil" aria-hidden="true" onClick={close} />
