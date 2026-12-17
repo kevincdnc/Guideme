@@ -175,6 +175,64 @@
   margin-top: var(--sp-12);
   text-decoration: none;
 }
+/* Y aller : adresse + tags à gauche, « Lancer l'itinéraire » à droite, entre deux filets */
+.go-block {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-24);
+  margin: var(--sp-8) 0 var(--sp-24);
+  padding: var(--sp-20) 0;
+  border-top: 1px solid var(--g-200);
+  border-bottom: 1px solid var(--g-200);
+}
+.go-block-info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-12);
+  min-width: 0;
+}
+.go-block .place-address {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.go-block .go-wrap {
+  flex: none;
+  width: 280px;
+}
+.visit-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-8);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+@media (max-width: 899px) {
+  .go-block {
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--sp-16);
+  }
+  .go-block .go-wrap {
+    width: auto;
+  }
+}
+/* Infos pratiques : l'accessibilité en tête, pictogramme couleur du niveau */
+.practical--rows li.practical-access > svg {
+  color: var(--green-700);
+}
+.practical--rows li.practical-access--partiel > svg {
+  color: var(--y-700);
+}
+.practical--rows li.practical-access--non > svg {
+  color: var(--g-500);
+}
+/* ligne de car à côté du titre « Sans voiture » */
+.practical--rows b .info-tag--line {
+  margin-left: var(--sp-8);
+}
 .practical-title {
   margin: var(--sp-8) 0 0;
   font: var(--fw-bold) var(--fs-lg)/var(--lh-tight) var(--font-title);

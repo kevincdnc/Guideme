@@ -23,7 +23,7 @@ function MarkerPin({ size = 18 }) {
 // level : 'oui' (adapté), 'partiel', 'non' (non adapté ou non visitable)
 const ACCESS_LABEL = { oui: 'Adapté aux personnes à mobilité réduite', partiel: 'Partiellement adapté', non: 'Non adapté aux personnes à mobilité réduite' };
 
-function AccessIcon({ level }) {
+export function AccessIcon({ level }) {
   return (
     <svg className={`access-ico access-ico--${level}`} width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <circle cx="11" cy="4" r="1.8" fill="currentColor" stroke="none" />
@@ -133,7 +133,7 @@ export function IdStrip({ place }) {
 
 // Carte d'identité : une ligne par info (libellé à gauche, valeur à droite), labels, puis carte carrée,
 // adresse et itinéraire dans le même bloc
-export function IdentityCard({ place, onRoute, onMap }) {
+export function IdentityCard({ place, onMap, onGo }) {
   const region = regionOf(place.id);
   const gp = grandPaysOf(region);
   const type = TAGS.find((t) => t.id === primaryTagOf(place));
@@ -176,7 +176,36 @@ export function IdentityCard({ place, onRoute, onMap }) {
       <div className="idc-map"><MiniMap place={place} overview onMap={onMap} /></div>
       {place.access && <AccessRow access={place.access} />}
       <Address place={place} />
-      <RouteMenu place={place} />
+      {/* « Y aller » descend à la section du même nom (adresse, accès, itinéraire) */}
+      {onGo
+        ? <button className="go-btn" data-track="y-aller" onClick={onGo}><Icon name="route" size={18} /> Y aller</button>
+        : <RouteMenu place={place} />}
+    </div>
+  );
+}
+
+// Tags de visite (couleur selon le cas) : accessibilité, puis ceux de la fiche (visit.tags : { label, tone: 'free' | 'paid' })
+const ACCESS_TONE = { oui: 'free', partiel: 'paid', non: 'neutral' };
+export function VisitTags({ place }) {
+  const tags = place.visit?.tags || [];
+  if (!place.access && !tags.length) return null;
+  return (
+    <ul className="visit-tags" aria-label="En bref">
+      {place.access && <li className={`info-tag info-tag--${ACCESS_TONE[place.access.level]}`}><AccessIcon level={place.access.level} />{place.access.label}</li>}
+      {tags.map((t) => <li key={t.label} className={`info-tag info-tag--${t.tone || 'neutral'}`}>{t.label}</li>)}
+    </ul>
+  );
+}
+
+// Section « Y aller » : adresse et tags à gauche, bouton d'itinéraire (Google Maps, Waze, Plans) à droite
+export function GoBlock({ place }) {
+  return (
+    <div className="go-block">
+      <div className="go-block-info">
+        <Address place={place} />
+        <VisitTags place={place} />
+      </div>
+      <RouteMenu place={place} label="Lancer l'itinéraire" />
     </div>
   );
 }

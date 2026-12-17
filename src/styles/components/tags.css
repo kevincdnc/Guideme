@@ -668,3 +668,45 @@ svg.type-icon {
 .access-ico--non {
   color: var(--g-400);
 }
+
+/* ── .info-tag ── */
+/* Petit tag d'information (Y aller : entrée gratuite, parking payant, accessibilité, ligne de car) :
+   mêmes mesures que les pastilles de chapitre, couleur selon le cas */
+.info-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-6);
+  padding: var(--sp-6) var(--sp-12);
+  border-radius: var(--r-round);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-none);
+  white-space: nowrap;
+  background: var(--g-100);
+  color: var(--g-700);
+}
+.info-tag svg {
+  flex: none;
+  width: 14px;
+  height: 14px;
+}
+.info-tag--free {
+  background: var(--green-50);
+  color: var(--green-700);
+}
+.info-tag--paid {
+  background: var(--y-100);
+  color: var(--y-900);
+}
+/* ligne de car : fond à la couleur officielle de la ligne (donnée de la fiche), texte blanc */
+.info-tag--line {
+  padding: var(--sp-4) var(--sp-8);
+  border-radius: var(--r-xs);
+  background: var(--line-c, var(--g-700));
+  color: var(--g-0);
+  text-decoration: none;
+  vertical-align: middle;
+}
+.info-tag--line:hover {
+  filter: brightness(.92);
+}

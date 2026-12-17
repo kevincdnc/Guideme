@@ -235,6 +235,8 @@ export default {
     label: 'Sentier adapté',
     text: "Depuis le parking, le chemin est plat jusqu'à la Maison de site. De là, le sentier central mène au sémaphore : 800 mètres en gravier compacté, avec quelques pentes naturelles, adapté aux personnes à mobilité réduite et aux poussettes. La navette dépose aussi devant le sémaphore. Deux fauteuils roulants sont prêtés sur demande à la Maison de site, et le parking compte une quinzaine de places adaptées. Toilettes adaptées près du parking, de la Maison de site et du sémaphore. Il est conseillé d'être accompagné.",
   },
+  // tags « En bref » de la section Y aller (tone : free = vert, paid = jaune)
+  visit: { tags: [{ label: 'Entrée gratuite', tone: 'free' }, { label: 'Parking payant', tone: 'paid' }] },
   practical: [
     {
       icon: 'car',
@@ -244,7 +246,8 @@ export default {
     {
       icon: 'bus',
       title: 'Sans voiture',
-      text: 'Autocars BreizhGo : ligne 53B le samedi, transport à la demande les autres jours.',
+      text: "Autocar BreizhGo depuis la gare routière de Quimper, via Audierne, jusqu'à l'arrêt « La Pointe du Raz ». Selon nos informations, la ligne dessert la pointe le samedi, avec un transport à la demande les autres jours : vérifie les horaires avant de partir.",
+      line: { net: 'BreizhGo', num: '953', color: '#e21272', url: 'https://www.breizhgo.bzh/itineraires-et-horaires/infos-trafic#app-trafic-info/departement_context=Finist%C3%A8re' },
     },
     {
       icon: 'users',
@@ -407,6 +410,8 @@ export default {
     },
   ],
   sources: [
+    { label: "Finistère Tourisme : dépliant Pointe du Raz 2026 (site accessible toute l'année, parking payant en saison)", url: 'https://www.toutcommenceenfinistere.com/wp-content/uploads/2026/03/2026-05-21-TCF_FlyerPointeDuRaz-pour-web_FRGB.pdf' },
+    { label: 'BreizhGo : horaires de la ligne 953 Quimper – Audierne – Plogoff', url: 'https://www.breizhgo.bzh/sites/default/files/inline-files/horaires-finistere-ligne953_0.pdf' },
     { label: "Serge Duigou et Jean-Michel Le Boulanger : Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein, Palantines, 2005" },
     { label: "Lucien Boulain : La Croix de Pennéarc'h (1895), transcription documents.cap-sizun.com", url: 'https://documents.cap-sizun.com/108-la-croix-de-pennearc-h.html' },
     { label: "Décision du 31 juillet 2019 renouvelant le label Grand Site de France (vise le décret de classement du 21 décembre 1987)", url: 'https://aida.ineris.fr/reglementation/decision-310719-relative-renouvellement-label-grand-site-france-pointe-raz-cap-sizun' },

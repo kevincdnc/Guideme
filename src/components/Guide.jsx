@@ -8,12 +8,11 @@ import { useTodo, useVisited } from '../state/index.js';
 import Brand from './Brand.jsx';
 import { AudioPlayer, buildBlocks } from './guide/audio.jsx';
 import { factIcon, factInfo, factKicker, isDate } from './guide/facts.js';
-import { IdStrip, IdentityCard, LighthouseSheet } from './guide/Identity.jsx';
+import { AccessIcon, GoBlock, IdStrip, IdentityCard, LighthouseSheet } from './guide/Identity.jsx';
 import { ChapterEntries, Medals } from './guide/Chapters.jsx';
 import { Legends } from './guide/Legends.jsx';
 import { FilmBlock, MediaTabs, SectionFigure } from './guide/Media.jsx';
 import { BASE, Fold, GuideCredit, Nearby, NearbyEnd } from './guide/parts.jsx';
-import { RouteModal } from './guide/Route.jsx';
 import { AnecdoteList, anecdoteSectionsOf } from './guide/Stories.jsx';
 import { Timeline } from './guide/Timeline.jsx';
 import Icon from './Icon.jsx';
@@ -64,7 +63,6 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
   const bodyParts = storyParts.slice(1).filter((s) => !s.fold);
   const foldParts = storyParts.slice(1).filter((s) => s.fold);
   const linkify = useLinkify(place);
-  const [routeOpen, setRouteOpen] = useState(false);
   const [storyOpen, setStoryOpen] = useState(false);
   const storyBlocks = useMemo(() => new Set([...(essentiel?.paragraphs.slice(leadCount).map((_, i) => `${essentiel.id}-${i + leadCount}`) || []), ...[...bodyParts, ...foldParts].flatMap((x) => x.paragraphs.map((_, i) => `${x.id}-${i}`))]), [place]); // eslint-disable-line react-hooks/exhaustive-deps
   const storyHasMore = storyBlocks.size > 0 || place.records?.length > 0 || !!place.film;
@@ -471,13 +469,19 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
         {/* 9. Infos pratiques (la carte et l'itinéraire sont dans la carte d'identité) */}
         <section id="sec-pratique" data-nav="pratique" className="section folds" data-chap="Y aller">
           <div className="section-head"><h2>Y aller</h2></div>
-          <div className="pratique-mobile"><IdentityCard place={place} onRoute={() => setRouteOpen(true)} onMap={onMap} /></div>
-          {place.practical?.length > 0 && (
+          <GoBlock place={place} />
+          {(place.practical?.length > 0 || place.access) && (
             <>
               <h3 className="practical-title">Infos pratiques</h3>
               <ul className="practical practical--rows">
-                {place.practical.map((x) => (
-                  <li key={x.title} className={x.icon === 'warn' ? 'is-warn' : ''}><Icon name={x.icon} size={18} /><span><b>{x.title}</b> {x.text}
+                {place.access && (
+                  <li className={`practical-access practical-access--${place.access.level}`}><AccessIcon level={place.access.level} /><span><b>Accessibilité · {place.access.label}</b> {place.access.text}</span></li>
+                )}
+                {(place.practical || []).map((x) => (
+                  <li key={x.title} className={x.icon === 'warn' ? 'is-warn' : ''}><Icon name={x.icon} size={18} /><span><b>{x.title}
+                    {/* ligne de car (line : { net, num, color, url }) : pastille à la couleur de la ligne, vers les horaires du réseau */}
+                    {x.line && <a className="info-tag info-tag--line" style={{ '--line-c': x.line.color }} href={x.line.url} target="_blank" rel="noopener" data-track="ligne-car" title={`${x.line.net} ligne ${x.line.num} : horaires`}><Icon name="bus" size={14} />{x.line.num}</a>}
+                  </b> {x.text}
                     {/* lien de réservation (option link : { label, url, track }) : clic compté dans nos stats (data-track) */}
                     {x.link && <a className="action-btn practical-link" href={x.link.url} target="_blank" rel="noopener" data-track={x.link.track}>{x.link.label} <Icon name="chevron" size={14} stroke={2.6} /></a>}
                   </span></li>
@@ -507,7 +511,7 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
 
         <aside className="guide-aside">
           <div className="aside-stack">
-            <IdentityCard place={place} onRoute={() => setRouteOpen(true)} onMap={onMap} />
+            <IdentityCard place={place} onMap={onMap} onGo={() => goTo('pratique')} />
             <Medals records={place.records} onOpen={showRecordText} />
           </div>
         </aside>
@@ -517,7 +521,6 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
         <div className="guide-after desk-only"><Nearby place={place} /></div>
         <div className="guide-after mobile-only"><NearbyEnd place={place} onMapRegion={onMapRegion} /></div>
         <GuideCredit id={place.id} />
-        {routeOpen && <RouteModal place={place} onClose={() => setRouteOpen(false)} />}
         <div className="guide-end" />
       </div>
 
