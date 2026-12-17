@@ -2276,6 +2276,16 @@
   }
 }
 
+/* Légendes : l'intro passe à la ligne après « oreille, » sur ordinateur seulement */
+.lg-intro-br {
+  display: none;
+}
+@media (min-width: 900px) {
+  .lg-intro-br {
+    display: inline;
+  }
+}
+
 /* ── .story ── */
 /* L'histoire : un récit continu, intertitres sans séparateurs */
 .story .story-part {
@@ -2407,7 +2417,7 @@
   display: block;
   height: 100%;
   border-radius: inherit;
-  background: linear-gradient(90deg, var(--g-700), var(--g-900));
+  background: var(--g-300);
   transition: width .35s cubic-bezier(.3,.9,.4,1);
 }
 .tlx-stops {
@@ -2449,9 +2459,9 @@
   transition: transform .2s, background .2s, color .2s, border-color .2s !important;
 }
 .tlx-stops li.is-past .tlx-dot {
-  background: var(--g-700) !important;
-  border-color: var(--g-700) !important;
-  color: var(--white-a85);
+  background: var(--g-300) !important;
+  border-color: var(--g-300) !important;
+  color: var(--g-0);
 }
 .tlx-stops li.is-on .tlx-dot {
   width: 32px !important;
@@ -2581,16 +2591,15 @@
   height: 32px;
   padding: 0;
   border-radius: 50%;
-  border: 1px solid var(--g-900);
-  background: var(--g-0);
+  border: 0;
+  background: var(--g-100);
   color: var(--ink);
   cursor: pointer;
 }
 .tlx-nav button:hover:not(:disabled) {
-  background: var(--y-50);
+  background: var(--g-200);
 }
 .tlx-nav button:disabled {
-  border-color: var(--g-200);
   color: var(--g-300);
   cursor: default;
 }
