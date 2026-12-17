@@ -74,7 +74,7 @@ export function Welcome({ onClose, region = null }) {
       <div className="wl-card">
         <header className="wl-head">
           <BrandMark className="wl-logo" />
-          <span className="wl-hello" role="img" aria-label="Demat (bonjour)"><span className="emoji wl-wave" aria-hidden="true">👋</span><img src={`${BASE}territoires/${region ? region.id : 'finistere'}.svg`} alt="" width="28" height="20" /></span>
+          <span className="wl-hello"><img src={`${BASE}territoires/${region ? region.id : 'finistere'}.svg`} alt="" width="28" height="20" /></span>
         </header>
         <div className="wl-sp" />
         <h2 id="welcome-title" className="wl-title">Connais-tu vraiment<br /><span className="wl-mark">{what}&nbsp;?</span></h2>

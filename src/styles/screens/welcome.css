@@ -301,13 +301,7 @@
   font: var(--fw-black) var(--fs-lg)/var(--lh-none) var(--font);
   color: var(--on-dark);
 }
-/* Salut : la main (+25 %) et le drapeau (+15 %), sans le mot « Demat » */
-.wl-wave {
-  display: inline-block;
-  transform: rotate(-8deg);
-  font-size: 1.25em;
-  line-height: 1;
-}
+/* En-tête : le drapeau seul (+15 %), sans « Demat » ni la main */
 .wl-hello img {
   width: auto;
   border-radius: var(--r-2xs);
