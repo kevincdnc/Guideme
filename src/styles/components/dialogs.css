@@ -315,9 +315,10 @@
 .geo-scrim {
   position: absolute;
   inset: 0;
-  background: var(--ink-a60);
-  backdrop-filter: blur(2px);
-  -webkit-backdrop-filter: blur(2px);
+  /* fond plus sombre et plus flou : l'attention va à la pop-up */
+  background: var(--ink-a85);
+  backdrop-filter: blur(var(--sp-4));
+  -webkit-backdrop-filter: blur(var(--sp-4));
 }
 .geo-box {
   position: relative;
@@ -1058,6 +1059,10 @@
 .auth .gate-box .geo-body {
   padding: var(--sp-32) var(--sp-24) var(--sp-8); /* 32 px entre l'illustration et le titre ; en bas, la zone « Plus tard » */
   text-align: center;
+}
+/* pop-up du 11e « Déjà visité » : 12 px de moins entre l'illustration (photo + tampon) et le titre */
+.auth .gate-box:not(.login-box) .geo-body {
+  padding-top: var(--sp-20);
 }
 /* connexion de base sur ordinateur : 8 px de plus sous l'illustration */
 @media (min-width: 900px) {

@@ -885,13 +885,19 @@
 /* ── .topbar--fiche ── */
 /* Fiche (mobile) : barre GuideMe en haut de la page, qui défile avec elle (rien de collé pendant la lecture) */
 @media (max-width: 899px) {
+  /* pleine largeur, collée en haut, sans arrondi (on gagne de la hauteur) ; 4 px de plus à droite de la photo de profil */
   .topbar.topbar--fiche {
     position: relative;
     top: auto;
     left: auto;
     right: auto;
     z-index: 1;
-    margin: calc(var(--sp-8) + var(--safe-top)) var(--sp-8) var(--sp-8);
+    margin: 0;
+    padding-top: calc(var(--sp-6) + var(--safe-top));
+    padding-right: calc(var(--sp-6) + var(--sp-4));
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
     gap: var(--sp-8);
   }
 }

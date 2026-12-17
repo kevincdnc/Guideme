@@ -511,7 +511,7 @@
     align-items: center;
     justify-content: center;
     gap: var(--sp-6);
-    border-radius: var(--r-md) !important;
+    border-radius: var(--r-sm) !important; /* même arrondi que les cartes des types au-dessus */
     border: 0;
     font-weight: var(--fw-bold);
   }
@@ -1300,7 +1300,7 @@
     padding: 0 !important;
     display: grid !important;
     grid-template-columns: repeat(4, 1fr);
-    gap: var(--sp-6);
+    gap: var(--sp-2);
     overflow: visible;
   }
   .pm-types::-webkit-scrollbar {
