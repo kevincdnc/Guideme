@@ -2628,7 +2628,7 @@
   /* Lancelot n'existe qu'en une graisse : un léger contour de la même couleur l'épaissit ;
      un peu de marge à gauche pour que les lettres qui débordent (S, A, J…) ne soient jamais coupées */
   padding-left: .08em;
-  -webkit-text-stroke: .03em currentColor;
+  -webkit-text-stroke: .05em currentColor;
   paint-order: stroke fill;
   font-weight: var(--fw-regular);
 }
