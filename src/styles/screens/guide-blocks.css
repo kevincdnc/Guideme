@@ -2614,13 +2614,24 @@
   font: var(--fw-regular) var(--fs-lg)/var(--lh-loose) var(--font) !important;
 }
 .lg-para--first::first-letter {
+  /* lettrine Lancelot sur 2 lignes ; repli flottant pour les navigateurs sans initial-letter (Firefox) */
   float: left;
   color: var(--lg-accent);
-  font-family: var(--font-brand);
-  font-size: 2.9em; /* lettrine sur 2 lignes */
-  line-height: var(--lh-none);
-  margin: var(--sp-4) var(--sp-8) 0 0;
+  font-family: 'Lancelot', var(--font-title);
+  font-size: 3.3em;
+  line-height: .78;
+  margin: var(--sp-6) var(--sp-8) 0 0;
   font-weight: var(--fw-regular);
+}
+@supports (initial-letter: 2) or (-webkit-initial-letter: 2) {
+  .lg-para--first::first-letter {
+    float: none;
+    -webkit-initial-letter: 2;
+    initial-letter: 2;
+    font-size: inherit;
+    line-height: inherit;
+    margin: 0 var(--sp-8) 0 0;
+  }
 }
 .lg-quote {
   margin: var(--sp-12) 0;
