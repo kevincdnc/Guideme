@@ -31,6 +31,30 @@ import { useVisited, useTodo, isDev, prefs, setApp, useApp, when, initAuth, auth
 import { PLACES, REGIONS, GRANDS_PAYS, getPlace, RANK, primaryTagOf } from './data/placesLight.js';
 import { TAG_BY_ID, listLabel, emptyText, ZONE_SUBJECT, norm, searchText, conquestTitle } from './lib/listLabels.js';
 
+// Sommaire de la liste (sans filtre) : Cornouaille d'abord, puis Léon ; dans chaque pays, du plus exceptionnel au moins exceptionnel
+const SOMMAIRE = [...GRANDS_PAYS].sort((a, b) => (b.id === 'cornouaille') - (a.id === 'cornouaille'));
+const rankOf = (id) => { const i = RANK.indexOf(id); return i < 0 ? 999 : i; };
+const SOMMAIRE_IDS = SOMMAIRE.flatMap((g) => g.pays.flatMap((r) => [...r.ids].sort((a, b) => rankOf(a) - rankOf(b))));
+// Liste rangée par pays, chaque pays précédé d'une ligne discrète : grand pays à gauche, pays et drapeau à droite
+function sommaireList(list, card) {
+  const out = [];
+  let k = 0;
+  for (const g of SOMMAIRE) for (const r of g.pays) {
+    const items = list.filter((p) => r.ids.includes(p.id));
+    if (!items.length) continue;
+    out.push(
+      <div className="som-h" key={`h-${r.id}`}>
+        <b>{g.label}</b><span className="som-sp" /><span>{r.label}</span><small>{items.length}</small><TerritoryFlag region={r} className="som-flag" />
+      </div>,
+      ...items.map((p) => card(p, k++)),
+    );
+  }
+  const seen = new Set(SOMMAIRE.flatMap((g) => g.ids));
+  const rest = list.filter((p) => !seen.has(p.id));
+  if (rest.length) out.push(<div className="som-h" key="h-autres"><b>Autres pépites</b><span className="som-sp" /><small>{rest.length}</small></div>, ...rest.map((p) => card(p, k++)));
+  return out;
+}
+
 // Navigation par hash : #/ (carte) ou #/lieu/<id> (fiche)
 const BASE = import.meta.env.BASE_URL;
 function readRoute() {
@@ -199,6 +223,8 @@ export default function App() {
     const list = PLACES.filter((p) => (!zr || zr.ids.includes(p.id)) && (!legend || p.tags?.includes('legende')) && (!prots.length || protKeysOf(p).some((k) => prots.includes(k))) && (!types.length || types.some((t) => p.tags?.includes(t))) && (!tag || (tag === 'visited' ? visited.includes(p.id) : tag === 'wanted' ? wanted.includes(p.id) : p.tags?.includes(tag))) && (!q || searchText(p).includes(q)));
     // « Tous » : du plus exceptionnel au moins exceptionnel
     if (!tag && !types.length && !q) { const r = (id) => { const i = RANK.indexOf(id); return i < 0 ? 999 : i; }; list.sort((a, b) => r(a.id) - r(b.id)); }
+    // Sans aucun filtre : la liste suit le sommaire (Cornouaille puis Léon, pays par pays), carrousel mobile compris
+    if (!zone && !legend && !prots.length && !types.length && !tag && !q) { const o = (id) => { const i = SOMMAIRE_IDS.indexOf(id); return i < 0 ? 9999 : i; }; list.sort((a, b) => o(a.id) - o(b.id)); }
     return list;
   }, [tag, query, visited, wanted, zone, legend, prots, types]);
   // La recherche recadre la carte sur les lieux trouvés
@@ -618,9 +644,10 @@ export default function App() {
           <div className="sidebar-list">
             <h2 className="sr-only">Les pépites</h2>
             {visible.length === 0 && <p className="sidebar-empty">{emptyText({ tag, query })}</p>}
-            {visible.map((p, i) => (
-              <PlaceCard key={p.id} place={p} eager={i < 3} selected={selected === p.id} onOpen={open} onSelect={select} visited={visited.includes(p.id)} onToggleVisited={toggleVisited} wanted={wanted.includes(p.id)} onToggleWanted={toggleWanted} />
-            ))}
+            {(() => {
+              const card = (p, i) => <PlaceCard key={p.id} place={p} eager={i < 3} selected={selected === p.id} onOpen={open} onSelect={select} visited={visited.includes(p.id)} onToggleVisited={toggleVisited} wanted={wanted.includes(p.id)} onToggleWanted={toggleWanted} />;
+              return deskActives.length ? visible.map(card) : sommaireList(visible, card);
+            })()}
           </div>
           </>)}
         </aside>
@@ -642,26 +669,10 @@ export default function App() {
               {visible.length === 0 && <p className="sidebar-empty">{emptyText({ tag, query })}</p>}
               {/* dans la liste, toucher un lieu ouvre directement sa fiche */}
               {/* du plus légendaire au moins exceptionnel, comme sur ordinateur */}
-              {/* rangées par pays (Léon puis Cornouaille), chaque pays précédé d'un titre discret : drapeau, nom, nombre */}
+              {/* sans filtre : sommaire par pays (Cornouaille puis Léon) ; avec un filtre : liste simple des résultats */}
               {(() => {
                 const card = (p, i) => <PlaceCard key={p.id} place={p} eager={i < 4} selected={selected === p.id} onOpen={open} onSelect={open} visited={visited.includes(p.id)} onToggleVisited={toggleVisited} wanted={wanted.includes(p.id)} onToggleWanted={toggleWanted} />;
-                const seen = new Set();
-                let k = 0;
-                const out = [];
-                for (const g of GRANDS_PAYS) for (const r of g.pays) {
-                  const items = visible.filter((p) => r.ids.includes(p.id));
-                  if (!items.length) continue;
-                  items.forEach((p) => seen.add(p.id));
-                  out.push(
-                    <div className="som-h" key={`h-${r.id}`}>
-                      <TerritoryFlag region={r} className="som-flag" /><span>{r.label}</span><small>{items.length}</small><span className="som-sp" /><b>{g.label}</b>
-                    </div>,
-                    ...items.map((p) => card(p, k++)),
-                  );
-                }
-                const rest = visible.filter((p) => !seen.has(p.id));
-                if (rest.length) out.push(<div className="som-h" key="h-autres"><span>Autres pépites</span><small>{rest.length}</small></div>, ...rest.map((p) => card(p, k++)));
-                return out;
+                return actives.length || legend || query.trim() ? visible.map(card) : sommaireList(visible, card);
               })()}
             </div>
           )}

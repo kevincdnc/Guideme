@@ -1415,46 +1415,53 @@
 }
 
 /* ── .som-* ── */
-@media (max-width: 899px) {
-  /* Liste mobile : sommaire discret par pays (version B), sans barre de séparation, grandes marges */
-  .sheet-list .som-h {
-    display: flex;
-    align-items: center;
-    gap: var(--sp-8);
-    margin: var(--sp-24) var(--sp-4) var(--sp-12);
-    font: var(--fw-semibold) var(--fs-md)/var(--lh-tight) var(--font, 'Inter Variable', sans-serif);
-    color: var(--g-500);
+/* Liste sans filtre (ordinateur et mobile) : sommaire discret par pays, une seule ligne :
+   grand pays à gauche (Cornouaille, Léon), pays, nombre et drapeau à droite */
+.som-h {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-6);
+  margin: var(--sp-24) var(--sp-4) var(--sp-12);
+  font: var(--fw-medium) var(--fs-sm)/var(--lh-tight) var(--font, 'Inter Variable', sans-serif);
+  color: var(--g-400);
+}
+.som-h:first-child {
+  margin-top: var(--sp-8);
+}
+.som-h b {
+  font-weight: var(--fw-semibold);
+  font-size: var(--fs-md);
+  color: var(--g-500);
+}
+.som-h .som-sp {
+  flex: 1;
+}
+.som-h small {
+  font-weight: var(--fw-medium);
+  font-size: var(--fs-sm);
+  color: var(--g-400);
+}
+.som-h small::before {
+  content: '·';
+  margin-right: var(--sp-6);
+}
+.som-h .som-flag {
+  width: 20px !important;
+  height: 14px !important;
+  margin-left: var(--sp-2);
+  border-radius: var(--r-xs);
+  object-fit: cover;
+  opacity: .9;
+  flex: none;
+  box-shadow: none !important;
+  border: 0 !important;
+}
+@media (min-width: 900px) {
+  .sidebar-list .som-h {
+    margin: var(--sp-16) var(--sp-4) var(--sp-4);
   }
-  .sheet-list .som-h:first-child {
-    margin-top: var(--sp-8);
-  }
-  .sheet-list .som-h .som-flag {
-    width: 20px !important;
-    height: 14px !important;
-    border-radius: var(--r-xs);
-    object-fit: cover;
-    opacity: .9;
-    flex: none;
-    box-shadow: none !important;
-    border: 0 !important;
-  }
-  .sheet-list .som-h small {
-    font-weight: var(--fw-medium);
-    font-size: var(--fs-sm);
-    color: var(--g-400);
-  }
-  .sheet-list .som-h small::before {
-    content: '·';
-    margin-right: var(--sp-6);
-  }
-  .sheet-list .som-h .som-sp {
-    flex: 1;
-  }
-  .sheet-list .som-h b {
-    font-weight: var(--fw-medium);
-    font-size: var(--fs-xs);
-    color: var(--g-400);
-    letter-spacing: var(--ls-wide);
+  .sidebar-list .som-h:first-child {
+    margin-top: var(--sp-4);
   }
 }
 
