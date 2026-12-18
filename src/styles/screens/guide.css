@@ -1144,6 +1144,10 @@ details.sources[open] > summary {
   .guide--full .hero-strip-track {
     height: calc(var(--sp-80) * 3);
   }
+  /* colonne de gauche descendue de 4 px : le bas du titre tombe sur le premier filet de la carte d'identité */
+  .guide--full .guide-main {
+    margin-top: var(--sp-4);
+  }
   /* Déjà visité + to-do à la largeur de la colonne de droite (carte d'identité), en haut de page comme dans
      la barre de lecture : le bouton Déjà visité prend la place restante, texte et case centrés */
   .guide--full .guide-top .guide-actions,
