@@ -1124,7 +1124,7 @@ details.sources[open] > summary {
     gap: var(--sp-24);
     width: min(100% - var(--sp-48), var(--modal-w) - var(--sp-48), var(--fiche-w));
     max-width: none;
-    margin-top: calc(var(--sp-64) + var(--sp-8) + var(--sp-32)); /* sous la barre noire (72 px) + 32 px */
+    margin-top: calc(var(--sp-64) + var(--sp-8) + var(--sp-24) + var(--sp-4)); /* sous la barre noire (72 px) + 28 px */
   }
   .guide-top .guide-crumbs {
     height: auto;
@@ -1137,7 +1137,7 @@ details.sources[open] > summary {
   .guide--full .guide-scroll > .hero-strip {
     /* 8 px de plus que le contenu de chaque côté */
     width: calc(min(100% - var(--sp-48), var(--modal-w) - var(--sp-48), var(--fiche-w)) + var(--sp-16));
-    margin: var(--sp-24) auto 0;
+    margin: calc(var(--sp-24) + var(--sp-4)) auto 0; /* 28 px : rangée du fil d'Ariane centrée entre la barre noire et les photos */
     border-radius: var(--r-md);
     overflow: hidden;
   }
