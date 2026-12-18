@@ -11,7 +11,8 @@
    ],
    "text": "En 1908, on embauche environ cinq cents pêcheurs de Concarneau, Trégunc et Fouesnant pour les mines du Nord (Courrières, Nœux). Au bout de trois mois, il en reste moins de cinquante ; beaucoup sont rentrés à pied, par petites étapes.",
    "interet": "fort",
-   "statut": "nouvelle"
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
   },
   {
    "id": "legoffic-ame-bretonne-i0002",
@@ -24,7 +25,8 @@
    ],
    "text": "À Douarnenez, on appelle les chalutiers à vapeur les « ravageurs de la mer » : ils sont les bêtes noires des pêcheurs, écrit Le Goffic.",
    "interet": "moyen",
-   "statut": "nouvelle"
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
   },
   {
    "id": "legoffic-ame-bretonne-i0003",
@@ -42,7 +44,7 @@
    "text": "Vers 1908, les Abris du marin fondés par Jacques de Thézac se sont étendus : après Sein, le Guilvinec et le Passage-Lanriec, Concarneau et Camaret ont les leurs.",
    "interet": "faible",
    "statut": "deja",
-   "note": "Camaret : déjà dans la fiche (1903). Passage-Lanriec : face à Concarneau."
+   "note": "Camaret : déjà dans la fiche (1903). Passage-Lanriec : face à Concarneau. Écarté : déjà dans la fiche (Abri du marin de Camaret, 1903)."
   },
   {
    "id": "legoffic-ame-bretonne-i0004",
@@ -57,7 +59,7 @@
    "interet": "faible",
    "statut": "contredit",
    "flag": "doute",
-   "note": "Contredit l'endémisme admis aujourd'hui ; probable confusion botanique de l'époque. À ne pas publier comme fait."
+   "note": "Contredit l'endémisme admis aujourd'hui ; probable confusion botanique de l'époque. À ne pas publier comme fait. En réserve de la fiche (décembre 2026)."
   },
   {
    "id": "legoffic-ame-bretonne-i0005",
@@ -71,7 +73,8 @@
    "text": "La nuit de Noël, on dit qu'un chérubin protège les bêtes de l'étable ; le lendemain elles reçoivent double ration. Au Huelgoat, selon Le Goffic, on allait jusqu'à cuire pour elles une fournée de pain bis.",
    "interet": "moyen",
    "statut": "nouvelle",
-   "flag": "tradition"
+   "flag": "tradition",
+   "note": "En réserve de la fiche (décembre 2026)."
   },
   {
    "id": "legoffic-ame-bretonne-i0006",
@@ -85,7 +88,8 @@
    "text": "Selon Le Goffic, la croyance aux « Frappeurs », esprits qui annoncent le filon en frappant dans la roche, existait en Bretagne au temps des mines d'argent de Huelgoat et de Poullaouen, comme dans les mines de Cornouailles et du pays de Galles.",
    "interet": "moyen",
    "statut": "nouvelle",
-   "flag": "tradition"
+   "flag": "tradition",
+   "note": "Intégré à la fiche (décembre 2026)."
   },
   {
    "id": "legoffic-ame-bretonne-i0007",
@@ -99,7 +103,7 @@
    "text": "Pour Le Goffic, on ne connaît avec certitude que deux auteurs de grands calvaires bretons, dont Yves Ozane, dont le nom est gravé sur la table de la Cène à Pleyben.",
    "interet": "faible",
    "statut": "deja",
-   "note": "La fiche donne « Julien Ozanne » ; Le Goffic et Geffroy écrivent « Yves Ozane » (lecture de « M IV OZANE »)."
+   "note": "La fiche donne « Julien Ozanne » ; Le Goffic et Geffroy écrivent « Yves Ozane » (lecture de « M IV OZANE »). En réserve de la fiche (décembre 2026)."
   }
  ],
  "photos": []

@@ -63,8 +63,8 @@ export default {
       paragraphs: [
         "Pendant les guerres de la Ligue, Guy Eder de La Fontenelle, jeune chef de guerre surnommé « le loup », écume la Bretagne avec sa bande. Fin mai 1595, il surprend au même moment le bourg de Douarnenez et l'île Tristan, où le capitaine royaliste Jacques de Guengat est pris dans son lit. Le butin est énorme, et les prisonniers emmenés pour rançon.",
         "Ayant « reconnu l'île Tristan pour une bonne place de retraite », il revient s'y installer début juin 1595. Selon le chanoine Moreau, témoin de l'époque, il la rend imprenable et y fait bâtir tant de maisons qu'« il semblait, à voir de loin, que ce fût une ville ». Les pierres viennent des maisons de Douarnenez, démolies pour l'occasion et transportées par les paysans réquisitionnés.",
-        "Depuis son île, qu'il rebaptise « île Guyon », il pille le pays et arme des navires. Trois attaques royales échouent, dont un siège mené par le marquis de Sourdéac du 25 mai à la fin août 1597. En 1598, Henri IV finit par le maintenir dans le commandement de Douarnenez. Mais les fortifications sont rasées en 1600, et La Fontenelle, accusé de complot contre le roi, est roué en place de Grève, à Paris, le 27 septembre 1602.",
-        "L'île est encore fortifiée deux fois au début du XVIIe siècle, par Jacques de Névet puis par La Béraudière, gouverneur de Concarneau, et deux fois démantelée sur les plaintes de Quimper et de la province, épuisées par les corvées. Vers 1694, une batterie de côte y est installée pour défendre le port ; en 1861-1862, on lui ajoute un corps de garde crénelé pour vingt soldats. Le phare, bâti en 1856, est allumé en 1857.",
+        "Depuis son île, qu'il rebaptise « île Guyon », il pille le pays et arme des navires. D'une course en Léon, jusqu'au manoir de Mézarnou, il ramène l'héritière qu'il vient d'enlever : il « la rendit à son île », écrit Moreau, et la prend pour femme alors qu'elle n'a que huit ou neuf ans. Trois attaques royales échouent, dont un siège mené par le marquis de Sourdéac du 25 mai à la fin août 1597. En 1598, Henri IV finit par le maintenir dans le commandement de Douarnenez. Mais les fortifications sont rasées en 1600, et La Fontenelle, accusé de complot contre le roi, est roué en place de Grève, à Paris, le 27 septembre 1602.",
+        "L'île est encore fortifiée deux fois au début du XVIIe siècle, par Jacques de Névet puis par La Béraudière, gouverneur de Concarneau, et deux fois démantelée sur les plaintes de Quimper et de la province, épuisées par les corvées. Vers 1694, une batterie de côte y est installée pour défendre le port ; en 1861-1862, on lui ajoute un corps de garde crénelé pour vingt soldats. Le phare, bâti en 1856, est allumé en 1857. En 1877, des instructions nautiques anglaises le décrivent comme une tour ronde de 31 pieds, environ 9,5 mètres, dont le feu blanc fixe, à 35 mètres au-dessus des pleines mers, se voit à 10 milles.",
       ],
     },
     {
@@ -291,6 +291,23 @@ export default {
       teller: "Tradition rapportée par infobretagne",
       source: { label: "Infobretagne : Guy Eder de La Fontenelle", url: "https://www.infobretagne.com/fontenelle.htm" },
     },
+    {
+      kind: "Chanson",
+      title: "La complainte de La Fontenelle",
+      paragraphs: [
+        "Les chanteurs de Basse-Bretagne ont longtemps chanté Fontenella, la complainte du brigand de l'île Tristan. En 1864, à Plouaret, Anne Salic, 75 ans, la chante à François-Marie Luzel. La Fontenelle, « de la paroisse de Prat, le plus beau gentilhomme qui porte des habits », enlève l'héritière de Coadélan « de dessus les genoux de sa nourrice ». Elle a sept ans quand il la met au couvent, et quatorze quand ils se marient.",
+        "Une autre version, notée par Luzel, dit que La Fontenelle avait juré de ne jamais entrer en Léon : « pourtant il a menti : il a passé Plounévez-du-Faou, la montagne d'Arrée et Plougonven ». L'héritière, qui ne l'a jamais vu, menace d'une hache ce bandit dont on dit qu'il « débauche les filles, surtout les héritières », sans savoir que c'est à lui qu'elle parle.",
+        "Condamné, La Fontenelle fait porter par son petit page « la bague de mon petit doigt » à l'héritière, « pour qu'elle se souvienne de La Fontenelle ». Du haut de l'échafaud, il la voit arriver : « Je vois venir l'héritière entre deux marquises ; elle ne sait pas qu'elle est veuve ! Elle porte une robe à fleurs empesée… Si elle savait ce que je sais, c'est une robe noire qu'elle porterait. » Au palais, on lui apprend que son mari est étendu là-bas, la tête séparée du corps. Elle dit au roi : « Pourquoi avez-vous tué mon mari ? Je ne méritais pas de l'avoir, ni pour mes biens, ni pour ma beauté ; pour ma qualité, je ne dis pas ! »",
+      ],
+      quote: {
+        text: "Na oar ket ez eo intanves !",
+        lang: 'br',
+        translation: "« Elle ne sait pas qu'elle est veuve ! » (traduit du breton par Luzel ; intañvez, « veuve »)",
+      },
+      truth: "Ce sont des chants populaires, pas des documents d'histoire : ils mêlent des faits réels, l'enlèvement de l'héritière et le supplice de 1602, à des détails inventés, comme le voyage de l'héritière jusqu'au roi. Luzel les a publiés en 1874 tels qu'on les lui chantait, avec le nom de la chanteuse. Le Barzaz Breiz de La Villemarqué, un recueil que son auteur a retouché, en donne une autre version, qui est la plus ancienne trace écrite connue de la « mèche de cheveux » : La Fontenelle y envoie son page à Coadélan avec « une poignée de [ses] cheveux, pour l'attacher à la porte ». Luzel met aussi en garde : certains vers présentés comme anciens, dont « l'apostrophe de La Fontenelle à son épée », étaient l'œuvre d'un lettré de sa connaissance, et il n'en a jamais retrouvé un seul chez les chanteurs.",
+      teller: "Anne Salic, Plouaret, 1864, recueillie et traduite par François-Marie Luzel",
+      source: { label: "François-Marie Luzel, Gwerziou Breiz-Izel, t. II, Lorient, Corfmat, 1874, p. 54-66 (Fontenella)", url: 'https://archive.org/details/gwerzioubreiziz02luzegoog' },
+    },
   ],
   practical: [
     { icon: 'hike', title: 'Traversée à pied', text: "Départ de la cale du Guet, boulevard Camille-Réaud. Le passage à pied n'est autorisé qu'aux jours et heures du calendrier publié par la ville, selon les marées : c'est gratuit et sans réservation. Hors de ces créneaux, l'accès à l'île est interdit, sauf visites guidées. L'île rouvre au public à partir d'avril 2027." },
@@ -331,6 +348,10 @@ export default {
     { label: "Jean Moreau, Histoire de ce qui s'est passé en Bretagne durant les guerres de la Ligue, 2e éd., Saint-Brieuc, Prud'homme, 1857, p. 322 et 359-361 (Mézarnou, sortie de 1597)", url: 'https://archive.org/details/histoiredecequis00more' },
     { label: "V.-E. Ardouin-Dumazet, Voyage en France, 4e série : Les îles de l'Atlantique, I, Berger-Levrault, 1895, p. 227-228 (île Tristan)", url: 'https://archive.org/details/voyageenfrance04ardouoft' },
     { label: "Paul Joanne, Itinéraire général de la France : Bretagne, Hachette, 1908, p. 418-419 (île Tristan)", url: 'https://archive.org/details/itinerairegenera00joan' },
+    { label: "François-Marie Luzel, Gwerziou Breiz-Izel, chants populaires de la Basse-Bretagne, t. II, Lorient, Corfmat, 1874, p. 54-66 (Fontenella, versions de Plouaret)", url: 'https://archive.org/details/gwerzioubreiziz02luzegoog' },
+    { label: "François-Marie Luzel, Gwerziou Breiz-Izel, t. I, Lorient, Corfmat, 1868, note de « Les moines » (faux chants anciens sur La Fontenelle)", url: 'https://archive.org/details/gwerzioubreiziz01luzegoog' },
+    { label: "Théodore Hersart de La Villemarqué, Barzaz Breiz, 6e édition, Paris, Didier, 1867, p. 287-292 (La Fontenelle, chant et notes)", url: 'https://archive.org/details/barzazbreizchan00villgoog' },
+    { label: "Imray, Laurie, Norie & Wilson, Sailing directions for the Bay of Biscay, Londres, 1877, p. 10-11 (phare de l'île Tristan)", url: 'https://archive.org/details/sailingdirectio00ltdgoog' },
   ],
   pois: [
     { name: 'Corps de garde crénelé et batterie', coords: [-4.338148, 48.102573] },

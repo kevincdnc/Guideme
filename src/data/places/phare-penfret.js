@@ -89,7 +89,7 @@ export default {
       "nav": "Histoire",
       "title": "Un phare dans un fort",
       "paragraphs": [
-        "Penfret intéresse très tôt les marins : l'île a des puits d'eau douce et des mouillages abrités. En 1795, Jacques Cambry note déjà : « Au milieu de cette île est un puits d'eau douce. » Selon lui, la meilleure de ses quatre anses, celle de Porniqueul, offre un bon mouillage, mais devient dangereuse par coup de vent. Le phare y est le premier feu des Glénan. Son projet est dressé par l'ingénieur de Kermel et présenté le 17 janvier 1836, puis approuvé par le ministre le 7 septembre 1836. Les travaux sont confiés à l'entreprise Lavaurs. Le granit des moellons vient d'une carrière ouverte sur l'île, et le terrain est cédé gratuitement par son propriétaire.",
+        "Penfret intéresse très tôt les marins : l'île a des puits d'eau douce et des mouillages abrités. En 1795, Jacques Cambry note déjà : « Au milieu de cette île est un puits d'eau douce. » Selon lui, la meilleure de ses quatre anses, celle de Porniqueul, offre un bon mouillage, mais devient dangereuse par coup de vent. Le phare y est le premier feu des Glénan. Son projet est dressé par l'ingénieur de Kermel et présenté le 17 janvier 1836, puis approuvé par le ministre le 7 septembre 1836. Les travaux sont confiés à l'entreprise Lavaurs. Au 1er janvier 1837, la liste officielle des phares de France montre la tour « en construction » sur « un monticule de la pointe N. » de l'île, pour un allumage prévu « vers la fin de 1838 ». Le granit des moellons vient d'une carrière ouverte sur l'île, et le terrain est cédé gratuitement par son propriétaire.",
         "Dès 1825, une commission de défense des côtes envisage un fort pour protéger le passage et les mouillages. Il est bâti de 1841 à 1847, autour du phare déjà en service : son enceinte crénelée, entourée de fossés, sert depuis de socle à la tour. En 1880, trois maisons accolées sont construites pour loger les gardiens. En 1894, le journaliste Ardouin-Dumazet décrit une tour carrée « d'un blanc éblouissant », haute de 22 mètres, dont le feu porte à 17 milles. La maison des gardiens se trouve alors au centre de l'île, à l'abri du vent.",
         "Le feu a changé plusieurs fois de combustible : huile végétale en 1838, huile minérale vers 1875, vapeur de pétrole, gaz à partir de 1937. En 1951, il passe à l'électricité, produite sur place par un groupe électrogène et une éolienne de 1 800 watts. Des panneaux solaires sont installés en octobre 1992. Depuis 2012, l'association Plein Phare sur Penfret entretient le fort."
       ]
@@ -138,6 +138,10 @@ export default {
         {
           "title": "Trente-sept habitants sur Penfret",
           "text": "En 1894, d'après Ardouin-Dumazet, trente-sept personnes vivent sur Penfret : treize à la ferme, onze au sémaphore et treize dans la maison des gardiens du phare. Les enfants sont nombreux et ont, écrit-il, « une mine superbe faisant honneur à l'air et au lait de Penfret ». Sept ou huit vaches paissent dans une prairie, et l'ajonc couvre une grande partie de l'île.", note: 7, theme: 'vie-autrefois'
+        },
+        {
+          "title": "Un repère pour les capitaines anglais",
+          "text": "En 1877, les instructions nautiques anglaises de l'éditeur Imray décrivent Penfret : une tour carrée de 72 pieds, environ 22 mètres, dont le feu blanc fixe lance un éclat toutes les quatre minutes, visible à 15 milles. Les capitaines s'en servent comme d'un alignement pour entrer à Bénodet. Il les aide aussi à éviter les écueils de la Basse an Ero, du Pignon et du banc de la Jument.", note: 7, theme: 'patrimoine'
         },
         {
           "title": "Un phare annoncé jusqu'à Washington",
@@ -235,6 +239,14 @@ export default {
     {
       "label": "Ponts et Chaussées, Description sommaire des phares et fanaux, Paris, 1838 (allumage de Penfret), et avis aux navigateurs repris par l'Army and Navy Chronicle, Washington, 8 novembre 1838",
       "url": "https://archive.org/details/ENPC02_OUV_8_6636_C389_1838"
+    },
+    {
+      "label": "Ponts et Chaussées, Phares et fanaux allumés ou en construction sur les côtes de France (état au 1er janvier 1837), Paris, Imprimerie royale, 1837, p. 27 (Penfret en construction)",
+      "url": "https://archive.org/details/ENPC02_OUV_8_6636_C389_1837"
+    },
+    {
+      "label": "Imray, Laurie, Norie & Wilson, Sailing directions for the Bay of Biscay, Londres, 1877, p. 14-15 (phare de Penfret)",
+      "url": "https://archive.org/details/sailingdirectio00ltdgoog"
     }
   ],
   "hero": heroOf('phare-penfret'),

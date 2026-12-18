@@ -58,7 +58,7 @@ export default {
       paragraphs: [
         "Quimperlé, Kemperle en breton, est née au confluent de deux rivières : l'Ellé, longue de 76 kilomètres, et l'Isole, de 48 kilomètres. Leur réunion forme la Laïta, un aber soumis à la marée qui descend vers la mer au Pouldu. Le nom de la ville le dit : kemper signifie « confluent » en breton, et Kemperle, le confluent de l'Ellé.",
         "On distingue depuis toujours deux villes. La ville basse, serrée entre les deux rivières et transformée en île par des douves, s'est développée autour de l'abbaye Sainte-Croix. La ville haute, sur la colline Saint-Michel, s'est formée autour de sa place, de ses foires et de l'église Notre-Dame de l'Assomption.",
-        "Port actif jusqu'au XIXe siècle, Quimperlé exportait des grains et importait vin, sel et pierre calcaire ; de belles maisons de marchands bordent encore les quais. Avant la Révolution, écrit Jacques Cambry, Quimperlé était « une des plus tranquilles, des plus heureuses » villes de France : bien des navigateurs revenus de Chine, du Bengale ou des Philippines venaient s'y retirer, « comme en Touraine ». Le Pays de Quimperlé porte depuis 2019 le label Pays d'art et d'histoire.",
+        "Port actif jusqu'au XIXe siècle, Quimperlé exportait des grains et importait vin, sel et pierre calcaire. En 1877, des instructions nautiques anglaises indiquent que des navires de 150 tonneaux remontent la Laïta jusqu'à la ville, qui exporte des poteries, du grès, des pipes à tabac, du papier et des cuirs tannés ; de belles maisons de marchands bordent encore les quais. Avant la Révolution, écrit Jacques Cambry, Quimperlé était « une des plus tranquilles, des plus heureuses » villes de France : bien des navigateurs revenus de Chine, du Bengale ou des Philippines venaient s'y retirer, « comme en Touraine ». Le Pays de Quimperlé porte depuis 2019 le label Pays d'art et d'histoire.",
       ],
     },
     {
@@ -143,6 +143,7 @@ export default {
         { title: "Rabelais, Port-Royal et l'abbaye", text: "Sainte-Croix a eu des abbés commendataires, qui touchaient ses revenus sans y vivre. Parmi eux, rappelle Fréminville en 1835, le cardinal Odet de Coligny, protecteur de Rabelais, qui lui dédia en 1552 le Quart Livre de Pantagruel, puis plus tard le cardinal de Retz. C'est aussi à l'abbaye que vint finir ses jours Claude Lancelot, maître de Port-Royal et auteur du Jardin des racines grecques, mort en 1695.", note: 8, theme: 'personnages' },
         { title: "Belle-Île, terre des moines", text: "L'abbaye Sainte-Croix possédait Belle-Île-en-Mer. Selon Ogée, le duc Conan III la lui aurait donnée en 1146, à condition que l'abbé fasse porter une charge de pain à l'armée ducale et y célèbre l'office. En 1869, Mrs Palliser rappelle que l'abbé la vendit sous Charles IX au maréchal de Gondi, avant qu'elle ne passe à Nicolas Fouquet.", note: 7, theme: 'patrimoine' },
         { title: "La fête des 100 000", text: "À l'orée de la forêt de Carnoët se tenait chaque automne le pardon des oiseaux, ou pardon de Toulfoën, une fête sans chapelle. En 1843 déjà, le Dictionnaire d'Ogée revu par Marteville y décrit de riches équipages, des toilettes parisiennes mêlées aux costumes paysans, et des danses où la musique de Rossini répond aux vieux airs bretons. On y apportait alors quantité d'oiseaux de toute espèce, d'où son nom. Après la Seconde Guerre mondiale, avec sa fête foraine et ses danses, il devient la fête populaire la plus fréquentée de Bretagne : jusqu'à 100 000 personnes. Le dernier a lieu en 1991.", note: 7, theme: 'vie-autrefois' },
+        { title: "Bec de rouget, bec salé", text: "« Bek meill-ruz, bek sall ! 'Re Gemperle n'zebront tra all », « Bec de rouget, bec salé ! Le seul régal à Quimperlé. » Ce dicton moqueur est publié en 1878 par Léopold-François Sauvé dans ses Proverbes et dictons de la Basse-Bretagne. Dans une chanson de danse qu'il a notée en 1868, chaque recteur de Cornouaille reçoit un métier pour rire : celui de Quimperlé est kivijer, « tanneur ».", note: 7, theme: 'langue' },
       ],
     },
   ],
@@ -304,6 +305,17 @@ export default {
       teller: "Version recueillie par la comtesse Elvire de Cerny",
       source: { label: "Wikipédia : Forêt de Carnoët", url: "https://fr.wikipedia.org/wiki/For%C3%AAt_de_Carno%C3%ABt" },
     },
+    {
+      kind: "Légende",
+      title: "Saint Guénolé et le Pont du Diable",
+      paragraphs: [
+        "Avant d'être abbé de Landévennec, saint Guénolé aurait été recteur de Locunolé, au nord de Quimperlé. Il voulait jeter un pont sur l'Ellé, vers Guilligomarc'h, mais n'y parvenait pas. Le diable lui proposa de le bâtir, à une condition : la première créature qui le traverserait serait à lui.",
+        "Le pont achevé, le saint ouvrit un sac. Il en sortit un chat, qui traversa le pont en courant. Le diable dut se contenter de la bête et s'en alla en blasphémant. Depuis, le pont s'appelle Pont-an-Diaoul, « le pont du Diable ».",
+      ],
+      truth: "C'est une légende, rapportée en 1870 par l'archiviste René-François Le Men, qui écrit que ce pont, « dans un des sites les plus sauvages » du vallon de l'Ellé, s'appelle encore Pont-an-Diaoul. Le même récit se raconte ailleurs : Le Men note qu'on le prête aussi à saint Cado. Que saint Guénolé ait été recteur de Locunolé est une tradition, pas un fait établi.",
+      teller: "René-François Le Men (1870)",
+      source: { label: "René-François Le Men, « Traditions et superstitions de la Basse-Bretagne », Revue celtique, t. I, 1870-1872, p. 433-434", url: 'https://archive.org/details/revueceltiqu01pari' },
+    },
   ],
   practical: [
     { icon: 'car', title: 'Accès', text: "Par la voie express RN 165, entre Quimper et Lorient : sortie de Kervidanou à l'ouest, de Kerfleury à l'est. La ville est à 19 km de Lorient et à 44 km de Quimper." },
@@ -340,6 +352,9 @@ export default {
     { label: "Rev. John Mounteney Jephson, A Narrative of a Walking Tour in Brittany, Londres, Lovell Reeve, 1859, ch. X, p. 174-176 (Sainte-Croix avant 1862, photographie sur la place Saint-Michel)", url: 'https://archive.org/details/narrativeofwalki00jeph' },
     { label: "Mrs Bury Palliser, Brittany & its byways, Londres, John Murray, 1869, p. 152 (crypte, Belle-Île)", url: 'https://archive.org/details/brittanyitsbywa01pallgoog' },
     { label: "Katharine S. Macquoid, Through Brittany, Londres, Chatto & Windus, 1877, ch. XV, p. 227-228 (saint Urlou, Abbaye Blanche)", url: 'https://archive.org/details/throughbrittany00macqgoog' },
+    { label: "René-François Le Men, « Traditions et superstitions de la Basse-Bretagne », Revue celtique, t. I, Paris, 1870-1872, p. 433-434 (Pont-an-Diaoul, sur l'Ellé)", url: 'https://archive.org/details/revueceltiqu01pari' },
+    { label: "Imray, Laurie, Norie & Wilson, Sailing directions for the Bay of Biscay, Londres, 1877, p. 16-17 (la Laïta et le commerce de Quimperlé)", url: 'https://archive.org/details/sailingdirectio00ltdgoog' },
+    { label: "Léopold-François Sauvé, Proverbes et dictons de la Basse-Bretagne, Paris, Champion, 1878, p. 152-157, n° 950 et 965 (bec de rouget, chanson des recteurs)", url: 'https://archive.org/details/proverbesetdict00sauvgoog' },
   ],
   pois: [
     { name: 'Abbatiale Sainte-Croix', coords: [-3.545, 47.8725] },

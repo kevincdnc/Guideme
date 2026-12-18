@@ -11,7 +11,8 @@
    ],
    "text": "Le vrai nom est Trévaré ou Trévarré, attesté dès 1486. La forme « Trévarez » n'apparaît qu'en 1739 ; la carte de Cassini écrit Trévarès.",
    "interet": "fort",
-   "statut": "nouvelle"
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
   },
   {
    "id": "delaporte-1913-i0002",
@@ -24,7 +25,8 @@
    ],
    "text": "Le manoir de Trévaré est d'abord un arrière-fief de Laz, tenu en 1486 par Jehan Droniou. En 1623, Anne de Coatanezre, marquise de La Roche, le saisit et en fait la résidence habituelle des marquis.",
    "interet": "fort",
-   "statut": "nouvelle"
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
   },
   {
    "id": "delaporte-1913-i0003",
@@ -37,7 +39,8 @@
    ],
    "text": "Les aveux (déclarations de biens) décrivent autour du manoir un four, un pavillon pour les carrosses, une volière, un pressoir et un étang : « comme une petite cité au fond des bois », écrit Delaporte. En 1759, le tout est en mauvais état.",
    "interet": "moyen",
-   "statut": "nouvelle"
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
   },
   {
    "id": "delaporte-1913-i0004",
@@ -51,7 +54,7 @@
    "text": "Une chapelle Notre-Dame existe à Trévaré dès 1501 ; elle est rebâtie en 1700. Dédiée ensuite à saint Hubert, elle est autorisée comme oratoire domestique de Mme Bonté par un décret impérial signé à Tilsit le 6 août 1807.",
    "interet": "fort",
    "statut": "nouvelle",
-   "note": "Date de reconstruction : 1700 selon Delaporte, 1699 dans la fiche (point à trancher). Le décret de Tilsit est aussi cité par Peyron, SAF 1910, p. 167-168."
+   "note": "Date de reconstruction : 1700 selon Delaporte, 1699 dans la fiche (point à trancher). Le décret de Tilsit est aussi cité par Peyron, SAF 1910, p. 167-168. Intégré à la fiche (décembre 2026)."
   },
   {
    "id": "delaporte-1913-i0005",
@@ -65,7 +68,8 @@
    "text": "Selon la tradition locale, le clocheton de la chapelle serait l'œuvre de Vauban. Delaporte rapporte cette tradition sans la confirmer.",
    "interet": "moyen",
    "statut": "nouvelle",
-   "flag": "tradition"
+   "flag": "tradition",
+   "note": "En réserve de la fiche (décembre 2026)."
   },
   {
    "id": "delaporte-1913-i0006",
@@ -79,7 +83,8 @@
    "text": "On racontait que Napoléon, élève à Brienne, avait passé des vacances à Trévaré chez M. de Marbeuf. Delaporte en doute : Marbeuf n'a jamais possédé Trévaré.",
    "interet": "moyen",
    "statut": "nouvelle",
-   "flag": "doute"
+   "flag": "doute",
+   "note": "En réserve de la fiche (décembre 2026)."
   },
   {
    "id": "delaporte-1913-i0007",
@@ -93,7 +98,7 @@
    "text": "Le marquisat de La Roche-Helgomarc'h est créé par lettres du roi Henri III du 8 mars 1576, enregistrées en octobre suivant.",
    "interet": "fort",
    "statut": "contredit",
-   "note": "La fiche donne 1567 ; Henri III n'est roi qu'à partir de 1574 : 1567 est probablement une inversion de chiffres. Point à trancher."
+   "note": "La fiche donne 1567 ; Henri III n'est roi qu'à partir de 1574 : 1567 est probablement une inversion de chiffres. Point à trancher. En réserve de la fiche (décembre 2026)."
   },
   {
    "id": "delaporte-1913-i0008",
@@ -107,7 +112,7 @@
    "text": "Le premier marquis, Troïlus de Mesgouez, page de Catherine de Médicis vers 1550, gouverneur de Morlaix en 1568, obtient en mars 1577 le droit d'armer une flotte pour Terre-Neuve et devient vice-roi le 3 mars 1578. Prisonnier à Sablé, il tente de prendre Ouessant en 1596, est nommé lieutenant général pour le Canada en 1598 et meurt vers 1606. Sa première femme est Claude du Juch.",
    "interet": "fort",
    "statut": "nouvelle",
-   "note": "Lien avec la fiche diable-du-juch (Claude du Juch) et avec abbaye-landevennec (Troïlus y est déjà cité)."
+   "note": "Lien avec la fiche diable-du-juch (Claude du Juch) et avec abbaye-landevennec (Troïlus y est déjà cité). Intégré à la fiche (décembre 2026)."
   },
   {
    "id": "delaporte-1913-i0009",
@@ -120,7 +125,8 @@
    ],
    "text": "La seigneurie vit aussi de l'ardoise et du papier : la carrière d'ardoise de Saint-Goazec est affermée dès 1486 (10 livres, puis 138 livres en 1700), et un moulin à papier près du bourg est loué en 1765 pour 217 livres et quatre rames de papier.",
    "interet": "moyen",
-   "statut": "nouvelle"
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
   },
   {
    "id": "delaporte-1913-i0010",
@@ -133,7 +139,8 @@
    ],
    "text": "Au XVIIIe siècle, les forêts du marquisat sont coupées pour la Marine à Brest et à Lorient ; les pêcheries de l'Aulne rapportent aussi. La justice du marquis a ses prisons et son pilori à Laz, et tient audience tantôt à Laz, tantôt à Briec.",
    "interet": "moyen",
-   "statut": "nouvelle"
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
   },
   {
    "id": "delaporte-1913-i0011",
@@ -146,7 +153,8 @@
    ],
    "text": "En 1700, le marquisat rapporte 4 694 livres brutes, mais seulement 1 427 livres nettes.",
    "interet": "faible",
-   "statut": "nouvelle"
+   "statut": "nouvelle",
+   "note": "En réserve de la fiche (décembre 2026)."
   },
   {
    "id": "delaporte-1913-i0012",
@@ -159,7 +167,8 @@
    ],
    "text": "Joseph-Luc de Kernezne, né en 1692, vit à Trévaré. Le marquis de Pontcallec, chef d'un complot de nobles bretons contre le Régent, y a dîné ; Joseph-Luc est arrêté à Nantes le 21 février 1720, puis relâché. Il meurt vers 1737.",
    "interet": "fort",
-   "statut": "nouvelle"
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
   },
   {
    "id": "delaporte-1913-i0013",
@@ -172,7 +181,8 @@
    ],
    "text": "Sa veuve, la marquise de La Roche, est enfermée à la Bastille le 25 juin 1765 pour son opposition au duc d'Aiguillon, commandant en Bretagne, puis exilée à Moulins en septembre.",
    "interet": "fort",
-   "statut": "nouvelle"
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
   },
   {
    "id": "delaporte-1913-i0014",
@@ -186,7 +196,8 @@
    "text": "Il aurait été question au Conseil du roi, « paraît-il », d'exiler les habitants de Laz et de les remplacer par des Canadiens. Delaporte ne donne pas de preuve.",
    "interet": "moyen",
    "statut": "nouvelle",
-   "flag": "doute"
+   "flag": "doute",
+   "note": "En réserve de la fiche (décembre 2026)."
   },
   {
    "id": "delaporte-1913-i0015",
@@ -199,7 +210,8 @@
    ],
    "text": "Le marquis du Bot du Grégo meurt à Trévaré le 23 mai 1812. Sa fille Louise, veuve Pontbellanger puis épouse du général Bonté, y meurt le 27 janvier 1826. Le domaine passe ensuite par achat aux Monjaret de Kerjégu ; en 1913, le château a été « reconstruit récemment ».",
    "interet": "moyen",
-   "statut": "nouvelle"
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
   }
  ],
  "photos": []

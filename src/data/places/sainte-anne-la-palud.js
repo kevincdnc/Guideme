@@ -110,6 +110,7 @@ export default {
         { title: 'Les tombes des korrigans', text: "Par très grande marée basse, des tombes en coffre de l'âge du bronze ancien sortent du sable devant l'île Salgren, côté Ty Anquer, à Ploéven. Ce sont des sépultures individuelles de 1,20 mètre sur 0,70, faites de quatre dalles dressées et d'une dalle de couverture, où le mort était couché recroquevillé. On les surnomme les « tombes des korrigans », du nom des lutins des légendes bretonnes.", note: 7, theme: 'patrimoine' },
         { title: 'Le cadeau d\'une reine et celui d\'un pape', text: "En 1841, la reine Marie-Amélie, épouse de Louis-Philippe, offre à la chapelle une lampe votive. En 1888, le pape Léon XIII envoie à l'évêque de Quimper un ornement blanc brodé de l'inscription « Offert par Sa Sainteté Léon XIII à Mgr de Quimper pour Sainte Anne la Palud. Rome, 1888 ».", note: 5, theme: 'croyances' },
         { title: 'Cent mille pèlerins ?', text: "En 1889, dans La Bretagne maritime, Benjamin Girard écrit que le grand pardon attire chaque année, le dernier dimanche d'août, « environ cent mille pèlerins ». Le chiffre, impossible à vérifier, montre la réputation du pardon à la fin du XIXe siècle.", note: 4, theme: 'croyances' },
+        { title: "Un bureau avec un hublot", text: "L'écrivain Gustave Geffroy raconte qu'il a écrit L'Enfermé, son livre de 1897 sur le révolutionnaire Auguste Blanqui, dans la petite maison des Quatre-Vents, au bord de la baie, près de Sainte-Anne-la-Palud. Son bureau était une cabine de bois, avec un hublot ouvert sur la mer.", note: 7, theme: 'personnages' },
       ],
     },
   ],
@@ -363,6 +364,7 @@ export default {
     { label: 'Wikipédia : Jean-Marie Le Bris (essais, brevet de 1857, débat sur le vol de 1856)', url: 'https://fr.wikipedia.org/wiki/Jean-Marie_Le_Bris' },
     { label: 'Wikipédia : George Cayley', url: 'https://fr.wikipedia.org/wiki/George_Cayley' },
     { label: 'Wikipédia : Plonévez-Porzay', url: 'https://fr.wikipedia.org/wiki/Plon%C3%A9vez-Porzay' },
+    { label: "Gustave Geffroy, « La Bretagne », Le Tour du monde, Paris, Hachette, 1903, ch. 15 « Le pays de Douarnenez » (la maison des Quatre-Vents)", url: 'https://fr.wikisource.org/wiki/Geffroy_-_La_Bretagne,_1902-1904/15' },
   ],
   pois: [
     { name: 'Pointe de Tréfeuntec', coords: [-4.287, 48.1263] },

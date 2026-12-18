@@ -41,7 +41,7 @@ export default {
       nav: "L'essentiel",
       title: "L'essentiel",
       paragraphs: [
-        "La pointe de Dinan, Beg Dinn en breton, marque la limite nord-ouest du cap de la Chèvre, sur la commune de Crozon, au sud de Camaret-sur-Mer. Beg veut dire « pointe » et dinn « colline ». Elle s'avance dans la mer d'Iroise, face à l'anse de Dinan et à la pointe de Pen-Hir.",
+        "La pointe de Dinan, Beg Dinn en breton, marque la limite nord-ouest du cap de la Chèvre, sur la commune de Crozon, au sud de Camaret-sur-Mer. Beg veut dire « pointe » et dinn « colline ». Un territoire nommé Dinan, la « tribu de Dinan », figure déjà dans le cartulaire de l'abbaye de Landévennec, copié au XIe siècle. Selon une notice rédigée par les moines, le roi Gradlon l'avait donné à Idunet, frère de saint Guénolé, qui remit ensuite ses terres au saint. Le linguiste Joseph Loth (1890) situe ce Dinan « en Crauthon, aujourd'hui Crozon ». Rien ne dit que ce territoire était la pointe elle-même. Elle s'avance dans la mer d'Iroise, face à l'anse de Dinan et à la pointe de Pen-Hir.",
         "Son extrémité forme une forteresse naturelle à l'allure de château en ruine, reliée à la terre par une arche qui fait office de pont-levis : c'est le château de Dinan, Kastell Dinn en breton, qu'on appelle aussi le château des Géants. Il est bien visible depuis la plage de Kerloc'h, de l'autre côté de l'anse, à marée basse.",
         "Par temps clair, le panorama embrasse la mer d'Iroise, toute la côte ouest de la presqu'île jusqu'au sémaphore du cap de la Chèvre, la pointe de Pen-Hir et ses Tas de Pois au nord-ouest, et même Brest au nord.",
       ],
@@ -215,6 +215,8 @@ export default {
     { label: "Paul Sébillot, Le Folk-lore de France, t. II : La mer et les eaux douces, Paris, 1905, p. 124-125 (korrigans et géants de Dinan)", url: 'https://archive.org/details/lefolkloredefran02sbuoft' },
     { label: "Paul Joanne, Itinéraire général de la France : Bretagne, Paris, Hachette, 1908 (Guides Joanne), route 33, p. 438 (percée des Korrigans, grottes du château)", url: 'https://archive.org/details/itinerairegenera00joan' },
     { label: "René-François Le Men, « Statistique monumentale du Finistère », Bulletin de la Société archéologique du Finistère, t. IV, 1876, n° 78, p. 95 (menhir de Goulien)", url: 'https://archive.org/details/bulletindelasoc04finigoog' },
+    { label: "Arthur de La Borderie (éd.), Cartulaire de l'abbaye de Landévenec, Rennes, Société archéologique du Finistère, 1888, p. 145, notice II (tribu de Dinan)", url: 'https://archive.org/details/cartulairedelabb00abba' },
+    { label: "Joseph Loth, Chrestomathie bretonne, Paris, Bouillon, 1890, glossaire (Dinan en Crozon)", url: 'https://archive.org/details/chrestomathiebre00loth' },
   ],
   pois: [],
 };

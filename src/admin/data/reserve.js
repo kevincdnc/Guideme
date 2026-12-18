@@ -22532,5 +22532,1137 @@ export default [
       }
     ],
     "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "concarneau-coste-annee-rapport",
+    "place": "concarneau",
+    "type": "note",
+    "title": "À vérifier : l'année des comptes de la sardine chez Coste (« 1829 » ou 1859 ?)",
+    "text": "Dans l'appendice de Coste (1861, p. 196), le rapport à l'Empereur donne les comptes de la sardine « en 1829 » dans le quartier de Concarneau. Le contexte (rapport à Napoléon III, Second Empire) fait penser à une coquille pour 1859 : la fiche n'indique donc pas d'année (« dans un rapport publié en 1861 »). Autres points : le prix du baril de rogue est imprimé « 59 francs », mais le total de 1 650 F pour 30 barils donne 55 F ; le nom du docteur Balestrier est écrit trois fois de la même façon chez Coste, à confirmer par une seconde source (Légion d'honneur, base Léonore).",
+    "info": "coste-1861-i0001",
+    "sources": [
+      {
+        "label": "Victor Coste, Voyage d'exploration sur le littoral de la France et de l'Italie, 2e éd., Paris, Imprimerie impériale, 1861, appendice, p. 195-197",
+        "url": "https://archive.org/details/voyagedexplorati00cost"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "concarneau-passe-aviron",
+    "place": "concarneau",
+    "type": "anecdote",
+    "title": "La passe à coups d'aviron",
+    "item": {
+      "title": "La passe à coups d'aviron",
+      "text": "En 1904, Gustave Geffroy raconte qu'au retour de pêche, les marins de Concarneau se disputent parfois la passe à coups d'aviron, pour vendre leur poisson les premiers. La ville close abrite alors une école de pêche."
+    },
+    "score": 6,
+    "info": "geffroy-1903-i0012",
+    "sources": [
+      {
+        "label": "Gustave Geffroy, « La Bretagne », Le Tour du monde, 1904, ch. 24 « Le pays de Quimperlé »",
+        "url": "https://fr.wikisource.org/wiki/Geffroy_-_La_Bretagne,_1902-1904/24"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "concarneau-abri-du-marin",
+    "place": "concarneau",
+    "type": "anecdote",
+    "title": "Un Abri du marin à Concarneau",
+    "item": {
+      "title": "Un Abri du marin à Concarneau",
+      "text": "Vers 1908, d'après Charles Le Goffic, les Abris du marin fondés par Jacques de Thézac se sont étendus : après Sein, le Guilvinec et le Passage-Lanriec, face à Concarneau, la ville a le sien, comme Camaret."
+    },
+    "score": 5,
+    "info": "legoffic-ame-bretonne-i0003",
+    "sources": [
+      {
+        "label": "Charles Le Goffic, L'Âme bretonne, 2e série, Paris, Champion, 1908",
+        "url": "https://archive.org/details/lmebretonne02legouoft"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "concarneau-entree-port-1877",
+    "place": "concarneau",
+    "type": "anecdote",
+    "title": "Entrer à Concarneau en 1877",
+    "item": {
+      "title": "Entrer à Concarneau en 1877",
+      "text": "En 1877, les instructions nautiques anglaises indiquent que le port de Concarneau admet des navires de 500 tonneaux. On y entre en suivant les feux d'alignement de La Croix et de Beuzec, en se méfiant des roches du Cochon et de Men-Fall ; un feu rouge marque Lanriec."
+    },
+    "score": 4,
+    "info": "sailing-1877-i0009",
+    "sources": [
+      {
+        "label": "Imray, Laurie, Norie & Wilson, Sailing directions for the Bay of Biscay, Londres, 1877",
+        "url": "https://archive.org/details/sailingdirectio00ltdgoog"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "archipel-glenan-chapelle-saint-nicolas",
+    "place": "archipel-glenan",
+    "type": "note",
+    "title": "À vérifier : une chapelle tentée à Saint-Nicolas ou au Loc'h ?",
+    "text": "En 1904, Gustave Geffroy écrit que Penfret a un phare et un sémaphore et que, sur l'île Saint-Nicolas, on a tenté sans succès de bâtir une chapelle pour la centaine d'insulaires, tous pêcheurs. La fiche (d'après Ardouin-Dumazet) place la chapelle de l'abbé du Marhallac'h sur l'île du Loc'h : confusion de Geffroy, ou autre projet à Saint-Nicolas ? Rien n'a été changé sur la fiche.",
+    "info": "geffroy-1903-i0013",
+    "sources": [
+      {
+        "label": "Gustave Geffroy, « La Bretagne », Le Tour du monde, 1904, ch. 24 « Le pays de Quimperlé »",
+        "url": "https://fr.wikisource.org/wiki/Geffroy_-_La_Bretagne,_1902-1904/24"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "archipel-glenan-narcisse-groix",
+    "place": "archipel-glenan",
+    "type": "note",
+    "title": "À vérifier : le narcisse des Glénan à Groix selon Le Goffic",
+    "text": "Charles Le Goffic (L'Âme bretonne, 2e série, « Nos derniers sanctuaires ») écrit que le narcisse des Glénan ne se rencontre qu'aux Glénan et à Groix. Cela contredit l'endémisme retenu par la fiche (et sa médaille). Probable confusion botanique de l'époque : ne pas publier comme un fait ; à soumettre au Conservatoire botanique de Brest si besoin.",
+    "info": "legoffic-ame-bretonne-i0004",
+    "sources": [
+      {
+        "label": "Charles Le Goffic, L'Âme bretonne, 2e série, Paris, Champion, 1908",
+        "url": "https://archive.org/details/lmebretonne02legouoft"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "archipel-glenan-mouillage-penfret-1877",
+    "place": "archipel-glenan",
+    "type": "anecdote",
+    "title": "Le mouillage de Penfret en 1877",
+    "item": {
+      "title": "Le mouillage de Penfret en 1877",
+      "text": "En 1877, les instructions nautiques anglaises écrivent le nom du fort de l'île Cigogne « Cygogne ». Elles signalent que le mouillage à l'est et au nord-est de Penfret est abrité de tous les vents, sauf ceux d'est et de sud."
+    },
+    "score": 4,
+    "info": "sailing-1877-i0008",
+    "sources": [
+      {
+        "label": "Imray, Laurie, Norie & Wilson, Sailing directions for the Bay of Biscay, Londres, 1877",
+        "url": "https://archive.org/details/sailingdirectio00ltdgoog"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "pont-aven-americain-1872",
+    "place": "pont-aven",
+    "type": "note",
+    "title": "À vérifier : l'Américain qui aurait « découvert » Pont-Aven en 1872",
+    "text": "En 1904, Gustave Geffroy rapporte ce qu'on lui a dit : c'est un Américain qui aurait « découvert » Pont-Aven en 1872. La fiche retient le peintre américain Henry Bacon, en juillet 1864. Simple ouï-dire de Geffroy, non intégré : rien n'a été changé.",
+    "info": "geffroy-1903-i0010",
+    "sources": [
+      {
+        "label": "Gustave Geffroy, « La Bretagne », Le Tour du monde, 1904, ch. 24 « Le pays de Quimperlé »",
+        "url": "https://fr.wikisource.org/wiki/Geffroy_-_La_Bretagne,_1902-1904/24"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "pont-aven-soulier-gargantua-sur-place",
+    "place": "pont-aven",
+    "type": "note",
+    "title": "À vérifier : le « soulier de Gargantua » est-il encore identifiable ?",
+    "text": "Le Men (1870) situe sur la rive gauche de l'Aven, en face du quai, un rocher en forme de soulier appelé le soulier de Gargantua (anecdote ajoutée à la fiche). Est-il encore visible et connu sous ce nom ? Question à poser à la mairie ou à l'office de tourisme ; si oui, l'anecdote gagne le critère « sur place ».",
+    "info": "lemen-1870-i0003",
+    "sources": [
+      {
+        "label": "René-François Le Men, « Traditions et superstitions de la Basse-Bretagne », Revue celtique, t. I, 1870-1872",
+        "url": "https://archive.org/details/revueceltiqu01pari"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "pont-aven-bec-ar-vechen",
+    "place": "pont-aven",
+    "type": "anecdote",
+    "title": "Le feu de Bec-ar-Vechen",
+    "item": {
+      "title": "Le feu de Bec-ar-Vechen",
+      "text": "En 1877, les instructions nautiques anglaises signalent à l'entrée de l'Aven le feu de Bec-ar-Vechen, à secteurs blanc, rouge et vert. L'Aven et le Belon y sont décrits comme deux rivières « peu profondes et barrées », fermées par un banc de sable."
+    },
+    "score": 4,
+    "info": "sailing-1877-i0010",
+    "sources": [
+      {
+        "label": "Imray, Laurie, Norie & Wilson, Sailing directions for the Bay of Biscay, Londres, 1877",
+        "url": "https://archive.org/details/sailingdirectio00ltdgoog"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "pont-aven-linteau-flecher",
+    "place": "pont-aven",
+    "type": "anecdote",
+    "title": "Le calice sur la porte des Flécher",
+    "item": {
+      "title": "Le calice sur la porte des Flécher",
+      "text": "Dans ses notes sur le chant de Geneviève de Rustéphan, publié dans le Barzaz Breiz, La Villemarqué écrit que les Flécher habitent toujours la paroisse de Nizon. Ils se souviennent d'avoir eu un prêtre dans la famille, « ce qu'atteste d'ailleurs un calice sculpté sur le linteau de la porte de leur maison », mais ne savent rien de son histoire. Il ajoute que Jean Flécher ne figure pas sur la liste des recteurs de Nizon connus depuis 1500. (Maison non localisée : à rechercher avant toute publication.)"
+    },
+    "score": 6,
+    "info": "villemarque-1867-i0006",
+    "sources": [
+      {
+        "label": "Théodore Hersart de La Villemarqué, Barzaz Breiz, 6e éd., Paris, Didier, 1867",
+        "url": "https://archive.org/details/barzazbreizchan00villgoog"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "pont-aven-ar-rannou",
+    "place": "pont-aven",
+    "type": "anecdote",
+    "title": "Le chant des Séries appris à Nizon",
+    "item": {
+      "title": "Le chant des Séries appris à Nizon",
+      "text": "D'après La Villemarqué, dans le Barzaz Breiz, c'est un jeune paysan de Nizon qui lui chanta pour la première fois Ar Rannou, « les Séries », qui récite les nombres de un à douze : sa mère le lui avait appris « pour lui former la mémoire ». La lecture « druidique » qu'en faisait La Villemarqué est rejetée aujourd'hui : c'est une randonnée chantée connue ailleurs en Europe."
+    },
+    "score": 6,
+    "info": "villemarque-1867-i0007",
+    "sources": [
+      {
+        "label": "Théodore Hersart de La Villemarqué, Barzaz Breiz, 6e éd., Paris, Didier, 1867",
+        "url": "https://archive.org/details/barzazbreizchan00villgoog"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "pont-aven-azenor-henan",
+    "place": "pont-aven",
+    "type": "anecdote",
+    "title": "Azénor écrite au Hénan",
+    "item": {
+      "title": "Azénor écrite au Hénan",
+      "text": "Le dernier couplet du chant d'Azénor la pâle, publié par La Villemarqué dans le Barzaz Breiz, dit que la ballade fut écrite « au manoir du Hénan, près de Pont-Aven, sur une table ronde, pour être à tout jamais chantée ». Le chant est retouché par son éditeur : à ne pas présenter comme un document."
+    },
+    "score": 5,
+    "info": "villemarque-1867-i0008",
+    "sources": [
+      {
+        "label": "Théodore Hersart de La Villemarqué, Barzaz Breiz, 6e éd., Paris, Didier, 1867",
+        "url": "https://archive.org/details/barzazbreizchan00villgoog"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-marquis-de-mesle",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "Le gouverneur qui s'enfuit presque nu",
+    "item": {
+      "title": "Le gouverneur qui s'enfuit presque nu",
+      "text": "Dans le Barzaz Breiz, La Villemarqué cite Dom Morice : sous la Ligue, lors de la prise de Quimperlé, le marquis de Mesle, gouverneur de la ville, « se sauva presque nu au milieu de la nuit, avec des femmes, passa la rivière » et alla se cacher dans son manoir de Châteaugal. (À recouper dans Dom Morice avant publication.)"
+    },
+    "score": 6,
+    "info": "villemarque-1867-i0014",
+    "sources": [
+      {
+        "label": "Théodore Hersart de La Villemarqué, Barzaz Breiz, 6e éd., Paris, Didier, 1867",
+        "url": "https://archive.org/details/barzazbreizchan00villgoog"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-al-lenn",
+    "place": "douarnenez",
+    "type": "note",
+    "title": "À vérifier : Al Lenn, « le lac », nom breton de la baie ?",
+    "text": "Le Men (1870) écrit que les riverains appellent la baie de Douarnenez « le lac (Al Lenn) ». L'anecdote « Dahut, la sirène des tempêtes » a été ajoutée sans ce nom. À recouper (Office public de la langue bretonne, Grand Terrier) avant de l'afficher comme nom breton de la baie.",
+    "info": "lemen-1870-i0004",
+    "sources": [
+      {
+        "label": "René-François Le Men, « Traditions et superstitions de la Basse-Bretagne », Revue celtique, t. I, 1870-1872",
+        "url": "https://archive.org/details/revueceltiqu01pari"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-saint-jacques-de-turquie",
+    "place": "douarnenez",
+    "type": "note",
+    "title": "À vérifier : la statue de « saint Jacques de Turquie » à Pouldavid",
+    "text": "Le Men (1870) dit avoir découvert dans la petite église de Pouldavid une statue de « saint Jacques de Turquie » (Sant Jakez an Turkez, en breton), en face d'un saint Jacques d'Allemagne : bourdon, robe de pèlerin à coquilles, et au-dessus de la tête un fer à cheval fixé au bout d'une tige de métal. Le Men y voit un souvenir des Maures, hypothèse à ne pas reprendre. La statue est-elle toujours à Pouldavid ? Question pour la paroisse ou l'Inventaire.",
+    "info": "lemen-1870-i0008",
+    "sources": [
+      {
+        "label": "René-François Le Men, « Traditions et superstitions de la Basse-Bretagne », Revue celtique, t. I, 1870-1872",
+        "url": "https://archive.org/details/revueceltiqu01pari"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-christ-laennec",
+    "place": "douarnenez",
+    "type": "note",
+    "title": "À vérifier : le Christ de Laennec est-il encore à Ploaré ?",
+    "text": "En 1903, la Société archéologique du Finistère signale dans la chapelle des morts de Ploaré un Christ copié de Canova, offert par le cardinal Fesch à Laennec, qui l'a légué à la paroisse (anecdote ajoutée, au passé). Est-il toujours dans l'église Saint-Pierre de Ploaré ? Question pour la paroisse ou l'Inventaire.",
+    "info": "saf-1892-1934-i0012",
+    "sources": [
+      {
+        "label": "Bulletin de la Société archéologique du Finistère, 1903, p. 156",
+        "url": "https://societe-archeologique.du-finistere.org/bulletin/annee_1903.html"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-plo-elre",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Plo-elre, l'ancien nom de Ploaré",
+    "item": {
+      "title": "Plo-elre, l'ancien nom de Ploaré",
+      "text": "Le linguiste Joseph Loth relève dans le cartulaire de Quimper, en 1329, la forme Plo-elre pour Ploaré, la vieille paroisse mère de Douarnenez et du Juch."
+    },
+    "score": 4,
+    "info": "loth-1890-i0005",
+    "sources": [
+      {
+        "label": "Joseph Loth, Chrestomathie bretonne, Paris, Bouillon, 1890, glossaire (Alrae)",
+        "url": "https://archive.org/details/chrestomathiebre00loth"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-grandes-flottes",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Une baie pour les plus grandes flottes",
+    "item": {
+      "title": "Une baie pour les plus grandes flottes",
+      "text": "Les instructions nautiques anglaises de 1877 décrivent Douarnenez comme un « village derrière l'îlot Tristan », avec un bon mouillage. L'édition de 1858 ajoutait que la baie peut « contenir les plus grandes flottes »."
+    },
+    "score": 4,
+    "info": "sailing-1877-i0005",
+    "sources": [
+      {
+        "label": "Imray, Laurie, Norie & Wilson, Sailing directions for the Bay of Biscay, Londres, 1877",
+        "url": "https://archive.org/details/sailingdirectio00ltdgoog"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-gurun-mor",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "« Tonnerre de mer ! »",
+    "item": {
+      "title": "« Tonnerre de mer ! »",
+      "text": "Parmi les jurons cornouaillais qu'il publie en 1881, Léopold-François Sauvé note à Douarnenez « Gurun mor ! », « Tonnerre de mer ! »."
+    },
+    "score": 5,
+    "info": "sauve-1881-i0004",
+    "sources": [
+      {
+        "label": "Léopold-François Sauvé, « Formulettes et traditions diverses de la Basse-Bretagne », Revue celtique, t. V, 1881-1883, p. 190 environ",
+        "url": "https://archive.org/details/revueceltiqu05pari"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-goude-levenez",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Après le plaisir, la douleur",
+    "item": {
+      "title": "Après le plaisir, la douleur",
+      "text": "Dans le chant de la submersion d'Is publié par La Villemarqué dans le Barzaz Breiz, saint Guénolé avertit le roi Gradlon : « Goude levenez, kalonad ! », « Après le plaisir, la douleur ! », puis « Qui mord dans la chair des poissons sera mordu par les poissons ; et qui avale sera avalé. » La Villemarqué dit tenir le chant d'un chanteur de Trégunc ; il l'a retouché."
+    },
+    "score": 5,
+    "info": "villemarque-1867-i0005",
+    "sources": [
+      {
+        "label": "Théodore Hersart de La Villemarqué, Barzaz Breiz, 6e éd., Paris, Didier, 1867",
+        "url": "https://archive.org/details/barzazbreizchan00villgoog"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-silvestik",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Entre Pouldergat et Ploaré",
+    "item": {
+      "title": "Entre Pouldergat et Ploaré",
+      "text": "Le chant « Le Retour d'Angleterre », publié par La Villemarqué dans le Barzaz Breiz, commence ainsi : « Entre la paroisse de Pouldergat et la paroisse de Ploaré, il y a de jeunes gentilshommes qui lèvent une armée. » La mère de Silvestik, parti outre-mer, entend la nuit les filles de Kerlaz chanter la chanson de son fils. La Villemarqué y voyait un écho de la conquête de l'Angleterre en 1066, hypothèse non retenue aujourd'hui."
+    },
+    "score": 5,
+    "info": "villemarque-1867-i0010",
+    "sources": [
+      {
+        "label": "Théodore Hersart de La Villemarqué, Barzaz Breiz, 6e éd., Paris, Didier, 1867",
+        "url": "https://archive.org/details/barzazbreizchan00villgoog"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-gourlizon-1114",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "L'église de Gourlizon en 1114",
+    "item": {
+      "title": "L'église de Gourlizon en 1114",
+      "text": "D'après les notes de l'édition de 1901 d'Albert Le Grand, l'évêque Benoît donne en 1114 au prieuré de Locmaria de Quimper le tiers de l'église de Gourlizon (« Gnourlizon »), près du Juch, en Ploaré."
+    },
+    "score": 4,
+    "info": "legrand-1636-i0014",
+    "sources": [
+      {
+        "label": "Albert Le Grand, Les Vies des saints de la Bretagne Armorique, éd. annotée, Quimper, Salaün, 1901",
+        "url": "https://archive.org/details/lesviesdessaints01legr"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "ile-tristan-ordre-brissac",
+    "place": "ile-tristan",
+    "type": "note",
+    "title": "À vérifier : l'ordre d'arrêter La Fontenelle (15 juillet 1602)",
+    "text": "Luzel (Gwerziou Breiz-Izel, t. II, 1874, p. 62-63) rapporte que le 15 juillet 1602, le maréchal de Brissac ordonna à Charles Budes, sieur du Hirel, gouverneur de Moncontour, d'arrêter Guy Eder de La Fontenelle partout où il le trouverait. Détail nouveau, à recouper avant usage. La date d'exécution lue chez Luzel (« 27 septembre 1602 », OCR abîmé) concorde avec la fiche. Rien n'a été changé.",
+    "info": "luzel-1874-i0005",
+    "sources": [
+      {
+        "label": "François-Marie Luzel, Gwerziou Breiz-Izel, t. II, Lorient, Corfmat, 1874, p. 54-66",
+        "url": "https://archive.org/details/gwerzioubreiziz02luzegoog"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "ile-tristan-mere-des-pauvres",
+    "place": "ile-tristan",
+    "type": "anecdote",
+    "title": "« La mère des pauvres »",
+    "item": {
+      "title": "« La mère des pauvres »",
+      "text": "À la fin du chant de La Fontenelle publié par La Villemarqué dans le Barzaz Breiz, quiconque venait à Coadélan avait le cœur navré de voir le feu mort au foyer et les orties pousser sur le seuil. Les pauvres pleuraient en passant : « Voilà qu'elle est morte, la mère des pauvres ! » (mamm ar beorien, en breton). Chant retouché par son éditeur."
+    },
+    "score": 5,
+    "info": "villemarque-1867-i0003",
+    "sources": [
+      {
+        "label": "Théodore Hersart de La Villemarqué, Barzaz Breiz, 6e éd., Paris, Didier, 1867",
+        "url": "https://archive.org/details/barzazbreizchan00villgoog"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "ile-tristan-banniere-rosaire",
+    "place": "ile-tristan",
+    "type": "anecdote",
+    "title": "La plus belle bannière du monde",
+    "item": {
+      "title": "La plus belle bannière du monde",
+      "text": "Dans le chant du Barzaz Breiz, La Fontenelle promet aux jeunes gens « la plus belle bannière du monde » pour Notre-Dame du Rosaire, s'ils ne l'oublient pas et prennent soin de son petit enfant. Luzel (1874) a le même motif dans une version populaire : la bannière y est promise aux gens de Prat."
+    },
+    "score": 4,
+    "info": "villemarque-1867-i0004",
+    "sources": [
+      {
+        "label": "Théodore Hersart de La Villemarqué, Barzaz Breiz, 6e éd., Paris, Didier, 1867",
+        "url": "https://archive.org/details/barzazbreizchan00villgoog"
+      },
+      {
+        "label": "François-Marie Luzel, Gwerziou Breiz-Izel, t. II, Lorient, Corfmat, 1874, p. 54-66",
+        "url": "https://archive.org/details/gwerzioubreiziz02luzegoog"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "ile-tristan-danois-comorre",
+    "place": "ile-tristan",
+    "type": "anecdote",
+    "title": "Les navires des Danois de Comorre",
+    "item": {
+      "title": "Les navires des Danois de Comorre",
+      "text": "Dans sa Vie de saint Samson, publiée en 1636, Albert Le Grand raconte que les quinze mille Danois, Normands et Frisons appelés par le tyran Comorre « laissèrent leurs navires au port de l'île Tristan » avant de rejoindre son armée. C'est un récit hagiographique sur le VIe siècle : une légende, pas de l'histoire."
+    },
+    "score": 6,
+    "info": "legrand-1636-i0013",
+    "sources": [
+      {
+        "label": "Albert Le Grand, Les Vies des saints de la Bretagne Armorique, éd. annotée, Quimper, Salaün, 1901",
+        "url": "https://archive.org/details/lesviesdessaints01legr"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "diable-du-juch-pierre-cimetiere",
+    "place": "diable-du-juch",
+    "type": "note",
+    "title": "À vérifier : la pierre sculptée au pied du mur du cimetière est-elle toujours là ?",
+    "text": "En 1929, Louis Le Guennec signale au pied du mur du cimetière du Juch une pierre sculptée ancienne, qui viendrait du portail du château ou du tombeau des seigneurs, brisé à la Révolution (phrase ajoutée au récit, au passé). Est-elle toujours visible ? Question pour la mairie.",
+    "info": "saf-1892-1934-i0011",
+    "sources": [
+      {
+        "label": "Bulletin de la Société archéologique du Finistère, 1929, p. XXIII (L. Le Guennec)",
+        "url": "https://societe-archeologique.du-finistere.org/bulletin/annee_1929.html"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "plomarch-tete-roi-march",
+    "place": "plomarch",
+    "type": "note",
+    "title": "À vérifier : d'où vient la tête du roi Marc'h donnée au musée ?",
+    "text": "La légende de la fiche dit (SAF 1891) qu'Halna du Fretay retrouva dans une ferme voisine la pierre portant la tête du roi aux oreilles de cheval, donnée au musée. Le procès-verbal de 1892 (p. IX-XV) la décrit (0,45 × 0,32 × 0,27 m, tête plate aux oreilles de cheval et aux cornes rudimentaires, « une sorte de satyre »), trouvée à la ferme de Kerangal, mais, selon la correction de Guillou de Penanros, venue en réalité de Coz-Maner, en Plonévez-Porzay. La même séance rapporte que La Villemarqué avait vu, une cinquantaine d'années plus tôt, une sculpture semblable à Plomarc'h (« Porz-Marc'h »), encastrée au-dessus d'une porte, vue aussi par Le Maigre vingt-cinq ans plus tôt, et disparue avec la maison. Deux versions à trancher (musée départemental breton) ; rien n'a été changé sur la fiche.",
+    "info": "saf-1892-1934-i0008",
+    "sources": [
+      {
+        "label": "Bulletin de la Société archéologique du Finistère, 1892, procès-verbaux, p. IX-XV",
+        "url": "https://societe-archeologique.du-finistere.org/bulletin/annee_1892.html"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "plomarch-sculpture-porz-march",
+    "place": "plomarch",
+    "type": "anecdote",
+    "title": "La tête au-dessus de la porte",
+    "item": {
+      "title": "La tête au-dessus de la porte",
+      "text": "En 1892, la Société archéologique du Finistère rapporte que La Villemarqué avait vu, une cinquantaine d'années plus tôt, une sculpture du roi aux oreilles de cheval à Plomarc'h, « Porz-Marc'h », encastrée au-dessus d'un encadrement de porte. Le Maigre l'avait encore vue vingt-cinq ans plus tôt. Elle a disparu avec la maison. (En attente : voir la note « d'où vient la tête du roi Marc'h ».)"
+    },
+    "score": 7,
+    "info": "saf-1892-1934-i0009",
+    "sources": [
+      {
+        "label": "Bulletin de la Société archéologique du Finistère, 1892, procès-verbaux, p. IX-XV",
+        "url": "https://societe-archeologique.du-finistere.org/bulletin/annee_1892.html"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "plomarch-guen-varch-penhars",
+    "place": "plomarch",
+    "type": "anecdote",
+    "title": "Le roi Guen-varc'h de Penhars",
+    "item": {
+      "title": "Le roi Guen-varc'h de Penhars",
+      "text": "En 1892, la Société archéologique du Finistère entend une version de Penhars, près de Quimper, de l'histoire du roi aux oreilles de cheval : le roi s'y appelle Guen-varc'h et vit à Prat-an-Rous. On y retrouve le barbier, le sureau et le biniou qui révèle le secret. L'abbé Abgrall en a fait une photographie."
+    },
+    "score": 6,
+    "info": "saf-1892-1934-i0010",
+    "sources": [
+      {
+        "label": "Bulletin de la Société archéologique du Finistère, 1892, procès-verbaux, p. IX-XV",
+        "url": "https://societe-archeologique.du-finistere.org/bulletin/annee_1892.html"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "allee-couverte-lesconil-ardoise",
+    "place": "allee-couverte-lesconil",
+    "type": "note",
+    "title": "À vérifier : où est l'ardoise gravée de Lesconil ?",
+    "text": "En 1909, le Bulletin de la SAF (p. 286) signale une pointe de flèche en ardoise et un éclat d'ardoise gravé (« illusion d'une écriture ») issus des fouilles de Paul du Châtellier à Lesconil, entrés au musée de Kernuz (anecdote ajoutée). Où sont-ils aujourd'hui (collections du Châtellier, musée d'Archéologie nationale) ? Ces objets ne figurent pas dans la liste de la fouille de 1881 donnée par la fiche : fouille plus tardive ou oubli ? Ne jamais parler d'écriture.",
+    "info": "saf-1892-1934-i0013",
+    "sources": [
+      {
+        "label": "Bulletin de la Société archéologique du Finistère, 1909, p. 286",
+        "url": "https://societe-archeologique.du-finistere.org/bulletin/annee_1909.html"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "camaret-tour-vauban-chant-saint-cast",
+    "place": "camaret-tour-vauban",
+    "type": "anecdote",
+    "title": "Camaret dans le chant de Saint-Cast",
+    "item": {
+      "title": "Camaret dans le chant de Saint-Cast",
+      "text": "Dans le Barzaz Breiz, La Villemarqué publie un chant en breton sur la bataille de Saint-Cast (1758). Les Bas-Bretons y rappellent, en marchant au combat, le souvenir de Camaret : « À Camaret, en ce temps-ci, les Anglais étaient descendus […] De quatre mille qu'ils étaient, pas un n'est retourné dans son pays. » En breton : « Deuz pevar mil e oant eno, na distroaz hini d'he vro. » La Villemarqué a retouché ou recomposé une partie de ses chants, et celui-ci est l'un des plus discutés. Le chiffre de quatre mille est une exagération poétique, pas le bilan de la bataille du 18 juin 1694.",
+      "theme": "guerres"
+    },
+    "score": 5,
+    "info": "villemarque-1867-i0011",
+    "sources": [
+      {
+        "label": "Théodore Hersart de La Villemarqué, Barzaz Breiz, 6e édition, Paris, Didier, 1867, p. 336-338 (Le Combat de Saint-Cast)",
+        "url": "https://archive.org/details/barzazbreizchan00villgoog"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "grottes-de-morgat-rachenes",
+    "place": "grottes-de-morgat",
+    "type": "anecdote",
+    "title": "L'île de devant",
+    "item": {
+      "title": "L'île de devant",
+      "text": "Dans le cartulaire de Landévennec, une notice rédigée par les moines au XIe siècle dit que le roi Gradlon acheta Rachenes et d'autres terres « avec l'or et l'argent qu'il avait reçus du fils du roi des Francs ». Les éditeurs y reconnaissent Raguenez, sur la baie de Douarnenez, en face de Morgat. Le linguiste Joseph Loth (1890) explique le nom par rac, « devant », et enes, « île » : « l'île de devant ». C'est son analyse, et la notice ne prouve pas que Gradlon a fait cet achat.",
+      "theme": "langue"
+    },
+    "score": 5,
+    "info": "loth-1890-i0002",
+    "sources": [
+      {
+        "label": "Joseph Loth, Chrestomathie bretonne, Paris, Bouillon, 1890, glossaire, glossaire (Rac ; Mor-)",
+        "url": "https://archive.org/details/chrestomathiebre00loth"
+      },
+      {
+        "label": "Arthur de La Borderie (éd.), Cartulaire de l'abbaye de Landévenec, Rennes, Société archéologique du Finistère, 1888, p. 148, notice X",
+        "url": "https://archive.org/details/cartulairedelabb00abba"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "abbaye-landevennec-ile-de-la-dent",
+    "place": "abbaye-landevennec",
+    "type": "anecdote",
+    "title": "L'île de la dent",
+    "item": {
+      "title": "L'île de la dent",
+      "text": "Dans le cartulaire de Landévennec, l'Aulne s'appelle Hamn. Selon une notice rédigée par les moines, une île de l'Aulne, Terenes, fut donnée à saint Guénolé par Maeluc Dant Hir, « Longue Dent », parce que le saint l'avait guéri d'un horrible mal de dent. D'où son nom, Dant Enes, « l'île de la dent ». Le linguiste Joseph Loth relève ces noms en 1890. (À localiser avant usage : est-ce l'île de Térénez ? Non vérifié.)",
+      "theme": "croyances"
+    },
+    "score": 6,
+    "info": "loth-1890-i0006",
+    "sources": [
+      {
+        "label": "Joseph Loth, Chrestomathie bretonne, Paris, Bouillon, 1890, glossaire, glossaire (Hamn ; Terenes)",
+        "url": "https://archive.org/details/chrestomathiebre00loth"
+      },
+      {
+        "label": "Arthur de La Borderie (éd.), Cartulaire de l'abbaye de Landévenec, Rennes, Société archéologique du Finistère, 1888, notice XXX, p. 160-161",
+        "url": "https://archive.org/details/cartulairedelabb00abba"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "abbaye-landevennec-dicton-saint-guenole",
+    "place": "abbaye-landevennec",
+    "type": "anecdote",
+    "title": "Le taureau de la Saint-Guénolé",
+    "item": {
+      "title": "Le taureau de la Saint-Guénolé",
+      "text": "« Da c'houel sant Guennole, stanka 'r foennek ouc'h ar c'hole » : « À la Saint-Guénolé, ferme la prairie au taureau. » Ce dicton de calendrier agricole est publié par Léopold-François Sauvé en 1878. La fête de saint Guénolé tombe le 3 mars (Sauvé écrit « 4 mars » dans sa traduction : à ne pas reprendre sans vérification).",
+      "theme": "langue"
+    },
+    "score": 6,
+    "info": "sauve-1878-i0008",
+    "sources": [
+      {
+        "label": "Léopold-François Sauvé, Proverbes et dictons de la Basse-Bretagne, Paris, Champion, 1878, p. 102-103, n° 701",
+        "url": "https://archive.org/details/proverbesetdict00sauvgoog"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "pointe-de-pen-hir-classement-1910",
+    "place": "pointe-de-pen-hir",
+    "type": "note",
+    "title": "À vérifier : rochers de la pointe des Pois classés en 1910 ou en 1941 ?",
+    "text": "La fiche date de 1941 le classement de la pointe des Pois et des Tas de Pois (décret du 16 septembre 1941), et de 1910 celui de la Salle Verte. Or, en 1910, la Société archéologique du Finistère annonce le classement de plusieurs sites de Camaret : les falaises de Lord-Maire, « La Tribune », « La Mort anglaise », « La Salle verte » et « les Rochers de la pointe des Pois ». Les rochers auraient-ils été classés dès 1910, et la presqu'île entière en 1941 ? À vérifier sur la liste de la DREAL. Rien n'a été changé dans la fiche.",
+    "info": "saf-1892-1934-i0004",
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)",
+    "sources": [
+      {
+        "label": "Bulletin de la Société archéologique du Finistère, 1910, procès-verbaux, p. XXXIII-XXXIV (sites classés)",
+        "url": "https://societe-archeologique.du-finistere.org/bulletin/annee_1910.html"
+      }
+    ]
+  },
+  {
+    "id": "pointe-de-dinan-cap-chevre-1910",
+    "place": "pointe-de-dinan",
+    "type": "note",
+    "title": "À vérifier : le cap de la Chèvre et ses grottes classés en 1910 ?",
+    "text": "En 1910, la Société archéologique du Finistère annonce, avec les sites de Camaret, le classement du « cap de la Chèvre et ses grottes ». La fiche (et celle des grottes de Morgat) ne mentionne aucune protection de ce type. À vérifier sur la liste des sites classés de la DREAL (date, périmètre exact) avant de l'ajouter, en même temps que la question des rochers de la pointe des Pois (fiche pointe-de-pen-hir).",
+    "info": "saf-1892-1934-i0006",
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)",
+    "sources": [
+      {
+        "label": "Bulletin de la Société archéologique du Finistère, 1910, procès-verbaux, p. XXXIII-XXXIV (sites classés)",
+        "url": "https://societe-archeologique.du-finistere.org/bulletin/annee_1910.html"
+      }
+    ]
+  },
+  {
+    "id": "trevarez-marquisat-date",
+    "place": "trevarez",
+    "type": "note",
+    "title": "À vérifier : marquisat de La Roche, 1567 ou 1576 ?",
+    "text": "La fiche (anecdote « Le marquisat du vice-roi » et chronologie) date de 1567 l'érection du marquisat par Henri III. Raymond Delaporte (SAF 1913) donne des lettres d'Henri III du 8 mars 1576, enregistrées en octobre suivant. Henri III n'est roi qu'à partir de 1574 : 1567 est probablement une inversion de chiffres. À trancher (Archives départementales, Inventaire). Rien n'a été corrigé dans la fiche.",
+    "info": "delaporte-1913-i0007",
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)",
+    "sources": [
+      {
+        "label": "Raymond Delaporte, « Le marquisat de La Roche-Helgomarc'h, Laz et Botiguigneau », Bulletin de la Société archéologique du Finistère, t. XL, 1913, p. 156-176",
+        "url": "https://societe-archeologique.du-finistere.org/bulletin/annee_1913.html"
+      }
+    ]
+  },
+  {
+    "id": "trevarez-chapelle-date",
+    "place": "trevarez",
+    "type": "note",
+    "title": "À vérifier : chapelle rebâtie en 1699 ou en 1700 ? Et le décret de Tilsit",
+    "text": "La fiche (anecdote « La chapelle des chasseurs » et chronologie) dit la chapelle reconstruite en 1699. Delaporte (SAF 1913) écrit qu'elle est rebâtie en 1700 (c'est aussi la date de la fontaine Saint-Hubert). Il ajoute qu'elle est autorisée comme oratoire domestique de Mme Bonté par un décret impérial signé à Tilsit le 6 août 1807 (décret aussi cité par Peyron, SAF 1910, p. 167-168). Attention : Napoléon a quitté Tilsit le 9 juillet 1807. Le lieu ou le jour (août pour juillet ?) est donc à vérifier avant d'utiliser ce décret. Rien n'a été corrigé dans la fiche.",
+    "info": "delaporte-1913-i0004",
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)",
+    "sources": [
+      {
+        "label": "Raymond Delaporte, « Le marquisat de La Roche-Helgomarc'h, Laz et Botiguigneau », Bulletin de la Société archéologique du Finistère, t. XL, 1913, p. 156-176",
+        "url": "https://societe-archeologique.du-finistere.org/bulletin/annee_1913.html"
+      }
+    ]
+  },
+  {
+    "id": "trevarez-tombeaux-saint-goazec",
+    "place": "trevarez",
+    "type": "note",
+    "title": "À vérifier : les tombeaux du cimetière de Saint-Goazec sont-ils toujours là ?",
+    "text": "En 1931, l'abbé Le Saout signale l'abandon des deux tombeaux de marbre blanc du général Bonté et de Louise du Bot du Grégo, autrefois dans la chapelle du château, alors au cimetière de Saint-Goazec, couverts de lierre et de ronces. Le fait de 1931 est ajouté à l'anecdote « Le tombeau de marbre de la marquise ». Reste à savoir s'ils sont encore visibles au cimetière (mairie de Saint-Goazec) : si oui, l'anecdote gagne une trace sur place.",
+    "info": "saf-1892-1934-i0001",
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)",
+    "sources": [
+      {
+        "label": "Bulletin de la Société archéologique du Finistère, 1931, p. XXIV (tombeaux de Saint-Goazec)",
+        "url": "https://societe-archeologique.du-finistere.org/bulletin/annee_1931.html"
+      }
+    ]
+  },
+  {
+    "id": "trevarez-deces-louise",
+    "place": "trevarez",
+    "type": "note",
+    "title": "À vérifier : Louise du Bot du Grégo, morte le 6 ou le 27 janvier 1826 ?",
+    "text": "L'anecdote « Le tombeau de marbre de la marquise » donne, d'après Fréminville (1835), la date du 6 janvier 1826. Delaporte (SAF 1913) écrit qu'elle meurt à Trévaré le 27 janvier 1826. Le récit ajouté ne donne que l'année. À vérifier (état civil de Saint-Goazec).",
+    "info": "delaporte-1913-i0015",
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)",
+    "sources": [
+      {
+        "label": "Raymond Delaporte, « Le marquisat de La Roche-Helgomarc'h, Laz et Botiguigneau », Bulletin de la Société archéologique du Finistère, t. XL, 1913, p. 156-176",
+        "url": "https://societe-archeologique.du-finistere.org/bulletin/annee_1913.html"
+      }
+    ]
+  },
+  {
+    "id": "trevarez-troilus-details",
+    "place": "trevarez",
+    "type": "note",
+    "title": "À vérifier : Troïlus de Mesgouez, prisonnier à Sablé, Ouessant en 1596 ?",
+    "text": "Delaporte (SAF 1913) dit aussi Troïlus de Mesgouez « prisonnier à Sablé » et le fait tenter de prendre Ouessant en 1596. Ces deux points n'ont pas été repris dans le récit : sans date pour la captivité, et « Sablé » peut prêter à confusion avec l'île de Sable de son expédition de 1598. À recouper avant usage.",
+    "info": "delaporte-1913-i0008",
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)",
+    "sources": [
+      {
+        "label": "Raymond Delaporte, « Le marquisat de La Roche-Helgomarc'h, Laz et Botiguigneau », Bulletin de la Société archéologique du Finistère, t. XL, 1913, p. 156-176",
+        "url": "https://societe-archeologique.du-finistere.org/bulletin/annee_1913.html"
+      }
+    ]
+  },
+  {
+    "id": "trevarez-clocheton-vauban",
+    "place": "trevarez",
+    "type": "anecdote",
+    "title": "Un clocheton signé Vauban ?",
+    "item": {
+      "title": "Un clocheton signé Vauban ?",
+      "text": "Selon une tradition locale rapportée par l'historien Raymond Delaporte en 1913, le clocheton de la chapelle de Trévaré serait l'œuvre de Vauban. Delaporte rapporte cette tradition sans la confirmer, et aucun document ne l'appuie.",
+      "theme": "croyances"
+    },
+    "score": 6,
+    "info": "delaporte-1913-i0005",
+    "sources": [
+      {
+        "label": "Raymond Delaporte, « Le marquisat de La Roche-Helgomarc'h, Laz et Botiguigneau », Bulletin de la Société archéologique du Finistère, t. XL, 1913, p. 156-176",
+        "url": "https://societe-archeologique.du-finistere.org/bulletin/annee_1913.html"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "trevarez-napoleon-vacances",
+    "place": "trevarez",
+    "type": "anecdote",
+    "title": "Bonaparte en vacances à Trévaré ?",
+    "item": {
+      "title": "Bonaparte en vacances à Trévaré ?",
+      "text": "On racontait que Napoléon, quand il était élève à l'école militaire de Brienne, avait passé des vacances à Trévaré chez M. de Marbeuf. L'historien Raymond Delaporte (1913) en doute : Marbeuf n'a jamais possédé Trévaré.",
+      "theme": "personnages"
+    },
+    "score": 6,
+    "info": "delaporte-1913-i0006",
+    "sources": [
+      {
+        "label": "Raymond Delaporte, « Le marquisat de La Roche-Helgomarc'h, Laz et Botiguigneau », Bulletin de la Société archéologique du Finistère, t. XL, 1913, p. 156-176",
+        "url": "https://societe-archeologique.du-finistere.org/bulletin/annee_1913.html"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "trevarez-canadiens-laz",
+    "place": "trevarez",
+    "type": "anecdote",
+    "title": "Des Canadiens à Laz ?",
+    "item": {
+      "title": "Des Canadiens à Laz ?",
+      "text": "Selon Raymond Delaporte (1913), il aurait été question au Conseil du roi, « paraît-il », d'exiler les habitants de Laz et de les remplacer par des Canadiens. Delaporte ne donne aucune preuve de ce projet.",
+      "theme": "insolite"
+    },
+    "score": 5,
+    "info": "delaporte-1913-i0014",
+    "sources": [
+      {
+        "label": "Raymond Delaporte, « Le marquisat de La Roche-Helgomarc'h, Laz et Botiguigneau », Bulletin de la Société archéologique du Finistère, t. XL, 1913, p. 156-176",
+        "url": "https://societe-archeologique.du-finistere.org/bulletin/annee_1913.html"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "trevarez-revenus-1700",
+    "place": "trevarez",
+    "type": "anecdote",
+    "title": "Un marquisat peu rentable",
+    "item": {
+      "title": "Un marquisat peu rentable",
+      "text": "D'après Raymond Delaporte (1913), en 1700, le marquisat de La Roche rapporte 4 694 livres brutes, mais seulement 1 427 livres nettes. La même année, la carrière d'ardoise de Saint-Goazec, affermée 10 livres en 1486, est louée 138 livres.",
+      "theme": "vie-autrefois"
+    },
+    "score": 4,
+    "info": "delaporte-1913-i0011",
+    "sources": [
+      {
+        "label": "Raymond Delaporte, « Le marquisat de La Roche-Helgomarc'h, Laz et Botiguigneau », Bulletin de la Société archéologique du Finistère, t. XL, 1913, p. 156-176",
+        "url": "https://societe-archeologique.du-finistere.org/bulletin/annee_1913.html"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "enclos-pleyben-ozane",
+    "place": "enclos-pleyben",
+    "type": "note",
+    "title": "À vérifier : l'architecte du calvaire, Julien Ozanne ou Yves Ozane ?",
+    "text": "La fiche nomme l'architecte brestois « Julien Ozanne ». Charles Le Goffic (L'Âme bretonne, 1re série, « Les grands calvaires de Bretagne ») et Gustave Geffroy (1903) écrivent « Yves Ozane », d'après l'inscription « M IV OZANE » gravée sous la Cène. Le Goffic ajoute qu'Ozane est l'un des deux seuls auteurs de grands calvaires bretons connus avec certitude. À trancher (Inventaire du patrimoine, Couffon). Rien n'a été corrigé dans la fiche.",
+    "info": "legoffic-ame-bretonne-i0007",
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)",
+    "sources": [
+      {
+        "label": "Charles Le Goffic, L'Âme bretonne, Paris, Champion, 1902-1910, 1re série, ch. « Les grands calvaires de Bretagne »",
+        "url": "https://archive.org/details/lmebretonne02legouoft"
+      }
+    ]
+  },
+  {
+    "id": "enclos-pleyben-bonnets-noirs",
+    "place": "enclos-pleyben",
+    "type": "anecdote",
+    "title": "Les petits bonnets noirs",
+    "item": {
+      "title": "Les petits bonnets noirs",
+      "text": "En 1903, l'écrivain Gustave Geffroy remarque à Pleyben l'immense place et les petits bonnets noirs, d'un modèle ancien, que portent presque toutes les fillettes. On en fabrique au bourg, en simple drap, en velours ou en soie.",
+      "theme": "vie-autrefois"
+    },
+    "score": 6,
+    "info": "geffroy-1903-i0005",
+    "sources": [
+      {
+        "label": "Gustave Geffroy, « La Bretagne », Le Tour du monde, 1903, ch. 14 « Les montagnes Noires »",
+        "url": "https://fr.wikisource.org/wiki/Geffroy_-_La_Bretagne,_1902-1904/15"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "enclos-pleyben-charrois-1692",
+    "place": "enclos-pleyben",
+    "type": "anecdote",
+    "title": "Les charrois du Faou",
+    "item": {
+      "title": "Les charrois du Faou",
+      "text": "En 1692, les corvéables de Pleyben sont accusés de ne pas avoir fait leurs charrois, le transport du bois par charrette, jusqu'au port du Faou.",
+      "theme": "vie-autrefois"
+    },
+    "score": 4,
+    "info": "saf-1892-1934-i0014",
+    "sources": [
+      {
+        "label": "Bulletin de la Société archéologique du Finistère, 1909, p. 197-201 (corvées de Pleyben, 1692)",
+        "url": "https://societe-archeologique.du-finistere.org/bulletin/annee_1909.html"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "mont-saint-michel-de-brasparts-loups-jardins",
+    "place": "mont-saint-michel-de-brasparts",
+    "type": "anecdote",
+    "title": "Des loups jusqu'aux jardins",
+    "item": {
+      "title": "Des loups jusqu'aux jardins",
+      "text": "En 1903, d'anciens habitants des villages des crêtes racontent à l'écrivain Gustave Geffroy qu'ils auraient vu, par longues neiges, des loups s'aventurer jusqu'aux premiers jardins. À la même époque, les « messieurs » de Quimper, de Morlaix ou de Brest viennent encore chasser dans les marais les canards, les oies et les cygnes sauvages.",
+      "theme": "vie-autrefois"
+    },
+    "score": 6,
+    "info": "geffroy-1903-i0007",
+    "sources": [
+      {
+        "label": "Gustave Geffroy, « La Bretagne », Le Tour du monde, 1903, ch. 17 « Les montagnes d'Arrée »",
+        "url": "https://fr.wikisource.org/wiki/Geffroy_-_La_Bretagne,_1902-1904/15"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "mont-saint-michel-de-brasparts-loup-poires",
+    "place": "mont-saint-michel-de-brasparts",
+    "type": "anecdote",
+    "title": "Le loup qui achetait des poires",
+    "item": {
+      "title": "Le loup qui achetait des poires",
+      "text": "Un début de conte pour rire, noté à Châteaulin et publié par Léopold-François Sauvé : « Jamais je n'avais vu pareille chose qu'à Brasparts, l'autre jour : je vis le loup acheter des poires et le renard vendre des poules. » En breton : « Gwelet ar bleiz o prena per hag al louarn o werza ier. »",
+      "theme": "langue"
+    },
+    "score": 5,
+    "info": "sauve-1881-i0003",
+    "sources": [
+      {
+        "label": "Léopold-François Sauvé, « Formulettes et traditions diverses de la Basse-Bretagne », Revue celtique, t. V, Paris, 1881-1883, p. 166",
+        "url": "https://archive.org/details/revueceltiqu05pari"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "mont-saint-michel-de-brasparts-pillaouer",
+    "place": "mont-saint-michel-de-brasparts",
+    "type": "anecdote",
+    "title": "Les pillaouer",
+    "item": {
+      "title": "Les pillaouer",
+      "text": "Le géographe Camille Vallaux évoque en 1920 les pillaouer, les chiffonniers ambulants de Brennilis et de Botmeur, villages voisins du mont. Ils parcouraient le pays pour acheter les vieux chiffons.",
+      "theme": "vie-autrefois"
+    },
+    "score": 6,
+    "info": "vallaux-1920-i0005",
+    "sources": [
+      {
+        "label": "Camille Vallaux, « Pour la Chapelle des Bergers », Bulletin de la Société archéologique du Finistère, t. XLVII, 1920, p. 187-199",
+        "url": "https://societe-archeologique.du-finistere.org/bulletin/annee_1920.html"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "mont-saint-michel-de-brasparts-lapins-la-feuillee",
+    "place": "mont-saint-michel-de-brasparts",
+    "type": "anecdote",
+    "title": "Les lapins de La Feuillée",
+    "item": {
+      "title": "Les lapins de La Feuillée",
+      "text": "Camille Vallaux rappelle en 1920, d'après Jacques Cambry, l'histoire d'un fonctionnaire de La Feuillée qui tuait les lapins à coups de pierres.",
+      "theme": "insolite"
+    },
+    "score": 3,
+    "info": "vallaux-1920-i0007",
+    "sources": [
+      {
+        "label": "Camille Vallaux, « Pour la Chapelle des Bergers », Bulletin de la Société archéologique du Finistère, t. XLVII, 1920, p. 187-199",
+        "url": "https://societe-archeologique.du-finistere.org/bulletin/annee_1920.html"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "mont-saint-michel-de-brasparts-inscription-1820",
+    "place": "mont-saint-michel-de-brasparts",
+    "type": "note",
+    "title": "À vérifier : la date de 1820 sur le clocher",
+    "text": "La fiche dit que la chapelle a été relevée en 1820, « date portée par le clocher ». En 1920, Camille Vallaux écrit que la chapelle « ne porte même pas une inscription ». L'inscription est-elle postérieure à 1920, peu lisible à l'époque, ou a-t-elle disparu ? À vérifier sur place ou auprès de la commune. Rien n'a été corrigé dans la fiche.",
+    "info": "vallaux-1920-i0008",
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)",
+    "sources": [
+      {
+        "label": "Camille Vallaux, « Pour la Chapelle des Bergers », Bulletin de la Société archéologique du Finistère, t. XLVII, 1920, p. 187-199",
+        "url": "https://societe-archeologique.du-finistere.org/bulletin/annee_1920.html"
+      }
+    ]
+  },
+  {
+    "id": "mont-saint-michel-de-brasparts-refus-classement-1921",
+    "place": "mont-saint-michel-de-brasparts",
+    "type": "note",
+    "title": "À vérifier : refus de classement de la chapelle en 1921, vandalisme en 1935",
+    "text": "D'après la table alphabétique des bulletins de la Société archéologique du Finistère, la demande de classement de la chapelle aurait été refusée en 1921 (SAF 1921, p. XII), et la Société signale des actes de vandalisme sur le site en 1935 (SAF 1935, p. XXX). Les pages elles-mêmes n'ont pas été lues : à vérifier avant usage. Le site du sommet, lui, est classé depuis 1910 (le bâtiment et le site sont deux choses).",
+    "info": "vallaux-1920-i0009",
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)",
+    "sources": [
+      {
+        "label": "Bulletin de la Société archéologique du Finistère, 1921, p. XII",
+        "url": "https://societe-archeologique.du-finistere.org/bulletin/annee_1921.html"
+      }
+    ]
+  },
+  {
+    "id": "huelgoat-geant-saint-herbot",
+    "place": "huelgoat",
+    "type": "legend",
+    "title": "Le géant de Saint-Herbot",
+    "item": {
+      "kind": "Légende",
+      "title": "Le géant de Saint-Herbot",
+      "paragraphs": [
+        "À une dizaine de kilomètres d'Huelgoat, l'ermite Herbot prêchait au bord de l'Elez. Le seigneur du Rusquec, un païen, était agacé de l'entendre. Il demanda à un géant, son ami, de le faire taire.",
+        "Le géant arracha les rochers qui couvraient la montagne et les jeta dans la rivière. L'eau, barrée, forma une cascade dont le bruit devait couvrir la voix du saint. Mais, par miracle, on l'entendait partout, sauf du côté de l'ermitage. Le géant et le seigneur finirent de mort violente.",
+        "À un kilomètre de la chapelle, une allée couverte ruinée s'appelle le « Tombeau du Géant », Be-Keor. On racontait que le géant y avait été enterré replié neuf fois sur lui-même, chaque pli mesurant neuf pieds. Un jour, en enjambant l'église de Saint-Herbot, il s'était piqué les jambes au clocher : « Tiens, la fougère est bien haute dans ce pays ! »"
+      ],
+      "truth": "C'est une tradition rapportée en 1870 par René-François Le Men, archiviste du Finistère. La cascade de Saint-Herbot et la chapelle existent bien. L'allée couverte est un monument néolithique, bien antérieur à tout saint breton. Le Men explique Be-Keor par Bez-Kaor, « la tombe du géant » : c'est son hypothèse, et le mot kawr, « géant », n'existait déjà plus en breton courant de son temps, dit-il. Le monument reste à localiser précisément avant de publier.",
+      "teller": "René-François Le Men, « Traditions et superstitions de la Basse-Bretagne », Revue celtique (1870)",
+      "source": {
+        "label": "René-François Le Men, « Traditions et superstitions de la Basse-Bretagne », Revue celtique, t. I, 1870-1872, p. 414-416",
+        "url": "https://archive.org/details/revueceltiqu01pari"
+      }
+    },
+    "score": 7,
+    "info": "lemen-1870-i0001",
+    "sources": [
+      {
+        "label": "René-François Le Men, « Traditions et superstitions de la Basse-Bretagne », Revue celtique, t. I, Paris, 1870-1872, p. 414-416 (cascade et tombeau du géant de Saint-Herbot)",
+        "url": "https://archive.org/details/revueceltiqu01pari"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "huelgoat-saint-herbot-beurre",
+    "place": "huelgoat",
+    "type": "anecdote",
+    "title": "Du beurre plein la baratte",
+    "item": {
+      "title": "Du beurre plein la baratte",
+      "text": "« Deomp da bidi sant Herbot da rei amann leiz ar ribot » : « Allons prier saint Herbot de nous donner du beurre à pleine baratte. » Ce dicton est publié par Léopold-François Sauvé en 1878. Saint Herbot, honoré dans sa chapelle à une dizaine de kilomètres d'Huelgoat, était le patron du bétail.",
+      "theme": "croyances"
+    },
+    "score": 6,
+    "info": "sauve-1878-i0005",
+    "sources": [
+      {
+        "label": "Léopold-François Sauvé, Proverbes et dictons de la Basse-Bretagne, Paris, Champion, 1878, p. 138-139, n° 898",
+        "url": "https://archive.org/details/proverbesetdict00sauvgoog"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "huelgoat-saint-herbot-crins",
+    "place": "huelgoat",
+    "type": "anecdote",
+    "title": "Des queues de vaches pour saint Herbot",
+    "item": {
+      "title": "Des queues de vaches pour saint Herbot",
+      "text": "François-Marie Luzel écrit en 1881 qu'aux fêtes de saint Éloi, on suspend aux murs des chapelles des crins arrachés à la queue des chevaux, « et souvent même des queues entières ». Selon lui, « les mêmes pratiques » ont lieu pour les bœufs et les vaches à la chapelle de saint Herbot, « près de Huëlgoat ».",
+      "theme": "croyances"
+    },
+    "score": 6,
+    "info": "luzel-1881-i0001",
+    "sources": [
+      {
+        "label": "François-Marie Luzel, Légendes chrétiennes de la Basse-Bretagne, Paris, Maisonneuve, 1881, t. II, note de « Saint Éloi »",
+        "url": "https://archive.org/details/lgendeschrtienne01luze"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "huelgoat-dibedoup",
+    "place": "huelgoat",
+    "type": "anecdote",
+    "title": "Dibedoup ! Dibedon !",
+    "item": {
+      "title": "Dibedoup ! Dibedon !",
+      "text": "Pour faire sauter un enfant sur ses genoux, on chantait au Huelgoat cette formulette, notée par Léopold-François Sauvé : « Dibedoup ! Dibedoup ! Da Vontroulez da vit stoup… », « à Morlaix chercher de l'étoupe », puis « Dibedon ! Dibedon ! Da Garaez da vit kraon », « à Carhaix chercher des noix ». Huelgoat est à peu près à mi-chemin des deux villes.",
+      "theme": "langue"
+    },
+    "score": 6,
+    "info": "sauve-1881-i0002",
+    "sources": [
+      {
+        "label": "Léopold-François Sauvé, « Formulettes et traditions diverses de la Basse-Bretagne », Revue celtique, t. V, Paris, 1881-1883, p. 160 environ",
+        "url": "https://archive.org/details/revueceltiqu05pari"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "huelgoat-noel-pain-bis",
+    "place": "huelgoat",
+    "type": "anecdote",
+    "title": "Le pain des bêtes à Noël",
+    "item": {
+      "title": "Le pain des bêtes à Noël",
+      "text": "La nuit de Noël, disait-on, un chérubin protège les bêtes de l'étable, et le lendemain elles reçoivent double ration. Au Huelgoat, selon l'écrivain Charles Le Goffic, on allait jusqu'à cuire pour elles une fournée de pain bis.",
+      "theme": "croyances"
+    },
+    "score": 6,
+    "info": "legoffic-ame-bretonne-i0005",
+    "sources": [
+      {
+        "label": "Charles Le Goffic, L'Âme bretonne, Paris, Champion, 1902-1910, 1re série, « Monographie d'une veillée », p. 249",
+        "url": "https://archive.org/details/lmebretonne02legouoft"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "huelgoat-jeunes-hommes-plouye",
+    "place": "huelgoat",
+    "type": "anecdote",
+    "title": "Maudite soit la terre de Plouyé",
+    "item": {
+      "title": "Maudite soit la terre de Plouyé",
+      "text": "Dans le Barzaz Breiz, La Villemarqué publie le chant des « Jeunes Hommes de Plouyé », qu'il dit avoir recueilli à Plouyé et aux environs. Il le rattache à la révolte paysanne de 1490, partie du pays de Carhaix et conduite, selon le chanoine Moreau, par trois frères « qu'on dit originaires de Plouyé ». Le chant s'ouvre sur : « Maudit soit le soleil, maudite la lune… maudite soit la terre de Plouyé ! » La révolte est attestée par Moreau. Le lien avec ce chant est de La Villemarqué, qui a retouché ou recomposé une partie de ses chants.",
+      "theme": "guerres"
+    },
+    "score": 5,
+    "info": "villemarque-1867-i0012",
+    "sources": [
+      {
+        "label": "Théodore Hersart de La Villemarqué, Barzaz Breiz, 6e édition, Paris, Didier, 1867, p. 250-255 (Les Jeunes Hommes de Plouyé)",
+        "url": "https://archive.org/details/barzazbreizchan00villgoog"
+      }
+    ],
+    "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
   }
 ];

@@ -96,6 +96,7 @@ export default {
         { title: 'Ne pas confondre', text: "Il existe deux Lesconil dans le sud du Finistère : le port de pêche de Plobannalec-Lesconil, en Pays bigouden, et ce hameau de Poullan-sur-Mer, près de Douarnenez. Les mégalithes de Quélarn, eux, sont du côté bigouden.", note: 3, theme: 'langue' },
         { title: "La croix du chemin", text: "Sur la route de Tréboul, là où part le chemin qui devient sentier vers Lestrivin et Lesconil, se dresse Croaz Lestrivin, la croix de Lestrivin. De cette vieille croix de granit, il ne restait que la partie haute. Elle a été restaurée lors de la mission de 1874.", note: 3, theme: 'patrimoine' },
         { title: "Des loups autour des tombes", text: "Le 23 janvier 1795, l'instituteur de Poullan, Jean-Louis Ollivier, se plaint d'avoir perdu des élèves. Les cultivateurs gardent leurs enfants pour surveiller le bétail, car il y a « beaucoup de loups dans ce païs ». Les loups ont même dévoré plusieurs bêtes du métayer de Kernenargant.", note: 6, theme: 'vie-autrefois', une: true },
+        { title: "Une écriture en trompe-l'œil", text: "En 1909, le Bulletin de la Société archéologique du Finistère rapporte que les fouilles de Paul du Châtellier dans l'allée de Lesconil ont aussi livré une pointe de flèche grossière en ardoise et un éclat d'ardoise très mince. Sur cet éclat, deux lignes droites et des signes gravés « donnent l'illusion d'une écriture », mais l'auteur ne va pas plus loin. Les deux objets entrent alors au musée de Kernuz.", note: 7, theme: 'patrimoine' },
       ],
     },
   ],
@@ -202,6 +203,7 @@ export default {
     { label: "Chevalier de Fréminville, Antiquités de la Bretagne. Finistère, seconde partie (Cornouaille), Brest, 1835, p. 118 (Ti-Chorriquet)", url: 'https://archive.org/details/bub_gb_8k4bAAAAYAAJ' },
     { label: "Chevalier de Fréminville, Antiquités de la Bretagne. Finistère, seconde partie (Cornouaille), Brest, 1835, p. 69-70 (menhirs entre Douarnenez et Poullan)", url: 'https://archive.org/details/bub_gb_8k4bAAAAYAAJ' },
     { label: "A. Marteville et P. Varin, Dictionnaire historique et géographique de la province de Bretagne (d'après Ogée), Rennes, Molliex, 1843-1853, t. II, article Poullan (menhir entre Tréboul et Poullan)", url: 'https://archive.org/details/bub_gb_QKQPAAAAQAAJ' },
+    { label: "Bulletin de la Société archéologique du Finistère, 1909, p. 286 (ardoises de l'allée de Lesconil, collection du Châtellier)", url: 'https://societe-archeologique.du-finistere.org/bulletin/annee_1909.html' },
   ],
   pois: [
     { name: 'Menhir de Tréota', coords: [-4.38535, 48.09785] },

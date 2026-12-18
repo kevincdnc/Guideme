@@ -64,7 +64,7 @@ export default {
       paragraphs: [
         "L'édifice a été profondément remanié aux XVIIe et XVIIIe siècles, et ses murs se lisent comme un registre : noms de recteurs, de curés et de fabriciens gravés avec les dates de 1652 sur le porche, 1668 et 1702 dans le chœur, 1720 sur la porte, 1730 sur une tourelle. Le porche, voûté d'ogives, porte à sa clef le lion des seigneurs du Juch. À l'intérieur, la nef sombre, haute et lambrissée, cache un ancien système de vases acoustiques au-dessus des piliers.",
         "Dans le chœur, deux niches gothiques à volets peints abritent la Vierge et l'ange Gabriel, sculptés au XVIe siècle : une Annonciation, classée en 1906. Les volets racontent la vie de la Vierge et l'enfance du Christ, dans un style proche des primitifs flamands. La maîtresse-vitre du XVIe siècle, classée elle aussi en 1906, montre la Crucifixion ; une donatrice à genoux y porte une robe aux armes du Juch, un lion d'argent sur fond d'azur, et de Pont-l'Abbé.",
-        "Près du porche, un vitrail de 1884 représente curieusement Clovis en armure. Le maître-autel et les autels latéraux sont du XVIIIe siècle, la chaire de 1858. Le trésor compte deux calices du XVIIe siècle, dont un de l'orfèvre quimpérois Jacques Hamon, un ciboire en argent et une châsse-reliquaire de l'orfèvre quimpérois Joseph Bernard, tous classés en 1955. La châsse renferme un petit os de saint Maudez.",
+        "Près du porche, un vitrail de 1884 représente curieusement Clovis en armure. Le maître-autel et les autels latéraux sont du XVIIIe siècle, la chaire de 1858. Le trésor compte deux calices du XVIIe siècle, dont un de l'orfèvre quimpérois Jacques Hamon, un ciboire en argent et une châsse-reliquaire de l'orfèvre quimpérois Joseph Bernard, tous classés en 1955. La châsse renferme un petit os de saint Maudez. En 1901, les annotateurs d'une nouvelle édition des Vies des saints d'Albert Le Grand décrivent ses angles : quatre statuettes de petits génies nus, qui tiennent une échelle, une pioche, une lance et une sorte de massue.",
       ],
     },
     {
@@ -84,7 +84,7 @@ export default {
       paragraphs: [
         "La famille du Juch apparaît avec Hervé Ier, présent en 1203 à l'assemblée de Vannes qui rejette les prétentions de Jean sans Terre sur la Bretagne. Ses descendants partent en croisade, et en 1294, au Livre des osts du duc, le seigneur du Juch doit un chevalier et deux écuyers : il fait jeu égal avec Névet et précède Pont-Croix.",
         "Partisans de Charles de Blois, puis hommes de confiance des ducs Jean IV et Jean V, les sires du Juch deviennent capitaines de Concarneau, de Quimper ou de Brest, chambellans et diplomates. Un Hervé du Juch meurt en Espagne en 1369, dans les troupes de Du Guesclin. Leurs devises : « Bien sûr » et « La non pareille ».",
-        "En 1501, l'héritière Marie du Juch épouse Tanguy du Chastel, et la baronnie passe à d'autres familles. En 1638, quand le marquis de Rosmadec en prend possession, le château n'est plus qu'un amas de « vieilles mazures et ruynes ». En 1971, le dégagement de son puits, profond d'une trentaine de mètres, a livré de nombreuses poteries du Moyen Âge.",
+        "En 1501, l'héritière Marie du Juch épouse Tanguy du Chastel, et la baronnie passe à d'autres familles. En 1638, quand le marquis de Rosmadec en prend possession, le château n'est plus qu'un amas de « vieilles mazures et ruynes ». En 1971, le dégagement de son puits, profond d'une trentaine de mètres, a livré de nombreuses poteries du Moyen Âge. En 1929, l'historien Louis Le Guennec signale au pied du mur du cimetière une pierre sculptée ancienne : elle viendrait du portail du château ou du tombeau des seigneurs, brisé à la Révolution.",
       ],
     },
     {
@@ -109,6 +109,7 @@ export default {
         { title: 'Le baron à cheval', text: "Près de l'église, une statue équestre représente le baron du Juch. Elle est l'œuvre d'Hervé Goaer, sculpteur du village, en 1952 ; on lui doit aussi le groupe de sainte Anne et de la Vierge dans l'église, en 1941.", note: 5, theme: 'patrimoine' },
         { title: "Un laissez-passer pour rentrer chez soi", text: "Pendant l'Occupation, Le Juch fait partie de la zone littorale interdite. Aucun voyageur ne peut y entrer sans un ausweis, un laissez-passer délivré par les autorités allemandes.", note: 4, theme: 'guerres' },
         { title: "Le maquis de Kélarné", text: "Début août 1944, un maquis s'installe pour quelque temps à Kélarné, sur la commune du Juch. Il compte environ 40 maquisards, dont Michel Mazéas, futur maire de Douarnenez. Un texte écrit par d'anciens maquisards, affiché dans l'église, rappelle qu'un maquis « ne pouvait exister sans la sympathie et l'aide de la population ».", note: 6, theme: 'guerres' },
+        { title: "La poussière de saint Maudez", text: "Saint Maudez, second patron du Juch, passait pour avoir chassé de son île les bêtes venimeuses. D'après les annotateurs de l'édition de 1901 des Vies des saints d'Albert Le Grand, on prenait par dévotion, partout où se trouvait sa statue, une pincée de terre ou de poussière à mettre dans les boissons des malades, surtout pour délivrer les enfants des vers. Ils regrettent qu'au Juch le saint n'ait plus qu'une statuette moderne.", note: 7, theme: 'croyances' },
       ],
     },
   ],
@@ -267,6 +268,8 @@ export default {
     { label: 'Wikipédia : Le Juch, sections Révolution française et XIXe siècle (d\'après Peyron et Abgrall, J. Baudry, Kanned ar Yeuch)', url: 'https://fr.wikipedia.org/wiki/Le_Juch#Révolution_française' },
     { label: 'Wikipédia : Le Juch (L. Le Guennec, H. Friant, Bleiz Nevet, L\'Ouest-Éclair)', url: 'https://fr.wikipedia.org/wiki/Le_Juch' },
     { label: 'Wikimedia Commons : église Notre-Dame-et-Saint-Maudez du Juch', url: 'https://commons.wikimedia.org/wiki/Category:%C3%89glise_Notre-Dame-et-Saint-Maudez_du_Juch' },
+    { label: "Albert Le Grand, Les Vies des saints de la Bretagne Armorique, éd. annotée par A.-M. Thomas, J.-M. Abgrall et P. Peyron, Quimper, J. Salaün, 1901, p. 610-612 (saint Maudez, châsse du Juch)", url: 'https://archive.org/details/lesviesdessaints01legr' },
+    { label: "Bulletin de la Société archéologique du Finistère, 1929, procès-verbaux, p. XXIII (pierre sculptée au pied du mur du cimetière, L. Le Guennec)", url: 'https://societe-archeologique.du-finistere.org/bulletin/annee_1929.html' },
   ],
   pois: [],
 };
