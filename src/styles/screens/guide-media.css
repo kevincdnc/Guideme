@@ -232,10 +232,6 @@
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
-.media .mix-more {
-  display: flex;
-  margin: var(--sp-24) auto 0;
-}
 @media (max-width: 899px) {
   .media-mix {
     grid-template-columns: repeat(2, minmax(0, 1fr));
