@@ -107,7 +107,7 @@ export default {
   photos: photosOf('phare-creach'),
   practical: [
     { icon: 'warn', title: 'Musée des Phares et Balises', text: "Au pied du phare, dans l'ancienne centrale électrique. Fermé pour rénovation, réouverture annoncée pour 2027." },
-    { icon: 'route', title: 'Accès', text: "Bateau depuis Brest ou Le Conquet jusqu'au port du Stiff, puis à vélo ou à pied vers l'ouest de l'île." },
+    { icon: 'boat', title: 'Accès', text: "Bateau depuis Brest ou Le Conquet jusqu'au port du Stiff, puis à vélo ou à pied vers l'ouest de l'île." },
   ],
   sources: [
     { label: "Wikipédia : Phare du Créac'h", url: "https://fr.wikipedia.org/wiki/Phare_du_Cr%C3%A9ac%27h" },

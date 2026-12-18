@@ -213,7 +213,7 @@ export default {
     },
   ],
   practical: [
-    { icon: 'ticket', title: 'En bateau', text: "En saison, des vedettes partent du quai Kador, au port de Morgat, pour les grottes, le cap de la Chèvre ou les falaises de la presqu'île. Réservation conseillée, en ligne ou à l'office de tourisme." },
+    { icon: 'boat', title: 'En bateau', text: "En saison, des vedettes partent du quai Kador, au port de Morgat, pour les grottes, le cap de la Chèvre ou les falaises de la presqu'île. Réservation conseillée, en ligne ou à l'office de tourisme." },
     { icon: 'users', title: 'En kayak', text: "Le Centre nautique de Crozon-Morgat propose en juillet et août des balades encadrées en kayak dans la baie, dès 8 ans accompagné. Ne t'aventure pas seul dans les grottes : la houle et la marée y changent tout très vite." },
     { icon: 'warn', title: 'À pied : prudence', text: "Seule la grotte Sainte-Marine est accessible à pied, aux grandes marées basses. Consulte l'horaire de la marée, pars à marée descendante et ressors bien avant la renverse. Méfie-toi des flaques profondes et des chutes de pierres." },
     { icon: 'hike', title: 'Depuis le sentier', text: "Le GR34 suit les falaises de Morgat jusqu'au cap de la Chèvre : une journée de marche jusqu'au château de Dinan pour les bons marcheurs, avec retour par la lande." },

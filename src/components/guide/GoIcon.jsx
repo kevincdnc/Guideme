@@ -80,6 +80,9 @@ const GLYPHS = {
 };
 
 // lieux : on reprend les icônes de type de lieu (déjà pleines)
+// bateau (traversées, vedettes, bacs) : même dessin que l'adresse « en mer »
+GLYPHS.boat = GLYPHS.sea;
+
 const AS_TYPE = { church: 'histoire', lighthouse: 'phare', port: 'port', beach: 'plage', town: 'villes', cliff: 'nature' };
 
 export default function GoIcon({ name, size = 18, className = '', slash = false }) {

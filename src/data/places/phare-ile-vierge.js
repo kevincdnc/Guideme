@@ -100,7 +100,7 @@ export default {
   ],
   photos: photosOf('phare-ile-vierge'),
   practical: [
-    { icon: 'route', title: 'Accès', text: "En bateau depuis la côte de Plouguerneau, ou à pied lors des grandes marées." },
+    { icon: 'boat', title: 'Accès', text: "En bateau depuis la côte de Plouguerneau, ou à pied lors des grandes marées." },
     { icon: 'hike', title: 'Visite', text: "Le grand phare se visite ; l'ancienne maison des gardiens est devenue un écogîte." },
   ],
   sources: [{ label: "Wikipédia : Phare de l'île Vierge", url: "https://fr.wikipedia.org/wiki/Phare_de_l%27%C3%AEle_Vierge" },

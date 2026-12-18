@@ -256,7 +256,7 @@ export default {
   ],
   videos: [],
   practical: [
-    { icon: 'bus', title: 'Île de Sein', text: 'Les bateaux pour l\'île de Sein partent du port de Sainte-Evette, à l\'entrée d\'Audierne.' },
+    { icon: 'boat', title: 'Île de Sein', text: 'Les bateaux pour l\'île de Sein partent du port de Sainte-Evette, à l\'entrée d\'Audierne.' },
     { icon: 'hike', title: 'À vélo ou à pied', text: 'La voie verte du Youtar suit le Goyen sur 12 km, d\'Audierne à Pors-Péron, en passant par Pont-Croix.' },
     { icon: 'car', title: 'Pointe du Raz', text: 'Audierne est sur la route de la pointe du Raz, à une quinzaine de kilomètres par la D784.' },
   ],

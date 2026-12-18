@@ -297,7 +297,7 @@ export default {
     },
   ],
   practical: [
-    { icon: 'route', title: 'Accès', text: "En bateau uniquement. En saison, des vedettes à passagers rejoignent l'île Saint-Nicolas depuis Bénodet, Concarneau, Loctudy, Fouesnant ou La Forêt-Fouesnant ; renseigne-toi auprès des compagnies pour les jours et les horaires." },
+    { icon: 'boat', title: 'Accès', text: "En bateau uniquement. En saison, des vedettes à passagers rejoignent l'île Saint-Nicolas depuis Bénodet, Concarneau, Loctudy, Fouesnant ou La Forêt-Fouesnant ; renseigne-toi auprès des compagnies pour les jours et les horaires." },
     { icon: 'hike', title: 'Sur Saint-Nicolas', text: "Des platelages et des ganivelles protègent la dune, qui recule à chaque tempête d'hiver. L'enclos de la réserve naturelle, d'environ 1,5 hectare, est fermé au public : le narcisse s'admire depuis la clôture, en fin mars et en avril." },
     { icon: 'warn', title: 'Marées et courants', text: "À marée basse, une langue de sable relie Saint-Nicolas à Bananec : surveille l'heure de la marée montante pour ne pas te faire piéger de l'autre côté." },
     { icon: 'info', title: 'Site fragile', text: "Reste sur les chemins balisés, ne cueille rien, remporte tes déchets et tiens ton chien en laisse : les oiseaux de mer nichent sur les îlots. La pêche à pied y est réglementée et surveillée." },

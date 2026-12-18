@@ -173,7 +173,7 @@ export default {
     },
   ],
   practical: [
-    { icon: 'bus', title: 'Traversée', text: "Compagnie Penn ar Bed (BreizhGo) toute l'année depuis Audierne, gare maritime de Sainte-Évette : environ 1 h, davantage par gros temps. Finist'mer assure aussi la liaison en haute saison.", link: { label: 'Réserver ma traversée', url: 'https://www.pennarbed.fr/?utm_source=guideme.bzh&utm_medium=referral&utm_campaign=ile-de-sein', track: 'reserver-penn-ar-bed:ile-de-sein' } },
+    { icon: 'boat', title: 'Traversée', text: "Compagnie Penn ar Bed (BreizhGo) toute l'année depuis Audierne, gare maritime de Sainte-Évette : environ 1 h, davantage par gros temps. Finist'mer assure aussi la liaison en haute saison.", link: { label: 'Réserver ma traversée', url: 'https://www.pennarbed.fr/?utm_source=guideme.bzh&utm_medium=referral&utm_campaign=ile-de-sein', track: 'reserver-penn-ar-bed:ile-de-sein' } },
     { icon: 'hike', title: 'Sur place', text: 'Île sans voiture : tout se fait à pied, le long des ruelles et du sentier côtier.' },
     { icon: 'warn', title: 'Météo', text: 'Les traversées dépendent de la mer : vérifiez les horaires et les conditions avant de partir.' },
   ],

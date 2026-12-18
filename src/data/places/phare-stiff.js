@@ -82,7 +82,7 @@ export default {
   photos: photosOf('phare-stiff'),
   practical: [
     { icon: 'clock', title: 'Visite', text: 'Ouvert des vacances de Pâques à fin septembre.' },
-    { icon: 'route', title: 'Accès', text: "Bateau depuis Brest ou Le Conquet jusqu'au port du Stiff ; le phare domine le port." },
+    { icon: 'boat', title: 'Accès', text: "Bateau depuis Brest ou Le Conquet jusqu'au port du Stiff ; le phare domine le port." },
   ],
   sources: [{ label: 'Wikipédia : Phare du Stiff', url: 'https://fr.wikipedia.org/wiki/Phare_du_Stiff' }],
   pois: [],

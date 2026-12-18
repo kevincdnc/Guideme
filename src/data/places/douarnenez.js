@@ -575,7 +575,7 @@ export default {
   ],
   practical: [
     { icon: 'hike', title: 'Les trois ports', text: 'Le Rosmeur (pêche), le Port-Rhu (port-musée) et Tréboul (plaisance, plages) se relient à pied le long de la rivière.' },
-    { icon: 'bus', title: 'Île de Sein', text: 'Des bateaux pour l\'île de Sein partent aussi du quai du Rosmeur.' },
+    { icon: 'boat', title: 'Île de Sein', text: 'Des bateaux pour l\'île de Sein partent aussi du quai du Rosmeur.' },
     { icon: 'info', title: 'Cinéma', text: 'Le Festival de cinéma de Douarnenez a lieu chaque année depuis 1978.' },
     { icon: 'car', title: 'Accès', text: "À 25 km de Quimper : sors de la voie express à Quimper Nord, direction Douarnenez. Sans voiture, le car 951 relie la gare de Quimper à l'arrêt Office de tourisme, puis le bus urbain TudBus mène à Tréboul et aux Sables Blancs. Parking gratuit place de la Résistance, en zone bleue (1 h 30) en journée." },
     { icon: 'route', title: 'Le chemin de la sardine', text: "Une balade d'environ deux heures en 17 panneaux (français, anglais, breton), du belvédère des Plomarc'h aux venelles du Rosmeur, au Port-Rhu et à la maison Charles-Tillon. Suis les cent clous de bronze en forme de sardine ; le plan est gratuit à l'Office de tourisme." },

@@ -143,7 +143,7 @@ export default {
   access: { level: 'non', label: 'Phare en mer', text: "Phare en mer, inaccessible au public. Pour le compter comme visité sur GuideMe, il suffit de l'avoir vu de tes yeux, assez près pour te prendre en photo avec lui : depuis la côte ou lors d'une sortie en mer." },
   practical: [
     { icon: 'warn', title: 'Phare en mer', text: "Inaccessible au public. On l'aperçoit depuis l'île de Sein par temps clair, ou lors de sorties en mer." },
-    { icon: 'route', title: "Depuis l'île de Sein", text: 'Vedettes au départ d\'Audierne (Sainte-Évette) ; le phare est à une dizaine de kilomètres à l\'ouest de l\'île.' },
+    { icon: 'boat', title: "Depuis l'île de Sein", text: 'Vedettes au départ d\'Audierne (Sainte-Évette) ; le phare est à une dizaine de kilomètres à l\'ouest de l\'île.' },
   ],
   sources: [
     { label: "Ministère de la Culture (DRAC Bretagne) : fiche Phare de Kéréon (coût final de 975 000 francs)", url: "https://www.culture.gouv.fr/content/download/132861/file/29_Phare-Kereon.pdf" },

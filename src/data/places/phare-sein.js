@@ -85,7 +85,7 @@ export default {
   ],
   photos: photosOf('phare-sein'),
   practical: [
-    { icon: 'route', title: 'Accès', text: "Vedettes au départ d'Audierne (Sainte-Évette), puis à pied depuis le bourg de Sein." },
+    { icon: 'boat', title: 'Accès', text: "Vedettes au départ d'Audierne (Sainte-Évette), puis à pied depuis le bourg de Sein." },
     { icon: 'clock', title: 'Horaires', text: "Visite les week-ends de mai, de 11 h 30 à 16 h, puis de juillet à fin août." },
   ],
   sources: [

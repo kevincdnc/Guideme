@@ -221,7 +221,7 @@ export default {
   ],
   videos: [],
   practical: [
-    { icon: 'bus', title: 'Le P\'tit Bac', text: "Bac piéton entre Bénodet et Sainte-Marine, d'avril à fin septembre : départs de Bénodet à l'heure pile et à la demie, de Sainte-Marine à 15 et 45. Vélos acceptés. Horaires et tarifs auprès des Vedettes de l'Odet : vérifie avant de venir." },
+    { icon: 'boat', title: 'Le P\'tit Bac', text: "Bac piéton entre Bénodet et Sainte-Marine, d'avril à fin septembre : départs de Bénodet à l'heure pile et à la demie, de Sainte-Marine à 15 et 45. Vélos acceptés. Horaires et tarifs auprès des Vedettes de l'Odet : vérifie avant de venir." },
     { icon: 'car', title: 'En voiture', text: "Depuis Bénodet ou Quimper, franchis l'Odet par le pont de Cornouaille (D44), puis descends vers le port de Sainte-Marine, à Combrit." },
     { icon: 'info', title: 'Musée de l\'Abri du marin', text: "13 quai Jacques-de-Thézac. Une exposition à thème maritime chaque année. Horaires et tarifs variables selon la saison : renseigne-toi auprès de la mairie de Combrit Sainte-Marine avant de venir." },
     { icon: 'hike', title: 'À pied', text: "Le sentier côtier relie le port à la pointe de Combrit, son fort et son corps de garde, puis continue vers l'Île-Tudy par la dune." },
