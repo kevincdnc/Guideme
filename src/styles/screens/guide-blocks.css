@@ -2127,6 +2127,7 @@
   font-family: var(--font-title);
   font-size: var(--fs-lg);
   font-weight: var(--fw-bold);
+  letter-spacing: var(--ls-snug);
   line-height: var(--lh-tight);
   color: var(--ink);
 }
@@ -2755,7 +2756,7 @@
 .lg-title {
   margin: var(--sp-8) 0 var(--sp-12);
   color: var(--lg-ink);
-  font: var(--fw-bold) var(--fs-xl)/var(--lh-tight) var(--font) !important;
+  font: var(--fw-bold) var(--fs-xl)/var(--lh-tight) var(--font-title) !important;
   letter-spacing: var(--ls-snug) !important;
 }
 .lg-para {
