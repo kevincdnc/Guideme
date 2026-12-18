@@ -77,7 +77,7 @@ export default function FicheCrumbs({ place, visited, onMap, onMapRegion, onOpen
   );
   return (
     <nav className={`crumbs ${shut ? 'is-shut' : ''}`} aria-label="Fil d'Ariane">
-      <a href={BASE} onClick={(e) => { if (plainClick(e)) { e.preventDefault(); onMap(); } }}><Icon name="map" size={14} /> Carte</a>
+      <a href={BASE} onClick={(e) => { if (plainClick(e)) { e.preventDefault(); onMap(); } }}>Carte</a>
       {gp && <>{sep}{terr(gp, (
         <Menu r={gp} all={gpAll} visited={visited} label="Les plus proches d'ici"
           rows={around.map(({ place: p, km }) => <Row key={p.id} p={p} km={km} visited={visited.includes(p.id)} onOpen={onOpen} />)}

@@ -552,7 +552,7 @@ svg.type-icon {
   flex-direction: column;
   gap: var(--sp-2);
   padding: var(--sp-8) var(--sp-12);
-  border-radius: var(--r-md);
+  border-radius: var(--r-sm);
   background: var(--g-900);
   color: var(--on-dark);
   text-align: left;

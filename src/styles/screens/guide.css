@@ -143,7 +143,8 @@
   font-size: var(--fs-base);
 }
 .guide-crumbs .crumbs a {
-  font-weight: var(--fw-regular);
+  color: var(--ink-2);
+  font-weight: var(--fw-medium);
   opacity: 1;
 }
 .guide-crumbs .crumbs a:hover {
@@ -843,6 +844,10 @@ details.sources[open] > summary {
   /* fiche plein écran : le haut de la colonne de droite (boutons Déjà visité) s'aligne sur le fil d'Ariane */
   .guide--full .guide-aside {
     margin-top: calc(var(--sp-48) - var(--sp-16)); /* + son retrait de 16 px = les 48 px au-dessus du fil */
+  }
+  /* boutons Déjà visité / to-do : 24 px de plus avant la carte d'identité */
+  .guide--full .aside-stack > .guide-actions {
+    margin-bottom: var(--sp-24);
   }
   /* fiche (maquette v18) : colonne de droite à plat, sans carte ni ombre, qui défile avec la page */
   .guide--modal .aside-card {

@@ -251,14 +251,6 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
     }, 120);
   };
 
-  const share = async () => {
-    const url = `${location.origin}${BASE}lieu/${place.id}/`;
-    const data = { title: `${place.title} · guideme.bzh`, text: place.teaser, url };
-    try {
-      if (navigator.share) await navigator.share(data);
-      else { await navigator.clipboard.writeText(url); alert('Lien copié'); }
-    } catch (e) { /* partage annulé */ }
-  };
 
 
   const readFrom = (blockId) => {
@@ -266,22 +258,19 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
     if (i >= 0) speech.play(i);
   };
 
-  // Déjà visité · to-do · partager : sous le fil d'Ariane (mobile), au-dessus de la carte d'identité (ordinateur)
+  // Déjà visité · to-do (pas de bouton Partager : on partage le lien de la page) : sous le fil d'Ariane (mobile), au-dessus de la carte d'identité (ordinateur)
   const actionsRow = (
     <div className="guide-actions guide-actions--split">
       <div className="guide-actions-left">
-        <button role="checkbox" aria-checked={isVisited} className={`action-btn visit-btn ${isVisited ? 'is-checked' : ''}`} onClick={() => toggleVisited(place.id)}>
+        <button role="checkbox" aria-checked={isVisited} className={`action-btn visit-btn has-pop ${isVisited ? 'is-checked' : ''}`} onClick={() => toggleVisited(place.id)}>
           <span className="visit-box">{isVisited && <svg className="draw-check" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" pathLength="1" /></svg>}</span>
           {isVisited ? 'Visité' : 'Déjà visité'}
+          <span className="pop pop--btn" role="tooltip" aria-hidden="true"><b>{isVisited ? 'Lieu visité' : 'Marquer comme visité'}</b>{isVisited && <small>Cliquer pour retirer</small>}</span>
         </button>
         {!isVisited && <button className={`action-btn fav-btn has-pop ${isFav ? 'is-on' : ''}`} onClick={() => toggleFav(place.id)} aria-pressed={isFav} aria-label={isFav ? 'Retirer de ma to-do list' : 'Ajouter à ma to-do list'}>
           <Icon name="star" size={18} stroke={2} />
           <span className="pop pop--btn" role="tooltip" aria-hidden="true"><b>{isFav ? 'Dans ma to-do list' : 'Ajouter à ma to-do list'}</b>{isFav && <small>Cliquer pour retirer</small>}</span>
         </button>}
-        <button className="action-btn share-btn has-pop" data-track="partager-fiche" onClick={share} aria-label="Partager">
-          <Icon name="share" size={20} stroke={2} />
-          <span className="pop pop--btn" role="tooltip" aria-hidden="true"><b>Partager</b></span>
-        </button>
       </div>
     </div>
   );
@@ -301,10 +290,6 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
           ))}
         </nav>
         <div className="bar-actions" role="group" aria-label="Mes drapeaux">
-          <button className="action-btn bar-share has-pop" data-track="partager-fiche" onClick={share} aria-label="Partager">
-            <Icon name="share" size={18} stroke={2} />
-            <span className="pop pop--btn" role="tooltip" aria-hidden="true"><b>Partager</b></span>
-          </button>
           <button role="checkbox" aria-checked={isVisited} className={`action-btn visit-btn ${isVisited ? 'is-checked' : ''}`} onClick={() => toggleVisited(place.id)}>
             <span className="visit-box">{isVisited && <svg className="draw-check" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" pathLength="1" /></svg>}</span>
             {isVisited ? 'Visité' : 'Déjà visité'}
@@ -314,7 +299,6 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
             <span className="pop pop--btn" role="tooltip" aria-hidden="true"><b>{isFav ? 'Dans ma to-do list' : 'Ajouter à ma to-do list'}</b>{isFav && <small>Cliquer pour retirer</small>}</span>
           </button>}
         </div>
-        <button className="icon-btn icon-btn--share" data-track="partager-fiche" onClick={share} aria-label="Partager"><Icon name="share" size={20} stroke={2} /></button>
         {isPage ? (
           <a className="pill-btn" href={`${BASE}#/lieu/${place.id}`}><Icon name="map" size={17} /> <span>Voir sur la carte</span></a>
         ) : (
