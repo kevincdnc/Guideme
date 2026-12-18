@@ -912,7 +912,6 @@ details.sources[open] > summary {
 .folds .fold > summary {
   padding: var(--sp-16) 0;
 }
-.folds .fold .fold-ico,
 .folds .fold .fold-count {
   background: var(--white-a85);
 }
@@ -921,6 +920,12 @@ details.sources[open] > summary {
 }
 .folds .fold:hover {
   background: color-mix(in srgb, var(--surface-2) 85%, var(--g-900) 4%);
+}
+/* ordinateur : icône alignée sur celles des lignes « Y aller » */
+@media (min-width: 900px) {
+  .folds .fold.sources {
+    padding: 0 var(--sp-24);
+  }
 }
 
 /* ── .nearby ── */

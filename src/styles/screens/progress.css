@@ -616,6 +616,9 @@
 .sources ul {
   margin: var(--sp-6) 0;
   padding-left: var(--sp-16);
+  /* liste longue : liens en petit */
+  font-size: var(--fs-sm);
+  line-height: var(--lh-normal);
 }
 
 /* ── .profile (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
@@ -1074,13 +1077,10 @@
 
 /* ── .fold (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
 .fold-ico {
-  flex: 0 0 30px;
-  height: 30px;
-  border-radius: var(--r-sm);
-  display: grid;
-  place-items: center;
-  background: var(--surface-2);
-  color: var(--ink-2);
+  /* même icône pleine que les lignes « Y aller », sans pastille */
+  flex: none;
+  width: var(--sp-24);
+  color: var(--g-900);
 }
 
 /* ── .is-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */

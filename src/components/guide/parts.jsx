@@ -9,6 +9,7 @@ import ENRICH from '../../data/enrichScores.json';
 import { nearbyPlaces } from '../../data/links.js';
 import { sized } from '../../lib/img.js';
 import Icon from '../Icon.jsx';
+import GoIcon from './GoIcon.jsx';
 import { go } from '../links.jsx';
 import SafeImg from '../SafeImg.jsx';
 
@@ -90,7 +91,7 @@ export function Fold({ id, title, count, icon, children, className = '', open })
   return (
     <details id={id ? `sec-${id}` : undefined} className={`fold ${className}`} open={open}>
       <summary>
-        {icon && <span className="fold-ico"><Icon name={icon} size={16} /></span>}
+        {icon && <GoIcon name={icon} size={18} className="fold-ico" />}
         <span className="fold-title">{title}</span>
         {count != null && <em className="fold-count">{count}</em>}
         <span className="fold-arrow" aria-hidden="true"><Icon name="chevron" size={16} /></span>
