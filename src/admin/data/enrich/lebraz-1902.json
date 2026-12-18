@@ -13,7 +13,7 @@
    "interet": "fort",
    "statut": "nouvelle",
    "flag": "tradition",
-   "note": "Belle légende pour la fiche ; à classer en « Croyance »."
+   "note": "Belle légende pour la fiche ; à classer en « Croyance ». Intégré à la fiche (décembre 2026)."
   },
   {
    "id": "lebraz-1902-i0002",
@@ -63,7 +63,7 @@
    "interet": "moyen",
    "statut": "nouvelle",
    "flag": "tradition",
-   "note": "Hare (1895) donne la même légende pour le « tombeau du Géant » près de Saint-Herbot, plié six fois."
+   "note": "Hare (1895) donne la même légende pour le « tombeau du Géant » près de Saint-Herbot, plié six fois. En réserve de la fiche (décembre 2026)."
   },
   {
    "id": "lebraz-1902-i0005",
@@ -82,7 +82,8 @@
    "text": "Selon Yves Turnier, de Saint-Rivoal, cité par Le Braz, on ne conjurait dans le Yeun que les nobles, les bourgeois et les riches oisifs : les paysans travaillent trop dur pour revenir après leur mort.",
    "interet": "fort",
    "statut": "nouvelle",
-   "flag": "tradition"
+   "flag": "tradition",
+   "note": "Intégré à la fiche (décembre 2026)."
   },
   {
    "id": "lebraz-1902-i0006",
@@ -101,7 +102,7 @@
    "interet": "fort",
    "statut": "nouvelle",
    "flag": "tradition",
-   "note": "Variante du chien noir du Youdig, qui passe par Pleyben."
+   "note": "Variante du chien noir du Youdig, qui passe par Pleyben. Intégré à la fiche (décembre 2026)."
   },
   {
    "id": "lebraz-1902-i0007",
@@ -114,7 +115,8 @@
    ],
    "text": "Le Braz décrit la Plaine (ar Blénenn en breton), plateau marécageux vers Pleyben, comme « une Camargue sans soleil ».",
    "interet": "moyen",
-   "statut": "nouvelle"
+   "statut": "nouvelle",
+   "note": "En réserve de la fiche (décembre 2026)."
   },
   {
    "id": "lebraz-1902-i0008",
@@ -129,7 +131,7 @@
    "interet": "faible",
    "statut": "nouvelle",
    "flag": "tradition",
-   "note": "À relire avant usage (résumé seulement noté)."
+   "note": "À relire avant usage (résumé seulement noté). En réserve de la fiche (décembre 2026)."
   },
   {
    "id": "lebraz-1902-i0009",
@@ -144,7 +146,7 @@
    "interet": "moyen",
    "statut": "nouvelle",
    "flag": "tradition",
-   "note": "Information venue de Quéménéven, d'après Le Braz."
+   "note": "Information venue de Quéménéven, d'après Le Braz. En réserve de la fiche (décembre 2026)."
   },
   {
    "id": "lebraz-1902-i0010",
@@ -158,7 +160,8 @@
    "text": "D'après Le Braz, le jour des Morts, les femmes de Douarnenez, qui d'ordinaire ne montent pas à bord, partent en mer avec leurs hommes et récitent le De profundis pour les disparus.",
    "interet": "fort",
    "statut": "nouvelle",
-   "flag": "tradition"
+   "flag": "tradition",
+   "note": "Intégré à la fiche (décembre 2026)."
   },
   {
    "id": "lebraz-1902-i0011",
@@ -172,7 +175,7 @@
    "text": "Le Braz signale sur la route de Quimper à Douarnenez la tombe d'un homme assassiné, où les passants plantent une petite croix.",
    "interet": "faible",
    "statut": "nouvelle",
-   "note": "Le Braz nomme la victime : ne pas reprendre le nom."
+   "note": "Le Braz nomme la victime : ne pas reprendre le nom. En réserve de la fiche (décembre 2026)."
   },
   {
    "id": "lebraz-1902-i0012",
@@ -192,7 +195,7 @@
    "interet": "fort",
    "statut": "nouvelle",
    "flag": "tradition",
-   "note": "Témoignage recueilli à Callac. À rapprocher de l'effondrement du pont de 1883 déjà dans la fiche, sans affirmer le lien."
+   "note": "Témoignage recueilli à Callac. À rapprocher de l'effondrement du pont de 1883 déjà dans la fiche, sans affirmer le lien. Intégré à la fiche (décembre 2026)."
   }
  ],
  "photos": []

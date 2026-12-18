@@ -12,7 +12,7 @@
    "text": "L'article « Camaret » du dictionnaire d'Ogée ne parle d'aucun menhir, et nulle part de six cents pierres. Cambry (1799) ne cite pas non plus ce chiffre.",
    "interet": "fort",
    "statut": "contredit",
-   "note": "Contredit la légende de la fiche « Ogée les aurait comptés en 1776 ». Vérifié dans l'édition 1778, t. I. La légende peut rester, mais sans attribuer le chiffre à Ogée."
+   "note": "Contredit la légende de la fiche « Ogée les aurait comptés en 1776 ». Vérifié dans l'édition 1778, t. I. La légende peut rester, mais sans attribuer le chiffre à Ogée. En réserve de la fiche (décembre 2026)."
   },
   {
    "id": "ogee-1778-i0002",
@@ -25,7 +25,8 @@
    ],
    "text": "Ogée compte à Camaret 750 communiants. Il note que les terres y sont « bien cultivées par les femmes dont les maris sont presque tous marins ou pêcheurs ».",
    "interet": "fort",
-   "statut": "nouvelle"
+   "statut": "nouvelle",
+   "note": "Intégré à la fiche (décembre 2026)."
   },
   {
    "id": "ogee-1778-i0003",
@@ -39,7 +40,7 @@
    "text": "Selon Ogée, en 1335, les navires devaient un droit de coutume à Hervé, vicomte de Léon, payé « dans la nef de la Chapelle de Sainte-Marie-Magdeleine-de-Lampaoul ».",
    "interet": "moyen",
    "statut": "nouvelle",
-   "note": "Chapelle à identifier."
+   "note": "Chapelle à identifier. En réserve de la fiche (décembre 2026)."
   },
   {
    "id": "ogee-1778-i0004",
@@ -53,7 +54,7 @@
    "text": "Ogée écrit que les Anglais débarqués en 1694 furent « taillés en pièces par deux cents hommes de la Marine & cinquante Gentilshommes ». Il date le combat du 16 juin, ce qui est faux.",
    "interet": "faible",
    "statut": "contredit",
-   "note": "La date du 18 juin est sûre (Cambry, Levot, lettres de Vauban)."
+   "note": "La date du 18 juin est sûre (Cambry, Levot, lettres de Vauban). Écarté : erreur du livre (Ogée date le combat de Camaret du 16 juin ; la date du 18 juin est sûre) ; ses chiffres sont cités dans la note sur les pertes."
   },
   {
    "id": "ogee-1778-i0005",
@@ -126,7 +127,7 @@
    "text": "D'après Ogée, Gradlon donna à l'abbaye le château de Tevenec, en Argol, et une forêt. Chaque 5 janvier, les prêtres d'Argol, Dinéault, Saint-Nic, Crozon et Telgruc devaient venir chanter un service anniversaire pour lui dans sa chapelle.",
    "interet": "fort",
    "statut": "nouvelle",
-   "note": "Le Grand (1636) parle aussi de ces services dans « l'Oratoire du Roy Grallon » ; Ogée donne la date et les paroisses."
+   "note": "Le Grand (1636) parle aussi de ces services dans « l'Oratoire du Roy Grallon » ; Ogée donne la date et les paroisses. Intégré à la fiche (décembre 2026)."
   },
   {
    "id": "ogee-1778-i0010",
@@ -139,7 +140,8 @@
    ],
    "text": "Ogée compte 600 communiants à Landévennec et date la mort de Guénolé du 3 mars 488.",
    "interet": "faible",
-   "statut": "deja"
+   "statut": "deja",
+   "note": "En réserve de la fiche (décembre 2026)."
   },
   {
    "id": "ogee-1778-i0011",
@@ -153,7 +155,7 @@
    "text": "Ogée, en 1778, présente « Douarnenez ou Plouaré » : 2 900 habitants avec les trèves de Gourlizon et du Juch. Les sardines partent pour l'Italie, l'Espagne et le Portugal, ce qui attire les marchands.",
    "interet": "fort",
    "statut": "nouvelle",
-   "note": "Exportation vers la Méditerranée et la péninsule ibérique : nouveau pour la fiche."
+   "note": "Exportation vers la Méditerranée et la péninsule ibérique : nouveau pour la fiche. Intégré à la fiche (décembre 2026)."
   },
   {
    "id": "ogee-1778-i0012",
@@ -171,7 +173,8 @@
    ],
    "text": "Selon Ogée, les habitants de Douarnenez entendent la messe à la chapelle Sainte-Hélène, car l'église paroissiale de Ploaré est à un tiers de lieue.",
    "interet": "moyen",
-   "statut": "nouvelle"
+   "statut": "nouvelle",
+   "note": "En réserve de la fiche (décembre 2026)."
   },
   {
    "id": "ogee-1778-i0013",
@@ -191,7 +194,7 @@
    "interet": "moyen",
    "statut": "nouvelle",
    "flag": "tradition",
-   "note": "Date de 444 : tradition savante, à ne pas présenter comme un fait."
+   "note": "Date de 444 : tradition savante, à ne pas présenter comme un fait. En réserve de la fiche (décembre 2026)."
   },
   {
    "id": "ogee-1778-i0014",
@@ -209,7 +212,8 @@
    ],
    "text": "Ogée rapporte qu'en 1595 La Fontenelle prit le seigneur de Guengat dans son lit.",
    "interet": "moyen",
-   "statut": "nouvelle"
+   "statut": "nouvelle",
+   "note": "Écarté : déjà dans la fiche île Tristan (Jacques de Guengat pris dans son lit en 1595)."
   },
   {
    "id": "ogee-1778-i0015",
@@ -224,7 +228,7 @@
    "interet": "moyen",
    "statut": "contredit",
    "flag": "doute",
-   "note": "Moreau, témoin de l'époque, place ce massacre à Saint-Germain (Plogastel-Saint-Germain). Ne pas l'intégrer à la fiche du Juch sans vérification : point à trancher."
+   "note": "Moreau, témoin de l'époque, place ce massacre à Saint-Germain (Plogastel-Saint-Germain). Ne pas l'intégrer à la fiche du Juch sans vérification : point à trancher. En réserve de la fiche (décembre 2026)."
   }
  ],
  "photos": []

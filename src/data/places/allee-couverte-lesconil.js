@@ -73,7 +73,7 @@ export default {
       title: 'Une campagne semée de pierres levées',
       paragraphs: [
         "Poullan est riche en mégalithes. À quelques centaines de mètres au nord, le menhir de Tréota a été classé monument historique le 6 mars 1923, le même jour que le dolmen arc-bouté de Parc-ar-C'horq. Les circuits de randonnée de la commune mènent aussi au dolmen et au menhir de Lésaff, près de la chapelle Notre-Dame-de-Kérinec, elle-même classée en 1914.",
-        "En 1884, le Bulletin de la Société archéologique signalait encore à Poullan un menhir de 5,40 mètres à Lestrouan, quatre menhirs d'environ 4,50 mètres à Kergaven et un dolmen sur un tertre que les gens du coin appelaient, lui aussi, Ti-ar-Goriket. Les tumulus de Kerviny, fouillés à la fin du XIXe siècle puis en 1971, ont livré des haches, une épée et un poignard de l'âge du bronze.",
+        "En 1884, le Bulletin de la Société archéologique signalait encore à Poullan un menhir de 5,40 mètres à Lestrouan, quatre menhirs d'environ 4,50 mètres à Kergaven et un dolmen sur un tertre que les gens du coin appelaient, lui aussi, Ti-ar-Goriket. Plus tôt, en 1835, le chevalier de Fréminville signalait sur la route de Douarnenez à Poullan un grand menhir, puis deux autres très proches, de 6 et 15 pieds, soit environ 2 et 5 mètres. Vers 1843, Marteville note un menhir de 5,50 mètres entre Tréboul et Poullan. Les tumulus de Kerviny, fouillés à la fin du XIXe siècle puis en 1971, ont livré des haches, une épée et un poignard de l'âge du bronze.",
       ],
     },
     {
@@ -200,6 +200,8 @@ export default {
     { label: "Wikimedia Commons : catégorie Ty ar c'horriged", url: "https://commons.wikimedia.org/wiki/Category:Ty_ar_c'horriged" },
     { label: "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. III, p. 52 (ti Gauriquet)", url: 'https://archive.org/details/voyagedanslefini03camb' },
     { label: "Chevalier de Fréminville, Antiquités de la Bretagne. Finistère, seconde partie (Cornouaille), Brest, 1835, p. 118 (Ti-Chorriquet)", url: 'https://archive.org/details/bub_gb_8k4bAAAAYAAJ' },
+    { label: "Chevalier de Fréminville, Antiquités de la Bretagne. Finistère, seconde partie (Cornouaille), Brest, 1835, p. 69-70 (menhirs entre Douarnenez et Poullan)", url: 'https://archive.org/details/bub_gb_8k4bAAAAYAAJ' },
+    { label: "A. Marteville et P. Varin, Dictionnaire historique et géographique de la province de Bretagne (d'après Ogée), Rennes, Molliex, 1843-1853, t. II, article Poullan (menhir entre Tréboul et Poullan)", url: 'https://archive.org/details/bub_gb_QKQPAAAAQAAJ' },
   ],
   pois: [
     { name: 'Menhir de Tréota', coords: [-4.38535, 48.09785] },

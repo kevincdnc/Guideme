@@ -121,6 +121,8 @@ export default {
         { title: 'Le relevé de 1876', text: "En 1876, le Bulletin de la Société archéologique du Finistère décrit, entre la pointe du Toulinguet et celle de Penhir, une file de 41 pierres plantées du nord au sud sur 600 mètres. Deux files de 12 et de 14 pierres la rejoignent à angle droit vers son milieu. À l'est se trouve un dolmen très abîmé, à l'ouest un menhir de 1,80 mètre, et deux autres dolmens près du moulin de Camaret.", note: 3, theme: 'patrimoine' },
         { title: 'Lagatjar ou Toulinguet ?', text: "Au XIXe siècle, les auteurs parlent du monument « du Toulinguet ». En 1878, Louis Flagelle le situe encore « à l'ouest de Lagat-Yar », qui est alors le nom du hameau voisin. Aujourd'hui encore, la notice des monuments historiques les nomme « alignements mégalithiques du Toulinguet ».", note: 4, theme: 'langue' },
         { title: 'Jusqu\'aux Tas de Pois ?', text: "Pour Le Pontois, qui restaure le site en 1928, la grande file devait relier Lagatjar à des pierres visibles du côté des Tas de Pois. Selon Toudouze, les alignements commençaient au nord, près du quartier du Styvel et des dolmens du moulin de Lannic. D'après l'archéologue Jean Mornand, la grande file aurait alors pu mesurer 1,5 kilomètre. Ce ne sont que des hypothèses.", note: 3, theme: 'patrimoine' },
+        { title: "La pierre du conseil", text: "En 1835, le chevalier de Fréminville écrit qu'il ne connaît au monument du Toulinguet ni nom local ni tradition. Un an plus tard, Émile Souvestre reprend sa file de 1 800 pieds et ajoute un détail : le dolmen placé hors de la ligne est appelé dans le pays la « pierre du conseil ».", note: 7, theme: 'langue' },
+        { title: "Une flotte de pierre", text: "Selon le chevalier de Fréminville (1835), l'amiral Thévenard voyait dans les pierres du Toulinguet le souvenir d'une victoire navale : il y lisait l'ordre de bataille d'une flotte armoricaine. Comme les lectures par les Pléiades ou par les solstices, cette idée ne repose sur aucune preuve.", note: 7, theme: 'insolite' },
       ],
     },
   ],
@@ -294,5 +296,7 @@ export default {
     { label: 'Wikipédia : Saint-Pol-Roux', url: 'https://fr.wikipedia.org/wiki/Saint-Pol-Roux' },
     { label: 'Wikipédia : Camaret-sur-Mer', url: 'https://fr.wikipedia.org/wiki/Camaret-sur-Mer' },
     { label: 'Infobretagne : Camaret-sur-Mer (d\'après le Bulletin de la Société archéologique du Finistère, IV)', url: 'https://www.infobretagne.com/camaret-sur-mer.htm' },
+    { label: "Chevalier de Fréminville, Antiquités de la Bretagne. Finistère, seconde partie (Cornouaille), Brest, 1835 (monument du Toulinguet, hypothèse de Thévenard)", url: 'https://archive.org/details/bub_gb_8k4bAAAAYAAJ' },
+    { label: "Jacques Cambry, Voyage dans le Finistère, nouvelle édition avec notes d'Émile Souvestre, Brest, 1836, Topographie pittoresque et historique, art. Camaret (la « pierre du conseil »)", url: 'https://archive.org/details/bub_gb_Rm32310wpkIC' },
   ],
 };

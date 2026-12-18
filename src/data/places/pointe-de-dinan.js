@@ -51,7 +51,7 @@ export default {
       nav: 'Le château',
       title: 'Un château bâti par les vagues',
       paragraphs: [
-        "Vers 1830, le voyageur Jean-François Brousmiche décrit « un rocher bizarrement découpé, qui surgit au sein des eaux », joint à la terre ferme par « un autre rocher percé, formant une voûte, un pont naturel de cinquante pieds au moins d'élévation au-dessus de la grève ». Sous la voûte, écrit-il, se trouvent des grottes profondes « dont les parois ont le brillant des marbres les mieux polis ».",
+        "Vers 1830, le voyageur Jean-François Brousmiche décrit « un rocher bizarrement découpé, qui surgit au sein des eaux », joint à la terre ferme par « un autre rocher percé, formant une voûte, un pont naturel de cinquante pieds au moins d'élévation au-dessus de la grève ». Sous la voûte, écrit-il, se trouvent des grottes profondes « dont les parois ont le brillant des marbres les mieux polis ». En 1836, Émile Souvestre distingue deux arches, l'une en ogive, l'autre en plein cintre. On ne visite les grottes, écrit-il, qu'à marée basse et par temps calme, sur des rochers polis comme « un verglas éternel ».",
         "En 1903, Gustave Geffroy y voit une forteresse « avec tours, créneaux, meurtrières, courtines », des salles à demi détruites et « un pont de deux arches resté intact ». « C'est la lame qui a fait œuvre d'architecture », conclut-il : la vague a creusé le bloc, percé des fenêtres, ouvert des portes. Le spectacle, ajoute-t-il, est encore plus saisissant en bateau, en passant sous les arches.",
         "Le mécanisme est connu : la mer agrandit les fissures du grès en grottes, les grottes deviennent des arches, puis, trop larges, les arches s'effondrent et laissent des piliers isolés, avant leur disparition. Le château de Dinan est une étape de ce lent démontage. Plus au sud, au Kador, l'arche de Beg ar Gador s'est ainsi écroulée en 1983.",
       ],
@@ -74,7 +74,7 @@ export default {
       title: 'Dolmen, trésor et forteresse gauloise',
       paragraphs: [
         "Les hommes ont fréquenté la pointe depuis longtemps. L'archéologue Paul du Châtellier y signale un dolmen en partie détruit et des « chambres à ciel ouvert », à la pointe même du château de Dinan.",
-        "Au fond de l'anse, au village de Kervian, on a trouvé en 1863, près de substructions et de tuiles, un vase de bronze en forme de marmite qui contenait environ mille deniers d'argent des trois premiers siècles de notre ère ; 350 de ces monnaies ont rejoint le musée départemental. Près du village de Goulien, le chevalier de Fréminville décrivait un menhir isolé de quinze pieds, que les habitants vénéraient comme la tombe d'un chef important.",
+        "Au fond de l'anse, au village de Kervian, on a trouvé en 1863, près de substructions et de tuiles, un vase de bronze en forme de marmite qui contenait environ mille deniers d'argent des trois premiers siècles de notre ère ; 350 de ces monnaies ont rejoint le musée départemental. Près du village de Goulien, le chevalier de Fréminville décrivait un menhir isolé de quinze pieds, que les habitants vénéraient comme la tombe d'un chef important. En 1876, René-François Le Men signale au fond de l'anse, près de Goulien, un menhir de 5 mètres.",
         "À la pointe voisine de Lostmarc'h, un éperon barré, Kastell Lostmarc'h, ferme le promontoire par une double ligne de remparts de terre et deux fossés : un refuge fortifié généralement attribué à l'âge du fer. Avec les dolmens de la pointe, il est inscrit monument historique depuis le 27 mars 1980.",
       ],
     },
@@ -110,6 +110,7 @@ export default {
         { title: 'Le trésor de Kerloc\'h', text: "Infobretagne cite un autre récit de 1863, tiré du Bulletin académique de Brest de 1864 : en janvier 1863, Jean Alix trouve dans un champ, en remontant l'étang de Kerloc'h, un vase de cuivre qui contient 1 012 pièces d'argent des empereurs romains, frappées de l'an 69 à l'an 212. La même année, le même nombre de pièces, la même époque : il s'agit peut-être du trésor de Kervian, mais la source ne le dit pas.", note: 3, theme: 'patrimoine' },
         { title: 'Au bout de la vieille route', text: "Selon Wikipédia, un ancien chemin venu de Carhaix traversait l'Aulne à Térénez, passait par la chapelle du Folgoat, à Landévennec, puis par Argol et Crozon, et se terminait à la pointe de Dinan. Un moulin à eau tournait aussi près de l'anse de Dinan, l'un des sept moulins à eau recensés dans la presqu'île.", note: 3, theme: 'vie-autrefois' },
         { title: 'Une falaise de 420 millions d\'années', text: "Au sud de la pointe, la falaise de Porzh Koubou est taillée dans la formation de Kerguillé, datée de 420 millions d'années. Ses couches alternent schistes noirs, grès et quartzites.", note: 3, theme: 'insolite' },
+        { title: "Les morts du sable", text: "En 1847, dans l'anse de Dinan, Gustave Flaubert note des « morts dans le sable, os calcinés », couchés « les bras droits le long du corps, la face au ciel, les pieds vers la mer ». Quatre ans plus tôt, en 1843, les ouragans avaient mis au jour des ossements dans les dunes de la Palue, un peu plus au sud.", note: 7, theme: 'insolite' },
       ],
     },
   ],
@@ -182,8 +183,9 @@ export default {
       paragraphs: [
         "Pour les gens du pays, ce château n'a pas été bâti par des hommes. On l'appelle le château des Géants, comme si un peuple de colosses avait dressé ses tours au bord de l'océan avant de l'abandonner aux vagues.",
         "Ses falaises creusées de profondes anfractuosités ont reçu des noms de conte : le boudoir de la Sirène, les grottes des Korrigans, la salle des Géants. Le pont de pierre qui relie le château à la terre serait son pont-levis.",
+        "Paul Sébillot rapporte un récit : des korrigans, des nains velus et bons, vivaient dans une grotte de l'anse de Dinan, tandis que des géants féroces habitaient le château. Les géants creusèrent un tunnel pour les surprendre. Les nains en bouchèrent l'issue, et les géants moururent étouffés : ce seraient les grandes roches couchées sur le sable.",
       ],
-      truth: "Ces noms sont rapportés par Gustave Geffroy en 1903 et l'appellation « château des Géants » par Wikipédia, mais aucun récit complet n'a été retrouvé dans les sources consultées : on ne sait pas quelle histoire on racontait des géants ou des korrigans de Dinan. Le château lui-même est une formation naturelle de Grès armoricain, sculptée par l'érosion marine.",
+      truth: "Ces noms sont rapportés par Gustave Geffroy en 1903 et l'appellation « château des Géants » par Wikipédia, mais aucun récit complet n'a été retrouvé dans les sources consultées : on ne sait pas quelle histoire on racontait des géants ou des korrigans de Dinan. Paul Sébillot en rapporte pourtant une en 1905, celle des géants étouffés, mais il précise qu'elle vient de la relation de voyage de deux poètes, influencée par Souvestre : c'est une légende littéraire plus que populaire. En 1908, le guide Joanne appelle « percée des Korrigans » la principale des deux arches, et place la salle des Géants et le boudoir de la Sirène dans les grottes du pied, qui ne se visitaient qu'aux grandes marées. Le château lui-même est une formation naturelle de Grès armoricain, sculptée par l'érosion marine.",
       teller: 'Noms de lieux relevés par Gustave Geffroy, Le Tour du monde (1903)',
       source: { label: 'Wikisource : G. Geffroy, La Bretagne, Le Tour du monde, 1903', url: 'https://fr.wikisource.org/wiki/Geffroy_-_La_Bretagne,_1902-1904/16' },
     },
@@ -209,6 +211,10 @@ export default {
     { label: "Wikipédia : Presqu'île de Crozon (anciens chemins, moulins)", url: 'https://fr.wikipedia.org/wiki/Presqu%27%C3%AEle_de_Crozon' },
     { label: 'Infobretagne : Camaret-sur-Mer (trésor de Kerloc\'h, 1863)', url: 'https://www.infobretagne.com/camaret-sur-mer.htm' },
     { label: 'Wikipédia : Morgat (arche de Beg ar Gador)', url: 'https://fr.wikipedia.org/wiki/Morgat' },
+    { label: "Jacques Cambry, Voyage dans le Finistère, nouvelle édition avec notes d'Émile Souvestre, Brest, 1836, Topographie pittoresque et historique, art. Crozon (le château de Dinan)", url: 'https://archive.org/details/bub_gb_Rm32310wpkIC' },
+    { label: "Paul Sébillot, Le Folk-lore de France, t. II : La mer et les eaux douces, Paris, 1905, p. 124-125 (korrigans et géants de Dinan)", url: 'https://archive.org/details/lefolkloredefran02sbuoft' },
+    { label: "Paul Joanne, Itinéraire général de la France : Bretagne, Paris, Hachette, 1908 (Guides Joanne), route 33, p. 438 (percée des Korrigans, grottes du château)", url: 'https://archive.org/details/itinerairegenera00joan' },
+    { label: "René-François Le Men, « Statistique monumentale du Finistère », Bulletin de la Société archéologique du Finistère, t. IV, 1876, n° 78, p. 95 (menhir de Goulien)", url: 'https://archive.org/details/bulletindelasoc04finigoog' },
   ],
   pois: [],
 };

@@ -89,8 +89,8 @@ export default {
       "nav": "Histoire",
       "title": "Un phare dans un fort",
       "paragraphs": [
-        "Penfret intéresse très tôt les marins : l'île a des puits d'eau douce et des mouillages abrités. Le phare y est le premier feu des Glénan. Son projet est dressé par l'ingénieur de Kermel et présenté le 17 janvier 1836, puis approuvé par le ministre le 7 septembre 1836. Les travaux sont confiés à l'entreprise Lavaurs. Le granit des moellons vient d'une carrière ouverte sur l'île, et le terrain est cédé gratuitement par son propriétaire.",
-        "Dès 1825, une commission de défense des côtes envisage un fort pour protéger le passage et les mouillages. Il est bâti de 1841 à 1847, autour du phare déjà en service : son enceinte crénelée, entourée de fossés, sert depuis de socle à la tour. En 1880, trois maisons accolées sont construites pour loger les gardiens.",
+        "Penfret intéresse très tôt les marins : l'île a des puits d'eau douce et des mouillages abrités. En 1795, Jacques Cambry note déjà : « Au milieu de cette île est un puits d'eau douce. » Selon lui, la meilleure de ses quatre anses, celle de Porniqueul, offre un bon mouillage, mais devient dangereuse par coup de vent. Le phare y est le premier feu des Glénan. Son projet est dressé par l'ingénieur de Kermel et présenté le 17 janvier 1836, puis approuvé par le ministre le 7 septembre 1836. Les travaux sont confiés à l'entreprise Lavaurs. Le granit des moellons vient d'une carrière ouverte sur l'île, et le terrain est cédé gratuitement par son propriétaire.",
+        "Dès 1825, une commission de défense des côtes envisage un fort pour protéger le passage et les mouillages. Il est bâti de 1841 à 1847, autour du phare déjà en service : son enceinte crénelée, entourée de fossés, sert depuis de socle à la tour. En 1880, trois maisons accolées sont construites pour loger les gardiens. En 1894, le journaliste Ardouin-Dumazet décrit une tour carrée « d'un blanc éblouissant », haute de 22 mètres, dont le feu porte à 17 milles. La maison des gardiens se trouve alors au centre de l'île, à l'abri du vent.",
         "Le feu a changé plusieurs fois de combustible : huile végétale en 1838, huile minérale vers 1875, vapeur de pétrole, gaz à partir de 1937. En 1951, il passe à l'électricité, produite sur place par un groupe électrogène et une éolienne de 1 800 watts. Des panneaux solaires sont installés en octobre 1992. Depuis 2012, l'association Plein Phare sur Penfret entretient le fort."
       ]
     },
@@ -130,6 +130,18 @@ export default {
         {
           "title": "Un cargo pour le Japon",
           "text": "Le 18 décembre 1943, le Pietro Orseolo, un cargo italien de 6 344 tonneaux au mouillage dans l'anse du Cabellou, en baie de Concarneau, est attaqué par une vingtaine d'avions anglais. Il transportait des conserves de Concarneau et du matériel pour le Japon : machines-outils, barres d'acier, gazole et même des véhicules blindés. En tentant de s'échapper, il coule au nord de l'île de Penfret.", note: 7, theme: 'guerres'
+        },
+        {
+          "title": "Des gardiens maîtres d'école",
+          "text": "En 1894, le journaliste Ardouin-Dumazet constate qu'il n'y a aux Glénan « ni église, ni école ». Les gardiens du phare et du sémaphore de Penfret se sont donc faits instituteurs. Ils font la classe à leurs enfants, mais aussi à ceux des fermiers et des pêcheurs nomades de l'archipel.", note: 8, theme: 'vie-autrefois'
+        },
+        {
+          "title": "Trente-sept habitants sur Penfret",
+          "text": "En 1894, d'après Ardouin-Dumazet, trente-sept personnes vivent sur Penfret : treize à la ferme, onze au sémaphore et treize dans la maison des gardiens du phare. Les enfants sont nombreux et ont, écrit-il, « une mine superbe faisant honneur à l'air et au lait de Penfret ». Sept ou huit vaches paissent dans une prairie, et l'ajonc couvre une grande partie de l'île.", note: 7, theme: 'vie-autrefois'
+        },
+        {
+          "title": "Un phare annoncé jusqu'à Washington",
+          "text": "Le 8 novembre 1838, un mois après l'allumage, un journal militaire de Washington, l'Army and Navy Chronicle, publie l'avis aux navigateurs transmis par le consulat de France. Il décrit le nouveau feu de Penfret : des éclats de 8 à 10 secondes toutes les 4 minutes, visibles à 5 lieues.", note: 7, theme: 'insolite'
         }
       ]
     }
@@ -211,6 +223,18 @@ export default {
     {
       "label": "Wikipédia : Concarneau (naufrage du Pietro Orseolo, 1943)",
       "url": "https://fr.wikipedia.org/wiki/Concarneau"
+    },
+    {
+      "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. III, p. 71-72 (île de Penfret)",
+      "url": "https://archive.org/details/voyagedanslefini03camb"
+    },
+    {
+      "label": "Victor-Eugène Ardouin-Dumazet, Voyage en France, 4e série : Les îles de l'Atlantique, I, Paris et Nancy, Berger-Levrault, 1895, ch. X, p. 203-204 et 212-213 (Penfret en 1894)",
+      "url": "https://archive.org/details/voyageenfrance04ardouoft"
+    },
+    {
+      "label": "Ponts et Chaussées, Description sommaire des phares et fanaux, Paris, 1838 (allumage de Penfret), et avis aux navigateurs repris par l'Army and Navy Chronicle, Washington, 8 novembre 1838",
+      "url": "https://archive.org/details/ENPC02_OUV_8_6636_C389_1838"
     }
   ],
   "hero": heroOf('phare-penfret'),

@@ -12,7 +12,7 @@
    "text": "Vers 870, le moine Gurdisten décrit le site de Landévennec : un vallon tourné vers le levant, fermé par la mer et la rivière, à l'abri de presque tous les vents sauf un peu celui d'est. C'est, écrit-il, « comme un paradis » qui fleurit le premier chaque année et perd ses feuilles le dernier.",
    "interet": "fort",
    "statut": "nouvelle",
-   "note": "Texte latin de Gurdisten édité par La Borderie ; traduction et résumé de notre main. La fiche dit que les collines abritent l'anse de presque tous les vents : belle confirmation vieille de onze siècles."
+   "note": "Texte latin de Gurdisten édité par La Borderie ; traduction et résumé de notre main. La fiche dit que les collines abritent l'anse de presque tous les vents : belle confirmation vieille de onze siècles. Intégré à la fiche (décembre 2026)."
   },
   {
    "id": "laborderie-1888-i0002",
@@ -26,7 +26,8 @@
    "text": "Gurdisten ajoute que, depuis Guénolé, aucune femme n'était jamais entrée dans l'enclos du monastère, « comme par une loi » sortie de la bouche du saint.",
    "interet": "fort",
    "statut": "nouvelle",
-   "flag": "tradition"
+   "flag": "tradition",
+   "note": "Intégré à la fiche (décembre 2026)."
   },
   {
    "id": "laborderie-1888-i0003",
@@ -39,7 +40,8 @@
    ],
    "text": "Pour décrire la vie des premiers moines, Gurdisten les compare à des abeilles dans leur ruche : les uns vont aux champs, d'autres bâtissent les cellules, d'autres apportent les vivres.",
    "interet": "moyen",
-   "statut": "nouvelle"
+   "statut": "nouvelle",
+   "note": "En réserve de la fiche (décembre 2026)."
   },
   {
    "id": "laborderie-1888-i0004",
@@ -53,7 +55,7 @@
    "text": "Dans le récit de Gurdisten, Guénolé frappe la mer de son bâton et passe à pied sec avec ses onze compagnons, chacun tenant la main du précédent, en chantant le cantique de Moïse après le passage de la mer Rouge.",
    "interet": "moyen",
    "statut": "deja",
-   "note": "Complète la légende « La mer s'ouvre devant Guénolé » par le détail des mains tenues et du cantique."
+   "note": "Complète la légende « La mer s'ouvre devant Guénolé » par le détail des mains tenues et du cantique. Intégré à la fiche (décembre 2026)."
   },
   {
    "id": "laborderie-1888-i0005",
@@ -73,7 +75,7 @@
    "interet": "fort",
    "statut": "nouvelle",
    "flag": "doute",
-   "note": "Les chartes de Gradlon ont été rédigées bien après lui : elles prouvent l'existence du nom au XIe siècle, pas la donation. Identification Morcat = Morgat à confirmer dans un ouvrage récent."
+   "note": "Les chartes de Gradlon ont été rédigées bien après lui : elles prouvent l'existence du nom au XIe siècle, pas la donation. Identification Morcat = Morgat à confirmer dans un ouvrage récent. En réserve de la fiche (décembre 2026)."
   },
   {
    "id": "laborderie-1888-i0006",
@@ -128,7 +130,7 @@
    "interet": "faible",
    "statut": "nouvelle",
    "flag": "doute",
-   "note": "Ros Tuder pourrait être Rostudel, au cap de la Chèvre, et Sent Rioc un lieu lié à saint Riok de Camaret : identifications à vérifier, non faites par La Borderie dans les passages lus."
+   "note": "Ros Tuder pourrait être Rostudel, au cap de la Chèvre, et Sent Rioc un lieu lié à saint Riok de Camaret : identifications à vérifier, non faites par La Borderie dans les passages lus. En réserve de la fiche (décembre 2026)."
   },
   {
    "id": "laborderie-1888-i0009",
@@ -146,7 +148,7 @@
    "text": "Le cartulaire fait dire à Gradlon qu'il donne des terres pour l'âme de son fils très aimé, mort, nommé « Riuelenus ».",
    "interet": "moyen",
    "statut": "nouvelle",
-   "note": "Joanne (1908) et Le Men (1876) signalent à Keranstrobel le tumulus de galets de Run-Bily, dit « tombeau du fils du roi Gradlon » : rapprochement possible, mais aucune source ne le fait."
+   "note": "Joanne (1908) et Le Men (1876) signalent à Keranstrobel le tumulus de galets de Run-Bily, dit « tombeau du fils du roi Gradlon » : rapprochement possible, mais aucune source ne le fait. En réserve de la fiche (décembre 2026)."
   }
  ],
  "photos": []

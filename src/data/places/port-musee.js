@@ -51,7 +51,7 @@ export default {
       nav: 'Le Port-Rhu',
       title: 'Le Port-Rhu, port de commerce et de chantiers',
       paragraphs: [
-        "Au fond de la ria, Pouldavid fut un grand centre commercial au XVe siècle : son essor était lié au commerce des toiles tissées à Locronan. Plus tard, le Port-Rhu devient le port de commerce de Douarnenez, tandis que la pêche se concentre au Rosmeur.",
+        "Au fond de la ria, Pouldavid fut un grand centre commercial au XVe siècle : son essor était lié au commerce des toiles tissées à Locronan. Plus tard, le Port-Rhu devient le port de commerce de Douarnenez, tandis que la pêche se concentre au Rosmeur. Au XVIIe siècle, d'après un aveu du baron de Névet cité en 1891 par l'historien Jules Trévédy, ce seigneur tient la rivière de Pouldavid avec les havres de Port-Rhu et de Tréboul, le droit de passage et de pêche, et un droit de dix sous par navire qui y jette l'ancre. En 1794, Jacques Cambry voit des navires de 200 à 300 tonneaux remonter la « rivière de Porsru » pour charger du bois de chauffage et de construction destiné à Brest. Dans les anses de la rivière, 300 à 400 bateaux de pêche passent l'hiver.",
         "C'est au Port-Rhu qu'accostaient les voiliers de Norvège chargés de rogue, des œufs de morue qui servaient d'appât aux pêcheurs de sardines. Au début du XXe siècle, près de 2 000 galéasses norvégiennes transportaient ainsi la rogue et la morue séchée dans toute l'Europe. Jusqu'au début des années 1960, navires et équipages norvégiens fréquentent Douarnenez ; des négociants s'y installent, et un vice-consulat de Norvège reste ouvert jusqu'en 1972.",
         "Les chantiers navals se trouvaient aussi sur ce port. Il en reste plusieurs aujourd'hui, où l'on construit et restaure des bateaux en bois. Vers 1893, on bâtit le môle de l'Enfer, point stratégique pour embarquer et débarquer passagers et marchandises : sa partie nord est désormais réservée aux caboteurs à voile traditionnels.",
         "Aujourd'hui, une porte ferme le bassin à flot : elle ne s'ouvre qu'autour de la pleine mer, et l'eau reste haute dans la ria même à marée basse. Le viaduc qui enjambe le Port-Rhu laisse passer les mâts jusqu'à 16,50 mètres à la pleine mer d'une marée de coefficient 80.",
@@ -296,6 +296,8 @@ export default {
     { label: 'Wikipédia : Treizour', url: 'https://fr.wikipedia.org/wiki/Treizour' },
     { label: 'Wikipédia : Fêtes maritimes de Douarnenez', url: 'https://fr.wikipedia.org/wiki/F%C3%AAtes_maritimes_de_Douarnenez' },
     { label: "Saint-Guénolé par les champs et par les grèves : chronologie de l'année 1883 (naufrage du canot de Tréboul, effondrement du pont)", url: "https://saint-guenole.net/1883-2/" },
+    { label: "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. II, p. 301-303 (rivière de Porsru, bateaux en hivernage)", url: 'https://archive.org/details/voyagedanslefini02camb' },
+    { label: "Jules Trévédy, « Pêcheries et sécheries », Bulletin de la Société archéologique du Finistère, t. XVIII, 1891, p. 209 (droits du baron de Névet sur la rivière de Pouldavid)", url: 'https://societe-archeologique.du-finistere.org/bulletin/annee_1891.html' },
   ],
   pois: [],
 };

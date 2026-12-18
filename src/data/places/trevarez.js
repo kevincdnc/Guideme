@@ -60,7 +60,7 @@ export default {
       nav: 'Le château',
       title: 'Un château neuf pour une fille',
       paragraphs: [
-        "James de Kerjégu naît le 27 février 1846 au vieux manoir de Trévarez, domaine que sa famille, venue de Moncontour, a acheté en 1845. Diplomate à Buenos Aires, Vienne, Belgrade ou Saint-Pétersbourg, il revient gérer ses terres en 1879, devient député de Quimperlé en 1889, puis président du conseil général en 1895. On lui doit aussi l'hôtel de préfecture du Finistère, à Quimper.",
+        "James de Kerjégu naît le 27 février 1846 au vieux manoir de Trévarez, domaine que sa famille, venue de Moncontour, a acheté en 1845. Diplomate à Buenos Aires, Vienne, Belgrade ou Saint-Pétersbourg, il revient gérer ses terres en 1879, devient député de Quimperlé en 1889, puis président du conseil général en 1895. On lui doit aussi l'hôtel de préfecture du Finistère, à Quimper. En 1835, dix ans avant l'achat par les Kerjégu, le chevalier de Fréminville décrit l'ancien château comme « une grande masure… prêt à tomber en ruines », fait de bâtiments entassés « sans goût ».",
         "Veuf, il décide d'offrir à sa fille Françoise une demeure à la hauteur de son monde. Il fait creuser une plateforme dans la montagne, au pied du Roc'h an Aotrou, et confie le chantier à Walter-André Destailleur. Les travaux durent quatorze ans ; une grande partie est confiée à des entreprises parisiennes, et le canal de Nantes à Brest, tout proche, sert à acheminer les matériaux.",
         "Le château mêle granite de Kersanton et brique, dans un style éclectique, néogothique, avec faux mâchicoulis, pinacles et quatre tours toutes différentes. Selon le ministère de la Culture, il évoque les hôtels particuliers new-yorkais des Vanderbilt. James de Kerjégu meurt le 23 décembre 1908, peu après la fin du chantier.",
       ],
@@ -117,6 +117,7 @@ export default {
         { title: "Des sous-mariniers venus du Japon ?", text: "Pendant l'Occupation, le château sert de lieu de repos aux sous-mariniers allemands de Brest. Des sous-mariniers japonais, venus à Lorient à bord de leurs sous-marins, y auraient aussi séjourné.", note: 5, theme: 'guerres' },
         { title: "L'ardoisière des Kerjégu", text: "La famille de Kerjégu exploitait aussi l'ardoise. En 1866, elle reprend l'ardoisière du Rick, à Saint-Goazec, la plus grande carrière d'ardoise à ciel ouvert de Bretagne : 80 mètres de profondeur, 180 de long et 160 de large. Elle emploie 200 ouvriers en 1866 et 170 en 1904. Le 18 mars 1937, un grand éboulement en détruit une partie. Elle ferme définitivement en 1978.", note: 6, theme: 'vie-autrefois' },
         { title: "Loups et sangliers", text: "Vers 1854, le révérend anglais Frank Davies chasse autour de Laz et de Saint-Goazec. Il écrit : « Chaque fourré, à une certaine distance de la ville, abrite un renard, un loup ou un sanglier ». Il note aussi que les paysans montent à cheval sans selle, et que les femmes montent à califourchon.", note: 4, theme: 'vie-autrefois' },
+        { title: "Le tombeau de marbre de la marquise", text: "En 1835, le chevalier de Fréminville voit dans la chapelle de Trévarez un mausolée de marbre blanc, de style grec. Le baron Bonté l'a fait élever pour sa femme, Louise Du Bot du Grégo, marquise de la Roche, morte à Trévarez le 6 janvier 1826. Le tombeau a été posé en 1830.", note: 7, theme: 'personnages' },
       ],
     },
   ],
@@ -211,6 +212,7 @@ export default {
     { label: 'Wikipédia : James de Kerjégu', url: 'https://fr.wikipedia.org/wiki/James_de_Kerj%C3%A9gu' },
     { label: 'Wikipédia : Saint-Goazec', url: 'https://fr.wikipedia.org/wiki/Saint-Goazec' },
     { label: 'Wikipédia : Charlotte (pomme de terre)', url: 'https://fr.wikipedia.org/wiki/Charlotte_(pomme_de_terre)' },
+    { label: "Chevalier de Fréminville, Antiquités de la Bretagne. Finistère, seconde partie (Cornouaille), Brest, 1835, p. 197-199 (ancien château et chapelle de Trévarez)", url: "https://archive.org/details/bub_gb_8k4bAAAAYAAJ" },
   ],
   pois: [
     { name: 'Terrasse orientale du château', coords: [-3.80618, 48.15291] },

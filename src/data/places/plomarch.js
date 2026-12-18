@@ -84,7 +84,7 @@ export default {
       fold: true,
       title: "Un siècle de fouilles et un Hercule",
       paragraphs: [
-        "Ces salles étanches au bord de la mer ont longtemps intrigué. À la fin du XIXe siècle, on y voyait des bains romains, des postes de soldats, des caves de villas, des citernes ou des fours. C'est un archéologue local, le baron Halna du Fretay, qui le premier, en 1898, y reconnaît des cuves de salaison de poisson.",
+        "Ces salles étanches au bord de la mer ont longtemps intrigué. À la fin du XIXe siècle, on y voyait des bains romains, des postes de soldats, des caves de villas, des citernes ou des fours. Dès 1794, on montre à Jacques Cambry des ruines à « Porsmark », parmi d'autres autour de la baie, de la pointe de la Chèvre à l'île Tristan. C'est un archéologue local, le baron Halna du Fretay, qui le premier, en 1898, y reconnaît des cuves de salaison de poisson.",
         "Le dépliant de la Ville recense quatre campagnes de fouilles. La première, en 1905-1906, est menée par la propriétaire du terrain, Mlle Queinnec, avec le chanoine Abgrall. Suivent les fouilles de P. Merlat et L. Fleuriot, de l'université de Rennes (1954-1957), celles de René Sanquer (1975-1977), puis, en 1994 et 1995, celles de J.-P. Bardel, G. Le Cloirec, D. Pouille et V. Mutarelli, pour le Service régional de l'archéologie et l'AFAN. Les cuves ont ensuite été restaurées au début des années 2000, en respectant les maçonneries gallo-romaines.",
         "Le mobilier est riche : céramique sigillée de Lezoux signée par les potiers Gemenus, Divicatus et Aucella, vaisselle d'Argonne du IVe siècle, petits vases semblables à ceux des usines de Méditerranée, monnaies de Gallien à Constantin, balances romaines en bronze, perles de cornaline, figurine d'une déesse-mère allaitant des jumeaux. Les trouvailles du début du siècle, soigneusement conservées par la propriétaire, Mlle Queinnec, ont ensuite été confiées pour étude au laboratoire d'archéologie de Brest.",
         "La plus belle pièce est un Hercule en marbre de Carrare, haut de 57 centimètres, retrouvé au fond d'une cuve. Il ornait sans doute l'une des trois niches du grand mur du fond. Il est aujourd'hui au musée de Bretagne, aux Champs Libres à Rennes ; il est revenu à Douarnenez en 2018-2019 pour l'exposition « L'empreinte de Rome » du Port-musée.",
@@ -264,6 +264,17 @@ export default {
       teller: "Tradition orale rapportée par le chanoine Abgrall (1910) et le docteur Picquenard (1906)",
       source: { label: "Bulletin de la Société archéologique du Finistère, 1910 : « Substructions romaines en Plomarc'h, près Douarnenez » (chanoine Abgrall)", url: 'https://societe-archeologique.du-finistere.org/bulletin_article/saf1910_0016_0055.html' },
     },
+    {
+      kind: 'Légende',
+      title: "Le roi Marc'h aux oreilles de cheval",
+      paragraphs: [
+        "On raconte qu'un roi vivait à Plomarc'h et qu'il cachait un secret : il avait des oreilles de cheval (marc'h veut dire « cheval » en breton). Pour que personne ne le sache, il faisait mourir tous ses barbiers.",
+        "Un jour, son ami le plus proche vient de le raser. Il a juré de se taire, mais il ne peut plus garder le secret. Sur le conseil d'un sage, il va le confier au sable du rivage. Trois roseaux poussent à cet endroit. Les bardes en font des hautbois, et les hautbois répètent : « Portzmarch, le roi Portzmarch a des oreilles de cheval ! »",
+      ],
+      truth: "C'est la version publiée en 1799 par Jacques Cambry, qui la dit présente « dans les plus anciennes chansons » et remarque lui-même qu'elle ressemble à la fable grecque du roi Midas. C'est la plus ancienne version écrite rattachée à Plomarc'h que l'on connaisse, et elle emploie la forme Portzmarch, proche du Porzmarch noté en 1426. En 1877, la voyageuse anglaise Katharine Macquoid rapporte qu'on montre aux Plomarc'h les fondations du « palais » du roi Marc'h. En 1891, la Société archéologique du Finistère rapporte qu'on disait sur place qu'une pierre de la vieille demeure portait la tête du roi aux longues oreilles. Le folkloriste Luzel l'avait cherchée en vain. Le baron Halna du Fretay la retrouva parmi des matériaux emportés dans une ferme voisine, et le propriétaire, M. de Penanros, en fit don au musée. On ne sait pas si cette pierre est encore conservée.",
+      teller: "Version de Jacques Cambry (voyage de 1794, publié en 1799), complétée par Katharine Macquoid (1877) et la Société archéologique du Finistère (1891)",
+      source: { label: "Jacques Cambry, Voyage dans le Finistère, Paris, an VII (1799), t. II, p. 287-288", url: 'https://archive.org/details/voyagedanslefini02camb' },
+    },
   ],
   practical: [
     { icon: 'clock', title: 'Ouverture', text: "Site naturel et site archéologique en accès libre et gratuit, tous les jours, toute l'année. Compte 30 à 40 minutes pour les cuves, 1 h 30 à 2 heures pour tout le site et la ferme. Vérifie avant de venir sur le site de la Ville." },
@@ -301,6 +312,9 @@ export default {
     { label: "POP (Joconde) : Emmanuel Lansyer, « Grand arbre de Plomac'h Douarnenez », 1885, musée Lansyer de Loches (M0260000059)", url: 'https://pop.culture.gouv.fr/notice/joconde/M0260000059' },
     { label: "POP (Joconde) : Adolphe Beaufrère, « Les Plomac'h Douarnenez », pointe sèche, 1920, musée des Beaux-Arts de Vannes (M0228023404)", url: 'https://pop.culture.gouv.fr/notice/joconde/M0228023404' },
     { label: "Office public de la langue bretonne : noms de lieux de Douarnenez, étude normative (2005)", url: 'https://www.fr.brezhoneg.bzh/include/viewFile.php?idtf=3442&path=55%2F3442_965_Douarnenez-2005.pdf' },
+    { label: "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. II, p. 287-288 et 293 (le roi de Portzmarch, ruines de Porsmark)", url: 'https://archive.org/details/voyagedanslefini02camb' },
+    { label: "Katharine S. Macquoid, Through Brittany, Londres, Chatto & Windus, 1877, p. 308-309 (palais du roi Marc'h)", url: 'https://archive.org/details/throughbrittany00macqgoog' },
+    { label: "Bulletin de la Société archéologique du Finistère, t. XVIII, 1891, procès-verbaux, p. LV-LVI (pierre sculptée de la tête du roi Marc'h)", url: 'https://societe-archeologique.du-finistere.org/bulletin/annee_1891.html' },
   ],
   pois: [
     { name: "Gîtes et ferme des Plomarc'h", coords: [-4.32063, 48.09144] },

@@ -13,7 +13,7 @@
    "interet": "fort",
    "statut": "deja",
    "flag": "tradition",
-   "note": "Sébillot précise que ce récit vient d'une relation de voyage de deux poètes, influencée par Souvestre : légende littéraire plus que populaire. Peut enrichir « Le château des Géants »."
+   "note": "Sébillot précise que ce récit vient d'une relation de voyage de deux poètes, influencée par Souvestre : légende littéraire plus que populaire. Peut enrichir « Le château des Géants ». Intégré à la fiche (décembre 2026)."
   },
   {
    "id": "sebillot-1904-i0002",
@@ -27,7 +27,8 @@
    "text": "Sébillot note qu'une enquête de L.-F. Sauvé en 1882-1883 sur les grottes de Morgat ne trouva presque aucune légende : une seule personne lui dit, en hésitant, que des nains, les « Corriquets », y avaient vécu.",
    "interet": "moyen",
    "statut": "nouvelle",
-   "flag": "tradition"
+   "flag": "tradition",
+   "note": "Intégré à la fiche (décembre 2026)."
   },
   {
    "id": "sebillot-1904-i0003",
@@ -42,7 +43,7 @@
    "interet": "moyen",
    "statut": "nouvelle",
    "flag": "tradition",
-   "note": "Grotte non précisée ; à rattacher prudemment à Morgat."
+   "note": "Grotte non précisée ; à rattacher prudemment à Morgat. En réserve de la fiche (décembre 2026)."
   },
   {
    "id": "sebillot-1904-i0004",
@@ -57,7 +58,7 @@
    "interet": "faible",
    "statut": "deja",
    "flag": "tradition",
-   "note": "Attestation ancienne de la légende déjà présente."
+   "note": "Attestation ancienne de la légende déjà présente. Intégré à la fiche (décembre 2026)."
   },
   {
    "id": "sebillot-1904-i0005",
@@ -76,7 +77,8 @@
    "text": "Sébillot rapporte, d'après Laurens de la Barre, que le géant Hok-Bras creusa la rade de Brest pour s'y baigner : un premier jour de Daoulas à Lanvéoc, un deuxième de Lanvéoc à Roscanvel, et le troisième il ouvrit le goulet d'un coup de pied.",
    "interet": "moyen",
    "statut": "nouvelle",
-   "flag": "tradition"
+   "flag": "tradition",
+   "note": "Intégré à la fiche (décembre 2026)."
   },
   {
    "id": "sebillot-1904-i0006",
@@ -89,7 +91,8 @@
    ],
    "text": "Les marins de l'Aulne appelaient « Moine de Landévennec » un bloc de granit en forme de religieux, au bord de l'eau, selon Sébillot.",
    "interet": "faible",
-   "statut": "deja"
+   "statut": "deja",
+   "note": "En réserve de la fiche (décembre 2026)."
   },
   {
    "id": "sebillot-1904-i0007",
@@ -104,7 +107,7 @@
    "interet": "moyen",
    "statut": "nouvelle",
    "flag": "tradition",
-   "note": "Formule donnée en breton avec traduction par Sébillot ; garder les deux."
+   "note": "Formule donnée en breton avec traduction par Sébillot ; garder les deux. En réserve de la fiche (décembre 2026)."
   },
   {
    "id": "sebillot-1904-i0008",
@@ -123,7 +126,7 @@
    "interet": "moyen",
    "statut": "deja",
    "flag": "doute",
-   "note": "Utile pour signaler que le chant du Barzaz Breiz est contesté."
+   "note": "Utile pour signaler que le chant du Barzaz Breiz est contesté. En réserve de la fiche (décembre 2026)."
   },
   {
    "id": "sebillot-1904-i0009",
@@ -143,7 +146,7 @@
    "interet": "fort",
    "statut": "nouvelle",
    "flag": "tradition",
-   "note": "Critère « sur place » : vérifier si la fontaine existe encore."
+   "note": "Critère « sur place » : vérifier si la fontaine existe encore. En réserve de la fiche (décembre 2026)."
   }
  ],
  "photos": []

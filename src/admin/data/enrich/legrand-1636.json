@@ -13,7 +13,7 @@
    "interet": "fort",
    "statut": "nouvelle",
    "flag": "tradition",
-   "note": "Le récit vient déjà de la Vie latine de Gurdisten (ch. « De aquae petitione »). Vérifier si une fontaine est encore montrée dans l'enclos de l'abbaye (critère « sur place »)."
+   "note": "Le récit vient déjà de la Vie latine de Gurdisten (ch. « De aquae petitione »). Vérifier si une fontaine est encore montrée dans l'enclos de l'abbaye (critère « sur place »). Intégré à la fiche (décembre 2026)."
   },
   {
    "id": "legrand-1636-i0002",
@@ -26,7 +26,8 @@
    ],
    "text": "Selon Le Grand, Guénolé bâtit son monastère « sur le bord de la rivière de Aone… là où elle se separe du bras qui va au Faou », c'est-à-dire au confluent de l'Aulne et de la rivière du Faou.",
    "interet": "moyen",
-   "statut": "deja"
+   "statut": "deja",
+   "note": "Écarté : doublon (le site au confluent de l'Aulne est déjà décrit)."
   },
   {
    "id": "legrand-1636-i0003",
@@ -40,7 +41,7 @@
    "text": "Le Grand décrit le tombeau de Gradlon vers 1636 : une petite chapelle basse « voûtée à l'antique » dans le mur du bas-côté droit, avec un sépulcre de « grain marbré » gravé d'une croix. Les paroisses voisines venaient y chanter des services dans « l'Oratoire du Roy Grallon ».",
    "interet": "fort",
    "statut": "deja",
-   "note": "Complète la légende « Le tombeau du roi Gradlon » : c'est la description la plus ancienne. Abgrall (note de 1901) mesure la logette : 0,50 m aux épaules, 0,30 m aux pieds, avec une petite case pour la tête."
+   "note": "Complète la légende « Le tombeau du roi Gradlon » : c'est la description la plus ancienne. Abgrall (note de 1901) mesure la logette : 0,50 m aux épaules, 0,30 m aux pieds, avec une petite case pour la tête. Intégré à la fiche (décembre 2026)."
   },
   {
    "id": "legrand-1636-i0004",
@@ -54,7 +55,8 @@
    "text": "Le Grand raconte que trois voleurs vinrent piller le grenier de l'abbaye : l'un se cassa la jambe, l'autre resta figé « comme une souche », le troisième devint aveugle. Guéris par le saint, ils servirent ensuite le monastère.",
    "interet": "moyen",
    "statut": "nouvelle",
-   "flag": "tradition"
+   "flag": "tradition",
+   "note": "En réserve de la fiche (décembre 2026)."
   },
   {
    "id": "legrand-1636-i0005",
@@ -68,7 +70,7 @@
    "text": "D'après Le Grand, Guénolé ne s'assit jamais à l'église depuis l'âge de vingt ans. Il portait une peau de chèvre sous son habit, dormait sur des écorces ou de la paille, mangeait un pain d'orge cuit sous la cendre et faisait cent génuflexions le jour et cent la nuit.",
    "interet": "moyen",
    "statut": "nouvelle",
-   "note": "Gurdisten (IXe siècle) donne déjà ces détails : on peut citer la source la plus ancienne."
+   "note": "Gurdisten (IXe siècle) donne déjà ces détails : on peut citer la source la plus ancienne. En réserve de la fiche (décembre 2026)."
   },
   {
    "id": "legrand-1636-i0006",
@@ -82,7 +84,7 @@
    "text": "Le Grand fait mourir Guénolé un samedi de la première semaine de Carême, à l'autel, à 64 ans. Il fut enterré dans un coffre de pierre posé sur des piliers de deux pieds et demi, et l'église, d'abord dédiée à Notre-Dame, prit son nom.",
    "interet": "moyen",
    "statut": "nouvelle",
-   "note": "Le Grand donne 448, Ogée 488, La Borderie 532 : la date reste incertaine."
+   "note": "Le Grand donne 448, Ogée 488, La Borderie 532 : la date reste incertaine. En réserve de la fiche (décembre 2026)."
   },
   {
    "id": "legrand-1636-i0007",
@@ -95,7 +97,8 @@
    ],
    "text": "Le Grand dit avoir eu en main, en 1640, les titres et nécrologes de l'abbaye, prêtés par l'abbé Pierre Tanguy. Il cite l'abbé Jean Briand, docteur de l'université de Bologne en 1599, qui fit bâtir la « maison du Peniti ».",
    "interet": "moyen",
-   "statut": "nouvelle"
+   "statut": "nouvelle",
+   "note": "En réserve de la fiche (décembre 2026)."
   },
   {
    "id": "legrand-1636-i0008",
@@ -109,7 +112,7 @@
    "text": "Dans les notes de 1901, le chanoine Abgrall mesure l'église romaine en ruine : 51,80 m de long à l'intérieur, 30,80 m au transept, une nef de 7 m. Il note que le sol descendait vers l'abside, plus basse d'environ un mètre, et qu'on entrait par un perron de quatre ou cinq marches.",
    "interet": "moyen",
    "statut": "deja",
-   "note": "La fiche décrit l'église ; ces mesures de 1901 peuvent servir en anecdote."
+   "note": "La fiche décrit l'église ; ces mesures de 1901 peuvent servir en anecdote. En réserve de la fiche (décembre 2026)."
   },
   {
    "id": "legrand-1636-i0009",
@@ -122,7 +125,8 @@
    ],
    "text": "Abgrall signale qu'un chapiteau de Landévennec a été reconnu par Louis Courajod, professeur à l'École du Louvre, comme montrant une influence irlandaise.",
    "interet": "moyen",
-   "statut": "nouvelle"
+   "statut": "nouvelle",
+   "note": "En réserve de la fiche (décembre 2026)."
   },
   {
    "id": "legrand-1636-i0010",
@@ -137,7 +141,7 @@
    "interet": "faible",
    "statut": "nouvelle",
    "flag": "doute",
-   "note": "Étymologie de Le Grand, à attribuer."
+   "note": "Étymologie de Le Grand, à attribuer. En réserve de la fiche (décembre 2026)."
   }
  ],
  "photos": []

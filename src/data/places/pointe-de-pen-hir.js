@@ -103,7 +103,7 @@ export default {
       nav: 'Insolite',
       title: 'Anecdotes insolites',
       anecdotes: [
-        { title: 'La Salle Verte', text: "À flanc de falaise, une plate-forme naturelle couverte de gazon marin porte le nom de Salle Verte. Le rocher est classé depuis le 10 juin 1910, comme la Mort-Anglaise, la Tribune et les falaises de Lord Maire. Attention : la pente qui y mène est raide et très dangereuse.", note: 4, theme: 'patrimoine' },
+        { title: 'La Salle Verte', text: "À flanc de falaise, une plate-forme naturelle couverte de gazon marin porte le nom de Salle Verte. Le rocher est classé depuis le 10 juin 1910, comme la Mort-Anglaise, la Tribune et les falaises de Lord Maire. En 1908, le guide Joanne conseille, si l'on ne trouve pas le sentier, de demander au gardien du sémaphore de l'indiquer ou d'y conduire, contre rémunération. Attention : la pente qui y mène est raide et très dangereuse.", note: 4, theme: 'patrimoine' },
         { title: 'Longue pointe ou terre en friche ?', text: "L'étymologie de Pen-Hir est discutée. La version la plus courante, et officielle, est Penn Hir, « la longue pointe ». D'autres auteurs y lisent Penn-tir, « la pointe de la terre en friche ».", note: 3, theme: 'langue' },
         { title: 'Baudelaire au pied de la croix', text: "Au pied de la face ouest de la croix, une inscription reprend un vers de Charles Baudelaire, tiré de « L'Homme et la Mer » : « Homme libre, toujours tu chériras la mer ».", note: 6, theme: 'patrimoine' },
         { title: 'Le saut de l\'Anglais', text: "Plus à l'est, l'anse de Lamm Saoz poursuit la coupe géologique du Veryac'h. Son nom signifie « le saut de l'Anglais » ; selon une note de Wikipédia, il rappellerait une tentative de débarquement anglais sur les côtes bretonnes en 1404.", note: 5, theme: 'langue' },
@@ -120,6 +120,7 @@ export default {
         { title: 'La petite maison blanche de Geffroy', text: "Vers 1903, l'écrivain Gustave Geffroy arrive aux Tas de Pois par la côte. Il remarque « la petite maison blanche, le mât et l'appareil des signaux du sémaphore », face à la mer. Il monte jusqu'au poste et écrit : « La maison aux murs épais est solide à pouvoir défier les tempêtes. »", note: 4, theme: 'personnages' },
         { title: 'Une croix en granit de Brennilis', text: "Selon Wikipédia, la croix de Pen-Hir est construite en granit bleu de Brennilis, une commune des monts d'Arrée.", note: 3, theme: 'patrimoine' },
         { title: 'Le vicomte de Léon à Pen-Hir', text: "À partir du XIIe siècle, les seigneurs du bord de mer développent des moulins à eau et à marée, souvent associés à une pêcherie, un piège à poissons installé sur le rivage. Selon Wikipédia, le vicomte de Léon possédait une de ces installations à Pen-Hir.", note: 3, theme: 'vie-autrefois' },
+        { title: "Le géant qui ouvrit le goulet", text: "Selon une légende rapportée par Paul Sébillot, d'après Laurens de la Barre, le géant Hok-Bras creusa la rade de Brest pour s'y baigner. Le premier jour, il creusa de Daoulas à Lanvéoc, le deuxième de Lanvéoc à Roscanvel. Le troisième, il ouvrit le goulet d'un coup de pied. Vers 1794, Jacques Cambry place l'entrée du goulet entre la pointe Saint-Mathieu et le Toulinguet : deux pointes que tu vois depuis Pen-Hir.", note: 7, theme: 'croyances' },
       ],
     },
   ],
@@ -245,6 +246,9 @@ export default {
     { label: 'Wikipédia : Camaret-sur-Mer', url: 'https://fr.wikipedia.org/wiki/Camaret-sur-Mer' },
     { label: 'Wikipédia : Kerbonn', url: 'https://fr.wikipedia.org/wiki/Kerbonn' },
     { label: "Wikipédia : Réserve naturelle régionale des sites d'intérêt géologique de la presqu'île de Crozon", url: 'https://fr.wikipedia.org/wiki/R%C3%A9serve_naturelle_r%C3%A9gionale_des_sites_d%27int%C3%A9r%C3%AAt_g%C3%A9ologique_de_la_presqu%27%C3%AEle_de_Crozon' },
+    { label: "Paul Sébillot, Le Folk-lore de France, t. II : La mer et les eaux douces, Paris, 1905, p. 97 (le géant Hok-Bras et le goulet de Brest)", url: 'https://archive.org/details/lefolkloredefran02sbuoft' },
+    { label: "Paul Joanne, Itinéraire général de la France : Bretagne, Paris, Hachette, 1908 (Guides Joanne), route 33, p. 441 (la Salle Verte et le gardien du sémaphore)", url: 'https://archive.org/details/itinerairegenera00joan' },
+    { label: "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. II, district de Châteaulin (entrée du goulet de Brest)", url: 'https://archive.org/details/voyagedanslefini02camb' },
   ],
   pois: [
     { name: 'Croix de Pen-Hir', coords: [-4.62434, 48.25867] },

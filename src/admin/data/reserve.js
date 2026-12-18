@@ -17463,5 +17463,5074 @@ export default [
     "title": "À vérifier : retrouver la photo de Jean Mével",
     "text": "L'anecdote « Le guide qui suspendait les dames » parle d'une photo qui « a fait le tour du monde ». Une version est reproduite dans le livre Cap-Sizun (Duigou et Le Boulanger, 2005, p. 227), créditée « Collection particulière, tous droits réservés » : pas publiable sans autorisation. Recherche en ligne (décembre 2026) : rien trouvé. Demander à la famille Mével (Lescoff), à la mairie de Plogoff ou à la maison de site si un tirage peut être publié avec leur accord.",
     "origin": "Livre « Cap-Sizun » (Duigou et Le Boulanger, 2005), p. 227"
+  },
+  {
+    "id": "archipel-glenan-moutons-rats",
+    "place": "archipel-glenan",
+    "type": "anecdote",
+    "title": "Les moutons mangés par les rats",
+    "item": {
+      "title": "Les moutons mangés par les rats",
+      "text": "En 1894, le patron qui mène Ardouin-Dumazet aux Glénan, le père Maurin, lui explique que l'île aux Moutons avait jadis les moutons qui lui ont donné son nom, mais que les rats ont pullulé et ont mangé « béliers, brebis et agneaux ». « Peut-être a-t-on exagéré le drame », commente le journaliste."
+    },
+    "score": 6,
+    "info": "ardouin-1895-i0001",
+    "sources": [
+      {
+        "label": "Victor-Eugène Ardouin-Dumazet, Voyage en France, 4e série : Les îles de l'Atlantique, I, Paris et Nancy, Berger-Levrault, 1895, ch. X, p. 194-195",
+        "url": "https://archive.org/details/voyageenfrance04ardouoft"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "archipel-glenan-salon-kergos",
+    "place": "archipel-glenan",
+    "type": "anecdote",
+    "title": "Le salon de M. Kergos",
+    "item": {
+      "title": "Le salon de M. Kergos",
+      "text": "Vers 1840, à Saint-Nicolas, Émile Souvestre trouve des pêcheurs et des douaniers surpris par la tempête, abrités sous les voiles de leurs canots autour d'un feu, une chaudière de poisson pendue à trois avirons croisés. « Quand il souffle, le salon de M. Kergos devient le quartier général », plaisante un vieux pêcheur : c'est le nom du propriétaire des îles. C'est là, dit Souvestre, qu'on lui aurait conté les légendes qu'il publie ensuite. (Cadre littéraire.)"
+    },
+    "score": 6,
+    "info": "souvestre-1845-i0003",
+    "sources": [
+      {
+        "label": "Émile Souvestre, Le Foyer breton, Paris, 1844 (éd. Michel Lévy, 1858), Pays de Cornouailles, p. 227-228",
+        "url": "https://archive.org/details/lefoyerbretoncon00souv"
+      },
+      {
+        "label": "Émile Souvestre, Le Foyer breton, Paris, 1844 (éd. Michel Lévy, 1858), Pays de Cornouailles, p. 232-235",
+        "url": "https://archive.org/details/lefoyerbretoncon00souv"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "archipel-glenan-immortelles",
+    "place": "archipel-glenan",
+    "type": "anecdote",
+    "title": "Les immortelles à odeur de miel",
+    "item": {
+      "title": "Les immortelles à odeur de miel",
+      "text": "Ardouin-Dumazet décrit en 1894 les immortelles des Glénan, très abondantes au Loc'h : un feuillage presque blanc et laineux, une fleur jaune-orange « à odeur de miel », qu'on vient cueillir du continent. (Sans doute l'immortelle des dunes.)"
+    },
+    "score": 6,
+    "info": "ardouin-1895-i0012",
+    "sources": [
+      {
+        "label": "Victor-Eugène Ardouin-Dumazet, Voyage en France, 4e série : Les îles de l'Atlantique, I, Paris et Nancy, Berger-Levrault, 1895, ch. X, p. 199 ; 209 ; 211",
+        "url": "https://archive.org/details/voyageenfrance04ardouoft"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "archipel-glenan-beurre-drenec",
+    "place": "archipel-glenan",
+    "type": "anecdote",
+    "title": "Le beurre de Drénec",
+    "item": {
+      "title": "Le beurre de Drénec",
+      "text": "En 1894, l'île de Drénec a de beaux pâturages : le beurre de ses vaches a quelque réputation, « dont ne sont pas médiocrement fiers ses sept habitants » (Ardouin-Dumazet)."
+    },
+    "score": 5,
+    "info": "ardouin-1895-i0003",
+    "sources": [
+      {
+        "label": "Victor-Eugène Ardouin-Dumazet, Voyage en France, 4e série : Les îles de l'Atlantique, I, Paris et Nancy, Berger-Levrault, 1895, ch. X, p. 197",
+        "url": "https://archive.org/details/voyageenfrance04ardouoft"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "archipel-glenan-ecrevisses",
+    "place": "archipel-glenan",
+    "type": "anecdote",
+    "title": "Des « écrevisses » à l'auberge",
+    "item": {
+      "title": "Des « écrevisses » à l'auberge",
+      "text": "En 1894, le gardien du vivier de Saint-Nicolas, gendre du père Maurin, est aussi le seul aubergiste de l'archipel : déjeuner de langouste et d'omelette. Aux Glénan, note Ardouin-Dumazet, on appelle les langoustes des « écrevisses »."
+    },
+    "score": 5,
+    "info": "ardouin-1895-i0004",
+    "sources": [
+      {
+        "label": "Victor-Eugène Ardouin-Dumazet, Voyage en France, 4e série : Les îles de l'Atlantique, I, Paris et Nancy, Berger-Levrault, 1895, ch. X, p. 197-198",
+        "url": "https://archive.org/details/voyageenfrance04ardouoft"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "archipel-glenan-loch-1894",
+    "place": "archipel-glenan",
+    "type": "anecdote",
+    "title": "Le Loc'h sous la fumée",
+    "item": {
+      "title": "Le Loc'h sous la fumée",
+      "text": "Au Loc'h, en 1894, onze personnes vivent à la ferme, au milieu de champs assez vastes, d'oies et de cochons. Tout autour de l'étang, des fosses à brûler le goémon : à la saison, « l'île doit disparaître sous un nuage de fumée » (Ardouin-Dumazet)."
+    },
+    "score": 5,
+    "info": "ardouin-1895-i0015",
+    "sources": [
+      {
+        "label": "Victor-Eugène Ardouin-Dumazet, Voyage en France, 4e série : Les îles de l'Atlantique, I, Paris et Nancy, Berger-Levrault, 1895, ch. X, p. 210",
+        "url": "https://archive.org/details/voyageenfrance04ardouoft"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "archipel-glenan-galette-granit",
+    "place": "archipel-glenan",
+    "type": "anecdote",
+    "title": "Une galette dure comme du granit",
+    "item": {
+      "title": "Une galette dure comme du granit",
+      "text": "Le jour de la visite d'Ardouin-Dumazet, en 1894, on n'avait pas cuit de pain depuis plusieurs jours à Saint-Nicolas : on en était réduit à « une galette dure comme du granit ». Il avait heureusement apporté un grand pain de l'île Tudy."
+    },
+    "score": 4,
+    "info": "ardouin-1895-i0007",
+    "sources": [
+      {
+        "label": "Victor-Eugène Ardouin-Dumazet, Voyage en France, 4e série : Les îles de l'Atlantique, I, Paris et Nancy, Berger-Levrault, 1895, ch. X, p. 203",
+        "url": "https://archive.org/details/voyageenfrance04ardouoft"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "archipel-glenan-cormorans",
+    "place": "archipel-glenan",
+    "type": "anecdote",
+    "title": "Une foule vêtue de noir",
+    "item": {
+      "title": "Une foule vêtue de noir",
+      "text": "Sur les sables des îlots, Ardouin-Dumazet croit voir de loin en 1894 « une foule affairée, vêtue de noir, fouillant la plage en ordre régulier » : ce sont des cormorans."
+    },
+    "score": 4,
+    "info": "ardouin-1895-i0016",
+    "sources": [
+      {
+        "label": "Victor-Eugène Ardouin-Dumazet, Voyage en France, 4e série : Les îles de l'Atlantique, I, Paris et Nancy, Berger-Levrault, 1895, ch. X, p. 211",
+        "url": "https://archive.org/details/voyageenfrance04ardouoft"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "archipel-glenan-vent-ouest",
+    "place": "archipel-glenan",
+    "type": "anecdote",
+    "title": "Le vent du coucher du soleil",
+    "item": {
+      "title": "Le vent du coucher du soleil",
+      "text": "Le vent d'ouest, note Souvestre, s'appelle en breton « kornaouek », ou encore « avel ar c'huz-héol », le vent du coucher du soleil. (Orthographe de Souvestre : à faire valider.)"
+    },
+    "score": 4,
+    "info": "souvestre-1845-i0004",
+    "sources": [
+      {
+        "label": "Émile Souvestre, Le Foyer breton, Paris, 1844 (éd. Michel Lévy, 1858), Pays de Cornouailles, p. 227 (note)",
+        "url": "https://archive.org/details/lefoyerbretoncon00souv"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "archipel-glenan-guiautec-etang",
+    "place": "archipel-glenan",
+    "type": "anecdote",
+    "title": "Guiautec et l'étang du Loc'h",
+    "item": {
+      "title": "Guiautec et l'étang du Loc'h",
+      "text": "D'après Cambry, l'île Guiautec, à quatre cents pas de Penfret, peut recevoir du bétail. L'île du Loc'h contient un étang aux eaux saumâtres de deux cents pas sur cent cinquante."
+    },
+    "score": 4,
+    "info": "cambry-1799-i0106",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. III, p. 72",
+        "url": "https://archive.org/details/voyagedanslefini03camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "archipel-glenan-druides",
+    "place": "archipel-glenan",
+    "type": "anecdote",
+    "title": "Les druides des Glénan",
+    "item": {
+      "title": "Les druides des Glénan",
+      "text": "En 1881, le dictionnaire de Joanne note que les îles Glénan, « à 5 lieues en mer, étaient, dit-on, habitées par les Druides ». (Idée celtomane du XIXe siècle, à présenter comme « on disait ».)"
+    },
+    "score": 3,
+    "info": "joanne-1881-i0006",
+    "sources": [
+      {
+        "label": "Adolphe Joanne, Géographie du département du Finistère, Paris, Hachette, 1881, art. « Fouesnant »",
+        "url": "https://archive.org/details/gographiedufinis00joan"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "archipel-glenan-pays-ete",
+    "place": "archipel-glenan",
+    "type": "anecdote",
+    "title": "Le « pays de l'été » ?",
+    "item": {
+      "title": "Le « pays de l'été » ?",
+      "text": "Souvestre explique le nom des Glénan par « glen-an », qui signifierait « pays de l'été ». (Étymologie fantaisiste : la fiche donne les formes anciennes Grana, Glaram, Gleran.)"
+    },
+    "score": 3,
+    "info": "souvestre-1845-i0007",
+    "sources": [
+      {
+        "label": "Émile Souvestre, Le Foyer breton, Paris, 1844 (éd. Michel Lévy, 1858), Pays de Cornouailles, p. 231 (note)",
+        "url": "https://archive.org/details/lefoyerbretoncon00souv"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "archipel-glenan-trevignon",
+    "place": "archipel-glenan",
+    "type": "anecdote",
+    "title": "Trévignon et la pisciculture",
+    "item": {
+      "title": "Trévignon et la pisciculture",
+      "text": "Joanne situe en 1881 la pointe de Trévignon à 10-12 km des Glénan, et note que Concarneau « a conquis une célébrité universelle » par l'établissement de pisciculture de Coste."
+    },
+    "score": 3,
+    "info": "joanne-1881-i0005",
+    "sources": [
+      {
+        "label": "Adolphe Joanne, Géographie du département du Finistère, Paris, Hachette, 1881, p. 19 (Côtes)",
+        "url": "https://archive.org/details/gographiedufinis00joan"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "concarneau-1576-le-bois",
+    "place": "concarneau",
+    "type": "note",
+    "title": "À vérifier : le marchand Charles Le Bois et la reprise de 1576",
+    "text": "Intégré en anecdote (« Les clefs de Kermahouet »), au conditionnel et attribué à Cambry (1799, t. III, p. 69-70). Le cadre est confirmé par Infobretagne (30 cavaliers calvinistes, siège du 17 au 22 janvier 1576 par plus de 8 000 hommes des villages voisins et des gens de Quimper, capitulation). Mais Infobretagne ne cite pas Charles Le Bois, et nomme parmi les chefs protestants « le Houlle de Kermassonnet » (Cambry : « Kermahouet »). À recouper avec le chanoine Moreau (Histoire de ce qui s'est passé en Bretagne durant les guerres de la Ligue), qui raconte l'épisode, avant de garder le nom et le détail du poignard.",
+    "info": "cambry-1799-i0101",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. III, p. 69-70",
+        "url": "https://archive.org/details/voyagedanslefini03camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "concarneau-rogue",
+    "place": "concarneau",
+    "type": "anecdote",
+    "title": "La rogue, un appât hors de prix",
+    "item": {
+      "title": "La rogue, un appât hors de prix",
+      "text": "Pour attirer la sardine, on jette de la rogue, des œufs de morue pilés et salés. Elle vient de Norvège, du Danemark ou de Terre-Neuve et coûte très cher (Palliser 1869, Macquoid 1877, Joanne 1881). On la remplace souvent par une pâte de têtes de sardines et de crevettes pilées, la « guelde », qui, dit-on, gâte la chair du poisson et que les règlements interdisent."
+    },
+    "score": 6,
+    "info": "palliser-1869-i0004",
+    "sources": [
+      {
+        "label": "Mrs Bury Palliser, Brittany & its byways, Londres, John Murray, 1869, p. 144-145",
+        "url": "https://archive.org/details/brittanyitsbywa01pallgoog"
+      },
+      {
+        "label": "Katharine S. Macquoid, Through Brittany, Londres, Chatto & Windus, 1877, ch. XVII, p. 257-258",
+        "url": "https://archive.org/details/throughbrittany00macqgoog"
+      },
+      {
+        "label": "Adolphe Joanne, Géographie du département du Finistère, Paris, Hachette, 1881, p. 45 (Industrie)",
+        "url": "https://archive.org/details/gographiedufinis00joan"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "concarneau-bouillabaisse",
+    "place": "concarneau",
+    "type": "anecdote",
+    "title": "La bouillabaisse de Bretagne",
+    "item": {
+      "title": "La bouillabaisse de Bretagne",
+      "text": "Sur les bateaux du port, en 1894, le mousse fait cuire la soupe sur un vieux gril à sardines : oignons et morceaux de poisson, surtout du congre, versés sur du pain noir. « C'est la bouillabaisse de Bretagne, elle ne vaut pas celle de Provence », juge Ardouin-Dumazet."
+    },
+    "score": 6,
+    "info": "ardouin-1895-i0023",
+    "sources": [
+      {
+        "label": "Victor-Eugène Ardouin-Dumazet, Voyage en France, 4e série : Les îles de l'Atlantique, I, Paris et Nancy, Berger-Levrault, 1895, ch. XI, p. 216",
+        "url": "https://archive.org/details/voyageenfrance04ardouoft"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "concarneau-ouvrieres-dimanche",
+    "place": "concarneau",
+    "type": "anecdote",
+    "title": "Le dimanche des sardinières",
+    "item": {
+      "title": "Le dimanche des sardinières",
+      "text": "Un dimanche d'été vers 1879, Henry Blackburn voit les ouvrières des usines de sardines, en robe des dimanches, aller à l'église de la Ville Close par groupes de six ou huit, leurs coiffes blanches luisant au soleil, pendant que les pêcheurs ont disparu dans les débits de boisson. Quelques-unes seulement ont « succombé à la tentation » du chapeau et des talons hauts."
+    },
+    "score": 6,
+    "info": "blackburn-1880-i0003",
+    "sources": [
+      {
+        "label": "Henry Blackburn, Breton Folk: an artistic tour in Brittany, Londres, Sampson Low, 1880, ch. IX, p. 124-125",
+        "url": "https://archive.org/details/cu31924028156440"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "concarneau-foret-noyee",
+    "place": "concarneau",
+    "type": "anecdote",
+    "title": "La forêt noyée de la baie",
+    "item": {
+      "title": "La forêt noyée de la baie",
+      "text": "Cambry décrit la baie de la Forêt comme « vaste et belle ». On prétendait, écrit-il, que la mer y avait noyé de grands arbres, dont on voyait encore les troncs à marée basse. Tous les bois de Fouesnant s'y embarquaient pour Groix et Belle-Île. (Les souches de forêts noyées sont un fait connu sur les côtes bretonnes ; ici, rapporté comme « on prétend ».)"
+    },
+    "score": 6,
+    "info": "cambry-1799-i0092",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. III, p. 65-66",
+        "url": "https://archive.org/details/voyagedanslefini03camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "concarneau-plage-des-noces",
+    "place": "concarneau",
+    "type": "anecdote",
+    "title": "La plage des noces",
+    "item": {
+      "title": "La plage des noces",
+      "text": "Sur la côte de Concarneau, Cambry constate vers 1795 que la mer gagne sur les terres : une plage où l'on dansait, quarante ans plus tôt, à toutes les noces d'artisans, n'offre plus « que des rochers et des brisants »."
+    },
+    "score": 6,
+    "info": "cambry-1799-i0094",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. III, p. 66",
+        "url": "https://archive.org/details/voyagedanslefini03camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "concarneau-population-1879",
+    "place": "concarneau",
+    "type": "anecdote",
+    "title": "Une ville et son faubourg",
+    "item": {
+      "title": "Une ville et son faubourg",
+      "text": "Vers 1879, Henry Blackburn compte environ 5 000 habitants pour Concarneau, mais plus de 10 000 dans le faubourg Sainte-Croix, où la flotte de pêche va et vient à chaque marée. La Ville Close n'est qu'une longue rue de vieilles maisons, fermée de murs sombres « par les meurtrières desquels on voit la mer ». (Chiffres d'un voyageur.)"
+    },
+    "score": 5,
+    "info": "blackburn-1880-i0001",
+    "sources": [
+      {
+        "label": "Henry Blackburn, Breton Folk: an artistic tour in Brittany, Londres, Sampson Low, 1880, ch. IX, p. 123",
+        "url": "https://archive.org/details/cu31924028156440"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "concarneau-regates-1894",
+    "place": "concarneau",
+    "type": "anecdote",
+    "title": "Le bal des régates",
+    "item": {
+      "title": "Le bal des régates",
+      "text": "Un jour de régates de 1894, deux ménétriers assis sur des tonneaux, l'un au biniou, l'autre à la musette, font danser marins, sardinières et paysans en costumes de Pont-Aven et de Pont-l'Abbé, sur la petite place près de la fontaine où les pêcheurs remplissent leurs tonnelets (Ardouin-Dumazet)."
+    },
+    "score": 5,
+    "info": "ardouin-1895-i0030",
+    "sources": [
+      {
+        "label": "Victor-Eugène Ardouin-Dumazet, Voyage en France, 4e série : Les îles de l'Atlantique, I, Paris et Nancy, Berger-Levrault, 1895, ch. XI, p. 224-225",
+        "url": "https://archive.org/details/voyageenfrance04ardouoft"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "concarneau-650-barques",
+    "place": "concarneau",
+    "type": "anecdote",
+    "title": "650 barques et des boîtes en fer-blanc",
+    "item": {
+      "title": "650 barques et des boîtes en fer-blanc",
+      "text": "En 1881, la Géographie du Finistère d'Adolphe Joanne compte à Concarneau 650 barques de pêche montées par 3 250 marins. Les boîtes en fer-blanc des conserves de sardines se fabriquent surtout à Concarneau."
+    },
+    "score": 5,
+    "info": "joanne-1881-i0001",
+    "sources": [
+      {
+        "label": "Adolphe Joanne, Géographie du département du Finistère, Paris, Hachette, 1881, p. 45-46 (Industrie)",
+        "url": "https://archive.org/details/gographiedufinis00joan"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "concarneau-peche-1868",
+    "place": "concarneau",
+    "type": "anecdote",
+    "title": "Deux tiers de la ville à la sardine",
+    "item": {
+      "title": "Deux tiers de la ville à la sardine",
+      "text": "Vers 1868, selon Mrs Palliser, la pêche à la sardine occupe de juin à novembre les deux tiers de la population : trois à quatre cents bateaux, cinq hommes par bateau. Les sardines se prennent par les ouïes dans les mailles de grands filets flottant sur des lièges."
+    },
+    "score": 5,
+    "info": "palliser-1869-i0003",
+    "sources": [
+      {
+        "label": "Mrs Bury Palliser, Brittany & its byways, Londres, John Murray, 1869, p. 144",
+        "url": "https://archive.org/details/brittanyitsbywa01pallgoog"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "concarneau-export-sardines",
+    "place": "concarneau",
+    "type": "anecdote",
+    "title": "Douze cents millions de sardines",
+    "item": {
+      "title": "Douze cents millions de sardines",
+      "text": "Concarneau exporte, selon Mrs Palliser, quinze à vingt mille barils de sardines par an. On estime à douze cents millions le nombre de sardines prises en 1868 le long de la côte bretonne."
+    },
+    "score": 5,
+    "info": "palliser-1869-i0008",
+    "sources": [
+      {
+        "label": "Mrs Bury Palliser, Brittany & its byways, Londres, John Murray, 1869, p. 146-147",
+        "url": "https://archive.org/details/brittanyitsbywa01pallgoog"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "concarneau-feux-du-port",
+    "place": "concarneau",
+    "type": "anecdote",
+    "title": "Trois petits feux",
+    "item": {
+      "title": "Trois petits feux",
+      "text": "En 1861, le port de Concarneau est balisé par trois petits feux : le fanal de la batterie de la Croix, celui de Beuzec et celui de Lanriec, qui guident les bateaux entre les roches, dont le Cochon. (Critère sur place : le feu de Lanriec existe-t-il encore ?)"
+    },
+    "score": 5,
+    "info": "phares-1838-i0006",
+    "sources": [
+      {
+        "label": "Ponts et Chaussées, Description sommaire des phares et fanaux ; Situation des travaux, Paris, Imprimerie royale, 1838-1861, Description sommaire des phares, éd. 1861",
+        "url": "https://archive.org/details/ENPC02_OUV_8_6636_C389_1838"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "concarneau-eglise-gothique",
+    "place": "concarneau",
+    "type": "anecdote",
+    "title": "Une rose admirable",
+    "item": {
+      "title": "Une rose admirable",
+      "text": "En 1836, note Émile Souvestre, on remarquait à Concarneau « les ruines d'une église gothique fort belle et dont la rose surtout était admirable ». La ville était encore entourée de ses fortifications « telles qu'elles existaient lorsque Du Guesclin l'assiégea ». (Sans doute l'ancienne église Saint-Guénolé : à vérifier.)"
+    },
+    "score": 5,
+    "info": "souvestre-1836-i0002",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, nouvelle édition annotée par Émile Souvestre, Brest, 1836, p. 160 (note)",
+        "url": "https://archive.org/details/bub_gb_Rm32310wpkIC"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "concarneau-citerne",
+    "place": "concarneau",
+    "type": "anecdote",
+    "title": "La voûte sonore",
+    "item": {
+      "title": "La voûte sonore",
+      "text": "Cambry décrivait une citerne de la Ville Close : vingt pieds de large, une voûte portée par un seul pilier évasé en cône, « rien de sonore, de retentissant comme cette voûte ». Souvestre corrige en 1836 sa datation du VIe siècle, évidemment fausse. (Citerne à identifier.)"
+    },
+    "score": 5,
+    "info": "souvestre-1836-i0005",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, nouvelle édition annotée par Émile Souvestre, Brest, 1836, p. 160 (texte de Cambry, compte rendu des monuments)",
+        "url": "https://archive.org/details/bub_gb_Rm32310wpkIC"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "concarneau-merlu",
+    "place": "concarneau",
+    "type": "anecdote",
+    "title": "Le merlu salé",
+    "item": {
+      "title": "Le merlu salé",
+      "text": "Au printemps, rapporte Cambry vers 1795, les Concarnois pêchent le merlu de nuit, à la ligne. Séché et salé, il se conserve comme la morue, « dont il a le goût et la délicatesse ». La ville n'a alors d'autre industrie que ses presses à sardines."
+    },
+    "score": 5,
+    "info": "cambry-1799-i0090",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. III, p. 65",
+        "url": "https://archive.org/details/voyagedanslefini03camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "concarneau-bateaux-glenan",
+    "place": "concarneau",
+    "type": "anecdote",
+    "title": "Quatre-vingts bateaux aux Glénan",
+    "item": {
+      "title": "Quatre-vingts bateaux aux Glénan",
+      "text": "Selon Cambry, plus de quatre-vingts bateaux de Concarneau parcourent habituellement la côte et les Glénan, « où le poisson est délicieux et dans une grande abondance »."
+    },
+    "score": 5,
+    "info": "cambry-1799-i0091",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. III, p. 65",
+        "url": "https://archive.org/details/voyagedanslefini03camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "concarneau-ni-pompe-ni-seaux",
+    "place": "concarneau",
+    "type": "anecdote",
+    "title": "Ni pompe ni seaux",
+    "item": {
+      "title": "Ni pompe ni seaux",
+      "text": "Cambry s'étonne vers 1795 de ne trouver dans cette ville de guerre « ni pompe à feu, ni seaux pour les incendies », et, dans un port qui fournit quatre cents hommes à la marine, ni maître de mathématiques ni maître d'hydrographie. L'hôpital n'a que sept ou huit lits."
+    },
+    "score": 5,
+    "info": "cambry-1799-i0097",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. III, p. 67-68",
+        "url": "https://archive.org/details/voyagedanslefini03camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "concarneau-boulets-du-guesclin",
+    "place": "concarneau",
+    "type": "anecdote",
+    "title": "Les boulets de Du Guesclin",
+    "item": {
+      "title": "Les boulets de Du Guesclin",
+      "text": "Vers 1876, rapporte Katharine Macquoid, on montrait encore dans les murs de la Ville Close des boulets tirés lors du siège de Du Guesclin. (Tradition locale invraisemblable pour 1373 : à présenter comme telle.)"
+    },
+    "score": 4,
+    "info": "macquoid-1877-i0024",
+    "sources": [
+      {
+        "label": "Katharine S. Macquoid, Through Brittany, Londres, Chatto & Windus, 1877, ch. XVII, p. 257",
+        "url": "https://archive.org/details/throughbrittany00macqgoog"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "concarneau-reine-anne",
+    "place": "concarneau",
+    "type": "anecdote",
+    "title": "Fondées par la reine Anne ?",
+    "item": {
+      "title": "Fondées par la reine Anne ?",
+      "text": "Joanne rapporte en 1881 que les fortifications avaient été « fondées, dit-on, par la reine Anne », tout en notant que certaines portions de mur remontent au XIVe siècle. (Attribution populaire : les remparts actuels datent de 1451-1476, avant la naissance d'Anne de Bretagne.)"
+    },
+    "score": 4,
+    "info": "joanne-1881-i0004",
+    "sources": [
+      {
+        "label": "Adolphe Joanne, Géographie du département du Finistère, Paris, Hachette, 1881, art. « Concarneau »",
+        "url": "https://archive.org/details/gographiedufinis00joan"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "concarneau-conq-coquille",
+    "place": "concarneau",
+    "type": "anecdote",
+    "title": "Conq de Cornouaille",
+    "item": {
+      "title": "Conq de Cornouaille",
+      "text": "En 1836, Émile Souvestre tire le nom de Concarneau du breton « Conq », coquille : comme il y avait deux villes de ce nom en Bretagne, on aurait dit Conq-Kernev, « Conq de Cornouaille ». La commune voisine de Beuzec-Conq en garde la trace. (La fiche explique déjà Konk, « anse », du latin concha.)"
+    },
+    "score": 4,
+    "info": "souvestre-1836-i0001",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, nouvelle édition annotée par Émile Souvestre, Brest, 1836, t. III de Cambry réédité, p. 160 (note)",
+        "url": "https://archive.org/details/bub_gb_Rm32310wpkIC"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "concarneau-cimetiere-instituteur",
+    "place": "concarneau",
+    "type": "anecdote",
+    "title": "Le cimetière et l'instituteur",
+    "item": {
+      "title": "Le cimetière et l'instituteur",
+      "text": "En 1795, le cimetière est encore dans la Ville Close, qui n'a pas de caserne. Cambry y salue « un honnête instituteur », le citoyen Bailleux, mais regrette qu'il n'y ait pas d'institutrice. En 1836, Souvestre note que le cimetière a été déplacé hors des murs."
+    },
+    "score": 4,
+    "info": "cambry-1799-i0099",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. III, p. 69",
+        "url": "https://archive.org/details/voyagedanslefini03camb"
+      },
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, nouvelle édition annotée par Émile Souvestre, Brest, 1836, p. 162 (note)",
+        "url": "https://archive.org/details/bub_gb_Rm32310wpkIC"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "concarneau-tregunc-grenier",
+    "place": "concarneau",
+    "type": "anecdote",
+    "title": "Trégunc, grenier de la ville",
+    "item": {
+      "title": "Trégunc, grenier de la ville",
+      "text": "D'après Cambry, Concarneau n'a pas de terres cultivées : elle est nourrie par Trégunc, où tous les grains réussissent, mais qui n'a qu'un seul moulin à eau."
+    },
+    "score": 4,
+    "info": "cambry-1799-i0096",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. III, p. 67",
+        "url": "https://archive.org/details/voyagedanslefini03camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "concarneau-canot-1879",
+    "place": "concarneau",
+    "type": "anecdote",
+    "title": "Les rameurs debout",
+    "item": {
+      "title": "Les rameurs debout",
+      "text": "Vers 1879, Blackburn fait une partie de canot dans la baie : un lourd bateau de pêche, les rameurs debout quatre de front, chantant un air breton au rythme des avirons."
+    },
+    "score": 4,
+    "info": "blackburn-1880-i0004",
+    "sources": [
+      {
+        "label": "Henry Blackburn, Breton Folk: an artistic tour in Brittany, Londres, Sampson Low, 1880, ch. IX, p. 127",
+        "url": "https://archive.org/details/cu31924028156440"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "concarneau-pirates-ailes",
+    "place": "concarneau",
+    "type": "anecdote",
+    "title": "Les pirates ailés",
+    "item": {
+      "title": "Les pirates ailés",
+      "text": "Pendant la pêche, chaque fois qu'une sardine bondit hors du filet, un cormoran ou un goéland fond sur elle et l'enlève avant qu'elle ait touché l'eau : les « pirates ailés » se la disputent (Ardouin-Dumazet, 1894)."
+    },
+    "score": 4,
+    "info": "ardouin-1895-i0024",
+    "sources": [
+      {
+        "label": "Victor-Eugène Ardouin-Dumazet, Voyage en France, 4e série : Les îles de l'Atlantique, I, Paris et Nancy, Berger-Levrault, 1895, ch. XI, p. 218-219",
+        "url": "https://archive.org/details/voyageenfrance04ardouoft"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "concarneau-baie-huitres",
+    "place": "concarneau",
+    "type": "anecdote",
+    "title": "Cinq heures depuis Quimper",
+    "item": {
+      "title": "Cinq heures depuis Quimper",
+      "text": "En allant à Concarneau vers 1868, Mrs Palliser voit la baie de la Forêt, « où l'on pratique une ostréiculture étendue ». Le voyage depuis Quimper, à peine plus de treize milles, a duré cinq heures « avec de misérables chevaux »."
+    },
+    "score": 4,
+    "info": "palliser-1869-i0001",
+    "sources": [
+      {
+        "label": "Mrs Bury Palliser, Brittany & its byways, Londres, John Murray, 1869, p. 142-143",
+        "url": "https://archive.org/details/brittanyitsbywa01pallgoog"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "concarneau-vase",
+    "place": "concarneau",
+    "type": "anecdote",
+    "title": "La vase du port",
+    "item": {
+      "title": "La vase du port",
+      "text": "À marée basse, en 1894, les bancs de vase du port, « jonchés de détritus de ménage », exhalent au soleil « d'atroces odeurs » (Ardouin-Dumazet)."
+    },
+    "score": 3,
+    "info": "ardouin-1895-i0028",
+    "sources": [
+      {
+        "label": "Victor-Eugène Ardouin-Dumazet, Voyage en France, 4e série : Les îles de l'Atlantique, I, Paris et Nancy, Berger-Levrault, 1895, ch. XI, p. 223",
+        "url": "https://archive.org/details/voyageenfrance04ardouoft"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "concarneau-amiraute",
+    "place": "concarneau",
+    "type": "anecdote",
+    "title": "Onze ports de l'amirauté",
+    "item": {
+      "title": "Onze ports de l'amirauté",
+      "text": "Au XVIIIe siècle, l'amirauté de Cornouaille réunissait onze ports de commerce, dont Quimperlé, Pont-Aven et Concarneau, cités dans un mémoire reproduit par Ogée."
+    },
+    "score": 3,
+    "info": "marteville-1843-i0028",
+    "sources": [
+      {
+        "label": "Jean Ogée, Dictionnaire historique et géographique de la province de Bretagne, revu par A. Marteville et P. Varin, t. II, Rennes, Molliex, 1843, t. II (1843), art. « Quimper » (amirauté)",
+        "url": "https://archive.org/details/bub_gb_HTHRAAAAMAAJ"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "phare-penfret-cout-construction",
+    "place": "phare-penfret",
+    "type": "note",
+    "title": "À vérifier : coût réel du phare (funFact « 42 000 francs »)",
+    "text": "Le funFact de la fiche dit : « Le chantier a coûté 42 000 francs, un peu moins que les 43 583,91 francs autorisés. » Les rapports officiels des Ponts et Chaussées donnent une autre image. 1) Situation des travaux 1838 (art. « Phare de Penfret ») : 42 000 F avaient été dépensés AVANT 1838, et 7 300 F encore en 1838, soit 49 300 F à cette date. 2) Situation des travaux 1844, p. 394 : le coût de construction est arrêté à 58 102,50 F (portée d'environ 30 km). Les 42 000 F ne seraient donc que la dépense antérieure à 1838, et le coût total 58 102,50 F. À trancher avant de corriger le funFact (non modifié dans cette passe) : vérifier sur le scan archive.org (ENPC02_OUV_8_6636_C389_1838) les deux articles, et l'origine du chiffre de 43 583,91 F autorisés (sans doute le devis initial). Point voisin, à vérifier en même temps : le rapport de 1838 donne une tour de 18,80 m du sol à la plate-forme et un feu à 33,30 m au-dessus des hautes mers d'équinoxe ; l'Army and Navy Chronicle (1838), l'inventaire de 1861 et Ardouin-Dumazet (1894) donnent 22 m ; la fiche donne 24,25 m de hauteur et 38,25 m au-dessus de la mer (mesures modernes, sans doute lanterne comprise).",
+    "info": "phares-1838-i0001",
+    "sources": [
+      {
+        "label": "Ponts et Chaussées, Description sommaire des phares et fanaux ; Situation des travaux, Paris, Imprimerie royale, 1838-1861, Situation des travaux 1838 (Ponts et Chaussées), art. « Phare de Penfret »",
+        "url": "https://archive.org/details/ENPC02_OUV_8_6636_C389_1838"
+      },
+      {
+        "label": "Ponts et Chaussées, Description sommaire des phares et fanaux ; Situation des travaux, Paris, Imprimerie royale, 1838-1861, Situation des travaux 1844, p. 394",
+        "url": "https://archive.org/details/ENPC02_OUV_8_6636_C389_1838"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "phare-penfret-pas-de-pain",
+    "place": "phare-penfret",
+    "type": "anecdote",
+    "title": "Pas de pain sur l'île",
+    "item": {
+      "title": "Pas de pain sur l'île",
+      "text": "En 1894, il n'y a pas de pain à acheter sur Penfret, note Ardouin-Dumazet. Du sémaphore, la vue embrasse toutes les Glénan et, vers le continent, la côte de Concarneau à Lorient et l'île de Groix. C'est le gardien du sémaphore qui transmet la dépêche annonçant le retard du journaliste, et qui lui conseille de rentrer par Concarneau."
+    },
+    "score": 6,
+    "info": "ardouin-1895-i0021",
+    "sources": [
+      {
+        "label": "Victor-Eugène Ardouin-Dumazet, Voyage en France, 4e série : Les îles de l'Atlantique, I, Paris et Nancy, Berger-Levrault, 1895, ch. X, p. 213-214",
+        "url": "https://archive.org/details/voyageenfrance04ardouoft"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "phare-penfret-1861",
+    "place": "phare-penfret",
+    "type": "anecdote",
+    "title": "Penfret dans l'inventaire de 1861",
+    "item": {
+      "title": "Penfret dans l'inventaire de 1861",
+      "text": "En 1861, l'inventaire officiel des phares décrit Penfret comme une tour carrée sur soubassement, haute de 22 m, dont le feu porte à 15 milles. Il a le même aspect que les feux de Sein et du Pilier."
+    },
+    "score": 5,
+    "info": "phares-1838-i0005",
+    "sources": [
+      {
+        "label": "Ponts et Chaussées, Description sommaire des phares et fanaux ; Situation des travaux, Paris, Imprimerie royale, 1838-1861, Description sommaire des phares, éd. 1861, p. 65",
+        "url": "https://archive.org/details/ENPC02_OUV_8_6636_C389_1838"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "phare-penfret-souvestre-1840",
+    "place": "phare-penfret",
+    "type": "anecdote",
+    "title": "Penfret vu par Souvestre",
+    "item": {
+      "title": "Penfret vu par Souvestre",
+      "text": "Vers 1840, Émile Souvestre décrit Penfret comme une île qui a « un puits d'eau douce, quelques pâturages et quatre anses où les bateaux peuvent aborder ». Il ne mentionne pas le phare, allumé en 1838. (Recoupe Cambry, déjà cité dans le récit.)"
+    },
+    "score": 4,
+    "info": "souvestre-1845-i0005",
+    "sources": [
+      {
+        "label": "Émile Souvestre, Le Foyer breton, Paris, 1844 (éd. Michel Lévy, 1858), Pays de Cornouailles, p. 229 (note)",
+        "url": "https://archive.org/details/lefoyerbretoncon00souv"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "phare-penfret-chevaux",
+    "place": "phare-penfret",
+    "type": "anecdote",
+    "title": "Des chevaux entre les rochers",
+    "item": {
+      "title": "Des chevaux entre les rochers",
+      "text": "En 1894, Ardouin-Dumazet voit sur Penfret des rochers fouillés par les intempéries, qui ressemblent à des mégalithes. Des chevaux paissent entre eux. (Les dimensions de l'île, 1 600 m sur 500, sont déjà dans l'anecdote du granit.)"
+    },
+    "score": 4,
+    "info": "ardouin-1895-i0017",
+    "sources": [
+      {
+        "label": "Victor-Eugène Ardouin-Dumazet, Voyage en France, 4e série : Les îles de l'Atlantique, I, Paris et Nancy, Berger-Levrault, 1895, ch. X, p. 212",
+        "url": "https://archive.org/details/voyageenfrance04ardouoft"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "phare-penfret-reynaud",
+    "place": "phare-penfret",
+    "type": "anecdote",
+    "title": "Un exemple pour l'ingénieur Reynaud",
+    "item": {
+      "title": "Un exemple pour l'ingénieur Reynaud",
+      "text": "Dans son grand mémoire sur l'éclairage des côtes de France, l'ingénieur Léonce Reynaud cite Penfret comme exemple de feu fixe varié par des éclats."
+    },
+    "score": 4,
+    "info": "phares-1838-i0007",
+    "sources": [
+      {
+        "label": "Ponts et Chaussées, Description sommaire des phares et fanaux ; Situation des travaux, Paris, Imprimerie royale, 1838-1861, L. Reynaud, Memoir upon the illumination and beaconage of the coasts of France (trad. 1871)",
+        "url": "https://archive.org/details/ENPC02_OUV_8_6636_C389_1838"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "pont-aven-chouans-1795-effectifs",
+    "place": "pont-aven",
+    "type": "note",
+    "title": "À vérifier : effectifs républicains contre les chouans en juillet 1795",
+    "text": "L'anecdote « Les chouans à Pont-Aven » dit que 300 soldats républicains prennent les chouans à revers. D'après Cambry (1799, t. III, p. 85-86), le général Rey ne lance contre eux que quatre-vingts hommes de Quimperlé : l'ennemi, ne pouvant croire qu'une poignée d'hommes ose l'attaquer, se croit trahi et se retire, de peur d'une embuscade. Les deux chiffres peuvent se compléter (80 hommes venus de Quimperlé dans une troupe de 300 ?) ou se contredire. À vérifier dans une histoire de la chouannerie du Finistère avant d'ajouter la version de Cambry à l'anecdote.",
+    "info": "cambry-1799-i0119",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. III, p. 85-86",
+        "url": "https://archive.org/details/voyagedanslefini03camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "pont-aven-pierre-maris-trompes",
+    "place": "pont-aven",
+    "type": "anecdote",
+    "title": "La pierre aux maris trompés",
+    "item": {
+      "title": "La pierre aux maris trompés",
+      "text": "Sur la route de Concarneau à Pont-Aven, près de Trégunc, Henry Blackburn signale en 1880 l'une des plus grandes pierres branlantes de Bretagne : un bloc de granit de 12 pieds sur 9, posé sur une dalle à demi enterrée. Des enfants guettent les voyageurs pour la faire bouger. On l'appelait, dit-il, « la pierre aux maris trompés » : les maris y auraient éprouvé la fidélité de leur femme. (Lieu à Trégunc : piste pour une fiche voisine.)"
+    },
+    "score": 6,
+    "info": "blackburn-1880-i0005",
+    "sources": [
+      {
+        "label": "Henry Blackburn, Breton Folk: an artistic tour in Brittany, Londres, Sampson Low, 1880, ch. IX, p. 128",
+        "url": "https://archive.org/details/cu31924028156440"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "pont-aven-poulguen-peage",
+    "place": "pont-aven",
+    "type": "anecdote",
+    "title": "Le péage des seigneurs de Poulguen",
+    "item": {
+      "title": "Le péage des seigneurs de Poulguen",
+      "text": "Près de l'embouchure de l'Aven, sur la rive de Névez, Cambry voit vers 1795 les restes du donjon de Poulguen. Ses seigneurs, écrit-il, avaient le droit de tirer au boulet sur les bateaux qui entraient sans payer. Ils choisissaient les plus beaux poissons, et même les oreilles et les pieds de cochon portés en ville, et prélevaient une dîme sur toute cargaison vendue à Pont-Aven. (Récit d'un républicain hostile aux droits seigneuriaux : à attribuer. Vers 1876, Macquoid trouve encore à Poulguen une « ruine extrêmement intéressante ».)"
+    },
+    "score": 6,
+    "info": "cambry-1799-i0143",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. III, p. 141-142",
+        "url": "https://archive.org/details/voyagedanslefini03camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "pont-aven-chateau-du-henan",
+    "place": "pont-aven",
+    "type": "anecdote",
+    "title": "Le château du Hénan",
+    "item": {
+      "title": "Le château du Hénan",
+      "text": "En aval de Pont-Aven, sur la rive de Névez, le château du Hénan défendait l'entrée de l'Aven. Cambry (1799) y voit une tour bien travaillée posée sur un roc. Fréminville (1835) admire son donjon hexagonal à galerie de mâchicoulis bordée d'une balustrade gothique ajourée, et note qu'isolé loin des centres révolutionnaires, il a échappé aux saccages. Joanne (1881) le date du XVe siècle, remanié au XVIe, avec un donjon à six pans de 25 m. Vers 1876, Macquoid y va en barque, mais le propriétaire refuse les visites. (Névez : piste pour une fiche voisine.)"
+    },
+    "score": 6,
+    "info": "frem-1835-i0041",
+    "sources": [
+      {
+        "label": "Chevalier de Fréminville, Antiquités de la Bretagne. Finistère, seconde partie (Cornouaille), Brest, 1835, p. 150-152",
+        "url": "https://archive.org/details/bub_gb_8k4bAAAAYAAJ"
+      },
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. III, p. 142",
+        "url": "https://archive.org/details/voyagedanslefini03camb"
+      },
+      {
+        "label": "Jean Ogée, Dictionnaire historique et géographique de la province de Bretagne, revu par A. Marteville et P. Varin, t. II, Rennes, Molliex, 1843, t. II (1843), art. « Pontaven »",
+        "url": "https://archive.org/details/bub_gb_HTHRAAAAMAAJ"
+      },
+      {
+        "label": "Adolphe Joanne, Géographie du département du Finistère, Paris, Hachette, 1881, art. « Névez »",
+        "url": "https://archive.org/details/gographiedufinis00joan"
+      },
+      {
+        "label": "Katharine S. Macquoid, Through Brittany, Londres, Chatto & Windus, 1877, ch. XVII, p. 259-260",
+        "url": "https://archive.org/details/throughbrittany00macqgoog"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "pont-aven-port-quatre-milles",
+    "place": "pont-aven",
+    "type": "anecdote",
+    "title": "Un port à quatre milles de la mer",
+    "item": {
+      "title": "Un port à quatre milles de la mer",
+      "text": "Vers 1879, Henry Blackburn décrit Pont-Aven comme un petit port bâti à quatre milles de la mer, là où l'Aven, après avoir bondi sous les ponts et fait tourner de nombreuses roues, s'élargit en estuaire. Maisons de granit, bruit perpétuel de l'eau, peupliers agités par la brise « par le jour le plus calme ». L'été, une forte colonie étrangère s'ajoute aux fermiers, meuniers, pêcheurs et paysannes."
+    },
+    "score": 6,
+    "info": "blackburn-1880-i0007",
+    "sources": [
+      {
+        "label": "Henry Blackburn, Breton Folk: an artistic tour in Brittany, Londres, Sampson Low, 1880, ch. IX, p. 129",
+        "url": "https://archive.org/details/cu31924028156440"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "pont-aven-pommes-de-terre-angleterre",
+    "place": "pont-aven",
+    "type": "anecdote",
+    "title": "Des pommes de terre pour l'Angleterre",
+    "item": {
+      "title": "Des pommes de terre pour l'Angleterre",
+      "text": "Relisant Cambry, Katharine Macquoid trouve vers 1876 Pont-Aven presque aussi intact qu'en 1794. Un seul grand changement : on y exporte désormais beaucoup de pommes de terre vers l'Angleterre, et leur embarquement est « un spectacle remarquable »."
+    },
+    "score": 6,
+    "info": "macquoid-1877-i0014",
+    "sources": [
+      {
+        "label": "Katharine S. Macquoid, Through Brittany, Londres, Chatto & Windus, 1877, ch. XVII, p. 251",
+        "url": "https://archive.org/details/throughbrittany00macqgoog"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "pont-aven-danseuses",
+    "place": "pont-aven",
+    "type": "anecdote",
+    "title": "Les meilleures danseuses de Bretagne",
+    "item": {
+      "title": "Les meilleures danseuses de Bretagne",
+      "text": "Les femmes de Pont-Aven, écrit Katharine Macquoid en 1877, semblent sorties des enluminures d'une chronique de Froissart, avec leurs hautes coiffes aux longues ailes épinglées derrière la tête et leurs immenses cols gaufrés. Elles passent pour être parmi les meilleures danseuses de Bretagne."
+    },
+    "score": 6,
+    "info": "macquoid-1877-i0015",
+    "sources": [
+      {
+        "label": "Katharine S. Macquoid, Through Brittany, Londres, Chatto & Windus, 1877, ch. XVII, p. 251-252",
+        "url": "https://archive.org/details/throughbrittany00macqgoog"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "pont-aven-calvaire-nizon",
+    "place": "pont-aven",
+    "type": "anecdote",
+    "title": "Le calvaire de Nizon",
+    "item": {
+      "title": "Le calvaire de Nizon",
+      "text": "Vers 1876, Nizon est pour Katharine Macquoid « un curieux petit village désert », avec une très vieille église et un calvaire, le plus curieux qu'elle ait vu, alors que les calvaires sont plus rares au sud qu'au nord de la Bretagne. (Ce calvaire a servi de modèle au Christ vert de Gauguin, 1889 : à sourcer avant publication.)"
+    },
+    "score": 6,
+    "info": "macquoid-1877-i0019",
+    "sources": [
+      {
+        "label": "Katharine S. Macquoid, Through Brittany, Londres, Chatto & Windus, 1877, ch. XVII, p. 253",
+        "url": "https://archive.org/details/throughbrittany00macqgoog"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "pont-aven-rue-cahoteuse",
+    "place": "pont-aven",
+    "type": "anecdote",
+    "title": "La rue la plus cahoteuse",
+    "item": {
+      "title": "La rue la plus cahoteuse",
+      "text": "Vers 1795, des bateaux de cinquante à soixante-dix tonneaux montent tout chargés jusqu'au quai de Pont-Aven, construit par les habitants. Mais Cambry n'a « rien vu de brisé, de rompu, de cahoteux » comme la rue qui y mène : posée sur des rochers, elle fait faire aux roues des chutes de dix-huit pouces."
+    },
+    "score": 6,
+    "info": "cambry-1799-i0142",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. III, p. 140",
+        "url": "https://archive.org/details/voyagedanslefini03camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "pont-aven-coiffes-de-grain",
+    "place": "pont-aven",
+    "type": "anecdote",
+    "title": "Des coiffes de grain aux pieds des saints",
+    "item": {
+      "title": "Des coiffes de grain aux pieds des saints",
+      "text": "Autour de Pont-Aven, rapporte Cambry, on dépose aux pieds des saints des coiffes remplies de grains pour obtenir une guérison. Une messe pour le repos d'un mari défunt coûtait, écrit-il, quatre fois moins cher qu'une messe pour guérir sa vache ou son veau. (Cambry est souvent ironique envers la religion : à attribuer.)"
+    },
+    "score": 6,
+    "info": "cambry-1799-i0151",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. III, p. 146-147",
+        "url": "https://archive.org/details/voyagedanslefini03camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "pont-aven-noce-petrifiee",
+    "place": "pont-aven",
+    "type": "anecdote",
+    "title": "La noce changée en pierres",
+    "item": {
+      "title": "La noce changée en pierres",
+      "text": "On voit dans les environs de Pont-Aven des mégalithes. Selon les vieilles femmes, rapporte Cambry, une noce entière fut changée en pierres pour une faute qu'on ignore. Pour d'autres, ce sont les membres d'un avare sans pitié pour les pauvres, pétrifiés pour servir de leçon."
+    },
+    "score": 6,
+    "info": "cambry-1799-i0152",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. III, p. 147-148",
+        "url": "https://archive.org/details/voyagedanslefini03camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "pont-aven-pont-fragile",
+    "place": "pont-aven",
+    "type": "anecdote",
+    "title": "Un pont qui tient à peine",
+    "item": {
+      "title": "Un pont qui tient à peine",
+      "text": "En 1795, le pont principal de Pont-Aven, qui relie Concarneau, Quimper et Quimperlé, ne tient plus, selon Cambry, que par quelques poutrelles posées treize ans plus tôt « avec épargne » par MM. de Pontcalec et de Kersalaun. Si l'ennemi menaçait la côte, les canons de Lorient ne pourraient pas le franchir."
+    },
+    "score": 6,
+    "info": "cambry-1799-i0153",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. III, p. 148",
+        "url": "https://archive.org/details/voyagedanslefini03camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "pont-aven-epingles-saint-nicolas",
+    "place": "pont-aven",
+    "type": "anecdote",
+    "title": "Les épingles de saint Nicolas",
+    "item": {
+      "title": "Les épingles de saint Nicolas",
+      "text": "Dans la petite anse de Saint-Nicolas, près de Port-Manec'h, Katharine Macquoid signale vers 1876 une chapelle où les paysans plantent des épingles dans la statue du saint : si elles tiennent longtemps, on se mariera dans l'année. On y arrive en passant le bac de Rosbras, au-delà du château de Poulguen. (Névez : piste pour une fiche voisine.)"
+    },
+    "score": 5,
+    "info": "macquoid-1877-i0022",
+    "sources": [
+      {
+        "label": "Katharine S. Macquoid, Through Brittany, Londres, Chatto & Windus, 1877, ch. XVII, p. 256",
+        "url": "https://archive.org/details/throughbrittany00macqgoog"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "pont-aven-terra-incognita",
+    "place": "pont-aven",
+    "type": "anecdote",
+    "title": "Une « terra incognita »",
+    "item": {
+      "title": "Une « terra incognita »",
+      "text": "Pont-Aven, écrit Henry Blackburn en 1880, est un lieu favori des artistes mais une « terra incognita » pour la plupart des voyageurs. L'étudiant qui a passé l'hiver au Quartier latin vient y peindre l'été, « sans être dérangé »."
+    },
+    "score": 5,
+    "info": "blackburn-1880-i0008",
+    "sources": [
+      {
+        "label": "Henry Blackburn, Breton Folk: an artistic tour in Brittany, Londres, Sampson Low, 1880, ch. IX, p. 129-130",
+        "url": "https://archive.org/details/cu31924028156440"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "pont-aven-saint-mathurin",
+    "place": "pont-aven",
+    "type": "anecdote",
+    "title": "Les reliques de saint Mathurin",
+    "item": {
+      "title": "Les reliques de saint Mathurin",
+      "text": "L'église de Pont-Aven, sous le patronage de saint Joseph, honorait aussi particulièrement saint Mathurin, dont elle disait posséder des reliques. Sa fête se célébrait en septembre, précise Marteville en 1843."
+    },
+    "score": 5,
+    "info": "marteville-1843-i0022",
+    "sources": [
+      {
+        "label": "Jean Ogée, Dictionnaire historique et géographique de la province de Bretagne, revu par A. Marteville et P. Varin, t. II, Rennes, Molliex, 1843, t. II (1843), art. « Pontaven »",
+        "url": "https://archive.org/details/bub_gb_HTHRAAAAMAAJ"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "pont-aven-estuaire",
+    "place": "pont-aven",
+    "type": "anecdote",
+    "title": "Un estuaire navigable",
+    "item": {
+      "title": "Un estuaire navigable",
+      "text": "L'Aven traverse l'étang de Rosporden, « le plus vaste du Finistère » selon Joanne (1881). À Pont-Aven, il devient un estuaire navigable sur 6,5 km jusqu'à la mer, pour des bateaux calant 2,50 m à marée haute."
+    },
+    "score": 5,
+    "info": "joanne-1881-i0007",
+    "sources": [
+      {
+        "label": "Adolphe Joanne, Géographie du département du Finistère, Paris, Hachette, 1881, p. 19 (Cours d'eau)",
+        "url": "https://archive.org/details/gographiedufinis00joan"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "pont-aven-sans-medecin",
+    "place": "pont-aven",
+    "type": "anecdote",
+    "title": "Ni médecin ni sage-femme",
+    "item": {
+      "title": "Ni médecin ni sage-femme",
+      "text": "Il n'y a à Pont-Aven vers 1795, note Cambry, ni hospice, ni médecin, ni chirurgien, ni sage-femme : des paysannes font les accouchements. Selon le maire, Decourbes, plus de cent cinquante nouveau-nés y sont morts en dix-huit ans faute de soins, et il en va de même à Riec et à Nizon. (Chiffre attribué au maire : à traiter sobrement.)"
+    },
+    "score": 5,
+    "info": "cambry-1799-i0146",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. III, p. 143-144",
+        "url": "https://archive.org/details/voyagedanslefini03camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "pont-aven-cultures-1795",
+    "place": "pont-aven",
+    "type": "anecdote",
+    "title": "Les pommes de terre arrivent",
+    "item": {
+      "title": "Les pommes de terre arrivent",
+      "text": "Autour de Pont-Aven, les habitants « commencent à s'accoutumer aux pommes de terre », note Cambry vers 1795. On y cultive chanvre et lin, plus des trois quarts des terres sont en friche, et les cidres, ceux de Riec surtout, sont excellents."
+    },
+    "score": 5,
+    "info": "cambry-1799-i0148",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. III, p. 144",
+        "url": "https://archive.org/details/voyagedanslefini03camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "pont-aven-palourdes",
+    "place": "pont-aven",
+    "type": "anecdote",
+    "title": "Palourdes et pêche aux flambeaux",
+    "item": {
+      "title": "Palourdes et pêche aux flambeaux",
+      "text": "Sur les grèves voisines, on ramasse selon Cambry des palourdes (« petits cœurs striés ») au point d'en prendre quarante tonneaux par mois. On pêche aussi la nuit, aux flambeaux, un petit poisson, sans doute le lançon, que la lumière attire dans les filets. (Identification du poisson incertaine dans l'OCR.)"
+    },
+    "score": 5,
+    "info": "cambry-1799-i0150",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. III, p. 145",
+        "url": "https://archive.org/details/voyagedanslefini03camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "pont-aven-menhirs",
+    "place": "pont-aven",
+    "type": "anecdote",
+    "title": "Deux menhirs vers le Hénan",
+    "item": {
+      "title": "Deux menhirs vers le Hénan",
+      "text": "Entre Pont-Aven et le Hénan, Marteville (1843) signale deux menhirs de 15 et 17 pieds, Joanne (1881) deux menhirs de 5 m et 5,50 m, à Kérangosquer et dans la lande de Kervéguilen. Fréminville (1835) y voit « une belle aiguille brute » et pense aux restes d'un alignement. (Noms de lieux mal lus dans l'OCR : à identifier.)"
+    },
+    "score": 4,
+    "info": "joanne-1881-i0009",
+    "sources": [
+      {
+        "label": "Adolphe Joanne, Géographie du département du Finistère, Paris, Hachette, 1881, art. « Pont-Aven »",
+        "url": "https://archive.org/details/gographiedufinis00joan"
+      },
+      {
+        "label": "Jean Ogée, Dictionnaire historique et géographique de la province de Bretagne, revu par A. Marteville et P. Varin, t. II, Rennes, Molliex, 1843, t. II (1843), art. « Pontaven »",
+        "url": "https://archive.org/details/bub_gb_HTHRAAAAMAAJ"
+      },
+      {
+        "label": "Chevalier de Fréminville, Antiquités de la Bretagne. Finistère, seconde partie (Cornouaille), Brest, 1835, p. 152",
+        "url": "https://archive.org/details/bub_gb_8k4bAAAAYAAJ"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "pont-aven-batteuse-kergoat",
+    "place": "pont-aven",
+    "type": "anecdote",
+    "title": "La batteuse de Kergoat",
+    "item": {
+      "title": "La batteuse de Kergoat",
+      "text": "À la ferme de Kergoat, près de Pont-Aven, Katharine Macquoid voit vers 1876 une batteuse à manège : six chevaux tournent par paires autour d'un garçon en blouse, pendant qu'une jeune fille pieds nus pousse la manivelle. Près de là, un menhir se dresse sur la route de Névez."
+    },
+    "score": 4,
+    "info": "macquoid-1877-i0017",
+    "sources": [
+      {
+        "label": "Katharine S. Macquoid, Through Brittany, Londres, Chatto & Windus, 1877, ch. XVII, p. 252",
+        "url": "https://archive.org/details/throughbrittany00macqgoog"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "pont-aven-oignons",
+    "place": "pont-aven",
+    "type": "anecdote",
+    "title": "Des oignons de sept pieds",
+    "item": {
+      "title": "Des oignons de sept pieds",
+      "text": "Autour de Pont-Aven, les oignons montés en graine atteignent près de sept pieds : la paysanne qui en cueille les têtes paraît naine entre les rangs, s'amuse Katharine Macquoid."
+    },
+    "score": 4,
+    "info": "macquoid-1877-i0031",
+    "sources": [
+      {
+        "label": "Katharine S. Macquoid, Through Brittany, Londres, Chatto & Windus, 1877, ch. XVII, p. 263",
+        "url": "https://archive.org/details/throughbrittany00macqgoog"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "pont-aven-avenues",
+    "place": "pont-aven",
+    "type": "anecdote",
+    "title": "Les avenues de hêtres",
+    "item": {
+      "title": "Les avenues de hêtres",
+      "text": "Des avenues de hêtres et de châtaigniers courent sur des milles autour de Pont-Aven. De l'une d'elles, Henry Blackburn voit la rivière serpenter vers la mer et les voiles blanches passer entre les arbres. Au bord des ruisseaux, des femmes lavent leur linge parmi les pierres."
+    },
+    "score": 4,
+    "info": "blackburn-1880-i0013",
+    "sources": [
+      {
+        "label": "Henry Blackburn, Breton Folk: an artistic tour in Brittany, Londres, Sampson Low, 1880, ch. IX, p. 132",
+        "url": "https://archive.org/details/cu31924028156440"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "pont-aven-route-rustephan",
+    "place": "pont-aven",
+    "type": "anecdote",
+    "title": "Par le bois vers Rustéphan",
+    "item": {
+      "title": "Par le bois vers Rustéphan",
+      "text": "Blackburn conseille en 1880 de quitter la route à Nizon, à deux milles de Pont-Aven, pour gagner par un bois les « restes pittoresques » du château de Rustéphan, qu'il date du XVe siècle."
+    },
+    "score": 4,
+    "info": "blackburn-1880-i0006",
+    "sources": [
+      {
+        "label": "Henry Blackburn, Breton Folk: an artistic tour in Brittany, Londres, Sampson Low, 1880, ch. IX, p. 128",
+        "url": "https://archive.org/details/cu31924028156440"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "pont-aven-landes-ajoncs",
+    "place": "pont-aven",
+    "type": "anecdote",
+    "title": "Des ajoncs de six pieds",
+    "item": {
+      "title": "Des ajoncs de six pieds",
+      "text": "Entre Concarneau et Pont-Aven, la route traverse vers 1868 des milles de landes couvertes d'ajoncs de cinq à six pieds, « une masse solide et impénétrable », d'où surgissent des blocs de granit, écrit Mrs Palliser."
+    },
+    "score": 4,
+    "info": "palliser-1869-i0011",
+    "sources": [
+      {
+        "label": "Mrs Bury Palliser, Brittany & its byways, Londres, John Murray, 1869, p. 149",
+        "url": "https://archive.org/details/brittanyitsbywa01pallgoog"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "pont-aven-port-a-sec",
+    "place": "pont-aven",
+    "type": "anecdote",
+    "title": "Un port à sec à marée basse",
+    "item": {
+      "title": "Un port à sec à marée basse",
+      "text": "Le port de Pont-Aven a vingt pieds de profondeur à marée haute, note Cambry. À basse mer, son lit est à sec et il n'y coule que l'eau douce de la rivière."
+    },
+    "score": 4,
+    "info": "cambry-1799-i0155",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. III, p. 149",
+        "url": "https://archive.org/details/voyagedanslefini03camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "pont-aven-douanes",
+    "place": "pont-aven",
+    "type": "anecdote",
+    "title": "Pierre, bois et cidre",
+    "item": {
+      "title": "Pierre, bois et cidre",
+      "text": "Selon l'état des douanes cité par Marteville (1843), le port de Pont-Aven expédie vers 1840 environ 700 tonneaux de marchandises, surtout de la pierre, du bois et du cidre, vers Lorient, Belle-Île et Quimper, et n'en reçoit qu'une cinquantaine. (Année mal lue dans l'OCR.)"
+    },
+    "score": 3,
+    "info": "marteville-1843-i0025",
+    "sources": [
+      {
+        "label": "Jean Ogée, Dictionnaire historique et géographique de la province de Bretagne, revu par A. Marteville et P. Varin, t. II, Rennes, Molliex, 1843, t. II (1843), art. « Pontaven »",
+        "url": "https://archive.org/details/bub_gb_HTHRAAAAMAAJ"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-tombe-montfort",
+    "place": "quimperle",
+    "type": "note",
+    "title": "À vérifier : première sépulture de Jean de Montfort",
+    "text": "La fiche (anecdote « Un duc dans l'absidiole ») place les restes du comte Jean de Montfort, mort en 1345, sous une dalle de l'absidiole sud de Sainte-Croix, après une première inhumation à l'Abbaye Blanche (Dominicains). Cambry (1799, t. III, p. 82) le dit enterré sous le grand autel des Jacobins, avec une épitaphe latine encore lisible peu avant au-dessus de la chapelle Saint-Hyacinthe. Marteville (1843) constate qu'il ne reste plus aucune trace de la tombe au couvent de la Retraite et qu'on ne sait même pas si les restes ont été déplacés. Pas forcément une contradiction (transfert après la Révolution ?), mais à vérifier auprès du service Pays d'art et d'histoire ou de l'Inventaire : date et circonstances du transfert à Sainte-Croix.",
+    "info": "cambry-1799-i0115",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. III, p. 82",
+        "url": "https://archive.org/details/voyagedanslefini03camb"
+      },
+      {
+        "label": "Jean Ogée, Dictionnaire historique et géographique de la province de Bretagne, revu par A. Marteville et P. Varin, t. II, Rennes, Molliex, 1843, t. II (1843), art. « Quimperlé »",
+        "url": "https://archive.org/details/bub_gb_HTHRAAAAMAAJ"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-pardon-oiseaux-date",
+    "place": "quimperle",
+    "type": "note",
+    "title": "À vérifier : date du pardon des oiseaux de Toulfoën",
+    "text": "L'anecdote « La fête des 100 000 » dit que le pardon se tenait « chaque automne ». Marteville (1843) le place le dimanche de la Pentecôte, et Macquoid (1877) le lundi de Pentecôte (messe à Lothéa une fois par an). La date a pu changer au XXe siècle. Le témoignage de 1843 a été ajouté à l'anecdote sans date ; vérifier la date du XXe siècle (et celle du dernier pardon, 1991) avant d'en dire plus.",
+    "info": "marteville-1843-i0016",
+    "sources": [
+      {
+        "label": "Jean Ogée, Dictionnaire historique et géographique de la province de Bretagne, revu par A. Marteville et P. Varin, t. II, Rennes, Molliex, 1843, t. II (1843), art. « Quimperlé »",
+        "url": "https://archive.org/details/bub_gb_HTHRAAAAMAAJ"
+      },
+      {
+        "label": "Katharine S. Macquoid, Through Brittany, Londres, Chatto & Windus, 1877, ch. XV, p. 232",
+        "url": "https://archive.org/details/throughbrittany00macqgoog"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-crampons-martyre",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "Les crampons du martyre",
+    "item": {
+      "title": "Les crampons du martyre",
+      "text": "Vers 1830, on montrait dans la crypte de Sainte-Croix des crampons de fer scellés à un pilier, qui auraient servi à attacher saint Gurloës pendant son martyre. Le chevalier de Fréminville rappelle que rien, dans sa vie écrite par un moine de l'abbaye mort en 1127, ne parle d'un martyre. Ces crampons sont ceux du rite des cheveux arrachés (anecdote « La mèche de cheveux arrachée »)."
+    },
+    "score": 6,
+    "info": "frem-1835-i0050",
+    "sources": [
+      {
+        "label": "Chevalier de Fréminville, Antiquités de la Bretagne. Finistère, seconde partie (Cornouaille), Brest, 1835, p. 166",
+        "url": "https://archive.org/details/bub_gb_8k4bAAAAYAAJ"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-noces-1878",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "Un jour de noces",
+    "item": {
+      "title": "Un jour de noces",
+      "text": "Blackburn raconte un jour de noces à Quimperlé, en 1878, juste après la moisson : deux ou trois mariages le même jour, les mariées venues à pied en costume, les garçons fiers de leurs chapeaux parisiens. Après la mairie et la messe à Saint-Michel, les couples paradent de porte en porte et dansent tard dans la nuit au son du biniou et de la bombarde."
+    },
+    "score": 6,
+    "info": "blackburn-1880-i0018",
+    "sources": [
+      {
+        "label": "Henry Blackburn, Breton Folk: an artistic tour in Brittany, Londres, Sampson Low, 1880, ch. IX, p. 142",
+        "url": "https://archive.org/details/cu31924028156440"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-augustine",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "Augustine, du Lion d'Or",
+    "item": {
+      "title": "Augustine, du Lion d'Or",
+      "text": "À l'hôtel du Lion d'Or, Blackburn est servi vers 1879 par Augustine, dix-neuf ans : elle fait le travail de trois garçons parisiens, monte seule des malles que deux hommes porteraient, dort dans un coffre à la cuisine et tue les volailles à l'aube. Il en fait le portrait de ces femmes bretonnes qui « bâtissent de petites fortunes » pendant que les hommes fument. (Personne réelle, prénom seulement.)"
+    },
+    "score": 6,
+    "info": "blackburn-1880-i0017",
+    "sources": [
+      {
+        "label": "Henry Blackburn, Breton Folk: an artistic tour in Brittany, Londres, Sampson Low, 1880, ch. IX, p. 140-141",
+        "url": "https://archive.org/details/cu31924028156440"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-marche-mardi",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "Le marché aux cochons",
+    "item": {
+      "title": "Le marché aux cochons",
+      "text": "Au marché du mardi, vers 1876, Katharine Macquoid voit des paysans aux longs cheveux et en bragou-braz, la culotte bouffante bretonne. Au marché aux cochons, on tire les porcs des charrettes par la queue, et une vieille femme exhorte en breton ses deux cochons à se tenir tranquilles. Sur les étals brillent des rubans de gaze rayés d'or et d'argent, portés sous la coiffe les jours de fête."
+    },
+    "score": 6,
+    "info": "macquoid-1877-i0005",
+    "sources": [
+      {
+        "label": "Katharine S. Macquoid, Through Brittany, Londres, Chatto & Windus, 1877, ch. XV, p. 228-229",
+        "url": "https://archive.org/details/throughbrittany00macqgoog"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-impot-fenetres",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "Une seule fenêtre",
+    "item": {
+      "title": "Une seule fenêtre",
+      "text": "Dans une chaumière près de Quimperlé, Katharine Macquoid note vers 1876 que les pauvres n'ont souvent qu'une fenêtre et font entrer la lumière par la porte, pour payer moins d'impôt sur les portes et fenêtres. Les lits clos sont ajourés d'étoiles garnies de papier argenté et rouge."
+    },
+    "score": 6,
+    "info": "macquoid-1877-i0008",
+    "sources": [
+      {
+        "label": "Katharine S. Macquoid, Through Brittany, Londres, Chatto & Windus, 1877, ch. XV, p. 232",
+        "url": "https://archive.org/details/throughbrittany00macqgoog"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-50-livres-cheval",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "Cinquante livres et un cheval",
+    "item": {
+      "title": "Cinquante livres et un cheval",
+      "text": "Ogée raconte qu'en 1090 l'argent était si rare en Bretagne que le duc, en guerre contre Geoffroi le Bâtard, comte de Rennes, dut vendre une de ses terres aux moines de Quimperlé pour 50 livres et un cheval."
+    },
+    "score": 6,
+    "info": "marteville-1843-i0005",
+    "sources": [
+      {
+        "label": "Jean Ogée, Dictionnaire historique et géographique de la province de Bretagne, revu par A. Marteville et P. Varin, t. II, Rennes, Molliex, 1843, t. II (1843), art. « Quimperlé »",
+        "url": "https://archive.org/details/bub_gb_HTHRAAAAMAAJ"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-livre-rachete",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "Le livre racheté",
+    "item": {
+      "title": "Le livre racheté",
+      "text": "Lors du sac de la ville en 1373, les soldats emportent un livre de l'abbaye contenant le martyrologe et la règle de saint Benoît. Selon Marteville, il fut racheté plus tard par l'entremise du prieur de Landugen, et une inscription latine dans le manuscrit rappelait ce retour."
+    },
+    "score": 6,
+    "info": "marteville-1843-i0009",
+    "sources": [
+      {
+        "label": "Jean Ogée, Dictionnaire historique et géographique de la province de Bretagne, revu par A. Marteville et P. Varin, t. II, Rennes, Molliex, 1843, t. II (1843), art. « Quimperlé »",
+        "url": "https://archive.org/details/bub_gb_HTHRAAAAMAAJ"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-diligence",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "La diligence au galop",
+    "item": {
+      "title": "La diligence au galop",
+      "text": "En août 1858, le révérend John Jephson prend de nuit la diligence de Quimper à Quimperlé. Elle dévale chaque côte au grand galop et tangue d'un bord à l'autre de la route : il est sûr de verser, avant de comprendre que « c'est l'habitude ici ». Il arrive le dimanche 29 août, à deux heures du matin."
+    },
+    "score": 6,
+    "info": "jephson-1859-i0001",
+    "sources": [
+      {
+        "label": "Rev. John Mounteney Jephson, A Narrative of a Walking Tour in Brittany, Londres, Lovell Reeve, 1859, ch. X, p. 172-173",
+        "url": "https://archive.org/details/narrativeofwalki00jeph"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-rue-sous-l-eglise",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "Une rue sous les arcs-boutants",
+    "item": {
+      "title": "Une rue sous les arcs-boutants",
+      "text": "En 1858, Jephson remarque à Notre-Dame (Saint-Michel) un chœur et des voûtes « extrêmement élégants », un porche nord richement sculpté, et, à chaque angle du pignon est, des arcs-boutants sous lesquels passe la rue. L'église est alors « dans un état de délabrement lamentable ». (Le passage sous les arcs-boutants se voit toujours : critère sur place.)"
+    },
+    "score": 6,
+    "info": "jephson-1859-i0004",
+    "sources": [
+      {
+        "label": "Rev. John Mounteney Jephson, A Narrative of a Walking Tour in Brittany, Londres, Lovell Reeve, 1859, ch. X, p. 174",
+        "url": "https://archive.org/details/narrativeofwalki00jeph"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-flaubert",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "Le tapage des couleurs",
+    "item": {
+      "title": "Le tapage des couleurs",
+      "text": "De son voyage de 1847, Gustave Flaubert garde en mémoire « les fantaisies de Quimperlé, le luxe de ses herbes, le tapage de ses couleurs ». (Le récit détaillé de la ville est dans les chapitres de Maxime Du Camp.)"
+    },
+    "score": 6,
+    "info": "flaubert-1847-i0016",
+    "sources": [
+      {
+        "label": "Gustave Flaubert, Par les champs et par les grèves (voyage de 1847), Paris, Charpentier, 1886, p. 140 (éd. Charpentier 1886)",
+        "url": "https://fr.wikisource.org/wiki/Par_les_champs_et_par_les_gr%C3%A8ves/Bretagne"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-saone-rhone",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "La Saône et le Rhône",
+    "item": {
+      "title": "La Saône et le Rhône",
+      "text": "Cambry compare les deux rivières de Quimperlé à la Saône et au Rhône : l'Ellé « court avec lenteur au milieu des prairies sur un lit de sable d'argent », l'Isole « se précipite au milieu des rochers ». Il dit avoir descendu vingt fois l'Ellé jusqu'à la mer."
+    },
+    "score": 6,
+    "info": "cambry-1799-i0112",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. III, p. 77-78",
+        "url": "https://archive.org/details/voyagedanslefini03camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-voila-meunier",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "« Voilà Meunier ! »",
+    "item": {
+      "title": "« Voilà Meunier ! »",
+      "text": "En juillet 1795, raconte Cambry, Quimperlé est déserte et sans défense quand on annonce les chouans à trois quarts de lieue. Arrive alors le général Meunier, avec douze cents hommes venus de Quiberon : « Voilà Meunier ! » fut le cri général."
+    },
+    "score": 6,
+    "info": "cambry-1799-i0120",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. III, p. 86-87",
+        "url": "https://archive.org/details/voyagedanslefini03camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-mur-jusqu-a-nantes",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "Un mur jusqu'à Nantes ?",
+    "item": {
+      "title": "Un mur jusqu'à Nantes ?",
+      "text": "Le garde de la forêt de Carnoët a suivi pour Cambry les vestiges d'un mur couvert de terre et d'arbres, de quatre pieds d'épaisseur et quinze de haut, autour d'un parc de plus de deux lieues de tour. On assurait qu'il courait jusqu'à Nantes. Dans les fouilles du château, il n'avait trouvé que de grands carreaux vernissés et des barres de fer gainées de cuivre. (Le « mur jusqu'à Nantes » relève de la rumeur ; le parc ducal est attesté.)"
+    },
+    "score": 6,
+    "info": "cambry-1799-i0133",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. III, p. 114",
+        "url": "https://archive.org/details/voyagedanslefini03camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-tombeau-lesperver",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "Les ouvertures du tombeau",
+    "item": {
+      "title": "Les ouvertures du tombeau",
+      "text": "Sur le tombeau de l'abbé Henri de Lesperver, dans la crypte, une ouverture ronde près de la tête recevait autrefois les offrandes des fidèles, et une autre traverse tout le monument, note Marteville en 1843. (Critère sur place.)"
+    },
+    "score": 5,
+    "info": "marteville-1843-i0003",
+    "sources": [
+      {
+        "label": "Jean Ogée, Dictionnaire historique et géographique de la province de Bretagne, revu par A. Marteville et P. Varin, t. II, Rennes, Molliex, 1843, t. II (1843), art. « Quimperlé »",
+        "url": "https://archive.org/details/bub_gb_HTHRAAAAMAAJ"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-no-good-inn",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "« No good inn »",
+    "item": {
+      "title": "« No good inn »",
+      "text": "Le vieux guide anglais Murray avait fait fuir bien des voyageurs de Quimperlé avec sa sèche mention « No good inn » (pas de bonne auberge). Blackburn, vers 1879, la trouve au contraire « une étape des plus agréables »."
+    },
+    "score": 5,
+    "info": "blackburn-1880-i0014",
+    "sources": [
+      {
+        "label": "Henry Blackburn, Breton Folk: an artistic tour in Brittany, Londres, Sampson Low, 1880, ch. IX, p. 135-136",
+        "url": "https://archive.org/details/cu31924028156440"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-herbe-paves",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "L'herbe entre les pavés",
+    "item": {
+      "title": "L'herbe entre les pavés",
+      "text": "Vers 1879, Quimperlé compte selon Blackburn environ 6 500 habitants : une vieille ville endormie où, malgré le chemin de fer, « l'herbe pousse entre les pavés ». Le grand bâtiment gris de la place, devenu mairie, était un couvent de bénédictines."
+    },
+    "score": 5,
+    "info": "blackburn-1880-i0015",
+    "sources": [
+      {
+        "label": "Henry Blackburn, Breton Folk: an artistic tour in Brittany, Londres, Sampson Low, 1880, ch. IX, p. 136-137",
+        "url": "https://archive.org/details/cu31924028156440"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-lion-d-or",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "Le Lion d'Or, maison des abbés",
+    "item": {
+      "title": "Le Lion d'Or, maison des abbés",
+      "text": "En 1843, l'ancienne abbaye abrite la sous-préfecture, la mairie, le tribunal, la gendarmerie et l'école, et la maison de l'abbé est devenue l'auberge du Lion d'Or (Marteville). Macquoid y voit encore de beaux jardins descendant à la rivière ; Jephson, en 1858, la trouve « bien déchue ». (Critère sur place : bâtiments toujours occupés par des services publics.)"
+    },
+    "score": 5,
+    "info": "marteville-1843-i0011",
+    "sources": [
+      {
+        "label": "Jean Ogée, Dictionnaire historique et géographique de la province de Bretagne, revu par A. Marteville et P. Varin, t. II, Rennes, Molliex, 1843, t. II (1843), art. « Quimperlé »",
+        "url": "https://archive.org/details/bub_gb_HTHRAAAAMAAJ"
+      },
+      {
+        "label": "Katharine S. Macquoid, Through Brittany, Londres, Chatto & Windus, 1877, ch. XV, p. 227",
+        "url": "https://archive.org/details/throughbrittany00macqgoog"
+      },
+      {
+        "label": "Rev. John Mounteney Jephson, A Narrative of a Walking Tour in Brittany, Londres, Lovell Reeve, 1859, ch. X, p. 173",
+        "url": "https://archive.org/details/narrativeofwalki00jeph"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-gare-clocher",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "Au niveau du clocher",
+    "item": {
+      "title": "Au niveau du clocher",
+      "text": "Arrivant en train vers 1876, Katharine Macquoid découvre que la gare est plus haute que la ville haute : on y est « au niveau du sommet de l'église » Saint-Michel. Des murailles, il ne reste qu'une tour, au bout de la rue du Château. (Tour à vérifier sur place.)"
+    },
+    "score": 5,
+    "info": "macquoid-1877-i0001",
+    "sources": [
+      {
+        "label": "Katharine S. Macquoid, Through Brittany, Londres, Chatto & Windus, 1877, ch. XV, p. 226",
+        "url": "https://archive.org/details/throughbrittany00macqgoog"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-menagerie",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "L'ours du marché",
+    "item": {
+      "title": "L'ours du marché",
+      "text": "Sur le marché, vers 1876, Macquoid tombe sur une ménagerie ambulante : un porc-épic en cage, quatre singes costumés et un grand ours enchaîné, qui salue le public avant de danser avec un bâton."
+    },
+    "score": 5,
+    "info": "macquoid-1877-i0006",
+    "sources": [
+      {
+        "label": "Katharine S. Macquoid, Through Brittany, Londres, Chatto & Windus, 1877, ch. XV, p. 230",
+        "url": "https://archive.org/details/throughbrittany00macqgoog"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-roche-du-diable",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "La Roche du Diable",
+    "item": {
+      "title": "La Roche du Diable",
+      "text": "Au nord de Quimperlé, Macquoid gagne vers 1876 le défilé de la Roche du Diable : des amas de rochers couverts de pins, une rivière brune qui écume entre des à-pics. On y chassait encore l'hiver, dit-on, le loup et le sanglier. (Locunolé : piste pour une fiche voisine.)"
+    },
+    "score": 5,
+    "info": "macquoid-1877-i0007",
+    "sources": [
+      {
+        "label": "Katharine S. Macquoid, Through Brittany, Londres, Chatto & Windus, 1877, ch. XV, p. 230-231",
+        "url": "https://archive.org/details/throughbrittany00macqgoog"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-eglise-place-au-soleil",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "L'église disparue de la place au Soleil",
+    "item": {
+      "title": "L'église disparue de la place au Soleil",
+      "text": "Près de Saint-Michel se dressaient encore à la fin du XVIIIe siècle les ruines d'une très vieille église aux arcades « hardies », avec une tourelle octogone. Cambry regrette qu'on vienne de les détruire ; Marteville date leur destruction de 1792."
+    },
+    "score": 5,
+    "info": "cambry-1799-i0131",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. III, p. 111",
+        "url": "https://archive.org/details/voyagedanslefini03camb"
+      },
+      {
+        "label": "Jean Ogée, Dictionnaire historique et géographique de la province de Bretagne, revu par A. Marteville et P. Varin, t. II, Rennes, Molliex, 1843, t. II (1843), art. « Quimperlé »",
+        "url": "https://archive.org/details/bub_gb_HTHRAAAAMAAJ"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-scierie-papeterie",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "Douelles et papier",
+    "item": {
+      "title": "Douelles et papier",
+      "text": "En 1843, la scierie du Combout produit jusqu'à 1 600 douelles de barils à sardines par jour, et la papeterie du Beaubois 400 kg de papier, avec une machine à vapeur de secours quand l'eau manque (Marteville)."
+    },
+    "score": 5,
+    "info": "marteville-1843-i0019",
+    "sources": [
+      {
+        "label": "Jean Ogée, Dictionnaire historique et géographique de la province de Bretagne, revu par A. Marteville et P. Varin, t. II, Rennes, Molliex, 1843, t. II (1843), art. « Quimperlé »",
+        "url": "https://archive.org/details/bub_gb_HTHRAAAAMAAJ"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-tannerie-suisse",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "Un tanneur de Saint-Gall",
+    "item": {
+      "title": "Un tanneur de Saint-Gall",
+      "text": "Un Suisse de Saint-Gall, Jean-Jacques Ulric Englier (ou Engler), fonde à Quimperlé une grande tannerie sur la pente de la ville haute ; pendant l'an III, elle fournit les troupes en cuir. (Date : 1783 selon Cambry, 1763 selon Ogée, lecture de l'OCR incertaine.)"
+    },
+    "score": 5,
+    "info": "cambry-1799-i0117",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. III, p. 83",
+        "url": "https://archive.org/details/voyagedanslefini03camb"
+      },
+      {
+        "label": "Jean Ogée, Dictionnaire historique et géographique de la province de Bretagne, revu par A. Marteville et P. Varin, t. II, Rennes, Molliex, 1843, t. II (1843), art. « Quimperlé »",
+        "url": "https://archive.org/details/bub_gb_HTHRAAAAMAAJ"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-colombier-truites",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "Deux truites d'un coup",
+    "item": {
+      "title": "Deux truites d'un coup",
+      "text": "Au bord de l'Ellé, sous Sainte-Croix, le photographe de Jephson prend en 1858 un vieux colombier de l'abbaye. Un pêcheur, sur un rocher sous le pont, prend d'un seul coup deux belles truites sur deux hameçons d'une même ligne."
+    },
+    "score": 5,
+    "info": "jephson-1859-i0007",
+    "sources": [
+      {
+        "label": "Rev. John Mounteney Jephson, A Narrative of a Walking Tour in Brittany, Londres, Lovell Reeve, 1859, ch. X, p. 175 (note)",
+        "url": "https://archive.org/details/narrativeofwalki00jeph"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-saint-colomban",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "La fenêtre de Saint-Colomban",
+    "item": {
+      "title": "La fenêtre de Saint-Colomban",
+      "text": "Vers 1868, Mrs Palliser voit encore à l'église Saint-Colomban, au-dessus de la porte en plein cintre, une belle fenêtre flamboyante entre deux niches à dais. Sur la place Saint-Michel se tient le marché aux bestiaux."
+    },
+    "score": 5,
+    "info": "palliser-1869-i0019",
+    "sources": [
+      {
+        "label": "Mrs Bury Palliser, Brittany & its byways, Londres, John Murray, 1869, p. 153-154",
+        "url": "https://archive.org/details/brittanyitsbywa01pallgoog"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-temple-romain",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "Comme un temple romain",
+    "item": {
+      "title": "Comme un temple romain",
+      "text": "Fréminville compare vers 1830 Sainte-Croix aux temples romains du Bas-Empire : plan circulaire, chœur très surélevé auquel on accède par plusieurs marches, fenêtres longues et étroites percées très haut."
+    },
+    "score": 5,
+    "info": "frem-1835-i0049",
+    "sources": [
+      {
+        "label": "Chevalier de Fréminville, Antiquités de la Bretagne. Finistère, seconde partie (Cornouaille), Brest, 1835, p. 165-166",
+        "url": "https://archive.org/details/bub_gb_8k4bAAAAYAAJ"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-saint-alouarn",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "Le dernier abbé régulier",
+    "item": {
+      "title": "Le dernier abbé régulier",
+      "text": "Le dernier abbé régulier de Sainte-Croix, Daniel de Saint-Alouarn, appartenait à une famille qui donna des officiers de marine, dont l'un, rappelle Fréminville, se distingua dans les terres australes (Louis de Saint-Aloüarn, compagnon de Kerguelen en 1772)."
+    },
+    "score": 5,
+    "info": "frem-1835-i0055",
+    "sources": [
+      {
+        "label": "Chevalier de Fréminville, Antiquités de la Bretagne. Finistère, seconde partie (Cornouaille), Brest, 1835, p. 170-171",
+        "url": "https://archive.org/details/bub_gb_8k4bAAAAYAAJ"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-grains-sabots",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "Grains et sabots",
+    "item": {
+      "title": "Grains et sabots",
+      "text": "Avant la Révolution, le commerce des grains est le principal commerce de Quimperlé, selon Cambry. On exploite aussi les forêts de Carnoët, Coat-Loc'h et Cascadec, où l'on fabrique « une grande quantité de sabots »."
+    },
+    "score": 5,
+    "info": "cambry-1799-i0118",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. III, p. 84",
+        "url": "https://archive.org/details/voyagedanslefini03camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-ville-haute-riante",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "Cerisiers et pommiers fleuris",
+    "item": {
+      "title": "Cerisiers et pommiers fleuris",
+      "text": "La ville haute est pour Cambry « de l'aspect le plus riant » : églises, couvents des Ursulines et des Capucins, vergers, « cerisiers et pommiers fleuris », longs peupliers. En ville basse, la rue du Château a été rebaptisée rue de l'Égalité."
+    },
+    "score": 5,
+    "info": "cambry-1799-i0123",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. III, p. 94",
+        "url": "https://archive.org/details/voyagedanslefini03camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-soldat-loge",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "Le lit cédé au soldat",
+    "item": {
+      "title": "Le lit cédé au soldat",
+      "text": "Selon Cambry, aucune commune du Finistère, Landerneau exceptée, n'est plus traversée par les troupes que Quimperlé, et nulle part le soldat n'est mieux reçu : l'habitant « très communément découche pour lui céder son lit »."
+    },
+    "score": 5,
+    "info": "cambry-1799-i0125",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. III, p. 106",
+        "url": "https://archive.org/details/voyagedanslefini03camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-district-boise",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "Le district le plus boisé",
+    "item": {
+      "title": "Le district le plus boisé",
+      "text": "Le district de Quimperlé est, selon Cambry, « sans comparaison le plus boisé » du Finistère, avec les forêts de Carnoët, Coat-Loc'h, Quimerc'h et Cascadec. Clohars, Moëlan, Riec et Névez y donnent des cidres « excellents »."
+    },
+    "score": 5,
+    "info": "cambry-1799-i0134",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. III, p. 115",
+        "url": "https://archive.org/details/voyagedanslefini03camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-urlou-rhumatismes",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "Contre les rhumatismes",
+    "item": {
+      "title": "Contre les rhumatismes",
+      "text": "En 1858, selon Jephson, le tombeau de saint Gurloës (« St. Gurlot ») était réputé pour l'efficacité de ses prières contre les rhumatismes. (Recoupe Macquoid : la goutte, « mal de saint Urlou ».)"
+    },
+    "score": 4,
+    "info": "jephson-1859-i0006",
+    "sources": [
+      {
+        "label": "Rev. John Mounteney Jephson, A Narrative of a Walking Tour in Brittany, Londres, Lovell Reeve, 1859, ch. X, p. 175",
+        "url": "https://archive.org/details/narrativeofwalki00jeph"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-crypte-mesures",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "La crypte mesurée en 1843",
+    "item": {
+      "title": "La crypte mesurée en 1843",
+      "text": "Marteville décrit en 1843 la crypte : environ 23 m sur 11 m et 3 m de haut, six colonnes sur deux rangs, et deux gisants attribués à saint Gurthiern et saint Gurloës. Il remarque que les armoiries ne collent pas : l'un est celui de l'abbé Henri de Lesperver. (Mesures lues sur un OCR très abîmé.)"
+    },
+    "score": 4,
+    "info": "marteville-1843-i0002",
+    "sources": [
+      {
+        "label": "Jean Ogée, Dictionnaire historique et géographique de la province de Bretagne, revu par A. Marteville et P. Varin, t. II, Rennes, Molliex, 1843, t. II (1843), art. « Quimperlé »",
+        "url": "https://archive.org/details/bub_gb_HTHRAAAAMAAJ"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-place-revolution",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "La place de la Révolution",
+    "item": {
+      "title": "La place de la Révolution",
+      "text": "En ville basse, Blackburn remarque vers 1879 de vieilles rues aux pignons de bois et une place délabrée appelée « place de la Révolution », « où il semble qu'il reste peu de chose à détruire ». Près de la rivière, des femmes vendent sardines et fruits."
+    },
+    "score": 4,
+    "info": "blackburn-1880-i0016",
+    "sources": [
+      {
+        "label": "Henry Blackburn, Breton Folk: an artistic tour in Brittany, Londres, Sampson Low, 1880, ch. IX, p. 138",
+        "url": "https://archive.org/details/cu31924028156440"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-rosgrand",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "Le jubé de Rosgrand",
+    "item": {
+      "title": "Le jubé de Rosgrand",
+      "text": "Au nord de Quimperlé, au bord de l'Ellé, la chapelle de Rosgrand garde un beau jubé Renaissance, note Macquoid."
+    },
+    "score": 4,
+    "info": "macquoid-1877-i0012",
+    "sources": [
+      {
+        "label": "Katharine S. Macquoid, Through Brittany, Londres, Chatto & Windus, 1877, ch. XV, p. 232",
+        "url": "https://archive.org/details/throughbrittany00macqgoog"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-saint-david",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "Le sépulcre de Saint-David",
+    "item": {
+      "title": "Le sépulcre de Saint-David",
+      "text": "Joanne signale en 1881 dans la chapelle Saint-David (XVe-XVIe s.) un saint-sépulcre qu'il date du XIIIe siècle, et une maison en bois sculpté du XVe siècle. (Lien avec le sépulcre de l'Abbaye Blanche à vérifier.)"
+    },
+    "score": 4,
+    "info": "joanne-1881-i0014",
+    "sources": [
+      {
+        "label": "Adolphe Joanne, Géographie du département du Finistère, Paris, Hachette, 1881, art. « Quimperlé »",
+        "url": "https://archive.org/details/gographiedufinis00joan"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-crypte-1868",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "Par le jardin du couvent",
+    "item": {
+      "title": "Par le jardin du couvent",
+      "text": "En 1868, Sainte-Croix est en reconstruction. Pour atteindre la crypte, Mrs Palliser doit passer par le jardin du couvent, les autres entrées étant bloquées par les ouvriers et les matériaux."
+    },
+    "score": 4,
+    "info": "palliser-1869-i0016",
+    "sources": [
+      {
+        "label": "Mrs Bury Palliser, Brittany & its byways, Londres, John Murray, 1869, p. 152",
+        "url": "https://archive.org/details/brittanyitsbywa01pallgoog"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-lothea-templiers",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "Lothéa et les Templiers",
+    "item": {
+      "title": "Lothéa et les Templiers",
+      "text": "À la lisière de la forêt de Carnoët, Marteville signale la chapelle de Lothéa, dont un côté n'a pas de fenêtres comme dans les chapelles des Templiers. Il ajoute aussitôt qu'aucun souvenir ne confirme ce lien."
+    },
+    "score": 3,
+    "info": "marteville-1843-i0017",
+    "sources": [
+      {
+        "label": "Jean Ogée, Dictionnaire historique et géographique de la province de Bretagne, revu par A. Marteville et P. Varin, t. II, Rennes, Molliex, 1843, t. II (1843), art. « Quimperlé »",
+        "url": "https://archive.org/details/bub_gb_HTHRAAAAMAAJ"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-terre-conservatrice",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "La terre qui conserve les corps",
+    "item": {
+      "title": "La terre qui conserve les corps",
+      "text": "Ogée affirmait que dans un cimetière de Quimperlé, des veines de terre avaient la propriété de préserver les corps de la corruption."
+    },
+    "score": 3,
+    "info": "marteville-1843-i0018",
+    "sources": [
+      {
+        "label": "Jean Ogée, Dictionnaire historique et géographique de la province de Bretagne, revu par A. Marteville et P. Varin, t. II, Rennes, Molliex, 1843, t. II (1843), art. « Quimperlé »",
+        "url": "https://archive.org/details/bub_gb_HTHRAAAAMAAJ"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-saumon-paris",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "Connu jusqu'à Paris",
+    "item": {
+      "title": "Connu jusqu'à Paris",
+      "text": "Le saumon et la truite de Quimperlé sont, selon Mrs Palliser, « renommés dans toute la Bretagne, et même à Paris »."
+    },
+    "score": 3,
+    "info": "palliser-1869-i0015",
+    "sources": [
+      {
+        "label": "Mrs Bury Palliser, Brittany & its byways, Londres, John Murray, 1869, p. 151",
+        "url": "https://archive.org/details/brittanyitsbywa01pallgoog"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-dominicains",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "Le deuxième couvent dominicain",
+    "item": {
+      "title": "Le deuxième couvent dominicain",
+      "text": "Selon Cambry, la duchesse Blanche fit venir les Dominicains à Quimperlé : le deuxième couvent de cet ordre en Bretagne, après Dinan. (À vérifier.)"
+    },
+    "score": 3,
+    "info": "cambry-1799-i0114",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. III, p. 81-82",
+        "url": "https://archive.org/details/voyagedanslefini03camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-inspecteur-patriote",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "Un excellent patriote",
+    "item": {
+      "title": "Un excellent patriote",
+      "text": "Cambry, président du district, raconte la visite d'un inspecteur des fourrages qui assure gravement le conseil qu'il est « un excellent patriote » bien qu'il n'ait pas juré de toute la séance. Cambry s'en sert pour moquer le langage grossier de l'époque."
+    },
+    "score": 3,
+    "info": "cambry-1799-i0122",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. III, p. 92-93",
+        "url": "https://archive.org/details/voyagedanslefini03camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-lavoirs",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "Un lavoir par maison",
+    "item": {
+      "title": "Un lavoir par maison",
+      "text": "Depuis peu, signale Cambry vers 1795, on enterre les morts hors de la ville de Quimperlé ; chaque maison a son lavoir."
+    },
+    "score": 3,
+    "info": "cambry-1799-i0127",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. III, p. 107",
+        "url": "https://archive.org/details/voyagedanslefini03camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-charlemagne",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "Un camp sur l'Ellé",
+    "item": {
+      "title": "Un camp sur l'Ellé",
+      "text": "Cambry rapporte qu'en 808 (818 dans son texte principal), l'empereur, en guerre contre les Bretons, campa sur les bords de l'Ellé, où l'abbé de Landévennec vint le saluer. (Sans doute Louis le Pieux en 818 : à vérifier.)"
+    },
+    "score": 3,
+    "info": "cambry-1799-i0159",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. III, p. 213",
+        "url": "https://archive.org/details/voyagedanslefini03camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "quimperle-faiences",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "Pipes et faïences de Quimperlé",
+    "item": {
+      "title": "Pipes et faïences de Quimperlé",
+      "text": "En 1794, selon Cambry, le district de Carhaix n'a aucun potier : la poterie vient de Guingamp, « les pipes et les faïences de Quimperlé »."
+    },
+    "score": 3,
+    "info": "cambry-1799-i0161",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. I, p. 229",
+        "url": "https://archive.org/details/voyagedanslefini03camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "pointe-de-pen-hir-hauteur-joanne",
+    "place": "pointe-de-pen-hir",
+    "type": "note",
+    "title": "À vérifier : hauteur de la falaise et nom breton des Tas de Pois",
+    "text": "Le guide Joanne (1908, route 33, p. 441) donne à la falaise de Pen-Hir « 59 m à pic » ; la fiche dit environ 70 mètres (chiffre repris de sources récentes : dénivelé total ou altitude du plateau ?). Joanne écrit aussi le nom breton des Tas de Pois « ar Berniou Pez », la fiche « Ar Bernioù Piz ». Deux versions à faire trancher (Parc naturel régional d'Armorique, mairie de Camaret, Office public de la langue bretonne). Rien n'a été changé sur la fiche.",
+    "info": "joanne-1908-i0010",
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "alignements-lagatjar-six-cents-ogee",
+    "place": "alignements-lagatjar",
+    "type": "note",
+    "title": "À vérifier : les « six cents menhirs » attribués à Ogée",
+    "text": "La légende « Les six cents menhirs de Camaret » dit que « le géographe Ogée les aurait comptés en 1776 dans son dictionnaire de Bretagne ». Vérification faite dans l'édition originale (Ogée, Dictionnaire historique et géographique de la province de Bretagne, Nantes, 1778, t. I, art. « Camaret ») : l'article ne parle d'aucun menhir ni d'aucune pierre, et nulle part de six cents. Cambry (1799) ne cite pas non plus ce chiffre. Cela confirme ce que dit déjà le champ « ce qu'on en sait » d'après Jean Mornand (2005). Le dictionnaire est d'ailleurs paru à partir de 1778, pas en 1776. La légende peut rester (le paragraphe est au conditionnel), mais il faudrait sans doute préciser qu'il s'agit d'une attribution erronée, voire dater la parution (1778) : à faire valider avant toute modification. Rien n'a été changé sur la fiche.",
+    "info": "ogee-1778-i0001",
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "alignements-lagatjar-joanne-1908",
+    "place": "alignements-lagatjar",
+    "type": "anecdote",
+    "title": "Les pierres couchées de 1908",
+    "item": {
+      "title": "Les pierres couchées de 1908",
+      "text": "En 1908, le guide Joanne décrit la route des Tas de Pois, qui monte au-dessus de Camaret entre des moulins à vent. Sur le plateau, près de baraquements militaires, il signale les restes d'un alignement : « les pierres gisent sur le sol, sauf un menhir encore debout ». Vingt ans plus tard, la restauration de 1928 les relèvera."
+    },
+    "score": 7,
+    "info": "joanne-1908-i0009",
+    "sources": [
+      {
+        "label": "Paul Joanne, Itinéraire général de la France : Bretagne, Paris, Hachette, 1908, route 33, p. 440-441",
+        "url": "https://archive.org/details/itinerairegenera00joan"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "alignements-lagatjar-joanne-debout",
+    "place": "alignements-lagatjar",
+    "type": "note",
+    "title": "À vérifier : un seul menhir debout en 1908 ?",
+    "text": "Le guide Joanne (1908, route 33, p. 440, texte vérifié sur archive.org) écrit que les pierres de l'alignement « gisent sur le sol, sauf un menhir encore debout ». Or la fiche dit qu'en 1910 le commandant Devoir voit encore 18 menhirs debout sur la grande file. Le guide a pu reprendre une description plus ancienne ou simplifier. Tant que l'écart n'est pas expliqué (Mornand 2005, Bulletin de la Société archéologique du Finistère 1911), l'anecdote « Les pierres couchées de 1908 » reste en réserve.",
+    "info": "joanne-1908-i0009",
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "alignements-lagatjar-toulinguet-inguet",
+    "place": "alignements-lagatjar",
+    "type": "anecdote",
+    "title": "Le passage d'Inguet",
+    "item": {
+      "title": "Le passage d'Inguet",
+      "text": "En 1836, Émile Souvestre juge la pointe du Toulinguet « la plus curieuse de toute la Bretagne ». Il rapporte l'explication du nom proposée par l'amiral Thévenard : « trou ou passage d'Inguet », d'après un homme nommé Inguet. Une explication sans fondement connu."
+    },
+    "score": 5,
+    "info": "cambry-1799-i0183",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, éd. annotée par Émile Souvestre, Brest, 1836, Topographie, art. Camaret",
+        "url": "https://archive.org/details/bub_gb_Rm32310wpkIC"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "camaret-tour-vauban-pertes-1694",
+    "place": "camaret-tour-vauban",
+    "type": "note",
+    "title": "À vérifier : les pertes anglaises de 1694",
+    "text": "La fiche donne, d'après Wikipédia : 800 tués ou blessés au débarquement, 400 tués sur les vaisseaux, 466 prisonniers. Les auteurs anciens divergent beaucoup : Émile Souvestre (1836) écrit que « presque tous les ennemis furent massacrés sur la plage » et parle de 1 800 à 2 000 morts, avec un chef appelé « Barcklay » ; Ogée (1778) dit les Anglais « taillés en pièces par deux cents hommes de la Marine & cinquante Gentilshommes » ; Prosper Levot (1864, t. II) rappelle que le chiffre réel était déjà débattu en Angleterre (Quincy, Campbell 1750, Jefferys 1761) et rapporte qu'une galiote chargée de 500 soldats fut coulée. Le journal de Carmarthen (1694) ne donne pas de bilan global. À faire trancher par un historien (service historique de la Défense, Brest) avant de toucher aux chiffres. Rien n'a été changé sur la fiche.",
+    "info": "cambry-1799-i0185",
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "camaret-tour-vauban-joanne-cout",
+    "place": "camaret-tour-vauban",
+    "type": "note",
+    "title": "À vérifier : date et coût de la tour selon Joanne",
+    "text": "Le guide Joanne (1908, route 33, p. 440) dit la tour « élevée en 1689 » (la fiche, d'après la notice Mérimée : construite de 1693 à 1696) et chiffre son coût à 1 200 000 livres, chiffre sans doute très exagéré pour une tour de cette taille. Il donne aussi au Sillon 91 m de long et 4 m de large. Aucun de ces chiffres n'a été repris dans la fiche : à vérifier dans les comptes des fortifications ou auprès du service de l'Inventaire.",
+    "info": "joanne-1908-i0007",
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "camaret-tour-vauban-brouillard",
+    "place": "camaret-tour-vauban",
+    "type": "anecdote",
+    "title": "Quatorze escadrons dans la brume",
+    "item": {
+      "title": "Quatorze escadrons dans la brume",
+      "text": "Selon le journal du marquis de Carmarthen, un brouillard épais couvrit la baie jusqu'à six ou sept heures le matin de l'attaque. Quand il se leva, les Anglais virent quatorze escadrons de cavalerie rangés à l'ouest de la baie, « all very well cloathed », tous très bien habillés. (À recouper : Levot fait arriver la cavalerie de Cervon de Châteaulin à 9 heures seulement.)"
+    },
+    "score": 6,
+    "info": "carmarthen-1694-i0003",
+    "sources": [
+      {
+        "label": "Marquis de Carmarthen, A Journal of the Brest-Expedition, Londres, 1694, p. 4",
+        "url": "https://archive.org/details/journalofbrestex00leed_0"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "camaret-tour-vauban-traverse",
+    "place": "camaret-tour-vauban",
+    "type": "anecdote",
+    "title": "Une galiote coulée, un ingénieur blessé",
+    "item": {
+      "title": "Une galiote coulée, un ingénieur blessé",
+      "text": "Selon l'historien Prosper Levot (1864), une galiote chargée de 500 soldats et un bateau plat furent coulés par les bombes pendant le combat de 1694. L'ingénieur Traverse y perdit un bras."
+    },
+    "score": 6,
+    "info": "levot-1864-i0005",
+    "sources": [
+      {
+        "label": "Prosper Levot, Histoire de la ville et du port de Brest, t. II, 1864",
+        "url": "https://archive.org/details/histoiredelavil00levogoog"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "camaret-tour-vauban-wesep",
+    "place": "camaret-tour-vauban",
+    "type": "anecdote",
+    "title": "Le Wesep sans officiers",
+    "item": {
+      "title": "Le Wesep sans officiers",
+      "text": "D'après le journal de Carmarthen, le navire hollandais Wesep, de 30 canons, fut perdu : son capitaine et tous ses officiers furent tués, et il avait douze pieds d'eau dans la cale. Levot écrit qu'il ne resta à bord que huit hommes valides. Talmash, blessé à la cuisse, fut porté à bord du Dreadnought."
+    },
+    "score": 6,
+    "info": "carmarthen-1694-i0008",
+    "sources": [
+      {
+        "label": "Marquis de Carmarthen, A Journal of the Brest-Expedition, Londres, 1694, p. 7",
+        "url": "https://archive.org/details/journalofbrestex00leed_0"
+      },
+      {
+        "label": "Prosper Levot, Histoire de la ville et du port de Brest, t. II, 1864",
+        "url": "https://archive.org/details/histoiredelavil00levogoog"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "camaret-tour-vauban-batteries-cachees",
+    "place": "camaret-tour-vauban",
+    "type": "anecdote",
+    "title": "Deux fois chassés, deux fois ramenés",
+    "item": {
+      "title": "Deux fois chassés, deux fois ramenés",
+      "text": "Le journal de Carmarthen décrit trois batteries que les Anglais ignoraient, dont une « close by Camaret Church », tout près de l'église, et une redoute. Deux fois, le tir anglais chassa les canonniers du fort, et deux fois leurs officiers les y ramenèrent."
+    },
+    "score": 6,
+    "info": "carmarthen-1694-i0005",
+    "sources": [
+      {
+        "label": "Marquis de Carmarthen, A Journal of the Brest-Expedition, Londres, 1694, p. 5",
+        "url": "https://archive.org/details/journalofbrestex00leed_0"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "camaret-tour-vauban-bombes-veille",
+    "place": "camaret-tour-vauban",
+    "type": "anecdote",
+    "title": "Des bombes jusqu'à dix heures du soir",
+    "item": {
+      "title": "Des bombes jusqu'à dix heures du soir",
+      "text": "D'après Carmarthen, le soir de son arrivée, la flotte anglo-hollandaise mouillée entre Camaret et Bertheaume fut reçue par des bombes tirées de quatre points de la côte jusqu'à dix heures du soir, sans dommage. Le journal date à l'ancien style : 7 juin, soit le 17 juin du calendrier français."
+    },
+    "score": 5,
+    "info": "carmarthen-1694-i0001",
+    "sources": [
+      {
+        "label": "Marquis de Carmarthen, A Journal of the Brest-Expedition, Londres, 1694, p. 2-3",
+        "url": "https://archive.org/details/journalofbrestex00leed_0"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "camaret-tour-vauban-journal-1694",
+    "place": "camaret-tour-vauban",
+    "type": "anecdote",
+    "title": "Un journal publié dès 1694",
+    "item": {
+      "title": "Un journal publié dès 1694",
+      "text": "Le journal de l'expédition de Brest fut publié à Londres dès 1694 par un officier du Royal William, qui dit l'avoir copié « mot pour mot ». Il y joignit un plan gravé de la baie et de l'attaque, « an exact Draught of the Place ». (Piste d'image libre de droits pour la fiche.)"
+    },
+    "score": 5,
+    "info": "carmarthen-1694-i0010",
+    "sources": [
+      {
+        "label": "Marquis de Carmarthen, A Journal of the Brest-Expedition, Londres, 1694, p. 1",
+        "url": "https://archive.org/details/journalofbrestex00leed_0"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "camaret-tour-vauban-monck",
+    "place": "camaret-tour-vauban",
+    "type": "anecdote",
+    "title": "Une bombe sur le Monck",
+    "item": {
+      "title": "Une bombe sur le Monck",
+      "text": "Selon son journal, une bombe éclata au-dessus du Monck et tua deux soldats de marine de la compagnie de Carmarthen, juste à côté de lui."
+    },
+    "score": 4,
+    "info": "carmarthen-1694-i0009",
+    "sources": [
+      {
+        "label": "Marquis de Carmarthen, A Journal of the Brest-Expedition, Londres, 1694, p. 4",
+        "url": "https://archive.org/details/journalofbrestex00leed_0"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "camaret-tour-vauban-cezon",
+    "place": "camaret-tour-vauban",
+    "type": "anecdote",
+    "title": "Une méchante tour de boue",
+    "item": {
+      "title": "Une méchante tour de boue",
+      "text": "Levot cite une lettre où Vauban juge la tour de Cézon, une autre défense de la côte, « une meschante tour de boue et de crachat ». Vauban vint inspecter Camaret vers le 15 juin 1694, trois jours avant l'attaque."
+    },
+    "score": 5,
+    "info": "levot-1864-i0001",
+    "sources": [
+      {
+        "label": "Prosper Levot, Histoire de la ville et du port de Brest, t. II, 1864",
+        "url": "https://archive.org/details/histoiredelavil00levogoog"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "camaret-tour-vauban-quelern",
+    "place": "camaret-tour-vauban",
+    "type": "anecdote",
+    "title": "Le quartier général de Quélern",
+    "item": {
+      "title": "Le quartier général de Quélern",
+      "text": "Selon le chevalier de Fréminville (1835), Kerlern, ou Quélern, signifie « lieu des renards » (explication de Fréminville). Le marquis de Langeron, qui commandait la défense en 1694, avait installé son quartier général au manoir de Quélern."
+    },
+    "score": 5,
+    "info": "frem-1835-i0063",
+    "sources": [
+      {
+        "label": "Chevalier de Fréminville, Antiquités de la Bretagne. Finistère, seconde partie (Cornouaille), Brest, 1835",
+        "url": "https://archive.org/details/bub_gb_8k4bAAAAYAAJ"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "camaret-tour-vauban-petit-fort",
+    "place": "camaret-tour-vauban",
+    "type": "anecdote",
+    "title": "Un petit fort en 1835",
+    "item": {
+      "title": "Un petit fort en 1835",
+      "text": "En 1835, le chevalier de Fréminville ne voit dans le château du Sillon qu'« un petit fort » complété par Vauban, avec près de lui une petite chapelle du XVIe siècle. Les environs de Camaret sont, dit-il, « nus, sablonneux »."
+    },
+    "score": 5,
+    "info": "frem-1835-i0066",
+    "sources": [
+      {
+        "label": "Chevalier de Fréminville, Antiquités de la Bretagne. Finistère, seconde partie (Cornouaille), Brest, 1835",
+        "url": "https://archive.org/details/bub_gb_8k4bAAAAYAAJ"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "camaret-tour-vauban-lampaoul",
+    "place": "camaret-tour-vauban",
+    "type": "anecdote",
+    "title": "Un péage dans une chapelle",
+    "item": {
+      "title": "Un péage dans une chapelle",
+      "text": "Selon Ogée, en 1335, les navires devaient un droit de coutume à Hervé, vicomte de Léon, payé « dans la nef de la Chapelle de Sainte-Marie-Magdeleine-de-Lampaoul ». La chapelle reste à identifier."
+    },
+    "score": 5,
+    "info": "ogee-1778-i0003",
+    "sources": [
+      {
+        "label": "Jean-Baptiste Ogée, Dictionnaire historique et géographique de la province de Bretagne, Nantes, 1778-1780, t. I, art. Camaret",
+        "url": "https://archive.org/details/dictionnairehist01og"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "camaret-tour-vauban-envasement",
+    "place": "camaret-tour-vauban",
+    "type": "anecdote",
+    "title": "Un port qui s'envase",
+    "item": {
+      "title": "Un port qui s'envase",
+      "text": "Vers 1794, Jacques Cambry observe que le port de Camaret s'envase avec la terre descendue des collines. Il propose une chaussée de retenue percée de passages grillés de fer. Seuls les bateaux entrent alors dans le port."
+    },
+    "score": 5,
+    "info": "cambry-1799-i0170",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, Paris, an VII (1799), t. II",
+        "url": "https://archive.org/details/voyagedanslefini02camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "camaret-tour-vauban-1453-1597",
+    "place": "camaret-tour-vauban",
+    "type": "anecdote",
+    "title": "Crozon brûlé, navires normands pris",
+    "item": {
+      "title": "Crozon brûlé, navires normands pris",
+      "text": "Levot rappelle qu'en 1453 les Anglais brûlèrent Crozon, et qu'en 1597 des caravelles mouillaient à Camaret, où le capitaine Bavet prit quatre navires normands."
+    },
+    "score": 5,
+    "info": "levot-1864-i0014",
+    "sources": [
+      {
+        "label": "Prosper Levot, Histoire de la ville et du port de Brest, t. II, 1864",
+        "url": "https://archive.org/details/histoiredelavil00levogoog"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "camaret-tour-vauban-maro-ar-saozon",
+    "place": "camaret-tour-vauban",
+    "type": "anecdote",
+    "title": "La batterie de la mort des Anglais",
+    "item": {
+      "title": "La batterie de la mort des Anglais",
+      "text": "Prosper Levot (1864) donne le nom breton « Maro ar Saozon », la mort des Anglais, à la batterie du fond de la baie. La fiche attache ce nom à la falaise voisine : à rapprocher de la légende « Le sable rouge et la Mort-Anglaise »."
+    },
+    "score": 5,
+    "info": "levot-1864-i0006",
+    "sources": [
+      {
+        "label": "Prosper Levot, Histoire de la ville et du port de Brest, t. II, 1864",
+        "url": "https://archive.org/details/histoiredelavil00levogoog"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "camaret-tour-vauban-quelern-cambry",
+    "place": "camaret-tour-vauban",
+    "type": "anecdote",
+    "title": "Un chef-d'œuvre de fortification",
+    "item": {
+      "title": "Un chef-d'œuvre de fortification",
+      "text": "Vers 1794, Jacques Cambry situe l'entrée du goulet de Brest entre Saint-Mathieu et le Toulinguet, et appelle les lignes de Quélern un « chef-d'œuvre de fortification ». (La première partie est utilisée sur la fiche de Pen-Hir.)"
+    },
+    "score": 4,
+    "info": "cambry-1799-i0178",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, Paris, an VII (1799), t. II",
+        "url": "https://archive.org/details/voyagedanslefini02camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "abbaye-landevennec-fontaine-cloitre",
+    "place": "abbaye-landevennec",
+    "type": "note",
+    "title": "À vérifier : la fontaine de saint Guénolé dans le cloître",
+    "text": "Albert Le Grand (1636, éd. 1901, p. 64 env.) et déjà Gurdisten (IXe siècle) racontent que Guénolé fit jaillir une source dans le préau du cloître, « entre le Sud & l'Oüest », appelée « Feunteun Sant Guennolé ». L'anecdote « La source de la crosse » a été ajoutée comme récit attribué. Reste à savoir si une fontaine ou un puits est encore montré dans l'enclos de l'ancienne abbaye (critère « sur place ») : question à poser au musée de l'ancienne abbaye.",
+    "info": "legrand-1636-i0001",
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "abbaye-landevennec-dernier-abbe",
+    "place": "abbaye-landevennec",
+    "type": "note",
+    "title": "À vérifier : « dernier abbé » Tanguy du Vieux-Chastel",
+    "text": "Le guide Joanne (1908, p. 264) décrit dans l'abside une statue de saint Corentin aux armes du « dernier abbé », Tanguy du Vieux-Chastel. Or l'abbaye a eu des abbés commendataires jusqu'à la Révolution, et la fiche cite un gisant de l'abbé Jehan du Vieux-Chastel au musée. Formule à vérifier avec la liste des abbés (musée, Inventaire) avant toute reprise.",
+    "info": "joanne-1908-i0012",
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "abbaye-landevennec-abside-1908",
+    "place": "abbaye-landevennec",
+    "type": "anecdote",
+    "title": "La crypte de Gradlon en 1908",
+    "item": {
+      "title": "La crypte de Gradlon en 1908",
+      "text": "En 1908, le guide Joanne décrit dans l'abside de l'abbaye une statue de saint Corentin et des meules ferrugineuses, restes de fonderies des moines. La crypte de Gradlon n'était plus « qu'un trou béant », avec des restes de peintures de larmes et d'hermines."
+    },
+    "score": 5,
+    "info": "joanne-1908-i0012",
+    "sources": [
+      {
+        "label": "Paul Joanne, Itinéraire général de la France : Bretagne, Paris, Hachette, 1908, route 33, p. 264",
+        "url": "https://archive.org/details/itinerairegenera00joan"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "abbaye-landevennec-trois-voleurs",
+    "place": "abbaye-landevennec",
+    "type": "anecdote",
+    "title": "Les trois voleurs du grenier",
+    "item": {
+      "title": "Les trois voleurs du grenier",
+      "text": "Albert Le Grand raconte que trois voleurs vinrent piller le grenier de l'abbaye : l'un se cassa la jambe, l'autre resta figé « comme une souche », le troisième devint aveugle. Guéris par le saint, ils servirent ensuite le monastère."
+    },
+    "score": 6,
+    "info": "legrand-1636-i0004",
+    "sources": [
+      {
+        "label": "Albert Le Grand, Les Vies des saints de la Bretagne Armorique, éd. annotée, Quimper, 1901, Vie de saint Guénolé",
+        "url": "https://archive.org/details/lesviesdessaints01legr"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "abbaye-landevennec-austerite",
+    "place": "abbaye-landevennec",
+    "type": "anecdote",
+    "title": "Cent génuflexions le jour, cent la nuit",
+    "item": {
+      "title": "Cent génuflexions le jour, cent la nuit",
+      "text": "D'après Albert Le Grand, qui reprend la Vie écrite par Gurdisten au IXe siècle, Guénolé ne s'assit jamais à l'église depuis l'âge de vingt ans. Il portait une peau de chèvre sous son habit, dormait sur des écorces ou de la paille, mangeait un pain d'orge cuit sous la cendre et faisait cent génuflexions le jour et cent la nuit."
+    },
+    "score": 6,
+    "info": "legrand-1636-i0005",
+    "sources": [
+      {
+        "label": "Albert Le Grand, Les Vies des saints de la Bretagne Armorique, éd. annotée, Quimper, 1901, Vie de saint Guénolé",
+        "url": "https://archive.org/details/lesviesdessaints01legr"
+      },
+      {
+        "label": "Arthur de La Borderie (éd.), Cartulaire de l'abbaye de Landévenec, Rennes, 1888, Vita S. Winwaloei",
+        "url": "https://archive.org/details/cartulairedelabb00abba"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "abbaye-landevennec-abeilles",
+    "place": "abbaye-landevennec",
+    "type": "anecdote",
+    "title": "Des moines comme des abeilles",
+    "item": {
+      "title": "Des moines comme des abeilles",
+      "text": "Pour décrire la vie des premiers moines, Gurdisten les compare, vers 870, à des abeilles dans leur ruche : les uns vont aux champs, d'autres bâtissent les cellules, d'autres apportent les vivres."
+    },
+    "score": 6,
+    "info": "laborderie-1888-i0003",
+    "sources": [
+      {
+        "label": "Arthur de La Borderie (éd.), Cartulaire de l'abbaye de Landévenec, Rennes, 1888, Vita, l. II, ch. VI",
+        "url": "https://archive.org/details/cartulairedelabb00abba"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "abbaye-landevennec-mesures-1901",
+    "place": "abbaye-landevennec",
+    "type": "anecdote",
+    "title": "L'église mesurée en 1901",
+    "item": {
+      "title": "L'église mesurée en 1901",
+      "text": "Dans les notes de l'édition de 1901 d'Albert Le Grand, le chanoine Abgrall mesure l'église romane en ruine : 51,80 m de long à l'intérieur, 30,80 m au transept, une nef de 7 m. Le sol descendait vers l'abside, plus basse d'environ un mètre, et l'on entrait par un perron de quatre ou cinq marches."
+    },
+    "score": 6,
+    "info": "legrand-1636-i0008",
+    "sources": [
+      {
+        "label": "Albert Le Grand, Les Vies des saints de la Bretagne Armorique, éd. annotée, Quimper, 1901, notes de 1901",
+        "url": "https://archive.org/details/lesviesdessaints01legr"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "abbaye-landevennec-chapiteau-irlandais",
+    "place": "abbaye-landevennec",
+    "type": "anecdote",
+    "title": "Un chapiteau à l'irlandaise",
+    "item": {
+      "title": "Un chapiteau à l'irlandaise",
+      "text": "Selon une note du chanoine Abgrall (1901), un chapiteau de Landévennec a été reconnu par Louis Courajod, professeur à l'École du Louvre, comme montrant une influence irlandaise."
+    },
+    "score": 6,
+    "info": "legrand-1636-i0009",
+    "sources": [
+      {
+        "label": "Albert Le Grand, Les Vies des saints de la Bretagne Armorique, éd. annotée, Quimper, 1901, notes de 1901",
+        "url": "https://archive.org/details/lesviesdessaints01legr"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "abbaye-landevennec-mort-guenole",
+    "place": "abbaye-landevennec",
+    "type": "anecdote",
+    "title": "Quand mourut Guénolé ?",
+    "item": {
+      "title": "Quand mourut Guénolé ?",
+      "text": "Albert Le Grand fait mourir Guénolé un samedi de la première semaine de Carême, à l'autel, à 64 ans. Il fut enterré dans un coffre de pierre posé sur des piliers de deux pieds et demi, et l'église, d'abord dédiée à Notre-Dame, prit son nom. La date reste incertaine : 448 pour Le Grand, 3 mars 488 pour Ogée, 532 pour La Borderie."
+    },
+    "score": 5,
+    "info": "legrand-1636-i0006",
+    "sources": [
+      {
+        "label": "Albert Le Grand, Les Vies des saints de la Bretagne Armorique, éd. annotée, Quimper, 1901, Vie de saint Guénolé",
+        "url": "https://archive.org/details/lesviesdessaints01legr"
+      },
+      {
+        "label": "Jean-Baptiste Ogée, Dictionnaire historique et géographique de la province de Bretagne, Nantes, 1778-1780, t. II, art. Landévennec",
+        "url": "https://archive.org/details/dictionnairehist01og"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "abbaye-landevennec-briand",
+    "place": "abbaye-landevennec",
+    "type": "anecdote",
+    "title": "Les archives prêtées à Le Grand",
+    "item": {
+      "title": "Les archives prêtées à Le Grand",
+      "text": "Albert Le Grand dit avoir eu en main, en 1640, les titres et nécrologes de l'abbaye, prêtés par l'abbé Pierre Tanguy. Il cite l'abbé Jean Briand, docteur de l'université de Bologne en 1599, qui fit bâtir la « maison du Peniti »."
+    },
+    "score": 4,
+    "info": "legrand-1636-i0007",
+    "sources": [
+      {
+        "label": "Albert Le Grand, Les Vies des saints de la Bretagne Armorique, éd. annotée, Quimper, 1901",
+        "url": "https://archive.org/details/lesviesdessaints01legr"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "abbaye-landevennec-tout-blanc",
+    "place": "abbaye-landevennec",
+    "type": "anecdote",
+    "title": "Guénolé, « tout blanc » ?",
+    "item": {
+      "title": "Guénolé, « tout blanc » ?",
+      "text": "Albert Le Grand explique le nom de Guénolé par « il est tout Blanc » ; son père Fragan l'aurait voué à Dieu pendant une tempête. Une étymologie de Le Grand, non retenue aujourd'hui."
+    },
+    "score": 4,
+    "info": "legrand-1636-i0010",
+    "sources": [
+      {
+        "label": "Albert Le Grand, Les Vies des saints de la Bretagne Armorique, éd. annotée, Quimper, 1901",
+        "url": "https://archive.org/details/lesviesdessaints01legr"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "abbaye-landevennec-comte-gradlon",
+    "place": "abbaye-landevennec",
+    "type": "anecdote",
+    "title": "Gradlon, roi ou comte ?",
+    "item": {
+      "title": "Gradlon, roi ou comte ?",
+      "text": "Le chevalier de Fréminville (1835) remarque que, dans les cartulaires, Gradlon n'est appelé que « comte de Cornouailles », et signale un poème breton sur Gradlon Mur vu par Montfaucon à la bibliothèque du roi, aujourd'hui perdu. Prudence : le titre de rex figure pourtant dans des chartes du cartulaire publiées en 1888."
+    },
+    "score": 5,
+    "info": "frem-1835-i0078",
+    "sources": [
+      {
+        "label": "Chevalier de Fréminville, Antiquités de la Bretagne. Finistère, seconde partie (Cornouaille), Brest, 1835",
+        "url": "https://archive.org/details/bub_gb_8k4bAAAAYAAJ"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "abbaye-landevennec-poull-dahut",
+    "place": "abbaye-landevennec",
+    "type": "anecdote",
+    "title": "Poull-Dahut",
+    "item": {
+      "title": "Poull-Dahut",
+      "text": "Selon Fréminville (1835), l'endroit où Dahut tomba dans les flots s'appelle « Poull-Dahut ». Albert Le Grand parle de Toul-Dahut, que les annotateurs de 1901 identifient à Pouldavid, près de Douarnenez."
+    },
+    "score": 5,
+    "info": "frem-1835-i0079",
+    "sources": [
+      {
+        "label": "Chevalier de Fréminville, Antiquités de la Bretagne. Finistère, seconde partie (Cornouaille), Brest, 1835",
+        "url": "https://archive.org/details/bub_gb_8k4bAAAAYAAJ"
+      },
+      {
+        "label": "Albert Le Grand, Les Vies des saints de la Bretagne Armorique, éd. annotée, Quimper, 1901, notes de 1901",
+        "url": "https://archive.org/details/lesviesdessaints01legr"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "abbaye-landevennec-riuelenus",
+    "place": "abbaye-landevennec",
+    "type": "anecdote",
+    "title": "Le fils de Gradlon",
+    "item": {
+      "title": "Le fils de Gradlon",
+      "text": "Le cartulaire de Landévennec fait dire à Gradlon qu'il donne des terres pour l'âme de son fils très aimé, mort, nommé « Riuelenus ». (Joanne et Le Men signalent à Keranstrobel le tumulus de Run-Bily, dit « tombeau du fils du roi Gradlon » : aucune source ne fait le rapprochement.)"
+    },
+    "score": 5,
+    "info": "laborderie-1888-i0009",
+    "sources": [
+      {
+        "label": "Arthur de La Borderie (éd.), Cartulaire de l'abbaye de Landévenec, Rennes, 1888, ch. XIV",
+        "url": "https://archive.org/details/cartulairedelabb00abba"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "abbaye-landevennec-sillon-anglais",
+    "place": "abbaye-landevennec",
+    "type": "anecdote",
+    "title": "Le Sillon des Anglais",
+    "item": {
+      "title": "Le Sillon des Anglais",
+      "text": "Le guide Joanne (1908) signale près de Landévennec le Sillon des Anglais, une langue de sable où aurait débarqué jadis une petite expédition anglaise venue attaquer l'abbaye. Date et faits non précisés (à rapprocher de l'incendie de 1355 ?)."
+    },
+    "score": 5,
+    "info": "joanne-1908-i0013",
+    "sources": [
+      {
+        "label": "Paul Joanne, Itinéraire général de la France : Bretagne, Paris, Hachette, 1908, route 33, p. 264",
+        "url": "https://archive.org/details/itinerairegenera00joan"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "abbaye-landevennec-flaubert-portail",
+    "place": "abbaye-landevennec",
+    "type": "anecdote",
+    "title": "Flaubert devant le portail",
+    "item": {
+      "title": "Flaubert devant le portail",
+      "text": "Flaubert décrit en 1847 le portail roman à trois arcades, dont seule celle du milieu est percée, avec des chapiteaux à entrelacs ; une échelle en barrait l'entrée. Devant une statue d'abbé aux armes d'hermine, il se demande : « Est-ce là… saint Guenolé ? » (Peut compléter l'anecdote « Flaubert entre les ruines ».)"
+    },
+    "score": 5,
+    "info": "flaubert-1847-i0022",
+    "sources": [
+      {
+        "label": "Gustave Flaubert, Par les champs et par les grèves (Bretagne, 1847), Wikisource, chap. IX",
+        "url": "https://fr.wikisource.org/wiki/Par_les_champs_et_par_les_gr%C3%A8ves/Bretagne"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "abbaye-landevennec-flaubert-route",
+    "place": "abbaye-landevennec",
+    "type": "anecdote",
+    "title": "Des prunes dans un tablier",
+    "item": {
+      "title": "Des prunes dans un tablier",
+      "text": "Sur la route de Crozon à Landévennec, en 1847, Flaubert voit les moulins à vent servir de repères, puis un homme perché dans un arbre qui jette des prunes dans le tablier bleu d'une femme."
+    },
+    "score": 5,
+    "info": "flaubert-1847-i0020",
+    "sources": [
+      {
+        "label": "Gustave Flaubert, Par les champs et par les grèves (Bretagne, 1847), Wikisource, chap. IX",
+        "url": "https://fr.wikisource.org/wiki/Par_les_champs_et_par_les_gr%C3%A8ves/Bretagne"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "abbaye-landevennec-flaubert-cabaret",
+    "place": "abbaye-landevennec",
+    "type": "anecdote",
+    "title": "Le cabaret aux barriques",
+    "item": {
+      "title": "Le cabaret aux barriques",
+      "text": "À Landévennec, Flaubert entre en 1847 dans un cabaret où l'on s'assoit sur des barriques et où l'eau-de-vie se boit dans des gobelets de faïence rayés de rose et de bleu."
+    },
+    "score": 5,
+    "info": "flaubert-1847-i0021",
+    "sources": [
+      {
+        "label": "Gustave Flaubert, Par les champs et par les grèves (Bretagne, 1847), Wikisource, chap. IX",
+        "url": "https://fr.wikisource.org/wiki/Par_les_champs_et_par_les_gr%C3%A8ves/Bretagne"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "abbaye-landevennec-flaubert-barque",
+    "place": "abbaye-landevennec",
+    "type": "anecdote",
+    "title": "Vingt minutes pour traverser",
+    "item": {
+      "title": "Vingt minutes pour traverser",
+      "text": "Flaubert et Maxime Du Camp quittent Landévennec en barque et traversent la rade en vingt minutes."
+    },
+    "score": 3,
+    "info": "flaubert-1847-i0024",
+    "sources": [
+      {
+        "label": "Gustave Flaubert, Par les champs et par les grèves (Bretagne, 1847), Wikisource, chap. IX",
+        "url": "https://fr.wikisource.org/wiki/Par_les_champs_et_par_les_gr%C3%A8ves/Bretagne"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "abbaye-landevennec-moine-sebillot",
+    "place": "abbaye-landevennec",
+    "type": "anecdote",
+    "title": "Le Moine des marins",
+    "item": {
+      "title": "Le Moine des marins",
+      "text": "Selon Paul Sébillot (1905), les marins de l'Aulne appelaient « Moine de Landévennec » un bloc de granit en forme de religieux, au bord de l'eau. (Complète la légende « Le moine pétrifié de Penforn ».)"
+    },
+    "score": 4,
+    "info": "sebillot-1904-i0006",
+    "sources": [
+      {
+        "label": "Paul Sébillot, Le Folk-lore de France, t. II, Paris, 1905, p. 93",
+        "url": "https://archive.org/details/lefolkloredefran02sbuoft"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "grottes-de-morgat-dimensions-autel",
+    "place": "grottes-de-morgat",
+    "type": "note",
+    "title": "À vérifier : les dimensions de la grotte de l'Autel",
+    "text": "La fiche (accroche, chiffres clés, récit) donne 80 mètres de profondeur à la grotte de l'Autel. Les auteurs anciens donnent bien moins : Émile Souvestre (1836) mesure la grande grotte de Morgat à 120 pieds de profondeur (environ 39 m), 45 de large et une voûte de 30 pieds ; le guide Joanne (1908, p. 437), qui le suit, lui donne 40 m de profondeur, 15 de large et une voûte qui monte à 10 m. Écart du simple au double : la fiche compte-t-elle la galerie obscure du fond ? Source récente à trouver (Réserve naturelle régionale géologique, Parc naturel marin d'Iroise, vedettes) avant de toucher au chiffre. Rien n'a été changé.",
+    "info": "cambry-1799-i0180",
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "grottes-de-morgat-morcat-verifier",
+    "place": "grottes-de-morgat",
+    "type": "note",
+    "title": "À vérifier : Morcat = Morgat dans le cartulaire de Landévennec ?",
+    "text": "Une charte du cartulaire de Landévennec (recopié au XIe siècle, éd. La Borderie 1888, ch. VIII et X) cite « Morcat » parmi les terres données par Gradlon, avec le tiers de « plueu Crauthon » (Crozon). Ce serait la plus ancienne mention connue du nom de Morgat, mais l'identification Morcat = Morgat n'a été faite par personne dans les passages lus : à confirmer dans un ouvrage récent (Dictionnaire des noms de lieux, KerOfis, Bernard Tanguy). Rappel : les chartes de Gradlon ont été rédigées bien après lui, elles prouvent l'existence du nom au XIe siècle, pas la donation. L'anecdote correspondante reste en réserve.",
+    "info": "laborderie-1888-i0005",
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "grottes-de-morgat-morcat",
+    "place": "grottes-de-morgat",
+    "type": "anecdote",
+    "title": "Morcat, au XIe siècle",
+    "item": {
+      "title": "Morcat, au XIe siècle",
+      "text": "Le cartulaire de l'abbaye de Landévennec, recopié au XIe siècle, attribue au roi Gradlon le don du tiers de la paroisse de Crozon, « plueu Crauthon », et de son église. Une autre charte cite parmi les terres données « Morcat », qui pourrait être la plus ancienne mention du nom de Morgat. Ces chartes ont été écrites bien après Gradlon : elles prouvent que le nom existait au XIe siècle, pas la donation."
+    },
+    "score": 7,
+    "info": "laborderie-1888-i0005",
+    "sources": [
+      {
+        "label": "Arthur de La Borderie (éd.), Cartulaire de l'abbaye de Landévenec, Rennes, 1888, ch. VIII et X",
+        "url": "https://archive.org/details/cartulairedelabb00abba"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "grottes-de-morgat-mary-morgan",
+    "place": "grottes-de-morgat",
+    "type": "anecdote",
+    "title": "La fillette au panier de jonc",
+    "item": {
+      "title": "La fillette au panier de jonc",
+      "text": "D'après Paul Sébillot, des « Mary Morgan », fées de la mer, vivraient encore dans une grotte près de Crozon. Un seigneur aurait recueilli une fillette trouvée dans un panier de jonc : c'était une Mary Morgan, qui finit par rejoindre la grotte pour toujours. La grotte n'est pas précisée."
+    },
+    "score": 6,
+    "info": "sebillot-1904-i0003",
+    "sources": [
+      {
+        "label": "Paul Sébillot, Le Folk-lore de France, t. II, Paris, 1905, p. 121",
+        "url": "https://archive.org/details/lefolkloredefran02sbuoft"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "grottes-de-morgat-menhirs-frem",
+    "place": "grottes-de-morgat",
+    "type": "anecdote",
+    "title": "Les menhirs de l'anse",
+    "item": {
+      "title": "Les menhirs de l'anse",
+      "text": "Le chevalier de Fréminville (1835) signale près de l'anse de Morgat deux menhirs, l'un renversé de 7 pieds, l'autre debout de 10 pieds, et un troisième de 6 pieds sur la pointe de Trébéron."
+    },
+    "score": 5,
+    "info": "frem-1835-i0072",
+    "sources": [
+      {
+        "label": "Chevalier de Fréminville, Antiquités de la Bretagne. Finistère, seconde partie (Cornouaille), Brest, 1835",
+        "url": "https://archive.org/details/bub_gb_8k4bAAAAYAAJ"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "grottes-de-morgat-etretat",
+    "place": "grottes-de-morgat",
+    "type": "anecdote",
+    "title": "Comme à Étretat",
+    "item": {
+      "title": "Comme à Étretat",
+      "text": "D'après les notes de Flaubert, en 1847, les barques de Morgat étaient tirées sur le galet « comme à Étretat ». Il visite à pied trois petites grottes : l'une à deux arcades, une autre avec « une espèce d'alcôve basse »."
+    },
+    "score": 5,
+    "info": "flaubert-1847-i0017",
+    "sources": [
+      {
+        "label": "Gustave Flaubert, Par les champs et par les grèves (Bretagne, 1847), Wikisource, chap. VIII",
+        "url": "https://fr.wikisource.org/wiki/Par_les_champs_et_par_les_gr%C3%A8ves/Bretagne"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "grottes-de-morgat-pilotes",
+    "place": "grottes-de-morgat",
+    "type": "anecdote",
+    "title": "Pilotes, marins, pêcheurs",
+    "item": {
+      "title": "Pilotes, marins, pêcheurs",
+      "text": "Selon Jacques Cambry, vers 1794, Morgat n'était qu'un petit bourg dont tous les habitants étaient « pilotes, marins, pêcheurs ». Les établissements de pêche du canton se trouvaient dans l'anse de Morgat."
+    },
+    "score": 5,
+    "info": "cambry-1799-i0166",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, Paris, an VII (1799), t. II",
+        "url": "https://archive.org/details/voyagedanslefini02camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "ile-vierge-crozon-montourgard-attribution",
+    "place": "ile-vierge-crozon",
+    "type": "note",
+    "title": "À vérifier : qui a dit « probablement unique en France » ?",
+    "text": "La fiche attribue à Paul du Châtellier (1873) le jugement « probablement unique en France » sur l'enceinte de Montourgard. Le chercheur l'a lu chez René-François Le Men (Bulletin de la Société archéologique du Finistère, t. IV, 1876, n° 93, p. 97-98), qui conteste par ailleurs l'idée de « sanctuaire druidique ». Le Men cite-t-il du Châtellier, ou est-ce son propre avis ? À vérifier dans le texte avant toute correction. Rien n'a été changé.",
+    "info": "lemen-1876-i0007",
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "ile-vierge-crozon-ros-tuder",
+    "place": "ile-vierge-crozon",
+    "type": "note",
+    "title": "À vérifier : Ros Tuder = Rostudel ?",
+    "text": "Le cartulaire de Landévennec (éd. La Borderie 1888, ch. XI) cite parmi les terres données à l'abbaye la moitié de « Ros Tuder » et « Sent Rioc ». Ros Tuder pourrait être Rostudel, au cap de la Chèvre, et Sent Rioc un lieu lié à saint Riok de Camaret. Identifications non faites par La Borderie dans les passages lus : à faire confirmer (toponymiste, KerOfis). Rien n'a été ajouté à la fiche.",
+    "info": "laborderie-1888-i0008",
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "ile-vierge-crozon-la-porte",
+    "place": "ile-vierge-crozon",
+    "type": "anecdote",
+    "title": "La Porte",
+    "item": {
+      "title": "La Porte",
+      "text": "Près du Bec-de-la-Chèvre, Jacques Cambry décrit vers 1794 « la Porte », un énorme rocher percé, découvert à marée basse, haut de 40 pieds et large de 30. Les jours de tempête, la mer s'y engouffre en grondant puis envahit la plage de sable. L'emplacement exact reste à identifier."
+    },
+    "score": 6,
+    "info": "cambry-1799-i0164",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, Paris, an VII (1799), t. II",
+        "url": "https://archive.org/details/voyagedanslefini02camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "ile-vierge-crozon-motoyers",
+    "place": "ile-vierge-crozon",
+    "type": "anecdote",
+    "title": "Payés en peaux de mouton",
+    "item": {
+      "title": "Payés en peaux de mouton",
+      "text": "Jacques Cambry rapporte que les vassaux de la seigneurie de Rostudel étaient autrefois attachés à la terre (des « motoyers ») et payés seulement en nourriture et en peaux de mouton. Un ancêtre du maréchal de Château-Renault aurait converti ce droit en rentes."
+    },
+    "score": 6,
+    "info": "cambry-1799-i0173",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, Paris, an VII (1799), t. II",
+        "url": "https://archive.org/details/voyagedanslefini02camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "ile-vierge-crozon-aride",
+    "place": "ile-vierge-crozon",
+    "type": "anecdote",
+    "title": "Le plus aride du Finistère",
+    "item": {
+      "title": "Le plus aride du Finistère",
+      "text": "En 1836, Émile Souvestre appelle le bec de la Chèvre « ce que le Finistère offre de plus aride ». Il cite un dolmen de 10 pieds après Rostudel et l'alignement de Kercolleoc'h, long de 1 100 pieds."
+    },
+    "score": 5,
+    "info": "cambry-1799-i0188",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, éd. annotée par Émile Souvestre, Brest, 1836, art. Crozon",
+        "url": "https://archive.org/details/bub_gb_Rm32310wpkIC"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "pointe-de-dinan-peintre",
+    "place": "pointe-de-dinan",
+    "type": "anecdote",
+    "title": "Une côte pour les peintres",
+    "item": {
+      "title": "Une côte pour les peintres",
+      "text": "Vers 1794, Jacques Cambry note que personne n'aborde dans l'anse de Dinan, battue par les vents de sud-ouest, et qu'on avait songé à y bâtir une chaussée pour en faire un abri. La côte, haute de 80 à 90 pieds jusqu'à la Chèvre, n'a selon lui d'intérêt « qu'au peintre »."
+    },
+    "score": 6,
+    "info": "cambry-1799-i0168",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, Paris, an VII (1799), t. II",
+        "url": "https://archive.org/details/voyagedanslefini02camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "pointe-de-dinan-chaussee-moulin",
+    "place": "pointe-de-dinan",
+    "type": "anecdote",
+    "title": "La route coupée par un moulin",
+    "item": {
+      "title": "La route coupée par un moulin",
+      "text": "En 1794-1795, la route de Crozon à Camaret était coupée au fond de l'anse de Dinan par la chaussée rompue d'un moulin. Jacques Cambry estime la réparation à « un millier d'écus » et la juge aussi utile à la défense de la côte qu'au commerce."
+    },
+    "score": 6,
+    "info": "cambry-1799-i0169",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, Paris, an VII (1799), t. II",
+        "url": "https://archive.org/details/voyagedanslefini02camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "pointe-de-dinan-carneillou",
+    "place": "pointe-de-dinan",
+    "type": "anecdote",
+    "title": "Le carneillou de la Palue",
+    "item": {
+      "title": "Le carneillou de la Palue",
+      "text": "Le chevalier de Fréminville décrit en 1835 dans l'anse de la Palue un « carneillou », deux alignements de 11 et 3 pierres et un menhir de 12 pieds. Il se plaint que les cultivateurs détruisent les monuments sans que les autorités l'écoutent."
+    },
+    "score": 5,
+    "info": "frem-1835-i0070",
+    "sources": [
+      {
+        "label": "Chevalier de Fréminville, Antiquités de la Bretagne. Finistère, seconde partie (Cornouaille), Brest, 1835",
+        "url": "https://archive.org/details/bub_gb_8k4bAAAAYAAJ"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "pointe-de-dinan-baignade-1908",
+    "place": "pointe-de-dinan",
+    "type": "anecdote",
+    "title": "Pas de baignade en 1908",
+    "item": {
+      "title": "Pas de baignade en 1908",
+      "text": "Le guide Joanne déconseille en 1908 de se baigner dans l'anse de Dinan à cause des courants. La route de Camaret y passait sur une chaussée que les vagues atteignaient par gros temps."
+    },
+    "score": 4,
+    "info": "joanne-1908-i0006",
+    "sources": [
+      {
+        "label": "Paul Joanne, Itinéraire général de la France : Bretagne, Paris, Hachette, 1908, route 33, p. 439",
+        "url": "https://archive.org/details/itinerairegenera00joan"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "huelgoat-canal-longueur",
+    "place": "huelgoat",
+    "type": "note",
+    "title": "À vérifier : longueur du canal des mines",
+    "text": "La fiche donne un canal de 3 km. Vers 1795, Jacques Cambry parle d'un canal de 2 600 toises, environ 5 km (Voyage dans le Finistère, 1799, t. I, p. 264-283). Sa mesure porte peut-être sur tout le réseau de rigoles. À recouper (Inventaire, PNR d'Armorique, commune).",
+    "info": "cambry-1799-i0203",
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "huelgoat-etang-surface",
+    "place": "huelgoat",
+    "type": "note",
+    "title": "À vérifier : surface de l'étang",
+    "text": "La fiche donne un lac de 15 ha. Cambry estime l'étang à plus de 600 toises sur 200 (environ 1 170 × 390 m, soit près de 45 ha) et 19 à 20 pieds de fond (Voyage dans le Finistère, 1799, t. I, p. 277-279). Estimation ancienne, peut-être d'un étang plus grand qu'aujourd'hui : à recouper avant tout usage.",
+    "info": "cambry-1799-i0204",
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "huelgoat-lutrin",
+    "place": "huelgoat",
+    "type": "note",
+    "title": "À vérifier : le lutrin sculpté existe-t-il encore ?",
+    "text": "Fréminville (1835, p. 231-233) décrit le lutrin de l'église (pied à trois faces : Gaulois sous le gui, bacchante, Amour). En 1839, Trollope (vol. II, p. 175-179) le dit rongé par la pourriture sèche, et les marguilliers voulaient le vendre. Est-il encore dans l'église, ou ailleurs (musée) ? À demander à la paroisse ou à l'Inventaire. L'anecdote « Le lutrin qu'on voulait vendre » est sur la fiche.",
+    "info": "frem-1835-i0090",
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "huelgoat-roche-poids",
+    "place": "huelgoat",
+    "type": "note",
+    "title": "À vérifier : poids et mesures de la Roche tremblante",
+    "text": "La fiche donne 137 t et un bloc de 7 m sur 3 m de haut. Marteville (1843) dit « au moins 100 000 kg » (cité comme estimation ancienne dans le récit). Cambry (vers 1795) mesure 20 × 16 × 13 pieds (6,5 × 5,2 × 4,2 m), Trollope (1839) environ 22 pieds sur 9 ou 10. Pas de correction : les mesures anciennes sont citées comme telles.",
+    "info": "marteville-1843-i0034",
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "huelgoat-camp-artus-fremin",
+    "place": "huelgoat",
+    "type": "note",
+    "title": "À vérifier : camp d'Artus selon Fréminville",
+    "text": "Fréminville (1835, p. 234-236) voit dans le camp d'Artus la demeure d'un chef du Ve ou VIe siècle (rempart de 15 pieds, plan en trapèze de 400 pas). La fiche, d'après les fouilles de Wheeler (1938), en fait un oppidum gaulois. Son idée est citée dans le récit comme hypothèse dépassée ; rien à corriger.",
+    "info": "frem-1835-i0092",
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "huelgoat-gouffre-dame",
+    "place": "huelgoat",
+    "type": "anecdote",
+    "title": "Une chute dans le Gouffre",
+    "item": {
+      "title": "Une chute dans le Gouffre",
+      "text": "Le long du canal, l'Anglais Thomas Adolphus Trollope voit en 1839 des bancs de pierre faits pour les fêtes en musique de propriétaires parisiens. Au Gouffre, raconte-t-il, une dame glissa sur les feuilles sèches et tomba dans l'abîme. Son récit ne donne ni nom ni date."
+    },
+    "score": 6,
+    "info": "trollope-1840-i0007",
+    "sources": [
+      {
+        "label": "Thomas Adolphus Trollope, A Summer in Brittany, Londres, Henry Colburn, 1840, vol. II, p. 155-157",
+        "url": "https://archive.org/details/asummerinbritta02trolgoog"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "huelgoat-boudins-chimiste",
+    "place": "huelgoat",
+    "type": "anecdote",
+    "title": "Les boudins du chimiste",
+    "item": {
+      "title": "Les boudins du chimiste",
+      "text": "Chaque matin à 6 heures, sauf le jour de Pâques, seul congé du chimiste allemand de la mine, on amalgamait l'argent au mercure dans des tonneaux. Trollope raconte en riant que le gabelou, le douanier, volait les boudins du chimiste, qui l'accusa d'y avoir mis du « vif-argent », l'ancien nom du mercure."
+    },
+    "score": 6,
+    "info": "trollope-1840-i0005",
+    "sources": [
+      {
+        "label": "Thomas Adolphus Trollope, A Summer in Brittany, Londres, Henry Colburn, 1840, vol. II, p. 158-162",
+        "url": "https://archive.org/details/asummerinbritta02trolgoog"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "huelgoat-cloche-nuit",
+    "place": "huelgoat",
+    "type": "anecdote",
+    "title": "La cloche de l'équipe de nuit",
+    "item": {
+      "title": "La cloche de l'équipe de nuit",
+      "text": "En 1839, Trollope entend à 17 h 30 la cloche qui annonce l'équipe de nuit de la mine. Il voit passer les mineurs aux longs cheveux, une lampe de fer à la main."
+    },
+    "score": 6,
+    "info": "trollope-1840-i0004",
+    "sources": [
+      {
+        "label": "Thomas Adolphus Trollope, A Summer in Brittany, Londres, Henry Colburn, 1840, vol. II, p. 163-164",
+        "url": "https://archive.org/details/asummerinbritta02trolgoog"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "huelgoat-veillees-carhaix",
+    "place": "huelgoat",
+    "type": "anecdote",
+    "title": "Lutins, revenants et prêtres cachés",
+    "item": {
+      "title": "Lutins, revenants et prêtres cachés",
+      "text": "Dans le district de Carhaix, Cambry raconte vers 1795 que les veillées parlaient de lutins et de revenants, que la Révolution a fait un peu oublier. Les prêtres réfractaires se cachaient dans les forêts et les rochers, et l'on jetait des fleurs et du lait sur les tombes."
+    },
+    "score": 6,
+    "info": "cambry-1799-i0213",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. I, p. 226-229",
+        "url": "https://archive.org/details/voyagedanslefini01camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "huelgoat-pave-execrable",
+    "place": "huelgoat",
+    "type": "anecdote",
+    "title": "Un pavé « exécrable »",
+    "item": {
+      "title": "Un pavé « exécrable »",
+      "text": "Vers 1795, Cambry trouve le pavé de Huelgoat « exécrable », creusé d'ornières de trois à quatre pieds. Il voit beaucoup de misère et de mendiants, et note que depuis vingt ans on réclame une route vers Morlaix."
+    },
+    "score": 5,
+    "info": "cambry-1799-i0201",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. I, p. 276-277",
+        "url": "https://archive.org/details/voyagedanslefini01camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "huelgoat-production-1839",
+    "place": "huelgoat",
+    "type": "anecdote",
+    "title": "Plomb et argent en 1839",
+    "item": {
+      "title": "Plomb et argent en 1839",
+      "text": "Selon Trollope, la mine tire chaque année 1 100 000 kg de minerai, qui donnent 716 000 kg de plomb et 733 kg d'argent. La terre rouge, longtemps jetée, s'est révélée riche. En 1843, Marteville parle d'environ 1 500 kg d'argent par an, la mine étant exploitée par M. Blaque-Belair."
+    },
+    "score": 5,
+    "info": "trollope-1840-i0006",
+    "sources": [
+      {
+        "label": "Thomas Adolphus Trollope, A Summer in Brittany, Londres, Henry Colburn, 1840, vol. II, p. 170-171",
+        "url": "https://archive.org/details/asummerinbritta02trolgoog"
+      },
+      {
+        "label": "Jean Ogée, Dictionnaire historique et géographique de la province de Bretagne, nouvelle édition revue par A. Marteville et P. Varin, Rennes, Molliex, 1843, t. I, art. Huelgoat",
+        "url": "https://archive.org/details/bub_gb_HTHRAAAAMAAJ"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "huelgoat-machine-details",
+    "place": "huelgoat",
+    "type": "anecdote",
+    "title": "Une machine silencieuse",
+    "item": {
+      "title": "Une machine silencieuse",
+      "text": "La machine de Juncker est suspendue dans un puits de 230 m sur un pont de fer. Ses tiges de fer pèsent 16 000 kg, et elle fonctionne sans bruit. Elle a été construite par Wilson, à Charenton, et Émile Martin, à Fourchambault."
+    },
+    "score": 5,
+    "info": "juncker-1835-i0004",
+    "sources": [
+      {
+        "label": "Charles-Frédéric Juncker, Mémoire sur les machines à colonne d'eau de la mine de Huelgoat, Annales des mines, 3e série, t. VIII, Paris, 1835",
+        "url": "https://archive.org/details/bub_gb_Z_mPujtkpZQC"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "huelgoat-omnibus-1895",
+    "place": "huelgoat",
+    "type": "anecdote",
+    "title": "L'omnibus de Killiecrankie",
+    "item": {
+      "title": "L'omnibus de Killiecrankie",
+      "text": "En 1895, un omnibus attend le train à la gare de Huelgoat-Locmaria. Il mène les voyageurs à Huelgoat par une gorge semée de rochers, que l'Anglais Augustus Hare compare au défilé écossais de Killiecrankie. L'osmonde royale, une grande fougère, abonde au bord du ruisseau."
+    },
+    "score": 5,
+    "info": "hare-1895-i0003",
+    "sources": [
+      {
+        "label": "Augustus J. C. Hare, North-Western France (Normandy and Brittany), Londres, George Allen, 1895, p. 271",
+        "url": "https://archive.org/details/northwesternfran00hareuoft"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "huelgoat-menage-lune",
+    "place": "huelgoat",
+    "type": "anecdote",
+    "title": "Le Ménage de la Vierge au clair de lune",
+    "item": {
+      "title": "Le Ménage de la Vierge au clair de lune",
+      "text": "En 1839, Trollope visite le Ménage de la Vierge au clair de lune. Il mesure la roche branlante à environ 22 pieds sur 9 ou 10, et remarque que les paysans ne lui vouent aucune vénération particulière."
+    },
+    "score": 5,
+    "info": "trollope-1840-i0009",
+    "sources": [
+      {
+        "label": "Thomas Adolphus Trollope, A Summer in Brittany, Londres, Henry Colburn, 1840, vol. II, p. 179-182",
+        "url": "https://archive.org/details/asummerinbritta02trolgoog"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "huelgoat-chapelle-1580",
+    "place": "huelgoat",
+    "type": "anecdote",
+    "title": "Notre-Dame-des-Cieux, 1580",
+    "item": {
+      "title": "Notre-Dame-des-Cieux, 1580",
+      "text": "Selon Fréminville (1835), la chapelle Notre-Dame-des-Cieux fut bâtie en 1580, avec des corniches de bois sculpté. Il écrit aussi que la mine est « exploitée depuis quatre siècles », une affirmation à prendre avec prudence (la fiche date la grande exploitation de 1750)."
+    },
+    "score": 5,
+    "info": "frem-1835-i0091",
+    "sources": [
+      {
+        "label": "Chevalier de Fréminville, Antiquités de la Bretagne. Finistère, seconde partie (Cornouaille), Brest, 1835, p. 231",
+        "url": "https://archive.org/details/bub_gb_8k4bAAAAYAAJ"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "huelgoat-foret-1545",
+    "place": "huelgoat",
+    "type": "anecdote",
+    "title": "La forêt en cinquante coupes",
+    "item": {
+      "title": "La forêt en cinquante coupes",
+      "text": "Cambry cite, d'après Ogée, une ordonnance de François Ier du 12 août 1545 qui fit couper la forêt de Huelgoat en cinquante coupes. Il signale aussi des outils anciens trouvés sur un plateau de la forêt. Date à recouper (archives des Eaux et forêts)."
+    },
+    "score": 5,
+    "info": "cambry-1799-i0207",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. I, p. 281-282",
+        "url": "https://archive.org/details/voyagedanslefini01camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "huelgoat-poullaouen-2400",
+    "place": "huelgoat",
+    "type": "anecdote",
+    "title": "2 400 personnes à la mine de Poullaouen",
+    "item": {
+      "title": "2 400 personnes à la mine de Poullaouen",
+      "text": "Vers 1795, selon Cambry, la mine voisine de Poullaouen occupe 2 400 hommes, femmes et enfants. Femmes et petites filles lavent le minerai sur des tables. On y a trouvé, à trente pieds de profondeur, des racines de grands arbres."
+    },
+    "score": 5,
+    "info": "cambry-1799-i0206",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. I, p. 264-283",
+        "url": "https://archive.org/details/voyagedanslefini01camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "huelgoat-juridiction-1565",
+    "place": "huelgoat",
+    "type": "anecdote",
+    "title": "Juridiction, bois de la Garenne et langues",
+    "item": {
+      "title": "Juridiction, bois de la Garenne et langues",
+      "text": "D'après Marteville (1843), un édit de 1565 rattacha la juridiction de Huelgoat à Carhaix. La forêt de l'État, dite « bois de la Garenne », couvre 442 ha. On parle français en ville et breton dans la campagne."
+    },
+    "score": 4,
+    "info": "marteville-1843-i0037",
+    "sources": [
+      {
+        "label": "Jean Ogée, Dictionnaire historique et géographique de la province de Bretagne, nouvelle édition revue par A. Marteville et P. Varin, Rennes, Molliex, 1843, t. I, art. Huelgoat",
+        "url": "https://archive.org/details/bub_gb_HTHRAAAAMAAJ"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "huelgoat-plomb-teneur",
+    "place": "huelgoat",
+    "type": "anecdote",
+    "title": "64 % et 59 % de plomb",
+    "item": {
+      "title": "64 % et 59 % de plomb",
+      "text": "Marteville écrit que Juncker sauva aussi la mine de Poullaouen. D'après le mémoire de Beaunier et Gallois (Annales des mines, an XI), le minerai donne en moyenne 64 % de plomb à Poullaouen et 59 % à Huelgoat."
+    },
+    "score": 4,
+    "info": "marteville-1843-i0045",
+    "sources": [
+      {
+        "label": "Jean Ogée, Dictionnaire historique et géographique de la province de Bretagne, nouvelle édition revue par A. Marteville et P. Varin, Rennes, Molliex, 1843, t. II, art. Poullaouen",
+        "url": "https://archive.org/details/bub_gb_HTHRAAAAMAAJ"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "huelgoat-la-haye-1675",
+    "place": "huelgoat",
+    "type": "anecdote",
+    "title": "Le château de La Haye pillé en 1675",
+    "item": {
+      "title": "Le château de La Haye pillé en 1675",
+      "text": "Le Bulletin de la Société archéologique du Finistère (1902) signale que le château de La Haye, près de la gare de Huelgoat-Locmaria, fut pillé en 1675, pendant la révolte des Bonnets rouges. Il publie aussi des lettres adressées à La Tour d'Auvergne à La Haye, en Berrien."
+    },
+    "score": 4,
+    "info": "saf-1878-1902-i0008",
+    "sources": [
+      {
+        "label": "Bulletin de la Société archéologique du Finistère, 1902",
+        "url": "https://archive.org/details/bulletindelasoc01finigoog"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "huelgoat-camp-romain-1797",
+    "place": "huelgoat",
+    "type": "anecdote",
+    "title": "Un second « camp romain »",
+    "item": {
+      "title": "Un second « camp romain »",
+      "text": "Marteville rapporte qu'en 1797 M. de la Boëssière crut voir dans la forêt un second « camp romain ». Simple hypothèse d'époque."
+    },
+    "score": 3,
+    "info": "marteville-1843-i0036",
+    "sources": [
+      {
+        "label": "Jean Ogée, Dictionnaire historique et géographique de la province de Bretagne, nouvelle édition revue par A. Marteville et P. Varin, Rennes, Molliex, 1843, t. I, art. Huelgoat",
+        "url": "https://archive.org/details/bub_gb_HTHRAAAAMAAJ"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "mont-saint-michel-altitude",
+    "place": "mont-saint-michel-de-brasparts",
+    "type": "note",
+    "title": "À vérifier : altitude du sommet (381, 383 ou 391 m ?)",
+    "text": "La fiche donne 381 m (carte IGN). Marteville (1843, art. Brasparts) donne 383 m d'après M. de Billy. Une valeur de 391 m circule aussi (signalée par le chercheur). Ne pas corriger : vérifier sur la carte IGN actuelle (Géoportail) et dire quelle valeur retenir.",
+    "info": "marteville-1843-i0038",
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "mont-saint-michel-demi-cercle",
+    "place": "mont-saint-michel-de-brasparts",
+    "type": "note",
+    "title": "À vérifier : le demi-cercle de pierres du pardon existe-t-il encore ?",
+    "text": "Vers 1795, Cambry (t. I, p. 238) décrit près de la chapelle un demi-cercle de pierres où les marchands étalaient leurs marchandises le jour du pardon (phrase ajoutée au récit). En reste-t-il une trace ? Est-ce le même que le « mur de pierres sèches » élevé à partir de 1835 (anecdote « Un rempart contre le vent ») ? À demander à la commune ou au PNR d'Armorique.",
+    "info": "cambry-1799-i0192",
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "mont-saint-michel-lapins",
+    "place": "mont-saint-michel-de-brasparts",
+    "type": "anecdote",
+    "title": "Les lapins de saint Michel",
+    "item": {
+      "title": "Les lapins de saint Michel",
+      "text": "D'après Cambry (1799), un officier municipal de La Feuillée, désœuvré, attrapait les lapins du mont à la main, par les oreilles. Les lapins vivaient « sous les ailes de saint Michel », comme dans un asile que personne n'osait troubler."
+    },
+    "score": 6,
+    "info": "cambry-1799-i0191",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. I, p. 238-239",
+        "url": "https://archive.org/details/voyagedanslefini01camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "mont-saint-michel-geant-plie",
+    "place": "mont-saint-michel-de-brasparts",
+    "type": "anecdote",
+    "title": "Le géant plié dans sa tombe",
+    "item": {
+      "title": "Le géant plié dans sa tombe",
+      "text": "Anatole Le Braz rapporte la tradition d'un géant enterré dans la montagne de Loqueffret, qu'il fallut plier neuf fois pour le faire entrer dans sa tombe. Augustus Hare (1895) donne la même légende pour un dolmen appelé « tombeau du Géant », près de Saint-Herbot : le géant y est plié six fois. C'est peut-être, note Hare, le seul dolmen que le peuple regarde comme une tombe. Plutôt pour une future fiche Saint-Herbot ou Loqueffret."
+    },
+    "score": 5,
+    "info": "lebraz-1902-i0004",
+    "sources": [
+      {
+        "label": "Anatole Le Braz, La Légende de la mort chez les Bretons armoricains, Paris, Champion, 1902, t. I, introduction, p. XLII",
+        "url": "https://archive.org/details/lalgendedelamo01lebruoft"
+      },
+      {
+        "label": "Augustus J. C. Hare, North-Western France (Normandy and Brittany), Londres, George Allen, 1895, p. 272-273",
+        "url": "https://archive.org/details/northwesternfran00hareuoft"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "mont-saint-michel-plomb-feuillee",
+    "place": "mont-saint-michel-de-brasparts",
+    "type": "anecdote",
+    "title": "Le plomb dans les fondrières",
+    "item": {
+      "title": "Le plomb dans les fondrières",
+      "text": "Cambry note que le plomb des mines de Poullaouen et de Huelgoat passait par La Feuillée vers Morlaix, et que les charrettes s'enlisaient dans les fondrières de Keranguerof."
+    },
+    "score": 5,
+    "info": "cambry-1799-i0198",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. I, p. 243-244",
+        "url": "https://archive.org/details/voyagedanslefini01camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "mont-saint-michel-double-bidets",
+    "place": "mont-saint-michel-de-brasparts",
+    "type": "anecdote",
+    "title": "Double-bidets et chapons",
+    "item": {
+      "title": "Double-bidets et chapons",
+      "text": "Selon Marteville (1843), Brasparts, nom qu'il comprend comme « grande paroisse », couvre 6 926 ha, dont 3 574 ha de landes. On vendait à ses foires des « double-bidets », petits chevaux du pays, et des chapons."
+    },
+    "score": 5,
+    "info": "marteville-1843-i0038",
+    "sources": [
+      {
+        "label": "Jean Ogée, Dictionnaire historique et géographique de la province de Bretagne, nouvelle édition revue par A. Marteville et P. Varin, Rennes, Molliex, 1843, t. I, art. Brasparts",
+        "url": "https://archive.org/details/bub_gb_HTHRAAAAMAAJ"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "mont-saint-michel-brasparts-eglise",
+    "place": "mont-saint-michel-de-brasparts",
+    "type": "anecdote",
+    "title": "Saint Michel sur le calvaire de Brasparts",
+    "item": {
+      "title": "Saint Michel sur le calvaire de Brasparts",
+      "text": "Au bourg de Brasparts, le chanoine Abgrall date la façade de l'église de 1551 et le porche de 1589. L'ossuaire porte des anges tenant les attributs de la mort, et le calvaire montre saint Michel. Plutôt pour une future fiche Brasparts."
+    },
+    "score": 4,
+    "info": "abgrall-1904-i0008",
+    "sources": [
+      {
+        "label": "Jean-Marie Abgrall, Architecture bretonne : étude des monuments du diocèse de Quimper, Quimper, 1904, p. 61-62, 67, 110-111, 141",
+        "url": "https://archive.org/details/architecturebre00abgrgoog"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "mont-saint-michel-relec",
+    "place": "mont-saint-michel-de-brasparts",
+    "type": "anecdote",
+    "title": "Une « nature morte »",
+    "item": {
+      "title": "Une « nature morte »",
+      "text": "En 1835, le chevalier de Fréminville traverse les monts d'Arrée, qu'il décrit comme une « nature morte », avant d'atteindre l'abbaye du Relec, dont il date le cloître de 1132."
+    },
+    "score": 4,
+    "info": "frem-1835-i0095",
+    "sources": [
+      {
+        "label": "Chevalier de Fréminville, Antiquités de la Bretagne. Finistère, seconde partie (Cornouaille), Brest, 1835, p. 240-242",
+        "url": "https://archive.org/details/bub_gb_8k4bAAAAYAAJ"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "mont-saint-michel-moulin-poudre",
+    "place": "mont-saint-michel-de-brasparts",
+    "type": "anecdote",
+    "title": "Un moulin à poudre",
+    "item": {
+      "title": "Un moulin à poudre",
+      "text": "Ogée signalait que le ruisseau du Buis, au pied des collines de Brasparts, faisait tourner un moulin à poudre. À localiser (Pont-de-Buis ?)."
+    },
+    "score": 3,
+    "info": "marteville-1843-i0039",
+    "sources": [
+      {
+        "label": "Jean Ogée, Dictionnaire historique et géographique de la province de Bretagne, nouvelle édition revue par A. Marteville et P. Varin, Rennes, Molliex, 1843, t. I, art. Brasparts",
+        "url": "https://archive.org/details/bub_gb_HTHRAAAAMAAJ"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "trevarez-emeute-1792",
+    "place": "trevarez",
+    "type": "note",
+    "title": "À vérifier : émeute de 1792 à Saint-Goazec",
+    "text": "Selon une note de l'abbé Causer publiée au Bulletin de la Société archéologique du Finistère (1878), en 1792, lors d'une révolte à Saint-Goazec, un huissier fut massacré et des coups de feu furent tirés vers le château de Trévarez. Source unique et tardive : à recouper (Archives du Finistère, série L). Ne pas nommer l'huissier.",
+    "info": "saf-1878-1902-i0004",
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "trevarez-mausolee",
+    "place": "trevarez",
+    "type": "note",
+    "title": "À vérifier : que reste-t-il du mausolée de la marquise ?",
+    "text": "Fréminville (1835, p. 198-199) décrit dans la chapelle un mausolée de marbre blanc élevé par le baron Bonté à Louise Du Bot du Grégo, morte le 6 janvier 1826, posé en 1830, ainsi que les tombes plates de Renée de Robien et de Charles François Jules du Bot du Grégo (mort en 1812). Ces tombeaux existent-ils encore (chapelle Saint-Hubert) ? À demander au domaine. L'anecdote « Le tombeau de marbre de la marquise » est sur la fiche.",
+    "info": "frem-1835-i0088",
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "trevarez-archives-marquisat",
+    "place": "trevarez",
+    "type": "note",
+    "title": "À vérifier : où sont les archives du marquisat de la Roche ?",
+    "text": "En 1886, le Bulletin de la Société archéologique du Finistère signale que James de Kerjégu conserve à Trévarez les archives du marquisat de la Roche-de-Laz, alors en désordre. Où sont-elles aujourd'hui (Archives du Finistère, fonds Kerjégu ?) À demander.",
+    "info": "saf-1878-1902-i0006",
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "trevarez-emeute-1792-anecdote",
+    "place": "trevarez",
+    "type": "anecdote",
+    "title": "Des coups de feu vers le château",
+    "item": {
+      "title": "Des coups de feu vers le château",
+      "text": "Selon une note de l'abbé Causer, lue en 1878 à la Société archéologique du Finistère, une révolte éclata à Saint-Goazec en 1792 : un huissier y fut tué et des coups de feu furent tirés vers le château de Trévarez. À recouper avant toute publication."
+    },
+    "score": 6,
+    "info": "saf-1878-1902-i0004",
+    "sources": [
+      {
+        "label": "Bulletin de la Société archéologique du Finistère, 1878",
+        "url": "https://archive.org/details/bulletindelasoc01finigoog"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "trevarez-prairies-aulne",
+    "place": "trevarez",
+    "type": "anecdote",
+    "title": "Prairies brûlées et loups de Laz",
+    "item": {
+      "title": "Prairies brûlées et loups de Laz",
+      "text": "Vers 1795, à Châteauneuf, Cambry voit les prairies de l'Aulne brûlées par les eaux des mines : un cultivateur, Claude Hervé, y a perdu six à sept journaux de terre en dix ans. Il faut garder les champs la nuit contre les loups et les sangliers venus de la forêt de Laz, domaine des marquis de la Roche."
+    },
+    "score": 5,
+    "info": "cambry-1799-i0208",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. I, p. 256",
+        "url": "https://archive.org/details/voyagedanslefini01camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "trevarez-tombes-plates",
+    "place": "trevarez",
+    "type": "anecdote",
+    "title": "Deux tombes plates",
+    "item": {
+      "title": "Deux tombes plates",
+      "text": "Dans la chapelle de Trévarez, Fréminville relève aussi en 1835 les tombes plates de Renée de Robien, religieuse cordelière, et de Charles François Jules du Bot du Grégo, mort le 23 mai 1812 à 71 ans."
+    },
+    "score": 4,
+    "info": "frem-1835-i0089",
+    "sources": [
+      {
+        "label": "Chevalier de Fréminville, Antiquités de la Bretagne. Finistère, seconde partie (Cornouaille), Brest, 1835, p. 199",
+        "url": "https://archive.org/details/bub_gb_8k4bAAAAYAAJ"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "trevarez-saint-goazec-1843",
+    "place": "trevarez",
+    "type": "anecdote",
+    "title": "Saint-Goazec en 1843",
+    "item": {
+      "title": "Saint-Goazec en 1843",
+      "text": "À Saint-Goazec, Marteville signale cinq dolmens contigus à Parc-ar-Roc'h, une ardoisière à Guernic, un moulin à papier, et Trévarez parmi les maisons notables. Cambry signalait déjà vers 1795 des moulins à papier à Landeleau et à Saint-Goazec. Que reste-t-il des dolmens ?"
+    },
+    "score": 4,
+    "info": "marteville-1843-i0043",
+    "sources": [
+      {
+        "label": "Jean Ogée, Dictionnaire historique et géographique de la province de Bretagne, nouvelle édition revue par A. Marteville et P. Varin, Rennes, Molliex, 1843, t. II, art. Saint-Goazec",
+        "url": "https://archive.org/details/bub_gb_HTHRAAAAMAAJ"
+      },
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. I, p. 229-230",
+        "url": "https://archive.org/details/voyagedanslefini01camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "trevarez-miel-chateauneuf",
+    "place": "trevarez",
+    "type": "anecdote",
+    "title": "Le miel de Châteauneuf",
+    "item": {
+      "title": "Le miel de Châteauneuf",
+      "text": "Marteville explique le nom de Castel-Névez-ar-Fau, Châteauneuf-du-Faou, par fau, « hêtre ». Il cite le pardon du 30 août et un commerce de plus de cent barriques de miel et de 2 000 kg de cire exportés. Plutôt pour une future fiche Châteauneuf-du-Faou."
+    },
+    "score": 4,
+    "info": "marteville-1843-i0042",
+    "sources": [
+      {
+        "label": "Jean Ogée, Dictionnaire historique et géographique de la province de Bretagne, nouvelle édition revue par A. Marteville et P. Varin, Rennes, Molliex, 1843, t. I, art. Châteauneuf-du-Faou",
+        "url": "https://archive.org/details/bub_gb_HTHRAAAAMAAJ"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "trevarez-kerjegu-1878",
+    "place": "trevarez",
+    "type": "anecdote",
+    "title": "Un maire archéologue",
+    "item": {
+      "title": "Un maire archéologue",
+      "text": "En 1878, Louis de Kerjégu, maire de Saint-Goazec, est membre de la Société archéologique du Finistère."
+    },
+    "score": 3,
+    "info": "saf-1878-1902-i0005",
+    "sources": [
+      {
+        "label": "Bulletin de la Société archéologique du Finistère, 1878, liste des membres",
+        "url": "https://archive.org/details/bulletindelasoc01finigoog"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "enclos-pleyben-ossuaire-date",
+    "place": "enclos-pleyben",
+    "type": "note",
+    "title": "À vérifier : date de l'ossuaire (XVe ou début XVIe siècle ?)",
+    "text": "La fiche dit l'ossuaire du XVIe siècle. Fréminville (1835, p. 190-191) le croyait du début du XVe siècle ; le chanoine Abgrall (1904, p. 115-116) le tient pour « un des plus anciens du diocèse », du début du XVIe siècle. À comparer avec la notice de l'Inventaire (PA00090166) avant de préciser.",
+    "info": "abgrall-1904-i0003",
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "enclos-pleyben-revolte-1675",
+    "place": "enclos-pleyben",
+    "type": "note",
+    "title": "À vérifier : la révolte de 1675 a-t-elle commencé à Pleyben ?",
+    "text": "D'après une note de l'abbé Causer, dernier recteur de Spézet, lue à la Société archéologique du Finistère le 30 mars 1878, la révolte du papier timbré de 1675 commença à Pleyben, autour du notaire Balbe, et se termina au château du Tymeur, à Poullaouen. Les paroisses durent ensuite payer 49 800 livres en 1678-1679. Infobretagne ne le confirme pas. À recouper avec les ouvrages modernes sur les Bonnets rouges (pagination OCR approximative).",
+    "info": "saf-1878-1902-i0001",
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "enclos-pleyben-bonnets-rouges",
+    "place": "enclos-pleyben",
+    "type": "anecdote",
+    "title": "Pleyben et les Bonnets rouges",
+    "item": {
+      "title": "Pleyben et les Bonnets rouges",
+      "text": "D'après une note de l'abbé Causer, lue en 1878 à la Société archéologique du Finistère, la révolte du papier timbré de 1675 aurait commencé à Pleyben, autour du notaire Balbe, pour finir au château du Tymeur, à Poullaouen. Après la révolte, les paroisses durent payer 49 800 livres en 1678-1679, et Mme de Sévigné en parle dans ses lettres. À recouper avant de passer sur la fiche."
+    },
+    "score": 6,
+    "info": "saf-1878-1902-i0001",
+    "sources": [
+      {
+        "label": "Bulletin de la Société archéologique du Finistère, 1878, séance du 30 mars",
+        "url": "https://archive.org/details/bulletindelasoc01finigoog"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "enclos-pleyben-ozanne",
+    "place": "enclos-pleyben",
+    "type": "anecdote",
+    "title": "Les Ozanne, descendants du sculpteur ?",
+    "item": {
+      "title": "Les Ozanne, descendants du sculpteur ?",
+      "text": "En 1835, Fréminville pense, « selon toute apparence », que les célèbres frères Ozanne, Nicolas, qui enseigna la marine aux futurs Louis XVI, Louis XVIII et Charles X, et Pierre, descendaient du sculpteur du calvaire. Cette filiation n'est pas prouvée."
+    },
+    "score": 6,
+    "info": "frem-1835-i0084",
+    "sources": [
+      {
+        "label": "Chevalier de Fréminville, Antiquités de la Bretagne. Finistère, seconde partie (Cornouaille), Brest, 1835, p. 192-196",
+        "url": "https://archive.org/details/bub_gb_8k4bAAAAYAAJ"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "enclos-pleyben-saint-barthelemy",
+    "place": "enclos-pleyben",
+    "type": "anecdote",
+    "title": "Saint Barthélemy tenant sa peau",
+    "item": {
+      "title": "Saint Barthélemy tenant sa peau",
+      "text": "Près de l'église, Fréminville décrit en 1835 une croix portant saint Barthélemy écorché, qui tient sa propre peau. Est-elle encore en place ? À vérifier sur place."
+    },
+    "score": 5,
+    "info": "frem-1835-i0085",
+    "sources": [
+      {
+        "label": "Chevalier de Fréminville, Antiquités de la Bretagne. Finistère, seconde partie (Cornouaille), Brest, 1835, p. 187",
+        "url": "https://archive.org/details/bub_gb_8k4bAAAAYAAJ"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "enclos-pleyben-camargue",
+    "place": "enclos-pleyben",
+    "type": "anecdote",
+    "title": "« Une Camargue sans soleil »",
+    "item": {
+      "title": "« Une Camargue sans soleil »",
+      "text": "Anatole Le Braz décrit la Plaine, ar Blénenn en breton, plateau marécageux vers Pleyben, comme « une Camargue sans soleil »."
+    },
+    "score": 5,
+    "info": "lebraz-1902-i0007",
+    "sources": [
+      {
+        "label": "Anatole Le Braz, La Légende de la mort chez les Bretons armoricains, Paris, Champion, 1902, t. I, p. 25, note",
+        "url": "https://archive.org/details/lalgendedelamo01lebruoft"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "enclos-pleyben-depot-bronze",
+    "place": "enclos-pleyben",
+    "type": "anecdote",
+    "title": "Lames d'épée à la Bouexière",
+    "item": {
+      "title": "Lames d'épée à la Bouexière",
+      "text": "Selon Marteville (1843), M. Fitzlen du Lézard découvrit à la Bouexière, à Pleyben, un dépôt de lames d'épée et de pointes de lance, sans doute de l'âge du bronze. À recouper (Inventaire, SAF)."
+    },
+    "score": 5,
+    "info": "marteville-1843-i0041",
+    "sources": [
+      {
+        "label": "Jean Ogée, Dictionnaire historique et géographique de la province de Bretagne, nouvelle édition revue par A. Marteville et P. Varin, Rennes, Molliex, 1843, t. II, art. Pleyben",
+        "url": "https://archive.org/details/bub_gb_HTHRAAAAMAAJ"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "enclos-pleyben-cordonnier",
+    "place": "enclos-pleyben",
+    "type": "anecdote",
+    "title": "Le cordonnier moqueur",
+    "item": {
+      "title": "Le cordonnier moqueur",
+      "text": "Le Braz raconte qu'un cordonnier de Pleyben, qui s'était moqué de la mort d'un ivrogne, fut puni à son tour. Récit à relire dans le livre avant tout usage."
+    },
+    "score": 3,
+    "info": "lebraz-1902-i0008",
+    "sources": [
+      {
+        "label": "Anatole Le Braz, La Légende de la mort chez les Bretons armoricains, Paris, Champion, 1902, t. II, p. 287",
+        "url": "https://archive.org/details/lalgendedelamo02lebruoft"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "enclos-pleyben-ardoise",
+    "place": "enclos-pleyben",
+    "type": "anecdote",
+    "title": "Ardoisières de Pleyben et de Lothey",
+    "item": {
+      "title": "Ardoisières de Pleyben et de Lothey",
+      "text": "Vers 1795, Cambry signale des carrières d'ardoise à Pleyben et à Lothey."
+    },
+    "score": 3,
+    "info": "cambry-1799-i0214",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. II, p. 214",
+        "url": "https://archive.org/details/voyagedanslefini02camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-fontaine-tetards",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Année de têtards, année de sardines",
+    "item": {
+      "title": "Année de têtards, année de sardines",
+      "text": "D'après Paul Sébillot, les femmes de pêcheurs de Tréboul allaient prier à la fontaine de Saint-Pierre-le-Pauvre. Les garçons y cherchaient à attraper un têtard, car le dicton disait : « Année de têtards, année de sardines ».",
+      "theme": "croyances"
+    },
+    "score": 7,
+    "info": "sebillot-1904-i0009",
+    "sources": [
+      {
+        "label": "Paul Sébillot, Le Folk-lore de France, t. II, Paris, Guilmoto, 1905, p. 205-206 (fontaine de Saint-Pierre-le-Pauvre)",
+        "url": "https://archive.org/details/lefolkloredefran02sbuoft"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-ermite-flimiou",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "L'ermite du Flimiou",
+    "item": {
+      "title": "L'ermite du Flimiou",
+      "text": "D'après Jacques Cambry, qui passe à Douarnenez en 1794, le rocher du Flimiou, qu'il écrit Fluminio, aurait été habité par un ermite : on voyait encore la porte et deux pignons de sa cellule. Un cantique breton imprimé, signé L. Derrien, raconte l'histoire d'un jeune gentilhomme jeté du haut d'un rocher par un oncle orgueilleux, entre Ris et Tresmalaouen. Grâce à la Vierge et à saint Corentin, la mer le porte sur le Flimiou, où il prie cinq ans. Un vieillard le ramène enfin à terre contre la moitié de son bien : c'était l'âme d'un pauvre homme qu'il avait fait enterrer avec ses derniers écus.",
+      "theme": "croyances"
+    },
+    "score": 7,
+    "info": "cambry-1799-i0227",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, Paris, an VII (1799), t. II, p. 278-283 (rocher de Fluminio et cantique)",
+        "url": "https://archive.org/details/voyagedanslefini02camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-merveilles-1794",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Les merveilles racontées par la mairie",
+    "item": {
+      "title": "Les merveilles racontées par la mairie",
+      "text": "En 1794, le maire et la municipalité de Douarnenez racontent à Jacques Cambry les « chimères » des campagnes, sans y croire eux-mêmes : un pêcheur de lançons poursuivi par un fanal sans porteur, des feux Saint-Elme sur les ormes du rivage, un tonneau de clous changés en pièces d'or, un taureau blanc qui fait mourir celui qui le frappe.",
+      "theme": "croyances"
+    },
+    "score": 6,
+    "info": "cambry-1799-i0232",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, Paris, an VII (1799), t. II, p. 295-297",
+        "url": "https://archive.org/details/voyagedanslefini02camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-sirene-raz",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "La sirène du Raz",
+    "item": {
+      "title": "La sirène du Raz",
+      "text": "D'après Cambry, un homme de Douarnenez aurait vu une sirène assise sur un rocher du Raz. Il s'avance pour la saisir : elle plonge, et une tempête jette aussitôt vingt bateaux à la côte. Un notable assure à Cambry que son propre père, en levant l'ancre à deux lieues du cap de la Chèvre, avait blessé le « mâle de la sirène ».",
+      "theme": "croyances"
+    },
+    "score": 6,
+    "info": "cambry-1799-i0233",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, Paris, an VII (1799), t. II, p. 297",
+        "url": "https://archive.org/details/voyagedanslefini02camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-sardines-quatre-millions",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Quatre millions de sardines par jour",
+    "item": {
+      "title": "Quatre millions de sardines par jour",
+      "text": "En 1877, la voyageuse anglaise Katharine Macquoid trouve la baie superbe mais la ville mal tenue et malodorante. D'après elle, on y prend plus de quatre millions de sardines par jour, de juin à décembre, et l'on se baigne sur une plage à deux milles environ de la ville.",
+      "theme": "vie-autrefois"
+    },
+    "score": 6,
+    "info": "macquoid-1877-i0033",
+    "sources": [
+      {
+        "label": "Katharine S. Macquoid, Through Brittany, Londres, Chatto & Windus, 1877, p. 305-307",
+        "url": "https://archive.org/details/throughbrittany00macqgoog"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-insignifiante",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "« Une des plus insignifiantes villes »",
+    "item": {
+      "title": "« Une des plus insignifiantes villes »",
+      "text": "En août 1894, le voyageur Ardouin-Dumazet trouve Douarnenez, 9 000 habitants et terminus de la voie normale du chemin de fer, « une des plus insignifiantes villes »… mais posée au bord d'une baie merveilleuse. Une ligne à voie étroite en part vers Audierne.",
+      "theme": "insolite"
+    },
+    "score": 6,
+    "info": "ardouin-1895-i0031",
+    "sources": [
+      {
+        "label": "V.-E. Ardouin-Dumazet, Voyage en France, 4e série, Berger-Levrault, 1895, p. 226-227",
+        "url": "https://archive.org/details/voyageenfrance04ardouoft"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-colonie-1880",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Des peintres à l'hôtel du Commerce",
+    "item": {
+      "title": "Des peintres à l'hôtel du Commerce",
+      "text": "En 1880, l'Anglais Henry Blackburn compte environ 9 000 habitants à Douarnenez. Du rivage, on regarde une flotte de plusieurs centaines de bateaux, et des peintres logent déjà à l'hôtel du Commerce, en petite colonie.",
+      "theme": "personnages"
+    },
+    "score": 6,
+    "info": "blackburn-1880-i0019",
+    "sources": [
+      {
+        "label": "Henry Blackburn, Breton Folk, Londres, Sampson Low, 1880, p. 118-119",
+        "url": "https://archive.org/details/cu31924028156440"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-chants-usines-1880",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Pieds nus et en chantant",
+    "item": {
+      "title": "Pieds nus et en chantant",
+      "text": "En 1880, Henry Blackburn décrit les femmes des usines, pieds nus, qui chantent des chansons bretonnes en travaillant, et les enfants qui mendient le long de la route de Quimper.",
+      "theme": "vie-autrefois"
+    },
+    "score": 6,
+    "info": "blackburn-1880-i0020",
+    "sources": [
+      {
+        "label": "Henry Blackburn, Breton Folk, Londres, Sampson Low, 1880, p. 120-121",
+        "url": "https://archive.org/details/cu31924028156440"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-flaubert",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Flaubert sous un ciel gris",
+    "item": {
+      "title": "Flaubert sous un ciel gris",
+      "text": "En 1847, Gustave Flaubert traverse Douarnenez sous un ciel gris : maisons basses, rues vides, un « pays pauvre et triste ».",
+      "theme": "personnages"
+    },
+    "score": 6,
+    "info": "flaubert-1847-i0025",
+    "sources": [
+      {
+        "label": "Gustave Flaubert, Par les champs et par les grèves (voyage de 1847), Wikisource, chapitre Douarnenez",
+        "url": "https://fr.wikisource.org/wiki/Par_les_champs_et_par_les_gr%C3%A8ves/Bretagne"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-veillee-place-mort",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Une place pour le mort",
+    "item": {
+      "title": "Une place pour le mort",
+      "text": "Selon Anatole Le Braz, dans la région de Douarnenez, la veillée du mort se terminait par un repas à minuit où l'on gardait une place pour le défunt. L'information lui venait de Quéménéven.",
+      "theme": "croyances"
+    },
+    "score": 6,
+    "info": "lebraz-1902-i0009",
+    "sources": [
+      {
+        "label": "Anatole Le Braz, La Légende de la mort chez les Bretons armoricains, Champion, 1902 (éd. 1923), t. I, p. 267",
+        "url": "https://archive.org/details/lalgendedelamo01lebruoft"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-arc-en-ciel",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Couper l'arc-en-ciel",
+    "item": {
+      "title": "Couper l'arc-en-ciel",
+      "text": "Paul Sébillot recueille à Douarnenez une formule pour « couper » l'arc-en-ciel : « L'arc-en-ciel sur son cheval porte un couteau dans sa bourse : coupe, coupe, ou je te couperai ». (Sébillot donne aussi la formule en breton.)",
+      "theme": "croyances"
+    },
+    "score": 6,
+    "info": "sebillot-1904-i0007",
+    "sources": [
+      {
+        "label": "Paul Sébillot, Le Folk-lore de France, t. II, Paris, Guilmoto, 1905, t. I, p. 117",
+        "url": "https://archive.org/details/lefolkloredefran02sbuoft"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-drague-interdite",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "La mousse grasse des sardines",
+    "item": {
+      "title": "La mousse grasse des sardines",
+      "text": "D'après Cambry (1794), la rogue, des œufs de morue, arrive de Norvège avec le goudron et les planches de sapin, la résine et le liège de Bayonne. La drague est interdite dans la baie, car elle détruirait une « mousse grasse » dont la sardine est friande.",
+      "theme": "vie-autrefois"
+    },
+    "score": 6,
+    "info": "cambry-1799-i0219",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, Paris, an VII (1799), t. II, p. 273-274",
+        "url": "https://archive.org/details/voyagedanslefini02camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-sainte-helene-messe",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "La messe à Sainte-Hélène",
+    "item": {
+      "title": "La messe à Sainte-Hélène",
+      "text": "En 1778, Ogée note que les habitants de Douarnenez entendent la messe à la chapelle Sainte-Hélène, car l'église paroissiale de Ploaré est à un tiers de lieue, plus d'un kilomètre.",
+      "theme": "vie-autrefois"
+    },
+    "score": 6,
+    "info": "ogee-1778-i0012",
+    "sources": [
+      {
+        "label": "Jean Ogée, Dictionnaire historique et géographique de la province de Bretagne, Nantes, Vatar, 1778, t. II, p. 73",
+        "url": "https://archive.org/details/dictionnairehist01og"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-sardine-pressee-1826",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Trente millions de sardines pour Nantes",
+    "item": {
+      "title": "Trente millions de sardines pour Nantes",
+      "text": "D'après Marteville, l'huile qui sort de la presse sert à préparer les cuirs, et le baril de sardines pressées se vend de 41 à 50 francs. De mai 1826 à novembre 1827, Nantes reçoit 30 106 000 sardines de Douarnenez, apportées par 702 bateaux.",
+      "theme": "vie-autrefois"
+    },
+    "score": 6,
+    "info": "marteville-1843-i0048",
+    "sources": [
+      {
+        "label": "A. Marteville et P. Varin, Dictionnaire historique et géographique de la province de Bretagne (d'après Ogée), Rennes, Molliex, 1843, t. I, article Douarnenez",
+        "url": "https://archive.org/details/bub_gb_DI8DAAAAYAAJ"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-an-II",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "L'année de la sardine",
+    "item": {
+      "title": "L'année de la sardine",
+      "text": "Selon Cambry, « jamais année ne fut aussi féconde en sardine que l'an II » (1793-1794). Le poisson frais part à cheval vers Quimper, Pont-Croix et Locronan.",
+      "theme": "vie-autrefois"
+    },
+    "score": 5,
+    "info": "cambry-1799-i0220",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, Paris, an VII (1799), t. II, p. 274",
+        "url": "https://archive.org/details/voyagedanslefini02camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-merlu-belgique",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Du merlu pour la Belgique",
+    "item": {
+      "title": "Du merlu pour la Belgique",
+      "text": "Après la saison de la sardine, d'après Marteville (1843), on fait sécher le merlu, exporté vers la Belgique. Les foires de Douarnenez se tiennent le 25 mars et le 24 décembre.",
+      "theme": "vie-autrefois"
+    },
+    "score": 5,
+    "info": "marteville-1843-i0049",
+    "sources": [
+      {
+        "label": "A. Marteville et P. Varin, Dictionnaire historique et géographique de la province de Bretagne (d'après Ogée), Rennes, Molliex, 1843, t. I, article Douarnenez",
+        "url": "https://archive.org/details/bub_gb_DI8DAAAAYAAJ"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-jetee-detaille",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Une jetée pour le Rosmeur",
+    "item": {
+      "title": "Une jetée pour le Rosmeur",
+      "text": "En 1794, Cambry rapporte le projet de l'ingénieur Détaille : une jetée de 60 toises, environ 120 mètres, lancée de la pointe du Rosmeur vers un rocher pour abriter le port. Il note que les chaussées du « grand et du petit port » sont en mauvais état.",
+      "theme": "patrimoine"
+    },
+    "score": 5,
+    "info": "cambry-1799-i0216",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, Paris, an VII (1799), t. II, p. 270",
+        "url": "https://archive.org/details/voyagedanslefini02camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-baie-1794",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "La baie mesurée en 1794",
+    "item": {
+      "title": "La baie mesurée en 1794",
+      "text": "Selon Cambry, la baie mesure six lieues et demie de l'entrée aux sables de Ris, avec 27 à 30 brasses de fond, et son ouverture fait deux lieues et demie entre le cap de la Chèvre et Luguené. À Morgat, il compte une vingtaine de maisons pour une centaine de magasins à sardines.",
+      "theme": "vie-autrefois"
+    },
+    "score": 5,
+    "info": "cambry-1799-i0217",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, Paris, an VII (1799), t. II, p. 271-273",
+        "url": "https://archive.org/details/voyagedanslefini02camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-viaduc-1908",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Un viaduc de 24 mètres",
+    "item": {
+      "title": "Un viaduc de 24 mètres",
+      "text": "En 1908, le guide Joanne signale le viaduc de 200 mètres de long et 24 de haut et la bénédiction de la mer à Tréboul en août. Il évoque aussi l'alcoolisme et la misère.",
+      "theme": "patrimoine"
+    },
+    "score": 5,
+    "info": "joanne-1908-i0017",
+    "sources": [
+      {
+        "label": "Paul Joanne, Itinéraire général de la France : Bretagne, Hachette, 1908, p. 418",
+        "url": "https://archive.org/details/itinerairegenera00joan"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-voyageur-1775",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "« Comme un bassin »",
+    "item": {
+      "title": "« Comme un bassin »",
+      "text": "Jules Trévédy cite un voyageur de 1775 qui voit « cinq ou six cents bateaux de Douarnenez ou de Crozon » couvrir chaque jour la baie, « comme un bassin » entre de hautes collines.",
+      "theme": "vie-autrefois"
+    },
+    "score": 5,
+    "info": "saf-1891-i0005",
+    "sources": [
+      {
+        "label": "Bulletin de la Société archéologique du Finistère, t. XVIII, 1891, p. 211 (Trévédy)",
+        "url": "https://societe-archeologique.du-finistere.org/bulletin/annee_1891.html"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-essor-penmarch",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Après Penmarc'h",
+    "item": {
+      "title": "Après Penmarc'h",
+      "text": "Pour Jules Trévédy et le vicomte de Blois, historiens du XIXe siècle, Douarnenez prend son essor quand Penmarc'h décline : ravagé par La Fontenelle, Penmarc'h perd ses pêcheurs, qui portent leur industrie à Douarnenez. C'est une thèse de leur époque : la fiche cite déjà des sardines de Douarnenez débarquées à Nantes dès 1575.",
+      "theme": "vie-autrefois"
+    },
+    "score": 5,
+    "info": "saf-1891-i0006",
+    "sources": [
+      {
+        "label": "Bulletin de la Société archéologique du Finistère, t. XVIII, 1891, p. LVI et 214 (Trévédy)",
+        "url": "https://societe-archeologique.du-finistere.org/bulletin/annee_1891.html"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-etymologie-1843",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Douar-enez plutôt que Douar-menez",
+    "item": {
+      "title": "Douar-enez plutôt que Douar-menez",
+      "text": "Marteville et Varin corrigent l'amiral Thévenard : le nom serait Douar-enez, « la terre de l'île », et non Douar-menez. Ils rapportent aussi l'avis de M. de Blois, pour qui Douarnenez doit son essor à la ruine de Penmarc'h.",
+      "theme": "langue"
+    },
+    "score": 5,
+    "info": "marteville-1843-i0046",
+    "sources": [
+      {
+        "label": "A. Marteville et P. Varin, Dictionnaire historique et géographique de la province de Bretagne (d'après Ogée), Rennes, Molliex, 1843, t. I, article Douarnenez",
+        "url": "https://archive.org/details/bub_gb_DI8DAAAAYAAJ"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-ys-444",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Ys engloutie en 444 ?",
+    "item": {
+      "title": "Ys engloutie en 444 ?",
+      "text": "Ogée (1778) rapporte que le chroniqueur Pierre Le Baud place ici la ville d'Ys, engloutie en 444, et qu'on voit à marée basse des ruines que la tradition appelle « murailles des Grecs ». Il cite aussi une chaussée pavée, « Nindabes », large de 70 pieds, de Carhaix au bec du Raz par Pouldavid. Date et chaussée relèvent de la tradition savante.",
+      "theme": "croyances"
+    },
+    "score": 5,
+    "info": "ogee-1778-i0013",
+    "sources": [
+      {
+        "label": "Jean Ogée, Dictionnaire historique et géographique de la province de Bretagne, Nantes, Vatar, 1778, t. II, p. 74",
+        "url": "https://archive.org/details/dictionnairehist01og"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-murs-sous-mer",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Des murs sous la mer ?",
+    "item": {
+      "title": "Des murs sous la mer ?",
+      "text": "Dans l'édition de 1836, Cambry rapporte qu'un pêcheur de la municipalité sentait des murs avec son ancre au large du Raz, et qu'on trouve à Ris, après les tempêtes, des troncs d'ormes noircis. Ces troncs évoquent une forêt submergée, pas une preuve de la ville d'Ys.",
+      "theme": "croyances"
+    },
+    "score": 5,
+    "info": "cambry-1799-i0238",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, éd. annotée par Émile Souvestre, Brest, 1836, p. 176-177",
+        "url": "https://archive.org/details/voyagedanslefini02camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-barzaz-ys",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Un chant d'Ys contesté",
+    "item": {
+      "title": "Un chant d'Ys contesté",
+      "text": "Paul Sébillot place la mort de Dahut à « Toul-Dahut ou Toul-al-C'huez, le Pertuis de la Clef », et rappelle que le folkloriste Luzel tenait pour fabriqué le chant d'Ys publié dans le Barzaz Breiz.",
+      "theme": "croyances"
+    },
+    "score": 5,
+    "info": "sebillot-1904-i0008",
+    "sources": [
+      {
+        "label": "Paul Sébillot, Le Folk-lore de France, t. II, Paris, Guilmoto, 1905, p. 42-49",
+        "url": "https://archive.org/details/lefolkloredefran02sbuoft"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-chapelle-saint-michel-le-brun",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Un tableau attribué à Le Brun",
+    "item": {
+      "title": "Un tableau attribué à Le Brun",
+      "text": "Le guide Joanne (1908) décrit la chapelle Saint-Michel de 1664, aux peintures de 1675, et un tableau qu'il attribue à Le Brun, montrant l'apparition de la Vierge à Michel Le Nobletz. L'attribution n'est pas vérifiée.",
+      "theme": "patrimoine"
+    },
+    "score": 4,
+    "info": "joanne-1908-i0019",
+    "sources": [
+      {
+        "label": "Paul Joanne, Itinéraire général de la France : Bretagne, Hachette, 1908, p. 419",
+        "url": "https://archive.org/details/itinerairegenera00joan"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-ile-tudy",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Pas un mot aux Ilotudyens",
+    "item": {
+      "title": "Pas un mot aux Ilotudyens",
+      "text": "Ardouin-Dumazet note que les pêcheurs de Douarnenez descendent jusqu'aux Sables-d'Olonne, et qu'en mer ils refusaient de répondre aux voyageurs venus de l'Île-Tudy.",
+      "theme": "insolite"
+    },
+    "score": 4,
+    "info": "ardouin-1895-i0033",
+    "sources": [
+      {
+        "label": "V.-E. Ardouin-Dumazet, Voyage en France, 4e série, Berger-Levrault, 1895, p. 193-194",
+        "url": "https://archive.org/details/voyageenfrance04ardouoft"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-billard",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Dormir sur le billard",
+    "item": {
+      "title": "Dormir sur le billard",
+      "text": "Selon Mrs Bury Palliser, pendant le pardon de Sainte-Anne-la-Palud, l'hôtel de Douarnenez était si plein qu'on dormait sur le billard.",
+      "theme": "insolite"
+    },
+    "score": 4,
+    "info": "palliser-1869-i0022",
+    "sources": [
+      {
+        "label": "Mrs Bury Palliser, Brittany & its byways, Londres, John Murray, 1869, p. 275",
+        "url": "https://archive.org/details/brittanyitsbywa01pallgoog"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-tombe-route",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Une croix pour l'assassiné",
+    "item": {
+      "title": "Une croix pour l'assassiné",
+      "text": "Anatole Le Braz signale sur la route de Quimper à Douarnenez la tombe d'un homme assassiné, où les passants plantaient une petite croix. (Ne pas reprendre le nom de la victime.)",
+      "theme": "croyances"
+    },
+    "score": 4,
+    "info": "lebraz-1902-i0011",
+    "sources": [
+      {
+        "label": "Anatole Le Braz, La Légende de la mort chez les Bretons armoricains, Champion, 1902 (éd. 1923), t. II, p. 2",
+        "url": "https://archive.org/details/lalgendedelamo01lebruoft"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-voie-ys",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Une voie vers Ys",
+    "item": {
+      "title": "Une voie vers Ys",
+      "text": "Fréminville (1835) reprend l'idée d'une voie pavée allant de Carhaix au rivage de Douarnenez et menant à la ville d'Ys. C'est une tradition savante, déjà évoquée sur la fiche des Plomarc'h (voie d'Ahès).",
+      "theme": "croyances"
+    },
+    "score": 4,
+    "info": "frem-1835-i0102",
+    "sources": [
+      {
+        "label": "Chevalier de Fréminville, Antiquités de la Bretagne. Finistère, seconde partie (Cornouaille), Brest, 1835, p. 60",
+        "url": "https://archive.org/details/bub_gb_8k4bAAAAYAAJ"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-cabotage-treboul",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Le cabotage de Tréboul",
+    "item": {
+      "title": "Le cabotage de Tréboul",
+      "text": "Selon Marteville (1843), Tréboul fait un cabotage de 700 à 800 tonneaux par an : il expédie de la pierre de taille et du poisson, et reçoit du sel et du bois de chauffage.",
+      "theme": "vie-autrefois"
+    },
+    "score": 4,
+    "info": "marteville-1843-i0054",
+    "sources": [
+      {
+        "label": "A. Marteville et P. Varin, Dictionnaire historique et géographique de la province de Bretagne (d'après Ogée), Rennes, Molliex, 1843-1853, t. II, article Poullan",
+        "url": "https://archive.org/details/bub_gb_QKQPAAAAQAAJ"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-ris-scorsonere",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Le jonc de Ris",
+    "item": {
+      "title": "Le jonc de Ris",
+      "text": "Cambry note en 1794 que le sable menace le vallon de Bodroch, que la scorsonère pousse sur les talus de Ris, et qu'un jonc local sert de mèche aux lampes.",
+      "theme": "vie-autrefois"
+    },
+    "score": 3,
+    "info": "cambry-1799-i0236",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, Paris, an VII (1799), t. II, p. 303",
+        "url": "https://archive.org/details/voyagedanslefini02camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-verif-fontaine-saint-pierre",
+    "place": "douarnenez",
+    "type": "note",
+    "title": "À vérifier : la fontaine de Saint-Pierre-le-Pauvre, à Tréboul, existe-t-elle encore ?",
+    "text": "Paul Sébillot (1905) décrit la fontaine de Saint-Pierre-le-Pauvre, à Tréboul, où priaient les femmes de pêcheurs (dicton « Année de têtards, année de sardines »). On ne sait pas si elle existe encore ni où elle se trouve exactement. Question à poser à la mairie ou à l'association Mémoire de la ville. Si elle existe, l'anecdote en réserve pourrait monter sur la fiche (critère « sur place »).",
+    "info": "sebillot-1904-i0009",
+    "sources": [
+      {
+        "label": "Paul Sébillot, Le Folk-lore de France, t. II, Paris, Guilmoto, 1905, p. 205-206",
+        "url": "https://archive.org/details/lefolkloredefran02sbuoft"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-verif-ploare-clocher",
+    "place": "douarnenez",
+    "type": "note",
+    "title": "À vérifier : hauteur et datation de l'église de Ploaré",
+    "text": "Hauteur du clocher : 55 mètres pour le guide Joanne (1908) et la notice reprise par Infobretagne (l'OCR de Marteville donne « S5 »), mais « plus de 65 mètres » dans une autre partie de la même notice Infobretagne. Datation : tour du début du XVe siècle selon Marteville, église du XVIe siècle selon Trévédy et Fréminville (inscriptions de 1553 à 1582 relevées par Infobretagne). Rien n'a été écrit sur la fiche à ce sujet : à trancher avec l'Inventaire du patrimoine ou la notice Mérimée.",
+    "sources": [
+      {
+        "label": "Infobretagne : Ploaré",
+        "url": "https://www.infobretagne.com/ploare.htm"
+      },
+      {
+        "label": "Paul Joanne, Itinéraire général de la France : Bretagne, Hachette, 1908, p. 417-418",
+        "url": "https://archive.org/details/itinerairegenera00joan"
+      },
+      {
+        "label": "A. Marteville et P. Varin, Dictionnaire historique et géographique de la province de Bretagne (d'après Ogée), Rennes, Molliex, 1843, t. I, article Ploaré",
+        "url": "https://archive.org/details/bub_gb_DI8DAAAAYAAJ"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-verif-ploare-oiseau",
+    "place": "douarnenez",
+    "type": "note",
+    "title": "À vérifier : l'oiseau sculpté de Ploaré",
+    "text": "Sur le portail ouest de Ploaré, l'oiseau qui fond sur les sardines est un « mesgoul » ou cormoran pour Katharine Macquoid (1877), un goéland pour Trévédy (1891) et pour la notice reprise par Infobretagne. Cambry (1794) appelle « loudat ou mouscoul » l'oiseau qui suit les bancs et croit y reconnaître l'albatros (sans doute à tort ; plutôt le fou de Bassan, comme sur le bas-relief de Sainte-Hélène). La fiche dit seulement « un oiseau » : à préciser sur place ou avec l'Inventaire.",
+    "info": "cambry-1799-i0221",
+    "sources": [
+      {
+        "label": "Katharine S. Macquoid, Through Brittany, Londres, Chatto & Windus, 1877, p. 310",
+        "url": "https://archive.org/details/throughbrittany00macqgoog"
+      },
+      {
+        "label": "Bulletin de la Société archéologique du Finistère, t. XVIII, 1891, p. 210 (Trévédy)",
+        "url": "https://societe-archeologique.du-finistere.org/bulletin/annee_1891.html"
+      },
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, Paris, an VII (1799), t. II, p. 275",
+        "url": "https://archive.org/details/voyagedanslefini02camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-verif-girondins",
+    "place": "douarnenez",
+    "type": "note",
+    "title": "À vérifier : le lieu de la cachette des Girondins",
+    "text": "Les Girondins proscrits réfugiés près de Douarnenez en 1793 : Cambry situe leur cachette sur une « terre de K… » près de Pouldavid, alors que Marteville et Macquoid parlent de Kervénargan, en Poullan. Pétion n'est cité que par Macquoid. À trancher avant toute mention sur une fiche (Douarnenez ou Poullan).",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, Paris, an VII (1799), t. II, (Girondins)",
+        "url": "https://archive.org/details/voyagedanslefini02camb"
+      },
+      {
+        "label": "A. Marteville et P. Varin, Dictionnaire historique et géographique de la province de Bretagne, 1843-1853, t. II, article Poullan (Kervénargan)",
+        "url": "https://archive.org/details/bub_gb_QKQPAAAAQAAJ"
+      },
+      {
+        "label": "Katharine S. Macquoid, Through Brittany, Londres, Chatto & Windus, 1877, (Girondins)",
+        "url": "https://archive.org/details/throughbrittany00macqgoog"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "douarnenez-verif-chapelle-saint-michel",
+    "place": "douarnenez",
+    "type": "note",
+    "title": "À vérifier : le tableau « de Le Brun » de la chapelle Saint-Michel",
+    "text": "Le guide Joanne (1908) attribue à Le Brun un tableau de la chapelle Saint-Michel montrant l'apparition de la Vierge à Michel Le Nobletz. Attribution non vérifiée : à voir avec la notice Palissy ou l'Inventaire avant toute mention.",
+    "info": "joanne-1908-i0019",
+    "sources": [
+      {
+        "label": "Paul Joanne, Itinéraire général de la France : Bretagne, Hachette, 1908, p. 419",
+        "url": "https://archive.org/details/itinerairegenera00joan"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "ile-tristan-massacre-paysans",
+    "place": "ile-tristan",
+    "type": "anecdote",
+    "title": "Le massacre des paysans (lieu à vérifier)",
+    "item": {
+      "title": "Le massacre des paysans",
+      "text": "Le chanoine Moreau, témoin de l'époque, raconte que les paysans soulevés contre La Fontenelle se rassemblent à Saint-Germain-Plougastel. Attirés dans une lande par une feinte, ils sont chargés par trois ou quatre cents cavaliers, et « il fut tué plus de mille cinq cents paysans ». Le sieur du Granec, l'un de leurs chefs, est mené prisonnier à Douarnenez.",
+      "theme": "guerres"
+    },
+    "score": 7,
+    "info": "moreau-1857-i0014",
+    "sources": [
+      {
+        "label": "Jean Moreau, Histoire de ce qui s'est passé en Bretagne durant les guerres de la Ligue, Saint-Brieuc, Prud'homme, 1857, p. 303-305",
+        "url": "https://archive.org/details/histoiredecequis00more"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "ile-tristan-tigre",
+    "place": "ile-tristan",
+    "type": "anecdote",
+    "title": "Un « tigre » devenu héros de roman",
+    "item": {
+      "title": "Un « tigre » devenu héros de roman",
+      "text": "En 1835, le chevalier de Fréminville traite La Fontenelle de « tigre » et regrette qu'un roman récent, « Gui Eder ou la Ligue en Bretagne », en ait fait un héros.",
+      "theme": "personnages"
+    },
+    "score": 6,
+    "info": "frem-1835-i0100",
+    "sources": [
+      {
+        "label": "Chevalier de Fréminville, Antiquités de la Bretagne. Finistère, seconde partie (Cornouaille), Brest, 1835, p. 61-62",
+        "url": "https://archive.org/details/bub_gb_8k4bAAAAYAAJ"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "ile-tristan-murs-souvestre",
+    "place": "ile-tristan",
+    "type": "anecdote",
+    "title": "Les murs de Tristan et l'ancre du pêcheur",
+    "item": {
+      "title": "Les murs de Tristan et l'ancre du pêcheur",
+      "text": "Dans l'édition de 1836 de Cambry, on lit qu'on voit sur Tristan des « pans de murs » de petits carreaux de granit liés d'un mortier très dur, et qu'un pêcheur de la municipalité sentait des murs avec son ancre au large du Raz. Ces récits ont nourri la légende d'Ys sans la prouver.",
+      "theme": "croyances"
+    },
+    "score": 5,
+    "info": "cambry-1799-i0238",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, éd. annotée par Émile Souvestre, Brest, 1836, p. 176-177",
+        "url": "https://archive.org/details/voyagedanslefini02camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "ile-tristan-corps-baie",
+    "place": "ile-tristan",
+    "type": "anecdote",
+    "title": "Les victimes jetées dans la baie",
+    "item": {
+      "title": "Les victimes jetées dans la baie",
+      "text": "Selon Mrs Bury Palliser (1869), La Fontenelle jetait dans la baie les corps de ses victimes. C'est une tradition rapportée par une voyageuse, sans source d'époque.",
+      "theme": "personnages"
+    },
+    "score": 4,
+    "info": "palliser-1869-i0021",
+    "sources": [
+      {
+        "label": "Mrs Bury Palliser, Brittany & its byways, Londres, John Murray, 1869, p. 270",
+        "url": "https://archive.org/details/brittanyitsbywa01pallgoog"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "ile-tristan-verif-rasement-1599",
+    "place": "ile-tristan",
+    "type": "note",
+    "title": "À vérifier : rasement des forts en 1599 ou en 1600 ?",
+    "text": "La fiche date le rasement des fortifications de La Fontenelle de 1600. Cambry écrit qu'Henri IV fit démolir « les forts de Douarnenez et de l'île de Tristan » en 1599 (l'OCR donne « 159ç »). Écart d'un an : à vérifier dans une source d'archives avant de trancher. La fiche n'a pas été modifiée.",
+    "info": "cambry-1799-i0226",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, Paris, an VII (1799), t. II, p. 277",
+        "url": "https://archive.org/details/voyagedanslefini02camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "ile-tristan-verif-menhir",
+    "place": "ile-tristan",
+    "type": "note",
+    "title": "À vérifier : le menhir de Tristan existe-t-il encore ?",
+    "text": "Un menhir est signalé sur l'île par Fréminville (1835 : une vingtaine de pieds, découvert à marée basse sur l'ancien isthme), Marteville (1843, d'après Fréminville), Sébillot (1905 : sur l'ancien isthme, découvert seulement aux grandes marées) et le guide Joanne (1908 : dans un enclos au bout du chemin du phare). On ne sait pas s'il s'agit du même monument, ni s'il existe encore. À noter aussi : la légende « Les murs de Keris » de la fiche parle, d'après Sébillot, d'un « dolmen » de l'ancien isthme, alors que l'info de cette passe lit « menhir » : à vérifier dans le texte de Sébillot. Question au Conservatoire du littoral ou à la Ville.",
+    "info": "frem-1835-i0099",
+    "sources": [
+      {
+        "label": "Chevalier de Fréminville, Antiquités de la Bretagne. Finistère, seconde partie (Cornouaille), Brest, 1835, p. 60-61",
+        "url": "https://archive.org/details/bub_gb_8k4bAAAAYAAJ"
+      },
+      {
+        "label": "Paul Joanne, Itinéraire général de la France : Bretagne, Hachette, 1908, p. 418-419",
+        "url": "https://archive.org/details/itinerairegenera00joan"
+      },
+      {
+        "label": "Paul Sébillot, Le Folk-lore de France, t. II, Paris, Guilmoto, 1905, p. 42-49",
+        "url": "https://archive.org/details/lefolkloredefran02sbuoft"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "plomarch-verif-pierre-roi-march",
+    "place": "plomarch",
+    "type": "note",
+    "title": "À vérifier : la pierre sculptée du roi Marc'h est-elle conservée ?",
+    "text": "En 1891, la Société archéologique du Finistère rapporte que la pierre portant la tête du roi Marc'h aux longues oreilles, retrouvée par le baron Halna du Fretay dans une ferme voisine, a été donnée « au musée » par M. de Penanros. Est-elle conservée au Musée départemental breton de Quimper ? Question à poser au musée. Si oui, la légende de la fiche peut le dire et l'anecdote gagner le critère « sur place ».",
+    "info": "saf-1891-i0001",
+    "sources": [
+      {
+        "label": "Bulletin de la Société archéologique du Finistère, t. XVIII, 1891, procès-verbaux, p. LV-LVI",
+        "url": "https://societe-archeologique.du-finistere.org/bulletin/annee_1891.html"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "port-musee-chaussee-uliac",
+    "place": "port-musee",
+    "type": "anecdote",
+    "title": "La chaussée d'Uliac",
+    "item": {
+      "title": "La chaussée d'Uliac",
+      "text": "En 1794, Cambry décrit la chaussée d'Uliac : 100 pieds de long, 30 de large, en gros blocs de granit posés à sec. Il conseille aussi de faire sauter des rochers au nord-est de Tristan pour faciliter l'entrée du port.",
+      "theme": "patrimoine"
+    },
+    "score": 4,
+    "info": "cambry-1799-i0235",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, Paris, an VII (1799), t. II, p. 302",
+        "url": "https://archive.org/details/voyagedanslefini02camb"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "diable-du-juch-verif-massacre",
+    "place": "diable-du-juch",
+    "type": "note",
+    "title": "À vérifier : lieu du massacre des 1 500 paysans (1595)",
+    "text": "La frise de la fiche dit, d'après l'historien Jean Baudry (1920), que les troupes de La Fontenelle massacrent 1 500 paysans « dans la lande du Juch ». Ogée (1778) le place aussi « aux environs du Juch ». Mais le chanoine Moreau, témoin de l'époque, situe le rassemblement des paysans et le massacre à Saint-Germain-Plougastel (Plogastel-Saint-Germain), p. 303-305. La fiche n'a pas été modifiée : à trancher (Moreau étant la source contemporaine).",
+    "info": "ogee-1778-i0015",
+    "sources": [
+      {
+        "label": "Jean Ogée, Dictionnaire historique et géographique de la province de Bretagne, Nantes, Vatar, 1778, t. II, p. 75",
+        "url": "https://archive.org/details/dictionnairehist01og"
+      },
+      {
+        "label": "Jean Moreau, Histoire de ce qui s'est passé en Bretagne durant les guerres de la Ligue, Saint-Brieuc, Prud'homme, 1857, p. 303-305",
+        "url": "https://archive.org/details/histoiredecequis00more"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
+  },
+  {
+    "id": "diable-du-juch-pardon-1908",
+    "place": "diable-du-juch",
+    "type": "anecdote",
+    "title": "Un pardon pittoresque",
+    "item": {
+      "title": "Un pardon pittoresque",
+      "text": "Pour le guide Joanne (1908), le pardon du Juch, le 15 août, est pittoresque.",
+      "theme": "vie-autrefois"
+    },
+    "score": 3,
+    "info": "joanne-1908-i0023",
+    "sources": [
+      {
+        "label": "Paul Joanne, Itinéraire général de la France : Bretagne, Hachette, 1908, p. 421",
+        "url": "https://archive.org/details/itinerairegenera00joan"
+      }
+    ],
+    "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
   }
 ];
