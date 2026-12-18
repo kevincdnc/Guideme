@@ -64,15 +64,16 @@ const MapView = forwardRef(function MapView({ onZoomChange, places, selectedId, 
   onOpenRef.current = onOpenPlace;
 
   useImperativeHandle(ref, () => ({
-    focusOn(coords, factor = 1.2) {
+    // reset : retour depuis une fiche, au zoom par défaut de la carte (et non au zoom en cours)
+    focusOn(coords, factor = 1.2, reset = false) {
       const m = map.current;
       if (!m) return;
-      const zoom = Math.min(m.getMaxZoom(), m.getZoom() + Math.log2(factor));
+      const z0 = view.current.z0 ?? view.current.home?.zoom ?? m.getZoom();
+      const zoom = Math.min(m.getMaxZoom(), (reset ? z0 : m.getZoom()) + Math.log2(factor));
       if (window.innerWidth < 900) {
         // Mobile : zoom 130 % (ou le zoom en cours s'il est déjà plus fort), lieu + pop-over centrés
         // entre la barre GuideMe et le panneau blanc du bas ; glissement court (pas de « vol » en arc)
-        const z0 = view.current.z0 ?? view.current.home?.zoom ?? m.getZoom();
-        const target = Math.min(m.getMaxZoom(), Math.max(m.getZoom(), z0 + Math.log2(1.3)));
+        const target = Math.min(m.getMaxZoom(), reset ? z0 + Math.log2(1.3) : Math.max(m.getZoom(), z0 + Math.log2(1.3)));
         const bar = document.querySelector('.topbar')?.getBoundingClientRect();
         const panel = document.querySelector('.rail-wrap')?.getBoundingClientRect();
         const h = m.getContainer().clientHeight;

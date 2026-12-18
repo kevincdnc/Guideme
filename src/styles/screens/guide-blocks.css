@@ -2783,3 +2783,15 @@
     font-size: var(--fs-base);
   }
 }
+
+/* mobile : titres des anecdotes, des légendes et de leurs aperçus un cran plus petits (16 px),
+   à la taille des titres des médailles (.uniq-title) */
+@media (max-width: 899px) {
+  .chap-entry h3,
+  .anec-card h3 {
+    font-size: var(--fs-lg);
+  }
+  .lg-body .lg-title {
+    font-size: var(--fs-lg) !important; /* .lg-title fixe sa police en !important */
+  }
+}

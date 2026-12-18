@@ -25,9 +25,18 @@ const isFr = (t) => {
 const words = (t) => new Set(String(t).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').match(/[a-z0-9]{4,}/g) || []);
 const overlap = (a, b) => { const A = words(a), B = words(b); if (!A.size || !B.size) return 0; let n = 0; B.forEach((w) => { if (A.has(w)) n += 1; }); return n / B.size; };
 
+// légende sans intérêt pour le lecteur : nom de fichier (« 18020152094_3a9b612187_b »), dimensions
+// (« 1200×680 »), identifiant encodé : un seul « mot » avec chiffres, tirets bas ou très long
+const isJunk = (t) => {
+  const s = String(t || '').trim();
+  if (/^\d+\s*[×x]\s*\d+$/i.test(s)) return true;
+  return !/\s/.test(s) && (/[\d_]/.test(s) || s.length > 16);
+};
+
 export function mediaInfo(it) {
   const m = META[fileOf(it.src)] || null;
-  const caption = it.caption || (m && (isFr(m.description) ? m.description : m.titre)) || '';
+  const raw = it.caption || (m && (isFr(m.description) ? m.description : m.titre)) || '';
+  const caption = isJunk(raw) ? '' : raw;
   // description d'origine, si elle apporte du contexte en plus de la légende
   const description = m && m.description && isFr(m.description) && m.description !== caption && overlap(caption, m.description) < 0.7 ? m.description : '';
   const team = /GuideMe/.test(it.credit || '');

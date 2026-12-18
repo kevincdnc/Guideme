@@ -55,6 +55,25 @@
   font-size: var(--fs-sm);
   color: var(--ink-3);
 }
+/* mobile : légende plus discrète sous les photos (2 lignes au plus, sans la description longue) */
+@media (max-width: 899px) {
+  .gallery-item figcaption span {
+    font-size: var(--fs-sm);
+    color: var(--ink-2);
+    overflow-wrap: anywhere;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .gallery .gallery-item figcaption .gallery-desc {
+    display: none;
+  }
+  .gallery-item figcaption small {
+    font-size: var(--fs-xs);
+    overflow-wrap: anywhere;
+  }
+}
 .gallery-item figcaption .gallery-desc {
   font-size: var(--fs-md);
   line-height: var(--lh-snug);

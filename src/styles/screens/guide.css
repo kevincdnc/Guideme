@@ -1135,7 +1135,8 @@ details.sources[open] > summary {
   }
   /* photos dans la colonne de la fiche, coins arrondis ; le filet blanc de 1 px reste entre les photos */
   .guide--full .guide-scroll > .hero-strip {
-    width: min(100% - var(--sp-48), var(--modal-w) - var(--sp-48), var(--fiche-w));
+    /* 8 px de plus que le contenu de chaque côté */
+    width: calc(min(100% - var(--sp-48), var(--modal-w) - var(--sp-48), var(--fiche-w)) + var(--sp-16));
     margin: var(--sp-24) auto 0;
     border-radius: var(--r-md);
     overflow: hidden;
@@ -1143,11 +1144,25 @@ details.sources[open] > summary {
   .guide--full .hero-strip-track {
     height: calc(var(--sp-80) * 3);
   }
-  /* même bouton Déjà visité en haut de page et dans la barre de lecture : il ne bouge pas au défilement */
+  /* Déjà visité + to-do à la largeur de la colonne de droite (carte d'identité), en haut de page comme dans
+     la barre de lecture : le bouton Déjà visité prend la place restante, texte et case centrés */
+  .guide--full .guide-top .guide-actions,
+  .guide--modal.guide--full .guide-bar.is-compact .bar-actions {
+    flex: none;
+    width: var(--aside-w);
+  }
   .guide--full .guide-top .visit-btn,
   .guide--full .bar-actions .visit-btn {
-    flex: none;
-    width: calc(var(--sp-80) * 2 + var(--sp-40));
+    flex: 1;
+    min-width: 0;
+    justify-content: center;
+  }
+  /* 3 photos de même largeur qui remplissent tout le bloc (2 filets blancs de 1 px entre elles) */
+  .guide--full .hero-strip-item.hero-uni {
+    flex: 0 0 calc((100% - var(--sp-2)) / 3);
+    width: auto;
+    min-width: 0;
+    aspect-ratio: auto !important;
   }
   .guide--full .guide-top .action-btn {
     height: 38px;
@@ -1267,7 +1282,29 @@ details.sources[open] > summary {
   color: inherit;
   text-decoration: none;
 }
-.mcrumbs [aria-current] {
+/* mobile : menu d'un territoire ouvert au tap, à la largeur du fil (jamais coupé par l'écran) */
+.mcrumbs {
+  position: relative;
+}
+.mcrumbs .crumb-terr {
+  position: static;
+  display: inline-flex;
+  align-items: center;
+}
+.mcrumbs .crumb-terr.is-open > a {
+  color: var(--ink);
+}
+.mcrumbs .crumb-pop {
+  display: flex;
+  top: calc(100% + var(--sp-8));
+  left: 0;
+  right: 0;
+  width: auto;
+}
+.mcrumbs .crumb-pop svg {
+  opacity: .7;
+}
+.mcrumbs > [aria-current] {
   color: var(--ink);
   font-weight: var(--fw-semibold);
 }
@@ -1426,7 +1463,7 @@ details.sources[open] > summary {
   overflow-y: auto;
   scrollbar-width: thin;
 }
-.crumbs .crumb-row {
+.crumb-pop .crumb-row {
   display: flex;
   align-items: center;
   gap: var(--sp-12);
@@ -1434,10 +1471,10 @@ details.sources[open] > summary {
   border-radius: var(--r-sm);
   opacity: 1;
 }
-.crumbs .crumb-row:hover {
+.crumb-pop .crumb-row:hover {
   background: var(--white-a8);
 }
-.crumbs .crumb-row.is-current {
+.crumb-pop .crumb-row.is-current {
   background: var(--white-a15);
   cursor: default;
 }
@@ -1488,7 +1525,7 @@ details.sources[open] > summary {
   background: var(--green-500);
   color: var(--g-0);
 }
-.crumbs .crumb-row-done svg {
+.crumb-pop .crumb-row-done svg {
   opacity: 1;
 }
 /* pied : « Voir sur la carte » en bouton blanc, puis la page du territoire et l'Explorer, plus discrets */
@@ -1517,7 +1554,7 @@ details.sources[open] > summary {
 .crumb-pop-cta:hover {
   background: var(--white-a15);
 }
-.crumbs .crumb-pop-ghost {
+.crumb-pop .crumb-pop-ghost {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1531,10 +1568,10 @@ details.sources[open] > summary {
   white-space: nowrap;
   opacity: 1;
 }
-.crumbs .crumb-pop-ghost:hover {
+.crumb-pop .crumb-pop-ghost:hover {
   background: var(--white-a15);
 }
-.crumbs .crumb-pop-ghost svg {
+.crumb-pop .crumb-pop-ghost svg {
   opacity: 1;
 }
 

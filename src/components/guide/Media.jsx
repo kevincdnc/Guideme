@@ -18,7 +18,7 @@ function Gallery({ items, onOpen, variant }) {
           </button>
           {(() => { const m = mediaInfo(it); return (
             <figcaption>
-              <span>{m.caption}</span>
+              {m.caption && <span>{m.caption}</span>}
               {m.description && <span className="gallery-desc">{m.description}</span>}
               <small>{m.line}</small>
             </figcaption>

@@ -16,6 +16,7 @@ const GeoPrompt = lazy(() => import('./components/GeoPrompt.jsx'));
 const Auth = lazy(() => import('./components/Auth.jsx'));
 import Icon from './components/Icon.jsx';
 import TypeIcon from './components/TypeIcon.jsx';
+import { TYPE_ICONS } from './data/typeIcons.js';
 import Brand, { BrandLoader } from './components/Brand.jsx';
 import PlaceCard from './components/PlaceCard.jsx';
 import ProgressFlag from './components/ProgressFlag.jsx';
@@ -406,14 +407,14 @@ export default function App() {
 
   const selectedRef = useRef(selected);
   selectedRef.current = selected;
-  const select = useCallback((id, fromMarker) => {
+  const select = useCallback((id, fromMarker, resetZoom = false) => {
     // Deuxième clic sur le repère d'un lieu disponible : ouvre la fiche
     if (fromMarker && id && id === selectedRef.current && getPlace(id).available) { open(id); return; }
     setSelected(id);
     if (!id) return;
     const p = getPlace(id);
     // Focus : on recentre sur le lieu avec un léger zoom (+20 %) depuis la vue actuelle
-    mapRef.current?.focusOn(p.coords, 1.2);
+    mapRef.current?.focusOn(p.coords, 1.2, resetZoom);
     // Desktop : clic sur un repère → la carte correspondante défile dans la liste de gauche
     if (fromMarker) {
       const side = document.querySelector(`.sidebar .place-card[data-id="${id}"]`);
@@ -444,7 +445,7 @@ export default function App() {
     const t = pendingMap.current; pendingMap.current = null;
     setSelected(null); // lieu : re-sélection (la pop-over s'ouvre à nouveau) ; région : aucune pop-over
     let timer;
-    const off = when('mapReady', () => { timer = setTimeout(() => (t.id ? select(t.id) : showRegion(t.region)), 160); });
+    const off = when('mapReady', () => { timer = setTimeout(() => (t.id ? select(t.id, false, true) : showRegion(t.region)), 160); });
     return () => { off(); clearTimeout(timer); };
   }, [place]); // eslint-disable-line react-hooks/exhaustive-deps
   // Explorer : page entière (guideme.bzh/explorer/), au-dessus de la carte. Ouverte depuis une fiche, la jauge
@@ -694,7 +695,7 @@ export default function App() {
           onTag={changeTag} onZone={changeZone} onTypes={changeTypes} onProts={changeProts} onClear={clearFilters} onClose={() => setFiltersOpen(false)} />
       )}
       {welcomeOpen && !place && !exploring && <Welcome onClose={closeWelcome} region={landing} />}
-      {cheer && <div className={`cheer ${cheer.big ? 'is-big' : ''}`} role="status" key={cheer.title + visited.length}><span className="cheer-ico">{cheer.big ? <Icon name="trophy" size={18} /> : cheer.type ? <TypeIcon name={cheer.type} size={22} mono="var(--green-500)" /> : <Icon name="check" size={16} stroke={3} />}</span><span className="cheer-txt"><strong>{cheer.title}</strong><small>{cheer.text}</small></span>{cheer.region && <span className="cheer-flag"><TerritoryFlag region={cheer.region} /></span>}</div>}
+      {cheer && <div className={`cheer ${cheer.big ? 'is-big' : ''}`} role="status" key={cheer.title + visited.length}><span className="cheer-ico">{cheer.big ? <Icon name="trophy" size={18} /> : cheer.type && TYPE_ICONS[cheer.type] ? <TypeIcon name={cheer.type} size={22} mono="var(--green-500)" /> : <Icon name="check" size={16} stroke={3} />}</span><span className="cheer-txt"><strong>{cheer.title}</strong><small>{cheer.text}</small></span>{cheer.region && <span className="cheer-flag"><TerritoryFlag region={cheer.region} /></span>}</div>}
       {place && desktop && (
         // Ordinateur : la barre GuideMe reste à sa place et s'élargit sur toute la largeur au-dessus de la fiche
         <header className={`brand-bar fiche-bar ${sawMap.current ? 'is-from-map' : ''}`} onClickCapture={logoToMap}>
@@ -710,7 +711,7 @@ export default function App() {
         crumbs={desktop
           // ordinateur : Carte › grand pays › pays › lieu (listes au survol des territoires), au-dessus du titre
           ? <div className="guide-crumbs"><FicheCrumbs place={place} visited={visited} onMap={toMap} onMapRegion={goMapRegion} onOpen={open} onExplore={openExplorer} /></div>
-          : <MobileCrumbs place={place} onMap={toMap} />}
+          : <MobileCrumbs place={place} visited={visited} onMap={toMap} onMapRegion={goMapRegion} onOpen={open} onExplore={openExplorer} />}
         top={desktop ? null : (
           // Mobile : barre GuideMe en haut de la fiche (logo, carte, jauge, compte), qui défile avec la page
           <header className="topbar topbar--fiche" onClickCapture={logoToMap}>

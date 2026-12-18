@@ -564,6 +564,8 @@ svg.type-icon {
 .has-pop:focus-visible .pop {
   display: flex;
 }
+/* bouton collé au bord droit (to-do list) : bulle calée à droite, jamais coupée par l'écran */
+.guide-actions .fav-btn.has-pop .pop,
 .bar-actions .has-pop .pop {
   left: auto;
   right: -4px;

@@ -647,6 +647,12 @@
 @media (max-width: 899px) {
   .cheer {
     bottom: calc(var(--rail-h, 170px) + 12px);
+    width: calc(100vw - var(--sp-32));
+    max-width: none;
+  }
+  /* sur une fiche : en bas de l'écran (pas de rail de cartes) */
+  .app.has-guide .cheer {
+    bottom: calc(var(--sp-16) + var(--safe-bottom, 0px));
   }
 }
 @media (prefers-reduced-motion: reduce) {

@@ -3,7 +3,7 @@
 // puis la liste (pays : ses pépites ; grand pays : les plus proches du lieu, hors du pays), et en bas
 // « Voir sur la carte » (action principale), puis « Explorer la liste ».
 // Un clic sur un territoire ouvre sa page pays (pays/<id>/).
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { PLACES, grandPaysOf, regionOf } from '../data/placesLight.js';
 import { nearbyPlaces } from '../data/links.js';
 import { sized } from '../lib/img.js';
@@ -93,17 +93,48 @@ export default function FicheCrumbs({ place, visited, onMap, onMapRegion, onOpen
   );
 }
 
-// Mobile : fil d'Ariane sous les photos (Carte › grand pays › pays › lieu), en petit et sans drapeaux
-export function MobileCrumbs({ place, onMap }) {
+// Mobile : fil d'Ariane sous les photos (Carte › grand pays › pays › lieu), en petit et sans drapeaux.
+// Un tap sur un territoire ouvre le même menu que sur ordinateur (à la largeur de la colonne, jamais coupé) ;
+// un tap ailleurs ou un second tap le referme.
+export function MobileCrumbs({ place, visited = [], onMap, onMapRegion, onOpen, onExplore }) {
   const region = regionOf(place.id);
   const gp = grandPaysOf(region);
+  const spots = useMemo(() => (region ? listOf(region) : []), [region]);
+  const gpAll = useMemo(() => (gp ? gp.pays.flatMap(listOf) : []), [gp]);
+  const [openId, setOpenId] = useState(null);
+  const nav = useRef(null);
+  const around = useMemo(() => (gp && openId === gp.id ? nearbyPlaces(place, 40).filter(({ place: p }) => gp.ids.includes(p.id) && !region.ids.includes(p.id)).slice(0, 5) : []), [place, gp, region, openId]);
+  useEffect(() => { setOpenId(null); }, [place.id]);
+  useEffect(() => {
+    if (!openId) return undefined;
+    const out = (e) => { if (!nav.current?.contains(e.target)) setOpenId(null); };
+    const esc = (e) => { if (e.key === 'Escape') setOpenId(null); };
+    document.addEventListener('pointerdown', out);
+    window.addEventListener('keydown', esc);
+    return () => { document.removeEventListener('pointerdown', out); window.removeEventListener('keydown', esc); };
+  }, [openId]);
+  const shut = (fn) => (...a) => { setOpenId(null); fn?.(...a); };
   const sep = <span className="crumb-sep" aria-hidden="true">/</span>;
-  const terr = (r) => <a href={`${BASE}pays/${r.id}/`}>{r.label}</a>;
+  const terr = (r, menu) => (
+    <span className={`crumb-terr ${openId === r.id ? 'is-open' : ''}`}>
+      <a href={`${BASE}pays/${r.id}/`} aria-haspopup="true" aria-expanded={openId === r.id}
+        onClick={(e) => { if (!plainClick(e)) return; e.preventDefault(); setOpenId((o) => (o === r.id ? null : r.id)); }}>{r.label}</a>
+      {openId === r.id && menu}
+    </span>
+  );
   return (
-    <nav className="mcrumbs" aria-label="Fil d'Ariane">
+    <nav className="mcrumbs" ref={nav} aria-label="Fil d'Ariane">
       <a href={BASE} data-track="fil-carte" onClick={(e) => { if (plainClick(e)) { e.preventDefault(); onMap(); } }}>Carte</a>
-      {gp && <>{sep}{terr(gp)}</>}
-      {region && <>{sep}{terr(region)}</>}
+      {gp && <>{sep}{terr(gp, (
+        <Menu r={gp} all={gpAll} visited={visited} label="Les plus proches d'ici"
+          rows={around.map(({ place: p, km }) => <Row key={p.id} p={p} km={km} visited={visited.includes(p.id)} onOpen={shut(onOpen)} />)}
+          onMap={shut(() => onMapRegion(gp))} onExplore={shut(onExplore)} />
+      ))}</>}
+      {region && <>{sep}{terr(region, (
+        <Menu r={region} all={spots} visited={visited} label={`Les pépites ${zoneDe(region.id) || `de ${region.label}`}`}
+          rows={spots.map((p) => <Row key={p.id} p={p} current={p.id === place.id} visited={visited.includes(p.id)} onOpen={shut(onOpen)} />)}
+          onMap={shut(() => onMapRegion(region))} onExplore={shut(onExplore)} />
+      ))}</>}
       {sep}<span aria-current="page">{place.shortTitle}</span>
     </nav>
   );
