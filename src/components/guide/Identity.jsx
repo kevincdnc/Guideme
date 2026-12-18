@@ -184,10 +184,14 @@ const tagIcon = (label) => (/parking/i.test(label) ? 'parking' : /toilettes|\bwc
 export function VisitTags({ place }) {
   const tags = place.visit?.tags || [];
   if (!place.access && !tags.length) return null;
+  // les tags jaunes (payant, accès partiel) passent devant, l'ordre est gardé pour le reste
+  const items = [
+    ...(place.access ? [{ label: place.access.label, tone: ACCESS_TONE[place.access.level], icon: <AccessIcon level={place.access.level} /> }] : []),
+    ...tags.map((t) => ({ label: t.label, tone: t.tone || 'neutral', icon: tagIcon(t.label) && <GoIcon name={tagIcon(t.label)} size={14} /> })),
+  ].sort((a, b) => (b.tone === 'paid') - (a.tone === 'paid'));
   return (
     <ul className="visit-tags" aria-label="En bref">
-      {place.access && <li className={`info-tag info-tag--${ACCESS_TONE[place.access.level]}`}><AccessIcon level={place.access.level} />{place.access.label}</li>}
-      {tags.map((t) => <li key={t.label} className={`info-tag info-tag--${t.tone || 'neutral'}`}>{tagIcon(t.label) && <GoIcon name={tagIcon(t.label)} size={14} />}{t.label}</li>)}
+      {items.map((t) => <li key={t.label} className={`info-tag info-tag--${t.tone}`}>{t.icon}{t.label}</li>)}
     </ul>
   );
 }

@@ -236,9 +236,11 @@
     align-self: center;
     width: auto;
   }
-  /* bouton à la largeur de son texte, 24 px de chaque côté */
+  /* bouton à la largeur de son texte, plus discret : hauteur et texte des tags */
   .go-block .go-btn {
-    padding: 0 var(--sp-24);
+    height: var(--tag-h);
+    padding: 0 var(--sp-16);
+    font-size: var(--fs-base);
   }
   .go-block .visit-tags {
     grid-area: 2 / 1 / 3 / 3;
