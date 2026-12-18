@@ -51,7 +51,7 @@ export const REGIONS = GRANDS_PAYS.flatMap((g) => g.pays);
 export const regionOf = (id) => REGIONS.find((r) => r.ids.includes(id));
 
 // Ordre « exceptionnel → moins exceptionnel » (classement éditorial de la liste des 100, à affiner)
-export const RANK = ['pointe-du-raz', 'phare-ile-vierge', 'phare-ar-men', 'phare-jument', 'phare-vieille', 'locronan', 'phare-creach',
-  'phare-tevennec', 'phare-eckmuhl', 'phare-kereon', 'concarneau', 'phare-saint-mathieu', 'menez-dregan', 'phare-petit-minou', 'ile-de-sein',
+export const RANK = ['pointe-du-raz', 'ile-de-sein', 'phare-ile-vierge', 'phare-ar-men', 'menez-dregan', 'phare-jument', 'phare-vieille', 'locronan', 'phare-creach',
+  'phare-tevennec', 'phare-eckmuhl', 'phare-kereon', 'concarneau', 'phare-saint-mathieu', 'phare-petit-minou',
   'pointe-du-van', 'baie-des-trepasses', 'pont-aven', 'phare-kermorvan', 'phare-stiff', 'phare-penfret', 'phare-sein', 'douarnenez',
   'audierne', 'phare-four', 'phare-pierres-noires', 'phare-batz', 'phare-trezien', 'phare-portzic', 'pointe-du-millier'];
