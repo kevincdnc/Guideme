@@ -222,6 +222,8 @@ export default {
       poster: 'https://fresques.ina.fr/ouest-en-memoire/media/imagette/512x384/Region00889',
     },
   ],
+  // Y aller : toilettes publiques de la ville en bord d'Odet, devant le musée de la Faïence
+  visit: { tags: [{ label: 'Toilettes', tone: 'free' }] },
   practical: [
     { icon: 'church', title: "L'église", text: "Place Bérardier. Ouverte en journée, en général de 10h à 18h. Pardon le 15 août. En juillet et en août, des guides de l'association SPREV y accueillent les visiteurs." },
     { icon: 'pin', title: 'Faïence', text: "Les ateliers de la faïencerie Henriot-Quimper se visitent d'avril à septembre ; la boutique est ouverte toute l'année. Le musée de la Faïence, 14 rue Jean-Baptiste-Bousquet, ouvre lui aussi d'avril à septembre." },
@@ -285,6 +287,7 @@ export default {
     { label: 'Wikipédia : Église Notre-Dame de Locmaria', url: 'https://fr.wikipedia.org/wiki/%C3%89glise_Notre-Dame_de_Locmaria' },
     { label: "Infobretagne : J. Trévédy, auditoires des justices et fourches patibulaires de Quimper (carcan de la prieure, 1679)", url: 'https://www.infobretagne.com/quimper-justice-fourches-patibulaires.htm' },
     { label: "Marie-Christine Biet, Quimper d'antan, HC Éditions, 2012, p. 74 ; p. 72" },
+    { label: 'Ville de Quimper : carte des toilettes publiques à Quimper (toilettes)', url: 'https://www.quimper.bzh/cms_viewFile.php?idtf=54805&path=Carte-des-toilettes-publics-a-Quimper.pdf' },
   ],
   pois: [],
 };
