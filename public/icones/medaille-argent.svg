@@ -2,10 +2,10 @@
   <!-- Médaille GuideMe (argent) : pièce douce, comme le livre et le feu. Tranche, face, lumières, étoile. Couleurs dans les dégradés. -->
   <defs>
     <!-- tranche : plus foncée sur les côtés -->
-    <linearGradient id="tranche" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#626B78"/><stop offset=".18" stop-color="#9AA3AF"/><stop offset=".55" stop-color="#9AA3AF"/><stop offset="1" stop-color="#626B78"/></linearGradient>
+    <linearGradient id="tranche" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#535C69"/><stop offset=".18" stop-color="#7E8895"/><stop offset=".55" stop-color="#7E8895"/><stop offset="1" stop-color="#535C69"/></linearGradient>
     <!-- face : bande claire à gauche, comme la couverture du livre -->
-    <linearGradient id="face" x1="0" y1="0" x2="1" y2=".35"><stop offset="0" stop-color="#A9B1BC"/><stop offset=".08" stop-color="#E2E7EC"/><stop offset=".22" stop-color="#F7F9FB"/><stop offset=".45" stop-color="#D3D9E0"/><stop offset=".85" stop-color="#C3CAD3"/><stop offset="1" stop-color="#A9B1BC"/></linearGradient>
-    <linearGradient id="face-lumiere" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".6"/><stop offset=".2" stop-color="#FFFFFF" stop-opacity="0"/><stop offset=".85" stop-color="#8E97A4" stop-opacity="0"/><stop offset="1" stop-color="#8E97A4" stop-opacity=".45"/></linearGradient>
+    <linearGradient id="face" x1="0" y1="0" x2="1" y2=".35"><stop offset="0" stop-color="#8E98A5"/><stop offset=".08" stop-color="#CDD4DC"/><stop offset=".22" stop-color="#E6EAEE"/><stop offset=".45" stop-color="#B7C0CB"/><stop offset=".85" stop-color="#A6B0BC"/><stop offset="1" stop-color="#8E98A5"/></linearGradient>
+    <linearGradient id="face-lumiere" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2F4F7" stop-opacity=".6"/><stop offset=".2" stop-color="#F2F4F7" stop-opacity="0"/><stop offset=".85" stop-color="#6E7885" stop-opacity="0"/><stop offset="1" stop-color="#6E7885" stop-opacity=".45"/></linearGradient>
     <filter id="flou" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="14"/></filter>
     <filter id="flou-fort" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="30"/></filter>
     <clipPath id="clip-face"><circle cx="500" cy="470" r="430"/></clipPath>
@@ -14,11 +14,8 @@
   <circle id="face-forme" cx="500" cy="470" r="430" fill="url(#face)"/>
   <g clip-path="url(#clip-face)">
     <circle cx="500" cy="470" r="430" fill="url(#face-lumiere)"/>
-    <ellipse id="lueur" cx="380" cy="260" rx="230" ry="120" fill="#FFFFFF" opacity=".55" filter="url(#flou-fort)"/>
-    <circle id="bord-ombre" cx="500" cy="470" r="430" fill="none" stroke="#8E97A4" stroke-width="40" opacity=".35" transform="translate(14 22)" filter="url(#flou)"/>
-    <circle id="bord-lumiere" cx="500" cy="470" r="430" fill="none" stroke="#FFFFFF" stroke-width="22" opacity=".55" transform="translate(-8 -12)" filter="url(#flou)"/>
+    <ellipse id="lueur" cx="380" cy="260" rx="230" ry="120" fill="#F2F4F7" opacity=".55" filter="url(#flou-fort)"/>
   </g>
-  <path id="etoile-ombre" d="M500.0 284.6L560.2 406.7L695.0 426.2L597.5 521.3L620.5 655.4L500.0 592.1L379.5 655.4L402.5 521.3L305.0 426.2L439.8 406.7Z" transform="translate(0 24)" fill="#5B6472" stroke="#5B6472" stroke-width="42" stroke-linejoin="round" opacity=".32" filter="url(#flou)"/>
   <path id="etoile" d="M500.0 284.6L560.2 406.7L695.0 426.2L597.5 521.3L620.5 655.4L500.0 592.1L379.5 655.4L402.5 521.3L305.0 426.2L439.8 406.7Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="42" stroke-linejoin="round"/>
-  <path id="reflet" d="M170 340A370 370 0 0 1 380 125" fill="none" stroke="#fff" stroke-width="34" stroke-linecap="round" opacity=".7"/>
+  <path id="reflet" d="M180 320A370 370 0 0 1 290 170" fill="none" stroke="#fff" stroke-width="30" stroke-linecap="round" opacity=".7"/>
 </svg>

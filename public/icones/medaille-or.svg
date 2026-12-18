@@ -15,10 +15,7 @@
   <g clip-path="url(#clip-face)">
     <circle cx="500" cy="470" r="430" fill="url(#face-lumiere)"/>
     <ellipse id="lueur" cx="380" cy="260" rx="230" ry="120" fill="#FFE36A" opacity=".55" filter="url(#flou-fort)"/>
-    <circle id="bord-ombre" cx="500" cy="470" r="430" fill="none" stroke="#D96A02" stroke-width="40" opacity=".35" transform="translate(14 22)" filter="url(#flou)"/>
-    <circle id="bord-lumiere" cx="500" cy="470" r="430" fill="none" stroke="#FFE36A" stroke-width="22" opacity=".55" transform="translate(-8 -12)" filter="url(#flou)"/>
   </g>
-  <path id="etoile-ombre" d="M500.0 284.6L560.2 406.7L695.0 426.2L597.5 521.3L620.5 655.4L500.0 592.1L379.5 655.4L402.5 521.3L305.0 426.2L439.8 406.7Z" transform="translate(0 24)" fill="#B4560A" stroke="#B4560A" stroke-width="42" stroke-linejoin="round" opacity=".32" filter="url(#flou)"/>
   <path id="etoile" d="M500.0 284.6L560.2 406.7L695.0 426.2L597.5 521.3L620.5 655.4L500.0 592.1L379.5 655.4L402.5 521.3L305.0 426.2L439.8 406.7Z" fill="#FFFDF8" stroke="#FFFDF8" stroke-width="42" stroke-linejoin="round"/>
-  <path id="reflet" d="M170 340A370 370 0 0 1 380 125" fill="none" stroke="#fff" stroke-width="34" stroke-linecap="round" opacity=".7"/>
+  <path id="reflet" d="M180 320A370 370 0 0 1 290 170" fill="none" stroke="#fff" stroke-width="30" stroke-linecap="round" opacity=".7"/>
 </svg>
