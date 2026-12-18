@@ -1,0 +1,142 @@
+{
+ "infos": [
+  {
+   "id": "souvestre-1845-i0001",
+   "page": "« La Groac'h de l'île du Lok », p. 162",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "archipel-glenan"
+    }
+   ],
+   "text": "Dans un conte recueilli par Émile Souvestre, des muletiers parlent de la « Groac'h de l'île du Lok », une fée qui habitait le lac de la plus grande des Glénan et qu'on disait « aussi riche, à elle seule, que tous les rois réunis ». Bien des gens étaient partis s'emparer de ses trésors ; aucun n'était revenu.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Groac'h : « vieille femme, sorcière » en breton. Le lac est l'étang du Loc'h (fiche)."
+  },
+  {
+   "id": "souvestre-1845-i0002",
+   "page": "Pays de Cornouailles, p. 226-227",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "archipel-glenan"
+    }
+   ],
+   "text": "Pris dans un grain au large de Penmarc'h vers 1840, Souvestre et ses compagnons de barque se réfugient aux Glénan. Le jeune barreur, dit la veuve qui mène le bateau, « a de l'eau de mer autour du cœur » : « Dour vor ê tro ê galon », expression bretonne pour dire qu'on est né marin.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Expression bretonne avec traduction (orthographe de Souvestre)."
+  },
+  {
+   "id": "souvestre-1845-i0003",
+   "page": "Pays de Cornouailles, p. 227-228",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "archipel-glenan"
+    }
+   ],
+   "text": "À Saint-Nicolas, Souvestre trouve, réunis au milieu de l'île près d'un puits à demi détruit, des pêcheurs et des douaniers surpris par la tempête, abrités sous les voiles de leurs canots, autour d'un feu où une chaudière de poisson pend à trois avirons croisés. « Quand il souffle, le salon de M. Kergos devient le quartier général », plaisante un vieux pêcheur : c'est le nom du propriétaire des îles.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "souvestre-1845-i0004",
+   "page": "Pays de Cornouailles, p. 227 (note)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "archipel-glenan"
+    },
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Le vent d'ouest, note Souvestre, s'appelle en breton « kornaouek », ou encore « avel ar c'huz-héol », le vent du coucher du soleil.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "souvestre-1845-i0005",
+   "page": "Pays de Cornouailles, p. 229 (note)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-penfret"
+    },
+    {
+     "kind": "fiche",
+     "id": "archipel-glenan"
+    }
+   ],
+   "text": "Vers 1840, Souvestre décrit Penfret comme une île qui a « un puits d'eau douce, quelques pâturages et quatre anses où les bateaux peuvent aborder ».",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Recoupe Cambry (1799) ; le phare (1838) n'est pas mentionné."
+  },
+  {
+   "id": "souvestre-1845-i0006",
+   "page": "Pays de Cornouailles, p. 230-231 (note)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "archipel-glenan"
+    }
+   ],
+   "text": "Pendant l'Empire, rapporte Souvestre, les Anglais, maîtres de toutes les passes, auraient pu facilement prendre le fort Cigogne en arrêtant la chaloupe qui ravitaillait chaque semaine sa garnison. Mais « par une sorte de compromis tacite », ils laissèrent en paix les canonniers de la Cigogne, qui, de leur côté, ne tirèrent jamais sur leurs péniches quand elles venaient aux Glénan.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "doute",
+   "note": "Récit non sourcé, cohérent avec la fiche (corsaires anglais mouillant hors de portée du fort). À présenter comme rapporté par Souvestre."
+  },
+  {
+   "id": "souvestre-1845-i0007",
+   "page": "Pays de Cornouailles, p. 231 (note)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "archipel-glenan"
+    }
+   ],
+   "text": "Souvestre explique le nom des Glénan par « glen-an », qui signifierait « pays de l'été », à cause de leur position au sud de la baie de la Forêt.",
+   "interet": "faible",
+   "statut": "contredit",
+   "flag": "doute",
+   "note": "Étymologie fantaisiste ; la fiche donne les formes anciennes (Grana, Glaram…)."
+  },
+  {
+   "id": "souvestre-1845-i0008",
+   "page": "Pays de Cornouailles, p. 232-235",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "archipel-glenan"
+    }
+   ],
+   "text": "C'est au bivouac de Saint-Nicolas, raconte Souvestre, qu'un vieux pêcheur, un douanier, la veuve et un vieux patron lui ont conté, sous un ciel étoilé, les légendes qu'il publie ensuite, dont celle de la ville d'Is et du roi Gradlon.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Cadre littéraire : rien ne prouve que la scène ait eu lieu telle quelle."
+  },
+  {
+   "id": "souvestre-1845-i0009",
+   "page": "Pays de Cornouailles, « Les quatre dons », p. 42-43",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Un conte recueilli par Souvestre commence ainsi : avec trois cents écus de rente on vivrait à Quimper, avec deux cents à Carhaix, « mais si je n'avais que cent écus, je voudrais tenir ménage à Pont-Aven, car c'est là qu'est la plus grande abondance de toutes choses ». On y a « le beurre pour le prix du lait, la poule pour le prix de l'œuf », on sert du porc salé trois fois la semaine et les bergers mangent du pain de méteil à volonté.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Dicton populaire de l'abondance de Pont-Aven : contraste savoureux avec la « commune la plus pauvre de France » de la fiche."
+  }
+ ],
+ "photos": []
+}

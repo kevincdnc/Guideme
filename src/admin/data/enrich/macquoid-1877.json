@@ -1,0 +1,483 @@
+{
+ "infos": [
+  {
+   "id": "macquoid-1877-i0001",
+   "page": "ch. XV, p. 226",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Katharine Macquoid arrive à Quimperlé en train vers 1876 : la gare est plus haute que la ville haute, si bien qu'on se trouve « au niveau du sommet de l'église » Saint-Michel, et qu'on regarde d'en haut la vieille ville traversée par ses rivières. Des anciennes murailles, il ne reste qu'une tour, au bout de la rue du Château.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "La tour subsistante est à vérifier sur place."
+  },
+  {
+   "id": "macquoid-1877-i0002",
+   "page": "ch. XV, p. 227",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Saint Gurloës, explique Macquoid, s'appelle en breton saint Urlou, et on l'invoque surtout contre la goutte, qu'on nommait « le mal de saint Urlou ». Son gisant de la crypte tient la crosse et pose les pieds sur un dragon.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Mot breton avec explication ; le patronage contre la goutte est bien attesté (à recouper avec Infobretagne)."
+  },
+  {
+   "id": "macquoid-1877-i0003",
+   "page": "ch. XV, p. 227-228",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Le couvent des Jacobins (Dominicains), où fut enterré Jean de Montfort, mari de Jeanne la Flamme, s'appelait l'« Abbaye Blanche », d'après la couleur de la robe des moines. Vers 1876, note Macquoid, il n'en reste que la porte, menant au bâtiment des Dames de la Retraite.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "macquoid-1877-i0004",
+   "page": "ch. XV, p. 227",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "L'auberge du Lion d'Or, à Quimperlé, était autrefois la maison des abbés de Sainte-Croix, avec de beaux jardins descendant jusqu'à la rivière ; la place devant l'auberge est entourée d'arbres taillés au carré.",
+   "interet": "faible",
+   "statut": "nouvelle",
+   "note": "Recoupe Blackburn (1880)."
+  },
+  {
+   "id": "macquoid-1877-i0005",
+   "page": "ch. XV, p. 228-229",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Au marché du mardi, dans la ville haute, Macquoid voit des paysans aux longs cheveux et en bragou-braz, la culotte bouffante bretonne. Au marché aux cochons, on tire les porcs des charrettes par la queue ; une vieille femme exhorte en breton ses deux cochons en laisse à se tenir tranquilles. Sur les étals brillent des rubans de gaze rayés d'or et d'argent, portés les jours de fête sous la coiffe.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "macquoid-1877-i0006",
+   "page": "ch. XV, p. 230",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Sur le marché de Quimperlé, vers 1876, Macquoid tombe sur une ménagerie ambulante qui fait le tour de la Bretagne : un porc-épic en cage, quatre singes costumés et un grand ours enchaîné, qui salue le public avant de danser avec un bâton.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "macquoid-1877-i0007",
+   "page": "ch. XV, p. 230-231",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Macquoid se rend en voiture au défilé de la Roche du Diable, au nord de Quimperlé : des amas de rochers couverts de pins, une rivière brune qui écume entre des à-pics. On y chassait encore l'hiver, dit-on, le loup et le sanglier.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "La Roche du Diable est sur l'Ellé (Locunolé), site touristique actuel."
+  },
+  {
+   "id": "macquoid-1877-i0008",
+   "page": "ch. XV, p. 232",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Dans une chaumière près de Quimperlé, Macquoid note que les pauvres n'ont souvent qu'une fenêtre, rarement nettoyée, et font entrer la lumière par la porte, pour éviter l'impôt sur les portes et fenêtres. Les lits clos sont ajourés d'étoiles garnies de papier argenté et rouge.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "macquoid-1877-i0009",
+   "page": "ch. XV, p. 232",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Forêt de Carnoët",
+     "commune": "Quimperlé"
+    },
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "À la lisière de la forêt de Carnoët, l'église de Lothéa, qu'on disait bâtie par les Templiers, ne recevait la messe qu'une fois par an, le lundi de Pentecôte, pour le pardon de Toulfoën, appelé « pardon des oiseaux » à cause du nombre d'oiseaux qu'on y vendait.",
+   "interet": "fort",
+   "statut": "deja",
+   "flag": "tradition",
+   "note": "La fiche évoque le pardon des oiseaux (dernier en 1991) : Macquoid explique l'origine du nom en 1877."
+  },
+  {
+   "id": "macquoid-1877-i0010",
+   "page": "ch. XV, p. 233",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Abbaye Saint-Maurice de Carnoët",
+     "commune": "Clohars-Carnoët"
+    },
+    {
+     "kind": "lieu",
+     "name": "Forêt de Carnoët",
+     "commune": "Quimperlé"
+    }
+   ],
+   "text": "Au bout de la forêt de Carnoët, l'abbaye Saint-Maurice, fondée au XIIe siècle par le duc Conan, portait, selon Macquoid, cette fière devise au-dessus de sa porte : « Cette maison durera jusqu'à ce que la fourmi ait bu la mer, et que la tortue ait fait le tour du monde. »",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Inscription rapportée, à vérifier (Infobretagne, Inventaire)."
+  },
+  {
+   "id": "macquoid-1877-i0011",
+   "page": "ch. XV, p. 233",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Forêt de Carnoët",
+     "commune": "Quimperlé"
+    }
+   ],
+   "text": "Le passage de la Laïta en forêt de Carnoët, le « passage de Carnoët », avait sa légende, « le vieux chêne de la Laïta », signale Macquoid sans la raconter.",
+   "interet": "faible",
+   "statut": "nouvelle",
+   "flag": "tradition"
+  },
+  {
+   "id": "macquoid-1877-i0012",
+   "page": "ch. XV, p. 232",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Au nord de Quimperlé, au bord de l'Ellé, la chapelle de Rosgrand garde un beau jubé Renaissance, note Macquoid.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "macquoid-1877-i0013",
+   "page": "ch. XVII, p. 250-251",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Vers 1876, Macquoid cite le dicton dans l'ordre inverse de celui de la fiche : « Pont-Aven, ville de renom : quinze moulins, quatorze maisons ». Elle voit les moulins reliés par de petits ponts jetés de rocher en rocher, et des maisons dont « presque toutes les fenêtres sont différentes ».",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Variante du dicton (la fiche donne quatorze moulins, quinze maisons)."
+  },
+  {
+   "id": "macquoid-1877-i0014",
+   "page": "ch. XVII, p. 251",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Relisant Cambry, Macquoid trouve Pont-Aven presque aussi intact qu'en 1794, mais note un grand changement : on y exporte désormais beaucoup de pommes de terre vers l'Angleterre, et leur embarquement est « un spectacle remarquable ».",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "macquoid-1877-i0015",
+   "page": "ch. XVII, p. 251-252",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Les femmes de Pont-Aven, écrit Macquoid, semblent sorties des enluminures d'une chronique de Froissart, avec leurs hautes coiffes aux longues ailes épinglées derrière la tête et leurs immenses cols gaufrés. Elles passent pour être parmi les meilleures danseuses de Bretagne.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "macquoid-1877-i0016",
+   "page": "ch. XVII, p. 252",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Mademoiselle Julia Guillou, hôtesse de l'hôtel des Voyageurs, est selon Macquoid « tenue en la plus haute estime » dans le pays ; son hôtel est fréquenté par des artistes de toutes nations, « qui semblent presque le monopoliser ».",
+   "interet": "moyen",
+   "statut": "deja"
+  },
+  {
+   "id": "macquoid-1877-i0017",
+   "page": "ch. XVII, p. 252",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "À la ferme de Kergoat, près de Pont-Aven, Macquoid voit fonctionner une batteuse à manège : six chevaux tournent par paires autour d'un garçon en blouse, tandis qu'une jeune fille pieds nus pousse la manivelle. Près de là, un menhir se dresse sur la route de Névez, à un kilomètre de Pont-Aven.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "macquoid-1877-i0018",
+   "page": "ch. XVII, p. 252-253",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Chapelle de Trémalo",
+     "commune": "Pont-Aven"
+    },
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "La petite chapelle de Trémalo, au sommet d'une colline, intrigue Macquoid : toutes ses fenêtres sont différentes, et ses piliers « penchent tous de côtés différents ». Elle y remarque un beau vitrail ancien.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Douze ans avant que Gauguin n'y prenne le modèle du Christ jaune."
+  },
+  {
+   "id": "macquoid-1877-i0019",
+   "page": "ch. XVII, p. 253",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Nizon, vers 1876, est pour Macquoid « un curieux petit village désert » avec une très vieille église et un calvaire, le plus curieux qu'elle ait vu, alors que les calvaires sont plus rares au sud qu'au nord de la Bretagne.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Le calvaire de Nizon a servi de modèle au Christ vert de Gauguin (1889)."
+  },
+  {
+   "id": "macquoid-1877-i0020",
+   "page": "ch. XVII, p. 253-256",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Château de Rustéphan",
+     "commune": "Pont-Aven (Nizon)"
+    },
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Macquoid raconte la complainte de Geneviève de Rustéphan, publiée par La Villemarqué dans le Barzaz Breiz : la fille cadette du seigneur aime Jannik Flécher, petit berger devenu clerc. Elle le supplie de renoncer à la prêtrise ; il refuse. À sa première messe, à laquelle assiste toute la famille, il ne peut achever l'office et pleure sur elle. Le chanteur dit l'avoir souvent vu, devenu recteur de Nizon, pleurer sur la tombe de Geneviève.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Chant du Barzaz Breiz (1839), dont l'authenticité est discutée."
+  },
+  {
+   "id": "macquoid-1877-i0021",
+   "page": "ch. XVII, p. 256",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Château de Rustéphan",
+     "commune": "Pont-Aven (Nizon)"
+    }
+   ],
+   "text": "Selon La Villemarqué, cité par Macquoid, les paysans dansaient autrefois le soir devant Rustéphan, jusqu'au jour où un vieux prêtre chauve aux yeux de flamme apparut à une meurtrière du donjon. On disait aussi qu'à minuit on voyait dans la grande salle un cercueil entouré de quatre cierges, et qu'à la pleine lune une jeune fille en satin vert brodé d'or marchait sur les murs. Des compagnons de Macquoid ont fait le guet, sans voir Geneviève.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "tradition"
+  },
+  {
+   "id": "macquoid-1877-i0022",
+   "page": "ch. XVII, p. 256",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Névez",
+     "commune": "Névez"
+    },
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "En descendant l'Aven vers la mer, on passe en bac à Rosbras pour gagner le château de Poulguen, « ruine extrêmement intéressante » à la belle cheminée. Au-delà, dans la petite anse de Saint-Nicolas, Macquoid signale une chapelle où les paysans plantent des épingles dans la statue du saint : si elles tiennent longtemps, on se mariera dans l'année.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Recoupe Cambry pour Poulguen. Anse et chapelle Saint-Nicolas, près de Port-Manec'h (Névez)."
+  },
+  {
+   "id": "macquoid-1877-i0023",
+   "page": "ch. XVII, p. 257",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Trégunc",
+     "commune": "Trégunc"
+    }
+   ],
+   "text": "La pierre branlante de Trégunc, à mi-chemin de Concarneau, est selon Macquoid la deuxième de Bretagne par la taille : environ dix pieds de long, ne bougeant que si l'on pousse en un point précis. On disait que les maris soupçonneux s'en servaient pour éprouver la fidélité de leur femme.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Recoupe Blackburn (« pierre aux maris trompés »)."
+  },
+  {
+   "id": "macquoid-1877-i0024",
+   "page": "ch. XVII, p. 257",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Dans les murs de la Ville Close, rapporte Macquoid, on montrait encore les boulets tirés lors du siège de Du Guesclin, quand la place était tenue par une garnison anglaise.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "doute",
+   "note": "Impossible : pas d'artillerie à boulets fichés dans les murs en 1373 ; tradition locale à présenter comme telle, ou à écarter."
+  },
+  {
+   "id": "macquoid-1877-i0025",
+   "page": "ch. XVII, p. 257-258",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Concarneau est vers 1876 le grand centre de la sardine : environ 1 200 bateaux la pêchent en saison, et de vastes ateliers la salent ou la cuisent dans l'huile, surtout avec des femmes. Tout l'art, dit Macquoid, est de démailler la sardine sans la toucher. La meilleure rogue (appât d'œufs de poisson) vient de Terre-Neuve et coûte très cher ; on se plaint qu'elle soit falsifiée.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "macquoid-1877-i0026",
+   "page": "ch. XVII, p. 258",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Au vivier-aquarium du faubourg Sainte-Croix, alimenté sans cesse en eau de mer, Macquoid voit des milliers de langoustes et de homards. Le directeur, M. Guillou, peut en expédier de mille à trois mille en un jour ; il passe de bassin en bassin et appelle ses poissons en agitant l'eau, et ils accourent.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Les viviers de la station de Coste (1859) : M. Guillou est le gardien-pêcheur du vivier."
+  },
+  {
+   "id": "macquoid-1877-i0027",
+   "page": "ch. XVII, p. 259-260",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Château du Hénan",
+     "commune": "Névez"
+    },
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Une promenade en barque de trois milles sur l'Aven mène au château du Hénan, bâti sur un roc presque entouré par la rivière, avec son donjon hexagonal à parapet ajouré ; mais, regrette Macquoid, le propriétaire refuse les visites.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "macquoid-1877-i0028",
+   "page": "ch. XVII, p. 260-262",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Un compagnon de Macquoid raconte le pardon de Pont-Aven, vers le 17 septembre, l'un des meilleurs de Basse-Bretagne : un hercule de foire, la lutte bretonne où il faut faire toucher les deux épaules (les prix, gilets de flanelle et chapeaux, pendent à un mât), des danses au biniou où il ne faut surtout pas sourire, la chasse au canard dans la rivière et des courses de chevaux à cru, parfois mortelles.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Le cri « Makke lum ! » (« pas de chute ») est noté phonétiquement, orthographe bretonne incertaine."
+  },
+  {
+   "id": "macquoid-1877-i0029",
+   "page": "ch. XVII, p. 262",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Saint-Léger",
+     "commune": "Riec-sur-Bélon"
+    }
+   ],
+   "text": "En juin, à Saint-Léger, sur le Bélon, à l'est de Pont-Aven, se tient un « pardon des bébés » : près d'une fontaine du saint, au fond d'un bois, on baigne les petits enfants ; Macquoid en a vu environ quatre cents.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "tradition"
+  },
+  {
+   "id": "macquoid-1877-i0030",
+   "page": "ch. XVII, p. 262-263",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Pour les feux de la Saint-Jean à Pont-Aven, le curé allume le premier bûcher, puis on danse la ronde autour des brasiers. Les jeunes filles croient que celle qui visite neuf feux dans la nuit se mariera dans l'année ; on laisse des places vides pour les morts, et les filles jettent dans les flammes des lettres destinées à leurs chers disparus.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "tradition"
+  },
+  {
+   "id": "macquoid-1877-i0031",
+   "page": "ch. XVII, p. 263",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Autour de Pont-Aven, les oignons montés en graine atteignent près de sept pieds : la paysanne qui en cueille les têtes paraît naine entre les rangs, s'amuse Macquoid.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "macquoid-1877-i0032",
+   "page": "ch. XVII, p. 263-264",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Rosporden",
+     "commune": "Rosporden"
+    }
+   ],
+   "text": "Rosporden paraît à Macquoid une ville pittoresque, avec son église du XIVe siècle qui semble bâtie au milieu de l'étang que traverse l'Aven ; le viaduc du chemin de fer franchit l'étang. On lui dit que les femmes de Bannalec sont réputées pour leur beauté.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  }
+ ],
+ "photos": []
+}

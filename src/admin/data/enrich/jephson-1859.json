@@ -1,0 +1,171 @@
+{
+ "infos": [
+  {
+   "id": "jephson-1859-i0001",
+   "page": "ch. X, p. 172-173",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    },
+    {
+     "kind": "lieu",
+     "name": "Rosporden",
+     "commune": "Rosporden"
+    }
+   ],
+   "text": "En août 1858, le révérend John Jephson prend la diligence de Quimper à Quimperlé, de nuit. Elle dévale chaque côte au grand galop et tangue d'un bord à l'autre de la route dans les virages ; il est sûr de verser, avant de comprendre que « c'est l'habitude ici ». À Rosporden, il offre un vin chaud à un Parisien qui l'a régalé de tirades contre les Anglais. Il arrive à Quimperlé le dimanche 29 août, à deux heures du matin.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "jephson-1859-i0002",
+   "page": "ch. X, p. 173",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "L'auberge du Lion d'Or, ancien logis de l'abbé bénédictin, est « bien déchue » en 1858, regrette Jephson : un bénédictin aurait regardé « avec peu de satisfaction » l'omelette de son petit-déjeuner. Il trouve la ville « ancienne et très délabrée ».",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "jephson-1859-i0003",
+   "page": "ch. X, p. 173",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Les quais de Quimperlé, note Jephson en 1858, semblent faits pour de plus grands navires que ceux qui remontent désormais la rivière, « chaque année davantage encombrée de sable ».",
+   "interet": "moyen",
+   "statut": "deja"
+  },
+  {
+   "id": "jephson-1859-i0004",
+   "page": "ch. X, p. 174",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Jephson visite Notre-Dame (Saint-Michel) en 1858 : nef très simple, mais chœur et voûtes « extrêmement élégants », porche nord richement sculpté, et à chaque angle du pignon est des arcs-boutants sous lesquels passe la rue. L'église est alors « dans un état de délabrement lamentable ».",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Le passage de la rue sous les arcs-boutants du chevet se voit toujours."
+  },
+  {
+   "id": "jephson-1859-i0005",
+   "page": "ch. X, p. 174-175",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Quatre ans avant l'effondrement de 1862, Jephson entre à Sainte-Croix : l'extérieur, avec sa « hideuse tour surmontée d'une poivrière », ne l'attire pas, mais il découvre à l'intérieur « un joyau précieux dans un écrin minable » : une rotonde à quatre absides en trèfle, portées par de hauts arcs sculptés. Il y voit, à tort, une église de Templiers.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Témoignage sur l'église d'avant 1862 ; l'hypothèse templière est fausse (abbatiale bénédictine)."
+  },
+  {
+   "id": "jephson-1859-i0006",
+   "page": "ch. X, p. 175",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Dans la crypte de Sainte-Croix, le tombeau de saint Gurloës (« St. Gurlot ») était réputé, selon Jephson en 1858, pour l'efficacité de ses prières contre les rhumatismes.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Recoupe Macquoid (la goutte, « mal de saint Urlou »)."
+  },
+  {
+   "id": "jephson-1859-i0007",
+   "page": "ch. X, p. 175 (note)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Au bord de l'Ellé, sous Sainte-Croix, le photographe de Jephson prend en 1858 un vieux colombier de l'abbaye, signe des droits seigneuriaux des moines. Il raconte aussi qu'un pêcheur, sur un rocher au-dessous du pont, prit d'un seul coup deux belles truites, sur deux hameçons d'une même ligne : l'Ellé est une rivière à truites réputée.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "jephson-1859-i0008",
+   "page": "ch. X, p. 175-176 (note)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Un jour de foire de 1858, sur la place de Saint-Michel, le photographe de Jephson annonce qu'il paiera une pièce de cinquante centimes à chaque modèle : la foule se presse si fort que deux gendarmes doivent rétablir l'ordre. L'un d'eux, curieux, pose les doigts sur une plaque de collodion encore humide et gâche une partie du cliché.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "L'une des toutes premières séances de photographie à Quimperlé."
+  },
+  {
+   "id": "jephson-1859-i0009",
+   "page": "ch. XIII, p. 229-230",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Château de Rustéphan",
+     "commune": "Pont-Aven (Nizon)"
+    },
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Jephson rapporte la légende de Rustéphan, en Nizon : le paysan attardé voit la tête chauve d'un vieux prêtre à la lucarne du donjon ; dans la grande salle brûlent quatre cierges blancs comme autour du cercueil d'une jeune fille noble, et sur les murs une dame en robe de satin vert brodée de fleurs d'or marche en chantant, et plus souvent en pleurant. Ce serait la fille de Jean du Faou, grand échanson du roi en 1426.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "D'après le Barzaz Breiz ; voir aussi Macquoid. Page approximative."
+  },
+  {
+   "id": "jephson-1859-i0010",
+   "page": "app., p. 346",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Fouesnant",
+     "commune": "Fouesnant"
+    }
+   ],
+   "text": "Jephson publie, en breton et en anglais, une chanson de berger de Cornouaille : le chanteur a vu pour la première fois sa bien-aimée, Marguerite, le jour de sa première communion « dans l'église de Fouesnant, au milieu des enfants » ; ils avaient douze ans tous les deux. Elle surpassait les autres « comme la fleur jaune du genêt » ou le chèvrefeuille sur la lande.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Texte d'une chanson populaire (sans doute d'après La Villemarqué) ; l'église de Fouesnant existe toujours."
+  },
+  {
+   "id": "jephson-1859-i0011",
+   "page": "ch. V, p. 99-100",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Fouesnant",
+     "commune": "Fouesnant"
+    }
+   ],
+   "text": "Dans les luttes bretonnes, raconte Jephson, les deux champions se serrent la main, se signent et échangent des questions rituelles : « Uses-tu de sortilège ou de magie ? — Je n'use ni de sortilège ni de magie. » Puis chacun dit d'où il vient : « Je suis de Saint-Cadou. — Et moi de Fouesnant. »",
+   "interet": "faible",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Formule probablement reprise de La Villemarqué ou de Souvestre ; page approximative."
+  }
+ ],
+ "photos": []
+}

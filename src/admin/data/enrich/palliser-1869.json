@@ -1,0 +1,290 @@
+{
+ "infos": [
+  {
+   "id": "palliser-1869-i0001",
+   "page": "p. 142-143",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Baie de la Forêt",
+     "commune": "Fouesnant / Concarneau"
+    },
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "En se rendant à Concarneau vers 1868, Mrs Bury Palliser voit sur sa droite la baie de la Forêt, « où l'on pratique une ostréiculture étendue ». Le voyage de Quimper, à peine plus de treize milles, a duré cinq heures « avec de misérables chevaux ».",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "palliser-1869-i0002",
+   "page": "p. 143",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Concarneau, que l'on surnommait « le Saint-Malo de Cornouaille », est pour Mrs Palliser une petite ville fortifiée sur un îlot rocheux, avec huit ou neuf tours, reliée à la terre par un pont-levis ; la Ville Close n'a qu'une rue.",
+   "interet": "faible",
+   "statut": "deja"
+  },
+  {
+   "id": "palliser-1869-i0003",
+   "page": "p. 144",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Vers 1868, selon Mrs Palliser, la pêche à la sardine occupe de juin à novembre les deux tiers de la population de Concarneau : trois à quatre cents bateaux, cinq hommes par bateau. Les sardines, attirées par l'appât, se prennent par les ouïes dans les mailles de grands filets, une ralingue flottant sur des lièges.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "palliser-1869-i0004",
+   "page": "p. 144-145",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "L'appât de la sardine, la « rogue », est fait d'œufs de morue pilés et macérés dans l'eau salée ; il vient de Norvège et du Danemark, surtout de Trondheim, et coûte cher. D'où, explique Mrs Palliser, un appât de remplacement interdit par les règlements : crevettes, poisson salé et têtes d'anchois pilés et laissés pourrir, qui gâte, dit-on, la chair de la sardine.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "palliser-1869-i0005",
+   "page": "p. 145",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Vers 1868, on compte environ soixante « fritures » (ateliers de sardines) à Concarneau. Dans la première, Mrs Palliser voit plus de cinquante femmes « étêter » les sardines : d'un seul coup de couteau derrière la tête, elles l'ôtent et vident le poisson en même temps.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "palliser-1869-i0006",
+   "page": "p. 145",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Dans les conserveries de Concarneau, les sardines, rangées dans des grils de fil de fer, sont plongées dans l'huile bouillante, surtout par des femmes de Pont-l'Abbé, réputées, dit Mrs Palliser, pour mieux supporter la chaleur.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Lien Pays bigouden / Concarneau."
+  },
+  {
+   "id": "palliser-1869-i0007",
+   "page": "p. 145-146",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Une fois mises en boîte et couvertes d'huile froide, les boîtes sont soudées, puis on en fait bouillir huit à neuf cents à la fois pendant une demi-heure pour repérer celles qui fuient. Le fer-blanc vient d'Angleterre, et la fabrication des boîtes occupe l'hiver. Comme la sardine ne se garde pas, chaque arrivage est traité aussitôt, à toute heure.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "palliser-1869-i0008",
+   "page": "p. 146-147",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Concarneau exporte, selon Mrs Palliser, quinze à vingt mille barils de sardines par an ; on estime à douze cents millions le nombre de sardines prises cette année-là le long de la côte bretonne.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "palliser-1869-i0009",
+   "page": "p. 147-148",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Le vivier de Concarneau, dirigé par M. Guillou, compte six bassins creusés à la mine dans le roc, renouvelés à chaque marée par d'étroites ouvertures dans le mur. On y garde de dix à quinze mille homards et langoustes à la fois, engraissés puis expédiés chaque jour à Paris. Mrs Palliser s'amuse de voir les homards se plaquer aux parois, terrifiés par les langoustes ; les poissons, apprivoisés, accourent quand le gardien agite l'eau du doigt. Elle y voit des hippocampes.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Recoupe Macquoid (1877)."
+  },
+  {
+   "id": "palliser-1869-i0010",
+   "page": "p. 149",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Trégunc",
+     "commune": "Trégunc"
+    }
+   ],
+   "text": "La pierre branlante de Trégunc, « la pierre aux maris trompés », se met en mouvement d'une simple poussée de la main. Mrs Palliser rapporte qu'on disait encore que le mari d'une femme infidèle était incapable de la faire bouger.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Recoupe Blackburn et Macquoid."
+  },
+  {
+   "id": "palliser-1869-i0011",
+   "page": "p. 149",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Trégunc",
+     "commune": "Trégunc"
+    },
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Entre Concarneau et Pont-Aven, la route traverse des milles de landes couvertes d'ajoncs de cinq à six pieds de haut, « une masse solide et impénétrable », d'où surgissent de toutes parts des blocs de granit.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "palliser-1869-i0012",
+   "page": "p. 149-150",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Château de Rustéphan",
+     "commune": "Pont-Aven (Nizon)"
+    }
+   ],
+   "text": "Mrs Palliser explique le nom de Rustéphan par « tertre d'Étienne », d'après un Étienne, comte de Penthièvre, qui l'aurait bâti au début du XIIe siècle ; il aurait appartenu au XIIIe à Blanche de Castille. L'édifice actuel, reconnaît-elle, est du XVe siècle.",
+   "interet": "faible",
+   "statut": "nouvelle",
+   "flag": "doute",
+   "note": "Étymologie et attributions invérifiables."
+  },
+  {
+   "id": "palliser-1869-i0013",
+   "page": "p. 150",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Mrs Palliser cite encore une autre version du dicton : « Pont-Aven, ville de renom ; quatorze moulins, deux maisons ».",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Troisième variante, après Brousmiche (« ville sans renom ») et Macquoid (« quinze moulins, quatorze maisons »)."
+  },
+  {
+   "id": "palliser-1869-i0014",
+   "page": "p. 151",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Pont-Aven était si riche en saumon qu'on disait les meuniers engraisser leurs cochons avec ce poisson, « ce qui était littéralement vrai », écrit Mrs Palliser, car ils prenaient les petits saumons, les « glésils », dans des poches. En 1868, le saumon est devenu très cher.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Reprend Cambry (1799), en constatant le changement."
+  },
+  {
+   "id": "palliser-1869-i0015",
+   "page": "p. 151",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Le saumon et la truite de Quimperlé sont, selon Mrs Palliser, « renommés dans toute la Bretagne, et même à Paris ».",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "palliser-1869-i0016",
+   "page": "p. 152",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "En 1868, Sainte-Croix est en reconstruction ; les anciens bâtiments de l'abbaye abritent la sous-préfecture. Pour atteindre la crypte, Mrs Palliser doit passer par le jardin du couvent, les autres entrées étant bloquées par les ouvriers et les matériaux.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "palliser-1869-i0017",
+   "page": "p. 152",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Sous le tombeau de saint Gurloës, « saint Urlou » pour les Bretons, invoqué surtout contre la goutte, les malades se glissaient par l'ouverture du bas. Un crochet de fer pendait à des chaînes : ils y enroulaient une mèche de leurs cheveux et l'arrachaient violemment pour se concilier le saint.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Recoupe exactement Cambry (1799) : la pratique durait encore vers 1868."
+  },
+  {
+   "id": "palliser-1869-i0018",
+   "page": "p. 152 ; p. 256",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "L'abbaye Sainte-Croix possédait Belle-Île-en-Mer. Mrs Palliser rappelle que l'abbé la vendit sous Charles IX au maréchal de Gondi, et qu'elle fut érigée en marquisat en 1573, avant de passer à Nicolas Fouquet.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Cambry cite aussi le don de Belle-Île par Alain Canhiart."
+  },
+  {
+   "id": "palliser-1869-i0019",
+   "page": "p. 153-154",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Mrs Palliser visite les ruines de l'église Saint-Colomban, dont la porte en plein cintre est surmontée d'une belle fenêtre flamboyante entre deux niches à dais. Sur la place Saint-Michel se tient le marché aux bestiaux.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "La fiche mentionne le pan de mur et la porte de Saint-Colomban ; Mrs Palliser y voit encore une fenêtre flamboyante."
+  },
+  {
+   "id": "palliser-1869-i0020",
+   "page": "p. 285",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Rosporden",
+     "commune": "Rosporden"
+    }
+   ],
+   "text": "L'église de Rosporden est bâtie sur un petit promontoire avançant dans un grand étang alimenté par l'Aven, qui le traverse avant de couler vers Pont-Aven. Vers 1868, un omnibus relie la gare de Rosporden à Concarneau.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  }
+ ],
+ "photos": []
+}

@@ -1,0 +1,101 @@
+{
+ "infos": [
+  {
+   "id": "phares-1838-i0001",
+   "page": "Situation des travaux 1838 (Ponts et Chaussées), art. « Phare de Penfret »",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-penfret"
+    }
+   ],
+   "text": "D'après le rapport officiel des Ponts et Chaussées de 1838, 42 000 francs avaient été dépensés pour le phare de Penfret avant 1838, et 7 300 francs encore en 1838, soit 49 300 francs. La tour mesure 18,80 m du sol à la plate-forme, et son feu est à 33,30 m au-dessus des hautes mers d'équinoxe.",
+   "interet": "fort",
+   "statut": "contredit",
+   "note": "La fiche (funFact) donne 42 000 F comme coût du phare : ce n'est que la dépense avant 1838. À corriger avec la donnée de 1844 ci-dessous."
+  },
+  {
+   "id": "phares-1838-i0002",
+   "page": "Situation des travaux 1844, p. 394",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-penfret"
+    }
+   ],
+   "text": "Le rapport des Ponts et Chaussées de 1844 arrête le coût de construction du phare de Penfret à 58 102,50 francs, pour une portée d'environ 30 km.",
+   "interet": "fort",
+   "statut": "contredit",
+   "note": "Chiffre définitif officiel ; contredit le funFact « 42 000 francs… 43 583,91 autorisés »."
+  },
+  {
+   "id": "phares-1838-i0003",
+   "page": "Description sommaire des phares et fanaux, 1838",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-penfret"
+    }
+   ],
+   "text": "La Description sommaire des phares de 1838 annonce que le feu de Penfret sera allumé le 1er octobre 1838 : un feu fixe varié par des éclats revenant toutes les 4 minutes.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Date d'allumage officielle."
+  },
+  {
+   "id": "phares-1838-i0004",
+   "page": "Army and Navy Chronicle (Washington), 8 nov. 1838",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-penfret"
+    }
+   ],
+   "text": "L'allumage de Penfret fut annoncé jusqu'aux États-Unis : en novembre 1838, un journal militaire de Washington reproduit l'avis aux navigateurs transmis par le consulat de France. Il décrit des éclats de 8 à 10 secondes toutes les 4 minutes, visibles à 5 lieues, le feu étant à 22 m au-dessus du sol et 36 m au-dessus de la mer.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Belle anecdote « le monde entier prévenu »."
+  },
+  {
+   "id": "phares-1838-i0005",
+   "page": "Description sommaire des phares, éd. 1861, p. 65",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-penfret"
+    }
+   ],
+   "text": "En 1861, l'inventaire officiel décrit Penfret comme une tour carrée sur soubassement, haute de 22 m, dont le feu porte à 15 milles ; il a le même aspect que les feux de Sein et du Pilier.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "phares-1838-i0006",
+   "page": "Description sommaire des phares, éd. 1861",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "En 1861, le port de Concarneau était balisé par trois petits feux : le fanal de la batterie de la Croix, celui de Beuzec et celui de Lanriec, qui guidaient les bateaux entre les roches, dont le Cochon.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Critère sur place : feu de Lanriec (petite tour toujours visible ?) à vérifier."
+  },
+  {
+   "id": "phares-1838-i0007",
+   "page": "L. Reynaud, Memoir upon the illumination and beaconage of the coasts of France (trad. 1871)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-penfret"
+    }
+   ],
+   "text": "Dans son grand mémoire sur l'éclairage des côtes de France, l'ingénieur Léonce Reynaud cite Penfret comme exemple de feu fixe varié par des éclats.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  }
+ ],
+ "photos": []
+}

@@ -479,6 +479,949 @@
    "text": "Église de Loctudy, « lombarde » selon lui, qu'il attribue aux Templiers (donnée en 1187 par le duc Conan) ; chapiteaux à croix pattées ; saint Tudy y aurait bâti une église sur un rocher de l'embouchure. Longue digression sur les grands-maîtres du Temple (sans valeur).",
    "interet": "moyen",
    "statut": "nouvelle"
+  },
+  {
+   "id": "frem-1835-i0035",
+   "page": "p. 143-144",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Église de Fouesnant",
+     "commune": "Fouesnant"
+    }
+   ],
+   "text": "Fréminville visite vers 1830 l'église de Fouesnant, « dans une position tout à fait romantique, au milieu des bois », près de la baie de la Forêt. Il admire sa nef aux arcades en plein cintre, ses lourds piliers aux chapiteaux « chargés d'ornements très grossiers », dont des figures d'hommes « encore plus grotesques », et un bénitier de pierre à l'étrange décor.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Fréminville la croit de l'an 900 : elle est romane (XIIe siècle). Ne pas reprendre sa datation."
+  },
+  {
+   "id": "frem-1835-i0036",
+   "page": "p. 145-146",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Trégunc",
+     "commune": "Trégunc"
+    }
+   ],
+   "text": "Sur une vaste lande, de part et d'autre du chemin de Pont-Aven, Fréminville décrit à Trégunc des « masses énormes de granit » éparses sur plus de trois mille toises carrées, « posées à nu sur la bruyère ». Il y voit un « cimetière celtique », bien plus vaste que celui de Cléden, et parmi les blocs des menhirs de vingt-deux et vingt-cinq pieds.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "doute",
+   "note": "Les chaos granitiques de Trégunc sont en grande partie naturels ; l'interprétation funéraire est celle de Fréminville."
+  },
+  {
+   "id": "frem-1835-i0037",
+   "page": "p. 148",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Trégunc",
+     "commune": "Trégunc"
+    }
+   ],
+   "text": "Fréminville explique le nom de Trégunc par le breton, qui signifierait « lieu des plaintes, des gémissements », donc un lieu de deuil, un cimetière.",
+   "interet": "faible",
+   "statut": "nouvelle",
+   "flag": "doute",
+   "note": "Étymologie fantaisiste (Tregunc vient de tref, « trève », et d'un nom de saint ou de personne)."
+  },
+  {
+   "id": "frem-1835-i0038",
+   "page": "p. 148-150",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Château de Rustéphan",
+     "commune": "Pont-Aven (Nizon)"
+    },
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Fréminville corrige Cambry : le château de Rustéphan, que celui-ci décrivait comme l'un des édifices « les plus antiques » de France, n'est selon lui qu'un « simple et très ordinaire manoir du quinzième siècle » : un corps de logis rectangulaire à un étage, une tourelle d'escalier au milieu de la façade, des échauguettes aux angles. Planchers et toitures ont disparu. Cambry, ajoute-t-il, en a parlé « sans l'avoir vu ».",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "À présenter avec l'info Cambry (cambry-1799-aven) : deux témoins qui se contredisent, la datation de Fréminville est la bonne (XVe siècle)."
+  },
+  {
+   "id": "frem-1835-i0039",
+   "page": "p. 150",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Château de Rustéphan",
+     "commune": "Pont-Aven (Nizon)"
+    }
+   ],
+   "text": "Selon certains, rapporte Fréminville, Rustéphan aurait été un pavillon de chasse des ducs de Bretagne aux XVe et XVIe siècles, à l'entrée des grands bois giboyeux de Nizon.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "tradition"
+  },
+  {
+   "id": "frem-1835-i0040",
+   "page": "p. 150",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Fréminville, vers 1830 : Pont-Aven offre « un spectacle aussi riant que pittoresque », au bord des eaux vives de l'Aven, entre des rochers et de nombreux moulins ombragés d'aulnes et de peupliers. « Un peintre de paysage trouverait au milieu de ces fabriques groupées çà et là sur les bords de la rivière mille sujets des plus charmantes études. » L'antiquaire, en revanche, n'y trouve rien : ni remparts, ni vieilles maisons, et une église « tout à fait insignifiante ».",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Deuxième prédiction de la colonie de peintres (après Cambry, 1799), trente ans avant Henry Bacon."
+  },
+  {
+   "id": "frem-1835-i0041",
+   "page": "p. 150-152",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Château du Hénan",
+     "commune": "Névez"
+    },
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "À une demi-lieue en aval de Pont-Aven, sur la rive droite, Fréminville admire le château du Hénan, dont les flèches s'élancent au-dessus des arbres. Il défendait l'entrée de la rivière : son donjon hexagonal porte une galerie à mâchicoulis bordée d'une balustrade gothique ajourée. Isolé au bout du département, loin des centres révolutionnaires, il a échappé aux saccages. Il a appartenu à la famille du Marhallac'h.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Le Hénan est en Névez ; il se voit encore depuis la rivière."
+  },
+  {
+   "id": "frem-1835-i0042",
+   "page": "p. 152",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    },
+    {
+     "kind": "lieu",
+     "name": "Château du Hénan",
+     "commune": "Névez"
+    }
+   ],
+   "text": "Entre Pont-Aven et le Hénan, Fréminville rencontre deux menhirs, dont l'un, sur la lande de Kervégnélec (lecture incertaine), est « une belle aiguille brute » ; des pierres éparses autour lui font penser aux restes d'un alignement.",
+   "interet": "faible",
+   "statut": "nouvelle",
+   "flag": "doute",
+   "note": "Nom de lieu mal lisible dans l'OCR."
+  },
+  {
+   "id": "frem-1835-i0043",
+   "page": "p. 152-153",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Forêt de Lusuen et dolmens de Kermadéoua",
+     "commune": "Pont-Aven (Nizon)"
+    }
+   ],
+   "text": "Au nord de Nizon, Fréminville traverse la forêt de Lusuen, qu'il dit « druidique » : son nom viendrait d'un mot désignant les plantes à vertus mystérieuses (gui, fougère, verveine) connues des seuls druides. Il y décrit une tour féodale carrée, chose qu'il n'a vue nulle part ailleurs, sur une butte artificielle entourée d'un fossé.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "doute",
+   "note": "Étymologie celtomane, à attribuer ou à écarter ; la motte féodale est un fait observé."
+  },
+  {
+   "id": "frem-1835-i0044",
+   "page": "p. 154-156",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Forêt de Lusuen et dolmens de Kermadéoua",
+     "commune": "Pont-Aven (Nizon)"
+    }
+   ],
+   "text": "Près du manoir de Kermadéoua, en Nizon, Fréminville décrit trois dolmens dans les taillis ; le plus grand, long de trente-neuf pieds, a une table de deux pierres dont la plus grande est cassée en deux, et un vieux chêne a poussé dans la fracture. Son hôte, M. Prévost, lui montre aussi près du hameau de Kerrac'h (« lieu des pierres ») un dolmen de cinquante pieds partagé en deux chambres.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Dolmens à vérifier sur place (Inventaire) avant toute publication."
+  },
+  {
+   "id": "frem-1835-i0045",
+   "page": "p. 156",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Le Moustoir",
+     "commune": "Pont-Aven (Nizon) ?"
+    }
+   ],
+   "text": "Les paysans du lieu appelaient la butte de la tour du Moustoir « Castel ar Venec'h ruz », le château des moines rouges : c'est ainsi, explique Fréminville, qu'ils désignaient les Templiers, à cause de la croix rouge de leur manteau.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Mot breton avec traduction ; l'attribution aux Templiers est une tradition."
+  },
+  {
+   "id": "frem-1835-i0046",
+   "page": "p. 157 (note)",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Bannalec",
+     "commune": "Bannalec"
+    }
+   ],
+   "text": "Fréminville note qu'on écrit à tort Bannalec sur presque toutes les cartes : le vrai nom serait Balanec, de balan, le genêt, « endroit où il y a beaucoup de genêts ».",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "L'étymologie par balan (genêt) est admise ; Cambry écrit aussi « Balanec »."
+  },
+  {
+   "id": "frem-1835-i0047",
+   "page": "p. 157-159",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Château de Quimerc'h",
+     "commune": "Bannalec"
+    }
+   ],
+   "text": "Fréminville décrit le château de Quimerc'h, près de Bannalec, entre une forêt de hêtres et un vaste étang : véritable forteresse carrée de la fin du XIIIe siècle, avec pont-levis, herses, tours à mâchicoulis et remparts de huit pieds d'épaisseur. Il ajoute qu'au moment où il publie, l'édifice a été « entièrement rasé, en 1828 » par son propriétaire, et remplacé par « une maison de plâtras ».",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "frem-1835-i0048",
+   "page": "p. 162-164",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Château de Quimerc'h",
+     "commune": "Bannalec"
+    }
+   ],
+   "text": "En 1597, d'après Fréminville, ligueurs et royalistes s'affrontent sous les murs de Quimerc'h. Le seigneur refuse d'ouvrir à l'un ou l'autre camp et regarde le combat du haut de ses tours. Le chef ligueur, le jeune d'Aradon de La Grandville, est tué d'un coup de pique ; selon Fréminville, ce fut « la dernière action de la guerre de la Ligue » en Basse-Bretagne.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "À recouper (chanoine Moreau)."
+  },
+  {
+   "id": "frem-1835-i0049",
+   "page": "p. 165-166",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Fréminville compare Sainte-Croix de Quimperlé, avant son effondrement, aux temples romains du Bas-Empire : plan circulaire, chœur très surélevé auquel on accède par un escalier de plusieurs marches, fenêtres longues et étroites percées très haut.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Description de l'église romane d'avant 1862."
+  },
+  {
+   "id": "frem-1835-i0050",
+   "page": "p. 166",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Dans la crypte de Sainte-Croix, on montrait vers 1830 des crampons de fer scellés à un pilier, qui auraient servi à attacher saint Gurloës pendant son martyre. Fréminville rappelle que rien dans sa vie, écrite par un moine de l'abbaye mort en 1127, ne parle d'un martyre.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Recoupe Cambry (chaînes de fer et tresses de cheveux) : les chaînes de la crypte ont donc nourri une légende."
+  },
+  {
+   "id": "frem-1835-i0051",
+   "page": "p. 168",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Le tombeau d'Alain Canhiart, fondateur de l'abbaye, se voyait jadis dans la crypte, orné de sa statue en émail : selon Fréminville, ce « monument curieux » a été détruit par les révolutionnaires.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Recoupe Cambry, qui dit avoir vu briser la statue."
+  },
+  {
+   "id": "frem-1835-i0052",
+   "page": "p. 168",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Le sarcophage de saint Gurloës, explique Fréminville, est percé d'un trou où, certains jours d'été, les gens du peuple viennent plonger les bras pour guérir de diverses maladies. Le tombeau, avec sa statue couchée en évêque, est du XVe siècle, bien plus récent que la crypte.",
+   "interet": "moyen",
+   "statut": "deja",
+   "flag": "tradition",
+   "note": "La fiche évoque déjà le conduit (« Passer sous le saint ») ; Fréminville précise l'usage vers 1830."
+  },
+  {
+   "id": "frem-1835-i0053",
+   "page": "p. 169",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "La bibliothèque de Sainte-Croix, riche en manuscrits enluminés, fut pillée et dispersée à la Révolution ; d'après Fréminville, le cartulaire fut sauvé par M. Guillou, médecin de Quimperlé.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "La fiche a l'anecdote « Le cartulaire sauvé » ; vérifier si elle nomme le médecin."
+  },
+  {
+   "id": "frem-1835-i0054",
+   "page": "p. 171",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Parmi les abbés commendataires de Sainte-Croix figure le cardinal Odet de Coligny, qui posséda ce bénéfice jusqu'à sa démission volontaire (date mal lisible dans l'OCR, sans doute 1566). Fréminville rappelle qu'il fut le protecteur de Rabelais, qui lui dédia le Quart Livre de Pantagruel ; plus tard, le cardinal de Retz fut aussi abbé de Quimperlé.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "À vérifier la date exacte de la démission de Coligny ; la dédicace du Quart Livre (1552) à Odet de Coligny est un fait connu."
+  },
+  {
+   "id": "frem-1835-i0055",
+   "page": "p. 170-171",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Le dernier abbé régulier de Sainte-Croix, Daniel de Saint-Alouarn (mort en 1563 selon la liste), appartenait à une famille qui donna, rappelle Fréminville, des officiers de marine, dont l'un se distingua par des découvertes dans les terres australes.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Allusion à Louis de Saint-Aloüarn, compagnon de Kerguelen (1772)."
+  },
+  {
+   "id": "frem-1835-i0056",
+   "page": "p. 172-173",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Rosporden",
+     "commune": "Rosporden"
+    }
+   ],
+   "text": "Vers 1830, Rosporden, qui « passerait au plus pour un bourg », est assise au bord d'un vaste étang d'où sort l'Aven ; Fréminville le dit « la plus grande pièce d'eau du Finistère ». L'église gothique et sa flèche de pierre, vues de la pointe avancée dans l'étang entre aulnes et saules pleureurs, forment « un point de vue admirable ». Rosporden n'a jamais eu de fortifications.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "frem-1835-i0057",
+   "page": "p. 173-174",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Château de Coat-Canton",
+     "commune": "Rosporden"
+    }
+   ],
+   "text": "Le maire de Rosporden conduit Fréminville au vieux château de Coat-Canton, ancien lieu fortifié dont le logis a été refait sous Louis XIV, mais dont la façade sur le jardin, avec sa porte en ogive sculptée, remonte au XIIIe ou XIVe siècle.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "frem-1835-i0058",
+   "page": "p. 512-513",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Trégunc",
+     "commune": "Trégunc"
+    }
+   ],
+   "text": "Revenu à Trégunc pour la troisième fois, Fréminville découvre que onze gros blocs, contre le grand dolmen du bord de la route, dessinent un cercle de deux cent cinquante-quatre pieds de diamètre ; un douzième avait été détruit lors du tracé de la route de Concarneau à Pont-Aven. Les entrepreneurs des Ponts et Chaussées attaquaient même le dolmen pour empierrer la route : un ordre de l'ingénieur de Préville arrêta « à temps cette dévastation ».",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Sauvetage d'un mégalithe vers 1835 : bonne anecdote pour une future fiche Trégunc."
+  },
+  {
+   "id": "frem-1835-i0059",
+   "page": "p. 513",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Trégunc",
+     "commune": "Trégunc"
+    }
+   ],
+   "text": "À la prière de Fréminville, l'ingénieur de Préville fit dégager la pierre branlante de Trégunc de la terre qui s'amassait autour d'elle et qui aurait fini par l'empêcher d'osciller.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Recoupe Cambry (pierre « qu'un homme meut avec facilité »)."
+  },
+  {
+   "id": "frem-1835-i0060",
+   "page": "p. 513-514",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Trégunc",
+     "commune": "Trégunc"
+    },
+    {
+     "kind": "lieu",
+     "name": "Lanriec",
+     "commune": "Concarneau"
+    }
+   ],
+   "text": "Au nord de la grande route, au-dessus du pont du Minaouët, vers Lanriec, Fréminville trouve trois autres cercles de pierres : l'un de treize blocs avec une pierre au centre, de près de quatre-vingts pieds de diamètre, et un plus petit contre la métairie de Kervichar, en Lanriec. Il souligne que ces cromlec'hs sont rares en Bretagne.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Lanriec est aujourd'hui rattaché à Concarneau."
+  },
+  {
+   "id": "frem-1835-i0061",
+   "page": "t. II (Cornouaille), p. ~10-13",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Landaoudec",
+     "commune": "Crozon"
+    }
+   ],
+   "text": "Fréminville décrit en 1835 le monument de Landaoudec, près de Crozon : une avenue de pierres de 47 toises menant à des enceintes triangulaire et carrée, 175 toises en tout, avec un alignement de 63 pierres. L'un des menhirs, de 8 pieds, est fendu de haut en bas en deux moitiés aux faces nettes.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Il y voit un « temple druidique » : interprétation à attribuer (flag doute pour cette partie)."
+  },
+  {
+   "id": "frem-1835-i0062",
+   "page": "t. II (Cornouaille), p. ~14",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Pointe des Espagnols",
+     "commune": "Roscanvel"
+    }
+   ],
+   "text": "Pour Fréminville, le pays du Leuré à Quélern, autour de Rostellec et Roscanvel, est la partie la plus riante de la presqu'île. Il appelle Quélern « le Gibraltar de la Bretagne » et rappelle que Vauban en a coupé l'isthme par des lignes.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "frem-1835-i0063",
+   "page": "t. II (Cornouaille), p. ~15",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "camaret-tour-vauban"
+    },
+    {
+     "kind": "lieu",
+     "name": "Manoir de Quélern",
+     "commune": "Roscanvel"
+    }
+   ],
+   "text": "Selon Fréminville, Kerlern, ou Quélern, signifie « lieu des renards ». Le marquis de Langeron, qui commandait la défense en 1694, avait installé son quartier général au manoir de Quélern.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Étymologie de Fréminville, à attribuer."
+  },
+  {
+   "id": "frem-1835-i0064",
+   "page": "t. II (Cornouaille), p. ~16",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Lignes de Quélern",
+     "commune": "Roscanvel"
+    }
+   ],
+   "text": "Fréminville rapporte qu'un menhir de 14 pieds, sur la route de Roscanvel aux lignes, passait pour cacher un trésor. Un soldat creusa à son pied, la pierre tomba et l'écrasa. Un autre menhir de 13 pieds se dresse à côté.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Le Men (1876) mentionne encore ces deux menhirs, l'un renversé."
+  },
+  {
+   "id": "frem-1835-i0065",
+   "page": "t. II (Cornouaille), p. ~17",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "camaret-tour-vauban"
+    }
+   ],
+   "text": "Fréminville appelle la grève du débarquement de 1694 « l'anse de la mort à l'Anglais ». Selon lui, les Anglais y furent « impitoyablement massacrés » par les paysans et enterrés dans un champ voisin.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Rejoint la légende « Le sable rouge et la Mort-Anglaise » ; témoignage de 1835 à citer."
+  },
+  {
+   "id": "frem-1835-i0066",
+   "page": "t. II (Cornouaille), p. ~17",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "camaret-tour-vauban"
+    }
+   ],
+   "text": "En 1835, Fréminville ne voit dans le château du sillon qu'« un petit fort » complété par Vauban, avec près de lui une petite chapelle du XVIe siècle. Les environs de Camaret sont, dit-il, « nus, sablonneux ».",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "frem-1835-i0067",
+   "page": "t. II (Cornouaille), p. ~18",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "camaret-tour-vauban"
+    },
+    {
+     "kind": "fiche",
+     "id": "alignements-lagatjar"
+    }
+   ],
+   "text": "Près du moulin de Camaret, Fréminville décrit un dolmen incliné à table de 6 pieds et un second, à table carrée de 7 pieds, à demi renversé.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "La fiche Lagatjar parle de dolmens ruinés près du moulin de Lannic : sans doute les mêmes."
+  },
+  {
+   "id": "frem-1835-i0068",
+   "page": "t. II (Cornouaille), p. ~19-21",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "alignements-lagatjar"
+    }
+   ],
+   "text": "Fréminville compte au Toulinguet une file de 41 pierres orientée nord-sud, longue de 1 800 pieds, coupée par deux files de 12 et 14 pierres, avec un menhir de 7 pieds et un dolmen mutilé. Il ne connaît au monument ni nom local ni tradition.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "La fiche a déjà les 67 pierres et la file de 1 800 pieds ; la répartition 41/12/14 est nouvelle."
+  },
+  {
+   "id": "frem-1835-i0069",
+   "page": "t. II (Cornouaille), p. ~21",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "alignements-lagatjar"
+    }
+   ],
+   "text": "Fréminville rapporte que l'amiral Thévenard voyait dans les pierres du Toulinguet le souvenir d'une victoire navale et y lisait l'ordre de bataille d'une flotte armoricaine.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "doute",
+   "note": "Hypothèse ancienne sans fondement, à ranger avec les autres hypothèses (Pléiades, solstices)."
+  },
+  {
+   "id": "frem-1835-i0070",
+   "page": "t. II (Cornouaille), p. ~22",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-de-dinan"
+    }
+   ],
+   "text": "Fréminville décrit dans l'anse de la Palue un « carneillou », deux alignements de 11 et 3 pierres et un menhir de 12 pieds. Il se plaint que les cultivateurs détruisent les monuments sans que les autorités l'écoutent.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "frem-1835-i0071",
+   "page": "t. II (Cornouaille), p. ~22",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-vierge-crozon"
+    },
+    {
+     "kind": "lieu",
+     "name": "Rostudel",
+     "commune": "Crozon"
+    }
+   ],
+   "text": "Fréminville nomme le bec de la Chèvre « beg ar C'haor ». Le dolmen situé après Rostudel, à table de 10 pieds et haut de 5 pieds et demi, est selon lui « le plus beau de toute la péninsule ».",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Le Men (1876) le mesure : 1,80 m de haut, table de 3,30 m sur trois supports."
+  },
+  {
+   "id": "frem-1835-i0072",
+   "page": "t. II (Cornouaille), p. ~24",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "grottes-de-morgat"
+    }
+   ],
+   "text": "Fréminville signale près de l'anse de Morgat deux menhirs, l'un renversé de 7 pieds, l'autre debout de 10 pieds, et un troisième de 6 pieds sur la pointe de Trébéron.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "frem-1835-i0073",
+   "page": "t. II (Cornouaille), p. ~25",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Île de Rozan, rivière de l'Aber",
+     "commune": "Crozon"
+    }
+   ],
+   "text": "Dans la rivière de l'Aber, Fréminville signale un îlot portant une tour appelée « château de Mur », mur voulant dire muraille. Il décrit aussi l'enceinte rectangulaire de Raguenez et les sept pierres de Kerglintin.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "frem-1835-i0074",
+   "page": "t. II (Cornouaille), p. ~26-27",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Trébéron",
+     "commune": "Crozon"
+    }
+   ],
+   "text": "Fréminville décrit près de Trébéron un tumulus de 280 pieds de tour et 10 pieds de haut, qu'il appelle « tombeau d'Artus », avec un « carneillou » et deux dolmens.",
+   "interet": "faible",
+   "statut": "contredit",
+   "note": "Le Men (1876) écrit que ce nom est « tout-à-fait inconnu dans le pays » et que la butte est peut-être une motte féodale."
+  },
+  {
+   "id": "frem-1835-i0075",
+   "page": "t. II (Cornouaille), p. ~28-29",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Crozon (bourg)",
+     "commune": "Crozon"
+    }
+   ],
+   "text": "Fréminville a lu sur le reliquaire d'argent de Crozon l'inscription « Gouzien faict faire cette relique… pour Sainct Pierre, les dix mille martyrs et la paroisse de Crozon ». Il le date du début du XVIe siècle.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Utile pour une future fiche sur l'église de Crozon et son retable des dix mille martyrs."
+  },
+  {
+   "id": "frem-1835-i0076",
+   "page": "t. II (Cornouaille), p. ~29",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Manoir de Lescoat",
+     "commune": "Crozon"
+    }
+   ],
+   "text": "Selon Fréminville, le mausolée en kersanton d'un seigneur de Gouandour fut démoli dans l'église de Crozon parce qu'il gênait les processions. M. Le Bastard de Mesmeur en remonta les morceaux dans son jardin de Lescoat.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "frem-1835-i0077",
+   "page": "t. II (Cornouaille), p. ~35",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "abbaye-landevennec"
+    }
+   ],
+   "text": "Fréminville écrit en 1835 que le tombeau de Gradlon « existait encore il y a une vingtaine d'années » : un simple sarcophage marqué d'une croix, dans une petite chapelle basse. Il juge l'épitaphe « composée dans des temps modernes ».",
+   "interet": "fort",
+   "statut": "deja",
+   "note": "Complète la légende « Le tombeau du roi Gradlon » (témoin de 1835)."
+  },
+  {
+   "id": "frem-1835-i0078",
+   "page": "t. II (Cornouaille), p. ~36",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "abbaye-landevennec"
+    }
+   ],
+   "text": "Fréminville remarque que, dans les cartulaires, Gradlon n'est appelé que « comte de Cornouailles ». Il signale un poème breton sur Gradlon Mur vu par Montfaucon à la bibliothèque du roi et aujourd'hui perdu.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Le titre de « rex » figure pourtant dans les chartes du cartulaire publiées en 1888 : à formuler prudemment."
+  },
+  {
+   "id": "frem-1835-i0079",
+   "page": "t. II (Cornouaille), p. ~38",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "abbaye-landevennec"
+    }
+   ],
+   "text": "Fréminville rapporte que l'endroit où Dahut tomba dans les flots s'appelle « Poull-Dahut ».",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Le Grand parle de Toul-Dahut ; les annotateurs de 1901 l'identifient à Pouldavid, près de Douarnenez."
+  },
+  {
+   "id": "frem-1835-i0080",
+   "page": "t. II (Cornouaille), p. ~40",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "abbaye-landevennec"
+    }
+   ],
+   "text": "Fréminville raconte qu'un cultivateur, en labourant au Cann près de l'abbaye, trouva des coupes d'argent, des boucles de vermeil et des anneaux d'abbés. Il vendit presque tout à un orfèvre de Brest qui le fondit. Fréminville a vu deux anneaux massifs, dont un orné d'une croix pattée émaillée de rouge.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Il date ces anneaux des VIIe-VIIIe siècles : datation de Fréminville, à attribuer."
+  },
+  {
+   "id": "frem-1835-i0081",
+   "page": "t. II (Cornouaille), p. ~41",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "abbaye-landevennec"
+    }
+   ],
+   "text": "Selon Fréminville, les dalles funéraires du pavé du cloître furent vendues à Brest comme pierres à bâtir. Le cartulaire de l'abbaye fut sauvé grâce à M. de Larchantel et se trouve à la bibliothèque de Quimper.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "frem-1835-i0082",
+   "page": "p. 190-191",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "enclos-pleyben"
+    }
+   ],
+   "text": "D'après Fréminville (1835), l'ossuaire de Pleyben venait d'être « défiguré » : on avait muré ses arcades pour en faire l'école communale. Il proteste contre ce traitement d'un monument qu'il croit du début du XVe siècle.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Confirme l'école de 1827 de la fiche, avec le regard d'un témoin."
+  },
+  {
+   "id": "frem-1835-i0083",
+   "page": "p. 191-192",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "enclos-pleyben"
+    }
+   ],
+   "text": "Fréminville lit sur le calvaire l'inscription « Faict à Brest par F. IV. Ozanne » et date 1650 ; il remarque que les personnages portent les costumes du temps de Charles IX et d'Henri III.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Inscription déjà dans la fiche ; l'observation sur les costumes est neuve (Trollope la fait aussi en 1840)."
+  },
+  {
+   "id": "frem-1835-i0084",
+   "page": "p. 192-196",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "enclos-pleyben"
+    }
+   ],
+   "text": "Fréminville pense, « selon toute apparence », que les célèbres frères Ozanne, Nicolas (qui enseigna la marine aux futurs Louis XVI, Louis XVIII et Charles X) et Pierre, descendaient du sculpteur du calvaire.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "doute",
+   "note": "Filiation non prouvée : en légende ou anecdote attribuée."
+  },
+  {
+   "id": "frem-1835-i0085",
+   "page": "p. 187",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "enclos-pleyben"
+    }
+   ],
+   "text": "Près de l'église, Fréminville décrit une croix portant saint Barthélemy écorché, tenant sa propre peau.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Trace sur place à vérifier."
+  },
+  {
+   "id": "frem-1835-i0086",
+   "page": "p. 190",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "enclos-pleyben"
+    }
+   ],
+   "text": "Fréminville relève à Pleyben une inscription de 1564 au nom du recteur Alain Kgadalet (lecture de l'auteur).",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "frem-1835-i0087",
+   "page": "p. 197-198",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "trevarez"
+    }
+   ],
+   "text": "D'après Fréminville (1835), l'ancien château de Trévarez était « une grande masure… prêt à tomber en ruines », fait de bâtiments entassés « sans goût ». C'est l'état des lieux avant le château de Kerjégu.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "frem-1835-i0088",
+   "page": "p. 198-199",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "trevarez"
+    }
+   ],
+   "text": "Fréminville voit dans la chapelle de Trévarez le mausolée de marbre blanc, à la grecque, élevé par le baron Bonté à sa femme, Louise Du Bot du Grégo, marquise de la Roche, morte à Trévarez le 6 janvier 1826 ; le tombeau fut posé en 1830.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Complète l'anecdote de la fiche sur Louise du Bot du Grégo (née à Trévarez en 1770). Que reste-t-il du mausolée ? À demander au domaine."
+  },
+  {
+   "id": "frem-1835-i0089",
+   "page": "p. 199",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "trevarez"
+    }
+   ],
+   "text": "Fréminville relève aussi les tombes plates de Renée de Robien, religieuse cordelière, et de Charles François Jules du Bot du Grégo, mort le 23 mai 1812 à 71 ans.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "frem-1835-i0090",
+   "page": "p. 231-233",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "huelgoat"
+    }
+   ],
+   "text": "Fréminville décrit en 1835 le lutrin de l'église de Huelgoat : un pied de bois à trois faces, sculpté d'un Gaulois en sayon sous le gui, d'une bacchante et d'un Amour. Il croit y voir la copie d'un monument antique.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "doute",
+   "note": "L'idée d'une copie antique est de Fréminville ; le lutrin existe-t-il encore ? (Trollope, 1840, le dit rongé par la pourriture)."
+  },
+  {
+   "id": "frem-1835-i0091",
+   "page": "p. 231",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "huelgoat"
+    }
+   ],
+   "text": "Fréminville note que la mine de Huelgoat est « exploitée depuis quatre siècles » et que la chapelle Notre-Dame-des-Cieux fut bâtie en 1580, avec des corniches de bois sculpté.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "« Quatre siècles » : affirmation de l'auteur ; la fiche date l'exploitation de 1750."
+  },
+  {
+   "id": "frem-1835-i0092",
+   "page": "p. 234-236",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "huelgoat"
+    }
+   ],
+   "text": "Fréminville décrit le camp d'Artus : un rempart de terre d'environ 15 pieds, un plan en trapèze de 400 pas de long, une motte en cône avec des traces de tour. Il y voit la demeure d'un chef du Ve ou VIe siècle.",
+   "interet": "moyen",
+   "statut": "contredit",
+   "flag": "doute",
+   "note": "La fiche (et les fouilles Wheeler 1938) en font un oppidum gaulois : la théorie de Fréminville est à citer comme hypothèse dépassée."
+  },
+  {
+   "id": "frem-1835-i0093",
+   "page": "p. 238-239",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Saint-Herbot",
+     "commune": "Plonévez-du-Faou"
+    }
+   ],
+   "text": "À Saint-Herbot, Fréminville lit sous le porche « L'an 1517 » et voit le tombeau du saint, un lion à ses pieds ; la cascade voisine, note-t-il, est maigre en été.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "frem-1835-i0094",
+   "page": "p. 239",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Château du Rusquec",
+     "commune": "Loqueffret"
+    }
+   ],
+   "text": "Le château du Rusquec n'est plus qu'une ferme en 1835 ; Fréminville y voit un bassin de 12 pieds taillé dans un seul bloc.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "frem-1835-i0095",
+   "page": "p. 240-242",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "mont-saint-michel-de-brasparts"
+    },
+    {
+     "kind": "lieu",
+     "name": "Abbaye du Relec",
+     "commune": "Plounéour-Ménez"
+    }
+   ],
+   "text": "Fréminville traverse les monts d'Arrée, qu'il décrit comme une « nature morte », avant d'atteindre l'abbaye du Relec, dont il date le cloître de 1132 et donne la liste des abbés.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "frem-1835-i0096",
+   "page": "p. 200-205",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Landeleau",
+     "commune": "Landeleau"
+    }
+   ],
+   "text": "À Landeleau, Fréminville voit le tombeau du marquis de Mesle, François du Châtel, mort vers 1612, profané à la Révolution : les dalles sont au pied de la croix et la statue mutilée dans la cabane du fossoyeur. Il rapporte la ballade, toujours chantée, de Marie de Keroulas, mariée contre son gré à ce seigneur et morte de chagrin.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "tradition"
+  },
+  {
+   "id": "frem-1835-i0097",
+   "page": "p. 196-197",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Châteauneuf-du-Faou",
+     "commune": "Châteauneuf-du-Faou"
+    }
+   ],
+   "text": "À Châteauneuf-du-Faou, Fréminville signale les restes du château et le portail du XIVe siècle de Notre-Dame-des-Portes.",
+   "interet": "faible",
+   "statut": "nouvelle"
   }
  ],
  "photos": []

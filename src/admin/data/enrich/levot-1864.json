@@ -1,0 +1,202 @@
+{
+ "infos": [
+  {
+   "id": "levot-1864-i0001",
+   "page": "t. II, p. ~50",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "camaret-tour-vauban"
+    }
+   ],
+   "text": "Levot cite une lettre de Vauban qui juge la tour de Cézon « une meschante tour de boue et de crachat ». Vauban vint inspecter Camaret vers le 15 juin 1694, trois jours avant l'attaque.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "levot-1864-i0002",
+   "page": "t. II, p. ~52",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "camaret-tour-vauban"
+    }
+   ],
+   "text": "D'après une lettre de Vauban citée par Levot, « le derrière du petit fort de Camaret n'estant pas encore fermé » au moment de l'attaque. Il écrit aussi : « s'il s'y estoit présenté 15 jours plus tôt, nous ne le pouvions sauver ».",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Citation de Vauban (lettres de juin 1694) ; ne garder qu'une des deux dans une anecdote."
+  },
+  {
+   "id": "levot-1864-i0003",
+   "page": "t. II, p. ~55",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "camaret-tour-vauban"
+    }
+   ],
+   "text": "Levot précise que la cavalerie du sieur de Cervon et une partie des milices n'arrivèrent de Châteaulin qu'à neuf heures du matin : le brouillard qui retarda les Anglais fut donc une chance pour la défense.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "levot-1864-i0004",
+   "page": "t. II, p. ~57",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "camaret-tour-vauban"
+    }
+   ],
+   "text": "Selon Levot, les capitaines Benoise et de La Cousse sortirent d'un retranchement avec cent hommes et chargèrent les Anglais. Seules sept chaloupes avaient pu approcher du rivage, et elles s'échouèrent au reflux.",
+   "interet": "fort",
+   "statut": "deja",
+   "note": "La fiche raconte la bataille ; les noms des deux capitaines et les sept chaloupes sont nouveaux."
+  },
+  {
+   "id": "levot-1864-i0005",
+   "page": "t. II, p. ~58",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "camaret-tour-vauban"
+    }
+   ],
+   "text": "Levot rapporte qu'une galiote chargée de 500 soldats et un bateau plat furent coulés par les bombes. L'ingénieur Traverse perdit un bras pendant le combat.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "levot-1864-i0006",
+   "page": "t. II, p. ~58",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "camaret-tour-vauban"
+    }
+   ],
+   "text": "Levot donne le nom breton de la batterie du fond de la baie : « Maro ar Saozon », la mort des Anglais.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Le nom figure déjà dans la légende de la fiche ; Levot l'attache à une batterie."
+  },
+  {
+   "id": "levot-1864-i0007",
+   "page": "t. II, p. ~60",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "camaret-tour-vauban"
+    }
+   ],
+   "text": "Talmash mourut de sa blessure à Portsmouth en disant qu'il mourait victime d'une trahison. Levot rappelle le débat anglais sur les pertes réelles, d'après Quincy, Campbell (1750) et Jefferys (1761).",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "levot-1864-i0008",
+   "page": "t. II, p. ~62",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "camaret-tour-vauban"
+    }
+   ],
+   "text": "Vauban se plaint dans une lettre citée par Levot que « les paysans de ce pays-ci ne sont point du tout accoutumez à l'obéissance ». Il les faisait pourtant exercer au tir du canon le dimanche.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "levot-1864-i0009",
+   "page": "t. II, p. ~64",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "camaret-tour-vauban"
+    }
+   ],
+   "text": "Le 17 septembre 1694, Vauban demande encore de « continuer l'eslévation de la tour de Camaret qui devoit être la tour dorée et qui cependant languit ». La même année, 149 hommes des batteries de Morgat, de Camaret et d'ailleurs furent licenciés.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "La fiche appelle déjà la tour « tour dorée » : cette lettre de Vauban (1694) est la plus ancienne attestation du surnom que nous ayons trouvée, à citer."
+  },
+  {
+   "id": "levot-1864-i0010",
+   "page": "t. II, p. ~76-78",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Pointe des Espagnols",
+     "commune": "Roscanvel"
+    }
+   ],
+   "text": "En 1594, douze navires espagnols débarquent à la pointe de Roscanvel et y bâtissent un fort triangulaire. D'après Levot, les Espagnols payaient bien les paysans, qui leur tenaient un marché régulier.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Levot ajoute en note que l'usage breton de « réal » pour trois sous daterait de là : tradition, à signaler comme doute."
+  },
+  {
+   "id": "levot-1864-i0011",
+   "page": "t. II, p. ~78-80",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Pointe des Espagnols",
+     "commune": "Roscanvel"
+    }
+   ],
+   "text": "Le siège du fort espagnol commence vers le 15 octobre 1594 sous le maréchal d'Aumont, avec 3 000 Français et 2 000 Anglais de Norris contre environ 400 Espagnols de don Tomás Praxède. Pluies et maladies firent plus de 2 400 morts ou malades chez les assiégeants.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "levot-1864-i0012",
+   "page": "t. II, p. ~80",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Pointe des Espagnols",
+     "commune": "Roscanvel"
+    }
+   ],
+   "text": "Le célèbre marin anglais Martin Frobisher, blessé à la hanche au siège de 1594, mourut à Plymouth. Après la prise, Sourdéac fit raser le fort.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "levot-1864-i0013",
+   "page": "t. II, p. ~81",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Pointe des Espagnols",
+     "commune": "Roscanvel"
+    }
+   ],
+   "text": "Selon Levot, les Espagnols furent passés au fil de l'épée, sauf treize. Leur général Juan del Águila les fit pendre pour ne pas s'être fait tuer.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Moreau (témoin de l'époque) donne une version plus nuancée : Águila faillit les faire pendre. Voir moreau-1857."
+  },
+  {
+   "id": "levot-1864-i0014",
+   "page": "t. II, p. ~83",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Crozon (bourg)",
+     "commune": "Crozon"
+    },
+    {
+     "kind": "fiche",
+     "id": "camaret-tour-vauban"
+    }
+   ],
+   "text": "Levot rappelle qu'en 1453 les Anglais brûlèrent Crozon, et qu'en 1597 des caravelles mouillaient à Camaret, où le capitaine Bavet prit quatre navires normands.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  }
+ ],
+ "photos": []
+}

@@ -1,0 +1,74 @@
+{
+ "infos": [
+  {
+   "id": "souvestre-1836-i0001",
+   "page": "t. III de Cambry réédité, p. 160 (note)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Dans sa réédition annotée de Cambry (1836), Émile Souvestre tire le nom de Concarneau du breton « Conq », qui voudrait dire coquille : comme il y avait deux villes de ce nom en Bretagne, on aurait appelé celle-ci Conq-Kernev, « Conq de Cornouaille », devenu par corruption Concarneau. La commune voisine de Beuzec-Conq en garde la trace.",
+   "interet": "moyen",
+   "statut": "contredit",
+   "flag": "doute",
+   "note": "Konk signifie plutôt « anse, crique » (fiche : « Konk, l'anse de Cornouaille ») ; l'explication par « coquille » est celle de Souvestre."
+  },
+  {
+   "id": "souvestre-1836-i0002",
+   "page": "p. 160 (note)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "En 1836, note Souvestre, on remarquait à Concarneau « les ruines d'une église gothique fort belle et dont la rose surtout était admirable ». La ville était encore entourée de ses fortifications « telles qu'elles existaient lorsque Du Guesclin l'assiégea ».",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Sans doute l'ancienne église Saint-Guénolé de la Ville Close (à vérifier)."
+  },
+  {
+   "id": "souvestre-1836-i0003",
+   "page": "p. 160-161 (notes)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Quarante ans après Cambry, Souvestre constate en 1836 que les quais de Concarneau sont terminés et pourvus de cales, et que la plantation d'arbres sur le quai souhaitée par Cambry existe ; le pont sur le Moros n'a pas été construit, et le bassin est toujours aussi envasé.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "souvestre-1836-i0004",
+   "page": "p. 162 (note)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "En 1836, le cimetière de Concarneau a été déplacé hors de la Ville Close, précise Souvestre.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "souvestre-1836-i0005",
+   "page": "p. 160 (texte de Cambry, compte rendu des monuments)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Cambry décrivait la citerne de la Ville Close : vingt pieds de large, une voûte portée par un seul pilier évasé en cône, « rien de sonore, de retentissant comme cette voûte ». Souvestre corrige en note : Cambry se trompe évidemment en la datant du VIe siècle.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Citerne à identifier (puits/citerne de la Ville Close)."
+  }
+ ],
+ "photos": []
+}

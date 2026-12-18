@@ -1,0 +1,150 @@
+{
+ "infos": [
+  {
+   "id": "moreau-1857-i0001",
+   "page": "chap. XXXI, p. 268-269",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Pointe des Espagnols",
+     "commune": "Roscanvel"
+    }
+   ],
+   "text": "Le chanoine Moreau, témoin de l'époque, décrit le fort espagnol de 1594 perché sur une haute pointe avancée dans la mer, imprenable de ce côté à cause des rochers. En cinq ou six mois, les Espagnols l'avaient entouré de grandes levées de terre et de bastions.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "moreau-1857-i0002",
+   "page": "chap. XXXI, p. 269-270",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Pointe des Espagnols",
+     "commune": "Roscanvel"
+    }
+   ],
+   "text": "Selon Moreau, il plut sans cesse pendant les six semaines du siège. Le lieu n'offrait « ni haie ni buisson » ni maison pour s'abriter, et les soldats vivaient dans des tranchées pleines d'eau et de boue jusqu'aux genoux.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "moreau-1857-i0003",
+   "page": "chap. XXXI, p. 270-271",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Pointe des Espagnols",
+     "commune": "Roscanvel"
+    }
+   ],
+   "text": "Moreau raconte que, huit jours avant la prise, cent Espagnols firent une sortie sous la pluie jusqu'aux tranchées. Le sieur du Liscoët, maréchal de camp, sortit de sa cahute avec sa seule épée et fut tué à coups de piques.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "moreau-1857-i0004",
+   "page": "chap. XXXI, p. 271, note de 1857",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Pointe des Espagnols",
+     "commune": "Roscanvel"
+    }
+   ],
+   "text": "L'éditeur de 1857 rapporte une anecdote « trouvée quelque part » : à la mort du Liscoët, son cheval tout sellé se jeta dans la rade, la traversa à la nage, galopa jusqu'au château du Kergoat, en Daoulas, et y mourut peu après son arrivée.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Ogée (1778) donne la même tradition : deux attestations anciennes."
+  },
+  {
+   "id": "moreau-1857-i0005",
+   "page": "chap. XXXI, p. 276-277",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Pointe des Espagnols",
+     "commune": "Roscanvel"
+    }
+   ],
+   "text": "Moreau raconte l'assaut du 17 novembre 1594 : le capitaine espagnol Praxède est tué par un boulet sur la brèche. Le capitaine gascon Romégou déclare qu'il entrera « mort ou vif dedans », demande qu'on jette son corps dans le fort s'il tombe, se précipite dans la brèche et y est tué.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "moreau-1857-i0006",
+   "page": "chap. XXXI, p. 279",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Pointe des Espagnols",
+     "commune": "Roscanvel"
+    }
+   ],
+   "text": "D'après Moreau, quatorze ou quinze Espagnols cachés dans les rochers furent renvoyés sans rançon à leur chef Juan del Águila. Celui-ci leur aurait dit : « vous ne devez pas survivre ; je ne vous y avais là mis que pour mourir », et faillit les faire pendre.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Levot écrit qu'il les fit pendre : divergence entre sources."
+  },
+  {
+   "id": "moreau-1857-i0007",
+   "page": "chap. XXXI, p. 280",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Pointe des Espagnols",
+     "commune": "Roscanvel"
+    }
+   ],
+   "text": "Moreau était à Quimper le jour de l'assaut. Du mont Frugy, par ce temps calme, il entendait le canon comme s'il tirait à deux lieues, alors qu'il y en avait onze. À la tombée du jour, le bruit cessa ; vers minuit, un messager venu de Rosmadec, en Telgruc, apporta la nouvelle de la prise.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "moreau-1857-i0008",
+   "page": "chap. XXXI, p. 282",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Pointe des Espagnols",
+     "commune": "Roscanvel"
+    }
+   ],
+   "text": "Romégou et Praxède, les deux chefs ennemis tués au siège, furent portés à Brest sur ordre du maréchal d'Aumont et enterrés dans le même tombeau, avec les honneurs militaires.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "moreau-1857-i0009",
+   "page": "chap. XXXI, p. 283",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Pointe des Espagnols",
+     "commune": "Roscanvel"
+    }
+   ],
+   "text": "Moreau note qu'à court de balles, les Espagnols chargeaient leurs arquebuses avec des bouts de fer, des pierres et des pièces d'argent de huit réales. Selon lui, les trois cents défenseurs coûtèrent plus de trois mille hommes aux assiégeants.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Chiffre de Moreau, sans doute grossi ; Levot parle de plus de 2 400 morts ou malades."
+  },
+  {
+   "id": "moreau-1857-i0010",
+   "page": "chap. XXXII, p. 285",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Pointe des Espagnols",
+     "commune": "Roscanvel"
+    }
+   ],
+   "text": "Après la prise, le maréchal d'Aumont fit raser le fort, si bien que, du temps de Moreau, il n'en restait « aucun vestige ».",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Des traces sont pourtant signalées aujourd'hui à la pointe des Espagnols : à vérifier avant usage."
+  }
+ ],
+ "photos": []
+}

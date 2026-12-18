@@ -1,0 +1,54 @@
+{
+ "infos": [
+  {
+   "id": "hare-1895-i0001",
+   "page": "p. 272",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Saint-Herbot",
+     "commune": "Plonévez-du-Faou"
+    }
+   ],
+   "text": "D'après Augustus Hare (1895), au pardon de Saint-Herbot, en mai, on offrait sur l'autel une masse de queues de vaches et de bœufs au patron des bêtes à cornes ; la vente de ce crin rapportait à l'église 1 500 à 1 800 francs par an.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Baring-Gould (1909) cite aussi les queues de vaches entassées sur l'autel."
+  },
+  {
+   "id": "hare-1895-i0002",
+   "page": "p. 272-273",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Saint-Herbot",
+     "commune": "Plonévez-du-Faou"
+    },
+    {
+     "kind": "fiche",
+     "id": "mont-saint-michel-de-brasparts"
+    }
+   ],
+   "text": "Hare signale près de Saint-Herbot un dolmen appelé « tombeau du Géant » : selon la tradition, on dut plier le géant six fois pour l'y faire entrer. C'est peut-être, note-t-il, le seul dolmen que le peuple regarde comme une tombe.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Variante du géant de Loqueffret (Le Braz : plié neuf fois)."
+  },
+  {
+   "id": "hare-1895-i0003",
+   "page": "p. 271",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "huelgoat"
+    }
+   ],
+   "text": "En 1895, un omnibus attend le train à la gare de Huelgoat-Locmaria et mène les voyageurs à Huelgoat par une gorge semée de rochers que Hare compare au défilé écossais de Killiecrankie ; l'osmonde royale (une grande fougère) abonde au bord du ruisseau.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  }
+ ],
+ "photos": []
+}

@@ -1,0 +1,413 @@
+{
+ "infos": [
+  {
+   "id": "ardouin-1895-i0001",
+   "page": "ch. X, p. 194-195",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "archipel-glenan"
+    }
+   ],
+   "text": "En août 1894, le patron qui mène Ardouin-Dumazet aux Glénan, le père Maurin, lui explique que l'île aux Moutons avait jadis les moutons qui lui ont donné son nom, mais que les rats ont pullulé et ont mangé « béliers, brebis et agneaux ». « Peut-être a-t-on exagéré le drame », commente le journaliste.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "tradition"
+  },
+  {
+   "id": "ardouin-1895-i0002",
+   "page": "ch. X, p. 196",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "archipel-glenan"
+    }
+   ],
+   "text": "En entrant dans la Chambre en 1894, Ardouin-Dumazet voit d'abord la cheminée de l'usine à soude abandonnée de l'île du Loc'h. Sur Guignénec, une maison « d'aspect lugubre » n'est habitée que trois mois par an, par les récolteurs et brûleurs de goémon venus faire la soude.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "ardouin-1895-i0003",
+   "page": "ch. X, p. 197",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "archipel-glenan"
+    }
+   ],
+   "text": "L'île de Drénec, en 1894, a de beaux pâturages : le beurre de ses vaches a quelque réputation, « dont ne sont pas médiocrement fiers ses sept habitants ».",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "ardouin-1895-i0004",
+   "page": "ch. X, p. 197-198",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "archipel-glenan"
+    }
+   ],
+   "text": "À Saint-Nicolas, le gendre du père Maurin garde le vivier à homards et langoustes, « célèbre dans toute la Bretagne », peuplé de la pêche des Glénan ou de langoustes d'Espagne. Aux Glénan, note Ardouin-Dumazet, on appelle les langoustes des « écrevisses ». Le gardien est aussi le seul aubergiste de l'archipel : déjeuner de langouste et d'omelette.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "La capacité de 35 000 crustacés est déjà dans la fiche (anecdote « Un vivier pour 35 000 homards ») ; le mot « écrevisse » et l'auberge sont nouveaux."
+  },
+  {
+   "id": "ardouin-1895-i0005",
+   "page": "ch. X, p. 200-202",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "archipel-glenan"
+    }
+   ],
+   "text": "En 1894, la ferme de Saint-Nicolas, bâtie de blocs de granit moussu, s'abrite au creux de l'île ; derrière, poussent « les trois arbres de l'île », des figuiers noueux. On y récolte un peu de blé, des pommes de terre et des choux, mais sans la mer les fermiers ne pourraient même pas payer leur fermage. Au milieu d'une prairie, trois pierres debout marquent les restes d'un dolmen.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "ardouin-1895-i0006",
+   "page": "ch. X, p. 202",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "archipel-glenan"
+    }
+   ],
+   "text": "Trente-cinq personnes vivent à Saint-Nicolas en 1894. Des pêcheurs y ont bâti, avec des débris de bateaux, du bois flotté et des toiles goudronnées, « une des plus étranges cahutes qu'on puisse rêver », tapissée de filets et de casiers ; ils n'ont pas d'autre maison et passent leur vie en mer, de Sein à Douarnenez. D'autres sont de « vrais nomades » qui vivent presque entièrement dans leurs chaloupes.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "ardouin-1895-i0007",
+   "page": "ch. X, p. 203",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "archipel-glenan"
+    }
+   ],
+   "text": "Le jour de la visite d'Ardouin-Dumazet, on n'avait pas cuit de pain depuis plusieurs jours à Saint-Nicolas : on en était réduit à « une galette dure comme du granit ». Il avait heureusement apporté un grand pain de l'île Tudy.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "ardouin-1895-i0008",
+   "page": "ch. X, p. 203-204",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "archipel-glenan"
+    },
+    {
+     "kind": "fiche",
+     "id": "phare-penfret"
+    }
+   ],
+   "text": "Aux Glénan, constate Ardouin-Dumazet en 1894, il n'y a « ni église, ni école ». Seuls les gardiens du phare et du sémaphore de Penfret se sont improvisés instituteurs, pour leurs enfants et pour ceux des fermiers et des pêcheurs nomades.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Très bonne anecdote humaine pour la fiche du phare."
+  },
+  {
+   "id": "ardouin-1895-i0009",
+   "page": "ch. X, p. 204-205",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "archipel-glenan"
+    }
+   ],
+   "text": "Ardouin-Dumazet complète le portrait de l'abbé du Marhallac'h, installé au Loc'h vers 1871 : homme du monde, il avait perdu la même année sa femme et son enfant avant d'entrer au séminaire. Les îliens, qui allaient à sa messe, parlent de lui sans émotion ; on ne lui reconnaît qu'une qualité : c'était « un pêcheur infatigable ».",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "La fiche a l'anecdote « Une chapelle de planches » : ajoute le drame familial et le jugement des îliens."
+  },
+  {
+   "id": "ardouin-1895-i0010",
+   "page": "ch. X, p. 207-208",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "archipel-glenan"
+    }
+   ],
+   "text": "Douze ans après la mort de l'abbé, la chapelle du Loc'h n'est plus en 1894 que des murs informes à hauteur d'homme : le vent a emporté son toit de carton bitumé, les îliens ont brûlé la charpente, les portes et les fenêtres. À côté, les croix noires du cimetière des habitants et des naufragés pourrissent et jonchent le sol.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Complète la date de 1883 (destruction par la tempête) de la fiche."
+  },
+  {
+   "id": "ardouin-1895-i0011",
+   "page": "ch. X, p. 208",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "archipel-glenan"
+    }
+   ],
+   "text": "Un peintre ayant passé une saison aux Glénan a tiré du cimetière du Loc'h un tableau, parti en Amérique. Son esquisse, raconte Ardouin-Dumazet, était encore peinte en 1894 sur les panneaux de la salle à manger de la maison-auberge de Saint-Nicolas.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Peintre et tableau à identifier (piste pour l'utilisateur)."
+  },
+  {
+   "id": "ardouin-1895-i0012",
+   "page": "ch. X, p. 199 ; 209 ; 211",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "archipel-glenan"
+    }
+   ],
+   "text": "Ardouin-Dumazet décrit les immortelles des Glénan, très abondantes au Loc'h, au feuillage presque blanc et laineux, à fleur jaune-orange « à odeur de miel », qu'on vient cueillir du continent ; il en rapporte un bouquet.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Sans doute l'immortelle des dunes (Helichrysum stoechas)."
+  },
+  {
+   "id": "ardouin-1895-i0013",
+   "page": "ch. X, p. 199",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "archipel-glenan"
+    }
+   ],
+   "text": "Chaque matin, les vaches de Saint-Nicolas gagnent Bananec ; si la mer est haute, elles se jettent à la nage.",
+   "interet": "faible",
+   "statut": "deja",
+   "note": "Anecdote « Des vaches qui nagent » déjà dans la fiche."
+  },
+  {
+   "id": "ardouin-1895-i0014",
+   "page": "ch. X, p. 206",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "archipel-glenan"
+    }
+   ],
+   "text": "Ardouin-Dumazet compte en 1894 environ quatre-vingt-dix habitants dans l'archipel, venus avec les phares, les sémaphores et l'essor de la pêche apporté par le chemin de fer et la vapeur. Il cite longuement Cambry (1794), pour qui il n'y avait alors aucune population, et rêve d'y voir un sanatorium.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "La fiche donne « plus de 70 habitants vers 1870 »."
+  },
+  {
+   "id": "ardouin-1895-i0015",
+   "page": "ch. X, p. 210",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "archipel-glenan"
+    }
+   ],
+   "text": "Au Loc'h, en 1894, onze personnes vivent à la ferme, bien tenue, au milieu de champs assez vastes, d'oies et de cochons ; les lézards des murs de pierre sèche sont les seuls animaux sauvages rencontrés. Tout autour de l'étang, des fosses à brûler le goémon : à la saison, « l'île doit disparaître sous un nuage de fumée ».",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "ardouin-1895-i0016",
+   "page": "ch. X, p. 211",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "archipel-glenan"
+    }
+   ],
+   "text": "Sur les sables des îlots, Ardouin-Dumazet croit voir de loin « une foule affairée, vêtue de noir, fouillant la plage en ordre régulier » : ce sont des cormorans, seuls habitants de ces rochers. Guiautec, longue de 500 mètres, reçoit parfois du bétail.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "ardouin-1895-i0017",
+   "page": "ch. X, p. 212",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-penfret"
+    }
+   ],
+   "text": "Penfret est, selon Ardouin-Dumazet en 1894, la plus vaste île de l'archipel : 1 600 mètres sur 500. Ses rochers, fouillés par les intempéries, ressemblent à des mégalithes ; des chevaux paissent entre eux.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "ardouin-1895-i0018",
+   "page": "ch. X, p. 212",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-penfret"
+    }
+   ],
+   "text": "À la cale de Penfret, en août 1894, une grosse embarcation charge du granit de l'île pour le nouveau phare de Penmarc'h ; les abords de la cale sont devenus une carrière.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Anecdote « Le granit de Penfret pour un autre phare » de la fiche : c'est ce livre."
+  },
+  {
+   "id": "ardouin-1895-i0019",
+   "page": "ch. X, p. 212-213",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-penfret"
+    }
+   ],
+   "text": "Le phare de Penfret vu en 1894 : une tour carrée « d'un blanc éblouissant », haute de 22 mètres, dans une batterie abandonnée, sur la butte rocheuse du nord de l'île. Son feu de troisième ordre, à 41 mètres au-dessus des basses mers, porte à 17 milles ses éclats de quatre en quatre minutes. La maison des gardiens est au centre de l'île, à l'abri du vent, au rez-de-chaussée blanchi, avec des mansardes et des volets bruns.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Le feu est encore blanc à éclats en 1894 (il devient rouge en 1899)."
+  },
+  {
+   "id": "ardouin-1895-i0020",
+   "page": "ch. X, p. 213",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-penfret"
+    }
+   ],
+   "text": "En 1894, trente-sept personnes vivent à Penfret : treize à la ferme, onze au sémaphore et treize dans la maison des gardiens du phare. Les enfants sont nombreux et ont « une mine superbe faisant honneur à l'air et au lait de Penfret ». Sept ou huit vaches paissent dans une prairie ; l'ajonc couvre une grande partie de l'île.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "ardouin-1895-i0021",
+   "page": "ch. X, p. 213-214",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "phare-penfret"
+    }
+   ],
+   "text": "Du sémaphore de Penfret, la vue embrasse toutes les Glénan et, vers le continent, la côte de Concarneau à Lorient et l'île de Groix. Il n'y a pas de pain à acheter sur l'île ; c'est le gardien du sémaphore qui transmet la dépêche annonçant le retard du voyageur, et lui conseille de rentrer par Concarneau.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "ardouin-1895-i0022",
+   "page": "ch. XI, p. 215-216",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "En août 1894, plus d'un millier de chaloupes pêchent la sardine entre Mousterlin et Groix ; Concarneau à elle seule a 500 voiles. La veille du départ, cinq à six cents bateaux encombraient le port, leurs filets roux ou bleus séchant au grand mât.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "ardouin-1895-i0023",
+   "page": "ch. XI, p. 216",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Sur les bateaux du port de Concarneau, le mousse fait cuire la soupe sur un vieux gril à frire les sardines : oignons et morceaux de poisson, surtout du congre, versés sur du pain noir. « C'est la bouillabaisse de Bretagne, elle ne vaut pas celle de Provence », juge Ardouin-Dumazet.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "ardouin-1895-i0024",
+   "page": "ch. XI, p. 218-219",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Pendant la pêche, chaque fois qu'une sardine tente de s'échapper du filet en bondissant, un cormoran ou un goéland fond sur elle et l'enlève avant qu'elle ait touché l'eau, et les « pirates ailés » se la disputent.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "ardouin-1895-i0025",
+   "page": "ch. XI, p. 219-221",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Ardouin-Dumazet suit en 1894 la sardine dans une « confiserie » de Concarneau : étêtée et vidée par des femmes et des jeunes filles, deux heures de saumure, séchage la queue en l'air dans des paniers de fil de fer, trois ou quatre minutes dans l'huile bouillante, mise en boîte, huile, soudure au fer chauffé au gaz, ébullition, polissage dans la sciure, puis expédition à Nantes « d'où elles se répandront dans le monde entier ».",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Recoupe Palliser (1869)."
+  },
+  {
+   "id": "ardouin-1895-i0026",
+   "page": "ch. XI, p. 221",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Concarneau, note Ardouin-Dumazet, doit à la sardine et à l'invention des conserves d'avoir débordé de son île ; jadis la sardine était seulement salée et pressée en barils, et les années d'abondance on en faisait de l'huile.",
+   "interet": "moyen",
+   "statut": "deja"
+  },
+  {
+   "id": "ardouin-1895-i0027",
+   "page": "ch. XI, p. 222-223",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "La Ville Close est pour Ardouin-Dumazet, en 1894, « le monument militaire le plus curieux de la Bretagne », à garder précieusement « au même titre qu'Aigues-Mortes ou Saint-Malo ». Il déplore les tours « décapitées » pour porter de l'artillerie et la courtine privée de ses créneaux.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Cinq ans avant le classement de 1899 ; recoupe Vauban (tours découronnées)."
+  },
+  {
+   "id": "ardouin-1895-i0028",
+   "page": "ch. XI, p. 223",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "À marée basse, en 1894, les immenses bancs de vase du port de Concarneau, « jonchés de détritus de ménage », exhalent au soleil « d'atroces odeurs ».",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "ardouin-1895-i0029",
+   "page": "ch. XI, p. 224",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Sur la grève près du vivier, Ardouin-Dumazet remarque de curieux blocs de fer compact, faits de filaments plats, que les visiteurs prennent pour une mine. Ce sont en réalité les chutes de fer-blanc du découpage des boîtes à sardines, soudées par la rouille : de quoi étonner « les géologues des âges futurs ».",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Fait insolite ; recoupe Blackburn (haies faites de chutes de boîtes)."
+  },
+  {
+   "id": "ardouin-1895-i0030",
+   "page": "ch. XI, p. 224-225",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Un jour de régates, en 1894, deux ménétriers assis sur des tonneaux, l'un au biniou, l'autre à la musette, font danser marins, sardinières et paysans en costumes de Pont-Aven et de Pont-l'Abbé, sur la petite place près de la fontaine où les pêcheurs remplissent leurs tonnelets.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  }
+ ],
+ "photos": []
+}

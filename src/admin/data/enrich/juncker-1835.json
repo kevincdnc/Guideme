@@ -1,0 +1,72 @@
+{
+ "infos": [
+  {
+   "id": "juncker-1835-i0001",
+   "page": "Annales des mines, 3e série, t. VIII, mémoire",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "huelgoat"
+    }
+   ],
+   "text": "Selon Juncker, l'ancien système de roues et de tirants de Huelgoat ne rendait que 20 % de la force et coûtait 40 000 F par an d'entretien ; en 1816, malgré plus de 120 000 F dépensés, les eaux envahissaient la mine et on envisageait de l'abandonner.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "juncker-1835-i0002",
+   "page": "Annales des mines, t. VIII, mémoire",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "huelgoat"
+    }
+   ],
+   "text": "Pour sauver la mine, l'ingénieur Juncker alla étudier en Bavière les machines à colonne d'eau de Reichenbach.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "juncker-1835-i0003",
+   "page": "Annales des mines, t. VIII, mémoire",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "huelgoat"
+    }
+   ],
+   "text": "La machine de Juncker remonte plus de 5 000 m³ d'eau par jour depuis 230 m de profondeur ; elle est mue par 30 000 m³ d'eau qui tombent de 61 m.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Ogée-Marteville donne 2 580 m³ par jour pour deux machines : chiffres de dates différentes."
+  },
+  {
+   "id": "juncker-1835-i0004",
+   "page": "Annales des mines, t. VIII, mémoire",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "huelgoat"
+    }
+   ],
+   "text": "La machine est suspendue dans un puits de 230 m sur un pont de fer ; ses tiges de fer pèsent 16 000 kg, et elle fonctionne sans bruit. Elle fut construite par Wilson, à Charenton, et Émile Martin, à Fourchambault.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "juncker-1835-i0005",
+   "page": "Annales des mines, t. VIII, rapport d'Arago",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "huelgoat"
+    }
+   ],
+   "text": "L'Académie des sciences, par la voix d'Arago, salua en 1835 la machine de Huelgoat comme une réussite complète de la science appliquée.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Citation exacte donnée par Trollope (trollope-1840-i0001)."
+  }
+ ],
+ "photos": []
+}

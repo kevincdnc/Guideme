@@ -1,0 +1,144 @@
+{
+ "infos": [
+  {
+   "id": "legrand-1636-i0001",
+   "page": "Vie de saint Guénolé, éd. 1901, p. ~64",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "abbaye-landevennec"
+    }
+   ],
+   "text": "Albert Le Grand raconte que les moines de Landévennec allaient chercher l'eau très loin. Guénolé frappa le sol du préau du cloître avec sa crosse, « entre le Sud & l'Oüest », et une source jaillit : on l'appelle « Feunteun Sant Guennolé », la fontaine de saint Guénolé.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Le récit vient déjà de la Vie latine de Gurdisten (ch. « De aquae petitione »). Vérifier si une fontaine est encore montrée dans l'enclos de l'abbaye (critère « sur place »)."
+  },
+  {
+   "id": "legrand-1636-i0002",
+   "page": "Vie de saint Guénolé, éd. 1901, p. ~62",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "abbaye-landevennec"
+    }
+   ],
+   "text": "Selon Le Grand, Guénolé bâtit son monastère « sur le bord de la rivière de Aone… là où elle se separe du bras qui va au Faou », c'est-à-dire au confluent de l'Aulne et de la rivière du Faou.",
+   "interet": "moyen",
+   "statut": "deja"
+  },
+  {
+   "id": "legrand-1636-i0003",
+   "page": "Vie de saint Guénolé, éd. 1901, p. ~66",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "abbaye-landevennec"
+    }
+   ],
+   "text": "Le Grand décrit le tombeau de Gradlon vers 1636 : une petite chapelle basse « voûtée à l'antique » dans le mur du bas-côté droit, avec un sépulcre de « grain marbré » gravé d'une croix. Les paroisses voisines venaient y chanter des services dans « l'Oratoire du Roy Grallon ».",
+   "interet": "fort",
+   "statut": "deja",
+   "note": "Complète la légende « Le tombeau du roi Gradlon » : c'est la description la plus ancienne. Abgrall (note de 1901) mesure la logette : 0,50 m aux épaules, 0,30 m aux pieds, avec une petite case pour la tête."
+  },
+  {
+   "id": "legrand-1636-i0004",
+   "page": "Vie de saint Guénolé, éd. 1901, p. ~65",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "abbaye-landevennec"
+    }
+   ],
+   "text": "Le Grand raconte que trois voleurs vinrent piller le grenier de l'abbaye : l'un se cassa la jambe, l'autre resta figé « comme une souche », le troisième devint aveugle. Guéris par le saint, ils servirent ensuite le monastère.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "tradition"
+  },
+  {
+   "id": "legrand-1636-i0005",
+   "page": "Vie de saint Guénolé, éd. 1901, p. ~67",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "abbaye-landevennec"
+    }
+   ],
+   "text": "D'après Le Grand, Guénolé ne s'assit jamais à l'église depuis l'âge de vingt ans. Il portait une peau de chèvre sous son habit, dormait sur des écorces ou de la paille, mangeait un pain d'orge cuit sous la cendre et faisait cent génuflexions le jour et cent la nuit.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Gurdisten (IXe siècle) donne déjà ces détails : on peut citer la source la plus ancienne."
+  },
+  {
+   "id": "legrand-1636-i0006",
+   "page": "Vie de saint Guénolé, éd. 1901, p. ~68",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "abbaye-landevennec"
+    }
+   ],
+   "text": "Le Grand fait mourir Guénolé un samedi de la première semaine de Carême, à l'autel, à 64 ans. Il fut enterré dans un coffre de pierre posé sur des piliers de deux pieds et demi, et l'église, d'abord dédiée à Notre-Dame, prit son nom.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Le Grand donne 448, Ogée 488, La Borderie 532 : la date reste incertaine."
+  },
+  {
+   "id": "legrand-1636-i0007",
+   "page": "Vie de saint Guénolé, éd. 1901, p. ~69",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "abbaye-landevennec"
+    }
+   ],
+   "text": "Le Grand dit avoir eu en main, en 1640, les titres et nécrologes de l'abbaye, prêtés par l'abbé Pierre Tanguy. Il cite l'abbé Jean Briand, docteur de l'université de Bologne en 1599, qui fit bâtir la « maison du Peniti ».",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "legrand-1636-i0008",
+   "page": "Vie de saint Guénolé, éd. 1901, notes de 1901, p. ~76-77",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "abbaye-landevennec"
+    }
+   ],
+   "text": "Dans les notes de 1901, le chanoine Abgrall mesure l'église romaine en ruine : 51,80 m de long à l'intérieur, 30,80 m au transept, une nef de 7 m. Il note que le sol descendait vers l'abside, plus basse d'environ un mètre, et qu'on entrait par un perron de quatre ou cinq marches.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "La fiche décrit l'église ; ces mesures de 1901 peuvent servir en anecdote."
+  },
+  {
+   "id": "legrand-1636-i0009",
+   "page": "Vie de saint Guénolé, éd. 1901, notes de 1901, p. ~77",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "abbaye-landevennec"
+    }
+   ],
+   "text": "Abgrall signale qu'un chapiteau de Landévennec a été reconnu par Louis Courajod, professeur à l'École du Louvre, comme montrant une influence irlandaise.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "legrand-1636-i0010",
+   "page": "Vie de saint Guénolé, éd. 1901, p. ~60",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "abbaye-landevennec"
+    }
+   ],
+   "text": "Le Grand explique le nom de Guénolé par « il est tout Blanc ». Son père Fragan l'aurait voué à Dieu pendant une tempête.",
+   "interet": "faible",
+   "statut": "nouvelle",
+   "flag": "doute",
+   "note": "Étymologie de Le Grand, à attribuer."
+  }
+ ],
+ "photos": []
+}

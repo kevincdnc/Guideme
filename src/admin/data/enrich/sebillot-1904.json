@@ -1,0 +1,96 @@
+{
+ "infos": [
+  {
+   "id": "sebillot-1904-i0001",
+   "page": "t. II (La mer et les eaux douces), p. 124-125",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-de-dinan"
+    }
+   ],
+   "text": "Sébillot rapporte un récit selon lequel des korrigans, nains velus et bons, vivaient dans une grotte de l'anse de Dinan, tandis que des géants féroces habitaient le château. Les géants creusèrent un tunnel pour les surprendre ; les nains bouchèrent l'issue et les géants moururent étouffés : ce seraient les grandes roches couchées sur le sable.",
+   "interet": "fort",
+   "statut": "deja",
+   "flag": "tradition",
+   "note": "Sébillot précise que ce récit vient d'une relation de voyage de deux poètes, influencée par Souvestre : légende littéraire plus que populaire. Peut enrichir « Le château des Géants »."
+  },
+  {
+   "id": "sebillot-1904-i0002",
+   "page": "t. II, p. 124",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "grottes-de-morgat"
+    }
+   ],
+   "text": "Sébillot note qu'une enquête de L.-F. Sauvé en 1882-1883 sur les grottes de Morgat ne trouva presque aucune légende : une seule personne lui dit, en hésitant, que des nains, les « Corriquets », y avaient vécu.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "tradition"
+  },
+  {
+   "id": "sebillot-1904-i0003",
+   "page": "t. II, p. 121",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "grottes-de-morgat"
+    }
+   ],
+   "text": "D'après Sébillot, des « Mary Morgan », fées de la mer, vivraient encore dans une grotte près de Crozon. Un seigneur aurait recueilli une fillette trouvée dans un panier de jonc ; c'était une Mary Morgan, qui finit par rejoindre la grotte pour toujours.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Grotte non précisée ; à rattacher prudemment à Morgat."
+  },
+  {
+   "id": "sebillot-1904-i0004",
+   "page": "t. II, p. 97",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "grottes-de-morgat"
+    }
+   ],
+   "text": "Sébillot cite la tradition de la brèche de Beg ar Gador, « la pointe de la Chaise » : la chaussée de rochers s'ouvrit d'un coup devant une barque en détresse dont l'équipage avait invoqué sainte Marine.",
+   "interet": "faible",
+   "statut": "deja",
+   "flag": "tradition",
+   "note": "Attestation ancienne de la légende déjà présente."
+  },
+  {
+   "id": "sebillot-1904-i0005",
+   "page": "t. II, p. 97",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-de-pen-hir"
+    },
+    {
+     "kind": "lieu",
+     "name": "Goulet de Brest",
+     "commune": "Roscanvel"
+    }
+   ],
+   "text": "Sébillot rapporte, d'après Laurens de la Barre, que le géant Hok-Bras creusa la rade de Brest pour s'y baigner : un premier jour de Daoulas à Lanvéoc, un deuxième de Lanvéoc à Roscanvel, et le troisième il ouvrit le goulet d'un coup de pied.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "tradition"
+  },
+  {
+   "id": "sebillot-1904-i0006",
+   "page": "t. II, p. 93",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "abbaye-landevennec"
+    }
+   ],
+   "text": "Les marins de l'Aulne appelaient « Moine de Landévennec » un bloc de granit en forme de religieux, au bord de l'eau, selon Sébillot.",
+   "interet": "faible",
+   "statut": "deja"
+  }
+ ],
+ "photos": []
+}

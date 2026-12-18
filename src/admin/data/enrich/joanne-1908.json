@@ -1,0 +1,228 @@
+{
+ "infos": [
+  {
+   "id": "joanne-1908-i0001",
+   "page": "route 33, p. 437",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "grottes-de-morgat"
+    }
+   ],
+   "text": "En 1908, le guide Joanne divise les grottes de Morgat en petites grottes, dites de Roméo, des Oiseaux et des Éléphants, qu'on gagne à pied à marée basse, et en grandes grottes, accessibles seulement en barque. La visite coûtait 1 franc par personne, et l'on embarquait « souvent à dos d'homme ».",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "joanne-1908-i0002",
+   "page": "route 33, p. 437",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "grottes-de-morgat"
+    }
+   ],
+   "text": "Joanne appelle la grotte de l'Autel aussi « grotte de la Fée ». Il lui donne 40 m de profondeur, 15 de large, une voûte qui monte soudain à 10 m, et une galerie obscure où l'on entend clapoter la mer.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Le nom « grotte de la Fée » est nouveau ; les dimensions diffèrent de la fiche (80 m) : écart à signaler."
+  },
+  {
+   "id": "joanne-1908-i0003",
+   "page": "route 33, p. 438",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-vierge-crozon"
+    }
+   ],
+   "text": "Au cap de la Chèvre, Joanne cite en 1908 la grotte des Tunnels, la grotte du Kaolin et la grotte du Charivari, nommée pour ses échos et les cris des oiseaux de mer. Un escarpement en ruine de la falaise y portait le nom de « Temple grec ».",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Le Charivari est déjà chez Cambry (1799) : le nom a tenu plus d'un siècle."
+  },
+  {
+   "id": "joanne-1908-i0004",
+   "page": "route 33, p. 438",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-vierge-crozon"
+    }
+   ],
+   "text": "Joanne note qu'on gagnait le cap à pied depuis le hameau de Rostudel, où s'arrêtait la route. Les sardiniers de Douarnenez venaient souvent s'abriter dans une crique près du rocher de Coz-Sémellec.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "La fiche cite le rocher Sevellec kozh (« pêcheur à casquette ») : même rocher, usage d'abri de 1908 nouveau."
+  },
+  {
+   "id": "joanne-1908-i0005",
+   "page": "route 33, p. 438",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-de-dinan"
+    }
+   ],
+   "text": "Selon Joanne, la principale des deux arches qui relient le château de Dinan à la terre s'appelait la « percée des Korrigans ». Les grottes du pied, la salle des Géants et le boudoir de la Sirène, ne se visitaient qu'aux grandes marées, et leurs voûtes étaient « d'une teinte rose merveilleuse ».",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "La fiche cite déjà le boudoir de la Sirène ; « percée des Korrigans » et « salle des Géants » sont nouveaux."
+  },
+  {
+   "id": "joanne-1908-i0006",
+   "page": "route 33, p. 439",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-de-dinan"
+    },
+    {
+     "kind": "lieu",
+     "name": "Anse de Kerloc'h",
+     "commune": "Crozon"
+    }
+   ],
+   "text": "Joanne déconseille en 1908 de se baigner dans l'anse de Dinan à cause des courants. La route de Camaret y passait sur une chaussée que les vagues atteignaient par gros temps.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "joanne-1908-i0007",
+   "page": "route 33, p. 440",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "camaret-tour-vauban"
+    }
+   ],
+   "text": "Joanne donne au Sillon de Camaret 91 m de long et 4 m de large. Il écrit que le clocher de Rocamadour fut « décapité » par un boulet anglais le 18 juin 1694, et que la tour, armée de onze canons, abritait un petit musée d'engins de pêche et d'histoire locale.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Le guide dit la tour élevée en 1689 et chiffre son coût à 1 200 000 livres : chiffre à vérifier, sans doute exagéré."
+  },
+  {
+   "id": "joanne-1908-i0008",
+   "page": "route 33, p. 440",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "camaret-tour-vauban"
+    }
+   ],
+   "text": "En 1908, selon Joanne, Camaret comptait environ 300 bateaux : les uns pêchaient en haute mer la langouste et le homard, les autres la sardine.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "joanne-1908-i0009",
+   "page": "route 33, p. 440-441",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-de-pen-hir"
+    },
+    {
+     "kind": "fiche",
+     "id": "alignements-lagatjar"
+    }
+   ],
+   "text": "Joanne décrit en 1908 la route des Tas de Pois entre les moulins à vent. Près de baraquements militaires, les pierres de l'alignement gisaient au sol, « sauf un menhir encore debout ».",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "État de Lagatjar avant le relèvement des pierres (années 1920) : à rapprocher de la chronologie de la fiche."
+  },
+  {
+   "id": "joanne-1908-i0010",
+   "page": "route 33, p. 441",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-de-pen-hir"
+    }
+   ],
+   "text": "Joanne donne à la falaise de Pen-Hir 59 m à pic et le nom breton des Tas de Pois, « ar Berniou Pez ». Il conseille de demander au gardien du sémaphore le chemin de la Salle Verte, contre rémunération.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "La fiche a déjà la Salle Verte et les noms ; le gardien-guide est nouveau."
+  },
+  {
+   "id": "joanne-1908-i0011",
+   "page": "route 33, p. 264",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "abbaye-landevennec"
+    }
+   ],
+   "text": "Joanne rapporte une tradition sur Tibidy : les moines de Guénolé y mouraient « comme mouches » à cause des vents d'ouest. Installés en face à Landévennec, ils ne moururent plus que « par rang d'âge ».",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "tradition"
+  },
+  {
+   "id": "joanne-1908-i0012",
+   "page": "route 33, p. 264",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "abbaye-landevennec"
+    }
+   ],
+   "text": "En 1908, Joanne décrit dans l'abside de l'abbaye une statue de saint Corentin aux armes du dernier abbé, Tanguy du Vieux-Chastel, et des meules ferrugineuses, restes de fonderies des moines. La crypte de Gradlon n'était plus « qu'un trou béant », avec des restes de peintures de larmes et d'hermines.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "« Dernier abbé » : formule de Joanne, à vérifier avec la liste des abbés."
+  },
+  {
+   "id": "joanne-1908-i0013",
+   "page": "route 33, p. 264",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "abbaye-landevennec"
+    }
+   ],
+   "text": "Joanne signale près de Landévennec le Sillon des Anglais, langue de sable où aurait débarqué jadis une petite expédition anglaise venue attaquer l'abbaye.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Date et faits non précisés : à rechercher."
+  },
+  {
+   "id": "joanne-1908-i0014",
+   "page": "route 33, p. 436",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Argol",
+     "commune": "Argol"
+    }
+   ],
+   "text": "Le portail de l'enclos d'Argol, en arc de triomphe Renaissance, porte selon Joanne une statue équestre dite du roi Gradlon.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "joanne-1908-i0015",
+   "page": "route 33, p. 436",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Crozon (bourg)",
+     "commune": "Crozon"
+    },
+    {
+     "kind": "lieu",
+     "name": "Run-Bily, Keranstrobel",
+     "commune": "Crozon"
+    }
+   ],
+   "text": "Joanne signale à Keranstrobel, près de la chapelle Saint-Laurent, un monticule de galets nommé Run-Bily, qui « passe pour le tombeau du fils du roi Grallon ».",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "tradition"
+  }
+ ],
+ "photos": []
+}

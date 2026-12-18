@@ -1,0 +1,142 @@
+{
+ "infos": [
+  {
+   "id": "lemen-1876-i0001",
+   "page": "Bulletin SAF, t. IV, « Statistique monumentale du Finistère », n° 67, p. 93-94",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Landaoudec",
+     "commune": "Crozon"
+    }
+   ],
+   "text": "Le Men mesure en 1876 le monument de Landaoudec : une allée double de menhirs de 50 m menant à trois enceintes, triangulaire, rectangulaire et en demi-cercle. Il note qu'en 1855, au moment où l'on venait de renverser un menhir, M. Le Bastard de Mesmeur trouva une belle hache en diorite au fond du trou.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "lemen-1876-i0002",
+   "page": "Bulletin SAF, t. IV, « Statistique monumentale du Finistère », n° 76, p. 95",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Lignes de Quélern",
+     "commune": "Roscanvel"
+    }
+   ],
+   "text": "Près de la route de Roscanvel aux lignes, Le Men voit deux menhirs : l'un de 4 m, l'autre de 5 m, renversé.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Ce sont les menhirs du trésor et du soldat écrasé chez Fréminville (1835)."
+  },
+  {
+   "id": "lemen-1876-i0003",
+   "page": "Bulletin SAF, t. IV, « Statistique monumentale du Finistère », n° 78, p. 95",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-de-dinan"
+    }
+   ],
+   "text": "Le Men signale au fond de l'anse de Dinan, près du village de Goulien, un menhir de 5 m.",
+   "interet": "moyen",
+   "statut": "deja"
+  },
+  {
+   "id": "lemen-1876-i0004",
+   "page": "Bulletin SAF, t. IV, « Statistique monumentale du Finistère », n° 81, p. 95",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Run-Bily, Keranstrobel",
+     "commune": "Crozon"
+    }
+   ],
+   "text": "À Keranstrobel, Le Men décrit un tumulus de galets appelé « Rubily ». La tradition y enterre un roi, le roi Gradlon selon certains, dans un triple cercueil d'or, d'argent et de plomb. Un voisin lui a dit qu'on trouve à 60 cm sous le sol une route pavée de gros galets qui passe devant.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "tradition"
+  },
+  {
+   "id": "lemen-1876-i0005",
+   "page": "Bulletin SAF, t. IV, « Statistique monumentale du Finistère », n° 83, p. 96",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Trébéron",
+     "commune": "Crozon"
+    }
+   ],
+   "text": "Le Men écrit que le nom de « tombeau d'Artus » donné par Fréminville au tumulus de Trébéron est « tout-à-fait inconnu dans le pays ». Il y voit plutôt la motte féodale de la seigneurie.",
+   "interet": "moyen",
+   "statut": "contredit",
+   "note": "Corrige Fréminville (frem-1835-crozon)."
+  },
+  {
+   "id": "lemen-1876-i0006",
+   "page": "Bulletin SAF, t. IV, « Statistique monumentale du Finistère », n° 84, p. 96",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-vierge-crozon"
+    },
+    {
+     "kind": "lieu",
+     "name": "Rostudel",
+     "commune": "Crozon"
+    }
+   ],
+   "text": "Le Men mesure le dolmen de Rostudel, au bout de la pointe de la Chèvre : 1,80 m de haut, une table de 3,30 m sur trois supports.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "lemen-1876-i0007",
+   "page": "Bulletin SAF, t. IV, « Statistique monumentale du Finistère », n° 93, p. 97-98",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-vierge-crozon"
+    }
+   ],
+   "text": "Le Men décrit l'enceinte de Montourgard comme une forteresse « de construction cyclopéenne » : une enceinte de 18 m sur 10,40 m, des murs de 1,25 m d'épaisseur et un donjon rectangulaire. En octobre 1873, on venait d'en briser beaucoup de pierres pour clore des champs.",
+   "interet": "fort",
+   "statut": "deja",
+   "note": "La fiche cite Fréminville et du Châtellier (1873) ; Le Men conteste l'idée de « sanctuaire druidique » et juge le monument « probablement unique en France » : à attribuer, pas à médailler."
+  },
+  {
+   "id": "lemen-1876-i0008",
+   "page": "Bulletin SAF, t. IV, « Statistique monumentale du Finistère », n° 94, p. 98",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-de-dinan"
+    },
+    {
+     "kind": "lieu",
+     "name": "Lostmarc'h",
+     "commune": "Crozon"
+    }
+   ],
+   "text": "Au nord de l'anse de la Palue, Le Men décrit un « oppidum » sur un promontoire étroit, défendu du côté de la terre par deux forts retranchements et des fossés, sans trace d'habitation à l'intérieur.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Éperon barré de Lostmarc'h, déjà dans la fiche."
+  },
+  {
+   "id": "lemen-1876-i0009",
+   "page": "Bulletin SAF, t. IV, « Statistique monumentale du Finistère », n° 92, p. 96-97",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Crozon (bourg)",
+     "commune": "Crozon"
+    }
+   ],
+   "text": "On a trouvé à Crozon une monnaie gauloise en or attribuée aux Coriosolites. Le Men la décrit : une tête aux grosses boucles d'un côté, de l'autre un cheval à tête humaine mené par un cavalier.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  }
+ ],
+ "photos": []
+}

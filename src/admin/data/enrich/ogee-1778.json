@@ -1,0 +1,146 @@
+{
+ "infos": [
+  {
+   "id": "ogee-1778-i0001",
+   "page": "t. I, art. Camaret",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "alignements-lagatjar"
+    }
+   ],
+   "text": "L'article « Camaret » du dictionnaire d'Ogée ne parle d'aucun menhir, et nulle part de six cents pierres. Cambry (1799) ne cite pas non plus ce chiffre.",
+   "interet": "fort",
+   "statut": "contredit",
+   "note": "Contredit la légende de la fiche « Ogée les aurait comptés en 1776 ». Vérifié dans l'édition 1778, t. I. La légende peut rester, mais sans attribuer le chiffre à Ogée."
+  },
+  {
+   "id": "ogee-1778-i0002",
+   "page": "t. I, art. Camaret",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "camaret-tour-vauban"
+    }
+   ],
+   "text": "Ogée compte à Camaret 750 communiants. Il note que les terres y sont « bien cultivées par les femmes dont les maris sont presque tous marins ou pêcheurs ».",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "ogee-1778-i0003",
+   "page": "t. I, art. Camaret",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "camaret-tour-vauban"
+    }
+   ],
+   "text": "Selon Ogée, en 1335, les navires devaient un droit de coutume à Hervé, vicomte de Léon, payé « dans la nef de la Chapelle de Sainte-Marie-Magdeleine-de-Lampaoul ».",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Chapelle à identifier."
+  },
+  {
+   "id": "ogee-1778-i0004",
+   "page": "t. I, art. Camaret",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "camaret-tour-vauban"
+    }
+   ],
+   "text": "Ogée écrit que les Anglais débarqués en 1694 furent « taillés en pièces par deux cents hommes de la Marine & cinquante Gentilshommes ». Il date le combat du 16 juin, ce qui est faux.",
+   "interet": "faible",
+   "statut": "contredit",
+   "note": "La date du 18 juin est sûre (Cambry, Levot, lettres de Vauban)."
+  },
+  {
+   "id": "ogee-1778-i0005",
+   "page": "t. I, art. Crozon",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Crozon (bourg)",
+     "commune": "Crozon"
+    }
+   ],
+   "text": "En 1778, Crozon compte selon Ogée 6 000 communiants. Sa cure rapporte 15 000 livres par an, l'une des plus riches du diocèse, et le marché se tient le lundi et le samedi.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "ogee-1778-i0006",
+   "page": "t. I, art. Crozon",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Crozon (bourg)",
+     "commune": "Crozon"
+    }
+   ],
+   "text": "Ogée rapporte qu'en 1453 des Anglais débarqués dans la presqu'île furent repoussés par le duc Pierre II.",
+   "interet": "faible",
+   "statut": "nouvelle",
+   "note": "Levot dit qu'ils brûlèrent Crozon la même année : les deux récits se complètent."
+  },
+  {
+   "id": "ogee-1778-i0007",
+   "page": "t. I, art. Bocoho",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Pointe des Espagnols",
+     "commune": "Roscanvel"
+    }
+   ],
+   "text": "Ogée raconte qu'Yves du Liscoët, tué en novembre 1594 en attaquant le fort de Crozon, avait une main de fer. « On rapporte » que son cheval traversa alors la rade à la nage, une lieue et quart, jusqu'au château de Kergoat, près de Daoulas.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Même récit dans les notes de l'édition 1857 de Moreau. Belle légende pour une future fiche sur la pointe des Espagnols."
+  },
+  {
+   "id": "ogee-1778-i0008",
+   "page": "t. I, art. Argol",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Argol",
+     "commune": "Argol"
+    }
+   ],
+   "text": "Ogée compte 1 050 communiants à Argol et signale que le manoir de Landeguer appartenait à l'abbé de Landévennec.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "ogee-1778-i0009",
+   "page": "t. II, art. Landévennec",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "abbaye-landevennec"
+    }
+   ],
+   "text": "D'après Ogée, Gradlon donna à l'abbaye le château de Tevenec, en Argol, et une forêt. Chaque 5 janvier, les prêtres d'Argol, Dinéault, Saint-Nic, Crozon et Telgruc devaient venir chanter un service anniversaire pour lui dans sa chapelle.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Le Grand (1636) parle aussi de ces services dans « l'Oratoire du Roy Grallon » ; Ogée donne la date et les paroisses."
+  },
+  {
+   "id": "ogee-1778-i0010",
+   "page": "t. II, art. Landévennec",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "abbaye-landevennec"
+    }
+   ],
+   "text": "Ogée compte 600 communiants à Landévennec et date la mort de Guénolé du 3 mars 488.",
+   "interet": "faible",
+   "statut": "deja"
+  }
+ ],
+ "photos": []
+}

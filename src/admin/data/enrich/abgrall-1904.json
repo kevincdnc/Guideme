@@ -1,0 +1,136 @@
+{
+ "infos": [
+  {
+   "id": "abgrall-1904-i0001",
+   "page": "p. 78-79",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "enclos-pleyben"
+    }
+   ],
+   "text": "D'après le chanoine Abgrall (1904), la paroisse de Pleyben, jugeant indigne son clocher gothique, bâtit en 1588 une tour monumentale « pour être remarqués de loin et dominer leur immense plateau » ; Saint-Thégonnec, jalouse, éleva une tour rivale quelques années plus tard.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Rivalité déjà évoquée dans la fiche (copie de Saint-Thégonnec) ; la citation est neuve."
+  },
+  {
+   "id": "abgrall-1904-i0002",
+   "page": "p. 141-142",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "enclos-pleyben"
+    }
+   ],
+   "text": "Abgrall remarque que, sur le calvaire de Pleyben, les noms des larrons, Dismas et Gismas, sont gravés sur les chapiteaux : « C'est la seule signature que l'on trouve sur nos calvaires bretons ». Il compte une trentaine de scènes et range Pleyben parmi les six grands calvaires.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "« Signature » au sens d'inscription nommant les personnages ; trace visible sur place."
+  },
+  {
+   "id": "abgrall-1904-i0003",
+   "page": "p. 115-116",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "enclos-pleyben"
+    }
+   ],
+   "text": "Abgrall tient l'ossuaire de Pleyben pour « un des plus anciens du diocèse », du début du XVIe siècle.",
+   "interet": "moyen",
+   "statut": "contredit",
+   "note": "Fréminville le croyait du XVe siècle : deux datations anciennes à comparer avec l'Inventaire."
+  },
+  {
+   "id": "abgrall-1904-i0004",
+   "page": "p. 108-109",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "enclos-pleyben"
+    }
+   ],
+   "text": "Abgrall relève sur la porte des morts (Porz ar Maro) l'inscription « NOVEL FAVENNEC FABRIQVE 1725 ».",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Trace visible sur place."
+  },
+  {
+   "id": "abgrall-1904-i0005",
+   "page": "p. 41-43",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Saint-Herbot",
+     "commune": "Plonévez-du-Faou"
+    }
+   ],
+   "text": "Selon Abgrall, le porche de Saint-Herbot fut commencé le 1er juillet 1498 par Jehan de Launoy, « gouverneur de céans ».",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "abgrall-1904-i0006",
+   "page": "p. 43-44 et 101",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Brennilis",
+     "commune": "Brennilis"
+    }
+   ],
+   "text": "Abgrall date l'église de Brennilis de 1485-1486 (inscription au nom du procureur Yves Toux) ; sa maîtresse-vitre à fleurs de lis « fit école » à Loqueffret, Lannédern, Saint-Herbot et Saint-Goazec.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "abgrall-1904-i0007",
+   "page": "p. 115-116",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Plonévez-du-Faou",
+     "commune": "Plonévez-du-Faou"
+    }
+   ],
+   "text": "Abgrall raconte qu'à Plonévez-du-Faou une croix de procession en argent doré, cachée sous les ossements de l'ossuaire pendant la Révolution, fut retrouvée vers 1895.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "abgrall-1904-i0008",
+   "page": "p. 61-62, 67, 110-111, 141",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Brasparts",
+     "commune": "Brasparts"
+    },
+    {
+     "kind": "fiche",
+     "id": "mont-saint-michel-de-brasparts"
+    }
+   ],
+   "text": "À Brasparts, Abgrall date la façade de 1551 et le porche de 1589 ; l'ossuaire porte des anges tenant les attributs de la mort et le calvaire montre saint Michel.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Lien avec le mont : saint Michel sur le calvaire du bourg."
+  },
+  {
+   "id": "abgrall-1904-i0009",
+   "page": "p. 114-115",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Lannédern",
+     "commune": "Lannédern"
+    }
+   ],
+   "text": "Abgrall signale l'ossuaire de Lannédern, vers 1660, avec la devise « Cogita mori » (« Pense à la mort »).",
+   "interet": "faible",
+   "statut": "nouvelle"
+  }
+ ],
+ "photos": []
+}

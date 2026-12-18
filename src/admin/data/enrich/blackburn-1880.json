@@ -1,0 +1,256 @@
+{
+ "infos": [
+  {
+   "id": "blackburn-1880-i0001",
+   "page": "ch. IX, p. 123",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Vers 1879, Henry Blackburn compte environ 5 000 habitants pour Concarneau, mais plus de 10 000 dans le faubourg Sainte-Croix, où la flotte de pêche va et vient à chaque marée. La Ville Close, reliée à la terre par un pont-levis, n'est qu'une longue rue irrégulière de vieilles maisons, fermée de murs sombres « par les meurtrières desquels on voit la mer ».",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Chiffres d'un voyageur, à prendre comme ordre de grandeur."
+  },
+  {
+   "id": "blackburn-1880-i0002",
+   "page": "ch. IX, p. 123",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "À Concarneau, note Blackburn vers 1879, tout le travail consiste à « attraper et conserver de petits poissons », et l'odeur des sardines, fraîches, frites ou en conserve, emplit l'air. Détail saisissant : « les haies sont faites des chutes des boîtes à sardines ».",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "blackburn-1880-i0003",
+   "page": "ch. IX, p. 124-125",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Un dimanche d'été, Blackburn voit les ouvrières des usines de sardines, en robe des dimanches, aller à l'église de la Ville Close par groupes de six ou huit, leurs coiffes blanches luisant au soleil, tandis que les pêcheurs ont disparu dans les débits de boisson. Quelques-unes seulement ont « succombé à la tentation » du chapeau, de la traîne et des talons hauts.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "blackburn-1880-i0004",
+   "page": "ch. IX, p. 127",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Blackburn décrit une partie de canot dans la baie de Concarneau, vers 1879 : un lourd bateau de pêche, les rameurs debout quatre de front, chantant un air breton au rythme des avirons ; sur le quai, un gamin pêche à la ficelle, assis au-dessus du principal égout de la ville.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "blackburn-1880-i0005",
+   "page": "ch. IX, p. 128",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Trégunc",
+     "commune": "Trégunc"
+    },
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Sur la route de Concarneau à Pont-Aven, près de Trégunc, Blackburn signale l'une des plus grandes pierres branlantes de Bretagne, un bloc de granit de 12 pieds sur 9 posé sur une dalle à demi enterrée. Des enfants guettent les voyageurs pour la faire bouger. On l'appelait, dit-il, « la pierre aux maris trompés » : les maris y auraient éprouvé la fidélité de leur femme.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Même pierre que chez Cambry (1799) et Fréminville (1835). La croyance est rapportée par Blackburn."
+  },
+  {
+   "id": "blackburn-1880-i0006",
+   "page": "ch. IX, p. 128",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Château de Rustéphan",
+     "commune": "Pont-Aven (Nizon)"
+    },
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Blackburn recommande de quitter la route à Nizon, à deux milles de Pont-Aven, pour gagner par un bois les « restes pittoresques » du château de Rustéphan, qu'il date justement du XVe siècle.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "blackburn-1880-i0007",
+   "page": "ch. IX, p. 129",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Vers 1879, Blackburn décrit Pont-Aven comme un petit port bâti à quatre milles de la mer, là où l'Aven, après avoir bondi sous les ponts et fait tourner de nombreuses roues, s'élargit en estuaire : maisons de granit, bruit perpétuel de l'eau, peupliers agités par la brise « par le jour le plus calme ». La population : quelques fermiers, meuniers, pêcheurs et paysannes, renforcés l'été par une forte colonie étrangère.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "blackburn-1880-i0008",
+   "page": "ch. IX, p. 129-130",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Pont-Aven, écrit Blackburn en 1879-1880, est un lieu favori des artistes mais une « terra incognita » pour la plupart des voyageurs. L'étudiant qui a passé l'hiver au Quartier latin vient y peindre l'été, « sans être dérangé ».",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "blackburn-1880-i0009",
+   "page": "ch. IX, p. 130",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "À l'hôtel des Voyageurs, raconte Blackburn, la pension coûte environ cinq francs par jour, tout compris. La maison vit surtout des artistes américains, dont certains restent toute l'année, mais Anglais et Français y ont séjourné aussi et ont laissé des peintures sur les panneaux de la salle à manger.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Complète l'anecdote « Mademoiselle Julia »."
+  },
+  {
+   "id": "blackburn-1880-i0010",
+   "page": "ch. IX, p. 130-131",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Près du pont, Blackburn décrit la pension Gloanec, avec son enseigne peinte par l'un des pensionnaires : « le vrai foyer bohème de Pont-Aven ». On y vit pour soixante francs par mois, chambre et deux bons repas par jour avec le cidre compris ; les murs sont couverts d'œuvres, et le soir les artistes s'attablent dans la rue. En cas d'affluence, on loge cinquante ou soixante pensionnaires en louant des lits dans les maisons voisines.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Sept ans avant Gauguin (1886) : la pension Gloanec existe déjà comme repaire d'artistes."
+  },
+  {
+   "id": "blackburn-1880-i0011",
+   "page": "ch. IX, p. 132",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "On disait de Pont-Aven, rapporte Blackburn, que c'était « le seul endroit d'Europe où les Américains acceptent de vivre toute l'année ». Il l'attribue en partie aux soins « presque maternels » de la jeune hôtesse de l'hôtel des Voyageurs, Mademoiselle Julia Guillou, chez qui l'on parle du Salon de Paris à table et où chambres et greniers sont devenus des ateliers.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "blackburn-1880-i0012",
+   "page": "ch. IX, p. 132-135",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Les habitants de Pont-Aven, explique Blackburn aux peintres, ont appris que poser comme modèle est « un métier agréable et lucratif » : hommes et femmes posent presque toute une journée pour un franc, sans fausse honte. Seulement à la moisson, quand on manque de bras, faut-il aller chercher des modèles dans les villages de pêcheurs ; une ou deux fois par semaine, une beauté arrive de Concarneau en charrette.",
+   "interet": "fort",
+   "statut": "deja",
+   "note": "La fiche dit que les habitants posent « pour peu d'argent » : Blackburn donne le tarif (un franc par jour)."
+  },
+  {
+   "id": "blackburn-1880-i0013",
+   "page": "ch. IX, p. 132",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Des avenues de hêtres et de châtaigniers courent sur des milles autour de Pont-Aven. De l'une d'elles, sur la hauteur qui mène à une vieille chapelle, Blackburn voit la rivière serpenter vers la mer et les voiles blanches des bateaux passer entre les arbres ; au bord des ruisseaux, des femmes lavent leur linge parmi les pierres.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "blackburn-1880-i0014",
+   "page": "ch. IX, p. 135-136",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Le vieux guide anglais Murray avait fait fuir bien des voyageurs de Quimperlé avec sa sèche mention « No good inn » (pas de bonne auberge). Blackburn, vers 1879, la trouve au contraire « une étape des plus agréables ».",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "blackburn-1880-i0015",
+   "page": "ch. IX, p. 136-137",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Vers 1879, Quimperlé compte selon Blackburn environ 6 500 habitants, surtout agriculteurs : une vieille ville endormie où, malgré le chemin de fer, « l'herbe pousse entre les pavés ». Le grand bâtiment gris de la place, devenu mairie, était un couvent de religieuses bénédictines, et la vieille auberge du Lion d'Or avait appartenu aux abbés de Sainte-Croix.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "blackburn-1880-i0016",
+   "page": "ch. IX, p. 138",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "En ville basse, Blackburn remarque de vieilles rues étroites aux pignons de bois et une place délabrée appelée « place de la Révolution », « où il semble qu'il reste peu de chose à détruire ». Le soir, on se repose sous les arbres de la place Nationale ; près de la rivière, des femmes vendent sardines et fruits.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "blackburn-1880-i0017",
+   "page": "ch. IX, p. 140-141",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "À l'hôtel du Lion d'Or de Quimperlé, Blackburn a été servi par Augustine, dix-neuf ans : elle fait le travail de trois garçons parisiens, monte seule des malles que deux hommes porteraient, dort dans un coffre à la cuisine, prise du tabac et tue les volailles à l'aube. Il en fait le portrait de ces femmes bretonnes qui « bâtissent de petites fortunes » pendant que les hommes fument.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Portrait d'une personne réelle, non infamant ; prénom seulement."
+  },
+  {
+   "id": "blackburn-1880-i0018",
+   "page": "ch. IX, p. 142",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Blackburn raconte un jour de noces à Quimperlé, en 1878, juste après la moisson : deux ou trois mariages le même jour, les mariées venues à pied en costume, les garçons fiers de leurs chapeaux parisiens. Après la mairie et la messe à Saint-Michel, les couples paradent bras dessus bras dessous de porte en porte et dansent jusque tard dans la nuit au son du biniou et de la bombarde (« bagpipe and flageolet »).",
+   "interet": "fort",
+   "statut": "nouvelle"
+  }
+ ],
+ "photos": []
+}

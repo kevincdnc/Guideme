@@ -1,0 +1,153 @@
+{
+ "infos": [
+  {
+   "id": "laborderie-1888-i0001",
+   "page": "Vita S. Winwaloei, l. II, ch. V, p. ~64-65",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "abbaye-landevennec"
+    }
+   ],
+   "text": "Vers 870, le moine Gurdisten décrit le site de Landévennec : un vallon tourné vers le levant, fermé par la mer et la rivière, à l'abri de presque tous les vents sauf un peu celui d'est. C'est, écrit-il, « comme un paradis » qui fleurit le premier chaque année et perd ses feuilles le dernier.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Texte latin de Gurdisten édité par La Borderie ; traduction et résumé de notre main. La fiche dit que les collines abritent l'anse de presque tous les vents : belle confirmation vieille de onze siècles."
+  },
+  {
+   "id": "laborderie-1888-i0002",
+   "page": "Vita, l. II, ch. V, p. ~65",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "abbaye-landevennec"
+    }
+   ],
+   "text": "Gurdisten ajoute que, depuis Guénolé, aucune femme n'était jamais entrée dans l'enclos du monastère, « comme par une loi » sortie de la bouche du saint.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "tradition"
+  },
+  {
+   "id": "laborderie-1888-i0003",
+   "page": "Vita, l. II, ch. VI, p. ~65",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "abbaye-landevennec"
+    }
+   ],
+   "text": "Pour décrire la vie des premiers moines, Gurdisten les compare à des abeilles dans leur ruche : les uns vont aux champs, d'autres bâtissent les cellules, d'autres apportent les vivres.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "laborderie-1888-i0004",
+   "page": "Vita, l. II, ch. IV, p. ~62-63",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "abbaye-landevennec"
+    }
+   ],
+   "text": "Dans le récit de Gurdisten, Guénolé frappe la mer de son bâton et passe à pied sec avec ses onze compagnons, chacun tenant la main du précédent, en chantant le cantique de Moïse après le passage de la mer Rouge.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Complète la légende « La mer s'ouvre devant Guénolé » par le détail des mains tenues et du cantique."
+  },
+  {
+   "id": "laborderie-1888-i0005",
+   "page": "Cartulaire, ch. VIII et X, p. ~147-148",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "grottes-de-morgat"
+    },
+    {
+     "kind": "lieu",
+     "name": "Crozon (bourg)",
+     "commune": "Crozon"
+    }
+   ],
+   "text": "Le cartulaire de Landévennec, recopié au XIe siècle, attribue à Gradlon le don du tiers de la paroisse de Crozon, « plueu Crauthon », et de son église. Une autre charte cite parmi les terres données « Morcat » : c'est la plus ancienne mention connue du nom de Morgat.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "doute",
+   "note": "Les chartes de Gradlon ont été rédigées bien après lui : elles prouvent l'existence du nom au XIe siècle, pas la donation. Identification Morcat = Morgat à confirmer dans un ouvrage récent."
+  },
+  {
+   "id": "laborderie-1888-i0006",
+   "page": "Cartulaire, ch. VII, p. ~147",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Argol",
+     "commune": "Argol"
+    },
+    {
+     "kind": "lieu",
+     "name": "Telgruc",
+     "commune": "Telgruc-sur-Mer"
+    }
+   ],
+   "text": "Selon le cartulaire, Gradlon donna à l'abbaye toute la paroisse d'Argol, « a mare usque ad mare », d'une mer à l'autre, et toute celle de Telgruc, sauf Lanloebon.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "doute"
+  },
+  {
+   "id": "laborderie-1888-i0007",
+   "page": "Cartulaire, ch. IX, p. ~148 et notes p. 208",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Roscanvel",
+     "commune": "Roscanvel"
+    }
+   ],
+   "text": "Une charte raconte que les trois fils de Catmagli vinrent de nuit piller l'abbaye « comme des loups ». Convertis, ils donnèrent leur terre, « Roscatmagli », que La Borderie identifie à Roscanvel.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "tradition"
+  },
+  {
+   "id": "laborderie-1888-i0008",
+   "page": "Cartulaire, ch. XI, p. ~148",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-vierge-crozon"
+    },
+    {
+     "kind": "lieu",
+     "name": "Rostudel",
+     "commune": "Crozon"
+    }
+   ],
+   "text": "Parmi les terres données à l'abbaye, le cartulaire cite la moitié de « Ros Tuder » et « Sent Rioc ».",
+   "interet": "faible",
+   "statut": "nouvelle",
+   "flag": "doute",
+   "note": "Ros Tuder pourrait être Rostudel, au cap de la Chèvre, et Sent Rioc un lieu lié à saint Riok de Camaret : identifications à vérifier, non faites par La Borderie dans les passages lus."
+  },
+  {
+   "id": "laborderie-1888-i0009",
+   "page": "Cartulaire, ch. XIV, p. ~149",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-vierge-crozon"
+    },
+    {
+     "kind": "fiche",
+     "id": "abbaye-landevennec"
+    }
+   ],
+   "text": "Le cartulaire fait dire à Gradlon qu'il donne des terres pour l'âme de son fils très aimé, mort, nommé « Riuelenus ».",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Joanne (1908) et Le Men (1876) signalent à Keranstrobel le tumulus de galets de Run-Bily, dit « tombeau du fils du roi Gradlon » : rapprochement possible, mais aucune source ne le fait."
+  }
+ ],
+ "photos": []
+}

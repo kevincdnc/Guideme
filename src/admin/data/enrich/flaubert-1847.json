@@ -216,6 +216,127 @@
    "text": "De Plovan à Audierne au bord de la mer, une chapelle laissée à droite (probablement Penhors), paysans travaillant le varech.",
    "interet": "faible",
    "statut": "nouvelle"
+  },
+  {
+   "id": "flaubert-1847-i0016",
+   "page": "p. 140 (éd. Charpentier 1886)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "D'après les écrits de Flaubert (voyage de 1847, publiés en 1886), Quimperlé reste en mémoire pour « les fantaisies de Quimperlé, le luxe de ses herbes, le tapage de ses couleurs ». Le récit détaillé de la ville est dans les chapitres de Maxime Du Camp, non publiés ici.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Seule mention utilisable de Flaubert pour l'Aven."
+  },
+  {
+   "id": "flaubert-1847-i0017",
+   "page": "chap. VIII (sommaire)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "grottes-de-morgat"
+    }
+   ],
+   "text": "D'après les notes de Flaubert, en 1847, les barques de Morgat étaient tirées sur le galet « comme à Étretat ». Il visite à pied trois petites grottes : l'une à deux arcades, une autre avec « une espèce d'alcôve basse ».",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "flaubert-1847-i0018",
+   "page": "chap. VIII (sommaire)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-de-dinan"
+    }
+   ],
+   "text": "Flaubert note dans l'anse de Dinan des « morts dans le sable, os calcinés », couchés « les bras droits le long du corps, la face au ciel, les pieds vers la mer ».",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Témoin de 1847, quatre ans après la tempête de 1843 qui avait mis au jour le cimetière de la Palue (déjà dans la fiche) : relie les deux faits."
+  },
+  {
+   "id": "flaubert-1847-i0019",
+   "page": "chap. VIII (sommaire)",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Landaoudec",
+     "commune": "Crozon"
+    }
+   ],
+   "text": "Flaubert et Du Camp ont eux-mêmes fouillé un dolmen à Landaoudec : son carnet porte « Nos fouilles au dolmen ».",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "flaubert-1847-i0020",
+   "page": "chap. IX",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "abbaye-landevennec"
+    }
+   ],
+   "text": "Sur la route de Crozon à Landévennec, Flaubert voit les moulins à vent servir de repères, puis un homme perché dans un arbre qui jette des prunes dans le tablier bleu d'une femme.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "flaubert-1847-i0021",
+   "page": "chap. IX",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "abbaye-landevennec"
+    }
+   ],
+   "text": "À Landévennec, Flaubert entre dans un cabaret où l'on s'assoit sur des barriques et où l'eau-de-vie se boit dans des gobelets de faïence rayés de rose et de bleu.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "flaubert-1847-i0022",
+   "page": "chap. IX",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "abbaye-landevennec"
+    }
+   ],
+   "text": "Flaubert décrit le portail roman à trois arcades, dont seule celle du milieu est percée, avec des chapiteaux à entrelacs ; une échelle en barrait l'entrée. Devant une statue d'abbé aux armes d'hermine, il se demande : « Est-ce là… saint Guenolé ? ».",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Complète l'anecdote « Flaubert entre les ruines »."
+  },
+  {
+   "id": "flaubert-1847-i0023",
+   "page": "chap. IX",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "abbaye-landevennec"
+    }
+   ],
+   "text": "Flaubert raconte qu'il s'est assis sur un gisant d'abbé, un chien à ses pieds, pendant qu'un veau jaune errait dans les ruines. En partant, ils font tomber des pierres du mur et il s'interroge : « Est-ce que nous détruirions aussi, nous autres ? ».",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "flaubert-1847-i0024",
+   "page": "chap. IX",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "abbaye-landevennec"
+    }
+   ],
+   "text": "Flaubert et Du Camp quittent Landévennec en barque et traversent la rade en vingt minutes.",
+   "interet": "faible",
+   "statut": "nouvelle"
   }
  ],
  "photos": []

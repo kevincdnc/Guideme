@@ -1,0 +1,136 @@
+{
+ "infos": [
+  {
+   "id": "lebraz-1902-i0001",
+   "page": "t. I, chap. « Les noyés », p. 397",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "grottes-de-morgat"
+    }
+   ],
+   "text": "Anatole Le Braz recueille cette croyance : quand il y a des naufrages dans la baie de Douarnenez, la mer porte les noyés dans la grotte de l'Autel, près de Morgat. Leurs âmes y restent huit jours avant de partir pour l'autre monde, et qui les dérangerait en entrant dans la grotte mourrait de male mort.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Belle légende pour la fiche ; à classer en « Croyance »."
+  },
+  {
+   "id": "lebraz-1902-i0002",
+   "page": "t. I, p. ~148",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Crozon (bourg)",
+     "commune": "Crozon"
+    }
+   ],
+   "text": "Selon Le Braz, dans la presqu'île de Crozon, le chemin que suivent les convois funèbres s'appelle « hent corf », le chemin du corps. La tradition défend d'y courir, d'y crier ou d'y faire des grossièretés.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "tradition"
+  },
+  {
+   "id": "lebraz-1902-i0003",
+   "page": "t. I, p. ~250",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Crozon (bourg)",
+     "commune": "Crozon"
+    }
+   ],
+   "text": "Le Braz écrit que, dans la presqu'île de Crozon, chaque paroisse avait ses ensevelisseuses, de vieilles femmes qui se trempaient d'abord les mains dans l'eau bénite. Selon elles, « il n'y a rien de plus sensible qu'un cadavre ».",
+   "interet": "faible",
+   "statut": "nouvelle",
+   "flag": "tradition"
+  },
+  {
+   "id": "lebraz-1902-i0004",
+   "page": "Introduction, p. XLII, note",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "mont-saint-michel-de-brasparts"
+    },
+    {
+     "kind": "lieu",
+     "name": "Loqueffret",
+     "commune": "Loqueffret"
+    }
+   ],
+   "text": "Le Braz rapporte la tradition d'un géant (gewr) enterré dans la montagne de Loqueffret, qu'il fallut plier neuf fois pour le faire entrer dans sa tombe.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Hare (1895) donne la même légende pour le « tombeau du Géant » près de Saint-Herbot, plié six fois."
+  },
+  {
+   "id": "lebraz-1902-i0005",
+   "page": "t. II, p. 253",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "mont-saint-michel-de-brasparts"
+    },
+    {
+     "kind": "lieu",
+     "name": "Saint-Rivoal",
+     "commune": "Saint-Rivoal"
+    }
+   ],
+   "text": "Selon Yves Turnier, de Saint-Rivoal, cité par Le Braz, on ne conjurait dans le Yeun que les nobles, les bourgeois et les riches oisifs : les paysans travaillent trop dur pour revenir après leur mort.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "tradition"
+  },
+  {
+   "id": "lebraz-1902-i0006",
+   "page": "t. II, p. 280",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "mont-saint-michel-de-brasparts"
+    },
+    {
+     "kind": "fiche",
+     "id": "enclos-pleyben"
+    }
+   ],
+   "text": "Le Braz recueille auprès du sacristain de Collorec l'histoire d'un écolier qui, en allant à Pleyben, croisa un homme en sueur menant un énorme chien noir qui ne laissait pas de traces : une âme damnée que l'on conduisait au Ménez-Aré.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Variante du chien noir du Youdig, qui passe par Pleyben."
+  },
+  {
+   "id": "lebraz-1902-i0007",
+   "page": "t. I, p. 25, note",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "enclos-pleyben"
+    }
+   ],
+   "text": "Le Braz décrit la Plaine (ar Blénenn en breton), plateau marécageux vers Pleyben, comme « une Camargue sans soleil ».",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "lebraz-1902-i0008",
+   "page": "t. II, p. 287",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "enclos-pleyben"
+    }
+   ],
+   "text": "Le Braz raconte qu'un cordonnier de Pleyben qui s'était moqué de la mort d'un ivrogne fut puni à son tour.",
+   "interet": "faible",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "À relire avant usage (résumé seulement noté)."
+  }
+ ],
+ "photos": []
+}

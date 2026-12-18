@@ -1,0 +1,130 @@
+{
+ "infos": [
+  {
+   "id": "saf-1878-1902-i0001",
+   "page": "Bulletin SAF 1878, séance du 30 mars",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "enclos-pleyben"
+    }
+   ],
+   "text": "D'après une note de l'abbé Causer, dernier recteur de Spézet, lue à la Société archéologique du Finistère en 1878, la révolte du papier timbré de 1675 commença à Pleyben, autour du notaire Balbe, et se termina au château du Tymeur, à Poullaouen.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "À recouper (ouvrages modernes sur les Bonnets rouges). Pagination de l'OCR approximative."
+  },
+  {
+   "id": "saf-1878-1902-i0002",
+   "page": "Bulletin SAF 1878",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "enclos-pleyben"
+    },
+    {
+     "kind": "fiche",
+     "id": "huelgoat"
+    }
+   ],
+   "text": "Selon la même note, après la révolte de 1675, les paroisses durent payer 49 800 livres en 1678-1679 ; Mme de Sévigné en parle dans ses lettres.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "saf-1878-1902-i0003",
+   "page": "Bulletin SAF 1878",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Plouyé",
+     "commune": "Plouyé"
+    }
+   ],
+   "text": "La note rapporte qu'en 1489, une révolte menée par trois frères de Plouyé alla jusqu'à prendre Quimper.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "doute",
+   "note": "À vérifier : la prise de Quimper en 1489 est connue (guerre de Bretagne), le rôle des trois frères moins sûr."
+  },
+  {
+   "id": "saf-1878-1902-i0004",
+   "page": "Bulletin SAF 1878",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "trevarez"
+    },
+    {
+     "kind": "lieu",
+     "name": "Saint-Goazec",
+     "commune": "Saint-Goazec"
+    }
+   ],
+   "text": "En 1792, lors d'une révolte à Saint-Goazec, un huissier fut massacré et des coups de feu furent tirés vers le château de Trévarez, selon la note de l'abbé Causer.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Ne pas nommer l'huissier dans la fiche ; à recouper (Archives du Finistère, série L)."
+  },
+  {
+   "id": "saf-1878-1902-i0005",
+   "page": "Bulletin SAF 1878, liste des membres",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "trevarez"
+    }
+   ],
+   "text": "En 1878, Louis de Kerjégu, maire de Saint-Goazec, est membre de la Société archéologique du Finistère.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "saf-1878-1902-i0006",
+   "page": "Bulletin SAF 1886",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "trevarez"
+    }
+   ],
+   "text": "En 1886, James de Kerjégu, conseiller général, conserve à Trévarez les archives du marquisat de la Roche-de-Laz, alors en désordre, signale le Bulletin de la SAF.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Où sont ces archives aujourd'hui ? (AD29, fonds Kerjégu ?) À demander."
+  },
+  {
+   "id": "saf-1878-1902-i0007",
+   "page": "Bulletin SAF 1902",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Saint-Herbot",
+     "commune": "Plonévez-du-Faou"
+    }
+   ],
+   "text": "En 1902, une lettre du préfet annonce que la chapelle de Saint-Herbot va être classée monument historique.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "saf-1878-1902-i0008",
+   "page": "Bulletin SAF 1902",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "huelgoat"
+    },
+    {
+     "kind": "lieu",
+     "name": "Berrien",
+     "commune": "Berrien"
+    }
+   ],
+   "text": "Le Bulletin de 1902 signale que le château de La Haye, près de la gare de Huelgoat-Locmaria, fut pillé en 1675, et publie des lettres adressées à La Tour d'Auvergne à La Haye, en Berrien.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  }
+ ],
+ "photos": []
+}
