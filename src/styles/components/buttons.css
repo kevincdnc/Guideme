@@ -421,6 +421,15 @@
     gap: var(--sp-6);
   }
 }
+/* Bouton carré (icône seule) : la carte dans la barre de la fiche mobile */
+.bar-btn--icon {
+  aspect-ratio: 1;
+  padding: 0;
+  justify-content: center;
+}
+.topbar--fiche .bar-btn--icon {
+  margin-left: auto;
+}
 
 /* Fiche (ordinateur) : boutons de la barre noire, fond gris plus discret que le bouton de progression */
 @media (min-width: 900px) {

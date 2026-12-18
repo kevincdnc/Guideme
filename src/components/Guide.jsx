@@ -49,7 +49,7 @@ export default function Guide(props) {
   return <GuideBody {...props} place={loaded} />;
 }
 
-function GuideBody({ place, onClose, variant = 'panel', full = false, top = null, heroTop = null, onMap, onMapRegion }) {
+function GuideBody({ place, onClose, variant = 'panel', full = false, top = null, heroTop = null, crumbs = null, onMap, onMapRegion }) {
   const anecdoteSections = anecdoteSectionsOf(place);
   // Récit : 1re partie = L'essentiel ; parties « fold » = Pour aller plus loin (repliées)
   const storyParts = place.sections.filter((s) => s.paragraphs?.length);
@@ -335,6 +335,7 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
         <div className="guide-main">
         {/* 1. Boutons, titre, accroche */}
         <div className="guide-head">
+          {crumbs}
           <div className="guide-actions guide-actions--split">
             <div className="guide-actions-left">
               <button role="checkbox" aria-checked={isVisited} className={`action-btn visit-btn ${isVisited ? 'is-checked' : ''}`} onClick={() => toggleVisited(place.id)}>
@@ -350,12 +351,11 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
                 <span className="pop pop--btn" role="tooltip" aria-hidden="true"><b>Partager</b></span>
               </button>
             </div>
-            {/* Mobile : retour à la carte, centrée sur le lieu (lien discret, aligné à droite des boutons) */}
-            {onMap && <button className="map-link mobile-only" data-track="fiche-carte" onClick={() => onMap(place.id)} aria-label="Voir sur la carte"><Icon name="map" size={18} /><span className="map-link-txt">Carte</span></button>}
           </div>
-          <IdStrip place={place} />
           <h1>{place.title}</h1>
           <p className="guide-teaser">{place.teaser}</p>
+          {/* mobile : l'essentiel de la carte d'identité, sous la description */}
+          <IdStrip place={place} />
           {/* Entrée de chapitre : les Légendes (ou les anecdotes) ; l'Histoire commence juste en dessous */}
           <ChapterEntries place={place} anecdotes={anecdoteSections} onGo={goTo} />
           {/* 2. Hors norme : les records du lieu (mobile ; sur ordinateur, dans la colonne de droite) */}

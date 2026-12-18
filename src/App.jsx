@@ -20,7 +20,7 @@ import Brand, { BrandLoader } from './components/Brand.jsx';
 import PlaceCard from './components/PlaceCard.jsx';
 import ProgressFlag from './components/ProgressFlag.jsx';
 import ProfileMenu from './components/ProfileMenu.jsx';
-import FicheCrumbs, { MobileNav } from './components/FicheCrumbs.jsx';
+import FicheCrumbs, { MobileCrumbs } from './components/FicheCrumbs.jsx';
 import MapPreview from './components/MapPreview.jsx';
 import ZoomChip, { ZoomBadge, createZoomStore } from './components/ZoomControls.jsx';
 import { Welcome, useWelcome, activeFilters, MapFilters, SheetRow, FiltersPage } from './components/MobileUX.jsx';
@@ -709,11 +709,14 @@ export default function App() {
         </header>
       )}
       {place && <Suspense fallback={<div className="guide-loading" aria-busy="true" />}><Guide key={place.id} place={place} onClose={close} variant="modal" full={desktop} onMap={goMapPlace} onMapRegion={goMapRegion}
+        crumbs={desktop ? null : <MobileCrumbs place={place} onMap={toMap} />}
         top={desktop ? null : (
-          // Mobile : barre GuideMe en haut de la fiche (logo, bouton de navigation, compte), qui défile avec la page
+          // Mobile : barre GuideMe en haut de la fiche (logo, carte, jauge, compte), qui défile avec la page
           <header className="topbar topbar--fiche" onClickCapture={logoToMap}>
             <Brand />
-            <MobileNav place={place} onMap={toMap} onExplore={() => openExplorer()} />
+            <button className="bar-btn bar-btn--icon" data-track="fiche-carte" onClick={() => goMapPlace(place.id)} aria-label="Voir sur la carte"><Icon name="map" size={18} /></button>
+            {/* la jauge du Finistère n'apparaît qu'après une première pépite cochée « Déjà visité » */}
+            {visited.length > 0 && <ProgressFlag region={landing} visited={visited} onSignIn={() => setSignIn('stats')} onAccount={(t = 0) => setAccount(t)} onExplore={() => openExplorer()} />}
             <ProfileMenu onOpen={open} onAccount={(t = 0) => setAccount(t)} />
           </header>
         )} /></Suspense>}
