@@ -2094,6 +2094,13 @@
   width: calc(var(--sp-24) + var(--sp-2));
   height: calc(var(--sp-24) + var(--sp-2));
 }
+/* ordinateur : un cran plus petite (24 px) */
+@media (min-width: 900px) {
+  .uniq-medal {
+    width: var(--sp-24);
+    height: var(--sp-24);
+  }
+}
 .uniq-medal-tile {
   display: block;
   width: 100%;
