@@ -1,23 +1,23 @@
 {
  "pointe-du-raz": {
-  "part": 73,
-  "nouveaux": 178,
-  "total": 245
+  "part": 74,
+  "nouveaux": 209,
+  "total": 281
  },
  "baie-des-trepasses": {
-  "part": 71,
-  "nouveaux": 115,
-  "total": 161
+  "part": 75,
+  "nouveaux": 138,
+  "total": 184
  },
  "pointe-du-van": {
-  "part": 81,
-  "nouveaux": 131,
-  "total": 162
+  "part": 84,
+  "nouveaux": 162,
+  "total": 193
  },
  "ile-de-sein": {
   "part": 64,
-  "nouveaux": 164,
-  "total": 258
+  "nouveaux": 176,
+  "total": 273
  },
  "audierne": {
   "part": 54,
@@ -80,14 +80,14 @@
   "total": 99
  },
  "phare-vieille": {
-  "part": 47,
-  "nouveaux": 47,
-  "total": 100
+  "part": 59,
+  "nouveaux": 80,
+  "total": 136
  },
  "phare-sein": {
-  "part": 86,
-  "nouveaux": 68,
-  "total": 79
+  "part": 87,
+  "nouveaux": 76,
+  "total": 87
  },
  "phare-kereon": {
   "part": 56,
@@ -151,8 +151,8 @@
  },
  "phare-penfret": {
   "part": 87,
-  "nouveaux": 66,
-  "total": 76
+  "nouveaux": 74,
+  "total": 85
  },
  "phare-kermorvan": {
   "part": 35,
@@ -220,9 +220,9 @@
   "total": 124
  },
  "port-musee": {
-  "part": 64,
-  "nouveaux": 105,
-  "total": 165
+  "part": 69,
+  "nouveaux": 133,
+  "total": 194
  },
  "diable-du-juch": {
   "part": 53,

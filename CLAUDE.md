@@ -52,6 +52,10 @@
   (mieux vaut 10 bonnes que 15 dont 5 faibles). Une nouvelle n'entre que si elle bat la plus faible de la fiche, qui part
   alors en réserve. Une anecdote notée 5 ou moins va en réserve ; si le fait est fort mais mal raconté, la réécrire plutôt
   que la sortir. Exception : depuis le Studio, l'utilisateur peut ajouter à la main une anecdote de plus ou plus faible.
+- **Légendes : 5 au plus par fiche**, légendes communes comprises ; les plus fortes restent, les autres partent en réserve
+  (appliqué à l'équilibrage, avec avant / après). Une légende qui vaut pour plusieurs lieux (ville d'Ys, barque des âmes…)
+  s'écrit une seule fois dans `src/data/legends.js` (champ `places`) ; une fiche peut la placer avec `{ shared: '<id>' }`.
+  Pas de légende forcée : une fiche sans légende pertinente n'en a pas.
 - **Réserve** : idées classées de la meilleure note à la moins bonne ; une anecdote notée sous 5 est rangée dans
   « Archivées » (repliée, toujours ajoutable) dès que la fiche a au moins 10 anecdotes.
 - **Points à trancher** : chaque doute en attente d'une réponse extérieure (mairie, association, Inventaire…) est une note
