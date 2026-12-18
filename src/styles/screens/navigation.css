@@ -323,69 +323,6 @@
   color: var(--ink-3);
 }
 /* Réglage d'opacité de la carte */
-/* « 6 visités ✓ » calé sur le bord droit (aligné avec le bouton + des tags) */
-/* Compteurs to-do / visités : même marge dans tous les états (celle du survol) → plus aucun décalage */
-.sidebar-visited {
-  flex: none;
-  display: inline-flex;
-  align-items: center;
-  gap: var(--sp-6);
-  font-size: var(--fs-sm);
-  font-weight: var(--fw-semibold);
-  color: var(--green-700);
-  background: transparent;
-  transition: background .15s, border-color .15s;
-  margin-right: 0;
-  border: 1px solid transparent;
-  border-radius: var(--r-sm) !important;
-  padding: var(--sp-4) var(--sp-8) var(--sp-4) var(--sp-8) !important;
-}
-.sidebar-visited:hover {
-  background: var(--green-50);
-  padding: var(--sp-4) var(--sp-8) var(--sp-4) var(--sp-8);
-}
-.sidebar-visited.is-active {
-  background: var(--green-500);
-  color: var(--g-0);
-  border: 1px solid transparent;
-  padding: var(--sp-4) var(--sp-8) var(--sp-4) var(--sp-8);
-}
-/* ---------- Compteurs « to-do / visités » : même place dans tous les états, calés sur le bouton + ---------- */
-/* Compteurs to-do / visités : petit élément → rayon et marges plus serrés */
-.sidebar-status {
-  display: inline-flex;
-  flex: none;
-  margin-right: calc(var(--sp-8) * -1);
-  gap: var(--sp-2);
-  min-height: 28px;
-  align-items: center;
-}
-.sidebar-wanted:hover {
-  background: var(--g-50) !important;
-}
-.sidebar-wanted.is-active svg {
-  color: var(--g-0) !important;
-  fill: var(--g-0) !important;
-}
-/* Jaune to-do et records plus vif : var(--y-700), à la limite de l'accessibilité (3:1, seuil des textes gras/larges et des icônes) */
-.sidebar-wanted svg {
-  color: var(--y-700) !important;
-  fill: var(--y-700) !important;
-}
-.sidebar-wanted {
-  color: var(--y-700);
-  fill: var(--y-700);
-}
-.sidebar-wanted.is-active {
-  background: var(--y-700) !important;
-  color: var(--g-0);
-}
-.sidebar-status .sidebar-visited {
-  height: 28px;
-  box-sizing: border-box;
-  display: inline-flex;
-  align-items: center;
-}
 @media (min-width: 900px) {
   /* =====================================================================
      Colonne de gauche : une seule ligne d'alignement à 16 px
@@ -395,34 +332,15 @@
     padding-left: var(--sp-16);
     padding-right: var(--sp-16);
   }
-  /* Boutons to-do / visitées sous le titre : marges haut et bas réduites */
-  .sidebar-status .sidebar-visited:hover {
-    height: auto;
-    padding-top: calc(var(--sp-6) / 2) !important;
-    padding-bottom: calc(var(--sp-6) / 2) !important;
-  }
-  .sidebar-status .sidebar-visited {
-    height: auto;
-    padding-top: calc(var(--sp-6) / 2) !important;
-    padding-bottom: calc(var(--sp-6) / 2) !important;
-    font-size: var(--fs-md);
-  }
-  /* 4 px de moins entre visitées / to-do et la première carte */
-  .side-sticky:has(.side-actives) + .sidebar-list {
-    padding-top: 0;
-  }
   /* Retour à l'accueil de la colonne : apparition douce, sans saut */
   .sidebar > .sidebar-list {
     animation: sideIn .32s cubic-bezier(.2,.8,.2,1) both;
   }
-  .side-actives .sidebar-status {
-    margin: 0 0 0 calc(var(--sp-8) * -1) !important;
-  }
   /* Desktop : 4 px de moins entre la ligne « X pépites / Filtrer » et la première carte */
-  .side-sticky:not(:has(.side-actives)) + .sidebar-list {
+  .side-sticky + .sidebar-list {
     padding-top: var(--sp-2);
   }
-  /* Compteur + Filtrer (+ visitées / to-do s'il y en a) collés sous la barre GuideMe au défilement */
+  /* Compteur + Filtrer collés sous la barre GuideMe au défilement */
   .side-sticky {
     display: flex;
     flex-direction: column;
@@ -852,15 +770,6 @@
   .side-filter:hover,
   .side-filter.is-on {
     border-color: var(--g-900);
-  }
-  /* Ligne to-do / visitées : 25 % d'espace en moins au-dessus et en dessous */
-  .side-actives {
-    display: flex;
-    align-items: flex-start;
-    gap: var(--sp-12);
-    padding: 0 var(--sp-8) var(--sp-4);
-    margin-top: calc((var(--sp-2) + var(--sp-4)) * -1); /* 4 px de moins sous la ligne « X pépites / Filtrer » */
-    padding-bottom: 0;
   }
   .side-hero {
     margin: 0;

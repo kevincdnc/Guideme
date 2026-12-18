@@ -280,11 +280,6 @@ export default function App() {
     return () => clearTimeout(t);
   }, [visited]);
   const [welcomeOpen, closeWelcome] = useWelcome(!LANDED_ON_PLACE && !LANDED_SHARE);
-  // Compteurs to-do / visités : suivent la catégorie choisie, mais pas les filtres « visités » ou « to-do » eux-mêmes
-  // (sinon ils changeraient de forme au clic)
-  const statusBase = tag === 'visited' || tag === 'wanted' ? PLACES : visible;
-  const visibleVisited = statusBase.filter((p) => visited.includes(p.id)).length;
-  const visibleWanted = statusBase.filter((p) => wanted.includes(p.id)).length;
   // Choix d'une distinction : filtre la liste et recadre la carte sur les lieux concernés
   const changeProts = (ks) => {
     setProts(ks);
@@ -644,7 +639,7 @@ export default function App() {
           ) : (<>
           {/* Titre « X pépites made in Penn-ar-Bed » + bouton Filtrer ; filtres actifs au-dessus des résultats */}
           <h1 className="side-hero">{heroTitle}</h1>
-          {/* ordinateur : compteur, Filtrer et visitées / to-do restent collés sous la barre au défilement */}
+          {/* ordinateur : compteur et Filtrer restent collés sous la barre au défilement */}
           <div className="side-sticky">
           <div className="side-head">
             <p className="side-title"><b>{visible.length}</b> {deskTitle}</p>
@@ -652,23 +647,6 @@ export default function App() {
               <Icon name="sliders" size={16} stroke={2.2} />Filtrer{deskActives.length > 0 && <span className="sheet-filter-n">{deskActives.length}</span>}
             </button>
           </div>
-          {/* raccourcis « visitées » / « to-do » : la ligne n'existe que s'il y a un bouton à afficher (pas d'espace vide) */}
-          {((visibleVisited > 0 && tag !== 'visited') || (visibleWanted > 0 && tag !== 'wanted')) && (
-            <div className="side-actives">
-              <span className="sidebar-status">
-                {visibleVisited > 0 && tag !== 'visited' && (
-                  <button className="sidebar-visited" onClick={() => changeTag('visited')} title={`${visibleVisited} pépite${visibleVisited > 1 ? 's' : ''} visitée${visibleVisited > 1 ? 's' : ''}`} aria-label={`${visibleVisited} visitée${visibleVisited > 1 ? 's' : ''}`}>
-                    {visibleVisited} visitée{visibleVisited > 1 ? 's' : ''} <Icon name="check" size={13} stroke={2.8} />
-                  </button>
-                )}
-                {visibleWanted > 0 && tag !== 'wanted' && (
-                  <button className="sidebar-visited sidebar-wanted" onClick={() => changeTag('wanted')} title={`${visibleWanted} dans ta to-do list`} aria-label={`${visibleWanted} dans ta to-do list`}>
-                    {visibleWanted} to-do <Icon name="star" size={13} stroke={2.2} />
-                  </button>
-                )}
-              </span>
-            </div>
-          )}
           </div>
           <div className="sidebar-list">
             <h2 className="sr-only">Les pépites</h2>
