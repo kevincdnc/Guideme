@@ -117,15 +117,41 @@
 .guide-head > .guide-actions--split {
   margin: 0 0 var(--sp-48);
 }
-/* Mobile : « Déjà visité » prend toute la place restante, to-do et partager en carrés à droite */
-@media (max-width: 899px) {
-  .guide-actions-left {
-    flex: 1;
-  }
-  .guide-actions-left .visit-btn {
-    flex: 1;
-    justify-content: center;
-  }
+/* « Déjà visité » prend toute la place restante, to-do et partager en carrés à droite
+   (mobile : sous le fil d'Ariane ; ordinateur : au-dessus de la carte d'identité, à sa largeur) */
+.guide-actions-left {
+  flex: 1;
+}
+.guide-actions-left .visit-btn {
+  flex: 1;
+  justify-content: center;
+}
+/* Fil d'Ariane de la fiche (ordinateur) : au-dessus du titre, à la hauteur des boutons de la colonne de droite */
+.guide-crumbs {
+  display: flex;
+  align-items: center;
+  height: calc(var(--sp-40) + var(--sp-2));
+  margin-bottom: var(--sp-48);
+}
+.guide-crumbs .crumbs {
+  height: auto;
+  margin: 0;
+  padding: 0;
+  background: none;
+  backdrop-filter: none;
+  color: var(--ink-3);
+  font-size: var(--fs-base);
+}
+.guide-crumbs .crumbs a {
+  font-weight: var(--fw-regular);
+  opacity: 1;
+}
+.guide-crumbs .crumbs a:hover {
+  color: var(--ink);
+}
+.guide-crumbs .crumbs [aria-current] {
+  color: var(--ink);
+  font-weight: var(--fw-semibold);
 }
 .guide h1 {
   line-height: var(--lh-tight) !important;
@@ -814,10 +840,9 @@ details.sources[open] > summary {
     position: sticky;
     top: 112px;
   }
-  /* fiche plein écran : le haut de la colonne de droite s'aligne sur le grand titre
-     (sous la rangée « Déjà visité » de 42 px et son espace de 48 px) */
+  /* fiche plein écran : le haut de la colonne de droite (boutons Déjà visité) s'aligne sur le fil d'Ariane */
   .guide--full .guide-aside {
-    margin-top: calc(var(--sp-48) + var(--sp-80) + var(--sp-8) + var(--sp-2));
+    margin-top: calc(var(--sp-48) - var(--sp-16)); /* + son retrait de 16 px = les 48 px au-dessus du fil */
   }
   /* fiche (maquette v18) : colonne de droite à plat, sans carte ni ombre, qui défile avec la page */
   .guide--modal .aside-card {

@@ -699,17 +699,19 @@ export default function App() {
         // Ordinateur : la barre GuideMe reste à sa place et s'élargit sur toute la largeur au-dessus de la fiche
         <header className={`brand-bar fiche-bar ${sawMap.current ? 'is-from-map' : ''}`} onClickCapture={logoToMap}>
           <Brand />
-          {/* fil d'Ariane, juste à côté du logo : Carte › grand pays › pays › lieu (listes au survol des territoires) */}
-          <div className="crumbs-slot">
-            <FicheCrumbs place={place} visited={visited} onMap={toMap} onMapRegion={goMapRegion} onOpen={open} onExplore={openExplorer} />
-          </div>
+          {/* le fil d'Ariane est descendu dans la fiche, au-dessus du titre : l'espace pousse les boutons à droite */}
+          <div className="crumbs-slot" />
           <button className="bar-btn" data-track="fiche-carte" onClick={() => goMapPlace(place.id)}><Icon name="map" size={17} /> Carte</button>
-          <ProgressFlag region={landing} visited={visited} onSignIn={() => setSignIn('stats')} onAccount={(t = 0) => setAccount(t)} onExplore={() => openExplorer()} />
+          {/* la jauge du Finistère n'apparaît qu'après une première pépite cochée « Déjà visité » */}
+          {visited.length > 0 && <ProgressFlag region={landing} visited={visited} onSignIn={() => setSignIn('stats')} onAccount={(t = 0) => setAccount(t)} onExplore={() => openExplorer()} />}
           <ProfileMenu onOpen={open} onAccount={(t = 0) => setAccount(t)} />
         </header>
       )}
       {place && <Suspense fallback={<div className="guide-loading" aria-busy="true" />}><Guide key={place.id} place={place} onClose={close} variant="modal" full={desktop} onMap={goMapPlace} onMapRegion={goMapRegion}
-        crumbs={desktop ? null : <MobileCrumbs place={place} onMap={toMap} />}
+        crumbs={desktop
+          // ordinateur : Carte › grand pays › pays › lieu (listes au survol des territoires), au-dessus du titre
+          ? <div className="guide-crumbs"><FicheCrumbs place={place} visited={visited} onMap={toMap} onMapRegion={goMapRegion} onOpen={open} onExplore={openExplorer} /></div>
+          : <MobileCrumbs place={place} onMap={toMap} />}
         top={desktop ? null : (
           // Mobile : barre GuideMe en haut de la fiche (logo, carte, jauge, compte), qui défile avec la page
           <header className="topbar topbar--fiche" onClickCapture={logoToMap}>

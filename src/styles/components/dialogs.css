@@ -221,12 +221,10 @@
   opacity: 1 !important;
   color: var(--ink);
 }
-/* Mobile : partager encadré comme le bouton to-do */
-@media (max-width: 899px) {
-  .guide-actions .share-btn {
-    background: var(--surface) !important;
-    border-color: var(--line-2) !important;
-  }
+/* Partager encadré comme le bouton to-do */
+.guide-actions .share-btn {
+  background: var(--surface) !important;
+  border-color: var(--line-2) !important;
 }
 @media (max-width: 899px) {
   .share {

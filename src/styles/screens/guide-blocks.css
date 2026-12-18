@@ -1870,7 +1870,7 @@
   gap: var(--sp-12);
   border-top: 0;
   padding: var(--sp-6) 0 var(--sp-16) !important;
-  padding-bottom: var(--sp-20) !important;
+  padding-bottom: var(--sp-16) !important;
 }
 /* Carte d'identité : nom du site et drapeau un peu plus petits */
 .idc-name {

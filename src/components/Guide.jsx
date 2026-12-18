@@ -266,6 +266,26 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
     if (i >= 0) speech.play(i);
   };
 
+  // Déjà visité · to-do · partager : sous le fil d'Ariane (mobile), au-dessus de la carte d'identité (ordinateur)
+  const actionsRow = (
+    <div className="guide-actions guide-actions--split">
+      <div className="guide-actions-left">
+        <button role="checkbox" aria-checked={isVisited} className={`action-btn visit-btn ${isVisited ? 'is-checked' : ''}`} onClick={() => toggleVisited(place.id)}>
+          <span className="visit-box">{isVisited && <svg className="draw-check" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" pathLength="1" /></svg>}</span>
+          {isVisited ? 'Visité' : 'Déjà visité'}
+        </button>
+        {!isVisited && <button className={`action-btn fav-btn has-pop ${isFav ? 'is-on' : ''}`} onClick={() => toggleFav(place.id)} aria-pressed={isFav} aria-label={isFav ? 'Retirer de ma to-do list' : 'Ajouter à ma to-do list'}>
+          <Icon name="star" size={18} stroke={2} />
+          <span className="pop pop--btn" role="tooltip" aria-hidden="true"><b>{isFav ? 'Dans ma to-do list' : 'Ajouter à ma to-do list'}</b>{isFav && <small>Cliquer pour retirer</small>}</span>
+        </button>}
+        <button className="action-btn share-btn has-pop" data-track="partager-fiche" onClick={share} aria-label="Partager">
+          <Icon name="share" size={20} stroke={2} />
+          <span className="pop pop--btn" role="tooltip" aria-hidden="true"><b>Partager</b></span>
+        </button>
+      </div>
+    </div>
+  );
+
   return (
     <article className={`guide guide--${variant} ${full ? 'guide--full' : ''}`} aria-label={place.title}>
       <div className={`guide-bar ${compact ? 'is-compact' : ''}`}>
@@ -333,25 +353,10 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
 
         <div className="guide-layout">
         <div className="guide-main">
-        {/* 1. Boutons, titre, accroche */}
+        {/* 1. Fil d'Ariane, boutons (mobile ; sur ordinateur, au-dessus de la carte d'identité), titre, accroche */}
         <div className="guide-head">
           {crumbs}
-          <div className="guide-actions guide-actions--split">
-            <div className="guide-actions-left">
-              <button role="checkbox" aria-checked={isVisited} className={`action-btn visit-btn ${isVisited ? 'is-checked' : ''}`} onClick={() => toggleVisited(place.id)}>
-                <span className="visit-box">{isVisited && <svg className="draw-check" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" pathLength="1" /></svg>}</span>
-                {isVisited ? 'Visité' : 'Déjà visité'}
-              </button>
-              {!isVisited && <button className={`action-btn fav-btn has-pop ${isFav ? 'is-on' : ''}`} onClick={() => toggleFav(place.id)} aria-pressed={isFav} aria-label={isFav ? 'Retirer de ma to-do list' : 'Ajouter à ma to-do list'}>
-                <Icon name="star" size={18} stroke={2} />
-                <span className="pop pop--btn" role="tooltip" aria-hidden="true"><b>{isFav ? 'Dans ma to-do list' : 'Ajouter à ma to-do list'}</b>{isFav && <small>Cliquer pour retirer</small>}</span>
-              </button>}
-              <button className="action-btn share-btn has-pop" data-track="partager-fiche" onClick={share} aria-label="Partager">
-                <Icon name="share" size={20} stroke={2} />
-                <span className="pop pop--btn" role="tooltip" aria-hidden="true"><b>Partager</b></span>
-              </button>
-            </div>
-          </div>
+          {!full && actionsRow}
           <h1>{place.title}</h1>
           <p className="guide-teaser">{place.teaser}</p>
           {/* mobile : l'essentiel de la carte d'identité, sous la description */}
@@ -510,6 +515,7 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
 
         <aside className="guide-aside">
           <div className="aside-stack">
+            {full && actionsRow}
             <IdentityCard place={place} onMap={onMap} onGo={() => goTo('pratique')} />
             <Medals records={place.records} onOpen={showRecordText} />
           </div>
