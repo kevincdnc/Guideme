@@ -2055,10 +2055,6 @@
   flex-direction: column;
 }
 .uniq-item {
-  --mtile: var(--medal-or);
-  --mglow: var(--medal-or-glow);
-  --medge: var(--medal-or-edge);
-  --mtint: var(--medal-or-tint);
   --mlabel: var(--medal-or-label);
   --ink-m: var(--medal-or-ink);
   --mtag-bg: var(--y-100);
@@ -2071,20 +2067,12 @@
   cursor: pointer;
 }
 .uniq--argent {
-  --mtile: var(--medal-argent);
-  --mglow: var(--medal-argent-glow);
-  --medge: var(--medal-argent-edge);
-  --mtint: var(--medal-argent-tint);
   --mlabel: var(--medal-argent-label);
   --ink-m: var(--medal-argent-ink);
   --mtag-bg: var(--g-100);
   --mtag-ink: var(--g-600);
 }
 .uniq--bronze {
-  --mtile: var(--medal-bronze);
-  --mglow: var(--medal-bronze-glow);
-  --medge: var(--medal-bronze-edge);
-  --mtint: var(--medal-bronze-tint);
   --mlabel: var(--medal-bronze-label);
   --ink-m: var(--medal-bronze-ink);
   --mtag-bg: var(--medal-bronze-tint);
@@ -2098,7 +2086,7 @@
   align-items: center;
   gap: var(--sp-8);
 }
-/* médaille en volume (dégradé, reflet), à la taille du livre et du feu ; médaille noire au centre (MedalArt) */
+/* médaille « pièce douce » (public/icones/medaille-*.svg), à la taille du livre et du feu */
 .uniq-medal {
   flex: none;
   display: grid;
@@ -2113,28 +2101,10 @@
   transform: rotate(-6deg);
   transition: transform .3s cubic-bezier(.3,1.6,.5,1);
 }
-.uniq-medal-tile svg {
+.uniq-medal-tile img {
   display: block;
   width: 100%;
   height: 100%;
-}
-.uniq-medal-gloss {
-  fill: none;
-  stroke: var(--g-0);
-  stroke-width: 1.1;
-  stroke-linecap: round;
-  opacity: .75;
-}
-.uniq-medal-ink {
-  fill: none;
-  stroke: var(--g-900);
-  stroke-width: 2.3;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-.uniq-medal-ink .uniq-medal-star {
-  fill: var(--g-900);
-  stroke: none;
 }
 .uniq-item:hover .uniq-medal-tile {
   transform: rotate(8deg) scale(1.08);

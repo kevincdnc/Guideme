@@ -1,6 +1,5 @@
 // Fiche : entrées de chapitre sous l'accroche (les anecdotes d'abord, à gauche, puis les Légendes, côte à côte ; l'Histoire suit juste en dessous)
 // et médailles (« Ce qui le rend unique »), version « livre » : sans fond, petite médaille et tag en en-tête.
-import { useId } from 'react';
 import Icon from '../Icon.jsx';
 
 // Icônes des chapitres (fichiers SVG éditables dans public/icones/) : livre à l'hermine (anecdotes), feu de camp (Légendes)
@@ -43,29 +42,9 @@ export function ChapterEntries({ place, anecdotes = [], onGo }) {
   );
 }
 
-// Médaille en volume (pastille dégradée et reflet, comme le livre et le feu), médaille noire au centre.
-// Couleurs du métal via les variables --mtile / --mglow / --medge / --mtint posées par .uniq--or|argent|bronze.
-function MedalArt() {
-  const id = useId().replace(/:/g, '');
-  const stop = (o, c) => <stop offset={o} style={{ stopColor: `var(${c})` }} />;
-  return (
-    <svg viewBox="0 0 24 24" aria-hidden="true">
-      <defs>
-        <linearGradient id={`${id}r`} x1="0" y1="0" x2="0" y2="1">{stop(0, '--mtile')}{stop(1, '--medge')}</linearGradient>
-        <radialGradient id={`${id}f`} cx=".35" cy=".28" r=".85">{stop(0, '--mglow')}{stop(.6, '--mtile')}{stop(1, '--medge')}</radialGradient>
-        <radialGradient id={`${id}d`} cx=".38" cy=".3" r=".9">{stop(0, '--g-0')}{stop(1, '--mtint')}</radialGradient>
-      </defs>
-      <circle cx="12" cy="12" r="10.8" fill={`url(#${id}r)`} />
-      <circle cx="12" cy="12" r="9.8" fill={`url(#${id}f)`} />
-      <path className="uniq-medal-gloss" d="M5.2 8.4A7.6 7.6 0 0 1 11 4.6" />
-      <g className="uniq-medal-ink" transform="translate(4.8 4.8) scale(.6)">
-        <path d="M8 2l3 6M16 2l-3 6" />
-        <circle cx="12" cy="15" r="6" fill={`url(#${id}d)`} />
-        <path className="uniq-medal-star" d="M12 12l.9 1.9 2 .2-1.5 1.4.4 2-1.8-1-1.8 1 .4-2-1.5-1.4 2-.2z" />
-      </g>
-    </svg>
-  );
-}
+// Médaille « pièce douce » (fichiers SVG éditables dans public/icones/, dessinés comme le livre et le feu) :
+// une par niveau, or, argent ou bronze.
+const MedalArt = ({ level }) => <img src={`${BASE}icones/medaille-${level}.svg`} width="26" height="26" alt="" />;
 
 // Médailles : petite médaille + niveau en en-tête, titre, puis une ligne de description terminée par « En savoir plus » (la description et le détail
 // s'ouvrent dans l'histoire, « Ses médailles, en détail »)
@@ -78,7 +57,7 @@ export function Medals({ records, onOpen, className = '' }) {
           <li key={r.title} className={`uniq-item uniq--${r.medal || 'or'}`} onClick={() => onOpen(r)}>
             <span className="uniq-head">
               <span className="uniq-medal" aria-hidden="true">
-                <span className="uniq-medal-tile"><MedalArt /></span>
+                <span className="uniq-medal-tile"><MedalArt level={r.medal || 'or'} /></span>
               </span>
               <small className="uniq-tag">{r.medal === 'or' || !r.medal ? 'Or' : r.medal === 'argent' ? 'Argent' : 'Bronze'}</small>
             </span>
