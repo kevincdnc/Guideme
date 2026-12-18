@@ -1472,6 +1472,9 @@
   gap: var(--sp-16);
   container-type: inline-size;
 }
+.lg-list > .lg-card[hidden] {
+  display: none;
+}
 .lg-card {
   position: relative;
   padding: var(--sp-20) var(--sp-20) var(--sp-16);

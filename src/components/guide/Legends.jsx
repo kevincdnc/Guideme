@@ -6,7 +6,7 @@ import { withAi } from '../../lib/mediaInfo.js';
 // Légendes & contes : récits transmis (tradition orale, chansons, croyances), séparés des faits historiques.
 // Chaque récit : kind, title, paragraphs[], quote? { text, lang, translation }, teller, truth? (le fin mot), source { label, url }
 // premium: true = prévu pour une future offre payante (aucun verrou pour l'instant)
-function LegendCard({ legend, li, linkify, currentId, onListen }) {
+function LegendCard({ legend, li, linkify, currentId, onListen, hidden }) {
   const [open, setOpen] = useState(false);
   // récit en cours de lecture : la légende s'ouvre, le paragraphe lu est surligné
   const reading = currentId?.startsWith(`lg-${li}-`);
@@ -21,7 +21,7 @@ function LegendCard({ legend, li, linkify, currentId, onListen }) {
     return { src, srcSet: small ? `${small} 720w, ${src} 1536w` : undefined };
   })();
   return (
-    <article className={`lg-card ${open ? 'is-open' : ''} ${img ? 'has-img' : ''}`} data-premium={legend.premium ? '1' : undefined}>
+    <article hidden={hidden} className={`lg-card ${open ? 'is-open' : ''} ${img ? 'has-img' : ''}`} data-premium={legend.premium ? '1' : undefined}>
       {img && (
         <figure className="lg-fig">
           <img src={img.src} srcSet={img.srcSet} sizes="(max-width: 640px) 100vw, 320px" alt={legend.image.alt || ''} loading="lazy" decoding="async" style={legend.image.position ? { objectPosition: legend.image.position } : undefined} />
@@ -62,13 +62,28 @@ function LegendCard({ legend, li, linkify, currentId, onListen }) {
   );
 }
 
+// Comme les anecdotes : les 3 premières légendes, puis un bouton qui déroule les autres
+// (déjà dans la page pour le prérendu et le SEO, simplement masquées)
+const LG_TOP = 3;
+
 export function Legends({ items, linkify, currentId, onListen }) {
+  const [all, setAll] = useState(false);
+  const hiddenCount = (items?.length || 0) - LG_TOP;
+  const fold = hiddenCount > 1; // une seule de plus : on l'affiche directement
+  // lecture à voix haute arrivée sur une légende masquée : on déroule
+  const reading = currentId?.startsWith('lg-') ? Number(currentId.split('-')[1]) : -1;
+  useEffect(() => { if (reading >= LG_TOP) setAll(true); }, [reading]);
   if (!items?.length) return null;
   return (
     <section id="sec-legendes" data-nav="legendes" className="section legends" data-chap="Les Légendes">
       <div className="section-head"><h2>Les Légendes</h2>{onListen && <div className="anec-ctrls"><button className="listen-btn" onClick={() => onListen(0)}><Icon name="headphones" size={15} /> Écouter</button></div>}</div>
       <p className="lg-intro">Ce que l'on raconte ici depuis des générations : des récits transmis de bouche à oreille,<br className="lg-intro-br" /> recueillis par les conteurs et les érudits bretons.</p>
-      <div className="lg-list">{items.map((l, li) => <LegendCard key={l.title} legend={l} li={li} linkify={linkify} currentId={currentId} onListen={onListen ? () => onListen(li) : null} />)}</div>
+      <div className="lg-list">{items.map((l, li) => <LegendCard key={l.title} legend={l} li={li} linkify={linkify} currentId={currentId} onListen={onListen ? () => onListen(li) : null} hidden={fold && !all && li >= LG_TOP} />)}</div>
+      {fold && (
+        <button className="more-btn anec-more" onClick={() => setAll((v) => !v)} aria-expanded={all}>
+          {all ? 'Voir moins' : `Voir les ${hiddenCount} autres légendes`} <Icon name="chevron" size={14} dir={all ? 'up' : 'down'} />
+        </button>
+      )}
     </section>
   );
 }
