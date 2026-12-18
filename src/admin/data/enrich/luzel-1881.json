@@ -1,0 +1,39 @@
+{
+ "infos": [
+  {
+   "id": "luzel-1881-i0001",
+   "page": "t. II, note de « Saint Éloi »",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "huelgoat"
+    },
+    {
+     "kind": "lieu",
+     "id": "Saint-Herbot (Plonévez-du-Faou)"
+    }
+   ],
+   "text": "Luzel écrit qu'aux fêtes de saint Éloi on suspend aux murs des chapelles des crins arrachés à la queue des chevaux, « et souvent même des queues entières », et que « les mêmes pratiques » ont lieu pour les bœufs et les vaches dans les chapelles de saint Cornély, à Carnac, « et à saint Herbot, près de Huëlgoat ».",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Témoignage de Luzel (1881), à attribuer. Saint-Herbot n'a pas de fiche : à garder pour la fiche huelgoat (« Dans les environs ») ou un futur lieu. Texte en français."
+  },
+  {
+   "id": "luzel-1881-i0002",
+   "page": "t. I, p. 41-43",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Dans une légende, un jeune gentilhomme chassé par ses parents quitte Quimper : il prie saint Corentin, « se rendit de Quimper-Corentin à Douarnenez » et, arrivé sur la montagne, fait ses adieux à sa ville natale.",
+   "interet": "faible",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Simple mention de la route Quimper-Douarnenez."
+  }
+ ],
+ "photos": []
+}

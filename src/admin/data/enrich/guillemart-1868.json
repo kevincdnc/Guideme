@@ -1,0 +1,61 @@
+{
+ "infos": [
+  {
+   "id": "guillemart-1868-i0001",
+   "page": "introduction",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Lanvéoc",
+     "commune": "Lanvéoc"
+    }
+   ],
+   "text": "De janvier à mars 1866, le choléra frappe Lanvéoc. Selon le médecin J.-B. Guillemart, il est arrivé de Brest à l'occasion de deux mariages.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "guillemart-1868-i0002",
+   "page": "topographie",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Lanvéoc",
+     "commune": "Lanvéoc"
+    }
+   ],
+   "text": "Lanvéoc compte alors environ 1 300 habitants, dont 350 au bourg. Les hommes sont marins, ouvriers de l'arsenal de Brest ou passeurs ; on traverse la rade dans des bateaux non pontés.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "guillemart-1868-i0003",
+   "page": "bilan",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Lanvéoc",
+     "commune": "Lanvéoc"
+    }
+   ],
+   "text": "L'épidémie touche 104 personnes et en tue 21.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "guillemart-1868-i0004",
+   "page": "conditions de vie",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Lanvéoc",
+     "commune": "Lanvéoc"
+    }
+   ],
+   "text": "Dans beaucoup de maisons, le bétail partage la pièce où vit la famille. On se nourrit de pain d'orge et de bouillie de blé noir.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  }
+ ],
+ "photos": []
+}

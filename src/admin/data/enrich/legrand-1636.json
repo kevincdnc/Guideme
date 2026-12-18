@@ -142,6 +142,64 @@
    "statut": "nouvelle",
    "flag": "doute",
    "note": "Étymologie de Le Grand, à attribuer. En réserve de la fiche (décembre 2026)."
+  },
+  {
+   "id": "legrand-1636-i0011",
+   "page": "Vie de saint Maudez, annotations (éd. 1901, p. 610-612)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "diable-du-juch"
+    }
+   ],
+   "text": "La petite châsse d'argent du Juch, du XVIIe siècle, porte aux angles quatre statuettes de petits génies nus tenant une échelle, une pioche, une lance et une sorte de massue. L'annotateur pense que Kerdanet s'est trompé en la disant de cuivre.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Le contenu de la châsse est déjà dans la fiche ; seul le décor est neuf. (Notes de l'édition 1901, 2e passe.)"
+  },
+  {
+   "id": "legrand-1636-i0012",
+   "page": "Vie de saint Maudez, annotations (éd. 1901, p. 612)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "diable-du-juch"
+    }
+   ],
+   "text": "Partout où se trouve une statue de saint Maudez, on prenait par dévotion une pincée de terre ou de poussière à mettre dans les boissons des malades, surtout pour délivrer les enfants des vers : le saint avait purgé son île des bêtes venimeuses. L'annotateur regrette qu'au Juch, dont il est le second patron, il n'ait plus qu'une statuette moderne.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Coutume décrite en général, pas spécifiquement au Juch. (Notes de l'édition 1901, 2e passe.)"
+  },
+  {
+   "id": "legrand-1636-i0013",
+   "page": "Vie de saint Samson (texte de 1636)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-tristan"
+    }
+   ],
+   "text": "Albert Le Grand raconte que les quinze mille Danois, Normands et Frisons appelés par le tyran Comorre « laissèrent leurs navires au port de l'île Tristan » avant de rejoindre son armée.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Récit hagiographique du XVIIe siècle sur le VIe siècle : légende, pas histoire. (Notes de l'édition 1901, 2e passe.)"
+  },
+  {
+   "id": "legrand-1636-i0014",
+   "page": "Catalogue des évêques de Cornouaille (évêque Benoît)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "En 1114, l'évêque Benoît donne au prieuré de Locmaria de Quimper le tiers de l'église de Gourlizon (« Gnourlizon »), près du Juch, en Ploaré.",
+   "interet": "faible",
+   "statut": "nouvelle",
+   "note": "(Notes de l'édition 1901, 2e passe.)"
   }
  ],
  "photos": []

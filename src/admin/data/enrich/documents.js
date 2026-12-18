@@ -45,6 +45,24 @@ import b_juncker_1835 from './juncker-1835.json';
 import b_saf_1878_1902 from './saf-1878-1902.json';
 import b_trollope_1840 from './trollope-1840.json';
 import b_saf_1891 from './saf-1891.json';
+import b_lemen_1870 from './lemen-1870.json';
+import b_loth_1890 from './loth-1890.json';
+import b_luzel_1868 from './luzel-1868.json';
+import b_luzel_1874 from './luzel-1874.json';
+import b_luzel_1881 from './luzel-1881.json';
+import b_sauve_1878 from './sauve-1878.json';
+import b_sauve_1881 from './sauve-1881.json';
+import b_villemarque_1867 from './villemarque-1867.json';
+import b_coste_1861 from './coste-1861.json';
+import b_delaporte_1913 from './delaporte-1913.json';
+import b_delioux_1837 from './delioux-1837.json';
+import b_enpc_phares_1837 from './enpc-phares-1837.json';
+import b_geffroy_1903 from './geffroy-1903.json';
+import b_guillemart_1868 from './guillemart-1868.json';
+import b_legoffic_ame_bretonne from './legoffic-ame-bretonne.json';
+import b_saf_1892_1934 from './saf-1892-1934.json';
+import b_sailing_1877 from './sailing-1877.json';
+import b_vallaux_1920 from './vallaux-1920.json';
 
 export const DOCUMENTS = [
   {
@@ -1390,9 +1408,657 @@ export const DOCUMENTS = [
       ]
     }
   },
+  {
+    "id": "lemen-1870",
+    "title": "Traditions et superstitions de la Basse-Bretagne (Revue celtique, t. I)",
+    "author": "René-François Le Men (1824-1880), archiviste du Finistère",
+    "publisher": "Paris, Vieweg, Revue celtique t. I, 1870-1872 (domaine public)",
+    "year": "1870",
+    "url": "https://archive.org/details/revueceltiqu01pari",
+    "missing": "Article lu sur ses passages géographiques (p. 226-243 et 414-435) ; texte en français avec termes et vers bretons.",
+    "summary": "Croyances recueillies par l'archiviste du Finistère : nains, géants, lutins, âmes conjurées, diable, épidémies. Plusieurs légendes situées à Saint-Herbot, Brasparts, Pont-Aven, Crozon, Morgat, Locunolé et en baie de Douarnenez.",
+    "novelty": "Le géant de Saint-Herbot et sa cascade ; le soulier de Gargantua à Pont-Aven ; Dahut sirène des tempêtes d'« Al Lenn » ; le bedeau de Brasparts ; l'homme du choléra à Morgat ; le Pont du Diable de Locunolé.",
+    "rating": {
+      "score": 4,
+      "verdict": "Riche, daté et localisé : plusieurs anecdotes fortes avec trace sur place.",
+      "criteria": [
+        [
+          "Faits neufs pour nos fiches",
+          "Nombreux (Poher, Aven, Crozon, Douarnenez)"
+        ],
+        [
+          "Publié sur le site",
+          "À intégrer"
+        ],
+        [
+          "Fiabilité",
+          "Bonne pour la collecte ; les explications savantes de Le Men sont datées"
+        ],
+        [
+          "Images utilisables",
+          "Aucune"
+        ]
+      ]
+    },
+    "type": "Livre",
+    "scanned": "2026-12-18",
+    "status": "Lu"
+  },
+  {
+    "id": "loth-1890",
+    "title": "Chrestomathie bretonne (armoricain, gallois, cornique), première partie",
+    "author": "Joseph Loth (1847-1934)",
+    "publisher": "Paris, Bouillon, 1890 (domaine public)",
+    "year": "1890",
+    "url": "https://archive.org/details/chrestomathiebre00loth",
+    "missing": "Lecture ciblée du glossaire des noms anciens par noms de nos lieux.",
+    "summary": "Recueil savant des plus anciens textes et noms bretons, avec un glossaire des noms de personnes et de lieux des cartulaires (Landévennec, Quimperlé, Quimper).",
+    "novelty": "Analyses de formes anciennes : Bratberth (Brasparts), Rachenes (Raguenez), Morcat, aven / Abona, Plo-elre (Ploaré), l'île de la Dent sur l'Aulne.",
+    "rating": {
+      "score": 3,
+      "verdict": "Utile pour les noms anciens et leur sens, peu pour les anecdotes.",
+      "criteria": [
+        [
+          "Faits neufs pour nos fiches",
+          "Quelques formes anciennes"
+        ],
+        [
+          "Publié sur le site",
+          "À intégrer (encadrés « Ce que disent les noms »)"
+        ],
+        [
+          "Fiabilité",
+          "Bonne (philologue), datée sur certains points"
+        ],
+        [
+          "Images utilisables",
+          "Aucune"
+        ]
+      ]
+    },
+    "type": "Livre",
+    "scanned": "2026-12-18",
+    "status": "Lu"
+  },
+  {
+    "id": "luzel-1868",
+    "title": "Gwerziou Breiz-Izel, chants populaires de la Basse-Bretagne, tome I",
+    "author": "François-Marie Luzel (1821-1895)",
+    "publisher": "Lorient, Corfmat, 1868 (domaine public)",
+    "year": "1868",
+    "url": "https://archive.org/details/gwerzioubreiziz01luzegoog",
+    "missing": "Lecture ciblée par noms de lieux. Recueil surtout trégorrois : très peu de chants situés dans nos 4 territoires.",
+    "summary": "Premier tome des gwerziou de Luzel (Trégor surtout). Utile ici pour sa critique des pastiches circulant sous le nom de chants anciens, dont des vers sur La Fontenelle.",
+    "novelty": "La mise en garde de Luzel sur les faux chants de La Fontenelle.",
+    "rating": {
+      "score": 2,
+      "verdict": "Peu de lieux de nos territoires, mais une mise en garde utile.",
+      "criteria": [
+        [
+          "Faits neufs pour nos fiches",
+          "Très peu"
+        ],
+        [
+          "Publié sur le site",
+          "À intégrer (en note)"
+        ],
+        [
+          "Fiabilité",
+          "Bonne"
+        ],
+        [
+          "Images utilisables",
+          "Aucune"
+        ]
+      ]
+    },
+    "type": "Livre",
+    "scanned": "2026-12-18",
+    "status": "Lu"
+  },
+  {
+    "id": "luzel-1874",
+    "title": "Gwerziou Breiz-Izel, chants populaires de la Basse-Bretagne, tome II",
+    "author": "François-Marie Luzel (1821-1895)",
+    "publisher": "Lorient, Corfmat, 1874 (domaine public)",
+    "year": "1874",
+    "url": "https://archive.org/details/gwerzioubreiziz02luzegoog",
+    "missing": "Lecture ciblée par noms de lieux ; seules les gwerziou de La Fontenelle (p. 54-66) concernent nos territoires.",
+    "summary": "Gwerziou bretonnes recueillies de la bouche des chanteurs, texte breton et traduction ligne à ligne, avec le nom des chanteurs. Trois versions de « Fontenella » (l'enlèvement de l'héritière de Coadélan, le voyage à Paris, l'exécution).",
+    "novelty": "La version populaire non retouchée de la complainte de La Fontenelle : l'anneau envoyé à l'héritière, la veuve qui arrive en robe à fleurs sans savoir, sa plainte au roi.",
+    "rating": {
+      "score": 4,
+      "verdict": "Source populaire fiable (Luzel ne retouche pas) et très parlante pour l'île Tristan.",
+      "criteria": [
+        [
+          "Faits neufs pour nos fiches",
+          "Plusieurs, sur La Fontenelle (île Tristan)"
+        ],
+        [
+          "Publié sur le site",
+          "À intégrer"
+        ],
+        [
+          "Fiabilité",
+          "Bonne pour le chant ; les faits historiques du chant restent légendaires"
+        ],
+        [
+          "Images utilisables",
+          "Aucune"
+        ]
+      ]
+    },
+    "type": "Livre",
+    "scanned": "2026-12-18",
+    "status": "Lu"
+  },
+  {
+    "id": "luzel-1881",
+    "title": "Légendes chrétiennes de la Basse-Bretagne (2 tomes)",
+    "author": "François-Marie Luzel (1821-1895)",
+    "publisher": "Paris, Maisonneuve et Cie, 1881 (domaine public)",
+    "year": "1881",
+    "url": "https://archive.org/details/lgendeschrtienne01luze",
+    "missing": "Recueil traduit en français (les originaux bretons ne sont pas publiés). Lecture ciblée par noms de lieux.",
+    "summary": "Contes et légendes religieuses recueillis en breton et traduits par Luzel, avec notes sur les dévotions populaires.",
+    "novelty": "Les crins et queues de bêtes offerts à saint Herbot, près du Huelgoat.",
+    "rating": {
+      "score": 2,
+      "verdict": "Peu de lieux de nos territoires ; une pratique de dévotion utile pour le Poher.",
+      "criteria": [
+        [
+          "Faits neufs pour nos fiches",
+          "Un (Saint-Herbot)"
+        ],
+        [
+          "Publié sur le site",
+          "À intégrer"
+        ],
+        [
+          "Fiabilité",
+          "Bonne (observateur direct)"
+        ],
+        [
+          "Images utilisables",
+          "Aucune"
+        ]
+      ]
+    },
+    "type": "Livre",
+    "scanned": "2026-12-18",
+    "status": "Lu"
+  },
+  {
+    "id": "sauve-1878",
+    "title": "Proverbes et dictons de la Basse-Bretagne",
+    "author": "Léopold-François Sauvé (1837-1892)",
+    "publisher": "Paris, Champion, 1878 (domaine public)",
+    "year": "1878",
+    "url": "https://archive.org/details/proverbesetdict00sauvgoog",
+    "missing": "Lecture complète des dictons de lieux (n° 939-1000) et recherche des noms de nos territoires dans le reste. Paru d'abord en partie dans la Revue celtique, t. III.",
+    "summary": "Mille proverbes bretons avec traduction en regard et notes ; un chapitre entier de dictons et sobriquets de paroisses.",
+    "novelty": "« Têtes de sardine » pour Concarneau en 1878 ; le recteur pêcheur de Douarnenez, maçon de Pleyben, meunier de Pont-Aven ; « aplanir Brasparts » ; le beurre de saint Herbot ; Is et Paris.",
+    "rating": {
+      "score": 4,
+      "verdict": "Petits textes bretons sûrs, faciles à citer en accroche ou en anecdote, avec leur traduction.",
+      "criteria": [
+        [
+          "Faits neufs pour nos fiches",
+          "Plusieurs dictons inédits pour 7 fiches"
+        ],
+        [
+          "Publié sur le site",
+          "À intégrer"
+        ],
+        [
+          "Fiabilité",
+          "Bonne (collecte orale datée, traduction de l'auteur)"
+        ],
+        [
+          "Images utilisables",
+          "Aucune"
+        ]
+      ]
+    },
+    "type": "Livre",
+    "scanned": "2026-12-18",
+    "status": "Lu"
+  },
+  {
+    "id": "sauve-1881",
+    "title": "Formulettes et traditions diverses de la Basse-Bretagne (Revue celtique, t. V)",
+    "author": "Léopold-François Sauvé (1837-1892)",
+    "publisher": "Paris, Vieweg, Revue celtique t. V, 1881-1883 (domaine public)",
+    "year": "1881",
+    "url": "https://archive.org/details/revueceltiqu05pari",
+    "missing": "Lecture ciblée (noms de lieux) de l'article, p. 157 et suivantes du tome V.",
+    "summary": "Comptines, formulettes, jurons et joutes verbales en breton, avec traduction et lieu de collecte (Douarnenez, Ploaré, Le Huelgoat, Braspartz, Châteaulin...).",
+    "novelty": "La joute entre pêcheurs de Douarnenez et de Crozon (Kraoun) ; une comptine notée au Huelgoat.",
+    "rating": {
+      "score": 3,
+      "verdict": "Petits textes vivants et datés, d'usage ponctuel.",
+      "criteria": [
+        [
+          "Faits neufs pour nos fiches",
+          "Quelques-uns (Douarnenez, Huelgoat)"
+        ],
+        [
+          "Publié sur le site",
+          "À intégrer"
+        ],
+        [
+          "Fiabilité",
+          "Bonne (lieu de collecte indiqué)"
+        ],
+        [
+          "Images utilisables",
+          "Aucune"
+        ]
+      ]
+    },
+    "type": "Livre",
+    "scanned": "2026-12-18",
+    "status": "Lu"
+  },
+  {
+    "id": "villemarque-1867",
+    "title": "Barzaz Breiz, chants populaires de la Bretagne (6e édition, augmentée)",
+    "author": "Théodore Hersart de La Villemarqué (1815-1895)",
+    "publisher": "Paris, Didier et Cie, 1867 (domaine public)",
+    "year": "1867",
+    "url": "https://archive.org/details/barzazbreizchan00villgoog",
+    "missing": "Lecture ciblée (recherche des noms de lieux des 4 territoires dans tout l'OCR) ; les chants sans lien géographique n'ont pas été lus. Pages approximatives (OCR Google).",
+    "summary": "Recueil bilingue breton-français de chants populaires, avec arguments et notes historiques. Pour nos territoires : La Fontenelle et l'héritière de Coadélan (île Tristan), Rustéfan, Ar Rannou et la dame du Plessix-Nizon (Pont-Aven), Silvestik entre Pouldergat et Ploaré (Douarnenez), Camaret dans le Combat de Saint-Cast, la révolte de Plouyé (Poher), saint Ronan au bois du Névet.",
+    "novelty": "La source chantée de la « mèche de cheveux » de La Fontenelle ; le linteau au calice des Flécher à Nizon ; le souvenir de Camaret chanté par les Bas-Bretons ; le breton des vers déjà cités sur la ville d'Is.",
+    "rating": {
+      "score": 3,
+      "verdict": "Riche en breton et en lieux, mais fiabilité discutée : tout est à présenter comme chant publié par La Villemarqué.",
+      "criteria": [
+        [
+          "Faits neufs pour nos fiches",
+          "Quelques-uns (île Tristan, Pont-Aven, Camaret, Poher)"
+        ],
+        [
+          "Publié sur le site",
+          "À intégrer"
+        ],
+        [
+          "Fiabilité",
+          "Faible à moyenne : chants retouchés ; notes historiques à recouper"
+        ],
+        [
+          "Images utilisables",
+          "Aucune (pas d'illustrations exploitables)"
+        ]
+      ]
+    },
+    "type": "Livre",
+    "scanned": "2026-12-18",
+    "status": "Lu"
+  },
+  {
+    "id": "coste-1861",
+    "title": "Voyage d'exploration sur le littoral de la France et de l'Italie (2e édition)",
+    "author": "Victor Coste (1807-1873)",
+    "publisher": "Paris, Imprimerie impériale (domaine public)",
+    "year": 1861,
+    "url": "https://archive.org/details/voyagedexplorati00cost",
+    "missing": "Planches non examinées ; prix unitaire de la rogue mal lu par l'OCR.",
+    "summary": "Rapports du professeur Coste au ministre et à l'Empereur sur la pisciculture marine. L'appendice traite longuement de Concarneau : misère des sardiniers face au prix de la rogue, appât de capelan du docteur Balestrier, viviers du pilote Guillou, expériences sur la reproduction du homard et de la langouste, construction du vivier-laboratoire en 1861.",
+    "novelty": "Chiffres de la pêche sardinière vers 1859, appât Balestrier, salaire égal des femmes en conserverie, propositions de taille minimale du homard : tout est neuf pour la fiche Concarneau, qui ne cite que la date de 1859.",
+    "rating": {
+      "score": 4,
+      "verdict": "Source de première main sur les débuts de la station de Concarneau et l'économie sardinière.",
+      "criteria": [
+        [
+          "Faits neufs pour nos fiches",
+          "Six faits neufs, dont deux forts"
+        ],
+        [
+          "Publié sur le site",
+          "À intégrer"
+        ],
+        [
+          "Fiabilité",
+          "Élevée : rapports officiels de l'auteur lui-même"
+        ],
+        [
+          "Images utilisables",
+          "Aucune"
+        ]
+      ]
+    },
+    "type": "Livre",
+    "scanned": "2026-12-18",
+    "status": "Lu"
+  },
+  {
+    "id": "delaporte-1913",
+    "title": "« Le marquisat de La Roche-Helgomarc'h, Laz et Botiguigneau », Bulletin de la Société archéologique du Finistère, t. XL",
+    "author": "Raymond Delaporte",
+    "publisher": "Quimper, Société archéologique du Finistère (domaine public sous réserve, voir « missing »)",
+    "year": 1913,
+    "url": "https://societe-archeologique.du-finistere.org/bulletin/annee_1913.html",
+    "missing": "Date de décès de Raymond Delaporte non vérifiée : s'assurer qu'il est mort avant 1956 avant toute citation longue. Les faits eux-mêmes restent utilisables.",
+    "summary": "Monographie du marquisat dont Trévaré (Trévarez) était la résidence : noms anciens, manoir, chapelle Saint-Hubert, création du marquisat en 1576, Troïlus de Mesgouez, affaire Pontcallec, marquise embastillée en 1765, derniers seigneurs.",
+    "novelty": "La fiche Trévarez n'a presque rien avant le château de 1893-1907 : toute l'histoire du domaine d'Ancien Régime est neuve. Corrige la date du marquisat (1576, et non 1567).",
+    "rating": {
+      "score": 5,
+      "verdict": "La meilleure trouvaille de la passe pour Trévarez.",
+      "criteria": [
+        [
+          "Faits neufs pour nos fiches",
+          "Quinze faits neufs, plusieurs forts"
+        ],
+        [
+          "Publié sur le site",
+          "À intégrer"
+        ],
+        [
+          "Fiabilité",
+          "Élevée : fondée sur les aveux et archives"
+        ],
+        [
+          "Images utilisables",
+          "Aucune"
+        ]
+      ]
+    },
+    "type": "Livre",
+    "scanned": "2026-12-18",
+    "status": "Lu"
+  },
+  {
+    "id": "delioux-1837",
+    "title": "Essai sur le choléra-morbus observé à Camaret (thèse de médecine)",
+    "author": "Delioux de Savignac (médecin de la Marine)",
+    "publisher": "Montpellier, thèse soutenue le 1er avril 1837 (domaine public)",
+    "year": 1837,
+    "url": "https://archive.org/details/b22358407",
+    "missing": "Pagination non lisible dans l'OCR : renvois par partie de la thèse. Aucun nom de malade repris.",
+    "summary": "Thèse d'un médecin de marine témoin de l'épidémie de choléra de 1834 à Camaret : topographie du port, mode de vie des sardiniers, panique et rumeurs d'empoisonnement.",
+    "novelty": "Description rare du Camaret de 1834 (le « nautique », le marais, les villages du haut), bilan de l'épidémie.",
+    "rating": {
+      "score": 4,
+      "verdict": "Témoignage direct, précis, sans équivalent pour Camaret au XIXe siècle.",
+      "criteria": [
+        [
+          "Faits neufs pour nos fiches",
+          "Six faits neufs"
+        ],
+        [
+          "Publié sur le site",
+          "À intégrer"
+        ],
+        [
+          "Fiabilité",
+          "Bonne : témoin médical, chiffres arrondis"
+        ],
+        [
+          "Images utilisables",
+          "Aucune"
+        ]
+      ]
+    },
+    "type": "Livre",
+    "scanned": "2026-12-18",
+    "status": "Lu"
+  },
+  {
+    "id": "enpc-phares-1837",
+    "title": "Phares et fanaux allumés ou en construction sur les côtes de France (état au 1er janvier 1837)",
+    "author": "Administration des Ponts et Chaussées",
+    "publisher": "Paris, Imprimerie royale (domaine public)",
+    "year": 1837,
+    "url": "https://archive.org/details/ENPC02_OUV_8_6636_C389_1837",
+    "missing": "L'édition 1836 ne mentionne pas Penfret ; l'édition 1839 n'a pas pu être téléchargée.",
+    "summary": "Liste officielle des phares de France. Une ligne sur Penfret, alors en chantier.",
+    "novelty": "Emplacement et calendrier prévu du phare de Penfret.",
+    "rating": {
+      "score": 2,
+      "verdict": "Une seule information, mais de première main.",
+      "criteria": [
+        [
+          "Faits neufs pour nos fiches",
+          "Un fait"
+        ],
+        [
+          "Publié sur le site",
+          "À intégrer"
+        ],
+        [
+          "Fiabilité",
+          "Élevée (document officiel)"
+        ],
+        [
+          "Images utilisables",
+          "Aucune"
+        ]
+      ]
+    },
+    "type": "Livre",
+    "scanned": "2026-12-18",
+    "status": "Lu"
+  },
+  {
+    "id": "geffroy-1903",
+    "title": "« La Bretagne », Le Tour du monde, nouvelle série, 1902-1904 (chapitres 14, 15, 17 et 24)",
+    "author": "Gustave Geffroy (1855-1926)",
+    "publisher": "Paris, Hachette (domaine public)",
+    "year": "1903-1904",
+    "url": "https://fr.wikisource.org/wiki/Geffroy_-_La_Bretagne,_1902-1904/15",
+    "missing": "Chapitre 16 (Crozon) déjà exploité dans les fiches ; chapitre 25 (Fouesnant, pays bigouden, Quimper) hors des quatre territoires. Photographies de Paul Gruyer (mort en 1930) : domaine public, à rechercher sur Wikimedia Commons.",
+    "summary": "Récit de voyage illustré. Ch. 14 : Montagnes Noires, Châteauneuf, Pleyben. Ch. 15 : Douarnenez, la pêche, la misère. Ch. 17 : monts d'Arrée, Saint-Michel, Huelgoat. Ch. 24 : Quimperlé, Pont-Aven, Concarneau, Glénan.",
+    "novelty": "Sardines vendues comme engrais en 1888, petits guides de la Roche tremblante, usine électrique du moulin, coucher de la mariée à Pont-Aven, école de pêche dans la ville close.",
+    "rating": {
+      "score": 3,
+      "verdict": "Témoignage vivant, beaucoup de description mais une dizaine d'anecdotes nettes.",
+      "criteria": [
+        [
+          "Faits neufs pour nos fiches",
+          "Treize faits"
+        ],
+        [
+          "Publié sur le site",
+          "À intégrer"
+        ],
+        [
+          "Fiabilité",
+          "Témoignage d'écrivain : attribuer"
+        ],
+        [
+          "Images utilisables",
+          "Photos de Paul Gruyer (Wikimedia Commons à vérifier)"
+        ]
+      ]
+    },
+    "type": "Livre",
+    "scanned": "2026-12-18",
+    "status": "Lu"
+  },
+  {
+    "id": "guillemart-1868",
+    "title": "Relation de l'épidémie de choléra de Lanvéoc en 1866 (thèse de médecine)",
+    "author": "J.-B. Guillemart",
+    "publisher": "Montpellier, thèse de médecine (domaine public)",
+    "year": 1868,
+    "url": "https://archive.org/details/BIUSante_TMON1868x015",
+    "missing": "Observations individuelles (initiales des malades) volontairement non reprises.",
+    "summary": "Thèse sur l'épidémie de choléra de 1866 à Lanvéoc, presqu'île de Crozon : origine brestoise, population, habitat, bilan.",
+    "novelty": "Portrait de Lanvéoc en 1866 et bilan de l'épidémie. Pas de fiche Lanvéoc : à garder pour une future fiche ou pour la presqu'île.",
+    "rating": {
+      "score": 2,
+      "verdict": "Intéressant mais sans fiche d'accueil pour l'instant.",
+      "criteria": [
+        [
+          "Faits neufs pour nos fiches",
+          "Quatre faits"
+        ],
+        [
+          "Publié sur le site",
+          "À intégrer"
+        ],
+        [
+          "Fiabilité",
+          "Bonne (témoin médical)"
+        ],
+        [
+          "Images utilisables",
+          "Aucune"
+        ]
+      ]
+    },
+    "type": "Livre",
+    "scanned": "2026-12-18",
+    "status": "Lu"
+  },
+  {
+    "id": "legoffic-ame-bretonne",
+    "title": "L'Âme bretonne, 1re à 4e séries",
+    "author": "Charles Le Goffic (1863-1932)",
+    "publisher": "Paris, Honoré et Édouard Champion (domaine public)",
+    "year": "1902-1910",
+    "url": "https://archive.org/details/lmebretonne02legouoft",
+    "missing": "Sur la côte et Les Bigoudens non lus ; OCR moyenne (chiffres de consommation d'alcool illisibles pour Douarnenez, non repris).",
+    "summary": "Recueils d'essais sur la Bretagne. Peu de passages sur nos quatre territoires : la crise de la pêche vers 1908, quelques croyances (Huelgoat), les calvaires.",
+    "novelty": "Échec de la reconversion des pêcheurs concarnois dans les mines en 1908 ; « ravageurs de la mer » ; pain de Noël pour les bêtes au Huelgoat.",
+    "rating": {
+      "score": 2,
+      "verdict": "Quelques pépites, beaucoup de pages hors sujet.",
+      "criteria": [
+        [
+          "Faits neufs pour nos fiches",
+          "Sept faits, un fort"
+        ],
+        [
+          "Publié sur le site",
+          "À intégrer"
+        ],
+        [
+          "Fiabilité",
+          "Bonne pour les faits datés, à attribuer pour les croyances"
+        ],
+        [
+          "Images utilisables",
+          "Aucune"
+        ]
+      ]
+    },
+    "type": "Livre",
+    "scanned": "2026-12-18",
+    "status": "Lu"
+  },
+  {
+    "id": "saf-1892-1934",
+    "title": "Bulletin de la Société archéologique du Finistère, années 1892, 1903, 1909, 1910, 1925, 1929, 1931, 1934 (procès-verbaux et notes)",
+    "author": "Société archéologique du Finistère (divers : Peyron, Le Guennec, A. Martin, Le Saout, Favé…)",
+    "publisher": "Quimper (domaine public pour les auteurs morts avant 1956)",
+    "year": "1892-1934",
+    "url": "https://societe-archeologique.du-finistere.org/bulletin/annee_1910.html",
+    "missing": "Pages des procès-verbaux en chiffres romains. Non lus : 1890 (noce de pierre, Brasparts), 1892 p. 55-71 (Abgrall, Pleyben), 1896 p. 62-75 (tumulus de Lesconil), 1908 (Vallaux), 1911 et 1915 (Le Juch), 1933. Pour 1931 et 1934, les auteurs des notes sont à vérifier (décès avant 1956).",
+    "summary": "Dépouillement ciblé de huit années du bulletin (PDF intégraux du site de la Société) pour les fiches pauvres : Trévarez, Pen-Hir, Plomarc'h, Le Juch, Lesconil, tour Vauban.",
+    "novelty": "Tombeaux Bonté à Saint-Goazec, école d'agriculture de 1848, classements de 1910, état de la tour Vauban en 1910, origine discutée de la tête du roi Marc'h, ardoise gravée de Lesconil.",
+    "rating": {
+      "score": 4,
+      "verdict": "Riche pour les fiches prioritaires, à condition de vérifier ce qui reste sur place.",
+      "criteria": [
+        [
+          "Faits neufs pour nos fiches",
+          "Quatorze faits, dont sept forts"
+        ],
+        [
+          "Publié sur le site",
+          "À intégrer"
+        ],
+        [
+          "Fiabilité",
+          "Élevée (procès-verbaux de séance)"
+        ],
+        [
+          "Images utilisables",
+          "Aucune"
+        ]
+      ]
+    },
+    "type": "Livre",
+    "scanned": "2026-12-18",
+    "status": "Lu"
+  },
+  {
+    "id": "sailing-1877",
+    "title": "Sailing directions for the Bay of Biscay (côtes de France et d'Espagne)",
+    "author": "Imray, Laurie, Norie & Wilson (éditeurs)",
+    "publisher": "Londres (domaine public)",
+    "year": 1877,
+    "url": "https://archive.org/details/sailingdirectio00ltdgoog",
+    "missing": "Édition Walker 1858 (sailingdirectio00walkgoog) parcourue : rien de neuf sauf une phrase sur la baie de Douarnenez. Instructions de l'Amirauté 1891 non téléchargeables.",
+    "summary": "Instructions nautiques anglaises pour le golfe de Gascogne. La section Brest-Lorient décrit Pen-Hir et les Tas de Pois, Camaret, Douarnenez et Tristan, les Glénan et le phare de Penfret, Concarneau, l'Aven et Quimperlé.",
+    "novelty": "Caractéristiques du phare de Penfret en 1877 et son rôle d'amer ; nom anglais « Point des Pezeaux » ; chaîne de Camaret ; commerce de Quimperlé.",
+    "rating": {
+      "score": 3,
+      "verdict": "Utile pour les phares et les amers, sec pour le reste.",
+      "criteria": [
+        [
+          "Faits neufs pour nos fiches",
+          "Onze faits, surtout techniques"
+        ],
+        [
+          "Publié sur le site",
+          "À intégrer"
+        ],
+        [
+          "Fiabilité",
+          "Élevée (instructions nautiques)"
+        ],
+        [
+          "Images utilisables",
+          "Aucune"
+        ]
+      ]
+    },
+    "type": "Livre",
+    "scanned": "2026-12-18",
+    "status": "Lu"
+  },
+  {
+    "id": "vallaux-1920",
+    "title": "« Pour la Chapelle des Bergers », Bulletin de la Société archéologique du Finistère, t. XLVII",
+    "author": "Camille Vallaux (1870-1945)",
+    "publisher": "Quimper, Société archéologique du Finistère (domaine public)",
+    "year": 1920,
+    "url": "https://societe-archeologique.du-finistere.org/bulletin/annee_1920.html",
+    "missing": "Articles de Vallaux de 1905 (toponymie) et 1908 (Brasparts et Saint-Rivoal) non lus.",
+    "summary": "Plaidoyer d'un géographe pour sauver la chapelle du Mont Saint-Michel de Brasparts, avec son histoire (1672-1677) et le monde disparu des bergers des monts d'Arrée.",
+    "novelty": "Menace de destruction en 1920, consécration de 1677, vie pastorale et pardon, fin des communs en 1850.",
+    "rating": {
+      "score": 4,
+      "verdict": "Belle matière humaine pour la fiche du Mont Saint-Michel.",
+      "criteria": [
+        [
+          "Faits neufs pour nos fiches",
+          "Huit faits neufs"
+        ],
+        [
+          "Publié sur le site",
+          "À intégrer"
+        ],
+        [
+          "Fiabilité",
+          "Bonne (géographe, sources citées)"
+        ],
+        [
+          "Images utilisables",
+          "Aucune"
+        ]
+      ]
+    },
+    "type": "Livre",
+    "scanned": "2026-12-18",
+    "status": "Lu"
+  }
 ];
 
-export const DATA = { 'biet-2020': biet2020, 'ptp-2026': ptp2026, 'qda-2012': qda2012, 'dnz-2000': dnz2000, 'gou-2001': gou2001, 'hpb-2002': hpb2002, 'csz-2014': csz2014, 'mps-2003': mps2003, 'rds-1893': rds1893, 'cap-2005': cap2005, 'lcg-bsaf': lcgBsaf, 'cambry-1799': cambry1799, 'frem-1835': frem1835, 'flaubert-1847': flaubert1847, 'ardouin-1895': b_ardouin_1895, 'blackburn-1880': b_blackburn_1880, 'jephson-1859': b_jephson_1859, 'joanne-1881': b_joanne_1881, 'macquoid-1877': b_macquoid_1877, 'marteville-1843': b_marteville_1843, 'palliser-1869': b_palliser_1869, 'phares-1838': b_phares_1838, 'souvestre-1836': b_souvestre_1836, 'souvestre-1845': b_souvestre_1845, 'carmarthen-1694': b_carmarthen_1694, 'ducamp-1882': b_ducamp_1882, 'joanne-1908': b_joanne_1908, 'laborderie-1888': b_laborderie_1888, 'lebraz-1902': b_lebraz_1902, 'legrand-1636': b_legrand_1636, 'lemen-1876': b_lemen_1876, 'levot-1864': b_levot_1864, 'moreau-1857': b_moreau_1857, 'ogee-1778': b_ogee_1778, 'sebillot-1904': b_sebillot_1904, 'abgrall-1904': b_abgrall_1904, 'hare-1895': b_hare_1895, 'juncker-1835': b_juncker_1835, 'saf-1878-1902': b_saf_1878_1902, 'trollope-1840': b_trollope_1840, 'saf-1891': b_saf_1891 };
+export const DATA = { 'biet-2020': biet2020, 'ptp-2026': ptp2026, 'qda-2012': qda2012, 'dnz-2000': dnz2000, 'gou-2001': gou2001, 'hpb-2002': hpb2002, 'csz-2014': csz2014, 'mps-2003': mps2003, 'rds-1893': rds1893, 'cap-2005': cap2005, 'lcg-bsaf': lcgBsaf, 'cambry-1799': cambry1799, 'frem-1835': frem1835, 'flaubert-1847': flaubert1847, 'ardouin-1895': b_ardouin_1895, 'blackburn-1880': b_blackburn_1880, 'jephson-1859': b_jephson_1859, 'joanne-1881': b_joanne_1881, 'macquoid-1877': b_macquoid_1877, 'marteville-1843': b_marteville_1843, 'palliser-1869': b_palliser_1869, 'phares-1838': b_phares_1838, 'souvestre-1836': b_souvestre_1836, 'souvestre-1845': b_souvestre_1845, 'carmarthen-1694': b_carmarthen_1694, 'ducamp-1882': b_ducamp_1882, 'joanne-1908': b_joanne_1908, 'laborderie-1888': b_laborderie_1888, 'lebraz-1902': b_lebraz_1902, 'legrand-1636': b_legrand_1636, 'lemen-1876': b_lemen_1876, 'levot-1864': b_levot_1864, 'moreau-1857': b_moreau_1857, 'ogee-1778': b_ogee_1778, 'sebillot-1904': b_sebillot_1904, 'abgrall-1904': b_abgrall_1904, 'hare-1895': b_hare_1895, 'juncker-1835': b_juncker_1835, 'saf-1878-1902': b_saf_1878_1902, 'trollope-1840': b_trollope_1840, 'saf-1891': b_saf_1891, 'lemen-1870': b_lemen_1870, 'loth-1890': b_loth_1890, 'luzel-1868': b_luzel_1868, 'luzel-1874': b_luzel_1874, 'luzel-1881': b_luzel_1881, 'sauve-1878': b_sauve_1878, 'sauve-1881': b_sauve_1881, 'villemarque-1867': b_villemarque_1867, 'coste-1861': b_coste_1861, 'delaporte-1913': b_delaporte_1913, 'delioux-1837': b_delioux_1837, 'enpc-phares-1837': b_enpc_phares_1837, 'geffroy-1903': b_geffroy_1903, 'guillemart-1868': b_guillemart_1868, 'legoffic-ame-bretonne': b_legoffic_ame_bretonne, 'saf-1892-1934': b_saf_1892_1934, 'sailing-1877': b_sailing_1877, 'vallaux-1920': b_vallaux_1920 };
 
 // Pays traditionnel d'une commune sans fiche (pour ranger les lieux à créer). Absent : « Autres pays ».
 export const COMMUNE_PAYS = {

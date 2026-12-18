@@ -1,0 +1,201 @@
+{
+ "infos": [
+  {
+   "id": "saf-1892-1934-i0001",
+   "page": "SAF 1931, p. XXIV",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "trevarez"
+    }
+   ],
+   "text": "En 1931, l'abbé Le Saout signale l'abandon des deux tombeaux de marbre blanc du général Bonté et de Louise du Bot du Grégo. Autrefois dans la chapelle du château, ils sont au cimetière de Saint-Goazec, couverts de lierre et de ronces.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Critère « sur place » : vérifier si les tombeaux sont toujours visibles au cimetière de Saint-Goazec."
+  },
+  {
+   "id": "saf-1892-1934-i0002",
+   "page": "SAF 1934, p. 117-118",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "trevarez"
+    }
+   ],
+   "text": "En 1848, à la demande du baron Boullé, les frères Kerjégu ouvrent une école d'agriculture dans leur ferme de Trévarez, au bord du canal de Nantes à Brest. La pension coûte 300 F, payés par l'État (175 F) et le département (125 F) ; l'école a un vétérinaire et un chef irrigateur. Un élève, François Moré, faisait selon le rapport « l'ouvrage comme deux ».",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "La fiche parle d'une ferme expérimentale en 1847 : l'école de 1848 en est probablement le prolongement."
+  },
+  {
+   "id": "saf-1892-1934-i0003",
+   "page": "SAF 1925, p. XLVII",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "trevarez"
+    }
+   ],
+   "text": "Vers 1833, le dessinateur A. Mayer dessine l'ancien manoir de Trévaré, alors propriété du marquis de Lescoët.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Piste d'image : retrouver ces dessins (musée, archives) ; droits à vérifier."
+  },
+  {
+   "id": "saf-1892-1934-i0004",
+   "page": "SAF 1910, p. XXXIII-XXXIV",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-de-pen-hir"
+    }
+   ],
+   "text": "En 1910, la Société annonce le classement de plusieurs sites de Camaret : les falaises de Lord-Maire, « La Tribune », « La Mort anglaise », « La Salle verte » et « les Rochers de la pointe des Pois ».",
+   "interet": "moyen",
+   "statut": "contredit",
+   "note": "La fiche date de 1910 la Salle verte mais de 1941 la pointe des Pois et ses rochers : les rochers auraient-ils été classés dès 1910, la presqu'île entière en 1941 ? Point à trancher."
+  },
+  {
+   "id": "saf-1892-1934-i0005",
+   "page": "SAF 1910, p. XXXIII-XXXIV",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "mont-saint-michel-de-brasparts"
+    }
+   ],
+   "text": "La même liste de 1910 comprend le sommet du Mont Saint-Michel de Brasparts.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "À vérifier : Vallaux évoque en 1921 un refus de classement de la chapelle (le site et le bâtiment sont deux choses)."
+  },
+  {
+   "id": "saf-1892-1934-i0006",
+   "page": "SAF 1910, p. XXXIV",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "grottes-de-morgat"
+    },
+    {
+     "kind": "fiche",
+     "id": "pointe-de-dinan"
+    }
+   ],
+   "text": "La liste comprend aussi le cap de la Chèvre et ses grottes.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "saf-1892-1934-i0007",
+   "page": "SAF 1910, p. XXXVI-XXXVII",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "camaret-tour-vauban"
+    }
+   ],
+   "text": "En 1910, la tour Vauban est « récemment classée ». La commune l'a obtenue de l'État mais « paraît se désintéresser » du monument : une cheminée s'est effondrée et la toiture est dans un état lamentable.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "saf-1892-1934-i0008",
+   "page": "SAF 1892, p. IX-XV",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    }
+   ],
+   "text": "La tête de pierre dite du roi Marc'h donnée au musée mesure 0,45 × 0,32 × 0,27 m : une tête plate aux oreilles de cheval, avec des cornes rudimentaires, « une sorte de satyre ». Trouvée par Halna du Fretay à la ferme de Kerangal, elle viendrait en réalité de Coz-Maner, en Plonévez-Porzay, selon la correction de Guillou de Penanros.",
+   "interet": "fort",
+   "statut": "contredit",
+   "note": "Nuance l'info saf-1891-i0001 déjà intégrée : la pierre du musée ne vient pas de Plomarc'h. Point à trancher."
+  },
+  {
+   "id": "saf-1892-1934-i0009",
+   "page": "SAF 1892, p. IX-XV",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    }
+   ],
+   "text": "La Villemarqué avait vu, une cinquantaine d'années plus tôt, une sculpture semblable à Plomarc'h (« Porz-Marc'h »), encastrée au-dessus d'un encadrement de porte ; Le Maigre l'avait vue vingt-cinq ans plus tôt. Elle a disparu avec la maison.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "saf-1892-1934-i0010",
+   "page": "SAF 1892, p. IX-XV",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    }
+   ],
+   "text": "La séance rapporte aussi une version de Penhars de l'histoire du roi aux oreilles de cheval (le roi Guen-varc'h, à Prat-an-Rous) : le barbier, le sureau et le biniou qui révèle le secret. L'abbé Abgrall en a fait une photographie.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "tradition"
+  },
+  {
+   "id": "saf-1892-1934-i0011",
+   "page": "SAF 1929, p. XXIII",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "diable-du-juch"
+    }
+   ],
+   "text": "En 1929, Louis Le Guennec signale une pierre sculptée ancienne au pied du mur du cimetière du Juch. Elle viendrait du portail du château ou du tombeau des seigneurs, brisé à la Révolution.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Critère « sur place » : la pierre est-elle encore au pied du mur ?"
+  },
+  {
+   "id": "saf-1892-1934-i0012",
+   "page": "SAF 1903, p. 156",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Dans la chapelle des morts de Ploaré se trouve un Christ copié de Canova, donné par le cardinal Fesch au médecin Laennec, qui l'a légué à la paroisse.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Vérifier s'il y est encore (église Saint-Pierre de Ploaré)."
+  },
+  {
+   "id": "saf-1892-1934-i0013",
+   "page": "SAF 1909, p. 286",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "allee-couverte-lesconil"
+    }
+   ],
+   "text": "Les fouilles de Paul du Châtellier dans l'allée couverte de Lesconil ont livré une pointe de flèche grossière en ardoise et un éclat d'ardoise très mince portant deux lignes droites et des signes gravés « qui donnent l'illusion d'une écriture ». Ils entrent au musée de Kernuz.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Où est l'objet aujourd'hui (collections du Châtellier, musée d'Archéologie nationale) ? Ne pas parler d'écriture : l'auteur dit lui-même « illusion »."
+  },
+  {
+   "id": "saf-1892-1934-i0014",
+   "page": "SAF 1909, p. 197-201",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "enclos-pleyben"
+    }
+   ],
+   "text": "En 1692, les corvéables de Pleyben sont accusés de ne pas avoir fait leurs charrois de bois jusqu'au port du Faou.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  }
+ ],
+ "photos": []
+}

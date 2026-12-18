@@ -1,0 +1,73 @@
+{
+ "infos": [
+  {
+   "id": "sauve-1881-i0001",
+   "page": "t. V, p. 185",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    },
+    {
+     "kind": "lieu",
+     "id": "Crozon"
+    }
+   ],
+   "breton": "— Euz a be lec'h oc'h ? — Oc'h a Graoun. / — Kraouniz moc'h, ... / — Panefe gwizi ar ger-ma, ne vije ket bet a voc'h e Kraoun.",
+   "text": "Joute verbale entre un pêcheur de Douarnenez et deux de Crozon : « D'où êtes-vous ? — De Crozon. — Pourceaux de Crozonnais ! j'aimerais mieux salir mes braies que vous adresser la parole. — N'étaient les truies de cette ville-ci, il n'y aurait pas eu de pourceaux à Crozon. » Les pêcheurs disent Kraoun pour Crozon.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Montre la rivalité entre les deux rives de la baie. Ton grossier : à adoucir. La forme orale Kraoun (Crozon) est utile pour le bilan des noms."
+  },
+  {
+   "id": "sauve-1881-i0002",
+   "page": "t. V, p. 160 environ",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "huelgoat"
+    }
+   ],
+   "breton": "Dibedoup ! Dibedoup ! / Da Vontroulez da vit stoup... / Dibedon ! Dibedon ! / Da Garaez da vit kraon.",
+   "text": "Formulette pour faire sauter l'enfant sur les genoux, notée au Huelgoat : « Dibedoup ! à Morlaix chercher de l'étoupe... Dibedon ! à Carhaix chercher des noix. » Le Huelgoat est à mi-chemin des deux villes.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "La dernière phrase est notre remarque géographique, pas celle de Sauvé."
+  },
+  {
+   "id": "sauve-1881-i0003",
+   "page": "t. V, p. 166",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "mont-saint-michel-de-brasparts"
+    }
+   ],
+   "breton": "'Vel em boa gwelet e Brasparz, en deiz all : / Gwelet ar bleiz o prena per / Hag al louarn o werza ier.",
+   "text": "Début de conte pour rire (noté à Châteaulin) : « Jamais je n'avais vu pareille chose qu'à Brasparts, l'autre jour : je vis le loup acheter des poires et le renard vendre des poules. »",
+   "interet": "faible",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": ""
+  },
+  {
+   "id": "sauve-1881-i0004",
+   "page": "t. V, p. 190 environ",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "breton": "Gurun mor !",
+   "text": "Parmi les jurons cornouaillais relevés par Sauvé : « Gurun mor ! », « Tonnerre de mer ! », noté à Douarnenez.",
+   "interet": "faible",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "OCR « Gurun mour »."
+  }
+ ],
+ "photos": []
+}

@@ -1,0 +1,83 @@
+{
+ "infos": [
+  {
+   "id": "luzel-1874-i0001",
+   "page": "p. 54-61 (Fontenella, 2e version)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-tristan"
+    }
+   ],
+   "breton": "Me 'wel o tont ar benheres / E-kreiz etre diou varkizes ; / ... / Na oar ket ez eo intanves !",
+   "text": "Version chantée en 1864 par Anne Salic, 75 ans, à Plouaret : du haut de l'échafaud, La Fontenelle dit : « Je vois venir l'héritière entre deux marquises ; elle ne sait pas qu'elle est veuve ! Elle porte une robe à fleurs empesée... Si elle savait ce que je sais, c'est une robe noire qu'elle porterait. » Avant de mourir, il avait donné à son petit page « la bague de mon petit doigt » pour l'héritière de Coadélan, « pour qu'elle se souvienne de La Fontenelle ».",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Gwerz recueillie et traduite par Luzel, qui publie sans retoucher (il le revendique dans sa préface). Chanteuse nommée par Luzel. Confiance de lecture bonne (texte bilingue en regard)."
+  },
+  {
+   "id": "luzel-1874-i0002",
+   "page": "p. 60-61",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-tristan"
+    }
+   ],
+   "breton": "— D'petra 'c'h eûz lac'het ma fried ? / Na veritenn ket hen kavet, / Nag a vado nag a c'henet, / A galite na lâran ket !",
+   "text": "L'héritière, arrivée au palais, demande où est son mari ; on lui répond qu'il est étendu là-bas, la tête séparée du corps. Elle dit au roi : « Pourquoi avez-vous tué mon mari ? Je ne méritais pas de l'avoir, ni pour mes biens, ni pour ma beauté ; pour ma qualité, je ne dis pas ! »",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Même version (Anne Salic, Plouaret, 1864)."
+  },
+  {
+   "id": "luzel-1874-i0003",
+   "page": "p. 54-56",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-tristan"
+    }
+   ],
+   "breton": "Fontenella a barrez Prat, / Brava den-jentil a wisk dillad",
+   "text": "Le chant ouvre sur « La Fontenelle, de la paroisse de Prat, le plus beau gentilhomme qui porte des habits », qui enlève l'héritière « de dessus les genoux de sa nourrice ». Elle a sept ans quand il la met au couvent, et ils sont mariés quand elle a quatorze ans. En quittant Prat, il promet aux gens de la paroisse « une bannière blanche, des plus belles ».",
+   "interet": "moyen",
+   "statut": "deja",
+   "flag": "tradition",
+   "note": "La fiche a déjà le mariage avec Marie Le Chevoir, de Coadélan en Prat. Luzel note que Coadélan est en Prat (Côtes-d'Armor) et que l'enlèvement eut lieu au manoir de Mézarnou, en Léon."
+  },
+  {
+   "id": "luzel-1874-i0004",
+   "page": "p. 64-66 (Fontenella, 1re version)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-tristan"
+    }
+   ],
+   "breton": "Fontenella hen eûz gret le / Biken en Léon n'antreje : / Koulskoude 'n eûz lavaret gaou, / Tremenet gant-han Plounevez 'r Faou, / Menez Arre ha Plougonvez",
+   "text": "Autre version : « La Fontenelle avait juré que jamais il n'entrerait en Léon ; pourtant il a menti : il a passé Plounévez-du-Faou, la montagne d'Arrée et Plougonven. » L'héritière, effrayée par le bandit dont on dit qu'il « débauche les filles, surtout les héritières », le menace d'une hache sans savoir que c'est à lui qu'elle parle.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Le trajet par les monts d'Arrée peut aussi servir de clin d'œil pour le Poher. OCR bon sur le breton cité."
+  },
+  {
+   "id": "luzel-1874-i0005",
+   "page": "p. 62-63 (variante de Plouaret, note)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-tristan"
+    }
+   ],
+   "text": "Luzel note qu'une autre version fait aller La Fontenelle non pas chez le roi à Paris mais au manoir de Coat-an-Rinec, et rappelle que le 15 juillet 1602 le maréchal de Brissac ordonna à Charles Budes, sieur du Hirel, gouverneur de Moncontour, d'arrêter Guy Eder de La Fontenelle partout où il le trouverait. Il résume la fin : accusé d'avoir trempé dans la conspiration de Biron, roué vif en place de Grève malgré sa qualité de gentilhomme, sa tête exposée à Rennes sur la porte Toussaint puis enlevée.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "La tête volée à Rennes est déjà dans la fiche. L'ordre de Brissac du 15 juillet 1602 est un détail nouveau, rapporté par Luzel (à recouper). Date d'exécution lue « 27 septembre 1602 » dans un OCR abîmé : à vérifier avant usage."
+  }
+ ],
+ "photos": []
+}

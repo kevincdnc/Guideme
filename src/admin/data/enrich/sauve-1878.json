@@ -1,0 +1,185 @@
+{
+ "infos": [
+  {
+   "id": "sauve-1878-i0001",
+   "page": "p. 152-153, n° 951",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    },
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "breton": "Penn-sardinenn ar C'honkiz, / Penn-eog ar C'hastel-Liniz, / Ha penn-merluz ar C'hombritiz.",
+   "text": "Dicton de Cornouaille : « Têtes de sardine ceux de Concarneau, têtes de saumon ceux de Châteaulin, têtes de merlu ceux de Combrit. » En 1878, le surnom de « tête de sardine » visait donc les gens de Concarneau, avant de devenir le nom des Douarnenistes (Penn Sardin).",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Breton de l'OCR légèrement normalisé (C'honkiz, C'hastel-Liniz) ; confiance bonne, la traduction est celle de Sauvé. Pour douarnenez : à présenter prudemment (« un dicton de 1878 donnait déjà ce surnom aux Concarnois »), sans affirmer d'où vient le surnom douarneniste."
+  },
+  {
+   "id": "sauve-1878-i0002",
+   "page": "p. 155-157, n° 965",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    },
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    },
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    },
+    {
+     "kind": "fiche",
+     "id": "enclos-pleyben"
+    },
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "breton": "Personn Douarnenez a zo pesketaer, / Personn Pleben a zo masoner, / Personn Konk-Kerne a zo bager, / Personn Kemperle a zo kivijer, / Personn Pond-Aven a zo miliner.",
+   "text": "Chanson de danse qui donne un métier moqueur au recteur de chaque paroisse de Cornouaille : « Le recteur de Douarnenez est pêcheur, celui de Pleyben maçon, celui de Concarneau constructeur de barques, celui de Quimperlé tanneur, celui de Pont-Aven meunier » (et celui de Loqueffret marchand d'étoupe, celui de Plonévez sabotier, celui de Névet boulanger). Sauvé l'a notée le 17 mai 1868 sous la dictée de Iann Floc'h, fossoyeur de Beuzec-Conq.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Chaque vers est aussi un dicton courant pour caractériser la paroisse. Pour Pont-Aven, le « recteur meunier » rejoint les moulins déjà présents dans la fiche."
+  },
+  {
+   "id": "sauve-1878-i0003",
+   "page": "p. 152-153, n° 950",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "breton": "Bek meill-ruz, bek sall ! / 'Re Gemperle n'zebront tra all.",
+   "text": "« Bec de rouget, bec salé ! Le seul régal à Quimperlé. » Dicton moqueur sur les gens de Quimperlé.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Lecture du breton bonne (OCR « Bek meill-mz » corrigé en meill-ruz, rouget)."
+  },
+  {
+   "id": "sauve-1878-i0004",
+   "page": "p. 162-163, n° 987-988",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "mont-saint-michel-de-brasparts"
+    },
+    {
+     "kind": "fiche",
+     "id": "huelgoat"
+    }
+   ],
+   "breton": "Menez Are kein Breiz. — Kompeza Brasparz, / Divein Berrien, / Diradena Plouie : / Tri zra impossubl da Zoue.",
+   "text": "« Les montagnes d'Arrée, dos de la Bretagne. » Et : « Aplanir Brasparts, épierrer Berrien, arracher la fougère de Plouyé : trois choses impossibles à Dieu. »",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Breton : Diveina = ôter les pierres, Diradenna = ôter la fougère (raden). Très bon pour Brasparts (relief) ; Berrien et Plouyé sont voisins du Huelgoat."
+  },
+  {
+   "id": "sauve-1878-i0005",
+   "page": "p. 138-139, n° 898",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "huelgoat"
+    },
+    {
+     "kind": "lieu",
+     "id": "Saint-Herbot (Plonévez-du-Faou)"
+    }
+   ],
+   "breton": "Deomp da bidi sant Herbot / Da rei amann leiz ar ribot.",
+   "text": "« Allons prier saint Herbot de nous donner du beurre à pleine baratte. » Saint Herbot était le patron du bétail et du beurre.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "La seconde phrase (patron du bétail) n'est pas de Sauvé : elle résume Luzel 1881 et Le Men 1870 (voir ces fichiers)."
+  },
+  {
+   "id": "sauve-1878-i0006",
+   "page": "p. 163-164, n° 995-997",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    },
+    {
+     "kind": "fiche",
+     "id": "ile-tristan"
+    },
+    {
+     "kind": "fiche",
+     "id": "abbaye-landevennec"
+    }
+   ],
+   "breton": "Abaoue beuzet Ker-Is / N'euz ket kavet par da Baris. — Pa ziveuzo Is, / E veuzo Paris.",
+   "text": "« Depuis la submersion d'Is, on n'a pas trouvé l'égal de Paris. » Et : « Quand Is émergera des flots, Paris sera submergé. » Sauvé explique la croyance : Paris aurait reçu son nom de Par-Is, « pareille à Is ».",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Étymologie populaire, à présenter comme telle (le nom de Paris vient des Parisii). Bon pour la ville d'Is en baie de Douarnenez."
+  },
+  {
+   "id": "sauve-1878-i0007",
+   "page": "p. 158-159, n° 967",
+   "dests": [
+    {
+     "kind": "lieu",
+     "id": "Telgruc-sur-Mer (presqu'île de Crozon)"
+    }
+   ],
+   "breton": "C'houez ar bezin hag ar brug / A zo gant merc'hed Terrug.",
+   "text": "« Qui sent le varech et la bruyère ? Ce sont les filles de Telgruc. »",
+   "interet": "faible",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Forme orale Terrug pour Telgruc."
+  },
+  {
+   "id": "sauve-1878-i0008",
+   "page": "p. 102-103, n° 701",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "abbaye-landevennec"
+    }
+   ],
+   "breton": "Da c'houel sant Guennole / Stanka 'r foennek ouc'h ar c'hole.",
+   "text": "« À la Saint-Guénolé, ferme la prairie au taureau » (le 3 mars, fête de saint Guénolé ; Sauvé écrit « 4 mars » dans sa traduction).",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Dicton de calendrier agricole. La date de la fête est le 3 mars ; la note « 4 mars » de Sauvé est à ne pas reprendre sans vérification."
+  },
+  {
+   "id": "sauve-1878-i0009",
+   "page": "p. 160-161, n° 978",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "abbaye-landevennec"
+    }
+   ],
+   "breton": "E Landevenek / Peder maouez evit eur gwennek.",
+   "text": "Dicton moqueur : « À Landévennec, quatre femmes pour un sou » (la suite est grivoise).",
+   "interet": "faible",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Peu publiable ; noté pour mémoire."
+  }
+ ],
+ "photos": []
+}

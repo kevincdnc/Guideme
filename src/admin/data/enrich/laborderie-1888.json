@@ -149,6 +149,85 @@
    "interet": "moyen",
    "statut": "nouvelle",
    "note": "Joanne (1908) et Le Men (1876) signalent à Keranstrobel le tumulus de galets de Run-Bily, dit « tombeau du fils du roi Gradlon » : rapprochement possible, mais aucune source ne le fait. En réserve de la fiche (décembre 2026)."
+  },
+  {
+   "id": "laborderie-1888-i0010",
+   "page": "p. 146-147, notices IV à VIII",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "abbaye-landevennec"
+    },
+    {
+     "kind": "lieu",
+     "id": "Argol"
+    },
+    {
+     "kind": "lieu",
+     "id": "Telgruc-sur-Mer"
+    },
+    {
+     "kind": "lieu",
+     "id": "Crozon"
+    }
+   ],
+   "breton": "Tribum Clecher, XIII villas, et omnem plebem Arcol, a mare usque ad mare, et omnem plebem Telchruc, excepto Lanloebon... Terciam partem plueu Crauthon",
+   "text": "Le cartulaire de Landévennec attribue au roi Gradlon le don à saint Guénolé de « toute la paroisse d'Argol, d'une mer à l'autre », de « toute la paroisse de Telgruc, sauf Lanloebon », du « tiers de la paroisse (plueu) de Crozon », de l'île de Sein (insula Seidhun) et d'autres terres. Le mot breton plueu (plou, « paroisse ») y est écrit tel quel au milieu du latin.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "doute",
+   "note": "Les « donations de Gradlon » du cartulaire sont des notices rédigées par les moines au XIe siècle (le manuscrit date du XIe s.), qui projettent sur le roi légendaire les biens de l'abbaye : elles prouvent que ces noms existaient alors, pas que Gradlon les a donnés. Texte latin avec noms bretons ; l'éditeur note que plueu correspond au gallois plwyf et au breton plou. (Lecture des noms bretons anciens, décembre 2026.)"
+  },
+  {
+   "id": "laborderie-1888-i0011",
+   "page": "p. 148, notice X",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "grottes-de-morgat"
+    }
+   ],
+   "breton": "Tref Pulcrauthon, Tref Lés, Morcat, Sent Uurguestle...",
+   "text": "Une notice dit que Gradlon acheta Eneshir, Rachenes, Caerbalauan et Ros Serechin « avec l'or et l'argent qu'il avait reçus du fils du roi des Francs », puis donna à saint Guénolé Tref Pulcrauthon, Tref Lés, Morcat et d'autres lieux. Morcat est la plus ancienne forme écrite connue de Morgat dans nos lectures ; les éditeurs identifient Rachenes à Raguenez, sur la baie de Douarnenez, en face de Morgat.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "doute",
+   "note": "Les « donations de Gradlon » du cartulaire sont des notices rédigées par les moines au XIe siècle (le manuscrit date du XIe s.), qui projettent sur le roi légendaire les biens de l'abbaye : elles prouvent que ces noms existaient alors, pas que Gradlon les a donnés. L'identification Morcat = Morgat est celle des éditeurs, reprise par Loth (1890). Utile en complément de l'anecdote « Le lièvre de mer » (étymologie). (Lecture des noms bretons anciens, décembre 2026.)"
+  },
+  {
+   "id": "laborderie-1888-i0012",
+   "page": "p. 145, notice II",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-de-dinan"
+    },
+    {
+     "kind": "lieu",
+     "id": "Menez-Hom"
+    }
+   ],
+   "breton": "terras quas Gradlonus rex sibi dedit, id est, tribum Dinan, tribum Cunbin, Caer Choc, Lan Iuncat",
+   "text": "Saint Guénolé rend visite à son frère Idunet (Ediunetus), ermite sur une montagne appelée Nin, au bord du fleuve Hamn (l'Aulne). Idunet lui remet toutes les terres que le roi Gradlon lui avait données, dont la « tribu de Dinan ». Joseph Loth (1890) situe ce Dinan « en Crauthon, aujourd'hui Crozon ».",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "doute",
+   "note": "Les « donations de Gradlon » du cartulaire sont des notices rédigées par les moines au XIe siècle (le manuscrit date du XIe s.), qui projettent sur le roi légendaire les biens de l'abbaye : elles prouvent que ces noms existaient alors, pas que Gradlon les a donnés. La « tribu de Dinan » est un territoire, pas la pointe elle-même ; l'identification est de Loth. À utiliser avec prudence dans la fiche pointe-de-dinan (« un territoire nommé Dinan apparaît déjà dans... »). (Lecture des noms bretons anciens, décembre 2026.)"
+  },
+  {
+   "id": "laborderie-1888-i0013",
+   "page": "p. 176-177, n° LXV (note marginale du XIIIe s.) ; note p. 209-210",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "enclos-pleyben"
+    }
+   ],
+   "breton": "apud Pleiben in Tnou Barroc ... per judicium aque frigide ... decimas cujusdam kempenet, quod est super Gouen Tnou Barroc",
+   "text": "Une note du XIIIe siècle, en marge du cartulaire, raconte un procès pour des terres « à Pleyben, à Tnou Barroc » (tnou, « la vallée ») : les fils d'Hervé Hormann l'emportèrent « par le jugement de l'eau froide », une ordalie, « auprès de Saint-Guénolé ». Les perdants, Eudon et Guyomarc'h An Sparll, cédèrent alors à l'abbaye la dîme d'un kempenet (un fief, explique l'éditeur, du verbe breton kemenn, « recommander ») situé au-dessus de Gouen Tnou Barroc.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Document authentique (note marginale du XIIIe s.), en latin avec noms bretons. Tnou Barroc n'est pas localisé par l'éditeur : à rapprocher d'un toponyme actuel de Pleyben (Kerofis) avant de le situer. (Lecture des noms bretons anciens, décembre 2026.)"
   }
  ],
  "photos": []

@@ -1,0 +1,100 @@
+{
+ "infos": [
+  {
+   "id": "loth-1890-i0001",
+   "page": "glossaire des noms (Berth)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "mont-saint-michel-de-brasparts"
+    }
+   ],
+   "breton": "Bratberth",
+   "text": "Joseph Loth relève dans le cartulaire de Landévennec la forme Bratberth pour Brasparts.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Forme ancienne seulement ; Loth ne donne pas de sens."
+  },
+  {
+   "id": "loth-1890-i0002",
+   "page": "glossaire (Rac ; Mor-)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "grottes-de-morgat"
+    }
+   ],
+   "breton": "Rachenes ; Morcat",
+   "text": "Loth explique Rachenes (cartulaire de Landévennec), aujourd'hui Raguenez sur la baie de Douarnenez en face de Morgat, par rac, « devant », et enes, « île » : « l'île de devant ». Il reprend aussi l'identification de Morcat avec Morgat en Crozon.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Le sens « île de devant » est l'analyse de Loth."
+  },
+  {
+   "id": "loth-1890-i0003",
+   "page": "glossaire (Alvar-pren ; Garth)",
+   "dests": [
+    {
+     "kind": "lieu",
+     "id": "Crozon"
+    }
+   ],
+   "breton": "Alvar-pren ; Tref Hirgard",
+   "text": "Deux lieux de Crozon dans le cartulaire : Alvar-pren, qu'un manuscrit du XVIe siècle écrit aval-pren, « pommier », et Tref Hirgard, aujourd'hui Hirgarz, de garth, « haie, haut talus planté » (hir, « long »).",
+   "interet": "faible",
+   "statut": "nouvelle",
+   "note": "Hirgarz : village de Crozon (à vérifier sur la carte)."
+  },
+  {
+   "id": "loth-1890-i0004",
+   "page": "Noms de lieux de l époque latine (Abona)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "breton": "aven",
+   "text": "Loth rattache le mot aven de Pont-Aven au nom celtique de rivière Abona, le même qui a donné l'Avon anglaise (Stratford-on-Avon).",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Rapprochement savant de 1890, toujours admis en gros (racine celtique de « rivière »), à formuler simplement."
+  },
+  {
+   "id": "loth-1890-i0005",
+   "page": "glossaire (Alrae)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    },
+    {
+     "kind": "fiche",
+     "id": "diable-du-juch"
+    }
+   ],
+   "breton": "Plo-elre (1329)",
+   "text": "Loth cite la forme Plo-elre (cartulaire de Quimper, 1329) pour Ploaré, près de Douarnenez.",
+   "interet": "faible",
+   "statut": "nouvelle",
+   "note": "Ploaré : paroisse mère de Douarnenez et du Juch."
+  },
+  {
+   "id": "loth-1890-i0006",
+   "page": "glossaire (Hamn ; Terenes)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "abbaye-landevennec"
+    }
+   ],
+   "breton": "Hamn ; Dant Enes / Terenes",
+   "text": "Dans le cartulaire, l'Aulne s'appelle Hamn ; une île de l'Aulne, Terenes, est donnée à saint Guénolé par Maeluc Dant Hir (« Longue Dent ») parce que le saint l'avait guéri d'un horrible mal de dent : d'où son nom Dant Enes, « l'île de la dent ».",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Le récit vient du cartulaire (notice XXX, p. 160-161 éd. La Borderie) ; l'explication « île de la dent » est celle du texte lui-même (« eo quod... »). À localiser (île de Térénez ?) avant usage : non vérifié."
+  }
+ ],
+ "photos": []
+}

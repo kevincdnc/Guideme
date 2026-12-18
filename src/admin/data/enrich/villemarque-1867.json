@@ -1,0 +1,257 @@
+{
+ "infos": [
+  {
+   "id": "villemarque-1867-i0001",
+   "page": "p. 287-292 (XL, La Fontenelle)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-tristan"
+    }
+   ],
+   "breton": "Dal eur guchen euz ma bleo-man, / Da stagan ouz dor Koadelan, / Ma laro re 'zei d'ann iliz : / Truez Doue war ar markiz !",
+   "text": "Dans le chant « Fontanella », La Fontenelle, prisonnier du roi, envoie son petit page à Coadélan et lui dit : « Tiens une poignée de mes cheveux, pour l'attacher à la porte de Coadélan, afin que ceux qui iront à l'église disent : Que Dieu ait pitié du marquis ! » C'est la plus ancienne trace écrite que nous ayons trouvée de la « mèche de cheveux » de la fiche : elle vient d'une chanson, pas d'un document.",
+   "interet": "fort",
+   "statut": "deja",
+   "flag": "doute",
+   "note": "Chant du Barzaz Breiz : La Villemarqué a retouché, recomposé ou parfois créé une partie des chants ; l'authenticité de chaque pièce est discutée (travaux de Luzel, Gourvil, Laurent). À présenter comme « chant publié par La Villemarqué », jamais comme document historique. La fiche connaît déjà la tradition (via infobretagne) : ce passage en donne l'origine chantée. Selon La Villemarqué, la version a été recueillie par le comte de Kergariou. Breton cité d'après l'OCR, corrigé pour les fautes évidentes (confiance bonne)."
+  },
+  {
+   "id": "villemarque-1867-i0002",
+   "page": "p. 292, Notes",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-tristan"
+    }
+   ],
+   "text": "Dans ses notes, La Villemarqué rappelle que le chanoine Moreau situe à l'île Tristan le lieu où La Fontenelle emmena l'héritière de Coadélan après l'avoir enlevée ; le chant, lui, la fait conduire dans un couvent de Saint-Malo. Il signale aussi un acte du 17 février 1603, conservé par la famille de Kergariou, passé au nom de Marie de Coadélan et du sieur de La Fontenelle, et ajoute que, dès 1603, elle n'était plus en vie.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Moreau est déjà cité par la fiche pour d'autres faits ; le détail « l'héritière emmenée à l'île Tristan » est à recouper dans Moreau lui-même (Histoire de ce qui s'est passé en Bretagne durant les guerres de la Ligue). L'acte de 1603 est rapporté par La Villemarqué, non vu par nous ; la fiche cite déjà un document de 1619 (Archives des Côtes-d'Armor) : ne pas mélanger."
+  },
+  {
+   "id": "villemarque-1867-i0003",
+   "page": "p. 291-292",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-tristan"
+    }
+   ],
+   "breton": "O welet al linad kreski / Enn toull ann nor... / — Setu maro mamm ar beorien !",
+   "text": "Fin du même chant : quiconque venait à Coadélan avait le cœur navré de voir le feu mort au foyer et les orties pousser sur le seuil ; les pauvres pleuraient en passant et disaient : « Voilà qu'elle est morte, la mère des pauvres ! »",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "doute",
+   "note": "Chant du Barzaz Breiz : La Villemarqué a retouché, recomposé ou parfois créé une partie des chants ; l'authenticité de chaque pièce est discutée (travaux de Luzel, Gourvil, Laurent). À présenter comme « chant publié par La Villemarqué », jamais comme document historique."
+  },
+  {
+   "id": "villemarque-1867-i0004",
+   "page": "p. 289",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-tristan"
+    }
+   ],
+   "breton": "Me rei eur banniel ar c'haeran / D'ann itron Varia Rozera",
+   "text": "Avant de partir pour Paris, La Fontenelle promet aux jeunes gens « la plus belle bannière du monde » pour Notre-Dame du Rosaire, s'ils n'oublient pas La Fontenelle et prennent soin de son petit enfant.",
+   "interet": "faible",
+   "statut": "nouvelle",
+   "flag": "doute",
+   "note": "Chant du Barzaz Breiz : La Villemarqué a retouché, recomposé ou parfois créé une partie des chants ; l'authenticité de chaque pièce est discutée (travaux de Luzel, Gourvil, Laurent). À présenter comme « chant publié par La Villemarqué », jamais comme document historique. Luzel (1874) a le même motif de la bannière, offerte aux gens de Prat : le motif est donc bien populaire."
+  },
+  {
+   "id": "villemarque-1867-i0005",
+   "page": "p. 43-44 (Submersion de la ville d'Is)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "abbaye-landevennec"
+    },
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    },
+    {
+     "kind": "fiche",
+     "id": "ile-tristan"
+    }
+   ],
+   "breton": "Goude levenez, kalonad ! / Neb a bik e kig ar pesked / Gand ar pesked a vo peget",
+   "text": "Le vers breton derrière la citation de la fiche « Après le plaisir, la douleur ! » est « Goude levenez, kalonad ! ». Le chant ajoute : « Qui mord dans la chair des poissons sera mordu par les poissons ; et qui avale sera avalé. »",
+   "interet": "moyen",
+   "statut": "deja",
+   "flag": "doute",
+   "note": "Chant du Barzaz Breiz : La Villemarqué a retouché, recomposé ou parfois créé une partie des chants ; l'authenticité de chaque pièce est discutée (travaux de Luzel, Gourvil, Laurent). À présenter comme « chant publié par La Villemarqué », jamais comme document historique. Utile pour donner le breton à côté de la citation déjà présente (abbaye-landevennec). La Villemarqué dit tenir le chant d'un chanteur de Trégunc."
+  },
+  {
+   "id": "villemarque-1867-i0006",
+   "page": "p. 266-271 (Geneviève de Rustéfan), Notes",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    },
+    {
+     "kind": "lieu",
+     "id": "Nizon, château de Rustéphan"
+    }
+   ],
+   "breton": "Ann otro Iann Flécher zo person, / Person eo breman e bourk Nizon",
+   "text": "Dans ses notes sur « Geneviève de Rustéfan », La Villemarqué écrit que les Flécher habitent toujours la paroisse de Nizon : ils se souviennent d'avoir eu un prêtre dans la famille, « ce qu'atteste d'ailleurs un calice sculpté sur le linteau de la porte de leur maison », mais ne connaissent rien de son histoire. Il ajoute que Jean Flécher ne figure pas sur la liste des recteurs de Nizon connue depuis 1500.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "doute",
+   "note": "Chant du Barzaz Breiz : La Villemarqué a retouché, recomposé ou parfois créé une partie des chants ; l'authenticité de chaque pièce est discutée (travaux de Luzel, Gourvil, Laurent). À présenter comme « chant publié par La Villemarqué », jamais comme document historique. La complainte elle-même est déjà dans la fiche pont-aven ; le détail neuf est le linteau au calice (trace possible sur place, mais maison non localisée : à vérifier)."
+  },
+  {
+   "id": "villemarque-1867-i0007",
+   "page": "p. 1-2 (Ar Rannou / Le Druide, Argument)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "La Villemarqué dit avoir entendu le chant des Séries (Ar Rannou), qui récite les nombres de un à douze, pour la première fois de la bouche d'un jeune paysan de Nizon : sa mère le lui avait appris « pour lui former la mémoire ».",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "doute",
+   "note": "Chant du Barzaz Breiz : La Villemarqué a retouché, recomposé ou parfois créé une partie des chants ; l'authenticité de chaque pièce est discutée (travaux de Luzel, Gourvil, Laurent). À présenter comme « chant publié par La Villemarqué », jamais comme document historique. Ar Rannou est le chant d'ouverture du Barzaz Breiz ; sa lecture « druidique » par La Villemarqué est rejetée aujourd'hui (c'est une randonnée chantée connue ailleurs en Europe)."
+  },
+  {
+   "id": "villemarque-1867-i0008",
+   "page": "vers p. 248-249 (Azénor la pâle, dernier couplet)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    },
+    {
+     "kind": "lieu",
+     "id": "Névez, manoir du Hénan"
+    }
+   ],
+   "text": "Le dernier couplet du chant d'Azénor dit que la ballade fut écrite « au manoir du Hénan, près de Pont-Aven, sur une table ronde, pour être à tout jamais chantée » : le barde du vieux seigneur l'aurait composée et une demoiselle l'aurait écrite.",
+   "interet": "faible",
+   "statut": "nouvelle",
+   "flag": "doute",
+   "note": "Chant du Barzaz Breiz : La Villemarqué a retouché, recomposé ou parfois créé une partie des chants ; l'authenticité de chaque pièce est discutée (travaux de Luzel, Gourvil, Laurent). À présenter comme « chant publié par La Villemarqué », jamais comme document historique. Le château du Hénan existe (Névez). Page approximative (OCR)."
+  },
+  {
+   "id": "villemarque-1867-i0009",
+   "page": "p. 519-520 (Appendice, Complainte de la dame de Nizon)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    },
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "En appendice, La Villemarqué publie la complainte que deux « filles de l'Arez » (des montagnes d'Arrée), venues quêter du chanvre en hiver, chantèrent à sa porte sur la mort de « la dame du Plessix-Nizon », sa mère : « Depuis la ville de Quimperlé jusqu'à Nizon, nous pleurions ; agenouillés au bord du chemin, pendant quatre lieues nous avons pleuré. » Dans sa préface, il raconte que sa mère avait commencé la collecte en soignant une chanteuse ambulante de Melgven, qui la remercia en lui chantant des chansons.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Témoignage de La Villemarqué sur sa propre famille, à attribuer. Le manoir du Plessix-Nizon est la maison de famille, sur l'actuelle commune de Pont-Aven. Breton de la complainte trop abîmé par l'OCR pour être cité."
+  },
+  {
+   "id": "villemarque-1867-i0010",
+   "page": "p. 141-142 (Le Retour d'Angleterre)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    },
+    {
+     "kind": "lieu",
+     "id": "Pouldergat"
+    },
+    {
+     "kind": "lieu",
+     "id": "Kerlaz"
+    }
+   ],
+   "breton": "Etre parrez Pouldergat ha parrez Ploare / Ez euz tud-jentil iaouank o sevel eunn arme",
+   "text": "Le chant « Le Retour d'Angleterre » commence ainsi : « Entre la paroisse de Pouldergat et la paroisse de Ploaré, il y a de jeunes gentilshommes qui lèvent une armée. » La mère de Silvestik, parti outre-mer, entend la nuit les filles de Kerlaz chanter la chanson de son fils ; elle aurait voulu le marier à Manna, « la plus jolie fille du pays », de Pouldergat. La Villemarqué y voit un écho de la conquête de l'Angleterre en 1066.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "doute",
+   "note": "Chant du Barzaz Breiz : La Villemarqué a retouché, recomposé ou parfois créé une partie des chants ; l'authenticité de chaque pièce est discutée (travaux de Luzel, Gourvil, Laurent). À présenter comme « chant publié par La Villemarqué », jamais comme document historique. Le rattachement à 1066 est une hypothèse de La Villemarqué, non retenue aujourd'hui. Ploaré fait partie de Douarnenez depuis 1945."
+  },
+  {
+   "id": "villemarque-1867-i0011",
+   "page": "p. 336-338 (Le Combat de Saint-Cast)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "camaret-tour-vauban"
+    }
+   ],
+   "breton": "E Kamared, enn amzer-hon, / E oa diskennet ar Zaozon ; / ... / Deuz pevar mil e oant eno, / Na distroaz hini d'he vro.",
+   "text": "Dans le chant sur la bataille de Saint-Cast (1758), les Bas-Bretons chantent en marchant au combat le souvenir de Camaret : « À Camaret, en ce temps-ci, les Anglais étaient descendus ; ils se pavanaient sur la mer, sous leurs voiles blanches gonflées ; ils sont tombés sur la grève, abattus par nos balles comme des ramiers ; de quatre mille qu'ils étaient, pas un n'est retourné dans son pays. »",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "doute",
+   "note": "Chant du Barzaz Breiz : La Villemarqué a retouché, recomposé ou parfois créé une partie des chants ; l'authenticité de chaque pièce est discutée (travaux de Luzel, Gourvil, Laurent). À présenter comme « chant publié par La Villemarqué », jamais comme document historique. Le chiffre « quatre mille, pas un de retour » est une exagération poétique : ne jamais le donner comme bilan de la bataille du 18 juin 1694. Ce chant est l'un des plus suspects du recueil."
+  },
+  {
+   "id": "villemarque-1867-i0012",
+   "page": "p. 250-255 (Les Jeunes Hommes de Plouyé)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "huelgoat"
+    },
+    {
+     "kind": "lieu",
+     "id": "Plouyé"
+    }
+   ],
+   "breton": "Malloz d'ann heol, malloz d'al loar, / ... Malloz d'ann douar, d'ann douar Plouie !",
+   "text": "La Villemarqué rattache ce chant à la révolte paysanne de 1490 (ou 1489), partie du pays de Carhaix et conduite, selon le chanoine Moreau, par trois frères domaniers « qu'on dit originaires de Plouyé », dont l'un s'appelait Jahan ; les insurgés entrèrent dans Quimper. Le chant s'ouvre sur : « Maudit soit le soleil, maudite la lune... maudite soit la terre de Plouyé, qui est la cause de querelles terribles. » Il dit l'avoir recueilli à Plouyé et aux environs.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "doute",
+   "note": "Chant du Barzaz Breiz : La Villemarqué a retouché, recomposé ou parfois créé une partie des chants ; l'authenticité de chaque pièce est discutée (travaux de Luzel, Gourvil, Laurent). À présenter comme « chant publié par La Villemarqué », jamais comme document historique. La révolte de 1490 est attestée par Moreau ; le lien avec ce chant est de La Villemarqué."
+  },
+  {
+   "id": "villemarque-1867-i0013",
+   "page": "p. 477-480 (Légende de saint Ronan)",
+   "dests": [
+    {
+     "kind": "lieu",
+     "id": "Locronan, forêt du Névet"
+    },
+    {
+     "kind": "fiche",
+     "id": "diable-du-juch"
+    }
+   ],
+   "breton": "Kent e traoniou Leon, ha goude / E Koat Nevet, e bro Kerne.",
+   "text": "La « Vie de saint Ronan » chantée fait vivre l'ermite d'abord dans une vallée du Léon, puis « au bois de Névet, au pays de Cornouaille ». La femme Keban l'accuse devant le roi Gradlon de s'être changé en loup et d'avoir étranglé sa fille ; Ronan, jeté au cachot à Quimper et livré à deux chiens, en sort indemne, et l'enfant, que Keban avait enfermé dans un coffre, est ressuscité.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "doute",
+   "note": "Chant du Barzaz Breiz : La Villemarqué a retouché, recomposé ou parfois créé une partie des chants ; l'authenticité de chaque pièce est discutée (travaux de Luzel, Gourvil, Laurent). À présenter comme « chant publié par La Villemarqué », jamais comme document historique. La Villemarqué reconnaît lui-même la parenté avec la légende latine des bréviaires. Lien avec la fiche diable-du-juch seulement par la forêt du Névet voisine : plutôt pour un futur lieu « Locronan »."
+  },
+  {
+   "id": "villemarque-1867-i0014",
+   "page": "p. 292-293 (L'Héritière de Keroulaz, Argument)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "La Villemarqué cite Dom Morice : sous la Ligue, lors de la prise de Quimperlé, le marquis de Mesle, gouverneur de la ville, « se sauva presque nu au milieu de la nuit, avec des femmes, passa la rivière » et alla se cacher dans son manoir de Châteaugal. La chanson qui suit a été chantée à La Villemarqué par une paysanne de Nizon.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Fait historique rapporté de seconde main (Dom Morice) : à recouper dans Morice, Preuves / Histoire de Bretagne, avant usage. Texte en français."
+  }
+ ],
+ "photos": []
+}

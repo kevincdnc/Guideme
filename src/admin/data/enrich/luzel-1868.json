@@ -1,0 +1,36 @@
+{
+ "infos": [
+  {
+   "id": "luzel-1868-i0001",
+   "page": "note de « Les moines » (vers p. 283)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-tristan"
+    }
+   ],
+   "text": "Luzel explique qu'un « refrain des Loups de mer » et « l'apostrophe de La Fontenelle à son épée », qui circulaient comme chants anciens, étaient en réalité l'œuvre d'un lettré de sa connaissance, qui les lui récitait en souriant : « Tu peux chercher, mais tu ne trouveras pas. » Il n'en a jamais trouvé un seul vers chez les chanteurs.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "doute",
+   "note": "Précieux pour la prudence : certains vers « anciens » sur La Fontenelle sont des pastiches du XIXe siècle. À utiliser en note de bas de fiche ou en vérité d'une légende, pas comme anecdote principale."
+  },
+  {
+   "id": "luzel-1868-i0002",
+   "page": "vers p. 526-529 (gwerz du jeune marquis)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "huelgoat"
+    }
+   ],
+   "breton": "A skriv ul lizer gant hi gwad / D'hi mamm-gaer, 'oa en Huelgoat",
+   "text": "Dans une gwerz du Trégor sur un jeune marquis jaloux, la marquise maltraitée « écrit une lettre avec son sang à sa belle-mère, qui était au Huelgoat », pour qu'elle vienne apaiser la colère de son fils.",
+   "interet": "faible",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Simple mention du Huelgoat dans un chant ; personnages non identifiés. Pages approximatives."
+  }
+ ],
+ "photos": []
+}

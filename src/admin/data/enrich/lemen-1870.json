@@ -1,0 +1,160 @@
+{
+ "infos": [
+  {
+   "id": "lemen-1870-i0001",
+   "page": "t. I, p. 414-415",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "huelgoat"
+    },
+    {
+     "kind": "lieu",
+     "id": "Saint-Herbot (Plonévez-du-Faou), cascade"
+    }
+   ],
+   "text": "Le Men raconte la légende de la cascade de Saint-Herbot : le seigneur païen du Rusquec, agacé d'entendre l'ermite Herbot prêcher, demande à un géant son ami de le faire taire. Le géant arrache les rochers qui couvraient la montagne et les jette dans la rivière Elez : l'eau, barrée, forme une cascade dont le bruit doit couvrir la voix du saint. Mais par miracle, on l'entendait partout, sauf du côté de l'ermitage. Le géant et le seigneur finirent de mort violente.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Tradition rapportée par René-François Le Men, archiviste du Finistère (1870). La cascade et la chapelle de Saint-Herbot existent (trace sur place). Saint-Herbot est à une dizaine de km du Huelgoat."
+  },
+  {
+   "id": "lemen-1870-i0002",
+   "page": "t. I, p. 415-416",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "huelgoat"
+    },
+    {
+     "kind": "lieu",
+     "id": "Saint-Herbot, allée couverte « Tombeau du Géant »"
+    }
+   ],
+   "breton": "Be-Keor (Bez-Kaor)",
+   "text": "À un kilomètre de la chapelle, une allée couverte ruinée s'appelle le « Tombeau du Géant », Be-Keor, que Le Men explique par Bez-Kaor (« tombe du géant »). On racontait que le géant y avait été enterré replié neuf fois sur lui-même, chaque pli mesurant neuf pieds, et qu'un jour, enjambant l'église de Saint-Herbot, il s'était piqué les jambes au clocher : « Tiens, la fougère est bien haute dans ce pays ! »",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "L'explication Bez-Kaor est une hypothèse de Le Men (le mot kawr, géant, n'existe plus en breton courant, dit-il). Monument à localiser précisément avant usage."
+  },
+  {
+   "id": "lemen-1870-i0003",
+   "page": "t. I, p. 418",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "« On voit à Pontaven, sur la rive gauche de la rivière, en face du quai, un rocher qui a la forme d'un énorme soulier. On l'appelle le soulier de Gargantua. » Avant la construction du quai, il y avait en face, sur la rive droite, un rocher creusé en forme d'auge, le « bain de pieds de Gargantua ».",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Témoignage de Le Men (1870). Trace possible sur place : vérifier si le rocher est encore identifiable et sous quel nom. Le bain de pieds a disparu avec le quai."
+  },
+  {
+   "id": "lemen-1870-i0004",
+   "page": "t. I, p. 417, note",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    },
+    {
+     "kind": "fiche",
+     "id": "ile-tristan"
+    }
+   ],
+   "breton": "Al Lenn",
+   "text": "« Il y a dans le voisinage de la baie de Douarnenez une tradition d'après laquelle Dahut, la fille impudique du roi Grallon, aurait été changée en sirène après la submersion de la ville d'Is, et que c'est elle qui soulève les tempêtes dans la baie que les riverains appellent le lac (Al Lenn). On entend alors sa voix qui domine le bruit du vent et des flots. »",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Al Lenn, « le lac » (ou « l'étang ») : nom donné à la baie par les riverains selon Le Men. Nom à recouper (OPLB, Grand Terrier) avant de l'afficher comme nom breton de la baie."
+  },
+  {
+   "id": "lemen-1870-i0005",
+   "page": "t. I, p. 424-425",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "mont-saint-michel-de-brasparts"
+    },
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    },
+    {
+     "kind": "lieu",
+     "id": "Névez, Raguénez"
+    }
+   ],
+   "text": "Les âmes « conjurées » par un prêtre étaient conduites de presbytère en presbytère jusqu'à celui de Brasparts ; le bedeau de Brasparts les menait alors au Roc'h Trévézel, d'où elles étaient précipitées dans les fondrières du Yeun Elez, au pied du mont Saint-Michel, au milieu d'ouragans qui faisaient trembler la montagne. En chemin, l'âme suppliait son conducteur avec la voix d'un être cher disparu : s'il tournait la tête, elle lui brisait le cou. Dans le canton de Pont-Aven, on menait les conjurés dans l'île ou presqu'île de Rag-Enez (Raguénez), en Névez.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "La fiche du mont a déjà le Yeun « porte des Enfers » et la meute des âmes conjurées ; le rôle du bedeau de Brasparts, le trajet par le Roc'h Trévézel et l'interdit de se retourner sont neufs. Raguénez (Névez) : lieu voisin de Pont-Aven."
+  },
+  {
+   "id": "lemen-1870-i0006",
+   "page": "t. I, p. 432-433",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "grottes-de-morgat"
+    },
+    {
+     "kind": "lieu",
+     "id": "Crozon"
+    }
+   ],
+   "text": "Le Men dit avoir été témoin de ceci : en 1853 ou 1854, pendant une épidémie de choléra dans la presqu'île de Crozon, un voyageur qui buvait à une fontaine fut pris pour « l'homme du choléra », qu'on croyait répandre le mal ; hommes et femmes le poursuivirent avec fourches et pierres en criant « Tuez-le ! ». Épuisé, il tomba sur la grève en vue du port de Morgat, et ne fut sauvé que par le poste de douane de Morgat.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Témoignage ancien d'un auteur publié (Le Men, 1870) : à attribuer (« D'après Le Men, qui dit en avoir été témoin... »). Le voyageur n'est pas nommé."
+  },
+  {
+   "id": "lemen-1870-i0007",
+   "page": "t. I, p. 433-434",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    },
+    {
+     "kind": "lieu",
+     "id": "Locunolé, Pont-an-Diaoul sur l'Ellé"
+    }
+   ],
+   "breton": "Pont-an-Diaoul",
+   "text": "Saint Guénolé, avant d'être abbé de Landévennec, aurait été recteur de Locunolé. Ne pouvant bâtir un pont sur l'Ellé vers Guilligomarc'h, il accepte l'offre du diable : le pont contre la première créature qui le passera. Le pont fini, le saint ouvre un sac d'où sort un chat, qui traverse en courant ; le diable s'en va en blasphémant. Ce pont, dans un des sites les plus sauvages du vallon de l'Ellé, s'appelle encore Pont-an-Diaoul, le Pont du Diable.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Légende répandue ailleurs (Le Men cite saint Cado). Le pont existe (trace sur place), à quelques km au nord de Quimperlé. Le « recteur de Locunolé » est une tradition, pas un fait."
+  },
+  {
+   "id": "lemen-1870-i0008",
+   "page": "t. I, p. 230, note",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    },
+    {
+     "kind": "lieu",
+     "id": "Pouldavid, église Saint-Jacques"
+    }
+   ],
+   "breton": "Sant Jakez an Turkez",
+   "text": "Le Men dit avoir découvert dans la petite église de Pouldavid, près de Douarnenez, une statue de « saint Jacques de Turquie » (sant Jakez an Turkez), placée en face d'un saint Jacques d'Allemagne ; il porte un bourdon, une robe de pèlerin à coquilles, et au-dessus de sa tête un fer à cheval fixé au bout d'une tige de métal.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "doute",
+   "note": "Le Men y voit un souvenir des Maures : hypothèse à ne pas reprendre. À vérifier : la statue est-elle toujours à Pouldavid ? (point à poser à la paroisse ou à l'Inventaire)."
+  }
+ ],
+ "photos": []
+}

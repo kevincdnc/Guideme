@@ -1,0 +1,106 @@
+{
+ "infos": [
+  {
+   "id": "legoffic-ame-bretonne-i0001",
+   "page": "2e série, ch. « Le Bien du pêcheur », p. 190-191 (note)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "En 1908, on embauche environ cinq cents pêcheurs de Concarneau, Trégunc et Fouesnant pour les mines du Nord (Courrières, Nœux). Au bout de trois mois, il en reste moins de cinquante ; beaucoup sont rentrés à pied, par petites étapes.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "legoffic-ame-bretonne-i0002",
+   "page": "2e série, « Le Bien du pêcheur », p. 189",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "À Douarnenez, on appelle les chalutiers à vapeur les « ravageurs de la mer » : ils sont les bêtes noires des pêcheurs, écrit Le Goffic.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "legoffic-ame-bretonne-i0003",
+   "page": "2e série, ch. « Le Bien du pêcheur »",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    },
+    {
+     "kind": "fiche",
+     "id": "camaret-tour-vauban"
+    }
+   ],
+   "text": "Vers 1908, les Abris du marin fondés par Jacques de Thézac se sont étendus : après Sein, le Guilvinec et le Passage-Lanriec, Concarneau et Camaret ont les leurs.",
+   "interet": "faible",
+   "statut": "deja",
+   "note": "Camaret : déjà dans la fiche (1903). Passage-Lanriec : face à Concarneau."
+  },
+  {
+   "id": "legoffic-ame-bretonne-i0004",
+   "page": "2e série, ch. « Nos derniers sanctuaires », vers p. 20",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "archipel-glenan"
+    }
+   ],
+   "text": "Le Goffic écrit que le narcisse des Glénan (« narcissus reflexus ») ne se rencontre qu'aux Glénan et à Groix.",
+   "interet": "faible",
+   "statut": "contredit",
+   "flag": "doute",
+   "note": "Contredit l'endémisme admis aujourd'hui ; probable confusion botanique de l'époque. À ne pas publier comme fait."
+  },
+  {
+   "id": "legoffic-ame-bretonne-i0005",
+   "page": "1re série, « Monographie d'une veillée », p. 249",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "huelgoat"
+    }
+   ],
+   "text": "La nuit de Noël, on dit qu'un chérubin protège les bêtes de l'étable ; le lendemain elles reçoivent double ration. Au Huelgoat, selon Le Goffic, on allait jusqu'à cuire pour elles une fournée de pain bis.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "tradition"
+  },
+  {
+   "id": "legoffic-ame-bretonne-i0006",
+   "page": "2e série, « Chez Taffy », p. 274-275",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "huelgoat"
+    }
+   ],
+   "text": "Selon Le Goffic, la croyance aux « Frappeurs », esprits qui annoncent le filon en frappant dans la roche, existait en Bretagne au temps des mines d'argent de Huelgoat et de Poullaouen, comme dans les mines de Cornouailles et du pays de Galles.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "tradition"
+  },
+  {
+   "id": "legoffic-ame-bretonne-i0007",
+   "page": "1re série, ch. « Les grands calvaires de Bretagne »",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "enclos-pleyben"
+    }
+   ],
+   "text": "Pour Le Goffic, on ne connaît avec certitude que deux auteurs de grands calvaires bretons, dont Yves Ozane, dont le nom est gravé sur la table de la Cène à Pleyben.",
+   "interet": "faible",
+   "statut": "deja",
+   "note": "La fiche donne « Julien Ozanne » ; Le Goffic et Geffroy écrivent « Yves Ozane » (lecture de « M IV OZANE »)."
+  }
+ ],
+ "photos": []
+}

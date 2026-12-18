@@ -110,6 +110,7 @@ function InfoRow({ info, ctx, showDoc }) {
         <span className="en-page">{showDoc && `${short(docOf(info.doc))} · `}{info.page ? (/^\d/.test(info.page) ? `p. ${info.page}` : info.page) : ''}</span>
       </div>
       <p><Rich text={info.text} /></p>
+      {info.breton && <small lang="br">Texte breton : <em>{info.breton}</em></small>}
       {info.note && <small><Rich text={info.note} /></small>}
       {(status || (fiche && link)) && (
         <div className="en-info-foot">

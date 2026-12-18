@@ -1,0 +1,87 @@
+{
+ "infos": [
+  {
+   "id": "coste-1861-i0001",
+   "page": "Appendice, p. 195-197",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Vers 1859, Victor Coste fait ses comptes pour le quartier de Concarneau : 300 bateaux de 4 hommes prennent chacun en moyenne 350 000 sardines, vendues 7 F le mille, soit 2 450 F. Il faut en retirer 30 barils de rogue (l'appât fait d'œufs de morue venus de Norvège), soit 1 650 F, et 200 F de frais : il reste 600 F pour quatre hommes et cinq mois de pêche. « C'est la misère ! » conclut-il dans son rapport à l'Empereur.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "L'OCR donne « 1829 » pour l'année du rapport ; le contexte (Second Empire) indique 1859. Prix du baril peu lisible (55 F ?) : le total de 1 650 F est, lui, net."
+  },
+  {
+   "id": "coste-1861-i0002",
+   "page": "Appendice, p. 197-200",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Pour libérer les pêcheurs de la rogue de Norvège, chère et importée, le docteur Balestrier, de Concarneau, invente un appât de capelan salé et broyé. Coste demande pour lui la Légion d'honneur ; Balestrier est fait chevalier, et la Marine ordonne à ses navires stationnaires de Terre-Neuve de rapporter du capelan salé.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Vérifier l'orthographe du nom (Balestrier) dans une seconde source avant publication."
+  },
+  {
+   "id": "coste-1861-i0003",
+   "page": "Appendice, p. 197",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Coste note que, dans les fabriques de conserves de Concarneau, les femmes reçoivent un salaire égal à celui des hommes, chose rare pour l'époque selon lui.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "coste-1861-i0004",
+   "page": "p. 175-176",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Avant le grand vivier-laboratoire, Coste observe les poissons dans les « étroits viviers du pilote Guillou », à Concarneau : c'est chez ce marin que naissent les premières expériences.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Le pilote Guillou est le collaborateur de Coste ; à recouper avec l'historique de la station de biologie marine."
+  },
+  {
+   "id": "coste-1861-i0005",
+   "page": "Rapport du 25 décembre 1860, p. 200-208",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Dans le laboratoire de Concarneau, Coste, le naturaliste Gerbe et le maître pilote Guillou suivent la ponte des homards et des langoustes : l'incubation dure six mois, un homard porte environ 20 000 œufs, une langouste environ 100 000. Coste propose d'interdire la pêche de mars à mai et de fixer une taille minimale de 22 cm. Il a vu à Concarneau des marchands exiger deux ou trois douzaines de petits homards pour un seul gros.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Ces mesures (période de fermeture, taille minimale) anticipent la réglementation moderne : à rapprocher de la fondation de la station en 1859, déjà dans la fiche."
+  },
+  {
+   "id": "coste-1861-i0006",
+   "page": "p. 283-285 (lettre du 29 mars 1861)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Le 29 mars 1861, Coste annonce qu'on construit à Concarneau, avec le pilote Guillou, un « vivier-laboratoire de quinze cents mètres de superficie ». Il y observe que les poissons gardés en « stabulation » engraissent, comme des bêtes à l'étable.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  }
+ ],
+ "photos": []
+}

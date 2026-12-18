@@ -1,0 +1,93 @@
+{
+ "infos": [
+  {
+   "id": "delioux-1837-i0001",
+   "page": "début de la thèse, note 1",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Camaret-sur-Mer",
+     "commune": "Camaret-sur-Mer"
+    }
+   ],
+   "text": "Selon le médecin de marine Delioux de Savignac, le choléra de l'été 1834 emporte à Camaret « plus d'un septième de la population ». Il en a été témoin.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "delioux-1837-i0002",
+   "page": "topographie de Camaret",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Camaret-sur-Mer",
+     "commune": "Camaret-sur-Mer"
+    },
+    {
+     "kind": "fiche",
+     "id": "camaret-tour-vauban"
+    }
+   ],
+   "text": "En 1834, le Bas-Camaret comprend le « nautique », le quartier du port fait de deux rues étroites, humides et sombres qui sentent la rogue (l'appât de sardine), et le bourg, plus propre. Un marais, au sud, donne des fièvres l'été. Le Haut-Camaret compte sept villages de paysans-pêcheurs.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "delioux-1837-i0003",
+   "page": "mœurs et alimentation",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Camaret-sur-Mer",
+     "commune": "Camaret-sur-Mer"
+    }
+   ],
+   "text": "La pêche à la sardine est presque la seule industrie. On vit de pommes de terre, de poisson salé et de lard ; le pain de froment ne se voit que dans les maisons aisées. Cette année-là, la récolte est mauvaise et l'on mange un pain d'orge germée, lourd et indigeste.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "delioux-1837-i0004",
+   "page": "mœurs",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Camaret-sur-Mer",
+     "commune": "Camaret-sur-Mer"
+    }
+   ],
+   "text": "D'après la thèse, ce sont les femmes qui salent le poisson et font les plus durs travaux des champs, pendant que les hommes sont en mer.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "delioux-1837-i0005",
+   "page": "causes de l'épidémie",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Camaret-sur-Mer",
+     "commune": "Camaret-sur-Mer"
+    }
+   ],
+   "text": "Camaret est un « port de relâche » où les navires attendent le vent. Les équipages échangent chaque jour du poisson contre du vin, et l'on boit à bord du vin mêlé d'alcool : le médecin y voit l'origine des premiers cas mortels.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "delioux-1837-i0006",
+   "page": "marche de l'épidémie",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Camaret-sur-Mer",
+     "commune": "Camaret-sur-Mer"
+    }
+   ],
+   "text": "La panique s'installe : on parle d'empoisonnement, on recourt à des remèdes absurdes. « La peur frappa des coups aussi meurtriers que le choléra lui-même », écrit Delioux de Savignac.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  }
+ ],
+ "photos": []
+}
