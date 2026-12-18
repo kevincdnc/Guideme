@@ -245,7 +245,7 @@ export default {
     },
     {
       icon: 'bus',
-      title: 'Sans voiture',
+      title: 'Transports en commun',
       text: "Autocar BreizhGo depuis la gare routière de Quimper, via Audierne, jusqu'à l'arrêt « La Pointe du Raz ». Selon nos informations, la ligne dessert la pointe le samedi, avec un transport à la demande les autres jours : vérifie les horaires avant de partir.",
       line: { net: 'BreizhGo', num: '953', color: '#e21272', url: 'https://www.breizhgo.bzh/itineraires-et-horaires/infos-trafic#app-trafic-info/departement_context=Finist%C3%A8re' },
     },

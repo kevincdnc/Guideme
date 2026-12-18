@@ -9,6 +9,7 @@ import { MiniMap } from './MiniMap.jsx';
 import { BASE } from './parts.jsx';
 import { withAi } from '../../lib/mediaInfo.js';
 import { RouteMenu } from './Route.jsx';
+import GoIcon from './GoIcon.jsx';
 
 // Épingle pleine (même jeu d'icônes que les types de spots) : commune et adresse de la carte d'identité
 function MarkerPin({ size = 18 }) {
@@ -23,16 +24,8 @@ function MarkerPin({ size = 18 }) {
 // level : 'oui' (adapté), 'partiel', 'non' (non adapté ou non visitable)
 const ACCESS_LABEL = { oui: 'Adapté aux personnes à mobilité réduite', partiel: 'Partiellement adapté', non: 'Non adapté aux personnes à mobilité réduite' };
 
-export function AccessIcon({ level }) {
-  return (
-    <svg className={`access-ico access-ico--${level}`} width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-      <circle cx="11" cy="4" r="1.8" fill="currentColor" stroke="none" />
-      <path d="M11 7.5v6h5l2.5 5.5" />
-      <path d="M11 10h4" />
-      <path d="M8.2 10.6a5.6 5.6 0 1 0 7.6 6.9" />
-      {level === 'non' && <path d="M3.5 3.5l17 17" strokeWidth="2.2" />}
-    </svg>
-  );
+export function AccessIcon({ level, size = 18 }) {
+  return <GoIcon name="access" size={size} slash={level === 'non'} className={`access-ico access-ico--${level}`} />;
 }
 
 function AccessRow({ access }) {
@@ -52,7 +45,7 @@ function Address({ place }) {
   if (!a) return null;
   return (
     <address className="place-address">
-      {a.sea ? <Icon name="wave" size={16} /> : <MarkerPin size={18} />}
+      {a.sea ? <GoIcon name="sea" size={18} /> : <MarkerPin size={18} />}
       <span><b>{a.line}</b>{a.commune && <>{a.cp} {a.commune}, Finistère</>}{!a.commune && <>Finistère</>}</span>
     </address>
   );
@@ -178,7 +171,7 @@ export function IdentityCard({ place, onMap, onGo }) {
       <Address place={place} />
       {/* « Y aller » descend à la section du même nom (adresse, accès, itinéraire) */}
       {onGo
-        ? <button className="go-btn" data-track="y-aller" onClick={onGo}><Icon name="route" size={18} /> Y aller</button>
+        ? <button className="go-btn" data-track="y-aller" onClick={onGo}><GoIcon name="navigate" size={18} /> Y aller</button>
         : <RouteMenu place={place} />}
     </div>
   );
@@ -186,28 +179,36 @@ export function IdentityCard({ place, onMap, onGo }) {
 
 // Tags de visite (couleur selon le cas) : accessibilité, puis ceux de la fiche (visit.tags : { label, tone: 'free' | 'paid' })
 const ACCESS_TONE = { oui: 'free', partiel: 'paid', non: 'neutral' };
+// pictogramme d'un tag d'après son libellé (entrée, parking)
+const tagIcon = (label) => (/parking/i.test(label) ? 'parking' : /entrée|gratuit|tarif|billet/i.test(label) ? 'ticket' : null);
 export function VisitTags({ place }) {
   const tags = place.visit?.tags || [];
   if (!place.access && !tags.length) return null;
   return (
     <ul className="visit-tags" aria-label="En bref">
       {place.access && <li className={`info-tag info-tag--${ACCESS_TONE[place.access.level]}`}><AccessIcon level={place.access.level} />{place.access.label}</li>}
-      {tags.map((t) => <li key={t.label} className={`info-tag info-tag--${t.tone || 'neutral'}`}>{t.label}</li>)}
+      {tags.map((t) => <li key={t.label} className={`info-tag info-tag--${t.tone || 'neutral'}`}>{tagIcon(t.label) && <GoIcon name={tagIcon(t.label)} size={14} />}{t.label}</li>)}
     </ul>
   );
 }
 
-// Section « Y aller » : adresse et tags à gauche, bouton d'itinéraire (Google Maps, Waze, Plans) à droite ;
-// sur mobile (pas de colonne de droite), la mini-carte vient en tête du bloc
-export function GoBlock({ place, onMap }) {
+// Section « Y aller » : une seule carte encadrée. En tête, l'adresse et ses tags à gauche, le bouton
+// d'itinéraire (Google Maps, Waze, Plans) à droite ; dessous, une ligne par info pratique (children).
+// Toutes les icônes sur une même colonne. Sur mobile, la mini-carte vient au-dessus de la carte.
+export function GoBlock({ place, onMap, children }) {
   return (
-    <div className="go-block">
+    <>
       <div className="go-map idc-map"><MiniMap place={place} overview onMap={onMap} /></div>
-      <div className="go-block-info">
-        <Address place={place} />
-        <VisitTags place={place} />
+      <div className="go-card">
+        <div className="go-block">
+          <div className="go-block-info">
+            <Address place={place} />
+            <VisitTags place={place} />
+          </div>
+          <RouteMenu place={place} label="Lancer l'itinéraire" />
+        </div>
+        {children}
       </div>
-      <RouteMenu place={place} label="Lancer l'itinéraire" />
-    </div>
+    </>
   );
 }

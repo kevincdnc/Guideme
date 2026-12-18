@@ -2,6 +2,7 @@
 import { useEffect, useId, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import Icon from '../Icon.jsx';
+import GoIcon from './GoIcon.jsx';
 
 // Logos des applis d'itinéraire (Google Maps et Plans : Wikimedia Commons ; Waze : Simple Icons),
 // tous ramenés à un carré de 22 px
@@ -59,7 +60,7 @@ export function RouteMenu({ place, label = 'Itinéraire' }) {
   }, [open]);
   return (
     <div className="go-wrap" ref={box}>
-      <button className={`go-btn ${open ? 'is-open' : ''}`} data-track="itineraire" onClick={() => setOpen((o) => !o)} aria-expanded={open} aria-haspopup="menu"><Icon name="route" size={18} /> {label}</button>
+      <button className={`go-btn ${open ? 'is-open' : ''}`} data-track="itineraire" onClick={() => setOpen((o) => !o)} aria-expanded={open} aria-haspopup="menu"><GoIcon name="navigate" size={18} /> {label}</button>
       {open && (
         <div className="go-pop" role="menu" aria-label="Choisir une application">
           {routeLinks(place).map((r) => (
