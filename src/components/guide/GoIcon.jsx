@@ -91,6 +91,7 @@ const GLYPHS = {
   // flèche de navigation : bouton « Lancer l'itinéraire »
   navigate: { body: <path fill="currentColor" stroke="currentColor" strokeWidth="1.4" strokeLinejoin="round" d="M19.8 4.2 4.6 10.4a.5.5 0 0 0 0 .9l6.2 1.9 1.9 6.2a.5.5 0 0 0 .9 0Z" /> },
   fire: { body: <path fill="currentColor" d="M12.4 2.2c.5 3.3 6.1 5.7 6.1 11.4a6.5 6.5 0 0 1-13 0c0-3 1.6-4.9 2.9-6.2.3 1.8 1.3 3 2.5 3.4-.6-3.5.2-6.4 1.5-8.6Z" /> },
+  quote: { body: <path fill="currentColor" d="M4 11.2C4 7.6 6 5.2 9.4 4.4l.7 1.9c-1.9.7-2.9 1.9-3.1 3.5h2.3a1.5 1.5 0 0 1 1.5 1.5v4.6a1.5 1.5 0 0 1-1.5 1.5H5.5A1.5 1.5 0 0 1 4 15.9Zm9.2 0c0-3.6 2-6 5.4-6.8l.7 1.9c-1.9.7-2.9 1.9-3.1 3.5h2.3a1.5 1.5 0 0 1 1.5 1.5v4.6a1.5 1.5 0 0 1-1.5 1.5h-3.8a1.5 1.5 0 0 1-1.5-1.5Z" /> },
   book: { body: <path fill="currentColor" d="M2.5 5.4c3.2-.9 6.4-.5 8.5 1.3v13.5c-2.1-1.5-5.3-1.9-8.5-1.1Zm19 0c-3.2-.9-6.4-.5-8.5 1.3v13.5c2.1-1.5 5.3-1.9 8.5-1.1Z" /> },
 };
 

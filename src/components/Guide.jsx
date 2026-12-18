@@ -489,7 +489,7 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
             )}
           </GoBlock>
           {/* 10. Sources */}
-          <Fold title="Sources & crédits" count={place.sources.length + 1} icon="book" className="sources">
+          <Fold title="Sources & crédits" count={place.sources.length + 1} icon="quote" className="sources">
             <p>Textes rédigés pour guideme.bzh d'après :</p>
             <ul>
               <li>Recherche personnelle, l'équipe GuideMe.bzh</li>

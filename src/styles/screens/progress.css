@@ -617,7 +617,7 @@
   margin: var(--sp-6) 0;
   padding-left: var(--sp-16);
   /* liste longue : liens en petit */
-  font-size: var(--fs-sm);
+  font-size: var(--fs-xs);
   line-height: var(--lh-normal);
 }
 
