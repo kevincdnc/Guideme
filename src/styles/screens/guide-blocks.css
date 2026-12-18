@@ -234,6 +234,11 @@
   .go-block .go-wrap {
     grid-area: 1 / 2;
     align-self: center;
+    width: auto;
+  }
+  /* bouton à la largeur de son texte, 24 px de chaque côté */
+  .go-block .go-btn {
+    padding: 0 var(--sp-24);
   }
   .go-block .visit-tags {
     grid-area: 2 / 1 / 3 / 3;
