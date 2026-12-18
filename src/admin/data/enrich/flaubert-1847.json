@@ -337,6 +337,33 @@
    "text": "Flaubert et Du Camp quittent Landévennec en barque et traversent la rade en vingt minutes.",
    "interet": "faible",
    "statut": "nouvelle"
+  },
+  {
+   "id": "flaubert-1847-i0025",
+   "page": "chap. Douarnenez",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Flaubert traverse Douarnenez en 1847 sous un ciel gris : maisons basses, rues vides, un « pays pauvre et triste ».",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Témoignage écrit ancien, à attribuer."
+  },
+  {
+   "id": "flaubert-1847-i0026",
+   "page": "chap. Douarnenez",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-tristan"
+    }
+   ],
+   "text": "Depuis le rivage, Flaubert voit l'île Tristan et son « grand mur blanc », habitée par un fermier ; il lui trouve un air morose qui convient à « ce vieux Fontenelle ».",
+   "interet": "moyen",
+   "statut": "nouvelle"
   }
  ],
  "photos": []

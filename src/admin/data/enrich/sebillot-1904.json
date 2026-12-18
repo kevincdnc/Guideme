@@ -90,6 +90,60 @@
    "text": "Les marins de l'Aulne appelaient « Moine de Landévennec » un bloc de granit en forme de religieux, au bord de l'eau, selon Sébillot.",
    "interet": "faible",
    "statut": "deja"
+  },
+  {
+   "id": "sebillot-1904-i0007",
+   "page": "t. I, p. 117",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Sébillot recueille à Douarnenez une formule pour « couper » l'arc-en-ciel : « L'arc-en-ciel sur son cheval porte un couteau dans sa bourse : coupe, coupe, ou je te couperai ».",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Formule donnée en breton avec traduction par Sébillot ; garder les deux."
+  },
+  {
+   "id": "sebillot-1904-i0008",
+   "page": "t. II, p. 42-49",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-tristan"
+    },
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Sébillot cite le menhir de l'ancien isthme de Tristan, découvert seulement aux grandes marées, et la tradition qui fait périr Dahut à « Toul-Dahut ou Toul-al-C'huez, le Pertuis de la Clef ». Il rappelle que Luzel tenait le chant d'Ys du Barzaz Breiz pour fabriqué.",
+   "interet": "moyen",
+   "statut": "deja",
+   "flag": "doute",
+   "note": "Utile pour signaler que le chant du Barzaz Breiz est contesté."
+  },
+  {
+   "id": "sebillot-1904-i0009",
+   "page": "t. II, p. 205-206",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Fontaine Saint-Pierre-le-Pauvre",
+     "commune": "Douarnenez (Tréboul)"
+    },
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "D'après Sébillot, les femmes de pêcheurs de Tréboul allaient prier à la fontaine de Saint-Pierre-le-Pauvre, où les garçons cherchaient à attraper un têtard. Le dicton disait : « Année de têtards, année de sardines ».",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Critère « sur place » : vérifier si la fontaine existe encore."
   }
  ],
  "photos": []

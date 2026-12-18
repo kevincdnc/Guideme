@@ -407,6 +407,46 @@
    "text": "Un jour de régates, en 1894, deux ménétriers assis sur des tonneaux, l'un au biniou, l'autre à la musette, font danser marins, sardinières et paysans en costumes de Pont-Aven et de Pont-l'Abbé, sur la petite place près de la fontaine où les pêcheurs remplissent leurs tonnelets.",
    "interet": "moyen",
    "statut": "nouvelle"
+  },
+  {
+   "id": "ardouin-1895-i0031",
+   "page": "p. 226-227",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Ardouin-Dumazet, en août 1894, trouve Douarnenez, 9 000 habitants et terminus de la voie normale, « une des plus insignifiantes villes », mais au bord d'une baie merveilleuse. Une ligne à voie étroite part vers Audierne.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "ardouin-1895-i0032",
+   "page": "p. 227-228",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-tristan"
+    }
+   ],
+   "text": "Pour Ardouin-Dumazet, l'île Tristan porte un fort déclassé et la tour blanche du phare ; son panorama est à ses yeux « le plus grandiose de toute la Bretagne ».",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Bonne citation pour l'accroche, à attribuer."
+  },
+  {
+   "id": "ardouin-1895-i0033",
+   "page": "p. 193-194",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Ardouin-Dumazet note que les pêcheurs de Douarnenez descendent jusqu'aux Sables-d'Olonne, et qu'en mer ils refusaient de répondre aux voyageurs venus de l'Île-Tudy.",
+   "interet": "faible",
+   "statut": "nouvelle"
   }
  ],
  "photos": []

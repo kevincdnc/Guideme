@@ -44,6 +44,7 @@ import b_hare_1895 from './hare-1895.json';
 import b_juncker_1835 from './juncker-1835.json';
 import b_saf_1878_1902 from './saf-1878-1902.json';
 import b_trollope_1840 from './trollope-1840.json';
+import b_saf_1891 from './saf-1891.json';
 
 export const DOCUMENTS = [
   {
@@ -1353,9 +1354,45 @@ export const DOCUMENTS = [
     "status": "Lu",
     "type": "Livre"
   },
+  {
+    "id": "saf-1891",
+    "type": "Livre",
+    "title": "Bulletin de la Société archéologique du Finistère, t. XVIII",
+    "author": "Société archéologique du Finistère ; articles de Jules Trévédy (1831-1908) et monographie de Guengat",
+    "publisher": "Imprimerie Ch. Cotonnec, Quimper, 1891 ; domaine public",
+    "year": "1891",
+    "url": "https://societe-archeologique.du-finistere.org/bulletin/annee_1891.html",
+    "scanned": "2026-12-18",
+    "status": "Lu",
+    "missing": "L'auteur de la monographie de Guengat n'a pas été identifié dans l'OCR. Bulletins SAF 1883-1923 survolés pour Le Juch (généalogies seulement).",
+    "summary": "Procès-verbaux des séances et article de Trévédy « Pêcheries et sécheries de Léon et de Cornouaille ».",
+    "novelty": "La pierre sculptée de la tête du roi Marc'h retrouvée à Plomarc'h en 1891 et donnée au musée ; Douarnenez formé de trois hameaux ; droits du baron de Névet sur Port-Rhu.",
+    "rating": {
+      "score": 5,
+      "verdict": "La meilleure trouvaille pour Plomarc'h et le port-musée.",
+      "criteria": [
+        [
+          "Faits neufs pour nos fiches",
+          "7 infos"
+        ],
+        [
+          "Publié sur le site",
+          "À intégrer"
+        ],
+        [
+          "Fiabilité",
+          "Bonne : sociétaires et archives seigneuriales"
+        ],
+        [
+          "Images utilisables",
+          "Non"
+        ]
+      ]
+    }
+  },
 ];
 
-export const DATA = { 'biet-2020': biet2020, 'ptp-2026': ptp2026, 'qda-2012': qda2012, 'dnz-2000': dnz2000, 'gou-2001': gou2001, 'hpb-2002': hpb2002, 'csz-2014': csz2014, 'mps-2003': mps2003, 'rds-1893': rds1893, 'cap-2005': cap2005, 'lcg-bsaf': lcgBsaf, 'cambry-1799': cambry1799, 'frem-1835': frem1835, 'flaubert-1847': flaubert1847, 'ardouin-1895': b_ardouin_1895, 'blackburn-1880': b_blackburn_1880, 'jephson-1859': b_jephson_1859, 'joanne-1881': b_joanne_1881, 'macquoid-1877': b_macquoid_1877, 'marteville-1843': b_marteville_1843, 'palliser-1869': b_palliser_1869, 'phares-1838': b_phares_1838, 'souvestre-1836': b_souvestre_1836, 'souvestre-1845': b_souvestre_1845, 'carmarthen-1694': b_carmarthen_1694, 'ducamp-1882': b_ducamp_1882, 'joanne-1908': b_joanne_1908, 'laborderie-1888': b_laborderie_1888, 'lebraz-1902': b_lebraz_1902, 'legrand-1636': b_legrand_1636, 'lemen-1876': b_lemen_1876, 'levot-1864': b_levot_1864, 'moreau-1857': b_moreau_1857, 'ogee-1778': b_ogee_1778, 'sebillot-1904': b_sebillot_1904, 'abgrall-1904': b_abgrall_1904, 'hare-1895': b_hare_1895, 'juncker-1835': b_juncker_1835, 'saf-1878-1902': b_saf_1878_1902, 'trollope-1840': b_trollope_1840 };
+export const DATA = { 'biet-2020': biet2020, 'ptp-2026': ptp2026, 'qda-2012': qda2012, 'dnz-2000': dnz2000, 'gou-2001': gou2001, 'hpb-2002': hpb2002, 'csz-2014': csz2014, 'mps-2003': mps2003, 'rds-1893': rds1893, 'cap-2005': cap2005, 'lcg-bsaf': lcgBsaf, 'cambry-1799': cambry1799, 'frem-1835': frem1835, 'flaubert-1847': flaubert1847, 'ardouin-1895': b_ardouin_1895, 'blackburn-1880': b_blackburn_1880, 'jephson-1859': b_jephson_1859, 'joanne-1881': b_joanne_1881, 'macquoid-1877': b_macquoid_1877, 'marteville-1843': b_marteville_1843, 'palliser-1869': b_palliser_1869, 'phares-1838': b_phares_1838, 'souvestre-1836': b_souvestre_1836, 'souvestre-1845': b_souvestre_1845, 'carmarthen-1694': b_carmarthen_1694, 'ducamp-1882': b_ducamp_1882, 'joanne-1908': b_joanne_1908, 'laborderie-1888': b_laborderie_1888, 'lebraz-1902': b_lebraz_1902, 'legrand-1636': b_legrand_1636, 'lemen-1876': b_lemen_1876, 'levot-1864': b_levot_1864, 'moreau-1857': b_moreau_1857, 'ogee-1778': b_ogee_1778, 'sebillot-1904': b_sebillot_1904, 'abgrall-1904': b_abgrall_1904, 'hare-1895': b_hare_1895, 'juncker-1835': b_juncker_1835, 'saf-1878-1902': b_saf_1878_1902, 'trollope-1840': b_trollope_1840, 'saf-1891': b_saf_1891 };
 
 // Pays traditionnel d'une commune sans fiche (pour ranger les lieux à créer). Absent : « Autres pays ».
 export const COMMUNE_PAYS = {

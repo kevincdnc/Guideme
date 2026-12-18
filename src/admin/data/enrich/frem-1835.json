@@ -1422,6 +1422,91 @@
    "text": "À Châteauneuf-du-Faou, Fréminville signale les restes du château et le portail du XIVe siècle de Notre-Dame-des-Portes.",
    "interet": "faible",
    "statut": "nouvelle"
+  },
+  {
+   "id": "frem-1835-i0098",
+   "page": "t. II, p. 60-61",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Église de Ploaré",
+     "commune": "Douarnenez"
+    },
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "D'après Fréminville (1835), le clocher de Ploaré se voit de très loin en mer. Des poissons sont sculptés sur le portail et les murs ; il y voit les dons des plus riches patrons de bateaux sardiniers du XVIe siècle.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Repris par Trévédy (SAF 1891) : bancs de sardines survolés d'un goéland, dons d'armateurs."
+  },
+  {
+   "id": "frem-1835-i0099",
+   "page": "t. II, p. 60-61",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-tristan"
+    }
+   ],
+   "text": "Fréminville passe à Tristan à marée basse et y voit un « monument celtique », un menhir d'une vingtaine de pieds que la mer recouvre à marée haute ; il en déduit que l'île tenait autrefois à la terre. Il ne trouve aucune trace des fortifications de La Fontenelle.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Repris par Marteville 1843 et Sébillot ; Joanne 1908 situe un menhir dans un enclos au bout du chemin du phare. Vérifier si c'est le même et s'il existe encore (point à trancher). OCR médiocre."
+  },
+  {
+   "id": "frem-1835-i0100",
+   "page": "t. II, p. 61-62",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-tristan"
+    }
+   ],
+   "text": "Fréminville traite La Fontenelle de « tigre » et regrette qu'un roman récent, « Gui Eder ou la Ligue en Bretagne », en ait fait un héros.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "frem-1835-i0101",
+   "page": "t. II, p. 69-70",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "allee-couverte-lesconil"
+    },
+    {
+     "kind": "lieu",
+     "name": "Menhirs entre Douarnenez et Poullan",
+     "commune": "Poullan-sur-Mer"
+    }
+   ],
+   "text": "Sur la route de Douarnenez à Poullan, Fréminville signale un grand menhir, puis deux autres très proches, de 6 et 15 pieds.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "À rapprocher des menhirs de Poullan cités en 1884 dans la fiche."
+  },
+  {
+   "id": "frem-1835-i0102",
+   "page": "t. II, p. 60",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    },
+    {
+     "kind": "lieu",
+     "name": "Voie romaine vers Ys",
+     "commune": "Douarnenez"
+    }
+   ],
+   "text": "Fréminville reprend l'idée d'une voie pavée allant de Carhaix au rivage de Douarnenez et menant à la ville d'Ys.",
+   "interet": "faible",
+   "statut": "deja",
+   "flag": "doute",
+   "note": "Voie d'Ahès : tradition savante, déjà évoquée dans la fiche plomarch."
   }
  ],
  "photos": []

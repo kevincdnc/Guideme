@@ -144,6 +144,72 @@
    "interet": "moyen",
    "statut": "nouvelle",
    "note": "Des traces sont pourtant signalées aujourd'hui à la pointe des Espagnols : à vérifier avant usage."
+  },
+  {
+   "id": "moreau-1857-i0011",
+   "page": "p. 79-81",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Guengat",
+     "commune": "Guengat"
+    }
+   ],
+   "text": "Moreau raconte qu'un jeune aventurier surnommé du Bouëttier, avec vingt-cinq ou trente « brigandeaux », s'empara de la maison de Guengat et y pilla tout le pays, jusqu'à ce qu'on l'assiège avec un petit canon ; beaucoup de paysans moururent dans ce siège. Peu après, le seigneur Jacques de Guengat, du parti du roi, y fut à son tour assiégé par ceux de Quimper et dut se rendre.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Pour un futur lieu Guengat ; le château est aujourd'hui en ruine (SAF 1891)."
+  },
+  {
+   "id": "moreau-1857-i0012",
+   "page": "p. 322 et note p. 359",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-tristan"
+    }
+   ],
+   "text": "Selon Moreau, La Fontenelle fit une course jusqu'à Mézarnou, en Léon, enleva la fille de la dame du lieu, une héritière « âgée seulement de huit à neuf ans », et la prit pour femme dans son île ; il n'en eut pas d'enfant. La note de l'éditeur précise qu'elle s'appelait Marie Le Chevoir, fille de Lancelot Le Chevoir de Coatelan, et que sa mère s'était remariée au sieur de Mézarnou.",
+   "interet": "fort",
+   "statut": "deja",
+   "note": "La fiche nomme déjà Marie Le Chevoir de Coadelan ; Moreau ajoute l'enlèvement à Mézarnou et l'âge de l'enfant. Pas de contradiction : Mézarnou est la maison du beau-père."
+  },
+  {
+   "id": "moreau-1857-i0013",
+   "page": "p. 360-361",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-tristan"
+    },
+    {
+     "kind": "lieu",
+     "name": "Tréboul",
+     "commune": "Douarnenez"
+    }
+   ],
+   "text": "Pendant le siège de l'île en 1597, raconte Moreau, les assiégés firent une nuit, à marée haute, une sortie de 150 à 200 hommes contre le quartier du capitaine Magence, côté Tréboul. Magence y fut tué ; Quimper, qu'il avait défendue contre La Fontenelle, lui fit des obsèques solennelles.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "moreau-1857-i0014",
+   "page": "p. 303-305",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Plogastel-Saint-Germain",
+     "commune": "Plogastel-Saint-Germain"
+    },
+    {
+     "kind": "fiche",
+     "id": "ile-tristan"
+    }
+   ],
+   "text": "Moreau, témoin de l'époque, raconte que les paysans soulevés contre La Fontenelle se rassemblèrent à Saint-Germain-Plougastel ; attirés dans une lande par une feinte, ils furent chargés par trois ou quatre cents cavaliers et « il fut tué plus de mille cinq cents paysans ». Le sieur du Granec, l'un de leurs chefs, fut mené prisonnier à Douarnenez.",
+   "interet": "fort",
+   "statut": "contredit",
+   "note": "Ogée (1778) place ce massacre « aux environs du Juch » : Moreau est la source contemporaine, sa version prime. À ne pas mettre dans la fiche du Juch."
   }
  ],
  "photos": []

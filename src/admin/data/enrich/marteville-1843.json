@@ -670,6 +670,166 @@
    "text": "Marteville écrit que Juncker sauva la mine de Poullaouen ; le minerai donne en moyenne 64 % de plomb à Poullaouen et 59 % à Huelgoat, d'après le mémoire de Beaunier et Gallois (Annales des mines, an XI).",
    "interet": "moyen",
    "statut": "nouvelle"
+  },
+  {
+   "id": "marteville-1843-i0046",
+   "page": "t. I, art. Douarnenez",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Marteville et Varin corrigent l'amiral Thévenard : le nom serait Douar-enez, « la terre de l'île », et non Douar-menez. Ils rapportent aussi l'avis de M. de Blois, pour qui Douarnenez doit son essor à la ruine de Penmarc'h.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "La fiche discute déjà l'étymologie (OPLB) ; l'idée de l'essor après Penmarc'h est reprise par Trévédy (SAF 1891)."
+  },
+  {
+   "id": "marteville-1843-i0047",
+   "page": "t. I, art. Douarnenez",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Vers 1843, d'après Marteville, environ 400 bateaux de cinq hommes pêchent la sardine ; le pêcheur touche le dixième de la prise, et un bateau peut prendre 60 000 sardines par jour. La rogue de Norvège est la meilleure ; celle de maquereau, faite sur place, est moins prisée.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "marteville-1843-i0048",
+   "page": "t. I, art. Douarnenez",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Marteville décrit la sardine pressée : l'huile de pressage sert à préparer les cuirs, le baril se vend 41 à 50 francs, et le sel est exempt de taxe. De mai 1826 à novembre 1827, Nantes reçoit 30 106 000 sardines de Douarnenez, sur 702 bateaux.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "marteville-1843-i0049",
+   "page": "t. I, art. Douarnenez",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Après la saison de la sardine, ajoute Marteville, on fait sécher le merlu, exporté vers la Belgique. Les foires se tiennent le 25 mars et le 24 décembre.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "marteville-1843-i0050",
+   "page": "t. I, art. Douarnenez",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-tristan"
+    }
+   ],
+   "text": "Marteville reprend Fréminville : sur Tristan se dresse un menhir d'une vingtaine de pieds, entièrement découvert seulement aux grandes marées.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Recoupe Fréminville 1835 et Sébillot."
+  },
+  {
+   "id": "marteville-1843-i0051",
+   "page": "t. II, art. Ploaré, p. 300 env.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Église de Ploaré",
+     "commune": "Douarnenez"
+    }
+   ],
+   "text": "Selon Marteville, l'église de Ploaré, du début du XVe siècle, porte des poissons et de petits navires sculptés qui rappellent ses fondateurs. Le clocher mesurerait environ 55 mètres sur un sol à 72 mètres, soit un sommet à quelque 122 mètres au-dessus de la baie.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Hauteur lue « S5 » dans l'OCR, probablement 55 m (Joanne 1908 donne aussi 55 m). Datation début XVe à confronter à Trévédy (XVIe)."
+  },
+  {
+   "id": "marteville-1843-i0052",
+   "page": "t. II, art. Ploaré",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Ploaré",
+     "commune": "Douarnenez"
+    }
+   ],
+   "text": "Marteville écrit que « Laennec a dû naître à Ploaré ».",
+   "interet": "faible",
+   "statut": "contredit",
+   "flag": "doute",
+   "note": "Erreur : Laennec est né à Quimper en 1781 et mort à Ploaré (Kerlouarnec) en 1826."
+  },
+  {
+   "id": "marteville-1843-i0053",
+   "page": "t. II, art. Pouldergat",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Manoir de Kerguélenen",
+     "commune": "Pouldergat"
+    }
+   ],
+   "text": "Marteville signale à Pouldergat le manoir de Kerguélenen, où naquit en 1740 Du Couëdic, le commandant de La Surveillante qui combattit la frégate anglaise Québec le 6 octobre 1779 ; il mourut à Brest le 7 janvier 1780. Il mentionne aussi la voie romaine dite Hent-Ahès vers Pouldavid.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "marteville-1843-i0054",
+   "page": "t. II, art. Poullan",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Tréboul",
+     "commune": "Douarnenez"
+    },
+    {
+     "kind": "fiche",
+     "id": "allee-couverte-lesconil"
+    }
+   ],
+   "text": "Selon Marteville, Tréboul fait un cabotage de 700 à 800 tonneaux par an : il expédie pierre de taille et poisson, reçoit sel et bois de chauffage. Il signale un menhir de 5,50 mètres entre Tréboul et Poullan.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Le menhir de 5,50 m est peut-être celui de Lestrouan (5,40 m en 1884, déjà dans la fiche)."
+  },
+  {
+   "id": "marteville-1843-i0055",
+   "page": "t. II, art. Poullan",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Kervénargan",
+     "commune": "Poullan-sur-Mer"
+    }
+   ],
+   "text": "D'après Marteville, le vieux château de Kervénargan, en Poullan, abrita en 1793 des conventionnels proscrits ; Barbaroux aurait écrit des vers sur une cheminée, qu'on montrait encore aux visiteurs trente ou quarante ans plus tôt et qui ont disparu.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Recoupe Cambry (« terre de K… ») et Macquoid 1877."
+  },
+  {
+   "id": "marteville-1843-i0056",
+   "page": "t. I, art. Guengat",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Guengat",
+     "commune": "Guengat"
+    }
+   ],
+   "text": "Marteville rapporte un droit seigneurial de Guengat : à la messe de minuit, le prêtre offrait au seigneur, avant la préface, du pain et du vin sur un plat.",
+   "interet": "moyen",
+   "statut": "nouvelle"
   }
  ],
  "photos": []

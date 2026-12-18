@@ -477,6 +477,117 @@
    "text": "Rosporden paraît à Macquoid une ville pittoresque, avec son église du XIVe siècle qui semble bâtie au milieu de l'étang que traverse l'Aven ; le viaduc du chemin de fer franchit l'étang. On lui dit que les femmes de Bannalec sont réputées pour leur beauté.",
    "interet": "faible",
    "statut": "nouvelle"
+  },
+  {
+   "id": "macquoid-1877-i0033",
+   "page": "p. 305-307",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Katharine Macquoid, en 1877, dit sa surprise heureuse en découvrant la baie, mais trouve la ville mal tenue et ses odeurs déplaisantes. D'après elle, on prend chaque jour plus de quatre millions de sardines, de juin à décembre, et l'on se baigne sur une plage à environ deux milles de la ville.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Chiffre journalier donné par une voyageuse : à attribuer."
+  },
+  {
+   "id": "macquoid-1877-i0034",
+   "page": "p. 308",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-tristan"
+    }
+   ],
+   "text": "Macquoid signale le phare de l'île Tristan et la vue magnifique qu'on a depuis l'île. Elle rapporte la tradition qui tire le nom de l'île de Tristan, le chevalier de la Table ronde.",
+   "interet": "moyen",
+   "statut": "deja",
+   "flag": "tradition"
+  },
+  {
+   "id": "macquoid-1877-i0035",
+   "page": "p. 308-309",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    }
+   ],
+   "text": "Selon la tradition recueillie par Macquoid, on montrait à Plomarc'h les fondations du palais du roi Marc'h ; elle raconte l'histoire du barbier qui découvre que « Marc'h, le roi de Plomarc'h, a des oreilles de cheval ».",
+   "interet": "moyen",
+   "statut": "deja",
+   "flag": "tradition",
+   "note": "Confirme qu'en 1877 la légende est attachée aux ruines de Plomarc'h."
+  },
+  {
+   "id": "macquoid-1877-i0036",
+   "page": "p. 310",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Église de Ploaré",
+     "commune": "Douarnenez"
+    },
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Macquoid décrit le portail ouest de Ploaré, sculpté de navires et de poissons, avec le mesgoul, le cormoran, fondant sur les sardines. Elle note que la flèche de Ploaré se voit à des milles à la ronde.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Recoupe Fréminville et Trévédy (SAF 1891). Oiseau : cormoran pour Macquoid, goéland pour Trévédy."
+  },
+  {
+   "id": "macquoid-1877-i0037",
+   "page": "p. 311",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Kervénargan",
+     "commune": "Poullan-sur-Mer"
+    }
+   ],
+   "text": "D'après Macquoid, le manoir de Kervénargan, près de Poullan, abrita en 1793 Barbaroux, Pétion et d'autres Girondins proscrits.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Recoupe Marteville. Pétion est ajouté par Macquoid seule : prudence."
+  },
+  {
+   "id": "macquoid-1877-i0038",
+   "page": "p. 311-312",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    },
+    {
+     "kind": "lieu",
+     "name": "Pouldavid",
+     "commune": "Douarnenez"
+    }
+   ],
+   "text": "Macquoid rapporte que Pouldavid s'appelait autrefois Poul Dahut, et qu'on montre sur un rocher, le Garrec, la marque du fer du cheval de Gradlon.",
+   "interet": "moyen",
+   "statut": "deja",
+   "flag": "tradition",
+   "note": "La fiche a déjà le « trou de Pouldavid » ; le rocher Garrec vient de Cambry."
+  },
+  {
+   "id": "macquoid-1877-i0039",
+   "page": "p. 312",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Kerlaz",
+     "commune": "Kerlaz"
+    }
+   ],
+   "text": "Macquoid juge l'église de Kerlaz « plutôt curieuse ».",
+   "interet": "faible",
+   "statut": "nouvelle"
   }
  ],
  "photos": []

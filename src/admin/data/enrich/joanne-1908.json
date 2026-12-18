@@ -222,6 +222,146 @@
    "interet": "moyen",
    "statut": "nouvelle",
    "flag": "tradition"
+  },
+  {
+   "id": "joanne-1908-i0016",
+   "page": "p. 417",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Le guide Joanne de 1908 présente Douarnenez, 12 865 habitants, comme le « premier de nos ports sardiniers » : 800 bateaux, 4 000 pêcheurs, plus de cent millions de poissons les bonnes années. Au printemps, plus de 200 bateaux et 2 000 à 3 000 hommes partent pêcher le maquereau jusqu'en Écosse.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "La campagne d'Écosse est nouvelle pour la fiche."
+  },
+  {
+   "id": "joanne-1908-i0017",
+   "page": "p. 418",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    },
+    {
+     "kind": "lieu",
+     "name": "Tréboul",
+     "commune": "Douarnenez"
+    }
+   ],
+   "text": "Joanne signale le viaduc de 200 mètres de long et 24 de haut, et la bénédiction de la mer à Tréboul en août. Il évoque aussi l'alcoolisme et la misère.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "joanne-1908-i0018",
+   "page": "p. 418-419",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-tristan"
+    }
+   ],
+   "text": "En 1908, selon Joanne, on passe à Tristan pour 5 centimes ; l'île a une sardinerie, un bois de pins et, au bout du chemin du phare, un menhir dans un enclos.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Menhir de Tristan : 3e mention (Fréminville, Marteville). Existe-t-il encore ? Point à trancher."
+  },
+  {
+   "id": "joanne-1908-i0019",
+   "page": "p. 419",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Chapelle Saint-Michel",
+     "commune": "Douarnenez"
+    },
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Joanne décrit la chapelle Saint-Michel de 1664, aux peintures de 1675, et un tableau qu'il attribue à Le Brun, montrant l'apparition de la Vierge à Michel Le Nobletz.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "doute",
+   "note": "Attribution à Le Brun donnée par le guide, à vérifier."
+  },
+  {
+   "id": "joanne-1908-i0020",
+   "page": "p. 419",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Chapelle Sainte-Hélène",
+     "commune": "Douarnenez"
+    }
+   ],
+   "text": "Joanne signale à Sainte-Hélène des vitraux de la Passion du XVIe siècle et une chaire sculptée de l'Invention de la Croix.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "joanne-1908-i0021",
+   "page": "p. 420",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    }
+   ],
+   "text": "Joanne mentionne à Plomarc'h les restes de la voie d'Ahès et le « palais » du roi Marc'h, avec le conte des oreilles.",
+   "interet": "faible",
+   "statut": "deja",
+   "flag": "tradition"
+  },
+  {
+   "id": "joanne-1908-i0022",
+   "page": "p. 420",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Église de Ploaré",
+     "commune": "Douarnenez"
+    },
+    {
+     "kind": "lieu",
+     "name": "Kerlaz",
+     "commune": "Kerlaz"
+    }
+   ],
+   "text": "Joanne donne au clocher de Ploaré 55 mètres, avec de curieux mascarons, un autel du XVIIe siècle et une statue de la Trinité. À Kerlaz, il relève une façade de 1630, une porte gothique de 1558 et une croix de 1645.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "joanne-1908-i0023",
+   "page": "p. 421",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "diable-du-juch"
+    }
+   ],
+   "text": "Pour Joanne, le pardon du Juch, le 15 août, est pittoresque.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "joanne-1908-i0024",
+   "page": "p. 421",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Guengat",
+     "commune": "Guengat"
+    }
+   ],
+   "text": "À Guengat, Joanne signale la croix processionnelle donnée par Alain de Guengat, capitaine de Brest et maître d'hôtel de François Ier (1527), la dalle funéraire d'Hervé de Saint-Alouarn et les ruines du château.",
+   "interet": "moyen",
+   "statut": "nouvelle"
   }
  ],
  "photos": []

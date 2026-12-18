@@ -3109,6 +3109,421 @@
    "text": "Cambry signale des carrières d'ardoise à Pleyben et à Lothey.",
    "interet": "faible",
    "statut": "nouvelle"
+  },
+  {
+   "id": "cambry-1799-i0215",
+   "page": "t. II, p. 269-270 env.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "D'après Cambry, qui passe à Douarnenez en 1794, la ville tient sur moins d'une demi-lieue de tour et compte moins de 1 400 habitants, dont au moins 300 hommes partis à la guerre. Il la trouve mal tenue : on jette sur les quais les sardines gâtées et la saumure corrompue, qui répandent « des odeurs plus infectes » même en hiver.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Témoignage écrit ancien (1794, publié en 1799), à attribuer. Chiffre de population à comparer avec Ogée (2 900 habitants en 1778 pour Ploaré et ses trèves) : les deux ne comptent pas le même territoire."
+  },
+  {
+   "id": "cambry-1799-i0216",
+   "page": "t. II, p. 270 env.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    },
+    {
+     "kind": "lieu",
+     "name": "Rosmeur",
+     "commune": "Douarnenez"
+    }
+   ],
+   "text": "Cambry rapporte le projet de l'ingénieur Détaille : une jetée de 60 toises, environ 120 mètres, lancée de la pointe du Rosmeur vers un rocher pour abriter le port. Il note aussi que les chaussées du « grand et du petit port » sont en mauvais état.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "À rapprocher de la frise : la fiche date de 1790 le début du vieux môle du Rosmeur."
+  },
+  {
+   "id": "cambry-1799-i0217",
+   "page": "t. II, p. 271-273 env.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    },
+    {
+     "kind": "lieu",
+     "name": "Baie de Douarnenez",
+     "commune": "Douarnenez"
+    }
+   ],
+   "text": "Selon Cambry, la baie mesure six lieues et demie de l'entrée aux sables de Ris, avec 27 à 30 brasses de fond, et son ouverture fait deux lieues et demie entre le cap de la Chèvre et Luguené. Il compte environ 1 200 hameaux sur ses pentes, et à Morgat une vingtaine de maisons pour une centaine de magasins à sardines.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "cambry-1799-i0218",
+   "page": "t. II, p. 273 env.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "D'après Cambry, les bonnes années, jusqu'à 400 bateaux pêchent dans la baie et l'on prépare jusqu'à 35 000 barils de sardines de 150 livres, plus 15 600 barriques d'huile. Les sardines partent pour Nantes, Bordeaux, La Rochelle, Oléron et Rochefort ; les navires reviennent chargés de vin.",
+   "interet": "fort",
+   "statut": "deja",
+   "note": "La fiche cite déjà 400 chaloupes à la fin du XVIIIe siècle ; les chiffres de barils et d'huile et les ports de destination sont nouveaux."
+  },
+  {
+   "id": "cambry-1799-i0219",
+   "page": "t. II, p. 273-274 env.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Cambry précise d'où vient l'appât : la rogue, des œufs de morue, arrive de Norvège avec le goudron et les planches de sapin ; la résine et le liège viennent de Bayonne. Il note que la drague est interdite dans la baie, car elle détruirait une « mousse grasse » dont la sardine est friande.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "La rogue de Norvège est déjà dans la fiche ; l'interdiction de la drague et le liège de Bayonne sont nouveaux."
+  },
+  {
+   "id": "cambry-1799-i0220",
+   "page": "t. II, p. 274 env.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Selon Cambry, « jamais année ne fut aussi féconde en sardine que l'an II » (1793-1794). Le poisson frais part à cheval vers Quimper, Pont-Croix et Locronan.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "cambry-1799-i0221",
+   "page": "t. II, p. 275 env.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    },
+    {
+     "kind": "lieu",
+     "name": "Baie de Douarnenez",
+     "commune": "Douarnenez"
+    }
+   ],
+   "text": "Cambry décrit l'oiseau qui suit les bancs de sardines et que les pêcheurs appellent loudat ou mouscoul ; il croit y reconnaître l'albatros. Sur le portail de Ploaré, Macquoid verra plus tard ce même oiseau, le mesgoul, sculpté fondant sur les sardines.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "doute",
+   "note": "L'identification à l'albatros est de Cambry et sans doute fausse (plutôt fou de Bassan ou cormoran). Lien avec le fou de Bassan de Sainte-Hélène déjà dans la fiche."
+  },
+  {
+   "id": "cambry-1799-i0222",
+   "page": "t. II, p. 276 env.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "D'après Cambry, les ouragans jettent parfois vingt bateaux à la côte d'un coup, et les marins appellent le cap de la Chèvre « la mort du marin ». La mer monte de 17 pieds. Les enfants embarquent dès 9 ou 10 ans, et l'on ne pêche qu'« entre deux soleils », d'avril à septembre.",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "cambry-1799-i0223",
+   "page": "t. II, p. 276-277 env.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Îlots de la baie (Liva, Coulinec, Lauver)",
+     "commune": "Douarnenez"
+    }
+   ],
+   "text": "Cambry passe en revue les îlots de la baie : à Liva, on ramasse les œufs d'oiseaux en juin ; à Coulinec, on vient couper l'herbe en avril et mai ; le sceau de Salomon y pousse. Deux forts, à la Chèvre et à Luguené, gardent l'entrée de la baie.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "cambry-1799-i0224",
+   "page": "t. II, p. 277-278 env.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-tristan"
+    }
+   ],
+   "text": "En 1794, Cambry trouve sur l'île Tristan une batterie de deux canons de 12, gardée l'hiver par deux hommes, une maison et des magasins à sardines. On y va à pied sec à marée basse ; l'île fait environ un quart de lieue de tour, on y cultive grains et légumes, et un jardin clos de murs abrite arbres fruitiers et noyers.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "La fiche cite 4 canons de 24 dans l'atlas de 1818-1848 : en 1794, Cambry n'en compte que deux de 12. Les deux chiffres peuvent coexister (états successifs)."
+  },
+  {
+   "id": "cambry-1799-i0225",
+   "page": "t. II, p. 278 env.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-tristan"
+    },
+    {
+     "kind": "lieu",
+     "name": "Ploaré",
+     "commune": "Douarnenez"
+    }
+   ],
+   "text": "Du haut de l'île Tristan, Cambry décrit la vue sur Tréboul, Pouldavid et « le joli clocher de Plouaré ». Il ajoute qu'on y voit quelques sapins et peupliers, des vaches et des chevaux.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "cambry-1799-i0226",
+   "page": "t. II, p. 278 env.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-tristan"
+    }
+   ],
+   "text": "Cambry écrit qu'Henri IV fit démolir les forts de l'île en 1599, après la reddition de La Fontenelle.",
+   "interet": "moyen",
+   "statut": "contredit",
+   "note": "La fiche date le rasement des fortifications de 1600. L'OCR donne « 159ç », lu 1599 : écart d'un an, à vérifier dans une source d'archives avant de trancher."
+  },
+  {
+   "id": "cambry-1799-i0227",
+   "page": "t. II, p. 278-283 env.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Rocher du Flimiou (Fluminio)",
+     "commune": "Douarnenez"
+    },
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "D'après Cambry, le rocher de Fluminio, plus près de Douarnenez, aurait été habité par un ermite : on voyait encore la porte et deux pignons de sa cellule. Un cantique breton imprimé, signé L. Derrien, raconte qu'un jeune gentilhomme, jeté d'un rocher par un oncle cupide « entre Ris et Tresmalaouen », échoue sur Fluminio, y prie cinq ans, puis est ramené par un vieillard mystérieux qui réclame la moitié de son enfant ; la Vierge et saint Corentin le sauvent.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Légende rapportée d'après un cantique ; les restes de cellule sont un témoignage de 1794. Pas de fiche Flimiou : à verser en anecdote de la fiche douarnenez ou en lieu."
+  },
+  {
+   "id": "cambry-1799-i0228",
+   "page": "t. II, p. 285-287 env.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    },
+    {
+     "kind": "lieu",
+     "name": "Ville d'Ys",
+     "commune": "Douarnenez"
+    }
+   ],
+   "text": "Cambry raconte la légende d'Ys : Gralon, sa fille Dahut, saint Guénolé qui lui crie de secouer « le diable qui te suit en croupe ». Dahut se serait noyée près de « Poul-Dahut ». Sur la grève près de Ris, le rocher appelé Garrec porterait l'empreinte du fer du cheval de Gralon.",
+   "interet": "fort",
+   "statut": "deja",
+   "flag": "tradition",
+   "note": "La légende d'Ys est dans la fiche ; le rocher Garrec et l'empreinte du sabot sont nouveaux (repris par Macquoid en 1877). Les commentaires celtomanes de Cambry sont à écarter ou à signaler comme doute."
+  },
+  {
+   "id": "cambry-1799-i0229",
+   "page": "t. II, p. 287-288",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    }
+   ],
+   "text": "Cambry rapporte l'histoire du roi de Portzmarch aux oreilles de cheval : comme le roi Midas, il cache ses oreilles, mais trois roseaux, coupés pour en faire des hautbois, chantent son secret. C'est la plus ancienne version écrite de ce conte localisée à Plomarc'h que nous ayons lue.",
+   "interet": "fort",
+   "statut": "deja",
+   "flag": "tradition",
+   "note": "La fiche cite la légende du roi Marc'h ; la version de Cambry (1799) avec les trois roseaux-hautbois et le nom Portzmarch est nouvelle et soutient la lecture Porzmarch de l'OPLB."
+  },
+  {
+   "id": "cambry-1799-i0230",
+   "page": "t. II, p. 288 env.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    },
+    {
+     "kind": "fiche",
+     "id": "ile-tristan"
+    },
+    {
+     "kind": "lieu",
+     "name": "Pointe de la Chèvre",
+     "commune": "Crozon"
+    }
+   ],
+   "text": "Cambry dresse la liste des ruines qu'on lui montre autour de la baie : pointe de la Chèvre, Porsgat, Porsmark, Treguen, Ris et l'île Tristan.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Porsmark = Plomarc'h, nommé parmi les ruines dès 1794."
+  },
+  {
+   "id": "cambry-1799-i0231",
+   "page": "t. II, p. 295 env.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Tresmalaouen",
+     "commune": "Douarnenez"
+    }
+   ],
+   "text": "Un berger dit à Cambry que Tresmalaouen est le palais des Courils, de petits hommes malfaisants qui dansent la nuit.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "tradition"
+  },
+  {
+   "id": "cambry-1799-i0232",
+   "page": "t. II, p. 296-297 env.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "D'après Cambry, le maire et la municipalité de Douarnenez lui racontent les merveilles du pays : Yves Castel, parti chercher des lançons, suivi par un fanal, une lumière fantôme ; des feux Saint-Elme sur les ormes ; un baril de clous changés en or ; un taureau blanc.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Croyances rapportées en 1794 par les élus eux-mêmes : intéressant pour le ton. Ne pas nommer le maire (initiales seulement chez Cambry)."
+  },
+  {
+   "id": "cambry-1799-i0233",
+   "page": "t. II, p. 297 env.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Cambry rapporte qu'un homme de Douarnenez aurait vu une sirène sur un rocher du Raz, et qu'une tempête aurait aussitôt jeté vingt bateaux à la côte. Un notable lui assure que son propre père blessa le « mâle de la sirène » à deux lieues de la Chèvre.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "tradition"
+  },
+  {
+   "id": "cambry-1799-i0234",
+   "page": "t. II, p. 300-302 env.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Tréboul",
+     "commune": "Douarnenez"
+    },
+    {
+     "kind": "fiche",
+     "id": "port-musee"
+    }
+   ],
+   "text": "En 1794, selon Cambry, Tréboul compte une centaine de maisons, toutes de pêcheurs. Des navires de 200 à 300 tonneaux remontent la « rivière de Porsru » pour charger du bois de chauffage et de construction destiné à Brest, et 300 à 400 bateaux de pêche, de 25 pieds de quille, y passent l'hiver dans les anses.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Pour port-musee : Port-Rhu comme port d'hivernage et de commerce du bois au XVIIIe siècle."
+  },
+  {
+   "id": "cambry-1799-i0235",
+   "page": "t. II, p. 302",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Cale d'Uliac (Ulliac)",
+     "commune": "Douarnenez"
+    },
+    {
+     "kind": "fiche",
+     "id": "port-musee"
+    }
+   ],
+   "text": "Cambry décrit la chaussée d'Uliac : 100 pieds de long, 30 de large, en granit posé à sec. Il signale aussi des rochers à faire sauter au nord-est de Tristan pour faciliter l'entrée.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "cambry-1799-i0236",
+   "page": "t. II, p. 303 env.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    },
+    {
+     "kind": "lieu",
+     "name": "Ris",
+     "commune": "Douarnenez"
+    }
+   ],
+   "text": "Cambry note que le sable menace le vallon de Bodroch et que le ruisseau de Ris sépare les districts ; la scorsonère pousse sur les talus de Ris, et un jonc local sert de mèche aux lampes.",
+   "interet": "faible",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "cambry-1799-i0237",
+   "page": "t. II, p. 305-308 env.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Kervénargan",
+     "commune": "Poullan-sur-Mer"
+    },
+    {
+     "kind": "lieu",
+     "name": "Pouldavid",
+     "commune": "Douarnenez"
+    }
+   ],
+   "text": "D'après Cambry, des Girondins proscrits, Barbaroux, Louvet et Roujoux, furent cachés près de Douarnenez dans une « terre de K… ». Pour détourner les soupçons, leur hôte donnait des bals deux fois par semaine.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Cambry dit « près de Pouldavid » ; Marteville (1843) et Macquoid (1877) identifient le lieu à Kervénargan, en Poullan. Ne pas nommer l'hôte (initiale chez Cambry). Point à trancher : localisation."
+  },
+  {
+   "id": "cambry-1799-i0238",
+   "page": "éd. Souvestre 1836, p. 176-177",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-tristan"
+    },
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Dans l'édition de 1836, Cambry rapporte qu'on voit sur Tristan des « pans de murs » de petits carreaux de granit liés d'un mortier très dur, et qu'un pêcheur de la municipalité sentait des murs avec son ancre au large du Raz. Il ajoute qu'on trouve à Ris, après les tempêtes, des troncs d'ormes noircis, et sous terre près de Ris un pavé de briques épais de 18 pouces.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Passages sans doute tirés du Catalogue de 1795 (non lu). Les « murs » sous la mer nourrissent la légende d'Ys ; les troncs noircis évoquent une forêt submergée, à ne pas présenter comme preuve d'Ys."
+  },
+  {
+   "id": "cambry-1799-i0239",
+   "page": "éd. Souvestre 1836, p. 177",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Église de Ploaré",
+     "commune": "Douarnenez"
+    }
+   ],
+   "text": "Cambry trouve l'église de Ploaré « fort jolie » : fonts baptismaux de marbre noir veiné de blanc, clocher élégant et une Cène peinte.",
+   "interet": "moyen",
+   "statut": "nouvelle"
   }
  ],
  "photos": []

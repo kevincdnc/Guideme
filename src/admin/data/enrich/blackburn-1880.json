@@ -250,6 +250,33 @@
    "text": "Blackburn raconte un jour de noces à Quimperlé, en 1878, juste après la moisson : deux ou trois mariages le même jour, les mariées venues à pied en costume, les garçons fiers de leurs chapeaux parisiens. Après la mairie et la messe à Saint-Michel, les couples paradent bras dessus bras dessous de porte en porte et dansent jusque tard dans la nuit au son du biniou et de la bombarde (« bagpipe and flageolet »).",
    "interet": "fort",
    "statut": "nouvelle"
+  },
+  {
+   "id": "blackburn-1880-i0019",
+   "page": "p. 118-119",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Henry Blackburn, en 1880, compte environ 9 000 habitants à Douarnenez ; on regarde du rivage une flotte de plusieurs centaines de bateaux. Des peintres logent à l'hôtel du Commerce, déjà une petite colonie d'artistes.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "La colonie d'artistes est à rapprocher des peintres cités dans la fiche."
+  },
+  {
+   "id": "blackburn-1880-i0020",
+   "page": "p. 120-121",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Blackburn décrit les femmes des usines, pieds nus, qui chantent des chansons bretonnes en travaillant, et les enfants qui mendient le long de la route de Quimper.",
+   "interet": "moyen",
+   "statut": "nouvelle"
   }
  ],
  "photos": []

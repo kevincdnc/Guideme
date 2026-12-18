@@ -140,6 +140,91 @@
    "text": "Ogée compte 600 communiants à Landévennec et date la mort de Guénolé du 3 mars 488.",
    "interet": "faible",
    "statut": "deja"
+  },
+  {
+   "id": "ogee-1778-i0011",
+   "page": "t. II, p. 73",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Ogée, en 1778, présente « Douarnenez ou Plouaré » : 2 900 habitants avec les trèves de Gourlizon et du Juch. Les sardines partent pour l'Italie, l'Espagne et le Portugal, ce qui attire les marchands.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Exportation vers la Méditerranée et la péninsule ibérique : nouveau pour la fiche."
+  },
+  {
+   "id": "ogee-1778-i0012",
+   "page": "t. II, p. 73",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    },
+    {
+     "kind": "lieu",
+     "name": "Chapelle Sainte-Hélène",
+     "commune": "Douarnenez"
+    }
+   ],
+   "text": "Selon Ogée, les habitants de Douarnenez entendent la messe à la chapelle Sainte-Hélène, car l'église paroissiale de Ploaré est à un tiers de lieue.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "ogee-1778-i0013",
+   "page": "t. II, p. 74",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    },
+    {
+     "kind": "lieu",
+     "name": "Ville d'Ys",
+     "commune": "Douarnenez"
+    }
+   ],
+   "text": "Ogée rapporte que Pierre Le Baud place ici la ville d'Ys, engloutie en 444, et qu'on voit à marée basse des ruines dont la tradition appelle les murs « murailles des Grecs ». Il cite aussi une chaussée pavée, « Nindabes », large de 70 pieds, de Carhaix au bec du Raz par Pouldavid.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Date de 444 : tradition savante, à ne pas présenter comme un fait."
+  },
+  {
+   "id": "ogee-1778-i0014",
+   "page": "t. II, p. 74-75",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Guengat",
+     "commune": "Guengat"
+    },
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Ogée rapporte qu'en 1595 La Fontenelle prit le seigneur de Guengat dans son lit.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "ogee-1778-i0015",
+   "page": "t. II, p. 75",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "diable-du-juch"
+    }
+   ],
+   "text": "Selon Ogée, une embuscade de La Fontenelle aurait massacré plus de 1 500 paysans « dans une lande située aux environs du Juch ».",
+   "interet": "moyen",
+   "statut": "contredit",
+   "flag": "doute",
+   "note": "Moreau, témoin de l'époque, place ce massacre à Saint-Germain (Plogastel-Saint-Germain). Ne pas l'intégrer à la fiche du Juch sans vérification : point à trancher."
   }
  ],
  "photos": []

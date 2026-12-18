@@ -1,0 +1,117 @@
+{
+ "infos": [
+  {
+   "id": "saf-1891-i0001",
+   "page": "p. LV-LVI (procès-verbaux)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    }
+   ],
+   "text": "En 1891, la Société archéologique du Finistère rapporte qu'on disait à Plomarc'h que la tête du roi Marc'h, ornée de longues oreilles, était sculptée sur une pierre de la vieille demeure. Luzel l'avait cherchée en vain ; le baron Halna du Fretay la retrouva parmi des matériaux emportés dans une ferme voisine, et le propriétaire, M. de Penanros, en fit don au musée.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Trouvaille majeure pour la fiche plomarch : l'objet existe-t-il encore au musée départemental breton ? Point à trancher. Halna du Fretay et Abgrall sont déjà dans la fiche."
+  },
+  {
+   "id": "saf-1891-i0002",
+   "page": "p. 202-203 (Trévédy, Pêcheries et sécheries)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    },
+    {
+     "kind": "fiche",
+     "id": "port-musee"
+    }
+   ],
+   "text": "Jules Trévédy rappelle que Moreau et l'aveu de Névet de 1644 appellent Douarnenez un « bourg » : en réalité trois groupes de maisons distincts, Port-Rhu, Le Guet et le Vieux-Port, éloignés l'un de l'autre « de la portée de l'arquebuse ».",
+   "interet": "fort",
+   "statut": "nouvelle"
+  },
+  {
+   "id": "saf-1891-i0003",
+   "page": "p. 209 env. (Trévédy)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "port-musee"
+    },
+    {
+     "kind": "lieu",
+     "name": "Pouldavid",
+     "commune": "Douarnenez"
+    }
+   ],
+   "text": "D'après l'aveu de Névet cité par Trévédy, le baron de Névet tenait la rivière de Pouldavid avec les havres de Port-Rhu et de Tréboul, le droit de passage et de pêche, et un droit de dix sous par navire qui y mouillait l'ancre.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Pour port-musee : droits seigneuriaux sur Port-Rhu au XVIIe siècle."
+  },
+  {
+   "id": "saf-1891-i0004",
+   "page": "p. 210 env. (Trévédy)",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Église de Ploaré",
+     "commune": "Douarnenez"
+    },
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Trévédy voit dans les pierres sculptées de l'église de Ploaré, au XVIe siècle, des bancs de sardines survolés d'un goéland : pour lui, ce sont « on n'en peut douter » des dons d'armateurs de Douarnenez enrichis par la sardine.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Recoupe Fréminville et Macquoid."
+  },
+  {
+   "id": "saf-1891-i0005",
+   "page": "p. 211 env. (Trévédy)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Trévédy cite un voyageur de 1775 qui voit « cinq ou six cents bateaux de Douarnenez ou de Crozon » couvrir chaque jour la baie, « comme un bassin » entre de hautes collines.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "La fiche a déjà 400 chaloupes à la fin du XVIIIe siècle. Le voyageur signe F. M. (pseudonyme de Martin)."
+  },
+  {
+   "id": "saf-1891-i0006",
+   "page": "p. LVI (procès-verbaux) et p. 214 env. (Trévédy)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Pour Trévédy comme pour le vicomte de Blois, Douarnenez prend son essor quand Penmarc'h décline : ravagé par La Fontenelle, Penmarc'h perd ses pêcheurs, qui commencent à porter leur industrie à Douarnenez, « dont il n'est guère fait mention avant cette époque ».",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "doute",
+   "note": "Thèse d'historiens du XIXe siècle, à présenter comme telle ; la fiche cite déjà des chiffres de sardines dès 1575."
+  },
+  {
+   "id": "saf-1891-i0007",
+   "page": "p. 42 et suiv. (Monographie de Guengat)",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Château de Guengat",
+     "commune": "Guengat"
+    }
+   ],
+   "text": "La monographie de Guengat publiée en 1891 décrit le château en ruine : une vieille tour couverte de lierre et un magnifique puits hexagonal dont la margelle porte des écussons.",
+   "interet": "moyen",
+   "statut": "nouvelle"
+  }
+ ],
+ "photos": []
+}

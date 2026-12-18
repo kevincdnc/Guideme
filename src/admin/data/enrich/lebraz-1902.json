@@ -130,6 +130,69 @@
    "statut": "nouvelle",
    "flag": "tradition",
    "note": "À relire avant usage (résumé seulement noté)."
+  },
+  {
+   "id": "lebraz-1902-i0009",
+   "page": "t. I, p. 267 (éd. 1923)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Le Braz rapporte que, dans la région de Douarnenez, la veillée du mort se termine par un repas à minuit où l'on garde une place pour le défunt.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Information venue de Quéménéven, d'après Le Braz."
+  },
+  {
+   "id": "lebraz-1902-i0010",
+   "page": "t. II, p. 86 (éd. 1923)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "D'après Le Braz, le jour des Morts, les femmes de Douarnenez, qui d'ordinaire ne montent pas à bord, partent en mer avec leurs hommes et récitent le De profundis pour les disparus.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "tradition"
+  },
+  {
+   "id": "lebraz-1902-i0011",
+   "page": "t. II, p. 2 (éd. 1923)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Le Braz signale sur la route de Quimper à Douarnenez la tombe d'un homme assassiné, où les passants plantent une petite croix.",
+   "interet": "faible",
+   "statut": "nouvelle",
+   "note": "Le Braz nomme la victime : ne pas reprendre le nom."
+  },
+  {
+   "id": "lebraz-1902-i0012",
+   "page": "t. I, p. 432 (éd. 1923)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    },
+    {
+     "kind": "lieu",
+     "name": "Pouldavid",
+     "commune": "Douarnenez"
+    }
+   ],
+   "text": "Selon une croyance rapportée par Le Braz, le premier pont de Douarnenez sur Pouldavid se serait effondré parce qu'il était bâti à l'endroit même où Dahut avait été jetée à la mer.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "flag": "tradition",
+   "note": "Témoignage recueilli à Callac. À rapprocher de l'effondrement du pont de 1883 déjà dans la fiche, sans affirmer le lien."
   }
  ],
  "photos": []

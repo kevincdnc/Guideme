@@ -284,6 +284,33 @@
    "text": "L'église de Rosporden est bâtie sur un petit promontoire avançant dans un grand étang alimenté par l'Aven, qui le traverse avant de couler vers Pont-Aven. Vers 1868, un omnibus relie la gare de Rosporden à Concarneau.",
    "interet": "faible",
    "statut": "nouvelle"
+  },
+  {
+   "id": "palliser-1869-i0021",
+   "page": "p. 270 env.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-tristan"
+    }
+   ],
+   "text": "Selon Mrs Bury Palliser, La Fontenelle jetait dans la baie les corps de ses victimes.",
+   "interet": "faible",
+   "statut": "nouvelle",
+   "flag": "tradition"
+  },
+  {
+   "id": "palliser-1869-i0022",
+   "page": "p. 275 env.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Palliser rapporte que, pour le pardon de Sainte-Anne-la-Palud, l'hôtel de Douarnenez était si plein qu'on dormait sur le billard.",
+   "interet": "faible",
+   "statut": "nouvelle"
   }
  ],
  "photos": []
