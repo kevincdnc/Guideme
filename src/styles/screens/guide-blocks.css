@@ -1273,6 +1273,7 @@
   font-size: var(--fs-xl);
   line-height: var(--lh-snug);
   letter-spacing: var(--ls-snug);
+  font-weight: var(--fw-semibold) !important; /* h1, h2, h3 sont en gras !important */
 }
 .anec-card p {
   margin: 0;
@@ -2139,7 +2140,7 @@
   display: block;
   font-family: var(--font-title);
   font-size: var(--fs-lg);
-  font-weight: var(--fw-bold);
+  font-weight: var(--fw-semibold);
   letter-spacing: var(--ls-snug);
   line-height: var(--lh-tight);
   color: var(--ink);
@@ -2292,7 +2293,7 @@
   text-overflow: ellipsis;
   margin: var(--sp-4) 0 0;
   font-size: var(--fs-xl);
-  font-weight: var(--fw-bold);
+  font-weight: var(--fw-semibold) !important; /* h1, h2, h3 sont en gras !important */
   line-height: var(--lh-tight);
   color: var(--chap-title);
 }
@@ -2541,7 +2542,7 @@
 .lg-title {
   margin: var(--sp-8) 0 var(--sp-12);
   color: var(--lg-ink);
-  font: var(--fw-bold) var(--fs-xl)/var(--lh-tight) var(--font-title) !important;
+  font: var(--fw-semibold) var(--fs-xl)/var(--lh-tight) var(--font-title) !important;
   letter-spacing: var(--ls-snug) !important;
 }
 .lg-para {
