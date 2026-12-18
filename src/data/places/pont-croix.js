@@ -165,6 +165,8 @@ export default {
     },
   ],
   videos: [],
+  // tags « En bref » de la section Y aller (toilettes : voir la source dans sources)
+  visit: { tags: [{ label: 'Toilettes', tone: 'free' }] },
   practical: [
     { icon: 'car', title: 'Accès', text: 'En amont d\'Audierne, au fond de la ria du Goyen. La visite se fait à pied : les rues Chères sont en pente et pavées.' },
     { icon: 'hike', title: 'À voir', text: 'Notre-Dame-de-Roscudon, le Marquisat (musée du patrimoine), les rues Chères, le pont et le moulin à marée, les balades au bord du Goyen.' },
@@ -225,6 +227,7 @@ export default {
     { label: 'The Connexion : Exploring Pont-Croix, officially named as France\'s best tourism village', url: 'https://www.connexionfrance.com/magazine/exploring-pont-croix-officially-named-as-frances-best-tourism-village/764868' },
     { label: 'Office de tourisme Cap Sizun – Pointe du Raz : Pont-Croix', url: 'https://www.capsizuntourisme.fr/en/discover/must-see-sites/pont-croix' },
     { label: "Ch. Chaussepied : Étude sur l'architecture romane du Finistère, école régionale de Pont-Croix, Bulletin de la Société archéologique du Finistère (1909)", url: "https://documents.cap-sizun.com/149-etude-sur-l-architecture-romane-du-finistere-ecole-regionale-de-pont-croix.html" },
+    { label: 'Acceslibre : « Toilettes publiques, place de la République, Pont-Croix » (entrée de plain-pied, largeur 80 cm ou plus ; adaptation PMR non précisée) (toilettes)', url: 'https://acceslibre.beta.gouv.fr/app/29-pont-croix/a/toilettes-publiques/erp/toilettes-publiques-527/' },
   ],
   pois: [],
 };

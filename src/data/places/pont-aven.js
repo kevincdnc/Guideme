@@ -232,6 +232,8 @@ export default {
       source: { label: "Katharine S. Macquoid, Through Brittany, Londres, Chatto & Windus, 1877, ch. XVII, p. 253-256", url: 'https://archive.org/details/throughbrittany00macqgoog' },
     },
   ],
+  // tags « En bref » de la section Y aller (toilettes : voir la source dans sources)
+  visit: { tags: [{ label: 'Toilettes adaptées', tone: 'free' }] },
   practical: [
     { icon: 'book', title: 'Musée', text: 'Le musée des beaux-arts de Pont-Aven présente l\'École de Pont-Aven et l\'art jusqu\'à aujourd\'hui.' },
     { icon: 'hike', title: 'Promenade', text: 'Les moulins et les maisons anciennes se découvrent à pied, rue des Meunières et le long de l\'Aven.' },
@@ -254,6 +256,7 @@ export default {
     { label: "Joseph Loth, Chrestomathie bretonne, Paris, Bouillon, 1890, noms de lieux de l'époque latine (Abona, aven)", url: 'https://archive.org/details/chrestomathiebre00loth' },
     { label: "Léopold-François Sauvé, Proverbes et dictons de la Basse-Bretagne, Paris, Champion, 1878, p. 155-157, n° 965 (chanson des recteurs)", url: 'https://archive.org/details/proverbesetdict00sauvgoog' },
     { label: "Théodore Hersart de La Villemarqué, Barzaz Breiz, 6e édition, Paris, Didier, 1867, préface et appendice, p. 519-520 (complainte de la dame de Nizon)", url: 'https://archive.org/details/barzazbreizchan00villgoog' },
+    { label: 'Office de tourisme de Concarneau à Pont-Aven : registre d\'accessibilité de Pont-Aven (2026) (toilettes)', url: 'https://www.deconcarneauapontaven.com/wp-content/uploads/2026/08/RPA-Pont-Aven.pdf' },
   ],
   pois: [],
 };

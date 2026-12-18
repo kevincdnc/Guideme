@@ -573,6 +573,8 @@ export default {
       }
     },
   ],
+  // tags « En bref » de la section Y aller (toilettes : voir la source dans sources)
+  visit: { tags: [{ label: 'Toilettes adaptées', tone: 'free' }] },
   practical: [
     { icon: 'hike', title: 'Les trois ports', text: 'Le Rosmeur (pêche), le Port-Rhu (port-musée) et Tréboul (plaisance, plages) se relient à pied le long de la rivière.' },
     { icon: 'boat', title: 'Île de Sein', text: 'Des bateaux pour l\'île de Sein partent aussi du quai du Rosmeur.' },
@@ -676,6 +678,7 @@ export default {
     { label: "Léopold-François Sauvé, Proverbes et dictons de la Basse-Bretagne, Paris, Champion, 1878, p. 152-157 et 163-164, n° 951, 965 et 995-997 (têtes de sardine, chanson des recteurs, Is et Paris)", url: 'https://archive.org/details/proverbesetdict00sauvgoog' },
     { label: "Léopold-François Sauvé, « Formulettes et traditions diverses de la Basse-Bretagne », Revue celtique, t. V, Paris, 1881-1883, p. 185 (joute entre pêcheurs de Douarnenez et de Crozon)", url: 'https://archive.org/details/revueceltiqu05pari' },
     { label: "Bulletin de la Société archéologique du Finistère, 1903, p. 156 (Christ de Laennec à Ploaré)", url: 'https://societe-archeologique.du-finistere.org/bulletin/annee_1903.html' },
+    { label: 'Ville de Douarnenez, DZ Mag automne 2023 (p. 9) et été 2022 (toilettes)', url: 'https://www.douarnenez.bzh/wp-content/uploads/2023/10/DZ-MAG-automne-2023_WEB.pdf' },
   ],
   pois: [],
 };

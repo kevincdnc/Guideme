@@ -225,6 +225,8 @@ export default {
       poster: 'https://fresques.ina.fr/ouest-en-memoire/media/imagette/512x384/Region00248',
     },
   ],
+  // tags « En bref » de la section Y aller (toilettes : voir la source dans sources)
+  visit: { tags: [{ label: 'Toilettes adaptées', tone: 'free' }] },
   practical: [
     { icon: 'church', title: 'Horaires', text: "Ouverte tous les jours, en général de 8h30 à 12h et de 13h30 à 18h30 en semaine, et jusqu'à 19h30 le dimanche après-midi. Pas de visite pendant les offices." },
     { icon: 'hike', title: 'Montée de la flèche sud', text: "Avec un guide de la ville, une fois par mois en saison basse (le dernier dimanche) et plus souvent l'été : un peu plus de 200 marches, 45 minutes, à partir de 8 ans, groupes limités et sans gros sac. Payant, sur réservation en ligne sur quimper.bzh." },
@@ -316,6 +318,7 @@ export default {
     { label: 'Wikipédia : Gradlon (statue de la cathédrale et coutume du verre de vin)', url: 'https://fr.wikipedia.org/wiki/Gradlon' },
     { label: 'Wikipédia : Amédée Ménard (maquette de la statue de Gradlon)', url: 'https://fr.wikipedia.org/wiki/Am%C3%A9d%C3%A9e_M%C3%A9nard' },
     { label: "Infobretagne : L. Le Guennec (1937), les faits divers dans l'ancien état civil de Quimper (accident du 4 octobre 1765)", url: 'https://www.infobretagne.com/quimper-ancien-etat-civil.htm' },
+    { label: 'Office de tourisme de Quimper Cornouaille, Guide de l\'accessibilité (déc. 2024), p. 77 (toilettes)', url: 'https://www.quimper-tourisme.bzh/wp-content/uploads/soazig-logeat/2024/12/guide-de-l-accessibilite-quimper-FR-compressed.pdf' },
   ],
   pois: [],
 };

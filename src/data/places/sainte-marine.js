@@ -220,6 +220,8 @@ export default {
     },
   ],
   videos: [],
+  // tags « En bref » de la section Y aller (toilettes : voir la source dans sources)
+  visit: { tags: [{ label: 'Toilettes', tone: 'free' }] },
   practical: [
     { icon: 'boat', title: 'Le P\'tit Bac', text: "Bac piéton entre Bénodet et Sainte-Marine, d'avril à fin septembre : départs de Bénodet à l'heure pile et à la demie, de Sainte-Marine à 15 et 45. Vélos acceptés. Horaires et tarifs auprès des Vedettes de l'Odet : vérifie avant de venir." },
     { icon: 'car', title: 'En voiture', text: "Depuis Bénodet ou Quimper, franchis l'Odet par le pont de Cornouaille (D44), puis descends vers le port de Sainte-Marine, à Combrit." },
@@ -264,6 +266,7 @@ export default {
     { label: "Saint-Guénolé par les champs et par les grèves : chronologie de l'année 1954 (échouage du sablier « Roger »)", url: "https://saint-guenole.net/1954-2/" },
     { label: "Saint-Guénolé par les champs et par les grèves : chronologie de l'année 1956 (échouage du cargo « Strib »)", url: "https://saint-guenole.net/1956-2/" },
     { label: "Gustave Flaubert, Par les champs et par les grèves, partie Bretagne (voyage de 1847 avec Maxime Du Camp), Wikisource", url: 'https://fr.wikisource.org/wiki/Par_les_champs_et_par_les_gr%C3%A8ves/Bretagne' },
+    { label: 'Office de tourisme Destination Pays Bigouden, plan de Combrit Sainte-Marine 2024 (pictogramme « Toilettes publiques ») (toilettes)', url: 'https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2025/05/combrit_ste_marine_plan_fiche_visite_2024.pdf' },
   ],
   pois: [],
 };

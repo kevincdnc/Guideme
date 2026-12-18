@@ -448,5 +448,6 @@ export default {
     { label: "Wikipédia : Böhlen (pétrolier)", url: "https://fr.wikipedia.org/wiki/B%C3%B6hlen_(p%C3%A9trolier)" },
     { label: "Wikipédia : Audierne-Esquibien", url: "https://fr.wikipedia.org/wiki/Audierne-Esquibien" },
     { label: "Archives du Finistère, Aff mar à la Une ! : projet de centrale nucléaire à Plogoff", url: "https://archives.finistere.fr/decouvrir/expositions-virtuelles/aff-mar-la-une/projet-de-centrale-nucleaire-plogoff" },
+    { label: 'Département du Finistère / Tout commence en Finistère, carte de l\'Espace naturel de la Pointe du Raz (2025) : pictogrammes « Toilettes » ; adaptation déjà connue (toilettes)', url: 'https://www.toutcommenceenfinistere.com/wp-content/uploads/2026/03/2025-06-20-TCF-PdR-bloc-carte-web_compressed.pdf' },
   ],
 };

@@ -131,6 +131,8 @@ export default {
     },
   ],
   videos: [],
+  // tags « En bref » de la section Y aller (toilettes : voir la source dans sources)
+  visit: { tags: [{ label: 'Toilettes', tone: 'free' }] },
   practical: [
     { icon: 'hike', title: 'À pied', text: 'Le GR34 relie la chapelle Saint-They à la baie des Trépassés et, au-delà, à la pointe du Raz.' },
     { icon: 'users', title: 'Visite guidée', text: 'Balade nature de 3 h (5 km) au départ du parking de la pointe, d\'avril à octobre le mardi à 9 h, avec la Maison de site de la pointe du Raz ; réservation sur place ou à l\'office de tourisme.' },
@@ -248,6 +250,7 @@ export default {
     { label: "Hyacinthe Le Carguet, « Les chapelles du Cap-Sizun (suite). La chapelle de Saint-They du Raz-de-Sein », Bulletin de la Société archéologique du Finistère, 1903, p. 200-211", url: 'https://societe-archeologique.du-finistere.org/bulletin/annee_1903.html' },
     { label: "Hyacinthe Le Carguet, « Les chapelles du Cap-Sizun. La cloche de Monsieur Sainct They », Bulletin de la Société archéologique du Finistère, 1905, p. 169-183", url: 'https://societe-archeologique.du-finistere.org/bulletin/annee_1905.html' },
     { label: "Hyacinthe Le Carguet, « La ville d'Is », Bulletin de la Société archéologique du Finistère, 1920, p. 3-25", url: 'https://societe-archeologique.du-finistere.org/bulletin/annee_1920.html' },
+    { label: 'Département du Finistère / Tout commence en Finistère, carte de l\'Espace naturel de la Pointe du Raz (2025), encart Pointe du Van ; des avis campercontact et park4night disent qu\'elles ne sont ouvertes qu\'en été (non confirmé officiellement) (toilettes)', url: 'https://www.toutcommenceenfinistere.com/wp-content/uploads/2026/03/2025-06-20-TCF-PdR-bloc-carte-web_compressed.pdf' },
   ],
   pois: [
     { name: 'Chapelle Saint-They', coords: [-4.712046, 48.060158] },

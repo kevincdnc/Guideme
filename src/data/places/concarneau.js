@@ -220,6 +220,8 @@ export default {
       source: { label: 'Infobretagne : Concarneau', url: 'https://www.infobretagne.com/concarneau.htm' },
     },
   ],
+  // tags « En bref » de la section Y aller (toilettes : voir la source dans sources)
+  visit: { tags: [{ label: 'Toilettes adaptées', tone: 'free' }] },
   practical: [
     { icon: 'hike', title: 'Chemin de ronde', text: 'Près de 800 mètres de chemin de ronde sont accessibles sur les remparts.' },
     { icon: 'book', title: 'Musée de la Pêche', text: "Installé depuis 1961 dans l'ancien arsenal de la rue Vauban, au cœur de la Ville Close." },
@@ -244,6 +246,7 @@ export default {
     { label: "Victor Coste, Voyage d'exploration sur le littoral de la France et de l'Italie, 2e édition, Paris, Imprimerie impériale, 1861, appendice, p. 175-176, 195-208 et 283-285 (pêche de la sardine, appât Balestrier, homards, vivier-laboratoire)", url: 'https://archive.org/details/voyagedexplorati00cost' },
     { label: "Charles Le Goffic, L'Âme bretonne, 2e série, Paris, Champion, 1908, « Le Bien du pêcheur », p. 190-191 (pêcheurs envoyés dans les mines du Nord)", url: 'https://archive.org/details/lmebretonne02legouoft' },
     { label: "Léopold-François Sauvé, Proverbes et dictons de la Basse-Bretagne, Paris, Champion, 1878, p. 152-157, n° 951 et 965 (têtes de sardine, chanson des recteurs)", url: 'https://archive.org/details/proverbesetdict00sauvgoog' },
+    { label: 'Office de tourisme de Concarneau à Pont-Aven : registre d\'accessibilité (RPA) de Concarneau et plan Tourisme & Handicap (toilettes)', url: 'https://www.deconcarneauapontaven.com/wp-content/uploads/2025/11/RPA-Concarneau.pdf' },
   ],
   pois: [],
 };

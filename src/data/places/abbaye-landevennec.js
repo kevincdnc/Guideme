@@ -268,6 +268,8 @@ export default {
       source: { label: 'Wikipédia : Landévennec (chapelle du Folgoat)', url: 'https://fr.wikipedia.org/wiki/Land%C3%A9vennec' },
     },
   ],
+  // tags « En bref » de la section Y aller (toilettes : voir la source dans sources)
+  visit: { tags: [{ label: 'Toilettes adaptées', tone: 'free' }] },
   practical: [
     { icon: 'car', title: 'Accès', text: "Landévennec est au bout d'une presqu'île : on y arrive par la route de Crozon et le pont de Térénez, ou par une petite route étroite et sinueuse. Le musée et les ruines sont place Yann de Landévenneg, au bord de l'Aulne." },
     { icon: 'ticket', title: 'Musée et site archéologique', text: "Un billet donne accès au musée et aux ruines. Tarifs 2026 : 9 € plein tarif, 7 € tarif réduit, 4 € de 8 à 17 ans, gratuit pour les moins de 8 ans. Ouverture saisonnière : vérifie les horaires avant de venir (musée : 02 98 27 35 90)." },
@@ -301,6 +303,7 @@ export default {
     { label: "Paul Joanne, Itinéraire général de la France : Bretagne, Paris, Hachette, 1908 (Guides Joanne), route 33, p. 264 (tradition de Tibidy)", url: 'https://archive.org/details/itinerairegenera00joan' },
     { label: "Arthur de La Borderie (éd.), Cartulaire de l'abbaye de Landévenec, Rennes, Société archéologique du Finistère, 1888, p. 146-147, notices IV à VIII (« donations de Gradlon » : Argol, Telgruc, Crozon, Sein)", url: 'https://archive.org/details/cartulairedelabb00abba' },
     { label: "Théodore Hersart de La Villemarqué, Barzaz Breiz, 6e édition, Paris, Didier, 1867, p. 43-44 (Submersion de la ville d'Is, texte breton)", url: 'https://archive.org/details/barzazbreizchan00villgoog' },
+    { label: 'Acceslibre (beta.gouv) : fiche du musée de l\'ancienne abbaye, « Toilettes adaptées » (fiche de 2022) (toilettes)', url: 'https://acceslibre.beta.gouv.fr/app/29-landevennec/a/musee/erp/musee-de-lancienne-abbaye-de-landevennec/' },
   ],
   pois: [
     { name: 'Cimetière de bateaux (anse de Penforn)', coords: [-4.2772, 48.2878] },

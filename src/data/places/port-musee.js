@@ -238,6 +238,8 @@ export default {
       poster: 'https://fresques.ina.fr/ouest-en-memoire/media/imagette/512x384/Region00454',
     },
   ],
+  // tags « En bref » de la section Y aller (toilettes : voir la source dans sources)
+  visit: { tags: [{ label: 'Toilettes adaptées', tone: 'free' }] },
   practical: [
     { icon: 'clock', title: 'Horaires', text: "Juillet-août : tous les jours, 10 h-18 h. Avril-juin et septembre-début novembre : 10 h-12 h 30 et 14 h-18 h, sauf le lundi. Mi-février-début avril : musée à quai seul, 13 h 30-17 h 30. Fermé de novembre à mi-février, sauf à Noël. Bateaux à flot parfois fermés pour travaux." },
     { icon: 'info', title: 'Tarifs', text: "Billet unique musée et bateaux. À titre indicatif (2026) : adulte 11,50 €, réduit et 6-18 ans 5,50 €, famille 26 € en saison, un peu moins en basse saison. Le billet est valable toute la journée. Vérifie les tarifs sur port-musee.org avant de venir." },
@@ -298,6 +300,7 @@ export default {
     { label: "Saint-Guénolé par les champs et par les grèves : chronologie de l'année 1883 (naufrage du canot de Tréboul, effondrement du pont)", url: "https://saint-guenole.net/1883-2/" },
     { label: "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. II, p. 301-303 (rivière de Porsru, bateaux en hivernage)", url: 'https://archive.org/details/voyagedanslefini02camb' },
     { label: "Jules Trévédy, « Pêcheries et sécheries », Bulletin de la Société archéologique du Finistère, t. XVIII, 1891, p. 209 (droits du baron de Névet sur la rivière de Pouldavid)", url: 'https://societe-archeologique.du-finistere.org/bulletin/annee_1891.html' },
+    { label: 'Port-musée de Douarnenez, page Accessibilité handicap (toilettes)', url: 'https://www.port-musee.org/preparer-sa-visite/accessibilite-handicap/' },
   ],
   pois: [],
 };

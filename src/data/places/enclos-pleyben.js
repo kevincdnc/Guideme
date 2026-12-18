@@ -228,6 +228,8 @@ export default {
       source: { label: "Wikipédia : Pleyben (légendes)", url: "https://fr.wikipedia.org/wiki/Pleyben" },
     },
   ],
+  // tags « En bref » de la section Y aller (toilettes : voir la source dans sources)
+  visit: { tags: [{ label: 'Toilettes', tone: 'free' }] },
   practical: [
     { icon: 'pin', title: 'Où', text: "Place Charles-de-Gaulle, au centre de Pleyben, au carrefour de la RN 164 (Châteaulin-Carhaix) et de la D785 (Quimper-Morlaix)." },
     { icon: 'clock', title: 'Visite', text: "L'enclos et le calvaire se découvrent librement de la place. Pour l'intérieur de l'église et l'ossuaire, vérifie les horaires d'ouverture avant de venir." },
@@ -248,6 +250,7 @@ export default {
     { label: "Gustave Geffroy, « La Bretagne », Le Tour du monde, 1903, ch. 14 « Les montagnes Noires » (calvaire de Pleyben, d'après Le Goffic et Palustre)", url: 'https://fr.wikisource.org/wiki/Geffroy_-_La_Bretagne,_1902-1904/15' },
     { label: "Arthur de La Borderie (éd.), Cartulaire de l'abbaye de Landévenec, Rennes, Société archéologique du Finistère, 1888, p. 176-177, n° LXV, et note p. 209-210 (procès de Tnou Barroc, XIIIe siècle)", url: 'https://archive.org/details/cartulairedelabb00abba' },
     { label: "Léopold-François Sauvé, Proverbes et dictons de la Basse-Bretagne, Paris, Champion, 1878, p. 155-157, n° 965 (chanson des recteurs)", url: 'https://archive.org/details/proverbesetdict00sauvgoog' },
+    { label: 'Acceslibre (registre national), fiche WC Pleyben, créée le 3/08/2024, remplie à 21 % (toilettes)', url: 'https://acceslibre.beta.gouv.fr/app/29-pleyben/a/toilettes-publiques/erp/wc-99/' },
   ],
   pois: [
     { name: 'Calvaire de Pleyben', coords: [-3.96972, 48.22722] },

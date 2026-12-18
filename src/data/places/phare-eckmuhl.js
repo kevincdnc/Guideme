@@ -240,6 +240,8 @@ export default {
       }
     },
   ],
+  // tags « En bref » de la section Y aller (toilettes : voir la source dans sources)
+  visit: { tags: [{ label: 'Toilettes', tone: 'free' }] },
   practical: [
     { icon: 'hike', title: 'Visite', text: 'Le phare se visite (entrée payante) : 307 marches jusqu\'à la lanterne.' },
     { icon: 'ticket', title: 'Papa Poydenot', text: "Tout près du phare, l'abri du canot de sauvetage Papa Poydenot se visite librement en saison (en 2026 : du 1er avril au 30 septembre, de 14 h à 18 h), avec une exposition sur les naufrages et les sauveteurs de Penmarc'h. Vérifie les dates avant de venir." },
@@ -280,6 +282,7 @@ export default {
     { label: "Saint-Guénolé par les champs et par les grèves : chronologie de l'année 1944 (mines posées sur le phare en août)", url: "https://saint-guenole.net/1944-2/" },
     { label: "Saint-Guénolé par les champs et par les grèves : chronologie de l'année 1950 (gala de la Gaîté-Lyrique et duplex avec le phare)", url: "https://saint-guenole.net/1950-2/" },
     { label: "Chevalier de Fréminville, Antiquités de la Bretagne. Finistère, seconde partie (Cornouaille), Brest, 1835, p. 100-114 (Kerity-Penmarc'h, église Saint-Pierre, papegaut, ruines en 1819 et 1833)", url: 'https://archive.org/details/bub_gb_8k4bAAAAYAAJ' },
+    { label: 'Office de tourisme Destination Pays Bigouden, plan de Penmarc\'h (pictogramme « Toilettes publiques ») ; en appui, fiche Acceslibre « Toilettes publiques, rue du Phare » (entrée de plain-pied, largeur 80 cm ou plus) (toilettes)', url: 'https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2025/06/plan_fiche_visite_penmarch.pdf' },
   ],
   pois: [],
 };

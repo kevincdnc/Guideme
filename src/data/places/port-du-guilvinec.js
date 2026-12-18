@@ -250,6 +250,8 @@ export default {
       },
     },
   ],
+  // tags « En bref » de la section Y aller (toilettes : voir la source dans sources)
+  visit: { tags: [{ label: 'Toilettes adaptées', tone: 'free' }] },
   practical: [
     { icon: 'clock', title: 'Retour de pêche', text: "Du lundi au vendredi, en fin d'après-midi (à partir de 16 h environ). Pas de retour de pêche le week-end. La terrasse d'Haliotika, au-dessus de la criée, est en accès libre." },
     { icon: 'info', title: 'Haliotika', text: "Tarifs 2026 : 9,90 € adulte, 6,90 € de 5 à 12 ans, gratuit avant 5 ans ; visite + criée à 15,90 € adulte. Horaires et jours d'ouverture variables selon la saison : vérifie avant de venir (02 98 58 28 38)." },
@@ -295,6 +297,7 @@ export default {
     { label: "Saint-Guénolé par les champs et par les grèves : chronologie de l'année 1964 (sauvetage du « Bugali ar Mor »)", url: "https://saint-guenole.net/1964-2/" },
     { label: "Saint-Guénolé par les champs et par les grèves : chronologie de l'année 1967 (disparition du « Tronoën »)", url: "https://saint-guenole.net/1967-2/" },
     { label: "Gustave Flaubert, Par les champs et par les grèves, partie Bretagne (voyage de 1847 avec Maxime Du Camp), Wikisource", url: 'https://fr.wikisource.org/wiki/Par_les_champs_et_par_les_gr%C3%A8ves/Bretagne' },
+    { label: 'Office de tourisme Destination Pays Bigouden, livret accessible du Guilvinec (2026) : « toilettes accessibles aux personnes à mobilité réduite à 10 m de l\'Office de Tourisme » (toilettes)', url: 'https://www.destination-paysbigouden.com/app/uploads/otpaysbigouden/2026/04/52_Livret_Accessible_Grands-caracteres_Le_Guilvinec-avec-Guide-sante.pdf' },
   ],
   pois: [
     { name: 'Haliotika, la cité de la pêche', coords: [-4.2834, 47.7931] },

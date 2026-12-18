@@ -283,6 +283,7 @@ export default {
     { label: "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. II, p. 263 (le fanal à la tête d'une vache) et t. III, p. 60 (la torche de Penmarck, le Saut-du-Moine)", url: 'https://archive.org/details/voyagedanslefini03camb' },
     { label: "Jacques Cambry, Voyage dans le Finistère, nouvelle édition avec notes d'Émile Souvestre, Brest, 1836, Topographie pittoresque et historique, p. 78 (le Saut du Moine)", url: 'https://archive.org/details/bub_gb_Rm32310wpkIC' },
     { label: "Gustave Flaubert, Par les champs et par les grèves, partie Bretagne (voyage de 1847 avec Maxime Du Camp), Wikisource", url: 'https://fr.wikisource.org/wiki/Par_les_champs_et_par_les_gr%C3%A8ves/Bretagne' },
+    { label: 'Communauté de communes du Pays Bigouden Sud, boucle vélo « Les 4 chapelles » (pictogramme Sanitaires au parking de la Torche) ; en appui, fiche Acceslibre « Toilettes, Beg an Dorchenn » (entrée de plain-pied) (toilettes)', url: 'https://cdt29.media.tourinsoft.eu/upload/Pas-a-pas---Saint-Jean-Trolimon.pdf' },
   ],
   pois: [
     { name: 'Plage de Tronoën', coords: [-4.3446, 47.8530] },

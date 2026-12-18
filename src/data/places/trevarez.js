@@ -215,6 +215,8 @@ export default {
     },
   ],
   videos: [],
+  // tags « En bref » de la section Y aller (toilettes : voir la source dans sources)
+  visit: { tags: [{ label: 'Toilettes adaptées', tone: 'free' }] },
   practical: [
     { icon: 'pin', title: 'Où', text: "Domaine de Trévarez, route de Laz, à Saint-Goazec, à quelques kilomètres au sud de Châteauneuf-du-Faou." },
     { icon: 'ticket', title: 'Visite', text: "Le domaine est géré par l'établissement Chemins du patrimoine en Finistère. Vérifie les jours d'ouverture et les tarifs avant de venir : ils changent selon les saisons et les expositions." },
@@ -233,6 +235,7 @@ export default {
     { label: "Bulletin de la Société archéologique du Finistère, 1925, p. XLVII (dessins de l'ancien manoir par A. Mayer)", url: 'https://societe-archeologique.du-finistere.org/bulletin/annee_1925.html' },
     { label: "Bulletin de la Société archéologique du Finistère, 1931, p. XXIV (tombeaux du cimetière de Saint-Goazec, signalés par l'abbé Le Saout)", url: 'https://societe-archeologique.du-finistere.org/bulletin/annee_1931.html' },
     { label: "Bulletin de la Société archéologique du Finistère, 1934, p. 117-118 (école d'agriculture de Trévarez, 1848)", url: 'https://societe-archeologique.du-finistere.org/bulletin/annee_1934.html' },
+    { label: 'Chemins du patrimoine en Finistère (gestionnaire), Trévarez – Infos pratiques (lue via résumé de recherche, site non joignable) (toilettes)', url: 'https://www.cdp29.fr/fr/presentation-trevarez-infos-pratiques' },
   ],
   pois: [
     { name: 'Terrasse orientale du château', coords: [-3.80618, 48.15291] },

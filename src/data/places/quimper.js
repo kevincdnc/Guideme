@@ -244,6 +244,8 @@ export default {
       poster: 'https://fresques.ina.fr/ouest-en-memoire/media/imagette/512x384/Region00319',
     },
   ],
+  // tags « En bref » de la section Y aller (toilettes : voir la source dans sources)
+  visit: { tags: [{ label: 'Toilettes adaptées', tone: 'free' }] },
   practical: [
     { icon: 'info', title: 'Office de tourisme', text: "Place de la Résistance, au pied du mont Frugy. Plans et circuits thématiques à suivre seul : légendes, jardins, bords de l'Odet." },
     { icon: 'users', title: 'Visites guidées', text: "En été, « Laissez-vous conter Quimper » (1h30) part de l'office de tourisme à 15h, du lundi au samedi : rues médiévales, cathédrale, ancien port, Terre-au-Duc. Toute l'année, d'autres thèmes avec Ville d'art et d'histoire. Réservation sur quimper.bzh." },
@@ -308,6 +310,7 @@ export default {
     { label: "Wikipédia : René Laennec", url: "https://fr.wikipedia.org/wiki/Ren%C3%A9-Th%C3%A9ophile-Hyacinthe_Laennec" },
     { label: "Ryo : l'ancien hôtel du Lion d'or, Quimper", url: "https://ryo.co/fr/destinations/france/lieux/l-ancien-hotel-du-lion-d-or/" },
     { label: "Le Journal des entreprises : « Plus de 100 ans, les Gavottes croustillent encore »", url: "https://www.lejournaldesentreprises.com/article/plus-de-100-ans-les-gavottes-croustillent-encore-2098542" },
+    { label: 'Office de tourisme de Quimper Cornouaille, Guide de l\'accessibilité (déc. 2024), p. 77-78 (toilettes)', url: 'https://www.quimper-tourisme.bzh/wp-content/uploads/soazig-logeat/2024/12/guide-de-l-accessibilite-quimper-FR-compressed.pdf' },
   ],
   pois: [],
 };

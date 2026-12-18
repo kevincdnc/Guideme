@@ -255,6 +255,8 @@ export default {
       source: { label: 'Saint-Guénolé par les champs et par les grèves : Les Méchants', url: 'https://saint-guenole.net/les-mechants/' },
     },
   ],
+  // tags « En bref » de la section Y aller (toilettes : voir la source dans sources)
+  visit: { tags: [{ label: 'Toilettes', tone: 'free' }] },
   practical: [
     { icon: 'warn', title: 'Sécurité', text: "Ne descends jamais sur les rochers mouillés ou battus par les vagues, même par beau temps : les lames arrivent par séries et sans prévenir. Les jours de tempête, regarde depuis la route ou le parking, loin des embruns, et garde les enfants près de toi." },
     { icon: 'car', title: 'Accès', text: "À Saint-Guénolé, au nord de Penmarc'h, à une douzaine de kilomètres de Pont-l'Abbé. Parkings à proximité des rochers, accès libre et gratuit toute l'année." },

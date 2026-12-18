@@ -351,6 +351,8 @@ export default {
       source: { label: 'Wikisource : Barzaz Breiz (1846), « Légende de saint Ronan »', url: 'https://fr.wikisource.org/wiki/Barzaz_Breiz/1846/L%C3%A9gende_de_Saint_Ronan' },
     },
   ],
+  // tags « En bref » de la section Y aller (toilettes : voir la source dans sources)
+  visit: { tags: [{ label: 'Toilettes adaptées', tone: 'free' }] },
   practical: [
     { icon: 'hike', title: 'Troménie', text: 'Petite Troménie chaque deuxième dimanche de juillet ; Grande Troménie tous les six ans.' },
     { icon: 'info', title: 'Musée', text: "Le musée d'art Charles Daniélou retrace l'histoire du village et expose des peintures du Finistère." },
@@ -384,6 +386,7 @@ export default {
     { label: 'Infobretagne : Locronan, histoire et patrimoine', url: 'https://www.infobretagne.com/locronan.htm' },
     { label: 'Infobretagne : la vie de saint Ronan (manuscrit latin 5275, Keban)', url: 'https://www.infobretagne.com/vie-saint-ronan.htm' },
     { label: 'Wikisource : Barzaz Breiz (1846), « Légende de saint Ronan »', url: 'https://fr.wikisource.org/wiki/Barzaz_Breiz/1846/L%C3%A9gende_de_Saint_Ronan' },
+    { label: 'Office de tourisme de Locronan, Guide de l\'accessibilité (2026) (toilettes)', url: 'https://www.locronan-tourisme.bzh/wp-content/uploads/soazig-logeat/2026/08/Guide-de-laccessibilit%C3%A9-Locronan_compressed.pdf' },
   ],
   pois: [],
 };

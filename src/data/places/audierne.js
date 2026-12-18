@@ -255,6 +255,8 @@ export default {
     },
   ],
   videos: [],
+  // tags « En bref » de la section Y aller (toilettes : voir la source dans sources)
+  visit: { tags: [{ label: 'Toilettes adaptées', tone: 'free' }] },
   practical: [
     { icon: 'boat', title: 'Île de Sein', text: 'Les bateaux pour l\'île de Sein partent du port de Sainte-Evette, à l\'entrée d\'Audierne.' },
     { icon: 'hike', title: 'À vélo ou à pied', text: 'La voie verte du Youtar suit le Goyen sur 12 km, d\'Audierne à Pors-Péron, en passant par Pont-Croix.' },
@@ -391,6 +393,7 @@ export default {
     { label: "Wikipédia : Plouhinec (Finistère)", url: "https://fr.wikipedia.org/wiki/Plouhinec_(Finist%C3%A8re)" },
     { label: "Wikipédia : Audierne-Esquibien", url: "https://fr.wikipedia.org/wiki/Audierne-Esquibien" },
     { label: "Archives du Finistère, Aff mar à la Une ! : l'EAM d'Audierne ouvre ses portes", url: "https://archives.finistere.fr/histoires-animees/expositions-numeriques/aff-mar-la-une/leam-daudierne-ouvre-ses-portes" },
+    { label: 'Acceslibre : fiche de l\'office de tourisme Cap Sizun, bureau d\'Audierne (renseignée à 100 %) (toilettes)', url: 'https://acceslibre.beta.gouv.fr/app/29-audierne/a/office-du-tourisme/erp/office-de-tourisme-cap-sizun-pointe-du-raz-bureau-daudierne/' },
   ],
   pois: [],
 };

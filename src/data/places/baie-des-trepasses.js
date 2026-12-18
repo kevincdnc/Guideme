@@ -144,6 +144,8 @@ export default {
     },
   ],
   videos: [],
+  // tags « En bref » de la section Y aller (toilettes : voir la source dans sources)
+  visit: { tags: [{ label: 'Toilettes', tone: 'free' }] },
   practical: [
     { icon: 'hike', title: 'À pied', text: 'Le GR34 descend de la pointe du Raz jusqu\'à la plage, puis remonte vers la pointe du Van et la chapelle Saint-They.' },
     { icon: 'warn', title: 'Baignade', text: 'Plage exposée à la houle d\'ouest et aux courants : renseignez-vous sur place avant de vous baigner.' },
@@ -280,6 +282,7 @@ export default {
     { label: "Sarah Bernhardt : Ma double vie, chapitre XXIII (1907), Wikisource", url: "https://fr.wikisource.org/wiki/Ma_double_vie/23" },
     { label: "Hyacinthe Le Carguet, « La ville d'Is », Bulletin de la Société archéologique du Finistère, 1920, p. 3-25", url: 'https://societe-archeologique.du-finistere.org/bulletin/annee_1920.html' },
     { label: "H. Le Carguet : Traditions populaires sur les épidémies dans le Cap-Sizun (1893), transcription Cap-Sizun.com", url: "https://documents.cap-sizun.com/127-traditions-populaires-sur-les-epidemies-dans-le-cap-sizun.html" },
+    { label: 'Département du Finistère / Tout commence en Finistère, carte de l\'Espace naturel de la Pointe du Raz (2025), encart Pointe du Raz - Baie des Trépassés - Pointe du Van ; en appui, fiche Acceslibre « Toilettes publiques, route de la Baie, Plogoff » (entrée de plain-pied, largeur 80 cm ou plus) (toilettes)', url: 'https://www.toutcommenceenfinistere.com/wp-content/uploads/2026/03/2025-06-20-TCF-PdR-bloc-carte-web_compressed.pdf' },
   ],
   pois: [
   ],
