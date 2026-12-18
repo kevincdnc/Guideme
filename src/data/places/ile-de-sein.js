@@ -287,23 +287,7 @@ export default {
         url: "https://archive.org/details/lalgendedelamor00dottgoog/page/13/mode/1up"
       }
     },
-    {
-      kind: "Croyance",
-      title: "Les Crierien, les cris des naufragés",
-      paragraphs: [
-        "À Sein, on ne fermait les portes qu'à l'approche de la tempête. Elle s'annonçait par des sifflements, par un murmure lointain que les anciens reconnaissaient aussitôt : « Fermons les portes ! Écoutez les Crierien, le tourbillon les suit. »",
-        "Les Crierien, c'étaient les ombres des naufragés, leurs ossements restés sans sépulture. Ballottés par les éléments depuis leur mort, ils criaient leur désespoir et réclamaient une tombe."
-      ],
-      quote: {
-        text: "Ces Crierien sont les ombres, les ossemens des naufragés qui demandent la sépulture, désespérés d'être, depuis leur mort, balotés par les élémens."
-      },
-      truth: "Jacques Cambry note cette croyance lors de son enquête de 1794-1795. C'est le plus ancien témoignage écrit sur les croyances de l'île. On y retrouve une idée commune à toute la Basse-Bretagne : les noyés sans sépulture errent et se font entendre jusqu'à ce qu'on leur rende les devoirs funèbres.",
-      teller: "Rapporté par Jacques Cambry (enquête de 1794-1795, publiée en 1799)",
-      source: {
-        label: "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. 2, p. 252-253",
-        url: "https://archive.org/details/voyagedanslefini02camb/page/253/mode/1up"
-      }
-    },
+    { shared: 'crierien' },
     {
       kind: "Croyance",
       title: "Le bateau-sorcier des veuves",

@@ -461,7 +461,7 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
         ))}
 
         {/* 6 bis. Légendes & contes (récits transmis, à part des faits) */}
-        <Legends items={place.legends} linkify={linkify} currentId={currentId} onListen={listenOn ? (li) => readFrom(`lg-${li}-0`) : null} />
+        <Legends items={place.legends} placeId={place.id} linkify={linkify} currentId={currentId} onListen={listenOn ? (li) => readFrom(`lg-${li}-0`) : null} />
 
         {/* 8. En images : onglets ouverts dès le départ (archives d'abord) */}
         {hasMedia ? <MediaTabs place={place} onOpen={(items, i) => setLightbox({ items, start: i })} /> : null}

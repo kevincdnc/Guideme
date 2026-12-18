@@ -272,17 +272,7 @@ export default {
   ],
   videos: [],
   legends: [
-    {
-      kind: 'Tradition',
-      title: 'Quand on allait aux Glénan à pied',
-      paragraphs: [
-        "On raconte que les neuf îlots des Glénan formaient jadis une seule grande île, et que l'archipel tenait au continent. Autrefois, dit-on, on allait à pied de Beg-Meil à l'île aux Moutons, et la pointe de Trévignon touchait l'île Cigogne. Dès 1799, Jacques Cambry rapporte qu'« on allait jadis à pied sec » de Beg-Meil à l'île aux Moutons. Des marins lui affirment même avoir vu, à une demi-lieue à l'ouest de l'île aux Moutons, « un mur, une grande voûte faite de main d'homme à 26 pieds de profondeur sous l'eau », visible seulement par grand calme.",
-        "Chaque printemps, une procession sortait de l'église de Loctudy pour gagner l'une des îles en suivant une allée de grands arbres.",
-      ],
-      truth: "Il y a un fond de vérité : au Néolithique, le niveau de la mer était plus bas, d'environ six mètres en cinq mille ans, et la zone de l'archipel n'était pas insulaire, comme le montrent ses tombes du IVe millénaire avant notre ère. Mais cette époque est bien antérieure à toute procession chrétienne : la procession et l'allée d'arbres relèvent de la légende.",
-      teller: "Traditions rapportées par le géographe Élisée Reclus (1885) et le folkloriste Paul Sébillot",
-      source: { label: 'Wikipédia : Archipel des Glénan (citations de Reclus et de Sébillot)', url: 'https://fr.wikipedia.org/wiki/Archipel_des_Gl%C3%A9nan' },
-    },
+    { shared: 'glenan-a-pied' },
     {
       kind: 'Tradition',
       title: 'Le don du roi Gradlon',

@@ -150,24 +150,8 @@ export default {
   ],
   // Légendes & contes : récits transmis, à part des faits historiques (sources anciennes citées)
   legends: [
-    {
-      kind: "Légende",
-      title: "La barque des âmes",
-      paragraphs: [
-        "Au IVe siècle, le poète latin Claudien évoque un lieu, au bout de la Gaule, face à l'Océan, où Ulysse aurait appelé le peuple des morts. On y entend, écrit-il, la plainte des ombres qui volent avec un léger sifflement, et les paysans y voient passer de pâles fantômes.",
-        "Des auteurs byzantins racontent une autre histoire. Sur une côte de l'Occident, des pêcheurs sont réveillés la nuit par une puissance invisible. Ils trouvent sur le rivage une barque prête, qui s'enfonce sous le poids de passagers qu'on ne voit pas. Ils la mènent jusqu'à une île où des êtres invisibles comptent et interrogent les morts. Puis les pêcheurs rentrent chez eux.",
-        "En 1794, Jacques Cambry place ces deux récits ici, entre la baie des Trépassés, l'« enfer de Plogoff » et l'île de Sein. Pour lui, c'est sur cet angle de terre que les anciens plaçaient les portes de l'enfer."
-      ],
-      quote: {
-        text: "C'est là, dis-je, que l'imagination des anciens plaça les bouches de l'enfer."
-      },
-      truth: "Ni Claudien (Contre Rufin, fin du IVe siècle) ni les auteurs byzantins ne nomment la baie. Le récit de la barque des âmes vient de l'historien Procope (VIe siècle), repris au XIIe siècle par Jean Tzétzès, que cite Cambry : il parle d'une côte située face à l'île de « Brittia ». C'est Cambry, grand amateur d'antiquités celtiques, qui le rattache au cap Sizun. C'est son interprétation, pas une tradition recueillie sur place.",
-      teller: "Rapporté par Jacques Cambry (enquête de 1794-1795, publiée en 1799), d'après Claudien et Tzétzès",
-      source: {
-        label: "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. 2, p. 243-245",
-        url: "https://archive.org/details/voyagedanslefini02camb/page/243/mode/1up"
-      }
-    },
+    { shared: 'barque-des-ames' },
+    { shared: 'ville-d-ys' },
     {
       "kind": "Légende",
       "title": "Les seigneurs d’Ys à la messe de Laoual",
