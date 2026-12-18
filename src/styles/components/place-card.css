@@ -103,10 +103,6 @@
   -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 17L17 7M9 7h8v8'/%3E%3C/svg%3E") center / contain no-repeat;
   mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 17L17 7M9 7h8v8'/%3E%3C/svg%3E") center / contain no-repeat;
 }
-.tlx-now-body p .place-link {
-  color: var(--g-900) !important;
-  border-bottom-color: var(--ink-a40) !important;
-}
 /* ===== Liens vers les autres fiches : noirs, gras, soulignés (avec la petite flèche) ; bleus au survol ===== */
 .guide .place-link {
   font-weight: var(--fw-bold);

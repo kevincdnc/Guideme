@@ -320,15 +320,6 @@
   transition: transform .2s;
 }
 
-/* ── .tlx-* (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
-.tlx-now-kind svg {
-  flex: 0 0 auto;
-}
-.tlx-dot svg {
-  width: 13px;
-  height: 13px;
-}
-
 /* ── .prot (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
 .prot-logo svg {
   width: 100%;
@@ -1060,7 +1051,6 @@
 @keyframes geoFloat { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
 
 @keyframes geoRing { 0% { transform: scale(.3); opacity: .45; } 100% { transform: scale(1.2); opacity: 0; } }
-
 
 /* ── .gate ── */
 /* Pop-up du 11e « Déjà visité » sans compte (Auth.jsx, prop place) : maquette Figma « Web 382px » / « Mobile 356px ».

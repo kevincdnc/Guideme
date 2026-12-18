@@ -2178,10 +2178,6 @@
 .uniq-link:hover svg {
   transform: translateX(2px);
 }
-.tlx-pop .uniq-link {
-  margin: var(--sp-8) 0 0;
-  color: var(--g-900);
-}
 /* Fiche : sous les entrées de chapitre sur mobile, juste sous « Itinéraire » dans la colonne de droite sur ordinateur */
 .guide .uniq {
   margin-top: var(--sp-24);
@@ -2213,7 +2209,6 @@
   transition: width .18s ease, opacity .18s ease, margin .18s ease;
   display: none !important;
 }
-
 
 /* ── .chap-entries ── */
 /* Sous l'accroche : entrées de chapitre façon livre (les anecdotes en jaune à gauche, les Légendes en violet à droite), entre deux filets,
@@ -2475,229 +2470,6 @@
   }
 }
 
-/* ── .tlx-* ── */
-.tlx-axis {
-  position: relative;
-  height: 62px !important;
-  margin: 0 var(--sp-16) !important;
-}
-.tlx-line {
-  position: absolute;
-  left: 0;
-  right: 0;
-  border-radius: var(--r-xs);
-  overflow: hidden;
-  bottom: 13px;
-  height: 3px !important;
-  background: var(--ink-a8) !important;
-}
-.tlx-fill {
-  display: block;
-  height: 100%;
-  border-radius: inherit;
-  background: var(--g-300);
-  transition: width .35s cubic-bezier(.3,.9,.4,1);
-}
-.tlx-stops {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  position: absolute;
-  inset: 0;
-}
-.tlx-stops li {
-  position: absolute;
-  bottom: 0;
-  transform: translateX(-50%);
-}
-/* les dates s'écrivent au-dessus du point ; aux extrémités, calées sur le bord pour ne pas déborder */
-.tlx-stops button {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: var(--sp-8);
-  padding: 0 var(--sp-2);
-  border: 0;
-  background: none;
-  cursor: pointer;
-  color: var(--ink-3);
-  position: relative;
-}
-.tlx-dot {
-  width: 26px !important;
-  height: 26px !important;
-  margin-bottom: 1px !important;
-  display: grid !important;
-  place-items: center;
-  border-radius: 50%;
-  background: var(--g-0) !important;
-  border: 1.5px solid var(--ink-a14) !important;
-  color: var(--ink-3);
-  box-sizing: border-box;
-  transition: transform .2s, background .2s, color .2s, border-color .2s !important;
-}
-.tlx-stops li.is-past .tlx-dot {
-  background: var(--g-300) !important;
-  border-color: var(--g-300) !important;
-  color: var(--g-0);
-}
-.tlx-stops li.is-on .tlx-dot {
-  width: 32px !important;
-  height: 32px !important;
-  margin-bottom: calc(var(--sp-2) * -1) !important;
-  background: var(--y-500) !important;
-  border: 2px solid var(--g-900) !important;
-  box-shadow: 2px 2px 0 var(--g-900) !important;
-  color: var(--g-900);
-}
-.tlx-stops li.is-on .tlx-dot svg {
-  width: 14px;
-  height: 14px;
-}
-.tlx-stops button:hover .tlx-dot {
-  transform: scale(1.12);
-  color: var(--ink);
-}
-.tlx-more {
-  margin-top: var(--sp-12);
-}
-.tlx-info {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--sp-6);
-  padding: var(--sp-6) var(--sp-8) var(--sp-6) var(--sp-8);
-  border-radius: var(--r-sm);
-  border: 0;
-  background: var(--surface-2);
-  color: var(--ink);
-  font: var(--fw-semibold) var(--fs-sm)/var(--lh-none) var(--font);
-  cursor: pointer;
-}
-.tlx-info:hover,
-.tlx-more.is-open .tlx-info {
-  background: var(--g-900);
-  color: var(--on-dark);
-}
-.tlx-pop {
-  margin-top: var(--sp-12);
-  padding: var(--sp-12) var(--sp-16);
-  border-radius: var(--r-md);
-  background: var(--surface-2);
-  animation: tlxIn .2s ease;
-}
-.tlx-pop-k {
-  display: block;
-  margin-bottom: var(--sp-4);
-  font-size: var(--fs-xs);
-  font-weight: var(--fw-black);
-  letter-spacing: var(--ls-caps);
-  text-transform: uppercase;
-  color: var(--ink-3);
-}
-
-
-/* Option C : axe sans fond, puis une seule ligne (année, type, phrase, flèches) */
-.tlx-axis {
-  height: 32px !important;
-}
-.tlx-ends {
-  display: flex;
-  justify-content: space-between;
-  margin-top: var(--sp-8);
-  font-size: var(--fs-sm);
-  font-weight: var(--fw-semibold);
-  color: var(--ink-3);
-}
-.tlx-now {
-  display: flex;
-  align-items: flex-start;
-  gap: var(--sp-16);
-  margin-top: var(--sp-16);
-  padding-top: var(--sp-16);
-  border-top: 1px solid var(--g-200);
-}
-.tlx-now-year {
-  flex: none;
-  font: var(--fw-regular) var(--fs-4xl)/var(--lh-none) var(--font-brand);
-  color: var(--ink);
-  animation: tlxIn .3s ease;
-}
-.tlx-now-body {
-  flex: 1;
-  min-width: 0;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: var(--sp-6);
-  animation: tlxIn .3s ease;
-}
-.tlx-now-kind {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--sp-6);
-  font-size: var(--fs-xs);
-  font-weight: var(--fw-black);
-  letter-spacing: var(--ls-caps);
-  text-transform: uppercase;
-  color: var(--y-700);
-}
-.tlx-now-body > p {
-  margin: 0;
-  font-size: var(--fs-lg);
-  line-height: var(--lh-normal);
-  color: var(--ink);
-}
-.tlx-more {
-  margin-top: var(--sp-4);
-}
-.tlx-pop p {
-  margin: var(--sp-4) 0 0;
-  font-size: var(--fs-md);
-  line-height: var(--lh-normal);
-  color: var(--ink-2);
-}
-.tlx-nav {
-  flex: none;
-  display: flex;
-  gap: var(--sp-6);
-  margin-left: auto;
-}
-.tlx-nav button {
-  display: grid;
-  place-items: center;
-  width: 32px;
-  height: 32px;
-  padding: 0;
-  border-radius: 50%;
-  border: 0;
-  background: var(--g-100);
-  color: var(--ink);
-  cursor: pointer;
-}
-.tlx-nav button:hover:not(:disabled) {
-  background: var(--g-200);
-}
-.tlx-nav button:disabled {
-  color: var(--g-300);
-  cursor: default;
-}
-@media (max-width: 640px) {
-  .tlx-now {
-    flex-wrap: wrap;
-    gap: var(--sp-8) var(--sp-12);
-  }
-  .tlx-now-year {
-    font-size: var(--fs-3xl);
-  }
-  .tlx-now-body {
-    order: 3;
-    flex-basis: 100%;
-  }
-  .tlx-now-body > p {
-    font-size: var(--fs-base);
-  }
-}
-
 /* ── .ptip (suite) : placé ici pour passer après des règles de ce fichier, comme avant ── */
 .ptip em {
   font-style: normal;
@@ -2867,10 +2639,6 @@
   }
 }
 
-/* ── Animations ── */
-
-@keyframes tlxIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
-
 @keyframes goPop { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
 
 /* ── .minimap--btn ── */
@@ -2912,5 +2680,93 @@
     bottom: 8px;
     transform: none;
     opacity: 1;
+  }
+}
+
+/* ── .dates : dates clés en liste verticale (année · point sur un trait · phrase) ── */
+.dates-list {
+  list-style: none;
+  margin: var(--sp-8) 0 0;
+  padding: 0;
+}
+.date-row {
+  --date-col: calc(var(--sp-80) + var(--sp-40)); /* colonne des années */
+  position: relative;
+  display: grid;
+  grid-template-columns: var(--date-col) var(--sp-40) minmax(0, 1fr);
+  align-items: start;
+  padding: var(--sp-12) 0;
+}
+/* trait : relie les points, du premier au dernier */
+.date-row::before {
+  content: '';
+  position: absolute;
+  left: calc(var(--date-col) + var(--sp-20));
+  top: 0;
+  bottom: 0;
+  width: var(--sp-2);
+  transform: translateX(-50%);
+  background: var(--g-200);
+}
+.date-row:first-child::before {
+  top: var(--sp-24);
+}
+.date-row:last-child::before {
+  bottom: auto;
+  height: var(--sp-24);
+}
+.date-row:only-child::before {
+  display: none;
+}
+.date-year {
+  font-family: var(--font-title);
+  font-size: var(--fs-xl);
+  font-weight: var(--fw-bold);
+  line-height: var(--sp-24);
+  letter-spacing: var(--ls-snug);
+  color: var(--ink);
+  text-align: right;
+}
+.date-dot {
+  position: relative;
+  justify-self: center;
+  width: var(--sp-12);
+  height: var(--sp-12);
+  margin-top: var(--sp-6);
+  border: var(--sp-2) solid var(--g-400);
+  border-radius: var(--r-round);
+  background: var(--bg);
+}
+.date-row.is-first .date-dot {
+  border-color: var(--y-500);
+  background: var(--y-500);
+}
+.date-text {
+  margin: 0;
+  font-size: var(--fs-lg);
+  line-height: var(--lh-normal);
+  color: var(--ink-2);
+}
+/* mobile : le point à gauche, l'année au-dessus de la phrase */
+@media (max-width: 899px) {
+  .date-row {
+    grid-template-columns: var(--sp-24) minmax(0, 1fr);
+    column-gap: var(--sp-8);
+    row-gap: var(--sp-2);
+  }
+  .date-row::before {
+    left: var(--sp-12);
+  }
+  .date-dot {
+    grid-area: 1 / 1;
+  }
+  .date-year {
+    grid-area: 1 / 2;
+    font-size: var(--fs-lg);
+    text-align: left;
+  }
+  .date-text {
+    grid-area: 2 / 2;
+    font-size: var(--fs-base);
   }
 }

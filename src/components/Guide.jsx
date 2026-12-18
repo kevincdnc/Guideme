@@ -231,25 +231,7 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
     }, 120);
   };
 
-  // Textes de la fiche (histoire, anecdotes, « Le saviez-vous »), pour « En savoir plus » des repères
-  const timelineTexts = useMemo(() => [
-    ...(place.sections || []).flatMap((x) => [...(x.paragraphs || []), ...(x.anecdotes || []).map((a) => a.text)]),
-    place.funFact?.text,
-  ].filter(Boolean), [place]);
-  // « Lire le passage » d'un repère : ouvre l'histoire, va au paragraphe qui cite l'année et le surligne
-  const showYearText = (item) => {
-    setStoryOpen(true);
-    setTimeout(() => {
-      const root = document.querySelector('.guide');
-      const y = String(item.year).replace(/^v\.\s*/, '').trim();
-      const target = root && [...root.querySelectorAll('.story .para, .anec-card p, .funfact p')].find((el) => el.textContent.includes(y));
-      if (!target) return;
-      target.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      root.querySelectorAll('.is-flash').forEach((x) => x.classList.remove('is-flash'));
-      void target.offsetWidth; target.classList.add('is-flash');
-      setTimeout(() => target.classList.remove('is-flash'), 3200);
-    }, 120);
-  };
+
 
 
 
@@ -444,7 +426,7 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
         )}
 
         {/* 4. Repères (frise) puis anecdotes */}
-        {place.timeline?.length > 0 && <Timeline items={place.timeline} linkify={linkify} texts={timelineTexts} onMore={showYearText} />}
+        {place.timeline?.length > 0 && <Timeline items={place.timeline} linkify={linkify} />}
 
         {anecdoteSections.map((s) => (
           <AnecdoteList key={s.id} section={s} currentId={currentId} linkify={linkify} onListen={listenOn ? () => readFrom(`${s.id}-0`) : null} />
