@@ -215,6 +215,33 @@
   flex: none;
   width: 280px;
 }
+/* ordinateur : bouton en haut à droite, à côté de l'adresse ; les tags sur une ligne en dessous,
+   sur toute la largeur. Lignes plus aérées, comme le reste de la page. */
+@media (min-width: 900px) {
+  .go-block {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: start;
+    row-gap: var(--sp-16);
+    padding: var(--sp-24);
+  }
+  .go-block-info {
+    display: contents;
+  }
+  .go-block .place-address {
+    grid-area: 1 / 1;
+  }
+  .go-block .go-wrap {
+    grid-area: 1 / 2;
+    align-self: center;
+  }
+  .go-block .visit-tags {
+    grid-area: 2 / 1 / 3 / 3;
+  }
+  .go-card .practical--rows li {
+    padding: var(--sp-24);
+  }
+}
 /* mini-carte du bloc « Y aller » : mobile seulement (sur ordinateur, elle est dans la colonne de droite) */
 .go-map {
   display: none;
