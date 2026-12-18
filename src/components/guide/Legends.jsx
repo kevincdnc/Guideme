@@ -1,28 +1,12 @@
 // Fiche : légendes et contes.
-import { Fragment, useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import Icon from '../Icon.jsx';
 import { withAi } from '../../lib/mediaInfo.js';
-import { getPlace } from '../../data/placesLight.js';
-import { go } from '../links.jsx';
-
-const BASE = import.meta.env.BASE_URL;
-
-// Légende commune : liens vers les autres fiches où elle se raconte
-function AlsoTold({ legend, placeId }) {
-  const others = (legend.places || []).filter((id) => id !== placeId).map(getPlace).filter((p) => p?.available);
-  if (!others.length) return null;
-  return (
-    <p className="lg-also">
-      Cette légende se raconte aussi à :{' '}
-      {others.map((p, i) => <Fragment key={p.id}>{i > 0 && ' · '}<a href={`${BASE}lieu/${p.id}/`} onClick={(e) => go(e, p.id)}>{p.shortTitle}</a></Fragment>)}
-    </p>
-  );
-}
 
 // Légendes & contes : récits transmis (tradition orale, chansons, croyances), séparés des faits historiques.
 // Chaque récit : kind, title, paragraphs[], quote? { text, lang, translation }, teller, truth? (le fin mot), source { label, url }
 // premium: true = prévu pour une future offre payante (aucun verrou pour l'instant)
-function LegendCard({ legend, li, linkify, currentId, onListen, placeId }) {
+function LegendCard({ legend, li, linkify, currentId, onListen }) {
   const [open, setOpen] = useState(false);
   // récit en cours de lecture : la légende s'ouvre, le paragraphe lu est surligné
   const reading = currentId?.startsWith(`lg-${li}-`);
@@ -64,7 +48,6 @@ function LegendCard({ legend, li, linkify, currentId, onListen, placeId }) {
           {legend.source && <>{legend.teller ? ' · ' : ''}<a href={legend.source.url} target="_blank" rel="noopener noreferrer">{legend.source.label}<Icon name="external" size={12} /></a></>}
         </p>
       )}
-      <AlsoTold legend={legend} placeId={placeId} />
       <div className="lg-actions">
         {(rest.length > 0 || legend.quote || legend.truth || legend.teller) && (
           <button className="lg-more" onClick={() => setOpen((v) => !v)} aria-expanded={open}>
@@ -79,13 +62,13 @@ function LegendCard({ legend, li, linkify, currentId, onListen, placeId }) {
   );
 }
 
-export function Legends({ items, linkify, currentId, onListen, placeId }) {
+export function Legends({ items, linkify, currentId, onListen }) {
   if (!items?.length) return null;
   return (
     <section id="sec-legendes" data-nav="legendes" className="section legends" data-chap="Les Légendes">
       <div className="section-head"><h2>Les Légendes</h2>{onListen && <div className="anec-ctrls"><button className="listen-btn" onClick={() => onListen(0)}><Icon name="headphones" size={15} /> Écouter</button></div>}</div>
       <p className="lg-intro">Ce que l'on raconte ici depuis des générations : des récits transmis de bouche à oreille,<br className="lg-intro-br" /> recueillis par les conteurs et les érudits bretons.</p>
-      <div className="lg-list">{items.map((l, li) => <LegendCard key={l.title} legend={l} li={li} placeId={placeId} linkify={linkify} currentId={currentId} onListen={onListen ? () => onListen(li) : null} />)}</div>
+      <div className="lg-list">{items.map((l, li) => <LegendCard key={l.title} legend={l} li={li} linkify={linkify} currentId={currentId} onListen={onListen ? () => onListen(li) : null} />)}</div>
     </section>
   );
 }

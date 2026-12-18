@@ -1,6 +1,5 @@
 // Légendes communes à plusieurs fiches : écrites une seule fois ici, affichées sur chaque fiche de `places`.
 // Dans une fiche, `{ shared: '<id>' }` dans `legends` place la légende à cet endroit ; sinon elle s'ajoute à la fin.
-// Sur la fiche, une ligne « Cette légende se raconte aussi à : … » renvoie vers les autres fiches.
 // À modifier ici uniquement (le Studio les affiche sans pouvoir les modifier).
 export const SHARED_LEGENDS = {
   "ville-d-ys": {

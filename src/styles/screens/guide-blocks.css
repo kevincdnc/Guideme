@@ -2817,19 +2817,6 @@
   align-items: center;
   gap: var(--sp-4);
 }
-.lg-also {
-  margin: var(--sp-8) 0 0;
-  font-size: var(--fs-sm);
-  line-height: var(--lh-normal);
-  color: var(--lg-ink);
-}
-.lg-also a {
-  white-space: nowrap;
-  color: inherit;
-  font-weight: var(--fw-bold);
-  text-decoration: underline;
-  text-underline-offset: 2px;
-}
 .lg-card.has-img {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 38%;
