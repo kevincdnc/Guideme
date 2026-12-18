@@ -45,9 +45,9 @@
   "total": 189
  },
  "douarnenez": {
-  "part": 47,
-  "nouveaux": 161,
-  "total": 345
+  "part": 48,
+  "nouveaux": 178,
+  "total": 370
  },
  "locronan": {
   "part": 50,
@@ -60,14 +60,14 @@
   "total": 152
  },
  "concarneau": {
-  "part": 67,
-  "nouveaux": 107,
-  "total": 160
+  "part": 69,
+  "nouveaux": 129,
+  "total": 188
  },
  "pont-aven": {
-  "part": 36,
-  "nouveaux": 45,
-  "total": 125
+  "part": 42,
+  "nouveaux": 70,
+  "total": 166
  },
  "phare-ar-men": {
   "part": 58,
@@ -150,9 +150,9 @@
   "total": 20
  },
  "phare-penfret": {
-  "part": 84,
-  "nouveaux": 51,
-  "total": 61
+  "part": 86,
+  "nouveaux": 59,
+  "total": 69
  },
  "phare-kermorvan": {
   "part": 35,
@@ -205,24 +205,24 @@
   "total": 92
  },
  "ile-tristan": {
-  "part": 48,
-  "nouveaux": 83,
-  "total": 172
+  "part": 51,
+  "nouveaux": 94,
+  "total": 186
  },
  "plomarch": {
-  "part": 55,
-  "nouveaux": 88,
-  "total": 161
+  "part": 56,
+  "nouveaux": 98,
+  "total": 174
  },
  "allee-couverte-lesconil": {
   "part": 55,
-  "nouveaux": 65,
-  "total": 118
+  "nouveaux": 67,
+  "total": 122
  },
  "port-musee": {
-  "part": 62,
-  "nouveaux": 99,
-  "total": 159
+  "part": 64,
+  "nouveaux": 105,
+  "total": 165
  },
  "diable-du-juch": {
   "part": 52,
@@ -275,68 +275,68 @@
   "total": 117
  },
  "pointe-de-pen-hir": {
-  "part": 32,
-  "nouveaux": 50,
-  "total": 154
+  "part": 36,
+  "nouveaux": 59,
+  "total": 164
  },
  "camaret-tour-vauban": {
-  "part": 33,
-  "nouveaux": 75,
-  "total": 227
+  "part": 36,
+  "nouveaux": 90,
+  "total": 251
  },
  "alignements-lagatjar": {
   "part": 32,
-  "nouveaux": 43,
-  "total": 136
+  "nouveaux": 44,
+  "total": 137
  },
  "abbaye-landevennec": {
-  "part": 35,
-  "nouveaux": 76,
-  "total": 218
+  "part": 37,
+  "nouveaux": 91,
+  "total": 245
  },
  "grottes-de-morgat": {
-  "part": 40,
-  "nouveaux": 56,
-  "total": 140
- },
- "ile-vierge-crozon": {
-  "part": 43,
-  "nouveaux": 39,
-  "total": 90
- },
- "pointe-de-dinan": {
-  "part": 26,
-  "nouveaux": 24,
-  "total": 94
- },
- "huelgoat": {
-  "part": 32,
-  "nouveaux": 51,
+  "part": 46,
+  "nouveaux": 73,
   "total": 159
  },
- "mont-saint-michel-de-brasparts": {
-  "part": 37,
+ "ile-vierge-crozon": {
+  "part": 50,
   "nouveaux": 55,
-  "total": 150
+  "total": 110
+ },
+ "pointe-de-dinan": {
+  "part": 31,
+  "nouveaux": 32,
+  "total": 103
+ },
+ "huelgoat": {
+  "part": 38,
+  "nouveaux": 75,
+  "total": 197
+ },
+ "mont-saint-michel-de-brasparts": {
+  "part": 39,
+  "nouveaux": 64,
+  "total": 164
  },
  "trevarez": {
-  "part": 32,
-  "nouveaux": 46,
-  "total": 145
+  "part": 33,
+  "nouveaux": 50,
+  "total": 151
  },
  "enclos-pleyben": {
-  "part": 33,
-  "nouveaux": 58,
-  "total": 175
+  "part": 35,
+  "nouveaux": 65,
+  "total": 188
  },
  "archipel-glenan": {
-  "part": 40,
-  "nouveaux": 69,
-  "total": 174
+  "part": 43,
+  "nouveaux": 85,
+  "total": 196
  },
  "quimperle": {
-  "part": 42,
-  "nouveaux": 97,
-  "total": 229
+  "part": 45,
+  "nouveaux": 124,
+  "total": 274
  }
 }
