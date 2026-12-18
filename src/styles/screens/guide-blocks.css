@@ -1392,19 +1392,24 @@
 .go-btn.is-open {
   background: var(--g-900);
 }
+/* menu sur fond noir, comme les autres menus déroulants ; aligné à droite du bouton, assez large pour
+   garder chaque nom d'appli sur une ligne */
 .go-pop {
   position: absolute;
   z-index: 30;
-  left: 0;
+  left: auto;
   right: 0;
   top: calc(100% + 8px);
   display: flex;
   flex-direction: column;
   gap: var(--sp-2);
+  min-width: 100%;
+  width: max-content;
   padding: var(--sp-6);
   border-radius: var(--r-lg);
-  background: var(--g-0);
-  border: 1px solid var(--line);
+  background: var(--g-900);
+  color: var(--on-dark);
+  border: 1px solid var(--white-a8);
   box-shadow: var(--shadow-lg);
   animation: goPop .16s ease-out;
 }
@@ -1416,19 +1421,20 @@
   border-radius: var(--r-md);
   border: 0;
   background: none;
-  color: var(--ink);
+  color: var(--on-dark);
   font-weight: var(--fw-semibold);
   font-size: var(--fs-base);
   text-decoration: none;
+  white-space: nowrap;
 }
 .go-pop .go-app:hover {
-  background: var(--surface-2);
+  background: var(--white-a8);
 }
 .go-pop .go-app span {
   flex: 1;
 }
 .go-pop .go-app > svg:last-child {
-  color: var(--ink-3);
+  color: var(--white-a60);
 }
 .idc .go-wrap {
   margin-top: var(--sp-12) !important;
