@@ -702,8 +702,7 @@ export default function App() {
           {/* le fil d'Ariane est descendu dans la fiche, au-dessus du titre : l'espace pousse les boutons à droite */}
           <div className="crumbs-slot" />
           <button className="bar-btn" data-track="fiche-carte" onClick={() => goMapPlace(place.id)}><Icon name="map" size={17} /> Carte</button>
-          {/* la jauge du Finistère n'apparaît qu'après une première pépite cochée « Déjà visité » */}
-          {visited.length > 0 && <ProgressFlag region={landing} visited={visited} onSignIn={() => setSignIn('stats')} onAccount={(t = 0) => setAccount(t)} onExplore={() => openExplorer()} />}
+          <ProgressFlag region={landing} visited={visited} onSignIn={() => setSignIn('stats')} onAccount={(t = 0) => setAccount(t)} onExplore={() => openExplorer()} />
           <ProfileMenu onOpen={open} onAccount={(t = 0) => setAccount(t)} />
         </header>
       )}
