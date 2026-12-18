@@ -1142,24 +1142,23 @@ details.sources[open] > summary {
     overflow: hidden;
   }
   .guide--full .hero-strip-track {
-    height: calc(var(--sp-80) * 3);
+    height: calc(var(--sp-80) * 3 * 1.08); /* 259 px */
   }
   /* colonne de gauche descendue de 4 px : le bas du titre tombe sur le premier filet de la carte d'identité */
   .guide--full .guide-main {
     margin-top: var(--sp-4);
   }
-  /* Déjà visité + to-do à la largeur de la colonne de droite (carte d'identité), en haut de page comme dans
-     la barre de lecture : le bouton Déjà visité prend la place restante, texte et case centrés */
-  .guide--full .guide-top .guide-actions,
-  .guide--modal.guide--full .guide-bar.is-compact .bar-actions {
-    flex: none;
-    width: var(--aside-w);
+  /* 20 px de plus entre les photos et le contenu (les deux colonnes) */
+  .guide--full .guide-layout {
+    margin-top: var(--sp-20);
   }
+  /* Déjà visité à sa largeur naturelle (16 px à gauche, 20 px à droite), calé à droite contre le bouton to-do,
+     en haut de page comme dans la barre de lecture */
   .guide--full .guide-top .visit-btn,
   .guide--full .bar-actions .visit-btn {
-    flex: 1;
-    min-width: 0;
-    justify-content: center;
+    flex: none;
+    width: auto;
+    padding: 0 var(--sp-20) 0 var(--sp-16);
   }
   /* 3 photos de même largeur qui remplissent tout le bloc (2 filets blancs de 1 px entre elles) */
   .guide--full .hero-strip-item.hero-uni {

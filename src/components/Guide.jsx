@@ -246,7 +246,7 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
       <div className="guide-actions-left">
         <button role="checkbox" aria-checked={isVisited} className={`action-btn visit-btn has-pop ${isVisited ? 'is-checked' : ''}`} onClick={() => toggleVisited(place.id)}>
           <span className="visit-box">{isVisited && <svg className="draw-check" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" pathLength="1" /></svg>}</span>
-          {isVisited ? 'Visité' : "Je l'ai déjà visité"}
+          {isVisited ? 'Visité' : 'Déjà visité'}
           <span className="pop pop--btn" role="tooltip" aria-hidden="true"><b>{isVisited ? 'Lieu visité' : 'Marquer comme visité'}</b>{isVisited && <small>Cliquer pour retirer</small>}</span>
         </button>
         {!isVisited && <button className={`action-btn fav-btn has-pop ${isFav ? 'is-on' : ''}`} onClick={() => toggleFav(place.id)} aria-pressed={isFav} aria-label={isFav ? 'Retirer de ma to-do list' : 'Ajouter à ma to-do list'}>
@@ -274,7 +274,7 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
         <div className="bar-actions" role="group" aria-label="Mes drapeaux">
           <button role="checkbox" aria-checked={isVisited} className={`action-btn visit-btn ${isVisited ? 'is-checked' : ''}`} onClick={() => toggleVisited(place.id)}>
             <span className="visit-box">{isVisited && <svg className="draw-check" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" pathLength="1" /></svg>}</span>
-            {isVisited ? 'Visité' : "Je l'ai déjà visité"}
+            {isVisited ? 'Visité' : 'Déjà visité'}
           </button>
           {!isVisited && <button className={`action-btn fav-btn has-pop ${isFav ? 'is-on' : ''}`} onClick={() => toggleFav(place.id)} aria-pressed={isFav} aria-label={isFav ? 'Retirer de ma to-do list' : 'Ajouter à ma to-do list'}>
             <Icon name="star" size={20} stroke={2} />
