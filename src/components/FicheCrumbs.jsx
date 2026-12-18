@@ -101,7 +101,7 @@ export function MobileCrumbs({ place, onMap }) {
   const terr = (r) => <a href={`${BASE}pays/${r.id}/`}>{r.label}</a>;
   return (
     <nav className="mcrumbs" aria-label="Fil d'Ariane">
-      <a href={BASE} data-track="fil-carte" onClick={(e) => { if (plainClick(e)) { e.preventDefault(); onMap(); } }}><Icon name="map" size={14} /> Carte</a>
+      <a href={BASE} data-track="fil-carte" onClick={(e) => { if (plainClick(e)) { e.preventDefault(); onMap(); } }}>Carte</a>
       {gp && <>{sep}{terr(gp)}</>}
       {region && <>{sep}{terr(region)}</>}
       {sep}<span aria-current="page">{place.shortTitle}</span>
