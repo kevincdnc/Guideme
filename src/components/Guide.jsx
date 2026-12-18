@@ -240,7 +240,7 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
     if (i >= 0) speech.play(i);
   };
 
-  // Déjà visité · to-do (pas de bouton Partager : on partage le lien de la page) : sous le fil d'Ariane (mobile), au-dessus de la carte d'identité (ordinateur)
+  // Déjà visité · to-do (pas de bouton Partager : on partage le lien de la page) : sous le fil d'Ariane (mobile), à droite du fil d'Ariane au-dessus des photos (ordinateur)
   const actionsRow = (
     <div className="guide-actions guide-actions--split">
       <div className="guide-actions-left">
@@ -294,6 +294,8 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
 
       <div className="guide-scroll" ref={scroller}>
         {top}
+        {/* ordinateur : fil d'Ariane à gauche, Déjà visité / to-do à droite, au-dessus des photos */}
+        {full && <div className="guide-top">{crumbs}{actionsRow}</div>}
         <header className="hero-strip" ref={heroRef}>
           {heroTop}
           {allImages.length ? (
@@ -319,9 +321,9 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
 
         <div className="guide-layout">
         <div className="guide-main">
-        {/* 1. Fil d'Ariane, boutons (mobile ; sur ordinateur, au-dessus de la carte d'identité), titre, accroche */}
+        {/* 1. Fil d'Ariane et boutons (mobile ; sur ordinateur, au-dessus des photos), titre, accroche */}
         <div className="guide-head">
-          {crumbs}
+          {!full && crumbs}
           {!full && actionsRow}
           <h1>{place.title}</h1>
           <p className="guide-teaser">{place.teaser}</p>
@@ -481,7 +483,6 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
 
         <aside className="guide-aside">
           <div className="aside-stack">
-            {full && actionsRow}
             <IdentityCard place={place} onMap={onMap} onGo={() => goTo('pratique')} />
             <Medals records={place.records} onOpen={showRecordText} />
           </div>
