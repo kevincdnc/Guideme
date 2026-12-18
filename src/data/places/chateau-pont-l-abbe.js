@@ -235,7 +235,7 @@ export default {
     },
   ],
   practical: [
-    { icon: 'clock', title: 'Musée bigouden', text: "Fermé pour travaux de restauration ; réouverture annoncée pour 2027, sans date précise à ce jour. Vérifie avant de venir (02 98 66 00 40). Le château, qui abrite la mairie, se voit de l'extérieur toute l'année. Pendant les travaux, le musée propose des expositions hors les murs au centre culturel Le Triskell." },
+    { icon: 'clock', title: 'Musée bigouden', text: "Fermé pour restauration, réouverture annoncée en 2027 sans date précise : vérifie avant de venir (02 98 66 00 40). En attendant, expositions hors les murs au centre culturel Le Triskell. Le château, qui abrite la mairie, se voit de l'extérieur toute l'année." },
     { icon: 'car', title: 'Accès', text: "Pont-l'Abbé est à une vingtaine de kilomètres au sud-ouest de Quimper. Le château est en centre-ville, au bord de l'étang, à deux pas du pont habité." },
     { icon: 'hike', title: 'Balade', text: "Suis le chemin de halage le long de la rivière de Pont-l'Abbé, puis le GR34 vers Loctudy. Sur l'autre rive, les ruines de Lambour sont en accès libre. Au pied du château, le jardin des douves invite à une pause pique-nique." },
     { icon: 'users', title: 'Marché et fêtes', text: "Le jeudi, grand marché en centre-ville. En juillet, la Fête des brodeuses remplit la ville de costumes et de musique." },

@@ -246,7 +246,7 @@ export default {
   ],
   practical: [
     { icon: 'info', title: 'Office de tourisme', text: "Place de la Résistance, au pied du mont Frugy. Plans et circuits thématiques à suivre seul : légendes, jardins, bords de l'Odet." },
-    { icon: 'users', title: 'Visites guidées', text: "En été, la visite « Laissez-vous conter Quimper » (1h30) part de l'office de tourisme à 15h, du lundi au samedi, pour les rues médiévales, la cathédrale, l'ancien port et la Terre-au-Duc. Toute l'année, le service Ville d'art et d'histoire propose d'autres thèmes. Réservation en ligne sur quimper.bzh." },
+    { icon: 'users', title: 'Visites guidées', text: "En été, « Laissez-vous conter Quimper » (1h30) part de l'office de tourisme à 15h, du lundi au samedi : rues médiévales, cathédrale, ancien port, Terre-au-Duc. Toute l'année, d'autres thèmes avec Ville d'art et d'histoire. Réservation sur quimper.bzh." },
     { icon: 'hike', title: 'Balade au fil de l\'Odet', text: "Suis les quais et leurs passerelles fleuries, puis, depuis le quartier du Cap-Horn, le chemin de halage qui longe le fleuve sur deux kilomètres face au domaine de Lanniron." },
     { icon: 'clock', title: 'Festival de Cornouaille', text: "Chaque année en juillet : concerts, festoù-noz, concours de sonneurs et grand défilé. Les rues du centre sont alors très animées : mieux vaut venir à pied ou en bus." },
   ],

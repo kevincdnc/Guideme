@@ -220,6 +220,8 @@ export default {
       credit: 'France TV - ICI Bretagne, chaîne YouTube',
     },
   ],
+  // tags « En bref » de la section Y aller (toilettes : d'après l'info Accès ci-dessous)
+  visit: { tags: [{ label: 'Toilettes', tone: 'free' }] },
   practical: [
     { icon: 'car', title: 'Accès', text: 'Depuis Pont-l\'Abbé, prends la direction de Plomeur puis de Penmarc\'h par la D785, et tourne à droite vers la Torche. Grand parking et toilettes avant la pointe ; le stationnement sur les dunes est interdit.' },
     { icon: 'hike', title: 'À pied', text: 'Un sentier fait le tour de la pointe et passe devant le tumulus. Le GR34 longe le cordon dunaire vers Tronoën ; à marée basse, l\'estran relie la plage de Tronoën à la Torche.' },

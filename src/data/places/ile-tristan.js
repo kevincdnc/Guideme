@@ -310,7 +310,7 @@ export default {
     },
   ],
   practical: [
-    { icon: 'hike', title: 'Traversée à pied', text: "Départ de la cale du Guet, boulevard Camille-Réaud. Le passage à pied n'est autorisé qu'aux jours et heures du calendrier publié par la ville, selon les marées : c'est gratuit et sans réservation. Hors de ces créneaux, l'accès à l'île est interdit, sauf visites guidées. L'île rouvre au public à partir d'avril 2027." },
+    { icon: 'hike', title: 'Traversée à pied', text: "Départ de la cale du Guet, boulevard Camille-Réaud. Passage gratuit et sans réservation, seulement aux jours et heures du calendrier des marées publié par la ville ; sinon, accès interdit sauf visites guidées. Réouverture au public en avril 2027." },
     { icon: 'users', title: 'Visites guidées', text: "L'office de tourisme propose des visites commentées d'environ 2 heures, à pied à marée basse ou en bateau (20 personnes au plus), payantes et sur réservation au 02 98 92 13 35. Vérifie les dates avant de venir." },
     { icon: 'warn', title: 'Marée et sécurité', text: "La traversée se fait sous ta responsabilité. Surveille la montée de la mer pour ne pas rester bloqué sur l'île : dès qu'il y a de l'eau dans la passe, le courant interdit de traverser. Prévois des chaussures fermées et non glissantes." },
     { icon: 'info', title: 'Sur l\'île', text: "Reste sur les chemins pour protéger la flore. Les chiens sont interdits, il est interdit de fumer, et les bâtons de marche ne sont pas admis. Pique-nique possible sur les quais pendant les portes ouvertes." },

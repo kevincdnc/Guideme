@@ -278,9 +278,9 @@ export default {
   ],
   practical: [
     { icon: 'clock', title: 'Ouverture', text: "Site naturel et site archéologique en accès libre et gratuit, tous les jours, toute l'année. Compte 30 à 40 minutes pour les cuves, 1 h 30 à 2 heures pour tout le site et la ferme. Vérifie avant de venir sur le site de la Ville." },
-    { icon: 'car', title: 'Accès', text: "Rue des Plomarc'h, à l'est du port du Rosmeur, à Douarnenez. Deux parkings sont indiqués par la Ville : l'un rue des Plomarc'h, à environ 20 minutes à pied des cuves, l'autre plus proche, à environ 10 minutes. Pour les visites guidées, l'office de tourisme conseille le parking de la rue du Carrefour. Prévois de bonnes chaussures." },
+    { icon: 'car', title: 'Accès', text: "Rue des Plomarc'h, à l'est du port du Rosmeur. Deux parkings indiqués par la Ville : rue des Plomarc'h (20 min à pied des cuves) et un plus proche (10 min). Pour les visites guidées, l'office conseille celui de la rue du Carrefour. Prévois de bonnes chaussures." },
     { icon: 'hike', title: 'À pied', text: "Le sentier côtier (GR 34) traverse les Plomarc'h entre le Rosmeur et la plage du Ris, avec la vue sur la baie, l'île Tristan et le vieux port. Depuis le centre, le « chemin de la sardine » mène aussi aux cuves par le chemin des Plomarc'h." },
-    { icon: 'users', title: 'Visites guidées', text: "En été, l'office de tourisme du Pays de Douarnenez propose une balade commentée d'1 h 30 (vieilles maisons, lavoir, cuves à garum), au départ de l'aire de jeux des Plomarc'h. Tarifs indicatifs : 6,50 € adulte, 3,50 € enfant, gratuit jusqu'à 10 ans. Réservation à l'office de tourisme." },
+    { icon: 'users', title: 'Visites guidées', text: "En été, l'office de tourisme du Pays de Douarnenez propose une balade commentée d'1 h 30 (vieilles maisons, lavoir, cuves à garum) depuis l'aire de jeux des Plomarc'h. Environ 6,50 € adulte, 3,50 € enfant, gratuit jusqu'à 10 ans. Sur réservation." },
     { icon: 'warn', title: 'Sur place', text: "Reste sur les sentiers au bord de la falaise et ne descends pas dans les cuves. Ne nourris pas les animaux de la ferme : la Ville le demande pour leur santé." },
     { icon: 'info', title: 'Dormir sur place', text: "La Ville loue des gîtes aménagés dans les maisons de l'ancien village, au bord du GR 34 (fermés entre Noël et le Nouvel An). Renseignements : 02 98 92 75 41." },
   ],

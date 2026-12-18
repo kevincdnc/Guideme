@@ -23664,5 +23664,12 @@ export default [
       }
     ],
     "origin": "Livres anciens, 2e passe Cornouaille (décembre 2026)"
-  }
+  },
+  {
+    id: "raz-acces-detail",
+    place: "pointe-du-raz",
+    type: "note",
+    title: "Accessibilité : détails retirés du texte « Y aller » (raccourci à 3 lignes)",
+    text: "Texte complet d'origine : deux fauteuils roulants prêtés sur demande à la Maison de site ; le parking compte une quinzaine de places adaptées ; toilettes adaptées près du parking, de la Maison de site et du sémaphore ; sentier adapté aux personnes à mobilité réduite et aux poussettes ; il est conseillé d'être accompagné."
+  },
 ];

@@ -238,7 +238,7 @@ export default {
     { icon: 'car', title: 'Accès', text: "Depuis Quimper, prends la D20, la « route des Châteaux », vers Plomelin, puis descends jusqu'à la cale de Rossulien, où l'on peut se garer. Le site se découvre ensuite à pied le long de la rive." },
     { icon: 'hike', title: 'À pied', text: "Depuis la cale, le sentier longe la rive droite : moulin de Rossulien, vue sur Kerambleiz, puis le Rocher de la Pucelle, qui domine les Vire-Court. La commune propose aussi trois circuits balisés, dont « Au gré des marées » et « Entre deux moulins »." },
     { icon: 'warn', title: 'Prudence', text: "Le rocher du Saut de la Pucelle se rejoint par une petite sente non sécurisée, au-dessus de la rivière : tiens bien les enfants. Ne te baigne pas dans les Vire-Court, où le courant forme des tourbillons." },
-    { icon: 'boat', title: 'En bateau', text: "Les Vedettes de l'Odet proposent la croisière commentée sur la rivière au départ du vieux port de Bénodet (2, avenue de l'Odet), d'avril à fin septembre. Réservation conseillée : 02 98 57 00 58 ou aux offices de tourisme de Quimper et de Locronan. Vérifie horaires et marées avant de venir." },
+    { icon: 'boat', title: 'En bateau', text: "Les Vedettes de l'Odet proposent la croisière commentée au départ du vieux port de Bénodet (2, avenue de l'Odet), d'avril à fin septembre. Réservation conseillée au 02 98 57 00 58 ou aux offices de Quimper et Locronan. Vérifie horaires et marées." },
     { icon: 'pin', title: 'Plus haut sur l\'Odet', text: "En amont de Quimper, la même rivière n'est encore qu'un torrent : va voir les gorges du Stangala, à Ergué-Gabéric." },
   ],
   sources: [

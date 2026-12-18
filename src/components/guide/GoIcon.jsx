@@ -73,6 +73,21 @@ const GLYPHS = {
     body: <rect x="4.7" y="4.7" width="14.6" height="14.6" rx="3" transform="rotate(45 12 12)" fill="currentColor" />,
     knock: <path fill="none" stroke="black" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" d="M9.4 15.4v-2.6a2.2 2.2 0 0 1 2.2-2.2h4.2M13.7 8.4l2.2 2.2-2.2 2.2" />,
   },
+  // toilettes : homme et femme côte à côte
+  wc: {
+    body: (
+      <>
+        <circle cx="6.6" cy="3.8" r="2.1" fill="currentColor" />
+        <rect x="4.2" y="7" width="4.8" height="7.6" rx="1.5" fill="currentColor" />
+        <rect x="4.9" y="12.5" width="1.6" height="8.3" rx=".8" fill="currentColor" />
+        <rect x="6.7" y="12.5" width="1.6" height="8.3" rx=".8" fill="currentColor" />
+        <circle cx="17.4" cy="3.8" r="2.1" fill="currentColor" />
+        <path fill="currentColor" d="M16 7h2.8a1.3 1.3 0 0 1 1.25.95L21.9 15h-9l1.85-7.05A1.3 1.3 0 0 1 16 7Z" />
+        <rect x="15.7" y="14" width="1.6" height="6.8" rx=".8" fill="currentColor" />
+        <rect x="17.5" y="14" width="1.6" height="6.8" rx=".8" fill="currentColor" />
+      </>
+    ),
+  },
   // flèche de navigation : bouton « Lancer l'itinéraire »
   navigate: { body: <path fill="currentColor" stroke="currentColor" strokeWidth="1.4" strokeLinejoin="round" d="M19.8 4.2 4.6 10.4a.5.5 0 0 0 0 .9l6.2 1.9 1.9 6.2a.5.5 0 0 0 .9 0Z" /> },
   fire: { body: <path fill="currentColor" d="M12.4 2.2c.5 3.3 6.1 5.7 6.1 11.4a6.5 6.5 0 0 1-13 0c0-3 1.6-4.9 2.9-6.2.3 1.8 1.3 3 2.5 3.4-.6-3.5.2-6.4 1.5-8.6Z" /> },

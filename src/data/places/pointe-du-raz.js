@@ -233,10 +233,10 @@ export default {
   access: {
     level: 'oui',
     label: 'Sentier adapté',
-    text: "Depuis le parking, le chemin est plat jusqu'à la Maison de site. De là, le sentier central mène au sémaphore : 800 mètres en gravier compacté, avec quelques pentes naturelles, adapté aux personnes à mobilité réduite et aux poussettes. La navette dépose aussi devant le sémaphore. Deux fauteuils roulants sont prêtés sur demande à la Maison de site, et le parking compte une quinzaine de places adaptées. Toilettes adaptées près du parking, de la Maison de site et du sémaphore. Il est conseillé d'être accompagné.",
+    text: "Un chemin plat jusqu'à la Maison de site, puis 800 m de gravier compacté, avec quelques pentes, jusqu'au sémaphore : adapté aux fauteuils et aux poussettes. La navette dépose aussi au sémaphore. Fauteuils prêtés, places et toilettes adaptées. Mieux vaut venir accompagné.",
   },
   // tags « En bref » de la section Y aller (tone : free = vert, paid = jaune)
-  visit: { tags: [{ label: 'Entrée gratuite', tone: 'free' }, { label: 'Parking payant', tone: 'paid' }] },
+  visit: { tags: [{ label: 'Entrée gratuite', tone: 'free' }, { label: 'Parking payant', tone: 'paid' }, { label: 'Toilettes adaptées', tone: 'free' }] },
   practical: [
     {
       icon: 'car',

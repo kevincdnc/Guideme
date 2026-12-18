@@ -179,8 +179,8 @@ export function IdentityCard({ place, onMap, onGo }) {
 
 // Tags de visite (couleur selon le cas) : accessibilité, puis ceux de la fiche (visit.tags : { label, tone: 'free' | 'paid' })
 const ACCESS_TONE = { oui: 'free', partiel: 'paid', non: 'neutral' };
-// pictogramme d'un tag d'après son libellé (entrée, parking)
-const tagIcon = (label) => (/parking/i.test(label) ? 'parking' : /entrée|gratuit|tarif|billet/i.test(label) ? 'ticket' : null);
+// pictogramme d'un tag d'après son libellé (entrée, parking, toilettes)
+const tagIcon = (label) => (/parking/i.test(label) ? 'parking' : /toilettes|\bwc\b/i.test(label) ? 'wc' : /entrée|gratuit|tarif|billet/i.test(label) ? 'ticket' : null);
 export function VisitTags({ place }) {
   const tags = place.visit?.tags || [];
   if (!place.access && !tags.length) return null;

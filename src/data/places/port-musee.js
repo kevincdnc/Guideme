@@ -239,7 +239,7 @@ export default {
     },
   ],
   practical: [
-    { icon: 'clock', title: 'Horaires', text: "En juillet et août, tous les jours de 10 h à 18 h. D'avril à juin et de septembre à début novembre, de 10 h à 12 h 30 et de 14 h à 18 h, fermé le lundi. De mi-février à début avril, seul le musée à quai ouvre, de 13 h 30 à 17 h 30. Fermeture annuelle de novembre à mi-février, sauf vacances de Noël. Les bateaux à flot peuvent fermer pour travaux : vérifie avant de venir." },
+    { icon: 'clock', title: 'Horaires', text: "Juillet-août : tous les jours, 10 h-18 h. Avril-juin et septembre-début novembre : 10 h-12 h 30 et 14 h-18 h, sauf le lundi. Mi-février-début avril : musée à quai seul, 13 h 30-17 h 30. Fermé de novembre à mi-février, sauf à Noël. Bateaux à flot parfois fermés pour travaux." },
     { icon: 'info', title: 'Tarifs', text: "Billet unique musée et bateaux. À titre indicatif (2026) : adulte 11,50 €, réduit et 6-18 ans 5,50 €, famille 26 € en saison, un peu moins en basse saison. Le billet est valable toute la journée. Vérifie les tarifs sur port-musee.org avant de venir." },
     { icon: 'pin', title: 'Adresse', text: "Place de l'Enfer, 29100 Douarnenez. Tél. 02 98 92 65 20." },
     { icon: 'car', title: 'Accès', text: "Plusieurs parkings se trouvent à proximité du musée, le long du Port-Rhu. Le musée à quai et les bateaux à flot sont à quelques pas l'un de l'autre." },
