@@ -88,10 +88,18 @@ const SHOT = process.env.QA_SHOTS; // dossier où enregistrer les captures des �
     }
     return pts.join('\n  ');
   };
+  // Sur la machine d'intégration (sans carte graphique), la carte peut retenir l'affichage : Playwright attend alors
+  // une image qui ne vient pas, alors que l'avatar est visible et immobile. Dans ce cas seulement, on vérifie
+  // nous-mêmes qu'il est immobile, puis on clique directement dessus.
   try { await q.click('.profile-btn', { timeout: 15000 }); } catch (e) {
-    console.log('✗ avatar instable, positions successives :\n  ' + await avatarTrace(), '\n', logs.join(' | '));
-    await q.screenshot({ path: 'qa-avatar.png' }).catch(() => {});
-    throw e;
+    const trace = await avatarTrace(); const pos = trace.split('\n  ').map((l) => l.split(' ').slice(0, 2).join(' '));
+    if (pos.some((l) => l.startsWith('illisible')) || new Set(pos).size !== 1) {
+      console.log('✗ avatar instable, positions successives :\n  ' + trace, '\n', logs.join(' | '));
+      await q.screenshot({ path: 'qa-avatar.png' }).catch(() => {});
+      throw e;
+    }
+    console.log('  (affichage retenu, avatar immobile en ' + pos[0] + ' : clic direct)');
+    await q.$eval('.profile-btn', (btn) => btn.click());
   }
   await q.waitForTimeout(500);
   if (process.env.QA_ACCOUNTS) {
