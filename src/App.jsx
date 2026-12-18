@@ -17,6 +17,9 @@ const Auth = lazy(() => import('./components/Auth.jsx'));
 import Icon from './components/Icon.jsx';
 import TypeIcon from './components/TypeIcon.jsx';
 import { TYPE_ICONS } from './data/typeIcons.js';
+import { TAGS } from './data/meta.js';
+// tag d'un lieu (« ville ») → nom de son icône de type (« villes »)
+const typeOfTag = (id) => TAGS.find((t) => t.id === id)?.type || id;
 import Brand, { BrandLoader } from './components/Brand.jsx';
 import PlaceCard from './components/PlaceCard.jsx';
 import ProgressFlag from './components/ProgressFlag.jsx';
@@ -276,7 +279,7 @@ export default function App() {
     const nTot = region ? avail(region).length : 0;
     const text = region ? `${region.label} ${nIn === nTot ? 'complet' : `${nIn}/${nTot}`}` : 'Un pas de plus dans ta conquête du Penn-ar-Bed';
     setCheer(done ? { title: `${ZONE_SUBJECT[done.id] || `Le ${done.label}`} n'a plus de secrets pour toi !`, text: 'Territoire complété à 100 %.', big: true, region: REGIONS.includes(done) ? done : null }
-      : { title: name, text, type: place ? primaryTagOf(place) : null, region });
+      : { title: name, text, type: place ? typeOfTag(primaryTagOf(place)) : null, region });
     const t = setTimeout(() => setCheer(null), done ? 4600 : 3800);
     return () => clearTimeout(t);
   }, [visited]);
