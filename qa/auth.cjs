@@ -75,7 +75,25 @@ const SHOT = process.env.QA_SHOTS; // dossier où enregistrer les captures des �
     }).catch((e) => 'page illisible : ' + e.message));
     await q.screenshot({ path: 'qa-avatar.png' }).catch(() => {});
   }
-  await q.click('.profile-btn'); await q.waitForTimeout(500);
+  // diagnostic si l'avatar bouge sans cesse (clic impossible : « waiting for element to be stable »)
+  const avatarTrace = async () => {
+    const pts = [];
+    for (let i = 0; i < 6; i++) {
+      pts.push(await q.evaluate(() => {
+        const e = document.querySelector('.profile-btn'); const r = e.getBoundingClientRect(); const an = [];
+        for (let x = e; x; x = x.parentElement) for (const a of x.getAnimations ? x.getAnimations() : []) an.push(`${x.tagName}.${x.className}:${a.animationName || a.transitionProperty || 'anim'}:${a.playState}`);
+        return `${r.x.toFixed(1)},${r.y.toFixed(1)} ${r.width.toFixed(1)}×${r.height.toFixed(1)} ${an.join(' ; ')}`;
+      }).catch((err) => 'illisible : ' + err.message));
+      await q.waitForTimeout(200);
+    }
+    return pts.join('\n  ');
+  };
+  try { await q.click('.profile-btn', { timeout: 15000 }); } catch (e) {
+    console.log('✗ avatar instable, positions successives :\n  ' + await avatarTrace(), '\n', logs.join(' | '));
+    await q.screenshot({ path: 'qa-avatar.png' }).catch(() => {});
+    throw e;
+  }
+  await q.waitForTimeout(500);
   if (process.env.QA_ACCOUNTS) {
     console.log('\n— Visiteur, comptes ouverts');
     // l'écran de connexion est chargé à la demande : on lui laisse le temps d'arriver (machine d'intégration lente)
