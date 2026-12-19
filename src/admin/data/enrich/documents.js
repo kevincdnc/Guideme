@@ -2398,16 +2398,16 @@ export const DOCUMENTS = [
     "year": 2005,
     "pages": 415,
     "scanned": "2026-12-19",
-    "status": "En cours",
-    "missing": "Lus : chapitre VII (p. 158-187), index, et p. 12-13, 16-17, 40-41, 58-59, 98-111, 122-141, 152-155, 254-265, 320-321. Encore demandées : 76-77, 146-147, 194-195, 198-199, 204-205, 208-209, 212-227, 234-235, 238-239, 244-245, 282-283, 314-317, 348-349 ; p. 319 utile (Tronoën).",
+    "status": "Lu",
+    "missing": "Lu de façon ciblée (livre de 415 p.) : chapitre VII entier (p. 158-187), index, et les pages qui citent nos fiches. Manque la p. 318-319 (Tronoën, possible répression romaine).",
     "iconography": "Plans de fouilles (cuves des Plomarc'h, du Ris, de Lanévry, du Resto), carte des usines de salaison, photo de la base inscrite du Ris : figures sous droit d'auteur, repères seulement",
     "summary": "La synthèse de référence sur la Bretagne romaine, par l'archéologue qui a fouillé ou publié la plupart des sites du Finistère. Le chapitre sur la mer décrit la pêche, les coquillages, le sel gaulois, et surtout les usines de salaison et de garum de la baie de Douarnenez (Plomarc'h, Ris), de Plonévez-Porzay, de Crozon et du Pays bigouden.",
     "rating": {
       "score": 4,
       "verdict": "La meilleure source pour l'époque romaine, notre point faible ; très précise mais savante, à reformuler.",
       "criteria": [
-        ["Faits neufs pour nos fiches", "145 infos lues, dont 104 neuves, surtout pour Plomarc'h, Douarnenez, Locmaria-Quimper et Pont-Croix"],
-        ["Publié sur le site", "7 anecdotes ajoutées ou enrichies au chapitre VII, puis 2 nouvelles (Douarnenez) et 4 enrichies (Douarnenez, Pont-Croix, Tronoën, Plomarc'h)"],
+        ["Faits neufs pour nos fiches", "183 infos lues, dont 133 neuves, surtout pour Plomarc'h, Douarnenez, Locmaria-Quimper et Pont-Croix"],
+        ["Publié sur le site", "8 anecdotes nouvelles (Plomarc'h 2, Douarnenez 4, Pont-Croix, Sainte-Anne-la-Palud), 6 enrichies (Plomarc'h 2, Douarnenez, Pont-Croix, Tronoën, Ménez-Hom) et 2 passages du récit de Plomarc'h"],
         [
           "Matière pour de nouvelles fiches",
           "Moyenne : sites de salaison de Telgruc, Kerlaz, Plomodiern, Kerobestin (Combrit)"

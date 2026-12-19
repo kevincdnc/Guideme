@@ -78,7 +78,7 @@ export default {
       title: 'Une montagne sacrée et sa déesse',
       paragraphs: [
         "Au XIXe siècle, le naturaliste Bachelot de la Pylaie compte sur la montagne 21 monuments qu'il croit celtiques, en réalité préhistoriques. En 1892, Maurice Halna du Fretay décrit « les cromlechs du Menez-C'hom » ; sur le flanc sud du Yelc'h, le petit Menez-Hom, un grand cercle de pierres reste non daté. En 1935, le docteur Antoine Vourc'h signale huit mégalithes sur le versant sud, ainsi que des centaines de tombelles et cinq enceintes sur le versant nord, à Trégarvan.",
-        "En mai 1913, en hersant une lande de Kerguilly, à Dinéault, à 3,2 kilomètres du sommet, le cultivateur Jean Labat met au jour une tête de bronze. Vers 1928, il retrouve le corps, debout dans une cavité d'un mètre de profondeur. La statuette, d'environ 70 centimètres, représente une déesse casquée : son casque de type celtique porte une oie. Labat comparait son collier à celui de la Légion d'honneur. L'archéologue René Sanquer l'a publiée dans la revue Gallia en 1973.",
+        "En mai 1913, en hersant une lande de Kerguilly, à Dinéault, à 3,2 kilomètres du sommet, le cultivateur Jean Labat met au jour une tête de bronze. Vers 1928, il retrouve le corps, debout dans une cavité d'un mètre de profondeur. La statuette, d'environ 70 centimètres, représente une déesse casquée : son casque de type celtique porte une oie (un cygne, pour l'archéologue Patrick Galliou, qui y voit une Minerve). Pour Galliou, coulée à la cire perdue dans la première moitié du Ier siècle, c'est le seul bon exemple de grande statue de bronze connu en Armorique ; ses sandales en tôle de bronze ont disparu entre 1940 et 1945. Labat comparait son collier à celui de la Légion d'honneur. L'archéologue René Sanquer l'a publiée dans la revue Gallia en 1973.",
         "René Sanquer et Donatien Laurent l'ont rapprochée de Brigit, ou Brigantia, déesse celte de la force et des hauteurs ; d'autres l'ont comparée à Athéna, Minerve ou Sequana, et le celtologue Christian-Joseph Guyonvarc'h jugeait abusif de donner un nom irlandais à une effigie gallo-romaine. Acquise en 1972 par le musée de Bretagne, à Rennes, la « déesse du Menez-Hom » a une copie à Dinéault.",
       ],
     },
@@ -332,6 +332,7 @@ export default {
     { icon: 'warn', title: 'Site fragile', text: "Landes et tourbières protégées : ne cueille rien, ne fais pas de feu, reste sur les chemins. Parapente et aéromodélisme sont possibles mais réglementés." },
   ],
   sources: [
+    { label: "Patrick Galliou, L'Armorique romaine, nouvelle édition revue et augmentée, Brest, Armeline, 2005, p. 216-217 et 262" },
     { label: 'DREAL Bretagne : « Le Menez Hom, le belvédère du phare ouest », plan de paysage pour une route géologique', url: 'https://www.bretagne.developpement-durable.gouv.fr/IMG/pdf/fiche_menez-hom_rv_leger.pdf' },
     { label: 'DREAL Bretagne : liste des sites classés du Finistère (Menez-Hom, décret du 14 octobre 2004)', url: 'https://www.bretagne.developpement-durable.gouv.fr/IMG/pdf/liste_sites_classes_finistere.pdf' },
     { label: 'POP (Mérimée) : chapelle Sainte-Marie-du-Ménez-Hom, arc de triomphe et calvaire', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00090196' },

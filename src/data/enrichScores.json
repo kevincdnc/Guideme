@@ -41,13 +41,13 @@
  },
  "pont-croix": {
   "part": 53,
-  "nouveaux": 101,
-  "total": 192
+  "nouveaux": 100,
+  "total": 189
  },
  "douarnenez": {
   "part": 50,
-  "nouveaux": 216,
-  "total": 436
+  "nouveaux": 217,
+  "total": 437
  },
  "locronan": {
   "part": 51,
@@ -240,9 +240,9 @@
   "total": 202
  },
  "menez-hom": {
-  "part": 39,
-  "nouveaux": 92,
-  "total": 234
+  "part": 40,
+  "nouveaux": 96,
+  "total": 239
  },
  "sainte-anne-la-palud": {
   "part": 47,

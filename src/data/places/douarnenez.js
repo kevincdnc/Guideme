@@ -251,6 +251,7 @@ export default {
         { title: "Des thermes décorés de coquillages", text: "Au Ris, une autre usine romaine de salaison comptait sept cuves, en deux groupes de part et d'autre du ruisseau. Côté mer, une rampe servait, selon l'archéologue Patrick Galliou, à remonter au sec les filets pleins de poisson avant de les vider dans les bassins. À côté se dressaient une maison à mosaïques et des thermes du IIIe siècle, dont le décor associait des poissons peints à de vrais coquillages, palourdes, bigorneaux et olives de mer, incrustés dans le plâtre frais.", note: 7, theme: 'vie-autrefois' },
         { title: "Une rue sur une voie romaine", text: "La rue Jean-Jaurès suit le tracé d'une voie antique. Selon l'archéologue Patrick Galliou, c'était l'axe principal de la petite ville romaine, recoupé par des rues perpendiculaires, et elle rejoignait à deux kilomètres au sud-ouest la grande route de Carhaix à la pointe du Van. On ne connaît pas le nom antique de la ville.", note: 8, theme: 'patrimoine' },
         { title: "Les dieux de la pointe du Guet", text: "À la pointe du Guet, plusieurs édifices romains, dont l'un orné d'une mosaïque, ont livré une déesse-mère en pierre blanche de 45 centimètres et un bas-relief qui représente probablement Ésus, un dieu gaulois. Deux chapiteaux corinthiens ont aussi été trouvés place des Pêcheurs.", note: 7, theme: 'patrimoine' },
+        { title: "Un grand temple à Trogouzel", text: "À Trogouzel, à l'angle de deux voies anciennes, se dressait un grand temple romano-celtique de plus de trente mètres de diamètre, bâti entre 80 et 100 après J.-C. Pour l'archéologue Patrick Galliou, un tel monument suppose de grosses dépenses et une élite locale prospère, enrichie sans doute par les salaisons de la baie.", note: 7, theme: 'patrimoine' },
       ],
     },
   ],
@@ -595,7 +596,7 @@ export default {
     { icon: 'info', title: 'Office de tourisme', text: '1, rue du Docteur-Mével, à Douarnenez. Tél. 02 98 92 13 35.' },
   ],
   sources: [
-    { label: "Patrick Galliou, L'Armorique romaine, nouvelle édition revue et augmentée, Brest, Armeline, 2005, chapitre VII, p. 161-175 ; p. 103-105 et 255" },
+    { label: "Patrick Galliou, L'Armorique romaine, nouvelle édition revue et augmentée, Brest, Armeline, 2005, chapitre VII, p. 161-175 ; p. 103-105 et 255 ; p. 314" },
     { label: "Région Bretagne, livret du parcours « Pemp real a vo » (centenaire de la grève)", url: "https://patrimoine.bretagne.bzh/wp-content/uploads/Livret-Parcours-PEMP-REAL-A-VO.pdf" },
     { label: "Théo Bernard, « Soviets et salaires : les sardinières dans la grève de Douarnenez (novembre 1924-janvier 1925) », Cahiers d'histoire. Revue d'histoire critique, 2022", url: "https://journals.openedition.org/chrhc/19929" },
     { label: "Musée du Patrimoine, église Saint-Herlé de Ploaré", url: "https://museedupatrimoine.fr/saint-herle-de-ploare-church-finistere/1237.html?lang=fr" },

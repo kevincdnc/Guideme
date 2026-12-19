@@ -24433,4 +24433,68 @@ export default [
       }
     ]
   },
+  {
+    "id": "pont-croix-saint-joseph-pommes",
+    "place": "pont-croix",
+    "type": "anecdote",
+    "title": "Saint Joseph et les pommes",
+    "item": {
+      "title": "Saint Joseph et les pommes",
+      "text": "Dans le vitrail Renaissance de la chapelle du Rosaire, la Fuite en Égypte montre saint Joseph tendant son chapeau pour recevoir les pommes jaunes et rouges que les anges lui jettent du haut d'un arbre.",
+      "note": 7,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Sortie de la fiche le 19 décembre 2026 : la nouvelle anecdote « Une villa romaine à Kervénennec » (8) bat la plus faible (7), selon la règle des 15 anecdotes. Toujours ajoutable depuis le Studio. Sources : celles de la fiche."
+  },
+  {
+    "id": "gal-quimperle-sarcophage-pouldu",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "Le sarcophage des « fils de R. »",
+    "item": {
+      "title": "Le sarcophage des « fils de R. »",
+      "text": "Un sarcophage romain en plomb a été trouvé au Pouldu, à Clohars-Carnoët. Sur un fragment, on lit « R. FILIORVM » : l'archéologue Patrick Galliou propose, avec prudence, d'y voir la marque d'une petite entreprise familiale, « des fils de R. ». On connaît plus d'une vingtaine de sarcophages de plomb en Bretagne.",
+      "note": 6,
+      "theme": "patrimoine"
+    },
+    "sources": [
+      {
+        "label": "Patrick Galliou, L'Armorique romaine, Brest, Armeline, 2005, p. 194-195 et 218-219"
+      }
+    ],
+    "origin": "Livre « L'Armorique romaine » (Patrick Galliou, Armeline, 2005), décembre 2026 : lieu hors fiche (Le Pouldu), lieu de conservation inconnu"
+  },
+  {
+    "id": "gal-pont-aven-gres-groix-riec",
+    "place": "pont-aven",
+    "type": "anecdote",
+    "title": "Un sol antidérapant venu de Groix",
+    "item": {
+      "title": "Un sol antidérapant venu de Groix",
+      "text": "La villa romaine de Porte-Neuve, à Riec-sur-Bélon, a livré des fragments d'un grès à grenats venu de l'île de Groix. Selon l'archéologue Patrick Galliou, on ne l'avait pas choisi pour sa beauté : rugueux, il faisait un sol antidérapant, idéal pour paver les piscines froides des thermes.",
+      "note": 6,
+      "theme": "patrimoine"
+    },
+    "sources": [
+      {
+        "label": "Patrick Galliou, L'Armorique romaine, Brest, Armeline, 2005, p. 199 et 208-209"
+      }
+    ],
+    "origin": "Livre « L'Armorique romaine » (Patrick Galliou, Armeline, 2005), décembre 2026 : Riec n'a pas de fiche"
+  },
+  {
+    "id": "phare-eckmuhl-tumulus-rosmeur",
+    "place": "phare-eckmuhl",
+    "type": "note",
+    "title": "À vérifier : Tumulus de Rosmeur : monnaies de Trajan ou du IVe siècle ?",
+    "text": "Galliou (2005, d'après Harmois 1912) signale au tumulus de Rosmeur, à Penmarc'h, des sépultures avec des monnaies de Dioclétien et de Constantin et des pointes de javelines et de flèches, peut-être de militaires ou de fonctionnaires romains. Le livre Histoire du Pays bigouden (2002) parle de « 4 pièces de Trajan ». Peut-être deux trouvailles différentes. Rien n'est publié.",
+    "info": "gal-2005-i0213",
+    "origin": "Livre « L'Armorique romaine » (Patrick Galliou, Armeline, 2005), décembre 2026",
+    "sources": [
+      {
+        "label": "Patrick Galliou, L'Armorique romaine, Brest, Armeline, 2005, p. 348"
+      }
+    ]
+  },
 ];

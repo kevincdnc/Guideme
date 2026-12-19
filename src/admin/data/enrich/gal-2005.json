@@ -2089,6 +2089,539 @@
    "interet": "faible",
    "statut": "nouveau",
    "note": "Attention à l'homonymie : Sizun n'est pas le Cap Sizun."
+  },
+  {
+   "id": "gal-2005-i0201",
+   "page": "p. 210-211 (fig. 65)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-croix"
+    }
+   ],
+   "text": "À Kervenennec, à Pont-Croix, des fragments d'enduit peint sont incrustés de vrais coquillages (olives de mer, bigorneaux) pris dans le plâtre frais, mêlés à des couleurs vives. Ce décor, connu dans les thermes d'une dizaine de villas armoricaines, ornait selon les travaux de Cl. Le Loch et R. Sanquer le plafond des salles de bains froids : il devait se refléter dans l'eau des piscines.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Fiche pont-croix (« La déesse aux étoiles ») et réserve cap-pont-croix-thermes-romains-kervenenec : thermes et piscine froide, rien sur les coquillages. La fiche douarnenez a ce décor pour le Ris (anecdote note 7) : beau parallèle Pont-Croix / Douarnenez. Dessin des fragments : fig. 65 (gal-2005-p204)."
+  },
+  {
+   "id": "gal-2005-i0202",
+   "page": "p. 212",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-croix"
+    }
+   ],
+   "text": "Au début du IIIe siècle, on refait les sols de la villa de Kervenennec en dalles de calcaire et d'ardoise, sans doute apportées par mer. Les artisans les taillaient sur place, au marteau et à la scie, dans un petit bâtiment où ils ont laissé leurs déchets de travail et d'abondants restes de repas. Le pavement de la salle tiède (tepidarium) était en calcaire blanc, avec aux quatre coins un damier d'ardoise et de calcaire, et au centre un octogone encadrant un motif.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Le dallage du début du IIIe s. est déjà dans la fiche (d'après gal-2005-i0142). Nouveau : l'atelier des dalleurs et leurs restes de repas, l'origine marine des matériaux, le détail du pavement du tepidarium. Pavement reconstitué au Musée départemental breton (Quimper) selon la fiche."
+  },
+  {
+   "id": "gal-2005-i0203",
+   "page": "p. 209-210",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-croix"
+    }
+   ],
+   "text": "Quelques décennies après un premier décor « à cadres », certaines villas reçoivent un nouvel enduit aux couleurs froides (vert foncé, noir, violet) qui imite les veines du marbre ; c'était le cas à Kervenennec, à Pont-Croix. Pour Galliou, ce faux marbre permettait d'imiter à peu de frais les placages de marbre ou d'autres roches coûteuses.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Rien sur les enduits peints dans la fiche ni dans la réserve."
+  },
+  {
+   "id": "gal-2005-i0204",
+   "page": "p. 205",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-croix"
+    }
+   ],
+   "text": "Dans la salle chaude (caldarium) des thermes de Kervenennec, à Pont-Croix, on voit encore dans le ciment les lignes tracées à la truelle dans les joints frais : elles servaient à mieux faire tenir l'enduit d'étanchéité posé sur les murs.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Détail technique ; « on en distingue » au moment de la fouille, le site n'est pas visitable à notre connaissance."
+  },
+  {
+   "id": "gal-2005-i0205",
+   "page": "p. 215 (fig. 67)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-croix"
+    }
+   ],
+   "text": "La forge de Kervenennec, bâtie dans la seconde moitié du Ier siècle, est abandonnée et remblayée au début du IIIe siècle quand la villa s'agrandit. Son petit réservoir creusé dans l'argile, alimenté par une descente de toit et un canal souterrain, contenait beaucoup de clous et de fragments de métal, sans doute tombés lors du refroidissement des pièces forgées.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Complète gal-2005-i0141 (forge, canalisation, bac de trempe) : ajoute les dates et le contenu du réservoir. Galliou note aussi qu'à partir de la fin du IIIe s. on installe des forges dans les thermes abandonnés (Keradennec, Bosséno)."
+  },
+  {
+   "id": "gal-2005-i0206",
+   "page": "p. 245",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-croix"
+    }
+   ],
+   "text": "Au IVe siècle, quand le commerce reprend après la crise, la villa de Kervenennec, à Pont-Croix, reçoit une vingtaine de vases décorés d'Argonne (nord-est de la Gaule), ornés à la molette : un témoin de ce « mouvement vers le Nord » des échanges.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Va avec gal-2005-i0144 (réoccupation tardive jusqu'au début du Ve s.). La fiche dit « habitée jusqu'au début du Ve siècle » sans ce détail."
+  },
+  {
+   "id": "gal-2005-i0207",
+   "page": "p. 225",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-croix"
+    }
+   ],
+   "text": "Kervenennec, à Pont-Croix, fait partie des sites romains qui ont livré des fusaïoles, petites rondelles percées taillées dans des tessons, qui lestaient le fuseau des fileuses : le filage se faisait à la maison, par les femmes.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Peu marquant seul ; à garder en complément."
+  },
+  {
+   "id": "gal-2005-i0208",
+   "page": "p. 217",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "reserve-cap-sizun"
+    },
+    {
+     "kind": "lieu",
+     "name": "Kerguerriec",
+     "commune": "Goulien"
+    }
+   ],
+   "text": "À Kerguerriec, en Goulien, on a trouvé des creusets de bronzier : pour Galliou, ils montrent que les grands domaines ruraux réparaient eux-mêmes leurs objets de bronze sur place, sans faire appel aux artisans des villes.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "gal-2005-i0135 cite déjà un mors de cheval à Kerguerriec ; gou-2001 et lcg-bsaf (tumulus, substructions) ne parlent pas de creusets. Pas de fiche Goulien : réserve-cap-sizun ou futur lieu."
+  },
+  {
+   "id": "gal-2005-i0209",
+   "page": "p. 316",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-de-sein"
+    }
+   ],
+   "text": "Au IIe siècle apparaissent en Armorique de petits établissements d'une ou deux pièces, aux murs pourtant ornés d'enduits peints, dans des zones pauvres ou jusque sur les îles de l'Atlantique et de la Manche : Galliou cite Sein, Molène et Lavret, près de Bréhat. Il y voit le signe d'une forte poussée démographique et du défrichement de terres nouvelles.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Fiche ile-de-sein : monnaie d'Antonin le Pieux (1889) et briques à rebords au Rojou = « établissement romain » selon Le Carguet. Galliou confirme et situe ce peuplement au IIe s. (Antonin règne 138-161) : bon recoupement pour l'anecdote existante."
+  },
+  {
+   "id": "gal-2005-i0210",
+   "page": "p. 234",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "Galliou range Audierne parmi les havres modestes de l'Ouest gaulois, à côté de Brest, Landerneau ou Morlaix, où les navires de commerce pouvaient mouiller à l'occasion.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Fiche audierne : rien sur l'Antiquité ; les cuves du port sont déjà notées (gal-2005-i0055)."
+  },
+  {
+   "id": "gal-2005-i0211",
+   "page": "p. 282",
+   "dests": [],
+   "text": "Les « ossaria », pierres percées d'un large trou central, sont particulièrement nombreuses dans le Morbihan et le Cap Sizun (Lecornec et Saujot-Besnier, 2002). Galliou reste prudent : aucun n'a été retrouvé en place avec des os incinérés, et leur usage funéraire reste incertain.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Concerne le Cap Sizun (pas de lieu précis). Aucune fiche ne parle d'ossaria : à présenter comme hypothèse si on l'utilise."
+  },
+  {
+   "id": "gal-2005-i0212",
+   "page": "p. 222",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "usine-a-galets-treguennec"
+    },
+    {
+     "kind": "fiche",
+     "id": "tronoen"
+    }
+   ],
+   "text": "Vers 1850, on a mis au jour dans la palue de Tréguennec un four de potier qui, d'après celui qui l'a trouvé, était plein de statuettes en terre blanche. Galliou juge possible qu'il ait cuit des figurines de Vénus, de déesses-mères ou de béliers ; elles sont conservées au musée des Antiquités nationales (Saint-Germain-en-Laye).",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "gal-2005-i0147 (p. 255) : atelier signalé par du Chatellier en 1856, hypothèse prudente ; hpb-2002 affirmatif. Nouveau : « plein de statuettes » selon l'inventeur, date vers 1850, musée. Galliou dit « il est possible » : à garder au conditionnel."
+  },
+  {
+   "id": "gal-2005-i0213",
+   "page": "p. 348",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "tumulus de Rosmeur",
+     "commune": "Penmarc'h"
+    }
+   ],
+   "text": "Au tumulus de Rosmeur, à Penmarc'h, on a trouvé dans la terre (Harmois, 1912) plusieurs sépultures avec des monnaies de Dioclétien et de Constantin et des pointes de javelines et de flèches. Pour Galliou, ces objets du IVe siècle pourraient signaler la présence de militaires ou de fonctionnaires romains.",
+   "interet": "moyen",
+   "statut": "contradiction",
+   "note": "hpb-2002 : « tumulus de Rosmeur (4 pièces de Trajan) ». Galliou : monnaies de Dioclétien et Constantin. Peut-être deux trouvailles différentes : à vérifier avant usage. Pas de fiche Penmarc'h proprement dite (rochers-saint-guenole, phare-eckmuhl ne parlent pas de Rosmeur)."
+  },
+  {
+   "id": "gal-2005-i0214",
+   "page": "p. 314",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Le temple de Trogouzel, près de Douarnenez, bâti entre 80 et 100 après J.-C., mesurait plus de trente mètres de diamètre. Pour Galliou, un tel monument suppose des sommes considérables, publiques ou privées, et la prospérité de l'élite locale.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "gal-2005-i0115 : « grand temple romano-celtique » sans date ni taille ; mdv-1995 : fanum fouillé en 1979, occupation dès les derniers siècles av. J.-C. Rien dans la fiche douarnenez. Aucune trace visible signalée."
+  },
+  {
+   "id": "gal-2005-i0215",
+   "page": "p. 224",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Parmi les très rares tissus anciens conservés en Bretagne, Galliou cite le sac de lin qui protégeait le dépôt de l'âge du Bronze de Tréboul, à Douarnenez, et, pour l'époque romaine, le fragment d'étoffe brodée d'or du cercueil de plomb de Douarnenez.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Le tissu d'or du cercueil est déjà dans l'anecdote « La dame au cercueil de plomb » (deja). Le sac de lin du dépôt de Tréboul est nouveau (âge du Bronze, pas romain)."
+  },
+  {
+   "id": "gal-2005-i0216",
+   "page": "p. 225",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    }
+   ],
+   "text": "Aux Plomarc'h, à Douarnenez, on a trouvé un beau fuseau en os, outil des fileuses.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Fiche plomarch : mobilier riche (sigillée, balances, perles), pas de fuseau."
+  },
+  {
+   "id": "gal-2005-i0217",
+   "page": "p. 238",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    },
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "On a parfois pensé que Caius Varenius Varus, « patron » des citoyens romains du pagus de Douarnenez, faisait du commerce avec la Bretagne insulaire ; Galliou souligne que rien ne vient appuyer cette hypothèse.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Garde-fou utile : ne pas présenter Varenius comme commerçant avec l'Angleterre."
+  },
+  {
+   "id": "gal-2005-i0218",
+   "page": "p. 283 (fig. 87)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Une urne double, une urne cinéraire placée dans une autre, a été mise au jour à Tréboul, à Douarnenez.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Seulement la légende de la fig. 87 ; pas de date ni de contexte dans le texte lu."
+  },
+  {
+   "id": "gal-2005-i0219",
+   "page": "p. 146",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Dans la première moitié du IIIe siècle, les thermes du Ris, à Douarnenez, étaient décorés d'animaux marins peints, comme ceux de Keradennec en Saint-Frégant.",
+   "interet": "faible",
+   "statut": "deja",
+   "note": "Fiche douarnenez (anecdote du Ris, note 7) : « poissons peints » et coquillages. Date confirmée."
+  },
+  {
+   "id": "gal-2005-i0220",
+   "page": "p. 194-195 et 218-219 (fig. 62)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    },
+    {
+     "kind": "lieu",
+     "name": "Le Pouldu",
+     "commune": "Clohars-Carnoët"
+    }
+   ],
+   "text": "Un sarcophage romain en plomb a été trouvé au Pouldu, à Clohars-Carnoët. Un fragment de ses plaques porte une inscription, R. FILIORVM, que Galliou propose de lire comme la marque d'une petite entreprise familiale (« des fils de R. »), mais il reste prudent (« si c'est bien ainsi qu'il faut l'interpréter »). On connaît plus d'une vingtaine de sarcophages de plomb en Bretagne.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Aucune mention ailleurs (gal-2005-i0057 cite le Pouldu seulement comme site possible de salaison). Lecture de l'inscription = hypothèse. Lieu de conservation non indiqué dans les pages lues."
+  },
+  {
+   "id": "gal-2005-i0221",
+   "page": "p. 76",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Pour Galliou, la plupart des villes de l'Armorique romaine naissent dans les premières décennies du Ier siècle, au fond des baies et des rias, là où les routes franchissent les rivières côtières au premier gué ou au premier pont : il cite Quimperlé, avec Saint-Brieuc, Lannion, Morlaix et Landerneau.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Complète gal-2005-i0132 (bourgade au passage de l'Ellé). Fiche quimperle : rien sur l'époque romaine."
+  },
+  {
+   "id": "gal-2005-i0222",
+   "page": "p. 199 et 208-209",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    },
+    {
+     "kind": "lieu",
+     "name": "villa de Porte-Neuve",
+     "commune": "Riec-sur-Bélon"
+    }
+   ],
+   "text": "La villa de Porte-Neuve, à Riec-sur-Bélon, a livré des fragments d'un grès à grenats venu de l'île de Groix. Galliou note que cette pierre n'a pas été choisie pour sa beauté : rugueuse, elle offrait un sol antidérapant, idéal pour paver les piscines froides des thermes. La villa avait aussi des enduits peints du style « à cadres » (fin IIe-début IIIe siècle).",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Rien sur Porte-Neuve dans les fiches, l'enrichissement ni la réserve. Pas de fiche Riec : pont-aven (commune voisine) ou futur lieu. Aucune trace visible signalée."
+  },
+  {
+   "id": "gal-2005-i0223",
+   "page": "p. 146 et 205",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "À Concarneau, la villa du Vuzit avait des fondations de plus de deux mètres de profondeur sous ses contreforts, et celle du Questel des murs peints de panneaux blancs encadrés de filets jaunes, verts et noirs, dans le style « à cadres » de la fin du IIe siècle.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Complète gal-2005-i0140 (dates de fondation). Fiche concarneau : rien sur l'époque romaine."
+  },
+  {
+   "id": "gal-2005-i0224",
+   "page": "p. 226",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Le souterrain gaulois de Lamphily, à Concarneau, a livré des contrepoids d'argile de métier à tisser vertical : on tissait déjà ainsi à l'âge du Fer.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Âge du Fer, pas romain."
+  },
+  {
+   "id": "gal-2005-i0225",
+   "page": "p. 214-216 (fig. 66)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimper"
+    }
+   ],
+   "text": "À Kermoisan (Kermoysan), à Quimper, un atelier de réduction du minerai de fer a été en partie détruit par la construction d'un lotissement (fouille Le Bihan et Galliou, 1974). On y a reconnu des fosses ovales pour griller le minerai et trois bas-fourneaux d'environ 1,20 m, ainsi que des fragments de barres de fer semblables aux lingots-monnaies (currency bars) de Grande-Bretagne.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "gal-2005-i0123 cite seulement « bas fourneaux à Kermoysan ». Galliou écrit Kermoisan (texte) et Kermoysan (fig. 66)."
+  },
+  {
+   "id": "gal-2005-i0226",
+   "page": "p. 226",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "locmaria-quimper"
+    }
+   ],
+   "text": "Près des thermes de Roz-Avel, à Quimper, une cuve carrée a peut-être servi à un foulon (teinturier-dégraisseur de tissus), métier souvent installé près des bains pour l'eau et l'urine qu'il utilisait. Galliou le présente comme une simple possibilité.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Hypothèse. Complète gal-2005-i0128 (thermes de Roz-Avel)."
+  },
+  {
+   "id": "gal-2005-i0227",
+   "page": "p. 283",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimper"
+    }
+   ],
+   "text": "Dans certaines urnes cinéraires de Quimper (comme à Vannes ou Carhaix), on retrouve des gouttes de verre fondu : les flacons de parfum versés dans les flammes du bûcher ont fondu avec le défunt.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": null
+  },
+  {
+   "id": "gal-2005-i0228",
+   "page": "p. 220",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimper"
+    }
+   ],
+   "text": "Quimper fait partie des sites où l'on a signalé des fours de potier romains, circulaires ou ovales, qui ne servaient sans doute qu'une petite zone autour d'eux.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": null
+  },
+  {
+   "id": "gal-2005-i0229",
+   "page": "p. 198",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "grottes-de-morgat"
+    }
+   ],
+   "text": "Le calcaire est rare en Bretagne, et donc la chaux du mortier. En étudiant le mortier de la villa de Keradennec (Saint-Frégant, Léon), on y a trouvé des fossiles qui n'existent que dans les poches de calcaire dévonien des presqu'îles de Crozon et de Plougastel : la chaux venait de là, par mer puis par la route.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Fait général sur la presqu'île de Crozon ; pas de lieu précis de four antique à Crozon dans le texte."
+  },
+  {
+   "id": "gal-2005-i0230",
+   "page": "p. 199",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "anse de Tréseulom",
+     "commune": "Argol"
+    },
+    {
+     "kind": "lieu",
+     "name": "Goaz-an-eyet",
+     "commune": "Pont-de-Buis"
+    }
+   ],
+   "text": "Sur les bords de l'Aulne, une grande fosse tapissée de tuiles et remplie de chaux à Tréseulom (Argol) et un four à chaux à Goaz-an-eyet (Pont-de-Buis), réutilisé pour une sépulture du IVe siècle, témoignent du commerce de la chaux.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Pas de fiche Argol ; abbaye-landevennec est proche mais pas citée."
+  },
+  {
+   "id": "gal-2005-i0231",
+   "page": "p. 205",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "La Boissière",
+     "commune": "Lanvéoc"
+    }
+   ],
+   "text": "Un fil à plomb de maçon romain a été trouvé à La Boissière, en Lanvéoc.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Complète gal-2005-i0161 (La Boissière)."
+  },
+  {
+   "id": "gal-2005-i0232",
+   "page": "p. 214",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "huelgoat"
+    }
+   ],
+   "text": "Pour Galliou, les observations de l'équipe de sir Mortimer Wheeler sur le murus gallicus du camp d'Artus, à Huelgoat, attestent la vitalité de l'industrie du fer chez les Osismes avant la conquête.",
+   "interet": "faible",
+   "statut": "deja",
+   "note": "Fiche huelgoat : anecdote « Wheeler au camp d'Artus » et murus gallicus. Lien avec le fer = complément léger."
+  },
+  {
+   "id": "gal-2005-i0233",
+   "page": "p. 216-217",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "menez-hom"
+    }
+   ],
+   "text": "La grande statuette de Kerguilly (Dinéault), 70 cm, découverte en 1913, a été coulée à la cire perdue dans la première moitié du Ier siècle ; c'est pour Galliou le seul bon exemple de grande statuaire de bronze en Armorique. Elle était chaussée de sandales ; cette partie, en tôle de bronze, a disparu entre 1940 et 1945.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Fiche menez-hom : 70 cm, 1913, Sanquer. Nouveau : cire perdue, datation, « seul bon exemple », partie perdue en 1940-1945 (à rapprocher de bsaf-articles-2026 : statuette enterrée par le Dr Vourc'h de 1940 à 1945). Ici Galliou parle d'un « oiseau prêt à s'envoler » (cf. réserve menez-hom-kerguilly-cimier)."
+  },
+  {
+   "id": "gal-2005-i0234",
+   "page": "p. 199",
+   "dests": [],
+   "text": "Malgré l'abondance des schistes ardoisiers en Bretagne, l'ardoise n'est exploitée que tardivement à l'époque romaine (pas avant la fin du IIe siècle) et ne sert jamais à couvrir les toits : on l'emploie en dallages ou en placages muraux.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Fait général piquant pour une région d'ardoise ; utile pour Kervenennec (dallages d'ardoise)."
+  },
+  {
+   "id": "gal-2005-i0235",
+   "page": "p. 219",
+   "dests": [],
+   "text": "La toiture d'un petit bâtiment romain comme celui du Valy-Cloistre (La Roche-Maurice) demandait environ 3 000 tuiles plates et autant de couvre-joints, soit dix-huit tonnes de terre cuite.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Hors zones prioritaires ; ordre de grandeur réutilisable."
+  },
+  {
+   "id": "gal-2005-i0236",
+   "page": "p. 238",
+   "dests": [],
+   "text": "Aucune épave de navire romain n'a été trouvée en Armorique ; le seul « navire » antique connu est une pirogue monoxyle exhumée à Ancenis.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Général."
+  },
+  {
+   "id": "gal-2005-i0237",
+   "page": "p. 316",
+   "dests": [],
+   "text": "D'après les céramiques ramassées en prospection, on compte près de 5 000 sites habités au IIe siècle en Armorique, chiffre que Galliou juge bien en dessous de la réalité. C'est aussi vers 140-160 que l'industrie des salaisons et du garum connaît sa grande expansion.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Date d'expansion des salaisons cohérente avec gal-2005-i0075 et i0166 (début IIe s. pour les débuts)."
+  },
+  {
+   "id": "gal-2005-i0238",
+   "page": "p. 348-349",
+   "dests": [],
+   "text": "Au IVe siècle, sept fibules « cruciformes » de type militaire, des boucles de ceinturon et des monnaies d'or (solidi) trouvées dans l'ouest de la péninsule pourraient signaler des soldats, comme les Mauri Osismiaci stationnés à Osismis (Brest).",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Général ; Brest hors fiches."
   }
  ],
  "photos": [
@@ -2388,6 +2921,119 @@
     {
      "kind": "fiche",
      "id": "menez-hom"
+    }
+   ]
+  },
+  {
+   "id": "gal-2005-p201",
+   "page": "p. 147",
+   "kind": "photo",
+   "caption": "Fig. 44 : Plan général de la villa de Keradennec en Saint-Frégant (F.), phase du IIIe siècle (d'après R. Sanquer).",
+   "shows": "Plan d'une villa à cour carrée.",
+   "dests": []
+  },
+  {
+   "id": "gal-2005-p202",
+   "page": "p. 195",
+   "kind": "photo",
+   "caption": "Fig. 62 : Fragment inscrit du sarcophage de plomb de Clohars-Carnoët (F.) (d'après R. Sanquer).",
+   "shows": "Dessin d'une plaque de plomb avec quelques lettres incisées (lecture difficile sur le cliché).",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ]
+  },
+  {
+   "id": "gal-2005-p203",
+   "page": "p. 209",
+   "kind": "photo",
+   "caption": "Fig. 64 : Panneau d'enduit peint du second style de la villa de Keradennec en Saint-Frégant (F.).",
+   "shows": "Panneau carré à grand cercle, diagonales et fleurons.",
+   "dests": []
+  },
+  {
+   "id": "gal-2005-p204",
+   "page": "p. 211",
+   "kind": "photo",
+   "caption": "Fig. 65 : Enduits peints à incrustations de coquillages de la villa de Kervenennec en Pont-Croix (F.) (d'après R. Sanquer).",
+   "shows": "Fragments d'enduit couverts de petites coquilles alignées entre des bandes.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-croix"
+    }
+   ]
+  },
+  {
+   "id": "gal-2005-p205",
+   "page": "p. 216",
+   "kind": "photo",
+   "caption": "Fig. 66 : Four à réduction de Kermoysan en Quimper (F.).",
+   "shows": "Plan et coupe d'un bas-fourneau à parement de pierres.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimper"
+    }
+   ]
+  },
+  {
+   "id": "gal-2005-p206",
+   "page": "p. 218",
+   "kind": "photo",
+   "caption": "Fig. 67 : Forge de la villa de Kervenennec en Pont-Croix (F.).",
+   "shows": "Plan d'un petit bâtiment rectangulaire à deux pièces.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-croix"
+    }
+   ]
+  },
+  {
+   "id": "gal-2005-p207",
+   "page": "p. 220",
+   "kind": "photo",
+   "caption": "Fig. 68 : Plan des fours de potier de Pabu (C.-d'A.) (d'après B. Chiché).",
+   "shows": "Plan de deux fours avec chambres de chauffe et alandiers.",
+   "dests": []
+  },
+  {
+   "id": "gal-2005-p208",
+   "page": "p. 223",
+   "kind": "photo",
+   "caption": "Fig. 69 : Céramiques communes du nord de la cité des Osismes (IIe-IIIe siècle).",
+   "shows": "Vases et décors incisés (ondes, stries).",
+   "dests": []
+  },
+  {
+   "id": "gal-2005-p209",
+   "page": "p. 235",
+   "kind": "photo",
+   "caption": "Fig. 70 : Zone de production (et ateliers isolés) des amphores Pascual I.",
+   "shows": "Carte de la Catalogne et du sud de la Gaule.",
+   "dests": []
+  },
+  {
+   "id": "gal-2005-p210",
+   "page": "p. 282",
+   "kind": "photo",
+   "caption": "Fig. 86 : Urnes cinéraires et vases d'accompagnement découverts à Carhaix.",
+   "shows": "Gravure de vases et urnes.",
+   "dests": []
+  },
+  {
+   "id": "gal-2005-p211",
+   "page": "p. 283",
+   "kind": "photo",
+   "caption": "Fig. 87 : Urne double mise au jour à Tréboul (F.).",
+   "shows": "Profil d'une urne contenant un vase plus petit.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
     }
    ]
   }
