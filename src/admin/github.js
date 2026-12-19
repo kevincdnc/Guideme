@@ -77,6 +77,16 @@ async function readPublished(s, ref) {
  * Renvoie { sha, url, drafts } — `drafts` : brouillons dont les photos locales pointent désormais vers le site.
  */
 export async function publish(s, drafts, names, base) {
+  // si le dépôt bouge pendant l'envoi (une autre mise à jour au même moment), on repart de la
+  // nouvelle version et on réessaie tout seul, sans rien perdre
+  for (let i = 0; ; i++) {
+    try { return await publishOnce(s, drafts, names, base); } catch (e) {
+      if (i >= 3 || !/a changé pendant/.test(e.message)) throw e;
+      await new Promise((r) => setTimeout(r, 1500 * (i + 1)));
+    }
+  }
+}
+async function publishOnce(s, drafts, names, base) {
   const ref = await gh(s, `/git/ref/heads/${s.branch}`);
   const head = ref.object.sha;
   const commit = await gh(s, `/git/commits/${head}`);

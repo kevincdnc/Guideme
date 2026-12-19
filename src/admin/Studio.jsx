@@ -289,9 +289,9 @@ function Fiches() {
               const st = pub.phase === 'publishing' ? 'busy' : sent ? (pub.deploy?.state === 'success' ? 'live' : pub.deploy?.state === 'failure' ? 'fail' : 'wait') : null;
               return (
                 <button className={`st-btn st-btn--primary ${st ? `st-btn--pub-${st}` : ''}`} disabled={!toPublish.length || pub.phase === 'publishing'} onClick={() => doPublish()}
-                  title={toPublish.length ? 'Enregistre tes modifications sur le site' : 'Aucune modification à publier'}>
+                  title={toPublish.length ? `Publie d'un coup toutes les fiches modifiées : ${toPublish.map((pid) => PLACES.find((p) => p.id === pid)?.shortTitle || pid).join(', ')}` : 'Aucune modification à publier'}>
                   {st === 'busy' ? 'Publication…' : st === 'wait' ? '✓ Publié · en attente de mise en ligne' : st === 'live' ? '✓ En ligne' : st === 'fail' ? 'Mise en ligne échouée'
-                    : toPublish.length ? `Publier${toPublish.length > 1 ? ` (${toPublish.length})` : ''}` : 'Publier'}
+                    : toPublish.length ? `Publier ${toPublish.length} fiche${toPublish.length > 1 ? 's' : ''}` : 'Publier'}
                 </button>
               );
             })()}
