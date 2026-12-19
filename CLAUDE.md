@@ -49,7 +49,7 @@
 ## Enrichissement par les livres (règles validées)
 
 - **Anecdotes : la qualité avant le nombre.** Sur une fiche, seulement des anecdotes notées **6 ou plus**, et **15 au plus**
-  (mieux vaut 10 bonnes que 15 dont 5 faibles). Une nouvelle n'entre que si elle bat la plus faible de la fiche, qui part
+  (mieux vaut 10 bonnes que 15 dont 5 faibles). **6 anecdotes suffisent** : une fiche qui en a 6 bonnes est complète, 15 reste le maximum. Une nouvelle n'entre que si elle bat la plus faible de la fiche, qui part
   alors en réserve. Une anecdote notée 5 ou moins va en réserve ; si le fait est fort mais mal raconté, la réécrire plutôt
   que la sortir. Exception : depuis le Studio, l'utilisateur peut ajouter à la main une anecdote de plus ou plus faible.
 - **Légendes : 5 au plus par fiche**, légendes communes comprises ; les plus fortes restent, les autres partent en réserve

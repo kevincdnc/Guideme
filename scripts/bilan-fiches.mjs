@@ -46,7 +46,7 @@ for (const id of ids) {
 
   const missing = [];
   if (words(recit.join(' ')) < 500) missing.push(`récit court (${words(recit.join(' '))} mots) : viser 600 à 900 mots en 3 ou 4 parties`);
-  if (good.length < 10) missing.push(`${good.length} anecdotes notées 6 ou plus : viser 10${goodIdeas.length ? ` (${goodIdeas.length} candidates en réserve)` : ''}`);
+  if (good.length < 6) missing.push(`${good.length} anecdotes notées 6 ou plus : viser 6${goodIdeas.length ? ` (${goodIdeas.length} candidates en réserve)` : ''}`);
   if (weak.length) missing.push(`${weak.length} anecdotes notées 5 ou moins à réécrire ou sortir`);
   if (an.length > 15) missing.push(`${an.length} anecdotes : plus que 15, à équilibrer avec le récit`);
   if (!legends.length) missing.push('aucune légende');

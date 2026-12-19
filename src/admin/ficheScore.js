@@ -15,7 +15,7 @@ export function ficheScore(p) {
   const photos = (p.photos || []).length;
   const parts = [
     ['Récit', recit >= 600 ? 2 : recit >= 400 ? 1 : recit >= 200 ? 0.5 : 0, 2, `${recit} mots (viser 600 à 900)`],
-    ['Bonnes anecdotes', good >= 10 ? 2 : good >= 6 ? 1 : good >= 3 ? 0.5 : 0, 2, `${good} notées 6 ou plus (viser 10)`],
+    ['Bonnes anecdotes', good >= 6 ? 2 : good >= 3 ? 1 : good >= 1 ? 0.5 : 0, 2, `${good} notées 6 ou plus (6 suffisent, 15 au plus)`],
     ['Anecdotes conformes', an.length && good === an.length && an.length <= 15 ? 1 : 0, 1, `${an.length - good} sous 6, ${an.length} au total (15 au plus)`],
     ['Légendes expliquées', legends.every((l) => l.truth) ? 1 : 0.5, 1, legends.length ? `${legends.filter((l) => !l.truth).length} sans « ce qu'on en sait »` : 'pas de légende'],
     ['Photos', photos >= 6 ? 1.5 : photos >= 3 ? 0.75 : 0, 1.5, `${photos} (viser 6)`],
