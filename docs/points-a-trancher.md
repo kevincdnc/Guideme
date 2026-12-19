@@ -45,6 +45,7 @@ Chacun est aussi une note « À vérifier » dans la réserve de la fiche (Studi
 | Les Plomarc'h | La pierre sculptée du roi Marc'h est-elle conservée ? (détail : note `plomarch-verif-pierre-roi-march` dans la réserve) | Mairie, archives, Inventaire du patrimoine |
 | Pont-Aven | Le « soulier de Gargantua » est-il encore identifiable ? (détail : note `pont-aven-soulier-gargantua-sur-place` dans la réserve) | Mairie, archives, Inventaire du patrimoine |
 | Douarnenez | Le Christ de Laennec est-il encore à Ploaré ? (détail : note `douarnenez-christ-laennec` dans la réserve) | Mairie, archives, Inventaire du patrimoine |
+| Douarnenez | L'usine Pereire a-t-elle brûlé en août 1877 ? (détail : note `douarnenez-incendie-pereire-1877` dans la réserve) | Archives départementales (presse d'août 1877) |
 | Le diable du Juch | La pierre sculptée au pied du mur du cimetière est-elle toujours là ? (détail : note `diable-du-juch-pierre-cimetiere` dans la réserve) | Mairie, archives, Inventaire du patrimoine |
 | Allée couverte de Lesconil | Où est l'ardoise gravée de Lesconil ? (détail : note `allee-couverte-lesconil-ardoise` dans la réserve) | Mairie, archives, Inventaire du patrimoine |
 | Pointe de Pen-Hir | Rochers de la pointe des Pois classés en 1910 ou en 1941 ? (détail : note `pointe-de-pen-hir-classement-1910` dans la réserve) | Mairie, archives, Inventaire du patrimoine |

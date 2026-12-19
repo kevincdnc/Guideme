@@ -30,7 +30,7 @@ export default {
   facts: [
     { value: '466 m³', label: 'de capacité pour les dix cuves étanches du grand bâtiment', short: 'capacité' },
     { value: '15', label: 'cuves dans le grand bâtiment restauré, long de 30 mètres', short: 'cuves' },
-    { value: 'IIe-IVe s.', label: "siècles d'activité de l'usine de salaison", short: 'activité' },
+    { value: 'IIe s.', label: "siècle de fondation de l'usine de salaison", short: 'fondation' },
   ],
   records: [
     {
@@ -52,7 +52,7 @@ export default {
       title: "L'essentiel",
       paragraphs: [
         "Les Plomarc'h occupent le haut des falaises entre le port du Rosmeur et la plage du Ris, à l'est de Douarnenez. On y trouve un ancien hameau de pêcheurs aux maisons de pierre, des lavoirs, une ferme municipale, des jardins et un sentier côtier qui offre une vue panoramique sur la baie et sur le vieux port.",
-        "Le lieu cache aussi l'un des grands sites gallo-romains de Bretagne. Au-dessus de l'anse du Goret, l'ensemble de Plomarc'h Pella était une usine de salaison : du IIe au IVe siècle, on y salait le poisson de la baie et on y fabriquait du garum, la sauce de poisson fermenté dont raffolaient les Romains. Le plus grand des quatre bâtiments, avec ses quinze cuves, a été dégagé puis restauré.",
+        "Le lieu cache aussi l'un des grands sites gallo-romains de Bretagne. Au-dessus de l'anse du Goret, l'ensemble de Plomarc'h Pella était une usine de salaison : à partir du IIe siècle, on y salait le poisson de la baie et on y fabriquait du garum, la sauce de poisson fermenté dont raffolaient les Romains. Le plus grand des quatre bâtiments, avec ses quinze cuves, a été dégagé puis restauré.",
         "Le site naturel municipal, dont une partie a été acquise par le Conservatoire du littoral en 1984, est ouvert à tous, gratuitement, toute l'année. La Ville y élève des races bretonnes anciennes et loue des gîtes aménagés dans les maisons du hameau.",
       ],
     },
@@ -64,7 +64,7 @@ export default {
         "À l'époque romaine, Douarnenez appartient au territoire des Osismes. La baie compte une douzaine d'établissements de salaison, du cap de la Chèvre à la pointe du Raz. Douarnenez en concentre quatre, et le plus grand est celui de Plomarc'h Pella. Pour René Sanquer et Patrick Galliou, qui en dressent l'inventaire en 1972, c'est « le plus important établissement de toute la baie », et peut-être le seul de la région à mériter vraiment le nom d'usine.",
         "Le site s'organise dans un petit vallon, près d'un ruisseau et de la grande plage du Ris. Selon le dépliant de la Ville, un premier bâtiment, au centre du vallon, servait à vider, laver et couper le poisson. Deux édifices sur les hauteurs comptaient chacun six cuves disposées en équerre. Le grand bâtiment restauré mesure 30 mètres sur 18 : il est divisé en quinze cuves desservies par un large couloir. Dix sont enduites d'un mortier étanche, pour le poisson salé et le garum ; cinq sont laissées en pierre apparente.",
         "Les chiffres varient selon les auteurs, car le site a été fouillé par morceaux. Sanquer et Galliou parlaient de 12 à 15 cuves d'environ 3,9 mètres de côté, creusées jusqu'à 3,85 mètres de profondeur et peintes en rouge à l'intérieur. L'archéologue britannique Andrew Wilson, qui distingue deux ateliers, « Plomarc'h 1 » et « Plomarc'h 2 », attribue au second dix cuves enduites totalisant plus de 466 m³, soit près de 47 m³ en moyenne par cuve, plus cinq cuves non enduites d'usage incertain. En additionnant les bâtiments décrits par la Ville, on arrive à vingt-sept cuves.",
-        "L'usine est datée par ses monnaies et ses poteries. Selon Sanquer et Galliou, elle est fondée dans la première moitié du IIe siècle, se développe dans la seconde moitié et est détruite brutalement vers 360. Le Port-musée la dit en service du début du IIe à la fin du IVe siècle ; Andrew Wilson situe sa plus forte activité à la fin du IIe et au début du IIIe siècle. Au haut Moyen Âge, le site est réoccupé, comme le montrent de nombreux tessons de céramique bretonne.",
+        "L'usine est datée par ses monnaies et ses poteries. Selon Sanquer et Galliou, elle est fondée dans la première moitié du IIe siècle, se développe dans la seconde moitié et est détruite brutalement vers 360 ; plus tard, en 1980, Patrick Galliou situe la fin des salaisons de la baie vers 280. Le Port-musée la dit en service du début du IIe à la fin du IVe siècle ; Andrew Wilson situe sa plus forte activité à la fin du IIe et au début du IIIe siècle. Au haut Moyen Âge, le site est réoccupé, comme le montrent de nombreux tessons de céramique bretonne.",
       ],
     },
     {
@@ -131,7 +131,7 @@ export default {
   timeline: [
     { year: 'IIe s.', text: "Fondation de l'usine de salaison de Plomarc'h Pella, dans la première moitié du siècle." },
     { year: 'fin IIe s.', text: "Pleine activité, jusqu'au début du IIIe siècle : l'usine compte parmi les plus vastes du monde romain." },
-    { year: 'v. 360', text: "L'établissement est détruit brutalement ; le site sera réoccupé au haut Moyen Âge." },
+    { year: 'v. 280-360', text: "Fin de l'usine : vers 280 selon Galliou (1980), destruction brutale vers 360 selon Sanquer et Galliou (1972) ; le site sera réoccupé au haut Moyen Âge." },
     { year: '1885', text: "Emmanuel Lansyer peint sur nature le « Grand arbre de Plomac'h »." },
     { year: '1888', text: "François-Alfred Delobbe peint la ferme des Plomarc'h." },
     { year: '1905-1906', text: "Premières fouilles par Mlle Queinnec et le chanoine Abgrall ; découverte de l'Hercule en marbre." },

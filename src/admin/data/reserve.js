@@ -23891,4 +23891,326 @@ export default [
       }
     ]
   },
+    {
+      "id": "locronan-xve-siecle",
+      "place": "locronan",
+      "type": "note",
+      "title": "Vérifié : Toiles à voile : XIVe ou XVe siècle ?",
+      "text": "Le « XIVe siècle » ne repose que sur Wikipédia (phrase sans note : « Dès le XIVe siècle, le chanvre fleurit à peu près partout dans la région de Locronan ») et sur une note d'Infobretagne, sans auteur. L'Inventaire du patrimoine (revue In Situ, 2023) présente les olonnes de Locronan comme « les productions reines du duché de Bretagne aux XVe et XVIe siècles » et date l'essor de l'économie toilière « à partir du XVe siècle ». Le spécialiste Jean Tanguy (colloque de 1993) fait apparaître les toiles à voiles au XVe siècle. Aucune source sérieuse ne date la toile à voile du XIVe siècle. — Fait le 19 décembre 2026 : La fiche disait « Dès le XIVe siècle ». Corrigé en « À partir du XVe siècle ».",
+      "info": "mdv-1995-i0003",
+      "origin": "Livre « Le pays de Douarnenez de la fin du Moyen Âge à nos jours » (Mémoire de la Ville n° 25, 1995), décembre 2026",
+      "sources": [
+        {
+          "label": "Le pays de Douarnenez de la fin du Moyen Âge à nos jours, Mémoire de la Ville n° 25, Douarnenez, 1995, p. 8"
+        },
+        {
+          "label": "É. Loir-Mongazon et J. Tanguy-Schröer, « Les toiles de Bretagne : une histoire à réinvestir », In Situ n° 50, 2023",
+          "url": "https://journals.openedition.org/insitu/38111"
+        },
+        {
+          "label": "Wikipédia : Locronan",
+          "url": "https://fr.wikipedia.org/wiki/Locronan"
+        },
+        {
+          "label": "Infobretagne : Locronan",
+          "url": "https://www.infobretagne.com/locronan.htm"
+        }
+      ]
+    },
+    {
+      "id": "locronan-nom-olonnes",
+      "place": "locronan",
+      "type": "note",
+      "title": "Vérifié : D'où vient le nom « olonnes » ?",
+      "text": "La fiche fait des « olonnes » un nom donné en Vendée : c'est l'inverse. Wikipédia (article Noyal-sur-Vilaine, d'après Le Charlès, PUR 2008) parle des « toiles de Locronan, dites olonnes », du nom des toiles des Sables-d'Olonne, de La Chaume et de Saint-Gilles-d'Olonne. Wikipédia (Locronan) les dit emportées « par les bateaux qui allaient chercher le sel sur les côtes du Bas-Poitou ». Jean Tanguy (livre de 1995) précise que les marins de Pouldavid, qui transportaient ce sel, ont sans doute rapporté le modèle des toiles à sel d'Olonne. In Situ (2023) relève les formes déformées des registres de commerce : « olonas de pundabi », « de boldavid ». À corriger aussi, plus bas dans le même récit : « d'où leur nom d'« olonnes de Poldavis » ». — Fait le 19 décembre 2026 : La fiche disait que la toile se vendait en Vendée sous ce nom : c'est l'inverse. Corrigé.",
+      "info": "mdv-1995-i0004",
+      "origin": "Livre « Le pays de Douarnenez de la fin du Moyen Âge à nos jours » (Mémoire de la Ville n° 25, 1995), décembre 2026",
+      "sources": [
+        {
+          "label": "Le pays de Douarnenez de la fin du Moyen Âge à nos jours, Mémoire de la Ville n° 25, Douarnenez, 1995, p. 8"
+        },
+        {
+          "label": "Wikipédia : Noyal-sur-Vilaine (toiles de Locronan dites olonnes, d'après M. Le Charlès, 2008)",
+          "url": "https://fr.wikipedia.org/wiki/Noyal-sur-Vilaine"
+        },
+        {
+          "label": "Wikipédia : Locronan",
+          "url": "https://fr.wikipedia.org/wiki/Locronan"
+        },
+        {
+          "label": "Wikipédia : Pouldavid-sur-Mer",
+          "url": "https://fr.wikipedia.org/wiki/Pouldavid-sur-Mer"
+        },
+        {
+          "label": "In Situ n° 50, 2023, note 2 (olonas de pundabi)",
+          "url": "https://journals.openedition.org/insitu/38111"
+        }
+      ]
+    },
+    {
+      "id": "locronan-bureau-toiles-1782",
+      "place": "locronan",
+      "type": "note",
+      "title": "Vérifié : Transfert du bureau des toiles : 1781 ou 1782 ?",
+      "text": "Infobretagne (texte ancien sans auteur, chiffres tirés des Archives du Finistère) écrit : « Mais en 1781 le bureau des toiles de Locronan était transféré à Quimper », sans parler d'un retour. Jean Tanguy (colloque de 1993) donne 1782 et un retour à Locronan en 1787. Aucune autre source en ligne trouvée. Tanguy, spécialiste de l'industrie toilière, est le plus sûr, mais l'écart d'un an ne peut pas être tranché ici. Corriger aussi la frise (« 1781 »). — Fait le 19 décembre 2026 : Deux versions gardées dans le récit et la chronologie : 1782 (Jean Tanguy), 1781 (autres auteurs), avec le retour de 1787.",
+      "info": "mdv-1995-i0018",
+      "origin": "Livre « Le pays de Douarnenez de la fin du Moyen Âge à nos jours » (Mémoire de la Ville n° 25, 1995), décembre 2026",
+      "sources": [
+        {
+          "label": "Le pays de Douarnenez de la fin du Moyen Âge à nos jours, Mémoire de la Ville n° 25, Douarnenez, 1995, p. 11"
+        },
+        {
+          "label": "Infobretagne : Locronan",
+          "url": "https://www.infobretagne.com/locronan.htm"
+        }
+      ]
+    },
+    {
+      "id": "locronan-manufacture-brest",
+      "place": "locronan",
+      "type": "note",
+      "title": "Vérifié : Manufactures de Brest : 1764 ou 1746 ?",
+      "text": "La date de 1764 vient de Wikipédia (« La création de manufactures royales à Brest en 1764 par Choquet de Lindu »), sans note. Infobretagne ne cite que la manufacture de Pontaniou (1687, 130 métiers), déjà dans la fiche. Jean Tanguy cite une manufacture à l'Arc'hantel (Recouvrance) en 1746, jamais compétitive. Rien trouvé en ligne sur l'Arc'hantel ni sur une manufacture de toiles de Choquet de Lindu. Mieux vaut suivre le spécialiste, en l'attribuant, et ne plus présenter 1764 comme un fait. — Fait le 19 décembre 2026 : La date de 1764 (Wikipédia, sans note) est retirée ; le récit suit Jean Tanguy en le citant (Arc'hantel, 1746).",
+      "info": "mdv-1995-i0019",
+      "origin": "Livre « Le pays de Douarnenez de la fin du Moyen Âge à nos jours » (Mémoire de la Ville n° 25, 1995), décembre 2026",
+      "sources": [
+        {
+          "label": "Le pays de Douarnenez de la fin du Moyen Âge à nos jours, Mémoire de la Ville n° 25, Douarnenez, 1995, p. 12"
+        },
+        {
+          "label": "Wikipédia : Locronan",
+          "url": "https://fr.wikipedia.org/wiki/Locronan"
+        },
+        {
+          "label": "Infobretagne : Locronan",
+          "url": "https://www.infobretagne.com/locronan.htm"
+        }
+      ]
+    },
+    {
+      "id": "locronan-metiers-1813",
+      "place": "locronan",
+      "type": "note",
+      "title": "Vérifié : Métiers à tisser en 1813 : 13 ou 10 ?",
+      "text": "Infobretagne : cinq ans après 1808, « on ne comptait plus à Locronan que dix métiers battants ». Jean Tanguy donne aussi dix métiers. Le chiffre 13 vient de Wikipédia, dont la note 60 renvoie à un site mort (« inet-bretagne.fr a été vendu sur DomExpire »). À corriger aussi dans la frise. — Fait le 19 décembre 2026 : Corrigé en dix, dans le récit et la chronologie.",
+      "info": "mdv-1995-i0024",
+      "origin": "Livre « Le pays de Douarnenez de la fin du Moyen Âge à nos jours » (Mémoire de la Ville n° 25, 1995), décembre 2026",
+      "sources": [
+        {
+          "label": "Le pays de Douarnenez de la fin du Moyen Âge à nos jours, Mémoire de la Ville n° 25, Douarnenez, 1995, p. 12"
+        },
+        {
+          "label": "Infobretagne : Locronan",
+          "url": "https://www.infobretagne.com/locronan.htm"
+        },
+        {
+          "label": "Wikipédia : Locronan",
+          "url": "https://fr.wikipedia.org/wiki/Locronan"
+        }
+      ]
+    },
+    {
+      "id": "douarnenez-etymologie-tanguy",
+      "place": "douarnenez",
+      "type": "note",
+      "title": "Vérifié : Étymologie : quelle position pour Bernard Tanguy ?",
+      "text": "La fiche reprend fidèlement l'OPLB (2005, p. 22) : « Deux grands courants s'opposent… Le premier, porté notamment par Bernard Tanguy, voit dans ce nom la forme évoluée de Tutuarn Enez… Bien que nous penchons plus pour la première solution, les deux hypothèses sont… tout aussi crédibles l'une que l'autre. » L'OPLB ne donne ni date ni titre pour cette piste ; sa bibliographie cite seulement B. Tanguy, Dictionnaire des noms de communes… du Finistère (1990), que je n'ai pas pu lire. Or, au colloque de 1993, Tanguy explique le nom par Douar an enez (« d'une affligeante banalité ») ; et Le Boulanger (2000) rapporte que, pour lui, le nom de Tutuarn est « bel et bien factice » et ne serait jamais entré dans la langue populaire, ce qui cadre mal avec la piste Tutuarn Enez. Wikipédia expose les deux pistes sans les attribuer à Tanguy. Attribution de la piste Tutuarn à Tanguy non confirmée : la garder au nom de l'OPLB seul. — Fait le 19 décembre 2026 : Récit réécrit : les deux pistes, la préférence de l'Office, et la position de Bernard Tanguy en 1993 (Douar an enez).",
+      "info": "mdv-1995-i0039",
+      "origin": "Livre « Le pays de Douarnenez de la fin du Moyen Âge à nos jours » (Mémoire de la Ville n° 25, 1995), décembre 2026",
+      "sources": [
+        {
+          "label": "Le pays de Douarnenez de la fin du Moyen Âge à nos jours, Mémoire de la Ville n° 25, Douarnenez, 1995, p. 24"
+        },
+        {
+          "label": "Office public de la langue bretonne : noms de lieux de Douarnenez, étude normative (2005), p. 22 et notice Enez Tristan",
+          "url": "https://www.fr.brezhoneg.bzh/include/viewFile.php?idtf=3442&path=55%2F3442_965_Douarnenez-2005.pdf"
+        },
+        {
+          "label": "Wikipédia : Douarnenez",
+          "url": "https://fr.wikipedia.org/wiki/Douarnenez"
+        },
+        {
+          "label": "Infobretagne : Douarnenez (charte de Marmoutier, étymologie)",
+          "url": "https://www.infobretagne.com/douarnenez.htm"
+        }
+      ]
+    },
+    {
+      "id": "ile-tristan-diner-8-mai",
+      "place": "ile-tristan",
+      "type": "note",
+      "title": "Vérifié : Quelle Saint-Michel pour le dîner du prieur ?",
+      "text": "L'aveu de 1541 publié par Bourde de La Rogerie (BSAF 1905) dit : le « prochain dimanche après ladite feste de Monsieur Sainct Michel en Montegargane », c'est-à-dire la Saint-Michel du mont Gargan. Cette fête tombe le 8 mai (Wikipédia, Ordre de Saint-Michel : « transférée au 8 mai, date de l'apparition de l'archange au Mont Gargan »). Il ne s'agit donc pas de la Saint-Michel de septembre. — Fait le 19 décembre 2026 : Précisé dans l'anecdote : la Saint-Michel du mont Gargan, le 8 mai.",
+      "info": "mdv-1995-i0077",
+      "origin": "Livre « Le pays de Douarnenez de la fin du Moyen Âge à nos jours » (Mémoire de la Ville n° 25, 1995), décembre 2026",
+      "sources": [
+        {
+          "label": "Le pays de Douarnenez de la fin du Moyen Âge à nos jours, Mémoire de la Ville n° 25, Douarnenez, 1995, p. 29"
+        },
+        {
+          "label": "A. Bourde de La Rogerie, « Le prieuré de Saint-Tutuarn ou de l'île Tristan », BSAF, 1905 (aveu de 1541)",
+          "url": "https://societe-archeologique.du-finistere.org/bulletin_article/saf1905_0402_0417.html"
+        },
+        {
+          "label": "Wikipédia : Ordre de Saint-Michel (fête du 8 mai, apparition au mont Gargan)",
+          "url": "https://fr.wikipedia.org/wiki/Ordre_de_Saint-Michel"
+        }
+      ]
+    },
+    {
+      "id": "ile-tristan-freminville",
+      "place": "ile-tristan",
+      "type": "note",
+      "title": "Vérifié : Fréminville : menhir ou dolmen ?",
+      "text": "Relu sur archive.org (OCR très abîmé, p. 61) : Fréminville passe à marée basse, note qu'« anciennement il formait un isthme », dont une partie est submergée à marée haute, et y voit un « [mot illisible] celtique de vingt pieds de l[ongueur ?] » (OCR : « lH>bmii eel tique », « lei^Hear »). Le mot illisible ressemble plus à « Dolmen » qu'à « Menhir », et « vingt pieds de longueur » convient à un dolmen, pas à un menhir (on parlerait de hauteur) : la lecture de Peuziat (« un dolmen celte ») est plausible. Mais nos extraits de Marteville (1843) et de Sébillot parlent d'un menhir, et Joanne (1908) signale un menhir dans un enclos au bout du chemin du phare. La fiche ne doit plus donner le menhir et les « plus de six mètres » de hauteur comme ce qu'a écrit Fréminville. Il faudrait relire la page imprimée (scan) pour trancher le mot. — Fait le 19 décembre 2026 : Deux lectures gardées et attribuées ; « plus de six mètres » retiré. Il faudrait voir le livre imprimé de Fréminville (1835, p. 61) pour lire le mot exact.",
+      "info": "mdv-1995-i0346",
+      "origin": "Livre « Le pays de Douarnenez de la fin du Moyen Âge à nos jours » (Mémoire de la Ville n° 25, 1995), décembre 2026",
+      "sources": [
+        {
+          "label": "Le pays de Douarnenez de la fin du Moyen Âge à nos jours, Mémoire de la Ville n° 25, Douarnenez, 1995, p. 114"
+        },
+        {
+          "label": "Chevalier de Fréminville, Antiquités de la Bretagne. Finistère, t. II, Brest, 1835, p. 61 (texte OCR, archive.org)",
+          "url": "https://archive.org/stream/bub_gb_8k4bAAAAYAAJ/bub_gb_8k4bAAAAYAAJ_djvu.txt"
+        }
+      ]
+    },
+    {
+      "id": "plomarch-fin-activite",
+      "place": "plomarch",
+      "type": "note",
+      "title": "Vérifié : Fin de l'usine : vers 280 ou vers 360 ?",
+      "text": "Sanquer et Galliou (Gallia, 1972, relu) : l'usine « fut créée dans la première moitié du IIe siècle, se développa dans la seconde moitié du même siècle et fut détruite brutalement vers 360 » (monnaies de 360 env.). Galliou lui-même (1980, d'après le livre de 1995) fait ensuite cesser les salaisons de la baie vers 280. Andrew Wilson (2007, relu) : en Armorique, déclin net « after the third century », Plomarc'h étant en service « in the late second and early third centuries », et aucune cuve neuve ni réparée après le IIe siècle. La fiche donne déjà la date de 360 et le pic de Wilson plus bas ; c'est la formule « du IIe au IVe siècle » (et le chiffre clé « IIe-IVe s. ») qui affirme trop. — Fait le 19 décembre 2026 : Deux versions gardées (Sanquer et Galliou 1972 : vers 360 ; Galliou 1980 : vers 280). Chiffre clé changé en « IIe s., siècle de fondation ».",
+      "info": "mdv-1995-i0359",
+      "origin": "Livre « Le pays de Douarnenez de la fin du Moyen Âge à nos jours » (Mémoire de la Ville n° 25, 1995), décembre 2026",
+      "sources": [
+        {
+          "label": "Le pays de Douarnenez de la fin du Moyen Âge à nos jours, Mémoire de la Ville n° 25, Douarnenez, 1995, p. 116"
+        },
+        {
+          "label": "R. Sanquer et P. Galliou, « Garum, sel et salaisons en Armorique gallo-romaine », Gallia 30, 1972 (copie PDF)",
+          "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/France/DouarnenezGarum-Sanquer1972.pdf"
+        },
+        {
+          "label": "A. Wilson, « Quantification of fish-salting infrastructure capacity in the Roman world », 2007",
+          "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/AUTHORS/Wilson2007-FishSalting.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ile-tristan-donation-1118",
+      "place": "ile-tristan",
+      "type": "note",
+      "title": "Vérifié : Donation à Marmoutier : 1118 ou 1121 ?",
+      "text": "Les deux dates sont dans les actes. Infobretagne (traduction de la notice de Marmoutier) : l'évêque Robert se rend à Marmoutier et remet la donation à l'abbé Guillaume « l'an de l'Incarnation 1118 » ; « trois ans plus tard », en 1121, il y ajoute les deux tiers de la dîme de Trefdujan ; la notice est datée 1118-1121, et la charte qui confirme le tout « l'an de l'Incarnation 1126 (1127) ». Wikipédia (Île Tristan, d'après Bourde de La Rogerie 1905) et Le Boulanger donnent aussi 1118. On peut garder 1118 (texte et chiffre clé) : la date de 1121 de Peuziat correspond au complément de la donation, ou à la fin de la notice. — Fait le 19 décembre 2026 : 1118 gardé ; 1121 est le complément du don (ajouté au récit avec la charte de 1126).",
+      "info": "mdv-1995-i0365",
+      "origin": "Livre « Le pays de Douarnenez de la fin du Moyen Âge à nos jours » (Mémoire de la Ville n° 25, 1995), décembre 2026",
+      "sources": [
+        {
+          "label": "Le pays de Douarnenez de la fin du Moyen Âge à nos jours, Mémoire de la Ville n° 25, Douarnenez, 1995, p. 117"
+        },
+        {
+          "label": "Infobretagne : Douarnenez (charte de Marmoutier, étymologie)",
+          "url": "https://www.infobretagne.com/douarnenez.htm"
+        },
+        {
+          "label": "Wikipédia : Île Tristan",
+          "url": "https://fr.wikipedia.org/wiki/%C3%8Ele_Tristan"
+        }
+      ]
+    },
+    {
+      "id": "douarnenez-halles-1871",
+      "place": "douarnenez",
+      "type": "note",
+      "title": "Vérifié : Les halles : 1871 ou 1861 ?",
+      "text": "Le Boulanger (2000) : « En 1871, les nouvelles halles sont érigées, ce qui nécessite la démolition de dix maisons et l'élargissement des rues voisines » ; en 1874-1875, elles servent d'église provisoire. Wikipédia : halles construites « en 1871 à l'emplacement d'un bâtiment précédent devenu trop exigu », surélevées au début des années 1930 pour la salle des fêtes. Le « 1861 » du livre est sans doute une erreur de lecture du scan, ou il désigne l'ancien bâtiment. Rien à changer. — Fait le 19 décembre 2026 : 1871 confirmé ; rien à changer.",
+      "info": "mdv-1995-i0431",
+      "origin": "Livre « Le pays de Douarnenez de la fin du Moyen Âge à nos jours » (Mémoire de la Ville n° 25, 1995), décembre 2026",
+      "sources": [
+        {
+          "label": "Le pays de Douarnenez de la fin du Moyen Âge à nos jours, Mémoire de la Ville n° 25, Douarnenez, 1995, p. 130"
+        },
+        {
+          "label": "Wikipédia : Douarnenez",
+          "url": "https://fr.wikipedia.org/wiki/Douarnenez"
+        }
+      ]
+    },
+    {
+      "id": "douarnenez-train-1884",
+      "place": "douarnenez",
+      "type": "note",
+      "title": "Vérifié : Le train : 1884 ou 1885 ?",
+      "text": "La phrase de la fiche concerne Tréboul, où se trouve la gare : elle est juste. Wikipédia (Ligne de Quimper à Douarnenez) : « Le 7 avril 1884, ouverture de l'embranchement » ; Le Boulanger : gare de Tréboul inaugurée le 24 mars 1884, pont vers Douarnenez livré en mai 1885. La date de 1884 tient (texte et frise « Le train arrive à Tréboul »). Option : ajouter que les voyageurs n'entrent dans Douarnenez par le pont qu'en 1885. — Fait le 19 décembre 2026 : 1884 juste pour Tréboul ; ajout du pont vers Douarnenez en 1885.",
+      "info": "mdv-1995-i0448",
+      "origin": "Livre « Le pays de Douarnenez de la fin du Moyen Âge à nos jours » (Mémoire de la Ville n° 25, 1995), décembre 2026",
+      "sources": [
+        {
+          "label": "Le pays de Douarnenez de la fin du Moyen Âge à nos jours, Mémoire de la Ville n° 25, Douarnenez, 1995, p. 133"
+        },
+        {
+          "label": "Wikipédia : Ligne de Quimper à Douarnenez",
+          "url": "https://fr.wikipedia.org/wiki/Ligne_de_Quimper_%C3%A0_Douarnenez"
+        },
+        {
+          "label": "Wikipédia : Douarnenez",
+          "url": "https://fr.wikipedia.org/wiki/Douarnenez"
+        }
+      ]
+    },
+    {
+      "id": "port-musee-fermeture-tanguy",
+      "place": "port-musee",
+      "type": "note",
+      "title": "Vérifié : Fermeture du chantier Tanguy : 1992 ou 1993 ?",
+      "text": "Le Port-musée (page de l'Estran) : « l'avant-dernier bateau à être sorti de ce chantier avant sa fermeture en 1993 ». Le Boulanger (2000) : « le chantier Tanguy cesse (1993) ». Le livre du colloque (1995) dit décembre 1992. Deux sources en ligne et un livre pour 1993, un pour fin 1992 : l'arrêt a pu être décidé fin 1992 et effectif en 1993. On ne peut pas trancher sans la presse locale. — Fait le 19 décembre 2026 : Deux versions gardées : « fin 1992 ou en 1993 selon les sources ».",
+      "info": "mdv-1995-i0491",
+      "origin": "Livre « Le pays de Douarnenez de la fin du Moyen Âge à nos jours » (Mémoire de la Ville n° 25, 1995), décembre 2026",
+      "sources": [
+        {
+          "label": "Le pays de Douarnenez de la fin du Moyen Âge à nos jours, Mémoire de la Ville n° 25, Douarnenez, 1995, p. 144"
+        },
+        {
+          "label": "Port-musée : L'Estran, goémonier",
+          "url": "https://www.port-musee.org/le-musee/a-flot/lestran-goemonier/"
+        }
+      ]
+    },
+    {
+      "id": "douarnenez-vierge-men-leon",
+      "place": "douarnenez",
+      "type": "note",
+      "title": "Vérifié : La statue de Notre-Dame de la Mer existe-t-elle encore ?",
+      "text": "Oui, elle existe toujours. Le livret « Patrimoine religieux » de l'Office de tourisme du Pays de Douarnenez : « Du côté de la plage de Pors Cad, sur les bâtiments de la Stella Maris, trône une Vierge à l'Enfant. La sainte patronne se tient debout sur l'étrave d'une chaloupe en granite, et bénit la mer » ; la confrérie Notre-Dame de la Mer « commande cette sculpture en fonte de 2,50 mètres en 1899 initialement placée en haut d'un moulin puis hissée sur ce bâtiment en 1949 ». La fiche n'en parle pas encore : c'est une anecdote nouvelle, avec une trace sur place. À voir sur place : le moulin du Men Léon (détruit en 1866 selon Le Boulanger, donc le « moulin » de 1899 n'est sans doute que sa tour). — Fait le 19 décembre 2026 : Oui : publiée en anecdote « La Vierge du moulin ».",
+      "info": "mdv-1995-i0143",
+      "origin": "Livre « Le pays de Douarnenez de la fin du Moyen Âge à nos jours » (Mémoire de la Ville n° 25, 1995), décembre 2026",
+      "sources": [
+        {
+          "label": "Le pays de Douarnenez de la fin du Moyen Âge à nos jours, Mémoire de la Ville n° 25, Douarnenez, 1995, p. 51"
+        },
+        {
+          "label": "Office de tourisme du Pays de Douarnenez : livret « Patrimoine religieux », p. 34-35",
+          "url": "https://www.douarnenez.bzh/wp-content/uploads/2022/06/Livret-patrimoine-religieux-version-web.pdf"
+        }
+      ]
+    },
+    {
+      "id": "douarnenez-incendie-pereire-1877",
+      "place": "douarnenez",
+      "type": "note",
+      "title": "À vérifier : L'usine Pereire a-t-elle brûlé en août 1877 ?",
+      "text": "Anecdote retirée de la fiche (notée 4) : « Dans la nuit du 15 au 16 août 1877, un violent incendie détruit sur le port l'usine de la compagnie Pereire. Elle n'avait que deux mois. » La seule source de l'anecdote est la chronologie d'un site amateur de Penmarc'h (saint-guenole.net, année 1877) : « durant la nuit du mercredi au jeudi un violent incendie au port de Douarnenez détruit l'usine de la compagnie Pereire », usine d'« à peine deux mois ». Elle ne cite aucun journal. Le Boulanger (2000), qui travaille sur les archives préfectorales, détaille toutes les demandes de Pereire : refus du préfet le 27 février 1877 (immeuble Boyer, grand port), 2e demande abandonnée (8 mars), 3e refusée (juillet), et une usine au Guet autorisée le 12 mai 1877 mais « jamais bâtie » ; Pereire n'entre à Douarnenez qu'en 1887, en achetant l'usine de l'îlot Saint-Michel. Seule piste : un début de chantier au Guet (autorisé trois mois avant l'incendie). Aucune presse de 1877 trouvée en ligne. À ne pas publier tel quel : mettre en réserve comme « À vérifier » (presse finistérienne d'août 1877). Pour trancher : la presse locale d'août 1877 (Le Finistère, L'Impartial du Finistère) aux Archives départementales.",
+      "info": "mdv-1995-i0296",
+      "origin": "Livre « Le pays de Douarnenez de la fin du Moyen Âge à nos jours » (Mémoire de la Ville n° 25, 1995), décembre 2026",
+      "sources": [
+        {
+          "label": "Saint-Guénolé par les champs et par les grèves : chronologie de l'année 1877",
+          "url": "https://saint-guenole.net/1877-2/"
+        },
+        {
+          "label": "Le pays de Douarnenez de la fin du Moyen Âge à nos jours, Mémoire de la Ville n° 25, Douarnenez, 1995, p. 100 (Jean-Michel Le Boulanger)"
+        }
+      ]
+    },
 ];
