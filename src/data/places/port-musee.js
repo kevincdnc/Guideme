@@ -125,6 +125,7 @@ export default {
         { title: "Un pont qui s'effondre", text: "Avant le pont, on traversait la ria en canot. Le 19 novembre 1883, le canot de la traversée entre Douarnenez et Tréboul chavire : dix-sept ouvrières des usines Grivart et Chancerelle et un jeune homme meurent. Il n'y a que trois rescapés. Trois semaines plus tard, le 9 décembre 1883, le pont en construction entre les deux rives s'effondre, et un ouvrier se noie.", note: 8, theme: 'drames-mer', une: true },
         { title: "L'anse de l'Enfer comblée", text: "La place de l'Enfer, où se trouve le musée, était à l'origine une anse. Selon Wikipédia, elle a été comblée en 1901. C'était le centre du commerce de la sardine pressée et mise en baril, puis des conserveries à partir de 1870. L'arrivée du train à Tréboul et la construction du pont métallique ont ensuite freiné le trafic des voiliers de commerce au Port-Rhu.", note: 6, theme: 'vie-autrefois' },
         { title: "Rouge comme le sang de l'abattoir ?", text: "Selon Wikipédia, le nom de Port-Rhu, « port rouge », viendrait de la couleur de l'eau, teintée par le sang de l'abattoir qui a fonctionné au bord de la ria jusqu'en 1974. D'autres pensent au liquide de tannage, couleur d'ocre, qui coulait depuis la place de l'Enfer, ou au souvenir du massacre d'une révolte. Aucune de ces explications n'est prouvée.", note: 7, theme: 'langue' },
+        { title: "15 000 barils de rogue", text: "En 1898, les pêcheurs de Douarnenez achètent plus de 2 000 tonnes de rogue, des œufs de morue salés qui servent d'appât, aux producteurs de Bergen, en Norvège : 15 000 barils sont débarqués sur les quais du Port-Rhu. Le baril vaut 40 à 50 francs, mais dépasse 130 francs quand la sardine donne bien.", note: 8, theme: 'vie-autrefois' },
       ],
     },
   ],
@@ -249,6 +250,7 @@ export default {
     { icon: 'users', title: 'En famille', text: "Pendant les vacances scolaires, le musée propose de nombreuses animations pour tous les publics." },
   ],
   sources: [
+    { label: "François Bertin : Penn Sardin. Deux siècles de pêche à la sardine, préface de Michel Mazéas, Éditions Ouest-France, 2001" },
     { label: 'Port-musée : histoire', url: 'https://www.port-musee.org/le-musee/histoire-2/' },
     { label: 'Port-musée : le plus maritime des musées de France', url: 'https://www.port-musee.org/le-musee/le-plus-maritime-des-musees-de-france-2/' },
     { label: 'Port-musée : les bateaux à flot', url: 'https://www.port-musee.org/le-musee/a-flot/' },

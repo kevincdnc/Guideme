@@ -23835,4 +23835,60 @@ export default [
       }
     ]
   },
+  {
+    "id": "douarnenez-heures-affilee",
+    "place": "douarnenez",
+    "type": "note",
+    "title": "À vérifier : Ouvrières : 72 ou 48 heures d'affilée ?",
+    "text": "La fiche dit : « Elles peuvent travailler jusqu'à 72 heures d'affilée ». Selon Bertin (p. 95), certaines ouvrières travaillent jusqu'à 48 heures d'affilée, 72 heures étant le plafond par semaine accordé par dérogation. Rien n'a été corrigé dans la fiche.",
+    "info": "bertin-2001-i0119",
+    "origin": "Livre Penn Sardin (François Bertin, Ouest-France, 2001), décembre 2026",
+    "sources": [
+      {
+        "label": "François Bertin, Penn Sardin. Deux siècles de pêche à la sardine, Éditions Ouest-France, 2001, p. 95"
+      }
+    ]
+  },
+  {
+    "id": "douarnenez-greve-1925-salaire-flanchec",
+    "place": "douarnenez",
+    "type": "note",
+    "title": "À vérifier : Grève de 1924-1925 : salaire obtenu et blessure de Le Flanchec",
+    "text": "La fiche dit que les ouvrières obtiennent « un franc de l'heure » et que Le Flanchec est « grièvement blessé ». Bertin (p. 123) écrit qu'elles obtiennent « 25 sous de l'heure » (1,25 franc) et que Le Flanchec y perd l'usage de la parole. Le chiffre de Bertin est sans doute erroné ; la perte de la parole est à vérifier. Rien n'a été corrigé.",
+    "info": "bertin-2001-i0169",
+    "origin": "Livre Penn Sardin (François Bertin, Ouest-France, 2001), décembre 2026",
+    "sources": [
+      {
+        "label": "François Bertin, Penn Sardin. Deux siècles de pêche à la sardine, Éditions Ouest-France, 2001, p. 123"
+      }
+    ]
+  },
+  {
+    "id": "douarnenez-partage-equipage",
+    "place": "douarnenez",
+    "type": "note",
+    "title": "À vérifier : Partage de la pêche : à parts égales ?",
+    "text": "La fiche dit : « Les cinq hommes d'équipage se partagent le revenu à parts égales ». Selon Bertin (p. 46), la moitié de la vente paie d'abord la rogue et l'entretien du bateau et des filets ; l'autre moitié est partagée, le mousse touchant une demi-part et le patron parfois une demi-part de plus. Rien n'a été corrigé.",
+    "info": "bertin-2001-i0064",
+    "origin": "Livre Penn Sardin (François Bertin, Ouest-France, 2001), décembre 2026",
+    "sources": [
+      {
+        "label": "François Bertin, Penn Sardin. Deux siècles de pêche à la sardine, Éditions Ouest-France, 2001, p. 46"
+      }
+    ]
+  },
+  {
+    "id": "port-du-guilvinec-abri-1900",
+    "place": "port-du-guilvinec",
+    "type": "note",
+    "title": "À vérifier : Premier Abri du marin : 18 février ou 1er mars 1900 ?",
+    "text": "La fiche dit que Jacques de Thézac « ouvre le 18 février 1900 le tout premier de ses Abris du marin ». Bertin (p. 71) date l'inauguration du 1er mars 1900. Peut-être une ouverture et une inauguration. Rien n'a été corrigé.",
+    "info": "bertin-2001-i0087",
+    "origin": "Livre Penn Sardin (François Bertin, Ouest-France, 2001), décembre 2026",
+    "sources": [
+      {
+        "label": "François Bertin, Penn Sardin. Deux siècles de pêche à la sardine, Éditions Ouest-France, 2001, p. 71"
+      }
+    ]
+  },
 ];

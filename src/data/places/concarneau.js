@@ -142,6 +142,7 @@ export default {
         { title: "Les homards du laboratoire", text: "Dans le laboratoire de Concarneau, Victor Coste, le naturaliste Gerbe et le maître pilote Guillou observent la ponte des homards et des langoustes : en moyenne 20 000 œufs pour un homard, 100 000 pour une langouste, et six mois d'incubation. En décembre 1860, Coste propose d'interdire leur pêche en mars, avril et mai, et de ne garder aucune bête de moins de 22 centimètres. Il a vu plusieurs fois à Concarneau des marchands exiger deux ou trois douzaines de petits homards pour le prix d'une douzaine de taille moyenne.", note: 8, theme: 'vie-autrefois' },
         { title: "Des marins au fond de la mine", text: "En 1908, environ cinq cents pêcheurs de Concarneau, de Trégunc et de Fouesnant sont embauchés dans les mines de charbon du Nord, à Courrières et à Nœux. D'après Charles Le Goffic, il en reste moins de cinquante trois mois plus tard. Beaucoup sont rentrés chez eux à pied, par petites étapes.", note: 8, theme: 'vie-autrefois' },
         { title: "Têtes de sardine", text: "En 1878, Léopold-François Sauvé publie un dicton breton qui moque trois voisins : « Penn-sardinenn ar C'honkiz », « têtes de sardine, ceux de Concarneau », puis « têtes de saumon » pour Châteaulin et « têtes de merlu » pour Combrit. Le surnom de Penn Sardin, aujourd'hui celui des gens de Douarnenez, visait donc alors les Concarnois. Une chanson de danse notée par Sauvé en 1868 donne aussi au recteur de Concarneau le métier de bager, « constructeur de barques ».", note: 8, theme: 'langue' },
+        { title: "Juillet 1909 : « Aux usines ! »", text: "Le 12 juillet 1909, la colère contre les machines à sertir les boîtes embrase Concarneau. Pêcheurs et ouvriers saccagent six conserveries de la ville, jusqu'à l'arrivée de la troupe. Le 30 juillet, les soudeurs acceptent les machines, contre la promesse de garder leur emploi.", note: 8, theme: 'vie-autrefois' },
       ],
     },
   ],
@@ -227,6 +228,7 @@ export default {
     { icon: 'book', title: 'Musée de la Pêche', text: "Installé depuis 1961 dans l'ancien arsenal de la rue Vauban, au cœur de la Ville Close." },
   ],
   sources: [
+    { label: "François Bertin : Penn Sardin. Deux siècles de pêche à la sardine, préface de Michel Mazéas, Éditions Ouest-France, 2001" },
     { label: 'Wikipédia : Ville close de Concarneau', url: 'https://fr.wikipedia.org/wiki/Ville_close_de_Concarneau' },
     { label: 'Bécédia : Manuelle Aquilina, « Fortifications de Concarneau : la ville close à travers les siècles » (2016)', url: 'https://bcd.bzh/becedia/fr/fortifications-de-concarneau-la-ville-close-a-travers-les-siecles' },
     { label: 'Yves Le Gal, « 2009 : the Concarneau marine biology laboratory celebrates its 150th anniversary », La lettre du Collège de France, n° 4, 2008-2009', url: 'https://journals.openedition.org/lettre-cdf/779' },
