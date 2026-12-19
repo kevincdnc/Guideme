@@ -1,4 +1,5 @@
 import { Fragment, useEffect, useMemo, useRef, useState } from 'react';
+import { orderGallery } from '../lib/gallery.js';
 import { loadPlace } from '../data/placeLoader.js';
 import UPDATED from '../data/updatedDates.json';
 import { useSpeech } from '../hooks/useSpeech.js';
@@ -72,12 +73,12 @@ function GuideBody({ place, onClose, variant = 'panel', full = false, top = null
   const isVisited = visitedIds.includes(place.id);
   const [favIds, toggleFav] = useTodo();
   const isFav = favIds.includes(place.id);
-  // En-tête : photo principale + autres photos (actuelles, puis archives)
-  const pool = useMemo(() => [
+  // En-tête : photo principale + autres photos (actuelles, puis archives), ou l'ordre choisi dans le Studio
+  const pool = useMemo(() => orderGallery([
     ...(place.hero ? [{ src: place.hero.src, caption: place.hero.alt, credit: place.hero.credit, ai: place.hero.ai }] : []),
     ...(place.photos || []),
     ...(place.archives || []),
-  ], [place]);
+  ], place.galleryOrder), [place]);
   // Couverture uniforme : paysage · portrait (au centre) · paysage. On mesure les premières images
   // pour trouver une photo en hauteur ; sinon la 2e photo est recadrée en portrait.
   const [ratios, setRatios] = useState(null);

@@ -1,5 +1,6 @@
 // Studio GuideMe.bzh (/admin) : back-office pour corriger les fiches, comparer les listes de spots
 // et, plus tard, suivre l'audience. Pas de compte pour l'instant (un seul utilisateur).
+import { orderGallery } from '../lib/gallery.js';
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { PLACES, REGIONS, TAGS } from '../data/places.js';
 import { GRANDS_PAYS } from '../data/meta.js';
@@ -317,8 +318,8 @@ function Fiches() {
             <Teaser value={value.teaser} onChange={(v) => set('teaser', v)} />
           </Group>
 
-          <Group title="Photos" hint="Toutes les images de la fiche, dans l'ordre de la galerie : les photos, puis les images anciennes. Glisse-les pour les réordonner : la 1re est la photo principale. Pastille : vert libre de droits, orange à vérifier, rouge sous droits." changed={['hero', 'photos', 'archives', 'photosOk'].some((k) => !same(value[k], original[k]))}>
-            <Photos value={value} onChange={(hero, photos, archives) => update({ ...value, hero, photos, archives, coverOrdered: true })} />
+          <Group title="Photos" hint="Toutes les images de la fiche, dans l'ordre de la galerie. Glisse-les pour les réordonner, n'importe laquelle peut passer en couverture : les 3 premières forment la couverture. Pastille : vert libre de droits, orange à vérifier, rouge sous droits." changed={['hero', 'photos', 'archives', 'galleryOrder', 'photosOk'].some((k) => !same(value[k], original[k]))}>
+            <Photos value={value} onChange={(hero, photos, archives, galleryOrder) => update({ ...value, hero, photos, archives, galleryOrder, coverOrdered: true })} />
             <label className="st-ph-ai">
               <input type="checkbox" checked={!!value.photosOk} onChange={(e) => set('photosOk', e.target.checked || undefined)} />
               <span>Photos validées <small>toutes libres de droits, couverture soignée</small></span>
@@ -412,21 +413,22 @@ function Fiches() {
 // Photos de la fiche : la première est la photo principale, les 3 premières forment la couverture.
 // Glisser-déposer pour réordonner ; ajout par lien (Wikimedia Commons…) ou par fichier (redimensionné).
 function Photos({ value, onChange }) {
-  const list = [
+  const list = orderGallery([
     ...(value.hero?.src ? [{ src: value.hero.src, caption: value.hero.alt, credit: value.hero.credit, page: value.hero.page, ...(value.hero.rights ? { rights: value.hero.rights } : {}), ...(value.hero.ai ? { ai: true } : {}) }] : []),
     ...(value.photos || []),
     ...(value.archives || []).map((a) => ({ ...a, arch: true })),
-  ];
+  ], value.galleryOrder);
   const [drag, setDrag] = useState(null);
   const [over, setOver] = useState(null);
   const [sel, setSel] = useState(null);
   const [url, setUrl] = useState('');
-  // Les photos actuelles restent avant les images anciennes (ordre de la galerie de la fiche) :
-  // l'option « Image ancienne » fait passer une image d'un groupe à l'autre.
+  // Ordre libre : n'importe quelle image (ancienne comprise) peut passer en couverture. L'ordre est gardé
+  // à part (galleryOrder) ; les images anciennes restent dans « archives » (onglet Archives, frise), et la
+  // photo principale des cartes et aperçus reste la 1re photo actuelle.
   const commit = (l) => {
     const [h, ...rest] = l.filter((x) => !x.arch);
     const archives = l.filter((x) => x.arch).map(({ arch: _arch, ...a }) => a);
-    onChange(h ? { src: h.src, alt: h.caption || '', credit: h.credit || '', ...(h.page ? { page: h.page } : {}), ...(h.rights ? { rights: h.rights } : {}), ...(h.ai ? { ai: true } : {}) } : value.hero, rest, archives);
+    onChange(h ? { src: h.src, alt: h.caption || '', credit: h.credit || '', ...(h.page ? { page: h.page } : {}), ...(h.rights ? { rights: h.rights } : {}), ...(h.ai ? { ai: true } : {}) } : value.hero, rest, archives, l.map((x) => x.src));
   };
   const move = (from, to) => { if (from === to || from == null) return; const l = [...list]; const [x] = l.splice(from, 1); l.splice(to, 0, x); commit(l); setSel(null); };
   const addFile = (file) => {
@@ -480,7 +482,7 @@ function Photos({ value, onChange }) {
           <div className="st-row">
             <label className="st-ph-ai">
               <input type="checkbox" checked={!!cur.arch} onChange={(e) => { commit(list.map((x, i) => (i === sel ? { ...x, arch: e.target.checked || undefined } : x))); setSel(null); }} />
-              <span>Image ancienne <small>rangée après les photos actuelles, avec sa date</small></span>
+              <span>Image ancienne <small>affichée aussi dans l'onglet Archives, avec sa date</small></span>
             </label>
             {cur.arch && <Text label="Date (ex. : vers 1900)" value={cur.year} onChange={(v) => edit('year', v)} />}
           </div>
