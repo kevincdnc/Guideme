@@ -25348,4 +25348,1369 @@ export default [
       }
     ]
   },
+  {
+    "id": "eq-allee-couverte-lesconil-une-pierre-pour-le-grain",
+    "place": "allee-couverte-lesconil",
+    "type": "anecdote",
+    "title": "Une pierre pour le grain",
+    "item": {
+      "title": "Une pierre pour le grain",
+      "text": "Parmi les objets trouvés en 1881 figure une pierre à concasser le blé : un rappel que les bâtisseurs de ces tombes étaient d'abord des agriculteurs.",
+      "note": 4,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 4, intégrée au récit (section « Les fouilles »). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-allee-couverte-lesconil-lutins-nains-ou-fees",
+    "place": "allee-couverte-lesconil",
+    "type": "anecdote",
+    "title": "Lutins, nains ou fées ?",
+    "item": {
+      "title": "Lutins, nains ou fées ?",
+      "text": "Le nom change selon les témoins : ty-corriket, « maison des nains ou des lutins », pour les fermiers d'Abgrall ; « galerie dite des fées » pour le Bulletin de 1884 ; Ty-ar-Boudiged, « maison des fées », selon d'autres témoignages. Mais ce sont toujours les petits êtres de la lande qui en sont propriétaires.",
+      "note": 5,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 5, intégrée au récit (section « L'essentiel », paragraphe sur le nom). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-allee-couverte-lesconil-le-nom-officiel-des-korrigans",
+    "place": "allee-couverte-lesconil",
+    "type": "anecdote",
+    "title": "Le nom officiel des korrigans",
+    "item": {
+      "title": "Le nom officiel des korrigans",
+      "text": "Pour fixer le nom breton du monument, l'Office public de la langue bretonne a tranché : Ti ar C'horriked, « la maison des korrigans ». C'est la forme donnée par le chanoine Pérennès, prêtre brittophone de la région, et la plus conforme à la grammaire bretonne, même si l'enquête orale a recueilli « Ti ar Gourriked ».",
+      "note": 4,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 4, intégrée au récit (section « L'essentiel », paragraphe sur le nom). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-allee-couverte-lesconil-la-cour-du-noble-guerrier",
+    "place": "allee-couverte-lesconil",
+    "type": "anecdote",
+    "title": "La cour du noble guerrier",
+    "item": {
+      "title": "La cour du noble guerrier",
+      "text": "Selon l'Office public de la langue bretonne, Leskonil réunit lez, « la cour seigneuriale », et le nom d'homme Konel, formé de kon, « chien, loup, guerrier », et de hael, « noble, généreux ». Le nom est noté Lisconnel en 1635 et ne prend sa forme actuelle qu'en 1829. Poullan, Poullann en breton, est quant à elle une ancienne paroisse primitive : ploe, « paroisse », associé à lann, « l'ermitage, le monastère ».",
+      "note": 5,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 5, intégrée au récit (section « L'essentiel », 1er paragraphe ; la partie sur le nom de Poullan n'est gardée qu'ici). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-allee-couverte-lesconil-des-korrigans-dans-tout-le",
+    "place": "allee-couverte-lesconil",
+    "type": "anecdote",
+    "title": "Des korrigans dans tout le Finistère",
+    "item": {
+      "title": "Des korrigans dans tout le Finistère",
+      "text": "Lesconil n'est pas la seule « maison des korrigans ». À Beuzec-Cap-Sizun, l'allée couverte de Kerbannalec porte le même nom de Ty ar C'horriket, attesté par les cartes postales du début du XXe siècle, et celle de Pors Poulhan, à Plouhinec, s'appelle Menez Korriged.",
+      "note": 4,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 4, intégrée au récit (section « L'essentiel », paragraphe sur le nom). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-allee-couverte-lesconil-deux-classements-le-meme-jour",
+    "place": "allee-couverte-lesconil",
+    "type": "anecdote",
+    "title": "Deux classements le même jour",
+    "item": {
+      "title": "Deux classements le même jour",
+      "text": "Le 6 mars 1923, deux autres mégalithes de Poullan sont classés : le menhir de Tréota et le dolmen arc-bouté de Parc-ar-C'horq. La Société archéologique remercie pour cela « le zèle et l'initiative » de son membre M. Monot, de Pont-l'Abbé.",
+      "note": 3,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 3, intégrée au récit (section « Autour »). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-allee-couverte-lesconil-exposee-a-paris-en-1900",
+    "place": "allee-couverte-lesconil",
+    "type": "anecdote",
+    "title": "Exposée à Paris en 1900",
+    "item": {
+      "title": "Exposée à Paris en 1900",
+      "text": "En 1900, l'École d'anthropologie et la sous-commission des monuments mégalithiques montent à Paris une exposition de plans, de dessins, de photographies et de moulages sur la préhistoire de la France. Dans son catalogue, le docteur Louis Capitan cite l'allée de Lesconil, « près Douarnenez », « formé[e] de dalles obliques appuyées l'une contre l'autre par leurs sommets formant toit et sans dalles de recouvrement ». Le même Capitan appuiera son classement vingt ans plus tard.",
+      "note": 3,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 3, intégrée au récit (section « Le monument »). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-allee-couverte-lesconil-des-cousines-bretonnes",
+    "place": "allee-couverte-lesconil",
+    "type": "anecdote",
+    "title": "Des cousines bretonnes",
+    "item": {
+      "title": "Des cousines bretonnes",
+      "text": "En 1966, en étudiant l'allée couverte de Prajou-Menhir, à Trébeurden, l'archéologue Jean L'Helgouach cite Lesconil parmi quelques monuments bretons qui partagent un même trait d'architecture : La Brousse à Plénée-Jugon et Liscuis II et III à Laniscat, dans les Côtes-d'Armor, et Men-Meur au Guilvinec, en pays bigouden.",
+      "note": 3,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 3, intégrée au récit (section « Le monument »). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-allee-couverte-lesconil-ne-pas-confondre",
+    "place": "allee-couverte-lesconil",
+    "type": "anecdote",
+    "title": "Ne pas confondre",
+    "item": {
+      "title": "Ne pas confondre",
+      "text": "Il existe deux Lesconil dans le sud du Finistère : le port de pêche de Plobannalec-Lesconil, en Pays bigouden, et ce hameau de Poullan-sur-Mer, près de Douarnenez. Les mégalithes de Quélarn, eux, sont du côté bigouden.",
+      "note": 3,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 3, intégrée au récit (section « L'essentiel », 1er paragraphe). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-allee-couverte-lesconil-la-croix-du-chemin",
+    "place": "allee-couverte-lesconil",
+    "type": "anecdote",
+    "title": "La croix du chemin",
+    "item": {
+      "title": "La croix du chemin",
+      "text": "Sur la route de Tréboul, là où part le chemin qui devient sentier vers Lestrivin et Lesconil, se dresse Croaz Lestrivin, la croix de Lestrivin. De cette vieille croix de granit, il ne restait que la partie haute. Elle a été restaurée lors de la mission de 1874.",
+      "note": 3,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 3, intégrée au récit (section « Autour »). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-diable-du-juch-la-procession-contre-le-cholera",
+    "place": "diable-du-juch",
+    "type": "anecdote",
+    "title": "La procession contre le choléra",
+    "item": {
+      "title": "La procession contre le choléra",
+      "text": "En 1849, le choléra a déjà fait seize victimes au bourg du Juch. Le peuple réclame une procession, cierge à la main et bannière de la Vierge en tête. Le recteur rapporte que l'épidémie disparut aussitôt, ce que les habitants tinrent pour un miracle.",
+      "note": 5,
+      "theme": "croyances"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 5, intégrée au récit (section « Les pardons »). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-diable-du-juch-six-cents-francs-pour-ploare",
+    "place": "diable-du-juch",
+    "type": "anecdote",
+    "title": "Six cents francs pour Ploaré",
+    "item": {
+      "title": "Six cents francs pour Ploaré",
+      "text": "En 1840, les habitants supplient l'évêque de faire du Juch une paroisse. Leur argument : non seulement Ploaré ne les aide pas, mais leur marguillier envoie chaque année plus de six cents francs à la fabrique de l'église-mère. Ils obtiennent gain de cause en 1844.",
+      "note": 6,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 6, intégrée au récit (section « Les pardons »). Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-diable-du-juch-le-vin-clairet-des-barons",
+    "place": "diable-du-juch",
+    "type": "anecdote",
+    "title": "Le vin clairet des barons",
+    "item": {
+      "title": "Le vin clairet des barons",
+      "text": "Le puits du château a livré des pichets à bec venus de Saintonge, fabriqués entre 1250 et 1350. De quoi faire dire aux archéologues Pierre-Roland Giot et Jean-Laurent Monnier que les barons du Juch « devaient apprécier le vin clairet ».",
+      "note": 6,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 6, intégrée au récit (section « Les seigneurs »). Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-diable-du-juch-des-reliques-venues-de-rome",
+    "place": "diable-du-juch",
+    "type": "anecdote",
+    "title": "Des reliques venues de Rome",
+    "item": {
+      "title": "Des reliques venues de Rome",
+      "text": "La châsse d'argent renferme, avec un petit os de saint Maudez, des reliques de saint Fortunat et de saint Bénilde, rapportées de Rome par Clet de Jauréguy, recteur de Plouzané, et authentifiées par l'évêque de Quimper en juin 1690.",
+      "note": 5,
+      "theme": "croyances"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 5, intégrée au récit (section « L'église »). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-diable-du-juch-douarnenez-annexe-de-ploare",
+    "place": "diable-du-juch",
+    "type": "anecdote",
+    "title": "Douarnenez, annexe de Ploaré",
+    "item": {
+      "title": "Douarnenez, annexe de Ploaré",
+      "text": "Le décret sur les paroisses du district de Pont-Croix, présenté à l'Assemblée le 11 septembre 1791, garde Ploaré comme paroisse et lui donne deux succursales, c'est-à-dire deux églises annexes : Le Juch et Douarnenez.",
+      "note": 3,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 3, intégrée au récit (section « Les pardons »). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-diable-du-juch-pourquoi-un-j",
+    "place": "diable-du-juch",
+    "type": "anecdote",
+    "title": "Pourquoi un J ?",
+    "item": {
+      "title": "Pourquoi un J ?",
+      "text": "En breton, on dit Ar Yeuc'h, avec un son « y ». Selon l'Office public de la langue bretonne, le mot est parent de yoc'h, « le tas, le monceau », et viendrait d'un vieux celtique *iukko- désignant la place forte perchée au-dessus d'un ruisseau. Le J français serait né d'une erreur de lecture : dans les actes médiévaux (Jugum en 1254, Juch en 1373), le j se prononçait « y ». Le c'h final, que le français ne sait pas dire, est devenu un « k ».",
+      "note": 5,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 5, intégrée au récit (section « L'essentiel », en partie : le rapprochement avec yoc'h, « le tas », n'est gardé qu'ici). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-diable-du-juch-le-baron-a-cheval",
+    "place": "diable-du-juch",
+    "type": "anecdote",
+    "title": "Le baron à cheval",
+    "item": {
+      "title": "Le baron à cheval",
+      "text": "Près de l'église, une statue équestre représente le baron du Juch. Elle est l'œuvre d'Hervé Goaer, sculpteur du village, en 1952 ; on lui doit aussi le groupe de sainte Anne et de la Vierge dans l'église, en 1941.",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 5, intégrée au récit (section « L'église »). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-diable-du-juch-un-laissez-passer-pour-rentrer",
+    "place": "diable-du-juch",
+    "type": "anecdote",
+    "title": "Un laissez-passer pour rentrer chez soi",
+    "item": {
+      "title": "Un laissez-passer pour rentrer chez soi",
+      "text": "Pendant l'Occupation, Le Juch fait partie de la zone littorale interdite. Aucun voyageur ne peut y entrer sans un ausweis, un laissez-passer délivré par les autorités allemandes.",
+      "note": 4,
+      "theme": "guerres"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 4, fusionnée dans « Le maquis de Kélarné ». Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-douarnenez-la-bourse-aux-sardines",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "La bourse aux sardines",
+    "item": {
+      "title": "La bourse aux sardines",
+      "text": "Au bout du Grand Môle, vingt à quarante « commises », komiserez en breton, attendaient les bateaux en tricotant. Chacune achetait pour une usine : elle criait son prix au mille et ajoutait une bouteille de vin ou de tafia pour avoir la plus belle pêche. Elles ont disparu quand les pêcheurs ont imposé le « tour d'arrivée » : premier arrivé, premier à vendre.",
+      "note": 8,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section sardine, nouveau paragraphe « À terre… »). Sources : celles de la fiche.",
+    "score": 8
+  },
+  {
+    "id": "eq-douarnenez-le-filet-des-veuves",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Le filet des veuves",
+    "item": {
+      "title": "Le filet des veuves",
+      "text": "Sur les chaloupes sardinières bretonnes, on embarquait quelques filets de plus pour les veuves et pour les vieux marins malades : rouejou an intañvezed, « les filets des veuves ». Chacun rapportait une demi-part de la pêche. Une seule condition : la veuve devait ramender elle-même son filet.",
+      "note": 8,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section sardine, paragraphe « À terre… ») ; le nom breton rouejou an intañvezed n'est pas repris (un mot breton par paragraphe), gardé ici. Sources : celles de la fiche.",
+    "score": 8
+  },
+  {
+    "id": "eq-douarnenez-les-voiles-noires",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Les voiles noires",
+    "item": {
+      "title": "Les voiles noires",
+      "text": "Chaque port avait la couleur de ses voiles. Une fois par an, on les imperméabilisait sur le quai, au balai-brosse, avec du cachou, un extrait d'acacia dilué dans l'eau bouillante. Les sardiniers de Douarnenez se reconnaissaient de loin à leurs voiles noires, ceux du pays vannetais à leurs voiles ocre rouge.",
+      "note": 8,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section sardine, paragraphe « En mer… »). Sources : celles de la fiche.",
+    "score": 8
+  },
+  {
+    "id": "eq-douarnenez-le-canot-des-ouvrieres",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Le canot des ouvrières",
+    "item": {
+      "title": "Le canot des ouvrières",
+      "text": "En 1883, un canot assure la traversée entre Douarnenez et Tréboul. Le 19 novembre, il chavire : dix-sept ouvrières qui rentraient des usines Grivart et Chancerelle meurent, ainsi qu'un jeune homme. Le 9 décembre suivant, le pont en construction entre les deux rives s'effondre, et un ouvrier se noie.",
+      "note": 8,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section ports, paragraphe sur Tréboul). Sources : celles de la fiche.",
+    "score": 8
+  },
+  {
+    "id": "eq-douarnenez-la-mort-du-marin",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "« La mort du marin »",
+    "item": {
+      "title": "« La mort du marin »",
+      "text": "D'après les écrits de Jacques Cambry, publiés en 1799, les ouragans jettent parfois vingt bateaux d'un coup à la côte, et les marins appellent le cap de la Chèvre « la mort du marin ». Les enfants embarquent dès 9 ou 10 ans. On ne pêche qu'« entre deux soleils », d'avril à septembre.",
+      "note": 7,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section ports, paragraphe sur le Rosmeur, après Cambry). Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-douarnenez-un-port-devenu-musee",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Un port devenu musée",
+    "item": {
+      "title": "Un port devenu musée",
+      "text": "Le 22 mai 1993, Douarnenez inaugure son port-musée au Port-Rhu, avec un bassin à flot gardé par une écluse. Il est né de la collection d'une centaine de vieilles coques réunies par l'association Treizour.",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section ports, paragraphe sur le Port-Rhu). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-douarnenez-un-gateau-ne-d-un-jour-de-rush",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Un gâteau né d'un jour de rush",
+    "item": {
+      "title": "Un gâteau né d'un jour de rush",
+      "text": "Le kouign-amann, « gâteau au beurre » en breton, serait né par hasard vers 1860. Un jour de grosse affluence, à court de gâteaux, le boulanger Yves-René Scordia aurait improvisé avec ce qu'il avait sous la main : de la pâte à pain, du beurre et du sucre, pliés comme une pâte feuilletée.",
+      "note": 6,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, 1er paragraphe ; l'accroche cite ce gâteau). Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-douarnenez-la-ville-rouge",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "La « ville rouge »",
+    "item": {
+      "title": "La « ville rouge »",
+      "text": "En 1921, Douarnenez élit Sébastien Velly, premier maire de France élu comme communiste. Son successeur, Daniel Le Flanchec, dirige la ville de 1924 à 1940 et soutient la grève des sardinières : la ville y gagne son surnom de « ville rouge ».",
+      "note": 7,
+      "theme": "personnages"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section greve, nouveau paragraphe sur Le Flanchec). Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-douarnenez-rue-sainte-helene-devient-rue-anatole-france",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Rue Sainte-Hélène devient rue Anatole-France",
+    "item": {
+      "title": "Rue Sainte-Hélène devient rue Anatole-France",
+      "text": "À l'automne 1924, quelques semaines avant la grève, le nouveau conseil municipal communiste rebaptise les rues du centre : la rue Sainte-Hélène devient rue Anatole-France et la place de la Croix, place Lénine. Il lance aussi des logements sociaux légers, les fameuses « baraques Flanchec ».",
+      "note": 6,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section greve, nouveau paragraphe sur Le Flanchec). Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-douarnenez-la-fin-de-daniel-le-flanchec",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "La fin de Daniel Le Flanchec",
+    "item": {
+      "title": "La fin de Daniel Le Flanchec",
+      "text": "Le maire de la grève de 1924 n'a pas survécu à la guerre. En janvier 1944, Daniel Le Flanchec est déporté après une dénonciation pour propagande communiste, faite par sa compagne. Il meurt au camp de Buchenwald, en Allemagne, le 11 mars 1944, à 62 ans.",
+      "note": 7,
+      "theme": "personnages"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section greve, nouveau paragraphe sur Le Flanchec). Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-douarnenez-une-rue-sur-une-voie-romaine",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Une rue sur une voie romaine",
+    "item": {
+      "title": "Une rue sur une voie romaine",
+      "text": "La rue Jean-Jaurès suit le tracé d'une voie antique. Selon l'archéologue Patrick Galliou, c'était l'axe principal de la petite ville romaine, recoupé par des rues perpendiculaires, et elle rejoignait à deux kilomètres au sud-ouest la grande route de Carhaix à la pointe du Van. On ne connaît pas le nom antique de la ville.",
+      "note": 8,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, nouveau paragraphe sur la ville romaine). Sources : celles de la fiche.",
+    "score": 8
+  },
+  {
+    "id": "eq-douarnenez-des-thermes-decores-de-coquillages",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Des thermes décorés de coquillages",
+    "item": {
+      "title": "Des thermes décorés de coquillages",
+      "text": "Au Ris, une autre usine romaine de salaison comptait sept cuves, en deux groupes de part et d'autre du ruisseau. Côté mer, une rampe servait, selon l'archéologue Patrick Galliou, à remonter au sec les filets pleins de poisson avant de les vider dans les bassins. À côté se dressaient une maison à mosaïques et des thermes du IIIe siècle, dont le décor associait des poissons peints à de vrais coquillages, palourdes, bigorneaux et olives de mer, incrustés dans le plâtre frais.",
+      "note": 7,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, nouveau paragraphe sur la ville romaine). Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-douarnenez-les-dieux-de-la-pointe-du-guet",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Les dieux de la pointe du Guet",
+    "item": {
+      "title": "Les dieux de la pointe du Guet",
+      "text": "À la pointe du Guet, plusieurs édifices romains, dont l'un orné d'une mosaïque, ont livré une déesse-mère en pierre blanche de 45 centimètres et un bas-relief qui représente probablement Ésus, un dieu gaulois. Deux chapiteaux corinthiens ont aussi été trouvés place des Pêcheurs.",
+      "note": 7,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, nouveau paragraphe sur la ville romaine). Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-douarnenez-un-grand-temple-a-trogouzel",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Un grand temple à Trogouzel",
+    "item": {
+      "title": "Un grand temple à Trogouzel",
+      "text": "À Trogouzel, à l'angle de deux voies anciennes, se dressait un grand temple romano-celtique de plus de trente mètres de diamètre, bâti entre 80 et 100 après J.-C. Pour l'archéologue Patrick Galliou, un tel monument suppose de grosses dépenses et une élite locale prospère, enrichie sans doute par les salaisons de la baie.",
+      "note": 7,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : intégrée au récit (section essentiel, nouveau paragraphe sur la ville romaine). Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-douarnenez-tiens-bon",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "« Tiens bon »",
+    "item": {
+      "title": "« Tiens bon »",
+      "text": "La devise de la ville, Dalc'h mad, « Tiens bon », vient du nom d'une barque empruntée par des résistants douarnenistes pour rejoindre l'Angleterre après l'appel du général de Gaulle.",
+      "note": 8,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « Le Dalc'h Mad, 54 heures de mer ». Sources : celles de la fiche.",
+    "score": 8
+  },
+  {
+    "id": "eq-douarnenez-feux-de-joie-contre-la-senne",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Feux de joie contre la senne",
+    "item": {
+      "title": "Feux de joie contre la senne",
+      "text": "Le 21 janvier 1888, un décret interdit les grandes sennes Belot, de très grands filets tournants, à moins de trois milles des côtes et dans toute la baie de Douarnenez. La nouvelle est fêtée en ville : des groupes défilent, on danse sur la place, des maisons sont pavoisées et des feux de joie sont allumés.",
+      "note": 7,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : fusionnée dans « Les émeutes contre la senne ». Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-douarnenez-la-ville-d-ys-sous-la-baie",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "La ville d'Ys, sous la baie",
+    "item": {
+      "title": "La ville d'Ys, sous la baie",
+      "text": "Selon la légende mise en forme au XIIe siècle, une cité prospère et insoumise, Ys, aurait été bâtie dans la baie avant d'être engloutie par l'océan en guise de punition divine.",
+      "note": 4,
+      "theme": "croyances"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 4 sous le seuil ; déjà racontée dans la légende « Ys, Dahut et le trou de Pouldavid ». Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-douarnenez-elue-sans-avoir-le-droit-de-vote",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Élue sans avoir le droit de vote",
+    "item": {
+      "title": "Élue sans avoir le droit de vote",
+      "text": "Le 3 mai 1925, Joséphine Pencalet, ouvrière d'usine et gréviste, devient l'une des dix premières femmes élues conseillères municipales en France. Elle siège six fois avant que le Conseil d'État n'annule son élection en novembre 1925.",
+      "note": 3,
+      "theme": "personnages"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 3 sous le seuil ; fait déjà dans le récit (sections greve et penn-sardin) et dans les records. Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-douarnenez-la-place-de-l-enfer",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "La place de l'Enfer",
+    "item": {
+      "title": "La place de l'Enfer",
+      "text": "La place de l'Enfer, aménagée en 1901 avec un lavoir, occupe une ancienne anse marécageuse. Un marais se dit gwern en breton : le mot serait devenu Ivern, puis Ifer… et enfin « Enfer ».",
+      "note": 3,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 3 sous le seuil ; fait déjà dans le « Le saviez-vous ? » (funFact). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-douarnenez-ce-que-disent-les-noms",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Ce que disent les noms",
+    "item": {
+      "title": "Ce que disent les noms",
+      "text": "Selon l'Office public de la langue bretonne, Tréboul, Treboull en breton, réunit trev, un établissement du haut Moyen Âge, et poull, l'anse. Le Rosmeur, Ar Rozveur, c'est « la grande colline », celle qui borde le port. Ploaré, Ploare, est l'ancienne paroisse (plou) de saint Herle, un saint venu d'outre-Manche dont on ne connaît pas la vie. Quant à la place de l'Enfer, Plasenn an Ifern, l'ancien maire Michel Mazéas y voyait plutôt le nom d'un ruisseau, Ilvern, mal compris.",
+      "note": 5,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 5 sous le seuil, gardée en réserve. Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-douarnenez-l-hiver-de-la-variole",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "L'hiver de la variole",
+    "item": {
+      "title": "L'hiver de la variole",
+      "text": "Au cours du seul premier trimestre de 1888, une épidémie de variole emporte 228 personnes à Douarnenez.",
+      "note": 3,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 3 sous le seuil, gardée en réserve. Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-douarnenez-les-pinasses-perdues",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Les pinasses perdues",
+    "item": {
+      "title": "Les pinasses perdues",
+      "text": "La chronique de Saint-Guénolé note plusieurs naufrages de bateaux de Douarnenez. Les 22 et 23 avril 1936, pendant une tempête, le maquereautier « Marguerite et Margot » disparaît avec 17 hommes à bord. Le 28 avril 1941, la pinasse « Regina Pacis » fait naufrage avec 18 hommes à bord. Le 15 juillet 1950, la pinasse « Mathieu-Bihen » se perd sur la roche des Pourceaux, entre Le Conquet et Molène, avec 12 hommes : il n'y a aucun survivant. Le 9 janvier 1962, le « Michel et Manu » fait naufrage dans le chenal de Portsall : 10 victimes.",
+      "note": 4,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : note 4 sous le seuil, gardée en réserve. Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-douarnenez-un-insigne-taille-dans-des-pieces-d-argent",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Un insigne taillé dans des pièces d'argent",
+    "item": {
+      "title": "Un insigne taillé dans des pièces d'argent",
+      "text": "En juin 1944, le résistant Yves Le Berre façonne à la main, dans des pièces de 5 francs en argent, six exemplaires de l'insigne des FFI dessiné à Douarnenez. Il en tire ensuite 500 dans l'aluminium de « la Méta », peints aux couleurs tricolores avec sa femme. Le 7 septembre 1960, la ville offre l'un des six originaux au général de Gaulle.",
+      "note": 7,
+      "theme": "guerres"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : en trop : 15 anecdotes au plus, gardée en réserve. Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-douarnenez-sous-une-voute-de-filets",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Sous une voûte de filets",
+    "item": {
+      "title": "Sous une voûte de filets",
+      "text": "En juillet 1945, le général de Gaulle fait le tour de la Bretagne libérée. À Douarnenez, les marins l'accueillent sous une voûte de filets de pêche si basse qu'il doit courber la tête : « les pêcheurs de sardines savent aussi être d'excellents décorateurs », commentent les Actualités françaises du 27 juillet 1945.",
+      "note": 7,
+      "theme": "personnages"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : en trop : 15 anecdotes au plus, gardée en réserve. Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-douarnenez-420-hommes-ne-sont-pas-revenus",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "420 hommes ne sont pas revenus",
+    "item": {
+      "title": "420 hommes ne sont pas revenus",
+      "text": "Interrogé par France Inter en 1993, le patron pêcheur Édouard Ansquer, monté à bord à 12 ans pour la pêche au thon, raconte : de 1927 jusqu'à 1950, l'année où il a lui-même perdu son père en mer, « 420 hommes de ce quartier, mousses, hommes, ne sont pas revenus ». Les bateaux étaient petits, il n'y avait pas de météo, et des équipages de 18 ou 20 hommes disparaissaient d'un coup, chaque hiver.",
+      "note": 7,
+      "theme": "drames-mer"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : en trop : 15 anecdotes au plus, gardée en réserve (témoignage d'une seule personne, plafonné à 7). Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-douarnenez-les-femmes-en-mer-le-jour-des-morts",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Les femmes en mer le jour des Morts",
+    "item": {
+      "title": "Les femmes en mer le jour des Morts",
+      "text": "Selon Anatole Le Braz, les femmes de Douarnenez ne montaient d'ordinaire pas à bord. Mais le jour des Morts, elles partaient en mer avec leurs hommes et récitaient le De profundis pour les disparus.",
+      "note": 7,
+      "theme": "croyances"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : en trop : 15 anecdotes au plus, gardée en réserve. Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-douarnenez-sourds-aux-cloches",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Sourds aux cloches",
+    "item": {
+      "title": "Sourds aux cloches",
+      "text": "Vers 1903, Gustave Geffroy voit les bateaux de Douarnenez, pontés et montés par trois hommes, sortir pêcher le dimanche comme les autres jours, « sourds aux coups de cloche » et aux reproches du recteur. Il note aussi un proverbe de pêcheurs : « Un sou gagné sur terre vaut mieux que dix sous gagnés sur mer : un sou gagné sur terre, on peut le posséder ; les dix qu'on a gagnés sur mer, on les voit se noyer. »",
+      "note": 7,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : en trop : 15 anecdotes au plus, gardée en réserve. Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-douarnenez-le-recteur-pecheur",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Le recteur pêcheur",
+    "item": {
+      "title": "Le recteur pêcheur",
+      "text": "Une chanson de danse notée en 1868 par Léopold-François Sauvé, sous la dictée d'un fossoyeur de Beuzec-Conq, donne un métier pour rire au recteur de chaque paroisse de Cornouaille : « Personn Douarnenez a zo pesketaer », « le recteur de Douarnenez est pêcheur ». Dans la même chanson, celui de Pleyben est maçon, celui de Concarneau constructeur de barques et celui de Pont-Aven meunier.",
+      "note": 7,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : en trop : 15 anecdotes au plus, gardée en réserve. Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-douarnenez-les-pourceaux-de-crozon",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Les pourceaux de Crozon",
+    "item": {
+      "title": "Les pourceaux de Crozon",
+      "text": "En 1881, Léopold-François Sauvé publie une joute verbale entre un pêcheur de Douarnenez et deux pêcheurs de Crozon, que les marins appellent Kraoun. « D'où êtes-vous ? — De Crozon. — Pourceaux de Crozonnais ! » Le Douarneniste ajoute qu'il aimerait mieux se salir que leur adresser la parole. Ceux de Crozon répliquent que, sans les truies de Douarnenez, il n'y aurait pas eu de pourceaux à Crozon : la vieille rivalité des deux rives de la baie.",
+      "note": 7,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : en trop : 15 anecdotes au plus, gardée en réserve. Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-douarnenez-le-christ-de-laennec",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Le Christ de Laennec",
+    "item": {
+      "title": "Le Christ de Laennec",
+      "text": "En 1903, la Société archéologique du Finistère signale dans la chapelle des morts de Ploaré un Christ copié d'après le sculpteur Canova. Le cardinal Fesch l'avait offert au médecin René Laennec, l'inventeur du stéthoscope, qui l'a légué à la paroisse.",
+      "note": 7,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : en trop : 15 anecdotes au plus, gardée en réserve. Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-douarnenez-la-vierge-du-moulin",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "La Vierge du moulin",
+    "item": {
+      "title": "La Vierge du moulin",
+      "text": "Le 12 novembre 1899, plus de 4 000 personnes assistent à l'inauguration d'une Notre-Dame de la Mer en fonte de 2,50 mètres, dressée sur les fondations de l'ancien moulin à vent du Men Léon. Debout dans une barque de pierre ornée d'une ancre et d'un filet, l'Enfant sur le bras gauche, elle étend la main droite pour bénir la baie et protéger les marins. Depuis 1949, elle veille sur la mer du haut des bâtiments de la Stella Maris, du côté de la plage de Pors Cad.",
+      "note": 7,
+      "theme": "croyances"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : en trop : 15 anecdotes au plus, gardée en réserve. Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-douarnenez-le-saint-des-objets-perdus",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Le saint des objets perdus",
+    "item": {
+      "title": "Le saint des objets perdus",
+      "text": "Dans la chapelle Sainte-Hélène, une petite statue noire, le Santig Du, est invoquée pour retrouver les objets perdus, « souvent avec succès », assure le livret du patrimoine religieux. Ailleurs, comme à la cathédrale de Quimper, on lui apporte du pain pour les pauvres.",
+      "note": 6,
+      "theme": "croyances"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : en trop : 15 anecdotes au plus, gardée en réserve. Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-ile-tristan-quand-il-eut-eu-devant-30-000-hommes",
+    "place": "ile-tristan",
+    "type": "anecdote",
+    "title": "« Quand il eût eu devant 30 000 hommes »",
+    "item": {
+      "title": "« Quand il eût eu devant 30 000 hommes »",
+      "text": "Avant d'assiéger l'île en 1597, le marquis de Sourdéac s'empare du château de Kerousi, à Penmarc'h, tenu par des soldats de La Fontenelle. Il fait ensuite venir les garnisons royales de Basse-Bretagne : Quimper, Dinan, Morlaix, Tonquédec, Guingamp, Corlay, Quintin, Concarneau, Pont-l'Abbé, et un régiment suisse mené par le capitaine Erlac. Pour le chanoine Moreau, qui raconte le siège, l'île était imprenable : « quand il eût eu devant 30.000 hommes […] ils n'y eussent rien fait ». Sourdéac quitte le camp en disant aller chercher des renforts en Léon, et laisse le commandement au baron de Mollac. Il ne revient pas, et finit par écrire qu'il faut lever le siège.",
+      "note": 6,
+      "theme": "guerres"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 6, intégrée au récit (section « La Fontenelle, le loup de l'île », paragraphe sur le siège de 1597). Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-ile-tristan-les-reliques-en-procession",
+    "place": "ile-tristan",
+    "type": "anecdote",
+    "title": "Les reliques en procession",
+    "item": {
+      "title": "Les reliques en procession",
+      "text": "Toujours selon l'aveu de 1541, le seigneur du manoir de Coatanaire devait, la veille de l'Ascension, porter en procession les reliques de l'église Saint-Jacques de Pouldavid jusqu'à l'île Tristan, puis les rapporter jusqu'à une croix du bourg de Douarnenez, en s'engageant à les rendre.",
+      "note": 6,
+      "theme": "croyances"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 6, intégrée au récit (section « Des Gaulois aux moines de Marmoutier », paragraphe sur le prieuré). Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-ile-tristan-un-brigand-devenu-pirate",
+    "place": "ile-tristan",
+    "type": "anecdote",
+    "title": "Un brigand devenu pirate",
+    "item": {
+      "title": "Un brigand devenu pirate",
+      "text": "Depuis l'île, La Fontenelle arme des navires « de nombre de voleurs ». Selon le chanoine Moreau, ils s'emparent de vaisseaux anglais chargés de toiles et de marchandises précieuses, et jettent les matelots à la mer.",
+      "note": 5,
+      "theme": "personnages"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 5, intégrée au récit (section « La Fontenelle, le loup de l'île », paragraphe sur l'« île Guyon »). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-ile-tristan-dix-neuf-canons-pour-nevet",
+    "place": "ile-tristan",
+    "type": "anecdote",
+    "title": "Dix-neuf canons pour Névet",
+    "item": {
+      "title": "Dix-neuf canons pour Névet",
+      "text": "Au début du XVIIe siècle, Jacques II de Névet occupe les fortifications relevées de l'île. Son arsenal compte dix-neuf canons, huit arquebuses à mèche, un grand mousquet et cinquante mousquets ordinaires. Les fortifications sont démantelées en 1619, contre une compensation financière.",
+      "note": 5,
+      "theme": "guerres"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 5, intégrée au récit (section « La Fontenelle, le loup de l'île », paragraphe sur les fortifications du XVIIe siècle). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-ile-tristan-un-fortin-avec-pont-levis",
+    "place": "ile-tristan",
+    "type": "anecdote",
+    "title": "Un fortin avec pont-levis",
+    "item": {
+      "title": "Un fortin avec pont-levis",
+      "text": "Le corps de garde crénelé de 1861-1862 suit un modèle normalisé par le ministère de la Guerre en 1846. Un pont-levis à contrepoids fermait son entrée, et sa terrasse porte huit bretèches à mâchicoulis. Déclassé en 1889, il est devenu le logement du gardien du phare.",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 5, intégrée au récit (section « La Fontenelle, le loup de l'île », paragraphe sur la batterie et le corps de garde). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-ile-tristan-vingt-soldats-dans-des-hamacs",
+    "place": "ile-tristan",
+    "type": "anecdote",
+    "title": "Vingt soldats dans des hamacs",
+    "item": {
+      "title": "Vingt soldats dans des hamacs",
+      "text": "Le corps de garde crénelé abritait au rez-de-chaussée une chambrée pour vingt soldats, qui dormaient dans des hamacs, avec un magasin à vivres, un magasin d'artillerie et un magasin à poudre. Seuls le chef de poste et le gardien avaient une chambre à eux. Sous le bâtiment, une citerne recueillait l'eau de pluie tombée sur la terrasse. Le projet prévoyait au départ une « tour crénelée ».",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 5, intégrée au récit (section « La Fontenelle, le loup de l'île », paragraphe sur la batterie et le corps de garde). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-ile-tristan-un-phare-sur-un-donjon",
+    "place": "ile-tristan",
+    "type": "anecdote",
+    "title": "Un phare sur un donjon",
+    "item": {
+      "title": "Un phare sur un donjon",
+      "text": "Le phare de l'île, bâti en 1856, a pris la place d'un ancien donjon, sur les hauteurs tournées vers la baie. Un dortoir de hérons cendrés se tient aujourd'hui tout près.",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 5, intégrée au récit (section « La Fontenelle, le loup de l'île », paragraphe sur le phare). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-ile-tristan-le-nid-qu-8",
+    "place": "ile-tristan",
+    "type": "anecdote",
+    "title": "Le nid « Qu 8 »",
+    "item": {
+      "title": "Le nid « Qu 8 »",
+      "text": "Pendant la Seconde Guerre mondiale, l'île est intégrée au mur de l'Atlantique sous le nom de « Qu 8 ». Les Allemands y bâtissent un abri pour deux groupes de combat et trois casemates pour canons antichars, et se servent de la vieille batterie comme parapet.",
+      "note": 5,
+      "theme": "guerres"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 5, intégrée au récit (section « La Fontenelle, le loup de l'île », paragraphe sur le phare). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-ile-tristan-legion-d-honneur-et-350-convives",
+    "place": "ile-tristan",
+    "type": "anecdote",
+    "title": "Légion d'honneur et 350 convives",
+    "item": {
+      "title": "Légion d'honneur et 350 convives",
+      "text": "Cora Laparcerie a dirigé quatre théâtres parisiens, dont le Mogador, rebaptisé un temps Théâtre Cora Laparcerie. Quand Édouard Herriot lui remet la Légion d'honneur, en 1926, un banquet de 350 personnes célèbre l'événement. C'est pourtant sur son île bretonne qu'elle venait se reposer.",
+      "note": 5,
+      "theme": "personnages"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 5, intégrée au récit (section « Des sardines aux années folles », paragraphe sur les Richepin). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-ile-tristan-le-jus-de-pommes-de-l-ile",
+    "place": "ile-tristan",
+    "type": "anecdote",
+    "title": "Le jus de pommes de l'île",
+    "item": {
+      "title": "Le jus de pommes de l'île",
+      "text": "Les pommes du verger sont ramassées chaque année par les agents municipaux, des familles de l'épicerie sociale, les enfants des accueils de loisirs et un atelier d'insertion. Le jus est servi dans les cantines de la ville et vendu lors des visites de l'île.",
+      "note": 5,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 5, intégrée au récit (section « Un jardin exotique au pays des embruns », paragraphe sur la faune et le verger). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-ile-tristan-monseigneur-de-l-ile-guyon",
+    "place": "ile-tristan",
+    "type": "anecdote",
+    "title": "« Monseigneur » de l'île Guyon",
+    "item": {
+      "title": "« Monseigneur » de l'île Guyon",
+      "text": "Bien installé dans son île, La Fontenelle se fait appeler « Monseigneur » et rebaptise l'île Tristan à son propre nom : l'« île Guyon ». Il ne craint, écrit le chanoine Moreau, « que la famine et la trahison ». Le nom n'a pas survécu à son propriétaire.",
+      "note": 4,
+      "theme": "personnages"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 4, intégrée au récit (section « La Fontenelle, le loup de l'île », paragraphe sur l'« île Guyon »). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-ile-tristan-des-canons-pointes-sur-la-baie",
+    "place": "ile-tristan",
+    "type": "anecdote",
+    "title": "Des canons pointés sur la baie",
+    "item": {
+      "title": "Des canons pointés sur la baie",
+      "text": "Selon l'Atlas des côtes de France de 1818-1848, la batterie de l'île était armée de quatre canons de 24 livres. En 1858, agrandie, elle reçoit trois canons de 30 livres et deux obusiers de 22 cm. Son mur de genouillère, en pierre de taille de granite, mesure près de 80 mètres.",
+      "note": 4,
+      "theme": "guerres"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 4, intégrée au récit (section « La Fontenelle, le loup de l'île », paragraphe sur la batterie et le corps de garde). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-ile-tristan-un-gardien-a-l-annee",
+    "place": "ile-tristan",
+    "type": "anecdote",
+    "title": "Un gardien à l'année",
+    "item": {
+      "title": "Un gardien à l'année",
+      "text": "Un gardien réside sur l'île toute l'année. En journée, il croise les huit agents de l'antenne du Parc naturel marin d'Iroise, installée à l'étage de l'ancienne conserverie.",
+      "note": 3,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 3, intégrée au récit (section « Des sardines aux années folles », dernier paragraphe). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-ile-tristan-une-maison-leguee-aux-moines",
+    "place": "ile-tristan",
+    "type": "anecdote",
+    "title": "Une maison léguée aux moines",
+    "item": {
+      "title": "Une maison léguée aux moines",
+      "text": "En juillet 1264, l'évêque Guy et le chapitre de Quimper approuvent la décision de Guy Talaret, chanoine du Mans et de Quimper : les moines de Marmoutier lui avaient laissé pour sa vie les revenus de « la maison de l'île Saint-Tutuarn » ; à sa mort, elle leur reviendra libre de toutes charges, avec toutes les améliorations qu'il y aura faites.",
+      "note": 3,
+      "theme": "croyances"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 3, gardée en réserve (le legs de 1264 reste dans la chronologie). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-plomarch-bains-casernes-ou-fours",
+    "place": "plomarch",
+    "type": "anecdote",
+    "title": "Bains, casernes ou fours ?",
+    "item": {
+      "title": "Bains, casernes ou fours ?",
+      "text": "Avant de comprendre leur usage, les érudits du XIXe siècle ont tout imaginé : bains romains, postes de guet, caves de villas, citernes, fours. Il a fallu attendre 1896 pour qu'Halna du Fretay propose des cuves de salaison, et les années 1960 pour que les fouilles du Maroc et d'Espagne lui donnent raison.",
+      "note": 7,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 7, fusionnée dans le récit (section « Un siècle de fouilles et un Hercule », 1er paragraphe, qui racontait déjà la même chose). Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-plomarch-une-proprietaire-archeologue",
+    "place": "plomarch",
+    "type": "anecdote",
+    "title": "Une propriétaire archéologue",
+    "item": {
+      "title": "Une propriétaire archéologue",
+      "text": "La première fouille, en 1905-1906, a été menée par la propriétaire du terrain, Mlle Queinnec, avec le chanoine Abgrall. Les objets trouvés, jusqu'aux bois de cerf et aux poinçons, ont été gardés avec soin par la propriétaire : c'est ce qui a permis à René Sanquer de les étudier plus de soixante ans plus tard.",
+      "note": 7,
+      "theme": "personnages"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 7, fusionnée dans le récit (section « Un siècle de fouilles et un Hercule », paragraphe sur le mobilier, qui racontait déjà la fouille de Mlle Queinnec). Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-plomarch-l-hercule-du-fond-de-la-cuve",
+    "place": "plomarch",
+    "type": "anecdote",
+    "title": "L'Hercule du fond de la cuve",
+    "item": {
+      "title": "L'Hercule du fond de la cuve",
+      "text": "Le bel Hercule de marbre a été retrouvé au fond d'une cuve. Les trois niches du grand mur abritaient des divinités protectrices de l'établissement : la Ville suppose Jupiter au centre et Neptune, dieu de la mer et protecteur des négociants, de l'autre côté. Patrick Galliou remarque que plusieurs statues d'Hercule viennent d'usines de salaison : il se demande si le héros n'était pas ici le protecteur des sauniers et des marins.",
+      "note": 7,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 7, fusionnée dans le récit (section « Un siècle de fouilles et un Hercule », paragraphe sur l'Hercule). Sources : celles de la fiche.",
+    "score": 7
+  },
+  {
+    "id": "eq-plomarch-des-dentellieres-sur-la-plage",
+    "place": "plomarch",
+    "type": "anecdote",
+    "title": "Des dentellières sur la plage",
+    "item": {
+      "title": "Des dentellières sur la plage",
+      "text": "Vers 1910, deux grands photographes pictorialistes, Robert Demachy et Constant Puyo, viennent à Douarnenez et photographient de jeunes dentellières au travail sur la plage des Plomarc'h. Leurs tirages sont conservés au musée de Bretagne.",
+      "note": 6,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 6, fusionnée dans le récit (section « Le hameau, le lavoir et la ferme », paragraphe sur les photographes et graveurs). Sources : celles de la fiche.",
+    "score": 6
+  },
+  {
+    "id": "eq-plomarch-du-garum-et-du-buf-sale",
+    "place": "plomarch",
+    "type": "anecdote",
+    "title": "Du garum… et du bœuf salé",
+    "item": {
+      "title": "Du garum… et du bœuf salé",
+      "text": "On ne salait pas que du poisson. Andrew Wilson relève des indices de salaison de bœuf et de mouton à Douarnenez : la technique était la même, et la viande pouvait occuper les cuves en dehors de la saison de pêche.",
+      "note": 5,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 5, intégrée au récit (section « Sardines, sel et garum », paragraphe « Quel poisson ? »). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-plomarch-le-nom-du-lieu",
+    "place": "plomarch",
+    "type": "anecdote",
+    "title": "Le nom du lieu",
+    "item": {
+      "title": "Le nom du lieu",
+      "text": "Pour Sanquer et Galliou, le toponyme Plomarc'h évoque à la fois la fondation d'un « plou », une paroisse bretonne du haut Moyen Âge, et la légende du roi Marc'h, le roi aux oreilles de cheval (marc'h veut dire « cheval » en breton). L'Office public de la langue bretonne lit les choses autrement : les formes anciennes, Porzmarch en 1426, Promarch en 1785, montrent qu'il ne s'agit pas d'un « plou » mais de porzh, « le port » ou « la cour de manoir », suivi de marc'h, « cheval », peut-être un nom d'homme. Le passage du r au l, de Promarc'h à Plomarc'h, n'apparaît à l'écrit qu'au XIXe siècle.",
+      "note": 5,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 5, intégrée au récit (section « L'essentiel », 1er paragraphe). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-plomarch-le-plus-proche-et-le-plus-eloigne",
+    "place": "plomarch",
+    "type": "anecdote",
+    "title": "Le plus proche et le plus éloigné",
+    "item": {
+      "title": "Le plus proche et le plus éloigné",
+      "text": "Douarnenez compte au moins cinq lieux-dits Plomarc'h. En breton, Plomarc'h Tostañ veut dire « le Plomarc'h le plus proche » et Plomarc'h Pellañ « le Plomarc'h le plus éloigné », sans doute par rapport au premier village ou au centre-ville : voilà pourquoi l'usine romaine porte le nom de Plomarc'h Pella. Il existe aussi un Plomarc'h Roparzh, du nom d'une famille, et un Plomarc'h Park Avaloù, « le champ des pommes », noté comme nouveau nom en 1982.",
+      "note": 5,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 5, intégrée en partie au récit (section « Une usine à garum au bord de la falaise », 1er paragraphe : Pellañ et Tostañ ; Plomarc'h Roparzh et Park Avaloù restent ici). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-plomarch-une-soiree-479-salamandres",
+    "place": "plomarch",
+    "type": "anecdote",
+    "title": "Une soirée, 479 salamandres",
+    "item": {
+      "title": "Une soirée, 479 salamandres",
+      "text": "Le 19 octobre 2025, la « nuit des salamandres » a permis de compter 479 salamandres tachetées sur le site, avec des tritons palmés et des crapauds épineux. Autour des lavoirs, la végétation est volontairement laissée libre pour les libellules et les batraciens.",
+      "note": 5,
+      "theme": "insolite"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 5, intégrée au récit (section « Le hameau, le lavoir et la ferme », dernier paragraphe). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-plomarch-un-grand-arbre-peint-sur-le-motif",
+    "place": "plomarch",
+    "type": "anecdote",
+    "title": "Un grand arbre peint sur le motif",
+    "item": {
+      "title": "Un grand arbre peint sur le motif",
+      "text": "En 1885, le peintre Emmanuel Lansyer peint « Grand arbre de Plomac'h Douarnenez », une huile sur toile de 44 cm sur 64,5 cm. D'après les notes qui l'accompagnent, il l'a peinte sur nature, les 21 et 22 août et le matin du 15 septembre. Le tableau est conservé au musée Lansyer, à Loches.",
+      "note": 4,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 4, intégrée au récit (section « Le hameau, le lavoir et la ferme », paragraphe sur les peintres). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-plomarch-la-moisson-au-dessus-de-la-mer",
+    "place": "plomarch",
+    "type": "anecdote",
+    "title": "La moisson au-dessus de la mer",
+    "item": {
+      "title": "La moisson au-dessus de la mer",
+      "text": "En 1920, le graveur Adolphe Beaufrère, né à Quimperlé, grave à la pointe sèche « Les Plomac'h Douarnenez » : des champs en pleine moisson, des paysans au travail, des maisons et un arbre, avec la mer et un bateau au loin. L'estampe est au musée des Beaux-Arts de Vannes.",
+      "note": 4,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 4, intégrée au récit (section « Le hameau, le lavoir et la ferme », paragraphe sur les photographes et graveurs). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-plomarch-le-sel-du-sable",
+    "place": "plomarch",
+    "type": "anecdote",
+    "title": "Le sel du sable",
+    "item": {
+      "title": "Le sel du sable",
+      "text": "Pas de marais salants en Bretagne occidentale : le climat est trop humide. Le sel venait donc du sable de la plage, lavé à l'eau douce, ou de l'eau de mer chauffée. Il en fallait à peu près une part pour une part de poisson.",
+      "note": 4,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 4, doublon du récit (section « Sardines, sel et garum », paragraphe sur le sel), gardée en réserve. Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-plomarch-une-usine-qui-ne-laisse-pas-de-traces",
+    "place": "plomarch",
+    "type": "anecdote",
+    "title": "Une usine qui ne laisse pas de traces",
+    "item": {
+      "title": "Une usine qui ne laisse pas de traces",
+      "text": "Pas d'amphores à garum fabriquées en Armorique : le poisson salé partait sans doute en tonneaux de bois, qui ont disparu. Sans les cuves, on n'aurait jamais soupçonné l'ampleur de ce commerce.",
+      "note": 3,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 3, doublon du récit (section « Sardines, sel et garum », dernier paragraphe), gardée en réserve. Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-plomarch-une-forge-sur-les-ruines",
+    "place": "plomarch",
+    "type": "anecdote",
+    "title": "Une forge sur les ruines",
+    "item": {
+      "title": "Une forge sur les ruines",
+      "text": "Selon Wikipédia, après la destruction de l'usine, le site est réoccupé dès le IVe siècle par une forge. Quelques cabanes et un cimetière s'y maintiennent ensuite jusqu'au XIIIe siècle.",
+      "note": 3,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 3, gardée en réserve (source Wikipédia seule). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-port-musee-le-passeur",
+    "place": "port-musee",
+    "type": "anecdote",
+    "title": "Le passeur",
+    "item": {
+      "title": "Le passeur",
+      "text": "Treizour, le nom de l'association à l'origine du musée, désignait l'homme qui, à la godille, faisait passer le Port-Rhu d'une rive à l'autre à marée haute, ou conduisait les marins du quai jusqu'à leurs bateaux au mouillage.",
+      "note": 4,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 4, intégrée au récit (section « Naissance du musée »). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-port-musee-le-bateau-a-tout-faire",
+    "place": "port-musee",
+    "type": "anecdote",
+    "title": "Le bateau à tout faire",
+    "item": {
+      "title": "Le bateau à tout faire",
+      "text": "De 1965 à 2000, le Flimiou, bateau de servitude construit à Douarnenez, a remorqué des navires bien plus gros que lui, comme les langoustiers « mauritaniens ». Restauré à partir de 2013 par les charpentiers du musée et les stagiaires des Ateliers de l'Enfer, il a retrouvé le Port-Rhu en janvier 2015.",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 5, intégrée au récit (section « À flot »). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-port-musee-une-chaloupe-nee-pendant-la",
+    "place": "port-musee",
+    "type": "anecdote",
+    "title": "Une chaloupe née pendant la fête",
+    "item": {
+      "title": "Une chaloupe née pendant la fête",
+      "text": "La grande chaloupe sardinière An Eostig a été construite pour le concours des « bateaux des côtes de France » et mise à l'eau lors des Fêtes maritimes de 1992. Elle reproduit les chaloupes plus robustes construites après les crises de la sardine du début du XXe siècle.",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 5, fusionnée dans « Une revue dans un abri du marin ». Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-port-musee-un-langoustier-trop-cher-a",
+    "place": "port-musee",
+    "type": "anecdote",
+    "title": "Un langoustier trop cher à sauver",
+    "item": {
+      "title": "Un langoustier trop cher à sauver",
+      "text": "Construit en 1959 à Camaret, le Notre-Dame de Rocamadour, 30 mètres et près de 300 tonneaux, était l'un des « Mauritaniens », ces langoustiers qui pêchaient au large de l'Afrique. Faute de pouvoir financer sa restauration, il a été déclassé puis déconstruit, comme l'a rapporté Ouest-France fin 2023.",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 5, gardée en réserve. Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-port-musee-le-carnaval-au-musee",
+    "place": "port-musee",
+    "type": "anecdote",
+    "title": "Le carnaval au musée",
+    "item": {
+      "title": "Le carnaval au musée",
+      "text": "D'avril 2026 à novembre 2027, l'exposition « Faire les Gras, le goût de la fête à Douarnenez » consacre le carnaval de la ville. Le ministère de la Culture lui a attribué le label « Exposition d'intérêt national », qui distingue en moyenne une quinzaine d'expositions par an.",
+      "note": 4,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 4, intégrée au récit (section « À quai », paragraphe des expositions). Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-port-musee-une-scenographie-recyclee",
+    "place": "port-musee",
+    "type": "anecdote",
+    "title": "Une scénographie recyclée",
+    "item": {
+      "title": "Une scénographie recyclée",
+      "text": "Le musée conçoit et fabrique lui-même toutes ses scénographies. Pour « Faire les Gras », les planches de bois de l'exposition précédente, « Au jardin des Hespérides », ont été transformées en podiums pour les mannequins.",
+      "note": 3,
+      "theme": "insolite"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 3, intégrée au récit (section « À quai », paragraphe des expositions). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-port-musee-dix-jours-en-mer-par",
+    "place": "port-musee",
+    "type": "anecdote",
+    "title": "Dix jours en mer par an",
+    "item": {
+      "title": "Dix jours en mer par an",
+      "text": "Une place au ponton patrimonial se mérite. Selon le dossier d'agrément du Port-musée, le bateau doit naviguer au moins dix jours par an et rester gréé et armé du 15 avril au 15 octobre. Une commission de la ville, du musée, du port de plaisance et de spécialistes de la construction navale examine les dossiers chaque année en septembre. La place est donnée au bateau et à son propriétaire : en cas de vente, il faut tout recommencer.",
+      "note": 5,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 5, intégrée au récit (section « Escale patrimoine »). Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-port-musee-huit-places-face-aux-estacades",
+    "place": "port-musee",
+    "type": "anecdote",
+    "title": "Huit places face aux estacades",
+    "item": {
+      "title": "Huit places face aux estacades",
+      "text": "Dans le dossier publié par la ville en 2022, le ponton des bateaux du patrimoine comptait huit places, face aux estacades du Port-musée. Le tarif, voté en conseil municipal le 3 octobre 2013, était de 375 € par an, divisé par deux pour les bateaux d'associations.",
+      "note": 3,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 3, intégrée au récit (section « Escale patrimoine »). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-port-musee-ys-en-breton-et-en",
+    "place": "port-musee",
+    "type": "anecdote",
+    "title": "Ys en breton et en français",
+    "item": {
+      "title": "Ys en breton et en français",
+      "text": "En 2023, le musée a consacré 400 m² à la ville d'Ys, la légende née dans la baie de Douarnenez. Les photographies de Benjamin Deroche s'accompagnaient d'un texte de Philippe Le Guillou, à lire en français et à écouter en breton. Une phrase de l'exposition disait : « Iz hec'h anv, kaerat anv ! », « porte le beau nom d'Ys ! ».",
+      "note": 4,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 4, gardée en réserve. Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-port-musee-la-conserverie-chancerelle-en-photos",
+    "place": "port-musee",
+    "type": "anecdote",
+    "title": "La conserverie Chancerelle en photos",
+    "item": {
+      "title": "La conserverie Chancerelle en photos",
+      "text": "Pendant l'été 2023, le photographe Erwan Dimey a exposé au musée 46 photographies prises dans la conserverie Chancerelle, boulevard Richepin, avant la fermeture de ce site historique. Il y montre les gestes et les visages des ouvrières et des ouvriers.",
+      "note": 4,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 4, gardée en réserve. Sources : celles de la fiche.",
+    "score": 4
+  },
+  {
+    "id": "eq-port-musee-le-port-rouge",
+    "place": "port-musee",
+    "type": "anecdote",
+    "title": "Le port rouge ?",
+    "item": {
+      "title": "Le port rouge ?",
+      "text": "En breton, on écrit Porzh Ru. Le z de porzh, « le port, l'anse », s'efface devant le r, d'où la prononciation « Poru », puis l'orthographe à la française Port-Rhu. Pour le second mot, l'Office public de la langue bretonne retient trois pistes : ruz, « rouge », prononcé ru en Cornouaille (l'avis du toponymiste Albert Deshayes), le français rue, ou le vieux mot ru, « ruisseau » : ce serait alors le port de la rivière.",
+      "note": 5,
+      "theme": "langue"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 5, fusionnée dans « Rouge comme le sang de l'abattoir ? ». Sources : celles de la fiche.",
+    "score": 5
+  },
+  {
+    "id": "eq-port-musee-un-timbre-pour-le-musee",
+    "place": "port-musee",
+    "type": "anecdote",
+    "title": "Un timbre pour le musée",
+    "item": {
+      "title": "Un timbre pour le musée",
+      "text": "En 1988, trois ans après son ouverture, le Musée du bateau de Douarnenez a eu droit à son timbre-poste, dans la série touristique de La Poste.",
+      "note": 3,
+      "theme": "insolite"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 3, intégrée au récit (section « Naissance du musée »). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-port-musee-la-partie-immergee-de-l",
+    "place": "port-musee",
+    "type": "anecdote",
+    "title": "La partie immergée de l'iceberg",
+    "item": {
+      "title": "La partie immergée de l'iceberg",
+      "text": "Ce que tu vois n'est qu'une petite partie de la collection : environ 250 bateaux grandeur nature, plus d'une centaine de maquettes et plus de 10 000 objets sont conservés dans les réserves. En 2025, 98 bateaux ont été transférés vers un nouvel abri à Guengat pour être mieux conservés.",
+      "note": 3,
+      "theme": "patrimoine"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 3, intégrée au récit (section « L'essentiel »). Sources : celles de la fiche.",
+    "score": 3
+  },
+  {
+    "id": "eq-port-musee-l-anse-de-l-enfer",
+    "place": "port-musee",
+    "type": "anecdote",
+    "title": "L'anse de l'Enfer comblée",
+    "item": {
+      "title": "L'anse de l'Enfer comblée",
+      "text": "La place de l'Enfer, où se trouve le musée, était à l'origine une anse. Selon Wikipédia, elle a été comblée en 1901. C'était le centre du commerce de la sardine pressée et mise en baril, puis des conserveries à partir de 1870. L'arrivée du train à Tréboul et la construction du pont métallique ont ensuite freiné le trafic des voiliers de commerce au Port-Rhu.",
+      "note": 6,
+      "theme": "vie-autrefois"
+    },
+    "sources": [],
+    "origin": "Retirée de la fiche lors de l'équilibrage (décembre 2026) : notée 6, intégrée au récit (section « Le Port-Rhu »). Sources : celles de la fiche.",
+    "score": 6
+  }
 ];

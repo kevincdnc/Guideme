@@ -4,7 +4,7 @@
 // Clés de photos : sans conflit avec la rédaction des textes.
 import studio from '../src/data/studioPublished.js';
 
-const PHOTOS = new Set(['hero', 'photos', 'coverOrdered', 'photosOk']);
+const PHOTOS = new Set(['hero', 'photos', 'archives', 'coverOrdered', 'photosOk']);
 const found = Object.entries(studio)
   .map(([id, v]) => [id, Object.keys(v).filter((k) => !PHOTOS.has(k))])
   .filter(([, keys]) => keys.length);

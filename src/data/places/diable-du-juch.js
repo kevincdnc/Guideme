@@ -42,7 +42,7 @@ export default {
       nav: "L'essentiel",
       title: "L'essentiel",
       paragraphs: [
-        "Le Juch, Ar Yeuc'h en breton, est un ancien bourg féodal perché entre la vallée du Névet et la montagne de Locronan, à sept kilomètres de Douarnenez. Son nom viendrait d'un mot qui désigne un perchoir, une motte : celle où les puissants seigneurs du Juch avaient bâti leur château, dont il ne reste que des vestiges.",
+        "Le Juch, Ar Yeuc'h en breton, est un ancien bourg féodal perché entre la vallée du Névet et la montagne de Locronan, à sept kilomètres de Douarnenez. Son nom viendrait d'un mot qui désigne un perchoir, une motte : celle où les puissants seigneurs du Juch avaient bâti leur château, dont il ne reste que des vestiges. L'Office public de la langue bretonne le rattache à un vieux mot celtique qui désignait une place forte perchée au-dessus d'un ruisseau. Selon lui, le J français serait né d'une erreur de lecture : dans les actes médiévaux (Jugum en 1254, Juch en 1373), le j se prononçait « y ». Le c'h final, que le français ne sait pas dire, est devenu un « k ».",
         "Au pied de la butte, l'église Notre-Dame, dédiée aussi à saint Maudez, mêle un porche de la fin du XVe ou du début du XVIe siècle, un chevet daté de 1668 et un clocher élancé à double balustrade. Elle est classée monument historique depuis le 15 janvier 1916, avec la croix de granit de son enclos.",
         "À l'intérieur, tout le monde vient voir le « diable du Juch », Diaoul ar Yeuc'h : un démon mi-homme mi-bête, en bois polychrome du XVIIe siècle, terrassé par un saint Michel en armure. Mais l'église garde aussi des trésors classés : une maîtresse-vitre du XVIe siècle, deux niches à volets peints et une belle orfèvrerie.",
       ],
@@ -64,7 +64,8 @@ export default {
       paragraphs: [
         "L'édifice a été profondément remanié aux XVIIe et XVIIIe siècles, et ses murs se lisent comme un registre : noms de recteurs, de curés et de fabriciens gravés avec les dates de 1652 sur le porche, 1668 et 1702 dans le chœur, 1720 sur la porte, 1730 sur une tourelle. Le porche, voûté d'ogives, porte à sa clef le lion des seigneurs du Juch. À l'intérieur, la nef sombre, haute et lambrissée, cache un ancien système de vases acoustiques au-dessus des piliers.",
         "Dans le chœur, deux niches gothiques à volets peints abritent la Vierge et l'ange Gabriel, sculptés au XVIe siècle : une Annonciation, classée en 1906. Les volets racontent la vie de la Vierge et l'enfance du Christ, dans un style proche des primitifs flamands. La maîtresse-vitre du XVIe siècle, classée elle aussi en 1906, montre la Crucifixion ; une donatrice à genoux y porte une robe aux armes du Juch, un lion d'argent sur fond d'azur, et de Pont-l'Abbé.",
-        "Près du porche, un vitrail de 1884 représente curieusement Clovis en armure. Le maître-autel et les autels latéraux sont du XVIIIe siècle, la chaire de 1858. Le trésor compte deux calices du XVIIe siècle, dont un de l'orfèvre quimpérois Jacques Hamon, un ciboire en argent et une châsse-reliquaire de l'orfèvre quimpérois Joseph Bernard, tous classés en 1955. La châsse renferme un petit os de saint Maudez. En 1901, les annotateurs d'une nouvelle édition des Vies des saints d'Albert Le Grand décrivent ses angles : quatre statuettes de petits génies nus, qui tiennent une échelle, une pioche, une lance et une sorte de massue.",
+        "Près du porche, un vitrail de 1884 représente curieusement Clovis en armure. Le maître-autel et les autels latéraux sont du XVIIIe siècle, la chaire de 1858. Le trésor compte deux calices du XVIIe siècle, dont un de l'orfèvre quimpérois Jacques Hamon, un ciboire en argent et une châsse-reliquaire de l'orfèvre quimpérois Joseph Bernard, tous classés en 1955. La châsse renferme un petit os de saint Maudez, avec des reliques de saint Fortunat et de saint Bénilde, rapportées de Rome par Clet de Jauréguy, recteur de Plouzané, et authentifiées par l'évêque de Quimper en juin 1690. En 1901, les annotateurs d'une nouvelle édition des Vies des saints d'Albert Le Grand décrivent ses angles : quatre statuettes de petits génies nus, qui tiennent une échelle, une pioche, une lance et une sorte de massue.",
+        "Le groupe de sainte Anne et de la Vierge, dans l'église, est l'œuvre d'Hervé Goaer, sculpteur du village, en 1941. On lui doit aussi la statue équestre du baron du Juch, dressée près de l'église en 1952.",
       ],
     },
     {
@@ -72,7 +73,8 @@ export default {
       nav: 'Les pardons',
       title: 'Notre-Dame du Juch, la protectrice des marins',
       paragraphs: [
-        "Longtemps simple trève de Ploaré, Le Juch n'est devenu paroisse qu'en 1844. Pourtant, son église attirait les foules : en 1637 déjà, le clergé de Ploaré montait au Juch le lundi de Pâques pour le pardon. En 1856, le recteur Jossin écrit que le jeune marin de Douarnenez appelé au service de l'État ne quitte pas son foyer sans venir saluer Notre-Dame du Juch.",
+        "Longtemps simple trève de Ploaré, Le Juch n'est devenu paroisse qu'en 1844. Pourtant, son église attirait les foules : en 1637 déjà, le clergé de Ploaré montait au Juch le lundi de Pâques pour le pardon. Le décret sur les paroisses du district de Pont-Croix, présenté à l'Assemblée le 11 septembre 1791, garde Ploaré comme paroisse et lui donne deux succursales, c'est-à-dire deux églises annexes : Le Juch et Douarnenez. En 1840, les habitants supplient l'évêque de faire du Juch une paroisse. Leur argument : non seulement Ploaré ne les aide pas, mais leur marguillier envoie chaque année plus de six cents francs à la fabrique de l'église-mère. Ils obtiennent gain de cause en 1844.",
+        "En 1849, le choléra a déjà fait seize victimes au bourg du Juch. Le peuple réclame une procession, cierge à la main et bannière de la Vierge en tête. Le recteur rapporte que l'épidémie disparut aussitôt, ce que les habitants tinrent pour un miracle. En 1856, le recteur Jossin écrit que le jeune marin de Douarnenez appelé au service de l'État ne quitte pas son foyer sans venir saluer Notre-Dame du Juch.",
         "Au début du XXe siècle, le village vit au rythme de trois pardons : le lundi de Pâques, premier pardon de la contrée, celui de la mi-août, Pardonn an anter Eost, et celui de saint Maudez au seuil de l'hiver. Hervé Friant, enfant du Juch, se souvient des trains bondés de Douarnenistes qui déferlaient sur le bourg. En 1913, L'Ouest-Éclair compte 5 000 personnes au pardon.",
       ],
     },
@@ -84,7 +86,7 @@ export default {
       paragraphs: [
         "La famille du Juch apparaît avec Hervé Ier, présent en 1203 à l'assemblée de Vannes qui rejette les prétentions de Jean sans Terre sur la Bretagne. Ses descendants partent en croisade, et en 1294, au Livre des osts du duc, le seigneur du Juch doit un chevalier et deux écuyers : il fait jeu égal avec Névet et précède Pont-Croix.",
         "Partisans de Charles de Blois, puis hommes de confiance des ducs Jean IV et Jean V, les sires du Juch deviennent capitaines de Concarneau, de Quimper ou de Brest, chambellans et diplomates. Un Hervé du Juch meurt en Espagne en 1369, dans les troupes de Du Guesclin. Leurs devises : « Bien sûr » et « La non pareille ».",
-        "En 1501, l'héritière Marie du Juch épouse Tanguy du Chastel, et la baronnie passe à d'autres familles. En 1638, quand le marquis de Rosmadec en prend possession, le château n'est plus qu'un amas de « vieilles mazures et ruynes ». En 1971, le dégagement de son puits, profond d'une trentaine de mètres, a livré de nombreuses poteries du Moyen Âge. En 1929, l'historien Louis Le Guennec signale au pied du mur du cimetière une pierre sculptée ancienne : elle viendrait du portail du château ou du tombeau des seigneurs, brisé à la Révolution.",
+        "En 1501, l'héritière Marie du Juch épouse Tanguy du Chastel, et la baronnie passe à d'autres familles. En 1638, quand le marquis de Rosmadec en prend possession, le château n'est plus qu'un amas de « vieilles mazures et ruynes ». En 1971, le dégagement de son puits, profond d'une trentaine de mètres, a livré de nombreuses poteries du Moyen Âge, dont des pichets à bec venus de Saintonge, fabriqués entre 1250 et 1350. De quoi faire dire aux archéologues Pierre-Roland Giot et Jean-Laurent Monnier que les barons du Juch « devaient apprécier le vin clairet ». En 1929, l'historien Louis Le Guennec signale au pied du mur du cimetière une pierre sculptée ancienne : elle viendrait du portail du château ou du tombeau des seigneurs, brisé à la Révolution.",
       ],
     },
     {
@@ -93,23 +95,15 @@ export default {
       title: 'Anecdotes insolites',
       anecdotes: [
         { title: 'Des volets vendus en douce', text: "À l'origine, chaque niche de l'Annonciation avait trois volets peints. Vers 1845 ou 1850, le recteur en vendit deux à un marchand ou à un amateur, ce qui provoqua les protestations des paroissiens. Il manque depuis quatre scènes et deux personnages.", note: 8, theme: 'patrimoine', une: true },
-        { title: 'Le blé qui pousse en une nuit', text: "Sur un volet, cherche la légende du semeur : pendant la fuite en Égypte, la Vierge demande à un paysan de ne pas la trahir. Son blé mûrit aussitôt. Quand les soldats d'Hérode demandent s'il a vu passer une femme et son bébé, il répond, sans mentir, qu'elle est passée quand il semait son blé.", note: 7, theme: 'croyances' },
         { title: "L'huile de l'ange Gabriel", text: "Une banderole dans l'église rappelle que le 21 août 1642, le père Maunoir obtint ici le don des guérisons en remplissant la fiole de Michel Le Nobletz avec l'huile de la lampe qui brûlait devant l'ange Gabriel. Les deux missionnaires auraient opéré des guérisons avec cette huile.", note: 7, theme: 'croyances', une: true },
+        { title: 'Le blé qui pousse en une nuit', text: "Sur un volet, cherche la légende du semeur : pendant la fuite en Égypte, la Vierge demande à un paysan de ne pas la trahir. Son blé mûrit aussitôt. Quand les soldats d'Hérode demandent s'il a vu passer une femme et son bébé, il répond, sans mentir, qu'elle est passée quand il semait son blé.", note: 7, theme: 'croyances', une: true },
         { title: 'Trois tours à genoux', text: "En 1856, le recteur Jossin raconte avoir vu un vieux matelot de Douarnenez, Guillaume Billon, faire trois fois le tour de la nef à genoux nus, les larmes aux yeux. Entre Alger et Marseille, la foudre était tombée sur son navire chargé de soufre : seuls deux hommes sur huit avaient survécu.", note: 7, theme: 'croyances' },
-        { title: 'La procession contre le choléra', text: "En 1849, le choléra a déjà fait seize victimes au bourg du Juch. Le peuple réclame une procession, cierge à la main et bannière de la Vierge en tête. Le recteur rapporte que l'épidémie disparut aussitôt, ce que les habitants tinrent pour un miracle.", note: 5, theme: 'croyances' },
-        { title: 'Six cents francs pour Ploaré', text: "En 1840, les habitants supplient l'évêque de faire du Juch une paroisse. Leur argument : non seulement Ploaré ne les aide pas, mais leur marguillier envoie chaque année plus de six cents francs à la fabrique de l'église-mère. Ils obtiennent gain de cause en 1844.", note: 6, theme: 'vie-autrefois' },
-        { title: 'Un gâteau pour le seigneur', text: "Dans les comptes de 1761, le trésorier de la trève note avoir payé « pour un gâteau au seigneur de Keratry, le 15 Août, comme de droit et de coutume », la somme de dix sols.", note: 6, theme: 'vie-autrefois' },
-        { title: 'Le vin clairet des barons', text: "Le puits du château a livré des pichets à bec venus de Saintonge, fabriqués entre 1250 et 1350. De quoi faire dire aux archéologues Pierre-Roland Giot et Jean-Laurent Monnier que les barons du Juch « devaient apprécier le vin clairet ».", note: 6, theme: 'vie-autrefois' },
-        { title: 'Des reliques venues de Rome', text: "La châsse d'argent renferme, avec un petit os de saint Maudez, des reliques de saint Fortunat et de saint Bénilde, rapportées de Rome par Clet de Jauréguy, recteur de Plouzané, et authentifiées par l'évêque de Quimper en juin 1690.", note: 5, theme: 'croyances' },
-        { title: 'Douarnenez, annexe de Ploaré', text: "Le décret sur les paroisses du district de Pont-Croix, présenté à l'Assemblée le 11 septembre 1791, garde Ploaré comme paroisse et lui donne deux succursales, c'est-à-dire deux églises annexes : Le Juch et Douarnenez.", note: 3, theme: 'vie-autrefois' },
-        { title: 'Un curé caché à Kernuz', text: "En 1790, Jean Kerneau, curé de la trève du Juch, refuse de prêter serment à la Constitution civile du clergé. Il se cache au château de Kernuz, à Treffiagat, sa paroisse natale. Arrêté le 5 juin 1793, il est envoyé sur les pontons de Rochefort, des navires-prisons, et libéré en avril 1795. Il devient ensuite recteur de Treffiagat, puis de Pont-l'Abbé.", note: 6, theme: 'personnages' },
-        { title: 'Le bulletin Kanned ar Yeuch', text: "Au début du XXe siècle, le recteur publie un bulletin paroissial en breton, Kanned ar Yeuch. En 1913, il s'y plaint des « vauriens de la ville », casquette sur la tête et cigarette au bec, qui crient sur le chemin de la procession. Plus triste encore, selon lui : les jeunes du pays qui délaissent leur pardon pour aller voir les termaji, les « forains », de Quimper.", note: 7, theme: 'vie-autrefois', une: true },
-        { title: "Les Diables du Juc'h", text: "Le club de football du village, créé en 1966, s'appelle les Diables du Juc'h, en hommage à la statue de l'église. En 2020, il a atteint le 4e tour de la Coupe de France.", note: 6, theme: 'insolite' },
-        { title: 'Pourquoi un J ?', text: "En breton, on dit Ar Yeuc'h, avec un son « y ». Selon l'Office public de la langue bretonne, le mot est parent de yoc'h, « le tas, le monceau », et viendrait d'un vieux celtique *iukko- désignant la place forte perchée au-dessus d'un ruisseau. Le J français serait né d'une erreur de lecture : dans les actes médiévaux (Jugum en 1254, Juch en 1373), le j se prononçait « y ». Le c'h final, que le français ne sait pas dire, est devenu un « k ».", note: 5, theme: 'langue' },
-        { title: 'Le baron à cheval', text: "Près de l'église, une statue équestre représente le baron du Juch. Elle est l'œuvre d'Hervé Goaer, sculpteur du village, en 1952 ; on lui doit aussi le groupe de sainte Anne et de la Vierge dans l'église, en 1941.", note: 5, theme: 'patrimoine' },
-        { title: "Un laissez-passer pour rentrer chez soi", text: "Pendant l'Occupation, Le Juch fait partie de la zone littorale interdite. Aucun voyageur ne peut y entrer sans un ausweis, un laissez-passer délivré par les autorités allemandes.", note: 4, theme: 'guerres' },
-        { title: "Le maquis de Kélarné", text: "Début août 1944, un maquis s'installe pour quelque temps à Kélarné, sur la commune du Juch. Il compte environ 40 maquisards, dont Michel Mazéas, futur maire de Douarnenez. Un texte écrit par d'anciens maquisards, affiché dans l'église, rappelle qu'un maquis « ne pouvait exister sans la sympathie et l'aide de la population ».", note: 6, theme: 'guerres' },
         { title: "La poussière de saint Maudez", text: "Saint Maudez, second patron du Juch, passait pour avoir chassé de son île les bêtes venimeuses. D'après les annotateurs de l'édition de 1901 des Vies des saints d'Albert Le Grand, on prenait par dévotion, partout où se trouvait sa statue, une pincée de terre ou de poussière à mettre dans les boissons des malades, surtout pour délivrer les enfants des vers. Ils regrettent qu'au Juch le saint n'ait plus qu'une statuette moderne.", note: 7, theme: 'croyances' },
+        { title: 'Le bulletin Kanned ar Yeuch', text: "Au début du XXe siècle, le recteur publie un bulletin paroissial en breton, Kanned ar Yeuch. En 1913, il s'y plaint des « vauriens de la ville », casquette sur la tête et cigarette au bec, qui crient sur le chemin de la procession. Plus triste encore, selon lui : les jeunes du pays qui délaissent leur pardon pour aller voir les termaji, les « forains », de Quimper.", note: 7, theme: 'vie-autrefois' },
+        { title: "Le maquis de Kélarné", text: "Pendant l'Occupation, Le Juch fait partie de la zone littorale interdite : aucun voyageur ne peut y entrer sans un ausweis, un laissez-passer délivré par les autorités allemandes. Début août 1944, un maquis s'installe pour quelque temps à Kélarné, sur la commune du Juch. Il compte environ 40 maquisards, dont Michel Mazéas, futur maire de Douarnenez. Un texte écrit par d'anciens maquisards, affiché dans l'église, rappelle qu'un maquis « ne pouvait exister sans la sympathie et l'aide de la population ».", note: 6, theme: 'guerres' },
+        { title: 'Un curé caché à Kernuz', text: "En 1790, Jean Kerneau, curé de la trève du Juch, refuse de prêter serment à la Constitution civile du clergé. Il se cache au château de Kernuz, à Treffiagat, sa paroisse natale. Arrêté le 5 juin 1793, il est envoyé sur les pontons de Rochefort, des navires-prisons, et libéré en avril 1795. Il devient ensuite recteur de Treffiagat, puis de Pont-l'Abbé.", note: 6, theme: 'personnages' },
+        { title: 'Un gâteau pour le seigneur', text: "Dans les comptes de 1761, le trésorier de la trève note avoir payé « pour un gâteau au seigneur de Keratry, le 15 Août, comme de droit et de coutume », la somme de dix sols.", note: 6, theme: 'vie-autrefois' },
+        { title: "Les Diables du Juc'h", text: "Le club de football du village, créé en 1966, s'appelle les Diables du Juc'h, en hommage à la statue de l'église. En 2020, il a atteint le 4e tour de la Coupe de France.", note: 6, theme: 'insolite' },
       ],
     },
   ],
@@ -223,20 +217,6 @@ export default {
       },
     },
     {
-      kind: 'Tradition',
-      title: '« Nostre-Dame du Juch, à nostre ayde ! »',
-      paragraphs: [
-        "En 1249, l'armée de saint Louis débarque devant Damiette, en Égypte. La tradition raconte que le lendemain, au cœur de la bataille, le sire du Juch, qui commandait un corps de croisés bretons, lança vers le ciel ce cri : « Nostre-Dame du Juch, à nostre ayde ! »",
-        "C'est pour cela, dit-on, que l'église du village a pour patronne Notre-Dame.",
-      ],
-      truth: "L'historien Gérard Le Moigne juge probable qu'Hervé II du Juch ait participé à cette croisade, car en 1254 c'est sa femme Havoise qui gère la seigneurie. Mais le cri lui-même relève de la tradition populaire.",
-      teller: 'Tradition populaire, rapportée par les chanoines Peyron et Abgrall (1914)',
-      source: {
-        label: 'G. Le Moigne : La baronnie du Juch, Bulletin de la Société archéologique du Finistère, 1997, p. 375-402',
-        url: 'https://societe-archeologique.du-finistere.org/bulletin/annee_1997.html',
-      },
-    },
-    {
       kind: 'Légende',
       title: 'La Non Pareille',
       paragraphs: [
@@ -248,6 +228,20 @@ export default {
       source: {
         label: "Wikipédia : Le Juch (citation de Louis Le Guennec, 1930) ; devises d'après Pol Potier de Courcy, via infobretagne",
         url: 'https://www.infobretagne.com/juch.htm',
+      },
+    },
+    {
+      kind: 'Tradition',
+      title: '« Nostre-Dame du Juch, à nostre ayde ! »',
+      paragraphs: [
+        "En 1249, l'armée de saint Louis débarque devant Damiette, en Égypte. La tradition raconte que le lendemain, au cœur de la bataille, le sire du Juch, qui commandait un corps de croisés bretons, lança vers le ciel ce cri : « Nostre-Dame du Juch, à nostre ayde ! »",
+        "C'est pour cela, dit-on, que l'église du village a pour patronne Notre-Dame.",
+      ],
+      truth: "L'historien Gérard Le Moigne juge probable qu'Hervé II du Juch ait participé à cette croisade, car en 1254 c'est sa femme Havoise qui gère la seigneurie. Mais le cri lui-même relève de la tradition populaire.",
+      teller: 'Tradition populaire, rapportée par les chanoines Peyron et Abgrall (1914)',
+      source: {
+        label: 'G. Le Moigne : La baronnie du Juch, Bulletin de la Société archéologique du Finistère, 1997, p. 375-402',
+        url: 'https://societe-archeologique.du-finistere.org/bulletin/annee_1997.html',
       },
     },
   ],

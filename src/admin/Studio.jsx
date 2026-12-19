@@ -317,22 +317,22 @@ function Fiches() {
             <Teaser value={value.teaser} onChange={(v) => set('teaser', v)} />
           </Group>
 
+          <Group title="Photos" hint="Toutes les images de la fiche, dans l'ordre de la galerie : les photos, puis les images anciennes. Glisse-les pour les réordonner : la 1re est la photo principale. Pastille : vert libre de droits, orange à vérifier, rouge sous droits." changed={['hero', 'photos', 'archives', 'photosOk'].some((k) => !same(value[k], original[k]))}>
+            <Photos value={value} onChange={(hero, photos, archives) => update({ ...value, hero, photos, archives, coverOrdered: true })} />
+            <label className="st-ph-ai">
+              <input type="checkbox" checked={!!value.photosOk} onChange={(e) => set('photosOk', e.target.checked || undefined)} />
+              <span>Photos validées <small>toutes libres de droits, couverture soignée</small></span>
+            </label>
+          </Group>
+
           {(ideasOf(id).length > 0 || ideasPending[id] > 0) && (
             <Group title="En attente de publication" hint={ideasPending[id] ? `${ideasPending[id]} contenu${ideasPending[id] > 1 ? 's' : ''} pas encore sur la fiche : choisis où le ranger, puis publie-le ou écarte-le` : 'Tout est trié'}>
               <Reserve pid={id} value={value} original={original} onChange={update} />
               <Pending pid={id} value={{ ...place, ...value }} onChange={(next) => update(pick(next))} onPublish={(next) => publishNow(pick(next))} />
             </Group>
           )}
-
           <Enrichment place={{ ...place, ...value }} />
 
-          <Group title="Photos" hint="Glisse les photos pour les réordonner : la 1re est la photo principale. Pastille : vert libre de droits, orange à vérifier, rouge sous droits." changed={['hero', 'photos', 'photosOk'].some((k) => !same(value[k], original[k]))}>
-            <Photos value={value} onChange={(hero, photos) => update({ ...value, hero, photos, coverOrdered: true })} />
-            <label className="st-ph-ai">
-              <input type="checkbox" checked={!!value.photosOk} onChange={(e) => set('photosOk', e.target.checked || undefined)} />
-              <span>Photos validées <small>toutes libres de droits, couverture soignée</small></span>
-            </label>
-          </Group>
 
           <Group title="Vidéos" hint="Colle le lien d'une vidéo YouTube, Vimeo, Facebook ou Dailymotion : elle s'affiche en fin de fiche, avec le lecteur officiel." changed={!same(value.videos, original.videos)}>
             <Videos items={value.videos || []} onChange={(v) => set('videos', v)} />
@@ -415,16 +415,20 @@ function Photos({ value, onChange }) {
   const list = [
     ...(value.hero?.src ? [{ src: value.hero.src, caption: value.hero.alt, credit: value.hero.credit, page: value.hero.page, ...(value.hero.rights ? { rights: value.hero.rights } : {}), ...(value.hero.ai ? { ai: true } : {}) }] : []),
     ...(value.photos || []),
+    ...(value.archives || []).map((a) => ({ ...a, arch: true })),
   ];
   const [drag, setDrag] = useState(null);
   const [over, setOver] = useState(null);
   const [sel, setSel] = useState(null);
   const [url, setUrl] = useState('');
+  // Les photos actuelles restent avant les images anciennes (ordre de la galerie de la fiche) :
+  // l'option « Image ancienne » fait passer une image d'un groupe à l'autre.
   const commit = (l) => {
-    const [h, ...rest] = l;
-    onChange(h ? { src: h.src, alt: h.caption || '', credit: h.credit || '', ...(h.page ? { page: h.page } : {}), ...(h.rights ? { rights: h.rights } : {}), ...(h.ai ? { ai: true } : {}) } : value.hero, rest);
+    const [h, ...rest] = l.filter((x) => !x.arch);
+    const archives = l.filter((x) => x.arch).map(({ arch: _arch, ...a }) => a);
+    onChange(h ? { src: h.src, alt: h.caption || '', credit: h.credit || '', ...(h.page ? { page: h.page } : {}), ...(h.rights ? { rights: h.rights } : {}), ...(h.ai ? { ai: true } : {}) } : value.hero, rest, archives);
   };
-  const move = (from, to) => { if (from === to || from == null) return; const l = [...list]; const [x] = l.splice(from, 1); l.splice(to, 0, x); commit(l); setSel(to); };
+  const move = (from, to) => { if (from === to || from == null) return; const l = [...list]; const [x] = l.splice(from, 1); l.splice(to, 0, x); commit(l); setSel(null); };
   const addFile = (file) => {
     if (!file || !/^image\//.test(file.type)) return;
     const img = new Image();
@@ -439,13 +443,13 @@ function Photos({ value, onChange }) {
   };
   const cur = sel != null ? list[sel] : null;
   const edit = (k, v) => commit(list.map((x, i) => (i === sel ? { ...x, [k]: v } : x)));
-  const role = (i) => (i === 0 ? 'Principale' : i < 3 ? 'Couverture' : null);
+  const role = (i) => (i === 0 ? 'Principale' : i < 3 ? 'Couverture' : list[i].arch ? `Ancienne${list[i].year ? ` · ${list[i].year}` : ''}` : null);
   return (
     <div className="st-photos">
       <div className="st-ph-grid" onDragOver={(e) => { if (e.dataTransfer.types.includes('Files')) e.preventDefault(); }}
         onDrop={(e) => { if (e.dataTransfer.files?.length) { e.preventDefault(); [...e.dataTransfer.files].forEach(addFile); } }}>
         {list.map((ph, i) => (
-          <figure key={ph.src + i} draggable className={`st-ph ${i < 3 ? 'is-cover' : ''} ${over === i ? 'is-over' : ''} ${sel === i ? 'is-sel' : ''} ${drag === i ? 'is-drag' : ''}`}
+          <figure key={ph.src + i} draggable title={ph.caption || ''} className={`st-ph ${i < 3 ? 'is-cover' : ''} ${over === i ? 'is-over' : ''} ${sel === i ? 'is-sel' : ''} ${drag === i ? 'is-drag' : ''}`}
             onDragStart={(e) => { setDrag(i); e.dataTransfer.effectAllowed = 'move'; }}
             onDragOver={(e) => { e.preventDefault(); setOver(i); }}
             onDragLeave={() => setOver((o) => (o === i ? null : o))}
@@ -473,6 +477,13 @@ function Photos({ value, onChange }) {
         <div className="st-ph-edit">
           <b>Photo {sel + 1}</b>
           <Text label="Légende" value={cur.caption} onChange={(v) => edit('caption', v)} />
+          <div className="st-row">
+            <label className="st-ph-ai">
+              <input type="checkbox" checked={!!cur.arch} onChange={(e) => { commit(list.map((x, i) => (i === sel ? { ...x, arch: e.target.checked || undefined } : x))); setSel(null); }} />
+              <span>Image ancienne <small>rangée après les photos actuelles, avec sa date</small></span>
+            </label>
+            {cur.arch && <Text label="Date (ex. : vers 1900)" value={cur.year} onChange={(v) => edit('year', v)} />}
+          </div>
           <div className="st-row">
             <Text label="Crédit : auteur, licence" value={cur.credit} onChange={(v) => edit('credit', v)} />
             <Text label="Page source (facultatif)" value={cur.page} onChange={(v) => edit('page', v)} />

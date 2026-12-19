@@ -3,7 +3,7 @@
 // (anecdotes, légendes, récit). Mis à jour à la main au fil du travail ; « Photos validées » est coché
 // par l'équipe dans le Studio (champ photosOk de la fiche).
 export const ENRICHED_REGIONS = ['cap-sizun', 'pays-bigouden', 'penn-sardin'];
-export const BALANCED_REGIONS = ['cap-sizun', 'pays-bigouden'];
+export const BALANCED_REGIONS = ['cap-sizun', 'pays-bigouden', 'penn-sardin'];
 // Fiches traitées à part de leur pays (ids)
 export const ENRICHED_EXTRA = [];
 export const BALANCED_EXTRA = [];
