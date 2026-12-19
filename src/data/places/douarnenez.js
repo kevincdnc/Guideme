@@ -248,6 +248,7 @@ export default {
         { title: "La dame au cercueil de plomb", text: "En 1884, des ouvriers qui creusent des fondations rue Fontenelle, l'actuelle rue Ernest-Renan, trouvent à deux mètres de profondeur un grand cercueil de plomb, autrefois enveloppé de bois. Il contenait une femme de la fin de l'Antiquité, avec des épingles à cheveux en jais, une fiole de verre et des restes de tissu tissé de fils d'or.", note: 8, theme: 'insolite' },
         { title: "Les gars de la médaille", text: "À partir de 1894, la confrérie de Notre-Dame de la Mer réunit des centaines de marins, jusqu'à 586 en 1907. Ils portent au cou une médaille marquée « Intron Varia ar mor pedit evidomp » (Notre-Dame de la Mer, priez pour nous), d'où leur surnom : les « Paotred ar Vetalenn », les gars de la médaille. Dans les processions, la Vierge était promenée sur une maquette de chaloupe construite en 1904 ; une maquette de chaloupe sardinière « Notre Dame des Mers » est aujourd'hui exposée dans l'église du Sacré-Cœur.", note: 8, theme: 'croyances' },
         { title: "La Vierge du moulin", text: "Le 12 novembre 1899, plus de 4 000 personnes assistent à l'inauguration d'une Notre-Dame de la Mer en fonte de 2,50 mètres, dressée sur les fondations de l'ancien moulin à vent du Men Léon. Debout dans une barque de pierre ornée d'une ancre et d'un filet, l'Enfant sur le bras gauche, elle étend la main droite pour bénir la baie et protéger les marins. Depuis 1949, elle veille sur la mer du haut des bâtiments de la Stella Maris, du côté de la plage de Pors Cad.", note: 7, theme: 'croyances' },
+        { title: "Des thermes décorés de coquillages", text: "Au Ris, une autre usine romaine de salaison comptait sept cuves, en deux groupes de part et d'autre du ruisseau. Côté mer, une rampe servait, selon l'archéologue Patrick Galliou, à remonter au sec les filets pleins de poisson avant de les vider dans les bassins. À côté se dressaient une maison à mosaïques et des thermes du IIIe siècle, dont le décor associait des poissons peints à de vrais coquillages, palourdes, bigorneaux et olives de mer, incrustés dans le plâtre frais.", note: 7, theme: 'vie-autrefois' },
       ],
     },
   ],
@@ -592,6 +593,7 @@ export default {
     { icon: 'info', title: 'Office de tourisme', text: '1, rue du Docteur-Mével, à Douarnenez. Tél. 02 98 92 13 35.' },
   ],
   sources: [
+    { label: "Patrick Galliou, L'Armorique romaine, nouvelle édition revue et augmentée, Brest, Armeline, 2005, chapitre VII, p. 161-175" },
     { label: "Région Bretagne, livret du parcours « Pemp real a vo » (centenaire de la grève)", url: "https://patrimoine.bretagne.bzh/wp-content/uploads/Livret-Parcours-PEMP-REAL-A-VO.pdf" },
     { label: "Théo Bernard, « Soviets et salaires : les sardinières dans la grève de Douarnenez (novembre 1924-janvier 1925) », Cahiers d'histoire. Revue d'histoire critique, 2022", url: "https://journals.openedition.org/chrhc/19929" },
     { label: "Musée du Patrimoine, église Saint-Herlé de Ploaré", url: "https://museedupatrimoine.fr/saint-herle-de-ploare-church-finistere/1237.html?lang=fr" },

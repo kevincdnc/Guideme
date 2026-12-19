@@ -111,6 +111,7 @@ export default {
         { title: 'Le cadeau d\'une reine et celui d\'un pape', text: "En 1841, la reine Marie-Amélie, épouse de Louis-Philippe, offre à la chapelle une lampe votive. En 1888, le pape Léon XIII envoie à l'évêque de Quimper un ornement blanc brodé de l'inscription « Offert par Sa Sainteté Léon XIII à Mgr de Quimper pour Sainte Anne la Palud. Rome, 1888 ».", note: 5, theme: 'croyances' },
         { title: 'Cent mille pèlerins ?', text: "En 1889, dans La Bretagne maritime, Benjamin Girard écrit que le grand pardon attire chaque année, le dernier dimanche d'août, « environ cent mille pèlerins ». Le chiffre, impossible à vérifier, montre la réputation du pardon à la fin du XIXe siècle.", note: 4, theme: 'croyances' },
         { title: "Un bureau avec un hublot", text: "L'écrivain Gustave Geffroy raconte qu'il a écrit L'Enfermé, son livre de 1897 sur le révolutionnaire Auguste Blanqui, dans la petite maison des Quatre-Vents, au bord de la baie, près de Sainte-Anne-la-Palud. Son bureau était une cabine de bois, avec un hublot ouvert sur la mer.", note: 7, theme: 'personnages' },
+        { title: "Trois usines romaines au bord de la baie", text: "Bien avant les pèlerins, les Romains travaillaient le poisson sur cette côte. Plonévez-Porzay compte trois sites de salaison antiques : onze cuves à Camézen, des cuves riches en poteries à Kervel, et de quatre à onze cuves à Tréfeuntec. Le sel venait peut-être de tout près : à Camézen, un four creusé dans la falaise servait à évaporer la saumure, et à Kervel, une grande fosse dallée de schiste a sans doute servi à produire du sel, selon l'archéologue Patrick Galliou.", note: 7, theme: 'vie-autrefois' },
       ],
     },
   ],
@@ -342,6 +343,7 @@ export default {
     { icon: 'warn', title: 'Île Salgren et manoir', text: "L'île Salgren ne se rejoint qu'à marée basse : surveille la marée pour ne pas être coupé. Le manoir de Roz Tréfeuntec, en ruine, est interdit d'accès." },
   ],
   sources: [
+    { label: "Patrick Galliou, L'Armorique romaine, nouvelle édition revue et augmentée, Brest, Armeline, 2005, chapitre VII, p. 170-180" },
     { label: 'Diocèse de Quimper et Léon : notice de Plonévez-Porzay, chapelle de Sainte-Anne-la-Palud', url: 'https://www.diocese-quimper.fr/wp-content/uploads/2021/01/PLONEVPO.pdf' },
     { label: 'DREAL Bretagne : liste des sites classés du Finistère (Sainte-Anne-la-Palud, arrêté du 7 avril 1937)', url: 'https://www.bretagne.developpement-durable.gouv.fr/IMG/pdf/liste_sites_classes_finistere.pdf' },
     { label: 'Ministère de la Culture : inventaire du patrimoine culturel immatériel, « Les pardons et troménies en Bretagne » (2020)', url: 'https://www.culture.gouv.fr/Media/Medias-creation-rapide/Les-pardons-et-tromenies-en-Bretagne.pdf' },

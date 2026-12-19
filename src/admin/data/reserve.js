@@ -24303,4 +24303,78 @@ export default [
     ],
     "origin": "Livre « Le Patrimoine des communes du Finistère » (Flohic, 1998), canton de Pont-Croix, décembre 2026 : pas assez fort pour entrer dans une fiche déjà équilibrée"
   },
+  {
+    "id": "plomarch-nombre-cuves",
+    "place": "plomarch",
+    "type": "note",
+    "title": "À vérifier : Combien de cuves aux Plomarc'h : 15 ou 22 ?",
+    "text": "La fiche dit quinze cuves dans le grand bâtiment (12 à 15 selon Sanquer et Galliou, 1972 ; 27 en additionnant les bâtiments selon la Ville). Galliou (2005) compte vingt-deux cuves en deux groupes (16 + 6), séparés par le mur aux trois niches, d'après le plan de Sanquer : le plus grand nombre connu en Armorique. Peut-être un comptage de tout l'établissement 2 et non des seules cuves restaurées. Rien n'a été corrigé.",
+    "info": "gal-2005-i0051",
+    "origin": "Livre « L'Armorique romaine » (Patrick Galliou, Armeline, 2005), chapitre VII, décembre 2026",
+    "sources": [
+      {
+        "label": "Patrick Galliou, L'Armorique romaine, Brest, Armeline, 2005, p. 175 et 179"
+      }
+    ]
+  },
+  {
+    "id": "plomarch-volume-cuves",
+    "place": "plomarch",
+    "type": "note",
+    "title": "À vérifier : Volume des cuves : 466 ou 750 m³ ?",
+    "text": "La fiche donne 466 m³ pour les dix cuves enduites de Plomarc'h 2 (Andrew Wilson, 2007). Galliou (2005) estime l'unité n° 2 à 750 m³, sans doute en comptant toutes les cuves. Rien n'a été corrigé.",
+    "info": "gal-2005-i0067",
+    "origin": "Livre « L'Armorique romaine » (Patrick Galliou, Armeline, 2005), chapitre VII, décembre 2026",
+    "sources": [
+      {
+        "label": "Patrick Galliou, L'Armorique romaine, Brest, Armeline, 2005, p. 182"
+      }
+    ]
+  },
+  {
+    "id": "grottes-de-morgat-tresor-date",
+    "place": "grottes-de-morgat",
+    "type": "note",
+    "title": "À vérifier : Trésor de Morgat : 260-273 ou 275-276 ?",
+    "text": "La fiche dit « 1 545 monnaies romaines des années 260 à 273 ». Galliou (2005) date l'enfouissement du dépôt de 275-276, signe de la crise des salaisons. Les deux peuvent être justes (dates des monnaies et date d'enfouissement) : à vérifier dans Éveillard et Dizerbo, 1976. Rien n'a été corrigé.",
+    "info": "gal-2005-i0042",
+    "origin": "Livre « L'Armorique romaine » (Patrick Galliou, Armeline, 2005), chapitre VII, décembre 2026",
+    "sources": [
+      {
+        "label": "Patrick Galliou, L'Armorique romaine, Brest, Armeline, 2005, p. 174 et 186"
+      }
+    ]
+  },
+  {
+    "id": "menez-dregan-mesperleuch-commune",
+    "place": "menez-dregan",
+    "type": "note",
+    "title": "À vérifier : Les sauniers gaulois de Mesperleuch : Plouhinec ou Treffiagat ?",
+    "text": "Galliou (2005) et le livre Cap-Sizun (2005) placent l'atelier de sauniers de l'âge du Fer de Mesperleuch (ou Merpeuleuc) à Plouhinec ; le livre Histoire du Pays bigouden (2002) le place à Treffiagat. Si c'est Plouhinec, le fait irait sur la fiche Menez Dregan. Rien n'a été publié.",
+    "info": "gal-2005-i0029",
+    "origin": "Livre « L'Armorique romaine » (Patrick Galliou, Armeline, 2005), chapitre VII, décembre 2026",
+    "sources": [
+      {
+        "label": "Patrick Galliou, L'Armorique romaine, Brest, Armeline, 2005, p. 166"
+      }
+    ]
+  },
+  {
+    "id": "gal-pont-croix-huitres",
+    "place": "pont-croix",
+    "type": "anecdote",
+    "title": "Dix kilos d'huîtres",
+    "item": {
+      "title": "Dix kilos d'huîtres",
+      "text": "Dans un seul dépotoir de la villa romaine de Kervénennec, on a ramassé une dizaine de kilos de coquilles d'huîtres. Selon l'archéologue Patrick Galliou, les Gallo-Romains en raffolaient, et les huîtres de la côte partaient jusqu'à Rennes et Carhaix.",
+      "note": 6,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Patrick Galliou, L'Armorique romaine, Brest, Armeline, 2005, p. 160-161"
+      }
+    ],
+    "origin": "Livre « L'Armorique romaine » (Patrick Galliou, Armeline, 2005), chapitre VII, décembre 2026 : ne bat pas la plus faible anecdote de la fiche (7)"
+  },
 ];

@@ -1,0 +1,1275 @@
+{
+ "source": "Patrick Galliou, L'Armorique romaine, éditions Armeline (année non visible sur les pages photographiées), chapitre VII « L'exploitation des ressources marines », p. 158-187",
+ "infos": [
+  {
+   "id": "gal-2005-i0001",
+   "page": "p. 159",
+   "dests": [],
+   "text": "Patrick Galliou rappelle que le nom d'Armorique signifie « pays devant la mer » et que ses côtes ont attiré les hommes dès la préhistoire pour leurs coquillages, poissons et matières premières.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Info de contexte, pas une anecdote."
+  },
+  {
+   "id": "gal-2005-i0002",
+   "page": "p. 159",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-de-la-torche"
+    }
+   ],
+   "text": "À la pointe de la Torche (Beg-ar-dorchenn, Plomeur), comme à Téviec dans le Morbihan, des groupes du Mésolithique ou du début du Néolithique ont accumulé de grandes quantités de déchets de cuisine : poissons, coquillages et oiseaux de mer.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Fiche pointe-de-la-torche : amas coquillier de 7 600 ans, déjà détaillé (Dupont 2010). Galliou n'ajoute que la mention des oiseaux de mer."
+  },
+  {
+   "id": "gal-2005-i0003",
+   "page": "p. 159 et 165",
+   "dests": [],
+   "text": "Les premiers fours à sel installés sur les côtes armoricaines datent de la fin de l'âge du Bronze, vers 800 avant J.-C. ; cet artisanat se développe à l'âge du Fer et devient une véritable industrie à l'époque romaine.",
+   "interet": "moyen",
+   "statut": "nouveau"
+  },
+  {
+   "id": "gal-2005-i0004",
+   "page": "p. 160",
+   "dests": [],
+   "text": "Les sites romains de la région livrent beaucoup de coquilles jetées après repas : patelles, moules, palourdes, ormeaux, oursins, bigorneaux, olives de mer et surtout huîtres, dont les Gallo-Romains raffolaient.",
+   "interet": "moyen",
+   "statut": "nouveau"
+  },
+  {
+   "id": "gal-2005-i0005",
+   "page": "p. 160",
+   "dests": [],
+   "text": "Certains coquillages, en particulier les pourpres, ont peut-être servi à fabriquer des teintures (d'après Cocaign, 1997), mais la plupart étaient mangés.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Hypothèse, attribuée."
+  },
+  {
+   "id": "gal-2005-i0006",
+   "page": "p. 160",
+   "dests": [],
+   "text": "Au IVe siècle, le poète bordelais Ausone classe les huîtres de Gaule : il met en tête celles du Médoc et cite, loin derrière celles de Marseille, les huîtres de « la mer armoricaine », qui ont leurs amateurs.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Témoignage écrit antique, à attribuer (Ausone, Épîtres IX). Ne pas recopier la citation longue du livre."
+  },
+  {
+   "id": "gal-2005-i0007",
+   "page": "p. 160",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-croix"
+    }
+   ],
+   "text": "Dans un seul dépotoir de la villa gallo-romaine de Kervenennec, à Pont-Croix, on a recueilli une dizaine de kilos de valves d'huîtres.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Fiche pont-croix et réserve (cap-pont-croix-thermes-romains-kervenenec) parlent de la villa, de ses thermes et de la statuette DIVA, pas des huîtres. Galliou écrit « Kervenennec »."
+  },
+  {
+   "id": "gal-2005-i0008",
+   "page": "p. 161",
+   "dests": [],
+   "text": "Les huîtres de la côte n'étaient pas mangées seulement au bord de la mer : on les transportait par la route jusqu'aux villes de l'intérieur, comme Rennes ou Carhaix, sans doute dans des bourriches, avant de les ouvrir à la flamme ou à l'eau bouillante (d'après Ausone).",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Rapprocher de biet-i021 (biet-2020 : « les Romains adoraient les huîtres »)."
+  },
+  {
+   "id": "gal-2005-i0009",
+   "page": "p. 161",
+   "dests": [],
+   "text": "L'abondance des coquilles d'huîtres plates et creuses laisse penser qu'elles étaient peut-être déjà cultivées, et pas seulement ramassées.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Hypothèse de l'auteur (« donne à penser »)."
+  },
+  {
+   "id": "gal-2005-i0010",
+   "page": "p. 161",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    },
+    {
+     "kind": "lieu",
+     "name": "Le Ris (thermes gallo-romains)",
+     "commune": "Douarnenez"
+    }
+   ],
+   "text": "Dans les thermes du IIIe siècle du Ris, à Douarnenez, on avait incrusté des palourdes, des bigorneaux et des olives de mer dans le plâtre frais du décor, et peint des poissons ; on retrouve ce goût au Hogolo, à Plestin-les-Grèves.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "dnz-2000 (dnz-i1003) cite seulement l'existence de « thermes découverts au Ris ». Rien dans les fiches. Les vestiges ne sont pas visibles."
+  },
+  {
+   "id": "gal-2005-i0011",
+   "page": "p. 161",
+   "dests": [],
+   "text": "Curieusement, aucune carapace de crabe, de langouste ou de homard n'a été signalée sur les sites romains d'Armorique, alors que ces animaux sont souvent figurés sur la céramique du sud et du centre de la Gaule.",
+   "interet": "moyen",
+   "statut": "nouveau"
+  },
+  {
+   "id": "gal-2005-i0012",
+   "page": "p. 161",
+   "dests": [],
+   "text": "Les baleines échouées étaient une aubaine (viande à saler, graisse d'éclairage, peau) ; pour donner un ordre d'idée, Galliou cite 407 échouages de cétacés sur les côtes anglaises entre 1913 et 1926.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Chiffre moderne et anglais, pas une donnée armoricaine."
+  },
+  {
+   "id": "gal-2005-i0013",
+   "page": "p. 161",
+   "dests": [],
+   "text": "Avant même la conquête romaine, les Gaulois étaient grands amateurs de poisson, en particulier de saumon.",
+   "interet": "faible",
+   "statut": "nouveau"
+  },
+  {
+   "id": "gal-2005-i0014",
+   "page": "p. 162",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimper"
+    },
+    {
+     "kind": "fiche",
+     "id": "pont-croix"
+    }
+   ],
+   "text": "Quelques hameçons de bronze sont les seuls témoins directs de la pêche romaine en Armorique : à Quimper, à Pont-Croix (dans un niveau du Ier siècle) et à Erquy (Côtes-d'Armor).",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Pont-Croix : sans doute Kervenennec, mais le livre ne le précise pas ici."
+  },
+  {
+   "id": "gal-2005-i0015",
+   "page": "p. 162",
+   "dests": [],
+   "text": "Ausone décrit le matériel de pêche de son ami Théonius : filets, éperviers, lignes, nasses et hameçons amorcés de vers de terre.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Contexte général (Ausone, Épîtres IV)."
+  },
+  {
+   "id": "gal-2005-i0016",
+   "page": "p. 162",
+   "dests": [],
+   "text": "À Nantes, des caisses d'éperlans représentant plusieurs tonnes de poisson ont été retrouvées dans les restes d'une poissonnerie romaine.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Hors Finistère."
+  },
+  {
+   "id": "gal-2005-i0017",
+   "page": "p. 162-163",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    },
+    {
+     "kind": "lieu",
+     "name": "Le Ris",
+     "commune": "Douarnenez"
+    }
+   ],
+   "text": "Les filets étaient lestés de poids en argile en forme de pyramide tronquée, comme ceux trouvés au Ris, à Douarnenez, ou de galets percés ; on tirait sans doute à la côte les filets posés au large par les bateaux, comme on le faisait encore récemment à Nazaré, au Portugal.",
+   "interet": "moyen",
+   "statut": "nouveau"
+  },
+  {
+   "id": "gal-2005-i0018",
+   "page": "p. 163 et 181",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    },
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    },
+    {
+     "kind": "lieu",
+     "name": "Cuves à salaison du Ris",
+     "commune": "Douarnenez"
+    }
+   ],
+   "text": "Au Ris, à Douarnenez, une rampe bétonnée précède les cuves de salaison côté mer : selon Galliou, elle servait à remonter au sec les filets pleins de poisson, que l'on vidait ensuite dans les bassins de salage.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Absent des fiches et des enrich. Fig. 51 du livre (plan). Les vestiges du Ris ne sont pas présentés au public, à vérifier."
+  },
+  {
+   "id": "gal-2005-i0019",
+   "page": "p. 163",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "sainte-anne-la-palud"
+    },
+    {
+     "kind": "fiche",
+     "id": "pont-croix"
+    }
+   ],
+   "text": "Des navettes à extrémités fourchues (Kervel, Plonévez-Porzay) et de grosses aiguilles en os (Kervenennec à Pont-Croix, dans des niveaux du IVe siècle) servaient à ramender les filets.",
+   "interet": "moyen",
+   "statut": "nouveau"
+  },
+  {
+   "id": "gal-2005-i0020",
+   "page": "p. 164",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    },
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Les pêcheries d'estuaire en pierre sèche, les « gored », deux barrages de pierres avec une étroite ouverture où l'on plaçait une nasse au reflux, sont fréquentes sur les côtes de Bretagne occidentale et dans des rivières comme le Scorff ou l'Ellé, mais aucune n'a pu être datée de l'époque romaine.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Fiche plomarch (anecdote Ar Gored, note 7) et fiche quimperle (gored de l'Ellé). Galliou ajoute qu'aucune n'est datée de l'époque romaine : nuance utile pour ne pas les présenter comme romaines."
+  },
+  {
+   "id": "gal-2005-i0021",
+   "page": "p. 164",
+   "dests": [],
+   "text": "Au Curnic, à Guissény, un petit bâtiment de 6 m sur 5,32 m, plein de coquillages et de débris de poissons, est interprété comme un vivier romain ; on y a trouvé neuf monnaies (la dernière de l'empereur gaulois Tetricus), huit fibules et des vases.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Guissény (Léon) : pas de fiche. Fig. 52 du livre."
+  },
+  {
+   "id": "gal-2005-i0022",
+   "page": "p. 164",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    }
+   ],
+   "text": "Les poissons salés sur les côtes armoricaines étaient surtout de petite taille : de très nombreuses sardines (celles des Plomarc'h ne dépassent pas 4 cm de long), des chinchards, et à Combrit des anguilles et des aiguillettes.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Rien sur la taille des sardines dans la fiche plomarch (qui dit seulement « les bancs de sardines… sans doute »). Les ossements confirment donc la sardine."
+  },
+  {
+   "id": "gal-2005-i0023",
+   "page": "p. 164",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "sainte-marine"
+    },
+    {
+     "kind": "lieu",
+     "name": "Kerobestin",
+     "commune": "Combrit"
+    }
+   ],
+   "text": "À Combrit, les restes de poissons des cuves romaines comprennent des anguilles et des aiguillettes.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Site de Kerobestin probablement (Galliou dit « Combrit »)."
+  },
+  {
+   "id": "gal-2005-i0024",
+   "page": "p. 164",
+   "dests": [],
+   "text": "Maquereaux, saumons et truites de mer étaient sans doute pêchés pour la table plutôt que pour le garum, selon Galliou.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Hypothèse."
+  },
+  {
+   "id": "gal-2005-i0025",
+   "page": "p. 165",
+   "dests": [],
+   "text": "Le sel n'est pas vital en grande quantité : environ 0,5 g par jour suffit, et les fruits et légumes l'apportent ; saler relève surtout de la culture. Les Inuits ne salent pas leurs aliments, alors que l'Antiquité attribuait le don du sel à Poséidon.",
+   "interet": "faible",
+   "statut": "nouveau"
+  },
+  {
+   "id": "gal-2005-i0026",
+   "page": "p. 165",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    }
+   ],
+   "text": "Le climat de l'Armorique occidentale ne permet pas de faire du sel par évaporation naturelle : aux époques historiques, les marais salants ne dépassaient pas le golfe du Morbihan vers le nord-ouest.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Fiche plomarch (« le climat breton ne permet pas les marais salants ») et anecdote « Le sel du sable » (note 4)."
+  },
+  {
+   "id": "gal-2005-i0027",
+   "page": "p. 166",
+   "dests": [],
+   "text": "Technique du « sel ignigène » : on concentrait une saumure, puis on la faisait sécher dans de petits moules d'argile posés sur des fours à braise. Venue des Charentes, elle a été utilisée en Armorique à l'âge du Fer et à l'époque romaine, et a survécu jusqu'au XIXe siècle sur la Manche, disparaissant à Langueux (Côtes-d'Armor) à la fin du siècle.",
+   "interet": "moyen",
+   "statut": "nouveau"
+  },
+  {
+   "id": "gal-2005-i0028",
+   "page": "p. 166",
+   "dests": [],
+   "text": "Selon les témoignages anciens, les sauniers labouraient (« havelaient ») la plage entre mars et août, avant les grandes marées, recueillaient le sable superficiel chargé de sel (le sablon), le lavaient à l'eau douce dans des fosses à filtres, puis faisaient bouillir cette saumure sur des fourneaux de terre.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Proche de la fiche plomarch (sel tiré du sable du Ris lavé à l'eau douce, d'après le dépliant de la Ville). Galliou donne le détail du procédé."
+  },
+  {
+   "id": "gal-2005-i0029",
+   "page": "p. 166",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Mesperleuch",
+     "commune": "Plouhinec"
+    },
+    {
+     "kind": "fiche",
+     "id": "menez-dregan"
+    }
+   ],
+   "text": "Des ateliers de sauniers du second âge du Fer ont été fouillés à Mesperleuch, en Plouhinec (Finistère), et sur l'île d'Iock, en Porspoder.",
+   "interet": "moyen",
+   "statut": "contradiction",
+   "note": "cap-2005 (cap-i0110) : « Merpeuleuc (Plouhinec) », « plus importante exploitation de sel gauloise connue en Bretagne » ; hpb-2002 (hpb-i1015) place « Mesperleuch » à Treffiagat. Galliou dit bien Plouhinec. Commune à trancher avant publication (Treffiagat ou Plouhinec ?)."
+  },
+  {
+   "id": "gal-2005-i0030",
+   "page": "p. 167",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "menez-dregan"
+    }
+   ],
+   "text": "En brisant le moule d'argile une fois l'eau évaporée, on obtenait un pain de sel de poids à peu près constant : 3 à 3,5 kg à Hirel (Ille-et-Vilaine). Sur la Manche, les moules étaient des godets cylindriques ; au sud de la Bretagne, des augets en tronc de pyramide.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Rattacher à Mesperleuch si une fiche en parle ; hpb-i1015 évoque déjà les « petits pains de sel »."
+  },
+  {
+   "id": "gal-2005-i0031",
+   "page": "p. 168",
+   "dests": [],
+   "text": "Les fours à sel étaient si fragiles qu'ils ne duraient guère plus d'une journée : leurs débris cassés et jetés forment les monticules appelés « briquetages ». Avec environ 50 kg de sel par four et par saison et plusieurs centaines d'ateliers, la côte armoricaine de la fin de l'âge du Fer était, selon P.-R. Giot, « une vaste usine discontinue préparant le sel ».",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Bon fait général ; pourrait aller sur menez-dregan si Mesperleuch est confirmé à Plouhinec."
+  },
+  {
+   "id": "gal-2005-i0032",
+   "page": "p. 168",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "locmaria-quimper"
+    },
+    {
+     "kind": "fiche",
+     "id": "quimper"
+    },
+    {
+     "kind": "lieu",
+     "name": "Le Braden",
+     "commune": "Quimper"
+    },
+    {
+     "kind": "lieu",
+     "name": "Le Cavardy",
+     "commune": "Saint-Évarzec"
+    }
+   ],
+   "text": "Des fragments d'augets à sel retrouvés dans des habitats loin de la mer, au Braden à Quimper et au Cavardy à Saint-Évarzec, montrent que ce sel circulait dans l'intérieur.",
+   "interet": "moyen",
+   "statut": "nouveau"
+  },
+  {
+   "id": "gal-2005-i0033",
+   "page": "p. 169",
+   "dests": [],
+   "text": "Les salines de Guérande ne peuvent pas être datées de l'époque romaine : aucune preuve sérieuse ne fait remonter les marais salants de la côte sud de l'Armorique au-delà du Moyen Âge.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Hors Finistère."
+  },
+  {
+   "id": "gal-2005-i0034",
+   "page": "p. 169",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Beg-ar-vir",
+     "commune": "Lampaul-Plouarzel"
+    }
+   ],
+   "text": "À Beg-ar-vir, en Lampaul-Plouarzel, un atelier de saunier a livré de la céramique du Ier siècle de notre ère : la fabrication du sel à l'ancienne a continué sous les Romains.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Pas de fiche."
+  },
+  {
+   "id": "gal-2005-i0035",
+   "page": "p. 170",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    },
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    }
+   ],
+   "text": "Les usines de salaison devaient consommer plusieurs centaines de tonnes de sel par an. Pourtant, aucun briquetage n'a été signalé autour de la baie de Douarnenez, où elles sont le plus concentrées.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Complète la section « Sardines, sel et garum » de la fiche plomarch."
+  },
+  {
+   "id": "gal-2005-i0036",
+   "page": "p. 170 et 180",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "sainte-anne-la-palud"
+    },
+    {
+     "kind": "lieu",
+     "name": "Kervel",
+     "commune": "Plonévez-Porzay"
+    },
+    {
+     "kind": "lieu",
+     "name": "Camézen",
+     "commune": "Plonévez-Porzay"
+    },
+    {
+     "kind": "lieu",
+     "name": "Île de l'Aber",
+     "commune": "Crozon"
+    }
+   ],
+   "text": "Le sel des usines de la baie venait sans doute d'installations mi-gauloises mi-romaines : une grande fosse dallée de schiste avec double canalisation à Kervel (Plonévez-Porzay), une fosse garnie de tuiles sur l'île de l'Aber (Crozon) et un four à la façon des fours à tuiles, ouvert dans la falaise, à Camézen (Plonévez-Porzay), qui servait à évaporer la saumure.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Aucune mention dans les fiches ni les enrich. Kervel et Camézen sont près de Sainte-Anne-la-Palud."
+  },
+  {
+   "id": "gal-2005-i0037",
+   "page": "p. 171",
+   "dests": [],
+   "text": "À l'époque romaine, le sel était un monopole d'État confié à des fermiers, regroupés en collèges (les salinatores des Morins et des Ménapes, dans le nord de la Gaule). Galliou suppose qu'une organisation semblable existait chez les Osismes, grands fournisseurs de salaisons et de garum, mais l'épigraphie ne permet pas de le prouver.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Hypothèse explicitement présentée comme telle."
+  },
+  {
+   "id": "gal-2005-i0038",
+   "page": "p. 171-172",
+   "dests": [],
+   "text": "Caton l'Ancien et Strabon témoignent que les salaisons gauloises avaient une excellente réputation et ornaient à Rome la table des gourmets.",
+   "interet": "moyen",
+   "statut": "nouveau"
+  },
+  {
+   "id": "gal-2005-i0039",
+   "page": "p. 172",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    }
+   ],
+   "text": "Selon Robert Étienne (1970), le garum aurait été inventé par les Grecs de la mer Noire vers le VIIe siècle avant notre ère, puis enseigné aux gens de Cadix par des colons phocéens ; le plus célèbre était le « garum des associés » de Carthagène, vanté par Pline.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "La fiche plomarch cite Carthagène (maquereau) mais pas l'origine grecque. Hypothèse attribuée à Étienne."
+  },
+  {
+   "id": "gal-2005-i0040",
+   "page": "p. 172",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    },
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Les vestiges des cuves de salaison sur les rivages bretons ont donné naissance à des légendes, dont la plus connue est la submersion de la ville d'Ys.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Fiche plomarch, légende d'Ys (truth : Sanquer et Galliou 1972)."
+  },
+  {
+   "id": "gal-2005-i0041",
+   "page": "p. 172-173",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    }
+   ],
+   "text": "Les antiquaires du XIXe siècle voyaient dans ces cuves des bains, des caves de maisons luxueuses, des citernes, des fours ou des postes de soldats ; seul le baron Halna du Fretay (1898) comprit, sans connaître les sites méditerranéens, qu'il s'agissait de cuves à salaisons : étanches, toujours sur le littoral, sans communication entre elles.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Fiche plomarch (section fouilles et anecdote « Bains, casernes ou fours ? », note 7) ; réserve plomarch-halna-1896-1898."
+  },
+  {
+   "id": "gal-2005-i0042",
+   "page": "p. 174 et 186",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "grottes-de-morgat"
+    }
+   ],
+   "text": "Dans l'une des cuves à salaisons du bourg de Morgat, on a trouvé un dépôt de 1 545 monnaies du IIIe siècle ; selon Galliou, ce trésor des années 275-276 n'a jamais été repris, signe de la crise qui frappe alors l'industrie.",
+   "interet": "moyen",
+   "statut": "contradiction",
+   "note": "Fiche grottes-de-morgat : « 1 545 monnaies romaines des années 260 à 273 » (découverte 1976). Galliou date le dépôt de 275-276. Nuance de date (dernières monnaies vs enfouissement) à vérifier dans Éveillard et Dizerbo 1976."
+  },
+  {
+   "id": "gal-2005-i0043",
+   "page": "p. 174",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Île de l'Aber",
+     "commune": "Crozon"
+    }
+   ],
+   "text": "Sur l'île de l'Aber, à Crozon, une petite fosse parementée de tuiles, en bord de mer, est liée à la production de sel.",
+   "interet": "faible",
+   "statut": "nouveau"
+  },
+  {
+   "id": "gal-2005-i0044",
+   "page": "p. 174 et 181",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Le Caon",
+     "commune": "Telgruc-sur-Mer"
+    }
+   ],
+   "text": "À Le Caon, à Telgruc, deux cuves autrefois visibles sur la plage sont aujourd'hui masquées par un enrochement ; on y a trouvé des os d'animaux terrestres, preuve qu'on y salait aussi de la viande.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Pas de fiche Telgruc."
+  },
+  {
+   "id": "gal-2005-i0045",
+   "page": "p. 177",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Trezbellec",
+     "commune": "Telgruc-sur-Mer"
+    }
+   ],
+   "text": "Une cuve de salaison a été photographiée par René Sanquer à Trezbellec, à Telgruc (fig. 55 du livre).",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Pas de fiche."
+  },
+  {
+   "id": "gal-2005-i0046",
+   "page": "p. 174",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Pentrez",
+     "commune": "Saint-Nic"
+    }
+   ],
+   "text": "Sur la falaise de Pentrez, à Saint-Nic, plusieurs cuves de type classique ont aujourd'hui disparu.",
+   "interet": "faible",
+   "statut": "nouveau"
+  },
+  {
+   "id": "gal-2005-i0047",
+   "page": "p. 174",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Porz-ar-vag",
+     "commune": "Plomodiern"
+    }
+   ],
+   "text": "À Porz-ar-vag (Plomodiern), la micro-falaise contient des tuiles et de la céramique romaines, des fragments d'augets à sel (?) et une colonne de granit à base moulurée.",
+   "interet": "faible",
+   "statut": "nouveau"
+  },
+  {
+   "id": "gal-2005-i0048",
+   "page": "p. 174",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "sainte-anne-la-palud"
+    },
+    {
+     "kind": "lieu",
+     "name": "Camézen",
+     "commune": "Plonévez-Porzay"
+    },
+    {
+     "kind": "lieu",
+     "name": "Tréfeuntec",
+     "commune": "Plonévez-Porzay"
+    },
+    {
+     "kind": "lieu",
+     "name": "Kervel",
+     "commune": "Plonévez-Porzay"
+    }
+   ],
+   "text": "Plonévez-Porzay comptait trois sites de salaison romains au bord de la baie : onze cuves et un four à Camézen, des cuves avec beaucoup de céramique à Kervel, et de quatre à onze cuves avec des pilettes à Tréfeuntec.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Fiche sainte-anne-la-palud : rien sur l'époque romaine. Les cuves ne sont pas signalées comme visibles."
+  },
+  {
+   "id": "gal-2005-i0049",
+   "page": "p. 174 et 178",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Lanévry",
+     "commune": "Kerlaz"
+    }
+   ],
+   "text": "À Lanévry (Kerlaz), quatre bassins à salaisons et deux salles perpendiculaires au rivage ; une pièce de travail mesure 10,6 m de long.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Fig. 56 du livre (plan et coupes)."
+  },
+  {
+   "id": "gal-2005-i0050",
+   "page": "p. 175",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    },
+    {
+     "kind": "lieu",
+     "name": "Le Ris",
+     "commune": "Douarnenez"
+    }
+   ],
+   "text": "Au Ris, à Douarnenez, sept cuves en deux groupes séparés par le ruisseau, des ateliers, des pilettes d'hypocauste, une maison à mosaïques et des thermes : c'est sans doute de là que vient l'inscription à Neptune.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Absent des fiches ; dnz-i1003 cite les thermes du Ris."
+  },
+  {
+   "id": "gal-2005-i0051",
+   "page": "p. 175 et 179",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    }
+   ],
+   "text": "Galliou compte aux Plomarc'h vingt-deux cuves en deux groupes, séparés par un haut mur creusé de trois niches ; c'est le plus grand nombre de cuves connu pour un établissement armoricain (de deux à vingt-deux).",
+   "interet": "fort",
+   "statut": "contradiction",
+   "note": "Fiche plomarch : 15 cuves dans le grand bâtiment, 12 à 15 selon Sanquer et Galliou 1972, 27 en additionnant les bâtiments de la Ville. Le plan du livre (fig. 57, d'après Sanquer) numérote bien 22 cuves (16 + 6)."
+  },
+  {
+   "id": "gal-2005-i0052",
+   "page": "p. 175",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "port-musee"
+    },
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Dans Douarnenez même, six cuves au coin nord de la rue de Poullan, une série de cuves à la pointe du Moulin-à-Vent et des fosses creusées dans l'arène rue de la Marine.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Rue de Poullan : bsaf-articles-2026-i0045 (Port-Rhu, 6 cuves). Moulin-à-Vent et rue de la Marine : nouveaux."
+  },
+  {
+   "id": "gal-2005-i0053",
+   "page": "p. 175 et 181",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Kerandraon",
+     "commune": "Poullan-sur-Mer"
+    }
+   ],
+   "text": "À Kerandraon (Poullan), quatre petites cuves de 1 m sur 1 : c'est le seul établissement de salaison qui ne soit pas près d'une grande plage de sable.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "cap-2005 mentionne Kerandraon (voir enrich)."
+  },
+  {
+   "id": "gal-2005-i0054",
+   "page": "p. 175",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "baie-des-trepasses"
+    },
+    {
+     "kind": "lieu",
+     "name": "Lillouren",
+     "commune": "Beuzec-Cap-Sizun"
+    }
+   ],
+   "text": "Dans la baie des Trépassés (Cléden-Cap-Sizun), des substructions appartiennent probablement à un ensemble de salaisons (Sanquer 1977) ; à Lillouren (Beuzec), le site est seulement possible.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Fiche baie-des-trepasses, anecdote « Le poisson salé des Romains » (note 6) ; cap-i0119. Galliou est plus prudent (« probablement », « site possible »)."
+  },
+  {
+   "id": "gal-2005-i0055",
+   "page": "p. 175",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "audierne"
+    }
+   ],
+   "text": "À Audierne, deux cuves à salaisons ont été repérées au port, près du môle, et plusieurs autres en ville (Sanquer et Galliou 1972).",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "cap-i0119 cite des cuves à Audierne, sans emplacement. Fiche audierne : rien sur l'époque romaine."
+  },
+  {
+   "id": "gal-2005-i0056",
+   "page": "p. 175 et 181",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "sainte-marine"
+    },
+    {
+     "kind": "lieu",
+     "name": "Kerobestin",
+     "commune": "Combrit"
+    }
+   ],
+   "text": "À Kerobestin, à Combrit, cinq cuves à salaisons ont livré des os d'animaux terrestres : comme en Espagne et au Maroc, on y salait sans doute de la viande quand la saison de pêche était close. Un autre site possible existe à Malakoff.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "hpb-i1022 (Kerobistin, cuves, villa de Kergadec). Nouveau : le nombre de cuves et la salaison de viande. Fiche plomarch a une anecdote « Du garum… et du bœuf salé » (note 5, Wilson)."
+  },
+  {
+   "id": "gal-2005-i0057",
+   "page": "p. 176",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Pointe Saint-Gilles",
+     "commune": "Bénodet"
+    },
+    {
+     "kind": "lieu",
+     "name": "Le Pouldu",
+     "commune": "Clohars-Carnoët"
+    }
+   ],
+   "text": "Sites possibles de salaison : à la pointe Saint-Gilles à Bénodet (nombreuses substructions, Le Men 1875) et au Pouldu à Clohars-Carnoët.",
+   "interet": "faible",
+   "statut": "nouveau"
+  },
+  {
+   "id": "gal-2005-i0058",
+   "page": "p. 176",
+   "dests": [],
+   "text": "Les usines de salaison romaines s'étendaient de la baie de Saint-Brieuc à l'Ellé, sur le littoral des Osismes, avec une seule exception chez les Vénètes (Le Resto, à Lanester) ; l'inventaire est sans doute incomplet, car des sites dorment sous les dunes.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Carte fig. 54."
+  },
+  {
+   "id": "gal-2005-i0059",
+   "page": "p. 177",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    }
+   ],
+   "text": "Les cuves armoricaines ont les mêmes dimensions que celles du détroit de Gibraltar : 3 à 4 m de côté et 2 à 5 m de profondeur, avec un intérieur cimenté étanche, des angles renforcés par un quart-de-rond et un sol en béton de tuileau posé sur de gros galets ; l'extérieur, enterré, est très peu soigné.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Fiche plomarch (anecdote « Des cuves peintes en rouge », béton de tuileau sur galets)."
+  },
+  {
+   "id": "gal-2005-i0060",
+   "page": "p. 177",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    }
+   ],
+   "text": "Aux Plomarc'h comme au Resto (Lanester), les cuves les plus profondes ne sont pas enduites ; au Resto, des fragments de tiges de métal suggèrent qu'elles servaient au séchage du poisson.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Fiche plomarch : cinq cuves « laissées en pierre apparente », « d'usage incertain ». Galliou propose le séchage (hypothèse fondée sur Lanester)."
+  },
+  {
+   "id": "gal-2005-i0061",
+   "page": "p. 179",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    }
+   ],
+   "text": "Les cuves étaient couvertes d'un toit de tuiles dont la charpente débordait largement, pour laisser l'air circuler et empêcher la pluie de diluer la saumure, ce qui aurait fait pourrir le mélange. Aux Plomarc'h, on voit encore les alvéoles du mur où s'engageaient les fermes du toit et les bases de granit des poteaux de bois.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Trace visible sur place (à vérifier sur les cuves restaurées). Source primaire : Sanquer 1976, p. 51-52."
+  },
+  {
+   "id": "gal-2005-i0062",
+   "page": "p. 179",
+   "dests": [],
+   "text": "Les cuves étaient desservies par des aires gravillonnées où circulaient les chariots chargés de sel et de poisson.",
+   "interet": "faible",
+   "statut": "nouveau"
+  },
+  {
+   "id": "gal-2005-i0063",
+   "page": "p. 180",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Près des cuves, de grandes pièces au sol de terre battue servaient à préparer le poisson et à stocker les produits (12,5 m sur 3,75 m au Ris) ; des maisons plus luxueuses, comme celle à mosaïque du Ris, occupaient les promontoires rocheux qui ferment les anses de la baie.",
+   "interet": "moyen",
+   "statut": "nouveau"
+  },
+  {
+   "id": "gal-2005-i0064",
+   "page": "p. 181",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    }
+   ],
+   "text": "Les usines de salaison sont presque toutes près d'une grande plage de sable, sur la falaise, entre 4 et 15 m au-dessus de la mer, et près d'un ruisseau ou d'un estuaire : le même cadre que les ateliers de sel.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Fiche plomarch : « dans un petit vallon, près d'un ruisseau et de la grande plage du Ris »."
+  },
+  {
+   "id": "gal-2005-i0065",
+   "page": "p. 181",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    }
+   ],
+   "text": "Le garum n'est pas une pourriture : c'est une autodigestion du poisson par ses propres sucs, le sel empêchant la putréfaction (Étienne 1970).",
+   "interet": "faible",
+   "statut": "deja",
+   "note": "Fiche plomarch, section garum."
+  },
+  {
+   "id": "gal-2005-i0066",
+   "page": "p. 181-182",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    }
+   ],
+   "text": "Le poisson était entassé dans les cuves en couches alternées de poisson et de sel en parts égales, puis remué et broyé pendant plusieurs semaines de maturation ; le produit, pâte de sardines pressées ou sauce comparable au nuoc-mâm, était ensuite conditionné et transporté.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Fiche plomarch (recette, comparaison au nuoc-mâm). Le nombre exact de semaines est masqué par un doigt sur la photo (« cin… x semaines », sans doute « cinq ou six ») : illisible, ne pas l'utiliser."
+  },
+  {
+   "id": "gal-2005-i0067",
+   "page": "p. 182",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    }
+   ],
+   "text": "Galliou estime à 750 m³ le volume de l'unité n° 2 des Plomarc'h, et à plusieurs milliers de m³ celui de l'ensemble des usines armoricaines.",
+   "interet": "fort",
+   "statut": "contradiction",
+   "note": "Fiche plomarch : 466 m³ pour les dix cuves enduites de Plomarc'h 2 (Wilson 2007). Galliou compte peut-être toutes les cuves, enduites ou non. Garder Wilson, citer Galliou en nuance."
+  },
+  {
+   "id": "gal-2005-i0068",
+   "page": "p. 182-183",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    },
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Le garum et les salaisons faisaient partie de la ration de base du légionnaire : une partie de la production armoricaine partait sans doute vers les garnisons du Rhin et du nord de la Grande-Bretagne.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Hypothèse de l'auteur (« très vraisemblable »). Fiche plomarch parle d'export « vers le reste de l'Empire » sans les soldats."
+  },
+  {
+   "id": "gal-2005-i0069",
+   "page": "p. 182-183",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    },
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    },
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    }
+   ],
+   "text": "La sardine remonte des côtes d'Espagne à la fin du printemps et se pêche en grande quantité à la pointe de la Bretagne jusqu'à fin octobre, surtout autour de Concarneau et en baie de Douarnenez : pour Galliou, c'est le poisson, plus que le sel, qui explique l'étonnante concentration d'usines romaines dans la baie.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Rapprochement Romains / conserveries modernes."
+  },
+  {
+   "id": "gal-2005-i0070",
+   "page": "p. 183-184",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    },
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "L'inscription du Ris a été redécouverte en 1948 sur la plage, à une vingtaine de mètres de la maison à mosaïque d'où elle vient sans doute. C'est un bloc de granit grossièrement taillé qui portait la statue du dieu ; elle a été déchiffrée en 1950 par Pierre Merlat, puis relue par René Sanquer en 1973.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Fiche plomarch (anecdote « Le premier Douarneniste connu », note 8) ne donne ni la date de 1948, ni le dieu, ni qu'il s'agit d'une base de statue. Fig. 59 (cliché Musée départemental breton)."
+  },
+  {
+   "id": "gal-2005-i0071",
+   "page": "p. 184",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    },
+    {
+     "kind": "fiche",
+     "id": "quimper"
+    }
+   ],
+   "text": "Traduction : « À la divinité d'Auguste et à Neptune Hippius, Caius Varenius Varus, de la tribu Voltinia, curateur des citoyens romains pour la quatrième fois, a dressé (cette statue). » La pierre est au Musée départemental breton, à Quimper.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Musée visible (trace au musée). Ne pas recopier plus que la traduction courte, déjà paraphrasable."
+  },
+  {
+   "id": "gal-2005-i0072",
+   "page": "p. 184",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    },
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Cette dédicace prouve qu'une communauté de citoyens romains s'était installée chez les Osismes au IIe ou au début du IIIe siècle, avant que Caracalla n'accorde la citoyenneté à tous les hommes libres en 211. Ce « club », installé dans un chef-lieu de pagus et non à Carhaix, capitale de la cité, réunissait sans doute industriels des salaisons, armateurs et marchands.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Interprétation de l'auteur, à attribuer."
+  },
+  {
+   "id": "gal-2005-i0073",
+   "page": "p. 185",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    }
+   ],
+   "text": "Le nom Varenius est rare dans les Trois Gaules mais assez fréquent en Narbonnaise : Varus et ses compatriotes venaient sans doute d'autres régions de l'Empire.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Fiche plomarch : « sans doute venu de la Narbonnaise »."
+  },
+  {
+   "id": "gal-2005-i0074",
+   "page": "p. 185",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    }
+   ],
+   "text": "Les Celtes n'avaient pas de dieu de l'Océan : Neptune Hippius, adaptation du Poséidon Hippios grec, dompteur de chevaux, honoré à Olympie et Épidaure, était un dieu « exotique », apporté par des immigrés venus de Méditerranée ou de la mer Noire.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Joli lien possible avec le roi Marc'h aux oreilles de cheval (marc'h = cheval) : ne PAS le présenter comme un lien établi, Galliou ne le fait pas."
+  },
+  {
+   "id": "gal-2005-i0075",
+   "page": "p. 185",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    }
+   ],
+   "text": "Les usines de salaison de la région ne commencent guère à fonctionner avant le début du IIe siècle et connaissent leur plus forte prospérité entre 150 et 250.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Fiche plomarch : fondation 1re moitié du IIe s., pleine activité fin IIe-début IIIe (Wilson)."
+  },
+  {
+   "id": "gal-2005-i0076",
+   "page": "p. 185-186",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    },
+    {
+     "kind": "fiche",
+     "id": "grottes-de-morgat"
+    },
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "La grave crise des années 270-285 porte un coup fatal à l'industrie des salaisons armoricaines : troubles, marchés désorganisés, liaisons maritimes rompues. Aux Plomarc'h, une épaisse couche stérile scelle le niveau d'abandon ; au Resto (Lanester), les céramiques s'arrêtent à la fin du IIIe siècle.",
+   "interet": "fort",
+   "statut": "contradiction",
+   "note": "Fiche plomarch : fin « vers 280 selon Galliou (1980), destruction brutale vers 360 selon Sanquer et Galliou (1972) » ; Port-musée : jusqu'à la fin du IVe s. Ce livre (Galliou, plus récent, cite Bardel 1995) confirme la fin vers 270-285, sans reprise. Réserve plomarch-fin-activite."
+  },
+  {
+   "id": "gal-2005-i0077",
+   "page": "p. 186",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    }
+   ],
+   "text": "Alors que des usines d'Espagne et du Portugal (Quinta do Marim, Gijón) se développent encore à la fin du IIIe siècle, l'industrie armoricaine ne se relève pas ; au siècle suivant, les ruines sont détournées de leur usage, mais pêcheurs et sauniers continuent leur travail pour une population moins riche.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Rapprocher de l'anecdote « Une forge sur les ruines » (Wikipédia, note 3) : Galliou confirme le détournement des ruines, sans parler de forge."
+  },
+  {
+   "id": "gal-2005-i0078",
+   "page": "p. 187",
+   "dests": [],
+   "text": "Le chapitre VIII (Mines et carrières) rappelle que la paix romaine entraîna une forte croissance démographique et un essor de la construction : temples, villas, villes, aqueducs, cuves à salaisons et routes.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Début du chapitre suivant, contexte."
+  }
+ ],
+ "photos": [
+  {
+   "id": "gal-2005-p001",
+   "page": "p. 158",
+   "kind": "photo",
+   "caption": "Fig. 50 : Thermes de la villa de Bermagouët en Missiriac (Morbihan), cliché M. Clément.",
+   "shows": "Salles thermales fouillées (fin du chapitre VI).",
+   "dests": []
+  },
+  {
+   "id": "gal-2005-p002",
+   "page": "p. 162",
+   "kind": "plan",
+   "caption": "Fig. 51 : Cuves à salaisons à rampe d'accès du Ris en Douarnenez.",
+   "shows": "Plan et coupe : quatre cuves en ligne, rampe en pente côté mer, terre et cendres.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    },
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    }
+   ]
+  },
+  {
+   "id": "gal-2005-p003",
+   "page": "p. 163",
+   "kind": "plan",
+   "caption": "Fig. 52 : Plan du vivier du Curnic en Guissény, d'après René Sanquer.",
+   "shows": "Bâtiment rectangulaire de 6 x 5,32 m avec bassin et dallage.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Le Curnic",
+     "commune": "Guissény"
+    }
+   ]
+  },
+  {
+   "id": "gal-2005-p004",
+   "page": "p. 167",
+   "kind": "plan",
+   "caption": "Fig. 53 : Ateliers de sauniers tardo-laténiens de l'île d'Iock en Porspoder, d'après M.-Y. Daire.",
+   "shows": "Enclos de pierres, deux cuvettes circulaires, foyers, éléments de briquetage.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Île d'Iock",
+     "commune": "Porspoder"
+    }
+   ]
+  },
+  {
+   "id": "gal-2005-p005",
+   "page": "p. 176",
+   "kind": "carte",
+   "caption": "Fig. 54 : Répartition des industries de salaisons en Armorique.",
+   "shows": "Carte : points concentrés en baie de Douarnenez, presqu'île de Crozon, Cap Sizun, Pays bigouden/Odet, Lanester et baie de Saint-Brieuc.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    },
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ]
+  },
+  {
+   "id": "gal-2005-p006",
+   "page": "p. 177",
+   "kind": "photo",
+   "caption": "Fig. 55 : Cuve de salaisons de Trezbellec en Telgruc, cliché René Sanquer.",
+   "shows": "Cuve fouillée en coupe dans la falaise, avec mires.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Trezbellec",
+     "commune": "Telgruc-sur-Mer"
+    }
+   ]
+  },
+  {
+   "id": "gal-2005-p007",
+   "page": "p. 178",
+   "kind": "plan",
+   "caption": "Fig. 56 : Plan et coupes de l'établissement de salaisons de Lanévry en Kerlaz.",
+   "shows": "Cuve d'environ 3,20 m de côté (diagonale 4,45 m) au bord de la falaise, couche de cendres, niveau moyen des marées.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Lanévry",
+     "commune": "Kerlaz"
+    }
+   ]
+  },
+  {
+   "id": "gal-2005-p008",
+   "page": "p. 179",
+   "kind": "plan",
+   "caption": "Fig. 57 : Plan général de l'établissement de salaisons de Plomarc'h en Douarnenez, d'après René Sanquer.",
+   "shows": "Vingt-deux cuves numérotées : un bloc de 16 (cuves 1 à 16) et une file de 6 (17 à 22), niche, foyer, sols en béton et gravier.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    }
+   ]
+  },
+  {
+   "id": "gal-2005-p009",
+   "page": "p. 180",
+   "kind": "plan",
+   "caption": "Fig. 58 : Plan de l'établissement de salaisons du Resto en Lanester (Morbihan), d'après P. André.",
+   "shows": "Quatre cuves alignées au fond d'une cour.",
+   "dests": []
+  },
+  {
+   "id": "gal-2005-p010",
+   "page": "p. 183",
+   "kind": "photo",
+   "caption": "Fig. 59 : Base inscrite du Ris en Douarnenez, cliché Musée départemental breton.",
+   "shows": "Bloc de granit avec l'inscription à Neptune Hippius (Caius Varenius Varus).",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    },
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    },
+    {
+     "kind": "fiche",
+     "id": "quimper"
+    }
+   ]
+  },
+  {
+   "id": "gal-2005-p011",
+   "page": "p. 186",
+   "kind": "plan",
+   "caption": "Fig. 60 : Reconstitution d'un four à sel tardo-laténien, d'après P. Gouletquer.",
+   "shows": "Dessin en perspective : piliers d'argile, barres de soutien, augets posés au-dessus du foyer.",
+   "dests": [
+    {
+     "kind": "lieu",
+     "name": "Mesperleuch",
+     "commune": "Plouhinec"
+    }
+   ]
+  }
+ ]
+}
