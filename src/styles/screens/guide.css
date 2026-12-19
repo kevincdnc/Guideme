@@ -144,6 +144,12 @@
 }
 /* liens du fil seulement (pas ceux du menu déroulant, sur fond sombre) */
 .guide-crumbs .crumbs > a,
+@media (min-width: 900px) {
+  /* fil d'Ariane ordinateur : 2 px de plus entre le drapeau et son nom */
+  .guide-crumbs .crumb-terr-btn {
+    gap: var(--sp-8);
+  }
+}
 .guide-crumbs .crumb-terr-btn {
   color: var(--ink-3);
   font-weight: var(--fw-medium);
