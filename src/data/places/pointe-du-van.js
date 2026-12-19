@@ -87,6 +87,7 @@ export default {
         { title: "Un plat de Delft parti dans une salle à manger", text: "En 1680, la fabrique de Saint-They achète un plat pour recevoir les offrandes : une faïence de Delft d'environ 38 centimètres de diamètre, avec un lièvre au centre. En 1903, Hyacinthe Le Carguet note qu'il a « disparu récemment pour aller faire le plus bel ornement d'une bourgeoise salle à manger ».", note: 7, theme: 'patrimoine' },
         { title: "Des ruines romaines changées en route", text: "Au point le plus haut du plateau qui domine la baie des Trépassés, à Trouguer, se dressaient des ruines gallo-romaines qui ont longtemps servi de repère aux marins. À la fin du XVIe siècle, elles avaient encore trois toises de haut, près de six mètres. Le chanoine Jean Moreau, qui les décrit vers 1586, y voit une grande enceinte carrée « en forme d'un grand cloître », bâtie de petits cailloux pris dans le ciment. Les laboureurs trouvaient autour des « auges de pierre », certaines fermées d'une dalle. Vers 1576, le procureur du roi à Quimper, Jacques Mocam, interdit aux habitants de continuer à les démolir. Vers 1860, un agent voyer en fit du macadam pour les routes.", note: 7, theme: 'patrimoine' },
         { title: "Les calvaires de Saint-They", text: "Près de la chapelle, un calvaire de 1630 porte une croix à statues dos à dos, sortie de l'atelier du sculpteur Roland Doré. Un autre, à croix monolithe, date de 1740.", note: 6, theme: 'patrimoine' },
+        { title: "Les maquettes des marins", text: "Autrefois, quand un marin partait en mer, sa famille apportait à Saint-They la maquette de son bateau, pour le mettre sous la protection du saint. S'il ne revenait pas, la maquette restait dans la chapelle. L'ex-voto que l'on voit aujourd'hui sur l'autel, un trois-mâts barque en bois peint du début du XXe siècle, a été si souvent restauré qu'il a fini par ressembler au Pourquoi-Pas ?, le navire du commandant Charcot naufragé en 1936.", note: 7, theme: 'croyances' },
       ],
     },
   ],
@@ -232,6 +233,7 @@ export default {
     },
   ],
   sources: [
+    { label: "Le Patrimoine des communes du Finistère, Flohic Éditions, 1998, canton de Pont-Croix, p. 1144 (ex-voto de la chapelle Saint-They)" },
     { label: "Chevalier de Fréminville, Antiquités de la Bretagne. Finistère, seconde partie (Cornouaille), Brest, 1835, p. 91-93 (citant le chanoine Jean Moreau)", url: "https://archive.org/details/bub_gb_8k4bAAAAYAAJ" },
     { label: "Jean Kerloc'h, avec Cécile Trémédet, Les derniers marins-paysans du cap Sizun, Keltia Graphic, coll. « La Plume à l'oreille », 2003, p. 11, 22-24, 73" },
     { label: "Ministère de la Culture, POP : chapelle de Saint-They (PA00089868)", url: 'https://pop.culture.gouv.fr/notice/merimee/PA00089868' },

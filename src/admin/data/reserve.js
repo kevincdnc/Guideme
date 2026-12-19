@@ -24213,4 +24213,94 @@ export default [
         }
       ]
     },
+  {
+    "id": "flohic-pont-croix-des-elephants-au-lavoir",
+    "place": "pont-croix",
+    "type": "anecdote",
+    "title": "Des éléphants au lavoir",
+    "item": {
+      "title": "Des éléphants au lavoir",
+      "text": "Entre les deux guerres, le grand lavoir de la Croix servait d'abreuvoir aux éléphants d'un cirque de passage.",
+      "note": 6,
+      "theme": "insolite"
+    },
+    "sources": [
+      {
+        "label": "Le Patrimoine des communes du Finistère, Flohic Éditions, 1998, canton de Pont-Croix, notice Pont-Croix (lavoir de la Croix)"
+      }
+    ],
+    "origin": "Livre « Le Patrimoine des communes du Finistère » (Flohic, 1998), canton de Pont-Croix, décembre 2026 : pas assez fort pour entrer dans une fiche déjà équilibrée"
+  },
+  {
+    "id": "flohic-pont-croix-la-pierre-aux-migraines",
+    "place": "pont-croix",
+    "type": "anecdote",
+    "title": "La pierre aux migraines",
+    "item": {
+      "title": "La pierre aux migraines",
+      "text": "À Kergroas, une petite stèle de l'âge du fer, dite de Saint-Hilarion, porte une cupule à son sommet. Selon la tradition, les migraineux s'allongeaient et y posaient le haut du crâne pour que le mal de tête cesse. La fontaine voisine, dédiée à saint Oguil, a été rebaptisée Saint-Hilarion à la fin du XIXe siècle.",
+      "note": 7,
+      "theme": "croyances"
+    },
+    "sources": [
+      {
+        "label": "Le Patrimoine des communes du Finistère, Flohic Éditions, 1998, canton de Pont-Croix, p. 1174"
+      }
+    ],
+    "origin": "Livre « Le Patrimoine des communes du Finistère » (Flohic, 1998), canton de Pont-Croix, décembre 2026 : pas assez fort pour entrer dans une fiche déjà équilibrée"
+  },
+  {
+    "id": "flohic-pont-croix-une-mosa-que-romaine-quimper",
+    "place": "pont-croix",
+    "type": "anecdote",
+    "title": "Une mosaïque romaine à Quimper",
+    "item": {
+      "title": "Une mosaïque romaine à Quimper",
+      "text": "La villa gallo-romaine de Kervénennec, à la limite de Pont-Croix et d'Esquibien, est découverte en 1971 et fouillée jusqu'en 1977. Habitée du Ier au début du Ve siècle, elle avait ses thermes : le pavement en mosaïque de leur salle tiède (3,5 × 3,3 m) est aujourd'hui exposé au Musée départemental breton, à Quimper.",
+      "note": 6,
+      "theme": "patrimoine"
+    },
+    "sources": [
+      {
+        "label": "Le Patrimoine des communes du Finistère, Flohic Éditions, 1998, canton de Pont-Croix, p. 1174"
+      }
+    ],
+    "origin": "Livre « Le Patrimoine des communes du Finistère » (Flohic, 1998), canton de Pont-Croix, décembre 2026 : pas assez fort pour entrer dans une fiche déjà équilibrée"
+  },
+  {
+    "id": "flohic-pont-croix-du-mobilier-teint-au-sang-de-b-uf",
+    "place": "pont-croix",
+    "type": "anecdote",
+    "title": "Du mobilier teint au sang de bœuf",
+    "item": {
+      "title": "Du mobilier teint au sang de bœuf",
+      "text": "Selon le Flohic, à la mort de Louis XVI, tout le mobilier de l'église de Roscudon aurait été teint au sang de bœuf et serait devenu noir ; la chaire n'aurait retrouvé ses couleurs qu'avec sa restauration, dans les années 1980.",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [
+      {
+        "label": "Le Patrimoine des communes du Finistère, Flohic Éditions, 1998, canton de Pont-Croix, notice Pont-Croix (église Notre-Dame de Roscudon)"
+      }
+    ],
+    "origin": "Livre « Le Patrimoine des communes du Finistère » (Flohic, 1998), canton de Pont-Croix, décembre 2026 : pas assez fort pour entrer dans une fiche déjà équilibrée"
+  },
+  {
+    "id": "flohic-audierne-un-tableau-commande-par-l-etat",
+    "place": "audierne",
+    "type": "anecdote",
+    "title": "Un tableau commandé par l'État",
+    "item": {
+      "title": "Un tableau commandé par l'État",
+      "text": "Dans l'église Saint-Raymond, « Le Martyre des sept Macchabées » est l'œuvre de Gustave Lassale-Bordes, collaborateur d'Eugène Delacroix. L'État le commande le 8 août 1847 ; la toile est achevée en 1849.",
+      "note": 5,
+      "theme": "patrimoine"
+    },
+    "sources": [
+      {
+        "label": "Le Patrimoine des communes du Finistère, Flohic Éditions, 1998, canton de Pont-Croix, notice Audierne (église Saint-Raymond)"
+      }
+    ],
+    "origin": "Livre « Le Patrimoine des communes du Finistère » (Flohic, 1998), canton de Pont-Croix, décembre 2026 : pas assez fort pour entrer dans une fiche déjà équilibrée"
+  },
 ];
