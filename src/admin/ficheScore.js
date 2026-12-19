@@ -3,7 +3,7 @@
 //  · Avancement du travail (3,5) : fiche enrichie 1,25 · équilibrée 1,25 · photos validées 1
 //    (statuts dans data/ficheStatus.js ; « photos validées » est coché dans le Studio).
 //  · Qualité du contenu (6,5) : anecdotes 2,5 (nombre de bonnes, note moyenne des meilleures, conformité aux règles) ·
-//    récit 1,25 · accroche 0,5 · légendes 0,5 · photos 0,75 · image ancienne 0,25 · infos pratiques 0,25 · sources 0,5.
+//    récit 1,25 (650 mots au moins) · accroche 0,5 (2 à 3 phrases) · légendes 0,5 (une suffit ; aucune n'est pas pénalisé) · photos 0,75 · image ancienne 0,25 · infos pratiques 0,25 · sources 0,5.
 // Code couleur : 8,5 et plus vert, de 7 à 8,5 orange, sous 7 rouge.
 
 import { GRANDS_PAYS } from '../data/meta.js';
@@ -37,7 +37,6 @@ export function ficheScore(p) {
   const src = p.sources || [];
   const srcOther = src.some((s) => !/wikip/i.test(s.label || ''));
   const teaser = p.teaser || '';
-  const tutoie = /(^|[^\p{L}])(tu|t'|t’|ton|ta|tes|toi)(?=[^\p{L}]|$)/iu.test(teaser);
   const parts = [
     ['Fiche enrichie', st.enriched ? 1.25 : 0, 1.25, st.enriched ? 'livres et recherche de la zone passés' : 'enrichissement de la zone pas encore fait'],
     ['Fiche équilibrée', st.balanced ? 1.25 : 0, 1.25, st.balanced ? 'anecdotes, légendes et récit équilibrés' : 'équilibrage pas encore fait'],
@@ -45,9 +44,9 @@ export function ficheScore(p) {
     ['Bonnes anecdotes', clamp(good / 6), 1, `${good} notées 6 ou plus (6 suffisent)`],
     ['Force des anecdotes', clamp((avg - 6) / 3), 1, best.length ? `note moyenne des ${best.length} meilleures : ${avg.toFixed(1).replace('.', ',')} (viser 9)` : 'aucune anecdote'],
     ['Anecdotes conformes', an.length && good === an.length && an.length <= 15 ? 0.5 : 0, 0.5, `${an.length - good} sous 6, ${an.length} au total (15 au plus)`],
-    ['Récit', recit >= 600 ? 1.25 : recit >= 400 ? 0.75 : recit >= 200 ? 0.25 : 0, 1.25, `${recit} mots (viser 600 à 900)`],
-    ['Accroche', (teaser ? 0.2 : 0) + (tutoie ? 0.15 : 0) + (sentences(teaser) >= 2 && sentences(teaser) <= 4 ? 0.15 : 0), 0.5, teaser ? `${tutoie ? 'tutoie' : 'ne tutoie pas'}, ${sentences(teaser)} phrase(s) (2 à 3)` : 'pas d\'accroche'],
-    ['Légendes', legends.length > 5 ? 0.25 : legends.every((l) => l.truth || l.shared) ? 0.5 : 0.25, 0.5, legends.length ? `${legends.length} (5 au plus), ${legends.filter((l) => !l.truth && !l.shared).length} sans « ce qu'on en sait »` : 'pas de légende (pas obligatoire)'],
+    ['Récit', recit >= 650 ? 1.25 : recit >= 450 ? 0.75 : recit >= 200 ? 0.25 : 0, 1.25, `${recit} mots (650 au moins ; plus long, c'est bien aussi grâce à « Lire plus »)`],
+    ['Accroche', (teaser ? 0.25 : 0) + (sentences(teaser) >= 2 && sentences(teaser) <= 4 ? 0.25 : 0), 0.5, teaser ? `${sentences(teaser)} phrase(s) (viser 2 à 3)` : 'pas d\'accroche'],
+    ['Légendes', !legends.length || legends.some((l) => l.truth || l.shared) ? 0.5 : 0.25, 0.5, legends.length ? `${legends.length} (une suffit), ${legends.filter((l) => !l.truth && !l.shared).length} sans « ce qu'on en sait »` : 'pas de légende (pas pénalisé)'],
     ['Photos', photos >= 6 ? 0.75 : photos >= 3 ? 0.4 : 0, 0.75, `${photos} (viser 6)`],
     ['Image ancienne', (p.archives || []).length ? 0.25 : 0, 0.25, `${(p.archives || []).length} archive(s)`],
     ['Infos pratiques', (p.practical || []).length ? 0.25 : 0, 0.25, `${(p.practical || []).length} rubrique(s)`],
