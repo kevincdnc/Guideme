@@ -144,6 +144,8 @@ export default {
         { title: "Belle-Île, terre des moines", text: "L'abbaye Sainte-Croix possédait Belle-Île-en-Mer. Selon Ogée, le duc Conan III la lui aurait donnée en 1146, à condition que l'abbé fasse porter une charge de pain à l'armée ducale et y célèbre l'office. En 1869, Mrs Palliser rappelle que l'abbé la vendit sous Charles IX au maréchal de Gondi, avant qu'elle ne passe à Nicolas Fouquet.", note: 7, theme: 'patrimoine' },
         { title: "La fête des 100 000", text: "À l'orée de la forêt de Carnoët se tenait chaque année, à la Pentecôte, le pardon des oiseaux, ou pardon de Toulfoën, une fête sans chapelle. En 1843 déjà, le Dictionnaire d'Ogée revu par Marteville y décrit de riches équipages, des toilettes parisiennes mêlées aux costumes paysans, et des danses où la musique de Rossini répond aux vieux airs bretons. On y apportait alors quantité d'oiseaux de toute espèce, d'où son nom. Après la Seconde Guerre mondiale, avec sa fête foraine et ses danses, il devient la fête populaire la plus fréquentée de Bretagne : jusqu'à 100 000 personnes. Le dernier a lieu en 1991.", note: 7, theme: 'vie-autrefois' },
         { title: "Bec de rouget, bec salé", text: "« Bek meill-ruz, bek sall ! 'Re Gemperle n'zebront tra all », « Bec de rouget, bec salé ! Le seul régal à Quimperlé. » Ce dicton moqueur est publié en 1878 par Léopold-François Sauvé dans ses Proverbes et dictons de la Basse-Bretagne. Dans une chanson de danse qu'il a notée en 1868, chaque recteur de Cornouaille reçoit un métier pour rire : celui de Quimperlé est kivijer, « tanneur ».", note: 7, theme: 'langue' },
+        { title: "Le sonneur de la rue Dom-Morice", text: "Au n° 9 de la rue Dom-Morice, une maison de guingois à encorbellements et colombages cache un détail : un joueur de cornemuse est sculpté sur l'un des poteaux qui portent le pignon. Au rez-de-chaussée, on voit encore la minuscule « vitrine » de l'ancienne boutique.", note: 7, theme: 'patrimoine' },
+        { title: "Glenmor, des tomates à la dernière ancre", text: "Le chanteur Glenmor, « Milig », qui a ouvert la voie à Alan Stivell, Gilles Servat et Dan ar Braz, a choisi Quimperlé pour finir sa vie. Quarante ans plus tôt, raconte Gildas Le Bozec, il y avait reçu une volée de tomates d'anciens combattants venus siffler sa chanson Les Nations. Une promenade à son nom remonte l'Ellé vers le Gorrequer et la Mothe.", note: 7, theme: 'personnages' },
       ],
     },
   ],
@@ -325,6 +327,7 @@ export default {
     { icon: 'warn', title: 'Crues', text: "Les quais de la ville basse peuvent être inondés lors des fortes crues d'hiver : respecte les consignes et les barrières." },
   ],
   sources: [
+    { label: "Gildas Le Bozec (texte) et Michel Thersiquel (photos), Le pays de Pont-Aven, de Concarneau à Quimperlé, Rennes, Éditions Ouest-France, 2005 (p. 112, p. 87-88)" },
     { label: "Phil-Ouest : flamme d'oblitération de Quimperlé, « Toulfoën, pardon des oiseaux, à la Pentecôte et à la mi-juillet »", url: "https://www.phil-ouest.com/Flamme.php?id=64" },
     { label: "Infobretagne : Tombeau du duc de Bretagne Jean de Montfort", url: "http://www.infobretagne.com/bretagne-duc-montfort.htm" },
     { label: 'POP (Mérimée) : église Sainte-Croix (PA00090381)', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00090381' },

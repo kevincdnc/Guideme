@@ -143,6 +143,9 @@ export default {
         { title: "Des marins au fond de la mine", text: "En 1908, environ cinq cents pêcheurs de Concarneau, de Trégunc et de Fouesnant sont embauchés dans les mines de charbon du Nord, à Courrières et à Nœux. D'après Charles Le Goffic, il en reste moins de cinquante trois mois plus tard. Beaucoup sont rentrés chez eux à pied, par petites étapes.", note: 8, theme: 'vie-autrefois' },
         { title: "Têtes de sardine", text: "En 1878, Léopold-François Sauvé publie un dicton breton qui moque trois voisins : « Penn-sardinenn ar C'honkiz », « têtes de sardine, ceux de Concarneau », puis « têtes de saumon » pour Châteaulin et « têtes de merlu » pour Combrit. Le surnom de Penn Sardin, aujourd'hui celui des gens de Douarnenez, visait donc alors les Concarnois. Une chanson de danse notée par Sauvé en 1868 donne aussi au recteur de Concarneau le métier de bager, « constructeur de barques ».", note: 8, theme: 'langue' },
         { title: "Juillet 1909 : « Aux usines ! »", text: "Le 12 juillet 1909, la colère contre les machines à sertir les boîtes embrase Concarneau. Pêcheurs et ouvriers saccagent six conserveries de la ville, jusqu'à l'arrivée de la troupe. Le 30 juillet, les soudeurs acceptent les machines, contre la promesse de garder leur emploi.", note: 8, theme: 'vie-autrefois' },
+        { title: "Des murs imbibés de saumure", text: "Dans la Ville Close, regarde le bas des vieilles maisons : certains soubassements sont encore imbibés de saumure et percés de « souillards ». C'est dans ces trous qu'on fichait les madriers qui servaient à presser les sardines.", note: 8, theme: 'vie-autrefois' },
+        { title: "Le temps passe comme l'ombre", text: "Le beffroi, posé en échauguette au-dessus de l'entrée de la Ville Close, donne l'heure à la ville depuis 1906. Son cadran solaire porte une devise latine, « Tempus fugit velut umbra » : « le temps passe comme l'ombre ».", note: 7, theme: 'patrimoine' },
+        { title: "La fontaine des vents", text: "Au fond de l'estuaire du Moros, cachée dans le bois de Kernoter, une fontaine est dédiée à saint Budoc, né, dit-on, en pleine mer, d'où son pouvoir sur les flots. Selon Gildas Le Bozec, les navires en relâche y faisaient leur provision d'eau, et les marins y demandaient des vents favorables.", note: 7, theme: 'croyances' },
       ],
     },
   ],
@@ -228,6 +231,7 @@ export default {
     { icon: 'book', title: 'Musée de la Pêche', text: "Installé depuis 1961 dans l'ancien arsenal de la rue Vauban, au cœur de la Ville Close. Fermé pour rénovation, il doit rouvrir en 2027." },
   ],
   sources: [
+    { label: "Gildas Le Bozec (texte) et Michel Thersiquel (photos), Le pays de Pont-Aven, de Concarneau à Quimperlé, Rennes, Éditions Ouest-France, 2005 (p. 97, p. 93, p. 51)" },
     { label: "Les Amis du patrimoine de Trégunc : exposition « La tempête de 1954 »", url: "https://patrimoinetregunc.fr/exposition-la-tempete-de-1954-2/" },
     { label: "Ouest-France, « On ne se remet jamais d'un tel drame » : une expo en hommage aux naufrages de 1954 (2024)", url: "https://www.ouest-france.fr/meteo/tempete/on-ne-se-remet-jamais-dun-tel-drame-dans-le-finistere-une-expo-en-hommage-aux-naufrages-de-1954-315f1dec-a1e1-11ef-b6a1-2ff37ea87989" },
     { label: "Ouest-France, « J'avais 3 ans : à Concarneau, orphelins et survivants du naufrage de 1954 témoignent » (2024)", url: "https://www.ouest-france.fr/bretagne/concarneau-29900/javais-3-ans-a-concarneau-orphelins-et-survivants-du-naufrage-de-1954-temoignent-3ac6f2fe-af3f-11ef-8992-707451e15361" },

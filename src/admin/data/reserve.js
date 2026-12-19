@@ -25011,4 +25011,234 @@ export default [
     ],
     "origin": "Recherche web légendes et croyances Aven, décembre 2026"
   },
+  {
+    "id": "lbz-tregunc-pierre-cocu",
+    "place": "pont-aven",
+    "type": "anecdote",
+    "title": "La pierre du cocu",
+    "item": {
+      "title": "La pierre du cocu",
+      "text": "À Trégunc, la pierre branlante de Men Dogan est surnommée la pierre « du cocu » : elle permettait, dit-on, de vérifier la fidélité des épouses. « Dans un pays de marins, sait-on jamais ? », s'amuse Gildas Le Bozec. Henry Blackburn l'appelait déjà en 1880 « la pierre aux maris trompés ». (Trégunc n'a pas de fiche : piste pour une fiche voisine.)",
+      "note": 7,
+      "theme": "croyances"
+    },
+    "sources": [
+      {
+        "label": "Gildas Le Bozec et Michel Thersiquel, Le pays de Pont-Aven, Ouest-France, 2005, p. 35"
+      }
+    ],
+    "origin": "Livre « Le pays de Pont-Aven » (Gildas Le Bozec et Michel Thersiquel, Ouest-France, 2005), décembre 2026",
+    "info": "lbz-2005-i0032"
+  },
+  {
+    "id": "lbz-pont-aven-plaque-gloanec",
+    "place": "pont-aven",
+    "type": "anecdote",
+    "title": "La plaque de la pension Gloanec",
+    "item": {
+      "title": "La plaque de la pension Gloanec",
+      "text": "Sur la façade de l'ancienne pension Gloanec, une plaque surmontée d'un médaillon de bronze au profil de Gauguin rappelle qu'ici « fut fondée en 1886 l'École de Pont-Aven », et donne les noms des peintres, de Gauguin, Bernard et Sérusier jusqu'à Maurice Denis et Bonnard.",
+      "note": 6,
+      "theme": "patrimoine"
+    },
+    "sources": [
+      {
+        "label": "Gildas Le Bozec et Michel Thersiquel, Le pays de Pont-Aven, Ouest-France, 2005, p. 79"
+      }
+    ],
+    "origin": "Livre « Le pays de Pont-Aven » (Gildas Le Bozec et Michel Thersiquel, Ouest-France, 2005), décembre 2026",
+    "info": "lbz-2005-i0114"
+  },
+  {
+    "id": "lbz-pont-aven-grall-trehubert",
+    "place": "pont-aven",
+    "type": "anecdote",
+    "title": "Le balcon sur la mer de Xavier Grall",
+    "item": {
+      "title": "Le balcon sur la mer de Xavier Grall",
+      "text": "Avant Bossulan, Xavier Grall achète en 1967 une petite chaumière à Tréhubert, près de Trévignon, qu'il appelle « mon balcon sur la mer ». Trop petite pour sa femme et leurs cinq filles, elle laisse la place à la ferme de Bossulan, à Nizon.",
+      "note": 6,
+      "theme": "personnages"
+    },
+    "sources": [
+      {
+        "label": "Gildas Le Bozec et Michel Thersiquel, Le pays de Pont-Aven, Ouest-France, 2005, p. 87"
+      }
+    ],
+    "origin": "Livre « Le pays de Pont-Aven » (Gildas Le Bozec et Michel Thersiquel, Ouest-France, 2005), décembre 2026",
+    "info": "lbz-2005-i0129"
+  },
+  {
+    "id": "lbz-quimperle-carnoet-1987",
+    "place": "quimperle",
+    "type": "anecdote",
+    "title": "L'ouragan de 1987 à Carnoët",
+    "item": {
+      "title": "L'ouragan de 1987 à Carnoët",
+      "text": "Selon Gildas Le Bozec, l'ouragan d'octobre 1987 a abattu 120 hectares de la forêt de Carnoët, surtout de grands hêtres, en un « mikado » impénétrable que l'Office national des forêts a dû replanter. Chiffre à recouper avec l'ONF.",
+      "note": 6,
+      "theme": "insolite"
+    },
+    "sources": [
+      {
+        "label": "Gildas Le Bozec et Michel Thersiquel, Le pays de Pont-Aven, Ouest-France, 2005, p. 52"
+      }
+    ],
+    "origin": "Livre « Le pays de Pont-Aven » (Gildas Le Bozec et Michel Thersiquel, Ouest-France, 2005), décembre 2026",
+    "info": "lbz-2005-i0069"
+  },
+  {
+    "id": "lbz-conomor-variante",
+    "place": "quimperle",
+    "type": "note",
+    "title": "Vérifié : deux fins pour Conomor",
+    "text": "La fiche (légende de Conomor) fait mourir Conomor d'épouvante quand saint Gildas remet la tête de Trémeur en place. Le Bozec (2005) donne une autre version : Trémeur, sa tête dans les mains, lance une poignée de terre et le donjon de Carnoët s'écroule sur Conomor (proche de la version de Cambry citée dans la fiche). Deux traditions, rien de corrigé ; la variante peut enrichir le champ truth à l'équilibrage.",
+    "info": "lbz-2005-i0072",
+    "origin": "Livre « Le pays de Pont-Aven » (Gildas Le Bozec et Michel Thersiquel, Ouest-France, 2005), décembre 2026",
+    "sources": [
+      {
+        "label": "Gildas Le Bozec et Michel Thersiquel, Le pays de Pont-Aven, Ouest-France, 2005, p. 54"
+      }
+    ]
+  },
+  {
+    "id": "lbz-pont-du-diable-variante",
+    "place": "quimperle",
+    "type": "note",
+    "title": "Vérifié : le Pont du Diable, deux versions",
+    "text": "La fiche place le pont sur l'Ellé (Pont-an-Diaoul, Le Men 1870) et c'est un chat qui traverse. Le Bozec (2005) situe le combat en forêt de Carnoët, fait passer un écureuil et y rattache les rochers de la Table, de la Chaire et de l'Écuelle, « mobilier » du diable, et les Roches du Diable. Deux traditions locales ; rien de corrigé.",
+    "info": "lbz-2005-i0073",
+    "origin": "Livre « Le pays de Pont-Aven » (Gildas Le Bozec et Michel Thersiquel, Ouest-France, 2005), décembre 2026",
+    "sources": [
+      {
+        "label": "Gildas Le Bozec et Michel Thersiquel, Le pays de Pont-Aven, Ouest-France, 2005, p. 55"
+      }
+    ]
+  },
+  {
+    "id": "lbz-rustephan-chateau-fort",
+    "place": "pont-aven",
+    "type": "note",
+    "title": "À vérifier : Rustéphan, château fort ou manoir ?",
+    "text": "Le Bozec (2005) parle des « vestiges du seul château fort de la région » ; la fiche suit Fréminville (« simple et très ordinaire manoir du quinzième siècle »). Formule d'auteur non sourcée : rien de corrigé.",
+    "info": "lbz-2005-i0075",
+    "origin": "Livre « Le pays de Pont-Aven » (Gildas Le Bozec et Michel Thersiquel, Ouest-France, 2005), décembre 2026",
+    "sources": [
+      {
+        "label": "Gildas Le Bozec et Michel Thersiquel, Le pays de Pont-Aven, Ouest-France, 2005, p. 57"
+      }
+    ]
+  },
+  {
+    "id": "lbz-galette-palets",
+    "place": "pont-aven",
+    "type": "note",
+    "title": "À vérifier : qui a inventé les palets de Pont-Aven ?",
+    "text": "La fiche attribue les palets à un « autre boulanger », second mari de la veuve d'Isidore Penven. Le Bozec (2005) attribue à Isidore lui-même l'idée de réduire le gâteau à la taille d'un palet (« galette portion »). L'enseigne Traou Mad (photo p. 67) porte « Fabricant depuis 1920 ». Question pour les biscuiteries.",
+    "info": "lbz-2005-i0092",
+    "origin": "Livre « Le pays de Pont-Aven » (Gildas Le Bozec et Michel Thersiquel, Ouest-France, 2005), décembre 2026",
+    "sources": [
+      {
+        "label": "Gildas Le Bozec et Michel Thersiquel, Le pays de Pont-Aven, Ouest-France, 2005, p. 66-67"
+      }
+    ]
+  },
+  {
+    "id": "lbz-talisman-paroles",
+    "place": "pont-aven",
+    "type": "note",
+    "title": "Vérifié : les mots de Gauguin à Sérusier, deux versions",
+    "text": "La fiche cite « le vert le plus vert » et « l'ombre la plus bleue possible ». Le Bozec (2005) cite la version rapportée par Maurice Denis : « mettez du jaune… de l'outremer… du vermillon ». Les deux circulent ; rien de corrigé.",
+    "info": "lbz-2005-i0109",
+    "origin": "Livre « Le pays de Pont-Aven » (Gildas Le Bozec et Michel Thersiquel, Ouest-France, 2005), décembre 2026",
+    "sources": [
+      {
+        "label": "Gildas Le Bozec et Michel Thersiquel, Le pays de Pont-Aven, Ouest-France, 2005, p. 77"
+      }
+    ]
+  },
+  {
+    "id": "lbz-grall-bossulan-date",
+    "place": "pont-aven",
+    "type": "note",
+    "title": "À vérifier : Xavier Grall à Bossulan, 1973 ou 1974 ?",
+    "text": "La fiche dit 1973, Le Bozec (2005) 1974.",
+    "info": "lbz-2005-i0129",
+    "origin": "Livre « Le pays de Pont-Aven » (Gildas Le Bozec et Michel Thersiquel, Ouest-France, 2005), décembre 2026",
+    "sources": [
+      {
+        "label": "Gildas Le Bozec et Michel Thersiquel, Le pays de Pont-Aven, Ouest-France, 2005, p. 87"
+      }
+    ]
+  },
+  {
+    "id": "lbz-furic-glenan",
+    "place": "concarneau",
+    "type": "note",
+    "title": "À vérifier : Jean-Marie Furic, matelot ou mousse, la baie de La Forêt ou les Glénan ?",
+    "text": "La fiche : un matelot, Jean-Marie Furic, guide le Vétéran de Jérôme Bonaparte entre les rochers jusqu'à la baie de La Forêt. Le Bozec (2005) : le mousse Furic louvoie au milieu des écueils des Glénan, où l'escadre anglaise n'ose pas le suivre ; les matelots du Vétéran « font souche » à Concarneau.",
+    "info": "lbz-2005-i0145",
+    "origin": "Livre « Le pays de Pont-Aven » (Gildas Le Bozec et Michel Thersiquel, Ouest-France, 2005), décembre 2026",
+    "sources": [
+      {
+        "label": "Gildas Le Bozec et Michel Thersiquel, Le pays de Pont-Aven, Ouest-France, 2005, p. 96"
+      }
+    ]
+  },
+  {
+    "id": "lbz-ville-close-dimensions",
+    "place": "concarneau",
+    "type": "note",
+    "title": "À vérifier : dimensions et épaisseur des remparts",
+    "text": "La fiche : 380 m sur 220 m, remparts de 2,5 à 3 m. Le Bozec (2005) : 400 m sur « une petite centaine » de large, murailles qui s'épaississent « jusqu'à 12 mètres ». Largeur moyenne contre largeur maximale ? 12 m sans doute à des bastions ou terre-pleins. Rien de corrigé.",
+    "info": "lbz-2005-i0140",
+    "origin": "Livre « Le pays de Pont-Aven » (Gildas Le Bozec et Michel Thersiquel, Ouest-France, 2005), décembre 2026",
+    "sources": [
+      {
+        "label": "Gildas Le Bozec et Michel Thersiquel, Le pays de Pont-Aven, Ouest-France, 2005, p. 94-95"
+      }
+    ]
+  },
+  {
+    "id": "lbz-musee-peche-portal",
+    "place": "concarneau",
+    "type": "note",
+    "title": "À vérifier : le musée de la Pêche, arsenal de 1846 ou chapelle du Portal ?",
+    "text": "La fiche place le musée dans l'ancien arsenal de 1846. Le Bozec (2005) dit que l'ancienne chapelle du Portal (confrérie du Rosaire, dépôt de canons, caserne, école de pêche) est devenue le musée. Peut-être deux bâtiments du même musée : à vérifier auprès du musée.",
+    "info": "lbz-2005-i0135",
+    "origin": "Livre « Le pays de Pont-Aven » (Gildas Le Bozec et Michel Thersiquel, Ouest-France, 2005), décembre 2026",
+    "sources": [
+      {
+        "label": "Gildas Le Bozec et Michel Thersiquel, Le pays de Pont-Aven, Ouest-France, 2005, p. 92"
+      }
+    ]
+  },
+  {
+    "id": "lbz-matilin-aveugle",
+    "place": "quimperle",
+    "type": "note",
+    "title": "À vérifier : Matilin an Dall, aveugle de naissance ou après la variole ?",
+    "text": "La fiche : devenu aveugle après la variole. Le Bozec (2005) : aveugle de naissance.",
+    "info": "lbz-2005-i0174",
+    "origin": "Livre « Le pays de Pont-Aven » (Gildas Le Bozec et Michel Thersiquel, Ouest-France, 2005), décembre 2026",
+    "sources": [
+      {
+        "label": "Gildas Le Bozec et Michel Thersiquel, Le pays de Pont-Aven, Ouest-France, 2005, p. 114"
+      }
+    ]
+  },
+  {
+    "id": "lbz-doigt-de-dieu",
+    "place": "pont-aven",
+    "type": "note",
+    "title": "À vérifier : où est le Doigt de Dieu ?",
+    "text": "Le Bozec (2005) place le Doigt de Dieu près de Rospico (Névez), non loin de la Roche-Madame ; Biet (2020) et une carte postale ancienne en font le menhir du Hénan. Le Doigt de Dieu n'est pas sur la fiche.",
+    "info": "lbz-2005-i0035",
+    "origin": "Livre « Le pays de Pont-Aven » (Gildas Le Bozec et Michel Thersiquel, Ouest-France, 2005), décembre 2026",
+    "sources": [
+      {
+        "label": "Gildas Le Bozec et Michel Thersiquel, Le pays de Pont-Aven, Ouest-France, 2005, p. 35"
+      }
+    ]
+  },
 ];

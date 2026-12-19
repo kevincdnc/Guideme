@@ -1,0 +1,3331 @@
+{
+ "infos": [
+  {
+   "id": "lbz-2005-i0001",
+   "page": "p. ~ 2e de couverture (rabat)",
+   "dests": [],
+   "text": "Le photographe Michel Thersiquel, reporter-photographe dans le Finistère, a réalisé des reportages de fond sur la vie traditionnelle et les costumes du pays bigouden, le monde de la pêche, la vie rurale et la vie dans les îles.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Rabat de jaquette (texte imprimé à l'envers). Sert à présenter la source."
+  },
+  {
+   "id": "lbz-2005-i0002",
+   "page": "p. 11",
+   "dests": [],
+   "text": "Le livre s'ouvre sur un chapitre « Les avens » : le mot désigne ici les petits estuaires (rias) qui entaillent la côte entre Concarneau et Quimperlé.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Contexte : le titre de chapitre fait du mot « aven » un nom commun (voir p. 21)."
+  },
+  {
+   "id": "lbz-2005-i0003",
+   "page": "p. 13",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "archipel-glenan"
+    }
+   ],
+   "text": "Depuis la pointe de Trévignon (Trégunc), les Glénan se voient au large vers tribord, et l'île de Groix, presque invisible, vers bâbord, face à la Laïta. L'auteur appelle les Glénan « l'archipel de sel, de maërl et de vent ».",
+   "interet": "faible",
+   "statut": "deja",
+   "note": "Vue des Glénan depuis Trévignon déjà relevée (Joanne 1881, Cambry : distance Trévignon-Glénan). Texte surtout poétique."
+  },
+  {
+   "id": "lbz-2005-i0004",
+   "page": "p. 15",
+   "dests": [],
+   "text": "Entre Concarneau et Le Pouldu (Clohars-Carnoët), il y a moins de 30 km à vol d'oiseau, mais plus de 100 km par le sentier côtier, tant la côte est découpée par les avens.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Chiffre parlant pour illustrer la découpe de la côte (rias). Pourrait servir sur pont-aven ou concarneau en contexte, mais ce n'est pas propre à un lieu."
+  },
+  {
+   "id": "lbz-2005-i0005",
+   "page": "p. 14",
+   "dests": [],
+   "text": "Le vinojenn, en breton, est le chemin de traverse, le petit sentier tracé à travers la lande par ceux qui allaient chaque jour ramasser le varech sur les grèves ; ces sentes ne figurent sur aucune carte d'état-major.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Mot breton expliqué (orthographe du livre : vinojenn, vinojen = sentier). Pas de lieu précis (« campagne de l'Aven »)."
+  },
+  {
+   "id": "lbz-2005-i0006",
+   "page": "p. 16",
+   "dests": [],
+   "text": "Légende de photo : l'hortensia, très présent dans le pays des Avens, prend ses teintes dans le sol : « l'ardoise le fait passer du rose au bleu ».",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Croyance populaire : en réalité c'est l'acidité du sol (aluminium disponible) qui bleuit l'hortensia. À ne pas reprendre comme un fait."
+  },
+  {
+   "id": "lbz-2005-i0007",
+   "page": "p. 17",
+   "dests": [],
+   "text": "Cueillette du littoral dans le pays des Avens : oseille sauvage pour les coques, berniques battues revenues à l'ail (elles ont, dit l'auteur, le goût presque disparu de l'ormeau), criste marine, bette sauvage, laitue de mer… cuisinées avec couteaux, moules, palourdes ou bigorneaux.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Contexte gourmand, sans lieu précis."
+  },
+  {
+   "id": "lbz-2005-i0008",
+   "page": "p. 18",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Névez : photo « Beg ar Vechen » montrant le feu qui se dresse à l'entrée de l'Aven, au-dessus de Port-Manec'h.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Beg ar Vechen (Névez) n'apparaît ni dans la fiche ni dans la réserve. Voir aussi p. 29."
+  },
+  {
+   "id": "lbz-2005-i0009",
+   "page": "p. 19",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Sur le sentier côtier (pays des Avens, vers Trégunc et Névez), les douaniers poursuivaient de nuit contrebandiers et naufrageurs ; chaque jour, le douanier devait parcourir trois fois sa portion de sentier (sa « penthière »).",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Le sentier côtier actuel est l'ancien sentier des douaniers. Le chiffre « trois fois par jour » vient du seul livre, sans source : à recouper avant usage."
+  },
+  {
+   "id": "lbz-2005-i0010",
+   "page": "p. 19",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Près des étangs de Trévignon (Trégunc), les genêts prennent sur la lande des formes basses en coussins : selon l'auteur, ce n'est pas le vent qui les sculpte mais une modification génétique (genêts prostrés, mieux adaptés aux rafales salées).",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Fait de botanique (genêt à balais prostré du littoral). Contexte."
+  },
+  {
+   "id": "lbz-2005-i0011",
+   "page": "p. 20",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Quelques centaines de mètres en amont de l'embouchure de l'Aven, les huîtres « au gentil goût de noisette » sont mises à engraisser.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Ostréiculture de l'Aven et du Bélon (huître plate dite « belon »). Contexte, pas de chiffre."
+  },
+  {
+   "id": "lbz-2005-i0012",
+   "page": "p. 21",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Les avens, du fond de la baie de La Forêt-Fouesnant à l'embouchure de la Laïta, sont des entrées de mer qui remontent dans les terres. Le livre en donne la liste : Saint-Laurent, Saint-Jean, Kersaux, Minaouët, Rospico, l'Aven, le Bélon, Brigneau, Merrien, Port-Bali, Portec et Doëlan. Un moulin à marée barre l'un de ces estuaires.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Liste utile pour expliquer le mot « aven » au sens de ria. Le moulin à marée n'est pas nommé (photo : anse de Kersaux, Bélon)."
+  },
+  {
+   "id": "lbz-2005-i0013",
+   "page": "p. 21",
+   "dests": [],
+   "text": "Riec-sur-Bélon : dans l'anse de Kersaux, sur le Bélon, quelques jours par mois (grandes marées), la mer se retire assez pour qu'on aille gratter les fonds de la rivière (pêche à pied des palourdes, photo p. 22).",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Lieu hors de nos fiches (Riec / Moëlan)."
+  },
+  {
+   "id": "lbz-2005-i0014",
+   "page": "p. 22",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Névez : photo « Port de Kerdruc - Carénage », petits canots de pêche à Kerdruc, sur la rive de l'Aven.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Kerdruc n'apparaît ni dans la fiche ni dans la réserve."
+  },
+  {
+   "id": "lbz-2005-i0015",
+   "page": "p. 24",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "archipel-glenan"
+    }
+   ],
+   "text": "Pourquoi un si petit ruisseau a-t-il un estuaire si large ? Lors des périodes glaciaires, la mer était environ cent mètres plus bas : on aurait pu aller à pied sec aux Glénan et au-delà ; le ruisseau, alimenté par la fonte, était alors un torrent qui creusait sa vallée.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Explique la formation des rias (avens). Pour les Glénan : image forte « on allait à pied aux Glénan », à vérifier dans la fiche (pas trouvée)."
+  },
+  {
+   "id": "lbz-2005-i0016",
+   "page": "p. 25",
+   "dests": [],
+   "text": "Selon l'auteur, la presqu'île bretonne est restée hors de l'eau presque sans interruption depuis l'ère primaire ; aujourd'hui la Cornouaille tend à basculer : la côte nord se soulève et le sud s'enfonce doucement.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Géologie générale, non vérifiée."
+  },
+  {
+   "id": "lbz-2005-i0017",
+   "page": "p. 24",
+   "dests": [],
+   "text": "Moëlan-sur-Mer : à Doëlan, le phare vert et blanc marque l'alignement « Doëlan aval » (marque tribord).",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Hors fiches (Doëlan)."
+  },
+  {
+   "id": "lbz-2005-i0018",
+   "page": "p. 26",
+   "dests": [],
+   "text": "Étagement des algues sur l'estran rocheux du pays des Avens, du haut vers le bas : pelvétie, fucus spiralé, fucus vésiculeux, fucus denté, himanthalia, puis laminaires.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Contexte naturaliste (photo La Forêt-Fouesnant)."
+  },
+  {
+   "id": "lbz-2005-i0019",
+   "page": "p. 27",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Dans l'estuaire de l'Aven, la vase (« le bas de l'eau », dit-on ici ; la slikke pour les scientifiques) est surtout faite de quartz plus fin que le sable : jaunâtre en surface à cause d'un oxyde de fer, noire en profondeur à cause du sulfure de fer.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Contexte naturaliste."
+  },
+  {
+   "id": "lbz-2005-i0020",
+   "page": "p. 28",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    },
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Les plages du pays, de Kerleven aux Grands-Sables du Pouldu : Sables-Blancs, plage de Cornouaille, plage des Dames, Rodell, la Croix, le Cabellou, Pen-Avel, anse du Moulin-Mer, Steir Greich, Pouldohan, Pors Breign, Trez-Cao, le Don, Kersidan, Raguénès, Rospico, Port-Manec'h, Kerfany, Trénez, Porz-Bali, Portec, Porsac'h, Kérou et Bélangenêt, toutes tournées plein sud.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Liste de plages ; Sables-Blancs, Dames, Cornouaille, Rodell, la Croix, Cabellou sont à Concarneau ; Raguénès, Rospico, Port-Manec'h, Kerfany à Névez."
+  },
+  {
+   "id": "lbz-2005-i0021",
+   "page": "p. 29",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Névez : la plage de Port-Manec'h a conservé ses cabines de bain blanches, « très Belle Époque » ; au-dessus, le feu rouge et blanc de Beg ar Vechen veille sur l'entrée de l'Aven.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Trace visible sur place (cabines, phare). Port-Manec'h n'est cité en réserve que pour la chapelle Saint-Nicolas (Macquoid) et Botrel (Biet)."
+  },
+  {
+   "id": "lbz-2005-i0022",
+   "page": "p. 30",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Trégunc : à Trévignon, 6 km de sable s'étirent entre la pointe de la Jument et le petit port de Trévignon (Pendruc, Kerdalé, Kerouini, Pen-Loc'h, plage de la Baleine, Feunteunodou). Le cordon de dunes et la zone humide qui le borde, plus de 200 hectares en tout, appartiennent au Conservatoire du littoral.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Trévignon n'est présent que dans la réserve des Glénan (distance). Rien sur les étangs dans la fiche pont-aven."
+  },
+  {
+   "id": "lbz-2005-i0023",
+   "page": "p. 30",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Trégunc : la dune de Trévignon, exploitée par les entrepreneurs locaux comme carrière de sable, avait reculé de 50 mètres et perdu 10 mètres de hauteur. Elle se reconstitue aujourd'hui, replantée d'oyats et protégée par des ganivelles qui fixent le sable et canalisent les promeneurs.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Chiffres précis et trace visible sur place (ganivelles, oyats). Bonne anecdote 7/10 possible sur Trégunc. Date de la fin des extractions non donnée : à compléter."
+  },
+  {
+   "id": "lbz-2005-i0024",
+   "page": "p. 30",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Mot breton : les étangs de Trégunc sont appelés loc'hiou (pluriel de loc'h, « étang, lagune »).",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Mot breton expliqué par le livre."
+  },
+  {
+   "id": "lbz-2005-i0025",
+   "page": "p. 31",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Trégunc : les sept étangs (loc'hiou) de Trévignon, peu saumâtres car ils ne communiquent guère avec la mer, sont le loc'h Ven, le loc'h Louriec, le loc'h Vihan, le loc'h Louargar (le plus grand), le loc'h Vreign, le loc'h ar Guer et le loc'h Coziou, à l'entrée, après la Maison du littoral. Leurs roselières doivent être fauchées régulièrement pour éviter leur comblement naturel.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Liste nominative précise. Orthographes à vérifier (Louriec, Vreign)."
+  },
+  {
+   "id": "lbz-2005-i0026",
+   "page": "p. 30-31",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Trégunc : environ 150 espèces d'oiseaux vivent ou passent sur les étangs de Trévignon, dont la moitié y nichent : canards, foulques, hérons cendrés, spatules, aigrettes garzettes, grèbes, busards, mésanges à moustaches, barges à queue noire, gravelots à collier interrompu, bécasseaux sanderlings…",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Chiffre « 150 espèces, moitié nicheuses » à recouper (Conservatoire / Maison du littoral de Trégunc)."
+  },
+  {
+   "id": "lbz-2005-i0027",
+   "page": "p. 32",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Trégunc : à Kerouini, sur le site de Trévignon, le biologiste Jean Rostand a observé et décrit des grenouilles « mutantes » (anomalies des pattes) que personne, selon l'auteur, n'a revues depuis : « un des mystères de la science et de Trévignon ». Le chardon bleu (panicaut) y est presque à sa limite sud.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Anecdote forte et inattendue, mais à vérifier : le livre écrit « il y a une centaine d'années », or Rostand (1894-1977) a étudié les anomalies des grenouilles dans les années 1950 (« anomalie P »). Retenir l'attribution, pas la date. Rien sur Rostand dans le repo."
+  },
+  {
+   "id": "lbz-2005-i0028",
+   "page": "p. 32-33",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Concarneau : le Conservatoire du littoral possède l'anse de Saint-Laurent et Stang-Bihan, 26 hectares en tout.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Chiffre de l'époque du livre (sans doute vers 2000), peut avoir changé."
+  },
+  {
+   "id": "lbz-2005-i0029",
+   "page": "p. 33",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Clohars-Carnoët : le site de l'abbaye Saint-Maurice (120 hectares), propriété du Conservatoire du littoral, prolonge la forêt domaniale de Carnoët au bord de la Laïta.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Saint-Maurice est à Clohars, mais touche la forêt de Carnoët (rattachée à quimperle). Ni Saint-Maurice ni la surface ne sont dans la fiche."
+  },
+  {
+   "id": "lbz-2005-i0030",
+   "page": "p. 33",
+   "dests": [],
+   "text": "Moëlan-sur-Mer : le Conservatoire du littoral y possède Kermeur Bihan (17 ha), Malachappe (1 ha) et la presqu'île de Merrien (65 ha). Le Département est propriétaire du site du Hénan à Névez et du domaine de Kernault à Mellac.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Hors fiches sauf le Hénan (Névez, pont-aven) : la propriété départementale du Hénan est nouvelle par rapport à la réserve (château, menhirs, légende déjà relevés)."
+  },
+  {
+   "id": "lbz-2005-i0031",
+   "page": "p. 34",
+   "dests": [],
+   "text": "Mot breton : ar men, « la pierre ». Selon l'auteur, les gros blocs de granit arrondis du pays ne sont pas façonnés par la mer : ils viennent de l'altération chimique du granit sous un climat chaud et humide (eaux chargées de gaz carbonique), puis ont été dégagés par l'érosion.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Contexte géologique (formation des chaos granitiques)."
+  },
+  {
+   "id": "lbz-2005-i0032",
+   "page": "p. 35",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Trégunc : la pierre branlante de Men Dogan est surnommée la pierre « du cocu », car elle permettait, dit-on, de vérifier la fidélité des épouses : « dans un pays de marins, sait-on jamais ? ».",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "La pierre branlante de Trégunc est déjà en réserve (Blackburn 1880, Cambry), mais pas son nom Men Dogan ni la croyance sur la fidélité des épouses : à ajouter en anecdote ou légende, « selon la tradition ». Trace visible sur place."
+  },
+  {
+   "id": "lbz-2005-i0033",
+   "page": "p. 35",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Pont-Aven : le chaos de rochers de Pont-Aven a été baptisé Poche-Menu.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Absent de la fiche et de la réserve. Orthographe du livre : « Poche-Menu » (on trouve aussi Poche Menu). Le sens du nom n'est pas expliqué."
+  },
+  {
+   "id": "lbz-2005-i0034",
+   "page": "p. 35",
+   "dests": [],
+   "text": "Querrien / Locunolé : sur l'Ellé, le défilé des Roches du Diable, entre Querrien et Locunolé, rappelle d'autres « portes de l'enfer », celles du Yeun Elez, le marais des monts d'Arrée (yeun = marais).",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Hors fiches (en amont de Quimperlé sur l'Ellé ; peut-être une piste pour la fiche quimperle)."
+  },
+  {
+   "id": "lbz-2005-i0035",
+   "page": "p. 35",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Névez : le Doigt de Dieu, rocher (ou menhir) pointé vers le ciel près de Rospico, non loin de la Roche-Madame.",
+   "interet": "moyen",
+   "statut": "contradiction",
+   "note": "Écart de localisation entre sources de la réserve : Biet (2020) et une carte postale ancienne donnent le Doigt de Dieu comme le menhir du Hénan (« Hénan-en-Pont-Aven »), alors que ce livre le place près de Rospico (Névez). Pas d'écart avec la fiche elle-même (le Doigt de Dieu n'y figure pas). Point à trancher avant usage."
+  },
+  {
+   "id": "lbz-2005-i0036",
+   "page": "p. 35",
+   "dests": [],
+   "text": "En mer, au large du pays des Avens, les marins ont donné aux écueils dangereux des noms peu charmants : les Pourceaux, les Cochons, le Dragon, le Grognon, la Vache Noire, la Tête de Mort.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Noms de roches au large (Les Pourceaux sont vers Trévignon / Glénan). Pas de localisation précise dans le livre."
+  },
+  {
+   "id": "lbz-2005-i0037",
+   "page": "p. 35",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Légende de photo : la nuit, les korrigans, facétieux, rangent les pierres pour imiter les min zao (pierres debout) des hommes (photo : anse de Poulgwin, sur l'Aven).",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Formule de l'auteur, pas une légende populaire attestée. Ne pas reprendre comme légende."
+  },
+  {
+   "id": "lbz-2005-i0038",
+   "page": "p. 36",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Mégalithes du pays : la côte de Trégunc à Moëlan est très riche. Le livre cite, à Trégunc : le menhir christianisé de Kernalec, le tumulus de la Motte, Kermadoué, Kerminaouët, Beg Rouz Vorc'h, la Table dite des Sacrifices, la Tête d'Éléphant à Kergunus ; à Névez : Pont-Douar ou Brucou ; à Pont-Aven : Coat-Luzuen, Moulin René, Kerguillotou, Kermarc, Sainte-Marguerite ou le Tombeau des Géants.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Liste de sites. « Tombeau des Géants » (Pont-Aven) et « Tête d'Éléphant » (Trégunc) sont des noms évocateurs à creuser. Réserve : seuls les menhirs du Hénan y figurent."
+  },
+  {
+   "id": "lbz-2005-i0039",
+   "page": "p. 36",
+   "dests": [],
+   "text": "Suite de la liste des mégalithes : à Riec, Kerscao, Kernédiec, Beg Peulvan, Chapeau Breton, Saint-Julien et Lescoat ; à Moëlan, Kerfany, Lanriot, Kerioualen, Kercodonner (Kerordoner), Kergoulouet, Kergoustance, Kerseller, Menfoul ou Croaziou ; à Clohars, Quinquis, Kersalut, Keroulic ou Kerjoseph ; à Melgven, Park Toul ar Bleiz ou Saint-Antoine ; à Bannalec, l'Église Blanche, Cosqueriou an Traon, Sainte-Anne et Kermaout ; au Trévoux, Goalichot et Laniscar.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Hors fiches."
+  },
+  {
+   "id": "lbz-2005-i0040",
+   "page": "p. 36",
+   "dests": [],
+   "text": "Mots bretons des mégalithes : menhir = « pierre longue », dolmen = « table de pierre », peulvan = autre nom breton souvent donné aux mégalithes (pierres levées).",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Vocabulaire, utile pour une infobulle."
+  },
+  {
+   "id": "lbz-2005-i0041",
+   "page": "p. 37",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Trégunc et Névez : les min zao (« pierres debout ») sont une technique de construction propre à ces deux paroisses, apparue au XVIIIe siècle et disparue un siècle plus tard. Ces dalles de granit, hautes jusqu'à 2,70 m, larges de 40 à 50 cm et épaisses de 25 cm, sont plantées à 40 cm dans le sol et jointoyées au mortier pour former les murs. Pour les débiter, on enfonçait des coins de chêne dans des encoches et on les arrosait : le bois gonflait et la pierre se fendait.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Excellent fait, précis, propre au lieu et visible sur place. Rien sur les min zao dans la fiche pont-aven ni dans la réserve (les « pierres debout » trouvées concernent d'autres sujets)."
+  },
+  {
+   "id": "lbz-2005-i0042",
+   "page": "p. 37",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Névez : les maisons en pierres debout donnent leur charme aux chaumières des villages de Kerlin, Tréhubert, Kerlosouen et Kerascoët (photo du village de Kerascoët).",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Kerascoët est rattaché à la fiche pont-aven, mais n'y figure pas. Trace visible sur place."
+  },
+  {
+   "id": "lbz-2005-i0043",
+   "page": "p. 38",
+   "dests": [],
+   "text": "Mots bretons : Bro Gozh Ma Zadoù, « Vieux pays de mes pères », que l'auteur emploie pour la Bretagne ; les croix de chemin se dressent surtout aux carrefours (photos entre Trévignon et Port-Manec'h).",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Bro Gozh ma Zadoù est aussi le titre de l'hymne breton (non dit par le livre)."
+  },
+  {
+   "id": "lbz-2005-i0044",
+   "page": "p. 39",
+   "dests": [],
+   "text": "Saint-Yvi : photo d'une croix à Vierge à l'Enfant, à Locmaria an Hent.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Hors fiches."
+  },
+  {
+   "id": "lbz-2005-i0045",
+   "page": "p. 40",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Pont-Aven : dans la chapelle de Trémalo, une sablière (poutre sculptée au pied de la charpente) polychrome se termine par un monstre grimaçant qui semble sortir du mur.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "La fiche parle du Christ de Trémalo (modèle du Christ jaune) et des fenêtres et piliers (Macquoid), pas des sablières sculptées. Détail visible sur place."
+  },
+  {
+   "id": "lbz-2005-i0046",
+   "page": "p. 41",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Nizon (Pont-Aven) : au pied du calvaire, que l'auteur appelle « du Christ vert », la Vierge penche son visage sur son Fils mort, et Marie-Madeleine tient son vase de parfum ; le fût de la croix est écoté (taillé comme un tronc aux branches coupées).",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Le calvaire de Nizon comme modèle du Christ vert de Gauguin (1889) est déjà en réserve (Macquoid, « à sourcer avant publication »). Le livre fournit une 2e source au nom « Christ vert », et décrit le groupe sculpté."
+  },
+  {
+   "id": "lbz-2005-i0047",
+   "page": "p. 41",
+   "dests": [],
+   "text": "Selon l'auteur, on enterrait jadis les morts « serrés comme des sardines » tout autour des chapelles et églises, avant de les reléguer dans des cimetières hors des bourgs ; l'enclos, avec son ossuaire, sa croix et sa chaire extérieure, faisait le lien entre le monde des vivants et celui des morts.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Contexte général sur les enclos."
+  },
+  {
+   "id": "lbz-2005-i0048",
+   "page": "p. 42",
+   "dests": [],
+   "text": "Bannalec, chapelle Saint-Cado : le livre la montre comme lieu de passage du pèlerinage du Tro Breizh, entourée de pèlerins.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Légende de photo."
+  },
+  {
+   "id": "lbz-2005-i0049",
+   "page": "p. 42",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Selon l'auteur, les chapelles de campagne sont presque toujours associées à une fontaine, un menhir ou une stèle, et bâties là où l'on vénérait avant le christianisme ; les moines évangélisateurs ont « christianisé » ces lieux plutôt que de les détruire (photo : chapelle de Kergornet, à Nizon).",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Thèse générale de l'auteur, non sourcée : contexte seulement. Kergornet absente de la fiche."
+  },
+  {
+   "id": "lbz-2005-i0050",
+   "page": "p. 43",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Keriolet (Concarneau) : sur le château, une sculpture de chien accompagnée d'une banderole gravée « Cave canem » (« Attention au chien »).",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Légende de photo ; détail visible sur place, mais Keriolet n'a pas de fiche propre (cité dans concarneau pour le puits Youssoupoff)."
+  },
+  {
+   "id": "lbz-2005-i0051",
+   "page": "p. 43",
+   "dests": [],
+   "text": "Riec-sur-Bélon : fontaine Saint-Léger, grand bassin de pierre près de la chapelle Saint-Léger, au bord du Bélon.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": ""
+  },
+  {
+   "id": "lbz-2005-i0052",
+   "page": "p. 44",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Chapelles du pays : à Pont-Aven, Trémalo, Sainte-Marguerite, Nizon (église dédiée à saint Thumec), Saint-André, Saint-Sylvestre et Kergornet ; à Névez, Trémorvézen, Sainte-Barbe, Notre-Dame de la Clarté, Saint-Nicolas ; à Trégunc, Saint-Philibert et Kerven.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Liste. Le patron de l'église de Nizon (saint Thumec) n'est pas dans la fiche : à vérifier ailleurs (Inventaire) avant usage."
+  },
+  {
+   "id": "lbz-2005-i0053",
+   "page": "p. 44",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Chapelles de Concarneau citées : Lochrist et La Croix.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": ""
+  },
+  {
+   "id": "lbz-2005-i0054",
+   "page": "p. 44",
+   "dests": [],
+   "text": "Riec : chapelle de Trémor, au bord de l'Aven, avec ses ex-voto ; chapelle Saint-Léger sur la berge du Bélon. Scaër : chapelle de Coadry, fondée par les hospitaliers de Saint-Jean. Autres listes pour Melgven, Moëlan, Clohars (Doëlan, Notre-Dame de la Paix, Saint-Maudez, Langlazic), Bannalec, Scaër.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Trémor est à Riec mais sur l'Aven, en aval de Pont-Aven."
+  },
+  {
+   "id": "lbz-2005-i0055",
+   "page": "p. 45",
+   "dests": [],
+   "text": "Architecture des chapelles : la grande période des chapelles flamboyantes est le XVIe siècle ; avant, chapelle sans ornement, à pignon plat ; à partir du XVIe, plan en croix latine, chevet à trois pans, porche sud ouvragé avec bancs ; clocher souvent clocher-mur ou clocher-pignon.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Contexte général."
+  },
+  {
+   "id": "lbz-2005-i0056",
+   "page": "p. 46",
+   "dests": [],
+   "text": "Mots bretons : santig, « petit saint » ; gwenneg, le sou qu'on jetait sur la margelle de la fontaine en guise d'offrande.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Utile pour une fiche du pays (mots expliqués)."
+  },
+  {
+   "id": "lbz-2005-i0057",
+   "page": "p. 46",
+   "dests": [],
+   "text": "Saint-Yvi, Locmaria-an-Hent : saint Yvi (Divy) protège les nourrissons ; les mères jetaient un vêtement du bébé dans la fontaine : s'il flottait, l'enfant grandirait sans problème. Moëlan : fontaine Saint-Roch, saint invoqué contre la peste.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Hors fiches."
+  },
+  {
+   "id": "lbz-2005-i0058",
+   "page": "p. 47",
+   "dests": [],
+   "text": "Tréméven, à 100 m de la croix de Loc Ivy : fontaine de saint Diboan (« qui éloigne le mal ») ; on y plongeait un vêtement ayant touché la partie malade ; quand il n'y avait plus d'espoir, le saint était censé abréger les souffrances. Chaque maison du quartier donnait son sou pour une messe, et les parents mettaient la plus belle chemise du malade aux enchères. Même pratique à Locmaria-an-Hent (étape du Tro Breizh), où l'on vénère saint Thypont, assimilé à Diboan.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Légende/croyance hors fiches (Tréméven, Saint-Yvi). La présentation sur Divy, fils de sainte Nonne, est une tradition."
+  },
+  {
+   "id": "lbz-2005-i0059",
+   "page": "p. 48",
+   "dests": [],
+   "text": "Scaër, Coadry : on trouve dans le quartier de petites pierres naturelles en forme de croix (staurotides) ; gardées en poche, elles étaient censées protéger de la noyade au passage des rivières et éloigner la foudre ; on disait que le Christ était passé par Coadry avec sa croix.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Hors fiches (Scaër). Belle croyance, trace visible (pierres cruciformes)."
+  },
+  {
+   "id": "lbz-2005-i0060",
+   "page": "p. 48",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "« À Sainte-Croix », on promenait la statue de saint Cornely de ferme en ferme pour éloigner l'épidémie de peste.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Ambigu : le paragraphe suivant enchaîne sur « la crypte » et le tombeau de saint Urlou, « premier abbé du lieu », donc Sainte-Croix de Quimperlé ; à confirmer avant usage."
+  },
+  {
+   "id": "lbz-2005-i0061",
+   "page": "p. ~p. 49",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Crypte de Sainte-Croix : le tombeau de saint Urlou (Gurloës), premier abbé, présente deux cavités. L'une, sous la tête du saint, où l'on avait déposé une pierre « magnétique » venue du Faou, soulageait les maux de tête et guérissait la folie (quitte à attacher le furieux à un pilier) ; en passant trois fois de suite sous la seconde, on guérissait des lumbagos et même des jambes cassées.",
+   "interet": "fort",
+   "statut": "deja",
+   "note": "Déjà en grande partie dans l'anecdote « Passer sous le saint » (conduit, fous, maux de tête, goutte) et en réserve (crampons de fer, Fréminville). Détails nouveaux : deux cavités distinctes, pierre « magnétique » du Faou, trois passages, lumbago/jambes cassées. Pourrait enrichir l'anecdote (sans source ancienne : attribuer au livre)."
+  },
+  {
+   "id": "lbz-2005-i0062",
+   "page": "p. ~p. 49",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Saint Urlou se retrouve, avec son genou enflé, à la chapelle de Locmaria-an-Hent (Saint-Yvi) : on l'implore contre les rhumatismes et la goutte, maux des pèlerins du Tro Breizh.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "La goutte/le « mal de saint Urlou » est déjà dans le récit (Macquoid) et les rhumatismes en réserve (Jephson). Nouveau : statue à Locmaria-an-Hent."
+  },
+  {
+   "id": "lbz-2005-i0063",
+   "page": "p. 50",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Névez : près de la chapelle Notre-Dame de la Clarté, une petite fontaine guérit les troubles de la vue quand on s'y rince l'œil.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Déjà en réserve (Trémorvézen, Chapel an Teir Vari, fontaine pour les yeux). Attention : les photos de la page sont légendées « Fontaine Notre-Dame de la Clarté - Querrien » ; il existe aussi une ND de la Clarté à Querrien : ne pas réutiliser ces photos pour Névez."
+  },
+  {
+   "id": "lbz-2005-i0064",
+   "page": "p. 50",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Névez, chapelle Sainte-Barbe : la sainte apaise tempêtes, orages et incendies (patronne des artilleurs et sapeurs) ; les jeunes filles qui voulaient se marier dans l'année venaient s'y agenouiller.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "La réserve n'a pour Sainte-Barbe de Névez que l'offrande de beurre à saint Herbot."
+  },
+  {
+   "id": "lbz-2005-i0065",
+   "page": "p. 51",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Au fond du Moros, cachée dans le bois de Kernoter, une fontaine dédiée à saint Budoc (né, dit-on, en pleine mer, d'où son pouvoir sur les flots) servait à la fois à faire de l'eau pour les navires en relâche et à demander des vents favorables.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Rattachement à concarneau proposé (estuaire du Moros) ; emplacement exact du bois de Kernoter à vérifier (Concarneau ou Lanriec ?). Croyance liée à la mer, trace visible (fontaine)."
+  },
+  {
+   "id": "lbz-2005-i0066",
+   "page": "p. 51",
+   "dests": [],
+   "text": "Moëlan : saint Guénal aide les enfants à marcher, guérit la « toque » et donne de belles moissons. Légende photo : à la fontaine ND de la Clarté, Itron Varia Sklerder (« Notre-Dame de la Clarté »), recours des malvoyants.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": ""
+  },
+  {
+   "id": "lbz-2005-i0067",
+   "page": "p. 52",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Le pays des Avens a deux forêts de haute futaie : Coat-Loc'h, entre Scaër et Bannalec, et surtout Carnoët, à Quimperlé, sur 750 hectares ; les Quimperlois l'appellent familièrement Toulfoën.",
+   "interet": "faible",
+   "statut": "deja",
+   "note": "750 ha et Toulfoën déjà dans la fiche."
+  },
+  {
+   "id": "lbz-2005-i0068",
+   "page": "p. 52",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Mots bretons des arbres de Carnoët : faou (hêtre, « le roi de la forêt bretonne »), dero (chêne), onn (frêne), kelvez (noisetier). On y trouve aussi douglas, séquoias et épicéas.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": ""
+  },
+  {
+   "id": "lbz-2005-i0069",
+   "page": "p. 52",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "L'ouragan de 1987 a décimé la forêt de Carnoët : 120 hectares, surtout de beaux hêtres, se sont retrouvés à terre comme un « mikado » impénétrable, que l'ONF a dû reconstituer.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Chiffre précis, à recouper (ONF) avant publication."
+  },
+  {
+   "id": "lbz-2005-i0070",
+   "page": "p. 53",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Curiosités de Carnoët : la Chaire de l'Évêque face au Morbihan, le Rocher Royal, une motte féodale, un castrum romain, quelques mégalithes, une fontaine, le sentier le long de la Laïta jusqu'à l'embouchure, et les ruines de l'abbaye Saint-Maurice (salle capitulaire, orangerie) côté Clohars-Carnoët, dans un méandre où la rivière s'élargit en îles.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Rien sur Saint-Maurice, la Chaire de l'Évêque ni le Rocher Royal dans la fiche. « Castrum romain » à vérifier (probablement le camp/enceinte de Carnoët)."
+  },
+  {
+   "id": "lbz-2005-i0071",
+   "page": "p. 53",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Flore de Carnoët : boutons-d'or, digitales, cytises, véroniques, mélampyres, potentilles, bugles rampants, lysimaques, herbe à Robert ; et, beaucoup plus rare, le cranson des estuaires, plante protégée.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Le cranson des estuaires (Cochlearia aestuaria) est une espèce rare et protégée : à vérifier pour la Laïta."
+  },
+  {
+   "id": "lbz-2005-i0072",
+   "page": "p. 54",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Légende de Conomor : on lui avait prédit qu'il mourrait de la main d'un de ses fils ; il tuait ses épouses dès qu'elles étaient enceintes. Les quatre premières y passent ; la cinquième, Tréphine, sauve son fils Trémeur avant de mourir. Des années plus tard, Conomor croise Trémeur au bord d'une route, le reconnaît à sa ressemblance avec sa mère et le fait décapiter. Trémeur prend sa tête dans ses mains (c'est ainsi que les statues le montrent), marche vers le château de Carnoët, lance une poignée de terre, et le donjon s'écroule, ensevelissant Conomor. On visite les ruines du château près de la rivière.",
+   "interet": "fort",
+   "statut": "contradiction",
+   "note": "Variante. Fiche (légende « Conomor, le Barbe-Bleue de Carnoët ») : « Leur fils, saint Trémeur, a la tête tranchée, mais saint Gildas la lui remet en place. En voyant l'enfant vivant, Conomor meurt d'épouvante. » Le livre fait mourir Conomor sous le donjon effondré par la poignée de terre de Trémeur céphalophore (proche de la version Cambry citée dans le truth de la 2e légende). Aussi : épouses tuées « enceintes » (livre) contre « dès qu'elle lui donnait un enfant » (fiche)."
+  },
+  {
+   "id": "lbz-2005-i0073",
+   "page": "p. 55",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Carnoët : des rochers aux formes étranges, appelés la Table, la Chaire à prêcher, l'Écuelle, seraient le mobilier de granit du Démon, traces de son combat contre saint Guénolé. Le diable accepta de bâtir le pont voulu par le saint, à condition d'avoir le premier qui le franchirait ; Guénolé y fit passer un écureuil. Dépité, le diable se jeta à l'eau à quelques lieues de là : aux Roches du Diable.",
+   "interet": "fort",
+   "statut": "contradiction",
+   "note": "Variante de la légende de la fiche « Saint Guénolé et le Pont du Diable » : la fiche place le pont sur l'Ellé vers Guilligomarc'h (Pont-an-Diaoul, d'après Le Men 1870) et c'est un chat qui traverse ; le livre place le combat en forêt de Carnoët, fait passer un écureuil et relie la fin aux Roches du Diable. Les rochers « Table, Chaire, Écuelle » sont visibles sur place (lien possible avec la Chaire de l'Évêque)."
+  },
+  {
+   "id": "lbz-2005-i0074",
+   "page": "p. 57",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Le Hénan, à Névez : château du XVe siècle avec quelques ajouts, porte monumentale flanquée d'une tour, chapelle, moulin à marée et sa chaussée empierrée au bord de l'Aven, puits, trois fontaines, bassin dallé à rouir (le lin), arboretum, parc et bois.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Château du Hénan déjà en réserve (Cambry, Fréminville, légende de la pie morte, Azénor). Nouveau : moulin à marée et chaussée, bassin à rouir, trois fontaines. Photo p. 56 : la chaussée du moulin à marée."
+  },
+  {
+   "id": "lbz-2005-i0075",
+   "page": "p. 57",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Rustéphan, à Pont-Aven : le livre parle des « vestiges du seul château fort de la région ».",
+   "interet": "moyen",
+   "statut": "contradiction",
+   "note": "La fiche (anecdote « Rustéphan, deux témoins en désaccord » et truth de la légende) le présente comme un manoir du XVe siècle (Fréminville : « simple et très ordinaire manoir »). Le livre l'appelle « seul château fort de la région » : formule d'auteur, non sourcée."
+  },
+  {
+   "id": "lbz-2005-i0076",
+   "page": "p. 57",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Keriolet, à Concarneau : folie néo-gothique extravagante qui enveloppe un manoir du XVe siècle, « avec une histoire curieuse […] qui croise celle de Raspoutine ».",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "La fiche cite le puits venu de Keriolet offert par le prince Youssoupoff, sans dire que Youssoupoff est l'assassin de Raspoutine : lien à expliciter (fait historique à sourcer ailleurs). Pas de fiche Keriolet."
+  },
+  {
+   "id": "lbz-2005-i0077",
+   "page": "p. 57",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Manoirs de Concarneau : le Moros, Langoat, Stang ar Lin, Kerdévot, le Porzou ; à Trégunc : Kerminaouët, le Cosquer.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": ""
+  },
+  {
+   "id": "lbz-2005-i0078",
+   "page": "p. 57",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Quimperlé, « particulièrement riche » en demeures : hôtels particuliers de Trémaudan, du Roy-des-Marests, du Flô-de-Branho, de Calan-Dezautté, de Brémond-d'Ars ; manoirs du Québlen, de Keransquer, de la Villeneuve, de la Villeneuve-Braouic, de la Motte.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": ""
+  },
+  {
+   "id": "lbz-2005-i0079",
+   "page": "p. 57",
+   "dests": [],
+   "text": "Kernault, à Mellac : manoir restauré, communs à pans de bois du XVIIe, salle seigneuriale, verger conservatoire des variétés du pays ; il abritait un centre universitaire de recherche sur la culture bretonne et celtique.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": ""
+  },
+  {
+   "id": "lbz-2005-i0080",
+   "page": "p. 58",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Selon l'auteur, Concarneau se prononce localement « Conquairnô ».",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Prononciation d'auteur, non vérifiée."
+  },
+  {
+   "id": "lbz-2005-i0081",
+   "page": "p. 58",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Usage local : on dit « pontavène » (et non « pontaven »), mais « rospordain ».",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": ""
+  },
+  {
+   "id": "lbz-2005-i0082",
+   "page": "p. 58",
+   "dests": [],
+   "text": "Écoles Diwan (« le germe ») à Trégunc, Bannalec et Quimperlé ; classes bilingues publiques à Concarneau (à l'époque du livre).",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Daté, contexte."
+  },
+  {
+   "id": "lbz-2005-i0083",
+   "page": "p. 59",
+   "dests": [],
+   "text": "Toponymes expliqués : Penquernéo, le bout de la Cornouaille ; loj Begoarem, la cabane du bout du sentier pierreux ; Roudouïc, le petit gué ; Rosmenglas, le coteau de pierre verte ; Toulmengleuz, le trou de la carrière ; Toul ar hoat, le trou du bois ; Pennanprad, le bout du pré ; Pouldon, la mare profonde ; Kersaux, le village à l'Anglais ; Beg Morc'h, la pointe des cochons ; Rospico, la falaise aux pies ; Pentrez, le bout de la plage ; Goas bihan, le petit ruisseau ; Pont skluj, le pont de l'écluse ; Guily, le bosquet ; Rubéo, le tertre à la tombe ; Pont er Groll, le pont de la truie ; Porz gwen, la crique blanche ; Kroas hent Kergoz, le croisement de la vieille maison ; Poul pri, le trou d'où l'on tirait l'argile ; Douarnabat, la terre de l'abbé ; Loj ar bleiz, la cabane au loup ; Stang veilh, l'étang du moulin ; Penhars, le bout de la haie.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Lieux non localisés par le livre (Rospico et Kersaux sont à Névez, Beg Morc'h existe à Névez/Trégunc ?) : à rattacher seulement après vérification de la commune."
+  },
+  {
+   "id": "lbz-2005-i0084",
+   "page": "p. 60",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    },
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    },
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Costume : entre Concarneau et Quimperlé, on s'habille à la giz Fouen (« à la mode de Fouesnant ») ; une codification qui ne remonte guère au-delà du XIXe siècle et a évolué jusqu'au milieu du XXe. Variantes : chapeau plus petit à Concarneau ; deux jilettennou (gilets) sous la chupenn (veste) à Bannalec ; du jaune à Elliant ; jupe violette ou bleue à Pont-Aven ; ailes de coiffe plus plaquées à Trégunc qu'à Saint-Yvi ; korkenn (collerette gaufrée et plissée) très fière à Quimperlé.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Mots bretons : bro (pays), giz (guise, mode), chupenn, jilettennou, korkenn."
+  },
+  {
+   "id": "lbz-2005-i0085",
+   "page": "p. 61",
+   "dests": [],
+   "text": "Une dentelle bien placée indiquait si la fille était à marier ; la largeur du velours révélait le rang social. La coiffe de Fouesnant, à grandes ailes de dentelle et rubans bleus, est jugée par l'auteur la plus aérienne de Basse-Bretagne.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Jugement d'auteur."
+  },
+  {
+   "id": "lbz-2005-i0086",
+   "page": "p. 62",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    },
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Vu de la pointe de Trévignon : par vent de nord-est on sent les viandes de chez Bigard à Quimperlé, par nordet-ouest la criée de Concarneau. Les deux villes s'opposent en tout (fondation religieuse contre assise militaire, sous-préfecture ou non, papier à cigarette contre métallurgie, saumon contre bar) et leurs marchés ont lieu le même jour, le vendredi.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Texte d'humeur ; seul le marché du vendredi est un fait vérifiable."
+  },
+  {
+   "id": "lbz-2005-i0087",
+   "page": "p. 63",
+   "dests": [],
+   "text": "Le chemin de fer métrique a laissé une ancienne voie rectiligne ; chaque commune voulait sa gare ; le kaolin de Riec devait y être transporté. Quelques décennies plus tard, le trafic passe à la route.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": ""
+  },
+  {
+   "id": "lbz-2005-i0088",
+   "page": "p. 63",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    },
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "« Ces dames de la côte » : selon la tradition, ce sont des femmes qui ont lancé l'accueil des voyageurs : à Pont-Aven Julia Guillou (Hôtel des Voyageurs) et Marie-Jeanne Gloanec, de la pension du même nom, dont le nom devient « Le Gloanec », jugé plus noble, au fil de son ascension sociale ; Mélanie Rouat à Riec, dont les plats séduisent le gastronome Curnonsky ; Marie Henry, dite Marie-Poupée, au Pouldu ; Tante Jeanne à Port-Manec'h ; la veuve Lorentz au Grand Hôtel de Concarneau (l'actuel Amiral).",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Julia Guillou déjà dans la fiche ; nouveau : prénom Marie-Jeanne et passage de Gloanec à « Le Gloanec » ; Tante Jeanne à Port-Manec'h (Névez). Pour concarneau : le Grand Hôtel (cadre du Chien jaune, déjà en anecdote) = actuel Amiral, tenu par la veuve Lorentz."
+  },
+  {
+   "id": "lbz-2005-i0089",
+   "page": "p. 63",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Marques locales : cirés jaunes Cotten à Concarneau (qui habillaient, selon le livre, 90 % des marins-pêcheurs et la moitié des plaisanciers) ; conserverie traditionnelle Courtin et sardines Gonidec à Concarneau.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Chiffre de 90 % non vérifié."
+  },
+  {
+   "id": "lbz-2005-i0090",
+   "page": "p. 63",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Marques de Pont-Aven : galettes Traou-Mad et Délices Penven ; huîtres plates du Bélon (Riec), bière Britt à Trégunc, conserves Capitaine Cook à Clohars, andouille de Baye.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": ""
+  },
+  {
+   "id": "lbz-2005-i0091",
+   "page": "p. 66",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Pont-Aven est né au premier point où l'on pouvait franchir l'Aven par un pont ; comme sur toutes les rivières bretonnes, on y moulait le grain. Le dicton « Pont-Aven, ville de renom, quatorze moulins, quinze maisons » rappelle qu'il y avait une vie avant les peintres.",
+   "interet": "faible",
+   "statut": "deja",
+   "note": ""
+  },
+  {
+   "id": "lbz-2005-i0092",
+   "page": "p. 66",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Isidore Penven a eu l'idée de réduire la taille du gâteau familial à celle d'un palet : il a inventé la « galette portion », qu'on glisse dans la poche avant la promenade. Ses descendants continuent sous le nom de Délices. En face de la maison Penven se trouvent les Galettes de Pont-Aven, ou Traou-Mad (« bonnes choses » en breton).",
+   "interet": "moyen",
+   "statut": "contradiction",
+   "note": "La fiche (« La galette, née par accident ») dit que la recette serait née par accident chez Isidore Penven, puis que sa veuve épouse « un autre boulanger, inventeur des palets » et crée Traou Mad. Le livre attribue à Isidore lui-même l'idée du format palet. Sur la photo p. 67, l'enseigne Traou Mad porte « Fabricant depuis 1920 »."
+  },
+  {
+   "id": "lbz-2005-i0093",
+   "page": "p. 68",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "À l'époque de Gauguin, les chasse-marée remontaient l'estuaire avec la marée montante et repartaient au jusant ; ils déchargeaient vin de Bordeaux, sel de la baie de Bourgneuf, charbon de Cardiff et poteaux de bois du Nord, et repartaient avec du méteil, de la farine, des pommes de terre, du cidre, des sardines pressées ou des huîtres.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Rien sur le commerce maritime du port dans la fiche (seule la légende de photo Maufra). Trace sur place : quais."
+  },
+  {
+   "id": "lbz-2005-i0094",
+   "page": "p. 69",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Quand ils repartaient à vide, les navires embarquaient à Kerrochet des pierres de granit de Névez comme lest ; Névez comptait alors une centaine de tailleurs de pierre, carriers, paysans ou marins selon la saison.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": ""
+  },
+  {
+   "id": "lbz-2005-i0095",
+   "page": "p. 69",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Pont-Aven a son chasse-marée, La Belle-Angèle, refait à l'identique au début des années 1990, dans l'engouement des fêtes maritimes (comme Quimper son lougre Corentin, Concarneau son cotre sardinier Le Marche-Avec et Doëlan son Rigolo). La légende p. 72 précise que le lougre L'Utile a servi de modèle à la reconstruction.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Lien possible avec le tableau La Belle Angèle (modèle : Angélique Satre, déjà en anecdote) : le livre ne le dit pas, à vérifier."
+  },
+  {
+   "id": "lbz-2005-i0096",
+   "page": "p. 69",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Concarneau a sa réplique de cotre sardinier, Le Marche-Avec, construite au début des années 1990.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": ""
+  },
+  {
+   "id": "lbz-2005-i0097",
+   "page": "p. 69",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Toponymie : le château de Poulguin (poul gwin, « la mare au vin ») rappellerait que, dans le havre ombragé derrière, les « pinardiers » remettaient à niveau, la nuit et avec de l'eau, les barriques qu'ils avaient entamées pendant le voyage, ou débarquaient des fûts en fraude au nez des douaniers installés en face, à Rosbras.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Étymologie populaire présentée comme explication : à mettre en légende/tradition (« selon… »). La réserve a Poulguen (péage seigneurial, Cambry) et Rosbras (bac) mais pas ce récit."
+  },
+  {
+   "id": "lbz-2005-i0098",
+   "page": "p. 69",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Pont-Aven est au point de rencontre de l'eau douce descendue de Coray et de la marée ; position stratégique déjà repérée aux temps protohistoriques.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Affirmation non sourcée."
+  },
+  {
+   "id": "lbz-2005-i0099",
+   "page": "p. 70",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Motifs des peintres : travaux des champs sur les hauteurs de Nizon, promenade au Bois d'Amour qui domine la ville, port aux voiles cachou, cascatelles de l'Aven entre des roches étonnantes comme le Soulier de Gargantua ou « enchantées » comme à Poche-Menu, moulins, marchés, pardons ; la chapelle de Trémalo (XVIe) au toit dissymétrique et sa statue polychrome jaunâtre du Christ (XVIIe) ; le calvaire de Nizon, roman et verdâtre.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Trémalo et le Soulier de Gargantua sont déjà dans la fiche ; Poche-Menu et le calvaire de Nizon sont nouveaux. Le calvaire de Nizon est réputé modèle du Christ vert de Gauguin, mais le livre ne le dit pas : à vérifier ailleurs."
+  },
+  {
+   "id": "lbz-2005-i0100",
+   "page": "p. 70",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Les hauteurs du Bois d'Amour, de Trémalo et de Lezaven sont citées comme lieux de travail des peintres.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": ""
+  },
+  {
+   "id": "lbz-2005-i0101",
+   "page": "p. ~p. 71",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Les peintres viennent pour un « exotisme bon marché » : la pension coûtait très peu, à une époque où le thème campagnard revient à la mode (après Barbizon et les bords de Seine).",
+   "interet": "faible",
+   "statut": "deja",
+   "note": "Coût de la pension déjà détaillé (Blackburn)."
+  },
+  {
+   "id": "lbz-2005-i0102",
+   "page": "p. 72",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Légende photo (carénage à Pont-Aven) : le dundee Pourquoi-Pas, à Léon Sâtre, et le lougre L'Utile faisaient partie d'une bonne trentaine de chasse-marée armés par des familles de Pont-Aven au tournant des XIXe et XXe siècles ; le va-et-vient des borneurs et caboteurs faisait un spectacle permanent sur le port, apprécié des artistes.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Nom Sâtre : même nom que le modèle de La Belle Angèle (Angélique Satre), lien familial à vérifier."
+  },
+  {
+   "id": "lbz-2005-i0103",
+   "page": "p. 72",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "La ville ne compte plus qu'un minotier (à l'époque du livre) et cultive la mémoire de ses moulins (photo : moulin de la Porte-Neuve).",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": ""
+  },
+  {
+   "id": "lbz-2005-i0104",
+   "page": "p. 72",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Tous les ports bretons voient arriver des peintres dès que le train met la Bretagne à moins d'une journée de Paris. Concarneau a eu son « groupe » : Alfred Guillou, Théophile Deyrolle, Lucien-Victor Delpy, Achille Granchi-Taylor, Fernand Le Goût-Gérard, Charles Fromuth, Barnouin, Maurice Grün, entre autres.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Aucun peintre de Concarneau (hors Gauguin, 1894) dans la fiche."
+  },
+  {
+   "id": "lbz-2005-i0105",
+   "page": "p. 73",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Moins de peintres résidents à Quimperlé et alentour, mais beaucoup d'artistes de passage : Jules et Louis Noël, Adolphe Beaufrère, Barnouin, Osborne.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": ""
+  },
+  {
+   "id": "lbz-2005-i0106",
+   "page": "p. 74",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "1886 : Gauguin, sans le sou, arrive dans la colonie de peintres. Ses Lavandières à Pont-Aven gardent la « patte » de son mentor Pissarro. Sont alors là, à la pension Gloanec, Charles Laval, Ferdinand du Puigaudeau et Paul Sérusier.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Arrivée 1886 à la pension Gloanec déjà dans la fiche. Prudence : Sérusier n'est généralement signalé à Pont-Aven qu'en 1888 ; ne pas reprendre sa présence en 1886 sans vérification."
+  },
+  {
+   "id": "lbz-2005-i0107",
+   "page": "p. 74",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "C'est lors de son second séjour, à l'été 1888, que Gauguin rencontre Émile Bernard, qui avait déjà posé à Saint-Briac les bases du synthétisme.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": ""
+  },
+  {
+   "id": "lbz-2005-i0108",
+   "page": "p. 75",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Émile Bernard restera aigri toute sa vie qu'on attribue à Gauguin la paternité de l'« école de Pont-Aven » : ses Bretonnes dans la prairie précèdent d'un ou deux jours La Vision après le sermon ; Gauguin y ajoute l'herbe rouge et l'ange qui lutte dans le pré.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "La fiche cite les deux tableaux de 1888 mais pas la querelle de paternité ni l'écart de deux jours (à recouper)."
+  },
+  {
+   "id": "lbz-2005-i0109",
+   "page": "p. 77",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Quelques jours après la Vision, au Bois d'Amour, Gauguin donne à Sérusier sa « leçon » : « Eh bien, mettez du jaune ; cette ombre plutôt bleue, peignez-la avec de l'outremer ; ces feuilles rouges, mettez du vermillon. »",
+   "interet": "moyen",
+   "statut": "contradiction",
+   "note": "Écart de formulation avec l'anecdote « Le Talisman du Bois d'Amour » : la fiche fait dire à Gauguin de « prendre le vert le plus vert de sa palette et de peindre l'ombre la plus bleue possible ». Le livre cite la version (rapportée par Maurice Denis) avec jaune / outremer / vermillon. Pas de date d'octobre 1888 dans le livre (« fin d'été 1888 » + « quelques jours plus tard »)."
+  },
+  {
+   "id": "lbz-2005-i0110",
+   "page": "p. 76",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Photo de 1886 : des artistes, notamment anglais et américains, posent devant la pension Gloanec.",
+   "interet": "faible",
+   "statut": "deja",
+   "note": ""
+  },
+  {
+   "id": "lbz-2005-i0111",
+   "page": "p. 78",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Julia Guillou, la « bonne hôtesse », fut d'abord simple employée à l'hôtel des Voyageurs avant de le racheter ; les affaires marchant bien, elle fit bâtir juste à côté une imposante annexe avec des ateliers d'artistes. Elle exploitait aussi un établissement à Port-Manec'h (Névez). La photo la montre avec ses chiens et sa jument.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Rachat (1873) et annexe (villa Julia, 1881) déjà dans l'anecdote « Mademoiselle Julia ». Nouveau : elle fut d'abord employée de l'hôtel, et elle tenait aussi un établissement à Port-Manec'h."
+  },
+  {
+   "id": "lbz-2005-i0112",
+   "page": "p. 78",
+   "dests": [],
+   "text": "Le Pouldu (Clohars-Carnoët) : pour fuir les prix qui montent à Pont-Aven et chercher le calme, Gauguin et Sérusier partent au Pouldu, chez l'hôtesse Marie Henry, qu'ils surnomment « Marie Poupée » et qui accepte d'être payée en nature (en tableaux). Moret, Filiger et Meijer de Haan les rejoignent. Pour l'auteur, Le Pouldu fut « le stage d'application pratique » des cours théoriques de Pont-Aven. Photo : la « Buvette de la Plage ».",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Hors fiches (Le Pouldu). Utile pour une future fiche Le Pouldu / Clohars-Carnoët."
+  },
+  {
+   "id": "lbz-2005-i0113",
+   "page": "p. 78",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Liste des peintres de la « bande » de Pont-Aven donnée par l'auteur : Bernard, Moret, Lavallée, Chamaillard, Laval déjà sur place, puis Sérusier, Filiger, Jourdan, Puigaudeau, Maufra, Denis, Seguin, Lacombe, Loiseau, Schuffenecker, Meijer de Haan, Verkade, Cuno Amiet, Slewinski, O'Conor. « L'école, c'est eux. »",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Contexte."
+  },
+  {
+   "id": "lbz-2005-i0114",
+   "page": "p. 79",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Sur la façade de l'ancienne pension Gloanec, une plaque du souvenir, surmontée d'un médaillon de bronze au profil de Gauguin, indique : « Ici, dans cette maison, autrefois pension Marie-Jeanne Gloanec, fut fondée en 1886 l'École de Pont-Aven », suivie des noms de Paul Gauguin, Émile Bernard, Charles Laval, Paul Sérusier, Charles Filiger, Henri Moret, Ernest de Chamaillard, Madeleine Bernard… jusqu'à Maurice Denis et Pierre Bonnard.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Trace visible sur place (critère « sur place »). La pension Gloanec est déjà dans la fiche, pas la plaque. Liste des noms partiellement lisible sur la photo."
+  },
+  {
+   "id": "lbz-2005-i0115",
+   "page": "p. 79",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Œuvres de Gauguin peintes à Pont-Aven ou au Pouldu citées : Le Christ jaune, Autoportrait au Christ jaune, La Belle Angèle, Le Christ vert, Au-dessus de la mer, La Plage au Pouldu, La Maison isolée. À l'époque, ces toiles choquent : le curé de Nizon refuse Le Christ vert que Gauguin voulait lui offrir, et Mme Satre, horrifiée par « cette affreuse Angèle » où elle ne se reconnaît pas, refuse aussi le cadeau. Quelques années plus tard, Gauguin essaiera de récupérer les toiles laissées en gage, trop tard : elles sont déjà cotées.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Le refus de Mme Satre est un épisode connu, mais la fiche (anecdote note 5 sur La Belle Angèle) ne le raconte pas ; le refus du curé de Nizon est nouveau. Prudence : on rapporte plus souvent le refus du Christ vert (Calvaire breton) par le recteur de Nizon, le tableau s'inspirant du calvaire de Nizon ; à recouper avant usage."
+  },
+  {
+   "id": "lbz-2005-i0116",
+   "page": "p. 79",
+   "dests": [],
+   "text": "Paul Sérusier, « le nabi à la barbe rutilante », resta en Bretagne le reste de sa vie, notamment à Châteauneuf-du-Faou.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Hors fiches."
+  },
+  {
+   "id": "lbz-2005-i0117",
+   "page": "p. 80",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Photo d'un jour de foire aux bestiaux devant l'hôtel Julia : femmes en coiffe, hommes en blouse, et de petites vaches pie-noir maigres qui ne dépassent pas 1,10 m au garrot.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Détail de légende de photo (race bretonne pie-noir)."
+  },
+  {
+   "id": "lbz-2005-i0118",
+   "page": "p. 80",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Le musée de Pont-Aven raconte surtout la « fabuleuse décennie » 1886-1896, avec un fonds permanent (toiles, photos anciennes, documents) et des expositions temporaires consacrées chaque année, depuis près de vingt ans, à l'un des artistes (Gauguin, Sérusier, Bernard, Filiger, Jourdan, Meijer de Haan, O'Conor, Verkade). C'est aussi un centre de ressources pour les chercheurs.",
+   "interet": "faible",
+   "statut": "deja",
+   "note": "Le musée est dans la fiche (ouvert en 1985)."
+  },
+  {
+   "id": "lbz-2005-i0119",
+   "page": "p. 81",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Le musée est né de l'obstination d'une « bande de têtus » de Pont-Aven qui se sont mis en tête, au début des années 1980, de le créer, dans une commune de 3 000 habitants seulement. Sa conservatrice, Catherine Puget, a gagné la confiance des collectionneurs privés et des musées publics ou étrangers, seule façon d'organiser régulièrement ces expositions. En 2005, l'auteur le dit « le plus visité des musées situés à l'ouest de Paris ».",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Le superlatif « le plus visité à l'ouest de Paris » est une affirmation de l'auteur, non vérifiée : à garder en anecdote attribuée (« selon Gildas Le Bozec, en 2005… »), pas en record."
+  },
+  {
+   "id": "lbz-2005-i0120",
+   "page": "p. 81",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    },
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Le chansonnier Théodore Botrel a créé en août 1905 la fête des Fleurs d'Ajonc, « la plus ancienne [fête folklorique] de Bretagne », qui se poursuit toujours ; une photo de 1911 le montre avec Léna, son épouse, recevant les reines des Fleurs d'Ajonc. Ses chansons ont été reprises en chœur à la fin des banquets pendant des décennies. Les bénéfices de la fête étaient redistribués aux nécessiteux de la paroisse (p. 103).",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Déjà dans l'anecdote « Botrel et les Fleurs d'Ajonc ». Nouveau : la photo de 1911 avec Léna et la redistribution des bénéfices aux pauvres de la paroisse."
+  },
+  {
+   "id": "lbz-2005-i0121",
+   "page": "p. 82",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Le billard du Café des Arts, à Pont-Aven, était une véritable institution. Sur une photo ancienne devant le café, les spécialistes reconnaissent Maufra (qui lit son journal), William Hunt (en casquette), Jourdan (avec sa longue pipe) et Chamaillard (assis sur le dossier du banc).",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Le Café des Arts n'est cité nulle part dans la fiche ni la réserve."
+  },
+  {
+   "id": "lbz-2005-i0122",
+   "page": "p. 82",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Les premiers à découvrir Pont-Aven, près de trente ans avant Gauguin, sont les Américains Robert Wylie et Henry Bacon, qui « lancent la station » auprès des artistes dans les années 1860. Vingt-cinq ans plus tard, ils étaient une cinquantaine quand Gauguin débarqua de la « patache » de Quimperlé.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Bacon (1864) dans la fiche ; Wylie dans une note de réserve. Attention : l'auteur glose « patache » par « navire de servitude de la douane », mais une patache désigne aussi une diligence (la fiche dit que Bacon voyageait en diligence vers Quimperlé). La glose du livre paraît douteuse : ne pas la reprendre. Écart léger aussi sur la chronologie : la fiche place la cinquantaine d'artistes vers 1870, le livre vers 1886."
+  },
+  {
+   "id": "lbz-2005-i0123",
+   "page": "p. 83",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "En 1905, Désiré Barbarin cumule à Pont-Aven les métiers nouveaux de garagiste et de loueur de voitures ; pour faire tourner sa boutique, il vend et répare aussi des machines à coudre, et fournit divers articles aux artistes peintres (photo de la boutique « Cycles Clément, Auto location, Articles pour artistes peintres, écrémeuses »).",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": ""
+  },
+  {
+   "id": "lbz-2005-i0124",
+   "page": "p. 83",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Après Gauguin, l'école se disperse : seuls Émile Jourdan (« bohème fauché »), Loiseau et Delavallée restent. Une « autre génération » prend le relais : Pierre-Eugène Clairin, Émile Compard, Ernest Correlleau, Fernand Daucho, Maurice Asselin, Victor Ménard.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Contexte."
+  },
+  {
+   "id": "lbz-2005-i0125",
+   "page": "p. 84",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Marcel Gonzalès fait le lien des années 1960 à la fin du siècle ; puis arrive une nouvelle vague (Marco Di Napoli, Carmelo de la Pinta, Gheeraerts, André Éven « le seul vrai natif de Pont-Aven », Judith Farro, Rode, Tirilly, Ghéroldi, Luc Le Beau, Loïc Barbotin, Patrice Cudennec, Christian Ruiz, Myriam Guiénaïzia, Robert Josset, Bernard Morinay…) et des galeristes. En 2005, une soixantaine de peintres sont établis à Pont-Aven, et l'on compte quelque soixante-dix artistes, ateliers, expositions ou galeries, « soit ni plus ni moins qu'à l'époque de Gauguin ».",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Chiffres datés (2005)."
+  },
+  {
+   "id": "lbz-2005-i0126",
+   "page": "p. 85",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Une trentaine de Pont-Avenistes amateurs (paysans, charcutiers, retraitées) se sont lancés dans la peinture : une « nouvelle école », le Hang'art, qui travaille dans des hangars ou des arrière-cuisines sur les hauteurs de Nizon, expose dans les ruelles du bourg et organise chaque année une fête des cabanes au bord de l'Aven.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "À vérifier : existe-t-il encore en 2026 ?"
+  },
+  {
+   "id": "lbz-2005-i0127",
+   "page": "p. 86",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Le poète Xavier Grall (billettiste à La Vie, Témoignage chrétien, Le Monde…) avait découvert Pont-Aven enfant, en vacances chez son oncle : il courait les grèves de Trégunc, Kerdruc, et rêvait devant le cimetière des vieux dundees, au fond de l'anse de Pouldohan.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Cimetière de bateaux de l'anse de Pouldohan (Trégunc) : trace sur place possible, à vérifier."
+  },
+  {
+   "id": "lbz-2005-i0128",
+   "page": "p. 86",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Dans les années 1970, les écrivains et artistes de la région se retrouvaient alternativement à l'auberge de Mme Guillerm et à l'hôtel de la Poste de Pont-Aven, chez Nicole … dite « Zikou » (nom de famille coupé dans le scan), véritables cafés littéraires. Autour de Grall et Glenmor gravitaient le photographe Thersiquel, Dédé Éven, Claude Huart, Marcel Gonzalès, Pierre Gilles ; s'y joignaient Paul Guimard et Benoîte Groult (Doëlan), l'ambassadeur Étienne Manac'h, Charles Le Quintrec (Moëlan-sur-Mer).",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": ""
+  },
+  {
+   "id": "lbz-2005-i0129",
+   "page": "p. 87",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Xavier Grall achète en 1967 une petite chaumière à Tréhubert, près de Trévignon (Trégunc), qu'il appelle « mon balcon sur la mer ». Trop petite pour sa femme Françoise et leurs cinq filles, il acquiert en 1974 Bossulan, dans la campagne de Nizon, où il aimait venir « nizonner ». C'est de Pont-Aven qu'il collaborait aux journaux parisiens. Citation : « J'ai désappris la ville. »",
+   "interet": "fort",
+   "statut": "contradiction",
+   "note": "La fiche (anecdote « Xavier Grall à Bossulan » et chronologie) dit : « En 1973, le poète Xavier Grall achète une vieille ferme à restaurer à Bossulan » ; le livre donne 1974. La chaumière de Tréhubert (1967) est nouvelle."
+  },
+  {
+   "id": "lbz-2005-i0130",
+   "page": "p. 87",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Le chanteur Glenmor (Émile Le Scanf, « Milig »), « semeur d'insoumission » et « passeur » pour la génération de Stivell, Servat et Dan ar Braz, a choisi Quimperlé pour jeter sa dernière ancre (« Et voici bien ma terre, la vallée de mes amours »). Quarante ans plus tôt, dans cette même ville, il avait reçu une volée de tomates d'anciens combattants venus siffler sa chanson Les Nations.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Glenmor absent de la fiche Quimperlé et de la réserve. Vrai nom (Émile Le Scanf) : connaissance générale, non écrit dans le livre (le livre dit « le grand Milig »)."
+  },
+  {
+   "id": "lbz-2005-i0131",
+   "page": "p. 87",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "Grall, croyant et intuitif, habitait près d'une chapelle ; Glenmor, philosophe « profondément athée », près d'un moulin. Leurs longues joutes chantées ou parlées sont comparées à un kan ha diskan (chant à répondre breton), jusqu'à la maladie de l'un d'eux.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Mot breton expliqué : kan ha diskan."
+  },
+  {
+   "id": "lbz-2005-i0132",
+   "page": "p. 88",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    },
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Pont-Aven a dédié à Xavier Grall une promenade suspendue au-dessus des rochers, le long des moulins ; Quimperlé a fait de même pour Glenmor, en remontant l'Ellé vers le Gorrequer et la Mothe. À lire en marchant : de Grall, Solo, Rires et pleurs de l'Aven, La Sône des pluies et des tombes ; de Glenmor, La Septième mort, Sables et dunes, Les Emblaves de la moisson.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Pont-Aven : la promenade Grall est déjà évoquée (« au bord de la rivière, une promenade et une stèle »), donc demi-nouveau. Quimperlé : la promenade Glenmor le long de l'Ellé est nouvelle et visible sur place."
+  },
+  {
+   "id": "lbz-2005-i0133",
+   "page": "p. 88",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ],
+   "text": "L'ambassadeur Étienne Manac'h habitait à Lezaven, près de Trémalo, où avait habité Gauguin.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "À vérifier : Gauguin a bien logé au manoir de Lezaven (1894, avec Seguin et O'Conor). Manac'h est cité en réserve, pas Lezaven."
+  },
+  {
+   "id": "lbz-2005-i0134",
+   "page": "p. 92",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "L'arrière-port, au pied des remparts, où plaisance et petite pêche cohabitent, était autrefois joliment baptisé « la Chambre », comme beaucoup de bons mouillages de Bretagne.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Nom absent de la fiche Concarneau."
+  },
+  {
+   "id": "lbz-2005-i0135",
+   "page": "p. 92",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Dès l'entrée de la Ville Close, l'ancienne chapelle du Portal a été tour à tour chapelle de la confrérie du Rosaire, dépôt de canons sous la Révolution, magasin, caserne, école de pêche, avant de devenir le musée de la Pêche.",
+   "interet": "moyen",
+   "statut": "contradiction",
+   "note": "La fiche dit : « Depuis 1961, l'ancien arsenal, bâti en 1846 dans la rue Vauban, abrite le musée de la Pêche. » Le livre fait du musée l'ancienne chapelle du Portal. Les deux peuvent coexister (bâtiments différents du même musée ?) : à vérifier avant usage."
+  },
+  {
+   "id": "lbz-2005-i0136",
+   "page": "p. 93",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "La petite chapelle de la Trinité, ancienne chapelle d'hôpital, avait deux salles à l'arrière qui permettaient aux malades de suivre la messe sans quitter leur lit. Elle fut ensuite école, salle syndicale, atelier d'artiste, scène de théâtre ou maison close selon les époques : faute de place entre les remparts, on réinventait sans cesse l'usage des lieux.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Déjà en anecdote (note 8). Détail nouveau : les deux salles des malades à l'arrière."
+  },
+  {
+   "id": "lbz-2005-i0137",
+   "page": "p. 93",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Le beffroi, posté en échauguette au-dessus de l'entrée de la Ville Close, donne l'heure à la ville depuis 1906 ; son cadran solaire porte la devise latine « Tempus fugit velut umbra », « le temps passe comme l'ombre ».",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Beffroi de 1906 déjà dans la fiche (légende photo) ; la devise du cadran solaire est nouvelle et visible sur place."
+  },
+  {
+   "id": "lbz-2005-i0138",
+   "page": "p. 93",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Photo des années 1900 (sortie de la messe sur le ravelin de la Ville Close) : au second plan, le bassin Pénéroff, port d'échouage des sardiniers, comblé à la fin des années 1930.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": ""
+  },
+  {
+   "id": "lbz-2005-i0139",
+   "page": "p. 94",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Le bac « Le Vachic », au Passage-Lanriec : une traversée pour trois francs six sous. Le bac à péage, longtemps tenu par un passeur privé, a été repris par la Ville. On dit que c'est « la croisière la plus courte et la moins chère de tout l'Atlantique Nord » (p. 97).",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Légende « Les Vachics du Passage » en réserve. La formule « croisière la plus courte de l'Atlantique Nord » est un dicton (« on dit que »), pas un record."
+  },
+  {
+   "id": "lbz-2005-i0140",
+   "page": "p. 94",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "L'enclos des remparts mesure 400 mètres de long et « une petite centaine » de large. Intra-muros, il ne reste que quelques rares habitants à l'année, mais une soixantaine de boutiques et de restaurants le long de la rue Vauban attirent un million de touristes par an (en 2005).",
+   "interet": "faible",
+   "statut": "contradiction",
+   "note": "La fiche dit : « Elle mesure 380 mètres dans sa plus grande longueur et 220 mètres dans sa plus grande largeur. » Écart sur la largeur (une centaine de mètres selon le livre, 220 selon la fiche) ; probablement largeur moyenne contre largeur maximale."
+  },
+  {
+   "id": "lbz-2005-i0141",
+   "page": "p. 94",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Selon l'auteur, Concarneau ne doit pas grand-chose à Vauban : les fortifications étaient en place depuis longtemps (certains soubassements remontent au Moyen Âge) quand le commissaire de Louis XIV entreprit de hérisser les frontières maritimes d'ouvrages de défense.",
+   "interet": "faible",
+   "statut": "deja",
+   "note": "Cohérent avec la fiche (Vauban inspecte vers 1680 et fait renforcer)."
+  },
+  {
+   "id": "lbz-2005-i0142",
+   "page": "p. 95",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    },
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    },
+    {
+     "kind": "fiche",
+     "id": "archipel-glenan"
+    }
+   ],
+   "text": "Au Grand Siècle, les fonds de baie comme Concarneau ont perdu leur importance au profit d'îles et de pointes : forts, fortins et corps de garde jalonnent la côte au Cabellou, à la pointe de la Jument, à Trévignon, à Raguénez, au Bélon, à Brigneau, à Merrien (le Houard) et au Pouldu, « sans omettre Fort Cigogne aux Glénan, le plus abouti ».",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Glénan : Fort Cigogne déjà très présent (deja). Pont-Aven (Trévignon, Raguénez) : corps de garde nouveaux pour la fiche."
+  },
+  {
+   "id": "lbz-2005-i0143",
+   "page": "p. 95",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Les murailles racontent cinq siècles d'art militaire : palissade de bois autour d'une motte féodale, puis défenses contre la sape, les arbalètes, catapultes et trébuchets ; les bombardes et canons ont raison des mâchicoulis ; les murs s'épaississent « jusqu'à 12 mètres », les bastions suppriment les angles morts. À chaque canon plus puissant monté sur les navires anglais, on rehaussait le mur, on ouvrait de nouvelles bouches à feu, on élargissait des archères et l'on bouchait des meurtrières devenues inutiles.",
+   "interet": "moyen",
+   "statut": "contradiction",
+   "note": "La fiche dit : « Ses remparts de granit, épais de 2,5 à 3 mètres ». Le livre dit que les murailles « s'épaississent jusqu'à 12 mètres » (peut-être à certains bastions ou terre-pleins) : chiffre à vérifier, ne pas l'utiliser tel quel."
+  },
+  {
+   "id": "lbz-2005-i0144",
+   "page": "p. 96",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Le fort, sur son îlot, n'en était pas pour autant imprenable malgré trois ponts-levis en zigzag à franchir : les Anglais y restèrent plus de trente ans, avant que Du Guesclin (« bientôt considéré comme un traître par les Bretons ») ne les en déloge en 1373 ; huguenots et catholiques s'y disputèrent au temps de la Ligue.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "1373 et l'occupation anglaise sont dans la fiche. Nouveau : les trois ponts-levis en zigzag. Remarque interne à la fiche : le récit dit « Bertrand Du Guesclin », la chronologie dit « Olivier Du Guesclin » (incohérence de la fiche elle-même, le livre ne tranche pas)."
+  },
+  {
+   "id": "lbz-2005-i0145",
+   "page": "p. 96",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    },
+    {
+     "kind": "fiche",
+     "id": "archipel-glenan"
+    }
+   ],
+   "text": "Le mousse Jean-Marie Furic permit à Jérôme Bonaparte d'échapper aux Anglais en louvoyant au milieu des écueils des Glénan, où l'escadre ennemie n'osa pas s'aventurer. Le Vétéran resta ensuite longtemps à Concarneau, le temps pour ses matelots « d'y faire souche ».",
+   "interet": "moyen",
+   "statut": "contradiction",
+   "note": "La fiche dit : « Un matelot qui connaît la côte, Jean-Marie Furic, le guide entre les rochers jusqu'à la baie de La Forêt. » Le livre fait de Furic un mousse et situe la manœuvre au milieu des écueils des Glénan. Le détail des marins du Vétéran qui font souche à Concarneau est nouveau."
+  },
+  {
+   "id": "lbz-2005-i0146",
+   "page": "p. 96",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Konk Kerne signifie « la conque, ou l'abri, de Cornouaille », son îlot offrant l'un des plus sûrs mouillages de la côte sud. Longtemps avant d'être la quatrième place forte du duché de Bretagne, le site avait séduit saint Guénolé, fondateur de la paroisse, dont les moines de Landévennec avaient établi un prieuré.",
+   "interet": "faible",
+   "statut": "deja",
+   "note": "Toponymie et prieuré déjà dans la fiche. « Quatrième place forte du duché » : nouveau, non vérifié."
+  },
+  {
+   "id": "lbz-2005-i0147",
+   "page": "p. 97",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Certains soubassements des maisons de la Ville Close sont encore imbibés de saumure et troués de « souillards », trous où l'on fichait les madriers servant à presser les sardines.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Trace visible sur place (critère « sur place »). Aucun résultat pour « souillard » dans la fiche, la réserve ou les enrichissements."
+  },
+  {
+   "id": "lbz-2005-i0148",
+   "page": "p. 97",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Les noms de lieux racontent l'histoire : porte au Vin, tour du Maure, carré des Larrons dans la Ville Close ; ailleurs le quai Russe, la cale aux Voleurs, le quai Nul ou la rue Soupe-à-l'Eau.",
+   "interet": "faible",
+   "statut": "deja",
+   "note": "Plusieurs noms déjà dans la fiche."
+  },
+  {
+   "id": "lbz-2005-i0149",
+   "page": "p. 97",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Depuis le chemin de ronde : port de pêche au nord, ville du XIXe à l'ouest, pontons de plaisance au sud, quartier du Passage-Lanriec à l'est, où vivaient les familles de pêcheurs. À l'entrée, la maison du gouverneur en pierre de taille et le logis du major à pans de bois, tous deux rénovés.",
+   "interet": "faible",
+   "statut": "deja",
+   "note": ""
+  },
+  {
+   "id": "lbz-2005-i0150",
+   "page": "p. 98",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "« Ba-cy-rouge » : le rempart (ici avec une tourelle de balisage rouge) se teinte d'ocre pour signifier au bateau qui rentre qu'il doit le laisser à bâbord (moyen mnémotechnique : bâbord, rouge). À l'arrière-plan, la « verrue » de l'ancien hôpital devait disparaître.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Formule mnémotechnique des marins ; la tourelle rouge au pied des remparts est visible sur place."
+  },
+  {
+   "id": "lbz-2005-i0151",
+   "page": "p. 98",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Au musée de la Pêche : des centaines d'objets de marine, sabots-bottes, une aiguière (?) impériale du prince Jérôme, guindeaux, grappins, moteurs Diesel, outils de matelotage, filets droits et sennes tournantes, un recueil de cartes de 1691 (le Neptune françois), plus de cent maquettes de navires. La visite s'achève sur le chalutier classique Hémérica, amarré à l'abri des remparts.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Objet du prince Jérôme : mot coupé dans le scan (« aig…riale »). Musée fermé pour travaux jusqu'en 2027 : collections à vérifier."
+  },
+  {
+   "id": "lbz-2005-i0152",
+   "page": "p. 100",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "La saga de la pêche : la sardine d'abord, avec 300 chaloupes « minaouët » à la Révolution ; saumurage et pressage jusqu'à la première friterie-conserverie en 1851 ; 2 000 ouvrières à la Belle Époque ; grande famine de 1905.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "1851 et 2 000 ouvrières (1900) déjà dans la fiche. Nouveau : 300 chaloupes à la Révolution, mot « minaouët » (non expliqué par le livre). Grande famine de 1905 : liée à la crise sardinière, déjà évoquée avec les Filets bleus."
+  },
+  {
+   "id": "lbz-2005-i0153",
+   "page": "p. 100",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Le thon ensuite : pêché à la perche sous voile, puis à l'appât vivant par les canneurs dans les années 1950 ; les capitaines descendent jusqu'au golfe de Guinée, puis l'océan Indien, avec des senneurs congélateurs tropicaux de 70 à 110 mètres. En 2005, la totalité de la flotte thonière océanique française est concarnoise, et plus de 450 familles de la région en vivent.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "La fiche dit « la plus grande partie de la flotte française de pêche au thon tropical » (années 1970). Le livre dit « la totalité » (2005). Pas une vraie contradiction (dates différentes)."
+  },
+  {
+   "id": "lbz-2005-i0154",
+   "page": "p. 101",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Depuis la Seconde Guerre mondiale, de grandes familles d'armateurs (Goalabré, Nicot, Dhellemmes) mènent la pêche semi-industrielle de la mer Celtique à l'Irlande, au banc de Porcupine et au nord de l'Écosse, en chalutant par plus de 1 000 mètres de fond : lotte (baudroie), raie, lieu, cabillaud, églefin, mais aussi brosme, lingue, sabre, siki, cardine, mostelle.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": ""
+  },
+  {
+   "id": "lbz-2005-i0155",
+   "page": "p. 102",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Le marinarium, face au large, dépend du Muséum national d'histoire naturelle et du Collège de France ; c'est là qu'au milieu du XIXe siècle le professeur Coste fonda « le premier centre au monde de recherche sur la mer ». Une légende de photo parle du « plus vieux laboratoire de biologie marine au monde ».",
+   "interet": "faible",
+   "statut": "deja",
+   "note": "Déjà dans la fiche (record et texte)."
+  },
+  {
+   "id": "lbz-2005-i0156",
+   "page": "p. 102",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Concarneau devient à la fin du XIXe siècle une station balnéaire mondaine (plages de la Corniche, villas), au temps des vélocipèdes ; ses premiers touristes, artistes, gens de lettres, poètes ou chansonniers, émus par la misère qui frappe les familles de marins après la disparition de la sardine, créent en septembre 1905 la fête de bienfaisance des Filets bleus. Les « vrais » Concarnois, ceux nés en Ville Close, y restent très attachés.",
+   "interet": "faible",
+   "statut": "deja",
+   "note": "Filets bleus 1905 déjà dans la fiche."
+  },
+  {
+   "id": "lbz-2005-i0157",
+   "page": "p. 103",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Autres buts de promenade : anciennes conserveries transformées, le Cabellou, l'église Notre-Dame-de-Lorette à Lanriec, le château de Keriolet, le quartier de la Croix avec son ancienne criée au thon, sa chapelle et son petit phare blanc.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": ""
+  },
+  {
+   "id": "lbz-2005-i0158",
+   "page": "p. 104",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "La criée, « fonds de commerce de la ville » : chaque nuit, les chalutiers hauturiers de 25 à 38 m (verts avec le « N » de l'armement Nicot, orange avec le « DLM » de Dhellemmes) vendent poissons et langoustines au petit matin ; les bolincheurs débarquent sardines et anchois. L'après-midi, le port est étrangement mort : les 400 pêcheurs sont en mer.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Couleurs des armements : détail repérable sur place (si toujours d'actualité)."
+  },
+  {
+   "id": "lbz-2005-i0159",
+   "page": "p. 105",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Une vingtaine de mareyeurs travaillent le poisson, y compris celui débarqué à Lorient, Erquy ou au Guilvinec (environ 300 employés de marée). Ratio traditionnel des ports de pêche : un emploi en mer, quatre à terre.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": ""
+  },
+  {
+   "id": "lbz-2005-i0160",
+   "page": "p. 105",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Dans le sillage des chantiers Piriou, la construction navale a survécu à la grande crise de la pêche de 1993-1994 en se diversifiant (thoniers de 80 m pour l'océan Indien, supplies pétroliers, remorqueurs, palangriers de 45 m pour les quarantièmes rugissants…). Une cale sèche de 120 mètres a été construite récemment (vers 2005), cofinancée par la vingtaine d'entreprises du port (un millier d'ouvriers). Le meilleur point de vue sur le port est le grand pont qui enjambe le Moros.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": ""
+  },
+  {
+   "id": "lbz-2005-i0161",
+   "page": "p. 105",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "À l'arrière du port, au fond de l'estuaire (le Moros), un « charmant château de fée » et une tour de guet qui permettait de surveiller les élevages d'huîtres et d'éviter les chapardages.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Lieu non nommé dans le livre : à identifier (Moros, Concarneau)."
+  },
+  {
+   "id": "lbz-2005-i0162",
+   "page": "p. 108",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Quimperlé, ville des trois rivières (Ellé, Isole, Laïta) ; son nom vient du breton kemper, « confluent ». Un petit bras passe de l'Ellé à l'Isole quelques centaines de mètres avant leur vraie jonction : le confluent forme ainsi une île complète, douve naturelle qui servit aux bâtisseurs du premier château.",
+   "interet": "faible",
+   "statut": "deja",
+   "note": "Déjà dans la fiche (kemper, île, douves)."
+  },
+  {
+   "id": "lbz-2005-i0163",
+   "page": "p. 108",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Ville-frontière entre Osismes et Vénètes, Quimperlé concentrait trois voies romaines venues de Quimper, de Concarneau et de Carhaix, qui filaient vers Vannes après avoir franchi l'Ellé. Selon l'auteur, cette frontière gauloise s'entend encore : passé le pont Lovignon, on quitte l'accent cornouaillais pour les « chuintances chantantes » du vannetais.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Osismes/Vénètes et voies romaines absents de la fiche. L'image de l'accent est une remarque de l'auteur (à attribuer)."
+  },
+  {
+   "id": "lbz-2005-i0164",
+   "page": "p. 108",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Le pont Lovignon, quelques centaines de mètres avant le confluent, est « joliment baptisé pont fleuri ». Il date du XVe siècle, c'est le plus ancien de la ville, et il s'appuyait autrefois sur deux tours des remparts (p. 113).",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Pont Lovignon / pont Fleuri déjà dans la fiche. Nouveau : XVe siècle, plus ancien pont de la ville, appuyé sur deux tours des remparts."
+  },
+  {
+   "id": "lbz-2005-i0165",
+   "page": "p. 109",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Quimperlé a deux villes : la haute, sur la montagne Saint-Michel, plus campagnarde ou ouvrière ; la basse, au premier franchissement de l'estuaire, là où la marée cesse de se faire sentir, plus bourgeoise et plus souvent inondée. Les banques, la Poste et les services publics ont presque tout dû avoir en double, un en bas, un en haut.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Ville haute/basse déjà dans la fiche. Nouveau : les services en double."
+  },
+  {
+   "id": "lbz-2005-i0166",
+   "page": "p. 109",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Vers les Gorrets : en breton « les pêcheries », car c'est là qu'on piégeait les saumons. Quimperlé reste un haut lieu de la pêche sportive au saumon. Le moulin des Gorrets, ancienne pêcherie à saumons, fut tour à tour tannerie, moulin à papier, à betterave à sucre et à farine (p. 113).",
+   "interet": "fort",
+   "statut": "deja",
+   "note": "La fiche parle des pêcheries « gored » de l'abbaye (jusqu'à 8 000 saumons par an). Nouveau : le lieu-dit les Gorrets et le moulin des Gorrets aux usages successifs (trace sur place)."
+  },
+  {
+   "id": "lbz-2005-i0167",
+   "page": "p. 110",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Sainte-Croix, joyau de l'art roman (XIe-XIIe), peut-être le plus beau spécimen de Bretagne sur plan circulaire, comme le Saint-Sépulcre de Jérusalem. Quatre piliers monumentaux, discrètement dissimulés, soutiennent la coupole qui culmine à près de 20 mètres ; certaines arcades sont rétrécies en trompe-l'œil pour donner l'illusion de profondeur. La chapelle absidiale a onze fenêtres en plein cintre.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Plan circulaire et Saint-Sépulcre dans la fiche. Nouveau : coupole à près de 20 m, arcades en trompe-l'œil, onze fenêtres de l'abside."
+  },
+  {
+   "id": "lbz-2005-i0168",
+   "page": "p. 110",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "À part l'abside et la crypte, tout a dû être reconstruit à la fin du XIXe siècle après l'effondrement du clocher central en 1862.",
+   "interet": "faible",
+   "statut": "deja",
+   "note": ""
+  },
+  {
+   "id": "lbz-2005-i0169",
+   "page": "p. 111",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Le retable Renaissance de pierre blanche, adossé à la façade, faisait partie d'un ancien jubé sculpté par des artistes italiens en 1541 (Christ en gloire, Pères de l'Église, Vierge, Vertus, Apôtres, Évangélistes, Prophètes). Le tuffeau venait de Touraine et de Saintonge, par les gabarres avec lesquelles l'abbaye entretenait des relations régulières.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Retable de 1541 dans la fiche (« commandé en 1541 »). Nouveau (à vérifier) : ancien jubé, artistes italiens, tuffeau apporté par gabarres."
+  },
+  {
+   "id": "lbz-2005-i0170",
+   "page": "p. 111",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "La crypte romane du début du XIe siècle a trois petites nefs, des chapiteaux tous différents ; deux piliers sont faits de quatre colonnes soudées à la base et nettement séparées au sommet. Elle abrite le tombeau de Gurloës (base contemporaine de la crypte), deux gisants du XVe siècle et une mise au tombeau du XVIe.",
+   "interet": "faible",
+   "statut": "deja",
+   "note": "Déjà dans la fiche. Détail des piliers à quatre colonnes nouveau."
+  },
+  {
+   "id": "lbz-2005-i0171",
+   "page": "p. 112",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Rue Dom-Morice, au n° 9, une maison de guingois à encorbellements et colombages : un joueur de cornemuse est sculpté sur l'un des poteaux qui soutiennent le pignon, et l'on voit au rez-de-chaussée la minuscule « vitrine » de l'ancienne boutique. Dans la même rue, la maison des Archers abrite un petit musée de l'histoire de la ville et des costumes.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Joueur de cornemuse sculpté et vitrine : détails à voir sur place, absents de la fiche (qui décrit surtout la maison des Archers au n° 7)."
+  },
+  {
+   "id": "lbz-2005-i0172",
+   "page": "p. 113",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Rue Brémond-d'Ars : trois maisons à encorbellements et pans de bois alignées, construites par une famille bourgeoise enrichie dans le commerce du vin ; les ruines de Saint-Colomban, avec son échoppe attenante, son porche roman et des pigeons dans les étages gothiques ; l'ancien tribunal du Présidial (auditoire).",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "La fiche cite la rue et Saint-Colomban, pas les trois maisons du négoce du vin ni le Présidial."
+  },
+  {
+   "id": "lbz-2005-i0173",
+   "page": "p. 113",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "En ville basse : halles de brique et de métal de la seconde moitié du XIXe siècle, pont trapu sur l'Isole, cloître du XVIIe. En ville haute, Notre-Dame de l'Assomption (nef du XIIIe, le reste surtout du XVe) a deux porches, dont le plus beau, chose inhabituelle, est tourné vers le nord ; charpente lambrissée, sablières sculptées, deux statues de la Vierge du XVe.",
+   "interet": "faible",
+   "statut": "deja",
+   "note": ""
+  },
+  {
+   "id": "lbz-2005-i0174",
+   "page": "p. 114",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Personnages de Quimperlé : Théodore Hersart de La Villemarqué (1815-1895), statue place Lovignon et collège à son nom ; Dom Morice (1693-1750), bénédictin, auteur d'une Histoire de Bretagne de référence ; Matilin an Dall (Mathurin Furic, 1789-1859), aveugle de naissance selon le livre, « le plus grand sonneur de tous les temps », qui joua devant Louis-Philippe et Napoléon III.",
+   "interet": "moyen",
+   "statut": "contradiction",
+   "note": "Matilin an Dall : la fiche dit « Devenu aveugle après la variole » ; le livre dit « aveugle de naissance ». La Villemarqué et Dom Morice : déjà dans la fiche."
+  },
+  {
+   "id": "lbz-2005-i0175",
+   "page": "p. 114",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Claude Hervo (1766-1809), fils d'un notaire de Quimperlé engagé dans les armées de la Révolution, colonel en 1800, puis général de brigade et baron d'Empire.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Absent de la fiche et de la réserve."
+  },
+  {
+   "id": "lbz-2005-i0176",
+   "page": "p. 114",
+   "dests": [],
+   "text": "Le Pouldu (Clohars-Carnoët) : la « barre » de la Laïta, de mauvaise réputation (ici la tourelle Men Du dans les déferlantes), limite l'accès au port du Bas-Pouldu aux marins du pays et aux plaisanciers les plus expérimentés.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Hors fiches (concerne aussi l'embouchure de la Laïta, voir quimperle)."
+  },
+  {
+   "id": "lbz-2005-i0177",
+   "page": "p. 114",
+   "dests": [],
+   "text": "Doëlan (Clohars-Carnoët) : la digue casse la houle pour abriter au fond de la ria un port sûr, protégé des tempêtes d'hiver (photo « Môle du port de Doëlan »).",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Hors fiches."
+  },
+  {
+   "id": "lbz-2005-i0178",
+   "page": "p. 4e de couverture",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    },
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    },
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Présentation : entre Concarneau et Quimperlé, le pays de Pont-Aven, « pays des peintres » ; l'auteur Gildas Le Bozec s'attarde sur les trois villes qui ponctuent ce pays ; photos de Michel Thersiquel, natif du pays.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Contexte bibliographique."
+  }
+ ],
+ "photos": [
+  {
+   "id": "lbz-2005-p001",
+   "page": "p. 8",
+   "kind": "photo",
+   "caption": "Chatoiement dans l'anse Saint-Laurent à marée montante",
+   "shows": "Reflets du soleil sur l'eau de l'anse Saint-Laurent (Concarneau), sous des branches.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p002",
+   "page": "p. 12",
+   "kind": "photo",
+   "caption": "Trévignon — L'œil braqué vers le large, le phare de Trévignon, guetteur de lumière, bien carré, bien calé.",
+   "shows": "La tour carrée du feu de Trévignon (Trégunc), peinte en vert avec le nom TREVIGNON, entre deux gros rochers de granit.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p003",
+   "page": "p. 13",
+   "kind": "photo",
+   "caption": "Pointe de Trévignon — Le polyèdre orangé aux rondeurs massives, délicatement posé en équilibre sur l'estran…",
+   "shows": "Un gros bloc de granit en équilibre sur les rochers de la pointe de Trévignon, mer et ciel d'orage.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p004",
+   "page": "p. 10",
+   "kind": "photo",
+   "caption": "L'Aven Poulgwin",
+   "shows": "Un vieux canot de bois noir (immatriculé GV) échoué sur la rive de l'Aven à Poulgwin, à marée basse.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p005",
+   "page": "p. 18",
+   "kind": "photo",
+   "caption": "Beg ar Vechen - Névez",
+   "shows": "Silhouette du feu de Beg ar Vechen et de la côte de Port-Manec'h, derrière des branches de prunellier en fleurs.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p006",
+   "page": "p. 19",
+   "kind": "photo",
+   "caption": "Étangs de Trévignon - Trégunc",
+   "shows": "Roselière au bord d'un étang de Trévignon, maison blanche au fond.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p007",
+   "page": "p. 22",
+   "kind": "photo",
+   "caption": "Port de Kerdruc - Carénage",
+   "shows": "Deux pêcheurs avec des canots bleus et rouges à Kerdruc, sur l'Aven.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p008",
+   "page": "p. 25",
+   "kind": "photo",
+   "caption": "Rives de l'Aven - Penquernéo (Penquerneau)",
+   "shows": "Petite anse rocheuse et barques sur l'Aven.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p009",
+   "page": "p. 27",
+   "kind": "photo",
+   "caption": "Aven — Coefficient 114 : la rivière retient son souffle avant de remonter.",
+   "shows": "Bancs de sable et rochers de l'Aven à très grande marée basse.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p010",
+   "page": "p. 28",
+   "kind": "photo",
+   "caption": "Plage de Port Manec'h — Le charme et l'élégance de la Belle Époque lui vont si bien.",
+   "shows": "Les cabines de bain blanches numérotées de Port-Manec'h et des dériveurs sur le sable.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p011",
+   "page": "p. 29",
+   "kind": "photo",
+   "caption": "Port Manec'h — Le feu de Beg ar Vechen, qui philosophe à l'entrée de l'Aven…",
+   "shows": "Le phare blanc à lanterne rouge de Beg ar Vechen ; plage de Port-Manec'h bondée en août, cabines et catamaran.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p012",
+   "page": "p. 30",
+   "kind": "photo",
+   "caption": "Étangs de Trégunc — … dans ces « loc'hiou » où l'eau rend visite à la terre.",
+   "shows": "Étangs de Trévignon : roseaux, cygne, maisons au fond.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p013",
+   "page": "p. 31",
+   "kind": "photo",
+   "caption": "Étangs de Trégunc",
+   "shows": "Vue large d'un étang et de ses prés humides.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p014",
+   "page": "p. 32",
+   "kind": "photo",
+   "caption": "Clohars-Carnoët - Site abbatial de Saint-Maurice — La Laïta se prélasse et se méandre… devant Saint-Maurice.",
+   "shows": "Promeneurs sur un banc sous un grand arbre, au bord de la Laïta et de ses îlots.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p015",
+   "page": "p. 33",
+   "kind": "photo",
+   "caption": "Clohars-Carnoët - Site abbatial de Saint-Maurice",
+   "shows": "Arcades gothiques et chapiteaux de l'abbaye Saint-Maurice ; vieux muret au bord de la Laïta.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p016",
+   "page": "p. 34",
+   "kind": "photo",
+   "caption": "Campagne de Kerdruc",
+   "shows": "Gros bloc de granit moussu près d'un arbre et d'un muret de pierres debout, à Kerdruc (Névez).",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p017",
+   "page": "p. 35",
+   "kind": "photo",
+   "caption": "Rivière de l'Aven / Anse de Poulgwin",
+   "shows": "Rochers sur l'Aven avec un manoir en arrière-plan ; blocs arrondis dans l'anse de Poulgwin.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p018",
+   "page": "p. 37",
+   "kind": "photo",
+   "caption": "Du côté de Port Manec'h / Névez Trégunc - Maisons pierres debout / Village de Kerascoët — Alignées comme à la parade, les « min zao » rythment les façades.",
+   "shows": "Chaumières aux murs de grandes dalles de granit dressées (min zao), porte bleue ; chaumières de Kerascoët.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p019",
+   "page": "p. 38",
+   "kind": "photo",
+   "caption": "Entre Trévignon et Port Manec'h",
+   "shows": "Deux croix de granit sur un rocher et au bord d'un chemin.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p020",
+   "page": "p. 39",
+   "kind": "photo",
+   "caption": "Pays de Quimperlé",
+   "shows": "Une croix de chemin couverte de lichen.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p021",
+   "page": "p. 40",
+   "kind": "photo",
+   "caption": "Chapelle de Trémalo — Monstre grimaçant d'une sablière polychrome surgissant du mur.",
+   "shows": "Tête de monstre sculptée au bout d'une sablière de la chapelle de Trémalo.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p022",
+   "page": "p. 41",
+   "kind": "photo",
+   "caption": "Nizon - Calvaire — Au pied du calvaire du Christ Vert, au fût écoté, la Vierge penche son visage douloureux sur son Fils…",
+   "shows": "Statues de granit du calvaire de Nizon : Vierge de pitié, Marie-Madeleine, évêque et saint.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p023",
+   "page": "p. 42",
+   "kind": "photo",
+   "caption": "Chapelle de Kergornet - Nizon",
+   "shows": "Chapelle de granit à clocher ajouré, au milieu des prés",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p024",
+   "page": "p. 43",
+   "kind": "photo",
+   "caption": "Keriolet - Concarneau",
+   "shows": "Sculpture de chien sur un pilier, banderole « Cave canem »",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p025",
+   "page": "p. 52",
+   "kind": "photo",
+   "caption": "Rivière de la Laïta",
+   "shows": "Bancs de vase et reflets sur la Laïta",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p026",
+   "page": "p. 53",
+   "kind": "photo",
+   "caption": "Fontaine près de Saint-Maurice",
+   "shows": "Petite fontaine voûtée et auge de pierre sous les feuilles mortes",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p027",
+   "page": "p. 54",
+   "kind": "photo",
+   "caption": "Clohars-Carnoët - Site abbatial de Saint-Maurice",
+   "shows": "Sous-bois d'automne et pelouse du site abbatial",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p028",
+   "page": "p. 55",
+   "kind": "photo",
+   "caption": "Toulfoën",
+   "shows": "Allée forestière entre deux rangées de haute futaie",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p029",
+   "page": "p. 56",
+   "kind": "photo",
+   "caption": "Le Hénan - Névez",
+   "shows": "Chaussée et bâtiment du moulin à marée du Hénan au bord de l'Aven",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p030",
+   "page": "p. 57",
+   "kind": "photo",
+   "caption": "Keriolet - Concarneau",
+   "shows": "Façade néo-gothique du château de Keriolet",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p031",
+   "page": "p. ~p. 64",
+   "kind": "photo",
+   "caption": "Le Christ Jaune",
+   "shows": "Détail en gros plan du bois peint (Christ de Trémalo)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p032",
+   "page": "p. 66",
+   "kind": "photo",
+   "caption": "Moulin du Grand Poulgwin",
+   "shows": "Roue à aubes, maisons et boutiques Galettes de Pont-Aven / Traou Mad au bord de l'Aven",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p033",
+   "page": "p. 67",
+   "kind": "photo",
+   "caption": "Port de Pont-Aven",
+   "shows": "Port à marée basse, voiliers échoués ; en médaillon la devanture Traou Mad « Fabricant depuis 1920 »",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p034",
+   "page": "p. 68",
+   "kind": "photo",
+   "caption": "Port de Pont-Aven",
+   "shows": "Vieux gréements à quai ; carcasse de bateau envahie de végétation (légende « Pont-Aven »)",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p035",
+   "page": "p. 69",
+   "kind": "photo",
+   "caption": "Port de Pont-Aven",
+   "shows": "Chasse-marée aux voiles cachou (La Belle-Angèle probablement) ; eaux vives de l'Aven entre les rochers",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p036",
+   "page": "p. 70",
+   "kind": "photo",
+   "caption": "Pont-Aven - Vue depuis le bois d'Amour ; Bois d'Amour",
+   "shows": "Toits de la ville vus du Bois d'Amour ; allée du Bois d'Amour en automne",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p037",
+   "page": "p. 72",
+   "kind": "photo",
+   "caption": "Carénage - Pont-Aven ; Pont-Aven - Moulin de la Porte-Neuve",
+   "shows": "Photo ancienne du dundee Pourquoi-Pas au carénage ; roue du moulin de la Porte-Neuve",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p038",
+   "page": "p. 73",
+   "kind": "photo",
+   "caption": "Port de Pont-Aven",
+   "shows": "Photo ancienne : portefaix chargeant des charrettes au port",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p039",
+   "page": "p. 75",
+   "kind": "photo",
+   "caption": "Rivière de l'Aven",
+   "shows": "Reflets dorés sur l'Aven",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p040",
+   "page": "p. 76",
+   "kind": "photo",
+   "caption": "Chez Gloanec",
+   "shows": "Photo de 1886 : artistes posant devant la pension Gloanec",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p041",
+   "page": "p. 77",
+   "kind": "photo",
+   "caption": "Pont-Aven - 1907",
+   "shows": "Sortie de noce sur une place, hommes et femmes en costume",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p042",
+   "page": "p. 78",
+   "kind": "photo",
+   "caption": "La Bonne Hôtesse - Pont-Aven. Julia Guillou, en compagnie de ses chiens et de sa jument…",
+   "shows": "Julia Guillou devant une porte, avec une jument et des chiens",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p043",
+   "page": "p. 79",
+   "kind": "photo",
+   "caption": "Pont-Aven. La plaque du souvenir apposée sur l'ancienne pension Gloanec.",
+   "shows": "Plaque de granit et médaillon de bronze au profil de Gauguin",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p044",
+   "page": "p. 80",
+   "kind": "photo",
+   "caption": "Jour de foire - Pont-Aven. Femmes en coiffes et hommes en blouses, un jour de marché aux bestiaux devant l'hôtel Julia…",
+   "shows": "Foire aux bestiaux, vaches pie-noir, coiffes",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p045",
+   "page": "p. 81",
+   "kind": "photo",
+   "caption": "Théodore Botrel… Dorig et Léna, son épouse, reçoivent les reines des Fleurs d'Ajonc en 1911.",
+   "shows": "Botrel, sa femme et quatre jeunes femmes en costume",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p046",
+   "page": "p. 82",
+   "kind": "photo",
+   "caption": "Café des Arts - Pont-Aven. Le billard du Café des Arts était une véritable institution…",
+   "shows": "Peintres attablés devant le Café des Arts",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p047",
+   "page": "p. 83",
+   "kind": "photo",
+   "caption": "Pont-Aven. En 1905, Désiré Barbarin cumulait les nouveaux métiers de garagiste et de loueur de voitures…",
+   "shows": "Boutique Barbarin et automobile immatriculée 463-L4",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p048",
+   "page": "p. 89",
+   "kind": "photo",
+   "caption": "Sur les rives de l'Aven",
+   "shows": "Chaos de rochers moussus et chemin en sous-bois au bord de l'Aven",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-aven"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p049",
+   "page": "p. ~ p. 90",
+   "kind": "photo",
+   "caption": "Le port de Concarneau",
+   "shows": "Coques de chalutiers rouillés au soleil couchant",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p050",
+   "page": "p. 92",
+   "kind": "photo",
+   "caption": "Le port de Concarneau. Au pied des remparts, plaisance et petite pêche font bon ménage. Cet arrière-port… était autrefois joliment baptisé La Chambre.",
+   "shows": "Remparts de la Ville Close, voiliers et le caseyeur Men-Du",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p051",
+   "page": "p. 93",
+   "kind": "photo",
+   "caption": "La Ville-Close. Peut-être l'heure de la sortie de la messe, dans les années 1900, sur le ravelin de la Ville-Close. Au second plan, le bassin Pénéroff, port d'échouage des sardiniers, comblé à la fin des années trente.",
+   "shows": "Photo ancienne de l'entrée de la Ville Close et du quai",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p052",
+   "page": "p. 94",
+   "kind": "photo",
+   "caption": "Les remparts. Le bac « Le Vachic », au Passage-Lanriec. Une traversée pour trois francs six sous.",
+   "shows": "Remparts et bac",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p053",
+   "page": "p. 94",
+   "kind": "photo",
+   "caption": "La Ville-Close - Rue Vauban. Aller-retour obligatoire de toute visite de la ville…",
+   "shows": "Rue Vauban bondée",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p054",
+   "page": "p. 95",
+   "kind": "photo",
+   "caption": "La Ville-Close / Les remparts. Tel un chroniqueur pétrifié, les murailles racontent… cinq siècles d'évolution de l'art militaire.",
+   "shows": "Porte d'entrée à fronton et chemin de ronde",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p055",
+   "page": "p. 96",
+   "kind": "photo",
+   "caption": "Le marché. Le marché rythme toujours le vendredi, devant les halles.",
+   "shows": "Marché devant les halles de Concarneau",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p056",
+   "page": "p. 97",
+   "kind": "photo",
+   "caption": "Face au port / La Ville-Close. Chaque recoin de la ville a sa petite histoire à raconter.",
+   "shows": "Maisons à pans de bois, galerie Gloux, puits à dôme de la cour du Gouvernement",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p057",
+   "page": "p. 98",
+   "kind": "photo",
+   "caption": "Les remparts. Ba-cy-rouge. Le rempart se teinte d'ocre pour signifier au [bateau] rentrant qu'il doit le laisser à bâbord…",
+   "shows": "Tourelle rouge au pied des remparts",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p058",
+   "page": "p. 98",
+   "kind": "photo",
+   "caption": "Dans la Ville-Close. La Ville-Close conserve la mémoire des marins…",
+   "shows": "Salle voûtée en pierre",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p059",
+   "page": "p. 99",
+   "kind": "photo",
+   "caption": "Slipway. D'or et de lumière.",
+   "shows": "Carénage du chalutier Beau Vallon de Concarneau",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p060",
+   "page": "p. 100",
+   "kind": "photo",
+   "caption": "Conserverie Gonidec - Les mouettes d'Arvor. L'économie de la ville a longtemps été essentiellement basée sur la sardine.",
+   "shows": "Sardines alignées sur grilles",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p061",
+   "page": "p. 101",
+   "kind": "photo",
+   "caption": "Port de pêche. L'épopée du thon s'est progressivement déplacée du golfe de Gascogne vers les côtes d'Afrique, puis l'océan Indien.",
+   "shows": "Jeune marin portant des thons",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p062",
+   "page": "p. 102",
+   "kind": "photo",
+   "caption": "La ville close",
+   "shows": "Meurtrière ogivale ouvrant sur l'eau",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p063",
+   "page": "p. 103",
+   "kind": "photo",
+   "caption": "Le port. Le « Simplon », de l'armement Dhellemmes, sort du port… En arrière-plan, le plus vieux laboratoire de biologie marine au monde.",
+   "shows": "Chalutier rouge, feu vert et station de biologie marine",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p064",
+   "page": "p. 104",
+   "kind": "photo",
+   "caption": "Petite pêche. La bolinche poursuit la tradition de la pêche à la sardine ou à l'anchois.",
+   "shows": "Bolincheurs déchargeant des sardines à l'épuisette",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p065",
+   "page": "p. 105",
+   "kind": "photo",
+   "caption": "Conserverie Gonidec - Les mouettes d'Arvor / Les chantiers Piriou",
+   "shows": "Ouvrières de conserverie ; soudure et peinture de coques",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p066",
+   "page": "p. ~ p. 106",
+   "kind": "photo",
+   "caption": "Quimperlé",
+   "shows": "Façade à pans de bois et poteau sculpté",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p067",
+   "page": "p. 108",
+   "kind": "photo",
+   "caption": "Quimperlé. Quelques centaines de mètres avant le confluent de l'Ellé et de l'Isole, le pont Lovignon, joliment baptisé « pont fleuri ».",
+   "shows": "Pont Lovignon et maisons",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p068",
+   "page": "p. 108",
+   "kind": "photo",
+   "caption": "Rives de la Laïta. L'eau douce se prélasse aux abords de Toulfoën, avant d'aller se saumurer dans l'Atlantique.",
+   "shows": "Berge boisée de la Laïta à Toulfoën",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p069",
+   "page": "p. 109",
+   "kind": "photo",
+   "caption": "Vue de la Haute-Ville. Joyau de l'art roman en Bretagne, Sainte-Croix, vue des escarpements de la Haute-Ville.",
+   "shows": "Coupole et clocher de Sainte-Croix",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p070",
+   "page": "p. 109",
+   "kind": "photo",
+   "caption": "Vers les Gorrêts, en breton « les pêcheries », car c'est là qu'on piégeait les saumons…",
+   "shows": "Rivière et jardins vers les Gorrets",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p071",
+   "page": "p. 110",
+   "kind": "photo",
+   "caption": "L'abbatiale / Mise au tombeau. Outre la rareté de sa forme ronde… bâtie sur une crypte du XIe siècle.",
+   "shows": "Chevet rond de Sainte-Croix ; Mise au tombeau",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p072",
+   "page": "p. 111",
+   "kind": "photo",
+   "caption": "Notre-Dame - Place Saint-Michel",
+   "shows": "Voussure sculptée d'un portail de Notre-Dame de l'Assomption",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p073",
+   "page": "p. 112",
+   "kind": "photo",
+   "caption": "Rue Dom-Morice - Quimperlé. Tout l'équilibre de l'architecture médiévale…",
+   "shows": "Maison à encorbellement, rez-de-chaussée en pierre",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p074",
+   "page": "p. 113",
+   "kind": "photo",
+   "caption": "Les halles. Les halles ont retrouvé tout leur pimpant. / Quimperlé : Cinq siècles de secrets de familles…",
+   "shows": "Pignon vitré et horloge des halles ; fenêtre à barreaux",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ]
+  },
+  {
+   "id": "lbz-2005-p075",
+   "page": "p. 1re de couverture",
+   "kind": "photo",
+   "caption": "(sans légende)",
+   "shows": "Vieux bateau GV 233 échoué sur une rive (bandeau « Les Avens · Pont-Aven · Concarneau · Quimperlé »)",
+   "dests": []
+  }
+ ]
+}
