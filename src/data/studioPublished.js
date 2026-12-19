@@ -682,11 +682,16 @@ export default {
    }
   ],
   "hero": {
-   "src": "photos/studio/pointe-du-raz-6e8a1e4bd4.webp",
+   "src": "/photos/studio/pointe-du-raz-6e8a1e4bd4.webp",
    "alt": "DJI_0181 copie 2",
    "credit": "Photo fournie par GuideMe.bzh"
   },
   "photos": [
+   {
+    "src": "photos/studio/pointe-du-raz-cba449788c.webp",
+    "caption": "raz3",
+    "credit": "Photo fournie par GuideMe.bzh"
+   },
    {
     "src": "/photos/pointe-du-raz-3.webp",
     "caption": "La Vieille et ses rochers au milieu du raz de Sein, vus depuis la pointe",
