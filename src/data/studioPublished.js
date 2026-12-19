@@ -536,8 +536,8 @@ export default {
  },
  "pointe-du-raz": {
   "hero": {
-   "src": "/photos/studio/pointe-du-raz-6e8a1e4bd4.webp",
-   "alt": "DJI_0181 copie 2",
+   "src": "/photos/pointe-du-raz-2.webp",
+   "alt": "Vue aérienne de la pointe et de ses falaises dorées avancées dans la mer",
    "credit": "Photo fournie par GuideMe.bzh"
   },
   "photos": [
@@ -547,7 +547,7 @@ export default {
     "credit": "Photo fournie par GuideMe.bzh"
    },
    {
-    "src": "photos/studio/pointe-du-raz-735337dfd0.webp",
+    "src": "/photos/studio/pointe-du-raz-735337dfd0.webp",
     "caption": "raz",
     "credit": "Photo fournie par GuideMe.bzh"
    },
@@ -557,44 +557,70 @@ export default {
     "credit": "Photo fournie par GuideMe.bzh"
    },
    {
+    "src": "photos/studio/pointe-du-raz-735337dfd0.webp",
+    "caption": "raz",
+    "credit": "Photo fournie par GuideMe.bzh"
+   },
+   {
+    "src": "/photos/studio/pointe-du-raz-6e8a1e4bd4.webp",
+    "caption": "DJI_0181 copie 2",
+    "credit": "Photo fournie par GuideMe.bzh"
+   },
+   {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/0_La_Pointe_du_Raz_%C3%A0_Plogoff_%285%29.JPG/1280px-0_La_Pointe_du_Raz_%C3%A0_Plogoff_%285%29.JPG",
     "caption": "La pointe du Raz, rochers et bruyère face à la mer",
     "credit": "Jean-Pol Grandmont, CC BY 4.0, Wikimedia Commons",
     "page": "https://commons.wikimedia.org/wiki/File:0_La_Pointe_du_Raz_%C3%A0_Plogoff_%285%29.JPG"
+   }
+  ],
+  "archives": [
+   {
+    "year": "1883",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Feu_de_la_Falaise_du_Raz_de_Sein_%2810968383814%29.jpg/960px-Feu_de_la_Falaise_du_Raz_de_Sein_%2810968383814%29.jpg",
+    "caption": "Le « feu de la falaise du Raz », tourelle d'alignement éteinte en 1887 à l'allumage de la Vieille. Gravure de la série « Phares et Balises ».",
+    "credit": "SMU Central University Libraries, sans restriction connue",
+    "page": "https://commons.wikimedia.org/wiki/File:Feu_de_la_Falaise_du_Raz_de_Sein_(10968383814).jpg"
    },
    {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Pointe_du_Raz%2C_vue_de_la_baie_des_Tr%C3%A9pass%C3%A9s.jpg/1280px-Pointe_du_Raz%2C_vue_de_la_baie_des_Tr%C3%A9pass%C3%A9s.jpg",
-    "caption": "La pointe du Raz vue de la baie des Trépassés",
-    "credit": "Wikimedia Commons"
+    "year": "1882",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Georges_Clairin_Les_br%C3%BBleuses_de_varech.jpg/1280px-Georges_Clairin_Les_br%C3%BBleuses_de_varech.jpg",
+    "caption": "« Les brûleuses de varech à la pointe du Raz », huile sur toile de Georges Clairin (musée d'art et d'histoire de Saint-Brieuc).",
+    "credit": "Georges Clairin, domaine public",
+    "page": "https://commons.wikimedia.org/wiki/File:Georges_Clairin_Les_br%C3%BBleuses_de_varech.jpg"
    },
    {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Phare_de_la_vieille.jpg/1280px-Phare_de_la_vieille.jpg",
-    "caption": "Le phare de la Vieille en 2016. À droite, la base maçonnée de l'ancienne tour Temperley, emportée par la tempête de 2008.",
-    "credit": "Bastenbas, CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Phare_de_la_vieille.jpg"
+    "year": "1899",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Pointe_du_Raz_1899.jpg/500px-Pointe_du_Raz_1899.jpg",
+    "caption": "La pointe du Raz en 1899.",
+    "credit": "Marcel Monmarché, domaine public",
+    "page": "https://commons.wikimedia.org/wiki/File:Pointe_du_Raz_1899.jpg"
    },
    {
-    "src": "/photos/pointe-du-raz-2.webp",
-    "caption": "Vue aérienne de la pointe et de ses falaises dorées avancées dans la mer",
-    "credit": "Photo fournie par GuideMe.bzh"
+    "year": "1899",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/La_Baie_des_Tr%C3%A9pass%C3%A9s_1899.jpg/500px-La_Baie_des_Tr%C3%A9pass%C3%A9s_1899.jpg",
+    "caption": "La baie des Trépassés en 1899.",
+    "credit": "Louis Rousselet, domaine public",
+    "page": "https://commons.wikimedia.org/wiki/File:La_Baie_des_Tr%C3%A9pass%C3%A9s_1899.jpg"
    },
    {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Tourelle_de_la_Plate-Phare_de_la_Vieille.jpg/1280px-Tourelle_de_la_Plate-Phare_de_la_Vieille.jpg",
-    "caption": "La tourelle de la Plate devant la Vieille, dans le raz de Sein.",
-    "credit": "Julien Carnot, CC BY-SA 3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Tourelle_de_la_Plate-Phare_de_la_Vieille.jpg"
+    "year": "v. 1910",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Baie_des_Tr%C3%A9pass%C3%A9s_ND_Photo.jpg/500px-Baie_des_Tr%C3%A9pass%C3%A9s_ND_Photo.jpg",
+    "caption": "Petites gardeuses de vaches sur la côte nord de la pointe, la baie des Trépassés en arrière-plan. Carte postale.",
+    "credit": "Neurdein (ND Photo), domaine public",
+    "page": "https://commons.wikimedia.org/wiki/File:Baie_des_Tr%C3%A9pass%C3%A9s_ND_Photo.jpg"
    },
    {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/0_S%C3%A9maphore_de_la_Pointe_du_Raz.JPG/1280px-0_S%C3%A9maphore_de_la_Pointe_du_Raz.JPG",
-    "caption": "Le sémaphore, bâti sur la base de l'ancien phare du Bec du Raz (1839).",
-    "credit": "Jean-Pol Grandmont, CC BY 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:0_S%C3%A9maphore_de_la_Pointe_du_Raz.JPG"
+    "year": "v. 1925",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Pointe_du_Raz_Pardon_de_Notre-Dame-des-Naufrag%C3%A9s.jpg/1280px-Pointe_du_Raz_Pardon_de_Notre-Dame-des-Naufrag%C3%A9s.jpg",
+    "caption": "Le pardon de Notre-Dame-des-Naufragés à la pointe du Raz. Carte postale.",
+    "credit": "ND Photo (Neurdein), domaine public",
+    "page": "https://commons.wikimedia.org/wiki/File:Pointe_du_Raz_Pardon_de_Notre-Dame-des-Naufrag%C3%A9s.jpg"
    }
   ]
  },
  "allee-couverte-lesconil": {
   "hero": {
-   "src": "photos/studio/allee-couverte-lesconil-0ba0973766.webp",
+   "src": "/photos/studio/allee-couverte-lesconil-0ba0973766.webp",
    "alt": "lesconil allée couverte",
    "credit": "Photo fournie par GuideMe.bzh"
   },
