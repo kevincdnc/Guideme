@@ -41,7 +41,7 @@ export default {
     "keepers": "Gardé jusqu'au 30 avril 1993",
     "visit": "Sur l'île de Penfret, extérieurs seulement",
     "visitors": "Chiffre non publié",
-    "protection": "Classé monument historique (2017)"
+    "protection": "Inscrit monument historique (2015)"
   },
   "facts": [
     {
@@ -81,7 +81,7 @@ export default {
       "title": "L'essentiel",
       "paragraphs": [
         "Le phare de Penfret se dresse à l'extrémité nord-est de l'île du même nom, à l'est de l'archipel des Glénan, sur la commune de Fouesnant. C'est une tour pyramidale tronquée, blanche, à lanterne rouge, accolée à une maison, dans l'enceinte d'un ancien fort.",
-        "Construit à partir de la fin 1836, il est allumé le 1er octobre 1838. Automatisé le 30 avril 1993, il est télécontrôlé depuis Concarneau. Il est classé monument historique depuis 2017."
+        "Construit à partir de la fin 1836, il est allumé le 1er octobre 1838. Automatisé le 30 avril 1993, il est télécontrôlé depuis Concarneau. Le phare et le fort sont inscrits monuments historiques depuis le 31 décembre 2015."
       ]
     },
     {

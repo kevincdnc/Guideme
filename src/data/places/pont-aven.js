@@ -58,7 +58,7 @@ export default {
         },
         {
           title: 'La galette, née par accident',
-          text: "Vers 1890, le boulanger Isidore Penven aurait inventé par accident la recette des galettes de Pont-Aven. Sa veuve épouse un autre boulanger, inventeur des palets, et ensemble ils créent la marque Traou Mad, « les bonnes choses ». En 1952, le fils d'Isidore ouvre sa propre biscuiterie… juste à côté.", note: 7, theme: 'vie-autrefois', une: true,
+          text: "Selon la tradition des biscuitiers, la recette des galettes de Pont-Aven serait née par accident chez le boulanger Isidore Penven, une histoire que l'on date de 1890. Sa veuve épouse un autre boulanger, inventeur des palets, et ensemble ils créent la marque Traou Mad, « les bonnes choses ». En 1952, le fils d'Isidore ouvre sa propre biscuiterie… juste à côté.", note: 7, theme: 'vie-autrefois', une: true,
         },
         {
           title: 'Des perles dans la rivière',
@@ -104,7 +104,7 @@ export default {
           title: 'Les Galettes de Pont-Aven, le film',
           text: "En avril 1975, Joël Séria tourne à Pont-Aven son film Les Galettes de Pont-Aven.", note: 4, theme: 'insolite',
         },
-        { title: "Les chouans à Pont-Aven", text: "Le 16 juillet 1795, 3 000 chouans débarquent à Raguénès, en Névez, sous les ordres de Jean Jan, pour faire diversion pendant le débarquement de Quiberon. Ils occupent Pont-Aven sans résistance. Pendant qu'ils se ravitaillent, 300 soldats républicains les prennent à revers. Les chouans se replient vers Arzano et Plouay, puis se dispersent.", note: 7, theme: 'guerres' },
+        { title: "Les chouans à Pont-Aven", text: "Le 16 juillet 1795, 3 000 chouans débarquent à Raguénès, en Névez, sous les ordres de Jean Jan, pour faire diversion pendant le débarquement de Quiberon. Ils occupent Pont-Aven sans résistance. Pendant qu'ils se ravitaillent, quatre-vingts gardes nationaux venus de Quimperlé les attaquent : d'après Jacques Cambry, les chouans, ne pouvant croire qu'une si petite troupe ose les attaquer, craignent une embuscade. Le général Rey arrive ensuite avec 300 hommes pour les prendre à revers. Les chouans se replient vers Arzano et Plouay, puis se dispersent.", note: 7, theme: 'guerres' },
         { title: "Le maire dans les flammes", text: "Le 26 juin 1878, un grave incendie touche Pont-Aven. Le maire, Pierre David, sauve trois personnes des flammes et reçoit la Légion d'honneur. Deux autres habitants reçoivent une médaille d'or : le conseiller municipal Jérôme Le Rouzic et Mme Evenno, la femme du receveur des douanes.", note: 7, theme: 'drames-mer' },
         { title: "Le Christ de Trémalo", text: "Le Christ jaune, peint par Gauguin en 1889, a un modèle : le Christ en croix en bois peint, du XVIIe siècle, de la chapelle de Trémalo, à Pont-Aven. Le tableau, lui, est conservé depuis 1946 à Buffalo, aux États-Unis. Vers 1876, l'Anglaise Katharine Macquoid remarque déjà cette petite chapelle : toutes ses fenêtres sont différentes, et ses piliers « penchent tous de côtés différents ».", note: 8, theme: 'patrimoine' },
         { title: "Deux abbés déportés", text: "Le 3 janvier 1944, la Gestapo arrête au presbytère de Pont-Aven les abbés Joseph et Francis Tanguy, qui avaient abrité des aviateurs américains. Déportés en Allemagne le 27 avril 1944, ils meurent tous deux dans les camps.", note: 8, theme: 'guerres' },
@@ -239,6 +239,7 @@ export default {
     { icon: 'hike', title: 'Promenade', text: 'Les moulins et les maisons anciennes se découvrent à pied, rue des Meunières et le long de l\'Aven.' },
   ],
   sources: [
+    { label: "Office de tourisme De Concarneau à Pont-Aven : les biscuiteries de Pont-Aven", url: "https://www.deconcarneauapontaven.com/en/explore/savoir-faire-bretons/galettes-pont-aven/biscuits-factories-pont-aven/" },
     { label: 'Wikipédia : Pont-Aven', url: 'https://fr.wikipedia.org/wiki/Pont-Aven' },
     { label: 'Wikipédia : Le Talisman (Sérusier)', url: 'https://fr.wikipedia.org/wiki/Le_Talisman_(S%C3%A9rusier)' },
     { label: 'Wikipédia : Festival des Filets bleus (Botrel et la fête des Fleurs d\'Ajonc)', url: 'https://fr.wikipedia.org/wiki/Festival_des_Filets_bleus' },

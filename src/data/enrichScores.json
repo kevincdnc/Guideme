@@ -61,13 +61,13 @@
  },
  "concarneau": {
   "part": 72,
-  "nouveaux": 155,
-  "total": 215
+  "nouveaux": 158,
+  "total": 218
  },
  "pont-aven": {
   "part": 45,
   "nouveaux": 84,
-  "total": 186
+  "total": 187
  },
  "phare-ar-men": {
   "part": 58,
@@ -330,13 +330,13 @@
   "total": 205
  },
  "archipel-glenan": {
-  "part": 43,
-  "nouveaux": 85,
-  "total": 196
+  "part": 44,
+  "nouveaux": 86,
+  "total": 197
  },
  "quimperle": {
   "part": 46,
-  "nouveaux": 136,
-  "total": 294
+  "nouveaux": 137,
+  "total": 296
  }
 }
