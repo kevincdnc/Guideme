@@ -14,6 +14,7 @@ import { useAdminSession, rpc, signIn, signOut, signInPasskey, passkeyReady } fr
 
 import { enrichment } from './enrichment.js';
 import { ficheScore, scoreLabel } from './ficheScore.js';
+import { ENRICHED_REGIONS, BALANCED_REGIONS, ENRICHED_EXTRA, BALANCED_EXTRA, REGION_ORDER } from './data/ficheStatus.js';
 import { Reserve, ideasOf, pendingCount } from './Reserve.jsx';
 import { Pending, pendingInfos } from './Pending.jsx';
 import { sectionImages, imagePool } from '../lib/sectionImages.js';
@@ -237,21 +238,25 @@ function Fiches() {
       <div className="st-list">
         <h2>Fiches</h2>
         {ideasTotal > 0 && <p className="st-list-hint"><span className="st-tag st-tag--y">{ideasTotal}</span> contenu{ideasTotal > 1 ? 's' : ''} en attente, pas encore sur les fiches</p>}
-        {REGIONS.map((r) => (
+        <div className="st-cols"><span>Note</span><span title="Infos en attente, pas encore sur la fiche">Infos</span><span title="Fiche enrichie">Enr.</span><span title="Fiche équilibrée">Équil.</span><span title="Photos validées">Photos</span></div>
+        {ORDERED_REGIONS.map((r) => (
           <section key={r.id}>
             <h3>{r.label}</h3>
             {r.ids.map((pid) => {
               const p = PLACES.find((x) => x.id === pid);
               const n = ideasPending[pid] || 0;
-              const q = ficheScore(drafts[pid] ? { ...p, ...drafts[pid] } : p).total;
+              const v = drafts[pid] ? { ...p, ...drafts[pid] } : p;
+              const q = ficheScore(v).total;
+              const enr = ENRICHED_REGIONS.includes(r.id) || ENRICHED_EXTRA.includes(pid);
+              const bal = BALANCED_REGIONS.includes(r.id) || BALANCED_EXTRA.includes(pid);
               return (
-                <button key={pid} className={`st-item ${pid === id ? 'is-on' : ''}`} onClick={() => setId(pid)}>
-                  <span>{p.shortTitle}</span>
-                  <span className="st-item-marks">
-                    <span className="st-tag" title="Note de qualité de la fiche, sur 10">{scoreLabel(q)}</span>
-                    {n > 0 && <span className="st-tag st-tag--y" title={`${n} contenu${n > 1 ? 's' : ''} en attente de publication`}>{n}</span>}
-                    {dirty(pid) && <i className="st-dot" title="Modifications non publiées" />}
-                  </span>
+                <button key={pid} className={`st-item ${pid === id ? 'is-on' : ''}`} onClick={() => setId(pid)} title={p.shortTitle}>
+                  <span className="st-item-name">{p.shortTitle}{dirty(pid) && <i className="st-dot" title="Modifications non publiées" />}</span>
+                  <span className="st-tag" title="Note de qualité de la fiche, sur 10">{scoreLabel(q)}</span>
+                  <span>{n > 0 && <span className="st-tag st-tag--y" title={`${n} contenu${n > 1 ? 's' : ''} en attente, pas encore sur la fiche`}>{n}</span>}</span>
+                  <StatusMark on={enr} label="Enrichie" />
+                  <StatusMark on={bal} label="Équilibrée" />
+                  <StatusMark on={!!v.photosOk} label="Photos validées" />
                 </button>
               );
             })}
@@ -322,8 +327,12 @@ function Fiches() {
 
           <Enrichment place={{ ...place, ...value }} />
 
-          <Group title="Photos" hint="Glisse les photos pour les réordonner : la 1re est la photo principale. Pastille : vert libre de droits, orange à vérifier, rouge sous droits." changed={['hero', 'photos'].some((k) => !same(value[k], original[k]))}>
+          <Group title="Photos" hint="Glisse les photos pour les réordonner : la 1re est la photo principale. Pastille : vert libre de droits, orange à vérifier, rouge sous droits." changed={['hero', 'photos', 'photosOk'].some((k) => !same(value[k], original[k]))}>
             <Photos value={value} onChange={(hero, photos) => update({ ...value, hero, photos, coverOrdered: true })} />
+            <label className="st-ph-ai">
+              <input type="checkbox" checked={!!value.photosOk} onChange={(e) => set('photosOk', e.target.checked || undefined)} />
+              <span>Photos validées <small>toutes libres de droits, couverture soignée</small></span>
+            </label>
           </Group>
 
           <Group title="Vidéos" hint="Colle le lien d'une vidéo YouTube, Vimeo, Facebook ou Dailymotion : elle s'affiche en fin de fiche, avec le lecteur officiel." changed={!same(value.videos, original.videos)}>
@@ -824,4 +833,11 @@ function Stats() {
       </div>
     </div>
   );
+}
+
+// Pays dans l'ordre où on les traite (ficheStatus.js), puis les autres
+const ORDERED_REGIONS = [...REGION_ORDER.map((k) => REGIONS.find((r) => r.id === k)).filter(Boolean), ...REGIONS.filter((r) => !REGION_ORDER.includes(r.id))];
+// Case de la navigation : coche verte quand c'est fait, rien sinon
+function StatusMark({ on, label }) {
+  return <span className={`st-mark ${on ? 'is-on' : ''}`} title={`${label} : ${on ? 'oui' : 'non'}`}>{on && <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" aria-label={label}><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>}</span>;
 }
