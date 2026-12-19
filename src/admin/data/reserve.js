@@ -23672,4 +23672,167 @@ export default [
     title: "Accessibilité : détails retirés du texte « Y aller » (raccourci à 3 lignes)",
     text: "Texte complet d'origine : deux fauteuils roulants prêtés sur demande à la Maison de site ; le parking compte une quinzaine de places adaptées ; toilettes adaptées près du parking, de la Maison de site et du sémaphore ; sentier adapté aux personnes à mobilité réduite et aux poussettes ; il est conseillé d'être accompagné."
   },
+  {
+    "id": "cathedrale-quimper-verre-gradlon-cambry",
+    "place": "cathedrale-quimper",
+    "type": "note",
+    "title": "À vérifier : Le verre du roi Gradlon : Cambry contredit la légende",
+    "text": "La légende de la fiche dit que le seul témoignage ancien est celui d'Alexandre Thomas, que le pied du verre était scié en secret et que la prime était de « cent pièces d'or ». Cambry (Voyage dans le Finistère, 1799, t. III, p. 14-15), témoin vers 1794, place la cérémonie à la Sainte-Cécile, dit que le verre était lancé intact et parle de cent écus, jamais gagnés. Le guide Michelin cité donne le 26 juillet. Rien n'a été corrigé dans la fiche.",
+    "info": "cambry-1799-i0240",
+    "origin": "Livres en ligne, seconde passe Penn Sardin, Aven, Glazik, Poher (décembre 2026)",
+    "sources": [
+      {
+        "label": "Jacques Cambry, Voyage dans le Finistère, 1799, t. III, p. 14-15"
+      }
+    ]
+  },
+  {
+    "id": "cathedrale-quimper-trois-gouttes-date",
+    "place": "cathedrale-quimper",
+    "type": "note",
+    "title": "À vérifier : Le Christ aux trois gouttes : une fête attestée dès le XIVe siècle ?",
+    "text": "La fiche dit que la légende n'est datée par aucune autre source que le guide du diocèse, et parle d'un chevalier revenu de croisade. Selon le chanoine Thomas (annotation d'Albert Le Grand, éd. 1901, p. 691), la fête de l'« Effusion du sang du crucifix » est attestée au moins au XIVe siècle, des inventaires de 1273 et 1361 citent la relique, et le bréviaire parle d'un habitant pèlerin de Terre sainte. Rien n'a été corrigé.",
+    "info": "legrand-1901-i0001",
+    "origin": "Livres en ligne, seconde passe Penn Sardin, Aven, Glazik, Poher (décembre 2026)",
+    "sources": [
+      {
+        "label": "Albert Le Grand, Les Vies des saints de la Bretagne Armorique, 5e éd. annotée par A.-M. Thomas, 1901, p. 691"
+      }
+    ]
+  },
+  {
+    "id": "plomarch-halna-1896-1898",
+    "place": "plomarch",
+    "type": "note",
+    "title": "À vérifier : Halna du Fretay : 1896 ou 1898 ?",
+    "text": "La fiche date de 1898 la reconnaissance des cuves de salaison par Halna du Fretay. Son mémoire du 3 juin 1896 (BSAF t. XXIII, p. 116-120) propose déjà l'explication, mais pour les cuves de la baie en général, sans nommer Plomarc'h. 1898 est peut-être une publication propre au site. Rien n'a été corrigé.",
+    "info": "bsaf-articles-2026-i0044",
+    "origin": "Livres en ligne, seconde passe Penn Sardin, Aven, Glazik, Poher (décembre 2026)",
+    "sources": [
+      {
+        "label": "Halna du Fretay, Bulletin de la Société archéologique du Finistère, t. XXIII, 1896, p. 116-120",
+        "url": "https://societe-archeologique.du-finistere.org/"
+      }
+    ]
+  },
+  {
+    "id": "locronan-production-1770-1776",
+    "place": "locronan",
+    "type": "note",
+    "title": "À vérifier : Toiles de Locronan : 6 329 pièces en 1770 ou en 1776 ?",
+    "text": "La fiche dit « 6 329 en 1776 ». Daniel Bernard (BSAF 1918, p. 116-130) donne le même chiffre pour une année que le scan imprime « 1i70 » (1770 probable). Il donne aussi 150 métiers à Locronan en 1751 ; Le Braz (1894) parle de 150 métiers « au début du siècle » quand la fiche en compte 13 en 1813. Rien n'a été corrigé.",
+    "info": "bsaf-articles-2026-i0016",
+    "origin": "Livres en ligne, seconde passe Penn Sardin, Aven, Glazik, Poher (décembre 2026)",
+    "sources": [
+      {
+        "label": "Daniel Bernard, « Notes sur les fabriques de toiles de Locronan au XVIIIe siècle », Bulletin de la Société archéologique du Finistère, 1918, p. 116-130",
+        "url": "https://societe-archeologique.du-finistere.org/"
+      }
+    ]
+  },
+  {
+    "id": "sainte-anne-la-palud-statue-1543",
+    "place": "sainte-anne-la-palud",
+    "type": "note",
+    "title": "À vérifier : Statue de sainte Anne : 1543 ou 1548 ?",
+    "text": "La fiche dit la statue « datée de 1548 ». Le Braz (Au pays des pardons, 1894, p. 281) lit « Sainte Anne, 1543 » sur le socle. Probable erreur de lecture de Le Braz, à vérifier sur la statue. Rien n'a été corrigé.",
+    "info": "lebraz-1894-i0008",
+    "origin": "Livres en ligne, seconde passe Penn Sardin, Aven, Glazik, Poher (décembre 2026)",
+    "sources": [
+      {
+        "label": "Anatole Le Braz, Au pays des pardons, 1894, p. 281",
+        "url": "https://fr.wikisource.org/wiki/Au_pays_des_pardons"
+      }
+    ]
+  },
+  {
+    "id": "menez-hom-clocher-1663-1668",
+    "place": "menez-hom",
+    "type": "note",
+    "title": "À vérifier : Clocher de Sainte-Marie du Menez-Hom : 1663 ou 1668 ?",
+    "text": "La fiche date le clocher de 1668. L'abbé Abgrall (BSAF 1891, p. 286) lit sur la frise « 16-63 » avec le nom JACQVES-NICOLAS. Lecture à vérifier sur place. Rien n'a été corrigé.",
+    "info": "bsaf-articles-2026-i0021",
+    "origin": "Livres en ligne, seconde passe Penn Sardin, Aven, Glazik, Poher (décembre 2026)",
+    "sources": [
+      {
+        "label": "Jean-Marie Abgrall, « Chapelle de Sainte-Marie du Ménez-Hom en Plomodiern », Bulletin de la Société archéologique du Finistère, 1891, p. 286",
+        "url": "https://societe-archeologique.du-finistere.org/"
+      }
+    ]
+  },
+  {
+    "id": "kerdevot-vols-1774-arret-1775",
+    "place": "kerdevot",
+    "type": "note",
+    "title": "À vérifier : Kerdévot : arrêt du Parlement en 1774 ou 1775 ?",
+    "text": "La fiche dit : « En 1774, le Parlement de Bretagne ordonne qu'un sacristain dorme dans la chapelle ». Selon l'abbé Favé (BSAF 1893, p. 66), les vols ont lieu en 1774 et l'arrêt date du 13 décembre 1775. Rien n'a été corrigé.",
+    "info": "bsaf-articles-2026-i0023",
+    "origin": "Livres en ligne, seconde passe Penn Sardin, Aven, Glazik, Poher (décembre 2026)",
+    "sources": [
+      {
+        "label": "Antoine Favé, « Notes sur la vie rurale en Cornouaille », Bulletin de la Société archéologique du Finistère, 1893, p. 66",
+        "url": "https://societe-archeologique.du-finistere.org/"
+      }
+    ]
+  },
+  {
+    "id": "quilinen-vitraux-le-bihan",
+    "place": "quilinen",
+    "type": "note",
+    "title": "À vérifier : Vitraux de Quilinen : Jean-Pierre (1950) ou Antoine Le Bihan (2017) ?",
+    "text": "La fiche parle de « vitraux posés en 2017 par Antoine Le Bihan ». Castel et Lubin (BSAF 2014) décrivent un vitrail du chœur commandé en 1950 au verrier Jean-Pierre Le Bihan. Peut-être deux campagnes différentes. Rien n'a été corrigé.",
+    "info": "bsaf-articles-2026-i0025",
+    "origin": "Livres en ligne, seconde passe Penn Sardin, Aven, Glazik, Poher (décembre 2026)",
+    "sources": [
+      {
+        "label": "Yves-Pascal Castel et Joël Lubin, « Landrévarzec, la chapelle Notre-Dame de Quilinen », Bulletin de la Société archéologique du Finistère, 2014",
+        "url": "https://societe-archeologique.du-finistere.org/"
+      }
+    ]
+  },
+  {
+    "id": "mont-saint-michel-de-brasparts-eured-ven-nombre",
+    "place": "mont-saint-michel-de-brasparts",
+    "type": "note",
+    "title": "À vérifier : Eured Ven : 88 menhirs ou une vingtaine ?",
+    "text": "La fiche (légende « La noce changée en pierres ») parle de 88 petits menhirs. L'abbé Abgrall (BSAF t. XVII, 1890, p. 70) en voyait une vingtaine, sans doute les seuls visibles dans la lande à l'époque. Rien n'a été corrigé.",
+    "info": "bsaf-articles-2026-i0053",
+    "origin": "Livres en ligne, seconde passe Penn Sardin, Aven, Glazik, Poher (décembre 2026)",
+    "sources": [
+      {
+        "label": "Jean-Marie Abgrall, « Pierres à empreintes et pierres à bassins », Bulletin de la Société archéologique du Finistère, t. XVII, 1890, p. 70",
+        "url": "https://societe-archeologique.du-finistere.org/"
+      }
+    ]
+  },
+  {
+    "id": "trevarez-achat-1564",
+    "place": "trevarez",
+    "type": "note",
+    "title": "À vérifier : Trévarez : acquis par Troïlus de Mesgouez dès 1564 ?",
+    "text": "La fiche suit Delaporte (1913) : terre tenue par Jehan Droniou en 1486, saisie en 1623 par la marquise de La Roche. Selon Claude Fagnen (2012, extrait Persée seulement), Troïlus de Mesgouez achète Trévarez en 1564. Article à lire en entier. Rien n'a été corrigé.",
+    "info": "revues-savantes-2026-i0003",
+    "origin": "Livres en ligne, seconde passe Penn Sardin, Aven, Glazik, Poher (décembre 2026)",
+    "sources": [
+      {
+        "label": "Claude Fagnen, « Un aventurier bas-breton à la conquête du Nouveau Monde : Troïlus de Mesgouez », 2012",
+        "url": "https://www.persee.fr/"
+      }
+    ]
+  },
+  {
+    "id": "archipel-glenan-paroisse-1884-1892",
+    "place": "archipel-glenan",
+    "type": "note",
+    "title": "À vérifier : Paroisse des Glénan : fin en 1884 ou en 1892 ?",
+    "text": "La fiche dit la paroisse « officiellement supprimée en 1892 ». La notice des archives du diocèse (reproduite par infobretagne) la fait vivre de 1872 à 1884, son titre passant au Guilvinec ; elle date aussi de 1756 (et non 1755) le début du fort Cigogne. Peut-être une date de fait et une date officielle. Rien n'a été corrigé.",
+    "info": "infobretagne-textes-i0004",
+    "origin": "Livres en ligne, seconde passe Penn Sardin, Aven, Glazik, Poher (décembre 2026)",
+    "sources": [
+      {
+        "label": "Archives du diocèse de Quimper et de Léon, notice sur l'ancienne paroisse des Glénans (texte reproduit par infobretagne.com)",
+        "url": "https://www.infobretagne.com/"
+      }
+    ]
+  },
 ];

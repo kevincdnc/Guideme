@@ -3586,6 +3586,105 @@
    "text": "Cambry trouve l'église de Ploaré « fort jolie » : fonts baptismaux de marbre noir veiné de blanc, clocher élégant et une Cène peinte.",
    "interet": "moyen",
    "statut": "nouvelle"
+  },
+  {
+   "id": "cambry-1799-i0240",
+   "page": "t. III, p. 14-15",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "cathedrale-quimper"
+    }
+   ],
+   "text": "D'après Cambry (1799), chaque année à la Sainte-Cécile, à deux heures de l'après-midi, le clergé montait sur la plate-forme entre les deux tours et y chantait un hymne avec des musiciens. Un valet de ville grimpait en croupe derrière Gradlon avec une bouteille, un verre et une serviette : il présentait une rasade au roi, la buvait, essuyait la bouche du prince et lançait le verre sur la place, puis on glissait une branche de laurier dans la main de la statue. Celui qui rapportait le verre intact devait recevoir cent écus, « ce qui n'est jamais arrivé » ; Cambry dément pourtant qu'on cassait le verre avant : le valet qui avait tenu ce rôle pendant vingt-deux ans le jetait, assure-t-il, sans l'avoir fêlé.",
+   "interet": "fort",
+   "statut": "contredit",
+   "note": "Légende « Un verre de vin pour le roi Gradlon » : (1) truth : « Le seul témoignage ancien relevé ici est celui de l'historien Alexandre Thomas » — Cambry (1794-1795) est bien plus ancien et confirme la date de la Sainte-Cécile (le Michelin 1994 cité dit 26 juillet) ; (2) récit : « des conseillers… faisaient scier le pied du verre en secret » — Cambry dit l'inverse (verre lancé intact, prime jamais gagnée) ; (3) prime : cent écus, et non « cent pièces d'or » ; (4) détail absent de la fiche : la branche de laurier et l'hymne du clergé. Trévédy (BSAF t. XII, 1885, p. 457) recoupe : hommage rendu « de temps immémorial et jusqu'à la fin du siècle dernier » le jour de la Sainte-Cécile, et cite une lettre de Des Forges-Maillard d'août 1752. Ne pas trancher : signaler à l'utilisateur. Note : 9/10 ; trace visible sur place. Titre proposé : « Le verre du roi Gradlon, vu par Cambry ». Seconde passe (décembre 2026), t. III. Lu sur : https://archive.org/stream/voyagedanslefini03camb/voyagedanslefini03camb_djvu.txt",
+   "flag": "doute"
+  },
+  {
+   "id": "cambry-1799-i0241",
+   "page": "t. III, p. 17",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "cathedrale-quimper"
+    }
+   ],
+   "text": "Cambry (1799) raconte à sa façon le miracle du crucifix : un marchand confie son or à un voisin avant de partir ; au retour, le voisin nie. Devant le tribunal, le dépositaire tend au marchand sa canne, remplie d'or en secret, puis jure l'avoir rendu. Le crucifix qui présidait au serment détache alors son bras, son sang coule, la canne se brise et la fourberie éclate. Cambry dit avoir vu ce sang « exposé tant de siècles » et s'amuse : Cervantès a placé la même ruse au tribunal de Sancho Pança, dans l'île de Barataria, sans savoir que la scène se passait à Quimper.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Complète la légende « Le Christ qui saigna trois gouttes » (truth : « Aucune autre source ne la date »). Cambry ne nomme pas explicitement la cathédrale ; le rapprochement est sûr grâce à Le Grand 1901 (voir info suivante). La ruse de la canne existe bien dans Don Quichotte (IIe partie, ch. 45) : légende migrante, à présenter comme telle. Note : 8/10 ; trace visible sur place. Titre proposé : « Le crucifix qui fit saigner un parjure ». Seconde passe (décembre 2026), t. III. Lu sur : https://archive.org/stream/voyagedanslefini03camb/voyagedanslefini03camb_djvu.txt"
+  },
+  {
+   "id": "cambry-1799-i0242",
+   "page": "t. III, p. 18",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimper"
+    }
+   ],
+   "text": "Parmi les croyances quimpéroises qu'il relève en 1794-1795, Cambry note celle-ci, sans plus d'explication : « Quimper doit être submergé, si la bougie du Guéodet s'éteint. » La chapelle Notre-Dame du Guéodet était la chapelle de la ville.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Se marie avec la légende « Le guet de l'Odet » (Gradlon écoutant sa fille au puits du Guéodet) : même lieu, même peur de la submersion (Ys). Tradition à présenter comme telle. L'éd. 1836 (p. 142) ajoute la description de la chapelle (vierge noire, roue de clochettes). Note : 7/10. Titre proposé : « La bougie du Guéodet ». Seconde passe (décembre 2026), t. III. Lu sur : https://archive.org/stream/voyagedanslefini03camb/voyagedanslefini03camb_djvu.txt"
+  },
+  {
+   "id": "cambry-1799-i0243",
+   "page": "t. III, p. 22",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimper"
+    }
+   ],
+   "text": "Selon Cambry (1799), il ne se passait guère de mois sans que quelqu'un tombe dans la rivière à Quimper et s'y noie, faute de garde-fous sur des quais non pavés, impraticables un tiers de l'année. Les vieilles et les enfants, eux, assuraient que le hasard n'y était pour rien : c'était le diable, sous la forme d'un gros chien noir, qui poussait les passants dans l'eau.",
+   "interet": "fort",
+   "statut": "nouvelle",
+   "note": "Croyance rapportée par Cambry, à attribuer. Les quais sont toujours là (avec garde-corps). Note : 7/10 ; trace visible sur place. Titre proposé : « Le chien noir des quais ». Seconde passe (décembre 2026), t. III. Lu sur : https://archive.org/stream/voyagedanslefini03camb/voyagedanslefini03camb_djvu.txt"
+  },
+  {
+   "id": "cambry-1799-i0244",
+   "page": "t. III, p. 13-14",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimper"
+    }
+   ],
+   "text": "Cambry relève de curieux droits d'Ancien Régime autour de Quimper. Le propriétaire de Trohir, à Kerfeunteun, devait chaque année à l'évêque un écu d'or, présenté seulement à la messe de Noël et par un gentilhomme, avec procès-verbal ; tous les sept ans, l'écu était remplacé par une paire de gants de soie blanche brodés d'or. Le seigneur de Coat-Fao et de Prat-an-Ras exigeait, lui, un œuf de chaque ménage à Pâques et faisait enlever le marteau de porte de ceux qui refusaient.",
+   "interet": "moyen",
+   "statut": "nouvelle",
+   "note": "Témoignage de Cambry, non recoupé ici. Trohir est situé par Cambry à Kerfeunteun ; Coat-Fao et Prat-an-Ras restent à localiser. Note : 6/10. Titre proposé : « Un écu d'or à la messe de Noël ». Seconde passe (décembre 2026), t. III. Lu sur : https://archive.org/stream/voyagedanslefini03camb/voyagedanslefini03camb_djvu.txt"
+  },
+  {
+   "id": "cambry-1799-i0245",
+   "page": "t. III, p. 22-23",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "locmaria-quimper"
+    }
+   ],
+   "text": "En 1794-1795, Cambry trouve la manufacture de Locmaria toujours au travail : depuis l'arrêt du commerce maritime, c'est elle qui fournit au Finistère la grosse poterie dont il aurait dû se passer. Il juge ses anciens modèles médiocres, d'après les moules et les pièces cassées qu'il voit au magasin, et propose d'y envoyer des copies des beaux vases antiques rapportés d'Italie par Denon.",
+   "interet": "faible",
+   "statut": "nouvelle",
+   "note": "Témoignage daté, à attribuer ; complète le passage révolutionnaire de la fiche (Girondins chez le faïencier). Note : 5/10. Titre proposé : « La faïencerie pendant la Révolution ». Seconde passe (décembre 2026), t. III. Lu sur : https://archive.org/stream/voyagedanslefini03camb/voyagedanslefini03camb_djvu.txt"
+  },
+  {
+   "id": "cambry-1799-i0246",
+   "page": "t. III, p. 24 env.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "vire-court"
+    }
+   ],
+   "text": "Cambry, qui note que les navires de 500 à 600 tonneaux s'arrêtent à l'anse de Lanroz, ajoute qu'on y pourrait établir une excellente briqueterie : deux sortes de terre qu'on y trouve, mélangées, donnent des briques parfaites, et l'essai en a été fait.",
+   "interet": "faible",
+   "statut": "nouvelle",
+   "note": "Détail mineur en marge du passage déjà cité par la fiche (tonnage). Pagination à confirmer (OCR). Note : 4/10. Titre proposé : « Une briqueterie à Lanroz ? ». Seconde passe (décembre 2026), t. III. Lu sur : https://archive.org/stream/voyagedanslefini03camb/voyagedanslefini03camb_djvu.txt"
   }
  ],
  "photos": []

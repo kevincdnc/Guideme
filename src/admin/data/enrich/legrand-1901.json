@@ -1,0 +1,132 @@
+{
+  "infos": [
+    {
+      "id": "legrand-1901-i0001",
+      "page": "p. 691 (annotation « Les Trois Gouttes de sang », A.-M. T.)",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "cathedrale-quimper"
+        }
+      ],
+      "text": "Le propre du bréviaire de Quimper fêtait l'« Effusion du sang du crucifix » chaque mercredi avant les Cendres. Selon ses leçons, un riche Quimpérois parti en Terre sainte avait confié ses biens à un ami, qui nia tout à son retour ; au moment du faux serment, les pieds du crucifix de bois se détachèrent et versèrent trois gouttes de sang. D'après le chanoine Thomas (1901), la fête est célébrée au moins depuis le XIVe siècle ; une des trois gouttes, conservée à part dans un vase de cristal d'après les inventaires de 1273 et 1361, avait disparu depuis longtemps, et du grand crucifix brisé le 12 décembre 1793 il ne restait que la tête.",
+      "interet": "fort",
+      "statut": "contredit",
+      "note": "Légende « Le Christ qui saigna trois gouttes » : truth « La légende est rapportée par le guide de visite du diocèse. Aucune autre source ne la date. » — la fête liturgique est attestée au moins au XIVe s. et la relique par des inventaires de 1273 et 1361 (selon l'annotateur). Divergence aussi sur le personnage : la fiche dit « un chevalier… la croisade », le bréviaire « un habitant de la ville… pèlerin de Terre sainte ». Le crucifix était vénéré sur un petit autel entre les deux piliers du fond du chœur. À vérifier : ce qui est montré aujourd'hui (linge, tête romane). Note : 8/10 ; trace visible sur place. Titre proposé : « Une fête du sang depuis le XIVe siècle ». Lu sur : https://archive.org/stream/lesviesdessaints01legr/lesviesdessaints01legr_djvu.txt",
+      "flag": "doute"
+    },
+    {
+      "id": "legrand-1901-i0002",
+      "page": "p. 711 (annotation A.-M. T. à la vie du B. Jean Discalcéat)",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "cathedrale-quimper"
+        }
+      ],
+      "text": "Le surnom de Santig Du, « le petit saint noir », viendrait de la couleur de sa robe, pas de sa peau. D'après le chanoine Thomas (1901), sa statue a été sculptée à une époque où les Cordeliers de France portaient l'habit noir : on a donc peint en noir la robe et le capuchon du saint, alors que, selon sa vie, il était vêtu d'une « grosse et vile étoffe grise ». Quelques années avant 1901, la robe avait été repeinte en brun.",
+      "interet": "fort",
+      "statut": "nouvelle",
+      "note": "Explication du nom absente de la fiche (« petite statue sombre »). Hypothèse de l'annotateur, à attribuer. On peut vérifier sur place la couleur actuelle de la robe. Note : 8/10 ; trace visible sur place. Titre proposé : « Pourquoi le petit saint est noir ». Lu sur : https://archive.org/stream/lesviesdessaints01legr/lesviesdessaints01legr_djvu.txt"
+    },
+    {
+      "id": "legrand-1901-i0003",
+      "page": "p. 710-711 (annotation A.-M. T.)",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "cathedrale-quimper"
+        }
+      ],
+      "text": "D'après le chanoine Thomas (1901), le 12 décembre 1793, les charrettes chargées des statues de la cathédrale passaient rue Sainte-Catherine, en route vers le Champ de Bataille où tout devait brûler, quand la petite statue de Jean Discalcéat roula sur le pavé devant la maison de Mme Boustouler. Elle la cacha chez elle ; quand les églises rouvrirent, sa fille Pauline la rendit à la cathédrale. En 1901, les pains déposés devant la statue attiraient bien des pauvres les jours de marché.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Précise la légende « Santig Du, tombé de la charrette » (truth : « relève de la tradition locale » ; la fiche dit « une matrone quimpéroise »). Ici la rue et la famille sont nommées (sujet non sensible). Toujours une tradition rapportée en 1901, à attribuer. La statue venait de l'église des Cordeliers, transportée à la cathédrale en 1792. Note : 7/10 ; trace visible sur place. Titre proposé : « La statue tombée rue Sainte-Catherine ». Lu sur : https://archive.org/stream/lesviesdessaints01legr/lesviesdessaints01legr_djvu.txt"
+    },
+    {
+      "id": "legrand-1901-i0004",
+      "page": "p. 710 (annotation A.-M. T.)",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "cathedrale-quimper"
+        }
+      ],
+      "text": "En 1793, le menuisier Daniel Sergent et Dominique Mougeat emportent à Ergué-Armel les reliques sauvées de la cathédrale, cachées dans la sacristie et gardées par le maire, M. Loëdon. Après Thermidor, Sergent reprend le bras de saint Corentin et les Trois Gouttes de sang pour les rendre à la cathédrale, mais laisse à Ergué-Armel celles de Jean Discalcéat, dont les propriétaires, les Cordeliers, avaient disparu. En 1857, l'évêque, Mgr Sergent, les réclame : la paroisse refuse et obtient gain de cause. En 1901, elles sortaient encore en procession aux pardons d'Ergué-Armel, le lundi de Pâques et le lundi de Pentecôte.",
+      "interet": "fort",
+      "statut": "nouvelle",
+      "note": "Recoupe et précise la légende « Les reliques du menuisier » (truth : « selon la tradition locale », « prétendues reliques ») : le chanoine Thomas s'appuie sur le rapport scellé du maire Loëdon (1802) et, p. 210-211 (vie de saint Ronan), sur un écrit de Daniel Sergent conservé par sa famille (« J'ai eu le bonheur de sauver les reliques précieuses… »). En 1842, Mgr Graveran fait revenir le crâne à la cathédrale (déjà dans QDA). La fiche dit « seules les reliques de saint Corentin y reviennent » : il faut ajouter les Trois Gouttes de sang. Note : 8/10. Titre proposé : « Les reliques restées à Ergué-Armel ». Lu sur : https://archive.org/stream/lesviesdessaints01legr/lesviesdessaints01legr_djvu.txt"
+    },
+    {
+      "id": "legrand-1901-i0005",
+      "page": "p. 684-685 (note A.-M. T.)",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "cathedrale-quimper"
+        }
+      ],
+      "text": "Le jour où l'on consacrait la cathédrale, un voleur venu de Léon profite de la foule pour dérober une pelote de fil de soie à un pèlerin. Sa main se referme sur l'objet et ne peut plus s'ouvrir, jusqu'à ce qu'il implore saint Corentin et promette de rendre son larcin. L'histoire était chantée trois fois dans la prose de la fête de saint Corentin : « Aperitur clausa manus, reddit furtum et fit sanus latro de Leonia » (la main fermée s'ouvre, le voleur de Léon rend son vol et guérit).",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Miracle de la vie latine (IXe s.), rapporté par le chanoine Thomas en 1901 ; Albert Le Grand le confond avec l'homme qui mutila le poisson. À présenter comme récit de miracle (légende). Petite pique Cornouaille-Léon savoureuse. Traduction du latin par GuideMe. Note : 6/10. Titre proposé : « Le voleur de Léon pris la main dans le sac ». Lu sur : https://archive.org/stream/lesviesdessaints01legr/lesviesdessaints01legr_djvu.txt"
+    },
+    {
+      "id": "legrand-1901-i0006",
+      "page": "p. 690 (note A.-M. T.)",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "cathedrale-quimper"
+        }
+      ],
+      "text": "À l'entrée du chœur, sous la statue de saint Corentin, une petite niche servait, au temps des grands pèlerinages des Sept Saints (le Tro Breiz), à exposer la relique du saint patron. Au début du XVIIIe siècle, dom Lobineau y voyait encore un autel des sept saints fondateurs, peints avec leurs attributs et leurs noms ; l'autel a disparu, mais la niche existait toujours en 1901.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Peut renforcer l'anecdote faible « Une étape du Tour de Bretagne » (note 4) par une trace à chercher sur place. À vérifier : la niche existe-t-elle encore après la restauration ? Note : 6/10 ; trace visible sur place. Titre proposé : « La niche des pèlerins du Tro Breiz ». Lu sur : https://archive.org/stream/lesviesdessaints01legr/lesviesdessaints01legr_djvu.txt"
+    },
+    {
+      "id": "legrand-1901-i0007",
+      "page": "p. 705-708 (texte d'Albert Le Grand, 1636)",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "cathedrale-quimper"
+        }
+      ],
+      "text": "Selon Albert Le Grand (1636), Jean Discalcéat, le futur Santig Du, poussait la pauvreté jusqu'au bout : il rapiéçait son habit avec de vieux sacs, jeûnait au pain et à l'eau pendant huit « carêmes » par an, et refusait de se débarrasser de sa vermine ; si un pou se promenait sur son habit, il le remettait dans sa manche ou dans son capuchon. Il allait toujours pieds nus, d'où son surnom de Discalcéat ou « Deschaux », c'est-à-dire « le déchaussé ».",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Hagiographie de 1636, à attribuer (« d'après Albert Le Grand »). Le surnom breton an Divoutou (« le déchaussé ») est donné par l'annotateur de 1901 : à vérifier avant de l'employer. Note : 7/10. Titre proposé : « Frère Jean et ses poux ». Lu sur : https://archive.org/stream/lesviesdessaints01legr/lesviesdessaints01legr_djvu.txt"
+    },
+    {
+      "id": "legrand-1901-i0008",
+      "page": "p. 705-708 (texte d'Albert Le Grand, 1636)",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "cathedrale-quimper"
+        }
+      ],
+      "text": "D'après Albert Le Grand, Jean Discalcéat se mit un jour à pleurer au réfectoire sans pouvoir manger : il annonça aux Quimpérois que leur ville serait prise et pillée, puis frappée de famine, mais ils ne l'écoutèrent pas. En 1344, Charles de Blois prit Quimper d'assaut ; Le Grand parle de plus de 1 400 morts. Le frère pleura de même avant la peste de 1349, qu'il soigna jusqu'à en mourir.",
+      "interet": "faible",
+      "statut": "nouvelle",
+      "note": "Prophétie = récit hagiographique ; le chiffre de 1 400 tués est jugé exagéré par La Borderie (cité en note, 1901). Dans sa jeunesse, ajoute Le Grand, Jean aimait dresser des croix aux carrefours et bâtir des ponts sur les ruisseaux. Le sac de 1344 et la peste de 1349 sont déjà dans les fiches. Note : 6/10. Titre proposé : « Il avait pleuré le sac de 1344 ». Lu sur : https://archive.org/stream/lesviesdessaints01legr/lesviesdessaints01legr_djvu.txt"
+    },
+    {
+      "id": "legrand-1901-i0009",
+      "page": "p. 685 (texte d'Albert Le Grand, 1636)",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "quimper"
+        }
+      ],
+      "text": "D'après Albert Le Grand (1636), la capitale du roi Gradlon s'appelait Kemper-Odetz ; c'est en mémoire de saint Corentin que ses habitants l'auraient rebaptisée Kemper-Corentin. Le nom révolutionnaire de Quimper-sur-Odet n'était donc pas si nouveau.",
+      "interet": "faible",
+      "statut": "nouvelle",
+      "note": "Étymologie légendaire, à attribuer ; peut enrichir l'anecdote « Montagne-sur-Odet ». Note : 5/10. Titre proposé : « Kemper-Odet avant Kemper-Corentin ». Lu sur : https://archive.org/stream/lesviesdessaints01legr/lesviesdessaints01legr_djvu.txt"
+    }
+  ],
+  "photos": []
+}

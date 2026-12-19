@@ -1,0 +1,34 @@
+{
+  "infos": [
+    {
+      "id": "boulain-1895-i0001",
+      "page": "p. 166",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "locronan"
+        }
+      ],
+      "text": "En 1486, l'évêque Alain Le Maout fait venir à Quimper Per ann Goaraguer, maître tailleur de pierre qui travaillait au chantier de Locronan, puis le renvoie à Locronan. Les équipes de tailleurs passaient d'un chantier à l'autre, de Locronan à Quimper et à Pont-Croix.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "L'église Saint-Ronan est le chantier en cours à cette date. Note : 7/10 ; trace visible sur place. Titre proposé : « Un maître de Locronan appelé à Quimper ». Lu sur : https://fr.wikisource.org/wiki/Souvenirs_de_la_Basse_Cornouaille/Livraison_2/15"
+    },
+    {
+      "id": "boulain-1895-i0002",
+      "page": "livraison 1",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "menez-hom"
+        }
+      ],
+      "text": "Selon la légende reprise par Boulain, Gradlon et Guénolé montèrent au Menez-Hom au lever du soleil et virent la mer à la place de la ville d'Is.",
+      "interet": "faible",
+      "statut": "nouvelle",
+      "note": "Légende (ville d'Ys, légende commune possible). Note : 5/10 ; trace visible sur place. Titre proposé : « Gradlon voit Is engloutie ». Lu sur : https://fr.wikisource.org/wiki/Souvenirs_de_la_Basse_Cornouaille/Livraison_2/15",
+      "flag": "tradition"
+    }
+  ],
+  "photos": []
+}

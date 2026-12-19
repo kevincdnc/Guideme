@@ -1,0 +1,63 @@
+{
+  "infos": [
+    {
+      "id": "revues-savantes-2026-i0001",
+      "page": "René Sanquer et Patrick Galliou, « Garum, sel et salaisons en Armorique gallo-romaine », Gallia, t. 30, fasc. 1, 1972 — p. 209-210",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "ile-tristan"
+        }
+      ],
+      "text": "Pour Sanquer et Galliou, l'île Tristan est un site défensif « de type celtique » occupé sans interruption de la fin de l'indépendance gauloise au IVe siècle. Les monnaies romaines qu'on y a trouvées vont de celles de la colonie de Nîmes jusqu'à Constantin.",
+      "interet": "faible",
+      "statut": "contredit",
+      "note": "La fiche écrit : « des monnaies romaines, de Vespasien à Constantin ». Sanquer et Galliou font commencer la série plus tôt, avec les monnaies de la colonie de Nîmes (époque d'Auguste). Divergence mineure à vérifier, ne pas trancher. Note : 4/10. Titre proposé : « Des monnaies de Nîmes à Constantin ». Lu sur : https://www.persee.fr/doc/galia_0016-4119_1972_num_30_1_2600",
+      "flag": "doute"
+    },
+    {
+      "id": "revues-savantes-2026-i0002",
+      "page": "Claude Fagnen, « Un aventurier bas-breton à la conquête du Nouveau Monde : Troïlus de Mesgouez », Actes des congrès nationaux des sociétés historiques et scientifiques, 133e congrès, p. 94-103, 2012 — p. 99 (extrait Persée)",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "trevarez"
+        }
+      ],
+      "text": "Troïlus de Mesgouez, premier marquis de La Roche et seigneur de Trévarez, reçoit d'Henri IV, par lettres du 12 janvier 1598, le droit d'emmener des repris de justice pour coloniser la Nouvelle-France. L'expédition tourne au drame : selon l'historien Claude Fagnen, il abandonne sans vivres une partie de ses marins et de ses colons sur l'île de Sable, une barre de sable de 38 kilomètres au large de l'actuelle Nouvelle-Écosse.",
+      "interet": "fort",
+      "statut": "nouvelle",
+      "note": "Lu seulement dans les extraits de la recherche Persée (PDF refusé) : relire l'article avant publication. Fagnen écrit « quelques centaines » de marins et de colons ; d'autres récits donnent un nombre bien plus faible, à vérifier. Complète l'anecdote « Le marquisat du vice-roi ». Note : 7/10. Titre proposé : « Abandonnés sur l'île de Sable ». Lu sur : https://www.persee.fr/doc/acths_1764-7355_2012_act_133_6_10414"
+    },
+    {
+      "id": "revues-savantes-2026-i0003",
+      "page": "Claude Fagnen, « Un aventurier bas-breton à la conquête du Nouveau Monde : Troïlus de Mesgouez », Actes des congrès nationaux des sociétés historiques et scientifiques, 133e congrès, p. 94-103, 2012 — p. 95-96 (extrait Persée)",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "trevarez"
+        }
+      ],
+      "text": "Selon Claude Fagnen (2012), Troïlus de Mesgouez, qui commence à s'enrichir à la cour, achète en 1564 le domaine et le manoir de Trévarez aux La Trémoille.",
+      "interet": "moyen",
+      "statut": "contredit",
+      "note": "La fiche dit, d'après Delaporte (1913) : « En 1486, il est tenu par Jehan Droniou. En 1623, Anne de Coatanezre, marquise de La Roche, le saisit et en fait la résidence habituelle des marquis ». Fagnen fait entrer Trévarez dans la famille dès 1564. À trancher par un historien (point à trancher) ; extrait Persée seulement. Note : 5/10. Titre proposé : « Trévarez acheté en 1564 ? ». Lu sur : https://www.persee.fr/doc/acths_1764-7355_2012_act_133_6_10414",
+      "flag": "doute"
+    },
+    {
+      "id": "revues-savantes-2026-i0004",
+      "page": "Louis Chauris, « Une pierre bretonne : le kersanton », Actes du 119e Congrès national des sociétés historiques et scientifiques, p. 279-296, 1996 — extrait Persée",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "trevarez"
+        }
+      ],
+      "text": "Pour le géologue Louis Chauris, spécialiste des pierres de Bretagne, le kersanton, pierre sombre qui se taille avec une grande finesse, a servi à quelques constructions de prestige, « dont le château de Trévarez constitue le meilleur exemple ».",
+      "interet": "faible",
+      "statut": "nouvelle",
+      "note": "La fiche cite déjà le « granite de Kersanton » ; attention, le kersanton n'est pas un granite mais une roche filonienne (kersantite) : à signaler au rédacteur. Extrait Persée seulement. Note : 5/10 ; trace visible sur place. Titre proposé : « Le plus bel exemple de kersanton ». Lu sur : https://www.persee.fr/doc/acths_0993-8192_1996_act_119_14_4073"
+    }
+  ],
+  "photos": []
+}

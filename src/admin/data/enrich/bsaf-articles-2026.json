@@ -1,0 +1,809 @@
+{
+  "infos": [
+    {
+      "id": "bsaf-articles-2026-i0001",
+      "page": "Société archéologique du Finistère, Bulletin de la Société archéologique du Finistère, t. IX (procès-verbaux de 1846 republiés), 1882 — p. 213-215 (séance du 26 septembre 1846)",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "archipel-glenan"
+        }
+      ],
+      "text": "En 1846, l'antiquaire Bachelot de La Pylaie rapporte qu'à l'île du Loc'h on compte au moins deux cents « coffrets funéraires » : quatre pierres posées de chant, formant une petite loge de 80 cm à 1,35 m de long, remplie de terre noire sans ossements. Il les croit faits pour des cendres, avant le christianisme. Sur Saint-Nicolas, il signale un retranchement de terre où l'on avait bâti une chapelle et des presses à sardines, et un petit menhir d'un mètre.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Interprétations d'un antiquaire de 1846 : attribuer (« d'après La Pylaie »). À recouper avec l'archéologie récente avant publication (la fiche parle déjà de sépultures néolithiques). Note : 6/10. Titre proposé : « Deux cents coffres funéraires au Loc'h ». Lu sur : https://archive.org/details/bulletindelasoc03finigoog"
+    },
+    {
+      "id": "bsaf-articles-2026-i0002",
+      "page": "Société archéologique du Finistère, Bulletin de la Société archéologique du Finistère, t. IX (procès-verbaux de 1846 republiés), 1882 — p. 214 (séance du 26 septembre 1846)",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "phare-penfret"
+        }
+      ],
+      "text": "En 1846, huit ans après l'allumage du phare, l'antiquaire Bachelot de La Pylaie débarque « à l'île de Penfret sur laquelle est le phare ». Il y remarque un gros rempart ancien qui ferme la presqu'île de Penglenanic, un menhir sur la hauteur, une sorte de petite allée de pierres dressées et ce qu'il croit être un demi-dolmen.",
+      "interet": "faible",
+      "statut": "nouvelle",
+      "note": "Identifications d'un antiquaire de 1846, à attribuer ; vérifier si le menhir existe encore. Peu de sources nouvelles trouvées sur le phare lui-même (voir rapport). Note : 5/10 ; trace visible sur place. Titre proposé : « Un menhir près du phare ». Lu sur : https://archive.org/details/bulletindelasoc03finigoog"
+    },
+    {
+      "id": "bsaf-articles-2026-i0003",
+      "page": "Société archéologique du Finistère, Bulletin de la Société archéologique du Finistère, t. XXIII, 1896 — p. XLV-XLVI",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "quimperle"
+        }
+      ],
+      "text": "Sauvé à la Révolution, le cartulaire de Sainte-Croix ne resta pas à Quimperlé : il quitta la Bretagne et passa en Angleterre, dans la famille de Beaumont. En 1896, la Société archéologique du Finistère annonce qu'il vient d'être acheté par le British Museum de Londres. La même année, l'archiviste Léon Maître et Paul de Berthou en publient le texte, d'après la copie que Maître en avait faite.",
+      "interet": "fort",
+      "statut": "nouvelle",
+      "note": "Complète « Le cartulaire sauvé ». Dès 1882 (BSAF t. IX, p. 230), la Société regrettait qu'aucune bibliothèque du Finistère n'en ait copie. Le manuscrit est aujourd'hui à la British Library (à vérifier : cote). Note : 8/10. Titre proposé : « Le cartulaire est à Londres ». Lu sur : https://archive.org/details/bulletindelasoc02finigoog"
+    },
+    {
+      "id": "bsaf-articles-2026-i0004",
+      "page": "F. Audran, « Le papegaut de Quimperlé », Bulletin de la Société archéologique du Finistère, t. V, 1878 — p. 35-38",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "quimperle"
+        }
+      ],
+      "text": "Au bas du quai de Quimperlé, les archers tiraient chaque année sur le papegaut, un oiseau de bois. Le vainqueur, « roi du papegaut », pouvait faire vendre trente pipes de vin sans payer d'impôts. Le 1er mai 1681, les archers acceptent d'en céder 120 livres par an à l'hôpital général. La plus ancienne mention du papegaut de Quimperlé date des comptes de 1398-1399 ; F. Audran a relevé les noms des rois de 1680 à 1684.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "D'après les titres de l'hospice consultés par Audran. À partir de 1770, tout le droit va aux hôpitaux : 600 livres par an à Quimperlé jusqu'en 1791. Ne pas reprendre l'« anoblissement » cité dans le préambule d'Audran, réfuté par Trévédy. Note : 7/10 ; trace visible sur place. Titre proposé : « Le roi du papegaut et ses tonneaux de vin ». Lu sur : https://archive.org/details/bulletindelasoc01finigoog"
+    },
+    {
+      "id": "bsaf-articles-2026-i0005",
+      "page": "Société archéologique du Finistère, Bulletin de la Société archéologique du Finistère, t. XIII, 1886 — procès-verbaux, p. 72 et 74-75",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "quimperle"
+        }
+      ],
+      "text": "En 1886, l'abbé Peyron interroge la Société archéologique sur un vieil usage de Quimperlé : arroser du sang d'un coq les fondations des édifices. La coutume, qui existait encore au XVIIIe siècle, se pratiquait surtout à Quimperlé, dont les armoiries portaient justement un coq.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Usage signalé, origine non expliquée dans le Bulletin (La Villemarqué demande à Peyron un mémoire). Les armoiries « d'hermines au coq de gueules » sont attribuées à Quimperlé au XVIIe siècle dans l'armorial du BSAF t. V (1877-1878), p. 20, qui y voit peut-être une mauvaise lecture d'un sceau au lévrier : à présenter avec prudence. Note : 7/10. Titre proposé : « Le sang du coq sous les maisons ». Lu sur : https://archive.org/details/bulletindelasoc177unkngoog"
+    },
+    {
+      "id": "bsaf-articles-2026-i0006",
+      "page": "Jean-Marie Abgrall, « Le mobilier artistique des églises bretonnes », Bulletin de la Société archéologique du Finistère, t. XXV, 1898 — « Le mobilier artistique des églises bretonnes »",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "quimperle"
+        }
+      ],
+      "text": "Le jubé de Sainte-Croix, terminé en 1581 sous l'abbé Daniel de Saint-Alouarn, est en pierre de Taillebourg, venue de Saintonge. Le chanoine Abgrall y admire en 1898 « toutes les finesses » de la Renaissance : pilastres à arabesques, bustes de cariatides, niches à coquilles, dauphins. Il a été déplacé contre le mur occidental de la nef.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Vérifier l'emplacement actuel du jubé dans l'abbatiale (la fiche n'en parle pas). Note : 7/10 ; trace visible sur place. Titre proposé : « Un jubé Renaissance de 1581 ». Lu sur : https://archive.org/details/bulletindelasoc06finigoog"
+    },
+    {
+      "id": "bsaf-articles-2026-i0007",
+      "page": "Jean-Marie Abgrall, « Le mobilier artistique des églises bretonnes », Bulletin de la Société archéologique du Finistère, t. XXV, 1898 — « Le mobilier artistique des églises bretonnes »",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "quimperle"
+        }
+      ],
+      "text": "Les stalles du XVIIe siècle de Sainte-Croix ont été retirées de l'église pour dégager l'abside, note le chanoine Abgrall en 1898 : elles ont trouvé place dans le chœur de l'église de Riec.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "À vérifier : présence actuelle des stalles à Riec-sur-Bélon. Note : 6/10 ; trace visible sur place. Titre proposé : « Les stalles parties à Riec ». Lu sur : https://archive.org/details/bulletindelasoc06finigoog"
+    },
+    {
+      "id": "bsaf-articles-2026-i0008",
+      "page": "Société archéologique du Finistère (F. Audran et al.), Bulletin de la Société archéologique du Finistère, t. III, 1876 — p. 138-139",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "quimperle"
+        }
+      ],
+      "text": "Les Dominicains de Quimperlé obtiennent du duc Jean V, le 25 août 1381, le droit de bâtir un pont vers la ville. Faute d'argent, il n'est achevé qu'en 1643. Suivent des procès : vers 1681-1690, l'abbé de Sainte-Croix, pour bâtir sa maison abbatiale (devenue l'hôtel du Lion-d'Or), avance un mur dans l'Ellé et bouche une arche. L'affaire ne se termine qu'en 1767, quand le pont est cédé à la ville.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Notice de F. Audran d'après les archives du couvent. Le pont est appelé « pont de Saint-Dominique » : identifier lequel des ponts actuels avant publication. Note : 6/10 ; trace visible sur place. Titre proposé : « Un pont qui attendit 262 ans ». Lu sur : https://archive.org/details/bulletindelasoc04finigoog"
+    },
+    {
+      "id": "bsaf-articles-2026-i0009",
+      "page": "Société archéologique du Finistère, Bulletin de la Société archéologique du Finistère, t. XIII, 1886 — procès-verbaux, p. 65 env.",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "quimperle"
+        }
+      ],
+      "text": "En 1886, Luzel s'étonne que la fabrique de Sainte-Croix laisse à l'abandon un beau Christ en bois, échappé à la ruine de l'ancienne abbatiale et couvert d'une longue robe rouge. M. Bigot répond qu'il l'a lui-même fait mettre en lieu sûr pour le protéger, et qu'il sera remis à sa place d'honneur. On le disait alors du XIIe siècle.",
+      "interet": "faible",
+      "statut": "nouvelle",
+      "note": "Datation de 1886 non vérifiée. Vérifier si ce Christ vêtu est encore dans l'église. Note : 5/10. Titre proposé : « Un Christ en robe rouge mis à l'abri ». Lu sur : https://archive.org/details/bulletindelasoc177unkngoog"
+    },
+    {
+      "id": "bsaf-articles-2026-i0010",
+      "page": "Société archéologique du Finistère (F. Audran et al.), Bulletin de la Société archéologique du Finistère, t. III, 1876 — p. 48",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "quimperle"
+        }
+      ],
+      "text": "Le 1er octobre 1763, le potier Yves Le Béchennec s'associe au procureur du roi Lalau et à deux autres notables pour fonder une faïencerie à Quimperlé. Elle produit « quelques jolies pièces », mais la société est dissoute dès le 11 octobre 1765.",
+      "interet": "faible",
+      "statut": "nouvelle",
+      "note": "Cambry parle encore des « faïences de Quimperlé » en 1794 (déjà dans cambry-1799) : production locale ou simple commerce, à ne pas confondre. Note : 5/10. Titre proposé : « La faïencerie éphémère ». Lu sur : https://archive.org/details/bulletindelasoc04finigoog"
+    },
+    {
+      "id": "bsaf-articles-2026-i0011",
+      "page": "A. Serret, Transfert du bureau des toiles de Locronan à Quimper (BSAF t. XXII), 1895 — p. 390-398",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "locronan"
+        }
+      ],
+      "text": "Le sceau de marque du bureau des toiles de Locronan a été retrouvé dans une ferme du Petit-Ergué, où il servait… de chandelier. En mai 1781, à Quimper, le coin aux six hermines portant « Visite de Locrenan 1781 » fut brisé par un menuisier devant les magistrats, pour que nul ne puisse plus marquer de toile à Locronan.",
+      "interet": "fort",
+      "statut": "nouvelle",
+      "note": "Procès-verbaux des 30 avril et 2 mai 1781 cités par Serret. Nouveau bureau rue du Rossignol à Quimper, ouvert le mercredi et le samedi. Note : 9/10. Titre proposé : « Le sceau des toiles devenu chandelier ». Lu sur : https://societe-archeologique.du-finistere.org/telechargement/telecharger_bulletin.php?fic=saf1895"
+    },
+    {
+      "id": "bsaf-articles-2026-i0012",
+      "page": "A. Serret, Transfert du bureau des toiles de Locronan à Quimper (BSAF t. XXII), 1895 — p. 390-398",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "locronan"
+        }
+      ],
+      "text": "Le 30 avril 1781, l'inspecteur des toiles juge le peuple de Locronan « tellement insubordonné » qu'il quitte le bourg escorté de deux cavaliers de la maréchaussée, emportant le bureau de marque vers Quimper. Les juges locaux, selon le procès-verbal, n'avaient aucune autorité sur les tisserands.",
+      "interet": "fort",
+      "statut": "nouvelle",
+      "note": "Complète l'info de la fiche « bureau transféré en 1781 ». Note : 8/10. Titre proposé : « L'inspecteur part sous escorte ». Lu sur : https://societe-archeologique.du-finistere.org/telechargement/telecharger_bulletin.php?fic=saf1895"
+    },
+    {
+      "id": "bsaf-articles-2026-i0013",
+      "page": "Daniel Bernard, Notes sur les fabriques de toiles de Locronan au XVIIIe siècle (BSAF t. XLV), 1918 — p. 116-130",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "locronan"
+        }
+      ],
+      "text": "Après le transfert de 1781, les tisserands doivent porter chaque pièce jusqu'à Quimper sur l'épaule : aucun n'a de voiture. Le 30 juillet 1781, l'évêque écrit qu'ils sont réduits à la mendicité. Le recteur décrit des paroissiens qui sanglotent au presbytère, sans avoir mangé depuis vingt-quatre heures : une pièce de 30 aunes demande six jours de travail pour à peine 40 sous de bénéfice.",
+      "interet": "fort",
+      "statut": "nouvelle",
+      "note": "Lettres de l'évêque et du recteur citées par Bernard. Bureau rétabli à Locronan en 1787, en vain. Note : 8/10. Titre proposé : « Toiles portées à Quimper sur l'épaule ». Lu sur : https://societe-archeologique.du-finistere.org/telechargement/telecharger_bulletin.php?fic=saf1918"
+    },
+    {
+      "id": "bsaf-articles-2026-i0014",
+      "page": "Daniel Bernard, Notes sur les fabriques de toiles de Locronan au XVIIIe siècle (BSAF t. XLV), 1918 — p. 116-130",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "locronan"
+        }
+      ],
+      "text": "La marque de chaque fabricant était peinte à l'huile et au noir de fumée aux deux bouts de chaque pièce. En 1750, deux tisserands qui avaient contrefait la marque furent condamnés à trois ans de galères, marqués des lettres GAL et à 50 livres d'amende par pièce ; d'autres furent fouettés sur la place de Locronan et bannis cinq ans.",
+      "interet": "fort",
+      "statut": "nouvelle",
+      "note": "Contenu sensible : ne pas nommer les condamnés (noms présents dans l'article). Trace sur place : la place où eut lieu le fouet. Note : 8/10 ; trace visible sur place. Titre proposé : « Faussaires envoyés aux galères ». Lu sur : https://societe-archeologique.du-finistere.org/telechargement/telecharger_bulletin.php?fic=saf1918"
+    },
+    {
+      "id": "bsaf-articles-2026-i0015",
+      "page": "Daniel Bernard, Notes sur les fabriques de toiles de Locronan au XVIIIe siècle (BSAF t. XLV), 1918 — p. 116-130",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "locronan"
+        }
+      ],
+      "text": "En 1751, l'industrie de Locronan fait battre 406 métiers dans 21 paroisses : 150 à Locronan, 55 à Plonévez-Porzay, 30 à Cast, 20 à Ploéven… Le meilleur ouvrier gagne 15 sols par jour, et en 1779 le plus riche fabricant ne possède que deux vaches et un cheval.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Arrêt du 13 mars 1742 : les « Ollonnes » doivent mesurer 30 pouces de large et exactement 30 aunes. Note : 7/10. Titre proposé : « 406 métiers dans 21 paroisses ». Lu sur : https://societe-archeologique.du-finistere.org/telechargement/telecharger_bulletin.php?fic=saf1918"
+    },
+    {
+      "id": "bsaf-articles-2026-i0016",
+      "page": "Daniel Bernard, Notes sur les fabriques de toiles de Locronan au XVIIIe siècle (BSAF t. XLV), 1918 — p. 116-130",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "locronan"
+        }
+      ],
+      "text": "D'après les tableaux cités par Bernard, la production tombe de 8 000 pièces vers 1760 à 6 329 (année lue 1770), 6 464 en 1780, environ 4 554 en 1783 et 3 294 en 1785. La concurrence de la manufacture de Brest, créée en 1763-1764, accaparait le chanvre.",
+      "interet": "moyen",
+      "statut": "contredit",
+      "note": "La fiche dit : « 6 329 en 1776 ». Le texte numérisé porte « 1i70 » (lecture 1770 probable mais incertaine) : à vérifier sur l'original, ne pas trancher. Note : 6/10. Titre proposé : « Chiffres de production : 6 329 pièces en 1770 ? ». Lu sur : https://societe-archeologique.du-finistere.org/telechargement/telecharger_bulletin.php?fic=saf1918",
+      "flag": "doute"
+    },
+    {
+      "id": "bsaf-articles-2026-i0017",
+      "page": "Henri Waquet, Locronan (études archéologiques) (BSAF t. XLVII), 1920 — p. 104-107",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "locronan"
+        }
+      ],
+      "text": "Locronan s'appelait aussi « Locronan-Coat-Nevet » ou « Saint-René-du-Bois », pour ne pas la confondre avec Saint-Renan en Léon, dite « Locronan-ar-Fancq » (Locronan du Marais). Le nom de Ronan figure déjà dans des litanies du XIe siècle, dans un manuscrit de Saint-Martial de Limoges.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Favé 1893 cite aussi « Saint-René-du-Boys » en 1629. Note : 7/10. Titre proposé : « Saint-René-du-Bois, pas Saint-Renan ». Lu sur : https://societe-archeologique.du-finistere.org/telechargement/telecharger_bulletin.php?fic=saf1920"
+    },
+    {
+      "id": "bsaf-articles-2026-i0018",
+      "page": "René Sanquer et Donatien Laurent, La déesse celtique du Menez-Hom (BSAF t. XCVII), 1971 — p. 85-108",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "menez-hom"
+        }
+      ],
+      "text": "D'après le témoignage de son inventeur, enregistré au magnétophone, la déesse de Kerguilly fut offerte vers 1935 au docteur Antoine Vourc'h de Plomodiern. En 1940, à cause de l'occupation, le médecin et son plus jeune fils l'enterrèrent de nouveau ; elle ne reparut qu'en 1945.",
+      "interet": "fort",
+      "statut": "nouvelle",
+      "note": "Le recteur de Dinéault en avait offert 40 F ; l'inventeur refusa et la donna au médecin (« Antoine était quelqu'un de bien »). Note : 9/10. Titre proposé : « Statue cachée, déterrée, recachée ». Lu sur : https://societe-archeologique.du-finistere.org/telechargement/telecharger_bulletin.php?fic=saf1971"
+    },
+    {
+      "id": "bsaf-articles-2026-i0019",
+      "page": "René Sanquer et Donatien Laurent, La déesse celtique du Menez-Hom (BSAF t. XCVII), 1971 — p. 85-108",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "menez-hom"
+        }
+      ],
+      "text": "Interrogé en 1971, l'inventeur, revenu de 1914 avec la croix de guerre, la médaille militaire et la Légion d'honneur, ignorait la valeur de sa trouvaille. Le corps de la statue est en tôle de bronze mince « comme du papier à cigarettes ». Le lieu, la lande de Gorré-ar-C'hoat (« le haut du bois »), n'avait jamais été cultivé.",
+      "interet": "fort",
+      "statut": "nouvelle",
+      "note": "Recoupé par Sanquer 1973 (Gallia). Un talus de 100 m démoli près de la cache pourrait être un ancien rempart (hypothèse des auteurs). Note : 8/10 ; trace visible sur place. Titre proposé : « « Moi aussi j'en ai trouvé une » ». Lu sur : https://societe-archeologique.du-finistere.org/telechargement/telecharger_bulletin.php?fic=saf1971"
+    },
+    {
+      "id": "bsaf-articles-2026-i0020",
+      "page": "Chanoine Jean-Marie Abgrall, Chapelle de Sainte-Marie du Ménez-Hom en Plomodiern (BSAF t. XVIII), 1891 — p. 289",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "menez-hom"
+        }
+      ],
+      "text": "D'après Abgrall (1891), la tradition du pays explique la sablière sculptée de quatre chevaux et d'un homme à moitié écrasé : des laboureurs se seraient moqués de la Vierge et de saint Joseph fuyant en Égypte, et auraient été punis. Une autre sablière montre Judas rapportant les trente deniers.",
+      "interet": "fort",
+      "statut": "nouvelle",
+      "note": "Source ancienne pour une légende que la fiche attribue à Wikipédia seulement (« lien donné par Wikipédia, sans autre source »). Note : 8/10 ; trace visible sur place. Titre proposé : « La sablière des laboureurs moqueurs ». Lu sur : https://societe-archeologique.du-finistere.org/telechargement/telecharger_bulletin.php?fic=saf1891"
+    },
+    {
+      "id": "bsaf-articles-2026-i0021",
+      "page": "Chanoine Jean-Marie Abgrall, Chapelle de Sainte-Marie du Ménez-Hom en Plomodiern (BSAF t. XVIII), 1891 — p. 286",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "menez-hom"
+        }
+      ],
+      "text": "Abgrall lit sur la frise du clocher de Sainte-Marie la date « 16-63 » avec le nom JACQVES-NICOLAS. La chambre des cloches porte les dates 1772 et 1773 (recteur Mathias Plassart), la sacristie 1577 et 1570.",
+      "interet": "moyen",
+      "statut": "contredit",
+      "note": "La fiche dit « celle de 1668 » pour le clocher. Lecture à vérifier sur place ; ne pas trancher. Note : 6/10 ; trace visible sur place. Titre proposé : « Clocher daté 1663 selon Abgrall ». Lu sur : https://societe-archeologique.du-finistere.org/telechargement/telecharger_bulletin.php?fic=saf1891",
+      "flag": "doute"
+    },
+    {
+      "id": "bsaf-articles-2026-i0022",
+      "page": "Abbé Antoine Favé, Notes sur la vie rurale en Cornouaille pendant les deux derniers siècles (BSAF t. XX), 1893 — p. 64-65",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "kerdevot"
+        }
+      ],
+      "text": "Par marché du 5 mars 1773, le peintre Marc-Antoine Baldini peint le maître-autel et les deux autels latéraux de Kerdévot pour 100 livres ; il n'est payé que le 28 juillet 1776. Favé le soupçonne d'avoir retouché le panneau du Couronnement de la Vierge sur le retable flamand.",
+      "interet": "fort",
+      "statut": "nouvelle",
+      "note": "Le soupçon de retouche est une hypothèse de Favé. Note : 8/10 ; trace visible sur place. Titre proposé : « Le peintre Baldini à Kerdévot ». Lu sur : https://societe-archeologique.du-finistere.org/telechargement/telecharger_bulletin.php?fic=saf1893"
+    },
+    {
+      "id": "bsaf-articles-2026-i0023",
+      "page": "Abbé Antoine Favé, Notes sur la vie rurale en Cornouaille pendant les deux derniers siècles (BSAF t. XX), 1893 — p. 66",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "kerdevot"
+        }
+      ],
+      "text": "Après des vols avec effraction en 1774, un arrêt du Parlement du 13 décembre 1775, rappelé le 1er décembre 1776, impose qu'un sacristain couche dans la sacristie du 1er novembre au 30 avril, payé 3 livres par mois.",
+      "interet": "moyen",
+      "statut": "contredit",
+      "note": "La fiche dit : « En 1774, le Parlement de Bretagne ordonne qu'un sacristain dorme dans la chapelle ». Selon Favé, 1774 est l'année des vols, l'arrêt date de 1775. Ne pas trancher. Note : 7/10. Titre proposé : « Un sacristain pour garder la chapelle ». Lu sur : https://societe-archeologique.du-finistere.org/telechargement/telecharger_bulletin.php?fic=saf1893",
+      "flag": "doute"
+    },
+    {
+      "id": "bsaf-articles-2026-i0024",
+      "page": "Yves-Pascal Castel et Joël Lubin, Landrévarzec, la chapelle Notre-Dame de Quilinen (BSAF t. CXLII), 2014 — p. 133-154",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "quilinen"
+        }
+      ],
+      "text": "À l'automne 2013, la devise de l'écu des Lespervez, sur le contrefort sud, a enfin été lue : « ORPHANO TU ERIS ADJUTOR » (« Tu seras le soutien de l'orphelin »). Elle permet de dater la chapelle du deuxième ou troisième quart du XVe siècle.",
+      "interet": "fort",
+      "statut": "nouvelle",
+      "note": "Note : 8/10 ; trace visible sur place. Titre proposé : « La devise des Lespervez déchiffrée ». Lu sur : https://societe-archeologique.du-finistere.org/telechargement/telecharger_bulletin.php?fic=saf2014"
+    },
+    {
+      "id": "bsaf-articles-2026-i0025",
+      "page": "Yves-Pascal Castel et Joël Lubin, Landrévarzec, la chapelle Notre-Dame de Quilinen (BSAF t. CXLII), 2014 — p. 133-154",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "quilinen"
+        }
+      ],
+      "text": "Le vitrail du chœur fut commandé en 1950 par l'abbé Simier au verrier Jean-Pierre Le Bihan. Faute d'argent, deux des quatre anges prévus furent supprimés : d'où les deux lancettes restées bleues et vides.",
+      "interet": "moyen",
+      "statut": "contredit",
+      "note": "La fiche parle de « vitraux posés en 2017 par Antoine Le Bihan ». Peut-être deux campagnes différentes (1950 et 2017) : à vérifier, ne pas trancher. Note : 7/10 ; trace visible sur place. Titre proposé : « Deux lancettes bleues, faute d'argent ». Lu sur : https://societe-archeologique.du-finistere.org/telechargement/telecharger_bulletin.php?fic=saf2014",
+      "flag": "doute"
+    },
+    {
+      "id": "bsaf-articles-2026-i0026",
+      "page": "Yves-Pascal Castel et Joël Lubin, Landrévarzec, la chapelle Notre-Dame de Quilinen (BSAF t. CXLII), 2014 — p. 133-154",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "quilinen"
+        }
+      ],
+      "text": "Après la guerre, les statues de la chapelle furent repeintes par un prisonnier allemand que l'on appelait « Willie ».",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Note : 7/10 ; trace visible sur place. Titre proposé : « Statues repeintes par un prisonnier allemand ». Lu sur : https://societe-archeologique.du-finistere.org/telechargement/telecharger_bulletin.php?fic=saf2014"
+    },
+    {
+      "id": "bsaf-articles-2026-i0027",
+      "page": "Yves-Pascal Castel et Joël Lubin, Landrévarzec, la chapelle Notre-Dame de Quilinen (BSAF t. CXLII), 2014 — p. 133-154",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "quilinen"
+        }
+      ],
+      "text": "La cloche, datée de 1703, porte les noms IESVS, MARIA, IOSEPH, ANNA. Pour l'atteindre, il faut grimper par des blocs de pierre en saillie et un anneau de fer : un « défi acrobatique », selon les auteurs.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Note : 6/10 ; trace visible sur place. Titre proposé : « Un clocher à escalader ». Lu sur : https://societe-archeologique.du-finistere.org/telechargement/telecharger_bulletin.php?fic=saf2014"
+    },
+    {
+      "id": "bsaf-articles-2026-i0028",
+      "page": "Yves-Pascal Castel et Joël Lubin, Landrévarzec, la chapelle Notre-Dame de Quilinen (BSAF t. CXLII), 2014 — p. 133-154",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "quilinen"
+        }
+      ],
+      "text": "En 1972, Hervé Saliou a relevé une peinture murale : un homme en costume Henri IV tournant une grande roue, un squelette et une main tenant une torche. Dans le bas-côté nord, un trifrons (tête à trois visages et quatre yeux) est sculpté.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Lien possible avec la roue de Fortune déjà dans la fiche. Note : 6/10 ; trace visible sur place. Titre proposé : « Fresque de la roue relevée en 1972 ». Lu sur : https://societe-archeologique.du-finistere.org/telechargement/telecharger_bulletin.php?fic=saf2014"
+    },
+    {
+      "id": "bsaf-articles-2026-i0029",
+      "page": "Yves-Pascal Castel et Joël Lubin, Landrévarzec, la chapelle Notre-Dame de Quilinen (BSAF t. CXLII), 2014 — p. 133-154",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "quilinen"
+        }
+      ],
+      "text": "Selon René Legrand (1957), cité par les auteurs, le plan en équerre de la chapelle serait unique en Cornouaille.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Jugement d'un auteur ; ne pas en faire un record sans confirmation. Note : 6/10 ; trace visible sur place. Titre proposé : « Un plan unique en Cornouaille ». Lu sur : https://societe-archeologique.du-finistere.org/telechargement/telecharger_bulletin.php?fic=saf2014"
+    },
+    {
+      "id": "bsaf-articles-2026-i0030",
+      "page": "Dom François Plaine (bénédictin de Ligugé), « Vie inédite de saint Corentin écrite au IXe siècle par un anonyme de Quimper », Bulletin de la Société archéologique du Finistère, t. XIII, 1886 — BSAF t. XIII, p. 72-78",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "cathedrale-quimper"
+        }
+      ],
+      "text": "Au Moyen Âge, Quimper gardait un bras de saint Corentin, cité dans un inventaire de 1219, sur lequel on prêtait les serments les plus solennels ; il a disparu sans qu'on sache quand. L'os du bras vénéré aujourd'hui vient de l'abbaye de Marmoutier, près de Tours, qui l'a donné en 1623 à l'évêque Mgr de Lézonnet ; reçu en grande pompe, il passa pour avoir délivré la ville de la peste en 1638. Caché à Ergué-Armel en 1793, rendu en 1795, il cessa d'être exposé en 1825 « par suite d'un malentendu », jusqu'à une ordonnance de l'évêque du 12 novembre 1885.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Complète l'anecdote « Le bras de saint Corentin » (reliquaire installé en 1886) : explique pourquoi. Dom Plaine résume un mémoire de l'abbé du Marc'hallac'h. La délivrance de la peste de 1638 est une croyance rapportée, à attribuer. Note : 7/10 ; trace visible sur place. Titre proposé : « Un os du bras venu de Tours ». Lu sur : https://archive.org/stream/bulletin80frangoog/bulletin80frangoog_djvu.txt"
+    },
+    {
+      "id": "bsaf-articles-2026-i0031",
+      "page": "Julien Trévédy, « La statue équestre de Guélen (commune de Briec) », Bulletin de la Société archéologique du Finistère, t. XIII, 1886 — BSAF t. XIII, p. 49",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "cathedrale-quimper"
+        }
+      ],
+      "text": "La statue de Gradlon abattue en 1793 fut brisée « en mille pièces », écrit Trévédy en 1886, soit par sa chute de 120 pieds, soit à coups de marteau. Un fragment était pourtant resté sur la plate-forme entre les tours : la croupe du cheval. L'architecte Joseph Bigot l'y a retrouvée en 1856, en construisant les flèches, et elle a été apportée au musée.",
+      "interet": "fort",
+      "statut": "nouvelle",
+      "note": "Fait concret absent de la fiche. Attention : la fiche dit « La première statue de Gradlon, en plomb » ; Trévédy ne précise pas la matière et parle d'un fragment conservé au musée (archéologique, 1886) : à vérifier (musée départemental breton ?) avant toute rédaction. Cambry (catalogue de 1795, éd. 1836) voyait encore « la vieille statue équestre du roi Gralon » parmi les débris sous le grand portail. Note : 8/10. Titre proposé : « La croupe retrouvée du premier Gradlon ». Lu sur : https://archive.org/stream/bulletin80frangoog/bulletin80frangoog_djvu.txt"
+    },
+    {
+      "id": "bsaf-articles-2026-i0032",
+      "page": "René-François Le Men, « Un enterrement dans la cathédrale de Quimper (1700) », Bulletin de la Société archéologique du Finistère, t. VI, 1879 — BSAF t. VI, p. 119-121",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "cathedrale-quimper"
+        }
+      ],
+      "text": "Le 13 septembre 1699, une Quimpéroise meurt ; son mari, tailleur, veut la faire enterrer chez les Cordeliers, mais le chapitre exige la cathédrale. Pendant le service, le sacristain des Cordeliers vient faire une sommation devant tout le monde. À la fin, huit ou dix tailleurs qui portent le corps, au lieu de le mener à la fosse creusée au milieu de la nef, filent vers la porte de l'évêché pour l'emporter ; on ferme la porte à temps, et la rixe éclate : prêtres injuriés, frappés, surplis déchirés. Le Men rappelle qu'une émeute semblable avait éclaté en 1515 à l'enterrement de Guillaume Le Goaraguer, maître maçon de la cathédrale.",
+      "interet": "fort",
+      "statut": "nouvelle",
+      "note": "Source : lettre du syndic du chapitre, 17 mai 1700, publiée par Le Men en 1879. Ne pas nommer la défunte ni son mari (inutile). Lien avec la fiche : Guillaume Le Goaraguer est l'un des sculpteurs du portail nord (1475-1479) et la confrérie des tailleurs est déjà citée. Détails de l'émeute de 1515 dans la Monographie de Le Men (1877, p. ?), non consultée en ligne. Note : 8/10. Titre proposé : « Bagarre autour d'un cercueil ». Lu sur : https://archive.org/stream/bulletindelasoc01finigoog/bulletindelasoc01finigoog_djvu.txt"
+    },
+    {
+      "id": "bsaf-articles-2026-i0033",
+      "page": "René-François Le Men, « La confrérie des maîtres-ès-arts de l'évêché de Léon » (extrait de sa Monographie de la cathédrale de Quimper), Bulletin de la Société archéologique du Finistère, t. V, 1877 — BSAF t. V, p. 45-47",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "cathedrale-quimper"
+        }
+      ],
+      "text": "Au XIXe siècle, on entendait souvent dire que la cathédrale de Quimper avait été bâtie par les Anglais, comme le Kreisker de Saint-Pol-de-Léon. Le Men, qui a dépouillé les comptes du chantier pour sa Monographie (1877), répond que les maîtres qui ont dirigé et décoré nos églises aux XVe et XVIe siècles portent presque tous des noms bretons ; les étrangers n'apparaissent qu'au XVIIe siècle, surtout parmi les facteurs d'orgues et les fondeurs de cloches.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Fait savoureux en regard de l'anecdote « Des orgues anglaises » (Robert Dallam, 1643-1646) : le seul Anglais est l'organiste-facteur. Noms bretons déjà dans la fiche : Jestin, Sohier, Le Goaraguer, Le Sodec. Note : 6/10. Titre proposé : « « Bâtie par les Anglais » ? Non ». Lu sur : https://archive.org/stream/bulletindelasoc01finigoog/bulletindelasoc01finigoog_djvu.txt"
+    },
+    {
+      "id": "bsaf-articles-2026-i0034",
+      "page": "Société archéologique du Finistère, Bulletin de la Société archéologique du Finistère, t. IX (procès-verbaux de 1846 republiés), 1882 — BSAF t. IX, p. 218-219 (procès-verbaux de 1846) ; Trévédy, BSAF t. XII, 1885, p. 283",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "cathedrale-quimper"
+        }
+      ],
+      "text": "En 1846, l'État, le département et la ville rachètent les échoppes adossées à la cathédrale et l'ossuaire du XVIe siècle qui les côtoyait. Consultée par le préfet, la Société archéologique vote à l'unanimité pour conserver l'ossuaire et le restaurer sur place, et refuse de le déplacer, ce qui reviendrait à le détruire. Le 2 décembre 1846, le préfet annonce pourtant sa démolition. En 1885, Trévédy juge qu'il a été « mal à propos » condamné avec les échoppes, et note qu'une croix de pierre marque sa place.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Précise la phrase de la fiche « l'élégant ossuaire disparaît avec elles ». Trévédy compte 17 locataires d'échoppes du chapitre en 1670. À vérifier : la croix de pierre existe-t-elle encore sur le flanc nord ? Note : 7/10 ; trace visible sur place. Titre proposé : « L'ossuaire que les archéologues voulaient garder ». Lu sur : https://archive.org/details/bulletindelasoc03finigoog"
+    },
+    {
+      "id": "bsaf-articles-2026-i0035",
+      "page": "Julien Trévédy, « Promenade à Quimper » (d'après le plan de 1764), Bulletin de la Société archéologique du Finistère, t. XII, p. 213 et suiv., notes p. 457 et suiv., 1885 — BSAF t. XII, p. 286",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "cathedrale-quimper"
+        }
+      ],
+      "text": "En 1694, pour narguer l'évêque, seigneur de la ville close, les juges royaux du présidial font planter à demeure une potence aux armes du roi devant la porte de la cathédrale. L'évêque proteste ; il faut deux arrêts du parlement, le 4 octobre puis le 12 novembre 1694, pour la faire enlever. En 1742, en l'absence de l'évêque, les mêmes juges font marteler ses armoiries sur la mesure de pierre déposée sous le grand portail.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Illustre la rivalité évêque / justice royale (la fiche Quimper a « Trois siècles de procès »). Peut aller sur l'une ou l'autre fiche. Note : 6/10. Titre proposé : « Une potence devant la porte ». Lu sur : https://archive.org/stream/bulletin80frangoog/bulletin80frangoog_djvu.txt"
+    },
+    {
+      "id": "bsaf-articles-2026-i0036",
+      "page": "Julien Trévédy, « Promenade à Quimper » (d'après le plan de 1764), Bulletin de la Société archéologique du Finistère, t. XII, p. 213 et suiv., notes p. 457 et suiv., 1885 — BSAF t. XII, p. 457-458",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "quimper"
+        }
+      ],
+      "text": "Quimper avait déjà ses pompes à incendie au XVIIIe siècle. Le 10 septembre 1745, la ville met en adjudication l'entretien des pompes et de 200 seaux de cuir, à graisser à l'huile de lin quatre fois par an et à exercer tous les trois mois. En 1772, elle possède trois pompes, et le 24 avril, la communauté désigne trois hommes payés vingt livres par an pour en manœuvrer les pistons au premier son du tocsin.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Archives de la communauté de ville citées par Trévédy. Trévédy publie les noms des trois pompiers (non nécessaires). Note : 6/10. Titre proposé : « Les pompiers de 1745 ». Lu sur : https://archive.org/stream/bulletin80frangoog/bulletin80frangoog_djvu.txt"
+    },
+    {
+      "id": "bsaf-articles-2026-i0037",
+      "page": "René-François Le Men, « La manufacture de faïence de Quimper », Bulletin de la Société archéologique du Finistère, t. II, 1875 — BSAF t. II, p. 54",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "locmaria-quimper"
+        }
+      ],
+      "text": "Jusqu'en 1762, les couleurs de la faïencerie de Locmaria étaient broyées dans l'usine même, par deux chevaux aveugles qui tournaient la meule, une méthode coûteuse. Le 7 novembre 1762, Pierre-Clément Caussy achète le moulin à eau de Locmaria pour faire ce travail. En 1764, il obtient aussi des marais des deux rives de l'Odet pour y planter le bois destiné à ses fours.",
+      "interet": "fort",
+      "statut": "nouvelle",
+      "note": "Le Men d'après les titres du prieuré (Archives du Finistère). Note : 8/10. Titre proposé : « Deux chevaux aveugles pour broyer les couleurs ». Lu sur : https://archive.org/stream/bulletin75frangoog/bulletin75frangoog_djvu.txt"
+    },
+    {
+      "id": "bsaf-articles-2026-i0038",
+      "page": "René-François Le Men, « La manufacture de faïence de Quimper », Bulletin de la Société archéologique du Finistère, t. II, 1875 — BSAF t. II, p. 53-54 et 57",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "locmaria-quimper"
+        }
+      ],
+      "text": "En 1760, l'affiche de vente de la manufacture, placardée dans plusieurs villes du royaume, la présente comme « une des plus considérables du Royaume » : deux grands fours et un troisième commencé, plus de soixante ouvriers, des faïences « dans les genres de Rouen, Nevers » et des pipes à fumer ; les marchands venaient de trente à quarante lieues à la ronde. Un inventaire de 1759 énumère ces pipes, vendues à la grosse (douze douzaines) : pipes « à la capucine », « à tête longue », « de Dunkerque »…",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Rappelle que Bousquet était d'abord « maître pipier » (fiche). Caussy, dans un mémoire de 1770, espérait imiter les pipes hollandaises et anglaises. Note : 6/10. Titre proposé : « Des pipes à la grosse ». Lu sur : https://archive.org/stream/bulletin75frangoog/bulletin75frangoog_djvu.txt"
+    },
+    {
+      "id": "bsaf-articles-2026-i0039",
+      "page": "René-François Le Men, « La manufacture de faïence de Quimper », Bulletin de la Société archéologique du Finistère, t. II, 1875 — BSAF t. II, p. 37-39",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "locmaria-quimper"
+        }
+      ],
+      "text": "Selon les registres étudiés par Le Men, Jean-Baptiste Bousquet avait laissé à Saint-Zacharie sa femme et un fils baptisé le 2 juin 1690. Veuf, il se remarie à Quimper le 19 avril 1708, à 59 ans, avec la veuve d'un soldat tué au siège de Gibraltar en 1705. Il meurt le 8 décembre de la même année dans la maison dite « de Rome », à Locmaria, et il est inhumé dans l'église.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Utile pour l'anecdote « 1690 ou 1708 ? » : Le Men, qui avance 1690 d'après un mémoire de Caussy, reconnaît lui-même ne trouver aucune trace des Bousquet dans les registres de Locmaria avant le 10 mars 1706, et le baptême du fils en Provence (juin 1690) rend une installation à Quimper cette année-là peu probable. Ne pas trancher. Ne pas nommer la seconde épouse (inutile). Note : 7/10 ; trace visible sur place. Titre proposé : « Le dernier mariage du Provençal ». Lu sur : https://archive.org/stream/bulletin75frangoog/bulletin75frangoog_djvu.txt"
+    },
+    {
+      "id": "bsaf-articles-2026-i0040",
+      "page": "René-François Le Men, « La manufacture de faïence de Quimper », Bulletin de la Société archéologique du Finistère, t. II, 1875 — BSAF t. II, p. 41, note 2",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "locmaria-quimper"
+        }
+      ],
+      "text": "Autrefois, à l'époque du carnaval, Locmaria était le rendez-vous des masques, qui venaient y danser. Le Men y voit l'origine du nom curieux de « maison et jardin de la Folie », un enclos que le faïencier Pierre Bousquet achète en 1740 pour y entreposer son bois de chauffe.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "« Il paraît que… » : coutume rapportée sans source par Le Men, à attribuer. Note : 6/10. Titre proposé : « Masques et jardin de la Folie ». Lu sur : https://archive.org/stream/bulletin75frangoog/bulletin75frangoog_djvu.txt"
+    },
+    {
+      "id": "bsaf-articles-2026-i0041",
+      "page": "Société archéologique du Finistère (procès-verbaux ; communication de F.-M. Luzel) et notice anonyme sur les nécrologes des Cordeliers, Bulletin de la Société archéologique du Finistère, t. XI, 1884 : séance de mars 1884 (p. 43-45) ; « Notice sur les nécrologes du couvent de Saint-François de Quimper » (p. 3 et suiv.), 1884 — p. 16 et 30-31",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "diable-du-juch"
+        }
+      ],
+      "text": "Le nécrologe des Cordeliers de Quimper note, au 19 septembre 1369, la mort en Espagne du « vaillant chevalier » Hervé du Juch, sans doute parti avec Du Guesclin. Il ajoute que ses os furent rapportés au couvent : les sires du Juch y avaient leur propre chapelle funéraire, dite chapelle du Juch, dans l'aile sud du chœur.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Complète la phrase de la fiche sur Hervé du Juch mort en 1369. Le couvent des Cordeliers de Quimper a disparu (quelques tombes au musée). Note : 6/10. Titre proposé : « Revenu d'Espagne pour reposer à Quimper ». Lu sur : https://archive.org/details/bulletin81frangoog"
+    },
+    {
+      "id": "bsaf-articles-2026-i0042",
+      "page": "Société archéologique du Finistère (procès-verbaux, secrétaire A. de Blois), Bulletin de la Société archéologique du Finistère, t. IX, 1882 : séances du 25 février et du 25 mars 1882, 1882 — t. IX, p. 105-107",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "plomarch"
+        }
+      ],
+      "text": "En février 1882, des maçons qui creusent les fondations d'un mur de clôture pour une villa, au village de Plomarc'h, tombent près d'un vieux mur romain sur le squelette d'un homme couché face contre terre, à 40 cm sous le sol, avec une autre mâchoire humaine, des défenses de sanglier et un vase rouge finement décoré. Le vase, « brisé en mille pièces » par les ouvriers, était selon la Société plus beau que toutes les poteries romaines du musée.",
+      "interet": "fort",
+      "statut": "nouvelle",
+      "note": "C'est la première mention des vestiges de Plomarc'h devant la Société archéologique, seize ans avant la date de 1898 retenue par la fiche. Le maire de Douarnenez avait demandé que la Société fouille le site. Note : 7/10. Titre proposé : « Un squelette sous la villa, 1882 ». Lu sur : https://archive.org/details/bulletindelasoc03finigoog"
+    },
+    {
+      "id": "bsaf-articles-2026-i0043",
+      "page": "Société archéologique du Finistère (procès-verbaux, secrétaire A. de Blois), Bulletin de la Société archéologique du Finistère, t. IX, 1882 : séances du 25 février et du 25 mars 1882, 1882 — t. IX, p. 115-116",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "plomarch"
+        }
+      ],
+      "text": "En mars 1882, la commission envoyée aux Plomarc'h confirme « un établissement romain assez important » et propose de fouiller. Mais le propriétaire refuse, ou du moins repousse la fouille à plus tard. On signale alors au secrétaire, sur la côte de la baie, d'anciennes cuves romaines en brique et ciment si bien conservées que plusieurs servent encore à l'industrie locale.",
+      "interet": "fort",
+      "statut": "nouvelle",
+      "note": "Le texte ne précise pas où se trouvaient les cuves réutilisées (« côtes de la baie de Douarnenez »), ni quelle industrie (sans doute la sardine). Formuler sans les placer aux Plomarc'h mêmes. Note : 7/10. Titre proposé : « Des cuves romaines encore en service ». Lu sur : https://archive.org/details/bulletindelasoc03finigoog"
+    },
+    {
+      "id": "bsaf-articles-2026-i0044",
+      "page": "Baron Halna du Fretay, Les débuts de l'âge néolithique (p. 62-75) et étude sur l'âge romain (p. 111-120), Bulletin de la Société archéologique du Finistère, t. XXIII, 1896 — t. XXIII, p. 116-120",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "plomarch"
+        }
+      ],
+      "text": "Dès 1896, le baron Halna du Fretay écarte une à une les explications de ces « cases en ciment » du bord de mer : pas des bains (aucune arrivée ni sortie d'eau), pas des citernes (les sources abondent), pas des fours (aucun foyer), pas des caves de villas. « Je ne vois qu'une solution, c'étaient des cuves de salaisons de poissons. » Il pense surtout à la julienne, une morue de nos côtes, et cite des cuves fouillées « entre Douarnenez et le Ry ».",
+      "interet": "fort",
+      "statut": "contredit",
+      "note": "La fiche écrit : « C'est un archéologue local, le baron Halna du Fretay, qui le premier, en 1898, y reconnaît des cuves de salaison » et, dans l'anecdote « Bains, casernes ou fours ? », « Il a fallu attendre 1898 ». Ce mémoire daté du 3 juin 1896 propose déjà l'hypothèse. Il vise les cuves de la baie en général, pas nommément Plomarc'h : la date de 1898 correspond peut-être à une publication sur Plomarc'h même. À vérifier, ne pas trancher. Note : 8/10 ; trace visible sur place. Titre proposé : « L'enquête par élimination de 1896 ». Lu sur : https://archive.org/details/bulletindelasoc02finigoog",
+      "flag": "doute"
+    },
+    {
+      "id": "bsaf-articles-2026-i0045",
+      "page": "Baron Halna du Fretay, Les débuts de l'âge néolithique (p. 62-75) et étude sur l'âge romain (p. 111-120), Bulletin de la Société archéologique du Finistère, t. XXIII, 1896 — t. XXIII, p. 117",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "port-musee"
+        }
+      ],
+      "text": "En creusant les caves d'une maison sur le quai du port, à Douarnenez, on a trouvé une statue d'Hercule, envoyée au musée de Quimper, et, à côté, quatre cuves romaines accolées de 2,30 m sur 1,80 m. Pour Sanquer et Galliou (1972), cet établissement de salaison du Port-Rhu, découvert en 1889 près du vieux gué du Treis, au coin de la rue de Poullan, comptait au moins six cuves en deux rangées parallèles à la rivière ; l'Hercule en calcaire, couronné de lauriers, mesure 60 cm.",
+      "interet": "fort",
+      "statut": "nouvelle",
+      "note": "Recoupement de deux sources (Halna du Fretay 1896 ; Sanquer et Galliou 1972, p. 210). La fiche du Port-musée ne dit rien du passé romain du Port-Rhu. Ne pas confondre avec l'Hercule de marbre des Plomarc'h (Rennes). Les cuves ne sont plus visibles. Note : 7/10. Titre proposé : « Un Hercule sous les quais du Port-Rhu ». Lu sur : https://archive.org/details/bulletindelasoc02finigoog"
+    },
+    {
+      "id": "bsaf-articles-2026-i0046",
+      "page": "Baron Halna du Fretay, Les débuts de l'âge néolithique (p. 62-75) et étude sur l'âge romain (p. 111-120), Bulletin de la Société archéologique du Finistère, t. XXIII, 1896 — t. XXIII, p. 62-69",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "allee-couverte-lesconil"
+        }
+      ],
+      "text": "En 1893, le baron Halna du Fretay fouille au lieu-dit Lesconil, dans une même pièce de terre, neuf petits tumulus et ce qu'il prend pour un campement : des huttes affaissées, des débris de clayonnage en terre cuite et un grand foyer de six dalles posées de chant. Il en sort 34 objets en granit et en quartz. Il affirme aussi que la commune de Poullan compte 286 monuments mégalithiques.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Les datations de l'auteur (« début du néolithique », 8 000 ans, outils de « granit taillé ») sont dépassées : ne pas les reprendre. Le texte ne dit pas si ces tumulus sont près de l'allée couverte. Le chiffre de 286 est à attribuer ; il complète les « cinq cents tumulus » de 1888 déjà dans la fiche. Note : 6/10. Titre proposé : « 286 mégalithes à Poullan ». Lu sur : https://archive.org/details/bulletindelasoc02finigoog"
+    },
+    {
+      "id": "bsaf-articles-2026-i0047",
+      "page": "Société archéologique du Finistère (procès-verbaux ; vœu présenté par P. du Chatellier et H. Bourde de La Rogerie), Bulletin de la Société archéologique du Finistère, t. XXXV, 1908, séance du 26 mars 1908, p. X-XI, 1908 — p. X-XI",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "allee-couverte-lesconil"
+        }
+      ],
+      "text": "Le 26 mars 1908, la Société archéologique du Finistère demande à l'État de protéger les mégalithes du département. Dans sa liste figure l'allée de Lesconil, « formée de pierres arc-boutées, monument unique dans le Finistère ». Dès 1894, un fouilleur écrivait déjà dans le Bulletin qu'on « devrait bien » la classer.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Le mot « unique » est celui de la Société en 1908 : le dolmen arc-bouté de Parc-ar-C'horq, dans la même commune, appartient à la même famille. À garder en anecdote, pas en record. La mention de 1894 vient de BSAF t. XXI, 1894, p. 318-319 (https://archive.org/details/bulletindelasoc138unkngoog), auteur non identifié avec certitude. Complète l'anecdote « Trente-huit ans de patience ». Note : 6/10 ; trace visible sur place. Titre proposé : « « Un monument unique dans le Finistère » ». Lu sur : https://archive.org/details/bulletin79frangoog"
+    },
+    {
+      "id": "bsaf-articles-2026-i0048",
+      "page": "Société archéologique du Finistère (procès-verbaux ; communication de F.-M. Luzel) et notice anonyme sur les nécrologes des Cordeliers, Bulletin de la Société archéologique du Finistère, t. XI, 1884 : séance de mars 1884 (p. 43-45) ; « Notice sur les nécrologes du couvent de Saint-François de Quimper » (p. 3 et suiv.), 1884 — t. XI, p. 43-45",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "douarnenez"
+        }
+      ],
+      "text": "Le 15 février 1884, deux ouvriers qui creusent des fondations rue Fontenelle, sur la pente qui descend au bac du Guet, face à l'île Tristan, mettent au jour un grand cercueil de plomb dans une enveloppe de chêne. Dedans : un squelette, de longues épingles de jais finement travaillées autour du crâne, un fragment d'étoffe brodée d'or, une fiole de verre et un vase rougeâtre. À la Société archéologique, on rêve d'une « princesse armoricaine » du Ve ou du VIe siècle.",
+      "interet": "fort",
+      "statut": "nouvelle",
+      "note": "Communication de F.-M. Luzel ; objets donnés au musée de Quimper par le maire Daniélou. L'hypothèse de la « princesse » (M. Audran) est à présenter comme telle. Sanquer et Galliou (1972, p. 210) rangent ce cercueil de plomb parmi les vestiges romains de Douarnenez. Note : 7/10. Titre proposé : « Le cercueil de plomb de la rue Fontenelle ». Lu sur : https://archive.org/details/bulletin81frangoog"
+    },
+    {
+      "id": "bsaf-articles-2026-i0049",
+      "page": "Camille Vallaux, « La nature et l'homme en montagne d'Arrée : Brasparts et Saint-Rivoal », Bulletin de la Société archéologique du Finistère, t. XXXV, p. 96-133, 1908 — t. XXXV, p. 116-117",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "mont-saint-michel-de-brasparts"
+        }
+      ],
+      "text": "D'après le géographe Camille Vallaux (1908), après la loi de 1850, presque toutes les landes de l'Arrée sont partagées entre propriétaires. Les 63 derniers lots de Brasparts sont vendus en 1889. Seul le sommet de la motte de Cronon, où se dresse la chapelle, reste une « terre vaine et vague », sans propriétaire particulier.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Complète l'anecdote « Des milliers de moutons » (Vallaux 1920, loi de 1850). Vallaux dit aussi que les landes étaient avant tenues en commun par les tenanciers de chaque village (acte de 1540 pour une « terre froste et froide » d'environ 200 journaux). Note : 6/10 ; trace visible sur place. Titre proposé : « Le sommet que personne ne possédait ». Lu sur : https://societe-archeologique.du-finistere.org/bulletin/annee_1908.html"
+    },
+    {
+      "id": "bsaf-articles-2026-i0050",
+      "page": "Camille Vallaux, « La nature et l'homme en montagne d'Arrée : Brasparts et Saint-Rivoal », Bulletin de la Société archéologique du Finistère, t. XXXV, p. 96-133, 1908 — t. XXXV, p. 117",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "mont-saint-michel-de-brasparts"
+        }
+      ],
+      "text": "Autrefois, de juin à septembre, des bœufs et des vaches montaient sur les landes de l'Arrée depuis des villages lointains, jusqu'à Pleyben. En 1908, cette transhumance a cessé : seuls les villages voisins y envoient encore de jeunes bovins d'un ou deux ans, en payant au propriétaire un franc par mois et par bête.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Fait historique qui éclaire la Transhum'Are actuelle évoquée dans la fiche. Peut aussi servir à la fiche enclos-pleyben. Vallaux décrit aussi l'écobuage : on brûlait ajoncs et bruyères et on semait du seigle dans les cendres. Note : 7/10. Titre proposé : « Des vaches venues de Pleyben ». Lu sur : https://societe-archeologique.du-finistere.org/bulletin/annee_1908.html"
+    },
+    {
+      "id": "bsaf-articles-2026-i0051",
+      "page": "Camille Vallaux, « La nature et l'homme en montagne d'Arrée : Brasparts et Saint-Rivoal », Bulletin de la Société archéologique du Finistère, t. XXXV, p. 96-133, 1908 — t. XXXV, p. 116-117",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "mont-saint-michel-de-brasparts"
+        }
+      ],
+      "text": "En 1793, une loi ordonne le partage des biens communaux. Le 24 juillet 1794, la municipalité de Brasparts déclare qu'il n'en existe aucun chez elle, pas même les grandes landes de l'Arrée, où chaque voisin « jouit d'une portion débornée ». Pour Vallaux, elle « jouait sur les mots » pour éviter les ennuis du partage, qui n'aura lieu qu'après 1850.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Délibération municipale du 6 thermidor an II citée par Vallaux. Note : 6/10. Titre proposé : « Brasparts joue sur les mots ». Lu sur : https://societe-archeologique.du-finistere.org/bulletin/annee_1908.html"
+    },
+    {
+      "id": "bsaf-articles-2026-i0052",
+      "page": "Camille Vallaux, « La nature et l'homme en montagne d'Arrée : Brasparts et Saint-Rivoal », Bulletin de la Société archéologique du Finistère, t. XXXV, p. 96-133, 1908 — t. XXXV, p. 115",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "mont-saint-michel-de-brasparts"
+        }
+      ],
+      "text": "Selon Camille Vallaux (1908), la chapelle a été bâtie à partir de 1672 sur des « terres vaines et vagues » où la famille noble de Kermabon s'était arrogé des droits sans titre. Les troncs de la chapelle rapportaient beaucoup au XVIIe siècle, puis de moins en moins au XVIIIe.",
+      "interet": "faible",
+      "statut": "nouvelle",
+      "note": "Sources de Vallaux : comptes de la fabrique (Arch. Finistère G 514) et Nadaud (1828) pour l'usurpation. La consécration du 29 septembre 1677 est déjà dans la fiche. Note : 5/10. Titre proposé : « Une chapelle sur une terre disputée ». Lu sur : https://societe-archeologique.du-finistere.org/bulletin/annee_1908.html"
+    },
+    {
+      "id": "bsaf-articles-2026-i0053",
+      "page": "Abbé Jean-Marie Abgrall, « Pierres à empreintes et pierres à bassins », Bulletin de la Société archéologique du Finistère, t. XVII, 1890 — t. XVII, p. 70",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "mont-saint-michel-de-brasparts"
+        }
+      ],
+      "text": "En 1890, l'abbé Abgrall décrit l'Eured Ven, la « noce de pierre », près de la route au pied du mont, au bord du Yeun Elez, comme un alignement « d'une vingtaine de petits menhirs ».",
+      "interet": "faible",
+      "statut": "contredit",
+      "note": "La fiche (légende « La noce changée en pierres », champ truth) dit : « L'Eured Ven est un alignement de 88 petits menhirs de quartzite et de quartz ». Abgrall en voyait une vingtaine : sans doute seules les pierres visibles dans la lande à l'époque (dégagement ou inventaire plus récent ?). À ne pas trancher. Note : 4/10 ; trace visible sur place. Titre proposé : « Une vingtaine de pierres en 1890 ». Lu sur : https://societe-archeologique.du-finistere.org/bulletin/annee_1890.html",
+      "flag": "doute"
+    },
+    {
+      "id": "bsaf-articles-2026-i0054",
+      "page": "Abbé Jean-Marie Abgrall, « Pleyben : église, calvaire, ossuaire, chapelle de N.-D. de Lannélec », Bulletin de la Société archéologique du Finistère, t. XIX, p. 55-71, 1892 — t. XIX, p. 56-57",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "enclos-pleyben"
+        }
+      ],
+      "text": "D'après l'abbé Abgrall (1892), le porche de Pleyben, daté de 1588, est le premier en date des porches Renaissance de la région. Ses colonnes, faites de tambours cannelés et de bagues sculptées, imitent les « colonnes françaises » inventées par Philibert Delorme pour le palais des Tuileries. On les retrouve ensuite à Saint-Thégonnec (1597-1605), Landerneau (1604), Guimiliau (1606-1617) ou Bodilis (1631).",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Complète l'anecdote « Un clocher copié par Saint-Thégonnec ». Petite divergence : Abgrall écrit que l'idée fut reprise « neuf ans après » à Saint-Thégonnec, la fiche dit « dix ans plus tard » (Congrès 1914). Abgrall relève aussi, sous la statue du Sauveur du porche, l'inscription « M. JAN COFFEC RECTEVR 1654 ». Note : 7/10 ; trace visible sur place. Titre proposé : « Des colonnes venues des Tuileries ». Lu sur : https://societe-archeologique.du-finistere.org/bulletin/annee_1892.html"
+    },
+    {
+      "id": "bsaf-articles-2026-i0055",
+      "page": "E. Montfort, « L'instruction à Pleyben sous l'Ancien Régime », Bulletin de la Société archéologique du Finistère, t. LXVIII, p. 50-60, 1941 — t. LXVIII, p. 53-54",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "enclos-pleyben"
+        }
+      ],
+      "text": "De 1681 à 1725 au moins, la petite école du village de Kermenguy, près du bourg, accueille des écoliers de Pleyben et des environs, et même de Brasparts, de Châteaulin ou d'Audierne. Son maître est un prêtre né au village, Noël Favennec. En 1941, le bâtiment de l'école et pension se voyait encore, avec l'inscription : « Faict faire par Missire Noel Favennec, prestre, 1681 ».",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Faits tirés des registres de sépulture (des écoliers morts sur place, à ne pas nommer). Vérifier que le bâtiment et l'inscription existent toujours (propriété privée ?). Noël Favennec devient curé de Pleyben en 1695 et tient encore une école chez lui jusqu'à sa mort, en 1740, à 89 ans. Ne pas le confondre sans preuve avec le « Novel Favennec fabrique 1725 » de la porte des morts. Note : 7/10 ; trace visible sur place. Titre proposé : « L'école du prêtre Favennec ». Lu sur : https://societe-archeologique.du-finistere.org/bulletin/annee_1941.html"
+    },
+    {
+      "id": "bsaf-articles-2026-i0056",
+      "page": "E. Montfort, « L'instruction à Pleyben sous l'Ancien Régime », Bulletin de la Société archéologique du Finistère, t. LXVIII, p. 50-60, 1941 — t. LXVIII, p. 52",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "enclos-pleyben"
+        }
+      ],
+      "text": "Un feuillet de 1498, retrouvé à la mairie d'Ergué-Gabéric, liste les paroisses de Cornouaille qui payaient une taxe pour faire enregistrer leurs maîtres d'école. Pleyben y figure, avec 32 autres paroisses, dont ses voisines Brasparts et Lannédern : elle avait donc une école dès la fin du XVe siècle.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Fait documentaire cité par Montfort ; la taxe est dite « droit de sceau ». Peut servir aussi à la fiche de Brasparts. Note : 6/10. Titre proposé : « Une école dès 1498 ». Lu sur : https://societe-archeologique.du-finistere.org/bulletin/annee_1941.html"
+    },
+    {
+      "id": "bsaf-articles-2026-i0057",
+      "page": "E. Montfort, « L'instruction à Pleyben sous l'Ancien Régime », Bulletin de la Société archéologique du Finistère, t. LXVIII, p. 50-60, 1941 — t. LXVIII, p. 50-51",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "enclos-pleyben"
+        }
+      ],
+      "text": "Sous l'Ancien Régime, Pleyben est administrée par le « Général », une assemblée de 16 membres renouvelés chaque année, surtout des cultivateurs et des artisans. Pour y être élu, il fallait savoir signer. Les artisans de Pleyben qui ont sculpté son église, les Cévaër, Le Séven, Favennec, Quiniou ou Guéguen, signaient eux-mêmes leurs marchés avec la paroisse.",
+      "interet": "faible",
+      "statut": "nouvelle",
+      "note": "Les noms d'artisans sont donnés par Montfort sans détail des œuvres de chacun. À recouper avec l'Inventaire si l'on veut attribuer une œuvre précise. Note : 5/10. Titre proposé : « Il fallait savoir signer ». Lu sur : https://societe-archeologique.du-finistere.org/bulletin/annee_1941.html"
+    }
+  ],
+  "photos": []
+}

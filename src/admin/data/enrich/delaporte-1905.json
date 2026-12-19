@@ -1,0 +1,19 @@
+{
+  "infos": [
+    {
+      "id": "delaporte-1905-i0001",
+      "page": "p. 207, note 1",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "huelgoat"
+        }
+      ],
+      "text": "Le 9 février 1640, une « maladie notoire contagieuse » frappe la ville du Huelgoat. En l'absence des juges du lieu, ceux de la juridiction voisine de Keraznou ordonnent à une famille de vivre à l'écart, hors de la ville, sans fréquenter les habitants, sous peine d'être chassée ou même abattue. Ils font aussi tuer sous 24 heures les chiens et les porcs et nettoyer les rues, sous peine de 100 livres d'amende.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Ordonnance citée en note par Delaporte (registre de la juridiction de Keraznou). Contenu sensible : la famille est nommée dans la source, ne pas la nommer. La maladie n'est pas identifiée (sans doute la peste, mais le texte ne le dit pas). OCR médiocre : relire le scan. Note : 6/10. Titre proposé : « La contagion de 1640 ». Lu sur : https://archive.org/details/lasnchaussedecha00dela"
+    }
+  ],
+  "photos": []
+}

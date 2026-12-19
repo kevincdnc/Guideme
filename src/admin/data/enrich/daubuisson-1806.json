@@ -1,0 +1,47 @@
+{
+  "infos": [
+    {
+      "id": "daubuisson-1806-i0001",
+      "page": "t. XX, p. 347-355",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "huelgoat"
+        }
+      ],
+      "text": "En 1806, l'ingénieur des mines Daubuisson présente la mine de Poullaouen, dont la concession englobe celle du Huelgoat, comme « la plus considérable des mines métalliques de la France, et une des plus belles de l'Europe ». Les deux mines produisent alors environ 400 tonnes de plomb et 300 kilos d'argent par an. Au Huelgoat, le grand filon, épais de 3 à 4 mètres, est exploité à plus de 250 mètres de profondeur.",
+      "interet": "fort",
+      "statut": "nouvelle",
+      "note": "Candidat possible pour `records` (échelle France, en 1806) si un historien moderne le confirme ; sinon en anecdote attribuée. Le superlatif vise d'abord Poullaouen (fiche Huelgoat : préciser « les mines de Poullaouen et du Huelgoat »). Chiffres : 40 000 myriagrammes de plomb et 1 200 marcs d'argent ; recette de 500 à 600 000 francs par an. Note : 8/10. Titre proposé : « La première mine métallique de France ». Lu sur : https://archive.org/details/journaldesmines07minegoog"
+    },
+    {
+      "id": "daubuisson-1806-i0002",
+      "page": "t. XX, p. 349-351",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "huelgoat"
+        }
+      ],
+      "text": "D'après Daubuisson (1806), avant 1750, on pompait déjà l'eau de la mine de Poullaouen avec des machines à vapeur. La mine a été relancée par des spécialistes allemands : un métallurgiste saxon, Koenig, directeur en 1750, puis, vers 1780, l'officier de mines allemand Brollmann, qui fait amener l'eau de l'Aulne par un canal de plus de 22 kilomètres.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Concerne Poullaouen plus que Huelgoat (même compagnie). Daubuisson dit seulement « on avait précédemment employé des machines à vapeur », sans date ni nombre. Noms orthographiés selon l'OCR (Kœnig, Brollmann), à relire sur le scan. Note : 6/10. Titre proposé : « Des machines à vapeur avant 1750 ». Lu sur : https://archive.org/details/journaldesmines07minegoog"
+    },
+    {
+      "id": "daubuisson-1806-i0003",
+      "page": "t. XX, p. 353-354",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "huelgoat"
+        }
+      ],
+      "text": "En 1806, presque tous les mineurs de Poullaouen et du Huelgoat sont des gens du pays qui possèdent un peu de terre. Quand viennent les travaux des champs, ils quittent les galeries et ne reviennent qu'une fois la récolte rentrée. L'ingénieur Daubuisson y voit « un des plus grands maux » de l'entreprise.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Bon complément des témoignages de Cambry, Brizeux et Trollope déjà dans la fiche. Daubuisson donne aussi le détail du personnel de Poullaouen (60 mineurs, 64 fondeurs…). Note : 6/10. Titre proposé : « Mineurs l'hiver, paysans l'été ». Lu sur : https://archive.org/details/journaldesmines07minegoog"
+    }
+  ],
+  "photos": []
+}

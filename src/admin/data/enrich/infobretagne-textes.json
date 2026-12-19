@@ -1,0 +1,117 @@
+{
+  "infos": [
+    {
+      "id": "infobretagne-textes-i0001",
+      "page": "Marins et pêcheurs de Concarneau, Doléances et griefs adressés au Roi par les marins, matelots-pêcheurs et autres habitants de Concarneau (2 avril 1789), 1789 — cahier du 2 avril 1789",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "concarneau"
+        }
+      ],
+      "text": "Le 2 avril 1789, les marins de Concarneau dénoncent au roi le prix de la rogue, l'appât indispensable à la pêche de la sardine. Les Danois l'apportent du Nord comme lest : vingt ans plus tôt, ils la vendaient 5 ou 6 livres le baril, désormais 16 à 18 livres. Les marchands achètent des cargaisons entières et la revendent trois fois plus cher aux pêcheurs. Vingt-huit marins signent ; « les autres ne savent point signer ».",
+      "interet": "fort",
+      "statut": "nouvelle",
+      "note": "Le même cahier parle des 88 bateaux appartenant à des avocats, médecins, procureurs : fait voisin déjà apporté par dnz-2000 (lettre du sénéchal). La partie nouvelle est le prix de la rogue et l'accusation de monopole. Note : 7/10. Titre proposé : « La rogue, « hydre » des pêcheurs ». Lu sur : https://www.infobretagne.com/concarneau-doleances-marins-pecheurs-sardine.htm"
+    },
+    {
+      "id": "infobretagne-textes-i0002",
+      "page": "Julien Trévédy (texte reproduit par infobretagne.com), Essai sur l'histoire de Concarneau, 1908 — « Industrie » (infobretagne)",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "concarneau"
+        }
+      ],
+      "text": "D'après les « Essais sur Concarneau » du XVIIIe siècle cités par Julien Trévédy, après la construction des quais et de la digue vers 1750, le port devint un refuge : pendant la guerre de 1744, on y vit 300 navires. Plus de 300 chaloupes de quatre hommes y pêchaient la sardine ; des Norvégiens venaient y vendre leur rogue puis allaient à l'île de Ré acheter sel et eau-de-vie. « Les hommes font la pêche, les femmes et les filles salent le poisson, et les enfants font les filets. »",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Un des quais porte le nom de d'Aiguillon (1756-1790) selon Trévédy ; la jetée sud a été reconstruite en 1808. Note : 7/10 ; trace visible sur place. Titre proposé : « Trois cents navires à l'abri ». Lu sur : https://www.infobretagne.com/concarneau-industrie.htm"
+    },
+    {
+      "id": "infobretagne-textes-i0003",
+      "page": "Julien Trévédy (texte reproduit par infobretagne.com), Essai sur l'histoire de Concarneau, 1908 — « Députation, papegaut » (infobretagne)",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "concarneau"
+        }
+      ],
+      "text": "En septembre 1557, le roi Henri II accorde à Concarneau le jeu du papegaut : chaque mois de mai, les habitants tirent à l'arquebuse sur un oiseau de bois. Celui qui l'abat devient « roi » pour un an et peut vendre trente tonneaux de vin sans payer d'impôts, réduits à vingt-cinq par la Chambre des comptes, puis à quinze en 1671. C'est le sénéchal qui proclame le roi.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Trévédy cite 19 procès-verbaux de tir de 1742-1770 (Arch. du Finistère, Concarneau, B 1295). Il réfute au passage la légende d'un anoblissement de celui qui abattait trois fois le papegaut. Note : 6/10. Titre proposé : « Trente tonneaux de vin pour un oiseau de bois ». Lu sur : https://www.infobretagne.com/concarneau-industrie.htm"
+    },
+    {
+      "id": "infobretagne-textes-i0004",
+      "page": "Archives du diocèse de Quimper et de Léon (notice paroissiale), reproduite par infobretagne.com, Les îles Glénans (notice sur l'ancienne paroisse des Glénans), s. d. — notice paroissiale (infobretagne)",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "archipel-glenan"
+        }
+      ],
+      "text": "Quand les Glénan étaient une paroisse (1872-1884), la procession de la Fête-Dieu se faisait sur la mer, faute de routes : le prêtre, debout sur le banc d'une barque, tenait d'une main le Saint-Sacrement et de l'autre le mât ; les barques pavoisées suivaient en chantant, avec un harmonium joué par un habitant de Saint-Nicolas. Au fort Cigogne, la femme du gardien avait dressé le reposoir dans l'ancienne cuisine de la garnison, et frappait en mesure les couvercles des immenses bassines, « comme tout un régiment de tambours ».",
+      "interet": "fort",
+      "statut": "nouvelle",
+      "note": "La casemate-cuisine du fort Cigogne existe toujours. Source : notice tirée des archives du diocèse de Quimper. Note : 9/10 ; trace visible sur place. Titre proposé : « La Fête-Dieu en bateau ». Lu sur : https://www.infobretagne.com/iles-glenans.htm"
+    },
+    {
+      "id": "infobretagne-textes-i0005",
+      "page": "Archives du diocèse de Quimper et de Léon (notice paroissiale), reproduite par infobretagne.com, Les îles Glénans (notice sur l'ancienne paroisse des Glénans), s. d. — notice paroissiale (infobretagne)",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "archipel-glenan"
+        }
+      ],
+      "text": "Le premier acte du registre paroissial des Glénan date du 9 août 1872, le dernier du 4 octobre 1882. En douze ans, on n'y compte que 2 mariages, 18 baptêmes et 26 inhumations, dont 11 corps venus à la côte ou trouvés en mer. L'île du Loc'h, siège de la paroisse, n'abritait qu'une famille de cinq ou six personnes.",
+      "interet": "fort",
+      "statut": "nouvelle",
+      "note": "La fiche dit que la chapelle est détruite par une tempête en 1883 et que « la paroisse est officiellement supprimée en 1892 ». La notice parle d'une paroisse de 1872 à 1884 (dernier recteur 1879-1884) dont le titre fut transféré au Guilvinec : dates de fait et date officielle, pas forcément contradictoires, à vérifier. Note : 8/10. Titre proposé : « Onze noyés sur vingt-six inhumations ». Lu sur : https://www.infobretagne.com/iles-glenans.htm"
+    },
+    {
+      "id": "infobretagne-textes-i0006",
+      "page": "Archives du diocèse de Quimper et de Léon (notice paroissiale), reproduite par infobretagne.com, Les îles Glénans (notice sur l'ancienne paroisse des Glénans), s. d. — notice paroissiale (infobretagne)",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "archipel-glenan"
+        }
+      ],
+      "text": "Sous l'unique toit de carton bitumé de la chapelle du Loc'h logeaient l'église et le presbytère, installé dans les bas-côtés et séparé de la nef par une serpillière tendue de papier peint. L'eau tombée du toit était la seule eau potable de l'île : en cas de sécheresse, on allait en emprunter à la citerne du fort Cigogne. Les prêtres ne recevaient du continent courrier et provisions que trois fois par mois, et vivaient surtout de leur pêche.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Complète « Une chapelle de planches » de la fiche. Note : 7/10. Titre proposé : « L'église, le presbytère et l'eau du toit ». Lu sur : https://www.infobretagne.com/iles-glenans.htm"
+    },
+    {
+      "id": "infobretagne-textes-i0007",
+      "page": "Archives du diocèse de Quimper et de Léon (notice paroissiale), reproduite par infobretagne.com, Les îles Glénans (notice sur l'ancienne paroisse des Glénans), s. d. — notice paroissiale (infobretagne)",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "archipel-glenan"
+        }
+      ],
+      "text": "En 1717, le rapport du commandant Robelin signale sur l'île Saint-Nicolas la petite maison couverte de paille, avec une tour, d'un ancien ermite, un jardin clos et un puits d'eau douce. On vient d'y bâtir une grande presse à sardines, un carré de 120 pieds de côté, et une petite chapelle pour vingt personnes. Ces presses brûlent en 1735. Le fort Cigogne, commencé en 1756, n'est pas fini en 1780, et la mer emporte sa chapelle en 1773.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "La fiche dit que les travaux du fort commencent en 1755 ; la notice dit 1756 (après une étude de 1754). Petite divergence à vérifier, ne pas trancher. Note : 7/10. Titre proposé : « Une presse à sardines et un ermite ». Lu sur : https://www.infobretagne.com/iles-glenans.htm"
+    },
+    {
+      "id": "infobretagne-textes-i0008",
+      "page": "Archives du diocèse de Quimper et de Léon (notice paroissiale), reproduite par infobretagne.com, Les îles Glénans (notice sur l'ancienne paroisse des Glénans), s. d. — « Un mot sur les Glénans » (même page infobretagne)",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "archipel-glenan"
+        }
+      ],
+      "text": "Au XVIIIe siècle, en temps de guerre, Concarneau envoie aux Glénan un détachement de cinquante hommes, partagé entre Saint-Nicolas et la Cigogne et relevé tous les quinze jours. Tout arrive de Concarneau : les lits à trois places, le biscuit, la viande salée, le bois, la chandelle et même l'eau douce. Le ministre jugeant que les soldats de la Cigogne ne peuvent vivre de leur solde, il leur accorde un sou de plus par jour.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "D'après l'Inventaire des Archives d'Ille-et-Vilaine, C 1054-1072 (1756-1789), cité par l'auteur. Complète le témoignage de Cambry (50 hommes en 1795). Note : 7/10 ; trace visible sur place. Titre proposé : « Tout venait de Concarneau, même l'eau ». Lu sur : https://www.infobretagne.com/iles-glenans.htm"
+    }
+  ],
+  "photos": []
+}

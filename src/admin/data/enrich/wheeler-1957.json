@@ -1,0 +1,89 @@
+{
+  "infos": [
+    {
+      "id": "wheeler-1957-i0001",
+      "page": "p. 2 et p. 29-30",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "huelgoat"
+        }
+      ],
+      "text": "En août 1938, l'équipe de Mortimer Wheeler dégage entièrement la porte sud-est du camp d'Artus. Sur le chemin d'entrée, elle trouve une grosse poutre brûlée, et les pierres du rempart effondrées par-dessus, sans rien entre les deux. Le sol, à peine usé, montre que la porte a très peu servi : pour les fouilleurs, elle a été abattue et incendiée peu après sa construction.",
+      "interet": "fort",
+      "statut": "nouvelle",
+      "note": "Fait d'observation (rapport de fouille). Wheeler y voit la marque d'un épisode guerrier violent ; il ne dit pas qui a détruit la porte. Les deux entrées (nord-est et sud-est) se repèrent encore dans le rempart. Note : 8/10 ; trace visible sur place. Titre proposé : « Une porte incendiée à peine bâtie ». Lu sur : https://archive.org/details/oapen-20.500.12657-27679"
+    },
+    {
+      "id": "wheeler-1957-i0002",
+      "page": "p. 26-27",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "huelgoat"
+        }
+      ],
+      "text": "Sur le flanc ouest, une levée de terre ajoutée plus tard a protégé le rempart gaulois d'origine. Les fouilleurs de 1938 ont pu y mesurer sa hauteur première : 12 pieds, environ 3,65 mètres. « C'est peut-être la première fois », écrit Wheeler, qu'on connaît la hauteur d'origine d'un rempart de ce type, le murus gallicus décrit par César, une levée de terre armée de poutres clouées.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Wheeler écrit « perhaps the first time » : ne pas en faire un record. La fiche dit que le rempart « atteint ou dépasse par endroits 4 mètres » (hauteur actuelle avec la surélévation, sans doute) : pas de contradiction franche, mais vérifier la formulation. Les clous de fer marquant les croisements de poutres ont été retrouvés en place. Note : 7/10 ; trace visible sur place. Titre proposé : « La hauteur d'un rempart gaulois ». Lu sur : https://archive.org/details/oapen-20.500.12657-27679"
+    },
+    {
+      "id": "wheeler-1957-i0003",
+      "page": "p. 37-38",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "huelgoat"
+        }
+      ],
+      "text": "Sous un rocher en surplomb, les fouilleurs de 1938 trouvent un foyer, un morceau d'amphore romaine et une monnaie gauloise des Osismes du début du Ier siècle avant J.-C. On y voit une tête entourée de petites têtes reliées par une corde, un sanglier, et au revers un cheval à tête humaine. D'après le numismate Colbert de Beaulieu, elle a été frappée avec le même coin qu'une pièce trouvée à Huelgoat au XIXe siècle et qu'une autre découverte en 1888 à Châteauneuf-du-Faou.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Expertise de Derek Allen (British Museum, 1939) puis de J.-B. Colbert de Beaulieu, citées par Wheeler. Les « têtes coupées reliées » sont un motif classique des monnaies armoricaines. Note : 7/10. Titre proposé : « La pièce au sanglier ». Lu sur : https://archive.org/details/oapen-20.500.12657-27679"
+    },
+    {
+      "id": "wheeler-1957-i0004",
+      "page": "p. 23",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "huelgoat"
+        }
+      ],
+      "text": "Pour décrire le camp d'Artus, Mortimer Wheeler compare les énormes blocs de granite arrondis qui encombrent la crête à « des troupeaux d'éléphants ». Les Gaulois les ont parfois intégrés à leur rempart, ce qui en a modifié le tracé par endroits.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Citation traduite de l'anglais (« like herds of elephants »). Wheeler note aussi qu'un siècle plus tôt la colline était couverte de ronces, remplacées par une forêt de pins. Note : 6/10 ; trace visible sur place. Titre proposé : « Des troupeaux d'éléphants de granite ». Lu sur : https://archive.org/details/oapen-20.500.12657-27679"
+    },
+    {
+      "id": "wheeler-1957-i0005",
+      "page": "p. 2-3 et p. 30-31",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "huelgoat"
+        }
+      ],
+      "text": "Pour Wheeler, le camp d'Artus est bien trop vaste pour les terres pauvres du massif granitique : aucune population locale n'aurait pu l'habiter ni même le remplir. Il y voit un refuge d'urgence, bâti en peu de temps pour rassembler tout un peuple avec ses bêtes. Une seule couche d'occupation, sans maison solide, confirme selon lui un usage bref.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Hypothèse des auteurs, à attribuer. Ils la rattachent à la campagne de César de 56 av. J.-C., l'enceinte réduite au nord pouvant dater de 51 av. J.-C. : la fiche reprend déjà ces dates (légende « Le roi Arthur et le trésor de Merlin », champ truth). L'apport neuf est le raisonnement (taille, occupation brève). Note : 6/10 ; trace visible sur place. Titre proposé : « Un refuge pour tout un peuple ». Lu sur : https://archive.org/details/oapen-20.500.12657-27679"
+    },
+    {
+      "id": "wheeler-1957-i0006",
+      "page": "p. 24",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "huelgoat"
+        }
+      ],
+      "text": "La motte du nord du camp d'Artus est, selon Wheeler, une motte castrale des XIe-XIIe siècles, faite en détachant un morceau du rempart gaulois. On disait qu'elle portait une tour de pierre octogonale avec un puits, encore visible au début du XIXe siècle. En 1938, une tranchée n'y a trouvé qu'une grande cavité, là où se dressait la tour.",
+      "interet": "faible",
+      "statut": "nouvelle",
+      "note": "Précise la phrase de la fiche sur la « motte féodale ». La tour octogonale et le puits sont rapportés par la tradition (d'après Fréminville), non vérifiés par la fouille. Note : 5/10 ; trace visible sur place. Titre proposé : « La tour disparue de la motte ». Lu sur : https://archive.org/details/oapen-20.500.12657-27679"
+    }
+  ],
+  "photos": []
+}

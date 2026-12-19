@@ -1,0 +1,19 @@
+{
+  "infos": [
+    {
+      "id": "deguignet-1905-i0001",
+      "page": "Mon enfance",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "kerdevot"
+        }
+      ],
+      "text": "D'après les Mémoires de Déguignet, à 13 ans, gravement malade, il entend des sorciers dire ses côtes « tombées ». Son institutrice promet une chandelle à Notre-Dame de Kerdévot et lui rapporte deux bouteilles d'eau de la fontaine, qu'il boit matin et soir. Il juge plus tard cette eau « plus propre à communiquer des maladies qu'à les guérir ».",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Témoignage d'une seule personne, écrit au XIXe s. : toujours attribué. Fontaine visible sur place. Note : 7/10 ; trace visible sur place. Titre proposé : « Une chandelle et deux bouteilles d'eau ». Lu sur : https://fr.wikisource.org/wiki/Mémoires_d’un_paysan_bas-breton/Mon_enfance"
+    }
+  ],
+  "photos": []
+}

@@ -1,0 +1,133 @@
+{
+  "infos": [
+    {
+      "id": "lebraz-1894-i0001",
+      "page": "p. 257",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "locronan"
+        }
+      ],
+      "text": "D'après Le Braz (1894), une tache sur la joue gauche du gisant de saint Ronan passait pour le crachat de la Kébèn : on avait beau l'effacer, il reparaissait. Les femmes venaient baiser la statue, et le reliquaire avait la forme d'une navette de tisserand.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Tradition rapportée par Le Braz. Le gisant est visible dans la chapelle du Pénity. Note : 7/10 ; trace visible sur place. Titre proposé : « Le crachat de la Kébèn ». Lu sur : https://fr.wikisource.org/wiki/Au_pays_des_pardons,_1894/La_Troménie_de_saint_Ronan"
+    },
+    {
+      "id": "lebraz-1894-i0002",
+      "page": "p. 232",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "locronan"
+        }
+      ],
+      "text": "Selon la tradition recueillie par Le Braz (1894), c'est saint Ronan qui aurait appris aux gens du pays à tisser la toile : avant lui, on hissait des peaux de bêtes aux mâts. Le Braz note aussi qu'on comptait environ 150 métiers au début du siècle, contre une dizaine en 1893.",
+      "interet": "moyen",
+      "statut": "contredit",
+      "note": "La fiche cite « 13 métiers en 1813 ». Le chiffre de 150 vient de Le Braz, sans source d'archive (Bernard 1918 donne 150 métiers à Locronan en 1751) : probable confusion de date chez Le Braz, à signaler sans trancher. Note : 7/10. Titre proposé : « Ronan inventeur de la toile ». Lu sur : https://fr.wikisource.org/wiki/Au_pays_des_pardons,_1894/La_Troménie_de_saint_Ronan",
+      "flag": "doute"
+    },
+    {
+      "id": "lebraz-1894-i0003",
+      "page": "p. 293-294",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "sainte-anne-la-palud"
+        }
+      ],
+      "text": "D'après Le Braz (1894), les mendiants étaient les « rois de la Palude » : ils interpellaient les pèlerins d'un « payez le droit des pauvres ». Les tentes du pardon étaient couvertes de voiles de bateaux, dressées sur des rames, et portaient encore le matricule des barques.",
+      "interet": "fort",
+      "statut": "nouvelle",
+      "note": "Complète le « jour des mendiants » déjà tiré de Geffroy ; selon Le Braz, seul le samedi leur appartenait. Note : 8/10. Titre proposé : « Les mendiants, « rois de la Palude » ». Lu sur : https://fr.wikisource.org/wiki/Au_pays_des_pardons,_1894/La_Troménie_de_saint_Ronan"
+    },
+    {
+      "id": "lebraz-1894-i0004",
+      "page": "p. 324",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "sainte-anne-la-palud"
+        }
+      ],
+      "text": "D'après Le Braz (1894), les marins rescapés d'un naufrage suivaient la procession dans les habits qu'ils portaient ce jour-là ; autrefois on les baignait tout habillés. L'équipage marchait derrière le mousse, qui portait la plaque du bateau.",
+      "interet": "fort",
+      "statut": "nouvelle",
+      "note": "Note : 8/10. Titre proposé : « Les « sauvés » dans leurs habits du naufrage ». Lu sur : https://fr.wikisource.org/wiki/Au_pays_des_pardons,_1894/La_Troménie_de_saint_Ronan"
+    },
+    {
+      "id": "lebraz-1894-i0005",
+      "page": "p. 287-288",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "sainte-anne-la-palud"
+        }
+      ],
+      "text": "Variante recueillie par Le Braz : la statue de sainte Anne aurait été remontée dans une senne (filet) par des pêcheurs, puis portée par quatre enfants ; arrivée à l'emplacement de la fontaine, elle devint si lourde qu'on ne put aller plus loin, et la chapelle fut bâtie là.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Légende, variante de celle de Moëllien déjà dans la fiche. La fontaine est visible sur place. Note : 7/10 ; trace visible sur place. Titre proposé : « La statue devenue trop lourde à la fontaine ». Lu sur : https://fr.wikisource.org/wiki/Au_pays_des_pardons,_1894/La_Troménie_de_saint_Ronan"
+    },
+    {
+      "id": "lebraz-1894-i0006",
+      "page": "p. 290",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "sainte-anne-la-palud"
+        }
+      ],
+      "text": "Selon la sacristine interrogée par Le Braz (1894), on répandait la poussière balayée dans la chapelle sur les champs, et la statue « suait » avant un grand vœu. Le mardi était le jour consacré à sainte Anne.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Témoignage ancien attribué ; croyance populaire. Note : 6/10. Titre proposé : « Poussière bénie et statue qui sue ». Lu sur : https://fr.wikisource.org/wiki/Au_pays_des_pardons,_1894/La_Troménie_de_saint_Ronan"
+    },
+    {
+      "id": "lebraz-1894-i0007",
+      "page": "p. 304",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "sainte-anne-la-palud"
+        }
+      ],
+      "text": "Le Braz rapporte que, dans les dires des pèlerins, Notre-Dame de la Clarté était la fille aînée de sainte Anne de la Palud, et Notre-Dame de Kerlaz la seconde.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Croyance populaire attribuée à Le Braz. Note : 6/10. Titre proposé : « La Clarté, fille aînée de sainte Anne ». Lu sur : https://fr.wikisource.org/wiki/Au_pays_des_pardons,_1894/La_Troménie_de_saint_Ronan"
+    },
+    {
+      "id": "lebraz-1894-i0008",
+      "page": "p. 281",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "sainte-anne-la-palud"
+        }
+      ],
+      "text": "Le Braz (1894) lit sur le socle de la statue l'inscription « Sainte Anne, 1543 ».",
+      "interet": "faible",
+      "statut": "contredit",
+      "note": "La fiche dit : statue « datée de 1548 ». Probable erreur de lecture de Le Braz, à vérifier sur la statue ; ne pas trancher. Note : 5/10 ; trace visible sur place. Titre proposé : « Statue datée 1543 selon Le Braz ». Lu sur : https://fr.wikisource.org/wiki/Au_pays_des_pardons,_1894/La_Troménie_de_saint_Ronan",
+      "flag": "doute"
+    },
+    {
+      "id": "lebraz-1894-i0009",
+      "page": "chapitre Rumengol (p. 147 éd. 1908)",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "menez-hom"
+        }
+      ],
+      "text": "Le Braz appelle le Menez-Hom « le chef de troupeau des Montagnes Noires, leur vedette sur l'Atlantique ». En 1920, Chevrillon le dit « le plus haut lieu de l'extrême Bretagne ».",
+      "interet": "faible",
+      "statut": "nouvelle",
+      "note": "Citations d'écrivains, pas des faits : à utiliser dans le récit, pas en record. Note : 5/10 ; trace visible sur place. Titre proposé : « Vedette des Monts-Noirs sur l'Atlantique ». Lu sur : https://fr.wikisource.org/wiki/Au_pays_des_pardons,_1894/La_Troménie_de_saint_Ronan"
+    }
+  ],
+  "photos": []
+}

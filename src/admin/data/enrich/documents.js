@@ -63,6 +63,23 @@ import b_legoffic_ame_bretonne from './legoffic-ame-bretonne.json';
 import b_saf_1892_1934 from './saf-1892-1934.json';
 import b_sailing_1877 from './sailing-1877.json';
 import b_vallaux_1920 from './vallaux-1920.json';
+import b2_chasse_1921 from './chasse-1921.json';
+import b2_menpes_1905 from './menpes-1905.json';
+import b2_simmons_1922 from './simmons-1922.json';
+import b2_infobretagne_textes from './infobretagne-textes.json';
+import b2_bsaf_articles_2026 from './bsaf-articles-2026.json';
+import b2_lebraz_1894 from './lebraz-1894.json';
+import b2_boulain_1895 from './boulain-1895.json';
+import b2_chevrillon_1920 from './chevrillon-1920.json';
+import b2_deguignet_1905 from './deguignet-1905.json';
+import b2_legrand_1901 from './legrand-1901.json';
+import b2_cambry_souvestre_1836 from './cambry-souvestre-1836.json';
+import b2_baudry_1920 from './baudry-1920.json';
+import b2_revues_savantes_2026 from './revues-savantes-2026.json';
+import b2_wheeler_1957 from './wheeler-1957.json';
+import b2_daubuisson_1806 from './daubuisson-1806.json';
+import b2_delaporte_1905 from './delaporte-1905.json';
+import b2_lebraz_1923 from './lebraz-1923.json';
 
 export const DOCUMENTS = [
   {
@@ -2055,10 +2072,228 @@ export const DOCUMENTS = [
     "type": "Livre",
     "scanned": "2026-12-18",
     "status": "Lu"
+  },
+  {
+    "id": "chasse-1921",
+    "type": "Livre",
+    "title": "Gauguin et le groupe de Pont-Aven : documents inédits",
+    "author": "Charles Chassé",
+    "publisher": "Paris, H. Floury",
+    "year": 1921,
+    "url": "https://archive.org/details/gauguinetlegroup00chasuoft",
+    "scanned": "2026-12-19",
+    "status": "Lu",
+    "summary": "Enquête d'un professeur et critique breton qui a interrogé vers 1919-1921 les témoins encore vivants (Sérusier, Monfreid, Mme Satre, Émile Bernard par écrit). Source de première main, mais faite de souvenirs recueillis trente ans après : à attribuer, Chassé signale lui-même ce qu'il n'a pas pu vérifier.",
+    "novelty": "Seconde passe de recherche en ligne (décembre 2026) : 8 infos pour pont-aven. À trier lors de l'équilibrage : rien n'est encore sur les fiches."
+  },
+  {
+    "id": "menpes-1905",
+    "type": "Livre",
+    "title": "Brittany",
+    "author": "Mortimer Menpes (images) et Dorothy Menpes (texte)",
+    "publisher": "Londres, Adam & Charles Black",
+    "year": 1905,
+    "url": "https://archive.org/details/brittany00menp",
+    "scanned": "2026-12-19",
+    "status": "Lu",
+    "summary": "Livre illustré d'un peintre australo-britannique ; le chapitre sur Pont-Aven rapporte les souvenirs de ses parents, qui y vécurent trois ans vers 1880, et ceux de Dorothy enfant. Témoignage vivant mais de seconde main pour les débuts de la colonie : toujours attribuer.",
+    "novelty": "Seconde passe de recherche en ligne (décembre 2026) : 2 infos pour pont-aven. À trier lors de l'équilibrage : rien n'est encore sur les fiches."
+  },
+  {
+    "id": "simmons-1922",
+    "type": "Livre",
+    "title": "From seven to seventy: memories of a painter and a Yankee",
+    "author": "Edward Simmons",
+    "publisher": "New York et Londres, Harper & Brothers",
+    "year": 1922,
+    "url": "https://archive.org/details/fromseventoseven00simm",
+    "scanned": "2026-12-19",
+    "status": "Lu",
+    "summary": "Mémoires d'un peintre américain qui vécut à Concarneau de 1881 à 1886 (ch. VI, p. 141-150). Témoignage direct sur la colonie d'artistes de Concarneau, écrit quarante ans plus tard : à attribuer.",
+    "novelty": "Seconde passe de recherche en ligne (décembre 2026) : 3 infos pour concarneau. À trier lors de l'équilibrage : rien n'est encore sur les fiches."
+  },
+  {
+    "id": "infobretagne-textes",
+    "type": "Revue",
+    "title": "Textes anciens reproduits par infobretagne.com (Glénan, Concarneau)",
+    "author": "Archives du diocèse de Quimper et de Léon ; Julien Trévédy ; marins de Concarneau (1789)",
+    "publisher": "infobretagne.com (transcriptions)",
+    "url": "https://www.infobretagne.com/",
+    "scanned": "2026-12-19",
+    "status": "Lu",
+    "summary": "Transcriptions en ligne de textes anciens : notice diocésaine sur l'ancienne paroisse des Glénan, Essai sur l'histoire de Concarneau de Trévédy (1908), cahier de doléances des marins de Concarneau (1789). Transcription non vérifiée sur l'original.",
+    "novelty": "Seconde passe de recherche en ligne (décembre 2026) : 8 infos pour archipel-glenan, concarneau. À trier lors de l'équilibrage : rien n'est encore sur les fiches."
+  },
+  {
+    "id": "bsaf-articles-2026",
+    "type": "Revue",
+    "title": "Articles du Bulletin de la Société archéologique du Finistère (1875-2014)",
+    "author": "Auteurs divers (Abgrall, Le Men, Trévédy, Halna du Fretay, Favé, Bernard, Waquet, Vallaux, Castel…)",
+    "publisher": "Quimper, Société archéologique du Finistère (bulletins en ligne sur le site de la Société et sur archive.org)",
+    "url": "https://societe-archeologique.du-finistere.org/",
+    "scanned": "2026-12-19",
+    "status": "Lu",
+    "summary": "Recueil des articles du Bulletin lus lors de la seconde passe en ligne (décembre 2026) : chaque info indique l'auteur, l'article, le tome et la page. Articles savants, souvent fondés sur des archives ; les datations archéologiques du XIXe siècle sont parfois dépassées.",
+    "novelty": "Seconde passe de recherche en ligne (décembre 2026) : 57 infos pour allee-couverte-lesconil, archipel-glenan, cathedrale-quimper, diable-du-juch, douarnenez, enclos-pleyben, kerdevot, locmaria-quimper, locronan, menez-hom, mont-saint-michel-de-brasparts, phare-penfret, plomarch, port-musee, quilinen, quimper, quimperle. À trier lors de l'équilibrage : rien n'est encore sur les fiches."
+  },
+  {
+    "id": "lebraz-1894",
+    "type": "Livre",
+    "title": "Au pays des pardons",
+    "author": "Anatole Le Braz",
+    "publisher": "Calmann-Lévy, Paris",
+    "year": 1894,
+    "url": "https://fr.wikisource.org/wiki/Au_pays_des_pardons,_1894/La_Troménie_de_saint_Ronan",
+    "scanned": "2026-12-19",
+    "status": "Lu",
+    "summary": "Récits des grands pardons de Basse-Bretagne vus par Le Braz au début des années 1890. Les chapitres « La Troménie de saint Ronan » et « Sainte Anne de la Palude » mêlent observation directe et traditions recueillies sur place.",
+    "novelty": "Seconde passe de recherche en ligne (décembre 2026) : 9 infos pour locronan, menez-hom, sainte-anne-la-palud. À trier lors de l'équilibrage : rien n'est encore sur les fiches."
+  },
+  {
+    "id": "boulain-1895",
+    "type": "Livre",
+    "title": "Souvenirs de la Basse-Cornouaille, 2e livraison : La Fontenelle, vie du partisan ligueur",
+    "author": "A. Boulain",
+    "publisher": "Quimper",
+    "year": 1895,
+    "url": "https://fr.wikisource.org/wiki/Souvenirs_de_la_Basse_Cornouaille/Livraison_2/15",
+    "scanned": "2026-12-19",
+    "status": "Lu",
+    "summary": "Chronique historique de la Cornouaille au temps de la Ligue, nourrie d'archives. Elle donne quelques détails sur Locronan et ses tailleurs de pierre.",
+    "novelty": "Seconde passe de recherche en ligne (décembre 2026) : 2 infos pour locronan, menez-hom. À trier lors de l'équilibrage : rien n'est encore sur les fiches."
+  },
+  {
+    "id": "chevrillon-1920",
+    "type": "Livre",
+    "title": "Au pays breton (Revue des Deux Mondes, 1920-1922)",
+    "author": "André Chevrillon",
+    "publisher": "Paris, Revue des Deux Mondes (texte sur fr.wikisource.org)",
+    "year": 1920,
+    "url": "https://fr.wikisource.org/wiki/Au_Pays_breton/01",
+    "scanned": "2026-12-19",
+    "status": "Lu",
+    "summary": "Récit littéraire de promenades en bateau sur l'Odet vers 1919, avec les récits d'un vieux batelier. Impressions d'écrivain : utile pour des témoignages datés, à attribuer.",
+    "novelty": "Seconde passe de recherche en ligne (décembre 2026) : 3 infos pour sainte-anne-la-palud, vire-court. À trier lors de l'équilibrage : rien n'est encore sur les fiches."
+  },
+  {
+    "id": "deguignet-1905",
+    "type": "Livre",
+    "title": "Mémoires d'un paysan bas-breton",
+    "author": "Jean-Marie Déguignet",
+    "publisher": "Revue de Paris (1904-1905)",
+    "year": 1905,
+    "url": "https://fr.wikisource.org/wiki/Mémoires_d’un_paysan_bas-breton/Mon_enfance",
+    "scanned": "2026-12-19",
+    "status": "Lu",
+    "summary": "Souvenirs d'un paysan d'Ergué-Gabéric né en 1834, au regard très critique. Il raconte un recours à Notre-Dame de Kerdévot pendant une maladie de son enfance.",
+    "novelty": "Seconde passe de recherche en ligne (décembre 2026) : 1 info pour kerdevot. À trier lors de l'équilibrage : rien n'est encore sur les fiches."
+  },
+  {
+    "id": "legrand-1901",
+    "type": "Livre",
+    "title": "Les Vies des saints de la Bretagne Armorique (5e édition)",
+    "author": "Albert Le Grand (1636), annoté par le chanoine A.-M. Thomas, J.-M. Abgrall et P. Peyron",
+    "publisher": "Quimper, J. Salaün ; Rennes, J. Plihon et L. Hommay",
+    "year": 1901,
+    "url": "https://archive.org/stream/lesviesdessaints01legr/lesviesdessaints01legr_djvu.txt",
+    "scanned": "2026-12-19",
+    "status": "Lu",
+    "summary": "Texte d'Albert Le Grand (hagiographie de 1636, merveilleux à attribuer) et surtout annotations de 1901 signées A.-M. T., très documentées sur les reliques, statues et usages de la cathédrale de Quimper (archives, procès-verbaux, témoignages).",
+    "novelty": "Seconde passe de recherche en ligne (décembre 2026) : 9 infos pour cathedrale-quimper, quimper. À trier lors de l'équilibrage : rien n'est encore sur les fiches."
+  },
+  {
+    "id": "cambry-souvestre-1836",
+    "type": "Livre",
+    "title": "Voyage dans le Finistère (nouvelle édition, avec la « Topographie pittoresque et historique »)",
+    "author": "Jacques Cambry, éd. annotée et augmentée par Émile Souvestre",
+    "publisher": "Brest, Come fils aîné et Bonetbeau fils",
+    "year": 1836,
+    "url": "https://archive.org/details/bub_gb_Rm32310wpkIC",
+    "scanned": "2026-12-19",
+    "status": "Lu",
+    "summary": "Réédition de Cambry qui insère des extraits de son « Catalogue des objets échappés au vandalisme » (1795) sur la cathédrale et Locmaria, et ajoute un itinéraire de Souvestre (rives de l'Odet). OCR médiocre, pagination approximative.",
+    "novelty": "Seconde passe de recherche en ligne (décembre 2026) : 4 infos pour cathedrale-quimper, locmaria-quimper, vire-court. À trier lors de l'équilibrage : rien n'est encore sur les fiches."
+  },
+  {
+    "id": "baudry-1920",
+    "type": "Livre",
+    "title": "La Fontenelle le Ligueur et le brigandage en Basse-Bretagne pendant la Ligue (1574-1602)",
+    "author": "Jean Baudry",
+    "publisher": "Nantes, Librairie ancienne et moderne ; Hennebont, Normand",
+    "year": 1920,
+    "url": "https://archive.org/details/lafontenelleleli00baud",
+    "scanned": "2026-12-19",
+    "status": "Lu",
+    "summary": "Monographie de 470 pages sur Guy Eder de La Fontenelle, construite sur les archives (Ille-et-Vilaine, Côtes-du-Nord, Dom Morice, registres du Parlement) et sur le chanoine Moreau. Très documentée et pièces citées en note, mais l'auteur prend parfois un ton romanesque (portrait de Marie Le Chevoir) : ne retenir que les faits appuyés sur un document.",
+    "novelty": "Seconde passe de recherche en ligne (décembre 2026) : 9 infos pour diable-du-juch, ile-tristan. À trier lors de l'équilibrage : rien n'est encore sur les fiches."
+  },
+  {
+    "id": "revues-savantes-2026",
+    "type": "Revue",
+    "title": "Articles de revues savantes (Gallia, Annales de Bretagne, Congrès des sociétés savantes)",
+    "author": "Auteurs divers (Sanquer, Galliou, Fagnen, Chauris)",
+    "publisher": "Persée et revues en ligne",
+    "url": "https://www.persee.fr/",
+    "scanned": "2026-12-19",
+    "status": "Lu",
+    "summary": "Articles modernes de référence ; plusieurs n'ont été lus qu'en extrait (PDF refusés) : à relire en entier avant publication.",
+    "novelty": "Seconde passe de recherche en ligne (décembre 2026) : 4 infos pour ile-tristan, trevarez. À trier lors de l'équilibrage : rien n'est encore sur les fiches."
+  },
+  {
+    "id": "wheeler-1957",
+    "type": "Livre",
+    "title": "Hill-Forts of Northern France (Reports of the Research Committee of the Society of Antiquaries of London, n° XIX)",
+    "author": "Sir Mortimer Wheeler et Katharine M. Richardson",
+    "publisher": "Society of Antiquaries of London / Oxford University Press ; en accès libre (OAPEN) sur archive.org",
+    "year": 1957,
+    "url": "https://archive.org/details/oapen-20.500.12657-27679",
+    "scanned": "2026-12-19",
+    "status": "Lu",
+    "summary": "Le rapport scientifique des fouilles franco-britanniques de 1938-1939, avec un chapitre entier sur le camp d'Artus (p. 23-38 : plan, coupes du rempart, portes, mobilier, monnaie). C'est la source de première main sur le site : très fiable pour les observations, l'interprétation historique (lien avec la campagne de César de 56 av. J.-C.) est présentée par les auteurs eux-mêmes comme une hypothèse.",
+    "novelty": "Seconde passe de recherche en ligne (décembre 2026) : 6 infos pour huelgoat. À trier lors de l'équilibrage : rien n'est encore sur les fiches."
+  },
+  {
+    "id": "daubuisson-1806",
+    "type": "Livre",
+    "title": "« De la mine de plomb de Poullaouen, en Bretagne, et de son exploitation », Journal des mines, t. XX, n° 119 (novembre 1806)",
+    "author": "Jean-François d'Aubuisson de Voisins (« J. F. Daubuisson »), ingénieur des mines",
+    "publisher": "Conseil des mines, Paris",
+    "year": 1806,
+    "url": "https://archive.org/details/journaldesmines07minegoog",
+    "scanned": "2026-12-19",
+    "status": "Lu",
+    "summary": "Mémoire technique d'un ingénieur des mines venu sur place, informé par le directeur Blavon-Duchesne : historique de la concession Poullaouen-Huelgoat, effectifs, production, machines. Source sérieuse et précise ; la mine du Huelgoat y est seulement esquissée (l'auteur renvoie à un mémoire à part, non trouvé en ligne).",
+    "novelty": "Seconde passe de recherche en ligne (décembre 2026) : 3 infos pour huelgoat. À trier lors de l'équilibrage : rien n'est encore sur les fiches."
+  },
+  {
+    "id": "delaporte-1905",
+    "type": "Livre",
+    "title": "La sénéchaussée de Châteauneuf-du-Faou, Huelgoat et Landeleau et les juridictions seigneuriales du ressort (thèse de doctorat en droit, Caen)",
+    "author": "Raymond Delaporte",
+    "publisher": "Thèse, Caen ; microfilm numérisé sur archive.org",
+    "year": 1905,
+    "url": "https://archive.org/details/lasnchaussedecha00dela",
+    "scanned": "2026-12-19",
+    "status": "Lu",
+    "summary": "Étude d'histoire du droit fondée sur les archives des juridictions (Archives du Finistère, registres d'audience). Fiable, mais surtout institutionnelle ; quelques ordonnances de police citées en note donnent des faits concrets. OCR de mauvaise qualité, citations à relire sur le scan.",
+    "novelty": "Seconde passe de recherche en ligne (décembre 2026) : 1 info pour huelgoat. À trier lors de l'équilibrage : rien n'est encore sur les fiches."
+  },
+  {
+    "id": "lebraz-1923",
+    "type": "Livre",
+    "title": "La Légende de la mort chez les Bretons armoricains, nouvelle édition (t. I, introduction ; t. II, « Conjurations et conjurés »)",
+    "author": "Anatole Le Braz",
+    "publisher": "Honoré Champion, Paris",
+    "year": 1923,
+    "url": "https://archive.org/details/lalgendedelamo01lebruoft",
+    "scanned": "2026-12-19",
+    "status": "Lu",
+    "summary": "Édition revue du recueil de 1902, déjà exploité par le projet ; seul un passage de l'introduction (p. LXIX) sur les lieux de collecte n'avait pas été relevé. Témoignage d'auteur, à attribuer.",
+    "novelty": "Seconde passe de recherche en ligne (décembre 2026) : 1 info pour mont-saint-michel-de-brasparts. À trier lors de l'équilibrage : rien n'est encore sur les fiches."
   }
 ];
 
-export const DATA = { 'biet-2020': biet2020, 'ptp-2026': ptp2026, 'qda-2012': qda2012, 'dnz-2000': dnz2000, 'gou-2001': gou2001, 'hpb-2002': hpb2002, 'csz-2014': csz2014, 'mps-2003': mps2003, 'rds-1893': rds1893, 'cap-2005': cap2005, 'lcg-bsaf': lcgBsaf, 'cambry-1799': cambry1799, 'frem-1835': frem1835, 'flaubert-1847': flaubert1847, 'ardouin-1895': b_ardouin_1895, 'blackburn-1880': b_blackburn_1880, 'jephson-1859': b_jephson_1859, 'joanne-1881': b_joanne_1881, 'macquoid-1877': b_macquoid_1877, 'marteville-1843': b_marteville_1843, 'palliser-1869': b_palliser_1869, 'phares-1838': b_phares_1838, 'souvestre-1836': b_souvestre_1836, 'souvestre-1845': b_souvestre_1845, 'carmarthen-1694': b_carmarthen_1694, 'ducamp-1882': b_ducamp_1882, 'joanne-1908': b_joanne_1908, 'laborderie-1888': b_laborderie_1888, 'lebraz-1902': b_lebraz_1902, 'legrand-1636': b_legrand_1636, 'lemen-1876': b_lemen_1876, 'levot-1864': b_levot_1864, 'moreau-1857': b_moreau_1857, 'ogee-1778': b_ogee_1778, 'sebillot-1904': b_sebillot_1904, 'abgrall-1904': b_abgrall_1904, 'hare-1895': b_hare_1895, 'juncker-1835': b_juncker_1835, 'saf-1878-1902': b_saf_1878_1902, 'trollope-1840': b_trollope_1840, 'saf-1891': b_saf_1891, 'lemen-1870': b_lemen_1870, 'loth-1890': b_loth_1890, 'luzel-1868': b_luzel_1868, 'luzel-1874': b_luzel_1874, 'luzel-1881': b_luzel_1881, 'sauve-1878': b_sauve_1878, 'sauve-1881': b_sauve_1881, 'villemarque-1867': b_villemarque_1867, 'coste-1861': b_coste_1861, 'delaporte-1913': b_delaporte_1913, 'delioux-1837': b_delioux_1837, 'enpc-phares-1837': b_enpc_phares_1837, 'geffroy-1903': b_geffroy_1903, 'guillemart-1868': b_guillemart_1868, 'legoffic-ame-bretonne': b_legoffic_ame_bretonne, 'saf-1892-1934': b_saf_1892_1934, 'sailing-1877': b_sailing_1877, 'vallaux-1920': b_vallaux_1920 };
+export const DATA = { 'biet-2020': biet2020, 'ptp-2026': ptp2026, 'qda-2012': qda2012, 'dnz-2000': dnz2000, 'gou-2001': gou2001, 'hpb-2002': hpb2002, 'csz-2014': csz2014, 'mps-2003': mps2003, 'rds-1893': rds1893, 'cap-2005': cap2005, 'lcg-bsaf': lcgBsaf, 'cambry-1799': cambry1799, 'frem-1835': frem1835, 'flaubert-1847': flaubert1847, 'ardouin-1895': b_ardouin_1895, 'blackburn-1880': b_blackburn_1880, 'jephson-1859': b_jephson_1859, 'joanne-1881': b_joanne_1881, 'macquoid-1877': b_macquoid_1877, 'marteville-1843': b_marteville_1843, 'palliser-1869': b_palliser_1869, 'phares-1838': b_phares_1838, 'souvestre-1836': b_souvestre_1836, 'souvestre-1845': b_souvestre_1845, 'carmarthen-1694': b_carmarthen_1694, 'ducamp-1882': b_ducamp_1882, 'joanne-1908': b_joanne_1908, 'laborderie-1888': b_laborderie_1888, 'lebraz-1902': b_lebraz_1902, 'legrand-1636': b_legrand_1636, 'lemen-1876': b_lemen_1876, 'levot-1864': b_levot_1864, 'moreau-1857': b_moreau_1857, 'ogee-1778': b_ogee_1778, 'sebillot-1904': b_sebillot_1904, 'abgrall-1904': b_abgrall_1904, 'hare-1895': b_hare_1895, 'juncker-1835': b_juncker_1835, 'saf-1878-1902': b_saf_1878_1902, 'trollope-1840': b_trollope_1840, 'saf-1891': b_saf_1891, 'lemen-1870': b_lemen_1870, 'loth-1890': b_loth_1890, 'luzel-1868': b_luzel_1868, 'luzel-1874': b_luzel_1874, 'luzel-1881': b_luzel_1881, 'sauve-1878': b_sauve_1878, 'sauve-1881': b_sauve_1881, 'villemarque-1867': b_villemarque_1867, 'coste-1861': b_coste_1861, 'delaporte-1913': b_delaporte_1913, 'delioux-1837': b_delioux_1837, 'enpc-phares-1837': b_enpc_phares_1837, 'geffroy-1903': b_geffroy_1903, 'guillemart-1868': b_guillemart_1868, 'legoffic-ame-bretonne': b_legoffic_ame_bretonne, 'saf-1892-1934': b_saf_1892_1934, 'sailing-1877': b_sailing_1877, 'vallaux-1920': b_vallaux_1920, 'chasse-1921': b2_chasse_1921, 'menpes-1905': b2_menpes_1905, 'simmons-1922': b2_simmons_1922, 'infobretagne-textes': b2_infobretagne_textes, 'bsaf-articles-2026': b2_bsaf_articles_2026, 'lebraz-1894': b2_lebraz_1894, 'boulain-1895': b2_boulain_1895, 'chevrillon-1920': b2_chevrillon_1920, 'deguignet-1905': b2_deguignet_1905, 'legrand-1901': b2_legrand_1901, 'cambry-souvestre-1836': b2_cambry_souvestre_1836, 'baudry-1920': b2_baudry_1920, 'revues-savantes-2026': b2_revues_savantes_2026, 'wheeler-1957': b2_wheeler_1957, 'daubuisson-1806': b2_daubuisson_1806, 'delaporte-1905': b2_delaporte_1905, 'lebraz-1923': b2_lebraz_1923 };
 
 // Pays traditionnel d'une commune sans fiche (pour ranger les lieux à créer). Absent : « Autres pays ».
 export const COMMUNE_PAYS = {

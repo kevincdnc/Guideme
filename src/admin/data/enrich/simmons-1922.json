@@ -1,0 +1,47 @@
+{
+  "infos": [
+    {
+      "id": "simmons-1922-i0001",
+      "page": "ch. VI, p. 141-146",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "concarneau"
+        }
+      ],
+      "text": "Le peintre américain Edward Simmons vit à Concarneau de 1881 à 1886. Son atelier est un grenier à blé, et n'importe quel paysan pose pour quelques sous. Selon lui, les Britanniques passent leur chemin et vont à Pont-Aven, effrayés par la grandeur de la côte ; Français et Américains restent à Concarneau et logent tous à l'hôtel des Voyageurs : Alexander Harrison, Howard Russell Butler, Émile Renouf, le sculpteur Paul Dubois, Bastien-Lepage…",
+      "interet": "fort",
+      "statut": "nouvelle",
+      "note": "La fiche Concarneau ne parle pas de la colonie d'artistes des années 1880 (seulement Gauguin en 1894). Témoignage direct, écrit en 1922. Note : 8/10. Titre proposé : « Une colonie de peintres dans la Ville Close ». Lu sur : https://archive.org/details/fromseventoseven00simm"
+    },
+    {
+      "id": "simmons-1922-i0002",
+      "page": "ch. VI, p. 142",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "concarneau"
+        }
+      ],
+      "text": "La romancière américaine Blanche Willis Howard écrivit son roman Guenn, histoire d'un peintre amoureux de son modèle breton, dans l'atelier d'Edward Simmons à Concarneau ; le livre devint l'un des romans à succès de l'époque. Simmons la trouvait bien romantique.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Guenn: a wave on the Breton coast, publié en 1883. Témoignage de Simmons. Note : 7/10. Titre proposé : « Guenn, un best-seller écrit à Concarneau ». Lu sur : https://archive.org/details/fromseventoseven00simm"
+    },
+    {
+      "id": "simmons-1922-i0003",
+      "page": "ch. VI, p. 145-146",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "concarneau"
+        }
+      ],
+      "text": "Edward Simmons surprend un jour Jules Bastien-Lepage, figure du réalisme, en train de peindre une petite église de pierre au bord de l'eau à Concarneau, ardoise par ardoise, avec chaque lichen. Le soir, sur le trottoir, Bastien explique qu'il peint tout fidèlement, puis retire le détail inutile à Paris… avant d'avouer qu'il n'ose jamais y toucher.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Souvenir de Simmons. La petite église pourrait être la chapelle de la Croix, au bord du port (non précisé par Simmons) : ne pas l'identifier sans vérification. Note : 6/10. Titre proposé : « Bastien-Lepage et les ardoises de la chapelle ». Lu sur : https://archive.org/details/fromseventoseven00simm"
+    }
+  ],
+  "photos": []
+}

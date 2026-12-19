@@ -1,0 +1,133 @@
+{
+  "infos": [
+    {
+      "id": "baudry-1920-i0001",
+      "page": "p. 126-129",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "ile-tristan"
+        }
+      ],
+      "text": "En 1625, deux commissaires du Parlement visitent le fort relevé sur l'île. Ils traversent à pied sec une grève d'environ 1 500 pas, trouvent une île de quelque 1 800 pas de tour hérissée de bastions et de demi-lunes, deux puits et une fontaine, et un point haut que le commandant appelle « le Donjon ». Au retour, la mer a déjà tout recouvert : ils doivent repartir en bateau, la marée remontant plus vite côté terre que côté île.",
+      "interet": "fort",
+      "statut": "nouvelle",
+      "note": "Baudry cite le procès-verbal des sieurs de Locpieran et d'Andigné (Archives d'Ille-et-Vilaine, C 3232, d'après Bourde de La Rogerie, 1905). Le « Donjon » recoupe l'anecdote « Un phare sur un donjon » ; le piège de la marée parle à tout visiteur qui passe par la cale du Guet. Note : 8/10 ; trace visible sur place. Titre proposé : « Pris par la marée en 1625 ». Lu sur : https://archive.org/details/lafontenelleleli00baud"
+    },
+    {
+      "id": "baudry-1920-i0002",
+      "page": "p. 126",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "ile-tristan"
+        }
+      ],
+      "text": "D'après Jean Baudry (1920), La Fontenelle fit démolir les maisons du bourg de Douarnenez et obliger habitants, paysans et pêcheurs à porter les matériaux dans l'île, par charrettes et par bateaux. Les travaux auraient coûté, dit-on, 300 000 écus, mais il en aurait levé 500 000 sur la population.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Les chiffres sont donnés par Baudry avec un « dit-on » : à garder attribués. La démolition des maisons figure déjà dans la fiche (Moreau) ; l'apport est le chiffre. Note : 6/10. Titre proposé : « 300 000 écus pour un repaire ». Lu sur : https://archive.org/details/lafontenelleleli00baud",
+      "flag": "tradition"
+    },
+    {
+      "id": "baudry-1920-i0003",
+      "page": "p. 139-142",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "ile-tristan"
+        }
+      ],
+      "text": "Après le pillage de Penmarc'h, La Fontenelle aurait ramené à Tristan quelque trois cents bateaux chargés de butin. Sa flotte avait un chef, le capitaine Orange, qui commandait sept vaisseaux, dont « L'Amiral » ; un autre, « La Marie », était mené par le capitaine de La Roche-aux-Ramiers.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Baudry s'appuie sur Dom Taillandier et Dom Morice. Les « trois cents bateaux » sont à présenter avec prudence (chiffre de chroniqueur). Complète l'anecdote « Un brigand devenu pirate ». Note : 7/10. Titre proposé : « La flotte de l'île Guyon ». Lu sur : https://archive.org/details/lafontenelleleli00baud"
+    },
+    {
+      "id": "baudry-1920-i0004",
+      "page": "p. 257-258",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "ile-tristan"
+        }
+      ],
+      "text": "En 1597, l'escadre de l'île Tristan, sept navires sous le capitaine Orange, se présente devant Camaret, peut-être pour surprendre Brest ou Ouessant. Le gouverneur de Brest, Sourdéac, l'attend à l'entrée du goulet avec cinq navires et la reçoit à coups de canon. Un vaisseau se perd dans la nuit sur les côtes du Léon, « La Marie » est coulée, et les autres rentrent à Tristan « dans un fort piteux état ».",
+      "interet": "fort",
+      "statut": "nouvelle",
+      "note": "Baudry reconnaît que la date est incertaine (Dom Morice la place en 1597). Récit concret, inédit dans la fiche. Note : 7/10. Titre proposé : « La déroute navale de Camaret ». Lu sur : https://archive.org/details/lafontenelleleli00baud"
+    },
+    {
+      "id": "baudry-1920-i0005",
+      "page": "p. 140-141",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "ile-tristan"
+        }
+      ],
+      "text": "Le chanoine Moreau, témoin de l'époque, décrit les cachots de l'île : les prisonniers y sont entassés au point de ne pouvoir bouger, assis sur un trépied brûlant ou plongés nus, en plein hiver, dans des tonneaux d'eau glacée pour leur arracher une rançon. Ceux qui meurent sont jetés à la mer par leurs compagnons.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Citation de Moreau (éd. 1857, p. 281-282) reprise par Baudry : témoignage partisan, à attribuer. La fiche (via Palliser) dit seulement que les corps étaient jetés dans la baie. Texte dur : à doser pour un public familial. Note : 6/10. Titre proposé : « Les cachots de Tristan ». Lu sur : https://archive.org/details/lafontenelleleli00baud"
+    },
+    {
+      "id": "baudry-1920-i0006",
+      "page": "p. 166-168",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "ile-tristan"
+        }
+      ],
+      "text": "Les comptes du receveur de La Fontenelle montrent Marie Le Chevoir à l'île Tristan le 11 mars 1599 : on lui amène sa haquenée et on paie cinq écus une pièce d'étamine pour « Madame ». Selon Baudry, elle y vit deux ou trois ans dans son logis, avec des servantes et des maîtres qui poursuivent son instruction ; un prêtre réfugié dans l'île et une chapelle sont signalés par Moreau.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Nuance à la fiche (« il la rendit à son île » dès l'enlèvement, en 1595) : Baudry souligne que les documents n'attestent sa présence à Tristan qu'à partir de 1599 et envisage un séjour au couvent auparavant. Ne pas trancher. Le portrait sentimental de Baudry n'est pas à reprendre. Note : 6/10. Titre proposé : « La jeune épouse de l'île ». Lu sur : https://archive.org/details/lafontenelleleli00baud"
+    },
+    {
+      "id": "baudry-1920-i0007",
+      "page": "p. 299-303",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "ile-tristan"
+        }
+      ],
+      "text": "En avril 1598, Henri IV, qui craint de voir les Espagnols prendre Douarnenez, confie à son « cher et bien amé » La Fontenelle la garde du fort de l'île Tristan, lui promet le collier de l'ordre de Saint-Michel et lui accorde des lettres d'abolition qui effacent ses « crimes, maléfices, meurtres, brûlements »… jusqu'à l'enlèvement de sa femme. Le Parlement de Bretagne ne les enregistre qu'en réservant les droits des victimes.",
+      "interet": "fort",
+      "statut": "nouvelle",
+      "note": "Actes publiés par Dom Morice (Preuves, t. III), cités par Baudry. La fiche dit seulement : « En 1598, Henri IV finit par le maintenir dans le commandement de Douarnenez. » Note : 8/10. Titre proposé : « Pardonné par Henri IV ». Lu sur : https://archive.org/details/lafontenelleleli00baud"
+    },
+    {
+      "id": "baudry-1920-i0008",
+      "page": "p. 350-356",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "ile-tristan"
+        }
+      ],
+      "text": "La Fontenelle en prison, c'est son lieutenant, Jacques de Lestel, sieur de La Boulle, qui tient l'île jusqu'au bout. Il ne la rend que par un traité signé le 10 août 1600 dans son logis du fort, devant deux notaires de Douarnenez ; les derniers soldats sortent le 29 août. Leur liste, conservée aux archives des États de Bretagne, compte 44 noms : un tiers seulement de Bretons, les autres venus du Poitou, d'Anjou, de Normandie, de Gascogne, de Champagne, de Paris, de Suisse et même un Napolitain.",
+      "interet": "fort",
+      "statut": "nouvelle",
+      "note": "Archives d'Ille-et-Vilaine, C 3232-3233, d'après Bourde de La Rogerie. Ne pas nommer les soldats un à un ; l'intérêt est la diversité des origines. Note : 7/10. Titre proposé : « Les derniers soldats de l'île ». Lu sur : https://archive.org/details/lafontenelleleli00baud"
+    },
+    {
+      "id": "baudry-1920-i0009",
+      "page": "p. 131-133",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "diable-du-juch"
+        }
+      ],
+      "text": "D'après Jean Baudry (1920), en 1595, des paysans menés par le jeune sire du Granec veulent chasser La Fontenelle de son île. Il envoie douze ou quinze cavaliers dans la lande découverte du Juch : ceux-ci feignent de fuir et attirent les paysans dans les chemins creux bordés de talus, où le gros de la troupe attend. Baudry parle, « dit-on », d'environ 1 500 morts ; le jeune du Granec, prisonnier, passe un temps dans les cachots de Tristan.",
+      "interet": "fort",
+      "statut": "nouvelle",
+      "note": "La fiche ne donne que la date et le chiffre (frise, d'après Baudry via Wikipédia). Le chiffre reste invérifiable (« dit-on ») ; Moreau situe le rassemblement des paysans à Saint-Germain-Plougastel. Les chemins creux du Juch se voient encore, mais le lieu exact du combat n'est pas connu. Note : 7/10 ; trace visible sur place. Titre proposé : « Le piège de la lande du Juch ». Lu sur : https://archive.org/details/lafontenelleleli00baud",
+      "flag": "tradition"
+    }
+  ],
+  "photos": []
+}

@@ -1,0 +1,47 @@
+{
+  "infos": [
+    {
+      "id": "chevrillon-1920-i0001",
+      "page": "Au pays breton, VI",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "sainte-anne-la-palud"
+        }
+      ],
+      "text": "Dans les années 1920, André Chevrillon voit le pardon devenu « le pardon des automobiles ». Il décrit sainte Anne portée par des veuves en noir et or, la Vierge par huit jeunes filles gantées de blanc, et les pèlerins qui font le tour de la statue derrière l'autel pour la toucher et l'embrasser.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Note : 6/10. Titre proposé : « Le « pardon des automobiles » ». Lu sur : https://fr.wikisource.org/wiki/Au_Pays_breton/06"
+    },
+    {
+      "id": "chevrillon-1920-i0002",
+      "page": "« Au pays breton », VII (Revue des Deux Mondes, 1920)",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "vire-court"
+        }
+      ],
+      "text": "Vers 1919, l'écrivain André Chevrillon se fait conduire sur l'Odet par un vieux batelier, Corentin. Celui-ci connaît toutes les histoires de la rivière : celle de la Pucelle qui bondit d'une rive à l'autre pour échapper à un « méchant moine », celle des Espagnols qui crurent voir les deux rives se rejoindre à l'étroit tournant des Virecourt et renoncèrent à attaquer Quimper. Sur les fées et les lutins, il reste discret : « Ceux-là on ne les voit plus. Probable qu'ils sont partis. Avec tant d'étrangers, aussi, qu'on voit au pays maintenant ! »",
+      "interet": "fort",
+      "statut": "nouvelle",
+      "note": "Plus ancienne attestation trouvée ici des deux légendes (la fiche s'appuie sur l'office de tourisme). Divergence à signaler sans trancher : la fiche fait poursuivre la jeune fille par « un galant trop pressant », Chevrillon (et Quimper d'antan) par un moine. Texte de 1920 : auteur mort en 1957, reformuler, citation courte seulement. Note : 7/10 ; trace visible sur place. Titre proposé : « Les légendes du vieux Corentin ». Lu sur : https://fr.wikisource.org/wiki/Au_Pays_breton/01"
+    },
+    {
+      "id": "chevrillon-1920-i0003",
+      "page": "« Au pays breton », I (Revue des Deux Mondes, 1920)",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "vire-court"
+        }
+      ],
+      "text": "Vers 1919, Chevrillon gagne à pied, depuis les rochers du bord, la chapelle Sainte-Barbe : démantelée, couverte de lierre, sa cloche partie depuis longtemps, ronces et pommiers sauvages entrés par le porche. Seule la table d'autel, une dalle de pierre scellée au mur, est intacte. Au pied, la fontaine et son lavoir servent encore aux femmes d'une ferme voisine.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Complète l'anecdote « La chapelle de sainte Barbe » (Peyron 1908). Chevrillon la situe « sur l'autre rive » par rapport à un parc à rhododendrons qu'il ne nomme pas : identification de la rive à vérifier avec la fiche (rive de Gouesnach). Note : 6/10 ; trace visible sur place. Titre proposé : « La chapelle Sainte-Barbe en ruine ». Lu sur : https://fr.wikisource.org/wiki/Au_Pays_breton/01"
+    }
+  ],
+  "photos": []
+}

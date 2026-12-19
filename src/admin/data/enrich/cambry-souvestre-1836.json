@@ -1,0 +1,61 @@
+{
+  "infos": [
+    {
+      "id": "cambry-souvestre-1836-i0001",
+      "page": "p. 140-141 env. (catalogue de Cambry, 1795)",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "cathedrale-quimper"
+        }
+      ],
+      "text": "Dans son inventaire de 1795, Cambry décrit la cathédrale au lendemain des saccages : les effigies brisées des anciens évêques gisent sous le grand portail, et la vieille statue équestre de Gradlon « se distingue à peine » au milieu de ces débris. Les stalles sont en pièces, la chaire sculptée de la vie de saint Corentin presque détruite, mais le grand autel de marbre noir veiné de jaune n'a pas été rompu. Il souhaite même qu'on rase les tourelles inachevées des tours et leur « toit pointu couvert de plomb », qu'il juge disgracieux.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Témoignage direct de 1794-1795, à attribuer. Recoupe la statue brisée de 1793. OCR de l'édition 1836 très abîmé à cet endroit : relire le passage avant citation. Note : 7/10. Titre proposé : « Le Gradlon brisé sous le porche ». Lu sur : https://archive.org/details/bub_gb_Rm32310wpkIC"
+    },
+    {
+      "id": "cambry-souvestre-1836-i0002",
+      "page": "p. 140-141 env. (catalogue de Cambry, 1795)",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "cathedrale-quimper"
+        }
+      ],
+      "text": "Cambry note en 1795 que le chœur « dévie d'une quinzaine de pieds vers le nord » par rapport à la nef, une bizarrerie « dont la cause est ignorée ». On croit déjà, écrit-il, que les bâtisseurs ont voulu imiter le Christ en croix qui, selon l'Évangile, « inclina la tête » en rendant l'esprit ; il trouve l'explication vraisemblable sans la tenir pour sûre.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Plus ancienne mention trouvée de l'hypothèse de la tête inclinée, que la fiche cite d'après l'office de tourisme. La fiche dit « les mesures données varient selon les auteurs » : Cambry donne environ 15 pieds (près de 5 m). Note : 6/10 ; trace visible sur place. Titre proposé : « Le chœur penché, déjà en 1795 ». Lu sur : https://archive.org/details/bub_gb_Rm32310wpkIC"
+    },
+    {
+      "id": "cambry-souvestre-1836-i0003",
+      "page": "p. 144 env. (texte de Cambry)",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "locmaria-quimper"
+        }
+      ],
+      "text": "D'après Cambry (1794-1795), la prieure de Locmaria portait la croix d'or et sa place était recherchée. Mais le couvent n'avait que cinq à six mille livres de rentes, dont la moitié passait à défendre ses droits honorifiques : « Les papiers de ce prieuré sont des liasses de procès », résume-t-il.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Témoignage de Cambry (inséré entre guillemets dans l'éd. 1836, absent du t. III de 1799 : probablement son catalogue de 1795). Recoupe la justice du prieuré déjà dans la fiche. Note : 6/10. Titre proposé : « Des liasses de procès ». Lu sur : https://archive.org/details/bub_gb_Rm32310wpkIC"
+    },
+    {
+      "id": "cambry-souvestre-1836-i0004",
+      "page": "2e partie, « Topographie pittoresque », p. 80-81 env.",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "vire-court"
+        }
+      ],
+      "text": "Dans son itinéraire le long de l'Odet (1836), Émile Souvestre conduit le voyageur à la petite chapelle de Bodivit, couverte de lierre : dans son cimetière reposent trois générations de la famille Le Déan, « qui la première introduisit la culture de la pomme de terre en Bretagne », défricha des landes et planta des terres incultes. Il ajoute que leur nom est déjà oublié dans la campagne.",
+      "interet": "faible",
+      "statut": "nouvelle",
+      "note": "Complète « La pomme de terre de Lanroz ». Le « premier en Bretagne » est une affirmation de Souvestre, sûrement excessive : ne pas la reprendre comme un fait (jamais en records). Localisation de Bodivit à vérifier (Plomelin ?). Note : 5/10 ; trace visible sur place. Titre proposé : « Les tombes des Le Déan ». Lu sur : https://archive.org/details/bub_gb_Rm32310wpkIC"
+    }
+  ],
+  "photos": []
+}

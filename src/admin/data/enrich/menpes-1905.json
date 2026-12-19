@@ -1,0 +1,33 @@
+{
+  "infos": [
+    {
+      "id": "menpes-1905-i0001",
+      "page": "p. 142-145",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "pont-aven"
+        }
+      ],
+      "text": "Selon Dorothy Menpes, dont les parents vécurent trois ans à Pont-Aven vers 1880, Julia Guillou laissait souvent de jeunes peintres sans le sou vivre à l'hôtel « pour presque rien » ; son livre de comptes était plein de notes impayées. Femme très forte, elle aurait un jour soulevé un homme pour le porter dehors et le déposer dans la boue. Un ancien officier, la terreur du village, n'obéissait qu'à elle.",
+      "interet": "moyen",
+      "statut": "nouvelle",
+      "note": "Souvenirs de famille rapportés en 1905 : attribuer. Complète « Mademoiselle Julia » et « Des Américains toute l'année ». Note : 6/10 ; trace visible sur place. Titre proposé : « Julia, l'hôtesse qui portait les hommes dehors ». Lu sur : https://archive.org/details/brittany00menp"
+    },
+    {
+      "id": "menpes-1905-i0002",
+      "page": "p. 138-141",
+      "dests": [
+        {
+          "kind": "fiche",
+          "id": "pont-aven"
+        }
+      ],
+      "text": "Vers 1880, d'après les souvenirs des parents de Dorothy Menpes, Pont-Aven était un « champ de bataille » d'écoles : ceux qui peignaient en raies, ceux qui peignaient en points, une école du bitume dont les ombres finissaient par glisser de la toile… On racontait qu'un peintre de saints ne travaillait qu'après trois absinthes et le visage baigné d'éther.",
+      "interet": "faible",
+      "statut": "nouvelle",
+      "note": "Récit humoristique de seconde main ; amusant mais invérifiable dans le détail. Note : 5/10. Titre proposé : « Les « pointillistes » et les « rayistes » ». Lu sur : https://archive.org/details/brittany00menp"
+    }
+  ],
+  "photos": []
+}
