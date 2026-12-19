@@ -97,12 +97,12 @@ export function tipOf(x) {
 
 // Pastilles à côté des boutons de la fiche (logo seul, bulle noire au survol)
 export function ProtectionChips({ place }) {
-  const list = protectionsOf(place).filter((x) => TYPES[x.type]);
+  const list = protGroupsOf(place);
   if (!list.length) return null;
   return list.map((x) => (
-    <span key={x.type + (x.detail || '')} className={`prot-chip prot--${x.type}`} role="img" tabIndex={0} aria-label={tipOf(x)}>
+    <span key={x.key} className={`prot-chip prot--${x.type}`} role="img" tabIndex={0} aria-label={groupTip(x)}>
       <Logo type={x.type} />
-      <span className="prot-tip" role="tooltip">{tipOf(x)}</span>
+      <span className="prot-tip" role="tooltip">{groupTip(x)}</span>
     </span>
   ));
 }
@@ -131,23 +131,53 @@ const MEANS = {
   jardin: "Label de l'État pour les jardins ouverts au public d'intérêt culturel et botanique.",
   ramsar: "Zone humide d'importance internationale (convention de Ramsar).",
 };
-export function protTipInner(x, rich = false) {
-  const t = TYPES[x.type];
-  const name = [t.label, t.sub].filter(Boolean).join(' ');
+// Une ligne « Classé en 1894 » (+ ancienneté et objet protégé sur la fiche) pour une protection
+function protWhen(x, rich) {
   const parts = String(x.detail || '').replace(/^depuis\s+/i, '').split(' · ');
   const year = (parts.find((p) => /\d{4}/.test(p)) || '').match(/\d{4}/)?.[0];
   const what = parts.filter((p) => p && !/\d{4}/.test(p)).join(', ');
   const ago = year ? new Date().getFullYear() - Number(year) : 0;
   const when = year ? `${VERB[x.type] || 'Depuis'} en ${year}${rich && ago > 1 ? ` · il y a ${ago} ans` : ''}` : '';
-  return `<i class="ptip-logo">${logoSvg(x.type, 'dark')}</i><span class="ptip-body"><b>${escapeHtml(name)}</b>`
-    + (when ? `<em>${escapeHtml(when)}</em>` : '')
-    + (rich && what ? `<small class="ptip-what">${escapeHtml(what)}</small>` : '')
-    + (rich && MEANS[x.type] ? `<small class="ptip-means">${escapeHtml(MEANS[x.type])}</small>` : '') + '</span>';
+  return { when, what };
+}
+// x : une protection, ou un groupe { type, items } (plusieurs protections du même logo : une ligne par protection)
+export function protTipInner(x, rich = false) {
+  const items = x.items || [x];
+  const t = TYPES[items[0].type];
+  const same = items.every((i) => i.type === items[0].type);
+  const name = [t.label, same ? t.sub : ''].filter(Boolean).join(' ');
+  let body = '';
+  if (items.length === 1) {
+    const { when, what } = protWhen(items[0], rich);
+    body = (when ? `<em>${escapeHtml(when)}</em>` : '') + (rich && what ? `<small class="ptip-what">${escapeHtml(what)}</small>` : '');
+  } else {
+    // plusieurs protections : « Classé en 1894 (calvaire) », une par ligne
+    body = items.map((i) => {
+      const { when, what } = protWhen(i, rich);
+      const line = [when || [TYPES[i.type].sub].filter(Boolean).join(''), what ? `(${what})` : ''].filter(Boolean).join(' ');
+      return line ? `<em>${escapeHtml(line)}</em>` : '';
+    }).join('');
+  }
+  return `<i class="ptip-logo">${logoSvg(items[0].type, 'dark')}</i><span class="ptip-body"><b>${escapeHtml(name)}</b>`
+    + body
+    + (rich && same && MEANS[items[0].type] ? `<small class="ptip-means">${escapeHtml(MEANS[items[0].type])}</small>` : '') + '</span>';
+}
+// Texte accessible d'un groupe : « Monument historique classé depuis 1894 (calvaire) ; … »
+export const groupTip = (g) => g.items.map(tipOf).join(' ; ');
+// Une entrée par logo : un lieu protégé deux fois au même titre (calvaire et chapelle classés) n'affiche qu'un logo
+export function protGroupsOf(place) {
+  const m = new Map();
+  for (const x of protectionsOf(place).filter((y) => TYPES[y.type])) {
+    const k = iconKey(x.type);
+    if (!m.has(k)) m.set(k, { key: k, type: x.type, items: [] });
+    m.get(k).items.push(x);
+  }
+  return [...m.values()];
 }
 export function protectionBadgesHtml(place) {
-  return protectionsOf(place).filter((x) => TYPES[x.type]).map((x) => {
+  return protGroupsOf(place).map((x) => {
     const svg = logoSvg(x.type);
-    return svg ? `<span class="gm-pop-badge gm-has-pop" tabindex="0" aria-label="${escapeHtml(tipOf(x))}">${svg}<span class="gm-tip gm-tip--prot ptip" role="tooltip">${protTipInner(x)}</span></span>` : '';
+    return svg ? `<span class="gm-pop-badge gm-has-pop" tabindex="0" aria-label="${escapeHtml(groupTip(x))}">${svg}<span class="gm-tip gm-tip--prot ptip" role="tooltip">${protTipInner(x)}</span></span>` : '';
   }).join('');
 }
 // Même info-bulle sur la fiche, avec plus d'informations

@@ -2,7 +2,7 @@
 import { ADDRESSES } from '../../data/addresses.js';
 import { TAGS, grandPaysOf, primaryTagOf, regionOf } from '../../data/meta.js';
 import Icon from '../Icon.jsx';
-import { Logo as ProtLogo, PROT_TYPES, ProtTip, protectionsOf, tipOf } from '../Protections.jsx';
+import { Logo as ProtLogo, PROT_TYPES, ProtTip, protGroupsOf, groupTip } from '../Protections.jsx';
 import { TerritoryFlag } from '../Territory.jsx';
 import TypeIcon from '../TypeIcon.jsx';
 import { MiniMap } from './MiniMap.jsx';
@@ -113,13 +113,13 @@ export function LighthouseSheet({ place }) {
 export function IdStrip({ place }) {
   const region = regionOf(place.id);
   const type = TAGS.find((t) => t.id === primaryTagOf(place));
-  const prots = protectionsOf(place).filter((x) => PROT_TYPES[x.type]);
+  const prots = protGroupsOf(place);
   return (
     <ul className="idstrip" aria-label="En bref">
       {region && <li><span className="idstrip-flag"><TerritoryFlag region={region} /></span>{region.label}</li>}
       <li><MarkerPin size={14} />{place.commune.split(' · ')[0]}</li>
       {type && <li><TypeIcon name={type.type} size={15} />{type.label}</li>}
-      {prots.map((x) => <li key={x.type + (x.detail || '')} className="idstrip-prot"><ProtLogo type={x.type} />{PROT_TYPES[x.type].label}</li>)}
+      {prots.map((x) => <li key={x.key} className="idstrip-prot"><ProtLogo type={x.type} />{PROT_TYPES[x.type].label}</li>)}
     </ul>
   );
 }
@@ -130,7 +130,7 @@ export function IdentityCard({ place, onMap, onGo }) {
   const region = regionOf(place.id);
   const gp = grandPaysOf(region);
   const type = TAGS.find((t) => t.id === primaryTagOf(place));
-  const prots = protectionsOf(place).filter((x) => PROT_TYPES[x.type]);
+  const prots = protGroupsOf(place);
   const commune = place.commune.split(' · ')[0];
   const addr = ADDRESSES[place.id];
   return (
@@ -158,7 +158,7 @@ export function IdentityCard({ place, onMap, onGo }) {
             {/* une seule distinction : son nom (sans « classé / inscrit ») sur une ligne à côté du logo */}
             {prots.length === 1 && <span className={`idc-prot-name ${PROT_TYPES[prots[0].type].label.length > 22 ? 'is-long' : ''}`}>{PROT_TYPES[prots[0].type].label}</span>}
             {prots.map((x) => (
-              <span key={x.type + (x.detail || '')} className="idc-label idc-hover" tabIndex={0} role="img" aria-label={tipOf(x)}>
+              <span key={x.key} className="idc-label idc-hover" tabIndex={0} role="img" aria-label={groupTip(x)}>
                 <ProtLogo type={x.type} />
                 <ProtTip x={x} />
               </span>
