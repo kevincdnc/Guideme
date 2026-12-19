@@ -85,6 +85,7 @@ import b2_bertin_2001 from './bertin-2001.json';
 export const DOCUMENTS = [
   {
     id: 'biet-2020',
+    origin: 'scan', // livre scanné et envoyé par l'équipe
     type: 'Livre',
     title: "Le Finistère d'antan",
     author: 'Marie-Christine Biet',
@@ -113,6 +114,7 @@ export const DOCUMENTS = [
   },
   {
     id: 'ptp-2026',
+    origin: 'scan', // livre scanné et envoyé par l'équipe
     type: 'Livre',
     title: 'Phares en tempête',
     author: 'Jean Guichard (photographies et légendes des tempêtes) et Jean-Christophe Fichou (histoire et documents)',
@@ -139,6 +141,7 @@ export const DOCUMENTS = [
   },
   {
     id: 'qda-2012',
+    origin: 'scan', // livre scanné et envoyé par l'équipe
     type: 'Livre',
     title: "Quimper d'antan",
     author: 'Marie-Christine Biet (texte), Marc Cobac (iconographie)',
@@ -167,6 +170,7 @@ export const DOCUMENTS = [
   },
   {
     id: 'dnz-2000',
+    origin: 'scan', // livre scanné et envoyé par l'équipe
     type: 'Livre',
     title: 'Douarnenez de 1800 à nos jours',
     author: 'Jean-Michel Le Boulanger (préface de Paul Claval, postface de Michel Mazéas)',
@@ -196,6 +200,7 @@ export const DOCUMENTS = [
   },
   {
     id: 'gou-2001',
+    origin: 'scan', // livre scanné et envoyé par l'équipe
     type: 'Livre',
     title: 'Goulien, commune bretonne du cap Sizun. Entre XIXe siècle et IIIe millénaire',
     author: 'Christian Pelras',
@@ -225,6 +230,7 @@ export const DOCUMENTS = [
   },
   {
     id: 'hpb-2002',
+    origin: 'scan', // livre scanné et envoyé par l'équipe
     type: 'Livre',
     title: 'Histoire du Pays bigouden',
     author: 'Serge Duigou et Jean-Michel Le Boulanger (avec Pierre-Jean Berrou, Annick Fleitour, Bernard Tanguy, Françoise Rousseau, Jakez Cornou, Jean-Claude Bodéré ; préface de François Bourgeon, postface de Jean-Pierre Abraham)',
@@ -253,6 +259,7 @@ export const DOCUMENTS = [
   },
   {
     id: 'csz-2014',
+    origin: 'scan', // livre scanné et envoyé par l'équipe
     type: 'Livre',
     title: "Le Cap Sizun, d'Audierne à l'île de Sein",
     author: 'Henri Peuziat',
@@ -281,6 +288,7 @@ export const DOCUMENTS = [
   },
   {
     id: 'mps-2003',
+    origin: 'scan', // livre scanné et envoyé par l'équipe
     type: 'Livre',
     title: 'Les derniers marins-paysans du cap Sizun',
     author: "Jean Kerloc'h, avec Cécile Trémédet",
@@ -307,6 +315,7 @@ export const DOCUMENTS = [
   },
   {
     id: 'rds-1893',
+    origin: 'scan', // livre scanné et envoyé par l'équipe
     type: 'Livre',
     title: "Raz de Sein. Petite histoire de l'île de Sein",
     author: 'Lucien Boulain (mort en 1919 : texte dans le domaine public)',
@@ -333,6 +342,7 @@ export const DOCUMENTS = [
   },
   {
     id: 'cap-2005',
+    origin: 'scan', // livre scanné et envoyé par l'équipe
     type: 'Livre',
     title: "Cap-Sizun. Au pays de la pointe du Raz et de l'île de Sein",
     author: 'Serge Duigou et Jean-Michel Le Boulanger (avec Pierre-Jean Berrou, Annick Fleitour, Pierre Portais, Sylvie Blottière, Bruno Cariou, Paul Cornec, Noël Le Hénaff, Jean-Yves Monnat, Josick Peuziat, Jean-François Simon, Bernard Tanguy, Bernard Thomas)',
@@ -2294,6 +2304,7 @@ export const DOCUMENTS = [
   },
   {
     "id": "bertin-2001",
+    "origin": "scan",
     "type": "Livre",
     "title": "Penn Sardin. Deux siècles de pêche à la sardine",
     "author": "François Bertin (préface de Michel Mazéas, maire honoraire de Douarnenez)",

@@ -243,11 +243,14 @@ function Cover({ doc, size }) {
 
 const SORTS = [['date', "Date d'ajout"], ['note', "Note d'enrichissement"]];
 const added = (doc) => `${doc.scanned}#${String(DOCUMENTS.indexOf(doc)).padStart(3, '0')}`;
+// Filtre de la liste : livres scannés et envoyés par l'équipe (origin: 'scan') ou lus en ligne par Claude
+const ORIGINS = [['', 'Tous', () => true], ['scan', 'Mes scans', (d) => d.origin === 'scan'], ['web', 'Lus en ligne', (d) => d.origin !== 'scan']];
 const fmtDate = (d) => new Date(d).toLocaleDateString('fr-FR', { day: 'numeric', month: 'short', year: 'numeric' });
 
 function Documents({ corpus, ctx, onOpen }) {
   const [sort, setSort] = useState('date');
-  const docs = [...DOCUMENTS].sort((x, y) => (sort === 'note' ? (y.rating?.score ?? -1) - (x.rating?.score ?? -1) : 0) || added(y).localeCompare(added(x)));
+  const [origin, setOrigin] = useState('');
+  const docs = DOCUMENTS.filter((d) => ORIGINS.find(([k]) => k === origin)[2](d)).sort((x, y) => (sort === 'note' ? (y.rating?.score ?? -1) - (x.rating?.score ?? -1) : 0) || added(y).localeCompare(added(x)));
   const lieux = new Set(corpus.infos.concat(corpus.photos).flatMap((x) => x.dests.filter((d) => d.kind === 'lieu').map(keyOf)));
   const fresh = corpus.infos.filter((i) => ctx.links[i.id]?.state === 'todo' || (!ctx.links[i.id] && ctx.novelty[i.id]?.state === 'new')).length;
   return (
@@ -258,7 +261,14 @@ function Documents({ corpus, ctx, onOpen }) {
         ))}
       </div>
       <div className="en-docs-head">
-        <h2 className="en-h2">Documents <em>{DOCUMENTS.length}</em></h2>
+        <h2 className="en-h2">Documents <em>{docs.length}</em></h2>
+        <div className="st-chips" role="group" aria-label="Filtrer les documents">
+          {ORIGINS.map(([k, l, ok]) => (
+            <button key={k} className={origin === k ? 'is-on' : ''} onClick={() => setOrigin(k)}>
+              {l} <span className="en-count">{DOCUMENTS.filter(ok).length}</span>
+            </button>
+          ))}
+        </div>
         <div className="st-seg" role="group" aria-label="Trier les documents">
           {SORTS.map(([k, l]) => <button key={k} className={sort === k ? 'is-on' : ''} onClick={() => setSort(k)}>{l}</button>)}
         </div>
