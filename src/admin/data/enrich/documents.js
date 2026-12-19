@@ -84,6 +84,7 @@ import b2_bertin_2001 from './bertin-2001.json';
 import b3_mdv_1995 from './mdv-1995.json';
 import b3_gal_2005 from './gal-2005.json';
 import b3_lbz_2005 from './lbz-2005.json';
+import b3_glen_2010 from './glen-2010.json';
 
 export const DOCUMENTS = [
   {
@@ -2466,10 +2467,53 @@ export const DOCUMENTS = [
       ]
     },
     "novelty": "Publié : des maisons en pierres debout, du granit pour lest, la mare au vin (Pont-Aven) ; des murs imbibés de saumure, le temps passe comme l'ombre, la fontaine des vents (Concarneau) ; le sonneur de la rue Dom-Morice, Glenmor (Quimperlé). Écarts : Conomor, Pont du Diable, palets, Furic, remparts, musée de la Pêche, Matilin an Dall."
+  },
+  {
+    "id": "glen-2010",
+    "origin": "scan",
+    "type": "Livre",
+    "title": "Les Glénan, histoire d'un archipel",
+    "author": "Louis-Pierre Le Maître (avec Michel Bescond, Nathalie Delliou, Sandrine Derrien-Courtel, Michel Guéguen, Maïwenn Le Borgne et Michel Le Goffic)",
+    "publisher": "Éditions Palantines, coll. « Histoire et géographie contemporaine »",
+    "year": 2010,
+    "pages": 144,
+    "isbn": "978-2-35678-020-1",
+    "scanned": "2026-12-19",
+    "status": "Lu",
+    "missing": "Livre lu en entier (1re éd. 2005, rééd. 2010) ; quelques pages de photos non scannées, sans texte.",
+    "iconography": "Nombreuses photos anciennes et aériennes, plans d'archives : sous droits ou à retrouver aux Archives départementales (70 légendes relevées)",
+    "summary": "L'histoire complète de l'archipel par un enseignant de Concarneau dont les grands-parents gardaient les phares : noms des îles, corsaires et Anglais, fort Cigogne, sècheries et soude, la paroisse Notre-Dame-des-Îles de l'abbé du Marhallac'h, les phares et le sauvetage, les États libres de 1926, le Centre nautique des Glénans, le narcisse et le maërl.",
+    "rating": {
+      "score": 5,
+      "verdict": "La référence sur les Glénan : très riche, sourcée aux archives, pleine d'anecdotes vivantes.",
+      "criteria": [
+        [
+          "Faits neufs pour nos fiches",
+          "259 infos lues, dont 205 neuves, presque toutes pour les Glénan (quelques-unes pour Concarneau)"
+        ],
+        [
+          "Publié sur le site",
+          "5 anecdotes nouvelles (États libres de 1926, la fillette du phare des Moutons, la fausse armée de Rochard, la procession en barques, le Vaurien) et une date ajoutée à la frise"
+        ],
+        [
+          "Matière pour de nouvelles fiches",
+          "Bonne : phare de l'île aux Moutons, île du Loc'h, Penfret, réserve de Saint-Nicolas"
+        ],
+        [
+          "Fiabilité",
+          "Très forte : 25 écarts avec la fiche, recoupés sur le web ; le livre avait raison dans 8 cas, la fiche dans 4, 3 se complètent ; 7 points restent à trancher (réserve)"
+        ],
+        [
+          "Images utilisables",
+          "Aucune directement : à retrouver sur Wikimedia Commons ou aux Archives"
+        ]
+      ]
+    },
+    "novelty": "Publié : les États libres des Glénan, une fillette pour garder le feu, la fausse armée de Rochard, la procession en barques, le Vaurien. Corrigé grâce au recoupement : fort Cigogne déclassé en 1889, La Vénus (et non La Royale), Kerjean en 1648, Viannay en 1946, Drénec en 1952, nom « Les Glénans » (pas 2013), chapelle du Loc'h, pâturage du narcisse, Alja, plus grande île (le Loc'h), Pont-Aven 1809, rocher des Moutons. À trancher : incendie de Penfret, Pangalos Siosif, pardon 1988/1989, décret de 1863, annexe de la mairie, dolmen de Brunec."
   }
 ];
 
-export const DATA = { 'biet-2020': biet2020, 'ptp-2026': ptp2026, 'qda-2012': qda2012, 'dnz-2000': dnz2000, 'gou-2001': gou2001, 'hpb-2002': hpb2002, 'csz-2014': csz2014, 'mps-2003': mps2003, 'rds-1893': rds1893, 'cap-2005': cap2005, 'lcg-bsaf': lcgBsaf, 'cambry-1799': cambry1799, 'frem-1835': frem1835, 'flaubert-1847': flaubert1847, 'ardouin-1895': b_ardouin_1895, 'blackburn-1880': b_blackburn_1880, 'jephson-1859': b_jephson_1859, 'joanne-1881': b_joanne_1881, 'macquoid-1877': b_macquoid_1877, 'marteville-1843': b_marteville_1843, 'palliser-1869': b_palliser_1869, 'phares-1838': b_phares_1838, 'souvestre-1836': b_souvestre_1836, 'souvestre-1845': b_souvestre_1845, 'carmarthen-1694': b_carmarthen_1694, 'ducamp-1882': b_ducamp_1882, 'joanne-1908': b_joanne_1908, 'laborderie-1888': b_laborderie_1888, 'lebraz-1902': b_lebraz_1902, 'legrand-1636': b_legrand_1636, 'lemen-1876': b_lemen_1876, 'levot-1864': b_levot_1864, 'moreau-1857': b_moreau_1857, 'ogee-1778': b_ogee_1778, 'sebillot-1904': b_sebillot_1904, 'abgrall-1904': b_abgrall_1904, 'hare-1895': b_hare_1895, 'juncker-1835': b_juncker_1835, 'saf-1878-1902': b_saf_1878_1902, 'trollope-1840': b_trollope_1840, 'saf-1891': b_saf_1891, 'lemen-1870': b_lemen_1870, 'loth-1890': b_loth_1890, 'luzel-1868': b_luzel_1868, 'luzel-1874': b_luzel_1874, 'luzel-1881': b_luzel_1881, 'sauve-1878': b_sauve_1878, 'sauve-1881': b_sauve_1881, 'villemarque-1867': b_villemarque_1867, 'coste-1861': b_coste_1861, 'delaporte-1913': b_delaporte_1913, 'delioux-1837': b_delioux_1837, 'enpc-phares-1837': b_enpc_phares_1837, 'geffroy-1903': b_geffroy_1903, 'guillemart-1868': b_guillemart_1868, 'legoffic-ame-bretonne': b_legoffic_ame_bretonne, 'saf-1892-1934': b_saf_1892_1934, 'sailing-1877': b_sailing_1877, 'vallaux-1920': b_vallaux_1920, 'chasse-1921': b2_chasse_1921, 'menpes-1905': b2_menpes_1905, 'simmons-1922': b2_simmons_1922, 'infobretagne-textes': b2_infobretagne_textes, 'bsaf-articles-2026': b2_bsaf_articles_2026, 'lebraz-1894': b2_lebraz_1894, 'boulain-1895': b2_boulain_1895, 'chevrillon-1920': b2_chevrillon_1920, 'deguignet-1905': b2_deguignet_1905, 'legrand-1901': b2_legrand_1901, 'cambry-souvestre-1836': b2_cambry_souvestre_1836, 'baudry-1920': b2_baudry_1920, 'revues-savantes-2026': b2_revues_savantes_2026, 'wheeler-1957': b2_wheeler_1957, 'daubuisson-1806': b2_daubuisson_1806, 'delaporte-1905': b2_delaporte_1905, 'lebraz-1923': b2_lebraz_1923, 'bertin-2001': b2_bertin_2001, 'mdv-1995': b3_mdv_1995, 'gal-2005': b3_gal_2005, 'lbz-2005': b3_lbz_2005 };
+export const DATA = { 'biet-2020': biet2020, 'ptp-2026': ptp2026, 'qda-2012': qda2012, 'dnz-2000': dnz2000, 'gou-2001': gou2001, 'hpb-2002': hpb2002, 'csz-2014': csz2014, 'mps-2003': mps2003, 'rds-1893': rds1893, 'cap-2005': cap2005, 'lcg-bsaf': lcgBsaf, 'cambry-1799': cambry1799, 'frem-1835': frem1835, 'flaubert-1847': flaubert1847, 'ardouin-1895': b_ardouin_1895, 'blackburn-1880': b_blackburn_1880, 'jephson-1859': b_jephson_1859, 'joanne-1881': b_joanne_1881, 'macquoid-1877': b_macquoid_1877, 'marteville-1843': b_marteville_1843, 'palliser-1869': b_palliser_1869, 'phares-1838': b_phares_1838, 'souvestre-1836': b_souvestre_1836, 'souvestre-1845': b_souvestre_1845, 'carmarthen-1694': b_carmarthen_1694, 'ducamp-1882': b_ducamp_1882, 'joanne-1908': b_joanne_1908, 'laborderie-1888': b_laborderie_1888, 'lebraz-1902': b_lebraz_1902, 'legrand-1636': b_legrand_1636, 'lemen-1876': b_lemen_1876, 'levot-1864': b_levot_1864, 'moreau-1857': b_moreau_1857, 'ogee-1778': b_ogee_1778, 'sebillot-1904': b_sebillot_1904, 'abgrall-1904': b_abgrall_1904, 'hare-1895': b_hare_1895, 'juncker-1835': b_juncker_1835, 'saf-1878-1902': b_saf_1878_1902, 'trollope-1840': b_trollope_1840, 'saf-1891': b_saf_1891, 'lemen-1870': b_lemen_1870, 'loth-1890': b_loth_1890, 'luzel-1868': b_luzel_1868, 'luzel-1874': b_luzel_1874, 'luzel-1881': b_luzel_1881, 'sauve-1878': b_sauve_1878, 'sauve-1881': b_sauve_1881, 'villemarque-1867': b_villemarque_1867, 'coste-1861': b_coste_1861, 'delaporte-1913': b_delaporte_1913, 'delioux-1837': b_delioux_1837, 'enpc-phares-1837': b_enpc_phares_1837, 'geffroy-1903': b_geffroy_1903, 'guillemart-1868': b_guillemart_1868, 'legoffic-ame-bretonne': b_legoffic_ame_bretonne, 'saf-1892-1934': b_saf_1892_1934, 'sailing-1877': b_sailing_1877, 'vallaux-1920': b_vallaux_1920, 'chasse-1921': b2_chasse_1921, 'menpes-1905': b2_menpes_1905, 'simmons-1922': b2_simmons_1922, 'infobretagne-textes': b2_infobretagne_textes, 'bsaf-articles-2026': b2_bsaf_articles_2026, 'lebraz-1894': b2_lebraz_1894, 'boulain-1895': b2_boulain_1895, 'chevrillon-1920': b2_chevrillon_1920, 'deguignet-1905': b2_deguignet_1905, 'legrand-1901': b2_legrand_1901, 'cambry-souvestre-1836': b2_cambry_souvestre_1836, 'baudry-1920': b2_baudry_1920, 'revues-savantes-2026': b2_revues_savantes_2026, 'wheeler-1957': b2_wheeler_1957, 'daubuisson-1806': b2_daubuisson_1806, 'delaporte-1905': b2_delaporte_1905, 'lebraz-1923': b2_lebraz_1923, 'bertin-2001': b2_bertin_2001, 'mdv-1995': b3_mdv_1995, 'gal-2005': b3_gal_2005, 'lbz-2005': b3_lbz_2005, 'glen-2010': b3_glen_2010 };
 
 // Pays traditionnel d'une commune sans fiche (pour ranger les lieux à créer). Absent : « Autres pays ».
 export const COMMUNE_PAYS = {

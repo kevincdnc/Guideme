@@ -25241,4 +25241,111 @@ export default [
       }
     ]
   },
+  {
+    "id": "glen-incendie-penfret",
+    "place": "archipel-glenan",
+    "type": "note",
+    "title": "À vérifier : Incendie de Penfret : 1976 ou 1977 ?",
+    "text": "Le livre parle d'un feu de lande en août 1976 qui atteint le phare ; Wikipédia cite un feu en 1976 (qui met au jour trois cairns) et les arbres brûlés la nuit du 20 au 21 août 1977. Un seul incendie ou deux ? La fiche dit désormais « à la fin des années 1970 ». Il faudrait la presse de l'époque.",
+    "origin": "Livre « Les Glénan, histoire d'un archipel » (Louis-Pierre Le Maître, Palantines, 2005-2010), décembre 2026",
+    "sources": [
+      {
+        "label": "Louis-Pierre Le Maître et al., Les Glénan, histoire d'un archipel, Palantines, 2005, rééd. 2010"
+      },
+      {
+        "label": "Wikipédia : Archipel des Glénan",
+        "url": "https://fr.wikipedia.org/wiki/Archipel_des_Gl%C3%A9nan"
+      }
+    ]
+  },
+  {
+    "id": "glen-pangalos-equipage",
+    "place": "archipel-glenan",
+    "type": "note",
+    "title": "À vérifier : Pangalos Siosif (1873) : combien d'hommes à bord ?",
+    "text": "Le livre donne 9 hommes d'équipage ; la fiche (d'après Wikipédia) 7 morts et 1 seul survivant, soit 8. Rien de corrigé.",
+    "origin": "Livre « Les Glénan, histoire d'un archipel » (Louis-Pierre Le Maître, Palantines, 2005-2010), décembre 2026",
+    "sources": [
+      {
+        "label": "Louis-Pierre Le Maître et al., Les Glénan, histoire d'un archipel, Palantines, 2005, rééd. 2010"
+      },
+      {
+        "label": "Wikipédia : Archipel des Glénan",
+        "url": "https://fr.wikipedia.org/wiki/Archipel_des_Gl%C3%A9nan"
+      }
+    ]
+  },
+  {
+    "id": "glen-pardon-relance",
+    "place": "archipel-glenan",
+    "type": "note",
+    "title": "À vérifier : Pardon des Glénan relancé en 1988 ou 1989 ?",
+    "text": "Wikipédia et la fiche : 1988, par le recteur de Fouesnant. Le livre et glenan.fr : premier dimanche de septembre 1989 (abbé Louis Bideau). Rien de corrigé.",
+    "origin": "Livre « Les Glénan, histoire d'un archipel » (Louis-Pierre Le Maître, Palantines, 2005-2010), décembre 2026",
+    "sources": [
+      {
+        "label": "Louis-Pierre Le Maître et al., Les Glénan, histoire d'un archipel, Palantines, 2005, rééd. 2010"
+      },
+      {
+        "label": "Wikipédia : Archipel des Glénan",
+        "url": "https://fr.wikipedia.org/wiki/Archipel_des_Gl%C3%A9nan"
+      }
+    ]
+  },
+  {
+    "id": "glen-nom-association",
+    "place": "archipel-glenan",
+    "type": "note",
+    "title": "À vérifier : Nom « Les Glénans » adopté en 1992 ou 1993 ?",
+    "text": "La fiche disait 2013 (faux, corrigé en « début des années 1990 »). Le livre donne 1993 ; une brochure de l'association, vue par extrait, donne 1992. Même écart pour l'automatisation du phare de Penfret : 30 avril 1993 dans la fiche, 1992 selon bateaux.com.",
+    "origin": "Livre « Les Glénan, histoire d'un archipel » (Louis-Pierre Le Maître, Palantines, 2005-2010), décembre 2026",
+    "sources": [
+      {
+        "label": "Louis-Pierre Le Maître et al., Les Glénan, histoire d'un archipel, Palantines, 2005, rééd. 2010"
+      },
+      {
+        "label": "Les Glénans, « Les Glénans… quelle histoire ! » (brochure)"
+      }
+    ]
+  },
+  {
+    "id": "glen-decret-1863",
+    "place": "archipel-glenan",
+    "type": "note",
+    "title": "À vérifier : Décret créant l'adjoint spécial des îles : quelle date ?",
+    "text": "Le livre écrit « 31 juin 1863 », date impossible (peut-être 1873, sous Mac-Mahon). Aucun acte trouvé en ligne.",
+    "origin": "Livre « Les Glénan, histoire d'un archipel » (Louis-Pierre Le Maître, Palantines, 2005-2010), décembre 2026",
+    "sources": [
+      {
+        "label": "Louis-Pierre Le Maître et al., Les Glénan, histoire d'un archipel, Palantines, 2005, rééd. 2010"
+      }
+    ]
+  },
+  {
+    "id": "glen-annexe-mairie",
+    "place": "archipel-glenan",
+    "type": "note",
+    "title": "À vérifier : Annexe de la mairie sur Saint-Nicolas : existe-t-elle toujours ?",
+    "text": "Le livre parle d'une annexe de la mairie de Fouesnant là où accostent les vedettes. Les rapports d'activité de la ville (2018-2019) citent un bâtiment communal sur l'île ; pas de confirmation récente d'un accueil ouvert.",
+    "origin": "Livre « Les Glénan, histoire d'un archipel » (Louis-Pierre Le Maître, Palantines, 2005-2010), décembre 2026",
+    "sources": [
+      {
+        "label": "Louis-Pierre Le Maître et al., Les Glénan, histoire d'un archipel, Palantines, 2005, rééd. 2010"
+      }
+    ]
+  },
+  {
+    "id": "glen-brunec-propriete",
+    "place": "archipel-glenan",
+    "type": "note",
+    "title": "À vérifier : Dolmen de Brunec : propriété privée ou Conservatoire du littoral ?",
+    "text": "Mérimée (PA00089963) : « dolmen avec cairn de l'île Brunec », classé MH le 6 octobre 1978, propriété privée. La fiche range Brunec parmi les terrains du Conservatoire du littoral. Notice peut-être ancienne.",
+    "origin": "Livre « Les Glénan, histoire d'un archipel » (Louis-Pierre Le Maître, Palantines, 2005-2010), décembre 2026",
+    "sources": [
+      {
+        "label": "POP (Mérimée) : dolmen avec cairn de l'île Brunec (PA00089963)",
+        "url": "https://pop.culture.gouv.fr/notice/merimee/PA00089963"
+      }
+    ]
+  },
 ];

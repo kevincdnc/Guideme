@@ -70,3 +70,10 @@ Chacun est aussi une note « À vérifier » dans la réserve de la fiche (Studi
 | Douarnenez | La dalle funéraire de Marguerite Le Nobletz, où l'on posait les enfants lents à marcher, est-elle encore visible à Ploaré ? (détail : note `douarnenez-ploare-dalle-nobletz` dans la réserve) | Paroisse de Douarnenez, Amis de saint Herlé |
 | Douarnenez | La foudre de 1751 sur l'église de Ploaré : de nuit, ou pendant une messe (deux morts selon Cambry) ? (détail : note `douarnenez-ploare-foudre-1751` dans la réserve) | Archives départementales, texte de Cambry (1799) |
 | Allée couverte de Lesconil | Halna du Fretay (1891) parle de « deux immenses monuments mégalithiques de Lesconil » : où est le second ? (détail : note `allee-couverte-lesconil-deux-monuments` dans la réserve) | Mairie de Poullan-sur-Mer, Service régional de l'archéologie |
+| Archipel des Glénan | Incendie de Penfret : 1976 ou 1977 ? (détail : note `glen-incendie-penfret` dans la réserve) | Mairie de Fouesnant, presse locale (Ouest-France, Le Télégramme, archives) |
+| Archipel des Glénan | Pangalos Siosif (1873) : combien d'hommes à bord ? (détail : note `glen-pangalos-equipage` dans la réserve) | Archives départementales (registres de l'Inscription maritime, Concarneau) |
+| Archipel des Glénan | Pardon des Glénan relancé en 1988 ou 1989 ? (détail : note `glen-pardon-relance` dans la réserve) | Paroisse de Fouesnant |
+| Archipel des Glénan | Nom « Les Glénans » adopté en 1992 ou 1993 ? (détail : note `glen-nom-association` dans la réserve) | Les Glénans (association), Phares et balises |
+| Archipel des Glénan | Décret créant l'adjoint spécial des îles : quelle date ? (détail : note `glen-decret-1863` dans la réserve) | Archives départementales du Finistère, mairie de Fouesnant |
+| Archipel des Glénan | Annexe de la mairie sur Saint-Nicolas : existe-t-elle toujours ? (détail : note `glen-annexe-mairie` dans la réserve) | Mairie de Fouesnant |
+| Archipel des Glénan | Dolmen de Brunec : propriété privée ou Conservatoire du littoral ? (détail : note `glen-brunec-propriete` dans la réserve) | Conservatoire du littoral |
