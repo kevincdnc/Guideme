@@ -13,7 +13,7 @@ export default {
   tags: ['ville', 'histoire'],
   title: 'Quimper, capitale de la Cornouaille',
   shortTitle: 'Quimper',
-  commune: 'Quimper · Glazik',
+  commune: 'Quimper · Pays Glazik',
   coords: [-4.1035, 47.9953],
   category: "Ville d'art et d'histoire",
   labels: ["Ville d'art et d'histoire", 'Ville fleurie'],

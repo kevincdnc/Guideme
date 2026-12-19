@@ -12,7 +12,7 @@ export default {
   tags: ['nature'],
   title: "Les gorges du Stangala, le torrent secret de Quimper",
   shortTitle: 'Gorges du Stangala',
-  commune: 'Ergué-Gabéric et Quimper · Glazik',
+  commune: 'Ergué-Gabéric et Quimper · Pays Glazik',
   coords: [-4.05127, 48.03238],
   category: 'Site naturel · Randonnée',
   protections: [{ type: 'site-classe', detail: 'Éperon du Griffonès · 1929' }],

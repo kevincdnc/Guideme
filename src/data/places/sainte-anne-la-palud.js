@@ -14,7 +14,7 @@ export default {
   tags: ['histoire', 'plage'],
   title: 'Sainte-Anne-la-Palud, le pardon de la mer',
   shortTitle: 'Sainte-Anne-la-Palud',
-  commune: 'Plonévez-Porzay · Glazik',
+  commune: 'Plonévez-Porzay · Pays Glazik',
   coords: [-4.2625, 48.1358],
   category: 'Chapelle · Pardon · Dunes',
   labels: [],

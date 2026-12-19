@@ -14,7 +14,7 @@ export default {
   tags: ['histoire'],
   title: 'La cathédrale Saint-Corentin de Quimper',
   shortTitle: 'Cathédrale Saint-Corentin',
-  commune: 'Quimper · Glazik',
+  commune: 'Quimper · Pays Glazik',
   coords: [-4.102168, 47.995602],
   category: 'Cathédrale gothique',
   labels: ['Monument historique', 'Basilique mineure'],

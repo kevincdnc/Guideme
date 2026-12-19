@@ -3096,7 +3096,7 @@
    "dests": [
     {
      "kind": "pays",
-     "id": "glazik"
+     "id": "pays-glazik"
     },
     {
      "kind": "fiche",
@@ -3111,7 +3111,7 @@
    "dests": [
     {
      "kind": "pays",
-     "id": "glazik"
+     "id": "pays-glazik"
     },
     {
      "kind": "fiche",
@@ -3128,7 +3128,7 @@
    "dests": [
     {
      "kind": "pays",
-     "id": "glazik"
+     "id": "pays-glazik"
     }
    ],
    "text": "Les hommes portent veste et gilet bleus gansés de velours noir, le bragou braz (« grand pantalon ») noir l'hiver, en lin ou en métis blanc l'été, une ceinture de cuir à garnitures de cuivre qui montre l'aisance, et des guêtres."
@@ -3139,7 +3139,7 @@
    "dests": [
     {
      "kind": "pays",
-     "id": "glazik"
+     "id": "pays-glazik"
     },
     {
      "kind": "fiche",
@@ -3155,7 +3155,7 @@
    "dests": [
     {
      "kind": "pays",
-     "id": "glazik"
+     "id": "pays-glazik"
     }
    ],
    "text": "Le jour du mariage, les hommes commencent à porter le pantalon long, tandis que les femmes gardent le velours noir et le long tablier brodé d'or ; la carte « Noces d'or de Tad Coz et Mam Coz » (grand-père et grand-mère) est une mise en scène de studio pour touristes."
@@ -6053,7 +6053,7 @@
    "dests": [
     {
      "kind": "pays",
-     "id": "glazik"
+     "id": "pays-glazik"
     }
    ],
    "section": "Les petits métiers › crêpes"
@@ -6304,7 +6304,7 @@
    "dests": [
     {
      "kind": "pays",
-     "id": "glazik"
+     "id": "pays-glazik"
     }
    ],
    "section": "Les costumes",
@@ -6319,7 +6319,7 @@
    "dests": [
     {
      "kind": "pays",
-     "id": "glazik"
+     "id": "pays-glazik"
     }
    ],
    "section": "Les costumes",

@@ -4,6 +4,7 @@
 // chaque ouverture de la page est comptée dans la mesure d'audience (page vue /explorer/).
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { PLACES, TAGS, GRANDS_PAYS, REGIONS, RANK, primaryTagOf } from '../data/placesLight.js';
+import { REGION_ALIASES } from '../data/meta.js';
 import { TAG_BY_ID, ZONE_SUBJECT, countLabel, norm, searchText } from '../lib/listLabels.js';
 import { sized } from '../lib/img.js';
 import { trackCta } from '../lib/track.js';
@@ -19,7 +20,7 @@ const BASE = import.meta.env.BASE_URL;
 const rankOf = (id) => { const i = RANK.indexOf(id); return i < 0 ? 999 : i; };
 const ALL = PLACES.filter((p) => p.available).sort((a, b) => rankOf(a.id) - rankOf(b.id));
 const TERRS = [...GRANDS_PAYS, ...REGIONS];
-const terrOf = (id) => TERRS.find((r) => r.id === id) || null;
+const terrOf = (id) => TERRS.find((r) => r.id === (REGION_ALIASES[id] || id)) || null;
 const inTerr = (r) => (r ? ALL.filter((p) => r.ids.includes(p.id)) : ALL);
 // types dans l'ordre d'affichage : Légendaire d'abord, puis du paysage à la ville
 const TYPE_ORDER = ['legende', 'nature', 'prehistoire', 'phare', 'histoire', 'ville', 'plage', 'port'];

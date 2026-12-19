@@ -2,7 +2,7 @@
 // Wording : « pépite(s) » et la bonne préposition pour chaque territoire (en Cornouaille, à Ouessant, dans l'Aven…)
 const ZONE_IN = { leon: 'dans le Léon', cornouaille: 'en Cornouaille', 'bas-leon': 'dans le Bas Léon', ouessant: 'à Ouessant', 'pays-pagan': 'en Pays Pagan',
   'haut-leon': 'dans le Haut Léon', 'cap-sizun': 'dans le Cap Sizun', 'pays-bigouden': 'en Pays Bigouden', 'penn-sardin': 'en Penn Sardin',
-  aven: "dans l'Aven", glazik: 'dans le Glazik', crozon: "dans la presqu'île de Crozon", poher: 'dans le Poher' };
+  'pays-de-l-aven': "dans le Pays de l'Aven", 'pays-glazik': 'en Pays Glazik', crozon: "dans la presqu'île de Crozon", poher: 'dans le Poher' };
 const inZone = (r) => ZONE_IN[r.id] || `dans le ${r.label}`;
 const pep = (n) => `${n} pépite${n > 1 ? 's' : ''}`;
 // Plugin Vite : après le build, génère les pages statiques lues par les moteurs de recherche
@@ -422,6 +422,13 @@ export default function prerender({ base, site }) {
       }
 
       // ---------- Anciennes fiches fusionnées : page de redirection ----------
+      // anciennes adresses de pays renommés : /pays/aven/ et /aven/ → nouvelle adresse
+      const { REGION_ALIASES } = await import(new URL('../src/data/meta.js', import.meta.url).href + v);
+      for (const [from, to] of Object.entries(REGION_ALIASES)) {
+        for (const [dir, url] of [[path.join('pays', from), `pays/${to}/`], [from, `${to}/`]]) {
+          write(dir, `<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>${BRAND}</title><meta name="robots" content="noindex"><link rel="canonical" href="${site}${url}"><meta http-equiv="refresh" content="0; url=${base}${url}"><script>location.replace('${base}${url}' + location.search + location.hash)</script></head><body><p><a href="${base}${url}">Ce pays a changé d'adresse : continuer</a></p></body></html>\n`);
+        }
+      }
       for (const [from, to] of Object.entries(MOVED)) {
         const dest = `${site}lieu/${to}/`;
         write(path.join('lieu', from), `<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>${BRAND}</title><meta name="robots" content="noindex"><link rel="canonical" href="${dest}"><meta http-equiv="refresh" content="0; url=${base}lieu/${to}/"><script>location.replace('${base}lieu/${to}/' + location.search + location.hash)</script></head><body><p><a href="${base}lieu/${to}/">Cette fiche a rejoint une autre fiche : continuer</a></p></body></html>\n`);

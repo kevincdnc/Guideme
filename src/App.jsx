@@ -18,7 +18,7 @@ const Auth = lazy(() => import('./components/Auth.jsx'));
 import Icon from './components/Icon.jsx';
 import TypeIcon from './components/TypeIcon.jsx';
 import { TYPE_ICONS } from './data/typeIcons.js';
-import { TAGS } from './data/meta.js';
+import { TAGS, REGION_ALIASES } from './data/meta.js';
 // tag d'un lieu (« ville ») → nom de son icône de type (« villes »)
 const typeOfTag = (id) => TAGS.find((t) => t.id === id)?.type || id;
 import Brand, { BrandLoader } from './components/Brand.jsx';
@@ -77,7 +77,8 @@ if (typeof window !== 'undefined') {
 function readLanding() {
   const m = location.pathname.slice(BASE.length - 1).match(/^\/([\w-]+)\/?$/);
   if (!m) return null;
-  const k = m[1].toLowerCase().replace(/-/g, '');
+  const k0 = m[1].toLowerCase();
+  const k = (REGION_ALIASES[k0] || k0).replace(/-/g, '');
   return [...GRANDS_PAYS, ...REGIONS].find((r) => r.id.replace(/-/g, '') === k) || null;
 }
 const LANDING = typeof window !== 'undefined' ? readLanding() : null;

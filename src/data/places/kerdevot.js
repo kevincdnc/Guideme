@@ -13,7 +13,7 @@ export default {
   tags: ['histoire'],
   title: "Kerdévot, la chapelle au retable venu d'Anvers",
   shortTitle: 'Kerdévot',
-  commune: 'Ergué-Gabéric · Glazik',
+  commune: 'Ergué-Gabéric · Pays Glazik',
   coords: [-3.98063, 48.00648],
   category: 'Chapelle · Calvaire · Retable',
   protections: [{ type: 'mh-classe', detail: 'Chapelle et calvaire · 1914' }],

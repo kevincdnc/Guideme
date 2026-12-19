@@ -14,7 +14,7 @@ export default {
   tags: ['nature', 'prehistoire', 'histoire'],
   title: 'Le Menez-Hom, la montagne sentinelle',
   shortTitle: 'Menez-Hom',
-  commune: 'Dinéault · Glazik',
+  commune: 'Dinéault · Pays Glazik',
   coords: [-4.23389, 48.22028],
   category: 'Sommet · Panorama · Landes',
   labels: [],

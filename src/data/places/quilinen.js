@@ -13,7 +13,7 @@ export default {
   tags: ['histoire'],
   title: "Quilinen, le calvaire en étoile et la roue de Fortune",
   shortTitle: 'Quilinen',
-  commune: 'Landrévarzec · Glazik',
+  commune: 'Landrévarzec · Pays Glazik',
   coords: [-4.06599, 48.07934],
   category: 'Chapelle · Calvaire',
   protections: [{ type: 'mh-classe', detail: 'Chapelle, calvaire et fontaine · 1990' }],

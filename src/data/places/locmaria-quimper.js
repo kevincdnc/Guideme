@@ -15,7 +15,7 @@ export default {
   tags: ['histoire', 'port'],
   title: 'Locmaria, le berceau de Quimper',
   shortTitle: 'Locmaria',
-  commune: 'Quimper · Glazik',
+  commune: 'Quimper · Pays Glazik',
   coords: [-4.111899, 47.988389],
   category: 'Quartier historique',
   labels: ['Monument historique', 'Jardin remarquable'],

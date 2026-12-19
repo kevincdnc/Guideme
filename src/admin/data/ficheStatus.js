@@ -8,4 +8,4 @@ export const BALANCED_REGIONS = ['cap-sizun', 'pays-bigouden'];
 export const ENRICHED_EXTRA = [];
 export const BALANCED_EXTRA = [];
 // Ordre des pays dans le Studio : celui dans lequel on les traite ; les autres suivent dans l'ordre de la carte.
-export const REGION_ORDER = ['cap-sizun', 'pays-bigouden', 'penn-sardin', 'aven', 'glazik', 'crozon', 'poher'];
+export const REGION_ORDER = ['cap-sizun', 'pays-bigouden', 'penn-sardin', 'pays-de-l-aven', 'pays-glazik', 'crozon', 'poher'];

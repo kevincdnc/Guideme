@@ -4698,7 +4698,7 @@
 "dests": [
 {
 "kind": "pays",
-"id": "glazik"
+"id": "pays-glazik"
 }
 ],
 "text": "*Glazik* (« petit bleu ») a d'abord désigné le vêtement avant le pays. Explication de l'auteure : les fournisseurs de l'armée à Brest avaient un stock de drap bleu quand le nouveau régime opta pour une autre couleur ; ils en inondèrent le marché de Cornouaille, et les hommes l'adoptèrent pour vestes et gilets, portés avec le *bragou braz*.",
@@ -4710,7 +4710,7 @@
 "dests": [
 {
 "kind": "pays",
-"id": "glazik"
+"id": "pays-glazik"
 }
 ],
 "text": "Les femmes portent des costumes brodés de canetille (fil doré) qui affichent leur rang social."
@@ -5165,7 +5165,7 @@
 "dests": [
 {
 "kind": "pays",
-"id": "glazik"
+"id": "pays-glazik"
 },
 {
 "kind": "finistere"
@@ -5923,7 +5923,7 @@
 "dests": [
 {
 "kind": "pays",
-"id": "glazik"
+"id": "pays-glazik"
 },
 {
 "kind": "territoire",
@@ -6581,7 +6581,7 @@
 },
 {
 "kind": "pays",
-"id": "aven"
+"id": "pays-de-l-aven"
 }
 ],
 "section": "petits métiers"
@@ -8192,7 +8192,7 @@
 },
 {
 "kind": "pays",
-"id": "glazik"
+"id": "pays-glazik"
 }
 ],
 "section": "traditions / pardons"
@@ -8210,7 +8210,7 @@
 },
 {
 "kind": "pays",
-"id": "glazik"
+"id": "pays-glazik"
 }
 ]
 },
@@ -8383,7 +8383,7 @@
 },
 {
 "kind": "pays",
-"id": "glazik"
+"id": "pays-glazik"
 }
 ]
 },
@@ -8954,7 +8954,7 @@
 "dests": [
 {
 "kind": "pays",
-"id": "glazik"
+"id": "pays-glazik"
 }
 ],
 "section": "danses, costumes"
@@ -8969,7 +8969,7 @@
 "dests": [
 {
 "kind": "pays",
-"id": "aven"
+"id": "pays-de-l-aven"
 },
 {
 "kind": "lieu",
@@ -8988,7 +8988,7 @@
 "dests": [
 {
 "kind": "pays",
-"id": "aven"
+"id": "pays-de-l-aven"
 },
 {
 "kind": "lieu",
@@ -9569,7 +9569,7 @@
 "dests": [
 {
 "kind": "pays",
-"id": "glazik"
+"id": "pays-glazik"
 }
 ]
 },

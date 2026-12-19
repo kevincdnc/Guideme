@@ -205,7 +205,7 @@ export const PHARES = [
 // Données gardées pour une future fiche ou une liste de tous les phares du Finistère.
 export const PHARES_SANS_FICHE = [
   phare('phare-penfret', {
-    commune: 'Fouesnant', pays: 'aven', socle: { acces: v('exterieurs'), visite: v('non') }, protections: [{ type: 'mh-inscrit', annee: '2015' }],
+    commune: 'Fouesnant', pays: 'pays-de-l-aven', socle: { acces: v('exterieurs'), visite: v('non') }, protections: [{ type: 'mh-inscrit', annee: '2015' }],
     allumage: v('1838-10-01'), constructionDebut: v('1836'), constructionFin: v('1838'),
     hauteurTour: v(24.25), hauteurFeu: v(38.25), portee: v(20),
     feuCouleurs: v(['rouge']), feuRythme: v('eclats'), feuGroupe: v(1), feuPeriode: v(5),

@@ -867,6 +867,8 @@
   flex-wrap: wrap;
   gap: var(--sp-8);
   padding: var(--sp-12);
+  /* fond plus large que son contenu : les tags des pays s'alignent sur ceux de Léon et Cornouaille */
+  margin-inline: calc(-1 * var(--sp-12));
   border-radius: var(--r-lg);
   background: var(--g-100);
   animation: terr-open .18s ease-out;
@@ -875,7 +877,7 @@
   content: '';
   position: absolute;
   top: -6px;
-  left: var(--ax, 24px);
+  left: calc(var(--ax, 24px) + var(--sp-12));
   width: 12px;
   height: 12px;
   background: inherit;

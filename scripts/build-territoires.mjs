@@ -28,9 +28,9 @@ const PAYS = {
   'pays-bigouden': E('242900702', '242900710'),
   'penn-sardin': E('242900645'), // Douarnenez Communauté
   // Glazik : pays de Quimper, qui couvre aussi le Porzay (carte Geobreizh)
-  glazik: [...new Set([...E('200068120'), ...N('Plonévez-Porzay', 'Plomodiern', 'Saint-Nic', 'Ploéven')])], // Quimper Bretagne Occidentale + Porzay
+  'pays-glazik': [...new Set([...E('200068120'), ...N('Plonévez-Porzay', 'Plomodiern', 'Saint-Nic', 'Ploéven')])], // Quimper Bretagne Occidentale + Porzay
   crozon: E('200066868'), // CC Presqu'île de Crozon-Aulne maritime
-  aven: E('242900769', '242900660', '242900694'), // Concarneau Cornouaille Agglomération, Pays Fouesnantais (Glénan) & Quimperlé Communauté
+  'pays-de-l-aven': E('242900769', '242900660', '242900694'), // Concarneau Cornouaille Agglomération, Pays Fouesnantais (Glénan) & Quimperlé Communauté
   // Poher : Cornouaille intérieure, des monts d'Arrée aux Montagnes Noires (Carhaix, Huelgoat, Brasparts, Trévarez, Pleyben)
   poher: [...E('242900744', '200067197', '242900561'), ...N('Pleyben', 'Lannédern', 'Cloître-Pleyben', 'Lennon')],
 };

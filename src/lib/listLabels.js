@@ -13,7 +13,7 @@ const COUNT_WORDS = {
 const ZONE_IN = {
   leon: 'dans le Léon', cornouaille: 'en Cornouaille', 'bas-leon': 'dans le Bas Léon', ouessant: 'à Ouessant', 'pays-pagan': 'en Pays Pagan',
   'haut-leon': 'dans le Haut Léon', 'cap-sizun': 'dans le Cap Sizun', 'pays-bigouden': 'en Pays Bigouden', 'penn-sardin': 'en Penn Sardin',
-  aven: "dans l'Aven", glazik: 'dans le Glazik', crozon: "dans la presqu'île de Crozon", poher: 'dans le Poher',
+  'pays-de-l-aven': "dans le Pays de l'Aven", 'pays-glazik': 'en Pays Glazik', crozon: "dans la presqu'île de Crozon", poher: 'dans le Poher',
 };
 // Distinction : « 3 Grands Sites de France »
 const PROT_WORDS = {
@@ -42,7 +42,7 @@ export function emptyText({ tag, query }) {
 }
 // Sujet de phrase pour chaque territoire (« Le Cap Sizun », « La Cornouaille », « Ouessant »…)
 export const ZONE_SUBJECT = { leon: 'Le Léon', cornouaille: 'La Cornouaille', 'bas-leon': 'Le Bas Léon', ouessant: 'Ouessant', 'pays-pagan': 'Le Pays Pagan',
-  'haut-leon': 'Le Haut Léon', 'cap-sizun': 'Le Cap Sizun', 'pays-bigouden': 'Le Pays Bigouden', 'penn-sardin': 'Le Penn Sardin', aven: "L'Aven", glazik: 'Le Glazik', crozon: "La presqu'île de Crozon", poher: 'Le Poher' };
+  'haut-leon': 'Le Haut Léon', 'cap-sizun': 'Le Cap Sizun', 'pays-bigouden': 'Le Pays Bigouden', 'penn-sardin': 'Le Penn Sardin', 'pays-de-l-aven': "Le Pays de l'Aven", 'pays-glazik': 'Le Pays Glazik', crozon: "La presqu'île de Crozon", poher: 'Le Poher' };
 export function countLabel(tag, n, query) {
   const many = n > 1;
   if (query?.trim()) return many ? 'pépites trouvées' : 'pépite trouvée';
@@ -56,7 +56,7 @@ export function countLabel(tag, n, query) {
 export const norm = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 export const searchText = (p) => norm([p.title, p.shortTitle, p.commune, p.category, ...(p.tags || []).map((id) => TAG_BY_ID[id]?.label)].join(' '));
 
-// « du Cap Sizun », « de la Cornouaille », « de l'Aven », « d'Ouessant » (liens de territoire : guideme.bzh/<id>/)
+// « du Cap Sizun », « de la Cornouaille », « du Pays de l'Aven », « d'Ouessant » (liens de territoire : guideme.bzh/<id>/)
 export function zoneDe(id) {
   const s = ZONE_SUBJECT[id];
   if (!s) return '';
