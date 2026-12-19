@@ -74,12 +74,18 @@ export default {
  },
  "pointe-du-millier": {
   "hero": {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Maison_phare_de_la_pointe_du_Millier_1.jpg/1280px-Maison_phare_de_la_pointe_du_Millier_1.jpg",
-   "alt": "La maison-phare : la tour du feu est à demi encastrée dans la façade.",
-   "credit": "Calcineur, CC BY-SA 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Maison_phare_de_la_pointe_du_Millier_1.jpg"
+   "src": "/photos/pointe-du-millier-unsplash-1.webp",
+   "alt": "La maison-phare du Millier posée sur la pointe, face à la baie de Douarnenez.",
+   "credit": "Juliann Hervio, Unsplash",
+   "page": "https://unsplash.com/photos/5tFtphCFcvE"
   },
   "photos": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Maison_phare_de_la_pointe_du_Millier_1.jpg/1280px-Maison_phare_de_la_pointe_du_Millier_1.jpg",
+    "caption": "La maison-phare : la tour du feu est à demi encastrée dans la façade.",
+    "credit": "Calcineur, CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Maison_phare_de_la_pointe_du_Millier_1.jpg"
+   },
    {
     "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/262_Pointe_du_Millier.jpg/1280px-262_Pointe_du_Millier.jpg",
     "caption": "La pointe du Millier et sa maison-phare au-dessus de la baie de Douarnenez",
@@ -120,12 +126,6 @@ export default {
     "caption": "La « barque » de saint Conogan : huit mètres de granit, une vingtaine de tonnes.",
     "credit": "Raphodon, CC BY-SA 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Barque_de_St_Conogan.JPG"
-   },
-   {
-    "src": "photos/pointe-du-millier-unsplash-1.webp",
-    "caption": "La maison-phare du Millier posée sur la pointe, face à la baie de Douarnenez.",
-    "credit": "Juliann Hervio, Unsplash",
-    "page": "https://unsplash.com/photos/5tFtphCFcvE"
    }
   ],
   "coverOrdered": true
