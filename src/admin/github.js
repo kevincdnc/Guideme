@@ -83,9 +83,11 @@ export async function publish(s, drafts, names, base) {
   const published = await readPublished(s, head);
   const tree = [];
   const nextDrafts = {};
+  const localSrc = {}; // adresse définitive → image locale, pour l'affichage avant la mise en ligne
   for (const [id, d] of Object.entries(drafts)) {
     const out = { ...d };
     const shown = { ...d };
+    const moved = {};
     const fix = async (x) => {
       if (!x || typeof x.src !== 'string' || !x.src.startsWith('data:')) return [x, x];
       const [meta, data] = x.src.split(',');
@@ -94,6 +96,8 @@ export async function publish(s, drafts, names, base) {
       const blob = await gh(s, '/git/blobs', { method: 'POST', body: JSON.stringify({ content: data, encoding: 'base64' }) });
       tree.push({ path: `public/${name}`, mode: '100644', type: 'blob', sha: blob.sha });
       const { local, ...rest } = x; // eslint-disable-line no-unused-vars
+      localSrc[base + name] = x.src;
+      moved[x.src] = name;
       return [{ ...rest, src: name }, { ...rest, src: base + name }];
     };
     if (d.hero) [out.hero, shown.hero] = await fix(d.hero);
@@ -101,6 +105,16 @@ export async function publish(s, drafts, names, base) {
       const pairs = await Promise.all(d.photos.map(fix));
       out.photos = pairs.map((p) => p[0]);
       shown.photos = pairs.map((p) => p[1]);
+    }
+    if (d.archives) {
+      const pairs = await Promise.all(d.archives.map(fix));
+      out.archives = pairs.map((p) => p[0]);
+      shown.archives = pairs.map((p) => p[1]);
+    }
+    // ordre de la galerie : les images locales prennent leur adresse définitive
+    if (d.galleryOrder) {
+      out.galleryOrder = d.galleryOrder.map((x) => moved[x] || x);
+      shown.galleryOrder = d.galleryOrder.map((x) => (moved[x] ? base + moved[x] : x));
     }
     published[id] = { ...(published[id] || {}), ...out };
     nextDrafts[id] = shown;
@@ -112,7 +126,7 @@ export async function publish(s, drafts, names, base) {
   const message = `Admin : ${names.length > 1 ? `${names.length} fiches` : 'fiche'} ${names.join(', ')}\n\nPublié depuis l'admin (/admin).`;
   const c = await gh(s, '/git/commits', { method: 'POST', body: JSON.stringify({ message, tree: newTree.sha, parents: [head] }) });
   await gh(s, `/git/refs/heads/${s.branch}`, { method: 'PATCH', body: JSON.stringify({ sha: c.sha, force: false }) });
-  return { sha: c.sha, url: `https://github.com/${s.repo}/commit/${c.sha}`, drafts: nextDrafts };
+  return { sha: c.sha, url: `https://github.com/${s.repo}/commit/${c.sha}`, drafts: nextDrafts, localSrc };
 }
 
 // État de la mise en ligne (si la clé a le droit « Actions : Read ») : 'queued' | 'in_progress' | 'success' | 'failure' | null

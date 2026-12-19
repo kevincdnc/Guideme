@@ -1,6 +1,7 @@
 // Finition d'une fiche (photos principales remplacées, publications du Studio, brouillons en aperçu,
 // sous-région, durée de lecture) : commune à la liste complète (places.js) et au chargement d'une
 // seule fiche dans l'app (placeLoader.js).
+import { withLocalSrc } from '../lib/localSrc.js';
 import { HERO_OVERRIDES, DROP_OLD_HERO } from './heroOverrides.js';
 import { REGIONS } from './meta.js';
 import PUBLISHED from './studioPublished.js';
@@ -29,6 +30,8 @@ export function withPublished(p) {
   const q = { ...p, ...o };
   if (o.hero) q.hero = fixSrc(o.hero);
   if (o.photos) q.photos = o.photos.map(fixSrc);
+  if (o.archives) q.archives = o.archives.map(fixSrc);
+  if (o.galleryOrder) q.galleryOrder = o.galleryOrder.map((s) => (/^photos\//.test(s) ? BASE_URL + s : s));
   return q;
 }
 
@@ -37,7 +40,7 @@ export function withDrafts(list) {
   if (typeof window === 'undefined' || !/[?&]preview=1/.test(window.location.search)) return list;
   let drafts = {};
   try { drafts = JSON.parse(window.localStorage.getItem('guideme:studio:drafts') || '{}'); } catch { /* ignore */ }
-  return list.map((p) => (drafts[p.id] ? { ...p, ...drafts[p.id] } : p));
+  return list.map((p) => withLocalSrc(drafts[p.id] ? { ...p, ...drafts[p.id] } : p));
 }
 
 // Nouvelle photo principale ; l'ancienne passe en tête des autres photos

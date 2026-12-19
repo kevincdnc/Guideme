@@ -1,5 +1,6 @@
 // Studio GuideMe.bzh (/admin) : back-office pour corriger les fiches, comparer les listes de spots
 // et, plus tard, suivre l'audience. Pas de compte pour l'instant (un seul utilisateur).
+import { saveLocalSrc, clearLocalSrc, withLocalSrc } from '../lib/localSrc.js';
 import { orderGallery } from '../lib/gallery.js';
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { PLACES, REGIONS, TAGS } from '../data/places.js';
@@ -19,6 +20,8 @@ import { REGION_ORDER } from './data/ficheStatus.js';
 import { Reserve, ideasOf, pendingCount } from './Reserve.jsx';
 import { Pending, pendingInfos } from './Pending.jsx';
 import { sectionImages, imagePool } from '../lib/sectionImages.js';
+// image affichée : l'image locale tant que le fichier publié n'est pas encore en ligne
+const shownSrc = (src) => withLocalSrc({ hero: { src } }).hero.src;
 
 // Onglets App : chargés à la demande (ils embarquent le client Supabase)
 const AppStats = lazy(() => import('./AppStats.jsx'));
@@ -185,6 +188,7 @@ function Fiches() {
     setPub({ phase: 'publishing' });
     try {
       const r = await publish(gh, drafts, names, BASE);
+      saveLocalSrc(r.localSrc || {});
       setDrafts(r.drafts); writeDrafts(r.drafts);
       const p = { sha: r.sha, url: r.url, ids, snap: r.drafts, at: Date.now() };
       try { localStorage.setItem(PENDING_KEY, JSON.stringify(p)); } catch { /* ignore */ }
@@ -197,7 +201,7 @@ function Fiches() {
   useEffect(() => {
     if (pub.phase !== 'done' || !pub.sha || pub.deploy?.state === 'success' || pub.deploy?.state === 'failure') return undefined;
     let alive = true;
-    const tick = async () => { const st = await deployStatus(gh, pub.sha); if (alive && st) setPub((x) => ({ ...x, deploy: st })); };
+    const tick = async () => { const st = await deployStatus(gh, pub.sha); if (st?.state === 'success') clearLocalSrc(); if (alive && st) setPub((x) => ({ ...x, deploy: st })); };
     tick();
     const t = setInterval(tick, 15000);
     return () => { alive = false; clearInterval(t); };
@@ -279,10 +283,18 @@ function Fiches() {
             <button className="st-btn st-btn--ghost st-btn--icon" onClick={() => setShowGh(true)} title="Réglages de publication (clé GitHub)" aria-label="Réglages de publication">
               <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="3" /><path d="M19.4 15a1.7 1.7 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.8-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1.1-1.5 1.7 1.7 0 00-1.8.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.8 1.7 1.7 0 00-1.5-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.5-1.1 1.7 1.7 0 00-.3-1.8l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.8.3H9a1.7 1.7 0 001-1.5V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.8-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.8V9a1.7 1.7 0 001.5 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z" /></svg>
             </button>
-            <button className="st-btn st-btn--primary" disabled={!toPublish.length || pub.phase === 'publishing'} onClick={() => doPublish()}
-              title={toPublish.length ? 'Enregistre tes modifications sur le site' : 'Aucune modification à publier'}>
-              {pub.phase === 'publishing' ? 'Publication…' : toPublish.length ? `Publier${toPublish.length > 1 ? ` (${toPublish.length})` : ''}` : 'Publier'}
-            </button>
+            {/* retour sur le bouton : publication en cours, puis publié (mise en ligne en attente), puis en ligne */}
+            {(() => {
+              const sent = pub.phase === 'done' && !toPublish.length;
+              const st = pub.phase === 'publishing' ? 'busy' : sent ? (pub.deploy?.state === 'success' ? 'live' : pub.deploy?.state === 'failure' ? 'fail' : 'wait') : null;
+              return (
+                <button className={`st-btn st-btn--primary ${st ? `st-btn--pub-${st}` : ''}`} disabled={!toPublish.length || pub.phase === 'publishing'} onClick={() => doPublish()}
+                  title={toPublish.length ? 'Enregistre tes modifications sur le site' : 'Aucune modification à publier'}>
+                  {st === 'busy' ? 'Publication…' : st === 'wait' ? '✓ Publié · en attente de mise en ligne' : st === 'live' ? '✓ En ligne' : st === 'fail' ? 'Mise en ligne échouée'
+                    : toPublish.length ? `Publier${toPublish.length > 1 ? ` (${toPublish.length})` : ''}` : 'Publier'}
+                </button>
+              );
+            })()}
           </div>
         </header>
         {pub.phase === 'error' && <div className="st-banner st-banner--err"><b>La publication n'a pas abouti :</b> {pub.msg}. Tes modifications sont toujours là. <button className="st-link" onClick={() => setShowGh(true)}>Vérifier la clé</button></div>}
@@ -458,7 +470,7 @@ function Photos({ value, onChange }) {
             onDrop={(e) => { e.preventDefault(); if (drag != null) move(drag, i); setDrag(null); setOver(null); }}
             onDragEnd={() => { setDrag(null); setOver(null); }}
             onClick={() => setSel(i === sel ? null : i)}>
-            <img src={ph.src} alt="" loading="lazy" />
+            <img src={shownSrc(ph.src)} alt="" loading="lazy" />
             <span className="st-ph-n">{i + 1}</span>
             {(() => { const r = rightsOf(ph); return <span className={`st-ph-rights is-${r.level}`} title={`${RIGHTS[r.level].label} · ${r.note}`} aria-label={RIGHTS[r.level].label} />; })()}
             {role(i) && <span className="st-ph-role">{role(i)}</span>}
@@ -573,7 +585,7 @@ function SectionPhoto({ place, section, onChange }) {
           <button className={mode === 'none' ? 'is-on' : ''} onClick={() => onChange(false)} title="Aucune photo">Aucune</button>
           {pool.map((ph) => (
             <button key={ph.src} className={`st-secph-th ${mode === 'fixe' && cur?.src === ph.src ? 'is-on' : ''}`} onClick={() => onChange(ph.src)} title={ph.caption}>
-              <img src={ph.src} alt="" loading="lazy" />
+              <img src={shownSrc(ph.src)} alt="" loading="lazy" />
             </button>
           ))}
         </div>

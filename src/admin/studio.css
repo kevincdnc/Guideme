@@ -110,7 +110,12 @@ code { font-family: var(--font); }
 h1 .st-tag { margin-left: var(--sp-12); }
 .st-pill { display: inline-flex; align-items: center; height: 24px; padding: 0 var(--sp-8); border-radius: var(--r-round); background: var(--st-hover); color: var(--st-ok); font-size: var(--fs-sm); font-weight: var(--fw-semibold); white-space: nowrap; }
 .st-pill--draft { color: var(--st-wait); }
-.st-pill--ok { color: var(--blue-100); }
+.st-pill--ok { color: var(--st-ok); }
+/* bouton Publier : retour après le clic (en attente de mise en ligne, puis en ligne) */
+.st-editor .st-btn--primary.st-btn--pub-busy:disabled,
+.st-editor .st-btn--primary.st-btn--pub-wait:disabled { background: var(--y-200); color: var(--g-900); }
+.st-editor .st-btn--primary.st-btn--pub-live:disabled { background: var(--st-ok); color: var(--g-0); }
+.st-editor .st-btn--primary.st-btn--pub-fail:disabled { background: var(--st-ko); color: var(--g-0); }
 .st-dot { flex: none; display: inline-block; width: 8px; height: 8px; border-radius: var(--r-round); background: var(--st-wait); }
 .st-dot--ok { background: var(--st-ok); }
 .st-dot--wait { background: var(--st-wait); }
