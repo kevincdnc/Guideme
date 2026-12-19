@@ -1114,6 +1114,981 @@
    "interet": "faible",
    "statut": "nouveau",
    "note": "Début du chapitre suivant, contexte."
+  },
+  {
+   "id": "gal-2005-i0101",
+   "page": "p. 12",
+   "dests": [],
+   "text": "Une pièce d'or grecque frappée à Cyrène (Libye actuelle) entre 322 et 315 avant J.-C. a été ramassée sur l'estran à Lampaul-Ploudalmézeau : c'est la plus connue des trouvailles qui confirment les voyages antiques vers les côtes de l'Ouest (Himilcon, Pythéas).",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Hors zones prioritaires (Léon). Aucune mention dans les fiches."
+  },
+  {
+   "id": "gal-2005-i0102",
+   "page": "p. 13",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "tronoen"
+    }
+   ],
+   "text": "Parmi les tout premiers objets venus de Méditerranée en Armorique, Galliou cite deux pièces de Tronoën, à Saint-Jean-Trolimon : un casque de fer recouvert d'une feuille de bronze, de style italo-celtique, et une œnochoé (cruche à vin) étrusque du Ve siècle avant J.-C.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Fiche tronoen : armes gauloises mutilées (du Chatellier), rien sur le casque italo-celtique ni sur la cruche étrusque. Objets conservés au musée d'Archéologie nationale (Saint-Germain-en-Laye) selon les sources usuelles, à vérifier : le livre ne le dit pas."
+  },
+  {
+   "id": "gal-2005-i0103",
+   "page": "p. 13",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "rochers-saint-guenole"
+    },
+    {
+     "kind": "fiche",
+     "id": "pointe-de-la-torche"
+    }
+   ],
+   "text": "Des fibules (broches) antérieures au VIe siècle avant J.-C., venues du monde méditerranéen, ont été trouvées aux environs de la pointe de Penmarc'h.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Lieu imprécis (« environs de la pointe de Penmarc'h »)."
+  },
+  {
+   "id": "gal-2005-i0104",
+   "page": "p. 13 et 257",
+   "dests": [],
+   "text": "Une statuette d'Hercule italo-étrusque des IIIe-IIe siècles avant J.-C., accompagnée de statuettes de chevaux en bronze, a été découverte à Cast (Finistère).",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Cast, près de Châteaulin : pas de fiche."
+  },
+  {
+   "id": "gal-2005-i0105",
+   "page": "p. 16-17",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimper"
+    },
+    {
+     "kind": "fiche",
+     "id": "locmaria-quimper"
+    }
+   ],
+   "text": "Au Ier siècle avant J.-C., les amphores de vin italien (type Dressel I, une centaine de sites armoricains) arrivaient dans quelques « ports d'éclatement » avant d'être redistribuées : Quimper en faisait partie, avec Quiberon, Le Yaudet et Alet.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Complète locmaria-quimper (« on y décharge du vin ») : le port existait déjà avant la conquête."
+  },
+  {
+   "id": "gal-2005-i0106",
+   "page": "p. 17",
+   "dests": [],
+   "text": "Des amphores vinaires de 100-50 avant J.-C. ont été trouvées dans de petits « fortins » gaulois à Meilars (Confort-Meilars) et Plogastel-Saint-Germain, et dans des fermes de Plonévez-du-Faou et Saint-Évarzec.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Pas de fiche Confort-Meilars."
+  },
+  {
+   "id": "gal-2005-i0107",
+   "page": "p. 58",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-van"
+    },
+    {
+     "kind": "fiche",
+     "id": "baie-des-trepasses"
+    }
+   ],
+   "text": "Pour Galliou, l'une des trois grandes routes romaines d'Armorique, la plus ancienne sans doute, partait de Nantes vers le nord-ouest, passait par Vannes, Hennebont, Quimperlé et Quimper, et aboutissait à l'extrémité du Cap Sizun, près du « grand établissement » de Trouguer (Cléden-Cap-Sizun).",
+   "interet": "fort",
+   "statut": "deja",
+   "note": "Réserve « La voie romaine de la pointe du Van » (Pelras) et réserve n° 8349 (voie venue de Quimper par Douarnenez) ; légende « Les lépreux de la voie romaine » (baie-des-trepasses). Galliou ajoute le tracé complet depuis Nantes : complément qui peut renforcer la réserve."
+  },
+  {
+   "id": "gal-2005-i0108",
+   "page": "p. 58",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "camaret-tour-vauban"
+    },
+    {
+     "kind": "fiche",
+     "id": "pointe-de-pen-hir"
+    }
+   ],
+   "text": "L'axe central de l'Armorique romaine, de Le Mans à Carhaix par Rennes, se prolongeait sans doute jusqu'à la pointe ouest du Finistère, aux environs de Camaret.",
+   "interet": "faible",
+   "statut": "deja",
+   "note": "Fiche pointe-de-dinan : voie par Kerloc'h vers Camaret (Wikipédia, note 3)."
+  },
+  {
+   "id": "gal-2005-i0109",
+   "page": "p. 59",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimper"
+    }
+   ],
+   "text": "Quimper était un nœud routier : dix voies romaines y convergeaient, presque autant que vers les capitales Rennes et Carhaix ; une liaison Morlaix-Quimper traversait la péninsule.",
+   "interet": "moyen",
+   "statut": "nouveau"
+  },
+  {
+   "id": "gal-2005-i0110",
+   "page": "p. 99 et 110",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    },
+    {
+     "kind": "fiche",
+     "id": "quimper"
+    },
+    {
+     "kind": "fiche",
+     "id": "locmaria-quimper"
+    }
+   ],
+   "text": "Douarnenez et Quimper comptent parmi les rares « petites villes » de l'Armorique romaine (avec Alet, Kérilien et Locmariaquer) : pour Galliou, c'étaient des chefs-lieux de pagus (canton) au statut de vicus, où siégeaient des magistrats élus et un sanctuaire du culte impérial.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Le livre annonce « six agglomérations » mais n'en nomme que cinq."
+  },
+  {
+   "id": "gal-2005-i0111",
+   "page": "p. 103",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "On ignore le nom antique de Douarnenez. La petite ville romaine n'occupait que le nord du promontoire actuel ; elle était bornée au sud par une nécropole, en partie fouillée sous le n° 12 de la rue Jean-Jaurès.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "cap-2005 / dnz-2000 citent la rue Jean-Jaurès (à vérifier s'il s'agit de la même nécropole)."
+  },
+  {
+   "id": "gal-2005-i0112",
+   "page": "p. 103",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    },
+    {
+     "kind": "fiche",
+     "id": "pointe-du-van"
+    }
+   ],
+   "text": "La rue Jean-Jaurès, à Douarnenez, suit le tracé d'une voie antique qui allait rejoindre, à deux kilomètres au sud-ouest, la grande route Carhaix-pointe du Van : c'était l'épine dorsale de la petite ville romaine, recoupée par des rues perpendiculaires.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Trace encore lisible sur place : une rue d'aujourd'hui sur une voie romaine."
+  },
+  {
+   "id": "gal-2005-i0113",
+   "page": "p. 103",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Des quartiers entiers de la Douarnenez antique (rue de la Marine, bas de la rue de Poullan) étaient occupés par les ateliers de salaison de poisson.",
+   "interet": "moyen",
+   "statut": "nouveau"
+  },
+  {
+   "id": "gal-2005-i0114",
+   "page": "p. 103 et 255",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "À la pointe du Guet, à Douarnenez, plusieurs édifices romains, dont un orné d'une mosaïque, ont livré une statuette de déesse-mère de 45 cm et un bas-relief représentant probablement le dieu gaulois Ésus ; deux chapiteaux corinthiens ont aussi été trouvés place des Pêcheurs.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Esus apparaît seulement dans mdv-1995, qda-2012 et la réserve, pas dans la fiche douarnenez. Galliou p. 255 : « probablement Esus » ; déesse-mère « en pierre blanche »."
+  },
+  {
+   "id": "gal-2005-i0115",
+   "page": "p. 103",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "À Trogouzel, à deux kilomètres au sud de la côte, à l'angle de deux voies anciennes, se dressait un grand temple romano-celtique, en partie exploré par M. Clément.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Seulement dans mdv-1995."
+  },
+  {
+   "id": "gal-2005-i0116",
+   "page": "p. 103",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    },
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    }
+   ],
+   "text": "Les établissements antiques s'égrenaient sur les deux rives de la ria de Pouldavid, tous liés d'une manière ou d'une autre aux salaisons ; les Plomarc'h (une vingtaine de cuves, un Hercule en marbre de Carrare) et le Ris (une dizaine de bassins, thermes, mosaïques, dédicace à Neptune Hippius) étaient parmi les plus riches.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Fiches plomarch et douarnenez (anecdote « Des thermes décorés de coquillages »)."
+  },
+  {
+   "id": "gal-2005-i0117",
+   "page": "p. 104",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    },
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    }
+   ],
+   "text": "Selon Galliou, la richesse de la Douarnenez antique, fondée sur le sel, les salaisons et le commerce, attira des citoyens romains venus de Narbonnaise ou d'Italie.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Fiche plomarch : « Le premier Douarneniste connu » (Caius Varenius Varus)."
+  },
+  {
+   "id": "gal-2005-i0118",
+   "page": "p. 104",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "ile-tristan"
+    },
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Pour Galliou, la ville de Douarnenez naît probablement à la fin de l'indépendance gauloise ou au tout début de l'époque romaine, comme le montrent les monnaies gauloises et d'Auguste trouvées sur l'île Tristan ; elle ne se développe vraiment qu'aux IIe et IIIe siècles.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Fiche ile-tristan : monnaies gauloises et romaines (Le Guillou-Penanros). Galliou en tire la date de naissance de la ville : complément."
+  },
+  {
+   "id": "gal-2005-i0119",
+   "page": "p. 104-105",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    },
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Après l'effondrement des salaisons à la fin du IIIe siècle, Douarnenez continue de recevoir au IVe siècle des céramiques d'Argonne, d'Aquitaine et même d'Afrique du Nord : une amphore de Byzacène (Tunisie actuelle) a été trouvée aux Plomarc'h.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Fiche plomarch cite la vaisselle d'Argonne du IVe siècle, pas l'amphore africaine."
+  },
+  {
+   "id": "gal-2005-i0120",
+   "page": "p. 105",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Dans le cercueil de plomb de la rue Fontenelle (1884), les épingles à cheveux en jais avaient été façonnées à York (Eburacum), en Bretagne insulaire, au IVe siècle ; pour Galliou, c'est le seul indice sûr que la vie urbaine ait continué à Douarnenez après la crise de la fin du IIIe siècle.",
+   "interet": "fort",
+   "statut": "deja",
+   "note": "Fiche douarnenez, anecdote « La dame au cercueil de plomb » (note 8) : ne dit ni York ni IVe siècle (« fin de l'Antiquité »). Complément fort pour la même anecdote."
+  },
+  {
+   "id": "gal-2005-i0121",
+   "page": "p. 105",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimper"
+    },
+    {
+     "kind": "fiche",
+     "id": "locmaria-quimper"
+    }
+   ],
+   "text": "La marée remonte la ria de l'Odet sur les seize kilomètres qui séparent Quimper de la côte : la ville antique est née là où un itinéraire gaulois, de la région de Saint-Brieuc à la pointe sud-ouest du Finistère, franchissait la rivière à gué.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Fiche quimper : « la marée remonte jusqu'au centre-ville » (sans le gué antique)."
+  },
+  {
+   "id": "gal-2005-i0122",
+   "page": "p. 105",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "locmaria-quimper"
+    }
+   ],
+   "text": "Galliou rappelle qu'on ne connaît pas le nom antique de Quimper : celui d'Aquilonia n'est attesté qu'au XIe siècle et aucun texte antique ne le cite.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Fiche locmaria-quimper (« à prendre avec prudence », charte vers 1022) : concordant."
+  },
+  {
+   "id": "gal-2005-i0123",
+   "page": "p. 105",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimper"
+    },
+    {
+     "kind": "fiche",
+     "id": "locmaria-quimper"
+    }
+   ],
+   "text": "Dès l'époque gauloise (La Tène), les hauteurs de Quimper étaient habitées : retranchement à triple enceinte à Kercaradec, bas fourneaux à Kermoysan, souterrain à la Tourelle et sanctuaire à Parc-ar-Groas sur le Frugy, villages enclos au Braden ; un port à vin se développait peut-être déjà dans la plaine de Locmaria.",
+   "interet": "moyen",
+   "statut": "nouveau"
+  },
+  {
+   "id": "gal-2005-i0124",
+   "page": "p. 105-106",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "locmaria-quimper"
+    }
+   ],
+   "text": "La ville romaine de Locmaria s'étendait sur environ 1 km² dans la plaine entre l'Odet et les pentes ouest du Frugy, d'après Galliou.",
+   "interet": "fort",
+   "statut": "contradiction",
+   "note": "Fiche locmaria-quimper : « une petite ville d'une quinzaine d'hectares ». 1 km² = 100 ha. Vérifier la source de la fiche (Le Bihan ?) avant de trancher."
+  },
+  {
+   "id": "gal-2005-i0125",
+   "page": "p. 106",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "locmaria-quimper"
+    }
+   ],
+   "text": "Les fouilles de la Pouponnière et du jardin Fouillen (rues du Frugy, Michelet, Haute, du Chanoine-Moreau) montrent un quartier de maisons de terre et de bois, d'ateliers (tissage, bronze, poterie, tuiles) et d'entrepôts, organisé régulièrement à partir du IIe siècle ; le port antique était sans doute près du Banellou.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Les bâtiments de pierre y étaient rares : à rapprocher du « forum » cité par la fiche, que Galliou ne mentionne pas pour Quimper."
+  },
+  {
+   "id": "gal-2005-i0126",
+   "page": "p. 106",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "locmaria-quimper"
+    }
+   ],
+   "text": "Vers 1960, à l'emplacement du bâtiment de la Médecine préventive, à Locmaria, on a trouvé de gros blocs de pierre taillée, dont un décoré d'un phallus en relief : ils viennent peut-être du soubassement d'un temple.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Hypothèse (« pourraient bien provenir »)."
+  },
+  {
+   "id": "gal-2005-i0127",
+   "page": "p. 106",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "locmaria-quimper"
+    }
+   ],
+   "text": "Sur le Frugy, la reprise des fouilles du « poste » de Parc-ar-Groas a révélé un ensemble religieux avec deux temples ; une nécropole à incinération s'étendait près des terrains Keraluc et de la rue de la Troménie.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Fiche locmaria-quimper : « des temples sur le flanc du mont Frugy et des nécropoles ». Galliou précise deux temples et le lieu."
+  },
+  {
+   "id": "gal-2005-i0128",
+   "page": "p. 107-108",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "locmaria-quimper"
+    },
+    {
+     "kind": "fiche",
+     "id": "quimper"
+    }
+   ],
+   "text": "Sur les hauteurs de Roz-Avel, face à Locmaria et à l'Odet, de petites maisons des années 20-30 laissent place, vers le milieu du Ier siècle, à des thermes remaniés cinq fois ; le quartier est occupé du règne de Tibère à la fin du IIIe siècle.",
+   "interet": "moyen",
+   "statut": "nouveau"
+  },
+  {
+   "id": "gal-2005-i0129",
+   "page": "p. 107",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "cathedrale-quimper"
+    },
+    {
+     "kind": "fiche",
+     "id": "quimper"
+    }
+   ],
+   "text": "Sur la rive droite, au cœur de la ville médiévale, on a trouvé des bronzes de Claude (rue Fréron), une monnaie de Septime Sévère (rue Feunteunic-ar-Lez), une bague en or (rue Saint-François), un « réchaud » en bronze (rue Kéréon) et de la sigillée au Likès ; un gué antique passait près de l'actuelle cathédrale.",
+   "interet": "moyen",
+   "statut": "nouveau"
+  },
+  {
+   "id": "gal-2005-i0130",
+   "page": "p. 108",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimper"
+    },
+    {
+     "kind": "fiche",
+     "id": "locmaria-quimper"
+    }
+   ],
+   "text": "L'essor de Quimper romaine, net sous Tibère, s'accélère sous Claude, Néron et surtout les Flaviens, puis s'arrête brutalement dans le dernier quart du IIIe siècle : les objets du IVe siècle y sont rares, et Galliou se demande si la ville ne s'est pas presque vidée.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Fiche locmaria-quimper : « semble abandonnée après le IIIe siècle ». Concordant, plus précis."
+  },
+  {
+   "id": "gal-2005-i0131",
+   "page": "p. 108",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimper"
+    }
+   ],
+   "text": "La grande villa de Kervéguen, à 3 km au nord-est du centre de Quimper, était encore occupée au IVe siècle, avec des céramiques importées qui n'ont pu arriver que par le port de Quimper.",
+   "interet": "faible",
+   "statut": "nouveau"
+  },
+  {
+   "id": "gal-2005-i0132",
+   "page": "p. 111",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quimperle"
+    }
+   ],
+   "text": "Quimperlé était une petite bourgade romaine au passage de l'Ellé par la voie Vannes-Quimper.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Fiche quimperle : rien sur l'époque romaine."
+  },
+  {
+   "id": "gal-2005-i0133",
+   "page": "p. 123",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "menez-dregan"
+    }
+   ],
+   "text": "Selon le géographe Pierre Flatrès (1979), les « méjou » (champs ouverts) de la région de Plouhinec seraient les restes d'un paysage agraire pré-médiéval en openfield.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Hypothèse attribuée. Le livre ne précise pas quel Plouhinec (Finistère ou Morbihan) : à vérifier avant d'utiliser."
+  },
+  {
+   "id": "gal-2005-i0134",
+   "page": "p. 125-126",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-croix"
+    }
+   ],
+   "text": "Les fouilles de Kervenennec, à Pont-Croix, ont livré une serpette (on n'en connaît qu'une demi-douzaine en Armorique), des os de vaches et de bœufs et des ornements de harnais de cheval.",
+   "interet": "faible",
+   "statut": "nouveau"
+  },
+  {
+   "id": "gal-2005-i0135",
+   "page": "p. 126",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "reserve-cap-sizun"
+    }
+   ],
+   "text": "Un mors de cheval romain a été trouvé à Kerguerriec, en Goulien.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "gou-2001 et lcg-bsaf citent Kerguerriec (tumulus, substructions), pas ce mors."
+  },
+  {
+   "id": "gal-2005-i0136",
+   "page": "p. 127-128",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-croix"
+    }
+   ],
+   "text": "Galliou note que les villas armoricaines étaient choisies pour leur vue : il cite Kervenennec, à Pont-Croix, avec le Pérennou à Plomelin, parmi celles où la recherche d'un beau panorama a compté.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Vérifiable sur place : la vue sur le Goyen."
+  },
+  {
+   "id": "gal-2005-i0137",
+   "page": "p. 128-129",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "vire-court"
+    }
+   ],
+   "text": "La villa du Pérennou, à Plomelin, dans le « cadre magnifique » des Vire-Court de l'Odet, avait un bâtiment principal d'une quarantaine de mètres, à deux ailes reliées par une longue galerie.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Aucune mention du Pérennou dans les fiches (vire-court, la plus proche, n'en parle pas)."
+  },
+  {
+   "id": "gal-2005-i0138",
+   "page": "p. 129",
+   "dests": [],
+   "text": "À Kergoléden, en Meilars, une « ferme indigène » enclose (maisons de bois, torchis et pierre sèche) occupait un terroir peu fertile.",
+   "interet": "faible",
+   "statut": "nouveau"
+  },
+  {
+   "id": "gal-2005-i0139",
+   "page": "p. 129-131",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-croix"
+    }
+   ],
+   "text": "À Kervenennec, à Pont-Croix, une première ferme de bois et de pierre sèche, datée par de la céramique sigillée du règne de Tibère, est rasée vers 70-80 pour bâtir la villa romaine en pierre ; la villa s'agrandit fortement entre 160 et 240, avec des salles chauffées par hypocauste.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Fiche pont-croix (« La déesse aux étoiles ») décrit la villa sans dates. Galliou est le fouilleur du site (« nos fouilles », p. 139)."
+  },
+  {
+   "id": "gal-2005-i0140",
+   "page": "p. 131",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "Deux villas romaines de Concarneau sont datées par Galliou : Questel (fondée entre 50 et 60) et Vuzit (entre 50 et 80).",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Fiche concarneau : rien sur l'époque romaine."
+  },
+  {
+   "id": "gal-2005-i0141",
+   "page": "p. 138-139",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-croix"
+    }
+   ],
+   "text": "Les fouilles de Galliou à Kervenennec, à Pont-Croix, ont mis au jour une petite forge : deux pièces traversées par une canalisation qui menait l'eau d'une citerne à un bac où l'on trempait les pièces forgées sur le foyer voisin (clous, gonds, réparations).",
+   "interet": "moyen",
+   "statut": "nouveau"
+  },
+  {
+   "id": "gal-2005-i0142",
+   "page": "p. 141, 153 et 320-321",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-croix"
+    }
+   ],
+   "text": "Les sols de Kervenennec sont des dallages de pierre (calcaire, ardoise, marbre) en damiers ou en entrelacs d'octogones et d'étoiles à huit branches, posés dans les premières décennies du IIIe siècle ; ils sont presque identiques à ceux de Mané-Bourgerel (Arradon, Morbihan) et du Curun (Gâvre, Loire-Atlantique). Galliou souligne que les vraies mosaïques de petits cubes sont très rares en Armorique.",
+   "interet": "fort",
+   "statut": "contradiction",
+   "note": "Fiche pont-croix (« La déesse aux étoiles ») et réserve cap-pont-croix-thermes-romains-kervenenec : « mosaïque octogonale du IIe siècle ». Galliou : dallage, début IIIe s. Même motif (étoile à huit branches) : à corriger plutôt « dallage du début du IIIe siècle ». Reconstitué au Musée départemental breton selon la fiche."
+  },
+  {
+   "id": "gal-2005-i0143",
+   "page": "p. 320",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-croix"
+    }
+   ],
+   "text": "Au début du IIIe siècle, la villa de Kervenennec reçoit de nouvelles pièces chauffées, et ses thermes s'enrichissent d'un testudo (chaudière à eau chaude pour la baignoire) et d'une piscine froide.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Fiche pont-croix : « des thermes chauffés par le sol et une piscine froide ». Galliou date ces ajouts."
+  },
+  {
+   "id": "gal-2005-i0144",
+   "page": "p. 154-155",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-croix"
+    }
+   ],
+   "text": "Après la crise de la fin du IIIe siècle, des occupants (anciens propriétaires, colons ou squatteurs) reviennent à Kervenennec : ils arrachent les dallages et les lambris de la villa et transforment les thermes en logis grossier. C'est aussi à Kervenennec qu'on a les derniers signes d'occupation d'une villa armoricaine, au début du Ve siècle.",
+   "interet": "fort",
+   "statut": "nouveau",
+   "note": "Le « dernier » est à l'échelle des sites cités par Galliou (record régional possible, mais formulation prudente : « les derniers indices… datent des premières décennies du siècle suivant (Kervenennec) »)."
+  },
+  {
+   "id": "gal-2005-i0145",
+   "page": "p. 155",
+   "dests": [],
+   "text": "Dans l'est de la Bretagne, environ 75 % des sites ruraux occupés au Haut-Empire sont abandonnés dès la fin du IIIe siècle ; vers le milieu du Ve siècle, toutes les villas armoricaines sont sans doute désertées.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Fait général."
+  },
+  {
+   "id": "gal-2005-i0146",
+   "page": "p. 254",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "locmaria-quimper"
+    }
+   ],
+   "text": "Les seules images connues en Armorique d'Épona, déesse gauloise des chevaux et des voyageurs, sont des statuettes en terre blanche de Nantes et de Quimper, et une statuette de bronze de Baye (Finistère).",
+   "interet": "moyen",
+   "statut": "nouveau"
+  },
+  {
+   "id": "gal-2005-i0147",
+   "page": "p. 255",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "usine-a-galets-treguennec"
+    },
+    {
+     "kind": "fiche",
+     "id": "tronoen"
+    }
+   ],
+   "text": "Selon Galliou, il n'est pas impossible qu'un atelier de Tréguennec (signalé par du Chatellier en 1856) ait fabriqué des statuettes de Vénus en terre blanche, très nombreuses en Armorique.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "hpb-2002 : « un four de potier de Tréguennec utilisait du kaolin pour des statuettes de déesse-mère et de Vénus » (affirmatif). Galliou est prudent : à présenter comme hypothèse."
+  },
+  {
+   "id": "gal-2005-i0148",
+   "page": "p. 255",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-croix"
+    }
+   ],
+   "text": "Les statuettes dites « Vénus à gaine », d'un style purement gaulois, portent sur leur plaque étoiles et rouelles, et la signature du potier est rédigée en gaulois : « Rextugenos Sullias avvot » (Rextugenos, fils de Sullias, l'a fait).",
+   "interet": "fort",
+   "statut": "deja",
+   "note": "Fiche pont-croix, « La déesse aux étoiles » : Jullian rattache la statuette DIVA au fabricant Rextugenos. Galliou donne la signature complète en gaulois : peut enrichir l'anecdote. La traduction entre parenthèses est l'usage courant, pas une citation du livre."
+  },
+  {
+   "id": "gal-2005-i0149",
+   "page": "p. 255",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "locmaria-quimper"
+    }
+   ],
+   "text": "Une statuette « à gaine » de Quimper montre une déesse debout, la main posée sur la tête d'un enfant en geste de protection.",
+   "interet": "faible",
+   "statut": "nouveau"
+  },
+  {
+   "id": "gal-2005-i0150",
+   "page": "p. 256",
+   "dests": [],
+   "text": "Au musée ou in situ : une statue de granit d'environ 1,30 m, à Plougastel-Daoulas, représente un dieu gaulois nu et ithyphallique.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Hors zones prioritaires."
+  },
+  {
+   "id": "gal-2005-i0151",
+   "page": "p. 257",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "locmaria-quimper"
+    }
+   ],
+   "text": "Des puits rituels de l'époque romaine, profonds de 5 à 30 m et remplis d'offrandes (os d'animaux, statuettes, vases), ont été découverts à Quimper, comme à Rennes, Vannes ou Corseul.",
+   "interet": "moyen",
+   "statut": "nouveau"
+  },
+  {
+   "id": "gal-2005-i0152",
+   "page": "p. 257 et 264",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "grottes-de-morgat"
+    }
+   ],
+   "text": "Une statuette de cheval en bronze et des statuettes d'Éros ont été trouvées à Crozon.",
+   "interet": "faible",
+   "statut": "nouveau"
+  },
+  {
+   "id": "gal-2005-i0153",
+   "page": "p. 258 et 264",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "tronoen"
+    }
+   ],
+   "text": "Une statue de Mercure en bronze et des statuettes de Lare (dieu du foyer) ont été trouvées à Saint-Jean-Trolimon.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "hpb-2002 : figurines de Mercure et de Vénus au fanum de Tronoën. Le livre ne dit pas « Tronoën » pour ces objets."
+  },
+  {
+   "id": "gal-2005-i0154",
+   "page": "p. 258-263",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "quelarn"
+    },
+    {
+     "kind": "fiche",
+     "id": "allee-couverte-lesconil"
+    }
+   ],
+   "text": "Le « menhir » de Plobannalec, un bas-relief gallo-romain, porte plusieurs dieux : un Mercure accompagné d'un enfant (sans doute en guide des morts), Mars, Hercule, Minerve et Apollon ; Plobannalec a aussi livré une statue de Mercure en pierre.",
+   "interet": "fort",
+   "statut": "contradiction",
+   "note": "Il s'agit sans doute de la stèle de Kervadol (Galliou ne la nomme pas). hpb-2002 : « Jupiter, Mars, Mercure et probablement Apollon ». Galliou cite Mercure, Mars, Hercule, Minerve, Apollon, sans Jupiter. Fiche quelarn ne nomme que « la stèle sculptée de Kervadol ». Musée départemental breton."
+  },
+  {
+   "id": "gal-2005-i0155",
+   "page": "p. 259",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pointe-du-van"
+    },
+    {
+     "kind": "fiche",
+     "id": "reserve-cap-sizun"
+    },
+    {
+     "kind": "fiche",
+     "id": "sainte-anne-la-palud"
+    },
+    {
+     "kind": "fiche",
+     "id": "quimper"
+    }
+   ],
+   "text": "Mars était l'un des grands dieux de l'Armorique : on connaît des statuettes de bronze à son effigie à Cléden-Cap-Sizun, Goulien, Guengat, Plonévez-Porzay, Quimper et Trégunc. Pour Galliou, ce Mars gallo-romain était surtout un protecteur de la paix, de la santé et du territoire.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "cap-2005 et réserve n° 8409 (Trouguer, Goulien, Mahalon, pointe du Raz). Galliou ajoute Guengat, Plonévez-Porzay, Quimper, Trégunc et le rôle de protecteur."
+  },
+  {
+   "id": "gal-2005-i0156",
+   "page": "p. 259 et 265",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "À Kerlaz, au fond de la baie de Douarnenez, ont été trouvées l'une des trois seules statuettes de Jupiter connues en Armorique et l'une des trois représentations de la Victoire.",
+   "interet": "moyen",
+   "statut": "nouveau"
+  },
+  {
+   "id": "gal-2005-i0157",
+   "page": "p. 260",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "locronan"
+    }
+   ],
+   "text": "Une tête de pierre de belle facture, découverte au XIXe siècle à Plogonnec, appartenait peut-être à une grande statue de Jupiter.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Hypothèse (« peut-être »)."
+  },
+  {
+   "id": "gal-2005-i0158",
+   "page": "p. 260",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "vire-court"
+    }
+   ],
+   "text": "Les monuments du « géant à l'anguipède » (un dieu cavalier terrassant un monstre à queue de serpent, image de Jupiter), surtout répandus en Germanie et dans l'est de la Gaule, existent aussi chez les Osismes : à Briec, Guengat, Plomelin, Landudal et Plouaret.",
+   "interet": "moyen",
+   "statut": "nouveau"
+  },
+  {
+   "id": "gal-2005-i0159",
+   "page": "p. 261",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    }
+   ],
+   "text": "Galliou se demande si Hercule ne protégeait pas les sauniers et les marins : trois de ses statues viennent d'établissements de salaison, à Douarnenez et à Kerlaz.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Hypothèse attribuée. Fiche plomarch : l'Hercule de marbre et les niches (Jupiter, Neptune supposés par la Ville)."
+  },
+  {
+   "id": "gal-2005-i0160",
+   "page": "p. 262",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "menez-hom"
+    }
+   ],
+   "text": "La statuette de Kerguilly, à Dinéault, montre Minerve armée, coiffée d'un casque dont le cimier porte un cygne en position de combat, avec un bouclier et une lance.",
+   "interet": "fort",
+   "statut": "contradiction",
+   "note": "Fiche menez-hom : « son casque de type celtique porte une oie » (Sanquer 1973). Galliou : « un cygne ». Galliou l'identifie à Minerve ; la fiche présente plusieurs hypothèses (Brigit, Athéna, Minerve, Sequana). Garder les deux versions."
+  },
+  {
+   "id": "gal-2005-i0161",
+   "page": "p. 262",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "grottes-de-morgat"
+    }
+   ],
+   "text": "Le culte des génies individuels n'est connu en Armorique que par une seule inscription fragmentaire, trouvée à La Boissière, en Lanvéoc (presqu'île de Crozon) ; un grand établissement rural se trouvait aussi à Crozon-La Boissière, attiré par la route voisine.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "Galliou écrit « La Boissière en Lanvéoc » p. 262 et « Crozon-La Boissière » p. 127."
+  },
+  {
+   "id": "gal-2005-i0162",
+   "page": "p. 264",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Une intaille (pierre gravée) représentant Bonus Eventus, dieu des bonnes récoltes, a été trouvée à Pouldergat.",
+   "interet": "faible",
+   "statut": "nouveau"
+  },
+  {
+   "id": "gal-2005-i0163",
+   "page": "p. 265",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "concarneau"
+    }
+   ],
+   "text": "À Fouesnant, un autel « taurobolique » orné d'une tête de taureau serait le seul témoignage du culte de Cybèle dans l'ouest de la péninsule, mais Galliou juge son interprétation discutable (on ne le connaît que par une mauvaise photographie).",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Hypothèse."
+  },
+  {
+   "id": "gal-2005-i0164",
+   "page": "p. 265",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    },
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ],
+   "text": "Galliou range la dédicace à Neptune Hippius de Douarnenez parmi les rares traces de cultes venus de Grèce ou d'Asie Mineure.",
+   "interet": "faible",
+   "statut": "deja",
+   "note": "Déjà traité (i0070-i0074)."
+  },
+  {
+   "id": "gal-2005-i0165",
+   "page": "p. 320",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "tronoen"
+    }
+   ],
+   "text": "Galliou cite Tronoën comme témoin possible d'une répression lors de la crise de la fin du IIe siècle (Galliou 1981) ; le début du passage, page 319, n'a pas été photographié.",
+   "interet": "moyen",
+   "statut": "nouveau",
+   "note": "À compléter : demander la p. 319. Peut-être lié à la tête de bronze mutilée de la fiche tronoen."
+  },
+  {
+   "id": "gal-2005-i0166",
+   "page": "p. 321",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    }
+   ],
+   "text": "D'après les fouilles de R. Sanquer, J.-P. Bardel et P. André, l'industrie armoricaine du garum se développe considérablement entre 200 et 250, une grande part de la production étant exportée.",
+   "interet": "moyen",
+   "statut": "deja",
+   "note": "Fiche plomarch et i0075 (prospérité 150-250)."
+  },
+  {
+   "id": "gal-2005-i0167",
+   "page": "p. 129-131",
+   "dests": [],
+   "text": "Kergréac'h, en Sizun (Léon, pas Cap Sizun), est une petite maison rurale de la fin du IIe ou du IIIe siècle aux murs ornés d'enduits peints.",
+   "interet": "faible",
+   "statut": "nouveau",
+   "note": "Attention à l'homonymie : Sizun n'est pas le Cap Sizun."
   }
  ],
  "photos": [
@@ -1268,6 +2243,151 @@
      "kind": "lieu",
      "name": "Mesperleuch",
      "commune": "Plouhinec"
+    }
+   ]
+  },
+  {
+   "id": "gal-2005-p101",
+   "page": "p. 41",
+   "kind": "plan",
+   "caption": "Fig. 8 : Blocs d'architecture du début du Ier siècle (?) mis au jour à Carhaix.",
+   "shows": "Dessins de corniches et moulures sculptées (oves, denticules, feuilles).",
+   "dests": []
+  },
+  {
+   "id": "gal-2005-p102",
+   "page": "p. 100",
+   "kind": "photo",
+   "caption": "Fig. 26 : Alet (Ille-et-Vilaine). Vue d'ensemble de la presqu'île (cliché Doucet).",
+   "shows": "Vue aérienne noir et blanc.",
+   "dests": []
+  },
+  {
+   "id": "gal-2005-p103",
+   "page": "p. 101",
+   "kind": "plan",
+   "caption": "Fig. 27 : Kérilien-en-Plounéventer. Plan de situation (d'après J. Favé).",
+   "shows": "Carte des voies et sites romains autour de Vorganium.",
+   "dests": []
+  },
+  {
+   "id": "gal-2005-p104",
+   "page": "p. 102",
+   "kind": "plan",
+   "caption": "Fig. 28 : Kérilien-en-Plounéventer. Répartition des structures et trouvailles de surface (d'après J. Favé).",
+   "shows": "Plan parcellaire : théâtre de Kergroas, « forum ? », milliaire.",
+   "dests": []
+  },
+  {
+   "id": "gal-2005-p105",
+   "page": "p. 104",
+   "kind": "plan",
+   "caption": "Fig. 29 : Douarnenez. Plan général de l'agglomération antique et des sites périphériques.",
+   "shows": "Carte : extension probable de la ville antique (grisé), nécropoles (hachuré), voies.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "douarnenez"
+    }
+   ]
+  },
+  {
+   "id": "gal-2005-p106",
+   "page": "p. 107",
+   "kind": "plan",
+   "caption": "Fig. 30 : Quimper-Locmaria. Plan général de l'agglomération antique (d'après J.-P. Le Bihan).",
+   "shows": "Plan : Locmaria, le Banellou, Créac'h Maria, rue de la Troménie, sanctuaire de Parc-ar-Groas, voies vers Vannes et Bénodet.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "locmaria-quimper"
+    }
+   ]
+  },
+  {
+   "id": "gal-2005-p107",
+   "page": "p. 122",
+   "kind": "plan",
+   "caption": "Fig. 34 : Plan de la ferme de Kergréac'h en Sizun (d'après P. Merlat).",
+   "shows": "Plan rectangulaire à cinq pièces.",
+   "dests": []
+  },
+  {
+   "id": "gal-2005-p108",
+   "page": "p. 134",
+   "kind": "plan",
+   "caption": "Fig. 35 : Plan de la villa des Bosséno en Carnac (d'après J. Miln).",
+   "shows": "Plan cadastral avec bâtiments.",
+   "dests": []
+  },
+  {
+   "id": "gal-2005-p109",
+   "page": "p. 138",
+   "kind": "plan",
+   "caption": "Fig. 36 : Plan de la villa du Guilly en Malguénac (Aveneau de la Grancière).",
+   "shows": "Bâtiments dispersés.",
+   "dests": []
+  },
+  {
+   "id": "gal-2005-p110",
+   "page": "p. 139",
+   "kind": "plan",
+   "caption": "Fig. 37 : Plan de la villa de Kervenennec en Pont-Croix (d'après P. Galliou).",
+   "shows": "Plan des bâtiments fouillés, parties détruites, échelle 10 m.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "pont-croix"
+    }
+   ]
+  },
+  {
+   "id": "gal-2005-p111",
+   "page": "p. 141",
+   "kind": "plan",
+   "caption": "Fig. 38 : Plan du bâtiment d'habitation et des thermes de la villa du Valy-Cloistre en La Roche-Maurice (d'après R. Sanquer et P. Galliou).",
+   "shows": "Plan à galerie de façade et thermes.",
+   "dests": []
+  },
+  {
+   "id": "gal-2005-p112",
+   "page": "p. 256",
+   "kind": "photo",
+   "caption": "Fig. 76 : Statue du dieu au maillet du Rillan en Saint-Brandan (cliché P. Galliou).",
+   "shows": "Statue de pierre très usée.",
+   "dests": []
+  },
+  {
+   "id": "gal-2005-p113",
+   "page": "p. 260",
+   "kind": "photo",
+   "caption": "Fig. 77 : Statue du « géant à l'anguipède » de Plouaret (cliché P. Galliou).",
+   "shows": "Groupe sculpté usé.",
+   "dests": []
+  },
+  {
+   "id": "gal-2005-p114",
+   "page": "p. 261",
+   "kind": "photo",
+   "caption": "Fig. 78 : Statue d'Hercule mise au jour à Plomarc'h en Douarnenez (cliché Musée de Bretagne).",
+   "shows": "Hercule nu, barbu, appuyé sur sa massue.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "plomarch"
+    }
+   ]
+  },
+  {
+   "id": "gal-2005-p115",
+   "page": "p. 263",
+   "kind": "photo",
+   "caption": "Fig. 79 : Tête de la grande statuette de bronze de Kerguilly en Dinéault (cliché Musée de Bretagne).",
+   "shows": "Tête casquée, haut cimier en forme d'oiseau.",
+   "dests": [
+    {
+     "kind": "fiche",
+     "id": "menez-hom"
     }
    ]
   }

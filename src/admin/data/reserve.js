@@ -24377,4 +24377,60 @@ export default [
     ],
     "origin": "Livre « L'Armorique romaine » (Patrick Galliou, Armeline, 2005), chapitre VII, décembre 2026 : ne bat pas la plus faible anecdote de la fiche (7)"
   },
+  {
+    "id": "locmaria-quimper-surface-ville",
+    "place": "locmaria-quimper",
+    "type": "note",
+    "title": "À vérifier : La ville romaine : 15 ha ou 1 km² ?",
+    "text": "La fiche dit « une petite ville d'une quinzaine d'hectares ». Galliou (2005) écrit qu'elle s'étendait sur environ 1 km² entre l'Odet et le Frugy, soit environ 100 ha. Peut-être deux mesures différentes (zone bâtie dense ou ensemble des vestiges). Il faut retrouver la source de la fiche. Rien n'a été corrigé.",
+    "info": "gal-2005-i0124",
+    "origin": "Livre « L'Armorique romaine » (Patrick Galliou, Armeline, 2005), décembre 2026",
+    "sources": [
+      {
+        "label": "Patrick Galliou, L'Armorique romaine, Brest, Armeline, 2005, p. 105-106"
+      }
+    ]
+  },
+  {
+    "id": "menez-hom-kerguilly-cimier",
+    "place": "menez-hom",
+    "type": "note",
+    "title": "À vérifier : Kerguilly : une oie ou un cygne sur le casque ?",
+    "text": "La fiche dit que le casque de la statuette de Kerguilly porte une oie (Sanquer, 1973). Galliou (2005) parle d'un cygne en position de combat, et l'identifie à Minerve armée (bouclier, lance). Rien n'a été corrigé.",
+    "info": "gal-2005-i0160",
+    "origin": "Livre « L'Armorique romaine » (Patrick Galliou, Armeline, 2005), décembre 2026",
+    "sources": [
+      {
+        "label": "Patrick Galliou, L'Armorique romaine, Brest, Armeline, 2005, p. 262"
+      }
+    ]
+  },
+  {
+    "id": "quelarn-stele-kervadol-dieux",
+    "place": "quelarn",
+    "type": "note",
+    "title": "À vérifier : Quels dieux sur la stèle de Kervadol ?",
+    "text": "Le livre Histoire du Pays bigouden (2002) cite Jupiter, Mars, Mercure et probablement Apollon. Galliou (2005) décrit le « menhir » de Plobannalec avec Mercure accompagné d'un enfant (guide des morts), Mars, Hercule, Minerve et Apollon, sans Jupiter. Sans doute la même stèle. Rien n'est publié sur la fiche.",
+    "info": "gal-2005-i0154",
+    "origin": "Livre « L'Armorique romaine » (Patrick Galliou, Armeline, 2005), décembre 2026",
+    "sources": [
+      {
+        "label": "Patrick Galliou, L'Armorique romaine, Brest, Armeline, 2005, p. 258-263"
+      }
+    ]
+  },
+  {
+    "id": "pont-croix-kervenennec-sol",
+    "place": "pont-croix",
+    "type": "note",
+    "title": "Vérifié (deux versions) : Kervénennec : mosaïque du IIe siècle ou dallage du IIIe ?",
+    "text": "La fiche parlait d'une « mosaïque du IIe siècle ». Galliou (2005), qui a fouillé la villa, décrit des dallages de pierre (calcaire, ardoise, marbre) en damiers et étoiles à huit branches, posés au début du IIIe siècle, et rappelle que les vraies mosaïques sont très rares en Armorique. L'anecdote « La déesse aux étoiles » donne désormais les deux versions.",
+    "info": "gal-2005-i0142",
+    "origin": "Livre « L'Armorique romaine » (Patrick Galliou, Armeline, 2005), décembre 2026",
+    "sources": [
+      {
+        "label": "Patrick Galliou, L'Armorique romaine, Brest, Armeline, 2005, p. 141, 153, 320-321"
+      }
+    ]
+  },
 ];

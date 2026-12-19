@@ -40,14 +40,14 @@
   "total": 112
  },
  "pont-croix": {
-  "part": 52,
-  "nouveaux": 99,
-  "total": 189
+  "part": 53,
+  "nouveaux": 101,
+  "total": 192
  },
  "douarnenez": {
   "part": 50,
-  "nouveaux": 215,
-  "total": 430
+  "nouveaux": 216,
+  "total": 436
  },
  "locronan": {
   "part": 51,
@@ -161,8 +161,8 @@
  },
  "tronoen": {
   "part": 50,
-  "nouveaux": 62,
-  "total": 123
+  "nouveaux": 63,
+  "total": 125
  },
  "port-du-guilvinec": {
   "part": 53,

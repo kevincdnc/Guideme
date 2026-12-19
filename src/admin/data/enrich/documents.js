@@ -2399,21 +2399,15 @@ export const DOCUMENTS = [
     "pages": 415,
     "scanned": "2026-12-19",
     "status": "En cours",
-    "missing": "Seul le chapitre VII (p. 158-187, la pêche, le sel, le garum et les salaisons) est lu, avec l'index des lieux. Pages suivantes demandées : voir la liste par priorité (Cap Sizun, Pays bigouden, Douarnenez).",
+    "missing": "Lus : chapitre VII (p. 158-187), index, et p. 12-13, 16-17, 40-41, 58-59, 98-111, 122-141, 152-155, 254-265, 320-321. Encore demandées : 76-77, 146-147, 194-195, 198-199, 204-205, 208-209, 212-227, 234-235, 238-239, 244-245, 282-283, 314-317, 348-349 ; p. 319 utile (Tronoën).",
     "iconography": "Plans de fouilles (cuves des Plomarc'h, du Ris, de Lanévry, du Resto), carte des usines de salaison, photo de la base inscrite du Ris : figures sous droit d'auteur, repères seulement",
     "summary": "La synthèse de référence sur la Bretagne romaine, par l'archéologue qui a fouillé ou publié la plupart des sites du Finistère. Le chapitre sur la mer décrit la pêche, les coquillages, le sel gaulois, et surtout les usines de salaison et de garum de la baie de Douarnenez (Plomarc'h, Ris), de Plonévez-Porzay, de Crozon et du Pays bigouden.",
     "rating": {
       "score": 4,
       "verdict": "La meilleure source pour l'époque romaine, notre point faible ; très précise mais savante, à reformuler.",
       "criteria": [
-        [
-          "Faits neufs pour nos fiches",
-          "78 infos dans le chapitre VII, dont 57 neuves, surtout pour Plomarc'h (13) et Douarnenez (10)"
-        ],
-        [
-          "Publié sur le site",
-          "5 anecdotes ajoutées ou enrichies (Plomarc'h 3, Douarnenez, Sainte-Anne-la-Palud) et 2 passages de récit (Plomarc'h)"
-        ],
+        ["Faits neufs pour nos fiches", "145 infos lues, dont 104 neuves, surtout pour Plomarc'h, Douarnenez, Locmaria-Quimper et Pont-Croix"],
+        ["Publié sur le site", "7 anecdotes ajoutées ou enrichies au chapitre VII, puis 2 nouvelles (Douarnenez) et 4 enrichies (Douarnenez, Pont-Croix, Tronoën, Plomarc'h)"],
         [
           "Matière pour de nouvelles fiches",
           "Moyenne : sites de salaison de Telgruc, Kerlaz, Plomodiern, Kerobestin (Combrit)"
