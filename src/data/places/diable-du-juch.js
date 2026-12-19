@@ -117,7 +117,7 @@ export default {
     { year: '1203', text: "Hervé du Juch, premier seigneur connu, siège à l'assemblée de Vannes." },
     { year: '1249', text: "Selon la tradition, le sire du Juch invoque Notre-Dame du Juch à Damiette." },
     { year: 'XVIe s.', text: "Porche, niches de l'Annonciation et maîtresse-vitre de la Crucifixion." },
-    { year: '1595', text: "Selon l'historien Jean Baudry (1920), les troupes du ligueur La Fontenelle massacrent 1 500 paysans dans la lande du Juch." },
+    { year: '1595', text: "Les troupes du ligueur La Fontenelle massacrent plus de 1 500 paysans rassemblés contre lui : à Plogastel-Saint-Germain selon le chanoine Moreau, témoin de l'époque, dans la lande du Juch selon Ogée (1778) et l'historien Jean Baudry (1920)." },
     { year: '1638', text: 'Le marquis de Rosmadec prend possession d\'un château en ruine.' },
     { year: '1668', text: "Date inscrite sur le chevet ; l'église est agrandie au XVIIe siècle." },
     { year: 'XVIIe s.', text: 'Sculpture du groupe de saint Michel terrassant le diable.' },
@@ -249,6 +249,8 @@ export default {
     },
   ],
   sources: [
+    { label: "Jean Moreau, Histoire… guerres de la Ligue, 1857, p. 303-305", url: "https://archive.org/details/histoiredecequis00more" },
+    { label: "Lucien Boulain, La Fontenelle, vie du partisan ligueur, Pont-Croix, 1895, livraison 2 (Wikisource)", url: "https://fr.wikisource.org/wiki/Souvenirs_de_la_Basse_Cornouaille/Livraison_2/04" },
     { label: "Office public de la langue bretonne : noms de lieux du Juch, étude normative (2005), notice Ar Yeuc'h", url: 'https://www.fr.brezhoneg.bzh/include/viewFile.php?idtf=3437&path=e6%2F3437_739_Ar-Yeuc-h-2005.pdf' },
     { label: 'POP (Mérimée) : église Notre-Dame du Juch, PA00090014', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00090014' },
     { label: "POP (Palissy) : groupe sculpté de la Vierge et l'ange Gabriel, PM29000374", url: 'https://pop.culture.gouv.fr/notice/palissy/PM29000374' },

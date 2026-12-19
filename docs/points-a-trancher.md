@@ -45,26 +45,15 @@ Chacun est aussi une note « À vérifier » dans la réserve de la fiche (Studi
 | Trévarez | Où sont les archives du marquisat de la Roche ? (détail : note `trevarez-archives-marquisat` dans la réserve) | Mairie, archives, Inventaire du patrimoine |
 | Enclos de Pleyben | Date de l'ossuaire (XVe ou début XVIe siècle ?) (détail : note `enclos-pleyben-ossuaire-date` dans la réserve) | Mairie, archives, Inventaire du patrimoine |
 | Enclos de Pleyben | La révolte de 1675 a-t-elle commencé à Pleyben ? (détail : note `enclos-pleyben-revolte-1675` dans la réserve) | Mairie, archives, Inventaire du patrimoine |
-| Douarnenez | La fontaine de Saint-Pierre-le-Pauvre, à Tréboul, existe-t-elle encore ? (détail : note `douarnenez-verif-fontaine-saint-pierre` dans la réserve) | Mairie, archives, Inventaire du patrimoine |
-| Douarnenez | Hauteur et datation de l'église de Ploaré (détail : note `douarnenez-verif-ploare-clocher` dans la réserve) | Mairie, archives, Inventaire du patrimoine |
-| Douarnenez | L'oiseau sculpté de Ploaré (détail : note `douarnenez-verif-ploare-oiseau` dans la réserve) | Mairie, archives, Inventaire du patrimoine |
-| Douarnenez | Le lieu de la cachette des Girondins (détail : note `douarnenez-verif-girondins` dans la réserve) | Mairie, archives, Inventaire du patrimoine |
-| Douarnenez | Le tableau « de Le Brun » de la chapelle Saint-Michel (détail : note `douarnenez-verif-chapelle-saint-michel` dans la réserve) | Mairie, archives, Inventaire du patrimoine |
-| Île Tristan | Rasement des forts en 1599 ou en 1600 ? (détail : note `ile-tristan-verif-rasement-1599` dans la réserve) | Mairie, archives, Inventaire du patrimoine |
 | Île Tristan | Le menhir de Tristan existe-t-il encore ? (détail : note `ile-tristan-verif-menhir` dans la réserve) | Mairie, archives, Inventaire du patrimoine |
 | Les Plomarc'h | La pierre sculptée du roi Marc'h est-elle conservée ? (détail : note `plomarch-verif-pierre-roi-march` dans la réserve) | Mairie, archives, Inventaire du patrimoine |
-| Le diable du Juch | Lieu du massacre des 1 500 paysans (1595) (détail : note `diable-du-juch-verif-massacre` dans la réserve) | Mairie, archives, Inventaire du patrimoine |
 | Concarneau | L'année des comptes de la sardine chez Coste (« 1829 » ou 1859 ?) (détail : note `concarneau-coste-annee-rapport` dans la réserve) | Mairie, archives, Inventaire du patrimoine |
 | Archipel des Glénan | Une chapelle tentée à Saint-Nicolas ou au Loc'h ? (détail : note `archipel-glenan-chapelle-saint-nicolas` dans la réserve) | Mairie, archives, Inventaire du patrimoine |
 | Archipel des Glénan | Le narcisse des Glénan à Groix selon Le Goffic (détail : note `archipel-glenan-narcisse-groix` dans la réserve) | Mairie, archives, Inventaire du patrimoine |
 | Pont-Aven | L'Américain qui aurait « découvert » Pont-Aven en 1872 (détail : note `pont-aven-americain-1872` dans la réserve) | Mairie, archives, Inventaire du patrimoine |
 | Pont-Aven | Le « soulier de Gargantua » est-il encore identifiable ? (détail : note `pont-aven-soulier-gargantua-sur-place` dans la réserve) | Mairie, archives, Inventaire du patrimoine |
-| Douarnenez | Al Lenn, « le lac », nom breton de la baie ? (détail : note `douarnenez-al-lenn` dans la réserve) | Mairie, archives, Inventaire du patrimoine |
-| Douarnenez | La statue de « saint Jacques de Turquie » à Pouldavid (détail : note `douarnenez-saint-jacques-de-turquie` dans la réserve) | Mairie, archives, Inventaire du patrimoine |
 | Douarnenez | Le Christ de Laennec est-il encore à Ploaré ? (détail : note `douarnenez-christ-laennec` dans la réserve) | Mairie, archives, Inventaire du patrimoine |
-| Île Tristan | L'ordre d'arrêter La Fontenelle (15 juillet 1602) (détail : note `ile-tristan-ordre-brissac` dans la réserve) | Mairie, archives, Inventaire du patrimoine |
 | Le diable du Juch | La pierre sculptée au pied du mur du cimetière est-elle toujours là ? (détail : note `diable-du-juch-pierre-cimetiere` dans la réserve) | Mairie, archives, Inventaire du patrimoine |
-| Les Plomarc'h | D'où vient la tête du roi Marc'h donnée au musée ? (détail : note `plomarch-tete-roi-march` dans la réserve) | Mairie, archives, Inventaire du patrimoine |
 | Allée couverte de Lesconil | Où est l'ardoise gravée de Lesconil ? (détail : note `allee-couverte-lesconil-ardoise` dans la réserve) | Mairie, archives, Inventaire du patrimoine |
 | Pointe de Pen-Hir | Rochers de la pointe des Pois classés en 1910 ou en 1941 ? (détail : note `pointe-de-pen-hir-classement-1910` dans la réserve) | Mairie, archives, Inventaire du patrimoine |
 | Pointe de Dinan | Le cap de la Chèvre et ses grottes classés en 1910 ? (détail : note `pointe-de-dinan-cap-chevre-1910` dans la réserve) | Mairie, archives, Inventaire du patrimoine |
@@ -78,7 +67,6 @@ Chacun est aussi une note « À vérifier » dans la réserve de la fiche (Studi
 | Mont Saint-Michel de Brasparts | Refus de classement de la chapelle en 1921, vandalisme en 1935 (détail : note `mont-saint-michel-de-brasparts-refus-classement-1921` dans la réserve) | Mairie, archives, Inventaire du patrimoine |
 | Cathédrale de Quimper | Date (Sainte-Cécile ou 26 juillet), verre truqué ou non, prime : la légende suit-elle Cambry (témoin direct vers 1794) ? (détail : note `cathedrale-quimper-verre-gradlon-cambry` dans la réserve) | Archives municipales de Quimper, musée départemental breton |
 | Cathédrale de Quimper | Chevalier croisé ou habitant pèlerin ? Et peut-on dater la tradition du XIVe siècle (inventaires de 1273 et 1361) ? (détail : note `cathedrale-quimper-trois-gouttes-date` dans la réserve) | Diocèse de Quimper (archives), Archives départementales du Finistère |
-| Les Plomarc'h | Cuves de salaison reconnues par Halna du Fretay en 1896 (mémoire général sur la baie) ou en 1898 (Plomarc'h même) ? (détail : note `plomarch-halna-1896-1898` dans la réserve) | Société archéologique du Finistère, musée de Douarnenez (Port-musée), Service régional de l'archéologie |
 | Locronan | Production de 6 329 pièces : 1770 ou 1776 ? (et 150 métiers : 1751 ou début du XIXe s. ?) (détail : note `locronan-production-1770-1776` dans la réserve) | Archives départementales du Finistère, association Locronan |
 | Sainte-Anne-la-Palud | La date gravée sur le socle : 1543 ou 1548 ? (détail : note `sainte-anne-la-palud-statue-1543` dans la réserve) | Paroisse de Plonévez-Porzay, Inventaire du patrimoine |
 | Menez-Hom | Date lue sur la frise du clocher : 1663 ou 1668 ? (détail : note `menez-hom-clocher-1663-1668` dans la réserve) | Mairie de Plomodiern, Inventaire du patrimoine |
@@ -87,7 +75,3 @@ Chacun est aussi une note « À vérifier » dans la réserve de la fiche (Studi
 | Mont Saint-Michel de Brasparts | Combien de pierres compte l'Eured Ven aujourd'hui (88 ?) et d'où vient ce chiffre ? (détail : note `mont-saint-michel-de-brasparts-eured-ven-nombre` dans la réserve) | Parc naturel régional d'Armorique, Service régional de l'archéologie |
 | Trévarez | Trévarez entre-t-il dans la famille de La Roche en 1564 (achat) ou en 1623 (saisie) ? (détail : note `trevarez-achat-1564` dans la réserve) | Domaine de Trévarez (Chemins du patrimoine en Finistère), Archives départementales |
 | Archipel des Glénan | Fin de la paroisse : 1884 (fait) ou 1892 (officiel) ? Fort Cigogne commencé en 1755 ou 1756 ? (détail : note `archipel-glenan-paroisse-1884-1892` dans la réserve) | Archives du diocèse de Quimper, mairie de Fouesnant |
-| Douarnenez | 72 heures d'affilée (fiche) ou 48 heures d'affilée et 72 heures par semaine (Bertin) ? (détail : note `douarnenez-heures-affilee` dans la réserve) | Port-musée de Douarnenez, archives municipales |
-| Douarnenez | Salaire obtenu en janvier 1925 (1 F ou 1,25 F de l'heure) ; Le Flanchec a-t-il perdu l'usage de la parole ? (détail : note `douarnenez-greve-1925-salaire-flanchec` dans la réserve) | Archives municipales de Douarnenez, Port-musée |
-| Douarnenez | Parts égales entre les cinq hommes, ou moitié pour le bateau et demi-part pour le mousse ? (détail : note `douarnenez-partage-equipage` dans la réserve) | Port-musée de Douarnenez |
-| Port du Guilvinec | Ouverture le 18 février ou inauguration le 1er mars 1900 ? (détail : note `port-du-guilvinec-abri-1900` dans la réserve) | Mairie du Guilvinec, archives des Abris du marin, presse de 1900 |

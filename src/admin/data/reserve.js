@@ -22248,8 +22248,8 @@ export default [
     "id": "douarnenez-verif-fontaine-saint-pierre",
     "place": "douarnenez",
     "type": "note",
-    "title": "À vérifier : la fontaine de Saint-Pierre-le-Pauvre, à Tréboul, existe-t-elle encore ?",
-    "text": "Paul Sébillot (1905) décrit la fontaine de Saint-Pierre-le-Pauvre, à Tréboul, où priaient les femmes de pêcheurs (dicton « Année de têtards, année de sardines »). On ne sait pas si elle existe encore ni où elle se trouve exactement. Question à poser à la mairie ou à l'association Mémoire de la ville. Si elle existe, l'anecdote en réserve pourrait monter sur la fiche (critère « sur place »).",
+    "title": "Vérifié : la fontaine de Saint-Pierre-le-Pauvre, à Tréboul, existe-t-elle encore ?",
+    "text": "Paul Sébillot (1905) décrit la fontaine de Saint-Pierre-le-Pauvre, à Tréboul, où priaient les femmes de pêcheurs (dicton « Année de têtards, année de sardines »). On ne sait pas si elle existe encore ni où elle se trouve exactement. Question à poser à la mairie ou à l'association Mémoire de la ville. Si elle existe, l'anecdote en réserve pourrait monter sur la fiche (critère « sur place »). — Vérifié, 19 décembre 2026 : Le répertoire Couffon et Le Bars (1988), au chapitre de la paroisse de Tréboul, indique qu'un oratoire Saint-Pétroc aurait existé au XIXe siècle au lieu-dit Lopaërec ou Lopérec, et que « la fontaine subsiste, dédiée à saint Pierre », dite Feunteun sant Per Baoul, « la fontaine du pauvre saint Pierre ». C'est bien la fontaine de Sébillot. Elle existait donc encore en 1988, au lieu-dit Lopérec (Tréboul). Avant de la mettre en avant au titre du critère « sur place », il faut une photo récente (Mémoire de la ville ou un passage sur place). Sources : R. Couffon et A. Le Bars, Diocèse de Quimper et de Léon, nouveau répertoire des églises et chapelles (1988), notice Douarnenez, site du diocèse de Quimper (https://www.diocese-quimper.fr/wp-content/uploads/2021/01/DOUARNEN.pdf) ; Paul Sébillot, Le Folk-lore de France, t. II, 1905, p. 205-206 (https://archive.org/details/lefolkloredefran02sbuoft).",
     "info": "sebillot-1904-i0009",
     "sources": [
       {
@@ -22263,8 +22263,8 @@ export default [
     "id": "douarnenez-verif-ploare-clocher",
     "place": "douarnenez",
     "type": "note",
-    "title": "À vérifier : hauteur et datation de l'église de Ploaré",
-    "text": "Hauteur du clocher : 55 mètres pour le guide Joanne (1908) et la notice reprise par Infobretagne (l'OCR de Marteville donne « S5 »), mais « plus de 65 mètres » dans une autre partie de la même notice Infobretagne. Datation : tour du début du XVe siècle selon Marteville, église du XVIe siècle selon Trévédy et Fréminville (inscriptions de 1553 à 1582 relevées par Infobretagne). Rien n'a été écrit sur la fiche à ce sujet : à trancher avec l'Inventaire du patrimoine ou la notice Mérimée.",
+    "title": "Vérifié : hauteur et datation de l'église de Ploaré",
+    "text": "Hauteur du clocher : 55 mètres pour le guide Joanne (1908) et la notice reprise par Infobretagne (l'OCR de Marteville donne « S5 »), mais « plus de 65 mètres » dans une autre partie de la même notice Infobretagne. Datation : tour du début du XVe siècle selon Marteville, église du XVIe siècle selon Trévédy et Fréminville (inscriptions de 1553 à 1582 relevées par Infobretagne). Rien n'a été écrit sur la fiche à ce sujet : à trancher avec l'Inventaire du patrimoine ou la notice Mérimée. — Vérifié, 19 décembre 2026 : Couffon et Le Bars donnent 55 mètres pour le clocher, et le livret de la Ville le confirme (« un des plus hauts de Cornouaille »). L'église date de la seconde moitié du XVIe siècle : inscriptions de 1548 et 1550 sur le mur ouest, travaux de 1551 à 1557 selon la notice Mérimée, galerie de la tour datée de 1581 et 1585, clocheton de 1603, flèche de 1684. Les deux clochetons ouest ont été refaits après la foudre du 16 mars 1751. Les « plus de 65 mètres » et la tour « du début du XVe siècle » sont donc faux. Sources : R. Couffon et A. Le Bars, Diocèse de Quimper et de Léon, nouveau répertoire des églises et chapelles (1988), notice Douarnenez, site du diocèse de Quimper (https://www.diocese-quimper.fr/wp-content/uploads/2021/01/DOUARNEN.pdf) ; Ville de Douarnenez, livret « Patrimoine religieux » (2022) (https://www.douarnenez.bzh/wp-content/uploads/2022/06/Livret-patrimoine-religieux-version-web.pdf) ; Notice Mérimée PA00089913, église Saint-Herlé de Ploaré (https://pop.culture.gouv.fr/notice/merimee/PA00089913).",
     "sources": [
       {
         "label": "Infobretagne : Ploaré",
@@ -22285,8 +22285,8 @@ export default [
     "id": "douarnenez-verif-ploare-oiseau",
     "place": "douarnenez",
     "type": "note",
-    "title": "À vérifier : l'oiseau sculpté de Ploaré",
-    "text": "Sur le portail ouest de Ploaré, l'oiseau qui fond sur les sardines est un « mesgoul » ou cormoran pour Katharine Macquoid (1877), un goéland pour Trévédy (1891) et pour la notice reprise par Infobretagne. Cambry (1794) appelle « loudat ou mouscoul » l'oiseau qui suit les bancs et croit y reconnaître l'albatros (sans doute à tort ; plutôt le fou de Bassan, comme sur le bas-relief de Sainte-Hélène). La fiche dit seulement « un oiseau » : à préciser sur place ou avec l'Inventaire.",
+    "title": "Vérifié : l'oiseau sculpté de Ploaré",
+    "text": "Sur le portail ouest de Ploaré, l'oiseau qui fond sur les sardines est un « mesgoul » ou cormoran pour Katharine Macquoid (1877), un goéland pour Trévédy (1891) et pour la notice reprise par Infobretagne. Cambry (1794) appelle « loudat ou mouscoul » l'oiseau qui suit les bancs et croit y reconnaître l'albatros (sans doute à tort ; plutôt le fou de Bassan, comme sur le bas-relief de Sainte-Hélène). La fiche dit seulement « un oiseau » : à préciser sur place ou avec l'Inventaire. — Vérifié, 19 décembre 2026 : Le répertoire Couffon et Le Bars décrit sur la façade ouest de Saint-Herlé, à gauche, un « bas-relief de goéland au-dessus d'un banc de poissons ». Musée du Patrimoine parle aussi d'un goéland en train de pêcher (bas-relief du XVIe siècle), et le livret de la Ville d'une « scène de pêche » sur la façade. Le « mesgoul » de Macquoid reste un témoignage attribué. Remarque : Couffon lit 1548 et 1550 sur le mur ouest, pas 1553 (date d'Infobretagne). Sources : R. Couffon et A. Le Bars, Diocèse de Quimper et de Léon, nouveau répertoire des églises et chapelles (1988), notice Douarnenez, site du diocèse de Quimper (https://www.diocese-quimper.fr/wp-content/uploads/2021/01/DOUARNEN.pdf) ; Ville de Douarnenez, livret « Patrimoine religieux » (2022) (https://www.douarnenez.bzh/wp-content/uploads/2022/06/Livret-patrimoine-religieux-version-web.pdf) ; Musée du Patrimoine, église Saint-Herlé de Ploaré (https://museedupatrimoine.fr/saint-herle-de-ploare-church-finistere/1237.html?lang=fr).",
     "info": "cambry-1799-i0221",
     "sources": [
       {
@@ -22308,8 +22308,8 @@ export default [
     "id": "douarnenez-verif-girondins",
     "place": "douarnenez",
     "type": "note",
-    "title": "À vérifier : le lieu de la cachette des Girondins",
-    "text": "Les Girondins proscrits réfugiés près de Douarnenez en 1793 : Cambry situe leur cachette sur une « terre de K… » près de Pouldavid, alors que Marteville et Macquoid parlent de Kervénargan, en Poullan. Pétion n'est cité que par Macquoid. À trancher avant toute mention sur une fiche (Douarnenez ou Poullan).",
+    "title": "Vérifié : le lieu de la cachette des Girondins",
+    "text": "Les Girondins proscrits réfugiés près de Douarnenez en 1793 : Cambry situe leur cachette sur une « terre de K… » près de Pouldavid, alors que Marteville et Macquoid parlent de Kervénargan, en Poullan. Pétion n'est cité que par Macquoid. À trancher avant toute mention sur une fiche (Douarnenez ou Poullan). — Vérifié (deux versions gardées), 19 décembre 2026 : Aucune source moderne en ligne ne situe la cachette. On trouve seulement le contexte : les Girondins proscrits ont trouvé des appuis autour de Quimper, avec Kervélégan, avant de partir de Lanvéoc vers Bordeaux en septembre 1793. Cambry (« terre de K… » près de Pouldavid) et Marteville et Macquoid (Kervénargan, en Poullan) ne sont peut-être pas en désaccord, puisque Pouldavid touche Poullan, mais rien ne permet de l'affirmer. Sources : Jacques Cambry, Voyage dans le Finistère, an VII (1799), t. II (https://archive.org/details/voyagedanslefini02camb) ; Résultats de recherche : départ des Girondins de Lanvéoc en septembre 1793 (Wikisource, P. Kropotkine, La Grande Révolution, ch. LXI) (https://fr.wikisource.org/wiki/La_Grande_R%C3%A9volution/LXI).",
     "sources": [
       {
         "label": "Jacques Cambry, Voyage dans le Finistère, Paris, an VII (1799), t. II, (Girondins)",
@@ -22330,8 +22330,8 @@ export default [
     "id": "douarnenez-verif-chapelle-saint-michel",
     "place": "douarnenez",
     "type": "note",
-    "title": "À vérifier : le tableau « de Le Brun » de la chapelle Saint-Michel",
-    "text": "Le guide Joanne (1908) attribue à Le Brun un tableau de la chapelle Saint-Michel montrant l'apparition de la Vierge à Michel Le Nobletz. Attribution non vérifiée : à voir avec la notice Palissy ou l'Inventaire avant toute mention.",
+    "title": "Vérifié : le tableau « de Le Brun » de la chapelle Saint-Michel",
+    "text": "Le guide Joanne (1908) attribue à Le Brun un tableau de la chapelle Saint-Michel montrant l'apparition de la Vierge à Michel Le Nobletz. Attribution non vérifiée : à voir avec la notice Palissy ou l'Inventaire avant toute mention. — Vérifié, 19 décembre 2026 : La notice Palissy PM29005702 décrit le tableau « Vierge présentant trois couronnes à dom Michel Le Nobletz » comme une œuvre anonyme du XIXe siècle, propriété de la commune, inscrite en 1995. Couffon et Le Bars le placent au transept sud, avec l'inscription « Le révérend père Michel Le Nobletz mourut en 1652 âgé de 75 ans », sans nom d'auteur. Charles Le Brun est mort en 1690 : l'attribution du guide Joanne est fausse. Sources : Notice Palissy PM29005702 (https://pop.culture.gouv.fr/notice/palissy/PM29005702) ; R. Couffon et A. Le Bars, Diocèse de Quimper et de Léon, nouveau répertoire des églises et chapelles (1988), notice Douarnenez, site du diocèse de Quimper (https://www.diocese-quimper.fr/wp-content/uploads/2021/01/DOUARNEN.pdf).",
     "info": "joanne-1908-i0019",
     "sources": [
       {
@@ -22425,8 +22425,8 @@ export default [
     "id": "ile-tristan-verif-rasement-1599",
     "place": "ile-tristan",
     "type": "note",
-    "title": "À vérifier : rasement des forts en 1599 ou en 1600 ?",
-    "text": "La fiche date le rasement des fortifications de La Fontenelle de 1600. Cambry écrit qu'Henri IV fit démolir « les forts de Douarnenez et de l'île de Tristan » en 1599 (l'OCR donne « 159ç »). Écart d'un an : à vérifier dans une source d'archives avant de trancher. La fiche n'a pas été modifiée.",
+    "title": "Vérifié : rasement des forts en 1599 ou en 1600 ?",
+    "text": "La fiche date le rasement des fortifications de La Fontenelle de 1600. Cambry écrit qu'Henri IV fit démolir « les forts de Douarnenez et de l'île de Tristan » en 1599 (l'OCR donne « 159ç »). Écart d'un an : à vérifier dans une source d'archives avant de trancher. La fiche n'a pas été modifiée. — Vérifié (deux versions gardées), 19 décembre 2026 : Aucune source d'archives en ligne ne donne l'année exacte. La notice de l'Inventaire (IA29002316) dit seulement que La Fontenelle occupe l'île à la fin du XVIe siècle, puis que Jacques II de Névet occupe au début du XVIIe siècle des fortifications « relevées », démantelées en 1619 (déjà sur la fiche). Il y a donc bien eu une démolition entre 1598 et le début du XVIIe siècle, en 1599 selon Cambry. Sources : Inventaire du patrimoine, notice IA29002316 « Ensemble fortifié de l'île Tristan » (POP) (https://pop.culture.gouv.fr/notice/merimee/IA29002316) ; Jacques Cambry, Voyage dans le Finistère, 1799, t. II, p. 277 (https://archive.org/details/voyagedanslefini02camb).",
     "info": "cambry-1799-i0226",
     "sources": [
       {
@@ -22441,7 +22441,7 @@ export default [
     "place": "ile-tristan",
     "type": "note",
     "title": "À vérifier : le menhir de Tristan existe-t-il encore ?",
-    "text": "Un menhir est signalé sur l'île par Fréminville (1835 : une vingtaine de pieds, découvert à marée basse sur l'ancien isthme), Marteville (1843, d'après Fréminville), Sébillot (1905 : sur l'ancien isthme, découvert seulement aux grandes marées) et le guide Joanne (1908 : dans un enclos au bout du chemin du phare). On ne sait pas s'il s'agit du même monument, ni s'il existe encore. À noter aussi : la légende « Les murs de Keris » de la fiche parle, d'après Sébillot, d'un « dolmen » de l'ancien isthme, alors que l'info de cette passe lit « menhir » : à vérifier dans le texte de Sébillot. Question au Conservatoire du littoral ou à la Ville.",
+    "text": "Un menhir est signalé sur l'île par Fréminville (1835 : une vingtaine de pieds, découvert à marée basse sur l'ancien isthme), Marteville (1843, d'après Fréminville), Sébillot (1905 : sur l'ancien isthme, découvert seulement aux grandes marées) et le guide Joanne (1908 : dans un enclos au bout du chemin du phare). On ne sait pas s'il s'agit du même monument, ni s'il existe encore. À noter aussi : la légende « Les murs de Keris » de la fiche parle, d'après Sébillot, d'un « dolmen » de l'ancien isthme, alors que l'info de cette passe lit « menhir » : à vérifier dans le texte de Sébillot. Question au Conservatoire du littoral ou à la Ville. — Reste à vérifier sur place, 19 décembre 2026 : La notice de l'Inventaire de l'ensemble fortifié et les pages sur l'île (Conservatoire du littoral, visites guidées de l'office de tourisme) ne parlent d'aucun menhir. Je n'ai pas pu relire le texte de Sébillot sur archive.org (accès bloqué ici) pour trancher entre dolmen et menhir. D'après l'extrait déjà relevé (sebillot-1904-i0008), Sébillot parle d'un menhir sur l'ancien isthme. Sources : Inventaire du patrimoine, notice IA29002316 « Ensemble fortifié de l'île Tristan » (POP) (https://pop.culture.gouv.fr/notice/merimee/IA29002316) ; Paul Sébillot, Le Folk-lore de France, t. II, 1905, p. 42-49 (https://archive.org/details/lefolkloredefran02sbuoft). À demander : Demander au service patrimoine de la Ville de Douarnenez, qui gère l'île pour le Conservatoire du littoral, ou au guide des visites de l'office de tourisme : « Le menhir signalé par Fréminville (1835) sur l'ancien isthme et par le guide Joanne (1908) au bout du chemin du phare existe-t-il encore ? Où ? » En attendant, vérifier dans Sébillot (t. II, p. 42-49) le mot « dolmen » de la légende Keris : à corriger en « menhir » si l'extrait est juste.",
     "info": "frem-1835-i0099",
     "sources": [
       {
@@ -22464,7 +22464,7 @@ export default [
     "place": "plomarch",
     "type": "note",
     "title": "À vérifier : la pierre sculptée du roi Marc'h est-elle conservée ?",
-    "text": "En 1891, la Société archéologique du Finistère rapporte que la pierre portant la tête du roi Marc'h aux longues oreilles, retrouvée par le baron Halna du Fretay dans une ferme voisine, a été donnée « au musée » par M. de Penanros. Est-elle conservée au Musée départemental breton de Quimper ? Question à poser au musée. Si oui, la légende de la fiche peut le dire et l'anecdote gagner le critère « sur place ».",
+    "text": "En 1891, la Société archéologique du Finistère rapporte que la pierre portant la tête du roi Marc'h aux longues oreilles, retrouvée par le baron Halna du Fretay dans une ferme voisine, a été donnée « au musée » par M. de Penanros. Est-elle conservée au Musée départemental breton de Quimper ? Question à poser au musée. Si oui, la légende de la fiche peut le dire et l'anecdote gagner le critère « sur place ». — Reste à vérifier sur place, 19 décembre 2026 : La pierre ne figure dans aucune notice en ligne accessible ici (Joconde, articles sur la sculpture gallo-romaine du Musée départemental breton). La base Joconde n'a pas pu être interrogée (accès bloqué). La légende de la fiche dit déjà, à juste titre, qu'on ne sait pas si la pierre est conservée. Sources : Bulletin de la SAF, 1891 et 1892, procès-verbaux (https://societe-archeologique.du-finistere.org/bulletin/annee_1892.html). À demander : Écrire au Musée départemental breton (Quimper, service des collections) : « Conservez-vous la pierre sculptée d'une tête aux oreilles de cheval (0,45 × 0,32 × 0,27 m), donnée vers 1891-1892 par M. Guillou de Penanros, trouvée à la ferme de Kerangal près de Plomarc'h (provenance donnée ensuite : Coz-Maner, en Plonévez-Porzay) ? Numéro d'inventaire, exposée ou en réserve ? »",
     "info": "saf-1891-i0001",
     "sources": [
       {
@@ -22498,8 +22498,8 @@ export default [
     "id": "diable-du-juch-verif-massacre",
     "place": "diable-du-juch",
     "type": "note",
-    "title": "À vérifier : lieu du massacre des 1 500 paysans (1595)",
-    "text": "La frise de la fiche dit, d'après l'historien Jean Baudry (1920), que les troupes de La Fontenelle massacrent 1 500 paysans « dans la lande du Juch ». Ogée (1778) le place aussi « aux environs du Juch ». Mais le chanoine Moreau, témoin de l'époque, situe le rassemblement des paysans et le massacre à Saint-Germain-Plougastel (Plogastel-Saint-Germain), p. 303-305. La fiche n'a pas été modifiée : à trancher (Moreau étant la source contemporaine).",
+    "title": "Vérifié : lieu du massacre des 1 500 paysans (1595)",
+    "text": "La frise de la fiche dit, d'après l'historien Jean Baudry (1920), que les troupes de La Fontenelle massacrent 1 500 paysans « dans la lande du Juch ». Ogée (1778) le place aussi « aux environs du Juch ». Mais le chanoine Moreau, témoin de l'époque, situe le rassemblement des paysans et le massacre à Saint-Germain-Plougastel (Plogastel-Saint-Germain), p. 303-305. La fiche n'a pas été modifiée : à trancher (Moreau étant la source contemporaine). — Vérifié (deux versions gardées), 19 décembre 2026 : Le chanoine Moreau, témoin de l'époque, place le rassemblement et le massacre des paysans à Saint-Germain-Plougastel (Plogastel-Saint-Germain). Lucien Boulain (1895), qui le suit, précise que « 1 500 et plus sont couchés dans les landes » de Plogastel, puis parle d'au moins 2 000 morts, sans citer Le Juch. Ogée (1778) et Baudry (1920) le placent « aux environs du Juch ». La source contemporaine désigne Plogastel : la frise du Juch ne peut pas présenter la lande du Juch comme un fait. Si l'utilisateur préfère retirer l'entrée de la frise du Juch, c'est un point à trancher ensemble. Sources : Lucien Boulain, La Fontenelle, vie du partisan ligueur, Pont-Croix, 1895, livraison 2 (Wikisource) (https://fr.wikisource.org/wiki/Souvenirs_de_la_Basse_Cornouaille/Livraison_2/04) ; Jean Moreau, Histoire… guerres de la Ligue, 1857, p. 303-305 (https://archive.org/details/histoiredecequis00more).",
     "info": "ogee-1778-i0015",
     "sources": [
       {
@@ -22783,8 +22783,8 @@ export default [
     "id": "douarnenez-al-lenn",
     "place": "douarnenez",
     "type": "note",
-    "title": "À vérifier : Al Lenn, « le lac », nom breton de la baie ?",
-    "text": "Le Men (1870) écrit que les riverains appellent la baie de Douarnenez « le lac (Al Lenn) ». L'anecdote « Dahut, la sirène des tempêtes » a été ajoutée sans ce nom. À recouper (Office public de la langue bretonne, Grand Terrier) avant de l'afficher comme nom breton de la baie.",
+    "title": "Vérifié : Al Lenn, « le lac », nom breton de la baie ?",
+    "text": "Le Men (1870) écrit que les riverains appellent la baie de Douarnenez « le lac (Al Lenn) ». L'anecdote « Dahut, la sirène des tempêtes » a été ajoutée sans ce nom. À recouper (Office public de la langue bretonne, Grand Terrier) avant de l'afficher comme nom breton de la baie. — Vérifié (deux versions gardées), 19 décembre 2026 : Je n'ai trouvé aucune seconde source qui donne « al lenn » comme nom de la baie. Le nom breton officiel est Bae Douarnenez. Le mot lenn veut bien dire « lac, étang » en breton. On garde donc le nom comme témoignage écrit ancien, attribué à Le Men, et pas comme nom breton de la baie. Sources : René-François Le Men, Revue celtique, t. I, 1870-1872 (https://archive.org/details/revueceltiqu01pari).",
     "info": "lemen-1870-i0004",
     "sources": [
       {
@@ -22798,8 +22798,8 @@ export default [
     "id": "douarnenez-saint-jacques-de-turquie",
     "place": "douarnenez",
     "type": "note",
-    "title": "À vérifier : la statue de « saint Jacques de Turquie » à Pouldavid",
-    "text": "Le Men (1870) dit avoir découvert dans la petite église de Pouldavid une statue de « saint Jacques de Turquie » (Sant Jakez an Turkez, en breton), en face d'un saint Jacques d'Allemagne : bourdon, robe de pèlerin à coquilles, et au-dessus de la tête un fer à cheval fixé au bout d'une tige de métal. Le Men y voit un souvenir des Maures, hypothèse à ne pas reprendre. La statue est-elle toujours à Pouldavid ? Question pour la paroisse ou l'Inventaire.",
+    "title": "Vérifié : la statue de « saint Jacques de Turquie » à Pouldavid",
+    "text": "Le Men (1870) dit avoir découvert dans la petite église de Pouldavid une statue de « saint Jacques de Turquie » (Sant Jakez an Turkez, en breton), en face d'un saint Jacques d'Allemagne : bourdon, robe de pèlerin à coquilles, et au-dessus de la tête un fer à cheval fixé au bout d'une tige de métal. Le Men y voit un souvenir des Maures, hypothèse à ne pas reprendre. La statue est-elle toujours à Pouldavid ? Question pour la paroisse ou l'Inventaire. — Vérifié, 19 décembre 2026 : Couffon et Le Bars (1988) recensent dans l'église Saint-Jacques de Pouldavid deux statues en bois polychrome de saint Jacques le Majeur (« saint Jacques Le Majeur… autre saint Jacques Le Majeur »). C'est la paire décrite par Le Men. Le livret de la Ville (2022) montre un saint Jacques en pèlerin et précise, dans sa légende, que « les fers sont assimilés à des outils oratoires, des instruments de geôliers ou des symboles de pèlerins » : la statue au fer semble donc toujours en place. Une photo de la paroisse confirmerait le fer à cheval. Le nom « saint Jacques de Turquie » n'est attesté que par Le Men. Sources : R. Couffon et A. Le Bars, Diocèse de Quimper et de Léon, nouveau répertoire des églises et chapelles (1988), notice Douarnenez, site du diocèse de Quimper (https://www.diocese-quimper.fr/wp-content/uploads/2021/01/DOUARNEN.pdf) ; Ville de Douarnenez, livret « Patrimoine religieux » (2022) (https://www.douarnenez.bzh/wp-content/uploads/2022/06/Livret-patrimoine-religieux-version-web.pdf) ; Notice Palissy PM29005706 (saint Jacques, Pouldavid) (https://pop.culture.gouv.fr/notice/palissy/PM29005706).",
     "info": "lemen-1870-i0008",
     "sources": [
       {
@@ -22814,7 +22814,7 @@ export default [
     "place": "douarnenez",
     "type": "note",
     "title": "À vérifier : le Christ de Laennec est-il encore à Ploaré ?",
-    "text": "En 1903, la Société archéologique du Finistère signale dans la chapelle des morts de Ploaré un Christ copié de Canova, offert par le cardinal Fesch à Laennec, qui l'a légué à la paroisse (anecdote ajoutée, au passé). Est-il toujours dans l'église Saint-Pierre de Ploaré ? Question pour la paroisse ou l'Inventaire.",
+    "text": "En 1903, la Société archéologique du Finistère signale dans la chapelle des morts de Ploaré un Christ copié de Canova, offert par le cardinal Fesch à Laennec, qui l'a légué à la paroisse (anecdote ajoutée, au passé). Est-il toujours dans l'église Saint-Pierre de Ploaré ? Question pour la paroisse ou l'Inventaire. — Reste à vérifier sur place, 19 décembre 2026 : Aucune source en ligne ne cite ce Christ. Couffon et Le Bars (1988) ne listent à Saint-Herlé qu'un « Christ en croix (nef) » et un « autre Christ en croix (XXe siècle) », sans parler de Laennec. Attention : l'église de Ploaré est dédiée à saint Herlé, pas à saint Pierre (erreur dans la note). L'anecdote au passé reste juste. Sources : R. Couffon et A. Le Bars, Diocèse de Quimper et de Léon, nouveau répertoire des églises et chapelles (1988), notice Douarnenez, site du diocèse de Quimper (https://www.diocese-quimper.fr/wp-content/uploads/2021/01/DOUARNEN.pdf) ; Ville de Douarnenez, livret « Patrimoine religieux » (2022) (https://www.douarnenez.bzh/wp-content/uploads/2022/06/Livret-patrimoine-religieux-version-web.pdf). À demander : Demander aux Amis de Saint-Herlé (amisdesaintherle@gmail.com, 06 09 83 09 83, contact donné par la Ville) : « Le Christ inspiré de Canova, offert par le cardinal Fesch à Laennec et légué à la paroisse (signalé en 1903 dans la chapelle des morts), est-il toujours à Saint-Herlé ? Où ? »",
     "info": "saf-1892-1934-i0012",
     "sources": [
       {
@@ -22942,8 +22942,8 @@ export default [
     "id": "ile-tristan-ordre-brissac",
     "place": "ile-tristan",
     "type": "note",
-    "title": "À vérifier : l'ordre d'arrêter La Fontenelle (15 juillet 1602)",
-    "text": "Luzel (Gwerziou Breiz-Izel, t. II, 1874, p. 62-63) rapporte que le 15 juillet 1602, le maréchal de Brissac ordonna à Charles Budes, sieur du Hirel, gouverneur de Moncontour, d'arrêter Guy Eder de La Fontenelle partout où il le trouverait. Détail nouveau, à recouper avant usage. La date d'exécution lue chez Luzel (« 27 septembre 1602 », OCR abîmé) concorde avec la fiche. Rien n'a été changé.",
+    "title": "Vérifié : l'ordre d'arrêter La Fontenelle (15 juillet 1602)",
+    "text": "Luzel (Gwerziou Breiz-Izel, t. II, 1874, p. 62-63) rapporte que le 15 juillet 1602, le maréchal de Brissac ordonna à Charles Budes, sieur du Hirel, gouverneur de Moncontour, d'arrêter Guy Eder de La Fontenelle partout où il le trouverait. Détail nouveau, à recouper avant usage. La date d'exécution lue chez Luzel (« 27 septembre 1602 », OCR abîmé) concorde avec la fiche. Rien n'a été changé. — Vérifié (deux versions gardées), 19 décembre 2026 : Je n'ai trouvé aucune autre source en ligne pour l'ordre du 15 juillet 1602 donné à Charles Budes du Hirel. La date d'exécution concorde avec la fiche. Luzel est un auteur publié du XIXe siècle : on peut garder le détail en l'attribuant, sans le présenter comme un fait établi. Sources : F.-M. Luzel, Gwerziou Breiz-Izel, t. II, 1874, p. 54-66 (https://archive.org/details/gwerzioubreiziz02luzegoog).",
     "info": "luzel-1874-i0005",
     "sources": [
       {
@@ -23019,7 +23019,7 @@ export default [
     "place": "diable-du-juch",
     "type": "note",
     "title": "À vérifier : la pierre sculptée au pied du mur du cimetière est-elle toujours là ?",
-    "text": "En 1929, Louis Le Guennec signale au pied du mur du cimetière du Juch une pierre sculptée ancienne, qui viendrait du portail du château ou du tombeau des seigneurs, brisé à la Révolution (phrase ajoutée au récit, au passé). Est-elle toujours visible ? Question pour la mairie.",
+    "text": "En 1929, Louis Le Guennec signale au pied du mur du cimetière du Juch une pierre sculptée ancienne, qui viendrait du portail du château ou du tombeau des seigneurs, brisé à la Révolution (phrase ajoutée au récit, au passé). Est-elle toujours visible ? Question pour la mairie. — Reste à vérifier sur place, 19 décembre 2026 : Je n'ai trouvé aucune mention récente de cette pierre en ligne. Le livret de la Ville de Douarnenez ne la cite pas, et Le Juch n'a pas de notice d'Inventaire accessible sur ce point. Sources : Bulletin de la SAF, 1929, p. XXIII (https://societe-archeologique.du-finistere.org/bulletin/annee_1929.html). À demander : Demander à la mairie du Juch : « La pierre sculptée ancienne signalée en 1929 par Louis Le Guennec au pied du mur du cimetière (venue du portail du château ou du tombeau des seigneurs) est-elle toujours visible ? Où exactement ? Une photo ? »",
     "info": "saf-1892-1934-i0011",
     "sources": [
       {
@@ -23033,8 +23033,8 @@ export default [
     "id": "plomarch-tete-roi-march",
     "place": "plomarch",
     "type": "note",
-    "title": "À vérifier : d'où vient la tête du roi Marc'h donnée au musée ?",
-    "text": "La légende de la fiche dit (SAF 1891) qu'Halna du Fretay retrouva dans une ferme voisine la pierre portant la tête du roi aux oreilles de cheval, donnée au musée. Le procès-verbal de 1892 (p. IX-XV) la décrit (0,45 × 0,32 × 0,27 m, tête plate aux oreilles de cheval et aux cornes rudimentaires, « une sorte de satyre »), trouvée à la ferme de Kerangal, mais, selon la correction de Guillou de Penanros, venue en réalité de Coz-Maner, en Plonévez-Porzay. La même séance rapporte que La Villemarqué avait vu, une cinquantaine d'années plus tôt, une sculpture semblable à Plomarc'h (« Porz-Marc'h »), encastrée au-dessus d'une porte, vue aussi par Le Maigre vingt-cinq ans plus tôt, et disparue avec la maison. Deux versions à trancher (musée départemental breton) ; rien n'a été changé sur la fiche.",
+    "title": "Vérifié : d'où vient la tête du roi Marc'h donnée au musée ?",
+    "text": "La légende de la fiche dit (SAF 1891) qu'Halna du Fretay retrouva dans une ferme voisine la pierre portant la tête du roi aux oreilles de cheval, donnée au musée. Le procès-verbal de 1892 (p. IX-XV) la décrit (0,45 × 0,32 × 0,27 m, tête plate aux oreilles de cheval et aux cornes rudimentaires, « une sorte de satyre »), trouvée à la ferme de Kerangal, mais, selon la correction de Guillou de Penanros, venue en réalité de Coz-Maner, en Plonévez-Porzay. La même séance rapporte que La Villemarqué avait vu, une cinquantaine d'années plus tôt, une sculpture semblable à Plomarc'h (« Porz-Marc'h »), encastrée au-dessus d'une porte, vue aussi par Le Maigre vingt-cinq ans plus tôt, et disparue avec la maison. Deux versions à trancher (musée départemental breton) ; rien n'a été changé sur la fiche. — Vérifié (deux versions gardées), 19 décembre 2026 : Le procès-verbal de 1892 de la SAF est la source primaire : la pierre a été trouvée à la ferme de Kerangal, mais Guillou de Penanros la dit venue de Coz-Maner, en Plonévez-Porzay. Une sculpture semblable, vue à Plomarc'h par La Villemarqué puis par Le Maigre, a disparu avec la maison. Les deux versions sont dans le même document : on peut les écrire toutes les deux. L'existence actuelle de la pierre relève du point précédent (musée). Sources : Bulletin de la SAF, 1892, procès-verbaux, p. IX-XV (https://societe-archeologique.du-finistere.org/bulletin/annee_1892.html).",
     "info": "saf-1892-1934-i0008",
     "sources": [
       {
@@ -23087,7 +23087,7 @@ export default [
     "place": "allee-couverte-lesconil",
     "type": "note",
     "title": "À vérifier : où est l'ardoise gravée de Lesconil ?",
-    "text": "En 1909, le Bulletin de la SAF (p. 286) signale une pointe de flèche en ardoise et un éclat d'ardoise gravé (« illusion d'une écriture ») issus des fouilles de Paul du Châtellier à Lesconil, entrés au musée de Kernuz (anecdote ajoutée). Où sont-ils aujourd'hui (collections du Châtellier, musée d'Archéologie nationale) ? Ces objets ne figurent pas dans la liste de la fouille de 1881 donnée par la fiche : fouille plus tardive ou oubli ? Ne jamais parler d'écriture.",
+    "text": "En 1909, le Bulletin de la SAF (p. 286) signale une pointe de flèche en ardoise et un éclat d'ardoise gravé (« illusion d'une écriture ») issus des fouilles de Paul du Châtellier à Lesconil, entrés au musée de Kernuz (anecdote ajoutée). Où sont-ils aujourd'hui (collections du Châtellier, musée d'Archéologie nationale) ? Ces objets ne figurent pas dans la liste de la fouille de 1881 donnée par la fiche : fouille plus tardive ou oubli ? Ne jamais parler d'écriture. — Reste à vérifier sur place, 19 décembre 2026 : Je n'ai pas trouvé d'inventaire en ligne pour ces objets. La collection du Châtellier (musée de Kernuz) est entrée au musée d'Archéologie nationale de Saint-Germain-en-Laye en 1924, comme le montre le cas de la dalle de Saint-Bélec, retrouvée dans ses réserves. Les objets de Lesconil y sont sans doute aussi. Attention : des sites de vulgarisation (ancient-history-sites, megalithic.co.uk, non décisifs) datent la fouille avec du Châtellier d'août 1891 et citent une « pointe de flèche en schiste ». La fiche dit août 1881. À vérifier dans Abgrall (BSAF) avant de toucher à la date. Sources : Bulletin de la SAF, 1909, p. 286 (https://societe-archeologique.du-finistere.org/bulletin/annee_1909.html) ; Notice HAL, dalle de Saint-Bélec (collection du Châtellier retrouvée au MAN) (https://hal.archives-ouvertes.fr/hal-03507764). À demander : Écrire au musée d'Archéologie nationale (Saint-Germain-en-Laye, service des collections, fonds du Châtellier) : « Conservez-vous la pointe de flèche et l'éclat d'ardoise gravé de l'allée couverte de Lesconil (Poullan-sur-Mer), venus de la collection du Châtellier (Kernuz) ? Numéros d'inventaire ? Date de la fouille : 1881 ou 1891 ? »",
     "info": "saf-1892-1934-i0013",
     "sources": [
       {
@@ -23704,8 +23704,8 @@ export default [
     "id": "plomarch-halna-1896-1898",
     "place": "plomarch",
     "type": "note",
-    "title": "À vérifier : Halna du Fretay : 1896 ou 1898 ?",
-    "text": "La fiche date de 1898 la reconnaissance des cuves de salaison par Halna du Fretay. Son mémoire du 3 juin 1896 (BSAF t. XXIII, p. 116-120) propose déjà l'explication, mais pour les cuves de la baie en général, sans nommer Plomarc'h. 1898 est peut-être une publication propre au site. Rien n'a été corrigé.",
+    "title": "Vérifié : Halna du Fretay : 1896 ou 1898 ?",
+    "text": "La fiche date de 1898 la reconnaissance des cuves de salaison par Halna du Fretay. Son mémoire du 3 juin 1896 (BSAF t. XXIII, p. 116-120) propose déjà l'explication, mais pour les cuves de la baie en général, sans nommer Plomarc'h. 1898 est peut-être une publication propre au site. Rien n'a été corrigé. — Vérifié, 19 décembre 2026 : Sanquer et Galliou (Gallia, 1972) reconnaissent à Halna du Fretay d'avoir « le premier » vu juste, dans « un opuscule édité en 1898 » (Histoire du Finistère de la formation quaternaire à la fin de l'ère romaine, Quimper, 1898) où il reprenait des articles déjà parus dans le Bulletin de la SAF, dont celui de 1896. Son explication vaut pour l'ensemble des cuves de la baie, pas pour Plomarc'h seul. 1898 est donc la date du livre, 1896 celle de la première proposition. Sources : R. Sanquer et P. Galliou, « Garum, sel et salaisons en Armorique gallo-romaine », Gallia, t. 30, fasc. 1, 1972, p. 199-223 (Persée) (https://www.persee.fr/doc/galia_0016-4119_1972_num_30_1_2600) ; Même article, copie PDF lue (ancientportsantiques.com) (https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/France/DouarnenezGarum-Sanquer1972.pdf) ; Halna du Fretay, Bulletin de la SAF, t. XXIII, 1896, p. 116-120 (https://societe-archeologique.du-finistere.org/).",
     "info": "bsaf-articles-2026-i0044",
     "origin": "Livres en ligne, seconde passe Penn Sardin, Aven, Glazik, Poher (décembre 2026)",
     "sources": [
@@ -23839,8 +23839,8 @@ export default [
     "id": "douarnenez-heures-affilee",
     "place": "douarnenez",
     "type": "note",
-    "title": "À vérifier : Ouvrières : 72 ou 48 heures d'affilée ?",
-    "text": "La fiche dit : « Elles peuvent travailler jusqu'à 72 heures d'affilée ». Selon Bertin (p. 95), certaines ouvrières travaillent jusqu'à 48 heures d'affilée, 72 heures étant le plafond par semaine accordé par dérogation. Rien n'a été corrigé dans la fiche.",
+    "title": "Vérifié : Ouvrières : 72 ou 48 heures d'affilée ?",
+    "text": "La fiche dit : « Elles peuvent travailler jusqu'à 72 heures d'affilée ». Selon Bertin (p. 95), certaines ouvrières travaillent jusqu'à 48 heures d'affilée, 72 heures étant le plafond par semaine accordé par dérogation. Rien n'a été corrigé dans la fiche. — Vérifié, 19 décembre 2026 : Aucune source ne donne 72 heures d'affilée. Le dossier du centenaire de la Ville parle de journées allant jusqu'à 18 heures, l'article de Théo Bernard (2022) de journées allant jusqu'à 16 heures en saison. Pour Bertin, certaines ouvrières enchaînent jusqu'à 48 heures, 72 heures étant le plafond par semaine. Les 72 heures d'affilée viennent donc d'une confusion. Sources : Ville de Douarnenez, dossier de presse du centenaire de la grève (novembre 2024) (https://www.douarnenez.bzh/wp-content/uploads/2024/11/DP-centenaire-de-la-greve_20241108-2.pdf) ; Théo Bernard, « Soviets et salaires : les sardinières dans la grève de Douarnenez (novembre 1924-janvier 1925) », Cahiers d'histoire. Revue d'histoire critique, 2022 (https://journals.openedition.org/chrhc/19929) ; François Bertin, Penn Sardin, Ouest-France, 2001, p. 95.",
     "info": "bertin-2001-i0119",
     "origin": "Livre Penn Sardin (François Bertin, Ouest-France, 2001), décembre 2026",
     "sources": [
@@ -23853,8 +23853,8 @@ export default [
     "id": "douarnenez-greve-1925-salaire-flanchec",
     "place": "douarnenez",
     "type": "note",
-    "title": "À vérifier : Grève de 1924-1925 : salaire obtenu et blessure de Le Flanchec",
-    "text": "La fiche dit que les ouvrières obtiennent « un franc de l'heure » et que Le Flanchec est « grièvement blessé ». Bertin (p. 123) écrit qu'elles obtiennent « 25 sous de l'heure » (1,25 franc) et que Le Flanchec y perd l'usage de la parole. Le chiffre de Bertin est sans doute erroné ; la perte de la parole est à vérifier. Rien n'a été corrigé.",
+    "title": "Vérifié : Grève de 1924-1925 : salaire obtenu et blessure de Le Flanchec",
+    "text": "La fiche dit que les ouvrières obtiennent « un franc de l'heure » et que Le Flanchec est « grièvement blessé ». Bertin (p. 123) écrit qu'elles obtiennent « 25 sous de l'heure » (1,25 franc) et que Le Flanchec y perd l'usage de la parole. Le chiffre de Bertin est sans doute erroné ; la perte de la parole est à vérifier. Rien n'a été corrigé. — Vérifié, 19 décembre 2026 : La fiche est juste. Le salaire obtenu est de 1 franc de l'heure pour les femmes (au lieu de 0,80) et de 1,50 franc pour les hommes, d'après la Ville, le livret régional « Pemp real a vo » et l'article de Théo Bernard (contrat Quéro du 23 décembre 1924). Les 25 sous de Bertin correspondent à la revendication des « cinq réaux ». Le Flanchec est blessé à la gorge le 1er janvier 1925, hospitalisé à Quimper et de retour le 5 janvier. Aucune source ne dit qu'il a perdu l'usage de la parole. Sources : Théo Bernard, « Soviets et salaires : les sardinières dans la grève de Douarnenez (novembre 1924-janvier 1925) », Cahiers d'histoire. Revue d'histoire critique, 2022 (https://journals.openedition.org/chrhc/19929) ; Ville de Douarnenez, dossier de presse du centenaire de la grève (novembre 2024) (https://www.douarnenez.bzh/wp-content/uploads/2024/11/DP-centenaire-de-la-greve_20241108-2.pdf) ; Région Bretagne, livret du parcours « Pemp real a vo » (centenaire de la grève) (https://patrimoine.bretagne.bzh/wp-content/uploads/Livret-Parcours-PEMP-REAL-A-VO.pdf).",
     "info": "bertin-2001-i0169",
     "origin": "Livre Penn Sardin (François Bertin, Ouest-France, 2001), décembre 2026",
     "sources": [
@@ -23867,8 +23867,8 @@ export default [
     "id": "douarnenez-partage-equipage",
     "place": "douarnenez",
     "type": "note",
-    "title": "À vérifier : Partage de la pêche : à parts égales ?",
-    "text": "La fiche dit : « Les cinq hommes d'équipage se partagent le revenu à parts égales ». Selon Bertin (p. 46), la moitié de la vente paie d'abord la rogue et l'entretien du bateau et des filets ; l'autre moitié est partagée, le mousse touchant une demi-part et le patron parfois une demi-part de plus. Rien n'a été corrigé.",
+    "title": "Vérifié : Partage de la pêche : à parts égales ?",
+    "text": "La fiche dit : « Les cinq hommes d'équipage se partagent le revenu à parts égales ». Selon Bertin (p. 46), la moitié de la vente paie d'abord la rogue et l'entretien du bateau et des filets ; l'autre moitié est partagée, le mousse touchant une demi-part et le patron parfois une demi-part de plus. Rien n'a été corrigé. — Vérifié, 19 décembre 2026 : Bertin, ouvrage de référence sur la pêche sardinière, décrit le partage « à la part » : la moitié de la vente paie d'abord la rogue et l'entretien du bateau et des filets, l'autre moitié est répartie, le mousse touchant une demi-part et le patron parfois une demi-part de plus. Je n'ai trouvé en ligne aucune source qui parle de parts égales. Un document de 1908 classe d'ailleurs les pêcheurs de Douarnenez parmi les « marins à la part ». Sources : François Bertin, Penn Sardin. Deux siècles de pêche à la sardine, Ouest-France, 2001, p. 46.",
     "info": "bertin-2001-i0064",
     "origin": "Livre Penn Sardin (François Bertin, Ouest-France, 2001), décembre 2026",
     "sources": [
@@ -23881,8 +23881,8 @@ export default [
     "id": "port-du-guilvinec-abri-1900",
     "place": "port-du-guilvinec",
     "type": "note",
-    "title": "À vérifier : Premier Abri du marin : 18 février ou 1er mars 1900 ?",
-    "text": "La fiche dit que Jacques de Thézac « ouvre le 18 février 1900 le tout premier de ses Abris du marin ». Bertin (p. 71) date l'inauguration du 1er mars 1900. Peut-être une ouverture et une inauguration. Rien n'a été corrigé.",
+    "title": "Vérifié : Premier Abri du marin : 18 février ou 1er mars 1900 ?",
+    "text": "La fiche dit que Jacques de Thézac « ouvre le 18 février 1900 le tout premier de ses Abris du marin ». Bertin (p. 71) date l'inauguration du 1er mars 1900. Peut-être une ouverture et une inauguration. Rien n'a été corrigé. — Vérifié (deux versions gardées), 19 décembre 2026 : Les sources accessibles (sites touristiques du Pays bigouden, articles de vulgarisation) disent que le premier Abri du marin ouvre au Guilvinec « en mars 1900 », ce qui va dans le sens de Bertin (1er mars). Je n'ai trouvé aucune source pour le 18 février. Ces sources sont secondaires, et le 18 février peut correspondre à une ouverture avant l'inauguration : on ne peut pas trancher. Sources : Destination Pays bigouden, Abri du marin du Guilvinec (https://www.destination-paysbigouden.com/en/offers/abri-du-marin-guilvinec-en-5426867) ; François Bertin, Penn Sardin, 2001, p. 71.",
     "info": "bertin-2001-i0087",
     "origin": "Livre Penn Sardin (François Bertin, Ouest-France, 2001), décembre 2026",
     "sources": [
