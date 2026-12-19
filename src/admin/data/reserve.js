@@ -24497,4 +24497,518 @@ export default [
       }
     ]
   },
+  {
+    "id": "leg-dnz-saint-jacques-fers",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Saint Jacques punit le travail du dimanche",
+    "item": {
+      "title": "Saint Jacques punit le travail du dimanche",
+      "text": "Lève les yeux dans le chœur de l'église Saint-Jacques de Pouldavid : au-dessus de la statue du saint pendent une fourche et des chaînes de charrette. En 1881, l'écrivain André Theuriet s'en étonne, et le sacristain lui raconte leur histoire. Un dimanche, des paysans travaillaient aux champs ; leurs outils disparurent, puis on les retrouva suspendus au-dessus de saint Jacques, qui aurait ainsi puni ceux qui ne respectaient pas le repos du dimanche. Aujourd'hui, le livret du patrimoine propose d'autres lectures de ces fers : outils de pèlerins, instruments de geôliers…",
+      "note": 8,
+      "theme": "croyances"
+    },
+    "sources": [
+      {
+        "label": "André Theuriet, « Douarnenez, paysages et impressions », Revue des Deux Mondes, 3e période, t. 43, 1881, p. 334-380 (journal du 12 septembre)",
+        "url": "https://fr.wikisource.org/wiki/Douarnenez,_paysages_et_impressions"
+      },
+      {
+        "label": "Patrimoine religieux à découvrir, Office de tourisme du Pays de Douarnenez / Ville de Douarnenez, 2022, p. 22-23",
+        "url": "https://www.douarnenez.bzh/wp-content/uploads/2022/06/Livret-patrimoine-religieux-version-web.pdf"
+      }
+    ],
+    "origin": "Recherche web légendes et croyances Penn Sardin, décembre 2026"
+  },
+  {
+    "id": "leg-dnz-saint-vendal-bequilles",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Saint Vendal et les béquilles des guéris",
+    "item": {
+      "title": "Saint Vendal et les béquilles des guéris",
+      "text": "Dans la campagne de Pouldavid, la chapelle Saint-Vendal (fin du XVIe siècle) a, en contrebas, une fontaine réputée guérir les rhumatismes. Les malades guéris y laissaient leurs béquilles en ex-voto : elles sont toujours accrochées dans la chapelle. Le jour du pardon, le deuxième dimanche d'octobre, une petite statue du saint en baigneur, le « petit saint Vendal », reprend sa place sur la fontaine.",
+      "note": 7,
+      "theme": "croyances"
+    },
+    "sources": [
+      {
+        "label": "Patrimoine religieux à découvrir, Office de tourisme du Pays de Douarnenez / Ville de Douarnenez, 2022, p. 20-21",
+        "url": "https://www.douarnenez.bzh/wp-content/uploads/2022/06/Livret-patrimoine-religieux-version-web.pdf"
+      },
+      {
+        "label": "Inventaire général du patrimoine culturel, chapelle Saint-Vendal (POP, IA00005824)",
+        "url": "https://pop.culture.gouv.fr/notice/merimee/IA00005824"
+      },
+      {
+        "label": "Diocèse de Quimper et Léon, notice Douarnenez, paroisse de Pouldavid",
+        "url": "https://www.diocese-quimper.fr/wp-content/uploads/2021/01/DOUARNEN.pdf"
+      }
+    ],
+    "origin": "Recherche web légendes et croyances Penn Sardin, décembre 2026"
+  },
+  {
+    "id": "leg-dnz-ploare-tombe-bebes",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Des bébés sur la tombe de Marguerite Le Nobletz",
+    "item": {
+      "title": "Des bébés sur la tombe de Marguerite Le Nobletz",
+      "text": "Dans le bas-côté nord de l'église de Ploaré, une vieille dalle funéraire a reçu le corps de Marguerite Le Nobletz, sœur du missionnaire Michel Le Nobletz. En 1885, l'abbé Abgrall note une coutume encore vivante : les mères dont l'enfant tardait à marcher le portaient en procession dans les nefs, puis le déposaient sur cette tombe.",
+      "note": 7,
+      "theme": "croyances"
+    },
+    "sources": [
+      {
+        "label": "Infobretagne, Ploaré (citant l'abbé Abgrall)",
+        "url": "https://www.infobretagne.com/ploare.htm"
+      },
+      {
+        "label": "Abbé Abgrall, « Une pierre tumulaire de l'église de Ploaré », Bulletin de la Société archéologique du Finistère, 1885, p. 442 et suivantes",
+        "url": "https://societe-archeologique.du-finistere.org/bulletin/annee_1885.html"
+      }
+    ],
+    "origin": "Recherche web légendes et croyances Penn Sardin, décembre 2026"
+  },
+  {
+    "id": "douarnenez-ploare-dalle-nobletz",
+    "place": "douarnenez",
+    "type": "note",
+    "title": "À vérifier : la dalle de Marguerite Le Nobletz est-elle encore visible à Ploaré ?",
+    "text": "Anecdote en réserve « Des bébés sur la tombe de Marguerite Le Nobletz » (Abgrall 1885, cité par Infobretagne). Article original du BSAF non lu (pagination 442-446 ou 442-448 selon les sources). La dalle est-elle toujours visible dans le bas-côté nord de l'église Saint-Herlé ? Question pour la paroisse.",
+    "origin": "Recherche web légendes et croyances Penn Sardin, décembre 2026",
+    "sources": [
+      {
+        "label": "Infobretagne, Ploaré",
+        "url": "https://www.infobretagne.com/ploare.htm"
+      }
+    ]
+  },
+  {
+    "id": "leg-dnz-ploare-foudre-1751",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "La foudre sur l'église de Ploaré",
+    "item": {
+      "title": "La foudre sur l'église de Ploaré",
+      "text": "Dans la nuit du 15 au 16 mars 1751, la foudre abat les deux clochetons ouest de l'église de Ploaré ; ils seront refaits plus bas, coiffés d'un lanternon, alors que ceux de l'est ont gardé leur flèche. D'après Jacques Cambry, cité par Infobretagne, le tonnerre serait entré pendant une messe : le prêtre, resté calme, aurait donné une absolution générale et continué l'office, et la foudre aurait tué deux personnes.",
+      "note": 7,
+      "theme": "insolite"
+    },
+    "sources": [
+      {
+        "label": "Diocèse de Quimper et Léon, notice Douarnenez, église Saint-Herlé",
+        "url": "https://www.diocese-quimper.fr/wp-content/uploads/2021/01/DOUARNEN.pdf"
+      },
+      {
+        "label": "Infobretagne, Ploaré (registre des délibérations, citation de Cambry)",
+        "url": "https://www.infobretagne.com/ploare.htm"
+      }
+    ],
+    "origin": "Recherche web légendes et croyances Penn Sardin, décembre 2026"
+  },
+  {
+    "id": "douarnenez-ploare-foudre-1751",
+    "place": "douarnenez",
+    "type": "note",
+    "title": "À vérifier : la foudre de 1751 à Ploaré est-elle tombée pendant une messe ?",
+    "text": "Le diocèse et le registre parlent d'une nuit (15-16 mars 1751) ; Infobretagne, citant Cambry, d'une messe du dimanche avec deux morts. Passage de Cambry (Voyage dans le Finistère, 1799) à retrouver, absent de cambry-1799.json. Rien n'a été tranché.",
+    "origin": "Recherche web légendes et croyances Penn Sardin, décembre 2026",
+    "sources": [
+      {
+        "label": "Infobretagne, Ploaré",
+        "url": "https://www.infobretagne.com/ploare.htm"
+      },
+      {
+        "label": "Diocèse de Quimper et Léon, notice Douarnenez",
+        "url": "https://www.diocese-quimper.fr/wp-content/uploads/2021/01/DOUARNEN.pdf"
+      }
+    ]
+  },
+  {
+    "id": "leg-dnz-ploare-saint-yves",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "« Avant d'engager un procès… »",
+    "item": {
+      "title": "« Avant d'engager un procès… »",
+      "text": "Dans l'église de Ploaré, l'autel de saint Yves, patron des avocats, porte une inscription en breton : « Tud vad, araog procezi, goulennit sklerijen tal an aoter ma savet d'enori sant Youen ». Traduction : « Bonnes gens, avant d'engager un procès, demandez la lumière au pied de cet autel, élevé en l'honneur de saint Yves. » Le bas-relief montre le saint entre le riche et le pauvre.",
+      "note": 6,
+      "theme": "langue"
+    },
+    "sources": [
+      {
+        "label": "Diocèse de Quimper et Léon, notice Douarnenez, église Saint-Herlé, mobilier",
+        "url": "https://www.diocese-quimper.fr/wp-content/uploads/2021/01/DOUARNEN.pdf"
+      },
+      {
+        "label": "Infobretagne, Ploaré",
+        "url": "https://www.infobretagne.com/ploare.htm"
+      }
+    ],
+    "origin": "Recherche web légendes et croyances Penn Sardin, décembre 2026"
+  },
+  {
+    "id": "leg-dnz-ploare-lutteurs",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Deux gâteaux pour les lutteurs de Ploaré",
+    "item": {
+      "title": "Deux gâteaux pour les lutteurs de Ploaré",
+      "text": "Chaque année, le dimanche de la Trinité et le premier dimanche de septembre, des hommes de Ploaré s'affrontaient à la lutte et à la course sur le chemin de la chapelle Sainte-Croix. La paroisse offrait en prix deux gâteaux d'une valeur de quatre livres. Le 17 janvier 1746, le seigneur du Vieux-Châtel obtient du Parlement l'interdiction de cet « exercice si profane », à cause des blessures et des désordres.",
+      "note": 6,
+      "theme": "vie-autrefois"
+    },
+    "sources": [
+      {
+        "label": "Infobretagne, Ploaré (arrêt du Parlement du 17 janvier 1746)",
+        "url": "https://www.infobretagne.com/ploare.htm"
+      }
+    ],
+    "origin": "Recherche web légendes et croyances Penn Sardin, décembre 2026"
+  },
+  {
+    "id": "leg-dnz-an-dahud",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Dahut a sa rue",
+    "item": {
+      "title": "Dahut a sa rue",
+      "text": "Une impasse de Douarnenez s'appelle An Dahud, du nom de la fille du roi Gradlon dans la légende d'Ys. En 2005, l'enquête de l'Office public de la langue bretonne relève aussi ce nom pour un ruisseau de Pouldavid, et se souvient d'un ancien café du quartier baptisé An Ankoù, « l'ouvrier de la mort ».",
+      "note": 6,
+      "theme": "langue"
+    },
+    "sources": [
+      {
+        "label": "Office public de la langue bretonne, Commune de Douarnenez, étude des toponymes, 2005, p. 8",
+        "url": "https://www.fr.brezhoneg.bzh/include/viewFile.php?idtf=3442&path=55%2F3442_965_Douarnenez-2005.pdf"
+      }
+    ],
+    "origin": "Recherche web légendes et croyances Penn Sardin, décembre 2026"
+  },
+  {
+    "id": "leg-dnz-cantique-corentin",
+    "place": "douarnenez",
+    "type": "anecdote",
+    "title": "Le naufragé de l'île de Douarnenez",
+    "item": {
+      "title": "Le naufragé de l'île de Douarnenez",
+      "text": "Un cantique breton du père Maunoir (Hent ar Baradoz, 1734), traduit par Luzel en 1881, raconte un jeune homme jeté à la mer par son oncle et porté jusqu'à « une île, auprès de Douarnenez ». Il y vit cinq ans, nourri par saint Corentin, puis un vieillard qui marche sur l'eau le ramène à terre : c'était le mort qu'il avait fait enterrer avec ses trente écus. Luzel lui-même y voit « plus de la légende et du conte que de l'histoire ».",
+      "note": 5,
+      "theme": "croyances"
+    },
+    "sources": [
+      {
+        "label": "F.-M. Luzel, Légendes chrétiennes de la Basse-Bretagne, t. II, 1881, Cantique spirituel de saint Corentin",
+        "url": "https://fr.wikisource.org/wiki/L%C3%A9gendes_chr%C3%A9tiennes/Cantique_spirituel_de_saint_Corentin"
+      }
+    ],
+    "origin": "Recherche web légendes et croyances Penn Sardin, décembre 2026"
+  },
+  {
+    "id": "leg-plomarch-morvarch-biche",
+    "place": "plomarch",
+    "type": "anecdote",
+    "title": "Le cheval Morvarc'h et la biche",
+    "item": {
+      "title": "Le cheval Morvarc'h et la biche",
+      "text": "Dans la version racontée par Yann Brékilien (1973), le roi Marc'h de Plomarc'h chasse sur son cheval fabuleux, Morvarc'h, une biche qu'il n'arrive pas à rattraper. Il la coince au bord de la falaise, au-dessus d'Ys engloutie, et tire : la flèche revient et tue son cheval. La biche devient Dahut, la fille de Gradlon, qui donne au roi des oreilles de cheval avant de retourner à la mer. Une réécriture du XXe siècle, qui relie les trois légendes du lieu.",
+      "note": 6,
+      "theme": "croyances"
+    },
+    "sources": [
+      {
+        "label": "Wikipédia, Morvarc'h, d'après Yann Brékilien, Contes et légendes du pays breton, 1973, p. 38-43",
+        "url": "https://fr.wikipedia.org/wiki/Morvarc%27h"
+      }
+    ],
+    "origin": "Recherche web légendes et croyances Penn Sardin, décembre 2026"
+  },
+  {
+    "id": "leg-juch-quete-trepasses",
+    "place": "diable-du-juch",
+    "type": "anecdote",
+    "title": "La quête des Trépassés",
+    "item": {
+      "title": "La quête des Trépassés",
+      "text": "La paroisse du Juch était divisée en quatre quartiers, Stang Vihan, Stang Vras, Stang Kreis et Stang Kermenguy. Chaque 2 novembre, jour des Morts, quatre groupes de fabriciens (les laïcs chargés des biens de la paroisse) les parcouraient pour la quête des Trépassés.",
+      "note": 5,
+      "theme": "croyances"
+    },
+    "sources": [
+      {
+        "label": "Wikipédia, Le Juch, Histoire (paragraphe sans source, à recouper)",
+        "url": "https://fr.wikipedia.org/wiki/Le_Juch"
+      }
+    ],
+    "origin": "Recherche web légendes et croyances Penn Sardin, décembre 2026"
+  },
+  {
+    "id": "leg-lesconil-ni-autels",
+    "place": "allee-couverte-lesconil",
+    "type": "anecdote",
+    "title": "Ni autels ni sacrifices",
+    "item": {
+      "title": "Ni autels ni sacrifices",
+      "text": "En 1891, le baron Halna du Fretay publie ses fouilles des landes de Penfoënnec, à Poullan. On croyait alors que les dolmens et les roches à cuvettes avaient été des autels de sacrifices. D'après lui, ni les uns ni les autres « n'ont été des autels » : « il faut renoncer à cette vieille légende ».",
+      "note": 5,
+      "theme": "croyances"
+    },
+    "sources": [
+      {
+        "label": "Halna du Fretay, « Preuves à l'appui de l'histoire des temps néolithiques », Bulletin de la Société archéologique du Finistère, t. XVIII, 1891, p. 310-340",
+        "url": "https://societe-archeologique.du-finistere.org/bulletin_article/saf1891_0310_0340.html"
+      }
+    ],
+    "origin": "Recherche web légendes et croyances Penn Sardin, décembre 2026"
+  },
+  {
+    "id": "leg-lesconil-chambre-geant",
+    "place": "allee-couverte-lesconil",
+    "type": "anecdote",
+    "title": "La chambre du géant",
+    "item": {
+      "title": "La chambre du géant",
+      "text": "Sur la côte de Poullan, dans les landes de Penfoënnec, un abri sous roche au bord de la mer s'appelait C'hambr-ar-Gueor, « la chambre du géant ». Le baron Halna du Fretay y trouve en 1891 des silex taillés, deux haches polies et des pierres de fronde.",
+      "note": 5,
+      "theme": "langue"
+    },
+    "sources": [
+      {
+        "label": "Halna du Fretay, Bulletin de la Société archéologique du Finistère, t. XVIII, 1891, p. 310-340",
+        "url": "https://societe-archeologique.du-finistere.org/bulletin_article/saf1891_0310_0340.html"
+      }
+    ],
+    "origin": "Recherche web légendes et croyances Penn Sardin, décembre 2026"
+  },
+  {
+    "id": "allee-couverte-lesconil-deux-monuments",
+    "place": "allee-couverte-lesconil",
+    "type": "note",
+    "title": "À vérifier : deux monuments mégalithiques à Lesconil ?",
+    "text": "Halna du Fretay (BSAF 1891, p. 310-340) parle des « deux immenses monuments mégalithiques de Lesconil, en Poullan ». La fiche n'en décrit qu'un. Un second monument (détruit ? confondu avec un voisin ?) : à vérifier (mairie de Poullan, Inventaire).",
+    "origin": "Recherche web légendes et croyances Penn Sardin, décembre 2026",
+    "sources": [
+      {
+        "label": "Halna du Fretay, BSAF, t. XVIII, 1891, p. 310-340",
+        "url": "https://societe-archeologique.du-finistere.org/bulletin_article/saf1891_0310_0340.html"
+      }
+    ]
+  },
+  {
+    "id": "leg-lesconil-christ-leslan",
+    "place": "allee-couverte-lesconil",
+    "type": "anecdote",
+    "title": "Le sang du Christ de Leslan",
+    "item": {
+      "title": "Le sang du Christ de Leslan",
+      "text": "Selon une tradition rapportée par le chanoine Pérennès, un homme de Poullan aurait tué tous les habitants du moulin de Coat-Yun, sauf son filleul. Portant la croix aux obsèques, il aurait vu le sang couler des plaies du Christ ; la croix de Leslan, au sud du bourg, aurait été dressée à cet endroit.",
+      "note": 4,
+      "theme": "croyances"
+    },
+    "sources": [
+      {
+        "label": "Infobretagne, Poullan-sur-Mer (d'après le chanoine Pérennès)",
+        "url": "https://www.infobretagne.com/poullan-sur-mer.htm"
+      }
+    ],
+    "origin": "Recherche web légendes et croyances Penn Sardin, décembre 2026"
+  },
+  {
+    "id": "leg-nevez-rochers-noel",
+    "place": "pont-aven",
+    "type": "anecdote",
+    "title": "Les rochers qui vont boire à la mer",
+    "item": {
+      "title": "Les rochers qui vont boire à la mer",
+      "text": "À Névez, on raconte que les gros blocs de granit arrondis des champs et des landes descendent boire à la mer la nuit de Noël, pendant les douze coups de minuit, et que l'or est caché sous la plupart d'entre eux. Un jeune valet de ferme, qui a entendu les bœufs de l'étable parler de l'or du rocher voisin, court avec son sac au premier coup de minuit et le remplit. Au douzième coup, le rocher revient et l'écrase. À Névez, on dit qu'il venait de Trégunc. Légende recueillie par l'abbé Le Beux, citée par H. Pérennès.",
+      "note": 8,
+      "theme": "croyances"
+    },
+    "sources": [
+      {
+        "label": "Infobretagne, Névez (manoir et dolmen de Poulguin, d'après H. Pérennès)",
+        "url": "https://www.infobretagne.com/nevez.htm"
+      }
+    ],
+    "origin": "Recherche web légendes et croyances Aven, décembre 2026"
+  },
+  {
+    "id": "leg-nevez-henan-pie",
+    "place": "pont-aven",
+    "type": "anecdote",
+    "title": "L'héritière du Hénan et la pie morte",
+    "item": {
+      "title": "L'héritière du Hénan et la pie morte",
+      "text": "Selon la légende du château du Hénan, bâti au XVe siècle au bord de l'Aven, la jeune héritière trouve un jour une pie morte. Elle y voit la fin de toutes choses et le bonheur fugitif de la richesse : elle fait arrêter la construction du château et entre au Carmel de Quimper.",
+      "note": 7,
+      "theme": "croyances"
+    },
+    "sources": [
+      {
+        "label": "Infobretagne, Névez, nota sur le château du Hénan (d'après Michel de Mauny)",
+        "url": "https://www.infobretagne.com/nevez.htm"
+      }
+    ],
+    "origin": "Recherche web légendes et croyances Aven, décembre 2026"
+  },
+  {
+    "id": "leg-concarneau-saint-rioc",
+    "place": "concarneau",
+    "type": "anecdote",
+    "title": "Saint Rioc, l'ermite couvert de mousse",
+    "item": {
+      "title": "Saint Rioc, l'ermite couvert de mousse",
+      "text": "Lanriec, c'est le lann (« ermitage ») de saint Rioc. D'après Albert Le Grand, Rioc vécut ermite sur un rocher de Camaret, où saint Guénolé le retrouva une quarantaine d'années plus tard, couvert d'une « mousse rousseâtre » qui le protégeait du temps. Sa chapelle de Lanriec a été démolie en 1962 : ses pierres ont servi à agrandir la chapelle de Sainte-Marine, à Combrit, et sa statue a été volée en 1979.",
+      "note": 7,
+      "theme": "croyances"
+    },
+    "sources": [
+      {
+        "label": "Infobretagne, Lanriec (d'après Albert Le Grand)",
+        "url": "https://www.infobretagne.com/lanriec.htm"
+      },
+      {
+        "label": "Louis Gaonac'h, inventaire « Concarneau », diocèse de Quimper et Léon, paroisse de Lanriec, chapelle Saint-Rioc",
+        "url": "https://www.diocese-quimper.fr/wp-content/uploads/2021/01/CONCARNE.pdf"
+      }
+    ],
+    "origin": "Recherche web légendes et croyances Aven, décembre 2026"
+  },
+  {
+    "id": "concarneau-saint-rioc-legende-commune",
+    "place": "concarneau",
+    "type": "note",
+    "title": "Proposition : saint Rioc en légende commune Camaret / Concarneau",
+    "text": "La légende de saint Rioc est déjà sur la fiche camaret-tour-vauban. Si on veut l'afficher à Concarneau (Lanriec), la passer dans src/data/legends.js avec places camaret-tour-vauban et concarneau, et y ajouter la phrase sur la chapelle de Lanriec, plutôt que de la dupliquer. À décider à l'équilibrage de l'Aven.",
+    "origin": "Recherche web légendes et croyances Aven, décembre 2026",
+    "sources": [
+      {
+        "label": "Louis Gaonac'h, inventaire « Concarneau », diocèse de Quimper et Léon",
+        "url": "https://www.diocese-quimper.fr/wp-content/uploads/2021/01/CONCARNE.pdf"
+      }
+    ]
+  },
+  {
+    "id": "leg-concarneau-portrait-saint-luc",
+    "place": "concarneau",
+    "type": "anecdote",
+    "title": "Le vrai portrait de la Vierge… peint par saint Luc",
+    "item": {
+      "title": "Le vrai portrait de la Vierge… peint par saint Luc",
+      "text": "Dans la chapelle de la Croix, face à la mer, une toile de la fin du XVIIe siècle porte l'inscription « Le vrai portrait de la Ste Vierge peint par St Luc » : selon la tradition, l'évangéliste Luc avait peint la Vierge. La toile est en fait de Luc Floc'h, un peintre de Lannion surnommé « Saint-Luc ». La chapelle garde aussi un ex-voto de 1841 appelé, à tort, « le Radeau de la Méduse ».",
+      "note": 6,
+      "theme": "croyances"
+    },
+    "sources": [
+      {
+        "label": "Louis Gaonac'h, inventaire « Concarneau », diocèse de Quimper et Léon, chapelle de la Croix",
+        "url": "https://www.diocese-quimper.fr/wp-content/uploads/2021/01/CONCARNE.pdf"
+      }
+    ],
+    "origin": "Recherche web légendes et croyances Aven, décembre 2026"
+  },
+  {
+    "id": "leg-concarneau-vachics",
+    "place": "concarneau",
+    "type": "anecdote",
+    "title": "Les Vachics du Passage",
+    "item": {
+      "title": "Les Vachics du Passage",
+      "text": "Les gens de la Ville Close surnommaient « Vachics » les habitants du Passage-Lanriec, sur l'autre rive : des gardiens de vaches plutôt que des marins. Depuis 2017, le bac électrique qui traverse l'estuaire du Moros porte ce nom, Le Vachic.",
+      "note": 6,
+      "theme": "langue"
+    },
+    "sources": [
+      {
+        "label": "Wikipédia, Lanriec (citant Le Télégramme)",
+        "url": "https://fr.wikipedia.org/wiki/Lanriec"
+      }
+    ],
+    "origin": "Recherche web légendes et croyances Aven, décembre 2026"
+  },
+  {
+    "id": "leg-concarneau-monnaie-ave",
+    "place": "concarneau",
+    "type": "anecdote",
+    "title": "Payées en monnaie d'Avé",
+    "item": {
+      "title": "Payées en monnaie d'Avé",
+      "text": "Selon Victor Pierre (1867), de vieilles femmes s'agenouillaient devant les bateaux de Concarneau pour prier. Les pêcheurs leur lançaient des sardines, et elles payaient « tout de suite en monnaie d'Avé », en Je vous salue Marie. Référence exacte de Victor Pierre à retrouver avant publication.",
+      "note": 5,
+      "theme": "croyances"
+    },
+    "sources": [
+      {
+        "label": "Wikipédia, Concarneau, Histoire (citant Victor Pierre, 1867)",
+        "url": "https://fr.wikipedia.org/wiki/Concarneau"
+      }
+    ],
+    "origin": "Recherche web légendes et croyances Aven, décembre 2026"
+  },
+  {
+    "id": "leg-nevez-tremorvezen",
+    "place": "pont-aven",
+    "type": "anecdote",
+    "title": "Trémorvezen, la chapelle des trois Marie",
+    "item": {
+      "title": "Trémorvezen, la chapelle des trois Marie",
+      "text": "À Névez, la chapelle Notre-Dame de la Clarté de Trémorvezen est appelée Chapel an Teir Vari, « la chapelle des trois Marie », à cause de ses trois statues de la Vierge. Les pèlerins venaient se laver les yeux à sa fontaine en priant Notre-Dame de la Clarté. La chapelle garde un ex-voto, un trois-mâts de 1905, « Souvenir des marins de 1904 ».",
+      "note": 6,
+      "theme": "croyances"
+    },
+    "sources": [
+      {
+        "label": "Infobretagne, Névez",
+        "url": "https://www.infobretagne.com/nevez.htm"
+      },
+      {
+        "label": "Inventaire « Névez », diocèse de Quimper et Léon",
+        "url": "https://www.diocese-quimper.fr/wp-content/uploads/2021/01/nevez.pdf"
+      }
+    ],
+    "origin": "Recherche web légendes et croyances Aven, décembre 2026"
+  },
+  {
+    "id": "leg-nevez-beurre-cordes",
+    "place": "pont-aven",
+    "type": "anecdote",
+    "title": "Du beurre pour saint Herbot, des cordes pour saint Corentin",
+    "item": {
+      "title": "Du beurre pour saint Herbot, des cordes pour saint Corentin",
+      "text": "À Névez, saint Herbot recevait à la chapelle Sainte-Barbe des offrandes de beurre, la veille de la Trinité. À la chapelle Saint-Mathieu, le pardon de saint Corentin comportait une offrande de cordes, que le sacristain revendait aux enchères.",
+      "note": 5,
+      "theme": "croyances"
+    },
+    "sources": [
+      {
+        "label": "Infobretagne, Névez",
+        "url": "https://www.infobretagne.com/nevez.htm"
+      },
+      {
+        "label": "Inventaire « Névez », diocèse de Quimper et Léon",
+        "url": "https://www.diocese-quimper.fr/wp-content/uploads/2021/01/nevez.pdf"
+      }
+    ],
+    "origin": "Recherche web légendes et croyances Aven, décembre 2026"
+  },
+  {
+    "id": "leg-concarneau-gradlon-maisons",
+    "place": "concarneau",
+    "type": "anecdote",
+    "title": "Cinq maisons données par Gradlon",
+    "item": {
+      "title": "Cinq maisons données par Gradlon",
+      "text": "D'après le cartulaire de Landévennec, rédigé vers 1050, le roi légendaire Gradlon donna à saint Guénolé cinq maisons en Beuzec : on y place l'origine du prieuré de l'îlot, près de l'actuelle place Saint-Guénolé.",
+      "note": 5,
+      "theme": "croyances"
+    },
+    "sources": [
+      {
+        "label": "Infobretagne, Concarneau",
+        "url": "https://www.infobretagne.com/concarneau.htm"
+      }
+    ],
+    "origin": "Recherche web légendes et croyances Aven, décembre 2026"
+  },
 ];
