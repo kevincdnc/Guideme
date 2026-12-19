@@ -81,6 +81,7 @@ import b2_daubuisson_1806 from './daubuisson-1806.json';
 import b2_delaporte_1905 from './delaporte-1905.json';
 import b2_lebraz_1923 from './lebraz-1923.json';
 import b2_bertin_2001 from './bertin-2001.json';
+import b3_mdv_1995 from './mdv-1995.json';
 
 export const DOCUMENTS = [
   {
@@ -2343,10 +2344,52 @@ export const DOCUMENTS = [
       ]
     },
     "novelty": "7 anecdotes publiées : les voiles noires, le filet des veuves, la bourse aux sardines, la soupe de balai (Douarnenez), le 14 juillet 1902 des briseurs de machines, l'émeute de juillet 1909 à Concarneau, les 15 000 barils de rogue du Port-Rhu. 4 points à vérifier (heures d'affilée, salaire de 1925, partage de la pêche, date du premier Abri du marin)."
+  },
+  {
+    "id": "mdv-1995",
+    "origin": "scan",
+    "type": "Livre",
+    "title": "Le pays de Douarnenez de la fin du Moyen Âge à nos jours",
+    "author": "Ouvrage collectif : actes du colloque de Douarnenez (juin 1993), avec Jean Tanguy, Yves Tanneau, Bernard Tanguy, Jean-Louis Le Floch, Alain Le Doaré, Anne-Dénès Martin, Denise Delouche, Bernard Cadoret, Jean-Michel Le Boulanger, Claude Geslin, Josick Peuziat, Claudine Le Moigne, Jean-Pierre Philippe",
+    "publisher": "Mémoire de la Ville (n° 25) et Centre de recherche bretonne et celtique (UBO, Brest), Douarnenez",
+    "year": 1995,
+    "pages": 151,
+    "scanned": "2026-12-19",
+    "status": "Lu",
+    "missing": "p. 82 à 89 non photographiées (fin de l'article de Denise Delouche sur les peintres) ; quelques bords de colonnes coupés",
+    "iconography": "Cartes postales anciennes (processions, bénédiction de la mer, pardon du Juch), cartes anciennes (Blaeu, Idrisi, portulan de 1312), graphiques, tableau d'Alex Masson en couverture",
+    "summary": "Les actes d'un colloque d'historiens sur le pays de Douarnenez, du XVIe siècle à nos jours, en 14 articles : les toiles à voiles de Locronan, les actes notariés, l'île Tristan et son prieuré (aveu de 1541), les paroisses du XIXe siècle, la confrérie Notre-Dame de la Mer, les femmes et l'argent, les peintres, la pêche à la sardine et ses conflits, l'industrie de la conserve, le congrès syndical de 1903, la rivière de Pouldavid et le Port-Rhu, l'identité douarneniste, les chantiers navals et Telenn Mor. Texte savant, sourcé et annoté, en très petits caractères.",
+    "rating": {
+      "score": 4,
+      "verdict": "Le livre le plus riche lu pour Douarnenez : des faits précis et sourcés, et une vraie matière pour l'île Tristan, le Port-Musée et Locronan.",
+      "criteria": [
+        [
+          "Faits neufs pour nos fiches",
+          "Environ 375 infos neuves, surtout pour Douarnenez (277), le Port-Musée (47), l'île Tristan (36) et Locronan (20)"
+        ],
+        [
+          "Publié sur le site",
+          "8 anecdotes ajoutées (Douarnenez 3, Port-Musée 2, île Tristan, Plomarc'h, Locronan) ; le reste en attente dans le Studio"
+        ],
+        [
+          "Matière pour de nouvelles fiches",
+          "Moyenne : Tréboul, Pouldavid, Ploaré, chapelles Saint-Jean et Sainte-Hélène (111 infos)"
+        ],
+        [
+          "Fiabilité",
+          "Forte : historiens et archives citées ; 14 écarts avec nos fiches à trancher"
+        ],
+        [
+          "Images utilisables",
+          "38 images inventoriées, surtout des cartes postales : retrouver les originaux libres"
+        ]
+      ]
+    },
+    "novelty": "8 anecdotes publiées : les émeutes contre la senne, la dame au cercueil de plomb, les gars de la médaille (Douarnenez), la moitié de chaque marsouin (île Tristan), Jules Breton au lavoir (Plomarc'h), le chantier bolchevique et les neuf « mauritaniens » (Port-Musée), des voiles pour l'Armada ? (Locronan). 14 écarts avec nos fiches en cours de vérification."
   }
 ];
 
-export const DATA = { 'biet-2020': biet2020, 'ptp-2026': ptp2026, 'qda-2012': qda2012, 'dnz-2000': dnz2000, 'gou-2001': gou2001, 'hpb-2002': hpb2002, 'csz-2014': csz2014, 'mps-2003': mps2003, 'rds-1893': rds1893, 'cap-2005': cap2005, 'lcg-bsaf': lcgBsaf, 'cambry-1799': cambry1799, 'frem-1835': frem1835, 'flaubert-1847': flaubert1847, 'ardouin-1895': b_ardouin_1895, 'blackburn-1880': b_blackburn_1880, 'jephson-1859': b_jephson_1859, 'joanne-1881': b_joanne_1881, 'macquoid-1877': b_macquoid_1877, 'marteville-1843': b_marteville_1843, 'palliser-1869': b_palliser_1869, 'phares-1838': b_phares_1838, 'souvestre-1836': b_souvestre_1836, 'souvestre-1845': b_souvestre_1845, 'carmarthen-1694': b_carmarthen_1694, 'ducamp-1882': b_ducamp_1882, 'joanne-1908': b_joanne_1908, 'laborderie-1888': b_laborderie_1888, 'lebraz-1902': b_lebraz_1902, 'legrand-1636': b_legrand_1636, 'lemen-1876': b_lemen_1876, 'levot-1864': b_levot_1864, 'moreau-1857': b_moreau_1857, 'ogee-1778': b_ogee_1778, 'sebillot-1904': b_sebillot_1904, 'abgrall-1904': b_abgrall_1904, 'hare-1895': b_hare_1895, 'juncker-1835': b_juncker_1835, 'saf-1878-1902': b_saf_1878_1902, 'trollope-1840': b_trollope_1840, 'saf-1891': b_saf_1891, 'lemen-1870': b_lemen_1870, 'loth-1890': b_loth_1890, 'luzel-1868': b_luzel_1868, 'luzel-1874': b_luzel_1874, 'luzel-1881': b_luzel_1881, 'sauve-1878': b_sauve_1878, 'sauve-1881': b_sauve_1881, 'villemarque-1867': b_villemarque_1867, 'coste-1861': b_coste_1861, 'delaporte-1913': b_delaporte_1913, 'delioux-1837': b_delioux_1837, 'enpc-phares-1837': b_enpc_phares_1837, 'geffroy-1903': b_geffroy_1903, 'guillemart-1868': b_guillemart_1868, 'legoffic-ame-bretonne': b_legoffic_ame_bretonne, 'saf-1892-1934': b_saf_1892_1934, 'sailing-1877': b_sailing_1877, 'vallaux-1920': b_vallaux_1920, 'chasse-1921': b2_chasse_1921, 'menpes-1905': b2_menpes_1905, 'simmons-1922': b2_simmons_1922, 'infobretagne-textes': b2_infobretagne_textes, 'bsaf-articles-2026': b2_bsaf_articles_2026, 'lebraz-1894': b2_lebraz_1894, 'boulain-1895': b2_boulain_1895, 'chevrillon-1920': b2_chevrillon_1920, 'deguignet-1905': b2_deguignet_1905, 'legrand-1901': b2_legrand_1901, 'cambry-souvestre-1836': b2_cambry_souvestre_1836, 'baudry-1920': b2_baudry_1920, 'revues-savantes-2026': b2_revues_savantes_2026, 'wheeler-1957': b2_wheeler_1957, 'daubuisson-1806': b2_daubuisson_1806, 'delaporte-1905': b2_delaporte_1905, 'lebraz-1923': b2_lebraz_1923, 'bertin-2001': b2_bertin_2001 };
+export const DATA = { 'biet-2020': biet2020, 'ptp-2026': ptp2026, 'qda-2012': qda2012, 'dnz-2000': dnz2000, 'gou-2001': gou2001, 'hpb-2002': hpb2002, 'csz-2014': csz2014, 'mps-2003': mps2003, 'rds-1893': rds1893, 'cap-2005': cap2005, 'lcg-bsaf': lcgBsaf, 'cambry-1799': cambry1799, 'frem-1835': frem1835, 'flaubert-1847': flaubert1847, 'ardouin-1895': b_ardouin_1895, 'blackburn-1880': b_blackburn_1880, 'jephson-1859': b_jephson_1859, 'joanne-1881': b_joanne_1881, 'macquoid-1877': b_macquoid_1877, 'marteville-1843': b_marteville_1843, 'palliser-1869': b_palliser_1869, 'phares-1838': b_phares_1838, 'souvestre-1836': b_souvestre_1836, 'souvestre-1845': b_souvestre_1845, 'carmarthen-1694': b_carmarthen_1694, 'ducamp-1882': b_ducamp_1882, 'joanne-1908': b_joanne_1908, 'laborderie-1888': b_laborderie_1888, 'lebraz-1902': b_lebraz_1902, 'legrand-1636': b_legrand_1636, 'lemen-1876': b_lemen_1876, 'levot-1864': b_levot_1864, 'moreau-1857': b_moreau_1857, 'ogee-1778': b_ogee_1778, 'sebillot-1904': b_sebillot_1904, 'abgrall-1904': b_abgrall_1904, 'hare-1895': b_hare_1895, 'juncker-1835': b_juncker_1835, 'saf-1878-1902': b_saf_1878_1902, 'trollope-1840': b_trollope_1840, 'saf-1891': b_saf_1891, 'lemen-1870': b_lemen_1870, 'loth-1890': b_loth_1890, 'luzel-1868': b_luzel_1868, 'luzel-1874': b_luzel_1874, 'luzel-1881': b_luzel_1881, 'sauve-1878': b_sauve_1878, 'sauve-1881': b_sauve_1881, 'villemarque-1867': b_villemarque_1867, 'coste-1861': b_coste_1861, 'delaporte-1913': b_delaporte_1913, 'delioux-1837': b_delioux_1837, 'enpc-phares-1837': b_enpc_phares_1837, 'geffroy-1903': b_geffroy_1903, 'guillemart-1868': b_guillemart_1868, 'legoffic-ame-bretonne': b_legoffic_ame_bretonne, 'saf-1892-1934': b_saf_1892_1934, 'sailing-1877': b_sailing_1877, 'vallaux-1920': b_vallaux_1920, 'chasse-1921': b2_chasse_1921, 'menpes-1905': b2_menpes_1905, 'simmons-1922': b2_simmons_1922, 'infobretagne-textes': b2_infobretagne_textes, 'bsaf-articles-2026': b2_bsaf_articles_2026, 'lebraz-1894': b2_lebraz_1894, 'boulain-1895': b2_boulain_1895, 'chevrillon-1920': b2_chevrillon_1920, 'deguignet-1905': b2_deguignet_1905, 'legrand-1901': b2_legrand_1901, 'cambry-souvestre-1836': b2_cambry_souvestre_1836, 'baudry-1920': b2_baudry_1920, 'revues-savantes-2026': b2_revues_savantes_2026, 'wheeler-1957': b2_wheeler_1957, 'daubuisson-1806': b2_daubuisson_1806, 'delaporte-1905': b2_delaporte_1905, 'lebraz-1923': b2_lebraz_1923, 'bertin-2001': b2_bertin_2001, 'mdv-1995': b3_mdv_1995 };
 
 // Pays traditionnel d'une commune sans fiche (pour ranger les lieux à créer). Absent : « Autres pays ».
 export const COMMUNE_PAYS = {

@@ -156,6 +156,7 @@ export default {
         { title: 'Une assemblée de bardes', text: "Le 6 août 1912, un Gorsedd, une assemblée des druides et des bardes de Bretagne, se tient à Locronan. Il est présidé par Yves Berthou, grand druide sous le nom de Kaledvoulc'h. François Jaffrennou, le barde Taldir, y participe.", note: 5, theme: 'vie-autrefois' },
         { title: 'Noyé dans la Loire', text: "René Guéguen de Kermorvan, né le 24 avril 1712, devient capucin sous le nom de Charles de Locronan, à Quimperlé puis à Vannes. Sous la Révolution, il est emprisonné à Nantes. Il est embarqué sur La Gloire et noyé dans la Loire le 16 novembre 1793, à 81 ans, lors des noyades de Nantes.", note: 6, theme: 'personnages' },
         { title: "Des mousquetaires à L'Île au trésor", text: "Le village a servi de décor à bien d'autres tournages : Dieu a besoin des hommes de Jean Delannoy en 1950, Le Voyage en ballon d'Albert Lamorisse en 1960, la série L'Île au trésor en 1965, D'Artagnan de Claude Barma en 1969, Vos gueules, les mouettes ! de Robert Dhéry en 1974, ou encore Livide de Julien Maury en 2010. En 2013, Locronan est classé 2e sur 22 au Village préféré des Français, sur France 2.", note: 4, theme: 'insolite' },
+        { title: "Des voiles pour l'Armada ?", text: "Au XVIe siècle, âge d'or des toiles de Locronan, les marines de guerre d'Europe se les disputent : en 1539, la marine anglaise veut en acheter 2 000 à 3 000 pièces. À la fin du siècle, la marine espagnole en équipe ses galions, à raison de 80 pièces par navire. Pour l'historien Jean Tanguy, on peut donc penser que l'Invincible Armada de 1588 a été poussée vers son désastre par des toiles de Locronan : c'est une hypothèse, pas un fait établi.", note: 8, theme: 'insolite' },
       ],
     },
   ],
@@ -387,6 +388,7 @@ export default {
     { label: 'Infobretagne : la vie de saint Ronan (manuscrit latin 5275, Keban)', url: 'https://www.infobretagne.com/vie-saint-ronan.htm' },
     { label: 'Wikisource : Barzaz Breiz (1846), « Légende de saint Ronan »', url: 'https://fr.wikisource.org/wiki/Barzaz_Breiz/1846/L%C3%A9gende_de_Saint_Ronan' },
     { label: 'Office de tourisme de Locronan, Guide de l\'accessibilité (2026) (toilettes)', url: 'https://www.locronan-tourisme.bzh/wp-content/uploads/soazig-logeat/2026/08/Guide-de-laccessibilit%C3%A9-Locronan_compressed.pdf' },
+    { label: "Le pays de Douarnenez de la fin du Moyen Âge à nos jours, actes du colloque de Douarnenez (juin 1993), Mémoire de la Ville n° 25, Douarnenez, 1995" },
   ],
   pois: [],
 };

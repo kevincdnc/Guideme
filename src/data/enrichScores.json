@@ -45,14 +45,14 @@
   "total": 189
  },
  "douarnenez": {
-  "part": 49,
-  "nouveaux": 199,
-  "total": 405
+  "part": 50,
+  "nouveaux": 210,
+  "total": 421
  },
  "locronan": {
   "part": 50,
-  "nouveaux": 151,
-  "total": 301
+  "nouveaux": 153,
+  "total": 307
  },
  "phare-eckmuhl": {
   "part": 63,
@@ -206,8 +206,8 @@
  },
  "plomarch": {
   "part": 57,
-  "nouveaux": 102,
-  "total": 179
+  "nouveaux": 104,
+  "total": 184
  },
  "allee-couverte-lesconil": {
   "part": 56,
@@ -215,9 +215,9 @@
   "total": 124
  },
  "port-musee": {
-  "part": 69,
-  "nouveaux": 137,
-  "total": 198
+  "part": 70,
+  "nouveaux": 144,
+  "total": 205
  },
  "diable-du-juch": {
   "part": 54,

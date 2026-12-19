@@ -124,6 +124,7 @@ export default {
         { title: "Un piège à poissons dans la crique", text: "Près des Plomarc'h, une crique porte le nom d'Ar Gored, de gored, « piège à poissons » en breton. Une digue de pierres entassées y fermait l'anse, avec une grille dans un passage étroit. À marée haute, on rabattait le poisson dans l'enceinte, puis on le ramassait à marée basse. Son tracé est difficile à voir aujourd'hui, mais on peut encore le distinguer.", note: 7, theme: 'vie-autrefois', une: true },
         { title: "Une forge sur les ruines", text: "Selon Wikipédia, après la destruction de l'usine, le site est réoccupé dès le IVe siècle par une forge. Quelques cabanes et un cimetière s'y maintiennent ensuite jusqu'au XIIIe siècle.", note: 3, theme: 'patrimoine' },
         { title: "Le premier Douarneniste connu", text: "Le premier habitant de Douarnenez dont on connaisse le nom est un Romain, Caius Varenius Varus, sans doute venu de la Narbonnaise, dans le sud de la Gaule. Son nom est gravé sur un bloc de granite offert en ex-voto, retrouvé sur la plage du Ris, au pied des Plomarc'h. La stèle est conservée au Musée départemental breton, à Quimper.", note: 8, theme: 'personnages', une: true },
+        { title: "Jules Breton au lavoir", text: "Le peintre Jules Breton arrive à Douarnenez le 2 septembre 1865 et choisit aussitôt le lavoir des Plomarc'h, où les lavandières vont et viennent toute la journée, le linge sur la tête, « dans des attitudes d'un beau style ». Il en tire « Une source au bord de la mer », exposée au Salon de 1866.", note: 8, theme: 'personnages' },
       ],
     },
   ],
@@ -316,6 +317,7 @@ export default {
     { label: "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. II, p. 287-288 et 293 (le roi de Portzmarch, ruines de Porsmark)", url: 'https://archive.org/details/voyagedanslefini02camb' },
     { label: "Katharine S. Macquoid, Through Brittany, Londres, Chatto & Windus, 1877, p. 308-309 (palais du roi Marc'h)", url: 'https://archive.org/details/throughbrittany00macqgoog' },
     { label: "Bulletin de la Société archéologique du Finistère, t. XVIII, 1891, procès-verbaux, p. LV-LVI (pierre sculptée de la tête du roi Marc'h)", url: 'https://societe-archeologique.du-finistere.org/bulletin/annee_1891.html' },
+    { label: "Le pays de Douarnenez de la fin du Moyen Âge à nos jours, actes du colloque de Douarnenez (juin 1993), Mémoire de la Ville n° 25, Douarnenez, 1995" },
   ],
   pois: [
     { name: "Gîtes et ferme des Plomarc'h", coords: [-4.32063, 48.09144] },

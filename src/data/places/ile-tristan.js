@@ -115,6 +115,7 @@ export default {
         { title: "L'île en 1794", text: "En 1794, Jacques Cambry trouve sur l'île une batterie de deux canons de 12, gardée l'hiver par deux hommes, une maison et des magasins à sardines. On y va à pied sec à marée basse. On y cultive des grains et des légumes, et un jardin clos de murs abrite des arbres fruitiers et des noyers. Du sommet, il voit Tréboul, Pouldavid et « le joli clocher de Plouaré ».", note: 7, theme: 'vie-autrefois' },
         { title: "Une sortie à marée haute", text: "Pendant le siège de 1597, raconte le chanoine Moreau, les assiégés font une nuit, à marée haute, une sortie de 150 à 200 hommes contre le quartier du capitaine Magence, du côté de Tréboul. Magence y est tué. Quimper, qu'il avait défendue contre La Fontenelle, lui fait des obsèques solennelles.", note: 7, theme: 'guerres' },
         { title: "« Quand il eût eu devant 30 000 hommes »", text: "Avant d'assiéger l'île en 1597, le marquis de Sourdéac s'empare du château de Kerousi, à Penmarc'h, tenu par des soldats de La Fontenelle. Il fait ensuite venir les garnisons royales de Basse-Bretagne : Quimper, Dinan, Morlaix, Tonquédec, Guingamp, Corlay, Quintin, Concarneau, Pont-l'Abbé, et un régiment suisse mené par le capitaine Erlac. Pour le chanoine Moreau, qui raconte le siège, l'île était imprenable : « quand il eût eu devant 30.000 hommes […] ils n'y eussent rien fait ». Sourdéac quitte le camp en disant aller chercher des renforts en Léon, et laisse le commandement au baron de Mollac. Il ne revient pas, et finit par écrire qu'il faut lever le siège.", note: 6, theme: 'guerres' },
+        { title: "La moitié de chaque marsouin", text: "En 1541, l'aveu du prieuré énumère ses droits : le prieur reçoit la moitié de chaque marsouin pêché par les gens du bourg, le « morsou » de l'acte, du breton morhoc'h, « cochon de mer ». En échange, il doit offrir à ceux qui l'ont pris deux pots de vin et huit deniers de pain blanc.", note: 8, theme: 'vie-autrefois' },
       ],
     },
   ],
@@ -354,6 +355,7 @@ export default {
     { label: "François-Marie Luzel, Gwerziou Breiz-Izel, t. I, Lorient, Corfmat, 1868, note de « Les moines » (faux chants anciens sur La Fontenelle)", url: 'https://archive.org/details/gwerzioubreiziz01luzegoog' },
     { label: "Théodore Hersart de La Villemarqué, Barzaz Breiz, 6e édition, Paris, Didier, 1867, p. 287-292 (La Fontenelle, chant et notes)", url: 'https://archive.org/details/barzazbreizchan00villgoog' },
     { label: "Imray, Laurie, Norie & Wilson, Sailing directions for the Bay of Biscay, Londres, 1877, p. 10-11 (phare de l'île Tristan)", url: 'https://archive.org/details/sailingdirectio00ltdgoog' },
+    { label: "Le pays de Douarnenez de la fin du Moyen Âge à nos jours, actes du colloque de Douarnenez (juin 1993), Mémoire de la Ville n° 25, Douarnenez, 1995" },
   ],
   pois: [
     { name: 'Corps de garde crénelé et batterie', coords: [-4.338148, 48.102573] },

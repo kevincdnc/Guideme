@@ -126,6 +126,8 @@ export default {
         { title: "L'anse de l'Enfer comblée", text: "La place de l'Enfer, où se trouve le musée, était à l'origine une anse. Selon Wikipédia, elle a été comblée en 1901. C'était le centre du commerce de la sardine pressée et mise en baril, puis des conserveries à partir de 1870. L'arrivée du train à Tréboul et la construction du pont métallique ont ensuite freiné le trafic des voiliers de commerce au Port-Rhu.", note: 6, theme: 'vie-autrefois' },
         { title: "Rouge comme le sang de l'abattoir ?", text: "Selon Wikipédia, le nom de Port-Rhu, « port rouge », viendrait de la couleur de l'eau, teintée par le sang de l'abattoir qui a fonctionné au bord de la ria jusqu'en 1974. D'autres pensent au liquide de tannage, couleur d'ocre, qui coulait depuis la place de l'Enfer, ou au souvenir du massacre d'une révolte. Aucune de ces explications n'est prouvée.", note: 7, theme: 'langue' },
         { title: "15 000 barils de rogue", text: "En 1898, les pêcheurs de Douarnenez achètent plus de 2 000 tonnes de rogue, des œufs de morue salés qui servent d'appât, aux producteurs de Bergen, en Norvège : 15 000 barils sont débarqués sur les quais du Port-Rhu. Le baril vaut 40 à 50 francs, mais dépasse 130 francs quand la sardine donne bien.", note: 8, theme: 'vie-autrefois' },
+        { title: "Le « chantier bolchevique »", text: "En 1925, quatre associés ouvrent un chantier naval sur la place de l'Enfer, au Port-Rhu. Les Douarnenistes le surnomment le « chantier bolchevique » : c'est une association d'ouvriers charpentiers, aux idées de gauche. Il construit des canots, des pinasses sardinières et des thoniers.", note: 8, theme: 'personnages' },
+        { title: "Neuf « mauritaniens » nés au Port-Rhu", text: "Repris par Alfred Le Gall juste avant la Seconde Guerre mondiale, le chantier du Port-Rhu se spécialise dans les langoustiers « mauritaniens », qui vont pêcher la langouste au large de la Mauritanie. Neuf bateaux de plus de 30 mètres y sont lancés, du Jep en 1949 au Gwen-Ael en 1964. Le chantier ferme en 1975.", note: 8, theme: 'patrimoine' },
       ],
     },
   ],
@@ -303,6 +305,7 @@ export default {
     { label: "Jacques Cambry, Voyage dans le Finistère, ou État de ce département en 1794 et 1795, Paris, an VII (1799), t. II, p. 301-303 (rivière de Porsru, bateaux en hivernage)", url: 'https://archive.org/details/voyagedanslefini02camb' },
     { label: "Jules Trévédy, « Pêcheries et sécheries », Bulletin de la Société archéologique du Finistère, t. XVIII, 1891, p. 209 (droits du baron de Névet sur la rivière de Pouldavid)", url: 'https://societe-archeologique.du-finistere.org/bulletin/annee_1891.html' },
     { label: 'Port-musée de Douarnenez, page Accessibilité handicap (toilettes)', url: 'https://www.port-musee.org/preparer-sa-visite/accessibilite-handicap/' },
+    { label: "Le pays de Douarnenez de la fin du Moyen Âge à nos jours, actes du colloque de Douarnenez (juin 1993), Mémoire de la Ville n° 25, Douarnenez, 1995" },
   ],
   pois: [],
 };
