@@ -13,8 +13,8 @@ import { NO_TRACK_KEY } from '../lib/trackKey.js';
 import { useAdminSession, rpc, signIn, signOut, signInPasskey, passkeyReady } from './adminAuth.js';
 
 import { enrichment } from './enrichment.js';
-import { ficheScore, scoreLabel } from './ficheScore.js';
-import { ENRICHED_REGIONS, BALANCED_REGIONS, ENRICHED_EXTRA, BALANCED_EXTRA, REGION_ORDER } from './data/ficheStatus.js';
+import { ficheScore, scoreLabel, scoreLevel } from './ficheScore.js';
+import { REGION_ORDER } from './data/ficheStatus.js';
 import { Reserve, ideasOf, pendingCount } from './Reserve.jsx';
 import { Pending, pendingInfos } from './Pending.jsx';
 import { sectionImages, imagePool } from '../lib/sectionImages.js';
@@ -237,8 +237,8 @@ function Fiches() {
     <div className="st-fiches">
       <div className="st-list">
         <h2>Fiches</h2>
-        {ideasTotal > 0 && <p className="st-list-hint"><span className="st-tag st-tag--y">{ideasTotal}</span> contenu{ideasTotal > 1 ? 's' : ''} en attente, pas encore sur les fiches</p>}
-        <div className="st-cols"><span>Note</span><span title="Infos en attente, pas encore sur la fiche">Infos</span><span title="Fiche enrichie">Enr.</span><span title="Fiche équilibrée">Équil.</span><span title="Photos validées">Photos</span></div>
+        {ideasTotal > 0 && <p className="st-list-hint"><b>{ideasTotal}</b> infos supplémentaires réunies, pas encore sur les fiches</p>}
+        <div className="st-cols"><span title="Note de qualité sur 10 : avancement du travail et qualité du contenu (détail au survol)">Note</span><span title="Fiche enrichie">Enr.</span><span title="Fiche équilibrée">Équil.</span><span title="Photos validées">Photos</span><span title="Infos supplémentaires réunies, pas affichées sur la fiche">Infos sup.</span></div>
         {ORDERED_REGIONS.map((r) => (
           <section key={r.id}>
             <h3>{r.label}</h3>
@@ -246,17 +246,16 @@ function Fiches() {
               const p = PLACES.find((x) => x.id === pid);
               const n = ideasPending[pid] || 0;
               const v = drafts[pid] ? { ...p, ...drafts[pid] } : p;
-              const q = ficheScore(v).total;
-              const enr = ENRICHED_REGIONS.includes(r.id) || ENRICHED_EXTRA.includes(pid);
-              const bal = BALANCED_REGIONS.includes(r.id) || BALANCED_EXTRA.includes(pid);
+              const sc = ficheScore(v);
+              const q = sc.total;
               return (
                 <button key={pid} className={`st-item ${pid === id ? 'is-on' : ''}`} onClick={() => setId(pid)} title={p.shortTitle}>
                   <span className="st-item-name">{p.shortTitle}{dirty(pid) && <i className="st-dot" title="Modifications non publiées" />}</span>
-                  <span className="st-tag" title="Note de qualité de la fiche, sur 10">{scoreLabel(q)}</span>
-                  <span>{n > 0 && <span className="st-tag st-tag--y" title={`${n} contenu${n > 1 ? 's' : ''} en attente, pas encore sur la fiche`}>{n}</span>}</span>
-                  <StatusMark on={enr} label="Enrichie" />
-                  <StatusMark on={bal} label="Équilibrée" />
-                  <StatusMark on={!!v.photosOk} label="Photos validées" />
+                  <span className={`st-tag st-tag--${scoreLevel(q)}`} title={sc.parts.map((x) => `${x.label} : ${scoreLabel(x.pts)}/${scoreLabel(x.max)}`).join('\n')}>{scoreLabel(q)}</span>
+                  <StatusMark on={sc.status.enriched} label="Enrichie" />
+                  <StatusMark on={sc.status.balanced} label="Équilibrée" />
+                  <StatusMark on={sc.status.photosOk} label="Photos validées" />
+                  <span className="st-item-sup" title={`${n} info${n > 1 ? 's' : ''} supplémentaire${n > 1 ? 's' : ''} réunie${n > 1 ? 's' : ''}, pas affichée${n > 1 ? 's' : ''} sur la fiche`}>{n > 0 ? n : ''}</span>
                 </button>
               );
             })}
@@ -574,7 +573,7 @@ function SectionPhoto({ place, section, onChange }) {
 function QualityBadge({ place }) {
   const s = useMemo(() => ficheScore(place), [place]);
   const detail = s.parts.map((x) => `${x.label} : ${scoreLabel(x.pts)}/${scoreLabel(x.max)} · ${x.detail}`).join('\n');
-  return <span className="st-score" title={detail}><b>Qualité {scoreLabel(s.total)}/10</b></span>;
+  return <span className={`st-score is-${scoreLevel(s.total)}`} title={detail}><b>Qualité {scoreLabel(s.total)}/10</b></span>;
 }
 
 function ScoreBadge({ place }) {
