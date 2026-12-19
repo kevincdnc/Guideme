@@ -145,7 +145,7 @@
 /* liens du fil seulement (pas ceux du menu déroulant, sur fond sombre) */
 .guide-crumbs .crumbs > a,
 .guide-crumbs .crumb-terr-btn {
-  color: var(--ink-2);
+  color: var(--ink-3);
   font-weight: var(--fw-medium);
   opacity: 1;
 }

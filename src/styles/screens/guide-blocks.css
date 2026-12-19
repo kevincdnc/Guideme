@@ -1898,7 +1898,7 @@
   justify-content: center;
   cursor: default;
   outline: 0;
-  height: 22px !important; /* largeur : celle du drapeau à sa proportion (pas de rognage sur les côtés) */
+  height: auto !important; /* hauteur : celle du drapeau à sa proportion (pas de rognage sur les côtés) */
 }
 .idc-rows .idc-ico svg {
   color: var(--ink);
