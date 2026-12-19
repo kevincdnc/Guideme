@@ -1,6 +1,8 @@
 // Contrôle des données venues de l'extérieur (compte en ligne, stockage du navigateur) avant de les utiliser.
 // Tout ce qui ne respecte pas le format attendu est ignoré, sans erreur : on garde ce qui est valide.
 
+import { movedTo } from '../data/moved.js';
+
 const ID = /^[a-z0-9][a-z0-9-]{0,79}$/; // identifiant de fiche (« pointe-du-raz ») : exclut __proto__ & co.
 const MAX_MARKS = 5000;
 
@@ -12,7 +14,9 @@ function cleanMarks(m) {
   if (!m || typeof m !== 'object' || Array.isArray(m)) return out;
   for (const [id, v] of Object.entries(m).slice(0, MAX_MARKS)) {
     if (!ID.test(id) || !v || typeof v !== 'object') continue;
-    out[id] = { on: v.on !== false, at: isDate(v.at) ? v.at : null };
+    const to = movedTo(id); // fiche fusionnée : la coche passe à la fiche qui la remplace
+    if (to !== id && out[to]?.on) continue;
+    out[to] = { on: v.on !== false, at: isDate(v.at) ? v.at : null };
   }
   return out;
 }

@@ -61,6 +61,7 @@ export default function prerender({ base, site }) {
       const v = `?t=${Date.now()}`;
       const { PLACES, REGIONS, GRANDS_PAYS, TAGS, RANK, regionOf, grandPaysOf } = await import(new URL('../src/data/places.js', import.meta.url).href + v);
       const L = await import(new URL('../src/data/links.js', import.meta.url).href + v);
+      const { MOVED } = await import(new URL('../src/data/moved.js', import.meta.url).href + v);
       const { ADDRESSES } = await import(new URL('../src/data/addresses.js', import.meta.url).href + v);
       const { seoTitle, seoDescription, BRAND } = await import(new URL('../src/data/seo.js', import.meta.url).href + v);
       const shell = fs.readFileSync(path.join(outDir, 'index.html'), 'utf8');
@@ -418,6 +419,12 @@ export default function prerender({ base, site }) {
         const ld = { '@context': 'https://schema.org', '@graph': [ORG, { '@type': 'CollectionPage', '@id': `${url}#page`, url, name: title, description: desc, inLanguage: 'fr-FR', publisher: { '@id': `${site}#org` } }, { '@type': 'ItemList', numberOfItems: n, itemListElement: list.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: pageUrl(p), name: p.shortTitle })) }] };
         write('explorer', render(head({ title, desc, url, img: OG_HOME, ld }), body));
         sitemap.push({ url, lastmod: gitDate('src/data/places'), images: [] });
+      }
+
+      // ---------- Anciennes fiches fusionnées : page de redirection ----------
+      for (const [from, to] of Object.entries(MOVED)) {
+        const dest = `${site}lieu/${to}/`;
+        write(path.join('lieu', from), `<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>${BRAND}</title><meta name="robots" content="noindex"><link rel="canonical" href="${dest}"><meta http-equiv="refresh" content="0; url=${base}lieu/${to}/"><script>location.replace('${base}lieu/${to}/' + location.search + location.hash)</script></head><body><p><a href="${base}lieu/${to}/">Cette fiche a rejoint une autre fiche : continuer</a></p></body></html>\n`);
       }
 
       // ---------- 404 (GitHub Pages) ----------

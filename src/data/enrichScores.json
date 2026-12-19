@@ -149,11 +149,6 @@
   "nouveaux": 8,
   "total": 20
  },
- "phare-penfret": {
-  "part": 87,
-  "nouveaux": 74,
-  "total": 85
- },
  "phare-kermorvan": {
   "part": 35,
   "nouveaux": 9,
@@ -330,9 +325,9 @@
   "total": 205
  },
  "archipel-glenan": {
-  "part": 44,
-  "nouveaux": 86,
-  "total": 197
+  "part": 50,
+  "nouveaux": 123,
+  "total": 244
  },
  "quimperle": {
   "part": 46,

@@ -18238,7 +18238,7 @@ export default [
   },
   {
     "id": "phare-penfret-cout-construction",
-    "place": "phare-penfret",
+    "place": "archipel-glenan",
     "type": "note",
     "title": "À vérifier : coût réel du phare (funFact « 42 000 francs »)",
     "text": "Le funFact de la fiche dit : « Le chantier a coûté 42 000 francs, un peu moins que les 43 583,91 francs autorisés. » Les rapports officiels des Ponts et Chaussées donnent une autre image. 1) Situation des travaux 1838 (art. « Phare de Penfret ») : 42 000 F avaient été dépensés AVANT 1838, et 7 300 F encore en 1838, soit 49 300 F à cette date. 2) Situation des travaux 1844, p. 394 : le coût de construction est arrêté à 58 102,50 F (portée d'environ 30 km). Les 42 000 F ne seraient donc que la dépense antérieure à 1838, et le coût total 58 102,50 F. À trancher avant de corriger le funFact (non modifié dans cette passe) : vérifier sur le scan archive.org (ENPC02_OUV_8_6636_C389_1838) les deux articles, et l'origine du chiffre de 43 583,91 F autorisés (sans doute le devis initial). Point voisin, à vérifier en même temps : le rapport de 1838 donne une tour de 18,80 m du sol à la plate-forme et un feu à 33,30 m au-dessus des hautes mers d'équinoxe ; l'Army and Navy Chronicle (1838), l'inventaire de 1861 et Ardouin-Dumazet (1894) donnent 22 m ; la fiche donne 24,25 m de hauteur et 38,25 m au-dessus de la mer (mesures modernes, sans doute lanterne comprise). — À trancher ensemble, 19 décembre 2026 : Je n'ai pas pu relire les chiffres de coût : le volume archive.org ENPC02_OUV_8_6636_C389_1838 lisible en ligne ne contient que la Description sommaire des phares de 1838, qui ne parle pas du coût (le texte confirme seulement l'allumage du 1er octobre 1838). Il faudrait donc se fier aux relevés de la passe précédente : 42 000 F dépensés avant 1838, 7 300 F en 1838, et un coût arrêté à 58 102,50 F en 1844. Si l'on s'y fie, le funFact (« a coûté 42 000 francs ») est faux. Option 1 : réécrire le funFact avec 58 102,50 F (chiffre de 1844). Option 2 : retirer le funFact en attendant une relecture du scan de 1844. Sources : Ponts et Chaussées, Description sommaire des phares et fanaux, 1838 (texte lu) (https://archive.org/details/ENPC02_OUV_8_6636_C389_1838) ; Inventaire du patrimoine, notice IA56000334 (phare de Penfret) (https://pop.culture.gouv.fr/notice/merimee/IA56000334).",
@@ -18257,7 +18257,7 @@ export default [
   },
   {
     "id": "phare-penfret-pas-de-pain",
-    "place": "phare-penfret",
+    "place": "archipel-glenan",
     "type": "anecdote",
     "title": "Pas de pain sur l'île",
     "item": {
@@ -18276,7 +18276,7 @@ export default [
   },
   {
     "id": "phare-penfret-1861",
-    "place": "phare-penfret",
+    "place": "archipel-glenan",
     "type": "anecdote",
     "title": "Penfret dans l'inventaire de 1861",
     "item": {
@@ -18295,7 +18295,7 @@ export default [
   },
   {
     "id": "phare-penfret-souvestre-1840",
-    "place": "phare-penfret",
+    "place": "archipel-glenan",
     "type": "anecdote",
     "title": "Penfret vu par Souvestre",
     "item": {
@@ -18314,7 +18314,7 @@ export default [
   },
   {
     "id": "phare-penfret-chevaux",
-    "place": "phare-penfret",
+    "place": "archipel-glenan",
     "type": "anecdote",
     "title": "Des chevaux entre les rochers",
     "item": {
@@ -18333,7 +18333,7 @@ export default [
   },
   {
     "id": "phare-penfret-reynaud",
-    "place": "phare-penfret",
+    "place": "archipel-glenan",
     "type": "anecdote",
     "title": "Un exemple pour l'ingénieur Reynaud",
     "item": {

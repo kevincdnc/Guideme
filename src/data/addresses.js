@@ -61,7 +61,6 @@ export const ADDRESSES = {
   'phare-kereon': { line: 'En mer, passage du Fromveur', cp: '29242', commune: 'Ouessant', sea: true },
   'phare-kermorvan': { line: 'Presqu\'île de Kermorvan', cp: '29217', commune: 'Le Conquet' },
   'phare-nividic': { line: 'En mer, au large de la pointe de Pern', cp: '29242', commune: 'Ouessant', sea: true },
-  'phare-penfret': { line: 'Île de Penfret, archipel des Glénan', cp: '29170', commune: 'Fouesnant', sea: true },
   'phare-petit-minou': { line: 'Pointe du Petit Minou', cp: '29280', commune: 'Plouzané' },
   'phare-pierres-noires': { line: 'En mer, au large de Saint-Mathieu', cp: '29217', commune: 'Le Conquet', sea: true },
   'phare-portzic': { line: 'Pointe du Portzic', cp: '29200', commune: 'Brest' },

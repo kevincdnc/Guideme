@@ -1,4 +1,5 @@
 import { seoTitle, seoDescription } from './data/seo.js';
+import { movedTo } from './data/moved.js';
 import { lazy, Suspense, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { flushSync } from 'react-dom';
 import useSheetDrag from './hooks/useSheetDrag.js';
@@ -63,7 +64,13 @@ function sommaireList(list, card) {
 const BASE = import.meta.env.BASE_URL;
 function readRoute() {
   const m = location.pathname.slice(BASE.length - 1).match(/^\/lieu\/([\w-]+)\/?$/) || location.hash.match(/^#\/lieu\/([\w-]+)/);
-  return m && getPlace(m[1])?.available ? m[1] : null;
+  const id = m && movedTo(m[1]);
+  return id && getPlace(id)?.available ? id : null;
+}
+// Fiche fusionnée dans une autre (/lieu/phare-penfret/) : l'adresse passe à la fiche qui la remplace
+if (typeof window !== 'undefined') {
+  const m = location.pathname.slice(BASE.length - 1).match(/^\/lieu\/([\w-]+)\/?$/);
+  if (m && movedTo(m[1]) !== m[1]) history.replaceState(null, '', `${BASE}lieu/${movedTo(m[1])}/`);
 }
 // Lien de territoire (guideme.bzh/cap-sizun/, aussi /capsizun/) : l'accueil s'ouvre filtré sur ce territoire,
 // avec son titre (« À la conquête du Cap Sizun ») et sa popup d'accueil. Retirer le filtre ramène à l'accueil.

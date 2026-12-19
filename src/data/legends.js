@@ -65,8 +65,7 @@ export const SHARED_LEGENDS = {
       "url": "https://fr.wikipedia.org/wiki/Archipel_des_Gl%C3%A9nan"
     },
     "places": [
-      "archipel-glenan",
-      "phare-penfret"
+      "archipel-glenan"
     ]
   },
   "crierien": {

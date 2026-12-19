@@ -32,7 +32,6 @@ import pharePetitMinou from './places/phare-petit-minou.js';
 import phareTrezien from './places/phare-trezien.js';
 import phareBatz from './places/phare-batz.js';
 import pharePortzic from './places/phare-portzic.js';
-import pharePenfret from './places/phare-penfret.js';
 import phareKermorvan from './places/phare-kermorvan.js';
 import phareNividic from './places/phare-nividic.js';
 import pointeDeLaTorche from './places/pointe-de-la-torche.js';
@@ -77,7 +76,7 @@ import quimperle from './places/quimperle.js';
 // Lieux annoncés, sans fiche pour l'instant
 const SOON = [];
 
-export const PLACES = withDrafts([pointeDuRaz, baieDesTrepasses, pointeDuVan, ileDeSein, audierne, menezDregan, pointeDuMillier, reserveCapSizun, pontCroix, douarnenez, locronan, phareEckmuhl, concarneau, pontAven, phareArMen, phareTevennec, phareVieille, phareSein, phareKereon, phareJument, phareCreach, phareNividic, phareStiff, phareFour, pharePierresNoires, phareIleVierge, phareSaintMathieu, pharePetitMinou, phareTrezien, phareBatz, pharePortzic, pharePenfret, phareKermorvan, pointeDeLaTorche, tronoen, portDuGuilvinec, rochersSaintGuenole, chateauPontLAbbe, languidou, usineAGaletsTreguennec, sainteMarine, quelarn, ileTristan, plomarch, alleeCouverteLesconil, portMusee, diableDuJuch, quimper, cathedraleQuimper, locmariaQuimper, menezHom, sainteAnneLaPalud, gorgesDuStangala, vireCourt, kerdevot, quilinen, pointeDePenHir, camaretTourVauban, alignementsLagatjar, abbayeLandevennec, grottesDeMorgat, ileViergeCrozon, pointeDeDinan, huelgoat, montSaintMichelDeBrasparts, trevarez, enclosPleyben, archipelGlenan, quimperle, ...SOON].map(withHero).map(withPublished)).map(finalizePlace);
+export const PLACES = withDrafts([pointeDuRaz, baieDesTrepasses, pointeDuVan, ileDeSein, audierne, menezDregan, pointeDuMillier, reserveCapSizun, pontCroix, douarnenez, locronan, phareEckmuhl, concarneau, pontAven, phareArMen, phareTevennec, phareVieille, phareSein, phareKereon, phareJument, phareCreach, phareNividic, phareStiff, phareFour, pharePierresNoires, phareIleVierge, phareSaintMathieu, pharePetitMinou, phareTrezien, phareBatz, pharePortzic, phareKermorvan, pointeDeLaTorche, tronoen, portDuGuilvinec, rochersSaintGuenole, chateauPontLAbbe, languidou, usineAGaletsTreguennec, sainteMarine, quelarn, ileTristan, plomarch, alleeCouverteLesconil, portMusee, diableDuJuch, quimper, cathedraleQuimper, locmariaQuimper, menezHom, sainteAnneLaPalud, gorgesDuStangala, vireCourt, kerdevot, quilinen, pointeDePenHir, camaretTourVauban, alignementsLagatjar, abbayeLandevennec, grottesDeMorgat, ileViergeCrozon, pointeDeDinan, huelgoat, montSaintMichelDeBrasparts, trevarez, enclosPleyben, archipelGlenan, quimperle, ...SOON].map(withHero).map(withPublished)).map(finalizePlace);
 
 export const getPlace = (id) => PLACES.find((p) => p.id === id);
 

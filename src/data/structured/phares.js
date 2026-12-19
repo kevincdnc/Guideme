@@ -180,14 +180,6 @@ export const PHARES = [
     situation: v('cote'), finGardiennage: v('1994'),
     protectionMH: NR, protectionAnnee: NR, frequentation: SO, frequentationAnnee: SO,
   }),
-  phare('phare-penfret', {
-    commune: 'Fouesnant', pays: 'aven', socle: { acces: v('exterieurs'), visite: v('non') }, protections: [{ type: 'mh-classe', annee: '2017' }],
-    allumage: v('1838-10-01'), constructionDebut: v('1836'), constructionFin: v('1838'),
-    hauteurTour: v(24.25), hauteurFeu: v(38.25), portee: v(20),
-    feuCouleurs: v(['rouge']), feuRythme: v('eclats'), feuGroupe: v(1), feuPeriode: v(5),
-    situation: v('ile'), finGardiennage: v('1993-04-30'),
-    protectionMH: v('classe'), protectionAnnee: v('2017'),
-  }),
   phare('phare-kermorvan', {
     commune: 'Le Conquet', pays: 'bas-leon', socle: { visite: v('saison', { note: 'Ouvert à la visite depuis le 1er juillet 2022 ; saison à préciser' }) },
     allumage: v('1849'), constructionDebut: v('1847'), constructionFin: v('1849'),
@@ -206,5 +198,18 @@ export const PHARES = [
     feuCouleurs: v(['blanc']), feuRythme: { etat: 'non-renseigne', note: 'Scintillant (9 scintillements groupés), absent de la liste' }, feuGroupe: v(9), feuPeriode: v(10),
     situation: v('en-mer'), finGardiennage: { etat: 'sans-objet', note: 'Jamais gardé : automatisé dès sa conception' },
     protectionMH: v('classe'), protectionAnnee: v('2017'), materiau: v('béton armé'), frequentation: SO, frequentationAnnee: SO,
+  }),
+];
+
+// Phares sans fiche à eux : Penfret est un chapitre de la fiche archipel-glenan (décembre 2026).
+// Données gardées pour une future fiche ou une liste de tous les phares du Finistère.
+export const PHARES_SANS_FICHE = [
+  phare('phare-penfret', {
+    commune: 'Fouesnant', pays: 'aven', socle: { acces: v('exterieurs'), visite: v('non') }, protections: [{ type: 'mh-inscrit', annee: '2015' }],
+    allumage: v('1838-10-01'), constructionDebut: v('1836'), constructionFin: v('1838'),
+    hauteurTour: v(24.25), hauteurFeu: v(38.25), portee: v(20),
+    feuCouleurs: v(['rouge']), feuRythme: v('eclats'), feuGroupe: v(1), feuPeriode: v(5),
+    situation: v('ile'), finGardiennage: v('1993-04-30'),
+    protectionMH: v('inscrit'), protectionAnnee: v('2015'),
   }),
 ];

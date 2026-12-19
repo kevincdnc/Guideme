@@ -37,7 +37,7 @@ export const GRANDS_PAYS = [
     { id: 'cap-sizun', label: 'Cap Sizun', color: '#0173BC', flag: true, ids: ['pointe-du-raz', 'phare-vieille', 'baie-des-trepasses', 'pointe-du-van', 'phare-tevennec', 'audierne', 'menez-dregan', 'pointe-du-millier', 'reserve-cap-sizun', 'pont-croix', 'ile-de-sein', 'phare-sein', 'phare-ar-men'] },
     { id: 'pays-bigouden', label: 'Pays Bigouden', color: '#E20612', flag: true, ids: ['phare-eckmuhl', 'pointe-de-la-torche', 'tronoen', 'port-du-guilvinec', 'rochers-saint-guenole', 'chateau-pont-l-abbe', 'languidou', 'usine-a-galets-treguennec', 'sainte-marine', 'quelarn'] },
     { id: 'penn-sardin', label: 'Penn Sardin', color: '#F2B705', flag: true, ids: ['ile-tristan', 'plomarch', 'douarnenez', 'allee-couverte-lesconil', 'port-musee', 'diable-du-juch'] },
-    { id: 'aven', label: 'Aven', color: '#F39200', flag: true, ids: ['concarneau', 'phare-penfret', 'pont-aven', 'archipel-glenan', 'quimperle'] },
+    { id: 'aven', label: 'Aven', color: '#F39200', flag: true, ids: ['concarneau', 'pont-aven', 'archipel-glenan', 'quimperle'] },
     { id: 'glazik', label: 'Glazik', color: '#0068B4', flag: true, ids: ['quimper', 'cathedrale-quimper', 'locmaria-quimper', 'locronan', 'menez-hom', 'sainte-anne-la-palud', 'gorges-du-stangala', 'vire-court', 'kerdevot', 'quilinen'] },
     { id: 'crozon', label: 'Presqu\'île de Crozon', color: '#2E9B3E', flag: true, ids: ['pointe-de-pen-hir', 'camaret-tour-vauban', 'alignements-lagatjar', 'abbaye-landevennec', 'grottes-de-morgat', 'ile-vierge-crozon', 'pointe-de-dinan'] },
     // Poher : Cornouaille intérieure (Carhaix, Huelgoat, monts d'Arrée, Montagnes Noires, Pleyben)
@@ -53,5 +53,5 @@ export const regionOf = (id) => REGIONS.find((r) => r.ids.includes(id));
 // Ordre « exceptionnel → moins exceptionnel » (classement éditorial de la liste des 100, à affiner)
 export const RANK = ['pointe-du-raz', 'ile-de-sein', 'phare-ile-vierge', 'phare-ar-men', 'menez-dregan', 'phare-jument', 'phare-vieille', 'locronan', 'phare-creach',
   'phare-tevennec', 'phare-eckmuhl', 'phare-kereon', 'concarneau', 'phare-saint-mathieu', 'phare-petit-minou',
-  'pointe-du-van', 'baie-des-trepasses', 'pont-aven', 'phare-kermorvan', 'phare-stiff', 'phare-penfret', 'phare-sein', 'douarnenez',
+  'pointe-du-van', 'baie-des-trepasses', 'pont-aven', 'phare-kermorvan', 'phare-stiff', 'phare-sein', 'douarnenez',
   'audierne', 'phare-four', 'phare-pierres-noires', 'phare-batz', 'phare-trezien', 'phare-portzic', 'pointe-du-millier'];
