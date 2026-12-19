@@ -535,6 +535,10 @@ h1 .st-tag { margin-left: var(--sp-12); }
 .en-row.is-empty:hover td { background: none; }
 .en-group td { background: var(--st-bg); color: var(--st-muted); font-size: var(--fs-xs); font-weight: var(--fw-semibold); letter-spacing: var(--ls-caps); text-transform: uppercase; }
 .en-indent { color: var(--st-faint); }
+.en-pays td { background: var(--st-raise-2); }
+.en-legend { color: var(--st-faint); font-size: var(--fs-sm); }
+.en-step { display: inline-block; margin-right: var(--sp-8); padding: var(--sp-2) var(--sp-8); border-radius: var(--r-round); background: var(--st-hover); color: var(--st-faint); font-size: var(--fs-xs); font-weight: var(--fw-semibold); }
+.en-step.is-ok { color: var(--st-ok); }
 .en-num { color: var(--st-text); font-variant-numeric: tabular-nums; font-weight: var(--fw-semibold); }
 .en-bar { display: flex; width: 140px; height: 8px; border-radius: var(--r-round); overflow: hidden; background: var(--st-hover); }
 .en-bar i { background: var(--y-500); }

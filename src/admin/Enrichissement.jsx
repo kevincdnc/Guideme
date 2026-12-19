@@ -8,13 +8,15 @@ import { GRANDS_PAYS, REGIONS } from '../data/meta.js';
 import { DOCUMENTS, DATA, COMMUNE_PAYS } from './data/enrich/documents.js';
 import RESERVE from './data/reserve.js';
 import { ideaState } from './Reserve.jsx';
+import { ENRICHED_REGIONS, BALANCED_REGIONS } from './data/ficheStatus.js';
 import { readDrafts, pick } from './drafts.js';
 import { extractAtoms, ficheTexts, norm } from './enrichment.js';
 
 const placeOf = (id) => PLACES.find((p) => p.id === id);
 const regionLabel = (id) => REGIONS.find((r) => r.id === id)?.label || id;
 const docOf = (id) => DOCUMENTS.find((d) => d.id === id);
-const short = (d) => `${d.author.split(' ').pop()} ${d.year}`;
+// Nom court d'un document : nom du premier auteur (sans les compléments entre parenthèses) et année
+const short = (d) => `${d.author.split(/\s*[(,;]|\s+et\s+/)[0].trim().split(' ').pop()} ${d.year}`;
 
 // Destination normalisée : une fiche inconnue devient un pays (si c'en est un) ou un lieu à créer
 function resolve(d) {
@@ -345,27 +347,56 @@ function Bar({ v, max }) { return <div className="en-bar"><i style={{ flexBasis:
 
 function ByDest({ corpus, ctx, onOpen }) {
   const s = useMemo(() => stats(corpus, ctx), [corpus, ctx]);
-  const max = Math.max(...Object.values(s).map((r) => r.infos + r.photos));
+  const zero = { infos: 0, fresh: 0, photos: 0, docs: new Set() };
+  const get = (key) => s[key] || zero;
+  const top = Object.entries(s).filter(([k]) => k.startsWith('fiche:')).sort((a, b) => (b[1].infos + b[1].photos) - (a[1].infos + a[1].photos))[0];
+  const max = top ? top[1].infos + top[1].photos : 1;
   const docs = (r) => [...r.docs].map((id) => short(docOf(id))).join(', ') || '—';
+  const vol = (r) => `${r.infos + r.photos} éléments réunis (${r.infos} infos, ${r.photos} photos)`;
   const row = (key, sub, indent) => {
-    const r = s[key] || { infos: 0, fresh: 0, photos: 0, docs: new Set() };
+    const r = get(key);
     const empty = !r.infos && !r.photos;
     return (
       <tr key={key} className={empty ? 'en-row is-empty' : 'en-row'} onClick={empty ? undefined : () => onOpen(key)}>
         <td>{indent && <span className="en-indent">↳ </span>}<b>{labelOf(key)}</b><small>{sub}</small></td>
         <td className="en-num">{r.infos}</td>
-        <td className="en-num">{key.startsWith('fiche:') ? r.fresh : '—'}</td>
+        <td className="en-num">{key.startsWith('fiche:') ? (r.fresh || '—') : '—'}</td>
         <td className="en-num">{r.photos}</td>
         <td>{docs(r)}</td>
-        <td><Bar v={r.infos + r.photos} max={max} /></td>
+        <td title={vol(r)}><Bar v={r.infos + r.photos} max={max} /></td>
+      </tr>
+    );
+  };
+  // Ligne d'un pays : total de ses fiches, avancement, et la matière propre à la page du pays
+  const paysRow = (p) => {
+    const fiches = p.ids.map((id) => get(`fiche:${id}`));
+    const t = fiches.reduce((a, r) => ({ infos: a.infos + r.infos, fresh: a.fresh + r.fresh, photos: a.photos + r.photos }), { infos: 0, fresh: 0, photos: 0 });
+    const own = get(`pays:${p.id}`);
+    const enr = ENRICHED_REGIONS.includes(p.id);
+    const bal = BALANCED_REGIONS.includes(p.id);
+    return (
+      <tr key={`pays:${p.id}`} className="en-row en-pays" onClick={own.infos || own.photos ? () => onOpen(`pays:${p.id}`) : undefined}>
+        <td><b>{p.label}</b><small>{p.ids.length} fiche{p.ids.length > 1 ? 's' : ''} · {own.infos + own.photos ? `${own.infos + own.photos} éléments pour la page du pays (à écrire)` : 'page du pays à écrire'}</small></td>
+        <td className="en-num">{t.infos}</td>
+        <td className="en-num">{t.fresh || '—'}</td>
+        <td className="en-num">{t.photos}</td>
+        <td colSpan={2}>
+          <span className={enr ? 'en-step is-ok' : 'en-step'}>{enr ? '✓ ' : ''}Enrichi</span>
+          <span className={bal ? 'en-step is-ok' : 'en-step'}>{bal ? '✓ ' : ''}Équilibré</span>
+        </td>
       </tr>
     );
   };
   return (
     <>
-      <p className="st-page-lead">Toute la matière réunie, rangée là où elle servira. Clique sur une ligne pour la voir.</p>
+      <p className="st-page-lead">Toute la matière réunie (livres, archives, web), rangée là où elle servira. Clique sur une ligne pour la voir.</p>
+      <p className="st-page-lead en-legend">
+        <b>Infos</b> : tout ce qui a été relevé pour la fiche. <b>Pas sur la fiche</b> : infos neuves encore en attente ; c'est normal qu'il en reste
+        après l'équilibrage, on ne garde que les meilleures (15 anecdotes et 5 légendes au plus), le reste attend en réserve.
+        <b> Matière réunie</b> : volume collecté comparé à la fiche la plus documentée ({top ? labelOf(top[0]) : '—'}), ce n'est pas un avancement.
+      </p>
       <table className="st-table en-table">
-        <thead><tr><th>Destination</th><th>Infos</th><th>Neuves</th><th>Photos</th><th>Documents</th><th>Matière</th></tr></thead>
+        <thead><tr><th>Destination</th><th>Infos</th><th>Pas sur la fiche</th><th>Photos</th><th>Documents</th><th>Matière réunie</th></tr></thead>
         <tbody>
           <tr className="en-group"><td colSpan={6}>Finistère</td></tr>
           {row('finistere', 'thèmes généraux')}
@@ -373,7 +404,7 @@ function ByDest({ corpus, ctx, onOpen }) {
           {GRANDS_PAYS.map((g) => [
             <tr key={g.id} className="en-group"><td colSpan={6}>{g.label}</td></tr>,
             ...g.pays.flatMap((p) => [
-              row(`pays:${p.id}`, 'page du pays à écrire'),
+              paysRow(p),
               ...p.ids.filter((id) => s[`fiche:${id}`]).map((id) => row(`fiche:${id}`, 'fiche', true)),
             ]),
           ])}
