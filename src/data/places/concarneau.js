@@ -178,6 +178,41 @@ export default {
       credit: "Antoine-René d'Argenson, domaine public",
       page: 'https://commons.wikimedia.org/wiki/File:Plan_de_la_Ville_close_en_1758.jpg',
     },
+    {
+      year: '1882-1892',
+      src: `${C}/7/7b/Thomas_Alexander_Harrison_Le_passage_de_la_Ville_close_%C3%A0_Lanriec.jpg`,
+      caption: "« Le passage de la Ville Close à Lanriec », huile de l'Américain Thomas Alexander Harrison (Philadelphia Museum of Art).",
+      credit: 'Thomas Alexander Harrison, domaine public',
+      page: 'https://commons.wikimedia.org/wiki/File:Thomas_Alexander_Harrison_Le_passage_de_la_Ville_close_%C3%A0_Lanriec.jpg',
+    },
+    {
+      year: '1896',
+      src: `${C}/thumb/0/04/Alfred_Guillou_-_Les_Sardini%C3%A8res_de_Concarneau.jpg/1280px-Alfred_Guillou_-_Les_Sardini%C3%A8res_de_Concarneau.jpg`,
+      caption: "« Les Sardinières de Concarneau », huile sur toile d'Alfred Guillou (musée des Beaux-Arts de Quimper).",
+      credit: 'Alfred Guillou, domaine public',
+      page: 'https://commons.wikimedia.org/wiki/File:Alfred_Guillou_-_Les_Sardini%C3%A8res_de_Concarneau.jpg',
+    },
+    {
+      year: '1912',
+      src: `${C}/thumb/8/84/Concarneau_La_F%C3%AAte_des_Filets_bleus.jpg/1280px-Concarneau_La_F%C3%AAte_des_Filets_bleus.jpg`,
+      caption: 'La fête des Filets bleus en 1912 : un sonneur mène le cortège en costume. Photographie de presse (BnF).',
+      credit: 'Agence Rol, domaine public',
+      page: 'https://commons.wikimedia.org/wiki/File:Concarneau_La_F%C3%AAte_des_Filets_bleus.jpg',
+    },
+    {
+      year: '1913',
+      src: `${C}/thumb/e/e5/1-13%2C_Concarneau%2C_les_remparts_de_la_ville_close_-_btv1b69230915.jpg/1280px-1-13%2C_Concarneau%2C_les_remparts_de_la_ville_close_-_btv1b69230915.jpg`,
+      caption: 'Les remparts de la Ville Close en janvier 1913. Photographie de presse (BnF).',
+      credit: 'Agence Rol, domaine public',
+      page: 'https://commons.wikimedia.org/wiki/File:1-13,_Concarneau,_les_remparts_de_la_ville_close_-_btv1b69230915.jpg',
+    },
+    {
+      year: '1913',
+      src: `${C}/thumb/7/73/1-13%2C_Concarneau%2C_soudage_des_bo%C3%AEtes_de_sardines_-_btv1b6923059z.jpg/1280px-1-13%2C_Concarneau%2C_soudage_des_bo%C3%AEtes_de_sardines_-_btv1b6923059z.jpg`,
+      caption: 'Soudage des boîtes de sardines dans une conserverie de Concarneau, en janvier 1913. Photographie de presse (BnF).',
+      credit: 'Agence Rol, domaine public',
+      page: 'https://commons.wikimedia.org/wiki/File:1-13,_Concarneau,_soudage_des_bo%C3%AEtes_de_sardines_-_btv1b6923059z.jpg',
+    },
   ],
   photos: [
     {
@@ -224,11 +259,25 @@ export default {
       source: { label: 'Infobretagne : Concarneau', url: 'https://www.infobretagne.com/concarneau.htm' },
     },
   ],
+  // Accessibilité : registre d'accessibilité de l'office de tourisme (2025) et Acceslibre (Maison du Patrimoine)
+  access: {
+    level: 'partiel',
+    label: 'En partie accessible',
+    text: "Places réservées gratuites et sans limite de durée, toute l'année, aux parkings Aiguillon Nord et Aiguillon Sud, de part et d'autre de l'office de tourisme (labellisé Tourisme & Handicap), devant lequel se trouvent des toilettes accessibles et gratuites. Dans la Ville Close, l'un des circuits audioguidés Wivisites est adapté aux fauteuils et aux poussettes. La Maison du Patrimoine a une marche à l'entrée, avec une rampe amovible.",
+  },
   // tags « En bref » de la section Y aller (toilettes : voir la source dans sources)
-  visit: { tags: [{ label: 'Toilettes adaptées', tone: 'free' }] },
+  visit: { tags: [{ label: 'Entrée gratuite', tone: 'free' }, { label: 'Parking payant en été', tone: 'paid' }, { label: 'Toilettes adaptées', tone: 'free' }] },
   practical: [
     { icon: 'hike', title: 'Chemin de ronde', text: 'Près de 800 mètres de chemin de ronde sont accessibles sur les remparts.' },
     { icon: 'book', title: 'Musée de la Pêche', text: "Installé depuis 1961 dans l'ancien arsenal de la rue Vauban, au cœur de la Ville Close. Fermé pour rénovation, il doit rouvrir en 2027." },
+    { icon: 'car', title: 'Accès et parkings', text: "Par la voie express RN 165, sorties Kerandréo, Kerampaou ou Coat-Conq. Les parkings de la ville sont gratuits toute l'année, sauf ceux du centre du 15 juin au 15 septembre (payants tous les jours, de 10 h à 12 h 30 et de 14 h à 19 h). Toujours gratuits : la Gare et la Caserne (15 à 20 min à pied de la Ville Close), le Lin (10 min) et la place Duquesne, sur l'autre rive, à 2 min par le bac. En juillet et août, un parking relais rue René-Madec a une navette gratuite vers le centre. La Ville Close est fermée aux voitures de mi-juin à mi-septembre." },
+    { icon: 'bus', title: 'Transports en commun', text: "La gare la plus proche est celle de Rosporden, reliée à Concarneau tous les jours par la ligne 4 du réseau Coralie. Depuis la gare de Quimper (26 km), prends l'autocar BreizhGo 943. En été, le bus Coralie est gratuit le vendredi, jour de marché." },
+    { icon: 'boat', title: 'Le bac du Passage', text: "Un petit bac traverse toute l'année, en 200 mètres environ, entre la Ville Close et le quartier du Passage, sur la rive gauche : 1,50 € la traversée, gratuit pour les moins de 10 ans, vélos acceptés (2 au plus). Il circule à partir de 8 h en semaine, jusqu'à 18 h 30 en hiver et jusqu'à 23 h en juillet et août ; horaires réduits le dimanche." },
+    { icon: 'clock', title: 'Ouverture des remparts', text: "Le chemin de ronde s'ouvre au printemps et ferme en novembre, au départ de la Maison du Patrimoine, la tour du Gouverneur à l'entrée de la Ville Close (entrée gratuite, ouverte d'avril à octobre). En hiver, seule la partie est des remparts reste accessible. Horaires selon la saison : renseigne-toi au 02 98 50 37 18." },
+    { icon: 'users', title: 'Visites guidées', text: "Toute l'année, les guides-conférenciers du service Patrimoine (Concarneau est Ville d'art et d'histoire) proposent « Les clés de la Ville-Close », la visite de la criée, et en été des visites théâtralisées sur les remparts. 6 € (réduit 4 €), 9 € pour les visites insolites, gratuit pour les moins de 12 ans. Réservation à l'office de tourisme (02 98 06 87 90) ou à la Maison du Patrimoine. D'avril à septembre, un petit train touristique (35 à 40 min) part face au pont d'accès de la Ville Close." },
+    { icon: 'book', title: 'Marinarium', text: "Le Marinarium de la station de biologie marine fait découvrir la vie de la mer ; il est accessible aux personnes à mobilité réduite. Ouvert en saison (8 € en 2026, 6 € pour les enfants) : vérifie les dates sur le site de l'office de tourisme." },
+    { icon: 'town', title: 'Marchés', text: "Grand marché le lundi et le vendredi matin, toute l'année, place Jean-Jaurès et sur le parvis des Halles ; les halles couvertes ouvrent tous les matins. De mai à août, marché des créateurs le mercredi de 15 h à 20 h." },
+    { icon: 'clock', title: 'Meilleur moment', text: "En été, la Ville Close est très fréquentée : viens le matin ou en soirée. Le printemps et l'automne sont plus calmes. Pour te garer, évite si tu peux les matins de marché et les Filets bleus, à la mi-août." },
   ],
   sources: [
     { label: "Gildas Le Bozec (texte) et Michel Thersiquel (photos), Le pays de Pont-Aven, de Concarneau à Quimperlé, Rennes, Éditions Ouest-France, 2005 (p. 97, p. 93, p. 51)" },
@@ -260,6 +309,13 @@ export default {
     { label: "Charles Le Goffic, L'Âme bretonne, 2e série, Paris, Champion, 1908, « Le Bien du pêcheur », p. 190-191 (pêcheurs envoyés dans les mines du Nord)", url: 'https://archive.org/details/lmebretonne02legouoft' },
     { label: "Léopold-François Sauvé, Proverbes et dictons de la Basse-Bretagne, Paris, Champion, 1878, p. 152-157, n° 951 et 965 (têtes de sardine, chanson des recteurs)", url: 'https://archive.org/details/proverbesetdict00sauvgoog' },
     { label: 'Office de tourisme de Concarneau à Pont-Aven : registre d\'accessibilité (RPA) de Concarneau et plan Tourisme & Handicap (toilettes)', url: 'https://www.deconcarneauapontaven.com/wp-content/uploads/2025/11/RPA-Concarneau.pdf' },
+    { label: "Office de tourisme De Concarneau à Pont-Aven : parkings et stationnement (saison 2026, parking relais, Ville Close fermée aux voitures)", url: 'https://www.deconcarneauapontaven.com/informations/stationnement/' },
+    { label: "Office de tourisme De Concarneau à Pont-Aven : accès et mobilité (gares, Coralie, BreizhGo 943, bac du Passage, sorties de la RN 165)", url: 'https://www.deconcarneauapontaven.com/informations/acces-transports/' },
+    { label: "Office de tourisme De Concarneau à Pont-Aven : visiter Concarneau (marchés, meilleur moment)", url: 'https://www.deconcarneauapontaven.com/explorer/vacances-de-concarneau-a-pont-aven/visiter-concarneau/' },
+    { label: "Office de tourisme De Concarneau à Pont-Aven : visites guidées de Concarneau (tarifs, réservation)", url: 'https://www.deconcarneauapontaven.com/decouvrir/visites-guidees/visite-guidee-concarneau/' },
+    { label: "Office de tourisme De Concarneau à Pont-Aven : Guide touristique 2026 (Maison du Patrimoine, petit train, marchés, Marinarium)", url: 'https://www.deconcarneauapontaven.com/wp-content/uploads/2026/03/Guide-Touristique-2026-2.pdf' },
+    { label: "Ville de Concarneau, service Patrimoine : programme novembre 2025-mars 2026 (fermeture hivernale des fortifications sauf la partie est, réouverture le 4 avril 2026)", url: 'https://www.deconcarneauapontaven.com/wp-content/uploads/2025/11/Patrimoine-novembre-mars-2026.pdf' },
+    { label: "Acceslibre : Maison du Patrimoine de Concarneau (entrée, circuits Wivisites)", url: 'https://acceslibre.beta.gouv.fr/app/29-concarneau/a/musee/erp/maison-du-patrimoine-7/' },
   ],
   pois: [],
 };

@@ -196,10 +196,13 @@ export default {
     },
   ],
   videos: [],
+  // tags « En bref » de la section Y aller (tone : free = vert, paid = jaune)
+  visit: { tags: [{ label: 'Entrée gratuite', tone: 'free' }] },
   practical: [
     { icon: 'car', title: 'Accès', text: "Le Juch est à 7 km de Douarnenez, entre Douarnenez et Quimper. L'église est au cœur du bourg, place de l'Église." },
     { icon: 'route', title: 'À vélo ou à pied', text: "La voie verte aménagée sur l'ancienne voie ferrée relie Douarnenez au Juch, puis continue vers Quimper. Le bois du Névet, tout proche, offre de belles balades." },
-    { icon: 'church', title: 'Ouverture', text: "Pour les horaires d'ouverture de l'église, renseigne-toi auprès de l'office de tourisme du Pays de Douarnenez avant de venir. L'office propose aussi des visites commentées du bourg." },
+    { icon: 'church', title: 'Ouverture', text: "D'après le livret « Patrimoine religieux » de l'office de tourisme (2025), l'église est ouverte toute l'année, tous les jours, de 9 h à 16 h 30. Visite guidée possible sur rendez-vous avec l'association Le Juch : Histoire et Patrimoine (02 98 74 71 50). L'office propose aussi des visites commentées du bourg." },
+    { icon: 'info', title: 'Mairie', text: "Mairie du Juch : 02 98 74 71 50." },
     { icon: 'warn', title: 'Respect du lieu', text: "L'église est un lieu de culte : pas de chique ni de mégot pour le diable, la tradition appartient au passé !" },
   ],
   // Légendes & contes : récits transmis, à part des faits historiques (sources citées)
@@ -272,6 +275,7 @@ export default {
     { label: 'Wikimedia Commons : église Notre-Dame-et-Saint-Maudez du Juch', url: 'https://commons.wikimedia.org/wiki/Category:%C3%89glise_Notre-Dame-et-Saint-Maudez_du_Juch' },
     { label: "Albert Le Grand, Les Vies des saints de la Bretagne Armorique, éd. annotée par A.-M. Thomas, J.-M. Abgrall et P. Peyron, Quimper, J. Salaün, 1901, p. 610-612 (saint Maudez, châsse du Juch)", url: 'https://archive.org/details/lesviesdessaints01legr' },
     { label: "Bulletin de la Société archéologique du Finistère, 1929, procès-verbaux, p. XXIII (pierre sculptée au pied du mur du cimetière, L. Le Guennec)", url: 'https://societe-archeologique.du-finistere.org/bulletin/annee_1929.html' },
+    { label: "Office de tourisme du Pays de Douarnenez : livret « Patrimoine religieux, églises et chapelles du Pays de Douarnenez » (2025), tableau des horaires d'ouverture", url: 'https://cdt29.media.tourinsoft.eu/upload/Patrimoine-religieux.pdf' },
   ],
   pois: [],
 };

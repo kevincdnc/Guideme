@@ -39,13 +39,13 @@ export default {
       scope: 'Monde',
       title: 'La plus ancienne conserverie du monde encore en activité',
       text: 'Chancerelle, née à Tréboul en 1853.',
-      more: "Pour l'historienne Pauline Jehannin (Ina), Chancerelle est « la plus ancienne » des conserveries de Douarnenez, fondée en 1853 ; la façade de la marque Connétable affiche « Depuis 1853 ». Précision : la toute première conserverie, ouverte à Tréboul en 1853 par Eugène Clairian, a été rachetée en 1855 par les Chancerelle, dont la famille travaillait déjà la sardine pressée depuis les années 1830.",
+      more: "Pour l'historienne Pauline Jehannin (Ina), Chancerelle est « la plus ancienne » des conserveries de Douarnenez, fondée en 1853 ; la façade de la marque Connétable affiche « Depuis 1853 ». Précision : la toute première conserverie, ouverte à Tréboul en 1853 par Eugène Clairian, a été rachetée en 1855 par les Chancerelle, dont la famille travaillait déjà la sardine pressée depuis les années 1830. L'usine historique de Tréboul a fermé en 1979 ; c'est la maison Chancerelle, aujourd'hui à Lannugat, qui se présente comme la plus ancienne conserverie de sardines au monde encore en activité.",
     },
     {
       medal: 'or',
       scope: 'France',
       title: 'Premier maire de France élu comme communiste',
-      text: 'Sébastien Velly, en juillet 1921.',
+      text: 'Sébastien Velly, en 1921.',
       more: "La Ville et l'Ina le présentent comme le premier maire communiste de France. D'autres maires, élus avant 1920 sous l'étiquette socialiste, avaient toutefois rejoint le parti dès sa création : l'association Mémoire de la ville fait ainsi de Velly le « 2e maire communiste de France », mais il est bien le premier à avoir été élu comme tel.",
     },
     { medal: 'argent', scope: 'France', title: 'Premier port sardinier de France au XIXe siècle', text: 'Puis premier port de pêche côtière en 1900.' },
@@ -87,12 +87,12 @@ export default {
       title: 'Sardinopolis',
       paragraphs: [
         "Au XIXe siècle, toute la ville sent la sardine, la saumure et les filets bleus qui sèchent le long des façades. Douarnenez est alors le premier port sardinier de France. En 1850, on y remplit 90 000 barils de sardines pressées, soit environ 225 millions de poissons. En 1860, la pêche atteint 300 millions de sardines. L'abondance a son revers : en 1888, rapporte l'écrivain Gustave Geffroy, la pêche est si forte qu'on doit vendre les sardines comme engrais, « à raison de un sou le mille ».",
-        "En 1853, la première conserverie à l'huile remplace la vieille technique de la presse, à Tréboul. Rachetée en 1855 par les frères Chancerelle, elle tourne toujours : c'est la plus ancienne conserverie au monde encore en activité. Avant 1900, la ville compte 32 conserveries ; en 1889, la pêche fait vivre environ 800 bateaux et plus de 3 500 marins.",
+        "En 1853, la première conserverie à l'huile remplace la vieille technique de la presse, à Tréboul. Rachetée en 1855 par les frères Chancerelle, cette usine de Tréboul ferme en 1979, mais la maison Chancerelle (Connétable), installée depuis 2015 à Lannugat, se présente comme la plus ancienne conserverie de sardines au monde encore en activité. Avant 1900, la ville compte 32 conserveries ; en 1889, la pêche fait vivre environ 800 bateaux et plus de 3 500 marins.",
         "Puis la sardine se fait rare, entre 1880 et 1914, et la plupart des usines ferment. Les marins partent pêcher la langouste jusqu'au Maroc et en Mauritanie : jusque dans les années 1980, on les appelle à Douarnenez les « Mauritaniens ». En 1908 déjà, le guide Joanne note qu'au printemps plus de 200 bateaux et 2 000 à 3 000 hommes partent pêcher le maquereau jusqu'en Écosse.",
         "Avant la conserve, il y a eu la presse. Au XVIIIe siècle, on empile dans un baril des couches de sardines et de sel, puis on les presse une dizaine de jours pour en chasser l'huile. Au début du XIXe siècle, la ville compte 150 ateliers de presse qui produisent une douzaine de milliers de barils par an. Une « bourgeoisie des presses » s'enrichit : les Grivart, Delécluse ou Pennanros arment les chaloupes, vendent la rogue et négocient le poisson. La belle demeure de 1808 au n° 15 de la rue de la Marine en témoigne. En 1778, Ogée note que les sardines de Douarnenez partent pour l'Italie, l'Espagne et le Portugal. Vers 1794, d'après Jacques Cambry, on prépare les bonnes années jusqu'à 35 000 barils de sardines : ils partent pour Nantes, Bordeaux, La Rochelle ou Rochefort, et les navires reviennent chargés de vin.",
         "La conserve arrive de Nantes, où l'invention de Nicolas Appert est mise en œuvre à grande échelle. Eugène Clairian ouvre la première conserverie de Tréboul en 1853, suivi par Jules Lemarchand et Auguste Chancerelle. En 1860, le maire Gustave Le Guillou de Penanros est le premier bourgeois des presses à se lancer, avec une conserverie sur l'île Tristan. Entre 1860 et 1900, pas moins de quarante conserveries sont construites de Tréboul au Rosmeur ; en 1878, 160 millions de sardines sont mises en boîte à Douarnenez et exportées dans le monde entier. La ville passe de 1 700 habitants en 1800 à 13 600 en 1906.",
         "En mer, la technique ne change pas pendant des générations : une fois le banc repéré, la chaloupe affale ses voiles, se stabilise face au vent à l'aviron, et l'on jette la rogue pour faire monter la sardine dans le filet droit tendu à l'arrière. À la fin du XIXe siècle, il faut 800 chaloupes et 4 000 pêcheurs pour nourrir les usines ; à terre, les « commises » des conserveurs achètent la pêche aux enchères sur les quais. La vente se partage « à la part » : une moitié paie la rogue et l'entretien du bateau et des filets, l'autre revient à l'équipage, le mousse ne touchant qu'une demi-part. Vers 1843, d'après Marteville, environ 400 bateaux de cinq hommes pêchent la sardine, et un seul bateau peut en prendre 60 000 en un jour.",
-        "Quand la sardine disparaît, entre 1902 et 1912, la misère s'abat sur la ville : en 1903, on distribue des vivres à la mairie. À la même époque, écrit Charles Le Goffic, les pêcheurs de Douarnenez appellent les chalutiers à vapeur les « ravageurs de la mer ». Les marins diversifient leurs pêches, chassent le thon entre l'Espagne et le sud de l'Irlande, la langouste au large de l'Afrique et des Antilles ; en 1938, Douarnenez est le troisième port thonier de France. En 1933, 18 usines emploient encore jusqu'à 1 850 personnes. Il reste aujourd'hui trois conserveries : Connétable (Chancerelle), premier employeur de la ville avec 578 salariés en 2024, Petit Navire et Kerbriant, la seule qui se visite. En 1997, Chancerelle a quitté le port, où elle était « coincée entre le port et les riverains », pour une usine neuve sur la zone de Lannugat : elle employait alors près de 300 personnes, quand il ne restait plus grand-chose des 130 conserveries inscrites au syndicat de Quimper en 1940.",
+        "Quand la sardine disparaît, entre 1902 et 1912, la misère s'abat sur la ville : en 1903, on distribue des vivres à la mairie. À la même époque, écrit Charles Le Goffic, les pêcheurs de Douarnenez appellent les chalutiers à vapeur les « ravageurs de la mer ». Les marins diversifient leurs pêches, chassent le thon entre l'Espagne et le sud de l'Irlande, la langouste au large de l'Afrique et des Antilles ; en 1938, Douarnenez est le troisième port thonier de France. En 1947, 18 usines de conserves emploient encore 1 850 personnes. Il reste aujourd'hui trois conserveries : Connétable (Chancerelle), premier employeur de la ville avec 578 salariés en 2024, Petit Navire et Kerbriant, la seule qui se visite. En 1997, Chancerelle a quitté le port, où elle était « coincée entre le port et les riverains », pour une usine neuve sur la zone de Lannugat : elle employait alors près de 300 personnes, quand il ne restait plus grand-chose des 130 conserveries inscrites au syndicat de Quimper en 1940.",
       ],
     },
     {
@@ -101,8 +101,8 @@ export default {
       title: 'Les Penn Sardin font plier les patrons',
       paragraphs: [
         "Le travail dans les conserveries est presque entièrement féminin, et terriblement dur. En 1924, les ouvrières, qu'elles aient 12 ou 80 ans, gagnent 16 sous de l'heure. En pleine saison, leurs journées peuvent durer 16 à 18 heures, et les heures passées à attendre le poisson ne sont pas payées.",
-        "Le 21 novembre 1924, la grève commence dans une fabrique de boîtes, puis gagne le 25 toutes les usines du port. 1 600 femmes, sur 2 100 grévistes, défilent chaque jour au cri de « Pemp real a vo ! », « Ce sera cinq réaux », soit 25 sous. Les patrons font venir des briseurs de grève, mais le scandale éclate quand on découvre qu'ils ont été payés 20 000 francs.",
-        "Le 6 janvier 1925, après 46 jours de grève, un accord est signé chez le juge de paix, et le travail reprend le 8 janvier au matin. Les ouvrières obtiennent un franc de l'heure, le paiement de toutes les heures de présence et des majorations pour les heures supplémentaires et le travail de nuit. Quelques mois plus tard, l'une d'elles, Joséphine Pencalet, est élue au conseil municipal alors que les femmes n'ont pas encore le droit de vote.",
+        "Le 21 novembre 1924, la grève commence dans une fabrique de boîtes, puis gagne le 25 toutes les usines du port. Plus de 2 000 grévistes, aux trois quarts des femmes, défilent chaque jour au cri de « Pemp real a vo ! », « Ce sera cinq réaux », soit 25 sous. Les patrons font venir des briseurs de grève, mais le scandale éclate quand on découvre qu'ils ont été payés 20 000 francs.",
+        "Le 6 janvier 1925, après 46 jours de grève, un accord est signé, et le travail reprend le 8 janvier au matin. Les ouvrières obtiennent un franc de l'heure, le paiement de toutes les heures de présence et des majorations pour les heures supplémentaires et le travail de nuit. Quelques mois plus tard, l'une d'elles, Joséphine Pencalet, est élue au conseil municipal alors que les femmes n'ont pas encore le droit de vote.",
         "Tout part de l'usine Carnaud, rue Ernest-Renan, qui fabrique les boîtes en fer-blanc. Le vendredi 21 novembre, une centaine d'ouvrières et une quarantaine de manœuvres posent les outils et marchent vers la mairie : ils réclament 1 franc de l'heure pour les femmes et 1,50 franc pour les manœuvres, au lieu de 0,80 et 1,30 franc. Une ancienne ouvrière fredonnait encore, dans les années 1970, la chanson du jour, où le Kyrie Eleison se mêle aux paroles de révolte. Anna Julien, 21 ans, déléguée de chez Carnaud, entre au comité de grève.",
         "Pourquoi des « réaux » ? En breton, on comptait encore l'argent en real, la vieille monnaie espagnole et portugaise, souvenir d'anciens échanges avec l'Espagne. Un real vaut 25 centimes : cinq réaux, c'est 1,25 franc de l'heure. Charles Tillon, jeune militant de 27 ans envoyé par la CGTU, et la féministe Lucie Colliard aident à structurer un comité de grève qui compte des femmes, chose rare à l'époque. Le maire, Daniel Le Flanchec, élu le 7 octobre après la mort de Sébastien Velly, se range derrière les grévistes.",
         "Le 13 décembre, une patronne de « friture », Mme Quéro, accepte les revendications : c'est la première brèche. Le 15, le ministre du Travail, Justin Godard, tente une médiation sans succès. Le 1er janvier 1925, au café L'Aurore, seize briseurs de grève recrutés à Paris tirent sur Le Flanchec, grièvement blessé à la gorge ; l'émeute gronde et les usiniers doivent céder. L'accord est fêté le 7 janvier par une journée chômée et une manifestation joyeuse, dite « triomphale ».",
@@ -145,7 +145,7 @@ export default {
         },
         {
           title: 'La « ville rouge »',
-          text: "En juillet 1921, Douarnenez élit Sébastien Velly, premier maire de France élu comme communiste. Son successeur, Daniel Le Flanchec, dirige la ville de 1924 à 1940 et soutient la grève des sardinières : la ville y gagne son surnom de « ville rouge ».", note: 7, theme: 'personnages',
+          text: "En 1921, Douarnenez élit Sébastien Velly, premier maire de France élu comme communiste. Son successeur, Daniel Le Flanchec, dirige la ville de 1924 à 1940 et soutient la grève des sardinières : la ville y gagne son surnom de « ville rouge ».", note: 7, theme: 'personnages',
         },
         {
           title: 'Élue sans avoir le droit de vote',
@@ -213,7 +213,7 @@ export default {
         },
         {
           title: 'Le canot des ouvrières',
-          text: "En 1883, un canot assure la traversée entre Douarnenez et Tréboul. Le 19 novembre, il chavire : dix-sept ouvrières qui rentraient des usines Grivart et Chancerelle meurent, ainsi qu'un jeune homme. Il n'y a que trois rescapés. Le 9 décembre suivant, le pont en construction entre les deux rives s'effondre, et un ouvrier se noie.", note: 8, theme: 'drames-mer',
+          text: "En 1883, un canot assure la traversée entre Douarnenez et Tréboul. Le 19 novembre, il chavire : dix-sept ouvrières qui rentraient des usines Grivart et Chancerelle meurent, ainsi qu'un jeune homme. Le 9 décembre suivant, le pont en construction entre les deux rives s'effondre, et un ouvrier se noie.", note: 8, theme: 'drames-mer',
         },
         {
           title: 'Feux de joie contre la senne',
@@ -391,6 +391,34 @@ export default {
       caption: "La baie de Douarnenez dessinée par Henri Rivière (Bibliothèque nationale de France).",
       credit: 'Henri Rivière, domaine public (BnF)',
       page: 'https://commons.wikimedia.org/wiki/File:Douarnenez_-_dessin_-_HR_(Henri_Rivi%C3%A8re)_(monogr.)_-_btv1b53233965v.jpg',
+    },
+    {
+      year: "1857",
+      src: `${C}/thumb/f/f5/Douarnenez_1857.jpg/960px-Douarnenez_1857.jpg`,
+      caption: "Douarnenez en 1857, vue stéréoscopique du « Voyage en Bretagne » de Charles Furne.",
+      credit: "Charles Furne, domaine public (BnF)",
+      page: "https://commons.wikimedia.org/wiki/File:Douarnenez_1857.jpg",
+    },
+    {
+      year: "1873",
+      src: `${C}/thumb/7/79/Douarnenez,_Le_port_en_1873.jpg/960px-Douarnenez,_Le_port_en_1873.jpg`,
+      caption: "Le port de Douarnenez en 1873, photographié par Jules Duclos.",
+      credit: "Jules Duclos, domaine public (BnF)",
+      page: "https://commons.wikimedia.org/wiki/File:Douarnenez,_Le_port_en_1873.jpg",
+    },
+    {
+      year: "1855",
+      src: `${C}/thumb/3/3a/Eug%C3%A8ne_Boudin_-_Bateaux_de_p%C3%AAche_%C3%A0_Douarnenez.jpg/960px-Eug%C3%A8ne_Boudin_-_Bateaux_de_p%C3%AAche_%C3%A0_Douarnenez.jpg`,
+      caption: "Eugène Boudin, « Bateaux de pêche à Douarnenez » (collection particulière).",
+      credit: "Eugène Boudin, domaine public",
+      page: "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Boudin_-_Bateaux_de_p%C3%AAche_%C3%A0_Douarnenez.jpg",
+    },
+    {
+      year: "v. 1883",
+      src: `${C}/thumb/d/d1/Pierre-Auguste_Renoir_-_Coucher_de_soleil_%C3%A0_Douarnenez_%28c.1883%29.jpg/1280px-Pierre-Auguste_Renoir_-_Coucher_de_soleil_%C3%A0_Douarnenez_%28c.1883%29.jpg`,
+      caption: "Pierre-Auguste Renoir, « Coucher de soleil à Douarnenez » (Albertina, Vienne).",
+      credit: "Pierre-Auguste Renoir, domaine public",
+      page: "https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Coucher_de_soleil_%C3%A0_Douarnenez_(c.1883).jpg",
     },
   ],
   photos: [
@@ -583,6 +611,12 @@ export default {
     },
   ],
   // tags « En bref » de la section Y aller (toilettes : voir la source dans sources)
+  // Accessibilité : acceslibre (office de tourisme et Port-musée), Port-musée, catalogue groupes 2023
+  access: {
+    level: 'partiel',
+    label: 'En partie accessible',
+    text: "L'office de tourisme, rue du Docteur-Mével, est labellisé Tourisme & Handicap pour les quatre handicaps (moteur, visuel, auditif, mental) : entrée de plain-pied et places de stationnement adaptées. Le Port-musée est accessible dans tous ses espaces à terre, avec ascenseur et toilettes adaptées. La plage des Sables Blancs est équipée d'un fauteuil amphibie. La visite des vieux quartiers compte plusieurs escaliers.",
+  },
   visit: { tags: [{ label: 'Toilettes adaptées', tone: 'free' }] },
   practical: [
     { icon: 'hike', title: 'Les trois ports', text: 'Le Rosmeur (pêche), le Port-Rhu (port-musée) et Tréboul (plaisance, plages) se relient à pied le long de la rivière.' },
@@ -696,6 +730,10 @@ export default {
     { label: "Ville de Douarnenez : livret « Patrimoine religieux » (maquette de chaloupe « Notre Dame des Mers » dans l'église du Sacré-Cœur)", url: 'https://www.douarnenez.bzh/wp-content/uploads/2022/06/Livret-patrimoine-religieux-version-web.pdf' },
     { label: "Patrick Galliou, article sur la sépulture en cercueil de plomb de Douarnenez (découverte de 1884), Société d'histoire et d'archéologie de Bretagne, 2025", url: 'https://www.shabretagne.com/scripts/files/6983a738248881.98655807/isbled_30.pdf' },
     { label: "Le pays de Douarnenez de la fin du Moyen Âge à nos jours, actes du colloque de Douarnenez (juin 1993), Mémoire de la Ville n° 25, Douarnenez, 1995" },
+    { label: 'Acceslibre : office de tourisme de Douarnenez (label Tourisme & Handicap, entrée, stationnement)', url: 'https://acceslibre.beta.gouv.fr/app/29-douarnenez/a/office-du-tourisme/erp/office-de-tourisme-de-douarnenez/' },
+    { label: 'Acceslibre : Port-musée (entrée de plain-pied, toilettes adaptées, places réservées)', url: 'https://acceslibre.beta.gouv.fr/app/29-douarnenez/a/musee/erp/port-musee/' },
+    { label: "Office de tourisme du Pays de Douarnenez : catalogue groupes 2023 (visites guidées, tarifs groupes, services du Port-musée)", url: 'https://www.port-musee.org/wp-content/uploads/2024/04/Catalogue-groupes-2023.pdf' },
+    { label: 'Wikimedia Commons : images historiques et peintures de Douarnenez', url: 'https://commons.wikimedia.org/wiki/Category:Historical_images_of_Douarnenez' },
   ],
   pois: [],
 };

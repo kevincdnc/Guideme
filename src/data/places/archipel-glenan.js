@@ -217,6 +217,20 @@ export default {
   ],
   archives: [
     {
+      year: '1717',
+      src: `${C}/thumb/9/92/Ile_Cigogne_Robelin.jpg/1280px-Ile_Cigogne_Robelin.jpg`,
+      caption: "Plan de l'île Cigogne dressé en 1717 par l'ingénieur Robelin, qui proposait déjà de fortifier l'archipel (BnF).",
+      credit: 'Robelin, domaine public',
+      page: 'https://commons.wikimedia.org/wiki/File:Ile_Cigogne_Robelin.jpg',
+    },
+    {
+      year: '1764',
+      src: `${C}/thumb/3/38/Bellin%2C_Carte_Gl%C3%A9nan%2C_1764.JPG/1280px-Bellin%2C_Carte_Gl%C3%A9nan%2C_1764.JPG`,
+      caption: "Carte des îles de Glénan, tirée du Petit Atlas maritime de Jacques-Nicolas Bellin.",
+      credit: 'Jacques-Nicolas Bellin, domaine public',
+      page: 'https://commons.wikimedia.org/wiki/File:Bellin,_Carte_Gl%C3%A9nan,_1764.JPG',
+    },
+    {
       year: '1918',
       src: `${C}/thumb/6/68/532_Ch%C3%A2teaulin_1_GM.jpg/1280px-532_Ch%C3%A2teaulin_1_GM.jpg`,
       caption: "Un hydravion américain amerrit dans l'archipel des Glénan en 1918.",
@@ -229,6 +243,13 @@ export default {
       caption: 'Le fort Cigogne le 20 août 1935 (plaque de vérascope, BnF).',
       credit: 'Auteur inconnu, domaine public',
       page: 'https://commons.wikimedia.org/wiki/File:Arrondissements_de_Quimper._%2C_Le_Fort_Cigogne_-_Plaque_de_verascope_-_Iles_des_Gl%C3%A9nan_-_20_Ao%C3%BBt._1935_-_btv1b10107907w_%281_of_2%29.jpg',
+    },
+    {
+      year: '1935',
+      src: `${C}/thumb/0/06/Arrondissements_de_Quimper._%2C_D%C3%A9barquement_%C3%A0_l%27%C3%AEle_Saint_Nicolas_-_Plaque_de_verascope_-_Iles_des_Gl%C3%A9nan_-_20_Ao%C3%BBt._1935_-_btv1b10107908b_%281_of_2%29.jpg/1280px-Arrondissements_de_Quimper._%2C_D%C3%A9barquement_%C3%A0_l%27%C3%AEle_Saint_Nicolas_-_Plaque_de_verascope_-_Iles_des_Gl%C3%A9nan_-_20_Ao%C3%BBt._1935_-_btv1b10107908b_%281_of_2%29.jpg`,
+      caption: "Barques au débarquement de l'île Saint-Nicolas, le même 20 août 1935 (plaque de vérascope, BnF).",
+      credit: 'Auteur inconnu, domaine public',
+      page: 'https://commons.wikimedia.org/wiki/File:Arrondissements_de_Quimper._%2C_D%C3%A9barquement_%C3%A0_l%27%C3%AEle_Saint_Nicolas_-_Plaque_de_verascope_-_Iles_des_Gl%C3%A9nan_-_20_Ao%C3%BBt._1935_-_btv1b10107908b_%281_of_2%29.jpg',
     },
   ],
   photos: [
@@ -331,11 +352,23 @@ export default {
       source: { label: "Émile Souvestre, Le Foyer breton, Paris, 1844 (éd. Michel Lévy, 1858), « La Groac'h de l'île du Lok », p. 156-180", url: 'https://archive.org/details/lefoyerbretoncon00souv' },
     },
   ],
+  // Accessibilité : office de tourisme De Concarneau à Pont-Aven (Vedettes de l'Odet) et Bretagne Vivante (sentier de Saint-Nicolas)
+  access: {
+    level: 'partiel',
+    label: 'Selon la traversée',
+    text: "Les Vedettes de l'Odet se déclarent accessibles aux personnes à mobilité réduite. Sur Saint-Nicolas, le tour de l'île suit un sentier côtier et des platelages de bois posés sur la dune : renseigne-toi auprès de la compagnie avant de partir.",
+  },
+  // tags « En bref » de la section Y aller (tone : free = vert, paid = jaune)
+  visit: { tags: [{ label: 'Traversée payante', tone: 'paid' }, { label: 'Île en accès libre', tone: 'free' }] },
   practical: [
     { icon: 'boat', title: 'Accès', text: "En bateau uniquement. En saison, des vedettes à passagers rejoignent l'île Saint-Nicolas depuis Bénodet, Concarneau, Loctudy, Fouesnant ou La Forêt-Fouesnant ; renseigne-toi auprès des compagnies pour les jours et les horaires." },
     { icon: 'hike', title: 'Sur Saint-Nicolas', text: "Des platelages et des ganivelles protègent la dune, qui recule à chaque tempête d'hiver. L'enclos de la réserve naturelle, d'environ 1,5 hectare, est fermé au public : le narcisse s'admire depuis la clôture, en fin mars et en avril." },
     { icon: 'warn', title: 'Marées et courants', text: "À marée basse, une langue de sable relie Saint-Nicolas à Bananec : surveille l'heure de la marée montante pour ne pas te faire piéger de l'autre côté." },
     { icon: 'info', title: 'Site fragile', text: "Reste sur les chemins balisés, ne cueille rien, remporte tes déchets et tiens ton chien en laisse : les oiseaux de mer nichent sur les îlots. La pêche à pied y est réglementée et surveillée." },
+    { icon: 'boat', title: 'Vedettes de l\'Odet', text: "Départs de Concarneau, Bénodet, Port-la-Forêt, Beg-Meil et Loctudy ; en 2026, du 4 avril au 27 septembre (certains ports seulement en été). Traversée avec escale libre sur Saint-Nicolas, croisière commentée, bateau à vision sous-marine ou sortie en kayak : de 7 à 54 € par adulte selon la formule. Les animaux sont acceptés sur réservation. Tél. 02 98 57 00 58." },
+    { icon: 'boat', title: 'À la voile ou en semi-rigide', text: "D'avril à octobre, Sailcoop relie Concarneau (et Beg-Meil le mardi et le jeudi en juillet-août) à Saint-Nicolas par une navette à voile de 80 places (59 € par adulte en 2026, tél. 02 57 62 10 19). D'avril à fin septembre, Glénan Découverte part de la pointe de Trévignon, à Trégunc, en semi-rigide de 12 places : 30 min de traversée et 3 h d'escale sur Saint-Nicolas (réservation obligatoire, 06 70 75 89 79)." },
+    { icon: 'car', title: 'Se garer à Concarneau', text: "Pour embarquer à Concarneau, le parking du Lin est à 10 min à pied, ceux de la Gare et de la Caserne à 15-20 min : ils restent gratuits toute l'année, alors que ceux du centre sont payants du 15 juin au 15 septembre. Les vélos ne sont pas acceptés sur les bateaux pour les Glénan au départ de Concarneau, Trégunc et Névez." },
+    { icon: 'fire', title: 'Ni feu ni camping', text: "Sur Saint-Nicolas et ses îlots, les feux de camp, le camping et la cueillette sont interdits, pour protéger la dune et la flore." },
   ],
   sources: [
     { label: "Louis-Pierre Le Maître (avec Michel Bescond, Nathalie Delliou, Sandrine Derrien-Courtel, Michel Guéguen, Maïwenn Le Borgne et Michel Le Goffic), Les Glénan, histoire d'un archipel, Éditions Palantines, 2005, rééd. 2010 (p. 26, 44-45, 62, 78-80, 94-95)" },
@@ -368,6 +401,11 @@ export default {
     { label: "Ponts et Chaussées, Description sommaire des phares et fanaux, Paris, 1838 (allumage de Penfret), et avis aux navigateurs repris par l'Army and Navy Chronicle, Washington, 8 novembre 1838", url: "https://archive.org/details/ENPC02_OUV_8_6636_C389_1838" },
     { label: "Ponts et Chaussées, Phares et fanaux allumés ou en construction sur les côtes de France (état au 1er janvier 1837), Paris, Imprimerie royale, 1837, p. 27 (Penfret en construction)", url: "https://archive.org/details/ENPC02_OUV_8_6636_C389_1837" },
     { label: "Imray, Laurie, Norie & Wilson, Sailing directions for the Bay of Biscay, Londres, 1877, p. 14-15 (phare de Penfret)", url: "https://archive.org/details/sailingdirectio00ltdgoog" },
+    { label: "Office de tourisme De Concarneau à Pont-Aven : Guide touristique 2026, p. 24-25 (Vedettes de l'Odet, Sailcoop, Glénan Découverte)", url: 'https://www.deconcarneauapontaven.com/wp-content/uploads/2026/03/Guide-Touristique-2026-2.pdf' },
+    { label: "Office de tourisme De Concarneau à Pont-Aven : Vedettes de l'Odet (ports de départ, saison 2026, accessibilité, animaux)", url: 'https://www.deconcarneauapontaven.com/en/leisures/vedettes-de-lodet' },
+    { label: "Office de tourisme De Concarneau à Pont-Aven : parkings et stationnement (parkings gratuits près de l'embarcadère des Glénan)", url: 'https://www.deconcarneauapontaven.com/informations/stationnement/' },
+    { label: "Office de tourisme De Concarneau à Pont-Aven : accès et mobilité (vélos refusés sur les bateaux des Glénan)", url: 'https://www.deconcarneauapontaven.com/informations/acces-transports/' },
+    { label: "Bretagne Vivante : carnet de découverte de Saint-Nicolas des Glénan (réglementation : sentier côtier, platelages, ni cueillette, ni feu, ni camping)", url: 'https://www.bretagne-vivante.org/wp-content/uploads/2023/03/carnet-Saint_Nicolas_Glenan.pdf' },
   ],
   pois: [
     { name: 'Île Saint-Nicolas et réserve naturelle', coords: [-4.0, 47.72389] },

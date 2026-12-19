@@ -122,7 +122,7 @@ export default {
         { title: 'Le port rouge ?', text: "En breton, on écrit Porzh Ru. Le z de porzh, « le port, l'anse », s'efface devant le r, d'où la prononciation « Poru », puis l'orthographe à la française Port-Rhu. Pour le second mot, l'Office public de la langue bretonne retient trois pistes : ruz, « rouge », prononcé ru en Cornouaille (l'avis du toponymiste Albert Deshayes), le français rue, ou le vieux mot ru, « ruisseau » : ce serait alors le port de la rivière.", note: 5, theme: 'langue' },
         { title: 'Un timbre pour le musée', text: "En 1988, trois ans après son ouverture, le Musée du bateau de Douarnenez a eu droit à son timbre-poste, dans la série touristique de La Poste.", note: 3, theme: 'insolite' },
         { title: 'La partie immergée de l\'iceberg', text: "Ce que tu vois n'est qu'une petite partie de la collection : environ 250 bateaux grandeur nature, plus d'une centaine de maquettes et plus de 10 000 objets sont conservés dans les réserves. En 2025, 98 bateaux ont été transférés vers un nouvel abri à Guengat pour être mieux conservés.", note: 3, theme: 'patrimoine' },
-        { title: "Un pont qui s'effondre", text: "Avant le pont, on traversait la ria en canot. Le 19 novembre 1883, le canot de la traversée entre Douarnenez et Tréboul chavire : dix-sept ouvrières des usines Grivart et Chancerelle et un jeune homme meurent. Il n'y a que trois rescapés. Trois semaines plus tard, le 9 décembre 1883, le pont en construction entre les deux rives s'effondre, et un ouvrier se noie.", note: 8, theme: 'drames-mer', une: true },
+        { title: "Un pont qui s'effondre", text: "Avant le pont, on traversait la ria en canot. Le 19 novembre 1883, le canot de la traversée entre Douarnenez et Tréboul chavire : dix-sept ouvrières des usines Grivart et Chancerelle et un jeune homme meurent. Trois semaines plus tard, le 9 décembre 1883, le pont en construction entre les deux rives s'effondre, et un ouvrier se noie.", note: 8, theme: 'drames-mer', une: true },
         { title: "L'anse de l'Enfer comblée", text: "La place de l'Enfer, où se trouve le musée, était à l'origine une anse. Selon Wikipédia, elle a été comblée en 1901. C'était le centre du commerce de la sardine pressée et mise en baril, puis des conserveries à partir de 1870. L'arrivée du train à Tréboul et la construction du pont métallique ont ensuite freiné le trafic des voiliers de commerce au Port-Rhu.", note: 6, theme: 'vie-autrefois' },
         { title: "Rouge comme le sang de l'abattoir ?", text: "Selon Wikipédia, le nom de Port-Rhu, « port rouge », viendrait de la couleur de l'eau, teintée par le sang de l'abattoir qui a fonctionné au bord de la ria jusqu'en 1974. D'autres pensent au liquide de tannage, couleur d'ocre, qui coulait depuis la place de l'Enfer, ou au souvenir du massacre d'une révolte. Aucune de ces explications n'est prouvée.", note: 7, theme: 'langue' },
         { title: "15 000 barils de rogue", text: "En 1898, les pêcheurs de Douarnenez achètent plus de 2 000 tonnes de rogue, des œufs de morue salés qui servent d'appât, aux producteurs de Bergen, en Norvège : 15 000 barils sont débarqués sur les quais du Port-Rhu. Le baril vaut 40 à 50 francs, mais dépasse 130 francs quand la sardine donne bien.", note: 8, theme: 'vie-autrefois' },
@@ -180,6 +180,20 @@ export default {
       caption: "« Entrée de la ria du Port-Rhu », gravure sur bois en couleur de Jules Chadel.",
       credit: "Jules Chadel, domaine public",
       page: "https://commons.wikimedia.org/wiki/File:Jules_Chadel_Entr%C3%A9e_de_la_ria_du_Port-Rhu.JPEG",
+    },
+    {
+      year: "v. 1875",
+      src: `${C}/thumb/3/38/Construction_du_viaduc_de_Douarnenez.JPEG/960px-Construction_du_viaduc_de_Douarnenez.JPEG`,
+      caption: "Le chantier du viaduc entre Douarnenez et Tréboul, au-dessus de la ria du Port-Rhu, photographié par Joseph Villard.",
+      credit: "Joseph Villard, domaine public (BnF)",
+      page: "https://commons.wikimedia.org/wiki/File:Construction_du_viaduc_de_Douarnenez.JPEG",
+    },
+    {
+      year: "1900-1910",
+      src: `${C}/thumb/9/97/Douarnenez.Perspective_du_Grand_Pont.jpg/960px-Douarnenez.Perspective_du_Grand_Pont.jpg`,
+      caption: "« Douarnenez, perspective du Grand Pont » : le viaduc au-dessus du Port-Rhu, carte postale.",
+      credit: "Auteur inconnu, domaine public",
+      page: "https://commons.wikimedia.org/wiki/File:Douarnenez.Perspective_du_Grand_Pont.jpg",
     },
   ],
   photos: [
@@ -242,12 +256,20 @@ export default {
     },
   ],
   // tags « En bref » de la section Y aller (toilettes : voir la source dans sources)
-  visit: { tags: [{ label: 'Toilettes adaptées', tone: 'free' }] },
+  // Accessibilité : Port-musée (page Accessibilité handicap), catalogue groupes 2023, acceslibre
+  access: {
+    level: 'partiel',
+    label: 'Musée à terre accessible',
+    text: "Entrée de plain-pied, ascenseur et accès à tous les espaces du musée à terre, toilettes aux normes. Fauteuils roulants et feuilles-loupes prêtés sur demande, chiens d'assistance admis, places de stationnement réservées à proximité. L'accès à bord des bateaux à flot n'est pas précisé : renseigne-toi au 02 98 92 65 20.",
+  },
+  visit: { tags: [{ label: 'Musée payant', tone: 'paid' }, { label: 'Toilettes adaptées', tone: 'free' }] },
   practical: [
     { icon: 'clock', title: 'Horaires', text: "Juillet-août : tous les jours, 10 h-18 h. Avril-juin et septembre-début novembre : 10 h-12 h 30 et 14 h-18 h, sauf le lundi. Mi-février-début avril : musée à quai seul, 13 h 30-17 h 30. Fermé de novembre à mi-février, sauf à Noël. Bateaux à flot parfois fermés pour travaux." },
     { icon: 'info', title: 'Tarifs', text: "Billet unique musée et bateaux. À titre indicatif (2026) : adulte 11,50 €, réduit et 6-18 ans 5,50 €, famille 26 € en saison, un peu moins en basse saison. Le billet est valable toute la journée. Vérifie les tarifs sur port-musee.org avant de venir." },
+    { icon: 'ticket', title: 'Basse saison et tarif réduit', text: "Quand les bateaux à flot sont fermés, le billet baisse : 10 € adulte, 5 € réduit et 6-18 ans, 23 € la famille (2 adultes et au moins un enfant). Le tarif réduit vaut pour les étudiants, les demandeurs d'emploi, les bénéficiaires des minima sociaux et les personnes handicapées." },
     { icon: 'pin', title: 'Adresse', text: "Place de l'Enfer, 29100 Douarnenez. Tél. 02 98 92 65 20." },
     { icon: 'car', title: 'Accès', text: "Plusieurs parkings se trouvent à proximité du musée, le long du Port-Rhu. Le musée à quai et les bateaux à flot sont à quelques pas l'un de l'autre." },
+    { icon: 'pin', title: 'Parkings conseillés', text: "Le Port-musée indique trois parkings proches : Saint-Michel, Jean-Barré et Cherche-Midi." },
     { icon: 'hike', title: 'Balade', text: "Avant ou après la visite, flâne le long des quais du Port-Rhu, entre chantiers navals, ponton patrimonial et cafés, jusqu'à la vue sur l'île Tristan." },
     { icon: 'users', title: 'En famille', text: "Pendant les vacances scolaires, le musée propose de nombreuses animations pour tous les publics." },
   ],
@@ -306,6 +328,8 @@ export default {
     { label: "Jules Trévédy, « Pêcheries et sécheries », Bulletin de la Société archéologique du Finistère, t. XVIII, 1891, p. 209 (droits du baron de Névet sur la rivière de Pouldavid)", url: 'https://societe-archeologique.du-finistere.org/bulletin/annee_1891.html' },
     { label: 'Port-musée de Douarnenez, page Accessibilité handicap (toilettes)', url: 'https://www.port-musee.org/preparer-sa-visite/accessibilite-handicap/' },
     { label: "Le pays de Douarnenez de la fin du Moyen Âge à nos jours, actes du colloque de Douarnenez (juin 1993), Mémoire de la Ville n° 25, Douarnenez, 1995" },
+    { label: 'Acceslibre : Port-musée (entrée de plain-pied, toilettes adaptées, places réservées, fiche du 3 octobre 2022)', url: 'https://acceslibre.beta.gouv.fr/app/29-douarnenez/a/musee/erp/port-musee/' },
+    { label: 'Wikimedia Commons : catégorie Viaduc de Douarnenez', url: 'https://commons.wikimedia.org/wiki/Category:Viaduc_de_Douarnenez' },
   ],
   pois: [],
 };

@@ -42,7 +42,7 @@ export default {
       title: "L'essentiel",
       paragraphs: [
         "Au lieu-dit Lesconil, à environ trois kilomètres à l'est du bourg de Poullan-sur-Mer et à 300 mètres au sud du village de Tréota, se cache une tombe collective du Néolithique. Rien à voir avec Lesconil en Pays bigouden : ce Lesconil-là est un hameau de la campagne de Douarnenez, et c'était déjà au XVIIIe siècle l'une des sept frairies, ou quartiers, de la paroisse de Poullan.",
-        "Le monument est une allée couverte d'un type rare : ses grandes dalles de granit ne sont pas dressées à la verticale, mais penchées l'une vers l'autre jusqu'à se toucher, formant un long toit en pointe. De chaque côté, une rangée de blocs plantés dans le sol servait de contreforts pour empêcher les pieds des dalles de glisser. À l'origine, un amas de pierres et de terre recouvrait le tout.",
+        "Le monument est une allée couverte d'un type rare : ses grandes dalles de granit ne sont pas dressées à la verticale, mais penchées l'une vers l'autre jusqu'à se toucher, formant un long toit en pointe. De chaque côté, une rangée de blocs plantés dans le sol servait de contreforts pour empêcher les pieds des dalles de glisser. À l'origine, un amas de pierres et de terre, le cairn, recouvrait le tout et donnait au monument l'allure d'une grotte artificielle. Le panneau installé sur place invite à repérer, autour de l'allée, les pierres obliques qui retenaient ce cairn.",
         "Décrite pour la première fois par l'abbé Jean-Marie Abgrall, qui la fouilla en 1881 avec Paul du Châtellier, elle a été classée monument historique par arrêté du 18 mars 1922, avec une bande de terrain de deux mètres autour. Elle appartient aujourd'hui à l'État.",
       ],
     },
@@ -53,7 +53,7 @@ export default {
       paragraphs: [
         "En 1881, l'abbé Abgrall mesure le monument : huit dalles de chaque côté, qui sortent de terre de 2 mètres à 2,60 mètres, larges de 1,15 mètre pour la plus étroite à 2,50 mètres pour la plus grande. Avec leur pied enfoncé dans le sol, chaque pierre mesure en moyenne 3,50 mètres. Entre les pieds des deux rangées, il y a 1,20 mètre, et l'ensemble s'étire sur 12 mètres. À 1,10 mètre de chaque rangée, il note dix gros blocs fichés en terre qui font office de contreforts.",
         "Paul du Châtellier publie en 1895 un plan plus détaillé : une allée de 12,50 mètres de long, d'une largeur moyenne de 2,15 mètres et de 2,40 mètres de hauteur sous le « toit », fermée au nord-est par une petite cellule au fond. Une ceinture de vingt-sept pierres l'entoure. Le Bulletin de la Société archéologique du Finistère donnait lui aussi 12,50 mètres dès 1884, avec une entrée de 1,40 mètre de haut sur 0,80 mètre de large.",
-        "Abgrall, qui avait pourtant fouillé bien des dolmens, lui trouvait « un caractère absolument étrange », différent des autres mégalithes du pays. Le dolmen arc-bouté de Parc-ar-C'horq, dans la même commune, appartient à la même famille.",
+        "Abgrall, qui avait pourtant fouillé bien des dolmens, lui trouvait « un caractère absolument étrange », différent des autres mégalithes du pays. Le dolmen arc-bouté de Parc-ar-C'horq, dans la même commune, appartient à la même famille. L'allée se dresse sur un point haut, bien visible de loin : selon le panneau du site, cette « maison des morts » a peut-être aussi été un repère pour la vie sociale et politique des habitants, une hypothèse que rien ne permet de confirmer.",
       ],
     },
     {
@@ -63,7 +63,7 @@ export default {
       paragraphs: [
         "À la mi-juillet 1881, l'abbé Abgrall tombe sur le monument, alors masqué par un bouquet d'arbres et encombré de broussailles. Il risque un petit sondage à une extrémité et trouve, presque en surface, un vase tourné rempli d'os brûlés, de fabrication romaine : bien plus récent que le monument, il prouve que la tombe a été réutilisée des millénaires après sa construction.",
         "Il appelle alors Paul du Châtellier, le grand préhistorien finistérien. La fouille dure trois jours, les 20, 22 et 23 août 1881. Sous la terre fine, le fond de la chambre est une couche d'argile jaune bien tassée d'environ 25 centimètres, avec d'épaisses couches de cendres. Les fouilleurs y recueillent deux vases entiers, des fragments de poterie, une hache polie en diorite, une petite hache en fibrolite et une pierre à concasser le blé.",
-        "Selon Aubrey Burl, les deux vases appartiennent au Campaniforme, une culture de la toute fin du Néolithique, au IIIe millénaire avant notre ère. La notice des monuments historiques, plus prudente, date l'allée du Néolithique.",
+        "Selon Aubrey Burl, les deux vases appartiennent au Campaniforme, une culture de la toute fin du Néolithique, au IIIe millénaire avant notre ère. La notice des monuments historiques, plus prudente, date l'allée du Néolithique ; le panneau du site la place au Néolithique final, entre 3 500 et 2 000 ans avant notre ère. Il signale aussi, parmi les objets retrouvés, des pièces de l'âge du Bronze, à côté de celles du Néolithique et de l'époque gallo-romaine : le monument a servi bien après sa construction.",
       ],
     },
     {
@@ -161,10 +161,13 @@ export default {
     },
   ],
   videos: [],
+  // tags « En bref » de la section Y aller (tone : free = vert, paid = jaune)
+  visit: { tags: [{ label: 'Entrée gratuite', tone: 'free' }] },
   practical: [
     { icon: 'car', title: 'Accès', text: "Au lieu-dit Lesconil, à environ 3 km à l'est du bourg de Poullan-sur-Mer, sur la route de Douarnenez. Attention : ne programme pas Lesconil en Pays bigouden !" },
-    { icon: 'hike', title: 'À pied', text: "Les circuits de randonnée de Poullan relient plusieurs mégalithes : l'allée de Lesconil, le menhir de Tréota tout proche, le dolmen et le menhir de Lésaff près de la chapelle de Kérinec." },
+    { icon: 'hike', title: 'À pied', text: "Les circuits de randonnée de Poullan relient plusieurs mégalithes : l'allée de Lesconil, le menhir de Tréota tout proche, le dolmen et le menhir de Lésaff près de la chapelle de Kérinec. L'allée est aussi l'étape 13 du circuit « Étapes du Sacré en Pays de Douarnenez » (Ehanoù sakr e Bro Douarnenez, « étapes sacrées en pays de Douarnenez »), signalée par un panneau sur place." },
     { icon: 'clock', title: 'Visite', text: 'Site en plein air, sans horaires ni billetterie. Vérifie l\'accès sur place : le monument est entouré de terrains agricoles.' },
+    { icon: 'users', title: 'Balade contée', text: "Pour les groupes, l'office de tourisme du Pays de Douarnenez propose une balade contée d'environ 1 heure sur les légendes du pays (korrigans, ville d'Ys, roi Marc'h) ; l'allée couverte de Lesconil est l'un des lieux possibles. 6 € par personne en 2023, sur réservation au 02 98 92 13 35." },
     { icon: 'warn', title: 'Respect du site', text: "Monument classé et fragile : ne grimpe pas sur les dalles, ne déplace aucune pierre et reste sur les chemins." },
   ],
   // Légendes & contes : récits transmis, à part des faits historiques (sources anciennes citées)
@@ -185,6 +188,7 @@ export default {
     },
   ],
   sources: [
+    { label: "Panneau d'information sur place, circuit « Étapes du Sacré en Pays de Douarnenez », étape 13 (relevé en décembre 2026)" },
     { label: "Office public de la langue bretonne : noms de lieux de Poullan-sur-Mer, étude normative (2005), notices Leskonil, Poullann, Ti ar C'horriked", url: 'https://www.fr.brezhoneg.bzh/include/viewFile.php?idtf=3441&path=b4%2F3441_901_Poullann-2005.pdf' },
     { label: "POP (Mérimée) : allée couverte de Lesconil dite Ty-arc'horriquet, PA00090312", url: 'https://pop.culture.gouv.fr/notice/merimee/PA00090312' },
     { label: 'POP (Mérimée) : menhir de Tréota, PA00090315', url: 'https://pop.culture.gouv.fr/notice/merimee/PA00090315' },
@@ -204,6 +208,7 @@ export default {
     { label: "Chevalier de Fréminville, Antiquités de la Bretagne. Finistère, seconde partie (Cornouaille), Brest, 1835, p. 69-70 (menhirs entre Douarnenez et Poullan)", url: 'https://archive.org/details/bub_gb_8k4bAAAAYAAJ' },
     { label: "A. Marteville et P. Varin, Dictionnaire historique et géographique de la province de Bretagne (d'après Ogée), Rennes, Molliex, 1843-1853, t. II, article Poullan (menhir entre Tréboul et Poullan)", url: 'https://archive.org/details/bub_gb_QKQPAAAAQAAJ' },
     { label: "Bulletin de la Société archéologique du Finistère, 1909, p. 286 (ardoises de l'allée de Lesconil, collection du Châtellier)", url: 'https://societe-archeologique.du-finistere.org/bulletin/annee_1909.html' },
+    { label: "Office de tourisme du Pays de Douarnenez : catalogue groupes 2023 (visites guidées, tarifs groupes, services du Port-musée)", url: 'https://www.port-musee.org/wp-content/uploads/2024/04/Catalogue-groupes-2023.pdf' },
   ],
   pois: [
     { name: 'Menhir de Tréota', coords: [-4.38535, 48.09785] },

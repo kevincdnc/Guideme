@@ -235,11 +235,25 @@ export default {
       source: { label: "Katharine S. Macquoid, Through Brittany, Londres, Chatto & Windus, 1877, ch. XVII, p. 253-256", url: 'https://archive.org/details/throughbrittany00macqgoog' },
     },
   ],
+  // Accessibilité : registre d'accessibilité de l'office de tourisme (2026) et office de tourisme (musée)
+  access: {
+    level: 'partiel',
+    label: 'Centre en pente',
+    text: "Deux places réservées rue Louis-Lomenech et quatre place Julia, devant le musée. Les rues montent fort vers l'office de tourisme (jusqu'à 16 % depuis la place Julia) : en fauteuil, il faut être accompagné. Le musée de Pont-Aven est accessible aux personnes à mobilité réduite et labellisé Tourisme & Handicap. Toilettes accessibles et gratuites au rez-de-chaussée du Pavillon, qui abrite l'office de tourisme.",
+  },
   // tags « En bref » de la section Y aller (toilettes : voir la source dans sources)
-  visit: { tags: [{ label: 'Toilettes adaptées', tone: 'free' }] },
+  visit: { tags: [{ label: 'Parkings gratuits', tone: 'free' }, { label: 'Musée payant', tone: 'paid' }, { label: 'Toilettes adaptées', tone: 'free' }] },
   practical: [
     { icon: 'book', title: 'Musée', text: 'Le musée des beaux-arts de Pont-Aven présente l\'École de Pont-Aven et l\'art jusqu\'à aujourd\'hui.' },
     { icon: 'hike', title: 'Promenade', text: 'Les moulins et les maisons anciennes se découvrent à pied, rue des Meunières et le long de l\'Aven.' },
+    { icon: 'car', title: 'Accès et parkings', text: "Parkings gratuits et sans limite de durée : Bel Air, Pontic Malo, la Belle Angèle et le stade Henri-Sinquin. Dans le centre, stationnement limité de 30 min à 2 h, avec disque. Le long du port, du 30 avril au 30 septembre, le stationnement est payant tous les jours de 10 h à 19 h (0,60 € la demi-heure, 4 h au plus)." },
+    { icon: 'bus', title: 'Transports en commun', text: "L'autocar BreizhGo 943 relie Pont-Aven à Concarneau et à Quimper. La ligne 10 du réseau TBK rejoint la gare de Quimperlé (19 km), desservie par le TGV et le TER." },
+    { icon: 'ticket', title: 'Musée : tarifs', text: "Place Julia, ouvert toute l'année. En 2026 : de 5 à 8 € selon qu'il y a ou non une exposition temporaire (réduit de 3 à 6 €), gratuit pour les moins de 18 ans et les demandeurs d'emploi. Horaires sur le site du musée ou au 02 98 06 14 43." },
+    { icon: 'users', title: 'Visites guidées', text: "En juillet et août, le mercredi à 10 h 45, une visite couplée part du musée : balade commentée sur le port, les moulins et les galettes, puis visite de la collection permanente. 11 €, 4 € de 7 à 17 ans, gratuit avant 7 ans ; réservation obligatoire sur le site du musée." },
+    { icon: 'hike', title: 'Bois d\'Amour', text: "Compte une heure de promenade le long de l'Aven, sous les grands hêtres du Bois d'Amour. La promenade Xavier-Grall, elle, suit la rivière par des passerelles, au milieu des magnolias, des cerisiers et des figuiers." },
+    { icon: 'boat', title: 'Sur l\'Aven', text: "D'avril à septembre, la Bell'Aven, un bateau électrique, descend l'Aven jusqu'à Port-Manec'h (balade commentée de 1 h 40, réservation au 07 65 70 48 42). D'avril à octobre, les vedettes Aven-Bélon proposent quatre circuits commentés dans les rias de l'Aven et du Bélon, au départ du quai Théodore-Botrel (06 27 25 36 78)." },
+    { icon: 'town', title: 'Marché', text: "Le mardi matin, toute l'année : quai Botrel en été, place Julia en hiver." },
+    { icon: 'clock', title: 'Meilleur moment', text: "L'été est animé et toutes les galeries sont ouvertes. Le printemps et l'automne sont plus calmes, avec une belle lumière sur la rivière ; l'hiver est paisible, mais certains lieux ferment hors saison." },
   ],
   sources: [
     { label: "Gildas Le Bozec (texte) et Michel Thersiquel (photos), Le pays de Pont-Aven, de Concarneau à Quimperlé, Rennes, Éditions Ouest-France, 2005 (p. 37, p. 68-69, p. 69)" },
@@ -262,6 +276,14 @@ export default {
     { label: "Léopold-François Sauvé, Proverbes et dictons de la Basse-Bretagne, Paris, Champion, 1878, p. 155-157, n° 965 (chanson des recteurs)", url: 'https://archive.org/details/proverbesetdict00sauvgoog' },
     { label: "Théodore Hersart de La Villemarqué, Barzaz Breiz, 6e édition, Paris, Didier, 1867, préface et appendice, p. 519-520 (complainte de la dame de Nizon)", url: 'https://archive.org/details/barzazbreizchan00villgoog' },
     { label: 'Office de tourisme de Concarneau à Pont-Aven : registre d\'accessibilité de Pont-Aven (2026) (toilettes)', url: 'https://www.deconcarneauapontaven.com/wp-content/uploads/2026/08/RPA-Pont-Aven.pdf' },
+    { label: "Office de tourisme De Concarneau à Pont-Aven : parkings et stationnement (Pont-Aven, mis à jour le 4 mai 2026)", url: 'https://www.deconcarneauapontaven.com/informations/stationnement/' },
+    { label: "Office de tourisme De Concarneau à Pont-Aven : accès et mobilité (BreizhGo 943, TBK ligne 10, gare de Quimperlé)", url: 'https://www.deconcarneauapontaven.com/informations/acces-transports/' },
+    { label: "Office de tourisme De Concarneau à Pont-Aven : musée de Pont-Aven (tarifs 2026, accessibilité, label Tourisme & Handicap)", url: 'https://www.deconcarneauapontaven.com/patrimoines/musee-de-pont-aven/' },
+    { label: "Office de tourisme De Concarneau à Pont-Aven : visite couplée ville-musée", url: 'https://www.deconcarneauapontaven.com/decouvrir/visites-guidees/visite-guidee-pont-aven/' },
+    { label: "Office de tourisme De Concarneau à Pont-Aven : visiter Pont-Aven (Bois d'Amour, promenade Xavier-Grall, bateaux, meilleur moment)", url: 'https://www.deconcarneauapontaven.com/explorer/vacances-de-concarneau-a-pont-aven/visiter-pont-aven/' },
+    { label: "Office de tourisme De Concarneau à Pont-Aven : Guide touristique 2026 (musée, Bell'Aven, vedettes Aven-Bélon, marchés)", url: 'https://www.deconcarneauapontaven.com/wp-content/uploads/2026/03/Guide-Touristique-2026-2.pdf' },
+    { label: "Tourisme Bretagne : musée de Pont-Aven (ouvert toute l'année 2026, tarifs)", url: 'https://www.tourismebretagne.com/offres/musee-de-pont-aven-pont-aven-fr-1973274/' },
+    { label: 'Wikipédia : Gare de Quimperlé (TGV et TER)', url: 'https://fr.wikipedia.org/wiki/Gare_de_Quimperl%C3%A9' },
   ],
   pois: [],
 };

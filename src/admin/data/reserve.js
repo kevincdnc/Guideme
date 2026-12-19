@@ -793,14 +793,14 @@ export default [
     "place": "douarnenez",
     "info": "dnz-i1014",
     "type": "note",
-    "title": "À vérifier : l'église du Sacré-Cœur, 1877 ou 1940 ?",
+    "title": "Vérifié : l'église du Sacré-Cœur, 1877 ou 1940 ?",
     "item": {
       "title": "À vérifier : l'église du Sacré-Cœur, 1877 ou 1940 ?",
       "text": "Le livre raconte que les industriels font bâtir une église plus grande que celle de Ploaré et que Douarnenez devient paroisse en 1875, avec un curé de rang supérieur (titre curial). Plus loin, il décrit l'église paroissiale du Sacré-Cœur comme « achevée en 1940 ». La fiche donne la consécration de l'église en 1877. Les deux dates peuvent correspondre à deux étapes (consécration, puis achèvement) : à vérifier avant de modifier la fiche."
     },
     "sources": [
       {
-        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Introduction : en visitant Douarnenez",
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Introduction : en visitant Douarnenez Recoupé (décembre 2026) : la fiche est juste. Construite de 1874 à 1877 sur les plans de Joseph Bigot, l'église est consacrée en 1877 sans sa flèche, achevée seulement en 1939 (Couffon et Le Bars, notice du diocèse ; livret « Patrimoine religieux » de la Ville, 2022). Le « 1940 » du livre est approximatif.",
         "url": "https://books.openedition.org/pur/11289"
       }
     ],
@@ -1153,8 +1153,8 @@ export default [
     "place": "douarnenez",
     "info": "dnz-i2054",
     "type": "note",
-    "title": "À vérifier : l'usine Pereire de 1877",
-    "text": "La fiche raconte qu'un incendie détruit, dans la nuit du 15 au 16 août 1877, l'usine de la compagnie Pereire, qui n'avait que deux mois. Le livre de Le Boulanger affirme au contraire que toutes les demandes des Pereire à Douarnenez en 1876-1877 sont refusées ou restent sans suite, et que Pereire n'ouvre une usine qu'en 1887, en rachetant celle de l'îlot Saint-Michel construite en 1879. Les deux versions ne concordent pas : aucune n'est corrigée ici.",
+    "title": "Vérifié : l'usine Pereire de 1877",
+    "text": "La fiche raconte qu'un incendie détruit, dans la nuit du 15 au 16 août 1877, l'usine de la compagnie Pereire, qui n'avait que deux mois. Le livre de Le Boulanger affirme au contraire que toutes les demandes des Pereire à Douarnenez en 1876-1877 sont refusées ou restent sans suite, et que Pereire n'ouvre une usine qu'en 1887, en rachetant celle de l'îlot Saint-Michel construite en 1879. Les deux versions ne concordent pas : aucune n'est corrigée ici. Recoupé (décembre 2026) : sans objet, l'anecdote n'est plus sur la fiche. Doublon de la note douarnenez-incendie-pereire-1877, qui reste ouverte.",
     "sources": [
       {
         "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les conserveries, naissance et développement",
@@ -1168,8 +1168,8 @@ export default [
     "place": "douarnenez",
     "info": "dnz-i2051",
     "type": "note",
-    "title": "À vérifier : combien de rescapés au canot de 1883 ?",
-    "text": "La fiche dit que le canot de Tréboul chavire le 19 novembre 1883 avec dix-sept ouvrières mortes, ainsi qu'un jeune homme, et « trois rescapés ». Le livre parle de vingt-et-une femmes et jeunes filles à bord du « treizhour », le bateau de passage, auxquelles s'était joint un jeune homme. Dix-sept femmes se noient, ainsi que lui. Le livre ne donne pas le nombre de survivants : selon ses chiffres, il y en aurait quatre, non trois. À vérifier avant de corriger la fiche.",
+    "title": "Vérifié : combien de rescapés au canot de 1883 ?",
+    "text": "La fiche dit que le canot de Tréboul chavire le 19 novembre 1883 avec dix-sept ouvrières mortes, ainsi qu'un jeune homme, et « trois rescapés ». Le livre parle de vingt-et-une femmes et jeunes filles à bord du « treizhour », le bateau de passage, auxquelles s'était joint un jeune homme. Dix-sept femmes se noient, ainsi que lui. Le livre ne donne pas le nombre de survivants : selon ses chiffres, il y en aurait quatre, non trois. À vérifier avant de corriger la fiche. Recoupé (décembre 2026) : le lundi 19 novembre 1883, le bateau de passage parti du Guet vers Tréboul chavire ; dix-sept ouvrières des usines Grivart et Chancerelle se noient, ainsi qu'un jeune homme (Le Boulanger 2000 ; saint-guenole.net). Le nombre de rescapés varie (3 ou 4) : ne plus le donner sur la fiche.",
     "sources": [
       {
         "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les conserveries, naissance et développement",
@@ -1381,8 +1381,8 @@ export default [
     "place": "douarnenez",
     "info": "dnz-i2047",
     "type": "note",
-    "title": "À vérifier : le partage de la pêche à parts égales",
-    "text": "La fiche dit que les cinq hommes d'équipage se partagent le revenu à parts égales. Le livre décrit un partage à Douarnenez plus complexe : la moitié des ventes revient au patron pour son bateau, ses filets, leur réparation et la rogue. Sur l'autre moitié, on retire la nourriture à bord et les boissons prises à terre, puis on divise en autant de parts que d'hommes (le patron compte pour un homme, le mousse pour les trois quarts), plus une part mise de côté pour les invalides de l'équipage. Le livre ne donne pas de date. À vérifier avant de corriger la fiche.",
+    "title": "Vérifié : le partage de la pêche à parts égales",
+    "text": "La fiche dit que les cinq hommes d'équipage se partagent le revenu à parts égales. Le livre décrit un partage à Douarnenez plus complexe : la moitié des ventes revient au patron pour son bateau, ses filets, leur réparation et la rogue. Sur l'autre moitié, on retire la nourriture à bord et les boissons prises à terre, puis on divise en autant de parts que d'hommes (le patron compte pour un homme, le mousse pour les trois quarts), plus une part mise de côté pour les invalides de l'équipage. Le livre ne donne pas de date. À vérifier avant de corriger la fiche. Recoupé (décembre 2026) : la fiche dit déjà « une moitié… l'autre à l'équipage ». Seule la part du mousse varie selon les auteurs (demi-part ou trois quarts de part). Le Boulanger (note 18) ajoute qu'une part de plus, gardée par le patron, sert à aider les invalides de l'équipage.",
     "sources": [
       {
         "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les conserveries, naissance et développement",
@@ -2467,8 +2467,8 @@ export default [
     "place": "douarnenez",
     "info": "dnz-i3074",
     "type": "note",
-    "title": "À vérifier : quand Sébastien Velly est-il élu maire ?",
-    "text": "La fiche date l'élection de Sébastien Velly de juillet 1921. Le livre de Jean-Michel Le Boulanger la place après les élections partielles qui suivent l'éviction du maire Le Goïc par le Conseil d'État (25 février 1921), sans donner de mois. À confirmer avant toute correction de la fiche.",
+    "title": "Vérifié : quand Sébastien Velly est-il élu maire ?",
+    "text": "La fiche date l'élection de Sébastien Velly de juillet 1921. Le livre de Jean-Michel Le Boulanger la place après les élections partielles qui suivent l'éviction du maire Le Goïc par le Conseil d'État (25 février 1921), sans donner de mois. À confirmer avant toute correction de la fiche. Recoupé (décembre 2026) : écrire « en 1921 ». Le Goïc est démis par le Conseil d'État le 25 février 1921 (Le Boulanger) ; Wikipédia, d'après le Maitron, donne un mandat de juin 1921 à juillet 1924. Aucune source pour « juillet 1921 ».",
     "sources": [
       {
         "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les turbulences sociales",
@@ -2500,8 +2500,8 @@ export default [
     "place": "douarnenez",
     "info": "dnz-i3079",
     "type": "note",
-    "title": "À vérifier : le premier jour de la grève de 1924",
-    "text": "La fiche place le débrayage chez Carnaud le vendredi 21 novembre 1924. Le livre de Jean-Michel Le Boulanger dit que les femmes de chez Carnaud débrayent le 20 novembre, que le mouvement se généralise le 24 et que toutes les usines sont en grève le 25. À confirmer.",
+    "title": "Vérifié : le premier jour de la grève de 1924",
+    "text": "La fiche place le débrayage chez Carnaud le vendredi 21 novembre 1924. Le livre de Jean-Michel Le Boulanger dit que les femmes de chez Carnaud débrayent le 20 novembre, que le mouvement se généralise le 24 et que toutes les usines sont en grève le 25. À confirmer. Recoupé (décembre 2026) : la fiche est juste. Le vendredi 21 novembre 1924, chez Carnaud ; généralisation le 24, grève générale le 25 (Théo Bernard, Cahiers d'histoire 154, 2022, d'après les rapports de gendarmerie ; dossier de presse du centenaire, Ville de Douarnenez, 2024).",
     "sources": [
       {
         "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les turbulences sociales",
@@ -2515,8 +2515,8 @@ export default [
     "place": "douarnenez",
     "info": "dnz-i3082",
     "type": "note",
-    "title": "À vérifier : combien de grévistes en 1924 ?",
-    "text": "La fiche parle de 2 100 grévistes, dont 1 600 femmes. Le livre de Jean-Michel Le Boulanger évoque « trois mille ouvriers et ouvrières en grève » et un cortège de trois mille personnes le 15 décembre. Les chiffres peuvent compter des groupes différents (grévistes, soutiens, familles) : à confirmer.",
+    "title": "Vérifié : combien de grévistes en 1924 ?",
+    "text": "La fiche parle de 2 100 grévistes, dont 1 600 femmes. Le livre de Jean-Michel Le Boulanger évoque « trois mille ouvriers et ouvrières en grève » et un cortège de trois mille personnes le 15 décembre. Les chiffres peuvent compter des groupes différents (grévistes, soutiens, familles) : à confirmer. Recoupé (décembre 2026) : écrire « plus de 2 000 grévistes, aux trois quarts des femmes ». Le préfet compte plus de 2 200 grévistes, dont 75 % d'ouvrières (Bernard 2022) ; la Ville écrit « plus de 2 000 personnes défilent, dont 3/4 sont des femmes ». Les 3 000 de Le Boulanger comptent les cortèges.",
     "sources": [
       {
         "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les turbulences sociales",
@@ -2710,8 +2710,8 @@ export default [
     "place": "douarnenez",
     "info": "dnz-i3099",
     "type": "note",
-    "title": "À vérifier : la date de l'accord de janvier 1925",
-    "text": "La fiche indique un accord signé le 6 janvier 1925 chez le juge de paix, avec reprise du travail le 8. Le livre de Jean-Michel Le Boulanger place la démission des plus durs du syndicat patronal le 7 janvier, puis l'acceptation du contrat par le nouveau bureau le lendemain, soit au 46e jour de grève. La fiche dit aussi l'accord fêté le 7 janvier. À confirmer.",
+    "title": "Vérifié : la date de l'accord de janvier 1925",
+    "text": "La fiche indique un accord signé le 6 janvier 1925 chez le juge de paix, avec reprise du travail le 8. Le livre de Jean-Michel Le Boulanger place la démission des plus durs du syndicat patronal le 7 janvier, puis l'acceptation du contrat par le nouveau bureau le lendemain, soit au 46e jour de grève. La fiche dit aussi l'accord fêté le 7 janvier. À confirmer. Recoupé (décembre 2026) : le 6 janvier 1925, après 46 jours de grève, l'accord est signé ; le 7 est chômé pour fêter la victoire et le travail reprend le 8 (Ville de Douarnenez 2024 ; Bernard 2022, d'après les Archives nationales). Retirer « chez le juge de paix » : sans source.",
     "sources": [
       {
         "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Les turbulences sociales",
@@ -2959,8 +2959,8 @@ export default [
     "place": "douarnenez",
     "info": "dnz-i3137",
     "type": "note",
-    "title": "À vérifier : les 18 usines et les 1 850 salariés, en 1933 ou en 1947 ?",
-    "text": "La fiche dit : « En 1933, 18 usines emploient encore jusqu'à 1 850 personnes ». Le livre de Jean-Michel Le Boulanger donne ces mêmes chiffres, 18 usines de conserves et 1 850 travailleurs, pour l'année 1947. À confirmer auprès d'une troisième source avant de corriger la fiche.",
+    "title": "Vérifié : les 18 usines et les 1 850 salariés, en 1933 ou en 1947 ?",
+    "text": "La fiche dit : « En 1933, 18 usines emploient encore jusqu'à 1 850 personnes ». Le livre de Jean-Michel Le Boulanger donne ces mêmes chiffres, 18 usines de conserves et 1 850 travailleurs, pour l'année 1947. À confirmer auprès d'une troisième source avant de corriger la fiche. Recoupé (décembre 2026) : 1947 et non 1933. « En 1947, 18 usines de conserves emploient encore 1 850 personnes » (Le Boulanger, chap. V).",
     "sources": [
       {
         "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, Le port de pêche",
@@ -3766,14 +3766,14 @@ export default [
     "place": "douarnenez",
     "info": "dnz-i4051",
     "type": "note",
-    "title": "À vérifier : la plus ancienne conserverie « tourne toujours » ?",
+    "title": "Vérifié : la plus ancienne conserverie « tourne toujours » ?",
     "item": {
       "title": "À vérifier : la plus ancienne conserverie « tourne toujours » ?",
       "text": "La fiche écrit que la première conserverie de 1853, à Tréboul, rachetée en 1855 par les Chancerelle, « tourne toujours ». Le livre de Jean-Michel Le Boulanger (2000) dit que l'usine Auguste Chancerelle de Tréboul, installée dans les murs de la plus ancienne friture de la ville, celle où le Nantais Clairian avait réalisé ses premières boîtes en 1853, a cessé sa production en 1979. La marque Chancerelle (Le Connétable) continue, avec l'usine Wenceslas Chancerelle puis son installation à Lannugat. À vérifier : quelle usine peut se dire « la plus ancienne encore en activité »."
     },
     "sources": [
       {
-        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, L'industrie de la conserve : le temps du reflux",
+        "label": "Jean-Michel Le Boulanger, Douarnenez de 1800 à nos jours, Presses universitaires de Rennes, 2000, L'industrie de la conserve : le temps du reflux Recoupé (décembre 2026) : l'usine de Tréboul (1853, rachetée en 1855 par les Chancerelle) ferme en 1979 (Le Boulanger, chap. VII). La maison Chancerelle (Connétable), installée depuis 2015 à Lannugat, se présente comme la plus ancienne conserverie de sardines au monde encore en activité.",
         "url": "https://books.openedition.org/pur/11299"
       }
     ],
@@ -22441,7 +22441,7 @@ export default [
     "place": "ile-tristan",
     "type": "note",
     "title": "À vérifier : le menhir de Tristan existe-t-il encore ?",
-    "text": "Un menhir est signalé sur l'île par Fréminville (1835 : une vingtaine de pieds, découvert à marée basse sur l'ancien isthme), Marteville (1843, d'après Fréminville), Sébillot (1905 : sur l'ancien isthme, découvert seulement aux grandes marées) et le guide Joanne (1908 : dans un enclos au bout du chemin du phare). On ne sait pas s'il s'agit du même monument, ni s'il existe encore. À noter aussi : la légende « Les murs de Keris » de la fiche parle, d'après Sébillot, d'un « dolmen » de l'ancien isthme, alors que l'info de cette passe lit « menhir » : à vérifier dans le texte de Sébillot. Question au Conservatoire du littoral ou à la Ville. — Reste à vérifier sur place, 19 décembre 2026 : La notice de l'Inventaire de l'ensemble fortifié et les pages sur l'île (Conservatoire du littoral, visites guidées de l'office de tourisme) ne parlent d'aucun menhir. Je n'ai pas pu relire le texte de Sébillot sur archive.org (accès bloqué ici) pour trancher entre dolmen et menhir. D'après l'extrait déjà relevé (sebillot-1904-i0008), Sébillot parle d'un menhir sur l'ancien isthme. Sources : Inventaire du patrimoine, notice IA29002316 « Ensemble fortifié de l'île Tristan » (POP) (https://pop.culture.gouv.fr/notice/merimee/IA29002316) ; Paul Sébillot, Le Folk-lore de France, t. II, 1905, p. 42-49 (https://archive.org/details/lefolkloredefran02sbuoft). À demander : Demander au service patrimoine de la Ville de Douarnenez, qui gère l'île pour le Conservatoire du littoral, ou au guide des visites de l'office de tourisme : « Le menhir signalé par Fréminville (1835) sur l'ancien isthme et par le guide Joanne (1908) au bout du chemin du phare existe-t-il encore ? Où ? » En attendant, vérifier dans Sébillot (t. II, p. 42-49) le mot « dolmen » de la légende Keris : à corriger en « menhir » si l'extrait est juste.",
+    "text": "Un menhir est signalé sur l'île par Fréminville (1835 : une vingtaine de pieds, découvert à marée basse sur l'ancien isthme), Marteville (1843, d'après Fréminville), Sébillot (1905 : sur l'ancien isthme, découvert seulement aux grandes marées) et le guide Joanne (1908 : dans un enclos au bout du chemin du phare). On ne sait pas s'il s'agit du même monument, ni s'il existe encore. À noter aussi : la légende « Les murs de Keris » de la fiche parle, d'après Sébillot, d'un « dolmen » de l'ancien isthme, alors que l'info de cette passe lit « menhir » : à vérifier dans le texte de Sébillot. Question au Conservatoire du littoral ou à la Ville. — Reste à vérifier sur place, 19 décembre 2026 : La notice de l'Inventaire de l'ensemble fortifié et les pages sur l'île (Conservatoire du littoral, visites guidées de l'office de tourisme) ne parlent d'aucun menhir. Je n'ai pas pu relire le texte de Sébillot sur archive.org (accès bloqué ici) pour trancher entre dolmen et menhir. D'après l'extrait déjà relevé (sebillot-1904-i0008), Sébillot parle d'un menhir sur l'ancien isthme. Sources : Inventaire du patrimoine, notice IA29002316 « Ensemble fortifié de l'île Tristan » (POP) (https://pop.culture.gouv.fr/notice/merimee/IA29002316) ; Paul Sébillot, Le Folk-lore de France, t. II, 1905, p. 42-49 (https://archive.org/details/lefolkloredefran02sbuoft). À demander : Demander au service patrimoine de la Ville de Douarnenez, qui gère l'île pour le Conservatoire du littoral, ou au guide des visites de l'office de tourisme : « Le menhir signalé par Fréminville (1835) sur l'ancien isthme et par le guide Joanne (1908) au bout du chemin du phare existe-t-il encore ? Où ? » En attendant, vérifier dans Sébillot (t. II, p. 42-49) le mot « dolmen » de la légende Keris : à corriger en « menhir » si l'extrait est juste. Recoupé (décembre 2026) : Sébillot écrit bien « un dolmen qui ne découvre qu'aux grandes marées », sur l'ancien isthme ; la légende de la fiche est juste et l'extrait sebillot-1904-i0008 (« menhir ») est faux. Existence actuelle : rien dans l'Inventaire (IA29002316) ni en ligne. À demander au service patrimoine de la Ville (gestionnaire pour le Conservatoire du littoral).",
     "info": "frem-1835-i0099",
     "sources": [
       {
@@ -22464,7 +22464,7 @@ export default [
     "place": "plomarch",
     "type": "note",
     "title": "À vérifier : la pierre sculptée du roi Marc'h est-elle conservée ?",
-    "text": "En 1891, la Société archéologique du Finistère rapporte que la pierre portant la tête du roi Marc'h aux longues oreilles, retrouvée par le baron Halna du Fretay dans une ferme voisine, a été donnée « au musée » par M. de Penanros. Est-elle conservée au Musée départemental breton de Quimper ? Question à poser au musée. Si oui, la légende de la fiche peut le dire et l'anecdote gagner le critère « sur place ». — Reste à vérifier sur place, 19 décembre 2026 : La pierre ne figure dans aucune notice en ligne accessible ici (Joconde, articles sur la sculpture gallo-romaine du Musée départemental breton). La base Joconde n'a pas pu être interrogée (accès bloqué). La légende de la fiche dit déjà, à juste titre, qu'on ne sait pas si la pierre est conservée. Sources : Bulletin de la SAF, 1891 et 1892, procès-verbaux (https://societe-archeologique.du-finistere.org/bulletin/annee_1892.html). À demander : Écrire au Musée départemental breton (Quimper, service des collections) : « Conservez-vous la pierre sculptée d'une tête aux oreilles de cheval (0,45 × 0,32 × 0,27 m), donnée vers 1891-1892 par M. Guillou de Penanros, trouvée à la ferme de Kerangal près de Plomarc'h (provenance donnée ensuite : Coz-Maner, en Plonévez-Porzay) ? Numéro d'inventaire, exposée ou en réserve ? »",
+    "text": "En 1891, la Société archéologique du Finistère rapporte que la pierre portant la tête du roi Marc'h aux longues oreilles, retrouvée par le baron Halna du Fretay dans une ferme voisine, a été donnée « au musée » par M. de Penanros. Est-elle conservée au Musée départemental breton de Quimper ? Question à poser au musée. Si oui, la légende de la fiche peut le dire et l'anecdote gagner le critère « sur place ». — Reste à vérifier sur place, 19 décembre 2026 : La pierre ne figure dans aucune notice en ligne accessible ici (Joconde, articles sur la sculpture gallo-romaine du Musée départemental breton). La base Joconde n'a pas pu être interrogée (accès bloqué). La légende de la fiche dit déjà, à juste titre, qu'on ne sait pas si la pierre est conservée. Sources : Bulletin de la SAF, 1891 et 1892, procès-verbaux (https://societe-archeologique.du-finistere.org/bulletin/annee_1892.html). À demander : Écrire au Musée départemental breton (Quimper, service des collections) : « Conservez-vous la pierre sculptée d'une tête aux oreilles de cheval (0,45 × 0,32 × 0,27 m), donnée vers 1891-1892 par M. Guillou de Penanros, trouvée à la ferme de Kerangal près de Plomarc'h (provenance donnée ensuite : Coz-Maner, en Plonévez-Porzay) ? Numéro d'inventaire, exposée ou en réserve ? » Recoupé (décembre 2026), toujours indéterminé. Piste : P. Marquand, « Neptune Hippius et le roi Marc'h aux oreilles de cheval… », Ollodagos, 2010 (HAL halshs-00607513, non lu), parle d'une pièce du musée de Quimper. À demander au service des collections du Musée départemental breton.",
     "info": "saf-1891-i0001",
     "sources": [
       {
@@ -22814,7 +22814,7 @@ export default [
     "place": "douarnenez",
     "type": "note",
     "title": "À vérifier : le Christ de Laennec est-il encore à Ploaré ?",
-    "text": "En 1903, la Société archéologique du Finistère signale dans la chapelle des morts de Ploaré un Christ copié de Canova, offert par le cardinal Fesch à Laennec, qui l'a légué à la paroisse (anecdote ajoutée, au passé). Est-il toujours dans l'église Saint-Pierre de Ploaré ? Question pour la paroisse ou l'Inventaire. — Reste à vérifier sur place, 19 décembre 2026 : Aucune source en ligne ne cite ce Christ. Couffon et Le Bars (1988) ne listent à Saint-Herlé qu'un « Christ en croix (nef) » et un « autre Christ en croix (XXe siècle) », sans parler de Laennec. Attention : l'église de Ploaré est dédiée à saint Herlé, pas à saint Pierre (erreur dans la note). L'anecdote au passé reste juste. Sources : R. Couffon et A. Le Bars, Diocèse de Quimper et de Léon, nouveau répertoire des églises et chapelles (1988), notice Douarnenez, site du diocèse de Quimper (https://www.diocese-quimper.fr/wp-content/uploads/2021/01/DOUARNEN.pdf) ; Ville de Douarnenez, livret « Patrimoine religieux » (2022) (https://www.douarnenez.bzh/wp-content/uploads/2022/06/Livret-patrimoine-religieux-version-web.pdf). À demander : Demander aux Amis de Saint-Herlé (amisdesaintherle@gmail.com, 06 09 83 09 83, contact donné par la Ville) : « Le Christ inspiré de Canova, offert par le cardinal Fesch à Laennec et légué à la paroisse (signalé en 1903 dans la chapelle des morts), est-il toujours à Saint-Herlé ? Où ? »",
+    "text": "En 1903, la Société archéologique du Finistère signale dans la chapelle des morts de Ploaré un Christ copié de Canova, offert par le cardinal Fesch à Laennec, qui l'a légué à la paroisse (anecdote ajoutée, au passé). Est-il toujours dans l'église Saint-Pierre de Ploaré ? Question pour la paroisse ou l'Inventaire. — Reste à vérifier sur place, 19 décembre 2026 : Aucune source en ligne ne cite ce Christ. Couffon et Le Bars (1988) ne listent à Saint-Herlé qu'un « Christ en croix (nef) » et un « autre Christ en croix (XXe siècle) », sans parler de Laennec. Attention : l'église de Ploaré est dédiée à saint Herlé, pas à saint Pierre (erreur dans la note). L'anecdote au passé reste juste. Sources : R. Couffon et A. Le Bars, Diocèse de Quimper et de Léon, nouveau répertoire des églises et chapelles (1988), notice Douarnenez, site du diocèse de Quimper (https://www.diocese-quimper.fr/wp-content/uploads/2021/01/DOUARNEN.pdf) ; Ville de Douarnenez, livret « Patrimoine religieux » (2022) (https://www.douarnenez.bzh/wp-content/uploads/2022/06/Livret-patrimoine-religieux-version-web.pdf). À demander : Demander aux Amis de Saint-Herlé (amisdesaintherle@gmail.com, 06 09 83 09 83, contact donné par la Ville) : « Le Christ inspiré de Canova, offert par le cardinal Fesch à Laennec et légué à la paroisse (signalé en 1903 dans la chapelle des morts), est-il toujours à Saint-Herlé ? Où ? » Recoupé (décembre 2026), toujours indéterminé : ni le diocèse ni le livret de la Ville ne le citent. L'église de Ploaré est dédiée à saint Herlé. À demander aux Amis de Saint-Herlé.",
     "info": "saf-1892-1934-i0012",
     "sources": [
       {
@@ -23019,7 +23019,7 @@ export default [
     "place": "diable-du-juch",
     "type": "note",
     "title": "À vérifier : la pierre sculptée au pied du mur du cimetière est-elle toujours là ?",
-    "text": "En 1929, Louis Le Guennec signale au pied du mur du cimetière du Juch une pierre sculptée ancienne, qui viendrait du portail du château ou du tombeau des seigneurs, brisé à la Révolution (phrase ajoutée au récit, au passé). Est-elle toujours visible ? Question pour la mairie. — Reste à vérifier sur place, 19 décembre 2026 : Je n'ai trouvé aucune mention récente de cette pierre en ligne. Le livret de la Ville de Douarnenez ne la cite pas, et Le Juch n'a pas de notice d'Inventaire accessible sur ce point. Sources : Bulletin de la SAF, 1929, p. XXIII (https://societe-archeologique.du-finistere.org/bulletin/annee_1929.html). À demander : Demander à la mairie du Juch : « La pierre sculptée ancienne signalée en 1929 par Louis Le Guennec au pied du mur du cimetière (venue du portail du château ou du tombeau des seigneurs) est-elle toujours visible ? Où exactement ? Une photo ? »",
+    "text": "En 1929, Louis Le Guennec signale au pied du mur du cimetière du Juch une pierre sculptée ancienne, qui viendrait du portail du château ou du tombeau des seigneurs, brisé à la Révolution (phrase ajoutée au récit, au passé). Est-elle toujours visible ? Question pour la mairie. — Reste à vérifier sur place, 19 décembre 2026 : Je n'ai trouvé aucune mention récente de cette pierre en ligne. Le livret de la Ville de Douarnenez ne la cite pas, et Le Juch n'a pas de notice d'Inventaire accessible sur ce point. Sources : Bulletin de la SAF, 1929, p. XXIII (https://societe-archeologique.du-finistere.org/bulletin/annee_1929.html). À demander : Demander à la mairie du Juch : « La pierre sculptée ancienne signalée en 1929 par Louis Le Guennec au pied du mur du cimetière (venue du portail du château ou du tombeau des seigneurs) est-elle toujours visible ? Où exactement ? Une photo ? » Recoupé (décembre 2026), toujours indéterminé. À demander à la mairie du Juch ou à l'association Le Juch Histoire et Patrimoine.",
     "info": "saf-1892-1934-i0011",
     "sources": [
       {
@@ -23087,7 +23087,7 @@ export default [
     "place": "allee-couverte-lesconil",
     "type": "note",
     "title": "À vérifier : où est l'ardoise gravée de Lesconil ?",
-    "text": "En 1909, le Bulletin de la SAF (p. 286) signale une pointe de flèche en ardoise et un éclat d'ardoise gravé (« illusion d'une écriture ») issus des fouilles de Paul du Châtellier à Lesconil, entrés au musée de Kernuz (anecdote ajoutée). Où sont-ils aujourd'hui (collections du Châtellier, musée d'Archéologie nationale) ? Ces objets ne figurent pas dans la liste de la fouille de 1881 donnée par la fiche : fouille plus tardive ou oubli ? Ne jamais parler d'écriture. — Reste à vérifier sur place, 19 décembre 2026 : Je n'ai pas trouvé d'inventaire en ligne pour ces objets. La collection du Châtellier (musée de Kernuz) est entrée au musée d'Archéologie nationale de Saint-Germain-en-Laye en 1924, comme le montre le cas de la dalle de Saint-Bélec, retrouvée dans ses réserves. Les objets de Lesconil y sont sans doute aussi. Attention : des sites de vulgarisation (ancient-history-sites, megalithic.co.uk, non décisifs) datent la fouille avec du Châtellier d'août 1891 et citent une « pointe de flèche en schiste ». La fiche dit août 1881. À vérifier dans Abgrall (BSAF) avant de toucher à la date. Sources : Bulletin de la SAF, 1909, p. 286 (https://societe-archeologique.du-finistere.org/bulletin/annee_1909.html) ; Notice HAL, dalle de Saint-Bélec (collection du Châtellier retrouvée au MAN) (https://hal.archives-ouvertes.fr/hal-03507764). À demander : Écrire au musée d'Archéologie nationale (Saint-Germain-en-Laye, service des collections, fonds du Châtellier) : « Conservez-vous la pointe de flèche et l'éclat d'ardoise gravé de l'allée couverte de Lesconil (Poullan-sur-Mer), venus de la collection du Châtellier (Kernuz) ? Numéros d'inventaire ? Date de la fouille : 1881 ou 1891 ? »",
+    "text": "En 1909, le Bulletin de la SAF (p. 286) signale une pointe de flèche en ardoise et un éclat d'ardoise gravé (« illusion d'une écriture ») issus des fouilles de Paul du Châtellier à Lesconil, entrés au musée de Kernuz (anecdote ajoutée). Où sont-ils aujourd'hui (collections du Châtellier, musée d'Archéologie nationale) ? Ces objets ne figurent pas dans la liste de la fouille de 1881 donnée par la fiche : fouille plus tardive ou oubli ? Ne jamais parler d'écriture. — Reste à vérifier sur place, 19 décembre 2026 : Je n'ai pas trouvé d'inventaire en ligne pour ces objets. La collection du Châtellier (musée de Kernuz) est entrée au musée d'Archéologie nationale de Saint-Germain-en-Laye en 1924, comme le montre le cas de la dalle de Saint-Bélec, retrouvée dans ses réserves. Les objets de Lesconil y sont sans doute aussi. Attention : des sites de vulgarisation (ancient-history-sites, megalithic.co.uk, non décisifs) datent la fouille avec du Châtellier d'août 1891 et citent une « pointe de flèche en schiste ». La fiche dit août 1881. À vérifier dans Abgrall (BSAF) avant de toucher à la date. Sources : Bulletin de la SAF, 1909, p. 286 (https://societe-archeologique.du-finistere.org/bulletin/annee_1909.html) ; Notice HAL, dalle de Saint-Bélec (collection du Châtellier retrouvée au MAN) (https://hal.archives-ouvertes.fr/hal-03507764). À demander : Écrire au musée d'Archéologie nationale (Saint-Germain-en-Laye, service des collections, fonds du Châtellier) : « Conservez-vous la pointe de flèche et l'éclat d'ardoise gravé de l'allée couverte de Lesconil (Poullan-sur-Mer), venus de la collection du Châtellier (Kernuz) ? Numéros d'inventaire ? Date de la fouille : 1881 ou 1891 ? » Recoupé (décembre 2026) : texte de 1909 confirmé (M.-A. Martin, BSAF 1909, p. 278-300). La fouille date bien d'août 1881 (Abgrall, BSAF 1923) ; le « 1891 » de Wikipédia est faux. Lieu de conservation actuel : à demander au musée d'Archéologie nationale (fonds du Châtellier).",
     "info": "saf-1892-1934-i0013",
     "sources": [
       {
@@ -24200,7 +24200,7 @@ export default [
       "place": "douarnenez",
       "type": "note",
       "title": "À vérifier : L'usine Pereire a-t-elle brûlé en août 1877 ?",
-      "text": "Anecdote retirée de la fiche (notée 4) : « Dans la nuit du 15 au 16 août 1877, un violent incendie détruit sur le port l'usine de la compagnie Pereire. Elle n'avait que deux mois. » La seule source de l'anecdote est la chronologie d'un site amateur de Penmarc'h (saint-guenole.net, année 1877) : « durant la nuit du mercredi au jeudi un violent incendie au port de Douarnenez détruit l'usine de la compagnie Pereire », usine d'« à peine deux mois ». Elle ne cite aucun journal. Le Boulanger (2000), qui travaille sur les archives préfectorales, détaille toutes les demandes de Pereire : refus du préfet le 27 février 1877 (immeuble Boyer, grand port), 2e demande abandonnée (8 mars), 3e refusée (juillet), et une usine au Guet autorisée le 12 mai 1877 mais « jamais bâtie » ; Pereire n'entre à Douarnenez qu'en 1887, en achetant l'usine de l'îlot Saint-Michel. Seule piste : un début de chantier au Guet (autorisé trois mois avant l'incendie). Aucune presse de 1877 trouvée en ligne. À ne pas publier tel quel : mettre en réserve comme « À vérifier » (presse finistérienne d'août 1877). Pour trancher : la presse locale d'août 1877 (Le Finistère, L'Impartial du Finistère) aux Archives départementales.",
+      "text": "Anecdote retirée de la fiche (notée 4) : « Dans la nuit du 15 au 16 août 1877, un violent incendie détruit sur le port l'usine de la compagnie Pereire. Elle n'avait que deux mois. » La seule source de l'anecdote est la chronologie d'un site amateur de Penmarc'h (saint-guenole.net, année 1877) : « durant la nuit du mercredi au jeudi un violent incendie au port de Douarnenez détruit l'usine de la compagnie Pereire », usine d'« à peine deux mois ». Elle ne cite aucun journal. Le Boulanger (2000), qui travaille sur les archives préfectorales, détaille toutes les demandes de Pereire : refus du préfet le 27 février 1877 (immeuble Boyer, grand port), 2e demande abandonnée (8 mars), 3e refusée (juillet), et une usine au Guet autorisée le 12 mai 1877 mais « jamais bâtie » ; Pereire n'entre à Douarnenez qu'en 1887, en achetant l'usine de l'îlot Saint-Michel. Seule piste : un début de chantier au Guet (autorisé trois mois avant l'incendie). Aucune presse de 1877 trouvée en ligne. À ne pas publier tel quel : mettre en réserve comme « À vérifier » (presse finistérienne d'août 1877). Pour trancher : la presse locale d'août 1877 (Le Finistère, L'Impartial du Finistère) aux Archives départementales. Recoupé (décembre 2026), toujours indéterminé. Piste : le 4 avril 1877, Pereire demande à s'installer dans les bâtiments existants de l'ancienne friture Pénanros, au Guet ; l'autorisation est signée le 12 mai, puis « aucune suite n'est donnée et Pereire quitte alors Douarnenez » (Le Boulanger 2000). Un incendie le 15 août (un mercredi, comme le dit le site) resterait compatible, mais aucun texte ne le prouve. À chercher dans la presse d'août 1877 (Le Finistère, L'Impartial du Finistère) aux Archives départementales.",
       "info": "mdv-1995-i0296",
       "origin": "Livre « Le pays de Douarnenez de la fin du Moyen Âge à nos jours » (Mémoire de la Ville n° 25, 1995), décembre 2026",
       "sources": [
@@ -24307,8 +24307,8 @@ export default [
     "id": "plomarch-nombre-cuves",
     "place": "plomarch",
     "type": "note",
-    "title": "À vérifier : Combien de cuves aux Plomarc'h : 15 ou 22 ?",
-    "text": "La fiche dit quinze cuves dans le grand bâtiment (12 à 15 selon Sanquer et Galliou, 1972 ; 27 en additionnant les bâtiments selon la Ville). Galliou (2005) compte vingt-deux cuves en deux groupes (16 + 6), séparés par le mur aux trois niches, d'après le plan de Sanquer : le plus grand nombre connu en Armorique. Peut-être un comptage de tout l'établissement 2 et non des seules cuves restaurées. Rien n'a été corrigé.",
+    "title": "Vérifié : Combien de cuves aux Plomarc'h : 15 ou 22 ?",
+    "text": "La fiche dit quinze cuves dans le grand bâtiment (12 à 15 selon Sanquer et Galliou, 1972 ; 27 en additionnant les bâtiments selon la Ville). Galliou (2005) compte vingt-deux cuves en deux groupes (16 + 6), séparés par le mur aux trois niches, d'après le plan de Sanquer : le plus grand nombre connu en Armorique. Peut-être un comptage de tout l'établissement 2 et non des seules cuves restaurées. Rien n'a été corrigé. Recoupé (décembre 2026) : la fiche est juste pour le grand bâtiment, quinze cuves (dix enduites et cinq non enduites, A. Wilson 2007). Les 22 cuves de Galliou (2005) comptent sans doute tout l'établissement n° 2.",
     "info": "gal-2005-i0051",
     "origin": "Livre « L'Armorique romaine » (Patrick Galliou, Armeline, 2005), chapitre VII, décembre 2026",
     "sources": [
@@ -24321,8 +24321,8 @@ export default [
     "id": "plomarch-volume-cuves",
     "place": "plomarch",
     "type": "note",
-    "title": "À vérifier : Volume des cuves : 466 ou 750 m³ ?",
-    "text": "La fiche donne 466 m³ pour les dix cuves enduites de Plomarc'h 2 (Andrew Wilson, 2007). Galliou (2005) estime l'unité n° 2 à 750 m³, sans doute en comptant toutes les cuves. Rien n'a été corrigé.",
+    "title": "Vérifié : Volume des cuves : 466 ou 750 m³ ?",
+    "text": "La fiche donne 466 m³ pour les dix cuves enduites de Plomarc'h 2 (Andrew Wilson, 2007). Galliou (2005) estime l'unité n° 2 à 750 m³, sans doute en comptant toutes les cuves. Rien n'a été corrigé. Recoupé (décembre 2026) : pas de contradiction. Plus de 466 m³ pour les dix cuves enduites (Wilson 2007) ; Galliou estime l'unité n° 2 à environ 750 m³ en comptant toutes ses cuves.",
     "info": "gal-2005-i0067",
     "origin": "Livre « L'Armorique romaine » (Patrick Galliou, Armeline, 2005), chapitre VII, décembre 2026",
     "sources": [
@@ -24575,7 +24575,7 @@ export default [
     "place": "douarnenez",
     "type": "note",
     "title": "À vérifier : la dalle de Marguerite Le Nobletz est-elle encore visible à Ploaré ?",
-    "text": "Anecdote en réserve « Des bébés sur la tombe de Marguerite Le Nobletz » (Abgrall 1885, cité par Infobretagne). Article original du BSAF non lu (pagination 442-446 ou 442-448 selon les sources). La dalle est-elle toujours visible dans le bas-côté nord de l'église Saint-Herlé ? Question pour la paroisse.",
+    "text": "Anecdote en réserve « Des bébés sur la tombe de Marguerite Le Nobletz » (Abgrall 1885, cité par Infobretagne). Article original du BSAF non lu (pagination 442-446 ou 442-448 selon les sources). La dalle est-elle toujours visible dans le bas-côté nord de l'église Saint-Herlé ? Question pour la paroisse. Recoupé (décembre 2026) : texte lu (BSAF 1885, Abgrall p. 442-446, puis note du recteur Billant). Vers le milieu du bas-côté nord, une ancienne dalle de granit (1,95 × 0,68 m), sculptée d'une lance et d'une épée, passe selon la tradition pour la tombe de Marguerite Le Nobletz ; on y déposait les enfants lents à marcher. Abgrall date les sculptures d'une époque bien plus ancienne. Visibilité actuelle : à demander aux Amis de Saint-Herlé (le pavé a été refait en 1885).",
     "origin": "Recherche web légendes et croyances Penn Sardin, décembre 2026",
     "sources": [
       {
@@ -24611,8 +24611,8 @@ export default [
     "id": "douarnenez-ploare-foudre-1751",
     "place": "douarnenez",
     "type": "note",
-    "title": "À vérifier : la foudre de 1751 à Ploaré est-elle tombée pendant une messe ?",
-    "text": "Le diocèse et le registre parlent d'une nuit (15-16 mars 1751) ; Infobretagne, citant Cambry, d'une messe du dimanche avec deux morts. Passage de Cambry (Voyage dans le Finistère, 1799) à retrouver, absent de cambry-1799.json. Rien n'a été tranché.",
+    "title": "Vérifié : la foudre de 1751 à Ploaré est-elle tombée pendant une messe ?",
+    "text": "Le diocèse et le registre parlent d'une nuit (15-16 mars 1751) ; Infobretagne, citant Cambry, d'une messe du dimanche avec deux morts. Passage de Cambry (Voyage dans le Finistère, 1799) à retrouver, absent de cambry-1799.json. Rien n'a été tranché. Recoupé (décembre 2026) : deux faits distincts. Dans la nuit du 15 au 16 mars 1751 (un mardi), la foudre abat les deux clochetons ouest, refaits plus petits par Paul Le Favennec (Couffon et Le Bars ; registre cité par Infobretagne). Le récit de Cambry (un dimanche, pendant la messe, deux morts) n'a pas d'année : à garder à part, attribué.",
     "origin": "Recherche web légendes et croyances Penn Sardin, décembre 2026",
     "sources": [
       {
@@ -24786,7 +24786,7 @@ export default [
     "place": "allee-couverte-lesconil",
     "type": "note",
     "title": "À vérifier : deux monuments mégalithiques à Lesconil ?",
-    "text": "Halna du Fretay (BSAF 1891, p. 310-340) parle des « deux immenses monuments mégalithiques de Lesconil, en Poullan ». La fiche n'en décrit qu'un. Un second monument (détruit ? confondu avec un voisin ?) : à vérifier (mairie de Poullan, Inventaire).",
+    "text": "Halna du Fretay (BSAF 1891, p. 310-340) parle des « deux immenses monuments mégalithiques de Lesconil, en Poullan ». La fiche n'en décrit qu'un. Un second monument (détruit ? confondu avec un voisin ?) : à vérifier (mairie de Poullan, Inventaire). Recoupé (décembre 2026), toujours indéterminé. Piste : un « dolmen de Lesconil » ruiné (une table et quelques supports effondrés) est signalé à environ 236 m au sud de l'allée par des sites amateurs (megalithic.co.uk, T4T35), non décisifs.",
     "origin": "Recherche web légendes et croyances Penn Sardin, décembre 2026",
     "sources": [
       {

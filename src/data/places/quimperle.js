@@ -325,6 +325,8 @@ export default {
     { icon: 'pin', title: 'Sainte-Croix', text: "L'abbatiale est une église paroissiale : visite-la en dehors des offices et en silence." },
     { icon: 'info', title: 'Visites guidées', text: "Le service Pays d'art et d'histoire du Pays de Quimperlé propose des visites et des ateliers ; renseigne-toi sur son programme." },
     { icon: 'warn', title: 'Crues', text: "Les quais de la ville basse peuvent être inondés lors des fortes crues d'hiver : respecte les consignes et les barrières." },
+    { icon: 'bus', title: 'Train et bus', text: "La gare de Quimperlé, près du centre, est desservie par le TGV inOui (Paris-Montparnasse, Rennes, Quimper) et par les TER vers Quimper, Lorient, Rennes et Nantes. Les bus du réseau TBK (Tro Bro Kemperle) y passent, dont la ligne 10 vers Pont-Aven." },
+    { icon: 'info', title: 'Office de tourisme', text: "Quimperlé Les Rias (l'ancien office Quimperlé Terre Océane), 3 place Claude-Hervo, tél. 02 98 39 67 28. Labellisé Tourisme & Handicap pour les quatre handicaps, avec une rampe amovible à l'entrée et des places réservées à proximité. Arrêt de bus TBK rue du Bourneuf." },
   ],
   sources: [
     { label: "Gildas Le Bozec (texte) et Michel Thersiquel (photos), Le pays de Pont-Aven, de Concarneau à Quimperlé, Rennes, Éditions Ouest-France, 2005 (p. 112, p. 87-88)" },
@@ -360,6 +362,9 @@ export default {
     { label: "René-François Le Men, « Traditions et superstitions de la Basse-Bretagne », Revue celtique, t. I, Paris, 1870-1872, p. 433-434 (Pont-an-Diaoul, sur l'Ellé)", url: 'https://archive.org/details/revueceltiqu01pari' },
     { label: "Imray, Laurie, Norie & Wilson, Sailing directions for the Bay of Biscay, Londres, 1877, p. 16-17 (la Laïta et le commerce de Quimperlé)", url: 'https://archive.org/details/sailingdirectio00ltdgoog' },
     { label: "Léopold-François Sauvé, Proverbes et dictons de la Basse-Bretagne, Paris, Champion, 1878, p. 152-157, n° 950 et 965 (bec de rouget, chanson des recteurs)", url: 'https://archive.org/details/proverbesetdict00sauvgoog' },
+    { label: 'Wikipédia : Gare de Quimperlé (TGV inOui, TER, réseau TBK)', url: 'https://fr.wikipedia.org/wiki/Gare_de_Quimperl%C3%A9' },
+    { label: "Office de tourisme De Concarneau à Pont-Aven : accès et mobilité (ligne TBK 10 Quimperlé–Pont-Aven)", url: 'https://www.deconcarneauapontaven.com/informations/acces-transports/' },
+    { label: "Acceslibre : Office de tourisme de Quimperlé Les Rias, bureau de Quimperlé (accès, label Tourisme & Handicap)", url: 'https://acceslibre.beta.gouv.fr/uuid/689998b3-2c3b-4f08-8ef2-340978ebc99b/' },
   ],
   pois: [
     { name: 'Abbatiale Sainte-Croix', coords: [-3.545, 47.8725] },

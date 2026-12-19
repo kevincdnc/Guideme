@@ -193,6 +193,20 @@ export default {
       credit: 'Joseph-Marie Villard, domaine public',
       page: "https://commons.wikimedia.org/wiki/File:Lavoir_des_Plomarc'h.jpg",
     },
+    {
+      year: "v. 1900",
+      src: `${C}/0/0c/50_Plomarc%27h.JPG/1280px-50_Plomarc%27h.JPG`,
+      caption: "L'ancien village des Plomarc'h sur une photographie ancienne, sans doute vers 1900.",
+      credit: "Photographe inconnu, reproduction Moreau.henri, CC BY-SA 4.0",
+      page: "https://commons.wikimedia.org/wiki/File:50_Plomarc'h.JPG",
+    },
+    {
+      year: "v. 1910",
+      src: `${C}/b/b0/Dentelli%C3%A8res_Plomarc%27h_Constant_Puyo.jpg`,
+      caption: "Constant Puyo, « Jeunes dentellières sur la plage des Plomarc'h » (musée de Bretagne).",
+      credit: "Constant Puyo, domaine public",
+      page: "https://commons.wikimedia.org/wiki/File:Dentelli%C3%A8res_Plomarc'h_Constant_Puyo.jpg",
+    },
   ],
   photos: [
     {
@@ -279,11 +293,14 @@ export default {
       source: { label: "Jacques Cambry, Voyage dans le Finistère, Paris, an VII (1799), t. II, p. 287-288", url: 'https://archive.org/details/voyagedanslefini02camb' },
     },
   ],
+  // tags « En bref » de la section Y aller (tone : free = vert, paid = jaune)
+  visit: { tags: [{ label: 'Entrée gratuite', tone: 'free' }] },
   practical: [
     { icon: 'clock', title: 'Ouverture', text: "Site naturel et site archéologique en accès libre et gratuit, tous les jours, toute l'année. Compte 30 à 40 minutes pour les cuves, 1 h 30 à 2 heures pour tout le site et la ferme. Vérifie avant de venir sur le site de la Ville." },
     { icon: 'car', title: 'Accès', text: "Rue des Plomarc'h, à l'est du port du Rosmeur. Deux parkings indiqués par la Ville : rue des Plomarc'h (20 min à pied des cuves) et un plus proche (10 min). Pour les visites guidées, l'office conseille celui de la rue du Carrefour. Prévois de bonnes chaussures." },
     { icon: 'hike', title: 'À pied', text: "Le sentier côtier (GR 34) traverse les Plomarc'h entre le Rosmeur et la plage du Ris, avec la vue sur la baie, l'île Tristan et le vieux port. Depuis le centre, le « chemin de la sardine » mène aussi aux cuves par le chemin des Plomarc'h." },
     { icon: 'users', title: 'Visites guidées', text: "En été, l'office de tourisme du Pays de Douarnenez propose une balade commentée d'1 h 30 (vieilles maisons, lavoir, cuves à garum) depuis l'aire de jeux des Plomarc'h. Environ 6,50 € adulte, 3,50 € enfant, gratuit jusqu'à 10 ans. Sur réservation." },
+    { icon: 'users', title: 'En groupe', text: "Pour les groupes, l'office de tourisme propose la même balade commentée sur réservation (1 h 30, 6 € par adulte et 3,50 € par enfant en 2023, une gratuité pour 20 personnes payantes)." },
     { icon: 'warn', title: 'Sur place', text: "Reste sur les sentiers au bord de la falaise et ne descends pas dans les cuves. Ne nourris pas les animaux de la ferme : la Ville le demande pour leur santé." },
     { icon: 'info', title: 'Dormir sur place', text: "La Ville loue des gîtes aménagés dans les maisons de l'ancien village, au bord du GR 34 (fermés entre Noël et le Nouvel An). Renseignements : 02 98 92 75 41." },
   ],
@@ -321,6 +338,8 @@ export default {
     { label: "Katharine S. Macquoid, Through Brittany, Londres, Chatto & Windus, 1877, p. 308-309 (palais du roi Marc'h)", url: 'https://archive.org/details/throughbrittany00macqgoog' },
     { label: "Bulletin de la Société archéologique du Finistère, t. XVIII, 1891, procès-verbaux, p. LV-LVI (pierre sculptée de la tête du roi Marc'h)", url: 'https://societe-archeologique.du-finistere.org/bulletin/annee_1891.html' },
     { label: "Le pays de Douarnenez de la fin du Moyen Âge à nos jours, actes du colloque de Douarnenez (juin 1993), Mémoire de la Ville n° 25, Douarnenez, 1995" },
+    { label: "Office de tourisme du Pays de Douarnenez : catalogue groupes 2023 (visites guidées, tarifs groupes, services du Port-musée)", url: 'https://www.port-musee.org/wp-content/uploads/2024/04/Catalogue-groupes-2023.pdf' },
+    { label: 'Wikimedia Commons : images historiques de Douarnenez', url: 'https://commons.wikimedia.org/wiki/Category:Historical_images_of_Douarnenez' },
   ],
   pois: [
     { name: "Gîtes et ferme des Plomarc'h", coords: [-4.32063, 48.09144] },

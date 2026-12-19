@@ -46,8 +46,8 @@
  },
  "douarnenez": {
   "part": 50,
-  "nouveaux": 217,
-  "total": 437
+  "nouveaux": 219,
+  "total": 439
  },
  "locronan": {
   "part": 51,
@@ -61,13 +61,13 @@
  },
  "concarneau": {
   "part": 73,
-  "nouveaux": 163,
-  "total": 223
+  "nouveaux": 177,
+  "total": 244
  },
  "pont-aven": {
-  "part": 45,
-  "nouveaux": 89,
-  "total": 196
+  "part": 46,
+  "nouveaux": 100,
+  "total": 216
  },
  "phare-ar-men": {
   "part": 58,
@@ -206,23 +206,23 @@
  },
  "plomarch": {
   "part": 57,
-  "nouveaux": 110,
-  "total": 193
+  "nouveaux": 111,
+  "total": 194
  },
  "allee-couverte-lesconil": {
   "part": 56,
-  "nouveaux": 69,
-  "total": 124
+  "nouveaux": 74,
+  "total": 131
  },
  "port-musee": {
   "part": 70,
-  "nouveaux": 144,
-  "total": 205
+  "nouveaux": 146,
+  "total": 208
  },
  "diable-du-juch": {
   "part": 54,
-  "nouveaux": 96,
-  "total": 177
+  "nouveaux": 97,
+  "total": 178
  },
  "quimper": {
   "part": 56,
@@ -325,13 +325,13 @@
   "total": 205
  },
  "archipel-glenan": {
-  "part": 53,
-  "nouveaux": 140,
-  "total": 265
+  "part": 52,
+  "nouveaux": 142,
+  "total": 274
  },
  "quimperle": {
   "part": 47,
-  "nouveaux": 143,
-  "total": 306
+  "nouveaux": 149,
+  "total": 319
  }
 }

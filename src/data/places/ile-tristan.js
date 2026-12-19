@@ -181,6 +181,34 @@ export default {
       credit: 'Émile Hamonic, domaine public',
       page: "https://commons.wikimedia.org/wiki/File:Douarnenez_Le_Port_Rhu_et_l'%C3%AEle_Tristan.jpg",
     },
+    {
+      year: "av. 1903",
+      src: `${C}/c/c0/Douarnenez_1903_1.jpg`,
+      caption: "Le Port-Rhu et l'île Tristan, dessin d'A. Karl publié dans France-Albums.",
+      credit: "A. Karl, domaine public (BnF)",
+      page: "https://commons.wikimedia.org/wiki/File:Douarnenez_1903_1.jpg",
+    },
+    {
+      year: "av. 1903",
+      src: `${C}/7/70/Douarnenez_1903_2.jpg`,
+      caption: "La plage du Guet et l'île Tristan, dessin d'A. Karl publié dans France-Albums.",
+      credit: "A. Karl, domaine public (BnF)",
+      page: "https://commons.wikimedia.org/wiki/File:Douarnenez_1903_2.jpg",
+    },
+    {
+      year: "v. 1900",
+      src: `${C}/1/10/Le_ch%C3%A2teau_de_l%27%C3%AEle_Tristan.jpg`,
+      caption: "La maison de maître de l'île et l'ancienne défense du port, vers 1900.",
+      credit: "Photographe inconnu, numérisation Moreau.henri, CC BY-SA 3.0",
+      page: "https://commons.wikimedia.org/wiki/File:Le_ch%C3%A2teau_de_l'%C3%AEle_Tristan.jpg",
+    },
+    {
+      year: "1910s",
+      src: `${C}/1/13/Douarnenez-Sardinerie.jpg`,
+      caption: "« Sortie des sardinières au Men Léon », avec l'île Tristan et son phare en fond. Carte postale Villard.",
+      credit: "Collection Villard, domaine public",
+      page: "https://commons.wikimedia.org/wiki/File:Douarnenez-Sardinerie.jpg",
+    },
   ],
   photos: [
     {
@@ -310,9 +338,18 @@ export default {
       source: { label: "François-Marie Luzel, Gwerziou Breiz-Izel, t. II, Lorient, Corfmat, 1874, p. 54-66 (Fontenella)", url: 'https://archive.org/details/gwerzioubreiziz02luzegoog' },
     },
   ],
+  // Accessibilité : office de tourisme du Pays de Douarnenez (page île Tristan) et catalogue groupes 2023
+  access: {
+    level: 'non',
+    label: 'Traversée à pied',
+    text: "On n'atteint l'île qu'à pied, à marée basse, par un passage rocailleux, ou en bateau avec une visite guidée. L'office de tourisme prévient que le chemin peut être difficile pour les personnes qui ont du mal à marcher, et les bâtons de marche ne sont pas admis. Aucun aménagement pour les fauteuils n'est signalé.",
+  },
+  // tags « En bref » de la section Y aller (tone : free = vert, paid = jaune)
+  visit: { tags: [{ label: 'Traversée gratuite', tone: 'free' }, { label: 'Visites guidées payantes', tone: 'paid' }] },
   practical: [
     { icon: 'hike', title: 'Traversée à pied', text: "Départ de la cale du Guet, boulevard Camille-Réaud. Passage gratuit et sans réservation, seulement aux jours et heures du calendrier des marées publié par la ville ; sinon, accès interdit sauf visites guidées. Réouverture au public en avril 2027." },
     { icon: 'users', title: 'Visites guidées', text: "L'office de tourisme propose des visites commentées d'environ 2 heures, à pied à marée basse ou en bateau (20 personnes au plus), payantes et sur réservation au 02 98 92 13 35. Vérifie les dates avant de venir." },
+    { icon: 'boat', title: 'Tour en bateau', text: "L'office de tourisme propose aussi « La face cachée de l'île Tristan », une sortie en bateau de 30 minutes autour de l'île (10 personnes au plus), sur réservation au 02 98 92 13 35." },
     { icon: 'warn', title: 'Marée et sécurité', text: "La traversée se fait sous ta responsabilité. Surveille la montée de la mer pour ne pas rester bloqué sur l'île : dès qu'il y a de l'eau dans la passe, le courant interdit de traverser. Prévois des chaussures fermées et non glissantes." },
     { icon: 'info', title: 'Sur l\'île', text: "Reste sur les chemins pour protéger la flore. Les chiens sont interdits, il est interdit de fumer, et les bâtons de marche ne sont pas admis. Pique-nique possible sur les quais pendant les portes ouvertes." },
     { icon: 'clock', title: 'Meilleur moment', text: "Au printemps et en été, pour le jardin exotique en fleurs. Depuis la plage du Guet ou le port de Tréboul, l'île se contemple à toute heure, surtout au coucher du soleil." },
@@ -356,6 +393,8 @@ export default {
     { label: "Théodore Hersart de La Villemarqué, Barzaz Breiz, 6e édition, Paris, Didier, 1867, p. 287-292 (La Fontenelle, chant et notes)", url: 'https://archive.org/details/barzazbreizchan00villgoog' },
     { label: "Imray, Laurie, Norie & Wilson, Sailing directions for the Bay of Biscay, Londres, 1877, p. 10-11 (phare de l'île Tristan)", url: 'https://archive.org/details/sailingdirectio00ltdgoog' },
     { label: "Le pays de Douarnenez de la fin du Moyen Âge à nos jours, actes du colloque de Douarnenez (juin 1993), Mémoire de la Ville n° 25, Douarnenez, 1995" },
+    { label: "Office de tourisme du Pays de Douarnenez : catalogue groupes 2023 (visites guidées, tarifs groupes, services du Port-musée)", url: 'https://www.port-musee.org/wp-content/uploads/2024/04/Catalogue-groupes-2023.pdf' },
+    { label: "Wikimedia Commons : catégorie Tristan Island (images anciennes)", url: 'https://commons.wikimedia.org/wiki/Category:Tristan_Island' },
   ],
   pois: [
     { name: 'Corps de garde crénelé et batterie', coords: [-4.338148, 48.102573] },
