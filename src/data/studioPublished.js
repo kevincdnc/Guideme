@@ -542,8 +542,13 @@ export default {
   },
   "photos": [
    {
-    "src": "photos/studio/pointe-du-raz-cba449788c.webp",
+    "src": "/photos/studio/pointe-du-raz-cba449788c.webp",
     "caption": "raz3",
+    "credit": "Photo fournie par GuideMe.bzh"
+   },
+   {
+    "src": "photos/studio/pointe-du-raz-735337dfd0.webp",
+    "caption": "raz",
     "credit": "Photo fournie par GuideMe.bzh"
    },
    {
@@ -586,5 +591,39 @@ export default {
     "page": "https://commons.wikimedia.org/wiki/File:0_S%C3%A9maphore_de_la_Pointe_du_Raz.JPG"
    }
   ]
+ },
+ "allee-couverte-lesconil": {
+  "hero": {
+   "src": "photos/studio/allee-couverte-lesconil-0ba0973766.webp",
+   "alt": "lesconil allée couverte",
+   "credit": "Photo fournie par GuideMe.bzh"
+  },
+  "photos": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/005_Poullan-sur-Mer_Lesconil_All%C3%A9e_couverte.jpg/1280px-005_Poullan-sur-Mer_Lesconil_All%C3%A9e_couverte.jpg",
+    "caption": "Vue de l'intérieur : les dalles se rejoignent au-dessus de ta tête.",
+    "credit": "Moreau.henri, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:005_Poullan-sur-Mer_Lesconil_All%C3%A9e_couverte.jpg"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/All%C3%A9e_couverte_de_Lesconil_01.jpg/1280px-All%C3%A9e_couverte_de_Lesconil_01.jpg",
+    "caption": "L'allée couverte de Lesconil : deux rangées de grandes dalles de granit inclinées qui se rejoignent au sommet",
+    "credit": "Rémih, CC BY-SA 4.0, Wikimedia Commons"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/All%C3%A9e_couverte_de_Lesconil_02.jpg/1280px-All%C3%A9e_couverte_de_Lesconil_02.jpg",
+    "caption": "Les deux rangées de dalles penchées, en forme de toit.",
+    "credit": "Rémih, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:All%C3%A9e_couverte_de_Lesconil_02.jpg"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Poullann_%2829%29_Ty_ar_c%27horriged_01.JPG/1280px-Poullann_%2829%29_Ty_ar_c%27horriged_01.JPG",
+    "caption": "Les grandes dalles de granit, appuyées les unes contre les autres.",
+    "credit": "GO69, CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Poullann_(29)_Ty_ar_c'horriged_01.JPG"
+   }
+  ],
+  "coverOrdered": true,
+  "photosOk": true
  }
 };
