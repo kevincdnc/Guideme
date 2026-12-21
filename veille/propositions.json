@@ -865,5 +865,205 @@
     "proposeLe": "2026-12-14",
     "statut": "a-valider",
     "decision": ""
+  },
+  {
+    "id": "P-0034",
+    "fiche": "ile-de-sein",
+    "type": "fait",
+    "titre": "Le grand phare, qui éclaire la mer et produit l'électricité de l'île",
+    "contenu": "Le grand phare se dresse au nord-ouest de l'île. Un premier phare en granit y est bâti de 1836 à 1839 par les ingénieurs Léonor Fresnel, de Kermel puis Mille. Une centrale électrique est construite à son pied de 1932 à 1935, et le feu est électrifié le 15 décembre 1935. Le 4 août 1944, les Allemands font sauter le phare en quittant l'île. L'optique, démontée avant, est intacte. Le phare actuel est bâti sur les anciennes fondations entre novembre 1949 et février 1952, avec un nouveau procédé de coulée du béton mis au point par l'ingénieur Ernest Scuiller. Son feu est allumé le 16 février 1952. La tour mesure 51 mètres. Son enceinte abrite aussi la centrale qui fournit le courant à toute l'île. Le phare est inscrit monument historique depuis le 31 décembre 2015.",
+    "section": "essentiel",
+    "sources": [
+      {
+        "url": "https://www.culture.gouv.fr/content/download/132866/file/29_Phare_Ile-Sein.pdf",
+        "editeur": "Préfet de la région Bretagne, DRAC Bretagne (CRMH)",
+        "titre": "Protection au titre des monuments historiques des phares remarquables : phare de l'île de Sein",
+        "date": "2016-01"
+      },
+      {
+        "url": "https://pop.culture.gouv.fr/notice/merimee/PA29000085",
+        "editeur": "Ministère de la Culture, POP (Mérimée)",
+        "titre": "Phare de l'île de Sein (PA29000085)",
+        "date": ""
+      }
+    ],
+    "media": null,
+    "confiance": "haute",
+    "note": "Relu le 21/12 dans le PDF de la DRAC : 1836-1839, centrale 1932-1935, électrification le 15/12/1935, 4/08/1944, feu du 16/02/1952, Scuiller, 51 m, inscription MH du 31/12/2015. Sources de 2016 : la centrale fournit-elle encore tout le courant aujourd'hui ? À confirmer. Si validé, ajouter aussi une ligne dans protections (MH inscrit, 2015).",
+    "statut": "a-valider",
+    "proposeLe": "2026-12-21",
+    "decision": ""
+  },
+  {
+    "id": "P-0035",
+    "fiche": "ile-de-sein",
+    "type": "anecdote",
+    "titre": "Un canon du Séduisant remonté près de Sein (2025)",
+    "contenu": "En juillet 2025, des plongeurs de la Société d'archéologie et de mémoire maritime (SAMM) remontent près de l'île un petit canon de bronze d'environ 65 kilos, un pierrier. On l'attribue au Séduisant, le vaisseau de l'expédition d'Irlande du général Hoche, perdu en mer d'Iroise le 16 décembre 1796. L'entreprise Subtop, partenaire de la SAMM, prend en charge sa restauration par le laboratoire Arc'Antique de Nantes, prévue pour durer environ dix-huit mois. Le pierrier pourrait ensuite être présenté au musée de l'île.",
+    "section": "insolite",
+    "sources": [
+      {
+        "url": "https://unidivers.fr/ile-de-sein-pierrier-seduisant-sauvegarde/",
+        "editeur": "Unidivers (Bleuenn Morvan)",
+        "titre": "Île-de-Sein. Le pierrier du Séduisant, ou comment sauver le métal de l'oubli",
+        "date": "2026-12-15"
+      },
+      {
+        "url": "https://toutcommenceenfinistere.com/?p=21912",
+        "editeur": "Département du Finistère (Tout commence en Finistère)",
+        "titre": "Espace muséographique de l'île de Sein",
+        "date": ""
+      }
+    ],
+    "media": null,
+    "confiance": "moyenne",
+    "note": "Relu le 21/12 : juillet 2025, 65 kilos, Subtop, Arc'Antique, dix-huit mois, présentation « envisagée ». Une seule source pour la découverte (Unidivers), et l'attribution au Séduisant n'est pas une certitude. À recouper par Ouest-France ou Le Télégramme avant publication.",
+    "statut": "a-valider",
+    "proposeLe": "2026-12-21",
+    "decision": ""
+  },
+  {
+    "id": "P-0036",
+    "fiche": "ile-de-sein",
+    "type": "fait",
+    "titre": "1990 : un feu pour rentrer au port de nuit",
+    "contenu": "Rentrer de nuit au port de Sein, entre les roches, a longtemps été difficile. En mars et en novembre 1990, un groupe de travail se réunit sur l'île pour étudier un balisage qui guide de nuit l'accès au port par l'est. Les pêcheurs de l'île sont consultés, puis la Commission des phares examine le projet. On décide d'installer un feu de direction sur le phare, avec un étroit secteur (de 269° à 271°) encadré d'un secteur rouge et d'un secteur vert, et une balise à feu scintillant sur la roche Ar Vaz Nevez.",
+    "section": "insolite",
+    "sources": [
+      {
+        "url": "https://archives.finistere.fr/node/903",
+        "editeur": "Archives départementales du Finistère, exposition virtuelle « Aff mar à la Une ! »",
+        "titre": "Balisage oriental de l'Île de Sein (dossier coté 1715 W 18)",
+        "date": ""
+      }
+    ],
+    "media": null,
+    "confiance": "moyenne",
+    "note": "Relu le 21/12 : mars et novembre 1990, 269°-271°, secteurs rouge et vert, Ar Vaz Nevez. La couleur du secteur central (déduite « blanc » par l'agent) a été retirée du texte. Une seule source ; vérifier que le feu existe toujours (Livre des feux).",
+    "statut": "a-valider",
+    "proposeLe": "2026-12-21",
+    "decision": ""
+  },
+  {
+    "id": "P-0037",
+    "fiche": "pointe-du-raz",
+    "type": "fait",
+    "titre": "Des premiers hôtels de 1909 aux hôtels de l'Atlantique et de l'Iroise",
+    "contenu": "Les deux premiers hôtels de la pointe sont construits en 1909. Déjà, le site attire trop de monde. Le Touring Club demande alors au préfet de le classer. Le classement n'arrive qu'en 1943, et il ne couvre que l'extrême pointe. En 1945, en se retirant, les Allemands détruisent et brûlent tous les bâtiments du site. Entre 1948 et 1950, malgré le classement, on construit un musée et deux hôtels, l'Atlantique et l'Iroise, entourés de petites boutiques. En 1958, les élus décident de regrouper les commerces. C'est l'origine de la cité commerciale de 1962.",
+    "section": "label",
+    "sources": [
+      {
+        "url": "https://bretagne-environnement.fr/sites/default/files/imports/Pointe_du_Raz_2004.pdf",
+        "editeur": "Syndicat mixte pour l'aménagement et la protection de la pointe du Raz et du Cap Sizun (déposé sur bretagne-environnement.fr)",
+        "titre": "La Pointe du Raz… vers une labellisation « Grand Site de France », p. 3-4",
+        "date": "2004"
+      }
+    ],
+    "media": null,
+    "confiance": "moyenne",
+    "note": "Relu le 21/12 dans le PDF : « En 1909, les deux premiers hôtels sont construits », classement « en 1943 » de « l'extrême Pointe », destruction de 1945. Une seule source, le gestionnaire de l'époque. Contredit le « dès 1942 » de la fiche : point à trancher ajouté (réserve et docs/points-a-trancher.md), date de la fiche non modifiée. Si validé, la phrase sur la démolition de juin 1996 pourra nommer les deux hôtels.",
+    "statut": "a-valider",
+    "proposeLe": "2026-12-21",
+    "decision": ""
+  },
+  {
+    "id": "P-0038",
+    "fiche": "pointe-du-raz",
+    "type": "anecdote",
+    "titre": "1741 : la Marie-Vincente perdue à la pointe, une veuve sans preuve",
+    "contenu": "Au XVIIIe siècle, l'amirauté de Cornouaille, qui siège à Quimper, enregistre 337 naufrages de navires de commerce entre 1720 et 1791. Les abords de l'île de Sein sont la première zone de naufrages, avec 37 navires perdus. Les marins ont un proverbe : « Qui voit Sein voit sa fin. » Le 25 novembre 1741, la barque La Marie-Vincente, de l'île aux Moines, dans le golfe du Morbihan, fait naufrage à la pointe du Raz. Sa veuve, Renée Luco, doit ensuite faire reconnaître la mort de son mari, François Plaudrain. Les archives de Quimper n'ont rien gardé de ce naufrage : on ne le connaît que par les archives du Morbihan.",
+    "section": "insolite",
+    "sources": [
+      {
+        "url": "https://journals.openedition.org/abpo/1823",
+        "editeur": "Annales de Bretagne et des Pays de l'Ouest, 117-3 (Presses universitaires de Rennes, OpenEdition Journals)",
+        "titre": "Sylvain Coindet, « Le temps du naufrage. Une triple vision de l'événement dans l'amirauté de Cornouaille (1720-1790) », p. 73-94",
+        "date": "2010"
+      }
+    ],
+    "media": null,
+    "confiance": "haute",
+    "note": "Relu le 21/12 sur OpenEdition : 337 naufrages, première zone de bris (37), proverbe, Renée Luco veuve de François Plaudrain, La Marie Vincente de l'île aux Moines, 25 novembre 1741 (Arch. dép. du Morbihan, 9 B 212). Le proverbe peut aussi servir à la fiche île de Sein.",
+    "statut": "a-valider",
+    "proposeLe": "2026-12-21",
+    "decision": ""
+  },
+  {
+    "id": "P-0039",
+    "fiche": "pointe-du-raz",
+    "type": "fait",
+    "titre": "Le sémaphore : un mât de TSF vers 1904, une vigie vitrée en 2023",
+    "contenu": "Au début du XXe siècle, un poste de télégraphie sans fil (TSF), avec ses antennes et ses bâtiments, s'installe près du sémaphore. L'écrivain Charles Fuster, de passage vers 1904, décrit « l'ancien sémaphore, devenu un hôtel, et l'ancien phare, devenu le sémaphore », puis « le grand mât qui sert maintenant à la télégraphie sans fil ». En 2023, le sémaphore reçoit une nouvelle chambre de veille aux larges baies vitrées, posée au-dessus de l'ancienne, en pierre de taille. C'est elle que tu vois aujourd'hui en haut de la tour.",
+    "section": "insolite",
+    "sources": [
+      {
+        "url": "https://pop.culture.gouv.fr/notice/merimee/IA00006277",
+        "editeur": "Ministère de la Culture, POP (Inventaire général)",
+        "titre": "Phare puis sémaphore de la pointe du Raz (Plogoff)",
+        "date": "mise à jour 2023"
+      },
+      {
+        "url": "https://documents.cap-sizun.com/101-bretagne-heures-vecues.html",
+        "editeur": "Cap-Sizun.com, documents (fac-similé Gallica / BnF)",
+        "titre": "Charles Fuster, Bretagne (Heures vécues), « La pointe du Raz », p. 305-313",
+        "date": "vers 1904"
+      }
+    ],
+    "media": null,
+    "confiance": "moyenne",
+    "note": "Relu le 21/12 sur POP : poste de TSF au début du XXe siècle, chambre de veille vitrée en 2023. L'« ancien sémaphore devenu hôtel » n'est attesté que par Fuster : à toujours lui attribuer. Possible tension avec les « deux premiers hôtels » de 1909 (proposition voisine).",
+    "statut": "a-valider",
+    "proposeLe": "2026-12-21",
+    "decision": ""
+  },
+  {
+    "id": "P-0040",
+    "fiche": "ile-de-sein",
+    "type": "fait",
+    "titre": "L'Enez Sun II, bateau de l'île de 1962 à 1991",
+    "contenu": "Lancé en 1962, l'Enez Sun II relie l'île de Sein au continent pendant près de trente ans, jusqu'en 1991, quand l'Enez Sun III le remplace.",
+    "section": "timeline",
+    "sources": [
+      {
+        "url": "https://archives.finistere.fr/decouvrir/expositions-virtuelles/aff-mar-la-une",
+        "editeur": "Archives départementales du Finistère",
+        "titre": "Aff mar à la Une ! (frise : « Lancement de l'Enez Sun II »)",
+        "date": ""
+      },
+      {
+        "url": "https://fresques.ina.fr/ouest-en-memoire/fiche-media/Region00549/beaj-kentan-an-enez-sun-voyage-inaugural-de-l-enez-sun.html",
+        "editeur": "INA, L'Ouest en mémoire",
+        "titre": "Beaj kentañ an Enez Sun [Voyage inaugural de l'Enez Sun]",
+        "date": "1991-12-18"
+      }
+    ],
+    "media": null,
+    "confiance": "haute",
+    "note": "Relu le 21/12 aux Archives : « Le navire, lancé en 1962, assure la liaison entre l'Ile-de-Sein et le continent jusqu'en 1991. » À fondre dans P-0019 si elle est acceptée, sinon une ligne dans la frise.",
+    "statut": "a-valider",
+    "proposeLe": "2026-12-21",
+    "decision": ""
+  },
+  {
+    "id": "P-0041",
+    "fiche": "pointe-du-raz",
+    "type": "fait",
+    "titre": "Comment on a suivi le retour de la lande, mètre carré par mètre carré",
+    "contenu": "En 1989, un diagnostic de la Société pour l'étude et la protection de la nature en Bretagne (SEPNB) juge six hectares de la pointe fortement dégradés. Par endroits, la roche est à nu : l'extrême pointe devient un désert de cailloux. Sous les pas, la pelouse rase qui protège le sol de l'érosion laisse la place au plantain corne-de-cerf, plus résistant au piétinement. Pour suivre le retour de la végétation, le gestionnaire délimite sur le terrain de petits carrés permanents d'un mètre carré, où l'on inventorie chaque année toutes les plantes. Un observatoire photographique reprend aussi les mêmes vues d'une année sur l'autre à partir de 1997. La lande sèche de la pointe mêle ajonc d'Europe, ajonc de Le Gall, bruyère cendrée et callune, et ne dépasse pas cinquante centimètres.",
+    "section": "nature",
+    "sources": [
+      {
+        "url": "https://bretagne-environnement.fr/sites/default/files/imports/Pointe_du_Raz_2004.pdf",
+        "editeur": "Syndicat mixte pour l'aménagement et la protection de la pointe du Raz et du Cap Sizun (déposé sur bretagne-environnement.fr)",
+        "titre": "La Pointe du Raz… vers une labellisation « Grand Site de France », p. 4-12 et 20",
+        "date": "2004"
+      }
+    ],
+    "media": null,
+    "confiance": "moyenne",
+    "note": "Relu le 21/12 : SEPNB 1989, six hectares, quadrats permanents d'un mètre carré. Le suivi est décrit tel qu'en 2004 (rien ne dit qu'il continue). L'équivalence SEPNB = Bretagne Vivante, ajoutée par l'agent, a été retirée du texte faute de source citée. Une seule source.",
+    "statut": "a-valider",
+    "proposeLe": "2026-12-21",
+    "decision": ""
   }
 ]

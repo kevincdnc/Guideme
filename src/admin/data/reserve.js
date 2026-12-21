@@ -18237,6 +18237,19 @@ export default [
     "origin": "Livres anciens, passe Cornouaille (décembre 2026)"
   },
   {
+    "id": "pointe-du-raz-classement-1942-1943",
+    "place": "pointe-du-raz",
+    "type": "note",
+    "title": "À vérifier : première protection de la pointe en 1942 ou 1943 ?",
+    "text": "La fiche (section label) dit « La pointe du Raz est protégée dès 1942 », comme la communauté de communes. Le dossier de candidature Grand Site du Syndicat mixte (2004, p. 3) écrit que le Touring Club a demandé le classement au préfet après la construction des deux premiers hôtels (1909), et que ce classement « n'interviendra qu'en 1943. Le classement ne concernera que l'extrême Pointe ». Date et périmètre à confirmer avant de toucher à la fiche (veille du 21 décembre 2026, proposition P-0037).",
+    "sources": [
+      {
+        "label": "Syndicat mixte pour l'aménagement et la protection de la pointe du Raz et du Cap Sizun, La Pointe du Raz… vers une labellisation « Grand Site de France », 2004, p. 3",
+        "url": "https://bretagne-environnement.fr/sites/default/files/imports/Pointe_du_Raz_2004.pdf"
+      }
+    ]
+  },
+  {
     "id": "phare-penfret-cout-construction",
     "place": "archipel-glenan",
     "type": "note",

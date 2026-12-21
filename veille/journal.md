@@ -63,3 +63,19 @@
   par l'éclairage INA de 1984 (faux, 2004).
 - Bloqués : tob.kan.bzh (chants de l'île), www.patrimoine.bzh, devri.bzh, cheminsdememoire.gouv.fr, gallica,
   gutenberg ; kerofis.bzh ne répond pas.
+
+## 2026-12-21
+
+- Aucune proposition au statut « accepte » : rien à intégrer (33 propositions toujours à valider).
+- 2 agents de veille lancés (île de Sein, pointe du Raz), consigne : 3 à 4 propositions solides par fiche.
+- Sources relues par l'éditeur de veille : PDF DRAC Bretagne du phare de Sein (2016) ; article Unidivers du 15/12/2026
+  (pierrier du Séduisant) ; Archives du Finistère, node/903 et frise « Aff mar à la Une ! » ; dossier Grand Site du
+  Syndicat mixte (2004) ; S. Coindet, ABPO 117-3 (OpenEdition) ; notice POP IA00006277 (sémaphore).
+- 8 propositions ajoutées : P-0034 à P-0041. Comme au tour précédent, le contrôle de doublons du script écartait à tort
+  2 propositions qui partagent une page source : ajoutées à la main (P-0040, P-0041).
+- Corrigé avant ajout : couleur « blanc » du secteur de 1990 (déduction de l'agent) et « l'actuelle Bretagne Vivante »
+  (ajout sans source) retirés des textes.
+- Écart signalé, sans correction : première protection de la pointe du Raz « dès 1942 » (fiche) ou en 1943, limitée à
+  l'extrême pointe (dossier de 2004). Note « À vérifier » en réserve et ligne dans docs/points-a-trancher.md.
+- Bloqués : snsm.org, senat.fr, figaronautisme.meteoconsult.fr, grandsitedefrance.com, hal.science, core.ac.uk,
+  api.pop.culture.gouv.fr ; relecture.patrimoine.bzh en erreur 503.
