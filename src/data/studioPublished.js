@@ -689,5 +689,61 @@ export default {
    }
   ],
   "archives": []
+ },
+ "tronoen": {
+  "hero": {
+   "src": "photos/studio/tronoen-70745b0896.webp",
+   "alt": "Tronoen1",
+   "credit": "Photo fournie par GuideMe.bzh"
+  },
+  "photos": [
+   {
+    "src": "photos/studio/tronoen-99f90cbb7f.webp",
+    "caption": "tronoen",
+    "credit": "Photo fournie par GuideMe.bzh"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Saint-Jean-Trolimon_-_calvaire_Notre-Dame_de_Trono%C3%ABn_01.jpg/1280px-Saint-Jean-Trolimon_-_calvaire_Notre-Dame_de_Trono%C3%ABn_01.jpg",
+    "caption": "Le calvaire de Tronoën vu du sud-est, devant la chapelle",
+    "credit": "Fab5669, CC BY-SA 4.0, Wikimedia Commons"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Tronoen_Hoellenfahrt.jpg",
+    "caption": "La descente aux enfers : le Christ délivre les âmes de la gueule d'un monstre.",
+    "credit": "Manfred Escherig, CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tronoen_Hoellenfahrt.jpg"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Saint-Jean-Trolimon_-_calvaire_Notre-Dame_de_Trono%C3%ABn_28.jpg/1280px-Saint-Jean-Trolimon_-_calvaire_Notre-Dame_de_Trono%C3%ABn_28.jpg",
+    "caption": "La Résurrection.",
+    "credit": "Fab5669, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Saint-Jean-Trolimon_-_calvaire_Notre-Dame_de_Trono%C3%ABn_28.jpg"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Tronoen_Pieta02.jpg",
+    "caption": "La Pietà, au sommet du calvaire.",
+    "credit": "Manfred Escherig, CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tronoen_Pieta02.jpg"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/2020_Interior_of_Chapelle_Notre-Dame_de_Trono%C3%ABn_%2801%29.jpg/1280px-2020_Interior_of_Chapelle_Notre-Dame_de_Trono%C3%ABn_%2801%29.jpg",
+    "caption": "L'intérieur de la chapelle et ses voûtes de pierre.",
+    "credit": "Chris06, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2020_Interior_of_Chapelle_Notre-Dame_de_Trono%C3%ABn_(01).jpg"
+   }
+  ],
+  "galleryOrder": [
+   "photos/studio/tronoen-70745b0896.webp",
+   "photos/studio/tronoen-99f90cbb7f.webp",
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Calvaire_de_Trono%C3%ABn_%281846%29.png/1280px-Calvaire_de_Trono%C3%ABn_%281846%29.png",
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Saint-Jean-Trolimon_-_calvaire_Notre-Dame_de_Trono%C3%ABn_01.jpg/1280px-Saint-Jean-Trolimon_-_calvaire_Notre-Dame_de_Trono%C3%ABn_01.jpg",
+   "https://upload.wikimedia.org/wikipedia/commons/b/b3/Tronoen_Hoellenfahrt.jpg",
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Saint-Jean-Trolimon_-_calvaire_Notre-Dame_de_Trono%C3%ABn_28.jpg/1280px-Saint-Jean-Trolimon_-_calvaire_Notre-Dame_de_Trono%C3%ABn_28.jpg",
+   "https://upload.wikimedia.org/wikipedia/commons/5/5b/Tronoen_Pieta02.jpg",
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/2020_Interior_of_Chapelle_Notre-Dame_de_Trono%C3%ABn_%2801%29.jpg/1280px-2020_Interior_of_Chapelle_Notre-Dame_de_Trono%C3%ABn_%2801%29.jpg",
+   "https://upload.wikimedia.org/wikipedia/commons/0/03/Calvaire_de_Trono%C3%ABn_%28Morbihan%29.jpg",
+   "https://upload.wikimedia.org/wikipedia/commons/a/ab/Chapelle_et_Calvaire_de_Trono%C3%ABn_02.jpg"
+  ],
+  "coverOrdered": true
  }
 };
