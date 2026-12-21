@@ -651,5 +651,43 @@ export default {
   ],
   "coverOrdered": true,
   "photosOk": true
+ },
+ "phare-vieille": {
+  "hero": {
+   "src": "/photos/phare-vieille.webp",
+   "alt": "Le phare de la Vieille sur son rocher au milieu du raz de Sein, au coucher du soleil",
+   "credit": "Photo fournie par GuideMe.bzh"
+  },
+  "photos": [
+   {
+    "src": "/photos/phare-vieille-3.webp",
+    "caption": "Le phare de la Vieille vu du ciel, sur son rocher cerné par les remous du raz de Sein",
+    "credit": "Photo fournie par GuideMe.bzh"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/PhareDeLaVieille_DSC08079_PtrQs.jpg/1280px-PhareDeLaVieille_DSC08079_PtrQs.jpg",
+    "caption": "Le phare de la Vieille sur son rocher, dans la lumière du soir",
+    "credit": "PtrQs, CC BY-SA 4.0, Wikimedia Commons"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/20120926_Bretagne_CapSizun_PhareDeLaVieille_DSC08545_PtrQs.jpg/1280px-20120926_Bretagne_CapSizun_PhareDeLaVieille_DSC08545_PtrQs.jpg",
+    "caption": "La Vieille vue du Cap Sizun.",
+    "credit": "PtrQs, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20120926_Bretagne_CapSizun_PhareDeLaVieille_DSC08545_PtrQs.jpg"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Plogoff_-_phare_de_la_Vieille_-_in_July_2026_002.jpg/1280px-Plogoff_-_phare_de_la_Vieille_-_in_July_2026_002.jpg",
+    "caption": "Le phare de la Vieille.",
+    "credit": "Thomas_Fuhrmann_Jakobsthal, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Plogoff_-_phare_de_la_Vieille_-_in_July_2026_002.jpg"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/PhareDeLaVieille_DSC08477_BW_PtrQs.jpg/1280px-PhareDeLaVieille_DSC08477_BW_PtrQs.jpg",
+    "caption": "La Vieille en noir et blanc.",
+    "credit": "PtrQs, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:PhareDeLaVieille_DSC08477_BW_PtrQs.jpg"
+   }
+  ],
+  "archives": []
  }
 };
