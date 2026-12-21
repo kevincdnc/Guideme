@@ -748,18 +748,18 @@ export default {
  },
  "port-du-guilvinec": {
   "hero": {
-   "src": "photos/studio/port-du-guilvinec-9eaf524c94.webp",
+   "src": "/photos/studio/port-du-guilvinec-9eaf524c94.webp",
    "alt": "Gulvinec 1",
    "credit": "Photo fournie par GuideMe.bzh"
   },
   "photos": [
    {
-    "src": "photos/studio/port-du-guilvinec-a2728cc6cc.webp",
+    "src": "/photos/studio/port-du-guilvinec-a2728cc6cc.webp",
     "caption": "guilvinec",
     "credit": "Photo fournie par GuideMe.bzh"
    },
    {
-    "src": "photos/studio/port-du-guilvinec-f33645794a.webp",
+    "src": "/photos/studio/port-du-guilvinec-f33645794a.webp",
     "caption": "Le guilvinec",
     "credit": "Photo fournie par GuideMe.bzh"
    },
@@ -812,9 +812,9 @@ export default {
    }
   ],
   "galleryOrder": [
-   "photos/studio/port-du-guilvinec-9eaf524c94.webp",
-   "photos/studio/port-du-guilvinec-a2728cc6cc.webp",
-   "photos/studio/port-du-guilvinec-f33645794a.webp",
+   "/photos/studio/port-du-guilvinec-9eaf524c94.webp",
+   "/photos/studio/port-du-guilvinec-a2728cc6cc.webp",
+   "/photos/studio/port-du-guilvinec-f33645794a.webp",
    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Port_du_Guilvinec.jpg/1280px-Port_du_Guilvinec.jpg",
    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Port_du_Guilvinec%2C_chalutiers%2C_langoustiers_%289606744852%29.jpg/1280px-Port_du_Guilvinec%2C_chalutiers%2C_langoustiers_%289606744852%29.jpg",
    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/776_Le_Guilvinec.JPG/1280px-776_Le_Guilvinec.JPG",
@@ -823,6 +823,7 @@ export default {
    "https://upload.wikimedia.org/wikipedia/commons/6/62/Lestriagat_au_d%C3%A9but_du_XXe_si%C3%A8cle.jpg",
    "https://upload.wikimedia.org/wikipedia/commons/8/89/Guilvinec_1925.jpg"
   ],
-  "coverOrdered": true
+  "coverOrdered": true,
+  "photosOk": true
  }
 };
