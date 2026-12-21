@@ -692,13 +692,13 @@ export default {
  },
  "tronoen": {
   "hero": {
-   "src": "photos/studio/tronoen-70745b0896.webp",
+   "src": "/photos/studio/tronoen-70745b0896.webp",
    "alt": "Tronoen1",
    "credit": "Photo fournie par GuideMe.bzh"
   },
   "photos": [
    {
-    "src": "photos/studio/tronoen-99f90cbb7f.webp",
+    "src": "/photos/studio/tronoen-99f90cbb7f.webp",
     "caption": "tronoen",
     "credit": "Photo fournie par GuideMe.bzh"
    },
@@ -733,8 +733,8 @@ export default {
    }
   ],
   "galleryOrder": [
-   "photos/studio/tronoen-70745b0896.webp",
-   "photos/studio/tronoen-99f90cbb7f.webp",
+   "/photos/studio/tronoen-70745b0896.webp",
+   "/photos/studio/tronoen-99f90cbb7f.webp",
    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Calvaire_de_Trono%C3%ABn_%281846%29.png/1280px-Calvaire_de_Trono%C3%ABn_%281846%29.png",
    "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Saint-Jean-Trolimon_-_calvaire_Notre-Dame_de_Trono%C3%ABn_01.jpg/1280px-Saint-Jean-Trolimon_-_calvaire_Notre-Dame_de_Trono%C3%ABn_01.jpg",
    "https://upload.wikimedia.org/wikipedia/commons/b/b3/Tronoen_Hoellenfahrt.jpg",
@@ -743,6 +743,85 @@ export default {
    "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/2020_Interior_of_Chapelle_Notre-Dame_de_Trono%C3%ABn_%2801%29.jpg/1280px-2020_Interior_of_Chapelle_Notre-Dame_de_Trono%C3%ABn_%2801%29.jpg",
    "https://upload.wikimedia.org/wikipedia/commons/0/03/Calvaire_de_Trono%C3%ABn_%28Morbihan%29.jpg",
    "https://upload.wikimedia.org/wikipedia/commons/a/ab/Chapelle_et_Calvaire_de_Trono%C3%ABn_02.jpg"
+  ],
+  "coverOrdered": true
+ },
+ "port-du-guilvinec": {
+  "hero": {
+   "src": "photos/studio/port-du-guilvinec-9eaf524c94.webp",
+   "alt": "Gulvinec 1",
+   "credit": "Photo fournie par GuideMe.bzh"
+  },
+  "photos": [
+   {
+    "src": "photos/studio/port-du-guilvinec-a2728cc6cc.webp",
+    "caption": "guilvinec",
+    "credit": "Photo fournie par GuideMe.bzh"
+   },
+   {
+    "src": "photos/studio/port-du-guilvinec-f33645794a.webp",
+    "caption": "Le guilvinec",
+    "credit": "Photo fournie par GuideMe.bzh"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Port_du_Guilvinec%2C_chalutiers%2C_langoustiers_%289606744852%29.jpg/1280px-Port_du_Guilvinec%2C_chalutiers%2C_langoustiers_%289606744852%29.jpg",
+    "caption": "Chalutiers et langoustiers à quai.",
+    "credit": "Jeanne Menjoulet, CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Port_du_Guilvinec,_chalutiers,_langoustiers_(9606744852).jpg"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/776_Le_Guilvinec.JPG/1280px-776_Le_Guilvinec.JPG",
+    "caption": "Débarquement des poissons et des langoustines d'un chalutier côtier.",
+    "credit": "Moreau.henri, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:776_Le_Guilvinec.JPG"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/774_Le_Guilvinec.JPG/1280px-774_Le_Guilvinec.JPG",
+    "caption": "Les chalutiers côtiers rentrent à la file au port du Guilvinec en fin d'après-midi",
+    "credit": "Moreau.henri, CC BY-SA 4.0, Wikimedia Commons"
+   }
+  ],
+  "archives": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Port_du_Guilvinec.jpg/1280px-Port_du_Guilvinec.jpg",
+    "year": "années 1930",
+    "caption": "Le port du Guilvinec dans les années 1930.",
+    "credit": "Attribuée à Auguste Coïc, domaine public",
+    "page": "https://commons.wikimedia.org/wiki/File:Port_du_Guilvinec.jpg"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/44/Crise_sardini%C3%A8re_Bretagne_-_Le_Guilvinec.jpg",
+    "year": "1903",
+    "caption": "La crise sardinière au Guilvinec, dans L'Illustration du 24 janvier 1903.",
+    "credit": "L'Illustration, domaine public",
+    "page": "https://commons.wikimedia.org/wiki/File:Crise_sardini%C3%A8re_Bretagne_-_Le_Guilvinec.jpg"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/62/Lestriagat_au_d%C3%A9but_du_XXe_si%C3%A8cle.jpg",
+    "year": "déb. XXe s.",
+    "caption": "Léchiagat, sur l'autre rive du port, au début du XXe siècle.",
+    "credit": "Auteur inconnu, domaine public",
+    "page": "https://commons.wikimedia.org/wiki/File:Lestriagat_au_d%C3%A9but_du_XXe_si%C3%A8cle.jpg"
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/89/Guilvinec_1925.jpg",
+    "year": "v. 1925",
+    "caption": "Le port du Guilvinec vers 1925, au temps des voiliers.",
+    "credit": "Auteur inconnu, domaine public",
+    "page": "https://commons.wikimedia.org/wiki/File:Guilvinec_1925.jpg"
+   }
+  ],
+  "galleryOrder": [
+   "photos/studio/port-du-guilvinec-9eaf524c94.webp",
+   "photos/studio/port-du-guilvinec-a2728cc6cc.webp",
+   "photos/studio/port-du-guilvinec-f33645794a.webp",
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Port_du_Guilvinec.jpg/1280px-Port_du_Guilvinec.jpg",
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Port_du_Guilvinec%2C_chalutiers%2C_langoustiers_%289606744852%29.jpg/1280px-Port_du_Guilvinec%2C_chalutiers%2C_langoustiers_%289606744852%29.jpg",
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/776_Le_Guilvinec.JPG/1280px-776_Le_Guilvinec.JPG",
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/774_Le_Guilvinec.JPG/1280px-774_Le_Guilvinec.JPG",
+   "https://upload.wikimedia.org/wikipedia/commons/4/44/Crise_sardini%C3%A8re_Bretagne_-_Le_Guilvinec.jpg",
+   "https://upload.wikimedia.org/wikipedia/commons/6/62/Lestriagat_au_d%C3%A9but_du_XXe_si%C3%A8cle.jpg",
+   "https://upload.wikimedia.org/wikipedia/commons/8/89/Guilvinec_1925.jpg"
   ],
   "coverOrdered": true
  }
