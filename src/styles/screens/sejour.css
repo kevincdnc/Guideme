@@ -1,0 +1,125 @@
+/* Guide de séjour (guideme.bzh/sejour/<slug>/) : en-tête de l'hébergeur, ses adresses, son point sur la carte */
+.host-head {
+  padding: var(--sp-24) var(--sp-8) 0;
+}
+.host-id {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-12);
+}
+.host-badge {
+  flex: 0 0 auto;
+  display: inline-grid;
+  place-items: center;
+  width: var(--sp-48);
+  height: var(--sp-48);
+  border-radius: var(--r-round);
+  background: var(--navy);
+  color: var(--g-0);
+  font: var(--fw-bold) var(--fs-lg)/1 var(--font-title);
+  overflow: hidden;
+}
+.host-badge img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.host-badge--sm {
+  width: var(--sp-32);
+  height: var(--sp-32);
+  font-size: var(--fs-sm);
+}
+.host-kicker {
+  margin: 0;
+  font: var(--fw-semibold) var(--fs-md)/var(--lh-tight) var(--font);
+  color: var(--y-700);
+}
+.host-name {
+  margin: 0;
+  font: var(--fw-bold) var(--fs-4xl)/var(--lh-tight) var(--font-title);
+  letter-spacing: var(--ls-tight);
+  color: var(--g-900);
+}
+.host-msg {
+  margin: var(--sp-12) 0 0;
+  font-size: var(--fs-base);
+  color: var(--g-600);
+}
+.host-infos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-8);
+  margin-top: var(--sp-12);
+}
+.host-info small {
+  font-weight: var(--fw-regular);
+  color: var(--g-500);
+}
+/* Mobile : une ligne, logo + « Autour du … » */
+.host-hero {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-8);
+}
+.host-hero > span:last-child {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+/* Bonne adresse : carte de lieu, vignette verte */
+.host-reco {
+  color: inherit;
+  text-decoration: none;
+}
+.host-reco-thumb {
+  display: grid;
+  place-items: center;
+  background: var(--green-50);
+  color: var(--green-500);
+}
+.host-reco-note {
+  display: block;
+  margin-top: var(--sp-2);
+  font-size: var(--fs-sm);
+  color: var(--g-500);
+}
+/* Carte : l'hébergement (logo rond, bord blanc) et ses adresses (points verts) */
+.gm-host {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-8);
+  padding: var(--sp-4) var(--sp-12) var(--sp-4) var(--sp-4);
+  border-radius: var(--r-round);
+  background: var(--g-0);
+  box-shadow: var(--shadow-md);
+  font: var(--fw-bold) var(--fs-md)/1 var(--font);
+  color: var(--g-900);
+  white-space: nowrap;
+}
+.gm-host b {
+  display: grid;
+  place-items: center;
+  width: var(--sp-32);
+  height: var(--sp-32);
+  border-radius: var(--r-round);
+  background: var(--navy);
+  color: var(--g-0);
+  font: var(--fw-bold) var(--fs-sm)/1 var(--font-title);
+  overflow: hidden;
+}
+.gm-host b img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.maplibregl-marker:has(.gm-host) {
+  z-index: 8 !important;
+}
+.gm-host-reco {
+  width: var(--sp-16);
+  height: var(--sp-16);
+  border-radius: var(--r-round);
+  background: var(--green-500);
+  border: 3px solid var(--g-0);
+  box-shadow: var(--shadow-sm);
+}

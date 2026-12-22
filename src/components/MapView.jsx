@@ -100,6 +100,31 @@ const MapView = forwardRef(function MapView({ onZoomChange, places, selectedId, 
       const pad = padding ? { ...padding, left: (padding.left || 0) + 60, right: (padding.right || 0) + 150, top: (padding.top || 0) + 40 } : 60; // place pour les étiquettes à droite des points
       map.current.fitBounds(b, { padding: pad, maxZoom: 13, duration: 1000 });
     },
+    // Guide de séjour : l'hébergement (son logo) et ses bonnes adresses sur la carte, qui se centre dessus
+    showHost(host, pad) {
+      const m = map.current;
+      if (!m) return;
+      if (!view.current.host) {
+        const el = document.createElement('div');
+        el.className = 'gm-host';
+        const badge = document.createElement('b');
+        if (host.logo) { const img = document.createElement('img'); img.src = host.logo; img.alt = ''; badge.appendChild(img); } else badge.textContent = host.short;
+        const name = document.createElement('span');
+        name.textContent = host.name;
+        el.append(badge, name);
+        el.setAttribute('aria-label', host.name);
+        el.title = host.name;
+        view.current.host = [new maplibregl.Marker({ element: el }).setLngLat(host.coords).addTo(m),
+          ...(host.recos || []).map((r) => {
+            const d = document.createElement('div');
+            d.className = 'gm-host-reco';
+            d.title = r.name;
+            d.setAttribute('aria-label', r.name);
+            return new maplibregl.Marker({ element: d }).setLngLat(r.coords).addTo(m);
+          })];
+      }
+      m.easeTo({ center: host.coords, zoom: window.innerWidth < 900 ? 9.9 : 10.4, padding: pad, duration: 900, essential: true });
+    },
     zoomOutMax() {
       const m = map.current;
       if (!m) return;

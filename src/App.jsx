@@ -31,6 +31,9 @@ import ZoomChip, { ZoomBadge, createZoomStore } from './components/ZoomControls.
 import { Welcome, useWelcome, activeFilters, MapFilters, SheetRow, FiltersPage } from './components/MobileUX.jsx';
 import { protKeysOf } from './components/Protections.jsx';
 import { TerritoryFlag } from './components/Territory.jsx';
+import HostHeader, { HostReco } from './components/HostHeader.jsx';
+import { HOTES } from './data/hotes/index.js';
+import { km as kmBetween } from './data/links.js';
 import useIsDesktop from './hooks/useIsDesktop.js';
 import { useVisited, useTodo, isDev, prefs, setApp, useApp, when, initAuth, auth, progress, setVisitGate, FREE_VISITS, AUTH_CONFIGURED } from './state/index.js';
 import { PLACES, REGIONS, GRANDS_PAYS, getPlace, RANK, primaryTagOf } from './data/placesLight.js';
@@ -84,9 +87,43 @@ function readLanding() {
 const LANDING = typeof window !== 'undefined' ? readLanding() : null;
 // adresse écrite autrement (/capsizun/, /Cap-Sizun) : remise sous sa forme officielle
 if (LANDING && location.pathname !== `${BASE}${LANDING.id}/`) history.replaceState(null, '', `${BASE}${LANDING.id}/${location.search}`);
+// Guide de séjour d'un hébergeur : guideme.bzh/sejour/<slug>/ ouvre GuideMe tel quel, centré sur l'établissement,
+// avec ses bonnes adresses et les pépites triées par distance. Retenu 10 jours sur l'appareil (le temps du séjour) :
+// revenir sur guideme.bzh ramène au guide de séjour.
+const HOST_KEY = 'gm-sejour';
+function readHost() {
+  const m = location.pathname.slice(BASE.length - 1).match(/^\/sejour\/([\w-]+)\/?$/);
+  if (m && HOTES[m[1]]) { try { localStorage.setItem(HOST_KEY, JSON.stringify({ slug: m[1], t: Date.now() })); } catch { /* stockage indisponible */ } return HOTES[m[1]]; }
+  try {
+    const s = JSON.parse(localStorage.getItem(HOST_KEY) || 'null');
+    if (s && HOTES[s.slug] && Date.now() - s.t < 10 * 864e5) return HOTES[s.slug];
+  } catch { /* stockage indisponible */ }
+  return null;
+}
+const HOST = typeof window !== 'undefined' && !LANDING ? readHost() : null;
+if (HOST && location.pathname === BASE) history.replaceState(null, '', `${BASE}sejour/${HOST.slug}/${location.search}`);
+// distance (à vol d'oiseau) de chaque pépite à l'hébergement
+const HOST_KM = HOST ? Object.fromEntries(PLACES.map((p) => [p.id, kmBetween(HOST.coords, p.coords)])) : null;
+// Liste du guide de séjour : les bonnes adresses de l'hôte, puis les pépites par cercles de distance
+const HOST_RINGS = [[10, 'À moins de 10 km'], [30, 'Pour une demi-journée'], [Infinity, 'Pour une journée']];
+function hostList(list, card) {
+  const out = [];
+  if (HOST.recos?.length) {
+    out.push(<div className="som-h" key="h-recos"><span>Les bonnes adresses du {HOST.name}</span><small>{HOST.recos.length}</small><span className="som-sp" /></div>,
+      ...HOST.recos.map((r) => <HostReco key={r.name} reco={r} km={kmBetween(HOST.coords, r.coords)} />));
+  }
+  let k = 0, lo = 0;
+  for (const [hi, label] of HOST_RINGS) {
+    const ring = list.filter((p) => HOST_KM[p.id] >= lo && HOST_KM[p.id] < hi);
+    lo = hi;
+    if (ring.length) out.push(<div className="som-h" key={`h-${hi}`}><span>{label}</span><small>{ring.length}</small><span className="som-sp" /></div>, ...ring.map((p) => card(p, k++)));
+  }
+  return out;
+}
+
 // Page Explorer : guideme.bzh/explorer/ (catalogue de toutes les pépites, filtres dans l'adresse)
 const readExplore = () => /^\/explorer\/?$/.test(location.pathname.slice(BASE.length - 1));
-const homeUrl = (landing) => (landing ? `${BASE}${landing.id}/` : BASE);
+const homeUrl = (landing) => (landing ? `${BASE}${landing.id}/` : HOST ? `${BASE}sejour/${HOST.slug}/` : BASE);
 // Arrivée directe sur une fiche (lien partagé, moteur de recherche) : pas d'écran de chargement,
 // la fiche s'affiche tout de suite et la carte se prépare derrière.
 const LANDED_ON_PLACE = typeof window !== 'undefined' && !!readRoute();
@@ -256,6 +293,8 @@ export default function App() {
     if (!tag && !types.length && !q) { const r = (id) => { const i = RANK.indexOf(id); return i < 0 ? 999 : i; }; list.sort((a, b) => r(a.id) - r(b.id)); }
     // Sans aucun filtre : la liste suit le sommaire (Cornouaille puis Léon, pays par pays), carrousel mobile compris
     if (!zone && !legend && !prots.length && !types.length && !tag && !q) { const o = (id) => { const i = SOMMAIRE_IDS.indexOf(id); return i < 0 ? 9999 : i; }; list.sort((a, b) => o(a.id) - o(b.id)); }
+    // Guide de séjour : du plus proche au plus loin de l'hébergement
+    if (HOST) list.sort((a, b) => HOST_KM[a.id] - HOST_KM[b.id]);
     return list;
   }, [tag, query, visited, wanted, zone, legend, prots, types]);
   // La recherche recadre la carte sur les lieux trouvés
@@ -291,7 +330,7 @@ export default function App() {
     const t = setTimeout(() => setCheer(null), done ? 4600 : 3800);
     return () => clearTimeout(t);
   }, [visited]);
-  const [welcomeOpen, closeWelcome] = useWelcome(!LANDED_ON_PLACE && !LANDED_SHARE);
+  const [welcomeOpen, closeWelcome] = useWelcome(!LANDED_ON_PLACE && !LANDED_SHARE && !HOST);
   // Choix d'une distinction : filtre la liste et recadre la carte sur les lieux concernés
   const changeProts = (ks) => {
     setProts(ks);
@@ -322,6 +361,13 @@ export default function App() {
     if (!LANDING) return undefined;
     let t;
     const off = when('mapReady', () => { t = setTimeout(() => { if (zoneRef.current?.id === LANDING.id) changeZone(LANDING); }, 200); });
+    return () => { off(); clearTimeout(t); };
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps -- une seule fois, à l'arrivée
+  // Guide de séjour : l'hébergement et ses adresses sur la carte, qui se centre dessus
+  useEffect(() => {
+    if (!HOST) return undefined;
+    let t;
+    const off = when('mapReady', () => { t = setTimeout(() => mapRef.current?.showHost(HOST, desktop ? { top: 80, bottom: 80, left: SIDEBAR_W, right: 40 } : { top: 110, bottom: 230, left: 20, right: 20 }), 300); });
     return () => { off(); clearTimeout(t); };
   }, []); // eslint-disable-line react-hooks/exhaustive-deps -- une seule fois, à l'arrivée
   const changeTag = useCallback((t) => {
@@ -650,7 +696,7 @@ export default function App() {
               onTag={changeTag} onZone={changeZone} onTypes={changeTypes} onProts={changeProts} onClear={clearFilters} onClose={() => setFiltersOpen(false)} />
           ) : (<>
           {/* Titre « X pépites made in Penn-ar-Bed » + bouton Filtrer ; filtres actifs au-dessus des résultats */}
-          <h1 className="side-hero">{heroTitle}</h1>
+          {HOST ? <HostHeader host={HOST} /> : <h1 className="side-hero">{heroTitle}</h1>}
           {/* ordinateur : compteur et Filtrer restent collés sous la barre au défilement */}
           <div className="side-sticky">
           <div className="side-head">
@@ -664,8 +710,8 @@ export default function App() {
             <h2 className="sr-only">Les pépites</h2>
             {visible.length === 0 && <p className="sidebar-empty">{emptyText({ tag, query })}</p>}
             {(() => {
-              const card = (p, i) => <PlaceCard key={p.id} place={p} eager={i < 3} selected={selected === p.id} onOpen={open} onSelect={select} visited={visited.includes(p.id)} onToggleVisited={toggleVisited} wanted={wanted.includes(p.id)} onToggleWanted={toggleWanted} />;
-              return deskActives.length ? visible.map(card) : sommaireList(visible, card);
+              const card = (p, i) => <PlaceCard key={p.id} place={p} km={HOST_KM?.[p.id] ?? null} eager={i < 3} selected={selected === p.id} onOpen={open} onSelect={select} visited={visited.includes(p.id)} onToggleVisited={toggleVisited} wanted={wanted.includes(p.id)} onToggleWanted={toggleWanted} />;
+              return HOST ? hostList(visible, card) : deskActives.length ? visible.map(card) : sommaireList(visible, card);
             })()}
           </div>
           </>)}
@@ -677,12 +723,12 @@ export default function App() {
         <div className={`rail-wrap ${sheet === 'list' ? 'is-list' : ''} ${sheet === 'mini' ? 'is-mini' : ''} ${fromList ? 'from-list' : ''}`} ref={railWrapRef} {...(sheet === 'list' ? sheetListDrag : panelSwipe)}>
           <button className="sheet-handle" aria-label={sheet === 'list' ? 'Revenir à la carte' : `Afficher la liste (${visible.length})`} aria-expanded={sheet === 'list'} {...sheetDrag}><i /></button>
           {/* titre d'accueil, comme sur ordinateur : visible tant que la liste n'est pas ouverte en plein écran */}
-          {sheet !== 'list' && <h1 className="sheet-hero">{heroTitle}</h1>}
+          {sheet !== 'list' && (HOST ? <HostHeader host={HOST} compact /> : <h1 className="sheet-hero">{heroTitle}</h1>)}
           <SheetRow count={visible.length} label={sheetLabel} nActive={actives.length} onOpen={() => setFiltersOpen(true)} />
           {sheet !== 'list' ? (
             <div className="rail" ref={railRef} onScroll={handleRailScroll}>
               {visible.map((p, i) => (
-                <PlaceCard key={p.id} place={p} eager={i < 3} big selected={selected === p.id} onOpen={open} onSelect={select} visited={visited.includes(p.id)} onToggleVisited={toggleVisited} wanted={wanted.includes(p.id)} onToggleWanted={toggleWanted} />
+                <PlaceCard key={p.id} place={p} km={HOST_KM?.[p.id] ?? null} eager={i < 3} big selected={selected === p.id} onOpen={open} onSelect={select} visited={visited.includes(p.id)} onToggleVisited={toggleVisited} wanted={wanted.includes(p.id)} onToggleWanted={toggleWanted} />
               ))}
             </div>
           ) : (
@@ -692,8 +738,8 @@ export default function App() {
               {/* du plus légendaire au moins exceptionnel, comme sur ordinateur */}
               {/* sans filtre : sommaire par pays (Cornouaille puis Léon) ; avec un filtre : liste simple des résultats */}
               {(() => {
-                const card = (p, i) => <PlaceCard key={p.id} place={p} eager={i < 4} selected={false} onOpen={open} onSelect={open} visited={visited.includes(p.id)} onToggleVisited={toggleVisited} wanted={wanted.includes(p.id)} onToggleWanted={toggleWanted} />;
-                return actives.length || legend || query.trim() ? visible.map(card) : sommaireList(visible, card);
+                const card = (p, i) => <PlaceCard key={p.id} place={p} km={HOST_KM?.[p.id] ?? null} eager={i < 4} selected={false} onOpen={open} onSelect={open} visited={visited.includes(p.id)} onToggleVisited={toggleVisited} wanted={wanted.includes(p.id)} onToggleWanted={toggleWanted} />;
+                return HOST ? hostList(visible, card) : actives.length || legend || query.trim() ? visible.map(card) : sommaireList(visible, card);
               })()}
             </div>
           )}

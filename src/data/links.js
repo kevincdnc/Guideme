@@ -101,7 +101,7 @@ export function planLinks(place) {
 }
 
 // Lieux les plus proches (bloc « À voir autour » de la fiche et du prérendu)
-const km = ([a, b], [c, d]) => {
+export const km = ([a, b], [c, d]) => {
   const R = 6371, r = Math.PI / 180;
   const x = Math.sin(((d - b) * r) / 2) ** 2 + Math.cos(b * r) * Math.cos(d * r) * Math.sin(((c - a) * r) / 2) ** 2;
   return 2 * R * Math.asin(Math.sqrt(x));
